@@ -29,27 +29,32 @@ import { Bone, rowsOf, Skeleton } from "./Skeletons";
 import pageLinks from "./pages.module.css";
 import css from "./figures.module.css";
 
-// /admin/figures: every drawing and diagram in the chapters, in the book's
-// order, a few to a page, each as a wide column shows it beside how a phone
-// does. Its ID copies itself, to name it in a request or to a coding agent, and
-// a link leads to it in its chapter.
+// /admin/figures: every drawing and diagram in the chapters and in the
+// explanations of questions, in the book's order, a few to a page, each as a
+// wide column shows it beside how a phone does. Its ID copies itself, to name
+// it in a request or to a coding agent, and a link leads to it on its page, or
+// to its question, which shows it once answered.
 //
 // The address says what is on screen: ?section=aud, &chapter=aud-going-concern,
-// &q= for words in a title, a heading, or a chapter's name, or for one or more
+// &in=questions or &in=text, &q= for words in a title, a heading, or a chapter's name, or for one or more
 // IDs (?q=FIG-AUD-00012,FIG-ISC-00003), and &page=.
 //
 // plugins/figures.ts writes the list. The figures themselves come from the
-// chapters' own compiled pages, which are read for them and never shown.
+// chapters' and the practice sets' own compiled pages, which are read for them
+// and never shown.
 
 const FIGURES_ON_PAGE = 20;
 
 type Shown = { figure: Figure; chapter: FigureChapter };
-type Asked = { section: string | null; chapter: string | null; q: string };
+/** Where the figures are: in the text, in questions, or both (null). */
+type Place = "text" | "questions" | null;
+type Asked = { section: string | null; chapter: string | null; place: Place; q: string };
 
-const figuresUrl = ({ section, chapter, q }: Asked, page = 1): string => {
+const figuresUrl = ({ section, chapter, place, q }: Asked, page = 1): string => {
   const params = new URLSearchParams();
   if (section) params.set("section", section);
   if (chapter) params.set("chapter", chapter);
+  if (place) params.set("in", place);
   if (q) params.set("q", q);
   if (page > 1) params.set("page", String(page));
   const search = params.toString().replaceAll("%2C", ",");
@@ -61,7 +66,7 @@ export default function FiguresPage({ catalog }: { catalog: FigureChapter[] }): 
     <Shell
       page="figures"
       title="Figures"
-      lead="Every drawing and diagram in the textbook, as a desktop shows it and as a phone does. Copy a figure's ID to name it in a request."
+      lead="Every drawing and diagram in the textbook and in the explanations of questions, as a desktop shows it and as a phone does. Copy a figure's ID to name it in a request."
       description="The textbook's figures, for the book's admins to review."
       back={{ to: "/admin", label: "Admin" }}
       skeleton={<FiguresBones />}
@@ -77,22 +82,28 @@ function Figures({ catalog }: { catalog: FigureChapter[] }): React.JSX.Element {
   const params = new URLSearchParams(search);
   const q = params.get("q") ?? "";
   const section = EXAM_SECTIONS.find((s) => s.id === params.get("section"))?.id ?? null;
-  const own = catalog.filter((c) => !section || c.section === section);
+  const place = (["text", "questions"] as const).find((p) => p === params.get("in")) ?? null;
+  const isThere = (figure: Figure) => !place || (figure.question ? "questions" : "text") === place;
+  // Of each chapter, the figures of the kind that is asked for
+  const there = catalog
+    .map((c) => ({ ...c, figures: c.figures.filter(isThere) }))
+    .filter((c) => c.figures.length > 0);
+  const own = there.filter((c) => !section || c.section === section);
   const chapter = own.find((c) => c.uid === params.get("chapter"))?.uid ?? null;
 
-  const [typed, setTyped] = useTyped(q, (next) => history.replace(figuresUrl({ section, chapter, q: next })));
+  const [typed, setTyped] = useTyped(q, (next) => history.replace(figuresUrl({ section, chapter, place, q: next })));
 
   const has = finder(q, /^fig-/);
   const found = own
     .filter((c) => !chapter || c.uid === chapter)
     .flatMap((c) => c.figures.map((figure) => ({ figure, chapter: c })))
     .filter(({ figure, chapter: c }) =>
-      has({ id: figure.id, text: () => [figure.id, figure.title, figure.heading, c.title].join(" ") }),
+      has({ id: figure.id, text: () => [figure.id, figure.title, figure.heading, figure.question, c.title].join(" ") }),
     );
   const { page, pages, shown, count } = pageOf(found, params.get("page"), FIGURES_ON_PAGE, "figure");
 
   const countOf = (id: string | null) =>
-    catalog.reduce((sum, c) => sum + (!id || c.section === id ? c.figures.length : 0), 0);
+    there.reduce((sum, c) => sum + (!id || c.section === id ? c.figures.length : 0), 0);
   const options = (from: FigureChapter[]) =>
     from.map((c) => (
       <option key={c.uid} value={c.uid}>
@@ -100,7 +111,7 @@ function Figures({ catalog }: { catalog: FigureChapter[] }): React.JSX.Element {
       </option>
     ));
   const pager = (label: string) => (
-    <Pages page={page} pages={pages} label={label} url={(n) => figuresUrl({ section, chapter, q }, n)} />
+    <Pages page={page} pages={pages} label={label} url={(n) => figuresUrl({ section, chapter, place, q }, n)} />
   );
 
   return (
@@ -115,7 +126,7 @@ function Figures({ catalog }: { catalog: FigureChapter[] }): React.JSX.Element {
           count: countOf(s?.id ?? null),
         }))}
         value={section}
-        onChange={(id) => history.push(figuresUrl({ section: id, chapter: null, q: typed.trim() }))}
+        onChange={(id) => history.push(figuresUrl({ section: id, chapter: null, place, q: typed.trim() }))}
       />
       <div className={styles.toolbar}>
         <SearchField
@@ -128,7 +139,7 @@ function Figures({ catalog }: { catalog: FigureChapter[] }): React.JSX.Element {
           label="Chapter"
           wide
           value={chapter}
-          onChange={(uid) => history.push(figuresUrl({ section, chapter: uid, q: typed.trim() }))}
+          onChange={(uid) => history.push(figuresUrl({ section, chapter: uid, place, q: typed.trim() }))}
         >
           <option value="">All chapters</option>
           {section
@@ -138,6 +149,15 @@ function Figures({ catalog }: { catalog: FigureChapter[] }): React.JSX.Element {
                   {options(own.filter((c) => c.section === s.id))}
                 </optgroup>
               ))}
+        </Select>
+        <Select
+          label="Where"
+          value={place}
+          onChange={(next) => history.push(figuresUrl({ section, chapter: null, place: next as Place, q: typed.trim() }))}
+        >
+          <option value="">Text and questions</option>
+          <option value="text">The text</option>
+          <option value="questions">Questions</option>
         </Select>
       </div>
       <Summary count={count}>{pager("Pages, at the top")}</Summary>
@@ -237,8 +257,13 @@ function Row({
     <li className={css.row} aria-label={figure.title ?? `Diagram ${figure.id}`}>
       <div className={css.head}>
         <CopyId id={figure.id} of="figure" />
-        <Link to={`${chapter.url}#${figure.id}`} title="See it in its chapter" className={css.place}>
+        <Link
+          to={`${chapter.url}#${figure.question ?? figure.id}`}
+          title={figure.question ? "See its question, which shows it once answered" : "See it in its chapter"}
+          className={css.place}
+        >
           {withCodes(figure.heading ? `${chapter.title}: ${figure.heading}` : chapter.title)}
+          {figure.question ? `, ${figure.question}` : null}
         </Link>
       </div>
       {drawn ? (

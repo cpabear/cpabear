@@ -25,7 +25,17 @@ Grizzly Inc., a private company, enters into a material transaction of a type th
 - Textbooks, handbooks, and articles on accounting
   > Textbooks and articles are nonauthoritative sources, which Grizzly considers only after it has looked for guidance on similar transactions in the Codification.
 
-ASC 105-10-05-2 sets the order. When the Codification does not address a transaction, an entity first considers accounting principles for similar transactions or events within authoritative GAAP, and only then nonauthoritative sources, such as the FASB's Concepts Statements, widely followed industry practice, and textbooks. A Concepts Statement can help Grizzly reason about the transaction, but it does not become GAAP.
+U.S. GAAP sets the order. When the Codification does not address a transaction, an entity first considers accounting principles for similar transactions or events within authoritative GAAP, and only then nonauthoritative sources, such as the FASB's Concepts Statements, widely followed industry practice, and textbooks. A Concepts Statement can help Grizzly reason about the transaction, but it does not become GAAP.
+
+```drawing
+id: FIG-FAR-01255
+# Look inside GAAP twice before looking outside it
+text: Questions in order. Does GAAP cover this transaction? If yes: Follow it. Does GAAP cover something similar? If yes: Grizzly starts here. At the end: Only then the Concepts Statements.
+fork
+- Does GAAP cover this transaction? | Yes > Follow it
+- Does GAAP cover something similar? | Yes > __Grizzly starts here__
+- (end) Only then the Concepts Statements
+```
 
 </MultipleChoice>
 
@@ -89,6 +99,21 @@ At December 31, Year 1, Polar Co.'s best estimate of its warranty obligation on 
   > This gets both directions backward. Recording more expense than the best estimate lowers Year 1 income, and the later reversal raises Year 2 income.
 
 Recording more than the best estimate to be safe is the conservatism the current framework leaves out, because a deliberate tilt toward understatement is a bias that impairs neutrality. It also reverses. Year 1 warranty expense is \$130,000 - \$90,000 = \$40,000 too high, so Year 1 income is understated by \$40,000. When Polar reverses the unneeded \$40,000 in Year 2, Year 2 expense is \$40,000 lower than it would otherwise be, so Year 2 income is overstated by \$40,000. Neutral reporting records the \$90,000 best estimate. The \$3,000,000 of sales does not enter the computation.
+
+```drawing
+id: FIG-FAR-01257
+# Playing it safe only moves $40,000 to Year 2
+text: A table. Best estimate, Year 1: $90,000; Year 2: $0. As recorded, Year 1: 130,000; Year 2: -40,000. Pretax income, Year 1: $40,000 too low; Year 2: $40,000 too high.
+table Warranty expense | Year 1 | Year 2
+- Best estimate | $90,000 | $0
+- As recorded | 130,000 | -40,000
+- (total) Pretax income | __$40,000 too low__ | __$40,000 too high__
+[phone]
+table Expense | Year 1 | Year 2
+- Best estimate | $90,000 | $0
+- As recorded | 130,000 | -40,000
+- (total) Income | __Too low__ | __Too high__
+```
 
 </MultipleChoice>
 
@@ -194,6 +219,24 @@ What amounts should Bear report as revenues and as gains for Year 2, respectivel
 
 The difference between revenue and a gain is the nature of the activity, not its effect on net assets. For Bear, a retailer, selling merchandise is the central activity, so the \$800,000 is revenue, reported gross with the \$480,000 cost of the merchandise as an expense. Selling a delivery truck is not part of those operations, so it produces a gain, reported net: \$18,000 - \$12,000 = \$6,000. The truck's original cost does not enter the computation, because the carrying amount already reflects its accumulated depreciation.
 
+```drawing
+id: FIG-FAR-01261
+# Revenue is shown gross, and a gain is shown net
+text: A table. Bear's main business?, Merchandise: Yes; Truck: No. Sold for, Merchandise: $800,000; Truck: $18,000. Cost or carrying amount, Merchandise: 480,000; Truck: 12,000. Reported as, Merchandise: $800,000 of revenue; Truck: $6,000 gain.
+table | Merchandise | Truck
+- Bear's main business? | Yes | No
+- Sold for | $800,000 | $18,000
+- Cost or carrying amount | 480,000 | 12,000
+- (total) Reported as | __$800,000 of revenue__ | __$6,000 gain__
+[phone]
+table | Goods | Truck
+- Main business? | Yes | No
+- Sold for | $800,000 | $18,000
+- Carried at | 480,000 | 12,000
+- (total) Revenue | $800,000 |
+- (total) Gain | | $6,000
+```
+
 </MultipleChoice>
 
 ## Other Elements {/* #other-elements */}
@@ -288,6 +331,18 @@ Kodiak Corp. has had net losses for two years, and its \$3,000,000 bank loan mat
 
 Under ASC 205-40, substantial doubt exists when conditions and events, considered in the aggregate, indicate that it is probable that the entity will be unable to meet its obligations as they become due within one year after the date the financial statements are issued (or available to be issued). Probable means likely to occur, as in the contingencies guidance. Kodiak's losses and the October, Year 3, maturity fall within the period through March 5, Year 4, and management must weigh them, but it has concluded that an inability to pay is only reasonably possible. That falls short of probable, so substantial doubt does not exist.
 
+```drawing
+id: FIG-FAR-01264
+# "Reasonably possible" falls short of substantial doubt
+text: A timeline. Management's conclusion. Substantial doubt starts here. A period: Remote. A period: Reasonably possible. A period: Probable.
+timeline 0..3 pad=0
+- 1.5 w=460 Management's conclusion
+- 2 ^ w=560 Substantial doubt starts here
+- span gray 0..1 Remote
+- span gray 1..2 Reasonably possible
+- span green 2..3 Probable
+```
+
 </MultipleChoice>
 
 ## Economic Entity Versus Legal Entity {/* #economic-entity-versus-legal-entity */}
@@ -318,6 +373,26 @@ What amounts should Brown Bear Landscaping report as net income for Year 3 and a
   > This counts the \$15,000 of equipment as income. An owner's contribution is an investment by the owner, not revenue or a gain. Capital still ends at \$239,000, because the \$15,000 increases it either way.
 
 Under the economic entity assumption, the business is accounted for apart from Logan, even though a sole proprietorship has no legal existence apart from its owner. Net income is business revenue less business expenses: \$320,000 - \$190,000 = \$130,000. Logan's capital starts at \$150,000, increases by net income and the \$15,000 of equipment he invested, and decreases by his withdrawals, the \$6,000 of personal car payments and the \$50,000 of cash: \$150,000 + \$130,000 + \$15,000 - \$56,000 = \$239,000. Misclassifying a transaction with the owner distorts net income even when ending capital comes out the same.
+
+```drawing
+id: FIG-FAR-01265
+# Logan's dealings change his capital, but not net income
+text: A running total: January 1, $150,000; net income, plus $130,000; equipment put in, plus $15,000; taken out for himself, minus $56,000; December 31, $239,000.
+bridge h=360 min=100000 $
+- (start) January 1 | 150000
+- __Net // income__ | +130000
+- Equipment // put in | +15000
+- Taken out // for himself | -56000
+- (total) December 31 | 239000
+small The columns start at $100,000.
+[phone]
+table | Amount
+- January 1 | $150,000
+- __Net income__ | 130,000
+- Equipment put in | 15,000
+- Taken out for himself | (56,000)
+- (total) December 31 | $239,000
+```
 
 </MultipleChoice>
 
@@ -368,6 +443,17 @@ During Year 2, Kodiak Corp. bought merchandise for \$500,000 and sold 80% of it 
   > This expenses all of the merchandise bought: \$500,000 + \$36,000. The 20% still on hand is inventory, an asset, until it is sold.
 
 Under direct association, costs that are linked to specific revenue are expensed in the same period as that revenue. Kodiak's cost of goods sold is \$500,000 × 80% = \$400,000, and its commissions on Year 2 sales are \$900,000 × 4% = \$36,000, including the \$4,000 on December sales paid in January. The total is \$436,000. The \$15,000 of advertising is also a Year 2 expense, but it is recognized immediately, because it has no direct link to particular sales, so it is not part of this amount.
+
+```drawing
+id: FIG-FAR-01267
+# Commissions follow the sales, and advertising does not
+text: Bars to compare. Tied to Year 2's sales: $436,000: $400,000 (cost of the 80% sold) and $36,000 (commissions). Expensed right away: $15,000 (advertising).
+stack max=436000 Tied to Year 2's sales: $436,000
+- green 400000 $400,000 ;; Cost of the 80% sold
+- green 36000 $36,000 ;; Commissions
+stack max=436000 Expensed right away
+- gray 15000 $15,000 ;; Advertising
+```
 
 </MultipleChoice>
 

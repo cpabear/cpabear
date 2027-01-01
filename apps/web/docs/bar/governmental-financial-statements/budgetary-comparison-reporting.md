@@ -288,6 +288,24 @@ Bear City's original general fund budget appropriated \$5,000,000 for public saf
 
 The original-to-final column shows how the budget changed during the year: \$5,300,000 - \$5,000,000 = a \$300,000 increase. The final-to-actual column compares budgetary-basis spending with the final appropriation: \$5,360,000 - \$5,300,000 = \$60,000 over, an unfavorable variance. Overspending an appropriation is the kind of significant variance the notes to RSI must explain, and if public safety is a legal level of budgetary control, it is also a violation of the budget.
 
+```drawing
+id: FIG-BAR-00909
+# The two variances are two steps to what was spent
+text: A running total: Original budget, $5,000,000; overtime added, plus $300,000; spent over the budget, plus $60,000; actual, budget basis, $5,360,000.
+bridge h=360 min=4800000 $
+- (start) Original // budget | 5000000
+- Overtime // added | +300000
+- Spent over // the budget | +60000
+- (total) Actual, // budget basis | 5360000
+small The columns start at $4,800,000.
+[phone]
+table | Amount
+- Original budget | $5,000,000
+- Overtime added | 300,000
+- Spent over the budget | 60,000
+- (total) Actual, budget basis | $5,360,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00990">
@@ -357,6 +375,21 @@ By what total amount did general fund spending exceed appropriations at the coun
   > This adds up every line that ran over. Lines below the legal level can be overspent without a violation, as long as the department total stays within its appropriation.
 
 At the department level, roads spent \$2,380,000 against \$2,400,000 (\$20,000 under), parks spent \$1,240,000 against \$1,200,000 (\$40,000 over), and the sheriff spent \$3,470,000 against \$3,500,000 (\$30,000 under). Only parks exceeded its appropriation at the legal level of budgetary control, by \$40,000. That excess of expenditures over appropriations is disclosed in the notes to RSI, and the variance is explained there if it is significant.
+
+```drawing
+id: FIG-BAR-00910
+# Only the department's total counts
+text: A table. Roads, Salaries: $60,000 over; Supplies: $80,000 under; In total: $20,000 under. Parks, Salaries: 30,000 over; Supplies: 10,000 over; In total: 40,000 over. Sheriff, Salaries: 50,000 under; Supplies: 20,000 over; In total: 30,000 under.
+table Department | Salaries | Supplies | In total
+- Roads | $60,000 over | $80,000 under | $20,000 under
+- Parks | 30,000 over | 10,000 over | __40,000 over__
+- Sheriff | 50,000 under | 20,000 over | 30,000 under
+[phone]
+table Department | Lines over | In total
+- Roads | $60,000 | $20,000 under
+- Parks | 40,000 | __40,000 over__
+- Sheriff | 20,000 | 30,000 under
+```
 
 </MultipleChoice>
 
@@ -609,6 +642,19 @@ Grizzly County's general fund budget charges encumbrances against appropriations
   > This compares GAAP-basis expenditures with the final budget. The actual column is on the budgetary basis, the same basis as the budget.
 
 The actual column is on the budgetary basis, so start with GAAP-basis expenditures and reverse the reconciliation: subtract the \$120,000 of goods received against beginning encumbrances (GAAP expenditures this year, but charged to last year's budget) and add the \$200,000 of year-end encumbrances (charged to this year's budget, but not GAAP expenditures). Budgetary expenditures are \$8,850,000 - \$120,000 + \$200,000 = \$8,930,000. Final appropriations of \$9,000,000 less \$8,930,000 = \$70,000 under budget, a favorable variance for expenditures.
+
+```drawing
+id: FIG-BAR-00911
+# The budget counts the order, and GAAP counts the goods
+text: A table. $120,000, placed last year and received now, In the budget: Last year; Under GAAP: This year. $200,000, placed now and not received yet, In the budget: This year; Under GAAP: Next year.
+table Orders | In the budget | Under GAAP
+- $120,000, placed last year and received now | Last year | __This year__
+- $200,000, placed now and not received yet | __This year__ | Next year
+[phone]
+table Orders | Budget | GAAP
+- $120,000, received now | Last year | __This year__
+- $200,000, still open | __This year__ | Next year
+```
 
 </MultipleChoice>
 

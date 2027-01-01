@@ -40,6 +40,22 @@ Honeycomb & Hollow LLP audits the basic financial statements of Bear City, a cit
 
 Required supplementary information is information that a designated standard setter, here the GASB, requires to accompany the basic financial statements without making it part of them. For a government, it includes management's discussion and analysis, budgetary comparison schedules for the general fund and major special revenue funds with legally adopted annual budgets, and pension and OPEB schedules. The notes and the statement of net position are part of the basic financial statements, and the schedule of expenditures of federal awards is supplementary information that the auditor reports on in relation to the statements.
 
+```drawing
+id: FIG-AUD-01423
+# The same annual report, and three kinds of pages
+text: Basic statements: Statement of net position; Notes. Required by the GASB: Discussion and analysis; Budgetary comparison; Pension schedules. Supplementary: Schedule of federal awards.
+buckets
+- Basic statements
+  - Statement of net position
+  - Notes
+- Required by the GASB
+  - Discussion and analysis
+  - __Budgetary comparison__
+  - Pension schedules
+- Supplementary
+  - Schedule of federal awards
+```
+
 </MultipleChoice>
 
 ### Limited Procedures {/* #limited-procedures */}
@@ -140,6 +156,19 @@ Grizzly Inc., an issuer, presents supplementary information that the FASB requir
 
 Required supplementary information is not audited; the auditor applies limited procedures and gives no assurance on it. The two frameworks differ in how the report mentions it. A nonissuer's report always includes a separate section on RSI, expanded for any exception. Under PCAOB standards, an issuer's report refers to RSI only when the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts. None applies to Grizzly, so the report need not mention it.
 
+```drawing
+id: FIG-AUD-01424
+# An issuer's report speaks up only when something is wrong
+text: A table. No exceptions, Nonissuer's report: Standard section; Issuer's report: Nothing to say. An exception, Nonissuer's report: Section expanded; Issuer's report: Exception described.
+table Required information | Nonissuer's report | Issuer's report
+- No exceptions | Standard section | __Nothing to say__
+- An exception | Section expanded | Exception described
+[phone]
+table | Nonissuer | Issuer
+- No exceptions | Standard section | __Nothing to say__
+- An exception | Expanded section | Describes it
+```
+
 </MultipleChoice>
 
 #### When the Limited Procedures Cannot Be Completed {/* #when-the-limited-procedures-cannot-be-completed */}
@@ -167,6 +196,22 @@ When asked, Grizzly County's finance director refuses to explain how a required 
 
 When the auditor cannot complete the limited procedures on RSI, it considers whether management contributed to the problem. Because the cause here is a significant difficulty in dealing with management, the auditor informs those charged with governance. The RSI section of the report is expanded to state that the auditor was unable to apply certain limited procedures to the pension schedule, with the reasons, and that it does not express an opinion or provide any assurance on the information. The opinion on the basic financial statements stays unmodified, because RSI is not part of them.
 
+```drawing
+id: FIG-AUD-01425
+# The refusal changes two things, and leaves the opinion alone
+text: Management will not explain the schedule: Governance: The auditor tells them; RSI section: Says what could not be done; Opinion: Still unmodified.
+tree
+- Management will not explain the schedule
+  - __Governance__ ;; The auditor tells them
+  - __RSI section__ ;; Says what could not be done
+  - Opinion ;; Still unmodified
+[phone]
+table After the refusal | The auditor
+- Those charged with governance | __Informs them__
+- RSI section | __Describes the limit__
+- Opinion on the statements | Leaves it unmodified
+```
+
 </MultipleChoice>
 
 ---
@@ -191,6 +236,19 @@ Panda Industries, a nonissuer, asks its auditor to report on a schedule of sales
   > The schedule must accompany the audited statements, or the audited statements must be readily available. Panda meets the second condition.
 
 Under AICPA auditing standards, the auditor can report on supplementary information in relation to the financial statements as a whole only if the information is derived from, and relates directly to, the records used to prepare the statements and covers the same period; the auditor audited the statements and did not issue an adverse opinion or a disclaimer on them; and the information accompanies the statements or the statements are readily available. A schedule for the year ended June 30 does not cover the period of the December 31 statements, so the auditor cannot give the opinion.
+
+```drawing
+id: FIG-AUD-01426
+# Half of the schedule lies outside the audited year
+text: A timeline. The audited statements cover January 1 to December 31, Year 1. The schedule of sales covers the year ended June 30, Year 1, so its first six months fall before the audited year, and the last six months of Year 1 are not in it.
+timeline -6..12 pad=0
+- year gray -6..0 The year before
+- year gray 0..12 Year 1
+- 6 w=300 June 30 ;; Schedule ends
+- 12 w=300 December 31 ;; Statements end
+- span green 0..12 Audited statements
+- span gray row=2 -6..6 __=yellow Schedule of sales__
+```
 
 </MultipleChoice>
 
@@ -290,6 +348,17 @@ Bear Co., a nonissuer, refuses to correct a consolidating schedule that shows \$
   > Withholding applies only to a planned separate report on the supplementary information. Here the opinion on the schedule is in the report on the statements, which the auditor still issues.
 
 The "in relation to" opinion uses the materiality for the financial statements as a whole, \$250,000, and \$400,000 of revenue in the wrong column exceeds it. Because management will not revise the schedule, the auditor modifies the opinion on it and describes the misstatement in the report's section on supplementary information. If the firm had planned a separate report on the schedule, it would withhold that report instead. The opinion on the consolidated statements is unaffected, because the consolidated totals are correct.
+
+```drawing
+id: FIG-AUD-01427
+# The error is large in two columns and gone in the total
+text: A table. One subsidiary's column: +$400,000. Another's column: -$400,000. Consolidated total: $0. Materiality is $250,000. Only the opinion on the schedule is modified.
+table Revenue is off by | Amount
+- One subsidiary's column | +$400,000
+- Another's column | -$400,000
+- (total) Consolidated total | __$0__
+small Materiality is $250,000. Only the opinion on the schedule is modified.
+```
 
 </MultipleChoice>
 
@@ -494,6 +563,16 @@ The auditor of Grizzly Industries, a nonissuer, qualifies its opinion on the con
 
 The "in relation to" opinion uses the same materiality as the audit of the consolidated statements, and the \$500,000 overstatement is material. The opinion on the consolidated statements is qualified, which does not preclude an opinion on the schedule; only an adverse opinion or a disclaimer would. Because the qualified matter affects Cub Supply's column, the auditor states that, except for the effects of the inventory matter, the schedule is fairly stated, in all material respects, in relation to the consolidated financial statements as a whole.
 
+```drawing
+id: FIG-AUD-01428
+# The inventory error follows Cub Supply into the schedule
+text: Questions in order. Is the opinion on the statements adverse, or a disclaimer? (No: it is qualified). If yes: No opinion on the schedule. Does the qualified matter reach the schedule? (Yes: Cub Supply's column). If no: Fairly stated. At the end: Fairly stated, except for inventory.
+fork
+- Is the opinion on the statements adverse, or a disclaimer? ;; No: it is qualified | Yes > No opinion on the schedule
+- Does the qualified matter reach the schedule? ;; Yes: Cub Supply's column | No > Fairly stated
+- (end) Fairly stated, __except for__ inventory
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01000">
@@ -527,5 +606,22 @@ The auditor of Panda City's basic financial statements also reports on its combi
   > The notes are an integral part of the basic financial statements. A material omitted disclosure is a misstatement of the statements, so the opinion on them is modified.
 
 Each problem lands in a different category. The notes are part of the basic financial statements, so an omitted required disclosure misstates the statements and leads to a qualified or adverse opinion. A missing MD&A is an RSI exception, reported in the RSI section without affecting the opinion. A misallocation between two nonmajor governmental funds misstates the combining statement, so the firm modifies its "in relation to" opinion on that statement. An overstatement in the letter of transmittal is a misstatement of other information, which the firm deals with under AICPA other-information standards. Only the omitted note disclosure changes the opinion on the basic financial statements.
+
+```drawing
+id: FIG-AUD-01429
+# Each problem changes the report in a place of its own
+text: A table. The notes: Opinion on the basic statements. Discussion and analysis: Section on required information. Combining statements: Opinion on those statements alone. Letter of transmittal: Handled as other information.
+table Problem in | What it changes
+- The notes | __Opinion on the basic statements__
+- Discussion and analysis | Section on required information
+- Combining statements | Opinion on those statements alone
+- Letter of transmittal | Handled as other information
+[phone]
+table Problem in | What it changes
+- The notes | Opinion on the // __basic statements__
+- Discussion and analysis | Section on required information
+- Combining statements | Opinion on those statements alone
+- Letter of transmittal | Handled as other information
+```
 
 </MultipleChoice>

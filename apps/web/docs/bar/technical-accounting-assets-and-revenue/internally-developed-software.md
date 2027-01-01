@@ -78,6 +78,18 @@ What amount should Kodiak capitalize for the software in Year 1?
 
 Software used to provide a service that the customer cannot take possession of is outside ASC 985-20: the arrangement is a service contract, and Kodiak's software is internal-use software under ASC 350-40. Capitalization begins once the preliminary project stage is complete and management commits to funding a project it judges probable of completion, so the working model does not matter. Kodiak capitalizes the coding and testing from that point until the service is ready for its intended use, \$300,000 + \$100,000 = \$400,000, and expenses the \$50,000 of preliminary work and the \$20,000 of training.
 
+```drawing
+id: FIG-BAR-01170
+# The working model changes nothing for a hosted service
+text: A timeline. A period: $50,000. A period: Capitalized: $300,000 + $100,000. Funding committed. Working model. Ready to launch.
+timeline 0..6
+- span gray 0..1.4 $50,000
+- span green 1.4..5 Capitalized: $300,000 + $100,000
+- 1.4 w=380 Funding committed
+- 3.8 ^ w=380 Working model
+- 5 w=380 Ready to launch
+```
+
 </MultipleChoice>
 
 ### The Three Stages {/* #the-three-stages */}
@@ -174,7 +186,23 @@ What amount should Grizzly capitalize as internal-use software?
 - \$457,000
   > This adds the employee time spent cleansing and converting data. Data conversion is expensed, except for software that lets the new system access or convert old data.
 
-During the application development stage, only external direct costs of materials and services, payroll costs of employees who work directly on the software, and capitalized interest are capitalized: \$150,000 + \$220,000 + \$30,000 + \$12,000 = \$412,000. The preliminary stage, the manual data conversion, the reengineering, and the training (\$150,000 in all) are expensed. The coming change described at the end of Part 1 removes the project stages but keeps this list of qualifying costs, so the answer would not change.
+During the application development stage, only external direct costs of materials and services, payroll costs of employees who work directly on the software, and capitalized interest are capitalized: \$150,000 + \$220,000 + \$30,000 + \$12,000 = \$412,000. The preliminary stage, the manual data conversion, the reengineering, and the training (\$150,000 in all) are expensed. A coming change to this guidance removes the project stages but keeps this list of qualifying costs, so the answer would not change.
+
+```drawing
+id: FIG-BAR-01171
+# Software for the data counts, and hours on the data do not
+text: Capitalized: $412,000: Vendor's package; Coding of interfaces; Conversion software; Interest. Expense: Cleansing the data; Changing how the department works; Training.
+buckets
+- Capitalized: $412,000
+  - Vendor's package
+  - Coding of interfaces
+  - __Conversion software__
+  - Interest
+- Expense
+  - __Cleansing the data__
+  - Changing how the // department works
+  - Training
+```
 
 </MultipleChoice>
 
@@ -201,6 +229,16 @@ What amount should Polar capitalize in Year 3?
   > This adds the routine maintenance and bug fixes. Only upgrades and enhancements that add functionality are capitalized; maintenance of the existing system is expensed.
 
 Costs of an upgrade or enhancement are capitalized only if it adds functionality the software did not have before, and then only the qualifying kinds of cost: external direct costs, direct payroll, and interest. The forecasting module qualifies, so Polar capitalizes \$180,000 + \$70,000 = \$250,000. Routine maintenance (\$40,000) and overhead (\$15,000) are expensed.
+
+```drawing
+id: FIG-BAR-01172
+# The forecasting module passes two tests
+text: Questions in order. Does it add something the system could not do? If no: Upkeep, an expense: $40,000. Is it a direct cost of building that? If no: Overhead, an expense: $15,000. At the end: Capitalize $250,000.
+fork
+- Does it add something the system could not do? | No > Upkeep, an expense: $40,000
+- Is it a direct cost of building that? | No > Overhead, an expense: $15,000
+- (end) Capitalize $250,000
+```
 
 </MultipleChoice>
 
@@ -308,7 +346,7 @@ The system was ready for its intended use on July 1, Year 1, and Polar amortizes
 - \$507,500
   > This capitalizes the overhead, training, and data conversion because they were incurred during development (\$580,000, less \$72,500 of amortization). Those costs are expensed whenever they occur.
 
-Only three kinds of cost are capitalized for internal-use software: external direct costs of materials and services, payroll of employees who work directly on the project, and interest. Here that is \$300,000 + \$180,000 = \$480,000. The \$30,000 spent evaluating vendors and technologies comes before capitalization begins, and the \$100,000 of overhead, training, and data conversion is expensed even though it was incurred during development. Half a year of amortization (\$60,000) leaves a carrying amount of \$420,000. The coming change noted at the end of Part 1 removes the project stages, but it keeps this list of costs that qualify, so the answer would be the same.
+Only three kinds of cost are capitalized for internal-use software: external direct costs of materials and services, payroll of employees who work directly on the project, and interest. Here that is \$300,000 + \$180,000 = \$480,000. The \$30,000 spent evaluating vendors and technologies comes before capitalization begins, and the \$100,000 of overhead, training, and data conversion is expensed even though it was incurred during development. Half a year of amortization (\$60,000) leaves a carrying amount of \$420,000. A coming change to this guidance removes the project stages, but it keeps this list of costs that qualify, so the answer would be the same.
 
 </MultipleChoice>
 
@@ -326,6 +364,18 @@ Panda Industries capitalized \$720,000 of costs to develop a reporting system fo
   > This takes a full year of amortization. The system became ready for use on April 1, so Year 1 has only nine months.
 
 Internal-use software is amortized from the date it is ready for its intended use, meaning all substantial testing is done, even if it is placed in service later. Annual straight-line amortization is \$720,000 ÷ 6 = \$120,000, and Year 1 includes nine months: \$120,000 × 9/12 = \$90,000.
+
+```drawing
+id: FIG-BAR-01173
+# Amortization does not wait for the office move
+text: A timeline. A period: Nine months: $90,000. January 1. April 1: Ready for use. October 1: In service. December 31.
+timeline 0..12
+- span green 3..12 Nine months: $90,000
+- 0 w=340 January 1
+- 3 w=340 April 1 ;; __Ready for use__
+- 9 w=340 October 1 ;; In service
+- 12 w=340 December 31
+```
 
 </MultipleChoice>
 
@@ -368,6 +418,19 @@ Panda Industries is building a production system for its own use. Its scheduling
   > This takes a full year of amortization. The module could not be used until the module it depends on was ready on September 1.
 
 A module that works on its own is amortized from the date it is ready for its intended use. A module whose functionality depends entirely on other modules is amortized only once it and those modules are all ready. The scheduling module cannot run without the plant monitoring module, so its amortization begins on September 1: \$240,000 ÷ 4 = \$60,000 a year, times 4/12, or \$20,000 for Year 1. The planned in-service date does not matter.
+
+```drawing
+id: FIG-BAR-01174
+# The scheduling module has to wait for its data
+text: A timeline. A period: Ready, but waiting. A period: $20,000. January 1. May 1: Scheduling is ready. September 1: Monitoring is ready. December 31.
+timeline 0..12
+- span gray 4..8 Ready, but waiting
+- span green 8..12 $20,000
+- 0 w=340 January 1
+- 4 w=340 May 1 ;; Scheduling is ready
+- 8 w=340 September 1 ;; __Monitoring is ready__
+- 12 w=340 December 31
+```
 
 </MultipleChoice>
 
@@ -425,6 +488,24 @@ What total impairment and abandonment loss should Bear recognize for Year 3?
 
 Internal-use software in service is tested under ASC 360: first recoverability, comparing the carrying amount with undiscounted cash flows, then a loss measured as carrying amount less fair value. The customer relationship system's \$650,000 of cash flows recovers its \$600,000 carrying amount, so it is not impaired. The warehouse system's \$150,000 does not recover \$200,000, so the loss is \$200,000 - \$130,000 = \$70,000. The abandoned project is written off in full. The total is \$70,000 + \$250,000 = \$320,000.
 
+```drawing
+id: FIG-BAR-01175
+# Undiscounted cash flows decide who takes a loss
+text: A table. Customer system, Carrying amount: $600; Cash flows: $650; Fair value: $480; Loss: None. Warehouse system, Carrying amount: 200; Cash flows: 150; Fair value: 130; Loss: $70. Project stopped, Carrying amount: 250; Loss: 250. Total, Loss: $320.
+table In thousands | Carrying amount | Cash flows | Fair value | Loss
+- Customer system | $600 | __$650__ | $480 | None
+- Warehouse system | 200 | 150 | 130 | $70
+- Project stopped | 250 | | | 250
+- (total) Total | | | | $320
+[phone]
+table In thousands | Cost left | Cash flows | Loss
+- Customers | $600 | __$650__ | None
+- Warehouse | 200 | 150 | $70
+- Stopped | 250 | | 250
+- (total) Total | | | $320
+small The warehouse system's fair value is $130,000.
+```
+
 </MultipleChoice>
 
 ### Marketing Software Built for Internal Use {/* #marketing-software-built-for-internal-use */}
@@ -458,6 +539,15 @@ Panda Industries developed a logistics system for its own use, with no plan to m
   > This reports the net proceeds as revenue, as for software developed to be sold. Proceeds from licensing internal-use software first reduce its carrying amount to zero.
 
 When a company decides to market internal-use software only after development is complete, the license proceeds, net of direct incremental marketing costs, are applied against the software's carrying amount, and no profit is recognized until net proceeds and amortization have reduced the carrying amount to zero. After Year 3 amortization, the carrying amount is \$600,000 - \$150,000 = \$450,000. Net proceeds of \$520,000 - \$40,000 = \$480,000 reduce it to zero and leave \$30,000 of revenue.
+
+```drawing
+id: FIG-BAR-01176
+# Nothing is revenue until the software's cost is covered
+text: A bar. Net proceeds from the licenses: $480,000: $450,000 (takes the carrying amount to zero) and $30,000 (revenue).
+stack max=480000 Net proceeds from the licenses: $480,000
+- gray 450000 $450,000 ;; Takes the carrying amount to zero
+- green 30000 $30,000 ;; Revenue
+```
 
 </MultipleChoice>
 
@@ -515,6 +605,18 @@ What amount should Grizzly capitalize as software development costs?
 
 Under ASC 985-20, technological feasibility is established by a completed detailed program design or, if the company does not use one, a working model. Grizzly uses a detailed program design, so feasibility came on May 31. Costs from then until general release on December 1 are capitalized: \$300,000 + \$120,000 = \$420,000. The \$150,000 of planning and design work before May 31 is research and development expense, and customer support after release is expensed.
 
+```drawing
+id: FIG-BAR-01177
+# The detailed design comes first, so May starts the clock
+text: A timeline. A period: Research and development. A period: Capitalized: $420,000. May 31: Detailed design. September 30: Working model. December 1: Release.
+timeline 0..12
+- span gray 0..5 Research and development
+- span green 5..11 Capitalized: $420,000
+- 5 w=400 May 31 ;; __Detailed design__
+- 9 w=340 September 30 ;; Working model
+- 11 ^ w=340 December 1 ;; Release
+```
+
 </MultipleChoice>
 
 #### Purchased Software to Be Sold {/* #purchased-software-to-be-sold */}
@@ -547,6 +649,16 @@ What amount of these purchases should Grizzly capitalize?
   > The reporting component, which had reached technological feasibility when bought, and the testing tool, which has an alternative future use: \$200,000 + \$90,000.
 
 Purchased software to be sold that has no alternative future use is accounted for like internally developed software: capitalized if technological feasibility has been established at purchase, and research and development expense if it has not. Purchased software with an alternative future use is capitalized and accounted for according to its use. Grizzly capitalizes the component and the testing tool, \$200,000 + \$90,000 = \$290,000, and charges the \$150,000 prototype to research and development expense.
+
+```drawing
+id: FIG-BAR-01178
+# Only the unfinished prototype is an expense
+text: Questions in order. Could it serve other future uses? If yes: Asset: tool, $90,000. Is it technologically feasible? If no: Expense: prototype, $150,000. At the end: Asset: component, $200,000.
+fork
+- Could it serve other future uses? | Yes > Asset: tool, $90,000
+- Is it technologically feasible? | No > __Expense: prototype, $150,000__
+- (end) Asset: component, $200,000
+```
 
 </MultipleChoice>
 
@@ -693,6 +805,21 @@ Polar Inc. develops software to sell. It capitalized \$900,000 of costs incurred
 
 In Year 1, the revenue-based amount, \$900,000 × (\$1,200,000 ÷ \$3,000,000) = \$360,000, exceeds the straight-line \$225,000, so amortization is \$360,000 and \$540,000 remains. In Year 2, the revenue-based amount is \$540,000 × 20% = \$108,000, because \$360,000 is 20% of the \$1,800,000 still expected. The straight-line amount is \$540,000 ÷ 3 = \$180,000. The straight-line amount is a floor, so Year 2 amortization is \$180,000, leaving \$360,000 to amortize over Years 3 and 4.
 
+```drawing
+id: FIG-BAR-01179
+# Straight-line takes over when revenue falls
+text: Columns. Year 1: $360,000 (Revenue-based), $225,000 (Straight-line). Year 2: $108,000 (Revenue-based), $180,000 (Straight-line).
+columns h=340 $
+- (legend) green Revenue-based
+- (legend) gray Straight-line
+- Year 1 | 360000 | 225000
+- Year 2 | 108000 | 180000
+[phone]
+table Amortization | Revenue-based | Straight-line
+- Year 1 | __$360,000__ | $225,000
+- Year 2 | 108,000 | __180,000__
+```
+
 </MultipleChoice>
 
 #### When the Revenue Estimate Changes {/* #when-the-revenue-estimate-changes */}
@@ -717,6 +844,18 @@ Kodiak Corp. capitalized \$700,000 of costs for a software product that it sells
   > This applies the Year 2 ratio to the original \$700,000 cost. The ratio is applied to the unamortized cost at the start of the year.
 
 In Year 1, the revenue-based amount, \$700,000 × (\$800,000 ÷ \$2,000,000) = \$280,000, exceeds the straight-line \$175,000, leaving \$420,000. In Year 2, the ratio uses the revised estimate: \$300,000 ÷ (\$300,000 + \$300,000) = 50%, so the revenue-based amount is \$420,000 × 50% = \$210,000. The straight-line amount is \$420,000 ÷ 3 = \$140,000. Amortization is the greater, \$210,000. The remaining \$210,000 is below the net realizable value of \$300,000 - \$40,000 = \$260,000, so no write-down is needed.
+
+```drawing
+id: FIG-BAR-01180
+# A lower forecast makes Year 2 a larger share
+text: Bars to compare. Year 2 and later, by the first estimate: $300,000, or 25% and $900,000 (years 3 and 4). By the new estimate: $300,000, or 50% and $300,000 (years 3 and 4).
+stack max=1200000 Year 2 and later, by the first estimate
+- green 300000 $300,000, or 25%
+- gray 900000 $900,000 ;; Years 3 and 4
+stack max=1200000 By the new estimate
+- green 300000 $300,000, or __50%__
+- gray 300000 $300,000 ;; Years 3 and 4
+```
 
 </MultipleChoice>
 
@@ -888,6 +1027,23 @@ What total amount should Panda capitalize as software in Year 1?
 
 The two kinds of software follow different rules. For the internal-use system, direct payroll during application development is capitalized and training is expensed: \$250,000. For the product, costs of the product masters between technological feasibility and general release are capitalized, and the masters include documentation and training materials: \$400,000 + \$50,000 = \$450,000. Training materials that are part of a product to be sold are capitalized, while training employees to use internal software is expensed. Total capitalized: \$700,000.
 
+```drawing
+id: FIG-BAR-01181
+# Each kind of software has its own start, end, and list
+text: A table. Starts, For its own use: Funding committed; To sell: Technological feasibility. Ends, For its own use: Ready for use; To sell: General release. Training, For its own use: Expense; To sell: Part of the product. Capitalized, For its own use: $250,000; To sell: $450,000.
+table | For its own use | To sell
+- Starts | Funding committed | Technological feasibility
+- Ends | Ready for use | General release
+- Training | __Expense__ | __Part of the product__
+- (total) Capitalized | $250,000 | $450,000
+[phone]
+table | Own use | To sell
+- Starts at | Funding | Feasibility
+- Ends at | Ready for use | Release
+- Training | __Expense__ | __Capitalized__
+- (total) Capitalized | $250,000 | $450,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00499">
@@ -922,6 +1078,25 @@ Polar Inc. capitalized \$1,000,000 of costs for a software product that it sells
 
 Year 1 amortization is the greater of \$1,000,000 × (\$500,000 ÷ \$1,250,000) = \$400,000 and \$1,000,000 ÷ 4 = \$250,000, leaving \$600,000. Net realizable value at December 31, Year 1, is \$500,000 - \$140,000 = \$360,000, so Polar writes off \$240,000, and \$360,000 becomes the new cost basis. In Year 2, the revenue-based amount is \$360,000 × (\$300,000 ÷ \$500,000) = \$216,000, and the straight-line amount is \$360,000 ÷ 3 = \$120,000. Amortization is the greater, \$216,000.
 
+```drawing
+id: FIG-BAR-01182
+# The write-down gives Year 2 a smaller cost to work from
+text: A running total: Cost, $1,000,000; Year 1 amortization, minus $400,000; Year 1 write-down, minus $240,000; Year 2: 60% of $360,000, minus $216,000; end of Year 2, $144,000.
+bridge h=360 $
+- (start) Cost | 1000000
+- Year 1 // amortization | -400000
+- Year 1 // write-down | -240000
+- Year 2: 60% of // $360,000 | -216000
+- (total) End of // Year 2 | 144000
+[phone]
+table | Amount
+- Cost | $1,000,000
+- Year 1 amortization | (400,000)
+- Year 1 write-down | (240,000)
+- Year 2: 60% of $360,000 | (216,000)
+- (total) End of Year 2 | $144,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00501">
@@ -947,5 +1122,20 @@ What amount of these costs should Bear include in cost of sales for Year 2?
   > This adds the coding before technological feasibility. Those costs are research and development expense, not cost of sales.
 
 Amortization of capitalized software to be sold is charged to cost of sales, and duplication and packaging costs are inventory costs that become cost of sales when the units are sold: 3,000 × \$10 = \$30,000. Cost of sales includes \$120,000 + \$30,000 = \$150,000. The internal-use system's amortization is an administrative expense, and the coding before technological feasibility is research and development expense.
+
+```drawing
+id: FIG-BAR-01183
+# Only what has been sold reaches cost of sales
+text: Cost of sales: The product's amortization, $120,000; 3,000 copies, $30,000. Inventory: 1,000 copies, $10,000. Other expenses: Staff system, $45,000; New coding, $80,000.
+buckets
+- Cost of sales
+  - The product's // amortization, $120,000
+  - 3,000 copies, $30,000
+- Inventory
+  - 1,000 copies, $10,000
+- Other expenses
+  - Staff system, $45,000
+  - New coding, $80,000
+```
 
 </MultipleChoice>

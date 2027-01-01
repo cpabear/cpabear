@@ -52,6 +52,17 @@ Honeycomb & Hollow LLP is planning its audit of Panda Industries, a nonissuer. I
 
 Under AICPA auditing standards, tests of operating effectiveness are required in two situations: when the auditor's risk assessment assumes that controls operate effectively (the auditor plans to rely on them), and when substantive procedures alone cannot provide sufficient appropriate evidence at the assertion level. An integrated audit of an issuer adds a third. Otherwise testing controls is a choice, and a substantive approach with control risk at the maximum is acceptable.
 
+```drawing
+id: FIG-AUD-01041
+# Three reasons to test a control, and Panda has the second
+text: Questions in order. Does the auditor plan to rely on it? If yes: Test it. Can substantive tests alone give enough evidence? If no: Test it, Panda's online sales. Is it an integrated audit? If yes: Test it. At the end: Testing is a choice.
+fork
+- Does the auditor plan to rely on it? | Yes > Test it
+- Can substantive tests alone give enough evidence? | No > __Test it__ ;; Panda's online sales
+- Is it an integrated audit? | Yes > Test it
+- (end) Testing is a choice
+```
+
 </MultipleChoice>
 
 ---
@@ -191,6 +202,19 @@ Each week, the credit manager of Kodiak Partners reviews a system report of cust
 
 A review control works only if the reviewer acts on what the review finds. Initials show that the credit manager looked at a report, not that the customers over their limits were stopped, and inquiry alone is not sufficient. So the auditor selects a sample of weekly reports and, for customers listed on them, checks that holds were placed and kept until the balances came down. Because the credit manager works from a system report, the auditor also determines whether it needs evidence that the report lists every customer over its limit, an indirect control. Confirming balances is a substantive test of existence, not a test of the review.
 
+```drawing
+id: FIG-AUD-01042
+# The initials come before the part that matters
+text: A timeline. Report: Lists customers over their limits. Initials: The manager has seen it. Holds: New orders are blocked. Payment: The hold comes off. A period: Shown by initials. A period: Shown by the holds.
+timeline 0..3 pad=90
+- 0 w=300 Report ;; Lists customers over their limits
+- 1 w=300 Initials ;; The manager has seen it
+- 2 w=300 Holds ;; New orders are blocked
+- 3 w=300 Payment ;; The hold comes off
+- span gray 0..1 Shown by initials
+- span green 1..3 Shown by the holds
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00492">
@@ -207,6 +231,15 @@ Each quarter, the CFO of Polar Inc. investigates any change of more than \$3,000
   > Detective and preventive controls can both address a risk of material misstatement. The problem with this review is its precision, not its type.
 
 Testing a review control asks two questions: did it operate as designed, and is it precise enough to detect a misstatement that could be material? The CFO followed the procedure, but the threshold for investigating is \$3,000,000, twice the \$1,500,000 materiality, so a misstatement of \$2,500,000 in a region could pass without investigation. The review cannot be relied on to address the risk that revenue is materially misstated. The auditor designs substantive procedures for revenue without that reliance and evaluates the imprecise design as a possible control deficiency.
+
+```drawing
+id: FIG-AUD-01043
+# Half of what the CFO lets go is above materiality
+text: A bar. Changes the CFO does not investigate: up to $3,000,000: $1,500,000 (up to materiality) and $1,500,000 (material, and missed).
+stack max=3000000 Changes the CFO does not investigate: up to $3,000,000
+- gray 1500000 $1,500,000 ;; Up to materiality
+- green 1500000 $1,500,000 ;; __=yellow Material, and missed__
+```
 
 </MultipleChoice>
 
@@ -331,6 +364,19 @@ Each month, the finance director of Cub Entertainment compares the total expense
 
 Precision is how small a misstatement a review would catch. It depends on more than the threshold: a review is generally more precise when its purpose is to find misstatements, when it compares amounts in detail instead of in total, when it is done consistently, when it relates directly to the assertion, and when the amounts are predictable enough to compare with a budget. Comparing by theater and account keeps errors in opposite directions from canceling out in the total. A second signature adds nothing to precision, and a higher threshold or an occasional comparison reduces it.
 
+```drawing
+id: FIG-AUD-01044
+# Two errors can hide in one total
+text: A table. Against budget, One theater: Too high; Another theater: Too low; All 15 together: No difference.
+table Expenses | One theater | Another theater | All 15 together
+- Against budget | Too high | Too low | __=yellow No difference__
+[phone]
+table Expenses | Against budget
+- One theater | Too high
+- Another theater | Too low
+- (total) All 15 together | __=yellow No difference__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02003">
@@ -347,6 +393,18 @@ Each month, the controller of Panda Industries investigates any expense that dif
   > The error adds up to 12 × \$24,000 = \$288,000, more than materiality of \$250,000, and no single month's difference reaches the \$30,000 that triggers an investigation.
 
 The auditor asks whether a review's criteria would catch misstatements that are material in combination, not only one at a time. Each month's error of \$24,000 is under the \$30,000 threshold, so the controller never investigates it, but over the year it grows to 12 × \$24,000 = \$288,000, which is more than materiality of \$250,000. A comparison of the year to date with budget would show \$48,000 by the end of the second month and trigger an investigation. As it is, the auditor does not rely on the review for this risk and evaluates the gap as a possible control deficiency.
+
+```drawing
+id: FIG-AUD-01045
+# Small enough every month, and too large over the year
+text: Bars to compare. One month's error, under the $30,000 threshold: $24,000. Materiality: $250,000. The year's error, never investigated: $288,000.
+stack max=288000 One month's error, under the $30,000 threshold
+- gray 24000 $24,000
+stack max=288000 Materiality
+- gray 250000 $250,000
+stack max=288000 The year's error, never investigated
+- green 288000 __$288,000__
+```
 
 </MultipleChoice>
 
@@ -407,6 +465,16 @@ Each quarter, the CFO of Polar Inc. compares recorded revenue by region with a f
 
 A review compares two sides, and the auditor considers whether each is reliable. The forecast is the CFO's expectation, and it can reveal an error in revenue only if it comes from somewhere other than the recorded amounts. When the sales staff revise it to match the books, the two sides agree even if a region's revenue is overstated by \$500,000, and nothing reaches the \$200,000 threshold. The auditor should find out who can change the forecast, when, and on what basis before relying on the review.
 
+```drawing
+id: FIG-AUD-01046
+# A forecast copied from the books agrees with any error
+text: Bars to compare. Forecast left alone, revenue $500,000 too high: $500,000 difference (over $200,000, so the CFO investigates). Forecast revised to match the books: $0 difference (nothing to investigate).
+stack max=500000 Forecast left alone, revenue $500,000 too high
+- green 500000 $500,000 difference ;; Over $200,000, so the CFO investigates
+stack max=500000 Forecast revised to match the books
+- (hatch) 500000 $0 difference ;; __=yellow Nothing to investigate__
+```
+
 </MultipleChoice>
 
 #### Following a Difference to Its End {/* #following-a-difference-to-its-end */}
@@ -445,6 +513,16 @@ The auditor of Bear Co. repeats the controller's monthly expense review for four
 
 The auditor repeats the comparison to make its own list of differences that should have been investigated, then follows each one to its end. A difference is resolved when an error is corrected (7) or when evidence supports an explanation (2). It is a deviation when nobody investigated it (2) or when it was given a label that nothing supports (1), so there are 2 + 1 = 3 deviations. Had the auditor started from the controller's own list, it would have missed the two that were never investigated. The auditor then finds out why the three occurred and whether the review can still be relied on.
 
+```drawing
+id: FIG-AUD-01047
+# Three differences were never really settled
+text: A bar. 12 differences over the threshold: 7 (corrected), 2 (supported) and 3 deviations (1 unsupported, 2 ignored).
+stack max=12 12 differences over the threshold
+- gray 7 7 ;; Corrected
+- gray 2 2 ;; Supported
+- green 3 __3 deviations__ ;; 1 unsupported, 2 ignored
+```
+
 </MultipleChoice>
 
 ---
@@ -480,6 +558,15 @@ The auditor of Grizzly Inc. plans to rely on a manager's approval of credit memo
   > The sample deviation rate is 4 ÷ 50 = 8%, above the 6% tolerable rate, so the control cannot be relied on as planned. Control risk goes up and substantive testing expands.
 
 The auditor compares the sample deviation rate with the tolerable rate set during planning, considering sampling risk. Here 4 ÷ 50 = 8%, which already exceeds 6%, so the control cannot be relied on as planned, however small or correctly recorded the memos were. Control risk for the related assertions is assessed higher, substantive procedures are expanded, and the deviations are evaluated as a possible control deficiency after the auditor determines their nature and cause.
+
+```drawing
+id: FIG-AUD-01048
+# The rate decides, however small the memos were
+text: Columns. Tolerable rate: 6%. Sample: 4 of 50: 8%.
+columns h=300 max=8
+- gray Tolerable rate | 6%
+- green Sample: // 4 of 50 | 8%
+```
 
 </MultipleChoice>
 
@@ -588,6 +675,21 @@ In an audit of financial statements alone, the auditor of Grizzly Inc., a noniss
 
 When controls are tested at an interim date, AICPA auditing standards require evidence about significant changes afterward and a decision about what additional evidence is needed for the remaining period. The auditor can get that evidence by extending its tests of the approvals into the fourth quarter, by testing the company's monitoring of them, or both. Either way, the evidence has to concern the control and has to come from October through December. A larger interim sample covers the wrong months, refunds without errors do not show that anyone approved them, and inquiry alone is not enough.
 
+```drawing
+id: FIG-AUD-01049
+# The evidence has to pass two tests, and one kind does
+text: A table. More approvals, January to September, About the approvals?: Yes; From October on?: No. Fourth-quarter refunds with no errors, About the approvals?: No; From October on?: Yes. Head office's fourth-quarter check, About the approvals?: Yes; From October on?: Yes.
+table Evidence | About the approvals? | From October on?
+- More approvals, January to September | Yes | No
+- Fourth-quarter refunds with no errors | No | Yes
+- Head office's fourth-quarter check | __Yes__ | __Yes__
+[phone]
+table Evidence | Approvals? | October on?
+- More approvals to September | Yes | No
+- Refunds with no errors | No | Yes
+- Head office's check | __Yes__ | __Yes__
+```
+
 </MultipleChoice>
 
 #### When a Control Stops for a While {/* #when-a-control-stops-for-a-while */}
@@ -649,6 +751,15 @@ Cub Entertainment's automated approval of purchase orders operated effectively f
   > Inquiry alone is not sufficient evidence of operating effectiveness, and nothing is left to inspect that would support what the managers say.
 
 A test of a control supports reliance only for the time when that control operated. The phone approvals that took its place are a different control, which would need tests of its own, and because the managers kept no record, there is little that the auditor could test. So the auditor treats the four weeks as a time with no control to rely on: control risk for those purchases is at the maximum, and the auditor designs substantive procedures for them, such as vouching orders to receiving reports and invoices. The results for the other 48 weeks still support reliance for those weeks.
+
+```drawing
+id: FIG-AUD-01050
+# The control's good record ends with week 48
+text: A bar. The year's 52 weeks of purchases: 48 weeks (automated approval: rely on it) and 4 weeks (no control left to test: test the purchases).
+stack max=52 The year's 52 weeks of purchases
+- gray 48 48 weeks ;; Automated approval: rely on it
+- green 4 4 weeks ;; No control left to test: __test the purchases__
+```
 
 </MultipleChoice>
 
@@ -733,6 +844,16 @@ Honeycomb & Hollow LLP found four controls of Bear Co., a nonissuer, effective i
 
 Under AICPA auditing standards, the auditor may use evidence about operating effectiveness from a prior audit if inquiry combined with observation or inspection shows that the control has not changed. Unchanged controls must still be tested at least once in every third audit, and some controls should be tested in each audit. Controls that mitigate a significant risk must be tested in the current period. In an issuer audit, PCAOB standards have no rotation: the auditor obtains evidence each year about the controls it relies on.
 
+```drawing
+id: FIG-AUD-01051
+# A significant risk uses up last year's evidence
+text: Questions in order. Does it address a significant risk? If yes: Test it again, The bill-and-hold review. Has it changed since Year 2? If yes: Test it again. At the end: Year 2's evidence can serve.
+fork
+- Does it address a significant risk? | Yes > __Test it again__ ;; The bill-and-hold review
+- Has it changed since Year 2? | Yes > Test it again
+- (end) Year 2's evidence can serve
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00497">
@@ -749,6 +870,20 @@ Honeycomb & Hollow LLP found a control of Polar Inc., a nonissuer, effective in 
   > This allows three audits without testing. After the Year 1 test, an unchanged control may go untested for only the next two audits.
 
 Under AICPA auditing standards, the auditor may use evidence from a prior audit about an unchanged control that does not address a significant risk, after confirming through inquiry combined with observation or inspection that it has not changed. Such a control must still be tested at least once in every third audit, so a test in Year 1 can support the Year 2 and Year 3 audits, and the next test comes no later than Year 4. The auditor should also test some controls in each audit, so that the testing of all relied-on controls does not fall in a single year.
+
+```drawing
+id: FIG-AUD-01052
+# One test can carry two more audits, and no further
+text: A timeline. A period: Test. A period: Confirm that nothing has changed. A period: Test again.
+timeline 0..4 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- year gray 2..3 Year 3
+- year gray 3..4 Year 4
+- span green 0..1 Test
+- span gray 1..3 Confirm that nothing has changed
+- span green 3..4 Test again
+```
 
 </MultipleChoice>
 
@@ -867,6 +1002,25 @@ Which controls must the auditor test in Year 4?
 
 Under AICPA auditing standards, three rules decide which controls the auditor of a nonissuer must test this year: those that address a significant risk (A), those that have changed since they were last tested (C), and those that would otherwise go more than two audits without a test (B). For D and E, the auditor may use the earlier evidence after inquiry combined with observation or inspection confirms that they have not changed, and it documents that conclusion. D must be tested no later than Year 5 and E no later than Year 6. Testing A, B, and C also meets the rule that some controls be tested in every audit.
 
+```drawing
+id: FIG-AUD-01053
+# Three controls are due in Year 4, each for its own reason
+text: A table. A, Year 3: Tested; Year 4: Test: significant risk. B, Year 1: Tested; Year 4: Test: third audit since. C, Year 3: Tested; Year 4: Test: it changed. D, Year 2: Tested; Year 4: Due by Year 5. E, Year 3: Tested; Year 4: Due by Year 6.
+table | Year 1 | Year 2 | Year 3 | Year 4
+- A | | | Tested | __Test: significant risk__
+- B | Tested | | | __Test: third audit since__
+- C | | | Tested | __Test: it changed__
+- D | | Tested | | Due by Year 5
+- E | | | Tested | Due by Year 6
+[phone]
+table | Last tested | In Year 4
+- A | Year 3 | __Test__: significant risk
+- B | Year 1 | __Test__: third audit since
+- C | Year 3 | __Test__: it changed
+- D | Year 2 | Due by Year 5
+- E | Year 3 | Due by Year 6
+```
+
 </MultipleChoice>
 
 #### Last Year's Evidence Under PCAOB Standards {/* #last-years-evidence-under-pcaob-standards */}
@@ -891,6 +1045,19 @@ In the Year 1 integrated audit of Sloth Security, an issuer, the auditor tested 
   > Each control gets current evidence, what the auditor learned in Year 1 supports testing fewer items, and the new dates keep the tests from becoming predictable.
 
 Under PCAOB standards, the auditor obtains evidence every year about the controls it relies on. What it learned in prior audits affects how much evidence it needs this year, not whether it needs any. After a clean Year 1 with no changes, smaller samples may be enough. In an integrated audit, the auditor also varies the nature, timing, and extent of its tests from year to year to keep them unpredictable, for example by testing at a different interim date or changing the number of items. Using last year's evidence for an unchanged control, and taking turns over three years, are allowed only under AICPA standards.
+
+```drawing
+id: FIG-AUD-01054
+# What a clean Year 1 buys the auditor in Year 2
+text: A table. New tests each year?, Nonissuer, AICPA: No, by the third audit; Issuer, PCAOB: Yes. A clean Year 1 allows, Nonissuer, AICPA: Skipping a test; Issuer, PCAOB: Smaller samples.
+table | Nonissuer, AICPA | Issuer, PCAOB
+- New tests each year? | No, by the third audit | __Yes__
+- A clean Year 1 allows | Skipping a test | Smaller samples
+[phone]
+table | AICPA | PCAOB
+- Tests each year? | No | __Yes__
+- A clean Year 1 allows | Skipping a test | Smaller samples
+```
 
 </MultipleChoice>
 
@@ -918,6 +1085,17 @@ At Sloth Security, an issuer, the ERP system's IT general controls are effective
   > The match is automated, the ERP system's IT general controls were tested in Year 2 and found effective, and the log shows no change since the Year 1 baseline, so benchmarking applies.
 
 Under PCAOB standards, the auditor obtains evidence each year about the controls it relies on. For an automated control, benchmarking lets that evidence come from current tests of the IT general controls over program changes, access, and computer operations, plus verification that the program has not changed since the auditor last tested the control. All three conditions hold only for the three-way match: it is automated, the ERP system's IT general controls are effective, and its program is unchanged. The credit check has changed, the billing system's change controls are deficient, and the review is manual, so the auditor must test each of those three controls in Year 2.
+
+```drawing
+id: FIG-AUD-01055
+# Only the three-way match meets all three conditions
+text: Questions in order. Is the control automated? If no: The manual review. Do its system's change controls work? If no: The billing system's control. Is its program unchanged? If no: The credit check. At the end: The three-way match.
+fork
+- Is the control automated? | No > The manual review
+- Do its system's change controls work? | No > The billing system's control
+- Is its program unchanged? | No > The credit check
+- (end) The three-way match
+```
 
 </MultipleChoice>
 
@@ -971,6 +1149,16 @@ On July 1, Year 1, Grizzly Inc. replaced a manager's manual approval of purchase
   > A written representation is not evidence that a control operated. The manual approval must be tested like any other control the auditor relies on.
 
 When a control changes during the year, the old and new versions are different controls, and each is tested for the time it operated. Grizzly's workflow, tested along with its IT general controls, supports reliance from July 1 through year-end. For January through June, the auditor must test the manual approval, for example by inspecting a sample of purchase orders from those months for the manager's approval. Had the auditor chosen not to, control risk for purchases in the first half would be at the maximum, and substantive procedures would be designed accordingly.
+
+```drawing
+id: FIG-AUD-01056
+# Two controls shared the year, and one is still untested
+text: A timeline. July 1: The workflow starts. A period: Manager's approval: not tested. A period: Workflow: effective.
+timeline 0..12 pad=60
+- 6 w=340 July 1 ;; The workflow starts
+- span gray 0..6 Manager's approval: __=yellow not tested__
+- span green 6..12 Workflow: effective
+```
 
 </MultipleChoice>
 
@@ -1048,6 +1236,21 @@ Of 50 sales invoices in a dual-purpose test at Panda Industries, four lack evide
 
 A dual-purpose test uses one sample for two objectives, and the results are evaluated separately. The control deviations are the invoices without credit approval, 4 of 50, or 8%, which the auditor compares with the tolerable rate. The two pricing errors are monetary misstatements, evaluated in the test of details. One can occur without the other, as the approved but mispriced invoice shows.
 
+```drawing
+id: FIG-AUD-01057
+# One sample, and two different questions
+text: A table. Right price, Credit approved: 45; No approval: 3; Total: 48. Wrong price, Credit approved: 1; No approval: 1; Total: 2. Total, Credit approved: 46; No approval: 4; Total: 50.
+table 50 invoices | Credit approved | No approval | Total
+- Right price | 45 | 3 | 48
+- Wrong price | 1 | 1 | 2
+- (total) Total | 46 | __4__ | 50
+[phone]
+table Price | Approved | Not approved
+- Right | 45 | 3
+- Wrong | 1 | 1
+- (total) 50 invoices | 46 | __4__
+```
+
 </MultipleChoice>
 
 ---
@@ -1101,6 +1304,17 @@ Kodiak Partners' purchasing manager, or a designated backup during absences, mus
 
 A deviation is a failure to perform the control as designed, and the auditor looks at when and by whom the control was applied, not only whether it was. An approval given after the goods were ordered cannot prevent an unauthorized purchase, and a buyer without authority cannot give the approval the control requires. Approvals by the designated backup and in the purchasing system are allowed by Kodiak's policy, so they are not deviations. The sample deviation rate is 3 ÷ 50 = 6%, above the 5% tolerable rate, so the auditor cannot rely on the control as planned and evaluates the deviations as a possible control deficiency.
 
+```drawing
+id: FIG-AUD-01058
+# Late or unauthorized approvals count as none
+text: Questions in order. Was it approved before ordering? If no: 2 deviations. Did the manager or the backup approve it? If no: 1 deviation. At the end: The other 47 follow the policy. 3 deviations in 50 orders make 6%.
+fork
+- Was it approved before ordering? | No > 2 deviations
+- Did the manager or the backup approve it? | No > 1 deviation
+- (end) The other 47 follow the policy
+small 3 deviations in 50 orders make 6%.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00505">
@@ -1151,5 +1365,16 @@ Because of deviations in a dual-purpose test of 60 purchase vouchers at Polar In
   > This ignores the 60 vouchers already tested for details. They remain valid evidence for the test of details and count toward the 90 needed.
 
 A dual-purpose sample must be large enough for both objectives, so the auditor selected 60 vouchers, the size the control test needed, and performed the test of details on all 60. The two tests are evaluated separately. Because the control test found too many deviations, the auditor reconsiders whether the planned substantive testing is still enough: with control risk at the maximum, the test of details needs 90 vouchers. The 60 already tested count toward that, so the auditor selects 90 - 60 = 30 more from the same population.
+
+```drawing
+id: FIG-AUD-01059
+# The 60 vouchers already tested still count
+text: Bars to compare. Needed at low control risk: 40 vouchers. Needed with control risk at the maximum: 90: 60 (already tested) and 30 more.
+stack max=90 Needed at low control risk
+- gray 40 40 vouchers
+stack max=90 Needed with control risk at the maximum: 90
+- gray 60 60 ;; Already tested
+- green 30 __30 more__
+```
 
 </MultipleChoice>

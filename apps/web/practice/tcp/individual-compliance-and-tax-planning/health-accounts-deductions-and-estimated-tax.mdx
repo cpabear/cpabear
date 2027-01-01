@@ -162,6 +162,25 @@ In 2026, Alex, who files as single and itemizes, has AGI of \$80,000. A flood in
 
 Personal casualty losses are deductible only when they come from a federally declared disaster (or, starting in 2026, a state-declared disaster). The flood loss is the \$25,000 decline in value, which is less than Alex's basis, minus the \$10,000 insurance recovery: \$15,000. After the \$100 floor, \$14,900 remains, and only the part above 10% of AGI (\$8,000) is deductible: \$6,900. The car accident was not part of a declared disaster, so that loss is not deductible.
 
+```drawing
+id: FIG-TCP-00858
+# Three cuts come off the flood loss
+text: A running total: Drop in value, $25,000; insurance, minus $10,000; floor, minus $100; 10% of AGI, minus $8,000; deducted, $6,900.
+bridge h=360 $
+- (start) Drop in // value | 25000
+- Insurance | -10000
+- Floor | -100
+- 10% of AGI | -8000
+- (total) Deducted | 6900
+[phone]
+table | Amount
+- Drop in value | $25,000
+- Insurance | (10,000)
+- Floor | (100)
+- 10% of AGI | (8,000)
+- (total) Deducted | $6,900
+```
+
 </MultipleChoice>
 
 ## Standard Deduction or Itemize: Bunching {/* #standard-deduction-or-itemize-bunching */}
@@ -225,6 +244,18 @@ Blake, who itemizes, has no withholding. Blake's required annual payment for 202
 
 For the first installment, annualized income is \$15,000 × 4 = \$60,000, the tax on it is \$12,000, and 22.5% × \$12,000 = \$2,700, less than the \$12,000 regular installment. For the second, annualized income is \$30,000 × 2.4 = \$72,000, the tax on it is \$14,400, and 45% × \$14,400 = \$6,480, less the \$2,700 already required, is \$3,780. The regular June installment is \$12,000 plus the \$9,300 not required in April, \$21,300, so the lesser annualized amount, \$3,780, is required. Once Blake's income catches up, the amounts not yet paid come due in a later installment.
 
+```drawing
+id: FIG-TCP-00859
+# In June, Blake pays only the rest of the annualized amount
+text: Bars to compare. Regular amount due June 15: $21,300: $12,000 (June's own) and $9,300 (put off from April). Annualized, April and June together: $6,480: $2,700 (April) and $3,780 (June).
+stack max=21300 Regular amount due June 15: $21,300
+- gray 12000 $12,000 ;; June's own
+- (hatch) 9300 $9,300 ;; Put off from April
+stack max=21300 Annualized, April and June together: $6,480
+- gray 2700 $2,700 ;; April
+- green 3780 $3,780 ;; June
+```
+
 </MultipleChoice>
 
 ## Charitable Contributions of Noncash Property {/* #charitable-contributions-of-noncash-property */}
@@ -255,6 +286,25 @@ Taylor's AGI is \$500,000, so none of the gifts would reach a percentage limit, 
 
 Each asset's deduction depends on its type. Long-term capital gain stock given to a public charity is deductible at fair market value, so the Grizzly Inc. stock gives \$30,000, and its \$21,000 of appreciation is never taxed. The Polar Inc. stock has been held only 10 months, so it is ordinary income property, deductible at its \$26,000 basis. The sculpture is tangible personal property the charity will sell, so it is also limited to basis, \$28,000. The Kodiak Corp. stock is worth less than its basis, so it is deductible at its \$29,000 value; Taylor would do better to sell it and give the cash. The 0.5% floor reduces every option by the same amount, so it does not change the choice.
 
+```drawing
+id: FIG-TCP-00860
+# The $40,000 sculpture gives less than the $30,000 stock
+text: Columns. Polar stock: $26,000 (Deductible), $8,000 (Value that does not count). Kodiak stock: $29,000 (Deductible). Sculpture: $28,000 (Deductible), $12,000 (Value that does not count). Grizzly stock: $30,000 (Deductible).
+columns h=360 $ stacked
+- (legend) green Deductible
+- (legend) gray Value that does not count
+- Polar // stock | 26000 | 8000
+- Kodiak // stock | 29000
+- Sculpture | 28000 | 12000
+- Grizzly // stock | 30000
+[phone]
+table | Value | Deductible
+- Polar stock | $34,000 | $26,000
+- Kodiak stock | 29,000 | 29,000
+- Sculpture | 40,000 | 28,000
+- Grizzly stock | 30,000 | __$30,000__
+```
+
 </MultipleChoice>
 
 ## Bargain Sales to Charity {/* #bargain-sales-to-charity */}
@@ -275,6 +325,17 @@ In 2026, Jordan gives land that Jordan has held for 8 years to a public charity.
   > This is the land's entire appreciation. Jordan is taxed only on the part treated as sold; the appreciation in the part given away is never taxed.
 
 When the charity takes over the \$50,000 mortgage, Jordan is relieved of the debt, which is an amount realized, so the transfer is a bargain sale: \$50,000 sold and \$150,000 given. Basis is split in proportion, so \$40,000 × \$50,000 ÷ \$200,000 = \$10,000 goes to the sale, and Jordan recognizes \$50,000 - \$10,000 = \$40,000 of long-term capital gain. The \$150,000 gift part is long-term capital gain property, deductible at fair market value within the 30% of AGI limit and subject to the 0.5% floor.
+
+```drawing
+id: FIG-TCP-00861
+# Handing over a mortgage counts as a sale
+text: A bar. Land worth $200,000: $150,000 (the gift), $40,000 (taxable gain) and $10,000 (basis). The sale is the $50,000 mortgage that the charity takes over.
+stack max=200000 Land worth $200,000
+- (hatch) 150000 $150,000 ;; The gift
+- green 40000 $40,000 ;; Taxable gain
+- gray 10000 $10,000 ;; Basis
+small The sale is the $50,000 mortgage that the charity takes over.
+```
 
 </MultipleChoice>
 

@@ -44,6 +44,19 @@ On April 1, 2026, Bear Co. sells investment land with a basis of \$130,000 to Cu
 
 The recomputed corresponding item is the amount B would have reported if S and B were divisions of one corporation, so that B had S's basis: \$235,000 - \$130,000 = \$105,000. Cub Supply's actual corresponding item is \$235,000 - \$165,000 = \$70,000. Bear Co. takes the \$35,000 difference into account in 2027, so the group's total gain, \$70,000 + \$35,000 = \$105,000, equals the recomputed corresponding item.
 
+```drawing
+id: FIG-TCP-00534
+# As one corporation, the gain would be $105,000
+text: Bars to compare. What each member reports: $130,000 (Bear Co.'s basis), $35,000 (Bear Co.) and $70,000 (Cub Supply). The recomputed item: $130,000 (the same basis) and $105,000 (one gain).
+stack max=235000 What each member reports
+- gray 130000 $130,000 ;; Bear Co.'s basis
+- dark 35000 $35,000 ;; Bear Co.
+- green 70000 $70,000 ;; Cub Supply
+stack max=235000 The recomputed item
+- gray 130000 $130,000 ;; The same basis
+- green 105000 $105,000 ;; One gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00967">
@@ -60,6 +73,18 @@ Kodiak Realty Inc. buys investment land for \$300,000 on February 1, 2026, and s
   > Treated as one corporation, the group held the land from February 1, 2026, to May 1, 2027, more than a year, and as an investment, so both gains are long-term.
 
 Character and holding period are set as if Kodiak Realty and Bear Co. were divisions of one corporation. Kodiak Realty held the land for seven months and Bear Co. for eight, but added together the land was held for fifteen months. Neither member is a dealer, so the land is a capital asset. Kodiak Realty's \$40,000 gain, deferred in 2026, is taken into account in 2027 when Bear Co. sells outside the group, and both it and Bear Co.'s \$25,000 gain are long-term capital gain: \$65,000 in all, the same as \$365,000 - \$300,000 for a single corporation.
+
+```drawing
+id: FIG-TCP-00535
+# Added together, the land was held for 15 months
+text: A timeline. A period: Kodiak Realty: 7 months. A period: Bear Co.: 8 months. February 1, 2026. September 1, 2026. May 1, 2027: Sold to an outsider.
+timeline 0..15
+- span gray 0..7 Kodiak Realty: 7 months
+- span green 7..15 Bear Co.: 8 months
+- 0 w=400 February 1, 2026
+- 7 w=400 September 1, 2026
+- 15 w=400 May 1, 2027 ;; Sold to an outsider
+```
 
 </MultipleChoice>
 
@@ -81,6 +106,15 @@ Grizzly Inc. sells goods at cost plus a 25% markup to Sun Bear Sporting Inc., a 
   > This makes no adjustment. Grizzly's profit on goods still in Sun Bear Sporting's inventory is deferred until Sun Bear Sporting sells them to customers.
 
 Grizzly's profit on goods Sun Bear Sporting has resold to customers stays in 2026 income; only the profit on goods still in its ending inventory is deferred. Those goods carry a price of \$90,000, which is Grizzly's cost plus 25%, so their cost to Grizzly is \$90,000 ÷ 1.25 = \$72,000 and the profit in them is \$18,000. CTI is \$750,000 - \$18,000 = \$732,000. Grizzly takes the \$18,000 into account when Sun Bear Sporting sells the goods.
+
+```drawing
+id: FIG-TCP-00536
+# The profit is a fifth of the price, not a quarter
+text: A bar. Goods on hand at year-end: $90,000: $72,000 (what they cost Grizzly) and $18,000 (25% of cost).
+stack max=90000 Goods on hand at year-end: $90,000
+- gray 72000 $72,000 ;; What they cost Grizzly
+- green 18000 $18,000 ;; 25% of cost
+```
 
 </MultipleChoice>
 
@@ -145,6 +179,21 @@ In 2026, Cub Supply Inc. pays \$30,000 of interest on a \$500,000 loan from Bear
 
 When one member lends money to another, rents it property, or performs services for it, S's income and B's deduction usually fall in the same year. Added together in CTI, they cancel, which is the single-corporation result, so no adjustment is needed. The common error is a one-sided elimination: taking out only the income or only the deduction misstates CTI by \$30,000. The \$500,000 of principal has no effect on income.
 
+```drawing
+id: FIG-TCP-00539
+# Taking out one side is the mistake
+text: A table. Bear Co.'s interest income, Left alone: $30,000; Income taken out: $0. Cub Supply's deduction, Left alone: (30,000); Income taken out: (30,000). Effect, Left alone: $0; Income taken out: ($30,000).
+table In 2026 CTI | Left alone | Income taken out
+- Bear Co.'s interest income | $30,000 | $0
+- Cub Supply's deduction | (30,000) | (30,000)
+- (total) Effect | $0 | __=yellow ($30,000)__
+[phone]
+table CTI | Left alone | One side out
+- Income | $30,000 | $0
+- Deduction | (30,000) | (30,000)
+- (total) Effect | $0 | __=yellow ($30,000)__
+```
+
 </MultipleChoice>
 
 ## Distributions of Property Between Members {/* #distributions-of-property-between-members */}
@@ -204,6 +253,16 @@ Kodiak Realty Inc., a wholly owned subsidiary of Bear Co., has a \$50,000 deferr
 
 Kodiak Realty is leaving the group while Bear Co. still holds the land, so the matching rule can no longer work, and the acceleration rule takes Kodiak Realty's \$50,000 gain into account immediately before it leaves, on the group's 2026 return. That gain is Kodiak Realty's income in the group, so the investment adjustments raise Bear Co.'s basis in the stock from \$300,000 to \$350,000 before the sale. Bear Co.'s gain on the stock is \$420,000 - \$350,000 = \$70,000. The group reports \$120,000 in all, and the \$50,000 is taxed only once.
 
+```drawing
+id: FIG-TCP-00542
+# The land's gain raises the basis, so it is taxed once
+text: A bar. Price of the stock: $420,000: $300,000 (basis at the start), $50,000 (land gain) and $70,000 (gain on stock).
+stack max=420000 Price of the stock: $420,000
+- gray 300000 $300,000 ;; Basis at the start
+- dark 50000 $50,000 ;; Land gain
+- green 70000 $70,000 ;; Gain on stock
+```
+
 </MultipleChoice>
 
 ## 2026: The Consolidation Worksheet {/* #2026-the-consolidation-worksheet */}
@@ -224,6 +283,23 @@ For 2026, the members of a consolidated group have ordinary income totaling \$50
   > The group's net §1231 loss of \$20,000 is an ordinary loss. Bear Co.'s \$40,000 capital loss has no capital gain to offset, so it is not deducted.
 
 The group nets all members' §1231 items: \$30,000 - \$50,000 is a \$20,000 net §1231 loss, which is ordinary. With no net §1231 gain, the group has no capital gain to absorb Bear Co.'s \$40,000 capital loss, and a net capital loss cannot reduce ordinary income, so it is carried to other years. CTI is \$500,000 - \$20,000 = \$480,000. The five-year lookback for net §1231 losses matters only in a year with a net §1231 gain.
+
+```drawing
+id: FIG-TCP-00543
+# A net 1231 loss is ordinary, and the capital loss waits
+text: A table. Ordinary income, Ordinary: $500,000. Net Section 1231 loss, Ordinary: (20,000). Bear Co.'s capital loss, Capital: ($40,000). In CTI, Ordinary: $480,000; Capital: None.
+table The group's 2026 | Ordinary | Capital
+- Ordinary income | $500,000 |
+- Net Section 1231 loss | (20,000) |
+- Bear Co.'s capital loss | | ($40,000)
+- (total) In CTI | $480,000 | __None__
+[phone]
+table 2026 | Ordinary | Capital
+- Income | $500,000 |
+- Net 1231 loss | (20,000) |
+- Capital loss | | ($40,000)
+- (total) In CTI | $480,000 | __None__
+```
 
 </MultipleChoice>
 
@@ -266,6 +342,25 @@ In 2026, Salmon Logistics Inc. sold investment land held since 2020 (basis \$90,
   > This leaves out Grizzly's \$25,000 capital loss. The group nets all members' capital gains and losses, so the loss offsets the land gain.
 
 When Sun Bear Sporting sells the land outside the group, it reports its own \$10,000 loss (\$150,000 - \$160,000), and Salmon Logistics takes its \$70,000 deferred gain (\$160,000 - \$90,000) into account. Both are long-term capital items, because the holding periods are added together. Netted with Grizzly's \$25,000 capital loss, they give \$35,000 of consolidated capital gain net income, and CTI is \$400,000 + \$35,000 = \$435,000. The land's net \$60,000 equals \$150,000 - \$90,000, the gain a single corporation would have had.
+
+```drawing
+id: FIG-TCP-00545
+# The old gain comes in when the land goes out
+text: A running total: Ordinary income, $400,000; Salmon's old gain, plus $70,000; Sun Bear's loss, minus $10,000; Grizzly's capital loss, minus $25,000; 2027 CTI, $435,000.
+bridge h=360 min=300000 $
+- (start) Ordinary // income | 400000
+- Salmon's // old gain | 70000
+- Sun Bear's // loss | -10000
+- Grizzly's // capital loss | -25000
+- (total) 2027 CTI | 435000
+[phone]
+table | Amount
+- Ordinary income | $400,000
+- Salmon's old gain | 70,000
+- Sun Bear's loss | (10,000)
+- Grizzly's capital loss | (25,000)
+- (total) 2027 CTI | $435,000
+```
 
 </MultipleChoice>
 

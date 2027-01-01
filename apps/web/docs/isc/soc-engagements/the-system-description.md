@@ -77,6 +77,26 @@ Bear Co. is preparing two descriptions of its payroll system for the same period
 
 The two sets of criteria overlap: both ask for the services, the procedures, the controls, CUECs, subservice organizations and the method used to present them, and, in a Type 2 description, changes during the period. Some content only a SOC 2® description requires, because it is built around service commitments and system requirements: the principal commitments and requirements (DC2), the five system components (DC3), system incidents (DC4), and criteria that are not relevant (DC8). A SOC 1® description instead covers classes of transactions, the records behind them, and the reports prepared for user entities.
 
+```drawing
+id: FIG-ISC-00627
+# Only a SOC 2 description has to tell of incidents
+text: Only SOC 1: Classes of transactions; Records behind them; Reports for user entities. Both: Services and controls; CUECs and vendors; Changes in the period. Only SOC 2: Principal commitments; System components; System incidents; Criteria not relevant.
+buckets
+- Only SOC 1
+  - Classes of transactions
+  - Records behind them
+  - Reports for user entities
+- Both
+  - Services and controls
+  - CUECs and vendors
+  - Changes in the period
+- Only SOC 2
+  - Principal commitments
+  - System components
+  - __System incidents__
+  - Criteria not relevant
+```
+
 </MultipleChoice>
 
 ---
@@ -117,6 +137,18 @@ Polar Inc.'s SOC 2® description states, in its section on controls, that "the c
   > The assertion is a separate statement about the description and the controls. The controls themselves are presented in the description.
 
 No format is prescribed for the description, and the controls are often listed in a table in Section IV beside the service auditor's tests, so that they are not repeated. When the description refers to that table, the controls in it are part of the description: management is responsible for them, and they are subject to the opinion on the description. The tests and results in the same table remain the service auditor's.
+
+```drawing
+id: FIG-ISC-00628
+# One table, with two owners
+text: Polar's part of Section IV: The opinion covers it: The controls for each criterion. The service auditor's part: Not in the description: The tests; The results.
+buckets
+- Polar's part of Section IV ;; The opinion covers it
+  - __The controls for each criterion__
+- The service auditor's part ;; Not in the description
+  - The tests
+  - The results
+```
 
 </MultipleChoice>
 
@@ -180,7 +212,7 @@ The SOC 1® attestation standards point the service auditor to four matters in e
 Bear Co. prepares a custom labor-cost report for one payroll client, Grizzly Inc., whose auditor asks Bear Co. to explain it in detail in its SOC 1® Type 2 description. The description already covers the standard reports prepared for all clients. Must it include the custom report?
 
 - Yes, because the description must cover every report prepared for user entities
-  > The SOC 1® attestation standards ask for the process used to prepare reports for user entities, described for the common needs of users. It does not require every report prepared for a single client.
+  > The SOC 1® attestation standards ask for the process used to prepare reports for user entities, described for the common needs of users. They do not require every report prepared for a single client.
 - [o] No, because it serves the common needs of a broad range of users
   > A SOC 1® description is prepared for the common needs of a broad range of user entities and their auditors, so it need not include every aspect that one user entity or its auditor may consider important.
 - Yes, because Grizzly Inc.'s auditor is one of the report's intended users
@@ -188,7 +220,7 @@ Bear Co. prepares a custom labor-cost report for one payroll client, Grizzly Inc
 - No, because a SOC 1® description never describes reports for user entities
   > The process used to prepare reports and other information for user entities is one of the minimum SOC 1® description elements, so Bear Co.'s standard reports belong in the description.
 
-The SOC 1® attestation standards require the description to include the minimum elements they list, among them the process used to prepare reports for user entities, and not to omit or distort information relevant to the system. It also recognizes that the description is prepared to meet the common needs of a broad range of user entities and their auditors, and so may not include every aspect of the system that each user entity and its auditor may consider important in its own environment. Grizzly's auditor can learn more about the custom report in other ways, such as through Grizzly itself.
+The SOC 1® attestation standards require the description to include the minimum elements they list, among them the process used to prepare reports for user entities, and not to omit or distort information relevant to the system. They also recognize that the description is prepared to meet the common needs of a broad range of user entities and their auditors, and so may not include every aspect of the system that each user entity and its auditor may consider important in its own environment. Grizzly's auditor can learn more about the custom report in other ways, such as through Grizzly itself.
 
 </MultipleChoice>
 
@@ -233,6 +265,19 @@ Panda Industries provides custody and fund accounting services to investment fun
   > A fee payment is a transaction the fund makes, and it belongs with the other transactions under item 2.
 
 Item 4 asks how the system captures significant events and conditions other than transactions. Purchases, redemptions, and fee payments are transactions: someone initiates each one, and item 2 follows it through processing to the reports. A change in the market price of a security the funds hold is a condition: nothing is initiated, but each day's prices change the values the funds report. The description should explain how Panda's system obtains the prices, applies them to the holdings, and reports the results to the funds.
+
+```drawing
+id: FIG-ISC-00629
+# No one has to start a price change
+text: Someone starts it: A transaction: A purchase through a broker; A redemption of shares; A management fee paid. No one starts it: A condition: The day's market prices.
+buckets
+- Someone starts it ;; A transaction
+  - A purchase through a broker
+  - A redemption of shares
+  - A management fee paid
+- No one starts it ;; A condition
+  - __The day's market prices__
+```
 
 </MultipleChoice>
 
@@ -366,6 +411,15 @@ Bear Co.'s draft SOC 2® Type 2 description, covering availability, states: "Pay
 
 A description is presented in accordance with the description criteria when it describes the system actually implemented. It is not if it states or implies that IT components exist when they do not, states or implies that controls are performed when they are not, or contains claims that cannot be objectively evaluated. The Denver site is a plan, not a component, so Bear Co. should remove the statement. The service auditor then evaluates whether the availability criteria are met without a standby site; if management refused to remove it, the opinion on the description would be modified.
 
+```drawing
+id: FIG-ISC-00630
+# The Denver site is still a plan
+text: A table. Denver site, The draft says: Ready to take over; In fact: No equipment. Replication, The draft says: Each night; In fact: Begins next year.
+table | The draft says | In fact
+- Denver site | Ready to take over | __No equipment__
+- Replication | Each night | Begins next year
+```
+
 </MultipleChoice>
 
 ### DC1 and DC2: Services, Commitments, and Requirements {/* #dc1-and-dc2-services-commitments-and-requirements */}
@@ -388,6 +442,16 @@ Polar Inc.'s standard agreement, signed by all 1,850 customers, commits it to no
   > The breach notification commitment is made to all customers and helps every user understand the service, so it is a principal commitment that DC2 requires.
 
 DC2 asks for the principal service commitments and system requirements: those that help a broad range of users understand the service and the controls. A commitment in the standard agreement that every customer signs, such as notifying customers of breaches within 72 hours, is principal and must be presented. A special promise negotiated by a single customer, such as keeping its data in Canada, is not principal, so DC2 does not require it.
+
+```drawing
+id: FIG-ISC-00631
+# A promise to one customer is not a principal one
+text: Bars to compare. Notice within 72 hours: All 1,850 customers (required in the description). Data kept only in Canada: 1 customer (not required).
+stack max=1850 Notice within 72 hours
+- gray 1850 All 1,850 customers ;; Required in the description
+stack max=1850 Data kept only in Canada
+- green 1 1 customer ;; Not required
+```
 
 </MultipleChoice>
 
@@ -452,6 +516,19 @@ Polar Inc.'s SOC 2® examination covers security and confidentiality. Its draft 
 
 The boundaries of a system are the specific aspects of its infrastructure, software, people, procedures, and data needed to provide the services. When confidentiality or privacy is in scope, they cover the information's whole life cycle, so the backup storage and the deletion script belong inside along with the application and production databases. Leaving them out would let the report appear to cover the confidentiality commitments while omitting where the data is kept and how it is destroyed.
 
+```drawing
+id: FIG-ISC-00632
+# The boundary follows the data until it is deleted
+text: A timeline. Used: In the application. Stored: In production databases. Copied: To backups, each night. Deleted: When the contract ends. A period: The draft's boundary. A period: The whole life cycle.
+timeline 0..3
+- 0 w=380 Used ;; In the application
+- 1 w=380 Stored ;; In production // databases
+- 2 w=380 Copied ;; To backups, // each night
+- 3 w=380 Deleted ;; When the // contract ends
+- span gray 0..1 The draft's boundary
+- span row=2 green 0..3 __The whole life cycle__
+```
+
 </MultipleChoice>
 
 ### DC4: System Incidents {/* #dc4-system-incidents */}
@@ -481,6 +558,16 @@ Bear Co. commits to its clients that its payroll system will be available at lea
 
 DC4 requires disclosure of system incidents that resulted from controls that were not suitably designed or not operating effectively, or that otherwise caused a significant failure to achieve a service commitment or system requirement. For each, the description gives the nature, the timing, and the extent (or effect) and disposition. Incidents are not limited to security breaches: an outage that breaks an availability commitment qualifies. The phishing email and the port scan were stopped by controls working as designed, and announced maintenance falls outside the commitment, so none of them is a system incident.
 
+```drawing
+id: FIG-ISC-00633
+# Three of the four events broke no promise
+text: Questions in order. Did controls stop it, as designed? If yes: Phishing email, port scan. Was it announced in time? If yes: 6 hours of maintenance. At the end: The 14-hour outage is an incident.
+fork
+- Did controls stop it, as designed? | Yes > Phishing email, port scan
+- Was it announced in time? | Yes > 6 hours of maintenance
+- (end) The 14-hour outage is an incident
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00678">
@@ -497,6 +584,20 @@ During Year 2, an attacker used a flaw in an unpatched web server to read 1,200 
   > The disposition, how the incident was resolved, is one of the elements every incident disclosure gives.
 
 For each system incident DC4 requires, the description gives its nature, its timing, and its extent (or effect) and disposition. The disclosure should be detailed enough for users to understand the incident and how it affects them, but not so detailed that it helps an attacker, so software versions, configurations, and the exact weakness exploited stay out. A suitable disclosure might say that in a given month an unauthorized party exploited a vulnerability in an internet-facing server and read 1,200 client records, and that Bear Co. contained the incident, notified the affected clients, and patched the server.
+
+```drawing
+id: FIG-ISC-00634
+# Tell the customers, but not the next attacker
+text: In the description: When it began and was found; 1,200 records read; Contained, and the flaw fixed. Left out: The software's version; The exact flaw.
+buckets
+- In the description
+  - When it began and was found
+  - 1,200 records read
+  - Contained, and the flaw fixed
+- Left out
+  - __The software's version__
+  - __The exact flaw__
+```
 
 </MultipleChoice>
 
@@ -520,6 +621,23 @@ Polar Inc.'s draft SOC 2® description includes four statements about its logica
   > "Periodically" and "appropriate personnel" leave out when the control operates and who performs it, so the statement does not show how the control works.
 
 DC5 asks for the controls designed to meet the applicable criteria. Only controls actually implemented belong in the description, and each should be described specifically enough that a reader understands it and the service auditor can evaluate it: who performs it, what it is applied to, how it works, and when. Vague language such as "periodically", "appropriate personnel", or "industry best practices", and statements of intent, describe no control that can be tested.
+
+```drawing
+id: FIG-ISC-00635
+# A control that can be tested answers four questions
+text: A table. Who, Can be tested: The security manager; Too vague: "Appropriate personnel". What, Can be tested: Accounts not on HR's list; Too vague: "Access". How, Can be tested: Disables them; Too vague: "Is reviewed". When, Can be tested: Each quarter; Too vague: "Periodically".
+table | Can be tested | Too vague
+- Who | The security manager | "Appropriate personnel"
+- What | Accounts not on HR's list | "Access"
+- How | Disables them | "Is reviewed"
+- When | __Each quarter__ | "Periodically"
+[phone]
+table | Testable | Too vague
+- Who | Security manager | "Personnel"
+- What | Accounts not on HR's list | "Access"
+- How | Disables them | "Is reviewed"
+- When | __Each quarter__ | "Periodically"
+```
 
 </MultipleChoice>
 
@@ -575,6 +693,23 @@ In its SOC 2® Type 2 examination, Bear Co. presents its hosting provider, Kingf
   > Under the inclusive method, Kingfisher's management provides its own assertion, but an assertion is not part of the description.
 
 DC7 applies when a subservice organization's controls are necessary, with the service organization's, to meet the commitments and requirements. Under the inclusive method, the description presents the subservice organization's services, relevant controls, and components, and the portions of the system attributable to it, separately identified; under the carve-out method, it gives the services, the criteria its controls are meant to meet, and the CSOCs. Under either method, it also covers the service organization's own monitoring of the subservice organization, which Bear Co.'s draft leaves out.
+
+```drawing
+id: FIG-ISC-00636
+# Bear Co.'s own monitoring goes in either way
+text: A table. Kingfisher's services, Inclusive: Yes; Carve-out: Yes. Its controls, in detail, Inclusive: Yes; Carve-out: No. The CSOCs assumed, Inclusive: No; Carve-out: Yes. Bear Co.'s monitoring, Inclusive: Yes; Carve-out: Yes.
+table The description gives | Inclusive | Carve-out
+- Kingfisher's services | Yes | Yes
+- Its controls, in detail | Yes | No
+- The CSOCs assumed | No | Yes
+- __Bear Co.'s monitoring__ | __Yes__ | __Yes__
+[phone]
+table | Inclusive | Carve-out
+- Its services | Yes | Yes
+- Its controls | Yes | No
+- CSOCs | No | Yes
+- Monitoring | __Yes__ | __Yes__
+```
 
 </MultipleChoice>
 
@@ -741,6 +876,16 @@ Panda Industries backs up customer data nightly and has a written recovery plan 
 
 A criterion is not relevant only when the activity or risk it addresses is not part of the system. Panda keeps backups and a recovery plan to meet its availability commitments, so testing the plan is part of its system, and A1.3 applies. That Panda performs no testing makes the criterion likely not met, a possible design deficiency the service auditor evaluates for the opinions on the controls. The DC8 statement is a description misstatement; if management refused to treat A1.3 as relevant, an applicable criterion would be omitted, leading to a disclaimer of opinion or withdrawal.
 
+```drawing
+id: FIG-ISC-00637
+# Not met is not the same as not relevant
+text: Questions in order. Is the activity part of the system? If no: Not relevant: say why. Do the controls meet the criterion? If yes: Relevant and met. At the end: Relevant, and probably not met.
+fork
+- Is the activity part of the system? | No > Not relevant: say why
+- Do the controls meet the criterion? | Yes > Relevant and met
+- (end) Relevant, and probably not met
+```
+
 </MultipleChoice>
 
 ---
@@ -796,6 +941,16 @@ Bear Co.'s SOC 2® Type 2 description carves out Kingfisher Industries, which ho
   > Kingfisher's controls are carved out, but Bear Co.'s own controls, including those Kingfisher's design assumes Bear Co. performs, are part of Bear Co.'s system.
 
 Reading a subservice organization's SOC report helps the service auditor understand the system in two ways: it shows whether the controls the service organization assumes the provider performs (the CSOCs) are covered there, and it lists the provider's own CUECs. Because Bear Co. is Kingfisher's customer, Kingfisher's CUECs are controls Bear Co. itself must perform, or Kingfisher's controls may not work as Bear Co. assumes. The service auditor therefore expects to find the monthly review of who may enter the data center among Bear Co.'s controls over Kingfisher.
+
+```drawing
+id: FIG-ISC-00638
+# Kingfisher's customer is Bear Co.
+text: Kingfisher: Its report lists the monthly review. Bear Co.: The customer: performs the review. Bear Co.'s clients: Not customers of Kingfisher.
+cards h=200
+- ![servers] Kingfisher ;; Its report lists the // monthly review
+- ![office] Bear Co. ;; The customer: // __performs the review__
+- ![laptops] Bear Co.'s clients ;; Not customers // of Kingfisher
+```
 
 </MultipleChoice>
 
@@ -964,6 +1119,17 @@ Kodiak Corp. provides managed hosting and is having a SOC 2® Type 2 examination
 
 Change logs record what goes through change management, typically software and infrastructure. Decisions to reorganize, to move the security function, or to replace key people are made and recorded elsewhere, most often in the minutes of the board and its committees, such as an IT steering committee. DC9's examples of significant changes include changes to IT and security personnel and to the organizational structure, so the service auditor reads the minutes to set its expectation. Vendor files point to new providers under DC7, service credits to missed commitments under DC4, and firewall reports to technical settings.
 
+```drawing
+id: FIG-ISC-00639
+# Each record gives away a different kind of change
+text: A table. Change log: Software and infrastructure. Vendor file: New providers. Service credits: Missed commitments. Committee minutes: New structure, new key people.
+table Record | What it reveals
+- Change log | Software and infrastructure
+- Vendor file | New providers
+- Service credits | Missed commitments
+- __Committee minutes__ | New structure, new key people
+```
+
 </MultipleChoice>
 
 ---
@@ -1120,6 +1286,18 @@ A Year 2 state law raised the period for which Kodiak Corp. must keep medical cl
 
 System requirements include those that arise from laws and regulations, so the ten-year retention period is one of the principal system requirements DC2 asks the description to present. DC9 asks a Type 2 description for the relevant details of significant changes during the period, and its examples include changes to laws that affect the system requirements. Kodiak's description therefore gives the date of the change, June 1, Year 2, and how retention and deletion worked before it (seven years) and after it (ten years). Nothing failed, so DC4 does not apply.
 
+```drawing
+id: FIG-ISC-00640
+# One new law, and two criteria to meet
+text: A timeline. January 1. June 1: DC9: the date, and how it worked before and after. December 31. A period: Seven years. A period: Ten years: now a DC2 requirement.
+timeline 0..12
+- 0 January 1
+- 5 w=480 __June 1__ ;; DC9: the date, and how // it worked before and after
+- 12 December 31
+- span gray 0..5 Seven years
+- span green 5..12 Ten years: now a DC2 requirement
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00702">
@@ -1171,6 +1349,15 @@ Grizzly Inc.'s draft SOC 2® Type 2 description for Year 2 states that a second 
 
 A Type 2 description presents the system throughout the period, not only on its last day. From January 1 to July 31, Year 2, a change advisory board approved changes, so DC5 requires that control to be described along with the pipeline, and the service auditor tests both. Replacing the board was a significant change in how 210 of the year's 500 changes, or 42%, were approved, so DC9 requires its date and how approval worked before and after it. Nothing failed, so DC4 is not involved.
 
+```drawing
+id: FIG-ISC-00641
+# The draft skips 42% of the year's changes
+text: A bar. 500 changes in Year 2: 210 by the board (to July 31: not in the draft) and 290 by the pipeline (from August 1).
+stack max=500 500 changes in Year 2
+- green 210 210 by the board ;; To July 31: __not in the draft__
+- gray 290 290 by the pipeline ;; From August 1
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00705">
@@ -1187,6 +1374,15 @@ Kodiak Corp.'s draft SOC 2® description states that its security team monitors 
   > Outsourcing an activity does not make its criteria irrelevant. The monitoring criteria are met partly through the provider, which DC7 presents.
 
 A week has 7 × 24 = 168 hours. Kodiak's team covers 12 hours (7 a.m. to 7 p.m.) on each of 5 weekdays, or 60 hours, so the provider covers 168 - 60 = 108 hours, and 108 ÷ 168 = 64.3%. Because the provider's controls are necessary, with Kodiak's, to meet the monitoring and incident criteria, it is a subservice organization: DC7 asks the description to present it by the inclusive or the carve-out method, and the draft's claim of round-the-clock monitoring by Kodiak's own team must be corrected.
+
+```drawing
+id: FIG-ISC-00642
+# Kodiak's own team covers about a third of the week
+text: A bar. 168 hours in a week: 60 hours (Kodiak's own team) and 108 hours, or 64.3% (the provider: DC7).
+stack max=168 168 hours in a week
+- gray 60 60 hours ;; Kodiak's own team
+- green 108 108 hours, or 64.3% ;; The provider: DC7
+```
 
 </MultipleChoice>
 
@@ -1222,6 +1418,16 @@ Grizzly Inc. provides a cloud document storage service and is having a SOC 2® e
 
 Items outside the boundaries fall into two groups. Some are close enough to the service that a reader might assume the examination covered them, such as a separate migration of new customers' data; DC3 asks the description to say clearly that they are outside. Others have nothing to do with the service, such as office cleaning, and need no mention. The alert tool operates Grizzly's security controls, and the carved-out provider's data center hosts the service, so both are inside the boundaries, the data center presented by the carve-out method.
 
+```drawing
+id: FIG-ISC-00643
+# Silence is for what no one would ask about
+text: Questions in order. Does the service depend on it? If yes: Alert tool, provider's data center. Might a reader think it is covered? If yes: Say that the migration is outside. At the end: Office cleaning needs no mention.
+fork
+- Does the service depend on it? | Yes > Alert tool, provider's data center
+- Might a reader think it is covered? | Yes > Say that the migration is outside
+- (end) Office cleaning needs no mention
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00708">
@@ -1239,6 +1445,20 @@ After each payroll run for a client, Panda Industries' application creates a dir
 
 The boundaries include what is needed to provide the service and meet the commitments. Creating the direct deposit file and transmitting it are part of Panda's payroll service, and the file holds sensitive data, so both lie inside the boundaries. Once the bank receives the file, its processing is the bank's own, outside Panda's system. The edges of a payroll system are where data arrives ready to process and where it leaves for the bank.
 
+```drawing
+id: FIG-ISC-00644
+# Panda's system ends where the bank's begins
+text: A timeline. Payroll run. File created: With bank account numbers. File sent. File received: By the bank. Employees paid. A period: Inside Panda's system. A period: The bank's own.
+timeline 0..4
+- 0 w=320 Payroll run
+- 1 w=320 File created ;; With bank // account numbers
+- 2 w=320 File sent
+- 3 w=320 __File received__ ;; By the bank
+- 4 w=320 Employees paid
+- span green 0..3 Inside Panda's system
+- span gray 3..4 The bank's own
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00709">
@@ -1255,5 +1475,18 @@ Bear Co.'s SOC 1® Type 2 description for the year ended September 30, Year 2, c
   > A Type 2 description covers the whole period: it must give the relevant details of the move in March and present both providers, Kingfisher before the move and Kodiak after it, each with the method used and the CSOCs.
 
 A SOC 1® Type 2 description must include relevant details of changes to the system during the period, and the SOC 1® attestation standards ask for the services performed by any subservice organization and whether the carve-out or inclusive method is used, with the CSOCs among the controls. Moving the payroll servers from Kingfisher to Kodiak in March changed both: the description must describe the move and present Kodiak, with the method and CSOCs, for the part of the period after it. The change log missed the move; the minutes of the IT steering committee are the kind of record that reveals decisions like this one.
+
+```drawing
+id: FIG-ISC-00645
+# The move in March changed the vendor too
+text: Two rows over the year ended September 30, Year 2. As described, the servers were at Kingfisher all year, with no changes. In fact, they moved to Kodiak in March.
+timeline 0..12
+- 0 w=340 October 1, // Year 1
+- 5.5 w=400 March, Year 2 ;; The servers move
+- 12 w=340 September 30, // Year 2
+- span gray 0..5.5 In fact: Kingfisher
+- span green 5.5..12 __Kodiak__
+- span row=2 gray 0..12 As described: Kingfisher, with no changes
+```
 
 </MultipleChoice>

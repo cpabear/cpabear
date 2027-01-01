@@ -48,6 +48,16 @@ Bear Co.'s written policy, which the treasurer explained to the staff, requires 
 
 For internal control to be effective under COSO, each component and each relevant principle must be present, meaning it is designed and in place, and functioning, meaning it operates as designed, and the five components must operate together. Bear designed the second approval and put it in place, with a written policy that the treasurer explained to the staff, so the control is present. Approvers who sign without looking at the documents are not operating it as designed, so it is not functioning. Management then evaluates how severe the deficiency is; if it is a major deficiency, management cannot conclude that internal control is effective.
 
+```drawing
+id: FIG-AUD-01536
+# The policy passes the first test and fails the second
+text: Questions in order. Is the control in place? If no: Not present. Does it work as designed? If no: Present, not functioning. At the end: Present and functioning.
+stairs
+- Is the control // in place? | No > Not present
+- Does it work // as designed? | No > __Present, not functioning__
+- (end) Present and // functioning
+```
+
 </MultipleChoice>
 
 ## Control Environment {/* #control-environment */}
@@ -111,6 +121,17 @@ Panda Industries concludes that no controls it could afford would bring the risk
 
 After analyzing a risk's likelihood and impact, management chooses a response: accept it, avoid it by exiting the activity that gives rise to it, reduce it, usually through control activities, or share part of it with another party. A risk that is both likely and large calls for a strong response, and when no affordable control can bring it to an acceptable level, leaving the activity may be the sound choice. By exiting the market, Panda avoids the risk; the revenue it gives up is the cost of that response.
 
+```drawing
+id: FIG-AUD-01537
+# Avoiding comes last, when nothing else is enough
+text: Questions in order. Is the risk acceptable as it is? If yes: Accept it. Can affordable controls make it so? If yes: Reduce it. Can another party take enough of it? If yes: Share it. At the end: Avoid it: stop selling there.
+fork
+- Is the risk acceptable as it is? | Yes > Accept it
+- Can affordable controls make it so? | Yes > Reduce it
+- Can another party take enough of it? | Yes > Share it
+- (end) Avoid it: stop selling there
+```
+
 </MultipleChoice>
 
 ## Control Activities {/* #control-activities */}
@@ -153,6 +174,17 @@ Bear Co.'s cashier receives customer checks from the mailroom each morning, prep
 
 Segregation of duties separates authorization of transactions, recordkeeping, and custody of the related assets, so that no one person can both commit and conceal an error or fraud. The cashier already has custody of the checks. Posting payments (recordkeeping), approving write-offs (authorization), and reconciling the bank account (an independent check on cash) would each let the cashier take cash and hide the theft without anyone else's help. Restrictively endorsing the checks belongs to the custody function the cashier already performs, and it protects the checks while they are in the cashier's hands.
 
+```drawing
+id: FIG-AUD-01538
+# The new duty must not help to hide a theft
+text: Questions in order. Is it recordkeeping? If yes: Posting could cover a missing check. Is it authorization? If yes: A write-off could cover it. Is it a check on the cash? If yes: The reconciliation could hide it. At the end: Endorsing is still only custody.
+fork
+- Is it recordkeeping? | Yes > Posting could cover a missing check
+- Is it authorization? | Yes > A write-off could cover it
+- Is it a check on the cash? | Yes > The reconciliation could hide it
+- (end) Endorsing is still only custody
+```
+
 </MultipleChoice>
 
 ## Preventive and Detective Controls {/* #preventive-and-detective-controls */}
@@ -173,6 +205,19 @@ Panda Industries' system will not post a manual journal entry over \$50,000 unti
   > The CFO reviews entries after they have been posted. A review after the fact can find an error but cannot stop it from being recorded, so it is detective.
 
 A preventive control is designed to stop an error or fraud before it occurs or is recorded; a detective control is designed to find it afterward, in time to correct it. The same kind of activity, a review by a senior person, can fall on either side depending on its timing: the controller's approval comes before posting, and the CFO's review comes after. COSO expects a mix of the two, because preventive controls cannot anticipate every error and detective controls work only after the fact. Here the CFO's review also covers the entries of \$50,000 or less, which the approval never sees.
+
+```drawing
+id: FIG-AUD-01539
+# The CFO's review sees what the approval never does
+text: A table. Over $50,000, Before posting: The controller approves; After month-end: The CFO reviews. $50,000 or less, Before posting: Nobody looks; After month-end: The CFO reviews.
+table Manual entry | Before posting | After month-end
+- Over $50,000 | The controller approves | The CFO reviews
+- $50,000 or less | __=yellow Nobody looks__ | __The CFO reviews__
+[phone]
+table Entry | Before posting | After month-end
+- Over $50,000 | Controller | CFO
+- $50,000 or less | __=yellow Nobody__ | __CFO__
+```
 
 </MultipleChoice>
 
@@ -216,6 +261,20 @@ Grizzly Industries' internal audit department reported to the CFO and the audit 
 
 Monitoring activities determine whether each component of internal control is present and functioning. Principle 17 calls for evaluating and communicating deficiencies in a timely manner to those responsible for corrective action, including senior management and the board, and management then tracks whether the deficiencies are corrected on a timely basis. Internal audit's report to the CFO and the audit committee was the first half of that work; following up on the IT manager's fix is the second. Because a known problem raises the risk, internal audit might also test the access controls again sooner than its normal cycle.
 
+```drawing
+id: FIG-AUD-01540
+# Giving someone the job is not the end of it
+text: A timeline. Found: Former employees still have access. Reported: To the CFO and the audit committee. Assigned: To the IT manager. Tracked: Is it fixed in time? Tested again: Sooner than usual. A period: Done. A period: Next.
+timeline 0..4 pad=50
+- 0 w=300 Found ;; Former employees still have access
+- 1 w=280 Reported ;; To the CFO and the audit committee
+- 2 w=280 Assigned ;; To the IT manager
+- 3 w=280 __Tracked__ ;; Is it fixed in time?
+- 4 w=280 Tested again ;; Sooner than usual
+- span gray 0..2 Done
+- span green 2..4 Next
+```
+
 </MultipleChoice>
 
 ## Why the Auditor Obtains an Understanding of Internal Control {/* #why-the-auditor-obtains-an-understanding-of-internal-control */}
@@ -236,5 +295,16 @@ Polar Inc., a nonissuer, sells digital subscriptions entirely through its IT sys
   > An opinion on internal control is given in an integrated audit, such as for an issuer subject to SOX Section 404(b). Testing controls in a financial statement audit does not lead to one.
 
 On every audit, the auditor obtains an understanding of the system of internal control, including evaluating the design and determining the implementation of controls that address risks of material misstatement, so that it can identify and assess those risks and design further procedures. Testing operating effectiveness is a further step, required when the auditor plans to rely on controls to reduce substantive testing, when substantive procedures alone cannot provide sufficient appropriate evidence, or in an integrated audit. Polar's revenue is processed entirely by its systems, and the auditor has concluded that substantive procedures alone are not enough, so it must test whether the controls over revenue operated effectively throughout the period.
+
+```drawing
+id: FIG-AUD-01541
+# When must the auditor test how a control operates?
+text: Questions in order. Does the auditor plan to rely on it? If yes: Test it. Are substantive procedures enough alone? If no: Test it, as at Polar. Is this an integrated audit? If yes: Test it. At the end: Design and implementation are enough.
+fork
+- Does the auditor plan to rely on it? | Yes > Test it
+- Are substantive procedures enough alone? | No > __Test it, as at Polar__
+- Is this an integrated audit? | Yes > Test it
+- (end) Design and implementation are enough
+```
 
 </MultipleChoice>

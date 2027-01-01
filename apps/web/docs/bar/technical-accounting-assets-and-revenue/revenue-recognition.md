@@ -82,6 +82,17 @@ In Year 1, Panda Industries agrees to sell Kodiak Corp. 10 machines for \$50,000
 
 Because collection was not probable at inception, the arrangement fails Step 1, and Panda can recognize consideration received as revenue only when one of three events occurs. The third has: Panda has transferred control of the machines the payment relates to, has stopped transferring goods and has no obligation to transfer more, and the \$50,000 it received is nonrefundable. The refundable \$10,000 deposit is a liability.
 
+```drawing
+id: FIG-BAR-01271
+# Only the cash that Panda keeps for good is revenue
+text: Bars to compare. Price of the 4 machines delivered: $200,000: $50,000 (nonrefundable) and Not paid, so not revenue. Deposit for all 10 machines: $10,000, still refundable: a liability.
+stack max=200000 Price of the 4 machines delivered: $200,000
+- green 50000 $50,000 ;; Nonrefundable
+- (hatch) 150000 Not paid, so not revenue
+stack max=200000 Deposit for all 10 machines
+- gray 10000 $10,000, still refundable: a liability
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00504">
@@ -98,6 +109,20 @@ On January 1, Year 1, Grizzly Inc. contracts to clean Polar Inc.'s offices for t
   > This keeps recognizing revenue for October through December. After the significant change, collection is no longer probable, so Grizzly stops recognizing revenue for future services.
 
 A contract that met the Step 1 criteria is reassessed only after a significant change in facts and circumstances, such as Polar's sudden loss of its ability to pay. Grizzly then stops recognizing revenue for the remaining services, because collection of that consideration is no longer probable. The \$180,000 recognized for January through September stands, and Grizzly evaluates the \$60,000 receivable for credit losses, recognizing a \$45,000 credit loss expense rather than reducing revenue.
+
+```drawing
+id: FIG-BAR-01272
+# The revenue stops on October 1, and what came before stays
+text: A timeline. January 1: Service begins. June 30: Paid up to here. October 1: Collection in doubt. A period: $180,000 of revenue. A period: None. The unpaid $60,000 for July through September becomes a $45,000 credit loss.
+timeline 0..12
+- year gray 0..12 Year 1
+- 0 w=300 January 1 ;; Service begins
+- 6 w=340 June 30 ;; Paid up to here
+- 9 w=420 October 1 ;; Collection in doubt
+- span green 0..9 $180,000 of revenue
+- span gray 9..12 None
+small The unpaid $60,000 for July through September becomes a $45,000 credit loss.
+```
 
 </MultipleChoice>
 
@@ -169,6 +194,25 @@ Grizzly Inc. contracts to build a production line for Panda Industries for \$9,0
 
 A promise is a separate performance obligation only if it is capable of being distinct and separately identifiable within the contract. The machines, installation, and software each pass the first test, but Grizzly's significant integration service combines them into one output, the working line, so together they are one performance obligation. The training and the monitoring are sold separately and do not modify or depend on the integration, so each is distinct. The monitoring is a series of similar services over three years and counts as one performance obligation. The total is three.
 
+```drawing
+id: FIG-BAR-01273
+# Five things to deliver, but the customer gets three
+text: Grizzly's promises: One working line; Six machines; Installation; Control software; Training course; Monitoring, three years.
+tree
+- Grizzly's promises
+  - __One working line__
+    - Six machines
+    - Installation
+    - Control software
+  - Training course
+  - Monitoring, three years
+[phone]
+table Obligation | What is in it
+- __One working line__ | Six machines, installation, and software
+- Training | One course
+- Monitoring | Three years, a series
+```
+
 </MultipleChoice>
 
 ---
@@ -208,6 +252,16 @@ Kodiak concludes that it is probable that a significant reversal of the estimate
 
 When variable consideration has many possible outcomes and the entity has many similar contracts, the expected value, a probability-weighted sum of the outcomes, is the better estimate: \$0 × 10% + \$40,000 × 30% + \$80,000 × 40% + \$120,000 × 20% = \$68,000. The constraint does not limit it, so the transaction price is \$500,000 + \$68,000 = \$568,000.
 
+```drawing
+id: FIG-BAR-01274
+# What each outcome adds to the expected fee
+text: A bar. Expected incentive fee: $68,000: $12,000 (30% of $40,000), $32,000 (40% of $80,000) and $24,000 (20% of $120,000).
+stack max=68000 Expected incentive fee: $68,000
+- gray 12000 $12,000 ;; 30% of $40,000
+- green 32000 $32,000 ;; 40% of $80,000
+- dark 24000 $24,000 ;; 20% of $120,000
+```
+
 </MultipleChoice>
 
 #### Implicit Price Concessions {/* #implicit-price-concessions */}
@@ -235,6 +289,18 @@ Polar Inc. sells \$800,000 of equipment to a distributor in a new region, where 
 
 Polar's practice of accepting less than the invoiced price makes the consideration variable: the \$80,000 it expects to concede is an implicit price concession, so the transaction price is \$720,000. The 2% it may not collect because of the distributor's finances is credit risk, not a concession, so Polar recognizes \$720,000 of revenue and a separate credit loss of \$14,400.
 
+```drawing
+id: FIG-BAR-01275
+# A concession comes off revenue, but credit risk does not
+text: Bars to compare. The $800,000 invoice: $720,000 (revenue) and $80,000 (concession). What Polar expects of the $720,000: $705,600 (collected) and $14,400 (credit loss).
+stack max=800000 The $800,000 invoice
+- green 720000 $720,000 ;; Revenue
+- (hatch) 80000 $80,000 ;; Concession
+stack max=800000 What Polar expects of the $720,000
+- gray 705600 $705,600 ;; Collected
+- dark 14400 $14,400 ;; Credit loss
+```
+
 </MultipleChoice>
 
 ### The Constraint {/* #the-constraint */}
@@ -257,6 +323,17 @@ On January 1, Year 1, Kodiak Corp. begins managing an investment fund for a base
   > This treats the incentive fee measured at the end of Year 1 as earned. The fee is not known until the end of Year 2, and until then it is variable consideration subject to the constraint.
 
 Variable consideration goes into the transaction price only to the extent it is probable that a significant reversal of cumulative revenue will not occur. An incentive fee based on a fund's market return is the standard case that fails that test: the amount depends on market prices outside Kodiak's influence, the uncertainty lasts until the end of Year 2, and the possible outcomes range from \$0 to well above \$400,000. Kodiak's transaction price is the \$500,000 base fee, and it recognizes \$250,000 in Year 1. It adds the incentive fee when the uncertainty resolves.
+
+```drawing
+id: FIG-BAR-01276
+# Nobody knows the incentive fee until the end of Year 2
+text: A timeline. December 31, Year 1: An even chance of about $400,000 or nothing. End of Year 2: The fee is certain. A period: $250,000 base fee. A period: $250,000 base fee.
+timeline 0..2
+- 1 w=480 December 31, Year 1 ;; An even chance of about $400,000 or nothing
+- 2 w=420 End of Year 2 ;; The fee is certain
+- span green 0..1 $250,000 base fee
+- span gray 1..2 $250,000 base fee
+```
 
 </MultipleChoice>
 
@@ -287,6 +364,21 @@ Kodiak Corp. sells Grizzly Inc. a part for \$200 a unit, or \$180 for every unit
   > The 2,000 second-quarter units at \$200 (\$400,000) plus a catch-up of 1,000 × \$20 = \$20,000 for the first-quarter units, whose refund liability is reversed.
 
 Kodiak updates its estimate of the transaction price at the end of each period. Grizzly is no longer expected to earn the rebate, so every unit is now priced at \$200. The change for units already delivered is recognized in the period of the change, not by restating the first quarter: \$400,000 for the second-quarter units plus \$20,000 for the first-quarter units, or \$420,000. The \$20,000 refund liability recorded in the first quarter is reversed.
+
+```drawing
+id: FIG-BAR-01277
+# The first 1,000 units catch up in the second quarter
+text: A table. First quarter, 1,000, At $200: $200,000; Recognized before: $180,000; Second quarter: $20,000. Second quarter, 2,000, At $200: 400,000; Recognized before: 0; Second quarter: 400,000. Total, 3,000, At $200: $600,000; Recognized before: $180,000; Second quarter: $420,000.
+table Units bought | At $200 | Recognized before | Second quarter
+- First quarter, 1,000 | $200,000 | $180,000 | __$20,000__
+- Second quarter, 2,000 | 400,000 | 0 | 400,000
+- (total) Total, 3,000 | $600,000 | $180,000 | $420,000
+[phone]
+table Units | Before | Second quarter
+- First 1,000, now at $200 | $180,000 | __$20,000__
+- Next 2,000, at $200 | 0 | 400,000
+- (total) Total | $180,000 | $420,000
+```
 
 </MultipleChoice>
 
@@ -353,6 +445,16 @@ In Year 1, Bear Co. sells and delivers \$1,000,000 of products to Polar Inc., a 
 
 Consideration payable to a customer reduces the transaction price unless it pays for a distinct good or service, and then only up to that good or service's fair value. Shelf space bought with a slotting fee is not a distinct service separate from the sale, so the \$30,000 reduces revenue. Of the \$60,000 advertising payment, \$40,000 buys a distinct service and is selling expense, and the \$20,000 excess reduces revenue. Revenue is \$1,000,000 - \$30,000 - \$20,000 = \$950,000.
 
+```drawing
+id: FIG-BAR-01278
+# Only $40,000 of the $90,000 buys Bear something
+text: A bar. What Bear pays Polar: $90,000: $30,000 (shelf space: off revenue), $20,000 (overpaid: off revenue) and $40,000 (advertising: an expense).
+stack max=90000 What Bear pays Polar: $90,000
+- green 30000 $30,000 ;; Shelf space: off revenue
+- green 20000 $20,000 ;; Overpaid: off revenue
+- gray 40000 $40,000 ;; Advertising: an expense
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00513">
@@ -369,6 +471,18 @@ On January 1, Year 1, Panda Industries agrees to provide consulting services to 
   > This measures the shares when Panda receives them. The rise in their price after contract inception comes from the form of the consideration, not from Panda's performance, so it is not revenue.
 
 Noncash consideration, such as shares received from a customer, is measured at fair value at contract inception: 10,000 × \$20 = \$200,000. The shares are accounted for as noncash consideration under Topic 606 until Panda's right to them becomes unconditional on June 30, when it completes the work. Their rise to \$26 before then comes from the form of the consideration, not from Panda's performance, so it is not revenue. From June 30, the shares are an equity investment, and changes in their fair value, such as the fall to \$23 by year-end, are investment gains and losses, not revenue.
+
+```drawing
+id: FIG-BAR-01279
+# The first day's price sets the revenue
+text: A timeline. January 1: $20 a share. June 30: $26 a share. December 31: $23 a share. A period: Panda does the work. A period: Panda holds the shares.
+timeline 0..12
+- 0 w=340 January 1 ;; __$20 a share__
+- 6 w=340 June 30 ;; $26 a share
+- 12 w=340 December 31 ;; $23 a share
+- span gray 0..6 Panda does the work
+- span gray 6..12 Panda holds the shares
+```
 
 </MultipleChoice>
 
@@ -476,6 +590,17 @@ Bear Co. uses cost-to-cost on an \$8,000,000 contract to build a laboratory for 
 
 Costs of significant inefficiencies that were not reflected in the contract price do not depict progress, so Bear expenses the \$600,000 as incurred and excludes it from the cost-to-cost measure. Progress is \$2,400,000 ÷ \$6,000,000 = 40%, using the latest estimate of total costs, and Year 1 revenue is 40% × \$8,000,000 = \$3,200,000. Bear's Year 1 costs, including the waste, total \$3,000,000.
 
+```drawing
+id: FIG-BAR-01280
+# Pouring the floor twice is not twice the progress
+text: Bars to compare. Expected cost of the laboratory: $6,000,000: $2,400,000 (40% done) and $3,600,000 (still to come). Redoing the floor: $600,000 of expense, and no progress.
+stack max=6000000 Expected cost of the laboratory: $6,000,000
+- green 2400000 $2,400,000 ;; 40% done
+- (hatch) 3600000 $3,600,000 ;; Still to come
+stack max=6000000 Redoing the floor
+- dark 600000 $600,000 of expense, and no progress
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00517">
@@ -492,6 +617,16 @@ Grizzly Inc. uses cost-to-cost on a \$10,000,000 contract to renovate a hospital
   > This counts the boiler's cost as progress (\$3,800,000 ÷ \$8,000,000 = 47.5% of \$10,000,000). An uninstalled item bought from a supplier would overstate progress, so it is recognized at cost with no margin.
 
 The boiler meets the conditions for uninstalled materials: it is not distinct, Polar controls it well before installation, its cost is significant, and Grizzly did not design or make it. Grizzly recognizes revenue for the boiler equal to its \$2,000,000 cost and measures progress on the rest of the contract without it: \$1,800,000 ÷ (\$8,000,000 - \$2,000,000) = 30% of the remaining \$8,000,000 price, or \$2,400,000. Year 1 revenue is \$2,000,000 + \$2,400,000 = \$4,400,000.
+
+```drawing
+id: FIG-BAR-01281
+# The boiler brings in its cost, and no profit yet
+text: A bar. The $10,000,000 price: $2,000,000 (boiler, at cost), $2,400,000 (30% of the rest) and $5,600,000 (in later years).
+stack max=10000000 The $10,000,000 price
+- gray 2000000 $2,000,000 ;; Boiler, at cost
+- green 2400000 $2,400,000 ;; 30% of the rest
+- (hatch) 5600000 $5,600,000 ;; In later years
+```
 
 </MultipleChoice>
 
@@ -565,6 +700,27 @@ What amount of gross profit or loss should Polar recognize on the contract for Y
 
 In Year 1, Polar was 40% complete (\$1,600,000 ÷ \$4,000,000) and recognized gross profit of 40% × (\$5,000,000 - \$4,000,000) = \$400,000. In Year 2, the revised total cost of \$5,200,000 means the contract will lose \$200,000. The entire expected loss is recognized at once, so cumulative gross profit at the end of Year 2 must be a \$200,000 loss. Year 2 gross loss is \$200,000 + \$400,000 = \$600,000. Billings do not affect the amount.
 
+```drawing
+id: FIG-BAR-01282
+# Year 2 takes back the old profit and books the whole loss
+text: A table. Contract price, Year 1: $5,000,000; Year 2: $5,000,000. Expected total cost, Year 1: 4,000,000; Year 2: 5,200,000. Profit on the whole contract, Year 1: 1,000,000; Year 2: (200,000). Share of it to recognize, Year 1: 40%; Year 2: All of it. Recognized to date, Year 1: 400,000; Year 2: (200,000). This year, Year 1: $400,000; Year 2: ($600,000).
+table | Year 1 | Year 2
+- Contract price | $5,000,000 | $5,000,000
+- Expected total cost | 4,000,000 | 5,200,000
+- Profit on the whole contract | 1,000,000 | (200,000)
+- Share of it to recognize | 40% | __All of it__
+- Recognized to date | 400,000 | (200,000)
+- (total) This year | $400,000 | ($600,000)
+[phone]
+table In thousands | Year 1 | Year 2
+- Price | $5,000 | $5,000
+- Expected cost | 4,000 | 5,200
+- Whole contract | 1,000 | (200)
+- Share recognized | 40% | __All of it__
+- To date | 400 | (200)
+- (total) This year | $400 | ($600)
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00519">
@@ -581,6 +737,19 @@ Kodiak Corp. builds a warehouse on Polar Inc.'s land for \$4,000,000 and recogni
   > This compares billings with costs incurred. Under ASC 606, the contract position compares billings with revenue recognized.
 
 Kodiak is 40% complete (\$1,280,000 ÷ \$3,200,000), so it has recognized \$1,600,000 of revenue. It has billed \$1,800,000, which is \$200,000 more than it has earned, so it reports a \$200,000 contract liability. Of the billings, \$300,000 is uncollected and is reported as accounts receivable. When revenue runs ahead of billings, the difference is a contract asset instead.
+
+```drawing
+id: FIG-BAR-01283
+# Kodiak has billed $200,000 ahead of its work
+text: Bars to compare. Earned: 40% of $4,000,000: $1,600,000 (revenue) and $200,000. Billed: $1,800,000: $1,500,000 (collected) and $300,000 (receivable). The $200,000 billed but not earned is the contract liability.
+stack max=1800000 Earned: 40% of $4,000,000
+- gray 1600000 $1,600,000 ;; Revenue
+- (hatch) 200000 $200,000
+stack max=1800000 Billed: $1,800,000
+- gray 1500000 $1,500,000 ;; Collected
+- dark 300000 $300,000 ;; Receivable
+small The $200,000 billed but not earned is the contract liability.
+```
 
 </MultipleChoice>
 
@@ -616,6 +785,18 @@ What amount of revenue should Kodiak recognize from these shipments for Year 1?
   > This recognizes all three shipments when they leave Kodiak's plant. An acceptance clause delays control when the seller cannot objectively determine that the specifications are met, and goods on trial are not sold until the trial ends or the customer accepts them.
 
 An acceptance clause is a formality when the seller can objectively determine that the goods meet the agreed specifications, as Kodiak did for the standard pumps, so their \$300,000 is Year 1 revenue. The custom system's acceptance depends on tests Kodiak cannot perform itself, so control passes on January 12, Year 2. The trial pumps are not sold until the customer accepts them or the trial ends, also in Year 2.
+
+```drawing
+id: FIG-BAR-01284
+# Only one shipment was sold before the year ended
+text: A timeline. Late December: Tested pumps, $300,000. January 12: Custom system accepted, $500,000. January 25: Trial ends, $200,000.
+timeline 0..30
+- year gray 0..6 Year 1
+- year gray 6..30 Year 2
+- 2 w=340 Late December ;; Tested pumps, $300,000
+- 17 w=400 January 12 ;; Custom system accepted, $500,000
+- 30 w=340 January 25 ;; Trial ends, $200,000
+```
 
 </MultipleChoice>
 
@@ -665,6 +846,20 @@ Bear Co. sells products A, B, and C to Polar Inc. for \$112,000. Bear regularly 
 
 The standalone selling prices total \$140,000, so the contract carries a \$28,000 discount. Bear regularly sells B and C together for \$72,000, a \$28,000 discount from their \$100,000 of standalone selling prices, and sells A at full price. That is observable evidence that the whole discount belongs to B and C. A is allocated \$40,000, and the remaining \$72,000 is split between B and C by standalone selling price: B gets \$72,000 × (\$60,000 ÷ \$100,000) = \$43,200 and C gets \$28,800.
 
+```drawing
+id: FIG-BAR-01285
+# Product A has no part in the discount
+text: Bars to compare. Product A, at its full $40,000: $40,000. Product B, at $60,000 on its own: $43,200 (allocated) and $16,800 (discount). Product C, at $40,000 on its own: $28,800 (allocated) and $11,200 (discount).
+stack max=60000 Product A, at its full $40,000
+- gray 40000 $40,000
+stack max=60000 Product B, at $60,000 on its own
+- green 43200 $43,200 ;; Allocated
+- (hatch) 16800 $16,800 ;; Discount
+stack max=60000 Product C, at $40,000 on its own
+- green 28800 $28,800 ;; Allocated
+- (hatch) 11200 $11,200 ;; Discount
+```
+
 </MultipleChoice>
 
 #### Changes in the Transaction Price {/* #changes-in-the-transaction-price */}
@@ -687,6 +882,20 @@ On January 1, Year 1, Bear Co. delivers equipment to Polar Inc. and begins suppo
   > This allocates the bonus using the current standalone selling prices (80% to the equipment). A change in the transaction price is allocated on the same basis as at contract inception.
 
 At inception, the \$600,000 is allocated by standalone selling price: two-thirds (\$400,000) to the equipment and one-third (\$200,000) to the support. Year 1 revenue before the change is \$400,000 + \$100,000 = \$500,000. The \$60,000 increase is allocated on the same basis: \$40,000 to the equipment, recognized at once because the equipment has been delivered, and \$20,000 to the support, half of which relates to the year of support already provided. Year 1 revenue is \$500,000 + \$40,000 + \$10,000 = \$550,000.
+
+```drawing
+id: FIG-BAR-01286
+# The new $60,000 follows the same two-thirds and one-third
+text: Bars to compare. Equipment, delivered: all of it is Year 1 revenue: $400,000 (two-thirds of $600,000) and $40,000. Support, half provided: $100,000 (Year 1) and $110,000 (Year 2). The new $60,000 adds $40,000 to the equipment and $10,000 to the first year of support.
+stack max=440000 Equipment, delivered: all of it is Year 1 revenue
+- gray 400000 $400,000 ;; Two-thirds of $600,000
+- green 40000 $40,000
+stack max=440000 Support, half provided
+- gray 100000 $100,000 ;; Year 1
+- green 10000
+- (hatch) 110000 $110,000 ;; Year 2
+small The new $60,000 adds $40,000 to the equipment and $10,000 to the first year of support.
+```
 
 </MultipleChoice>
 
@@ -725,6 +934,18 @@ In Year 1, Polar Inc. contracts to sell Bear Co. 1,000 distinct units of a produ
 
 A modification is a separate contract only if it adds distinct goods at their standalone selling price. The \$70 price is a discount, so it is not. Because the remaining units are distinct from the 500 already delivered, Polar accounts for the modification as if it ended the old contract and began a new one. The consideration not yet recognized, \$50,000 for the original units plus \$35,000 for the added ones, is spread over the 1,000 remaining units at \$85 each. Year 2 revenue is 600 × \$85 = \$51,000, and the \$50,000 recognized in Year 1 is not changed.
 
+```drawing
+id: FIG-BAR-01287
+# The 1,000 units left share one average price
+text: Bars to compare. Not yet recognized: $85,000: $50,000 (500 units at $100) and $35,000 (500 units at $70). Spread over all 1,000 units, at $85: $51,000 (600 delivered in Year 2) and $34,000 (400 to come).
+stack max=85000 Not yet recognized: $85,000
+- gray 50000 $50,000 ;; 500 units at $100
+- dark 35000 $35,000 ;; 500 units at $70
+stack max=85000 Spread over all 1,000 units, at $85
+- green 51000 $51,000 ;; 600 delivered in Year 2
+- (hatch) 34000 $34,000 ;; 400 to come
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00524">
@@ -741,6 +962,24 @@ Polar Inc. uses cost-to-cost on a \$3,000,000 contract to build a factory, with 
   > Cumulative revenue of 80% (\$2,000,000 ÷ \$2,500,000) × \$3,900,000 = \$3,120,000, less the \$1,200,000 recognized in Year 1.
 
 Because the added work is not distinct from the rest of the factory, the modification is treated as part of the existing contract. The price becomes \$3,900,000 and estimated costs \$2,500,000. On the modification date, Polar was 32% complete (\$800,000 ÷ \$2,500,000), so cumulative revenue should be \$1,248,000, and it records a \$48,000 catch-up. By year-end it is 80% complete, so cumulative revenue is \$3,120,000, and Year 2 revenue is \$3,120,000 - \$1,200,000 = \$1,920,000.
+
+```drawing
+id: FIG-BAR-01288
+# The change moves the price and the progress at once
+text: A table. End of Year 1, Complete: 40%; Price: $3,000,000; Revenue to date: $1,200,000. After the change, Complete: 32%; Price: 3,900,000; Revenue to date: 1,248,000. End of Year 2, Complete: 80%; Price: 3,900,000; Revenue to date: 3,120,000. Year 2 revenue, Revenue to date: $1,920,000.
+table | Complete | Price | Revenue to date
+- End of Year 1 | 40% | $3,000,000 | $1,200,000
+- After the change | 32% | 3,900,000 | 1,248,000
+- End of Year 2 | 80% | 3,900,000 | 3,120,000
+- (total) Year 2 revenue | | | $1,920,000
+[phone]
+table | Complete | Revenue to date
+- End of Year 1 | 40% | $1,200,000
+- After the change | 32% | 1,248,000
+- End of Year 2 | 80% | 3,120,000
+- (total) Year 2 revenue | | $1,920,000
+small The change raises the price from $3,000,000 to $3,900,000.
+```
 
 </MultipleChoice>
 
@@ -794,6 +1033,18 @@ On January 1, Year 1, Bear Co. licenses its brand name to Polar Inc. for four ye
 
 A license of symbolic IP, such as a brand name, gives the customer a right to access the IP as it exists throughout the license period, so the fixed fee is recognized over time: \$400,000 ÷ 4 = \$100,000 for Year 1. The royalty falls under the exception for sales-based and usage-based royalties, so Bear does not estimate it at inception. It recognizes royalty revenue at the later of the customer's sale and the satisfaction of the performance obligation the royalty relates to, which here means as Polar sells: \$2,500,000 × 3% = \$75,000. Year 1 revenue is \$175,000, and Bear reports the \$300,000 of the fee not yet earned as a contract liability.
 
+```drawing
+id: FIG-BAR-01289
+# The fee follows time, and the royalty follows sales
+text: Bars to compare. The $400,000 fee, over four years: $100,000 (Year 1) and $300,000 (a contract liability). The 3% royalty on $12,000,000 of expected sales: $75,000 (Year 1 sales) and $285,000 (sales not made yet).
+stack max=400000 The $400,000 fee, over four years
+- green 100000 $100,000 ;; Year 1
+- (hatch) 300000 $300,000 ;; A contract liability
+stack max=400000 The 3% royalty on $12,000,000 of expected sales
+- green 75000 $75,000 ;; Year 1 sales
+- (hatch) 285000 $285,000 ;; Sales not made yet
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00526">
@@ -810,6 +1061,17 @@ On January 1, Year 1, Grizzly Inc. licenses accounting software to Kodiak Corp. 
   > This recognizes everything at signing. The updates are a separate performance obligation, so their \$90,000 is recognized as Grizzly provides them over the three years.
 
 Software is functional IP, so a license to it is a right to use the software as it exists when the license is granted, recognized at the point in time the customer can first use it. Promised updates are usually a separate performance obligation. The \$360,000 equals the two standalone selling prices, so the license gets \$270,000, recognized on January 1, Year 1, and the updates get \$90,000, recognized evenly at \$30,000 a year. Year 1 revenue is \$300,000.
+
+```drawing
+id: FIG-BAR-01290
+# The license counts at once, and the updates year by year
+text: Bars to compare. License: all of it on January 1, Year 1: $270,000. Updates: $30,000 a year: Year 1 and Years 2 and 3.
+stack max=270000 License: all of it on January 1, Year 1
+- green 270000 $270,000
+stack max=270000 Updates: $30,000 a year
+- green 30000 Year 1
+- (hatch) 60000 Years 2 and 3
+```
 
 </MultipleChoice>
 
@@ -870,6 +1132,17 @@ What amount of revenue should Polar report for Year 1?
 
 A principal controls the goods before they pass to the customer and reports revenue gross; an agent arranges for another party to provide them and reports its fee. For the outdoor gear, Polar has the inventory risk, sets the price, and is responsible for the goods, so it reports \$2,000,000 of revenue and \$1,500,000 of cost of sales. For the home goods, the suppliers do all three, so Polar reports its \$450,000 fee. Revenue is \$2,000,000 + \$450,000 = \$2,450,000.
 
+```drawing
+id: FIG-BAR-01291
+# Only part of what customers paid is Polar's revenue
+text: Bars to compare. Outdoor gear: customers paid $2,000,000: $2,000,000 (all of it, as the principal). Home goods: customers paid $3,000,000: $450,000 (its 15% fee) and $2,550,000 (the suppliers' money).
+stack max=3000000 Outdoor gear: customers paid $2,000,000
+- green 2000000 $2,000,000 ;; All of it, as the principal
+stack max=3000000 Home goods: customers paid $3,000,000
+- green 450000 $450,000 ;; Its 15% fee
+- (hatch) 2550000 $2,550,000 ;; The suppliers' money
+```
+
 </MultipleChoice>
 
 ### Nonrefundable Upfront Fees {/* #nonrefundable-upfront-fees */}
@@ -898,6 +1171,19 @@ On July 1, Year 1, Grizzly Inc. begins a one-year contract to process Kodiak Cor
   > This recognizes the whole setup fee at signing. Setting up the account transfers no service to Kodiak, so the fee is not revenue when it is charged.
 
 A nonrefundable upfront fee for an activity that transfers nothing to the customer is an advance payment for the future services. Because the option to renew without paying the fee again is a material right, the fee is recognized over the three years Kodiak is expected to buy the service, \$1,000 a month. Year 1 revenue for July through December is 6 × (\$4,000 + \$1,000) = \$30,000.
+
+```drawing
+id: FIG-BAR-01292
+# One setup fee stretches over three years of service
+text: A timeline. July 1, Year 1: Pays $36,000. December 31, Year 1. July 1, Year 2: Renews, no fee. July 1, Year 3: Renews, no fee. A period: $6,000. A period: $30,000, at $1,000 a month.
+timeline 0..36
+- 0 w=340 July 1, Year 1 ;; Pays $36,000
+- 6 ^ w=340 December 31, Year 1
+- 12 w=300 July 1, Year 2 ;; Renews, no fee
+- 24 w=300 July 1, Year 3 ;; Renews, no fee
+- span green 0..6 $6,000
+- span gray 6..36 $30,000, at $1,000 a month
+```
 
 </MultipleChoice>
 
@@ -939,6 +1225,18 @@ Grizzly Inc. reports Year 2 revenue of \$7,665,000, accounts receivable of \$1,3
   > This removes the sale from revenue but not from receivables: \$1,365,000 ÷ \$7,300,000 × 365. The billing is reversed too, because the customer has no obligation to pay until delivery.
 
 Control passed on January 4, Year 3, so the sale belongs in Year 3, and the correction removes \$365,000 from both revenue and receivables. Corrected DSO is \$1,000,000 ÷ \$7,300,000 × 365 = 50.0 days. The cutoff error explains 15 of the 17 days added since Year 1, because a sale billed at year-end sits entirely in receivables.
+
+```drawing
+id: FIG-BAR-01293
+# Billed in one year, sold in the next
+text: A timeline. December 30: Billed $365,000. January 4: Shipped: control passes. Without the sale: $1,000,000 ÷ $7,300,000 × 365 is 50.0 days.
+timeline 0..6
+- year gray 0..2 Year 2
+- year gray 2..6 Year 3
+- 0.5 w=340 December 30 ;; Billed $365,000
+- 5 w=420 January 4 ;; __Shipped: control passes__
+small Without the sale: $1,000,000 ÷ $7,300,000 × 365 is 50.0 days.
+```
 
 </MultipleChoice>
 
@@ -994,6 +1292,26 @@ Which of the following most likely explains the change in Q4?
   > Revenue rose by \$700,000 while billings and new subscriptions were about flat, and the contract liability fell by \$550,000, so revenue was drawn out of deferred revenue faster than the service was provided.
 
 For subscriptions billed in advance, billings flow into the contract liability, and revenue flows out of it evenly over each term. Revenue recognized ratably changes slowly, so with flat billings and flat new subscriptions, a 30% jump in one quarter does not fit. The contract liability confirms it: \$4,800,000 + \$2,450,000 - \$3,000,000 = \$4,250,000, a drop of \$550,000. The likely error is recognizing subscription revenue for service not yet provided, such as recording some annual subscriptions in full at the start of the term. The next step is to trace a sample of Q4 revenue entries to the subscription contracts, recompute the ratable amounts, and move any excess back to the contract liability.
+
+```drawing
+id: FIG-BAR-01294
+# Revenue jumped while billings stood still
+text: Columns. Billings: $2,400 (Q3), $2,450 (Q4). Revenue: $2,300 (Q3), $3,000 (Q4). Contract liability: $4,800 (Q3), $4,250 (Q4). In thousands.
+columns h=380 $
+- (legend) gray Q3
+- (legend) green Q4
+- Billings | 2400 | 2450
+- Revenue | 2300 | 3000
+- Contract liability | 4800 | 4250
+small In thousands.
+[phone]
+columns h=380 $
+- (legend) gray Q3
+- (legend) green Q4
+- Billings | 2400 | 2450
+- Revenue | 2300 | 3000
+small In thousands. The contract liability fell from $4,800 to $4,250.
+```
 
 </MultipleChoice>
 
@@ -1093,6 +1411,18 @@ Kodiak Corp. sells Grizzly Inc. custom equipment, installation, and maintenance 
 
 Step 3 sets the transaction price at \$900,000, because the bonus is constrained: Kodiak has no experience on which to base a conclusion that a significant reversal will not occur. Step 4 allocates the price by relative standalone selling price, giving the equipment \$900,000 × 80% = \$720,000. Step 5 recognizes the equipment over time: \$720,000 × 40% = \$288,000. Installation and maintenance have not started, so they add nothing for Year 1.
 
+```drawing
+id: FIG-BAR-01295
+# From the price of everything to the work done so far
+text: Bars to compare. Step 4: the $900,000, without the bonus: $720,000 (equipment, 80%) and $180,000 (the rest). Step 5: the equipment is 40% complete: $288,000 (Year 1 revenue) and $432,000 (later).
+stack max=900000 Step 4: the $900,000, without the bonus
+- green 720000 $720,000 ;; Equipment, 80%
+- gray 180000 $180,000 ;; The rest
+stack max=900000 Step 5: the equipment is 40% complete
+- green 288000 $288,000 ;; Year 1 revenue
+- (hatch) 432000 $432,000 ;; Later
+```
+
 </MultipleChoice>
 
 ---
@@ -1157,6 +1487,17 @@ Kodiak concludes that it is probable that a significant reversal of cumulative r
 
 With many possible outcomes, the expected value of the success fee is \$0 × 10% + \$150,000 × 30% + \$300,000 × 40% + \$400,000 × 20% = \$245,000. The constraint then limits the variable consideration included to the amount for which a significant reversal of cumulative revenue is not probable, \$150,000. The transaction price is \$1,000,000 + \$150,000 = \$1,150,000, and Kodiak updates it as the uncertainty resolves.
 
+```drawing
+id: FIG-BAR-01296
+# The constraint cuts the expected fee down to $150,000
+text: Bars to compare. Expected value of the success fee: $245,000. What can go into the price: $150,000 (a reversal is not likely) and $95,000 (too uncertain).
+stack max=245000 Expected value of the success fee
+- gray 245000 $245,000
+stack max=245000 What can go into the price
+- green 150000 $150,000 ;; A reversal is not likely
+- (hatch) 95000 $95,000 ;; Too uncertain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00535">
@@ -1174,6 +1515,16 @@ In December, Year 1, Panda Industries sells and delivers \$800,000 of products t
 
 Coupons that Panda reimburses to Polar are consideration payable to a customer, and so is the handling fee, because neither buys a distinct good or service. The amount Panda expects to pay is variable consideration, estimated from its experience: 100,000 × 30% = 30,000 coupons at \$1.10, or \$33,000. Revenue is \$800,000 - \$33,000 = \$767,000.
 
+```drawing
+id: FIG-BAR-01297
+# Count every coupon that Panda expects to pay for
+text: A bar. 100,000 coupons, at $1.10 for each one redeemed: 10,000 (so far), 20,000 (still expected) and 70,000 (never redeemed).
+stack max=100000 100,000 coupons, at $1.10 for each one redeemed
+- green 10000 10,000 ;; So far
+- green 20000 20,000 ;; Still expected
+- (hatch) 70000 70,000 ;; Never redeemed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00536">
@@ -1190,6 +1541,15 @@ Kodiak Corp. provides four services under separate contracts. For which of the f
   > If Kodiak stopped partway, another carrier would not have to redo the distance already covered, so the customer receives and consumes the benefit of the transport as Kodiak performs.
 
 The first over-time criterion is met when the customer simultaneously receives and consumes the benefits as the seller performs. The test is whether another provider taking over the remaining work would have to substantially redo the work done so far. A carrier taking over a shipment midway would not, so transport is satisfied over time. Work whose benefit reaches the customer only at the end, such as a finished return or a machine built in the seller's plant, fails this criterion.
+
+```drawing
+id: FIG-BAR-01298
+# What happens when another firm takes over halfway?
+text: Freight: The next carrier goes on from there. Tax return: The next preparer starts again.
+cards h=210
+- ![delivery-truck] Freight ;; The next carrier goes on from there
+- ![tax-return] Tax return ;; The next preparer starts again
+```
 
 </MultipleChoice>
 
@@ -1225,6 +1585,19 @@ On January 1, Year 1, Grizzly Inc. licensed its payroll software to Kodiak Corp.
 
 A license to software, which is functional IP, is a right to use the IP as it exists when the license is granted, recognized at a point in time. For a renewal, that point cannot come before the renewal period begins, because Kodiak cannot use and benefit from the renewed rights until then. Grizzly reports the \$100,000 as a contract liability from October 1, Year 3, and recognizes it on January 1, Year 4.
 
+```drawing
+id: FIG-BAR-01299
+# Paid in October, recognized when the new term begins
+text: A timeline. October 1: Pays $100,000. January 1, Year 4: $100,000 of revenue. A period: Kodiak can use the renewed license.
+timeline 0..27
+- year gray 0..3 Year 3
+- year gray 3..15 Year 4
+- year gray 15..27 Year 5
+- 0 w=340 October 1 ;; Pays $100,000
+- 3 ^ w=420 January 1, Year 4 ;; __$100,000 of revenue__
+- span green 3..27 Kodiak can use the renewed license
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00539">
@@ -1241,6 +1614,19 @@ Grizzly Inc. reports fourth-quarter revenue of \$9,000,000 and gross profit of \
   > This removes the \$2,000,000 of furniture sales but leaves Grizzly's \$200,000 fee out of revenue while keeping it in gross profit (\$2,700,000 ÷ \$7,000,000).
 
 The suppliers set the price, fulfill the orders, and bear the inventory risk, so Grizzly is an agent for the furniture and reports only its \$200,000 fee as revenue. Corrected revenue is \$9,000,000 - \$2,000,000 + \$200,000 = \$7,200,000. Gross profit does not change, because the fee was already the difference between the \$2,000,000 and the \$1,800,000. The corrected gross margin is \$2,700,000 ÷ \$7,200,000 = 37.5%, above the third quarter's 36%, so all of the apparent drop came from reporting the agency sales gross.
+
+```drawing
+id: FIG-BAR-01300
+# The same profit on less revenue is a higher margin
+text: Bars to compare. As recorded: a margin of 30%: $2,700,000 (gross profit) and $6,300,000 (cost of sales). As an agent for the furniture: 37.5%: $2,700,000 (gross profit), $4,500,000 (cost of sales) and $1,800,000 (the suppliers').
+stack max=9000000 As recorded: a margin of 30%
+- green 2700000 $2,700,000 ;; Gross profit
+- gray 6300000 $6,300,000 ;; Cost of sales
+stack max=9000000 As an agent for the furniture: 37.5%
+- green 2700000 $2,700,000 ;; Gross profit
+- gray 4500000 $4,500,000 ;; Cost of sales
+- (hatch) 1800000 $1,800,000 ;; The suppliers'
+```
 
 </MultipleChoice>
 
@@ -1259,6 +1645,17 @@ Panda Industries bills one-year software subscriptions in advance and recognizes
 
 For a business that bills in advance, the ending contract liability equals the beginning balance plus billings minus the revenue recognized from it. With the correct ending balance of \$600,000, revenue is \$500,000 + \$1,200,000 - \$600,000 = \$1,100,000. Panda's ledger shows \$1,250,000 and an ending liability of \$450,000, so it recognized \$150,000 too much revenue and should move it back to the contract liability.
 
+```drawing
+id: FIG-BAR-01301
+# Start from the balance that is right, and solve for revenue
+text: A T account of Contract liability: credit side, Start, $500,000; credit side, Billings, $1,200,000; debit side, Revenue, $1,100,000; credit side, End, $600,000.
+tacct Contract liability
+- right Start | 500,000
+- right Billings | 1,200,000
+- left __Revenue__ | 1,100,000
+- right (total) End | 600,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00541">
@@ -1275,5 +1672,17 @@ Bear Co. sells Kodiak Corp. custom equipment and two years of maintenance for \$
   > This uses the equipment's standalone selling price of \$600,000 instead of its allocated share of the discounted fixed price ((\$600,000 + \$80,000) × 50%).
 
 The \$40,000 discount on the fixed price is spread over both obligations by standalone selling price, so the equipment receives \$760,000 × (\$600,000 ÷ \$800,000) = \$570,000. The bonus depends only on the equipment's performance, so it is allocated entirely to the equipment, giving \$650,000. The equipment is recognized over time, so Year 1 revenue is \$650,000 × 50% = \$325,000. Maintenance has not begun and adds nothing.
+
+```drawing
+id: FIG-BAR-01302
+# They share the discount, but not the bonus
+text: A table. Standalone price, Equipment: $600,000; Maintenance: $200,000. Its share of the $760,000, Equipment: 570,000; Maintenance: 190,000. Bonus, Equipment: 80,000; Maintenance: 0. Allocated, Equipment: $650,000; Maintenance: $190,000. The equipment is 50% complete, so Year 1 revenue is $325,000.
+table | Equipment | Maintenance
+- Standalone price | $600,000 | $200,000
+- Its share of the $760,000 | 570,000 | 190,000
+- Bonus | __80,000__ | 0
+- (total) Allocated | $650,000 | $190,000
+small The equipment is 50% complete, so Year 1 revenue is $325,000.
+```
 
 </MultipleChoice>

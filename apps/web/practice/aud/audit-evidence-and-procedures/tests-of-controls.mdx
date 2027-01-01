@@ -48,6 +48,18 @@ Each month, a staff accountant at Polar Inc. reconciles cash to the bank stateme
 
 The four procedures differ in strength. Inquiry is the weakest and not enough alone; observation covers only the moment observed; inspection of initials or other sign-offs shows that the control was performed; and reperformance, in which the auditor independently executes the control, shows whether it produced the right result. Reperformance is the strongest evidence and suits reconciliations. Because the control operates once a month and the auditor relies on it for the year, the auditor selects months from across the year and, for each, agrees the balances to the ledger and the bank statement and checks the reconciling items, such as tracing outstanding checks to the next month's statement. The population is the twelve reconciliations.
 
+```drawing
+id: FIG-AUD-01082
+# Each stronger procedure shows more about the control
+text: A timeline. Inquiry: What people say. Observation: One moment. Inspection: It was signed. Reperformance: It came out right. From the weakest evidence to the strongest.
+timeline 0..3 pad=110
+- 0 w=300 Inquiry ;; What people say
+- 1 w=300 Observation ;; One moment
+- 2 w=300 Inspection ;; It was signed
+- 3 w=340 __Reperformance__ ;; It came out right
+small From the weakest evidence to the strongest
+```
+
 </MultipleChoice>
 
 ## Testing Management Review Controls {/* #testing-management-review-controls */}
@@ -68,6 +80,15 @@ Each month, the controller of Panda Industries reviews a system report of slow-m
   > Comparing the count with the ledger is a substantive procedure for the existence of inventory. It gives no evidence about the controller's review of slow-moving items.
 
 A review control is tested by finding out what the reviewer looks for, selecting items that met those criteria, and inspecting how they were resolved, as the auditor did here. Because the review works from a system report, it is only as good as that report: an item missing from it is never reviewed. So the auditor also determines whether it needs evidence that the report is complete and accurate, such as tests of the IT general controls over the report, which AU-C 330 calls indirect controls. Initials would add nothing to the evidence the auditor already has, the total of the write-downs does not show whether the review is precise, and the count tests the inventory balance, not the review.
+
+```drawing
+id: FIG-AUD-01083
+# An item left off the report never reaches the review
+text: A bar. Panda's slow-moving inventory: On the report (reviewed) and Left off (nobody decides).
+stack max=100 Panda's slow-moving inventory
+- gray 75 On the report ;; Reviewed
+- (hatch) 25 Left off ;; __=yellow Nobody decides__
+```
 
 </MultipleChoice>
 
@@ -132,6 +153,21 @@ The auditor of Bear Co., a nonissuer, found nine controls effective in Year 1 an
 
 Under AU-C 330, the auditor may use evidence from a prior audit about a control that does not address a significant risk, after confirming through inquiry combined with observation or inspection that it has not changed. Two limits apply: each such control must be tested at least once in every third audit, and the auditor should test some controls in each audit, so that the relied-on controls are not all tested in one year and left untested for the next two. Testing three controls in each of the Year 2, Year 3, and Year 4 audits meets both: no control goes more than two audits without a test, and every audit includes some testing. Testing all nine in Year 4 meets the first limit but not the second, and waiting until Year 5 or until a control changes meets neither. In an issuer audit, PCAOB standards have no rotation at all.
 
+```drawing
+id: FIG-AUD-01084
+# Nine controls, tested three at a time
+text: A table. Three each year, Year 2: 3; Year 3: 3; Year 4: 3. All in Year 4, Year 2: 0; Year 3: 0; Year 4: 9. Wait until Year 5, Year 2: 0; Year 3: 0; Year 4: 0.
+table Controls tested in | Year 2 | Year 3 | Year 4
+- Three each year | 3 | 3 | 3
+- All in Year 4 | __=yellow 0__ | __=yellow 0__ | 9
+- Wait until Year 5 | 0 | 0 | __=yellow 0__
+[phone]
+table Tested in | Year 2 | Year 3 | Year 4
+- Three a year | 3 | 3 | 3
+- All in Year 4 | __=yellow 0__ | __=yellow 0__ | 9
+- Wait to Year 5 | 0 | 0 | __=yellow 0__
+```
+
 </MultipleChoice>
 
 ## Benchmarking Automated Controls {/* #benchmarking-automated-controls */}
@@ -152,6 +188,20 @@ Honeycomb & Hollow LLP tested an automated discount control at Cub Entertainment
   > The IT general controls must be tested again in the current year. Effective change controls in Year 2 do not show that the program was protected in Year 3.
 
 Under PCAOB standards, the auditor obtains evidence each year about the controls it relies on, with no three-year rotation. Benchmarking (AS 2201, Appendix B) lets that evidence for an automated control come from somewhere other than retesting the control: the IT general controls over program changes, access to programs, and computer operations must be effective and tested again in the current year, and the auditor verifies that the control has not changed since the baseline. With both done in Year 3, Honeycomb may conclude that the control remains effective. Inquiry alone, the Year 2 tests of the IT general controls, and the AICPA rotation for nonissuers do not meet the requirement. The baseline is not permanent either: after a period that depends on the circumstances, Honeycomb tests the control again to set a new one.
+
+```drawing
+id: FIG-AUD-01085
+# The general controls are tested anew each year
+text: A timeline. A period: Discount control. A period: IT general controls. A period: IT general controls, again. In Years 2 and 3, also check that the discount control has not changed.
+timeline 0..3 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- year gray 2..3 Year 3
+- span green 0..1 Discount control
+- span gray 1..2 IT general controls
+- span green 2..3 IT general controls, __again__
+small In Years 2 and 3, also check that the discount control has not changed.
+```
 
 </MultipleChoice>
 
@@ -174,6 +224,15 @@ On May 1, Year 1, Kodiak Partners replaced a supervisor's approval of refunds wi
 
 When a control changes during the year, the old and new versions are different controls, and each supports reliance only for the time it operated, and only if it is tested. Kodiak's automated limit, tested along with its IT general controls, supports control risk below the maximum for refunds from May through December. The manual approval was not tested, so control risk for refunds from January through April stays at the maximum, and the auditor designs the substantive procedures for refunds in those months accordingly. To rely on refund controls for the whole year, the auditor would also have to test the manual approval for January through April.
 
+```drawing
+id: FIG-AUD-01086
+# Control risk changes on the day the control does
+text: A bar. The year's refunds: January to April (approval, not tested: maximum) and May to December (automated limit, tested: below the maximum).
+stack max=12 The year's refunds
+- green 4 January to April ;; Approval, not tested: __maximum__
+- gray 8 May to December ;; Automated limit, tested: below the maximum
+```
+
 </MultipleChoice>
 
 ## Using the Results: Control Risk and Substantive Testing {/* #using-the-results-control-risk-and-substantive-testing */}
@@ -194,6 +253,21 @@ The auditor of Polar Inc. planned to assess control risk for receivables as low,
   > The results of tests of controls set control risk. A deviation rate above the tolerable rate means the planned low assessment cannot stand.
 
 The sample deviation rate is 6 ÷ 60 = 10%, above the 5% tolerable rate, so the control cannot be relied on as planned, and control risk is assessed at or near the maximum rather than low. Control risk and the needed amount of substantive testing move in the same direction: with higher control risk, the risk of material misstatement rises, the detection risk the auditor can accept falls, and the auditor expands its substantive tests of details for existence, for example by confirming more receivables.
+
+```drawing
+id: FIG-AUD-01087
+# The work on details rises with control risk
+text: A table. Control risk, Planned: Low; After 6 deviations in 60: Higher. Detection risk allowed, Planned: Higher; After 6 deviations in 60: Lower. Tests of details, Planned: Fewer; After 6 deviations in 60: More.
+table | Planned | After 6 deviations in 60
+- Control risk | Low | __Higher__
+- Detection risk allowed | Higher | Lower
+- (total) Tests of details | Fewer | __More__
+[phone]
+table | Planned | After the test
+- Control risk | Low | __Higher__
+- Detection risk allowed | Higher | Lower
+- (total) Tests of details | Fewer | __More__
+```
 
 </MultipleChoice>
 

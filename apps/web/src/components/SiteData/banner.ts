@@ -63,9 +63,10 @@ function start(ask: boolean): void {
           consentModal: {
             title: "May we learn from how you study?",
             description:
-              "With your permission, we collect the pages you study and for how long, your first " +
-              "answers to practice questions, and settings such as the text size. We use them to " +
-              `improve CPA Bear and for research. The site works the same either way. ${POLICY}`,
+              "With your permission, we collect the pages you study and for how long, your answers " +
+              "to practice questions, how you use flashcards and Ask AI, and settings such as the " +
+              "text size. We use them to improve CPA Bear and for research. The site works the " +
+              `same either way. ${POLICY}`,
             acceptAllBtn: "Allow",
             acceptNecessaryBtn: "Decline",
             showPreferencesBtn: "Choose what to allow",
@@ -81,10 +82,10 @@ function start(ask: boolean): void {
             sections: [
               {
                 description:
-                  "We collect the pages you study and for how long, your first answers to practice " +
-                  "questions, and settings such as the text size and the width of the Ask AI " +
-                  "panel. You decide what we may use them for, and you can change your mind here at " +
-                  `any time. The ${POLICY} says more.`,
+                  "We collect the pages you study and for how long, your answers to practice " +
+                  "questions, the flashcards you turn over, whether you pick or type your questions " +
+                  "to Ask AI, and settings such as the text size. You decide what we may use them " +
+                  `for, and you can change your mind here at any time. The ${POLICY} says more.`,
               },
               { title: "Improve CPA Bear", linkedCategory: "improve" },
               {

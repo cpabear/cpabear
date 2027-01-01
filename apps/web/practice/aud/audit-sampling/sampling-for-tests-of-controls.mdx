@@ -48,6 +48,26 @@ In a sample of 100 Grizzly Industries vouchers, the auditor finds 2 deviations i
 
 When one sample serves several attributes, the auditor counts the deviations, computes a sample deviation rate, and finds an upper deviation rate for each attribute separately, then compares each with that attribute's own tolerable rate. Approval has a sample rate of 2 ÷ 100 = 2% and an upper rate of 6.2%, within its 7% tolerable rate, so the auditor can rely on it as planned. The receiving report has a sample rate of 1 ÷ 100 = 1% and an upper rate of 4.7%, above its 4% tolerable rate, so it cannot. The attribute with fewer deviations fails because its tolerable rate is lower.
 
+```drawing
+id: FIG-AUD-00589
+# The attribute with fewer deviations is the one that fails
+text: Bars to compare. Approval: 6.2% in all: 2% (found), 4.2% (allowance) and Limit: 7%. Receiving report: 4.7% in all: 1% (found), 3.7% (allowance) and Limit: 4%.
+stack max=9 Approval: 6.2% in all
+- gray 2 2% ;; Found
+- green 4.2 4.2% ;; Allowance
+- (mark) 7 Limit: 7%
+stack max=9 Receiving report: 4.7% in all
+- gray 1 1% ;; Found
+- green 3.7 3.7% ;; Allowance
+- (mark) 4 Limit: 4%
+[phone]
+table | Approval | Receiving report
+- Found | 2% | 1%
+- Allowance | 4.2% | 3.7%
+- Upper rate | 6.2% | __=yellow 4.7%__
+- (total) Tolerable rate | 7% | 4%
+```
+
 </MultipleChoice>
 
 ## Defining the Population and Sampling Unit {/* #defining-the-population-and-sampling-unit */}
@@ -153,6 +173,15 @@ In a statistical sample of 60 Kodiak Partners credit applications, the auditor f
 
 The sample deviation rate is 0 ÷ 60 = 0%, but the true rate could be higher, and the upper deviation rate at 95% confidence is 4.9%. Because 4.9% exceeds the 4% tolerable rate, the control is not operating effectively enough to rely on as planned. A sample of 60 was too small to support so low a tolerable rate, even with no deviations. The auditor may examine more applications and evaluate them together with the original 60, or assess control risk higher and expand its substantive procedures.
 
+```drawing
+id: FIG-AUD-00593
+# Nothing was found, and the upper rate is still too high
+text: A bar. Upper rate: 4.9%: 4.9% (nothing found, so it is all allowance) and Limit: 4%.
+stack max=6.5 Upper rate: 4.9%
+- green 4.9 4.9% ;; Nothing found, so it is all allowance
+- (mark) 4 Limit: 4%
+```
+
 </MultipleChoice>
 
 ## Evaluating a Nonstatistical Sample {/* #evaluating-a-nonstatistical-sample */}
@@ -194,6 +223,16 @@ The auditor finds 3 deviations in a sample of 60 Bear Co. credit memos, so the u
   > This keeps only the original sample (3 ÷ 60). Once the auditor extends the sample, the additional items are evaluated with the original ones.
 
 An auditor whose initial sample fails may test more items, but it must evaluate the original and additional items together as one sample; it cannot discard the original deviations or keep adding items until the results look acceptable. The combined sample has 4 deviations in 100 credit memos, a sample deviation rate of 4 ÷ 100 = 4%. The auditor then finds the upper deviation rate for 4 deviations in 100 and compares it with the 5% tolerable rate. If it still exceeds 5%, the auditor reassesses control risk at a higher level, expands substantive procedures, looks for other controls that address the same risk, and evaluates the deviations as a control deficiency.
+
+```drawing
+id: FIG-AUD-00595
+# The first 60 stay in the sample
+text: A table. First sample, Tested: 60; Deviations: 3; Rate: 5.00%. Added items, Tested: 40; Deviations: 1; Rate: 2.50%. Together, Tested: 100; Deviations: 4; Rate: 4.00%.
+table | Tested | Deviations | Rate
+- First sample | 60 | 3 | 5.00%
+- Added items | 40 | 1 | 2.50%
+- (total) Together | 100 | 4 | __4.00%__
+```
 
 </MultipleChoice>
 

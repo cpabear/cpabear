@@ -1,6 +1,7 @@
 // What the site collects about how people use it, with or without an account,
-// as a pilot: the pages they study and for how long, their first answer to
-// each multiple-choice question, and a few settings. The privacy policy
+// as a pilot: the pages they study and for how long, every answer they give to
+// a multiple-choice question or a simulation, the flashcards they turn over,
+// how they use Ask AI, and a few settings. The privacy policy
 // (apps/web/src/pages/privacy.md) lists it, so change the two together. The browser
 // (apps/web/src/components/SiteData) and the Worker (apps/web/worker/siteData.ts) share this
 // file, and so can the apps: keep it free of browser and Worker APIs. See
@@ -20,7 +21,7 @@ export type Purposes = Record<Purpose, boolean>;
 
 /** Raise this when the data or its purposes change enough that a choice made
  *  before no longer covers them: every reader is then asked again. */
-export const CHOICE_REVISION = 1;
+export const CHOICE_REVISION = 2;
 /** How long a choice lasts before the reader is asked again. */
 export const CHOICE_DAYS = 182;
 /** How long the Worker keeps the data. */
@@ -45,14 +46,73 @@ export type PageEvent = {
   };
 };
 
-/** The reader's first answer to a multiple-choice question on this visit. */
+/** Where a question was answered: in its chapter, in a practice set, or in a
+ *  practice session. */
+export const PLACES = ["textbook", "set", "session"] as const;
+export type Place = (typeof PLACES)[number];
+
+/** How it was shown: one question at a time in the exam view, or on a page. */
+export const VIEWS = ["exam", "study"] as const;
+export type View = (typeof VIEWS)[number];
+
+/** What each answer comes with. */
+export type Attempt = {
+  /** Which try at the question this is on this visit, from 1. */
+  attempt: number;
+  place: Place;
+  view: View;
+  /** Seconds the question was on the screen before the answer. Only the exam
+   *  view knows: it shows one question at a time. */
+  seconds?: number;
+};
+
+/** An answer to a multiple-choice question: the first, and each one after Try
+ *  again. */
 export type AnswerEvent = {
   kind: "answer";
   /** The question's ID. */
   subject: string;
   /** The choice, counted from 0 in the book's order. The Worker adds whether
    *  it is right. */
-  data: { choice: number };
+  data: Attempt & { choice: number };
+};
+
+/** A simulation the reader responded to and then checked. */
+export type SimulationEvent = {
+  kind: "simulation";
+  /** The simulation's ID. */
+  subject: string;
+  /** Each response by its ID (simulation/responses.ts): a number, or which
+   *  option. The Worker adds which are right. */
+  data: Attempt & { responses: Record<string, string> };
+};
+
+/** A flashcard turned over to its answer. */
+export type CardEvent = {
+  kind: "card";
+  /** The card's key. */
+  subject: string;
+  /** Seconds its front was up first. */
+  data: { seconds: number };
+};
+
+/** How a question to Ask AI was asked: a suggested question answered from the
+ *  saved answers, one answered by the model, one of the follow-up questions
+ *  offered under an answer, or one the reader typed. */
+export const ASK_WAYS = ["saved", "suggested", "followup", "typed"] as const;
+export type AskWay = (typeof ASK_WAYS)[number];
+
+/** A question to Ask AI, without its words. */
+export type AskEvent = {
+  kind: "ask";
+  /** The question, simulation, or flashcard it was about, by ID, or else the
+   *  page's path. */
+  subject: string;
+  data: {
+    how: AskWay;
+    /** Which suggested question (ask-ai/presets.ts), for the first two. */
+    preset?: string;
+  };
 };
 
 /** How the reader has the site set up. The last one of a visit is how they
@@ -74,7 +134,13 @@ export type SettingsEvent = {
   };
 };
 
-export type SiteEvent = PageEvent | AnswerEvent | SettingsEvent;
+export type SiteEvent =
+  | PageEvent
+  | AnswerEvent
+  | SimulationEvent
+  | CardEvent
+  | AskEvent
+  | SettingsEvent;
 
 export type SiteDataStatus = {
   /** Whether the law where the reader is asks for consent first. */
@@ -102,10 +168,14 @@ export type ChoiceRequest = {
 export const SITE_DATA_LIMITS = {
   /** Events in one request. */
   events: 20,
-  /** Characters in a request's body. */
-  body: 8_000,
-  /** The most seconds one page event may claim: four hours. */
+  /** Characters in a request's body. Simulations' responses take the most. */
+  body: 40_000,
+  /** The most seconds one event may claim: four hours. */
   seconds: 14_400,
+  /** Responses in one simulation, and characters in one of them: a number, or
+   *  an option's. */
+  responses: 200,
+  response: 40,
 } as const;
 
 /** The pages outside the chapters and practice sets whose time counts. Time on

@@ -69,6 +69,18 @@ Polar Inc. stores each password as a salted SHA-256 hash, with each user's own r
 
 A salt defeats rainbow tables, because it makes every stored hash unique, but it does not stop an attacker from guessing one user's password at a time: hash a likely password with that user's salt and compare the result with the stored hash. With a fast function like SHA-256, billions of guesses a second are possible. Password hashing functions such as bcrypt, scrypt, Argon2, and PBKDF2 are deliberately slow, so each guess costs far more. Polar should keep a unique salt for each user and move to one of these functions.
 
+```drawing
+id: FIG-ISC-00417
+# Polar's salt stops one attack but not the other
+text: A salt for each user: Polar has it: Tables of hashes made in advance; Seeing who shares a password. A slow function: Polar needs it: Billions of guesses a second.
+buckets
+- A salt for each user ;; Polar has it
+  - Tables of hashes // made in advance
+  - Seeing who shares // a password
+- A slow function ;; Polar needs it
+  - __Billions of guesses // a second__
+```
+
 </MultipleChoice>
 
 ## Data at Rest and Data in Transit {/* #data-at-rest-and-data-in-transit */}
@@ -89,6 +101,18 @@ Each week, a courier takes backup tapes of Bear Co.'s customer database by van t
   > TLS protects data moving across a network. The tapes travel in a van, not over a network, so TLS never touches them.
 
 Data at rest is data stored on disks, in databases, or on backup media; data in transit is data moving across a network. A tape in a courier's van is stored data that happens to be moving, so it needs an at-rest control: encrypted backups, with the keys kept apart from the tapes. TLS and VPNs protect network traffic, full-disk encryption protects only the drives it is set up on, and hashing checks integrity. The vault's guards and cameras protect the tapes only once they arrive.
+
+```drawing
+id: FIG-ISC-00418
+# Encryption goes wherever the tape goes
+text: A timeline. Backup written. Van leaves Bear. Van reaches the vault. A period: Encrypted. A period: Guards and cameras.
+timeline 0..4
+- 0 w=300 Backup written
+- 1 w=300 Van leaves Bear
+- 2 w=300 Van reaches // the vault
+- span green 0..4 Encrypted
+- span row=2 gray 2..4 Guards and cameras
+```
 
 </MultipleChoice>
 
@@ -132,6 +156,16 @@ A Grizzly Inc. engineer emails Grizzly's proprietary formula for an industrial c
 
 Confidentiality is about keeping any sensitive information, such as trade secrets, financial data, and plans, from unauthorized access or disclosure, and its obligations usually come from contracts, nondisclosure agreements, and the entity's own policies. Privacy is about personal information, information about identifiable people, and its obligations come mainly from laws and the entity's privacy notice. The coating formula is confidential but not personal, so its leak is a confidentiality failure only. A leak of customer records, by contrast, would be both.
 
+```drawing
+id: FIG-ISC-00419
+# The formula is a secret, but it is about no one
+text: Questions in order. Is it sensitive? If no: Neither. Is it about a person? If no: Confidentiality only. At the end: Both.
+stairs
+- Is it // sensitive? | No > Neither
+- Is it about // a person? | No > __Confidentiality only__
+- (end) Both
+```
+
 </MultipleChoice>
 
 ## Protecting Confidential Data in Applications {/* #protecting-confidential-data-in-applications */}
@@ -174,6 +208,21 @@ Grizzly Inc.'s order system stores customers' card numbers encrypted with AES-25
 
 PCI DSS applies to the cardholder data environment, the systems that store, process, or transmit card data, and to the systems that could affect its security. Encryption does not take card data out of scope, because anyone with the key can turn an encrypted card number back into the real number, and Grizzly has the key. Tokenization works differently: a random token has no mathematical relationship to the card number, and only the vault can map it back. To shrink its scope, Grizzly could replace the stored numbers with tokens; the order system, once segmented and unable to retrieve card numbers, could then fall outside scope.
 
+```drawing
+id: FIG-ISC-00420
+# Encrypted is not the same as gone
+text: A table. Made from the card number?, Encrypted number: Yes; Random token: No. What turns it back, Encrypted number: A key that Grizzly holds; Random token: Only the vault. Order system in scope?, Encrypted number: Yes; Random token: It could fall outside.
+table | Encrypted number | Random token
+- Made from the card number? | Yes | No
+- What turns it back | A key that Grizzly holds | Only the vault
+- (total) Order system in scope? | __Yes__ | It could fall outside
+[phone]
+table | Encrypted | Token
+- Made from the card number? | Yes | No
+- Turned back by | Grizzly's key | The vault
+- (total) In scope? | __Yes__ | Maybe not
+```
+
 </MultipleChoice>
 
 ## Data Loss Prevention (DLP) {/* #data-loss-prevention-dlp */}
@@ -194,6 +243,16 @@ Bear Co.'s policy lets HR staff email employees' Social Security numbers to its 
   > An alert records the transfer but lets the Social Security numbers leave in plaintext, which the policy forbids.
 
 DLP tools inspect content, consider context, and enforce policy. Here the content (Social Security numbers) and the context (HR staff sending to the benefits administrator) are already recognized, so the question is the enforcement action: block, quarantine, encrypt, or alert. Bear's policy allows the transfer but requires encryption, so the rule should encrypt the email automatically. Blocking or quarantining would stop or delay permitted work, and an alert alone would let the data leave unencrypted. Emails with Social Security numbers bound anywhere else can still be blocked.
+
+```drawing
+id: FIG-ISC-00421
+# The rule that lets the work go on, safely
+text: Questions in order. Does the email hold Social Security numbers? If no: Send it. Is it from HR to the administrator? If no: Block it. At the end: Encrypt it and send it.
+fork
+- Does the email hold Social Security numbers? | No > Send it
+- Is it from HR to the administrator? | No > Block it
+- (end) __Encrypt it and send it__
+```
 
 </MultipleChoice>
 
@@ -237,6 +296,16 @@ A thief steals a Polar Inc. laptop holding 15,000 customers' Social Security num
 
 Notification duties generally attach to data an outsider can read. HIPAA requires notice only for unsecured health information, the GDPR does not require telling individuals about a breach of data that was unintelligible to anyone without the key, and most state laws exempt encrypted personal information unless the key was taken too. Encryption saves breach costs only when the key is kept apart from the data. Polar's recovery key traveled with the laptop, so the data is treated as unencrypted, and Polar should expect the full direct costs, including the investigation, notices to 15,000 customers, credit monitoring, and a call center, along with the regulatory and reputational costs that can follow.
 
+```drawing
+id: FIG-ISC-00422
+# The key left with the laptop, and so did the exemption
+text: Questions in order. Was the drive encrypted? If no: Notices owed. Was the key kept apart? If no: Notices likely owed. At the end: Likely no notices.
+stairs
+- Was the drive // encrypted? | No > Notices owed
+- Was the key // kept apart? | No > __Notices likely owed__
+- (end) Likely no notices
+```
+
 </MultipleChoice>
 
 ## Putting a Number on Breach Risk {/* #putting-a-number-on-breach-risk */}
@@ -257,6 +326,17 @@ Grizzly Inc. values its customer database at \$2,000,000 and expects a breach on
   > This treats once every two years as two breaches a year, an ARO of 2 rather than 0.5, which makes both ALEs four times too large.
 
 A control's value is the ALE before it, less the ALE after it, less its annual cost. Before encryption, the SLE is \$2,000,000 × 40% = \$800,000, and a breach once every two years is an ARO of 0.5, so the ALE is \$800,000 × 0.5 = \$400,000. Encryption lowers the exposure factor, not the ARO: the SLE becomes \$2,000,000 × 25% = \$500,000, and the ALE \$500,000 × 0.5 = \$250,000. The value is \$400,000 - \$250,000 - \$160,000 = (\$10,000), so on these estimates the cost of encryption exceeds the risk it removes.
+
+```drawing
+id: FIG-ISC-00423
+# Encrypting would cost more than the risk it removes
+text: Bars to compare. Without encryption: $400,000 a year: $400,000 (expected loss). With encryption: $410,000 a year: $250,000 (expected loss) and $160,000 (cost of encrypting).
+stack max=410000 Without encryption: $400,000 a year
+- gray 400000 $400,000 ;; Expected loss
+stack max=410000 With encryption: __$410,000__ a year
+- gray 250000 $250,000 ;; Expected loss
+- green 160000 $160,000 ;; Cost of encrypting
+```
 
 </MultipleChoice>
 
@@ -300,6 +380,16 @@ A former client who is suing Bear Co. asks it to erase all of her personal data,
 
 A legal hold overrides the retention schedule for records relevant to a lawsuit or investigation, and destroying them is spoliation of evidence. Privacy law allows for this: the GDPR's right to erasure does not apply to data needed to establish, exercise, or defend legal claims (Article 17(3)). But a hold covers only the records relevant to the matter. Bear should keep the engagement files until counsel releases the hold and erase her other data, such as her mailing list entry, as her request requires. When the lawsuit ends and counsel releases the hold, the files return to the normal schedule.
 
+```drawing
+id: FIG-ISC-00424
+# The hold covers her case, not everything about her
+text: The former client's personal data: Files of her engagement: Keep, under the hold; Mailing list entry: Erase, as she asked.
+tree
+- The former client's personal data
+  - Files of her engagement ;; __Keep, under the hold__
+  - Mailing list entry ;; Erase, as she asked
+```
+
 </MultipleChoice>
 
 ## Confidentiality (C1) {/* #confidentiality-c1 */}
@@ -320,6 +410,18 @@ A script deleted the confidential files of 12 Polar Inc. clients two years after
   > Data should be kept as long as legal, contractual, and business needs require. Losing clients' files early breaks Polar's commitments as surely as keeping them too long would.
 
 The confidentiality category has two criteria. C1.1 covers identifying and maintaining confidential information, which includes setting how long it is retained and protecting it from erasure until then; C1.2 covers disposing of it once the retention period ends. Polar's disposal after seven years works, so C1.2 is met. But the script erased 12 clients' files five years too soon, so Polar failed to maintain them for their retention period, a C1.1 finding. Because the files contain no personal information, the privacy criteria do not apply.
+
+```drawing
+id: FIG-ISC-00425
+# The files had five more years to go
+text: A timeline. Engagement ends. 2 years: Deleted by the script. 7 years: Period ends. A period: Keep and protect: C1.1. A period: Dispose: C1.2.
+timeline 0..9
+- 0 w=300 Engagement ends
+- 2 w=340 2 years ;; __Deleted by the script__
+- 7 w=300 7 years ;; Period ends
+- span gray 0..7 Keep and protect: C1.1
+- span dark 7..9 Dispose: C1.2
+```
 
 </MultipleChoice>
 
@@ -362,5 +464,18 @@ On March 10, Kingfisher Industries receives a customer's request for a copy of h
   > One month from receipt, April 10, plus two further months is June 10. Kingfisher told her of the extension and its reasons within the first month, as required.
 
 Under Article 12(3), a controller acts on a request without undue delay and within one month of receiving it. When requests are complex or numerous, it may extend that period by two further months, provided it tells the person of the extension, and the reasons, within the first month. Kingfisher received the request on March 10, so the first month ends on April 10. It told her of the extension on March 30, within that month, so it has two further months, to June 10.
+
+```drawing
+id: FIG-ISC-00426
+# Two more months, counted from the end of the first
+text: A timeline. March 10: Request. March 30: Tells her of the extension. April 10. June 10: Last day. A period: First month. A period: Two further months.
+timeline 0..3
+- 0 w=300 March 10 ;; Request
+- 0.65 ^ w=420 March 30 ;; Tells her of the extension
+- 1 w=300 April 10
+- 3 w=300 June 10 ;; __Last day__
+- span gray 0..1 First month
+- span green 1..3 Two further months
+```
 
 </MultipleChoice>

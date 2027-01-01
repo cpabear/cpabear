@@ -69,6 +69,16 @@ Illini Entertainment adds recent attacks to its annual security course, which ev
 
 A falling overall click rate can hide a small group that keeps failing. Repeat clickers keep putting the entity at risk, which is why no follow-up on repeated simulation failures is a common deficiency. Illini's training is complete and current, and its tracking is what reveals the 14 repeat clickers, but nothing happens when they click. An effective program follows up, for example with short targeted training after each click and escalation to the employee's manager when failures repeat.
 
+```drawing
+id: FIG-ISC-00764
+# A falling average hides the people who never improve
+text: A table. Click rate, Before: 11%; Now: 6%. The same 14 employees, Before: Clicked; Now: Clicked. Follow-up with them, Before: None; Now: None.
+table Quarterly simulations | Before | Now
+- Click rate | 11% | 6%
+- The same 14 employees | Clicked | __Clicked__
+- Follow-up with them | None | __None__
+```
+
 </MultipleChoice>
 
 ## Testing Completion Against the HR Roster {/* #testing-completion-against-the-hr-roster */}
@@ -89,6 +99,27 @@ Grizzly Inc.'s policy requires all employees and contractors to complete annual 
   > This is the training system's own rate, 423 ÷ 470. It counts the 20 users who left and misses everyone who was never enrolled.
 
 A completion report covers only the people enrolled in the training system, so the CPA measures completion against an independent list of everyone the policy requires to be trained: 480 active employees + 60 contractors = 540 people. The 20 enrolled users who left drop out of the count, and since none of them completed the course, all 423 completions belong to current employees. Completion is 423 ÷ 540 = 78.3%, not the 90% the system reports. The 117 people who did not complete the training are 27 enrolled employees who did not finish (450 - 423), 30 employees who were never enrolled (480 - 450), and all 60 contractors.
+
+```drawing
+id: FIG-ISC-00765
+# From the people enrolled to the people who must train
+text: A running total: Enrolled, 470; left Grizzly, minus 20; employees never enrolled, plus 30; contractors, plus 60; policy covers, 540. Of the 540, 423 finished: 78.3%.
+bridge h=360 min=400
+- (start) Enrolled | 470
+- Left Grizzly | -20
+- Employees // never enrolled | +30
+- Contractors | +60
+- (total) Policy // covers | 540
+small The columns start at 400. Of the 540, 423 finished: 78.3%.
+[phone]
+table | Amount
+- Enrolled | 470
+- Left Grizzly | (20)
+- Employees never enrolled | 30
+- Contractors | 60
+- (total) Policy covers | 540
+small Of the 540, 423 finished: 78.3%.
+```
 
 </MultipleChoice>
 
@@ -111,6 +142,16 @@ Kingfisher Industries rates a finding critical when a key control is missing or 
 
 Organizations rate severity on their own scales, and the report applies the scale the entity uses. On Kingfisher's scheme, critical needs two things: a key control that is missing or wholly ineffective, and a risk that is immediate. A firewall opened to all internet traffic in front of the payment servers meets the first, and outside parties already probing the servers meet the second. The portal flaw is serious but not yet under attack (high), the late reviews show a control that works only partly (medium), and the stale documentation is a minor improvement (low).
 
+```drawing
+id: FIG-ISC-00766
+# Critical needs a failed control and a danger right now
+text: Questions in order. Key control gone? If no: Not critical. Danger immediate? If no: High at most. At the end: Critical: open firewall.
+stairs
+- Key control // gone? | No > Not critical
+- Danger // immediate? | No > High at most
+- (end) Critical: // open firewall
+```
+
 </MultipleChoice>
 
 ## Writing Recommendations {/* #writing-recommendations */}
@@ -131,6 +172,16 @@ A CPA reports that the nightly backup of Polar Inc.'s billing database failed on
   > A reminder leaves detection to people remembering a manual step, while the alerts the software already sends would still reach no one.
 
 A useful recommendation fixes the cause of a finding, names a specific action, suggests who should own it, and where possible replaces a step that depends on someone remembering with one the system enforces or monitors. Polar's backup failures went unnoticed because the alerts depended on one person, and that person left. Routing the alerts to a queue that a role owns fixes that cause, just as assigning a task to a role rather than a person does. Checking recent backups clears only the condition, a call to improve monitoring is not specific, and a reminder leaves detection to memory.
+
+```drawing
+id: FIG-ISC-00767
+# Nine alerts went out, and no one was there to read them
+text: The backup fails: On 9 nights. An alert goes out: To one person's mailbox. No one reads it: That person left in June.
+cards h=200
+- ![database] The backup fails ;; On 9 nights
+- ![mailbox] An alert goes out ;; To one person's mailbox
+- ![closed-door] No one reads it ;; __That person left in June__
+```
 
 </MultipleChoice>
 
@@ -174,6 +225,18 @@ Grizzly Inc.'s internal auditors reported that managers skipped two of the last 
 
 A finding stays open until there is evidence that the fix works, usually from a retest of what happened after the fix. The retest needs instances of the control operating under the new process, and a control that operates quarterly cannot be retested until at least one quarter has passed under it. Grizzly's tool went live on November 1, after the third-quarter review was due on October 30, so the first review under it covers the fourth quarter and is due January 30. On December 10, the configuration shows only intent, and making up the skipped reviews would clear only the original condition. The auditors keep the finding open and test the fourth-quarter reviews once they are due.
 
+```drawing
+id: FIG-ISC-00768
+# The new tool has not yet had a review to run
+text: A timeline. September 30: Third quarter ends. October 30: Third-quarter review was due. November 1: Tool goes live. December 10: Management asks to close. January 30: First review due.
+timeline 0..4
+- 0 w=300 September 30 ;; Third quarter ends
+- 1 ^ w=420 October 30 ;; Third-quarter review was due
+- 1.07 w=300 November 1 ;; Tool goes live
+- 2.35 w=320 December 10 ;; Management asks to close
+- 4 w=300 January 30 ;; __First review due__
+```
+
 </MultipleChoice>
 
 ## Walkthroughs of IT Security Procedures {/* #walkthroughs-of-it-security-procedures */}
@@ -194,6 +257,17 @@ Kodiak Corp.'s policy requires each department manager, within 30 days after qua
   > The policy requires managers to review the list and remove access no longer needed. Signing a list that still names two people who left the department months earlier shows a signature without a review.
 
 A walkthrough compares observed practice with the documented requirement. For access reviews, what to look for is whether managers actually review and act on their lists, not just sign them. Lists drawn from the system, sign-offs on time, and removals that IT carries out are the procedure working. A list signed without change while it still named two people who had moved to other departments in May is a review in name only. The CPA documents the difference and asks why it happened, for example whether managers understand what the review is for.
+
+```drawing
+id: FIG-ISC-00769
+# Signed in October, with names that moved on in May
+text: A timeline. May: Two staff transfer out. September 30: Third quarter ends. October: Both still on the signed list. A period: Access that no one needs.
+timeline 5..10
+- 5 w=340 May ;; Two staff transfer out
+- 9 w=340 September 30 ;; Third quarter ends
+- 10 w=340 October ;; Both still on the signed list
+- span green 5..10 Access that no one needs
+```
 
 </MultipleChoice>
 
@@ -216,6 +290,16 @@ In a walkthrough of Panda Industries' IT risk management, a CPA traces the move 
 
 An IT risk management policy usually requires each risk to have an owner and a response: mitigate, transfer, avoid, or accept. Transferring a risk shifts its financial consequences to another party, typically through a contract or insurance, and Panda's reimbursement clause and cyber insurance do both. In the walkthrough, the CPA confirms each step of the trace: the move was assessed, rated, given an owner and a response, approved at the level the policy requires, and recorded in the register.
 
+```drawing
+id: FIG-ISC-00770
+# The risk of a breach stays, and others pay for it
+text: Losses from a breach at the provider: The provider: Reimburses Panda under the contract; The insurer: Covers them under the cyber policy.
+tree
+- Losses from a breach at the provider
+  - The provider ;; Reimburses Panda under the contract
+  - The insurer ;; Covers them under the cyber policy
+```
+
 </MultipleChoice>
 
 ## Choosing Where to Start a Trace {/* #choosing-where-to-start-a-trace */}
@@ -236,6 +320,39 @@ A CPA walking through Bear Co.'s procedure for granting access to its treasury s
   > The trace compares each account with what was approved, not with what the job needs, and it cannot reach access granted outside the request process.
 
 Where a trace starts decides what it can find. Following records forward, from approved requests to the system, shows whether each recorded event was handled as it should be: here, that each approved request was set up as approved. It can never reach an account that no request mentions. To find accounts set up outside the process, the CPA starts from the system's list of active accounts and works back to an approved request and a current person for each.
+
+```drawing
+id: FIG-ISC-00771
+# A forward trace never reaches the last account
+text: Two lists, traced from approved requests forward to accounts in the treasury system. All 10 approved requests lead to an account with the access approved. An account with no request would also be in the system, and no line from the requests could reach it.
+svg h=256 w=1500
+<text class="ax" x="16" y="34">Start: approved requests</text>
+<text class="ax" x="866" y="34">Accounts in the treasury system</text>
+<rect x="850" y="195" width="630" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H560" />
+<path class="gr" d="M850 58H1480" />
+<path d="M574 96H836" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M574 160H836" fill="none" stroke="var(--line)" stroke-width="4" />
+<text class="ax w" x="16" y="109">First request</text>
+<text class="ax w" x="16" y="173">The other nine</text>
+<text class="ax w" x="866" y="109">Set up as approved</text>
+<text class="ax w" x="866" y="173">Set up as approved</text>
+<text x="866" y="237">Any account with no request</text>
+[phone]
+svg h=256 w=760
+<text class="ax" x="0" y="34">Approved requests</text>
+<text class="ax" x="426" y="34">Treasury accounts</text>
+<rect x="410" y="195" width="350" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H290" />
+<path class="gr" d="M410 58H760" />
+<path d="M304 96H396" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M304 160H396" fill="none" stroke="var(--line)" stroke-width="4" />
+<text class="ax w" x="0" y="109">First request</text>
+<text class="ax w" x="0" y="173">The other nine</text>
+<text class="ax w" x="426" y="109">Set up as approved</text>
+<text class="ax w" x="426" y="173">Set up as approved</text>
+<text x="426" y="237">Any with no request</text>
+```
 
 </MultipleChoice>
 
@@ -290,6 +407,29 @@ How many operating deviations should the service auditor report?
 
 For each finding, the service auditor measures the time from the scan that first reported it to the clean rescan and compares it with the deadline for its severity. Finding 1 (critical) took 18 days, past 15. Findings 2 and 5 (high) took 25 and 20 days, within 30. Finding 3's ticket closed on June 20, but a later rescan still reported it, so it was fixed on July 20, 49 days after it was first reported. Finding 4's risk was formally accepted on day 10, before its deadline, which the policy allows. Finding 6 had been open 51 days at year-end, past its deadline. The deviations are findings 1, 3, and 6.
 
+```drawing
+id: FIG-ISC-00772
+# Three findings went past their own deadline
+text: Columns that compare each finding's deadline with the days it took. Finding 1 took 18 days against 15. Finding 2 took 25 against 30. Finding 3 took 49 against 30. Finding 4 was accepted on day 10, against 15. Finding 5 took 20 against 30. Finding 6 had been open for 51 days against 30. Findings 1, 3, and 6 are late.
+columns h=360
+- (legend) gray Deadline, in days
+- (legend) green Days until fixed, accepted, or year-end
+- __Finding 1__ | 15 | 18
+- Finding 2 | 30 | 25
+- __Finding 3__ | 30 | 49
+- Finding 4 | 15 | 10
+- Finding 5 | 30 | 20
+- __Finding 6__ | 30 | 51
+[phone]
+table Finding | Deadline | Days
+- __1__ | 15 | __18__
+- 2 | 30 | 25
+- __3__ | 30 | __49__
+- 4, accepted | 15 | 10
+- 5 | 30 | 20
+- __6__, still open | 30 | __51__
+```
+
 </MultipleChoice>
 
 ## Design Deficiencies and Operating Deviations {/* #design-deficiencies-and-operating-deviations */}
@@ -311,6 +451,19 @@ In Polar Inc.'s SOC 2® Type 2 examination covering security, the service audito
 
 Ask whether the control would meet the criterion if it were performed perfectly every time. A procedure that lets requesters approve their own access would not: followed exactly as written, it still lets anyone grant themselves whatever access they ask for, so it is a design deficiency, like a password policy that allows 4-character passwords. The other three are suitably designed controls that did not operate as designed during the period: a review skipped once, scans skipped during a migration, and encryption that failed on three laptops. Those are operating deviations.
 
+```drawing
+id: FIG-ISC-00773
+# One fails even when everyone follows it
+text: Followed to the letter, it still fails: Requesters approve themselves. A good control that did not run: The July firewall review; Two monthly scans; Encryption on 3 laptops.
+buckets
+- Followed to the letter, it still fails
+  - __Requesters approve themselves__
+- A good control that did not run
+  - The July firewall review
+  - Two monthly scans
+  - Encryption on 3 laptops
+```
+
 </MultipleChoice>
 
 ## Matching Findings to the CC6 Criteria {/* #matching-findings-to-the-cc6-criteria */}
@@ -331,5 +484,15 @@ When a purchasing clerk at Grizzly Inc. moved to accounts payable, she received 
   > CC6.6 covers protection against threats from outside the system's boundaries. The risk here comes from an insider's excess access.
 
 The service auditor maps each finding to the specific criterion it affects. CC6.2 asks whether each user should have credentials at all, while CC6.3 asks what each user's access allows. The clerk should have an account, so CC6.2 is not the issue; the problem is that her access was not changed when her role changed. Keeping the ability to create and approve purchase orders after moving to accounts payable gives her more access than her job needs and lets her both order goods and pay for them, a failure of least privilege and segregation of duties under CC6.3.
+
+```drawing
+id: FIG-ISC-00774
+# She got the new access, and no one took the old
+text: A table. Create purchase orders, As a clerk: Yes; In her new job: Still yes. Approve purchase orders, As a clerk: Yes; In her new job: Still yes. Work in accounts payable, As a clerk: No; In her new job: Yes.
+table She can | As a clerk | In her new job
+- Create purchase orders | Yes | __Still yes__
+- Approve purchase orders | Yes | __Still yes__
+- Work in accounts payable | No | Yes
+```
 
 </MultipleChoice>

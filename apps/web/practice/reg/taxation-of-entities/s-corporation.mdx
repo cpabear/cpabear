@@ -27,6 +27,17 @@ Panda Industries is an S corporation with an IRS-approved fiscal year that ends 
 
 Form 1120-S is due on the 15th day of the 3rd month after the end of the corporation's tax year, which is March 15 only for a calendar-year corporation. Panda's year ended September 30, 2026, so its return is originally due December 15, 2026, and the automatic six-month extension moves the deadline to June 15, 2027. The shareholders' calendar years do not change Panda's own due date.
 
+```drawing
+id: FIG-REG-00468
+# Panda's own year sets the dates
+text: A timeline. September 30, 2026: Year ends. December 15, 2026: Return due. June 15, 2027: Extended due date. A period: Six more months.
+timeline 8.5..18 pad=40
+- 9 w=400 September 30, 2026 ;; Year ends
+- 11.5 ^ w=400 December 15, 2026 ;; Return due
+- 17.5 w=400 __June 15, 2027__ ;; Extended due date
+- span gray 11.5..17.5 Six more months
+```
+
 </MultipleChoice>
 
 ## Eligibility requirements {/* #eligibility-requirements */}
@@ -68,6 +79,21 @@ Panda Industries, an S corporation, has two trust shareholders: a qualified subc
   > Ben, as the QSST's income beneficiary, reports Panda's items as if he owned the stock, and the ESBT pays tax on its share at the highest rate that applies to trusts.
 
 For each kind of trust that may hold S stock, the Code names who is treated as the shareholder. A QSST has one income beneficiary, a U.S. citizen or resident, who receives all of its income currently and elects QSST treatment; that beneficiary reports the S corporation's items on his own return, so Ben is taxed on the QSST's share. An ESBT suits a trust with several beneficiaries or one that accumulates income. The trust itself pays tax on its share of the S corporation's income, at the highest rate that applies to trusts, although each potential current beneficiary counts toward the 100-shareholder limit.
+
+```drawing
+id: FIG-REG-00470
+# Two trusts, and two different taxpayers
+text: A table. May pay income to, QSST: Ben alone; ESBT: 3 grandchildren. Counts as, QSST: 1 shareholder; ESBT: 3 shareholders. Taxed on its share, QSST: Ben; ESBT: The trust.
+table Panda's trusts | QSST | ESBT
+- May pay income to | Ben alone | 3 grandchildren
+- Counts as | 1 shareholder | 3 shareholders
+- Taxed on its share | __Ben__ | __The trust__
+[phone]
+table Trust | QSST | ESBT
+- Pays income to | Ben | Any of 3
+- Counts as | 1 | 3
+- Who is taxed | __Ben__ | __The trust__
+```
 
 </MultipleChoice>
 
@@ -111,6 +137,19 @@ On July 1, 2027, Ben sells his 60% of the stock of Grizzly Inc., a calendar-year
 
 The sale to a partnership, an ineligible shareholder, ends the S election on July 1, 2027, so the S short year runs from January 1 through June 30 and the C short year from July 1 through December 31. Income is normally split pro rata by day unless every affected shareholder consents to closing the books, but the books must be closed when 50% or more of the stock is sold or exchanged during the year. Ben sold 60%, so Ana's refusal does not matter: the S short year reports the \$150,000 its books show, which passes through to the shareholders, and Grizzly pays corporate tax on the other \$215,000.
 
+```drawing
+id: FIG-REG-00472
+# Over half the stock sold, so the books must close
+text: Bars to compare. Grizzly's stock: 60% (sold by Ben), 40% (kept by Ana) and 50%. Income by the books: $365,000: $150,000 (S corporation) and $215,000 (C corporation).
+stack max=100 Grizzly's stock
+- dark 60 60% ;; Sold by Ben
+- gray 40 40% ;; Kept by Ana
+- (mark) 50 50%
+stack max=365000 Income by the books: $365,000
+- green 150000 __$150,000__ ;; S corporation
+- gray 215000 $215,000 ;; C corporation
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01283">
@@ -127,6 +166,18 @@ In February 2027, shareholders holding 70% of the shares of Bear Co., a calendar
   > This waits five full years after 2027, Bear's first C corporation year. That year is itself the first of the five.
 
 After an S election is terminated or revoked, the corporation generally cannot re-elect S status for five tax years without IRS consent. Bear's revocation took effect on January 1, 2027, so 2027, 2028, 2029, 2030, and 2031 are its five C corporation years, and a new election can take effect no earlier than January 1, 2032. Only IRS consent can shorten the wait.
+
+```drawing
+id: FIG-REG-00473
+# Five tax years as a C corporation come first
+text: A timeline. January 1, 2027: Revoked. January 1, 2032: Earliest new S year. A period: S. A period: C corporation: 2027 to 2031. A period: S.
+timeline 2026..2033 pad=40
+- 2027 w=380 January 1, 2027 ;; Revoked
+- 2032 w=380 __January 1, 2032__ ;; Earliest new S year
+- span green 2026..2027 S
+- span gray 2027..2032 C corporation: 2027 to 2031
+- span green 2032..2033 S
+```
 
 </MultipleChoice>
 
@@ -179,6 +230,16 @@ On January 1, 2026, Ana owns all 1,000 shares of Bear Co., a calendar-year S cor
 
 Each shareholder reports a pro rata share of each item, based on the percentage of stock owned and the number of days it was held during the year. Bear's income is \$365,000 ÷ 365 = \$1,000 a day. Ben owned 40% of the stock for 275 days: 40% × 275 × \$1,000 = \$110,000. Ana reports the rest: 100% × 90 × \$1,000 + 60% × 275 × \$1,000 = \$90,000 + \$165,000 = \$255,000.
 
+```drawing
+id: FIG-REG-00475
+# Bear earns $1,000 a day, split by who owns it
+text: A table. First 90 days, Ana: $90,000; Ben: $0. Next 275 days, Ana: 165,000; Ben: 110,000. Year, Ana: $255,000; Ben: $110,000.
+table 2026 | Ana | Ben
+- First 90 days | $90,000 | $0
+- Next 275 days | 165,000 | 110,000
+- (total) Year | $255,000 | $110,000
+```
+
 </MultipleChoice>
 
 ## Who is a more-than-2% shareholder {/* #who-is-a-more-than-2-shareholder */}
@@ -221,6 +282,18 @@ Kodiak Corp. converted from a C corporation to an S corporation several years ag
 
 Kodiak's only adjustment to AAA for 2026 other than the distribution is the \$15,000 loss; the tax-exempt interest does not affect AAA. Because the loss exceeds the year's increases, it is a net negative adjustment, and in applying the year's distribution, AAA is measured without it: \$25,000. The first \$25,000 of the distribution comes from AAA and is tax free, and the remaining \$5,000 comes from accumulated E&P and is a dividend. The loss then takes AAA to \$25,000 - \$25,000 - \$15,000 = (\$15,000).
 
+```drawing
+id: FIG-REG-00477
+# The distribution comes out before the year's loss
+text: Bars to compare. The rule: AAA before the 2026 loss: $25,000 (from AAA, tax free) and $5,000 (dividend). The mistake: AAA after the loss: $10,000 (from AAA) and $20,000 (dividend).
+stack max=30000 The rule: AAA before the 2026 loss
+- gray 25000 $25,000 ;; From AAA, tax free
+- green 5000 __$5,000__ ;; Dividend
+stack max=30000 The mistake: AAA after the loss
+- (hatch) 10000 $10,000 ;; From AAA
+- (hatch) 20000 $20,000 ;; Dividend
+```
+
 </MultipleChoice>
 
 ## Distribution ordering when accumulated E&P exists {/* #distribution-ordering-when-accumulated-ep-exists */}
@@ -241,6 +314,18 @@ Polar Co., an S corporation, has \$25,000 of accumulated E&P from its years as a
   > AAA before the distribution is (\$12,000) + \$30,000 = \$18,000. The first \$18,000 is tax free, and the next \$22,000 comes from accumulated E&P and is a dividend.
 
 With accumulated E&P, a distribution comes first from AAA, then from E&P as a dividend, then from remaining stock basis, and any excess is capital gain. Losses took Polar's AAA below zero in 2025, and 2026's ordinary income first makes up the deficit: (\$12,000) + \$30,000 = \$18,000, with the tax-exempt interest left out. The first \$18,000 of the distribution is tax free and reduces Sarah's stock basis from \$86,000 (\$50,000 + \$30,000 + \$6,000) to \$68,000. The remaining \$22,000 comes from the \$25,000 of E&P and is a dividend that does not reduce basis. Polar ends the year with AAA of zero and E&P of \$3,000.
+
+```drawing
+id: FIG-REG-00478
+# The deficit takes the first $12,000 of income
+text: Bars to compare. 2026 ordinary income: $30,000: $12,000 (fills the deficit) and $18,000 (AAA). The distribution: $40,000: $18,000 (from AAA, tax free) and $22,000 (dividend from E&P).
+stack max=40000 2026 ordinary income: $30,000
+- (hatch) 12000 $12,000 ;; Fills the deficit
+- gray 18000 $18,000 ;; AAA
+stack max=40000 The distribution: $40,000
+- gray 18000 $18,000 ;; From AAA, tax free
+- green 22000 __$22,000__ ;; Dividend from E&P
+```
 
 </MultipleChoice>
 
@@ -325,6 +410,18 @@ On December 31, 2026, after all 2026 items, Ana, the sole shareholder of Polar C
   > This deducts all of the suspended losses. They move with the stock but are still limited to Ben's basis, so the other \$2,000 stays suspended.
 
 A suspended loss belongs to the shareholder and normally disappears when he or she sells or gives away all of the stock. A transfer to a spouse, or to a former spouse incident to a divorce, is the exception: the suspended loss moves with the stock to the new owner. Ben takes Ana's zero basis in the stock, and the \$12,000 of losses become his for 2027. His stock basis rises to \$7,000 with Polar's income, and his loan gives him \$3,000 of debt basis, so he deducts \$10,000. The other \$2,000 stays suspended until he has more basis.
+
+```drawing
+id: FIG-REG-00482
+# In a divorce, the losses move with the stock
+text: Bars to compare. Ben's basis for 2027: $10,000: $7,000 (stock, from Polar's income) and $3,000 (his loan). The losses that came from Ana: $12,000: $10,000 (deducted) and $2,000 (suspended).
+stack max=12000 Ben's basis for 2027: $10,000
+- gray 7000 $7,000 ;; Stock, from Polar's income
+- dark 3000 $3,000 ;; His loan
+stack max=12000 The losses that came from Ana: $12,000
+- green 10000 __$10,000__ ;; Deducted
+- (hatch) 2000 $2,000 ;; Suspended
+```
 
 </MultipleChoice>
 

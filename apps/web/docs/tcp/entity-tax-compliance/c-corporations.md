@@ -43,6 +43,25 @@ In 2026, Polar Inc. has \$300,000 of gross income from operations, \$80,000 of d
 
 Polar's gross income is \$380,000 and its expenses \$400,000, a \$20,000 loss before the DRD. Owning 25% of the payer entitles Polar to a 65% DRD of \$52,000, and because the full DRD increases an NOL, the usual taxable income limit does not apply. The NOL is \$20,000 + \$52,000 = \$72,000. The \$10,000 of contributions produces no deduction this year and carries forward.
 
+```drawing
+id: FIG-TCP-00351
+# The dividends-received deduction makes the loss bigger
+text: A running total: Gross income, $380,000; operating expenses, minus $400,000; dividends-received deduction, minus $52,000; net operating loss, $72,000. The $10,000 of contributions waits for a year with income.
+bridge h=360 $
+- (start) Gross // income | 380000
+- Operating // expenses | -400000
+- Dividends-received // deduction | -52000
+- (total) Net operating // loss | -72000
+small The $10,000 of contributions waits for a year with income.
+[phone]
+table | Amount
+- Gross income | $380,000
+- Operating expenses | (400,000)
+- Dividends-received deduction | (52,000)
+- (total) Net operating loss | ($72,000)
+small The $10,000 of contributions waits for a year with income.
+```
+
 </MultipleChoice>
 
 ### Carryforward and the 80% Limit {/* #carryforward-and-the-80-limit */}
@@ -73,6 +92,16 @@ Sloth Security, a calendar-year corporation, carries two NOLs into 2026: \$100,0
   > This is the deduction for the 2022 NOL, not taxable income. Taxable income is what remains after both NOL deductions.
 
 The 2017 NOL arose in a tax year beginning before 2018, so it has a 20-year carryforward and no 80% limit: Sloth Security deducts all \$100,000. The 2022 NOL is limited to 80% of taxable income after that deduction, 80% × (\$500,000 - \$100,000) = \$320,000. Taxable income is \$500,000 - \$100,000 - \$320,000 = \$80,000, and \$280,000 of the 2022 NOL carries forward to 2027.
+
+```drawing
+id: FIG-TCP-00352
+# The 80% limit applies to what the 2017 loss leaves
+text: A bar. 2026 income before any NOL: $500,000: $100,000 (2017 loss, in full), $320,000 (2022 loss: 80% of the other $400,000) and $80,000 (taxed).
+stack max=500000 2026 income before any NOL: $500,000
+- gray 100000 $100,000 ;; 2017 loss, // in full
+- gray 320000 $320,000 ;; 2022 loss: 80% of the other $400,000
+- green 80000 $80,000 ;; Taxed
+```
 
 </MultipleChoice>
 
@@ -115,6 +144,18 @@ Panda Industries has a \$2,000,000 NOL from 2023. At the close of December 31, 2
 
 The annual §382 limitation is \$5,000,000 × 3.4% = \$170,000. In 2027, the 80% limit allows only \$80,000, so \$90,000 of the limitation goes unused and carries forward, making the 2028 limitation \$170,000 + \$90,000 = \$260,000. In 2028, the 80% limit is \$480,000, so §382 is the tighter limit, and Panda deducts \$260,000.
 
+```drawing
+id: FIG-TCP-00353
+# What 2027 could not use raises the 2028 limit
+text: Bars to compare. 2027 limit: $170,000: $80,000 (used: 80% of income) and $90,000 (not used). 2028 limit: $260,000: $170,000 (the year's own limit) and $90,000 (from 2027).
+stack max=260000 2027 limit: $170,000
+- gray 80000 $80,000 ;; Used: 80% of income
+- green 90000 $90,000 ;; Not used
+stack max=260000 2028 limit: $260,000
+- gray 170000 $170,000 ;; The year's own limit
+- green 90000 $90,000 ;; From 2027
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00221">
@@ -131,6 +172,18 @@ Panda Industries has one class of stock and a \$2,000,000 NOL carryforward. None
   > Each investor is a 5% shareholder, so all three count, but together their ownership increases by only 48 percentage points.
 
 An ownership change occurs when the stock owned by one or more 5% shareholders increases by more than 50 percentage points during the 3-year testing period, measured against each shareholder's lowest ownership during that period. For a change tested on May 1, 2026, the period began in May 2023. The investor who bought 40% in June 2024 and 15% in May 2026 went from 0% to 55% within the period, so the change occurs. The 2021 buyer's increase within the period is 25 points, the 50% buyer's is not more than 50, and the three new investors together add 48.
+
+```drawing
+id: FIG-TCP-00354
+# Only purchases inside the 3-year window count
+text: A timeline. March 2021: 30% bought: too early. May 2023: Window opens. June 2024: 40% bought. May 1, 2026: 15% more makes 55%. A period: 3 years.
+timeline 2021..2026.6
+- 2021.2 w=420 March 2021 ;; 30% bought: too early
+- 2023.3 ^ w=420 May 2023 ;; Window opens
+- 2024.4 w=420 June 2024 ;; 40% bought
+- 2026.3 w=420 May 1, 2026 ;; 15% more makes __55%__
+- span green 2023.3..2026.3 3 years
+```
 
 </MultipleChoice>
 
@@ -166,6 +219,16 @@ In 2026, Grizzly Inc. has \$500,000 of ordinary taxable income and a \$70,000 ne
 
 None of the \$70,000 loss offsets Grizzly's ordinary income. It carries back to the earliest of the three prior years first: \$15,000 absorbs the 2023 gain, nothing is used in 2024, and \$25,000 absorbs the 2025 gain, producing refunds at 21%. The remaining \$30,000 carries forward to 2027 through 2031 as a short-term capital loss.
 
+```drawing
+id: FIG-TCP-00355
+# The loss goes back to old gains before it goes forward
+text: A bar. The 2026 net capital loss: $70,000: $15,000 (back to 2023), $25,000 (back to 2025) and $30,000 (forward to 2027).
+stack max=70000 The 2026 net capital loss: $70,000
+- gray 15000 $15,000 ;; Back to 2023
+- gray 25000 $25,000 ;; Back to 2025
+- green 30000 $30,000 ;; Forward to 2027
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00223">
@@ -182,6 +245,18 @@ Grizzly Inc., a calendar-year corporation, had no capital gains from 2018 throug
   > This keeps the unused \$5,000 of the 2021 loss alive, as an individual's indefinite carryforward would. A corporate capital loss carries forward only 5 years, and 2026 is the fifth year after 2021.
 
 A corporation's net capital loss carries back 3 years and then forward 5, as a short-term capital loss that can offset any capital gain. Grizzly had no gains before 2026, so both losses are still unused. The 2021 loss can be used from 2022 through 2026, so 2026 is its last year. Applied first, it offsets the \$20,000 gain, and its remaining \$5,000 expires. The \$30,000 loss from 2023, which can be used through 2028, is untouched and carries forward to 2027. The \$400,000 of ordinary income does not absorb any of it.
+
+```drawing
+id: FIG-TCP-00356
+# The older loss goes first, and its time is up
+text: A table. Carried into 2026, 2021 loss: $25,000; 2023 loss: $30,000. Last year to use it, 2021 loss: 2026; 2023 loss: 2028. Offsets the 2026 gain, 2021 loss: (20,000); 2023 loss: 0. Expires, 2021 loss: (5,000); 2023 loss: 0. Goes on to 2027, 2021 loss: $0; 2023 loss: $30,000.
+table | 2021 loss | 2023 loss
+- Carried into 2026 | $25,000 | $30,000
+- Last year to use it | __=yellow 2026__ | 2028
+- Offsets the 2026 gain | (20,000) | 0
+- Expires | (5,000) | 0
+- (total) Goes on to 2027 | $0 | $30,000
+```
 
 </MultipleChoice>
 
@@ -240,6 +315,18 @@ Casey transfers land to Grizzly Inc. in exchange for all of its stock, worth \$4
 
 Casey realizes \$70,000 of gain (\$40,000 of stock + \$10,000 of cash + \$70,000 of debt relief - \$50,000 basis) and is in control afterward, so §351 applies. Casey recognizes gain for the \$10,000 of cash boot and, under §357(c), for the \$20,000 by which the \$70,000 liability exceeds the \$50,000 basis, \$30,000 in all. Grizzly's basis in the land is Casey's \$50,000 basis plus that \$30,000, or \$80,000. Casey's stock basis is \$50,000 - \$10,000 - \$70,000 + \$30,000 = \$0.
 
+```drawing
+id: FIG-TCP-00357
+# Casey's taxed gain joins the land's basis
+text: A bar. The land, worth $120,000: $50,000 (Casey's basis), $10,000 (cash), $20,000 (mortgage over basis) and $40,000 (gain put off). Grizzly's basis is $80,000, which leaves out only the gain put off.
+stack max=120000 The land, worth $120,000
+- gray 50000 $50,000 ;; Casey's basis
+- green 10000 $10,000 ;; Cash
+- green 20000 $20,000 ;; Mortgage // over basis
+- (hatch) 40000 $40,000 ;; Gain put off
+small Grizzly's basis is $80,000, which leaves out only the gain put off.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00225">
@@ -256,6 +343,16 @@ Alex and Blake form Grizzly Inc. Alex transfers land with an adjusted basis of \
   > Alex alone transfers property and owns only 70%, so §351 does not apply and he recognizes his \$80,000 realized gain. Blake has \$60,000 of ordinary income for his services.
 
 Control requires the transferors of property to own at least 80% afterward. Blake contributed only services, so he is not a transferor, and Alex's 70% falls short. Alex recognizes his full realized gain, \$140,000 - \$60,000 = \$80,000, and takes a \$140,000 basis in his stock. Blake has \$60,000 of ordinary income, the FMV of the stock he received for services, whether or not §351 applies.
+
+```drawing
+id: FIG-TCP-00358
+# Blake gave only services, so Alex falls short of 80%
+text: A bar. Grizzly's shares: 80% needed, 70 (Alex, for property) and 30 (Blake, for services).
+stack max=100 Grizzly's shares
+- (mark) 80 80% needed
+- green 70 70 ;; Alex, for property
+- (hatch) 30 30 ;; Blake, for services
+```
 
 </MultipleChoice>
 
@@ -283,6 +380,18 @@ Polar Inc. has 100 shares of a single class of stock outstanding, worth \$10,000
   > A transfer a year later, under no prior agreement, is not part of Morgan's exchange. Immediately after that exchange, the only transferor, Morgan, owns 80 of 120 shares.
 
 Section 351 counts only the stock owned by the persons who transfer property in the exchange, including the shares they already held. Alone, Morgan would own 80 of 120 shares, 66.7%, and would recognize her \$120,000 gain. Riley can join the exchange as a transferor, but only with property that is not of relatively small value compared with her \$400,000 of existing stock; the IRS's ruling guideline is at least 10%, or \$40,000. Her \$50,000 of land meets it, so the two transferors own 125 of 125 shares and Morgan defers her gain. The \$20,000 of cash falls short of the guideline, services are not property, and a transfer a year later is a separate transaction.
+
+```drawing
+id: FIG-TCP-00359
+# Riley's shares count only if every answer is yes
+text: Questions in order. Does Riley give property? If no: $50,000 of services. Is it part of the same exchange? If no: Land a year later. Is it worth 10% of Riley's old stock, or $40,000? If no: $20,000 of cash. At the end: $50,000 of land, given now. Morgan and Riley then own all 125 shares.
+fork
+- Does Riley give property? | No > $50,000 of services
+- Is it part of the same exchange? | No > Land a year later
+- Is it worth 10% of Riley's old stock, or $40,000? | No > $20,000 of cash
+- (end) $50,000 of land, given now
+small Morgan and Riley then own all 125 shares.
+```
 
 </MultipleChoice>
 
@@ -318,6 +427,23 @@ What amount of gain does Casey recognize?
   > This nets the three assets, so all \$60,000 of cash is taxed against a \$65,000 net realized gain. Each asset is exchanged separately, and the loss on Equipment B shelters nothing.
 
 Casey has control, so §351 applies, and gain is recognized only to the extent of boot, asset by asset. The total FMV is \$300,000, so the \$60,000 of cash is allocated one-half to the land (\$30,000), one-sixth to Equipment A (\$10,000), and one-third to Equipment B (\$20,000). The land's realized gain is \$90,000, so Casey recognizes \$30,000. Equipment A's realized gain is \$5,000, so Casey recognizes \$5,000. Equipment B has a \$30,000 realized loss, which is not recognized, and the cash allocated to it produces no gain. Casey recognizes \$35,000 in all.
+
+```drawing
+id: FIG-TCP-00360
+# For each asset, the smaller of gain and cash is taxed
+text: A table. Land, Gain or loss: $90,000; Share of cash: $30,000; Taxed: $30,000. Equipment A, Gain or loss: 5,000; Share of cash: 10,000; Taxed: 5,000. Equipment B, Gain or loss: (30,000); Share of cash: 20,000; Taxed: 0. Casey, Share of cash: $60,000; Taxed: $35,000.
+table Asset | Gain or loss | Share of cash | Taxed
+- Land | $90,000 | __$30,000__ | $30,000
+- Equipment A | __5,000__ | 10,000 | 5,000
+- Equipment B | (30,000) | 20,000 | 0
+- (total) Casey | | $60,000 | $35,000
+[phone]
+table Asset | Gain | Cash | Taxed
+- Land | $90,000 | __$30,000__ | $30,000
+- A | __5,000__ | 10,000 | 5,000
+- B | (30,000) | 20,000 | 0
+- (total) Casey | | $60,000 | $35,000
+```
 
 </MultipleChoice>
 
@@ -431,6 +557,30 @@ Bear Co.'s 2026 taxable income is \$400,000, after a \$26,000 dividends-received
 
 Current E&P starts with taxable income and moves it toward what Bear Co. could actually pay out. Add back the DRD (\$26,000) and the depreciation in excess of ADS (\$90,000 - \$30,000 = \$60,000), and add the \$12,000 of tax-exempt interest. Then subtract the outlays that were not deducted: the \$3,000 fine, the \$4,000 nondeductible half of the meals, and the \$84,000 of federal income tax. Current E&P is \$407,000.
 
+```drawing
+id: FIG-TCP-00362
+# From taxable income to what Bear Co. could pay out
+text: A running total: Taxable income, $400,000; dividend deduction, plus $26,000; extra depreciation, plus $60,000; tax-exempt interest, plus $12,000; fine and meals, minus $7,000; income tax, minus $84,000; current E&P, $407,000.
+bridge h=380 min=350000 $
+- (start) Taxable // income | 400000
+- Dividend // deduction | +26000
+- Extra // depreciation | +60000
+- Tax-exempt // interest | +12000
+- Fine and // meals | -7000
+- Income // tax | -84000
+- (total) Current // E&P | 407000
+small The columns start at $350,000.
+[phone]
+table | Amount
+- Taxable income | $400,000
+- Dividend deduction | 26,000
+- Extra depreciation | 60,000
+- Tax-exempt interest | 12,000
+- Fine and meals | (7,000)
+- Income tax | (84,000)
+- (total) Current E&P | $407,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00230">
@@ -447,6 +597,19 @@ Bear Co., a calendar-year corporation, has \$20,000 of accumulated E&P on Januar
   > This applies current E&P in date order, so Dana's distribution uses it all. Current E&P is allocated pro rata to all of the year's distributions.
 
 Current E&P is allocated to the year's distributions in proportion to their size: \$60,000 × \$100,000 / \$200,000 = \$30,000 to each. Accumulated E&P is then applied in date order. Dana's distribution, the earlier one, still has \$70,000 not covered, so it takes all \$20,000, and her dividend is \$50,000. Nothing is left for Jordan, whose dividend is the \$30,000 of current E&P. The rest of each distribution is a return of basis and then capital gain.
+
+```drawing
+id: FIG-TCP-00363
+# Dana's earlier payment takes all of the old earnings
+text: Bars to compare. March 31, to Dana: $100,000: $30,000 (half of current E&P), $20,000 (all of the old E&P) and $50,000 (not a dividend). September 30, to Jordan: $100,000: $30,000 (half of current E&P) and $70,000 (not a dividend).
+stack max=100000 March 31, to Dana: $100,000
+- gray 30000 $30,000 ;; Half of // current E&P
+- green 20000 $20,000 ;; All of // the old E&P
+- (hatch) 50000 $50,000 ;; Not a dividend
+stack max=100000 September 30, to Jordan: $100,000
+- gray 30000 $30,000 ;; Half of // current E&P
+- (hatch) 70000 $70,000 ;; Not a dividend
+```
 
 </MultipleChoice>
 
@@ -508,6 +671,23 @@ Panda Industries, a calendar-year corporation, had \$50,000 of accumulated E&P o
 
 In 2024, Panda had \$50,000 + \$30,000 = \$80,000 of E&P, so \$80,000 of the \$110,000 distribution was a dividend, and accumulated E&P fell to \$0 on January 1, 2025. The other \$30,000 was a return of capital, which reduced Alex's basis to \$70,000 but did not reduce E&P. In 2025, Panda earned \$40,000 and distributed nothing, so it started 2026 with \$40,000 of accumulated E&P. The 2026 distribution is a dividend to the extent of current E&P (\$5,000) plus accumulated E&P (\$40,000), or \$45,000. The remaining \$15,000 reduces Alex's basis to \$55,000.
 
+```drawing
+id: FIG-TCP-00365
+# The 2024 payout empties E&P, and 2025 fills it again
+text: A table. At the start, 2024: $50,000; 2025: $0; 2026: $40,000. Earned, 2024: 30,000; 2025: 40,000; 2026: 5,000. Paid out, 2024: 110,000; 2025: 0; 2026: 60,000. Dividend, 2024: $80,000; 2025: $0; 2026: $45,000.
+table | 2024 | 2025 | 2026
+- At the start | $50,000 | $0 | $40,000
+- Earned | 30,000 | 40,000 | 5,000
+- Paid out | 110,000 | 0 | 60,000
+- (total) Dividend | $80,000 | $0 | $45,000
+[phone]
+table | 2024 | 2025 | 2026
+- Start | $50,000 | $0 | $40,000
+- Earned | 30,000 | 40,000 | 5,000
+- Paid | 110,000 | 0 | 60,000
+- (total) Dividend | $80,000 | $0 | $45,000
+```
+
 </MultipleChoice>
 
 ### Liquidating Distributions {/* #liquidating-distributions */}
@@ -543,6 +723,23 @@ In a complete liquidation, Panda Industries distributes to Dana, who owns 60% of
 
 In a complete liquidation, Panda recognizes gain and loss as if it sold each asset at FMV. The land produces a \$70,000 gain and the securities a \$15,000 loss, which is allowed because Jordan is not a related shareholder. The equipment's \$40,000 loss is disallowed, because Dana owns more than 50% and either of two facts is enough: the equipment is property Panda acquired in a §351 transfer during the 5 years before the distribution, and it goes to Dana alone rather than to both shareholders in proportion to their stock, so the distribution is not pro rata. The whole loss is disallowed even though the equipment lost its value after Dana contributed it. Panda's net gain is \$70,000 - \$15,000 = \$55,000.
 
+```drawing
+id: FIG-TCP-00366
+# The loss on Dana's equipment does not count
+text: A table. Land, Goes to: Jordan, with 40%; Gain or loss: $70,000; Counts: $70,000. Securities, Goes to: Jordan, with 40%; Gain or loss: (15,000); Counts: (15,000). Equipment, Goes to: Dana, with 60%; Gain or loss: (40,000); Counts: 0. Panda's net gain, Counts: $55,000.
+table Asset | Goes to | Gain or loss | Counts
+- Land | Jordan, with 40% | $70,000 | $70,000
+- Securities | Jordan, with 40% | (15,000) | (15,000)
+- Equipment | Dana, with 60% | (40,000) | __0__
+- (total) Panda's net gain | | | $55,000
+[phone]
+table Asset, to whom | Gain or loss | Counts
+- Land, Jordan | $70,000 | $70,000
+- Securities, Jordan | (15,000) | (15,000)
+- Equipment, Dana | (40,000) | __0__
+- (total) Net gain | | $55,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00234">
@@ -559,6 +756,18 @@ Bear Co. has owned all of the stock of Cub Inc. for years, and its basis in the 
   > This treats the liquidation as taxable to Bear Co. under §331: \$900,000 received minus \$700,000 of stock basis. A parent owning at least 80% of the vote and value recognizes no gain or loss.
 
 Bear Co. owns at least 80% of Cub's voting power and value, so the liquidation is tax-free to both. Bear Co. recognizes no gain or loss on its stock (§332), Cub recognizes none on the distribution to its parent (§337), and Bear Co. takes Cub's \$500,000 basis in the assets along with Cub's tax attributes, including the \$50,000 NOL. Bear Co.'s \$700,000 basis in the Cub stock disappears, so the \$200,000 by which it exceeds the asset basis produces no loss.
+
+```drawing
+id: FIG-TCP-00367
+# Bear Co. takes over Cub's basis, and its own disappears
+text: Bars to compare. What the assets are worth: $900,000. Bear Co.'s basis in the Cub stock: $700,000 (gone, with no loss). Cub's basis in the assets: $500,000 (now Bear Co.'s).
+stack max=900000 What the assets are worth
+- gray 900000 $900,000
+stack max=900000 Bear Co.'s basis in the Cub stock
+- (hatch) 700000 $700,000 ;; Gone, with no loss
+stack max=900000 Cub's basis in the assets
+- green 500000 $500,000 ;; Now Bear Co.'s
+```
 
 </MultipleChoice>
 
@@ -608,6 +817,27 @@ Grizzly Inc. adopts a plan of complete liquidation. After paying all of its taxe
 
 Under §331, Sam treats the distribution as payment for his stock. His amount realized is the cash plus the land's FMV, minus the mortgage he assumes: \$60,000 + \$300,000 - \$120,000 = \$240,000. His long-term capital gain is \$240,000 - \$90,000 = \$150,000, and his basis in the land is its \$300,000 FMV. Grizzly, for its part, recognizes a \$200,000 gain on the land, as if it sold it for \$300,000; because the mortgage is less than the land's FMV, §336(b) does not change that amount.
 
+```drawing
+id: FIG-TCP-00368
+# The mortgage lowers Sam's gain, not the land's basis
+text: A running total: Cash, $60,000; land, at FMV, plus $300,000; mortgage, minus $120,000; basis in the stock, minus $90,000; Sam's gain, $150,000. The land's basis is its full $300,000 FMV.
+bridge h=360 $
+- (start) Cash | 60000
+- Land, at FMV | +300000
+- Mortgage | -120000
+- Basis in // the stock | -90000
+- (total) Sam's gain | 150000
+small The land's basis is its full $300,000 FMV.
+[phone]
+table | Amount
+- Cash | $60,000
+- Land, at FMV | 300,000
+- Mortgage | (120,000)
+- Basis in the stock | (90,000)
+- (total) Sam's gain | $150,000
+small The land's basis is its full $300,000 FMV.
+```
+
 </MultipleChoice>
 
 ### Loans Between a Corporation and Its Shareholders {/* #loans-between-a-corporation-and-its-shareholders */}
@@ -636,6 +866,21 @@ Bear Co. lends \$250,000 to Dana, who owns 40% of its stock and is not an employ
   > Bear Co. has \$10,000 of interest income and no deduction for the deemed dividend. Dana has a \$10,000 dividend and cannot deduct the deemed interest, which is personal.
 
 Under §7872, the \$10,000 of forgone interest is treated as transferred from Bear Co. to Dana and then paid back as interest. Because Dana is a shareholder and not an employee, the transfer is a dividend: Bear Co. reports \$10,000 of interest income with no offsetting deduction, and Dana reports a \$10,000 dividend. Her deemed interest payment would be deductible only if it qualified under the normal rules, such as investment interest; spent on living expenses, it is personal interest.
+
+```drawing
+id: FIG-TCP-00369
+# The same $10,000 is income twice and deducted by no one
+text: A table. Bear Co. gives up $10,000, Bear Co.: No deduction; Dana: $10,000 dividend. Dana pays it back as interest, Bear Co.: $10,000 income; Dana: No deduction. Added to income, Bear Co.: $10,000; Dana: $10,000.
+table | Bear Co. | Dana
+- Bear Co. gives up $10,000 | No deduction | $10,000 dividend
+- Dana pays it back as interest | $10,000 income | No deduction
+- (total) Added to income | $10,000 | $10,000
+[phone]
+table $10,000 | Bear Co. | Dana
+- Given up | No deduction | Dividend
+- Paid back | Interest income | No deduction
+- (total) Income | $10,000 | $10,000
+```
 
 </MultipleChoice>
 
@@ -682,6 +927,17 @@ Casey, who is single and works full time for an unrelated employer, owns all of 
   > The loan is real debt, and Casey's motive was to protect her investment, so it is a nonbusiness bad debt, which §166(d) treats as a short-term capital loss.
 
 The loan has the features of real debt (a written agreement, a fixed maturity date, a market rate, and payments made on time), so it is a debt, not a contribution to capital. Casey is an individual, and with a full-time job elsewhere her dominant motive for lending to Grizzly was to protect her investment, not a trade or business. The loan is therefore a nonbusiness bad debt: deductible only when wholly worthless, as it is in 2026, and treated as a \$60,000 short-term capital loss. Her worthless stock is a separate loss, a capital loss on the last day of 2026, unless §1244 makes part of it ordinary.
+
+```drawing
+id: FIG-TCP-00371
+# How Casey's loan ends up as a short-term capital loss
+text: Questions in order. Was the advance real debt? If no: Part of the cost of the stock. Was lending it part of a trade or business? If yes: Ordinary deduction. Is it wholly worthless? If no: Nothing yet. At the end: $60,000 short-term capital loss.
+fork
+- Was the advance real debt? | No > Part of the cost of the stock
+- Was lending it part of a trade or business? | Yes > Ordinary deduction
+- Is it wholly worthless? | No > Nothing yet
+- (end) $60,000 short-term capital loss
+```
 
 </MultipleChoice>
 
@@ -758,6 +1014,25 @@ What amount of this gross profit is foreign-source income?
 
 Two rules apply. Purchased inventory is sourced where title passes, and inventory the seller produces is sourced where production takes place. The goods made in Mexico are foreign-source even though title passes in the United States: \$300,000. The goods bought in the United States and sold with title passing in Japan are foreign-source: \$200,000. The goods bought from Korea are U.S.-source because title passes in the United States, and the goods made in Ohio are U.S.-source even though they are sold in Germany. Foreign-source gross profit is \$300,000 + \$200,000 = \$500,000.
 
+```drawing
+id: FIG-TCP-00373
+# Bought goods follow the title, made goods follow the plant
+text: A table. Made in Mexico, What decides: The plant; Foreign: $300,000. Bought, sold in Japan, What decides: The title; Foreign: 200,000. Bought in Korea, sold here, What decides: The title; Foreign: 0. Made in Ohio, sold in Germany, What decides: The plant; Foreign: 0. Foreign source, Foreign: $500,000.
+table Goods | What decides | Foreign
+- Made in Mexico | The plant | $300,000
+- Bought, sold in Japan | The title | 200,000
+- Bought in Korea, sold here | The title | 0
+- Made in Ohio, sold in Germany | The plant | 0
+- (total) Foreign source | | $500,000
+[phone]
+table Goods | Decides | Foreign
+- Made in Mexico | Plant | $300,000
+- Sold in Japan | Title | 200,000
+- From Korea | Title | 0
+- Made in Ohio | Plant | 0
+- (total) Total | | $500,000
+```
+
 </MultipleChoice>
 
 ### A Foreign Corporation With U.S. Operations {/* #a-foreign-corporation-with-us-operations */}
@@ -789,6 +1064,16 @@ For 2026, the U.S. branch of Kodiak AG, a foreign corporation resident in a coun
   > This applies the branch profits tax to all \$395,000 of effectively connected E&P. Earnings reinvested in the branch's U.S. net equity are not part of the dividend equivalent amount.
 
 Kodiak AG pays three taxes. Its effectively connected income is taxed on a net basis at 21%: \$105,000. The branch profits tax applies to the dividend equivalent amount, \$395,000 - \$195,000 = \$200,000, at 30% with no treaty to reduce it: \$60,000. The dividends are FDAP income not connected with the branch, so the U.S. payer withholds 30% of the gross \$100,000: \$30,000. The total is \$195,000.
+
+```drawing
+id: FIG-TCP-00374
+# Kodiak AG pays three U.S. taxes, not one
+text: A bar. Total U.S. tax for 2026: $195,000: $105,000 (21% of the branch's income), $60,000 (branch profits tax) and $30,000 (30% of dividends).
+stack max=195000 Total U.S. tax for 2026: $195,000
+- gray 105000 $105,000 ;; 21% of the branch's income
+- green 60000 $60,000 ;; Branch profits tax
+- dark 30000 $30,000 ;; 30% of // dividends
+```
 
 </MultipleChoice>
 
@@ -831,6 +1116,27 @@ What is Moon Bear Ltd.'s total U.S. tax on these items?
 
 The 30% tax reaches the dividends and the royalties: the dividends come from a U.S. corporation, and the royalties are for a patent used in the United States. The interest on Bear Co.'s registered bonds is portfolio interest, because Moon Bear Ltd. owns less than 10% of Bear Co.'s voting stock and is not a bank or a CFC, and interest on U.S. bank deposits is exempt. The gain on the Grizzly stock is not FDAP income and is not effectively connected, so it is not taxed. The tax, collected through withholding by the payers, is 30% × (\$200,000 + \$100,000) = \$90,000.
 
+```drawing
+id: FIG-TCP-00375
+# Only two of the five items bear the 30% tax
+text: A table. Dividends, Why: Paid by a U.S. corporation; Tax: $60,000. Royalties, Why: Patent used here; Tax: 30,000. Registered bonds, Why: Owns under 10% of Bear Co.; Tax: 0. Bank deposits, Why: Exempt; Tax: 0. Gain on stock, Why: Not FDAP income; Tax: 0. Total, Tax: $90,000.
+table From the United States | Why | Tax
+- Dividends | Paid by a U.S. corporation | $60,000
+- Royalties | Patent used here | 30,000
+- Registered bonds | Owns under 10% of Bear Co. | 0
+- Bank deposits | Exempt | 0
+- Gain on stock | Not FDAP income | 0
+- (total) Total | | $90,000
+[phone]
+table Item | Why | Tax
+- Dividends | U.S. payer | $60,000
+- Royalties | Used here | 30,000
+- Bonds | Under 10% | 0
+- Deposits | Exempt | 0
+- Stock gain | Not FDAP | 0
+- (total) Total | | $90,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00243">
@@ -847,6 +1153,17 @@ Panda Ltd., a foreign corporation with no U.S. trade or business, sells land in 
   > Polar must withhold 15% of the \$1,500,000 amount realized and remit it to the IRS.
 
 Under FIRPTA, Panda Ltd.'s \$600,000 gain on U.S. land is taxed as effectively connected income, at 21%, or \$126,000, even though Panda Ltd. has no U.S. business. To make sure the tax is paid, the buyer withholds 15% of the amount realized: 15% × \$1,500,000 = \$225,000. Panda Ltd. files a U.S. return, credits the \$225,000 against its \$126,000 tax, and receives a refund of \$99,000.
+
+```drawing
+id: FIG-TCP-00376
+# Polar withholds on the price, not on the gain
+text: Bars to compare. Polar withholds 15% of the $1,500,000 price: $225,000. Panda Ltd. owes 21% of the $600,000 gain: $126,000 (tax) and $99,000 (refund).
+stack max=225000 Polar withholds 15% of the $1,500,000 price
+- green 225000 $225,000
+stack max=225000 Panda Ltd. owes 21% of the $600,000 gain
+- gray 126000 $126,000 ;; Tax
+- (hatch) 99000 $99,000 ;; Refund
+```
 
 </MultipleChoice>
 
@@ -880,6 +1197,21 @@ In 2026, Bear Co., a domestic C corporation, receives three dividends paid entir
   > This allows §245A on the Grizzly AG dividend. Bear Co. must hold the stock more than 365 days in the 731-day period around the ex-dividend date, and it held it about three months.
 
 Section 245A allows a 100% DRD for the foreign-source portion of a dividend that a domestic C corporation receives from a foreign corporation it owns at least 10% of, if it meets the holding period. The Polar SA dividend qualifies; a CFC is not required. The Grizzly AG stock was held about three months in all, far short of 365 days, and the Panda Ltd. stake is only 5%, so those dividends are fully taxable. Bear Co.'s DRD is \$300,000.
+
+```drawing
+id: FIG-TCP-00377
+# Each dividend has to pass two tests
+text: A table. Polar SA, 10% or more?: 40%; Held over 365 days?: 6 years; Deduction: $300,000. Grizzly AG, 10% or more?: 30%; Held over 365 days?: 3 months; Deduction: 0. Panda Ltd., 10% or more?: 5%; Held over 365 days?: Many years; Deduction: 0.
+table Payer | 10% or more? | Held over 365 days? | Deduction
+- Polar SA | 40% | 6 years | $300,000
+- Grizzly AG | 30% | __=yellow 3 months__ | 0
+- Panda Ltd. | __=yellow 5%__ | Many years | 0
+[phone]
+table Payer | Stake | Held | Deducted
+- Polar | 40% | 6 years | $300,000
+- Grizzly | 30% | __=yellow 3 months__ | 0
+- Panda | __=yellow 5%__ | Years | 0
+```
 
 </MultipleChoice>
 
@@ -956,6 +1288,17 @@ Bear Co., a domestic C corporation, owns 60% of the only class of stock of Bear 
 
 Bear GmbH is a CFC because Bear Co., a U.S. shareholder, owns more than 50%. Bear Co. includes its share of the CFC's Subpart F income and NCTI currently, even though nothing is distributed. Subpart F income: 60% × \$200,000 = \$120,000, with no deduction. NCTI: 60% × \$800,000 = \$480,000, less the 40% §250 deduction of \$192,000, or \$288,000. Taxable income increases by \$120,000 + \$288,000 = \$408,000, and the U.S. tax on it is 21% × \$408,000 = \$85,680. When Bear GmbH later distributes these earnings, they are previously taxed and are not taxed again.
 
+```drawing
+id: FIG-TCP-00380
+# Only the tested income gets the 40% deduction
+text: Bars to compare. Bear Co.'s 60% of the Subpart F income: $120,000 (all taxed). Bear Co.'s 60% of the tested income: $480,000: $288,000 (taxed) and $192,000 (deducted).
+stack max=480000 Bear Co.'s 60% of the Subpart F income
+- green 120000 $120,000 ;; All taxed
+stack max=480000 Bear Co.'s 60% of the tested income: $480,000
+- green 288000 $288,000 ;; Taxed
+- (hatch) 192000 $192,000 ;; Deducted
+```
+
 </MultipleChoice>
 
 ### The Foreign Tax Credit Limitation {/* #the-foreign-tax-credit-limitation */}
@@ -999,6 +1342,23 @@ Bear Co. has \$2,000,000 of worldwide taxable income and \$420,000 of U.S. tax b
 
 Compute the limitation separately for each category. General: \$420,000 × \$600,000 / \$2,000,000 = \$126,000, less than the \$180,000 paid, so \$126,000 is credited and \$54,000 carries back 1 year and forward 10. Passive: \$420,000 × \$100,000 / \$2,000,000 = \$21,000, more than the \$10,000 paid, so all \$10,000 is credited. The credit is \$136,000. Because the categories are kept apart, the low-taxed passive income cannot shelter the high-taxed general income.
 
+```drawing
+id: FIG-TCP-00381
+# Spare room in one category cannot help the other
+text: Columns. General: $180,000 (Foreign tax paid), $126,000 (Limit). Passive: $10,000 (Foreign tax paid), $21,000 (Limit). The credit is the smaller amount in each: $126,000 + $10,000.
+columns h=360 $
+- (legend) gray Foreign tax paid
+- (legend) green Limit
+- General | 180000 | 126000
+- Passive | 10000 | 21000
+small The credit is the smaller amount in each: $126,000 + $10,000.
+[phone]
+table Category | Paid | Limit
+- General | $180,000 | __$126,000__
+- Passive | __10,000__ | 21,000
+- (total) Credit | | $136,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00249">
@@ -1022,6 +1382,25 @@ Grizzly also has \$400,000 of overhead that relates to all of its income, which 
   > This credits all of the foreign tax paid. The credit cannot exceed the U.S. tax on foreign-source income.
 
 Worldwide taxable income is \$3,000,000 - \$1,600,000 - \$400,000 = \$1,000,000, so U.S. tax before credits is \$210,000. Foreign sources produce 20% of gross income (\$600,000 / \$3,000,000), so they take \$80,000 of the overhead, and foreign-source taxable income is \$600,000 - \$200,000 - \$80,000 = \$320,000. The limitation is \$210,000 × \$320,000 / \$1,000,000 = \$67,200. Grizzly credits \$67,200 and carries the other \$22,800 back 1 year or forward 10.
+
+```drawing
+id: FIG-TCP-00382
+# Foreign income carries its share of the overhead
+text: A running total: Foreign gross income, $600,000; its own expenses, minus $200,000; 20% of the overhead, minus $80,000; foreign taxable income, $320,000. That is 32% of worldwide taxable income, so the limit is 32% of $210,000.
+bridge h=360 $
+- (start) Foreign // gross income | 600000
+- Its own // expenses | -200000
+- 20% of the // overhead | -80000
+- (total) Foreign // taxable income | 320000
+small That is 32% of worldwide taxable income, so the limit is 32% of $210,000.
+[phone]
+table | Amount
+- Foreign gross income | $600,000
+- Its own expenses | (200,000)
+- 20% of the overhead | (80,000)
+- (total) Foreign taxable income | $320,000
+small That is 32% of worldwide taxable income, so the limit is 32% of $210,000.
+```
 
 </MultipleChoice>
 
@@ -1128,6 +1507,18 @@ On December 31, 2026, an investor buys 80% of the stock of Polar Inc., an owners
 
 The investor's 80-point increase within the testing period is an ownership change, so Polar's pre-change NOL would normally be limited to \$3,000,000 × 3.5% = \$105,000 a year, below the 80% limit of \$320,000. But the limitation drops to zero if the new owners do not continue the old business, or use a significant part of its assets, for 2 years after the change. Closing the business in March 2027 fails that test, so Polar deducts none of its \$1,200,000 NOL in 2027.
 
+```drawing
+id: FIG-TCP-00386
+# The old business must go on for 2 years, and it did not
+text: A timeline. December 31, 2026: 80% is bought. March 2027: Business shut down. December 31, 2028: 2 years are up. A period: Old business must continue. The yearly limit falls from $105,000 to $0.
+timeline 0..24
+- 0 w=420 December 31, 2026 ;; 80% is bought
+- 3 ^ w=420 __=yellow March 2027__ ;; Business shut down
+- 24 w=420 December 31, 2028 ;; 2 years are up
+- span green 0..24 Old business must continue
+small The yearly limit falls from $105,000 to $0.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00254">
@@ -1144,6 +1535,18 @@ Grizzly Inc., a calendar-year corporation, has \$300,000 of ordinary taxable inc
   > This skips the carryback. A corporation's capital loss carries back 3 years, to the earliest year first, before it carries forward.
 
 None of the loss offsets Grizzly's 2026 ordinary income. It carries back to 2023 first, where it can offset the \$40,000 net capital gain, but only to the extent that it does not create or increase an NOL. Because 2023 taxable income was \$15,000, the carryback absorbs \$15,000 and produces a refund of 21% × \$15,000 = \$3,150. Nothing is used in 2024 or 2025, so the remaining \$35,000 carries forward to 2027 through 2031 as a short-term capital loss.
+
+```drawing
+id: FIG-TCP-00387
+# The loss can offset only the 2023 gain that was taxed
+text: Bars to compare. The 2023 capital gain: $40,000: $25,000 (offset in 2023 by operations) and $15,000 (taxed). The 2026 capital loss: $50,000: $15,000 (used in 2023) and $35,000 (forward to 2027).
+stack max=50000 The 2023 capital gain: $40,000
+- (hatch) 25000 $25,000 ;; Offset in 2023 // by operations
+- green 15000 $15,000 ;; Taxed
+stack max=50000 The 2026 capital loss: $50,000
+- green 15000 $15,000 ;; Used in 2023
+- gray 35000 $35,000 ;; Forward to 2027
+```
 
 </MultipleChoice>
 
@@ -1162,6 +1565,18 @@ Jordan transfers land (adjusted basis \$100,000, FMV \$130,000) and equipment (a
 
 Jordan owns 90% afterward, so §351 applies, and he recognizes neither the land's \$30,000 gain nor the equipment's \$50,000 loss. His stock takes a substituted basis of \$100,000 + \$90,000 = \$190,000. Panda would normally take the same \$190,000 carryover basis, but the property's total basis exceeds its total FMV by \$20,000, so §362(e)(2) limits Panda's total basis to the \$170,000 FMV. Without the limit, the \$20,000 net loss could be deducted twice: once by Jordan on his stock and once by Panda on the equipment.
 
+```drawing
+id: FIG-TCP-00388
+# The $20,000 net loss can be deducted only once
+text: Bars to compare. Jordan's basis in the stock: $190,000: $100,000 (from the land) and $90,000 (from the equipment). Panda's basis in the two assets: $170,000 (their total FMV) and $20,000 (cut).
+stack max=190000 Jordan's basis in the stock: $190,000
+- gray 100000 $100,000 ;; From the land
+- gray 90000 $90,000 ;; From the equipment
+stack max=190000 Panda's basis in the two assets
+- green 170000 $170,000 ;; Their total FMV
+- (hatch) 20000 $20,000 ;; Cut
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00256">
@@ -1178,6 +1593,19 @@ Bear Co., a calendar-year corporation, has \$50,000 of accumulated E&P on Januar
   > This ignores the current deficit and measures the dividend by accumulated E&P alone. When current E&P is a deficit, the two balances are netted as of the distribution date.
 
 When current E&P is a deficit and accumulated E&P is positive, the two are netted as of the distribution date, and the current deficit is prorated through the year unless the actual amount to that date is known. By June 30, half of the \$40,000 deficit, \$20,000, has arisen, leaving \$50,000 - \$20,000 = \$30,000. That much of the \$45,000 distribution is a dividend. The other \$15,000 is a tax-free return of capital that reduces Dana's stock basis to \$85,000.
+
+```drawing
+id: FIG-TCP-00389
+# Only half of the year's deficit has arisen by June 30
+text: A timeline. January 1: E&P of $50,000. June 30: $30,000 left. December 31. A period: $20,000 deficit. A period: $20,000 deficit. Of the $45,000 paid on June 30, $30,000 is a dividend.
+timeline 0..12
+- 0 w=420 January 1 ;; E&P of $50,000
+- 6 w=420 __June 30__ ;; $30,000 left
+- 12 w=420 December 31
+- span green 0..6 $20,000 deficit
+- span gray 6..12 $20,000 deficit
+small Of the $45,000 paid on June 30, $30,000 is a dividend.
+```
 
 </MultipleChoice>
 
@@ -1196,6 +1624,25 @@ Grizzly Inc., a calendar-year corporation, has no accumulated E&P on January 1, 
 
 Grizzly recognizes gain on the land as if it sold it: \$200,000 - \$120,000 = \$80,000, on which it owes 21% × \$80,000 = \$16,800 of tax. Both enter current E&P, which becomes \$60,000 + \$80,000 - \$16,800 = \$123,200. Morgan receives a distribution equal to the land's \$200,000 FMV, a dividend to the extent of the \$123,200 of E&P; the remaining \$76,800 is a return of capital and then capital gain. Morgan's basis in the land is its \$200,000 FMV.
 
+```drawing
+id: FIG-TCP-00390
+# Giving away the land creates E&P of its own
+text: A running total: Other earnings, $60,000; gain on the land, plus $80,000; tax on the gain, minus $16,800; dividend, $123,200. The land is worth $200,000, so the other $76,800 is not a dividend.
+bridge h=360 $
+- (start) Other // earnings | 60000
+- Gain on // the land | +80000
+- Tax on // the gain | -16800
+- (total) Dividend | 123200
+small The land is worth $200,000, so the other $76,800 is not a dividend.
+[phone]
+table | Amount
+- Other earnings | $60,000
+- Gain on the land | 80,000
+- Tax on the gain | (16,800)
+- (total) Dividend | $123,200
+small The land is worth $200,000, so the other $76,800 is not a dividend.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00258">
@@ -1213,6 +1660,18 @@ Sloth Security adopts a plan of complete liquidation in 2026 and distributes all
 
 In a liquidation, Sloth Security recognizes gain as if it sold each asset at FMV (§336): a \$100,000 capital gain on the securities and \$30,000 of ordinary income on the inventory. The \$120,000 capital loss from 2023 can be used through 2028, but only against capital gains, so it absorbs the \$100,000 gain and nothing else. Taxable income is the \$30,000 from the inventory. The other \$20,000 of the carryforward is lost when Sloth Security goes out of existence. Alex separately recognizes a capital gain on his stock under §331.
 
+```drawing
+id: FIG-TCP-00391
+# An old capital loss cannot touch the inventory's gain
+text: Bars to compare. Gains in the liquidation: $130,000: $100,000 (securities: a capital gain) and $30,000 (inventory: taxed). The capital loss from 2023: $120,000: $100,000 (used) and $20,000 (lost).
+stack max=130000 Gains in the liquidation: $130,000
+- gray 100000 $100,000 ;; Securities: a capital gain
+- green 30000 $30,000 ;; Inventory: // taxed
+stack max=130000 The capital loss from 2023: $120,000
+- gray 100000 $100,000 ;; Used
+- (hatch) 20000 $20,000 ;; Lost
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00259">
@@ -1229,6 +1688,18 @@ Polar Inc. has treated a \$200,000 advance from its sole shareholder, Riley, as 
   > All \$66,000 is a distribution: a dividend to the extent of the \$40,000 of E&P, and a tax-free return of capital for the other \$26,000.
 
 Treating the advance as equity turns every payment on it into a distribution on stock. Polar loses its \$16,000 interest deduction, and Riley has no interest income. Her \$66,000 is tested in layers: a dividend to the extent of E&P, \$40,000, then a tax-free return of capital, \$26,000, which reduces her stock basis to \$204,000. Nothing is capital gain, because her basis exceeds the rest of the distribution.
+
+```drawing
+id: FIG-TCP-00392
+# The same $66,000, under new names
+text: Bars to compare. As Polar reported it: $16,000 (interest) and $50,000 (principal). As the IRS treats it: $40,000 (dividend, up to E&P) and $26,000 (return of capital).
+stack max=66000 As Polar reported it
+- gray 16000 $16,000 ;; Interest
+- gray 50000 $50,000 ;; Principal
+stack max=66000 As the IRS treats it
+- green 40000 $40,000 ;; Dividend, up to E&P
+- gray 26000 $26,000 ;; Return of capital
+```
 
 </MultipleChoice>
 
@@ -1263,6 +1734,17 @@ Bear Co., a domestic C corporation, will earn \$500,000 of taxable income a year
   > The branch's \$500,000 is taxed at 21% as it is earned. As a CFC, the same income is NCTI, and after the 40% deduction Bear Co. is taxed on \$300,000.
 
 A foreign branch is part of Bear Co., so its \$500,000 goes on Bear Co.'s return and is taxed at 21%: \$105,000. A foreign subsidiary's earnings are not taxed to Bear Co. as they are earned, except for Subpart F income and net CFC tested income. With no Subpart F income, the \$500,000 is tested income, so Bear Co. includes it as NCTI, deducts 40% under §250, and pays 21% × \$300,000 = \$63,000, an effective rate of 12.6%. When the CFC later distributes those earnings, they are previously taxed and are not taxed again.
+
+```drawing
+id: FIG-TCP-00394
+# Only 60% of the CFC's earnings are taxed
+text: Bars to compare. Through a branch: $500,000 (taxed at 21%: $105,000). Through a CFC: $300,000 (taxed at 21%: $63,000) and $200,000 (deducted).
+stack max=500000 Through a branch
+- gray 500000 $500,000 ;; Taxed at 21%: $105,000
+stack max=500000 Through a CFC
+- green 300000 $300,000 ;; Taxed at 21%: $63,000
+- (hatch) 200000 $200,000 ;; Deducted
+```
 
 </MultipleChoice>
 

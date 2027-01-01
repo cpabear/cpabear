@@ -27,6 +27,17 @@ The billing clerk at Panda Industries invoices each order, and records the sale,
 
 In a well-controlled revenue cycle, billing invoices the customer by matching the sales order to the shipping document, so a sale is billed and recorded only after the goods have shipped. Panda's clerk bills from the approved sales order alone, so an order that has not shipped is still invoiced and recorded as a sale. Revenue and receivables are overstated, and near year-end the sale can land in the wrong period. A monthly reconciliation of the ledgers would not help, because the invoice is posted to both the subsidiary ledger and the general ledger, and they still agree.
 
+```drawing
+id: FIG-AUD-01270
+# Panda bills one step too early
+text: A timeline. Order. Credit approval: Panda bills here. Shipment. Billing: With the shipping document.
+timeline 0..3 pad=60
+- 0 w=300 Order
+- 1 w=420 Credit approval ;; __=yellow Panda bills here__
+- 2 w=300 Shipment
+- 3 w=420 Billing ;; With the shipping document
+```
+
 </MultipleChoice>
 
 ## Revenue Is a Presumed Fraud Risk {/* #revenue-is-a-presumed-fraud-risk */}
@@ -98,6 +109,26 @@ No other cutoff errors were found. After these errors are corrected, what amount
 
 Under FOB shipping point, control passes when the goods ship; under FOB destination, when they are delivered. Sale 1 shipped FOB shipping point on December 30, so it is Year 1 revenue that Panda recorded in Year 2. Sale 2 was still in transit under FOB destination at year-end, so it is Year 2 revenue recorded in Year 1. Sale 3 was delivered on December 30 under FOB destination, so it is Year 1 revenue recorded in Year 2. Corrected revenue is \$4,800,000 + \$60,000 - \$45,000 + \$35,000 = \$4,850,000. Examining shipments on both sides of year-end catches errors in both directions; a test of December entries alone would have found only Sale 2.
 
+```drawing
+id: FIG-AUD-01271
+# The three errors do not all run the same way
+text: A running total: Recorded, $4,800,000; sale 1, shipped December 30, plus $60,000; sale 2, came January 2, minus $45,000; sale 3, came December 30, plus $35,000; Year 1 revenue, $4,850,000.
+bridge h=360 min=4700000 $
+- (start) Recorded | 4800000
+- Sale 1, shipped // December 30 | +60000
+- Sale 2, came // January 2 | -45000
+- Sale 3, came // December 30 | +35000
+- (total) Year 1 // revenue | 4850000
+small The columns start at $4,700,000.
+[phone]
+table | Amount
+- Recorded | $4,800,000
+- Sale 1, shipped December 30 | 60,000
+- Sale 2, came January 2 | (45,000)
+- Sale 3, came December 30 | 35,000
+- (total) Year 1 revenue | $4,850,000
+```
+
 </MultipleChoice>
 
 ## Consignment Shipments {/* #consignment-shipments */}
@@ -140,6 +171,17 @@ The auditor of Polar Inc., an issuer, identifies a significant risk involving re
 
 AS 2310 requires the auditor of an issuer to confirm receivables or to obtain the evidence by directly accessing information held by a knowledgeable external source. When neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining cash received after year-end. Because Polar's receivables involve a significant risk and the auditor neither confirmed them nor used direct access, the auditor must also tell the audit committee. The evidence the auditor obtained is sufficient, so the opinion is not affected.
 
+```drawing
+id: FIG-AUD-01272
+# When an issuer's customers cannot be confirmed
+text: Questions in order. Can the auditor confirm the balances? If yes: Confirm them. Is there direct access to an outside source? If yes: Use it. Is the risk significant? If no: Perform other procedures. At the end: Also tell the audit committee.
+fork
+- Can the auditor confirm the balances? | Yes > Confirm them
+- Is there direct access to an outside source? | Yes > Use it
+- Is the risk significant? | No > Perform other procedures
+- (end) Also tell the audit committee
+```
+
 </MultipleChoice>
 
 ## Positive, Negative, and Blank Requests {/* #positive-negative-and-blank-requests */}
@@ -160,6 +202,16 @@ The auditor of Grizzly Industries, a nonissuer, plans to confirm the balances of
   > Requests go from the auditor directly to the customer, with replies coming straight back to the auditor. Letting the client mail them weakens the evidence and does nothing about customers signing without checking.
 
 Positive requests fit large balances, because the customer replies in every case. When the request states the balance, though, a customer may simply sign it. A blank request, a form of positive request, leaves the balance for the customer to fill in, so a reply that agrees with Grizzly's records shows that the customer looked up the amount. Blank requests are more reliable, but fewer customers respond, so the auditor should plan second requests and alternative procedures for the customers that do not reply.
+
+```drawing
+id: FIG-AUD-01273
+# Only one form makes the customer look up the balance
+text: A table. Negative: Stays silent. Positive, with the balance: Signs it unchecked. Positive, blank: Has to find the amount.
+table Request | What a careless customer does
+- Negative | Stays silent
+- Positive, with the balance | Signs it unchecked
+- Positive, blank | __Has to find the amount__
+```
 
 </MultipleChoice>
 
@@ -202,5 +254,16 @@ Bear Co.'s aged trial balance totals \$615,000: debit balances of \$650,000 less
   > This is gross receivables after the corrections. Reporting receivables net means deducting the \$32,000 allowance.
 
 A credit balance is not a smaller receivable, so the auditor asks why each large one arose. The \$25,000 of prepayments is owed to customers for goods not yet shipped, a contract liability, so it is reclassified out of receivables. The \$10,000 is different: it is Cub's payment posted to the wrong account. Correcting the posting reduces Cub's debit balance by \$10,000 and clears Grizzly's credit balance, so no liability arises. Debit balances become \$650,000 - \$10,000 = \$640,000, and accounts receivable, net, is \$640,000 - \$32,000 = \$608,000, with a \$25,000 liability reported separately.
+
+```drawing
+id: FIG-AUD-01274
+# Two credit balances with two different causes
+text: $35,000 of credit balances: $25,000 paid in advance: A liability; $10,000 in the wrong account: Comes off Cub's balance. Net receivables are $650,000 less $10,000 and the $32,000 allowance, or $608,000.
+tree
+- $35,000 of credit balances
+  - $25,000 paid in advance ;; __A liability__
+  - $10,000 in the wrong account ;; Comes off Cub's balance
+small Net receivables are $650,000 less $10,000 and the $32,000 allowance, or $608,000.
+```
 
 </MultipleChoice>

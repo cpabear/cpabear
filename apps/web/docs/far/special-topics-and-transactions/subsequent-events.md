@@ -181,6 +181,25 @@ Dr. Accrued liabilities[l] 7,000
     Cr. Repairs expense[x] 7,000
 ```
 
+```drawing
+id: FIG-FAR-01485
+# The final bills move the estimates both ways
+text: A running total: Accrued, $145,000; legal work, plus $12,000; machine repairs, minus $7,000; reported, $150,000. The truck is not here: it was damaged in Year 2.
+bridge h=360 min=130000 $
+- (start) Accrued | 145000
+- Legal work | +12000
+- Machine // repairs | -7000
+- (total) Reported | 150000
+small The columns start at $130,000. The truck is not here: it was damaged in Year 2.
+[phone]
+table | Amount
+- Accrued | $145,000
+- Legal work | 12,000
+- Machine repairs | (7,000)
+- (total) Reported | $150,000
+small The truck is not here: it was damaged in Year 2.
+```
+
 </MultipleChoice>
 
 ---
@@ -266,6 +285,16 @@ At December 31, Year 1, Bear Co. had a \$400,000 taxable temporary difference th
   > This applies the new 30% rate to the whole difference. The law was enacted after the balance sheet date, and even under the new law the Year 2 reversal is taxed at 25%.
 
 Income taxes follow a special subsequent events rule. Income tax accounting rules measure deferred taxes using the tax law enacted at the balance sheet date and recognize the effect of a new law in the period that includes its enactment date. So the February rate change is a nonrecognized subsequent event: Bear measures the liability at the rates enacted at December 31, Year 1 (\$25,000 + \$60,000 = \$85,000) and discloses the change if it is significant. The effect of the new rate, \$300,000 × 10% = \$30,000, will be part of Bear's Year 2 income tax expense.
+
+```drawing
+id: FIG-FAR-01486
+# The new tax rate waits for the year it is enacted
+text: A bar. Tax on the $400,000 difference: $25,000 (Year 2, at 25%), $60,000 (years 3 to 5, at 20%) and $30,000 (new rate: Year 2 expense).
+stack max=115000 Tax on the $400,000 difference
+- gray 25000 $25,000 ;; Year 2, at 25%
+- green 60000 $60,000 ;; Years 3 to 5, at 20%
+- (hatch) 30000 $30,000 ;; New rate: Year 2 expense
+```
 
 </MultipleChoice>
 
@@ -371,6 +400,16 @@ Panda Industries had 200,000 shares of common stock, its only equity securities,
   > This uses the 200,000 shares outstanding during Year 1. A stock dividend distributed before the statements are issued is treated as if it had happened at the start of the year, so EPS uses the new share count.
 
 The stock dividend and the share sale are both nonrecognized subsequent events, disclosed rather than recorded in Year 1. The stock dividend is the exception that still changes a number: it changes the share count without bringing in resources, so Year 1 EPS is computed on 200,000 × 1.10 = 220,000 shares. The February sale brought in cash, so it does not restate Year 1. Basic EPS is \$660,000 ÷ 220,000 = \$3.00.
+
+```drawing
+id: FIG-FAR-01487
+# Free shares count back, and sold shares do not
+text: A bar. Shares for Year 1 earnings per share: 220,000: 200,000 (outstanding in Year 1), 20,000 (stock dividend) and 30,000 (sold for cash).
+stack max=250000 Shares for Year 1 earnings per share: 220,000
+- gray 200000 200,000 ;; Outstanding in Year 1
+- green 20000 20,000 ;; Stock // dividend
+- (hatch) 30000 30,000 ;; Sold for // cash
+```
 
 </MultipleChoice>
 
@@ -555,6 +594,16 @@ At December 31, Year 1, Polar Co. owed a \$300,000 note due in February, Year 2,
 
 Two events after year-end can change where a debt is shown in the year-end balance sheet, though not how much is owed. A short-term note that is refinanced with long-term debt before the statements are issued is noncurrent, up to the amount refinanced: \$220,000. A loan that a broken covenant made callable stays noncurrent if, before the statements are issued, the lender waives its right to demand repayment for more than one year from the balance sheet date. The waiver runs to February 28, Year 3, about 14 months, so the \$500,000 is noncurrent. Polar reports \$720,000 as noncurrent and \$80,000 as current, and it still owes \$800,000 at year-end.
 
+```drawing
+id: FIG-FAR-01488
+# Only the part paid in cash is current
+text: A bar. The two debts: $800,000: $500,000 loan (waived for 14 months), $220,000 of the note (refinanced) and $80,000 (paid in cash).
+stack max=800000 The two debts: $800,000
+- green 500000 $500,000 loan ;; Waived for 14 months
+- green 220000 $220,000 of the note ;; Refinanced
+- gray 80000 $80,000 ;; Paid in cash
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01510">
@@ -571,6 +620,19 @@ Sloth Security, an SEC filer, owed a \$400,000 note due March 20, Year 2. On Mar
   > Intent alone is not enough. Sloth also has to show, before the statements are issued, that it is able to refinance the note, by doing it or by signing a qualifying financing agreement.
 
 A short-term note is noncurrent at year-end if the company intends to refinance it on a long-term basis and shows that it can, either by refinancing it or by signing a qualifying financing agreement, before the statements are issued (or available to be issued). Sloth had the intent, but on March 5, Year 2, when it issued its statements, it had done neither. The loan of March 6 falls outside the evaluation period, so the note was a current liability in the Year 1 statements, and it stays one.
+
+```drawing
+id: FIG-FAR-01489
+# One day too late to make the note noncurrent
+text: A timeline. November: Plans to refinance. December 31: Year-end. March 5: Statements issued. March 6: Refinances. March 20: The note is due. A period: Time to refinance or sign for it.
+timeline 0..4 pad=130
+- 0 w=300 November ;; Plans to refinance
+- 1 w=300 December 31 ;; Year-end
+- 2 w=300 March 5 ;; Statements issued
+- 3 w=300 March 6 ;; __=yellow Refinances__
+- 4 w=300 March 20 ;; The note is due
+- span green 0..2 Time to refinance or sign for it
+```
 
 </MultipleChoice>
 
@@ -715,6 +777,25 @@ Panda Industries' draft December 31, Year 1, balance sheet shows current assets 
 
 Each event needs its own answer. The customer's trouble began in August, so its bankruptcy is a recognized subsequent event, and Panda raises its allowance by \$60,000: \$900,000 - \$60,000 = \$840,000 of current assets. The note was refinanced with long-term debt before the statements were issued, so it moves to noncurrent liabilities: \$600,000 - \$200,000 = \$400,000 of current liabilities. The sale of shares is new financing of Year 2, which is disclosed if material. Working capital is \$840,000 - \$400,000 = \$440,000.
 
+```drawing
+id: FIG-FAR-01490
+# Two of the three events change working capital
+text: A table. Draft, Current assets: $900,000; Current liabilities: $600,000. Bankrupt customer, Current assets: (60,000). Note refinanced, Current liabilities: (200,000). New shares, Current assets: None; Current liabilities: None. Year-end, Current assets: $840,000; Current liabilities: $400,000.
+table | Current assets | Current liabilities
+- Draft | $900,000 | $600,000
+- Bankrupt customer | (60,000) |
+- Note refinanced | | (200,000)
+- New shares | None | None
+- (total) Year-end | $840,000 | $400,000
+[phone]
+table Current | Assets | Liabilities
+- Draft | $900,000 | $600,000
+- Bankruptcy | (60,000) |
+- New loan | | (200,000)
+- New shares | None | None
+- (total) Year-end | $840,000 | $400,000
+```
+
 </MultipleChoice>
 
 ---
@@ -780,6 +861,19 @@ Sloth Security, which is not an SEC filer, accrued \$100,000 in its draft Year 1
   > This records the whole settlement as a new loss. The draft statements already include the \$100,000 accrual, so only the \$30,000 increase is added.
 
 Sloth is not an SEC filer, so its evaluation period ends on March 6, Year 2, when the statements were available to be issued. The February 25 settlement falls within that period and relates to a Year 1 accident, so it is a recognized subsequent event: Sloth increases its accrual by \$130,000 - \$100,000 = \$30,000. The March 10 bankruptcy would have been a recognized event, since the customer's difficulty existed at year-end, but it occurred after the evaluation period ended, so it does not affect these statements.
+
+```drawing
+id: FIG-FAR-01491
+# The bankruptcy comes after the window has closed
+text: A timeline. December 31: Year-end. February 25: Settles: $30,000 more. March 6: Available to be issued. March 10: Customer's bankruptcy. March 15: Sent to the bank. A period: Events that count.
+timeline 0..4 pad=130
+- 0 w=300 December 31 ;; Year-end
+- 1 w=300 February 25 ;; Settles: $30,000 more
+- 2 w=300 March 6 ;; Available to be issued
+- 3 w=300 March 10 ;; Customer's bankruptcy
+- 4 w=300 March 15 ;; Sent to the bank
+- span green 0..2 Events that count
+```
 
 </MultipleChoice>
 

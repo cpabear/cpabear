@@ -27,6 +27,18 @@ On March 1, Bear Co. promises to pay Polar Co. \$8,000 in exchange for Polar's p
 
 A bilateral contract is a promise exchanged for a promise; a unilateral contract is a promise exchanged for an act, formed only when the act is performed. Bear promised to pay in exchange for Polar's promise to install the shelving, so the contract was bilateral when it was made on March 1, and Polar's later performance does not change that. A contract is executed only when both parties have fully performed, and executory while at least one party still owes performance. Polar has performed, but Bear's \$8,000 payment is not due until May 15, so on May 1 the contract is bilateral and executory.
 
+```drawing
+id: FIG-REG-00637
+# On May 1, only one side is finished
+text: A timeline. March 1: Two promises. April 20: Polar is done. May 1. May 15: Bear's $8,000 is due. A period: Executory: somebody still owes.
+timeline 0..10
+- 1 w=300 March 1 ;; Two promises
+- 5 w=300 April 20 ;; Polar is done
+- 6.7 ^ w=300 __May 1__
+- 8.5 w=300 May 15 ;; Bear's $8,000 is due
+- span gray 1..8.5 Executory: somebody still owes
+```
+
 </MultipleChoice>
 
 ## Offer {/* #offer */}
@@ -111,6 +123,23 @@ A city requires landscapers to hold a business license, which anyone may get by 
 
 Whether an unlicensed party can enforce a contract depends on the purpose of the license. A regulatory license protects the public by requiring proof of skill or character, such as an exam, experience, or a bond, and a contract made without it is unenforceable. A license that only raises revenue does not affect the contract: it is enforceable, although the person may owe the fee and a penalty. This license requires nothing but the fee, so it raises revenue. Cub recovers the \$12,000 contract price from Polar and separately owes the city \$300.
 
+```drawing
+id: FIG-REG-00641
+# A license that asks only for a fee
+text: A table. An exam or a bond, To protect the public: Yes; Cub's license: No. A fee, To protect the public: Yes; Cub's license: Yes. Work without it, To protect the public: Cannot collect; Cub's license: Collects $12,000. Cub owes the city $300 as well, but that is another matter.
+table It asks for | To protect the public | Cub's license
+- An exam or a bond | Yes | __No__
+- A fee | Yes | Yes
+- (total) Work without it | Cannot collect | Collects $12,000
+small Cub owes the city $300 as well, but that is another matter.
+[phone]
+table Asks for | Regulatory | Cub's
+- Exam or bond | Yes | __No__
+- A fee | Yes | Yes
+- (total) Collects? | No | $12,000
+small Cub owes the city $300 as well, but that is another matter.
+```
+
 </MultipleChoice>
 
 ## Defenses Based on Defective Assent {/* #defenses-based-on-defective-assent */}
@@ -131,6 +160,23 @@ Grizzly Inc. enters into each of the following agreements. Which of them is void
   > A threat to report a crime unless a party signs is an improper threat, which is duress. Duress makes a contract voidable; only physical force makes it void.
 
 Most defenses based on defective assent make a contract voidable: valid, but open to cancellation by the party whose assent was not genuine. Fraud in the inducement, innocent misrepresentation, mutual mistake, duress by an improper threat, and undue influence all work this way. Fraud in the execution is different. A party tricked about the nature of the document itself does not know it is making a contract at all, so the contract is void. Duress by physical force also makes a contract void, but the landlord's threat here was to report a crime, not to use force.
+
+```drawing
+id: FIG-REG-00642
+# Did they know that they were making a contract?
+text: A table. A lie about the roof, Knew it was a contract?: Yes; Result: Voidable. An honest error about the truck, Knew it was a contract?: Yes; Result: Voidable. A threat to report a crime, Knew it was a contract?: Yes; Result: Voidable. "Only a delivery receipt", Knew it was a contract?: No; Result: Void.
+table What went wrong | Knew it was a contract? | Result
+- A lie about the roof | Yes | Voidable
+- An honest error about the truck | Yes | Voidable
+- A threat to report a crime | Yes | Voidable
+- "Only a delivery receipt" | __No__ | Void
+[phone]
+table What was wrong | Knew? | Result
+- A lie | Yes | Voidable
+- An honest error | Yes | Voidable
+- A threat | Yes | Voidable
+- "A receipt" | __No__ | Void
+```
 
 </MultipleChoice>
 
@@ -195,6 +241,21 @@ Bear Co. hires Cub Paving to repave its parking lot, whose entrance Polar Co.'s 
 
 An intended beneficiary, a person the contracting parties meant to benefit, can enforce the contract once its rights vest. An incidental beneficiary, who benefits only indirectly, cannot. Grizzly promised Panda to pay the \$20,000 directly to Kodiak, so the parties meant Kodiak to have that payment, and Kodiak's rights vested when it learned of the promise and agreed to look to Grizzly. Polar would gain from Cub's paving only because it shares the entrance; nothing shows that Bear and Cub made their contract for Polar.
 
+```drawing
+id: FIG-REG-00645
+# Was the promise meant for them?
+text: A table. What was promised, Polar Co.: To pave Bear's lot; Kodiak Bank: To pay the bank $20,000. Meant for them?, Polar Co.: No, they share an entrance; Kodiak Bank: Yes, they are to be paid. Can enforce it?, Polar Co.: No; Kodiak Bank: Yes.
+table | Polar Co. | Kodiak Bank
+- What was promised | To pave Bear's lot | To pay the bank $20,000
+- Meant for them? | No, they share an entrance | Yes, they are to be paid
+- (total) Can enforce it? | No | __Yes__
+[phone]
+table | Polar | The bank
+- Promised | Paving for Bear | $20,000
+- Meant for it? | No | Yes
+- (total) Can enforce? | No | __Yes__
+```
+
 </MultipleChoice>
 
 ## Notice of an Assignment {/* #notice-of-an-assignment */}
@@ -215,6 +276,21 @@ For \$27,000, Cub Painting assigns to Polar Bank its right to \$30,000 that Bear
   > This treats the bank as taking the right free of Bear's defenses. An assignee takes the right subject to any defense arising from the contract, such as defective performance.
 
 An assignee takes the right subject to the obligor's defenses: any defense arising from the contract itself, such as the assignor's defective performance, and other defenses and claims against the assignor that arose before the obligor received notice. The defective painting is a defense from the contract, so Bear may subtract the \$4,000, even though it found the defect after the notice. The damage to the gate is an unrelated claim that arose on June 15, after the June 5 notice, so Bear cannot raise it against the bank and must collect it from Cub. Polar Bank recovers \$30,000 - \$4,000 = \$26,000; the \$27,000 it paid Cub does not matter.
+
+```drawing
+id: FIG-REG-00646
+# Bad work counts at any time, other claims before notice
+text: A table. The bad painting, Same contract?: Yes; Arose: After the notice; Comes off: $4,000. The damaged gate, Same contract?: No; Arose: After the notice; Comes off: 0. The bank recovers $30,000 - $4,000 = $26,000.
+table Bear's claim | Same contract? | Arose | Comes off
+- The bad painting | __Yes__ | After the notice | $4,000
+- The damaged gate | No | After the notice | 0
+small The bank recovers $30,000 - $4,000 = $26,000.
+[phone]
+table Claim | Same contract? | Comes off
+- Bad painting | __Yes__ | $4,000
+- Damaged gate | No | 0
+small Both arose after the notice. The bank recovers $30,000 - $4,000 = $26,000.
+```
 
 </MultipleChoice>
 
@@ -237,6 +313,17 @@ On February 1, Bear Co. hires Cub Construction to build a warehouse for \$900,00
 
 An anticipatory repudiation is a clear statement, made before performance is due, that a party will not perform. It lets the other party treat the contract as breached and sue immediately, rather than wait for the date performance was due. Cub's March 15 letter says plainly that it will not build the warehouse, so Bear may sue now. Its remedy is damages, such as the extra cost of hiring another builder, because other builders can do the work.
 
+```drawing
+id: FIG-REG-00647
+# Bear does not have to wait for June
+text: A timeline. February 1: The contract. March 15: "We will not build it". June 1: Work was to begin. A period: Bear may sue.
+timeline 1..7.5
+- 2 w=300 February 1 ;; The contract
+- 3.5 w=340 March 15 ;; "We will not build it"
+- 6 w=300 June 1 ;; Work was to begin
+- span green 3.5..7.5 __Bear may sue__
+```
+
 </MultipleChoice>
 
 ## Remedies for Breach {/* #remedies-for-breach */}
@@ -257,5 +344,15 @@ Cub Repair agrees to overhaul Kodiak Inc.'s printing press by March 1 for \$20,0
   > This counts the full \$26,000 paid to the substitute. Kodiak would have paid Cub \$20,000 anyway, so only the extra \$6,000 is a loss from the breach.
 
 Compensatory damages put Kodiak where it would have been had Cub performed. Kodiak would have paid \$20,000 for the overhaul and instead paid \$26,000, so its direct loss is \$6,000. Consequential damages are recoverable when they were reasonably foreseeable when the contract was made: Kodiak told Cub about the order then, and no substitute could have finished in time, so the \$15,000 of lost profit is recoverable. Punitive damages are not available for an ordinary breach of contract. Kodiak recovers \$6,000 + \$15,000 = \$21,000.
+
+```drawing
+id: FIG-REG-00648
+# Cub knew what a late press would cost Kodiak
+text: A bar. What Kodiak asks for: $31,000: $6,000 (extra price), $15,000 (the lost profit that Cub knew of) and $10,000 (punitive: none).
+stack max=31000 What Kodiak asks for: $31,000
+- green 6000 $6,000 ;; Extra price
+- green 15000 $15,000 ;; The lost profit that Cub knew of
+- (hatch) 10000 $10,000 ;; Punitive: none
+```
 
 </MultipleChoice>

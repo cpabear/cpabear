@@ -73,6 +73,19 @@ Bear Co.'s SOC 2® examination covers the security category. One of Bear's contr
 
 The common criteria trace a path. Under CC7.2 the entity monitors for anomalies and finds security events; under CC7.3 it evaluates those events to identify incidents; under CC7.4 it responds to incidents through a defined program that understands, contains, remediates, and communicates them; and under CC7.5 it recovers. Bear's control describes containment, remediation, and communication once an incident is declared, so it relates most directly to CC7.4. A service auditor testing it would trace declared incidents through those steps.
 
+```drawing
+id: FIG-ISC-00253
+# The control starts once an incident is declared
+text: A timeline. CC7.2: Finds security events. CC7.3: Decides which are incidents. CC7.4: Contains, fixes, tells customers. CC7.5: Recovers. A period: Before an incident is declared. A period: After.
+timeline 0..3
+- 0 w=340 CC7.2 ;; Finds security events
+- 1 w=340 CC7.3 ;; Decides which are incidents
+- 2 w=340 __CC7.4__ ;; Contains, fixes, tells customers
+- 3 w=340 CC7.5 ;; Recovers
+- span gray 0..1.9 Before an incident is declared
+- span green 2..3 After
+```
+
 </MultipleChoice>
 
 ### Incidents and Breaches {/* #incidents-and-breaches */}
@@ -237,6 +250,18 @@ Bear Co.'s cyber policy covers lost income from an outage after an 8-hour waitin
   > This covers all 50 hours. Income lost during the first 8 hours falls within the waiting period and is not covered.
 
 Business interruption coverage begins after the waiting period, so the insurer pays for 50 - 8 = 42 hours of lost income, or 42 × \$9,000 = \$378,000. That is below the \$600,000 sub-limit, so the sub-limit does not reduce it, and the retention applies only to costs. Bear bears the \$72,000 of income lost in the first 8 hours, plus the retention on any covered costs.
+
+```drawing
+id: FIG-ISC-00258
+# The insurer pays for 42 of the 50 hours
+text: A timeline. Store goes down. 8 hours: Waiting period ends. 50 hours: The store is back. A period: $72,000. A period: The insurer pays 42 × $9,000 = $378,000.
+timeline 0..50
+- 0 w=170 Store goes down
+- 8 w=220 8 hours ;; Waiting period ends
+- 50 w=300 50 hours ;; The store is back
+- span gray 0..8 $72,000
+- span green 8..50 The insurer pays 42 × $9,000 = $378,000
+```
 
 </MultipleChoice>
 
@@ -446,6 +471,19 @@ On March 3, a health plan that is a covered entity under HIPAA discovers a breac
 
 HIPAA's deadlines depend on the size of the breach. The affected individuals must be notified without unreasonable delay and within 60 days of discovery, whatever the size, so the health plan must notify the 300 individuals by May 2 at the latest. When 500 or more people are affected, HHS is notified at the same time as the individuals, and when more than 500 residents of one state are affected, prominent media outlets there are notified too. Smaller breaches, like this one, are logged and reported to HHS within 60 days after the end of the calendar year.
 
+```drawing
+id: FIG-ISC-00261
+# With 300 people affected, HHS waits for the year to end
+text: A timeline. March 3: Discovered. May 2: 300 people told. December 31. 60 days later: HHS told. A period: 60 days. A period: 60 days.
+timeline 0..363
+- 0 w=240 March 3 ;; Discovered
+- 60 w=240 May 2 ;; 300 people told
+- 303 w=250 December 31
+- 363 w=300 60 days later ;; __HHS told__
+- span gray 0..60 60 days
+- span green 303..363 60 days
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00585">
@@ -462,6 +500,17 @@ Illini Entertainment, a controller subject to the GDPR, became aware at 9 a.m. o
   > Sixty days is a HIPAA deadline. The GDPR gives the authority 72 hours and sets no fixed period for individuals beyond "without undue delay."
 
 Under Article 33 of the GDPR, a controller notifies the supervisory authority without undue delay and, where feasible, within 72 hours after becoming aware of a personal data breach, unless the breach is unlikely to result in a risk to individuals; a later notice must give the reasons for the delay. Under Article 34, when a breach is likely to result in a high risk to individuals, the controller also tells them without undue delay. Illini became aware at 9 a.m. on May 11, so its 72 hours run to 9 a.m. on May 14, whenever the attacker actually got in.
+
+```drawing
+id: FIG-ISC-00262
+# The clock starts when Illini knows, not when data is copied
+text: A timeline. May 8, evening: Records are copied. May 11, 9 a.m.: Illini finds out. May 14, 9 a.m.: Authority told by now. A period: 72 hours.
+timeline 0..133
+- 0 w=340 May 8, evening ;; Records are copied
+- 61 w=340 May 11, 9 a.m. ;; Illini finds out
+- 133 w=340 May 14, 9 a.m. ;; __Authority told by now__
+- span green 61..133 72 hours
+```
 
 </MultipleChoice>
 
@@ -494,13 +543,28 @@ On March 2, a receptionist at Polar Clinic, a covered entity under HIPAA, looked
 - April 8
   > This counts 30 days, the deadline under rules such as the FTC Safeguards Rule. HIPAA allows up to 60 days from discovery.
 - May 1
-  > This counts 60 days from March 2, when the receptionist looked up the records. Her own knowledge does not count, because she committed the breach.
+  > This counts 60 days from March 2, when the receptionist looked up the records. The receptionist's own knowledge does not count, because the receptionist committed the breach.
 - [o] May 8
   > The breach was discovered on March 9, when the IT analyst, a workforce member other than the receptionist, knew of it. Sixty days later is May 8.
 - May 29
   > This counts from March 30, when the privacy officer learned of the breach. The entity is treated as knowing what any workforce member knows, so the clock started on March 9.
 
-A breach is treated as discovered on the first day it is known, or by reasonable diligence would have been known, to any workforce member or agent other than the person who committed it. The receptionist committed the breach, so her knowledge on March 2 does not start the clock; the IT analyst's knowledge on March 9 does. Sixty days after March 9 is May 8: 22 days remain in March, 30 days pass in April, and 8 more reach May 8. That is the outer limit. Polar should notify the patients without unreasonable delay, and the 21 days the report took to reach the privacy officer do not extend it.
+A breach is treated as discovered on the first day it is known, or by reasonable diligence would have been known, to any workforce member or agent other than the person who committed it. The receptionist committed the breach, so the receptionist's knowledge on March 2 does not start the clock; the IT analyst's knowledge on March 9 does. Sixty days after March 9 is May 8: 22 days remain in March, 30 days pass in April, and 8 more reach May 8. That is the outer limit. Polar should notify the patients without unreasonable delay, and the 21 days the report took to reach the privacy officer do not extend it.
+
+```drawing
+id: FIG-ISC-00263
+# The first coworker to know starts the 60 days
+text: A table. The receptionist, When: March 2; Starts the clock?: No, they did it; 60 days later: May 1. The IT analyst, When: March 9; Starts the clock?: Yes; 60 days later: May 8. The privacy officer, When: March 30; Starts the clock?: No, not the first; 60 days later: May 29.
+table Who knew | When | Starts the clock? | 60 days later
+- The receptionist | March 2 | No, they did it | May 1
+- __The IT analyst__ | March 9 | Yes | __May 8__
+- The privacy officer | March 30 | No, not the first | May 29
+[phone]
+table Who knew | When | 60 days later
+- Receptionist, who did it | March 2 | May 1
+- __IT analyst__ | March 9 | __May 8__
+- Privacy officer | March 30 | May 29
+```
 
 </MultipleChoice>
 
@@ -580,6 +644,23 @@ How many patients must Polar notify under the HIPAA Breach Notification Rule?
   > This ignores the rule that notice is required only for unsecured information. The laptop's records were encrypted as HHS specifies, and the key was safe.
 
 The HIPAA Breach Notification Rule applies to unsecured protected health information. Encryption that meets HHS guidance secures information only while the key stays safe, so the laptop needs no notices but the backup drive, with its password attached, does. The misdirected email is an impermissible disclosure of unencrypted information, and without a risk assessment showing a low probability of compromise it is a breach. Polar notifies 300 + 1,500 = 1,800 patients. Because the backup drive affects 500 or more people, Polar also notifies HHS at the same time; the email breach goes in the log Polar reports to HHS after the year ends.
+
+```drawing
+id: FIG-ISC-00265
+# Encryption counts only while the key is safe
+text: A table. Laptop, with its key elsewhere, Secured?: Yes; Patients to notify: 0. Spreadsheet, not encrypted, Secured?: No; Patients to notify: 300. Backup drive, password on it, Secured?: No; Patients to notify: 1,500. Total, Patients to notify: 1,800.
+table Incident | Secured? | Patients to notify
+- Laptop, with its key elsewhere | Yes | 0
+- Spreadsheet, not encrypted | No | 300
+- Backup drive, __password on it__ | No | 1,500
+- (total) Total | | 1,800
+[phone]
+table Incident | Secured? | Notify
+- Laptop, key elsewhere | Yes | 0
+- Spreadsheet | No | 300
+- Drive, __password on it__ | No | 1,500
+- (total) Total | | 1,800
+```
 
 </MultipleChoice>
 
@@ -731,6 +812,17 @@ Bear Co.'s security analyst finds that a server holding customer records is send
 
 Containment and evidence preservation must be balanced. Evidence is collected in order of volatility, and memory is the most volatile: it holds running processes, open connections, and keys in use, and it is lost when the server is powered off. Disconnecting the server from the network contains the attack while keeping memory intact for capture. The team can then image the disk, remove the malware, and restore clean data, in that order. The age of the last backup matters for recovery, not for the first step.
 
+```drawing
+id: FIG-ISC-00268
+# Only one first step keeps all the evidence
+text: A table. Power the server off: The memory. Restore the backup: The disk as it was. Delete the malware: Traces of the attack. Disconnect it: None.
+table First step | Evidence lost
+- Power the server off | The memory
+- Restore the backup | The disk as it was
+- Delete the malware | Traces of the attack
+- __Disconnect it__ | __None__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00593">
@@ -839,6 +931,18 @@ Bear Co.'s SOC 2® Type 2 examination covers Year 2. One control requires custom
 
 A control that operates only when an incident occurs cannot be tested in a period with no incidents. That is neither a deviation nor evidence of effective operation, and incidents from outside the period cannot take their place. The service auditor confirms that the log is complete by tracing qualifying SIEM alerts to it, states in the description of tests and results that no critical incidents occurred and the control was not tested, and tests the related controls that did operate, such as monitoring and the tabletop exercise.
 
+```drawing
+id: FIG-ISC-00271
+# Nothing to test is neither a pass nor a failure
+text: A timeline. January 1, Year 1. January 1, Year 2. December 31, Year 2. A period: Two incidents: outside the period. A period: No incident: not tested.
+timeline 0..2
+- 0 w=260 January 1, // Year 1
+- 1 w=260 January 1, // Year 2
+- 2 w=260 December 31, // Year 2
+- span gray 0..0.98 Two incidents: outside the period
+- span green 1..2 No incident: not tested
+```
+
 </MultipleChoice>
 
 ---
@@ -895,6 +999,23 @@ Under the Trust Services Criteria's definitions, which of the following occurren
 
 The general definition of a security event is broad: any observable occurrence that may be relevant to security. The Trust Services Criteria use a narrower one: an occurrence, arising from actual or attempted unauthorized access or use, that impairs or could impair the availability, integrity, or confidentiality of information or systems. The rejected password guesses are attempted unauthorized access, so they are a security event; whether they also become an incident depends on whether they require action to protect information assets, which Polar evaluates under CC7.3. The employee's sign-in is authorized, and the disk failure and power outage, however disruptive, do not arise from unauthorized access or use.
 
+```drawing
+id: FIG-ISC-00272
+# It takes both: unauthorized, and able to do harm
+text: A table. An employee's own sign-in, Unauthorized?: No; Could do harm?: No. Guessed passwords, Unauthorized?: Yes; Could do harm?: Yes. A failed disk, Unauthorized?: No; Could do harm?: Yes. A power outage, Unauthorized?: No; Could do harm?: Yes.
+table Occurrence | Unauthorized? | Could do harm?
+- An employee's own sign-in | No | No
+- __Guessed passwords__ | Yes | Yes
+- A failed disk | No | Yes
+- A power outage | No | Yes
+[phone]
+table Could it be | Attack? | Harm?
+- Own sign-in | No | No
+- __Guessed passwords__ | Yes | Yes
+- Failed disk | No | Yes
+- Power outage | No | Yes
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00598">
@@ -911,6 +1032,18 @@ Grizzly Inc. bought its first cyber insurance policy, with first-party and third
   > Business interruption losses are first-party coverage, and the attack occurred during the policy period.
 
 Cyber insurance transfers part of an incident's financial impact, but only within the policy's terms. First-party coverage pays the insured's own costs, such as forensic investigation and business interruption, and third-party coverage pays claims by others, such as customer lawsuits. Common exclusions include acts of war, failure to maintain required security controls, intentional acts by the insured, infrastructure failures, and incidents that began before the policy started. The January intrusion predates the policy, so its costs are the most likely to be excluded, even though Grizzly found it after March 1.
+
+```drawing
+id: FIG-ISC-00273
+# The intruder was in before the policy was
+text: A timeline. January: The intrusion begins. March 1: The policy starts. May: Grizzly finds it. A period: Begun here: excluded. A period: Begun here: can be covered.
+timeline 0..4
+- 0 w=300 January ;; __The intrusion begins__
+- 2 w=300 March 1 ;; The policy starts
+- 4 w=300 May ;; Grizzly finds it
+- span gray 0..1.95 Begun here: excluded
+- span green 2..4 Begun here: can be covered
+```
 
 </MultipleChoice>
 
@@ -963,6 +1096,23 @@ Kingfisher Industries' SIEM shows a file server sending far more data than norma
 
 Incidents are rated by severity, and the rating sets the speed of the response and who is told. Activity that needs investigation but shows no confirmed compromise is medium: the response team investigates it within hours and handles it with routine reporting. If the investigation finds that an attacker is moving the data, the team raises the rating, and a high or critical rating brings in the incident commander, executives, legal counsel, and the cyber insurer.
 
+```drawing
+id: FIG-ISC-00275
+# Suspicious but not confirmed is medium
+text: A table. Critical, What is known: Confirmed, with major impact; Response: Full team at once. High, What is known: Compromise likely; Response: Executives, counsel, insurer. Medium, What is known: Suspicious, not confirmed; Response: Team, within hours. Low, What is known: Minor; Response: Logged.
+table Severity | What is known | Response
+- Critical | Confirmed, with major impact | Full team at once
+- High | Compromise likely | Executives, counsel, insurer
+- __Medium__ | __Suspicious, not confirmed__ | Team, within hours
+- Low | Minor | Logged
+[phone]
+table Severity | What is known | Response
+- Critical | Confirmed | Full team
+- High | Likely | Executives
+- __Medium__ | __Suspicious__ | In hours
+- Low | Minor | Logged
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00602">
@@ -988,6 +1138,23 @@ For how many of these breaches must Bear notify the supervisory authority and th
 
 The GDPR sets three tiers. A breach unlikely to result in a risk to individuals is documented but not reported. A breach likely to result in a risk is reported to the supervisory authority within 72 hours of becoming aware of it. A breach likely to result in a high risk is also communicated to the affected people without undue delay, unless an exception applies, such as data that was unintelligible to anyone not authorized to see it. Bear reports the spreadsheet and passport breaches to the authority, tells only the passport customers, and documents all three.
 
+```drawing
+id: FIG-ISC-00276
+# Each duty takes a higher risk than the one before
+text: A table. Lost USB drive, Record it: Yes; Tell the authority: No; Tell customers: No. Spreadsheet, Record it: Yes; Tell the authority: Yes; Tell customers: No. Passport numbers, Record it: Yes; Tell the authority: Yes; Tell customers: Yes. Breaches, Record it: 3; Tell the authority: 2; Tell customers: 1.
+table Breach | Record it | Tell the authority | Tell customers
+- Lost USB drive | Yes | No | No
+- Spreadsheet | Yes | Yes | No
+- Passport numbers | Yes | Yes | Yes
+- (total) Breaches | 3 | __2__ | __1__
+[phone]
+table Breach | Authority? | Customers?
+- USB drive | No | No
+- Spreadsheet | Yes | No
+- Passports | Yes | Yes
+- (total) To tell | __2__ | __1__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00603">
@@ -1005,6 +1172,20 @@ After removing ransomware and closing the flaw the attackers used, Illini Entert
 
 Revision 3 of SP 800-61 organizes incident response around the six CSF 2.0 functions. Govern, Identify, and Protect form the preparation layer; Detect, Respond, and Recover are the incident response itself. Revision 2's containment, eradication, and recovery phase maps to Respond and Recover: removing the ransomware and closing the flaw were Respond activities, and restoring data from clean backups, verifying the systems, and returning them to service are Recover activities.
 
+```drawing
+id: FIG-ISC-00277
+# The attack is over, and now the systems come back
+text: A timeline. Ransomware removed. Flaw closed. Data restored. Systems checked. Back in service. A period: Respond. A period: Recover.
+timeline 0..4
+- 0 w=290 Ransomware removed
+- 1 w=290 Flaw closed
+- 2 w=290 Data restored
+- 3 w=290 Systems checked
+- 4 w=290 Back in service
+- span gray 0..1.5 Respond
+- span green 2..4 Recover
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00604">
@@ -1021,6 +1202,17 @@ Polar Clinic's incident response plan adopts HIPAA's notification rules. After d
   > Media notice is required only when more than 500 residents of one state are affected. No state here had more than 400.
 
 HIPAA's notification duties depend on the breach's size. Affected individuals are notified without unreasonable delay and within 60 days of discovery, and Polar's May 20 notices met that. When 500 or more people are affected, HHS is notified at the same time as the individuals; only smaller breaches go in the log reported within 60 days after the end of the calendar year. Media notice is needed only when more than 500 residents of one state are affected. Polar's plan adopts these rules, but Polar treated an 800-patient breach as a small one, so the CPA reports an operating deviation.
+
+```drawing
+id: FIG-ISC-00278
+# The patients heard in time, and HHS did not
+text: Bars to compare. Patients, told on May 20: 40 days. HHS, told on February 15, Year 3: 60 days (the most allowed) and 251 days (late).
+stack max=311 Patients, told on May 20
+- green 40 40 days
+stack max=311 HHS, told on February 15, Year 3
+- green 60 60 days ;; The most allowed
+- dark 251 251 days ;; Late
+```
 
 </MultipleChoice>
 

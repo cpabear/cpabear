@@ -6,13 +6,14 @@ import { setAskScreen } from "@site/src/components/AskAI/screen";
 import { type QuestionAttachment, onLeaveToSignIn } from "@site/src/components/AskAI/store";
 import { keepWork, useKeptWork } from "@site/src/components/Practice/keptWork";
 import { textOf } from "@site/src/components/Practice/textbook";
+import type { TestClock, Times } from "./clock";
 import type { SessionState } from "./session";
 import type { Exam, Question } from "./types";
 
 /** The test as the reader left it, for the way back from the sign-in page. */
 interface KeptTest {
   session: SessionState;
-  secondsLeft: number;
+  times: Times;
 }
 
 const PIECE = "exam";
@@ -58,7 +59,7 @@ export function useAskAi(props: {
   session: SessionState;
   question: Question | null;
   questionOf: (questionId: string) => Question | null;
-  secondsLeft: number;
+  clock: TestClock;
 }) {
   const { exam, visible, session, question } = props;
   const latest = useRef(props);
@@ -79,8 +80,8 @@ export function useAskAi(props: {
   useEffect(() => {
     if (!visible) return;
     const stay = onLeaveToSignIn(() => {
-      const { session: now, secondsLeft } = latest.current;
-      keepWork(PIECE, { session: now, secondsLeft } satisfies KeptTest);
+      const { session: now, clock } = latest.current;
+      keepWork(PIECE, { session: now, times: clock.times } satisfies KeptTest);
     });
     return () => {
       stay();

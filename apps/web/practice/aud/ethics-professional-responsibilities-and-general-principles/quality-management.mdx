@@ -69,6 +69,17 @@ A CPA firm will begin auditing cryptocurrency exchanges, although none of its au
 
 SQMS 1 asks each firm to manage the risks it actually faces. Through its risk assessment process, the firm establishes quality objectives for each component, identifies and assesses quality risks, and designs and implements responses. A quality risk is a risk that has a reasonable possibility of occurring and that could, alone or together with other risks, adversely affect achieving a quality objective. Staffing new crypto audits with teams that lack industry expertise meets both tests: it is reasonably possible, given the firm's lack of experience, and it threatens the objective that teams have the competence the work requires. A response might be training, hiring, or required consultation with specialists. A client's risk of material misstatement is assessed on the engagement, a loss of clients is a business risk, and a remote event is not a quality risk.
 
+```drawing
+id: FIG-AUD-01531
+# Three tests, and each wrong answer fails one
+text: Questions in order. Is it a risk to the firm's own work? If no: The client's misstated assets. Does it threaten a quality objective? If no: Losing clients to a competitor. Is it reasonably possible? If no: Losing both data sites in one day. At the end: Crypto teams that lack expertise.
+fork
+- Is it a risk to the firm's own work? | No > The client's misstated assets
+- Does it threaten a quality objective? | No > Losing clients to a competitor
+- Is it reasonably possible? | No > Losing both data sites in one day
+- (end) Crypto teams that lack expertise
+```
+
 </MultipleChoice>
 
 ## Who Can Serve {/* #who-can-serve */}
@@ -89,6 +100,21 @@ A partner was the engagement partner on the Year 3 audit of Grizzly Industries, 
   > This applies a five-year time-out like the one in the SEC's rotation rules for partners who have served five years in the role. A partner who led a single audit faces AS 1220's two-year cooling-off period.
 
 Under AS 1220, a person who served as engagement partner on either of the two audits before the one under review cannot be its engagement quality reviewer, so a former engagement partner sits out two years. The partner led the Year 3 audit. The two audits before Year 4 are Years 2 and 3, and the two before Year 5 are Years 3 and 4, so the partner is ineligible for both. The two audits before Year 6 are Years 4 and 5, which the partner did not lead, so Year 6 is the first audit the partner may review. For a nonissuer, SQMS 2 would set no fixed period; the firm's policies would address the threat to objectivity instead.
+
+```drawing
+id: FIG-AUD-01532
+# Look back two audits from the one under review
+text: A table. Year 4, The two before it: Years 2 and 3; The partner led one?: Yes, Year 3. Year 5, The two before it: Years 3 and 4; The partner led one?: Yes, Year 3. Year 6, The two before it: Years 4 and 5; The partner led one?: No.
+table Audit to review | The two before it | The partner led one?
+- Year 4 | Years 2 and 3 | Yes, Year 3
+- Year 5 | Years 3 and 4 | Yes, Year 3
+- Year 6 | Years 4 and 5 | __No__
+[phone]
+table To review | Two before | Led one?
+- Year 4 | Years 2, 3 | Yes, Year 3
+- Year 5 | Years 3, 4 | Yes, Year 3
+- Year 6 | Years 4, 5 | __No__
+```
 
 </MultipleChoice>
 
@@ -195,6 +221,17 @@ A CPA firm's policies require consultation on every bill-and-hold arrangement. A
 
 Under AU-C 220, the engagement partner takes responsibility for the team consulting, at the appropriate level inside or outside the firm, on three kinds of matters: difficult or contentious matters, matters the firm's policies say require consultation, and other matters the partner judges need it. The firm's policy names bill-and-hold arrangements, so the team consults even though it considers the answer plain. The partner then determines that the nature and scope of the consultation and its conclusions are agreed with the party consulted, and that the conclusions agreed have been implemented. The size of the sale, \$180,000 of \$24 million of revenue (0.75%), does not matter.
 
+```drawing
+id: FIG-AUD-01533
+# One yes is enough, whatever the size of the sale
+text: Questions in order. Is it difficult or contentious? If yes: Consult. Does the firm's policy name it? (Every bill-and-hold sale). If yes: Consult. Does the partner see a need? If yes: Consult. At the end: No consultation required.
+fork
+- Is it difficult or contentious? | Yes > Consult
+- Does the firm's policy name it? ;; Every bill-and-hold sale | Yes > __Consult__
+- Does the partner see a need? | Yes > Consult
+- (end) No consultation required
+```
+
 </MultipleChoice>
 
 ## Monitoring and Remediation {/* #monitoring-and-remediation */}
@@ -216,6 +253,20 @@ A CPA firm finds that four audit files do not document the evaluation of managem
 
 When monitoring identifies findings, SQMS 1 has the firm (1) evaluate whether they indicate a deficiency, (2) assess the severity and pervasiveness of each deficiency, (3) investigate its root cause, and (4) design and implement remedial actions, then check whether they worked. The firm has done the first three steps and designed and implemented its remedial actions. What remains is confirming that the update and training fixed the problem, for example by checking whether files inspected later document the evaluation of management's specialists.
 
+```drawing
+id: FIG-AUD-01534
+# The fix is in place, and nobody has checked it yet
+text: A timeline. Evaluate: Is it a deficiency? Assess: How severe? Find the cause: An update that never reached staff. Fix it: Send it, and train. Check: Did it work? A period: Done. A period: Still to do.
+timeline 0..4 pad=40
+- 0 w=250 Evaluate ;; Is it a deficiency?
+- 1 w=250 Assess ;; How severe?
+- 2 w=250 Find the cause ;; An update that never reached staff
+- 3 w=250 Fix it ;; Send it, and train
+- 4 w=250 __Check__ ;; Did it work?
+- span gray 0..3 Done
+- span green 3..4 Still to do
+```
+
 </MultipleChoice>
 
 ## The Annual Evaluation {/* #the-annual-evaluation */}
@@ -236,5 +287,17 @@ A CPA firm judges a deficiency in one small office's revenue cutoff testing seve
   > The evaluation is made as of a point in time and reaches one of the three conclusions. Inspections already show the fix is working, so there is nothing to wait for.
 
 At least annually, the individual with ultimate responsibility and accountability for the system evaluates it as of a point in time and concludes, on behalf of the firm, that the system provides reasonable assurance; that it does so except for matters related to identified deficiencies that have a severe but not pervasive effect; or that it does not provide reasonable assurance. Had the office's deficiency still been open at the evaluation date, the second conclusion would follow, since it was severe but not pervasive. But a severe deficiency that has been remediated, with its effects corrected by the time of the evaluation, need not stand in the way of the first conclusion. The firm retrained the staff, added a review step that works, and performed the omitted procedures before the evaluation date.
+
+```drawing
+id: FIG-AUD-01535
+# What counts is what is still open on the evaluation date
+text: A timeline. Deficiency found: Severe, not pervasive. Remediated: Training, a new review step, omitted work done. Evaluation: Nothing severe is open. A period: Open: "except for". A period: Closed.
+timeline 0..8 pad=60
+- 0 w=300 Deficiency found ;; Severe, not pervasive
+- 5 w=420 Remediated ;; Training, a new review step, omitted work done
+- 8 w=300 __Evaluation__ ;; Nothing severe is open
+- span gray 0..5 Open: "except for"
+- span green 5..8 Closed
+```
 
 </MultipleChoice>

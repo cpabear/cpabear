@@ -172,6 +172,18 @@ What amount should the fund report as total deductions in its statement of chang
 
 Fiduciary funds use the accrual basis, so benefits are deductions of the year in which they are due, not the year in which they are paid. The \$200,000 owed at July 1, Year 1, and paid during the year was a deduction of the prior year, and the \$350,000 still owed at June 30, Year 2, is a deduction of this year. Benefits for the year are \$3,100,000 - \$200,000 + \$350,000 = \$3,250,000, and total deductions are \$3,250,000 + \$180,000 + \$260,000 = \$3,690,000. Contributions are additions, and investment management fees are netted against investment income among additions.
 
+```drawing
+id: FIG-BAR-00930
+# Cash paid and benefits for the year are not the same
+text: Bars to compare. Paid this year: $3,100,000: $2,900,000 (this year's benefits) and $200,000 (last year's). Benefits deducted this year: $3,250,000: $2,900,000 (this year's benefits, paid) and $350,000 (still owed).
+stack max=3600000 Paid this year: $3,100,000
+- gray 2900000 $2,900,000 ;; This year's benefits
+- dark 200000 $200,000 ;; Last year's
+stack max=3600000 Benefits deducted this year: $3,250,000
+- gray 2900000 $2,900,000 ;; This year's benefits, paid
+- green 350000 $350,000 ;; Still owed
+```
+
 </MultipleChoice>
 
 ## Investment Expense and Administrative Expense {/* #investment-expense-and-administrative-expense */}
@@ -205,6 +217,20 @@ What amounts should the fund report as net investment income and as administrati
   > This leaves out the \$900,000 decrease in fair value. Investments are reported at fair value, and a decline reduces net investment income whether or not the investments are sold.
 
 Under GASB Statement No. 67, investment expense, such as fees paid to investment managers and custodians, is not a deduction. It is reported within additions as a reduction of investment income, so net investment income is interest and dividends plus the change in fair value, less investment expense: \$2,400,000 - \$900,000 - \$400,000 = \$1,100,000. Administrative expense is the cost of running the plan, here \$240,000 + \$60,000 + \$50,000 = \$350,000, reported among deductions with benefits and refunds. Employer contributions are a separate addition.
+
+```drawing
+id: FIG-BAR-00931
+# Investing costs never reach administrative expense
+text: Taken off investment income: $400,000: Investment managers; Custodial bank. Administrative expense: $350,000: Plan staff; Actuary; Auditor.
+buckets
+- Taken off investment income: $400,000
+  - Investment managers
+  - Custodial bank
+- Administrative expense: $350,000
+  - Plan staff
+  - Actuary
+  - Auditor
+```
 
 </MultipleChoice>
 
@@ -311,5 +337,16 @@ What amount, if any, of special assessment debt should Bear City report as a lia
   > This counts the sidewalk bonds too. The charter prohibits the city from assuming them, so it is not obligated in any manner and only discloses them in its notes.
 
 Under GASB Statement No. 6, a government is obligated in some manner for special assessment debt unless it is prohibited from assuming the debt if owners default, or it is not legally liable and has given no indication that it will or may honor the debt. The guarantee makes the city legally liable for the streetlight bonds, and the council's resolution indicates that it will honor the sewer bonds, so both are the city's own debt: \$1,500,000 + \$1,000,000 = \$2,500,000, reported with its other long-term debt, with the debt service in a debt service fund. The charter prohibits the city from paying the sidewalk bonds, so it reports no liability for them, collects the assessments and pays the bondholders through a custodial fund, and discloses the \$2,000,000 in its notes.
+
+```drawing
+id: FIG-BAR-00932
+# Each bond issue gets its answer at a different question
+text: Questions in order. Is the city prohibited from paying? If yes: Sidewalk bonds: no liability. Is it legally liable? If yes: Streetlight bonds: $1,000,000. Has it said that it will pay? If yes: Sewer bonds: $1,500,000. At the end: No liability.
+fork
+- Is the city prohibited // from paying? | Yes > Sidewalk bonds: no liability
+- Is it legally liable? | Yes > Streetlight bonds: __$1,000,000__
+- Has it said that // it will pay? | Yes > Sewer bonds: __$1,500,000__
+- (end) No liability
+```
 
 </MultipleChoice>

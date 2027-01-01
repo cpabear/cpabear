@@ -27,6 +27,23 @@ An auditor compares an extract of Panda Industries' Year 2 sales invoices with i
 
 Before relying on extracted data, the auditor compares its record count and control totals with figures produced independently from the source, and each total catches a different problem. The record count catches missing or extra records, and the amount total catches missing records and changed amounts. A hash total sums a field that means nothing as a number, such as document numbers, so it catches records that were swapped or renumbered even when the count and amount agree. A difference of 27 fits, for example, an extract that lists invoice 10452 twice and leaves out invoice 10425, which was for the same amount. The auditor should compare the extract's invoice numbers with the source's to find the difference before using the file.
 
+```drawing
+id: FIG-ISC-00394
+# The count agrees, and the invoice numbers do not
+text: A table. Invoice, Source: 10425; Extract: 10452. Invoice, Source: 10452; Extract: 10452. Count, Source: 2; Extract: 2. Hash total, Source: 20877; Extract: 20904.
+table One way to be off by 27 | Source | Extract
+- Invoice | 10425 | __=yellow 10452__
+- Invoice | 10452 | 10452
+- Count | 2 | 2
+- (total) Hash total | 20877 | __20904__
+[phone]
+table Off by 27 | Source | Extract
+- Invoice | 10425 | __=yellow 10452__
+- Invoice | 10452 | 10452
+- Count | 2 | 2
+- (total) Hash total | 20877 | __20904__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00876">
@@ -43,6 +60,25 @@ Grizzly Inc.'s nightly ETL job extracted 250,000 sales rows from its ERP system,
   > This compares the load count with the extract count directly, 250,000 - 246,900, and ignores the rows the transform step removed and rejected.
 
 Record counts should reconcile through every step of ETL: the rows extracted equal the rows loaded plus the rows the transform step removed or rejected, each with its own count. Here 250,000 - 1,800 - 700 = 247,500 rows should have reached the warehouse, but only 246,900 did, so 600 rows are unaccounted for. The duplicates and the rejected rows are explained by the transform step's own counts; the 600 are not. A job that never checks its counts against the source lets rows vanish unnoticed, so the 600 must be found before anyone relies on the warehouse's sales figures. The sales total would help only if it were compared with the same total for the 247,500 rows that should have been loaded.
+
+```drawing
+id: FIG-ISC-00395
+# The step counts explain all but 600 rows
+text: A running total: Extracted, 250,000; duplicates removed, minus 1,800; invalid codes, minus 700; unaccounted for, minus 600; loaded, 246,900.
+bridge h=360 min=245000
+- (start) Extracted | 250000
+- Duplicates // removed | -1800
+- Invalid // codes | -700
+- __Unaccounted // for__ | -600
+- (total) Loaded | 246900
+[phone]
+table Rows | Count
+- Extracted | 250,000
+- Duplicates removed | (1,800)
+- Invalid codes | (700)
+- __Unaccounted for__ | (600)
+- (total) Loaded | 246,900
+```
 
 </MultipleChoice>
 
@@ -170,6 +206,18 @@ Each pay period, Polar Inc.'s HR system sends a file of employee pay data, inclu
 
 The data life cycle runs from creation or collection through storage and active use to archival and disposition, and each stage needs its own controls. Active use covers data that is accessed, processed, analyzed, and shared, and its key controls are access controls, processing integrity controls, audit trails, and encryption in transit. Sending pay data with bank account numbers to an outside processor is sharing it, so the file should be encrypted on its way. The copies kept in Polar's HR system are in storage and need access controls, encryption, and backups, but those controls do not protect the file while it travels.
 
+```drawing
+id: FIG-ISC-00396
+# Each stage of the data has its own main control
+text: A timeline. Creation: Input validation. Storage: Access and backups. Active use: Encryption in transit. Archival: Tests of retrieval. Disposition: Secure deletion.
+timeline 0..4
+- 0 w=330 Creation ;; Input validation
+- 1 w=330 Storage ;; Access and backups
+- 2 w=330 __Active use__ ;; Encryption in transit
+- 3 w=330 Archival ;; Tests of retrieval
+- 4 w=330 Disposition ;; Secure deletion
+```
+
 </MultipleChoice>
 
 ## Archives, Backups, and Legal Holds {/* #archives-backups-and-legal-holds */}
@@ -190,6 +238,17 @@ Bear Co.'s retention schedule destroys contract records seven years after the co
   > A released hold leaves no lasting duty to keep the records. Once it is released, the retention schedule applies again.
 
 A retention schedule says when each class of data is destroyed, and a legal hold overrides it while litigation is pending or reasonably anticipated: scheduled destruction of the data the hold covers is suspended until the hold is released. The hold does not start a new retention period, and releasing it does not call for destruction either. The records simply go back to the schedule. Bear's schedule keeps them seven years after the contract ended on December 31, Year 1, so to the end of Year 8. The hold ran from Year 3 to Year 5, before that date, so it changes nothing, and Bear should securely destroy the records at the end of Year 8. Had the suit still been pending then, the records would have been kept until the hold was released.
+
+```drawing
+id: FIG-ISC-00397
+# The hold came and went inside the seven years
+text: A timeline. End of Year 1: Contract ends. End of Year 8: Destroy the records. A period: Seven years on the schedule. A period: Legal hold.
+timeline 1..9
+- 1 w=300 End of Year 1 ;; Contract ends
+- 8 w=300 __End of Year 8__ ;; Destroy the records
+- span gray 1..8 Seven years on the schedule
+- span row=2 green 2.5..4.5 Legal hold
+```
 
 </MultipleChoice>
 
@@ -233,6 +292,38 @@ Grizzly Inc.'s Invoices table holds 420 open invoices totaling \$3,150,000. Six 
 
 An inner join returns only the rows that have a match in both tables. The six invoices whose CustomerID has no row in Customers drop out without any warning, and the 35 customers with no open invoices have nothing to pair with, so the query returns 420 - 6 = 414 rows. The result totals \$3,150,000 - \$48,000 = \$3,102,000, understating open invoices by \$48,000. This is one of the traps the blueprint's relevance and completeness task targets, and reconciling the result's record count and total to the Invoices table finds it at once. The six missing invoices, receivables from customers the system does not know, are the ones most worth investigating.
 
+```drawing
+id: FIG-ISC-00398
+# The join keeps only what both tables have
+text: Two bars laid over each other. Of 420 open invoices, 414 match a customer and 6, which total $48,000, do not. The customers table has the customers of the 414 and 35 more with no open invoices. Only the 414 come back.
+svg h=300 w=1560
+<text x="4" y="36" font-weight="500">Open invoices: 420</text>
+<path d="M4 62H146V146H4Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" />
+<path d="M154 62H914V146H154Z" fill="var(--tint)"  />
+<text x="75" y="117" text-anchor="middle">6</text>
+<text x="534" y="117" text-anchor="middle" font-weight="500">414 match</text>
+<path d="M154 158H914V242H154Z" fill="var(--tint)"  />
+<path d="M922 158H1144V242H922Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" />
+<text x="534" y="213" text-anchor="middle">Their customers</text>
+<text x="1033" y="213" text-anchor="middle">35</text>
+<text x="1144" y="290" text-anchor="end" font-weight="500">Customers table</text>
+
+<text x="1190" y="92" class="ax">The 6, or $48,000,</text>
+<text x="1190" y="136" class="ax">match no customer</text>
+[phone]
+svg h=300 w=760
+<text x="4" y="36" font-weight="500">Open invoices: 420</text>
+<path d="M4 62H96V146H4Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" />
+<path d="M104 62H584V146H104Z" fill="var(--tint)"  />
+<text x="50" y="117" text-anchor="middle">6</text>
+<text x="344" y="117" text-anchor="middle" font-weight="500">414 match</text>
+<path d="M104 158H584V242H104Z" fill="var(--tint)"  />
+<path d="M592 158H744V242H592Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" />
+<text x="344" y="213" text-anchor="middle">Their customers</text>
+<text x="668" y="213" text-anchor="middle">35</text>
+<text x="744" y="290" text-anchor="end" font-weight="500">Customers table</text>
+```
+
 </MultipleChoice>
 
 ## Data Integration {/* #data-integration */}
@@ -275,6 +366,39 @@ Bear Co.'s buyers reorder each morning from an inventory report updated weekly f
 
 Naming the right quality dimension points to the right fix. Timeliness asks whether data is current enough for its use. Bear's quantities are correct as of each Monday, every item and location is present, and each quantity fits its format, so accuracy as of the count, completeness, and validity all hold. But quantities refreshed weekly cannot support decisions made daily, so by midweek the report no longer reflects the stock on hand. The fix is to make the data as current as its use requires: record receipts and shipments as they occur, or at least update the quantities each day. A more careful Monday count would not help, since the Monday counts are already right.
 
+```drawing
+id: FIG-ISC-00399
+# Right on Monday, and wrong by Thursday
+text: A chart of one week. The report's quantity stays level from Monday to Friday, while the real stock falls each day. By Thursday, the gap between them is stock that has already shipped.
+svg h=374 w=1340
+<path d="M20 320L1080 320" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="60" y="366" text-anchor="middle">Mon</text>
+<text x="300" y="366" text-anchor="middle">Tue</text>
+<text x="540" y="366" text-anchor="middle">Wed</text>
+<text x="780" y="366" text-anchor="middle">Thu</text>
+<text x="1020" y="366" text-anchor="middle">Fri</text>
+<path d="M780 78V212" stroke="var(--road)" stroke-width="4" stroke-dasharray="8 8" />
+<path d="M60 70L1020 70" fill="none" stroke="var(--text)" stroke-width="7" />
+<path d="M60 70L300 120L540 166L780 222L1020 262" fill="none" stroke="var(--green)" stroke-width="7" />
+<text x="1040" y="83" font-weight="500">The report</text>
+<text x="1040" y="275" font-weight="500" fill="var(--green-text)">The stock itself</text>
+<text x="798" y="170" class="ax">Already shipped</text>
+[phone]
+svg h=374 w=760
+<path d="M4 320L584 320" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="44" y="366" text-anchor="middle">Mon</text>
+<text x="164" y="366" text-anchor="middle">Tue</text>
+<text x="284" y="366" text-anchor="middle">Wed</text>
+<text x="404" y="366" text-anchor="middle">Thu</text>
+<text x="524" y="366" text-anchor="middle">Fri</text>
+<path d="M404 78V212" stroke="var(--road)" stroke-width="4" stroke-dasharray="8 8" />
+<path d="M44 70L524 70" fill="none" stroke="var(--text)" stroke-width="7" />
+<path d="M44 70L164 120L284 166L404 222L524 262" fill="none" stroke="var(--green)" stroke-width="7" />
+<text x="544" y="83" font-weight="500">The report</text>
+<text x="544" y="275" font-weight="500" fill="var(--green-text)">Real stock</text>
+<text x="422" y="170" class="ax">Shipped</text>
+```
+
 </MultipleChoice>
 
 ## Business Process Models {/* #business-process-models */}
@@ -295,5 +419,32 @@ In Polar Inc.'s BPMN diagram of purchasing, the accounts payable clerk's lane ho
   > Combining lanes puts more duties in one role, which makes the problem worse. Receiving and recording payables should stay apart.
 
 Investigating a process model means looking for redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated. A BPMN diagram puts each activity in the lane of the role that performs it, so a lane holding incompatible duties stands out. Polar's accounts payable clerk can add a vendor to the master file and record that vendor's invoices, so the clerk could create a fictitious vendor and bill Polar through it, and the controller's approval of the payment run would rest on records the clerk created. Moving vendor setup to a separate role, such as a master data team outside both accounts payable and purchasing, separates the duties. The diagram shows no bottleneck or re-keying, so more staff or another log would not address the risk.
+
+```drawing
+id: FIG-ISC-00400
+# One lane could invent a vendor and bill through it
+text: A diagram with two lanes. In the accounts payable clerk's lane are two activities, adds vendors and records invoices. In the controller's lane is one, approves the run.
+svg h=252 w=1406
+<path d="M2 2H1402V126H2Z" fill="var(--tint)" />
+<path d="M2 2H1402V250H2Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="77">Accounts payable clerk</text>
+<path d="M2 126H1402" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="201">Controller</text>
+<path d="M506 26H734A16 16 0 0 1 750 42V86A16 16 0 0 1 734 102H506A16 16 0 0 1 490 86V42A16 16 0 0 1 506 26Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" /><text x="620" y="77" text-anchor="middle">Adds vendors</text>
+<path d="M826 26H1094A16 16 0 0 1 1110 42V86A16 16 0 0 1 1094 102H826A16 16 0 0 1 810 86V42A16 16 0 0 1 826 26Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" /><text x="960" y="77" text-anchor="middle">Records invoices</text>
+<path d="M1086 150H1334A16 16 0 0 1 1350 166V210A16 16 0 0 1 1334 226H1086A16 16 0 0 1 1070 210V166A16 16 0 0 1 1086 150Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="1210" y="201" text-anchor="middle">Approves the run</text>
+<path d="M1116 64L1210 64L1210 144" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1218.5 131.6L1210 144L1201.5 131.6" fill="none" stroke="var(--text)" stroke-width="4" />
+[phone]
+svg h=364 w=760
+<path d="M2 2H754V182H2Z" fill="var(--tint)" />
+<path d="M2 2H754V362H2Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="84"><tspan x="20">Payables</tspan><tspan x="20" dy="42">clerk</tspan></text>
+<path d="M2 182H754" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="285">Controller</text>
+<path d="M334 17H626A16 16 0 0 1 642 33V67A16 16 0 0 1 626 83H334A16 16 0 0 1 318 67V33A16 16 0 0 1 334 17Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" /><text x="480" y="63" text-anchor="middle">Adds vendors</text>
+<path d="M334 101H626A16 16 0 0 1 642 117V151A16 16 0 0 1 626 167H334A16 16 0 0 1 318 151V117A16 16 0 0 1 334 101Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" /><text x="480" y="147" text-anchor="middle">Records invoices</text>
+<path d="M334 234H626A16 16 0 0 1 642 250V294A16 16 0 0 1 626 310H334A16 16 0 0 1 318 294V250A16 16 0 0 1 334 234Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="480" y="285" text-anchor="middle">Approves the run</text>
+<path d="M648 134L700 134L700 272L652 272" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M664.4 280.5L652 272L664.4 263.5" fill="none" stroke="var(--text)" stroke-width="4" />
+```
 
 </MultipleChoice>

@@ -90,6 +90,16 @@ During a review of Bear Co.'s network, Bear's IT auditor finds a rule that lets 
 
 Each piece of network infrastructure has one main job: routers direct traffic between networks, switches connect devices within a network, firewalls allow or block traffic according to predefined rules, load balancers spread traffic across servers, and wireless access points connect wireless devices. A rule that lets anyone on the internet reach the general ledger database is a firewall rule set too loosely. The firewall is a key preventive control, and when it is misconfigured, outsiders may reach financial systems directly, as they could at Bear.
 
+```drawing
+id: FIG-ISC-00486
+# One loose rule opens the way to the ledger
+text: Router: Directs the traffic, good or bad. Firewall: Its rule lets anyone through. Ledger database: Open to the whole internet.
+cards h=200
+- ![router] Router ;; Directs the traffic, good or bad
+- ![firewall] __Firewall__ ;; Its rule lets anyone through
+- ![database] Ledger database ;; Open to the whole internet
+```
+
 </MultipleChoice>
 
 ## End-User Devices {/* #end-user-devices */}
@@ -131,6 +141,16 @@ Bear Co.'s general ledger application requires a manager's approval of journal e
   > Direct access to the database management system can bypass the application's controls, so that access is restricted and its activity logged.
 
 Each layer of the technology stack has its own controls. The DBMS is middleware: it stores the application's data, enforces rules on it, and controls access to it. A database administrator who can change data directly in the DBMS, outside the application, bypasses the application's approval rule, edit checks, and entry log, just as an operating system administrator could. The control therefore belongs at the DBMS layer: limit who holds administrator rights there and log their activity, so that direct changes leave a trace someone can review.
+
+```drawing
+id: FIG-ISC-00487
+# The approval rule guards only one of two ways in
+text: The ledger's tables: Through the application: Approval over $10,000, and a log; Directly in the DBMS: No approval and no entry in the log.
+tree
+- The ledger's tables
+  - Through the application ;; Approval over $10,000, and a log
+  - __Directly in the DBMS__ ;; No approval and no entry in the log
+```
 
 </MultipleChoice>
 
@@ -216,6 +236,16 @@ Panda Industries records its revenue through a SaaS billing application that bil
 
 Moving to the cloud does not end the customer's need for assurance over the controls the provider runs, and the customer usually gets that assurance from the provider's SOC reports. A SOC 1® report covers controls relevant to financial reporting; a SOC 2® report covers security, availability, and the other Trust Services categories. Panda needs assurance over pricing and invoice calculations that feed its revenue, and over a period rather than at one date, so it requests a SOC 1® Type 2 report. That report will also list complementary user entity controls, which Panda must confirm it performs.
 
+```drawing
+id: FIG-ISC-00488
+# What the controls affect picks the report
+text: Questions in order. Do they affect Panda's financial statements? If no: SOC 2 report. Must the evidence cover the whole year? If no: Type 1, as of one date. At the end: SOC 1 Type 2 report.
+fork
+- Do they affect Panda's financial statements? | No > SOC 2 report
+- Must the evidence cover the whole year? | No > Type 1, as of one date
+- (end) SOC 1 Type 2 report
+```
+
 </MultipleChoice>
 
 ## Reading a Provider's SOC Report {/* #reading-a-providers-soc-report */}
@@ -236,6 +266,16 @@ Kodiak Corp. uses a SaaS payroll application that runs on a separate IaaS provid
   > A bridge letter fills a gap in timing after the report period ends. This report's period matches Kodiak's fiscal year, so there is no gap.
 
 A SOC report can treat a subservice organization in one of two ways. Under the inclusive method, the subservice organization's controls are described and tested in the report, so its assurance reaches the IaaS provider's data center and hardware controls. Under the carve-out method, they are left out, the report lists the complementary subservice organization controls the provider assumes, and the customer looks to the IaaS provider's own SOC report. Kodiak's report is inclusive and its period matches Kodiak's fiscal year, so Kodiak needs neither a separate IaaS report nor a bridge letter. It must still perform the complementary user entity controls the report lists.
+
+```drawing
+id: FIG-ISC-00489
+# Two gaps to look for in a report, and this one has neither
+text: Questions in order. Are the IaaS provider's controls tested in it? If no: Get that provider's own report. Does it run to Kodiak's year-end? If no: Get a bridge letter. At the end: Only Kodiak's own controls are left.
+fork
+- Are the IaaS provider's controls tested in it? | No > Get that provider's own report
+- Does it run to Kodiak's year-end? | No > Get a bridge letter
+- (end) Only Kodiak's own controls are left
+```
 
 </MultipleChoice>
 

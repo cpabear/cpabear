@@ -48,6 +48,21 @@ The auditor of Panda Industries has seen every packaging machine in the asset re
 
 Seeing an asset shows that it exists, not that the entity owns it: a leased machine runs on the plant floor just as an owned one does. The rights assertion needs documents that show title. Land and buildings have a deed, and vehicles have certificates of title, but equipment has no title document, so paid vendor invoices and purchase contracts in the entity's name serve the same purpose. Insurance and maintenance records show that Panda uses the machines and bears their risks, which a lessee also does. Reading Panda's lease agreements helps the auditor confirm that the two leased machines stay out of owned PP&E.
 
+```drawing
+id: FIG-AUD-01281
+# Only one kind of paper tells the two apart
+text: A table. Runs on the floor, Panda's machine: Yes; Leased machine: Yes. Insured and maintained by Panda, Panda's machine: Yes; Leased machine: Yes. Paid invoice in Panda's name, Panda's machine: Yes; Leased machine: No.
+table | Panda's machine | Leased machine
+- Runs on the floor | Yes | Yes
+- Insured and maintained by Panda | Yes | Yes
+- Paid invoice in Panda's name | __Yes__ | __No__
+[phone]
+table | Owned | Leased
+- Runs on the floor | Yes | Yes
+- Insured and maintained | Yes | Yes
+- Paid invoice | __Yes__ | __No__
+```
+
 </MultipleChoice>
 
 ## Reviewing Disposals {/* #reviewing-disposals */}
@@ -68,6 +83,18 @@ Grizzly Industries depreciates machines straight-line over 10 years with no salv
   > This takes a full year of depreciation (\$15,000) on a machine sold on October 1. Depreciation runs only up to the date of disposal.
 
 Before an asset comes off the books, depreciation must be recorded up to the date of disposal. Annual depreciation is \$150,000 ÷ 10 = \$15,000, so January through September adds \$15,000 × 9/12 = \$11,250, and accumulated depreciation at the sale date is \$90,000 + \$11,250 = \$101,250. The carrying amount is \$150,000 - \$101,250 = \$48,750, and the gain is \$70,000 - \$48,750 = \$21,250. Grizzly's entry skipped the Year 2 depreciation, so it understated both depreciation expense and the gain by \$11,250: pretax income is right in total, but both line items are wrong.
+
+```drawing
+id: FIG-AUD-01282
+# Nine more months of depreciation make the gain larger
+text: Bars to compare. Grizzly's entry: the $70,000 received: $60,000 (carrying amount, January 1) and $10,000 (gain). With $11,250 of depreciation to the sale: $48,750 (carrying amount, October 1) and $21,250 (gain).
+stack max=70000 Grizzly's entry: the $70,000 received
+- gray 60000 $60,000 ;; Carrying amount, January 1
+- green 10000 $10,000 ;; Gain
+stack max=70000 With $11,250 of depreciation to the sale
+- gray 48750 $48,750 ;; Carrying amount, October 1
+- green 21250 __$21,250__ ;; Gain
+```
 
 </MultipleChoice>
 
@@ -98,6 +125,15 @@ What implied depreciation rate does the auditor's analysis produce?
   > This divides by the January 1 cost alone (\$540,000 ÷ \$4,200,000), which ignores the rise in cost during the year and overstates the rate.
 
 Dividing a class's depreciation expense by its average depreciable cost gives an implied rate that should be consistent with the useful lives in the entity's policy. With no salvage value, depreciable cost is cost, and the average is (\$4,200,000 + \$4,800,000) ÷ 2 = \$4,500,000. The implied rate is \$540,000 ÷ \$4,500,000 = 12.0%, an average life of about 8.3 years. A 10-year life implies 10.0%, or about \$450,000 of expense, so the recorded amount runs \$90,000 high. If that exceeds the threshold set for the procedure, the auditor investigates, looking for causes such as lives shorter than the policy's or a full year of depreciation taken on additions. Accumulated depreciation does not enter the calculation.
+
+```drawing
+id: FIG-AUD-01283
+# A 10-year life explains only part of the expense
+text: A bar. Depreciation recorded: $540,000, or 12.0% of average cost: $450,000 (10.0% of $4,500,000) and $90,000 (to explain).
+stack max=540000 Depreciation recorded: $540,000, or 12.0% of average cost
+- gray 450000 $450,000 ;; 10.0% of $4,500,000
+- green 90000 $90,000 ;; To explain
+```
 
 </MultipleChoice>
 
@@ -141,6 +177,18 @@ In November, Year 2, Polar Inc. signed a significant noncancelable contract to b
 
 Cutoff for PP&E follows the same idea as for inventory: assets received before year-end belong in the current year. Polar signed the contract in Year 2, but the line will not arrive until April, Year 3, so at December 31, Year 2, there is no asset or liability to record. The contract is still significant, and the PP&E disclosures the auditor reviews include significant commitments to buy assets, so the notes should describe it.
 
+```drawing
+id: FIG-AUD-01284
+# On December 31, Polar has a promise and no machine
+text: A timeline. November: Contract signed. April: Delivered and paid for. A period: A $6,000,000 commitment: notes only.
+timeline -2.3..4.6 pad=0
+- year gray -2.3..0 Year 2
+- year gray 0..4.6 Year 3
+- -1.5 w=300 November ;; Contract signed
+- 3.5 w=420 April ;; Delivered and paid for
+- span green -1.5..3.5 A $6,000,000 commitment: __notes only__
+```
+
 </MultipleChoice>
 
 ## Evaluating Management's Impairment Test {/* #evaluating-managements-impairment-test */}
@@ -171,5 +219,18 @@ What impairment loss, if any, should the auditor expect Panda to recognize for Y
   > This measures the loss against fair value less costs to sell, the measure for assets held for sale, and skips the recoverability step. Panda plans to keep using the group.
 
 For assets held and used, impairment is a two-step test. First, recoverability: compare the carrying amount with the undiscounted cash flows expected from using the group and eventually disposing of it. Panda's \$1,620,000 exceeds the \$1,500,000 carrying amount, so the carrying amount is recoverable, and no loss is recognized even though fair value of \$1,250,000 is lower. Only a group that fails this step goes on to the second, which measures the loss against fair value. Management made one of the two common errors: by using the \$1,300,000 of discounted cash flows in the recoverability step, it reported a \$250,000 loss on a recoverable group, so the auditor proposes an adjustment to remove it. The forecasts agree with approved budgets and recent results, which supports the undiscounted cash flows.
+
+```drawing
+id: FIG-AUD-01285
+# Management used the wrong cash flows for the first step
+text: Bars to compare. Carrying amount: $1,500,000. Undiscounted cash flows: the right figure: $1,620,000 (covers it, so no loss). Present value: what management used: $1,300,000.
+stack max=1620000 Carrying amount
+- gray 1500000 $1,500,000
+stack max=1620000 Undiscounted cash flows: the right figure
+- green 1620000 $1,620,000 ;; Covers it, so no loss
+stack max=1620000 Present value: what management used
+- gray 1300000 $1,300,000
+- (hatch) 200000
+```
 
 </MultipleChoice>

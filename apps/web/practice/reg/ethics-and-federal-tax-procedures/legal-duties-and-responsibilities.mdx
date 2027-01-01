@@ -48,6 +48,21 @@ After researching the question, a CPA told Grizzly Inc. in writing that a planne
 
 The three claims differ in the CPA's state of mind. Fraud requires a material misrepresentation made with knowledge of its falsity or reckless disregard for the truth. Constructive fraud replaces that knowledge with gross negligence. Negligence requires only a failure to meet the standard of a reasonably competent tax practitioner that causes a loss. The CPA believed her advice and was not reckless, so neither fraud claim fits. But she missed a regulation that a reasonably competent practitioner would have found, and Grizzly relied on the advice and incurred \$20,000 of penalties, so Grizzly is most likely to win in negligence.
 
+```drawing
+id: FIG-REG-00865
+# Her honest mistake fits only the mildest claim
+text: A table. Negligence, What it takes: Less than reasonable competence; True of her?: Yes. Constructive fraud, What it takes: Reckless disregard of her duties; True of her?: No. Fraud, What it takes: Knowing it is false, or not caring; True of her?: No.
+table The claim | What it takes | True of her?
+- Negligence | Less than reasonable competence | __Yes__
+- Constructive fraud | Reckless disregard of her duties | No
+- Fraud | Knowing it is false, or not caring | No
+[phone]
+table The claim | It takes | True of her?
+- Negligence | A careless error | __Yes__
+- Constructive fraud | Recklessness | No
+- Fraud | A knowing falsehood | No
+```
+
 </MultipleChoice>
 
 ## Defenses {/* #defenses */}
@@ -68,6 +83,22 @@ Kodiak Inc.'s CPA treated a \$4,000 repair as a capital improvement on Kodiak's 
   > A breach makes the CPA liable only for the losses it causes. These penalties came from the late estimated tax payments, not from the CPA's return.
 
 A CPA sued for negligence can defend by showing no breach, no causation, the client's own fault, or that the statute of limitations has run. Here the CPA did breach the standard, because a reasonably competent practitioner would have caught the misclassification. But negligence compensates only the losses the breach caused, and the \$15,000 of penalties arose from Kodiak's late estimated tax payments, which its controller handled without the CPA. The CPA's strongest defense is no causation, and Kodiak recovers nothing.
+
+```drawing
+id: FIG-REG-00866
+# The CPA's error and the penalties are two separate things
+text: Kodiak's tax problems: The CPA: Misclassified a $4,000 repair; No penalty; The controller: Paid estimated taxes late; $15,000 of penalties.
+tree
+- Kodiak's tax problems
+  - The CPA ;; Misclassified a $4,000 repair
+    - No penalty
+  - The controller ;; Paid estimated taxes late
+    - __$15,000 of penalties__
+[phone]
+table Who | What went wrong | Penalties
+- The CPA | A $4,000 repair | __$0__
+- The controller | Late tax payments | $15,000
+```
 
 </MultipleChoice>
 
@@ -173,6 +204,18 @@ Fearing a criminal tax investigation, Kodiak Inc. engaged a CPA directly to advi
   > The privilege against self-incrimination is personal. It protects a person from being compelled to testify, and requiring the CPA to produce her notes compels nothing from Kodiak's officers.
 
 Federal law has no general accountant-client privilege, and the §7525 privilege for tax advice ends when a matter becomes criminal. The attorney-client privilege does apply in criminal matters and can reach an accountant, but only under a Kovel arrangement: the attorney engages the CPA, and the communications are made in confidence to obtain legal advice from the attorney. Kodiak engaged the CPA itself before it had an attorney, so its officers' statements were made to get the CPA's own advice, and no privilege protects the notes. This is why a taxpayer who may face a criminal investigation is advised to hire an attorney first and let the attorney engage the CPA.
+
+```drawing
+id: FIG-REG-00871
+# The attorney came too late to protect the notes
+text: A timeline. Kodiak hires a CPA: The officers talk, and she takes notes. Criminal case opens. Kodiak hires an attorney. A period: No privilege for what was said. A period: Could be covered.
+timeline 0..10
+- 1.4 w=360 Kodiak hires a CPA ;; The officers talk, // and she takes notes
+- 4.2 w=330 Criminal case opens
+- 6.8 w=360 Kodiak hires an attorney
+- span gray 0.2..6.8 __No privilege for what was said__
+- span green 6.8..10 Could be covered
+```
 
 </MultipleChoice>
 

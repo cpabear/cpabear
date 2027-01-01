@@ -82,6 +82,29 @@ What amount should Bear report as total equity in its December 31, Year 2, state
 
 The excess of revenues over expenses is the cash collected less the expenses Bear's basis recognizes: \$300,000 - \$210,000 of operating expenses - \$4,000 of depreciation (\$40,000 ÷ 5 × 6/12) - \$3,000 of interest paid = \$83,000. The equipment purchase, the loan proceeds, and the principal repayment do not affect income, because Bear capitalizes equipment and records the loan as a liability, and the unpaid wages are not accrued under its policy. Equity is then \$50,000 + \$83,000 - \$20,000 of dividends = \$113,000.
 
+```drawing
+id: FIG-FAR-01658
+# From equity in January to equity in December
+text: A running total: January 1, $50,000; collected, plus $300,000; expenses paid, minus $210,000; interest paid, minus $3,000; depreciation, minus $4,000; dividends, minus $20,000; December 31, $113,000.
+bridge h=360 $
+- (start) January 1 | 50000
+- Collected | +300000
+- Expenses // paid | -210000
+- Interest // paid | -3000
+- Depreciation | -4000
+- Dividends | -20000
+- (total) December 31 | 113000
+[phone]
+table | Amount
+- January 1 | $50,000
+- Collected | 300,000
+- Expenses paid | (210,000)
+- Interest paid | (3,000)
+- Depreciation | (4,000)
+- Dividends | (20,000)
+- (total) December 31 | $113,000
+```
+
 </MultipleChoice>
 
 ## Converting Cash Basis to Accrual Basis {/* #converting-cash-basis-to-accrual-basis */}
@@ -111,6 +134,17 @@ What amount of cash did Kodiak collect from clients in Year 2?
 
 The revenue formula ties cash collected to accrual revenue: revenue = cash collected + ending receivables - beginning receivables + beginning unearned fees - ending unearned fees. So \$650,000 = cash collected + \$60,000 - \$48,000 + \$25,000 - \$18,000 = cash collected + \$19,000, and cash collected is \$631,000. The salaries payable affect expenses, not revenue or collections.
 
+```drawing
+id: FIG-FAR-01659
+# Not all of the revenue came in as cash in Year 2
+text: A bar. Accrual revenue: $650,000: $631,000 (collected in Year 2). Clients owe $12,000 more, and $7,000 of the fees paid ahead has been earned.
+stack max=650000 Accrual revenue: $650,000
+- green 631000 $631,000 ;; Collected in Year 2
+- gray 12000
+- dark 7000
+small Clients owe $12,000 more, and $7,000 of the fees paid ahead has been earned.
+```
+
 </MultipleChoice>
 
 ## Cost of Goods Sold from Cash Payments {/* #cost-of-goods-sold-from-cash-payments */}
@@ -138,6 +172,18 @@ What amount should Panda report as cost of goods sold for Year 2 on the accrual 
   > This is purchases, the first of the two steps. Inventory grew by \$18,000, so part of what Panda bought is still on hand and is not yet cost of goods sold.
 
 First find purchases: the cash paid to suppliers, adjusted for the change in what Panda owes them, \$450,000 + \$52,000 - \$40,000 = \$462,000. Then run purchases through inventory: \$85,000 + \$462,000 - \$103,000 = \$444,000. Panda bought more than it paid for, which raises cost of goods sold above the cash paid, and it bought more than it sold, which lowers it. The \$120,000 paid for salaries and rent is an operating expense, not part of cost of goods sold.
+
+```drawing
+id: FIG-FAR-01660
+# Panda bought more than it paid for, and more than it sold
+text: Bars to compare. Purchases: $462,000: $450,000 (paid for) and $12,000 (owed). Where they went: $444,000 (cost of goods sold) and $18,000 (still in stock).
+stack max=462000 Purchases: $462,000
+- gray 450000 $450,000 ;; Paid for
+- dark 12000 $12,000 ;; Owed
+stack max=462000 Where they went
+- green 444000 $444,000 ;; Cost of goods sold
+- (hatch) 18000 $18,000 ;; Still in stock
+```
 
 </MultipleChoice>
 
@@ -167,6 +213,17 @@ What amounts should Grizzly report as revenue and credit loss expense for Year 2
 
 Accrual revenue is the cash collected, adjusted for the change in gross receivables, plus the accounts written off: \$410,000 + \$62,000 - \$50,000 + \$14,000 = \$436,000. The receivables account confirms it: \$50,000 + \$436,000 of sales - \$410,000 collected - \$14,000 written off = \$62,000. Credit loss expense is the amount that brings the allowance to its required ending balance. The allowance began at \$9,000, the write-offs used \$14,000 of it, and it must end at \$6,000, so the expense is \$14,000 + \$6,000 - \$9,000 = \$11,000.
 
+```drawing
+id: FIG-FAR-01661
+# The expense refills what the write-offs used
+text: A T account of Allowance for credit losses: credit side, Beginning, $9,000; debit side, Written off, $14,000; credit side, Expense, $11,000; credit side, Ending, $6,000.
+tacct Allowance for credit losses
+- right Beginning | 9,000
+- left Written off | 14,000
+- right __Expense__ | 11,000
+- right (total) Ending | 6,000
+```
+
 </MultipleChoice>
 
 ## Converting Net Income and Equity {/* #converting-net-income-and-equity */}
@@ -195,6 +252,30 @@ What amount should Polar report as net income for Year 2 on the accrual basis?
   > This adds back the equipment purchase but leaves out the year's depreciation, \$40,000 ÷ 8 = \$5,000. Accrual income spreads the equipment's cost over its life.
 
 Start from cash-basis net income and apply each change once. Receivables rose \$9,000 (add). Inventory fell \$6,000 (subtract: part of what Polar sold was bought in Year 1). Payables to suppliers rose \$4,000 (subtract: Polar bought goods it has not yet paid for). Because the starting figure is pure cash-basis income, which deducted purchases as they were paid, inventory and payables belong in the conversion, and the \$40,000 equipment purchase is added back and depreciation of \$40,000 ÷ 8 = \$5,000 subtracted. Accrual net income is \$120,000 + \$9,000 - \$6,000 - \$4,000 + \$40,000 - \$5,000 = \$154,000. Dividends do not enter net income.
+
+```drawing
+id: FIG-FAR-01662
+# The equipment is the biggest change of all
+text: A running total: Cash basis, $120,000; receivables rose, plus $9,000; inventory fell, minus $6,000; payables rose, minus $4,000; equipment bought, plus $40,000; depreciation, minus $5,000; accrual basis, $154,000.
+bridge h=360 min=100000 $
+- (start) Cash // basis | 120000
+- Receivables // rose | +9000
+- Inventory // fell | -6000
+- Payables // rose | -4000
+- Equipment // bought | +40000
+- Depreciation | -5000
+- (total) Accrual // basis | 154000
+small The columns start at $100,000.
+[phone]
+table | Amount
+- Cash basis | $120,000
+- Receivables rose | 9,000
+- Inventory fell | (6,000)
+- Payables rose | (4,000)
+- Equipment bought | 40,000
+- Depreciation | (5,000)
+- (total) Accrual basis | $154,000
+```
 
 </MultipleChoice>
 
@@ -237,5 +318,20 @@ Bear Co., an accrual-method taxpayer, prepares its financial statements on the i
   > This adds both differences, as in Year 2. In Year 3 they reverse: GAAP earns rent the income tax basis already reported, and the income tax basis deducts a loss GAAP already charged.
 
 Advance rent is taxable when received, so the income tax basis reported the whole \$48,000 in Year 2, while GAAP earns \$4,000 in Year 2 and \$44,000 in Year 3. A lawsuit loss is deductible only when paid, so the income tax basis deducts the \$30,000 in Year 3, while GAAP accrued it in Year 2. In Year 3, both differences reverse and lower income tax basis income: \$500,000 - \$44,000 - \$30,000 = \$426,000.
+
+```drawing
+id: FIG-FAR-01663
+# What lifts Year 2 lowers Year 3
+text: A table. Rent, taxed when received, Year 2: $44,000 higher; Year 3: $44,000 lower. Loss, deducted when paid, Year 2: $30,000 higher; Year 3: $30,000 lower. Income, Year 2: $74,000 higher; Year 3: $74,000 lower.
+table Tax basis against GAAP | Year 2 | Year 3
+- Rent, taxed when received | $44,000 higher | $44,000 lower
+- Loss, deducted when paid | $30,000 higher | $30,000 lower
+- (total) Income | $74,000 higher | __$74,000 lower__
+[phone]
+table Tax basis less GAAP | Year 2 | Year 3
+- Rent | +$44,000 | -$44,000
+- Loss | +$30,000 | -$30,000
+- (total) Income | +$74,000 | __-$74,000__
+```
 
 </MultipleChoice>

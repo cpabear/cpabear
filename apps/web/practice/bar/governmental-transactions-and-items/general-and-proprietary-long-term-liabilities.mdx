@@ -109,6 +109,19 @@ On December 31, Year 1, the last day of its fiscal year, Bear City issued \$5,00
 
 Government-wide, bond issuance costs other than prepaid insurance are expensed when incurred: \$60,000 + \$25,000 = \$85,000. The \$40,000 of prepaid bond insurance is an asset, expensed over the life of the bonds. The \$5,000,000 × 1% = \$50,000 discount is not an issuance cost: it is reported with the bonds, which are carried at \$4,950,000, and amortized as interest expense from Year 2 on.
 
+```drawing
+id: FIG-BAR-01131
+# Fees are expense now, and the rest is spread out
+text: Expense in Year 1: $85,000: Underwriting, $60,000; Legal fees, $25,000. Expense over the bonds' ten years: Bond insurance, $40,000: an asset first; Discount, $50,000: part of interest.
+buckets
+- Expense in Year 1: $85,000
+  - Underwriting, $60,000
+  - Legal fees, $25,000
+- Expense over the bonds' ten years
+  - Bond insurance, $40,000: an asset first
+  - Discount, $50,000: part of interest
+```
+
 </MultipleChoice>
 
 ## The Effective Interest Method {/* #the-effective-interest-method */}
@@ -151,6 +164,21 @@ On January 15, Year 1, Bear City issued \$6,000,000 of 5%, 12-year serial bonds 
 
 Debt service expenditures are normally recognized when due. A government may instead report principal and interest due early in the next year, not more than one month after year-end, as an expenditure and a fund liability in the year it provided the resources to the debt service fund. Bear City provided the \$650,000 in December, and the payment is due January 15, so both conditions are met. Expenditures for Year 1 are the July 15 interest, \$6,000,000 × 5% × 6/12 = \$150,000, plus the January 15 payment, \$500,000 + \$150,000 = \$650,000, for \$800,000.
 
+```drawing
+id: FIG-BAR-01132
+# January's payment may count in December
+text: A timeline. July 15: $150,000 paid. December: $650,000 set aside. December 31. January 15: $650,000 due. January 31. A period: Year 1. A period: Within one month. Year 1 expenditures: $150,000 + $650,000 = $800,000.
+timeline 5..8 pad=160
+- 5.5 w=420 July 15 ;; $150,000 paid
+- 6.4 ^ w=420 December ;; $650,000 set aside
+- 7 w=300 December 31
+- 7.5 ^ w=420 January 15 ;; $650,000 due
+- 8 w=300 January 31
+- span gray 5..7 Year 1
+- span green 7..8 Within one month
+small Year 1 expenditures: $150,000 + $650,000 = $800,000.
+```
+
 </MultipleChoice>
 
 ## Complete Worked Example {/* #complete-worked-example */}
@@ -171,6 +199,21 @@ On July 1, Year 1, Grizzly County issued \$4,000,000 of 6%, 10-year serial bonds
   > This leaves the July 1, Year 2, installment in the bonds. After that payment, \$3,600,000 of the bonds is outstanding.
 
 The premium is \$4,000,000 × 1.5% = \$60,000, amortized at \$60,000 ÷ 20 = \$3,000 per period. By December 31, Year 2, three periods have been amortized (December 31, Year 1; July 1, Year 2; and December 31, Year 2), so the unamortized premium is \$60,000 - \$9,000 = \$51,000. The bonds outstanding are \$4,000,000 - \$400,000 = \$3,600,000, so net general long-term debt for the issue is \$3,651,000. The question defines the measure as bonds plus unamortized premium, so the \$108,000 in the debt service fund does not reduce it.
+
+```drawing
+id: FIG-BAR-01133
+# Three half-years of premium are gone by then
+text: A timeline. July 1, Year 1. December 31. July 1, Year 2: $400,000 repaid. December 31. A period: $3,000. A period: $3,000. A period: $3,000. Left: $51,000 of premium on $3,600,000 of bonds.
+timeline 0..18
+- 0 w=300 July 1, Year 1
+- 6 w=300 December 31
+- 12 w=420 July 1, Year 2 ;; $400,000 repaid
+- 18 w=340 December 31
+- span gray 0..6 $3,000
+- span gray 6..12 $3,000
+- span green 12..18 $3,000
+small Left: $51,000 of premium on $3,600,000 of bonds.
+```
 
 </MultipleChoice>
 
@@ -256,6 +299,17 @@ Polar County's single-employer pension plan has a qualifying trust, a total pens
 
 The net pension liability is \$90,000,000 - \$70,000,000 = \$20,000,000. The water utility, a proprietary fund, reports its 15% share, \$3,000,000, in its own statement of net position and in business-type activities. Governmental activities' 85% share, \$17,000,000, is reported only in the government-wide statement of net position. The general fund reports only the portion that has matured: the \$100,000 of contributions due and unpaid at year-end.
 
+```drawing
+id: FIG-BAR-01134
+# One pension liability, shown in different places
+text: Net pension liability: $20,000,000: Governmental activities, 85%: $17,000,000, only government-wide; Water utility, 15%: $3,000,000, in its own statement too. The general fund shows only the $100,000 already due.
+tree
+- Net pension liability: $20,000,000
+  - Governmental activities, 85% ;; $17,000,000, only government-wide
+  - __Water utility, 15%__ ;; $3,000,000, in its own statement too
+small The general fund shows only the $100,000 already due.
+```
+
 </MultipleChoice>
 
 ## Measurement {/* #measurement */}
@@ -276,6 +330,18 @@ Kodiak County's fiscal year ends June 30. Its single-employer defined benefit pe
   > This is the latest date, not the earliest. The measurement date may be the employer's fiscal year-end, but it may also be as early as the end of the prior fiscal year.
 
 GASB 68 measures the net pension liability as of a date no earlier than the end of the employer's prior fiscal year, so for the fiscal year ended June 30, Year 2, the earliest measurement date is June 30, Year 1. The actuarial valuation, needed at least every two years, does not set the measurement date. If Kodiak uses June 30, Year 1, its contributions made during fiscal Year 2, after the measurement date, are reported as deferred outflows of resources.
+
+```drawing
+id: FIG-BAR-01135
+# The measurement may be up to one year old
+text: A timeline. June 30, Year 0. June 30, Year 1: The earliest date. June 30, Year 2: The latest date. A period: Too old. A period: Any date in fiscal Year 2.
+timeline 0..24
+- 0 w=300 June 30, Year 0
+- 12 w=460 June 30, Year 1 ;; __The earliest date__
+- 24 w=380 June 30, Year 2 ;; The latest date
+- span gray 0..12 Too old
+- span green 12..24 Any date in fiscal Year 2
+```
 
 </MultipleChoice>
 
@@ -310,6 +376,20 @@ The average expected remaining service life of all employees in the plan, active
 
 Pension expense is \$1,800,000 + \$2,600,000 - \$2,200,000 - \$500,000 + \$80,000 = \$1,780,000 before deferrals. The experience gain reduces it by \$900,000 ÷ 3 = \$300,000, and the Year 1 earnings excess by \$1,000,000 ÷ 5 = \$200,000, for \$1,280,000. The other \$600,000 of the experience gain and \$600,000 of the earnings excess remain deferred inflows of resources. Employer contributions reduce the net pension liability, not pension expense.
 
+```drawing
+id: FIG-BAR-01136
+# Year 2 gets a part of two gains
+text: Bars to compare. Year 1's extra earnings: over five years: $200,000 (Year 1), $200,000 (Year 2) and Still deferred. Year 2's experience gain: over three years: $300,000 (Year 2) and Still deferred. Together they lower Year 2 expense by $500,000.
+stack max=1000000 Year 1's extra earnings: over five years
+- gray 200000 $200,000 ;; Year 1
+- green 200000 $200,000 ;; Year 2
+- (hatch) 600000 Still deferred
+stack max=1000000 Year 2's experience gain: over three years
+- green 300000 $300,000 ;; Year 2
+- (hatch) 600000 Still deferred
+small Together they lower Year 2 expense by $500,000.
+```
+
 </MultipleChoice>
 
 ## OPEB Liabilities (GASB 75) {/* #opeb-liabilities-gasb-75 */}
@@ -330,6 +410,16 @@ Kodiak County pays retiree health benefits from its general fund as they come du
   > The total OPEB liability as of the measurement date, and the benefits paid since that date as a deferred outflow of resources.
 
 With no qualifying trust, Kodiak reports its total OPEB liability as of the measurement date, June 30, Year 1: \$6,000,000. The \$350,000 of benefits paid during fiscal Year 2 came after the measurement date, so they are reported as deferred outflows of resources and will reduce the liability at the next measurement date. The general fund reserve is an asset of the county and does not offset the liability.
+
+```drawing
+id: FIG-BAR-01137
+# Benefits paid after the measurement date wait a year
+text: A timeline. June 30, Year 1: Measured: $6,000,000. June 30, Year 2: Reported: still $6,000,000. A period: $350,000 of benefits paid: a deferred outflow.
+timeline 0..12
+- 0 w=420 June 30, Year 1 ;; Measured: $6,000,000
+- 12 w=420 June 30, Year 2 ;; Reported: __still $6,000,000__
+- span green 0..12 $350,000 of benefits paid: a deferred outflow
+```
 
 </MultipleChoice>
 
@@ -382,6 +472,17 @@ Polar County's self-insured health plan charges every participant a blended prem
 
 Projected benefit payments are based on retirees' expected claims costs, adjusted for age, less the premiums the retirees pay: \$13,200 - (\$8,400 × 50%) = \$9,000. That amount combines the explicit subsidy, the \$4,200 of premium the county pays, and the implicit subsidy, \$13,200 - \$8,400 = \$4,800, which the premiums for active employees carry. The active employees' claims costs are not needed.
 
+```drawing
+id: FIG-BAR-01138
+# What one retiree costs, and who bears it
+text: A bar. Expected claims: $13,200 a year: $4,200 (the retiree pays), $4,200 (the county pays) and $4,800 (above the premium). The last two, $9,000, are the county's benefit payments.
+stack max=13200 Expected claims: $13,200 a year
+- gray 4200 $4,200 ;; The retiree pays
+- green 4200 $4,200 ;; The county pays
+- green 4800 $4,800 ;; Above the premium
+small The last two, $9,000, are the county's benefit payments.
+```
+
 </MultipleChoice>
 
 ## Recognition {/* #recognition-1 */}
@@ -410,6 +511,18 @@ The average pay rate at December 31, Year 2, is \$30 per hour. Ignore salary-rel
   > This includes all 20,000 hours of accumulated sick leave. Only the leave that is more likely than not to be used or paid is a liability.
 
 Under GASB 101, unused leave is a liability when it is attributable to services already rendered, accumulates, and is more likely than not to be used for time off or otherwise paid or settled. All 12,000 vacation hours qualify, but only the 6,000 sick leave hours that history shows will be used: (12,000 + 6,000) × \$30 = \$540,000. Unlimited leave is not recognized until it is used.
+
+```drawing
+id: FIG-BAR-01139
+# Only the leave that will be used is owed
+text: Bars to compare. Vacation: 12,000 hours: 12,000 hours (will be used or paid). Sick leave: 20,000 hours: 6,000 hours (will be used) and Not expected to be used. Directors' unlimited leave counts only when it is taken.
+stack max=20000 Vacation: 12,000 hours
+- green 12000 12,000 hours ;; Will be used or paid
+stack max=20000 Sick leave: 20,000 hours
+- green 6000 6,000 hours ;; Will be used
+- (hatch) 14000 Not expected to be used
+small Directors' unlimited leave counts only when it is taken.
+```
 
 </MultipleChoice>
 

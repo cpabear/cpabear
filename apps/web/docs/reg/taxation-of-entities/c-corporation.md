@@ -96,6 +96,19 @@ What amount of these bonuses may Bear deduct for 2026?
 
 An accrual-method corporation deducts a year-end bonus in the year accrued only if it pays the bonus within 2½ months after the year ends, here by March 15, 2027. The vice president's bonus passes, but the plant manager's, paid in April, is deductible in 2027. The president's bonus was paid in time, but the president owns more than 50% of the stock and uses the cash method, so the related-party rule defers Bear's deduction until 2027, when the president reports the income. Bear deducts \$60,000 for 2026.
 
+```drawing
+id: FIG-REG-01030
+# In time for everyone but the plant manager
+text: A timeline. December 31: Accrued. February 5: President: still waits for 2027. March 10: Vice president: $60,000 in 2026. March 15: The last day. April 20: Plant manager: 2027. The president owns 60%, so Bear deducts when the president reports the pay.
+timeline 0..110 pad=40
+- 0 w=300 December 31 ;; Accrued
+- 36 ^ w=420 February 5 ;; President: still waits for 2027
+- 69 ^ w=480 March 10 ;; __Vice president: $60,000 in 2026__
+- 74 w=360 March 15 ;; The last day
+- 110 w=340 April 20 ;; Plant manager: 2027
+small The president owns 60%, so Bear deducts when the president reports the pay.
+```
+
 </MultipleChoice>
 
 ### Bad debts {/* #bad-debts */}
@@ -157,6 +170,17 @@ In 2026, Panda Industries, a calendar-year C corporation, writes off a \$50,000 
 
 The receivable is a business bad debt, deductible in full as an ordinary deduction when it becomes worthless: \$50,000. The Den stock is a capital asset, so its worthlessness produces a capital loss, treated as a sale on December 31, 2026. A corporation's capital losses offset only capital gains, so \$10,000 of it offsets the gain, and the remaining \$20,000 net capital loss is carried back 3 years and then forward 5. Together the two items reduce taxable income by \$60,000.
 
+```drawing
+id: FIG-REG-01031
+# A bad debt has no cap, and a capital loss does
+text: Bars to compare. The customer's receivable: $50,000: $50,000 (ordinary deduction). The Den stock: $30,000: $10,000 (against the gain) and $20,000 (carried to other years).
+stack max=50000 The customer's receivable: $50,000
+- green 50000 $50,000 ;; Ordinary deduction
+stack max=50000 The Den stock: $30,000
+- green 10000 $10,000 ;; Against the gain
+- (hatch) 20000 $20,000 ;; Carried to other years
+```
+
 </MultipleChoice>
 
 ### Business interest expense limitation {/* #business-interest-expense-limitation */}
@@ -193,6 +217,18 @@ Grizzly Inc., a C corporation, has average annual gross receipts of \$90 million
   > This deducts all the interest. The small business exemption applies only when average gross receipts are at or below the threshold, and Grizzly's \$90 million is well above it.
 
 Grizzly is not a small business, so Section 163(j) applies. ATI is taxable income computed without business interest expense or income and before depreciation: \$710,000 - \$10,000 + \$300,000 = \$1,000,000. The deduction is limited to business interest income plus 30% of ATI: \$10,000 + \$300,000 = \$310,000. The other \$90,000 carries forward indefinitely.
+
+```drawing
+id: FIG-REG-01032
+# Interest income counts in full, and ATI at 30%
+text: Bars to compare. The limit: $310,000: $300,000 (30% of ATI, after $10,000 of interest income). Interest expense: $400,000: $310,000 (deducted) and $90,000 (carried).
+stack max=400000 The limit: $310,000
+- dark 10000
+- gray 300000 $300,000 ;; 30% of ATI, after $10,000 of interest income
+stack max=400000 Interest expense: $400,000
+- green 310000 $310,000 ;; Deducted
+- (hatch) 90000 $90,000 ;; Carried
+```
 
 </MultipleChoice>
 
@@ -250,6 +286,16 @@ Polar Co., an accrual-method, calendar-year C corporation, has 2026 taxable inco
 
 Count only the contributions deductible in 2026: the \$35,000 paid during the year. The \$10,000 authorized in December was paid after April 15, 2027, so it is a 2027 contribution. The floor is 1% × \$600,000 = \$6,000 and the cap is 10% × \$600,000 = \$60,000, so Polar deducts \$35,000 - \$6,000 = \$29,000. Because its contributions did not exceed the cap, the \$6,000 below the floor does not carry forward.
 
+```drawing
+id: FIG-REG-01033
+# A piece lost at the floor, and a gift paid too late
+text: A bar. Cash that Polar gave or promised: $45,000: $6,000 (floor), $29,000 (deducted for 2026) and $10,000 (paid in May: 2027).
+stack max=45000 Cash that Polar gave or promised: $45,000
+- (hatch) 6000 $6,000 ;; Floor
+- green 29000 $29,000 ;; Deducted for 2026
+- gray 10000 $10,000 ;; Paid in May: 2027
+```
+
 </MultipleChoice>
 
 #### Contributions of property {/* #contributions-of-property */}
@@ -295,6 +341,17 @@ In 2026, Polar Co., a C corporation, makes three gifts to public charities: furn
 
 The amount of a property contribution depends on what a sale would have produced. The furniture is inventory, so it counts at its \$20,000 basis; the enhanced amount does not apply, because the library does not use it for the care of the ill, the needy, or infants. The stock held three years is long-term capital gain property and counts at its \$50,000 fair market value. The stock held eight months would have produced short-term gain, so it counts at its \$15,000 basis. The total, \$85,000, is then subject to the 1% floor and the 10% cap.
 
+```drawing
+id: FIG-REG-01034
+# Only the stock held for years counts at its value
+text: A table. Furniture from inventory, Basis: $20,000; Value: $35,000. Stock held three years, Basis: 10,000; Value: $50,000. Stock held eight months, Basis: $15,000; Value: 25,000. The highlighted amounts add up to $85,000.
+table Gift | Basis | Value
+- Furniture from inventory | __$20,000__ | $35,000
+- Stock held three years | 10,000 | __$50,000__
+- Stock held eight months | __$15,000__ | 25,000
+small The highlighted amounts add up to $85,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00749">
@@ -311,6 +368,17 @@ Bear Co., a calendar-year C corporation that manufactures outerwear, gives new w
   > This uses fair market value. Even under the enhanced rule, a corporation counts at most basis plus half the appreciation, and never more than twice its basis.
 
 Inventory normally counts at basis, but a C corporation's gift of inventory to a public charity that uses it solely for the care of the ill, the needy, or infants counts at basis plus half of the appreciation, limited to twice basis. For Bear's coats, basis plus half the appreciation is \$10,000 + ½ × (\$50,000 - \$10,000) = \$30,000, and twice basis is \$20,000, so the contribution is \$20,000. It is then subject to the 1% floor and the 10% cap along with Bear's other contributions.
+
+```drawing
+id: FIG-REG-01035
+# Bear gets the lower of two amounts
+text: Bars to compare. Basis and half of the appreciation: $30,000: $10,000 (basis) and $20,000 (half of $40,000). Twice the basis: $20,000 (the contribution).
+stack max=30000 Basis and half of the appreciation: $30,000
+- gray 10000 $10,000 ;; Basis
+- gray 20000 $20,000 ;; Half of $40,000
+stack max=30000 Twice the basis
+- green 20000 $20,000 ;; The contribution
+```
 
 </MultipleChoice>
 
@@ -342,6 +410,17 @@ Polar Co., a calendar-year C corporation, has a \$45,000 net capital loss in 202
   > This treats Polar like an individual, who carries a net capital loss forward only. A corporation must carry it back 3 years first, and any carryover is short-term.
 
 A corporation cannot deduct a net capital loss against ordinary income. It must carry the loss back 3 years, to the earliest year first, and then forward 5 years, and the carried loss is always short-term. Polar's \$45,000 loss offsets the \$10,000 of 2023 gains, the \$5,000 of 2024 gains, and the \$20,000 of 2025 gains, producing refunds for those years. The remaining \$10,000 carries forward as a short-term capital loss and is available against capital gains through 2031.
+
+```drawing
+id: FIG-REG-01036
+# The loss goes to the oldest year first
+text: A bar. Polar's capital loss of 2026: $45,000: $10,000 (2023), $5,000 (2024), $20,000 (2025) and $10,000 (2027 and on).
+stack max=45000 Polar's capital loss of 2026: $45,000
+- gray 10000 $10,000 ;; 2023
+- gray 5000 $5,000 ;; 2024
+- gray 20000 $20,000 ;; 2025
+- green 10000 $10,000 ;; 2027 and on
+```
 
 </MultipleChoice>
 
@@ -421,6 +500,17 @@ In 2026, Bear Co. has gross profit of \$500,000 and operating expenses of \$520,
   > This ignores the taxable income limit. The full DRD would leave \$50,000 of taxable income rather than an NOL, so the limit applies even though Bear's operations lost money.
 
 Taxable income before the DRD is \$500,000 - \$520,000 + \$200,000 = \$180,000. Because Bear owns 40% of Grizzly, the DRD is 65%: \$130,000 tentatively. The limit is 65% of taxable income before the DRD, \$117,000. Taking the full \$130,000 would still leave \$50,000 of taxable income, so the NOL exception does not apply, and the DRD is the lesser amount, \$117,000. Bear's taxable income is \$63,000.
+
+```drawing
+id: FIG-REG-01037
+# Income is too low for the full deduction
+text: Bars to compare. 65% of the dividends: $130,000: More than the limit. Income before the deduction: $180,000: $117,000 (the limit: 65% of this income) and $63,000 (taxed).
+stack max=180000 65% of the dividends: $130,000
+- (hatch) 130000 More than the limit
+stack max=180000 Income before the deduction: $180,000
+- green 117000 $117,000 ;; The limit: 65% of this income
+- gray 63000 $63,000 ;; Taxed
+```
 
 </MultipleChoice>
 
@@ -504,6 +594,16 @@ Kodiak Inc., a calendar-year corporation, was incorporated and began business on
 
 Organizational expenditures are the legal, filing, and meeting costs of creating the corporation: \$30,000 + \$8,000 + \$15,000 = \$53,000. The underwriting commissions are a cost of issuing stock, which is neither deductible nor amortizable. Because the total exceeds \$50,000 by \$3,000, the first-year deduction is \$5,000 - \$3,000 = \$2,000, and the remaining \$51,000 is amortized over 180 months from July: \$51,000 ÷ 180 × 6 = \$1,700. The 2026 deduction is \$2,000 + \$1,700 = \$3,700.
 
+```drawing
+id: FIG-REG-01038
+# Each dollar over $50,000 takes one from the $5,000
+text: A bar. The first-year $5,000, when the costs are $53,000: $2,000 (deducted at once) and $3,000 (lost to the costs over $50,000). The other $51,000 is spread over 180 months: $1,700 for July to December.
+stack max=5000 The first-year $5,000, when the costs are $53,000
+- green 2000 $2,000 ;; Deducted at once
+- (hatch) 3000 $3,000 ;; Lost to the costs over $50,000
+small The other $51,000 is spread over 180 months: $1,700 for July to December.
+```
+
 </MultipleChoice>
 
 ### Business casualty losses {/* #business-casualty-losses */}
@@ -524,6 +624,17 @@ A flood damages a delivery truck that Panda Industries, a C corporation, uses on
   > This ignores the insurance. A casualty loss is deductible only to the extent it is not compensated by insurance or other reimbursement.
 
 For business property that is damaged but not destroyed, the loss before reimbursement is the lesser of the decline in fair market value (\$80,000 - \$20,000 = \$60,000) and the adjusted basis (\$50,000). Subtracting the \$30,000 of insurance leaves a \$20,000 ordinary loss, with no \$100 floor or 10%-of-AGI limit. Panda's basis in the truck falls by the \$50,000 loss measured before insurance (the \$30,000 recovered plus the \$20,000 deducted) and rises by the cost of the repairs.
+
+```drawing
+id: FIG-REG-01039
+# Insurance comes off the lower amount
+text: Bars to compare. Decline in the truck's value: $60,000 (not used). Basis of the truck: $50,000: $30,000 (insurance) and $20,000 (the loss).
+stack max=60000 Decline in the truck's value
+- (hatch) 60000 $60,000 ;; Not used
+stack max=60000 Basis of the truck: $50,000
+- gray 30000 $30,000 ;; Insurance
+- green 20000 $20,000 ;; The loss
+```
 
 </MultipleChoice>
 
@@ -561,6 +672,18 @@ Kodiak Inc., a calendar-year C corporation, has a \$250,000 NOL carryforward fro
   > The capital loss is not deductible, so taxable income before the NOL deduction is \$200,000. The NOL deduction is 80% of that, \$160,000, leaving \$40,000.
 
 A corporation's net capital loss cannot offset ordinary income, so taxable income before the NOL deduction stays at \$200,000, and the \$15,000 loss carries back 3 years (and then forward 5) against capital gains. An NOL that arose after 2017 may offset only 80% of taxable income: 80% × \$200,000 = \$160,000. Taxable income is \$40,000, and the remaining \$90,000 of the NOL carries forward indefinitely.
+
+```drawing
+id: FIG-REG-01040
+# A fifth of the income is out of the NOL's reach
+text: Bars to compare. Income, with no capital loss taken off: $200,000: $160,000 (NOL deduction: 80%) and $40,000 (taxed). NOL from 2024: $250,000: $160,000 (used) and $90,000 (carried forward).
+stack max=250000 Income, with no capital loss taken off: $200,000
+- green 160000 $160,000 ;; NOL deduction: 80%
+- gray 40000 $40,000 ;; Taxed
+stack max=250000 NOL from 2024: $250,000
+- green 160000 $160,000 ;; Used
+- (hatch) 90000 $90,000 ;; Carried forward
+```
 
 </MultipleChoice>
 
@@ -661,6 +784,23 @@ In 2026, Kodiak Inc., a calendar-year C corporation, has gross profit of \$400,0
 
 The dividends Kodiak pays are not deductible. Taxable income before the charitable deduction and the DRD is \$400,000 - \$420,000 + \$200,000 = \$180,000. The charitable floor is 1% × \$180,000 = \$1,800 and the cap is 10% × \$180,000 = \$18,000, so Kodiak deducts \$12,000 - \$1,800 = \$10,200, leaving \$169,800. The tentative DRD is 50% × \$200,000 = \$100,000, but it is limited to 50% × \$169,800 = \$84,900, because a full DRD would leave positive taxable income rather than an NOL. Taxable income is \$169,800 - \$84,900 = \$84,900.
 
+```drawing
+id: FIG-REG-01041
+# The dividends limit looks at what the gifts leave
+text: A running total: Before both, $180,000; gifts, over the floor, minus $10,200; DRD: half of the rest, minus $84,900; taxable income, $84,900.
+bridge h=360 $
+- (start) Before // both | 180000
+- Gifts, over // the floor | -10200
+- DRD: half // of the rest | -84900
+- (total) Taxable // income | 84900
+[phone]
+table | Amount
+- Before both | $180,000
+- Gifts, over the floor | (10,200)
+- DRD: half of the rest | (84,900)
+- (total) Taxable income | $84,900
+```
+
 </MultipleChoice>
 
 ### Book-to-tax differences {/* #book-to-tax-differences */}
@@ -728,6 +868,19 @@ Polar Co., a calendar-year C corporation, has 2026 taxable income of \$500,000 a
 
 The general business credit cannot exceed net income tax minus 25% of the part of that tax above \$25,000: \$105,000 - 25% × \$80,000 = \$85,000. Polar uses \$85,000 of its \$90,000 of credits, leaving \$20,000 of tax due, and carries the other \$5,000 back 1 year and then forward up to 20 years.
 
+```drawing
+id: FIG-REG-01042
+# Credits cannot wipe out the whole tax
+text: Bars to compare. Polar's tax: $105,000: $85,000 (credits can cover this) and $20,000 (still due). Polar's credits: $90,000: $85,000 (used). The tax still due is 25% of the $80,000 above $25,000. The other $5,000 of credits carries over.
+stack max=105000 Polar's tax: $105,000
+- green 85000 $85,000 ;; Credits can cover this
+- gray 20000 $20,000 ;; Still due
+stack max=105000 Polar's credits: $90,000
+- green 85000 $85,000 ;; Used
+- (hatch) 5000
+small The tax still due is 25% of the $80,000 above $25,000. The other $5,000 of credits carries over.
+```
+
 </MultipleChoice>
 
 #### The alternative simplified credit {/* #the-alternative-simplified-credit */}
@@ -752,6 +905,15 @@ Polar Co., a calendar-year C corporation, had qualified research expenses of \$3
   > The average for 2023 through 2025 is \$360,000, so the base is \$180,000, and the credit is 14% × (\$500,000 - \$180,000).
 
 The average QREs for the three preceding years are (\$300,000 + \$360,000 + \$420,000) ÷ 3 = \$360,000, and the base is 50% of that, \$180,000. The alternative simplified credit is 14% of the current QREs above the base: 14% × (\$500,000 - \$180,000) = 14% × \$320,000 = \$44,800. That amount joins Polar's other general business credits and is subject to their combined limit.
+
+```drawing
+id: FIG-REG-01043
+# Only the spending above the base earns the credit
+text: A bar. Research spending in 2026: $500,000: $180,000 (base: half of the average) and $320,000 (14% of this is $44,800).
+stack max=500000 Research spending in 2026: $500,000
+- gray 180000 $180,000 ;; Base: half of the average
+- green 320000 $320,000 ;; 14% of this is $44,800
+```
 
 </MultipleChoice>
 
@@ -864,6 +1026,26 @@ Bear Co., a calendar-year C corporation, has never had taxable income of \$1 mil
 
 Each installment must be at least 25% of the lesser of 100% of the current year's tax (\$100,000) and 100% of the prior year's tax (\$60,000), because 2025 was a full 12-month year with a positive tax. Bear has never had taxable income of \$1 million or more, so it is not a large corporation and may use the prior-year amount for all four installments: 25% × \$60,000 = \$15,000. It pays the remaining \$40,000 of its 2026 tax by the return's due date, April 15, 2027, without penalty.
 
+```drawing
+id: FIG-REG-01044
+# Four small payments, and the rest with the return
+text: Columns. April 15: $15,000. June 15: $15,000. Sept. 15: $15,000. Dec. 15: $15,000. April 15, 2027: $40,000.
+columns h=360 $
+- gray April 15 | 15000
+- gray June 15 | 15000
+- gray Sept. 15 | 15000
+- gray Dec. 15 | 15000
+- green April 15, // 2027 | 40000
+[phone]
+table Paid | Amount
+- April 15, 2026 | $15,000
+- June 15, 2026 | 15,000
+- September 15, 2026 | 15,000
+- December 15, 2026 | 15,000
+- April 15, 2027 | __$40,000__
+- (total) Tax for 2026 | $100,000
+```
+
 </MultipleChoice>
 
 ---
@@ -896,6 +1078,16 @@ On December 31, 2026, Grizzly Inc., a calendar-year C corporation, distributes \
   > This skips the return of capital. The part of a distribution beyond E&P first reduces the shareholder's stock basis and is a gain only after basis reaches zero.
 
 A nonliquidating distribution is taxed in three tiers. It is a dividend to the extent of current and accumulated E&P: \$25,000 + \$15,000 = \$40,000. The next \$30,000 is a tax-free return of capital that reduces Morgan's basis to zero. The last \$90,000 - \$40,000 - \$30,000 = \$20,000 is a long-term capital gain. Grizzly deducts none of the distribution.
+
+```drawing
+id: FIG-REG-01045
+# Earnings first, then basis, then gain
+text: A bar. Grizzly's distribution to Morgan: $90,000: $40,000 (dividend: all of the E&P), $30,000 (Morgan's basis) and $20,000 (capital gain).
+stack max=90000 Grizzly's distribution to Morgan: $90,000
+- green 40000 $40,000 ;; Dividend: all of the E&P
+- gray 30000 $30,000 ;; Morgan's basis
+- dark 20000 $20,000 ;; Capital gain
+```
 
 </MultipleChoice>
 
@@ -940,6 +1132,18 @@ Dana and Lee form Sun Bear Inc. Dana transfers land with a basis of \$40,000 and
   > This treats the exchange as taxable, so that Dana recognizes \$60,000 of gain. Dana and Lee together own 100% of Sun Bear immediately afterward, so Section 351 defers the gain.
 
 Dana and Lee transfer property for stock and together control Sun Bear (at least 80%) immediately afterward, so neither recognizes gain or loss under Section 351. With no boot, each shareholder's stock basis equals the basis of the property transferred: \$40,000 for Dana and \$90,000 for Lee. Sun Bear takes a carryover basis in each asset: \$40,000 in the land and \$90,000 in the equipment. Dana's \$60,000 of deferred gain is preserved twice, in her stock and in the corporation's land.
+
+```drawing
+id: FIG-REG-01046
+# The same $60,000 of gain now waits in two places
+text: Bars to compare. Dana's stock, worth $100,000: $40,000 (basis) and $60,000 (gain not yet taxed). Sun Bear's land, worth $100,000: $40,000 (basis) and $60,000 (gain not yet taxed).
+stack max=100000 Dana's stock, worth $100,000
+- gray 40000 $40,000 ;; Basis
+- green 60000 $60,000 ;; Gain not yet taxed
+stack max=100000 Sun Bear's land, worth $100,000
+- gray 40000 $40,000 ;; Basis
+- green 60000 $60,000 ;; Gain not yet taxed
+```
 
 </MultipleChoice>
 
@@ -1009,6 +1213,18 @@ Panda Industries, a calendar-year C corporation, has average annual gross receip
 
 Business interest disallowed in an earlier year carries forward indefinitely and is treated as business interest expense of the next year. Panda's 2026 business interest is \$200,000 + \$150,000 = \$350,000, and its limit is 30% of ATI, which is computed before depreciation: 30% × \$1,000,000 = \$300,000. Panda deducts \$300,000 and carries \$50,000 to 2027.
 
+```drawing
+id: FIG-REG-01047
+# Last year's interest joins this year's pile
+text: Bars to compare. Interest to deduct in 2026: $350,000: $200,000 (from 2026) and $150,000 (left from 2025). What the limit does to it: $300,000 (deducted: 30% of ATI) and $50,000 (to 2027).
+stack max=350000 Interest to deduct in 2026: $350,000
+- gray 200000 $200,000 ;; From 2026
+- dark 150000 $150,000 ;; Left from 2025
+stack max=350000 What the limit does to it
+- green 300000 $300,000 ;; Deducted: 30% of ATI
+- (hatch) 50000 $50,000 ;; To 2027
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00767">
@@ -1025,6 +1241,17 @@ In 2026, Grizzly Inc., a calendar-year C corporation, has gross profit of \$400,
   > The full DRD, 65% × \$150,000 = \$97,500, exceeds the \$90,000 of taxable income before the DRD, so the limit does not apply and the deduction creates a \$7,500 NOL.
 
 Taxable income before the DRD is \$400,000 - \$460,000 + \$150,000 = \$90,000. The tentative DRD is 65% × \$150,000 = \$97,500. The 65% taxable income limit, \$58,500, would apply only if the full DRD left positive taxable income. Here it produces a loss, so the limit is ignored: Grizzly deducts \$97,500 and has a \$7,500 NOL, which carries forward indefinitely.
+
+```drawing
+id: FIG-REG-01048
+# The full deduction makes a loss, so no limit applies
+text: Bars to compare. Income before the deduction: $90,000. 65% of the dividends: $97,500: $90,000 (wipes out the income) and $7,500 (NOL).
+stack max=97500 Income before the deduction
+- gray 90000 $90,000
+stack max=97500 65% of the dividends: $97,500
+- gray 90000 $90,000 ;; Wipes out the income
+- green 7500 $7,500 ;; NOL
+```
 
 </MultipleChoice>
 
@@ -1060,6 +1287,19 @@ In 2026, Kodiak Inc., a calendar-year C corporation, has gross profit of \$500,0
 
 Start with taxable income before the charitable deduction and the DRD: \$500,000 - \$650,000 + \$100,000 = (\$50,000). The charitable cap is 10% of that negative amount, so none of the \$20,000 is deductible, and it carries forward. The DRD is 50% × \$100,000 = \$50,000, and its taxable income limit does not apply because the deduction increases an NOL. The capital loss cannot offset ordinary income. The NOL is \$50,000 + \$50,000 = \$100,000, and it carries forward indefinitely.
 
+```drawing
+id: FIG-REG-01049
+# Two of the five items never reach the loss
+text: A table. Operating loss, Amount: ($150,000); In the NOL: ($150,000). Dividends, Amount: 100,000; In the NOL: 100,000. DRD, in full, Amount: (50,000); In the NOL: (50,000). Gifts to charity, Amount: (20,000); In the NOL: 0. Net capital loss, Amount: (30,000); In the NOL: 0. NOL, In the NOL: ($100,000).
+table Item | Amount | In the NOL
+- Operating loss | ($150,000) | ($150,000)
+- Dividends | 100,000 | 100,000
+- DRD, in full | (50,000) | (50,000)
+- Gifts to charity | (20,000) | __0__
+- Net capital loss | (30,000) | __0__
+- (total) NOL | | ($100,000)
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01339">
@@ -1076,6 +1316,24 @@ In 2026, Bear Co., a calendar-year C corporation, has gross profit of \$900,000 
   > This subtracts the DRD as well as the NOL from the charitable base (\$250,000). The base is measured before the DRD.
 
 Taxable income before the charitable deduction, the DRD, and the NOL is \$900,000 - \$500,000 + \$100,000 = \$500,000. The NOL carryforward reduces the charitable base to \$300,000, so the floor is \$3,000 and the cap is \$30,000. Bear gave more than the cap, so it deducts \$30,000 - \$3,000 = \$27,000, leaving \$473,000. The DRD is 50% × \$100,000 = \$50,000 (the limit, 50% × \$473,000, does not bind), leaving \$423,000. The NOL limit is 80% × \$423,000 = \$338,400, so the whole \$200,000 is deductible, and taxable income is \$223,000.
+
+```drawing
+id: FIG-REG-01050
+# Each deduction is measured on a different income
+text: A table. Gifts to charity, Measured on: $300,000, after the NOL; Amount: $27,000. DRD, Measured on: $473,000, after the gifts; Amount: 50,000. NOL, Measured on: $423,000, after the DRD; Amount: 200,000. Taken off $500,000, Amount: $277,000.
+table Deduction | Measured on | Amount
+- Gifts to charity | $300,000, after the NOL | $27,000
+- DRD | $473,000, after the gifts | 50,000
+- NOL | $423,000, after the DRD | 200,000
+- (total) Taken off $500,000 | | $277,000
+[phone]
+table Deduction | Income | Amount
+- Gifts | $300,000 | $27,000
+- DRD | 473,000 | 50,000
+- NOL | 423,000 | 200,000
+- (total) All three | | $277,000
+small Gifts go by income after the NOL, the DRD by income after the gifts, and the NOL by income after both.
+```
 
 </MultipleChoice>
 
@@ -1110,5 +1368,16 @@ Panda Industries, a calendar-year C corporation, was incorporated on July 1, 202
   > Because 2025 was a short year, Panda must base its installments on the current year's tax: 25% × \$80,000.
 
 Each installment must be 25% of the lesser of 100% of the current year's tax and 100% of the prior year's tax, but the prior-year amount is available only if the prior year was a full 12-month year with a positive tax. Panda's 2025 return covered six months, so it must use the current year's tax: 25% × \$80,000 = \$20,000, due April 15, June 15, September 15, and December 15, 2026.
+
+```drawing
+id: FIG-REG-01051
+# When last year's tax is a safe base
+text: Questions in order. Was last year a full 12 months? If no: Panda: this year's tax only. Did last year have a tax? If no: This year's tax only. Is it a large corporation? If yes: Last year's for the first payment only. At the end: The lower of the two years.
+fork
+- Was last year a full 12 months? | No > __Panda: this year's tax only__
+- Did last year have a tax? | No > This year's tax only
+- Is it a large corporation? | Yes > Last year's for the first payment only
+- (end) The lower of the two years
+```
 
 </MultipleChoice>

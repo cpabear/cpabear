@@ -66,6 +66,19 @@ Unrelated investors own the other 45% of Kodiak's stock. What amount of these bo
 
 Under the §267 matching rule, an accrual-method payer cannot deduct an amount owed to a related cash-method payee until the payee includes it in income. Each spouse owns more than 50% of Kodiak counting the other's shares (45% + 10% = 55%), so the \$80,000 of bonuses to Harper and her husband is deductible in 2027, when they report it. The plant manager is unrelated, and that bonus was fixed at year-end and paid within 2½ months, so Kodiak deducts it for 2026.
 
+```drawing
+id: FIG-TCP-01086
+# Kodiak waits until Harper and her husband are taxed
+text: A timeline. A period: Plant manager: $40,000. A period: Harper and her husband: $80,000. March 1, 2027: All three are paid. Each amount is over the year in which Kodiak deducts it.
+timeline pad=0 0..2
+- year gray 0..1 2026
+- year gray 1..2 2027
+- span green 0..1 Plant manager: $40,000
+- span gray 1..2 Harper and her husband: $80,000
+- 1.17 w=420 March 1, 2027 ;; All three are paid
+small Each amount is over the year in which Kodiak deducts it.
+```
+
 </MultipleChoice>
 
 #### The Matching Rule for S Corporations {/* #the-matching-rule-for-s-corporations */}
@@ -102,6 +115,23 @@ Unrelated investors own the other 35% of Kodiak's stock. What amount of these bo
 
 Under §267(e), an S corporation and every shareholder are related for the matching rule, whatever the size of the stake, and so is anyone related to a shareholder. Riley (60%), Jordan (5%), and Jordan's daughter, a lineal descendant of a shareholder, are all related to Kodiak, so their \$78,000 of bonuses is deductible in 2027, when they report it. The office manager owns no stock and is unrelated, and that bonus was fixed at year-end and paid within 2½ months, so Kodiak deducts \$12,000 for 2026.
 
+```drawing
+id: FIG-TCP-01087
+# For an S corporation, any stake at all is enough
+text: A table. Riley, Stock: 60%; Bonus: $50,000; Deducted in: 2027. Jordan, Stock: 5%; Bonus: 20,000; Deducted in: 2027. Jordan's daughter, Stock: 0%; Bonus: 8,000; Deducted in: 2027. Office manager, Stock: 0%; Bonus: 12,000; Deducted in: 2026.
+table Employee | Stock | Bonus | Deducted in
+- Riley | 60% | $50,000 | 2027
+- Jordan | 5% | 20,000 | 2027
+- Jordan's daughter | 0% | 8,000 | 2027
+- Office manager | 0% | 12,000 | __2026__
+[phone]
+table Employee | Bonus | For
+- Riley, 60% | $50,000 | 2027
+- Jordan, 5% | 20,000 | 2027
+- Jordan's daughter | 8,000 | 2027
+- Office manager | 12,000 | __2026__
+```
+
 </MultipleChoice>
 
 ### IRC §707(b): Partnerships {/* #irc-707b-partnerships */}
@@ -124,6 +154,24 @@ Morgan owns a 60% capital and profits interest in Kodiak Partners. In 2027, Kodi
   > This makes the gain ordinary but deducts the loss. A loss on a sale between a partnership and a more-than-50% partner is disallowed.
 
 Morgan's 60% interest makes her and Kodiak related under §707(b). Parcel A is not a capital asset in Morgan's hands, because she will hold it for sale to customers, so Kodiak's \$150,000 gain is ordinary income. Parcel B's \$40,000 loss is disallowed. Morgan's basis in Parcel B is her \$100,000 cost, and if she later sells it at a gain, the disallowed loss can reduce that gain, as under §267.
+
+```drawing
+id: FIG-TCP-01088
+# Two parcels, one buyer, and two bad results
+text: A table. Price, Parcel A: $250,000; Parcel B: $100,000. Basis, Parcel A: (100,000); Parcel B: (140,000). Gain (loss), Parcel A: 150,000; Parcel B: (40,000). On the return, Parcel A: $150,000 ordinary; Parcel B: $0.
+table | Parcel A | Parcel B
+- Price | $250,000 | $100,000
+- Basis | (100,000) | (140,000)
+- Gain (loss) | 150,000 | (40,000)
+- (total) On the return | $150,000 ordinary | $0
+[phone]
+table | Parcel A | Parcel B
+- Price | $250,000 | $100,000
+- Basis | (100,000) | (140,000)
+- Gain (loss) | 150,000 | (40,000)
+- (total) Reported | $150,000 | $0
+- Kind | Ordinary | No loss
+```
 
 </MultipleChoice>
 
@@ -166,6 +214,17 @@ Kodiak Partners owns no Panda stock. Under the constructive ownership rules for 
   > Casey owns 20% directly, 10% through his grandfather, and 25% through his partner, Reese. The shares of Reese's wife reach Reese only by family attribution, so they cannot pass on to Casey.
 
 Casey owns 200 shares directly. Family attribution adds his grandfather's 100 shares, because §267 counts all ancestors. Because Casey owns stock himself, not just through family attribution, the partner rule adds the 250 shares owned by Reese. Reese is treated as owning his wife's 150 shares, but stock attributed under the family rule cannot be attributed again under the family or partner rule. Casey owns 550 shares, or 55%, so he and Panda are related parties.
+
+```drawing
+id: FIG-TCP-01089
+# The shares of Reese's wife never reach Casey
+text: Casey: 200 shares, 550 in all: Grandfather: 100: Counts as family; Reese, a partner: 250: Counts as a partner; Reese's wife: 150: Stops with Reese.
+tree
+- Casey: 200 shares, 550 in all
+  - Grandfather: 100 ;; Counts as family
+  - Reese, a partner: 250 ;; Counts as a partner
+    - Reese's wife: 150 ;; Stops with Reese
+```
 
 </MultipleChoice>
 
@@ -216,6 +275,19 @@ Under the constructive ownership rules for related-party losses, what percentage
 
 Under §267(c), an individual is treated as owning the stock of a spouse, siblings, ancestors, and lineal descendants. Rowan owns 100 shares and is treated as owning Taylor's 300 and Blair's 150, 550 shares or 55% in all, so a loss on a sale between Rowan and Honey would be disallowed. Drew's shares are attributed to Taylor, his brother, but they cannot be passed on to Rowan, and in-laws are not family.
 
+```drawing
+id: FIG-TCP-01090
+# An in-law's shares stop one step short of Rowan
+text: Bars to compare. Shares that count: 550 of 1,000: 100 (Rowan), 300 (husband) and 150 (sister). Shares that do not: 250 (husband's brother) and 200 (unrelated investors).
+stack max=1000 Shares that count: 550 of 1,000
+- dark 100 100 ;; Rowan
+- green 300 300 ;; Husband
+- green 150 150 ;; Sister
+stack max=1000 Shares that do not
+- (hatch) 250 250 ;; Husband's brother
+- gray 200 200 ;; Unrelated investors
+```
+
 </MultipleChoice>
 
 ### Entity Attribution {/* #entity-attribution */}
@@ -245,6 +317,16 @@ Panda Industries has 1,000 shares of stock outstanding. Logan owns 300 shares, a
   > This attributes all of Kodiak's 40% instead of Priya's 60% share of it. Entity attribution is proportionate.
 
 Kodiak's 400 shares are attributed proportionately to its partners, so Priya is treated as owning 60% × 40% = 24% in addition to her own 10%. Stock attributed from an entity counts as actually owned and can be attributed again, so Logan, as Priya's husband, is treated as owning her 34%. With his own 30%, Logan owns 64% and is related to Panda. Only stock that reaches someone through the family or partner rule is barred from a second round.
+
+```drawing
+id: FIG-TCP-01091
+# Kodiak's shares can travel two steps to Logan
+text: Logan: 30% of his own, 64% in all: Priya, his wife: 10%: Family: all of it; Kodiak Partners: 40%: Her 60% share of it: 24%.
+tree
+- Logan: 30% of his own, 64% in all
+  - Priya, his wife: 10% ;; Family: all of it
+    - Kodiak Partners: 40% ;; Her 60% share of it: 24%
+```
 
 </MultipleChoice>
 
@@ -313,6 +395,22 @@ Under the constructive ownership rules for related-party losses, what percentage
 
 Alex owns 20% directly. Family attribution adds all of his brother's 15%, and entity attribution adds his proportionate share of the Polar stock Cub owns, 40% × 30% = 12%, for a total of 47%. Stock owned by a corporation is attributed to its shareholders in proportion to their stock, with no minimum stake. The uncle is not a family member under §267. Because 47% is not more than 50%, Alex and Polar are not related parties, and §267 would not disallow a loss on a sale between them.
 
+```drawing
+id: FIG-TCP-01092
+# Alex's total stops just short of half
+text: A timeline. 0%. 20%. 35%. 47%. More than 50%: Related. A period: His own. A period: Brother. A period: Cub. Cub owns 30%, and 40% of that is Alex's. An uncle does not count.
+timeline 0..60
+- 0 w=300 0%
+- 20 w=300 20%
+- 35 w=300 35%
+- 47 w=260 47%
+- 50 ^ w=420 __More than 50%__ ;; Related
+- span dark 0..20 His own
+- span gray 20..35 Brother
+- span green 35..47 Cub
+small Cub owns 30%, and 40% of that is Alex's. An uncle does not count.
+```
+
 </MultipleChoice>
 
 ---
@@ -341,6 +439,18 @@ Polar Inc. owns 80% of the stock of Grizzly Inc. In 2026, Polar sells Grizzly la
   > This treats the loss as permanently disallowed. Between members of a controlled group, it is only deferred until the property leaves the group.
 
 Section 267 generally disallows a loss on a sale to a related party, but under §267(f) a loss on a sale between two corporations in the same controlled group is deferred instead. Polar recognizes the \$80,000 loss in 2027, when Grizzly sells the land outside the group. Because the loss stays with Polar, Grizzly recognizes its own \$30,000 gain (\$450,000 - \$420,000) in full.
+
+```drawing
+id: FIG-TCP-01093
+# Polar's loss waits until the land leaves the group
+text: A timeline. A period: $80,000 loss: waiting. Polar sells to Grizzly. Grizzly sells outside: Polar takes its $80,000 loss.
+timeline pad=0 0..2
+- year gray 0..1 2026
+- year gray 1..2 2027
+- span gray 0.4..1.5 $80,000 loss: waiting
+- 0.4 w=420 Polar sells to Grizzly
+- 1.5 w=420 Grizzly sells outside ;; Polar takes its $80,000 loss
+```
 
 </MultipleChoice>
 
@@ -435,6 +545,18 @@ In 2025, Kai sold shares of Sloth Security stock with a basis of \$50,000 to his
 
 Siblings are related under §267, so Kai's \$15,000 loss (\$35,000 - \$50,000) was disallowed. Sasha's basis is her \$35,000 cost. When she sells for \$28,000, she recognizes her own \$7,000 capital loss. Kai's disallowed loss could have reduced a gain on her sale, but it cannot increase a loss, so it is gone for good.
 
+```drawing
+id: FIG-TCP-01094
+# Sasha's loss starts from what she paid
+text: A timeline. $28,000: Resale price. $35,000: What Sasha paid. $50,000: Kai's basis. A period: $7,000 loss. A period: $15,000: gone for good.
+timeline 24..54
+- 28 w=420 $28,000 ;; Resale price
+- 35 w=420 $35,000 ;; What Sasha paid
+- 50 w=420 $50,000 ;; Kai's basis
+- span green 28..35 $7,000 loss
+- span gray 35..50 $15,000: gone for good
+```
+
 </MultipleChoice>
 
 ### Putting the Steps Together {/* #putting-the-steps-together */}
@@ -459,6 +581,18 @@ Riley owns 45% of the stock of Bear Co., and Riley's grandfather owns 10%; unrel
   > This treats Riley and Bear as unrelated. A grandparent is an ancestor, so the grandfather's 10% is attributed to Riley, for 55% in all.
 
 Riley owns 45% directly and 10% through family attribution from an ancestor, 55% in all, so Riley and Bear Co. are related under §267, and Riley's \$30,000 loss (\$110,000 - \$140,000) is disallowed. Bear Co.'s basis is its \$110,000 cost, so its realized gain in 2027 is \$165,000 - \$110,000 = \$55,000. Because the gain exceeds the disallowed loss, Bear recognizes \$55,000 - \$30,000 = \$25,000.
+
+```drawing
+id: FIG-TCP-01095
+# Riley's lost loss covers the first $30,000 of gain
+text: A timeline. $110,000: Bear's cost. $140,000: Riley's basis. $165,000: Resale price. A period: $30,000: not taxed. A period: $25,000 gain.
+timeline 100..175
+- 110 w=420 $110,000 ;; Bear's cost
+- 140 w=420 $140,000 ;; Riley's basis
+- 165 w=420 $165,000 ;; Resale price
+- span gray 110..140 $30,000: not taxed
+- span green 140..165 $25,000 gain
+```
 
 </MultipleChoice>
 
@@ -486,6 +620,18 @@ On June 1, 2026, Morgan sells his son, Casey, land that Morgan has held as an in
   > This forgets Morgan's disallowed loss. Because Casey sells at a gain to an unrelated buyer, the loss reduces his gain.
 
 Morgan's \$30,000 loss (\$120,000 - \$150,000) is disallowed because Casey is his son. Casey's basis is his \$120,000 cost, so his realized gain is \$175,000 - \$120,000 = \$55,000, which Morgan's disallowed loss reduces to \$25,000. Because Casey's basis is his cost, his holding period began when he bought the land on June 1, 2026, and he held it only 9 months, so the gain is short-term capital gain.
+
+```drawing
+id: FIG-TCP-01096
+# Casey's holding period starts on the day of the sale
+text: A timeline. 2015: Morgan buys. June 1, 2026: Casey buys. March 1, 2027: Casey sells. A period: Morgan's years: lost. A period: 9 months: short-term.
+timeline 0..19
+- 0 w=420 2015 ;; Morgan buys
+- 7 w=420 June 1, 2026 ;; Casey buys
+- 16 w=420 March 1, 2027 ;; Casey sells
+- span gray 0..7 Morgan's years: lost
+- span green 7..16 9 months: short-term
+```
 
 </MultipleChoice>
 
@@ -531,6 +677,17 @@ In 2026, Taylor sells shares of Grizzly Inc. stock that he bought in 2019 for \$
 
 Section 1041 applies to a sale between spouses as well as a gift, so Taylor recognizes no loss although he received \$55,000 for stock with an \$80,000 basis. Rowan takes Taylor's \$80,000 basis, with no limit for the stock's lower value, and his holding period. When she sells for \$48,000, she recognizes an \$80,000 - \$48,000 = \$32,000 long-term capital loss. The couple loses nothing: the \$25,000 decline while Taylor held the shares and the \$7,000 decline while Rowan held them are both deducted, by Rowan in 2027.
 
+```drawing
+id: FIG-TCP-01097
+# Between spouses, no part of the loss disappears
+text: A timeline. $48,000: Resale price. $55,000: Rowan paid. $80,000: Taylor's basis. A period: Rowan deducts all $32,000.
+timeline 44..84
+- 48 w=420 $48,000 ;; Resale price
+- 55 w=420 $55,000 ;; Rowan paid
+- 80 w=420 $80,000 ;; Taylor's basis
+- span green 48..80 Rowan deducts all $32,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00793">
@@ -547,6 +704,19 @@ Alex sells stock for its fair market value, which is less than his basis. None o
   > A transfer more than 1 year after the divorce that is not related to ending the marriage is outside §1041. A former spouse is not related under §267, so she takes a cost basis, and Alex deducts his loss.
 
 Section 1041 gives the buyer a carryover basis only on a transfer to a spouse or to a former spouse incident to divorce. A transfer within 1 year after the marriage ends always qualifies, so the sale 6 months after the divorce does. A sale 3 years later that is not related to ending the marriage does not, and because a former spouse is not family under §267, it is an ordinary sale. The sales to Blake and to the corporation fall under §267: Alex's losses are disallowed, and each buyer takes a cost basis.
+
+```drawing
+id: FIG-TCP-01098
+# A sale within a year of the divorce always qualifies
+text: A timeline. Divorce. 6 months: Basis carries over. 1 year. 3 years: Basis is the price. A period: Always. A period: Only if the sale is related to the divorce.
+timeline 0..4
+- 0 w=300 Divorce
+- 0.5 ^ w=420 6 months ;; Basis carries over
+- 1 w=300 1 year
+- 3 ^ w=420 3 years ;; Basis is the price
+- span green 0..1 Always
+- span gray 1..4 Only if the sale is related to the divorce
+```
 
 </MultipleChoice>
 
@@ -580,6 +750,17 @@ Kai owns 80% of the stock of Panda Industries Inc. and 70% of the stock of Polar
   > Panda and Polar are both controlled by Kai, so they are related persons under §1239, and the building is depreciable in Polar's hands. All of the gain is ordinary.
 
 Panda's adjusted basis is \$500,000 - \$200,000 = \$300,000, so its gain is \$350,000. Two entities controlled by the same person are related under §1239, and Kai owns more than 50% of each. Because the building will be depreciable by Polar, the entire gain, including the \$150,000 of appreciation above Panda's cost, is ordinary income. Without §1239, only the \$40,000 §291 amount would be ordinary, and the other \$310,000 would be §1231 gain.
+
+```drawing
+id: FIG-TCP-01099
+# The same sale, to a stranger and to Polar
+text: Bars to compare. To a stranger: $40,000 (ordinary) and $310,000 (Section 1231 gain). To Polar, which Kai also controls: $350,000 (all of it ordinary income).
+stack max=350000 To a stranger
+- dark 40000 $40,000 ;; Ordinary
+- gray 310000 $310,000 ;; Section 1231 gain
+stack max=350000 To Polar, which Kai also controls
+- green 350000 $350,000 ;; All of it ordinary income
+```
 
 </MultipleChoice>
 
@@ -645,6 +826,23 @@ Priya owns 20% of the stock of Grizzly Inc. Kendall, her unrelated partner in Ko
   > This ignores the partner rule for §267. Priya owns stock directly, so she is treated as owning the stock of her partner, 55% in all.
 
 For §267, an individual who owns stock directly is treated as owning the stock owned by his or her partners, so Priya owns 20% + 35% = 55% of Grizzly, and her \$30,000 loss on the land is disallowed. Section 1239 measures control with the §267(c) rules other than the partner rule, so Priya owns only 20%, Grizzly is not her controlled entity, and §1239 does not apply. Her \$100,000 gain on the building has no §1250 recapture, so it is §1231 gain, of which \$60,000 is unrecaptured §1250 gain.
+
+```drawing
+id: FIG-TCP-01100
+# A partner's stock counts for one rule and not the other
+text: A table. Priya, Section 267: 20%; Section 1239: 20%. Kendall, her partner, Section 267: 35%; Section 1239: Not counted. Priya's total, Section 267: 55%; Section 1239: 20%. Related?, Section 267: Yes; Section 1239: No.
+table Who owns Grizzly | Section 267 | Section 1239
+- Priya | 20% | 20%
+- Kendall, her partner | 35% | Not counted
+- (total) Priya's total | 55% | 20%
+- Related? | Yes | No
+[phone]
+table Section | 267 | 1239
+- Priya | 20% | 20%
+- Her partner | 35% | 0%
+- (total) Total | 55% | 20%
+- Related? | Yes | No
+```
 
 </MultipleChoice>
 
@@ -779,6 +977,17 @@ On January 1, 2027, Grizzly Inc. makes a \$150,000 interest-free demand loan to 
 
 The forgone interest on a demand loan is computed at the short-term AFR: \$150,000 × 4% = \$6,000. Because the loan is compensation-related, Grizzly is treated as paying Casey \$6,000 of compensation, which it deducts, and Casey as paying it back as interest, which is income to Grizzly, so Grizzly's taxable income does not change. Casey reports \$6,000 of compensation, and because the loan paid for a personal car, the \$6,000 of interest is nondeductible personal interest. (The deduction for car loan interest covers only new cars.)
 
+```drawing
+id: FIG-TCP-01101
+# The same $6,000 goes to Casey and comes back
+text: A table. As pay, Grizzly: ($6,000); Casey: $6,000. Back as interest, Grizzly: 6,000; Casey: 0. Taxable income, Grizzly: $0; Casey: $6,000. Casey's interest is personal, so it is not deductible.
+table | Grizzly | Casey
+- As pay | ($6,000) | $6,000
+- Back as interest | 6,000 | 0
+- (total) Taxable income | $0 | $6,000
+small Casey's interest is personal, so it is not deductible.
+```
+
 </MultipleChoice>
 
 #### Term Loans to Shareholders {/* #term-loans-to-shareholders */}
@@ -817,6 +1026,15 @@ What amount of dividend income does Harper report for 2027 because of the loan?
 
 A 3-year term loan takes the short-term AFR. The \$300,000 payment due in 3 years has a present value of \$300,000 × 0.888996 = \$266,699, so on January 1, 2027, Kodiak is treated as transferring \$300,000 - \$266,699 = \$33,301 to Harper, a dividend because she is a shareholder and Kodiak has ample E&P. The same \$33,301 is original issue discount, which Kodiak reports as interest income over the 3 years, starting with \$266,699 × 4% = \$10,668 in 2027.
 
+```drawing
+id: FIG-TCP-01102
+# What the loan is worth, and what Harper is given
+text: A bar. The $300,000 that Kodiak lends: $266,699 (present value of the repayment) and $33,301 (dividend).
+stack max=300000 The $300,000 that Kodiak lends
+- gray 266699 $266,699 ;; Present value of the repayment
+- green 33301 $33,301 ;; Dividend
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00801">
@@ -833,6 +1051,26 @@ On January 1, 2027, Polar Inc. lends \$400,000 to Kai, who owns 90% of its stock
   > This reports the whole discount in the year of the loan. Kai's deemed distribution comes up front, but Polar's interest income accrues over the term.
 
 The payment's present value is \$400,000 × 0.863838 = \$345,535, so the loan carries \$54,465 of original issue discount, which Kai is treated as receiving as a distribution on January 1, 2027. Polar reports the discount as interest income as it accrues at the 5% AFR on the growing balance: \$345,535 × 5% = \$17,277 in 2027, \$18,141 in 2028, and the remaining \$19,047 in 2029.
+
+```drawing
+id: FIG-TCP-01103
+# The discount turns into interest a year at a time
+text: A running total: Present value, $345,535; 2027, plus $17,277; 2028, plus $18,141; 2029, plus $19,047; repaid, $400,000.
+bridge h=360 min=320000 $
+- (start) Present // value | 345535
+- 2027 | +17277
+- 2028 | +18141
+- 2029 | +19047
+- (total) Repaid | 400000
+small The columns start at $320,000.
+[phone]
+table | Amount
+- Present value | $345,535
+- 2027 | 17,277
+- 2028 | 18,141
+- 2029 | 19,047
+- (total) Repaid | $400,000
+```
 
 </MultipleChoice>
 
@@ -879,6 +1117,18 @@ On January 1, 2027, Pat lends \$90,000 to Pat's daughter, Jamie, as a demand loa
 
 Forgone interest is \$90,000 × (5% - 1%) = \$3,600. Because this gift loan between individuals is more than \$10,000 but not more than \$100,000, the interest imputed for income tax is limited to Jamie's net investment income of \$1,800, which is more than \$1,000, so the limit does not reduce it to zero. Jamie is treated as paying Pat \$1,800 of interest, and Pat's interest income is \$900 + \$1,800 = \$2,700. The limit applies only for income tax: for gift tax, Pat is treated as giving Jamie the full \$3,600 of forgone interest.
 
+```drawing
+id: FIG-TCP-01104
+# Jamie's small investment income limits Pat's interest
+text: Bars to compare. Forgone interest: $3,600, all of it a gift: $1,800 (imputed: Jamie's net investment income) and $1,800 (over the limit). Pat's interest income: $2,700: $900 (paid) and $1,800 (imputed).
+stack max=3600 Forgone interest: $3,600, all of it a gift
+- green 1800 $1,800 ;; Imputed: Jamie's net investment income
+- (hatch) 1800 $1,800 ;; Over the limit
+stack max=3600 Pat's interest income: $2,700
+- gray 900 $900 ;; Paid
+- green 1800 $1,800 ;; Imputed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00803">
@@ -895,6 +1145,17 @@ On January 1, 2027, Morgan makes a \$9,000 interest-free demand loan to his son,
   > This imputes Casey's net investment income. For a gift loan of \$100,000 or less, net investment income only caps the imputed interest, and the \$450 of forgone interest is below the cap.
 
 The \$10,000 de minimis exception for gift loans between individuals does not apply, because Casey used the loan to buy income-producing assets. The loan is not over \$100,000, so the imputed interest is limited to Casey's net investment income, \$1,500, which is more than \$1,000. The forgone interest is \$9,000 × 5% = \$450, below that limit, so Morgan is treated as giving Casey \$450, which Casey pays back as interest, and Morgan reports \$450 of interest income.
+
+```drawing
+id: FIG-TCP-01105
+# A $9,000 loan is small, but it bought stock
+text: Questions in order. Is the loan $10,000 or less? If no: Interest is imputed. Did it buy property that earns income? If no: No interest is imputed. Is Casey's $1,500 less than the $450? (His net investment income). If yes: Limited to that income. At the end: Morgan reports all $450.
+fork
+- Is the loan $10,000 or less? | No > Interest is imputed
+- Did it buy property that earns income? | No > No interest is imputed
+- Is Casey's $1,500 less than the $450? ;; His net investment income | Yes > Limited to that income
+- (end) Morgan reports all $450
+```
 
 </MultipleChoice>
 
@@ -957,6 +1218,16 @@ What amount of gain does Morgan realize on the sale?
   > This uses the stated price. Because the note carries no interest and the price exceeds \$250,000, §1274 recasts part of the price as interest.
 
 The note's term is 3 years, so the short-term AFR applies. Its present value is \$400,000 × 0.888996 = \$355,598, which becomes the selling price, so Morgan realizes a \$205,598 capital gain. The other \$44,402 is original issue discount: interest income to Morgan and an interest deduction for Bear Co. as it accrues over the 3 years. Bear Co.'s basis in the land is \$355,598.
+
+```drawing
+id: FIG-TCP-01106
+# Part of Bear's $400,000 is really interest
+text: A bar. The $400,000 payment in 2029: $150,000 (basis), $205,598 (gain on the land) and $44,402 (interest).
+stack max=400000 The $400,000 payment in 2029
+- gray 150000 $150,000 ;; Basis
+- green 205598 $205,598 ;; Gain on the land
+- dark 44402 $44,402 ;; Interest
+```
 
 </MultipleChoice>
 
@@ -1036,6 +1307,18 @@ Harper sells a rental house (adjusted basis \$140,000, FMV \$400,000) to her dau
 
 A sale to a family member for less than fair market value is part sale and part gift. Harper compares the \$180,000 price with her entire \$140,000 basis, so her gain is \$40,000, and the other \$220,000 of value is a gift to Reese. Allocating basis in proportion to the price, \$140,000 × \$180,000 ÷ \$400,000 = \$63,000, which would make the gain \$117,000, is the rule only for bargain sales to charities. Reese's basis is the \$180,000 she paid, the greater of the price or Harper's basis.
 
+```drawing
+id: FIG-TCP-01107
+# Harper uses her whole basis against the price
+text: Bars to compare. The house, worth $400,000: $180,000 (sold to Reese) and $220,000 (given to Reese). The $180,000 price: $140,000 (basis) and $40,000 (gain).
+stack max=400000 The house, worth $400,000
+- gray 180000 $180,000 ;; Sold to Reese
+- (hatch) 220000 $220,000 ;; Given to Reese
+stack max=400000 The $180,000 price
+- gray 140000 $140,000 ;; Basis
+- green 40000 $40,000 ;; Gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00808">
@@ -1107,6 +1390,21 @@ Drew, a cash-method taxpayer, owns 30% of the stock of Polar Inc., an accrual-me
   > This counts only Drew's direct 30%. He is also treated as owning 60% of Kodiak's 40%, which alone brings him to 54%, so the matching rule applies.
 
 Drew owns 30% of Polar directly and 60% × 40% = 24% through Kodiak Partners, or 54%, so he and Polar are related under §267(b). (Because Drew owns Polar stock himself, the partner rule also gives him the other 16% of Polar that his partners own through Kodiak, but 54% is already more than 50%.) Under the matching rule, an accrual-method payer cannot deduct an amount owed to a related cash-method payee until the payee includes it in income. Drew reports \$12,000 of interest in 2027 and \$8,000 in 2028, so Polar deducts nothing for 2026, \$12,000 for 2027, and \$8,000 for 2028.
+
+```drawing
+id: FIG-TCP-01108
+# Polar deducts interest only as Drew receives it
+text: A timeline. A period: Owed: $20,000. A period: Deducted: $12,000. A period: Deducted: $8,000. January 10, 2027: Pays $12,000. January 10, 2028: Pays $8,000.
+timeline pad=0 0..3
+- year gray 0..1 2026
+- year gray 1..2 2027
+- year gray 2..3 2028
+- span gray 0..1 Owed: $20,000
+- span green 1..2 Deducted: $12,000
+- span green 2..3 Deducted: $8,000
+- 1 w=340 January 10, 2027 ;; Pays $12,000
+- 2 w=340 January 10, 2028 ;; Pays $8,000
+```
 
 </MultipleChoice>
 
@@ -1226,6 +1524,18 @@ On January 1, 2027, Drew sells investment land with an adjusted basis of \$400,0
   > This measures the loss correctly but lets Drew deduct it. A loss on a sale to a corporation the seller owns more than 50% of is disallowed under §267.
 
 The note's present value is \$420,000 × 0.888996 = \$373,378, which becomes the selling price; the other \$46,622 is original issue discount, interest income to Drew and interest expense to Grizzly as it accrues. Drew's amount realized of \$373,378 is less than his \$400,000 basis, so he has a \$26,622 loss, which is disallowed because he owns all of Grizzly. Grizzly's basis is its \$373,378 cost, and if it later sells the land at a gain, Drew's disallowed loss can reduce that gain.
+
+```drawing
+id: FIG-TCP-01109
+# The interest in the note turns a gain into a loss
+text: A timeline. $373,378: Value of the note. $400,000: Drew's basis. $420,000: Amount of the note. A period: $26,622 loss: disallowed. A period: Not a gain.
+timeline 365..430
+- 373.378 w=420 $373,378 ;; Value of the note
+- 400 w=420 $400,000 ;; Drew's basis
+- 420 w=420 $420,000 ;; Amount of the note
+- span green 373.378..400 $26,622 loss: disallowed
+- span gray 400..420 Not a gain
+```
 
 </MultipleChoice>
 

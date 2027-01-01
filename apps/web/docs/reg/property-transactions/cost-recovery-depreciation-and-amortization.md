@@ -57,6 +57,16 @@ Panda Industries buys a strip shopping center to lease to retail tenants. The pr
 
 MACRS assigns each asset a recovery period by its class. A building leased to businesses, such as a store, is nonresidential real property with a 39-year recovery period; only residential rental property uses 27.5 years. Land improvements such as parking lots, curbs, sidewalks, and fences are 15-year property. The \$400,000 allocated to the land is never depreciable, and the office furniture is 7-year property.
 
+```drawing
+id: FIG-REG-00900
+# One price, and each part on its own clock
+text: A bar. The shopping center: $2,100,000: $400,000 (land: never), $1,500,000 (store building: 39 years) and $200,000 (parking lot: 15 years).
+stack max=2100000 The shopping center: $2,100,000
+- gray 400000 $400,000 ;; Land: never
+- dark 1500000 $1,500,000 ;; Store building: 39 years
+- green 200000 $200,000 ;; Parking lot: 15 years
+```
+
 </MultipleChoice>
 
 #### Residential or Nonresidential: The 80% Test {/* #residential-or-nonresidential-the-80-test */}
@@ -98,6 +108,24 @@ Kodiak Corp. owns four buildings that it rents out. The rent described for each 
   > Rent from dwelling units is at least 80% of the building's gross rental income, so the entire building, including the shop's space, is residential rental property.
 
 A building is residential rental property, with a 27.5-year recovery period, only if 80% or more of its gross rental income for the year comes from dwelling units. The building is classified as a whole, not split into residential and nonresidential parts. Floor space does not matter, and units in a motel or hotel that rents more than half of its units on a transient basis are not dwelling units. Only the building whose apartments earn 85% of the rent passes the test; the other three are 39-year nonresidential real property.
+
+```drawing
+id: FIG-REG-00901
+# Count the apartments' share of the rent, not of the space
+text: Bars to compare. Apartments and a shop: 85% of the rent (27.5 years) and 80%. Apartments and stores: 75% of the rent (39 years) and 80%. Apartments: 90% of the space: 70% of the rent (39 years) and 80%.
+stack max=100 Apartments and a shop
+- green 85 85% of the rent ;; 27.5 years
+- (hatch) 15
+- (mark) 80 80%
+stack max=100 Apartments and stores
+- gray 75 75% of the rent ;; 39 years
+- (hatch) 25
+- (mark) 80 80%
+stack max=100 Apartments: 90% of the space
+- gray 70 70% of the rent ;; 39 years
+- (hatch) 30
+- (mark) 80 80%
+```
 
 </MultipleChoice>
 
@@ -164,6 +192,18 @@ In 2025, Polar Co. placed in service \$245,000 of new 7-year equipment, its only
 
 Under 200% declining balance, each year's deduction is the rate (2 ÷ 7 for 7-year property) times the basis not yet recovered at the start of the year. Polar recovered \$245,000 × 2/7 × 1/2 = \$35,000 in 2025, leaving \$210,000, so its 2026 deduction is \$210,000 × 2/7 = \$60,000. Straight-line over the 6.5 years left would give only about \$32,300, so declining balance continues. The result matches the IRS table's second-year rate for 7-year property, 24.49% of \$245,000. The land is not depreciable.
 
+```drawing
+id: FIG-REG-00902
+# The 2026 rate works on what 2025 left
+text: Bars to compare. 2025: half a year at 2/7 of $245,000: $35,000 and $210,000 (left). 2026: a full year at 2/7 of $210,000: $60,000 and $150,000 (left).
+stack max=245000 2025: half a year at 2/7 of $245,000
+- gray 35000 $35,000
+- (hatch) 210000 $210,000 ;; Left
+stack max=245000 2026: a full year at 2/7 of $210,000
+- green 60000 $60,000
+- (hatch) 150000 $150,000 ;; Left
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00318">
@@ -188,6 +228,23 @@ What is Kodiak's depreciation deduction for the equipment for 2027?
   > This uses the second-year rate. The equipment's recovery years are 2025, 2026, and 2027, so 2027 is the third.
 
 The table rates apply to the unadjusted basis: cost less any Section 179 deduction and bonus depreciation, but not less earlier MACRS depreciation. Kodiak's unadjusted basis is \$150,000 - \$50,000 = \$100,000. Its recovery years are 2025 (20%, or \$20,000), 2026 (32%, or \$32,000), and 2027 (19.20%), so the 2027 deduction is \$100,000 × 19.20% = \$19,200. Computed directly, the same amount is 40% of the \$48,000 not yet recovered at the start of 2027.
+
+```drawing
+id: FIG-REG-00903
+# Table rates always apply to the same $100,000
+text: A table. 2025, Rate: 20.00%; Applies to: $100,000; Deduction: $20,000. 2026, Rate: 32.00%; Applies to: 100,000; Deduction: 32,000. 2027, Rate: 19.20%; Applies to: 100,000; Deduction: $19,200. $150,000 - $50,000 of Section 179 = $100,000.
+table Year | Rate | Applies to | Deduction
+- 2025 | 20.00% | $100,000 | $20,000
+- 2026 | 32.00% | 100,000 | 32,000
+- 2027 | 19.20% | 100,000 | __$19,200__
+small $150,000 - $50,000 of Section 179 = $100,000
+[phone]
+table Year | Rate | Deduction
+- 2025 | 20.00% | $20,000
+- 2026 | 32.00% | 32,000
+- 2027 | 19.20% | __$19,200__
+small All three apply to $150,000 - $50,000 = $100,000.
+```
 
 </MultipleChoice>
 
@@ -219,6 +276,17 @@ In May 2026, Bear Co., a calendar-year C corporation, buys new office furniture 
   > This is the bonus depreciation claimed on the return. E&P is computed with ADS straight-line depreciation, not the faster recovery used for taxable income.
 
 ADS uses the straight-line method over longer recovery periods, and it is the system used to compute earnings and profits. Office furniture has a 10-year ADS recovery period, so a full year's E&P depreciation is \$100,000 ÷ 10 = \$10,000, and the half-year convention allows \$5,000 for 2026. The other \$95,000 of the furniture's cost is recovered in E&P over the following years.
+
+```drawing
+id: FIG-REG-00904
+# E&P takes the slow road
+text: Bars to compare. On the tax return: $100,000 (bonus depreciation). In E&P: $5,000 (half a year of ADS).
+stack max=100000 On the tax return
+- gray 100000 $100,000 ;; Bonus depreciation
+stack max=100000 In E&P
+- green 5000 $5,000 ;; Half a year of ADS
+- (hatch) 95000
+```
 
 </MultipleChoice>
 
@@ -318,6 +386,17 @@ In May 2026, Kodiak Corp. buys two identical machines for \$120,000 each, its on
 
 Bonus depreciation is automatic for eligible property, and Kodiak has not elected out, so it deducts all \$120,000 of the Texas machine. The machine in Canada is used mainly outside the United States, so ADS is required and bonus depreciation is not allowed. ADS is straight-line over the 6-year period: \$120,000 ÷ 6 = \$20,000 a year, and the half-year convention allows \$10,000 for 2026. The total is \$120,000 + \$10,000 = \$130,000.
 
+```drawing
+id: FIG-REG-00905
+# The same machine, on two sides of the border
+text: Bars to compare. In Texas: $120,000 (bonus depreciation). In Canada: $10,000 (half a year of ADS).
+stack max=120000 In Texas
+- green 120000 $120,000 ;; Bonus depreciation
+stack max=120000 In Canada
+- green 10000 $10,000 ;; Half a year of ADS
+- (hatch) 110000
+```
+
 </MultipleChoice>
 
 ---
@@ -387,6 +466,21 @@ What is Polar's total 2026 deduction for the equipment?
 
 The mid-quarter convention applies only if more than 40% of the year's depreciable basis was placed in service in the fourth quarter, and amounts expensed under Section 179 are left out of that test. After the election, the November equipment has \$60,000 of basis left, which is \$60,000 ÷ \$160,000 = 37.5% of the total, not more than 40%. The half-year convention therefore applies to both pieces: \$160,000 × 20% = \$32,000 of MACRS, plus the \$60,000 Section 179 deduction, for a total of \$92,000. Choosing the fourth-quarter asset for the election is what kept Polar out of the mid-quarter convention.
 
+```drawing
+id: FIG-REG-00906
+# The election pulls November under 40%
+text: Bars to compare. Before: $120,000 (november: 54.5%), $100,000 (February) and 40%. After: $60,000 (november: 37.5%), $100,000 (February), $60,000 (Section 179) and 40%.
+stack max=220000 Before
+- green 120000 $120,000 ;; November: 54.5%
+- gray 100000 $100,000 ;; February
+- (mark) 88000 40%
+stack max=220000 After
+- green 60000 $60,000 ;; November: 37.5%
+- gray 100000 $100,000 ;; February
+- (hatch) 60000 $60,000 ;; Section 179
+- (mark) 64000 40%
+```
+
 </MultipleChoice>
 
 #### The Date That Counts {/* #the-date-that-counts */}
@@ -413,6 +507,17 @@ Polar Co., a calendar-year company, pays for a new machine on June 15, 2026, and
   > This waits for the first actual use. A machine that is ready and available is in service even if it stands idle for a while.
 
 Property is placed in service when it is ready and available for its intended use, not when it is ordered, paid for, or delivered, and not when it is first used. Polar's machine met that test on November 10, 2026, once it had been installed and tested. Its depreciation therefore starts in 2026, and its cost counts as fourth-quarter property when Polar tests whether more than 40% of the year's property was placed in service in the last quarter.
+
+```drawing
+id: FIG-REG-00907
+# Ready for use is the date that counts
+text: A timeline. June 15: Paid for. September 28: Delivered. November 10: Installed, tested, ready. January 8: First used.
+timeline 5.5..12.5
+- 5.5 w=330 June 15 ;; Paid for
+- 8.9 w=330 September 28 ;; Delivered
+- 10.3 ^ w=400 __November 10__ ;; Installed, tested, ready
+- 12.25 w=330 January 8 ;; First used
+```
 
 </MultipleChoice>
 
@@ -497,6 +602,18 @@ Grizzly makes no Section 179 election. In the 40% test for the mid-quarter conve
 
 The 40% test compares the basis placed in service in the last quarter with the basis placed in service during the whole year. It leaves out 27.5- and 39-year real property, which removes the office building, and property bought and sold in the same year, which removes the forklift. That leaves \$70,000 + \$40,000 + \$90,000 = \$200,000, and \$90,000 ÷ \$200,000 = 45%. This is more than 40%, so the mid-quarter convention applies to the machinery, the computers, and the furniture.
 
+```drawing
+id: FIG-REG-00908
+# Two purchases never enter the 40% test
+text: A bar. The test: $90,000 (december: 45%), $40,000 (august), $70,000 (february) and 40%. Left out: the office building, and the forklift sold in the same year.
+stack max=200000 The test
+- green 90000 $90,000 ;; December: 45%
+- gray 40000 $40,000 ;; August
+- gray 70000 $70,000 ;; February
+- (mark) 80000 40%
+small Left out: the office building, and the forklift sold in the same year.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01422">
@@ -523,6 +640,20 @@ What is Polar's depreciation deduction for that tax year?
   > May falls in the last quarter of Polar's tax year, with 45% of the property. The deduction is \$110,000 × 35% + \$90,000 × 5%.
 
 The last quarter is the last three months of the tax year, not of the calendar year. For a year that ends on June 30, that is April through June, so \$90,000 ÷ \$200,000 = 45% of the property was placed in service in the last quarter, and the mid-quarter convention applies to all of it. August is in the first quarter: \$110,000 × 35% = \$38,500. May is in the fourth: \$90,000 × 5% = \$4,500. The total is \$43,000, which is more than the \$40,000 that the half-year convention would give, because so much of the property came in the first quarter.
+
+```drawing
+id: FIG-REG-00909
+# The last quarter is the tax year's own
+text: A timeline. August: $110,000 at 35%. May: $90,000 at 5%. $38,500 + $4,500 = $43,000.
+timeline 0..12 pad=0
+- year gray 0..3 First quarter
+- year gray 3..6 Second
+- year gray 6..9 Third
+- year green 9..12 Last quarter
+- 1.5 w=400 August ;; $110,000 at 35%
+- 10.5 w=400 May ;; $90,000 at 5%
+small $38,500 + $4,500 = $43,000
+```
 
 </MultipleChoice>
 
@@ -583,6 +714,23 @@ Bear Co., a calendar-year company, places in service \$120,000 of equipment in M
 
 Cost expensed under Section 179 comes off before the 40% test, from the last quarter and from the year's total alike. With \$50,000 of the December equipment expensed, the last quarter has \$130,000 - \$50,000 = \$80,000, and the year has \$250,000 - \$50,000 = \$200,000. The share is exactly 40%. The mid-quarter convention applies only when the share is more than 40%, so the half-year convention applies. Any smaller amount leaves the share above 40%.
 
+```drawing
+id: FIG-REG-00910
+# Each dollar expensed brings December's share down
+text: A line of December's share of the year's property, by the cost expensed under Section 179. It is 52% with nothing expensed, exactly 40% at $50,000, where the half-year convention applies, and zero at $130,000.
+chart h=440 x=0..130 y=0..60:20 % xt="0 $0, 50 $50 thousand, 130 $130 thousand" left=110 right=110
+- hline gray 40
+- line green 0,52 10,50 20,47.8 30,45.5 40,42.9 50,40 60,36.8 70,33.3 80,29.4 90,25 100,20 110,14.3 120,7.7 130,0
+- dot dark 50,40 at=56,49 ;; Exactly 40%: half-year
+small December's share, by the cost expensed under Section 179
+[phone]
+chart h=440 x=0..130 y=0..60:20 % xt="0 $0, 50 $50, 130 $130 thousand" left=110 right=60
+- hline gray 40
+- line green 0,52 10,50 20,47.8 30,45.5 40,42.9 50,40 60,36.8 70,33.3 80,29.4 90,25 100,20 110,14.3 120,7.7 130,0
+- dot dark 50,40 at=56,49 ;; Exactly 40%
+small December's share, by the cost expensed under Section 179
+```
+
 </MultipleChoice>
 
 #### Later Years, and a Sale {/* #later-years-and-a-sale */}
@@ -617,6 +765,18 @@ In November 2026, Grizzly Inc., a calendar-year company, placed in service \$200
 
 All of Grizzly's 2026 property was placed in service in the last quarter, so the mid-quarter convention applied, and the equipment got 1.5 months of depreciation: \$200,000 × 40% × 1.5/12 = \$10,000. The basis left is \$190,000, and the second year gets the full 40% rate: \$76,000. An asset keeps its convention for its whole life, so the 2027 purchase in March, which falls under the half-year convention, changes nothing for the 2026 equipment.
 
+```drawing
+id: FIG-REG-00911
+# A short first year leaves more for the second
+text: Bars to compare. 2026: $200,000, for 1.5 months: $10,000. 2027: $190,000, for a full year: $76,000 (40%).
+stack max=200000 2026: $200,000, for 1.5 months
+- gray 10000 $10,000
+- (hatch) 190000
+stack max=200000 2027: $190,000, for a full year
+- green 76000 $76,000 ;; 40%
+- (hatch) 114000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01425">
@@ -633,6 +793,16 @@ In May 2026, Kodiak Corp., a calendar-year company, placed in service \$60,000 o
   > A full third year is \$60,000 × 18% = \$10,800. The sale counts as made in the middle of August, after 7.5 months: \$10,800 × 7.5/12.
 
 An asset under the mid-quarter convention is treated as sold in the middle of the quarter in which it is sold. August is in the third quarter, whose middle is the middle of August, so the equipment gets 7.5 months of 2028. A full year at the third-year rate is \$60,000 × 18% = \$10,800, and \$10,800 × 7.5/12 = \$6,750. The sale price matters for the gain or loss on the sale, not for depreciation.
+
+```drawing
+id: FIG-REG-00912
+# The year stops in the middle of August's quarter
+text: A timeline. Mid-August: Middle of the third quarter. A period: 7.5 months: $6,750.
+timeline 0..12 pad=0
+- 7.5 w=420 Mid-August ;; Middle of the third quarter
+- span green 0..7.5 7.5 months: $6,750
+- year gray 0..12 2028: $10,800 for a full year
+```
 
 </MultipleChoice>
 
@@ -663,6 +833,20 @@ In 2026, Panda Industries, a calendar-year company, places in service \$240,000 
   > The furniture is 52% of the year's property, so the equipment gets the first-quarter rate: \$240,000 × 35% = \$84,000, plus \$260,000 of bonus depreciation.
 
 Cost expensed under Section 179 is left out of the 40% test, but cost deducted as bonus depreciation stays in it. The last quarter therefore holds \$260,000 of the year's \$500,000, or 52%, and the mid-quarter convention applies to all of the property. It changes nothing for the furniture, which has no basis left after 100% bonus depreciation. The equipment gets the first-quarter rate: \$240,000 × 35% = \$84,000. The total is \$260,000 + \$84,000 = \$344,000.
+
+```drawing
+id: FIG-REG-00913
+# Bonus depreciation stays in the 40% test
+text: Bars to compare. In the test: $260,000 (December furniture: 52%), $240,000 (March equipment) and 40%. Deducted in 2026: $344,000: $260,000 (all of it, as bonus), $84,000 (35%) and $156,000 (later years).
+stack max=500000 In the test
+- green 260000 $260,000 ;; December furniture: 52%
+- gray 240000 $240,000 ;; March equipment
+- (mark) 200000 40%
+stack max=500000 Deducted in 2026: $344,000
+- green 260000 $260,000 ;; All of it, as bonus
+- gray 84000 $84,000 ;; 35%
+- (hatch) 156000 $156,000 ;; Later years
+```
 
 </MultipleChoice>
 
@@ -699,6 +883,16 @@ On August 20, 2026, Panda Industries buys an office building for \$1,170,000 and
   > This applies the half-year convention, which does not apply to 27.5- and 39-year real property. A nonresidential building uses the mid-month convention.
 
 An office building is 39-year nonresidential real property, depreciated straight-line under the mid-month convention. Only the building is depreciable: \$1,170,000 - \$195,000 = \$975,000, so a full year's depreciation is \$975,000 ÷ 39 = \$25,000. Placed in service in August, the building gets half of August plus September through December, or 4.5 months: \$25,000 × 4.5/12 = \$9,375. The furniture is 7-year personal property with its own convention and does not affect the building's deduction.
+
+```drawing
+id: FIG-REG-00914
+# August 20 counts as the middle of August
+text: A timeline. Mid-August: Any day in August. A period: 4.5 months: $9,375.
+timeline 0..12 pad=0
+- 7.5 w=420 Mid-August ;; Any day in August
+- span green 7.5..12 4.5 months: $9,375
+- year gray 0..12 2026: $25,000 for a full year
+```
 
 </MultipleChoice>
 
@@ -747,6 +941,16 @@ On December 10, 2024, Kodiak Corp. signed a written binding contract to buy a ne
   > The permanent 100% rate is only for property acquired after January 19, 2025. Kodiak's binding contract dates the acquisition to December 2024.
 
 Property is treated as acquired before January 20, 2025, if a written binding contract for it was entered into before that date, even if it is delivered and placed in service later. Such property stays on the old phase-down schedule: 20% bonus depreciation for property placed in service in 2026. Kodiak deducts \$20,000 of bonus depreciation and then MACRS on the remaining \$80,000 at 14.29%, or \$11,432, for a total of \$31,432. Had Kodiak signed the contract after January 19, 2025, it could have deducted the full \$100,000.
+
+```drawing
+id: FIG-REG-00915
+# The 2024 contract keeps the old 20% rate
+text: A bar. The machine: $100,000: $20,000 (bonus, 20%), $11,432 (MACRS) and $68,568 (later years).
+stack max=100000 The machine: $100,000
+- green 20000 $20,000 ;; Bonus, 20%
+- gray 11432 $11,432 ;; MACRS
+- (hatch) 68568 $68,568 ;; Later years
+```
 
 </MultipleChoice>
 
@@ -821,6 +1025,17 @@ In 2026, Grizzly Corp. begins constructing four new nonresidential facilities in
 
 OBBBA created a separate, elective 100% special depreciation allowance for qualified production property: the portion of generally new U.S. nonresidential real property used as an integral part of manufacturing, production, or refining, when construction begins after January 19, 2025 and before 2029 and the building is placed in service before 2031. The factory assembly floor qualifies. Offices, administrative space, and retail food and beverage facilities such as restaurants, retail bakeries, and grocery stores are excluded.
 
+```drawing
+id: FIG-REG-00916
+# The floor qualifies for what is done on it
+text: Questions in order. Is it used directly in manufacturing or production? If no: Offices: no. Does it prepare food for retail sale? If yes: Restaurant, grocery store: no. Does construction begin before 2029, and service before 2031? If no: Too late. At the end: The assembly floor qualifies.
+fork
+- Is it used directly in manufacturing // or production? | No > Offices: no
+- Does it prepare food for retail sale? | Yes > Restaurant, grocery store: no
+- Does construction begin before 2029, // and service before 2031? | No > Too late
+- (end) The assembly floor qualifies
+```
+
 </MultipleChoice>
 
 ---
@@ -878,6 +1093,23 @@ Polar's taxable income from its business is well above \$1,000,000. What is the 
 
 Section 179 property includes tangible personal property used more than 50% in an active business, off-the-shelf software, qualified improvement property, and roofs, HVAC, fire protection and alarm, and security systems for nonresidential buildings. The furniture (\$80,000) and the rooftop HVAC unit (\$90,000) qualify, for \$170,000, well within the dollar limit and Polar's business income. The warehouse is 39-year real property, and the parking lot is a land improvement; neither is on the list, although the parking lot can take bonus depreciation instead.
 
+```drawing
+id: FIG-REG-00917
+# Each rule has its own list
+text: A table. Furniture, $80,000, Section 179: Yes; Bonus: Yes. Rooftop HVAC unit, $90,000, Section 179: Yes; Bonus: No. Parking lot, $50,000, Section 179: No; Bonus: Yes. Warehouse, $1,500,000, Section 179: No; Bonus: No.
+table Asset | Section 179 | Bonus
+- Furniture, $80,000 | __Yes__ | Yes
+- Rooftop HVAC unit, $90,000 | __Yes__ | No
+- Parking lot, $50,000 | No | Yes
+- Warehouse, $1,500,000 | No | No
+[phone]
+table Asset | Sec. 179 | Bonus
+- Furniture | __Yes__ | Yes
+- HVAC unit | __Yes__ | No
+- Parking lot | No | Yes
+- Warehouse | No | No
+```
+
 </MultipleChoice>
 
 ### The Limits {/* #the-limits */}
@@ -924,6 +1156,18 @@ In 2027, Polar Co., a C corporation, places in service \$4,300,000 of new Sectio
 
 Section 179 applies two limits in turn. The dollar limit comes first: \$4,300,000 of property exceeds the \$4,230,000 threshold by \$70,000, so the limit is \$2,640,000 - \$70,000 = \$2,570,000. Then the business income limit: the deduction cannot exceed the \$2,000,000 of taxable income from Polar's active business. Polar deducts \$2,000,000, and the other \$570,000 it elected carries forward indefinitely. Unlike bonus depreciation, Section 179 can never create a loss.
 
+```drawing
+id: FIG-REG-00918
+# The lower limit wins, and the rest waits
+text: Bars to compare. Dollar limit for 2027: $2,640,000: $2,570,000 (elected) and $70,000 (over the threshold). Business income: $2,000,000: $2,000,000 (deducted) and $570,000 (carried forward).
+stack max=2640000 Dollar limit for 2027: $2,640,000
+- gray 2570000 $2,570,000 ;; Elected
+- (hatch) 70000 $70,000 ;; Over the threshold
+stack max=2640000 Business income: $2,000,000
+- green 2000000 $2,000,000 ;; Deducted
+- (hatch) 570000 $570,000 ;; Carried forward
+```
+
 </MultipleChoice>
 
 #### Wages and the Business Income Limit {/* #wages-and-the-business-income-limit */}
@@ -948,6 +1192,18 @@ In 2026, Ray, who is single, earns \$35,000 of wages from Grizzly Inc., \$8,000 
   > This is the amount Ray elected. Section 179 also cannot exceed his business income, \$75,000, and the excess carries forward.
 
 The Section 179 deduction cannot exceed the taxpayer's taxable income from the active conduct of trades or businesses, figured before the deduction. For an individual, that includes net income from businesses the individual actively conducts and wages earned as an employee, but not investment income. Ray's limit is \$40,000 + \$35,000 = \$75,000, so he deducts \$75,000 for 2026 and carries the other \$45,000 forward indefinitely.
+
+```drawing
+id: FIG-REG-00919
+# His wages count, and his interest does not
+text: Bars to compare. Ray's equipment: $120,000: $120,000. Income that counts: $75,000: $40,000 (repair business), $35,000 (wages) and $45,000 (carried forward).
+stack max=120000 Ray's equipment: $120,000
+- gray 120000 $120,000
+stack max=120000 Income that counts: $75,000
+- green 40000 $40,000 ;; Repair business
+- green 35000 $35,000 ;; Wages
+- (hatch) 45000 $45,000 ;; Carried forward
+```
 
 </MultipleChoice>
 
@@ -993,6 +1249,23 @@ In May 2026, Kodiak Corp. places in service new machinery costing \$300,000, its
   > Section 179 expenses \$100,000, bonus depreciation is zero because Kodiak elected out, and MACRS on the remaining \$200,000 is \$200,000 × 14.29% = \$28,580.
 
 The provisions apply in order: Section 179 first (\$100,000), then bonus depreciation on the remaining basis (none, because Kodiak elected out for the class), then regular MACRS on whatever basis is left (\$200,000 × 14.29% = \$28,580). The first-year deduction is \$100,000 + \$28,580 = \$128,580. Had Kodiak not elected out, 100% bonus depreciation would have deducted the remaining \$200,000, for a total of \$300,000.
+
+```drawing
+id: FIG-REG-00920
+# Each step works on what the one before it left
+text: A table. Section 179, Works on: $300,000; Deducts: $100,000. Bonus, elected out, Works on: 200,000; Deducts: 0. MACRS, 14.29%, Works on: 200,000; Deducts: 28,580. 2026 deduction, Deducts: $128,580.
+table In this order | Works on | Deducts
+- Section 179 | $300,000 | $100,000
+- Bonus, elected out | 200,000 | 0
+- MACRS, 14.29% | 200,000 | 28,580
+- (total) 2026 deduction | | $128,580
+[phone]
+table Step | Works on | Deducts
+- Section 179 | $300,000 | $100,000
+- No bonus | 200,000 | 0
+- MACRS | 200,000 | 28,580
+- (total) 2026 | | $128,580
+```
 
 </MultipleChoice>
 
@@ -1081,6 +1354,17 @@ In March 2026, Dana, a sole proprietor, buys a new passenger automobile for \$60
   > This is 100% bonus depreciation on the business portion, \$60,000 × 70%, without the cap. A passenger automobile's first-year depreciation cannot exceed the cap.
 
 Dana uses the car more than 50% for business, so bonus depreciation is available on the business portion of the cost, \$60,000 × 70% = \$42,000. A passenger automobile's depreciation is also limited by the annual cap, and the cap is multiplied by the business-use percentage: \$20,300 × 70% = \$14,210. Dana deducts the smaller amount, \$14,210, and recovers the rest of the business portion in later years, subject to the caps for those years.
+
+```drawing
+id: FIG-REG-00921
+# The cap shrinks with the business use
+text: Bars to compare. Bonus on the business part: $42,000: $42,000. The $20,300 cap: $14,210 (70%: deducted) and $6,090 (30% personal).
+stack max=42000 Bonus on the business part: $42,000
+- gray 42000 $42,000
+stack max=42000 The $20,300 cap
+- green 14210 $14,210 ;; 70%: deducted
+- (hatch) 6090 $6,090 ;; 30% personal
+```
 
 </MultipleChoice>
 
@@ -1204,6 +1488,17 @@ What is Grizzly's 2026 amortization deduction for Section 197 intangibles?
 
 The Section 197 intangibles are the liquor license, the restaurant's name, the workforce in place, and the goodwill: \$120,000 + \$60,000 + \$45,000 + \$135,000 = \$360,000. Each is amortized straight-line over 15 years, or 180 months, however long it will really last: \$360,000 ÷ 180 = \$2,000 a month. The month of purchase counts in full, although the purchase closed on November 3, so 2026 has two months, or \$4,000. The kitchen equipment is depreciated under MACRS, and the land is not depreciated at all.
 
+```drawing
+id: FIG-REG-00922
+# Three ways out of one purchase price
+text: A bar. The restaurant business: $630,000: $360,000 (intangibles: 180 months), $90,000 (equipment) and $180,000 (land: never). $2,000 a month for November and December is $4,000.
+stack max=630000 The restaurant business: $630,000
+- green 360000 $360,000 ;; Intangibles: 180 months
+- gray 90000 $90,000 ;; Equipment
+- (hatch) 180000 $180,000 ;; Land: never
+small $2,000 a month for November and December is $4,000.
+```
+
 </MultipleChoice>
 
 #### What Section 197 Leaves Out {/* #what-section-197-leaves-out */}
@@ -1236,6 +1531,21 @@ In October 2026, Panda Industries, a calendar-year company, buys a custom invent
 
 Custom software is a Section 197 intangible only when it is acquired as part of a business. Panda bought the program on its own, so it deducts the cost straight-line over 36 months, starting with the month in which the program is placed in service: \$54,000 ÷ 36 = \$1,500 a month. October through December is three months, or \$4,500. The program would also have qualified for bonus depreciation, but Panda elected out. Section 179 was not open to it, because Section 179 covers only off-the-shelf software.
 
+```drawing
+id: FIG-REG-00923
+# How the software was bought sets its period
+text: A table. Spread over, On its own: 36 months; With a business: 180 months. A month, On its own: $1,500; With a business: $300. 3 months of 2026, On its own: $4,500; With a business: $900.
+table Custom software | On its own | With a business
+- Spread over | 36 months | 180 months
+- A month | $1,500 | $300
+- (total) 3 months of 2026 | __$4,500__ | $900
+[phone]
+table Software | Alone | With a business
+- Months | 36 | 180
+- A month | $1,500 | $300
+- (total) 3 months | __$4,500__ | $900
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01429">
@@ -1252,6 +1562,16 @@ In January 2026, Polar Co. buys a patent from an inventor for \$270,000 to use i
   > A patent bought on its own, not with a business, is generally amortized over its remaining useful life.
 
 A patent or copyright is a Section 197 intangible, amortized over 15 years, when it comes with the purchase of a business. One that is bought on its own is left out of Section 197, and its cost is generally recovered over its remaining useful life. Polar bought only the patent, and it expects nine years of use, so it deducts \$270,000 ÷ 9 = \$30,000 a year. Had the same patent come with the inventor's business, it would take 15 years, or \$18,000 a year.
+
+```drawing
+id: FIG-REG-00924
+# The same patent, bought two ways
+text: Bars to compare. On its own, as Polar did: 9 years ($30,000 a year). With the inventor's business: 15 years ($18,000 a year).
+stack max=15 On its own, as Polar did
+- green 9 9 years ;; $30,000 a year
+stack max=15 With the inventor's business
+- gray 15 15 years ;; $18,000 a year
+```
 
 </MultipleChoice>
 
@@ -1314,6 +1634,17 @@ On January 1, 2026, Kodiak Corp., a calendar-year company, buys all of the stock
 
 A covenant not to compete entered into in connection with buying an interest in a business is a Section 197 intangible, and buying stock is enough. Its cost is amortized over 15 years, although the promise lasts only three: \$450,000 ÷ 15 = \$30,000 a year. When the covenant expires, the \$360,000 not yet deducted is not a loss. A covenant is not treated as worthless until the buyer's entire interest in the business is gone, even when it was the only intangible acquired. Kodiak goes on deducting \$30,000 a year through 2040.
 
+```drawing
+id: FIG-REG-00925
+# The promise ends, and the deductions go on
+text: A timeline. A period: The covenant. A period: $30,000 a year. End of 2028: $360,000 not yet deducted: no loss. End of 2040.
+timeline 2026..2041 pad=0
+- span gray row=1 2026..2029 The covenant
+- span green row=2 2026..2041 $30,000 a year
+- 2029 w=480 End of 2028 ;; $360,000 not yet deducted: no loss
+- 2041 w=300 End of 2040
+```
+
 </MultipleChoice>
 
 #### Why the Split Used to Matter {/* #why-the-split-used-to-matter */}
@@ -1374,6 +1705,16 @@ On September 1, 2026, Bear City grants Polar Co., a calendar-year company, a per
 
 A license or permit from a government generally takes 15 years, even when the taxpayer gets it without buying a business. The exception is one that does not come with a business and lasts for a fixed term of less than 15 years, counting any renewals that can reasonably be expected. Its cost is spread over the term. Polar's permit lasts eight years, or 96 months, and cannot be renewed: \$144,000 ÷ 96 = \$1,500 a month. September through December is four months, or \$6,000.
 
+```drawing
+id: FIG-REG-00926
+# A short permit on its own follows its term
+text: Questions in order. Did it come with a business? If yes: 15 years. Is the term 15 years or more, renewals included? If yes: 15 years. At the end: 8 years: $1,500 a month.
+fork
+- Did it come with a business? | Yes > 15 years
+- Is the term 15 years or more, // renewals included? | Yes > 15 years
+- (end) 8 years: $1,500 a month
+```
+
 </MultipleChoice>
 
 ### Research and Experimental Expenditures {/* #research-and-experimental-expenditures */}
@@ -1398,6 +1739,17 @@ In 2026, Bear Co., a calendar-year C corporation, pays \$600,000 of wages to emp
   > This deducts the foreign research costs currently too. Only domestic research costs can be deducted currently; foreign costs must be amortized over 15 years.
 
 Domestic research or experimental expenditures paid or incurred in tax years beginning after 2024 are deductible currently unless the taxpayer elects to capitalize them. Foreign research costs must still be amortized over 15 years, beginning at the midpoint of the tax year in which they are paid or incurred. Bear deducts \$600,000 for its U.S. research and \$300,000 ÷ 15 × 1/2 = \$10,000 of amortization for the research done in Germany, a total of \$610,000.
+
+```drawing
+id: FIG-REG-00927
+# Where the research is done decides how fast it comes off
+text: Bars to compare. In the United States: $600,000: $600,000 (deducted now). In Germany: $300,000: $10,000 (2026, half a year).
+stack max=600000 In the United States: $600,000
+- green 600000 $600,000 ;; Deducted now
+stack max=600000 In Germany: $300,000
+- green 10000 $10,000 ;; 2026, half a year
+- (hatch) 290000
+```
 
 </MultipleChoice>
 
@@ -1449,6 +1801,17 @@ In 2026, Panda Industries, a calendar-year company, paid \$300,000 to a laborato
 
 Costs of research performed outside the United States must be amortized over 15 years, starting at the midpoint of the year in which they are paid. If the property that the research was for is disposed of, retired, or abandoned, the taxpayer still gets no deduction for the balance, and the amortization goes on. Panda keeps deducting \$300,000 ÷ 15 = \$20,000 a year, in 2028 as in other full years.
 
+```drawing
+id: FIG-REG-00928
+# The project stops in 2028, and the schedule does not
+text: A timeline. Mid-2026: Starts. 2028: Abandoned. Mid-2041: Ends. A period: $20,000 a year.
+timeline 2026..2042
+- 2026.5 w=360 Mid-2026 ;; Starts
+- 2028 ^ w=360 2028 ;; Abandoned
+- 2041.5 w=360 Mid-2041 ;; Ends
+- span green 2026.5..2041.5 $20,000 a year
+```
+
 </MultipleChoice>
 
 #### What Is Left From 2022 to 2024 {/* #what-is-left-from-2022-to-2024 */}
@@ -1475,6 +1838,25 @@ In 2022, Kodiak Corp., a calendar-year company, paid \$400,000 of research costs
   > This is the balance at the start of 2025, which Kodiak could have deducted then. It made no such election, so the 5-year amortization went on.
 
 U.S. research costs paid in 2022 through 2024 were amortized over five years from the midpoint of the year. A taxpayer could deduct the balance in its first tax year beginning after 2024 or spread it over two years. Kodiak chose neither, so it stays on the old schedule: \$40,000 for 2022, \$80,000 a year for 2023 through 2026, and \$40,000 for 2027. That adds up to \$400,000.
+
+```drawing
+id: FIG-REG-00929
+# Five years, with a half year at each end
+text: Columns. 2022: $40,000. 2023: $80,000. 2024: $80,000. 2025: $80,000. 2026: $80,000. 2027: $40,000.
+columns h=340 $
+- gray 2022 | 40000
+- gray 2023 | 80000
+- gray 2024 | 80000
+- gray 2025 | 80000
+- gray 2026 | 80000
+- green 2027 | 40000
+[phone]
+table Year | Deduction
+- 2022, half a year | $40,000
+- 2023 through 2026 | 80,000 a year
+- 2027, half a year | __$40,000__
+- (total) Six tax years | $400,000
+```
 
 </MultipleChoice>
 
@@ -1505,6 +1887,17 @@ On March 10, 2026, Kodiak Corp., a new calendar-year company, buys a restaurant 
   > This takes a full year, \$324,000 ÷ 15. In 2026, the franchise is amortized only from August.
 
 A franchise is a Section 197 intangible, amortized straight-line over 15 years, or 180 months. The period usually begins with the month of purchase. When the buyer's business has not started yet, it begins with the month in which the business does. Kodiak bought the franchise in March and opened in August, so 2026 has five months, August through December: \$324,000 ÷ 180 × 5 = \$9,000.
+
+```drawing
+id: FIG-REG-00930
+# The months count from the opening, not the purchase
+text: A timeline. March 10: Franchise bought. August 1: Restaurant opens. A period: 5 months: $9,000.
+timeline 0..12 pad=0
+- 2.3 w=360 March 10 ;; Franchise bought
+- 7 w=360 August 1 ;; Restaurant opens
+- span green 7..12 5 months: $9,000
+- year gray 0..12 2026
+```
 
 </MultipleChoice>
 
@@ -1589,6 +1982,23 @@ In 2026, Panda Industries places in service \$200,000 of new 5-year equipment in
 
 The mid-quarter convention applies only if more than 40% of the year's depreciable basis in property other than 27.5- and 39-year real property is placed in service in the fourth quarter; the building is 39-year property and does not enter the test. All of the property that does enter it, the equipment, went into service in May, so the half-year convention applies: \$200,000 × 20% = \$40,000. The building is 39-year property under the mid-month convention: a full year's depreciation is \$1,560,000 ÷ 39 = \$40,000, and half of November plus December, 1.5 months, gives \$5,000. The total is \$45,000.
 
+```drawing
+id: FIG-REG-00931
+# The November building stays out of the 40% test
+text: A table. Placed in service, Equipment: May; Building: November. In the 40% test?, Equipment: Yes; Building: No. Convention, Equipment: Half-year; Building: Mid-month. 2026 depreciation, Equipment: $40,000; Building: $5,000.
+table | Equipment | Building
+- Placed in service | May | November
+- In the 40% test? | Yes | __=yellow No__
+- Convention | Half-year | Mid-month
+- (total) 2026 depreciation | $40,000 | $5,000
+[phone]
+table | Equipment | Building
+- In service | May | November
+- In the test? | Yes | __=yellow No__
+- Convention | Half-year | Mid-month
+- (total) 2026 | $40,000 | $5,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00336">
@@ -1605,6 +2015,17 @@ In April 2026, Grizzly Inc. buys and places in service new computers costing \$4
   > This gives bonus depreciation to both assets. Grizzly elected out for 7-year property, so the furniture gets regular MACRS instead.
 
 Bonus depreciation applies automatically, and a taxpayer that does not want it elects out class by class. Grizzly's computers, 5-year property acquired after January 19, 2025, get 100% bonus depreciation, \$40,000. Because Grizzly elected out for 7-year property, the furniture gets no bonus depreciation and is depreciated under regular MACRS: \$70,000 × 14.29% = \$10,003. The total is \$50,003.
+
+```drawing
+id: FIG-REG-00932
+# The election out reaches one class only
+text: Bars to compare. Computers, 5-year property: $40,000: $40,000 (bonus). Furniture, 7-year property: $70,000: $10,003 (MACRS) and $59,997 (later years).
+stack max=70000 Computers, 5-year property: $40,000
+- green 40000 $40,000 ;; Bonus
+stack max=70000 Furniture, 7-year property: $70,000
+- green 10003 $10,003 ;; MACRS
+- (hatch) 59997 $59,997 ;; Later years
+```
 
 </MultipleChoice>
 
@@ -1640,6 +2061,17 @@ In January 2024, Cub Records bought the assets of another label, including a cus
 
 Section 197 intangibles acquired together are treated as a package. If one is sold, abandoned, or becomes worthless while others from the same transaction are kept, the loss is not recognized; it is added to the basis of the intangibles kept. Cub adds the list's \$150,000 adjusted basis to the goodwill, which keeps amortizing over the rest of its 15-year period. Had Cub disposed of all the intangibles from the purchase, it could have deducted the remaining basis.
 
+```drawing
+id: FIG-REG-00933
+# The list goes, and its basis stays with the goodwill
+text: A timeline. A period: The list. A period: Goodwill. In 2026: The list's $150,000 joins the goodwill. End of 2038.
+timeline 2024..2039 pad=0
+- span gray row=1 2024..2026.5 The list
+- span green row=2 2024..2039 Goodwill
+- 2026.5 w=520 In 2026 ;; The list's $150,000 joins the goodwill
+- 2039 w=340 End of 2038
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00339">
@@ -1656,5 +2088,15 @@ In 2024, Bear Co., a calendar-year C corporation, paid \$400,000 of domestic res
   > The unamortized balance at the start of 2025 was \$400,000 - \$40,000 = \$360,000, deducted ratably over 2025 and 2026: \$180,000 a year.
 
 Domestic research costs paid in 2022 through 2024 had to be capitalized and amortized over 5 years from the midpoint of the year they were paid, so Bear deducted \$400,000 ÷ 5 × 1/2 = \$40,000 for 2024. For its first tax year beginning after 2024, a taxpayer may deduct the unamortized balance all at once or spread it over that year and the next. Bear's balance was \$360,000, so it deducts \$180,000 in 2025 and \$180,000 in 2026. The \$250,000 of new 2026 domestic research costs is deducted separately under OBBBA.
+
+```drawing
+id: FIG-REG-00934
+# Two equal halves of what 2024 left
+text: A bar. The 2024 research: $400,000: $40,000 (2024), $180,000 (2025) and $180,000 (2026).
+stack max=400000 The 2024 research: $400,000
+- gray 40000 $40,000 ;; 2024
+- gray 180000 $180,000 ;; 2025
+- green 180000 $180,000 ;; 2026
+```
 
 </MultipleChoice>

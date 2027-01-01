@@ -72,6 +72,18 @@ Bear Co. is launching a customer ordering website. The web server must accept co
 
 A DMZ (demilitarized zone) is a separate network segment for services the public must reach, such as web and email servers. Firewalls let internet traffic reach only the DMZ and let the web server reach the internal database only through the connection it needs. If the web server is compromised, segmentation keeps the attacker from moving freely to the systems that hold the data, which is why the database server stays on the internal network.
 
+```drawing
+id: FIG-ISC-00555
+# A second firewall stands behind the web server
+text: A timeline. Anyone on the internet. Web server: In the DMZ. Database server: On the internal network. A period: Firewall: web traffic only. A period: Firewall: one connection only.
+timeline 0..2
+- 0 w=420 Anyone on the internet
+- 1 w=420 Web server ;; __In the DMZ__
+- 2 w=420 Database server ;; __On the internal network__
+- span gray 0..0.97 Firewall: web traffic only
+- span green 1.03..2 Firewall: one connection only
+```
+
 </MultipleChoice>
 
 ### Virtual Private Networks (VPNs) {/* #virtual-private-networks-vpns */}
@@ -252,6 +264,21 @@ Kodiak Corp.'s intrusion detection system (IDS) relies only on signature-based d
 
 Signature-based detection compares traffic with known attack patterns. It works well against known threats and produces few false alarms, but it cannot recognize an attack no one has described yet. Anomaly-based detection learns what normal traffic looks like and flags departures from it, which catches some zero-day attacks but also flags unusual legitimate activity. Kodiak has accepted that trade-off, so adding anomaly-based detection is the change that addresses new attacks.
 
+```drawing
+id: FIG-ISC-00557
+# What one method misses, the other can catch
+text: A table. Known attack, Signatures: Caught; Anomalies: Caught if it looks unusual. New attack, Signatures: Missed; Anomalies: Caught if it looks unusual. Unusual but honest work, Signatures: Let through; Anomalies: A false alarm.
+table Traffic | Signatures | Anomalies
+- Known attack | Caught | Caught if it looks unusual
+- New attack | __=yellow Missed__ | __Caught if it looks unusual__
+- Unusual but honest work | Let through | A false alarm
+[phone]
+table Traffic | Signatures | Anomalies
+- Known attack | Caught | If unusual
+- New attack | __=yellow Missed__ | __If unusual__
+- Honest, but odd | Let through | False alarm
+```
+
 </MultipleChoice>
 
 ### Firewall Types {/* #firewall-types */}
@@ -344,6 +371,16 @@ Kingfisher Industries wants a perimeter firewall that lets employees' requests o
 
 Firewalls differ in how much of the traffic they examine. A packet-filtering firewall looks only at each packet's header, one packet at a time. A stateful inspection firewall also keeps track of each connection, which is exactly what Kingfisher's rule requires: replies to connections started from inside are admitted, and anything else arriving from outside is refused. Application-level and next-generation firewalls add content inspection, which Kingfisher has said it does not need.
 
+```drawing
+id: FIG-ISC-00558
+# Kingfisher needs a memory, not a reader
+text: Questions in order. Must the firewall read the traffic's content? If yes: Application-level or next-generation. Must it remember which connections began inside? If no: Packet-filtering. At the end: Stateful inspection.
+fork
+- Must the firewall read the traffic's content? | Yes > Application-level or next-generation
+- Must it remember which connections began inside? | No > Packet-filtering
+- (end) Stateful inspection
+```
+
 </MultipleChoice>
 
 ---
@@ -391,6 +428,19 @@ Each week, Bear Co. scans every server in its asset inventory, patches critical 
   > Verification follows remediation. This vulnerability was never found or fixed, so there was nothing to verify.
 
 Vulnerability management runs as a cycle: discover assets, scan them, assess and prioritize the findings, remediate, and verify. Each step depends on the one before it, and discovery comes first because you cannot scan what you do not know about. Systems set up without IT's knowledge defeat an otherwise sound process; discovery tools that look for unknown devices on the network help close the gap.
+
+```drawing
+id: FIG-ISC-00559
+# A server no one listed never enters the cycle
+text: A timeline. Discover: One server missed. Scan: Each week. Prioritize. Patch: Within 7 days. Verify: Rescan. A period: Works for every server on the list.
+timeline 0..4
+- 0 w=300 Discover ;; __=yellow One server missed__
+- 1 w=300 Scan ;; Each week
+- 2 w=300 Prioritize
+- 3 w=300 Patch ;; Within 7 days
+- 4 w=300 Verify ;; Rescan
+- span gray 1..4 Works for every server on the list
+```
 
 </MultipleChoice>
 
@@ -539,6 +589,16 @@ Polar Inc.'s antivirus software blocks programs that match its list of known mal
 
 The difference between the two list approaches is the default. A denylist allows everything not known to be bad, so it cannot stop malware it has never seen. An allowlist denies everything not explicitly approved, so new malware is blocked simply because it is not on the list. Application allowlisting is the control that meets Polar's goal.
 
+```drawing
+id: FIG-ISC-00560
+# The two lists differ on what no one has seen before
+text: A table. Approved software, Denylist: Runs; Allowlist: Runs. Known malware, Denylist: Blocked; Allowlist: Blocked. New ransomware, Denylist: Runs; Allowlist: Blocked.
+table Program | Denylist | Allowlist
+- Approved software | Runs | Runs
+- Known malware | Blocked | Blocked
+- New ransomware | __=yellow Runs__ | __Blocked__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00479">
@@ -555,6 +615,20 @@ Panda Industries has six HR generalists, each assigned to support certain depart
   > Allowlisting permits only explicitly approved items, such as applications, IP addresses, or email senders. It does not divide information among users.
 
 Least privilege and need to know are close cousins, and the difference is what they limit. Least privilege sets the level of access a user gets, which Panda has already done by letting the generalists view and update files but not approve pay changes. Need to know sets which information a user can see at that level. Restricting each generalist to the files of the departments they support is need to know.
+
+```drawing
+id: FIG-ISC-00561
+# One principle cuts a column, and the other cuts a row
+text: A table. Departments they support, View and update: Yes; Approve pay changes: No: least privilege. Other departments, View and update: No: need to know; Approve pay changes: No.
+table Personnel files | View and update | Approve pay changes
+- Departments they support | Yes | No: least privilege
+- Other departments | __No: need to know__ | No
+[phone]
+table Files | View, update | Approve pay
+- Their departments | Yes | No
+- Others | __No__ | No
+small Least privilege cuts the last column. Need to know cuts the last row.
+```
 
 </MultipleChoice>
 
@@ -741,6 +815,17 @@ A new mobile ordering app is expected to raise Bear Co.'s sales by 20% but would
 
 Accept and pursue are easy to confuse, because in both the organization lives with a risk. Accepting leaves an existing risk as it is. Pursuing is a decision to take on more risk because the expected gain in performance is worth it, and it still has to fit within the risk appetite. Bear chose the app, and its added cyber risk, to grow sales.
 
+```drawing
+id: FIG-ISC-00563
+# Bear takes on more risk to sell more
+text: Questions in order. Does Bear drop the app? If yes: Avoid. Does it lower the risk, or pass some to others? If yes: Reduce, or share. Does it take on more risk, to sell more? If no: Accept. At the end: Pursue.
+fork
+- Does Bear drop the app? | Yes > Avoid
+- Does it lower the risk, or pass some to others? | Yes > Reduce, or share
+- Does it take on more risk, to sell more? | No > Accept
+- (end) Pursue
+```
+
 </MultipleChoice>
 
 ---
@@ -852,6 +937,18 @@ After failed attempts from another country, an attacker used a stolen password t
 
 Log analysis detects only what someone looks for. Reviewing each system's log on its own misses an attack whose steps each look normal in isolation. A security information and event management system gathers the logs in one place and correlates them, so a pattern across systems (failed sign-ins from abroad, a successful sign-in, a large download, and outside forwarding) triggers an alert in time to respond.
 
+```drawing
+id: FIG-ISC-00564
+# Four routine entries, and one attack
+text: A timeline. Failed sign-ins: VPN log. A good sign-in: VPN log. A large copy: File server log. Files sent out: Email log. A period: A SIEM reads them together.
+timeline 0..3
+- 0 w=360 Failed sign-ins ;; VPN log
+- 1 w=360 A good sign-in ;; VPN log
+- 2 w=360 A large copy ;; File server log
+- 3 w=360 Files sent out ;; Email log
+- span green 0..3 A SIEM reads them together
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00488">
@@ -941,6 +1038,22 @@ Each reader's sensitivity can be adjusted after installation. Which reader is th
   > Reader Z has the lowest CER, 1.3%, the point at which its false acceptance and false rejection rates are equal. A lower CER means a more accurate system.
 
 Adjusting a biometric reader's sensitivity trades one error for the other: a stricter setting lets in fewer unauthorized users but turns away more authorized ones. Comparing readers at their factory settings is misleading, because each vendor set its reader at a different point on that trade-off. The CER, where the two rates are equal, compares the readers on the same footing, and the lowest CER marks the most accurate reader: Reader Z at 1.3%, then Y at 1.8%, W at 2.4%, and X at 3.2%. Bear can then make Reader Z stricter for its server room if it would rather turn away an authorized user than let in an intruder.
+
+```drawing
+id: FIG-ISC-00565
+# On the line where both errors are equal, Z is lowest
+text: Each reader's two error rates at its factory setting, and the point where the two are equal. Z reaches it at 1.3%, Y at 1.8%, W at 2.4%, and X at 3.2%.
+chart h=600 left=90 right=40 x=0..4 y=0..8:2 % xt="0 0%, 1 1%, 2 2%, 3 3%, 4 4%"
+- line gray 0,0 4,4 at=2.95,5.6 to=3.7 ;; Both equal
+- line dark 0.5,6 2.4,2.4
+- line dark 2.8,4 3.2,3.2
+- line dark 3,0.4 1.8,1.8
+- dot dark 0.5,6 at=0.62,5.9 ;; W
+- dot dark 2.8,4 at=2.75,4.7 ;; X
+- dot dark 3,0.4 at=3.12,0.5 ;; Y
+- dot green 1.3,1.3 at=1,2 ;; Z
+small Across: false acceptance. Up: false rejection. Black dots: factory settings.
+```
 
 </MultipleChoice>
 
@@ -1083,6 +1196,15 @@ Polar Inc.'s payroll system uses role-based access control and can be reached ov
 
 The role-based model decides what a clerk may do; the controls that implement it decide how, when, and where. Account restrictions, such as allowed sign-in hours, session limits, and lockout after failed attempts, narrow the window in which a stolen credential works. An access control list cannot tell a clerk from an attacker using the clerk's password, and a physical barrier does not stop remote access.
 
+```drawing
+id: FIG-ISC-00566
+# The stolen password now fails 118 hours a week
+text: A bar. The 168 hours of a week: 50 hours (weekdays, 8 to 6) and 118 hours (nights and weekends: sign-ins blocked).
+stack max=168 The 168 hours of a week
+- green 50 50 hours ;; Weekdays, 8 to 6
+- gray 118 118 hours ;; Nights and weekends: __sign-ins blocked__
+```
+
 </MultipleChoice>
 
 ### Rule-Based and Attribute-Based Access Control {/* #rule-based-and-attribute-based-access-control */}
@@ -1128,6 +1250,27 @@ Kodiak Corp.'s expense system lets a user approve an expense report only if the 
   > Role-based access control grants the permissions attached to a job role. Matching every department and approval limit would take a separate role for each of 60 combinations, and roles alone do not consider the device or the time of a request.
 
 Attribute-based access control evaluates each request against a policy that combines attributes of the user, the resource, the action, and the environment. Kodiak's rule combines the user's department and approval limit, the expense report's department and amount, and the device and time of the request. Expressing the same rule with roles would take 12 × 5 = 60 roles, and the roles alone still could not check the device or the time.
+
+```drawing
+id: FIG-ISC-00567
+# Sixty roles, and two facts still unchecked
+text: Roles would take 60, one for each of 12 departments and five limits, and still could not check the device or the time. One policy checks all of it.
+svg h=400
+<many picture="green-key" count="60" across="12" x="0" y="0" size="66" step="72" />
+<text x="0" y="396" class="ax">12 departments, 5 limits: 60 roles</text>
+<picture name="checklist" x="1120" y="340" width="230" height="230" />
+<text x="1260" y="200" font-weight="500">One policy</text>
+<text class="ax" x="1260" y="248">Also checks the device</text>
+<text class="ax" x="1260" y="292">and the time</text>
+[phone]
+svg h=760 w=820
+<many picture="green-key" count="60" across="12" x="0" y="0" size="62" step="67" />
+<text x="0" y="380" class="ax">12 departments, 5 limits: 60 roles</text>
+<picture name="checklist" x="110" y="680" width="210" height="210" />
+<text x="250" y="560" font-weight="500">One policy</text>
+<text class="ax" x="250" y="612">Also checks the device</text>
+<text class="ax" x="250" y="660">and the time</text>
+```
 
 </MultipleChoice>
 
@@ -1186,6 +1329,183 @@ Panda Industries runs its order system on 40 virtual machines and containers in 
 
 Segmentation limits an attacker's lateral movement by dividing a network into zones with their own access rules. The techniques differ in how fine the zones are: VLANs group systems, a DMZ holds public-facing services at the perimeter, and an air gap cuts a system off entirely. Microsegmentation goes down to the individual workload, which is what Panda needs to keep a compromised container from reaching its neighbors.
 
+```drawing
+id: FIG-ISC-00568
+# One container taken, and 39 neighbors in reach or none
+text: 40 workloads on one virtual network, twice. Without walls between them, an attacker in one can reach the other 39. With microsegmentation, each has its own wall, and the attacker can reach none.
+svg h=380
+<text x="0" y="34" font-weight="500">One shared network</text>
+<text class="ax" x="0" y="82">39 in reach</text>
+<rect x="0" y="120" width="52" height="52" fill="var(--road)" />
+<rect x="64" y="120" width="52" height="52" fill="var(--road)" />
+<rect x="128" y="120" width="52" height="52" fill="var(--road)" />
+<rect x="192" y="120" width="52" height="52" fill="var(--road)" />
+<rect x="256" y="120" width="52" height="52" fill="var(--road)" />
+<rect x="320" y="120" width="52" height="52" fill="var(--road)" />
+<rect x="384" y="120" width="52" height="52" fill="var(--road)" />
+<rect x="448" y="120" width="52" height="52" fill="var(--road)" />
+<rect x="512" y="120" width="52" height="52" fill="var(--road)" />
+<rect x="576" y="120" width="52" height="52" fill="var(--road)" />
+<rect x="0" y="184" width="52" height="52" fill="var(--road)" />
+<rect x="64" y="184" width="52" height="52" fill="var(--road)" />
+<rect x="128" y="184" width="52" height="52" fill="var(--road)" />
+<rect x="192" y="184" width="52" height="52" fill="var(--text)" />
+<rect x="256" y="184" width="52" height="52" fill="var(--road)" />
+<rect x="320" y="184" width="52" height="52" fill="var(--road)" />
+<rect x="384" y="184" width="52" height="52" fill="var(--road)" />
+<rect x="448" y="184" width="52" height="52" fill="var(--road)" />
+<rect x="512" y="184" width="52" height="52" fill="var(--road)" />
+<rect x="576" y="184" width="52" height="52" fill="var(--road)" />
+<rect x="0" y="248" width="52" height="52" fill="var(--road)" />
+<rect x="64" y="248" width="52" height="52" fill="var(--road)" />
+<rect x="128" y="248" width="52" height="52" fill="var(--road)" />
+<rect x="192" y="248" width="52" height="52" fill="var(--road)" />
+<rect x="256" y="248" width="52" height="52" fill="var(--road)" />
+<rect x="320" y="248" width="52" height="52" fill="var(--road)" />
+<rect x="384" y="248" width="52" height="52" fill="var(--road)" />
+<rect x="448" y="248" width="52" height="52" fill="var(--road)" />
+<rect x="512" y="248" width="52" height="52" fill="var(--road)" />
+<rect x="576" y="248" width="52" height="52" fill="var(--road)" />
+<rect x="0" y="312" width="52" height="52" fill="var(--road)" />
+<rect x="64" y="312" width="52" height="52" fill="var(--road)" />
+<rect x="128" y="312" width="52" height="52" fill="var(--road)" />
+<rect x="192" y="312" width="52" height="52" fill="var(--road)" />
+<rect x="256" y="312" width="52" height="52" fill="var(--road)" />
+<rect x="320" y="312" width="52" height="52" fill="var(--road)" />
+<rect x="384" y="312" width="52" height="52" fill="var(--road)" />
+<rect x="448" y="312" width="52" height="52" fill="var(--road)" />
+<rect x="512" y="312" width="52" height="52" fill="var(--road)" />
+<rect x="576" y="312" width="52" height="52" fill="var(--road)" />
+<text x="920" y="34" font-weight="500" fill="var(--green-text)">Microsegmentation</text>
+<text class="ax" x="920" y="82">None in reach</text>
+<rect x="922" y="122" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="986" y="122" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1050" y="122" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1114" y="122" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1178" y="122" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1242" y="122" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1306" y="122" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1370" y="122" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1434" y="122" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1498" y="122" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="922" y="186" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="986" y="186" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1050" y="186" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1114" y="186" width="48" height="48" fill="var(--text)" stroke="var(--text)" stroke-width="4" />
+<rect x="1178" y="186" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1242" y="186" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1306" y="186" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1370" y="186" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1434" y="186" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1498" y="186" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="922" y="250" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="986" y="250" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1050" y="250" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1114" y="250" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1178" y="250" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1242" y="250" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1306" y="250" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1370" y="250" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1434" y="250" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1498" y="250" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="922" y="314" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="986" y="314" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1050" y="314" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1114" y="314" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1178" y="314" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1242" y="314" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1306" y="314" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1370" y="314" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1434" y="314" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="1498" y="314" width="48" height="48" fill="none" stroke="var(--green)" stroke-width="4" />
+[phone]
+svg h=890 w=820
+<text x="0" y="36" font-weight="500">One shared network</text>
+<text class="ax" x="0" y="88">39 in reach</text>
+<rect x="0" y="120" width="62" height="62" fill="var(--road)" />
+<rect x="76" y="120" width="62" height="62" fill="var(--road)" />
+<rect x="152" y="120" width="62" height="62" fill="var(--road)" />
+<rect x="228" y="120" width="62" height="62" fill="var(--road)" />
+<rect x="304" y="120" width="62" height="62" fill="var(--road)" />
+<rect x="380" y="120" width="62" height="62" fill="var(--road)" />
+<rect x="456" y="120" width="62" height="62" fill="var(--road)" />
+<rect x="532" y="120" width="62" height="62" fill="var(--road)" />
+<rect x="608" y="120" width="62" height="62" fill="var(--road)" />
+<rect x="684" y="120" width="62" height="62" fill="var(--road)" />
+<rect x="0" y="196" width="62" height="62" fill="var(--road)" />
+<rect x="76" y="196" width="62" height="62" fill="var(--road)" />
+<rect x="152" y="196" width="62" height="62" fill="var(--road)" />
+<rect x="228" y="196" width="62" height="62" fill="var(--text)" />
+<rect x="304" y="196" width="62" height="62" fill="var(--road)" />
+<rect x="380" y="196" width="62" height="62" fill="var(--road)" />
+<rect x="456" y="196" width="62" height="62" fill="var(--road)" />
+<rect x="532" y="196" width="62" height="62" fill="var(--road)" />
+<rect x="608" y="196" width="62" height="62" fill="var(--road)" />
+<rect x="684" y="196" width="62" height="62" fill="var(--road)" />
+<rect x="0" y="272" width="62" height="62" fill="var(--road)" />
+<rect x="76" y="272" width="62" height="62" fill="var(--road)" />
+<rect x="152" y="272" width="62" height="62" fill="var(--road)" />
+<rect x="228" y="272" width="62" height="62" fill="var(--road)" />
+<rect x="304" y="272" width="62" height="62" fill="var(--road)" />
+<rect x="380" y="272" width="62" height="62" fill="var(--road)" />
+<rect x="456" y="272" width="62" height="62" fill="var(--road)" />
+<rect x="532" y="272" width="62" height="62" fill="var(--road)" />
+<rect x="608" y="272" width="62" height="62" fill="var(--road)" />
+<rect x="684" y="272" width="62" height="62" fill="var(--road)" />
+<rect x="0" y="348" width="62" height="62" fill="var(--road)" />
+<rect x="76" y="348" width="62" height="62" fill="var(--road)" />
+<rect x="152" y="348" width="62" height="62" fill="var(--road)" />
+<rect x="228" y="348" width="62" height="62" fill="var(--road)" />
+<rect x="304" y="348" width="62" height="62" fill="var(--road)" />
+<rect x="380" y="348" width="62" height="62" fill="var(--road)" />
+<rect x="456" y="348" width="62" height="62" fill="var(--road)" />
+<rect x="532" y="348" width="62" height="62" fill="var(--road)" />
+<rect x="608" y="348" width="62" height="62" fill="var(--road)" />
+<rect x="684" y="348" width="62" height="62" fill="var(--road)" />
+<text x="0" y="496" font-weight="500" fill="var(--green-text)">Microsegmentation</text>
+<text class="ax" x="0" y="548">None in reach</text>
+<rect x="2" y="582" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="78" y="582" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="154" y="582" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="230" y="582" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="306" y="582" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="382" y="582" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="458" y="582" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="534" y="582" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="610" y="582" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="686" y="582" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="2" y="658" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="78" y="658" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="154" y="658" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="230" y="658" width="58" height="58" fill="var(--text)" stroke="var(--text)" stroke-width="4" />
+<rect x="306" y="658" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="382" y="658" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="458" y="658" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="534" y="658" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="610" y="658" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="686" y="658" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="2" y="734" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="78" y="734" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="154" y="734" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="230" y="734" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="306" y="734" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="382" y="734" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="458" y="734" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="534" y="734" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="610" y="734" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="686" y="734" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="2" y="810" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="78" y="810" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="154" y="810" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="230" y="810" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="306" y="810" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="382" y="810" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="458" y="810" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="534" y="810" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="610" y="810" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+<rect x="686" y="810" width="58" height="58" fill="none" stroke="var(--green)" stroke-width="4" />
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00497">
@@ -1219,6 +1539,22 @@ Bear Co.'s patch policy uses CVSS severity ratings and requires critical vulnera
   > This puts both scores in the band below, as if each range began just above its boundary. Each CVSS range includes its lower boundary, so 9.0 is critical and 7.0 is high.
 
 CVSS rates severity from 0.0 to 10.0: low is 0.1-3.9, medium 4.0-6.9, high 7.0-8.9, and critical 9.0-10.0. The 9.0 vulnerability is critical and must be fixed within 7 days; the 7.0 vulnerability is high and must be fixed within 30 days. Which systems are affected matters when Bear decides the order of work within each deadline, but under this policy it does not change the deadline.
+
+```drawing
+id: FIG-ISC-00569
+# Each score belongs to the band it opens
+text: A timeline. 4.0: Medium. 6.9. 7.0: High. 8.9. 9.0: Critical. 10.0. A period: 90 days. A period: 30 days. A period: 7 days.
+timeline 4..10
+- 4 w=200 4.0 ;; Medium
+- 6.9 w=160 6.9
+- 7 ^ w=200 __7.0__ ;; High
+- 8.9 w=160 8.9
+- 9 ^ w=200 __9.0__ ;; Critical
+- 10 w=160 10.0
+- span gray 4..6.9 90 days
+- span green 7..8.9 30 days
+- span dark 9..10 7 days
+```
 
 </MultipleChoice>
 
@@ -1321,6 +1657,17 @@ In March, a Kodiak Corp. accountant moved from payroll to accounts receivable an
   > Allowlisting permits only approved items, such as programs or network addresses. It does not set how much access a user holds.
 
 Least privilege gives users only the minimum access their duties require. Identity and access management keeps access right over time: it is provisioned on an approved request, reviewed periodically, changed when people move jobs, and removed promptly when they leave. The step that failed is the change on transfer, which left her able to change bank details in a department she no longer works in. Kodiak's December review has not happened yet, so it has not had the chance to catch the problem.
+
+```drawing
+id: FIG-ISC-00570
+# She moved in March, and her old access stayed
+text: A timeline. March: Moves to accounts receivable. October: Payroll still opens. December: Next review. A period: Access she no longer needs.
+timeline 3..12
+- 3 w=420 March ;; Moves to accounts receivable
+- 10 w=340 October ;; Payroll still opens
+- 12 w=300 December ;; Next review
+- span dark 3..12 __=yellow Access she no longer needs__
+```
 
 </MultipleChoice>
 

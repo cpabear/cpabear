@@ -48,6 +48,16 @@ Polar Foundation's yearly "Impact Report" to donors contains program highlights 
 
 Whether a document is an annual report does not depend on its title. A document, or combination of documents, is an annual report when it is prepared each year to tell owners or similar stakeholders about the entity's operations and its financial results and position, and it contains, accompanies, or incorporates by reference the audited financial statements and the auditor's report. The Impact Report meets that description, so its program highlights are other information that the auditor reads and considers. The fundraising brochure is mailed on its own and has no link to the statements, so it is not part of an annual report and is not other information.
 
+```drawing
+id: FIG-AUD-01392
+# The title does not matter, and these two tests do
+text: Questions in order. Does it report each year on operations and results? If no: Not an annual report. Does it contain or refer to the audited statements? (The Impact Report does). If no: Not an annual report: the brochure. At the end: The highlights are other information.
+fork
+- Does it report each year on operations and results? | No > Not an annual report
+- Does it contain or refer to the audited statements? ;; The Impact Report does | No > Not an annual report: the brochure
+- (end) The highlights are other information
+```
+
 </MultipleChoice>
 
 ## The Auditor's Responsibilities {/* #the-auditors-responsibilities */}
@@ -68,6 +78,16 @@ The CEO's letter in the annual report of Polar Inc., a nonissuer, says that a Po
   > The Other Information section describes only an uncorrected material misstatement of the other information. A claim the auditor has no reason to doubt is not one.
 
 Under AU-C 720, the auditor does not audit or review the other information and provides no assurance on it. Its responsibility is to read the other information; consider whether it is materially inconsistent with the financial statements; consider whether it is materially inconsistent with the auditor's knowledge obtained in the audit; and remain alert for signs that other information unrelated to either appears to be materially misstated. The award has no counterpart in the statements, and nothing in the audit bears on it, so the last duty is the one that applies: the auditor reads the claim and stays alert, without seeking evidence about it. If something suggested the claim was false, the auditor would raise it with management.
+
+```drawing
+id: FIG-AUD-01393
+# The award reaches only the last and lightest duty
+text: Questions in order. Is it in the financial statements? If yes: Compare the two. Did the audit show anything about it? If yes: Check it against that. At the end: Read it, and stay alert.
+fork
+- Is it in the financial statements? | Yes > Compare the two
+- Did the audit show anything about it? | Yes > Check it against that
+- (end) Read it, and stay alert
+```
 
 </MultipleChoice>
 
@@ -111,6 +131,16 @@ In the annual report of Kodiak Partners, a nonissuer, the letter to owners says 
 
 When the auditor concludes that the other information is materially misstated, it asks management to correct it. If management refuses, the auditor communicates the matter to those charged with governance and requests the correction. Only if the misstatement remains uncorrected after that does the auditor take further action: describing the uncorrected material misstatement in the Other Information section of the report or, in more serious cases, withholding the report or withdrawing from the engagement. The auditor also considers what management's refusal says about its integrity and its other representations. The opinion on the financial statements is not modified, because the statements are correct.
 
+```drawing
+id: FIG-AUD-01394
+# The board comes before the report
+text: A timeline. Management: Refused. Those charged with governance: Ask them next. The auditor's report: Only if it is still wrong.
+timeline 0..10 pad=40
+- 1 w=420 Management ;; Refused
+- 5 w=460 Those charged with governance ;; __Ask them next__
+- 9 w=420 The auditor's report ;; Only if it is still wrong
+```
+
 </MultipleChoice>
 
 ## Nonissuers {/* #nonissuers */}
@@ -131,6 +161,18 @@ Honeycomb & Hollow LLP dates its report on Bear Co., a nonissuer, March 8, Year 
   > Dual dating is for a subsequent event disclosed in the financial statements after the original report date. Reading other information that arrives later does not change the report's date.
 
 A nonissuer's report includes an Other Information section when the auditor has obtained some or all of the other information by the report date. The section states that management is responsible for the other information; identifies the other information obtained before the report date; states that the opinion does not cover it and that the auditor does not express an opinion or any form of assurance on it; describes the auditor's responsibility to read and consider it; and states that the auditor must describe any uncorrected material misstatement of it. Honeycomb had the letter to shareholders by March 8, Year 2, but not the selected financial data, so the section identifies only the letter. When the data arrive in April, Honeycomb reads them and responds if they are materially misstated.
+
+```drawing
+id: FIG-AUD-01395
+# Only the letter was there on March 8
+text: A timeline. Letter to shareholders: Obtained and read. March 8: Report date. April: Selected financial data. A period: In the section. A period: Read later, not in the section.
+timeline 0..10
+- 2.5 w=420 Letter to shareholders ;; Obtained and read
+- 5.5 w=300 March 8 ;; Report date
+- 8.5 w=420 April ;; Selected financial data
+- span green 0.5..5.5 __In the section__
+- span gray 5.5..10 Read later, not in the section
+```
 
 </MultipleChoice>
 
@@ -153,6 +195,21 @@ Before its report dates, Honeycomb & Hollow LLP reads the MD&A in the annual rep
 
 PCAOB AS 2710 gives the auditor of an issuer the same duty as AU-C 720: read the other information, consider whether it is materially inconsistent with the financial statements, and respond to any material misstatement of fact that comes to the auditor's attention. Under neither standard does the auditor give any assurance on the other information: it is neither an opinion nor limited assurance. The reporting differs. AU-C 720 requires a nonissuer's report to include an Other Information section when the auditor has obtained some or all of the other information by the report date, so the report on Bear has one. AS 2710 does not require a separate section, so the report on Grizzly need not have one.
 
+```drawing
+id: FIG-AUD-01396
+# The same duty, and a different report
+text: A table. Read it and consider it, Bear, a nonissuer: Yes; Grizzly, an issuer: Yes. Assurance on it, Bear, a nonissuer: None; Grizzly, an issuer: None. A section in the report, Bear, a nonissuer: Required; Grizzly, an issuer: Not required.
+table | Bear, a nonissuer | Grizzly, an issuer
+- Read it and consider it | Yes | Yes
+- Assurance on it | None | None
+- A section in the report | __Required__ | Not required
+[phone]
+table | Bear, a nonissuer | Grizzly, an issuer
+- Read, consider | Yes | Yes
+- Assurance | None | None
+- Section | __Required__ | Not required
+```
+
 </MultipleChoice>
 
 ## Documents Covered by AS 2710 {/* #documents-covered-by-as-2710 */}
@@ -173,5 +230,15 @@ Polar Inc. includes its Form 10-K financial statements, with the auditor's repor
   > This treats the registration statement like the Form 10-K, which AS 2710 covers. A registration statement under the Securities Act of 1933 falls under AS 4101, which extends subsequent events procedures toward the effective date.
 
 AS 2710 applies to other information in annual reports to holders of securities, in annual reports of charitable organizations distributed to the public, in annual reports filed under the Securities Exchange Act of 1934 such as Form 10-K, and in other documents to which the auditor devotes attention at the company's request. It does not apply when the financial statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933. For those filings, the auditor follows AS 4101, *Responsibilities Regarding Filings Under Federal Securities Statutes*, which has its own procedures, including extending subsequent events procedures up to, or close to, the registration statement's effective date. So the auditor read the other information in Polar's Form 10-K under AS 2710, and for the registration statement follows AS 4101 and extends its subsequent events procedures to, or close to, June 15, Year 2.
+
+```drawing
+id: FIG-AUD-01397
+# For the registration statement, the search goes on
+text: A timeline. February 20: Auditor's report. June 15: Effective date. A period: Procedures for subsequent events.
+timeline 0..4.4 pad=60
+- 0 w=300 February 20 ;; Auditor's report
+- 3.83 w=300 __June 15__ ;; Effective date
+- span green 0..3.83 Procedures for subsequent events
+```
 
 </MultipleChoice>

@@ -27,6 +27,17 @@ Before starting a recurring audit of Kodiak Corp., Honeycomb & Hollow LLP learns
 
 At the start of every engagement, new or recurring, the auditor performs three preliminary activities: procedures on the acceptance or continuance of the client relationship and the engagement, an evaluation of compliance with ethical requirements, including independence, and establishing an understanding of the terms of the engagement. Together they make sure nothing would make the auditor unwilling to proceed. A charge that Kodiak's CFO misled its lenders raises doubt about management's integrity, which is the question continuance procedures answer: whether Honeycomb should keep the client. Independence concerns the firm's own relationships with Kodiak, the terms are agreed once the firm decides to go ahead, and materiality is set later, in the overall audit strategy.
 
+```drawing
+id: FIG-AUD-01169
+# Three questions come before any planning
+text: Questions in order. Should the firm keep this client? (The CFO is charged with misleading lenders). If no: Do not continue. Is the firm still independent of it? If no: Do not continue. Do both sides agree on the terms? If no: Settle them first. At the end: Set the audit strategy.
+fork
+- __Should the firm keep this client?__ ;; The CFO is charged with misleading lenders | No > Do not continue
+- Is the firm still independent of it? | No > Do not continue
+- Do both sides agree on the terms? | No > Settle them first
+- (end) Set the audit strategy
+```
+
 </MultipleChoice>
 
 ## Overall Audit Strategy {/* #overall-audit-strategy */}
@@ -89,6 +100,25 @@ Last year, Polar Inc.'s auditor budgeted 100 hours for inventory but spent 130, 
   > This adds the new warehouse but keeps the 10 hours spent on last year's one-time conversion review: 130 + 25 = 155.
 
 The time budget sets the hours planned for each area and staff level. It is built from last year's actual hours, not last year's budget, and adjusted for what has changed. Starting from the 130 hours the inventory work actually took, the auditor adds 25 hours for the new warehouse and removes the 10 hours spent on a review that will not recur: 130 + 25 - 10 = 145 hours. During the audit, the team compares actual hours with this budget.
+
+```drawing
+id: FIG-AUD-01170
+# Start from the hours it took, not the hours planned
+text: A running total: Last year, actual, 130; new warehouse, plus 25; one-time review, minus 10; Year 2 budget, 145. Hours for inventory. Last year's budget of 100 plays no part.
+bridge h=340
+- (start) Last year, // actual | 130
+- New // warehouse | +25
+- One-time // review | -10
+- (total) Year 2 // budget | 145
+small Hours for inventory. Last year's budget of 100 plays no part.
+[phone]
+table | Amount
+- Last year, actual | 130
+- New warehouse | 25
+- One-time review | (10)
+- (total) Year 2 budget | 145
+small Hours for inventory. Last year's budget of 100 plays no part.
+```
 
 </MultipleChoice>
 
@@ -173,6 +203,16 @@ Each of Panda Industries' 25 sales offices records at most 3% of consolidated re
   > AS 2101 asks whether risks at one location also apply at others, so that together they could cause a material misstatement. Decentralized records and little monitoring add to that risk.
 
 For an issuer with many locations, AS 2101 requires the auditor to decide at which locations to perform procedures, and which procedures, by correlating audit attention with the risk of material misstatement at each location, not with its size alone. The factors include the nature and amount of the transactions, the location's materiality and specific risks, whether risks at one location also apply at others so that together they could cause a material misstatement, the degree of centralization, and the control environment and monitoring. Each Panda office is small, but all 25 compute the same rebates by hand, keep their own records, and go unmonitored, so in combination they could produce a material misstatement. Locations may be eliminated only when, alone or combined with others, they present no reasonable possibility of material misstatement.
+
+```drawing
+id: FIG-AUD-01171
+# One office cannot matter much, but 25 alike can
+text: Bars to compare. One office's share of revenue: Up to 3%. All 25, with the same rebates computed by hand: Up to 75%.
+stack max=100 One office's share of revenue
+- gray 3 Up to 3%
+stack max=100 All 25, with the same rebates computed by hand
+- green 75 Up to 75%
+```
 
 </MultipleChoice>
 

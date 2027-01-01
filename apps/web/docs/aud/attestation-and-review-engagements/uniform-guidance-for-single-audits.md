@@ -100,6 +100,29 @@ What amount of federal awards expended should Bruin use to determine whether it 
 
 Federal awards expended include awards received directly from federal agencies and through pass-through entities, noncash assistance at fair market value when received, and, for a loan program, new loans made during the year plus beginning balances of earlier loans that still carry compliance requirements. Payments earned as a contractor are not federal awards, and unspent awards are not expended. \$420,000 + \$260,000 + \$150,000 + \$100,000 + \$300,000 = \$1,230,000, which meets the \$1,000,000 threshold, so Bruin needs a single audit.
 
+```drawing
+id: FIG-AUD-00726
+# Five of the seven items are federal awards expended
+text: A running total: Direct grants, $420,000; through the state, plus $260,000; food, plus $150,000; new loans, plus $100,000; earlier loans, plus $300,000; expended, $1,230,000. Left out: the $500,000 not spent yet and the $180,000 of vendor fees.
+bridge h=360 $
+- (start) Direct // grants | 420000
+- Through // the state | +260000
+- Food | +150000
+- New // loans | +100000
+- Earlier // loans | +300000
+- (total) Expended | 1230000
+small Left out: the $500,000 not spent yet and the $180,000 of vendor fees.
+[phone]
+table | Amount
+- Direct grants | $420,000
+- Through the state | 260,000
+- Food | 150,000
+- New loans | 100,000
+- Earlier loans | 300,000
+- (total) Expended | $1,230,000
+small Left out: the $500,000 not spent yet and the $180,000 of vendor fees.
+```
+
 </MultipleChoice>
 
 ### Subrecipients and Contractors {/* #subrecipients-and-contractors */}
@@ -174,6 +197,18 @@ The remaining \$400,000 of the grant was unspent at year-end. What amount of fed
 
 A pass-through entity's federal awards expended include its own program costs, its payments to contractors for goods and services used in the program, and its disbursements to subrecipients: \$450,000 + \$150,000 + \$500,000 = \$1,100,000. The classification of Polar and Bruin decides what they count: Bruin counts the \$500,000 as federal awards it expends, while Polar counts nothing. The unspent \$400,000 is not expended.
 
+```drawing
+id: FIG-AUD-00728
+# The county counts all it spent, whoever received it
+text: A bar. The $1,500,000 grant: $450,000 (county staff), $150,000 (Polar), $500,000 (Bruin) and $400,000 (unspent). Expended: $1,100,000.
+stack max=1500000 The $1,500,000 grant
+- green 450000 $450,000 ;; County staff
+- green 150000 $150,000 ;; Polar
+- green 500000 $500,000 ;; Bruin
+- (hatch) 400000 $400,000 ;; Unspent
+small Expended: $1,100,000
+```
+
 </MultipleChoice>
 
 ### Program-Specific Audits {/* #program-specific-audits */}
@@ -200,6 +235,17 @@ Each of the following non-federal entities expended \$1,300,000 of federal award
   > A program-specific audit of R&D requires that all of the R&D awards come from the same federal agency and that the agency approve it in advance.
 
 An auditee that expends \$1,000,000 or more of federal awards normally has a single audit. It may elect a program-specific audit only if it expends awards under one federal program and that program's statutes, regulations, and award terms do not require a financial statement audit. R&D carries a further condition: all the awards must come from the same agency (or the same agency and pass-through entity), which must approve the election in advance. Only the first nonprofit meets every condition.
+
+```drawing
+id: FIG-AUD-00729
+# What it takes to elect a program-specific audit
+text: Questions in order. Do all the awards come from one program? If no: Single audit. Is there no requirement for a financial statement audit? If no: Single audit. For research and development: one agency, and its approval? If no: Single audit. At the end: It may elect one.
+fork
+- Do all the awards come from one program? | No > Single audit
+- Is there no requirement for a financial statement audit? | No > Single audit
+- For research and development: one agency, and its approval? | No > Single audit
+- (end) __It may elect one__
+```
 
 </MultipleChoice>
 
@@ -343,6 +389,21 @@ Polar University, a state university, expends \$60 million of federal awards acr
   > This is the flat threshold for total expenditures over \$100 million to \$1 billion.
 
 The Type A threshold depends on total federal awards expended. For totals over \$34 million up to \$100 million, it is 3% of total expenditures: 3% × \$60,000,000 = \$1,800,000. Programs that expend more than \$1,800,000 are Type A, and the rest are Type B. Low-risk auditee status affects only the coverage percentage in Step 4, and the size of the largest program does not enter the computation.
+
+```drawing
+id: FIG-AUD-00732
+# The total decides the threshold
+text: A table. $1,000,000 to $34 million: $1,000,000. Over $34 million to $100 million: 3%: here, $1,800,000. Over $100 million to $1 billion: $3,000,000.
+table Federal awards expended | Type A threshold
+- $1,000,000 to $34 million | $1,000,000
+- (hl) Over $34 million to $100 million | 3%: here, $1,800,000
+- Over $100 million to $1 billion | $3,000,000
+[phone]
+table Total expended | Threshold
+- Up to $34 million | $1,000,000
+- (hl) Up to $100 million | 3%: $1,800,000
+- Up to $1 billion | $3,000,000
+```
 
 </MultipleChoice>
 
@@ -520,6 +581,16 @@ Bear County, a low-risk auditee, expends \$24,000,000 of federal awards. Its maj
   > This is 40% of total expenditures with nothing subtracted. Bear County is a low-risk auditee, and its existing major programs count toward coverage.
 
 Step 4 makes the major programs every Type A program that is not low risk, plus the high-risk Type B programs, and then adds programs until coverage reaches 40% of total federal awards expended, or 20% for a low-risk auditee. Here the required coverage is 20% × \$24,000,000 = \$4,800,000. The new Type A program and the high-risk Type B program cover \$2,500,000 + \$600,000 = \$3,100,000, so the auditor adds programs, usually low-risk Type A programs, totaling at least \$4,800,000 - \$3,100,000 = \$1,700,000.
+
+```drawing
+id: FIG-AUD-00736
+# Two programs leave a gap of $1,700,000
+text: A bar. Needed: 20% of $24,000,000, or $4,800,000: $2,500,000 (Type A), $600,000 (Type B) and $1,700,000 (still to cover).
+stack max=4800000 Needed: 20% of $24,000,000, or $4,800,000
+- gray 2500000 $2,500,000 ;; Type A
+- gray 600000 $600,000 ;; Type B
+- green 1700000 __$1,700,000__ ;; Still to cover
+```
 
 </MultipleChoice>
 
@@ -714,6 +785,19 @@ The auditor of Bear County finds material noncompliance in only one of five majo
 
 In a single audit, materiality for compliance is judged separately for each major program, and the report on compliance gives a separate opinion on each. The \$60,000 of unallowable costs is far below the \$3,000,000 materiality for the financial statements but material to a \$500,000 program. Because it is not pervasive, that program receives a qualified opinion; the other four, with no material noncompliance, receive unmodified opinions.
 
+```drawing
+id: FIG-AUD-00741
+# Weigh the $60,000 against its own program
+text: Bars to compare. Materiality for the statements: $3,000,000: The rest and 2%. The program: $500,000: The rest and 12%. Material to that program alone, so only its opinion is qualified.
+stack max=3000000 Materiality for the statements: $3,000,000
+- gray 2940000 The rest
+- green 60000 2%
+stack max=500000 The program: $500,000
+- gray 440000 The rest
+- green 60000 __12%__
+small Material to that program alone, so only its opinion is qualified.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01228">
@@ -730,6 +814,15 @@ A flood destroys Grizzly Foundation's participant files for a major program befo
   > When the auditor cannot obtain sufficient appropriate evidence and the possible effects are material and pervasive to the program, the auditor disclaims an opinion on that program.
 
 A modified compliance opinion follows the logic of an audit report. Noncompliance the auditor finds leads to a qualified opinion, or an adverse opinion if it is pervasive to the program. An inability to obtain sufficient appropriate evidence leads to a qualified opinion, or a disclaimer if the possible effects are pervasive. The lost files are a scope limitation the auditor judged pervasive to the program, so the auditor disclaims an opinion on that program's compliance.
+
+```drawing
+id: FIG-AUD-00742
+# Lost files are missing evidence, not noncompliance
+text: A table. Noncompliance found, Material: Qualified; And pervasive: Adverse. Evidence missing, Material: Qualified; And pervasive: Disclaimer.
+table What went wrong | Material | And pervasive
+- Noncompliance found | Qualified | Adverse
+- Evidence missing | Qualified | __Disclaimer__
+```
 
 </MultipleChoice>
 
@@ -789,6 +882,17 @@ In a sample from a major program of Kodiak Partners, the auditor finds \$12,000 
   > The likely questioned costs already include the \$12,000 found in the sample, so adding the two counts it twice.
 
 Federal award findings include significant deficiencies and material weaknesses in internal control over major programs, material noncompliance, known or likely fraud, and known questioned costs whenever known or likely questioned costs exceed \$25,000 for a type of compliance requirement in a major program. The noncompliance here is not material, but likely questioned costs of \$38,000 exceed \$25,000, so the auditor reports a finding with the \$12,000 of known questioned costs, along with the criteria, condition, cause, effect, and a recommendation.
+
+```drawing
+id: FIG-AUD-00743
+# The $38,000 triggers the finding, and it reports $12,000
+text: Bars to compare. Likely questioned costs: $38,000: $12,000 (known, and reported) and $26,000 (estimated). The test: $25,000.
+stack max=38000 Likely questioned costs: $38,000
+- green 12000 __$12,000__ ;; Known, and reported
+- (hatch) 26000 $26,000 ;; Estimated
+stack max=38000 The test
+- gray 25000 $25,000
+```
 
 </MultipleChoice>
 
@@ -908,6 +1012,19 @@ Polar University, a state university, expends \$50,000,000 of federal awards in 
 
 Total federal awards expended of \$50,000,000 fall in the over \$34 million to \$100 million tier, so the Type A threshold is 3% × \$50,000,000 = \$1,500,000. A low-risk auditee needs unmodified opinions on its financial statements and SEFA in each of the two preceding audit periods; Polar's qualified SEFA opinion fails that test, so its major programs must cover at least 40% × \$50,000,000 = \$20,000,000.
 
+```drawing
+id: FIG-AUD-00747
+# One qualified opinion doubles the coverage
+text: Bars to compare. For a low-risk auditee: 20%: $10,000,000 and Not required. For Polar: 40%: $20,000,000 and Not required. The Type A threshold is the same either way: 3% of $50,000,000, or $1,500,000.
+stack max=50000000 For a low-risk auditee: 20%
+- gray 10000000 $10,000,000
+- (hatch) 40000000 Not required
+stack max=50000000 For Polar: 40%
+- green 20000000 __$20,000,000__
+- (hatch) 30000000 Not required
+small The Type A threshold is the same either way: 3% of $50,000,000, or $1,500,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01234">
@@ -924,6 +1041,18 @@ In a single audit, 8 of Bear County's 12 Type A programs are low risk. Of six Ty
   > This ignores the limit. The auditor is not required to identify more high-risk Type B programs than at least one-fourth of the number of low-risk Type A programs, rounded up.
 
 In Step 3, the auditor risk-assesses the Type B programs that exceed 25% of the Type A threshold, but is not required to identify more high-risk Type B programs as major programs than at least one-fourth of the number of low-risk Type A programs identified in Step 2, rounded up to the next whole number (and if there are zero low-risk Type A programs, no Type B risk assessments are required). Bear County has 8 low-risk Type A programs, so the auditor must identify no more than 2 high-risk Type B programs, even though five could qualify.
+
+```drawing
+id: FIG-AUD-00748
+# The low-risk Type A programs set the limit for Type B
+text: Bars to compare. Low-risk Type A programs: 8: 2 (one-fourth) and 6. Type B programs that could be high risk: 5: 2 (required) and 3 (not required).
+stack max=8 Low-risk Type A programs: 8
+- green 2 __2__ ;; One-fourth
+- gray 6 6
+stack max=8 Type B programs that could be high risk: 5
+- green 2 __2__ ;; Required
+- (hatch) 3 3 ;; Not required
+```
 
 </MultipleChoice>
 
@@ -975,5 +1104,17 @@ The single audit reports for Grizzly County's year ended September 30, Year 1, a
   > June 30 is nine months after year-end, but the deadline is the earlier of that date and 30 days after the county received the reports.
 
 The reporting package is due by the earlier of 30 calendar days after the auditee receives the auditor's reports (June 19, Year 2) or nine months after the end of the audit period (June 30, Year 2), so it was due June 19 and the June 25 submission was late. An auditee is low risk only if, in each of the two preceding audit periods, its single audits were performed annually and submitted on time, among other conditions. For the fiscal year ending September 30, Year 2, the preceding periods include the late one, so the county does not qualify.
+
+```drawing
+id: FIG-AUD-00751
+# The package came in six days late
+text: A timeline. May 20: Reports received. June 19: 30 days later: due. June 25: Submitted. June 30: Nine months after year-end. A late package keeps the county from being a low-risk auditee next year.
+timeline 0..41 pad=60
+- 0 w=300 May 20 ;; Reports received
+- 30 w=300 __June 19__ ;; 30 days later: due
+- 36 ^ w=300 June 25 ;; Submitted
+- 41 w=340 June 30 ;; Nine months after year-end
+small A late package keeps the county from being a low-risk auditee next year.
+```
 
 </MultipleChoice>

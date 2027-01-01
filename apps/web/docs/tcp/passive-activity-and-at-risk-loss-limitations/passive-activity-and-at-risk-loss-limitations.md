@@ -118,6 +118,19 @@ At the start of the year, Casey becomes a limited partner in Kodiak Partners by 
 
 Casey's basis is \$30,000 + \$10,000 + \$25,000 = \$65,000, so the whole \$60,000 loss clears the basis limit. The amount at risk leaves out the nonrecourse debt: \$30,000 + \$10,000 = \$40,000. The \$20,000 excess is suspended under §465 until Casey's amount at risk increases. The \$40,000 that clears moves on to the passive activity rules, where a limited partner's loss is almost always passive.
 
+```drawing
+id: FIG-TCP-00154
+# Equipment counts at its basis, and the debt not at all
+text: Bars to compare. What makes up Casey's basis: $30,000 (cash), $10,000 (equipment) and $25,000 (debt: not at risk). Casey's $60,000 loss: $40,000 (clears the limit) and $20,000 (suspended).
+stack max=65000 What makes up Casey's basis
+- gray 30000 $30,000 ;; Cash
+- gray 10000 $10,000 ;; Equipment
+- (hatch) 25000 $25,000 ;; Debt: not at risk
+stack max=65000 Casey's $60,000 loss
+- green 40000 $40,000 ;; Clears the limit
+- (hatch) 20000 $20,000 ;; Suspended
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00119">
@@ -195,6 +208,21 @@ In 2026, Avery is a limited partner in Kodiak Partners and in Panda Industries L
 
 Both partnership interests are passive activities, because Avery does not materially participate in either business. Netting them leaves a \$24,000 net passive loss (\$30,000 - \$6,000), which is suspended, assigned to Kodiak, and carried forward. Avery deducts \$6,000 of the Kodiak loss, against the Panda income. The \$22,000 of dividends and interest is portfolio income and the \$95,000 of wages is active income, so neither can absorb a passive loss.
 
+```drawing
+id: FIG-TCP-00157
+# Only passive income can absorb a passive loss
+text: A table. Panda Industries LP, passive, Amount: $6,000; Kodiak loss it absorbs: $6,000. Dividends and interest, portfolio, Amount: 22,000; Kodiak loss it absorbs: 0. Wages, active, Amount: 95,000; Kodiak loss it absorbs: 0.
+table Avery's income | Amount | Kodiak loss it absorbs
+- Panda Industries LP, passive | $6,000 | __$6,000__
+- Dividends and interest, portfolio | 22,000 | 0
+- Wages, active | 95,000 | 0
+[phone]
+table Income | Amount | Absorbs
+- Panda, passive | $6,000 | __$6,000__
+- Portfolio | 22,000 | 0
+- Wages | 95,000 | 0
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00122">
@@ -211,6 +239,23 @@ Robin rents out a house under a one-year lease, approving tenants, rent, and rep
   > This treats the cottage loss as nonpassive because the cottage is not a rental activity. That only sends it to the material participation tests, and Robin meets none of them.
 
 The house is a rental real estate activity in which Robin actively participates, so its \$10,000 loss is deductible under the \$25,000 allowance, which her \$95,000 of MAGI does not reduce. The cottage's average guest stay is 7 days or less, so it is not a rental activity at all. That takes it outside the allowance and sends it to the material participation tests, and Robin meets none: her 80 hours are not more than 100, and the management company's staff participate more than she does. The cottage loss is passive, and with no passive income, all \$30,000 is suspended.
+
+```drawing
+id: FIG-TCP-00158
+# A four-day stay is not a rental
+text: A table. Average stay, House: One year; Cottage: Four days. Tax rules see, House: A rental; Cottage: A business. Robin's part, House: Active: picks tenants; Cottage: 80 hours: too few. Deductible, House: $10,000; Cottage: $0.
+table | House | Cottage
+- Average stay | One year | Four days
+- Tax rules see | A rental | A business
+- Robin's part | Active: picks tenants | 80 hours: too few
+- (total) Deductible | $10,000 | $0
+[phone]
+table | House | Cottage
+- Stay | One year | Four days
+- Seen as | A rental | A business
+- Robin | Active | 80 hours
+- (total) Deducted | $10,000 | $0
+```
 
 </MultipleChoice>
 
@@ -246,6 +291,17 @@ Each of the following individuals owns an interest in a trade or business that i
   > Test 5 looks back 10 years. The owner materially participated in seven of the years 2016 through 2025, more than the five the test requires, even with no hours in 2026.
 
 A taxpayer materially participates by meeting any one of the seven tests. The retired owner meets test 5, material participation in any 5 of the 10 preceding years, so the business stays nonpassive for several years after retirement. The limited partner is held to tests 1, 5, and 6 and meets none. The investor's 90 hours fall short of the 100-hour tests, and investor-type work does not count anyway. The owner with exactly 100 hours fails test 3, which requires more than 100 hours, and test 2, because the employee did as much work. For the other three, income or loss from the business is passive.
+
+```drawing
+id: FIG-TCP-00159
+# Earlier years of full-time work still count in 2026
+text: A timeline. Retires. 2026: No hours. A period: Full time: more than 5 of the 10 years.
+timeline 2016..2027
+- year gray 2016..2026 The 10 years before 2026
+- 2024 w=420 Retires
+- 2026 w=300 __2026__ ;; No hours
+- span green 2018..2024 Full time: more than 5 of the 10 years
+```
 
 </MultipleChoice>
 
@@ -318,6 +374,18 @@ In 2026, Kerry has three passive activities and no other passive income or loss.
 
 The net passive loss is \$20,000 - \$45,000 - \$15,000 = (\$40,000), and Kerry cannot deduct it against nonpassive income. It is allocated among the loss activities in proportion to their losses: \$30,000 to Activity B (45/60) and \$10,000 to Activity C (15/60). If Kerry later sells her entire interest in Activity B to an unrelated buyer in a fully taxable sale, B's \$30,000 is released, while C's \$10,000 stays suspended until Kerry has passive income or disposes of C.
 
+```drawing
+id: FIG-TCP-00162
+# B has three-fourths of the losses, so three-fourths waits
+text: Bars to compare. Losses of 2026: $60,000: $45,000 (activity B) and $15,000 (activity C). Suspended, after A's $20,000 of income: $40,000: $30,000 (activity B) and $10,000 (activity C).
+stack max=60000 Losses of 2026: $60,000
+- green 45000 $45,000 ;; Activity B
+- gray 15000 $15,000 ;; Activity C
+stack max=60000 Suspended, after A's $20,000 of income: $40,000
+- green 30000 $30,000 ;; Activity B
+- gray 10000 $10,000 ;; Activity C
+```
+
 </MultipleChoice>
 
 #### Property Rented to the Owner's Business {/* #property-rented-to-the-owners-business */}
@@ -344,6 +412,18 @@ Hayden leases a warehouse to Panda Industries, an S corporation in which Hayden 
   > This suspends the whole loss. The \$5,000 of income from the other partnership is passive, so it absorbs part of the Kodiak loss.
 
 The Kodiak loss is passive, so it can offset only passive income. The warehouse rent would ordinarily be passive rental income, but Hayden materially participates in Panda Industries, the business that uses the warehouse, so the self-rental rule makes the \$36,000 nonpassive. That leaves \$5,000 of passive income from the other partnership. Hayden deducts \$5,000 of the Kodiak loss, and \$40,000 is suspended and carried forward.
+
+```drawing
+id: FIG-TCP-00163
+# Rent from Hayden's own company absorbs nothing
+text: Bars to compare. Income that looks passive: $5,000 (passive) and $36,000 (self-rental: not passive). The Kodiak loss: $45,000: $5,000 (used) and $40,000 (suspended).
+stack max=45000 Income that looks passive
+- green 5000 $5,000 ;; Passive
+- gray 36000 $36,000 ;; Self-rental: not passive
+stack max=45000 The Kodiak loss: $45,000
+- green 5000 $5,000 ;; Used
+- (hatch) 40000 $40,000 ;; Suspended
+```
 
 </MultipleChoice>
 
@@ -399,6 +479,18 @@ Sam, who is single, owns a rental house. Sam approves tenants, sets the rent, an
 
 Sam actively participates, so up to \$25,000 of rental loss can offset nonpassive income, reduced by 50% of MAGI above \$100,000: \$25,000 - \$5,000 = \$20,000. Sam deducts \$20,000, and the other \$8,000 is suspended until Sam has passive income or sells the house. Using a property manager does not prevent active participation, because Sam still makes the management decisions.
 
+```drawing
+id: FIG-TCP-00164
+# At $110,000 of MAGI, $5,000 of the allowance is gone
+text: Bars to compare. The $25,000 allowance: $20,000 (left) and $5,000 (phased out). Sam's rental loss: $28,000: $20,000 (deducted) and $8,000 (suspended).
+stack max=28000 The $25,000 allowance
+- gray 20000 $20,000 ;; Left
+- (hatch) 5000 $5,000 ;; Phased out
+stack max=28000 Sam's rental loss: $28,000
+- green 20000 $20,000 ;; Deducted
+- (hatch) 8000 $8,000 ;; Suspended
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00129">
@@ -415,6 +507,23 @@ Dana is married, files a separate return for 2026, and lived apart from her spou
   > This halves the allowance but not the threshold. For a separate filer who lived apart, the phase-out starts at \$50,000 of MAGI, so Dana's allowance is already reduced.
 
 A married taxpayer filing separately who lived apart from the spouse for the whole year gets a \$12,500 allowance, reduced by 50% of MAGI above \$50,000 and gone at \$75,000. Dana's allowance is \$12,500 - \$5,000 = \$7,500, so she deducts \$7,500 of the \$16,000 loss and \$8,500 is suspended. Had Dana lived with her spouse at any time in 2026, the allowance would have been zero.
+
+```drawing
+id: FIG-TCP-00165
+# Filing separately cuts the allowance in half
+text: A line chart of the rental loss allowance by modified AGI, for a married taxpayer who files separately and lived apart all year. The allowance is $12,500 up to $50,000 of MAGI, falls by 50 cents for each dollar above it, and is gone at $75,000. Dana, at $60,000, has an allowance of $7,500.
+chart h=400 x=35..85 y=0..15000:5000 $ xt="50 $50, 60 $60, 75 $75" right=30
+- line green 35,12500 50,12500 75,0 85,0
+- dot dark 60,7500 at=62,9200 ;; Dana can deduct $7,500
+- note 36,13300 ;; $12,500
+small Modified AGI, in thousands
+[phone]
+chart h=420 x=35..85 y=0..15000:5000 $ xt="50 $50, 60 $60, 75 $75" right=20
+- line green 35,12500 50,12500 75,0 85,0
+- dot dark 60,7500 at=61.5,9600 ;; Dana: $7,500
+- note 36,13300 ;; $12,500
+small Modified AGI, in thousands
+```
 
 </MultipleChoice>
 
@@ -495,6 +604,25 @@ Reese's MAGI for 2026 is \$130,000. Reese owns a rental house, actively particip
 
 Passive income and losses are netted first: \$26,000 - \$8,000 = \$18,000 of net passive loss, all from the rental. At \$130,000 of MAGI, the allowance is \$25,000 - 50% × \$30,000 = \$10,000, so Reese deducts \$10,000 against nonpassive income and \$8,000 stays suspended. In all, \$18,000 of the rental loss is used in 2026: \$8,000 against the partnership income and \$10,000 against wages and other nonpassive income.
 
+```drawing
+id: FIG-TCP-00167
+# The partnership's income goes first, then the allowance
+text: A running total: Rental loss, $26,000; Kodiak's income, minus $8,000; allowance, minus $10,000; suspended, $8,000. The allowance is $25,000 less half of the $30,000 of MAGI above $100,000.
+bridge h=360 $
+- (start) Rental loss | 26000
+- Kodiak's // income | -8000
+- Allowance | -10000
+- (total) Suspended | 8000
+small The allowance is $25,000 less half of the $30,000 of MAGI above $100,000.
+[phone]
+table | Amount
+- Rental loss | $26,000
+- Kodiak's income | (8,000)
+- Allowance | (10,000)
+- (total) Suspended | $8,000
+small The allowance is $25,000 less half of the $30,000 of MAGI above $100,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00132">
@@ -511,6 +639,17 @@ Each of the following people owns an interest in rental real estate, has MAGI of
   > A married taxpayer filing separately who lived with the spouse at any time during the year gets no allowance.
 
 The allowance requires active participation, which in turn requires at least a 10% interest in the property and bona fide involvement in management decisions. A limited partner is treated as not actively participating, even with a large stake and real involvement, and a married taxpayer filing separately who lived with the spouse during the year gets no allowance. The 50% co-owner meets both requirements, and at \$80,000 of MAGI the full \$25,000 allowance is available.
+
+```drawing
+id: FIG-TCP-00168
+# Who can use the $25,000 allowance
+text: Questions in order. Do you own at least 10%? If no: The 5% co-owner: none. Are you more than a limited partner? If no: The 20% partner: none. Filing separately, did you live apart all year? If no: Lived together in March: none. At the end: The 50% co-owner: up to $25,000.
+fork
+- Do you own at least 10%? | No > The 5% co-owner: none
+- Are you more than a limited partner? | No > The 20% partner: none
+- Filing separately, did you live apart all year? | No > Lived together in March: none
+- (end) The 50% co-owner: up to $25,000
+```
 
 </MultipleChoice>
 
@@ -538,6 +677,16 @@ At the end of 2025, Ellis had \$36,000 of suspended passive losses from Sun Bear
   > This treats the suspended loss as nonpassive now that Ellis materially participates. What is left after the activity's income and other passive income cannot offset wages.
 
 Sun Bear Sporting LLC is a former passive activity in 2026. Its suspended losses can offset its own income for the year, \$20,000, even though Ellis now materially participates. The \$16,000 left is still a passive loss, so it offsets the \$8,000 of net income from the partnership, and the last \$8,000 stays suspended. It cannot offset Ellis's wages until Sun Bear Sporting produces more income or Ellis sells the interest.
+
+```drawing
+id: FIG-TCP-00169
+# The old losses meet the LLC's own income first
+text: A bar. Ellis's suspended losses: $36,000: $20,000 (the LLC's income), $8,000 (partnership income) and $8,000 (suspended).
+stack max=36000 Ellis's suspended losses: $36,000
+- green 20000 $20,000 ;; The LLC's income
+- green 8000 $8,000 ;; Partnership // income
+- (hatch) 8000 $8,000 ;; Suspended
+```
 
 </MultipleChoice>
 
@@ -612,6 +761,18 @@ Kai and Lee's \$238,000 excess business loss for 2026 became part of their NOL c
 
 An excess business loss becomes part of the NOL, which carries forward indefinitely but generally cannot be carried back. The NOL deduction is limited to 80% of taxable income computed without it: 80% × \$250,000 = \$200,000. The couple deducts \$200,000, reports \$50,000 of taxable income, and carries \$38,000 to 2028. The NOL deduction is not a business deduction for §461(l), so the excess business loss limit does not apply to it again.
 
+```drawing
+id: FIG-TCP-00172
+# The NOL can cover only 80% of the 2027 income
+text: Bars to compare. Taxable income before the NOL: $250,000: $200,000 (covered by the NOL) and $50,000 (still taxed). The NOL: $238,000: $200,000 (used in 2027) and $38,000 (to 2028).
+stack max=250000 Taxable income before the NOL: $250,000
+- green 200000 $200,000 ;; Covered by the NOL
+- gray 50000 $50,000 ;; Still taxed
+stack max=250000 The NOL: $238,000
+- green 200000 $200,000 ;; Used in 2027
+- dark 38000 $38,000 ;; To 2028
+```
+
 </MultipleChoice>
 
 ---
@@ -658,6 +819,16 @@ Taylor has \$70,000 of suspended passive losses from a limited partnership inter
 
 A fully taxable sale of the entire interest to an unrelated party releases all \$70,000 of suspended losses. The activity's losses net with the \$25,000 gain on the sale, leaving a \$45,000 loss, which then offsets the \$15,000 of net income from Taylor's other passive activity. The remaining \$30,000 is a nonpassive loss, deductible against wages, interest, or any other income. All \$70,000 is used in 2026; the order decides only which income it offsets.
 
+```drawing
+id: FIG-TCP-00173
+# Released losses meet passive income first
+text: A bar. Taylor's released losses: $70,000: $25,000 (gain on the sale), $15,000 (other passive income) and $30,000 (wages and interest).
+stack max=70000 Taylor's released losses: $70,000
+- gray 25000 $25,000 ;; Gain on the sale
+- gray 15000 $15,000 ;; Other // passive income
+- green 30000 $30,000 ;; Wages and interest
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00138">
@@ -674,6 +845,16 @@ Morgan dies in 2026 owning a limited partnership interest in Panda Industries LP
   > This treats death as a fully taxable sale that releases every suspended loss. The heir's stepped-up basis replaces part of them.
 
 When a passive activity passes at death, the heir's basis steps up to the \$180,000 fair market value, \$30,000 more than Morgan's basis. That \$30,000 of suspended losses is never deducted, because the step-up already gives its benefit to the heir. The other \$20,000 is deductible on Morgan's final return against any type of income.
+
+```drawing
+id: FIG-TCP-00174
+# The step-up uses up $30,000 of Morgan's losses
+text: A bar. Suspended losses: $50,000: $30,000 (lost: the heir gets the step-up) and $20,000 (on the final return). The basis rises from $150,000 to $180,000 at death.
+stack max=50000 Suspended losses: $50,000
+- (hatch) 30000 $30,000 ;; Lost: the heir gets the step-up
+- green 20000 $20,000 ;; On the final return
+small The basis rises from $150,000 to $180,000 at death.
+```
 
 </MultipleChoice>
 
@@ -702,6 +883,17 @@ Parker gives a limited partnership interest in Kodiak Partners to a niece. Just 
 
 Suspended passive losses on a gifted interest are not deducted by anyone. They are added to the basis of the interest immediately before the transfer: \$30,000 + \$20,000 = \$50,000, and the niece takes that basis for figuring a gain. Because the interest's \$42,000 value is less than \$50,000, her basis for figuring a loss is \$42,000. If she later sells for \$36,000, she has a \$6,000 loss, and \$8,000 of Parker's suspended losses never produces a deduction for anyone.
 
+```drawing
+id: FIG-TCP-00175
+# The losses go into the niece's basis for a gain
+text: A timeline. $30,000: Parker's basis. $42,000: Value: basis for a loss. $50,000: Basis for a gain. A period: $20,000 of suspended losses added.
+timeline 25..55
+- 30 w=420 $30,000 ;; Parker's basis
+- 42 w=420 __$42,000__ ;; Value: basis for a loss
+- 50 w=420 __$50,000__ ;; Basis for a gain
+- span gray 30..50 $20,000 of suspended losses added
+```
+
 </MultipleChoice>
 
 ---
@@ -726,6 +918,27 @@ Harper, a limited partner in Kodiak Partners, does not materially participate. B
   > This ignores Harper's \$8,000 of income from another passive activity, which the passive loss offsets.
 
 Work the hurdles in order. The basis limit allows \$50,000 of the \$65,000 loss and suspends \$15,000 under §704(d). The at-risk limit allows \$20,000 of that \$50,000 and suspends \$30,000 under §465. The passive activity rules let the \$20,000 offset the \$8,000 of passive income and suspend \$12,000 under §469. Harper deducts \$8,000. Basis and the amount at risk both end the year at zero, because each falls by the loss that cleared it, even though the passive rules suspended part of that loss.
+
+```drawing
+id: FIG-TCP-00176
+# Three limits take their share of the $65,000 loss
+text: A running total: Harper's loss, $65,000; no basis, minus $15,000; not at risk, minus $30,000; passive, minus $12,000; deducted, $8,000. Basis is $50,000, the amount at risk $20,000, and passive income $8,000.
+bridge h=360 $
+- (start) Harper's // loss | 65000
+- No basis | -15000
+- Not at risk | -30000
+- Passive | -12000
+- (total) Deducted | 8000
+small Basis is $50,000, the amount at risk $20,000, and passive income $8,000.
+[phone]
+table | Amount
+- Harper's loss | $65,000
+- No basis | (15,000)
+- Not at risk | (30,000)
+- Passive | (12,000)
+- (total) Deducted | $8,000
+small Basis is $50,000, the amount at risk $20,000, and passive income $8,000.
+```
 
 </MultipleChoice>
 
@@ -765,6 +978,18 @@ In 2026, Lennon buys a rental house for \$300,000, paying \$15,000 in cash and g
 
 Qualified nonrecourse financing cannot come from the seller, so the \$285,000 note is not at risk, and Lennon's amount at risk is the \$15,000 of cash. The at-risk limit allows \$15,000 of the \$22,000 loss and suspends \$7,000 under §465. The \$15,000 then meets the passive rules: Lennon actively participates, and at \$110,000 of MAGI the allowance is \$25,000 - 50% × \$10,000 = \$20,000, so all \$15,000 offsets nonpassive income. The \$7,000 waits until Lennon's amount at risk increases.
 
+```drawing
+id: FIG-TCP-00177
+# The seller's note leaves only the cash at risk
+text: Bars to compare. At-risk limit on the $22,000 loss: $15,000 (the cash paid) and $7,000 (suspended). Allowance at $110,000 of MAGI: $20,000: $15,000 (deducted) and $5,000 (unused).
+stack max=22000 At-risk limit on the $22,000 loss
+- green 15000 $15,000 ;; The cash paid
+- (hatch) 7000 $7,000 ;; Suspended
+stack max=22000 Allowance at $110,000 of MAGI: $20,000
+- green 15000 $15,000 ;; Deducted
+- gray 5000 $5,000 ;; Unused
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00142">
@@ -798,6 +1023,18 @@ Corey owns a restaurant, a bakery, and a car wash and has not grouped them. In 2
   > The restaurant and the bakery are significant participation activities, with more than 100 hours each, and together they exceed 500 hours.
 
 A significant participation activity is a trade or business in which the taxpayer participates more than 100 hours but does not otherwise materially participate. If the hours in all of them exceed 500, the taxpayer materially participates in each (test 4). The restaurant (300 hours) and the bakery (220 hours) qualify and total 520, so both are nonpassive. The car wash, at 90 hours, is not a significant participation activity and meets no other test, so it is passive.
+
+```drawing
+id: FIG-TCP-00179
+# Only businesses with over 100 hours are added up
+text: Bars to compare. Together: 520 hours: 300 hours (restaurant), 220 hours (bakery) and 500 hours. Alone, and under 100 hours: 90 hours (car wash: left out).
+stack max=600 Together: 520 hours
+- green 300 300 hours ;; Restaurant
+- green 220 220 hours ;; Bakery
+- (mark) 500 500 hours
+stack max=600 Alone, and under 100 hours
+- gray 90 90 hours ;; Car wash: left out
+```
 
 </MultipleChoice>
 
@@ -833,6 +1070,17 @@ Sasha's only job is 1,800 hours a year as a real estate agent in a brokerage Sas
 
 Sasha meets both real estate professional tests through the brokerage: more than 750 hours, and all of Sasha's personal services in real property businesses. That only removes the rule that rentals are passive per se. Sasha must still materially participate in each rental, and 80 hours a house, or 240 for all three even if they were combined, meets no test. The rentals stay passive, and the \$25,000 allowance for active participation, reduced by 50% of MAGI over \$100,000, lets Sasha deduct \$10,000. The other \$35,000 is suspended.
 
+```drawing
+id: FIG-TCP-00181
+# Sasha passes two tests and fails the third
+text: Questions in order. Over 750 hours in real property? (1,800 hours). If no: Passive. More than half of all work? (Sasha's only job). If no: Passive. Material participation in the houses? (80 hours each). If no: Passive: $10,000 allowed. At the end: Nonpassive.
+fork
+- Over 750 hours in real property? ;; 1,800 hours | No > Passive
+- More than half of all work? ;; Sasha's only job | No > Passive
+- Material participation in the houses? ;; 80 hours each | No > __Passive: $10,000 allowed__
+- (end) Nonpassive
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00146">
@@ -850,6 +1098,16 @@ Kendall and Ari file jointly for 2026. Kendall's sole proprietorship, in which K
 
 The limits apply in order. Kendall has \$540,000 at risk, so \$540,000 of the \$600,000 loss clears §465 and \$60,000 is suspended in the activity until the amount at risk increases. The excess business loss is the amount by which the allowed \$540,000 exceeds business income (none) plus the \$512,000 joint threshold: \$28,000. It becomes part of the NOL carried to 2027, and \$512,000 of the loss offsets Ari's wages in 2026.
 
+```drawing
+id: FIG-TCP-00182
+# The at-risk limit comes before the cap
+text: A bar. Kendall's loss: $600,000: $60,000 (not at risk), $512,000 (against Ari's wages in 2026) and $28,000 (excess: to 2027).
+stack max=600000 Kendall's loss: $600,000
+- (hatch) 60000 $60,000 ;; Not // at risk
+- gray 512000 $512,000 ;; Against Ari's wages in 2026
+- green 28000 $28,000 ;; Excess: to 2027
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00147">
@@ -866,6 +1124,18 @@ In 2026, Ellery sells Ellery's entire limited partnership interest in Polar Vent
   > This releases all the losses, as in a sale for cash. On an installment sale, they are released year by year as the gain is recognized.
 
 An installment sale of the entire interest to an unrelated party is a qualifying disposition, but the suspended losses are released over the years the gain is recognized. The release follows the ratio of each year's recognized gain to the total gross profit. In 2026, Ellery recognizes 25% of the \$100,000 gross profit, so 25% of the \$60,000, or \$15,000, is released. The other \$45,000 is released in later years as the payments bring in the rest of the gain.
+
+```drawing
+id: FIG-TCP-00183
+# A quarter of the gain frees a quarter of the losses
+text: Bars to compare. Gross profit: $100,000: $25,000 (in 2026) and $75,000 (later years). Suspended losses: $60,000: $15,000 (released) and $45,000 (released later).
+stack max=100000 Gross profit: $100,000
+- green 25000 $25,000 ;; In 2026
+- gray 75000 $75,000 ;; Later years
+stack max=100000 Suspended losses: $60,000
+- green 15000 $15,000 ;; Released
+- gray 45000 $45,000 ;; Released later
+```
 
 </MultipleChoice>
 

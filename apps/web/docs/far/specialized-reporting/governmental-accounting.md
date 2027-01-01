@@ -164,6 +164,20 @@ Bear City pays its general obligation bonds from its General Fund. On January 1,
 
 Under modified accrual, principal and interest on general long-term debt are generally recognized as expenditures when they are due. In Year 1, interest of \$120,000 was due on April 1 and again on October 1, and \$200,000 of principal was due on October 1: \$120,000 + \$120,000 + \$200,000 = \$440,000. The interest that accrued after October 1 is not due until April 1, Year 2, so the General Fund does not report it for Year 1; the government-wide statements, on the accrual basis, do.
 
+```drawing
+id: FIG-FAR-01515
+# The General Fund reports what came due in Year 1
+text: A timeline. April 1: $120,000 of interest. October 1: $120,000 of interest and $200,000 of principal. April 1: Next payment. A period: Due: $440,000. A period: Interest not yet due.
+timeline 0..17 pad=0
+- year gray 0..12 Year 1
+- year gray 12..17 Year 2
+- 3 w=300 April 1 ;; $120,000 of interest
+- 9 w=420 October 1 ;; $120,000 of interest // and $200,000 of principal
+- 15 w=300 April 1 ;; Next payment
+- span green 0..9 Due: $440,000
+- span gray 9..15 Interest not yet due
+```
+
 </MultipleChoice>
 
 ### Property Taxes Collected in Advance {/* #property-taxes-collected-in-advance */}
@@ -255,6 +269,19 @@ Bear City recognizes debt service expenditures early whenever GASB standards all
 
 A governmental fund generally reports principal and interest on general long-term debt when they are due. The exception: if resources were provided to the debt service fund during the year for a payment due early in the next year, no more than a month later, the government may report the expenditure and the liability in the current year. The January 10 payment qualifies, so the fund reports a \$500,000 liability. The April 1 payment is due too far into Year 2, so the fund reports it when it is due, even though its resources are already there.
 
+```drawing
+id: FIG-FAR-01516
+# Only the January payment is close enough to report early
+text: A timeline. December: Receives $750,000. December 31: Year-end. January 10: $500,000 due. January 31: One month later. April 1: $250,000 due: too late. A period: Year 1, if it chooses.
+timeline 0..4 pad=110
+- 0 w=340 December ;; Receives $750,000
+- 1 w=300 December 31 ;; Year-end
+- 1.33 ^ w=340 January 10 ;; $500,000 due
+- 2 w=300 January 31 ;; One month later
+- 4 w=340 April 1 ;; $250,000 due: // __=yellow too late__
+- span green 1..2 Year 1, if it chooses
+```
+
 </MultipleChoice>
 
 ---
@@ -308,6 +335,25 @@ What amount should the utility report as total expenses for Year 1 in its statem
   > This expenses the \$600,000 cost of the equipment, much as a governmental fund reports a capital outlay expenditure. An enterprise fund capitalizes the equipment and depreciates it.
 
 An enterprise fund uses the economic resources measurement focus and the accrual basis, like a business. It capitalizes the equipment and records \$100,000 of depreciation, accrues six months of interest on the bonds, and treats the bond proceeds and the repayment of the advance as changes in liabilities, not as revenues or expenses: \$1,200,000 + \$100,000 + \$50,000 = \$1,350,000. The \$3,000,000 of water bills is operating revenue.
+
+```drawing
+id: FIG-FAR-01517
+# What the utility paid or received is not its expense
+text: A table. Salaries, power, and chemicals, Cash in Year 1: $1,200,000; Expense: $1,200,000. Equipment: one of six years, Cash in Year 1: 600,000; Expense: 100,000. Bonds: six months of interest, Cash in Year 1: 2,000,000; Expense: 50,000. Advance repaid, Cash in Year 1: 300,000; Expense: None. Total expenses, Expense: $1,350,000.
+table | Cash in Year 1 | Expense
+- Salaries, power, and chemicals | $1,200,000 | $1,200,000
+- Equipment: one of six years | 600,000 | __100,000__
+- Bonds: six months of interest | 2,000,000 | __50,000__
+- Advance repaid | 300,000 | None
+- (total) Total expenses | | $1,350,000
+[phone]
+table | Cash | Expense
+- Salaries, power, chemicals | $1,200,000 | $1,200,000
+- Equipment | 600,000 | __100,000__
+- Bonds | 2,000,000 | __50,000__
+- Advance | 300,000 | None
+- (total) Total | | $1,350,000
+```
 
 </MultipleChoice>
 
@@ -629,6 +675,19 @@ In Year 1, Bear City's General Fund paid police salaries of \$2,000,000. On Janu
 
 A governmental fund uses the current financial resources focus and the modified accrual basis. Buying a capital asset uses current financial resources, so the \$600,000 is a capital outlay expenditure, and expenditures are \$2,000,000 + \$600,000 = \$2,600,000. The government-wide statements use the economic resources focus and the accrual basis: the vehicles are capital assets depreciated at \$600,000 ÷ 5 = \$120,000 a year, and expenses are \$2,000,000 + \$120,000 = \$2,120,000. The \$480,000 difference is one of the items that reconcile the two statements.
 
+```drawing
+id: FIG-FAR-01518
+# One statement takes the vehicles at once, one a fifth
+text: Bars to compare. General Fund: $2,600,000 of expenditures: $2,000,000 (salaries) and $600,000 (vehicles). Government-wide: $2,120,000 of expenses: $2,000,000 (salaries) and $120,000 (vehicles). The other $480,000 is still an asset in the government-wide statements.
+stack max=2600000 General Fund: $2,600,000 of expenditures
+- gray 2000000 $2,000,000 ;; Salaries
+- green 600000 $600,000 ;; Vehicles
+stack max=2600000 Government-wide: $2,120,000 of expenses
+- gray 2000000 $2,000,000 ;; Salaries
+- green 120000 $120,000 ;; Vehicles
+small The other $480,000 is still an asset in the government-wide statements.
+```
+
 </MultipleChoice>
 
 ### Bond Premiums and Issuance Costs {/* #bond-premiums-and-issuance-costs */}
@@ -707,6 +766,18 @@ State law requires Bear City to spend its share of a state motor fuel tax on roa
 
 A specific revenue source restricted to a purpose other than debt service or capital projects is reported in a special revenue fund. That fund uses modified accrual, so revenue is recognized when it is measurable and available. The December share was known at year-end and collected within Bear City's 60-day availability period: \$1,100,000 + \$100,000 = \$1,200,000.
 
+```drawing
+id: FIG-FAR-01519
+# The purpose of the money picks the fund
+text: Questions in order. Is it for repaying debt? If yes: Debt service fund. Is it for building or buying capital assets? If yes: Capital projects fund. May only its earnings be spent? If yes: Permanent fund. Is it restricted to some other purpose? If no: General Fund. At the end: Special revenue fund.
+fork
+- Is it for repaying debt? | Yes > Debt service fund
+- Is it for building or buying capital assets? | Yes > Capital projects fund
+- May only its earnings be spent? | Yes > Permanent fund
+- Is it restricted to some other purpose? | No > General Fund
+- (end) Special revenue fund
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00796">
@@ -723,6 +794,24 @@ Bear City Electric, an enterprise fund of Bear City, bills its customers in the 
   > This adds the unbilled December, Year 1, deliveries but keeps the \$220,000 billed for the prior year's deliveries, which was revenue of that year.
 
 An enterprise fund uses the economic resources focus and the accrual basis, so it recognizes revenue when it delivers the service, not when it bills or collects. Year 1 revenue is the bills sent in Year 1, less the \$220,000 for power delivered in the prior year, plus the \$250,000 delivered in December, Year 1, but not yet billed: \$2,800,000 - \$220,000 + \$250,000 = \$2,830,000.
+
+```drawing
+id: FIG-FAR-01520
+# From the power billed to the power delivered
+text: A running total: Billed in Year 1, $2,800,000; delivered the year before, minus $220,000; delivered, but not yet billed, plus $250,000; delivered in Year 1, $2,830,000.
+bridge h=360 min=2400000 $
+- (start) Billed in // Year 1 | 2800000
+- Delivered // the year before | -220000
+- Delivered, but // not yet billed | +250000
+- (total) Delivered in // Year 1 | 2830000
+small The columns start at $2,400,000.
+[phone]
+table | Amount
+- Billed in Year 1 | $2,800,000
+- Delivered the year before | (220,000)
+- Delivered, but not yet billed | 250,000
+- (total) Delivered in Year 1 | $2,830,000
+```
 
 </MultipleChoice>
 

@@ -97,6 +97,17 @@ Grizzly Inc.'s credit sales were \$3,650,000 in Year 1 and \$4,380,000 in Year 2
 
 Days' sales in receivables is year-end receivables divided by average daily credit sales. For Year 2, daily credit sales are \$4,380,000 ÷ 365 = \$12,000, so the ratio is \$600,000 ÷ \$12,000 = 50 days, up from \$300,000 ÷ \$10,000 = 30 days in Year 1. Receivables doubled while sales rose 20%, which points the auditor toward the existence and valuation of receivables and the occurrence of revenue.
 
+```drawing
+id: FIG-AUD-00871
+# Customers took 20 days longer to pay than in Year 1
+text: Bars to compare. Year 1: $300,000 owed, at $10,000 of sales a day: 30 days. Year 2: $600,000 owed, at $12,000 of sales a day: 30 days and 20 more.
+stack max=50 Year 1: $300,000 owed, at $10,000 of sales a day
+- gray 30 30 days
+stack max=50 Year 2: $600,000 owed, at $12,000 of sales a day
+- gray 30 30 days
+- green 20 __20 more__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00525">
@@ -113,6 +124,23 @@ Bear Co. sells the same product lines to the same customers as last year, and it
   > Pricing errors affect revenue, not cost of goods sold or inventory, so they leave inventory turnover unchanged.
 
 Inventory turnover is cost of goods sold divided by average inventory. With sales volume and products unchanged, a fall from 8 to 5 times means inventory grew relative to cost of goods sold. Obsolete goods carried at cost instead of being written down produce exactly that pattern, so the auditor focuses on the valuation of inventory. A double write-off and freight-out in cost of goods sold would push turnover up, and pricing errors do not touch the ratio.
+
+```drawing
+id: FIG-AUD-00872
+# Which error pushes inventory turnover down?
+text: A table. Obsolete goods kept at cost, Cost of goods sold: Too low; Inventory: Too high; Turnover: Falls. Goods written off twice, Cost of goods sold: Too high; Inventory: Too low; Turnover: Rises. Freight-out in cost of goods sold, Cost of goods sold: Too high; Inventory: No change; Turnover: Rises. Wrong selling prices, Cost of goods sold: No change; Inventory: No change; Turnover: No change.
+table | Cost of goods sold | Inventory | Turnover
+- Obsolete goods kept at cost | Too low | Too high | __Falls__
+- Goods written off twice | Too high | Too low | Rises
+- Freight-out in cost of goods sold | Too high | No change | Rises
+- Wrong selling prices | No change | No change | No change
+[phone]
+table | Cost | Inventory | Turnover
+- Obsolete | Low | Too high | __Falls__
+- Write-off | High | Too low | Rises
+- Freight | High | Right | Rises
+- Prices | Right | Right | Same
+```
 
 </MultipleChoice>
 
@@ -146,6 +174,16 @@ Panda Industries' accounts consist mostly of a few large transactions with unpre
   > The overall review near the end of the audit is also required. It helps the auditor conclude whether the statements are consistent with the auditor's understanding of the entity.
 
 Analytical procedures have three uses, and only one is optional. They are required as risk assessment procedures, to identify unusual amounts, ratios, and trends that point to risks of material misstatement, and in the overall review near the end of the audit, to form an overall conclusion about whether the statements are consistent with the auditor's understanding of the entity. As substantive procedures they are optional, and for accounts made up of a few large items with unpredictable relationships, tests of details are usually the better choice. The senior's plan for substantive evidence is reasonable; the conclusion that no analytical procedures are needed is not.
+
+```drawing
+id: FIG-AUD-00873
+# Panda's auditor may skip only the middle one
+text: A timeline. Planning: Required. Substantive testing: Optional. Overall review: Required.
+timeline 0..10 pad=60
+- 0 w=300 Planning ;; __Required__
+- 5 w=420 Substantive testing ;; Optional
+- 10 w=300 Overall review ;; __Required__
+```
 
 </MultipleChoice>
 
@@ -193,6 +231,18 @@ Planning the audit of Polar Inc., a nonissuer, the auditor performs analytical p
   > Revenue that moves with an independent measure of activity is a plausible relationship, not an unusual one.
 
 AICPA auditing standards require the risk assessment analytics to include procedures relating to revenue, and the auditor evaluates whether unusual or unexpected relationships point to fraud risks. Comparing returns by month around year-end is one of the most telling: returns of 25% of December sales in January, against a 3% history, suggest that customers took goods they could send back, perhaps under side agreements, so some December revenue may never have been earned. The other results fit expectations.
+
+```drawing
+id: FIG-AUD-00874
+# Much of December's revenue came back in January
+text: Bars to compare. December sales in prior years: 97% (kept). December sales this year: 75% (kept) and 25% returned.
+stack max=100 December sales in prior years
+- gray 97 97% ;; Kept
+- (hatch) 3
+stack max=100 December sales this year
+- gray 75 75% ;; Kept
+- (hatch) 25 25% returned
+```
 
 </MultipleChoice>
 
@@ -251,6 +301,23 @@ Grizzly Inc. runs a chain of grocery stores whose staff, unlike most of the indu
 
 An expectation is only as good as the data behind it. The auditor considers the source (independent external sources are generally more reliable), comparability, nature and relevance (a stretch budget is not a prediction), and the controls over the data or whether they were tested. Timekeeping hours from a system with tested controls, priced at rates fixed in the union contract, give a reliable and relevant basis. The trade group's figures are external but do not fit a mostly part-time workforce.
 
+```drawing
+id: FIG-AUD-00876
+# Good data must be both reliable and about Grizzly
+text: A table. Trade group's average wages, Reliable?: Yes; Fits Grizzly's pay?: No: most staff are part-time. Stretch budget for wages, Reliable?: No: a hope; Fits Grizzly's pay?: Yes. Payroll clerk's headcount, Reliable?: No: not tested; Fits Grizzly's pay?: Yes. Tested hours at contract rates, Reliable?: Yes; Fits Grizzly's pay?: Yes.
+table Source | Reliable? | Fits Grizzly's pay?
+- Trade group's average wages | Yes | No: most staff are part-time
+- Stretch budget for wages | No: a hope | Yes
+- Payroll clerk's headcount | No: not tested | Yes
+- Tested hours at contract rates | __Yes__ | __Yes__
+[phone]
+table Source | Reliable? | Fits?
+- Trade group's average | Yes | No
+- Stretch budget | No | Yes
+- Clerk's headcount | No | Yes
+- Tested hours, contract rates | __Yes__ | __Yes__
+```
+
 </MultipleChoice>
 
 ### Step 3: Develop an Expectation {/* #step-3-develop-an-expectation */}
@@ -276,6 +343,20 @@ Kodiak Corp. operates 12 hotels and reports room revenue of \$60,000,000. As a s
   > A reasonableness test built from tested operating data and broken down by hotel and month gives the most precise expectation of the four.
 
 Precision depends on disaggregation, the predictability of the relationship, the reliability of the data, and the type of procedure. Multiplying occupied room-nights by the average rate is a reasonableness test, which is more precise than a trend or a ratio. Computing it for each of the 12 hotels for each month (144 expectations) catches differences that annual totals would average away, and the data come from a system whose controls the auditor tested. A trend, an industry ratio, or a sales budget could not reliably detect a \$300,000 misstatement in \$60,000,000 of revenue.
+
+```drawing
+id: FIG-AUD-00877
+# 144 small expectations catch what one total hides
+text: Two ways to build the expectation of room revenue. One total for the year is a single block. By hotel and by month, it is a grid of 12 hotels by 12 months, or 144 small blocks, one for each hotel and month.
+svg h=560
+<text x="0" y="44">One total for the year</text><rect x="0" y="80" width="465" height="465" fill="var(--line)" />
+<text x="840" y="44">12 hotels, 12 months each</text><rect x="840" y="80" width="34" height="34" fill="var(--line)" /><rect x="879" y="80" width="34" height="34" fill="var(--line)" /><rect x="918" y="80" width="34" height="34" fill="var(--line)" /><rect x="957" y="80" width="34" height="34" fill="var(--line)" /><rect x="996" y="80" width="34" height="34" fill="var(--line)" /><rect x="1035" y="80" width="34" height="34" fill="var(--line)" /><rect x="1074" y="80" width="34" height="34" fill="var(--line)" /><rect x="1113" y="80" width="34" height="34" fill="var(--line)" /><rect x="1152" y="80" width="34" height="34" fill="var(--line)" /><rect x="1191" y="80" width="34" height="34" fill="var(--line)" /><rect x="1230" y="80" width="34" height="34" fill="var(--line)" /><rect x="1269" y="80" width="34" height="34" fill="var(--line)" /><rect x="840" y="119" width="34" height="34" fill="var(--line)" /><rect x="879" y="119" width="34" height="34" fill="var(--line)" /><rect x="918" y="119" width="34" height="34" fill="var(--line)" /><rect x="957" y="119" width="34" height="34" fill="var(--line)" /><rect x="996" y="119" width="34" height="34" fill="var(--line)" /><rect x="1035" y="119" width="34" height="34" fill="var(--line)" /><rect x="1074" y="119" width="34" height="34" fill="var(--line)" /><rect x="1113" y="119" width="34" height="34" fill="var(--line)" /><rect x="1152" y="119" width="34" height="34" fill="var(--line)" /><rect x="1191" y="119" width="34" height="34" fill="var(--line)" /><rect x="1230" y="119" width="34" height="34" fill="var(--line)" /><rect x="1269" y="119" width="34" height="34" fill="var(--line)" /><rect x="840" y="158" width="34" height="34" fill="var(--line)" /><rect x="879" y="158" width="34" height="34" fill="var(--line)" /><rect x="918" y="158" width="34" height="34" fill="var(--line)" /><rect x="957" y="158" width="34" height="34" fill="var(--line)" /><rect x="996" y="158" width="34" height="34" fill="var(--line)" /><rect x="1035" y="158" width="34" height="34" fill="var(--line)" /><rect x="1074" y="158" width="34" height="34" fill="var(--line)" /><rect x="1113" y="158" width="34" height="34" fill="var(--line)" /><rect x="1152" y="158" width="34" height="34" fill="var(--line)" /><rect x="1191" y="158" width="34" height="34" fill="var(--line)" /><rect x="1230" y="158" width="34" height="34" fill="var(--line)" /><rect x="1269" y="158" width="34" height="34" fill="var(--line)" /><rect x="840" y="197" width="34" height="34" fill="var(--line)" /><rect x="879" y="197" width="34" height="34" fill="var(--line)" /><rect x="918" y="197" width="34" height="34" fill="var(--line)" /><rect x="957" y="197" width="34" height="34" fill="var(--line)" /><rect x="996" y="197" width="34" height="34" fill="var(--line)" /><rect x="1035" y="197" width="34" height="34" fill="var(--line)" /><rect x="1074" y="197" width="34" height="34" fill="var(--line)" /><rect x="1113" y="197" width="34" height="34" fill="var(--line)" /><rect x="1152" y="197" width="34" height="34" fill="var(--line)" /><rect x="1191" y="197" width="34" height="34" fill="var(--line)" /><rect x="1230" y="197" width="34" height="34" fill="var(--line)" /><rect x="1269" y="197" width="34" height="34" fill="var(--line)" /><rect x="840" y="236" width="34" height="34" fill="var(--line)" /><rect x="879" y="236" width="34" height="34" fill="var(--line)" /><rect x="918" y="236" width="34" height="34" fill="var(--line)" /><rect x="957" y="236" width="34" height="34" fill="var(--line)" /><rect x="996" y="236" width="34" height="34" fill="var(--line)" /><rect x="1035" y="236" width="34" height="34" fill="var(--line)" /><rect x="1074" y="236" width="34" height="34" fill="var(--line)" /><rect x="1113" y="236" width="34" height="34" fill="var(--line)" /><rect x="1152" y="236" width="34" height="34" fill="var(--line)" /><rect x="1191" y="236" width="34" height="34" fill="var(--line)" /><rect x="1230" y="236" width="34" height="34" fill="var(--line)" /><rect x="1269" y="236" width="34" height="34" fill="var(--line)" /><rect x="840" y="275" width="34" height="34" fill="var(--line)" /><rect x="879" y="275" width="34" height="34" fill="var(--line)" /><rect x="918" y="275" width="34" height="34" fill="var(--line)" /><rect x="957" y="275" width="34" height="34" fill="var(--line)" /><rect x="996" y="275" width="34" height="34" fill="var(--line)" /><rect x="1035" y="275" width="34" height="34" fill="var(--line)" /><rect x="1074" y="275" width="34" height="34" fill="var(--line)" /><rect x="1113" y="275" width="34" height="34" fill="var(--line)" /><rect x="1152" y="275" width="34" height="34" fill="var(--line)" /><rect x="1191" y="275" width="34" height="34" fill="var(--line)" /><rect x="1230" y="275" width="34" height="34" fill="var(--line)" /><rect x="1269" y="275" width="34" height="34" fill="var(--line)" /><rect x="840" y="314" width="34" height="34" fill="var(--line)" /><rect x="879" y="314" width="34" height="34" fill="var(--line)" /><rect x="918" y="314" width="34" height="34" fill="var(--line)" /><rect x="957" y="314" width="34" height="34" fill="var(--line)" /><rect x="996" y="314" width="34" height="34" fill="var(--line)" /><rect x="1035" y="314" width="34" height="34" fill="var(--line)" /><rect x="1074" y="314" width="34" height="34" fill="var(--line)" /><rect x="1113" y="314" width="34" height="34" fill="var(--line)" /><rect x="1152" y="314" width="34" height="34" fill="var(--line)" /><rect x="1191" y="314" width="34" height="34" fill="var(--line)" /><rect x="1230" y="314" width="34" height="34" fill="var(--line)" /><rect x="1269" y="314" width="34" height="34" fill="var(--green)" /><rect x="840" y="353" width="34" height="34" fill="var(--line)" /><rect x="879" y="353" width="34" height="34" fill="var(--line)" /><rect x="918" y="353" width="34" height="34" fill="var(--line)" /><rect x="957" y="353" width="34" height="34" fill="var(--line)" /><rect x="996" y="353" width="34" height="34" fill="var(--line)" /><rect x="1035" y="353" width="34" height="34" fill="var(--line)" /><rect x="1074" y="353" width="34" height="34" fill="var(--line)" /><rect x="1113" y="353" width="34" height="34" fill="var(--line)" /><rect x="1152" y="353" width="34" height="34" fill="var(--line)" /><rect x="1191" y="353" width="34" height="34" fill="var(--line)" /><rect x="1230" y="353" width="34" height="34" fill="var(--line)" /><rect x="1269" y="353" width="34" height="34" fill="var(--line)" /><rect x="840" y="392" width="34" height="34" fill="var(--line)" /><rect x="879" y="392" width="34" height="34" fill="var(--line)" /><rect x="918" y="392" width="34" height="34" fill="var(--line)" /><rect x="957" y="392" width="34" height="34" fill="var(--line)" /><rect x="996" y="392" width="34" height="34" fill="var(--line)" /><rect x="1035" y="392" width="34" height="34" fill="var(--line)" /><rect x="1074" y="392" width="34" height="34" fill="var(--line)" /><rect x="1113" y="392" width="34" height="34" fill="var(--line)" /><rect x="1152" y="392" width="34" height="34" fill="var(--line)" /><rect x="1191" y="392" width="34" height="34" fill="var(--line)" /><rect x="1230" y="392" width="34" height="34" fill="var(--line)" /><rect x="1269" y="392" width="34" height="34" fill="var(--line)" /><rect x="840" y="431" width="34" height="34" fill="var(--line)" /><rect x="879" y="431" width="34" height="34" fill="var(--line)" /><rect x="918" y="431" width="34" height="34" fill="var(--line)" /><rect x="957" y="431" width="34" height="34" fill="var(--line)" /><rect x="996" y="431" width="34" height="34" fill="var(--line)" /><rect x="1035" y="431" width="34" height="34" fill="var(--line)" /><rect x="1074" y="431" width="34" height="34" fill="var(--line)" /><rect x="1113" y="431" width="34" height="34" fill="var(--line)" /><rect x="1152" y="431" width="34" height="34" fill="var(--line)" /><rect x="1191" y="431" width="34" height="34" fill="var(--line)" /><rect x="1230" y="431" width="34" height="34" fill="var(--line)" /><rect x="1269" y="431" width="34" height="34" fill="var(--line)" /><rect x="840" y="470" width="34" height="34" fill="var(--line)" /><rect x="879" y="470" width="34" height="34" fill="var(--line)" /><rect x="918" y="470" width="34" height="34" fill="var(--line)" /><rect x="957" y="470" width="34" height="34" fill="var(--line)" /><rect x="996" y="470" width="34" height="34" fill="var(--line)" /><rect x="1035" y="470" width="34" height="34" fill="var(--line)" /><rect x="1074" y="470" width="34" height="34" fill="var(--line)" /><rect x="1113" y="470" width="34" height="34" fill="var(--line)" /><rect x="1152" y="470" width="34" height="34" fill="var(--line)" /><rect x="1191" y="470" width="34" height="34" fill="var(--line)" /><rect x="1230" y="470" width="34" height="34" fill="var(--line)" /><rect x="1269" y="470" width="34" height="34" fill="var(--line)" /><rect x="840" y="509" width="34" height="34" fill="var(--line)" /><rect x="879" y="509" width="34" height="34" fill="var(--line)" /><rect x="918" y="509" width="34" height="34" fill="var(--line)" /><rect x="957" y="509" width="34" height="34" fill="var(--line)" /><rect x="996" y="509" width="34" height="34" fill="var(--line)" /><rect x="1035" y="509" width="34" height="34" fill="var(--line)" /><rect x="1074" y="509" width="34" height="34" fill="var(--line)" /><rect x="1113" y="509" width="34" height="34" fill="var(--line)" /><rect x="1152" y="509" width="34" height="34" fill="var(--line)" /><rect x="1191" y="509" width="34" height="34" fill="var(--line)" /><rect x="1230" y="509" width="34" height="34" fill="var(--line)" /><rect x="1269" y="509" width="34" height="34" fill="var(--line)" />
+<text x="1350" y="330" class="ax">One hotel,</text><text x="1350" y="376" class="ax">one month</text>
+[phone]
+svg h=420
+<text x="0" y="40">One total</text><rect x="0" y="70" width="345" height="345" fill="var(--line)" />
+<text x="410" y="40">12 hotels, 12 months</text><rect x="410" y="70" width="24" height="24" fill="var(--line)" /><rect x="439" y="70" width="24" height="24" fill="var(--line)" /><rect x="468" y="70" width="24" height="24" fill="var(--line)" /><rect x="497" y="70" width="24" height="24" fill="var(--line)" /><rect x="526" y="70" width="24" height="24" fill="var(--line)" /><rect x="555" y="70" width="24" height="24" fill="var(--line)" /><rect x="584" y="70" width="24" height="24" fill="var(--line)" /><rect x="613" y="70" width="24" height="24" fill="var(--line)" /><rect x="642" y="70" width="24" height="24" fill="var(--line)" /><rect x="671" y="70" width="24" height="24" fill="var(--line)" /><rect x="700" y="70" width="24" height="24" fill="var(--line)" /><rect x="729" y="70" width="24" height="24" fill="var(--line)" /><rect x="410" y="99" width="24" height="24" fill="var(--line)" /><rect x="439" y="99" width="24" height="24" fill="var(--line)" /><rect x="468" y="99" width="24" height="24" fill="var(--line)" /><rect x="497" y="99" width="24" height="24" fill="var(--line)" /><rect x="526" y="99" width="24" height="24" fill="var(--line)" /><rect x="555" y="99" width="24" height="24" fill="var(--line)" /><rect x="584" y="99" width="24" height="24" fill="var(--line)" /><rect x="613" y="99" width="24" height="24" fill="var(--line)" /><rect x="642" y="99" width="24" height="24" fill="var(--line)" /><rect x="671" y="99" width="24" height="24" fill="var(--line)" /><rect x="700" y="99" width="24" height="24" fill="var(--line)" /><rect x="729" y="99" width="24" height="24" fill="var(--line)" /><rect x="410" y="128" width="24" height="24" fill="var(--line)" /><rect x="439" y="128" width="24" height="24" fill="var(--line)" /><rect x="468" y="128" width="24" height="24" fill="var(--line)" /><rect x="497" y="128" width="24" height="24" fill="var(--line)" /><rect x="526" y="128" width="24" height="24" fill="var(--line)" /><rect x="555" y="128" width="24" height="24" fill="var(--line)" /><rect x="584" y="128" width="24" height="24" fill="var(--line)" /><rect x="613" y="128" width="24" height="24" fill="var(--line)" /><rect x="642" y="128" width="24" height="24" fill="var(--line)" /><rect x="671" y="128" width="24" height="24" fill="var(--line)" /><rect x="700" y="128" width="24" height="24" fill="var(--line)" /><rect x="729" y="128" width="24" height="24" fill="var(--line)" /><rect x="410" y="157" width="24" height="24" fill="var(--line)" /><rect x="439" y="157" width="24" height="24" fill="var(--line)" /><rect x="468" y="157" width="24" height="24" fill="var(--line)" /><rect x="497" y="157" width="24" height="24" fill="var(--line)" /><rect x="526" y="157" width="24" height="24" fill="var(--line)" /><rect x="555" y="157" width="24" height="24" fill="var(--line)" /><rect x="584" y="157" width="24" height="24" fill="var(--line)" /><rect x="613" y="157" width="24" height="24" fill="var(--line)" /><rect x="642" y="157" width="24" height="24" fill="var(--line)" /><rect x="671" y="157" width="24" height="24" fill="var(--line)" /><rect x="700" y="157" width="24" height="24" fill="var(--line)" /><rect x="729" y="157" width="24" height="24" fill="var(--line)" /><rect x="410" y="186" width="24" height="24" fill="var(--line)" /><rect x="439" y="186" width="24" height="24" fill="var(--line)" /><rect x="468" y="186" width="24" height="24" fill="var(--line)" /><rect x="497" y="186" width="24" height="24" fill="var(--line)" /><rect x="526" y="186" width="24" height="24" fill="var(--line)" /><rect x="555" y="186" width="24" height="24" fill="var(--line)" /><rect x="584" y="186" width="24" height="24" fill="var(--line)" /><rect x="613" y="186" width="24" height="24" fill="var(--line)" /><rect x="642" y="186" width="24" height="24" fill="var(--line)" /><rect x="671" y="186" width="24" height="24" fill="var(--line)" /><rect x="700" y="186" width="24" height="24" fill="var(--line)" /><rect x="729" y="186" width="24" height="24" fill="var(--line)" /><rect x="410" y="215" width="24" height="24" fill="var(--line)" /><rect x="439" y="215" width="24" height="24" fill="var(--line)" /><rect x="468" y="215" width="24" height="24" fill="var(--line)" /><rect x="497" y="215" width="24" height="24" fill="var(--line)" /><rect x="526" y="215" width="24" height="24" fill="var(--line)" /><rect x="555" y="215" width="24" height="24" fill="var(--line)" /><rect x="584" y="215" width="24" height="24" fill="var(--line)" /><rect x="613" y="215" width="24" height="24" fill="var(--line)" /><rect x="642" y="215" width="24" height="24" fill="var(--line)" /><rect x="671" y="215" width="24" height="24" fill="var(--line)" /><rect x="700" y="215" width="24" height="24" fill="var(--line)" /><rect x="729" y="215" width="24" height="24" fill="var(--line)" /><rect x="410" y="244" width="24" height="24" fill="var(--line)" /><rect x="439" y="244" width="24" height="24" fill="var(--line)" /><rect x="468" y="244" width="24" height="24" fill="var(--line)" /><rect x="497" y="244" width="24" height="24" fill="var(--line)" /><rect x="526" y="244" width="24" height="24" fill="var(--line)" /><rect x="555" y="244" width="24" height="24" fill="var(--line)" /><rect x="584" y="244" width="24" height="24" fill="var(--line)" /><rect x="613" y="244" width="24" height="24" fill="var(--line)" /><rect x="642" y="244" width="24" height="24" fill="var(--line)" /><rect x="671" y="244" width="24" height="24" fill="var(--line)" /><rect x="700" y="244" width="24" height="24" fill="var(--line)" /><rect x="729" y="244" width="24" height="24" fill="var(--green)" /><rect x="410" y="273" width="24" height="24" fill="var(--line)" /><rect x="439" y="273" width="24" height="24" fill="var(--line)" /><rect x="468" y="273" width="24" height="24" fill="var(--line)" /><rect x="497" y="273" width="24" height="24" fill="var(--line)" /><rect x="526" y="273" width="24" height="24" fill="var(--line)" /><rect x="555" y="273" width="24" height="24" fill="var(--line)" /><rect x="584" y="273" width="24" height="24" fill="var(--line)" /><rect x="613" y="273" width="24" height="24" fill="var(--line)" /><rect x="642" y="273" width="24" height="24" fill="var(--line)" /><rect x="671" y="273" width="24" height="24" fill="var(--line)" /><rect x="700" y="273" width="24" height="24" fill="var(--line)" /><rect x="729" y="273" width="24" height="24" fill="var(--line)" /><rect x="410" y="302" width="24" height="24" fill="var(--line)" /><rect x="439" y="302" width="24" height="24" fill="var(--line)" /><rect x="468" y="302" width="24" height="24" fill="var(--line)" /><rect x="497" y="302" width="24" height="24" fill="var(--line)" /><rect x="526" y="302" width="24" height="24" fill="var(--line)" /><rect x="555" y="302" width="24" height="24" fill="var(--line)" /><rect x="584" y="302" width="24" height="24" fill="var(--line)" /><rect x="613" y="302" width="24" height="24" fill="var(--line)" /><rect x="642" y="302" width="24" height="24" fill="var(--line)" /><rect x="671" y="302" width="24" height="24" fill="var(--line)" /><rect x="700" y="302" width="24" height="24" fill="var(--line)" /><rect x="729" y="302" width="24" height="24" fill="var(--line)" /><rect x="410" y="331" width="24" height="24" fill="var(--line)" /><rect x="439" y="331" width="24" height="24" fill="var(--line)" /><rect x="468" y="331" width="24" height="24" fill="var(--line)" /><rect x="497" y="331" width="24" height="24" fill="var(--line)" /><rect x="526" y="331" width="24" height="24" fill="var(--line)" /><rect x="555" y="331" width="24" height="24" fill="var(--line)" /><rect x="584" y="331" width="24" height="24" fill="var(--line)" /><rect x="613" y="331" width="24" height="24" fill="var(--line)" /><rect x="642" y="331" width="24" height="24" fill="var(--line)" /><rect x="671" y="331" width="24" height="24" fill="var(--line)" /><rect x="700" y="331" width="24" height="24" fill="var(--line)" /><rect x="729" y="331" width="24" height="24" fill="var(--line)" /><rect x="410" y="360" width="24" height="24" fill="var(--line)" /><rect x="439" y="360" width="24" height="24" fill="var(--line)" /><rect x="468" y="360" width="24" height="24" fill="var(--line)" /><rect x="497" y="360" width="24" height="24" fill="var(--line)" /><rect x="526" y="360" width="24" height="24" fill="var(--line)" /><rect x="555" y="360" width="24" height="24" fill="var(--line)" /><rect x="584" y="360" width="24" height="24" fill="var(--line)" /><rect x="613" y="360" width="24" height="24" fill="var(--line)" /><rect x="642" y="360" width="24" height="24" fill="var(--line)" /><rect x="671" y="360" width="24" height="24" fill="var(--line)" /><rect x="700" y="360" width="24" height="24" fill="var(--line)" /><rect x="729" y="360" width="24" height="24" fill="var(--line)" /><rect x="410" y="389" width="24" height="24" fill="var(--line)" /><rect x="439" y="389" width="24" height="24" fill="var(--line)" /><rect x="468" y="389" width="24" height="24" fill="var(--line)" /><rect x="497" y="389" width="24" height="24" fill="var(--line)" /><rect x="526" y="389" width="24" height="24" fill="var(--line)" /><rect x="555" y="389" width="24" height="24" fill="var(--line)" /><rect x="584" y="389" width="24" height="24" fill="var(--line)" /><rect x="613" y="389" width="24" height="24" fill="var(--line)" /><rect x="642" y="389" width="24" height="24" fill="var(--line)" /><rect x="671" y="389" width="24" height="24" fill="var(--line)" /><rect x="700" y="389" width="24" height="24" fill="var(--line)" /><rect x="729" y="389" width="24" height="24" fill="var(--line)" />
+```
 
 </MultipleChoice>
 
@@ -317,6 +398,21 @@ Before developing an expectation, the auditor of Kodiak Corp. looked at recorded
   > The expectation is the auditor's own. Taking the rate from management would make it less independent, not more.
 
 An expectation is useful because it does not depend on the recorded amount. The auditor who writes it down first, from what drives the cost, learns something when the books agree with it. An auditor who has already seen the books can choose a rate, a headcount, or a date that brings the expectation close to them, even without meaning to. The two then agree because one was made from the other, and the comparison would not reveal a misstatement.
+
+```drawing
+id: FIG-AUD-00878
+# The books came first, so the test could not fail
+text: What the auditor did: 1. Saw $612,000 in the books; 2. Chose a growth rate; 3. Expected $610,000. What works: 1. Find what drives repairs; 2. Write down the expectation; 3. Then look at the books.
+buckets
+- What the auditor did
+  - 1. Saw $612,000 in the books
+  - 2. Chose a growth rate
+  - 3. Expected $610,000
+- What works
+  - 1. Find what drives repairs
+  - 2. Write down the expectation
+  - 3. Then look at the books
+```
 
 </MultipleChoice>
 
@@ -406,6 +502,18 @@ Total rent expense for Grizzly Inc.'s 20 stores is within \$3,000 of the auditor
 
 A total is a net number, so an overstatement in one place and an understatement in another can leave it almost right. One store's unrecorded rent of \$40,000 and another's \$37,000 deposit charged to rent would show up as a difference of only \$3,000. Breaking the expectation down by store, by month, or by product gives each piece its own comparison. It costs little here, because each store has its own lease with a known rent.
 
+```drawing
+id: FIG-AUD-00880
+# Two large errors can leave a small difference
+text: Bars to compare. Rent that one store did not record: $40,000 too low. Another store's deposit, charged to rent: $37,000 too high. What the total for 20 stores shows: $3,000.
+stack max=40000 Rent that one store did not record
+- gray 40000 $40,000 too low
+stack max=40000 Another store's deposit, charged to rent
+- gray 37000 $37,000 too high
+stack max=40000 What the total for 20 stores shows
+- green 3000 __$3,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01964">
@@ -422,6 +530,18 @@ Panda Industries owed \$9,000,000 at 4% and \$1,000,000 at 10% throughout Year 1
   > This compares \$700,000 with the interest on the first loan alone, \$360,000, and leaves out the \$100,000 on the second.
 
 Each loan gets a line of its own: \$9,000,000 × 4% = \$360,000, and \$1,000,000 × 10% = \$100,000, for a total of \$460,000. The shortcut gives \$10,000,000 × 7% = \$700,000, which is \$240,000 too high, because a simple average counts the small, expensive loan as much as the large, cheap one. Weighted by the balances, the average rate is only 4.6%. An auditor who used the shortcut might investigate books that are right, or accept books that are wrong.
+
+```drawing
+id: FIG-AUD-00881
+# The simple average treats both loans as the same size
+text: Bars to compare. Loan by loan: $360,000 ($9,000,000 at 4%) and $100,000 ($1,000,000 at 10%). The shortcut: $10,000,000 at 7%: $460,000 and $240,000 too much.
+stack max=700000 Loan by loan
+- gray 360000 $360,000 ;; $9,000,000 at 4%
+- dark 100000 $100,000 ;; $1,000,000 at 10%
+stack max=700000 The shortcut: $10,000,000 at 7%
+- gray 460000 $460,000
+- green 240000 __$240,000__ too much
+```
 
 </MultipleChoice>
 
@@ -557,6 +677,27 @@ The auditor of Polar Inc. compares rental revenue with an expectation month by m
 
 Comparing by month makes an expectation more precise, but it does not raise the amount that the auditor can leave unexplained. So the auditor looks at the pieces and at their sum. Differences in opposite directions may offset, but twelve in the same direction suggest one cause that runs all year, such as rent recorded for units that are empty, or an expectation that leaves out a rent increase. The auditor looks for that cause and corroborates it.
 
+```drawing
+id: FIG-AUD-00884
+# Twelve small differences add up to one large one
+text: Two bars. The threshold for the year is $40,000. Twelve monthly differences of $30,000 make $360,000, nine times as much.
+stack max=360000 Threshold for the year
+- gray 40000 $40,000
+stack max=360000 $30,000 in each of 12 months: $360,000
+- green 30000
+- green 30000
+- green 30000
+- green 30000
+- green 30000
+- green 30000
+- green 30000
+- green 30000
+- green 30000
+- green 30000
+- green 30000
+- green 30000
+```
+
 </MultipleChoice>
 
 ### Step 5: Investigate Significant Differences {/* #step-5-investigate-significant-differences */}
@@ -587,6 +728,17 @@ Bear Co. pays its sales staff commissions of 5% of sales. In Year 2, Bear double
   > The \$98,000 gap (\$500,000 - \$402,000) is not yet a misstatement. The auditor first inquires and corroborates; only a difference that cannot be explained is treated as a potential misstatement.
 
 With commissions at 5% of sales, expected commission expense is 5% × \$10,000,000 = \$500,000, yet recorded expense barely moved. The \$2,000 change from Year 1 passes the \$30,000 threshold, but AICPA auditing standards also require the auditor to investigate fluctuations or relationships that are inconsistent with other relevant information, and the absence of an expected change is a warning sign. The auditor inquires of management, corroborates the explanation with evidence, and performs other procedures if it cannot be corroborated. A difference that remains unexplained is treated as a potential misstatement.
+
+```drawing
+id: FIG-AUD-00885
+# No change is the warning when sales rise
+text: Bars to compare. Year 1: 5% of $8,000,000: $400,000 recorded. Year 2: 5% of $10,000,000 is $500,000: $402,000 recorded and $98,000.
+stack max=500000 Year 1: 5% of $8,000,000
+- gray 400000 $400,000 recorded
+stack max=500000 Year 2: 5% of $10,000,000 is $500,000
+- gray 402000 $402,000 recorded
+- (hatch) 98000 $98,000
+```
 
 </MultipleChoice>
 
@@ -641,6 +793,17 @@ Kodiak Corp.'s recorded freight expense exceeds the auditor's expectation by \$9
   > The amount is in the right direction and leaves \$90,000 - \$75,000 = \$15,000, which is within the \$25,000 threshold.
 
 A useful explanation has a direction, an amount, and support. The auditor adds the corroborated amount to the expectation and compares again: whatever is left has to be within the threshold. The surcharge explains \$75,000 of the \$90,000, so \$15,000 remains and the auditor can stop. "Prices and miles rose" may be the true cause, but until management puts an amount on it and the auditor supports that amount, an error could make up the rest.
+
+```drawing
+id: FIG-AUD-00886
+# The surcharge leaves less than the threshold
+text: Bars to compare. The $90,000 difference: $75,000 (fuel surcharge) and $15,000 (left). Threshold: $25,000.
+stack max=90000 The $90,000 difference
+- gray 75000 $75,000 ;; Fuel surcharge
+- green 15000 $15,000 ;; Left
+stack max=90000 Threshold
+- gray 25000 $25,000
+```
 
 </MultipleChoice>
 
@@ -732,6 +895,18 @@ According to its lenders' confirmations, Panda Industries had \$5,000,000 of 6% 
 
 Expected interest expense is \$300,000 + \$120,000 = \$420,000, built from data the auditor has tested (the confirmed principal amounts and rates). If recorded interest expense differs from the expectation by more than the threshold, the auditor asks management for an explanation, corroborates it with evidence such as the loan documents, and performs other procedures if it cannot be corroborated. A difference that remains unexplained is treated as a potential misstatement.
 
+```drawing
+id: FIG-AUD-00888
+# The second loan runs for nine months, not twelve
+text: A timeline of Year 2. The $5,000,000 at 6% runs for the whole year and costs $300,000. The $2,000,000 at 8% runs from April 1 and costs $120,000.
+timeline 0..12 pad=0
+- 0 w=300 January 1
+- 3 w=300 April 1
+- 12 w=300 December 31
+- span gray 0..12 $5,000,000 at 6%: $300,000
+- span green row=2 3..12 $2,000,000 at 8%: $120,000
+```
+
 </MultipleChoice>
 
 ---
@@ -818,6 +993,19 @@ The auditor of Kodiak Corp., an issuer, identifies a significant risk that large
 
 Analytical procedures are rarely enough by themselves for a significant risk. Under AICPA standards, tests of details are required when the auditor responds to a significant risk with substantive procedures only. PCAOB standards go further and require tests of details for every significant risk, so Kodiak's auditor must add them, for example by matching recorded sales near year-end to contracts and shipping documents, even though controls are effective and the analytical procedure is precise. The analytical procedure may still supplement those tests.
 
+```drawing
+id: FIG-AUD-00891
+# Good controls do not save the plan for an issuer
+text: A table. Substantive procedures only, AICPA: Tests of details; PCAOB: Tests of details. Effective controls relied on too, AICPA: Not always required; PCAOB: Tests of details.
+table Significant risk | AICPA | PCAOB
+- Substantive procedures only | Tests of details | Tests of details
+- Effective controls relied on too | Not always required | __Tests of details__
+[phone]
+table Tests of details? | AICPA | PCAOB
+- Substantive only | Required | Required
+- With controls too | Not always | __Required__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00537">
@@ -834,6 +1022,24 @@ Grizzly Inc.'s tested payroll system shows 120 employees from January through Ju
   > This uses 130 employees for all 12 months. Grizzly had only 120 employees from January through June.
 
 A reasonableness test builds the expectation from tested operating data: (120 × \$5,000 × 6) + (130 × \$5,000 × 6) = \$7,500,000. Recorded wages of \$7,640,000 exceed the expectation by \$140,000, more than the \$100,000 threshold the auditor set for differences accepted without further investigation. The auditor therefore asks management for an explanation, corroborates it with evidence, and performs other procedures if it cannot be corroborated. Performance materiality informs the threshold but is not the figure the difference is compared with.
+
+```drawing
+id: FIG-AUD-00892
+# The threshold decides, not performance materiality
+text: Columns. Threshold: $100,000. The difference: $140,000. Performance materiality: $200,000. Recorded wages of $7,640,000, less $7,500,000 expected.
+columns h=320 $
+- gray Threshold | 100000
+- green The // difference | 140000
+- gray Performance // materiality | 200000
+small Recorded wages of $7,640,000, less $7,500,000 expected.
+[phone]
+stack max=200000 Threshold
+- gray 100000 $100,000
+stack max=200000 Difference from the $7,500,000 expected
+- green 140000 $140,000
+stack max=200000 Performance materiality
+- gray 200000 $200,000
+```
 
 </MultipleChoice>
 

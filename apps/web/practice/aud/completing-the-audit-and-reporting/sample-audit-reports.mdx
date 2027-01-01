@@ -61,6 +61,17 @@ Honeycomb & Hollow LLP audits Bear Co., an issuer subject to the critical audit 
 
 The Critical Audit Matters section of the issuer report defines its subject: matters arising from the current-period audit that were communicated or required to be communicated to the audit committee and that (1) relate to accounts or disclosures that are material to the financial statements and (2) involved especially challenging, subjective, or complex auditor judgment. A matter must meet every part. Communication with the audit committee alone is not enough, a material account audited with routine procedures fails the second part, and a complex estimate of an immaterial amount fails the first. The valuation of material investments with unobservable inputs meets both, much as a goodwill impairment assessment often does.
 
+```drawing
+id: FIG-AUD-01450
+# Three tests, and only the investments pass them all
+text: Questions in order. Was it told to the audit committee? (Yes: all four were). If no: Not a critical audit matter. Is it about a material account? If no: Out: the warranty reserve and the audit strategy. Was it especially hard to judge? If no: Out: cash. At the end: A critical audit matter: the investments.
+fork
+- Was it told to the audit committee? ;; Yes: all four were | No > Not a critical audit matter
+- Is it about a material account? | No > Out: the warranty reserve // and the audit strategy
+- Was it especially hard to judge? | No > Out: cash
+- (end) A critical audit matter: the investments
+```
+
 </MultipleChoice>
 
 ## Qualified Opinion: Material Misstatement {/* #qualified-opinion-material-misstatement */}
@@ -81,6 +92,25 @@ Polar Inc., an issuer, does not write its inventories down from cost to net real
   > This spreads the cumulative after-tax write-down at December 31, Year 2, \$1,200,000 × 75% = \$900,000, over the shares. That is the decrease in retained earnings, and part of it arose in Year 1.
 
 An issuer report qualified for a departure from GAAP explains the departure in the paragraph after the opinion paragraph and states its effects for each period: the decreases in inventories and in retained earnings, net of income taxes, at each year-end, and in net income and earnings per share for each year. The write-down needed at the end of Year 2 includes the \$800,000 already needed at the end of Year 1, so only the \$400,000 increase passes through Year 2 cost of sales. Year 2 net income would fall by \$400,000 × 75% = \$300,000, and earnings per share by \$300,000 ÷ 2,000,000 = \$0.15.
+
+```drawing
+id: FIG-AUD-01451
+# Year 1 already had most of the write-down
+text: A running total: Needed at end of Year 2, $1,200,000; already needed in Year 1, minus $800,000; tax, at 25%, minus $100,000; off Year 2 net income, $300,000. Divided by 2,000,000 shares, that is $0.15 a share.
+bridge h=360 $
+- (start) Needed at // end of Year 2 | 1200000
+- Already needed // in Year 1 | -800000
+- Tax, at 25% | -100000
+- (total) Off Year 2 // net income | 300000
+small Divided by 2,000,000 shares, that is $0.15 a share.
+[phone]
+table | Amount
+- Needed at end of Year 2 | $1,200,000
+- Already needed in Year 1 | (800,000)
+- Tax, at 25% | (100,000)
+- (total) Off Year 2 net income | $300,000
+small Divided by 2,000,000 shares, that is $0.15 a share.
+```
 
 </MultipleChoice>
 
@@ -120,6 +150,17 @@ Polar Inc. leases its headquarters from its chief executive's partnership but re
 
 A material omission of a required disclosure is a departure from GAAP, so the opinion is qualified or, if the effects are pervasive, adverse. AU-C 705 has the auditor describe the nature of the omitted information in the basis section and include the information itself when that is practicable and the auditor has sufficient appropriate evidence about it. Including it is not practicable when management has not prepared the disclosures or when they would be unduly voluminous for the report. Polar's management has drafted a short note and the firm has examined the lease, so the Basis for Qualified Opinion section describes the omission and gives the related party information, such as the relationship and the rent.
 
+```drawing
+id: FIG-AUD-01452
+# The note is short, drafted, and checked, so it goes in
+text: Questions in order. Has management prepared the note? If no: Describe what is missing. Is it short enough for the report? If no: Describe what is missing. Does the auditor have evidence on it? If no: Describe what is missing. At the end: Give the information as well.
+fork
+- Has management prepared the note? | No > Describe what is missing
+- Is it short enough for the report? | No > Describe what is missing
+- Does the auditor have evidence on it? | No > Describe what is missing
+- (end) Give the information as well
+```
+
 </MultipleChoice>
 
 ## Different Opinions for Different Years {/* #different-opinions-for-different-years */}
@@ -140,6 +181,17 @@ Bear Co. refuses to record a required \$480,000 inventory write-down at December
   > This is the increase in Year 2 cost of sales before income taxes. Income taxes would also fall by \$120,000, so net income falls by only \$360,000.
 
 A report on comparative financial statements expresses an opinion on each period, and the test for each period is whether that period's statements are misstated. No write-down was needed at December 31, Year 1, so the Year 1 statements are correct and receive an unmodified opinion. The whole \$480,000 write-down belongs to Year 2: it would reduce inventories at December 31, Year 2, increase Year 2 cost of sales by \$480,000, reduce income taxes by \$120,000, and reduce net income and stockholders' equity by \$360,000. The firm qualifies its opinion on the Year 2 statements and quantifies these effects for Year 2 alone.
+
+```drawing
+id: FIG-AUD-01453
+# The write-down belongs to Year 2 alone
+text: A table. Write-down needed, Year 1: $0; Year 2: $480,000. Less tax, at 25%, Year 1: 0; Year 2: (120,000). Net income too high by, Year 1: $0; Year 2: $360,000. Opinion, Year 1: Unmodified; Year 2: Qualified.
+table | Year 1 | Year 2
+- Write-down needed | $0 | $480,000
+- Less tax, at 25% | 0 | (120,000)
+- (total) Net income too high by | $0 | __$360,000__
+- Opinion | Unmodified | __Qualified__
+```
 
 </MultipleChoice>
 
@@ -178,6 +230,16 @@ A foreign government seized the records of a distributor in which Polar Inc., an
   > AS 3105's general rule to disclaim applies to restrictions imposed by the client. A limitation caused by circumstances, with possible effects that are material but not pervasive, calls for a qualified opinion.
 
 Scope limitations come from two sources. When restrictions imposed by the client significantly limit the scope of the audit, AS 3105 says the auditor generally should disclaim an opinion. Limitations caused by circumstances, such as an investee that refuses access or records that cannot be obtained, lead to a qualified opinion or a disclaimer depending on how significant the possible effects are. Polar did not impose the limitation, and the possible effects reach one investment and one line of income, so the firm qualifies its opinion. The opinion reads "except for the effects of the adjustments, if any, as might have been determined to be necessary," and the scope paragraph in Basis for Opinion begins "Except as discussed above."
+
+```drawing
+id: FIG-AUD-01454
+# Who caused the limit decides how severe the answer is
+text: Questions in order. Did Polar itself limit the audit? (No: a foreign government did). If yes: Generally a disclaimer. Could the effects be pervasive? (No: one investment). If yes: Disclaimer of opinion. At the end: Qualified opinion.
+fork
+- Did Polar itself limit the audit? ;; No: a foreign government did | Yes > Generally a disclaimer
+- Could the effects be pervasive? ;; No: one investment | Yes > Disclaimer of opinion
+- (end) Qualified opinion
+```
 
 </MultipleChoice>
 
@@ -220,6 +282,19 @@ Honeycomb & Hollow LLP audits four nonissuer clients. In each case the matter de
   > An omitted disclosure is a departure from GAAP, but one note that is material without being pervasive leads to a qualified opinion, with the information supplied in the report if practicable.
 
 Two questions decide the type of modified opinion: is the problem a misstatement or a lack of evidence, and are its effects, or possible effects, pervasive? A material misstatement that is not pervasive leads to a qualified opinion, and one that is pervasive leads to an adverse opinion. A lack of evidence leads to a qualified opinion or, when the possible effects are pervasive, a disclaimer. Panda's use of liquidation values while it continues to operate misstates nearly every asset and, through them, income and equity, so it is the one case that calls for an adverse opinion. Bear's and Grizzly's departures are confined, and Polar's problem is missing evidence.
+
+```drawing
+id: FIG-AUD-01455
+# Each client has its own place, and only one is adverse
+text: A table. A misstatement, Confined: Qualified: Bear, Grizzly; Pervasive: Adverse: Panda. Missing evidence, Confined: Qualified: none here; Pervasive: Disclaimer: Polar.
+table | Confined | Pervasive
+- A misstatement | Qualified: Bear, Grizzly | __Adverse: Panda__
+- Missing evidence | Qualified: none here | Disclaimer: Polar
+[phone]
+table | Confined | Pervasive
+- Misstated | Qualified: Bear, Grizzly | __Adverse: Panda__
+- No evidence | Qualified | Disclaimer: Polar
+```
 
 </MultipleChoice>
 
@@ -275,6 +350,19 @@ The auditor has sufficient appropriate evidence for Bear Co.'s Year 1 financial 
   > The pervasive possible effects fall on Year 2 alone, so the firm disclaims an opinion on the Year 2 statements and expresses an unmodified opinion on the Year 1 statements, which it could audit fully.
 
 A disclaimer is the response to an evidence problem whose possible effects are material and pervasive, and a report on comparative statements expresses an opinion on each period presented. Here, the missing count and the unverifiable receivables affect only Year 2: the year-end inventory and receivable balances and, through cost of sales and revenue, the Year 2 statements of income, changes in stockholders' equity, and cash flows. The Year 1 statements, including the Year 1 ending inventory that becomes Year 2's opening balance, are supported by evidence. So the firm disclaims an opinion on the Year 2 statements and expresses an unmodified opinion on the Year 1 statements.
+
+```drawing
+id: FIG-AUD-01456
+# The evidence stops at the end of Year 1
+text: A timeline of Year 1 and Year 2. The auditor has evidence for all of Year 1, including its ending inventory, so the Year 1 opinion is unmodified. At the end of Year 2, inventory was not counted and receivables cannot be verified, so there is a disclaimer for Year 2.
+timeline 0..2 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- 1 w=420 Year 1 ends ;; Inventory supported
+- 2 w=420 Year 2 ends ;; Inventory not counted
+- span green 0..1 Evidence: __unmodified__
+- span gray 1..2 Not enough: __=yellow disclaimer__
+```
 
 </MultipleChoice>
 

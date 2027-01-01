@@ -73,6 +73,22 @@ What was Polar's quick ratio at December 31, Year 2, after recording the purchas
 
 The quick ratio is (cash + marketable securities + net accounts receivable) ÷ current liabilities. Before the purchase it was \$300,000 ÷ \$250,000 = 1.20. Buying inventory on account adds \$40,000 to inventory, which is not a quick asset, and \$40,000 to accounts payable, which is a current liability. Quick assets stay at \$300,000 and current liabilities rise to \$290,000, so the quick ratio falls to 1.03. The current ratio falls too, from \$500,000 ÷ \$250,000 = 2.00 to \$540,000 ÷ \$290,000 = 1.86, because adding the same amount to both parts of a ratio above 1.0 moves it toward 1.0.
 
+```drawing
+id: FIG-FAR-01560
+# The debt grows, and the quick assets do not
+text: Columns. Quick assets: $300,000 (Before the purchase), $300,000 (After it). Current liabilities: $250,000 (Before the purchase), $290,000 (After it).
+columns h=360 $
+- (legend) gray Before the purchase
+- (legend) green After it
+- Quick assets | 300000 | 300000
+- Current liabilities | 250000 | 290000
+[phone]
+table | Before | After
+- Quick assets | $300,000 | $300,000
+- Current liabilities | 250,000 | __290,000__
+- (total) Quick ratio | 1.20 | 1.03
+```
+
 </MultipleChoice>
 
 ## Accounts Receivable Turnover {/* #accounts-receivable-turnover */}
@@ -246,6 +262,27 @@ Panda's income tax rate is 20%. What was Panda's net profit margin for Year 2?
 
 Net profit margin, also called return on sales, is net income divided by net sales. Net sales are \$2,080,000 - \$80,000 = \$2,000,000. Operating income is \$2,000,000 - \$1,200,000 - \$500,000 = \$300,000; after interest, income before taxes is \$250,000; after taxes at 20%, net income is \$200,000. The margin is \$200,000 ÷ \$2,000,000 = 10.0%, so Panda keeps 10 cents of profit from each sales dollar. Its gross profit margin is \$800,000 ÷ \$2,000,000 = 40.0%.
 
+```drawing
+id: FIG-FAR-01561
+# What is left of net sales on the way to net income
+text: A running total: Net sales, $2,000,000; cost of goods sold, minus $1,200,000; operating expenses, minus $500,000; interest, minus $50,000; income tax, minus $50,000; net income, $200,000.
+bridge h=360 $
+- (start) Net sales | 2000000
+- Cost of // goods sold | -1200000
+- Operating // expenses | -500000
+- Interest | -50000
+- Income tax | -50000
+- (total) Net income | 200000
+[phone]
+table | Amount
+- Net sales | $2,000,000
+- Cost of goods sold | (1,200,000)
+- Operating expenses | (500,000)
+- Interest | (50,000)
+- Income tax | (50,000)
+- (total) Net income | $200,000
+```
+
 </MultipleChoice>
 
 ## Return on Equity (ROE) {/* #return-on-equity-roe */}
@@ -266,6 +303,27 @@ Polar Co. had total stockholders' equity of \$800,000 at January 1, Year 2, and 
   > This uses beginning equity of \$800,000. The income earned and the stock issued during the year also changed equity, so the ratio uses the average of the beginning and ending balances.
 
 ROE is net income divided by average total equity. Equity grew by net income and the stock issued and fell by the dividends: \$800,000 + \$180,000 - \$60,000 + \$80,000 = \$1,000,000 at December 31. Average equity is (\$800,000 + \$1,000,000) ÷ 2 = \$900,000, so ROE is \$180,000 ÷ \$900,000 = 20.0%. Dividends reduce equity but are not an expense, so they do not reduce the net income in the numerator.
+
+```drawing
+id: FIG-FAR-01562
+# Equity grows during the year, so use its average
+text: A running total: January 1, $800,000; net income, plus $180,000; dividends, minus $60,000; stock issued, plus $80,000; December 31, $1,000,000. Average equity is $900,000.
+bridge h=360 min=600000 $
+- (start) January 1 | 800000
+- Net income | +180000
+- Dividends | -60000
+- Stock issued | +80000
+- (total) December 31 | 1000000
+small The columns start at $600,000. Average equity is $900,000.
+[phone]
+table | Amount
+- January 1 | $800,000
+- Net income | 180,000
+- Dividends | (60,000)
+- Stock issued | 80,000
+- (total) December 31 | $1,000,000
+small Average equity is $900,000.
+```
 
 </MultipleChoice>
 
@@ -321,6 +379,15 @@ Based on its Year 2 EBITDA, what amount of additional debt, if any, could Grizzl
 
 EBITDA is net income plus income taxes, interest, and depreciation and amortization: \$255,000 + \$85,000 + \$60,000 + \$100,000 = \$500,000. The limit allows debt of up to 3.0 × \$500,000 = \$1,500,000. Debt as the agreement defines it is the notes, current portion included: \$150,000 + \$1,100,000 = \$1,250,000, a ratio of 2.5. Grizzly could borrow \$1,500,000 - \$1,250,000 = \$250,000 more before reaching 3.0. The interest on new borrowing would not lower EBITDA, which is measured before interest.
 
+```drawing
+id: FIG-FAR-01563
+# Only the notes use up the limit
+text: A bar. The limit: 3.0 times EBITDA of $500,000: $1,250,000 (notes, current portion included) and $250,000 (room).
+stack max=1500000 The limit: 3.0 times EBITDA of $500,000
+- gray 1250000 $1,250,000 ;; Notes, current portion included
+- green 250000 $250,000 ;; Room
+```
+
 </MultipleChoice>
 
 ## Price-to-Earnings (P/E) Ratio {/* #price-to-earnings-pe-ratio */}
@@ -341,6 +408,18 @@ Bear Co. and Polar Co. each reported basic earnings per share of \$2.00 for Year
   > This reverses the P/E ratio. Investors pay \$25 for each dollar of Bear's earnings and \$10 for each dollar of Polar's, so Bear's stock is the more expensive one.
 
 The P/E ratio is the market price per common share divided by EPS: 25.0 for Bear and 10.0 for Polar. With the same earnings and dividends, the difference lies in what investors will pay, and a high P/E usually signals that the market expects strong growth. Both companies pay out 30% of their earnings, and Bear's higher price gives it the lower dividend yield, 1.2% against 3.0%, the usual pattern for a company with a high P/E.
+
+```drawing
+id: FIG-FAR-01564
+# The same earnings, but investors pay more for Bear's
+text: A table. Earnings, Bear: $2.00; Polar: $2.00. Dividends, Bear: 0.60; Polar: 0.60. Price, Bear: 50.00; Polar: 20.00. Price-to-earnings ratio, Bear: 25.0; Polar: 10.0. Dividend yield, Bear: 1.2%; Polar: 3.0%.
+table A share | Bear | Polar
+- Earnings | $2.00 | $2.00
+- Dividends | 0.60 | 0.60
+- Price | 50.00 | 20.00
+- Price-to-earnings ratio | __25.0__ | 10.0
+- Dividend yield | 1.2% | 3.0%
+```
 
 </MultipleChoice>
 
@@ -414,6 +493,28 @@ What were Grizzly's total operating expense variance and its operating income va
 
 Budgeted operating income is \$600,000 - \$360,000 - \$90,000 - \$70,000 = \$80,000, and actual operating income is \$570,000 - \$350,000 - \$95,000 - \$62,000 = \$63,000, a \$17,000 unfavorable variance. The operating expenses net to \$3,000 favorable: selling expenses ran \$5,000 over budget (unfavorable) and administrative expenses \$8,000 under (favorable). With the \$30,000 unfavorable sales variance and the \$10,000 favorable cost of goods sold variance, they explain the shortfall: \$30,000 - \$10,000 - \$3,000 = \$17,000 unfavorable.
 
+```drawing
+id: FIG-FAR-01565
+# Lower sales did more harm than the cost cuts did good
+text: A running total: Budget, $80,000; sales, minus $30,000; cost of goods sold, plus $10,000; selling, minus $5,000; administrative, plus $8,000; actual, $63,000.
+bridge h=360 min=40000 $
+- (start) Budget | 80000
+- Sales | -30000
+- Cost of // goods sold | +10000
+- Selling | -5000
+- Administrative | +8000
+- (total) Actual | 63000
+small The columns start at $40,000.
+[phone]
+table | Amount
+- Budget | $80,000
+- Sales | (30,000)
+- Cost of goods sold | 10,000
+- Selling | (5,000)
+- Administrative | 8,000
+- (total) Actual | $63,000
+```
+
 </MultipleChoice>
 
 ## Reading Variances with Care {/* #reading-variances-with-care */}
@@ -434,5 +535,16 @@ Panda Industries' actual operating income for Year 2 equaled its budget exactly.
   > The \$120,000 unfavorable sales variance and \$120,000 of favorable cost variances net to zero, but each may point to a problem, such as weak demand or underinvestment.
 
 The variances net to zero: \$120,000 unfavorable on sales, \$70,000 favorable on cost of goods sold, and \$50,000 favorable on operating expenses. Netting favorable against unfavorable variances can hide problems, and "favorable" describes the effect on income, not whether the result is good: lower costs may reflect lower volume or spending cuts rather than better cost control. A variance tells Panda where to look; it does not explain why results differed from plan.
+
+```drawing
+id: FIG-FAR-01566
+# Three big variances can add up to nothing
+text: Bars to compare. Sales below budget: unfavorable: $120,000. Costs below budget: favorable: $70,000 (cost of goods sold) and $50,000 (operating expenses).
+stack max=120000 Sales below budget: unfavorable
+- dark 120000 $120,000
+stack max=120000 Costs below budget: favorable
+- green 70000 $70,000 ;; Cost of goods sold
+- gray 50000 $50,000 ;; Operating expenses
+```
 
 </MultipleChoice>

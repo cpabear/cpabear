@@ -52,6 +52,8 @@ export type TurnRequest = {
   question: QuestionRef | null;
   quotes: Quote[];
   view: ReaderView | null;
+  /** The reader picked the question from the follow-ups under an answer. */
+  followup?: boolean;
   /** For a saved answer written for every reader who asks: leave out what
    *  the reader picked, which differs from reader to reader. */
   withoutPick?: boolean;
@@ -89,6 +91,9 @@ export type TurnContext = {
   section: string | null;
   question: QuestionRef | null;
   quotes: Quote[];
+  /** True for a follow-up question that the reader picked under an answer,
+   *  rather than typed. */
+  followup?: true;
   /** What was on the reader's screen (absent before the browser sent it). */
   view?: ReaderView | null;
   /** "chapter:<uid>", "intro:<uid>", "section:<uid>#<id>", "question:<id>" */
@@ -460,6 +465,7 @@ export async function buildTurn(
       section: reading ? reading.id : null,
       question: request.question && withoutWork(request.question),
       quotes: request.quotes,
+      ...(request.followup ? { followup: true } : {}),
       view: view && { ...view, questions: view.questions.map(withoutWork) },
       sent,
       hashes,

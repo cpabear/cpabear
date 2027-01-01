@@ -35,8 +35,8 @@ function useItems(): Item[] {
         <>
           We use it to run CPA Bear, to improve it, and for research on how people study for the
           exam. With an account, that is your history and your Ask AI chats. With or without one,
-          it is also a little data about how you use the site, such as the pages you open and your
-          first answers to practice questions, which you can turn off. Nothing we publish
+          it is also data about how you use the site, such as the pages you open and your
+          answers to practice questions, which you can turn off. Nothing we publish
           identifies you. The <Link to="/privacy">Privacy Policy</Link> has the details.
         </>
       ),

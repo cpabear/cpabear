@@ -48,6 +48,21 @@ Bear Co. owns 70% of the voting shares of Grizzly Inc., which is not a variable 
 
 Owning more than 50% of the votes creates a presumption of control, and only substantive participating rights held by the noncontrolling owners overcome it: rights to block or take part in significant decisions made in the ordinary course of business, such as selecting and paying management and approving budgets. Bear makes those decisions itself. The investor's rights to approve the pricing of transactions between Bear and Grizzly, sales of significant assets outside the ordinary course of business, and a merger or liquidation are all protective rights. Bear therefore consolidates 100% of Grizzly and presents the investor's 30% as a noncontrolling interest.
 
+```drawing
+id: FIG-BAR-01368
+# Bear runs the business, and the investor guards its money
+text: Bear decides alone: Who manages Grizzly; What managers are paid; The budgets. The investor must approve: Prices of sales to Bear; Unusual sales of assets; A merger or liquidation.
+buckets
+- Bear decides alone
+  - Who manages Grizzly
+  - What managers are paid
+  - The budgets
+- The investor must approve
+  - Prices of sales to Bear
+  - Unusual sales of assets
+  - A merger or liquidation
+```
+
 </MultipleChoice>
 
 ## Variable Interests and VIEs {/* #variable-interests-and-vies */}
@@ -69,6 +84,19 @@ Substantially all of the activities of Den Trading LLC are buying materials for 
 
 An entity is a VIE if any one of four conditions is met: insufficient equity at risk, equity holders who as a group lack the power to direct its most significant activities, equity holders who lack the obligation to absorb its expected losses or the right to receive its expected residual returns, or nonsubstantive voting rights. The last applies when some investors' voting rights are out of proportion to their economic interests and substantially all of the entity's activities involve or are conducted on behalf of an investor with disproportionately few votes. Grizzly has 70% of the economics but 40% of the votes, and Den works almost entirely for Grizzly, so Den is a VIE even though its equity at risk is sufficient and Panda holds a majority of the votes. The VIE model, not the voting interest model, then decides who consolidates Den.
 
+```drawing
+id: FIG-BAR-01369
+# Grizzly has most of the money in Den, but not of the votes
+text: Bars to compare. Equity, profits, and losses: 70% (Grizzly) and 30% (Panda). Votes: 40% (Grizzly) and 60% (Panda). Nearly all of Den's work is for Grizzly.
+stack max=100 Equity, profits, and losses
+- green 70 70% ;; Grizzly
+- gray 30 30% ;; Panda
+stack max=100 Votes
+- green 40 40% ;; Grizzly
+- gray 60 60% ;; Panda
+small Nearly all of Den's work is for Grizzly.
+```
+
 </MultipleChoice>
 
 ## Measuring Equity at Risk {/* #measuring-equity-at-risk */}
@@ -89,6 +117,18 @@ Den Properties LLC has total assets of \$30,000,000. Bear Co. paid \$1,500,000 f
   > This counts Bear's \$2,000,000 subordinated loan as equity. The loan is a variable interest and a form of subordinated financial support, but it is debt, not an equity investment at risk.
 
 Equity investment at risk excludes amounts that the entity itself, or another party involved with it, provided to the equity investors, such as fees, and amounts financed for them, such as loans. Den's equity at risk is \$1,500,000 + (\$900,000 - \$200,000) + (\$600,000 - \$600,000) = \$2,200,000, about 7.3% of its \$30,000,000 of total assets. Equity at risk below 10% of total assets is presumed insufficient, so Den is presumed to be a variable interest entity unless it can show that its equity is enough.
+
+```drawing
+id: FIG-BAR-01370
+# Some of the owners' money was never at risk
+text: Bars to compare. Paid for Den's common units: $3,000,000: $1,500,000 (Bear), $700,000 (Polar) and $800,000 (fee and loan). 10% of Den's assets: $3,000,000 (less than this is presumed too little).
+stack max=3000000 Paid for Den's common units: $3,000,000
+- green 1500000 $1,500,000 ;; Bear
+- green 700000 $700,000 ;; Polar
+- (hatch) 800000 $800,000 ;; Fee and loan
+stack max=3000000 10% of Den's assets
+- gray 3000000 $3,000,000 ;; Less than this is presumed too little
+```
 
 </MultipleChoice>
 
@@ -153,6 +193,16 @@ Polar Co. holds a variable interest in Sun Bear Storage LLC, a variable interest
 
 The two VIE questions run on different schedules. Whether an entity is a VIE is decided when the reporting entity first becomes involved with it and is reconsidered only when a specified event occurs: a change in its governing documents or contractual arrangements that changes the adequacy or characteristics of its equity at risk, a return of equity to the investors, new activities or assets that increase its expected losses, additional equity at risk or curtailed activities that reduce its expected losses, or the equity holders' loss of power. Losses that exceed expected losses and wear away the equity are not, by themselves, such an event. Who the primary beneficiary is, by contrast, is reassessed on an ongoing basis, because power and exposure can shift. Polar therefore does not reconsider whether Sun Bear is a VIE, but it does reassess whether it is Sun Bear's primary beneficiary.
 
+```drawing
+id: FIG-BAR-01371
+# One question is settled early, and the other stays open
+text: A timeline. Polar gets involved: Is Sun Bear a VIE? Losses in Year 3: Not a reason to ask again. A period: Who is the primary beneficiary? Asked all along.
+timeline 0..3
+- 0 w=380 Polar gets involved ;; Is Sun Bear a VIE?
+- 2.5 w=420 Losses in Year 3 ;; Not a reason to ask again
+- span green 0..3 Who is the primary beneficiary? Asked all along
+```
+
 </MultipleChoice>
 
 ## Noncontrolling Interest {/* #noncontrolling-interest */}
@@ -173,6 +223,24 @@ Bear Co. owns 75% of Polar Co. and controls it. At January 1, Year 2, the noncon
   > This gives the NCI 25% of consolidated comprehensive income (\$1,180,000), which includes Bear's own income. The NCI shares only in the income of the subsidiary it partly owns.
 
 The noncontrolling interest is a separate component of equity, and both net income and other comprehensive income are attributed between the parent and the NCI. The NCI's share of Polar's Year 2 comprehensive income is 25% × (\$320,000 - \$40,000) = \$70,000: \$80,000 of net income less \$10,000 of other comprehensive loss. The NCI rises from \$600,000 to \$670,000, reported in equity apart from the equity attributable to Bear. Bear's own \$900,000 of net income belongs entirely to Bear.
+
+```drawing
+id: FIG-BAR-01372
+# The outside owners share the loss as well as the income
+text: A running total: January 1, $600,000; 25% of net income, plus $80,000; 25% of the other comprehensive loss, minus $10,000; December 31, $670,000.
+bridge h=360 min=500000 $
+- (start) January 1 | 600000
+- 25% of // net income | +80000
+- 25% of the other // comprehensive loss | -10000
+- (total) December 31 | 670000
+small The columns start at $500,000.
+[phone]
+table | Amount
+- January 1 | $600,000
+- 25% of net income | 80,000
+- 25% of the other comprehensive loss | (10,000)
+- (total) December 31 | $670,000
+```
 
 </MultipleChoice>
 
@@ -230,6 +298,17 @@ Dr. Additional Paid-In Capital[e] 60,000
 Cr. Noncontrolling Interest[e] 360,000
 ```
 
+```drawing
+id: FIG-BAR-01373
+# New shares at $15 pull the average down for everyone
+text: Columns. Each share before: $20. Each new share: $15. Each share after: $19. Bear's 60,000 shares lose $1 each, or $60,000 in all.
+columns h=360 $
+- Each share // before | 20
+- Each new // share | 15
+- green Each share // after | 19
+small Bear's 60,000 shares lose $1 each, or $60,000 in all.
+```
+
 </MultipleChoice>
 
 ## Control Is Lost: Deconsolidation {/* #control-is-lost-deconsolidation */}
@@ -280,5 +359,20 @@ Bear Co. owns 100% of Kodiak SA, a French company whose functional currency is t
   > This swaps the two rules: it puts Kodiak's translation gain in net income and Panda's remeasurement loss in other comprehensive income.
 
 How a foreign subsidiary's statements are expressed in dollars depends on its functional currency. Kodiak's functional currency is its local currency, the euro, so its statements are translated, and the \$60,000 adjustment goes to other comprehensive income. Panda operates in a highly inflationary economy, so its statements are remeasured, and the \$40,000 loss goes to net income. Consolidated net income is \$1,000,000 + \$300,000 + \$200,000 - \$40,000 = \$1,460,000. Consolidated comprehensive income also includes Kodiak's \$60,000 translation gain, for \$1,520,000 in all.
+
+```drawing
+id: FIG-BAR-01374
+# One loss reaches net income, and one gain does not
+text: A table. Operates, Kodiak: In euros; Panda: In high inflation. Statements are, Kodiak: Translated; Panda: Remeasured. Result, Kodiak: $60,000 gain; Panda: $40,000 loss. Goes to, Kodiak: Other comprehensive income; Panda: Net income.
+table | Kodiak | Panda
+- Operates | In euros | In high inflation
+- Statements are | Translated | Remeasured
+- Result | $60,000 gain | $40,000 loss
+- Goes to | Other comprehensive income | __Net income__
+[phone]
+table | Method | Goes to
+- Kodiak's // $60,000 gain | Translate | Other comprehensive income
+- Panda's // $40,000 loss | Remeasure | __Net income__
+```
 
 </MultipleChoice>

@@ -48,6 +48,23 @@ Polar Inc. moves its ERP to an infrastructure-as-a-service (IaaS) provider. The 
 
 The three cloud service models differ in how much of the IT environment the provider manages. Under infrastructure as a service, the provider manages the data centers, servers, storage, and networks, and the entity still manages operating systems, databases, applications, user access, and data. Under platform as a service, the provider also runs the operating systems and other software that applications run on, and under software as a service it runs the application too. For the controls the provider performs, the auditor usually looks to the provider's SOC 1 report; for the controls the entity keeps, the auditor obtains an understanding at the entity. Polar's IT staff maintain the operating systems and the database, so controls over changes to them are Polar's.
 
+```drawing
+id: FIG-AUD-01692
+# The more the provider runs, the less Polar has to control
+text: A table. Servers and networks, Infrastructure as a service: Provider; Platform as a service: Provider; Software as a service: Provider. Operating systems, Infrastructure as a service: Polar; Platform as a service: Provider; Software as a service: Provider. Application, Infrastructure as a service: Polar; Platform as a service: Polar; Software as a service: Provider. Users and data, Infrastructure as a service: Polar; Platform as a service: Polar; Software as a service: Polar.
+table Who manages it | Infrastructure as a service | Platform as a service | Software as a service
+- Servers and networks | Provider | Provider | Provider
+- Operating systems | __Polar__ | Provider | Provider
+- Application | Polar | Polar | Provider
+- Users and data | Polar | Polar | Polar
+[phone]
+table Polar's job? | Infra- // structure | Platform | Soft- // ware
+- Servers | No | No | No
+- Operating systems | __Yes__ | No | No
+- Application | Yes | Yes | No
+- Users and data | Yes | Yes | Yes
+```
+
 </MultipleChoice>
 
 ## Managing Access {/* #managing-access */}
@@ -89,6 +106,16 @@ At Bear Co., each programmer's change to the custom revenue module is requested 
   > Bear records each step, from the request to the move into production, in its change log.
 
 Change management controls make sure that changes to applications, databases, and infrastructure are authorized, tested, approved, and documented before they reach production. The key elements are formal change requests, testing in a separate environment, approval by both IT and the business owner, separation of the development, testing, and production environments, and a rule that the person who wrote a change is not the one who moves it into production. Bear has every element but business approval. IT's approval shows that a change works technically, but only the controller or another business owner can confirm that a change to how revenue is calculated or recorded is the change the business wanted. Without that approval, an inappropriate change could reach production and affect revenue before anyone in accounting knew of it.
+
+```drawing
+id: FIG-AUD-01693
+# IT can say that a change works, not that it was wanted
+text: A table. Does it work?: The IT manager. Is it what the business wanted?: Nobody. Who moves it into production?: IT operations.
+table Before the change goes live | Who answers
+- Does it work? | The IT manager
+- Is it what the business wanted? | __=yellow Nobody__
+- Who moves it into production? | IT operations
+```
 
 </MultipleChoice>
 
@@ -132,6 +159,21 @@ Panda Industries' billing clerks enter each prenumbered shipping notice into the
 
 Application controls are grouped by the stage of processing they address. Input controls such as validity checks, limit checks, and check digits test the data that is entered, so they cannot catch a transaction that is never entered at all. Processing controls include sequence checks that flag missing or duplicate document numbers. Because Panda's shipping notices are prenumbered, a sequence check reveals any notice that never produced an invoice, and someone then investigates each gap. The validity check and the \$500,000 limit protect the validity and accuracy of the invoices that are entered, not the completeness of billing.
 
+```drawing
+id: FIG-AUD-01694
+# Checks on what is entered cannot see what is not
+text: A table. Notice 501, Validity and limit checks: Passes; Sequence check: In order. Notice 502, never entered, Validity and limit checks: Nothing to check; Sequence check: Gap found. Notice 503, Validity and limit checks: Passes; Sequence check: In order.
+table For example | Validity and limit checks | Sequence check
+- Notice 501 | Passes | In order
+- Notice 502, never entered | __=yellow Nothing to check__ | __Gap found__
+- Notice 503 | Passes | In order
+[phone]
+table For example | Entry checks | Sequence
+- Notice 501 | Passes | In order
+- 502, not entered | __=yellow Nothing to check__ | __Gap found__
+- 503 | Passes | In order
+```
+
 </MultipleChoice>
 
 ## Automated and Manual Controls {/* #automated-and-manual-controls */}
@@ -174,6 +216,19 @@ An accountant at Polar Inc. calculates the inventory obsolescence reserve in an 
 
 Spreadsheets and other end-user tools usually sit outside IT's change management and access controls, so formulas can be changed without review and no one tracks who changed what. Effective general IT controls over the ERP do not reach a spreadsheet built from data exported from it. When the auditor does not rely on controls over a key spreadsheet, it reperforms the calculation: it tests that the data exported from the ERP is complete and accurate, then recalculates the reserve independently and compares the result with Polar's.
 
+```drawing
+id: FIG-AUD-01695
+# The ERP's controls stop where the spreadsheet begins
+text: A timeline. ERP data. Export. Formulas. Reserve. A period: IT controls reach. A period: No controls: the auditor redoes it.
+timeline 0..3 pad=150
+- 0 w=330 ERP data
+- 1 w=330 Export
+- 2 w=330 Formulas
+- 3 w=330 Reserve
+- span green 0..1 IT controls reach
+- span gray 1..3 __=yellow No controls__: the auditor redoes it
+```
+
 </MultipleChoice>
 
 ## Artificial Intelligence and Other Emerging Technologies {/* #artificial-intelligence-and-other-emerging-technologies */}
@@ -195,6 +250,20 @@ Panda Records' AI tool matches customer payments to open invoices in its billing
 
 For the auditor, an AI tool is another IT application with some distinctive risks: outputs that depend on the quality and completeness of the data the tool uses, models changed or retrained outside change management, outputs that are hard to explain or simply wrong, and bias learned from data. The acquisition changed Panda's data, not its tool. Payments from the label's customers now reach the bank account, but their invoices sit in a system the tool does not read, so those payments may go unmatched or be applied to the wrong invoices. Panda needs to bring those invoices into the data the tool reads, and management's review of the tool's matches before they are recorded should look for misapplied payments.
 
+```drawing
+id: FIG-AUD-01696
+# The label's money arrives, but its invoices do not
+text: A table. Panda, Pay into: Panda's bank account; Billed in: Panda's system; Tool sees the invoices?: Yes. The new label, Pay into: Panda's bank account; Billed in: A separate system; Tool sees the invoices?: No.
+table Customers of | Pay into | Billed in | Tool sees the invoices?
+- Panda | Panda's bank account | Panda's system | Yes
+- The new label | Panda's bank account | A separate system | __=yellow No__
+[phone]
+table | Panda | New label
+- Pay into | Panda's bank | Panda's bank
+- Billed in | Panda's system | Another system
+- Tool sees invoices? | Yes | __=yellow No__
+```
+
 </MultipleChoice>
 
 ## Cybersecurity {/* #cybersecurity */}
@@ -215,6 +284,17 @@ In October, hackers steal customers' credit card numbers from Honey Entertainmen
   > The hackers stole customer data. They did not process unauthorized transactions or change financial data, so the recorded sales are no less real.
 
 Cyber incidents can affect the financial statements in several ways: financial data can be lost or corrupted, unauthorized transactions can be processed, operations can be disrupted, which affects the completeness of recorded transactions, and the entity may face losses, contingent liabilities, and disclosure obligations. The auditor considers whether any significant incidents occurred during the period and how they were reflected in the financial statements. Honey's breach took customer data without touching its accounting systems or interrupting sales, so its main financial statement effect is the lawsuits and the regulatory inquiry. The auditor evaluates whether Honey has properly accounted for and disclosed these claims, along with the breach's costs and any insurance recoveries.
+
+```drawing
+id: FIG-AUD-01697
+# The breach reaches the statements only through the claims
+text: Questions in order. Did it change financial data? If yes: Check the data against other evidence. Did it stop the recording of sales? If yes: Test completeness. Did it bring claims? If no: Only the breach's own costs. At the end: Evaluate how the claims are reported.
+fork
+- Did it change financial data? | Yes > Check the data against other evidence
+- Did it stop the recording of sales? | Yes > Test completeness
+- Did it bring claims? | No > Only the breach's own costs
+- (end) Evaluate how the claims are reported
+```
 
 </MultipleChoice>
 

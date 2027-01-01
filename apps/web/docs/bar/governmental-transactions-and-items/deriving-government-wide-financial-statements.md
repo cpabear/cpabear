@@ -43,6 +43,23 @@ Which of the following Year 2 items reduces the fund balance of Bear City's gove
 
 Governmental funds report flows of current financial resources, while the government-wide statements report all economic resources. Repaying principal uses current financial resources, so the funds report it as an expenditure. Government-wide, it only settles a liability: cash and bonds payable fall together, and net position is unchanged. That is why principal repayments are added back when the net change in fund balances is reconciled to the change in net position.
 
+```drawing
+id: FIG-BAR-01039
+# The two measures do not move together
+text: A table. Bond principal repaid, Fund balance: Falls; Net position: No change. Bonds issued, Fund balance: Rises; Net position: No change. Salaries paid, Fund balance: Falls; Net position: Falls. Trucks depreciated, Fund balance: No change; Net position: Falls.
+table | Fund balance | Net position
+- Bond principal repaid | __Falls__ | __No change__
+- Bonds issued | Rises | No change
+- Salaries paid | Falls | Falls
+- Trucks depreciated | No change | Falls
+[phone]
+table | Fund balance | Net position
+- Principal repaid | __Falls__ | __No change__
+- Bonds issued | Rises | No change
+- Salaries paid | Falls | Falls
+- Depreciation | No change | Falls
+```
+
 </MultipleChoice>
 
 ---
@@ -86,6 +103,16 @@ Polar County's governmental funds report a net change in fund balances of \$2,00
   > This recognizes the \$60,000 loss but leaves the \$120,000 of proceeds in. The proceeds are not revenue: government-wide, cash goes up and equipment goes down, and only the loss changes net position.
 
 The funds report the \$120,000 of proceeds as an other financing source. Government-wide, the sale exchanges equipment with a book value of \$500,000 - \$320,000 = \$180,000 for \$120,000 of cash, a \$60,000 loss. The reconciling item for the sale is therefore -\$180,000: remove the \$120,000 of proceeds and record the \$60,000 loss. With the usual adjustments for capital outlay and depreciation, \$2,000,000 + \$700,000 - \$400,000 - \$180,000 = \$2,120,000.
+
+```drawing
+id: FIG-BAR-01040
+# The whole book value comes off, in two pieces
+text: A bar. The equipment's cost: $500,000: $320,000 (already depreciated), $120,000 (proceeds to remove) and $60,000 (loss).
+stack max=500000 The equipment's cost: $500,000
+- gray 320000 $320,000 ;; Already depreciated
+- green 120000 $120,000 ;; Proceeds to remove
+- dark 60000 $60,000 ;; Loss
+```
 
 </MultipleChoice>
 
@@ -153,6 +180,25 @@ On January 1, Year 2, Kodiak County issued \$4,000,000 of 10-year bonds at 105, 
   > This removes only the face amount, treating the \$200,000 premium as revenue. Government-wide, the premium is part of the debt and is amortized as a reduction of interest expense.
 
 The funds reported both the \$4,000,000 face amount and the \$200,000 premium (\$4,000,000 × 5%) as other financing sources. Government-wide, both are debt, so both are subtracted. The premium is then amortized at \$200,000 ÷ 10 = \$20,000 a year, which makes interest expense \$20,000 less than the interest expenditures the funds recorded, so \$20,000 is added: \$5,000,000 - \$4,000,000 - \$200,000 + \$20,000 = \$820,000.
+
+```drawing
+id: FIG-BAR-01041
+# What was borrowed comes out, and a little comes back
+text: A running total: Change in the funds, $5,000,000; face amount, minus $4,000,000; premium, minus $200,000; premium amortized, plus $20,000; change in net position, $820,000.
+bridge h=360 $
+- (start) Change in // the funds | 5000000
+- Face // amount | -4000000
+- Premium | -200000
+- Premium // amortized | +20000
+- (total) Change in // net position | 820000
+[phone]
+table | Amount
+- Change in the funds | $5,000,000
+- Face amount | (4,000,000)
+- Premium | (200,000)
+- Premium amortized | 20,000
+- (total) Change in net position | $820,000
+```
 
 </MultipleChoice>
 
@@ -256,6 +302,20 @@ What amount should Polar report as net position of governmental activities in it
 
 Start with total fund balances. Add what the funds leave out that raises net position (capital assets net of accumulated depreciation, and revenue earned but not yet available), and subtract what lowers it (the bonds, the accrued interest, and the unmatured compensated absences): \$8,500,000 + \$36,000,000 + \$700,000 - \$20,000,000 - \$300,000 - \$1,200,000 = \$23,700,000. The \$250,000 is a payable in the general fund and a receivable in the capital projects fund. Both sides are inside governmental activities, so it is eliminated and does not change net position.
 
+```drawing
+id: FIG-BAR-01042
+# Net position is what is left after the long-term debts
+text: Bars to compare. Fund balances, and what the funds leave out: $8,500,000 (fund balances), $36,000,000 (capital assets, net) and $700,000 (taxes). What is owed, and what is left: $20,000,000 (bonds), $23,700,000 (net position) and $1,500,000 (interest and leave).
+stack max=45200000 Fund balances, and what the funds leave out
+- gray 8500000 $8,500,000 ;; Fund balances
+- gray 36000000 $36,000,000 ;; Capital assets, net
+- dark 700000 $700,000 ;; Taxes
+stack max=45200000 What is owed, and what is left
+- gray 20000000 $20,000,000 ;; Bonds
+- green 23700000 $23,700,000 ;; Net position
+- dark 1500000 $1,500,000 ;; Interest and leave
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01049">
@@ -286,6 +346,29 @@ What amount should Kodiak report as net position of governmental activities in i
 
 Add the items the funds leave out that raise net position: capital assets (\$40,000,000), deferred outflows related to pensions (\$1,500,000), and the internal service fund's net position (\$800,000). Subtract those that lower it: bonds (\$15,000,000), the unamortized premium (\$600,000), the net pension liability (\$7,000,000), and deferred inflows related to pensions (\$2,000,000). The result is \$24,200,000. The internal service fund's billings are eliminated in the statement of activities and do not affect net position.
 
+```drawing
+id: FIG-BAR-01043
+# A pension is three lines in one adjustment
+text: A running total: Fund balances, $6,500,000; capital assets, plus $40,000,000; bonds and premium, minus $15,600,000; pensions, minus $7,500,000; internal service fund, plus $800,000; net position, $24,200,000. Pensions: liability of $7,000,000, plus deferred inflows of $2,000,000, less deferred outflows of $1,500,000.
+bridge h=380 $
+- (start) Fund // balances | 6500000
+- Capital // assets | +40000000
+- Bonds and // premium | -15600000
+- Pensions | -7500000
+- Internal // service fund | +800000
+- (total) Net // position | 24200000
+small Pensions: liability of $7,000,000, plus deferred inflows of $2,000,000, less deferred outflows of $1,500,000.
+[phone]
+table | Amount
+- Fund balances | $6,500,000
+- Capital assets | 40,000,000
+- Bonds and premium | (15,600,000)
+- Pensions | (7,500,000)
+- Internal service fund | 800,000
+- (total) Net position | $24,200,000
+small Pensions: liability of $7,000,000, plus deferred inflows of $2,000,000, less deferred outflows of $1,500,000.
+```
+
 </MultipleChoice>
 
 ### Deferred Inflows That Are Not Reconciling Items {/* #deferred-inflows-that-are-not-reconciling-items */}
@@ -314,6 +397,21 @@ At June 30, Year 2, its fiscal year-end, Polar County reports total governmental
   > This adds the capital assets at cost. Net position includes them net of accumulated depreciation, \$32,000,000 - \$12,000,000 = \$20,000,000.
 
 Start with total fund balances, add capital assets net of accumulated depreciation (\$20,000,000), and subtract the bonds. Of the two deferred inflows, only the unavailable revenue is a reconciling item: the government-wide statements have no availability test, so the \$400,000 is revenue already earned. The \$650,000 was levied for a later period, so GASB 33 defers it on both bases. \$5,000,000 + \$20,000,000 - \$9,000,000 + \$400,000 = \$16,400,000.
+
+```drawing
+id: FIG-BAR-01044
+# One of the two deferrals ends government-wide
+text: A table. In the general fund, This year's, collected late: Deferred; Next year's, collected early: Deferred. Government-wide, This year's, collected late: Revenue; Next year's, collected early: Deferred. Adjustment, This year's, collected late: Add $400,000; Next year's, collected early: None.
+table Property taxes | This year's, collected late | Next year's, collected early
+- In the general fund | Deferred | Deferred
+- Government-wide | __Revenue__ | Deferred
+- (total) Adjustment | Add $400,000 | None
+[phone]
+table Property taxes | This year's | Next year's
+- General fund | Deferred | Deferred
+- Government-wide | __Revenue__ | Deferred
+- (total) Adjustment | Add $400,000 | None
+```
 
 </MultipleChoice>
 
@@ -403,6 +501,21 @@ What amount should Kodiak report as the change in net position of governmental a
 
 Each reconciling item corrects something the funds treated differently from the accrual basis. Capital outlay (\$3,000,000) and principal repayments (\$900,000) reduced fund balance but are not expenses, so they are added back. Depreciation (\$1,100,000) and the increase in accrued interest (\$60,000) are expenses the funds never recorded, and the bond proceeds (\$2,500,000) increased fund balance but are a liability, not revenue, so all three are subtracted. \$3,200,000 + \$3,000,000 + \$900,000 - \$1,100,000 - \$60,000 - \$2,500,000 = \$3,440,000.
 
+```drawing
+id: FIG-BAR-01045
+# Why each amount is added or subtracted
+text: Spent, but not an expense: add: Capital outlay, $3,000,000; Bond principal, $900,000. An expense, but not spent: subtract: Depreciation, $1,100,000; Accrued interest, $60,000. Received, but not revenue: subtract: Bond proceeds, $2,500,000.
+buckets
+- Spent, but // not an expense: add
+  - Capital outlay, $3,000,000
+  - Bond principal, $900,000
+- An expense, but // not spent: subtract
+  - Depreciation, $1,100,000
+  - Accrued interest, $60,000
+- Received, but // not revenue: subtract
+  - Bond proceeds, $2,500,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01052">
@@ -419,6 +532,22 @@ Bear City's governmental funds report a net change in fund balances of \$1,500,0
   > This adds the decrease in unavailable revenue. An increase in revenue earned but not available is added, so a decrease is subtracted.
 
 Government-wide, compensated absences expense is the leave earned, while the funds record expenditures only for leave that has matured. Because employees used and were paid for more leave than they earned, fund expenditures exceeded the expense by \$90,000, which is added back. The \$120,000 of older property taxes became available and was recognized as revenue in the funds in Year 2, but the government-wide statements recognized it when it was earned, so it is subtracted. The transfer is inside governmental activities. \$1,500,000 + \$90,000 - \$120,000 = \$1,470,000.
+
+```drawing
+id: FIG-BAR-01046
+# When an accrual falls, its adjustment turns around
+text: A table. Older property taxes, In the funds: Revenue; Government-wide: Revenue before Year 2; Adjustment: -$120,000. Leave saved up earlier, In the funds: Expenditure; Government-wide: Expense before Year 2; Adjustment: +$90,000. Transfer between funds, In the funds: Out of one, into the other; Government-wide: Nothing; Adjustment: None.
+table Year 2 | In the funds | Government-wide | Adjustment
+- Older property taxes | Revenue | Revenue before Year 2 | -$120,000
+- Leave saved up earlier | Expenditure | Expense before Year 2 | +$90,000
+- Transfer between funds | Out of one, into the other | Nothing | None
+[phone]
+table Year 2 | In the funds | Adjustment
+- Older taxes | Revenue now | -$120,000
+- Older leave | Spent now | +$90,000
+- Transfer | Out and in | None
+small Government-wide, the taxes and the leave were counted when earned.
+```
 
 </MultipleChoice>
 
@@ -594,6 +723,18 @@ Grizzly County's fleet fund, an internal service fund, serves only governmental 
 
 Government-wide, the fleet fund's internal billings are eliminated and its profit or loss is allocated back to the functions it served, so each function's expenses reflect the actual cost of the services it used. The fund billed \$1,000,000 and spent \$900,000, a \$100,000 profit, which means the departments were overcharged. Allocated in proportion to the billings, public works' share is \$100,000 × 40% = \$40,000, so its expenses are \$5,000,000 - \$40,000 = \$4,960,000. Public safety's expenses fall by the other \$60,000.
 
+```drawing
+id: FIG-BAR-01047
+# The profit goes back in the same 60-40 split
+text: Bars to compare. What the fleet fund billed: $1,000,000: $600,000 (public safety) and $400,000 (public works). The $100,000 that was not needed for its costs: $60,000 (public safety) and $40,000 (public works: off its expenses).
+stack max=1000000 What the fleet fund billed: $1,000,000
+- gray 600000 $600,000 ;; Public safety
+- green 400000 $400,000 ;; Public works
+stack max=100000 The $100,000 that was not needed for its costs
+- gray 60000 $60,000 ;; Public safety
+- green 40000 $40,000 ;; Public works: off its expenses
+```
+
 </MultipleChoice>
 
 ---
@@ -629,6 +770,18 @@ On July 1, Year 2, Bear City's general fund bought a street sweeper for \$300,00
 
 Governmental funds measure current financial resources, so spending \$300,000 of cash on the sweeper is a \$300,000 capital outlay expenditure, and fund balance falls by that amount. The government-wide statements measure economic resources: cash goes down and capital assets go up by the same amount, and net position falls only by depreciation, \$300,000 ÷ 10 × 6/12 = \$15,000. In the reconciliation, the \$300,000 of capital outlay is added back and the \$15,000 of depreciation is subtracted.
 
+```drawing
+id: FIG-BAR-01048
+# The fund lost $300,000, and the city as a whole only $15,000
+text: Bars to compare. Fund balance: cash is gone: $300,000 (expenditure). Net position: most of it is a sweeper now: $15,000 (half a year of depreciation). The other $285,000 is the sweeper's carrying amount.
+stack max=300000 Fund balance: cash is gone
+- dark 300000 $300,000 ;; Expenditure
+stack max=300000 Net position: most of it is a sweeper now
+- green 15000 $15,000 ;; Half a year of depreciation
+- (hatch) 285000
+small The other $285,000 is the sweeper's carrying amount.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01057">
@@ -645,6 +798,16 @@ In December, Year 2, Bear City settled a lawsuit for \$500,000, payable \$100,00
   > This subtracts the whole settlement. The \$100,000 that matured at year-end is already a fund liability, so subtracting it again counts it twice.
 
 The reconciliation subtracts liabilities that the governmental funds leave out. A governmental fund reports claims and judgments only to the extent they have matured, so the \$100,000 due on December 31 is a fund liability and is already reflected in fund balance. The \$400,000 due on March 1, Year 3, is reported only in the government-wide statements, so it is subtracted. The second lawsuit is not recognized on either basis, because a loss is not probable; it is disclosed instead.
+
+```drawing
+id: FIG-BAR-01049
+# The fund has only what was due by year-end
+text: A timeline. December 31: $100,000 due: a fund liability already. March 1: $400,000 due: subtract it. A period: Owed, but not yet matured.
+timeline 0..2
+- 0 w=560 December 31 ;; $100,000 due: a fund liability already
+- 2 w=560 March 1 ;; $400,000 due: __subtract it__
+- span gray 0..2 Owed, but not yet matured
+```
 
 </MultipleChoice>
 
@@ -718,5 +881,25 @@ In Year 2, Bear City's fleet fund, an internal service fund, billed its only cus
   > This adds depreciation without removing the \$700,000 of capital outlay. The outlay bought assets, so government-wide it is not an expense.
 
 Start with the funds' \$8,000,000. Remove the \$700,000 of capital outlay and add \$450,000 of depreciation. Then apply the look-back adjustment: the fleet fund billed \$600,000 for services that cost \$640,000, a \$40,000 loss, which means the departments were undercharged. Public safety received half of the billings, so its expenses rise by \$20,000. \$8,000,000 - \$700,000 + \$450,000 + \$20,000 = \$7,770,000.
+
+```drawing
+id: FIG-BAR-01050
+# From what public safety spent to what it cost
+text: A running total: Expenditures, $8,000,000; police vehicles, minus $700,000; depreciation, plus $450,000; fleet fund's loss, half, plus $20,000; expenses, $7,770,000.
+bridge h=360 min=7000000 $
+- (start) Expenditures | 8000000
+- Police // vehicles | -700000
+- Depreciation | +450000
+- Fleet fund's // loss, half | +20000
+- (total) Expenses | 7770000
+small The columns start at $7,000,000.
+[phone]
+table | Amount
+- Expenditures | $8,000,000
+- Police vehicles | (700,000)
+- Depreciation | 450,000
+- Fleet fund's loss, half | 20,000
+- (total) Expenses | $7,770,000
+```
 
 </MultipleChoice>

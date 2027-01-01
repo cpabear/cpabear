@@ -11,6 +11,7 @@ import {
   useExamTools,
 } from "@site/src/components/Practice/settings";
 import { ExamThumbnail, TestThumbnail } from "@site/src/components/Practice/thumbnails";
+import { TimerKind, TimerPace } from "@site/src/components/Practice/TimerOptions";
 import {
   ASK_AI_FLAG,
   SettingsSheet,
@@ -23,8 +24,8 @@ import styles from "./Settings.module.css";
 import { TOOLS } from "./tools";
 
 const LAYOUTS: Picture<ExamLook>[] = [
-  { id: "book", name: "CPA Bear", about: "Simpler, with no clock", Thumbnail: TestThumbnail },
-  { id: "exam", name: "CPA exam", about: "Like the real exam, with a clock", Thumbnail: ExamThumbnail },
+  { id: "exam", name: "CPA exam", about: "Laid out like the real exam", Thumbnail: ExamThumbnail },
+  { id: "book", name: "CPA Bear", about: "Simpler, with one bar at the top", Thumbnail: TestThumbnail },
 ];
 
 function LayoutSetting() {
@@ -44,6 +45,16 @@ function LayoutSetting() {
         Your answers stay as they are. Neither layout is affiliated with or endorsed by the AICPA,
         NASBA, or Prometric.
       </p>
+    </section>
+  );
+}
+
+/** The same choices as on the practice pages. */
+function TimerSetting() {
+  return (
+    <section className={styles.setting} aria-label="Timer">
+      <TimerKind />
+      <TimerPace />
     </section>
   );
 }
@@ -89,6 +100,7 @@ function SettingsList() {
   return (
     <div className={styles.list}>
       <LayoutSetting />
+      <TimerSetting />
       <TextSizeSetting />
       <ToolsSetting />
       <SwitchSetting

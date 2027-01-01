@@ -53,6 +53,18 @@ Sam and Pat, who file jointly and have AGI of \$300,000, pay \$9,000 for day car
 
 The credit is figured on the lesser of the qualifying expenses not paid through the FSA (\$9,000 - \$4,000 = \$5,000) or the \$6,000 cap reduced by the FSA exclusion (\$6,000 - \$4,000 = \$2,000). The credit is 20% × \$2,000 = \$400. Together the two benefits cover \$6,000 of expenses: \$4,000 excluded at the couple's marginal rate and \$2,000 credited at 20%. Excluding the full \$7,500 instead would cost the \$400 credit but exclude \$3,500 more of wages, which saves more at any marginal rate above about 11%.
 
+```drawing
+id: FIG-TCP-00772
+# The FSA money comes off the credit's cap too
+text: Bars to compare. Day care: $9,000: $4,000 (paid by the FSA) and $5,000 (the rest). The credit's cap: $6,000: $4,000 (used by the FSA) and $2,000 (left for the 20% credit).
+stack max=9000 Day care: $9,000
+- gray 4000 $4,000 ;; Paid by the FSA
+- (hatch) 5000 $5,000 ;; The rest
+stack max=9000 The credit's cap: $6,000
+- gray 4000 $4,000 ;; Used by the FSA
+- green 2000 $2,000 ;; Left for the 20% credit
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00028">
@@ -69,6 +81,17 @@ Logan elects to contribute \$3,000 to the employer's calendar-year health FSA fo
   > This reimburses the full cost of the surgery. Reimbursements cannot exceed Logan's \$3,000 election; the other \$600 is paid with after-tax dollars.
 
 A health FSA must make the employee's full annual election available for reimbursement from the first day of the plan year, whatever has been contributed so far. Logan elected \$3,000, so the FSA reimburses \$3,000 of the \$3,600 cost in February, and the remaining \$2,750 is withheld over the rest of the year. If Logan left the job in March, the employer would bear the shortfall. The \$3,400 limit only caps what Logan could have elected.
+
+```drawing
+id: FIG-TCP-00773
+# The plan pays in full before Logan has paid in
+text: Bars to compare. The surgery: $3,600: $3,000 (paid by the FSA) and $600 (paid by Logan). Withheld from Logan's pay by then: $250.
+stack max=3600 The surgery: $3,600
+- green 3000 $3,000 ;; Paid by the FSA
+- (hatch) 600 $600 ;; Paid by Logan
+stack max=3600 Withheld from Logan's pay by then
+- gray 250 $250
+```
 
 </MultipleChoice>
 
@@ -196,6 +219,19 @@ Morgan, age 40, starts self-only coverage under a high-deductible health plan on
 
 Morgan was eligible on the first day of July through December, so the monthly rule would have allowed 6/12 × \$4,400 = \$2,200. The last-month rule allowed the full \$4,400 because Morgan was eligible on December 1, 2026, but Morgan lost eligibility in April 2027, during the testing period. The extra \$2,200 is included in gross income for 2027, the year eligibility ended, and bears a 10% additional tax of \$220. The money stays in the HSA, and Morgan can still use it tax-free for qualified medical expenses.
 
+```drawing
+id: FIG-TCP-00774
+# Leaving the plan in April takes back half of the limit
+text: A timeline. July 1, 2026: Covered for 6 months: $2,200. December 1, 2026: Last-month rule: $4,400. April 2027: The extra $2,200 is taxed. December 31, 2027: The test would have ended. A period: Eligible. A period: Not eligible.
+timeline 6..24
+- 6 w=420 July 1, 2026 ;; Covered for 6 months: $2,200
+- 11 ^ w=420 December 1, 2026 ;; Last-month rule: $4,400
+- 15.5 w=420 __April 2027__ ;; The extra $2,200 is taxed
+- 24 w=420 December 31, 2027 ;; The test would have ended
+- span green 6..15.5 Eligible
+- span gray 15.5..24 Not eligible
+```
+
 </MultipleChoice>
 
 ---
@@ -256,6 +292,18 @@ In 2026, Jamie, who files as single, earns \$18,000 of overtime pay at one and a
   > This treats all of the overtime pay as qualified, limited to \$12,500 and reduced by the phase-out. Only the premium portion qualifies.
 
 Overtime pay at time and a half is 1.5 times the regular rate, and only the extra 0.5 is qualified overtime compensation: \$18,000 × 0.5 ÷ 1.5 = \$6,000. That is under the \$12,500 single limit. MAGI exceeds \$150,000 by \$10,000, so the deduction is reduced by 10 × \$100 = \$1,000, to \$5,000. The deduction reduces taxable income but not AGI, and all \$18,000 remains subject to FICA.
+
+```drawing
+id: FIG-TCP-00775
+# Only a third of Jamie's overtime pay is the extra half
+text: Bars to compare. Overtime pay: $18,000: $12,000 (the regular rate) and $6,000 (the extra half). The extra half: $5,000 (deducted) and $1,000 (lost: income over $150,000).
+stack max=18000 Overtime pay: $18,000
+- gray 12000 $12,000 ;; The regular rate
+- green 6000 $6,000 ;; The extra half
+stack max=18000 The extra half
+- green 5000 $5,000 ;; Deducted
+- (hatch) 1000 $1,000 ;; Lost: income // over $150,000
+```
 
 </MultipleChoice>
 
@@ -332,6 +380,18 @@ In 2026, Morgan and Pat, who file jointly, have \$74,000 of itemized deductions 
 
 Taxable income before the limit plus itemized deductions is \$731,700 + \$74,000 = \$805,700, which is \$37,000 above the start of the 37% bracket. The lesser of \$74,000 and \$37,000 is \$37,000, and 2/37 × \$37,000 = \$2,000. Their deductions fall to \$72,000, and taxable income rises to \$733,700. Only the \$37,000 of deductions that would otherwise save tax at 37% is trimmed, so each of those dollars ends up saving about 35 cents.
 
+```drawing
+id: FIG-TCP-00776
+# Only the top $37,000 of the deductions is trimmed
+text: A line of income. Taxable income is $731,700 after $74,000 of itemized deductions and $805,700 before them. The 37% bracket begins at $768,700, so $37,000 of the deductions lies above it, and the limit takes 2/37 of that part.
+timeline 720..817
+- 731.7 w=420 $731,700 ;; Taxable income
+- 768.7 w=420 __$768,700__ ;; The 37% bracket begins
+- 805.7 w=420 $805,700 ;; Before the deductions
+- span gray 731.7..768.7 $37,000: not trimmed
+- span green 768.7..805.7 $37,000: loses 2/37
+```
+
 </MultipleChoice>
 
 ### Standard Deduction or Itemize: Bunching {/* #standard-deduction-or-itemize-bunching */}
@@ -366,6 +426,16 @@ Sam and Pat, who file jointly, expect AGI of \$200,000 and a standard deduction 
   > This leaves out the \$2,000 non-itemizer deduction the couple would take each year if they gave directly. Their cash gifts to the church qualify for it on top of the standard deduction.
 
 Giving directly, they would itemize \$12,000 + \$10,000 + (\$9,000 - \$1,000 floor) = \$30,000, less than the \$32,200 standard deduction, so each year they take the standard deduction plus \$2,000 for cash gifts to a public charity: \$34,200 a year, or \$68,400. With the fund, they itemize \$12,000 + \$10,000 + (\$18,000 - \$1,000) = \$39,000 in 2026 and take the \$32,200 standard deduction in 2027, for \$71,200. The fund plan adds \$2,800 of deductions while the church still receives \$9,000 a year.
+
+```drawing
+id: FIG-TCP-00777
+# Two years of gifts at once add $2,800 of deductions
+text: A table. 2026, Give each year: $34,200; Use the fund: $39,000. 2027, Give each year: 34,200; Use the fund: 32,200. Both years, Give each year: $68,400; Use the fund: $71,200.
+table | Give each year | Use the fund
+- 2026 | $34,200 | $39,000
+- 2027 | 34,200 | 32,200
+- (total) Both years | $68,400 | __$71,200__
+```
 
 </MultipleChoice>
 
@@ -421,6 +491,27 @@ Morgan's 2026 tax was \$40,000 on AGI of \$200,000, and Morgan's 2027 tax will b
   > This ignores the \$20,000 already being withheld, which counts toward the \$44,000 required annual payment.
 
 Morgan's prior-year AGI exceeded \$150,000, so the prior-year safe harbor is 110% × \$40,000 = \$44,000, which is less than 90% × \$60,000 = \$54,000. Morgan needs \$44,000 of withholding and estimates in total, and \$20,000 is already coming, so \$24,000 more is needed. Because withholding is treated as paid evenly through the year, the extra December withholding covers all four installments at \$11,000 each. A \$24,000 estimated payment on January 15, 2028, would instead cover only the fourth installment, leaving penalties on the first three.
+
+```drawing
+id: FIG-TCP-00778
+# December withholding counts as if it came all year
+text: Columns. April 15: $5,000 (Already coming), $6,000 (Added in December). June 15: $5,000 (Already coming), $6,000 (Added in December). September 15: $5,000 (Already coming), $6,000 (Added in December). January 15: $5,000 (Already coming), $6,000 (Added in December). Each installment needs $11,000. A payment in January would reach only the last one.
+columns h=360 $ stacked
+- (legend) gray Already coming
+- (legend) green Added in December
+- April 15 | 5000 | 6000
+- June 15 | 5000 | 6000
+- September 15 | 5000 | 6000
+- January 15 | 5000 | 6000
+small Each installment needs $11,000. A payment in January would reach only the last one.
+[phone]
+table Due | Coming | Added
+- April 15 | $5,000 | $6,000
+- June 15 | 5,000 | 6,000
+- September 15 | 5,000 | 6,000
+- January 15 | 5,000 | 6,000
+small Each installment needs $11,000. A payment in January would reach only the last one.
+```
 
 </MultipleChoice>
 
@@ -721,6 +812,18 @@ In 2026, Lee, a U.S. citizen who files as single and is 67 years old, works in C
 
 The senior deduction is \$6,000 for a taxpayer age 65 or older, reduced by 6% of MAGI above \$75,000 for a single filer. For this deduction, MAGI is AGI plus income excluded under the foreign earned income exclusion: \$90,000 + \$30,000 = \$120,000. The reduction is 6% × \$45,000 = \$2,700, leaving \$3,300. The deduction is taken after AGI, so it reduces Lee's taxable income but not AGI.
 
+```drawing
+id: FIG-TCP-00779
+# Lee's foreign wages count toward the limit
+text: Bars to compare. MAGI: $120,000: $90,000 (AGI) and $30,000 (foreign wages). The part that cuts the deduction: $75,000 (costs nothing) and $45,000 (costs 6%, or $2,700).
+stack max=120000 MAGI: $120,000
+- gray 90000 $90,000 ;; AGI
+- dark 30000 $30,000 ;; Foreign wages
+stack max=120000 The part that cuts the deduction
+- (hatch) 75000 $75,000 ;; Costs nothing
+- green 45000 $45,000 ;; Costs 6%, or $2,700
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00049">
@@ -754,6 +857,18 @@ In 2026, Jordan, who itemizes, wins \$20,000 at a casino and has \$21,000 of wag
   > This applies the rule through 2025, which allowed losses in full up to the winnings. Starting in 2026, only 90% of losses count.
 
 Jordan includes the \$20,000 of winnings in gross income. Starting in 2026, only 90% of wagering losses are deductible, and only up to wagering gains: 90% × \$21,000 = \$18,900, which is less than \$20,000. Although Jordan lost \$1,000 overall, \$1,100 of net gambling income is taxed.
+
+```drawing
+id: FIG-TCP-00780
+# Jordan loses $1,000 and still has $1,100 taxed
+text: Bars to compare. Won: $20,000: $18,900 (covered by losses) and $1,100 (taxed). Lost: $21,000: $18,900 (deductible: 90%) and $2,100 (not deductible).
+stack max=21000 Won: $20,000
+- gray 18900 $18,900 ;; Covered by losses
+- green 1100 $1,100 ;; Taxed
+stack max=21000 Lost: $21,000
+- gray 18900 $18,900 ;; Deductible: 90%
+- (hatch) 2100 $2,100 ;; Not // deductible
+```
 
 </MultipleChoice>
 
@@ -805,6 +920,19 @@ Bear Co. grants its employee Kim 1,000 restricted stock units in 2024. The units
   > This deducts the shares at FMV, as if the holding period began at the grant in 2024. For RSUs, the holding period starts when the shares are delivered, so these are short-term.
 
 An RSU produces ordinary income when the shares are delivered: Kim reported \$40,000 on March 1, 2026, which became her basis and started her holding period. When she gave the shares away 9 months later, they were property held 1 year or less, which is deductible only at basis (or FMV if lower): \$40,000. The total is well within the 50% of AGI limit for such property, and the 0.5% floor (0.5% × \$300,000 = \$1,500) leaves \$38,500. Waiting until after March 1, 2027, would have made the shares long-term capital gain property deductible at full FMV.
+
+```drawing
+id: FIG-TCP-00781
+# Kim's year starts at delivery, not at the grant
+text: The units are granted in 2024, and the shares are delivered on March 1, 2026, which starts Kim's holding period. The gift on December 1, 2026, comes 9 months later, so only the $40,000 basis counts. After March 1, 2027, the full value would have counted.
+timeline 0..9
+- 0 w=420 2024 ;; Units granted
+- 4 w=420 __March 1, 2026__ ;; Delivered: $40,000 basis
+- 6.25 w=420 December 1, 2026 ;; Gift, worth $55,000
+- 7 ^ w=420 March 1, 2027 ;; One year
+- span gray 4..7 Basis counts
+- span green 7..9 Full value counts
+```
 
 </MultipleChoice>
 

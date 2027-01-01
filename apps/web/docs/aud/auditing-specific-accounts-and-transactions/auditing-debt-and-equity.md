@@ -73,6 +73,18 @@ On August 1, Year 1, Panda Industries borrowed \$3,000,000 on a five-year, 8% no
 
 Annual interest on the note is \$3,000,000 × 8% = \$240,000, or \$20,000 a month. The October 31 payment covered August through October, so at December 31 two months of interest are unpaid, \$40,000. Interest expense for Year 1 is five months, \$100,000, of which \$60,000 was paid and \$40,000 is accrued.
 
+```drawing
+id: FIG-AUD-01235
+# The October payment leaves two months unpaid
+text: A timeline. August 1: Borrows $3,000,000. October 31: First payment. December 31. A period: 3 months: $60,000, paid. A period: 2 months: $40,000, owed.
+timeline 0..5 pad=40
+- 0 w=300 August 1 ;; Borrows $3,000,000
+- 3 w=300 October 31 ;; First payment
+- 5 w=300 December 31
+- span gray 0..3 3 months: $60,000, paid
+- span green 3..5 2 months: __$40,000__, owed
+```
+
 </MultipleChoice>
 
 ### Covenants and Classification {/* #covenants-and-classification */}
@@ -161,6 +173,15 @@ Kodiak Corp. has a \$2,000,000 note due April 30, Year 2. In February, Year 2, b
 
 A short-term obligation is excluded from current liabilities when the entity intends to refinance it on a long-term basis and shows its ability to do so, for example by issuing long-term debt after the balance sheet date and before the statements are issued. The amount excluded is limited to the proceeds of the new debt. Kodiak issued \$1,500,000 of bonds before repaying the note, so \$1,500,000 is noncurrent and \$500,000 is current at December 31, Year 1.
 
+```drawing
+id: FIG-AUD-01236
+# Only the part that the bonds replaced is long-term
+text: A bar. The $2,000,000 note, by what repaid it: $1,500,000 (new 10-year bonds: noncurrent) and $500,000 (cash: current).
+stack max=2000000 The $2,000,000 note, by what repaid it
+- green 1500000 $1,500,000 ;; New 10-year bonds: noncurrent
+- gray 500000 $500,000 ;; Cash: current
+```
+
 </MultipleChoice>
 
 ### Analytical Procedures on Interest Expense {/* #analytical-procedures-on-interest-expense */}
@@ -196,6 +217,19 @@ Grizzly Industries had \$4,000,000 of 8% notes payable outstanding throughout Ye
   > This leaves the April borrowing out of the expectation, \$4,000,000 × 8% = \$320,000. Interest on the new note is expected for the nine months it was outstanding.
 
 Interest on the original notes is \$4,000,000 × 8% = \$320,000 for the year, and interest on the April 1 note is \$2,000,000 × 8% × 9/12 = \$120,000, so the expectation is \$440,000. Recorded interest of \$470,000 exceeds it by \$30,000, which the auditor investigates as a possible sign of a borrowing missing from Grizzly's records or of an error in the debt schedule.
+
+```drawing
+id: FIG-AUD-01237
+# The new note costs nine months of interest, not twelve
+text: A timeline. January 1. April 1: Borrows $2,000,000. December 31. A period: $4,000,000 for 12 months: $320,000. A period: $2,000,000 for 9 months: $120,000. Expected: $440,000. Recorded: $470,000.
+timeline 0..12 pad=40
+- 0 w=300 January 1
+- 3 w=300 April 1 ;; Borrows $2,000,000
+- 12 w=300 December 31
+- span gray 0..12 $4,000,000 for 12 months: $320,000
+- span green row=2 3..12 $2,000,000 for 9 months: $120,000
+small Expected: $440,000. Recorded: $470,000.
+```
 
 </MultipleChoice>
 
@@ -257,6 +291,29 @@ Polar Inc.'s retained earnings were \$4,000,000 at January 1, Year 1, and \$4,77
 
 The auditor analyzes the change in retained earnings by starting with the beginning balance, adding net income, and subtracting dividends declared, whether or not they have been paid: \$4,000,000 + \$900,000 - \$250,000 = \$4,650,000. The ledger balance of \$4,770,000 leaves \$120,000 of other credits, such as a prior period adjustment or the cumulative effect of adopting a new standard. Because such entries bypass the income statement, the auditor examines their support closely.
 
+```drawing
+id: FIG-AUD-01238
+# Income and dividends leave $120,000 unexplained
+text: A running total: January 1, $4,000,000; net income, plus $900,000; dividends declared, minus $250,000; expected, $4,650,000; not explained, plus $120,000; ledger, $4,770,000. Treasury stock has an account of its own.
+bridge h=360 min=3600000 $
+- (start) January 1 | 4000000
+- Net income | +900000
+- Dividends // declared | -250000
+- (total) Expected | 4650000
+- Not // explained | +120000
+- (total) Ledger | 4770000
+small The columns start at $3,600,000. Treasury stock has an account of its own.
+[phone]
+table | Amount
+- January 1 | $4,000,000
+- Net income | 900,000
+- Dividends declared | (250,000)
+- (total) Expected | $4,650,000
+- Not explained | 120,000
+- (total) Ledger | $4,770,000
+small Treasury stock has an account of its own.
+```
+
 </MultipleChoice>
 
 ### Testing Dividends {/* #testing-dividends */}
@@ -297,6 +354,20 @@ On November 20, Year 1, Grizzly Industries declared a \$0.50 per share dividend 
   > This pays the dividend on all 480,000 issued shares. Treasury shares are not outstanding and receive no dividends.
 
 The auditor recalculates a dividend as the rate per share times the shares outstanding on the record date. On December 15, Grizzly had 480,000 shares issued and 30,000 in treasury, so 450,000 shares receive \$0.50 each, \$225,000. The dividend was declared in November, so it is a liability at December 31 even though it is paid in January. Shares issued after the record date do not enter the calculation.
+
+```drawing
+id: FIG-AUD-01239
+# The record date sets how many shares get the dividend
+text: A timeline. November 20: Declared. December 15: Record date: 450,000 shares. December 20: 20,000 more issued, too late. January 10: Paid. A period: Dividends payable: $225,000.
+timeline -6..56 pad=0
+- year gray -6..41 Year 1
+- year gray 41..56 Year 2
+- 3 w=300 November 20 ;; Declared
+- 28 w=300 December 15 ;; Record date: // __450,000 shares__
+- 33 ^ w=360 December 20 ;; 20,000 more issued, too late
+- 51 w=260 January 10 ;; Paid
+- span green 3..51 Dividends payable: $225,000
+```
 
 </MultipleChoice>
 
@@ -400,6 +471,18 @@ At December 31, Year 1, Polar Inc. has current assets of \$2,700,000 and current
 
 The auditor recalculates each covenant ratio from the audited figures rather than relying on management's computation. Recording the \$200,000 of unrecorded consulting services raises current liabilities to \$2,000,000, and \$2,700,000 ÷ \$2,000,000 = 1.35 to 1, below the required 1.5 to 1. Because the lender can demand repayment, the note is current unless the lender has waived that right for more than a year from the balance sheet date, and this waiver runs only six months. The auditor would also consider whether the violation bears on the going concern evaluation.
 
+```drawing
+id: FIG-AUD-01240
+# One missing bill breaks the covenant
+text: Bars to compare. Before the $200,000: $2,700,000 ÷ $1,800,000: 1.50 to 1. After it: $2,700,000 ÷ $2,000,000: 1.35 to 1 and Short. The lender's waiver ends June 30, Year 2, which is too soon, so the note is current.
+stack max=1.5 Before the $200,000: $2,700,000 ÷ $1,800,000
+- gray 1.5 1.50 to 1
+stack max=1.5 After it: $2,700,000 ÷ $2,000,000
+- green 1.35 __1.35 to 1__
+- (hatch) 0.15 Short
+small The lender's waiver ends June 30, Year 2, which is too soon, so the note is current.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00755">
@@ -434,6 +517,25 @@ Grizzly Industries' loan agreement lets the lender demand repayment if dividends
 
 The auditor looks for restrictions on retained earnings and compares the year's activity with them. Retained earnings end the year at \$2,400,000 + \$300,000 - \$800,000 = \$1,900,000, below the \$2,000,000 the loan agreement requires, so the dividend violated a covenant. The lender can therefore demand repayment, and the note must be classified as current unless the lender waives that right for more than a year from the balance sheet date. The auditor also checks that the restriction and the violation are disclosed and considers the effect on the going concern evaluation.
 
+```drawing
+id: FIG-AUD-01241
+# The dividend went $100,000 past the lender's floor
+text: A running total: January 1, $2,400,000; income, plus $300,000; dividends, minus $800,000; december 31, $1,900,000. The loan agreement asks for at least $2,000,000.
+bridge h=360 min=1500000 $
+- (start) January 1 | 2400000
+- Income | +300000
+- Dividends | -800000
+- (total) December 31 | 1900000
+small The columns start at $1,500,000. The loan agreement asks for at least $2,000,000.
+[phone]
+table | Amount
+- January 1 | $2,400,000
+- Income | 300,000
+- Dividends | (800,000)
+- (total) December 31 | $1,900,000
+small The loan agreement asks for at least $2,000,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00757">
@@ -450,5 +552,20 @@ At Kodiak Corp., the payroll clerk enters new hires and pay rates in the payroll
   > Keeping authorization in human resources, separate from the people who prepare payroll, is the main defense: without an HR record, no ghost can be added or paid.
 
 The ghost employee scheme depends on someone who prepares payroll also being able to add people to it. Segregating duties so that human resources authorizes hiring, terminations, and pay rates, while payroll only computes pay for authorized employees, is the main defense. Reviewing totals and recalculating pay are useful controls over accuracy, but neither tests whether each employee is real and authorized.
+
+```drawing
+id: FIG-AUD-01242
+# After the change, no one can both add a name and pay it
+text: Human resources: Adds employees; Sets pay rates. Payroll clerk: Computes the pay; Sends the bank file. Treasurer: Approves the total.
+buckets
+- Human resources
+  - __Adds employees__
+  - Sets pay rates
+- Payroll clerk
+  - Computes the pay
+  - Sends the bank file
+- Treasurer
+  - Approves the total
+```
 
 </MultipleChoice>

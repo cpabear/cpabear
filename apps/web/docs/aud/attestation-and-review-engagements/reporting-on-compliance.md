@@ -185,6 +185,16 @@ A state regulator requires Panda Industries, a nonissuer that receives no govern
 
 When compliance with specified requirements is the principal objective outside a governmental compliance audit, the AICPA attestation standards (SSAEs) allow only two types of compliance engagements: an examination, which provides reasonable assurance and ends in an opinion, or agreed-upon procedures on compliance or on internal control over compliance, which reports factual findings with no opinion or conclusion. A review of compliance or of internal control is prohibited under the SSAEs, so the CPA must decline the request for limited assurance and offer either an examination or agreed-upon procedures instead.
 
+```drawing
+id: FIG-AUD-00755
+# The middle level is the one that does not exist
+text: A table. Examination, Assurance: Reasonable; Allowed?: Yes. Review, Assurance: Limited; Allowed?: No. Agreed-upon procedures, Assurance: None; Allowed?: Yes.
+table On compliance | Assurance | Allowed?
+- Examination | Reasonable | Yes
+- Review | Limited | __=yellow No__
+- Agreed-upon procedures | None | Yes
+```
+
 </MultipleChoice>
 
 ### Examination of Compliance {/* #examination-of-compliance */}
@@ -315,6 +325,21 @@ In examining Grizzly County's compliance with a state grant under Government Aud
 
 Under GAGAS, the examination report includes identified or suspected noncompliance that has a material effect on the subject matter and material fraud. Noncompliance or fraud that is less than material but warrants the attention of those charged with governance is communicated in writing to officials of the audited entity. Matters that do not warrant that attention are communicated as the auditor judges best. The \$8,000 of misallocated fuel costs is in the middle group, so the auditor communicates it in writing and issues an unmodified opinion on compliance.
 
+```drawing
+id: FIG-AUD-00759
+# The $8,000 falls in the middle group
+text: A table. Material: In the examination report. Less, but worth attention: In writing to county officials. Less than that: As the auditor judges best.
+table Noncompliance | How it is reported
+- Material | In the examination report
+- Less, but worth attention | __In writing to county officials__
+- Less than that | As the auditor judges best
+[phone]
+table Noncompliance | How it is reported
+- Material | In the examination report
+- Less, but worth attention | __In writing to officials__
+- Less than that | As the auditor judges best
+```
+
 </MultipleChoice>
 
 ---
@@ -365,6 +390,18 @@ In a single audit, the auditor finds \$45,000 of unallowable costs in Bruin Comm
   > An adverse opinion is for noncompliance that is material and pervasive. The auditor judged this noncompliance material but not pervasive.
 
 Under the GAAS compliance audit standards, the auditor sets materiality for each major program and expresses a separate opinion on compliance for each one. The \$45,000 of unallowable costs is judged against the \$600,000 food assistance program, where it is material but not pervasive, so the opinion on that program is qualified. The housing program has no reportable noncompliance and receives an unmodified opinion. The noncompliance and the questioned costs are also reported as a finding in the schedule of findings and questioned costs.
+
+```drawing
+id: FIG-AUD-00760
+# The $45,000 is weighed against its own program
+text: A bar. Food program: $600,000: The rest and $45,000 (unallowable). A table. Food: Qualified. Housing: Unmodified.
+stack max=600000 Food program: $600,000
+- gray 555000 The rest
+- green 45000 $45,000 ;; Unallowable
+table Program | Opinion on compliance
+- Food | __Qualified__
+- Housing | Unmodified
+```
 
 </MultipleChoice>
 
@@ -426,6 +463,20 @@ The audit of Bear Co., a nonissuer, found no noncompliance and led to an unmodif
   > A compliance report issued in connection with a financial statement audit includes an alert restricting its use to management, those charged with governance, and the other parties to the agreement.
 
 A compliance report issued in connection with a financial statement audit under GAAS is a by-product of the financial statement audit. It states that nothing came to the auditor's attention that caused it to believe the entity failed to comply with the specified terms insofar as they relate to accounting matters, notes that the audit was not directed primarily toward obtaining knowledge of compliance, describes any noncompliance found, and restricts its use to management, those charged with governance, and the other parties to the agreement. An opinion on compliance would require an attestation examination under the SSAEs with procedures aimed directly at compliance.
+
+```drawing
+id: FIG-AUD-00762
+# A by-product says less than a purpose
+text: A table. Aimed at compliance?, With the audit: No; An examination: Yes. Evidence comes from, With the audit: The audit; An examination: Tests of compliance. The report gives, With the audit: Negative assurance; An examination: An opinion.
+table | With the audit | An examination
+- Aimed at compliance? | __No__ | Yes
+- Evidence comes from | The audit | Tests of compliance
+- The report gives | Negative assurance | An opinion
+[phone]
+table | With the audit | Examination
+- Aimed at compliance? | __No__ | Yes
+- It gives | Negative assurance | An opinion
+```
 
 </MultipleChoice>
 

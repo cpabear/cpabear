@@ -27,6 +27,25 @@ Grizzly Inc. budgeted to sell 15,000 units at \$60 each, with variable costs of 
 
 The sales volume variance compares the flexible budget with the static budget. Both use the budgeted price and costs, so only the number of units differs. Static budget operating income is 15,000 × (\$60 - \$36) - \$200,000 = \$160,000. The flexible budget for the 14,000 units sold is 14,000 × \$24 - \$200,000 = \$136,000, so the sales volume variance is \$24,000 unfavorable, or 1,000 units × \$24. Fixed costs are the same \$200,000 in both budgets, so they do not affect it. Actual operating income was 14,000 × (\$62 - \$37) - \$205,000 = \$145,000, a flexible budget variance of \$9,000 favorable, and the two variances together make up the \$15,000 unfavorable static budget variance.
 
+```drawing
+id: FIG-BAR-00383
+# Each unit not sold takes its $24 margin with it
+text: A running total: Static budget, $160,000; 1,000 fewer units at $24, minus $24,000; price and costs, plus $9,000; actual, $145,000. After the first step is the flexible budget, $136,000.
+bridge h=360 min=100000 $
+- (start) Static // budget | 160000
+- 1,000 fewer // units at $24 | -24000
+- Price and // costs | +9000
+- (total) Actual | 145000
+small The columns start at $100,000. After the first step is the flexible budget, $136,000.
+[phone]
+table | Amount
+- Static budget | $160,000
+- 1,000 fewer units at $24 | (24,000)
+- Price and costs | 9,000
+- (total) Actual | $145,000
+small After the first step is the flexible budget, $136,000.
+```
+
 </MultipleChoice>
 
 ## Worked Example: Polar Inc. {/* #worked-example-polar-inc */}
@@ -68,6 +87,25 @@ Grizzly Inc.'s maintenance department budgets variable costs of \$2 per machine 
   > This is the difference between the static budget of \$40,000 and the flexible budget of \$26,000, the cost that the lower volume should have saved. It reflects volume, not how well the department controlled its costs.
 
 A flexible budget restates the budget for the volume actually achieved, and for a step cost that means the step the actual volume requires, whether volume rose or fell. At 5,500 machine hours, variable costs are 5,500 × \$2 = \$11,000 and supervision is \$15,000, a flexible budget of \$26,000. Actual costs of \$27,800 exceed it by \$1,800, unfavorable. Keeping the \$24,000 step would allow the department \$9,000 of supervision that the lower volume did not call for and turn its overrun into an apparent \$7,200 saving.
+
+```drawing
+id: FIG-BAR-00385
+# At 5,500 hours, the budget drops to the lower step
+text: A table. Variable, 5,500 hours at $2, With the old step: $11,000; With the right step: $11,000. Supervision, With the old step: 24,000; With the right step: 15,000. Flexible budget, With the old step: $35,000; With the right step: $26,000. Actual, With the old step: 27,800; With the right step: 27,800. Variance, With the old step: $7,200 F; With the right step: $1,800 U.
+table October | With the old step | With the right step
+- Variable, 5,500 hours at $2 | $11,000 | $11,000
+- Supervision | __=yellow 24,000__ | 15,000
+- Flexible budget | $35,000 | $26,000
+- Actual | 27,800 | 27,800
+- (total) Variance | $7,200 F | __$1,800 U__
+[phone]
+table October | Old step | Right step
+- Variable | $11,000 | $11,000
+- Supervision | __=yellow 24,000__ | 15,000
+- Budget | $35,000 | $26,000
+- Actual | 27,800 | 27,800
+- (total) Variance | $7,200 F | __$1,800 U__
+```
 
 </MultipleChoice>
 
@@ -111,6 +149,17 @@ Grizzly Inc.'s mixing department adds all materials at the start of the process 
 
 The standard quantity allowed depends on the equivalent units of work done this period, counted separately for each input. Because materials are added at the start, the 600 units in beginning inventory received none in June, the 4,800 - 600 = 4,200 units started and completed received all of theirs, and the 800 units in ending inventory received all of theirs although they are only 25% converted: 5,000 equivalent units in all. At 4 pounds each, they allow 20,000 pounds, so the materials quantity variance is (20,600 - 20,000) × \$2.50 = \$1,500 unfavorable. The conversion percentages matter only for labor and overhead.
 
+```drawing
+id: FIG-BAR-00386
+# Every unit started in June got all of its material
+text: A bar. The units worked on in June: 600 (had theirs), 4,200 (started and completed) and 800 (still in process). The 5,000 units allow 20,000 pounds. June used 20,600.
+stack max=5600 The units worked on in June
+- (hatch) 600 600 ;; Had theirs
+- green 4200 4,200 ;; Started and completed
+- green 800 800 ;; Still in process
+small The 5,000 units allow 20,000 pounds. June used 20,600.
+```
+
 </MultipleChoice>
 
 ## Direct Materials Variances {/* #direct-materials-variances */}
@@ -131,6 +180,15 @@ Kodiak Inc. buys materials in large lots and draws on them over several months. 
   > Measuring at purchase reports a price paid above or below standard when the buyer pays it, not months later when production draws the materials, which makes it the better control.
 
 Measuring the price variance at purchase is the more common method and the better control: it reports the variance at the moment the purchasing manager acts, and it lets all raw materials be carried at standard cost. For Kodiak, which holds materials for months, measuring at use would delay the signal until production happens to draw the lot. Measuring at use has its own advantage: the materials variances then add up exactly to the difference between the actual cost of the materials used and their standard cost. The quantity variance is priced at standard under both methods, and when purchases equal usage the two methods give the same price variance.
+
+```drawing
+id: FIG-BAR-00387
+# Measured at use, the news comes months late
+text: A timeline. The lot is bought: Variance at purchase. A period: Used over several months: variance at use.
+timeline 0..10
+- 0 w=420 The lot is bought ;; __Variance at purchase__
+- span gray 3..10 Used over several months: variance at use
+```
 
 </MultipleChoice>
 
@@ -204,6 +262,18 @@ Grizzly Inc. applies variable overhead at \$7.50 per direct labor hour, and its 
   > This multiplies the \$0.20 of extra cost per hour by the 6,000 standard hours allowed. The spending variance applies to the 5,850 hours actually worked.
 
 The spending variance compares actual variable overhead with the budget for the actual hours: \$45,045 - (5,850 × \$7.50) = \$1,170 unfavorable. Grizzly spent \$7.70 per hour worked (\$45,045 ÷ 5,850) against a standard of \$7.50, from paying more for supplies and power or using more of them per hour. The efficiency variance, (5,850 - 6,000) × \$7.50 = \$1,125 favorable, reflects the hours saved, and the two net to a \$45 unfavorable total. A total near zero can hide an overrun in spending.
+
+```drawing
+id: FIG-BAR-00390
+# A total of $45 hides an overrun of $1,170
+text: Bars to compare. Spending variance: $1,170 U ($0.20 more for each hour worked). Efficiency variance: $1,125 F (150 hours saved at $7.50). Total: $45 U.
+stack max=1170 Spending variance
+- green 1170 $1,170 U ;; $0.20 more for each hour worked
+stack max=1170 Efficiency variance
+- gray 1125 $1,125 F ;; 150 hours saved at $7.50
+stack max=1170 Total
+- dark 45 $45 U
+```
 
 </MultipleChoice>
 

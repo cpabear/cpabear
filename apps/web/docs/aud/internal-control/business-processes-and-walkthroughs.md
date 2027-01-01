@@ -217,6 +217,16 @@ A billing clerk at Kodiak Corp. exports each day's shipments from the warehouse 
 
 The auditor maps the data flows that directly or indirectly affect the statements, including the hand-offs, where data moves between people or systems through an interface, a file upload, or a spreadsheet re-keyed into another system. Those are the points where transactions get lost, duplicated, or changed. At Kodiak, the daily export and re-keying is a manual hand-off, so the auditor looks there for a control, such as a comparison of shipment counts and totals in the warehouse system with the invoices created.
 
+```drawing
+id: FIG-AUD-01503
+# The one step in the middle is done by hand
+text: Warehouse system: Holds the day's shipments. The clerk: Adds freight in a spreadsheet, and keys the totals into billing. Ledger: Gets the invoices automatically.
+cards h=210
+- ![warehouse] Warehouse system ;; Holds the day's shipments
+- ![typing] __The clerk__ ;; Adds freight in a spreadsheet, and keys the totals into billing
+- ![ledger] Ledger ;; Gets the invoices automatically
+```
+
 </MultipleChoice>
 
 ### The Financial Close and Journal Entry Process {/* #the-financial-close-and-journal-entry-process */}
@@ -237,6 +247,18 @@ The auditor of Ursa Security, a nonissuer, plans a substantive approach for ever
   > Evaluating the design and implementation of identified controls is required on every audit, whether or not the auditor plans to rely on them, because it informs the risk assessment.
 
 Under AICPA auditing standards (GAAS), the auditor identifies the controls that address risks of material misstatement at the assertion level: controls over significant risks, controls over journal entries (including nonstandard entries for nonrecurring or unusual transactions), controls whose operating effectiveness the auditor plans to test, and others it judges appropriate. It then evaluates their design and determines whether they are implemented. Controls over journal entries are on the list in every audit, even a fully substantive one, because management override usually works through them.
+
+```drawing
+id: FIG-AUD-01504
+# One yes puts a control on the auditor's list
+text: Questions in order. Is it over journal entries? If yes: On the list, in every audit. Is it over a significant risk? If yes: On the list. Will the auditor test its operation? If yes: On the list. Does the auditor judge it appropriate? If yes: On the list. At the end: Not on the list.
+fork
+- Is it over journal entries? | Yes > __On the list, in every audit__
+- Is it over a significant risk? | Yes > On the list
+- Will the auditor test its operation? | Yes > On the list
+- Does the auditor judge it appropriate? | Yes > On the list
+- (end) Not on the list
+```
 
 </MultipleChoice>
 
@@ -281,6 +303,21 @@ Bear Co. estimates its allowance for credit losses in a spreadsheet by applying 
   > Protecting the formulas addresses the method. A locked model still produces a wrong answer from incomplete data.
 
 AICPA auditing standards (GAAS) require the auditor to understand how management makes its estimates, including the methods, assumptions, and data it uses and the controls over them. Each input has its own risk and its own control: the method (protected and approved formulas), the assumptions (review and approval of the loss rates management selects), and the data (agreeing the aging report to the receivables control account). Only the last addresses whether the data are complete.
+
+```drawing
+id: FIG-AUD-01505
+# Each part of the estimate needs a control of its own
+text: A table. Method, At Bear: Rates by aging category; Its control: Locked, approved formulas. Assumptions, At Bear: The loss rates; Its control: Review and approval. Data, At Bear: The aging report; Its control: Agree it to the ledger.
+table Part | At Bear | Its control
+- Method | Rates by aging category | Locked, approved formulas
+- Assumptions | The loss rates | Review and approval
+- Data | The aging report | __Agree it to the ledger__
+[phone]
+table Part | At Bear | Its control
+- Method | The formulas | Lock them
+- Assumptions | Loss rates | Approve them
+- Data | The aging | __Agree its total__
+```
 
 </MultipleChoice>
 
@@ -608,6 +645,17 @@ The auditor of Kodiak Corp., a nonissuer, inspects the ERP's configuration and w
 
 A walkthrough confirms the auditor's understanding and supports conclusions on design and implementation, but it ordinarily does not show that a control operated throughout the period. AICPA auditing standards (GAAS) make one exception: for an automated control, design and implementation procedures can also serve as a test of operating effectiveness if they meet the requirements of a test of controls and general IT controls provide for the control's consistent operation. Without effective controls over program changes and access, no one could be sure the price check worked the same way all year.
 
+```drawing
+id: FIG-AUD-01506
+# Three conditions turn one look into a year's evidence
+text: Questions in order. Is the control automated? If no: Design and implementation only. Was the work enough for a test of controls? If no: Design and implementation only. Did general IT controls keep it the same? If no: Nothing shows the other months. At the end: Evidence for the whole year.
+fork
+- Is the control automated? | No > Design and implementation only
+- Was the work enough for a test of controls? | No > Design and implementation only
+- Did general IT controls keep it the same? | No > Nothing shows the other months
+- (end) Evidence for the whole year
+```
+
 </MultipleChoice>
 
 ### When the Process Changes During the Year {/* #when-the-process-changes-during-the-year */}
@@ -655,6 +703,17 @@ On June 1, Kodiak Corp., a calendar-year nonissuer, replaced its system for purc
   > The records of the old system, and the people who used it, are still available. Retiring a system does not by itself prevent the auditor from obtaining evidence.
 
 A walkthrough of a current transaction shows the process as it runs now. When the entity changes a system or process during the year, the transactions recorded before the change are processed differently, so the auditor's understanding and its evaluation of design and implementation cover each version that processed significant transactions during the period. The auditor also understands how data were moved from the old system to the new one, because the conversion is itself a point where misstatements can arise.
+
+```drawing
+id: FIG-AUD-01507
+# The walkthrough shows only the last seven months
+text: A timeline. June 1: Data moves to the new system. A period: Old system: still to understand. A period: New system: walked through.
+timeline 0..12 pad=0
+- year gray 0..12 The year under audit
+- 5 w=420 June 1 ;; Data moves to the new system
+- span gray 0..5 __Old system__: still to understand
+- span green 5..12 New system: walked through
+```
 
 </MultipleChoice>
 
@@ -707,6 +766,17 @@ When the receiving clerk is away, Grizzly Inc.'s dock workers sometimes accept d
   > The amounts of the recorded payables are not in question. The weakness affects whether some liabilities are recorded at all.
 
 A what-could-go-wrong analysis ties a step in the process to an assertion. Receipts that never reach the receiving system make the received-not-invoiced report, and the accrual built from it, incomplete, so accounts payable and inventory are understated. The same weakness makes the report unreliable as audit evidence: a search for unrecorded liabilities based on it would miss exactly these items, so the auditor would rely instead on payments after year-end and vendor statements.
+
+```drawing
+id: FIG-AUD-01508
+# A delivery that isn't entered is missing at month-end
+text: A timeline. Delivery: Accepted at the dock. Month-end: The report and the accrual leave it out. Weeks later: Entered. A period: Grizzly owes for the goods.
+timeline 0..10 pad=40
+- 0 w=300 Delivery ;; Accepted at the dock
+- 4 w=420 __Month-end__ ;; The report and the accrual leave it out
+- 10 w=300 Weeks later ;; Entered
+- span green 0..10 Grizzly owes for the goods
+```
 
 </MultipleChoice>
 

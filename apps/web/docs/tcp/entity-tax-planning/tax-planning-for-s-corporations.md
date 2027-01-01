@@ -111,6 +111,23 @@ Kodiak recognized no built-in gain or loss in 2024, 2025, or 2026. In March 2027
 
 The sale falls within the recognition period, which runs from January 1, 2024, through December 31, 2028. Three limits apply in turn. The land's recognized built-in gain is the lesser of its \$160,000 gain or its \$130,000 built-in gain at conversion. Net recognized built-in gain cannot exceed NUBIG of \$100,000, because the equipment's built-in loss offsets part of the land's built-in gain; the \$250,000 of taxable income does not limit it further. Finally, the \$40,000 C year NOL reduces the gain taxed: (\$100,000 - \$40,000) × 21% = \$12,600. The shareholders report the full \$160,000 gain and a \$12,600 loss for the tax.
 
+```drawing
+id: FIG-TCP-00810
+# Old losses cut the gain that Kodiak is taxed on
+text: A running total: Land's built-in gain, $130,000; equipment's built-in loss, minus $30,000; NOL from the C years, minus $40,000; taxed at 21%, $60,000.
+bridge h=360 $
+- (start) Land's // built-in gain | 130000
+- Equipment's // built-in loss | -30000
+- NOL from the // C years | -40000
+- (total) Taxed // at 21% | 60000
+[phone]
+table | Amount
+- Land's built-in gain | $130,000
+- Equipment's built-in loss | (30,000)
+- NOL from the C years | (40,000)
+- (total) Taxed at 21% | $60,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00574">
@@ -127,6 +144,17 @@ Bear Co. converted from a C corporation to an S corporation on January 1, 2022, 
   > The 2027 payment brings in 75% × \$300,000 = \$225,000 of gain, all of it built-in gain from a sale within the period, and 21% × \$225,000 = \$47,250.
 
 The land's gain is \$400,000 - \$100,000 = \$300,000, all of it built-in gain at conversion, and the gross profit percentage is 75%. Bear reports 75% × \$100,000 = \$75,000 of gain in 2026 and 75% × \$300,000 = \$225,000 in 2027. Because the sale happened during the recognition period, gain from the payment received after the period ends is still built-in gain, so the 2027 tax is 21% × \$225,000 = \$47,250 (and the 2026 tax was \$15,750). An installment sale spreads the tax over two years but does not avoid it; only waiting until 2027 to sell would have.
+
+```drawing
+id: FIG-TCP-00811
+# The date of the sale counts, not the date of the payment
+text: A timeline. A period: Recognition period. January 1, 2022: Becomes an S corporation. December 1, 2026: Land sold, $75,000 of gain. 2027: $225,000 of gain, still taxed.
+timeline 2022..2028
+- span green 2022..2027 Recognition period
+- 2022 w=420 January 1, 2022 ;; Becomes an S corporation
+- 2026.92 w=420 __December 1, 2026__ ;; Land sold, $75,000 of gain
+- 2027.6 ^ w=420 2027 ;; $225,000 of gain, still taxed
+```
 
 </MultipleChoice>
 
@@ -169,6 +197,17 @@ Polar's 2026 taxable income, computed as if it were a C corporation, is \$400,00
   > This taxes Land A's \$120,000 built-in gain and ignores Land B. A recognized built-in loss from the same year reduces the net recognized built-in gain that is taxed.
 
 Both sales fall within the recognition period (2024 through 2028). Land A's \$160,000 gain is built-in gain only up to its \$120,000 excess of FMV over basis at conversion (\$300,000 - \$180,000). Land B's \$80,000 loss is a recognized built-in loss only up to its \$60,000 excess of basis over FMV at conversion (\$150,000 - \$90,000). Net recognized built-in gain is \$120,000 - \$60,000 = \$60,000, within both the \$250,000 of NUBIG and the \$400,000 of taxable income, so the tax is 21% × \$60,000 = \$12,600. Selling Land B in the same year as Land A cut the tax by \$12,600.
+
+```drawing
+id: FIG-TCP-00812
+# Only what was built in at conversion counts
+text: A table. Gain or loss on the sale, Land A: $160,000; Land B: ($80,000). Built in at conversion, Land A: 120,000; Land B: (60,000). Counts: the smaller, Land A: $120,000; Land B: ($60,000). The tax is 21% of the net $60,000.
+table | Land A | Land B
+- Gain or loss on the sale | $160,000 | ($80,000)
+- Built in at conversion | 120,000 | (60,000)
+- (total) Counts: the smaller | __$120,000__ | __($60,000)__
+small The tax is 21% of the net $60,000.
+```
 
 </MultipleChoice>
 
@@ -218,6 +257,18 @@ On March 10, 2027, Grizzly Inc., a calendar-year S corporation with 1,000 shares
 
 A voluntary revocation needs the consent of shareholders holding more than 50% of the outstanding shares, and Alex and Dana hold 600 of 1,000. A revocation made on or before the 15th day of the third month of the tax year takes effect on the first day of that year, unless it specifies a later date. Grizzly revoked on March 10, so its election ends on January 1, 2027, and it is a C corporation for all of 2027. Grizzly generally cannot elect S status again for 5 years without IRS consent.
 
+```drawing
+id: FIG-TCP-00813
+# A revocation by March 15 reaches back to January 1
+text: A timeline. January 1, 2027: The election ends. March 10: Grizzly files. March 15: Last day to reach back. A period: Counts from this January 1. A period: Counts from next January 1.
+timeline 0..5
+- 0 w=420 __January 1, 2027__ ;; The election ends
+- 2.3 w=420 March 10 ;; Grizzly files
+- 2.5 ^ w=420 March 15 ;; Last day to reach back
+- span green 0..2.5 Counts from this January 1
+- span gray 2.5..5 Counts from next January 1
+```
+
 </MultipleChoice>
 
 ### What Termination Means {/* #what-termination-means */}
@@ -244,6 +295,19 @@ Grizzly Inc., a calendar-year S corporation, loses its election on May 1, 2027, 
   > This taxes the whole year's income at the corporate rate. Income allocated to the S short year passes through to the shareholders instead.
 
 Without the shareholders' election, Grizzly allocates its 2027 income between the short years by days: \$730,000 × 120/365 = \$240,000 passes through to the shareholders on Form 1120-S, and \$730,000 × 245/365 = \$490,000 is taxed to Grizzly on Form 1120 at 21%, or \$102,900. (The C short year's income is annualized to figure the tax, which makes no difference at a flat 21% rate.) Because Grizzly earned most of its income early in the year, closing the books would have moved \$160,000 into the S short year and cut the corporate tax to \$69,300; the shareholders would decide whether that trade is worth it at their own rates.
+
+```drawing
+id: FIG-TCP-00814
+# Splitting by days taxes more of an early profit
+text: Bars to compare. By days: 120 and 245 of 365: $240,000 (to the shareholders) and $490,000 (taxed to Grizzly). By the books, if the shareholders had elected to: $400,000 (to the shareholders) and $330,000 (taxed to Grizzly). Grizzly's tax is $102,900 by days and $69,300 by the books.
+stack max=730000 By days: 120 and 245 of 365
+- gray 240000 $240,000 ;; To the shareholders
+- green 490000 $490,000 ;; Taxed to Grizzly
+stack max=730000 By the books, if the shareholders had elected to
+- gray 400000 $400,000 ;; To the shareholders
+- green 330000 $330,000 ;; Taxed to Grizzly
+small Grizzly's tax is $102,900 by days and $69,300 by the books.
+```
 
 </MultipleChoice>
 
@@ -274,6 +338,18 @@ Panda Industries, an S corporation with \$50,000 of accumulated E&P from its C c
   > This taxes all \$160,000 of passive investment income, before the directly connected expenses and without the excess fraction.
 
 Twenty-five percent of gross receipts is \$100,000, so passive investment income exceeds it by \$60,000, or three-eighths of the \$160,000. Excess net passive income is three-eighths of the \$140,000 of net passive income, \$52,500, which is less than the \$150,000 of taxable income, and the tax is 21% × \$52,500 = \$11,025. The tax applies even though this is the first such year; three consecutive years would also end the election. Eliminating the \$50,000 of AE&P, for example with the §1368(e)(3) election described below, would stop both.
+
+```drawing
+id: FIG-TCP-00815
+# Three-eighths of the passive income is over the limit
+text: Bars to compare. Passive investment income: $160,000: $100,000 (25% of gross receipts) and $60,000 (over the limit). After expenses: $140,000: $87,500 and $52,500 (taxed at 21%).
+stack max=160000 Passive investment income: $160,000
+- gray 100000 $100,000 ;; 25% of gross receipts
+- green 60000 $60,000 ;; Over the limit
+stack max=160000 After expenses: $140,000
+- gray 87500 $87,500
+- green 52500 __$52,500__ ;; Taxed at 21%
+```
 
 </MultipleChoice>
 
@@ -344,6 +420,20 @@ In 2026, Grizzly Inc., an S corporation with accumulated E&P from its C corporat
 
 Gross receipts are the \$260,000 of sales, the \$100,000 of interest and dividends, and the \$20,000 of capital gain net income from the land (\$400,000 - \$380,000), not its \$400,000 price: \$380,000 in all. Twenty-five percent of \$380,000 is \$95,000, so passive investment income of \$100,000 exceeds it by \$5,000. The sale helped only by the amount of its gain, and Grizzly still fails the test for 2026.
 
+```drawing
+id: FIG-TCP-00816
+# Only the land's gain joins the receipts
+text: Bars to compare. The land, sold for $400,000: $380,000 (basis: left out) and $20,000 (gain). Gross receipts: $380,000: $260,000 (products), $100,000 (interest and dividends) and $20,000 (gain). 25% of $380,000 is $95,000. Interest and dividends are $5,000 more.
+stack max=400000 The land, sold for $400,000
+- (hatch) 380000 $380,000 ;; Basis: left out
+- green 20000 $20,000 ;; Gain
+stack max=400000 Gross receipts: $380,000
+- gray 260000 $260,000 ;; Products
+- dark 100000 $100,000 ;; Interest // and dividends
+- green 20000 $20,000 ;; Gain
+small 25% of $380,000 is $95,000. Interest and dividends are $5,000 more.
+```
+
 </MultipleChoice>
 
 ---
@@ -376,6 +466,21 @@ Alex and Dana form Polar Inc., which elects S corporation status from its first 
   > This allocates the whole gain to Alex because he contributed the land. An S corporation allocates every item pro rata by shares, whoever contributed the property.
 
 Alex and Dana together own all of Polar's stock after the transfers, so §351 applies and Polar takes Alex's \$40,000 basis in the land. On the sale, Polar's \$80,000 gain passes through by stock ownership: \$40,000 to Alex and \$40,000 to Dana. Dana reports \$30,000 of gain that arose while Alex owned the land. In a partnership, §704(c) would have given Alex \$70,000 and Dana \$10,000. To avoid that shift, the owners could have issued Alex fewer shares to reflect the tax built into the land, or Alex could have sold the land to Polar instead.
+
+```drawing
+id: FIG-TCP-00817
+# An S corporation cannot send the old gain back to Alex
+text: Columns. S corporation: $40,000 (Alex's gain), $40,000 (Dana's gain). Partnership: $70,000 (Alex's gain), $10,000 (Dana's gain).
+columns h=360 $
+- (legend) gray Alex's gain
+- (legend) green Dana's gain
+- S corporation | 40000 | 40000
+- Partnership | 70000 | 10000
+[phone]
+table | Alex's gain | Dana's gain
+- S corporation | $40,000 | __$40,000__
+- Partnership | $70,000 | $10,000
+```
 
 </MultipleChoice>
 
@@ -468,6 +573,21 @@ Panda's 2026 taxable income, computed as if it were a C corporation, is \$300,00
 
 A distribution is taxed as if Panda sold the property for its FMV. Land A produces a \$90,000 gain, and its recognized built-in gain is the lesser of that gain or its \$70,000 built-in gain at conversion (\$130,000 - \$60,000). Land B is worth less than its basis, and a loss on distributed property is never recognized, so it has no recognized built-in loss to offset Land A. The \$70,000 is within both the \$150,000 of NUBIG and the \$300,000 of taxable income, so the tax is 21% × \$70,000 = \$14,700. Selling Land B and distributing the cash would have produced a recognized loss and a lower tax.
 
+```drawing
+id: FIG-TCP-00818
+# Land B's loss never counts in a distribution
+text: A table. Gain or loss at FMV, Land A: $90,000; Land B: ($20,000). Built in at conversion, Land A: 70,000; Land B: (25,000). Recognized built-in gain, Land A: $70,000; Land B: $0.
+table | Land A | Land B
+- Gain or loss at FMV | $90,000 | ($20,000)
+- Built in at conversion | 70,000 | (25,000)
+- (total) Recognized built-in gain | $70,000 | __$0__
+[phone]
+table | Land A | Land B
+- Gain or loss at FMV | $90,000 | ($20,000)
+- Built in | 70,000 | (25,000)
+- (total) Counts | $70,000 | __$0__
+```
+
 </MultipleChoice>
 
 ### Distributions From AAA and AE&P {/* #distributions-from-aaa-and-aep */}
@@ -553,6 +673,17 @@ Panda Industries, an S corporation, has \$30,000 of accumulated E&P from its C c
 
 The year's reductions to AAA (\$80,000) exceed its increases (\$20,000), a \$60,000 net negative adjustment, which is ignored in measuring AAA for the year's distributions. The first \$45,000 of the distribution comes from AAA, tax-free, and the next \$15,000 from AE&P, a dividend. AAA then ends the year at \$45,000 - \$45,000 - \$60,000 = (\$60,000), and \$15,000 of AE&P remains. Sam's basis rises to \$120,000 for the gain and falls to \$75,000 for the \$45,000 from AAA (the dividend does not reduce it); the loss then uses that \$75,000, and the other \$5,000 of the loss is suspended.
 
+```drawing
+id: FIG-TCP-00819
+# The cash comes out before the year's net loss goes in
+text: Bars to compare. Sam's cash: $60,000: $45,000 (AAA on January 1: tax-free) and $15,000 (dividend). Comes off AAA only afterward: $60,000 (the year's net loss).
+stack max=60000 Sam's cash: $60,000
+- gray 45000 $45,000 ;; AAA on January 1: tax-free
+- green 15000 $15,000 ;; Dividend
+stack max=60000 Comes off AAA only afterward
+- (hatch) 60000 $60,000 ;; The year's net loss
+```
+
 </MultipleChoice>
 
 #### The Deemed Dividend Election {/* #the-deemed-dividend-election */}
@@ -630,6 +761,18 @@ Jordan, the sole shareholder of Polar Inc., an S corporation, starts 2026 with s
 
 Loss deductions are limited to stock basis plus debt basis, and debt basis arises only from a debt the corporation owes directly to the shareholder. The back-to-back loan qualifies, because Jordan is personally liable to his bank and Polar owes him \$40,000. The guarantee does not, because Polar owes the bank, not Jordan. Jordan deducts \$65,000, reducing stock basis and then debt basis to zero, and carries the other \$55,000 forward until he has basis again. If he later pays the bank under the guarantee, the payment will create debt basis.
 
+```drawing
+id: FIG-TCP-00820
+# A guarantee is not a loan from Jordan
+text: Bars to compare. Jordan's share of the loss: $120,000: $25,000 (stock basis), $40,000 (loan to Polar) and $55,000 (waits for basis). The guaranteed bank loan: $60,000 (no basis: Polar owes the bank).
+stack max=120000 Jordan's share of the loss: $120,000
+- green 25000 $25,000 ;; Stock basis
+- green 40000 $40,000 ;; Loan to Polar
+- (hatch) 55000 $55,000 ;; Waits for basis
+stack max=120000 The guaranteed bank loan
+- (hatch) 60000 $60,000 ;; No basis: Polar owes the bank
+```
+
 </MultipleChoice>
 
 ### Repaying a Shareholder Loan {/* #repaying-a-shareholder-loan */}
@@ -654,6 +797,18 @@ In 2024, Jordan lent \$60,000 to Polar Inc., an S corporation he owns entirely, 
   > This recognizes all of the loan's unrecovered basis (\$60,000 - \$34,000), though only half the loan was repaid. A partial repayment produces gain only in proportion.
 
 Net income restores debt basis before stock basis, and income for the year of a repayment counts before the repayment is measured, so Jordan's debt basis is \$24,000 + \$10,000 = \$34,000. A partial repayment is part return of basis and part gain, in the ratio of debt basis to the loan's face amount: \$30,000 × \$34,000 ÷ \$60,000 = \$17,000 of basis, leaving \$30,000 - \$17,000 = \$13,000 of gain. The loan is evidenced by a note held more than a year, so the gain is long-term capital gain. The \$30,000 of principal still owed carries the other \$17,000 of debt basis.
+
+```drawing
+id: FIG-TCP-00821
+# Each dollar repaid is part basis and part gain
+text: Bars to compare. The note: $60,000: $34,000 (debt basis, after 2027's income) and $26,000 (used up by losses). The $30,000 repaid, in the same proportion: $17,000 (basis) and $13,000 (gain).
+stack max=60000 The note: $60,000
+- gray 34000 $34,000 ;; Debt basis, after 2027's income
+- (hatch) 26000 $26,000 ;; Used up by losses
+stack max=60000 The $30,000 repaid, in the same proportion
+- gray 17000 $17,000 ;; Basis
+- green 13000 $13,000 ;; Gain
+```
 
 </MultipleChoice>
 
@@ -708,6 +863,19 @@ In 2026, Grizzly Inc., Kim's wholly owned S corporation, which runs a machine sh
   > This is 20% of QBI with no wage limit. Above the phase-in range, the deduction cannot exceed the W-2 wage and UBIA limit.
 
 QBI is Grizzly's income after the salary and the employer's FICA: \$250,000 - \$60,000 - \$4,590 = \$185,410, so the tentative deduction is 20% × \$185,410 = \$37,082. Kim's salary is wages, not QBI, but it counts as W-2 wages for the limit, which is the greater of 50% × \$60,000 = \$30,000 or 25% × \$60,000 + 2.5% × \$800,000 = \$15,000 + \$20,000 = \$35,000. The deduction is the lesser of \$37,082 or \$35,000, or \$35,000. A higher salary would raise the wage limit but shrink QBI and add FICA.
+
+```drawing
+id: FIG-TCP-00822
+# Grizzly's property raises the limit to $35,000
+text: Bars to compare. 20% of QBI: $37,082. First limit: 50% of wages: $30,000. Second limit, which is greater: $35,000: $15,000 (25% of wages) and $20,000 (2.5% of property).
+stack max=37082 20% of QBI
+- gray 37082 $37,082
+stack max=37082 First limit: 50% of wages
+- gray 30000 $30,000
+stack max=37082 Second limit, which is greater: $35,000
+- green 15000 $15,000 ;; 25% of wages
+- green 20000 $20,000 ;; 2.5% of property
+```
 
 </MultipleChoice>
 
@@ -786,6 +954,19 @@ Jordan, the sole shareholder of Polar Inc., revoked its S election effective Jan
 
 The transition period runs until the later of 1 year after the last day of the last S year (December 31, 2027) or the due date of the last S return, including extensions (March 15, 2027). Suspended losses are treated as incurred on the last day of that period and are deductible up to the shareholder's stock basis then. Jordan's \$20,000 cash contribution creates stock basis; his \$25,000 loan does not. He deducts \$20,000 for 2027, and the other \$30,000 is lost. Contributing \$30,000 more by December 31, 2027, would have freed all of it.
 
+```drawing
+id: FIG-TCP-00823
+# Only the stock basis on the last day counts
+text: A timeline. January 1, 2027: S election is over. September 1: Puts in $20,000. November 1: Lends $25,000: no stock basis. December 31, 2027: Deducts $20,000. A period: Transition period. The other $30,000 of losses is gone.
+timeline 0..12
+- 0 w=420 January 1, 2027 ;; S election is over
+- 8 w=420 September 1 ;; Puts in $20,000
+- 10 ^ w=420 November 1 ;; Lends $25,000: no stock basis
+- 12 w=420 __December 31, 2027__ ;; Deducts $20,000
+- span green 0..12 Transition period
+small The other $30,000 of losses is gone.
+```
+
 </MultipleChoice>
 
 ---
@@ -855,6 +1036,27 @@ Polar Inc. converted from a C corporation to an S corporation on January 1, 2023
 
 The sale is within the recognition period (2023 through 2027), and only the \$150,000 of built-in gain is subject to the tax; the other \$40,000 is appreciation after conversion. The \$150,000 is well within NUBIG and taxable income. The \$30,000 C year capital loss carryforward reduces it to \$120,000, and 21% × \$120,000 = \$25,200. The \$5,000 C year business credit carryforward then reduces the tax to \$20,200. These carryforwards cannot pass through to the shareholders, so the built-in gains tax is often their only use.
 
+```drawing
+id: FIG-TCP-00824
+# The old loss cuts the gain, and the old credit cuts the tax
+text: A running total: Built-in gain, $150,000; capital loss carryforward, minus $30,000; gain taxed, $120,000. A running total: Tax at 21%, $25,200; credit carryforward, minus $5,000; Polar pays, $20,200.
+[left 50]
+bridge h=320 $
+- (start) Built-in // gain | 150000
+- Capital loss // carryforward | -30000
+- (total) Gain // taxed | 120000
+[right]
+bridge h=320 $
+- (start) Tax // at 21% | 25200
+- Credit // carryforward | -5000
+- (total) Polar // pays | 20200
+[phone]
+table | Gain | Tax at 21%
+- Before | $150,000 | $25,200
+- Carryforward | (30,000) | (5,000)
+- (total) After | $120,000 | __$20,200__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00598">
@@ -871,6 +1073,22 @@ Panda Industries, a calendar-year S corporation, had accumulated E&P (AE&P) at t
   > The rule ends an election only after 3 consecutive years that each end with AE&P, and the 2025 distributions purged Panda's AE&P before the third year ended.
 
 Excess passive investment income ends an election only if the corporation has AE&P at the end of each of 3 consecutive years and passive investment income above 25% of gross receipts in each. Panda met both tests in 2023 and 2024, but the §1368(e)(3) election let it distribute all of its AE&P during 2025, so 2025 does not count, and with no AE&P the rule no longer threatens it. The election also ended the §1375 tax, which applies only in a year that ends with AE&P. Without the election, Panda's S election would have ended on January 1, 2026.
+
+```drawing
+id: FIG-TCP-00825
+# The count stops in the year the AE&P is gone
+text: A table. Passive income over 25%, 2023: Yes; 2024: Yes; 2025: Yes; 2026: Yes. AE&P left, 2023: Yes; 2024: Yes; 2025: No; 2026: No. Years in a row, 2023: 1; 2024: 2; 2025: 0; 2026: 0.
+table At year-end | 2023 | 2024 | 2025 | 2026
+- Passive income over 25% | Yes | Yes | Yes | Yes
+- AE&P left | Yes | Yes | __No__ | No
+- (total) Years in a row | 1 | 2 | 0 | 0
+[phone]
+table Year | Over 25% | AE&P left | In a row
+- 2023 | Yes | Yes | 1
+- 2024 | Yes | Yes | 2
+- 2025 | Yes | __No__ | 0
+- 2026 | Yes | No | 0
+```
 
 </MultipleChoice>
 
@@ -906,6 +1124,27 @@ Bear Co. converted from a C corporation to an S corporation on January 1, 2024, 
 
 Bear is treated as selling the land for its \$200,000 FMV, a \$150,000 gain. Within the recognition period, the recognized built-in gain is the lesser of that gain or the \$100,000 built-in gain at conversion (\$150,000 - \$50,000), so Bear pays 21% × \$100,000 = \$21,000 of built-in gains tax. Jordan's basis rises by the \$150,000 gain to \$450,000, falls by the \$200,000 distribution to \$250,000, and falls by the \$21,000 tax, which passes through as a loss, to \$229,000. Jordan takes a \$200,000 basis in the land.
 
+```drawing
+id: FIG-TCP-00826
+# The gain goes in first, then the land and the tax come out
+text: A running total: Jordan's basis, $300,000; gain on the land, plus $150,000; land, at FMV, minus $200,000; built-in gains tax, minus $21,000; end of 2026, $229,000. The tax is 21% of the $100,000 built in at conversion.
+bridge h=360 $
+- (start) Jordan's // basis | 300000
+- Gain on // the land | +150000
+- Land, // at FMV | -200000
+- Built-in // gains tax | -21000
+- (total) End of // 2026 | 229000
+small The tax is 21% of the $100,000 built in at conversion.
+[phone]
+table | Amount
+- Jordan's basis | $300,000
+- Gain on the land | 150,000
+- Land, at FMV | (200,000)
+- Built-in gains tax | (21,000)
+- (total) End of 2026 | $229,000
+small The tax is 21% of the $100,000 built in at conversion.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00601">
@@ -923,6 +1162,21 @@ Grizzly Inc., an S corporation, has \$30,000 of accumulated E&P from its C corpo
 
 The election makes the distribution come first from AE&P: \$30,000 is a dividend, which Sam reports as income and which reduces neither his stock basis nor Grizzly's AAA. The remaining \$30,000 comes from AAA, tax-free, and reduces both: stock basis to \$100,000 - \$30,000 = \$70,000 and AAA to \$80,000 - \$30,000 = \$50,000. Grizzly's AE&P is now zero, and the \$50,000 of AAA it keeps can still be distributed tax-free later.
 
+```drawing
+id: FIG-TCP-00827
+# Only half of the cash touches basis and AAA
+text: Bars to compare. The cash: $60,000: $30,000 (dividend from AE&P) and $30,000 (from AAA). Sam's stock basis: $100,000: $30,000 (taken off) and $70,000 (left). AAA: $80,000: $30,000 (taken off) and $50,000 (left).
+stack max=100000 The cash: $60,000
+- green 30000 $30,000 ;; Dividend from AE&P
+- dark 30000 $30,000 ;; From AAA
+stack max=100000 Sam's stock basis: $100,000
+- (hatch) 30000 $30,000 ;; Taken off
+- gray 70000 $70,000 ;; Left
+stack max=100000 AAA: $80,000
+- (hatch) 30000 $30,000 ;; Taken off
+- gray 50000 $50,000 ;; Left
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00602">
@@ -939,6 +1193,18 @@ At the start of 2026, Kim, the sole shareholder of Panda Industries, an S corpor
   > This applies the loss against debt basis first, using up all \$50,000. Losses reduce stock basis first and debt basis only after stock basis reaches zero.
 
 The \$60,000 loss reduces Kim's stock basis from \$30,000 to zero and then her debt basis from \$50,000 to \$20,000, and it is fully deductible. With no income in 2027 to restore debt basis, the full repayment produces \$50,000 - \$20,000 = \$30,000 of gain, long-term capital gain because the loan is evidenced by a note held more than a year. Had Panda earned \$30,000 of income in 2027, that income would have restored the debt basis before the repayment, and the repayment would have been tax-free.
+
+```drawing
+id: FIG-TCP-00828
+# The loss that used Kim's loan comes back as a gain
+text: Bars to compare. The 2026 loss: $60,000: $30,000 (from stock basis) and $30,000 (from debt basis). The 2027 repayment: $50,000: $20,000 (basis left) and $30,000 (gain).
+stack max=60000 The 2026 loss: $60,000
+- gray 30000 $30,000 ;; From stock basis
+- dark 30000 $30,000 ;; From debt basis
+stack max=60000 The 2027 repayment: $50,000
+- gray 20000 $20,000 ;; Basis left
+- green 30000 $30,000 ;; Gain
+```
 
 </MultipleChoice>
 
@@ -973,5 +1239,18 @@ Grizzly Inc.'s S election ended by revocation effective January 1, 2027, and it 
   > This treats the June 2027 distribution as a dividend because Grizzly was a C corporation then. A cash distribution during the transition period comes first from AAA, tax-free to the extent of stock basis.
 
 The post-termination transition period runs until the later of 1 year after the last day of the last S year (December 31, 2027) or the due date of the last S return (March 15, 2027). The June 2027 distribution falls within it and comes from AAA, tax-free, reducing AAA to \$20,000 and Riley's basis to \$40,000. The March 2028 distribution comes after the period, so it is a dividend to the extent of E&P, all \$40,000. Distributing the remaining \$20,000 of AAA by December 31, 2027, would have kept that part tax-free.
+
+```drawing
+id: FIG-TCP-00829
+# The second payment comes too late for AAA
+text: A timeline. January 1, 2027. June 2027: $50,000: tax-free. December 31, 2027: Period ends. March 2028: $40,000: dividend. A period: Cash comes from AAA first. A period: From E&P.
+timeline 0..15
+- 0 w=420 January 1, 2027
+- 5.5 w=420 June 2027 ;; $50,000: tax-free
+- 12 ^ w=420 December 31, 2027 ;; Period ends
+- 14.5 w=420 __March 2028__ ;; $40,000: dividend
+- span green 0..12 Cash comes from AAA first
+- span gray 12..15 From E&P
+```
 
 </MultipleChoice>

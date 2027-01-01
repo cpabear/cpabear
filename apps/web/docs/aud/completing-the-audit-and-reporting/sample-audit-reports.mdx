@@ -106,6 +106,23 @@ Honeycomb & Hollow LLP issues unmodified reports on the Year 2 financial stateme
 
 The issuer and nonissuer reports share their basic elements: an opinion section, a basis section, statements about management's and the auditor's responsibilities, the independence requirement, and a signature in the firm's name with the city, state, and date. Elements that appear only in the issuer report include the statement that the firm is registered with the PCAOB, the critical audit matters section (for most issuers), and the statement of auditor tenure. The nonissuer report, in turn, gives management's and the auditor's responsibilities their own sections, including their responsibilities for going concern.
 
+```drawing
+id: FIG-AUD-01404
+# Two reports with one core, and a few parts of their own
+text: Only in Bear's report: Year the firm's service began; Registered with the PCAOB. In both: Opinion and its basis; Independence; Firm's name, city, and date. Only in Polar's report: Responsibilities in sections of their own; Going concern duties.
+buckets
+- Only in Bear's report
+  - __Year the firm's service began__
+  - Registered with the PCAOB
+- In both
+  - Opinion and its basis
+  - Independence
+  - Firm's name, city, and date
+- Only in Polar's report
+  - Responsibilities in sections // of their own
+  - Going concern duties
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00909">
@@ -424,6 +441,19 @@ A fire destroyed count sheets for part of the inventory of Bear Co., a nonissuer
 
 A scope limitation whose possible effects are material but not pervasive leads to a qualified opinion, and in a nonissuer report the opinion reads "except for the possible effects of the matter described in the Basis for Qualified Opinion section of our report." The basis section describes the matter and ends by saying the auditor was unable to determine whether any adjustments were necessary. The word "possible" is the signal of an evidence problem; without it, the phrase describes a known misstatement. The issuer version says the same thing at greater length: "except for the effects of the adjustments, if any, as might have been determined to be necessary."
 
+```drawing
+id: FIG-AUD-01405
+# One word tells a known error from missing evidence
+text: A table. The opinion says, Known misstatement: Except for the effects; Missing evidence: Except for the possible effects. The basis gives, Known misstatement: The amounts; Missing evidence: What could not be determined.
+table | Known misstatement | Missing evidence
+- The opinion says | Except for the effects | Except for the __possible__ effects
+- The basis gives | The amounts | What could not be determined
+[phone]
+table The problem | The opinion says "except for"
+- Known misstatement | The effects of the matter
+- Missing evidence | The __possible__ effects of the matter
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00916">
@@ -470,6 +500,16 @@ Polar Inc., an issuer, reports \$4,000,000 of accounts receivable, about 12% of 
 
 Restrictions imposed by the client are treated more severely than limitations caused by circumstances, because the client chose to keep the auditor from evidence. PCAOB standards say that when such restrictions significantly limit the scope of the audit, the auditor generally should disclaim an opinion. Polar's chief financial officer has blocked confirmation of a material balance, and no other procedures can substitute, so the auditor generally disclaims and describes the restriction in the report. The 12% share of total assets and the clean results elsewhere would matter for a nonissuer, whose auditor would judge whether the possible effects are pervasive: if not, it would qualify the opinion; if so, it would disclaim an opinion or, where practicable, withdraw. They do not change the general rule for issuers.
 
+```drawing
+id: FIG-AUD-01406
+# Only 12% is in doubt, but Polar itself blocked the evidence
+text: A bar. Polar's total assets: 88% (no misstatements found) and 12% (receivables). When an issuer limits its own audit this much, the auditor generally disclaims, whatever the share.
+stack max=100 Polar's total assets
+- gray 88 88% ;; No misstatements found
+- green 12 12% ;; Receivables
+small When an issuer limits its own audit this much, the auditor generally disclaims, whatever the share.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00918">
@@ -486,6 +526,17 @@ After the auditor accepts the audit of Bear Co., a nonissuer, management will no
   > The general rule to disclaim for client-imposed restrictions is a PCAOB rule for issuers. For a nonissuer, the opinion follows the steps and then depends on whether the possible effects are pervasive.
 
 When management imposes a limitation after the engagement is accepted and the auditor considers it likely to lead to a qualified opinion or a disclaimer, AICPA auditing standards (GAAS) require the auditor to request that management remove it. If management refuses, the auditor communicates the matter to those charged with governance and determines whether alternative procedures can provide sufficient appropriate evidence. Only if they cannot does the auditor modify the opinion: a qualified opinion when the possible effects are material but not pervasive, as one warehouse's inventory is likely to be, and withdrawal or a disclaimer when they are pervasive.
+
+```drawing
+id: FIG-AUD-01407
+# Changing the opinion is the last step, not the first
+text: A timeline. First: Ask management to lift the limit. If it refuses: Tell those charged with governance. Then: Try other procedures. If they fail: Modify the opinion.
+timeline 0..3 pad=60
+- 0 w=300 __First__ ;; Ask management to lift the limit
+- 1 w=300 If it refuses ;; Tell those charged with governance
+- 2 w=300 Then ;; Try other procedures
+- 3 w=300 If they fail ;; Modify the opinion
+```
 
 </MultipleChoice>
 
@@ -770,6 +821,17 @@ The audit report of Polar Inc., an issuer, keeps the heading Opinion on the Fina
 
 Each issuer opinion leaves its own marks. A qualified opinion for a departure from GAAP and an adverse opinion both put an explanatory paragraph after the opinion paragraph but leave the Basis for Opinion section unchanged. A qualified opinion for a scope limitation also changes the scope paragraph to begin "Except as discussed above," because the auditor could not perform every procedure it considered necessary. A disclaimer renames the first section and omits the description of the audit altogether.
 
+```drawing
+id: FIG-AUD-01408
+# The wording of the report gives its opinion away
+text: Questions in order. Does it keep the heading Opinion on the Financial Statements? If no: Disclaimer. Does it say "do not present fairly"? If yes: Adverse. Does Basis for Opinion say "Except as discussed above"? If yes: Qualified: scope limitation. At the end: Qualified: departure from GAAP.
+fork
+- Does it keep the heading Opinion on the Financial Statements? | No > Disclaimer
+- Does it say "do not present fairly"? | Yes > Adverse
+- Does Basis for Opinion say "Except as discussed above"? | Yes > __Qualified: scope limitation__
+- (end) Qualified: departure from GAAP
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00924">
@@ -786,6 +848,22 @@ Bear Co. is an issuer that is not exempt from the critical audit matter requirem
   > Critical audit matters are a PCAOB requirement for issuers. A nonissuer report includes key audit matters only if the auditor is engaged to communicate them.
 
 Critical audit matters are required in issuer reports for most issuers, whether the opinion is unqualified or qualified, because a qualified report keeps the basic elements of the standard report. They are not required with an adverse opinion or a disclaimer. Nonissuer reports have the parallel concept of key audit matters, which appear only when the auditor is engaged to report them and are not permitted with an adverse opinion or a disclaimer unless law or regulation requires them.
+
+```drawing
+id: FIG-AUD-01409
+# A qualified opinion does not remove the section
+text: A table. Unmodified, Bear: critical matters: Required; Polar: key matters: Only if engaged. Qualified, Bear: critical matters: Required; Polar: key matters: Only if engaged. Adverse, or a disclaimer, Bear: critical matters: Not required; Polar: key matters: Not allowed, unless law requires them.
+table Opinion | Bear: critical matters | Polar: key matters
+- Unmodified | Required | Only if engaged
+- Qualified | __Required__ | Only if engaged
+- Adverse, or a disclaimer | Not required | Not allowed, unless // law requires them
+[phone]
+table Opinion | Bear: critical | Polar: key
+- Unmodified | Required | If engaged
+- Qualified | __Required__ | If engaged
+- Adverse, or a disclaimer | Not required | Not allowed
+small Polar's may be reported under any opinion if law requires them.
+```
 
 </MultipleChoice>
 
@@ -960,6 +1038,21 @@ Honeycomb & Hollow LLP expresses an adverse opinion on the Year 2 and Year 1 fin
   > "Except for" signals a qualified opinion, used when the misstatement is material but not pervasive.
 
 The adverse opinion sentence says that, because of the significance of the matter discussed in the Basis for Adverse Opinion section, the statements "do not present fairly" Bear's financial position "or the results of its operations or its cash flows" in accordance with GAAP. Two changes from the unmodified wording matter: "in all material respects" disappears, and "and" becomes "or," because the auditor is saying that none of the three is fairly presented. "Except for" belongs to qualified opinions.
+
+```drawing
+id: FIG-AUD-01410
+# The word "or" turns down all three at once
+text: A table. The statements, Unmodified opinion: Present fairly; Adverse opinion: Do not present fairly. How far, Unmodified opinion: In all material respects; Adverse opinion: Left out. Joining word, Unmodified opinion: Position, results, and cash flows; Adverse opinion: Position, results, or cash flows.
+table | Unmodified opinion | Adverse opinion
+- The statements | Present fairly | Do not present fairly
+- How far | In all material respects | Left out
+- Joining word | Position, results, and cash flows | Position, results, __or__ cash flows
+[phone]
+table | Unmodified | Adverse
+- Statements | Present fairly | Do not present fairly
+- How far | In all material respects | Left out
+- Three parts | Joined by "and" | Joined by __"or"__
+```
 
 </MultipleChoice>
 

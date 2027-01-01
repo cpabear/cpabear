@@ -116,7 +116,16 @@ A `SELECT` query reads the table and builds a separate result: here, 40 rows, so
 
 <Picture name="keyboard" />
 
-The shortest useful query has two parts, and it reads almost like English: show me everything from the Customers table. `SELECT` says which columns you want, and the star means all of them. `FROM` says which table to read. Press Run to see the answer, which is the whole table.
+The shortest useful query has two parts, and it reads almost like English: show me everything from the Customers table. `SELECT` says which columns you want, and the star means all of them. `FROM` says which table to read.
+
+```breakdown
+SELECT
+* | every column
+FROM
+Customers | the table to read
+```
+
+Press Run to see the answer, which is the whole table.
 
 ```sql db=bear-sales
 SELECT * FROM Customers
@@ -169,7 +178,16 @@ How many rows and how many columns does the result have, respectively?
 
 ### Keeping Some of the Rows {/* #keeping-some-of-the-rows */}
 
-`WHERE` adds a test. The database puts the test to each row, one at a time, and keeps only the rows that pass:
+`WHERE` adds a test. The database puts the test to each row, one at a time, and keeps only the rows that pass.
+
+```breakdown
+WHERE
+State | the column to test
+= | how to compare
+'IL' | the value to look for
+```
+
+This query keeps the customers in Illinois:
 
 ```sql db=bear-sales
 SELECT CustomerName, State
@@ -186,10 +204,10 @@ Read it as a sentence, and it says what it does: show the name and the state, fr
 
 ```drawing
 id: FIG-ISC-00162
-# SELECT picks the columns, and WHERE the rows
+# `SELECT` picks the columns, and `WHERE` the rows
 text: The Customers table, with what the query returns in black and the rest in gray. SELECT CustomerName, State picks two of the four columns. WHERE State = 'IL' tests each row: Polar Inc. and Kodiak Partners are in Illinois and are kept, and the other three rows are left out.
 svg h=476 w=1500
-<text x="270" y="36">SELECT picks these</text>
+<text x="270" y="36">`SELECT` picks these</text>
 <path d="M270 62H760" fill="none" stroke="var(--green)" stroke-width="5" />
 <text class="ax" x="0" y="116">CustomerID</text>
 <text x="270" y="116">CustomerName</text>
@@ -221,11 +239,11 @@ svg h=476 w=1500
 <text class="ax" x="0" y="446">105</text>
 <text class="ax" x="270" y="446">Sun Bear Sporting</text>
 <text class="ax" x="670" y="446">TX</text>
-<text class="ax" x="1060" y="446" text-anchor="end">NULL</text>
+<text class="ax" x="1060" y="446" text-anchor="end">`NULL`</text>
 <text class="ax" x="1136" y="446">No</text>
 [phone]
 svg h=540 w=760
-<text x="240" y="36">SELECT picks these</text>
+<text x="240" y="36">`SELECT` picks these</text>
 <path d="M240 62H690" fill="none" stroke="var(--green)" stroke-width="5" />
 <text class="ax" x="0" y="116">CustomerID</text>
 <text x="240" y="116">CustomerName</text>
@@ -248,7 +266,7 @@ svg h=540 w=760
 <text class="ax" x="0" y="446">105</text>
 <text class="ax" x="240" y="446">Sun Bear Sporting</text>
 <text class="ax" x="600" y="446">TX</text>
-<text class="ax" x="0" y="524">WHERE keeps the marked rows</text>
+<text class="ax" x="0" y="524">`WHERE` keeps the marked rows</text>
 ```
 
 Look at the quotes around `'IL'`. **Text goes in single quotes, and so do dates. Numbers and the names of columns do not.** A word without quotes is taken for the name of a column.
@@ -290,13 +308,30 @@ Kodiak Corp.'s Vendors table stores each vendor's state as a two-letter code in 
 - `WHERE State = 'Texas'`
   > The clause is well formed, but the column holds two-letter codes. No row holds the word Texas, so nothing comes back.
 
-Text goes in single quotes, and the names of columns do not. The text also has to match what the column really holds, here a two-letter code. The wrong clauses fail in different ways. Leaving out the quotes stops the query with an error, which nobody can miss. Quoting the column's name or testing for the full name of the state gives an empty result with no error, which looks the same as having no vendors in Texas.
+Text goes in single quotes, and the names of columns do not. The text also has to match what the column really holds, here a two-letter code.
+
+```breakdown
+WHERE
+State | a column, with no quotes
+=
+'TX' | text, in quotes, as the column holds it
+```
+
+The wrong clauses fail in different ways. Leaving out the quotes stops the query with an error, which nobody can miss. Quoting the column's name or testing for the full name of the state gives an empty result with no error, which looks the same as having no vendors in Texas.
 
 </MultipleChoice>
 
 ### Putting the Rows in Order {/* #putting-the-rows-in-order */}
 
-A table has no order of its own. Unless a query asks for one, the rows may come back in any order. `ORDER BY` goes last and sorts the result:
+A table has no order of its own. Unless a query asks for one, the rows may come back in any order. `ORDER BY` goes last and sorts the result.
+
+```breakdown
+ORDER BY
+Amount | the column to sort by
+DESC | the largest first
+```
+
+Here are the open invoices, from the largest to the smallest:
 
 ```sql db=bear-sales
 SELECT InvoiceID, Amount
@@ -314,11 +349,17 @@ ORDER BY Amount DESC
 | 5008 | 6000 |
 | 5007 | 4000 |
 
-`DESC` is short for descending, the largest first. Take it out and run the query again, and the smallest comes first.
+`DESC` is short for descending. Take it out and run the query again, and the smallest comes first.
 
 ### Counting and Adding Up {/* #counting-and-adding-up */}
 
-So far, each row of a result has been a row of the table. A query can also turn many rows into one answer. `COUNT(*)` counts the rows, and `SUM(Amount)` adds up a column:
+So far, each row of a result has been a row of the table. A query can also turn many rows into one answer. `COUNT(*)` counts the rows, and `SUM(Amount)` adds up a column. `AS` names the answer, which would have no good name otherwise:
+
+```breakdown
+SUM(Amount) | the answer to work out
+AS
+Total | the name to show over it
+```
 
 ```sql db=bear-sales
 SELECT COUNT(*) AS InvoiceCount, SUM(Amount) AS Total
@@ -330,7 +371,7 @@ WHERE Status = 'Open'
 |---:|---:|
 | 6 | 110000 |
 
-Bear Co. has six open invoices for \$110,000. `AS` gives a column of the result a name. `WHERE` does its work first, so only the open invoices are counted. Delete that line, and the same query covers the whole table: 8 invoices for \$131,500.
+Bear Co. has six open invoices for \$110,000. `WHERE` does its work first, so only the open invoices are counted. Delete that line, and the same query covers the whole table: 8 invoices for \$131,500.
 
 What if you want the count and the total for each status? `GROUP BY` sorts the rows into piles, one for each different value, and gives back one row for each pile:
 
@@ -348,7 +389,7 @@ GROUP BY Status
 
 ```drawing
 id: FIG-ISC-00163
-# GROUP BY makes a pile for each status
+# `GROUP BY` makes a pile for each status
 text: Bear Co.'s eight invoices, each joined by a line to the pile for its status. Six go to Open, one to Disputed, and one to Paid. Each pile becomes one row of the result: Open, 6 invoices, $110,000; Disputed, 1 invoice, $9,500; Paid, 1 invoice, $12,000.
 svg h=528 w=1400
 <text x="0" y="34">Invoices</text>
@@ -455,6 +496,21 @@ GROUP BY VendorID
 
 `GROUP BY` makes one pile for each different value it finds and returns one row for each pile. Payments holds three vendor numbers: 301 (\$2,400 + \$1,500 + \$900 = \$4,800), 302 (\$5,000 + \$5,000 = \$10,000), and 303 (\$800). Vendor 304 is missing, not listed with a zero, because a query can only group the rows it reads. To see vendors with no payments, a query has to read the list of vendors too.
 
+```drawing
+id: FIG-ISC-00194
+# Six payments make three piles, and each pile is one row
+text: Bars to compare. Vendor 301: $4,800: $2,400, $1,500 and $900. Vendor 302: $10,000: $5,000 and $5,000. Vendor 303: $800: $800.
+stack max=10000 Vendor 301: $4,800
+- green 2400 $2,400
+- green 1500 $1,500
+- green 900 $900
+stack max=10000 Vendor 302: $10,000
+- green 5000 $5,000
+- green 5000 $5,000
+stack max=10000 Vendor 303: $800
+- green 800 $800
+```
+
 </MultipleChoice>
 
 ### Errors and Wrong Answers {/* #errors-and-wrong-answers */}
@@ -560,6 +616,25 @@ FROM Invoices
 
 `DISTINCT` compares whole output rows, every selected column together. The eight invoices give these pairs: 101 Paid, 102 Open, 101 Open, 103 Disputed, 102 Open again, 104 Open, 199 Open, and 103 Open. Only the second 102 Open is a repeat, so seven rows remain. Listing the combinations of two fields this way is a quick profile of the data, but its row count is a count of combinations, not of customers or of statuses.
 
+```drawing
+id: FIG-ISC-00196
+# Eight invoices fill seven pairs
+text: A table. 101, Paid: 1; Open: 1. 102, Open: 2. 103, Open: 1; Disputed: 1. 104, Open: 1. 199, Open: 1.
+table Customer | Paid | Open | Disputed
+- 101 | 1 | 1 |
+- 102 |  | __2__ |
+- 103 |  | 1 | 1
+- 104 |  | 1 |
+- 199 |  | 1 |
+[phone]
+table ID | Paid | Open | Disputed
+- 101 | 1 | 1 |
+- 102 |  | __2__ |
+- 103 |  | 1 | 1
+- 104 |  | 1 |
+- 199 |  | 1 |
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00225">
@@ -614,7 +689,7 @@ When you examine a query for completeness, the rows are lost in steps 1 to 4. Re
 
 ```drawing
 id: FIG-ISC-00049
-# SELECT is written first but runs fifth
+# `SELECT` is written first but runs fifth
 text: The clauses of a query in the order they are written, SELECT, DISTINCT, FROM and JOIN, WHERE, GROUP BY, HAVING, and ORDER BY, joined by lines to the order they run in: FROM and JOIN first, then WHERE, GROUP BY, HAVING, SELECT, DISTINCT, and ORDER BY. The first four steps are green, because rows are lost only there, so read them first when you check for completeness.
 svg h=500
 <text class="ax" x="0" y="36">As written</text>
@@ -626,27 +701,27 @@ svg h=500
 <path d="M260 348C530 348 530 224 800 224" fill="none" stroke="var(--green)" stroke-width="5" />
 <path d="M260 410C530 410 530 286 800 286" fill="none" stroke="var(--green)" stroke-width="5" />
 <path d="M260 472C530 472 530 472 800 472" fill="none" stroke="var(--line)" stroke-width="4" />
-<text x="0" y="112" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">SELECT</text>
-<text x="0" y="174" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">DISTINCT</text>
-<text x="0" y="236" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM, JOIN</text>
-<text x="0" y="298" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
-<text x="0" y="360" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
-<text x="0" y="422" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
-<text x="0" y="484" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">ORDER BY</text>
+<text x="0" y="112">`SELECT`</text>
+<text x="0" y="174">`DISTINCT`</text>
+<text x="0" y="236">`FROM, JOIN`</text>
+<text x="0" y="298">`WHERE`</text>
+<text x="0" y="360">`GROUP BY`</text>
+<text x="0" y="422">`HAVING`</text>
+<text x="0" y="484">`ORDER BY`</text>
 <text class="ax" x="830" y="112">1</text>
-<text x="874" y="112" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM, JOIN</text>
+<text x="874" y="112">`FROM, JOIN`</text>
 <text class="ax" x="830" y="174">2</text>
-<text x="874" y="174" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<text x="874" y="174">`WHERE`</text>
 <text class="ax" x="830" y="236">3</text>
-<text x="874" y="236" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<text x="874" y="236">`GROUP BY`</text>
 <text class="ax" x="830" y="298">4</text>
-<text x="874" y="298" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<text x="874" y="298">`HAVING`</text>
 <text class="ax" x="830" y="360">5</text>
-<text x="874" y="360" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">SELECT</text>
+<text x="874" y="360">`SELECT`</text>
 <text class="ax" x="830" y="422">6</text>
-<text x="874" y="422" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">DISTINCT</text>
+<text x="874" y="422">`DISTINCT`</text>
 <text class="ax" x="830" y="484">7</text>
-<text x="874" y="484" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">ORDER BY</text>
+<text x="874" y="484">`ORDER BY`</text>
 <path d="M1150 76V310" fill="none" stroke="var(--green)" stroke-width="4" />
 <text x="1186" y="184"><tspan x="1186">Rows are lost in these steps,</tspan><tspan x="1186" dy="50">so read them first when you</tspan><tspan x="1186" dy="50">check for completeness</tspan></text>
 [phone]
@@ -660,27 +735,27 @@ svg h=570 w=760
 <path d="M240 364C340 364 340 232 440 232" fill="none" stroke="var(--green)" stroke-width="5" />
 <path d="M240 430C340 430 340 298 440 298" fill="none" stroke="var(--green)" stroke-width="5" />
 <path d="M240 496C340 496 340 496 440 496" fill="none" stroke="var(--line)" stroke-width="4" />
-<text x="0" y="112" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">SELECT</text>
-<text x="0" y="178" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">DISTINCT</text>
-<text x="0" y="244" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM, JOIN</text>
-<text x="0" y="310" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
-<text x="0" y="376" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
-<text x="0" y="442" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
-<text x="0" y="508" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">ORDER BY</text>
+<text x="0" y="112">`SELECT`</text>
+<text x="0" y="178">`DISTINCT`</text>
+<text x="0" y="244">`FROM, JOIN`</text>
+<text x="0" y="310">`WHERE`</text>
+<text x="0" y="376">`GROUP BY`</text>
+<text x="0" y="442">`HAVING`</text>
+<text x="0" y="508">`ORDER BY`</text>
 <text class="ax" x="466" y="112">1</text>
-<text x="510" y="112" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM, JOIN</text>
+<text x="510" y="112">`FROM, JOIN`</text>
 <text class="ax" x="466" y="178">2</text>
-<text x="510" y="178" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<text x="510" y="178">`WHERE`</text>
 <text class="ax" x="466" y="244">3</text>
-<text x="510" y="244" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<text x="510" y="244">`GROUP BY`</text>
 <text class="ax" x="466" y="310">4</text>
-<text x="510" y="310" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<text x="510" y="310">`HAVING`</text>
 <text class="ax" x="466" y="376">5</text>
-<text x="510" y="376" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">SELECT</text>
+<text x="510" y="376">`SELECT`</text>
 <text class="ax" x="466" y="442">6</text>
-<text x="510" y="442" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">DISTINCT</text>
+<text x="510" y="442">`DISTINCT`</text>
 <text class="ax" x="466" y="508">7</text>
-<text x="510" y="508" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">ORDER BY</text>
+<text x="510" y="508">`ORDER BY`</text>
 small Rows are lost only in the green steps.
 ```
 
@@ -719,7 +794,15 @@ What happens when the query runs?
 - [o] It returns an error, because no totals exist when `WHERE` runs.
   > `WHERE` is step 2, before `GROUP BY` forms the groups in step 3, so there is no total to test. The database rejects an aggregate function in `WHERE`.
 
-Processing order explains the rule. `WHERE` keeps or discards individual rows before any grouping, so it can test only values in a row, and aggregate functions such as `SUM` are not allowed in it. `HAVING` runs after `GROUP BY` and filters the groups on their totals. Moving the condition to `HAVING SUM(Amount) > 20000` returns customers 101 (\$30,000) and 102 (\$75,000).
+Processing order explains the rule. `WHERE` keeps or discards individual rows before any grouping, so it can test only values in a row, and aggregate functions such as `SUM` are not allowed in it. `HAVING` runs after `GROUP BY` and filters the groups on their totals.
+
+```breakdown
+GROUP BY CustomerID | makes one group a customer
+HAVING
+SUM(Amount) > 20000 | tests each group's total
+```
+
+Moving the condition to `HAVING SUM(Amount) > 20000` returns customers 101 (\$30,000) and 102 (\$75,000).
 
 </MultipleChoice>
 
@@ -767,36 +850,36 @@ text: Two ways to group the same three tests. Without parentheses, SQL joins the
 svg h=384
 <text x="0" y="34" font-weight="500">Without parentheses</text>
 <rect x="0" y="62" width="392" height="96" fill="var(--track)" />
-<text x="32" y="123.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Status = 'Open'</text>
-<text class="ax" x="447" y="123" text-anchor="middle" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">OR</text>
+<text x="32" y="123.0">`Status = 'Open'`</text>
+<text class="ax" x="447" y="123" text-anchor="middle">`OR`</text>
 <rect x="502" y="62" width="888" height="96" fill="var(--track)" />
-<text x="534" y="123.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Status = 'Disputed' AND Amount &gt; 10000</text>
+<text x="534" y="123.0">`Status = 'Disputed' AND Amount &gt; 10000`</text>
 <text x="1680" y="102" text-anchor="end" font-weight="500">6 invoices</text>
 <text class="ax" x="1680" y="150" text-anchor="end">$110,000</text>
 <text x="0" y="254" font-weight="500">With parentheses</text>
 <rect x="0" y="282" width="888" height="96" fill="var(--tint)" />
-<text x="32" y="343.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Status = 'Open' OR Status = 'Disputed'</text>
-<text class="ax" x="956" y="343" text-anchor="middle" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">AND</text>
+<text x="32" y="343.0">`Status = 'Open' OR Status = 'Disputed'`</text>
+<text class="ax" x="956" y="343" text-anchor="middle">`AND`</text>
 <rect x="1024" y="282" width="366" height="96" fill="var(--tint)" />
-<text x="1056" y="343.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Amount &gt; 10000</text>
+<text x="1056" y="343.0">`Amount &gt; 10000`</text>
 <text x="1680" y="322" text-anchor="end" font-weight="500">3 invoices</text>
 <text class="ax" x="1680" y="370" text-anchor="end">$93,000</text>
 [phone]
 svg h=790 w=760
 <text x="0" y="34" font-weight="500">Without parentheses</text>
 <rect x="0" y="60" width="540" height="86" fill="var(--track)" />
-<text x="32" y="116.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Status = 'Open'</text>
-<text class="ax" x="270" y="196" text-anchor="middle" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">OR</text>
+<text x="32" y="116.0">`Status = 'Open'`</text>
+<text class="ax" x="270" y="196" text-anchor="middle">`OR`</text>
 <rect x="0" y="218" width="540" height="136" fill="var(--track)" />
-<text x="32" y="275.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none"><tspan x="32">Status = 'Disputed'</tspan><tspan x="32" dy="48">AND Amount &gt; 10000</tspan></text>
+<text x="32" y="275.0"><tspan x="32">`Status = 'Disputed'`</tspan><tspan x="32" dy="48">`AND Amount &gt; 10000`</tspan></text>
 <text x="760" y="196" text-anchor="end" font-weight="500">6 invoices</text>
 <text class="ax" x="760" y="244" text-anchor="end">$110,000</text>
 <text x="0" y="464" font-weight="500">With parentheses</text>
 <rect x="0" y="490" width="540" height="136" fill="var(--tint)" />
-<text x="32" y="547.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none"><tspan x="32">Status = 'Open'</tspan><tspan x="32" dy="48">OR Status = 'Disputed'</tspan></text>
-<text class="ax" x="270" y="676" text-anchor="middle" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">AND</text>
+<text x="32" y="547.0"><tspan x="32">`Status = 'Open'`</tspan><tspan x="32" dy="48">`OR Status = 'Disputed'`</tspan></text>
+<text class="ax" x="270" y="676" text-anchor="middle">`AND`</text>
 <rect x="0" y="698" width="540" height="86" fill="var(--tint)" />
-<text x="32" y="754.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Amount &gt; 10000</text>
+<text x="32" y="754.0">`Amount &gt; 10000`</text>
 <text x="760" y="626" text-anchor="end" font-weight="500">3 invoices</text>
 <text class="ax" x="760" y="674" text-anchor="end">$93,000</text>
 ```
@@ -835,7 +918,29 @@ What total does the query return?
 - \$45,500
   > This totals every invoice of both customers, ignoring the status test altogether.
 
-SQL reads the condition as `CustomerID = 101 OR (CustomerID = 103 AND Status = 'Open')`. Every invoice of customer 101 qualifies, paid invoice 5001 (\$12,000) and open invoice 5003 (\$18,000), and of customer 103's two invoices only open invoice 5008 (\$6,000) does, for \$36,000. Paid invoice 5001 has slipped into a total of open invoices. The fix is `WHERE CustomerID IN (101, 103) AND Status = 'Open'`, or parentheses around the two customer conditions, which returns the \$24,000 the analyst wanted.
+SQL reads the condition as `CustomerID = 101 OR (CustomerID = 103 AND Status = 'Open')`.
+
+```breakdown
+WHERE
+CustomerID = 101 | any status
+OR
+CustomerID = 103 AND Status = 'Open' | read together, before OR
+```
+
+Every invoice of customer 101 qualifies, paid invoice 5001 (\$12,000) and open invoice 5003 (\$18,000), and of customer 103's two invoices only open invoice 5008 (\$6,000) does, for \$36,000. Paid invoice 5001 has slipped into a total of open invoices. The fix is `WHERE CustomerID IN (101, 103) AND Status = 'Open'`, or parentheses around the two customer conditions, which returns the \$24,000 the analyst wanted.
+
+```drawing
+id: FIG-ISC-00198
+# A paid invoice slips into a total of open ones
+text: Bars to compare. What the analyst wanted: $24,000: $18,000 (5003, open) and $6,000 (5008, open). What the query returns: $36,000: $18,000 (5003, open), $6,000 (5008, open) and $12,000 (5001, paid).
+stack max=36000 What the analyst wanted: $24,000
+- gray 18000 $18,000 ;; 5003, open
+- gray 6000 $6,000 ;; 5008, open
+stack max=36000 What the query returns: $36,000
+- gray 18000 $18,000 ;; 5003, open
+- gray 6000 $6,000 ;; 5008, open
+- green 12000 $12,000 ;; 5001, paid
+```
 
 </MultipleChoice>
 
@@ -864,7 +969,33 @@ Kodiak Corp.'s JournalEntries table records the Source of every entry as AP, AR,
 - [o] `WHERE NOT (Source = 'AP' OR Source = 'AR')`
   > The parentheses make `NOT` apply to the whole condition, so an entry is kept only if it is neither AP nor AR: the Payroll and Manual entries.
 
-The auditor wants entries that are not AP and not AR. By De Morgan's law, `NOT (Source = 'AP' OR Source = 'AR')` means `Source <> 'AP' AND Source <> 'AR'`, which keeps only the Payroll and Manual entries; `Source NOT IN ('AP', 'AR')` says the same thing more briefly. The two `<>` conditions joined by `OR` are true for every entry, so that clause returns the whole table, and a test of manual entries drawn from it would be diluted with every routine interface posting.
+The auditor wants entries that are not AP and not AR. By De Morgan's law, `NOT (Source = 'AP' OR Source = 'AR')` means `Source <> 'AP' AND Source <> 'AR'`, which keeps only the Payroll and Manual entries; `Source NOT IN ('AP', 'AR')` says the same thing more briefly.
+
+```breakdown
+WHERE NOT | the opposite of what follows
+(
+Source = 'AP' OR Source = 'AR' | from either interface
+)
+```
+
+The two `<>` conditions joined by `OR` are true for every entry, so that clause returns the whole table, and a test of manual entries drawn from it would be diluted with every routine interface posting.
+
+```drawing
+id: FIG-ISC-00199
+# With `OR`, every entry differs from one of the two
+text: A table. AP, Not AP AND not AR: No; Not AP OR not AR: Yes. AR, Not AP AND not AR: No; Not AP OR not AR: Yes. Payroll, Not AP AND not AR: Yes; Not AP OR not AR: Yes. Manual, Not AP AND not AR: Yes; Not AP OR not AR: Yes.
+table Source | Not AP `AND` not AR | Not AP `OR` not AR
+- AP | No | __=yellow Yes__
+- AR | No | __=yellow Yes__
+- Payroll | Yes | Yes
+- Manual | Yes | Yes
+[phone]
+table Source | With `AND` | With `OR`
+- AP | No | __=yellow Yes__
+- AR | No | __=yellow Yes__
+- Payroll | Yes | Yes
+- Manual | Yes | Yes
+```
 
 </MultipleChoice>
 
@@ -880,7 +1011,17 @@ The auditor wants entries that are not AP and not AR. By De Morgan's law, `NOT (
 
 `CustomerName LIKE 'P%'` returns Polar Inc. and Panda Industries, the names that begin with P. `CustomerName LIKE '%Inc.'` returns Polar Inc. and Grizzly Inc., the names that end in "Inc.". `AccountCode LIKE '4_0'` would match 400, 410, and 4X0, but not 4000. Whether `LIKE` treats capital and small letters as the same depends on the database's settings, so a pattern test on names should not assume it.
 
-Date ranges deserve special care. This query asks for December 2026 invoices:
+Date ranges deserve special care, because `BETWEEN` keeps both of its ends:
+
+```breakdown
+InvoiceDate | the column to test
+BETWEEN
+'2026-12-01' | the first value to keep
+AND
+'2026-12-31' | the last value to keep
+```
+
+This query asks for December 2026 invoices:
 
 ```sql db=bear-sales
 SELECT InvoiceID, InvoiceDate, Amount
@@ -904,12 +1045,12 @@ WHERE InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'
 
 ```drawing
 id: FIG-ISC-00051
-# BETWEEN stops as December 31 begins
+# `BETWEEN` stops as December 31 begins
 text: The last days of December 2026, with invoice 5006 stamped December 31 at 2:30 p.m. BETWEEN '2026-12-01' AND '2026-12-31' stops at the first instant of December 31, so it leaves the invoice out. The test for dates on or after December 1 and before January 1 runs to the end of December 31, so it takes the invoice in.
 svg h=400
-<text x="0" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">BETWEEN '2026-12-01' AND '2026-12-31'</text>
+<text x="0" y="34">`BETWEEN '2026-12-01' AND '2026-12-31'`</text>
 <bar x="0" y="58" width="900" height="56" class="gray" />
-<text x="0" y="186" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">&gt;= '2026-12-01' AND &lt; '2027-01-01'</text>
+<text x="0" y="186">`&gt;= '2026-12-01' AND &lt; '2027-01-01'`</text>
 <bar x="0" y="210" width="1400" height="56" class="green" />
 <path d="M1202 40V330" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
 <text x="1226" y="46">Invoice 5006</text>
@@ -921,9 +1062,9 @@ svg h=400
 <text class="ax" x="1540" y="388" text-anchor="middle">January 1</text>
 [phone]
 svg h=392 w=760
-<text x="0" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">BETWEEN ... AND '2026-12-31'</text>
+<text x="0" y="34">`BETWEEN ... AND '2026-12-31'`</text>
 <bar x="0" y="56" width="250" height="56" class="gray" />
-<text x="0" y="180" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">&lt; '2027-01-01'</text>
+<text x="0" y="180">`&lt; '2027-01-01'`</text>
 <bar x="0" y="202" width="650" height="56" class="green" />
 <path d="M492 62V320" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
 <text x="514" y="96">Invoice 5006</text>
@@ -970,6 +1111,29 @@ What total does the query return?
 
 `BETWEEN x AND y` means greater than or equal to x and less than or equal to y. Four invoices fall in the range: \$12,000 + \$18,000 + \$9,500 + \$7,000 = \$46,500. The query has no status condition, so paid invoice 5001 is included. On amounts, the inclusive endpoints are what the auditor wants. On dates that may carry a time, the same inclusiveness is the trap: the upper endpoint is the first instant of the last day, which is why the half-open form is safer for date ranges.
 
+```drawing
+id: FIG-ISC-00200
+# Both ends of the range are in it
+text: Columns for the eight invoices, from the smallest to the largest. Four are in the range: 5006, $7,000, 5004, $9,500, 5001, $12,000, and 5003, $18,000. Invoices 5007, $4,000, and 5008, $6,000, are below it, and 5005, $30,000, and 5002, $45,000, are above it.
+columns h=340 $
+- gray 5007 | 4000
+- gray 5008 | 6000
+- green 5006 | 7000
+- green 5004 | 9500
+- green 5001 | 12000
+- green 5003 | 18000
+- gray 5005 | 30000
+- gray 5002 | 45000
+[phone]
+table Invoice | Amount | In the range?
+- 5008 | $6,000 | No
+- 5006 | 7,000 | __Yes__
+- 5004 | 9,500 | Yes
+- 5001 | 12,000 | Yes
+- 5003 | 18,000 | __Yes__
+- 5005 | 30,000 | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00230">
@@ -999,6 +1163,21 @@ Which of the following `WHERE` clauses returns the same rows as `WHERE CustomerI
   > `IN` matches any value in its list, so it is shorthand for one equality test per value, joined by `OR`.
 
 `IN (102, 104)` returns invoices 5002 and 5005 for customer 102 and 5006 for customer 104, \$82,000 in all. Written out, it is `CustomerID = 102 OR CustomerID = 104`. A range test sweeps in every value between its endpoints, and a `NOT IN` list sweeps in every value not listed, including values nobody expected, such as customer 199. When the population is a known list of values, `IN` states it exactly.
+
+```drawing
+id: FIG-ISC-00201
+# Only the list names exactly the customers wanted
+text: A table. IN (102, 104): 102 and 104. BETWEEN 102 AND 104: 102, 103, and 104. NOT IN (101, 103): 102, 104, and 199.
+table `WHERE CustomerID` | Customers returned
+- `IN (102, 104)` | __102 and 104__
+- `BETWEEN 102 AND 104` | 102, 103, and 104
+- `NOT IN (101, 103)` | 102, 104, and 199
+[phone]
+table Test | Customers
+- `IN (102, 104)` | __102, 104__
+- `BETWEEN 102 AND 104` | 102, 103, 104
+- `NOT IN (101, 103)` | 102, 104, 199
+```
 
 </MultipleChoice>
 
@@ -1047,6 +1226,25 @@ Which customers does the query return?
 
 A comparison with NULL is unknown, and `NOT` does not change that: not unknown is still unknown. So the query returns Panda Industries and Kodiak Partners and silently leaves out Sun Bear Sporting, the customer with no limit at all, which a credit review most needs to see. Adding `OR CreditLimit IS NULL` brings it in. Whenever a filtered field can be empty, write the test for the empty rows explicitly.
 
+```drawing
+id: FIG-ISC-00202
+# `NOT` turns a yes into a no, but unknown stays unknown
+text: A table. Polar Inc., Limit above $40,000?: Yes; After NOT: No; Returned?: No. Grizzly Inc., Limit above $40,000?: Yes; After NOT: No; Returned?: No. Panda Industries, Limit above $40,000?: No; After NOT: Yes; Returned?: Yes. Kodiak Partners, Limit above $40,000?: No; After NOT: Yes; Returned?: Yes. Sun Bear Sporting, Limit above $40,000?: Unknown; After NOT: Unknown; Returned?: No.
+table Customer | Limit above $40,000? | After `NOT` | Returned?
+- Polar Inc. | Yes | No | No
+- Grizzly Inc. | Yes | No | No
+- Panda Industries | No | Yes | Yes
+- Kodiak Partners | No | Yes | Yes
+- Sun Bear Sporting | Unknown | Unknown | __No__
+[phone]
+table Customer | Above? | After `NOT`
+- Polar | Yes | No
+- Grizzly | Yes | No
+- Panda | No | __Yes__
+- Kodiak | No | __Yes__
+- Sun Bear | Unknown | Unknown
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00232">
@@ -1083,13 +1281,32 @@ What total does the query return?
 
 `<>` keeps the rows whose status is known to differ from Paid. Orders 803 and 806 have a NULL status, so the comparison is unknown and `WHERE` discards them, leaving \$3,500 + \$800 + \$1,500 = \$5,800. The \$3,800 of orders with no status may well be unpaid, and a total of unpaid orders should include them or report them separately: `WHERE Status <> 'Paid' OR Status IS NULL` returns \$9,600.
 
+```drawing
+id: FIG-ISC-00203
+# Orders with no status drop out of the total
+text: A bar. Orders not marked Paid: $9,600: $5,800 (in the total: Open or Disputed) and $3,800 (no status: dropped).
+stack max=9600 Orders not marked Paid: $9,600
+- green 5800 $5,800 ;; In the total: Open or Disputed
+- (hatch) 3800 $3,800 ;; No status: dropped
+```
+
 </MultipleChoice>
 
 #### NULL in Calculations and COALESCE {/* #null-in-calculations-and-coalesce */}
 
 NULL also spreads through arithmetic. Any calculation that includes a NULL returns NULL: if Sun Bear Sporting's credit limit is unknown, then so is `CreditLimit - 18000`, and so is `CreditLimit * 1.10`. A query that lists each customer's limit after a planned 10% increase shows NULL for Sun Bear Sporting, with no error, and any later test on the new limit drops the row. Aggregate functions behave differently: `SUM(CreditLimit)` skips the NULL and adds the other four limits, but `CreditLimit + 5000` on Sun Bear's row has no value to add to.
 
-The function **`COALESCE`** replaces a NULL with a value you choose. It returns the first of its arguments that is not NULL, so `COALESCE(CreditLimit, 0)` returns the limit where there is one and 0 where there is not. (SQL Server also offers `ISNULL`, and Oracle `NVL`, for the same job.) That makes a NULL row behave like a known value, which helps or hurts depending on the objective. In a credit review, `WHERE COALESCE(CreditLimit, 0) < 25000` returns Kodiak Partners and Sun Bear Sporting, treating a customer with no limit on file as a customer approved for no credit, which is what the review needs. In a summary, though, `AVG(COALESCE(CreditLimit, 0))` returns \$32,000, the \$160,000 of limits divided by all 5 customers, which mixes a limit nobody set into the average. Replace a NULL only when the replacement means what the procedure needs, and say in the workpapers what was replaced.
+The function **`COALESCE`** replaces a NULL with a value you choose. It returns the first of its arguments that is not NULL, so `COALESCE(CreditLimit, 0)` returns the limit where there is one and 0 where there is not. (SQL Server also offers `ISNULL`, and Oracle `NVL`, for the same job.)
+
+```breakdown
+COALESCE(
+CreditLimit | the value to use
+,
+0 | or this, if it is NULL
+)
+```
+
+That makes a NULL row behave like a known value, which helps or hurts depending on the objective. In a credit review, `WHERE COALESCE(CreditLimit, 0) < 25000` returns Kodiak Partners and Sun Bear Sporting, treating a customer with no limit on file as a customer approved for no credit, which is what the review needs. In a summary, though, `AVG(COALESCE(CreditLimit, 0))` returns \$32,000, the \$160,000 of limits divided by all 5 customers, which mixes a limit nobody set into the average. Replace a NULL only when the replacement means what the procedure needs, and say in the workpapers what was replaced.
 
 <MultipleChoice id="MCQ-ISC-00233">
 
@@ -1118,7 +1335,29 @@ FROM SalesLines
 - \$3,850
   > This treats the missing discount as zero, so line 2 adds \$1,000. Arithmetic with NULL returns NULL; it does not ignore the NULL and use the other values.
 
-Each row's expression is computed first, and the results are then summed. Line 1 is 10 × \$100 - \$50 = \$950, line 3 is 20 × \$50 - \$0 = \$1,000, and line 4 is 8 × \$125 - \$100 = \$900. Line 2 is 5 × \$200 minus an unknown discount, which is unknown, so its result is NULL, and `SUM` ignores it: \$950 + \$1,000 + \$900 = \$2,850. The \$1,000 of sales on line 2 has vanished from the total without an error. `COALESCE(Discount, 0)` inside the expression would bring it back, giving \$3,850, if a missing discount really means no discount.
+Each row's expression is computed first, and the results are then summed.
+
+```breakdown
+SUM(
+Quantity * UnitPrice | the sale before its discount
+-
+Discount | NULL makes the whole row NULL
+)
+```
+
+Line 1 is 10 × \$100 - \$50 = \$950, line 3 is 20 × \$50 - \$0 = \$1,000, and line 4 is 8 × \$125 - \$100 = \$900. Line 2 is 5 × \$200 minus an unknown discount, which is unknown, so its result is NULL, and `SUM` ignores it: \$950 + \$1,000 + \$900 = \$2,850. The \$1,000 of sales on line 2 has vanished from the total without an error. `COALESCE(Discount, 0)` inside the expression would bring it back, giving \$3,850, if a missing discount really means no discount.
+
+```drawing
+id: FIG-ISC-00204
+# One missing discount takes a $1,000 sale with it
+text: A table. 1, Sale: $1,000; Discount: $50; Net: $950. 2, Sale: 1,000; Discount: NULL; Net: NULL. 3, Sale: 1,000; Discount: 0; Net: 1,000. 4, Sale: 1,000; Discount: 100; Net: 900. SUM, Net: $2,850.
+table Line | Sale | Discount | Net
+- 1 | $1,000 | $50 | $950
+- 2 | 1,000 | `NULL` | __`NULL`__
+- 3 | 1,000 | 0 | 1,000
+- 4 | 1,000 | 100 | 900
+- (total) `SUM` | | | $2,850
+```
 
 </MultipleChoice>
 
@@ -1151,7 +1390,53 @@ WHERE State <> 'NY'
 - \$33,333
   > This is the average without `COALESCE`: `AVG` would skip the NULL and divide \$100,000 by 3. `COALESCE` turns the NULL into a 0, which `AVG` counts.
 
-`WHERE State <> 'NY'` keeps Polar Inc. (\$50,000), Panda Industries (\$30,000), Kodiak Partners (\$20,000), and Sun Bear Sporting (NULL). `COALESCE(CreditLimit, 0)` replaces the NULL with 0 before `AVG` sees it, so all four rows count: \$100,000 ÷ 4 = \$25,000. Without `COALESCE`, `AVG` would ignore Sun Bear Sporting and return \$33,333 (rounded). Which figure is useful depends on the question: \$25,000 is the average credit approved per customer, counting a customer with no limit as approved for nothing, and \$33,333 is the average of the limits on file.
+`WHERE State <> 'NY'` keeps Polar Inc. (\$50,000), Panda Industries (\$30,000), Kodiak Partners (\$20,000), and Sun Bear Sporting (NULL). `COALESCE(CreditLimit, 0)` replaces the NULL with 0 before `AVG` sees it, so all four rows count: \$100,000 ÷ 4 = \$25,000.
+
+```breakdown
+AVG(
+COALESCE(CreditLimit, 0) | the limit, or 0 if it is NULL
+)
+```
+
+Without `COALESCE`, `AVG` would ignore Sun Bear Sporting and return \$33,333 (rounded). Which figure is useful depends on the question: \$25,000 is the average credit approved per customer, counting a customer with no limit as approved for nothing, and \$33,333 is the average of the limits on file.
+
+```drawing
+id: FIG-ISC-00205
+# As a zero, the missing limit pulls the average down
+text: Columns for the four customers outside New York, with a line at their average, $25,000. Polar has a limit of $50,000, Panda $30,000, and Kodiak $20,000. Sun Bear's missing limit counts as $0.
+svg h=420 w=1500
+<column x="10" y="10" width="170" height="300" class="gray" />
+<text x="95" y="360" text-anchor="middle">$50,000</text>
+<text class="ax" x="95" y="406" text-anchor="middle">Polar</text>
+<column x="215" y="130" width="170" height="180" class="gray" />
+<text x="300" y="360" text-anchor="middle">$30,000</text>
+<text class="ax" x="300" y="406" text-anchor="middle">Panda</text>
+<column x="420" y="190" width="170" height="120" class="gray" />
+<text x="505" y="360" text-anchor="middle">$20,000</text>
+<text class="ax" x="505" y="406" text-anchor="middle">Kodiak</text>
+<column x="625" y="310" width="170" height="0" class="green" />
+<text x="710" y="360" text-anchor="middle" font-weight="500">$0</text>
+<text class="ax" x="710" y="406" text-anchor="middle">Sun Bear</text>
+<path d="M0 310H820" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M0 160H820" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text x="840" y="172" font-weight="500">Average: $25,000</text>
+[phone]
+svg h=362 w=760
+<text class="ax" x="0" y="106">Polar</text>
+<text x="270" y="106" text-anchor="end">$50,000</text>
+<bar x="290" y="66" width="470" height="56" class="gray" />
+<text class="ax" x="0" y="180">Panda</text>
+<text x="270" y="180" text-anchor="end">$30,000</text>
+<bar x="290" y="140" width="282" height="56" class="gray" />
+<text class="ax" x="0" y="254">Kodiak</text>
+<text x="270" y="254" text-anchor="end">$20,000</text>
+<bar x="290" y="214" width="188" height="56" class="gray" />
+<text class="ax" x="0" y="328">Sun Bear</text>
+<text x="270" y="328" text-anchor="end" font-weight="500">$0</text>
+<bar x="290" y="288" width="0" height="56" class="green" />
+<path d="M525 50V362" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text x="525" y="34" text-anchor="middle" font-weight="500">Average: $25,000</text>
+```
 
 </MultipleChoice>
 
@@ -1181,7 +1466,7 @@ FROM Customers
 
 ```drawing
 id: FIG-ISC-00052
-# AVG divides by the four limits it can see
+# `AVG` divides by the four limits it can see
 text: The credit limits of Bear Co.'s five customers: Polar $50,000, Grizzly $60,000, Panda $30,000, Kodiak $20,000, and Sun Bear NULL. AVG skips the NULL and divides the $160,000 total by 4, which gives $40,000. When COALESCE turns the NULL into 0, the average divides by 5 and falls to $32,000.
 svg h=476
 <column x="10" y="70" width="170" height="300" class="gray" />
@@ -1198,14 +1483,14 @@ svg h=476
 <text class="ax" x="710.0" y="466" text-anchor="middle">$20,000</text>
 <bar x="830" y="326" width="170" height="40" class="hatch" />
 <text x="915.0" y="420" text-anchor="middle">Sun Bear</text>
-<text x="915.0" y="466" text-anchor="middle" font-weight="500">NULL</text>
+<text x="915.0" y="466" text-anchor="middle" font-weight="500">`NULL`</text>
 <path d="M0 370H1030" fill="none" stroke="var(--text)" stroke-width="3" />
 <path d="M0 130H1030" fill="none" stroke="var(--green)" stroke-width="5" />
 <path d="M0 178H1030" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
 <text x="1060" y="136" font-weight="500" fill="var(--green-text)">$40,000</text>
-<text x="1216" y="136">AVG, over the 4 limits</text>
+<text x="1216" y="136">`AVG`, over the 4 limits</text>
 <text x="1060" y="196" font-weight="500">$32,000</text>
-<text x="1216" y="196">With NULL as 0, over 5</text>
+<text x="1216" y="196">With `NULL` as 0, over 5</text>
 [phone]
 svg h=626 w=760
 <column x="0" y="120" width="144" height="400" class="gray" />
@@ -1222,11 +1507,11 @@ svg h=626 w=760
 <text class="ax sm" x="534.0" y="616" text-anchor="middle">$20,000</text>
 <bar x="616" y="476" width="144" height="40" class="hatch" />
 <text x="688.0" y="570" text-anchor="middle">Sun Bear</text>
-<text x="688.0" y="616" text-anchor="middle" font-weight="500">NULL</text>
+<text x="688.0" y="616" text-anchor="middle" font-weight="500">`NULL`</text>
 <path d="M0 520H760" fill="none" stroke="var(--text)" stroke-width="3" />
 <path d="M0 200H760" fill="none" stroke="var(--green)" stroke-width="5" />
 <path d="M0 264H760" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
-<text x="760" y="182" text-anchor="end" font-weight="500" fill="var(--green-text)">AVG: $40,000</text>
+<text x="760" y="182" text-anchor="end" font-weight="500" fill="var(--green-text)">`AVG`: $40,000</text>
 <text x="760" y="310" text-anchor="end">As 0: $32,000</text>
 ```
 
@@ -1260,6 +1545,25 @@ WHERE Department = 'Sales'
   > This leaves out the zero as well as the NULL, dividing \$6,000 by 2. A zero is a known value, not a missing one, so `AVG` counts it.
 
 `WHERE` keeps the four Sales rows. Aggregate functions other than `COUNT(*)` ignore NULLs, so `AVG` skips employee 22 and averages the other three, including employee 24's zero: \$6,000 ÷ 3 = \$2,000. A NULL means unknown; a zero is a known amount. For the same rows, `COUNT(*)` would return 4 and `COUNT(Bonus)` 3, and that gap is a quick measure of missing data.
+
+```drawing
+id: FIG-ISC-00206
+# A zero counts in the average, and a `NULL` does not
+text: A table. 21, Bonus: $4,500; Employees averaged: 1. 22, Bonus: NULL; Employees averaged: 0. 23, Bonus: 1,500; Employees averaged: 1. 24, Bonus: 0; Employees averaged: 1. Total, Bonus: $6,000; Employees averaged: 3.
+table Sales employee | Bonus | Employees averaged
+- 21 | $4,500 | 1
+- 22 | `NULL` | __0__
+- 23 | 1,500 | 1
+- 24 | 0 | __1__
+- (total) Total | $6,000 | 3
+[phone]
+table Employee | Bonus | Counted
+- 21 | $4,500 | 1
+- 22 | `NULL` | __0__
+- 23 | 1,500 | 1
+- 24 | 0 | __1__
+- (total) Total | $6,000 | 3
+```
 
 </MultipleChoice>
 
@@ -1296,6 +1600,53 @@ WHERE Amount < 10000
   > This is the number of different customers in the whole table. `WHERE` keeps only invoices under \$10,000, and customers 101 and 102 have none.
 
 `WHERE` runs first and keeps invoices 5004 (\$9,500), 5006 (\$7,000), 5007 (\$4,000), and 5008 (\$6,000). `COUNT(DISTINCT CustomerID)` then counts the different customer IDs among them: 103, 104, and 199, or 3. For the same rows, `COUNT(*)` would return 4. Because the count comes from Invoices alone, customer 199 is counted even though it has no master record.
+
+```drawing
+id: FIG-ISC-00207
+# Two of the four invoices lead to the same customer
+text: The four invoices under $10,000 on the left, joined by lines to the customers billed. Invoices 5004, $9,500, and 5008, $6,000, both lead to customer 103, 5006, $7,000, to customer 104, and 5007, $4,000, to customer 199. That makes three customers.
+svg h=320 w=1500
+<text class="ax" x="16" y="34">Invoices under $10,000</text>
+<text class="ax" x="776" y="34">Customers</text>
+<path class="gr" d="M0 58H500" />
+<path class="gr" d="M760 58H1060" />
+<path d="M514 224C630 224 630 160 746 160" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M514 288C630 288 630 224 746 224" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M514 96C630 96 630 96 746 96" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M514 160C630 160 630 96 746 96" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="16" y="109">5004</text>
+<text x="484" y="109" text-anchor="end">$9,500</text>
+<text x="16" y="173">5008</text>
+<text x="484" y="173" text-anchor="end">$6,000</text>
+<text x="16" y="237">5006</text>
+<text x="484" y="237" text-anchor="end">$7,000</text>
+<text x="16" y="301">5007</text>
+<text x="484" y="301" text-anchor="end">$4,000</text>
+<text x="776" y="109">103</text>
+<text x="776" y="173">104</text>
+<text x="776" y="237">199</text>
+[phone]
+svg h=320 w=760
+<text class="ax" x="16" y="34">Invoices under $10,000</text>
+<text class="ax" x="536" y="34">Customers</text>
+<path class="gr" d="M0 58H400" />
+<path class="gr" d="M520 58H760" />
+<path d="M414 224C460 224 460 160 506 160" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M414 288C460 288 460 224 506 224" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M414 96C460 96 460 96 506 96" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M414 160C460 160 460 96 506 96" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="16" y="109">5004</text>
+<text x="384" y="109" text-anchor="end">$9,500</text>
+<text x="16" y="173">5008</text>
+<text x="384" y="173" text-anchor="end">$6,000</text>
+<text x="16" y="237">5006</text>
+<text x="384" y="237" text-anchor="end">$7,000</text>
+<text x="16" y="301">5007</text>
+<text x="384" y="301" text-anchor="end">$4,000</text>
+<text x="536" y="109">103</text>
+<text x="536" y="173">104</text>
+<text x="536" y="237">199</text>
+```
 
 </MultipleChoice>
 
@@ -1366,6 +1717,12 @@ GROUP BY CustomerID
 
 The two filters are often used together, and the difference between them changes the answer:
 
+```breakdown
+WHERE Status = 'Open' | which invoices to add up
+GROUP BY CustomerID | a total for each customer
+HAVING SUM(Amount) > 20000 | which totals to keep
+```
+
 ```sql db=bear-sales
 SELECT CustomerID, COUNT(*) AS InvoiceCount, SUM(Amount) AS Total
 FROM Invoices
@@ -1382,10 +1739,10 @@ HAVING SUM(Amount) > 20000
 
 ```drawing
 id: FIG-ISC-00053
-# WHERE drops invoices, then HAVING drops customers
+# `WHERE` drops invoices, then `HAVING` drops customers
 text: Bear Co.'s query one step at a time. FROM starts with 8 invoices that total $131,500. WHERE keeps the 6 that are open, $110,000. GROUP BY collects them into 5 customers, with one total for each. HAVING keeps the 1 customer whose total is over $20,000: customer 102, with $75,000.
 svg h=326
-<text x="0" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM</text>
+<text x="0" y="34">`FROM`</text>
 <icon name="file-text" x="28.0" y="70" size="56" />
 <icon name="file-text" x="100.0" y="70" size="56" />
 <icon name="file-text" x="172.0" y="70" size="56" />
@@ -1396,7 +1753,7 @@ svg h=326
 <icon name="file-text" x="244.0" y="142" size="56" />
 <text x="0" y="268" font-weight="500">8 invoices</text>
 <text class="ax" x="0" y="316">$131,500</text>
-<text x="414" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<text x="414" y="34">`WHERE`</text>
 <icon name="file-text" x="442.0" y="70" size="56" class="gray" />
 <icon name="file-text" x="514.0" y="70" size="56" />
 <icon name="file-text" x="586.0" y="70" size="56" />
@@ -1407,7 +1764,7 @@ svg h=326
 <icon name="file-text" x="658.0" y="142" size="56" />
 <text x="414" y="268" font-weight="500">6 are open</text>
 <text class="ax" x="414" y="316">$110,000</text>
-<text x="828" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<text x="828" y="34">`GROUP BY`</text>
 <icon name="user" x="856.0" y="70" size="56" />
 <icon name="user" x="928.0" y="70" size="56" />
 <icon name="user" x="1000.0" y="70" size="56" />
@@ -1415,7 +1772,7 @@ svg h=326
 <icon name="user" x="928.0" y="142" size="56" />
 <text x="828" y="268" font-weight="500">5 customers</text>
 <text class="ax" x="828" y="316">One total for each</text>
-<text x="1242" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<text x="1242" y="34">`HAVING`</text>
 <icon name="user" x="1270.0" y="70" size="56" class="gray" />
 <icon name="user" x="1342.0" y="70" size="56" class="green" />
 <icon name="user" x="1414.0" y="70" size="56" class="gray" />
@@ -1425,7 +1782,7 @@ svg h=326
 <text class="ax" x="1242" y="316">Customer 102: $75,000</text>
 [phone]
 svg h=880 w=760
-<text x="0" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM</text>
+<text x="0" y="34">`FROM`</text>
 <icon name="file-text" x="25.0" y="64" size="50" />
 <icon name="file-text" x="89.0" y="64" size="50" />
 <icon name="file-text" x="153.0" y="64" size="50" />
@@ -1436,7 +1793,7 @@ svg h=880 w=760
 <icon name="file-text" x="217.0" y="128" size="50" />
 <text x="330" y="100" font-weight="500">8 invoices</text>
 <text class="ax" x="330" y="148">$131,500</text>
-<text x="0" y="264" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<text x="0" y="264">`WHERE`</text>
 <icon name="file-text" x="25.0" y="294" size="50" class="gray" />
 <icon name="file-text" x="89.0" y="294" size="50" />
 <icon name="file-text" x="153.0" y="294" size="50" />
@@ -1447,7 +1804,7 @@ svg h=880 w=760
 <icon name="file-text" x="217.0" y="358" size="50" />
 <text x="330" y="330" font-weight="500">6 are open</text>
 <text class="ax" x="330" y="378">$110,000</text>
-<text x="0" y="494" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<text x="0" y="494">`GROUP BY`</text>
 <icon name="user" x="25.0" y="524" size="50" />
 <icon name="user" x="89.0" y="524" size="50" />
 <icon name="user" x="153.0" y="524" size="50" />
@@ -1455,7 +1812,7 @@ svg h=880 w=760
 <icon name="user" x="89.0" y="588" size="50" />
 <text x="330" y="560" font-weight="500">5 customers</text>
 <text class="ax" x="330" y="608">One total for each</text>
-<text x="0" y="724" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<text x="0" y="724">`HAVING`</text>
 <icon name="user" x="25.0" y="754" size="50" class="gray" />
 <icon name="user" x="89.0" y="754" size="50" class="green" />
 <icon name="user" x="153.0" y="754" size="50" class="gray" />
@@ -1499,7 +1856,15 @@ HAVING COUNT(*) > 1
 - Five rows: customers 101, 102, 103, 104, and 199
   > This lists every customer with an open invoice, ignoring `HAVING`, which drops the groups that have only one row.
 
-The clauses run in order: `WHERE` filters rows, `GROUP BY` forms groups from the rows that remain, and `HAVING` filters the groups. The six open invoices are 5002 and 5005 (customer 102), 5003 (101), 5006 (104), 5007 (199), and 5008 (103). Only customer 102 has more than one, so the result is one row: customer 102, 2 invoices, \$75,000.
+The clauses run in order: `WHERE` filters rows, `GROUP BY` forms groups from the rows that remain, and `HAVING` filters the groups.
+
+```breakdown
+WHERE Status = 'Open' | tests each invoice
+GROUP BY CustomerID | makes one group a customer
+HAVING COUNT(*) > 1 | tests each group
+```
+
+The six open invoices are 5002 and 5005 (customer 102), 5003 (101), 5006 (104), 5007 (199), and 5008 (103). Only customer 102 has more than one, so the result is one row: customer 102, 2 invoices, \$75,000.
 
 </MultipleChoice>
 
@@ -1563,6 +1928,17 @@ What does the result show for the claims with no approver?
 <Picture name="aging-piles" />
 
 Many audit summaries sort rows into categories that no column holds: invoices by size, receivables by age. The **`CASE`** expression builds the category row by row. It tests its `WHEN` conditions in the order written, returns the result of the **first** one that is true, and ignores the rest. If none is true, it returns the `ELSE` value, or NULL when there is no `ELSE`.
+
+```breakdown
+CASE
+WHEN
+Amount >= 20000 | the test for a row
+THEN
+'Large' | the answer if it passes
+ELSE
+'Small' | the answer if none does
+END
+```
 
 ```sql db=bear-sales
 SELECT CASE WHEN Amount >= 20000 THEN 'Large'
@@ -1642,6 +2018,16 @@ How many rows does the result have, and what total does it show for the Over 30 
 
 `CASE` tests its conditions in order and stops at the first true one. Every invoice more than 30 days past due goes to Over 30, including the two more than 90 days past due: \$3,000 + \$8,000 + \$2,200 + \$1,500 = \$14,700. The other three invoices, including 7104 at exactly 30 days, fall to Current (\$11,500). The Over 90 test is never reached, so the result has two rows, and the report hides \$10,200 of the oldest balances inside a younger band. Testing `> 90` first fixes it: Over 90 \$10,200, Over 30 \$4,500, and Current \$11,500.
 
+```drawing
+id: FIG-ISC-00211
+# The first test takes everything the second was meant for
+text: Questions in order. More than 30 days past due? If yes: Over 30: $14,700. More than 90 days past due? If yes: Over 90: no invoice is left. At the end: Current: $11,500.
+fork
+- More than 30 days past due? | Yes > Over 30: $14,700
+- More than 90 days past due? | Yes > Over 90: no invoice is left
+- (end) Current: $11,500
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00241">
@@ -1684,6 +2070,16 @@ Where does disputed invoice 5004 appear in the result?
   > Invoice 5004 matches neither `WHEN`, and the expression has no `ELSE`, so its category is NULL, and `GROUP BY` puts it in a NULL group of its own.
 
 With no `ELSE`, `CASE` returns NULL for any row that meets none of its conditions. The result has three rows: Unpaid (\$110,000), Collected (\$12,000), and NULL (\$9,500, invoice 5004). The totals still reconcile to the table's \$131,500, which is how a reviewer would notice the third row, but a report that labels only the Unpaid and Collected lines leaves the disputed receivable out of both. Testing `Status IN ('Open', 'Disputed')` for Unpaid, or adding an `ELSE` that names the leftover rows, fixes the summary.
+
+```drawing
+id: FIG-ISC-00212
+# The disputed invoice is in the total, under no name
+text: A bar. The three rows add up to $131,500: $110,000 (Unpaid), $12,000 (Collected) and $9,500 (NULL).
+stack max=131500 The three rows add up to $131,500
+- gray 110000 $110,000 ;; Unpaid
+- gray 12000 $12,000 ;; Collected
+- green 9500 $9,500 ;; `NULL`
+```
 
 </MultipleChoice>
 
@@ -1816,7 +2212,15 @@ WHERE CustomerName NOT LIKE '%Inc.'
 - [o] 3; \$50,000
   > `NOT LIKE '%Inc.'` keeps Panda Industries, Kodiak Partners, and Sun Bear Sporting. `COUNT(*)` counts all three rows, and `SUM` adds \$30,000 + \$20,000, skipping the NULL.
 
-`'%Inc.'` matches names that end in "Inc.", Polar Inc. and Grizzly Inc., so `NOT LIKE` keeps the other three customers. `COUNT(*)` counts rows whatever their values, giving 3, while `SUM(CreditLimit)` adds only the values present: \$30,000 + \$20,000 = \$50,000. The pairing hides something a reviewer should notice: one of the three customers counted has no limit at all, which `COUNT(CreditLimit)`, returning 2, would reveal.
+`'%Inc.'` matches names that end in "Inc.", Polar Inc. and Grizzly Inc., so `NOT LIKE` keeps the other three customers.
+
+```breakdown
+CustomerName NOT LIKE
+'% | anything, or nothing
+Inc.' | then these letters, at the end
+```
+
+`COUNT(*)` counts rows whatever their values, giving 3, while `SUM(CreditLimit)` adds only the values present: \$30,000 + \$20,000 = \$50,000. The pairing hides something a reviewer should notice: one of the three customers counted has no limit at all, which `COUNT(CreditLimit)`, returning 2, would reveal.
 
 </MultipleChoice>
 
@@ -1834,6 +2238,25 @@ Kodiak Corp.'s Orders table holds six orders with these statuses: Paid, Open, NU
   > The list is right, but `COUNT(DISTINCT Status)` ignores NULLs. It counts only values that are present.
 
 `DISTINCT` removes repeated output rows and treats all NULLs as one value, so the list has four rows: Paid, Open, Disputed, and a NULL. `COUNT(DISTINCT Status)` counts the different values that are present and skips NULLs, so it returns 3. The difference of one is the signal that some orders have no status at all. `COUNT(*)` would return 6 and `COUNT(Status)` 4, a gap of two orders with no status.
+
+```drawing
+id: FIG-ISC-00215
+# The list shows the `NULL`, and the count skips it
+text: A table. Paid, DISTINCT lists: 1; COUNT(DISTINCT) counts: 1. Open, twice, DISTINCT lists: 1; COUNT(DISTINCT) counts: 1. Disputed, DISTINCT lists: 1; COUNT(DISTINCT) counts: 1. NULL, twice, DISTINCT lists: 1; COUNT(DISTINCT) counts: 0. Result, DISTINCT lists: 4; COUNT(DISTINCT) counts: 3.
+table Status | `DISTINCT` lists | `COUNT(DISTINCT)` counts
+- Paid | 1 | 1
+- Open, twice | 1 | 1
+- Disputed | 1 | 1
+- `NULL`, twice | 1 | __0__
+- (total) Result | 4 | 3
+[phone]
+table Status | Listed | Counted
+- Paid | 1 | 1
+- Open, twice | 1 | 1
+- Disputed | 1 | 1
+- `NULL`, twice | 1 | __0__
+- (total) Result | 4 | 3
+```
 
 </MultipleChoice>
 
@@ -1864,6 +2287,16 @@ Under standard SQL, which of these queries fails with an error?
   > CustomerID is grouped and Amount is summed, so the query is valid. The `WHERE` clause filters rows before grouping, as it may.
 
 Every column in a grouped query's `SELECT` list must either appear in the `GROUP BY` or sit inside an aggregate function, because the result has one row per group and each column must have one value for that row. Grouping by CustomerID gives customer 101 one row, but its invoices carry two statuses, Paid and Open, as customer 103's carry Disputed and Open, so the database cannot choose and rejects the query. (SQLite, and MySQL with `ONLY_FULL_GROUP_BY` off, would instead run it and show the status of any one of each customer's invoices, a result that looks valid but is not.) Adding Status to the `GROUP BY` would make it valid, with one row for each combination of customer and status.
+
+```drawing
+id: FIG-ISC-00216
+# One row has room for one status, and customer 101 has two
+text: A table. Invoice 5001, Status: Paid; Amount: $12,000. Invoice 5003, Status: Open; Amount: 18,000. Its one row, Status: Which one?; Amount: $30,000.
+table Customer 101 | Status | Amount
+- Invoice 5001 | Paid | $12,000
+- Invoice 5003 | Open | 18,000
+- (total) Its one row | __=yellow Which one?__ | $30,000
+```
 
 </MultipleChoice>
 
@@ -1903,6 +2336,17 @@ GROUP BY CASE WHEN CreditLimit >= 40000 THEN 'High'
 - High 2, Low 2, and NULL 1
   > This is what the query would show without an `ELSE`. Here the `ELSE` gives the row the label None.
 
-`CASE` tests each customer's limit in order. Polar Inc. (\$50,000) and Grizzly Inc. (\$60,000) are High; Panda Industries (\$30,000) and Kodiak Partners (\$20,000) are Low. Sun Bear Sporting's NULL makes both comparisons unknown, and `CASE` treats unknown as not true, so the row reaches the `ELSE` and is labeled None. The two tests look as if they cover every possible limit, yet a third band appears. The bands total 5 customers, which reconciles to the table.
+`CASE` tests each customer's limit in order. Polar Inc. (\$50,000) and Grizzly Inc. (\$60,000) are High; Panda Industries (\$30,000) and Kodiak Partners (\$20,000) are Low. Sun Bear Sporting's NULL makes both comparisons unknown, and `CASE` treats unknown as not true, so the row reaches the `ELSE` and is labeled None.
+
+```breakdown
+CASE
+WHEN CreditLimit >= 40000 | unknown for a NULL
+WHEN CreditLimit < 40000 | unknown for a NULL
+
+ELSE 'None' | what is left, NULLs included
+END
+```
+
+The two tests look as if they cover every possible limit, yet a third band appears. The bands total 5 customers, which reconciles to the table.
 
 </MultipleChoice>

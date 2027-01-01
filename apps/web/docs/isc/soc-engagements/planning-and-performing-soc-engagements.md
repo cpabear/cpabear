@@ -38,6 +38,19 @@ Bear Co. processes payroll for Grizzly Inc. on servers hosted by Kingfisher Indu
 
 Bear Co. provides payroll services and is the service organization whose system and controls are the subject of the report. Grizzly, its customer, is a user entity. Kingfisher, whose hosting controls are needed together with Bear Co.'s, is a subservice organization. Honeycomb & Hollow, which examines Bear Co.'s controls, is the service auditor. The CPA firm that audits Grizzly's financial statements and uses the SOC 1® report as audit evidence is the user auditor.
 
+```drawing
+id: FIG-ISC-00602
+# Each side of the service has an auditor of its own
+text: A table. The company, Runs the payroll: Bear Co., service organization; Uses the payroll: Grizzly, user entity. Its auditor, Runs the payroll: Honeycomb & Hollow, service auditor; Uses the payroll: Another CPA firm, user auditor.
+table | Runs the payroll | Uses the payroll
+- The company | Bear Co., // service organization | Grizzly, // user entity
+- Its auditor | Honeycomb & Hollow, // service auditor | Another CPA firm, // __user auditor__
+[phone]
+table | Runs payroll | Uses payroll
+- Company | Service organization | User entity
+- Auditor | Service auditor | __User auditor__
+```
+
 </MultipleChoice>
 
 ---
@@ -96,6 +109,16 @@ Illini Entertainment outsources its payroll processing to Bear Co. Illini Entert
   > A SOC 3® report is a short general-use report with no detailed description and no tests of controls, so it gives a user auditor too little to assess control risk.
 
 A user auditor who wants to rely on a service organization's controls needs evidence that the controls relevant to the audit operated effectively during the period under audit. A SOC 1® Type 2 report provides it: an opinion on the description, the design, and the operating effectiveness of controls over the services that affect user entities' financial reporting, for a period that overlaps the user entity's fiscal year. A Type 1 report stops at design, and SOC 2® and SOC 3® reports address the Trust Services categories rather than financial reporting. The auditor would also check that Illini Entertainment performs any complementary user entity controls the report lists.
+
+```drawing
+id: FIG-ISC-00603
+# Two tests leave one report standing
+text: Questions in order. Is it about financial reporting? If no: SOC 2 or SOC 3. Does it cover how controls ran all year? If no: SOC 1 Type 1. At the end: SOC 1 Type 2.
+stairs
+- Is it about // financial reporting? | No > SOC 2 or SOC 3
+- Does it cover how // controls ran all year? | No > SOC 1 Type 1
+- (end) SOC 1 Type 2
+```
 
 </MultipleChoice>
 
@@ -204,6 +227,19 @@ Sun Bear Co. began administering employee benefits on a new system on October 1,
 
 A Type 2 report covers operating effectiveness throughout a period, so it requires controls that have operated for that period. A new system has no such history, which is why a service organization's first report is often a Type 1: as of a date, it covers the description and whether the controls in place were suitably designed. Sun Bear's employers asked for exactly that, before January, so a Type 1 report as of November 30, Year 2, fits. Once the controls have run for a period, usually 6 to 12 months, Sun Bear can move to Type 2 reports, which user auditors need if they plan to rely on the controls.
 
+```drawing
+id: FIG-ISC-00604
+# A Type 2 report could not be ready by January
+text: A timeline. October 1: System starts. November 30: Type 1 report. January: Auditors begin. A period: The shortest usual period for a Type 2.
+timeline 0..6
+- year gray 0..3 Year 2
+- year gray 3..6 Year 3
+- 0 October 1 ;; System starts
+- 2 November 30 ;; __Type 1 report__
+- 3.7 January ;; Auditors begin
+- span gray 0..6 The shortest usual period for a Type 2
+```
+
 </MultipleChoice>
 
 ---
@@ -297,6 +333,21 @@ Polar Inc.'s customers care mainly about whether its cloud accounting platform s
 
 The Trust Services Criteria have two layers. The common criteria (CC1 through CC9) are the complete criteria for security and apply in every SOC 2® examination. The additional specific criteria apply only for the categories in scope: A1.1 to A1.3 for availability, PI1.1 to PI1.5 for processing integrity, C1.1 and C1.2 for confidentiality, and P1 through P8 for privacy. Polar's examination therefore uses the common criteria plus A1.1 to A1.3. Security cannot be left out, because the common criteria are both the security criteria and the foundation of every other category.
 
+```drawing
+id: FIG-ISC-00605
+# Security comes along with every other category
+text: Always in: Security: CC1 to CC9. Polar's choice: Availability: A1.1 to A1.3. Not in scope: PI1.1 to PI1.5; C1.1 and C1.2; P1 to P8.
+buckets
+- Always in ;; Security
+  - __CC1 to CC9__
+- Polar's choice ;; Availability
+  - A1.1 to A1.3
+- Not in scope
+  - PI1.1 to PI1.5
+  - C1.1 and C1.2
+  - P1 to P8
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00614">
@@ -313,6 +364,19 @@ In Kodiak Corp.'s SOC 2® examination covering security, the service auditor map
   > Ongoing and separate evaluations are one of COSO's monitoring principles, restated as criterion CC4.1.
 
 The common criteria have two parts. CC1 through CC5 restate COSO's 17 principles, grouped by COSO's five components: control environment (CC1), information and communication (CC2), risk assessment (CC3), monitoring activities (CC4), and control activities (CC5). CC6 through CC9 are supplemental criteria for logical and physical access (CC6), system operations (CC7), change management (CC8), and risk mitigation (CC9). Kodiak's change control maps to CC8; board oversight, the fraud risk assessment, and internal audit's separate evaluations map to criteria that restate COSO principles.
+
+```drawing
+id: FIG-ISC-00606
+# Five groups restate COSO, and four add security detail
+text: CC1 to CC5: From COSO: Audit committee oversight: CC1; Fraud risk assessment: CC3; Internal audit's work: CC4. CC6 to CC9: Supplemental: Change approval: CC8.
+buckets
+- CC1 to CC5 ;; From COSO
+  - Audit committee oversight: CC1
+  - Fraud risk assessment: CC3
+  - Internal audit's work: CC4
+- CC6 to CC9 ;; Supplemental
+  - __Change approval: CC8__
+```
 
 </MultipleChoice>
 
@@ -383,6 +447,16 @@ Bear Co.'s management asserts that, as of June 30, Year 2, the description prese
   > A SOC 3® assertion is a single statement that controls were effective throughout a period. A SOC 3® report has no detailed description presented in accordance with the description criteria.
 
 Two features identify an assertion. The wording identifies the kind of report: a SOC 1® description "fairly presents" the system and the controls achieve "control objectives," while a SOC 2® description is "presented in accordance with the description criteria" and the controls are measured against the trust services criteria. The time frame identifies the type: "as of" a date, with design only, is Type 1; "throughout the period," with operating effectiveness added, is Type 2. Bear Co.'s assertion uses the SOC 2® wording and stops at design as of June 30, Year 2.
+
+```drawing
+id: FIG-ISC-00607
+# Two clues in the wording name the engagement
+text: Questions in order. Does it name the description criteria? If no: SOC 1 or SOC 3. Does it stop at design, as of one date? If no: SOC 2 Type 2. At the end: SOC 2 Type 1.
+stairs
+- Does it name the // description criteria? | No > SOC 1 or SOC 3
+- Does it stop at design, // as of one date? | No > SOC 2 Type 2
+- (end) SOC 2 Type 1
+```
 
 </MultipleChoice>
 
@@ -538,6 +612,21 @@ In a readiness assessment against the Trust Services Criteria, Honeycomb & Hollo
 
 A firm may perform a readiness assessment for a client and later examine it, but only if the readiness work meets the AICPA Code's general requirements for nonattest services. The firm must not assume management responsibilities, such as designing, implementing, or operating controls. Management must assume all management responsibilities, designate an individual with suitable skill, knowledge, or experience to oversee the service, evaluate its adequacy and results, and accept responsibility for the results, and the firm documents that understanding. Honeycomb & Hollow can recommend a review of firewall rule changes; Kodiak's IT director decides what to adopt, and Kodiak puts it in place.
 
+```drawing
+id: FIG-ISC-00608
+# The firm may point out the gap but not close it
+text: Honeycomb & Hollow may: Compare controls with the criteria; Point out the gap; Recommend a review of changes. Kodiak must: Decide what to adopt; Put it in place; Accept responsibility for it.
+buckets
+- Honeycomb & Hollow may
+  - Compare controls with the criteria
+  - Point out the gap
+  - Recommend a review of changes
+- Kodiak must
+  - __Decide what to adopt__
+  - Put it in place
+  - Accept responsibility for it
+```
+
 </MultipleChoice>
 
 ---
@@ -622,6 +711,16 @@ Bear Co.'s SOC 1® Type 2 description states a control objective that changes to
 
 The service organization's risk assessment matters in both kinds of engagement, but it enters the evaluation differently. In SOC 1®, management must identify the risks that threaten the control objectives, and that identification is one of the criteria for suitability of design: the service auditor judges whether the controls, operating as described, would keep those risks from preventing the objectives from being achieved. In SOC 2®, the risk assessment is itself evaluated under the common criteria on risk assessment (CC3). Bear Co.'s gap therefore goes to the design of the master file controls.
 
+```drawing
+id: FIG-ISC-00609
+# Nobody asked what could go wrong
+text: A timeline. Objective: Changes to the master file are authorized. Risks: Never identified. Controls: Carried over from the prior system.
+timeline 0..2
+- 0 w=420 Objective ;; Changes to the // master file are authorized
+- 1 w=420 __Risks__ ;; Never identified
+- 2 w=420 Controls ;; Carried over from // the prior system
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00626">
@@ -670,6 +769,16 @@ Bear Co., a payroll processor, is preparing for a SOC 1® Type 2 examination of 
   > The firm's work is part of the system, but Bear Co.'s own reconciliation of every batch achieves the input objectives without relying on the firm's controls, so the firm is not a subservice organization.
 
 A vendor is a subservice organization only when both conditions are met: it performs services that are part of the system the service organization provides to user entities, and its controls are necessary, together with the service organization's, to achieve the control objectives (SOC 1®) or the service commitments and system requirements (SOC 2®). The cleaning company and the law firm fail the first condition. The data entry firm meets the first but fails the second, because Bear Co.'s own controls over its output are enough. The data center operator meets both, so Bear Co.'s description must present it by the inclusive or the carve-out method.
+
+```drawing
+id: FIG-ISC-00610
+# Two tests make a vendor a subservice organization
+text: Questions in order. Is its work part of the payroll system? If no: Cleaning company, law firm. Are its controls needed with Bear Co.'s own? If no: Data entry firm. At the end: Data center operator.
+fork
+- Is its work part of the payroll system? | No > Cleaning company, law firm
+- Are its controls needed with Bear Co.'s own? | No > Data entry firm
+- (end) Data center operator
+```
 
 </MultipleChoice>
 
@@ -772,6 +881,23 @@ Polar Inc.'s cloud host, which has its own SOC 2® report, will not allow testin
   > A subservice organization that will not take part is simply carved out. Its refusal does not stop the examination.
 
 Management chooses the inclusive or carve-out method for each subservice organization, and one report can use both. The inclusive method requires the subservice organization to cooperate: to allow its controls to be tested, to provide a written assertion and representations, and to accept the service auditor's access. Polar Ltd. agrees, so it can be included, which puts its controls in the report as Polar wants; carving it out too would be allowed but would leave them out. The cloud host will not take part, so it is carved out: the description identifies it, describes its services, and lists the CSOCs, and users look to the host's own SOC 2® report for assurance about it.
+
+```drawing
+id: FIG-ISC-00611
+# One report can use both methods
+text: A table. Lets its controls be tested, Cloud host: No; Polar Ltd.: Yes. Gives a written assertion, Cloud host: No; Polar Ltd.: Yes. Where users find its controls, Cloud host: In its own SOC 2 report; Polar Ltd.: In Polar's report. Method, Cloud host: Carve out; Polar Ltd.: Include.
+table | Cloud host | Polar Ltd.
+- Lets its controls be tested | No | Yes
+- Gives a written assertion | No | Yes
+- Where users find its controls | In its own // SOC 2 report | In Polar's // report
+- (total) Method | __Carve out__ | __Include__
+[phone]
+table | Cloud host | Polar Ltd.
+- Can be tested | No | Yes
+- Gives an assertion | No | Yes
+- Its controls are in | Its own report | Polar's report
+- (total) Method | __Carve out__ | __Include__
+```
 
 </MultipleChoice>
 
@@ -897,6 +1023,16 @@ Bear Co.'s payroll system is designed on the assumption that each employer revie
 
 Complementary user entity controls are controls that management, in designing the system, assumed user entities would perform, and that are necessary, together with the service organization's controls, to achieve the control objectives. Management identifies them and lists them in the description. The service auditor does not test them, because they operate at the user entities; each user entity must perform them, and a user auditor relying on the report must consider whether its client does.
 
+```drawing
+id: FIG-ISC-00612
+# Only the employer can catch its own wrong pay rate
+text: A timeline. Employer enters a wrong rate: Bear Co. cannot detect it. Employer reviews the register: The CUEC: not tested. Bear Co. releases the direct deposits.
+timeline 0..2
+- 0 w=420 Employer enters // a wrong rate ;; Bear Co. cannot detect it
+- 1 w=420 __Employer reviews // the register__ ;; The CUEC: not tested
+- 2 w=420 Bear Co. releases // the direct deposits
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00635">
@@ -946,6 +1082,19 @@ Polar Inc.'s SOC 2® description states that customers report outages and suspec
   > A policy shows how reports should be handled, not that they were. It supports the design of the process rather than its operation.
 
 The communication criteria (CC2.2 and CC2.3) expect the service organization to tell its personnel and external users how to report failures, incidents, concerns, and complaints, and incident response depends on those reports reaching the right people. To understand the mechanisms, the service auditor inspects the documents that tell people how to report (policies, training materials, contracts, the website), inquires of and observes the staff who receive reports, and traces a sample of reports to their resolution. Each procedure answers a different question; only tracing shows what actually happened to the reports.
+
+```drawing
+id: FIG-ISC-00613
+# Tracing follows a report all the way to its end
+text: Four steps in the life of a customer's report. The customer is told how to report, the report arrives, the right team gets it, and it is resolved. Inspecting documents shows only the first step. Tracing a sample follows reports through the other three.
+timeline 0..3
+- 0 w=340 Customers are // told how
+- 1 w=340 A report // arrives
+- 2 w=340 The right team // gets it
+- 3 w=340 It is // resolved
+- span gray 0..1 Inspecting documents
+- span green 1..3 __Tracing a sample__
+```
 
 </MultipleChoice>
 
@@ -1026,6 +1175,18 @@ Polar Inc.'s SOC 2® Type 2 examination covers calendar Year 2. On July 1, an au
 
 A Type 2 opinion covers operating effectiveness throughout the period, so testing must cover the whole period. When a control is replaced during the period, the service auditor tests the superseded control for the time it was in place, here the board's weekly approvals from January to June, as well as the new control from July to December. Polar's description must also present both, with the date of the change and how approval worked before and after it.
 
+```drawing
+id: FIG-ISC-00614
+# Two controls, and each had half of the year
+text: A timeline. January 1. July 1: The pipeline replaces the board. December 31. A period: Test the board's approvals. A period: Test the second engineer's.
+timeline 0..12
+- 0 January 1
+- 6 July 1 ;; The pipeline replaces // the board
+- 12 December 31
+- span gray 0..6 Test the board's approvals
+- span green 6..12 Test the second engineer's
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00640">
@@ -1042,6 +1203,19 @@ Bear Co.'s quarterly user access review operated without deviations in its SOC 2
   > One quarter's result says nothing about the first three quarters of Year 3. The tests must cover the whole period.
 
 A Type 2 report gives an opinion on whether controls operated effectively throughout its own period. Evidence obtained in prior examinations about the operation of controls in prior periods does not provide a basis for reducing testing in the current period, even when it is supplemented with evidence obtained during the current period. Unlike a financial statement audit, which may rely on evidence from earlier audits for some controls that have not changed, a SOC examination tests each control across its period every time. The service auditor draws its sample of Year 3 reviews from the whole year.
+
+```drawing
+id: FIG-ISC-00615
+# Only Year 3's evidence counts for Year 3
+text: A timeline. The senior's plan: fourth quarter only. A period: Clean results, but no help now. A period: Sample all of it.
+timeline 0..12
+- year gray 0..4 Year 1
+- year gray 4..8 Year 2
+- year gray 8..12 Year 3
+- 11.5 w=420 The senior's plan: // fourth quarter only
+- span gray 0..8 Clean results, but no help now
+- span green 8..12 __Sample all of it__
+```
 
 </MultipleChoice>
 
@@ -1077,6 +1251,17 @@ In Polar Inc.'s SOC 2® Type 2 examination for the year ended December 31, Year 
   > Written representations are dated as of the date of the service auditor's report, so they cover what management knows up to the day the service auditor's work ends, including events after the period.
 
 In every SOC 1® and SOC 2® engagement, the service auditor obtains written representations from management, usually in a letter. Among other things, management reaffirms its assertion, confirms that it has provided all relevant information and access, and states that it has disclosed known deviations, system incidents, and events after the period that could significantly affect its assertion. Because those representations must reach right up to the end of the service auditor's work, the letter is dated as of the date of the service auditor's report, here March 3, Year 2.
+
+```drawing
+id: FIG-ISC-00616
+# The letter has to reach the last day of the work
+text: A timeline. December 31: The period ends. February 10: Assertion delivered. February 20: Testing ends. March 3: Report and letter.
+timeline 0..3
+- 0 w=380 December 31 ;; The period ends
+- 1 w=380 February 10 ;; Assertion delivered
+- 2 w=380 February 20 ;; Testing ends
+- 3 w=380 __March 3__ ;; Report and letter
+```
 
 </MultipleChoice>
 
@@ -1149,6 +1334,18 @@ Bear Co.'s SOC 2® Type 2 report for the year ended December 31, Year 1, will be
   > The examination covers Year 1, when the new provider played no part in the system. Its controls are outside the period and the subject matter.
 
 Subsequent events occur between the end of the period and the date of the service auditor's report, and they come in two kinds. Evidence about conditions that existed during the period, such as a breach discovered in January that began in November, can change the description or the opinion. Conditions that arise after the period, such as this move, do not affect the opinion on Year 1, but if users would be misled without knowing of them, they must be disclosed. Management normally discloses such an event in its description; when it declines, the service auditor discloses the event in its report.
+
+```drawing
+id: FIG-ISC-00617
+# A move after year-end is news, not evidence about Year 1
+text: A timeline. December 31: The period ends. February 10: The payroll system moves. March 6: The report. A period: Year 1: the opinion stands. A period: Users must be told.
+timeline 0..125
+- 60 w=380 December 31 ;; The period ends
+- 101 w=380 __February 10__ ;; The payroll system moves
+- 125 w=380 March 6 ;; The report
+- span gray 0..60 Year 1: the opinion stands
+- span green 60..125 Users must be told
+```
 
 </MultipleChoice>
 
@@ -1228,6 +1425,19 @@ Bear Co. presents Kingfisher Industries, which hosts its payroll servers, by the
 
 Roles belong to an examination, not to a company. In Bear Co.'s own examination, Bear Co. is the service organization, and Kingfisher, whose controls are needed together with Bear Co.'s, is a subservice organization. In Kingfisher's examination of its hosting services, Kingfisher is the service organization and its customers, including Bear Co., are user entities. Bear Co.'s review of Kingfisher's report is also one of Bear Co.'s own controls for monitoring Kingfisher, which Bear Co.'s service auditor tests under the carve-out method.
 
+```drawing
+id: FIG-ISC-00618
+# A company's role changes with the examination
+text: A table. Bear Co.'s payroll, Bear Co. is the: Service organization; Kingfisher is the: Subservice organization. Kingfisher's hosting, Bear Co. is the: User entity; Kingfisher is the: Service organization.
+table Examination of | Bear Co. is the | Kingfisher is the
+- Bear Co.'s payroll | Service organization | Subservice organization
+- Kingfisher's hosting | __User entity__ | Service organization
+[phone]
+table Examined | Bear Co. | Kingfisher
+- Bear Co.'s payroll | Service organization | Subservice organization
+- Kingfisher's hosting | __User entity__ | Service organization
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00646">
@@ -1262,6 +1472,21 @@ Kodiak Corp. wants a report on its claims platform's controls over security and 
 
 Two steps lead to the answer. First, the intended users decide the report: SOC 1® and SOC 2® reports are restricted, while a SOC 3® report addresses the Trust Services categories for general use, so Kodiak needs a SOC 3® report. Second, the report decides the assertion: a SOC 3® report has no detailed description, so management asserts only that the controls within the system were effective throughout the period to provide reasonable assurance that its service commitments and system requirements were achieved based on the applicable Trust Services Criteria.
 
+```drawing
+id: FIG-ISC-00619
+# Without a description, one statement is left
+text: A table. The description meets its criteria, SOC 2 Type 2: Yes; SOC 3: No description. The controls were suitably designed, SOC 2 Type 2: Yes; SOC 3: Not stated. The controls were effective, SOC 2 Type 2: Yes; SOC 3: Yes.
+table Management asserts that | SOC 2 Type 2 | SOC 3
+- The description meets its criteria | Yes | No description
+- The controls were suitably designed | Yes | Not stated
+- The controls were effective | Yes | __Yes__
+[phone]
+table It asserts | SOC 2 Type 2 | SOC 3
+- Description | Yes | None given
+- Design | Yes | Not stated
+- Effective controls | Yes | __Yes__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00648">
@@ -1295,6 +1520,17 @@ Testing 40 terminations in Polar Inc.'s SOC 2® Type 2 examination of security a
   > A deviation is an instance in which a control did not operate as designed, whether or not harm followed. The exposure it created is what the service auditor weighs.
 
 Two rules apply. The service auditor investigates the nature and cause of every deviation, decides whether the control operated effectively, and reports the deviation in the results whatever it concludes. And in judging materiality in SOC 2®, qualitative factors, such as the nature of the criterion, the sensitivity of the data, and the effect on users, carry great weight beside the tolerable rate. One deviation is within the tolerable rate, but an administrator account with access to all customers' confidential data left active for 5 weeks may still be material to whether the access and confidentiality criteria were met.
+
+```drawing
+id: FIG-ISC-00620
+# One deviation is few, but it went on for 35 days
+text: Bars to compare. What the control allows: 1 day. What the administrator had: 35 days (access to every customer's confidential data). One deviation in 40 is within the 2 that the plan allowed.
+stack max=35 What the control allows
+- gray 1 1 day
+stack max=35 What the administrator had
+- green 35 35 days ;; Access to every customer's confidential data
+small One deviation in 40 is within the 2 that the plan allowed.
+```
 
 </MultipleChoice>
 
@@ -1347,6 +1583,17 @@ Bear Co.'s SOC 2® Type 2 description, which carves out Kingfisher Industries, s
 
 Under the carve-out method, the service auditor does not test the subservice organization's controls, but it does test the service organization's own controls for monitoring the subservice organization. A deviation is an instance in which a control did not operate as designed. Bear Co.'s control calls for evaluating each exception in Kingfisher's report and following up on those that affect Bear Co., and the vendor manager did neither for the two physical access exceptions. The service auditor reports the deviation in Bear Co.'s results, investigates its cause, and considers whether the related criterion, such as CC9.2 on vendor risk, was still met.
 
+```drawing
+id: FIG-ISC-00621
+# A signature with no work behind it
+text: A timeline. Kingfisher's report: Two exceptions. Evaluate each one: Not done. Follow up: Not done. Sign off: Done.
+timeline 0..3
+- 0 w=380 Kingfisher's report ;; Two exceptions
+- 1 w=380 __Evaluate each one__ ;; Not done
+- 2 w=380 __Follow up__ ;; Not done
+- 3 w=380 Sign off ;; Done
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00653">
@@ -1380,6 +1627,17 @@ Polar Inc.'s platform automatically rejects any bank feed file whose record coun
   > Testing each day treats every run as separate evidence. With effective change controls, the program behaves the same way on every run.
 
 Sample sizes for manual controls depend on how often the control operates and how many deviations the service auditor can tolerate. An automated control is different: it does what it is programmed to do every time, so if the general IT controls over changes to it operated effectively all period, a single instance can show that it worked throughout. The 9,000 files do not change that. Polar's change management controls were effective all year and the matching program was never changed, so testing one instance can be enough.
+
+```drawing
+id: FIG-ISC-00622
+# Three facts make a single test enough
+text: Questions in order. Is the check automated? If no: A sample, by how often it runs. Did change controls work all year? If no: One test is not enough. Did the program change? If yes: One test is not enough. At the end: 1 instance.
+fork
+- Is the check automated? | No > A sample, by how often it runs
+- Did change controls work all year? | No > One test is not enough
+- Did the program change? | Yes > One test is not enough
+- (end) 1 instance
+```
 
 </MultipleChoice>
 
@@ -1432,6 +1690,17 @@ Near the end of Bear Co.'s SOC 1® Type 2 examination, Bear Co.'s management sig
 
 Management's written representations are required in every SOC 1® and SOC 2® engagement. If management refuses one, the service auditor first discusses the matter with management and reconsiders management's integrity and the reliability of the other evidence, including other representations. The refusal is a scope limitation: depending on which representation is missing and what the discussion shows, it can lead to a qualified opinion, a disclaimer, or withdrawal. A refusal to confirm that all known fraud has been disclosed raises serious doubts, since the service auditor's procedures are not designed to find every instance.
 
+```drawing
+id: FIG-ISC-00623
+# A refusal starts a discussion, and the report comes last
+text: A timeline. Management strikes out the line on fraud. Discuss it: The first step. Reassess: Its integrity, and the other evidence. Decide: Qualify, disclaim, or withdraw.
+timeline 0..3
+- 0 w=380 Management strikes out // the line on fraud
+- 1 w=380 __Discuss it__ ;; The first step
+- 2 w=380 Reassess ;; Its integrity, and // the other evidence
+- 3 w=380 Decide ;; Qualify, disclaim, // or withdraw
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00658">
@@ -1448,6 +1717,16 @@ Polar Inc. commits to 99.95% monthly uptime. On January 20, Year 2, before the F
   > The outage and the failed failover occurred in Year 1, the period being reported on, so they must be dealt with in this report.
 
 October has 744 hours, so 99.95% uptime allows about 22 minutes of downtime (744 × 0.05% = 0.372 hours). A 9-hour outage is a significant failure to meet the commitment, the kind of system incident the description must disclose, and the failover misconfiguration behind it bears on whether the availability controls were suitably designed and operated effectively. Because the outage existed during the period and came to light between the period end and the report date, it is a subsequent event that provides evidence about conditions during the period: the description may need to change, and the opinion may be affected. Recording the outage as planned maintenance does not change what happened.
+
+```drawing
+id: FIG-ISC-00624
+# The outage ran to 24 times the downtime allowed
+text: Bars to compare. What 99.95% allows in October: 22 minutes. The October outage: 540 minutes (found in January, but part of Year 1).
+stack max=540 What 99.95% allows in October
+- gray 22 22 minutes
+stack max=540 The October outage
+- green 540 540 minutes ;; Found in January, but part of Year 1
+```
 
 </MultipleChoice>
 
@@ -1466,6 +1745,17 @@ Kodiak Corp.'s description for a SOC 1® Type 1 report as of June 30, Year 2, pr
 
 For a Type 1 report, subsequent events occur between the as-of date and the date of the service auditor's report. Some reveal conditions that existed at the as-of date; others are new conditions that arise afterward. Kodiak's news falls in the first group: the description presents the edit check as implemented on June 30, but it was not switched on until July 10. Management should correct the description; otherwise the opinion on the description, and on the design of the controls for the related control objective, may have to be modified.
 
+```drawing
+id: FIG-ISC-00625
+# A check that was off on June 30 was not in place
+text: A timeline. June 30: The report's date for the system. July 10: The check is switched on. July 25: The auditor learns of it. August 12: The report is dated.
+timeline 0..43
+- 0 w=330 __June 30__ ;; The report's date // for the system
+- 10 w=330 July 10 ;; The check is // switched on
+- 25 w=330 July 25 ;; The auditor // learns of it
+- 43 w=330 August 12 ;; The report // is dated
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00660">
@@ -1482,5 +1772,16 @@ In June, Year 2, the service auditor that reported on Bear Co.'s SOC 2® Type 2 
   > Waiting for questions would leave other users relying on the report. The aim is to prevent further reliance by anyone relying on it.
 
 Facts that become known after the report date and that existed at that date are subsequently discovered facts. The service auditor discusses them with management and determines whether the report would have been different had they been known; here it would have been, with a qualified opinion on operating effectiveness. The service auditor then works with management to inform users relying on the report and considers revising it. When management refuses, the service auditor takes its own steps, usually after consulting legal counsel, to keep users from continuing to rely on the report.
+
+```drawing
+id: FIG-ISC-00626
+# When the service auditor has to act alone
+text: Questions in order. Was it true at the report date, March 6? If no: The report stands. Would it have changed the report? If no: The report stands. Will management tell customers? If yes: Work with management. At the end: Act alone, with legal advice.
+fork
+- Was it true at the report date, March 6? | No > The report stands
+- Would it have changed the report? | No > The report stands
+- Will management tell customers? | Yes > Work with management
+- (end) Act alone, with legal advice
+```
 
 </MultipleChoice>

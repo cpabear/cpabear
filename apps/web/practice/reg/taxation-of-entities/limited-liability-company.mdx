@@ -48,6 +48,16 @@ Ivy is the only member of Honey Bakery LLC, a domestic LLC that has never filed 
 
 Honey Bakery becomes a partnership on July 1, when it gains a second member, with no election needed. How Jo comes in decides whether anyone is taxed. Jo paid Ivy rather than the LLC, so Ivy is treated as selling half of each LLC asset to Jo, a taxable sale, and then Ivy and Jo are treated as contributing their halves to the new partnership, tax free under §721. Ivy's gain is the \$200,000 price less her basis in the half she sold, 50% × \$250,000 = \$125,000, or \$75,000. The \$60,000 of net income is not part of the computation: the LLC's income before July 1 goes on Ivy's own return, and its income from July 1 on the partnership's Form 1065.
 
+```drawing
+id: FIG-REG-01092
+# Ivy is taxed on the half she sells
+text: A bar. The LLC's assets, worth $400,000: $125,000 (basis of the half she sells), $75,000 (her gain) and $200,000 (the half she keeps: no gain now).
+stack max=400000 The LLC's assets, worth $400,000
+- gray 125000 $125,000 ;; Basis of the half // she sells
+- green 75000 $75,000 ;; Her gain
+- (hatch) 200000 $200,000 ;; The half she keeps: no gain now
+```
+
 </MultipleChoice>
 
 ## Elections {/* #elections */}
@@ -68,6 +78,18 @@ Bear Tech LLC, a domestic LLC with three members, elected on Form 8832 to be tax
   > A classification election is not permanent. Even after an election that changes an LLC's classification, the 60-month rule only delays the next change.
 
 An LLC that changes its classification by election generally cannot change again for 60 months after the election takes effect, but an election that takes effect on the date the LLC is formed is not a change, so it does not start the 60 months. Bear Tech's Form 8832 took effect on March 1, 2025, the day it was formed, so it only chose the LLC's first classification. Bear Tech may file a new Form 8832 to be taxed as a partnership effective January 1, 2027. That election is a change, so it will be treated as a liquidation of the corporation, generally a taxable event, and it will start a 60-month period of its own.
+
+```drawing
+id: FIG-REG-01093
+# A first choice does not start the 60 months
+text: A timeline. March 1, 2025: Formed, and elects. January 1, 2027: May become a partnership. January 1, 2032: Next change. A period: C corporation. A period: The 60 months start with this change.
+timeline 2025..2032
+- 2025.17 w=340 March 1, 2025 ;; Formed, and elects
+- 2027 w=420 January 1, 2027 ;; May become a partnership
+- 2032 w=340 January 1, 2032 ;; Next change
+- span gray 2025.17..2027 C corporation
+- span green 2027..2032 The 60 months start with this change
+```
 
 </MultipleChoice>
 
@@ -90,6 +112,20 @@ Ava, Ben, and Cal, all U.S. citizens, own 50%, 30%, and 20% of Den Partners LLC,
 
 An LLC that elects S status must meet the S corporation requirements, with its members treated as shareholders. Ava, Ben, and Cal are U.S. citizens, so they are eligible shareholders. The LLC may have only one class of stock, so every member's interest must carry identical rights to distributions and liquidation proceeds. Den Partners' operating distributions follow ownership, but its liquidation proceeds follow capital accounts, which differ from ownership, and that provision can create a second class of stock. The members should amend it so that liquidation proceeds follow ownership. Ava's role as manager and the limited vote on a sale are differences in control, which are allowed, and different ownership percentages are consistent with one class of stock.
 
+```drawing
+id: FIG-REG-01094
+# Votes may differ, but rights to money may not
+text: May differ: Who manages; Who votes on a sale; Each member's percentage. Must follow ownership: Operating distributions; Liquidation proceeds.
+buckets
+- May differ
+  - Who manages
+  - Who votes on a sale
+  - Each member's percentage
+- Must follow ownership
+  - Operating distributions
+  - __=yellow Liquidation proceeds__
+```
+
 </MultipleChoice>
 
 ## Tax effect of changing classification {/* #tax-effect-of-changing-classification */}
@@ -110,6 +146,18 @@ Kodiak Holdings LLC, whose only member is Dana, an individual, has been taxed as
   > This treats the full fair market value as gain, with no basis. The corporation is taxed only on the appreciation in its assets.
 
 When an LLC taxed as a corporation elects to be disregarded, the corporation is treated as distributing all of its assets and liabilities to its single member in complete liquidation. A liquidating corporation recognizes gain as if it had sold its assets at fair market value, so Kodiak Holdings reports \$500,000 - \$320,000 = \$180,000 of gain on its final Form 1120. Dana separately recognizes gain or loss on her interest, measured against her \$200,000 basis, so the appreciation is taxed twice. Its earlier election took effect more than 60 months before, so the new election is allowed, and from January 1, 2026, the LLC's activity goes on Dana's own return.
+
+```drawing
+id: FIG-REG-01095
+# The appreciation is taxed to Kodiak, and again to Dana
+text: Bars to compare. Kodiak's assets, worth $500,000: $320,000 (Kodiak's basis) and $180,000 (gain on Form 1120). The same assets, as they reach Dana: $200,000 (Dana's basis) and Dana's own gain (once Kodiak's tax comes off).
+stack max=500000 Kodiak's assets, worth $500,000
+- gray 320000 $320,000 ;; Kodiak's basis
+- green 180000 $180,000 ;; Gain on Form 1120
+stack max=500000 The same assets, as they reach Dana
+- gray 200000 $200,000 ;; Dana's basis
+- (hatch) 300000 Dana's own gain ;; Once Kodiak's tax comes off
+```
 
 </MultipleChoice>
 
@@ -132,6 +180,24 @@ Riley and Pat plan to start a real estate venture together. They want neither of
 
 LLCs combine limited liability, which a partnership's general partners lack, with tax flexibility. An LLC protects every member from its debts, and with two members and no election it is taxed as a partnership by default, so its income and losses pass through to Riley's and Pat's returns. A general partnership passes income through but leaves both partners personally liable, a limited partnership protects only its limited partners, and a corporation protects its owners but is taxed as a C corporation unless it files Form 2553, the kind of election Riley and Pat want to avoid. The LLC also keeps the option to elect corporate or S corporation status later.
 
+```drawing
+id: FIG-REG-01096
+# Only one form meets both goals
+text: A table. General partnership, Protects both?: No; Passes through, with no election?: Yes. Limited partnership, Protects both?: Only limited partners; Passes through, with no election?: Yes. Corporation, Protects both?: Yes; Passes through, with no election?: No. LLC, Protects both?: Yes; Passes through, with no election?: Yes.
+table Form of business | Protects both? | Passes through, // with no election?
+- General partnership | No | Yes
+- Limited partnership | __=yellow Only limited partners__ | Yes
+- Corporation | Yes | No
+- (total) LLC | Yes | Yes
+[phone]
+table Form | Protects both? | No election?
+- General partnership | No | Yes
+- Limited partnership | No | Yes
+- Corporation | Yes | No
+- (total) LLC | Yes | Yes
+small The last column: income passes through without an election.
+```
+
 </MultipleChoice>
 
 ## How classification drives the analysis {/* #how-classification-drives-the-analysis */}
@@ -152,5 +218,17 @@ Kai and Lee formed Bear Lofts LLC, a domestic LLC, on January 1, 2026, each cont
   > This taxes the whole distribution, as if the LLC were a corporation paying dividends. A partnership's cash distribution is taxed only to the extent it exceeds the member's basis.
 
 Find the classification first. Bear Lofts has two members and no election, so it is a partnership, and the partnership rules for basis and distributions apply. The bank loan is nonrecourse to the members, so it is shared between them, \$15,000 each. Kai's basis is his \$20,000 contribution, plus his \$15,000 share of the loan, plus his \$5,000 share of the year's income, or \$40,000. A cash distribution is tax free up to the member's basis, so the \$30,000 distribution produces no gain and reduces Kai's basis to \$10,000. Under S corporation rules, the loan would not count, his basis would be \$25,000, and the same distribution would produce \$5,000 of gain.
+
+```drawing
+id: FIG-REG-01097
+# Kai's part of the loan keeps the cash tax free
+text: Bars to compare. Kai's basis as a partner: $40,000: $20,000 (cash he put in), $15,000 (half of the loan) and $5,000 (income). The cash he takes out: $30,000 (less than his basis).
+stack max=40000 Kai's basis as a partner: $40,000
+- gray 20000 $20,000 ;; Cash he put in
+- green 15000 $15,000 ;; Half of the loan
+- gray 5000 $5,000 ;; Income
+stack max=40000 The cash he takes out
+- dark 30000 $30,000 ;; Less than his basis
+```
 
 </MultipleChoice>

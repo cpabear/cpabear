@@ -144,6 +144,32 @@ Grizzly Industries' risk team rates the likelihood and the impact of each risk a
 
 COSO assesses a risk's severity on two dimensions, likelihood and impact, and a heat map combines them. A risk that is high on one dimension and low on the other, like the strike and the flood, falls in the monitor band, as does a risk that is medium on both. Medium likelihood with high impact is significant, so the product recall needs attention first. Only a risk that is high on both dimensions would rank as critical.
 
+```drawing
+id: FIG-BAR-00752
+# The recall sits closest to the critical corner
+text: A heat map of likelihood against impact. The strike is high in likelihood and low in impact. The staff's departure is medium in both. The flood is low in likelihood and high in impact. The recall is medium in likelihood and high in impact, next to the critical corner, which is high in both.
+svg h=392
+<text x="520" y="36" text-anchor="middle" class="ax">Low impact</text><text x="972" y="36" text-anchor="middle" class="ax">Medium</text><text x="1424" y="36" text-anchor="middle" class="ax">High impact</text>
+<text x="0" y="118" class="ax">High likelihood</text><text x="0" y="230" class="ax">Medium</text><text x="0" y="342" class="ax">Low likelihood</text>
+<rect x="300" y="56" width="440" height="100" fill="var(--track)" /><rect x="752" y="56" width="440" height="100" fill="var(--track)" /><rect x="1204" y="56" width="440" height="100" fill="var(--track)" />
+<rect x="300" y="168" width="440" height="100" fill="var(--track)" /><rect x="752" y="168" width="440" height="100" fill="var(--track)" /><rect x="1204" y="168" width="440" height="100" fill="var(--tint)" />
+<rect x="300" y="280" width="440" height="100" fill="var(--track)" /><rect x="752" y="280" width="440" height="100" fill="var(--track)" /><rect x="1204" y="280" width="440" height="100" fill="var(--track)" />
+<text x="520" y="118" text-anchor="middle">Strike</text><text x="1424" y="118" text-anchor="middle" class="ax">Critical: none</text>
+<text x="972" y="230" text-anchor="middle">Key staff</text><text x="1424" y="230" text-anchor="middle" font-weight="500">Product recall</text>
+<text x="1424" y="342" text-anchor="middle">Flood</text>
+[phone]
+svg h=440 w=760
+<text x="290" y="36" text-anchor="middle" class="ax">Low</text><text x="468" y="36" text-anchor="middle" class="ax">Medium</text><text x="664" y="36" text-anchor="middle" class="ax">High impact</text>
+<text x="0" y="122" class="ax">High</text><text x="0" y="234" class="ax">Medium</text><text x="0" y="346" class="ax">Low</text>
+<rect x="190" y="60" width="182" height="100" fill="var(--track)" /><rect x="380" y="60" width="182" height="100" fill="var(--track)" /><rect x="570" y="60" width="190" height="100" fill="var(--track)" />
+<rect x="190" y="172" width="182" height="100" fill="var(--track)" /><rect x="380" y="172" width="182" height="100" fill="var(--track)" /><rect x="570" y="172" width="190" height="100" fill="var(--tint)" />
+<rect x="190" y="284" width="182" height="100" fill="var(--track)" /><rect x="380" y="284" width="182" height="100" fill="var(--track)" /><rect x="570" y="284" width="190" height="100" fill="var(--track)" />
+<text x="281" y="122" text-anchor="middle">Strike</text><text x="665" y="122" text-anchor="middle" class="ax">Critical</text>
+<text x="471" y="234" text-anchor="middle">Staff</text><text x="665" y="234" text-anchor="middle" font-weight="500">Recall</text>
+<text x="665" y="346" text-anchor="middle">Flood</text>
+<text x="0" y="430" class="ax">Likelihood is down the side.</text>
+```
+
 </MultipleChoice>
 
 #### Prioritizing Risks {/* #prioritizing-risks */}
@@ -255,6 +281,18 @@ Polar Inc. estimates a 5% chance each year that a flood at its main warehouse wi
 
 The expected loss is likelihood × impact. Accepting the risk costs 5% × \$4,000,000 = \$200,000 a year on average. Reducing it with the barriers costs \$60,000 + 2% × \$4,000,000 = \$140,000, a saving of \$60,000, so the barriers pass the cost-benefit test. The inventory value and the risk capacity do not enter the calculation, though Polar should still check that a \$4,000,000 loss, still possible at 2%, is within its tolerance.
 
+```drawing
+id: FIG-BAR-00755
+# The barriers take away twice what they cost
+text: Bars to compare. Accepting the risk, each year: $200,000 (expected loss). With the barriers: $140,000: $60,000 (the barriers), $80,000 (expected loss) and $60,000 (saved).
+stack max=200000 Accepting the risk, each year
+- gray 200000 $200,000 ;; Expected loss
+stack max=200000 With the barriers: $140,000
+- dark 60000 $60,000 ;; The barriers
+- gray 80000 $80,000 ;; Expected loss
+- (hatch) 60000 $60,000 ;; Saved
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00336">
@@ -287,6 +325,16 @@ Under the COSO ERM framework, which response should Kodiak choose?
 | Avoid | 500,000 | 0 |
 
 COSO weighs a response's costs and benefits, but the response must also bring the residual risk within the entity's appetite and tolerance. Only the insurance and dropping the line keep any single loss at or below \$1,000,000, and the insurance is the cheaper of the two. The quality program has the lowest expected cost, but it leaves a claim three times the tolerance possible.
+
+```drawing
+id: FIG-BAR-00756
+# The tolerance comes first, and then the cost
+text: Questions in order. Could one claim still cost over $1,000,000? If yes: Out: accept, and the quality program. Is there a cheaper one left? If yes: Out: dropping the line, $500,000. At the end: The insurance, $365,000.
+fork
+- Could one claim still cost over $1,000,000? | Yes > Out: accept, and the quality program
+- Is there a cheaper one left? | Yes > Out: dropping the line, $500,000
+- (end) The insurance, $365,000
+```
 
 </MultipleChoice>
 
@@ -329,6 +377,16 @@ Applying COSO's guidance on environmental, social, and governance (ESG) risks, P
 
 The COSO and WBCSD guidance on ESG-related risks applies the same five components to ESG risks as to any other. Estimating a risk's likelihood and impact (its severity), ranking it against other risks, and choosing responses fall under Performance (principles 10-14). Defining how much water risk Polar will accept would belong to Strategy and Objective-Setting, and checking later whether the responses worked would belong to Review and Revision.
 
+```drawing
+id: FIG-BAR-00757
+# The team sizes, ranks, and answers the risk
+text: A timeline. Before: How much water risk to accept: strategy. Now: How likely, how costly, what to fund first: performance. After: Did it work? Review and revision.
+timeline 0..2
+- 0 w=440 Before ;; How much water risk to accept: strategy
+- 1 w=440 __Now__ ;; How likely, how costly, what to fund first: performance
+- 2 w=440 After ;; Did it work? Review and revision
+```
+
 </MultipleChoice>
 
 ---
@@ -359,6 +417,15 @@ Panda Industries expects to buy 100,000 barrels of crude oil next quarter. To pr
   > This treats the futures as a loss when prices rise. Panda agreed to buy at \$70, so a rise to \$80 makes the contracts worth \$10 a barrel to it.
 
 Panda buys all 100,000 barrels at the \$80 spot price, \$8,000,000. Its futures contracts let it buy 60,000 barrels at \$70 when the market is at \$80, a gain of \$10 × 60,000 = \$600,000, so its net cost is \$7,400,000. Put another way, the hedged 60,000 barrels cost \$70 each (\$4,200,000) and the unhedged 40,000 cost \$80 each (\$3,200,000). The \$68 spot price on the day Panda bought the futures does not enter the calculation: the hedge locks in the futures price, not the spot price at that time.
+
+```drawing
+id: FIG-BAR-00758
+# 60,000 barrels at $70, and the rest at $80
+text: A bar. 100,000 barrels: $7,400,000: 60,000 hedged (at $70: $4,200,000) and 40,000 not hedged (at $80: $3,200,000).
+stack max=100000 100,000 barrels: $7,400,000
+- green 60000 60,000 hedged ;; At $70: $4,200,000
+- gray 40000 40,000 not hedged ;; At $80: $3,200,000
+```
 
 </MultipleChoice>
 
@@ -424,6 +491,29 @@ Polar Inc. has \$6,000,000 of bonds outstanding that pay a fixed 7% a year. Expe
 | Net cost | 5.50% |
 
 The net cost is 5.50% × \$6,000,000 = \$330,000. Whatever SOFR does, Polar now pays SOFR plus 1.50%: the swap has turned its fixed-rate bonds into synthetic variable-rate debt. That helps while SOFR stays below 5.50% and costs Polar more than its 7% coupon if SOFR rises above that.
+
+```drawing
+id: FIG-BAR-00759
+# The swap helps for as long as SOFR stays under 5.5%
+text: Polar's interest rate by the level of SOFR. The bonds alone cost 7% at any SOFR. With the swap, Polar pays SOFR plus 1.5%, which is 5.5% when SOFR is 4% and reaches 7% when SOFR is 5.5%.
+chart h=460 left=110 x=3..7 y=4..10:2 % xt="3 3%, 4 4%, 5.5 5.5%, 7 7%"
+- line gray 3,7 7,7
+- line green 3,4.5 7,8.5
+- dot green 4,5.5 at=4.12,4.9 ;; This year: 5.5%
+- dot dark 5.5,7
+- note 3.1,7.6 ;; Bonds alone: 7%
+- note 5.55,8.9 ;; With the swap
+small Polar's interest rate, by the level of SOFR
+[phone]
+chart h=520 left=100 x=3..7 y=4..10:2 % xt="3 3%, 4 4%, 5.5 5.5%, 7 7%"
+- line gray 3,7 7,7
+- line green 3,4.5 7,8.5
+- dot green 4,5.5 at=4.25,4.8 ;; This year: 5.5%
+- dot dark 5.5,7
+- note 3.1,7.6 ;; Bonds alone
+- note 4.6,9 ;; With the swap
+small Polar's interest rate, by the level of SOFR
+```
 
 </MultipleChoice>
 
@@ -501,6 +591,19 @@ Grizzly Industries has a \$5,000,000 loan at SOFR plus 2.5%. To limit its intere
 
 With SOFR at 2.5%, the loan costs 2.5% + 2.5% = 5%, or \$250,000. The cap pays nothing, and the floor Grizzly sold requires it to pay (3.5% - 2.5%) × \$5,000,000 = \$50,000. The net cost is \$300,000, or 6%, the floor rate plus the spread. The collar keeps Grizzly's cost between 6% and 8% whatever SOFR does, with no premium, but gives up the savings from SOFR below 3.5%.
 
+```drawing
+id: FIG-BAR-00761
+# At 2.5%, SOFR is below the floor that Grizzly sold
+text: A timeline. SOFR: 2.5%: Grizzly pays the 1% gap. 3.5%: The floor. 5.5%: The cap. A period: Grizzly pays. A period: Neither pays. A period: Grizzly is paid.
+timeline 1..8
+- 2.5 ^ w=300 SOFR: 2.5% ;; Grizzly pays the 1% gap
+- 3.5 w=300 3.5% ;; The floor
+- 5.5 w=300 5.5% ;; The cap
+- span green 1..3.5 Grizzly pays
+- span gray 3.5..5.5 Neither pays
+- span gray 5.5..8 Grizzly is paid
+```
+
 </MultipleChoice>
 
 ### Currency Risk {/* #currency-risk */}
@@ -549,6 +652,16 @@ Grizzly Industries expects to receive €2,000,000 from a European customer in 9
   > This is the result of the forward contract at \$1.09. Grizzly chose the option, so the forward rate does not apply.
 
 An option to sell gives Grizzly the right, but not the obligation, to sell at \$1.08. With the spot rate at \$1.02, it exercises: €2,000,000 × \$1.08 = \$2,160,000, less the \$40,000 premium, nets \$2,120,000. In this outcome the forward contract would have done \$60,000 better. Had the euro risen above \$1.11, the option would have done better, because Grizzly could let it lapse, sell at the market rate, and keep the gain.
+
+```drawing
+id: FIG-BAR-00762
+# The option beats no hedge, and the forward beats both
+text: Columns. No hedge, at $1.02: $2,040,000. Option, after the premium: $2,120,000. Forward, at $1.09: $2,180,000.
+columns h=380 $
+- gray No hedge, // at $1.02 | 2040000
+- green Option, after // the premium | 2120000
+- gray Forward, // at $1.09 | 2180000
+```
 
 </MultipleChoice>
 
@@ -688,6 +801,20 @@ Panda Industries' SWOT analysis lists the industry's lowest production costs, a 
 
 A TOWS matrix pairs internal factors (strengths and weaknesses) with external ones (opportunities and threats). Panda's industry-low costs are a strength, and a large competitor's price cuts are a threat, so using the first to withstand the second is a strength-threat (ST) strategy. The brand, the Canadian network, and online sales are factors this strategy does not use.
 
+```drawing
+id: FIG-BAR-00765
+# Low costs meet a competitor's price cuts
+text: A table. Opportunity: online sales, Strength: low costs: SO; Weakness: small network: WO. Threat: price cuts, Strength: low costs: ST; Weakness: small network: WT.
+table | Strength: low costs | Weakness: small network
+- Opportunity: online sales | SO | WO
+- Threat: price cuts | __ST__ | WT
+[phone]
+table | Strength | Weakness
+- Opportunity | SO | WO
+- Threat | __ST__ | WT
+small Low costs are a strength, and the price cuts are a threat.
+```
+
 </MultipleChoice>
 
 ---
@@ -733,6 +860,18 @@ Polar Inc. has total assets of \$8,000,000, equity of \$5,000,000, and net incom
 
 Apply the transaction to every affected account. The repurchase removes \$1,000,000 of cash and \$1,000,000 of equity, leaving equity of \$4,000,000. It also removes the interest that cash earned: \$40,000 before tax, or \$30,000 after tax, so net income falls to \$570,000. ROE rises from 12.00% (\$600,000 ÷ \$5,000,000) to 14.25%, because the cash earned only 3% after tax, far less than the 12% return on equity. ROA rises too, from 7.5% to about 8.1% (\$570,000 ÷ \$7,000,000), because the idle cash earned less than the other assets. The cost is liquidity: Polar's current ratio falls, and it has less cash to absorb a bad quarter.
 
+```drawing
+id: FIG-BAR-00766
+# Income falls by 5%, and equity falls by 20%
+text: Bars to compare. Net income: $600,000: $570,000 and $30,000 (interest lost). Equity: $5,000,000: $4,000,000 and $1,000,000 (paid out).
+stack max=100 Net income: $600,000
+- green 95 $570,000
+- (hatch) 5 $30,000 ;; Interest lost
+stack max=100 Equity: $5,000,000
+- green 80 $4,000,000
+- (hatch) 20 $1,000,000 ;; Paid out
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00347">
@@ -749,6 +888,23 @@ Grizzly Industries has current assets of \$2,400,000, current liabilities of \$1
   > Current assets become \$2,800,000 (\$2,400,000 + \$1,000,000 - \$600,000) and current liabilities \$600,000 (\$1,200,000 - \$600,000): \$2,800,000 ÷ \$600,000 = 4.67.
 
 Apply the transaction to every affected account. The notes add \$1,000,000 of cash and \$1,000,000 of long-term debt, and paying suppliers removes \$600,000 of cash and \$600,000 of accounts payable. Current assets are then \$2,800,000 and current liabilities \$600,000, so the current ratio rises from 2.00 to 4.67, and working capital rises by the \$1,000,000 borrowed long term, to \$2,200,000. The added liquidity has a price: total liabilities rise to \$3,400,000, so debt-to-equity rises from 0.75 to 0.85, and the \$70,000 of annual interest, \$52,500 after tax, lowers net income.
+
+```drawing
+id: FIG-BAR-00767
+# Assets go up, and what is due soon is cut in half
+text: Columns. Current assets: $2,400,000 (Before), $2,800,000 (After). Current liabilities: $1,200,000 (Before), $600,000 (After). The current ratio goes from 2.00 to 4.67.
+columns h=380 $
+- (legend) gray Before
+- (legend) green After
+- Current assets | 2400000 | 2800000
+- Current liabilities | 1200000 | 600000
+small The current ratio goes from 2.00 to 4.67.
+[phone]
+table Current | Before | After
+- Assets | $2,400,000 | $2,800,000
+- Liabilities | $1,200,000 | $600,000
+- (total) Ratio | 2.00 | __4.67__
+```
 
 </MultipleChoice>
 
@@ -881,6 +1037,16 @@ Kodiak Partners produces crude oil and expects to sell 40,000 barrels next quart
 
 A producer that fears falling prices hedges by selling futures, the reverse of a buyer's hedge against rising prices. Kodiak sells 40,000 barrels at the \$65 spot price for \$2,600,000. Its futures let it sell at \$72 when the market is at \$65, a gain of \$7 × 40,000 = \$280,000, so it nets \$2,880,000, or \$72 a barrel. Had prices risen instead, the loss on the futures would have offset the higher sales price, leaving the same \$72.
 
+```drawing
+id: FIG-BAR-00771
+# The futures make up what the market takes away
+text: A bar. What Kodiak gets for each barrel: $72: $65 (from the market) and $7 (from the futures). On 40,000 barrels, that is $2,880,000.
+stack max=72 What Kodiak gets for each barrel: $72
+- gray 65 $65 ;; From the market
+- green 7 $7 ;; From the futures
+small On 40,000 barrels, that is $2,880,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00353">
@@ -897,6 +1063,17 @@ Bear Co. owes a European supplier €1,000,000, payable in 90 days. To protect a
   > This exercises the option at \$1.10 and adds the premium. Bear has the right, not the obligation, to buy at \$1.10, and the market rate is lower.
 
 An option to buy sets a ceiling on what Bear pays while keeping the benefit if the euro falls. With the euro at \$1.06, buying at the market is cheaper than exercising at \$1.10, so Bear lets the option lapse: €1,000,000 × \$1.06 = \$1,060,000, plus the \$20,000 premium (€1,000,000 × \$0.02), is \$1,080,000. The forward would have cost \$1,110,000. Had the euro ended above \$1.09, the forward would have been cheaper, and the most the option can cost is \$1,120,000.
+
+```drawing
+id: FIG-BAR-00772
+# At $1.06, the market is cheaper than the option
+text: A timeline. Now: $1.06: $1.08 with the premium. $1.10: The option's price. A period: Let the option lapse. A period: Use the option.
+timeline 1.02..1.16
+- 1.06 ^ w=340 __Now: $1.06__ ;; $1.08 with the premium
+- 1.1 w=340 $1.10 ;; The option's price
+- span green 1.02..1.1 Let the option lapse
+- span gray 1.1..1.16 Use the option
+```
 
 </MultipleChoice>
 
@@ -915,6 +1092,16 @@ A government subsidy will sharply raise demand for electric snowmobiles, which P
 
 SWOT sorts factors as internal or external and favorable or unfavorable; a subsidy that raises demand is external and favorable, so it is an opportunity. COSO's five responses include pursue, accepting more risk to achieve better performance, which describes a large, quick investment in a new market judged to be within appetite. A TOWS analysis would go on to ask which of Polar's strengths it can bring to the opportunity.
 
+```drawing
+id: FIG-BAR-00773
+# Outside, favorable, and worth more risk
+text: Questions in order. Does the subsidy come from inside Polar? If yes: A strength or a weakness. Does it hurt Polar? If yes: A threat. At the end: An opportunity, which Polar pursues.
+fork
+- Does the subsidy come from inside Polar? | Yes > A strength or a weakness
+- Does it hurt Polar? | Yes > A threat
+- (end) An opportunity, which Polar pursues
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00355">
@@ -931,5 +1118,18 @@ Grizzly Industries has current assets of \$6,000,000, current liabilities of \$4
   > Current assets rise to \$8,000,000 and current liabilities to \$6,000,000, so working capital stays at \$2,000,000 and the current ratio falls from 1.50 to 1.33.
 
 Apply the transaction to every affected account. The draw adds \$2,000,000 of cash and \$2,000,000 of current liabilities, so working capital stays at \$2,000,000 while the current ratio falls from 1.50 to 1.33. The ratio looks weaker, yet the cash reserve is what lowers Grizzly's liquidity risk: a credit facility is one of the main defenses against being unable to meet obligations as they come due. The draw also adds interest cost and raises Grizzly's debt-to-equity ratio.
+
+```drawing
+id: FIG-BAR-00774
+# The same $2,000,000 cushion, over a larger debt
+text: Bars to compare. Before: current assets of $6,000,000: $4,000,000 (current liabilities) and $2,000,000 (working capital). After: current assets of $8,000,000: $6,000,000 (current liabilities) and $2,000,000 (working capital). The current ratio goes from 1.50 to 1.33.
+stack max=8000000 Before: current assets of $6,000,000
+- gray 4000000 $4,000,000 ;; Current liabilities
+- green 2000000 $2,000,000 ;; Working capital
+stack max=8000000 After: current assets of $8,000,000
+- gray 6000000 $6,000,000 ;; Current liabilities
+- green 2000000 $2,000,000 ;; Working capital
+small The current ratio goes from 1.50 to 1.33.
+```
 
 </MultipleChoice>

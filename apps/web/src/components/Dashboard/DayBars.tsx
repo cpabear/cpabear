@@ -1,7 +1,6 @@
-import React, { useState, type KeyboardEvent, type PointerEvent } from "react";
-import { type AdminUsage } from "@cpabear/core/account/protocol";
-import { plural, styles } from "./shared";
-import { Bone, rowsOf } from "./Skeletons";
+import React, { useState, type KeyboardEvent, type PointerEvent, type ReactNode } from "react";
+import { styles } from "./shared";
+import { Bone, rowsOf, TabBones } from "./Skeletons";
 
 /** "Dec 24", for a UTC date such as 2026-12-24. */
 export const formatDay = (day: string): string =>
@@ -19,24 +18,52 @@ function niceMax(max: number): number {
   return [1, 2, 4, 5, 8, 10].map((n) => n * unit).find((n) => n >= max)!;
 }
 
+export type DayBar = {
+  /** A UTC date, such as 2026-12-24. */
+  day: string;
+  count: number;
+  /** The count in words, such as "12 questions". */
+  label: string;
+  /** What else to say about the day, such as "9 suggested, 3 custom". */
+  note?: string;
+  /** The day's row of the table, after its date. */
+  cells: number[];
+};
+
 /**
- * The questions asked each day, as bars. Pointing at a day, or moving to it
- * with the arrow keys, shows its numbers over the chart, and the same numbers
- * are in a table under it.
+ * A count for each day, as bars, oldest first. Pointing at a day, or moving to
+ * it with the arrow keys, shows its numbers over the chart, and the same
+ * numbers are in a table under it.
  */
-export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): React.JSX.Element {
+export default function DayBars({
+  title,
+  tabs,
+  days,
+  most,
+  columns,
+}: {
+  title: string;
+  /** What to count, when there is a choice. */
+  tabs: ReactNode;
+  days: DayBar[];
+  /** The largest count that the scale has to hold, when it is not one of
+   *  `days`. */
+  most?: number;
+  /** The table's columns, after the day. */
+  columns: string[];
+}): React.JSX.Element {
   const [picked, setPicked] = useState<number | null>(null);
-  const top = niceMax(Math.max(...daily.map((day) => day.questions)));
-  const at = picked === null ? null : Math.min(picked, daily.length - 1);
-  const day = at === null ? null : daily[at];
+  const top = niceMax(most ?? Math.max(...days.map((day) => day.count)));
+  const at = picked === null ? null : Math.min(picked, days.length - 1);
+  const day = at === null ? null : days[at];
 
   const point = (event: PointerEvent<HTMLDivElement>) => {
     const box = event.currentTarget.getBoundingClientRect();
     const share = (event.clientX - box.left) / box.width;
-    setPicked(Math.max(0, Math.min(daily.length - 1, Math.floor(share * daily.length))));
+    setPicked(Math.max(0, Math.min(days.length - 1, Math.floor(share * days.length))));
   };
   const move = (event: KeyboardEvent) => {
-    const last = daily.length - 1;
+    const last = days.length - 1;
     const from = at ?? last;
     const next = {
       ArrowLeft: Math.max(0, from - 1),
@@ -51,35 +78,36 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
 
   return (
     <figure className={styles.chart}>
-      <figcaption className={styles.sectionTitle}>Questions each day</figcaption>
+      <figcaption className={styles.sectionTitle}>{title}</figcaption>
+      {tabs}
       <div className={styles.chartFrame}>
         <span className={styles.chartTop}>{top.toLocaleString()}</span>
         <div
           className={styles.chartBars}
           role="slider"
           tabIndex={0}
-          aria-label="Questions each day"
+          aria-label={title}
           aria-valuemin={0}
-          aria-valuemax={daily.length - 1}
-          aria-valuenow={at ?? daily.length - 1}
+          aria-valuemax={days.length - 1}
+          aria-valuenow={at ?? days.length - 1}
           aria-valuetext={
             day
-              ? `${formatDay(day.day)}: ${plural(day.questions, "question")} from ${plural(day.readers, "reader")}`
+              ? `${formatDay(day.day)}: ${[day.label, day.note].filter(Boolean).join(", ")}`
               : undefined
           }
           onPointerMove={point}
           onPointerDown={point}
           onPointerLeave={() => setPicked(null)}
-          onFocus={() => setPicked((before) => before ?? daily.length - 1)}
+          onFocus={() => setPicked((before) => before ?? days.length - 1)}
           onBlur={() => setPicked(null)}
           onKeyDown={move}
         >
-          {daily.map(({ day: key, questions }, i) => (
-            <span key={key} className={styles.chartDay} data-on={i === at ? "" : undefined}>
+          {days.map((each, i) => (
+            <span key={each.day} className={styles.chartDay} data-on={i === at ? "" : undefined}>
               <span
                 className={styles.chartBar}
-                style={{ height: `${(questions / top) * 100}%` }}
-                data-none={questions === 0 ? "" : undefined}
+                style={{ height: `${(each.count / top) * 100}%` }}
+                data-none={each.count === 0 ? "" : undefined}
               />
             </span>
           ))}
@@ -87,20 +115,21 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
             <span
               className={styles.chartTip}
               style={{
-                left: `clamp(4.5rem, ${((at! + 0.5) / daily.length) * 100}%, calc(100% - 4.5rem))`,
+                left: `clamp(6rem, ${((at! + 0.5) / days.length) * 100}%, calc(100% - 6rem))`,
               }}
               aria-hidden
             >
-              <strong>{plural(day.questions, "question")}</strong>
+              <strong>{day.label}</strong>
               <span>
-                {formatDay(day.day)}, {plural(day.readers, "reader")}
+                {formatDay(day.day)}
+                {day.note ? `: ${day.note}` : null}
               </span>
             </span>
           ) : null}
         </div>
         <span className={styles.chartEnds}>
-          <span>{formatDay(daily[0].day)}</span>
-          <span>{formatDay(daily.at(-1)!.day)}</span>
+          <span>{formatDay(days[0].day)}</span>
+          <span>{formatDay(days.at(-1)!.day)}</span>
         </span>
       </div>
       <details className={styles.chartTable}>
@@ -110,20 +139,22 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
             <thead>
               <tr>
                 <th scope="col">Day</th>
-                <th scope="col" className={styles.alignRight}>
-                  Questions
-                </th>
-                <th scope="col" className={styles.alignRight}>
-                  Readers
-                </th>
+                {columns.map((label) => (
+                  <th key={label} scope="col" className={styles.alignRight}>
+                    {label}
+                  </th>
+                ))}
               </tr>
             </thead>
             <tbody>
-              {[...daily].reverse().map((row) => (
+              {[...days].reverse().map((row) => (
                 <tr key={row.day}>
                   <td>{formatDay(row.day)}</td>
-                  <td className={styles.alignRight}>{row.questions.toLocaleString()}</td>
-                  <td className={styles.alignRight}>{row.readers.toLocaleString()}</td>
+                  {row.cells.map((count, i) => (
+                    <td key={i} className={styles.alignRight}>
+                      {count.toLocaleString()}
+                    </td>
+                  ))}
                 </tr>
               ))}
             </tbody>
@@ -135,10 +166,18 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
 }
 
 /** The chart while its numbers load: its frame, with gray bars. */
-export function ChartBones(): React.JSX.Element {
+export function ChartBones({
+  title,
+  tabs,
+}: {
+  title: string;
+  /** The widths of its tabs. */
+  tabs: string[];
+}): React.JSX.Element {
   return (
     <div className={styles.chart}>
-      <div className={styles.sectionTitle}>Questions each day</div>
+      <div className={styles.sectionTitle}>{title}</div>
+      <TabBones widths={tabs} />
       <div className={styles.chartFrame}>
         <span className={styles.chartTop}>
           <Bone width="1.5rem" />

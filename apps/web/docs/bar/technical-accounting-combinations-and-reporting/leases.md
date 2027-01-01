@@ -119,6 +119,23 @@ Which lease should Bear classify as a direct financing lease?
 
 A lessor first applies the five sales-type criteria, in which the present value test counts only the lease payments and any residual guaranteed by the lessee. If none is met, the lease is direct financing when the payments plus any residual guaranteed by the lessee or an unrelated third party are substantially all of fair value and collection is probable. Lease 1 meets the lease-term test and Lease 3 the present value test, so both are sales-type. Lease 4 fails every sales-type test but passes the direct financing test through the insurer's guarantee. Lease 2 passes neither test and is an operating lease.
 
+```drawing
+id: FIG-BAR-01402
+# The insurer's 20% counts only in the second test
+text: A table. Lease 1, Sales-type tests: 90% of its life; So it is: Sales-type. Lease 2, Sales-type tests: 75% of value; Direct financing test: 75%; So it is: Operating. Lease 3, Sales-type tests: 95% of value; So it is: Sales-type. Lease 4, Sales-type tests: 75% of value; Direct financing test: 95%; So it is: Direct financing.
+table | Sales-type tests | Direct financing test | So it is
+- Lease 1 | 90% of its life | | Sales-type
+- Lease 2 | 75% of value | 75% | Operating
+- Lease 3 | 95% of value | | Sales-type
+- Lease 4 | 75% of value | __95%__ | Direct financing
+[phone]
+table Lease | First test | Second | Type
+- 1 | 90% of life | | Sales
+- 2 | 75% | 75% | Operating
+- 3 | 95% | | Sales
+- 4 | 75% | __95%__ | Direct
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00734">
@@ -142,6 +159,18 @@ How should Panda and Kodiak classify the lease, respectively?
   > This has Panda discount at the 8% implicit rate. A lessee uses the implicit rate only when it is readily determinable; otherwise it uses its incremental borrowing rate, which here gives 93% of fair value.
 
 Both parties apply the same five criteria, but each discounts at its own rate. Panda cannot readily determine the implicit rate, so it uses its 6% incremental borrowing rate: \$110,000 × 4.212364 = \$463,360, or 93% of the \$500,000 fair value, which is substantially all, so Panda has a finance lease. Kodiak uses the 8% implicit rate: \$110,000 × 3.992710 = \$439,198, or 88%. The lease term is only half the economic life and no other criterion is met, so the lease is not sales-type for Kodiak, and with no residual value guarantee, the direct financing test gives the same 88%. Kodiak has an operating lease.
+
+```drawing
+id: FIG-BAR-01403
+# The lower rate puts the same payments over the line
+text: Bars to compare. Panda, at its own 6%: $463,360 (93% of fair value: a finance lease) and 90%. Kodiak, at the implicit 8%: $439,198 (88% of fair value: an operating lease).
+stack max=500000 Panda, at its own 6%
+- green 463360 $463,360 ;; 93% of fair value: a finance lease
+- (mark) 450000 90%
+stack max=500000 Kodiak, at the implicit 8%
+- gray 439198 $439,198 ;; 88% of fair value: an operating lease
+- (mark) 450000
+```
 
 </MultipleChoice>
 
@@ -177,6 +206,18 @@ On January 1, Year 1, Grizzly Inc. leases a nonspecialized machine with a 12-yea
 
 An intermediate lessor classifies a sublease by reference to the underlying asset, not its right-of-use asset. Four years is 4 ÷ 10 = 40% of the machine's remaining economic life, and the payments are worth 30% of its fair value, so no sales-type criterion is met, and with no residual value guarantee the direct financing test fails too. The sublease is an operating lease: Grizzly keeps its right-of-use asset and lease liability from the head lease and recognizes sublease income straight-line.
 
+```drawing
+id: FIG-BAR-01404
+# Small beside the machine, large beside Grizzly's right to it
+text: Bars to compare. Against the machine: 30% of fair value (operating) and 90%. Against the right-of-use asset: 96%: not the test.
+stack max=100 Against the machine
+- green 30 30% of fair value ;; Operating
+- (mark) 90 90%
+stack max=100 Against the right-of-use asset
+- gray 96 96%: not the test
+- (mark) 90
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00736">
@@ -193,6 +234,21 @@ On January 1, Year 1, Bear Co. leases equipment with a 10-year economic life fro
   > This counts the same right of use twice. The right of use Bear has passed to Sloth is now represented by the net investment, so the right-of-use asset is derecognized.
 
 The sublease is classified by reference to the equipment: seven years is 7 ÷ 9 = 78% of its remaining economic life, a major part of it, so the sublease is a sales-type lease. When a sublease is sales-type or direct financing, the intermediate lessor derecognizes the right-of-use asset from the head lease and recognizes a net investment in the sublease. Because Polar has not released Bear, Bear keeps accounting for its lease liability as before.
+
+```drawing
+id: FIG-BAR-01405
+# Bear still owes Polar, whatever the sublease is
+text: A table. Right-of-use asset, Sales-type sublease: Taken off; Operating sublease: Kept. Net investment in the sublease, Sales-type sublease: Put on; Operating sublease: None. Lease liability to Polar, Sales-type sublease: Kept; Operating sublease: Kept.
+table Bear's books | Sales-type sublease | Operating sublease
+- Right-of-use asset | __Taken off__ | Kept
+- Net investment in the sublease | __Put on__ | None
+- Lease liability to Polar | Kept | Kept
+[phone]
+table Sublease | Sales-type | Operating
+- Right-of-use asset | __Taken off__ | Kept
+- Net investment | __Put on__ | None
+- Liability to Polar | Kept | Kept
+```
 
 </MultipleChoice>
 
@@ -237,6 +293,17 @@ What amount should Panda report as sales revenue from the lease at commencement?
   > This is fair value, which includes the \$10,000 of expected residual value that no one guarantees. Revenue is the lease receivable when it is lower than fair value, so the unguaranteed residual is excluded.
 
 The lease receivable is the present value of the lease payments, including the residual value guaranteed by the lessee: \$138,604 + \$15,842 = \$154,446. The unguaranteed residual asset is the present value of the remaining \$10,000 of expected residual value, \$10,000 × 0.792094 = \$7,921, so the net investment is \$162,367, equal to fair value. Revenue is fair value or, if lower, the lease receivable, so it is \$154,446. Cost of goods sold is \$120,000 - \$7,921 = \$112,079, and the selling profit is \$42,367, which equals fair value less cost.
+
+```drawing
+id: FIG-BAR-01406
+# Only the guaranteed part of the residual counts as sold
+text: A bar. Fair value: $162,367: $138,604 (payments) and $15,842 (guaranteed). Revenue is $154,446. The last $7,921 is the residual that no one guarantees.
+stack max=162367 Fair value: $162,367
+- gray 138604 $138,604 ;; Payments
+- green 15842 $15,842 ;; Guaranteed
+- (hatch) 7921
+small Revenue is $154,446. The last $7,921 is the residual that no one guarantees.
+```
 
 </MultipleChoice>
 
@@ -335,6 +402,19 @@ On January 1, Year 1, Grizzly Inc. leases equipment to Sloth Security under a sa
   > This is Year 1 interest, 6% of the original \$200,000. The Year 1 payment reduced the net investment, so Year 2 interest is earned on a smaller balance.
 
 After commencement, the lessor earns interest on the net investment with the effective interest method. Year 1 interest is \$200,000 × 6% = \$12,000, so the \$47,479 payment reduces the net investment by \$35,479, to \$164,521. Year 2 interest is \$164,521 × 6% = \$9,871, and the Year 2 payment reduces the balance by another \$37,608. The \$160,000 cost affected only the selling profit recognized at commencement.
+
+```drawing
+id: FIG-BAR-01407
+# Each payment leaves less to earn interest on
+text: Columns. Year 1: $12,000. Year 2: $9,871. Year 3: $7,615. Year 4: $5,223. Year 5: $2,688. Interest at 6% on the net investment at the start of each year.
+columns h=360 $
+- gray Year 1 | 12000
+- green Year 2 | 9871
+- gray Year 3 | 7615
+- gray Year 4 | 5223
+- gray Year 5 | 2688
+small Interest at 6% on the net investment at the start of each year
+```
 
 </MultipleChoice>
 
@@ -556,6 +636,16 @@ What amount should Bear report as interest income from the lease for Year 1?
 
 The present value of the payments alone is \$14,000 × 3.723248 = \$52,125, about 89% of fair value, so no sales-type criterion is met (the insurer's guarantee does not count there, and the lease term is 40% of the economic life). Adding the guaranteed residual, \$8,000 × 0.822702 = \$6,582, brings the total to \$58,707, all of fair value, and collection is probable, so the lease is direct financing. With cost equal to fair value, there is no profit to defer, and the net investment is \$58,707. The first payment reduces it to \$44,707 at once, so Year 1 interest is \$44,707 × 5% = \$2,235.
 
+```drawing
+id: FIG-BAR-01408
+# The first payment comes before any interest
+text: A timeline. A period: 5% on $44,707: $2,235 of interest. January 1, Year 1: $58,707, less $14,000 paid that day. December 31, Year 1: The next payment is due a day later.
+timeline 0..10
+- span green 0..10 5% on $44,707: $2,235 of interest
+- 0 w=560 January 1, Year 1 ;; $58,707, less $14,000 paid that day
+- 10 w=560 December 31, Year 1 ;; The next payment is due a day later
+```
+
 </MultipleChoice>
 
 ---
@@ -580,6 +670,15 @@ Polar Inc. leases a warehouse to Panda Industries for three years under an opera
   > This is straight-line income, \$135,000 over three years, which would apply if collection were probable. Because it is not, lease income cannot exceed the \$30,000 of payments collected.
 
 In an operating lease, the lessor normally recognizes lease income straight-line over the lease term, here \$135,000 ÷ 3 = \$45,000 a year. When collection of the payments is not probable, lease income is limited to the lesser of that straight-line amount and the lease payments collected, so Polar recognizes \$30,000 for Year 1. The refundable deposit is a liability, and the \$12,000 of depreciation is a separate expense: Polar still keeps and depreciates the warehouse.
+
+```drawing
+id: FIG-BAR-01409
+# In doubt, income stops at the cash collected
+text: Columns. Straight-line, a third of $135,000: $45,000. Collected in Year 1: $30,000.
+columns h=340 $
+- gray Straight-line, // a third of $135,000 | 45000
+- green Collected // in Year 1 | 30000
+```
 
 </MultipleChoice>
 
@@ -615,6 +714,23 @@ On January 1, Year 1, Polar Inc. leases a building to Sloth Security for five ye
   > This leaves out depreciation. In an operating lease, the lessor keeps the building on its balance sheet and keeps depreciating it, \$16,000 a year.
 
 In an operating lease, the lessor keeps and depreciates the asset and recognizes lease income straight-line over the lease term, even when the payments are uneven. Total payments of 4 × \$50,000 = \$200,000 spread over five years give \$40,000 a year, so Polar recognizes \$40,000 of lease income in Year 1 although it receives no cash, recording a receivable for the accrued rent. Depreciation is \$480,000 ÷ 30 = \$16,000, and the \$5,000 commission is expensed over the five-year term at \$1,000 a year: \$40,000 - \$16,000 - \$1,000 = \$23,000.
+
+```drawing
+id: FIG-BAR-01410
+# A year without rent still earns income
+text: A running total: Level income, $200,000 ÷ 5, $40,000; depreciation, minus $16,000; commission, $5,000 ÷ 5, minus $1,000; Year 1, $23,000.
+bridge h=340 $
+- (start) Level income, // $200,000 ÷ 5 | 40000
+- Depreciation | -16000
+- Commission, // $5,000 ÷ 5 | -1000
+- (total) Year 1 | 23000
+[phone]
+table | Amount
+- Level income, $200,000 ÷ 5 | $40,000
+- Depreciation | (16,000)
+- Commission, $5,000 ÷ 5 | (1,000)
+- (total) Year 1 | $23,000
+```
 
 </MultipleChoice>
 
@@ -717,6 +833,17 @@ On January 1, Year 1, Grizzly Inc. sells equipment with a carrying amount of \$3
 
 A sale and leaseback is a sale only if the buyer-lessor obtains control of the asset under ASC 606. A finance leaseback prevents that, and so does a repurchase option, unless the exercise price is the asset's fair value at the time of exercise and substantially similar assets are readily available in the market. Grizzly's option meets both conditions, and the leaseback is an operating lease, so the transfer is a sale. Grizzly derecognizes the equipment, recognizes the full \$150,000 gain, and records a right-of-use asset and a lease liability of \$90,000 for the leaseback.
 
+```drawing
+id: FIG-BAR-01411
+# A repurchase option has to pass two tests
+text: Questions in order. Is the leaseback a finance lease? If yes: Not a sale. Is the option price the fair value at that time? If no: Not a sale. Is similar equipment readily available? If no: Not a sale. At the end: A sale, with a $150,000 gain.
+fork
+- Is the leaseback a finance lease? | Yes > Not a sale
+- Is the option price the fair value at that time? | No > Not a sale
+- Is similar equipment readily available? | No > Not a sale
+- (end) A sale, with a $150,000 gain
+```
+
 </MultipleChoice>
 
 ### When the Transfer Is a Sale {/* #when-the-transfer-is-a-sale */}
@@ -813,6 +940,18 @@ Cr. Financial Liability[l] 100,000
 Cr. Gain on Sale of Warehouse[g] 300,000
 ```
 
+```drawing
+id: FIG-BAR-01412
+# What Kodiak paid over fair value is a loan
+text: Bars to compare. Fair value: $1,000,000: $700,000 (carrying amount) and $300,000 (gain). The price: $1,100,000: $1,000,000 (for the warehouse) and $100,000 (loan).
+stack max=1100000 Fair value: $1,000,000
+- gray 700000 $700,000 ;; Carrying amount
+- green 300000 $300,000 ;; Gain
+stack max=1100000 The price: $1,100,000
+- gray 1000000 $1,000,000 ;; For the warehouse
+- dark 100000 $100,000 ;; Loan
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00751">
@@ -885,6 +1024,18 @@ Dr. Cash[a] 3,000,000
 Cr. Financial Liability[l] 3,000,000
 ```
 
+```drawing
+id: FIG-BAR-01413
+# Crossing one of the two lines is enough
+text: Bars to compare. The term against the life left: 83%: a finance lease, so no sale and 75%. The payments against fair value: 85%: not enough alone and 90%.
+stack max=100 The term against the life left
+- green 83 83%: a finance lease, so no sale
+- (mark) 75 75%
+stack max=100 The payments against fair value
+- gray 85 85%: not enough alone
+- (mark) 90 90%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00753">
@@ -901,6 +1052,18 @@ On January 1, Year 1, Panda Industries sells its office building to Kodiak Partn
   > This expenses the whole payment and adds depreciation. In a failed sale, part of each payment repays the financial liability; only \$120,000 of the first payment is interest.
 
 The leaseback covers the building's entire remaining economic life, so it is a finance lease, and the transfer fails as a sale: control has not passed to Kodiak. Panda keeps the building on its books, keeps depreciating it, and records the \$2,000,000 as a financial liability. Its payments are split between interest and repayment, like payments on a loan: the first payment covers \$120,000 of interest and repays \$54,369. Total Year 1 expense is \$120,000 + \$75,000 = \$195,000.
+
+```drawing
+id: FIG-BAR-01414
+# Interest is an expense, but repaying the loan is not
+text: Bars to compare. Expense of Year 1: $195,000: $120,000 (interest, 6% of $2,000,000) and $75,000 (depreciation). The payment: $174,369: $120,000 (interest) and $54,369 (repays the loan).
+stack max=195000 Expense of Year 1: $195,000
+- green 120000 $120,000 ;; Interest, 6% of $2,000,000
+- gray 75000 $75,000 ;; Depreciation
+stack max=195000 The payment: $174,369
+- green 120000 $120,000 ;; Interest
+- dark 54369 $54,369 ;; Repays the loan
+```
 
 </MultipleChoice>
 
@@ -1011,6 +1174,17 @@ Panda Industries signs a three-year contract with Grizzly Inc. for the use of de
   > Panda gets only part of the truck's capacity, so it does not obtain substantially all of the truck's economic benefits and does not control its use.
 
 A contract contains a lease if it conveys the right to control the use of an identified asset for a period of time. A supplier's substantive right to substitute another asset means there is no identified asset, and even with an identified asset, the customer must have the right to obtain substantially all of its economic benefits and the right to direct its use. Only the exclusive use of a specified truck, with Panda deciding where it goes, meets all of these conditions.
+
+```drawing
+id: FIG-BAR-01415
+# Having trucks to use is not the same as leasing one
+text: Questions in order. Is it one set truck that Grizzly cannot swap? If no: No lease. Does Panda get nearly all of its use? If no: No lease. Does Panda decide how it is used? If no: No lease. At the end: The contract has a lease.
+fork
+- Is it one set truck that Grizzly cannot swap? | No > No lease
+- Does Panda get nearly all of its use? | No > No lease
+- Does Panda decide how it is used? | No > No lease
+- (end) The contract has a lease
+```
 
 </MultipleChoice>
 
@@ -1147,6 +1321,19 @@ On January 1, Year 1, Panda Industries leases a store for five years, with an op
 
 Reasonably certain is a high threshold based on economic incentives: contract-based, asset-based, market-based, and entity-based factors. Fixtures with a 15-year life that cannot be moved will still have ten years of value when the renewal option can be exercised, and Panda would give that up by leaving, so they point toward renewal. A market-rent option creates no incentive, and intent or a mixed record of past renewals does not establish one.
 
+```drawing
+id: FIG-BAR-01416
+# Leaving at Year 5 throws away ten years of fixtures
+text: A timeline. A period: First five years. A period: The fixtures still have value. Installed. Option to renew. Renewal ends. Worn out.
+timeline 0..15
+- span gray 0..5 First five years
+- span green 5..15 The fixtures still have value
+- 0 Installed
+- 5 __Option to renew__
+- 10 w=300 Renewal ends
+- 15 Worn out
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00761">
@@ -1170,6 +1357,18 @@ What amount should Bear report as its lease liability at commencement?
   > This measures the lease over the full six years. Because Bear is reasonably certain to terminate, the lease term ends after Year 4.
 
 Because Bear is reasonably certain to terminate, the lease term is the four years before the termination date, and the \$12,000 penalty is a lease payment. The liability is \$45,000 × 3.465106 = \$155,930 plus \$12,000 × 0.792094 = \$9,505, or \$165,435, discounted at the incremental borrowing rate because the implicit rate is not readily determinable.
+
+```drawing
+id: FIG-BAR-01417
+# The lease ends when Bear expects to leave
+text: A timeline. A period: Four payments of $45,000. A period: Not in the lease term. January 1, Year 1. End of Year 4: The $12,000 penalty counts too. End of Year 6.
+timeline 0..6
+- span green 0..4 Four payments of $45,000
+- span gray 4..6 Not in the lease term
+- 0 January 1, Year 1
+- 4 w=420 End of Year 4 ;; The __$12,000 penalty__ counts too
+- 6 End of Year 6
+```
 
 </MultipleChoice>
 
@@ -1209,6 +1408,19 @@ What amounts should Kodiak report as its lease receivable and Sloth report as it
   > This has Sloth include the full guarantee in its liability. A lessee's lease payments include only the amount probable of being owed under a residual value guarantee, here \$10,000.
 
 The present value of the payments is \$40,000 × 3.992710 = \$159,708 for both parties. Kodiak's lease receivable also includes the full guaranteed residual, \$25,000 × 0.680583 = \$17,015, for \$176,723. Sloth expects the equipment to fall \$10,000 short of the guarantee, so its lease payments include only that amount: \$10,000 × 0.680583 = \$6,806, for a liability of \$166,514.
+
+```drawing
+id: FIG-BAR-01418
+# One guarantee, counted in full by only one side
+text: Bars to compare. Kodiak's lease receivable: $176,723: $159,708 (payments) and $17,015 (all $25,000). Sloth's lease liability: $166,514: $159,708 (payments) and $6,806. Sloth counts only the $10,000 it expects to owe. Amounts are present values.
+stack max=176723 Kodiak's lease receivable: $176,723
+- gray 159708 $159,708 ;; Payments
+- green 17015 $17,015 ;; All $25,000
+stack max=176723 Sloth's lease liability: $166,514
+- gray 159708 $159,708 ;; Payments
+- green 6806 $6,806
+small Sloth counts only the $10,000 it expects to owe. Amounts are present values.
+```
 
 </MultipleChoice>
 
@@ -1252,6 +1464,18 @@ What amount of selling profit (loss) should Grizzly recognize at commencement?
 
 The purchase option that Sloth is reasonably certain to exercise meets one of the five sales-type criteria, so the lease is sales-type even though the term is only 30% of the economic life and the payments alone are 76% of fair value. The exercise price is a lease payment, so the lease receivable is \$40,000 × 2.673012 = \$106,920 plus \$40,000 × 0.839619 = \$33,585, or \$140,505, equal to fair value. No residual is expected to return to Grizzly, so there is no unguaranteed residual asset, and the selling profit is \$140,505 - \$110,000 = \$30,505.
 
+```drawing
+id: FIG-BAR-01419
+# The option price is part of what Grizzly sells for
+text: Bars to compare. Revenue: $140,505: $106,920 (three payments) and $33,585 (option price). What the equipment cost: $110,000 and $30,505 (profit).
+stack max=140505 Revenue: $140,505
+- gray 106920 $106,920 ;; Three payments
+- green 33585 $33,585 ;; Option price
+stack max=140505 What the equipment cost
+- gray 110000 $110,000
+- (hatch) 30505 $30,505 ;; Profit
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00764">
@@ -1268,6 +1492,18 @@ On January 1, Year 1, Grizzly Inc., a dealer, leases a machine to Sloth Security
   > A lease that meets a sales-type criterion, here a term equal to the whole economic life, is never a direct financing lease. The selling loss rule makes it operating instead.
 
 The lease term equals the machine's economic life, so the lease would be sales-type. But the hourly charges depend on usage, not on an index or rate, so they are not lease payments: the lease receivable would be only \$150,000, below fair value, and revenue of \$150,000 less cost of goods sold of \$180,000 would be a \$30,000 selling loss. A lessor classifies such a lease as an operating lease. Grizzly keeps and depreciates the machine, recognizes the fixed rent straight-line, and recognizes the hourly charges as income when the machine is used.
+
+```drawing
+id: FIG-BAR-01420
+# Without the hourly charges, the lease would show a loss
+text: Bars to compare. Fair value: $200,000: $150,000 (fixed rent: a lease payment) and $50,000 (hourly: not one). Carrying amount: $180,000: $150,000 (covered) and $30,000 (the loss).
+stack max=200000 Fair value: $200,000
+- gray 150000 $150,000 ;; Fixed rent: a lease payment
+- (hatch) 50000 $50,000 ;; Hourly: not one
+stack max=200000 Carrying amount: $180,000
+- gray 150000 $150,000 ;; Covered
+- green 30000 $30,000 ;; The loss
+```
 
 </MultipleChoice>
 
@@ -1351,6 +1587,26 @@ On January 1, Year 1, Kodiak Corp. leases a warehouse to Panda Industries for fo
 
 In an operating lease, the lessor recognizes lease income straight-line over the lease term even when the payments rise: \$460,000 ÷ 4 = \$115,000 a year. Through Year 2, Kodiak has recognized \$230,000 of income and received \$210,000, so it reports a \$20,000 receivable for the accrued rent, which reverses as the larger payments in Years 3 and 4 come in. The commission is deferred and expensed over the term, and depreciation is a separate expense; neither affects the receivable.
 
+```drawing
+id: FIG-BAR-01421
+# Two years of income ahead of the cash
+text: Columns. Year 1: $100,000 (Cash), $115,000 (Income). Year 2: $110,000 (Cash), $115,000 (Income). Year 3: $120,000 (Cash), $115,000 (Income). Year 4: $130,000 (Cash), $115,000 (Income).
+columns h=380 $
+- (legend) gray Cash
+- (legend) green Income
+- Year 1 | 100000 | 115000
+- Year 2 | 110000 | 115000
+- Year 3 | 120000 | 115000
+- Year 4 | 130000 | 115000
+[phone]
+table | Cash | Income
+- Year 1 | $100,000 | $115,000
+- Year 2 | 110,000 | 115,000
+- Year 3 | 120,000 | 115,000
+- Year 4 | 130,000 | 115,000
+small After Year 2, income is $20,000 ahead.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00769">
@@ -1408,5 +1664,17 @@ What amount should Grizzly report as its lease liability at commencement?
   > This treats the whole \$36,000 as a lease payment, which is right only if Grizzly elects to combine lease and nonlease components. Without the election, the maintenance is separated out.
 
 Without the practical expedient, Grizzly separates the lease component from the maintenance and allocates the \$36,000 between them on a relative standalone price basis: \$36,000 × \$30,000 ÷ (\$30,000 + \$10,000) = \$27,000 to the lease and \$9,000 to maintenance. The lease liability is the present value of the lease component at the incremental borrowing rate: \$27,000 × 2.577097 = \$69,582. The \$9,000 for maintenance is expensed as the service is received.
+
+```drawing
+id: FIG-BAR-01422
+# The maintenance takes a quarter of every payment
+text: Bars to compare. Standalone prices: $40,000: $30,000 (forklift: 75%) and $10,000 (maintenance: 25%). What Grizzly pays: $36,000: $27,000 (the lease) and $9,000 (maintenance).
+stack max=40000 Standalone prices: $40,000
+- green 30000 $30,000 ;; Forklift: 75%
+- gray 10000 $10,000 ;; Maintenance: 25%
+stack max=40000 What Grizzly pays: $36,000
+- green 27000 $27,000 ;; The lease
+- gray 9000 $9,000 ;; Maintenance
+```
 
 </MultipleChoice>

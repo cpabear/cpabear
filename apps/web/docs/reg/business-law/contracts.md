@@ -102,6 +102,19 @@ On March 1, Polar Co. sends Kodiak Inc. a signed offer to sell it land for \$300
 
 An offeror may generally revoke an offer at any time before acceptance, even after promising to keep it open, unless the offeree paid for that promise (an option contract) or the UCC's merchant firm offer rule applies. Kodiak paid nothing for Polar's promise, and a sale of land is governed by the common law, not the UCC. Polar's revocation took effect when Kodiak received it by phone on March 10, so the offer was gone when Kodiak mailed its acceptance on March 15, and no contract was formed.
 
+```drawing
+id: FIG-REG-00510
+# The offer was gone before Kodiak said yes
+text: A timeline. March 1: The offer. March 10: Polar revokes by phone. March 15: Kodiak mails a yes. March 31: A free promise, not binding. A period: The offer is open. A period: Nothing left to accept.
+timeline 0..31
+- 1 w=300 March 1 ;; The offer
+- 10 w=340 March 10 ;; Polar revokes by phone
+- 17 w=340 March 15 ;; Kodiak mails a yes
+- 29.5 w=300 March 31 ;; A free promise, not binding
+- span gray 1..10 The offer is open
+- span green 10..29.5 Nothing left to accept
+```
+
 </MultipleChoice>
 
 ### Acceptance {/* #acceptance */}
@@ -142,6 +155,20 @@ Polar Co. mailed Kodiak Inc. an offer to provide consulting services for \$50,00
   > A contract was formed, but earlier. Acceptances are the one communication effective on dispatch rather than on receipt.
 
 This is a contract for services, so the common law applies. An acceptance sent by an authorized means is effective when it is dispatched; offers, revocations, rejections, and counteroffers are effective only when received. Polar's offer came by mail, so mail was an authorized means of acceptance. When Kodiak mailed its acceptance on June 6, the revocation had not yet reached it, so a contract was formed on June 6.
+
+```drawing
+id: FIG-REG-00511
+# The acceptance counts a day before the revocation does
+text: A table. Polar's revocation, Mailed: June 5; Arrives: June 7; Counts from: June 7. Kodiak's acceptance, Mailed: June 6; Arrives: June 9; Counts from: June 6.
+table The letter | Mailed | Arrives | Counts from
+- Polar's revocation | June 5 | June 7 | June 7
+- Kodiak's acceptance | June 6 | June 9 | __June 6__
+[phone]
+table The letter | Mailed | Arrives
+- Revocation | June 5 | __June 7__
+- Acceptance | __June 6__ | June 9
+small Each letter counts from the date highlighted.
+```
 
 </MultipleChoice>
 
@@ -220,6 +247,23 @@ Bear Co. owes Polar Co. \$12,000 for repair services, due June 1. Polar agrees i
 
 A creditor's promise to accept less than a liquidated debt is unenforceable unless the debtor gives something new, because paying part of what one already owes is a preexisting duty. Paying early and giving property instead of cash are new consideration. A good-faith dispute makes the debt unliquidated, and settling it is supported by consideration. Only when Bear, which does not dispute the debt, pays \$9,000 in cash on the due date may Polar recover the remaining \$3,000.
 
+```drawing
+id: FIG-REG-00513
+# Less is enough only when Bear gives something new
+text: A table. $9,000, after an honest dispute, What is new: An end to the dispute; Still owed: $0. $11,000 on May 1, What is new: A month earlier; Still owed: 0. A truck worth $9,000, What is new: Property, not cash; Still owed: 0. $9,000 in cash on June 1, What is new: Nothing; Still owed: $3,000.
+table What Bear gives for the $12,000 | What is new | Still owed
+- $9,000, after an honest dispute | An end to the dispute | $0
+- $11,000 on May 1 | A month earlier | 0
+- A truck worth $9,000 | Property, not cash | 0
+- $9,000 in cash on June 1 | __Nothing__ | $3,000
+[phone]
+table Bear gives | What is new | Owes
+- $9,000, disputed | An end to it | $0
+- $11,000, early | The date | 0
+- A $9,000 truck | The truck | 0
+- $9,000, June 1 | __Nothing__ | $3,000
+```
+
 </MultipleChoice>
 
 ### Capacity and Legality {/* #capacity-and-legality */}
@@ -287,6 +331,23 @@ As part of selling a small-town bakery and its goodwill to Grizzly Inc., Cub Bak
 
 A covenant not to compete is enforceable only if it is ancillary to a legitimate transaction, such as the sale of a business or an employment contract, and reasonable in duration and geographic area. Cub's owner made the promise as part of selling the bakery and its goodwill, and 5 miles for 3 years is reasonable for a small-town bakery, so it is enforceable. Dee sold nothing to Grizzly; her promise is a bare restraint of trade, made only to remove a competitor, and it also has no time limit, so it is not enforceable.
 
+```drawing
+id: FIG-REG-00516
+# One promise comes with a bakery, and one comes alone
+text: A table. Part of a sale?, Cub's owner: Yes, of the bakery; Dee: No. Where, Cub's owner: Within 5 miles; Dee: The whole county. How long, Cub's owner: 3 years; Dee: Forever. Enforceable?, Cub's owner: Yes; Dee: No.
+table | Cub's owner | Dee
+- Part of a sale? | Yes, of the bakery | __No__
+- Where | Within 5 miles | The whole county
+- How long | 3 years | Forever
+- (total) Enforceable? | Yes | No
+[phone]
+table | Cub's owner | Dee
+- Part of a sale? | Yes | __No__
+- Where | 5 miles | The county
+- How long | 3 years | Forever
+- (total) Binding? | Yes | No
+```
+
 </MultipleChoice>
 
 ---
@@ -319,6 +380,23 @@ Bear Co. receives bids of \$410,000, \$425,000, and \$440,000 to replace its war
   > A bid about a third of the size of three others signals an obvious error. A party that knows or should know of the other side's mistake cannot hold it to the mistaken terms.
 
 A unilateral mistake, made by only one party, generally does not let that party avoid a contract. The exception applies when the other party knew or should have known of the mistake. Cub's \$141,000 bid was roughly a third of the other three, all between \$410,000 and \$440,000, so Bear should have realized it was an error, and its quick acceptance tried to take advantage of it. Cub may avoid the contract.
+
+```drawing
+id: FIG-REG-00517
+# Bear could see that Cub's bid had to be wrong
+text: Columns. Cub's bid: $141,000. Second bid: $410,000. Third bid: $425,000. Fourth bid: $440,000.
+columns h=340 $
+- Cub's bid | 141000
+- Second bid | 410000
+- Third bid | 425000
+- Fourth bid | 440000
+[phone]
+table Bids for the roof | Amount
+- Cub Roofing | __$141,000__
+- The second bid | 410,000
+- The third bid | 425,000
+- The fourth bid | 440,000
+```
 
 </MultipleChoice>
 
@@ -418,6 +496,16 @@ Cub Mills is weaving custom fabric for which Bear Co. has prepaid \$80,000. Cub'
 
 The surety category of the Statute of Frauds covers a promise to pay the debt of another, but only when the promisor acts mainly to help the debtor. When the promisor's main purpose is its own economic benefit, the promise is enforceable even if oral. Bear promised to pay Cub's bill so that Cub could finish the fabric Bear had paid \$80,000 for, so its main purpose was its own advantage. Kodiak's resuming shipments was consideration for the promise, and Kodiak may enforce it.
 
+```drawing
+id: FIG-REG-00520
+# Bear promised $30,000 to save its own $80,000
+text: Bars to compare. What Bear had prepaid for its fabric: $80,000 (Bear's own benefit, so no writing is needed). What it promised to pay for Cub: $30,000.
+stack max=80000 What Bear had prepaid for its fabric
+- green 80000 __$80,000__ ;; Bear's own benefit, so no writing is needed
+stack max=80000 What it promised to pay for Cub
+- gray 30000 $30,000
+```
+
 </MultipleChoice>
 
 ### Electronic Signatures and the E-SIGN Act {/* #electronic-signatures-and-the-e-sign-act */}
@@ -498,6 +586,17 @@ Bear Co. and Cub Construction sign a written contract, stated to be their comple
   > A contract for services falls under the Statute of Frauds only if it cannot be performed within one year. This job takes three months.
 
 When the parties sign a writing that they intend as their complete and final agreement, the parol evidence rule bars evidence of earlier agreements that contradict it or add to it. The rule asks when the promise was made and what it is for, not whether it was really made, so Cub's admission does not help Bear. The promise of free blinds came a week before the signing and adds a term, and nothing suggests fraud, an ambiguous term, or another exception. Bear cannot enforce it as part of the contract.
+
+```drawing
+id: FIG-REG-00522
+# Everybody agrees it was said, and it still stays out
+text: Questions in order. Is the contract complete and final? If no: The promise may come in. Did the promise come after the signing? If yes: The promise may come in. Does it show fraud or explain a term? If yes: The promise may come in. At the end: The free blinds stay out.
+fork
+- Is the contract complete and final? | No > The promise may come in
+- Did the promise come after the signing? | Yes > The promise may come in
+- Does it show fraud or explain a term? | Yes > The promise may come in
+- (end) The free blinds stay out
+```
 
 </MultipleChoice>
 
@@ -632,6 +731,19 @@ On May 1, Morgan hires Cub Paving to pave the driveway of a friend, Lee, as a gi
 
 Under the rule that most states follow, an intended beneficiary's rights vest when the beneficiary, before hearing of a change, materially changes its position in reliance on the promise, sues to enforce it, or agrees to it at the request of one of the parties. Hearing of the promise is not enough. Lee did none of these things by May 10, when Morgan and Cub canceled the contract and said so. The gate came too late, so Lee has no claim.
 
+```drawing
+id: FIG-REG-00526
+# The gate came two days too late
+text: A timeline. May 1: The contract. May 3: Lee hears of it. May 10: Morgan and Cub cancel. May 12: Lee buys a gate. A period: They can still cancel. A period: No rights left.
+timeline 0..13
+- 1 w=260 May 1 ;; The contract
+- 4 w=260 May 3 ;; Lee hears of it
+- 9 w=320 May 10 ;; Morgan and Cub cancel
+- 12 w=260 May 12 ;; Lee buys a gate
+- span gray 1..9 They can still cancel
+- span green 9..13 No rights left
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01350">
@@ -669,6 +781,16 @@ Cub Painting, hired to paint the interior of Polar Co.'s offices for \$20,000, d
   > A delegate's qualifications matter to whether a duty can be delegated, not to whether the delegating party is released. Cub stays liable for Grizzly's defective work.
 
 A delegation transfers contract duties to a third party. Painting offices requires no special personal skill, and the contract does not prohibit delegation, so Cub could delegate the job to Grizzly. Delegating, however, does not end Cub's own obligation. The delegating party stays liable if the delegate fails to perform, unless all parties agree to a novation that releases it. Polar only let Grizzly do the work, so Cub is liable to Polar for the \$5,000 cost of fixing it.
+
+```drawing
+id: FIG-REG-00528
+# Handing over the job does not hand over the blame
+text: Questions in order. May Cub pass the painting to Grizzly? If no: Cub has to do it. Did Polar agree to release Cub? If yes: Only Grizzly is liable. At the end: Cub still owes Polar $5,000.
+fork
+- May Cub pass the painting to Grizzly? | No > Cub has to do it
+- Did Polar agree to release Cub? | Yes > Only Grizzly is liable
+- (end) Cub still owes Polar $5,000
+```
 
 </MultipleChoice>
 
@@ -710,6 +832,19 @@ Grizzly Inc. owes Panda Industries \$40,000 for consulting services. On March 1,
   > This measures from the date of the assignment rather than the date of notice. Grizzly had not heard of the assignment when it paid on March 5, so that payment counts.
 
 An assignment needs no consent from the obligor, but until the obligor receives notice of it, the obligor may pay the assignor and be discharged. Grizzly's \$15,000 payment on March 5 came before Kodiak's March 10 notice, so it discharged that much of the debt, and Kodiak can collect the \$15,000 only from Panda, which holds it for Kodiak. Grizzly's \$25,000 payment on March 20 came after notice, so it did not discharge Grizzly, which still owes Kodiak \$25,000 (Panda holds that payment for Kodiak too, but Kodiak need not look to Panda for it). The \$36,000 Kodiak paid for the assignment does not limit what it may collect.
+
+```drawing
+id: FIG-REG-00529
+# After the notice, paying Panda no longer counts
+text: A timeline. March 1: The assignment. March 5: $15,000 to Panda. March 10: Kodiak's notice. March 20: $25,000 to Panda. A period: Counts as payment. A period: Does not count.
+timeline 0..21
+- 1 w=300 March 1 ;; The assignment
+- 5.5 w=300 March 5 ;; $15,000 to Panda
+- 10 w=300 March 10 ;; Kodiak's notice
+- 18.5 w=300 March 20 ;; $25,000 to Panda
+- span gray 1..10 Counts as payment
+- span green 10..21 Does not count
+```
 
 </MultipleChoice>
 
@@ -765,6 +900,17 @@ Polar Co. owes Cub Roofing \$15,000 for a new roof. Cub assigns its right to be 
 
 An assignee stands in the assignor's shoes, so Polar may raise the bad work against the bank, even though it found the problem after the notice. The claim comes from the same contract as the debt. But such a claim only reduces what the obligor owes the assignee. It wipes out the \$15,000, so Polar owes the bank nothing. It does not make the bank pay the other \$18,000 - \$15,000 = \$3,000, which Polar may claim from Cub. Polar may recover \$0 from the bank.
 
+```drawing
+id: FIG-REG-00530
+# Bad work cancels the debt, but the bank pays nothing back
+text: Bars to compare. What Polar owes the bank: $15,000: $15,000. What the repair costs Polar: $18,000: $15,000 (cancels the debt to the bank) and $3,000 (from Cub only).
+stack max=18000 What Polar owes the bank: $15,000
+- gray 15000 $15,000
+stack max=18000 What the repair costs Polar: $18,000
+- green 15000 $15,000 ;; Cancels the debt to the bank
+- dark 3000 $3,000 ;; From Cub only
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01352">
@@ -781,6 +927,17 @@ Bear Co. owes Cub Painting \$12,000. Grizzly Finance, a stranger to Bear, writes
   > An obligor may ask for reasonable proof of the assignment. Until the assignee provides it, a payment to the assignor discharges the debt.
 
 Once an obligor has notice of an assignment, it generally has to pay the assignee, and a payment to the assignor does not count. But a letter from a stranger may be a fraud, so the obligor may ask for reasonable proof of the assignment, and until the assignee provides it, the obligor may go on paying the assignor. Bear asked at once, waited three weeks without an answer, and paid Cub. That payment discharged its debt, and Grizzly must collect the \$12,000 from Cub. If Bear had ignored the letter instead of asking for proof, it would have had to pay twice.
+
+```drawing
+id: FIG-REG-00531
+# Asking for proof is what protects Bear
+text: Questions in order. Has Bear heard of the assignment? If no: Paying Cub counts. Did Bear ask for proof? If no: Paying Cub does not count. Did Grizzly send any? If yes: Paying Cub does not count. At the end: Paying Cub counts.
+fork
+- Has Bear heard of the assignment? | No > Paying Cub counts
+- Did Bear ask for proof? | No > Paying Cub does not count
+- Did Grizzly send any? | Yes > Paying Cub does not count
+- (end) Paying Cub counts
+```
 
 </MultipleChoice>
 
@@ -902,6 +1059,23 @@ Bear Co. hires Cub Construction to build an office building for \$400,000 and ma
 
 Under common law, a party that has substantially performed in good faith has met its obligation and may recover the contract price, minus damages for minor defects. The wrong carpet is a small, good-faith deviation in a completed building, so Cub substantially performed. It recovers the \$100,000 still unpaid, less the \$12,000 cost of replacing the carpet, or \$88,000. Cub's \$350,000 cost does not affect the amount; it only shows Cub's profit on the job.
 
+```drawing
+id: FIG-REG-00535
+# A small mistake takes a small bite out of the price
+text: A running total: Contract price, $400,000; already paid, minus $300,000; to replace the carpet, minus $12,000; Cub recovers, $88,000.
+bridge h=360 $
+- (start) Contract // price | 400000
+- Already // paid | -300000
+- To replace // the carpet | -12000
+- (total) Cub recovers | 88000
+[phone]
+table | Amount
+- Contract price | $400,000
+- Already paid | (300,000)
+- To replace the carpet | (12,000)
+- (total) Cub recovers | $88,000
+```
+
 </MultipleChoice>
 
 ### Ways a Contract Is Discharged {/* #ways-a-contract-is-discharged */}
@@ -951,6 +1125,17 @@ Polar Co. owes Kodiak Inc. \$10,000 for consulting services, and the debt is due
   > Kodiak agreed to accept the van, not \$8,000 in cash, and only if Polar delivered it. After Polar's breach, Kodiak may sue for the full original debt.
 
 An accord and satisfaction discharges a contract only when both parts are complete. The accord, Kodiak's agreement to take the van instead of \$10,000, suspended Polar's original obligation. The satisfaction, delivering the van by May 1, never occurred. Because Polar breached the accord, Kodiak may choose to sue on the original \$10,000 debt or to enforce the accord.
+
+```drawing
+id: FIG-REG-00536
+# The old debt was only waiting for the van
+text: A timeline. The agreement: A van for the $10,000. May 1: No van. A period: The debt is suspended. A period: Kodiak may sue on either one.
+timeline 0..10
+- 1 w=320 The agreement ;; A van for the $10,000
+- 5.5 w=300 May 1 ;; No van
+- span gray 1..5.5 The debt is suspended
+- span green 5.5..10 Kodiak may sue on either one
+```
 
 </MultipleChoice>
 
@@ -1011,6 +1196,20 @@ Before starting work, Cub Roofing repudiates its contract to replace Panda Indus
 
 Compensatory damages put Panda where it would have been if Cub had performed, which is the extra cost of getting the same roof: \$68,000 - \$60,000 = \$8,000. Panda had a duty to mitigate, so the additional \$7,000 it paid by choosing the higher bid without a reason is not recoverable. The \$10,000 of lost rent is a consequential loss that Cub could not have foreseen when the contract was made, so it is not recoverable either.
 
+```drawing
+id: FIG-REG-00537
+# Cub pays for the same roof, not for Panda's choice
+text: Bars to compare. The cheaper new bid: $68,000: $60,000 (Cub's price) and $8,000 (damages). The bid Panda chose: $75,000: $60,000 (Cub's price), $8,000 and $7,000 (avoidable). The $10,000 of rent is out too: Cub had no reason to know of it.
+stack max=75000 The cheaper new bid: $68,000
+- gray 60000 $60,000 ;; Cub's price
+- green 8000 __$8,000__ ;; Damages
+stack max=75000 The bid Panda chose: $75,000
+- gray 60000 $60,000 ;; Cub's price
+- green 8000 $8,000
+- (hatch) 7000 $7,000 ;; Avoidable
+small The $10,000 of rent is out too: Cub had no reason to know of it.
+```
+
 </MultipleChoice>
 
 ---
@@ -1051,6 +1250,17 @@ Polar Co. writes to Cub Painting: "We will pay you \$6,000 if you repaint our wa
 
 Polar's offer asks for an act, the finished painting, rather than a promise, so it is an offer for a unilateral contract, which is formed only when Cub finishes. An offeror may generally revoke an offer before acceptance, but once the offeree of a unilateral contract starts the requested performance, the offeror must give it a reasonable time to finish. Cub had painted half the warehouse when the revocation arrived, so Polar cannot revoke now, and if Cub finishes by June 30, Polar owes \$6,000.
 
+```drawing
+id: FIG-REG-00538
+# Once Cub starts, it gets its time to finish
+text: A timeline. June 10: Cub starts. June 15: Half done: Polar's revocation fails. June 30: The deadline. A period: The offer has to stay open.
+timeline 8..32
+- 10 w=320 June 10 ;; Cub starts
+- 15 w=340 June 15 ;; Half done: Polar's // revocation fails
+- 30 w=300 June 30 ;; The deadline
+- span green 10..30 The offer has to stay open
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00138">
@@ -1068,6 +1278,21 @@ On May 1, Kodiak Inc. offers by letter to provide snow removal for Bear Co.'s pa
 
 Snow removal is a service, so the common law applies. Under the mirror image rule, an acceptance must match the offer exactly, so Bear's "acceptance" at a lower price was a counteroffer, which ended Kodiak's offer. Kodiak never accepted the counteroffer. Bear's May 8 letter could not revive the terminated offer; at most it was a new offer, which Kodiak declined. No contract was formed.
 
+```drawing
+id: FIG-REG-00539
+# Saying "we accept" is not always an acceptance
+text: A table. May 1, From: Kodiak; Price: $18,000; What it is: An offer. May 4, From: Bear; Price: 16,000; What it is: A counteroffer, which ends it. May 8, From: Bear; Price: 18,000; What it is: A new offer, not accepted.
+table Date | From | Price | What it is
+- May 1 | Kodiak | $18,000 | An offer
+- May 4 | Bear | 16,000 | __A counteroffer__, which ends it
+- May 8 | Bear | 18,000 | A new offer, not accepted
+[phone]
+table Letter | Price | What it is
+- May 1 | $18,000 | Offer
+- May 4 | 16,000 | __Counteroffer__
+- May 8 | 18,000 | New offer
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00139">
@@ -1084,6 +1309,21 @@ Polar Co.'s president, honestly relying on an invoice that Polar had no reason t
   > Knowledge of falsity separates fraud from innocent misrepresentation, but both make a contract voidable. Bear may still rescind.
 
 A misstatement of a material fact made without knowledge that it is false is an innocent misrepresentation. It makes the contract voidable by the party who relied on it, so Bear may rescind, returning the building and recovering its \$900,000. Damages are available for fraud in the inducement, which requires a knowing misrepresentation intended to induce reliance. Polar's president did not know the statement was false, so Bear cannot recover the \$60,000 cost of a new roof as damages.
+
+```drawing
+id: FIG-REG-00540
+# An honest mistake undoes the sale, and does no more
+text: A table. Knew it was false?, Innocent, as here: No; Fraud: Yes. Bear may cancel the sale?, Innocent, as here: Yes; Fraud: Yes. Bear may claim $60,000?, Innocent, as here: No; Fraud: Yes.
+table | Innocent, as here | Fraud
+- Knew it was false? | __No__ | Yes
+- Bear may cancel the sale? | Yes | Yes
+- Bear may claim $60,000? | No | Yes
+[phone]
+table | As here | Fraud
+- Knew it was false? | __No__ | Yes
+- May cancel? | Yes | Yes
+- Damages? | No | Yes
+```
 
 </MultipleChoice>
 
@@ -1135,5 +1375,17 @@ Bear Co. hires Cub Construction to build a store by October 1 for \$500,000. The
   > This enforces the clause. A liquidated damages amount that is unreasonably large compared with the expected harm is a penalty and is not enforced.
 
 A liquidated damages clause is enforceable only if actual damages were hard to estimate and the amount is reasonable; an excessive amount is void as a penalty. Both parties expected delay to cost Bear about \$1,000 a day, so \$10,000 a day is a penalty. Bear is left with compensatory damages, which put it where it would have been had Cub performed on time: the \$12,000 of lost profits and extra rent it proved.
+
+```drawing
+id: FIG-REG-00543
+# Ten times the expected loss is a penalty
+text: Bars to compare. What the clause asks for 10 days: $100,000 (void). What both expected for 10 days: $10,000. What the delay really cost: $12,000 (Bear recovers this).
+stack max=100000 What the clause asks for 10 days
+- (hatch) 100000 $100,000 ;; Void
+stack max=100000 What both expected for 10 days
+- gray 10000 $10,000
+stack max=100000 What the delay really cost
+- green 12000 __$12,000__ ;; Bear recovers this
+```
 
 </MultipleChoice>

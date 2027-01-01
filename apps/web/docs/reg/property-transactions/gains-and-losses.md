@@ -51,6 +51,27 @@ Polar Co. sells land it held for investment. The buyer pays \$150,000 in cash, t
 
 The amount realized is everything Polar receives, less its selling expenses: \$150,000 of cash, equipment at its \$40,000 fair market value, and the \$100,000 mortgage the buyer assumed, less the \$15,000 commission, for \$275,000. Subtracting Polar's \$180,000 adjusted basis gives a realized gain of \$95,000. The buyer's basis in the equipment matters only to the buyer.
 
+```drawing
+id: FIG-REG-00305
+# What Polar receives, less what it gives up
+text: A running total: Cash, $150,000; equipment, at value, plus $40,000; mortgage it sheds, plus $100,000; commission, minus $15,000; basis in the land, minus $180,000; gain, $95,000.
+bridge h=400 $
+- (start) Cash | 150000
+- Equipment, // at value | +40000
+- Mortgage // it sheds | +100000
+- Commission | -15000
+- Basis in // the land | -180000
+- (total) Gain | 95000
+[phone]
+table | Amount
+- Cash | $150,000
+- Equipment, at value | 40,000
+- Mortgage it sheds | 100,000
+- Commission | (15,000)
+- Basis in the land | (180,000)
+- (total) Gain | $95,000
+```
+
 </MultipleChoice>
 
 ---
@@ -102,6 +123,25 @@ What is the total gain from the sale of capital assets?
 
 Every asset is a capital asset unless the tax law excludes it. The Polar stock is an investment and the painting is personal-use property, so both are capital assets: \$6,000 + \$3,000 = \$9,000. The delivery truck is depreciable property used in a trade or business (Section 1231 business property, whose disposition and recapture rules are tested in TCP), and the sofas are inventory held for sale to customers, so neither is a capital asset. The painting's gain is a collectibles gain taxed at up to 28%, but it is still a capital gain.
 
+```drawing
+id: FIG-REG-00306
+# The store's own property does not count
+text: A table. Polar stock, Capital asset?: Yes; Gain: $6,000. Painting at home, Capital asset?: Yes; Gain: 3,000. Delivery truck, Capital asset?: No, used in the store. Sofas, Capital asset?: No, inventory. Capital gain, Gain: $9,000.
+table Sold | Capital asset? | Gain
+- Polar stock | Yes | $6,000
+- Painting at home | Yes | 3,000
+- Delivery truck | No, used in the store |
+- Sofas | No, inventory |
+- (total) Capital gain | | $9,000
+[phone]
+table Sold | Capital? | Gain
+- Polar stock | Yes | $6,000
+- Painting | Yes | 3,000
+- Truck | No |
+- Sofas | No |
+- (total) Total | | $9,000
+```
+
 </MultipleChoice>
 
 ### Nonbusiness Bad Debts {/* #nonbusiness-bad-debts */}
@@ -128,6 +168,17 @@ In 2024, Riley lent a former coworker \$15,000 under a signed note with interest
   > A nonbusiness bad debt of an individual is treated as a short-term capital loss in the year it becomes wholly worthless.
 
 Riley's loan was a bona fide debt made outside a trade or business, so it is a nonbusiness bad debt. When such a debt becomes wholly worthless, the individual deducts it as a short-term capital loss, whatever the actual holding period. Riley nets the \$15,000 loss with his other capital gains and losses for 2026, subject to the \$3,000 limit on a net capital loss.
+
+```drawing
+id: FIG-REG-00307
+# A bad personal loan is always short-term
+text: Questions in order. Was it a real debt? If no: A gift: no deduction. Was it made outside a business? If no: An ordinary loss. Is it wholly worthless? If no: Nothing yet. At the end: A short-term capital loss.
+fork
+- Was it a real debt? | No > A gift: no deduction
+- Was it made outside a business? | No > An ordinary loss
+- Is it wholly worthless? | No > Nothing yet
+- (end) A short-term capital loss
+```
 
 </MultipleChoice>
 
@@ -187,6 +238,17 @@ In 2024, Bruno lent a friend \$30,000 under a signed note with interest. Bruno i
   > This treats the bankruptcy filing as proof that the whole debt is lost. Creditors still expected a payment, so the debt was not wholly worthless in 2026.
 
 A nonbusiness bad debt gives no deduction until it is wholly worthless. The bankruptcy shows that Bruno will lose most of the \$30,000, but a payment was still expected, so he deducts nothing for 2026. When the case closes in 2027, he has \$5,000 and no hope of more, so his short-term capital loss for 2027 is \$30,000 - \$5,000 = \$25,000. He nets it with his other capital gains and losses, and up to \$3,000 of a net loss comes off his other income.
+
+```drawing
+id: FIG-REG-00309
+# No deduction while any payment may still come
+text: A timeline. 2024: Lends $30,000. 2026: Bankruptcy: deducts $0. 2027: Gets $5,000, loses $25,000. A period: 20% still expected.
+timeline 2024..2027
+- 2024 w=400 2024 ;; Lends $30,000
+- 2026 w=400 2026 ;; Bankruptcy: deducts $0
+- 2027 w=400 __2027__ ;; Gets $5,000, loses $25,000
+- span gray 2026..2027 20% still expected
+```
 
 </MultipleChoice>
 
@@ -249,6 +311,24 @@ Which of the following sales of stock that Jamie holds as an investment produces
 
 A holding period begins the day after the property is acquired and includes the day of sale, and a gain or loss is long-term only if the property was held more than one year. For gifted property, the donor's holding period tacks on whenever the donee uses the donor's basis. When the value at the gift date is used to compute a loss, the holding period starts on the date of the gift. Only the gift with 10 months of donor holding and 4 months of Jamie's own reaches more than a year.
 
+```drawing
+id: FIG-REG-00311
+# Only one sale is past the 12-month line
+text: Bars to compare. Bought March 1, sold March 1: 12 months and One year. Gift, sold at a loss: her months alone: 8 months. Gift, sold at a gain: 5 months and 4: 9 months. Gift, sold at a gain: 10 months and 4: 14 months.
+stack max=14 Bought March 1, sold March 1
+- gray 12 12 months
+- (mark) 12.15 One year
+stack max=14 Gift, sold at a loss: her months alone
+- gray 8 8 months
+- (mark) 12.15
+stack max=14 Gift, sold at a gain: 5 months and 4
+- gray 9 9 months
+- (mark) 12.15
+stack max=14 Gift, sold at a gain: 10 months and 4
+- green 14 __14 months__
+- (mark) 12.15
+```
+
 </MultipleChoice>
 
 ---
@@ -298,6 +378,25 @@ In March 2025, Derek bought 4 units of a cryptocurrency as an investment for \$4
 
 Exchanging one digital asset for another and using a digital asset to pay for goods or services are both taxable dispositions. Derek recognizes \$7,000 - \$4,000 = \$3,000 on the exchange and \$6,500 - \$4,000 = \$2,500 on the payment, a \$5,500 long-term capital gain, because he held the units more than a year. Moving units to his own wallet is not a disposition. The \$500 staking reward is ordinary income, and it becomes the basis of the units he received.
 
+```drawing
+id: FIG-REG-00312
+# Spending and swapping are sales, and moving is not
+text: A table. Moved 2 units to his wallet, Value: $12,000; Capital gain: $0. Swapped 1 unit, Value: 7,000; Capital gain: 3,000. Paid a contractor with 1 unit, Value: 6,500; Capital gain: 2,500. Got a staking reward, Value: 500; Capital gain: 0. For 2026, Capital gain: $5,500.
+table What Derek did | Value | Capital gain
+- Moved 2 units to his wallet | $12,000 | $0
+- Swapped 1 unit | 7,000 | 3,000
+- Paid a contractor with 1 unit | 6,500 | 2,500
+- Got a staking reward | 500 | 0
+- (total) For 2026 | | $5,500
+[phone]
+table What Derek did | Capital gain
+- Moved 2 units | $0
+- Swapped 1 unit | 3,000
+- Paid with 1 unit | 2,500
+- Staking reward | 0
+- (total) For 2026 | $5,500
+```
+
 </MultipleChoice>
 
 ---
@@ -334,6 +433,19 @@ In August 2025, Pat paid \$100,000 for stock issued directly to her by a qualifi
   > This excludes the whole gain. A full exclusion requires holding the stock for at least 5 years, and Pat held it for about 4 years and 2 months.
 
 Pat's gain is \$500,000 - \$100,000 = \$400,000. For qualified small business stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4 years, and 100% after 5 years. Pat held the stock from August 2025 to October 2029, more than 4 years but less than 5, so she excludes 75% × \$400,000 = \$300,000. The remaining \$100,000 is a long-term capital gain taxed at a maximum rate of 28%. Her other income does not affect the exclusion.
+
+```drawing
+id: FIG-REG-00313
+# Pat sells in the 75% year
+text: A timeline. August 2025: Pat buys. October 2029: Pat sells. A period: No exclusion. A period: 50%. A period: 75%. From August 2030, it would have been 100%.
+timeline 0..5
+- 0 w=340 August 2025 ;; Pat buys
+- 4.2 w=340 October 2029 ;; Pat sells
+- span gray 0..3 No exclusion
+- span gray 3..4 50%
+- span green 4..5 75%
+small From August 2030, it would have been 100%.
+```
 
 </MultipleChoice>
 
@@ -438,6 +550,16 @@ What amount of net capital loss may Alex and Morgan deduct against ordinary inco
 
 Within each group, the short-term items net to a \$3,000 gain (\$4,000 - \$1,000) and the long-term items to a \$13,000 loss (\$2,000 - \$15,000). Across groups, the short-term gain offsets the long-term loss, leaving a \$10,000 net capital loss. Alex and Morgan deduct \$3,000 against ordinary income and carry forward the other \$7,000 as a long-term capital loss, with no expiration.
 
+```drawing
+id: FIG-REG-00315
+# Where the $13,000 long-term loss goes
+text: A bar. Net long-term loss: $13,000: $3,000 (cancels the gain), $3,000 (deducted) and $7,000 (carried to next year).
+stack max=13000 Net long-term loss: $13,000
+- gray 3000 $3,000 ;; Cancels the gain
+- green 3000 $3,000 ;; Deducted
+- (hatch) 7000 $7,000 ;; Carried to next year
+```
+
 </MultipleChoice>
 
 #### Which Losses Carry Forward {/* #which-losses-carry-forward */}
@@ -511,6 +633,18 @@ Dot, who files single, has \$18,000 of wages for 2026 and a \$9,000 net long-ter
 
 The deduction uses up a capital loss only as far as there is income for it to reduce. Without the \$3,000, Dot's taxable income would be \$18,000 - \$16,100 = \$1,900, so \$1,900 of the loss is used up. The other \$1,100 of the deduction did nothing for her and stays in the carryover, which is \$9,000 - \$1,900 = \$7,100, all long-term.
 
+```drawing
+id: FIG-REG-00317
+# The loss is used only as far as there is income
+text: Bars to compare. Income left after the standard deduction: $1,900. The $3,000 deduction on her return: $1,900 (used up) and $1,100 (did nothing, so it stays). $9,000 - $1,900 = $7,100 carried to 2027.
+stack max=3000 Income left after the standard deduction
+- gray 1900 $1,900
+stack max=3000 The $3,000 deduction on her return
+- green 1900 $1,900 ;; Used up
+- (hatch) 1100 $1,100 ;; Did nothing, so it stays
+small $9,000 - $1,900 = $7,100 carried to 2027.
+```
+
 </MultipleChoice>
 
 #### Who Gets the Carryforward {/* #who-gets-the-carryforward */}
@@ -540,6 +674,18 @@ Ada and Ben filed a joint return for 2025, which left a \$24,000 long-term capit
 
 When a couple stops filing jointly, what is left of a joint carryover is divided by whose losses it came from, not in half. Ada's share is the \$18,000 from her own stock. Because she is married and files separately, she may deduct only \$1,500 of it against her wages, and she carries over \$18,000 - \$1,500 = \$16,500 to 2027, still long-term.
 
+```drawing
+id: FIG-REG-00318
+# Each spouse takes back his or her own losses
+text: Bars to compare. The joint carryover: $24,000: $18,000 (Ada's stock) and $6,000 (Ben's stock). Ada's share in 2026: $18,000: $16,500 (carried to 2027) and $1,500 (deducted).
+stack max=24000 The joint carryover: $24,000
+- green 18000 $18,000 ;; Ada's stock
+- gray 6000 $6,000 ;; Ben's stock
+stack max=24000 Ada's share in 2026: $18,000
+- green 16500 $16,500 ;; Carried to 2027
+- dark 1500 $1,500 ;; Deducted
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01453">
@@ -556,6 +702,16 @@ Ned, who was single, died in August 2026. He had a \$20,000 long-term capital lo
   > This leaves out the stock gain. The carryover offsets the year's \$6,000 gain before any of it is deducted against wages.
 
 A capital loss carryover can be used on the taxpayer's final return, under the same limits as in any other year, and then it ends. On Ned's 2026 return, the \$20,000 first offsets the \$6,000 gain, which leaves a \$14,000 net capital loss, and \$3,000 of that comes off his wages. The remaining \$11,000 is lost. Neither the estate nor the daughter can use it, whatever gains they have.
+
+```drawing
+id: FIG-REG-00319
+# What Ned's last return can use
+text: A bar. The carryover from 2025: $20,000: $6,000 (cancels his gain), $3,000 (off his wages) and $11,000 (ends with Ned).
+stack max=20000 The carryover from 2025: $20,000
+- gray 6000 $6,000 ;; Cancels his gain
+- gray 3000 $3,000 ;; Off his wages
+- (hatch) 11000 __=yellow $11,000__ ;; Ends with Ned
+```
 
 </MultipleChoice>
 
@@ -605,6 +761,18 @@ On March 10, 2025, Elena paid \$12,000 for 1,000 shares of Kodiak Corp. stock on
 
 A security that becomes wholly worthless is treated as sold for \$0 on the last day of the tax year in which it became worthless. Elena's shares are deemed sold on December 31, 2026, so her holding period runs from March 11, 2025, to that date, more than one year. Her \$12,000 loss is a long-term capital loss for 2026. Section 1244 does not apply, because she did not buy the shares from the corporation.
 
+```drawing
+id: FIG-REG-00320
+# The shares count as sold on December 31
+text: A timeline. Elena buys on March 10, 2025. Kodiak fails on February 15, 2026, about 11 months later. The shares count as sold for $0 on December 31, 2026, almost 22 months after she bought them, so the loss is long-term.
+timeline 2.3..24 pad=0
+- 2.3 March 10, 2025 ;; Elena buys
+- 13.5 February 15, 2026 ;; The company fails
+- 24 December 31, 2026 ;; Counts as sold, for $0
+- span gray row=2 2.3..13.5 About 11 months
+- span green 2.3..24 Almost 22 months: long-term
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00299">
@@ -621,6 +789,17 @@ In 2022, Leo paid \$150,000 for newly issued stock of Sun Bear Co., a manufactur
   > On a joint return, \$100,000 of the loss is ordinary, and \$3,000 of the remaining \$30,000 capital loss is deductible this year.
 
 Leo's loss is \$150,000 - \$20,000 = \$130,000. Because he bought the stock directly from a qualifying small business corporation, up to \$100,000 of the loss is ordinary on a joint return, and that part is fully deductible. The other \$30,000 is a long-term capital loss. With no capital gains to offset, they deduct \$3,000 of it and carry \$27,000 forward. The total deduction is \$100,000 + \$3,000 = \$103,000.
+
+```drawing
+id: FIG-REG-00321
+# Most of the loss skips the $3,000 limit
+text: A bar. Leo's loss: $130,000: $100,000 (ordinary: deducted in full), $27,000 (carried) and $3,000 (deducted). The last two parts are the capital loss. Green is what they deduct for 2026.
+stack max=130000 Leo's loss: $130,000
+- green 100000 $100,000 ;; Ordinary: deducted in full
+- (hatch) 27000 $27,000 ;; Carried
+- green 3000 $3,000 ;; Deducted
+small The last two parts are the capital loss. Green is what they deduct for 2026.
+```
 
 </MultipleChoice>
 
@@ -651,6 +830,19 @@ In 2018, Gil bought stock in Arctic Freight Co. In December 2022, creditors shut
 
 A loss on a worthless security belongs to the year in which the security became worthless, which events that anyone can see help to fix. When Arctic Freight shut down in December 2022 with debts far above its assets, the stock was worthless, so it is treated as sold on December 31, 2022. The usual 3 years to claim a refund ended in April 2026, but the law allows 7 years from the return's due date for a worthless security, so Gil can still amend his 2022 return.
 
+```drawing
+id: FIG-REG-00322
+# Worthless stock gives Gil 7 years, not 3
+text: A timeline. April 2023: 2022 return due. April 2026: Usual limit. November 2026: Gil finds out. April 2030: His limit. A period: 3 years. A period: 4 more for worthless stock.
+timeline 2022.9..2030.3
+- 2023.3 w=340 April 2023 ;; 2022 return due
+- 2026.3 w=340 April 2026 ;; Usual limit
+- 2026.9 ^ w=340 __November 2026__ ;; Gil finds out
+- 2030.3 w=340 April 2030 ;; His limit
+- span gray 2023.3..2026.3 3 years
+- span green 2026.3..2030.3 4 more for worthless stock
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01455">
@@ -667,6 +859,17 @@ Rita paid \$40,000 in 2019 for Panda Industries stock, which she holds as an inv
   > This is an abandonment. Abandoned stock is treated like worthless stock, as sold for nothing on the last day of the year.
 
 Stock that has only fallen in value, even by more than 99%, gives no deduction while its owner keeps it. Rita can sell it to an unrelated buyer, or she can abandon it by permanently giving up all rights in it for nothing in return. Abandoned stock is treated as if it became worthless, so she would have a \$40,000 long-term capital loss on December 31, 2026. A sale to her brother is a disallowed related-party loss, and a sale followed by a quick repurchase is a wash sale.
+
+```drawing
+id: FIG-REG-00323
+# A low price is not enough
+text: Questions in order. Does Rita part with the shares by December 31? If no: No loss yet. Do they stay out of her family? If no: Disallowed. Does she stay out of them for 30 days? If no: A wash sale. At the end: A $40,000 capital loss.
+fork
+- Does Rita part with the shares by December 31? | No > No loss yet
+- Do they stay out of her family? | No > Disallowed
+- Does she stay out of them for 30 days? | No > A wash sale
+- (end) A $40,000 capital loss
+```
 
 </MultipleChoice>
 
@@ -708,6 +911,18 @@ In 2026, Uri, who files single, has \$20,000 of wages and a \$65,000 loss on Sec
   > This adds the \$16,100 standard deduction to the loss. Nonbusiness deductions such as this one do not increase an NOL.
 
 For a single filer, \$50,000 of the \$65,000 loss is ordinary and \$15,000 is a capital loss. The ordinary part of a Section 1244 loss is treated as a loss from a trade or business, so it can create an NOL. Uri's wages reduce it: \$50,000 - \$20,000 = \$30,000. The standard deduction is a nonbusiness deduction, and he has no nonbusiness income for it to offset, so it adds nothing. The \$15,000 capital loss carries to 2027 as a capital loss, not as part of the NOL.
+
+```drawing
+id: FIG-REG-00325
+# Only the ordinary part can become an NOL
+text: Bars to compare. The loss on the stock: $65,000: $50,000 (ordinary, up to the limit) and $15,000 (capital). The ordinary part, against $20,000 of wages: $20,000 (cancels his wages) and $30,000 (NOL).
+stack max=65000 The loss on the stock: $65,000
+- green 50000 $50,000 ;; Ordinary, up to the limit
+- gray 15000 $15,000 ;; Capital
+stack max=65000 The ordinary part, against $20,000 of wages
+- gray 20000 $20,000 ;; Cancels his wages
+- green 30000 __$30,000__ ;; NOL
+```
 
 </MultipleChoice>
 
@@ -801,6 +1016,18 @@ Zoe, who files single and earns \$90,000 a year, had a \$9,000 short-term capita
 
 In 2025, nothing offsets the losses. The \$3,000 deduction comes out of the short-term loss, so \$6,000 short-term and \$5,000 long-term carry to 2026. In 2026, the long-term group is \$7,000 - \$5,000 = a \$2,000 gain, and the short-term group is the \$6,000 loss. Together they are a \$4,000 net loss, all short-term. After the \$3,000 deduction, \$1,000 carries to 2027. As a check, the losses were \$14,000, the gain used \$7,000, and two deductions used \$6,000, which leaves \$1,000.
 
+```drawing
+id: FIG-REG-00326
+# Two years, two kinds of loss
+text: A table. 2025 losses, Short-term: $9,000; Long-term: $5,000. Deducted, Short-term: (3,000); Long-term: 0. 2026 gain, Short-term: (2,000); Long-term: (5,000). Deducted, Short-term: (3,000); Long-term: 0. To 2027, Short-term: $1,000; Long-term: $0.
+table | Short-term | Long-term
+- 2025 losses | $9,000 | $5,000
+- Deducted | (3,000) | 0
+- 2026 gain | (2,000) | (5,000)
+- Deducted | (3,000) | 0
+- (total) To 2027 | $1,000 | $0
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01459">
@@ -817,6 +1044,25 @@ Luis, who files single and has \$120,000 of wages, starts 2026 with a \$4,000 lo
   > This treats the whole \$65,000 as a capital loss. Luis bought the stock from the corporation, so \$50,000 of the loss is ordinary and never enters the netting.
 
 The loss on the Section 1244 stock is \$75,000 - \$10,000 = \$65,000. For a single filer, \$50,000 of it is ordinary and comes off his wages in full, and the other \$15,000 is a long-term capital loss. With the \$4,000 carried in and the \$9,000 gain, the long-term items net to a \$10,000 loss. Luis deducts \$3,000 more and carries \$7,000 to 2027, all long-term.
+
+```drawing
+id: FIG-REG-00327
+# Only what is over the $50,000 limit joins the netting
+text: A running total: Over the limit, $15,000; carried in, plus $4,000; gain on other stock, minus $9,000; deducted in 2026, minus $3,000; carried to 2027, $7,000.
+bridge h=380 $
+- (start) Over the // limit | 15000
+- Carried in | +4000
+- Gain on // other stock | -9000
+- Deducted // in 2026 | -3000
+- (total) Carried // to 2027 | 7000
+[phone]
+table | Amount
+- Over the limit | $15,000
+- Carried in | 4,000
+- Gain on other stock | (9,000)
+- Deducted in 2026 | (3,000)
+- (total) Carried to 2027 | $7,000
+```
 
 </MultipleChoice>
 
@@ -869,6 +1115,18 @@ Taylor, who is single, bought a home for \$300,000 and lived in it as her princi
 
 Taylor's realized gain is \$500,000 - \$300,000 = \$200,000. She owned and used the home for only 15 months, so she misses the 2-year tests, but the move for her job qualifies her for a partial exclusion: the \$250,000 maximum for a single filer times 15/24, or \$156,250. She recognizes \$200,000 - \$156,250 = \$43,750, a long-term capital gain because she owned the home for more than a year.
 
+```drawing
+id: FIG-REG-00328
+# 15 of 24 months earn 15/24 of the exclusion
+text: Bars to compare. The full exclusion: $250,000: $156,250 (15 months in the home) and $93,750 (the 9 months she misses). Taylor's gain: $200,000: $156,250 (excluded) and $43,750 (taxed).
+stack max=250000 The full exclusion: $250,000
+- gray 156250 $156,250 ;; 15 months in the home
+- (hatch) 93750 $93,750 ;; The 9 months she misses
+stack max=250000 Taylor's gain: $200,000
+- gray 156250 $156,250 ;; Excluded
+- green 43750 __$43,750__ ;; Taxed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00301">
@@ -885,6 +1143,18 @@ Dana, who is single, rented a house and lived in it as her principal residence f
   > This ignores the \$20,000 of commissions. Selling expenses reduce the amount realized, and so the gain.
 
 The amount realized is \$500,000 - \$20,000 = \$480,000, and the realized gain is \$480,000 - \$300,000 = \$180,000. Dana meets the use test, because her 24 months as a resident count whether she rented or owned, but she owned the house for only 14 months, so she fails the 2-year ownership test. Moving to a larger home is not a change in place of employment, health, or unforeseen circumstances, so no partial exclusion is available. She recognizes the full \$180,000 as a long-term capital gain.
+
+```drawing
+id: FIG-REG-00329
+# Renting counts as living there, but not as owning
+text: A timeline of 24 months. Dana rents the house from the start, buys it after 10 months, and sells it after 24. She lived there for 24 months, which meets the use test, but owned it for only 14 months, which fails the ownership test.
+timeline 0..24 pad=0
+- 0 She rents it
+- 10 Month 10 ;; She buys it
+- 24 Month 24 ;; She sells it
+- span green row=2 0..24 Lived there for 24 months: enough
+- span dark 10..24 Owned it for 14: too short
+```
 
 </MultipleChoice>
 
@@ -949,6 +1219,18 @@ Robin and Sam, who file jointly, bought a lake house on January 1, 2019, and use
 
 Robin and Sam owned the house for 8 years. The 2 years it served as a vacation home, 2019 and 2020, are nonqualified use because they fall after 2008 and neither spouse used the house as a principal residence. The gain that cannot be excluded is \$400,000 × 2/8 = \$100,000. The other \$300,000 qualifies for the exclusion, because they lived in the house for more than 2 of the 5 years before the sale and \$300,000 is within the \$500,000 limit.
 
+```drawing
+id: FIG-REG-00331
+# Two vacation years of the eight are taxed
+text: A timeline. January 2019: They buy it. January 2021: They move in. December 2026: They sell it. A period: $100,000 taxed. A period: $300,000 excluded: their home.
+timeline 2019..2027
+- 2019 w=400 January 2019 ;; They buy it
+- 2021 w=400 January 2021 ;; They move in
+- 2027 w=400 December 2026 ;; They sell it
+- span green 2019..2021 $100,000 taxed
+- span gray 2021..2027 $300,000 excluded: their home
+```
+
 </MultipleChoice>
 
 ---
@@ -1009,6 +1291,21 @@ What is Morgan's net recognized gain or loss from the three sales?
   > Both losses are disallowed as wash sales, and only the Grizzly gain is recognized.
 
 The Polar loss is disallowed because Morgan bought identical shares 16 days before the sale, inside the 30-day window. The Panda loss is disallowed because he bought options to acquire the same stock 11 days after the sale. The Grizzly sale produced a gain, and the wash sale rule does not apply to gains. Morgan recognizes the \$2,000 gain, and each disallowed loss is added to the basis of the replacement shares or options.
+
+```drawing
+id: FIG-REG-00332
+# The rule takes back losses, never gains
+text: A table. Polar, a loss, Bought again: 16 days before; Result: $3,000 disallowed. Panda, a loss, Bought again: Options, 11 days after; Result: $1,500 disallowed. Grizzly, a gain, Bought again: 15 days after; Result: $2,000 taxed.
+table Sale | Bought again | Result
+- Polar, a loss | 16 days before | $3,000 disallowed
+- Panda, a loss | Options, 11 days after | $1,500 disallowed
+- Grizzly, a gain | 15 days after | __$2,000 taxed__
+[phone]
+table Sale | Bought again | Counts?
+- Polar: loss | 16 days before | No
+- Panda: loss | 11 days after | No
+- Grizzly: gain | 15 days after | __$2,000__
+```
 
 </MultipleChoice>
 
@@ -1123,6 +1420,18 @@ Marcus sells shares of Kodiak Corp. stock to his son Jordan for \$30,000, their 
 
 Marcus realizes a \$15,000 loss (\$30,000 - \$45,000), which is disallowed because Jordan is his son. Jordan's basis is his \$30,000 cost, so his sale for \$38,000 produces an \$8,000 realized gain. He may offset that gain with \$8,000 of Marcus's disallowed loss and reports no gain. The other \$15,000 - \$8,000 = \$7,000 of the loss is lost permanently.
 
+```drawing
+id: FIG-REG-00334
+# Jordan's price stops short of Marcus's basis
+text: A timeline. $30,000: Jordan's cost. $38,000: Jordan's price. $45,000: Marcus's basis. A period: $8,000 covers Jordan's gain. A period: $7,000 lost for good.
+timeline 28..47 pad=40
+- 30 $30,000 ;; Jordan's cost
+- 38 $38,000 ;; Jordan's price
+- 45 $45,000 ;; Marcus's basis
+- span gray 30..38 $8,000 covers Jordan's gain
+- span green 38..45 $7,000 lost for good
+```
+
 </MultipleChoice>
 
 ### Personal-Use Property {/* #personal-use-property */}
@@ -1221,6 +1530,23 @@ Rosa, who is single and in the highest tax bracket, sells four assets during the
 
 Long-term capital gains fall into rate groups by kind. Collectibles, such as stamps, coins, art, and antiques, are taxed at up to 28%, and unrecaptured Section 1250 gain at up to 25%. Most other long-term gains, such as those on stock and fund shares, are taxed at 0%, 15%, or 20%. These preferential rates apply only to long-term gains: the coins were held one year or less, so their gain is short-term and taxed at Rosa's ordinary rate, even though coins are collectibles.
 
+```drawing
+id: FIG-REG-00338
+# A short holding period beats the kind of asset
+text: A table. Rare coins, Held: 10 months; Top rate: 37%. Rare stamps, Held: 2 years; Top rate: 28%. Rental house depreciation, Held: 6 years; Top rate: 25%. Stock fund shares, Held: 3 years; Top rate: 20%.
+table Gain on | Held | Top rate
+- Rare coins | 10 months | 37%
+- Rare stamps | 2 years | __28%__
+- Rental house depreciation | 6 years | 25%
+- Stock fund shares | 3 years | 20%
+[phone]
+table Gain on | Held | Top
+- Coins | 10 months | 37%
+- Stamps | 2 years | __28%__
+- Rental house | 6 years | 25%
+- Stock fund | 3 years | 20%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00311">
@@ -1237,6 +1563,16 @@ In September 2025, Omar paid \$50,000 for stock issued to him by a qualified sma
   > This leaves the \$30,000 loss in its own group. A net loss in the 0/15/20% group offsets the 28% group first.
 
 Omar's gain on the stock is \$250,000 - \$50,000 = \$200,000. He acquired the stock after July 4, 2025, and held it for more than 3 but less than 4 years, so 50% of the gain, \$100,000, is excluded under Section 1202. The taxable \$100,000 is in the 28% group. The \$30,000 loss on the public company's shares is a long-term loss in the 0/15/20% group, and a net loss in that group offsets the 28% group first. That leaves \$100,000 - \$30,000 = \$70,000 taxed at up to 28%.
+
+```drawing
+id: FIG-REG-00339
+# Half is excluded first, and then the loss comes off
+text: A bar. Omar's gain on the qualified stock: $200,000: $100,000 (excluded), $30,000 (canceled) and $70,000 (taxed, up to 28%).
+stack max=200000 Omar's gain on the qualified stock: $200,000
+- gray 100000 $100,000 ;; Excluded
+- dark 30000 $30,000 ;; Canceled
+- green 70000 __$70,000__ ;; Taxed, up to 28%
+```
 
 </MultipleChoice>
 
@@ -1271,5 +1607,18 @@ Grant sells shares of Polar Inc. stock to his daughter, Ivy, for \$25,000, their
   > This deducts the whole \$5,000 capital loss. An individual may deduct only \$3,000 of a net capital loss against ordinary income each year.
 
 Grant's \$15,000 loss (\$25,000 - \$40,000) is disallowed under the related-party loss rule because Ivy is his daughter. Ivy takes a cost basis of \$25,000, so her sale for \$20,000 produces a \$5,000 long-term capital loss. Grant's disallowed loss could only have reduced a gain on Ivy's sale; it cannot increase her loss, so it is lost permanently. Ivy deducts \$3,000 against ordinary income and carries \$2,000 forward.
+
+```drawing
+id: FIG-REG-00341
+# Grant's loss cannot make Ivy's larger
+text: A timeline. $20,000: Ivy's price. $25,000: Ivy's cost. $40,000: Grant's basis. A period: $5,000 loss. A period: $15,000, lost for good. Ivy deducts $3,000 of her own loss and carries $2,000 forward.
+timeline 18..42 pad=40
+- 20 $20,000 ;; Ivy's price
+- 25 $25,000 ;; Ivy's cost
+- 40 $40,000 ;; Grant's basis
+- span green 20..25 $5,000 loss
+- span gray 25..40 $15,000, lost for good
+small Ivy deducts $3,000 of her own loss and carries $2,000 forward.
+```
 
 </MultipleChoice>

@@ -89,6 +89,27 @@ Cub Entertainment's loan agreement requires it to maintain a current ratio of at
 
 A misstatement well below overall materiality can still be material because of what it does. Cub's reported current ratio is \$3,000,000 ÷ \$2,000,000 = 1.50, exactly the covenant minimum. Only the inventory overstatement affects current assets; once it is corrected, the ratio is \$2,980,000 ÷ \$2,000,000 = 1.49, a covenant violation. Because the misstatement hides a violation, it is material even though it is only one-sixth of overall materiality.
 
+```drawing
+id: FIG-AUD-01119
+# The error that breaks the covenant is far from the largest
+text: Columns. Equipment: $12,000. Inventory: $20,000. Selling expense: $100,000. Depreciation: $110,000. Only the inventory error moves the current ratio: from 1.50 to 1.49.
+columns h=340 $
+- gray Equipment | 12000
+- green Inventory | 20000
+- gray Selling // expense | 100000
+- gray Depreciation | 110000
+small Only the inventory error moves the current ratio: from 1.50 to 1.49.
+[phone]
+stack max=110000 Inventory: the ratio falls to 1.49
+- green 20000 $20,000
+stack max=110000 Equipment: the ratio stays at 1.50
+- gray 12000 $12,000
+stack max=110000 Selling expense: 1.50
+- gray 100000 $100,000
+stack max=110000 Depreciation: 1.50
+- gray 110000 $110,000
+```
+
 </MultipleChoice>
 
 ---
@@ -236,6 +257,19 @@ Polar Inc., whose business is not seasonal, has pretax income of \$3,000,000 for
 
 Materiality is set from the relevant financial data available at planning, adjusted so that it reflects a full year and what users focus on. Removing the one-time gain leaves \$3,000,000 - \$600,000 = \$2,400,000 for nine months. Annualizing gives \$2,400,000 ÷ 9 × 12 = \$3,200,000, and 5% of that is \$160,000.
 
+```drawing
+id: FIG-AUD-01120
+# First take out the gain, then fill in the year
+text: Bars to compare. Nine months as reported: $3,000,000: $2,400,000 (without the gain) and $600,000 (one-time gain). A full year: $3,200,000: $2,400,000 (nine months) and $800,000 (three more). Materiality is 5% of $3,200,000, or $160,000.
+stack max=3200000 Nine months as reported: $3,000,000
+- gray 2400000 $2,400,000 ;; Without the gain
+- (hatch) 600000 $600,000 ;; One-time gain
+stack max=3200000 A full year: $3,200,000
+- green 2400000 $2,400,000 ;; Nine months
+- dark 800000 $800,000 ;; Three more
+small Materiality is 5% of $3,200,000, or $160,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00224">
@@ -320,6 +354,18 @@ Honeycomb & Hollow LLP sets overall materiality for each of four nonissuer clien
 
 Performance materiality is set below overall materiality to reduce to an appropriately low level the probability that uncorrected and undetected misstatements, in total, exceed materiality. The more misstatement the auditor expects, the lower it sets performance materiality. It is set lower when prior audits found many misstatements, when more misstatements are expected, and when the auditor's understanding of the entity is limited, as in a first-year audit.
 
+```drawing
+id: FIG-AUD-01121
+# The more errors it expects, the bigger the cushion
+text: Bars to compare. Panda: a new client with many past misstatements: 50% (performance materiality) and 50% (cushion). A client with good controls and few misstatements: 75% (performance materiality) and 25% (cushion).
+stack max=100 Panda: a new client with many past misstatements
+- green 50 __50%__ ;; Performance materiality
+- (hatch) 50 50% ;; Cushion
+stack max=100 A client with good controls and few misstatements
+- gray 75 75% ;; Performance materiality
+- (hatch) 25 25% ;; Cushion
+```
+
 </MultipleChoice>
 
 ### Component Performance Materiality in Group Audits {/* #component-performance-materiality-in-group-audits */}
@@ -359,6 +405,18 @@ Honeycomb & Hollow LLP set overall materiality for Kodiak Corp., a nonissuer, at
   > This also includes the \$8,000 and \$15,000 misstatements, which are below the clearly trivial threshold and so are not accumulated.
 
 The auditor sets an amount below which misstatements are clearly trivial, meaning inconsequential even when added together. It is not another word for immaterial: it is much smaller than materiality. Every misstatement above it is accumulated and evaluated with the others found during the audit, so Honeycomb accumulates \$45,000 + \$70,000 = \$115,000, and at the end of the audit it evaluates the uncorrected total against overall materiality of \$500,000.
+
+```drawing
+id: FIG-AUD-01122
+# Only what clears $20,000 is carried to the end
+text: Bars to compare. Accumulated, each over $20,000: $115,000: $45,000 and $70,000. Clearly trivial, each under $20,000: $8,000 and $15,000.
+stack max=115000 Accumulated, each over $20,000: $115,000
+- green 45000 $45,000
+- green 70000 $70,000
+stack max=115000 Clearly trivial, each under $20,000
+- gray 8000 $8,000
+- gray 15000 $15,000
+```
 
 </MultipleChoice>
 
@@ -440,6 +498,21 @@ An auditor set overall materiality for Grizzly Inc. at 5% of estimated pretax in
   > This is the original overall materiality (5% of \$6,000,000), neither revised for actual results nor reduced to performance materiality.
 
 The auditor revises materiality when information comes to light that would have led to a different amount at the start, such as actual results well below the planning estimate. Revised overall materiality is 5% × \$4,000,000 = \$200,000, and performance materiality is 60% × \$200,000 = \$120,000. The lower amounts call for more extensive procedures.
+
+```drawing
+id: FIG-AUD-01123
+# A lower profit pulls both amounts down with it
+text: A table. Pretax income, Estimate: $6,000,000; Actual: $4,000,000. Overall materiality, 5%, Estimate: 300,000; Actual: 200,000. Performance materiality, 60%, Estimate: 180,000; Actual: $120,000.
+table | Estimate | Actual
+- Pretax income | $6,000,000 | $4,000,000
+- Overall materiality, 5% | 300,000 | 200,000
+- Performance materiality, 60% | 180,000 | __$120,000__
+[phone]
+table | Estimate | Actual
+- Pretax income | $6,000,000 | $4,000,000
+- Overall, 5% | 300,000 | 200,000
+- Performance, 60% | 180,000 | __$120,000__
+```
 
 </MultipleChoice>
 
@@ -535,6 +608,27 @@ The auditor's firm guidelines call for 5% of pretax income, 0.5% of total revenu
 
 The auditor chooses the benchmark with the primary users in mind. Pretax income of \$40,000 would give materiality of only \$2,000, and averaging recent years would not help, since Panda has been near break-even for several years. Firm guidelines turn to total revenue for entities with volatile or near-zero earnings: 0.5% × \$80,000,000 = \$400,000. Because pretax income is so small, the auditor also keeps in mind that a far smaller misstatement could turn the profit into a loss, which would make it qualitatively material.
 
+```drawing
+id: FIG-AUD-01124
+# Near break-even, 5% of profit is next to nothing
+text: Columns. Pretax income: $2,000. Total equity: $200,000. Total assets: $300,000. Total revenue: $400,000. What each benchmark would give as Panda's overall materiality.
+columns h=340 $
+- gray Pretax // income | 2000
+- gray Total // equity | 200000
+- gray Total // assets | 300000
+- green Total // revenue | 400000
+small What each benchmark would give as Panda's overall materiality.
+[phone]
+stack max=400000 5% of pretax income
+- gray 2000 $2,000
+stack max=400000 1% of total equity
+- gray 200000 $200,000
+stack max=400000 0.5% of total assets
+- gray 300000 $300,000
+stack max=400000 0.5% of total revenue
+- green 400000 __$400,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00232">
@@ -551,6 +645,19 @@ The auditor of Sloth Security sets overall materiality at \$600,000 and a materi
   > This is performance materiality for the financial statements as a whole (70% × \$600,000). Users care about related party transactions at a much smaller amount.
 
 When users would be influenced by smaller misstatements of particular items, the auditor sets a lower materiality level for those items and a performance materiality for each that is lower still, for the same reason it sets performance materiality below overall materiality: to leave room for misstatements it does not detect. Here that amount is 70% × \$50,000 = \$35,000.
+
+```drawing
+id: FIG-AUD-01125
+# Each materiality level gets its own, lower working amount
+text: A table. The statements as a whole, Materiality: $600,000; Performance materiality, 70%: $420,000. Related party transactions, Materiality: $50,000; Performance materiality, 70%: $35,000.
+table | Materiality | Performance materiality, 70%
+- The statements as a whole | $600,000 | $420,000
+- Related party transactions | $50,000 | __$35,000__
+[phone]
+table | Materiality | At 70%
+- The whole | $600,000 | $420,000
+- Related parties | $50,000 | __$35,000__
+```
 
 </MultipleChoice>
 
@@ -569,6 +676,22 @@ Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, under PCAOB standar
 
 The PCAOB's terminology differs from the AICPA's. PCAOB standards do not use "performance materiality"; they require tolerable misstatement at the account or disclosure level, set below materiality for the financial statements as a whole, which plays the same role. For an issuer, expect "tolerable misstatement"; for a nonissuer, expect "performance materiality."
 
+```drawing
+id: FIG-AUD-01126
+# For an issuer, one name covers both amounts
+text: A table. An account, Nonissuer: Performance materiality; Issuer: Tolerable misstatement. A sample, Nonissuer: Tolerable misstatement; Issuer: Tolerable misstatement.
+table Amount set for | Nonissuer | Issuer
+- An account | Performance materiality | __Tolerable misstatement__
+- A sample | Tolerable misstatement | Tolerable misstatement
+[phone]
+buckets
+- Nonissuer
+  - For an account: performance materiality
+  - For a sample: tolerable misstatement
+- Issuer
+  - For both: __tolerable misstatement__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00234">
@@ -585,6 +708,16 @@ The auditor of Kodiak Corp. set performance materiality at \$280,000 and the cle
   > Whether this misstatement is accumulated does not depend on the others. Its nature alone keeps it from being clearly trivial.
 
 The clearly trivial amount is for misstatements that are inconsequential even when added together, judged by their nature and circumstances as well as their size. The same qualities that can make a small misstatement material, such as fraud or an increase in management's bonus, keep it from being clearly trivial. The auditor accumulates the \$6,000 understatement and evaluates it with the other misstatements found during the audit.
+
+```drawing
+id: FIG-AUD-01127
+# Small is not enough to be clearly trivial
+text: Questions in order. Is it more than the $15,000 threshold? If yes: Accumulate it. Is it harmless by its nature? (It was deliberate, to win a bonus). If no: Accumulate it. At the end: Clearly trivial: leave it out.
+fork
+- Is it more than the $15,000 threshold? | Yes > Accumulate it
+- Is it harmless by its nature? ;; It was deliberate, to win a bonus | No > __Accumulate it__
+- (end) Clearly trivial: leave it out
+```
 
 </MultipleChoice>
 

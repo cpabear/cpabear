@@ -140,6 +140,17 @@ At December 31, Year 2, the Bear Co. Pension Plan's custodian, which reports hol
 
 A plan records sales of investments on the trade date. The bonds left investments on December 29, Year 2, replaced by a \$400,000 receivable from the broker. Investments are \$6,000,000 - \$340,000 = \$5,660,000, and net assets are \$5,660,000 + \$400,000 + \$100,000 - \$50,000 = \$6,110,000. The settlement-date exception does not apply, because the bonds' fair value changed significantly between the trade date and year-end: the plan locked in \$400,000 on the trade date, while the custodian's figures carry the bonds at \$340,000, so net assets differ by \$60,000.
 
+```drawing
+id: FIG-BAR-01477
+# The sale fixed the price at $400,000
+text: A timeline. December 29: Sold for $400,000. December 31: The same bonds are worth $340,000. January 3: The plan collects $400,000. A period: A $400,000 receivable.
+timeline 0..5
+- 0 w=420 December 29 ;; Sold for __$400,000__
+- 2 w=420 December 31 ;; The same bonds are worth $340,000
+- 5 w=420 January 3 ;; The plan collects $400,000
+- span green 0..5 A $400,000 receivable
+```
+
 </MultipleChoice>
 
 ## Statement of Changes in Net Assets Available for Benefits {/* #statement-of-changes-in-net-assets-available-for-benefits */}
@@ -171,6 +182,26 @@ What amount should the plan report as net appreciation in fair value of investme
 
 The investment balance changes for three reasons: purchases add to it, sales remove the investments sold at their proceeds, and changes in fair value move it up or down. Net appreciation in fair value is the third part, and it combines realized gains and losses on investments sold during the year with unrealized gains and losses on those still held: \$11,200,000 - \$10,000,000 - \$3,000,000 + \$2,500,000 = \$700,000. Interest and dividends that were not reinvested never entered the investment balance and are reported as separate additions.
 
+```drawing
+id: FIG-BAR-01478
+# What purchases and sales do not explain is appreciation
+text: A running total: January 1, $10,000,000; purchases, plus $3,000,000; sales, minus $2,500,000; net appreciation, plus $700,000; December 31, $11,200,000.
+bridge h=380 min=9000000 $
+- (start) January 1 | 10000000
+- gray Purchases | +3000000
+- Sales | -2500000
+- green Net // appreciation | +700000
+- (total) December 31 | 11200000
+small The columns start at $9,000,000.
+[phone]
+table | Amount
+- January 1 | $10,000,000
+- Purchases | 3,000,000
+- Sales | (2,500,000)
+- Net appreciation | 700,000
+- (total) December 31 | $11,200,000
+```
+
 </MultipleChoice>
 
 ## Accumulated Plan Benefits (Defined Benefit Plans Only) {/* #accumulated-plan-benefits-defined-benefit-plans-only */}
@@ -191,6 +222,19 @@ The actuary for the Bear Co. Pension Plan, a defined benefit plan, measures the 
   > Accumulated plan benefits are measured at their actuarial present value, using assumptions about discount rates, mortality, retirement ages, and turnover.
 
 Accumulated plan benefits are the future benefits attributable to employees' service to date. They are measured at their actuarial present value, using assumptions about discount rates, mortality, retirement ages, and turnover, which decide when and for how long benefits will be paid. Benefits from future service and future salary increases are left out; the sponsor's projected benefit obligation under ASC 715 includes future salary increases, which is one reason the two amounts differ. Plan assets are measured separately and compared with the obligation to show the funded status.
+
+```drawing
+id: FIG-BAR-01479
+# Only the service so far earns accumulated benefits
+text: A timeline. A period: Service to date: counted. A period: Later work and raises: left out. A period: Benefits paid out. Hired. December 31, Year 2: Measured here. Retirement: When and for how long is estimated.
+timeline 0..10
+- span green 0..3 Service to date: counted
+- span gray 3..7 Later work and raises: left out
+- span dark 7..10 Benefits paid out
+- 0 w=300 Hired
+- 3 w=400 December 31, Year 2 ;; Measured here
+- 7 w=420 Retirement ;; When and for how long is estimated
+```
 
 </MultipleChoice>
 
@@ -275,6 +319,18 @@ The Kodiak Corp. 401(k) Plan held \$25,000 of unallocated forfeitures at January
 
 A forfeiture is neither an addition nor a deduction: the nonvested money stays in the plan as unallocated forfeitures until the plan document puts it to use. When forfeitures pay administrative expenses, the expense is still a deduction, because the money leaves the plan to pay the fees. Administrative expenses are the full \$90,000. Unallocated forfeitures are \$25,000 + \$40,000 - \$30,000 = \$35,000, which remain in net assets, and the plan discloses the amount and how it will use them.
 
+```drawing
+id: FIG-BAR-01480
+# Fees paid from forfeitures are still an expense
+text: Bars to compare. Fees of Year 3: $90,000: $30,000 (from forfeitures) and $60,000 (from participants' accounts). Forfeitures on hand: $65,000: $30,000 (used for the fees) and $35,000 (left on December 31).
+stack max=90000 Fees of Year 3: $90,000
+- green 30000 $30,000 ;; From forfeitures
+- gray 60000 $60,000 ;; From participants' accounts
+stack max=90000 Forfeitures on hand: $65,000
+- green 30000 $30,000 ;; Used for the fees
+- dark 35000 $35,000 ;; Left on December 31
+```
+
 </MultipleChoice>
 
 ## Note Disclosures {/* #note-disclosures */}
@@ -329,5 +385,17 @@ The plan's only other additions are employer contributions. What amount should t
   > This leaves out the \$500,000 of unrealized appreciation. Net appreciation includes unrealized as well as realized gains, and all \$760,000 is an addition.
 
 Ending net assets equal beginning net assets plus additions minus deductions. Net assets increased by \$12,900,000 - \$12,000,000 = \$900,000. Deductions are \$1,500,000 + \$90,000 = \$1,590,000, so total additions are \$900,000 + \$1,590,000 = \$2,490,000. The other additions are \$480,000 + \$760,000 + \$200,000 = \$1,440,000, which leaves employer contributions of \$2,490,000 - \$1,440,000 = \$1,050,000.
+
+```drawing
+id: FIG-BAR-01481
+# What came in was paid out or is still there
+text: Bars to compare. In: $1,440,000 (income and participants) and $1,050,000 (from Kodiak). Out, or still in the plan: $1,590,000 (benefits and expenses) and $900,000 (growth in net assets).
+stack max=2490000 In
+- gray 1440000 $1,440,000 ;; Income and participants
+- green 1050000 $1,050,000 ;; From Kodiak
+stack max=2490000 Out, or still in the plan
+- dark 1590000 $1,590,000 ;; Benefits and expenses
+- gray 900000 $900,000 ;; Growth in net assets
+```
 
 </MultipleChoice>

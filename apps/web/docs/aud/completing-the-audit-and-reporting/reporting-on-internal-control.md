@@ -53,6 +53,17 @@ Honeycomb & Hollow LLP audits the financial statements of each of the following 
 
 Section 404(a) requires the management of every public company to assess and report on ICFR each year. Section 404(b) adds the auditor's attestation, an opinion on ICFR in an integrated audit under PCAOB standards, but only for accelerated and large accelerated filers. Non-accelerated filers and emerging growth companies give management's assessment without an auditor's opinion. A nonissuer may engage its auditor for an integrated audit under AICPA auditing standards (banks subject to FDICIA are a common example), but SOX does not require it.
 
+```drawing
+id: FIG-AUD-01340
+# The requirement takes three yes answers
+text: Questions in order. Is it a public company? If no: Not required, The private manufacturer. Is it an accelerated filer, large or not? If no: Management's report alone. Is it past being an emerging growth company? If no: Management's report alone. At the end: The auditor's opinion, too.
+fork
+- Is it a public company? | No > Not required ;; The private manufacturer
+- Is it an accelerated filer, large or not? | No > Management's report alone
+- Is it past being an emerging growth company? | No > Management's report alone
+- (end) The auditor's opinion, too
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01003">
@@ -140,6 +151,18 @@ In the integrated audit of Grizzly Industries, an issuer, the auditor has evalua
 
 Under PCAOB standards, the top-down approach begins at the financial statement level, evaluates entity-level controls, identifies significant accounts and disclosures and their relevant assertions, has the auditor understand the likely sources of misstatement, and then selects the controls to test. Walkthroughs, which follow a transaction from initiation through recording, are usually the way the auditor gains that understanding. Confirmations are substantive procedures, and the auditor tests the controls that matter rather than every control.
 
+```drawing
+id: FIG-AUD-01341
+# One sale, followed from start to finish
+text: A timeline. The order: Is the sale real? Shipping: Did it happen? The invoice: In the right period? The records: Revenue. Where could an error get in? A control there is one to test.
+timeline 0..12 pad=40
+- 1 w=300 The order ;; __Is the sale real?__
+- 4.4 w=300 Shipping ;; Did it happen?
+- 7.8 w=300 The invoice ;; In the right period?
+- 11 w=300 The records ;; Revenue
+small Where could an error get in? A control there is one to test.
+```
+
 </MultipleChoice>
 
 ### Timing of Tests and Changes in Controls {/* #timing-of-tests-and-changes-in-controls */}
@@ -188,6 +211,18 @@ Honeycomb & Hollow LLP performs the integrated audit of Polar Inc., an issuer wi
   > A representation by itself does not show how controls operated. The auditor decides what additional evidence about the remaining period it needs, based on risk and the other factors.
 
 The opinion on ICFR speaks as of year-end, so evidence from interim tests has to be carried forward. PCAOB standards require the auditor to determine what additional evidence it needs about the operation of the controls for the remaining period. The answer depends on the specific control and its risks, the interim results, the evidence obtained at the interim date, the length of the remaining period, and the possibility of significant changes in ICFR since then. For Polar, the auditor plans roll-forward procedures for October through December rather than repeating the year's testing or relying on a representation.
+
+```drawing
+id: FIG-AUD-01342
+# The tests stop in September, and the opinion does not
+text: A timeline. January 1. September 30: Controls tested. December 31: The opinion. A period: Tests of controls. A period: More evidence?
+timeline 0..12 pad=40
+- 0 w=260 January 1
+- 9 w=300 September 30 ;; Controls tested
+- 12 w=260 December 31 ;; The opinion
+- span green 0..9 Tests of controls
+- span gray 9..12 __=yellow More evidence?__
+```
 
 </MultipleChoice>
 
@@ -295,6 +330,18 @@ The auditor of Kodiak Partners, an issuer, finds that no control addressed the c
   > Classification depends on the likelihood and magnitude of the potential misstatement in each case. No account makes every deficiency in its controls a material weakness.
 
 In evaluating magnitude, the maximum amount by which an account balance can be overstated is generally its recorded amount, but understatements could be larger. Kodiak's deficiency concerns completeness: liabilities that should be recorded but are not. The \$80,000 balance therefore says nothing about how large the omission could be, and with no other control over completeness, a misstatement above the \$400,000 materiality may be reasonably possible. If so, the deficiency is a material weakness, whatever the recorded balance.
+
+```drawing
+id: FIG-AUD-01343
+# What is missing can be larger than what is there
+text: Three bars. Materiality is $400,000. If the liability is too high, it can be wrong by at most the $80,000 recorded. If liabilities are missing, the amount has no limit, and it may be more than materiality.
+stack max=600000 Materiality
+- gray 400000 $400,000
+stack max=600000 Most that it can be too high
+- gray 80000 $80,000 ;; All that is recorded
+stack max=600000 Most that it can be too low
+- (hatch) 600000 __No limit__ ;; Nobody checks what is missing
+```
 
 </MultipleChoice>
 
@@ -405,6 +452,16 @@ The management of Kodiak Partners, an issuer, refuses to let the auditor test co
 
 The opinion on ICFR has only three forms: unqualified when no material weakness exists, adverse when one or more material weaknesses exist, and a disclaimer when a scope restriction keeps the auditor from obtaining sufficient evidence, in which case the auditor may instead withdraw. There is no qualified ICFR opinion. Management's restriction blocks evidence about controls over a large part of Kodiak, so the auditor disclaims or withdraws.
 
+```drawing
+id: FIG-AUD-01344
+# Three opinions on internal control, and none is qualified
+text: Questions in order. Could the auditor get the evidence it needs? (Not for 40% of revenue). If no: Disclaim or withdraw. Is there a material weakness? If yes: Adverse opinion. At the end: Unqualified opinion.
+fork
+- Could the auditor get the evidence it needs? ;; Not for 40% of revenue | No > __Disclaim or withdraw__
+- Is there a material weakness? | Yes > Adverse opinion
+- (end) Unqualified opinion
+```
+
 </MultipleChoice>
 
 ### What the Report Contains {/* #what-the-report-contains */}
@@ -427,6 +484,16 @@ Grizzly Industries, an issuer, has a material weakness in inventory controls at 
   > When management's report on ICFR includes additional information, such as corrective actions taken after year-end, PCAOB standards require the auditor to disclaim an opinion on that information.
 
 PCAOB standards require the auditor to modify its ICFR report in several situations besides a material weakness, including when management's report on ICFR contains additional information, such as corrective actions taken after year-end. The auditor disclaims an opinion on that information. The opinion on ICFR itself still speaks as of December 31, Year 2, when the material weakness existed, so it remains adverse.
+
+```drawing
+id: FIG-AUD-01345
+# The fixes in January come after the day that counts
+text: A timeline. December 31, Year 2: Weakness exists: adverse opinion. January, Year 3: Corrective actions. A period: Disclaim an opinion on what comes later.
+timeline 0..10 pad=40
+- 2 w=460 __December 31, Year 2__ ;; Weakness exists: // adverse opinion
+- 7.5 w=420 January, Year 3 ;; Corrective actions
+- span gray 2..10 Disclaim an opinion on what comes later
+```
 
 </MultipleChoice>
 
@@ -645,5 +712,18 @@ Kodiak Partners, an issuer, has a material weakness in controls over accrued lia
   > There is no qualified opinion on ICFR. A material weakness makes ICFR ineffective, so the ICFR opinion is adverse.
 
 The two opinions answer different questions. The financial statement opinion depends on whether the statements are fairly presented: an uncorrected misstatement that is material but not pervasive leads to a qualified opinion. The ICFR opinion depends on whether controls were effective as of year-end: a material weakness makes it adverse, and there is no qualified ICFR opinion. So an adverse ICFR opinion can go with a qualified opinion on the statements.
+
+```drawing
+id: FIG-AUD-01346
+# A correction would change only one of the opinions
+text: A table. Financial statements, If corrected: Unqualified; Not corrected: Qualified. Internal control, If corrected: Adverse; Not corrected: Adverse.
+table The understatement | If corrected | Not corrected
+- Financial statements | Unqualified | __Qualified__
+- Internal control | Adverse | Adverse
+[phone]
+table | If corrected | Not corrected
+- Statements | Unqualified | __Qualified__
+- Internal control | Adverse | Adverse
+```
 
 </MultipleChoice>

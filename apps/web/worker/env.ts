@@ -25,6 +25,12 @@ export interface Env {
    *  wrangler.jsonc). */
   SITE_DATA_LIMIT?: RateLimit;
 
+  /** Where Cloudflare Web Analytics keeps the site's numbers, for
+   *  /admin/traffic (worker/traffic.ts): the account's ID, and the tag of the
+   *  site in Web Analytics. */
+  ANALYTICS_ACCOUNT?: string;
+  ANALYTICS_SITE?: string;
+
   // Secrets. Ask AI reports itself unavailable until the API key, the auth
   // secret, and at least one sign-in provider are set.
   ANTHROPIC_API_KEY?: string;
@@ -48,6 +54,9 @@ export interface Env {
    *  in previews, that encrypts sign-ins passed between them. Unset, previews
    *  sign in with the providers directly. */
   OAUTH_PROXY_SECRET?: string;
+  /** A Cloudflare API token that may read the account's analytics and nothing
+   *  else. Unset, /admin/traffic says how to make one. */
+  CLOUDFLARE_ANALYTICS_TOKEN?: string;
 
   /** Cloudflare Email Service, for verification and password reset emails
    *  (send_email in wrangler.jsonc, and worker/email.ts). */
@@ -59,6 +68,8 @@ export interface Env {
   /** For local testing only: another address for the Claude API, such as a
    *  mock server. Leave it unset in production. */
   ANTHROPIC_BASE_URL?: string;
+  /** The same for Cloudflare's API, which /admin/traffic reads. */
+  CLOUDFLARE_API_BASE_URL?: string;
   /** For local testing only: "1" prints each email's link to the console
    *  instead of sending it. */
   EMAIL_LOG?: string;

@@ -12,6 +12,8 @@ import type {
   ReviewInline,
   ReviewSegment,
   RichText,
+  Why,
+  WhyBlock,
 } from "@cpabear/core/simulation/types";
 
 /**
@@ -79,15 +81,22 @@ export const cell = (text: RichText, align?: Align): GridCell =>
   align ? { kind: "text", text, align } : { kind: "text", text };
 
 /** A numeric entry, keyed to `answer`. Plain whole numbers unless `format` says otherwise. */
-export const num = (answer: number, why: RichText, format: NumberFormat = AMOUNT): GridCell => ({
+export const num = (answer: number, why: Why, format: NumberFormat = AMOUNT): GridCell => ({
   kind: "number",
   format,
   answer,
   why,
 });
 
+/** A syntax breakdown in an explanation: a line for each part of the code, its
+ *  name after a bar ("Amount | the column to add up"). */
+export const breakdown = (...lines: string[]): WhyBlock => ({
+  kind: "breakdown",
+  code: lines.join("\n"),
+});
+
 /** An option list, keyed by the text of the right option. */
-export function pick(options: string[], answer: string, why: RichText): GridCell {
+export function pick(options: string[], answer: string, why: Why): GridCell {
   const index = options.indexOf(answer);
   if (index === -1) throw new Error(`"${answer}" is not one of the options: ${options.join(" | ")}`);
   return { kind: "options", options, answer: index, why };
@@ -96,7 +105,7 @@ export function pick(options: string[], answer: string, why: RichText): GridCell
 /** A maker of option cells that share one list, such as a list of assertions. */
 export const picker =
   (options: string[]) =>
-  (answer: string, why: RichText): GridCell =>
+  (answer: string, why: Why): GridCell =>
     pick(options, answer, why);
 
 /** A response table. Every row needs as many cells as `widths` has columns. */
@@ -118,7 +127,7 @@ export function segment(
   original: string,
   alternatives: string[],
   answer: string | "original" | "delete",
-  why: RichText,
+  why: Why,
 ): ReviewSegment {
   let key: ReviewSegment["answer"];
   if (answer === "original" || answer === "delete") key = answer;
@@ -157,6 +166,6 @@ export const journal = (
   id: string,
   accounts: string[],
   answer: JournalLine[] | "none",
-  why: RichText[],
+  why: WhyBlock[],
   lines = 6,
 ): JournalBlock => ({ kind: "journal", id, accounts, lines, answer, why });

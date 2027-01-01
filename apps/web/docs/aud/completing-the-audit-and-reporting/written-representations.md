@@ -57,6 +57,23 @@ During the audit of Kodiak Partners, a nonissuer, Honeycomb & Hollow LLP conside
 
 Written representations are necessary but never sufficient evidence, and they do not replace procedures the auditor can perform. Their value is greatest for matters known only to management, especially intent. Classifying a debt security as held to maturity depends on management's intent and ability to hold it, so the auditor considers whether management's past actions are consistent with that intent and obtains a written representation about it. Existence of cash, inventory quantities, and quoted fair values are supported by confirmation, observation, and market prices.
 
+```drawing
+id: FIG-AUD-01398
+# Only intent has no witness outside Kodiak
+text: A table. Cash at the bank: The bank. Inventory on hand: The auditor's own test counts. Value of a listed stock: The market price. Intent to hold the debt security: Management, and its past actions.
+table What Kodiak asserts | Who or what can confirm it
+- Cash at the bank | The bank
+- Inventory on hand | The auditor's own test counts
+- Value of a listed stock | The market price
+- Intent to hold the debt security | __Management, and its past actions__
+[phone]
+table Kodiak asserts | What confirms it
+- Cash at the bank | The bank
+- Inventory on hand | Test counts
+- Value of a stock | The market price
+- Intent to hold | __Management__, and its past actions
+```
+
 </MultipleChoice>
 
 ---
@@ -269,6 +286,21 @@ In an integrated audit of Grizzly Inc., an issuer, management refuses to represe
 
 Failing to obtain the written representations PCAOB standards require, including management's refusal to give them, is a limitation on the scope of the audit of internal control. In that audit, a scope limitation leaves the auditor two choices: withdraw from the engagement or disclaim an opinion. PCAOB standards provide for no qualified opinion on internal control. The auditor also evaluates the effect of the refusal on its ability to rely on management's other representations, including those obtained in the audit of the financial statements.
 
+```drawing
+id: FIG-AUD-01399
+# The audit of internal control has no middle answer
+text: A table. Qualified opinion, Statements: Possible; Internal control: Not available. Disclaimer, Statements: Possible; Internal control: Possible. Withdrawal, Statements: Possible; Internal control: Possible.
+table After a scope limitation | Statements | Internal control
+- Qualified opinion | Possible | __=yellow Not available__
+- Disclaimer | Possible | Possible
+- Withdrawal | Possible | Possible
+[phone]
+table | Statements | Internal control
+- Qualified | Possible | __=yellow Never__
+- Disclaimer | Possible | Possible
+- Withdrawal | Possible | Possible
+```
+
 </MultipleChoice>
 
 ---
@@ -309,6 +341,18 @@ The auditor's report on Kodiak Partners covers Year 1 and Year 2. Kodiak's new C
   > The auditor may also ask those charged with governance for representations, but they do not replace the representations of management with responsibility for the financial statements.
 
 Written representations are requested from members of management with appropriate responsibility for the financial statements and knowledge of the matters, normally the CEO and CFO, and they cover all the financial statements and periods referred to in the auditor's report. A change in management does not shorten that period: the new CEO and CFO make the representations for Year 1 as well as Year 2, after making whatever inquiries they need to do so, and the letter is dated as of the date of the auditor's report.
+
+```drawing
+id: FIG-AUD-01400
+# The letter covers the report's years, not the signers' years
+text: A timeline of Year 1 and Year 2. The new CEO and CFO joined in March, Year 2, but their letter covers both years, because the auditor's report covers both.
+timeline 0..24 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 14 w=400 March, Year 2 ;; New CEO and CFO join
+- span gray 14..24 Their time at Kodiak
+- span green row=2 0..24 __What their letter covers__
+```
 
 </MultipleChoice>
 
@@ -369,6 +413,17 @@ Kodiak Partners' signed representation letter says that no customer may return g
   > When a written representation is inconsistent with other evidence, the auditor performs procedures to resolve the matter before deciding what it means for management's integrity and the opinion.
 
 Written representations are necessary but not sufficient evidence, and one that conflicts with other evidence calls for more work. The auditor performs procedures to resolve the inconsistency, such as confirming the return terms with the customer and asking the sales director and CFO about the email. If the matter stays unresolved, the auditor reconsiders the assessment of management's competence and integrity, the reliability of the other representations and evidence, and the possible effect on the opinion.
+
+```drawing
+id: FIG-AUD-01401
+# The letter and the email cannot both be right
+text: Bars to compare. The signed letter: returns within 30 days: 30 days. The sales director's email: returns within 180 days: 180 days. First find out which is true. Only then decide what it says about management.
+stack max=180 The signed letter: returns within 30 days
+- gray 30 30 days
+stack max=180 The sales director's email: returns within 180 days
+- dark 180 180 days
+small First find out which is true. Only then decide what it says about management.
+```
 
 </MultipleChoice>
 
@@ -479,6 +534,22 @@ Bear Co., a nonissuer, reports a \$2,000,000 note payable due in March, Year 2, 
 
 Classifying a short-term obligation as long-term depends on management's intent to refinance it on a long-term basis and its ability to do so. Intent exists in management's mind, so the auditor obtains a written representation about it from management with appropriate responsibilities, normally the CEO and CFO. Because representations are necessary but not sufficient, the auditor also obtains evidence of Bear's ability to refinance and considers whether management's past actions are consistent with its stated intent. The size of Bear's total liabilities does not change the evidence required.
 
+```drawing
+id: FIG-AUD-01402
+# Long-term takes intent and ability, and a letter shows one
+text: The note stays long-term: Management intends to refinance; Written representation: Matches its past actions; Bear is able to refinance; Other evidence: Such as a financing agreement.
+tree
+- The note stays long-term
+  - Management intends to refinance
+    - Written representation ;; Matches its past actions
+  - Bear is able to refinance
+    - __Other evidence__ ;; Such as a financing agreement
+[phone]
+table To stay long-term | Evidence
+- Intent to refinance | Written representation
+- Ability to refinance | __Such as a financing // agreement__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00861">
@@ -512,6 +583,18 @@ The auditor's report on Panda Industries, an issuer, is dated March 5, Year 2, e
   > Representations are dated to match the auditor's report dates, not the date of the event. A March 15 letter matches neither date in the report.
 
 Written representations are dated as of the date of the auditor's report, the date through which the auditor performs subsequent events procedures. A dual-dated report has two dates: March 5 for the report as a whole and March 19 for Note 11 alone. The March 5 letter supports the first, and an additional representation about the lawsuit and Note 11, as of March 19, supports the second. A new letter covering everything would be needed only if the auditor redated the entire report. (For a nonissuer, the auditor would ask for a little more as of the second date: whether any earlier representation has to change, and whether any other event has occurred that belongs in the statements.)
+
+```drawing
+id: FIG-AUD-01403
+# Two dates on the report, so two dates on the letters
+text: A timeline. March 5: Report date. March 15: Lawsuit filed. March 19: Date of Note 11. A period: First letter. A period: Second letter, on Note 11 alone.
+timeline -3..21 pad=0
+- 5 w=300 March 5 ;; Report date
+- 15 w=300 March 15 ;; Lawsuit filed
+- 19 w=300 March 19 ;; Date of Note 11
+- span gray -3..5 First letter
+- span green 5..19 Second letter, on Note 11 alone
+```
 
 </MultipleChoice>
 

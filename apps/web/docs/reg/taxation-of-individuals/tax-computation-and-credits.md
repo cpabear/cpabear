@@ -190,6 +190,27 @@ Iris, who files single, has 2026 regular taxable income of \$420,000 after deduc
 
 AMTI starts with regular taxable income and adds back the state and local tax deduction (\$25,000), the private activity bond interest (\$15,000), and the incentive stock option bargain element (\$60,000), for \$520,000. The mortgage interest and the general obligation bond interest need no adjustment. AMTI exceeds the \$500,000 phase-out threshold by \$20,000, so the exemption is \$90,100 - 50% × \$20,000 = \$80,100.
 
+```drawing
+id: FIG-REG-01287
+# Three add-backs carry Iris past the phase-out line
+text: A running total: Taxable income, $420,000; state taxes, plus $25,000; private bonds, plus $15,000; stock options, plus $60,000; AMTI, $520,000. The exemption shrinks from $500,000.
+bridge h=400 min=380000 $
+- (start) Taxable // income | 420000
+- State // taxes | +25000
+- Private // bonds | +15000
+- Stock // options | +60000
+- (total) green AMTI | 520000
+small The columns start at $380,000. The exemption shrinks from $500,000.
+[phone]
+table | Amount
+- Taxable income | $420,000
+- State taxes | 25,000
+- Private bonds | 15,000
+- Stock options | 60,000
+- (total) AMTI | $520,000
+small The exemption shrinks from $500,000.
+```
+
 </MultipleChoice>
 
 ### The Minimum Tax Credit {/* #the-minimum-tax-credit */}
@@ -235,6 +256,16 @@ Owen paid \$30,000 of AMT for 2026. With only his state and local tax add-back a
   > This assumes the credit must wait until Owen sells the shares. It can be used in any later year in which the regular tax exceeds the TMT, as it does in 2027.
 
 The minimum tax credit is the AMT caused by deferral items: \$30,000 of AMT less the \$6,000 Owen would have owed with only his exclusion items, or \$24,000. In 2027, the credit can reduce his tax only to his TMT, so he uses \$90,000 - \$80,000 = \$10,000, leaving a tax of \$80,000. The remaining \$24,000 - \$10,000 = \$14,000 carries forward to 2028 and later years.
+
+```drawing
+id: FIG-REG-01288
+# Only the AMT from the options comes back
+text: A bar. Owen's AMT for 2026: $30,000: $6,000 (never credited), $10,000 (used in 2027) and $14,000 (carried to 2028).
+stack max=30000 Owen's AMT for 2026: $30,000
+- (hatch) 6000 $6,000 ;; Never credited
+- gray 10000 $10,000 ;; Used in 2027
+- green 14000 __$14,000__ ;; Carried to 2028
+```
 
 </MultipleChoice>
 
@@ -378,6 +409,16 @@ Mia's two children, ages 5 and 8, are her qualifying children for the 2026 child
 
 Mia's tentative credit is 2 × \$2,200 = \$4,400, but she owes no tax, so the nonrefundable part has nothing to offset. The refundable portion is the lesser of the per-child maximum, 2 × \$1,700 = \$3,400, or 15% of earned income above \$2,500: 15% × \$10,000 = \$1,500. She receives \$1,500, and the rest of the credit is lost.
 
+```drawing
+id: FIG-REG-01289
+# Mia's wages, not her children, set the limit
+text: Columns. Credit for two children: $4,400. Most that is refundable: $3,400. 15% of wages over $2,500: $1,500.
+columns h=340 $
+- gray Credit for // two children | 4400
+- dark Most that is // refundable | 3400
+- green 15% of wages // over $2,500 | 1500
+```
+
 </MultipleChoice>
 
 ### Child and Dependent Care Credit {/* #child-and-dependent-care-credit */}
@@ -420,6 +461,16 @@ In 2026, Paula and Ray file jointly with AGI of \$110,000. Both work, and each e
   > This ignores the employer's dependent care assistance. Excluded assistance reduces the \$6,000 limit on eligible expenses dollar for dollar.
 
 Eligible expenses are capped at \$6,000 for two or more qualifying children, and the cap is reduced by excluded employer-provided dependent care assistance: \$6,000 - \$2,000 = \$4,000. Both spouses earn more than that, so the earned income limit does not bind. With AGI of \$110,000 on a joint return, the 2026 rate is 35%, which applies from just over \$43,000 of AGI until AGI passes \$150,000. The credit is \$4,000 × 35% = \$1,400.
+
+```drawing
+id: FIG-REG-01290
+# Ray's plan uses up part of the $6,000 cap
+text: A bar. Paid for day care: $9,000: $4,000 (counts, at 35%), $2,000 (Ray's plan) and $3,000 (over the cap).
+stack max=9000 Paid for day care: $9,000
+- green 4000 __$4,000__ ;; Counts, at 35%
+- dark 2000 $2,000 ;; Ray's plan
+- (hatch) 3000 $3,000 ;; Over the cap
+```
 
 </MultipleChoice>
 
@@ -483,6 +534,16 @@ In 2026, Ruth and Cal file jointly with AGI of \$96,000, all from Ruth's wages. 
   > This applies only the \$6,000 limit for two children. Eligible expenses also cannot exceed Cal's deemed earned income of \$5,000.
 
 Eligible expenses are the smallest of the amount paid (\$7,500), the \$6,000 limit for two or more qualifying individuals, and the lower-earning spouse's earned income. Cal had no earnings, but as a full-time student for ten months with two qualifying children, he is treated as earning \$500 × 10 = \$5,000. The couple's AGI of \$96,000 on a joint return is in the 35% range, so the credit is \$5,000 × 35% = \$1,750.
+
+```drawing
+id: FIG-REG-01291
+# Cal's ten months of school set the limit
+text: Columns. Paid to the day care: $7,500. Cap for two children: $6,000. Cal, at $500 a month: $5,000.
+columns h=340 $
+- gray Paid to the // day care | 7500
+- dark Cap for two // children | 6000
+- green Cal, at $500 // a month | 5000
+```
 
 </MultipleChoice>
 
@@ -551,6 +612,21 @@ In 2026, Rhea, a 35-year-old accountant who finished her bachelor's degree 12 ye
 
 Rhea fails the AOTC twice over: she has already completed four years of postsecondary education, and she is not enrolled at least half time in a degree program. The lifetime learning credit has no such limits and covers courses taken to acquire or improve job skills. It is 20% of up to \$10,000 of qualified expenses per return: 20% × \$3,000 = \$600, with no reduction because her MAGI is below the \$80,000 start of the single phase-out range.
 
+```drawing
+id: FIG-REG-01292
+# What rules out one credit does not touch the other
+text: A table. Finished her degree, AOTC: Fails; Lifetime learning: Allowed. Takes two courses, AOTC: Fails; Lifetime learning: Allowed. Pays $3,000, AOTC: $0; Lifetime learning: $600.
+table Rhea's facts | AOTC | Lifetime learning
+- Finished her degree | Fails | Allowed
+- Takes two courses | Fails | Allowed
+- Pays $3,000 | $0 | __$600__
+[phone]
+table Rhea | AOTC | Lifetime
+- Has a degree | Fails | Allowed
+- Two courses | Fails | Allowed
+- Pays $3,000 | $0 | __$600__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00564">
@@ -600,6 +676,16 @@ Eli is a full-time college sophomore in 2026 and the dependent of his parents, G
 
 Qualified expenses are the \$8,000 of tuition and required fees less the \$5,000 tax-free scholarship, or \$3,000; room and board never qualify. Eli is his parents' dependent, so only they can claim the credit, and the \$1,600 he paid counts as paid by them along with their own \$1,400. The AOTC is 100% of the first \$2,000 plus 25% of the next \$1,000, or \$2,250, with no phase-out at MAGI of \$140,000. Forty percent of it, \$900, is refundable.
 
+```drawing
+id: FIG-REG-01293
+# The scholarship comes off before the credit starts
+text: A bar. Eli's tuition and fees: $8,000: $5,000 (scholarship: no credit), $2,000 (100%: $2,000) and $1,000 (25%: $250).
+stack max=8000 Eli's tuition and fees: $8,000
+- (hatch) 5000 $5,000 ;; Scholarship: no credit
+- green 2000 $2,000 ;; 100%: $2,000
+- gray 1000 $1,000 ;; 25%: $250
+```
+
 </MultipleChoice>
 
 ### Adoption Credit {/* #adoption-credit */}
@@ -622,6 +708,16 @@ In 2026, Sam and Kay, who file jointly, finalize their adoption of a U.S. child 
   > This is the whole nonrefundable part. It first reduces the couple's \$6,000 tax to zero, and only the remainder carries forward.
 
 Because the child has special needs, the couple's credit is the full \$17,670 regardless of their \$4,000 of actual expenses. The first \$5,120 is refundable and is treated like a tax payment. The remaining \$12,550 is nonrefundable: it reduces their \$6,000 tax to zero, so the refundable \$5,120 comes back to them in full, and the other \$6,550 of the nonrefundable part carries forward for up to five years.
+
+```drawing
+id: FIG-REG-01294
+# The credit pays out, wipes out the tax, and carries on
+text: A bar. Sam and Kay's credit: $17,670: $5,120 (refundable), $6,000 (against their tax) and $6,550 (carried to 2027).
+stack max=17670 Sam and Kay's credit: $17,670
+- gray 5120 $5,120 ;; Refundable
+- dark 6000 $6,000 ;; Against their tax
+- green 6550 __$6,550__ ;; Carried to 2027
+```
 
 </MultipleChoice>
 
@@ -714,6 +810,20 @@ Assume each of the following items would otherwise meet every requirement of the
 
 OBBBA ended the individual energy credits on different dates. The energy efficient home improvement credit stopped for property placed in service after 2025, the residential clean energy credit for expenditures made after 2025 (and an expenditure is made when installation is complete), and the clean vehicle credits for vehicles acquired after September 30, 2025. The credit for alternative fuel vehicle refueling property, which covers a home charger, lasted longest: it applies to property placed in service through June 30, 2026.
 
+```drawing
+id: FIG-REG-01295
+# The credit for home chargers lasted longest
+text: A timeline. September 30: Clean vehicles end. December 31: Home energy credits end. April: The charger. June 30: Chargers end. A period: Home charger credit.
+timeline 0..12 pad=60
+- year gray 0..6 2025
+- year gray 6..12 2026
+- 3 w=340 September 30 ;; Clean vehicles end
+- 6 w=340 December 31 ;; Home energy credits end
+- 10 w=220 April ;; The charger
+- 12 w=260 June 30 ;; Chargers end
+- span green 0..12 Home charger credit
+```
+
 </MultipleChoice>
 
 ### A Credit That Starts in 2027 {/* #a-credit-that-starts-in-2027 */}
@@ -772,6 +882,17 @@ Sid has no capital losses. His ordinary income is taxed at a marginal rate of 35
 
 Short-term capital gain is taxed as ordinary income: \$10,000 × 35% = \$3,500. Long-term gain on stock is taxed at 15% within Sid's range: \$20,000 × 15% = \$3,000. Long-term gain on collectibles, such as gold coins, is taxed at a maximum of 28%, which applies here because Sid's ordinary rate is higher: \$10,000 × 28% = \$2,800. The total is \$9,300.
 
+```drawing
+id: FIG-REG-01296
+# The same $10,000 of gain is taxed at three rates
+text: Columns. Stock held 8 months: $3,500. Gold held 5 years: $2,800. Stock held 3 years: $1,500. The tax on each $10,000 of gain.
+columns h=340 $
+- gray Stock held // 8 months | 3500
+- dark Gold held // 5 years | 2800
+- green Stock held // 3 years | 1500
+small The tax on each $10,000 of gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00570">
@@ -788,6 +909,16 @@ Dale and Gina file jointly for 2026. Their regular taxable income is \$300,000, 
   > This is the tentative minimum tax. The AMT is only the excess of the TMT over the regular tax.
 
 AMTI of \$400,000 less the \$140,200 exemption leaves \$259,800. The \$100,000 of qualified dividends in it is taxed at 15%, or \$15,000, and the other \$159,800 at 26%, or \$41,548, because it is below the \$244,500 breakpoint. The TMT is \$56,548, and the AMT is \$56,548 - \$48,424 = \$8,124.
+
+```drawing
+id: FIG-REG-01297
+# The dividends keep their 15% in the TMT
+text: A bar. Dale and Gina's AMTI: $400,000: $140,200 (exempt), $159,800 (26%: $41,548) and $100,000 (15%: $15,000).
+stack max=400000 Dale and Gina's AMTI: $400,000
+- (hatch) 140200 $140,200 ;; Exempt
+- gray 159800 $159,800 ;; 26%: $41,548
+- green 100000 $100,000 ;; 15%: $15,000
+```
 
 </MultipleChoice>
 
@@ -856,5 +987,15 @@ In 2026, Gus and Ivy file jointly with MAGI of \$170,000. Both take graduate cou
   > This skips the phase-out. MAGI of \$170,000 is in the joint phase-out range, so the credit is cut in half.
 
 The lifetime learning credit is 20% of up to \$10,000 of qualified expenses per return, however many students the return covers. Gus and Ivy paid \$13,000, so the credit before the phase-out is 20% × \$10,000 = \$2,000. Their MAGI is \$10,000 into the \$20,000 phase-out range, so the credit is reduced by \$10,000 ÷ \$20,000 = 50%, to \$1,000. The credit is nonrefundable.
+
+```drawing
+id: FIG-REG-01298
+# One $10,000 limit covers the whole return
+text: A bar. Their tuition: $13,000: $7,000 (Gus), $6,000 (Ivy) and Limit: $10,000.
+stack max=14000 Their tuition: $13,000
+- gray 7000 $7,000 ;; Gus
+- dark 6000 $6,000 ;; Ivy
+- (mark) 10000 Limit: $10,000
+```
 
 </MultipleChoice>

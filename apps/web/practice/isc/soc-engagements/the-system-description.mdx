@@ -86,6 +86,16 @@ Grizzly Inc. calculates employers' payroll, deposits their payroll taxes, and fi
 
 Because management writes its own control objectives in SOC 1®, AT-C section 320 directs the service auditor to evaluate whether they are reasonable in the circumstances: whether they cover the services that affect user entities' financial statements. Grizzly's tax deposits and filings determine amounts the employers report, so objectives that cover payroll calculation, access, and changes but not taxes are incomplete. Grizzly should add an objective for the tax service, with the controls designed to achieve it. If management would not, the service auditor would consider the effect on the opinion on the description. SOC 2® has no counterpart to this judgment, because its criteria are fixed.
 
+```drawing
+id: FIG-ISC-00676
+# Two services have no objective at all
+text: A table. Calculates payroll: Payroll calculation. Deposits payroll taxes: None. Files the tax returns: None.
+table Grizzly's service | Its control objective
+- Calculates payroll | Payroll calculation
+- Deposits payroll taxes | __None__
+- Files the tax returns | __None__
+```
+
 </MultipleChoice>
 
 ## Transactions, Errors, and Other Events {/* #transactions-errors-and-other-events */}
@@ -212,6 +222,16 @@ Polar Inc. commits that a failure will never cost customers more than one day of
 
 DC4 requires disclosure of system incidents that resulted from controls that were not suitably designed or operating effectively, or that otherwise caused a significant failure to achieve a commitment or requirement. Polar's backup failure meets both conditions, and a disclosure of its nature, timing, extent (or effect), and disposition makes the description right. It does not cure the control failure behind it. The service auditor still evaluates whether the related criteria were met, and an incident like this one, which broke a commitment, often leads to a modified opinion on design or operating effectiveness.
 
+```drawing
+id: FIG-ISC-00677
+# Telling customers does not give the data back
+text: Bars to compare. The most that Polar said could be lost: 1 day. What was lost: 9 days (disclosed, but still a broken commitment).
+stack max=9 The most that Polar said could be lost
+- gray 1 1 day
+stack max=9 What was lost
+- green 9 9 days ;; Disclosed, but still a broken commitment
+```
+
 </MultipleChoice>
 
 ## DC5 and DC6: Controls and CUECs {/* #dc5-and-dc6-controls-and-cuecs */}
@@ -309,6 +329,16 @@ Panda Industries' SOC 2® Type 2 description carves out Kingfisher Industries, w
 
 A review of a vendor's SOC report is a monitoring control only if it checks that the report covers the services the service organization uses and enough of its period, reads the opinion and any deviations, evaluates their effect and follows up on them, and confirms that the service organization performs the CUECs the report lists. Kingfisher's report covers Dallas and Reno, not the Phoenix data center that hosts Panda's servers, so its unmodified opinion tells Panda nothing about the controls it relies on. Panda is in the position of a service organization whose vendor has no SOC report and must monitor in other ways: periodic site visits, questionnaires answered with supporting evidence, regular reviews of performance against the service level agreement, or watching outside sources such as complaints and news of incidents. Kingfisher remains a carved-out subservice organization with its CSOCs either way.
 
+```drawing
+id: FIG-ISC-00678
+# A clean report on the wrong buildings
+text: Dallas: In the report. Reno: In the report. Phoenix: Holds Panda's servers: not in the report.
+cards h=200
+- ![data-center] Dallas ;; In the report
+- ![data-center] Reno ;; In the report
+- ![data-center] Phoenix ;; Holds Panda's servers: // __not in the report__
+```
+
 </MultipleChoice>
 
 ## Shared Responsibility With a Cloud Provider {/* #shared-responsibility-with-a-cloud-provider */}
@@ -350,6 +380,20 @@ Employers collect their employees' personal information, give them notice and ch
   > DC8 asks the description to identify any applicable criterion that is not relevant to the system and to give the reason, here that the employers, not Grizzly, obtain consent.
 
 DC8 asks the description to identify any applicable criterion that is not relevant to the system, and why. A criterion is not relevant when the activity it addresses is not part of the system. Because the employers collect the information, give the employees their choices, and obtain consent before Grizzly receives the data, choice and consent are not part of Grizzly's system, and P2.1 may be identified as not relevant. The description must say so and give that reason rather than leave readers to guess. Describing consent controls that Grizzly does not perform would misstate the system, and the employers are user entities, not vendors.
+
+```drawing
+id: FIG-ISC-00679
+# Consent comes before the data reaches Grizzly
+text: A timeline. Collect the data. Give notice and choices. Obtain consent: P2.1. Send the data. Enroll in benefits. A period: The employers' part. A period: Grizzly's system.
+timeline 0..4
+- 0 w=340 Collect the data
+- 1 w=340 Give notice // and choices
+- 2 w=340 __Obtain consent__ ;; P2.1
+- 3 w=340 Send the data
+- 4 w=340 Enroll in benefits
+- span gray 0..3 The employers' part
+- span green 3..4 Grizzly's system
+```
 
 </MultipleChoice>
 

@@ -190,6 +190,25 @@ Each of Panda Industries' four significant accounting estimates falls within the
 
 In forming the opinion, the auditor evaluates the qualitative aspects of the entity's accounting practices, including indicators of possible bias in management's judgments. Each of Panda's estimates is within the auditor's range, so none is a misstatement on its own. But four estimates that all lean toward higher income, in a year when a small margin decides management's bonuses, are an indicator of possible bias. The auditor considers whether the combined effect of that bias and any uncorrected misstatements makes the financial statements as a whole materially misleading, and also reconsiders whether its risk assessment and procedures for the estimates were adequate.
 
+```drawing
+id: FIG-AUD-01325
+# Each estimate is acceptable, and all four lean one way
+text: Four lines, one for each estimate, from the end of the auditor's range that gives lower net income to the end that gives higher net income. On every line, Panda's estimate is a dot at the end for higher net income.
+svg w=1300 h=430
+<text x="330" y="36" class="ax">Lower net income</text><text x="1180" y="36" class="ax" text-anchor="end">Higher net income</text>
+<text x="0" y="114">Estimate 1</text><path d="M330 102H1180" stroke="var(--line)" stroke-width="10" /><circle cx="1150" cy="102" r="17" fill="var(--green)" />
+<text x="0" y="204">Estimate 2</text><path d="M330 192H1180" stroke="var(--line)" stroke-width="10" /><circle cx="1120" cy="192" r="17" fill="var(--green)" />
+<text x="0" y="294">Estimate 3</text><path d="M330 282H1180" stroke="var(--line)" stroke-width="10" /><circle cx="1160" cy="282" r="17" fill="var(--green)" />
+<text x="0" y="384">Estimate 4</text><path d="M330 372H1180" stroke="var(--line)" stroke-width="10" /><circle cx="1135" cy="372" r="17" fill="var(--green)" />
+[phone]
+svg w=760 h=430
+<text x="200" y="36" class="ax">Lower income</text><text x="750" y="36" class="ax" text-anchor="end">Higher income</text>
+<text x="0" y="114">First</text><path d="M200 102H750" stroke="var(--line)" stroke-width="10" /><circle cx="725" cy="102" r="17" fill="var(--green)" />
+<text x="0" y="204">Second</text><path d="M200 192H750" stroke="var(--line)" stroke-width="10" /><circle cx="700" cy="192" r="17" fill="var(--green)" />
+<text x="0" y="294">Third</text><path d="M200 282H750" stroke="var(--line)" stroke-width="10" /><circle cx="732" cy="282" r="17" fill="var(--green)" />
+<text x="0" y="384">Fourth</text><path d="M200 372H750" stroke="var(--line)" stroke-width="10" /><circle cx="712" cy="372" r="17" fill="var(--green)" />
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00871">
@@ -206,6 +225,15 @@ Analytical procedures near the end of the audit of Cub Entertainment show an une
   > Written representations support other evidence but cannot replace it, least of all for a change that the evidence does not explain.
 
 The overall analytical review near the end of the audit asks whether the financial statements are consistent with the auditor's understanding of the entity. A gross margin that rose eight points with no change in prices or product mix is not, and the earlier tests did not explain it. The auditor investigates the difference by inquiring of management, obtaining evidence about the response, and performing other procedures as necessary, and it may need to revise its risk assessment. Only after that work can the auditor decide whether the evidence supports its opinion.
+
+```drawing
+id: FIG-AUD-01326
+# Nothing in the business explains the last eight points
+text: A bar. Gross margin of 39%: 31% (with the same prices and mix) and 8 points (investigate).
+stack max=45 Gross margin of 39%
+- gray 31 31% ;; With the same prices and mix
+- green 8 __8 points__ ;; Investigate
+```
 
 </MultipleChoice>
 
@@ -273,6 +301,21 @@ The auditor will disclaim an opinion on Sloth Security's financial statements be
 
 When the auditor expresses an adverse opinion or disclaims an opinion on the financial statements as a whole, the same report may not include an unmodified opinion on a single statement or on specific elements, accounts, or items of the statements. Such a piecemeal opinion would contradict the overall conclusion and appear to outweigh it. This differs from separate opinions on separate statements, such as an unmodified opinion on the balance sheet and a disclaimer on the income statement, where no opinion covers the statements as a whole.
 
+```drawing
+id: FIG-AUD-01327
+# A part may not contradict the whole
+text: A table. On the whole, What Sloth asks for: A disclaimer; Statement by statement: No opinion. On a part, What Sloth asks for: Unmodified, on cash; Statement by statement: Unmodified, on the balance sheet. In one report?, What Sloth asks for: No; Statement by statement: Yes.
+table | What Sloth asks for | Statement by statement
+- On the whole | A disclaimer | No opinion
+- On a part | Unmodified, on cash | Unmodified, on the balance sheet
+- (total) In one report? | __No__ | Yes
+[phone]
+table | Sloth's request | One by one
+- The whole | A disclaimer | No opinion
+- A part | Unmodified, on cash | Unmodified, on the balance sheet
+- (total) One report? | __No__ | Yes
+```
+
 </MultipleChoice>
 
 ### Reporting on a Single Statement or Element {/* #reporting-on-a-single-statement-or-element */}
@@ -308,6 +351,21 @@ Kodiak Partners, a nonissuer, engages an auditor to audit only its balance sheet
   > A disclaimer is for a pervasive inability to obtain evidence. Nothing limited the auditor's access to evidence about the balance sheet it was engaged to audit.
 
 An auditor may be engaged to audit a single financial statement, such as a balance sheet. Such an engagement has a limited reporting objective, not a scope limitation, as long as the auditor's access to the records is not limited and it performs all the procedures it considers necessary. Kodiak gave full access, the procedures were complete, and the audit found no material misstatements, so the auditor expresses an unmodified opinion on the balance sheet.
+
+```drawing
+id: FIG-AUD-01328
+# Asked for less is not the same as shown less
+text: A table. What is missing, Limited objective: The other statements; Scope limitation: Evidence. Access to records, Limited objective: Full, as at Kodiak; Scope limitation: Cut off. Opinion, Limited objective: Unmodified; Scope limitation: Modified, if material.
+table | Limited objective | Scope limitation
+- What is missing | The other statements | Evidence
+- Access to records | Full, as at Kodiak | Cut off
+- (total) Opinion | __Unmodified__ | Modified, if material
+[phone]
+table | Limited objective | Scope limitation
+- Missing | Other statements | Evidence
+- Records | All open | Cut off
+- (total) Opinion | __Unmodified__ | Modified
+```
 
 </MultipleChoice>
 
@@ -407,6 +465,20 @@ The group auditor of Bear Co., a nonissuer, will involve the auditors of a subsi
   > The component work serves the group audit. Nothing in the group audit calls for a separate opinion on Sloth's own statements.
 
 Under the revised AICPA group audit standard, the group auditor addresses aggregation risk, the risk that small misstatements at several components add up to an amount that is material to the group financial statements, by setting component performance materiality lower than group performance materiality. Component auditors that the group auditor involves are members of the engagement team, and the group report does not mention them. Stating the portion of the group audited by others applies only when the group auditor makes reference to a referred-to auditor.
+
+```drawing
+id: FIG-AUD-01329
+# At $400,000 each, two components could miss too much
+text: Bars to compare. Group performance materiality: $400,000. If two components were each tested to $400,000: Up to $400,000 (Sloth) and Up to $400,000 (another component). With Sloth at $150,000: $150,000 (Sloth) and Room for the others.
+stack max=800000 Group performance materiality
+- gray 400000 $400,000
+stack max=800000 If two components were each tested to $400,000
+- dark 400000 Up to $400,000 ;; Sloth
+- dark 400000 Up to $400,000 ;; Another component
+stack max=800000 With Sloth at $150,000
+- green 150000 $150,000 ;; Sloth
+- (hatch) 250000 Room for the others
+```
 
 </MultipleChoice>
 
@@ -516,6 +588,21 @@ To test the existence of 40 of Panda Industries' customer balances, the auditor 
 
 Every audit requires sufficient appropriate evidence: enough of it (sufficiency) and of good enough quality (appropriateness, meaning relevance and reliability). Replacing client-printed copies with confirmations received directly from customers tests the same 40 balances for the same assertion, so the quantity of evidence and its relevance to existence are unchanged. Its reliability rises, because evidence obtained directly by the auditor from independent outside sources is more reliable than evidence produced by the client. So the change improves the appropriateness of the evidence.
 
+```drawing
+id: FIG-AUD-01330
+# Only the reliability of the evidence changes
+text: A table. How much evidence, Printed by Panda's staff: 40 balances; Sent by the customers: 40 balances. Relevant to, Printed by Panda's staff: Existence; Sent by the customers: Existence. Reliability, Printed by Panda's staff: Lower; Sent by the customers: Higher.
+table | Printed by Panda's staff | Sent by the customers
+- How much evidence | 40 balances | 40 balances
+- Relevant to | Existence | Existence
+- Reliability | Lower | __Higher__
+[phone]
+table | From Panda | From customers
+- How much | 40 balances | 40 balances
+- Relevant to | Existence | Existence
+- Reliability | Lower | __Higher__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00881">
@@ -532,6 +619,21 @@ In its first audit of Kodiak Partners, for Year 2, the auditor could not verify 
   > An adverse opinion is for misstatements that are material and pervasive. Management's refusal to correct a misstatement that is material but not pervasive leads to a qualified opinion.
 
 In forming the opinion, the auditor evaluates whether uncorrected misstatements are material, and the report covers each statement, with opinions that need not match. The \$140,000 overstatement exceeds the \$100,000 materiality and is not pervasive, so it calls for a qualified opinion on each statement it misstates: the balance sheet, through receivables, and the income statement, through revenue. The unverified opening inventory affects Year 2 cost of sales but not the year-end balance sheet, and its possible effects are material but not pervasive, which is a second reason to qualify the opinion on the income statement. So both opinions are qualified.
+
+```drawing
+id: FIG-AUD-01331
+# Two problems, and which statement each one reaches
+text: A table. Receivables and revenue, $140,000 too high, Balance sheet: Misstated; Income statement: Misstated. Opening inventory, not verified, Balance sheet: No effect; Income statement: Not enough evidence. Opinion, Balance sheet: Qualified; Income statement: Qualified.
+table | Balance sheet | Income statement
+- Receivables and revenue, $140,000 too high | __Misstated__ | Misstated
+- Opening inventory, not verified | No effect | Not enough evidence
+- (total) Opinion | Qualified | Qualified
+[phone]
+table | Balance sheet | Income
+- $140,000 too high | __Misstated__ | Misstated
+- Opening inventory | No effect | No evidence
+- (total) Opinion | Qualified | Qualified
+```
 
 </MultipleChoice>
 
@@ -566,5 +668,15 @@ Honeycomb & Hollow LLP audits Bear Co., a nonissuer. Another independent, compet
   > Bear has no securities registered with the SEC, so it is a nonissuer and its group audit follows GAAS. A subsidiary's status does not change its parent's.
 
 The client's status decides the standards. Panda's bonds registered with the SEC make it an issuer, so its audit follows PCAOB standards, while Bear, a nonissuer, is audited under GAAS. In the group audit of Bear, Honeycomb may make reference to the other firm's audit of Panda if the conditions are met: the audit followed standards that permit reference, such as GAAS or PCAOB standards; the report is not restricted; and the other firm is independent and competent. Panda also uses Bear's framework, so the added conditions for a component on a different framework do not arise. All are met, so Honeycomb may make reference, stating in its report the portion of the group that Panda represents.
+
+```drawing
+id: FIG-AUD-01332
+# Each company's own status picks its auditing standards
+text: The Bear group: Bear: A nonissuer: GAAS, by Honeycomb; Panda: Registered bonds: PCAOB standards, by the other firm.
+tree
+- The Bear group
+  - Bear ;; A nonissuer: GAAS, by Honeycomb
+  - Panda ;; __Registered bonds__: PCAOB standards, by the other firm
+```
 
 </MultipleChoice>

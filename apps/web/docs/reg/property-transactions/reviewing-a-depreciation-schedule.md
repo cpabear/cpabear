@@ -61,6 +61,17 @@ In April 2026, Bear Co. buys a new SUV with a gross vehicle weight rating of 5,8
 
 The log shows 15,000 ÷ 20,000 = 75% business use, and because the president owns more than 5% of Bear, the commuting and personal miles cannot count as business use. Business use is more than 50%, so the SUV qualifies for bonus depreciation on its business-use basis of \$48,000 × 75% = \$36,000. At 5,800 pounds it is a passenger automobile, so the first-year cap of \$20,300, reduced to \$20,300 × 75% = \$15,225, limits the deduction.
 
+```drawing
+id: FIG-REG-00955
+# The president's personal miles shrink the cap too
+text: Bars to compare. Bonus on the business part: $36,000: $36,000 (75% of $48,000). The cap: $20,300: $15,225 (75%: deductible).
+stack max=36000 Bonus on the business part: $36,000
+- gray 36000 $36,000 ;; 75% of $48,000
+stack max=36000 The cap: $20,300
+- green 15225 __$15,225__ ;; 75%: deductible
+- (hatch) 5075
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00372">
@@ -77,6 +88,17 @@ In February 2026, Cub Bakery Inc., a calendar-year corporation, signed a letter 
   > This claims a full year of amortization, \$270,000 ÷ 15. Amortization starts in the month the intangible is acquired, so 2026 gets only 4 months.
 
 A customer list is a Section 197 intangible, amortized straight-line over 180 months beginning with the month it is acquired. The \$270,000 cost, which includes the deposit, gives \$270,000 ÷ 180 = \$1,500 a month. Cub acquired the list when the purchase closed on September 10, so it amortizes September through December: \$1,500 × 4 = \$6,000. Only the purchase agreement shows this; the reviewer corrects the start month on the schedule.
+
+```drawing
+id: FIG-REG-00956
+# Seven months of the draft came before the purchase
+text: A timeline. February: Letter of intent, deposit. September 10: The purchase closes. A period: 4 months: $6,000.
+timeline 0..12 pad=0
+- 1.5 w=420 February ;; Letter of intent, deposit
+- 8.3 w=420 September 10 ;; The purchase closes
+- span green 8..12 4 months: $6,000
+- year gray 0..12 2026
+```
 
 </MultipleChoice>
 
@@ -125,6 +147,27 @@ Under a written binding contract signed on November 15, 2024, Panda Industries b
   > This uses the 100% bonus rate. Property bought under a binding contract signed before January 20, 2025, is acquired on the contract date, so it gets 20% when placed in service in 2026.
 
 Because Panda signed the binding contract before January 20, 2025, the machine was acquired then, and the old phase-down schedule gives it a 20% bonus rate when placed in service in 2026. The provisions apply in order. Section 179 expenses \$100,000, leaving \$300,000. Bonus depreciation is 20% × \$300,000 = \$60,000, leaving \$240,000. MACRS for the first year is \$240,000 × 14.29% = \$34,296. The total is \$100,000 + \$60,000 + \$34,296 = \$194,296.
+
+```drawing
+id: FIG-REG-00957
+# Each rule works on what the one before it left
+text: A running total: Cost, $400,000; Section 179, minus $100,000; bonus, 20%, minus $60,000; MACRS, 14.29%, minus $34,296; for later years, $205,704. Panda deducts $194,296 in 2026.
+bridge h=380 $
+- (start) Cost | 400000
+- Section 179 | -100000
+- Bonus, 20% | -60000
+- MACRS, // 14.29% | -34296
+- (total) For later // years | 205704
+small Panda deducts $194,296 in 2026.
+[phone]
+table | Amount
+- Cost | $400,000
+- Section 179 | (100,000)
+- Bonus, 20% | (60,000)
+- MACRS, 14.29% | (34,296)
+- (total) For later years | $205,704
+small Panda deducts $194,296 in 2026.
+```
 
 </MultipleChoice>
 
@@ -304,6 +347,21 @@ Which convention applies to the machinery and the computers?
 
 The 40% test compares the basis placed in service in the fourth quarter with the basis of all property placed in service during the year, leaving out residential rental and nonresidential real property and measuring basis after any Section 179 expense (but before bonus depreciation). The warehouse is left out, and the computers count at \$140,000 - \$60,000 = \$80,000. The fourth quarter holds \$80,000 ÷ (\$150,000 + \$80,000) = 34.8%, which is not more than 40%, so the machinery and computers both use the half-year convention. The warehouse uses the mid-month convention.
 
+```drawing
+id: FIG-REG-00958
+# Section 179 takes the computers back under the line
+text: Bars to compare. Before: $140,000 (computers: 48.3%), $150,000 (machinery) and 40%. After: $80,000 (computers: 34.8%), $150,000 (machinery) and 40%. The warehouse is in neither bar: buildings stay out of the test.
+stack max=290000 Before
+- green 140000 $140,000 ;; Computers: 48.3%
+- gray 150000 $150,000 ;; Machinery
+- (mark) 116000 40%
+stack max=290000 After
+- green 80000 $80,000 ;; Computers: 34.8%
+- gray 150000 $150,000 ;; Machinery
+- (mark) 92000 40%
+small The warehouse is in neither bar: buildings stay out of the test.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00378">
@@ -320,6 +378,25 @@ For 2026, Bear Co., a C corporation, elects to expense \$150,000 of new equipmen
   > This measures business income before bonus depreciation. The limit is taxable income after every other deduction, including bonus depreciation, so only \$140,000 is deductible.
 
 Section 179 is computed last. The business income limit is taxable income from the active business after every other deduction, including bonus depreciation and regular MACRS: \$400,000 - \$210,000 - \$50,000 = \$140,000. On Form 4562, line 9 is the \$150,000 elected, line 10 the \$30,000 carryover, line 11 the \$140,000 limit, and line 12 the lesser of \$180,000 and \$140,000. The remaining \$40,000 goes on line 13 and carries to 2027. Bonus depreciation can create a loss; Section 179 can only bring taxable income down to zero.
+
+```drawing
+id: FIG-REG-00959
+# Section 179 gets only the income that the others leave
+text: A running total: Income before these three, $400,000; bonus, minus $210,000; MACRS, minus $50,000; limit, $140,000. Bear has $180,000 to deduct, so $40,000 carries to 2027.
+bridge h=380 $
+- (start) Income before // these three | 400000
+- Bonus | -210000
+- MACRS | -50000
+- (total) Limit | 140000
+small Bear has $180,000 to deduct, so $40,000 carries to 2027.
+[phone]
+table | Amount
+- Income before these three | $400,000
+- Bonus | (210,000)
+- MACRS | (50,000)
+- (total) Limit | $140,000
+small Bear has $180,000 to deduct, so $40,000 carries to 2027.
+```
 
 </MultipleChoice>
 
@@ -405,6 +482,22 @@ Under a written binding contract signed on November 4, 2024, Kodiak Corp. bought
 
 The bonus rate depends on when the property was acquired and when it was placed in service. A written binding contract fixes the acquisition date on the day it is signed, so the 2024 contract leaves the machine on the old phase-down schedule: 40% for property placed in service in 2025, 20% in 2026, and nothing after 2026. The permanent 100% rate is only for property acquired after January 19, 2025. Placed in service in 2027, the machine gets no bonus depreciation, and regular MACRS gives \$250,000 × 14.29% = \$35,725. A schedule that wrote off the full cost at the 100% rate would overstate the deduction by \$214,275.
 
+```drawing
+id: FIG-REG-00960
+# The 2024 contract leaves nothing for 2027
+text: A table. 2025, Acquired by January 19, 2025: 40%; Acquired later: 100%. 2026, Acquired by January 19, 2025: 20%; Acquired later: 100%. 2027, Acquired by January 19, 2025: 0%; Acquired later: 100%.
+table Bonus rate if placed in service in | Acquired by January 19, 2025 | Acquired later
+- 2025 | 40% | 100%
+- 2026 | 20% | 100%
+- 2027 | __0%__ | 100%
+[phone]
+table In service | 2024 contract | New contract
+- 2025 | 40% | 100%
+- 2026 | 20% | 100%
+- 2027 | __0%__ | 100%
+small New: signed after January 19, 2025
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00382">
@@ -421,6 +514,17 @@ In June 2026, Grizzly Inc. buys a new SUV with a gross vehicle weight rating of 
   > Business use is more than 50%, so the business-use basis of \$70,000 × 80% = \$56,000 qualifies for 100% bonus depreciation, with no dollar cap.
 
 A vehicle with a gross vehicle weight rating over 6,000 pounds is not a passenger automobile, so the annual depreciation caps do not apply. Because business use is more than 50%, Grizzly claims 100% bonus depreciation on the business-use portion of the cost, \$70,000 × 80% = \$56,000. The \$32,000 limit applies only to a Section 179 election on such a vehicle. Had the rating been 6,000 pounds or less, the cap would have held the deduction to \$20,300 × 80% = \$16,240.
+
+```drawing
+id: FIG-REG-00961
+# Past 6,000 pounds, the cap is gone
+text: Bars to compare. As rated, 6,500 pounds: $56,000 (all of the business part). At 6,000 pounds or less: $16,240 (80% of the $20,300 cap).
+stack max=56000 As rated, 6,500 pounds
+- green 56000 $56,000 ;; All of the business part
+stack max=56000 At 6,000 pounds or less
+- gray 16240 $16,240 ;; 80% of the $20,300 cap
+- (hatch) 39760
+```
 
 </MultipleChoice>
 
@@ -460,6 +564,21 @@ In March 2026, Polar Co. buys a new \$50,000 sedan for its sales manager, who ne
 
 For an employer, an employee's personal use of a company car counts as qualified business use if its value is included in the employee's income, with withholding, and the employee is not a 5% owner or a related person. Polar's qualified business use is therefore 100%, the car qualifies for bonus depreciation, and the deduction is limited only by the first-year cap of \$20,300. Had the driver owned more than 5% of Polar, only the 40% of business miles would count, and the car would be limited to ADS straight-line.
 
+```drawing
+id: FIG-REG-00962
+# Who drives decides whether personal miles count
+text: Bars to compare. The manager: 40% (business), 60% (personal, taxed as wages) and Half. An owner: 40% (business), 60% (personal: does not count) and Half. An owner here is anyone with more than 5% of Polar.
+stack max=100 The manager
+- green 40 40% ;; Business
+- green 60 60% ;; Personal, taxed as wages
+- (mark) 50 Half
+stack max=100 An owner
+- green 40 40% ;; Business
+- (hatch) 60 60% ;; Personal: does not count
+- (mark) 50 Half
+small An owner here is anyone with more than 5% of Polar.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00385">
@@ -493,5 +612,15 @@ In May 2026, Grizzly Inc. places in service a new \$250,000 machine, 7-year prop
   > This deducts the full \$100,000 elected. Section 179 cannot exceed the taxable income from the business, \$60,000; the other \$40,000 carries forward.
 
 The business income limit holds the Section 179 deduction to \$60,000, and the remaining \$40,000 goes on Form 4562, line 13, as a carryover to 2027. Basis for MACRS is reduced by the full \$100,000 elected, not just the amount deducted, so MACRS is (\$250,000 - \$100,000) × 14.29% = \$21,435. The total is \$60,000 + \$21,435 = \$81,435.
+
+```drawing
+id: FIG-REG-00963
+# The $40,000 that waits comes off the basis too
+text: A bar. The machine: $250,000: $60,000 (deducted), $40,000 (waits) and $150,000 (MACRS: $21,435 in 2026).
+stack max=250000 The machine: $250,000
+- green 60000 $60,000 ;; Deducted
+- (hatch) 40000 $40,000 ;; Waits
+- gray 150000 $150,000 ;; MACRS: $21,435 in 2026
+```
 
 </MultipleChoice>

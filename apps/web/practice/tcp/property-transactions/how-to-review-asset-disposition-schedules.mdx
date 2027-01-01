@@ -65,6 +65,16 @@ In 2026, Cub Inc. defaulted on a \$110,000 recourse loan, and the lender reposse
 
 A repossession is a sale of the crane to the lender, and the Form 1099-A is often the only document that shows it. Because the loan is recourse, the transaction splits in two: a sale of the crane for its \$85,000 FMV, and cancellation of debt income only for debt the lender forgives. The crane's adjusted basis is \$200,000 - \$150,000 = \$50,000, so the gain is \$85,000 - \$50,000 = \$35,000, all of it §1245 recapture because it is less than the \$150,000 of depreciation. The \$25,000 deficiency is still owed, so it is not income in 2026; if the lender forgives it later, Cub will have cancellation of debt income then.
 
+```drawing
+id: FIG-TCP-01123
+# Debt that Cub still owes is not income
+text: A bar. The $110,000 loan: $50,000 (crane's basis), $35,000 (gain: up to the crane's value) and $25,000 (still owed).
+stack max=110000 The $110,000 loan
+- gray 50000 $50,000 ;; Crane's basis
+- green 35000 $35,000 ;; Gain: up to the crane's value
+- (hatch) 25000 $25,000 ;; Still owed
+```
+
 </MultipleChoice>
 
 ## Accuracy: Amount Realized and Adjusted Basis {/* #accuracy-amount-realized-and-adjusted-basis */}
@@ -86,6 +96,17 @@ In 2026, Grizzly Inc., a C corporation, sold an office building and its land, us
 
 Real property sold with its land is two assets that go in different parts of Form 4797, so the price must be split using the contract allocation or an appraisal. The building's share is \$1,000,000 - \$250,000 = \$750,000, and its adjusted basis is \$600,000 - \$180,000 = \$420,000, for a \$330,000 gain in Part III. There, Grizzly reports a §291 amount of 20% × \$180,000 (the lesser of the gain or the depreciation) = \$36,000 as ordinary income, and the rest is §1231 gain. The land's \$250,000 - \$150,000 = \$100,000 gain is §1231 gain in Part I. The total, \$430,000, matches the draft, but coding the building as land dropped the §291 amount.
 
+```drawing
+id: FIG-TCP-01124
+# One closing, two sales in two parts of the form
+text: A table. Price, Building: $750,000; Land: $250,000. Basis, Building: (420,000); Land: (150,000). Gain, Building: $330,000; Land: $100,000. Goes in, Building: Part III; Land: Part I.
+table | Building | Land
+- Price | $750,000 | $250,000
+- Basis | (420,000) | (150,000)
+- (total) Gain | $330,000 | $100,000
+- Goes in | Part III | Part I
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-01182">
@@ -102,6 +123,18 @@ In 2026, Panda Industries sold a machine, bought in 2022 for \$100,000, to an un
   > Basis is reduced by the \$70,000 allowable, for a \$15,000 gain, and depreciation missed on two consecutive returns is claimed through an automatic accounting method change for the year of sale.
 
 Section 1016(a)(2) reduces basis by depreciation allowed or allowable, so the machine's adjusted basis is \$100,000 - \$70,000 = \$30,000, and the sale for \$45,000 produces a \$15,000 gain, not the draft's \$15,000 loss. The missed \$30,000 is not lost. Because Panda missed it on two consecutive returns, it generally recovers it through an automatic accounting method change on Form 3115 filed for 2026, the year of sale, rather than by amending those returns.
+
+```drawing
+id: FIG-TCP-01125
+# The missed depreciation turns a loss into a gain
+text: Bars to compare. The draft's basis: $60,000: $45,000 (the price) and $15,000 (loss). Correct: the price of $45,000: $30,000 (basis, after all $70,000 allowable) and $15,000 (gain).
+stack max=60000 The draft's basis: $60,000
+- gray 45000 $45,000 ;; The price
+- (hatch) 15000 $15,000 ;; Loss
+stack max=60000 Correct: the price of $45,000
+- gray 30000 $30,000 ;; Basis, after all $70,000 allowable
+- green 15000 $15,000 ;; Gain
+```
 
 </MultipleChoice>
 
@@ -124,6 +157,19 @@ Kodiak Corp., a calendar-year corporation, bought a machine for \$120,000 in 202
 
 Property placed in service in an earlier year gets depreciation in the year of sale under the convention that applied when it was placed in service. Under the mid-quarter convention, a sale is treated as occurring at the middle of its quarter, so a sale in the second quarter (April through June) gets 37.5% of a full year: \$24,000 × 37.5% = \$9,000. Correcting the draft lowers the 2026 deduction by \$15,000 and raises the machine's adjusted basis by the same amount, so the gain on the sale falls by \$15,000 too.
 
+```drawing
+id: FIG-TCP-01126
+# Any sale in the quarter counts as mid-quarter
+text: A timeline. A period: 37.5% of the year. Mid-May: Treated as sold: $9,000.
+timeline pad=0 0..12
+- year gray 0..3 Quarter 1
+- year green 3..6 Quarter 2
+- year gray 6..9 Quarter 3
+- year gray 9..12 Quarter 4
+- span green 0..4.5 37.5% of the year
+- 4.5 w=420 __Mid-May__ ;; Treated as sold: $9,000
+```
+
 </MultipleChoice>
 
 ## Inherited and Gifted Property {/* #inherited-and-gifted-property */}
@@ -144,6 +190,16 @@ In 2023, Morgan's uncle gave her investment land with an adjusted basis of \$90,
   > This is the draft's loss, measured from her uncle's \$90,000 basis. When the value at the gift is lower, a loss is measured from that value.
 
 A donee normally takes the donor's adjusted basis, but under the dual basis rule, when the property was worth less than the donor's basis at the time of the gift, a loss is measured from that lower value. Morgan's basis for a loss is \$70,000, so her loss is \$70,000 - \$62,000 = \$8,000, a capital loss on Form 8949. The \$20,000 decline while her uncle owned the land was his, and the rule keeps it from passing to Morgan. Her basis for a gain would still be his \$90,000, but the price is below both bases, so only the loss basis matters.
+
+```drawing
+id: FIG-TCP-01127
+# The loss from the uncle's years never reaches Morgan
+text: A bar. The uncle's basis: $90,000: $62,000 (price in 2026), $8,000 (Morgan's loss) and $20,000 (lost before the gift).
+stack max=90000 The uncle's basis: $90,000
+- gray 62000 $62,000 ;; Price in 2026
+- green 8000 $8,000 ;; Morgan's // loss
+- (hatch) 20000 $20,000 ;; Lost before the gift
+```
 
 </MultipleChoice>
 
@@ -186,6 +242,21 @@ Ash owns 80% of the stock of Cub Inc. In 2026, he sold Cub a warehouse and its l
   > This applies §1239 to the building but deducts the land's loss. A loss on a sale to a corporation the seller owns more than 50% of is disallowed under §267.
 
 Character starts with the related party rules, asset by asset. The building's adjusted basis is \$400,000 - \$100,000 = \$300,000, so its gain is \$450,000 - \$300,000 = \$150,000. Straight-line depreciation leaves no §1250 recapture, but the warehouse is depreciable in the hands of Cub, a corporation Ash controls, so §1239 makes the whole gain ordinary income, reported in Form 4797, Part II. The land's \$160,000 - \$200,000 = \$40,000 loss is disallowed under §267 and cannot be netted against the building's gain. Ash reports \$150,000 of ordinary income and no deductible loss, \$40,000 more income than the draft.
+
+```drawing
+id: FIG-TCP-01128
+# Ash gets the worst of both rules
+text: A table. Gain (loss), Building: $150,000; Land: ($40,000). Rule for related parties, Building: Gain is ordinary; Land: Loss is disallowed. On the return, Building: $150,000; Land: $0.
+table | Building | Land
+- Gain (loss) | $150,000 | ($40,000)
+- Rule for related parties | Gain is ordinary | Loss is disallowed
+- (total) On the return | $150,000 | $0
+[phone]
+table | Building | Land
+- Result | $150,000 | ($40,000)
+- Rule | Ordinary | Disallowed
+- (total) Reported | $150,000 | $0
+```
 
 </MultipleChoice>
 
@@ -250,6 +321,18 @@ In 2024, Polar Inc. sold land used as a storage yard for eight years (adjusted b
 
 The gross profit percentage is fixed in the year of sale, so the reviewer checks the draft's percentage against the 2024 computation rather than accepting the converted figure. Gross profit is \$800,000 - \$350,000 - \$30,000 = \$420,000. The \$200,000 mortgage does not exceed Polar's basis plus selling expenses, so it is not a payment, and the contract price is \$800,000 - \$200,000 = \$600,000. The percentage is \$420,000 ÷ \$600,000 = 70%, so the 2026 installment gain is 70% × \$100,000 = \$70,000, a §1231 gain on land used in the business. The \$24,000 of interest is reported separately as interest income. The draft's 52.5% would understate the gain on every remaining payment.
 
+```drawing
+id: FIG-TCP-01129
+# The draft divided by the price, mortgage and all
+text: Bars to compare. The price: $800,000: $600,000 (contract price) and $200,000 (mortgage). The contract price: $600,000: $420,000 (gross profit: 70%) and $180,000 (basis left).
+stack max=800000 The price: $800,000
+- gray 600000 $600,000 ;; Contract price
+- (hatch) 200000 $200,000 ;; Mortgage
+stack max=800000 The contract price: $600,000
+- green 420000 $420,000 ;; Gross profit: 70%
+- gray 180000 $180,000 ;; Basis left
+```
+
 </MultipleChoice>
 
 ## Unrecaptured §1250 Gain Comes Out First {/* #unrecaptured-1250-gain-comes-out-first */}
@@ -270,6 +353,18 @@ In 2025, Jordan sold an office building on leased land (adjusted basis \$200,000
   > This treats the whole 2026 installment gain as unrecaptured §1250 gain. Only \$40,000 of the \$160,000 layer remained after 2025, and the net §1231 gain limits it further.
 
 The gain on the sale is \$500,000 - \$200,000 = \$300,000, with no §1250 recapture because the depreciation was straight-line, so the gross profit percentage is \$300,000 ÷ \$500,000 = 60%. The \$160,000 of the gain that reflects depreciation is unrecaptured §1250 gain, and it is taken into account first. The 2025 payment brought 60% × \$200,000 = \$120,000 of gain, all of it in the 25% layer, which leaves \$40,000. The 2026 payment brings 60% × \$150,000 = \$90,000, and its first \$40,000 is in the 25% layer. But the machine's \$70,000 loss is a §1231 loss, so Jordan's net §1231 gain for 2026 is \$90,000 - \$70,000 = \$20,000, and the 25% gain cannot exceed it. All \$20,000 is taxed at up to 25%.
+
+```drawing
+id: FIG-TCP-01130
+# The machine's loss shrinks the 25% layer
+text: Bars to compare. Gain on the 2026 payment: $90,000: $40,000 (what is left of the 25% layer) and $50,000 (at 0%, 15%, or 20%). After the machine's loss: $20,000: $20,000 (at up to 25%) and $70,000 (the loss).
+stack max=90000 Gain on the 2026 payment: $90,000
+- gray 40000 $40,000 ;; What is left of the 25% layer
+- dark 50000 $50,000 ;; At 0%, 15%, or 20%
+stack max=90000 After the machine's loss: $20,000
+- green 20000 $20,000 ;; At up to 25%
+- (hatch) 70000 $70,000 ;; The loss
+```
 
 </MultipleChoice>
 
@@ -334,6 +429,17 @@ In 2026, Panda Industries, a C corporation, exchanges a restaurant building and 
 
 Since 2018, only real property is like-kind, so the kitchen equipment Panda gives up is treated as sold for its \$60,000 FMV, with its own gain and its own recapture. Its adjusted basis is \$0, so the gain is \$60,000, and because that is less than the \$90,000 of bonus depreciation, all of it is §1245 ordinary income, computed in Form 4797, Part III. The real property exchange still qualifies: Panda gave the equipment as boot and received no boot, so it recognizes no gain on the restaurant building and land. The warehouse and land take the \$500,000 basis of the restaurant property, plus the equipment's \$0 basis and the \$60,000 gain, or \$560,000: their \$860,000 FMV less the \$300,000 deferred gain.
 
+```drawing
+id: FIG-TCP-01131
+# Panda's equipment is sold, and its building is exchanged
+text: A table. Value, Restaurant: $800,000; Equipment: $60,000. Basis, Restaurant: (500,000); Equipment: 0. Gain, Restaurant: 300,000; Equipment: 60,000. Taxed now, Restaurant: $0; Equipment: $60,000.
+table | Restaurant | Equipment
+- Value | $800,000 | $60,000
+- Basis | (500,000) | 0
+- Gain | 300,000 | 60,000
+- (total) Taxed now | $0 | __$60,000__
+```
+
 </MultipleChoice>
 
 ## Casualties and Thefts on Form 4684 {/* #casualties-and-thefts-on-form-4684 */}
@@ -354,6 +460,17 @@ In October 2026, a storm damaged a delivery truck that Kodiak Corp. used in its 
   > This deducts the whole adjusted basis with no reduction for the expected insurance, as if the truck had been destroyed and was uninsured.
 
 For business property that is only damaged, the loss is the lesser of the decline in FMV or the adjusted basis. The truck's value fell \$42,000 - \$18,000 = \$24,000, less than its \$30,000 basis. Reimbursements reduce the loss, including a claim still pending at year-end if recovery is reasonably expected, so Kodiak's 2026 loss is \$24,000 - \$10,000 = \$14,000, with no \$100 floor or 10%-of-AGI limit. Had the insurer paid more or less than \$10,000, the difference would go on the return for the year the claim settled.
+
+```drawing
+id: FIG-TCP-01132
+# For a damaged truck, the smaller amount is the limit
+text: Bars to compare. Basis: $30,000. Fall in value: $24,000: $14,000 (casualty loss for 2026) and $10,000 (insurance expected).
+stack max=30000 Basis
+- gray 30000 $30,000
+stack max=30000 Fall in value: $24,000
+- green 14000 $14,000 ;; Casualty loss for 2026
+- gray 10000 $10,000 ;; Insurance expected
+```
 
 </MultipleChoice>
 
@@ -376,6 +493,20 @@ In 2026, Sun Bear Outfitters Inc., a C corporation, disposed of three properties
 
 A condemnation is an involuntary conversion but not a casualty, so it goes directly on Form 4797, not Form 4684, and it never enters the casualty netting. Land is not depreciable, so the \$25,000 condemnation gain goes in Part I with the truck's \$10,000 §1231 loss, for a net §1231 gain of \$15,000, treated as long-term capital gain because there is no lookback. On Form 4684, the fire is the only casualty, so its \$40,000 loss is a net casualty loss, an ordinary loss. The draft's total is the same, but its character is not: it reported a \$25,000 ordinary loss, where the corrected return has a \$40,000 ordinary loss and a \$15,000 §1231 gain.
 
+```drawing
+id: FIG-TCP-01133
+# The condemnation never meets the fire
+text: Form 4684: casualties: Fire: ($40,000); An ordinary loss. Form 4797, Part I: Condemned land: $25,000; Truck: ($10,000); Net gain: $15,000.
+buckets
+- Form 4684: casualties
+  - Fire: ($40,000)
+  - An ordinary loss
+- Form 4797, Part I
+  - Condemned land: $25,000
+  - Truck: ($10,000)
+  - Net gain: __$15,000__
+```
+
 </MultipleChoice>
 
 ## Gains and Losses from Pass-Through Entities {/* #gains-and-losses-from-pass-through-entities */}
@@ -397,6 +528,16 @@ Taylor's 2026 Schedule K-1 from Kodiak Partners reports \$50,000 of ordinary bus
 
 A partnership computes the recapture on the assets it sells, and Taylor's \$20,000 share is already ordinary income inside the \$50,000 of ordinary business income. Only the gain above the recapture, the \$15,000 net §1231 gain, passes through as a separately stated item, so it is all that goes in Form 4797, Part I. Taylor nets it with her own §1231 items, of which there are none in 2026, and applies the lookback to her own five prior years: her \$12,000 net §1231 loss from 2023 makes \$12,000 of the gain ordinary income, and the remaining \$3,000 is long-term capital gain on Schedule D.
 
+```drawing
+id: FIG-TCP-01134
+# Most of Taylor's $35,000 share is ordinary income
+text: A bar. Her share of the gain on the equipment: $20,000 (already in business income), $12,000 (ordinary: lookback) and $3,000 (long-term).
+stack max=35000 Her share of the gain on the equipment
+- gray 20000 $20,000 ;; Already in business income
+- dark 12000 $12,000 ;; Ordinary: lookback
+- green 3000 $3,000 ;; Long-term
+```
+
 </MultipleChoice>
 
 ## Selling a Partnership Interest or S Corporation Stock {/* #selling-a-partnership-interest-or-s-corporation-stock */}
@@ -417,6 +558,25 @@ In 2026, Morgan, who is single, sells her 30% interest in Panda Partners, a cash
   > This makes the recapture ordinary but not the receivables. A cash-method partnership's uncollected receivables are unrealized receivables, a hot asset.
 
 Morgan's amount realized is the \$200,000 of cash plus the \$60,000 of partnership liabilities she is relieved of, or \$260,000, and her gain is \$260,000 - \$140,000 = \$120,000. Under §751, the part attributable to Panda's hot assets is ordinary income: her \$25,000 share of the §1245 recapture, which counts as an unrealized receivable, and her \$15,000 share of the uncollected receivables. That \$40,000 goes on Form 4797, Part II. The investment land is not a hot asset, so its gain stays in the capital part, and the remaining \$80,000 is long-term capital gain on Form 8949.
+
+```drawing
+id: FIG-TCP-01135
+# Morgan's gain, once the ordinary part comes out
+text: A running total: Cash, $200,000; debt relief, plus $60,000; basis, minus $140,000; recapture and receivables, minus $40,000; long-term capital gain, $80,000.
+bridge h=360 $
+- (start) Cash | 200000
+- Debt relief | +60000
+- Basis | -140000
+- Recapture and // receivables | -40000
+- (total) Long-term // capital gain | 80000
+[phone]
+table | Amount
+- Cash | $200,000
+- Debt relief | 60,000
+- Basis | (140,000)
+- Recapture and receivables | (40,000)
+- (total) Long-term capital gain | $80,000
+```
 
 </MultipleChoice>
 

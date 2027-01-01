@@ -5,13 +5,17 @@ import {
   pagePath,
   SITE_DATA_API,
   SITE_DATA_LIMITS,
+  type AskEvent,
+  type Attempt,
   type Basis,
   type ChoiceRequest,
   type Device,
+  type Place,
   type Purposes,
   type SettingsEvent,
   type SiteDataRequest,
   type SiteEvent,
+  type View,
 } from "@cpabear/core/site-data/protocol";
 
 // Collects data about how people use the site (packages/core/src/site-data/protocol.ts lists it), once
@@ -166,17 +170,68 @@ export function enterPage(pathname: string): void {
   startClock();
 }
 
-// Answers: the first to each multiple-choice question on this visit, in a
+// Answers: every one, to a multiple-choice question or a simulation, in a
 // chapter, a practice set, or a session, in either view.
 
-const answered = new Set<string>();
+/** How many times the reader has answered each question on this visit. */
+const tries = new Map<string, number>();
 
-export function noteAnswer(questionId: string, choice: number): void {
-  // Noted before the reader allows it too, so that a second try is not taken
-  // for a first.
-  if (answered.has(questionId)) return;
-  answered.add(questionId);
-  add({ kind: "answer", subject: questionId, data: { choice } });
+/** A try at a question, counted before the reader allows it too, so that a
+ *  second try is not taken for a first. */
+function attempt(questionId: string, view: View, spent?: number): Attempt {
+  const count = (tries.get(questionId) ?? 0) + 1;
+  tries.set(questionId, count);
+  const { pathname } = window.location;
+  const place: Place = pathname.startsWith("/textbook")
+    ? "textbook"
+    : pathname.startsWith("/practice/session")
+      ? "session"
+      : "set";
+  return {
+    attempt: count,
+    place,
+    view,
+    ...(spent === undefined ? {} : { seconds: wholeSeconds(spent) }),
+  };
+}
+
+const wholeSeconds = (milliseconds: number): number =>
+  Math.min(Math.round(milliseconds / 1000), SITE_DATA_LIMITS.seconds);
+
+/** The reader picked a choice. `spent` is how long the question was on the
+ *  screen, in milliseconds, where it was alone there. */
+export function noteAnswer(questionId: string, choice: number, view: View, spent?: number): void {
+  add({
+    kind: "answer",
+    subject: questionId,
+    data: { choice, ...attempt(questionId, view, spent) },
+  });
+}
+
+/** The reader checked their responses to a simulation. */
+export function noteSimulation(
+  simulationId: string,
+  responses: Record<string, string>,
+  view: View,
+  spent?: number,
+): void {
+  add({
+    kind: "simulation",
+    subject: simulationId,
+    data: { responses, ...attempt(simulationId, view, spent) },
+  });
+}
+
+/** The reader turned a flashcard over to its answer. */
+export function noteCard(card: string, spent: number): void {
+  add({ kind: "card", subject: card, data: { seconds: wholeSeconds(spent) } });
+}
+
+/** The reader asked Ask AI something: how, and about which question, or else
+ *  from which page. What they typed is not part of this. */
+export function noteAsk(about: string | null, data: AskEvent["data"]): void {
+  const subject = about ?? pagePath(window.location.pathname);
+  if (about || countsTime(subject)) add({ kind: "ask", subject, data });
 }
 
 // Settings: once a visit, and again when one has changed.

@@ -27,6 +27,18 @@ Polar Inc.'s CFO estimates that the company could absorb losses of up to \$30,00
 
 Risk capacity is the most risk an entity is able to absorb in pursuing its strategy, here a \$30,000,000 loss. The board's risk appetite is a broad statement of the types and amount of risk the entity is willing to accept in pursuit of value, and it must stay within that capacity. Management then translates the appetite into tolerances, specific and measurable limits for individual objectives. The draft that accepts moderate risk for revenue growth fits that description. Of the others, one accepts no risk at all, which no strategy can do, one reaches past Polar's capacity, and one is a tolerance rather than an appetite.
 
+```drawing
+id: FIG-BAR-00843
+# The appetite has to fit inside the capacity
+text: A timeline. No loss: No strategy can promise it. $30,000,000: All that Polar can absorb. $45,000,000: Too much. A period: Room for the board's appetite. A period: Past capacity.
+timeline 0..45
+- 0 w=300 No loss ;; No strategy can promise it
+- 30 w=340 $30,000,000 ;; All that Polar can absorb
+- 45 w=300 $45,000,000 ;; Too much
+- span green 0..30 Room for the board's appetite
+- span gray 30..45 Past capacity
+```
+
 </MultipleChoice>
 
 ## Five Components and Twenty Principles {/* #five-components-and-twenty-principles */}
@@ -89,6 +101,17 @@ Bear Co.'s risk assessment finds that its exposure to theft of inventory from it
   > Sharing transfers part of the risk to another party, as insurance, hedging, or outsourcing does. Bear left its insurance unchanged and bears the remaining risk itself.
 
 COSO's ERM framework names five risk responses: accept, avoid, pursue, reduce, and share. Bear keeps the activity and its exposure but acts inside the company to lower the likelihood and impact of theft, through physical controls and more frequent counts. That is a reduce response. The theft risk that remains afterward is residual risk, which Bear compares with its tolerance to decide whether it needs to do more.
+
+```drawing
+id: FIG-BAR-00846
+# Bear keeps the risk and works on it from inside
+text: Questions in order. Does Bear give up the warehouse? If yes: Avoid. Does someone else take on the loss? If yes: Share. Does Bear leave things as they are? If yes: Accept. At the end: Reduce: cameras, badges, and counts.
+fork
+- Does Bear give up the warehouse? | Yes > Avoid
+- Does someone else take on the loss? | Yes > Share
+- Does Bear leave things as they are? | Yes > Accept
+- (end) Reduce: cameras, badges, and counts
+```
 
 </MultipleChoice>
 
@@ -187,6 +210,29 @@ Grizzly Industries has an \$8,000,000 loan at SOFR plus 1.5%, with interest paid
 
 The net cost is 5.75% × \$8,000,000 = \$460,000. Whatever SOFR does, Grizzly now pays the fixed 4.25% plus its 1.5% spread: the pay-fixed swap turns its variable-rate loan into synthetic fixed-rate debt. The 3.5% SOFR on the day Grizzly entered the swap does not enter the calculation.
 
+```drawing
+id: FIG-BAR-00850
+# Wherever SOFR goes, Grizzly pays 5.75%
+text: Grizzly's interest rate by the level of SOFR. The loan alone costs SOFR plus 1.5%, or 6.5% when SOFR is 5%. With the swap, Grizzly pays 5.75% at any SOFR.
+chart h=460 left=110 x=3..6 y=4..8:2 % xt="3 3%, 4 4%, 5 5%, 6 6%"
+- line gray 3,4.5 6,7.5
+- line green 3,5.75 6,5.75
+- dot gray 5,6.5
+- dot green 5,5.75
+- note 3.1,6.2 ;; With the swap: 5.75%
+- note 4.1,7.1 ;; Loan alone: 6.5%
+small Grizzly's interest rate, by the level of SOFR
+[phone]
+chart h=520 left=100 x=3..6 y=4..8:2 % xt="3 3%, 4 4%, 5 5%, 6 6%"
+- line gray 3,4.5 6,7.5
+- line green 3,5.75 6,5.75
+- dot gray 5,6.5
+- dot green 5,5.75
+- note 4.3,5.2 ;; With the swap
+- note 3.3,6.9 ;; Loan alone
+small Grizzly's interest rate, by the level of SOFR
+```
+
 </MultipleChoice>
 
 ## Interest Rate Caps and Collars {/* #interest-rate-caps-and-collars */}
@@ -271,6 +317,17 @@ Panda Industries has total assets of \$10,000,000, total liabilities of \$4,000,
 
 Apply the transaction to every affected account. The stock issue brings in \$2,000,000 of cash and repaying the notes pays it out, so total assets stay at \$10,000,000, liabilities fall to \$2,000,000, and equity rises to \$8,000,000. The notes' interest of \$160,000 a year goes away, \$120,000 after tax, so net income rises to \$1,020,000. ROE falls from 15.00% (\$900,000 ÷ \$6,000,000) to 12.75%, because the new \$2,000,000 of equity adds only \$120,000 of net income, a 6% return, well below the 15% the existing equity earned. In exchange, debt-to-equity falls from 0.67 to 0.25, and financial risk falls with it. ROA rises from 9.0% to 10.2%, and the current ratio does not change, because the notes are long-term.
 
+```drawing
+id: FIG-BAR-00854
+# The new equity earns 6% and pulls down the average
+text: Columns. The first $6,000,000: 15%. The new $2,000,000: 6%. All $8,000,000: 12.75%. Net income as a percentage of equity.
+columns h=380 %
+- gray The first // $6,000,000 | 15%
+- gray The new // $2,000,000 | 6%
+- green All // $8,000,000 | 12.75%
+small Net income as a percentage of equity
+```
+
 </MultipleChoice>
 
 ## Earnings per Share After a Debt-Financed Buyback {/* #earnings-per-share-after-a-debt-financed-buyback */}
@@ -291,5 +348,17 @@ Polar Inc. has net income of \$2,400,000 and 600,000 common shares outstanding, 
   > This divides the original \$2,400,000 of net income by the smaller share count. The new bonds add \$270,000 of after-tax interest.
 
 At \$80 a share, \$4,000,000 buys 50,000 shares, leaving 550,000. Net income falls by \$360,000 × (1 - 25%) = \$270,000, to \$2,130,000, so EPS falls from \$4.00 to \$3.87. The rule predicts the direction: the bonds cost 6.75% after tax, above the 5% earnings yield on the shares bought (\$4.00 ÷ \$80), so the buyback lowers EPS. The debt-to-equity ratio, which will rise, does not enter the calculation.
+
+```drawing
+id: FIG-BAR-00855
+# Income falls further than the number of shares
+text: Bars to compare. Net income, down 11.25%: $2,130,000 and $270,000 (interest, after tax). Shares, down 8.3%: 550,000 and 50,000 (bought back).
+stack max=100 Net income, down 11.25%
+- green 88.75 $2,130,000
+- (hatch) 11.25 $270,000 ;; Interest, after tax
+stack max=100 Shares, down 8.3%
+- green 91.67 550,000
+- (hatch) 8.33 50,000 ;; Bought back
+```
 
 </MultipleChoice>

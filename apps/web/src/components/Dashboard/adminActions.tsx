@@ -58,18 +58,27 @@ export function Reader({
   );
 }
 
-/** A link to one reader's history (/admin/history). */
-export function HistoryLink({
+/** The admin pages that can show one reader alone, and what each has of theirs. */
+const READER_PAGES = {
+  history: "History of",
+  questions: "Questions to Ask AI from",
+  answers: "Practice answers of",
+} as const;
+
+/** A link to one reader's page among the admin ones. */
+export function ReaderLink({
   user,
+  page,
   children,
 }: {
   user: AdminReader;
+  page: keyof typeof READER_PAGES;
   children: ReactNode;
 }): React.JSX.Element {
   return (
     <Link
-      to={`/admin/history?user=${encodeURIComponent(user.id)}`}
-      aria-label={`History of ${user.name || user.email}`}
+      to={`/admin/${page}?user=${encodeURIComponent(user.id)}`}
+      aria-label={`${READER_PAGES[page]} ${user.name || user.email}`}
     >
       {children}
     </Link>

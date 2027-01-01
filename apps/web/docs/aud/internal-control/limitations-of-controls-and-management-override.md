@@ -44,6 +44,21 @@ At Grizzly Industries, different employees order goods, record their receipt, an
 
 Segregation of duties works because committing and concealing a fraud requires people with different duties to cooperate. When they collude, every control can operate as designed and the fraud can still go undetected. Collusion is one of the inherent limitations that keep internal control from providing more than reasonable assurance, which is why auditors do not treat effective controls as a guarantee against fraud.
 
+```drawing
+id: FIG-AUD-01635
+# The papers agree because two people agreed
+text: A table. Orders the goods, Employee: Purchasing agent; In the scheme?: Yes. Records the receipt, Employee: Receiving clerk; In the scheme?: Yes. Approves the payment, Employee: A third person; In the scheme?: No: the papers match.
+table Step | Employee | In the scheme?
+- Orders the goods | Purchasing agent | __=yellow Yes__
+- Records the receipt | Receiving clerk | __=yellow Yes__
+- Approves the payment | A third person | No: the papers match
+[phone]
+table Step | Who | In on it?
+- Order | Agent | __=yellow Yes__
+- Receipt | Clerk | __=yellow Yes__
+- Payment | A third person | No: the papers match
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00316">
@@ -60,6 +75,16 @@ Sloth Security, a small company, has two accounting employees, too few to separa
   > The control relies on the owner, who is involved in so much that the owner is also in a position to override the controls. No control the owner performs can stop the owner.
 
 Small entities often cannot separate duties fully, so they rely on compensating controls such as an owner's review of reconciliations and approval of disbursements. Those controls reduce the risk of employee error and theft, but they cannot catch everything, and they bring a different risk: the owner-manager who performs them is in a position to override them. That is one reason the auditor treats management override as a risk on every audit, including audits of small, owner-managed companies.
+
+```drawing
+id: FIG-AUD-01636
+# The owner checks everyone, and nobody checks the owner
+text: The owner-manager: Checked by nobody: First employee: Checked by the owner; Second employee: Checked by the owner.
+tree
+- The owner-manager ;; __=yellow Checked by nobody__
+  - First employee ;; Checked by the owner
+  - Second employee ;; Checked by the owner
+```
 
 </MultipleChoice>
 
@@ -94,6 +119,23 @@ In planning the audit of Kodiak Corp., the auditor identifies the following cont
   > This raises the risk for the existence of inventory at that location. It is specific to particular assertions.
 
 Limitations in internal control raise the risk of material misstatement at two levels. Specific weaknesses, such as missing segregation of duties in one cycle, raise the risk for particular assertions. A weak control environment, such as management's disregard for controls, is pervasive: it undermines every other component and can affect many accounts at once, so the auditor responds at the financial statement level, for example by assigning more experienced staff, adding unpredictability, and seeking more evidence from outside sources.
+
+```drawing
+id: FIG-AUD-01637
+# Three weaknesses reach one account, and one reaches them all
+text: A table. Shipping clerk prepares invoices, Sales: Yes. Nobody reviews the bank reconciliation, Cash: Yes. Counts are never compared, Inventory: Yes. Management ignores controls, Sales: Yes; Cash: Yes; Inventory: Yes.
+table Weakness | Sales | Cash | Inventory
+- Shipping clerk prepares invoices | Yes | |
+- Nobody reviews the bank reconciliation | | Yes |
+- Counts are never compared | | | Yes
+- Management ignores controls | __Yes__ | __Yes__ | __Yes__
+[phone]
+table Weakness | Sales | Cash | Goods
+- Clerk ships and bills | Yes | |
+- Bank reconciliation | | Yes |
+- Warehouse counts | | | Yes
+- Management ignores controls | __Yes__ | __Yes__ | __Yes__
+```
 
 </MultipleChoice>
 
@@ -142,6 +184,27 @@ Ursa Security's auditor tested the controls over revenue and journal entries dur
   > The presumed fraud risk in revenue recognition is a separate presumption. Override can affect any account, through entries, estimates, or unusual transactions.
 
 Management override is different from a control deficiency. A deficiency means a control is poorly designed or not operating; override means the control works for everyone else and management deliberately goes around it. Because management controls the system and knows its weaknesses, effective controls over ordinary transactions do not remove the risk. The auditor treats it as a significant risk on every audit and performs the required procedures: testing journal entries, reviewing estimates for bias, and evaluating the business rationale for significant unusual transactions.
+
+```drawing
+id: FIG-AUD-01638
+# Good controls stand on a road that the CEO need not take
+text: Two arrows to the ledger. Ordinary sales pass the controls, which were tested and are effective. An entry that the CEO orders goes straight to the ledger and passes no control.
+svg h=470
+<picture name="ledger" x="1400" y="360" width="270" height="270" />
+<text x="1400" y="424" text-anchor="middle" font-weight="500">The ledger</text>
+<arrow x="0" y="40" width="1180" class="gray" text="Ordinary sales" />
+<text x="24" y="186">Pass the controls: tested, effective</text>
+<arrow x="0" y="250" width="1180" class="green" text="An entry that the CEO orders" />
+<text x="24" y="396">Passes no control</text>
+[phone]
+svg h=650 w=760
+<picture name="ledger" x="380" y="190" width="200" height="190" />
+<text x="380" y="246" text-anchor="middle" font-weight="500">The ledger</text>
+<arrow x="20" y="290" width="720" class="gray" text="Ordinary sales" />
+<text x="44" y="432">Pass the controls: effective</text>
+<arrow x="20" y="480" width="720" class="green" text="An entry that the CEO orders" />
+<text x="44" y="622">Passes no control</text>
+```
 
 </MultipleChoice>
 
@@ -291,6 +354,27 @@ Each of Polar Inc.'s significant estimates falls within the auditor's reasonable
 
 Bias often shows up as a pattern rather than in a single estimate: each estimate may fall within a reasonable range, yet together they all lean the same way. Polar's low allowance, low warranty liability, long useful lives, and small inventory write-down all increase income. The auditor evaluates whether the judgments taken together indicate possible management bias and, if they do, reevaluates the estimates taken as a whole, considers the effect on the risk assessment, and applies more skepticism to the evidence supporting them.
 
+```drawing
+id: FIG-AUD-01639
+# Four estimates in range, all on the side that raises income
+text: Four rows, one for each estimate, with its acceptable range from the end that lowers income to the end that raises it. Polar's choices for the allowance for credit losses, the warranty liability, the inventory write-down, and equipment useful lives are all near the end that raises income.
+svg h=510 w=1640
+<text class="ax" x="620" y="40">Lowers income</text><text class="ax" x="1620" y="40" text-anchor="end">Raises income</text>
+<text x="0" y="122">Allowance for credit losses</text><rect x="620" y="88" width="1000" height="44" rx="22" fill="var(--track)" /><circle cx="1510" cy="110" r="22" fill="var(--green)" />
+<text x="0" y="222">Warranty liability</text><rect x="620" y="188" width="1000" height="44" rx="22" fill="var(--track)" /><circle cx="1540" cy="210" r="22" fill="var(--green)" />
+<text x="0" y="322">Inventory write-down</text><rect x="620" y="288" width="1000" height="44" rx="22" fill="var(--track)" /><circle cx="1500" cy="310" r="22" fill="var(--green)" />
+<text x="0" y="422">Equipment useful lives</text><rect x="620" y="388" width="1000" height="44" rx="22" fill="var(--track)" /><circle cx="1530" cy="410" r="22" fill="var(--green)" />
+<text class="ax" x="620" y="496">The reasonable range</text><text x="1620" y="496" text-anchor="end">Polar's estimates</text>
+[phone]
+svg h=650
+<text class="ax" x="0" y="36">Lowers income</text><text class="ax" x="800" y="36" text-anchor="end">Raises income</text>
+<text x="0" y="110">Allowance for credit losses</text><rect x="0" y="130" width="800" height="40" rx="20" fill="var(--track)" /><circle cx="710" cy="150" r="20" fill="var(--green)" />
+<text x="0" y="240">Warranty liability</text><rect x="0" y="260" width="800" height="40" rx="20" fill="var(--track)" /><circle cx="735" cy="280" r="20" fill="var(--green)" />
+<text x="0" y="370">Inventory write-down</text><rect x="0" y="390" width="800" height="40" rx="20" fill="var(--track)" /><circle cx="700" cy="410" r="20" fill="var(--green)" />
+<text x="0" y="500">Equipment useful lives</text><rect x="0" y="520" width="800" height="40" rx="20" fill="var(--track)" /><circle cx="725" cy="540" r="20" fill="var(--green)" />
+<text class="ax" x="0" y="632">Reasonable range</text><text x="800" y="632" text-anchor="end">Polar's estimates</text>
+```
+
 </MultipleChoice>
 
 ### Significant Unusual Transactions {/* #significant-unusual-transactions */}
@@ -342,6 +426,18 @@ Polar Inc. records goods shipped from January 1 through January 8, Year 3, as Ye
   > This counts the revenue but ignores the \$350,000 cost of goods sold that was also moved into Year 2.
 
 Keeping the books open after year-end advances the next year's sales into the current year, one of the override techniques auditing standards describe. Year 2 revenue is overstated by \$500,000 and Year 2 cost of goods sold by \$350,000, so Year 2 pretax income is overstated by \$500,000 - \$350,000 = \$150,000, and Year 3 pretax income is understated by the same amount. Cutoff tests that compare shipping dates with recording dates for sales near year-end are the usual way to detect it.
+
+```drawing
+id: FIG-AUD-01640
+# Eight days of Year 3 profit land in Year 2
+text: A timeline across two years. The goods ship from January 1 to January 8, Year 3, but their sales of $500,000 and cost of $350,000 are recorded in Year 2, which makes its pretax income $150,000 too high.
+timeline -12..20 pad=0
+- year gray -12..0 Year 2
+- year gray 0..20 Year 3
+- -6 w=420 Recorded here ;; __=yellow $150,000 too high__
+- 4 w=300 Shipped here ;; $150,000 too low
+- span green 0..8 January 1 to 8
+```
 
 </MultipleChoice>
 
@@ -489,6 +585,18 @@ Kodiak Corp., a nonissuer, prepares its consolidated financial statements in a s
 
 The population for journal entry testing is wider than the general ledger. Consolidating entries, eliminations, reclassifications, and top-side adjustments recorded only in a consolidation spreadsheet are other adjustments made in preparing the financial statements, and AICPA auditing standards (GAAS) specifically include entries posted directly to financial statement drafts. These adjustments are often made late, by senior people, with little review, which is the profile of the entries override produces, so the auditor includes all of them.
 
+```drawing
+id: FIG-AUD-01641
+# The CFO's three entries come after the ledgers close
+text: A timeline. Ledgers close. The CFO adds three in the spreadsheet. Statements. A period: Entries in the ledgers. A period: Other adjustments: test these too.
+timeline 0..3 pad=40
+- 1 w=300 Ledgers close
+- 2 w=420 The CFO adds three // in the spreadsheet
+- 3 w=300 Statements
+- span gray 0..1 Entries in the ledgers
+- span green 1..3 __Other adjustments: test these too__
+```
+
 </MultipleChoice>
 
 ### 2. Review Accounting Estimates for Bias {/* #2-review-accounting-estimates-for-bias */}
@@ -515,6 +623,16 @@ As part of its audit of Polar Inc.'s Year 2 financial statements, the auditor co
   > The review informs the auditor's assessment of risk and its response, but the current-year estimate still needs its own substantive procedures.
 
 Auditing standards require a retrospective review of the judgments and assumptions behind significant estimates in the prior year's financial statements as one of the three procedures that respond to the risk of management override. Estimates that turn out consistently too low, or consistently too high, suggest management bias, which calls for more skepticism and more evidence about the current estimates. The review is not intended to call into question the prior year's judgments, which were based on the information available then.
+
+```drawing
+id: FIG-AUD-01642
+# Year 2's claims show how good the Year 1 estimate was
+text: A timeline. December 31, Year 1: Warranty estimate. December 31, Year 2: A new estimate: any bias? A period: Claims really paid.
+timeline 0..12 pad=40
+- 0 w=420 December 31, Year 1 ;; Warranty estimate
+- 12 w=420 December 31, Year 2 ;; __A new estimate: any bias?__
+- span green 0..12 Claims really paid
+```
 
 </MultipleChoice>
 
@@ -592,6 +710,15 @@ Ursa Security sells an office building with a carrying amount of \$3 million for
   > The deed shows the legal form of the sale. A transaction can transfer title and still lack economic substance.
 
 For a significant unusual transaction, the auditor evaluates whether the business rationale, or its absence, suggests fraudulent financial reporting. That means reading the underlying documents and comparing their terms with management's explanations, determining whether the transaction was authorized and approved under the entity's policies, and, when the entity depends on the other party to pay a receivable or honor another obligation, evaluating that party's financial capability. Ursa's sale is financed almost entirely by a \$4.75 million note from a new buyer with no other assets, so the buyer's ability to pay is the key question.
+
+```drawing
+id: FIG-AUD-01643
+# Most of the price is a promise from a month-old buyer
+text: A bar. The $5 million price: $4.75 million note (worth something only if the buyer can pay) and $250,000 (cash).
+stack max=5000000 The $5 million price
+- (hatch) 4750000 $4.75 million note ;; __=yellow Worth something only if the buyer can pay__
+- green 250000 $250,000 ;; Cash
+```
 
 </MultipleChoice>
 
@@ -720,6 +847,16 @@ In testing the appropriateness of journal entries and other adjustments for Bear
   > Management's approval adds nothing to the auditor's evidence, and the CFO may be the person overriding controls.
 
 AICPA auditing standards (GAAS) require the auditor to understand the financial reporting process and the controls over journal entries, to ask people involved in financial reporting about inappropriate or unusual activity, to select entries and other adjustments made at the end of the reporting period, and to consider the need to test entries made throughout the period. The auditor then looks for the characteristics associated with fraudulent entries, such as round amounts, unusual accounts, and entries by people who do not normally make them.
+
+```drawing
+id: FIG-AUD-01644
+# The end of the period is a must, and the rest a judgment
+text: A timeline. January 1. December 31: Must select entries here. A period: Consider whether these need testing.
+timeline 0..12 pad=40
+- 0 w=300 January 1
+- 12 w=520 December 31 ;; __Must select entries here__
+- span gray 0..11.5 Consider whether these need testing
+```
 
 </MultipleChoice>
 

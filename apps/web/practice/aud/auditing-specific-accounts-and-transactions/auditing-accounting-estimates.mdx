@@ -27,6 +27,16 @@ Bear Co.'s warranty reserve model combines data from four systems and applies a 
 
 AU-C 540 directs the auditor to assess an estimate's inherent risk by looking at three inherent risk factors: estimation uncertainty (how precisely the amount can be measured), complexity (how complicated the method or data are), and subjectivity (how much judgment the method, assumptions, and data require). Bear's reserve draws data from four systems and applies 200 separate claim rates, so complexity is high, while the stable claim history keeps estimation uncertainty low and the history-based rates keep subjectivity low. Control risk is assessed separately from inherent risk.
 
+```drawing
+id: FIG-AUD-01199
+# Only one of the three factors is high for Bear's reserve
+text: A table. Estimation uncertainty, Bear's reserve: Years of stable claims; Level: Low. Complexity, Bear's reserve: Four systems and 200 rates; Level: High. Subjectivity, Bear's reserve: Rates come from history; Level: Low.
+table Factor | Bear's reserve | Level
+- Estimation uncertainty | Years of stable claims | Low
+- Complexity | Four systems and 200 rates | __High__
+- Subjectivity | Rates come from history | Low
+```
+
 </MultipleChoice>
 
 ## Estimates That Are Significant Risks {/* #estimates-that-are-significant-risks */}
@@ -48,6 +58,22 @@ The auditor of Panda Industries plans to rely on the chief financial officer's r
 
 An estimate near the top of the spectrum of inherent risk may be a significant risk, which brings three requirements. The auditor evaluates the design and implementation of the controls that address the risk, whether or not it plans to rely on them. If it plans to rely on them, it tests their operating effectiveness in the current period; evidence from earlier audits is not enough, even for a control that has not changed. And if its response is only substantive, that response must include tests of details. Panda's auditor plans to rely on the chief financial officer's review, so it must test the review's operating effectiveness this year.
 
+```drawing
+id: FIG-AUD-01200
+# Relying on a control means testing it again this year
+text: A significant risk: Always: Evaluate the control's design; To rely on it: Test it this year; To use substantive tests alone: Include tests of details.
+tree
+- A significant risk
+  - Always ;; Evaluate the control's design
+  - To rely on it ;; __Test it this year__
+  - To use substantive tests alone ;; Include tests of details
+[phone]
+table A significant risk | What to do
+- Always | Evaluate the control's design
+- To rely on it | __Test it this year__
+- Substantive tests alone | Include tests of details
+```
+
 </MultipleChoice>
 
 ## Three Ways to Respond {/* #three-ways-to-respond */}
@@ -68,6 +94,31 @@ Polar Inc. records an inventory obsolescence reserve of \$420,000 on inventory o
   > Disclosing estimation uncertainty is management's response to the uncertainty, not a way for the auditor to evaluate the amount. The auditor's range must first be supported before it can test the reserve.
 
 One way to respond to an estimate's risks is to develop an auditor's point estimate or range and compare it with management's amount. A range must include only amounts that the evidence supports and that the auditor has evaluated as reasonable. A range of every possible outcome, \$100,000 to \$900,000, would accept almost any reserve, so it says little about whether \$420,000 is reasonable. The auditor narrows it, using evidence such as the January sales prices and its own analysis of the slow-moving goods, before comparing it with Polar's amount. If Polar's amount then falls outside the narrowed range, the misstatement runs to the nearest end of the range.
+
+```drawing
+id: FIG-AUD-01201
+# A range this wide would pass almost any reserve
+text: A line of amounts. The range of every possible outcome runs from $100,000 to $900,000. Polar's reserve of $420,000 is inside it, as nearly any amount would be.
+svg h=300
+<path d="M60 170H1500" stroke="var(--text)" stroke-width="3" />
+<path d="M204 142H1356" stroke="var(--tint)" stroke-width="54" /><path d="M204 115V170M1356 115V170" stroke="var(--green)" stroke-width="3" />
+<text x="780" y="76" text-anchor="middle" font-weight="500">Every outcome that could happen</text>
+<path d="M665 115V170" stroke="var(--text)" stroke-width="3" /><circle cx="665" cy="170" r="11" fill="var(--text)" />
+<text x="204" y="226" text-anchor="middle">$100,000</text>
+<text x="1356" y="226" text-anchor="middle">$900,000</text>
+<text x="665" y="226" text-anchor="middle">$420,000</text>
+<text x="665" y="274" text-anchor="middle" class="ax">Polar's reserve</text>
+[phone]
+svg h=300
+<path d="M10 170H810" stroke="var(--text)" stroke-width="3" />
+<path d="M90 142H730" stroke="var(--tint)" stroke-width="54" /><path d="M90 115V170M730 115V170" stroke="var(--green)" stroke-width="3" />
+<text x="410" y="76" text-anchor="middle" font-weight="500">Every outcome that could happen</text>
+<path d="M346 115V170" stroke="var(--text)" stroke-width="3" /><circle cx="346" cy="170" r="11" fill="var(--text)" />
+<text x="90" y="226" text-anchor="middle">$100,000</text>
+<text x="730" y="226" text-anchor="middle">$900,000</text>
+<text x="346" y="226" text-anchor="middle">$420,000</text>
+<text x="346" y="274" text-anchor="middle" class="ax">Polar's reserve</text>
+```
 
 </MultipleChoice>
 
@@ -111,6 +162,19 @@ Kodiak Corp., which had paid Bear Co. more than 120 days late since the spring o
 
 Evidence from events up to the date of the auditor's report is useful when the events reflect conditions that existed at the balance sheet date, so the auditor asks whether a later event confirms a year-end condition or reflects a new one. Kodiak had been paying more than 120 days late since the spring, so its bankruptcy in February confirms a condition that existed at December 31. It is evidence that Bear's allowance may have been understated, and the auditor evaluates whether it should be increased. A customer that was paying on time until a fire destroyed its plant in January would be different: that is a new condition, which Bear might disclose as a nonrecognized subsequent event but would not record.
 
+```drawing
+id: FIG-AUD-01202
+# Kodiak was in trouble long before it filed
+text: A timeline. Spring: Payments start to run late. December 31: Allowance measured. February 10: Files for bankruptcy. A period: Over 120 days late.
+timeline 0..5 pad=0
+- year gray 0..3 Year 1
+- year gray 3..5 Year 2
+- 0.9 w=330 Spring ;; Payments start to run late
+- 2.95 ^ w=330 December 31 ;; Allowance measured
+- 4 w=330 __February 10__ ;; Files for bankruptcy
+- span green 0.9..2.95 Over 120 days late
+```
+
 </MultipleChoice>
 
 ## When Management Has Not Addressed Estimation Uncertainty {/* #when-management-has-not-addressed-estimation-uncertainty */}
@@ -152,6 +216,19 @@ With sales steady at \$40,000,000 and claims and products unchanged, Panda Indus
   > Bias can exist in estimates that each fall within a reasonable range, so the auditor looks for patterns across years rather than judging each number alone.
 
 Management bias is a lack of neutrality in preparing information, and it can exist in an estimate that still falls within a reasonable range. Indicators include changing a method or assumption when circumstances have not changed, and estimates that smooth earnings or help meet a target, such as building reserves in a good year and releasing them in a bad one. Panda cut its rate from 3.5% to 2.0% with no change in claims or products, in the year earnings fell short of the bonus target. That pattern is an indicator of possible bias. It does not by itself make the Year 2 reserve misstated, but it affects the auditor's risk assessment and its evaluation of whether the statements as a whole are free of material misstatement. If the bias appears intentional, the auditor considers whether it amounts to fraud.
+
+```drawing
+id: FIG-AUD-01203
+# The same claims, and $600,000 less in reserve
+text: Columns. Year 1: a record year 3.5% of sales: $1,400,000. Year 2: the target is missed 2.0% of sales: $800,000.
+columns h=340 $
+- gray Year 1: a record year // 3.5% of sales | 1400000
+- green Year 2: the target is missed // 2.0% of sales | 800000
+[phone]
+columns h=340 $
+- gray Year 1: 3.5%, // a record year | 1400000
+- green Year 2: 2.0%, // target missed | 800000
+```
 
 </MultipleChoice>
 

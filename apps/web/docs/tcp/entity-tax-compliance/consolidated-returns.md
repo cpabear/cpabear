@@ -77,6 +77,18 @@ Bear Co. owns all of the common stock of Den Builders Inc. The common stock has 
 
 Preferred stock is ignored in the 80% tests only if it is nonvoting, limited and preferred as to dividends without a real share in growth, limited on redemption and liquidation to its issue price plus a reasonable premium, and not convertible. A conversion right lets the holders share in Den Builders' growth, so the stock counts, and Bear Co.'s 75% of the value fails the test. With the other three terms, the preferred stock is left out, Bear Co. owns 100% of the counted stock, and Den Builders is a member.
 
+```drawing
+id: FIG-TCP-00397
+# A right to convert makes the preferred stock count
+text: Bars to compare. Value, if the preferred stock can be converted: 80% needed, 75% (Bear Co.) and 25% (other investors). Value, if it is plain preferred stock, which is ignored: 100% (Bear Co.).
+stack max=100 Value, if the preferred stock can be converted
+- (mark) 80 80% needed
+- green 75 75% ;; Bear Co.
+- (hatch) 25 25% ;; Other investors
+stack max=100 Value, if it is plain preferred stock, which is ignored
+- green 100 100% ;; Bear Co.
+```
+
 </MultipleChoice>
 
 ### The Election and What It Commits the Group To {/* #the-election-and-what-it-commits-the-group-to */}
@@ -117,6 +129,17 @@ Bear Co. and its two wholly owned domestic subsidiaries, Cub Supply Inc. and Kod
 
 The group makes the election by filing a consolidated return by Bear Co.'s due date, including extensions. Form 851, which lists the members, their ownership, and their shares of the estimated tax payments, goes with every consolidated return. Form 1122 is each subsidiary's consent, and in the group's first year every subsidiary signs one. For 2027, the group must file a consolidated return again, with Form 851 but without new Forms 1122 for Cub Supply and Kodiak Realty.
 
+```drawing
+id: FIG-TCP-00398
+# Consent is given once, and the list goes in every year
+text: A table. What it is, Form 851: List of the members; Form 1122: A subsidiary's consent. How many, Form 851: One; Form 1122: One for each subsidiary. 2026, the first year, Form 851: Yes; Form 1122: Yes. 2027, Form 851: Yes; Form 1122: No.
+table | Form 851 | Form 1122
+- What it is | List of the members | A subsidiary's consent
+- How many | One | One for each subsidiary
+- 2026, the first year | Yes | __Yes__
+- 2027 | Yes | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00266">
@@ -133,6 +156,18 @@ The IRS assesses a \$120,000 deficiency on the Bear Co. group's 2026 consolidate
   > Each corporation that was a member during any part of the year is severally liable for the group's entire tax for that year.
 
 Under the consolidated return regulations, every corporation that was a member of the group during any part of the consolidated return year is severally liable for the group's whole tax for that year. The IRS can collect the full \$120,000 from Kodiak Realty, whatever the tax-sharing agreement says and however much of the group's income Kodiak Realty produced. The agreement matters only between the members, for example to give Kodiak Realty a claim against Bear Co. for the excess.
+
+```drawing
+id: FIG-TCP-00399
+# An agreement between the members does not bind the IRS
+text: Bars to compare. Kodiak Realty's 10% under the agreement: $12,000. Its 15% of the group's income: $18,000. What the IRS can collect from it: $120,000 (all of the deficiency).
+stack max=120000 Kodiak Realty's 10% under the agreement
+- gray 12000 $12,000
+stack max=120000 Its 15% of the group's income
+- gray 18000 $18,000
+stack max=120000 What the IRS can collect from it
+- green 120000 $120,000 ;; All of the deficiency
+```
 
 </MultipleChoice>
 
@@ -185,6 +220,16 @@ On August 31, 2026, Bear Co. sells all of the stock of Kodiak Realty Inc., a mem
   > This lets the parent's extension cover Kodiak Realty's separate return. A member that files its own return for a short period needs its own Form 7004, unless the group files its consolidated return by the member's due date, which Bear Co. did not.
 
 Bear Co., as common parent, extends the group's consolidated return by filing one Form 7004 by the original due date with the list of members, so the 2026 consolidated return, which includes Kodiak Realty's results through August 31, is due October 15, 2027. Kodiak Realty's separate return for September 1 through December 31, 2026, is a short-period return outside the group. The parent's extension does not cover it, and Kodiak Realty filed none, so it is due on its original date, April 15, 2027. Its due date would have moved to the consolidated return's only if the group had filed that return by April 15, 2027; filed on September 20, it was not.
+
+```drawing
+id: FIG-TCP-00401
+# The group's extension does not cover the member that left
+text: A table. Months on the return, The group: Through August; Kodiak Realty: September on. Form 7004, The group: Filed April 12; Kodiak Realty: None. Due in 2027, The group: October 15; Kodiak Realty: April 15.
+table | The group | Kodiak Realty
+- Months on the return | Through August | September on
+- Form 7004 | Filed April 12 | __None__
+- (total) Due in 2027 | October 15 | April 15
+```
 
 </MultipleChoice>
 
@@ -248,6 +293,18 @@ On September 30, 2026, Bear Co. sells all of the stock of Cub Supply Inc., a mem
 
 Cub Supply stops being a member at the end of the day on September 30, so its year splits there: \$90,000 goes on the group's 2026 return and \$30,000 on Cub Supply's separate return for October through December. Because the member holding the land is leaving the group, Bear Co.'s deferred \$40,000 gain is taken into account immediately before Cub Supply leaves, on the group's return. The group reports \$90,000 + \$40,000 = \$130,000 of these items.
 
+```drawing
+id: FIG-TCP-00403
+# The day it leaves, the old $40,000 gain comes due
+text: A timeline. January 1. September 30: Bear Co.'s $40,000 gain. December 31. A period: Group's return: $90,000. A period: Own: $30,000.
+timeline 0..12
+- 0 w=420 January 1
+- 9 w=420 __September 30__ ;; Bear Co.'s $40,000 gain
+- 12 w=420 December 31
+- span green 0..9 Group's return: $90,000
+- span gray 9..12 Own: $30,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00271">
@@ -264,6 +321,18 @@ On April 30, 2026, Bear Co., whose group files calendar-year consolidated return
   > This includes Sloth Security's income for all of calendar 2026. Its income through April 30 goes on its own separate return for the short year that ends that day.
 
 A corporation becomes a member at the end of the day its ownership changes, and its tax year ends then. Sloth Security files a separate return for July 1, 2025, through April 30, 2026, which includes the \$40,000 earned in January through April 2026. From May 1 it uses Bear Co.'s calendar year, so the group's 2026 return includes \$20,000 + \$70,000 = \$90,000 of its income.
+
+```drawing
+id: FIG-TCP-00404
+# From May 1, Sloth Security keeps the group's calendar
+text: A timeline. July 1, 2025. April 30, 2026: Joins the group. December 31, 2026. A period: Own return. A period: Group: $20,000 + $70,000.
+timeline 0..18
+- 0 w=420 July 1, 2025
+- 10 w=420 __April 30, 2026__ ;; Joins the group
+- 18 w=420 December 31, 2026
+- span gray 0..10 Own return
+- span green 10..18 Group: $20,000 + $70,000
+```
 
 </MultipleChoice>
 
@@ -303,6 +372,18 @@ On May 31, 2026, Bear Co. sells all of the stock of Kodiak Realty Inc., a member
 
 Kodiak Realty stops being a member at the end of the day on May 31, so its 2026 is split into 151 days in the group and 214 days outside it. It keeps the calendar year, so the ratable election is available, and with it the year's \$73,000 of ordinary income is spread at \$200 a day. The group's return includes 151 × \$200 = \$30,200, and Kodiak Realty's separate return includes 214 × \$200 = \$42,800.
 
+```drawing
+id: FIG-TCP-00405
+# The election counts days, not when the rent was earned
+text: Bars to compare. With the election, at $200 a day: $30,200 (group: 151 days) and $42,800 (own return: 214 days). Without it, as earned: $36,000 (group) and $37,000 (own return).
+stack max=73000 With the election, at $200 a day
+- green 30200 $30,200 ;; Group: 151 days
+- gray 42800 $42,800 ;; Own return: 214 days
+stack max=73000 Without it, as earned
+- gray 36000 $36,000 ;; Group
+- gray 37000 $37,000 ;; Own return
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00273">
@@ -319,6 +400,19 @@ On April 30, 2026, Grizzly Inc., the parent of a calendar-year consolidated grou
   > The group gets 245 days of ordinary income at \$1,000 a day, plus the whole \$73,000 gain, because the sale took place after Salmon Logistics joined.
 
 Salmon Logistics joins at the end of the day on April 30, so the group's return covers May 1 through December 31, 245 days. Its ordinary income is spread at \$365,000 / 365 = \$1,000 a day, so the group includes \$245,000. The capital gain is an extraordinary item, so it is not spread; it goes to November 15, a day in the group's period. The group includes \$245,000 + \$73,000 = \$318,000, and Salmon Logistics' separate return for January through April includes the other \$120,000.
+
+```drawing
+id: FIG-TCP-00406
+# The gain goes to one day, and the income to all of them
+text: A timeline. January 1. April 30: Joins the group. November 15: $73,000 gain. December 31. A period: Own: $120,000. A period: Group: 245 days, $245,000.
+timeline 0..365
+- 0 w=420 January 1
+- 120 w=420 April 30 ;; Joins the group
+- 319 ^ w=420 __November 15__ ;; $73,000 gain
+- 365 w=420 December 31
+- span gray 0..120 Own: $120,000
+- span green 120..365 Group: 245 days, $245,000
+```
 
 </MultipleChoice>
 
@@ -412,6 +506,16 @@ Grizzly Inc. owns 85% of the vote and value of Den Builders Inc.; unrelated indi
 
 A consolidated return has no noncontrolling interest: an 85%-owned member's taxable income is included in full, even though outsiders own 15% of it. Intercompany interest is income to Grizzly and a deduction to Den Builders in the same year, so the two cancel without any entry. CTI is \$500,000 + \$200,000 = \$700,000.
 
+```drawing
+id: FIG-TCP-00408
+# All of Den Builders' income counts, outsiders' 15% too
+text: A bar. The group's CTI: $700,000: $500,000 (Grizzly), $170,000 (Grizzly's 85% of Den Builders) and $30,000 (the 15%).
+stack max=760000 The group's CTI: $700,000
+- gray 500000 $500,000 ;; Grizzly
+- green 170000 $170,000 ;; Grizzly's 85% of // Den Builders
+- green 30000 $30,000 ;; The 15%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00276">
@@ -428,6 +532,19 @@ Cub Supply Inc. files a consolidated return for 2026 with its parent, Bear Co. C
   > Operating income plus the \$40,000 dividend. The §1231 gain, the contributions, and the DRD are left out until step 3.
 
 Separate taxable income is computed under the normal corporate rules, but without the items that have group-wide limits: capital and §1231 gains and losses, charitable contributions, the DRD, and NOL deductions. The dividend is ordinary gross income, so it stays in; only the DRD on it waits. Cub Supply's separate taxable income is \$300,000 + \$40,000 = \$340,000. In step 3, its §1231 gain is netted with the other members' §1231 items, its contributions join the group's charitable computation, and the group claims the 65% DRD on the Polar dividend.
+
+```drawing
+id: FIG-TCP-00409
+# Items with limits wait for the group's totals
+text: A table. Operating income, Step 1: $300,000. Polar dividend, Step 1: 40,000. Deduction for it, 65%, Later: ($26,000). Section 1231 gain, Later: 15,000. Contributions, Later: (12,000). Separate taxable income, Step 1: $340,000.
+table Cub Supply's items | Step 1 | Later
+- Operating income | $300,000 |
+- Polar dividend | 40,000 |
+- Deduction for it, 65% | | ($26,000)
+- Section 1231 gain | | 15,000
+- Contributions | | (12,000)
+- (total) Separate taxable income | $340,000 |
+```
 
 </MultipleChoice>
 
@@ -460,6 +577,17 @@ Panda Industries and its wholly owned subsidiary Panda Retail file a consolidate
 
 Charitable contributions are a consolidated item. The members' gifts are added together (\$130,000) and tested against limits based on the group's adjusted CTI of \$1,800,000: a 1% floor of \$18,000 and a 10% cap of \$180,000. The contributions are under the cap, so the group deducts \$130,000 - \$18,000 = \$112,000. Panda Retail's loss does not keep its gifts from counting, because the limits look at the group's income, not the member's.
 
+```drawing
+id: FIG-TCP-00410
+# One floor and one cap for the whole group
+text: Bars to compare. Gifts of both members: $130,000: $18,000 (1% floor) and $112,000 (deducted). The cap: 10% of $1,800,000: $180,000.
+stack max=180000 Gifts of both members: $130,000
+- (hatch) 18000 $18,000 ;; 1% floor
+- green 112000 $112,000 ;; Deducted
+stack max=180000 The cap: 10% of $1,800,000
+- gray 180000 $180,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00278">
@@ -476,6 +604,18 @@ Bear Co., Cub Supply Inc., and Kodiak Realty Inc. file a consolidated return for
   > This treats the §1231 loss as a capital loss. A net §1231 loss is ordinary, so it reduces ordinary income.
 
 Capital and §1231 items are consolidated items, netted across all members. The group's only §1231 item is Kodiak Realty's \$15,000 loss, a net §1231 loss and therefore ordinary. The capital items net to a \$20,000 loss (\$10,000 - \$30,000), which absorbs Cub Supply's gain but cannot reduce ordinary income; it carries back 3 years and forward 5 as a short-term capital loss. CTI is \$400,000 + \$200,000 - \$15,000 = \$585,000.
+
+```drawing
+id: FIG-TCP-00411
+# The Section 1231 loss counts now, and the capital loss waits
+text: A table. Bear Co., Ordinary: $400,000; Capital: ($30,000). Cub Supply, Ordinary: 200,000; Capital: 10,000. Kodiak Realty, Ordinary: (15,000); Capital: 0. Group, Ordinary: $585,000; Capital: ($20,000). The $20,000 carries back 3 years and forward 5.
+table | Ordinary | Capital
+- Bear Co. | $400,000 | ($30,000)
+- Cub Supply | 200,000 | 10,000
+- Kodiak Realty | __(15,000)__ | 0
+- (total) Group | $585,000 | ($20,000)
+small The $20,000 carries back 3 years and forward 5.
+```
 
 </MultipleChoice>
 
@@ -503,6 +643,19 @@ The Bear Co. group, which is subject to the business interest expense limitation
   > This counts the \$40,000 intercompany interest as both business interest expense and business interest income. Interest between members is ignored on both sides.
 
 The group computes one §163(j) limit. The intercompany interest is ignored, so the group's business interest expense is the \$480,000 paid to the bank and its business interest income is Bear Co.'s \$10,000. The limit is \$10,000 + 30% × \$1,500,000 = \$460,000, so the group deducts \$460,000 and carries the other \$20,000 forward to 2027. Kodiak Realty's own ATI does not matter, because the limit is computed on the group's totals.
+
+```drawing
+id: FIG-TCP-00412
+# One limit, on the group's totals
+text: Bars to compare. Limit: $460,000: $450,000 (30% of ATI of $1,500,000) and $10,000 (interest earned). Interest to the bank: $480,000: $460,000 (deducted) and $20,000 (to 2027). The $40,000 that Kodiak Realty pays Bear Co. is ignored.
+stack max=520000 Limit: $460,000
+- gray 450000 $450,000 ;; 30% of ATI of $1,500,000
+- gray 10000 $10,000 ;; Interest // earned
+stack max=520000 Interest to the bank: $480,000
+- green 460000 $460,000 ;; Deducted
+- (hatch) 20000 $20,000 ;; To 2027
+small The $40,000 that Kodiak Realty pays Bear Co. is ignored.
+```
 
 </MultipleChoice>
 
@@ -549,6 +702,18 @@ Bear Co., Cub Supply Inc., and Kodiak Realty Inc. file a consolidated return for
 
 The group's 2026 CNOL is \$280,000. It is attributed to the members with separate NOLs in proportion to them: Cub Supply \$300,000 / \$400,000 × \$280,000 = \$210,000, and Kodiak Realty \$70,000. The group cannot use a 2026 loss in 2026, and a post-2017 CNOL cannot be carried back, so when Cub Supply leaves at the end of 2026, it takes its full \$210,000 share to its separate return years, starting with 2027.
 
+```drawing
+id: FIG-TCP-00413
+# Bear Co.'s income takes the same share of both losses
+text: Bars to compare. Cub Supply's loss: $300,000: $90,000 (offsets Bear Co.'s income) and $210,000 (goes with Cub Supply). Kodiak Realty's loss: $100,000: $30,000 (offset too) and $70,000 (stays).
+stack max=300000 Cub Supply's loss: $300,000
+- (hatch) 90000 $90,000 ;; Offsets Bear Co.'s income
+- green 210000 $210,000 ;; Goes with Cub Supply
+stack max=300000 Kodiak Realty's loss: $100,000
+- (hatch) 30000 $30,000 ;; Offset // too
+- gray 70000 $70,000 ;; Stays
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00281">
@@ -565,6 +730,18 @@ Panda Industries and its wholly owned subsidiary Panda Retail have filed consoli
   > This leaves out the 80% limit. A CNOL arising after 2017 can offset only 80% of CTI computed before the NOL deduction.
 
 The 2024 loss arose while Panda Retail was a member, so it is the group's CNOL. Attributing it to Panda Retail matters only if Panda Retail leaves; while it stays, the CNOL offsets the income of every member. The deduction is limited to 80% of CTI before the NOL deduction, 80% × \$350,000 = \$280,000. CTI is \$70,000, and \$320,000 of the CNOL carries forward to 2027.
+
+```drawing
+id: FIG-TCP-00414
+# While Panda Retail stays, its loss covers everyone's income
+text: Bars to compare. 2026 income, by member: $350,000: $325,000 (Panda Industries) and $25,000 (Retail). What the 2024 loss covers: 80% of all of it: $280,000 (deducted) and $70,000 (taxed).
+stack max=350000 2026 income, by member: $350,000
+- gray 325000 $325,000 ;; Panda Industries
+- dark 25000 $25,000 ;; Retail
+stack max=350000 What the 2024 loss covers: 80% of all of it
+- green 280000 $280,000 ;; Deducted
+- gray 70000 $70,000 ;; Taxed
+```
 
 </MultipleChoice>
 
@@ -611,6 +788,19 @@ Panda Industries has owned 75% of Honey Supply Inc. since 2020. At the close of 
 
 Because Honey Supply joined without an ownership change, the SRLY rule, not §382, limits its NOL. The group can deduct the loss only against Honey Supply's own contribution to CTI, \$150,000, and only 80% of it because the loss arose after 2017: \$120,000. CTI is \$880,000, and the other \$280,000 of the NOL carries forward, still usable only against Honey Supply's future income in the group.
 
+```drawing
+id: FIG-TCP-00415
+# Honey Supply's old loss reaches only its own income
+text: Bars to compare. The NOL from 2024: $400,000: $120,000 (deducted) and $280,000 (carried to 2027). Honey Supply's 2026 income: $150,000: $120,000 (80%, at most) and $30,000 (taxed). The other members' $850,000 is out of its reach.
+stack max=400000 The NOL from 2024: $400,000
+- green 120000 $120,000 ;; Deducted
+- (hatch) 280000 $280,000 ;; Carried to 2027
+stack max=400000 Honey Supply's 2026 income: $150,000
+- green 120000 $120,000 ;; 80%, at most
+- gray 30000 $30,000 ;; Taxed
+small The other members' $850,000 is out of its reach.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00283">
@@ -627,6 +817,16 @@ At the close of December 31, 2025, Grizzly Inc. buys all of the stock of Salmon 
   > This applies the SRLY limit, 80% × \$100,000. Because Salmon Logistics joined the group within six months of an ownership change, the overlap rule turns off the SRLY limit, and only §382 applies.
 
 Buying all of Salmon Logistics' stock is both an ownership change under §382 and a SRLY event. Because the two happen within six months of each other, the overlap rule applies only §382. The §382 limitation is \$140,000, less than 80% of the group's CTI, so the group deducts \$140,000, more than the \$80,000 the SRLY limit would have allowed. CTI is \$1,000,000 - \$140,000 = \$860,000, and \$760,000 of the NOL carries forward.
+
+```drawing
+id: FIG-TCP-00416
+# Both events on one day leave only the Section 382 limit
+text: Questions in order. Was there an ownership change? If no: SRLY limit: $80,000. Did it come within 6 months of joining? If no: Both limits apply. At the end: Section 382 limit: $140,000.
+fork
+- Was there an ownership change? | No > SRLY limit: $80,000
+- Did it come within 6 months of joining? | No > Both limits apply
+- (end) Section 382 limit: $140,000
+```
 
 </MultipleChoice>
 
@@ -652,6 +852,18 @@ On December 31, 2025, Bear Co., which has owned 70% of Den Builders Inc. since 2
   > This uses none of the carryover, as if a capital loss from a separate return year could never enter the group. The SRLY rule limits it to Den Builders' own gains; it does not bar it.
 
 The members' 2026 capital items net to \$100,000 + \$25,000 - \$5,000 = \$120,000. Den Builders' \$60,000 carryover is a SRLY loss, and it joined without an ownership change, so the SRLY rule applies: the carryover can absorb only Den Builders' own \$25,000 of capital gain net income. The 80% limit does not apply to capital losses. The group's capital gain net income is \$120,000 - \$25,000 = \$95,000, and the other \$35,000 of the carryover carries forward to 2027.
+
+```drawing
+id: FIG-TCP-00417
+# The old loss reaches only Den Builders' own gain
+text: Bars to compare. The group's net gains for 2026: $120,000: $25,000 (Den Builders) and $95,000 (still counted). Den Builders' loss from 2024: $60,000: $25,000 (used) and $35,000 (to 2027).
+stack max=120000 The group's net gains for 2026: $120,000
+- green 25000 $25,000 ;; Den Builders
+- gray 95000 $95,000 ;; Still counted
+stack max=120000 Den Builders' loss from 2024: $60,000
+- green 25000 $25,000 ;; Used
+- (hatch) 35000 $35,000 ;; To 2027
+```
 
 </MultipleChoice>
 
@@ -725,6 +937,17 @@ Polar Inc., an S corporation, owns all of the stock of two domestic C corporatio
 
 An affiliated group needs a common parent that is itself an includible corporation, and S corporations are not includible. Polar therefore cannot be in any consolidated return, and its ownership cannot tie Den Builders and Honey Supply together. Den Builders, a C corporation, directly owns all of Cub Supply, so the two form an affiliated group with Den Builders as common parent and may file a consolidated return. Honey Supply has no includible corporation above it and files its own return.
 
+```drawing
+id: FIG-TCP-00418
+# An S corporation cannot tie its two companies together
+text: Polar Inc.: An S corporation: in no group: Den Builders: The common parent; Cub Supply: In its group; Honey Supply: Files alone.
+tree
+- Polar Inc. ;; An S corporation: in no group
+  - Den Builders ;; The common parent
+    - Cub Supply ;; In its group
+  - Honey Supply ;; Files alone
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00286">
@@ -742,6 +965,25 @@ Bear Co. owns all of the stock of Cub Supply Inc., 50% of Polar Inc., and 15% ea
 
 Every member other than the common parent must be owned at the 80% level, by vote and value, by other members. Bear Co. owns 100% of Cub Supply. Honey Supply is owned 65% by Cub Supply and 15% by Bear Co., 80% in all, which is enough. Polar is only 50% owned, so it is not a member, and the 70% of Den Builders that Polar holds does not count; members own only Bear Co.'s 15% of Den Builders. The group is Bear Co., Cub Supply, and Honey Supply.
 
+```drawing
+id: FIG-TCP-00419
+# Only shares held by members count
+text: A table. Cub Supply, Held by members: Bear Co. 100%; 80%?: Yes. Honey Supply, Held by members: Bear Co. 15%, Cub Supply 65%; 80%?: Yes. Polar, Held by members: Bear Co. 50%; 80%?: No. Den Builders, Held by members: Bear Co. 15%; 80%?: No. Polar is not a member, so its 70% of Den Builders does not count.
+table Corporation | Held by members | 80%?
+- Cub Supply | Bear Co. 100% | __Yes__
+- Honey Supply | Bear Co. 15%, Cub Supply 65% | __Yes__
+- Polar | Bear Co. 50% | No
+- Den Builders | Bear Co. 15% | No
+small Polar is not a member, so its 70% of Den Builders does not count.
+[phone]
+table Corporation | Members own | 80%?
+- Cub Supply | 100% | __Yes__
+- Honey Supply | 15% + 65% | __Yes__
+- Polar | 50% | No
+- Den Builders | 15% | No
+small Polar is not a member, so its 70% does not count.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00287">
@@ -758,6 +1000,18 @@ On June 1, 2027, after extending the 2026 return with Form 7004, Bear Co. files 
   > Once the due date, including extensions, has passed, the consolidated return cannot be withdrawn, so an amended return cannot replace it with separate returns.
 
 The group makes the election by filing a consolidated return by Bear Co.'s due date, including extensions. For a calendar-year 2026 return extended with Form 7004, that date is October 15, 2027. Until then, the group may change the basis of its return and file separate returns instead. After it, the consolidated return cannot be withdrawn, and the group must keep filing consolidated returns unless the IRS permits it to stop.
+
+```drawing
+id: FIG-TCP-00420
+# Until the extended due date, the choice can be undone
+text: A timeline. June 1, 2027: Consolidated return filed. August 1: Bear Co. thinks again. October 15: Extended due date. A period: May still switch. A period: Bound.
+timeline 0..7
+- 0 w=420 June 1, 2027 ;; Consolidated return filed
+- 2 ^ w=420 August 1 ;; Bear Co. thinks again
+- 4.5 w=420 __October 15__ ;; Extended due date
+- span green 0..4.5 May still switch
+- span gray 4.5..7 Bound
+```
 
 </MultipleChoice>
 
@@ -793,6 +1047,21 @@ On June 30, 2026, Kodiak Realty Inc., a wholly owned member of Bear Co.'s calend
 
 Affiliation requires 80% of both the total voting power and the total value of the stock, and the new shares are common stock, so they count in both tests. After the issuance, Bear Co. holds 88% of the vote but only 76% of the value, so Kodiak Realty stops being a member at the end of the day on June 30, and its tax year ends then. The \$30,000 earned from January through June goes on the group's return, and the \$90,000 earned from July through December goes on Kodiak Realty's separate return.
 
+```drawing
+id: FIG-TCP-00422
+# Enough of the votes, but not enough of the value
+text: Bars to compare. Votes after June 30: 80% needed, 88% (Bear Co.) and 12% (investors). Value after June 30: 80% needed, 76% (Bear Co.) and 24% (investors). Only the $30,000 earned through June 30 is the group's.
+stack max=100 Votes after June 30
+- (mark) 80 80% needed
+- green 88 88% ;; Bear Co.
+- (hatch) 12 12% ;; Investors
+stack max=100 Value after June 30
+- (mark) 80 80% needed
+- gray 76 __=yellow 76%__ ;; Bear Co.
+- (hatch) 24 24% ;; Investors
+small Only the $30,000 earned through June 30 is the group's.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00290">
@@ -810,6 +1079,17 @@ On December 31, 2026, Bear Co. sells all of the stock of Kodiak Realty Inc., a m
 
 A corporation that leaves a consolidated group generally cannot be included in that group's consolidated return again for about five years unless the IRS waives the rule. The bar keeps a group from moving a subsidiary in and out of its return to suit each year's results. Kodiak Realty files separate returns after the repurchase until the bar ends, even though Bear Co. again owns all of its stock.
 
+```drawing
+id: FIG-TCP-00423
+# Buying the stock back does not end the wait
+text: A timeline. December 31, 2026: Sold. March 1, 2028: Bought back. About 5 years on: May rejoin. A period: Files its own returns.
+timeline 2027..2033
+- 2027 w=420 December 31, 2026 ;; Sold
+- 2028.2 ^ w=420 March 1, 2028 ;; Bought back
+- 2032 w=420 About 5 years on ;; May rejoin
+- span green 2027..2032 Files its own returns
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00291">
@@ -826,6 +1106,16 @@ The Bear Co. group has filed consolidated returns since 2018. In 2026, it has \$
   > This carries the whole loss forward, as for an NOL arising after 2017. A corporation's net capital loss is still carried back 3 years first.
 
 Capital gains and losses are netted across the group: \$20,000 - \$50,000 is a \$30,000 consolidated net capital loss, which cannot reduce the \$600,000 of ordinary income. It is carried back 3 years, earliest year first: \$12,000 is absorbed in 2023 and \$10,000 in 2024, and 2025 has no gain to absorb any. The remaining \$8,000 carries forward 5 years, to 2027 through 2031, as a short-term capital loss.
+
+```drawing
+id: FIG-TCP-00424
+# Old gains absorb all but $8,000 of the loss
+text: A bar. The 2026 net capital loss: $30,000: $12,000 (back to 2023), $10,000 (back to 2024) and $8,000 (forward to 2027).
+stack max=30000 The 2026 net capital loss: $30,000
+- gray 12000 $12,000 ;; Back to 2023
+- gray 10000 $10,000 ;; Back to 2024
+- green 8000 $8,000 ;; Forward to 2027
+```
 
 </MultipleChoice>
 
@@ -861,6 +1151,17 @@ Panda Industries has owned 72% of Sloth Security Inc. since 2017. At the close o
 
 Sloth Security joined without an ownership change, so the SRLY rule limits its \$200,000 NOL to its own cumulative contribution to CTI. In 2026, its items produce a \$50,000 loss, so it contributes nothing and the group can deduct none of the old NOL. Its 2026 loss is a current loss of the group, though, so CTI is \$600,000 - \$50,000 = \$550,000. The \$200,000 NOL carries forward, still usable only against Sloth Security's future income in the group.
 
+```drawing
+id: FIG-TCP-00426
+# This year's loss is the group's, and the old one is not
+text: A table. Arose, 2026 loss: In the group; 2024 NOL: Before joining. Can offset, 2026 loss: Anyone's income; 2024 NOL: Only its own. Its own income in 2026, 2026 loss: Not needed; 2024 NOL: None. Deducted, 2026 loss: $50,000; 2024 NOL: $0.
+table Sloth Security's | 2026 loss | 2024 NOL
+- Arose | In the group | Before joining
+- Can offset | Anyone's income | Only its own
+- Its own income in 2026 | Not needed | __None__
+- (total) Deducted | $50,000 | $0
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00294">
@@ -877,5 +1178,16 @@ At the close of December 31, 2025, Panda Industries buys all of the stock of Den
   > This applies the SRLY limit, 80% × \$20,000. Because Den Builders joined at the time of its ownership change, only §382 applies.
 
 Buying all of Den Builders' stock is both an ownership change and a SRLY event, so under the overlap rule only §382 applies. The §382 limitation is \$6,000,000 × 3.5% = \$210,000. The NOL deduction is also limited to 80% of the group's CTI before the deduction, 80% × \$250,000 = \$200,000, which is the lower of the two. CTI is \$250,000 - \$200,000 = \$50,000, and \$300,000 of the NOL carries forward.
+
+```drawing
+id: FIG-TCP-00427
+# Here the 80% limit is the lower one
+text: Bars to compare. Section 382 limit: $210,000. 80% of the group's $250,000: $200,000 and $50,000 (taxed).
+stack max=250000 Section 382 limit
+- gray 210000 $210,000
+stack max=250000 80% of the group's $250,000
+- green 200000 __$200,000__
+- dark 50000 $50,000 ;; Taxed
+```
 
 </MultipleChoice>

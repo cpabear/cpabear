@@ -98,6 +98,33 @@
   margin: 0;
 }
 
+/* The home page's preview has a narrower column for the task, so that an exhibit
+   has room beside it (PREVIEW_PANE and PREVIEW_WIDTH in layout.ts). */
+@container exam (min-width: 1069px) {
+  .exam-screen--preview .exam-items--tbs > nav {
+    width: 604px;
+  }
+
+  .exam-screen--preview .exam-card.exam-card--tbs {
+    width: 599px;
+  }
+
+  .exam-screen--preview :is(.exam-sim__task, .exam-sim__footer) {
+    width: 554px;
+  }
+
+  .exam-screen--preview .exam-sim__prose {
+    width: auto;
+    margin-left: 9px;
+  }
+
+  .exam-screen--preview .exam-exhibits__links {
+    grid-template-columns: repeat(3, auto);
+    justify-content: start;
+    column-gap: 26px;
+  }
+}
+
 /* ---- Documents: the task's prose and what exhibits hold --------------- */
 
 /* A line break in the text is kept, for the lines of a heading. */

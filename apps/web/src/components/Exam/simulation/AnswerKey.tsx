@@ -1,5 +1,6 @@
 import { CheckIcon, CrossIcon } from "../icons";
 import { Rich } from "./RichText";
+import { WhyView } from "./Why";
 import { answerKey, markResponses } from "@cpabear/core/simulation/responses";
 import type { Responses, TbsQuestion } from "@cpabear/core/simulation/types";
 
@@ -59,9 +60,7 @@ export function AnswerKey({ question, responses }: { question: TbsQuestion; resp
                         <Mark right={mark(i, r)} />
                         <Rich text={row.answer} />
                       </p>
-                      <p>
-                        <Rich text={row.why} />
-                      </p>
+                      <WhyView why={row.why} />
                     </td>
                   </tr>
                 ))}
@@ -102,11 +101,7 @@ export function AnswerKey({ question, responses }: { question: TbsQuestion; resp
                 </tbody>
               </table>
             )}
-            {section.why.map((text, r) => (
-              <p key={r}>
-                <Rich text={text} />
-              </p>
-            ))}
+            <WhyView why={section.why} />
           </section>
         );
       })}

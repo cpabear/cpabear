@@ -45,6 +45,18 @@ Cub Bakery Inc. ordered a new oven on October 20, 2026, and paid for it on Novem
 
 Property is placed in service when it is in a state of readiness and availability for its specifically assigned function, whether or not it is being used. Equipment that must be installed is placed in service when installation and testing are complete. The oven was ready on December 28, 2026, so it belongs on the 2026 schedule, and as a fourth-quarter addition it also counts in the 40% test for the mid-quarter convention. Tie the date to the installation record, not to the order, the payment, or the first production run.
 
+```drawing
+id: FIG-REG-00935
+# Of the five dates, only one counts
+text: A timeline. October 20: Ordered. November 5: Paid for. December 10: Delivered. December 28: Tested and ready. January 8: First used.
+timeline 9.5..12.4
+- 9.65 w=320 October 20 ;; Ordered
+- 10.17 ^ w=320 November 5 ;; Paid for
+- 11.33 w=320 December 10 ;; Delivered
+- 11.9 ^ w=420 __December 28__ ;; Tested and ready
+- 12.25 w=320 January 8 ;; First used
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00341">
@@ -186,6 +198,27 @@ In March 2024, Kodiak Corp. placed in service a \$100,000 machine (7-year proper
   > This takes a full year's 2026 depreciation (\$17,490). Under the half-year convention, an asset sold during the year gets only half of that year's amount.
 
 Basis is reduced by the depreciation allowed or allowable: the amount claimed, but not less than the amount allowable. Kodiak's adjusted basis reflects all three years: \$100,000 - \$14,290 for 2024 - \$24,490 for 2025 (allowable, though not claimed) - \$8,745 for 2026 (half a year) = \$52,475. The gain is \$85,000 - \$52,475 = \$32,525. Kodiak can still recover the missed \$24,490: because the error appears on only one return, it can amend its 2025 return.
+
+```drawing
+id: FIG-REG-00936
+# The year that Kodiak skipped comes off basis too
+text: A running total: Cost, $100,000; 2024, minus $14,290; 2025, not claimed, minus $24,490; 2026, half a year, minus $8,745; basis, $52,475. $85,000 - $52,475 = a gain of $32,525.
+bridge h=380 $
+- (start) Cost | 100000
+- 2024 | -14290
+- 2025, // not claimed | -24490
+- 2026, // half a year | -8745
+- (total) Basis | 52475
+small $85,000 - $52,475 = a gain of $32,525
+[phone]
+table | Amount
+- Cost | $100,000
+- 2024 | (14,290)
+- 2025, not claimed | (24,490)
+- 2026, half a year | (8,745)
+- (total) Basis | $52,475
+small $85,000 - $52,475 = a gain of $32,525
+```
 
 </MultipleChoice>
 
@@ -342,6 +375,18 @@ Sam, a self-employed designer, began using 10% of a home as a regular and exclus
 
 The building's adjusted basis is \$464,000 - \$100,000 = \$364,000, and its value at conversion is \$422,000 - \$110,000 = \$312,000. The lesser, \$312,000, times the 10% business part gives a depreciable basis of \$31,200. A home office is nonresidential real property, depreciated straight-line over 39 years under the mid-month convention: \$31,200 ÷ 39 = \$800 a year, times 4.5/12 for half of August and all of September through December, or \$300.
 
+```drawing
+id: FIG-REG-00937
+# Take out the land first, and then compare
+text: Bars to compare. Sam's adjusted basis: $364,000 (building) and $100,000 (land). Value on August 1: $312,000 (building: lower, so it counts) and $110,000 (land).
+stack max=464000 Sam's adjusted basis
+- gray 364000 $364,000 ;; Building
+- (hatch) 100000 $100,000 ;; Land
+stack max=464000 Value on August 1
+- green 312000 __$312,000__ ;; Building: lower, so it counts
+- (hatch) 110000 $110,000 ;; Land
+```
+
 </MultipleChoice>
 
 ### Business Use That Falls to 50% or Less {/* #business-use-that-falls-to-50-or-less */}
@@ -389,6 +434,24 @@ In March 2025, Bear Co. bought a \$60,000 sport utility vehicle with a gross veh
   > This is the draft's figure: regular MACRS on the 75% carried forward from 2025 (\$60,000 × 75% × 32%). The log shows 45%, which also ends MACRS.
 
 Business use fell from 75% to 45%, so for 2026 and later years the vehicle is depreciated under ADS straight-line on each year's business-use basis: \$60,000 × 45% × 20% = \$5,400. Bear also recaptures the excess of the \$9,000 it claimed for 2025 over the \$4,500 ADS would have allowed (\$60,000 × 75% × 10%), including \$4,500 in 2026 income and adding it to the vehicle's basis. Because the president owns more than 5% of Bear, his personal miles cannot count as business use.
+
+```drawing
+id: FIG-REG-00938
+# One log changes the basis and the method
+text: A table. Business use, 2025: 75%; 2026: 45%. Basis, 2025: $45,000; 2026: $27,000. Method, 2025: MACRS, 20%; 2026: ADS, 20%. Depreciation, 2025: $9,000; 2026: $5,400.
+table | 2025 | 2026
+- Business use | 75% | 45%
+- Basis | $45,000 | $27,000
+- Method | MACRS, 20% | ADS, 20%
+- (total) Depreciation | $9,000 | __$5,400__
+[phone]
+table | 2025 | 2026
+- Business use | 75% | 45%
+- Basis | $45,000 | $27,000
+- Method | MACRS | ADS
+- Rate | 20% | 20%
+- (total) Deduction | $9,000 | __$5,400__
+```
 
 </MultipleChoice>
 
@@ -470,6 +533,18 @@ In March 2026, Leo, a sole proprietor, buys a new pickup truck for \$60,000, his
   > This counts the 4,000 miles to and from the shop as business, which makes 65% and would allow bonus depreciation (\$60,000 × 65%). Commuting is personal.
 
 The log decides this one, not the software. The miles to customers are business, and the miles between home and a regular workplace are commuting, which is personal however necessary it is. So business use is 9,000 ÷ 20,000 = 45%. A pickup truck is listed property, and at 50% or less it gets no bonus depreciation and no Section 179, only ADS straight-line over 5 years. With a half year in the first year, the deduction is \$60,000 × 45% × 10% = \$2,700.
+
+```drawing
+id: FIG-REG-00939
+# Driving to his shop does not count
+text: A bar. Leo's 20,000 miles: 9,000 (to customers: 45%), 4,000 (home to shop), 7,000 (personal) and Half. $60,000 × 45% × 10% = $2,700.
+stack max=20000 Leo's 20,000 miles
+- green 9000 9,000 ;; To customers: 45%
+- (hatch) 4000 4,000 ;; Home to shop
+- gray 7000 7,000 ;; Personal
+- (mark) 10000 Half
+small $60,000 × 45% × 10% = $2,700
+```
 
 </MultipleChoice>
 
@@ -580,6 +655,19 @@ What total should the corrected Form 4562 show?
 
 Three findings make two changes to the total. The machine was not ready for use until January 2027, so its \$90,000 leaves the 2026 schedule and goes on the next one. The van was sold, so it keeps half of its \$8,000. The fence is on the wrong line but at the right amount: land improvements do not qualify for Section 179, and they do get 100% bonus depreciation. So the total is \$260,000 - \$90,000 - \$4,000 = \$166,000. The fence's correction still matters, because Section 179 is limited to business income and bonus depreciation is not.
 
+```drawing
+id: FIG-REG-00940
+# The fence changes lines, not the total
+text: A table. Machine, Draft: $90,000; Corrected: $0. Used van, Draft: 8,000; Corrected: 4,000. Fence, Draft: 30,000; Corrected: 30,000. All others, Draft: 132,000; Corrected: 132,000. Total, Draft: $260,000; Corrected: $166,000. The fence moves from Section 179 to bonus.
+table Asset | Draft | Corrected
+- Machine | $90,000 | $0
+- Used van | 8,000 | 4,000
+- Fence | 30,000 | __30,000__
+- All others | 132,000 | 132,000
+- (total) Total | $260,000 | $166,000
+small The fence moves from Section 179 to bonus.
+```
+
 </MultipleChoice>
 
 ---
@@ -624,6 +712,17 @@ In 2026, Grizzly Inc. makes four improvements to the office building it has owne
 
 Qualified improvement property is an improvement to the interior of a nonresidential building made after the building was first placed in service, other than an enlargement, an elevator or escalator, or the internal structural framework. QIP is 15-year property, so it qualifies for bonus depreciation, which is 100% for property acquired after January 19, 2025. The roof, the elevator, and the addition are all 39-year property, which bonus depreciation does not reach. Of the three, only the roof can be expensed under Section 179, which covers roofs, HVAC, fire protection and alarm systems, and security systems on nonresidential buildings.
 
+```drawing
+id: FIG-REG-00941
+# Three exits before an improvement gets 15 years
+text: Questions in order. Is it inside the building? If no: The roof: 39 years. Does it enlarge the building? If yes: The addition: 39 years. Is it an elevator or part of the frame? If yes: The elevator: 39 years. At the end: Walls, ceilings, lighting: bonus.
+fork
+- Is it inside the building? | No > The roof: 39 years
+- Does it enlarge the building? | Yes > The addition: 39 years
+- Is it an elevator or part of the frame? | Yes > The elevator: 39 years
+- (end) Walls, ceilings, lighting: bonus
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00351">
@@ -664,6 +763,17 @@ In May 2026, Polar Co. buys a three-story building for \$1,058,000, of which \$2
 
 Rent from dwelling units is \$123,000 ÷ (\$123,000 + \$27,000) = 82% of the building's gross rental income, so it is residential rental property, depreciated straight-line over 27.5 years under the mid-month convention. The depreciable basis excludes the land: \$1,058,000 - \$200,000 = \$858,000. A full year is \$858,000 ÷ 27.5 = \$31,200, and May through December under the mid-month convention is 7.5 months: \$31,200 × 7.5/12 = \$19,500. No bonus depreciation applies, because the recovery period is longer than 20 years.
 
+```drawing
+id: FIG-REG-00942
+# The pharmacy is small enough
+text: A bar. 2026 rent: $150,000: $123,000 (apartments: 82%), $27,000 (pharmacy) and 80%. $858,000 over 27.5 years is $31,200 a year, and 7.5 months are $19,500.
+stack max=150000 2026 rent: $150,000
+- green 123000 $123,000 ;; Apartments: 82%
+- gray 27000 $27,000 ;; Pharmacy
+- (mark) 120000 80%
+small $858,000 over 27.5 years is $31,200 a year, and 7.5 months are $19,500.
+```
+
 </MultipleChoice>
 
 #### Section 179 Property Must Be Purchased {/* #section-179-property-must-be-purchased */}
@@ -696,6 +806,16 @@ Dana, a sole proprietor who runs a cabinet shop, acquired four pieces of used eq
 
 Section 179 applies only to property acquired by purchase. A purchase excludes property acquired from a related person (for an individual's family, only a spouse, ancestors, and lineal descendants count), property whose basis carries over from the transferor, such as a gift, and property inherited from a decedent. The drill press (from an ancestor), the sander (a gift), and the table saw (an inheritance) all fail. A sibling is outside the family list, so the lathe bought from her brother qualifies even though it is used. The same test decides whether used property qualifies for bonus depreciation.
 
+```drawing
+id: FIG-REG-00943
+# A brother is not on the family list
+text: Questions in order. Did she buy it? If no: The gift and the inheritance fail. Was the seller her spouse, an ancestor, or a descendant? If yes: Her father's drill press fails. At the end: Her brother's lathe qualifies.
+fork
+- Did she buy it? | No > The gift and the inheritance fail
+- Was the seller her spouse, an ancestor, // or a descendant? | Yes > Her father's drill press fails
+- (end) Her brother's lathe qualifies
+```
+
 </MultipleChoice>
 
 #### The Business Income Limit for Individuals {/* #the-business-income-limit-for-individuals */}
@@ -720,6 +840,25 @@ Mateo, who files single, elects to expense \$90,000 of new equipment for his lan
   > This leaves out the snow-removal loss. Income and losses from all active businesses are netted in figuring the limit.
 
 For an individual, the business income limit is the net taxable income from all actively conducted trades or businesses plus wages earned as an employee, figured before the Section 179 deduction. Mateo's limit is \$35,000 - \$10,000 + \$40,000 = \$65,000; the \$6,000 of dividends is investment income and is left out. He deducts \$65,000 and carries the remaining \$25,000 to 2027, where it is deductible subject to that year's limits.
+
+```drawing
+id: FIG-REG-00944
+# What Mateo works for counts, dividends do not
+text: A running total: Landscaping, $35,000; snow removal, minus $10,000; wages, plus $40,000; limit, $65,000. Of the $90,000 elected, $25,000 carries to 2027.
+bridge h=380 $
+- (start) Landscaping | 35000
+- Snow // removal | -10000
+- Wages | +40000
+- (total) Limit | 65000
+small Of the $90,000 elected, $25,000 carries to 2027.
+[phone]
+table | Amount
+- Landscaping | $35,000
+- Snow removal | (10,000)
+- Wages | 40,000
+- (total) Limit | $65,000
+small Of the $90,000 elected, $25,000 carries to 2027.
+```
 
 </MultipleChoice>
 
@@ -767,6 +906,18 @@ Cub Bakery Inc., a calendar-year corporation, incurred \$41,000 of start-up cost
 
 Start-up costs are deductible only once the active trade or business begins, even if they were paid in an earlier year. In that year the business deducts up to \$5,000, reduced dollar for dollar by costs above \$50,000 (not the case here), and amortizes the rest over 180 months beginning with the month it opens. Cub deducts \$5,000 + (\$41,000 - \$5,000) ÷ 180 × 9 = \$5,000 + \$1,800 = \$6,800 for 2026. A schedule that starts the amortization in the month the costs were paid, or in January, needs correcting.
 
+```drawing
+id: FIG-REG-00945
+# Nothing is deducted until the doors open
+text: A timeline. In 2025: Spends $41,000, deducts nothing. April 1, 2026: Opens: $5,000 at once. A period: 9 months: $1,800.
+timeline 0..24 pad=0
+- 6 w=420 In 2025 ;; Spends $41,000, deducts nothing
+- 15 w=420 April 1, 2026 ;; Opens: $5,000 at once
+- span green 15..24 9 months: $1,800
+- year gray 0..12 2025
+- year gray 12..24 2026
+```
+
 </MultipleChoice>
 
 #### Computer Software {/* #computer-software */}
@@ -808,6 +959,18 @@ On July 1, 2026, Polar Co., a calendar-year corporation, buys all the assets of 
   > This depreciates both over 36 months (\$126,000 ÷ 36 × 6). Software acquired as part of a business, other than off-the-shelf software, is a Section 197 intangible.
 
 Software acquired with a business is a Section 197 intangible unless it is off-the-shelf software. The \$90,000 order-management system was developed by the seller and came with the business, so it is amortized over 180 months from July: \$90,000 ÷ 180 × 6 = \$3,000. The \$36,000 of off-the-shelf software is depreciated over 36 months from July: \$36,000 ÷ 36 × 6 = \$6,000. The total is \$9,000.
+
+```drawing
+id: FIG-REG-00946
+# The cheaper software gives the larger deduction
+text: Bars to compare. Came with the business: 180 months: $3,000 (2026). Off-the-shelf: 36 months: $6,000 (2026).
+stack max=90000 Came with the business: 180 months
+- green 3000 $3,000 ;; 2026
+- (hatch) 87000
+stack max=90000 Off-the-shelf: 36 months
+- green 6000 $6,000 ;; 2026
+- (hatch) 30000
+```
 
 </MultipleChoice>
 
@@ -861,6 +1024,16 @@ In November 2024, Panda Industries placed in service \$80,000 of new 5-year equi
 
 Start with the full-year amount for the third recovery year: \$80,000 × 22.80% = \$18,240. The equipment was placed in service under the mid-quarter convention, so in the year of disposition it is treated as disposed of at the midpoint of the quarter in which it is sold. May falls in the second quarter, whose midpoint is 4.5 months into the year, so Panda deducts \$18,240 × 4.5/12 = \$6,840. The convention for the year's additions does not matter; the equipment keeps its own.
 
+```drawing
+id: FIG-REG-00947
+# A May sale ends the year in the middle of its quarter
+text: A timeline. Mid-May: Middle of the second quarter. A period: 4.5 months: $6,840.
+timeline 0..12 pad=0
+- 4.5 w=440 Mid-May ;; Middle of the second quarter
+- span green 0..4.5 4.5 months: $6,840
+- year gray 0..12 2026: $18,240 for a full year
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00360">
@@ -877,6 +1050,16 @@ On September 12, 2026, Polar Co. sells a warehouse it placed in service in 2015.
   > This is a full year's depreciation. A building sold in September gets depreciation only through the middle of that month.
 
 Nonresidential real property uses the mid-month convention in the year of disposition: the building is treated as disposed of at the midpoint of the month of sale. Polar gets January through August (8 months) plus half of September, so its deduction is \$936,000 ÷ 39 × 8.5/12 = \$17,000. The same 8.5 months would apply to a residential rental building sold in September, over 27.5 years instead of 39.
+
+```drawing
+id: FIG-REG-00948
+# The warehouse gets half of its last month
+text: A timeline. Mid-September: Any day in September. A period: 8.5 months: $17,000.
+timeline 0..12 pad=0
+- 8.5 w=420 Mid-September ;; Any day in September
+- span green 0..8.5 8.5 months: $17,000
+- year gray 0..12 2026: $24,000 for a full year
+```
 
 </MultipleChoice>
 
@@ -908,6 +1091,21 @@ First-year MACRS rates for 7-year property are 14.29% under the half-year conven
   > This claims a full year of 200% declining balance depreciation, \$150,000 × 2/7, as if no convention applied. Every MACRS asset uses a convention in its first year.
 
 The truck was placed in service and sold in 2026, so it gets no depreciation and is left out of the 40% test. The test then compares \$120,000 of fourth-quarter basis with \$270,000 of total basis: 44.4%, more than 40%, so the mid-quarter convention applies to the machinery and the packaging equipment. The machinery went into service in March, the first quarter: \$150,000 × 25.00% = \$37,500. The packaging equipment gets \$120,000 × 3.57% = \$4,284.
+
+```drawing
+id: FIG-REG-00949
+# Leaving the truck out tips the test
+text: Bars to compare. With the truck: $120,000 (november: 33.3%), $150,000 (March), $90,000 (truck) and 40%. Without it: $120,000 (november: 44.4%), $150,000 (March) and 40%.
+stack max=360000 With the truck
+- green 120000 $120,000 ;; November: 33.3%
+- gray 150000 $150,000 ;; March
+- gray 90000 $90,000 ;; Truck
+- (mark) 144000 40%
+stack max=360000 Without it
+- green 120000 $120,000 ;; November: 44.4%
+- gray 150000 $150,000 ;; March
+- (mark) 108000 40%
+```
 
 </MultipleChoice>
 
@@ -978,6 +1176,24 @@ On July 15, 2026, Grizzly Inc. signs a contract to buy an office building. The \
 
 Two inputs on the draft are wrong. The placed-in-service date comes from the closing and move-in, October, not from the contract, and the price must be split, with only the \$1,600,000 building depreciable. A building uses the mid-month convention, and the table's October rate gives \$1,600,000 × 0.535% = \$8,560. (Computed directly, \$1,600,000 ÷ 39 × 2.5/12 = \$8,547; the table's rounded rate gives slightly more.)
 
+```drawing
+id: FIG-REG-00950
+# Two wrong inputs, and both make the draft too high
+text: A table. In service, Draft: July, the contract; Corrected: October, the closing. Cost, Draft: With the land; Corrected: Building only. Basis, Draft: $2,000,000; Corrected: $1,600,000. Rate, Draft: 1.177%; Corrected: 0.535%. Depreciation, Draft: $23,540; Corrected: $8,560.
+table | Draft | Corrected
+- In service | July, the contract | __October, the closing__
+- Cost | With the land | __Building only__
+- Basis | $2,000,000 | $1,600,000
+- Rate | 1.177% | 0.535%
+- (total) Depreciation | $23,540 | $8,560
+[phone]
+table | Draft | Corrected
+- In service | July | __October__
+- Basis | $2,000,000 | __$1,600,000__
+- Rate | 1.177% | 0.535%
+- (total) Deduction | $23,540 | $8,560
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00365">
@@ -1003,6 +1219,22 @@ First-year MACRS rates for 5-year property are 20% under the half-year conventio
 
 The 40% test measures basis after any personal-use portion. The car counts at \$80,000 × 60% = \$48,000, so total basis is \$48,000 + \$30,000 + \$60,000 = \$138,000, and the November machinery is \$60,000 ÷ \$138,000 = 43.5% of it. That is more than 40%, so the mid-quarter convention applies to all three assets. The office equipment went into service in the second quarter: \$30,000 × 25% = \$7,500. The car's own deduction is also limited by the passenger automobile caps, but the caps do not change its basis for the test.
 
+```drawing
+id: FIG-REG-00951
+# Chen's personal miles come out of the test
+text: Bars to compare. Car: 100%: $60,000 (machinery: 35.3%), $80,000 (car), $30,000 (office) and 40%. Car: 60%: $60,000 (machinery: 43.5%), $48,000 (car), $30,000 (office) and 40%.
+stack max=170000 Car: 100%
+- green 60000 $60,000 ;; Machinery: 35.3%
+- gray 80000 $80,000 ;; Car
+- gray 30000 $30,000 ;; Office
+- (mark) 68000 40%
+stack max=170000 Car: 60%
+- green 60000 $60,000 ;; Machinery: 43.5%
+- gray 48000 $48,000 ;; Car
+- gray 30000 $30,000 ;; Office
+- (mark) 55200 40%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00366">
@@ -1019,6 +1251,19 @@ On its 2024 and 2025 returns, Polar Co. depreciated a warehouse as 15-year prope
   > This takes the whole adjustment in the year of change, which is the rule for an adjustment that reduces income. One that increases income is generally spread over four years.
 
 Using the wrong recovery period on two consecutive returns adopted an impermissible method of accounting, so Polar cannot amend; it files Form 3115 with its 2026 return. The cumulative excess of \$80,000 is a positive §481(a) adjustment, because it increases income. A positive adjustment is generally taken into account ratably over four years, so Polar includes \$20,000 in each of 2026 through 2029. A negative adjustment, such as depreciation never claimed, would be deducted in full in 2026.
+
+```drawing
+id: FIG-REG-00952
+# More income is spread out, less income comes at once
+text: Bars to compare. Deducted too much: four years: $20,000 (2026), $20,000 (2027), $20,000 (2028) and $20,000 (2029). Deducted too little: one year: $80,000 (2026).
+stack max=80000 Deducted too much: four years
+- green 20000 $20,000 ;; 2026
+- gray 20000 $20,000 ;; 2027
+- gray 20000 $20,000 ;; 2028
+- gray 20000 $20,000 ;; 2029
+stack max=80000 Deducted too little: one year
+- gray 80000 $80,000 ;; 2026
+```
 
 </MultipleChoice>
 
@@ -1054,6 +1299,17 @@ In 2026, Panda Industries, a calendar-year C corporation, pays \$500,000 for res
 
 Domestic research costs paid in 2026 are deductible in full unless the taxpayer elects to amortize them over at least 60 months, and Panda makes no election, so it deducts \$500,000. Foreign research costs are amortized over 15 years beginning at the midpoint of the year they are paid: \$300,000 ÷ 15 × ½ = \$10,000. The total is \$510,000. The \$10,000 is amortization, so on the schedule it belongs with the intangibles, not with depreciation.
 
+```drawing
+id: FIG-REG-00953
+# The same work, much slower abroad
+text: Bars to compare. In the United States: $500,000: $500,000 (deducted now). Abroad: $300,000: $10,000 (half of the first of 15 years).
+stack max=500000 In the United States: $500,000
+- green 500000 $500,000 ;; Deducted now
+stack max=500000 Abroad: $300,000
+- green 10000 $10,000 ;; Half of the first of 15 years
+- (hatch) 290000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00369">
@@ -1070,6 +1326,25 @@ Sun Bear Foods Inc., a calendar-year corporation, was organized in 2026 and open
   > This takes the full \$5,000 start-up deduction (plus \$48,000 ÷ 180 × 3 = \$800). The deduction is reduced dollar for dollar by start-up costs above \$50,000.
 
 Start-up costs and organizational costs are figured separately, each with a first-year deduction of up to \$5,000, reduced dollar for dollar by costs above \$50,000, and the rest amortized over 180 months from the month the business begins. Start-up costs of \$53,000 exceed \$50,000 by \$3,000, so their deduction is \$2,000, and the remaining \$51,000 is amortized for October through December: \$51,000 ÷ 180 × 3 = \$850. The \$4,000 of organizational costs is under \$5,000 and deducted in full. The total is \$2,000 + \$850 + \$4,000 = \$6,850.
+
+```drawing
+id: FIG-REG-00954
+# Two kinds of costs, each with its own $5,000
+text: A table. Cost, Start-up: $53,000; Organizational: $4,000. Over $50,000, Start-up: 3,000; Organizational: 0. Deducted at once, Start-up: 2,000; Organizational: 4,000. 3 of 180 months, Start-up: 850; Organizational: 0. 2026 deduction, Start-up: $2,850; Organizational: $4,000.
+table | Start-up | Organizational
+- Cost | $53,000 | $4,000
+- Over $50,000 | 3,000 | 0
+- Deducted at once | 2,000 | 4,000
+- 3 of 180 months | 850 | 0
+- (total) 2026 deduction | $2,850 | $4,000
+[phone]
+table | Start-up | Organizing
+- Cost | $53,000 | $4,000
+- Over $50,000 | 3,000 | 0
+- At once | 2,000 | 4,000
+- 3 months | 850 | 0
+- (total) 2026 | $2,850 | $4,000
+```
 
 </MultipleChoice>
 

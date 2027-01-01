@@ -1,12 +1,7 @@
 import { Children, type ReactNode } from "react";
 import type { MultipleChoiceProps } from "@site/src/components/MultipleChoice";
 import { readParts } from "@site/src/components/MultipleChoice/parts";
-import {
-  durationOf,
-  type Exam,
-  type ExamItem,
-  type McqQuestion,
-} from "@site/src/components/Exam/types";
+import type { Exam, ExamItem, McqQuestion } from "@site/src/components/Exam/types";
 import { headingOf, isQuestion, textOf } from "./textbook";
 
 // Reads a practice set's page as a test for the exam view: the same questions,
@@ -61,7 +56,7 @@ export function readExam(content: ReactNode[], { title, chapterUrl }: SetInfo): 
     items.push({ id: question.id, kind: "mcq", summary: summaryOf(question.stem) });
   }
   if (items.length === 0) return null;
-  return { exam: { title, durationSeconds: durationOf(items), items }, questions };
+  return { exam: { title, items }, questions };
 }
 
 /** The question an address points to: its own anchor, or the first question

@@ -41,6 +41,21 @@ Cub Co.'s plant budgeted manufacturing costs for 10,000 units: variable costs of
 
 The flexible budget restates the budget for the 12,000 units actually made: variable costs of 12,000 × \$20 = \$240,000 plus the fixed \$50,000, a total of \$290,000. Actual costs were \$280,000, so the flexible budget variance is \$10,000 favorable. The \$30,000 unfavorable static budget variance combines that with the \$40,000 of extra cost that 2,000 more units should have caused. Judged against the volume it actually produced, the plant spent less than it should have.
 
+```drawing
+id: FIG-BAR-00256
+# The plant spent less than 12,000 units should cost
+text: Bars to compare. Budget for 10,000 units: $200,000 (variable) and $50,000 (fixed). Budget for the 12,000 units made: $240,000 (variable) and $50,000 (fixed). Actual cost: $280,000 and $10,000 less.
+stack max=290000 Budget for 10,000 units
+- gray 200000 $200,000 ;; Variable
+- dark 50000 $50,000 ;; Fixed
+stack max=290000 Budget for the 12,000 units made
+- gray 240000 $240,000 ;; Variable
+- dark 50000 $50,000 ;; Fixed
+stack max=290000 Actual cost
+- green 280000 $280,000
+- (hatch) 10000 __$10,000 less__
+```
+
 </MultipleChoice>
 
 ### Worked Example: Polar Inc. {/* #worked-example-polar-inc */}
@@ -93,6 +108,25 @@ Sun Bear Co. budgeted to sell 20,000 units at \$25 each, with variable costs of 
   > The flexible budget for 22,000 units earns \$100,000 (22,000 × \$10 - \$120,000), and actual operating income is \$62,000 (22,000 × \$8.50 - \$125,000).
 
 The flexible budget restates the plan for the 22,000 units actually sold: contribution margin of 22,000 × (\$25 - \$15) = \$220,000, less \$120,000 of fixed costs, gives \$100,000. Actual operating income is 22,000 × (\$24 - \$15.50) - \$125,000 = \$62,000. The flexible budget variance is \$38,000 unfavorable: \$22,000 from the lower price (22,000 × \$1), \$11,000 from the higher variable cost (22,000 × \$0.50), and \$5,000 from fixed costs. The \$20,000 favorable sales volume variance offsets part of it, for a static budget variance of \$18,000 unfavorable.
+
+```drawing
+id: FIG-BAR-00257
+# At 22,000 units, three things took $38,000 off income
+text: A running total: Flexible budget, $100,000; price, $1 lower, minus $22,000; variable cost, $0.50 higher, minus $11,000; fixed costs, minus $5,000; actual, $62,000.
+bridge h=360 $
+- (start) Flexible // budget | 100000
+- Price, // $1 lower | -22000
+- Variable cost, // $0.50 higher | -11000
+- Fixed costs | -5000
+- (total) Actual | 62000
+[phone]
+table | Amount
+- Flexible budget | $100,000
+- Price, $1 lower | (22,000)
+- Variable cost, $0.50 higher | (11,000)
+- Fixed costs | (5,000)
+- (total) Actual | $62,000
+```
 
 </MultipleChoice>
 
@@ -149,6 +183,24 @@ In Year 2, Panda Industries sold its budgeted total number of crates at budgeted
   > Selling a different proportion of products than planned is the sales mix variance, which together with the sales quantity variance makes up the sales volume variance.
 
 The variance map splits the static budget variance into the sales volume variance and the flexible budget variance. The sales volume variance splits again into the sales quantity variance (total units) and the sales mix variance (proportions). Panda sold the budgeted number of crates, so its quantity variance is zero and its whole volume variance is mix, unfavorable because the mix shifted toward the lower-margin model. Materials mix variances sit on the cost side of the map, under the quantity and efficiency variances.
+
+```drawing
+id: FIG-BAR-00259
+# The same number of crates, but fewer of the better ones
+text: The static budget variance splits into the flexible budget variance, which is zero here because prices and costs were as budgeted, and the sales volume variance. The sales volume variance splits into the sales quantity variance, zero because total crates were as budgeted, and the sales mix variance, where the whole effect is.
+tree
+- Static budget variance
+  - Flexible budget variance ;; Zero: prices and costs as planned
+  - Sales volume variance
+    - Sales quantity variance ;; Zero: total crates as planned
+    - __Sales mix variance__ ;; More of the lower-margin model
+[phone]
+table What changed | Variance
+- Prices and costs | Zero
+- Total crates | Zero
+- Mix of the crates | __Unfavorable__
+small The last two make up the sales volume variance.
+```
 
 </MultipleChoice>
 
@@ -275,6 +327,18 @@ Moon Bear Outdoors' standard cost card for a camp chair allows 2 pounds of mater
 
 The fixed overhead rate is \$48,000 ÷ 2,000 hours = \$24 per direct labor hour. The standard cost of a chair is material of 2 × \$4.00 = \$8.00, labor of 0.4 × \$20.00 = \$8.00, variable overhead of 0.4 × \$6.00 = \$2.40, and fixed overhead of 0.4 × \$24.00 = \$9.60, a total of \$28.00. March's output does not change the standard. It determines the standard cost allowed (4,500 × \$28.00 = \$126,000) and the production volume variance, (2,000 - 1,800) × \$24 = \$4,800 unfavorable.
 
+```drawing
+id: FIG-BAR-00263
+# What goes into one chair at standard: $28.00
+text: A bar. One chair, with 0.4 hours of labor: $8.00 (material), $8.00 (labor), $2.40 and $9.60 (fixed overhead, at $24 an hour). The $2.40 is variable overhead, at $6 an hour.
+stack max=28 One chair, with 0.4 hours of labor
+- gray 8 $8.00 ;; Material
+- gray 8 $8.00 ;; Labor
+- dark 2.4 $2.40
+- green 9.6 $9.60 ;; Fixed overhead, at $24 an hour
+small The $2.40 is variable overhead, at $6 an hour.
+```
+
 </MultipleChoice>
 
 #### Output Measured in Equivalent Units {/* #output-measured-in-equivalent-units */}
@@ -308,6 +372,25 @@ Sun Bear Co.'s assembly department adds all materials at the start of the proces
   > This uses weighted-average equivalent units of 4,010, which include the conversion done on beginning inventory in April. Standard hours allowed cover only the work done this month.
 
 Standard hours allowed are based on the equivalent units of conversion work done in May. Finishing the 500 units in beginning inventory took 500 × 40% = 200 equivalent units, 3,800 - 500 = 3,300 units were started and completed, and the 700 units in ending inventory are 30% converted, 210 equivalent units. The total, 3,710, allows 3,710 × 2 = 7,420 hours. The department worked 7,700, so the labor efficiency variance is (7,700 - 7,420) × \$20 = \$5,600 unfavorable.
+
+```drawing
+id: FIG-BAR-00264
+# Count only the conversion work done in May
+text: A table. In process on May 1, Count: 500; Done in May: 40%; Equivalent units: 200. Started and completed, Count: 3,300; Done in May: 100%; Equivalent units: 3,300. In process on May 31, Count: 700; Done in May: 30%; Equivalent units: 210. Work done, Equivalent units: 3,710. At 2 hours each, they allow 7,420 hours. Workers took 7,700.
+table Units | Count | Done in May | Equivalent units
+- In process on May 1 | 500 | 40% | 200
+- Started and completed | 3,300 | 100% | 3,300
+- In process on May 31 | 700 | 30% | 210
+- (total) Work done | | | 3,710
+small At 2 hours each, they allow 7,420 hours. Workers took 7,700.
+[phone]
+table Units | Done in May | Equivalent
+- First 500 | 40% | 200
+- Next 3,300 | 100% | 3,300
+- Last 700 | 30% | 210
+- (total) Work done | | 3,710
+small At 2 hours each, they allow 7,420 hours. Workers took 7,700.
+```
 
 </MultipleChoice>
 
@@ -379,6 +462,17 @@ Bear Co.'s standard cost card allows 4 pounds of material per unit at \$6.00 per
 
 The standard quantity allowed for 11,000 units is 44,000 pounds. The price variance at purchase is 50,000 × (\$6.30 - \$6.00) = \$15,000 U, and the quantity variance is (46,000 - 44,000) × \$6.00 = \$12,000 U. Because the price variance is taken at purchase, Raw Materials carries the 4,000 pounds still on hand at the \$6.00 standard. Measured at use, the price variance would be 46,000 × \$0.30 = \$13,800 U.
 
+```drawing
+id: FIG-BAR-00265
+# Pounds bought set one variance, pounds used the other
+text: Bars to compare. Price: every pound bought cost $0.30 too much: 50,000 pounds ($15,000 U). Quantity: 46,000 pounds used, when output allowed 44,000: 44,000 pounds and 2,000 ($12,000 U).
+stack max=50000 Price: every pound bought cost $0.30 too much
+- green 50000 50,000 pounds ;; $15,000 U
+stack max=50000 Quantity: 46,000 pounds used, when output allowed 44,000
+- gray 44000 44,000 pounds
+- green 2000 2,000 ;; $12,000 U
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00137">
@@ -438,6 +532,24 @@ Polar Inc.'s standard allows 0.75 direct labor hours per unit at \$24.00 an hour
   > This labels the rate variance unfavorable. Polar paid \$23.50 an hour against a standard of \$24.00, which lowers cost, so the rate variance is favorable.
 
 The actual rate is \$148,050 ÷ 6,300 hours = \$23.50. The rate variance is AH × (AR - SR) = 6,300 × (\$23.50 - \$24.00) = \$3,150 favorable. The standard hours allowed are 8,000 × 0.75 = 6,000, so the efficiency variance is (6,300 - 6,000) × \$24.00 = \$7,200 unfavorable. Together they explain the \$4,050 by which actual payroll exceeded the \$144,000 standard cost allowed (6,000 × \$24.00). A cheaper crew that works more slowly is a common cause of this pattern.
+
+```drawing
+id: FIG-BAR-00267
+# Cheaper hours, but 300 more of them
+text: A running total: 6,000 hours allowed, $144,000; 300 more hours, plus $7,200; $0.50 less an hour, minus $3,150; payroll, $148,050.
+bridge h=360 min=130000 $
+- (start) 6,000 hours // allowed | 144000
+- 300 more // hours | +7200
+- $0.50 less // an hour | -3150
+- (total) Payroll | 148050
+small The columns start at $130,000.
+[phone]
+table | Amount
+- 6,000 hours allowed | $144,000
+- 300 more hours | 7,200
+- $0.50 less an hour | (3,150)
+- (total) Payroll | $148,050
+```
 
 </MultipleChoice>
 
@@ -585,6 +697,20 @@ Panda Industries budgets fixed manufacturing overhead of \$180,000 a month and a
 
 The spending variance is \$184,500 - \$180,000 = \$4,500 unfavorable: Panda spent more on fixed costs than it budgeted. The volume variance is \$180,000 - (12,800 × \$15) = -\$12,000, or \$12,000 favorable, because output allowed 800 more hours than the 12,000-hour denominator. Together they equal the \$7,500 of overapplied fixed overhead. The favorable volume variance reflects capacity used beyond plan; it does not mean fixed costs were lower.
 
+```drawing
+id: FIG-BAR-00272
+# Output beyond plan absorbs more than the budget
+text: Bars to compare. Actual fixed overhead: $180,000 and $4,500 (overspent). Budget, for 12,000 hours at $15: $180,000. Applied, for 12,800 hours at $15: $180,000 and $12,000 (volume, F).
+stack max=192000 Actual fixed overhead
+- gray 180000 $180,000
+- dark 4500 $4,500 ;; Overspent
+stack max=192000 Budget, for 12,000 hours at $15
+- gray 180000 $180,000
+stack max=192000 Applied, for 12,800 hours at $15
+- gray 180000 $180,000
+- green 12000 $12,000 ;; Volume, F
+```
+
 </MultipleChoice>
 
 #### The Denominator Level and Variable Costing {/* #the-denominator-level-and-variable-costing */}
@@ -611,6 +737,18 @@ Cub Co. budgets fixed manufacturing overhead of \$480,000 for Year 2. Its plant'
   > At \$480,000 ÷ 40,000 = \$12 per hour, Cub applied 30,000 × \$12 = \$360,000, which is \$120,000 less than the budget.
 
 The rate is \$480,000 ÷ 40,000 practical capacity hours = \$12 per machine hour. Output allowed 30,000 hours, so Cub applied \$360,000, and the production volume variance is \$480,000 - \$360,000 = \$120,000 unfavorable, the cost of the 10,000 hours of practical capacity that went unused. Had Cub used normal capacity utilization, the rate would have been \$15 and the variance only \$30,000, with the rest of the idle capacity's cost buried in the higher rate. The spending variance, \$6,000 unfavorable, is the same either way.
+
+```drawing
+id: FIG-BAR-00273
+# Practical capacity brings all the idle hours to light
+text: Bars to compare. Practical capacity: 40,000 hours at $12: 30,000 hours allowed and 10,000 idle ($120,000 U). Normal utilization: 32,000 hours at $15: 30,000 hours allowed and 2,000 idle ($30,000 U).
+stack max=40000 Practical capacity: 40,000 hours at $12
+- gray 30000 30,000 hours allowed
+- green 10000 10,000 idle ;; $120,000 U
+stack max=40000 Normal utilization: 32,000 hours at $15
+- gray 30000 30,000 hours allowed
+- green 2000 2,000 idle ;; $30,000 U
+```
 
 </MultipleChoice>
 
@@ -690,6 +828,19 @@ Grizzly Inc. applies overhead on direct labor hours. Its monthly budget is \$90,
   > This is the total underapplied overhead, \$116,500 less \$104,500 applied (5,500 × \$19). It is the sum of the budget and volume variances.
 
 The fixed overhead rate is \$90,000 ÷ 6,000 = \$15 per hour, so overhead is applied at \$19 per standard hour: 5,500 × \$19 = \$104,500, which leaves \$12,000 underapplied. Two-way analysis splits that into the budget variance, \$116,500 - \$112,000 = \$4,500 U, and the volume variance, \$112,000 - \$104,500 = \$7,500 U. Three-way analysis would split the \$4,500 further into a spending variance of \$3,300 U (\$116,500 - \$90,000 - 5,800 × \$4) and an efficiency variance of \$1,200 U (300 extra hours × \$4).
+
+```drawing
+id: FIG-BAR-00275
+# Two-way analysis keeps the $4,500 in one piece
+text: Bars to compare. Two-way: $12,000 underapplied: $7,500 (volume) and $4,500 (budget variance). Three-way: the same $12,000: $7,500 (volume), $3,300 (spending) and $1,200 (efficiency).
+stack max=12000 Two-way: $12,000 underapplied
+- gray 7500 $7,500 ;; Volume
+- green 4500 $4,500 ;; Budget variance
+stack max=12000 Three-way: the same $12,000
+- gray 7500 $7,500 ;; Volume
+- dark 3300 $3,300 ;; Spending
+- dark 1200 $1,200 ;; Efficiency
+```
 
 </MultipleChoice>
 
@@ -777,6 +928,16 @@ Bear Co.'s standard price for material is \$4.00 a pound, and it records the mat
 
 The actual price is \$4.24 a pound, so the material used cost 12,000 × \$4.24 = \$50,880. The variances reconcile it to the \$45,600 standard cost allowed (11,400 × \$4.00): a quantity variance of (12,000 - 11,400) × \$4.00 = \$2,400 U and the price variance on the pounds used, 12,000 × \$0.24 = \$2,880 U. The other \$120 of the \$3,000 price variance recorded at purchase relates to the 500 pounds still in Raw Materials, which Bear carries at the \$4.00 standard.
 
+```drawing
+id: FIG-BAR-00277
+# Most of the price variance goes with the pounds used
+text: A bar. All 12,500 pounds cost $0.24 too much: $3,000: 12,000 used ($2,880) and 500 on hand ($120). Standard cost of 12,000 pounds, $48,000, plus $2,880 is $50,880.
+stack max=12500 All 12,500 pounds cost $0.24 too much: $3,000
+- green 12000 12,000 used ;; $2,880
+- gray 500 500 on hand ;; $120
+small Standard cost of 12,000 pounds, $48,000, plus $2,880 is $50,880.
+```
+
 </MultipleChoice>
 
 ### Disposing of Variances at Period-End {/* #disposing-of-variances-at-period-end */}
@@ -801,6 +962,16 @@ Black Bear Outfitters ends Year 2 with a materials quantity variance of \$40,000
   > This closes the whole variance to cost of goods sold, the practice for immaterial variances. A material variance is prorated so that inventory is not left at a standard cost far from actual cost.
 
 The standard materials cost totals \$100,000 + \$60,000 + \$240,000 = \$400,000. Prorating the \$40,000 variance in proportion gives work in process 25% (\$10,000), finished goods 15% (\$6,000), and cost of goods sold 60% (\$24,000). Black Bear's Year 2 cost of goods sold rises by \$24,000, and the \$16,000 assigned to inventory will be expensed when those units are sold.
+
+```drawing
+id: FIG-BAR-00278
+# The variance follows the materials it belongs to
+text: A bar. The $40,000 variance, split like the standard cost: $10,000, or 25% (work in process), $6,000, 15% (finished goods) and $24,000, or 60% (cost of goods sold).
+stack max=40000 The $40,000 variance, split like the standard cost
+- gray 10000 $10,000, or 25% ;; Work in process
+- gray 6000 $6,000, 15% ;; Finished goods
+- green 24000 $24,000, or 60% ;; Cost of goods sold
+```
 
 </MultipleChoice>
 
@@ -866,6 +1037,17 @@ Kodiak Inc. makes cable assemblies in batches and uses activity-based costing. I
   > The 12,000 units allow 30 batches and 90 setup hours. Kodiak used 126, and 36 extra hours × \$60 = \$2,160.
 
 At the budgeted batch size, 12,000 units should have taken 12,000 ÷ 400 = 30 batches and 30 × 3 = 90 setup hours, a flexible budget of \$5,400. Kodiak used 126 hours, so the efficiency variance is (126 - 90) × \$60 = \$2,160 unfavorable. Running 10 extra, smaller batches accounts for 30 of the 36 extra hours; the other 6 came from setups that took longer than standard. The actual rate was \$7,434 ÷ 126 = \$59 an hour, so the spending variance is 126 × \$1 = \$126 favorable.
+
+```drawing
+id: FIG-BAR-00280
+# Smaller batches took most of the extra setup hours
+text: A bar. 126 setup hours: 90 hours (30 batches, as budgeted), 30 hours (10 more batches) and 6 hours (slow setups). The 36 extra hours at $60 make the $2,160.
+stack max=126 126 setup hours
+- gray 90 90 hours ;; 30 batches, as budgeted
+- green 30 30 hours ;; 10 more batches
+- dark 6 6 hours ;; Slow setups
+small The 36 extra hours at $60 make the $2,160.
+```
 
 </MultipleChoice>
 
@@ -1020,5 +1202,24 @@ Panda Industries' standard cost of a crate is \$43: \$15 of direct materials, \$
   > This adds the \$1,500 production volume variance on top of the full difference between actual and standard cost, counting it twice.
 
 Every variance is a step between actual cost and the standard cost allowed for the output, so together they account for the whole difference. The standard cost allowed is 2,100 × \$43 = \$90,300, and actual cost was \$93,000, so the variances net to \$2,700 unfavorable. Of that, \$1,500 is the production volume variance, from making 100 fewer crates than the 2,200 the fixed overhead rate assumed. The other \$1,200 is the net of the price, quantity, rate, efficiency, and spending variances.
+
+```drawing
+id: FIG-BAR-00286
+# More than half of the gap is only lower volume
+text: A running total: 2,100 crates at $43, $90,300; 100 crates not made, plus $1,500; all other variances, plus $1,200; actual, $93,000. The volume step is 100 × $15.
+bridge h=360 min=88000 $
+- (start) 2,100 crates // at $43 | 90300
+- 100 crates // not made | +1500
+- All other // variances | +1200
+- (total) Actual | 93000
+small The columns start at $88,000. The volume step is 100 × $15.
+[phone]
+table | Amount
+- 2,100 crates at $43 | $90,300
+- 100 crates not made | 1,500
+- All other variances | 1,200
+- (total) Actual | $93,000
+small The volume step is 100 × $15.
+```
 
 </MultipleChoice>

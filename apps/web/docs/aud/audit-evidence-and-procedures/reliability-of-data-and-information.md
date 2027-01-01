@@ -115,6 +115,17 @@ The auditor of Polar Inc., an issuer, receives year-end security prices that Pol
 
 External information that reaches the auditor through the company sits between internal and external evidence: it started with an independent source but passed through the company's hands. Under PCAOB standards, the auditor understands where the information came from and how the company received, maintained, and processed it, and then either tests the company's controls over it or tests the information itself for modification. Because the auditor chose not to test controls, it compares a selection of Polar's prices with the same prices obtained directly from the pricing service.
 
+```drawing
+id: FIG-AUD-00849
+# A second copy shows whether the first was changed
+text: The path of two copies of the same prices. Polar's file goes from the pricing service to Polar and then to the auditor. The auditor's own copy comes straight from the service, and the two are compared.
+svg h=202
+<text x="540" y="36" class="ax" text-anchor="start">Pricing service</text><text x="1110" y="36" class="ax" text-anchor="middle">Polar</text><text x="1680" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="100">Polar's price file</text><path d="M560 86H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="560" cy="86" r="13" fill="var(--quiet)" /><circle cx="1110" cy="86" r="13" fill="var(--quiet)" /><circle cx="1660" cy="86" r="13" fill="var(--quiet)" /><text x="0" y="178">The auditor's copy</text><path d="M560 164H1660" stroke="var(--green)" stroke-width="5" /><circle cx="560" cy="164" r="13" fill="var(--green)" /><circle cx="1660" cy="164" r="13" fill="var(--green)" />
+[phone]
+svg h=294
+<text x="0" y="36" class="ax" text-anchor="start">Pricing service</text><text x="380" y="36" class="ax" text-anchor="middle">Polar</text><text x="760" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="110">Polar's price file</text><path d="M20 148H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="20" cy="148" r="13" fill="var(--quiet)" /><circle cx="380" cy="148" r="13" fill="var(--quiet)" /><circle cx="740" cy="148" r="13" fill="var(--quiet)" /><text x="0" y="228">The auditor's copy</text><path d="M20 266H740" stroke="var(--green)" stroke-width="5" /><circle cx="20" cy="266" r="13" fill="var(--green)" /><circle cx="740" cy="266" r="13" fill="var(--green)" />
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00467">
@@ -309,6 +320,17 @@ To validate an extract of Grizzly Inc.'s 12,500 sales invoices for a revenue ana
 
 A record count detects records that were dropped or added, and a dollar total detects changes in amounts, but neither changes when a non-amount field such as the customer number is altered. A hash total, the sum of a field that has no meaning as a total, changes when any value in the field changes. Computing it in the billing system and on the extract and comparing the two shows whether any customer number differs. A count of distinct customers would miss a change from one existing customer to another.
 
+```drawing
+id: FIG-AUD-00855
+# Change one customer number, and only one total moves
+text: A table. Number of records: The same. Sum of the amounts: The same. Number of customers: Maybe the same. Sum of customer numbers: Different.
+table Control total | After the change
+- Number of records | The same
+- Sum of the amounts | The same
+- Number of customers | Maybe the same
+- Sum of customer numbers | __Different__
+```
+
 </MultipleChoice>
 
 ### Testing Completeness in More Detail {/* #testing-completeness-in-more-detail */}
@@ -338,6 +360,19 @@ Sloth Security's auditor obtains an extract of the year's prenumbered invoices, 
   > Looking for outliers can find suspicious recorded items, but it cannot reveal invoices that are not in the extract at all.
 
 Agreeing an extract's total to the general ledger shows that the extraction did not drop or add records relative to the ledger. It cannot show that the ledger itself is complete. Finer completeness tests look for items missing from both: sequence gap analysis of prenumbered documents, record counts compared with the source system's log, and cross-referencing to an independent population such as shipping records.
+
+```drawing
+id: FIG-AUD-00856
+# A gap in the numbers shows what both files lack
+text: A row of prenumbered invoices, in order, with one number missing. The gap shows that an invoice is in neither the extract nor the ledger.
+svg h=162
+<rect x="0" y="6" width="96" height="96" fill="var(--line)" /><path d="M96 54H140" stroke="var(--line)" stroke-width="5" /><rect x="140" y="6" width="96" height="96" fill="var(--line)" /><path d="M236 54H280" stroke="var(--line)" stroke-width="5" /><rect x="280" y="6" width="96" height="96" fill="var(--line)" /><path d="M376 54H420" stroke="var(--line)" stroke-width="5" /><rect x="420" y="6" width="96" height="96" fill="var(--line)" /><path d="M516 54H560" stroke="var(--line)" stroke-width="5" /><rect x="560" y="6" width="96" height="96" fill="var(--line)" /><path d="M656 54H700" stroke="var(--line)" stroke-width="5" /><rect x="700" y="6" width="96" height="96" fill="var(--line)" /><path d="M796 54H840" stroke="var(--line)" stroke-width="5" /><rect x="840" y="6" width="96" height="96" fill="var(--line)" /><path d="M936 54H980" stroke="var(--green)" stroke-width="5" /><rect x="982" y="8" width="92" height="92" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="10 9" /><path d="M1076 54H1120" stroke="var(--green)" stroke-width="5" /><rect x="1120" y="6" width="96" height="96" fill="var(--line)" /><path d="M1216 54H1260" stroke="var(--line)" stroke-width="5" /><rect x="1260" y="6" width="96" height="96" fill="var(--line)" /><path d="M1356 54H1400" stroke="var(--line)" stroke-width="5" /><rect x="1400" y="6" width="96" height="96" fill="var(--line)" /><path d="M1496 54H1540" stroke="var(--line)" stroke-width="5" /><rect x="1540" y="6" width="96" height="96" fill="var(--line)" /><text x="1028" y="148" text-anchor="middle" style="fill:var(--green)">Missing</text>
+small The extract still agrees with the ledger, which lacks the same invoice.
+[phone]
+svg h=112
+<rect x="0" y="6" width="46" height="46" fill="var(--line)" /><path d="M46 29H63" stroke="var(--line)" stroke-width="5" /><rect x="63" y="6" width="46" height="46" fill="var(--line)" /><path d="M109 29H126" stroke="var(--line)" stroke-width="5" /><rect x="126" y="6" width="46" height="46" fill="var(--line)" /><path d="M172 29H189" stroke="var(--line)" stroke-width="5" /><rect x="189" y="6" width="46" height="46" fill="var(--line)" /><path d="M235 29H252" stroke="var(--line)" stroke-width="5" /><rect x="252" y="6" width="46" height="46" fill="var(--line)" /><path d="M298 29H315" stroke="var(--line)" stroke-width="5" /><rect x="315" y="6" width="46" height="46" fill="var(--line)" /><path d="M361 29H378" stroke="var(--line)" stroke-width="5" /><rect x="378" y="6" width="46" height="46" fill="var(--line)" /><path d="M424 29H441" stroke="var(--green)" stroke-width="5" /><rect x="443" y="8" width="42" height="42" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="10 9" /><path d="M487 29H504" stroke="var(--green)" stroke-width="5" /><rect x="504" y="6" width="46" height="46" fill="var(--line)" /><path d="M550 29H567" stroke="var(--line)" stroke-width="5" /><rect x="567" y="6" width="46" height="46" fill="var(--line)" /><path d="M613 29H630" stroke="var(--line)" stroke-width="5" /><rect x="630" y="6" width="46" height="46" fill="var(--line)" /><path d="M676 29H693" stroke="var(--line)" stroke-width="5" /><rect x="693" y="6" width="46" height="46" fill="var(--line)" /><text x="464" y="98" text-anchor="middle" style="fill:var(--green)">Missing</text>
+small The extract still agrees with the ledger, which lacks the same invoice.
+```
 
 </MultipleChoice>
 
@@ -386,6 +421,18 @@ Cub Entertainment calculates its allowance for credit losses in a spreadsheet th
   > Consistency with last year says nothing about whether this year's formulas compute correctly, and the rates themselves may need updating for current conditions.
 
 Spreadsheets rarely have the change and access controls of a system module, and their errors, such as typed-in values over formulas, sum ranges that miss rows, and stale inputs, are hard to see. A spreadsheet total that agrees to the ledger proves little, because the ledger entry was made from the spreadsheet. The auditor agrees the inputs to their sources, recomputes the result or tests the key formulas, and looks for typed-in values in cells that should hold formulas. A representation or a comparison with last year's rates does not test the calculation.
+
+```drawing
+id: FIG-AUD-00857
+# The ledger only copies the spreadsheet's total
+text: A timeline. Aging and loss rates. Spreadsheet: $420,000. General ledger: $420,000. A period: Recompute this step. A period: Only a copy.
+timeline 0..2 pad=60
+- 0 w=420 Aging and loss rates
+- 1 w=420 Spreadsheet ;; $420,000
+- 2 w=420 General ledger ;; $420,000
+- span green 0..1 Recompute this step
+- span gray 1..2 Only a copy
+```
 
 </MultipleChoice>
 
@@ -590,6 +637,17 @@ Grizzly Inc. reconciles its cash ledger to its bank statements with software tha
 
 Matching rules decide what an automated reconciliation treats as reconciled. A tolerance that matches items differing by less than \$100 and writes off the difference can hide many small differences that add up to a material amount, or a pattern such as a steady leak of cash. The auditor reads the rules and tolerances, asks who can change them, and obtains the total of the differences written off, investigating any pattern. Rerunning the tool with the same settings or agreeing one side of the reconciliation would not reveal what the tolerance cleared.
 
+```drawing
+id: FIG-AUD-00863
+# Each one is small, and no one adds them up
+text: Many small bars, each under a dashed line at $100: the differences that the software wrote off. Beside them, one large block for their total.
+svg h=244
+<rect x="0" y="128" width="36" height="52" fill="var(--line)" /><rect x="56" y="110" width="36" height="70" fill="var(--line)" /><rect x="112" y="142" width="36" height="38" fill="var(--line)" /><rect x="168" y="119" width="36" height="61" fill="var(--line)" /><rect x="224" y="105" width="36" height="75" fill="var(--line)" /><rect x="280" y="136" width="36" height="44" fill="var(--line)" /><rect x="336" y="114" width="36" height="66" fill="var(--line)" /><rect x="392" y="123" width="36" height="57" fill="var(--line)" /><rect x="448" y="108" width="36" height="72" fill="var(--line)" /><rect x="504" y="131" width="36" height="49" fill="var(--line)" /><rect x="560" y="117" width="36" height="63" fill="var(--line)" /><rect x="616" y="102" width="36" height="78" fill="var(--line)" /><rect x="672" y="139" width="36" height="41" fill="var(--line)" /><rect x="728" y="112" width="36" height="68" fill="var(--line)" /><rect x="784" y="125" width="36" height="55" fill="var(--line)" /><rect x="840" y="106" width="36" height="74" fill="var(--line)" /><rect x="896" y="133" width="36" height="47" fill="var(--line)" /><rect x="952" y="120" width="36" height="60" fill="var(--line)" /><path d="M0 88H988" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 9" /><text x="0" y="68">Under $100 each</text><rect x="1180" y="10" width="300" height="170" fill="var(--green)" /><path d="M0 180H1480" stroke="var(--text)" stroke-width="3" /><text x="0" y="228" class="ax">Differences written off</text><text x="1180" y="228" class="ax">Their total</text>
+[phone]
+svg h=244
+<rect x="0" y="128" width="24" height="52" fill="var(--line)" /><rect x="36" y="110" width="24" height="70" fill="var(--line)" /><rect x="72" y="142" width="24" height="38" fill="var(--line)" /><rect x="108" y="119" width="24" height="61" fill="var(--line)" /><rect x="144" y="105" width="24" height="75" fill="var(--line)" /><rect x="180" y="136" width="24" height="44" fill="var(--line)" /><rect x="216" y="114" width="24" height="66" fill="var(--line)" /><rect x="252" y="123" width="24" height="57" fill="var(--line)" /><rect x="288" y="108" width="24" height="72" fill="var(--line)" /><rect x="324" y="131" width="24" height="49" fill="var(--line)" /><rect x="360" y="117" width="24" height="63" fill="var(--line)" /><rect x="396" y="102" width="24" height="78" fill="var(--line)" /><path d="M0 88H420" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 9" /><text x="0" y="68">Under $100 each</text><rect x="520" y="10" width="240" height="170" fill="var(--green)" /><path d="M0 180H760" stroke="var(--text)" stroke-width="3" /><text x="0" y="228" class="ax">Differences written off</text><text x="520" y="228" class="ax">Their total</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00481">
@@ -673,6 +731,19 @@ For a test of Bear Co.'s additions to equipment, the auditor selects 40 records 
 
 Each attribute calls for its own procedure. Agreeing records from the data to original source documents tests accuracy, by comparing the key fields, and authenticity, by showing that each record has legitimate support. Because the selection starts from records already in the extract, it cannot reveal additions that were left out, so completeness needs a different test, such as reconciling the extract to the ledger or tracing purchase invoices for equipment to the extract. Management bias is addressed by asking who selected or filtered the data and by reviewing adjustments.
 
+```drawing
+id: FIG-AUD-00866
+# The extract cannot show what it lacks
+text: Two lists. The vendor invoices include one for an addition that is not in the extract. Going from the extract to the invoices tests each record that is there, but never reaches the missing one.
+svg h=350
+<text x="0" y="38" font-weight="600">Extract of additions</text><path d="M0 58H560" stroke="var(--text)" stroke-width="3" /><text x="1120" y="38">Vendor invoices</text><path d="M1120 58H1680" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="560" height="40" fill="var(--line)" /><rect x="1120" y="78" width="560" height="40" fill="var(--line)" /><path d="M574 98H1106M1092 86L1106 98L1092 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="560" height="40" fill="var(--line)" /><rect x="1120" y="134" width="560" height="40" fill="var(--line)" /><path d="M574 154H1106M1092 142L1106 154L1092 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="560" height="40" fill="var(--line)" /><rect x="1120" y="190" width="560" height="40" fill="var(--line)" /><path d="M574 210H1106M1092 198L1106 210L1092 222" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="2" y="248" width="556" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="1120" y="246" width="560" height="40" fill="var(--green)" /><rect x="0" y="302" width="560" height="40" fill="var(--line)" /><rect x="1120" y="302" width="560" height="40" fill="var(--line)" /><path d="M574 322H1106M1092 310L1106 322L1092 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Each arrow tests accuracy and authenticity. Nothing leads to the missing one.
+[phone]
+svg h=350
+<text x="0" y="38" font-weight="600">Extract of additions</text><path d="M0 58H290" stroke="var(--text)" stroke-width="3" /><text x="470" y="38">Vendor invoices</text><path d="M470 58H760" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="290" height="40" fill="var(--line)" /><rect x="470" y="78" width="290" height="40" fill="var(--line)" /><path d="M304 98H456M442 86L456 98L442 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="290" height="40" fill="var(--line)" /><rect x="470" y="134" width="290" height="40" fill="var(--line)" /><path d="M304 154H456M442 142L456 154L442 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="290" height="40" fill="var(--line)" /><rect x="470" y="190" width="290" height="40" fill="var(--line)" /><path d="M304 210H456M442 198L456 210L442 222" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="2" y="248" width="286" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="470" y="246" width="290" height="40" fill="var(--green)" /><rect x="0" y="302" width="290" height="40" fill="var(--line)" /><rect x="470" y="302" width="290" height="40" fill="var(--line)" /><path d="M304 322H456M442 310L456 322L442 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Each arrow tests accuracy and authenticity. Nothing leads to the missing one.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00484">
@@ -690,6 +761,16 @@ For journal entry testing, Kodiak Partners' IT staff extract every entry with a 
 
 When data come from a query, the auditor validates the criteria, including boundary conditions such as date ranges. Filtering on posting date leaves out entries posted after year-end with a year-end effective date, here the year-end adjusting entries. Those period-end entries, made outside routine processing, are among the most important for journal entry testing, so the extract is incomplete for its purpose. The auditor has the extract rerun on effective date and reconciles the entries to the change in the trial balance for the year.
 
+```drawing
+id: FIG-AUD-00867
+# The filter stops just before the adjusting entries
+text: A timeline. Mid-January: Adjusting entries posted. A period: What the filter keeps.
+timeline 0..14 pad=60
+- year gray 0..12 Year 2
+- 12.5 w=420 Mid-January ;; __=yellow Adjusting entries posted__
+- span green 0..12 What the filter keeps
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00485">
@@ -706,6 +787,18 @@ In the first quarter, the auditor tested the vendor's machine learning tool that
   > With deficient change management, the auditor cannot carry the earlier tests forward. It tests the output of the version actually used at year-end, or obtains evidence another way.
 
 The reliability of system output depends on the IT general controls over the system, and for technology tools that includes change management over models and their settings. Program change controls keep processing logic from changing without testing; here the model changed in August without testing or approval, so the first-quarter tests no longer show how the tool produced the year-end estimate. The auditor tests the new version's output, for example by recalculating it or comparing it with known outcomes, or obtains evidence another way, such as its own expectation of the reserve. The deficiency is also evaluated for communication.
+
+```drawing
+id: FIG-AUD-00868
+# The tests stop where the new version starts
+text: A timeline. First quarter: Tested. August: New version. Year-end: Estimate. A period: Old version. A period: Test this one.
+timeline 0..12 pad=60
+- 2 w=300 First quarter ;; Tested
+- 7.5 w=300 August ;; New version
+- 12 w=300 Year-end ;; Estimate
+- span gray 0..7.5 Old version
+- span green 7.5..12 Test this one
+```
 
 </MultipleChoice>
 

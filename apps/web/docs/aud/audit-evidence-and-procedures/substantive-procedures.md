@@ -37,6 +37,19 @@ Grizzly Inc. is an issuer. Its auditor identified a significant risk of material
 
 Both sets of standards require substantive procedures that respond specifically to each significant risk. AICPA standards add that if the response consists only of substantive procedures, those procedures must include tests of details. PCAOB standards go further: for an issuer, the response to every significant risk includes tests of details, even when the auditor relies on controls. For inventory at third-party warehouses, that could mean confirming quantities with the warehouses or observing counts there.
 
+```drawing
+id: FIG-AUD-01060
+# PCAOB standards want tests of details either way
+text: A table. Controls not tested, AICPA: Tests of details; PCAOB: Tests of details. Controls tested, effective, AICPA: Analytics may be enough; PCAOB: Tests of details.
+table For a significant risk | AICPA | PCAOB
+- Controls not tested | Tests of details | Tests of details
+- Controls tested, effective | Analytics may be enough | __Tests of details__
+[phone]
+table Controls | AICPA | PCAOB
+- Not tested | Tests of details | Tests of details
+- Tested | Analytics may do | __Tests of details__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00509">
@@ -93,6 +106,16 @@ As a test of details, the auditor of Polar Inc., an issuer, uses a data analytic
 
 PCAOB standards clarify what makes a technology-assisted procedure a test of details. The auditor investigates the items the analysis identifies for follow-up and determines whether they indicate misstatements or control deficiencies. When it tests only those items, it must also consider whether the items not selected could still contain a material misstatement and, if so, perform substantive procedures on them. Items picked because they look unusual are not a representative sample whose results can be projected.
 
+```drawing
+id: FIG-AUD-01061
+# What about the sales that the analytic did not flag?
+text: Bars to compare. Flagged, and followed up: 85 sales. Not flagged: 59,915 sales (could a material misstatement be in here?).
+stack max=60000 Flagged, and followed up
+- green 85 85 sales
+stack max=60000 Not flagged
+- gray 59915 59,915 sales ;; __Could a material misstatement be in here?__
+```
+
 </MultipleChoice>
 
 ### Evaluating Exceptions in Tests of Details {/* #evaluating-exceptions-in-tests-of-details */}
@@ -129,6 +152,17 @@ In confirming \$400,000 of Bear Co.'s \$3,200,000 of December 31 accounts receiv
   > This treats the \$6,000 payment in transit as a misstatement: \$10,000 ÷ \$400,000 = 2.5%, times \$3,200,000. Bear had not received the cash at year-end, so its receivable was correctly recorded.
 
 Each exception is evaluated before it is projected. The \$6,000 payment was in transit at December 31 and was recorded when Bear received it in January, so the receivable was correctly stated at year-end and the difference is a timing difference, not a misstatement. The two pricing errors are misstatements: \$4,000 ÷ \$400,000 = 1% of the sample, and 1% × \$3,200,000 = \$32,000 projected for the population, which includes the \$4,000 already found. The auditor also asks why the prices were wrong, because a systematic cause may call for measuring the full amount rather than estimating it.
+
+```drawing
+id: FIG-AUD-01062
+# A check in the mail is not an error to project
+text: A bar. Differences on the confirmations: $10,000: $4,000 (pricing errors: project) and $6,000 (paid, still in the mail). $4,000 ÷ $400,000 | = 1%. 1% × $3,200,000 | **= $32,000**.
+stack max=10000 Differences on the confirmations: $10,000
+- green 4000 $4,000 ;; Pricing errors: project
+- (hatch) 6000 $6,000 ;; Paid, still in the mail
+eq $4,000 ÷ $400,000 | = 1%
+eq 1% × $3,200,000 | **= $32,000**
+```
 
 </MultipleChoice>
 
@@ -168,6 +202,18 @@ In vouching \$500,000 of the \$4,000,000 of purchases of Polar Inc., a nonissuer
   > Both misstatements are part of the sample's results: \$8,500 ÷ \$500,000 = 1.7%, and 1.7% × \$4,000,000 = \$68,000.
 
 The auditor investigates the cause of each misstatement but projects all of them. The sample contains \$2,500 + \$6,000 = \$8,500 of misstatement, or 1.7% of the \$500,000 examined, so the projected misstatement is 1.7% × \$4,000,000 = \$68,000. Reviewing every posting from the day of the failure was a sensible way to learn how far the cause reached, but U.S. standards do not let the auditor set a misstatement aside because it looks isolated.
+
+```drawing
+id: FIG-AUD-01063
+# Each dollar found stands for eight, the duplicate too
+text: Bars to compare. Found in the $500,000 tested: $8,500: $2,500 (pricing error) and $6,000 (duplicate). Projected to all $4,000,000: $68,000: $20,000 (pricing error) and $48,000 (duplicate).
+stack max=8500 Found in the $500,000 tested: $8,500
+- gray 2500 $2,500 ;; Pricing error
+- green 6000 $6,000 ;; Duplicate
+stack max=68000 Projected to all $4,000,000: $68,000
+- gray 20000 $20,000 ;; Pricing error
+- green 48000 $48,000 ;; Duplicate
+```
 
 </MultipleChoice>
 
@@ -250,6 +296,18 @@ Sloth Security's headcount rose evenly from 138 on January 1, Year 2, to 162 on 
 
 A substantive analytical procedure develops an independent expectation from plausible, predictable relationships and reliable data. Average headcount is (138 + 162) ÷ 2 = 150, average Year 2 pay is \$50,000 × 1.04 = \$52,000, and the expectation is 150 × \$52,000 = \$7,800,000. The auditor then compares the recorded \$7,950,000 with the expectation and investigates the \$150,000 difference if it exceeds the amount the auditor can accept without further investigation.
 
+```drawing
+id: FIG-AUD-01064
+# Use the average headcount, not the first or the last
+text: A line of Sloth Security's headcount in Year 2. It rises evenly from 138 on January 1 to 162 on December 31 and passes 150, the average, at midyear. 150 employees at $52,000 each make $7,800,000.
+chart h=480 x=0..12 y=130..170:10 xt="0 January 1, 6 Midyear, 12 December 31"
+- line gray 0,138 12,162
+- dot gray 0,138 at=1.1,133.5 ;; 138
+- dot green 6,150 at=6.6,143 ;; 150 on average
+- dot gray 12,162 at=11,166 ;; 162
+small 150 employees at $52,000 each make $7,800,000.
+```
+
 </MultipleChoice>
 
 ---
@@ -310,6 +368,17 @@ The auditor of Polar Inc., a nonissuer with a December 31 year-end, confirms acc
   > When substantive procedures are performed at an interim date, the auditor covers the remaining period with further substantive procedures, alone or combined with tests of controls, so the interim conclusions extend to year-end.
 
 Testing at an interim date is acceptable when the assessed risk is low, as it is for Polar's receivables, but the interim results speak only to October 31. To extend them to year-end, the auditor covers the remaining period from November 1 to December 31 with substantive procedures, such as comparing the year-end balances with the October balances and examining unusual activity, either alone or together with tests of controls over the intervening period. Tests of controls alone are not enough, and repeating the whole test at year-end is not required.
+
+```drawing
+id: FIG-AUD-01065
+# The October results do not reach December 31 alone
+text: A timeline. October 31: Confirmed, no exceptions. December 31: The balance reported. A period: Supported by confirmations. A period: More substantive work.
+timeline 7..12 pad=60
+- 10 w=400 October 31 ;; Confirmed, no exceptions
+- 12 w=340 December 31 ;; The balance reported
+- span gray 7..10 Supported by confirmations
+- span green 10..12 More substantive work
+```
 
 </MultipleChoice>
 
@@ -403,6 +472,17 @@ The auditor of Kodiak Partners is concerned that Kodiak understated its accounts
 
 Start with the assertion at risk. A concern that payables are understated is a completeness concern, so the procedure must start from a source that would include liabilities missing from the records. The search for unrecorded liabilities does that: the auditor examines payments made after year-end, with the related invoices and receiving reports, to find obligations that existed at December 31 but were not recorded. Vouching recorded items tests existence, and an analytical comparison is less direct.
 
+```drawing
+id: FIG-AUD-01066
+# A payment in January can uncover a bill from December
+text: A timeline. December: Kodiak gets the goods. December 31: No payable on the books. January: Kodiak pays. A period: Look back from the payment to what was owed.
+timeline 0..10 pad=40
+- 2 w=340 December ;; Kodiak gets the goods
+- 5 w=300 December 31 ;; No payable on the books
+- 8 w=300 January ;; Kodiak pays
+- span green 2..8 Look back from the payment to what was owed
+```
+
 </MultipleChoice>
 
 ## Review Questions {/* #review-questions */}
@@ -441,6 +521,16 @@ In vouching a sample of Kodiak Partners' sales, the auditor finds four invoices 
 
 For each exception, the auditor determines its cause, whether it is a misstatement, and its amount. When the cause is systematic, such as a billing setting applied to every sale of a product line since August 1, the affected sales can be identified, so the auditor asks Kodiak to list them and measures the full misstatement rather than estimating it. Setting the errors aside is never an option, whatever their cause. The auditor also evaluates why the pricing update was not caught, as a possible control deficiency.
 
+```drawing
+id: FIG-AUD-01067
+# From August 1, every sale of the line has the same error
+text: A timeline. August 1: Pricing update. A period: 10% discount, as approved. A period: 20% on every sale: list them all.
+timeline 0..12
+- 7 August 1 ;; Pricing update
+- span gray 0..7 10% discount, as approved
+- span green 7..12 20% on every sale: __list them all__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00522">
@@ -457,6 +547,17 @@ Polar Inc.'s auditor is planning substantive procedures for four accounts. For w
   > Weak controls point to year-end testing and tests of details, such as observing the count, because interim conclusions could not be reliably extended to year-end.
 
 Substantive analytical procedures work best when relationships among the data are plausible and predictable, the data are reliable, and the expectation is precise. Interim testing is more appropriate when the assessed risk is lower, controls are effective over the remaining period, and balances are predictable and stable. Rent under fixed leases meets these conditions. Large December contracts, a judgmental allowance after a customer's bankruptcy, and inventory with failed count controls are higher-risk, volatile, or poorly controlled, so they call for tests of details at or near year-end.
+
+```drawing
+id: FIG-AUD-01068
+# Three of the accounts fail a test, and rent passes them all
+text: Questions in order. Is the risk low? If no: Large December contracts. Can the amount be predicted? If no: Allowance after a bankruptcy. Do its controls work? If no: Inventory with failed counts. At the end: Rent under fixed leases.
+fork
+- Is the risk low? | No > Large December contracts
+- Can the amount be predicted? | No > Allowance after a bankruptcy
+- Do its controls work? | No > Inventory with failed counts
+- (end) Rent under fixed leases
+```
 
 </MultipleChoice>
 

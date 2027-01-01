@@ -1,10 +1,10 @@
 import type { ReactNode } from "react";
 
 import { ASK_AI_NAME, toggleAskAI, useAskAI } from "@site/src/components/AskAI/store";
-import { AskIcon, CalculatorIcon, ClockFace, HelpIcon, OverviewIcon, SpreadsheetIcon } from "../icons";
+import { AskIcon, CalculatorIcon, HelpIcon, OverviewIcon, SpreadsheetIcon } from "../icons";
 
 interface ToolbarProps {
-  secondsRemaining: number;
+  timer: ReactNode;
   calculatorOpen: boolean;
   /** False on a phone, which has no room for it. */
   hasSpreadsheet: boolean;
@@ -15,12 +15,8 @@ interface ToolbarProps {
   onToggleSpreadsheet: () => void;
   onOpenOverview: () => void;
   onToggleHelp: () => void;
-}
-
-/** The countdown shows hours and minutes, never seconds. */
-function clockParts(seconds: number) {
-  const minutes = Math.floor(Math.max(seconds, 0) / 60);
-  return { hours: Math.floor(minutes / 60), minutes: String(minutes % 60).padStart(2, "0") };
+  /** False in a preview, whose page has no Ask AI. */
+  hasAskAi: boolean;
 }
 
 function Tool(props: {
@@ -70,24 +66,9 @@ function AskTool() {
 }
 
 export function Toolbar(props: ToolbarProps) {
-  const { hours, minutes } = clockParts(props.secondsRemaining);
   return (
     <div className="exam-toolbar">
-      <div
-        className="exam-timer"
-        role="timer"
-        aria-label={`Exam time remaining: ${hours} hours ${Number(minutes)} minutes`}
-      >
-        <ClockFace className="exam-timer__face" />
-        <span className="exam-timer__digits" aria-hidden="true">
-          {hours}
-          <span className="exam-timer__colon">:</span>
-          {minutes}
-        </span>
-        <span className="exam-timer__label" aria-hidden="true">
-          Exam Time Remaining
-        </span>
-      </div>
+      {props.timer}
 
       <div className="exam-tools">
         <Tool
@@ -122,7 +103,7 @@ export function Toolbar(props: ToolbarProps) {
         />
       </div>
 
-      <AskTool />
+      {props.hasAskAi && <AskTool />}
     </div>
   );
 }

@@ -27,6 +27,25 @@ Pat's 2025 basis schedule for Kodiak Partners, which a reviewer has tied out, en
 
 Beginning outside basis is last year's ending basis, \$26,000, which already includes Pat's \$10,000 beginning share of Kodiak's liabilities. Item L is a tax-basis capital account that leaves out liabilities, so starting from it understates basis by \$10,000. The year's increases come first: \$4,000 of income and the \$4,000 increase in her share of liabilities, a deemed contribution of money, bring basis to \$34,000. The \$25,000 distribution is less than that, so Pat recognizes no gain, and her basis ends at \$9,000. The cross-check agrees: item L ends at a \$5,000 deficit (\$16,000 + \$4,000 - \$25,000), and adding the \$14,000 in item K1 gives \$9,000.
 
+```drawing
+id: FIG-TCP-00549
+# Start from $26,000, which has last year's debt in it
+text: A running total: End of 2025, $26,000; income, plus $4,000; share of liabilities, plus $4,000; cash, minus $25,000; end of 2026, $9,000.
+bridge h=360 $
+- (start) End of // 2025 | 26000
+- Income | 4000
+- Share of // liabilities | 4000
+- Cash | -25000
+- (total) End of // 2026 | 9000
+[phone]
+table | Amount
+- End of 2025 | $26,000
+- Income | 4,000
+- Share of liabilities | 4,000
+- Cash | (25,000)
+- (total) End of 2026 | $9,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-01014">
@@ -85,6 +104,25 @@ Pat owns all of Panda Industries, an S corporation with no accumulated E&P. At t
   > The contribution adds \$20,000 (\$30,000 - \$10,000), the distribution leaves \$35,000 of basis, and the other \$15,000 of the loss is suspended.
 
 Property contributed under §351 adds its adjusted basis minus any liabilities the corporation assumes: \$30,000 - \$10,000 = \$20,000. The loan is less than the equipment's basis, so there is no §357(c) gain. Stock basis is \$20,000 + \$20,000 = \$40,000 before the year's decreases. The \$5,000 distribution comes first; it is tax-free and reduces basis to \$35,000. The \$50,000 loss then uses all \$35,000, and \$15,000 is suspended and carried forward. The equipment's \$45,000 FMV enters neither computation.
+
+```drawing
+id: FIG-TCP-00552
+# Equipment adds its basis, less the loan on it
+text: A running total: Stock basis, $20,000; equipment's basis, plus $30,000; loan assumed, minus $10,000; cash, minus $5,000; left for the loss, $35,000.
+bridge h=360 $
+- (start) Stock // basis | 20000
+- Equipment's // basis | 30000
+- Loan // assumed | -10000
+- Cash | -5000
+- (total) Left for // the loss | 35000
+[phone]
+table | Amount
+- Stock basis | $20,000
+- Equipment's basis | 30,000
+- Loan assumed | (10,000)
+- Cash | (5,000)
+- (total) Left for the loss | $35,000
+```
 
 </MultipleChoice>
 
@@ -149,6 +187,25 @@ At the start of 2026, Sam's basis in Grizzly Inc., his wholly owned S corporatio
 
 Debt basis comes only from bona fide indebtedness that runs directly from the S corporation to the shareholder (Reg. §1.1366-2(a)(2)). Sam's 2024 loan qualifies, and so does the back-to-back loan: Sam is Kodiak Leasing's debtor and Grizzly's creditor, so Grizzly owes him \$20,000. Kodiak Leasing's direct loan creates a debt to Kodiak Leasing, and the guarantee gives nothing until Sam pays. With no stock basis, the loss is allowed to the extent of his \$35,000 of debt basis, which falls to zero, and \$35,000 is carried forward. The reviewer ties the back-to-back loan to both notes and to the records showing that the money passed through Sam.
 
+```drawing
+id: FIG-TCP-00555
+# Only what Grizzly owes Sam gives him basis
+text: A table. Sam's loan of 2024, Owed to: Sam; Debt basis: $15,000. Kodiak Leasing's, direct, Owed to: Kodiak Leasing; Debt basis: 0. Kodiak Leasing's, through Sam, Owed to: Sam; Debt basis: 20,000. The bank's, with a guarantee, Owed to: The bank; Debt basis: 0. Loss allowed, Debt basis: $35,000.
+table Loan to Grizzly | Owed to | Debt basis
+- Sam's loan of 2024 | Sam | $15,000
+- Kodiak Leasing's, direct | Kodiak Leasing | 0
+- Kodiak Leasing's, through Sam | __Sam__ | 20,000
+- The bank's, with a guarantee | The bank | 0
+- (total) Loss allowed | | $35,000
+[phone]
+table Loan | Owed to | Basis
+- Sam's, 2024 | Sam | $15,000
+- Kodiak, direct | Kodiak | 0
+- Through Sam | __Sam__ | 20,000
+- The bank's | The bank | 0
+- (total) Allowed | | $35,000
+```
+
 </MultipleChoice>
 
 ## Partner Outside Basis {/* #partner-outside-basis */}
@@ -169,6 +226,25 @@ Dana's outside basis in Kodiak Partners at January 1, 2026, is \$20,000, which i
   > This takes the loss before the distribution. Distributions reduce outside basis before losses do, so the loss gets only what the distribution leaves.
 
 A partner's outside basis follows the order increases, distributions, then losses (Reg. §1.704-1(d)(2); Rev. Rul. 66-94). The increases are \$2,000 of interest, \$1,000 of tax-exempt interest, and the \$4,000 increase in Dana's share of liabilities, a deemed contribution of money: \$20,000 + \$7,000 = \$27,000. The \$21,000 distribution is less than that, so there is no gain, and basis falls to \$6,000. The \$10,000 loss is allowed to the extent of \$6,000, and \$4,000 is suspended under §704(d). A draft that takes the loss first reports a \$4,000 gain that does not exist and allows \$4,000 of loss that should wait.
+
+```drawing
+id: FIG-TCP-00556
+# After the cash, $6,000 is left for the loss
+text: A running total: Start, $20,000; interest, both kinds, plus $3,000; share of liabilities, plus $4,000; cash, minus $21,000; left for the loss, $6,000.
+bridge h=360 $
+- (start) Start | 20000
+- Interest, // both kinds | 3000
+- Share of // liabilities | 4000
+- Cash | -21000
+- (total) Left for // the loss | 6000
+[phone]
+table | Amount
+- Start | $20,000
+- Interest, both kinds | 3,000
+- Share of liabilities | 4,000
+- Cash | (21,000)
+- (total) Left for the loss | $6,000
+```
 
 </MultipleChoice>
 
@@ -254,6 +330,21 @@ Sam and Pat form Grizzly Partners, a general partnership, each contributing \$20
 
 A partner's share of a recourse liability is what she would have to pay if the partnership could not, found by a constructive liquidation (Reg. §1.752-2(b)). Treat the equipment as worthless and the loan as due: Grizzly has a \$100,000 loss, allocated \$75,000 to Sam and \$25,000 to Pat. Sam's capital account goes from \$20,000 to a \$55,000 deficit, and Pat's from \$20,000 to a \$5,000 deficit. Those deficits, \$60,000 in all, are what the partners would contribute to pay the lender, so Sam's share of the loan is \$55,000 and Pat's is \$5,000. Because the capital accounts are equal rather than 75:25, the loss ratio alone would misstate both shares.
 
+```drawing
+id: FIG-TCP-00560
+# If all were lost, Pat would have to pay in $5,000
+text: A table. Cash put in, Sam: $20,000; Pat: $20,000. Loss of $100,000, Sam: (75,000); Pat: (25,000). Deficit to pay, or share, Sam: $55,000; Pat: $5,000.
+table If the equipment were worthless | Sam | Pat
+- Cash put in | $20,000 | $20,000
+- Loss of $100,000 | (75,000) | (25,000)
+- (total) Deficit to pay, or share | $55,000 | $5,000
+[phone]
+table | Sam | Pat
+- Cash put in | $20,000 | $20,000
+- Share of loss | (75,000) | (25,000)
+- (total) Must pay in | $55,000 | $5,000
+```
+
 </MultipleChoice>
 
 ## Repaying a Partner's Loan {/* #repaying-a-partners-loan */}
@@ -296,6 +387,17 @@ Taylor's outside basis in Panda Equipment Leasing LP, a passive activity for him
 
 The loss passes the limits in order. Basis: Taylor's \$30,000 of outside basis, which includes the seller note, allows \$30,000, and \$10,000 is suspended under §704(d). At risk: only his \$18,000 of cash is at risk, so \$18,000 clears and \$12,000 is suspended under §465. Passive: the \$18,000 is a passive loss and offsets his \$5,000 of passive income, so he deducts \$5,000 and \$13,000 is suspended under §469; his wages cannot absorb it. His basis and amount at risk both fall to zero, because each falls by the loss that cleared it, even the part a later limit suspends.
 
+```drawing
+id: FIG-TCP-00562
+# Each limit stops a part of Taylor's $40,000 loss
+text: A table. Basis of $30,000, Clears: $30,000; Waits: $10,000. At risk: $18,000, Clears: 18,000; Waits: 12,000. Passive income of $5,000, Clears: 5,000; Waits: 13,000. Deducted, Clears: $5,000.
+table Limit | Clears | Waits
+- Basis of $30,000 | $30,000 | $10,000
+- At risk: $18,000 | 18,000 | __12,000__
+- Passive income of $5,000 | 5,000 | 13,000
+- (total) Deducted | $5,000 |
+```
+
 </MultipleChoice>
 
 ## When the Amount at Risk Goes Negative {/* #when-the-amount-at-risk-goes-negative */}
@@ -316,6 +418,16 @@ At the start of 2026, Kim's amount at risk in Cub Equipment Partners LP is \$4,0
   > This includes the whole distribution. Basis covers it, so it is tax-free under §731; only the deficit in the amount at risk, up to the earlier losses, is recaptured.
 
 Kim's outside basis falls to \$34,000 - \$15,000 = \$19,000, so the distribution is tax-free under §731. Her amount at risk, which does not include the seller note, falls to \$4,000 - \$15,000, or \$11,000 below zero. Under §465(e), a deficit at year-end is included in gross income, but only up to the losses from the activity deducted in earlier years, less any amounts recaptured before: here \$6,000. The limit keeps recapture from taking back more than the deductions Kim actually took. The \$6,000 included becomes a deduction from Cub in 2027, where it must clear the at-risk limit again.
+
+```drawing
+id: FIG-TCP-00563
+# Recapture stops at the losses Kim deducted
+text: Bars to compare. Amount at risk, below zero: $11,000: $11,000. Losses deducted in earlier years: $6,000: $6,000 (included in income).
+stack max=11000 Amount at risk, below zero: $11,000
+- gray 11000 $11,000
+stack max=11000 Losses deducted in earlier years: $6,000
+- green 6000 $6,000 ;; Included in income
+```
 
 </MultipleChoice>
 
@@ -358,5 +470,16 @@ On March 1, 2027, Sam gives his daughter all of his stock in Grizzly Inc., an S 
   > This ignores the limit on a donee's basis for figuring a loss. When the donor's basis exceeds the FMV at the time of the gift, the basis for a loss is the FMV.
 
 On a gift of an interest in a passive activity, the suspended passive losses are not deductible by anyone; instead, they are added to the basis of the interest immediately before the transfer (§469(j)(6)): \$6,000 + \$14,000 = \$20,000. The daughter takes that basis under §1015 for figuring a gain. Because \$20,000 exceeds the stock's \$9,000 FMV at the time of the gift, her basis for figuring a loss is limited to \$9,000. If she later sells for an amount between \$9,000 and \$20,000, she has neither gain nor loss, so part of Sam's suspended losses may never produce a tax benefit.
+
+```drawing
+id: FIG-TCP-00565
+# Two bases leave a gap with no gain and no loss
+text: A bar. If the daughter sells the stock for: Under $9,000 (a loss), In between (neither) and Over $20,000 (a gain). Gain basis: $6,000 + $14,000 = $20,000. Loss basis: the $9,000 value.
+stack max=30000 If the daughter sells the stock for
+- gray 9000 Under $9,000 ;; A loss
+- (hatch) 11000 In between ;; Neither
+- green 10000 Over $20,000 ;; A gain
+small Gain basis: $6,000 + $14,000 = $20,000. Loss basis: the $9,000 value.
+```
 
 </MultipleChoice>

@@ -43,6 +43,7 @@ What the app shares with the site (addresses, sessions, shuffling, and the shape
 
 - **Chapters need a connection.** They are the site's own pages, in a web view.
 - **No simulations.** Practice has the multiple-choice questions alone.
+- **No drawings in explanations.** The site draws a chart or a diagram under many of them. The app shows the words alone (see `TODO.md` at the root).
 - **No accounts, Ask AI, or history,** and a session is gone when the app closes.
 - **Links to cpabear.com do not open the app.** That needs the app's signing keys (universal links and app links).
 

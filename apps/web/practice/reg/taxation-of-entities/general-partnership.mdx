@@ -27,6 +27,16 @@ For agreeing to provide services, Casey and Dana receive interests in Panda Part
 
 Section 721 makes a contribution of money or property for a partnership interest tax free, but neither Casey nor Dana contributes either: both receive their interests for services. A capital interest received for services is compensation, so when it is fully vested the partner recognizes ordinary income equal to its fair market value, as if the partnership had paid cash. Casey has \$40,000 of ordinary income, which also becomes his outside basis. Dana receives a profits interest, a share only of future profits with no claim on Panda's existing capital, which is generally not taxed when received; she will be taxed on her share of Panda's profits as they are earned. The appraised value of her interest and Panda's \$250,000 basis in its assets play no part.
 
+```drawing
+id: FIG-REG-01080
+# What each could claim if Panda closed today
+text: A bar. Panda's assets, worth $400,000: $40,000 (Casey) and $360,000 (the other partners). Dana's share today is $0: it is only of profits still to come.
+stack max=400000 Panda's assets, worth $400,000
+- green 40000 $40,000 ;; Casey
+- gray 360000 $360,000 ;; The other partners
+small Dana's share today is $0: it is only of profits still to come.
+```
+
 </MultipleChoice>
 
 ## Outside basis {/* #outside-basis */}
@@ -47,6 +57,23 @@ Lee and Morgan form Sun Bear Partners, a general partnership, as equal partners.
   > This starts Morgan's basis from the building's \$90,000 fair market value. Under §721, his basis starts with the building's \$40,000 adjusted basis.
 
 Each partner's outside basis starts with the cash and the adjusted basis of the property contributed and adds the partner's share of partnership liabilities. Lee's basis is \$50,000 + 50% × \$40,000 = \$70,000: his share of the mortgage the partnership assumed is treated as a cash contribution, even though the debt was Morgan's. Morgan's basis starts at the building's \$40,000 adjusted basis, falls by the \$40,000 mortgage he is relieved of, and rises by his \$20,000 share: \$40,000 - \$40,000 + \$20,000 = \$20,000. The net decrease in his liabilities, \$20,000, is a deemed cash distribution that does not exceed his \$40,000 basis in the building, so he recognizes no gain.
+
+```drawing
+id: FIG-REG-01081
+# One mortgage, and two bases move
+text: A table. Cash, or basis of the building, Lee: $50,000; Morgan: $40,000. Mortgage that Sun Bear takes over, Morgan: (40,000). Half of Sun Bear's debt, Lee: 20,000; Morgan: 20,000. Basis in the interest, Lee: $70,000; Morgan: $20,000.
+table | Lee | Morgan
+- Cash, or basis of the building | $50,000 | $40,000
+- Mortgage that Sun Bear takes over | | (40,000)
+- Half of Sun Bear's debt | 20,000 | 20,000
+- (total) Basis in the interest | $70,000 | $20,000
+[phone]
+table | Lee | Morgan
+- Put in | $50,000 | $40,000
+- Debt that leaves | | (40,000)
+- Half of the debt | 20,000 | 20,000
+- (total) Basis | $70,000 | $20,000
+```
 
 </MultipleChoice>
 
@@ -69,6 +96,18 @@ On March 1, 2026, Sarah contributes land that she has held for investment for fo
 
 Because the contribution is tax free under §721, Grizzly's inside basis in the land is Sarah's carryover basis, \$30,000, and her holding period carries over with it. Grizzly's gain is \$54,000 - \$30,000 = \$24,000. Grizzly itself has held the land for only five months, but Sarah's four years count toward its holding period, so the gain is long-term capital gain, separately stated on Schedule K. The land's \$50,000 fair market value at the contribution does not change Grizzly's basis: the \$20,000 of gain built in when Sarah contributed the land is preserved and recognized when Grizzly sells it.
 
+```drawing
+id: FIG-REG-01082
+# Sarah's four years count as Grizzly's
+text: A timeline. 2022: Sarah buys. March 1, 2026: She contributes the land. August 1, 2026: Grizzly sells. A period: Sarah's holding period. A period: 5 months.
+timeline 0..4.9
+- 0 w=300 2022 ;; Sarah buys
+- 4 ^ w=420 March 1, 2026 ;; She contributes the land
+- 4.9 w=360 August 1, 2026 ;; Grizzly sells
+- span green 0..4 Sarah's holding period
+- span gray 4..4.9 5 months
+```
+
 </MultipleChoice>
 
 ## How Form 1065 works {/* #how-form-1065-works */}
@@ -89,6 +128,18 @@ Polar Partners is a general partnership whose partners are all individuals who f
   > This counts six months from January 15, the 15th day of the 4th month after the year ends, which is the C corporation rule. A partnership's return is due a month earlier.
 
 Form 1065 is due by the 15th day of the 3rd month after the end of the partnership's tax year. Counting from September 30, 2026, the months are October, November, and December, so the return is due December 15, 2026. A six-month extension moves the deadline to June 15, 2027. The partners' calendar-year returns do not affect the partnership's deadline; the early due date simply gets the partners their K-1s in time.
+
+```drawing
+id: FIG-REG-01083
+# Count from Polar's year end, not from December 31
+text: A timeline. September 30: Polar's year ends. December 15: Due, without an extension. June 15, 2027: Due, with it. A period: Into month 3. A period: Six more months.
+timeline 0..8.5
+- 0 w=340 September 30 ;; Polar's year ends
+- 2.5 w=400 December 15 ;; Due, without an extension
+- 8.5 w=340 __June 15, 2027__ ;; Due, with it
+- span gray 0..2.5 Into month 3
+- span green 2.5..8.5 Six more months
+```
 
 </MultipleChoice>
 
@@ -146,6 +197,18 @@ Polar Partners, a calendar-year general partnership, has \$80,000 of ordinary bu
 
 The forklift's adjusted basis is \$60,000 - \$35,000 = \$25,000, so the gain is \$50,000 - \$25,000 = \$25,000. Section 1245 recapture is the gain up to the depreciation taken, the lesser of the \$25,000 gain and the \$35,000 of depreciation, so the whole gain is ordinary income, included in ordinary business income: \$80,000 + \$25,000 = \$105,000. Only gain above the forklift's original cost would be §1231 gain, and the \$50,000 price is below the \$60,000 cost, so Polar reports no §1231 gain.
 
+```drawing
+id: FIG-REG-01084
+# The price never got back up to the cost
+text: A timeline. $25,000: Basis. $50,000: Price. $60,000: Cost. A period: $25,000 of gain, all recapture. A period: No Section 1231 gain.
+timeline 25..60 pad=40
+- 25 $25,000 ;; Basis
+- 50 $50,000 ;; Price
+- 60 $60,000 ;; Cost
+- span green 25..50 $25,000 of gain, all recapture
+- span gray 50..60 No Section 1231 gain
+```
+
 </MultipleChoice>
 
 ## Guaranteed payments {/* #guaranteed-payments */}
@@ -188,6 +251,16 @@ Bruin Partners, a calendar-year general partnership, began business on September
 
 Organizational costs and start-up costs are separate categories, each with its own \$5,000 first-year deduction, reduced dollar for dollar once the category's costs exceed \$50,000. The \$4,500 of organizational costs is under \$5,000, so Bruin deducts all of it. The \$56,700 of start-up costs exceeds \$50,000 by \$6,700, more than the \$5,000 deduction, so none of it is deducted in the first year, and all \$56,700 is amortized over 180 months starting in September: \$56,700 ÷ 180 × 4 = \$1,260. The total is \$4,500 + \$1,260 = \$5,760. The \$9,500 of commissions are syndication costs, which are capitalized and never deducted or amortized.
 
+```drawing
+id: FIG-REG-01085
+# The first-year deduction is gone at $55,000
+text: A line of the first-year deduction by the amount of start-up costs. It is $5,000 up to $50,000 of costs, falls to zero at $55,000, and stays there. Bruin's costs are $56,700, where the deduction is zero.
+chart h=480 x=46000..60000 y=0..5000:1000 $ xt="47000 $47K, 50000 $50K, 55000 $55K, 59000 $59K"
+- line green 46000,5000 50000,5000 55000,0 60000,0
+- dot dark 56700,0 at=56900,700 ;; Bruin
+small Start-up costs are along the bottom. Bruin amortizes its whole $56,700.
+```
+
 </MultipleChoice>
 
 ## Qualified business income (QBI) deduction {/* #qualified-business-income-qbi-deduction */}
@@ -208,6 +281,16 @@ Jamie, who is single, is a general partner in Grizzly Partners, which is not a s
   > This counts the guaranteed payment as QBI, 20% × \$100,000. Guaranteed payments are compensation for services and are not QBI.
 
 Below the threshold, the QBI deduction is the lesser of 20% of qualified business income and 20% of taxable income minus net capital gain. Jamie's QBI is her \$80,000 share of ordinary business income; the guaranteed payment and the capital gain are not QBI. Twenty percent of QBI is \$16,000. The overall limit is 20% × (\$70,000 - \$6,000) = \$12,800, which is lower because her itemized deductions reduced her taxable income. Her deduction is \$12,800, claimed on her own return.
+
+```drawing
+id: FIG-REG-01086
+# The lower of two amounts is Jamie's deduction
+text: Bars to compare. 20% of her $80,000 of QBI: $16,000 (over the limit). 20% of $64,000, her income without the gain: $12,800 (her deduction).
+stack max=16000 20% of her $80,000 of QBI
+- (hatch) 16000 $16,000 ;; Over the limit
+stack max=16000 20% of $64,000, her income without the gain
+- green 12800 $12,800 ;; Her deduction
+```
 
 </MultipleChoice>
 
@@ -262,6 +345,15 @@ At January 1, 2026, Jamie's outside basis in Grizzly Partners, which has no liab
 
 A loss suspended for lack of basis carries forward and is allowed once the partner has basis to absorb it. Jamie's 2026 shares of ordinary income, \$3,000, and tax-exempt interest, \$1,000, increase her basis from \$0 to \$4,000, so \$4,000 of the suspended loss is deductible, and her basis returns to \$0. She then sells her interest without restoring basis for the other \$3,000, which is lost and can never be deducted. With a basis of \$0, the \$5,000 she receives for her interest is all gain on the sale.
 
+```drawing
+id: FIG-REG-01087
+# What basis does not cover by the sale is lost
+text: A bar. Jamie's suspended loss: $7,000: $4,000 (covered by 2026 income) and $3,000 (lost when she sells).
+stack max=7000 Jamie's suspended loss: $7,000
+- green 4000 $4,000 ;; Covered by 2026 income
+- (hatch) 3000 $3,000 ;; Lost when she sells
+```
+
 </MultipleChoice>
 
 ## Items that are not self-employment income {/* #items-that-are-not-self-employment-income */}
@@ -303,5 +395,15 @@ Kodiak Partners liquidates. In complete liquidation of her interest, Dana receiv
   > The cash reduces Dana's \$50,000 basis to \$40,000, the inventory takes its \$15,000 partnership basis, and the land takes the remaining \$25,000, so no loss is recognized.
 
 In a liquidating distribution, cash reduces outside basis first: \$50,000 - \$10,000 = \$40,000. The cash does not exceed her basis, so Dana recognizes no gain. Inventory and unrealized receivables then take the partnership's basis in them, never more, so the inventory takes \$15,000, leaving \$25,000. Because Dana also receives land, the land absorbs the whole \$25,000 that remains, even though that is more than the partnership's \$12,000 basis, and she recognizes no loss. A loss is recognized only when a partner receives nothing but cash, unrealized receivables, and inventory, and their total basis is less than outside basis.
+
+```drawing
+id: FIG-REG-01088
+# The land takes whatever basis is left
+text: A bar. Dana's basis in her interest: $50,000: $10,000 (cash), $15,000 (inventory) and $25,000 (the land, though it was $12,000 to Kodiak).
+stack max=50000 Dana's basis in her interest: $50,000
+- gray 10000 $10,000 ;; Cash
+- gray 15000 $15,000 ;; Inventory
+- green 25000 $25,000 ;; The land, though it was $12,000 to Kodiak
+```
 
 </MultipleChoice>

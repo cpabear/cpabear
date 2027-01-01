@@ -90,6 +90,15 @@ Polar Inc. receives a purchase order by email that Bear Co. has digitally signed
 
 A digital signature runs in the opposite direction from encryption for confidentiality. The sender signs with the sender's own private key, and anyone with the sender's public key can verify the signature. A signature that verifies shows that the message came from the holder of the private key and was not altered after signing. It does not keep the message secret: a signed message is not encrypted unless Bear also encrypts it with Polar's public key.
 
+```drawing
+id: FIG-ISC-00377
+# One pair of keys does the whole job, and it is Bear's
+text: Bear signs the order: With Bear's private key. Polar checks the signature: With Bear's public key.
+cards h=190
+- ![green-key] Bear signs the order ;; With Bear's // __private__ key
+- ![approval-seal] Polar checks the signature ;; With Bear's // __public__ key
+```
+
 </MultipleChoice>
 
 ### Hashing {/* #hashing */}
@@ -145,6 +154,21 @@ Bear Co.'s customer portal has 80,000 accounts and stores each password as an un
 
 Systems store password hashes so that they can check a password without keeping it. Unsalted hashes are vulnerable because the same password always yields the same hash: rainbow tables map the hashes of common passwords back to the passwords, and identical hashes reveal users who share a password. A random salt, different for each user and stored beside the hash, makes every stored hash unique and defeats precomputed tables. The salt need not be secret. Bear should also move to a slow function built for passwords, such as bcrypt or Argon2, so that guessing each salted password is expensive. The number of accounts does not change the answer.
 
+```drawing
+id: FIG-ISC-00378
+# A salt gives the same password two different hashes
+text: A table. First customer, Stored without a salt: Hash A; Stored with a salt: Hash B. Second customer, Stored without a salt: Hash A; Stored with a salt: Hash C. One precomputed table, Stored without a salt: Finds both; Stored with a salt: Finds neither.
+table Two customers, one password | Stored without a salt | Stored with a salt
+- First customer | Hash A | Hash B
+- Second customer | Hash A | Hash C
+- (total) One precomputed table | __=yellow Finds both__ | __Finds neither__
+[phone]
+table Same password | No salt | Salt
+- First customer | Hash A | Hash B
+- Second customer | Hash A | Hash C
+- (total) One table | __=yellow Finds both__ | __Finds neither__
+```
+
 </MultipleChoice>
 
 ### Public Key Infrastructure (PKI) {/* #public-key-infrastructure-pki */}
@@ -167,6 +191,21 @@ An attacker steals the private key for Bear Co.'s customer website. The site's d
   > Revocation puts the certificate on the certificate revocation list, so browsers and other relying parties reject it even though it has not expired.
 
 PKI lets others trust that a public key belongs to Bear because a certificate authority has signed a certificate that binds the two. Once the matching private key is stolen, that certificate vouches for whoever holds the key, the attacker included. Bear must ask the certificate authority to revoke it, which lists it on the certificate revocation list, and obtain a new certificate for its new key pair. New keys alone leave the old certificate valid for 14 more months.
+
+```drawing
+id: FIG-ISC-00379
+# Left alone, the old certificate serves the thief
+text: A timeline. Today: Key stolen, new pair made. In 14 months: Old certificate expires. A period: The thief's fake site passes as Bear's, unless it is revoked.
+timeline 0..14
+- 0 w=360 Today ;; Key stolen, new pair made
+- 14 w=360 In 14 months ;; Old certificate expires
+- span gray 0..14 The thief's fake site passes as Bear's, unless it is revoked
+[phone]
+timeline 0..14
+- 0 Today ;; Key stolen, new pair made
+- 14 In 14 months ;; Old certificate expires
+- span gray 0..14 A fake site passes as Bear's, unless it is revoked
+```
 
 </MultipleChoice>
 
@@ -193,6 +232,18 @@ Bear Co. sends payroll files to its payroll provider through a web portal protec
   > TLS uses asymmetric cryptography only to authenticate the server and agree on a session key; fast symmetric encryption protects the data. The portal is a sound control for transit.
 
 Data has two states, each with its own controls. In transit, TLS authenticates the server with asymmetric cryptography, agrees on a symmetric session key, encrypts the data with that key, and protects its integrity, but its protection ends when the file reaches the provider. At rest, the files need full-disk or database encryption, encrypted backups, and access controls. The provider's statement confuses the two states, so Bear should ask how the stored files are protected, for example by reading the provider's SOC 2® report.
+
+```drawing
+id: FIG-ISC-00380
+# TLS stops working where the seven years begin
+text: A timeline. Bear uploads a payroll file. It reaches the provider. Seven years later. A period: TLS. A period: On the file servers: what protects it here?
+timeline 0..5
+- 0 w=300 Bear uploads // a payroll file
+- 1 w=300 It reaches // the provider
+- 5 w=300 Seven years // later
+- span gray 0..1 TLS
+- span green 1..5 On the file servers: what protects it here?
+```
 
 </MultipleChoice>
 
@@ -237,6 +288,17 @@ Polar Inc. keeps its database encryption key in a hardware security module and r
   > Removing his access keeps him out of Polar's systems, but a copied key works wherever the encrypted data turns up, such as in a stolen backup.
 
 Keys are rotated on a schedule so that each key protects a limited amount of data, and at once whenever a compromise is suspected. The contractor may hold a copy of the key, so the database's protection now depends on keeping every copy of the encrypted data away from him, which Polar cannot assure. Polar should generate the new key inside the module, so that it never exists outside it in readable form, re-encrypt the data under it, and retire the old key. The eight months since the last rotation and the 16 months left on the schedule do not matter.
+
+```drawing
+id: FIG-ISC-00381
+# A suspected copy does not wait for the schedule
+text: A timeline. Last rotation. 8 months: Key may be copied: replace it. 24 months: Next on the schedule. A period: 16 months that a thief could use.
+timeline 0..24
+- 0 w=340 Last rotation
+- 8 w=420 8 months ;; __Key may be copied: replace it__
+- 24 w=340 24 months ;; Next on the schedule
+- span gray 8..24 16 months that a thief could use
+```
 
 </MultipleChoice>
 
@@ -391,6 +453,20 @@ Bear Co.'s order system, customer service screens, and analytics warehouse store
 
 Tokenization reduces PCI DSS scope because tokens are random: they have no mathematical relationship to the card numbers they replace, and only the vault can map them back. A system that stores only tokens and cannot retrieve card numbers holds no cardholder data, so once it is segmented it can fall outside scope. The vault, the system that issues tokens, and any application that can detokenize stay in scope. Bear's dispute application receives full card numbers, so it remains in scope, while the order system, customer service screens, and analytics warehouse do not.
 
+```drawing
+id: FIG-ISC-00382
+# A system that can get the number back is still in scope
+text: Can get the full number: In scope: Token vault; Dispute application. Only ever has tokens: Can be out of scope: Order system; Customer service screens; Analytics warehouse.
+buckets
+- Can get the full number ;; In scope
+  - Token vault
+  - __Dispute application__
+- Only ever has tokens ;; Can be out of scope
+  - Order system
+  - Customer service screens
+  - Analytics warehouse
+```
+
 </MultipleChoice>
 
 ---
@@ -470,6 +546,16 @@ Kingfisher Industries' DLP rules block outbound email that contains customer acc
 
 DLP inspects content, so encryption it cannot undo blinds it. A password-protected archive hides its contents from the gateway even though the gateway reads every message, so no pattern rule can fire. Kingfisher should treat files it cannot inspect as a risk in themselves: block them, or quarantine them until someone reviews them, and allow exceptions only through an approved process. TLS inspection answers a different problem, traffic encrypted in transit, and new patterns or cloud rules do not reach a locked file sent by email.
 
+```drawing
+id: FIG-ISC-00383
+# A locked file needs a rule of its own
+text: Questions in order. Can the gateway open the file? If no: Block it until it is reviewed. Is it free of account numbers? If no: Block it. At the end: Let it go.
+fork
+- Can the gateway open the file? | No > __Block it until it is reviewed__
+- Is it free of account numbers? | No > Block it
+- (end) Let it go
+```
+
 </MultipleChoice>
 
 ---
@@ -526,6 +612,16 @@ Kingfisher Industries, which is subject to the GDPR, had worldwide annual turnov
 
 At its highest level, the GDPR allows fines of up to €20 million or 4% of the undertaking's worldwide annual turnover for the preceding financial year, whichever is higher. Kingfisher's 4% figure is €300 million × 4% = €12 million, which is lower than €20 million, so the most it can be fined is €20 million. Only a company with worldwide turnover above €500 million faces a maximum above €20 million. Fines are one of the regulatory and legal costs of a breach, alongside lawsuits, settlements, and mandated audits.
 
+```drawing
+id: FIG-ISC-00384
+# The fixed amount is higher, so it sets the limit
+text: Bars to compare. 4% of worldwide turnover of €300 million: €12 million. The fixed amount: €20 million.
+stack max=20 4% of worldwide turnover of €300 million
+- gray 12 €12 million
+stack max=20 The fixed amount
+- green 20 __€20 million__
+```
+
 </MultipleChoice>
 
 ### Putting a Number on Breach Risk {/* #putting-a-number-on-breach-risk */}
@@ -573,6 +669,20 @@ Kingfisher Industries values its payment records database at \$6,000,000. It est
 
 Annualized loss expectancy is the single loss expectancy times the annualized rate of occurrence. The SLE is the asset value times the exposure factor: \$6,000,000 × 30% = \$1,800,000. A breach once every four years is an ARO of 0.25. The ALE is \$1,800,000 × 0.25 = \$450,000. The insurance limit is not part of the calculation, which measures the loss Kingfisher can expect, not what an insurer might repay.
 
+```drawing
+id: FIG-ISC-00385
+# One breach, spread over the four years between breaches
+text: Bars to compare. The database: $6,000,000: $1,800,000 (lost in one breach) and $4,200,000 (not lost). One breach every four years: $1,800,000: $450,000 (Year 1), $450,000 (Year 2), $450,000 (Year 3) and $450,000 (Year 4).
+stack max=6000000 The database: $6,000,000
+- dark 1800000 $1,800,000 ;; Lost in one breach
+- gray 4200000 $4,200,000 ;; Not lost
+stack max=1800000 One breach every four years: $1,800,000
+- green 450000 $450,000 ;; Year 1
+- gray 450000 $450,000 ;; Year 2
+- gray 450000 $450,000 ;; Year 3
+- gray 450000 $450,000 ;; Year 4
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00554">
@@ -589,6 +699,25 @@ Polar Inc. estimates that a breach of its customer database would cost \$800,000
   > This is the reduction in ALE before the program's \$90,000 annual cost, which must be deducted to find its value.
 
 A control's value is the ALE before it, less the ALE after it, less its annual cost. Before the program, the ALE is \$800,000 × 0.25 = \$200,000. Cutting the rate of breaches by 80% leaves an ARO of 0.25 × 20% = 0.05, so the ALE after is \$800,000 × 0.05 = \$40,000. The program's value is \$200,000 - \$40,000 - \$90,000 = \$70,000 a year, so it is worth adopting. The number of customer records is already reflected in the \$800,000 estimate.
+
+```drawing
+id: FIG-ISC-00386
+# What is left after the remaining loss and the cost
+text: A running total: Expected loss before, $200,000; expected loss after, minus $40,000; cost of the program, minus $90,000; value a year, $70,000. $800,000 a breach: 0.25 breaches a year before, and 0.05 after.
+bridge h=360 $
+- (start) Expected loss // before | 200000
+- Expected loss // after | -40000
+- Cost of // the program | -90000
+- (total) Value // a year | 70000
+small $800,000 a breach: 0.25 breaches a year before, and 0.05 after.
+[phone]
+table | Amount
+- Expected loss before | $200,000
+- Expected loss after | (40,000)
+- Cost of the program | (90,000)
+- (total) Value a year | $70,000
+small $800,000 a breach: 0.25 breaches a year before, and 0.05 after.
+```
 
 </MultipleChoice>
 
@@ -635,6 +764,17 @@ Polar Inc. must make a former client's data unrecoverable. Its cloud database en
   > Destruction would work for media Polar owns, but Polar cannot reach the provider's drives, and destroying them would also destroy other customers' data.
 
 NIST's media sanitization guidance describes clearing, purging, and destroying media. Crypto-shredding, a form of cryptographic erase, makes data unreadable by destroying the keys rather than the media, so it reaches every copy wherever it is stored. It is the practical choice here because the data was always encrypted, Polar alone holds the keys, and the media are out of Polar's reach. Polar should document the destruction of the keys.
+
+```drawing
+id: FIG-ISC-00387
+# One key destroyed, and every copy goes dark
+text: Destroy the keys: Only Polar holds them: The data on the provider's drives: Unreadable; The copies in its backups: Unreadable; Other customers' data: Not touched.
+tree
+- __Destroy the keys__ ;; Only Polar holds them
+  - The data on the provider's drives ;; Unreadable
+  - The copies in its backups ;; Unreadable
+  - Other customers' data ;; Not touched
+```
 
 </MultipleChoice>
 
@@ -690,6 +830,16 @@ Polar Inc.'s retention schedule calls for deleting clients' files 90 days after 
   > Anonymizing strips out the details the hold exists to preserve, so it destroys the evidence as surely as deletion does.
 
 A legal hold suspends the retention schedule for records relevant to a lawsuit or investigation that is pending or reasonably expected. Grizzly has threatened to sue, so its files must be kept until counsel releases the hold, even though they are past their 90 days. The hold does not reach the other 40 clients, whose files should be deleted as the schedule and criterion C1.2 require. The deletion job should exclude the files listed in Polar's legal hold register and run as usual for everything else.
+
+```drawing
+id: FIG-ISC-00388
+# The hold stops one client's files from being deleted
+text: Questions in order. Are the files past their 90 days? If no: Keep them. Are they free of a legal hold? If no: Keep Grizzly's files. At the end: Delete the other 40 clients' files.
+fork
+- Are the files past their 90 days? | No > Keep them
+- Are they free of a legal hold? | No > __Keep Grizzly's files__
+- (end) Delete the other 40 clients' files
+```
 
 </MultipleChoice>
 
@@ -830,6 +980,18 @@ The marketing vendor that holds her email address to send Illini's newsletters w
 
 A walkthrough compares each observed step with the requirement. Illini logged the request at once, confirmed the requester's identity in a reasonable way, deleted her records, and replied within one month of receipt, all as Article 12 requires. But Article 19 also requires a controller that erases data to tell each recipient to whom it disclosed the data, unless that proves impossible or involves disproportionate effort. The newsletter vendor still holds her email address, so the erasure is incomplete. Illini should notify the vendor, and its procedure should list the recipients to be told of each erasure.
 
+```drawing
+id: FIG-ISC-00389
+# Illini passes every test but the last
+text: Questions in order. Was her identity confirmed? If no: Article 12. Did she get a reply within one month? If no: Article 12. Was her data erased at Illini? If no: Article 17. Were the recipients of her data told? If no: The vendor was not: Article 19. At the end: A complete erasure.
+fork
+- Was her identity confirmed? | No > Article 12
+- Did she get a reply within one month? | No > Article 12
+- Was her data erased at Illini? | No > Article 17
+- Were the recipients of her data told? | No > __The vendor was not: Article 19__
+- (end) A complete erasure
+```
+
 </MultipleChoice>
 
 ---
@@ -888,6 +1050,19 @@ Every night, Bear Co. sends Polar Inc. a 40-gigabyte file of transaction data ov
 
 Symmetric encryption is fast but needs a safe way to share its key; asymmetric encryption solves key distribution but is slow. Real systems combine them. Bear encrypts each night's file with a new AES key and encrypts that key with Polar's public key, so only Polar's private key can recover the AES key, and with it the file. RSA alone would be too slow for 40 gigabytes, emailing an AES key exposes it, and a hash protects integrity, not confidentiality.
 
+```drawing
+id: FIG-ISC-00390
+# A fast key for the file, and a slow lock for the key
+text: A table. The 40-gigabyte file, Locked with: An AES key; Opened with: The same AES key. The AES key, Locked with: Polar's public key; Opened with: Polar's private key.
+table What Bear sends | Locked with | Opened with
+- The 40-gigabyte file | An AES key | The same AES key
+- __The AES key__ | Polar's public key | Polar's private key
+[phone]
+table Sent | Locked with | Opened with
+- The file | AES key | AES key
+- __The AES key__ | Polar's public key | Polar's private key
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00563">
@@ -904,6 +1079,16 @@ When a customer's browser connects to Bear Co.'s website over TLS, Bear's server
   > A hash posted on a website proves nothing about who posted it. An attacker who controls the connection could show a hash of the attacker's own key.
 
 TLS uses asymmetric cryptography to authenticate the server and agree on a session key, then symmetric encryption for the data. Authentication rests on public key infrastructure: a certificate authority, sometimes relying on a registration authority, verifies that the site belongs to Bear and signs a digital certificate binding Bear's identity to its public key. The browser trusts the certificate authority, so it can trust the key, unless the certificate has expired or appears on a certificate revocation list. Without that signed certificate, a public key is only a claim.
+
+```drawing
+id: FIG-ISC-00391
+# The browser trusts the key because it trusts the signer
+text: Certificate authority: Verifies that the site is Bear's. Signed certificate: Ties Bear's name to its public key. Browser: Trusts the authority, so it trusts the key.
+cards h=190
+- ![approval-seal] Certificate authority ;; Verifies that the // site is Bear's
+- ![form] Signed certificate ;; Ties Bear's name // to its public key
+- ![laptops] Browser ;; Trusts the authority, // so it trusts the key
+```
 
 </MultipleChoice>
 
@@ -956,6 +1141,18 @@ Polar Inc. expects two of its unencrypted sales laptops to be stolen each year. 
 
 Before encryption, the single loss expectancy is \$400,000 and the annualized rate of occurrence is 2, so the ALE is \$800,000. Encryption with the keys kept elsewhere leaves the stolen data unreadable, so the notification and credit monitoring costs fall away, but Polar still investigates and replaces each laptop: the SLE falls to \$100,000 and the ALE to \$200,000. The reduction is \$800,000 - \$200,000 = \$600,000 a year, which Polar would compare with the annual cost of encrypting its laptops.
 
+```drawing
+id: FIG-ISC-00392
+# Encryption takes away the notices, not the thefts
+text: Bars to compare. Two thefts a year, unencrypted: $800,000: $200,000 (investigate and replace) and $600,000 (notices and credit monitoring). Two thefts a year, encrypted: $200,000: $200,000 (investigate and replace) and $600,000 saved.
+stack max=800000 Two thefts a year, unencrypted: $800,000
+- gray 200000 $200,000 ;; Investigate and replace
+- dark 600000 $600,000 ;; Notices and credit monitoring
+stack max=800000 Two thefts a year, encrypted: $200,000
+- gray 200000 $200,000 ;; Investigate and replace
+- (hatch) 600000 __$600,000__ saved
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00567">
@@ -989,6 +1186,16 @@ When a client's contract ends, Bear Co. deletes from its key management system t
   > Encryption from the start and separate keys are what make crypto-shredding possible, but they do not complete it. Every copy of each key must also be destroyed.
 
 Crypto-shredding makes data unrecoverable by destroying the keys that decrypt it, which reaches every encrypted copy, including replicas and backups the customer cannot touch. Key management also calls for backing keys up, so destroying a key means destroying every copy of it, backups included. Bear's backup module still holds the keys, so the former clients' data can still be decrypted. Bear should extend its deletion procedure to the backup module and document the destruction of every copy.
+
+```drawing
+id: FIG-ISC-00393
+# One copy of the key is enough to open the data
+text: A former client's key: Key management system: Deleted; Backup module: Still opens the data.
+tree
+- A former client's key
+  - Key management system ;; Deleted
+  - Backup module ;; __Still opens the data__
+```
 
 </MultipleChoice>
 

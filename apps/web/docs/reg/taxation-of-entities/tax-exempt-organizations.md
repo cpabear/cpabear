@@ -181,6 +181,21 @@ Which of the following requirements applies to a private foundation but not to a
 
 Every Section 501(c)(3) organization must stay out of political campaigns, is taxed on unrelated business income, and, with few exceptions, files an annual return. Because a private foundation is controlled by a small group, tax law adds excise taxes that public charities do not face: the tax on net investment income, the self-dealing rules, the minimum distribution requirement, and the rules on excess business holdings, jeopardizing investments, and taxable expenditures.
 
+```drawing
+id: FIG-REG-01187
+# A private foundation has every rule, and then some
+text: Every 501(c)(3) organization: No political campaigns; Tax on unrelated business income; An annual return, with few exceptions. Private foundations, too: A yearly minimum to give away; Tax on investment income; No deals with insiders.
+buckets
+- Every 501(c)(3) organization
+  - No political campaigns
+  - Tax on unrelated business income
+  - An annual return, with few exceptions
+- Private foundations, too
+  - __A yearly minimum to give away__
+  - Tax on investment income
+  - No deals with insiders
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00850">
@@ -207,6 +222,25 @@ What is the foundation's excise tax on net investment income for 2026?
   > This applies the 21% corporate rate. The excise tax on a private foundation's net investment income is 1.39%.
 
 Net investment income is the foundation's interest, dividends, and net capital gains from investments, less the expenses of producing that income: \$300,000 + \$100,000 - \$40,000 = \$360,000. Contributions received are not investment income, and grants paid are charitable distributions, not investment expenses, so neither affects the base. The tax is 1.39% × \$360,000 = \$5,004.
+
+```drawing
+id: FIG-REG-01188
+# Gifts in and grants out stay off the tax base
+text: A running total: Interest and dividends, $300,000; net capital gains, plus $100,000; costs of investing, minus $40,000; net investment income, $360,000. The tax is 1.39% of $360,000, or $5,004.
+bridge h=360 $
+- (start) Interest and // dividends | 300000
+- Net capital // gains | +100000
+- Costs of // investing | -40000
+- (total) Net investment // income | 360000
+small The tax is 1.39% of $360,000, or $5,004.
+[phone]
+table | Amount
+- Interest and dividends | $300,000
+- Net capital gains | 100,000
+- Costs of investing | (40,000)
+- (total) Net investment income | $360,000
+small The tax is 1.39% of $360,000, or $5,004.
+```
 
 </MultipleChoice>
 
@@ -250,6 +284,18 @@ In 2026, Sarah, whose AGI is \$500,000, gives shares of a closely held corporati
 
 Donors to a private operating foundation are treated as if they gave to a public charity. Long-term capital gain property is deductible at its fair market value, up to 30% of AGI, and \$120,000 is less than 30% × \$500,000 = \$150,000. The floor of 0.5% × \$500,000 = \$2,500 leaves \$117,500. Had Sarah given the shares to a nonoperating foundation, they would count only at their \$30,000 basis, because they are not publicly traded.
 
+```drawing
+id: FIG-REG-01189
+# Who receives the shares decides what they count for
+text: Bars to compare. To the museum: fair market value: $117,500 (deducted) and $2,500 (floor). To a foundation that only makes grants: basis: $30,000 (counts, before the floor) and $90,000 (does not count).
+stack max=120000 To the museum: fair market value
+- green 117500 __$117,500__ ;; Deducted
+- (hatch) 2500 $2,500 ;; Floor
+stack max=120000 To a foundation that only makes grants: basis
+- gray 30000 $30,000 ;; Counts, before the floor
+- (hatch) 90000 $90,000 ;; Does not count
+```
+
 </MultipleChoice>
 
 ### Excise taxes on large organizations {/* #excise-taxes-on-large-organizations */}
@@ -273,6 +319,17 @@ At each of four private colleges, more than half of the tuition-paying students 
   > This overlooks the location test. More than half of a college's tuition-paying students must be in the United States for the tax to apply.
 
 Starting in 2026, the endowment excise tax applies to a private college with at least 3,000 tuition-paying students, more than half of them in the United States, and an endowment of at least \$500,000 per student. Only the college with 5,000 students and \$600,000 per student meets all three tests. The rate it pays, 1.4%, 4%, or 8%, depends on how large its endowment is per student.
+
+```drawing
+id: FIG-REG-01190
+# Three tests for the tax on a college's investments
+text: Questions in order. At least 3,000 students who pay tuition? If no: The college with 2,000. Are most of them in the United States? If no: 8,000 students, 70% of them abroad. At least $500,000 of endowment for each? If no: 4,000 students, $400,000 each. At the end: 5,000 students, $600,000 each.
+fork
+- At least 3,000 students who pay tuition? | No > The college with 2,000
+- Are most of them in the United States? | No > 8,000 students, 70% of them abroad
+- At least $500,000 of endowment for each? | No > 4,000 students, $400,000 each
+- (end) 5,000 students, $600,000 each
+```
 
 </MultipleChoice>
 
@@ -366,6 +423,17 @@ Grizzly Inc. pays \$20,000 of annual dues to a state manufacturers' association,
   > This also deducts the contribution to the political action committee. Political contributions are never deductible, as a charitable contribution or as a business expense.
 
 Dues to a business league are not charitable contributions, but they are deductible as a business expense, except for the share the league spends on lobbying: \$20,000 - \$5,000 = \$15,000. A contribution to a Section 527 political organization is not deductible at all. Grizzly deducts \$15,000.
+
+```drawing
+id: FIG-REG-01191
+# Grizzly's money for politics is never deductible
+text: Bars to compare. Dues to the business league: $20,000: $15,000 (business expense) and $5,000 (lobbying). To the political action committee: $5,000: $5,000 (no deduction).
+stack max=20000 Dues to the business league: $20,000
+- green 15000 __$15,000__ ;; Business expense
+- (hatch) 5000 $5,000 ;; Lobbying
+stack max=20000 To the political action committee: $5,000
+- (hatch) 5000 $5,000 ;; No deduction
+```
 
 </MultipleChoice>
 
@@ -463,6 +531,17 @@ During the current year, the Ursa Valley Taxpayers Association, a tax-exempt soc
 
 An exempt organization that spends money on political campaigns includes in income the lesser of its political expenditures or its net investment income, taxed at 21%. The association's political expenditures are the \$30,000 of advertisements supporting a candidate; the \$15,000 spent lobbying for a bill is not campaign activity. The lesser of \$30,000 and \$50,000 is \$30,000. The membership dues are not investment income, and the association keeps its exemption because social welfare remains its primary activity.
 
+```drawing
+id: FIG-REG-01192
+# The smaller amount is taxed, and lobbying is not in it
+text: Bars to compare. Net investment income: $50,000: $50,000. Spent on a campaign and on lobbying: $45,000: $30,000 (advertisements for a candidate) and $15,000 (lobbying).
+stack max=50000 Net investment income: $50,000
+- gray 50000 $50,000
+stack max=50000 Spent on a campaign and on lobbying: $45,000
+- green 30000 __$30,000__ ;; Advertisements for a candidate
+- (hatch) 15000 $15,000 ;; Lobbying
+```
+
 </MultipleChoice>
 
 ---
@@ -537,6 +616,17 @@ Bruin Food Pantry, a Section 501(c)(3) public charity, normally has gross receip
 
 Public charities file an annual information return whose form depends on their size: Form 990, Form 990-EZ, or, for the smallest, the Form 990-N e-postcard. Private foundations have no size exception, so every one files Form 990-PF. Bruin files the e-postcard, and Cub files Form 990-PF. Form 990-T is needed only by an organization with gross unrelated business income of \$1,000 or more, and neither has any.
 
+```drawing
+id: FIG-REG-01193
+# Being small helps a charity, and not a foundation
+text: Questions in order. Is it a private foundation? If yes: Cub: Form 990-PF, at any size. Is it a church? If yes: No return. Is it small enough for the e-postcard? If no: Form 990 or 990-EZ. At the end: Bruin: Form 990-N.
+fork
+- Is it a private foundation? | Yes > Cub: Form 990-PF, at any size
+- Is it a church? | Yes > No return
+- Is it small enough for the e-postcard? | No > Form 990 or 990-EZ
+- (end) Bruin: Form 990-N
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00861">
@@ -553,6 +643,18 @@ Marcus founded the Bear Family Foundation, a private nonoperating foundation, an
   > Marcus's daughter is a disqualified person as a family member of a substantial contributor, so a sale between her and the foundation is self-dealing even at a fair price.
 
 Self-dealing is a transaction between a private foundation and a disqualified person: a substantial contributor, a foundation manager, or a member of their families. Marcus is a substantial contributor, so his daughter is a disqualified person, and a sale of land between her and the foundation is prohibited whatever the price. The other transactions are with unrelated parties or a public charity, so the self-dealing rules do not reach them.
+
+```drawing
+id: FIG-REG-01194
+# How the rule reaches Marcus's daughter
+text: Insiders of the foundation: Marcus: Its largest contributor; His daughter: Her land sale is self-dealing; Its managers; Their families.
+tree
+- Insiders of the foundation
+  - Marcus ;; Its largest contributor
+    - His daughter ;; __Her land sale is self-dealing__
+  - Its managers
+    - Their families
+```
 
 </MultipleChoice>
 
@@ -582,6 +684,31 @@ What is Polar's excise tax on excess executive compensation for 2026?
   > This applies the 21% tax to all of the pay. The tax reaches only the part of each employee's pay above \$1,000,000.
 
 Starting in 2026, every employee is a covered employee for the exempt-organization excess compensation excise tax, so the 21% tax applies to each employee's pay above \$1,000,000, not just to the five highest-paid and those covered in earlier years. The excess pay is \$500,000 + \$400,000 + \$300,000 + \$200,000 + \$200,000 + \$100,000 + \$100,000 = \$1,800,000, and 21% × \$1,800,000 = \$378,000. The university, not the employees, owes the tax.
+
+```drawing
+id: FIG-REG-01195
+# From 2026, the sixth and seventh salaries count too
+text: Columns. President: $500. Football coach: $400. Investment officer: $300. Basketball coach: $200. Provost: $200. General counsel: $100. Dean: $100. Pay above $1,000,000, in thousands. The total is $1,800,000.
+columns h=360 $
+- gray President | 500
+- gray Football // coach | 400
+- gray Investment // officer | 300
+- gray Basketball // coach | 200
+- gray Provost | 200
+- green General // counsel | 100
+- green Dean | 100
+small Pay above $1,000,000, in thousands. The total is $1,800,000.
+[phone]
+table Employee | Over $1,000,000
+- President | $500,000
+- Football coach | 400,000
+- Investment officer | 300,000
+- Basketball coach | 200,000
+- Provost | 200,000
+- General counsel | __100,000__
+- Dean | __100,000__
+- (total) Taxed at 21% | $1,800,000
+```
 
 </MultipleChoice>
 

@@ -27,6 +27,17 @@ Bear Co., a domestic corporation, plans to elect S status for 2027. All of its s
 
 An S corporation must be a domestic corporation with no more than 100 shareholders, only eligible shareholders, and one class of stock. Eligible shareholders are individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations; partnerships, corporations, and nonresident aliens are not. A C corporation's stake bars the election, however small it is. The resident alien is eligible, the mother and her five descendants count as one shareholder, which leaves Bear Co. at the 100-shareholder limit, and a business purpose allows a fiscal year in place of the usual calendar year.
 
+```drawing
+id: FIG-TCP-00703
+# Any one failed test keeps Bear Co. out
+text: Questions in order. Is every shareholder eligible? (A C corporation never is). If no: No S election. Are there 100 or fewer? (The mother's family counts as one). If no: No S election. Is there one class of stock? If no: No S election. At the end: It can elect S status.
+fork
+- Is every shareholder eligible? ;; A C corporation never is | No > __No S election__
+- Are there 100 or fewer? ;; The mother's family counts as one | No > No S election
+- Is there one class of stock? | No > No S election
+- (end) It can elect S status
+```
+
 </MultipleChoice>
 
 ## The S and C Short Years {/* #the-s-and-c-short-years */}
@@ -90,6 +101,17 @@ Cub Inc., an S corporation, has 100 shares outstanding, all owned by Dana. As pa
 
 Section 351 applies when the transferors of property, counted together, control at least 80% of the corporation immediately after the exchange. Cash counts as property, so Kim and Taylor are both transferors, and together they own 600 of Cub's 700 shares, about 86%. Kim realizes a \$20,000 gain (\$40,000 of stock plus \$10,000 of liability relief, less her \$30,000 basis) but recognizes none of it: she receives no boot, and the liability does not exceed her basis in the equipment. Her basis in the new shares is the equipment's basis less the liability assumed: \$30,000 - \$10,000 = \$20,000. Cub's basis in the equipment is Kim's \$30,000 basis, and the S election changes none of this.
 
+```drawing
+id: FIG-TCP-00706
+# Kim and Taylor count together, and hold 86%
+text: A bar. Cub's 700 shares after the exchange: 300 (Kim, for equipment), 300 (Taylor, for cash) and 100 (Dana). With no gain, Kim's basis is $30,000 less the $10,000 loan: $20,000.
+stack max=700 Cub's 700 shares after the exchange
+- green 300 300 ;; Kim, for equipment
+- green 300 300 ;; Taylor, for cash
+- gray 100 100 ;; Dana
+small With no gain, Kim's basis is $30,000 less the $10,000 loan: $20,000.
+```
+
 </MultipleChoice>
 
 ## Using Debt Basis to Deduct Losses {/* #using-debt-basis-to-deduct-losses */}
@@ -110,6 +132,18 @@ At the start of 2026, Alex, the sole shareholder of Polar Inc., an S corporation
   > This deducts the loss before the distribution, so the loss uses all the stock basis and the whole distribution is gain. Distributions reduce stock basis before losses.
 
 Stock basis is adjusted in order: increases, then distributions, then nondeductible expenses, then losses. With no income items, the \$15,000 distribution comes first. It is tax-free up to Alex's \$10,000 stock basis, and the \$5,000 excess is capital gain; debt basis cannot absorb a distribution. Stock basis is now zero, so the \$12,000 loss reduces debt basis instead, from \$20,000 to \$8,000, and Alex deducts all of it under the basis limitation (before the at-risk and passive limits). He ends the year with zero stock basis and \$8,000 of debt basis.
+
+```drawing
+id: FIG-TCP-00707
+# Only the loss can reach debt basis
+text: Bars to compare. The distribution: $15,000: $10,000 (all of the stock basis) and $5,000 (capital gain). Debt basis: $20,000: $12,000 (the loss, all deducted) and $8,000 (left).
+stack max=20000 The distribution: $15,000
+- gray 10000 $10,000 ;; All of the stock basis
+- green 5000 $5,000 ;; Capital gain
+stack max=20000 Debt basis: $20,000
+- green 12000 $12,000 ;; The loss, all deducted
+- gray 8000 $8,000 ;; Left
+```
 
 </MultipleChoice>
 
@@ -132,6 +166,19 @@ Kim owns all of the stock of Cub Inc., an S corporation. In 2023 she lent Cub \$
 
 Net income restores reduced debt basis before it increases stock basis, and when the loan is repaid during the year, the restoration is effective immediately before the repayment. Cub's \$6,000 of income raises Kim's debt basis from \$10,000 to \$16,000. A partial repayment is gain in proportion: debt basis is \$16,000 / \$40,000 = 40% of the note, so each dollar repaid carries 40 cents of basis and 60 cents of gain. The \$20,000 repayment produces \$20,000 × 60% = \$12,000 of gain, capital gain because the loan is evidenced by a note. Kim's debt basis in the remaining \$20,000 balance is \$8,000, and the interest she receives is ordinary income reported separately.
 
+```drawing
+id: FIG-TCP-00708
+# Basis covers 40% of the note, and 40% of each repayment
+text: Bars to compare. The note: $40,000: $10,000 (debt basis), $6,000 (income) and $24,000 (no basis). The repayment: $20,000: $8,000 (tax-free) and $12,000 (capital gain).
+stack max=40000 The note: $40,000
+- gray 10000 $10,000 ;; Debt basis
+- dark 6000 $6,000 ;; Income
+- (hatch) 24000 $24,000 ;; No basis
+stack max=40000 The repayment: $20,000
+- gray 8000 $8,000 ;; Tax-free
+- green 12000 $12,000 ;; Capital gain
+```
+
 </MultipleChoice>
 
 ## Cash Distributions {/* #cash-distributions */}
@@ -153,6 +200,16 @@ On December 31, 2025, Sam bought all of the stock of Grizzly Inc., an S corporat
 
 AAA is a corporate account, and it stayed with Grizzly when Sam bought the stock, but stock basis is Sam's own: his \$25,000 cost. The year's income comes first, raising AAA to \$55,000 and Sam's basis to \$40,000. The distribution then comes out in layers. The first \$55,000 is from AAA, which is tax-free only to the extent of stock basis: \$40,000 is a return of basis, and the other \$15,000 is capital gain. The next \$10,000 exhausts AE&P and is a dividend. That accounts for all \$65,000, so Sam reports a \$10,000 dividend and a \$15,000 capital gain, and his stock basis ends at zero.
 
+```drawing
+id: FIG-TCP-00709
+# AAA is tax-free only as far as Sam's own basis goes
+text: A bar. Cash to Sam: $65,000: $40,000 (AAA: covered by basis), $15,000 (AAA: capital gain) and $10,000 (E&P: dividend).
+stack max=65000 Cash to Sam: $65,000
+- gray 40000 $40,000 ;; AAA: covered by basis
+- green 15000 $15,000 ;; AAA: capital gain
+- dark 10000 $10,000 ;; E&P: // dividend
+```
+
 </MultipleChoice>
 
 ## What AAA Leaves Out {/* #what-aaa-leaves-out */}
@@ -173,6 +230,27 @@ At the start of 2026, Bear Co., an S corporation, has an AAA of \$30,000 and acc
   > This adds Jordan's \$20,000 contribution. A contribution increases stock basis, but AAA grows only with the corporation's taxable income.
 
 AAA tracks the taxable income the shareholders have been taxed on and not yet taken out. It moves with most of the items that move stock basis, with the differences that matter here: tax-exempt income goes to the other adjustments account, and contributions increase only stock basis. Starting from \$30,000, AAA rises by the \$50,000 of ordinary income and the \$6,000 capital gain to \$86,000, falls by the \$2,000 nondeductible penalty to \$84,000, and falls by the \$40,000 distribution to \$44,000. The distribution comes entirely from AAA, so none of it is a dividend, and the \$15,000 of AE&P is untouched. Jordan's stock basis, by contrast, rises with the tax-exempt interest and the contribution as well.
+
+```drawing
+id: FIG-TCP-00710
+# What goes into AAA, and what comes out
+text: A running total: Start of 2026, $30,000; income and gain, plus $56,000; penalty, minus $2,000; cash to Jordan, minus $40,000; end of 2026, $44,000. Tax-exempt interest and Jordan's own cash never enter it.
+bridge h=360 $
+- (start) Start of 2026 | 30000
+- Income and // gain | +56000
+- Penalty | -2000
+- Cash to // Jordan | -40000
+- (total) End of 2026 | 44000
+small Tax-exempt interest and Jordan's own cash never enter it.
+[phone]
+table | Amount
+- Start of 2026 | $30,000
+- Income and gain | 56,000
+- Penalty | (2,000)
+- Cash to Jordan | (40,000)
+- (total) End of 2026 | $44,000
+small Tax-exempt interest and Jordan's own cash never enter it.
+```
 
 </MultipleChoice>
 
@@ -216,6 +294,24 @@ In 2026, Polar Inc., which has always been an S corporation, liquidates, distrib
 
 In a complete liquidation, Polar recognizes gain and loss as if it sold each asset at FMV (§336): a \$50,000 gain on the land (\$90,000 - \$40,000) and a \$15,000 loss on the securities (\$30,000 - \$45,000), both long-term capital items. The limits on liquidation losses do not apply, because Polar bought the securities for cash and a distribution to its only shareholder is pro rata. The net \$35,000 passes through and raises Alex's stock basis from \$50,000 to \$85,000. Alex then treats the \$120,000 he receives as payment for his stock (§331) and recognizes a \$35,000 capital gain. In total he is taxed on \$70,000, the \$120,000 he received less his original \$50,000 basis, and his bases in the land and the securities are their FMVs.
 
+```drawing
+id: FIG-TCP-00712
+# Polar's assets are sold first, and then Alex's stock
+text: A table. Land, Value: $90,000; Basis: $40,000; Gain: $50,000. Securities, Value: 30,000; Basis: 45,000; Gain: (15,000). Polar's net gain, Gain: $35,000. Alex's stock, Value: $120,000; Basis: $85,000; Gain: $35,000. Alex's $50,000 basis and Polar's $35,000 gain make $85,000.
+table | Value | Basis | Gain
+- Land | $90,000 | $40,000 | $50,000
+- Securities | 30,000 | 45,000 | (15,000)
+- Polar's net gain | | | __$35,000__
+- (total) Alex's stock | $120,000 | $85,000 | __$35,000__
+small Alex's $50,000 basis and Polar's $35,000 gain make $85,000.
+[phone]
+table | Gain
+- Land: $90,000 less $40,000 | $50,000
+- Securities: $30,000 less $45,000 | (15,000)
+- Polar's net gain | __$35,000__
+- (total) Stock: $120,000 less $85,000 | __$35,000__
+```
+
 </MultipleChoice>
 
 ## Liabilities in a Liquidation {/* #liabilities-in-a-liquidation */}
@@ -236,6 +332,17 @@ Grizzly Inc., an S corporation since it was formed, is owned entirely by Sam, wh
   > The building is treated as sold for the \$120,000 mortgage, so Grizzly's gain is \$50,000, and it raises Sam's basis from \$30,000 to \$80,000.
 
 At the corporate level, property distributed in a liquidation is treated as sold at FMV, but if the shareholder takes it subject to a liability, the FMV is treated as no less than the liability (§336(b)). The \$120,000 mortgage exceeds the building's \$100,000 FMV, so Grizzly is treated as selling the building for \$120,000, a gain of \$120,000 - \$70,000 = \$50,000. The gain passes through to Sam and raises his stock basis from \$30,000 to \$80,000. Sam then measures his gain or loss on the stock (§331) against that basis, with the mortgage he takes the building subject to reducing his amount realized.
+
+```drawing
+id: FIG-TCP-00713
+# The mortgage, not the value, sets the sale price
+text: Bars to compare. What the building is worth: $100,000. What Grizzly is treated as selling it for: $120,000: $70,000 (basis) and $50,000 (gain, added to Sam's basis).
+stack max=120000 What the building is worth
+- gray 100000 $100,000
+stack max=120000 What Grizzly is treated as selling it for: $120,000
+- gray 70000 $70,000 ;; Basis
+- green 50000 $50,000 ;; Gain, added to Sam's basis
+```
 
 </MultipleChoice>
 
@@ -278,6 +385,17 @@ Losses in 2025 reduced Kim's stock basis in Cub Inc., her wholly owned S corpora
   > This accepts the draft, which counts the guaranteed bank loan and the note at face. A guarantee creates debt basis only when Kim actually pays on it.
 
 A loss is limited to stock basis plus debt basis. Kim's stock basis is the \$5,000 she contributed in January; a contribution increases stock basis directly. Her debt basis comes only from her direct loan, and it starts 2026 at \$12,000, the balance left after the 2025 losses; no net income has restored it since. The \$40,000 bank loan she guaranteed gives her no basis until she pays on it. The corrected form allows \$5,000 + \$12,000 = \$17,000 of the loss, reduces both bases to zero, and carries the other \$33,000 forward.
+
+```drawing
+id: FIG-TCP-00715
+# The draft's debt basis is mostly money that is not there
+text: A bar. Debt basis in the draft: $70,000: $12,000 (really left), $18,000 (used in 2025) and $40,000 (guaranteed, but not paid). With $5,000 of stock basis, $17,000 of the loss is allowed.
+stack max=70000 Debt basis in the draft: $70,000
+- green 12000 $12,000 ;; Really left
+- (hatch) 18000 $18,000 ;; Used in 2025
+- (hatch) 40000 $40,000 ;; Guaranteed, but not paid
+small With $5,000 of stock basis, $17,000 of the loss is allowed.
+```
 
 </MultipleChoice>
 

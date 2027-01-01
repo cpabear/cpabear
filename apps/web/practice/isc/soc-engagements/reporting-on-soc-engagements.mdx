@@ -107,6 +107,21 @@ Honeycomb & Hollow LLP's report on Polar Inc.'s SOC 2® Type 2 examination for Y
 
 Two kinds of paragraphs can be added to a service auditor's report without modifying the opinion. An emphasis-of-matter paragraph draws users' attention to a matter that is appropriately presented or disclosed in the description or the assertion and that the service auditor judges fundamental to users' understanding. An other-matter paragraph points to something that is not in the description or the assertion but is relevant to users' understanding of the engagement, the service auditor's responsibilities, or the report. Neither can fix a description that omits or misstates what the criteria require: that is a misstatement, and the remedy is a qualified or adverse opinion, with the reasons described in a paragraph before the opinion.
 
+```drawing
+id: FIG-ISC-00686
+# Where the matter stands decides which paragraph fits
+text: A table. Emphasis-of-matter, In the description?: Yes, already disclosed; The opinion: Unmodified. Other-matter, In the description?: No, and it need not be; The opinion: Unmodified. Omission or misstatement, In the description?: No, but it should be; The opinion: Modified.
+table The matter | In the description? | The opinion
+- Emphasis-of-matter | Yes, already disclosed | Unmodified
+- __Other-matter__ | No, and it need not be | Unmodified
+- Omission or misstatement | No, but it should be | Modified
+[phone]
+table | Described? | Opinion
+- Emphasis | Yes | Unmodified
+- __Other matter__ | Need not be | Unmodified
+- Omission | Should be | Modified
+```
+
 </MultipleChoice>
 
 ## What Each Entry Contains {/* #what-each-entry-contains */}
@@ -127,6 +142,17 @@ Polar Inc.'s description states that the change manager approves each change bef
   > The Trust Services criterion that the control addresses goes in the criterion column.
 
 Each entry in the description of tests of controls and results has four parts: the criterion (here CC8.1), the control as stated in the description (the change manager's approval before deployment), the test performed, and the results. The test performed column describes what the service auditor did, including the nature of the test (inquiry, observation, inspection, or reperformance) and the sample tested, such as 25 of the 410 changes. The results column then reads "No exceptions noted" or gives a factual description of each exception.
+
+```drawing
+id: FIG-ISC-00687
+# One line of Polar's report, column by column
+text: A table. Criterion: CC8.1. Control: The change manager approves each change. Test performed: Inspected approvals for 25 changes. Results: No exceptions noted.
+table Column | What it says
+- Criterion | CC8.1
+- Control | The change manager approves each change
+- __Test performed__ | Inspected approvals for 25 changes
+- Results | No exceptions noted
+```
 
 </MultipleChoice>
 
@@ -149,6 +175,17 @@ Kodiak Corp.'s control requires access to be removed within 24 hours of terminat
 
 When a test finds exceptions, the results state how many items were tested and the number and nature of the deviations: here, for 3 of the 40 terminations sampled, access was removed 2 to 4 days after termination. The service auditor also investigates the cause of each deviation, for example by checking whether all three really fell during the April upgrade, and considers its effect on whether CC6.2 was met, taking into account other controls that address the same criterion. That evaluation decides whether the opinion is modified; the deviations alone do not. Management's explanation and any response are management's statements and, if included in the report, usually go in a separate section of other information.
 
+```drawing
+id: FIG-ISC-00688
+# A deviation does not decide the opinion by itself
+text: A timeline. 3 of 40 late: Goes in the results. Find the cause: Was it the April upgrade? Weigh other controls: For the same criterion. Was CC6.2 met?: This decides the opinion.
+timeline 0..3
+- 0 w=380 3 of 40 late ;; Goes in the results
+- 1 w=380 __Find the cause__ ;; Was it the April upgrade?
+- 2 w=380 Weigh other controls ;; For the same criterion
+- 3 w=380 Was CC6.2 met? ;; This decides // the opinion
+```
+
 </MultipleChoice>
 
 ## SOC 1® Report {/* #soc-1-report */}
@@ -170,6 +207,19 @@ Honeycomb & Hollow LLP is issuing its report on Bear Co.'s SOC 1® Type 2 examin
 
 A SOC 1® report restricts its use to management of the service organization, user entities of the system during some or all of the period (or as of the date, in a Type 1 report), and the auditors who audit those user entities' financial statements. These parties understand the system well enough to consider the report, with information about the user entities' own controls, in assessing the risks of material misstatement. An employer that used Bear Co.'s system until March, Year 2, was a user entity for part of the period, so its auditor is a specified party. An employer that signed on after the period, a software vendor, and a lender are not; business partners and prospective user entities appear only among a SOC 2® report's specified parties.
 
+```drawing
+id: FIG-ISC-00689
+# A client for part of the year still counts
+text: A time line of the year ended September 30, Year 2. Any user entity during the period is a specified party, and so is its auditor, which includes the employer that left in March. A client that signs on in November, after the period, is not.
+timeline 0..14
+- 0 w=340 October 1, Year 1
+- 5.5 w=340 __March__ ;; This employer leaves
+- 11.5 w=340 September 30, Year 2
+- 14 w=340 November ;; A new client signs
+- span green 0..11.5 Users at any time in here, and their auditors
+- span gray 11.5..14 Too late
+```
+
 </MultipleChoice>
 
 ## SOC 2® Report {/* #soc-2-report */}
@@ -190,6 +240,19 @@ In April, Year 2, Polar Inc.'s cloud platform was offline for 14 hours, a signif
   > An emphasis paragraph can only point to a matter already appropriately disclosed in the description or the assertion. It cannot take the place of the disclosure.
 
 A SOC 2® report's description of the system (Section III) covers the services, the principal service commitments and system requirements, the system components, relevant system incidents, the criteria and related controls, CUECs, subservice organizations and CSOCs, and, in a Type 2 report, significant changes. A 14-hour outage that breaks a 99.95% uptime commitment is a significant failure to meet a commitment, a system incident the description must disclose, and the opinion on the description covers whether it does. Section V holds management's additional information, such as responses to exceptions or plans, which the opinion does not cover, so it cannot stand in for the description. If management refused to disclose the incident in the description, the opinion on the description would be modified.
+
+```drawing
+id: FIG-ISC-00690
+# A missed commitment belongs where the opinion reaches
+text: Section III, the description: The opinion covers it: The 99.95% commitment; The 14-hour outage. Section V, other information: The opinion does not: Responses to exceptions; Plans for the future.
+buckets
+- Section III, the description ;; The opinion covers it
+  - The 99.95% commitment
+  - __The 14-hour outage__
+- Section V, other information ;; The opinion does not
+  - Responses to exceptions
+  - Plans for the future
+```
 
 </MultipleChoice>
 

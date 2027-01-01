@@ -27,6 +27,20 @@ Kim and Pat each contribute \$30,000 of cash for half of a new business, which b
 
 Both kinds of pass-through limit an owner's losses to her basis, but they count entity debt differently. In the S corporation, Kim's stock basis is her \$30,000 contribution, and her \$10,000 direct loan gives her debt basis. The bank loan adds nothing, because she did not lend that money herself. She deducts \$40,000, and the other \$30,000 is suspended until she has more basis. In the LLC, Kim's outside basis includes her share of every liability of the business: half of the \$100,000 bank loan, which no one guaranteed and which is therefore shared like profits, or \$50,000, and all of the \$10,000 she lent, since she bears its risk of loss. Her \$90,000 of outside basis covers the whole \$70,000 loss.
 
+```drawing
+id: FIG-TCP-00752
+# Only the LLC lets Kim count the bank's loan
+text: Bars to compare. Basis in an S corporation: $40,000: $30,000 (cash) and $10,000 (Kim's loan). Basis in an LLC: $90,000: $30,000 (cash), $10,000 (Kim's loan) and $50,000 (half of the bank's loan). Kim's share of the loss is $70,000.
+stack max=90000 Basis in an S corporation: $40,000
+- gray 30000 $30,000 ;; Cash
+- green 10000 $10,000 ;; Kim's loan
+stack max=90000 Basis in an LLC: $90,000
+- gray 30000 $30,000 ;; Cash
+- green 10000 $10,000 ;; Kim's loan
+- dark 50000 $50,000 ;; Half of the bank's loan
+small Kim's share of the loss is $70,000.
+```
+
 </MultipleChoice>
 
 ## The Annual Tax Comparison {/* #the-annual-tax-comparison */}
@@ -68,6 +82,17 @@ In 2026, Polar Inc., an S corporation, pays its sole shareholder, Dana, who work
   > This treats all \$160,000 of distributions as wages. The IRS recharacterizes only enough to bring Dana's pay up to a reasonable salary, and the rest stays a distribution.
 
 An owner who works for an S corporation must be paid a reasonable salary for her work, and the salary bears payroll tax of 7.65% withheld from the employee and another 7.65% paid by the corporation. If the corporation pays too little salary and distributes the profit instead, the IRS can treat the distributions as wages. Here it treats \$70,000 - \$20,000 = \$50,000 of the distributions as wages, which adds 15.3% × \$50,000 = \$7,650 of payroll tax. The other \$110,000 of distributions still passes through to Dana free of payroll tax.
+
+```drawing
+id: FIG-TCP-00754
+# The IRS moves $50,000 from one pile to the other
+text: A bar. Paid to Dana: $180,000: $20,000 (salary), $50,000 (treated as wages) and $110,000 (still distributions). 15.3% of $50,000 is $7,650.
+stack max=180000 Paid to Dana: $180,000
+- gray 20000 $20,000 ;; Salary
+- green 50000 $50,000 ;; Treated as wages
+- (hatch) 110000 $110,000 ;; Still distributions
+small 15.3% of $50,000 is $7,650.
+```
 
 </MultipleChoice>
 
@@ -153,6 +178,16 @@ Riley and Pat form Grizzly Inc. Riley transfers \$160,000 of cash for 80 shares 
 
 Riley and Pat together own all of Grizzly's stock immediately after the exchange, so §351 applies to both of them. Pat realizes \$50,000 - \$44,000 = \$6,000 of gain and receives \$10,000 of cash boot, so she recognizes the smaller amount, \$6,000. Her stock basis is \$44,000 - \$10,000 of boot + \$6,000 of gain = \$40,000, which equals the stock's value because all of her gain was recognized. Grizzly's basis in the equipment is \$44,000 + \$6,000 = \$50,000. The equipment's original \$70,000 cost does not enter the computation.
 
+```drawing
+id: FIG-TCP-00758
+# Pat is taxed on no more than the gain
+text: A bar. The cash Pat receives: $10,000: $6,000 (taxed: all of the gain) and $4,000 (lowers basis). The equipment's $44,000 basis, less $4,000, is the stock's $40,000.
+stack max=10000 The cash Pat receives: $10,000
+- green 6000 $6,000 ;; Taxed: all of the gain
+- gray 4000 $4,000 ;; Lowers basis
+small The equipment's $44,000 basis, less $4,000, is the stock's $40,000.
+```
+
 </MultipleChoice>
 
 ## Transfers to an Existing Corporation {/* #transfers-to-an-existing-corporation */}
@@ -194,6 +229,23 @@ Bruin Partners has \$400,000 of liabilities. Alex joins it for a 25% interest, c
   > This applies the corporate rule of §357(c), comparing the whole \$150,000 mortgage with Alex's basis. A partner keeps a share of partnership debt, so only his net relief counts.
 
 A §721 contribution has no control test, so joining an existing partnership for 25% is tax-free unless Alex's net liability relief exceeds the basis of what he contributes. Bruin's assumption of the \$150,000 mortgage is treated as a distribution of cash to Alex, and the increase in his share of partnership liabilities as a contribution of cash by him. After the contribution, Bruin owes \$400,000 + \$150,000 = \$550,000, and Alex's 25% share is \$137,500. His net relief is \$150,000 - \$137,500 = \$12,500, less than his \$50,000 basis in the land, so he recognizes no gain. His outside basis is \$50,000 - \$150,000 + \$137,500 = \$37,500, and Bruin takes a carryover \$50,000 basis in the land.
+
+```drawing
+id: FIG-TCP-00760
+# Alex's share of all the debts nearly covers the mortgage
+text: A running total: Land's basis, $50,000; 25% of $550,000, plus $137,500; Alex's mortgage, minus $150,000; outside basis, $37,500.
+bridge h=360 $
+- (start) Land's // basis | 50000
+- 25% of // $550,000 | +137500
+- Alex's // mortgage | -150000
+- (total) Outside // basis | 37500
+[phone]
+table | Amount
+- Land's basis | $50,000
+- 25% of $550,000 | 137,500
+- Alex's mortgage | (150,000)
+- (total) Outside basis | $37,500
+```
 
 </MultipleChoice>
 
@@ -300,6 +352,17 @@ Brown Bear Inc., a calendar-year C corporation, elected S status effective Janua
 
 Brown Bear's recognition period began on January 1, 2023, its first day as an S corporation, and runs through December 31, 2027, so the 2026 liquidation falls within it. Distributing the land produces \$250,000 - \$100,000 = \$150,000 of gain. Gain is recognized built-in gain to the extent of the asset's built-in gain at conversion, \$300,000 - \$100,000 = \$200,000, so all \$150,000 is taxed; the land's \$50,000 decline in value since the conversion simply leaves less to tax. The machinery was not held at conversion, so its \$60,000 gain passes through to Taylor free of the tax. Taxable income does not limit the tax, which is 21% × \$150,000 = \$31,500, and it passes through to Taylor as a loss.
 
+```drawing
+id: FIG-TCP-00765
+# The tax reaches only what was there at conversion
+text: Bars to compare. The land's gain at conversion: $200,000: $150,000 (still there in 2026: taxed) and $50,000 (lost since then). The machinery's gain: $60,000: $60,000 (bought in 2024: not taxed).
+stack max=200000 The land's gain at conversion: $200,000
+- green 150000 $150,000 ;; Still there in 2026: taxed
+- (hatch) 50000 $50,000 ;; Lost since then
+stack max=200000 The machinery's gain: $60,000
+- gray 60000 $60,000 ;; Bought in 2024: not taxed
+```
+
 </MultipleChoice>
 
 ## Partnership {/* #partnership */}
@@ -342,6 +405,17 @@ Kim and Dana each own half of a business with no liabilities, funded only with t
 
 In any corporate liquidation, S or C, the corporation recognizes gain on the property it distributes, and the shareholder takes the property at its FMV, \$260,000. Kim's half of the S corporation's \$380,000 gain, \$190,000, passes through and raises her stock basis to \$280,000, and receiving \$300,000 of cash and land gives her a further \$20,000 of capital gain. A partnership recognizes no gain on the distribution, and Kim's \$40,000 of cash is less than her \$90,000 outside basis, so she recognizes none either; her basis drops to \$50,000, which becomes her basis in the land. Either way, Kim's appreciation is \$210,000: the S corporation taxes it now and gives her a full basis, while the partnership defers it in the land's \$50,000 basis.
 
+```drawing
+id: FIG-TCP-00767
+# A full basis now, or a low basis and a gain later
+text: Bars to compare. From an S corporation: $260,000 (Kim's basis). From a partnership: $50,000 (Kim's basis) and $210,000 (gain still to be taxed).
+stack max=260000 From an S corporation
+- green 260000 $260,000 ;; Kim's basis
+stack max=260000 From a partnership
+- green 50000 $50,000 ;; Kim's basis
+- (hatch) 210000 $210,000 ;; Gain still to be taxed
+```
+
 </MultipleChoice>
 
 ## Liabilities in a Liquidation {/* #liabilities-in-a-liquidation */}
@@ -362,6 +436,27 @@ Panda Industries, a C corporation, adopts a plan of complete liquidation. After 
   > This ignores the mortgage. A liability the shareholder takes property subject to reduces the amount realized under §331.
 
 A liquidating shareholder's amount realized under §331 is the cash plus the FMV of the property received, less the liabilities the shareholder assumes or takes the property subject to: \$50,000 + \$400,000 - \$150,000 = \$300,000. Sam's capital gain is \$300,000 - \$120,000 = \$180,000. His basis in the building is its \$400,000 FMV, as for any property received in a liquidation taxed under §331. On its side, Panda recognizes \$400,000 - \$180,000 = \$220,000 of gain on the building; its value exceeds the mortgage, so §336(b) does not change the result.
+
+```drawing
+id: FIG-TCP-00768
+# Sam's gain counts the building less its mortgage
+text: A running total: Cash, $50,000; building, plus $400,000; mortgage, minus $150,000; stock's basis, minus $120,000; gain, $180,000. The building's basis is its full $400,000 value.
+bridge h=360 $
+- (start) Cash | 50000
+- Building | +400000
+- Mortgage | -150000
+- Stock's // basis | -120000
+- (total) Gain | 180000
+small The building's basis is its full $400,000 value.
+[phone]
+table | Amount
+- Cash | $50,000
+- Building | 400,000
+- Mortgage | (150,000)
+- Stock's basis | (120,000)
+- (total) Gain | $180,000
+small The building's basis is its full $400,000 value.
+```
 
 </MultipleChoice>
 
@@ -425,5 +520,16 @@ Spirit Bear Inc., which has always been an S corporation, has no liabilities and
   > This treats the whole asset-sale gain as ordinary. Only the equipment's gain, up to the depreciation taken on it, is recapture; the \$500,000 gain on the investment land is capital gain.
 
 Spirit Bear has always been an S corporation, so an asset sale is taxed once, to Riley, with no built-in gains tax. Selling the equipment for \$450,000 produces \$300,000 of gain, all §1245 recapture because \$450,000 of depreciation was taken on it, and selling the land produces \$500,000 of capital gain. Both pass through with their character and raise Riley's stock basis to \$1,200,000, so the \$1,200,000 distributed in liquidation produces no further gain. A sale of the stock produces \$1,200,000 - \$400,000 = \$800,000, all capital gain. The total gain is \$800,000 either way, but the asset sale turns \$300,000 of it into ordinary income, a reason the owner of an S corporation may prefer to sell the stock even though a buyer prefers assets.
+
+```drawing
+id: FIG-TCP-00771
+# The same $800,000, but of two kinds
+text: Bars to compare. If Spirit Bear sells its assets: $500,000 (capital gain) and $300,000 (ordinary income). If Riley sells the stock: $800,000 (capital gain).
+stack max=800000 If Spirit Bear sells its assets
+- gray 500000 $500,000 ;; Capital gain
+- green 300000 $300,000 ;; Ordinary income
+stack max=800000 If Riley sells the stock
+- gray 800000 $800,000 ;; Capital gain
+```
 
 </MultipleChoice>

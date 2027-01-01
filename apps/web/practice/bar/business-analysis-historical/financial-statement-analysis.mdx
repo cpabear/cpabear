@@ -63,6 +63,17 @@ Grizzly's revenue for Year 1 was \$2,000,000. By what percentage did Grizzly's r
 
 A trend index states each year's amount as a percentage of the base year, so a change between two later years is measured in points of the base year, not as a percentage of the prior year. Revenue grew (117.0 - 90.0) ÷ 90.0 = 30.0% from Year 2 to Year 3. In dollars, revenue was \$2,000,000 × 0.90 = \$1,800,000 in Year 2 and \$2,000,000 × 1.17 = \$2,340,000 in Year 3, and \$540,000 ÷ \$1,800,000 = 30.0%. Cost of goods sold, with an index of 126.0, has grown faster than revenue since Year 1, which an analyst would want to explain.
 
+```drawing
+id: FIG-BAR-00597
+# A rise of 27 points from 90 is 30%
+text: Columns. Year 1: 100. Year 2: 90. Year 3, up 27 points: 117. Revenue, with Year 1 as 100.
+columns h=360
+- gray Year 1 | 100.0
+- gray Year 2 | 90.0
+- green Year 3, // up 27 points | 117.0
+small Revenue, with Year 1 as 100
+```
+
 </MultipleChoice>
 
 ## Vertical Analysis (Common-Size Statements) {/* #vertical-analysis-common-size-statements */}
@@ -122,6 +133,18 @@ Which of the following most likely explains why Panda's current ratio is above t
 
 The two ratios share a denominator, current liabilities, and differ only in which assets count. Panda's current assets are 2.6 times its current liabilities, but its quick assets (cash, short-term investments, and net receivables) are only 0.6 times. The other 2.0, about 77% of current assets (2.0 ÷ 2.6), is inventory and prepaid items. If that inventory moves slowly, the current ratio overstates Panda's liquidity, which is why an analyst looks at the composition of current assets, and next at inventory turnover.
 
+```drawing
+id: FIG-BAR-00599
+# Most of Panda's current assets are slow to become cash
+text: Bars to compare. Panda, for each $1.00 due: $0.60 (quick assets) and $2.00 (inventory and prepaid items). The industry, for each $1.00 due: $1.10 (quick assets) and $0.80 (the rest).
+stack max=2.6 Panda, for each $1.00 due
+- green 0.6 $0.60 ;; Quick assets
+- gray 2 $2.00 ;; Inventory and prepaid items
+stack max=2.6 The industry, for each $1.00 due
+- green 1.1 $1.10 ;; Quick assets
+- gray 0.8 $0.80 ;; The rest
+```
+
 </MultipleChoice>
 
 ## Profitability Ratios {/* #profitability-ratios */}
@@ -153,6 +176,16 @@ Cub's income tax rate is 25%. What was Cub's operating margin for Year 2?
 
 Operating margin is operating income divided by net revenue. Operating income is revenue less cost of goods sold and operating expenses, \$400,000, measured before interest and taxes, so the margin is 16.0%. Further down the income statement, earnings before taxes are \$350,000 and net income is \$350,000 × (1 - 25%) = \$262,500, a net profit margin of 10.5%. Side by side, the margins show where each dollar of revenue goes: 60% to cost of goods sold, 24% to operating expenses, and the rest to lenders, taxes, and the owners.
 
+```drawing
+id: FIG-BAR-00600
+# Operating margin stops before interest and taxes
+text: A bar. Where $2,500,000 of revenue went: $1,500,000, or 60% (cost of goods sold), $600,000, or 24% (operating expenses) and $400,000, or 16% (operating income).
+stack max=2500000 Where $2,500,000 of revenue went
+- gray 1500000 $1,500,000, or 60% ;; Cost of goods sold
+- dark 600000 $600,000, or 24% ;; Operating expenses
+- green 400000 $400,000, or 16% ;; Operating income
+```
+
 </MultipleChoice>
 
 ## Solvency Ratios {/* #solvency-ratios */}
@@ -173,6 +206,18 @@ At December 31, Year 2, Bear Co. reported total assets of \$2,000,000 and a debt
   > This is total assets divided by equity, the equity multiplier (1 + 0.25). Debt-to-assets puts liabilities, not assets, in the numerator.
 
 Assets equal liabilities plus equity. With liabilities equal to 0.25 of equity, total assets are 1.25 times equity, so equity is \$2,000,000 ÷ 1.25 = \$1,600,000 and liabilities are \$400,000. Debt-to-assets is \$400,000 ÷ \$2,000,000 = 0.20, or in one step, 0.25 ÷ 1.25. Creditors finance 20% of Bear's assets and owners 80%. Times interest earned (\$240,000 ÷ \$30,000 = 8.0x) is a separate solvency measure and is not needed here.
+
+```drawing
+id: FIG-BAR-00601
+# Four parts of equity and one of debt make five of assets
+text: Bear Co.'s total assets of $2,000,000 as five equal parts of $400,000. Equity is four of them, $1,600,000, and debt is one, so debt is 0.25 of equity and 0.20 of assets.
+stack max=2000000 Total assets: $2,000,000
+- gray 400000 Equity ;; Four parts of $400,000
+- gray 400000
+- gray 400000
+- gray 400000
+- green 400000 Debt ;; $400,000
+```
 
 </MultipleChoice>
 
@@ -216,6 +261,21 @@ Grizzly Inc. uses LIFO. For Year 2 it reported net sales of \$4,200,000 and cost
 
 To restate a LIFO company on a FIFO basis, add the LIFO reserve to each inventory balance and subtract the year's increase in the reserve from cost of goods sold. FIFO inventory is \$350,000 + \$150,000 = \$500,000 at the start of the year and \$450,000 + \$250,000 = \$700,000 at the end, an average of \$600,000. FIFO cost of goods sold is \$3,100,000 - (\$250,000 - \$150,000) = \$3,000,000. Turnover on a FIFO basis is \$3,000,000 ÷ \$600,000 = 5.00, against 7.75 as reported. Net sales are not needed.
 
+```drawing
+id: FIG-BAR-00603
+# FIFO lowers the cost and raises the inventory
+text: A table. Cost of goods sold, As reported: $3,100,000; On a FIFO basis: $3,000,000. Average inventory, As reported: 400,000; On a FIFO basis: 600,000. Inventory turnover, As reported: 7.75; On a FIFO basis: 5.00.
+table Year 2 | As reported | On a FIFO basis
+- Cost of goods sold | $3,100,000 | __$3,000,000__
+- Average inventory | 400,000 | __600,000__
+- (total) Inventory turnover | 7.75 | 5.00
+[phone]
+table In thousands | LIFO | FIFO
+- Cost of goods sold | $3,100 | __$3,000__
+- Average inventory | 400 | __600__
+- (total) Turnover | 7.75 | 5.00
+```
+
 </MultipleChoice>
 
 ## Five-Component DuPont Model {/* #five-component-dupont-model */}
@@ -237,6 +297,25 @@ Panda Industries' analyst decomposed its Year 2 return on equity with the five-c
 
 The five-component model multiplies the tax burden, interest burden, operating margin, asset turnover, and financial leverage. Because average liabilities equal average equity, average assets are twice average equity, so financial leverage is 2.0. The first three components give the net profit margin, 0.75 × 0.80 × 12% = 7.2%; times asset turnover of 1.25, return on assets is 9.0%; times leverage of 2.0, ROE is 18.0%. Revenue growth does not enter the model. A tax burden of 0.75 means Panda keeps 75% of its pretax earnings, and an interest burden of 0.80 means 80% of its operating income is left after interest.
 
+```drawing
+id: FIG-BAR-00604
+# Leverage of 2.0 turns a 9.0% return into 18.0%
+text: Columns. Operating margin: 12%. After interest, × 0.80: 9.6%. After taxes, × 0.75: 7.2%. On assets, × 1.25: 9%. On equity, × 2.0: 18%.
+columns h=360
+- gray Operating // margin | 12.0%
+- gray After interest, // × 0.80 | 9.6%
+- gray After taxes, // × 0.75 | 7.2%
+- gray On assets, // × 1.25 | 9.0%
+- green On equity, // × 2.0 | 18.0%
+[phone]
+table | Times | Leaves
+- Operating margin | | 12.0%
+- Interest burden | 0.80 | 9.6%
+- Tax burden | 0.75 | 7.2%
+- Asset turnover | 1.25 | 9.0%
+- (total) Leverage | 2.0 | 18.0%
+```
+
 </MultipleChoice>
 
 ## Return on Investment and Residual Income {/* #return-on-investment-and-residual-income */}
@@ -257,6 +336,17 @@ Cub Entertainment's Parks division earns operating income of \$900,000 on averag
   > ROI falls from 18.0% to 17.3% (\$1,040,000 ÷ \$6,000,000), and residual income rises from \$400,000 to \$440,000, because the project earns more than the 10% minimum.
 
 ROI is operating income divided by average operating assets: \$900,000 ÷ \$5,000,000 = 18.0% now, and \$1,040,000 ÷ \$6,000,000 = 17.3% with the project. Residual income is operating income minus the minimum return: \$900,000 - (10% × \$5,000,000) = \$400,000 now, and \$1,040,000 - (10% × \$6,000,000) = \$440,000 with the project. A project that earns more than the minimum return raises residual income even when it earns less than the division's current ROI, and so lowers ROI. A manager judged on ROI alone might turn down a project that earns more than Cub requires.
+
+```drawing
+id: FIG-BAR-00605
+# Better than Cub requires, but below the division's average
+text: A timeline. 10%: Required return. 14%: The project. 18%: The division now. So residual income rises $40,000, while return on investment falls to 17.3%.
+timeline 8..20
+- 10 10% ;; Required return
+- 14 ^ __14%__ ;; The project
+- 18 18% ;; The division now
+small So residual income rises $40,000, while return on investment falls to 17.3%.
+```
 
 </MultipleChoice>
 
@@ -308,6 +398,21 @@ Kodiak Partners has current assets of \$300,000, of which \$180,000 is cash, sho
 
 Trace the sale through each ratio. Accounts receivable increase \$60,000 and inventory decreases \$40,000, so current assets rise by the \$20,000 gross profit, from \$300,000 to \$320,000, and the current ratio rises from 1.50 to 1.60. Quick assets exclude inventory, so they rise by the full \$60,000, from \$180,000 to \$240,000, and the quick ratio rises from 0.90 to 1.20. Current liabilities do not change, because the sale was on account and taxes are ignored.
 
+```drawing
+id: FIG-BAR-00607
+# $40,000 of inventory becomes a $60,000 receivable
+text: Kodiak Partners' current assets against $200,000 of current liabilities. Before the sale, $180,000 of quick assets and $120,000 of inventory and other items, a quick ratio of 0.90. After it, $240,000 of quick assets and $80,000 of the rest, a quick ratio of 1.20.
+stack max=320000 Before: 0.90
+- green 180000 $180,000 ;; Quick assets
+- gray 120000 $120,000 ;; Inventory and other
+- (mark) 200000 $200,000 due
+stack max=320000 After: 1.20
+- green 240000 $240,000 ;; Quick assets
+- gray 80000 $80,000 ;; Other
+- (mark) 200000
+small Each figure is the quick assets ÷ the $200,000 due.
+```
+
 </MultipleChoice>
 
 ## Events Reported Only in the Notes {/* #events-reported-only-in-the-notes */}
@@ -335,6 +440,20 @@ Dr. Loss from Litigation[lo] 100,000
 ```
 
 The loss closes to retained earnings, so liabilities become \$700,000 and equity \$300,000, a debt-to-equity ratio of 2.33. The second lawsuit appears only in the notes. An analyst who reads them sees that the ratio would rise to 5.67 if that loss occurred too, a risk the balance sheet alone does not show.
+
+```drawing
+id: FIG-BAR-00608
+# Only the probable loss reaches the balance sheet
+text: Before the lawsuits, Grizzly Inc. has $600,000 of liabilities and $400,000 of equity, a ratio of 1.50. With the $100,000 loss from the first lawsuit recorded, liabilities are $700,000 and equity is $300,000, a ratio of 2.33.
+stack max=1000000 Before the lawsuits: 1.50
+- dark 600000 $600,000 ;; Liabilities
+- gray 400000 $400,000 ;; Equity
+stack max=1000000 With the first lawsuit recorded: 2.33
+- dark 600000 $600,000
+- green 100000 $100,000 ;; First loss
+- gray 300000 $300,000 ;; Equity
+small The second loss, $150,000, is only reasonably possible, so it stays in the notes.
+```
 
 </MultipleChoice>
 

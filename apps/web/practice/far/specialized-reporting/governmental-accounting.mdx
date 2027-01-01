@@ -37,6 +37,20 @@ What amount should Bear City report as total assets in its General Fund balance 
 
 The General Fund, like every governmental fund, uses the current financial resources measurement focus and the modified accrual basis. Its balance sheet reports current financial assets and the liabilities they will be used to pay. Total assets are \$420,000 + \$180,000 = \$600,000. The vehicles were a capital outlay expenditure when they were bought, and the bonds are not a liability of the fund, which reports only the \$150,000 of vouchers payable. The government-wide statements report both the vehicles, net of depreciation, and the bonds.
 
+```drawing
+id: FIG-FAR-01553
+# The General Fund sees only what it can soon spend or pay
+text: On its balance sheet: Cash: $420,000; Taxes receivable: $180,000; Vouchers payable: $150,000. Only government-wide: Vehicles, less depreciation: $240,000; Bonds: $2,000,000.
+buckets
+- On its balance sheet
+  - Cash: $420,000
+  - Taxes receivable: $180,000
+  - Vouchers payable: $150,000
+- Only government-wide
+  - Vehicles, less depreciation: $240,000
+  - Bonds: $2,000,000
+```
+
 </MultipleChoice>
 
 ## Modified Accrual in Practice {/* #modified-accrual-in-practice */}
@@ -70,6 +84,20 @@ Dr. Deferred inflows of resources[di] 200,000
     Cr. Property tax revenue[r] 200,000
 ```
 
+```drawing
+id: FIG-FAR-01554
+# April's old taxes count, and the late new ones wait
+text: A timeline. April: $200,000 from Year 1. Day 60: $8,700,000 of the new levy. Later: $180,000 more. A period: Revenue of Year 2: $8,900,000. A period: Deferred inflow.
+timeline 0..18 pad=0
+- year gray 0..12 Year 2
+- year gray 12..18 Year 3
+- 4 ^ w=380 April ;; $200,000 from Year 1
+- 14 w=420 Day 60 ;; $8,700,000 of // the new levy
+- 17 ^ w=300 Later ;; $180,000 more
+- span green 0..14 Revenue of Year 2: $8,900,000
+- span gray 14..18 Deferred inflow
+```
+
 </MultipleChoice>
 
 ## Property Taxes Collected in Advance {/* #property-taxes-collected-in-advance */}
@@ -91,6 +119,21 @@ At its fiscal year-end, December 31, Year 1, Bear City expected to collect \$140
 
 Two different deferred inflows arise here. Taxes collected before the year for which they are levied are a deferred inflow in both views: the \$90,000 of Year 2 taxes paid in Year 1. Taxes from the current levy that are not available, because they will be collected more than 60 days after year-end, are a deferred inflow only in the governmental funds, which use modified accrual: the \$140,000. So the General Fund reports \$140,000 + \$90,000 = \$230,000, and governmental activities report \$90,000. The \$60,000 expected to be uncollectible goes to an allowance for uncollectible taxes and is neither revenue nor a deferred inflow.
 
+```drawing
+id: FIG-FAR-01555
+# Early taxes wait in both views, late ones in only one
+text: A table. Year 2 taxes, paid early, General Fund: $90,000; Government-wide: $90,000. Year 1 taxes, paid after 60 days, General Fund: 140,000; Government-wide: None: already revenue. December 31, General Fund: $230,000; Government-wide: $90,000.
+table Deferred inflows | General Fund | Government-wide
+- Year 2 taxes, paid early | $90,000 | $90,000
+- Year 1 taxes, paid after 60 days | 140,000 | None: already revenue
+- (total) December 31 | $230,000 | $90,000
+[phone]
+table | General Fund | Government-wide
+- Paid early | $90,000 | $90,000
+- Paid after 60 days | 140,000 | None
+- (total) Deferred | $230,000 | $90,000
+```
+
 </MultipleChoice>
 
 ## Liabilities That Are Not Yet Due {/* #liabilities-that-are-not-yet-due */}
@@ -111,6 +154,16 @@ At December 31, Year 1, Grizzly County owed \$500,000 for unused vacation leave 
   > This is the whole obligation, the liability governmental activities report on the accrual basis. A governmental fund reports only the part that has matured.
 
 A governmental fund reports a liability, and the expenditure that goes with it, only to the extent the liability will be paid from the fund's current financial resources, which normally means it has matured. For compensated absences, the matured part is the leave owed to employees who left by year-end and not yet paid: \$35,000. The other \$465,000, including the \$120,000 expected to be used in Year 2, waits for the years it comes due. The government-wide statements, on the accrual basis, report the whole \$500,000 as a liability of governmental activities.
+
+```drawing
+id: FIG-FAR-01556
+# Only the leave of those who have retired is due
+text: A bar. All of the unused leave: $500,000: $345,000 (used later), $120,000 (used in Year 2) and $35,000 (retired).
+stack max=500000 All of the unused leave: $500,000
+- gray 345000 $345,000 ;; Used later
+- dark 120000 $120,000 ;; Used in Year 2
+- green 35000 $35,000 ;; Retired
+```
 
 </MultipleChoice>
 
@@ -183,6 +236,17 @@ Bear City built a convention center with general obligation bonds and rents its 
 
 An activity that charges external users for goods or services must be reported in an enterprise fund if any one of three criteria is met: it is financed with debt secured solely by a pledge of the net revenues from its fees and charges; laws or regulations require its costs, including capital costs, to be recovered through fees; or its pricing policies set fees to recover its costs, including capital costs. The bonds fail the first test, because they are also backed by the city's full faith and credit, and no law imposes the second. The council's pricing policy meets the third, so the center must be reported in an enterprise fund.
 
+```drawing
+id: FIG-FAR-01557
+# One yes is enough for an enterprise fund
+text: Questions in order. Is its debt backed only by its own fees? If yes: Enterprise fund. Does a law make fees cover its costs? If yes: Enterprise fund. Are prices set to cover its costs? If no: The city may choose. At the end: Enterprise fund.
+fork
+- Is its debt backed only by its own fees? | Yes > Enterprise fund
+- Does a law make fees cover its costs? | Yes > Enterprise fund
+- Are prices set to cover its costs? | No > The city may choose
+- (end) Enterprise fund
+```
+
 </MultipleChoice>
 
 ## Fiduciary Funds (CIPPOE) {/* #fiduciary-funds-cippoe */}
@@ -204,6 +268,18 @@ Under state law, Grizzly County holds unclaimed property for its owners in an ir
 
 Two questions sort out the fund: whose resources are they, and are they held in a qualifying trust? Unclaimed property belongs to its owners, so holding it is a fiduciary activity, and the irrevocable trust protected from creditors makes it a trust fund. A private-purpose trust fund reports trust arrangements whose principal and income benefit individuals, private organizations, or other governments, and escheat property held for its owners is the usual example. A gift would be different: under GASB 84, a donation the county receives is a voluntary nonexchange transaction, never a fiduciary activity, so a gift whose principal must be kept intact goes in a permanent fund, a governmental fund. Because a private-purpose trust fund is a fiduciary fund, it appears only in the fiduciary fund statements and is excluded from the government-wide statements.
 
+```drawing
+id: FIG-FAR-01558
+# First whose money it is, and then what trust
+text: Questions in order. Does it belong to others? If no: One of the county's own funds. Is it in a qualifying trust? If no: Custodial fund. Is it for employees' pensions or benefits? If yes: Pension trust fund. Is it an investment pool for other governments? If yes: Investment trust fund. At the end: Private-purpose trust fund.
+fork
+- Does it belong to others? | No > One of the county's own funds
+- Is it in a qualifying trust? | No > Custodial fund
+- Is it for employees' pensions or benefits? | Yes > Pension trust fund
+- Is it an investment pool for other governments? | Yes > Investment trust fund
+- (end) Private-purpose trust fund
+```
+
 </MultipleChoice>
 
 ## Special Assessment Projects {/* #special-assessment-projects */}
@@ -224,6 +300,21 @@ Bear City installed streetlights financed by special assessment bonds that the o
   > Having to cover delinquent assessments from the General Fund obligates the city in some manner, so the debt service goes in a debt service fund and the bonds are a liability.
 
 A special assessment project has two phases. The construction is reported like other capital improvements, usually in a capital projects fund. For the debt service, what matters is whether the government is obligated in some manner for the bonds, a test that is read broadly. A duty to make up delinquent assessments from the city's own resources is such an obligation, so Bear City services the bonds through a debt service fund and reports them as a liability of governmental activities. Only if it were not obligated in any manner would it use a custodial fund and disclose the bonds in the notes.
+
+```drawing
+id: FIG-FAR-01559
+# The city's promise to pay decides two of the three
+text: A table. Construction, Must help pay: Capital projects fund; Never has to pay: Capital projects fund. Debt service, Must help pay: Debt service fund; Never has to pay: Custodial fund. Bonds, Must help pay: A liability; Never has to pay: Only in the notes.
+table | Must help pay | Never has to pay
+- Construction | Capital projects fund | Capital projects fund
+- Debt service | __Debt service fund__ | Custodial fund
+- Bonds | __A liability__ | Only in the notes
+[phone]
+table The city | Must help pay | Never pays
+- Building | Capital projects | Capital projects
+- Debt service | __Debt service__ | Custodial
+- Bonds | __Liability__ | In the notes
+```
 
 </MultipleChoice>
 

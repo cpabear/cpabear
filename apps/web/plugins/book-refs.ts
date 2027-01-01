@@ -24,6 +24,7 @@ import {
   writeSavedAnswers,
   type AskAiContext,
 } from "./ask-ai-context";
+import { DRAWINGS } from "./remark-drawings";
 import type {
   AskAiQuestion,
   AskAiSection,
@@ -164,6 +165,10 @@ export function hash(text: string): string {
   return createHash("sha256").update(normalized).digest("hex").slice(0, 12);
 }
 
+/** A hash of a question's text, without the drawings in its explanation, which
+ *  show what its words say. So Ask AI's saved answers stay when it gets one. */
+export const questionHash = (lines: string[]): string => hash(lines.join("\n").replace(DRAWINGS, ""));
+
 /** Removes front matter and returns the body's lines. */
 function bodyLines(source: string): string[] {
   const text = source.replace(/\r\n/g, "\n");
@@ -289,6 +294,22 @@ export function collectRefs(
   const uidFiles = new Map<string, string>();
   const questionPlaces = new Map<string, string>();
   const figurePlaces = new Map<string, string>();
+  const checkFigures = (lines: string[], file: string): void => {
+    for (const figure of findFigures(lines)) {
+      const where = `${file}:${figure.line + 1}`;
+      if (figure.id === null) {
+        errors.push(`${where}: this ${figure.kind} has no ID. Run npm run write-figure-ids.`);
+      } else if (!FIGURE_ID.test(figure.id)) {
+        errors.push(
+          `${where}: "${figure.id}" is not a figure ID (FIG, the exam section, and five digits, such as FIG-AUD-00123).`,
+        );
+      } else if (figurePlaces.has(figure.id)) {
+        errors.push(
+          `${where}: figure ID "${figure.id}" is already used at ${figurePlaces.get(figure.id)}.`,
+        );
+      } else figurePlaces.set(figure.id, where);
+    }
+  };
   const version = content.loadedVersions[0];
   const parts = partsByDoc(version.sidebars);
   const askAi: AskAiContext = {
@@ -371,20 +392,7 @@ export function collectRefs(
       stack.push(heading);
     });
 
-    for (const figure of findFigures(lines)) {
-      const where = `${relative}:${figure.line + 1}`;
-      if (figure.id === null) {
-        errors.push(`${where}: this ${figure.kind} has no ID. Run npm run write-figure-ids.`);
-      } else if (!FIGURE_ID.test(figure.id)) {
-        errors.push(
-          `${where}: "${figure.id}" is not a figure ID (FIG, the exam section, and five digits, such as FIG-AUD-00123).`,
-        );
-      } else if (figurePlaces.has(figure.id)) {
-        errors.push(
-          `${where}: figure ID "${figure.id}" is already used at ${figurePlaces.get(figure.id)}.`,
-        );
-      } else figurePlaces.set(figure.id, where);
-    }
+    checkFigures(lines, relative);
 
     const found = findQuestions(lines);
     const answers = practiceAnswers(
@@ -420,7 +428,7 @@ export function collectRefs(
         kind: question.kind,
         page: uid,
         section: heading?.id ?? null,
-        hash: hash(lines.slice(question.line, question.end).join("\n")),
+        hash: questionHash(lines.slice(question.line, question.end)),
       };
       askAi.questions[question.id] = {
         ...questions[question.id],
@@ -518,6 +526,8 @@ export function collectRefs(
       };
     });
 
+    checkFigures(lines, relative);
+
     for (const question of findQuestions(lines)) {
       const where = `${relative}:${question.line + 1}`;
       if (question.kind !== "multiple-choice") {
@@ -544,7 +554,7 @@ export function collectRefs(
         errors.push(`${where}: put each question under one of the chapter's headings.`);
         continue;
       }
-      const own = hash(lines.slice(question.line, question.end).join("\n"));
+      const own = questionHash(lines.slice(question.line, question.end));
       questions[question.id] = {
         kind: question.kind,
         page: uid,

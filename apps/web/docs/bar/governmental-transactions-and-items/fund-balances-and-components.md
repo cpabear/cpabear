@@ -65,6 +65,16 @@ What amount should Polar report as nonspendable fund balance in its December 31,
 
 Nonspendable fund balance covers amounts not in spendable form (inventory, prepaid items, long-term receivables, and property acquired for resale) and amounts that must be kept intact. A long-term receivable or property held for resale moves to another classification when the proceeds are already restricted, committed, or assigned. Polar's nonspendable fund balance is \$40,000 + \$15,000 + \$200,000 = \$255,000. The land is committed, the grant cash is restricted, and the taxes receivable are spendable resources.
 
+```drawing
+id: FIG-BAR-01051
+# Two questions sort the six assets
+text: Questions in order. Is it in a form that can be spent? If yes: Spendable: taxes, grant cash. Are the proceeds already set aside? If yes: Land: committed. At the end: Nonspendable: $255,000.
+fork
+- Is it in a form that can be spent? | Yes > Spendable: taxes, grant cash
+- Are the proceeds already set aside? | Yes > Land: committed
+- (end) Nonspendable: $255,000
+```
+
 </MultipleChoice>
 
 ### Restricted {/* #restricted */}
@@ -94,6 +104,19 @@ What amount should Bear City report as restricted fund balance?
   > This adds the road repair amount. A set-aside by the council's own ordinance is committed fund balance, because the council can remove it by the same type of action.
 
 Restricted fund balance carries constraints the government cannot remove on its own: those imposed by outside parties such as creditors and grantors, and those imposed by a constitution or enabling legislation. The hotel tax and the bond reserve qualify, for \$150,000 + \$200,000 = \$350,000. The road repair amount is committed, and the finance director's earmark is assigned.
+
+```drawing
+id: FIG-BAR-01052
+# Can the city lift the limit on its own?
+text: No: restricted, $350,000: Bond covenants, $200,000; Hotel tax law, which outsiders can enforce, $150,000. Yes: not restricted: The council's own ordinance, $100,000; The finance director's plan, $60,000.
+buckets
+- No: restricted, $350,000
+  - Bond covenants, $200,000
+  - Hotel tax law, which outsiders // can enforce, $150,000
+- Yes: not restricted
+  - The council's own ordinance, $100,000
+  - The finance director's plan, $60,000
+```
 
 </MultipleChoice>
 
@@ -126,6 +149,19 @@ What amount should Bear City report as committed fund balance in its December 31
   > This adds the library roof. The council adopted that ordinance after year-end, so at December 31, Year 2, the \$200,000 is not yet committed.
 
 Committed fund balance is constrained by formal action of the highest level of decision-making authority, taken before year-end. The amount may be determined later, as long as the action itself comes first. Both the November and the December ordinances qualify: \$300,000 + \$120,000 = \$420,000. The finance director's earmark is assigned fund balance, and the library roof amount is still unassigned at December 31, Year 2, because the council acted after year-end.
+
+```drawing
+id: FIG-BAR-01053
+# The ordinance must beat year-end, but the amount need not
+text: A timeline. November 15: Fire station: $300,000. December 10: Year 2 excess. December 31. January 20: Library roof: too late. February: The excess is $120,000. A period: Committed if adopted here.
+timeline 0..4 pad=200
+- 0 w=330 November 15 ;; Fire station: $300,000
+- 1.1 ^ w=420 December 10 ;; Year 2 excess
+- 1.8 w=300 December 31
+- 2.8 w=330 January 20 ;; Library roof: __=yellow too late__
+- 4 ^ w=420 February ;; The excess is $120,000
+- span green 0..1.8 Committed if adopted here
+```
 
 </MultipleChoice>
 
@@ -286,6 +322,18 @@ The city's policy is to spend restricted amounts before unrestricted ones, but i
 
 The city's policy puts restricted resources first, so the \$40,000 grant is spent first. Because the city has no policy for unrestricted amounts, the GASB 54 default applies to them: committed, then assigned, then unassigned. The remaining \$150,000 uses all \$120,000 of committed fund balance and \$30,000 of the assigned amount. At year-end, \$20,000 remains assigned to park improvements, nothing remains committed, and unassigned fund balance is still \$900,000.
 
+```drawing
+id: FIG-BAR-01054
+# Spending $190,000 stops inside the assigned money
+text: A bar. Park money, in the order it is spent: $40,000 (restricted), $120,000 (committed), $50,000 (assigned) and $190,000. Left over: $20,000 assigned. Unassigned is never touched.
+stack max=210000 Park money, in the order it is spent
+- gray 40000 $40,000 ;; Restricted
+- dark 120000 $120,000 ;; Committed
+- green 50000 $50,000 ;; Assigned
+- (mark) 190000 $190,000
+small Left over: $20,000 assigned. Unassigned is never touched.
+```
+
 </MultipleChoice>
 
 ---
@@ -324,6 +372,16 @@ Bear City's council, its highest level of decision-making authority, wants to re
   > A revenue source committed by formal action of the council is a valid foundation, and it provides a substantial portion of the fund's inflows.
 
 A special revenue fund accounts for the proceeds of specific revenue sources that are restricted or committed to a purpose other than debt service or capital projects, and those sources must be expected to continue to provide a substantial portion of the fund's inflows. Park fees committed by ordinance meet the test. Assigned transfers or earnings may be reported in the fund once it exists, but they cannot be its foundation, and a restricted grant that is ending cannot sustain it.
+
+```drawing
+id: FIG-BAR-01055
+# A special revenue fund needs a source that holds and lasts
+text: Questions in order. Is its source restricted or committed? If no: Assigned transfers and earnings. Will that source go on paying most of it? If no: The grant that ends this year. At the end: Park fees, committed by ordinance.
+fork
+- Is its source restricted or committed? | No > Assigned transfers and earnings
+- Will that source go on paying most of it? | No > The grant that ends this year
+- (end) Park fees, committed by ordinance
+```
 
 </MultipleChoice>
 
@@ -425,6 +483,17 @@ The board's policy is to keep general fund balance of at least 10% of the next y
 
 Unassigned fund balance is the residual: \$6,000,000 - \$200,000 nonspendable - \$1,000,000 restricted - \$800,000 committed - \$500,000 assigned = \$3,500,000. The policy's \$3,000,000 minimum (10% × \$30,000,000) is not a separate classification. It is part of the \$3,500,000 of unassigned fund balance, and the county describes the policy in the notes.
 
+```drawing
+id: FIG-BAR-01056
+# The policy's minimum sits inside unassigned
+text: Bars to compare. Total fund balance: $6,000,000: $3,500,000 (unassigned) and $2,500,000 (the other four). The board's minimum: $3,000,000 (10% of next year's budget).
+stack max=6000000 Total fund balance: $6,000,000
+- green 3500000 $3,500,000 ;; Unassigned
+- gray 2500000 $2,500,000 ;; The other four
+stack max=6000000 The board's minimum
+- dark 3000000 $3,000,000 ;; 10% of next year's budget
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01092">
@@ -502,6 +571,30 @@ What amount should Bear report as unassigned fund balance in its December 31, Ye
   > This leaves the finance director's earmark in unassigned. An official the council has authorized can assign fund balance; no ordinance is needed.
 
 Total fund balance is \$1,500,000 + \$400,000 = \$1,900,000; the reclassifications move amounts between classifications without changing that total. At year-end, \$75,000 is nonspendable (the inventory), \$200,000 is assigned (the earmark), and nothing is committed, because the park commitment was rescinded. Unassigned is the residual: \$1,900,000 - \$75,000 - \$200,000 = \$1,625,000.
+
+```drawing
+id: FIG-BAR-01057
+# The park commitment leaves in March and returns in November
+text: A running total: January 1, $1,500,000; Year's excess, plus $400,000; March ordinance, minus $500,000; November ordinance, plus $500,000; director's earmark, minus $200,000; supplies on hand, minus $75,000; unassigned, $1,625,000.
+bridge h=360 min=1000000 $
+- (start) January 1 | 1500000
+- Year's // excess | +400000
+- March // ordinance | -500000
+- November // ordinance | +500000
+- Director's // earmark | -200000
+- Supplies // on hand | -75000
+- (total) Unassigned | 1625000
+small The columns start at $1,000,000.
+[phone]
+table | Amount
+- January 1 | $1,500,000
+- Year's excess | 400,000
+- March ordinance | (500,000)
+- November ordinance | 500,000
+- Director's earmark | (200,000)
+- Supplies on hand | (75,000)
+- (total) Unassigned | $1,625,000
+```
 
 </MultipleChoice>
 
@@ -649,6 +742,23 @@ Ignore capital assets, long-term liabilities, and other reconciling items. What 
 
 Of the \$1,780,000 of total fund balance, restricted net position is the grant (\$200,000), the permanent fund principal (\$500,000, nonexpendable), and the permanent fund's earnings (\$30,000), or \$730,000. Everything else is unrestricted: \$1,780,000 - \$730,000 = \$1,050,000. Committed and assigned fund balance have no counterpart in net position, and nonspendable fund balance is restricted only when an outside party or a law requires the resources to be kept intact.
 
+```drawing
+id: FIG-BAR-01058
+# Nonspendable can turn into either kind of net position
+text: A table. Supplies, $50,000, Fund balance: Nonspendable; Net position: Unrestricted. Permanent principal, $500,000, Fund balance: Nonspendable; Net position: Restricted. Grant and earnings, $230,000, Fund balance: Restricted; Net position: Restricted. All the rest, $1,000,000, Fund balance: Committed, assigned, unassigned; Net position: Unrestricted.
+table Year-end amount | Fund balance | Net position
+- Supplies, $50,000 | Nonspendable | __Unrestricted__
+- Permanent principal, $500,000 | Nonspendable | __Restricted__
+- Grant and earnings, $230,000 | Restricted | Restricted
+- All the rest, $1,000,000 | Committed, assigned, unassigned | Unrestricted
+[phone]
+table Amount | In the fund | Net position
+- $50,000 | Nonspendable | __Unrestricted__
+- $500,000 | Nonspendable | __Restricted__
+- $230,000 | Restricted | Restricted
+- $1,000,000 | The rest | Unrestricted
+```
+
 </MultipleChoice>
 
 ---
@@ -715,6 +825,18 @@ What amount should Grizzly report as assigned fund balance in its December 31, Y
 
 Using existing fund balance to cover a projected deficit in next year's budget is an assignment, but only up to the projected excess of expenditures over revenues: \$350,000, not the \$500,000 appropriated. Adding the finance director's \$100,000 earmark gives assigned fund balance of \$450,000. The jail renovation amount is committed.
 
+```drawing
+id: FIG-BAR-01059
+# Only the gap in next year's budget is assigned
+text: Bars to compare. Fund balance that the budget appropriates: $500,000. What it needs: spending above revenues: $350,000 (assigned) and Not assigned. With the director's $100,000, assigned is $450,000.
+stack max=500000 Fund balance that the budget appropriates
+- gray 500000 $500,000
+stack max=500000 What it needs: spending above revenues
+- green 350000 $350,000 ;; Assigned
+- (hatch) 150000 Not assigned
+small With the director's $100,000, assigned is $450,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01098">
@@ -741,6 +863,20 @@ What amounts should Bear City report as assigned and unassigned fund balance, re
 
 Start with the total and take out the more constrained amounts: \$900,000 - \$100,000 nonspendable - \$300,000 restricted - \$350,000 committed = \$150,000. The finance director's earmarks total \$250,000, but an assignment cannot create a deficit in unassigned fund balance, so assigned fund balance is limited to \$150,000 and unassigned fund balance is \$0.
 
+```drawing
+id: FIG-BAR-01060
+# The earmarks run out of money before they run out of plans
+text: Bars to compare. Total fund balance: $900,000: $100,000 (supplies), $300,000 (grant), $350,000 (storm drains) and $150,000 (left). Earmarked by the finance director: $250,000: $150,000 (assigned) and No money left.
+stack max=900000 Total fund balance: $900,000
+- gray 100000 $100,000 ;; Supplies
+- gray 300000 $300,000 ;; Grant
+- gray 350000 $350,000 ;; Storm drains
+- green 150000 $150,000 ;; Left
+stack max=900000 Earmarked by the finance director: $250,000
+- green 150000 $150,000 ;; Assigned
+- (hatch) 100000 No money left
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01099">
@@ -765,6 +901,18 @@ The township's policy is to spend restricted amounts first, then assigned, then 
   > This charges the spending to unassigned fund balance. The township's policy spends unassigned amounts last, after the restricted, assigned, and committed amounts for the purpose.
 
 When a government states its own spending order, that order governs; the GASB 54 default (committed, then assigned, then unassigned) applies only when it has none. Panda spends the \$20,000 grant first, then the \$80,000 assigned amount, which leaves \$50,000 of the \$150,000 to come from committed fund balance. At June 30, Year 3, \$50,000 remains committed, nothing remains assigned, and unassigned fund balance is still \$700,000.
+
+```drawing
+id: FIG-BAR-01061
+# This township's own order puts assigned before committed
+text: A bar. In spending order: $20,000 (grant), $80,000 (assigned), $100,000 (committed) and $150,000. Left over: $50,000 committed.
+stack max=200000 In spending order
+- gray 20000 $20,000 ;; Grant
+- dark 80000 $80,000 ;; Assigned
+- green 100000 $100,000 ;; Committed
+- (mark) 150000 $150,000
+small Left over: $50,000 committed.
+```
 
 </MultipleChoice>
 

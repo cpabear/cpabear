@@ -5,7 +5,6 @@ import type { Exam } from "./types";
 
 const exam: Exam = {
   title: "Test",
-  durationSeconds: 60,
   items: [
     { id: "q1", kind: "mcq", summary: "Which?" },
     { id: "q2", kind: "mcq", summary: "Which?" },

@@ -48,6 +48,17 @@ In Polar Inc.'s normalized database, the customers table lists each customer's n
 
 A relational database links its tables through keys. A primary key uniquely identifies each record in its own table, and a foreign key is a field in one table that refers to the primary key of another. Normalization stores each fact only once, so a customer's state lives in the customers table alone. The practical consequence for the auditor is that answering most questions requires joining tables through their keys. Here the customer number in the invoices table is a foreign key, so the query joins the 48,000 invoices to the customers table on customer number and then totals the amounts by state.
 
+```drawing
+id: FIG-AUD-01004
+# The customer number leads each invoice to its state
+text: Two tables joined by a line. The invoices table has the invoice number, the amount, and the customer number. The customers table has the customer number, the name, and the state. The line joins the two customer numbers, so each invoice gets its customer's state.
+svg h=290
+<text x="0" y="42" font-weight="600">Invoices table</text><path d="M0 64H560" stroke="var(--text)" stroke-width="3" /><text x="16" y="115">Invoice number</text><text x="16" y="187">Amount</text><rect x="0" y="214" width="560" height="64" fill="var(--tint)" /><text x="16" y="259">Customer number</text><text x="900" y="42" font-weight="600">Customers table</text><path d="M900 64H1460" stroke="var(--text)" stroke-width="3" /><rect x="900" y="70" width="560" height="64" fill="var(--tint)" /><text x="916" y="115">Customer number</text><text x="916" y="187">Name</text><text x="916" y="259" font-weight="600">State</text><path d="M574 246C730 246 730 102 886 102" fill="none" stroke="var(--green)" stroke-width="5" />
+[phone]
+svg h=580
+<text x="0" y="40" font-weight="600">Invoices table</text><path d="M0 60H480" stroke="var(--text)" stroke-width="3" /><text x="16" y="110">Invoice number</text><text x="16" y="178">Amount</text><rect x="0" y="198" width="480" height="64" fill="var(--tint)" /><text x="16" y="243">Customer number</text><text x="0" y="350" font-weight="600">Customers table</text><path d="M0 370H480" stroke="var(--text)" stroke-width="3" /><rect x="0" y="376" width="480" height="64" fill="var(--tint)" /><text x="16" y="421">Customer number</text><text x="16" y="490">Name</text><text x="16" y="558" font-weight="600">State</text><path d="M494 230C600 230 600 408 494 408" fill="none" stroke="var(--green)" stroke-width="5" /><text x="596" y="330">Join</text>
+```
+
 </MultipleChoice>
 
 ## Measurement Scales {/* #measurement-scales */}
@@ -68,6 +79,17 @@ A Sloth Security file records, for each alarm installation, the technician's emp
   > Hours have a true zero, so they are ratio data, but elapsed time can take any value in a range, which makes it continuous rather than discrete.
 
 Data are classified two ways. By scale, nominal data are labels, ordinal data are ordered categories with unequal gaps, interval data have equal gaps but no true zero, and ratio data have equal gaps and a true zero. Separately, discrete data take countable values, such as the number of invoices, while continuous data can take any value in a range, such as weight or elapsed time. The number of devices installed is a count (discrete) with a true zero (ratio). Hours on site are also ratio data, but continuous. The classification matters because it decides which analyses make sense: the auditor can average devices or hours per work order, but averaging employee numbers produces a number with no meaning.
+
+```drawing
+id: FIG-AUD-01005
+# Four fields, and only one count
+text: Questions in order. Do the values have an order? If no: Employee number. Are the gaps between them equal? If no: Customer's rating. Do they come in whole units? If no: Hours on site. At the end: Devices installed.
+fork
+- Do the values have an order? | No > Employee number
+- Are the gaps between them equal? | No > Customer's rating
+- Do they come in whole units? | No > Hours on site
+- (end) Devices installed
+```
 
 </MultipleChoice>
 
@@ -111,6 +133,24 @@ Panda Industries' ERP system reported 52,300 invoices totaling \$18,450,000. The
 
 Every transformation should be documented, and the prepared data should still reconcile to the source totals. The source reported \$18,450,000. Removing the documented duplicates should leave \$18,450,000 - \$40,000 = \$18,410,000 in 52,300 - 140 = 52,160 invoices. The loaded file holds \$18,290,000 in 52,100 invoices, so 60 invoices and \$120,000 are missing with no explanation, perhaps records dropped when the file was loaded. The gap is a hole in the population, not a misstatement to compare with tolerable misstatement, so the auditor resolves it before running the analysis.
 
+```drawing
+id: FIG-AUD-01006
+# The duplicates explain only part of the gap
+text: A running total: Source, $18,450,000; duplicates, minus $40,000; no explanation, minus $120,000; loaded file, $18,290,000.
+bridge h=360 min=18200000 $
+- (start) Source | 18450000
+- Duplicates | -40000
+- No // explanation | -120000
+- (total) Loaded file | 18290000
+small The columns start at $18,200,000.
+[phone]
+table | Amount
+- Source | $18,450,000
+- Duplicates | (40,000)
+- No explanation | (120,000)
+- (total) Loaded file | $18,290,000
+```
+
 </MultipleChoice>
 
 ## Four Categories of Analytics {/* #four-categories-of-analytics */}
@@ -132,6 +172,17 @@ Bear Co. runs 40 retail stores, and its auditor has store-level data on Bear's Y
 
 Descriptive analytics answer what happened, diagnostic analytics why it happened, predictive analytics what is likely to happen, and prescriptive analytics what to do about it. Using risk scores to decide at which stores the audit team observes the counts turns an analysis into a course of action, like using risk scores by customer segment to decide where revenue testing should concentrate. Estimating each store's likely shrinkage is predictive: it produces the kind of risk score a prescriptive analysis can act on, but by itself it recommends nothing. Most audit analytics in use today are descriptive or diagnostic.
 
+```drawing
+id: FIG-AUD-01007
+# Only the last question tells the auditor what to do
+text: A timeline. What happened?: Adjustments by store. Why?: One store's doubled. What is likely?: Shrinkage by store. What to do?: Visit these stores.
+timeline 0..3 pad=60
+- 0 w=360 What happened? ;; Adjustments by store
+- 1 w=340 Why? ;; One store's doubled
+- 2 w=340 What is likely? ;; Shrinkage by store
+- 3 w=340 __What to do?__ ;; Visit these stores
+```
+
 </MultipleChoice>
 
 ## When Benford's Law Fits {/* #when-benfords-law-fits */}
@@ -152,6 +203,18 @@ Polar Inc. caps each daily allowance claim at \$250, and most claims exceed \$20
   > Benford's Law tests the pattern of leading digits, not whether a population is complete. Completeness is checked against control totals.
 
 Benford's Law describes amounts that arise naturally, so a departure from it means something only in data that would otherwise follow it. Amounts with built-in limits, such as claims capped at a daily allowance, do not fit: Polar's claims bunch between \$200 and \$250, so most begin with 2 whether or not they are accurate. The 63% result is a false alarm, and the test tells the auditor nothing about the claims. Contrast an approval threshold, which leaves amounts free to exceed it: there, a pile-up of amounts just under the threshold is a warning sign. If the claims carry a risk of misstatement, the auditor addresses it with a different procedure.
+
+```drawing
+id: FIG-AUD-01008
+# The cap crowds the claims where amounts begin with 2
+text: A timeline. $100. $200. $250: The cap. A period: Begin with 1: fewer claims. A period: Begin with 2: most.
+timeline 100..250 pad=60
+- 100 w=300 $100
+- 200 w=300 $200
+- 250 w=300 $250 ;; The cap
+- span gray 100..200 Begin with 1: fewer claims
+- span green 200..250 Begin with 2: most
+```
 
 </MultipleChoice>
 
@@ -203,6 +266,17 @@ Bear's customers and credit terms did not change, and its aging schedules show a
 
 Trend analysis looks for unusual changes over time, and a falling allowance-to-receivables ratio is a classic one. The ratio was \$72,000 / \$1,200,000 = 6.0% in Year 1, \$70,000 / \$1,400,000 = 5.0% in Year 2, and \$64,000 / \$1,600,000 = 4.0% in Year 3. With unchanged customers and terms and a worsening aging, the ratio should hold steady or rise, so its decline points to a risk that the Year 3 allowance is understated, a valuation risk. The trend does not prove a misstatement; it tells the auditor where to focus, such as on management's estimate of credit losses and the aging behind it.
 
+```drawing
+id: FIG-AUD-01010
+# The allowance shrinks as late balances grow
+text: Columns. Year 1: 6%. Year 2: 5%. Year 3: 4%. The allowance as a share of gross receivables.
+columns h=320 %
+- gray Year 1 | 6%
+- gray Year 2 | 5%
+- green Year 3 | 4%
+small The allowance as a share of gross receivables
+```
+
 </MultipleChoice>
 
 ## Evaluating Exceptions {/* #evaluating-exceptions */}
@@ -232,6 +306,18 @@ Tolerable misstatement for revenue is \$500,000. What amount should the auditor 
   > This treats every flagged sale as a misstatement. The bill-and-hold sales were legitimate, and the December shipments were flagged because of a data problem, not an error in revenue.
 
 When an ADA flags items, the auditor first investigates the cause of each: a misstatement, an unusual but legitimate transaction, or a data problem. Here the bill-and-hold sales (\$150,000) are legitimate and the scanned-date sales (\$160,000) are a data problem, so neither is a misstatement. The misstatements are the January shipments, a cutoff error of \$210,000, and the orders the customers deny placing, an occurrence error of \$80,000, for \$290,000 in total. Because the ADA covered every sale, nothing is projected. The auditor compares the \$290,000 with tolerable misstatement, identifies the assertions affected, and considers whether the denied orders point to fraud and whether the scan-date problem affects other shipping records the analysis relied on.
+
+```drawing
+id: FIG-AUD-01011
+# Not every flagged sale is a misstatement
+text: A bar. 50 flagged sales: $600,000: $150,000 (bill-and-hold), $160,000 (scan dates), $210,000 (January shipments) and $80,000 (denied orders). Misstated: $210,000 + $80,000 = $290,000.
+stack max=600000 50 flagged sales: $600,000
+- gray 150000 $150,000 ;; Bill-and-hold
+- gray 160000 $160,000 ;; Scan dates
+- green 210000 $210,000 ;; January shipments
+- green 80000 $80,000 ;; Denied orders
+small Misstated: $210,000 + $80,000 = $290,000
+```
 
 </MultipleChoice>
 

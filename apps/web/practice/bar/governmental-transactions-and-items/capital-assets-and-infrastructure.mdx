@@ -27,6 +27,16 @@ Bear City's capitalization threshold is \$5,000 per item. At December 31, Year 2
 
 Capital assets with finite useful lives are depreciated or amortized in the government-wide statements. The fence is an improvement other than a building, a class that wears out and is depreciated. Land and land improvements with indefinite lives, such as a permanent right-of-way easement, are not depreciated or amortized. Construction in progress is not depreciated until the project is placed in service, and a capitalized work of art that is inexhaustible is not depreciated at all. The capitalization threshold decides only whether an item is capitalized, and all four items exceed it.
 
+```drawing
+id: FIG-BAR-01125
+# Only one of the four is both in use and wearing out
+text: Questions in order. Is it finished and in service? If no: Fire station: not yet. Will it wear out or run out? If no: Easement and statue: never. At the end: Fence: depreciate it.
+fork
+- Is it finished and in service? | No > Fire station: not yet
+- Will it wear out or run out? | No > Easement and statue: never
+- (end) Fence: depreciate it
+```
+
 </MultipleChoice>
 
 ## Donated Items for Noncapitalized Collections {/* #donated-items-for-noncapitalized-collections */}
@@ -47,6 +57,21 @@ Kodiak County capitalizes its art museum's collection, although the collection m
   > This treats the collection as noncapitalized, with a program expense for the gift and an expense for the purchase. Kodiak capitalizes its collection, so both items are recorded as capital assets.
 
 The offsetting program expense applies only to a collection that the government does not capitalize. Kodiak capitalizes its collection, so the donated painting is recorded as a capital asset at its \$120,000 acquisition value, with \$120,000 of contribution revenue and no expense; the donor's \$45,000 cost does not matter. The purchased sculpture is recorded as a capital asset at its \$30,000 cost. Both items are inexhaustible, so neither is depreciated, and the additions produce no expense in Year 2.
+
+```drawing
+id: FIG-BAR-01126
+# Capitalizing keeps both items out of expense
+text: A table. Contribution revenue, Kodiak capitalizes: $120,000; If it did not: $120,000. Added to capital assets, Kodiak capitalizes: 150,000; If it did not: 0. Expense, Kodiak capitalizes: $0; If it did not: $150,000.
+table Painting $120,000, sculpture $30,000 | Kodiak capitalizes | If it did not
+- Contribution revenue | $120,000 | $120,000
+- Added to capital assets | 150,000 | 0
+- (total) Expense | __$0__ | $150,000
+[phone]
+table Kodiak's collection | Capitalized | If not
+- Revenue | $120,000 | $120,000
+- Assets | 150,000 | 0
+- (total) Expense | __$0__ | $150,000
+```
 
 </MultipleChoice>
 
@@ -142,6 +167,23 @@ For which of the following arrangements, all entered into on January 1, Year 2, 
 
 GASB 87 has a single lessee model, with one exemption: a short-term lease, whose maximum possible term is 12 months or less. The maximum possible term is set by the contract and includes any options to extend, so the copier lease, which could run 16 months, is not short-term, and neither is the 2-year vehicle lease, however briefly Bear expects to use the vehicle. The software subscription is a SBITA under GASB 96, recognized like a lease because its term exceeds 12 months. Only the 11-month crane lease is exempt.
 
+```drawing
+id: FIG-BAR-01127
+# Count every month that the contract allows
+text: Bars to compare. Crane: 11 months (short-term) and 12 months. Copier: 10 months (first term), 6 more (option to extend) and 12 months. Vehicle: 10 months (expected use), 14 more (in the contract) and 12 months.
+stack max=24 Crane
+- green 11 11 months ;; Short-term
+- (mark) 12 12 months
+stack max=24 Copier
+- gray 10 10 months ;; First term
+- dark 6 6 more ;; Option to extend
+- (mark) 12 12 months
+stack max=24 Vehicle
+- gray 10 10 months ;; Expected use
+- dark 14 14 more ;; In the contract
+- (mark) 12 12 months
+```
+
 </MultipleChoice>
 
 ## Subscription-Based IT Arrangements {/* #subscription-based-it-arrangements */}
@@ -194,6 +236,29 @@ The county estimates that replacing all of its governmental capital assets would
 
 Net capital assets are historical cost less accumulated depreciation and amortization, so they rise with additions and fall with depreciation, amortization, and the carrying amount of assets disposed of. Additions are the \$3,000,000 of equipment and the \$1,000,000 of donated land at acquisition value. The vehicles sold had a carrying amount of \$800,000 - \$600,000 = \$200,000. Capital assets, net, are \$50,000,000 + \$3,000,000 + \$1,000,000 - \$2,500,000 - \$200,000 = \$51,300,000. Replacement cost plays no part in the measurement.
 
+```drawing
+id: FIG-BAR-01128
+# Vehicles leave at what was left of their cost
+text: A running total: January 1, $50,000,000; equipment bought, plus $3,000,000; land, donated, plus $1,000,000; depreciation, minus $2,500,000; vehicles sold, minus $200,000; December 31, $51,300,000. The vehicles cost $800,000, with $600,000 depreciated.
+bridge h=360 min=45000000 $
+- (start) January 1 | 50000000
+- Equipment // bought | +3000000
+- Land, // donated | +1000000
+- Depreciation | -2500000
+- Vehicles // sold | -200000
+- (total) December 31 | 51300000
+small The columns start at $45,000,000. The vehicles cost $800,000, with $600,000 depreciated.
+[phone]
+table | Amount
+- January 1 | $50,000,000
+- Equipment bought | 3,000,000
+- Land, donated | 1,000,000
+- Depreciation | (2,500,000)
+- Vehicles sold | (200,000)
+- (total) December 31 | $51,300,000
+small The vehicles cost $800,000, with $600,000 depreciated.
+```
+
 </MultipleChoice>
 
 ## Infrastructure and the Modified Approach {/* #infrastructure-and-the-modified-approach */}
@@ -214,6 +279,18 @@ A condition assessment shows that Grizzly County's roads, built 12 years ago, no
   > This adds a catch-up of \$18,000,000 to a year of depreciation over 48 years, as if the roads had always been depreciated. The change is applied prospectively, with no catch-up adjustment.
 
 When a government stops meeting the requirements of the modified approach, it begins depreciating the network prospectively, as a change in accounting estimate. The roads were never depreciated, so their carrying amount is their \$72,000,000 historical cost, and it is spread over their remaining useful life: \$72,000,000 ÷ 36 = \$2,000,000 a year. Earlier years are not restated, so the \$18,000,000 the county would have recorded under depreciation is never recognized.
+
+```drawing
+id: FIG-BAR-01129
+# All of the cost goes to the years still ahead
+text: A timeline. Built. Start of Year 3. End of life. A period: No depreciation. A period: $72,000,000 over 36 years: $2,000,000 a year.
+timeline 0..48
+- 0 Built
+- 12 Start of Year 3
+- 48 End of life
+- span gray 0..12 No depreciation
+- span green 12..48 $72,000,000 over 36 years: $2,000,000 a year
+```
 
 </MultipleChoice>
 
@@ -242,6 +319,17 @@ Building a school like Elm School today would cost \$9,000,000. What amount shou
   > This is Elm School's fair value, the amount it is written down to, not the amount of the loss.
 
 An impaired capital asset that the government will no longer use is reported at the lower of its carrying amount or fair value, so Elm School's loss is \$4,000,000 - \$2,800,000 = \$1,200,000. An impairment that the government can show will be temporary, such as a school closed until enrollment recovers, is not written down, so Oak School stays at its \$3,000,000 carrying amount. The replacement cost would matter only under the restoration cost approach, which measures physical damage.
+
+```drawing
+id: FIG-BAR-01130
+# Only the school that will not reopen is written down
+text: Bars to compare. Elm School, closed for good: $2,800,000 (fair value) and $1,200,000 (loss). Oak School, closed for two years: $3,000,000 (stays at its carrying amount).
+stack max=4000000 Elm School, closed for good
+- gray 2800000 $2,800,000 ;; Fair value
+- green 1200000 $1,200,000 ;; Loss
+stack max=4000000 Oak School, closed for two years
+- gray 3000000 $3,000,000 ;; Stays at its carrying amount
+```
 
 </MultipleChoice>
 

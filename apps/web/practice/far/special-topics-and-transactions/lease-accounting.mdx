@@ -27,6 +27,16 @@ Bear Co. signs four five-year contracts with Polar Inc., each for the use of the
 
 A contract contains a lease if it conveys the right to control the use of an identified asset for a period of time. The asset must be identified: specified, with no substantive right for the supplier to substitute another, and, for a portion of a larger asset's capacity, physically distinct or substantially all of the capacity. The customer must also control its use, directing how and for what purpose it is used and obtaining substantially all of its economic benefits. Only the floor passes both tests. The pipeline share and the movable storage space fail the identified asset test, and the ship fails the control test.
 
+```drawing
+id: FIG-FAR-00614
+# Only the floor passes both tests
+text: Questions in order. Is a distinct asset identified? If no: The pipeline share and the movable space. Does Bear decide how it is used? If no: The ship. At the end: The third floor: a lease.
+fork
+- Is a distinct asset identified? | No > The pipeline share and the movable space
+- Does Bear decide how it is used? | No > The ship
+- (end) The third floor: a lease
+```
+
 </MultipleChoice>
 
 ## Lease and Non-Lease Components {/* #lease-and-non-lease-components */}
@@ -54,6 +64,17 @@ What amount should Panda record as its lease liability at commencement?
   > This uses the annuity due factor. Panda pays at the end of each year, so the ordinary annuity factor applies.
 
 The lessor's property taxes are not a separate component of the contract; a payment for them is part of the consideration allocated to the lease and non-lease components. Because Panda elected the practical expedient for this class of asset, it combines the maintenance with the lease into a single lease component, so the whole \$63,000 a year (\$60,000 + \$3,000) is a lease payment. The lease liability is \$63,000 × 4.212364 = \$265,379 (\$265,378.93 before rounding). The standalone prices would matter only without the expedient.
+
+```drawing
+id: FIG-FAR-00615
+# With the expedient, nothing is split off
+text: Bars to compare. Each year, as Panda elected: $63,000 (all of it is a lease payment). Each year, without the expedient: $53,550 (lease) and $9,450 (maintenance).
+stack max=63000 Each year, as Panda elected
+- green 63000 $63,000 ;; All of it is a lease payment
+stack max=63000 Each year, without the expedient
+- gray 53550 $53,550 ;; Lease
+- (hatch) 9450 $9,450 ;; Maintenance
+```
 
 </MultipleChoice>
 
@@ -83,6 +104,18 @@ How should Bear classify the lease?
 
 A lessee classifies a lease as a finance lease if it meets any one of the five criteria. Title does not transfer, an option to buy at fair value is not one Bear is reasonably certain to exercise, the five-year term is 62.5% of the remaining economic life (short of the 75% commonly used), and the machine is not specialized. The present value test decides it. The payments are due at the start of each year, beginning at commencement, so they form an annuity due: \$22,000 × 4.312127 = \$94,867, which is 94.9% of the \$100,000 fair value. That meets the 90% threshold, so the lease is a finance lease.
 
+```drawing
+id: FIG-FAR-00616
+# Paying in advance lifts the lease over the 90% line
+text: Bars to compare. Paid each January 1: $94,867 and 90%. If paid at year-end: $87,840 and 90%.
+stack max=110000 Paid each January 1
+- green 94867 $94,867
+- (mark) 90000 90%
+stack max=110000 If paid at year-end
+- gray 87840 $87,840
+- (mark) 90000 90%
+```
+
 </MultipleChoice>
 
 ## Lease Term {/* #lease-term */}
@@ -111,6 +144,18 @@ What amount should Grizzly record as its lease liability at commencement?
   > This discounts six payments of \$40,000. The lease term is six years, but the rent drops to \$30,000 in the extension years, and the lease payments are the amounts Grizzly will pay.
 
 The lease term is the noncancelable period plus any periods covered by an option to extend that the lessee is reasonably certain to exercise, so Grizzly's lease term is six years. The lease liability is the present value of all six payments: \$40,000 × 3.465106 = \$138,604 for Years 1 through 4, plus \$30,000 × 1.452218 = \$43,567 for Years 5 and 6, where 1.452218 is the six-period factor less the four-period factor. The total is \$182,171 (\$182,170.78 before rounding).
+
+```drawing
+id: FIG-FAR-00617
+# Two more years that Grizzly will surely take
+text: A timeline. January 1, Year 1: Lease begins. End of Year 4: Extends the lease. End of Year 6: Lease ends. A period: $40,000 a year: $138,604 today. A period: $30,000 a year: $43,567.
+timeline 0..6
+- 0 January 1, Year 1 ;; Lease begins
+- 4 End of Year 4 ;; Extends the lease
+- 6 End of Year 6 ;; Lease ends
+- span gray 0..4 $40,000 a year: $138,604 today
+- span green 4..6 $30,000 a year: $43,567
+```
 
 </MultipleChoice>
 
@@ -203,6 +248,19 @@ On January 1, Year 1, Bear Co. leases a machine for five years under a finance l
 
 Each year, interest at 6% on the beginning balance increases the liability, and the payment reduces it. Year 1 interest is \$210,618 × 6% = \$12,637, so the liability ends Year 1 at \$173,255. Year 2 interest is \$173,255 × 6% = \$10,395, so the liability ends Year 2 at \$173,255 + \$10,395 - \$50,000 = \$133,650. The right-of-use asset is amortized separately, straight-line, and the machine's useful life does not affect the liability.
 
+```drawing
+id: FIG-FAR-00621
+# Interest adds to the liability, and payments reduce it
+text: A T account of Lease liability: credit side, January 1, Year 1, $210,618; credit side, Year 1 interest, $12,637; debit side, Year 1 payment, $50,000; credit side, Year 2 interest, $10,395; debit side, Year 2 payment, $50,000; credit side, December 31, Year 2, $133,650.
+tacct Lease liability
+- right January 1, Year 1 | 210,618
+- right Year 1 interest | 12,637
+- left Year 1 payment | 50,000
+- right Year 2 interest | 10,395
+- left Year 2 payment | 50,000
+- right (total) December 31, Year 2 | 133,650
+```
+
 </MultipleChoice>
 
 ## Current and Noncurrent Portions {/* #current-and-noncurrent-portions */}
@@ -245,6 +303,17 @@ Panda Industries and Polar Co. are wholly owned subsidiaries of the same parent.
 
 Leasehold improvements are normally amortized over the shorter of their useful life and the remaining lease term. For a lease between entities under common control, such as two subsidiaries of the same parent, the lessee instead amortizes them over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset. Panda's Year 1 amortization is \$300,000 ÷ 20 = \$15,000. If Panda later stops controlling the use of the building, the remaining improvements are accounted for as a transfer between entities under common control, through equity.
 
+```drawing
+id: FIG-FAR-00622
+# Between sister companies, the lease term does not matter
+text: A timeline. January 1, Year 1: Improvements made. End of Year 5: Lease ends. End of Year 20: Improvements' life ends. A period: $300,000 over 20 years: $15,000 a year.
+timeline 0..25
+- 0 w=300 January 1, Year 1 ;; Improvements made
+- 5 w=200 End of Year 5 ;; Lease ends
+- 20 w=420 End of Year 20 ;; Improvements' life ends
+- span green 0..20 $300,000 over 20 years: $15,000 a year
+```
+
 </MultipleChoice>
 
 ## Tenant Improvement Allowances {/* #tenant-improvement-allowances */}
@@ -286,5 +355,14 @@ On January 1, Year 1, Grizzly Inc. leased equipment for 10 years under a finance
   > This counts all 10 payments, \$500,000. The Year 1 payment has already been made, so only the nine remaining payments are in the analysis.
 
 The maturity analysis lists the undiscounted payments still to come: \$50,000 for each of Years 2 through 6 and \$200,000 for the years after, a total of \$450,000. Because the lease liability is a present value, the lessee reconciles the total to it by subtracting the interest included in the remaining payments: \$450,000 - \$340,085 = \$109,915 of imputed interest, the interest the schedule will recognize in Years 2 through 10.
+
+```drawing
+id: FIG-FAR-00624
+# The notes take the interest back out of the payments
+text: A bar. Nine payments still to come: $450,000: $340,085 (the lease liability) and $109,915 (imputed interest).
+stack max=450000 Nine payments still to come: $450,000
+- gray 340085 $340,085 ;; The lease liability
+- green 109915 $109,915 ;; Imputed interest
+```
 
 </MultipleChoice>

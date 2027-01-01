@@ -402,6 +402,32 @@ Grizzly County's general fund has a \$400,000 receivable from its Airport Author
 
 A blended component unit is part of the primary government, so the \$250,000 between the general fund and the Building Authority's governmental funds is internal activity, eliminated within governmental activities. A discretely presented component unit is not, so the \$400,000 due from the Airport Authority is reported on a separate line as a receivable from component units, and the authority's column shows the matching payable.
 
+```drawing
+id: FIG-BAR-00912
+# One balance stays inside the county, and one leaves it
+text: A diagram. Inside a box for governmental activities, the general fund has a $250,000 receivable from the Building Authority, and it is eliminated. A $400,000 receivable leads out of the box to the Airport Authority, and it is reported as a receivable from component units.
+svg h=330
+<rect x="0" y="0" width="1130" height="330" fill="var(--track)" />
+<text x="36" y="58" class="ax">Governmental activities</text>
+<text x="36" y="200" font-weight="500">Building Authority</text><text x="870" y="200" font-weight="500">General fund</text>
+<path stroke="var(--quiet)" stroke-width="4" d="M390 187H840" stroke-dasharray="10 10" />
+<text x="615" y="164" text-anchor="middle">$250,000</text><text x="615" y="242" text-anchor="middle" class="ax">Eliminated</text>
+<path d="M1112 187H1360" stroke="var(--green)" stroke-width="5" />
+<text x="1244" y="164" text-anchor="middle">$400,000</text><text x="1244" y="242" text-anchor="middle" class="ax">Reported</text>
+<text x="1385" y="200" font-weight="500">Airport Authority</text>
+[phone]
+svg h=640 w=760
+<rect x="0" y="0" width="760" height="410" fill="var(--track)" />
+<text x="28" y="54" class="ax">Governmental activities</text>
+<text x="28" y="140" font-weight="500">Building Authority</text>
+<path stroke="var(--quiet)" stroke-width="4" d="M60 164V316" stroke-dasharray="10 10" />
+<text x="100" y="252">$250,000: eliminated</text>
+<text x="28" y="362" font-weight="500">General fund</text>
+<path d="M60 386V550" stroke="var(--green)" stroke-width="5" />
+<text x="100" y="490">$400,000: reported</text>
+<text x="28" y="600" font-weight="500">Airport Authority</text>
+```
+
 </MultipleChoice>
 
 ---
@@ -631,6 +657,21 @@ Bear City's reporting entity includes the Bear City Building Authority, a blende
   > The blended Building Authority is reported as funds of the city, and the fiduciary Pension Plan is reported in the fiduciary fund statements.
 
 The three kinds of component units are reported in different places. A blended component unit's funds are reported as funds of the primary government, in both the fund and the government-wide statements. A discretely presented component unit appears only in the government-wide statements, in its own rows and columns. A fiduciary component unit appears only in the fiduciary fund statements, never in the government-wide statements. So the Building Authority and the Pension Plan appear in the fund financial statements, and the Airport Authority does not.
+
+```drawing
+id: FIG-BAR-00913
+# The fund statements leave out discretely presented units
+text: A table. Building Authority, blended, Fund statements: Yes; Government-wide: Yes. Airport Authority, discretely presented, Fund statements: No; Government-wide: Yes. Pension Plan, fiduciary, Fund statements: Yes; Government-wide: No.
+table Component unit | Fund statements | Government-wide
+- Building Authority, blended | __Yes__ | Yes
+- Airport Authority, discretely presented | No | Yes
+- Pension Plan, fiduciary | __Yes__ | No
+[phone]
+table Unit | Funds | Government-wide
+- Building Authority | __Yes__ | Yes
+- Airport Authority | No | Yes
+- Pension Plan | __Yes__ | No
+```
 
 </MultipleChoice>
 

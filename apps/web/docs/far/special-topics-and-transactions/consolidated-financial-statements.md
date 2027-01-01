@@ -380,6 +380,27 @@ Polar Co., 80% owned by Bear Co., sold goods to Bear for \$200,000 in Year 2. Un
 
 Consolidated cost of goods sold is \$1,500,000 - \$200,000 - \$10,000 + \$16,000 = \$1,306,000. The \$10,000 of profit in Bear's beginning inventory was eliminated in the Year 1 statements; Bear sold those goods to outsiders in Year 2, so the group earns that profit now, and consolidated cost of goods sold is reduced. The \$16,000 in ending inventory is deferred until Bear sells those goods. Because the sales are upstream, the net \$6,000 reduction in consolidated income (\$16,000 - \$10,000) is shared 80% to Bear and 20% to the noncontrolling interest.
 
+```drawing
+id: FIG-FAR-01433
+# The profit from last year comes back as this year's waits
+text: A running total: Both companies, $1,500,000; sales to Bear, minus $200,000; in beginning inventory, minus $10,000; in ending inventory, plus $16,000; consolidated, $1,306,000. Cost of goods sold.
+bridge h=360 min=1200000 $
+- (start) Both // companies | 1500000
+- Sales to // Bear | -200000
+- In beginning // inventory | -10000
+- In ending // inventory | +16000
+- (total) Consolidated | 1306000
+small Cost of goods sold. The columns start at $1,200,000.
+[phone]
+table | Amount
+- Both companies | $1,500,000
+- Sales to Bear | (200,000)
+- In beginning inventory | (10,000)
+- In ending inventory | 16,000
+- (total) Consolidated | $1,306,000
+small Cost of goods sold. 
+```
+
 </MultipleChoice>
 
 ### Markups on Cost and Gross Margins on Sales {/* #markups-on-cost-and-gross-margins-on-sales */}
@@ -493,6 +514,16 @@ In Year 1, Bear Co. sold land that had cost it \$100,000 to Polar Co., its 80%-o
 
 The Year 1 gain was eliminated in consolidation, and the land stayed at its \$100,000 original cost to the group. In Year 3 the land leaves the group, so the deferred gain is realized, and the consolidated gain is \$150,000 - \$100,000 = \$50,000. The worksheet keeps Polar's \$20,000 gain and adds the \$30,000 deferred since Year 1.
 
+```drawing
+id: FIG-FAR-01434
+# Bear's gain waited until the land left the group
+text: A bar. The outside buyer's price: $150,000: $100,000 (the group's cost), $30,000 (Bear's gain, from Year 1) and $20,000 (Polar's gain).
+stack max=150000 The outside buyer's price: $150,000
+- gray 100000 $100,000 ;; The group's cost
+- green 30000 $30,000 ;; Bear's gain, // from Year 1
+- dark 20000 $20,000 ;; Polar's gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00643">
@@ -535,6 +566,25 @@ On January 1, Year 2, Polar Co., 75% owned by Bear Co., sold Bear equipment with
 
 Polar's gain was \$90,000 - (\$100,000 - \$40,000) = \$30,000. Bear depreciates its \$90,000 cost at \$15,000 a year, but the group's \$60,000 book value supports only \$10,000, so \$5,000 of the gain is realized each year through the lower consolidated depreciation. Polar's adjusted net income is \$300,000 - \$30,000 + \$5,000 = \$275,000, and the noncontrolling interest's 25% share is \$68,750.
 
+```drawing
+id: FIG-FAR-01435
+# The gain goes out, and a sixth of it comes back each year
+text: A running total: Polar's income, $300,000; gain on the sale, minus $30,000; Year 2's part of the gain, plus $5,000; adjusted income, $275,000. The noncontrolling share is 25%.
+bridge h=360 min=240000 $
+- (start) Polar's // income | 300000
+- Gain on // the sale | -30000
+- Year 2's part // of the gain | +5000
+- (total) Adjusted // income | 275000
+small The columns start at $240,000. The noncontrolling share is 25%.
+[phone]
+table | Amount
+- Polar's income | $300,000
+- Gain on the sale | (30,000)
+- Year 2's part of the gain | 5,000
+- (total) Adjusted income | $275,000
+small The noncontrolling share is 25%.
+```
+
 </MultipleChoice>
 
 ---
@@ -574,6 +624,18 @@ Polar Co., an 80%-owned subsidiary of Bear Co., has \$1,000,000 face amount of b
   > This deducts the whole \$20,000 discount from the \$400,000 face amount bought. Only 40% of the discount, \$8,000, relates to the bonds Bear acquired.
 
 From the group's point of view, Bear's purchase retires 40% of Polar's bonds: the group now owes that money to itself. The carrying amount retired is 40% × \$980,000 = \$392,000, and the price was \$410,000, so consolidated income for Year 2 includes an \$18,000 loss that neither company recorded. The other \$600,000 of face amount is still owed to outsiders and stays in consolidated debt.
+
+```drawing
+id: FIG-FAR-01436
+# Bear paid more than the debt that it retired
+text: Bars to compare. Polar's bonds: $980,000: $588,000 (still owed to outsiders) and $392,000 (retired: 40%). What Bear paid: $410,000: $392,000 (the debt retired) and $18,000 (loss).
+stack max=980000 Polar's bonds: $980,000
+- gray 588000 $588,000 ;; Still owed to outsiders
+- green 392000 $392,000 ;; Retired: 40%
+stack max=980000 What Bear paid: $410,000
+- green 392000 $392,000 ;; The debt retired
+- dark 18000 $18,000 ;; Loss
+```
 
 </MultipleChoice>
 
@@ -781,6 +843,19 @@ On July 1, Year 1, Bear Co. acquired 80% of the voting stock of Polar Co. For Ye
   > This includes Polar's revenue for the whole year. Revenue Polar earned before July 1 belongs to the period before Bear controlled it.
 
 The consolidated income statement includes the parent's revenues for the full year and the subsidiary's only for the period after the acquisition, and it eliminates sales between them. Polar's revenue after July 1 is \$600,000 × 6/12 = \$300,000, so consolidated revenue is \$1,000,000 + \$300,000 - \$50,000 = \$1,250,000.
+
+```drawing
+id: FIG-FAR-01437
+# Polar's first six months belong to its old owners
+text: A timeline. January 1. July 1: Bear gets control. December 31. A period: Polar's $300,000: left out. A period: Polar's $300,000: counted. The $50,000 that Polar sold to Bear then comes out.
+timeline 0..12
+- 0 w=300 January 1
+- 6 w=420 July 1 ;; Bear gets control
+- 12 w=300 December 31
+- span gray 0..6 Polar's $300,000: left out
+- span green 6..12 Polar's $300,000: counted
+small The $50,000 that Polar sold to Bear then comes out.
+```
 
 </MultipleChoice>
 
@@ -1094,6 +1169,18 @@ On December 31, Year 2, Bear Co. sold 15% of Polar Co.'s voting stock to outside
   > This is the gain in Bear's own books, the price less the \$150,000 cost of the shares sold (15/90 of \$900,000). In consolidation, a sale that keeps control produces no gain.
 
 A change in ownership that does not cost the parent control is an equity transaction. The noncontrolling interest is adjusted for its larger share: 15% × \$1,600,000 = \$240,000, which takes it to \$400,000 (25% of \$1,600,000). The difference between the \$270,000 received and that \$240,000 adjustment, \$30,000, goes to Bear's additional paid-in capital, and no gain or loss appears in consolidated net income.
+
+```drawing
+id: FIG-FAR-01438
+# Bear's books show a gain, and consolidation shows none
+text: Bars to compare. The $270,000, in Bear's own books: $150,000 (cost of the shares sold) and $120,000 (gain). The same $270,000, in consolidation: $240,000 (the new owners' share of Polar) and $30,000 (paid-in capital).
+stack max=270000 The $270,000, in Bear's own books
+- gray 150000 $150,000 ;; Cost of the shares sold
+- dark 120000 $120,000 ;; Gain
+stack max=270000 The same $270,000, in consolidation
+- gray 240000 $240,000 ;; The new owners' share of Polar
+- green 30000 $30,000 ;; Paid-in capital
+```
 
 </MultipleChoice>
 

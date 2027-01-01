@@ -78,6 +78,16 @@ In the Year 2 audit of Grizzly Inc., the auditor wants to use items from its Yea
 
 Before using information from previous audits as evidence in the current audit, the auditor evaluates whether it remains relevant and reliable. Prior-year substantive evidence about balances, such as a confirmation or test counts, usually provides little or no evidence for the current period, because the balances have turned over. Grizzly's new accounting system makes last year's understanding of the sales process out of date. A legal opinion on an arrangement whose terms have not changed is the kind of exception the standards allow, and reading the current agreements is how the auditor confirms that nothing has changed.
 
+```drawing
+id: FIG-AUD-00829
+# Old evidence lasts only as long as the facts behind it
+text: Questions in order. Is it about a balance that turns over? If yes: Confirmation and test counts: no use. Has what it describes changed? If yes: Sales process: new system in March. At the end: The attorney's opinion still helps.
+fork
+- Is it about a balance that turns over? | Yes > Confirmation and test counts: no use
+- Has what it describes changed? | Yes > Sales process: new system in March
+- (end) The attorney's opinion still helps
+```
+
 </MultipleChoice>
 
 ---
@@ -143,6 +153,19 @@ The audit team for Polar Inc. uses its firm's AI tool to read all 2,000 of Polar
 
 Information is not reliable just because software produced it, and that includes the audit team's own tools. The auditor remains fully responsible for the evidence, so the team must understand the tool, supervise its use, and review its output like any other work. That means asking what data went in, what the tool does with the data, who can change the tool or its settings, and whether it could produce plausible but wrong results. Checking a selection of the unflagged contracts as well as the flagged ones addresses that last risk.
 
+```drawing
+id: FIG-AUD-00831
+# The tool can be wrong in two ways
+text: A table. 85 flagged, Return right: Right; No return right: False alarm. 1,915 not flagged, Return right: Missed by the tool; No return right: Right.
+table Contracts | Return right | No return right
+- 85 flagged | Right | False alarm
+- 1,915 not flagged | __=yellow Missed by the tool__ | Right
+[phone]
+table Contracts | Return right | None
+- 85 flagged | Right | False alarm
+- 1,915 others | __=yellow Missed__ | Right
+```
+
 </MultipleChoice>
 
 ---
@@ -194,6 +217,16 @@ An auditor assesses the existence of Kodiak Partners' equipment at a remote site
   > A scope limitation arises when evidence cannot be obtained. Here it can be obtained by inspection; its cost does not make it unavailable.
 
 Most audit evidence is persuasive rather than conclusive, and the auditor may weigh cost when choosing among procedures that give evidence of similar quality. But the difficulty, time, or cost of a procedure is not in itself a valid basis for omitting a procedure for which there is no alternative, or for settling for less persuasive evidence. Inspection is the only procedure that gives sufficient evidence of a significant risk, so the auditor performs it. The register and photographs are Kodiak's own records, a representation is management's word, and a scope limitation arises only when evidence cannot be obtained, not when it is expensive.
+
+```drawing
+id: FIG-AUD-00833
+# Cost can break a tie, but it cannot excuse a gap
+text: Questions in order. Would another procedure do as well? If yes: Choose the cheaper one. Can the equipment be inspected at all? If no: Scope limitation. At the end: Spend the $15,000, and inspect it.
+fork
+- Would another procedure do as well? | Yes > Choose the cheaper one
+- Can the equipment be inspected at all? | No > Scope limitation
+- (end) Spend the $15,000, and inspect it
+```
 
 </MultipleChoice>
 
@@ -324,6 +357,17 @@ During the year, Kodiak Partners borrowed \$800,000 from a bank on a three-year 
 
 Evidence is generally more reliable when it comes from an independent source outside the entity, when the auditor obtains it directly, when it is documentary rather than oral, and when it is an original rather than a copy. The bank's confirmation has all four features. Each generalization has exceptions: information from an outside source is less reliable if the source is not knowledgeable or is not independent of the entity.
 
+```drawing
+id: FIG-AUD-00834
+# Only the confirmation never passes through Kodiak
+text: The path of four pieces of evidence to the auditor. The bank's confirmation comes straight from the bank. The copy of the note came from the bank and was kept by Kodiak. The treasury's schedule and the controller's word both start at Kodiak.
+svg h=358
+<text x="540" y="36" class="ax" text-anchor="start">Bank</text><text x="1110" y="36" class="ax" text-anchor="middle">Kodiak</text><text x="1680" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="100">Confirmation</text><path d="M560 86H1660" stroke="var(--green)" stroke-width="5" /><circle cx="560" cy="86" r="13" fill="var(--green)" /><circle cx="1660" cy="86" r="13" fill="var(--green)" /><text x="0" y="178">Copy of the note</text><path d="M560 164H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="560" cy="164" r="13" fill="var(--quiet)" /><circle cx="1110" cy="164" r="13" fill="var(--quiet)" /><circle cx="1660" cy="164" r="13" fill="var(--quiet)" /><text x="0" y="256">Treasury's schedule</text><path d="M1110 242H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="1110" cy="242" r="13" fill="var(--quiet)" /><circle cx="1660" cy="242" r="13" fill="var(--quiet)" /><text x="0" y="334">Controller's word</text><path d="M1110 320H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="1110" cy="320" r="13" fill="var(--quiet)" /><circle cx="1660" cy="320" r="13" fill="var(--quiet)" />
+[phone]
+svg h=530
+<text x="0" y="36" class="ax" text-anchor="start">Bank</text><text x="380" y="36" class="ax" text-anchor="middle">Kodiak</text><text x="760" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="110">Confirmation</text><path d="M20 148H740" stroke="var(--green)" stroke-width="5" /><circle cx="20" cy="148" r="13" fill="var(--green)" /><circle cx="740" cy="148" r="13" fill="var(--green)" /><text x="0" y="228">Copy of the note</text><path d="M20 266H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="20" cy="266" r="13" fill="var(--quiet)" /><circle cx="380" cy="266" r="13" fill="var(--quiet)" /><circle cx="740" cy="266" r="13" fill="var(--quiet)" /><text x="0" y="346">Treasury's schedule</text><path d="M380 384H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="380" cy="384" r="13" fill="var(--quiet)" /><circle cx="740" cy="384" r="13" fill="var(--quiet)" /><text x="0" y="464">Controller's word</text><path d="M380 502H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="380" cy="502" r="13" fill="var(--quiet)" /><circle cx="740" cy="502" r="13" fill="var(--quiet)" />
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00452">
@@ -384,6 +428,17 @@ The auditor's test counts of Panda Industries' inventory, traced in both directi
 
 Evidence about one assertion cannot compensate for a lack of evidence about another. The floor-to-sheet test counts address completeness, the sheet-to-floor test counts address existence, and the contracts address rights. None of these shows whether goods that have not sold in more than a year are worth their recorded cost, so the auditor adds a valuation procedure, such as comparing their costs with expected selling prices less costs to sell. More test counts, in either direction or on another day, would only add to evidence the auditor already has.
 
+```drawing
+id: FIG-AUD-00836
+# More counts would not fill the gap
+text: A bar. Evidence about Panda's inventory so far: Existence (sheet to floor), Completeness (floor to sheet), Rights (contracts) and Valuation (nothing yet).
+stack max=100 Evidence about Panda's inventory so far
+- gray 25 Existence ;; Sheet to floor
+- gray 25 Completeness ;; Floor to sheet
+- gray 25 Rights ;; Contracts
+- (hatch) 25 __Valuation__ ;; Nothing yet
+```
+
 </MultipleChoice>
 
 ### Evaluating Evidence With Skepticism {/* #evaluating-evidence-with-skepticism */}
@@ -441,6 +496,19 @@ The auditor of Sloth Security obtains the June bank statement and the general le
   > Observation is watching others perform a process, such as watching the accountant prepare the reconciliation.
 
 The seven types of audit procedures are inspection, observation, external confirmation, recalculation, reperformance, analytical procedures, and inquiry. Recalculation and reperformance are easy to confuse: recalculation checks the arithmetic of something the entity produced, while reperformance redoes the entity's procedure or control independently. Preparing the reconciliation from the bank statement and the ledger is reperformance. Depending on its purpose, the same procedure could serve as a test of the reconciliation control or as a substantive test of the cash balance.
+
+```drawing
+id: FIG-AUD-00838
+# Did the auditor check Sloth's work, or do it again?
+text: A table. Recalculation, Starts from: Sloth's reconciliation; What the auditor does: Checks its arithmetic. Reperformance, Starts from: Bank statement and ledger; What the auditor does: Prepares a new one.
+table | Starts from | What the auditor does
+- Recalculation | Sloth's reconciliation | Checks its arithmetic
+- __Reperformance__ | Bank statement and ledger | Prepares a new one
+[phone]
+table | Starts from | The auditor
+- Recalculate | Sloth's work | Checks the math
+- __Reperform__ | Bank and ledger | Does it again
+```
 
 </MultipleChoice>
 
@@ -545,6 +613,27 @@ The auditor of Polar Inc. is deciding how to select items for four tests. For wh
 
 The standards describe three means of selecting items: all items, specific items, and audit sampling. Examining all items is most appropriate when the population is a small number of large items, when a significant risk is not addressed well enough by other means, or when a system's repetitive calculation can be rechecked for every item with an automated tool. Seven large investment purchases fit the first case. The other three populations hold thousands of small or routine items, where sampling gives a conclusion about the whole population at a fraction of the cost.
 
+```drawing
+id: FIG-AUD-00840
+# Only one population is small enough to test in full
+text: Columns. Sales invoices: 14,000. Purchase orders: 6,000. Customer balances: 2,500. Investment purchases: 7. Number of items. The 7 investments average $800,000 each.
+columns h=320
+- gray Sales // invoices | 14000
+- gray Purchase // orders | 6000
+- gray Customer // balances | 2500
+- green Investment // purchases | 7
+small Number of items. The 7 investments average $800,000 each.
+[phone]
+stack max=14000 Sales invoices
+- gray 14000 14,000
+stack max=14000 Purchase orders
+- gray 6000 6,000
+stack max=14000 Customer balances
+- gray 2500 2,500
+stack max=14000 Investment purchases
+- green 120 __7__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00458">
@@ -561,6 +650,17 @@ Grizzly Inc.'s accounts receivable total \$6,000,000. The auditor confirms every
   > Results for specific items describe only those items. The untested balances total twelve times performance materiality, so the auditor obtains evidence about them separately.
 
 Confirming every balance over a threshold is selecting specific items, not audit sampling, so the results describe only the balances confirmed and cannot be projected to the others. The auditor then asks whether the untested balances could hold a material misstatement. At \$1,800,000, twelve times performance materiality, they could, so the auditor applies procedures to them, such as confirming a sample or performing substantive analytical procedures. The \$21,000 found is accumulated as a misstatement of the confirmed balances.
+
+```drawing
+id: FIG-AUD-00841
+# The untested part is twelve times performance materiality
+text: Bars to compare. Receivables of $6,000,000: $4,200,000 (every balance over $50,000) and $1,800,000 (not tested). Performance materiality: $150,000.
+stack max=6000000 Receivables of $6,000,000
+- gray 4200000 $4,200,000 ;; Every balance over $50,000
+- green 1800000 $1,800,000 ;; __Not tested__
+stack max=6000000 Performance materiality
+- dark 150000 $150,000
+```
 
 </MultipleChoice>
 
@@ -670,6 +770,19 @@ The auditor of Bear Co. wants evidence that all goods Bear received in the last 
 
 The direction of testing determines the assertion tested. To test completeness, the auditor starts from an independent record of what happened, such as receiving reports or shipping documents, and traces forward to the accounting records. To test existence or occurrence, the auditor starts from the recorded items and vouches back to support. Selecting from the journal can never reveal an item that is missing from it.
 
+```drawing
+id: FIG-AUD-00842
+# A missing purchase shows only from the receiving reports
+text: Two lists. The receiving reports have five deliveries, and the purchases journal has four of them. Going from each report to the journal finds the delivery that was not recorded. Starting from the journal would never find it.
+svg h=350
+<text x="0" y="38" font-weight="600">Receiving reports</text><path d="M0 58H560" stroke="var(--text)" stroke-width="3" /><text x="1120" y="38">Purchases journal</text><path d="M1120 58H1680" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="560" height="40" fill="var(--line)" /><rect x="1120" y="78" width="560" height="40" fill="var(--line)" /><path d="M574 98H1106M1092 86L1106 98L1092 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="560" height="40" fill="var(--line)" /><rect x="1120" y="134" width="560" height="40" fill="var(--line)" /><path d="M574 154H1106M1092 142L1106 154L1092 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="560" height="40" fill="var(--green)" /><rect x="1122" y="192" width="556" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M574 210H1106M1092 198L1106 210L1092 222" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="246" width="560" height="40" fill="var(--line)" /><rect x="1120" y="246" width="560" height="40" fill="var(--line)" /><path d="M574 266H1106M1092 254L1106 266L1092 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="560" height="40" fill="var(--line)" /><rect x="1120" y="302" width="560" height="40" fill="var(--line)" /><path d="M574 322H1106M1092 310L1106 322L1092 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Starting from the journal, no one would look for the missing one.
+[phone]
+svg h=350
+<text x="0" y="38" font-weight="600">Receiving reports</text><path d="M0 58H290" stroke="var(--text)" stroke-width="3" /><text x="470" y="38">Purchases journal</text><path d="M470 58H760" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="290" height="40" fill="var(--line)" /><rect x="470" y="78" width="290" height="40" fill="var(--line)" /><path d="M304 98H456M442 86L456 98L442 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="290" height="40" fill="var(--line)" /><rect x="470" y="134" width="290" height="40" fill="var(--line)" /><path d="M304 154H456M442 142L456 154L442 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="290" height="40" fill="var(--green)" /><rect x="472" y="192" width="286" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M304 210H456M442 198L456 210L442 222" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="246" width="290" height="40" fill="var(--line)" /><rect x="470" y="246" width="290" height="40" fill="var(--line)" /><path d="M304 266H456M442 254L456 266L442 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="290" height="40" fill="var(--line)" /><rect x="470" y="302" width="290" height="40" fill="var(--line)" /><path d="M304 322H456M442 310L456 322L442 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Starting from the journal, no one would look for the missing one.
+```
+
 </MultipleChoice>
 
 ## Review Questions {/* #review-questions */}
@@ -708,6 +821,19 @@ Kodiak Corp.'s auditor plans to use a report of annual revenue for four regions 
 
 Before using information produced by the entity, the auditor obtains evidence about its accuracy and completeness and evaluates whether it is precise and detailed enough for the auditor's purpose. Kodiak's report passes the first test, but annual totals for four regions cannot support an expectation of each store's monthly sales. The auditor needs a report by store and month, which it would also test for accuracy and completeness, for example by agreeing its total to the general ledger.
 
+```drawing
+id: FIG-AUD-00844
+# Four totals cannot test each store's months
+text: Two pictures. The report gives four blocks, one total for each region for the whole year. The comparison needs a fine grid, with a row for each store and a column for each month.
+svg h=400
+<text x="0" y="40">What the report gives</text><rect x="0" y="70" width="600" height="56" fill="var(--line)" /><rect x="0" y="134" width="600" height="56" fill="var(--line)" /><rect x="0" y="198" width="600" height="56" fill="var(--line)" /><rect x="0" y="262" width="600" height="56" fill="var(--line)" /><text x="0" y="380" class="ax">A region's whole year</text>
+<text x="840" y="40">What the test needs</text><rect x="840" y="70" width="44" height="24" fill="var(--line)" /><rect x="892" y="70" width="44" height="24" fill="var(--line)" /><rect x="944" y="70" width="44" height="24" fill="var(--line)" /><rect x="996" y="70" width="44" height="24" fill="var(--line)" /><rect x="1048" y="70" width="44" height="24" fill="var(--line)" /><rect x="1100" y="70" width="44" height="24" fill="var(--line)" /><rect x="1152" y="70" width="44" height="24" fill="var(--line)" /><rect x="1204" y="70" width="44" height="24" fill="var(--line)" /><rect x="1256" y="70" width="44" height="24" fill="var(--line)" /><rect x="1308" y="70" width="44" height="24" fill="var(--line)" /><rect x="1360" y="70" width="44" height="24" fill="var(--line)" /><rect x="1412" y="70" width="44" height="24" fill="var(--line)" /><rect x="840" y="102" width="44" height="24" fill="var(--line)" /><rect x="892" y="102" width="44" height="24" fill="var(--line)" /><rect x="944" y="102" width="44" height="24" fill="var(--line)" /><rect x="996" y="102" width="44" height="24" fill="var(--line)" /><rect x="1048" y="102" width="44" height="24" fill="var(--line)" /><rect x="1100" y="102" width="44" height="24" fill="var(--line)" /><rect x="1152" y="102" width="44" height="24" fill="var(--line)" /><rect x="1204" y="102" width="44" height="24" fill="var(--line)" /><rect x="1256" y="102" width="44" height="24" fill="var(--line)" /><rect x="1308" y="102" width="44" height="24" fill="var(--line)" /><rect x="1360" y="102" width="44" height="24" fill="var(--line)" /><rect x="1412" y="102" width="44" height="24" fill="var(--line)" /><rect x="840" y="134" width="44" height="24" fill="var(--line)" /><rect x="892" y="134" width="44" height="24" fill="var(--line)" /><rect x="944" y="134" width="44" height="24" fill="var(--line)" /><rect x="996" y="134" width="44" height="24" fill="var(--line)" /><rect x="1048" y="134" width="44" height="24" fill="var(--line)" /><rect x="1100" y="134" width="44" height="24" fill="var(--line)" /><rect x="1152" y="134" width="44" height="24" fill="var(--line)" /><rect x="1204" y="134" width="44" height="24" fill="var(--line)" /><rect x="1256" y="134" width="44" height="24" fill="var(--line)" /><rect x="1308" y="134" width="44" height="24" fill="var(--line)" /><rect x="1360" y="134" width="44" height="24" fill="var(--line)" /><rect x="1412" y="134" width="44" height="24" fill="var(--line)" /><rect x="840" y="166" width="44" height="24" fill="var(--line)" /><rect x="892" y="166" width="44" height="24" fill="var(--line)" /><rect x="944" y="166" width="44" height="24" fill="var(--line)" /><rect x="996" y="166" width="44" height="24" fill="var(--line)" /><rect x="1048" y="166" width="44" height="24" fill="var(--line)" /><rect x="1100" y="166" width="44" height="24" fill="var(--line)" /><rect x="1152" y="166" width="44" height="24" fill="var(--line)" /><rect x="1204" y="166" width="44" height="24" fill="var(--line)" /><rect x="1256" y="166" width="44" height="24" fill="var(--line)" /><rect x="1308" y="166" width="44" height="24" fill="var(--line)" /><rect x="1360" y="166" width="44" height="24" fill="var(--line)" /><rect x="1412" y="166" width="44" height="24" fill="var(--line)" /><rect x="840" y="198" width="44" height="24" fill="var(--line)" /><rect x="892" y="198" width="44" height="24" fill="var(--line)" /><rect x="944" y="198" width="44" height="24" fill="var(--line)" /><rect x="996" y="198" width="44" height="24" fill="var(--line)" /><rect x="1048" y="198" width="44" height="24" fill="var(--line)" /><rect x="1100" y="198" width="44" height="24" fill="var(--line)" /><rect x="1152" y="198" width="44" height="24" fill="var(--line)" /><rect x="1204" y="198" width="44" height="24" fill="var(--line)" /><rect x="1256" y="198" width="44" height="24" fill="var(--line)" /><rect x="1308" y="198" width="44" height="24" fill="var(--line)" /><rect x="1360" y="198" width="44" height="24" fill="var(--line)" /><rect x="1412" y="198" width="44" height="24" fill="var(--line)" /><rect x="840" y="230" width="44" height="24" fill="var(--line)" /><rect x="892" y="230" width="44" height="24" fill="var(--line)" /><rect x="944" y="230" width="44" height="24" fill="var(--line)" /><rect x="996" y="230" width="44" height="24" fill="var(--line)" /><rect x="1048" y="230" width="44" height="24" fill="var(--line)" /><rect x="1100" y="230" width="44" height="24" fill="var(--line)" /><rect x="1152" y="230" width="44" height="24" fill="var(--line)" /><rect x="1204" y="230" width="44" height="24" fill="var(--line)" /><rect x="1256" y="230" width="44" height="24" fill="var(--line)" /><rect x="1308" y="230" width="44" height="24" fill="var(--line)" /><rect x="1360" y="230" width="44" height="24" fill="var(--green)" /><rect x="1412" y="230" width="44" height="24" fill="var(--line)" /><rect x="840" y="262" width="44" height="24" fill="var(--line)" /><rect x="892" y="262" width="44" height="24" fill="var(--line)" /><rect x="944" y="262" width="44" height="24" fill="var(--line)" /><rect x="996" y="262" width="44" height="24" fill="var(--line)" /><rect x="1048" y="262" width="44" height="24" fill="var(--line)" /><rect x="1100" y="262" width="44" height="24" fill="var(--line)" /><rect x="1152" y="262" width="44" height="24" fill="var(--line)" /><rect x="1204" y="262" width="44" height="24" fill="var(--line)" /><rect x="1256" y="262" width="44" height="24" fill="var(--line)" /><rect x="1308" y="262" width="44" height="24" fill="var(--line)" /><rect x="1360" y="262" width="44" height="24" fill="var(--line)" /><rect x="1412" y="262" width="44" height="24" fill="var(--line)" /><rect x="840" y="294" width="44" height="24" fill="var(--line)" /><rect x="892" y="294" width="44" height="24" fill="var(--line)" /><rect x="944" y="294" width="44" height="24" fill="var(--line)" /><rect x="996" y="294" width="44" height="24" fill="var(--line)" /><rect x="1048" y="294" width="44" height="24" fill="var(--line)" /><rect x="1100" y="294" width="44" height="24" fill="var(--line)" /><rect x="1152" y="294" width="44" height="24" fill="var(--line)" /><rect x="1204" y="294" width="44" height="24" fill="var(--line)" /><rect x="1256" y="294" width="44" height="24" fill="var(--line)" /><rect x="1308" y="294" width="44" height="24" fill="var(--line)" /><rect x="1360" y="294" width="44" height="24" fill="var(--line)" /><rect x="1412" y="294" width="44" height="24" fill="var(--line)" /><text x="840" y="380" class="ax">A store's one month</text>
+[phone]
+svg h=340
+<text x="0" y="36">The report gives</text><rect x="0" y="62" width="340" height="46" fill="var(--line)" /><rect x="0" y="116" width="340" height="46" fill="var(--line)" /><rect x="0" y="170" width="340" height="46" fill="var(--line)" /><rect x="0" y="224" width="340" height="46" fill="var(--line)" /><text x="0" y="328" class="ax">A region's year</text>
+<text x="400" y="36">The test needs</text><rect x="400" y="62" width="22" height="19" fill="var(--line)" /><rect x="430" y="62" width="22" height="19" fill="var(--line)" /><rect x="460" y="62" width="22" height="19" fill="var(--line)" /><rect x="490" y="62" width="22" height="19" fill="var(--line)" /><rect x="520" y="62" width="22" height="19" fill="var(--line)" /><rect x="550" y="62" width="22" height="19" fill="var(--line)" /><rect x="580" y="62" width="22" height="19" fill="var(--line)" /><rect x="610" y="62" width="22" height="19" fill="var(--line)" /><rect x="640" y="62" width="22" height="19" fill="var(--line)" /><rect x="670" y="62" width="22" height="19" fill="var(--line)" /><rect x="700" y="62" width="22" height="19" fill="var(--line)" /><rect x="730" y="62" width="22" height="19" fill="var(--line)" /><rect x="400" y="89" width="22" height="19" fill="var(--line)" /><rect x="430" y="89" width="22" height="19" fill="var(--line)" /><rect x="460" y="89" width="22" height="19" fill="var(--line)" /><rect x="490" y="89" width="22" height="19" fill="var(--line)" /><rect x="520" y="89" width="22" height="19" fill="var(--line)" /><rect x="550" y="89" width="22" height="19" fill="var(--line)" /><rect x="580" y="89" width="22" height="19" fill="var(--line)" /><rect x="610" y="89" width="22" height="19" fill="var(--line)" /><rect x="640" y="89" width="22" height="19" fill="var(--line)" /><rect x="670" y="89" width="22" height="19" fill="var(--line)" /><rect x="700" y="89" width="22" height="19" fill="var(--line)" /><rect x="730" y="89" width="22" height="19" fill="var(--line)" /><rect x="400" y="116" width="22" height="19" fill="var(--line)" /><rect x="430" y="116" width="22" height="19" fill="var(--line)" /><rect x="460" y="116" width="22" height="19" fill="var(--line)" /><rect x="490" y="116" width="22" height="19" fill="var(--line)" /><rect x="520" y="116" width="22" height="19" fill="var(--line)" /><rect x="550" y="116" width="22" height="19" fill="var(--line)" /><rect x="580" y="116" width="22" height="19" fill="var(--line)" /><rect x="610" y="116" width="22" height="19" fill="var(--line)" /><rect x="640" y="116" width="22" height="19" fill="var(--line)" /><rect x="670" y="116" width="22" height="19" fill="var(--line)" /><rect x="700" y="116" width="22" height="19" fill="var(--line)" /><rect x="730" y="116" width="22" height="19" fill="var(--line)" /><rect x="400" y="143" width="22" height="19" fill="var(--line)" /><rect x="430" y="143" width="22" height="19" fill="var(--line)" /><rect x="460" y="143" width="22" height="19" fill="var(--line)" /><rect x="490" y="143" width="22" height="19" fill="var(--line)" /><rect x="520" y="143" width="22" height="19" fill="var(--line)" /><rect x="550" y="143" width="22" height="19" fill="var(--line)" /><rect x="580" y="143" width="22" height="19" fill="var(--line)" /><rect x="610" y="143" width="22" height="19" fill="var(--line)" /><rect x="640" y="143" width="22" height="19" fill="var(--line)" /><rect x="670" y="143" width="22" height="19" fill="var(--line)" /><rect x="700" y="143" width="22" height="19" fill="var(--line)" /><rect x="730" y="143" width="22" height="19" fill="var(--line)" /><rect x="400" y="170" width="22" height="19" fill="var(--line)" /><rect x="430" y="170" width="22" height="19" fill="var(--line)" /><rect x="460" y="170" width="22" height="19" fill="var(--line)" /><rect x="490" y="170" width="22" height="19" fill="var(--line)" /><rect x="520" y="170" width="22" height="19" fill="var(--line)" /><rect x="550" y="170" width="22" height="19" fill="var(--line)" /><rect x="580" y="170" width="22" height="19" fill="var(--line)" /><rect x="610" y="170" width="22" height="19" fill="var(--line)" /><rect x="640" y="170" width="22" height="19" fill="var(--line)" /><rect x="670" y="170" width="22" height="19" fill="var(--line)" /><rect x="700" y="170" width="22" height="19" fill="var(--line)" /><rect x="730" y="170" width="22" height="19" fill="var(--line)" /><rect x="400" y="197" width="22" height="19" fill="var(--line)" /><rect x="430" y="197" width="22" height="19" fill="var(--line)" /><rect x="460" y="197" width="22" height="19" fill="var(--line)" /><rect x="490" y="197" width="22" height="19" fill="var(--line)" /><rect x="520" y="197" width="22" height="19" fill="var(--line)" /><rect x="550" y="197" width="22" height="19" fill="var(--line)" /><rect x="580" y="197" width="22" height="19" fill="var(--line)" /><rect x="610" y="197" width="22" height="19" fill="var(--line)" /><rect x="640" y="197" width="22" height="19" fill="var(--line)" /><rect x="670" y="197" width="22" height="19" fill="var(--green)" /><rect x="700" y="197" width="22" height="19" fill="var(--line)" /><rect x="730" y="197" width="22" height="19" fill="var(--line)" /><rect x="400" y="224" width="22" height="19" fill="var(--line)" /><rect x="430" y="224" width="22" height="19" fill="var(--line)" /><rect x="460" y="224" width="22" height="19" fill="var(--line)" /><rect x="490" y="224" width="22" height="19" fill="var(--line)" /><rect x="520" y="224" width="22" height="19" fill="var(--line)" /><rect x="550" y="224" width="22" height="19" fill="var(--line)" /><rect x="580" y="224" width="22" height="19" fill="var(--line)" /><rect x="610" y="224" width="22" height="19" fill="var(--line)" /><rect x="640" y="224" width="22" height="19" fill="var(--line)" /><rect x="670" y="224" width="22" height="19" fill="var(--line)" /><rect x="700" y="224" width="22" height="19" fill="var(--line)" /><rect x="730" y="224" width="22" height="19" fill="var(--line)" /><rect x="400" y="251" width="22" height="19" fill="var(--line)" /><rect x="430" y="251" width="22" height="19" fill="var(--line)" /><rect x="460" y="251" width="22" height="19" fill="var(--line)" /><rect x="490" y="251" width="22" height="19" fill="var(--line)" /><rect x="520" y="251" width="22" height="19" fill="var(--line)" /><rect x="550" y="251" width="22" height="19" fill="var(--line)" /><rect x="580" y="251" width="22" height="19" fill="var(--line)" /><rect x="610" y="251" width="22" height="19" fill="var(--line)" /><rect x="640" y="251" width="22" height="19" fill="var(--line)" /><rect x="670" y="251" width="22" height="19" fill="var(--line)" /><rect x="700" y="251" width="22" height="19" fill="var(--line)" /><rect x="730" y="251" width="22" height="19" fill="var(--line)" /><text x="400" y="328" class="ax">A store's month</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00462">
@@ -724,6 +850,16 @@ Bear Co.'s auditor sends a positive confirmation request to a customer that owes
   > Evidence from outside the entity is more reliable because the outside party is independent of management. A customer owned by Bear's CEO is not, so its reply carries less weight.
 
 Reliability depends on the source as well as on how the evidence reached the auditor. Evidence from outside the entity is generally more reliable because the outside party is independent of management, but each generalization has exceptions. A customer owned by Bear's CEO is not independent, so its confirmation carries less weight even though it came directly to the auditor in writing. The auditor seeks corroborating evidence the CEO is less able to shape, such as the shipping documents for the underlying sales and the customer's payments after year-end traced to Bear's bank statements, and considers the related party relationship in its other procedures.
+
+```drawing
+id: FIG-AUD-00845
+# Both sides of the balance lead to one person
+text: Bear's CEO: Runs Bear Co.: Says that $600,000 is owed; Owns the customer: Confirms the $600,000.
+tree
+- Bear's CEO
+  - Runs Bear Co. ;; Says that $600,000 is owed
+  - Owns the customer ;; Confirms the $600,000
+```
 
 </MultipleChoice>
 
@@ -758,5 +894,18 @@ An auditor is concerned that Polar Inc. recorded fictitious sales late in the ye
   > Confirmations are useful, but they are not the only evidence of occurrence. Vouching recorded sales to shipping documents and customer orders addresses the risk directly.
 
 The direction of testing determines the assertion tested. The risk here is fictitious sales, an occurrence risk, so the auditor selects from the sales recorded in the last two weeks and vouches them to shipping documents and customer orders. Tracing shipping documents forward to the journal tests completeness. Doubling the selection does not help, because more evidence cannot make up for evidence that is not relevant to the assertion.
+
+```drawing
+id: FIG-AUD-00847
+# Starting from shipments, no one meets the false sale
+text: Two lists. The sales journal has five sales, and the shipping documents have four of them. The fifth sale is fictitious. Going from each shipping document to the journal never leads to it, however many documents are traced.
+svg h=350
+<text x="0" y="38" font-weight="600">Shipments</text><path d="M0 58H560" stroke="var(--text)" stroke-width="3" /><text x="1120" y="38">Sales journal</text><path d="M1120 58H1680" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="560" height="40" fill="var(--line)" /><rect x="1120" y="78" width="560" height="40" fill="var(--line)" /><path d="M574 98H1106M1092 86L1106 98L1092 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="560" height="40" fill="var(--line)" /><rect x="1120" y="134" width="560" height="40" fill="var(--line)" /><path d="M574 154H1106M1092 142L1106 154L1092 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="560" height="40" fill="var(--line)" /><rect x="1120" y="190" width="560" height="40" fill="var(--line)" /><path d="M574 210H1106M1092 198L1106 210L1092 222" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="2" y="248" width="556" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="1120" y="246" width="560" height="40" fill="var(--green)" /><rect x="0" y="302" width="560" height="40" fill="var(--line)" /><rect x="1120" y="302" width="560" height="40" fill="var(--line)" /><path d="M574 322H1106M1092 310L1106 322L1092 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small The fictitious sale has no shipping document to start from.
+[phone]
+svg h=350
+<text x="0" y="38" font-weight="600">Shipments</text><path d="M0 58H290" stroke="var(--text)" stroke-width="3" /><text x="470" y="38">Sales journal</text><path d="M470 58H760" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="290" height="40" fill="var(--line)" /><rect x="470" y="78" width="290" height="40" fill="var(--line)" /><path d="M304 98H456M442 86L456 98L442 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="290" height="40" fill="var(--line)" /><rect x="470" y="134" width="290" height="40" fill="var(--line)" /><path d="M304 154H456M442 142L456 154L442 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="290" height="40" fill="var(--line)" /><rect x="470" y="190" width="290" height="40" fill="var(--line)" /><path d="M304 210H456M442 198L456 210L442 222" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="2" y="248" width="286" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="470" y="246" width="290" height="40" fill="var(--green)" /><rect x="0" y="302" width="290" height="40" fill="var(--line)" /><rect x="470" y="302" width="290" height="40" fill="var(--line)" /><path d="M304 322H456M442 310L456 322L442 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small The fictitious sale has no shipping document to start from.
+```
 
 </MultipleChoice>

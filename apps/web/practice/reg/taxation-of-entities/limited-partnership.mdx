@@ -48,6 +48,18 @@ In 2025, Dana contributed \$40,000 of cash to become a limited partner in Panda 
 
 Dana's basis at the start of 2026 is \$40,000 + \$60,000 + \$10,000 - \$8,000 = \$102,000, enough to absorb the \$70,000 loss. The loss must then clear the at-risk limit. Her amount at risk counts what she could actually lose: \$40,000 of cash, plus her \$10,000 share of income, less the \$8,000 distribution, or \$42,000. Her \$60,000 share of the truck loan adds to basis but not to the amount at risk, because it is ordinary nonrecourse debt: qualified nonrecourse financing is limited to debt for the activity of holding real property. So \$42,000 of the loss is allowed under the at-risk rules, and the other \$28,000 is suspended until her amount at risk grows.
 
+```drawing
+id: FIG-REG-01089
+# The truck loan is basis, but it is not at risk
+text: Bars to compare. Dana's basis: $102,000: $42,000 (at risk: cash and income kept in) and $60,000 (share of the truck loan). Dana's loss: $70,000: $42,000 (allowed) and $28,000 (suspended).
+stack max=102000 Dana's basis: $102,000
+- green 42000 $42,000 ;; At risk: cash and income kept in
+- (hatch) 60000 $60,000 ;; Share of the truck loan
+stack max=102000 Dana's loss: $70,000
+- green 42000 $42,000 ;; Allowed
+- gray 28000 $28,000 ;; Suspended
+```
+
 </MultipleChoice>
 
 ## Passive activity treatment {/* #passive-activity-treatment */}
@@ -68,6 +80,18 @@ At January 1, 2026, Pat, a limited partner who has never worked in Kodiak Partne
   > The sale frees both the \$24,000 of suspended losses and the \$6,000 loss for 2026. They first offset the \$10,000 gain, and the rest offsets Pat's wages.
 
 A limited partner who does not materially participate has passive losses, which offset only passive income until the partner disposes of the interest. Pat has no other passive activities, so the losses carried into 2026 are suspended. When Pat sells the entire interest in a fully taxable sale to an unrelated buyer, all of the activity's losses are freed: the \$24,000 carried forward and the \$6,000 for 2026, \$30,000 in all. They offset the \$10,000 gain on the sale, and the remaining \$20,000 is deductible against Pat's wages.
+
+```drawing
+id: FIG-REG-01090
+# The sale frees the old loss and this year's
+text: Bars to compare. Losses from Kodiak: $30,000: $24,000 (carried into 2026) and $6,000 (from 2026). What they come off, now that Pat has sold: $10,000 (the gain) and $20,000 (Pat's wages).
+stack max=30000 Losses from Kodiak: $30,000
+- gray 24000 $24,000 ;; Carried into 2026
+- dark 6000 $6,000 ;; From 2026
+stack max=30000 What they come off, now that Pat has sold
+- green 10000 $10,000 ;; The gain
+- green 20000 $20,000 ;; Pat's wages
+```
 
 </MultipleChoice>
 
@@ -118,5 +142,19 @@ What amounts of their 2026 income from Polar are self-employment income for Lee 
   > This adds Lee's share of interest income. Interest is investment income, not income from the partnership's trade or business, so it is not self-employment income for any partner.
 
 A general partner's distributive share of ordinary business income is self-employment income, and so is a guaranteed payment for services. Lee's self-employment income is \$40,000 + \$24,000 = \$64,000; his \$2,000 share of interest income is excluded. A limited partner's distributive share of ordinary business income is generally not self-employment income under §1402(a)(13), and Dana received no guaranteed payment for services, so her self-employment income from Polar is \$0. Her share of interest income is excluded for the same reason as Lee's.
+
+```drawing
+id: FIG-REG-01091
+# The same kind of income counts for Lee and not for Dana
+text: Bars to compare. Lee, the general partner: $40,000 (business income) and $24,000 (payment for services). Dana, a limited partner: $60,000 (business income). The short pieces are interest, which counts for neither.
+stack max=66000 Lee, the general partner
+- green 40000 $40,000 ;; Business income
+- green 24000 $24,000 ;; Payment for services
+- (hatch) 2000
+stack max=66000 Dana, a limited partner
+- (hatch) 60000 $60,000 ;; Business income
+- (hatch) 3000
+small The short pieces are interest, which counts for neither.
+```
 
 </MultipleChoice>

@@ -148,6 +148,22 @@ Bear Co., a nonissuer, hires as its controller the first cousin of the senior on
 
 When a relationship is not addressed by a specific rule or interpretation, the member applies the conceptual framework: identify the threats, evaluate their significance, apply safeguards to eliminate them or reduce them to an acceptable level, and decline or end the service if no safeguard works. A cousin is neither immediate family nor a close relative, so the senior's close tie to Bear's controller creates a familiarity threat that the firm must evaluate, not an automatic impairment and not a matter it can ignore.
 
+```drawing
+id: FIG-AUD-01554
+# A cousin stands outside both circles of family
+text: Immediate family: Spouse, dependents; Nearly the member's own rules. Close relatives: Parents, siblings, grown children; Rules of their own. Everyone else: A cousin, a friend; Weigh the threat, add safeguards.
+buckets
+- Immediate family
+  - Spouse, dependents
+  - Nearly the member's own rules
+- Close relatives
+  - Parents, siblings, // grown children
+  - Rules of their own
+- Everyone else
+  - __A cousin__, a friend
+  - Weigh the threat, add safeguards
+```
+
 </MultipleChoice>
 
 ---
@@ -209,6 +225,19 @@ The valuation group of Panda Industries' audit firm, for a fixed fee now paid, d
   > A self-interest threat would arise if the firm stood to gain from the result, for example through a fee based on the value. The fee was fixed and has been paid.
 
 A self-review threat arises whenever the firm will later audit something its own people produced, such as a depreciation schedule, a valuation, or a system. Here the audit team must evaluate an intangible asset recorded at the value the firm's valuation group determined. Naming the threat is the first step; the firm then checks whether a specific interpretation addresses the service, and one does. Under the interpretation on appraisal, valuation, and actuarial services, a valuation whose result is material and that involves a significant degree of subjectivity, as a business combination valuation does, impairs independence, and no safeguard can cure it.
+
+```drawing
+id: FIG-AUD-01555
+# The firm would end up checking its own number
+text: A timeline. The valuation group: Sets the value. Panda: Records that value. The audit team: Audits that value. A period: The firm. A period: The client. A period: The same firm.
+timeline 0..10 pad=0
+- 1.5 w=420 The valuation group ;; Sets the value
+- 5 w=340 Panda ;; Records that value
+- 8.5 w=400 The audit team ;; Audits that value
+- span green 0..3.3 The firm
+- span gray 3.3..6.7 The client
+- span green 6.7..10 __The same firm__
+```
 
 </MultipleChoice>
 
@@ -319,6 +348,17 @@ Honeycomb & Hollow LLP belongs to a network of firms that share a brand name and
 
 Independence can reach beyond the firm to its network. Each network firm must be independent of the financial statement audit and review clients of the other network firms when the use of the audit or review report is not restricted. For other attest clients of network firms, the firm considers any threats it knows or has reason to believe the network firms' interests and relationships create. Only the general-use audit client meets the first test.
 
+```drawing
+id: FIG-AUD-01556
+# How far independence reaches into the network
+text: Questions in order. Does the network firm do attest work for the client? If no: No duty: tax returns. Is it an audit or a review? If no: Weigh known threats: covenant report. Is the report for general use? If no: Weigh known threats: lender's review. At the end: Honeycomb must be independent.
+fork
+- Does the network firm do attest work for the client? | No > No duty: tax returns
+- Is it an audit or a review? | No > Weigh known threats: covenant report
+- Is the report for general use? | No > Weigh known threats: lender's review
+- (end) Honeycomb must be independent
+```
+
 </MultipleChoice>
 
 #### The Period of the Professional Engagement {/* #the-period-of-the-professional-engagement */}
@@ -360,6 +400,20 @@ A CPA firm issued its Year 2 report on Panda Industries, a nonissuer, on March 1
   > The period of the professional engagement lasts for the whole relationship and ends only when one side gives notice or a report is issued, whichever is later. Neither side ended the relationship.
 
 The period of the professional engagement begins when the member signs an initial engagement letter or begins the attest work, lasts for the entire professional relationship, and ends with notice of termination by either side or the issuance of a report, whichever is later. Because neither Panda nor the firm ended the relationship, the period continued past the March 10 report and through May 15 to August 20. The partner's husband is immediate family, so his direct financial interest during that period impairs independence regardless of its size.
+
+```drawing
+id: FIG-AUD-01557
+# The report came out, but the engagement never ended
+text: A timeline of Year 3. The Year 2 report is issued on March 10. The husband buys Panda shares on May 15 and sells them on August 20. The next engagement letter is signed on September 1. Panda is the firm's client the whole time.
+timeline -30..215 pad=0
+- year gray -30..215 Year 3
+- 0 w=300 March 10 ;; Year 2 report
+- 66 w=260 May 15 ;; He buys
+- 155 w=250 August 20 ;; He sells
+- 188 ^ w=330 September 1 ;; Next letter
+- span gray row=2 -30..215 Panda is the firm's client, with no break
+- span green 66..155 __His Panda shares__
+```
 
 </MultipleChoice>
 
@@ -412,6 +466,19 @@ Honeycomb & Hollow LLP audits Cub Savings Bank, a nonissuer. A senior who has wo
 
 Loans between a covered member and an attest client generally impair independence. Two exceptions apply to loans from a financial institution client made under its normal lending procedures, terms, and requirements. Grandfathered loans, such as a home mortgage obtained before the lender became an attest client or before the borrower became a covered member, may be kept if they stay current under their original terms. Permitted loans, such as auto loans collateralized by the vehicle and consumer loans with a combined balance of \$10,000 or less by the due date, may be obtained at any time. The senior was already a covered member when she took out a home mortgage after the bank became an audit client, so that loan is neither, and independence is impaired.
 
+```drawing
+id: FIG-AUD-01558
+# The same mortgage, before and after
+text: A timeline. Home mortgage: May stay, if current. Bank becomes an audit client. Car loan, small credit card: Allowed at any time. Home mortgage: Impairs. A period: Not yet a covered member. A period: A covered member.
+timeline 0..12 pad=0
+- 2.3 w=330 Home mortgage ;; May stay, if current
+- 5 ^ w=520 Bank becomes an audit client
+- 7.2 w=400 Car loan, small credit card ;; Allowed at any time
+- 10.4 w=330 Home mortgage ;; __Impairs__
+- span gray 0..5 Not yet a covered member
+- span green 5..12 A covered member
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00015">
@@ -428,6 +495,19 @@ A partner on the audit of Grizzly Industries, a nonissuer, inherits 10 Grizzly s
   > The report date is the deadline for paying old fees, not for disposing of an unsolicited financial interest. Holding the shares until then would impair independence.
 
 A direct financial interest in an attest client normally impairs independence no matter how small. An unsolicited interest, such as an inheritance, does not impair independence if the covered member disposes of it as soon as practicable and no later than 30 days after learning of it and gaining the right to sell it. The partner learned of the shares on July 1 but gained the right to sell on July 20, so the 30 days run from July 20 to August 19, Year 2.
+
+```drawing
+id: FIG-AUD-01559
+# The 30 days wait until he can sell
+text: A timeline. June 10: Aunt dies. July 1: He learns of it. July 20: He can sell. August 19: The last day. A period: Not his to sell yet. A period: 30 days.
+timeline -4..78 pad=0
+- 0 w=280 June 10 ;; Aunt dies
+- 21 w=280 July 1 ;; He learns of it
+- 40 w=260 July 20 ;; He can sell
+- 70 w=260 __August 19__ ;; The last day
+- span gray 0..40 Not his to sell yet
+- span green 40..70 30 days
+```
 
 </MultipleChoice>
 
@@ -473,6 +553,18 @@ A senior auditor on Honeycomb & Hollow LLP's audit of Bear Co., a nonissuer, has
 
 The Code treats immediate family (spouse, spousal equivalent, and dependents) almost like the covered member, and close relatives (parents, siblings, and nondependent children) more leniently. For a member of the engagement team, a close relative impairs independence only by holding a key position at the client or by having a financial interest that is material to the relative and known to the team member (or that lets the relative significantly influence the client). The mother's role as CFO meets that test. The wife's indirect, immaterial interest, the brother's immaterial holding, and the sister's job outside a key position do not.
 
+```drawing
+id: FIG-AUD-01560
+# Three ways a close relative can impair independence
+text: Questions in order. Is it his wife or a dependent? If yes: His own rules apply. Does the relative hold a key position? If yes: Impaired: the mother, CFO. Is a known interest material to the relative? If yes: Impaired. Does it bring significant influence? If yes: Impaired. At the end: Not impaired: brother, sister.
+fork
+- Is it his wife or a dependent? | Yes > His own rules apply
+- Does the relative hold a key position? | Yes > __Impaired: the mother, CFO__
+- Is a known interest material to the relative? | Yes > Impaired
+- Does it bring significant influence? | Yes > Impaired
+- (end) Not impaired: brother, sister
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00017">
@@ -489,6 +581,17 @@ A senior manager at Honeycomb & Hollow LLP leaves the firm and, two months later
   > Fixed, immaterial amounts paid on a set schedule are what the rule permits, so this arrangement does not impair independence.
 
 When a former partner or professional employee joins an attest client in a key position, the firm's independence is impaired unless the individual has truly separated from the firm: amounts owed must be immaterial to the firm, the formula for the payments must stay fixed during the payout period, and the individual may not participate, or appear to participate, in the firm's business or be able to influence it. Payments tied to the firm's profits fail the fixed-formula test. The firm also considers the familiarity threat from her knowledge of the audit and may need safeguards.
+
+```drawing
+id: FIG-AUD-01561
+# When has a former manager really left the firm?
+text: Questions in order. Is the amount owed to her immaterial to the firm? If no: Impaired. Is the formula for the payments fixed? If no: Impaired: tied to profits. Is she out of the firm's business? If no: Impaired. At the end: Not impaired by her new job.
+fork
+- Is the amount owed to her immaterial to the firm? | No > Impaired
+- Is the formula for the payments fixed? | No > __Impaired: tied to profits__
+- Is she out of the firm's business? | No > Impaired
+- (end) Not impaired by her new job
+```
 
 </MultipleChoice>
 
@@ -576,6 +679,21 @@ Honeycomb & Hollow LLP audits Grizzly Industries, a nonissuer, which acquired Po
   > Evaluating a value that an independent appraiser produced is part of the audit itself, not a nonattest service, so it creates no self-review threat.
 
 Under the interpretation on appraisal, valuation, and actuarial services, independence is impaired when the results of the service would be material to the attest client's financial statements and the service involves a significant degree of subjectivity. Valuing the customer lists from the Polar acquisition meets both tests. The trademark valuation is subjective but immaterial, and the pension valuation is material but ordinarily not significantly subjective, so neither impairs independence if the general requirements for nonattest services are met. Auditing an outside appraiser's work is audit work, not a service the firm performs for Grizzly.
+
+```drawing
+id: FIG-AUD-01562
+# It takes both, material and subjective
+text: A table. Customer lists, Material?: Yes; Subjective?: Yes; Independence: Impaired. Trademarks, Material?: No; Subjective?: Yes; Independence: Kept. Pension liability, Material?: Yes; Subjective?: Not very; Independence: Kept.
+table Valuation of | Material? | Subjective? | Independence
+- Customer lists | Yes | Yes | __Impaired__
+- Trademarks | No | Yes | Kept
+- Pension liability | Yes | Not very | Kept
+[phone]
+table | Material? | Subjective?
+- Customer lists | __Yes__ | __Yes__
+- Trademarks | No | Yes
+- Pension liability | Yes | Not very
+```
 
 </MultipleChoice>
 
@@ -714,6 +832,16 @@ Panda Industries, a nonissuer, is moving its general ledger to a new vendor's sy
 
 Connecting a client's financial system to another one, or moving old data into it, is allowed when the firm uses a third-party vendor's tool and the general requirements are met. It impairs independence when the firm writes the code that does it, because the firm has then developed part of a system that it will audit. Operating the system afterward impairs independence as well. The CFO's skill does not help with the services that are not allowed.
 
+```drawing
+id: FIG-AUD-01563
+# The firm may use a tool, but not build one
+text: Questions in order. A vendor's own tool? If no: Impaired: the firm built it. Run by Panda after? If no: Impaired. At the end: Independent.
+stairs
+- A vendor's // own tool? | No > Impaired: the firm built it
+- Run by // Panda after? | No > Impaired
+- (end) Independent
+```
+
 </MultipleChoice>
 
 #### Recruiting and Lending Staff {/* #recruiting-and-lending-staff */}
@@ -750,6 +878,18 @@ Grizzly Inc., a nonissuer, is hiring a controller and asks its auditor for help.
 
 A controller holds a key position, and the AICPA Code's limits on help with hiring are stricter there than for other jobs. The firm may advise on the job description, interview the client's candidates, and advise on their competence. It may recommend candidates only if it names more than one and does not rank them. Searching for candidates, checking references, negotiating, and hiring impair independence. That Grizzly makes the final choice is needed for any help at all, but it does not make those steps acceptable.
 
+```drawing
+id: FIG-AUD-01564
+# Where the auditor may step into the search
+text: Five steps of hiring a controller, in order. The firm may advise on the job description and may interview candidates. Finding candidates, checking references, and making the offer are Grizzly's alone.
+timeline 0..10 pad=0
+- 1 w=300 Write the job description ;; __May advise__
+- 3 w=300 Find candidates ;; Only Grizzly
+- 5 w=300 Interview them ;; __May help__
+- 7 w=300 Check references ;; Only Grizzly
+- 9 w=300 Hire ;; Only Grizzly
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02105">
@@ -766,6 +906,18 @@ Polar Inc., a nonissuer, borrows a staff accountant from its auditor after a sud
   > The arrangement may last only a short time, presumed to be no more than 30 days. A four-month loan makes the firm a source of regular staff.
 
 Lending staff to an attest client impairs independence unless every safeguard is met. The need is unexpected and hard to meet in any other way, the loan is not expected to happen again, and it lasts only a short time, presumed to be no more than 30 days. The person does nothing that the rules on nonattest services prohibit and has no part in an attest engagement for any period that includes the loan, and a capable person at the client supervises. A loan planned for four months fails the test on time.
+
+```drawing
+id: FIG-AUD-01565
+# Four months fails only one test, but that is enough
+text: Questions in order. Is the need sudden, and hard to meet elsewhere? If no: Impaired. Is the loan short, about 30 days at most? If no: Impaired: four months. Will the accountant stay out of the audit? If no: Impaired. Does a capable person at Polar supervise? If no: Impaired. At the end: Not impaired.
+fork
+- Is the need sudden, and hard to meet elsewhere? | No > Impaired
+- Is the loan short, about 30 days at most? | No > __Impaired: four months__
+- Will the accountant stay out of the audit? | No > Impaired
+- Does a capable person at Polar supervise? | No > Impaired
+- (end) Not impaired
+```
 
 </MultipleChoice>
 
@@ -853,6 +1005,18 @@ The IRS examines a tax return that Kodiak Corp., a nonissuer, had its auditor pr
 
 The AICPA Code draws its line for tax disputes at the courthouse door. The firm may represent an attest client before the IRS in an examination or an appeal, if the client agrees before the firm commits it to a specific resolution. Representing the client in court impairs independence, whether the court is the Tax Court, a district court, the Court of Federal Claims, or a state court of the same kind. Kodiak would need another firm to represent it there.
 
+```drawing
+id: FIG-AUD-01566
+# The firm stops at the courthouse door
+text: A timeline. IRS examination. IRS appeal. Tax Court. A period: The firm may represent Kodiak. A period: Another firm.
+timeline 0..10 pad=0
+- 1.5 w=300 IRS examination
+- 4.6 w=300 IRS appeal
+- 8.5 w=300 Tax Court
+- span green 0..6.6 The firm may represent Kodiak
+- span gray 6.6..10 __Another firm__
+```
+
 </MultipleChoice>
 
 #### Several Services at Once, and Services Before the Audit {/* #several-services-at-once-and-services-before-the-audit */}
@@ -879,6 +1043,21 @@ Ursa Security, a nonissuer, hires a CPA firm in May, Year 3, to audit its Year 2
   > Signing a check impairs independence even in an emergency, and Year 2 is the period under audit.
 
 Signing checks is a management responsibility that impairs independence during both the period that the statements cover and the engagement. Such a service is excused only if it was provided before the engagement began, related to periods before the ones that the statements cover, and another firm audited the statements for those earlier periods. Checks signed only in Year 1, a year that another firm audited, meet all three. Checks signed in Year 2 fail the second condition, however long ago they stopped.
+
+```drawing
+id: FIG-AUD-01567
+# Only the Year 1 checks are old enough
+text: A timeline. Another firm's audit. The statements to audit. May: Hired. A period: Checks here are excused. A period: Checks here impair independence.
+timeline 0..30 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- year gray 24..30 Year 3
+- 6 w=480 Another firm's audit
+- 18 w=480 The statements to audit
+- 28 w=260 May ;; Hired
+- span green 0..12 Checks here are __excused__
+- span gray 12..30 Checks here impair independence
+```
 
 </MultipleChoice>
 
@@ -950,6 +1129,24 @@ If all of these fees are still unpaid when the report is issued, what amount of 
 
 Under the interpretation on unpaid fees, a threat is not at an acceptable level if, when the current-year report is issued, unpaid fees, billed or not, are both significant to the firm and for professional services provided more than one year before the report date. One year before March 10, Year 3, is March 10, Year 2. The tax planning (September, Year 1) and the Year 1 audit (January and February, Year 2) both fall before that date: \$15,000 + \$45,000 = \$60,000. Independence is impaired unless the firm applies safeguards that bring the threat down to an acceptable level, such as collecting enough that the rest is insignificant or agreeing on a payment schedule. The rule covers fees for all professional services, attest and nonattest alike.
 
+```drawing
+id: FIG-AUD-01568
+# One line in time splits the unpaid fees
+text: A timeline. Fees for work before March 10, Year 2, are more than one year old when the report is issued on March 10, Year 3: $15,000 for tax planning in September, Year 1, and $45,000 for the audit in January and February, Year 2. The $8,000 for April and the $20,000 for November, Year 2, are not.
+timeline 6.8..28 pad=0
+- year gray 6.8..12 Year 1
+- year gray 12..24 Year 2
+- year gray 24..28 Year 3
+- 8.5 w=260 September ;; $15,000
+- 13.6 w=230 January // and February ;; $45,000
+- 14.3 ^ w=400 March 10 ;; One year before
+- 16.2 w=180 April ;; $8,000
+- 22.5 w=260 November ;; $20,000
+- 26.3 w=260 March 10 ;; Report
+- span green 6.8..14.3 Too old: __$60,000__
+- span gray 14.3..26.3 One year or less
+```
+
 </MultipleChoice>
 
 ### Gifts and Entertainment {/* #gifts-and-entertainment */}
@@ -1001,6 +1198,17 @@ Honeycomb & Hollow LLP audits Polar Inc., a nonissuer. Which of the following wo
   > Litigation against a different firm does not put Honeycomb and Polar on opposite sides, so it creates no adverse interest threat for Honeycomb.
 
 Actual or threatened litigation between a firm and its attest client creates an adverse interest threat. Independence is impaired when present management sues the firm over deficiencies in its attest work, when the firm sues present management for fraud or deceit, or when management expresses an intention to sue over the attest work and the firm concludes a claim is probable. A class action in which the firm and Polar are co-defendants, an immaterial dispute unrelated to the audit, and a suit against another firm do not by themselves impair independence.
+
+```drawing
+id: FIG-AUD-01569
+# Not every lawsuit puts the two on opposite sides
+text: Questions in order. Is Polar on the other side from the firm? If no: Not impaired: class action. Is it about the firm's attest work? If no: Not impaired: small tax bill. Has management sued, or is a claim probable? If no: Not impaired yet. At the end: Independence is impaired.
+fork
+- Is Polar on the other side from the firm? | No > Not impaired: class action
+- Is it about the firm's attest work? | No > Not impaired: small tax bill
+- Has management sued, or is a claim probable? | No > Not impaired yet
+- (end) Independence is impaired
+```
 
 </MultipleChoice>
 
@@ -1081,6 +1289,20 @@ An assistant controller, an AICPA member, concludes that deferring an inventory 
   > Going along with accounting she believes is materially misleading would subordinate her judgment, which the Integrity and Objectivity Rule forbids.
 
 The subordination of judgment interpretation sets out a sequence. The member first considers whether the supervisor's position is an acceptable alternative; here it is not, because it would materially misstate the statements. She then discusses her concerns with the supervisor, which she has done. Because the controller still refuses, she takes the matter to the appropriate higher levels, such as the CFO, senior management, or the audit committee. Only if that fails does she consider documenting the matter, leaving, communicating with third parties, and consulting legal counsel.
+
+```drawing
+id: FIG-AUD-01570
+# The next step is up, not out
+text: A timeline. Is the position acceptable?: No: it is material. Tell the supervisor: She refuses. Tell the CFO, or the committee. Write it down, leave, go outside. A period: Done. A period: Next. A period: Only if that fails.
+timeline 0..12 pad=0
+- 1.5 w=360 Is the position acceptable? ;; No: it is material
+- 4.5 w=340 Tell the supervisor ;; She refuses
+- 7.5 w=340 __Tell the CFO__, or the committee
+- 10.5 w=360 Write it down, leave, go outside
+- span gray 0..6 Done
+- span green 6..9 Next
+- span gray 9..12 Only if that fails
+```
 
 </MultipleChoice>
 
@@ -1204,6 +1426,20 @@ Honeycomb & Hollow LLP audits the financial statements of Bear Co. It also prepa
 
 The Contingent Fees Rule prohibits contingent fees for any service to a client for whom the firm performs an audit, review, examination of prospective financial information, or compilation used by third parties without an independence disclosure, and for preparing an original or amended tax return or a refund claim for any client. The Commissions and Referral Fees Rule prohibits commissions involving the same attest clients and requires disclosure of those it permits. Polar is only a tax client, and the cost-reduction study is not tax return preparation, so the contingent fee is allowed.
 
+```drawing
+id: FIG-AUD-01571
+# Both the client and the service have to pass
+text: A table. A tax return, Bear, audit client: Prohibited; Polar, tax client: Prohibited. A cost-reduction study, Bear, audit client: Prohibited; Polar, tax client: Allowed.
+table Contingent fee for | Bear, audit client | Polar, tax client
+- A tax return | Prohibited | Prohibited
+- A cost-reduction study | Prohibited | __Allowed__
+[phone]
+table Contingent fee | Bear | Polar
+- A tax return | No | No
+- A cost study | No | __Yes__
+small Bear is an audit client. Polar is only a tax client.
+```
+
 </MultipleChoice>
 
 ### Referral Fees {/* #referral-fees */}
@@ -1230,6 +1466,19 @@ Honeycomb & Hollow LLP audits Grizzly Industries, a nonissuer. At Grizzly's requ
   > Disclosure to the client is the one condition the rule places on referral fees, so the fee must be disclosed.
 
 The Commissions and Referral Fees Rule draws a line between commissions and referral fees. Commissions, for recommending products or services supplied by others, are prohibited for clients for whom the firm performs audits, reviews, and similar attest services, and must be disclosed when permitted. Referral fees, for recommending the services of a CPA or paid to obtain a client, are not prohibited for any client but must be disclosed. Because the \$2,000 is a referral fee for another CPA firm's services, Honeycomb may accept it once it discloses the fee to Grizzly. The cost of the study does not change the answer.
+
+```drawing
+id: FIG-AUD-01572
+# Recommending a CPA is not recommending a product
+text: A table. A product: a commission, Audit client: Prohibited; Tax client only: Allowed, if disclosed. Another CPA: a referral fee, Audit client: Allowed, if disclosed; Tax client only: Allowed, if disclosed.
+table Paid for recommending | Audit client | Tax client only
+- A product: a commission | Prohibited | Allowed, if disclosed
+- Another CPA: a referral fee | __Allowed, if disclosed__ | Allowed, if disclosed
+[phone]
+table Paid for | Audit client | Tax client
+- A product | Prohibited | If disclosed
+- Another CPA | __If disclosed__ | If disclosed
+```
 
 </MultipleChoice>
 
@@ -1276,6 +1525,22 @@ Bear Co. dismisses its CPA firm without paying the \$12,000 fee for its Year 2 a
   > Records the client provided must be returned regardless of unpaid fees, so the firm cannot hold everything until it is paid.
 
 The records requests interpretation of the Acts Discreditable Rule sorts records into four categories. The contracts and bank statements are client-provided records, which the firm must return in response to the request, absent extenuating circumstances within 45 days, even though Bear owes \$12,000. Member-prepared records (such as adjusting entry schedules needed to complete the client's books) and the member's work products (deliverables the firm was engaged to prepare) may be withheld if fees due for that specific work are unpaid, and work products may also be withheld if the work is incomplete, to comply with professional standards, or because of threatened or pending litigation. The firm's audit documentation is its own working papers, which it need not provide.
+
+```drawing
+id: FIG-AUD-01573
+# The unpaid fee holds back some papers, but not Bear's own
+text: Bear's own papers: Contracts, bank statements; Returned, paid or not. The firm's work for Bear: Entries for its books, reports; May wait for their own fee. The firm's working papers: Audit documentation; Never owed.
+buckets
+- Bear's own papers
+  - Contracts, bank statements
+  - __Returned, paid or not__
+- The firm's work for Bear
+  - Entries for its books, reports
+  - May wait for their own fee
+- The firm's working papers
+  - Audit documentation
+  - Never owed
+```
 
 </MultipleChoice>
 
@@ -1381,6 +1646,18 @@ A CPA firm's only service for Cub Supply is compiling financial statements for C
 
 The Contingent Fees Rule prohibits contingent fees for clients for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that a third party will use when the report does not disclose a lack of independence. A compilation report may disclose that the firm is not independent, and Cub's does. Cub is therefore not a covered client, and a fee based on shipping savings is not one for a tax return or refund claim, so the firm may accept it.
 
+```drawing
+id: FIG-AUD-01574
+# One sentence in the report opens the door
+text: Questions in order. Does the firm audit or review Cub? If yes: Prohibited. Will someone else use the compilation? If no: Allowed. Does the report say that the firm is not independent? If no: Prohibited. Is the fee for a tax return or a refund claim? If yes: Prohibited. At the end: The 30% fee is allowed.
+fork
+- Does the firm audit or review Cub? | Yes > Prohibited
+- Will someone else use the compilation? | No > Allowed
+- Does the report say that the firm is not independent? | No > Prohibited
+- Is the fee for a tax return or a refund claim? | Yes > Prohibited
+- (end) The 30% fee is allowed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00031">
@@ -1432,6 +1709,17 @@ Honeycomb & Hollow LLP audits Kodiak Corp., a nonissuer, and its lead engagement
 
 The Denver tax partner is a covered member because he is a partner in the office where the lead engagement partner primarily practices. His mother, his sister, and his nondependent son are close relatives. For a partner who is covered only because of his office, a close relative's financial interest impairs independence when he knows or has reason to believe it is material to the relative and it lets the relative exercise significant influence over the client. Only the sister's 30% stake meets both tests. The mother's 1% stake is material to her but gives her no significant influence, the son's is immaterial, and the staff accountant is not a covered member at all.
 
+```drawing
+id: FIG-AUD-01575
+# For this partner's relatives, it takes both
+text: Questions in order. Is he a covered member? If no: No rule: the staff accountant. Is the stock material to the relative? If no: Not impaired: the son. Does it give her significant influence? If no: Not impaired: the mother, 1%. At the end: Impaired: the sister, 30%.
+fork
+- Is he a covered member? | No > No rule: the staff accountant
+- Is the stock material to the relative? | No > Not impaired: the son
+- Does it give her significant influence? | No > Not impaired: the mother, 1%
+- (end) Impaired: the sister, 30%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00034">
@@ -1449,6 +1737,18 @@ A senior on Honeycomb & Hollow LLP's audit of Panda Industries, a nonissuer, rec
 
 A member of the attest engagement team who is considering employment with an attest client must report the offer to an appropriate person in the firm and step off the engagement until the offer is rejected or employment is no longer being sought. If she does accept and joins Panda as controller, the firm's independence would then depend on the rules for former employees: immaterial amounts owed under a fixed formula and no continued participation in the firm.
 
+```drawing
+id: FIG-AUD-01576
+# The offer takes her off the audit, before any answer
+text: A timeline. The offer: She reports it. She decides. She says no: She may return. A period: On the audit. A period: Off the audit.
+timeline 0..10 pad=0
+- 1.5 w=320 The offer ;; She reports it
+- 7 w=420 She decides
+- 9 ^ w=400 She says no ;; She may return
+- span gray 0..1.5 On the audit
+- span green 1.5..7 __Off the audit__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00035">
@@ -1465,5 +1765,15 @@ A CPA firm hires an outside provider to process the sales records of Bear Co., a
   > Before using a third-party service provider that will have access to confidential client information, the member should inform the client.
 
 Using a third-party service provider involves two steps under the Confidential Client Information Rule. First, the member informs the client that it will use a provider that will have access to the client's confidential information. Second, before disclosing that information, the member either has a contract requiring the provider to keep it confidential (and is reasonably assured the provider has procedures to do so) or obtains the client's specific consent. The firm has the contract, so the remaining step is to inform Bear.
+
+```drawing
+id: FIG-AUD-01577
+# The contract answers the second question, not the first
+text: Questions in order. Has Bear been told about the provider? If no: Tell Bear first. Does a contract keep the data confidential? (Bear's own consent would do as well). If no: Do not share. At the end: Share the records.
+fork
+- Has Bear been told about the provider? | No > __Tell Bear first__
+- Does a contract keep the data confidential? ;; Bear's own consent would do as well | No > Do not share
+- (end) Share the records
+```
 
 </MultipleChoice>

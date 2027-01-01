@@ -73,6 +73,16 @@ A security researcher with no connection to Polar Inc. probes its customer porta
 
 Hackers are sorted by intent and by permission. A black hat breaks in for gain or harm, a white hat tests with the owner's permission, and a gray hat probes without permission but without malicious intent. The researcher's intent was good, since she took nothing and reported the flaw, but she never had Polar's permission, and permission is what separates a white hat from the rest. That makes her a gray-hat hacker.
 
+```drawing
+id: FIG-ISC-00691
+# The gray hat stands between the other two
+text: A table. Black hat, Has permission?: No; Means harm?: Yes. Gray hat, Has permission?: No; Means harm?: No. White hat, Has permission?: Yes; Means harm?: No.
+table Hacker | Has permission? | Means harm?
+- Black hat | No | Yes
+- __Gray hat__ | No | No
+- White hat | Yes | No
+```
+
 </MultipleChoice>
 
 ### Stolen Credentials and Recruited Insiders {/* #stolen-credentials-and-recruited-insiders */}
@@ -170,6 +180,25 @@ Panda Industries' online store is unreachable for six hours because its servers 
 
 A distributed denial of service attack floods a server, application, or network with traffic from many sources at once, usually a botnet of compromised computers and devices, so legitimate users cannot reach it. It targets availability rather than stealing or changing data. Because attackers sometimes use a DDoS attack as a distraction, the security team should still watch for other activity while one is under way.
 
+```drawing
+id: FIG-ISC-00692
+# One store, and tens of thousands of uninvited visitors
+text: Many infected routers and cameras all send requests to one store's servers at the same time. The servers are busy answering them, so real customers cannot get in.
+svg h=340
+<many picture="router" count="40" across="10" x="0" y="0" size="60" step="67" />
+<text x="0" y="330">Infected routers and cameras</text>
+<arrow x="720" y="86" width="520" class="gray" text="Millions a minute" />
+<picture name="servers" x="1450" y="262" width="240" height="240" />
+<text x="1450" y="330" text-anchor="middle">No room for real customers</text>
+[phone]
+svg h=640 w=760
+<many picture="router" count="30" across="10" x="0" y="0" size="60" step="76" />
+<text x="0" y="280">Infected routers and cameras</text>
+<text class="ax" x="0" y="328">Millions of requests a minute</text>
+<picture name="servers" x="380" y="570" width="220" height="210" />
+<text x="380" y="630" text-anchor="middle">No room for real customers</text>
+```
+
 </MultipleChoice>
 
 ### Malware {/* #malware */}
@@ -200,6 +229,23 @@ Over two hours one night, malware spreads from one of Polar Inc.'s file servers 
   > A worm replicates itself and spreads across networks automatically by exploiting vulnerabilities, without any user action, as this malware did.
 
 Malware types differ in how they spread. A virus needs a user to run the infected file, and a Trojan horse needs a user to install it, but a worm spreads by itself through network vulnerabilities, which is how one can reach 140 servers overnight. Prompt patching of the vulnerable service, and segmentation that limits which servers can reach each other, are the main defenses.
+
+```drawing
+id: FIG-ISC-00693
+# From one server to 140 more, and no one clicked
+text: One infected file server and the 140 others that the worm copied itself to in two hours, through an unpatched flaw.
+svg h=300
+<picture name="servers" x="120" y="226" width="220" height="220" />
+<text x="120" y="290" text-anchor="middle">One server</text>
+<many name="server" count="140" across="28" x="410" y="0" size="36" step="45" />
+<text x="410" y="290">140 more in two hours, through one unpatched flaw</text>
+[phone]
+svg h=560 w=760
+<picture name="servers" x="100" y="180" width="180" height="180" />
+<text x="220" y="110">One server</text>
+<many name="server" count="140" across="20" x="0" y="230" size="30" step="38" />
+<text x="0" y="550">140 more, through one flaw</text>
+```
 
 </MultipleChoice>
 
@@ -235,6 +281,16 @@ A Bear Co. programmer adds code to the payroll program and moves it into product
   > A worm spreads itself across a network. This code never spread; it waited inside one program for its trigger.
 
 A logic bomb is malicious code hidden in a legitimate program that stays dormant until a condition is met, such as a date or, here, the programmer's own termination. Insiders who can change production code plant them, and the code is new, so antivirus software cannot recognize it. The control is over program changes: an independent review and approval of every change before it reaches production, with developers unable to move their own changes. Bear's programmer moved his own change, so no one else ever looked at it.
+
+```drawing
+id: FIG-ISC-00694
+# The code waited eight months for its trigger
+text: A timeline. The programmer's own change: No one else looks at it. Marked as terminated: The code erases the master file. A period: Hidden in a program that seems to work.
+timeline 0..8
+- 0 w=420 The programmer's own change ;; __No one else looks at it__
+- 8 w=420 Marked as terminated ;; The code erases the master file
+- span gray 0..8 Hidden in a program that seems to work
+```
 
 </MultipleChoice>
 
@@ -355,6 +411,16 @@ Kodiak Corp. employees who type their bank's correct address into a browser land
 
 Pharming redirects users who type a correct address to a fake site by corrupting DNS records, a DNS server's cache, or a computer's hosts file. Because the victims did nothing wrong, awareness training does little; the defenses are DNSSEC, tight control over changes to DNS records and hosts files, and heeding certificate warnings.
 
+```drawing
+id: FIG-ISC-00695
+# The right address, sent to the wrong place
+text: An employee: Types the bank's correct address. Kodiak's DNS server: Its records were changed. The attacker's server: A fake sign-in page.
+cards h=190
+- ![typing] An employee ;; Types the bank's correct address
+- ![servers] Kodiak's DNS server ;; __Its records were changed__
+- ![phishing] The attacker's server ;; A fake sign-in page
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00438">
@@ -371,6 +437,16 @@ Attackers altered a trade association website that Panda Industries' engineers v
   > Drive encryption protects data on a lost or stolen laptop. It does nothing to stop malware running on a laptop in use.
 
 This is a watering hole attack: the attackers compromised a legitimate site that their targets trust and visit often, and used it to exploit a known browser flaw. The defenses are those against malware delivered through the browser, chiefly prompt installation of security updates, along with web filtering and endpoint protection. Because the malware came from a site the engineers visited and not from a message, phishing defenses would not have helped.
+
+```drawing
+id: FIG-ISC-00696
+# The fix was out for three months, waiting to be installed
+text: A timeline. The fix is released. The website is altered: Laptops are infected. A period: Time to install the update.
+timeline 0..3
+- 0 w=340 The fix is released
+- 3 w=400 The website is altered ;; Laptops are infected
+- span green 0..3 Time to install the update
+```
 
 </MultipleChoice>
 
@@ -398,6 +474,25 @@ The phone of Bear Co.'s controller, which never leaves her possession, suddenly 
   > Smishing is phishing by text message, which tricks the victim into giving something up. The controller did not reply to or act on any text.
 
 In a SIM swapping attack, the attacker persuades the mobile carrier to move the victim's phone number to a new SIM card, often using personal details gathered beforehand. The victim's phone loses service, and the attacker receives the victim's calls and text messages, including login codes. A stolen password combined with text-message codes is therefore weaker protection than it looks; codes from an authenticator app or a hardware security key do not travel with the phone number.
+
+```drawing
+id: FIG-ISC-00697
+# The code follows the number, not the phone in her hand
+text: The bank texts a login code to the controller's number. The number has been moved to the attacker's phone, which gets the code. The controller's own phone has no service.
+svg h=360
+<picture name="bank" x="300" y="190" width="190" height="190" /><picture name="smartphone" x="840" y="190" width="190" height="190" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="smartphone" x="1380" y="190" width="190" height="190" /></g>
+<trail y="242" stops="300, 840" />
+<text x="300" y="306" text-anchor="middle">Bear's bank</text><text class="ax" x="300" y="352" text-anchor="middle">Texts a code to her number</text>
+<text x="840" y="306" text-anchor="middle">The attacker's phone</text><text class="ax" x="840" y="352" text-anchor="middle">Has her number now</text>
+<text x="1380" y="306" text-anchor="middle">Her own phone</text><text class="ax" x="1380" y="352" text-anchor="middle">No service</text>
+[phone]
+svg h=330 w=760
+<picture name="bank" x="125" y="160" width="160" height="160" /><picture name="smartphone" x="385" y="160" width="160" height="160" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="smartphone" x="640" y="160" width="160" height="160" /></g>
+<trail y="212" stops="125, 385" />
+<text x="125" y="276" text-anchor="middle">The bank</text><text class="ax" x="125" y="322" text-anchor="middle">Texts a code</text>
+<text x="385" y="276" text-anchor="middle">Attacker's</text><text class="ax" x="385" y="322" text-anchor="middle">Gets the code</text>
+<text x="640" y="276" text-anchor="middle">Hers</text><text class="ax" x="640" y="322" text-anchor="middle">No service</text>
+```
 
 </MultipleChoice>
 
@@ -428,6 +523,16 @@ A small group of internet addresses tried the same password on 1,800 Bear Co. em
 
 Password spraying turns the usual guessing attack sideways: one password against many accounts rather than many passwords against one. Each account sees one failure per round, so the lockout threshold of five never trips, and in a large user population a few people will have chosen the common password. The signs are failures spread evenly across accounts, the same password each round, and a common source.
 
+```drawing
+id: FIG-ISC-00698
+# Two tries on each account, three short of a lock
+text: A bar. Failed attempts on a typical account: 1 (first password), 1 (second password) and 3 more (before a lock).
+stack max=5 Failed attempts on a typical account
+- green 1 1 ;; First password
+- green 1 1 ;; Second password
+- (hatch) 3 3 more ;; Before a lock
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00441">
@@ -444,6 +549,17 @@ After a password spraying attack, Kodiak Corp. finds that 6 of its 2,400 employe
   > Encryption protects passwords in transit from interception. It does nothing to stop an attacker from guessing a weak password at the sign-in page.
 
 Both of the weak passwords meet Kodiak's length and complexity rules, which shows why complexity rules alone do not stop spraying. The attacker succeeds only when a user picked one of the common passwords being tried, so the best control short of multi-factor authentication is to refuse those passwords when they are set, as NIST's digital identity guidelines recommend. Monitoring for failures spread across many accounts would also help detect the next attempt.
+
+```drawing
+id: FIG-ISC-00699
+# "Welcome123!" passes every rule but the new one
+text: Questions in order. Does it have 10 characters or more? If no: Refused. Does it have a number and a symbol? If no: Refused. Is it on the list of common passwords? If yes: Refused: "Welcome123!". At the end: Accepted.
+fork
+- Does it have 10 characters or more? | No > Refused
+- Does it have a number and a symbol? | No > Refused
+- Is it on the list of common passwords? | Yes > __Refused: "Welcome123!"__
+- (end) Accepted
+```
 
 </MultipleChoice>
 
@@ -503,6 +619,15 @@ An attacker records a user's encrypted login message on Polar Inc.'s network and
 
 In a replay attack, the attacker captures valid authentication data or a valid message and sends it again later to impersonate the user. Because the attacker does not need to understand the message, encrypting it does not help on its own. The defense is to make each message usable only once, with a timestamp, a sequence number, or a one-time token that the server checks.
 
+```drawing
+id: FIG-ISC-00700
+# A one-time token makes the copy worthless
+text: A table. First, from the user, Today: Accepted; With a one-time token: Accepted. Again, from the attacker, Today: Accepted; With a one-time token: Refused.
+table The message arrives | Today | With a one-time token
+- First, from the user | Accepted | Accepted
+- Again, from the attacker | __Accepted__ | __Refused__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00443">
@@ -519,6 +644,16 @@ An attacker posts a comment with a hidden script in Polar Inc.'s customer forum.
   > SQL injection inserts commands into an input field so that the application's database query does something unintended. Here the target was other users' browsers, not the database.
 
 Cross-site scripting (XSS) and SQL injection both exploit software that trusts its input, but they hit different targets: SQL injection runs the attacker's commands against the application's database, while XSS delivers the attacker's script to other users' browsers. The defenses are input validation and encoding user-supplied content before displaying it, so that the browser shows a script as text instead of running it. Using the stolen tokens afterward is session hijacking, but the technique that planted the script is XSS.
+
+```drawing
+id: FIG-ISC-00701
+# The forum hands the script to every visitor
+text: The attacker: Posts a comment with a hidden script. Polar's forum: Shows the comment as it came. Each customer's browser: Runs it, sends the token.
+cards h=190
+- ![laptop-thief] The attacker ;; Posts a comment with a hidden script
+- ![monitor] Polar's forum ;; Shows the comment as it came
+- ![laptop] Each customer's browser ;; __Runs it, sends the token__
+```
 
 </MultipleChoice>
 
@@ -548,6 +683,19 @@ Kodiak Corp.'s expense system reads an employee's remaining allowance, confirms 
   > A buffer overflow sends more data than a memory buffer can hold. Nothing here was too long; the claims were ordinary.
 
 The system checks the remaining allowance and then acts on it, and four claims submitted at once all passed the check before any of them saved its deduction: a race condition. The employee received \$2,000 of approved claims against \$500 of allowance. Input validation cannot catch it because each claim is valid on its own. The fix is in the logic: lock the record, or deduct and check in one operation, so the check and the update cannot be separated.
+
+```drawing
+id: FIG-ISC-00702
+# Four claims spend the same $500
+text: Bars to compare. What was left of the allowance: $500. What the system approved: $500 (first claim), $500 (second), $500 (third) and $500 (fourth).
+stack max=2000 What was left of the allowance
+- gray 500 $500
+stack max=2000 What the system approved
+- gray 500 $500 ;; First claim
+- green 500 $500 ;; Second
+- green 500 $500 ;; Third
+- green 500 $500 ;; Fourth
+```
 
 </MultipleChoice>
 
@@ -611,6 +759,19 @@ An attacker enters Panda Industries' network with a phished password, uses an un
 
 The blueprint's stages are reconnaissance, gaining access, escalation of privileges, maintaining access, network exploitation, and covering tracks. Here the phished password was gaining access, the unpatched flaw was escalation, and the new account and remote-access program are maintaining access. That is why resetting a compromised password is not enough after an intrusion: responders must also look for new accounts and other ways the attacker has kept a way in.
 
+```drawing
+id: FIG-ISC-00703
+# The reset shuts one way in and leaves another open
+text: A timeline. Phished password: Gaining access. Unpatched flaw: Escalation of privileges. New account: Maintaining access. Password reset. A period: The password works. A period: Still works after the reset.
+timeline 0..4
+- 0 w=320 Phished password ;; Gaining access
+- 1 w=330 Unpatched flaw ;; Escalation of privileges
+- 2 w=330 New account ;; __Maintaining access__
+- 3 w=300 Password reset
+- span gray 0..3 The password works
+- span row=2 green 2..4 Still works after the reset
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00446">
@@ -627,6 +788,20 @@ After studying Panda Industries' website and employees for two weeks, an attacke
   > Weaponization is building the malicious payload. The attacker has turned what reconnaissance revealed into a booby-trapped spreadsheet but has not sent it.
 
 The Cyber Kill Chain's seven steps are reconnaissance, weaponization, delivery, exploitation, installation, command and control, and actions on objectives. The attacker finished reconnaissance (learning about Panda and its software) and then weaponization (building a spreadsheet that exploits the flaw). Delivery, the next step, would be emailing the file to Panda's purchasing staff. Weaponization happens on the attacker's own systems, so Panda cannot see it; its best chances to break the chain come at delivery (email filtering and trained staff) and exploitation (patching the spreadsheet program).
+
+```drawing
+id: FIG-ISC-00704
+# The file is built, and Panda has not seen it yet
+text: A timeline. Reconnaissance. Weaponization: The attacker is here. Delivery. Exploitation. Three more steps: Up to the attacker's goal. A period: Out of Panda's sight. A period: Best chances to stop it.
+timeline 0..4
+- 0 w=320 Reconnaissance
+- 1 w=320 __Weaponization__ ;; The attacker is here
+- 2 w=320 Delivery
+- 3 w=320 Exploitation
+- 4 w=320 Three more steps ;; Up to the attacker's goal
+- span gray 0..1.6 Out of Panda's sight
+- span green 2..3.6 Best chances to stop it
+```
 
 </MultipleChoice>
 
@@ -654,6 +829,19 @@ An attacker with administrator rights on Grizzly Inc.'s ERP server copied custom
   > More frequent review might catch some activity sooner, but logs deleted before the review leave nothing to review.
 
 Covering tracks is the stage in which an attacker deletes or alters logs. Logs kept only on the compromised system are under the attacker's control once the attacker has administrator rights, so the control is to send entries, as they are written, to a central log server or SIEM run by people outside the system's own administrators, ideally on storage that cannot be changed. An alert when a log is cleared or a system stops sending would also have flagged the deletion.
+
+```drawing
+id: FIG-ISC-00705
+# The logs need a home the attacker cannot open
+text: Kept only on the ERP server: Administrator rights open everything; The logs are deleted. Copied to a log server, entry by entry: Other people run it; The copy is still there.
+buckets h=180
+- ![eraser] Kept only on the ERP server
+  - Administrator rights open everything
+  - The logs are deleted
+- ![locked-files] Copied to a log server, entry by entry
+  - Other people run it
+  - __The copy is still there__
+```
 
 </MultipleChoice>
 
@@ -729,6 +917,24 @@ Kingfisher Industries installs 600 wireless temperature sensors on its factory f
 
 IoT devices often cannot protect themselves: limited computing power rules out security software and encryption, and missing firmware updates leave known flaws open. The control therefore goes around them. Putting the devices on their own network segment, allowed to reach only the systems they need, keeps a compromised device from becoming a path to the organization's data. Changing default credentials before installation closes the most common way in.
 
+```drawing
+id: FIG-ISC-00706
+# A sensor can reach its monitoring server, and nothing else
+text: Two groups of systems with a firewall between them. On one side are the 600 sensors and the server that reads them. On the other side are Kingfisher's corporate systems, which a compromised sensor cannot reach.
+svg h=300
+<rect x="0" y="0" width="690" height="220" fill="var(--track)" /><picture name="gauge" x="190" y="195" width="170" height="170" /><picture name="servers" x="500" y="195" width="170" height="170" />
+<picture name="firewall" x="840" y="195" width="180" height="170" />
+<rect x="990" y="0" width="690" height="220" fill="var(--track)" /><picture name="laptop" x="1180" y="195" width="170" height="170" /><picture name="database" x="1490" y="195" width="170" height="170" />
+<text x="0" y="286">600 sensors and their server</text><text x="990" y="286">Corporate systems, out of reach</text>
+[phone]
+svg h=760 w=760
+<rect x="0" y="0" width="760" height="190" fill="var(--track)" /><picture name="gauge" x="220" y="170" width="150" height="150" /><picture name="servers" x="540" y="170" width="150" height="150" />
+<text x="0" y="246">600 sensors and their server</text>
+<picture name="firewall" x="380" y="450" width="170" height="160" />
+<rect x="0" y="500" width="760" height="190" fill="var(--track)" /><picture name="laptop" x="220" y="670" width="150" height="150" /><picture name="database" x="540" y="670" width="150" height="150" />
+<text x="0" y="746">Corporate systems, out of reach</text>
+```
+
 </MultipleChoice>
 
 ### Mobile Technologies {/* #mobile-technologies */}
@@ -788,6 +994,16 @@ All 300 Polar Inc. employees use one shared Wi-Fi password. An attacker who lear
   > Segmentation limits what devices on the real network can reach. The twin is not on Polar's network at all, so segmentation does nothing to stop laptops from joining it.
 
 An evil twin imitates a legitimate network's name, and with a shared password it can imitate the password too, because a shared password proves only that both sides know it. Enterprise authentication with certificates (802.1X) reverses the question: the laptop verifies the network's certificate before it connects, which the attacker cannot copy. An always-on VPN would protect traffic sent through a twin but would not keep laptops from joining it.
+
+```drawing
+id: FIG-ISC-00707
+# The twin can copy everything but the certificate
+text: A table. Name, Polar's network: Polar's; The evil twin: The same. Password, Polar's network: The shared one; The evil twin: The same. Certificate, Polar's network: Polar's; The evil twin: Cannot be copied.
+table | Polar's network | The evil twin
+- Name | Polar's | The same
+- Password | The shared one | The same
+- Certificate | Polar's | __Cannot be copied__
+```
 
 </MultipleChoice>
 
@@ -902,6 +1118,17 @@ Panda Industries installs a network monitoring software update, digitally signed
 
 Every connection to an outside party is a path in, including the software and hardware an organization buys. In a supply chain compromise, the attacker targets a trusted supplier so that the supplier's own product carries the attack. Because the update was signed after the backdoor was inserted, checking the signature would not have caught it, which is why the controls also include vendor due diligence, tracking of third-party components, and limiting and monitoring what the vendor's software can reach on the network.
 
+```drawing
+id: FIG-ISC-00708
+# The vendor signed a file that was already changed
+text: A timeline. Attackers break in: At the vendor. Backdoor added: To the update. The vendor signs it: The signature is real. Panda installs it: From the official site.
+timeline 0..3
+- 0 w=380 Attackers break in ;; At the vendor
+- 1 w=380 __Backdoor added__ ;; To the update
+- 2 w=380 The vendor signs it ;; The signature is real
+- 3 w=380 Panda installs it ;; From the official site
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00455">
@@ -918,6 +1145,16 @@ Illini Entertainment's ticketing website receives 400,000 sign-in attempts in on
   > Segmentation limits how far an attacker can move inside a network. The attackers signed in to customer accounts through the front door.
 
 Trying passwords leaked elsewhere in bulk against a login page is credential stuffing, a typical threat to customer portals. It works because people reuse passwords, so the strength of the password does not matter once it has leaked. The controls for customer portals are web application firewalls, rate limiting, and multi-factor authentication. Illini already has a firewall, and attempts spread over thousands of addresses make limits per address less effective, so multi-factor authentication is the control that best stops a stolen password from opening an account.
+
+```drawing
+id: FIG-ISC-00709
+# A stolen password opens one lock of two
+text: Questions in order. Password right? If no: Most tries. Second factor? If no: Attackers. At the end: The real customer.
+stairs
+- Password // right? | No > Most tries
+- Second // factor? | No > __Attackers__
+- (end) The real // customer
+```
 
 </MultipleChoice>
 
@@ -1008,6 +1245,20 @@ Panda Industries refuses to pay a ransomware gang and restores its files from of
 
 Many ransomware groups now steal data before encrypting it and threaten to publish it if the victim restores from backups instead of paying. Offline backups remain the key defense for availability, but the threat to confidentiality needs other controls, such as limiting and monitoring large outbound transfers, encrypting sensitive data, and detecting the intrusion before the data leaves.
 
+```drawing
+id: FIG-ISC-00710
+# Backups bring files back, not the stolen copy
+text: A table. What Panda would lose, Files stay locked: Access to its data; Records go public: Privacy of its data. Offline backups, Files stay locked: Restore the files; Records go public: No help. What would help, Files stay locked: Backups; Records go public: Spotting big transfers out.
+table The gang's threat | Files stay locked | Records go public
+- What Panda would lose | Access to its data | Privacy of its data
+- Offline backups | __Restore the files__ | No help
+- What would help | Backups | Spotting big transfers out
+[phone]
+table Threat | Files locked | Records public
+- Panda loses | Access | Privacy
+- Backups | __Restore them__ | No help
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00459">
@@ -1024,6 +1275,16 @@ An attacker uses a supplier's hijacked email account to ask Kingfisher Industrie
   > Pharming redirects web traffic by corrupting address lookups. No website was involved; the request came by email.
 
 Business email compromise impersonates an executive or vendor, often from a real account the attacker has taken over, to get staff to send money or change payment details. Because the message comes from the genuine address and quotes a genuine invoice, nothing in it looks wrong. The control is procedural: confirm any change in bank details by calling the vendor at a number already on file, never at one given in the request, and never by replying to it.
+
+```drawing
+id: FIG-ISC-00711
+# Who answers when the clerk checks the request
+text: A table. Reply to the email: The attacker. Call a number in the email: The attacker. Call the number on file: The real supplier.
+table Way to check | Who answers
+- Reply to the email | The attacker
+- Call a number in the email | The attacker
+- Call the number on file | __The real supplier__
+```
 
 </MultipleChoice>
 
@@ -1042,6 +1303,16 @@ While a customer is signed in to Kodiak Corp.'s portal, hidden code on an unrela
 
 Cross-site request forgery rides on a session the user already has. The hidden code makes the browser send a request to a site where the user is signed in, and the site, seeing a valid session, carries it out. The attacker never needs the password or the session token, which is what separates it from session hijacking.
 
+```drawing
+id: FIG-ISC-00712
+# The browser vouches for a request it was tricked into
+text: Another tab: Hidden code asks for a change. The customer's browser: Adds the session cookie. Kodiak's portal: Sees a valid session and obeys.
+cards h=190
+- ![monitor] Another tab ;; Hidden code asks for a change
+- ![laptop] The customer's browser ;; __Adds the session cookie__
+- ![servers] Kodiak's portal ;; Sees a valid session and obeys
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00461">
@@ -1058,6 +1329,23 @@ A Grizzly Inc. engineer's program sends design files to a server he controls by 
   > Moving information through a path not meant for communication, here the timing of ordinary network traffic, in violation of security policy is a covert channel.
 
 A covert channel hides information in something that is not meant to carry it, such as timing patterns, so the transfer does not look like a transfer at all. That is why the data loss prevention tool, which inspects attachments and uploads, saw nothing. Covert channels are used for undetected data exfiltration, often by insiders like this engineer.
+
+```drawing
+id: FIG-ISC-00713
+# The messages are ordinary, and the gaps carry the secret
+text: A row of ordinary network messages with short and long gaps between them. A short gap stands for 0 and a long one for 1, so the timing spells out 0, 1, 1, 0, 1, 0, 0, 1, and no message holds anything to inspect.
+svg h=230
+<path d="M40 110H1560" stroke="var(--line)" stroke-width="4" fill="none" />
+<text class="ax" x="28" y="40">Messages with nothing to hide</text>
+<circle cx="40" cy="110" r="16" fill="var(--text)" /><circle cx="160" cy="110" r="16" fill="var(--text)" /><circle cx="420" cy="110" r="16" fill="var(--text)" /><circle cx="680" cy="110" r="16" fill="var(--text)" /><circle cx="800" cy="110" r="16" fill="var(--text)" /><circle cx="1060" cy="110" r="16" fill="var(--text)" /><circle cx="1180" cy="110" r="16" fill="var(--text)" /><circle cx="1300" cy="110" r="16" fill="var(--text)" /><circle cx="1560" cy="110" r="16" fill="var(--text)" />
+<text x="100" y="190" text-anchor="middle" fill="var(--green-text)">0</text><text x="290" y="190" text-anchor="middle" fill="var(--green-text)">1</text><text x="550" y="190" text-anchor="middle" fill="var(--green-text)">1</text><text x="740" y="190" text-anchor="middle" fill="var(--green-text)">0</text><text x="930" y="190" text-anchor="middle" fill="var(--green-text)">1</text><text x="1120" y="190" text-anchor="middle" fill="var(--green-text)">0</text><text x="1240" y="190" text-anchor="middle" fill="var(--green-text)">0</text><text x="1430" y="190" text-anchor="middle" fill="var(--green-text)">1</text>
+[phone]
+svg h=230 w=760
+<path d="M20 110H740" stroke="var(--line)" stroke-width="4" fill="none" />
+<text class="ax" x="8" y="40">Messages with nothing to hide</text>
+<circle cx="20" cy="110" r="14" fill="var(--text)" /><circle cx="75" cy="110" r="14" fill="var(--text)" /><circle cx="200" cy="110" r="14" fill="var(--text)" /><circle cx="325" cy="110" r="14" fill="var(--text)" /><circle cx="380" cy="110" r="14" fill="var(--text)" /><circle cx="505" cy="110" r="14" fill="var(--text)" /><circle cx="560" cy="110" r="14" fill="var(--text)" /><circle cx="615" cy="110" r="14" fill="var(--text)" /><circle cx="740" cy="110" r="14" fill="var(--text)" />
+<text x="47" y="190" text-anchor="middle" fill="var(--green-text)">0</text><text x="137" y="190" text-anchor="middle" fill="var(--green-text)">1</text><text x="262" y="190" text-anchor="middle" fill="var(--green-text)">1</text><text x="352" y="190" text-anchor="middle" fill="var(--green-text)">0</text><text x="442" y="190" text-anchor="middle" fill="var(--green-text)">1</text><text x="532" y="190" text-anchor="middle" fill="var(--green-text)">0</text><text x="587" y="190" text-anchor="middle" fill="var(--green-text)">0</text><text x="677" y="190" text-anchor="middle" fill="var(--green-text)">1</text>
+```
 
 </MultipleChoice>
 
@@ -1126,5 +1414,15 @@ In designing an expense system, Polar Inc. finds that an employee without admini
   > Repudiation is denying an action when the system cannot prove otherwise. Every action here is logged under the employee's own ID.
 
 Each STRIDE category defeats a security property. Elevation of privilege, gaining rights that were never granted, defeats authorization. Here the system checks that the user is signed in but not whether the user may open the administration page, so the fix is to check the user's rights on every administrative request.
+
+```drawing
+id: FIG-ISC-00714
+# The system asks the first question and skips the second
+text: Questions in order. Signed in? If no: Sign-in page. Allowed on this page? If no: Never checked. At the end: Administration page.
+stairs
+- Signed in? | No > Sign-in page
+- Allowed on // this page? | No > __Never checked__
+- (end) Administration // page
+```
 
 </MultipleChoice>

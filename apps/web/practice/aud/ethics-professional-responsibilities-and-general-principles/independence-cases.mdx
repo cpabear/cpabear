@@ -48,6 +48,17 @@ A staff accountant in the lead partner's office has owned 20 shares of Polar Inc
 
 A staff accountant who has no part in the audit is not a covered member, even in the lead partner's office, because that category is for partners. So the 20 shares have been acceptable until now. A member of the audit team is covered, and a covered member may not hold a direct financial interest in the client in any amount. The shares have to go before the person joins the team, and to someone whose holdings do not count as the person's own.
 
+```drawing
+id: FIG-AUD-01623
+# The sale has to come before the new job
+text: A timeline. Sells all 20 shares. Joins the audit team. A period: Not covered: shares are allowed. A period: Covered: not one share.
+timeline 0..10 pad=0
+- 4 w=340 __Sells all 20 shares__
+- 6.5 w=340 Joins the audit team
+- span gray 0..6.5 Not covered: shares are allowed
+- span green 6.5..10 Covered: not one share
+```
+
 </MultipleChoice>
 
 ## A Fund That Holds the Client {/* #a-fund-that-holds-the-client */}
@@ -68,6 +79,16 @@ A covered partner on the audit of Kodiak Corp., an issuer, has \$90,000 in a lar
   > Index funds own most large companies. The rule leaves out small holdings in diversified funds.
 
 Two percentages appear in the facts, and only one matters here. The SEC's rule, like the AICPA Code, leaves out the investment of someone who owns 5% or less of a diversified fund. The partner owns far less than 1% of this fund, so the firm is independent, although Kodiak is 6% of what the fund owns. The fund's share in the client would matter if the fund were not diversified: at 20% or more, the SEC would treat the holding as a direct investment in Kodiak.
+
+```drawing
+id: FIG-AUD-01624
+# The partner's part of the fund decides, not Kodiak's
+text: Questions in order. Is the fund diversified? If no: Look at Kodiak's 6%. Does the partner own 5% or less of it? (Far less than 1%). If no: Look further. At the end: The firm is independent.
+fork
+- Is the fund diversified? | No > Look at Kodiak's 6%
+- Does the partner own 5% or less of it? ;; __Far less than 1%__ | No > Look further
+- (end) The firm is independent
+```
 
 </MultipleChoice>
 
@@ -215,5 +236,15 @@ During the audit of Ursa Security, a nonissuer, its chief executive shouts that 
   > A suit between the firm and its client would put the two on opposite sides, which is the thing to avoid.
 
 When a client says that it will sue over the audit, the AICPA Code asks whether the firm concludes that a suit is probable. If so, independence is impaired before anything is filed. If not, as here, that rule is not broken. But anger between management and the auditor can still make candor harder, so the firm evaluates the threat under the conceptual framework, applies safeguards if they are needed, and watches for a change, such as a letter from a law firm.
+
+```drawing
+id: FIG-AUD-01625
+# An angry word is a threat, and not yet a lawsuit
+text: Questions in order. Has a suit over the audit been filed? If yes: Not independent. Does the firm think one is probable? (No lawyer has been hired). If yes: Not independent. At the end: Go on, if the threat is acceptable.
+fork
+- Has a suit over the audit been filed? | Yes > Not independent
+- Does the firm think one is probable? ;; No lawyer has been hired | Yes > Not independent
+- (end) Go on, if the threat is acceptable
+```
 
 </MultipleChoice>

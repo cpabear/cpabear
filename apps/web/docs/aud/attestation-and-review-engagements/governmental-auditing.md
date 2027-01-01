@@ -117,6 +117,18 @@ A senior at Honeycomb & Hollow LLP plans and performs audits under Government Au
 
 GAGAS requires 80 hours of CPE every two years, at least 20 hours in each year, and at least 24 of the 80 hours directly related to government auditing, the government environment, or the audited entity's specific environment. After 30 hours in Year 1, she needs 80 - 30 = 50 hours in Year 2, which also satisfies the 20-hour annual minimum. She still needs 24 - 8 = 16 government-related hours, and those can be part of the 50.
 
+```drawing
+id: FIG-AUD-00715
+# The government hours fit inside the 50
+text: Bars to compare. All CPE: 80 hours: 30 (Year 1) and 50 (Year 2). The part on government: 24 hours: 8 (Year 1) and 16 (Year 2, among the 50).
+stack max=80 All CPE: 80 hours
+- gray 30 30 ;; Year 1
+- green 50 __50__ ;; Year 2
+stack max=80 The part on government: 24 hours
+- gray 8 8 ;; Year 1
+- green 16 16 ;; Year 2, among the 50
+```
+
 </MultipleChoice>
 
 #### Exemptions and Prorated CPE Hours {/* #exemptions-and-prorated-cpe-hours */}
@@ -179,6 +191,19 @@ An auditor hired on October 15, Year 1, spends most of her time planning and per
   > The full requirement applies to auditors on GAGAS work for the whole period. An auditor hired partway through may complete a prorated number of hours.
 
 GAGAS lets an audit organization prorate CPE for an auditor hired or assigned to GAGAS work after the two-year period begins, for example by the number of full six-month intervals remaining. Hired on October 15, Year 1, she has no full interval left in Year 1 and two in Year 2, so 2/4 of the period remains. She needs 2/4 × 80 = 40 hours, including 2/4 × 24 = 12 hours directly related to government, and the 20-hour annual minimum does not apply to a prorated period. Because she plans engagements and charges most of her time to them, no exemption applies.
+
+```drawing
+id: FIG-AUD-00716
+# Two of the four half years are still ahead
+text: A timeline of the two-year CPE period in half years. The auditor is hired on October 15, Year 1. The rest of that half year does not count, and both halves of Year 2 do. That is two full half years out of four, so 2/4 of 80 hours is 40 hours.
+timeline 0..24 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 9.5 w=340 October 15 ;; Hired
+- 18 w=260 July 1
+- span green 12..24 Two full half years out of four
+small 2/4 × 80 hours = 40 hours. What is left of Year 1 does not count.
+```
 
 </MultipleChoice>
 
@@ -369,6 +394,16 @@ Bear City's finance director comments orally on a finding in the draft GAGAS rep
 
 GAGAS requires auditors to obtain and report the views of responsible officials on the findings, conclusions, and recommendations, and on planned corrective actions. Written comments are included as a copy or a summary. Oral comments are acceptable too: the auditors prepare a summary, give it to the officials to verify that it accurately represents their comments, and include it in the report. Only if the entity refuses to comment, or cannot comment within a reasonable time, do the auditors issue the report without comments and say so.
 
+```drawing
+id: FIG-AUD-00720
+# Spoken comments count once the officials check them
+text: Questions in order. Did the officials comment at all? If no: Issue the report, and say so. Did they comment in writing? (No: only orally). If no: Write a summary they verify. At the end: Include a copy or a summary.
+fork
+- Did the officials comment at all? | No > Issue the report, and say so
+- Did they comment in writing? ;; No: only orally | No > __Write a summary they verify__
+- (end) Include a copy or a summary
+```
+
 </MultipleChoice>
 
 ---
@@ -447,6 +482,17 @@ Bear City asks the firm that audits it under Government Auditing Standards to ho
 
 Under GAGAS, auditors who perform management responsibilities for an audited entity impair their independence, because the threat would be so significant that no safeguards could reduce it to an acceptable level. Having custody of the entity's assets is on the GAGAS list of management responsibilities, along with setting policies, directing employees, deciding which recommendations to implement, and accepting responsibility for internal control. The deputy treasurer's oversight and the separate staff would matter for a permissible nonaudit service, but they cannot rescue this one.
 
+```drawing
+id: FIG-AUD-00721
+# The first question ends it, before the others count
+text: Questions in order. Is it outside management's responsibilities? (No: custody of the city's assets). If no: Never allowed. Will a qualified official oversee it? If no: Not allowed. Are the threats at an acceptable level? If no: Safeguards, or decline. At the end: Allowed.
+fork
+- Is it outside management's responsibilities? ;; No: custody of the city's assets | No > __=yellow Never allowed__
+- Will a qualified official oversee it? | No > Not allowed
+- Are the threats at an acceptable level? | No > Safeguards, or decline
+- (end) Allowed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01208">
@@ -464,6 +510,21 @@ An IT audit specialist charges 15% of her time, about 300 hours a year, to GAGAS
 
 GAGAS requires 80 hours of CPE every two years: 24 hours directly related to government auditing, the government environment, or the audited entity's specific environment, and 56 hours that enhance professional expertise. An audit organization may exempt an auditor from the 56 hours, but not the 24, if the auditor charges less than 20% of his or her time annually to GAGAS engagements and only performs engagement procedures. She meets both tests (15%, and no planning, directing, or reporting), so she needs 24 hours. The full exemption for nonsupervisory auditors who charge less than 40 hours a year does not apply, because she charges about 300.
 
+```drawing
+id: FIG-AUD-00722
+# She passes the test for one exemption, not for the other
+text: A table. The 56 other hours, Test: Under 20% of her time; Met?: Yes: 15%. All 80 hours, Test: Under 40 hours a year; Met?: No: about 300. Left to complete, Met?: 24 hours.
+table Exempt from | Test | Met?
+- The 56 other hours | Under 20% of her time | Yes: 15%
+- All 80 hours | Under 40 hours a year | No: about 300
+- (total) Left to complete | | __24 hours__
+[phone]
+table Exempt from | Test | Met?
+- 56 hours | Under 20% | Yes: 15%
+- All 80 hours | Under 40 hours a year | No: 300
+- (total) Left | | __24 hours__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01209">
@@ -480,6 +541,16 @@ A GAGAS peer review finds that a CPA firm did not document its independence eval
   > Under a pass with deficiencies rating, the deficiencies are described in the report itself. A pass rating is only for reviews that identify no deficiencies.
 
 A GAGAS peer review ends with one of three ratings. Pass means no deficiencies were identified. Pass with deficiencies means the system is suitably designed and complied with except for the deficiencies described in the report. Fail means significant deficiencies were found, so the system as a whole does not provide reasonable assurance. The team found a deficiency that is not significant, so the rating is pass with deficiencies.
+
+```drawing
+id: FIG-AUD-00723
+# Two questions lead to three ratings
+text: Questions in order. Did the team find a deficiency? (Yes: 2 of 12 engagements). If no: Pass. Is it a significant one? If no: Pass with deficiencies. At the end: Fail.
+fork
+- Did the team find a deficiency? ;; Yes: 2 of 12 engagements | No > Pass
+- Is it a significant one? | No > __Pass with deficiencies__
+- (end) Fail
+```
 
 </MultipleChoice>
 

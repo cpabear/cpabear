@@ -27,6 +27,18 @@ Polar Co. has a noncancelable \$5,000,000 contract with a builder for a distribu
 
 A construction contract is recorded only as the builder performs. Polar has recorded \$1,800,000 of construction in progress for the work done, paid \$1,500,000 of it, and owes the other \$300,000, which is a liability. The rest of the contract, \$5,000,000 - \$1,800,000 = \$3,200,000, is unexecuted: neither party has performed it, so it is not recorded, and as a significant commitment to acquire plant it is disclosed. The note gives what remains under the contract, not the original \$5,000,000, because what has been performed is already on the books. The useful life does not affect either amount.
 
+```drawing
+id: FIG-FAR-01328
+# What the builder has not built stays off the books
+text: Bars to compare. The contract: $5,000,000: $1,800,000 (work done) and $3,200,000 (still to be done: in the notes). The work done: $1,500,000 (paid) and $300,000 (a liability).
+stack max=5000000 The contract: $5,000,000
+- gray 1800000 $1,800,000 ;; Work done
+- (hatch) 3200000 $3,200,000 ;; Still to be done: in the notes
+stack max=5000000 The work done
+- gray 1500000 $1,500,000 ;; Paid
+- green 300000 $300,000 ;; A liability
+```
+
 </MultipleChoice>
 
 ## Unconditional Purchase Obligations {/* #unconditional-purchase-obligations */}
@@ -212,6 +224,18 @@ On July 1, Year 1, Polar Co. sold 100 commercial ovens for \$4,800 each. The pri
 
 The maintenance goes beyond assuring that the oven works, so it is a separate performance obligation even though it is not priced separately. The standalone selling prices total \$5,000, so the \$4,800 price is allocated \$4,800 × 4,500/5,000 = \$4,320 to the oven, revenue at the sale, and \$4,800 × 500/5,000 = \$480 to the plan. For 100 ovens, the plans' share is \$48,000, earned over 24 months: \$12,000 in Year 1 and \$36,000 unearned at December 31, Year 1. The \$60 expected cost of the assurance warranty, \$6,000 in all, is accrued as warranty expense and a warranty liability, separate from the unearned service revenue.
 
+```drawing
+id: FIG-FAR-01335
+# The oven and the plan share the discount
+text: Bars to compare. Sold separately: $5,000: $4,500 (oven) and $500 (plan). Sold together: $4,800: $4,320 (oven, at the sale) and $480 (plan, over two years).
+stack max=5000 Sold separately: $5,000
+- gray 4500 $4,500 ;; Oven
+- green 500 $500 ;; Plan
+stack max=5000 Sold together: $4,800
+- gray 4320 $4,320 ;; Oven, at the sale
+- green 480 $480 ;; Plan, over two years
+```
+
 </MultipleChoice>
 
 ## Premium Offers {/* #premium-offers */}
@@ -241,6 +265,17 @@ Premium expense belongs to the year of the sales that earn the premiums. Year 2 
 | Balance, December 31, Year 2 | \$4,000 |
 
 The balance is the 2,000 bowls still expected on Year 2 sales (12,000 - 10,000), at \$2 each. The \$4.50 price of a box is not used.
+
+```drawing
+id: FIG-FAR-01336
+# Bowls for Year 1 box tops are not Year 2's expense
+text: Bars to compare. For Year 2 sales: 12,000 bowls: 10,000 (sent) and 2,000 (still owed). For Year 1 sales: 4,000 (sent, and expensed in Year 1).
+stack max=12000 For Year 2 sales: 12,000 bowls
+- green 10000 10,000 ;; Sent
+- green 2000 2,000 ;; Still owed
+stack max=12000 For Year 1 sales
+- gray 4000 4,000 ;; Sent, and expensed in Year 1
+```
 
 </MultipleChoice>
 
@@ -283,6 +318,20 @@ Bear Co.'s December 31, Year 1, financial statements will be issued on March 10,
   > The discharges happened before year-end, so the fine relates to a condition that existed at the balance sheet date, though the assessment came later.
 
 The first step in reviewing a document is to find the condition and its date. A condition that existed at the balance sheet date can be accrued even when the evidence arrives after year-end, as long as it arrives before the statements are issued, and a condition that arose after year-end cannot. The discharges took place in November, Year 1, so the fine assessed in February is a Year 1 loss. The injury, the fire, and the flood all happened after December 31, Year 1, so Bear leaves them out of the Year 1 amounts and discloses any that are material.
+
+```drawing
+id: FIG-FAR-01338
+# What counts is when it happened, not when Bear was told
+text: A timeline. November: The discharges. December 31: Year 1 ends. January: The injury, the flood. February: The fire. March 10: Statements are issued. A period: Losses of Year 1. A period: Only disclosed.
+timeline -2..3 pad=0
+- -1.5 w=400 November ;; The discharges
+- 0 w=400 December 31 ;; Year 1 ends
+- 0.5 ^ w=400 January ;; The injury, the flood
+- 1.5 w=400 February ;; The fire
+- 2.35 ^ w=400 March 10 ;; Statements are issued
+- span green -2..0 __Losses of Year 1__
+- span gray 0..2.35 Only disclosed
+```
 
 </MultipleChoice>
 

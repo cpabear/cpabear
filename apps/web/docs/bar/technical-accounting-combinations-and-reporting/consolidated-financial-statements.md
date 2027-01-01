@@ -49,6 +49,17 @@ Bear Co. owns 60% of the voting shares of Sun Bear Leasing LLC, a variable inter
 
 The VIE analysis comes first: if the other entity is a VIE, the voting interest model does not apply to it. Sun Bear is a VIE, so the question is which party is its primary beneficiary, the one with both the power to direct the activities that most significantly affect its economic performance and exposure to losses or benefits that could be significant. Kodiak has both, through the management agreement and the debt guarantee. Bear does not consolidate Sun Bear, despite its 60% of the votes; it accounts for its interest without consolidation and discloses its involvement with the VIE.
 
+```drawing
+id: FIG-BAR-01335
+# The votes do not decide who consolidates Sun Bear
+text: A table. Share of the votes, Bear: 60%; Kodiak: None. Decides on leasing and financing, Bear: No; Kodiak: Yes. Guarantees the debt, Bear: No; Kodiak: Yes. Consolidates Sun Bear, Bear: No; Kodiak: Yes.
+table | Bear | Kodiak
+- Share of the votes | 60% | None
+- Decides on leasing and financing | No | Yes
+- Guarantees the debt | No | Yes
+- (total) Consolidates Sun Bear | No | __Yes__
+```
+
 </MultipleChoice>
 
 ---
@@ -243,6 +254,18 @@ Polar Co. pays \$200,000 for 20% of the equity of Den Holdings LLC, a variable i
 
 When a primary beneficiary first consolidates a VIE that is not a business, it measures the VIE's identifiable assets and liabilities and the noncontrolling interest at fair value but recognizes no goodwill. Identifiable net assets are \$3,000,000 - \$2,100,000 = \$900,000. The consideration paid plus the fair value of the noncontrolling interest is \$200,000 + \$760,000 = \$960,000, so Polar recognizes a \$60,000 loss rather than goodwill.
 
+```drawing
+id: FIG-BAR-01336
+# With no business in Den, the excess is a loss, not goodwill
+text: Bars to compare. Price, and value of the others' 80%: $200,000 (Polar pays) and $760,000 (the other investors' interest). Where the $960,000 goes: $900,000 (Den's net assets, at fair value) and $60,000 (loss).
+stack max=960000 Price, and value of the others' 80%
+- dark 200000 $200,000 ;; Polar pays
+- gray 760000 $760,000 ;; The other investors' interest
+stack max=960000 Where the $960,000 goes
+- gray 900000 $900,000 ;; Den's net assets, at fair value
+- green 60000 $60,000 ;; Loss
+```
+
 </MultipleChoice>
 
 #### When Power Is Shared {/* #when-power-is-shared */}
@@ -413,6 +436,17 @@ Bear Co. owns 80% of Sloth Security. At January 1, Year 2, the noncontrolling in
 
 Consolidated net income is \$400,000 - \$250,000 = \$150,000. The NCI's share is 20% × \$250,000 = a \$50,000 loss, so net income attributable to Bear is \$150,000 + \$50,000 = \$200,000, which equals Bear's \$400,000 less its 80% share of the loss. The NCI's balance falls to \$30,000 - \$50,000, a \$20,000 deficit reported in equity, because losses are attributed to the NCI even when that makes its balance negative.
 
+```drawing
+id: FIG-BAR-01337
+# The outside owners' interest goes below zero
+text: A running total: January 1, $30,000; 20% of Sloth's loss, minus $50,000; december 31, $20,000. Bear takes only its own 80% of the loss, $200,000.
+bridge h=360 $
+- (start) January 1 | 30000
+- 20% of // Sloth's loss | -50000
+- (total) December 31 | -20000
+small Bear takes only its own 80% of the loss, $200,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00644">
@@ -429,6 +463,17 @@ Bear Co. owns 80% of Sloth Security. For Year 2, Bear's own operations earn net 
   > This is consolidated comprehensive income. The NCI's 20% share of Sloth's comprehensive income, \$50,000, is attributed to the NCI.
 
 Consolidated comprehensive income is \$500,000 + \$200,000 + \$50,000 = \$750,000. The NCI's share is 20% of Sloth's \$250,000 of comprehensive income, or \$50,000, so comprehensive income attributable to Bear is \$700,000. Of that, \$660,000 is net income attributable to Bear and \$40,000 is its share of Sloth's other comprehensive income.
+
+```drawing
+id: FIG-BAR-01338
+# Each owner shares in both kinds of Sloth's income
+text: A table. Bear's own income, Bear: $500,000. Sloth's net income, Bear: 160,000; Other owners: $40,000. Sloth's unrealized gains, Bear: 40,000; Other owners: 10,000. Comprehensive income, Bear: $700,000; Other owners: $50,000.
+table | Bear | Other owners
+- Bear's own income | $500,000 |
+- Sloth's net income | 160,000 | $40,000
+- Sloth's unrealized gains | 40,000 | 10,000
+- (total) Comprehensive income | $700,000 | $50,000
+```
 
 </MultipleChoice>
 
@@ -509,6 +554,19 @@ Polar Co. owns 75,000 of the 100,000 outstanding shares of Kodiak Corp. Kodiak's
 
 Kodiak's issue of shares to outsiders reduces Polar's stake from 75% to 75,000 / 120,000 = 62.5%, but Polar keeps control, so the issue is an equity transaction with no gain or loss. Kodiak's net assets become \$2,600,000. The NCI is adjusted to 37.5% × \$2,600,000 = \$975,000, an increase of \$475,000, and the other \$125,000 of the cash is credited to Polar's additional paid-in capital. Equivalently, Polar's share of Kodiak rises from \$1,500,000 to 62.5% × \$2,600,000 = \$1,625,000.
 
+```drawing
+id: FIG-BAR-01339
+# A smaller share of a larger company, and worth more
+text: Bars to compare. Kodiak before: $2,000,000: $1,500,000 (Polar's 75%) and $500,000 (others). Kodiak after: $2,600,000: $1,625,000 (Polar's 62.5%) and $975,000 (others). Polar's part grows by $125,000, which goes to paid-in capital.
+stack max=2600000 Kodiak before: $2,000,000
+- green 1500000 $1,500,000 ;; Polar's 75%
+- gray 500000 $500,000 ;; Others
+stack max=2600000 Kodiak after: $2,600,000
+- green 1625000 $1,625,000 ;; Polar's 62.5%
+- gray 975000 $975,000 ;; Others
+small Polar's part grows by $125,000, which goes to paid-in capital.
+```
+
 </MultipleChoice>
 
 ### Control Is Lost: Deconsolidation {/* #control-is-lost-deconsolidation */}
@@ -586,6 +644,23 @@ On September 30, Year 3, Bear Co. sells 80% of the shares of Kodiak SA, its 100%
 
 Bear goes from 100% to 20%, so it loses control and deconsolidates Kodiak. With no noncontrolling interest, the gain before reclassification is (\$2,600,000 + \$650,000) - \$3,000,000 = \$250,000: \$200,000 on the shares sold and \$50,000 from remeasuring the retained interest. The \$120,000 of cumulative translation adjustment relates to Kodiak, so it is reclassified from AOCI into the gain, which becomes \$370,000. The \$650,000 fair value becomes the starting carrying amount of Bear's equity method investment.
 
+```drawing
+id: FIG-BAR-01340
+# The gain comes from three places
+text: A running total: The 80% sold, $200,000; the 20% kept, at fair value, plus $50,000; translation gains out of equity, plus $120,000; gain in net income, $370,000.
+bridge h=360 $
+- (start) The 80% sold | 200000
+- The 20% kept, // at fair value | +50000
+- Translation gains // out of equity | +120000
+- (total) Gain in // net income | 370000
+[phone]
+table | Amount
+- The 80% sold | $200,000
+- The 20% kept, at fair value | 50,000
+- Translation gains out of equity | 120,000
+- (total) Gain in net income | $370,000
+```
+
 </MultipleChoice>
 
 ---
@@ -628,6 +703,26 @@ Bear Co. owns 70% of the voting shares of Polar Co. and controls it, with no goo
 
 Consolidation combines 100% of Polar's assets with Bear's, even though Bear owns 70%, and eliminates intercompany balances and the parent's investment. Total assets are \$5,000,000 + \$2,000,000 - \$840,000 - \$100,000 = \$6,060,000. The noncontrolling interest's 30% share of Polar's equity, \$360,000, is presented in equity rather than by leaving out part of Polar's assets.
 
+```drawing
+id: FIG-BAR-01341
+# All of Polar's assets come in, and two of Bear's go out
+text: A running total: Bear's assets, $5,000,000; Polar's assets, plus $2,000,000; investment in Polar, minus $840,000; receivable from Polar, minus $100,000; consolidated, $6,060,000.
+bridge h=380 min=4000000 $
+- (start) Bear's // assets | 5000000
+- Polar's // assets | +2000000
+- Investment // in Polar | -840000
+- Receivable // from Polar | -100000
+- (total) Consolidated | 6060000
+small The columns start at $4,000,000.
+[phone]
+table | Amount
+- Bear's assets | $5,000,000
+- Polar's assets | 2,000,000
+- Investment in Polar | (840,000)
+- Receivable from Polar | (100,000)
+- (total) Consolidated | $6,060,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00650">
@@ -644,6 +739,21 @@ Den Storage LLC's equity at risk is sufficient to finance its activities, which 
   > Holding a variable interest in an entity does not make it a VIE. Den is a VIE because its equity holders' returns are capped.
 
 An entity is a VIE if any of the conditions applies: insufficient equity at risk, equity holders who lack power, equity holders who lack the obligation to absorb expected losses or the right to receive expected residual returns, or nonsubstantive voting rights. Den's equity is sufficient and its equity holders have power, but their return is capped at 6%, so they do not receive its expected residual returns. Den is therefore a VIE, and the VIE model, not the voting interest model, decides who consolidates it.
+
+```drawing
+id: FIG-BAR-01342
+# Above 6%, everything Den earns goes to Polar
+text: A line chart of who gets Den's return. The equity holders get all of it up to 6% a year and nothing more after that. Polar gets nothing up to 6% and everything above it.
+chart h=420 x=0..11 y=0..8:10 xt="0 No return, 6 6% a year, 11 11% a year"
+- line gray 0,0 6,6 11,6 at=7.6,6.9 ;; Equity holders: capped
+- line green 0,0 6,0 11,5 at=8.9,1.6 ;; Polar: the rest
+small What each gets, by how much Den earns
+[phone]
+chart h=420 x=0..11 y=0..8:10 xt="0 None, 6 6%, 10.4 11%"
+- line gray 0,0 6,6 11,6 at=7,7.2 ;; Equity holders
+- line green 0,0 6,0 11,5 at=8,0.8 ;; Polar
+small What each gets, by how much Den earns in a year
+```
 
 </MultipleChoice>
 
@@ -695,6 +805,18 @@ Bear Co. owns 90% of Kodiak Corp. Its consolidated statements carry Kodiak's net
   > This also puts the \$60,000 from the Year 3 sale in net income. A sale that leaves the parent in control is an equity transaction, recorded in additional paid-in capital.
 
 In Year 3, Bear keeps control, so the sale is an equity transaction: the NCI rises by 20% × \$1,000,000 = \$200,000, to \$300,000, and the other \$60,000 goes to additional paid-in capital, with nothing in net income. In Year 4, Bear loses control and deconsolidates Kodiak, recognizing a gain of (\$560,000 + \$420,000 + \$300,000) - \$1,000,000 = \$280,000 in net income: \$160,000 on the shares sold and \$120,000 from remeasuring the retained 30%.
+
+```drawing
+id: FIG-BAR-01343
+# Only the sale that gives up control reaches net income
+text: A timeline. January 1, Year 3: $60,000 to paid-in capital. January 1, Year 4: $280,000 gain. A period: Bear owns 90%. A period: 70%: still in control. A period: 30%: control is lost.
+timeline 0..3
+- 1 w=420 January 1, Year 3 ;; $60,000 to paid-in capital
+- 2 w=420 January 1, Year 4 ;; __$280,000 gain__
+- span gray 0..1 Bear owns 90%
+- span gray 1..2 70%: still in control
+- span green 2..3 30%: control is lost
+```
 
 </MultipleChoice>
 

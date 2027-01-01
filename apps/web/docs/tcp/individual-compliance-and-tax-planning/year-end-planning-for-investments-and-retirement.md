@@ -61,6 +61,15 @@ In 2026, Sam and Alex, both age 60, file jointly. Their only income is \$85,000 
 
 Ordinary income fills the brackets first, and long-term gains and qualified dividends sit on top of it. Before any sale, taxable income is \$85,000 + \$6,000 - \$32,200 = \$58,800, and the \$6,000 of dividends already falls in the 0% band. Gains up to \$98,900 - \$58,800 = \$40,100 are also taxed at 0%. Their MAGI stays far below the \$250,000 NIIT threshold, and because they are under 65, the extra AGI costs them no senior deduction.
 
+```drawing
+id: FIG-TCP-00926
+# The 0% band has room for $40,100 more
+text: A bar. Taxable income taxed at 0% on long-term gains: up to $98,900: $58,800 (used: pension and dividends, less the standard deduction) and $40,100 (room for gains).
+stack max=98900 Taxable income taxed at 0% on long-term gains: up to $98,900
+- gray 58800 $58,800 ;; Used: pension and dividends, // less the standard deduction
+- green 40100 $40,100 ;; Room for gains
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00083">
@@ -100,6 +109,17 @@ In 2026, Alex, a single filer whose MAGI exceeds \$200,000 by more than net inve
   > The short-term loss first offsets the \$10,000 short-term gain (35.8%, \$3,580), then \$2,000 of the long-term gain (18.8%, \$376).
 
 Fund X's \$12,000 loss is short-term, so it nets first against the \$10,000 short-term gain, which would have been taxed at 32% plus 3.8% NIIT: a saving of \$3,580. The \$2,000 net short-term loss left over then offsets \$2,000 of the long-term gain, taxed at 15% plus 3.8%: another \$376. The total is \$3,956. Selling Fund Y instead would save only \$12,000 × 18.8% = \$2,256, because its long-term loss nets against the long-term gain first.
+
+```drawing
+id: FIG-TCP-00927
+# The short-term loss reaches the gain with the higher tax
+text: Bars to compare. Sell Fund X: saves $3,956: $3,580 ($10,000 of short-term gain, at 35.8%) and $376 ($2,000 at 18.8%). Sell Fund Y: saves $2,256: $2,256 ($12,000 of long-term gain, at 18.8%).
+stack max=3956 Sell Fund X: saves $3,956
+- green 3580 $3,580 ;; $10,000 of short-term gain, at 35.8%
+- dark 376 $376 ;; $2,000 // at 18.8%
+stack max=3956 Sell Fund Y: saves $2,256
+- gray 2256 $2,256 ;; $12,000 of long-term gain, at 18.8%
+```
 
 </MultipleChoice>
 
@@ -186,6 +206,21 @@ Nico and Marley file jointly with projected 2026 MAGI of \$320,000, including \$
 
 Without the extra hours, Nico does not materially participate, so the \$110,000 is passive and net investment income is \$140,000. The NIIT is 3.8% of the lesser of \$140,000 or the \$70,000 of MAGI over \$250,000, which is \$2,660. With 520 hours, Nico materially participates for the whole year, net investment income falls to \$30,000, and the NIIT is 3.8% × \$30,000 = \$1,140. The extra hours save \$1,520; MAGI is unchanged, and the S corporation income does not become self-employment income.
 
+```drawing
+id: FIG-TCP-00928
+# Sixty hours make the other amount the lesser one
+text: A table. Net investment income, 460 hours: $140,000; 520 hours: $30,000. MAGI over $250,000, 460 hours: 70,000; 520 hours: 70,000. NIIT: 3.8% of the lesser, 460 hours: $2,660; 520 hours: $1,140.
+table | 460 hours | 520 hours
+- Net investment income | $140,000 | __$30,000__
+- MAGI over $250,000 | __70,000__ | 70,000
+- (total) NIIT: 3.8% of the lesser | $2,660 | $1,140
+[phone]
+table | 460 hours | 520 hours
+- Investment income | $140,000 | __$30,000__
+- MAGI over $250,000 | __70,000__ | 70,000
+- (total) NIIT | $2,660 | $1,140
+```
+
 </MultipleChoice>
 
 ---
@@ -227,6 +262,19 @@ For all of 2027, Riley, age 57, has family coverage under a high-deductible heal
   > This does not count the employer's \$2,500. Employer contributions, including those made through a cafeteria plan, count toward the same annual limit.
 
 Riley's 2027 limit is the \$9,000 family limit plus the \$1,000 catch-up, or \$10,000. Contributions already made total \$6,500 (\$2,500 from the employer and \$4,000 by salary reduction), leaving \$3,500. Riley can contribute it directly until April 15, 2028, and deduct it for AGI. A contribution through payroll would also escape FICA, so if Riley's employer still allows it, a December payroll contribution saves a little more.
+
+```drawing
+id: FIG-TCP-00929
+# The employer's money uses up part of the limit
+text: Bars to compare. Riley's 2027 limit: $10,000: $9,000 (family coverage) and $1,000 (age 55 or older). What fills it: $2,500 (the employer), $4,000 (Riley's salary reduction) and $3,500 (still open).
+stack max=10000 Riley's 2027 limit: $10,000
+- gray 9000 $9,000 ;; Family coverage
+- dark 1000 $1,000 ;; Age 55 // or older
+stack max=10000 What fills it
+- gray 2500 $2,500 ;; The employer
+- gray 4000 $4,000 ;; Riley's salary reduction
+- green 3500 $3,500 ;; Still open
+```
 
 </MultipleChoice>
 
@@ -283,6 +331,19 @@ Rory, a single filer born in 1953, will take only the RMDs from an IRA. The firs
 
 Taken in December, the RMDs add 24% × \$20,000 = \$4,800 in 2026 and 24% × \$21,000 = \$5,040 in 2027, a total of \$9,840. Delayed, both land in 2027, and the second is \$21,800 because the first was still in the IRA at the end of 2026: 24% × \$25,000 = \$6,000 plus 32% × \$16,800 = \$5,376, or \$11,376. Taking the first RMD in December saves \$11,376 - \$9,840 = \$1,536. Part of the saving is the 8-point rate difference on income that would otherwise spill into the 32% bracket, and part is the tax on the extra \$800 of RMD, which stays in the IRA if Rory takes the first RMD in December. The April 1 deadline for the first RMD is a choice, not a requirement, and here it costs money.
 
+```drawing
+id: FIG-TCP-00930
+# Waiting pushes $16,800 into the 32% bracket
+text: Bars to compare. If taken in December: RMD in 2026: $20,000 (24%). If taken in December: RMD in 2027: $21,000 (24%). If Rory waits: both RMDs in 2027, $41,800: $25,000 (24%) and $16,800 (32%).
+stack max=41800 If taken in December: RMD in 2026
+- gray 20000 $20,000 ;; 24%
+stack max=41800 If taken in December: RMD in 2027
+- gray 21000 $21,000 ;; 24%
+stack max=41800 If Rory waits: both RMDs in 2027, $41,800
+- gray 25000 $25,000 ;; 24%
+- green 16800 $16,800 ;; __32%__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00091">
@@ -299,6 +360,18 @@ Leslie, age 76, had a 2026 RMD of \$30,000 from a traditional IRA but withdrew o
   > This applies 25% to the whole RMD. The tax applies only to the \$12,000 that was not distributed, and at 10% once corrected.
 
 The excise tax for a missed RMD is 25% of the shortfall, here \$30,000 - \$18,000 = \$12,000. Leslie took the missing amount and filed Form 5329 long before the correction window closes (at the end of 2028, or earlier if the IRS assessed the tax or mailed a deficiency notice), so the rate is 10%: \$1,200. The \$12,000 withdrawn in March 2027 is taxable income for 2027, the year it is received.
+
+```drawing
+id: FIG-TCP-00931
+# Fixing the mistake in time cuts the rate to 10%
+text: A timeline. December 31, 2026: $12,000 short. March 2027: Leslie takes the $12,000. End of 2028: Latest the window can close. A period: Corrected here: 10%, or $1,200. A period: Later: 25%.
+timeline -1..31
+- 0 w=420 December 31, 2026 ;; $12,000 short
+- 3 ^ w=420 March 2027 ;; Leslie takes the $12,000
+- 24 w=420 End of 2028 ;; Latest the window can close
+- span green 0..24 Corrected here: 10%, or $1,200
+- span gray 24..31 Later: 25%
+```
 
 </MultipleChoice>
 
@@ -382,6 +455,28 @@ On December 1, 2026, Avery projects 2026 total tax of \$70,000. Avery's 2025 tax
 
 The required annual payment is the lesser of 90% of the current year's tax (\$63,000) or 100% of the prior year's tax (\$48,000), because Avery's 2025 AGI did not exceed \$150,000. Avery's withholding falls \$12,000 short. Extra withholding in December is treated as paid evenly through the year, so it brings each installment to \$12,000 and cures the earlier shortfalls. A \$12,000 estimated payment on January 15 would leave the first three installments underpaid until then, and the penalty would run on them in the meantime. Avery still owes \$22,000 with the return.
 
+```drawing
+id: FIG-TCP-00932
+# December withholding counts for the whole year
+text: Columns. April 15: $12,000 (Extra withholding of $12,000 in December), $9,000 (An estimate of $12,000 in January). June 15: $12,000 (Extra withholding of $12,000 in December), $9,000 (An estimate of $12,000 in January). September 15: $12,000 (Extra withholding of $12,000 in December), $9,000 (An estimate of $12,000 in January). January 15: $12,000 (Extra withholding of $12,000 in December), $21,000 (An estimate of $12,000 in January). Each installment has to be $12,000.
+columns h=360 $
+- (legend) green Extra withholding of $12,000 in December
+- (legend) gray An estimate of $12,000 in January
+- April 15 | 12000 | 9000
+- June 15 | 12000 | 9000
+- September 15 | 12000 | 9000
+- January 15 | 12000 | 21000
+small Each installment has to be $12,000.
+[phone]
+table Installment | Withheld | Estimate
+- April 15 | $12,000 | __=yellow $9,000__
+- June 15 | 12,000 | __=yellow 9,000__
+- September 15 | 12,000 | __=yellow 9,000__
+- January 15 | 12,000 | 21,000
+- (total) Paid | $48,000 | $48,000
+small Each installment has to be $12,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00095">
@@ -446,6 +541,18 @@ In 2026, Sasha earns a \$120,000 salary. Through payroll, Sasha defers \$20,000 
 
 A pretax 401(k) deferral reduces wages for income tax but not for Social Security and Medicare tax. HSA and health FSA contributions made by salary reduction through a cafeteria plan escape both. Sasha's Medicare wages are \$120,000 - \$4,000 - \$2,000 = \$114,000, and wages for income tax are \$114,000 - \$20,000 = \$94,000.
 
+```drawing
+id: FIG-TCP-00933
+# The 401(k) deferral escapes only the income tax
+text: A table. Salary, Income tax: $120,000; Medicare tax: $120,000. 401(k) deferral, Income tax: (20,000); Medicare tax: 0. HSA, Income tax: (4,000); Medicare tax: (4,000). Health FSA, Income tax: (2,000); Medicare tax: (2,000). Taxable wages, Income tax: $94,000; Medicare tax: $114,000.
+table Sasha's wages for | Income tax | Medicare tax
+- Salary | $120,000 | $120,000
+- 401(k) deferral | (20,000) | __0__
+- HSA | (4,000) | (4,000)
+- Health FSA | (2,000) | (2,000)
+- (total) Taxable wages | $94,000 | $114,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00097">
@@ -462,6 +569,16 @@ In 2026, Lane and Sutton file jointly. Lane's Medicare wages are \$210,000, and 
   > This uses the \$200,000 threshold for a single filer. On a joint return, the threshold is \$250,000.
 
 The joint threshold applies to the couple's combined Medicare wages and self-employment income. Lane's \$210,000 of wages is under \$250,000, so the threshold for Sutton's self-employment income falls to \$250,000 - \$210,000 = \$40,000, and the \$20,000 above it is taxed at 0.9%, or \$180. Lane's employer withholds \$90 on the wages over \$200,000, and the rest is paid with the return or through estimates.
+
+```drawing
+id: FIG-TCP-00934
+# Lane's wages use up most of the couple's threshold
+text: A bar. Together: $270,000: $210,000 (Lane's wages), $40,000 (Sutton, up to $250,000) and $20,000 (taxed at 0.9%).
+stack max=270000 Together: $270,000
+- gray 210000 $210,000 ;; Lane's wages
+- dark 40000 $40,000 ;; Sutton, up to // $250,000
+- green 20000 $20,000 ;; Taxed // at 0.9%
+```
 
 </MultipleChoice>
 
@@ -500,6 +617,27 @@ In 2027, Pat, age 66, and Chris, age 63, file jointly with AGI and MAGI of \$140
   > The standard deduction of \$34,900, the \$2,000 non-itemizer charitable deduction, and Pat's \$6,000 senior deduction total \$42,900.
 
 Itemized deductions would be \$15,000 + \$9,000 + (\$12,000 - 0.5% × \$140,000) = \$35,300. The standard deduction is \$33,200 + \$1,700 for Pat = \$34,900, and a couple who does not itemize also deducts up to \$2,000 of cash given to public charities, for \$36,900. Pat's \$6,000 senior deduction applies either way, so the comparison is \$35,300 against \$36,900, and the couple should not itemize. Total deductions are \$36,900 + \$6,000 = \$42,900. Chris, at 63, gets neither the additional standard deduction nor a senior deduction.
+
+```drawing
+id: FIG-TCP-00935
+# The gift counts a little even without itemizing
+text: A table. Taxes and mortgage interest, Itemize: $24,000. Gifts over the 0.5% floor, Itemize: 11,300. Standard deduction, with Pat's extra, Do not itemize: $34,900. Cash gifts, up to $2,000, Do not itemize: 2,000. Pat's senior deduction, Itemize: 6,000; Do not itemize: 6,000. Total, Itemize: $41,300; Do not itemize: $42,900.
+table | Itemize | Do not itemize
+- Taxes and mortgage interest | $24,000 |
+- Gifts over the 0.5% floor | 11,300 |
+- Standard deduction, with Pat's extra | | $34,900
+- Cash gifts, up to $2,000 | | __2,000__
+- Pat's senior deduction | 6,000 | 6,000
+- (total) Total | $41,300 | $42,900
+[phone]
+table | Itemize | Do not
+- Taxes, interest | $24,000 |
+- Gifts over the floor | 11,300 |
+- Standard | | $34,900
+- Cash gifts | | __2,000__
+- Senior | 6,000 | 6,000
+- (total) Total | $41,300 | $42,900
+```
 
 </MultipleChoice>
 
@@ -543,6 +681,18 @@ In 2026, Dana and Jordan file jointly with MAGI of \$262,000: \$30,000 of intere
 
 The NIIT is 3.8% of the lesser of net investment income (\$30,000) or MAGI above \$250,000 (\$12,000), so it is \$456 before the deferral. Deferring \$20,000 of business income cuts MAGI to \$242,000, below the threshold, and the NIIT disappears. When MAGI above the threshold is the smaller amount, anything that lowers MAGI lowers the NIIT, even income that is not investment income. The deferral also moves the income tax and self-employment tax on the \$20,000 into 2027.
 
+```drawing
+id: FIG-TCP-00936
+# Less MAGI ends this tax, with the same investment income
+text: Bars to compare. Net investment income: $30,000: $30,000. MAGI over $250,000: $12,000: $12,000 (the lesser: taxed at 3.8%). MAGI over $250,000 once the invoices wait: $0: Nothing left to tax.
+stack max=30000 Net investment income: $30,000
+- gray 30000 $30,000
+stack max=30000 MAGI over $250,000: $12,000
+- green 12000 $12,000 ;; The lesser: taxed at 3.8%
+stack max=30000 MAGI over $250,000 once the invoices wait: $0
+- (hatch) 12000 Nothing left to tax
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00101">
@@ -559,6 +709,19 @@ Rowan, a cash-method sole proprietor who files jointly, projects net earnings fr
   > This counts the 2027 tax on the \$20,000 but not the \$580 of Medicare tax the move saves in 2026.
 
 In 2026, Rowan's net earnings exceed the \$184,500 wage base even after the move, so the \$20,000 would bear only the 2.9% Medicare tax, \$580. In 2027, Rowan's earnings of \$100,000 stay below the wage base, so the same \$20,000 bears 12.4% plus 2.9%, \$3,060. The move raises self-employment tax by \$2,480. It may still pay if the income tax saved is larger, but the comparison must include the self-employment tax.
+
+```drawing
+id: FIG-TCP-00937
+# The $20,000 leaves a 2.9% layer for a 15.3% one
+text: Bars to compare. 2026: $240,000, and the wage base is $184,500: $184,500 (15.3%), $35,500 (2.9%) and $20,000 (saves $580). 2027: $80,000, and the wage base is $192,300: $80,000 (15.3%) and $20,000 (costs $3,060).
+stack max=240000 2026: $240,000, and the wage base is $184,500
+- gray 184500 $184,500 ;; 15.3%
+- dark 35500 $35,500 ;; 2.9%
+- (hatch) 20000 $20,000 ;; Saves // $580
+stack max=240000 2027: $80,000, and the wage base is $192,300
+- gray 80000 $80,000 ;; 15.3%
+- green 20000 $20,000 ;; Costs // $3,060
+```
 
 </MultipleChoice>
 
@@ -623,6 +786,22 @@ Ellis and Kerry file jointly with projected 2026 MAGI of \$265,000, including \$
 
 Before either move, the NIIT is 3.8% of the lesser of \$40,000 of net investment income or \$15,000 of MAGI over \$250,000, or \$570. The harvest saves 15% × \$20,000 = \$3,000 of income tax and the deferral 22% × \$20,000 = \$4,400. Either move alone brings MAGI to \$245,000 and eliminates the NIIT, so the harvest alone saves \$3,570 and the deferral alone \$4,970, but together they save \$7,970, not \$8,540. Combined savings rarely add up; price the combination, not the parts.
 
+```drawing
+id: FIG-TCP-00938
+# The NIIT can be saved only once
+text: Bars to compare. The harvest alone: $3,570: $3,000 (income tax) and $570 (NIIT). The deferral alone: $4,970: $4,400 (income tax) and $570 (NIIT). Both: $7,970: $3,000 (the harvest), $4,400 (the deferral) and $570 (NIIT).
+stack max=8540 The harvest alone: $3,570
+- green 3000 $3,000 ;; Income tax
+- dark 570 $570 ;; NIIT
+stack max=8540 The deferral alone: $4,970
+- gray 4400 $4,400 ;; Income tax
+- dark 570 $570 ;; NIIT
+stack max=8540 Both: __$7,970__
+- green 3000 $3,000 ;; The harvest
+- gray 4400 $4,400 ;; The deferral
+- dark 570 $570 ;; NIIT
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00103">
@@ -684,6 +863,18 @@ Logan and Shay file jointly with projected 2027 taxable income of \$92,000: \$84
 
 The conversion raises ordinary income from \$84,000 to \$99,000, all within the 12% bracket, so it adds 12% × \$15,000 = \$1,800. The dividends now occupy taxable income from \$99,000 to \$107,000: the first \$3,100 stays in the 0% band, and \$4,900 is taxed at 15%, adding \$735. The total is \$2,535, an effective rate of 16.9% on the conversion. A conversion of \$10,100 or less would have left every dividend at 0%.
 
+```drawing
+id: FIG-TCP-00939
+# The conversion pushes dividends out of the 0% band
+text: Bars to compare. Before: $8,000 of dividends, on top of $84,000: $8,000 (taxed at 0%). After: $8,000 of dividends, on top of $99,000: $3,100 (taxed at 0%) and $4,900 (over $102,100: taxed at 15%). The $15,000 conversion itself is taxed at 12%.
+stack max=8000 Before: $8,000 of dividends, on top of $84,000
+- green 8000 $8,000 ;; Taxed at 0%
+stack max=8000 After: $8,000 of dividends, on top of $99,000
+- green 3100 $3,100 ;; Taxed at 0%
+- dark 4900 $4,900 ;; Over $102,100: taxed at 15%
+small The $15,000 conversion itself is taxed at 12%.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00105">
@@ -727,6 +918,26 @@ Jesse projects 2026 total tax of \$30,000, and the projection proves accurate. J
   > This aims for 110% of the 2025 tax, \$41,800. The required annual payment is the lesser of that and 90% of the 2026 tax, \$27,000.
 
 The required annual payment is the lesser of 90% × \$30,000 = \$27,000 or 110% × \$38,000 = \$41,800, so each installment is \$6,750. Jesse paid \$8,000 for each of the first three, \$1,250 more than required each time, and the \$3,750 of excess carries forward to the January installment. A \$3,000 payment completes it and brings total payments to \$27,000. Jesse still owes \$3,000 with the return, without a penalty.
+
+```drawing
+id: FIG-TCP-00940
+# The early extra pays part of January's installment
+text: Columns. April 15: $6,750 (Required), $8,000 (Paid). June 15: $6,750 (Required), $8,000 (Paid). September 15: $6,750 (Required), $8,000 (Paid). January 15: $6,750 (Required), $3,000 (Paid).
+columns h=360 $
+- (legend) gray Required
+- (legend) green Paid
+- April 15 | 6750 | 8000
+- June 15 | 6750 | 8000
+- September 15 | 6750 | 8000
+- January 15 | 6750 | 3000
+[phone]
+table Installment | Required | Paid
+- April 15 | $6,750 | $8,000
+- June 15 | 6,750 | 8,000
+- September 15 | 6,750 | 8,000
+- January 15 | 6,750 | __3,000__
+- (total) Total | $27,000 | $27,000
+```
 
 </MultipleChoice>
 
@@ -776,6 +987,17 @@ Marlowe, a calendar-year sole proprietor with no employees, extends the 2026 For
   > A SEP-IRA contribution for 2026 can be made until the due date of the 2026 return, including extensions, and Marlowe has extended to October 15, 2027.
 
 Deadlines differ by account. 401(k) deferrals must come out of pay by December 31, and traditional IRA and HSA contributions are due by April 15 whether or not the return is extended. A SEP-IRA contribution, made as the employer, can wait until the due date of the return including extensions. Because Marlowe filed for an extension, a contribution made by October 15, 2027, is still deductible for AGI on the 2026 return, which gives Marlowe time to size it once the year's profit is known.
+
+```drawing
+id: FIG-TCP-00941
+# The extension helps the SEP-IRA alone
+text: A timeline. December 31, 2026: 401(k) deferrals. April 15, 2027: IRA and HSA. October 15, 2027: SEP-IRA. A period: Added by the extension.
+timeline -1..11
+- 0 w=420 December 31, 2026 ;; 401(k) deferrals
+- 3.5 w=420 April 15, 2027 ;; IRA and HSA
+- 9.5 w=420 October 15, 2027 ;; __SEP-IRA__
+- span green 3.5..9.5 Added by the extension
+```
 
 </MultipleChoice>
 
@@ -856,6 +1078,16 @@ In December 2026, Rene, a single filer, sells a fund held for two years at a \$1
 
 The \$12,000 long-term loss first offsets the \$4,000 long-term gain, which would have been taxed at 15%, saving \$600. The \$8,000 net capital loss left over offsets \$3,000 of ordinary income, saving 24% × \$3,000 = \$720, and the other \$5,000 carries forward to 2027 as a long-term loss. The sale saves \$1,320 for 2026, and because the new fund is not substantially identical, the wash sale rule does not apply.
 
+```drawing
+id: FIG-TCP-00942
+# The loss is used in three steps
+text: A bar. Rene's loss: $12,000: $4,000 (against the gain: saves $600), $3,000 (against ordinary income: saves $720) and $5,000 (carried to 2027).
+stack max=12000 Rene's loss: $12,000
+- green 4000 $4,000 ;; Against the gain: // saves $600
+- dark 3000 $3,000 ;; Against ordinary // income: saves $720
+- gray 5000 $5,000 ;; Carried to 2027
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00111">
@@ -872,6 +1104,18 @@ Harlow owns 100 shares of Panda Industries bought in 2023 for \$8,000. On Novemb
   > This gives the new shares the old shares' basis. The new shares keep their own \$4,000 cost, increased by the \$3,000 disallowed loss.
 
 Harlow's sale produces a \$3,000 loss (\$5,000 - \$8,000), but Harlow bought substantially identical shares 20 days before the sale, inside the window that runs from 30 days before to 30 days after it. The loss is disallowed and added to the basis of the November shares: \$4,000 + \$3,000 = \$7,000. Their holding period also includes the time Harlow held the old shares. The loss is deferred, not lost: it reduces the gain or increases the loss when Harlow sells the November shares.
+
+```drawing
+id: FIG-TCP-00943
+# The loss moves from the old shares into the new ones
+text: Bars to compare. Shares bought in 2023: $8,000 basis: $5,000 (sale price) and $3,000 (loss: not allowed now). Shares bought on November 20: $7,000 basis: $4,000 (price paid) and $3,000 (the loss, added on).
+stack max=8000 Shares bought in 2023: $8,000 basis
+- gray 5000 $5,000 ;; Sale price
+- (hatch) 3000 $3,000 ;; Loss: not allowed now
+stack max=8000 Shares bought on November 20: $7,000 basis
+- gray 4000 $4,000 ;; Price paid
+- green 3000 $3,000 ;; The loss, added on
+```
 
 </MultipleChoice>
 
@@ -907,6 +1151,18 @@ In 2026, Kit, age 52 and single, earns \$20,000 of qualified tips at Bear Co., w
 
 Kit's 2025 FICA wages from the same employer exceeded \$150,000, so the \$8,000 catch-up must go in as a Roth contribution and remains taxable. Only the \$15,000 of regular deferrals is pretax. It lowers MAGI from \$170,000 to \$155,000, so the reduction of the tips deduction falls from 20 × \$100 = \$2,000 to 5 × \$100 = \$500, and the deduction rises from \$18,000 to \$19,500. Taxable income falls by \$15,000 + \$1,500 = \$16,500.
 
+```drawing
+id: FIG-TCP-00944
+# The pretax part also brings back some of the tips deduction
+text: Bars to compare. Kit puts in $23,000: $15,000 (regular deferral: pretax) and $8,000 (Roth catch-up: still taxed). Taxable income falls by $16,500: $15,000 (the pretax part) and $1,500 (more tips deduction).
+stack max=23000 Kit puts in $23,000
+- gray 15000 $15,000 ;; Regular deferral: pretax
+- (hatch) 8000 $8,000 ;; Roth catch-up: still taxed
+stack max=23000 Taxable income falls by $16,500
+- gray 15000 $15,000 ;; The pretax part
+- green 1500 $1,500 ;; More tips // deduction
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00114">
@@ -923,6 +1179,16 @@ For 2026, Noel elected to contribute \$3,000 to the employer's health FSA by sal
   > This forfeits the whole unused balance, the result for a plan with no carryover or grace period. Noel's plan carries over up to \$680.
 
 Noel's unused balance is \$3,000 - \$2,100 = \$900. The plan's carryover lets up to \$680 of unused 2026 amounts pay for expenses incurred in 2027, so \$900 - \$680 = \$220 is forfeited. That is why the balance should be checked in December, while there is still time to spend it on eligible costs.
+
+```drawing
+id: FIG-TCP-00945
+# The carryover saves most of what Noel did not spend
+text: A bar. Noel's 2026 election: $3,000: $2,100 (spent in 2026), $680 (carried over to 2027) and $220 (forfeited).
+stack max=3000 Noel's 2026 election: $3,000
+- gray 2100 $2,100 ;; Spent in 2026
+- green 680 $680 ;; Carried over to 2027
+- (hatch) 220 $220 ;; Forfeited
+```
 
 </MultipleChoice>
 
@@ -941,6 +1207,25 @@ In December 2026, Marlo's projection shows 2026 total tax of \$80,000. It includ
 
 The required annual payment is the lesser of 90% of the 2026 tax or 110% of the 2025 tax, which is 110% × \$70,000 = \$77,000 because 2025 AGI exceeded \$150,000. The 90% figure depends on a K-1 Marlo has not seen: it is \$72,000 if the projection holds but \$90,000 if the tax reaches \$100,000. Because the required payment can never exceed \$77,000, paying that amount in equal installments avoids the penalty in every case. A projection with a large judgment item is a reason to lean on the prior-year safe harbor.
 
+```drawing
+id: FIG-TCP-00946
+# However large the K-1, $77,000 is enough
+text: What Marlo must pay in 2026, by the total 2026 tax. It is 90% of the tax, such as $72,000 when the tax is $80,000, until it reaches $77,000, which is 110% of the 2025 tax. Above that it stays at $77,000, also when the tax is $100,000.
+chart h=460 x=68..112 y=60..100:20 $ xt="80 $80, 100 $100" right=40
+- line gray 85.56,77 111,99.9 at=86,95 ;; 90% of the tax
+- line green 68,61.2 85.56,77 111,77
+- dot dark 80,72 at=72,79 ;; $72 due
+- dot dark 100,77 at=99,69 ;; $77 due
+small Required payment by total 2026 tax, in thousands. The flat part is 110% of the 2025 tax.
+[phone]
+chart h=460 x=68..112 y=60..100:20 $ xt="80 $80, 100 $100" right=40
+- line gray 85.56,77 111,99.9 at=72,93 ;; 90% of the tax
+- line green 68,61.2 85.56,77 111,77
+- dot dark 80,72 at=70,82 ;; $72 due
+- dot dark 100,77 at=97,69 ;; $77 due
+small Required payment by total 2026 tax, in thousands. The flat part is 110% of the 2025 tax.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00116">
@@ -958,6 +1243,16 @@ In December 2026, Devon projects 2026 total tax of \$60,000. By deferring income
 
 Devon's 2025 AGI did not exceed \$150,000, so the prior-year test is 100% of \$50,000. Before the deferral, the required annual payment is the lesser of \$54,000 or \$50,000, which is \$50,000. After it, the lesser of \$45,000 or \$50,000 is \$45,000. The requirement falls \$5,000, so Devon needs \$15,000 beyond withholding instead of \$20,000. The 90% figure rests on the projection, so Devon should rely on it only if the deferral is certain to happen.
 
+```drawing
+id: FIG-TCP-00947
+# The deferral makes the 2026 test the lower one
+text: A table. 90% of 2026 tax, No deferral: $54,000; Deferral: $45,000. 100% of 2025 tax, No deferral: 50,000; Deferral: 50,000. Required: the lesser, No deferral: $50,000; Deferral: $45,000.
+table | No deferral | Deferral
+- 90% of 2026 tax | $54,000 | __$45,000__
+- 100% of 2025 tax | __50,000__ | 50,000
+- (total) Required: the lesser | $50,000 | $45,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00117">
@@ -974,5 +1269,22 @@ Kendall, a cash-method sole proprietor who files jointly, can move \$20,000 of n
   > This treats the whole profit as taxable income. The deductible half of self-employment tax and the QBI deduction both shrink it.
 
 Self-employment tax on the \$20,000 is 15.3% × 92.35% × \$20,000 = \$2,826, and half of it, \$1,413, is deductible for AGI. Qualified business income is the profit less that deduction, \$18,587, and the QBI deduction is 20% of it, \$3,717. Deferring the \$20,000 lowers 2026 taxable income by \$20,000 - \$1,413 - \$3,717 = \$14,870, which is why each \$1,000 of Kendall's profit adds less than \$1,000 of taxable income. The deferral also moves the \$2,826 of self-employment tax into 2027.
+
+```drawing
+id: FIG-TCP-00948
+# Two deductions move to 2027 along with the profit
+text: A running total: Profit deferred, $20,000; half of self-employment tax, minus $1,413; QBI deduction, minus $3,717; taxable income, $14,870.
+bridge h=360 $
+- (start) Profit // deferred | 20000
+- Half of // self-employment tax | -1413
+- QBI // deduction | -3717
+- (total) Taxable // income | 14870
+[phone]
+table | Amount
+- Profit deferred | $20,000
+- Half of self-employment tax | (1,413)
+- QBI deduction | (3,717)
+- (total) Taxable income | $14,870
+```
 
 </MultipleChoice>

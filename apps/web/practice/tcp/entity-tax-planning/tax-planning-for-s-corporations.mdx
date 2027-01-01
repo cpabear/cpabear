@@ -27,6 +27,17 @@ Grizzly Inc. converted from a C corporation to an S corporation on January 1, 20
 
 The sale falls within the recognition period (2024 through 2028). The land's gain is \$260,000 - \$100,000 = \$160,000, and its recognized built-in gain is the lesser of that gain or its \$110,000 built-in gain at conversion (\$210,000 - \$100,000), well within the \$300,000 of NUBIG. The annual limit then caps the gain taxed at taxable income computed as if Grizzly were a C corporation, \$70,000, so the tax is 21% × \$70,000 = \$14,700. The other \$40,000 is not forgiven: it carries to 2027 and is treated as recognized built-in gain then, because 2027 is still within the recognition period.
 
+```drawing
+id: FIG-TCP-00876
+# Taxable income puts off part of the tax, but not for good
+text: Bars to compare. Built-in gain: $110,000: $70,000 (taxed in 2026) and $40,000 (waits for 2027). 2026 taxable income: $70,000.
+stack max=110000 Built-in gain: $110,000
+- green 70000 $70,000 ;; Taxed in 2026
+- (hatch) 40000 $40,000 ;; Waits for 2027
+stack max=110000 2026 taxable income
+- gray 70000 $70,000
+```
+
 </MultipleChoice>
 
 ## Minimizing the Tax {/* #minimizing-the-tax */}
@@ -47,6 +58,18 @@ Kodiak Corp. converted from a C corporation to an S corporation on January 1, 20
   > This taxes the whole \$100,000 gain on the parcel. The \$10,000 of appreciation after conversion is not built-in gain, and the NUBIG ceiling limits the rest.
 
 The sale falls within the recognition period (2023 through 2027). The parcel's gain is \$150,000 - \$50,000 = \$100,000, and its built-in gain at conversion is \$140,000 - \$50,000 = \$90,000. The overall ceiling is NUBIG less the built-in gain recognized in earlier years: \$260,000 - \$200,000 = \$60,000. The NOL reduced the gain taxed in 2024, not the gain counted against the ceiling, so the full \$200,000 counts. The \$400,000 of taxable income does not limit the gain further, and no carryforwards remain, so the tax is 21% × \$60,000 = \$12,600. Kodiak has now reached its NUBIG ceiling, so a sale in 2027 would bear no built-in gains tax, even though 2027 is still within the recognition period.
+
+```drawing
+id: FIG-TCP-00877
+# The 2024 gains used up most of the ceiling
+text: Bars to compare. The ceiling: $260,000: $200,000 (used in 2024) and $60,000 (left). The parcel's built-in gain: $90,000: $60,000 (taxed) and $30,000 (over: no tax).
+stack max=260000 The ceiling: $260,000
+- gray 200000 $200,000 ;; Used in 2024
+- green 60000 $60,000 ;; Left
+stack max=260000 The parcel's built-in gain: $90,000
+- green 60000 $60,000 ;; Taxed
+- (hatch) 30000 $30,000 ;; Over: // no tax
+```
 
 </MultipleChoice>
 
@@ -77,6 +100,25 @@ It also owed \$25,000 of wages for work done in 2025, which it had not paid and 
   > This leaves out the unpaid wages. An expense that belongs to a C year but will be deducted in an S year reduces NUBIG, just as paying it later produces a recognized built-in loss.
 
 NUBIG is the excess of the FMV of all of Panda's assets over their total basis on the first day of its first S year, counting the items that belong to its C years but will be reported in S years. The land has \$120,000 of built-in gain, the equipment \$30,000 of built-in loss, and the cash none. The receivables, worth \$90,000 with a zero basis, add \$90,000, because collecting them during the recognition period will produce recognized built-in gain. The \$25,000 of 2025 wages subtracts, because paying them will produce a recognized built-in loss. NUBIG is \$120,000 - \$30,000 + \$90,000 - \$25,000 = \$155,000, the most built-in gain Panda can be taxed on over the recognition period (2026 through 2030). The \$60,000 of accumulated E&P plays no part in the built-in gains tax.
+
+```drawing
+id: FIG-TCP-00878
+# Old receivables and unpaid wages count too
+text: A running total: Land, $120,000; receivables, plus $90,000; equipment, minus $30,000; wages owed, minus $25,000; net built-in gain, $155,000.
+bridge h=360 $
+- (start) Land | 120000
+- Receivables | +90000
+- Equipment | -30000
+- Wages owed | -25000
+- (total) Net built-in // gain | 155000
+[phone]
+table | Amount
+- Land | $120,000
+- Receivables | 90,000
+- Equipment | (30,000)
+- Wages owed | (25,000)
+- (total) Net built-in gain | $155,000
+```
 
 </MultipleChoice>
 
@@ -183,6 +225,18 @@ Riley and Morgan form Grizzly Inc., which elects S corporation status from its f
 
 Riley and Morgan together own all of Grizzly's stock after the transfers, so §351 applies. Riley realizes \$150,000 - \$90,000 = \$60,000 of gain and recognizes it to the extent of the \$20,000 of cash boot. Her stock basis starts with the land's \$90,000 basis, rises by the \$20,000 of gain, and falls by the \$20,000 of cash, to \$90,000. Grizzly takes the land with a basis of \$90,000 + \$20,000 = \$110,000. The other \$40,000 of gain is deferred, and when Grizzly sells the land, it passes through to both shareholders by ownership, not to Riley alone.
 
+```drawing
+id: FIG-TCP-00879
+# Riley is taxed only up to the cash
+text: Bars to compare. What Riley gets: $150,000: $130,000 (shares) and $20,000 (cash). Riley's gain: $60,000: $20,000 (taxed now) and $40,000 (deferred).
+stack max=150000 What Riley gets: $150,000
+- gray 130000 $130,000 ;; Shares
+- green 20000 $20,000 ;; Cash
+stack max=150000 Riley's gain: $60,000
+- green 20000 $20,000 ;; Taxed now
+- (hatch) 40000 $40,000 ;; Deferred
+```
+
 </MultipleChoice>
 
 ## Contributions After Formation {/* #contributions-after-formation */}
@@ -203,6 +257,18 @@ Panda Industries, an S corporation, has 100 shares of stock outstanding: Kim own
   > This tests control with Kim alone, who owns 75 of 140 shares, about 54%. Dana also transfers property of more than relatively small value, so the two count together.
 
 Section 351 protects a contribution after formation if the shareholders who transfer property in the exchange, counted together, own at least 80% of the stock immediately afterward. Dana's \$60,000 of equipment is not small compared with her existing 30 shares, worth \$120,000 at \$4,000 a share, so she counts as a transferor along with Kim. Together they own 120 of the 140 shares, about 86%, so Kim recognizes none of her \$60,000 gain, her new shares take her \$40,000 basis, and Panda takes the land with a \$40,000 basis. The built-in gain stays in the corporation, and when Panda sells the land, it will pass through to all three shareholders by ownership, Morgan included.
+
+```drawing
+id: FIG-TCP-00880
+# Together, Kim and Dana pass the 80% test
+text: Bars to compare. After the exchange: 140 shares: 75 shares (Kim), 45 shares (Dana) and 20 shares (Morgan). What a tax-free exchange takes: 112 shares (80%).
+stack max=140 After the exchange: 140 shares
+- green 75 75 shares ;; Kim
+- green 45 45 shares ;; Dana
+- gray 20 20 shares ;; Morgan
+stack max=140 What a tax-free exchange takes
+- gray 112 112 shares ;; 80%
+```
 
 </MultipleChoice>
 
@@ -246,6 +312,17 @@ Cub Inc., an S corporation, has \$30,000 of accumulated E&P from its C corporati
 
 With AE&P, an S corporation's distribution comes out in layers. The first \$40,000 comes from AAA and is tax-free, because Morgan's \$60,000 basis covers it, leaving \$20,000 of basis. The next \$30,000 comes from AE&P and is a dividend, which does not reduce basis. Of the remaining \$50,000, \$20,000 is a tax-free return of her remaining basis, and the last \$30,000 is capital gain, as if she had sold stock. Morgan ends with zero stock basis, and Cub with no AAA and no AE&P.
 
+```drawing
+id: FIG-TCP-00881
+# Morgan's cash goes through four layers
+text: A bar. The $120,000, from first to last: $40,000 (AAA: tax-free), $30,000 (E&P: dividend), $20,000 (rest of basis) and $30,000 (capital gain).
+stack max=120000 The $120,000, from first to last
+- gray 40000 $40,000 ;; AAA: tax-free
+- green 30000 $30,000 ;; E&P: dividend
+- gray 20000 $20,000 ;; Rest // of basis
+- dark 30000 $30,000 ;; Capital gain
+```
+
 </MultipleChoice>
 
 ## The Deemed Dividend Election {/* #the-deemed-dividend-election */}
@@ -287,6 +364,17 @@ Jordan owns all of Polar Inc., an S corporation. Polar's losses have reduced his
   > Once Jordan pays the bank under his guarantee, Polar owes the \$20,000 to him, so the payment creates \$20,000 of debt basis.
 
 Debt basis comes only from a debt that the S corporation owes directly to the shareholder. A guarantee, a pledge of collateral, or an entry in the books leaves Polar owing the bank, so none of them gives Jordan basis, however the arrangement is described. When Jordan pays the bank under his guarantee, the debt runs to him, and his \$20,000 payment becomes debt basis, which lets him deduct up to \$20,000 of this year's loss before the at-risk and passive activity rules. Lending money to Polar directly, or borrowing on his own note and lending the proceeds to Polar, would also create debt basis.
+
+```drawing
+id: FIG-TCP-00882
+# After the payment, Polar owes Jordan
+text: Bars to compare. Polar's loan, with Jordan's guarantee: $50,000 (owed to the bank). After Jordan pays the bank $20,000: $30,000 (owed to the bank) and $20,000 (owed to Jordan: debt basis).
+stack max=50000 Polar's loan, with Jordan's guarantee
+- gray 50000 $50,000 ;; Owed to the bank
+stack max=50000 After Jordan pays the bank $20,000
+- gray 30000 $30,000 ;; Owed to the bank
+- green 20000 $20,000 ;; Owed to Jordan: debt basis
+```
 
 </MultipleChoice>
 

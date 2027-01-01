@@ -321,6 +321,17 @@ During the audit of Polar Inc., a nonissuer, the auditor discovers that a wareho
 
 Under AICPA auditing standards, when the auditor identifies fraud or has information indicating that fraud may exist, it communicates the matter on a timely basis to an appropriate level of management, usually at least one level above the people involved. Fraud involving management, employees with significant roles in internal control, or others when the fraud causes a material misstatement must also go to those charged with governance. The auditor may agree with those charged with governance to report smaller matters as well, but the standard does not require it here.
 
+```drawing
+id: FIG-AUD-01036
+# When a fraud has to go above management
+text: Questions in order. Is a manager involved? If yes: Tell those charged with governance. Does the person have a significant role in controls? If yes: Tell those charged with governance. Is the misstatement material? ($3,000, against $400,000). If yes: Tell those charged with governance. At the end: Tell management, a level up.
+fork
+- Is a manager involved? | Yes > Tell those charged with governance
+- Does the person have a significant role in controls? | Yes > Tell those charged with governance
+- Is the misstatement material? ;; $3,000, against $400,000 | Yes > Tell those charged with governance
+- (end) Tell management, a level up
+```
+
 </MultipleChoice>
 
 ### 8. Document Fraud Considerations {/* #8-document-fraud-considerations */}
@@ -497,6 +508,17 @@ Panda Industries can make at most 500,000 units a year. For Year 2, it recorded 
   > This subtracts ending inventory but leaves out the 20,000 units on hand at the start of the year, which were also available to sell.
 
 Comparing the sales volume implied by recorded revenue with production capacity is one of the analytical procedures auditing standards cite for detecting fictitious sales. Recorded revenue of \$66,000,000 at \$120 per unit implies 550,000 units sold. The most Panda could have sold is beginning inventory plus maximum production less ending inventory: 20,000 + 500,000 - 30,000 = 490,000 units. The 60,000-unit excess × \$120 = \$7,200,000 of revenue that Panda could not have earned, a strong sign of fictitious sales.
+
+```drawing
+id: FIG-AUD-01037
+# Panda recorded more sales than it had units to sell
+text: Bars to compare. The most that Panda could have sold: 490,000 units (20,000 on hand, plus 500,000 made, less 30,000 left). What its recorded revenue implies: 490,000 units and 60,000 ($7,200,000).
+stack max=550000 The most that Panda could have sold
+- gray 490000 490,000 units ;; 20,000 on hand, plus 500,000 made, less 30,000 left
+stack max=550000 What its recorded revenue implies
+- gray 490000 490,000 units
+- green 60000 __60,000__ ;; $7,200,000
+```
 
 </MultipleChoice>
 

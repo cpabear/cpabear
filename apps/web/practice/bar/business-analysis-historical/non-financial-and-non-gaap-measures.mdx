@@ -73,6 +73,26 @@ What adjusted EBITDA should Grizzly report for Year 2?
 
 Adjusted EBITDA starts from EBITDA and then removes the items management's definition names. EBITDA is \$320,000 + \$60,000 + \$110,000 + \$150,000 = \$640,000. The restructuring charges, stock-based compensation, and acquisition costs were all deducted in arriving at net income, so excluding them adds \$110,000: \$640,000 + \$110,000 = \$750,000. Capital expenditures are not an expense and enter neither measure. An analyst would still ask whether each exclusion is truly unrepresentative: stock-based compensation, for one, recurs every year.
 
+```drawing
+id: FIG-BAR-00611
+# Grizzly's own definition adds $110,000 to EBITDA
+text: A running total: EBITDA, $640,000; restructuring, plus $50,000; stock-based compensation, plus $35,000; acquisition costs, plus $25,000; adjusted EBITDA, $750,000.
+bridge h=360 min=500000 $
+- (start) EBITDA | 640000
+- Restructuring | +50000
+- Stock-based // compensation | +35000
+- Acquisition // costs | +25000
+- (total) Adjusted // EBITDA | 750000
+small The columns start at $500,000.
+[phone]
+table | Amount
+- EBITDA | $640,000
+- Restructuring | 50,000
+- Stock-based compensation | 35,000
+- Acquisition costs | 25,000
+- (total) Adjusted EBITDA | $750,000
+```
+
 </MultipleChoice>
 
 ## Net Debt and Net Leverage {/* #net-debt-and-net-leverage */}
@@ -101,6 +121,19 @@ Bear's EBITDA for Year 2 was \$600,000 and its interest expense \$110,000. On Ja
   > This also subtracts the dividend from EBITDA, dividing \$1,800,000 by \$300,000. A dividend is a distribution to owners, not an expense, so it reduces cash but not EBITDA.
 
 Net debt is all borrowings less unrestricted cash. Borrowings are \$250,000 + \$1,750,000 = \$2,000,000. Before the dividend, net debt was \$1,500,000 and net leverage 2.50x. The dividend leaves debt unchanged but cuts cash to \$500,000 - \$300,000 = \$200,000, so net debt rises to \$1,800,000 and net leverage to \$1,800,000 ÷ \$600,000 = 3.00x. Interest expense is not needed. To a lender watching net leverage, a cash payout to owners looks much like new borrowing.
+
+```drawing
+id: FIG-BAR-00612
+# A dividend raises net debt just as a loan would
+text: Bars to compare. Before: net debt of $1,500,000, or 2.50 times EBITDA: $1,500,000 and $500,000 (cash). After: net debt of $1,800,000, or 3.00 times: $1,500,000, $300,000 (dividend) and $200,000 (cash).
+stack max=2000000 Before: net debt of $1,500,000, or 2.50 times EBITDA
+- gray 1500000 $1,500,000
+- (hatch) 500000 $500,000 ;; Cash
+stack max=2000000 After: net debt of $1,800,000, or 3.00 times
+- gray 1500000 $1,500,000
+- green 300000 $300,000 ;; Dividend
+- (hatch) 200000 $200,000 ;; Cash
+```
 
 </MultipleChoice>
 
@@ -176,6 +209,18 @@ Cub Entertainment's revenue was \$52.0 million in Year 1 and \$57.5 million in Y
   > This is total revenue growth, (\$57.5 million - \$52.0 million) ÷ \$52.0 million. It mixes in the new and closed theaters, which same-store sales leave out.
 
 Same-store sales growth compares only the theaters open for all of both years. Take the new theaters out of Year 2 and the closed theaters out of Year 1: comparable revenue is \$50.0 million in Year 1 and \$53.5 million in Year 2, growth of 7.0%. Total revenue grew 10.6%, so part of the headline growth came from opening theaters rather than from selling more at existing ones.
+
+```drawing
+id: FIG-BAR-00615
+# Leave out the closed theaters and the new ones
+text: Bars to compare. Year 1: $52.0 million: $50.0 million (open both years) and $2.0 million (closed). Year 2: $57.5 million: $53.5 million (open both years: up 7.0%) and $4.0 million (new).
+stack max=57.5 Year 1: $52.0 million
+- green 50 $50.0 million ;; Open both years
+- (hatch) 2 $2.0 million ;; Closed
+stack max=57.5 Year 2: $57.5 million
+- green 53.5 $53.5 million ;; Open both years: up 7.0%
+- (hatch) 4 $4.0 million ;; New
+```
 
 </MultipleChoice>
 
@@ -270,6 +315,18 @@ Which conclusion about the two plants' total factor productivity is best support
 
 Total factor productivity divides output by the cost of all the inputs, measured at the same prices. East's inputs cost 4,000 hours × \$30 + 35,000 pounds × \$4 = \$260,000, so it makes 10,000 ÷ \$260,000, or 38.5 cabinets per \$1,000 of input. West's cost 5,000 × \$30 + 25,000 × \$4 = \$250,000, or 40.0 cabinets per \$1,000. West is about 4% more productive overall even though East's labor productivity is 25% higher, because East uses 3.5 pounds of wood per cabinet against West's 2.5. The defect rates are equal and do not affect the comparison.
 
+```drawing
+id: FIG-BAR-00619
+# West uses more labor but spends less in all
+text: Bars to compare. East: $260,000, or 38.5 cabinets for each $1,000: $120,000 (labor) and $140,000 (wood). West: $250,000, or 40.0 cabinets for each $1,000: $150,000 (labor) and $100,000 (wood).
+stack max=260000 East: $260,000, or 38.5 cabinets for each $1,000
+- gray 120000 $120,000 ;; Labor
+- dark 140000 $140,000 ;; Wood
+stack max=260000 West: $250,000, or 40.0 cabinets for each $1,000
+- gray 150000 $150,000 ;; Labor
+- dark 100000 $100,000 ;; Wood
+```
+
 </MultipleChoice>
 
 ## The Balanced Scorecard {/* #the-balanced-scorecard */}
@@ -332,6 +389,21 @@ For Year 2, Grizzly Industries and Panda Industries each had revenue of \$5,000,
   > This adds Panda's \$340,000 of operating lease cost back too, which gives EBITDAR. Operating lease cost is an operating expense, so it reduces EBITDA.
 
 Under ASC 842, a finance lease is reported as amortization of the right-of-use asset and interest on the lease liability, and EBITDA adds both back. An operating lease is reported as a single lease cost within operating expenses, so all of it reduces EBITDA. The depreciation on fixtures is added back for both companies. Grizzly's EBITDA is \$1,200,000 and Panda's \$860,000, a \$340,000 gap that comes from lease accounting, not from performance. On an EBITDAR basis the two match at \$1,200,000.
+
+```drawing
+id: FIG-BAR-00622
+# Only the operating leases come off EBITDA
+text: A table. Before any lease cost, Grizzly, finance leases: $1,200,000; Panda, operating leases: $1,200,000. Lease cost in EBITDA, Grizzly, finance leases: 0; Panda, operating leases: (340,000). EBITDA, Grizzly, finance leases: $1,200,000; Panda, operating leases: $860,000.
+table | Grizzly, finance leases | Panda, operating leases
+- Before any lease cost | $1,200,000 | $1,200,000
+- Lease cost in EBITDA | 0 | __(340,000)__
+- (total) EBITDA | $1,200,000 | $860,000
+[phone]
+table In thousands | Grizzly | Panda
+- Before leases | $1,200 | $1,200
+- Lease cost | 0 | __(340)__
+- (total) EBITDA | $1,200 | $860
+```
 
 </MultipleChoice>
 

@@ -86,6 +86,23 @@ Kodiak Partners is a general partnership with four partners, organized in a stat
 
 A partner dissociates by withdrawing, dying, being expelled, or going bankrupt, but under RUPA dissociation does not automatically end the partnership; often the partnership buys out the departing partner's interest and continues. The partnership itself dissolves on events such as a notice of withdrawal from a partner of an at-will partnership, the end of its term or purpose, the agreement of all the partners, the business becoming illegal, or a court order. Kodiak is a partnership at will, so the withdrawing partner's notice dissolves it. A death or a bankruptcy dissociates a partner without dissolving Kodiak, and a sale of a transferable interest changes only who receives that partner's distributions.
 
+```drawing
+id: FIG-REG-00679
+# A partner can go without ending the partnership
+text: A table. A partner dies, A partner leaves?: Yes; Kodiak dissolves?: No. A partner goes bankrupt, A partner leaves?: Yes; Kodiak dissolves?: No. A partner sells an interest, A partner leaves?: No; Kodiak dissolves?: No. A partner gives notice and withdraws, A partner leaves?: Yes; Kodiak dissolves?: Yes.
+table What happens | A partner leaves? | Kodiak dissolves?
+- A partner dies | Yes | No
+- A partner goes bankrupt | Yes | No
+- A partner sells an interest | No | No
+- A partner gives notice and withdraws | Yes | __Yes__
+[phone]
+table Event | Leaves? | Dissolves?
+- Death | Yes | No
+- Bankruptcy | Yes | No
+- Sale of an interest | No | No
+- Notice | Yes | __Yes__
+```
+
 </MultipleChoice>
 
 ## Liability of a Dissociated Partner {/* #liability-of-a-dissociated-partner */}
@@ -127,6 +144,17 @@ Kodiak Partners LP has one general partner, Dana, who contributed \$20,000, and 
   > This is the general partner's exposure. Dana has unlimited personal liability for the shortfall; a limited partner who stays out of management does not.
 
 In a limited partnership, the general partner has unlimited personal liability, while a limited partner's liability is limited to the capital contribution, unless the limited partner participates in control of the business. Eli paid his full \$50,000 and took no part in management, so his contribution, now part of Kodiak's assets, is all he can lose. The bank collects \$120,000 from Kodiak's assets and may look to Dana for the remaining \$200,000 - \$120,000 = \$80,000, but it cannot reach Eli's personal assets.
+
+```drawing
+id: FIG-REG-00681
+# What the assets cannot pay falls on Dana alone
+text: Bars to compare. Owed to the bank: $200,000: $120,000 (from Kodiak's assets) and $80,000 (from Dana, the general partner). Eli, a limited partner who only invested: $50,000 (already lost in Kodiak: no more).
+stack max=200000 Owed to the bank: $200,000
+- gray 120000 $120,000 ;; From Kodiak's assets
+- green 80000 $80,000 ;; From Dana, the general partner
+stack max=200000 Eli, a limited partner who only invested
+- (hatch) 50000 $50,000 ;; Already lost in Kodiak: __no more__
+```
 
 </MultipleChoice>
 
@@ -220,6 +248,19 @@ Lee owns 50,000 of Panda Industries' 500,000 outstanding common shares. Panda's 
 
 A shareholder has a preemptive right, the right to buy a share of a new stock issue to keep the same percentage of ownership, only if the articles of incorporation provide one. Panda's articles are silent, so the board may sell all 100,000 shares to Grizzly, and Lee's stake falls to 50,000 ÷ 600,000, about 8.3%. Appraisal rights, the right to be paid the fair value of one's shares in cash, belong to shareholders who dissent from a merger or a similar fundamental change, which a stock issue is not.
 
+```drawing
+id: FIG-REG-00685
+# Lee keeps every share and still owns less of Panda
+text: Bars to compare. Before: Lee has 50,000 of 500,000 shares: 10% (Lee) and 90% (the others). After: Lee has 50,000 of 600,000 shares: 8.3% (Lee), 75% (the others) and 16.7% (Grizzly).
+stack max=600 Before: Lee has 50,000 of 500,000 shares
+- green 50 10% ;; Lee
+- gray 450 90% ;; The others
+stack max=600 After: Lee has 50,000 of 600,000 shares
+- green 50 __8.3%__ ;; Lee
+- gray 450 75% ;; The others
+- dark 100 16.7% ;; Grizzly
+```
+
 </MultipleChoice>
 
 ## Derivative Suits {/* #derivative-suits */}
@@ -240,6 +281,17 @@ In March, a director of Polar Co. sold Polar a warehouse for twice its value. Po
   > Dee owned shares when the wrong occurred and made a written demand, and the board's rejection ends the 90-day wait early.
 
 Under the RMBCA, a shareholder may bring a derivative suit only if the shareholder owned shares when the wrong occurred and first made a written demand that the corporation take suitable action. The shareholder then must wait 90 days before suing, unless the corporation rejects the demand sooner or waiting would cause irreparable injury to the corporation. Ann fails the ownership rule, Cy made no demand, and Bo's 90 days have not run. Dee meets every condition, because the board's rejection lets her sue at once. Any recovery would be paid to Polar, not to Dee.
+
+```drawing
+id: FIG-REG-00686
+# Three hurdles before a shareholder may sue for Polar
+text: Questions in order. Owned shares in March? If no: Ann cannot sue. Made a written demand? If no: Cy cannot sue yet. Was it rejected, or have 90 days passed? If no: Bo has to wait. At the end: Dee may sue now.
+fork
+- Owned shares in March? | No > Ann cannot sue
+- Made a written demand? | No > Cy cannot sue yet
+- Was it rejected, or have 90 days passed? | No > Bo has to wait
+- (end) Dee may sue now
+```
 
 </MultipleChoice>
 
