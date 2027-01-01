@@ -346,7 +346,7 @@ Days outstanding is calculated from the calendar, so a stored value is right onl
 
 Transaction systems use deliberate redundancy too. Bear Co.'s Invoices table stores Amount, the invoice total, even though the lines already determine it, so that statements and agings do not have to add up lines every time. A stored total is safe only if it stays equal to its parts, and the examiner tests that with a reconciliation:
 
-```sql
+```sql db=bear-sales
 SELECT i.InvoiceID, i.Amount, SUM(l.Quantity * l.UnitPrice) AS LineTotal
 FROM Invoices AS i
 JOIN InvoiceLines AS l ON l.InvoiceID = i.InvoiceID
@@ -553,7 +553,7 @@ Rules that span rows or tables are applied by triggers or by the application, an
 
 ### The Schema {/* #the-schema */}
 
-```sql
+```sql db=empty
 CREATE TABLE Vendors (
   VendorID     INTEGER PRIMARY KEY,
   VendorName   VARCHAR(60) NOT NULL,
@@ -635,7 +635,7 @@ Each query below was run against these rows in SQLite, with foreign key enforcem
 
 **1. PurchaseOrders has no primary key (entity integrity).** The dictionary calls PONumber the primary key, but the schema declares none. This query returns PO 7003, which appears twice, once for Tundra Supply and once for Glacier Freight:
 
-```sql
+```sql db=polar-purchasing
 SELECT PONumber, COUNT(*) AS Times
 FROM PurchaseOrders
 GROUP BY PONumber
@@ -646,7 +646,7 @@ Receipts, vendor invoices, and lines are all matched to POs by number, so anythi
 
 **2. The foreign key to Vendors is not enforced (referential integrity).** The schema declares `REFERENCES Vendors`, yet PO 7004 points to vendor 260, which does not exist:
 
-```sql
+```sql db=polar-purchasing
 SELECT po.PONumber, po.VendorID
 FROM PurchaseOrders AS po
 LEFT JOIN Vendors AS v ON po.VendorID = v.VendorID
@@ -689,7 +689,7 @@ svg h=490 w=760
 
 **5. BuyerName depends on BuyerID (3NF, transitive dependency).** The name describes the buyer, not the order, and storing it on every PO has already produced an update anomaly:
 
-```sql
+```sql db=polar-purchasing
 SELECT BuyerID, COUNT(DISTINCT BuyerName) AS Names
 FROM PurchaseOrders
 GROUP BY BuyerID
@@ -715,7 +715,7 @@ Two features look odd but are sound. The composite key (PONumber, LineNumber) is
 
 After the data is cleaned, the corrected design closes each finding with a constraint:
 
-```sql
+```sql db=empty
 CREATE TABLE Buyers (
   BuyerID       INTEGER PRIMARY KEY,
   BuyerName     VARCHAR(40) NOT NULL,

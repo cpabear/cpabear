@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01227",
+  "hash": "23bfb3ed5874",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01227.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The query returns 3 rows, because the Payments table holds three different vendor numbers and `GROUP BY` returns one row for each.\n\n**1.** One row is what `SELECT SUM(Amount) FROM Payments` gives: a single total for the whole table. Once the query groups by vendor, each vendor has a total of its own.\n\n**3.** This is the answer. The six payments fall into piles for vendors 301, 302, and 303. The rows of the result are 301 with $4,800, 302 with $10,000, and 303 with $800.\n\n**4.** Kodiak has four vendors, so this is tempting. But the query reads only the Payments table, and vendor 304 is not in it. A group exists only when at least one row belongs to it, so 304 does not appear, not even with a zero.\n\n**6.** Six is the number of payments, which is what you would get with no grouping and no sum. Vendor 301's three payments become one row, and so do vendor 302's two.\n\nThe missing vendor is the point to remember. A grouped list shows who has activity, and says nothing about who has none. To see every vendor, including those with no payments, a query has to start from the list of vendors and join the payments to it.",
+      "followups": [
+        "How would I list vendors with no payments?",
+        "Are the two $5,000 payments to vendor 302 a problem?",
+        "What would GROUP BY Amount return?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    },
+    {
+      "id": "MCQ-ISC-01227.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what `GROUP BY` does to the number of rows.\n\nImagine each payment on a slip of paper. `GROUP BY VendorID` sorts the slips into piles, one for each vendor number it finds. Then the query works out one answer for each pile, such as the total with `SUM(Amount)`, and returns one row for each pile. The separate payments are no longer in the result.\n\nSo the number of rows is **the number of different values in the grouped column, among the rows that were read**. It does not depend on how many payments there are, or on how many vendors the company has.\n\nTwo conditions follow from that:\n\n- **A value that is not in the table makes no pile.** Vendor 304 has no payments, so the query has no slip to put in a pile for it.\n- **A filter comes first.** If the query had a `WHERE` clause, the rows it left out would not reach the piles, and a vendor could disappear that way too.\n\nPayments holds 301, 302, and 303, so there are three piles and three rows.\n\nSince each payment goes into exactly one pile, the piles should add up to the whole: $4,800 + $10,000 + $800 = $15,600, which is the total of the six payments. That is a quick check on any grouped result. See [Counting and Adding Up](/textbook/isc/data-management/sql-queries#counting-and-adding-up).",
+      "followups": [
+        "How does HAVING differ from WHERE?",
+        "What happens to rows with no VendorID?",
+        "Can a query group by two columns?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    },
+    {
+      "id": "MCQ-ISC-01227.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the rows the query reads.** `FROM Payments` reads six rows, and there is no `WHERE`, so all six stay.\n2. **List the different values of the grouped column.** VendorID holds 301, 302, 301, 303, 302, and 301. The different ones are 301, 302, and 303.\n3. **Make one pile for each, and add it up.**\n   - 301: $2,400 + $1,500 + $900 = $4,800\n   - 302: $5,000 + $5,000 = $10,000\n   - 303: $800\n4. **Count the piles.** There are **3**, so the result has 3 rows.\n5. **Check the total.** $4,800 + $10,000 + $800 = $15,600, the same as the six payments together.\n\nThe answer is 3.\n\nThe question mentions four vendors, and one of them is never paid. Count from the table that the query reads, not from the sentence that introduces it.",
+      "followups": [
+        "What would COUNT(*) show for vendor 301?",
+        "How do I keep only vendors paid over $1,000?",
+        "What if the query had WHERE Amount > 1000?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01227.mcq-explain-choices": 1,
+    "MCQ-ISC-01227.mcq-concept": 1,
+    "MCQ-ISC-01227.mcq-steps": 1
+  }
+}

@@ -476,7 +476,7 @@ The blueprint asks whether a database applies three integrity rules, enforced by
 
 <Picture name="audit" />
 
-The blueprint asks you to examine a standard query and decide whether the data it retrieves is **relevant and complete**. That task has enough traps (inner joins that silently drop unmatched rows, `WHERE` conditions that skip missing values, date ranges that lose the last day of the period) that it has two chapters of its own, [SQL Queries](./sql-queries.md) and [SQL Joins and Query Review](./sql-joins-and-query-review.md), which work through a sample database with the results of every query.
+The blueprint asks you to examine a standard query and decide whether the data it retrieves is **relevant and complete**. That task has enough traps (inner joins that silently drop unmatched rows, `WHERE` conditions that skip missing values, date ranges that lose the last day of the period) that it has two chapters of its own. [SQL Queries](./sql-queries.md) starts from the beginning, for readers who have never seen a query, and [SQL Joins and Query Review](./sql-joins-and-query-review.md) goes on to queries that read more than one table. Both work through a sample database, with queries you can run.
 
 <MultipleChoice id="MCQ-ISC-00129">
 

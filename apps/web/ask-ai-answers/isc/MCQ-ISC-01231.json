@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01231",
+  "hash": "091fa4996d84",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01231.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The query returns 2 rows, because only bills 3 and 5 are both open and over $1,000.\n\n**1.** This mixes up rows and columns. The query names one column, Vendor, so each row shows one thing. The number of rows depends on how many bills pass the tests.\n\n**2.** This is the answer. Bill 3 (open, $3,000) and bill 5 (open, $4,200) pass both tests, so the result lists Den Builders and Honey Supply.\n\n**3.** This includes bill 4, which is open for exactly $1,000. The sign `>` means more than. An amount equal to the limit is not more than it, so the bill fails. With `>=`, which means at least, the answer would be 3.\n\n**4.** Bills 1, 3, 4, and 5 are open, so this is the count after the first test alone. `AND` asks for both, and bills 1 and 4 are not over $1,000.\n\nThe edge of a limit is a good place to look when you review a query. Suppose a company's policy is to review bills \"of $1,000 or more\" and the query says `Amount > 1000`. Every bill of exactly $1,000 is missed, and people who know the limit may choose just that amount.",
+      "followups": [
+        "How many rows would the query return with OR in place of AND?",
+        "Does the result show which bills these are?",
+        "What does >= mean in a query?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    },
+    {
+      "id": "MCQ-ISC-01231.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how `WHERE` chooses rows when it has two tests.\n\nThe database takes the table one row at a time and puts the tests to each. With `AND`, a row is kept only if **every** test is true. One failure is enough to leave it out. So each test you add with `AND` can only shorten the list. (`OR` works the other way: one true test is enough to keep the row.)\n\nEach test also has to be read exactly as written. The signs are easy to confuse:\n\n- `>` means more than, and leaves out the limit itself.\n- `>=` means at least, and includes it.\n\nHere the first test asks for open bills, and the second for bills over $1,000. Bill 2 is large enough and already paid. Bills 1 and 4 are open and not large enough, bill 4 by nothing more than sitting on the limit. Bills 3 and 5 pass both.\n\nNotice what the result shows: only the vendors' names. Status and Amount decided which rows came back, and neither appears. That is allowed, since `WHERE` can test any column of the table. But it means that the list alone does not tell a reader why these vendors are on it. For that, they need the query. See [Keeping Some of the Rows](/textbook/isc/data-management/sql-queries#keeping-some-of-the-rows).",
+      "followups": [
+        "How do AND and OR work together in one clause?",
+        "Which columns would make this result easier to review?",
+        "What if a bill had no amount at all?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    },
+    {
+      "id": "MCQ-ISC-01231.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the tests.** A bill must have the status Open, and its amount must be more than $1,000. `AND` means both.\n2. **Put them to each row.**\n   - Bill 1: open, $800. The amount fails.\n   - Bill 2: paid. The status fails.\n   - Bill 3: open, $3,000. Both pass.\n   - Bill 4: open, $1,000. This is not more than $1,000, so the amount fails.\n   - Bill 5: open, $4,200. Both pass.\n3. **Count the rows that passed.** Bills 3 and 5 make **2 rows**.\n4. **See what each shows.** `SELECT Vendor` shows one column, so the result is Den Builders and Honey Supply.\n\nThe answer is 2.\n\nMark every row pass or fail before you look at the choices. The bill at exactly $1,000 is there to test whether you read `>` as \"or more\".",
+      "followups": [
+        "What would the answer be with >= in place of >?",
+        "How many bills are open in all?",
+        "What would SUM(Amount) return for these rows?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01231.mcq-explain-choices": 1,
+    "MCQ-ISC-01231.mcq-concept": 1,
+    "MCQ-ISC-01231.mcq-steps": 1
+  }
+}

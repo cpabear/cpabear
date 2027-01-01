@@ -95,7 +95,7 @@ id: FIG-REG-00073
 # Which part of the pay each tax reaches
 text: Four bars, one for each tax in 2026. Social Security, 6.2% from each side, covers the first $184,500. Medicare, 1.45% from each side, covers every dollar. Additional Medicare tax, 0.9% from the employee only, is withheld from wages over $200,000. FUTA, usually 0.6% from the employer only, covers the first $7,000.
 slide: reg/5.1/four
-svg h=584
+svg h=592
 <g><text x="0" y="36" font-weight="500">Social Security</text><text class="ax" x="0" y="80">6.2% from each side</text></g>
 <g><bar x="602" y="0" width="694" height="52" class="gray" /></g><g><text x="602" y="96">The first $184,500</text></g>
 <g><text x="0" y="198" font-weight="500">Medicare</text><text class="ax" x="0" y="242">1.45% from each side</text></g>

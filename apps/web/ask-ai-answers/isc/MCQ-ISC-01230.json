@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01230",
+  "hash": "c4f8bf5f1efb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01230.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The reason is that a query records how the list was made, so the auditor can read the logic and run it again.\n\n**A query corrects any wrong due dates in the invoice table as it reads them.** A `SELECT` query returns what is stored. It has no way to know that a date is wrong, and it changes nothing. If the table holds bad dates, both the spreadsheet and the query will too.\n\n**A query that runs without an error has returned every invoice that it should.** This is the most tempting of the wrong choices. The database reports queries it cannot carry out, such as one with a misspelled column. A query that leaves out a month of invoices by mistake runs perfectly.\n\n**A query records how the list was made, so it can be read and run again.** This is the answer. The text shows the table, the tests, and the order. Filtering by hand leaves only the finished list, and no one can see which rows were hidden or why.\n\n**A query locks the invoice table, so nobody can change it during the audit.** Reading does not freeze anything. Invoices can be added or changed the next minute, which is why an auditor notes the date and time of a query.\n\nThe query does not make the list right. It makes the list something that can be checked.",
+      "followups": [
+        "What should an auditor look for when reading the query?",
+        "How can the auditor test that the list is complete?",
+        "Why note the date and time a query was run?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    },
+    {
+      "id": "MCQ-ISC-01230.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a saved query is better support for a list than work done by hand.\n\nWhen an auditor relies on a list that the company prepared, the auditor has to consider whether it is accurate and complete. That means looking at two things: the data it came from, and the steps that turned the data into the list.\n\nSteps done with a mouse disappear. Someone hid some rows, perhaps deleted a few that looked odd, and sorted the rest. The finished sheet shows none of that, and a second person who tried to repeat it might do something slightly different.\n\nA query is those steps in writing. It names the **table** that was read, the **tests** that kept some rows and left out others, and any **sums or groups**. So it can be:\n\n- **read,** to see whether it asks for the right invoices;\n- **run again,** to see whether it gives the same list;\n- **kept** with the workpapers, and used next year.\n\nIt has limits. A query takes the data as it is, so wrong due dates stay wrong. And it does exactly what it says, so a mistake in a test leaves invoices out with no warning. The auditor still tests the data and compares the result with the ledger.\n\nHere the clerk's list may well be right. The trouble is that nobody can tell. See [What a Query Is](/textbook/isc/data-management/sql-queries#what-a-query-is).",
+      "followups": [
+        "How do auditors test the data behind a list?",
+        "What could go wrong with a filtered spreadsheet?",
+        "Should the auditor run the query, or watch someone run it?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01230.mcq-explain-choices": 1,
+    "MCQ-ISC-01230.mcq-concept": 1
+  }
+}

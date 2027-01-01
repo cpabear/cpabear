@@ -1581,7 +1581,9 @@
     "BEAR-01645": { "file": "videos/far/8-1-present-value-for-far-in-one-lesson/cabin-build.webp", "model": "gpt-image-2.6" },
     "BEAR-01646": { "file": "videos/pictures/attestation-three-lenses.webp", "model": "nano-banana-3" },
     "BEAR-01647": { "file": "videos/pictures/rou-asset-drift-scales.webp", "model": "nano-banana-3" },
-    "BEAR-01648": { "file": "apps/web/static/img/logo-variants/cpabear.svg", "model": null }
+    "BEAR-01648": { "file": "apps/web/static/img/logo-variants/cpabear.svg", "model": null },
+    "BEAR-01649": { "file": "apps/web/static/img/sql/panda.webp", "model": "gpt-image-2.6" },
+    "BEAR-01650": { "file": "apps/web/static/img/sql/panda-dark.webp", "model": "gpt-image-2.6" }
   },
   "without": [
     "videos/far/6-8-intangible-assets-recognize-amortize-impair/paw-umbrella.webp",

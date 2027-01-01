@@ -16,6 +16,7 @@ import remarkPictures from "./plugins/remark-pictures";
 import remarkRealExamples from "./plugins/remark-real-examples";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
+import remarkSql from "./plugins/remark-sql";
 import remarkPracticeAnswers from "./plugins/remark-practice-answers";
 import remarkPracticeSet from "./plugins/remark-practice-set";
 import rehypeSectionCodes from "./plugins/rehype-section-codes";
@@ -131,6 +132,7 @@ const config: Config = {
           remarkPlugins: [
             remarkMath,
             remarkDrawings,
+            remarkSql,
             remarkRealExamples,
             remarkPictures,
             remarkMultipleChoice,
@@ -282,6 +284,18 @@ const config: Config = {
           },
         } as object;
       },
+    }),
+    // SQLite, which the runnable SQL (src/components/SqlBlock) loads with the
+    // first run, goes with the site's other files rather than at its root.
+    () => ({
+      name: "sqlite-file",
+      configureWebpack: () => ({
+        module: {
+          rules: [
+            { test: /sqlite3\.wasm$/, type: "asset/resource", generator: { filename: "assets/files/[name]-[contenthash][ext]" } },
+          ],
+        },
+      }),
     }),
     // During `npm run start`, send /api (Ask AI and sign-in) to the Worker
     // running under `npx wrangler dev` on port 8787, and /ask-ai-context

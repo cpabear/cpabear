@@ -9,7 +9,7 @@ description: "SQL joins, string functions, and checking a query for relevance an
 
 The queries in [SQL Queries](./sql-queries.md) each read one table. Audit populations rarely come from one table: an invoice's customer, a payment's vendor, and a journal entry's approver each sit in a table of their own, and the query that brings them together decides which rows make it into the data set. This chapter continues the same ISC blueprint task, at the **Application** skill level: "Examine a standard SQL query (common commands, clauses, operators, aggregate functions and string functions) to determine whether the retrieved data set is relevant and complete."
 
-The chapter starts with joins, which can drop or repeat rows without any warning, along with subqueries and `UNION`. It then covers the string functions that make messy text comparable and the commands that change data or structure, which matter for controls. A checklist for relevance and completeness then brings together everything in both chapters, and three audit-style worked examples apply it. The chapter ends with the differences between SQL dialects and practice questions. It assumes you can read a single-table query: `SELECT`, `WHERE`, `GROUP BY` and `HAVING`, the aggregate functions, and the way NULL behaves, all covered in SQL Queries.
+The chapter starts with joins, from a first one worked by hand to the ways that a join can drop or repeat rows without any warning, along with subqueries and `UNION`. It then covers the string functions that make messy text comparable and the commands that change data or structure, which matter for controls. A checklist for relevance and completeness then brings together everything in both chapters, and three audit-style worked examples apply it. The chapter ends with the differences between SQL dialects and practice questions. It assumes you can read a single-table query: `SELECT`, `WHERE`, `GROUP BY` and `HAVING`, the aggregate functions, and the way NULL behaves, all covered in SQL Queries.
 
 Many examples run against Bear Co.'s sample database from [SQL Queries](./sql-queries.md#the-sample-database), repeated here so you can check each result. CustomerID is the primary key of Customers and a foreign key in Invoices.
 
@@ -46,11 +46,113 @@ Two rows are planted to show how queries go wrong. Invoice 5007 points to custom
 
 Accounting data is spread across tables on purpose (that is what normalization does), so most useful queries join them. A **join** matches rows in two tables on a related column, usually a foreign key to a primary key. The join type decides what happens to rows that have no match, and that is a completeness question every time.
 
+### Your First Join {/* #your-first-join */}
+
+Who owes Bear Co. the \$45,000 on invoice 5002? The Invoices table says only that it was billed to customer 102. To find the name, you take that number to the Customers table, look down the CustomerID column until you come to 102, and read across: Grizzly Inc. You have just done a join by hand, for one row.
+
+```drawing
+id: FIG-ISC-00164
+# The customer's number leads to the name
+text: Two tables side by side. In Invoices, invoice 5002 has CustomerID 102. A green line leads from that number to 102 in Customers, whose name is Grizzly Inc. Gray lines match invoice 5003 to customer 101, Polar Inc., and invoice 5004 to customer 103, Panda Industries.
+svg h=330 w=1500
+<text x="0" y="34">Invoices</text>
+<text x="900" y="34">Customers</text>
+<text class="ax" x="0" y="96">InvoiceID</text>
+<text class="ax" x="360" y="96" text-anchor="end">Amount</text>
+<text class="ax" x="620" y="96" text-anchor="end">CustomerID</text>
+<text class="ax" x="900" y="96">CustomerID</text>
+<text class="ax" x="1160" y="96">CustomerName</text>
+<path class="gr" d="M0 116H620" />
+<path class="gr" d="M900 116H1500" />
+<path d="M640 220C760.0 220 760.0 156 880 156" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M640 284C760.0 284 760.0 284 880 284" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M640 156C760.0 156 760.0 220 880 220" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="168">5002</text>
+<text x="360" y="168" text-anchor="end">45000</text>
+<text x="620" y="168" text-anchor="end">102</text>
+<text class="ax" x="0" y="232">5003</text>
+<text class="ax" x="360" y="232" text-anchor="end">18000</text>
+<text class="ax" x="620" y="232" text-anchor="end">101</text>
+<text class="ax" x="0" y="296">5004</text>
+<text class="ax" x="360" y="296" text-anchor="end">9500</text>
+<text class="ax" x="620" y="296" text-anchor="end">103</text>
+<text class="ax" x="900" y="168">101</text>
+<text class="ax" x="1160" y="168">Polar Inc.</text>
+<text x="900" y="232">102</text>
+<text x="1160" y="232">Grizzly Inc.</text>
+<text class="ax" x="900" y="296">103</text>
+<text class="ax" x="1160" y="296">Panda Industries</text>
+[phone]
+svg h=272 w=760
+<text x="0" y="34">Invoices</text>
+<text x="400" y="34">Customers</text>
+<path class="gr" d="M0 58H290" />
+<path class="gr" d="M400 58H760" />
+<path d="M310 162C345.0 162 345.0 98 380 98" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M310 226C345.0 226 345.0 226 380 226" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M310 98C345.0 98 345.0 162 380 162" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="110">5002</text>
+<text x="290" y="110" text-anchor="end">102</text>
+<text class="ax" x="0" y="174">5003</text>
+<text class="ax" x="290" y="174" text-anchor="end">101</text>
+<text class="ax" x="0" y="238">5004</text>
+<text class="ax" x="290" y="238" text-anchor="end">103</text>
+<text class="ax" x="400" y="110">101</text>
+<text class="ax" x="480" y="110">Polar Inc.</text>
+<text x="400" y="174">102</text>
+<text x="480" y="174">Grizzly Inc.</text>
+<text class="ax" x="400" y="238">103</text>
+<text class="ax" x="480" y="238">Panda Industries</text>
+```
+
+A query does the same for every row at once:
+
+```sql db=bear-sales
+SELECT Invoices.InvoiceID, Customers.CustomerName, Invoices.Amount
+FROM Invoices
+JOIN Customers ON Invoices.CustomerID = Customers.CustomerID
+ORDER BY Invoices.InvoiceID
+```
+
+| InvoiceID | CustomerName | Amount |
+|---:|---|---:|
+| 5001 | Polar Inc. | 12000 |
+| 5002 | Grizzly Inc. | 45000 |
+| 5003 | Polar Inc. | 18000 |
+| 5004 | Panda Industries | 9500 |
+| 5005 | Grizzly Inc. | 30000 |
+| 5006 | Kodiak Partners | 7000 |
+| 5008 | Panda Industries | 6000 |
+
+Two things are new:
+
+- **`JOIN ... ON`:** `JOIN` names the second table, and `ON` says when two rows belong together: when the customer number on the invoice equals the customer number in Customers.
+- **`Invoices.CustomerID`:** a table's name, a period, and a column's name. Both tables have a CustomerID column, so the query has to say which one it means. Most queries give each table a short alias with `AS` and write `i.CustomerID` in its place, as the next one does.
+
+If you have used a lookup function in a spreadsheet, such as `XLOOKUP`, this is the same idea. One thing is not. A lookup that fails shows an error in its cell, where you can see it. Count the rows above: Bear Co. has eight invoices, and seven came back. Nothing in the result says so.
+
+<MultipleChoice id="MCQ-ISC-01223">
+
+Grizzly Inc. keeps its employees in an Employees table (EmployeeID, EmployeeName, Department) and its expense reports in a Reports table (ReportID, EmployeeID, ApproverID, Amount), where ApproverID holds the EmployeeID of the manager who approved the report. An auditor wants to list each report with the name of the manager who approved it. Which of the following conditions should follow `ON` in the join?
+
+- `Reports.ReportID = Employees.EmployeeID`
+  > These columns number two different things, reports and employees. Any match between them is a coincidence and would pair a report with an unrelated person.
+- `Reports.EmployeeID = Employees.EmployeeID`
+  > This is a valid join, and it finds the employee who submitted the report. The query would run and show that name where the approver's belongs.
+- [o] `Reports.ApproverID = Employees.EmployeeID`
+  > ApproverID holds the approving manager's employee number, so matching it to EmployeeID leads to that manager's name.
+- `Reports.ApproverID = Employees.EmployeeName`
+  > This compares a number with a name, so no rows match. The name is what the join is meant to bring back, not what it matches on.
+
+The `ON` condition says which rows belong together: a foreign key in one table equals the primary key it points to in the other. Reports has two foreign keys to Employees, one for the person who submitted the report and one for the manager who approved it, so a reviewer has to check which of them the query uses. Joining on EmployeeID runs without an error and lists real names, but they are the submitters, and a test of approvals built on it would examine the wrong people.
+
+</MultipleChoice>
+
 ### Inner Joins {/* #inner-joins */}
 
-An **inner join** (written `INNER JOIN` or just `JOIN`) returns only rows that have a match in **both** tables. This query lists open invoices with customer names:
+The join above is an **inner join** (written `INNER JOIN` or just `JOIN`), which returns only rows that have a match in **both** tables. This query lists open invoices with customer names, with the short aliases that most queries use:
 
-```sql
+```sql db=bear-sales
 SELECT i.InvoiceID, c.CustomerName, i.Amount
 FROM Invoices AS i
 INNER JOIN Customers AS c ON i.CustomerID = c.CustomerID
@@ -152,7 +254,7 @@ An inner join drops rows that have no match in the other table, silently. An inv
 
 Older queries often join tables by listing them in `FROM`, separated by a comma, and putting the matching condition in `WHERE`:
 
-```sql
+```sql db=bear-sales
 SELECT i.InvoiceID, c.CustomerName, i.Amount
 FROM Invoices AS i, Customers AS c
 WHERE i.CustomerID = c.CustomerID
@@ -231,7 +333,7 @@ A **left join** (`LEFT JOIN`, also called a left outer join) returns **every** r
 
 A left join followed by a test for NULL is the standard way to find unmatched records, one of the most useful queries in auditing:
 
-```sql
+```sql db=bear-sales
 -- Invoices whose customer does not exist
 SELECT i.InvoiceID, i.CustomerID, i.Amount
 FROM Invoices AS i
@@ -254,7 +356,7 @@ svg h=640 w=760
 
 Left joins also matter for summaries. This query totals sales for every customer, including those with none:
 
-```sql
+```sql db=bear-sales
 SELECT c.CustomerName, COUNT(i.InvoiceID) AS InvoiceCount, SUM(i.Amount) AS Total
 FROM Customers AS c
 LEFT JOIN Invoices AS i ON c.CustomerID = i.CustomerID
@@ -453,7 +555,7 @@ The right join keeps every row of Customers, the table on its right, and matches
 
 A **subquery** is a query inside another query, usually in the `WHERE` clause. This one returns invoices billed to Illinois customers (5001, 5003, and 5006):
 
-```sql
+```sql db=bear-sales
 SELECT InvoiceID, Amount
 FROM Invoices
 WHERE CustomerID IN (SELECT CustomerID FROM Customers WHERE State = 'IL')
@@ -562,7 +664,7 @@ What does the query return?
 
 A subquery can also return a single value, which the outer query uses as if it had been typed into the condition. This is how a query compares each row with a total or an average, which `WHERE` cannot do on its own:
 
-```sql
+```sql db=bear-sales
 SELECT InvoiceID, Amount
 FROM Invoices
 WHERE Amount > (SELECT AVG(Amount) FROM Invoices)
@@ -602,7 +704,7 @@ The subquery runs on its own and returns the average of every claim in the table
 
 `EXISTS` asks a yes-or-no question about each row of the outer query: does the subquery find at least one row? The subquery usually refers to the outer row, so in effect it runs once for each:
 
-```sql
+```sql db=bear-sales
 -- Customers with no invoices
 SELECT c.CustomerName
 FROM Customers AS c
@@ -668,7 +770,7 @@ The outer query reads Customers, and `EXISTS` keeps a customer if the subquery f
 
 A join sets tables side by side; **`UNION`** stacks the results of two queries one above the other. It is how an analyst combines current and archived records, or the payments of two divisions that use separate systems, into one population:
 
-```sql
+```sql db=archived-invoices
 SELECT InvoiceID, CustomerID, Amount FROM Invoices
 UNION ALL
 SELECT InvoiceID, CustomerID, Amount FROM ArchivedInvoices
@@ -796,7 +898,7 @@ String functions most often appear in a join condition or a `WHERE` clause, wher
 
 Joining on `v.Address = e.Address` finds **no matches**, and the test appears to pass. The addresses differ only in capitals and a trailing space (Den Builders' address was keyed with a space at the end), so cleaning both sides first changes the answer:
 
-```sql
+```sql db=bear-purchases
 SELECT v.VendorName, e.EmployeeName
 FROM Vendors AS v
 INNER JOIN Employees AS e
@@ -823,7 +925,7 @@ svg h=610 w=760
 
 String functions also test data quality directly. A U.S. taxpayer identification number has nine digits, so this query finds vendors whose number is malformed or missing:
 
-```sql
+```sql db=bear-purchases
 SELECT VendorName, TaxID
 FROM Vendors
 WHERE LENGTH(REPLACE(TaxID, '-', '')) <> 9
@@ -906,7 +1008,7 @@ Which vendors does the query return?
 
 Journal entry testing often includes a keyword search: entries whose descriptions contain words such as "reverse", "adjust", "correct", or "plug", which can point to top-side adjustments or management override. In SQL that is a `LIKE` pattern with `%` on both sides, so the word can appear anywhere in the text, applied to the description after `UPPER` (or `LOWER`), so that capitals do not matter:
 
-```sql
+```sql db=entry-descriptions
 SELECT EntryID, Description, Amount
 FROM JournalEntries
 WHERE UPPER(Description) LIKE '%REVERS%'
@@ -957,7 +1059,7 @@ Which `WHERE` clause returns entries 901 through 904 and no others?
 
 `UPDATE` and `DELETE` act on every row their `WHERE` clause selects, so the `WHERE` clause is the whole control:
 
-```sql
+```sql db=bear-sales
 UPDATE Customers SET CreditLimit = 75000 WHERE CustomerID = 102;  -- changes Grizzly Inc. only
 UPDATE Customers SET CreditLimit = 75000;                         -- changes every customer
 ```
@@ -968,7 +1070,7 @@ The second statement differs only by a missing clause, and it raises every custo
 
 `CREATE TABLE` is where the integrity rules described in [Relational Databases](./relational-databases.md#data-integrity-rules) are switched on. Had Bear Co. defined its Invoices table like this, invoice 5007 could never have been saved:
 
-```sql
+```sql db=customers-only
 CREATE TABLE Invoices (
   InvoiceID   INTEGER PRIMARY KEY,                                   -- entity integrity
   CustomerID  INTEGER NOT NULL REFERENCES Customers (CustomerID),   -- referential integrity
@@ -1044,7 +1146,7 @@ What does `SELECT SUM(CreditLimit) FROM Customers` return afterward?
 
 Many business events change more than one row. Moving \$5,000 from one account to another takes two `UPDATE` statements, and if the system fails after the first, the books no longer balance. A **transaction** groups statements so that they succeed or fail as a unit: either every change is made or none is, a property called **atomicity**.
 
-```sql
+```sql db=accounts
 BEGIN TRANSACTION;
 UPDATE Accounts SET Balance = Balance - 5000 WHERE AccountID = 'A';
 UPDATE Accounts SET Balance = Balance + 5000 WHERE AccountID = 'B';
@@ -1153,7 +1255,7 @@ Start from the objective: unpaid invoices dated in December, which are 5003, 500
 
 An auditor at **Bear Co.** needs every 2026 journal entry line posted to revenue accounts. The proposed query is:
 
-```sql
+```sql db=entry-lines
 SELECT JournalID, PostDate, AccountCode, Amount
 FROM JournalEntries
 WHERE AccountCode LIKE '4%'
@@ -1208,7 +1310,7 @@ Bear Co.'s internal auditor wants to find vendor invoices paid twice. Its paymen
 
 The proposed query groups payments by vendor, invoice number, and amount and keeps the groups paid more than once:
 
-```sql
+```sql db=bear-purchases
 SELECT VendorID, InvoiceNumber, Amount, COUNT(*) AS TimesPaid
 FROM Payments
 GROUP BY VendorID, InvoiceNumber, Amount
@@ -1221,7 +1323,7 @@ HAVING COUNT(*) > 1
 
 The logic is sound, but the comparison is exact, so payment 9006 does not group with payment 9001. The clerk keyed the same invoice number in small letters with a trailing space, which is how duplicates usually get past the payables system's own duplicate check. Grouping on the cleaned value finds both:
 
-```sql
+```sql db=bear-purchases
 SELECT VendorID, UPPER(TRIM(InvoiceNumber)) AS InvoiceKey, Amount, COUNT(*) AS TimesPaid
 FROM Payments
 GROUP BY VendorID, UPPER(TRIM(InvoiceNumber)), Amount
@@ -1279,7 +1381,7 @@ Every column in `GROUP BY` becomes part of the definition of a duplicate. Adding
 
 Grouping finds payments that agree exactly on every grouping column. To find payments that are merely alike, such as the same vendor and amount under any invoice number, a query joins the Payments table to **itself**. Each copy gets its own alias, so the query can compare one payment, p1, with another, p2:
 
-```sql
+```sql db=bear-purchases
 SELECT p1.PaymentID AS FirstPayment, p2.PaymentID AS SecondPayment,
        p1.VendorID, p1.Amount
 FROM Payments AS p1
@@ -1341,7 +1443,7 @@ Only vendor 40 has more than one payment of the same amount: 501, 503, and 504, 
 
 Bear Co.'s credit manager uses this query to list customers whose unpaid balance exceeds their credit limit:
 
-```sql
+```sql db=bear-sales
 SELECT c.CustomerName, c.CreditLimit, SUM(i.Amount) AS OpenBalance
 FROM Customers AS c
 INNER JOIN Invoices AS i ON c.CustomerID = i.CustomerID

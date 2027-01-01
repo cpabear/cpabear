@@ -8,6 +8,53 @@ description: Free ISC CPA practice questions on SQL joins and query review, with
 
 These questions practice the [SQL Joins and Query Review](/textbook/isc/data-management/sql-joins-and-query-review) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
 
+## Your First Join {/* #your-first-join */}
+
+These questions test [Your First Join](/textbook/isc/data-management/sql-joins-and-query-review#your-first-join).
+
+<MultipleChoice id="MCQ-ISC-01229">
+
+Kodiak Corp. keeps its products and its warehouse counts in two tables.
+
+Products:
+
+| ProductID | ProductName |
+|---:|---|
+| 10 | Tent |
+| 20 | Stove |
+| 30 | Lantern |
+
+Counts:
+
+| CountID | ProductID | Quantity |
+|---:|---:|---:|
+| 1 | 20 | 45 |
+| 2 | 10 | 12 |
+| 3 | 40 | 30 |
+
+An auditor runs this query:
+
+```sql
+SELECT Products.ProductName, Counts.Quantity
+FROM Counts
+JOIN Products ON Counts.ProductID = Products.ProductID
+```
+
+Which rows does the query return?
+
+- Tent, 45; Stove, 12
+  > This pairs the first product with the first count. A join goes by the matching numbers, not by the order of the rows.
+- [o] Stove, 45; Tent, 12
+  > Count 1 is for product 20, the stove, and count 2 is for product 10, the tent. Count 3 is for product 40, which Products does not have.
+- Stove, 45; Tent, 12; NULL, 30
+  > This keeps the count with no product and shows NULL for its name. A plain `JOIN` leaves out a row that has no match.
+- Stove, 45; Tent, 12; Lantern, 30
+  > This gives the last count to the product left over. Count 3 is for product 40, and the lantern is product 30, so they do not match.
+
+For each count, the join takes the ProductID to Products and looks for the same number there. Count 1 (product 20) finds the stove, and count 2 (product 10) finds the tent. Count 3 (product 40) finds nothing, so a plain `JOIN` leaves it out, along with its 30 units. The lantern has no count, so it does not appear either. An auditor should compare the result with the Counts table, which holds three rows, and then ask what product 40 is.
+
+</MultipleChoice>
+
 ## Inner Joins {/* #inner-joins */}
 
 These questions test [Inner Joins](/textbook/isc/data-management/sql-joins-and-query-review#inner-joins).

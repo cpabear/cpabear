@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01225",
+  "hash": "158facc4d54a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01225.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The result has 200 rows and 2 columns, because the query names two columns and has nothing that leaves out a row.\n\n**2; 6.** The 2 counts the names after `SELECT`, but those are columns, not rows. The 6 is the number of columns in the table. Only the named ones come back.\n\n**2; 200.** Both numbers belong to the answer, in the wrong order. A row is one vendor and runs across the table. A column is one fact about every vendor, such as the state, and runs down it. The question asks for the rows first.\n\n**200; 2.** This is the answer. Without a `WHERE` clause every vendor's row is kept, so there are 200 rows. Each shows only VendorName and State, so there are 2 columns.\n\n**200; 6.** This has the rows right and returns the whole table, which is what `SELECT * FROM Vendors` would do. The star stands for every column. Naming two columns leaves out VendorID, City, TaxID, and Terms.\n\nLeaving out a column can matter to a reviewer as much as leaving out a row. This result has no VendorID, so if two vendors share a name and a state, their rows look the same and nobody can tell which is which.",
+      "followups": [
+        "What would change if the query had a WHERE clause?",
+        "How would I remove repeated rows from the result?",
+        "Why include the vendor's ID in a data set?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    },
+    {
+      "id": "MCQ-ISC-01225.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which part of a query sets the columns of a result and which part sets its rows.\n\nThink of a table as a sheet of paper with vendors down the side and facts across the top. A query can cut it in two directions, and each direction has its own clause:\n\n- **`SELECT` chooses columns.** It lists the facts to show. `SELECT *` shows them all.\n- **`WHERE` chooses rows.** It tests each row and keeps those that pass. With no `WHERE`, every row is kept.\n\nThe two do not affect each other. Naming fewer columns never drops a vendor, and adding a test never drops a column.\n\nThe query names VendorName and State and has no `WHERE`. So it returns two columns for each of the 200 vendors. That stays true if two vendors have the same name and state: both rows come back, since a query keeps repeated rows unless it says `SELECT DISTINCT`.\n\nTwo clauses can also change the number of rows in other ways. `GROUP BY` turns many rows into one for each group, and a join can add or drop rows. Neither is in this query.\n\nWhen you review a data set, ask the two questions apart: does it have the **columns** the procedure needs, and does it have the **rows**? See [Choosing Columns](/textbook/isc/data-management/sql-queries#choosing-columns).",
+      "followups": [
+        "What does SELECT DISTINCT do to the number of rows?",
+        "Can WHERE test a column that SELECT does not name?",
+        "Does the order of the names after SELECT matter?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    },
+    {
+      "id": "MCQ-ISC-01225.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the table.** `FROM Vendors` reads the Vendors table, which has 200 rows, one for each vendor, and six columns.\n2. **Look for anything that changes the rows.** There is no `WHERE` to leave vendors out, no `GROUP BY` to combine them, and no `DISTINCT` to drop repeats. All **200 rows** stay.\n3. **Count the columns after SELECT.** The query names VendorName and State, so the result has **2 columns**. The comma separates the two names.\n4. **Put them in the order asked.** The question asks for the rows first and the columns second: 200; 2.\n\nThe answer is 200 rows and 2 columns.\n\nThe order in step 4 is the easy thing to miss, since 2; 200 is among the choices. Before you look at the choices, write \"rows, columns\" and put a number under each.",
+      "followups": [
+        "What would SELECT * return here?",
+        "How many rows if WHERE kept only the 30 vendors in Texas?",
+        "How many rows would COUNT(*) return?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01225.mcq-explain-choices": 1,
+    "MCQ-ISC-01225.mcq-concept": 1,
+    "MCQ-ISC-01225.mcq-steps": 1
+  }
+}
