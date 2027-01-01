@@ -1,8 +1,8 @@
 """Sample illustration styles for the book, made with GPT Image 2.5 through OpenAI's Batch API.
 
 Every style draws the same two subjects in the same two palettes, so the
-styles can be compared side by side at /dev/illustration-styles
-(plugins/illustration-styles.ts). The palettes keep to the book's colors and
+styles can be compared side by side. No page of the site shows them. The
+palettes keep to the book's colors and
 avoid black, white, and gray, so each picture reads on the white page and on
 the near-black page alike.
 
@@ -11,7 +11,7 @@ the near-black page alike.
     python3 content/illustration-styles/generate.py collect   # downloads the results and writes the pictures and manifest.json
 
 The pictures go to static/img/illustration-styles, trimmed and saved as
-WebP at 768px, twice the largest size the page shows them. The batch's ID
+WebP at 768px, twice the largest size a page would show them. The batch's ID
 is kept in .batch.json beside this script (git ignores it). Needs
 OPENAI_API_KEY. Low quality and a transparent background, per the
 Generated images rules in AGENTS.md.

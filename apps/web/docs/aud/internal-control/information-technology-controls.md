@@ -99,22 +99,23 @@ ITGCs are the foundation for ITACs. An automated control can be trusted only if 
 The match is not the only thing at stake. Suppose that the same system also refuses vendors that are not on the approved list, stops an invoice number that has been paid before, and prints the report of unpaid invoices. All four rest on the same general IT controls.
 
 ```drawing
+id: FIG-AUD-00115
 # Everything in the system stands on general IT controls
 text: Four boxes stand on one wide base. The boxes are what Polar Inc.'s ERP system does: it matches three documents, refuses unknown vendors, stops a second payment, and prints the report of unpaid invoices. The base is general IT controls: who can get in, who can change the programs, and how the system runs.
 slide: aud/6.3/base/2
 svg h=510 w=1640
-<rect x="0" y="0" width="395" height="290" fill="var(--track)" /><icon name="files" x="197" y="34" size="70" /><text x="197" y="166" text-anchor="middle">Matches three</text><text x="197" y="212" text-anchor="middle">documents</text><text class="ax sm" x="197" y="264" text-anchor="middle">Application control</text>
-<rect x="415" y="0" width="395" height="290" fill="var(--track)" /><icon name="user-x" x="612" y="34" size="70" /><text x="612" y="166" text-anchor="middle">Refuses unknown</text><text x="612" y="212" text-anchor="middle">vendors</text><text class="ax sm" x="612" y="264" text-anchor="middle">Application control</text>
-<rect x="830" y="0" width="395" height="290" fill="var(--track)" /><icon name="copy-x" x="1027" y="34" size="70" /><text x="1027" y="166" text-anchor="middle">Stops a second</text><text x="1027" y="212" text-anchor="middle">payment</text><text class="ax sm" x="1027" y="264" text-anchor="middle">Application control</text>
-<rect x="1245" y="0" width="395" height="290" fill="var(--track)" /><icon name="printer" x="1442" y="34" size="70" /><text x="1442" y="166" text-anchor="middle">Lists the unpaid</text><text x="1442" y="212" text-anchor="middle">invoices</text><text class="ax sm" x="1442" y="264" text-anchor="middle">Report</text>
+<rect x="0" y="0" width="395" height="290" fill="var(--track)" /><picture name="three-folders" x="197" y="146" width="136" height="136" /><text x="197" y="182" text-anchor="middle">Matches three</text><text x="197" y="226" text-anchor="middle">documents</text><text class="ax sm" x="197" y="270" text-anchor="middle">Application control</text>
+<rect x="415" y="0" width="395" height="290" fill="var(--track)" /><picture name="closed-door" x="612" y="146" width="136" height="136" /><text x="612" y="182" text-anchor="middle">Refuses unknown</text><text x="612" y="226" text-anchor="middle">vendors</text><text class="ax sm" x="612" y="270" text-anchor="middle">Application control</text>
+<rect x="830" y="0" width="395" height="290" fill="var(--track)" /><picture name="refund-check" x="1027" y="146" width="136" height="136" /><text x="1027" y="182" text-anchor="middle">Stops a second</text><text x="1027" y="226" text-anchor="middle">payment</text><text class="ax sm" x="1027" y="270" text-anchor="middle">Application control</text>
+<rect x="1245" y="0" width="395" height="290" fill="var(--track)" /><picture name="pay-stubs" x="1442" y="146" width="136" height="136" /><text x="1442" y="182" text-anchor="middle">Lists the unpaid</text><text x="1442" y="226" text-anchor="middle">invoices</text><text class="ax sm" x="1442" y="270" text-anchor="middle">Report</text>
 <rect x="0" y="302" width="1640" height="190" fill="var(--tint)" /><text x="820" y="370" text-anchor="middle" font-weight="500">General IT controls</text>
 <text x="275" y="448" text-anchor="middle">Who can get in</text><text x="820" y="448" text-anchor="middle">Who can change the programs</text><text x="1365" y="448" text-anchor="middle">How the system runs</text>
 [phone]
 svg h=880
-<rect x="0" y="0" width="402" height="280" fill="var(--track)" /><icon name="files" x="201" y="30" size="66" /><text x="201" y="156" text-anchor="middle">Matches three</text><text x="201" y="202" text-anchor="middle">documents</text><text class="ax sm" x="201" y="254" text-anchor="middle">Application control</text>
-<rect x="418" y="0" width="402" height="280" fill="var(--track)" /><icon name="user-x" x="619" y="30" size="66" /><text x="619" y="156" text-anchor="middle">Refuses unknown</text><text x="619" y="202" text-anchor="middle">vendors</text><text class="ax sm" x="619" y="254" text-anchor="middle">Application control</text>
-<rect x="0" y="296" width="402" height="280" fill="var(--track)" /><icon name="copy-x" x="201" y="326" size="66" /><text x="201" y="452" text-anchor="middle">Stops a second</text><text x="201" y="498" text-anchor="middle">payment</text><text class="ax sm" x="201" y="550" text-anchor="middle">Application control</text>
-<rect x="418" y="296" width="402" height="280" fill="var(--track)" /><icon name="printer" x="619" y="326" size="66" /><text x="619" y="452" text-anchor="middle">Lists the unpaid</text><text x="619" y="498" text-anchor="middle">invoices</text><text class="ax sm" x="619" y="550" text-anchor="middle">Report</text>
+<rect x="0" y="0" width="402" height="280" fill="var(--track)" /><picture name="three-folders" x="201" y="137" width="130" height="130" /><text x="201" y="174" text-anchor="middle">Matches three</text><text x="201" y="218" text-anchor="middle">documents</text><text class="ax sm" x="201" y="262" text-anchor="middle">Application control</text>
+<rect x="418" y="0" width="402" height="280" fill="var(--track)" /><picture name="closed-door" x="619" y="137" width="130" height="130" /><text x="619" y="174" text-anchor="middle">Refuses unknown</text><text x="619" y="218" text-anchor="middle">vendors</text><text class="ax sm" x="619" y="262" text-anchor="middle">Application control</text>
+<rect x="0" y="296" width="402" height="280" fill="var(--track)" /><picture name="refund-check" x="201" y="433" width="130" height="130" /><text x="201" y="470" text-anchor="middle">Stops a second</text><text x="201" y="514" text-anchor="middle">payment</text><text class="ax sm" x="201" y="558" text-anchor="middle">Application control</text>
+<rect x="418" y="296" width="402" height="280" fill="var(--track)" /><picture name="pay-stubs" x="619" y="433" width="130" height="130" /><text x="619" y="470" text-anchor="middle">Lists the unpaid</text><text x="619" y="514" text-anchor="middle">invoices</text><text class="ax sm" x="619" y="558" text-anchor="middle">Report</text>
 <rect x="0" y="592" width="820" height="270" fill="var(--tint)" /><text x="410" y="656" text-anchor="middle" font-weight="500">General IT controls</text><text x="410" y="720" text-anchor="middle">Who can get in</text><text x="410" y="772" text-anchor="middle">Who can change the programs</text><text x="410" y="824" text-anchor="middle">How the system runs</text>
 ```
 
@@ -231,6 +232,7 @@ A well-controlled emergency process keeps the shortcut temporary and visible. A 
 **Example:** On a Saturday night, Panda Records' payment program fails. The on-call programmer receives a temporary production account, fixes the code, and records the change, and the account is disabled when the fix is done. On Monday, the change is tested, and the IT manager and the controller approve it.
 
 ```drawing
+id: FIG-AUD-00116
 # The access closes quickly, and the approval comes after
 text: A line from Saturday night to Monday. The payment program fails, the programmer gets a temporary account for production, the fix goes in and is recorded, and the account is disabled, all on Saturday night. On Monday, the change is tested and approved.
 slide: aud/6.3/log/3
@@ -269,6 +271,7 @@ For the auditor, a conversion during the year is a significant change that affec
 **Example:** Polar Inc. moves its receivables to a new ERP system on July 1. Before go-live, the accounting team agrees the 4,812 open invoices and their total of \$9,630,000 (\$9.63 million) in the new system to the old system's closing report, and the controller signs off.
 
 ```drawing
+id: FIG-AUD-00117
 # To rely on controls all year, the auditor needs three things
 text: Polar's year, split at July 1. From January to June, evidence about the old system's controls. On July 1, evidence that the 4,812 invoices and their total of $9,630,000 were moved completely. From July to December, evidence about the new system's controls.
 timeline 0..12
@@ -361,6 +364,7 @@ The checks complement each other. A validity check accepts any value on the appr
 Batch totals complement each other, too. Suppose that a clerk at Panda Records enters a batch of five invoices and types customer 246 in place of customer 264. The number of invoices still agrees, and so do the dollars. Only the **hash total**, a sum that means nothing in itself, such as the sum of the customer numbers, comes out wrong. U.S. banks use the idea every day: each batch of direct deposits carries an "[Entry Hash](https://achdevguide.nacha.org/ach-file-details)," made by adding up the banks' routing numbers.
 
 ```drawing
+id: FIG-AUD-00118
 # Only the hash total notices the wrong customer
 text: The batch as it was typed, five invoices for customers 218, 305, 142, 391, and 246, with amounts of $640, $1,250, $480, $910, and $720. The last customer should be 264. The record count is 5 on paper and 5 typed. The dollar total is $4,000 both times. The hash total, the sum of the customer numbers, is 1,320 on paper and 1,302 as typed.
 slide: aud/6.4/three/4
@@ -449,6 +453,7 @@ Batch totals compare record counts, dollar or quantity totals, and hash totals o
 Because an automated control performs consistently, an auditor who tests it once can rely on it for the whole period, but only if ITGCs show that the program was not changed and the control was not bypassed. If ITGCs are weak, the auditor cannot simply rely on the automated control and must either test it more extensively or obtain the evidence some other way.
 
 ```drawing
+id: FIG-AUD-00119
 # One test can stand for a year, if the program stays the same
 text: A year from January to December. The auditor tests an automated control once, in March, and it works. A band over the whole year shows the general IT controls, which give evidence that nobody changed the program or bypassed the control. Without that band, one test is not enough.
 slide: aud/6.4/person/2
@@ -493,6 +498,7 @@ Automated controls perform the same way every time, handle large volumes efficie
 One wrong formula is enough. Suppose that Honey's accountant adds a customer in row 5, but the total still adds up only rows 2 to 4. Someone who reads only the total would not know.
 
 ```drawing
+id: FIG-AUD-00120
 # This total leaves out the last customer
 text: Honey Entertainment's spreadsheet for its allowance for credit losses. Four customers have expected losses of $3,000, $1,000, $2,000, and $2,500. The formula in the total adds up only rows 2 to 4, so it shows $6,000 and is $2,500 too low. The right total is $8,500.
 slide: aud/6.4/sheet
@@ -592,6 +598,7 @@ Cyber incidents can affect the financial statements directly: data can be lost o
 When IT controls are effective, the auditor can use a **combined approach**: tests of controls plus reduced substantive procedures. When they are not, the auditor generally moves toward a **substantive approach**. There is one important limit to that fallback. When an entity processes large volumes of transactions electronically with little or no paper trail, substantive procedures alone may not provide sufficient appropriate evidence, and the auditor must test the controls over that processing.
 
 ```drawing
+id: FIG-AUD-00121
 # Weak IT controls do not always leave a way around
 text: Two questions in order. Are the general IT controls effective? If yes, use a combined approach: test controls and reduce substantive work. If no, are substantive procedures enough on their own? If yes, use a substantive approach. If no, as when there is little or no paper trail, the auditor must test the controls over the processing.
 slide: aud/6.3/audit/3
@@ -676,24 +683,25 @@ Start with the application. The weakness reaches every automated control and eve
 | The payroll system works out overtime | No. It is a separate system, and its changes are controlled |
 
 ```drawing
+id: FIG-AUD-00122
 # The booking system is in doubt, and payroll is not
 text: Two systems at Cave Bear Hotels, each with what stands on it. On the booking system, where nobody approves changes, stand the guests' bills, the discount limit, and the list of unpaid bills, so all three are in doubt. On the payroll system, where every change is approved, stands the workers' overtime, which is not affected.
 slide: aud/6.5/reach
 svg h=516
-<rect x="0" y="0" width="310" height="300" fill="var(--track)" /><icon name="receipt-text" x="155" y="42" size="74" /><text x="155" y="190" text-anchor="middle">Guests'</text><text x="155" y="242" text-anchor="middle">bills</text>
-<rect x="330" y="0" width="310" height="300" fill="var(--track)" /><icon name="badge-percent" x="485" y="42" size="74" /><text x="485" y="190" text-anchor="middle">Discount</text><text x="485" y="242" text-anchor="middle">limit</text>
-<rect x="660" y="0" width="310" height="300" fill="var(--track)" /><icon name="printer" x="815" y="42" size="74" /><text x="815" y="190" text-anchor="middle">List of</text><text x="815" y="242" text-anchor="middle">unpaid bills</text>
+<rect x="0" y="0" width="310" height="300" fill="var(--track)" /><picture name="guest-check" x="155" y="166" width="150" height="150" /><text x="155" y="218" text-anchor="middle">Guests'</text><text x="155" y="266" text-anchor="middle">bills</text>
+<rect x="330" y="0" width="310" height="300" fill="var(--track)" /><picture name="price-tag" x="485" y="166" width="150" height="150" /><text x="485" y="218" text-anchor="middle">Discount</text><text x="485" y="266" text-anchor="middle">limit</text>
+<rect x="660" y="0" width="310" height="300" fill="var(--track)" /><picture name="bills" x="815" y="166" width="150" height="150" /><text x="815" y="218" text-anchor="middle">List of</text><text x="815" y="266" text-anchor="middle">unpaid bills</text>
 <rect x="0" y="316" width="970" height="200" fill="var(--track)" /><text x="485" y="400" text-anchor="middle" font-weight="500">The booking system</text><text x="485" y="466" text-anchor="middle">Nobody approves changes</text>
-<rect x="1150" y="0" width="530" height="300" fill="var(--tint)" /><icon name="clock" x="1415" y="42" size="74" class="green" /><text x="1415" y="190" text-anchor="middle">Workers'</text><text x="1415" y="242" text-anchor="middle">overtime</text>
-<rect x="1150" y="316" width="530" height="200" fill="var(--tint)" /><text x="1415" y="400" text-anchor="middle" font-weight="500">The payroll system</text><text x="1415" y="466" text-anchor="middle">Every change is approved</text>
+<rect x="1150" y="0" width="530" height="300" fill="#ecffef" /><picture name="overtime" x="1415" y="166" width="150" height="150" /><text x="1415" y="218" text-anchor="middle">Workers'</text><text x="1415" y="266" text-anchor="middle">overtime</text>
+<rect x="1150" y="316" width="530" height="200" fill="#ecffef" /><text x="1415" y="400" text-anchor="middle" font-weight="500">The payroll system</text><text x="1415" y="466" text-anchor="middle">Every change is approved</text>
 [phone]
 svg w=760 h=894
-<rect x="0" y="0" width="244" height="240" fill="var(--track)" /><icon name="receipt-text" x="122" y="32" size="60" /><text x="122" y="156" text-anchor="middle">Guests'</text><text x="122" y="204" text-anchor="middle">bills</text>
-<rect x="258" y="0" width="244" height="240" fill="var(--track)" /><icon name="badge-percent" x="380" y="32" size="60" /><text x="380" y="156" text-anchor="middle">Discount</text><text x="380" y="204" text-anchor="middle">limit</text>
-<rect x="516" y="0" width="244" height="240" fill="var(--track)" /><icon name="printer" x="638" y="32" size="60" /><text x="638" y="156" text-anchor="middle">Unpaid</text><text x="638" y="204" text-anchor="middle">bills</text>
+<rect x="0" y="0" width="244" height="240" fill="var(--track)" /><picture name="guest-check" x="122" y="125" width="110" height="110" /><text x="122" y="168" text-anchor="middle">Guests'</text><text x="122" y="212" text-anchor="middle">bills</text>
+<rect x="258" y="0" width="244" height="240" fill="var(--track)" /><picture name="price-tag" x="380" y="125" width="110" height="110" /><text x="380" y="168" text-anchor="middle">Discount</text><text x="380" y="212" text-anchor="middle">limit</text>
+<rect x="516" y="0" width="244" height="240" fill="var(--track)" /><picture name="bills" x="638" y="125" width="110" height="110" /><text x="638" y="168" text-anchor="middle">Unpaid</text><text x="638" y="212" text-anchor="middle">bills</text>
 <rect x="0" y="254" width="760" height="160" fill="var(--track)" /><text x="380" y="322" text-anchor="middle" font-weight="500">The booking system</text><text x="380" y="376" text-anchor="middle">Nobody approves changes</text>
-<rect x="0" y="494" width="760" height="226" fill="var(--tint)" /><icon name="clock" x="380" y="532" size="60" class="green" /><text x="380" y="668" text-anchor="middle">Workers' overtime</text>
-<rect x="0" y="734" width="760" height="160" fill="var(--tint)" /><text x="380" y="802" text-anchor="middle" font-weight="500">The payroll system</text><text x="380" y="856" text-anchor="middle">Every change is approved</text>
+<rect x="0" y="494" width="760" height="226" fill="#ecffef" /><picture name="overtime" x="380" y="625" width="110" height="110" /><text x="380" y="680" text-anchor="middle">Workers' overtime</text>
+<rect x="0" y="734" width="760" height="160" fill="#ecffef" /><text x="380" y="802" text-anchor="middle" font-weight="500">The payroll system</text><text x="380" y="856" text-anchor="middle">Every change is approved</text>
 ```
 
 <MultipleChoice id="MCQ-AUD-01970">
@@ -727,6 +735,7 @@ An automated control works the same way until its program changes, so the year n
 - **July through December:** In August, a guest who also slept three nights and left at 1 p.m. was billed 4 × \$120 = \$480. Nat's change charges the extra night from noon on. **The control has not worked since July 1.**
 
 ```drawing
+id: FIG-AUD-00123
 # One change divides the year in two
 text: A timeline of the year under audit at Cave Bear Hotels. Nat's change to the calculation of the bills, on July 1, divides it. From January through June, no change touched the calculation, so one test is enough. From July through December, the control did not work.
 slide: aud/6.5/halves/4
@@ -844,14 +853,15 @@ An IT control often would not prevent or detect a misstatement by itself, so its
 **Example (continued):** Materiality for Cave Bear is \$200,000, and the error was \$48,000. That does not make the weakness small. The program works out every bill behind \$9 million of room revenue, one person could change it unseen, and no other control checks what a bill should be. A material misstatement is reasonably possible, so this is a **material weakness**.
 
 ```drawing
+id: FIG-AUD-00124
 # From a weak IT control to the financial statements
 text: The chain that decides how serious the weakness is. Nobody approves changes to the booking system, so any guest's bill could be wrong, and the bills add up to $9 million of room revenue. A material misstatement is reasonably possible, so it is a material weakness.
 slide: aud/6.5/serious/2
-svg h=264
-<trail y="120" stops="260, 840, 1420" />
-<icon name="shield-alert" x="260" y="4" size="80" /><text x="260" y="196" text-anchor="middle">Nobody approves</text><text x="260" y="248" text-anchor="middle">the changes</text>
-<icon name="receipt-text" x="840" y="4" size="80" /><text x="840" y="196" text-anchor="middle">Any bill</text><text x="840" y="248" text-anchor="middle">could be wrong</text>
-<icon name="banknote" x="1420" y="4" size="80" /><text x="1420" y="196" text-anchor="middle">$9 million</text><text x="1420" y="248" text-anchor="middle">of room revenue</text>
+svg h=396
+<trail y="240" stops="260, 840, 1420" />
+<picture name="no-review" x="260" y="180" width="180" height="180" /><text x="260" y="328" text-anchor="middle">Nobody approves</text><text x="260" y="380" text-anchor="middle">the changes</text>
+<picture name="guest-check" x="840" y="180" width="180" height="180" /><text x="840" y="328" text-anchor="middle">Any bill</text><text x="840" y="380" text-anchor="middle">could be wrong</text>
+<picture name="cash" x="1420" y="180" width="180" height="180" /><text x="1420" y="328" text-anchor="middle">$9 million</text><text x="1420" y="380" text-anchor="middle">of room revenue</text>
 text A material misstatement is reasonably possible: __=yellow a material weakness__
 [phone]
 list numbers

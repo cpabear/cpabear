@@ -91,6 +91,7 @@ A control gap is a deficiency in **design** and a deviation a failure in **opera
 **Example:** Polar Inc.'s internal auditors walk through purchasing and find three differences. The flowchart requires a purchasing manager's approval for POs of \$15,000 or more, but a buyer issued a \$24,000 PO on her own authority while the manager was on leave: a **deviation**. Neither the flowchart nor the buyers look for a large purchase split into several POs under \$15,000: a **control gap**, which a monthly report of same-day POs to one vendor would close. And the flowchart shows paper requisitions, but since 2025 requisitions have been approved in ERP workflow, a stronger control: a **documentation update**.
 
 ```drawing
+id: FIG-ISC-00072
 # Three questions sort the differences
 text: Three questions about a difference between the documents and the walkthrough. Does it affect a control? If not, it is an inefficiency. Would the control work if people performed it? If not, it is a control gap. Is it performed as designed? If not, it is a deviation. If all three answers are yes, it is a documentation update.
 stairs
@@ -285,15 +286,16 @@ Once the problems are known, the Application task asks what to change. Consider 
 | Change systems | Project governance, testing, controls over data conversion, review after go-live |
 
 ```drawing
+id: FIG-ISC-00073
 # A bot works through the screens, like a clerk
 text: Two ways to automate a task. With RPA, a bot reads one screen and types into the next, as a clerk would, so it breaks if a screen changes. With ERP configuration, the system captures the invoice, matches it, and records the approval, so the control stays in the system.
-svg h=440
-<text x="0" y="60" font-weight="500">RPA</text><text x="0" y="108" class="ax"><tspan x="0">Breaks if a</tspan><tspan x="0" dy="46">screen changes</tspan></text><icon name="monitor" x="600" y="14" size="64" /><text x="600" y="136" text-anchor="middle">Reads one screen</text><icon name="bot" x="1040" y="14" size="64" class="green" /><text x="1040" y="136" text-anchor="middle">Works like a clerk</text><icon name="monitor" x="1480" y="14" size="64" /><text x="1480" y="136" text-anchor="middle">Types into the next</text><road y="46" from="710" to="930" /><road y="46" from="1150" to="1370" />
-<text x="0" y="300" font-weight="500">ERP configuration</text><text x="0" y="348" class="ax"><tspan x="0">The control stays</tspan><tspan x="0" dy="46">in the system</tspan></text><icon name="file-text" x="600" y="254" size="64" /><text x="600" y="376" text-anchor="middle">Invoice</text><icon name="database" x="1040" y="254" size="64" class="green" /><text x="1040" y="376" text-anchor="middle">Captures and matches</text><icon name="circle-check" x="1480" y="254" size="64" /><text x="1480" y="376" text-anchor="middle">Approval recorded</text><road y="286" from="710" to="930" /><road y="286" from="1150" to="1370" />
+svg h=592
+<text x="0" y="136" font-weight="500">RPA</text><text x="0" y="184" class="ax"><tspan x="0">Breaks if a</tspan><tspan x="0" dy="46">screen changes</tspan></text><picture name="monitor" x="600" y="154" width="140" height="140" /><text x="600" y="212" text-anchor="middle">Reads one screen</text><picture name="robot" x="1040" y="154" width="140" height="140" /><text x="1040" y="212" text-anchor="middle">Works like a clerk</text><picture name="monitor" x="1480" y="154" width="140" height="140" /><text x="1480" y="212" text-anchor="middle">Types into the next</text><road y="122" from="710" to="930" /><road y="122" from="1150" to="1370" />
+<text x="0" y="452" font-weight="500">ERP configuration</text><text x="0" y="500" class="ax"><tspan x="0">The control stays</tspan><tspan x="0" dy="46">in the system</tspan></text><picture name="invoice" x="600" y="470" width="140" height="140" /><text x="600" y="528" text-anchor="middle">Invoice</text><picture name="database" x="1040" y="470" width="140" height="140" /><text x="1040" y="528" text-anchor="middle">Captures and matches</text><picture name="approval-seal" x="1480" y="470" width="140" height="140" /><text x="1480" y="528" text-anchor="middle">Approval recorded</text><road y="438" from="710" to="930" /><road y="438" from="1150" to="1370" />
 [phone]
-svg h=570 w=760
-<text x="0" y="36" font-weight="500">RPA</text><text x="0" y="82" class="ax">Breaks if a screen changes</text><icon name="monitor" x="90" y="112" size="60" /><text x="90" y="220" text-anchor="middle" class="sm"><tspan x="90">Reads one</tspan><tspan x="90" dy="42">screen</tspan></text><icon name="bot" x="370" y="112" size="60" class="green" /><text x="370" y="220" text-anchor="middle" class="sm"><tspan x="370">Works like</tspan><tspan x="370" dy="42">a clerk</tspan></text><icon name="monitor" x="650" y="112" size="60" /><text x="650" y="220" text-anchor="middle" class="sm"><tspan x="650">Types into</tspan><tspan x="650" dy="42">the next</tspan></text><road y="142" from="150" to="310" /><road y="142" from="430" to="590" />
-<text x="0" y="336" font-weight="500">ERP configuration</text><text x="0" y="382" class="ax">The control stays in the system</text><icon name="file-text" x="90" y="412" size="60" /><text x="90" y="520" text-anchor="middle" class="sm">Invoice</text><icon name="database" x="370" y="412" size="60" class="green" /><text x="370" y="520" text-anchor="middle" class="sm"><tspan x="370">Captures and</tspan><tspan x="370" dy="42">matches</tspan></text><icon name="circle-check" x="650" y="412" size="60" /><text x="650" y="520" text-anchor="middle" class="sm"><tspan x="650">Approval</tspan><tspan x="650" dy="42">recorded</tspan></text><road y="442" from="150" to="310" /><road y="442" from="430" to="590" />
+svg h=710 w=760
+<text x="0" y="36" font-weight="500">RPA</text><text x="0" y="82" class="ax">Breaks if a screen changes</text><picture name="monitor" x="90" y="242" width="130" height="130" /><text x="90" y="290" text-anchor="middle" class="sm"><tspan x="90">Reads one</tspan><tspan x="90" dy="42">screen</tspan></text><picture name="robot" x="370" y="242" width="130" height="130" /><text x="370" y="290" text-anchor="middle" class="sm"><tspan x="370">Works like</tspan><tspan x="370" dy="42">a clerk</tspan></text><picture name="monitor" x="650" y="242" width="130" height="130" /><text x="650" y="290" text-anchor="middle" class="sm"><tspan x="650">Types into</tspan><tspan x="650" dy="42">the next</tspan></text><road y="212" from="172" to="288" /><road y="212" from="452" to="568" />
+<text x="0" y="406" font-weight="500">ERP configuration</text><text x="0" y="452" class="ax">The control stays in the system</text><picture name="invoice" x="90" y="612" width="130" height="130" /><text x="90" y="660" text-anchor="middle" class="sm">Invoice</text><picture name="database" x="370" y="612" width="130" height="130" /><text x="370" y="660" text-anchor="middle" class="sm"><tspan x="370">Captures and</tspan><tspan x="370" dy="42">matches</tspan></text><picture name="approval-seal" x="650" y="612" width="130" height="130" /><text x="650" y="660" text-anchor="middle" class="sm"><tspan x="650">Approval</tspan><tspan x="650" dy="42">recorded</tspan></text><road y="582" from="172" to="288" /><road y="582" from="452" to="568" />
 ```
 
 <MultipleChoice id="MCQ-ISC-00318">
@@ -350,6 +352,7 @@ Suppose Polar Inc. wants to cut the cost of entering and matching its 18,000 inv
 Annual cost is clerk hours at \$40 plus the option's fees; the 3-year net benefit is three years of savings less the one-time cost. All three pay back within six months (A in 4.9, B in 5.3, C in 3.6), so payback does not decide. Option B saves the most, and it alone captures each invoice once and keeps the match, the approval, and their evidence in the ERP system. Option A leaves the keying and adds a bot to maintain that does what the ERP can do itself. Option C saves less and makes Polar depend on a provider whose controls it must still monitor. Exam questions rarely turn on arithmetic alone: the best answer usually removes the root cause and keeps the control in the system of record, with the new controls the change requires.
 
 ```drawing
+id: FIG-ISC-00074
 # The costliest setup is the furthest ahead after a year
 text: The net benefit of Polar Inc.'s three options over three years, after the one-time cost. ERP configuration starts lowest, at -$40,000, and ends highest, at $233,600. Outsourcing goes from -$15,000 to $136,200, and RPA from -$20,000 to $127,600.
 chart h=560 x=0..3 y=-50000..250000:50000 $ right=240 xt="0 Setup, 1 Year 1, 2 Year 2, 3 Year 3"
@@ -460,15 +463,16 @@ Configuring a control in the ERP system raises a design choice: should the syste
 Warnings have their place where legitimate exceptions are common and a block would stop good work: a vendor may really send two invoices for the same amount on the same day. But a warning is only as strong as the review of the overrides. Each warning control needs a log of who passed each warning and when, and a regular review of that log by someone independent of the users who passed the warnings. A block needs less follow-up, provided no one can get around it: a block that a user's role can override is in effect a warning without a review. That is what the Polar Inc. case below shows, where the system was meant to block release without approval but the clerks' role allowed an override.
 
 ```drawing
+id: FIG-ISC-00075
 # A warning is only as strong as the review behind it
 text: Two designs for a control in the ERP system. A block, or hard stop, makes the release wait until the manager approves. A warning, or soft stop, lets the clerk go on anyway, so the override has to be logged, and someone else has to review the log.
-svg h=440
-<text x="0" y="60" font-weight="500">Block</text><text x="0" y="108" class="ax">A hard stop</text><icon name="user" x="600" y="14" size="64" /><text x="600" y="136" text-anchor="middle">Clerk</text><icon name="lock" x="1040" y="14" size="64"  /><text x="1040" y="136" text-anchor="middle">The release waits</text><icon name="user-check" x="1480" y="14" size="64" /><text x="1480" y="136" text-anchor="middle">The manager approves</text><road y="46" from="710" to="930" /><road y="46" from="1150" to="1370" />
-<text x="0" y="300" font-weight="500">Warning</text><text x="0" y="348" class="ax">A soft stop</text><icon name="user" x="600" y="254" size="64" /><text x="600" y="376" text-anchor="middle">Clerk goes on anyway</text><icon name="scroll-text" x="1040" y="254" size="64"  /><text x="1040" y="376" text-anchor="middle">The override is logged</text><icon name="eye" x="1480" y="254" size="64" class="green" /><text x="1480" y="376" text-anchor="middle"><tspan x="1480">Someone else</tspan><tspan x="1480" dy="46">reviews the log</tspan></text><road y="286" from="710" to="930" /><road y="286" from="1150" to="1370" />
+svg h=592
+<text x="0" y="136" font-weight="500">Block</text><text x="0" y="184" class="ax">A hard stop</text><picture name="clerk" x="600" y="154" width="140" height="140" /><text x="600" y="212" text-anchor="middle">Clerk</text><picture name="padlock" x="1040" y="154" width="140" height="140" /><text x="1040" y="212" text-anchor="middle">The release waits</text><picture name="boss" x="1480" y="154" width="140" height="140" /><text x="1480" y="212" text-anchor="middle">The manager approves</text><road y="122" from="710" to="930" /><road y="122" from="1150" to="1370" />
+<text x="0" y="452" font-weight="500">Warning</text><text x="0" y="500" class="ax">A soft stop</text><picture name="clerk" x="600" y="470" width="140" height="140" /><text x="600" y="528" text-anchor="middle">Clerk goes on anyway</text><picture name="logbook" x="1040" y="470" width="140" height="140" /><text x="1040" y="528" text-anchor="middle">The override is logged</text><picture name="second-partner-review" x="1480" y="470" width="140" height="140" /><text x="1480" y="528" text-anchor="middle"><tspan x="1480">Someone else</tspan><tspan x="1480" dy="46">reviews the log</tspan></text><road y="438" from="710" to="930" /><road y="438" from="1150" to="1370" />
 [phone]
-svg h=520 w=760
-<text x="0" y="36" font-weight="500">Block, a hard stop</text><icon name="user" x="90" y="76" size="60" /><text x="90" y="184" text-anchor="middle" class="sm">Clerk</text><icon name="lock" x="370" y="76" size="60"  /><text x="370" y="184" text-anchor="middle" class="sm"><tspan x="370">The release</tspan><tspan x="370" dy="42">waits</tspan></text><icon name="user-check" x="650" y="76" size="60" /><text x="650" y="184" text-anchor="middle" class="sm"><tspan x="650">The manager</tspan><tspan x="650" dy="42">approves</tspan></text><road y="106" from="150" to="310" /><road y="106" from="430" to="590" />
-<text x="0" y="316" font-weight="500">Warning, a soft stop</text><icon name="user" x="90" y="356" size="60" /><text x="90" y="464" text-anchor="middle" class="sm"><tspan x="90">Clerk goes</tspan><tspan x="90" dy="42">on anyway</tspan></text><icon name="scroll-text" x="370" y="356" size="60"  /><text x="370" y="464" text-anchor="middle" class="sm"><tspan x="370">The override</tspan><tspan x="370" dy="42">is logged</tspan></text><icon name="eye" x="650" y="356" size="60" class="green" /><text x="650" y="464" text-anchor="middle" class="sm"><tspan x="650">Someone else</tspan><tspan x="650" dy="42">reviews it</tspan></text><road y="386" from="150" to="310" /><road y="386" from="430" to="590" />
+svg h=660 w=760
+<text x="0" y="36" font-weight="500">Block, a hard stop</text><picture name="clerk" x="90" y="206" width="130" height="130" /><text x="90" y="254" text-anchor="middle" class="sm">Clerk</text><picture name="padlock" x="370" y="206" width="130" height="130" /><text x="370" y="254" text-anchor="middle" class="sm"><tspan x="370">The release</tspan><tspan x="370" dy="42">waits</tspan></text><picture name="boss" x="650" y="206" width="130" height="130" /><text x="650" y="254" text-anchor="middle" class="sm"><tspan x="650">The manager</tspan><tspan x="650" dy="42">approves</tspan></text><road y="176" from="172" to="288" /><road y="176" from="452" to="568" />
+<text x="0" y="386" font-weight="500">Warning, a soft stop</text><picture name="clerk" x="90" y="556" width="130" height="130" /><text x="90" y="604" text-anchor="middle" class="sm"><tspan x="90">Clerk goes</tspan><tspan x="90" dy="42">on anyway</tspan></text><picture name="logbook" x="370" y="556" width="130" height="130" /><text x="370" y="604" text-anchor="middle" class="sm"><tspan x="370">The override</tspan><tspan x="370" dy="42">is logged</tspan></text><picture name="second-partner-review" x="650" y="556" width="130" height="130" /><text x="650" y="604" text-anchor="middle" class="sm"><tspan x="650">Someone else</tspan><tspan x="650" dy="42">reviews it</tspan></text><road y="526" from="172" to="288" /><road y="526" from="452" to="568" />
 ```
 
 <MultipleChoice id="MCQ-ISC-00323">
@@ -509,6 +513,7 @@ Polar Inc.'s narrative, last revised in February 2025, reads:
 The flowchart in the same file, with a box for each group in place of columns:
 
 ```mermaid
+%% FIG-ISC-00076
 flowchart TB
     subgraph PUR["Purchasing"]
         P1["Set up or<br/>change vendor"] --> VM[("Vendor<br/>master")]
@@ -641,6 +646,7 @@ Two questions sort a difference: does it affect a control, and would the control
 Difference 6 is a reminder to record what agrees as well as what does not.
 
 ```drawing
+id: FIG-ISC-00077
 # Skipping 80% of the invoices skipped 23% of the value
 text: Polar Inc.'s three-way match in October, by count and by value. Of 1,500 invoices, 20% were matched and 80% were not. Those skipped were $5,000 or less, so they hold 23.1% of the value, and the matched ones hold 76.9%.
 stack max=100 By count: 1,500 invoices
@@ -688,6 +694,7 @@ The extent of a deviation is measured by count and by value. By count, 1,000 of 
 ### The Improved Process {/* #the-improved-process */}
 
 ```mermaid
+%% FIG-ISC-00078
 flowchart TB
     subgraph PUR["Purchasing"]
         VM[("Vendor<br/>master")]
@@ -730,6 +737,7 @@ Compare it with the documented flowchart. The manual input symbol is gone, becau
 The numbers support the change. The clerks now spend 230 hours a month on this work (75 on the log, 125 on ERP entry, 30 on matching), less than the documented 275 only because 120 hours of matching are skipped. The improved process takes 47.5 hours and matches every invoice. With the module's \$18,000 a year, it costs \$40,800 a year against \$110,400 today, a saving of \$69,600 that repays the \$40,000 setup in about 7 months. [Enterprise and Accounting Information Systems](../information-systems/enterprise-and-accounting-information-systems.md#improving-the-performance-of-an-ais) covers the same kinds of change from the AIS side.
 
 ```drawing
+id: FIG-ISC-00079
 # Clerk hours fall from 230 a month to 47.5
 text: From the 230 clerk hours a month that Polar Inc.'s accounts payable takes today to the 47.5 of the improved process. Dropping the spreadsheet log saves 75 hours, capturing invoices instead of keying them saves 100, and the automatic match saves 7.5.
 bridge

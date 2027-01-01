@@ -113,6 +113,7 @@ When several sureties guarantee the same debt, each bears a share in proportion 
 > **Example:** Polar Co. borrows \$120,000. Three co-sureties guarantee the loan for up to \$120,000, \$80,000, and \$40,000. Their total exposure is \$240,000, so their shares are 50%, 33⅓%, and 16⅔%. If Surety A pays the entire \$120,000, A's share is only \$60,000, and A may recover \$40,000 from Surety B and \$20,000 from Surety C.
 
 ```drawing
+id: FIG-REG-00065
 # Shares of the promises become shares of the loan
 text: Two bars. The promises add up to $240,000: 50% from Surety A, 33⅓% from Surety B, and 16⅔% from Surety C. The $120,000 loan is borne in the same shares: $60,000 by A, $40,000 by B, and $20,000 by C.
 slide: reg/4.1/shares/2
@@ -201,6 +202,7 @@ The same item can fall into different classes in different hands. A sofa in a fu
 A piano works the same way. It is inventory in a store that sells pianos, consumer goods in a family's home, and equipment in a hotel's lobby.
 
 ```drawing
+id: FIG-REG-00066
 # One kind of piano, in three classes
 text: Three pianos. In a store that sells pianos, it is inventory. In a family's home, it is consumer goods. In a hotel's lobby, it is equipment.
 slide: reg/4.2/one
@@ -314,6 +316,7 @@ Perfection can never come before attachment. A secured party may file a financin
 Suppose that Polar Inc., which sells pianos, signs a security agreement with a bank on March 2, and the bank commits to the loan on March 9. The interest attaches on March 9, when the last requirement is met. If the bank files on March 20, it is perfected from March 20, and the filing does not reach back to March 9. If the bank had filed early, on March 1, it would be perfected on March 9.
 
 ```drawing
+id: FIG-REG-00067
 # The filing does not reach back
 text: A timeline of March. Polar Inc. signs on March 2, the bank commits on March 9, and the bank files on March 20. From March 9 to March 20, the interest is only attached. From March 20, it is perfected.
 slide: reg/4.2/perfect/2
@@ -328,6 +331,7 @@ timeline 0..28 pad=40
 Perfection matters most when the debtor goes bankrupt. The trustee can set aside an interest that was not perfected, and the lender then shares with the unsecured creditors. Suppose that Polar's pianos sell for \$60,000, that it has nothing else, and that it owes the bank \$60,000 and its other creditors \$180,000. If the bank is perfected, it takes the whole \$60,000. If it is not, it holds \$60,000 of \$240,000 in claims, so it gets only 25% of the money, or \$15,000.
 
 ```drawing
+id: FIG-REG-00068
 # What one filing is worth to the bank
 text: Two bars of the same $60,000. If the bank filed, it gets all $60,000. If it never filed, it gets $15,000, and the other creditors get $45,000.
 slide: reg/4.2/worth/2
@@ -406,6 +410,7 @@ When two or more creditors claim the same collateral, these rules decide who is 
 Leave the exceptions aside, and the first three rules come down to two questions.
 
 ```drawing
+id: FIG-REG-00069
 # Which of two lenders comes first?
 text: Two questions. Did either lender perfect? If not, the first to attach wins. Did both perfect? If not, the one that did wins. If both did, the first to file or perfect wins.
 slide: reg/4.3/change
@@ -581,6 +586,7 @@ Chapter 13 works differently, because the plan is paid from future income. A Cha
 > **Example:** Ben files a Chapter 7 petition on March 1. On April 10, his aunt dies and leaves him \$30,000, and in the months after filing he earns \$20,000 of wages. Because he became entitled to the inheritance within 180 days after filing, it goes to the trustee for his creditors. The wages are his to keep.
 
 ```drawing
+id: FIG-REG-00070
 # The inheritance goes in, but wages stay out
 text: A timeline from March 1 to August 28. Ben files on March 1 and becomes entitled to an inheritance of $30,000 on April 10, inside the 180 days, so it goes into the estate. The $20,000 of wages that he earns after filing is his.
 slide: reg/4.4/after
@@ -652,6 +658,7 @@ Bankruptcy dollar caps are adjusted every three years for inflation; the amounts
 When the money runs out inside a class, the creditors in that class share what is left in proportion to their claims. Suppose that a trustee has \$126,850 of cash, priority claims of \$76,850, and general unsecured claims of \$200,000. The priority claims are paid in full. That leaves \$50,000 for the general claims, or 25% of them, so each general creditor gets 25 cents for every dollar it is owed.
 
 ```drawing
+id: FIG-REG-00071
 # What is left for the general creditors
 text: Two bars. The trustee's $126,850 pays $76,850 of priority claims in full and leaves $50,000. That $50,000 covers 25% of the $200,000 of general claims, and $150,000 of them is not paid.
 slide: reg/4.5/priority/2
@@ -769,6 +776,7 @@ The trustee can recover certain transfers the debtor made before filing:
 > **Example:** Salmon Entertainment repays a \$50,000 unsecured loan from its majority shareholder 10 months before filing for bankruptcy, while it is insolvent. The shareholder is an **insider**, and the payment falls within the 1-year look-back, so the trustee can recover it as a **preference**. The same payment to an unrelated lender would be safe, because it falls outside the 90-day window.
 
 ```drawing
+id: FIG-REG-00072
 # How far back the trustee can look
 text: A timeline of the 2 years before Salmon Entertainment files. A preference to any creditor counts within 90 days, a preference to an insider within 1 year, and a fraudulent transfer within 2 years. The shareholder was repaid 10 months before the filing, inside the 1 year.
 slide: reg/4.5/clocks/2

@@ -104,6 +104,7 @@ An **exception** in a test of details is a difference between what was recorded 
 **Example:** The auditor vouches recorded sales of \$500,000 at Polar Inc., drawn from a population of \$5,000,000, and finds two invoices billed above the contract price, overstating sales by \$4,000. The projected misstatement is \$4,000 ÷ \$500,000 = 0.8%, times \$5,000,000 = \$40,000. Investigating the cause, the auditor learns that a price reduction for one customer was never entered in the price file. Because the error is systematic, the auditor asks Polar to identify every sale to that customer after the price change, so the full amount can be measured rather than estimated, and evaluates the failure to update the price file as a possible control deficiency.
 
 ```drawing
+id: FIG-AUD-00184
 # What $4,000 in the sample says about all of Polar's sales
 text: Polar's recorded sales are $5,000,000. The auditor tested $500,000 of them and found $4,000 of misstatement, which is 0.8%. Applied to all $5,000,000, the projected misstatement is $40,000.
 slide: aud/7.2/error/3
@@ -142,6 +143,7 @@ The cause still matters, because it shows where else to look. When misstatements
 **Example:** The auditor vouches \$600,000 of Bear Co.'s recorded sales, drawn from \$6,000,000 for the year, and finds two misstatements. One is a \$3,000 pricing error. The other is a \$9,000 duplicate invoice created on March 14, when a power failure interrupted the billing run and a clerk restarted it. The auditor examines every invoice from the March 14 run and finds no other duplicates. That work shows how far the cause reached, but it does not take the duplicate out of the projection. The projected misstatement is \$12,000 ÷ \$600,000 = 2%, times \$6,000,000 = \$120,000.
 
 ```drawing
+id: FIG-AUD-00185
 # U.S. standards: the duplicate stays in the projection
 text: Bear's projected misstatement under U.S. standards is $120,000. Of that, $30,000 comes from the $3,000 pricing error and $90,000 from the $9,000 duplicate invoice. Leaving out the duplicate because it looks isolated would cut the projection to $30,000, and that is not allowed.
 slide: aud/7.2/error/2
@@ -180,6 +182,7 @@ The reverse does not hold. Finding **no** misstatements in substantive testing i
 **Example:** The auditor confirms Grizzly Inc.'s receivables and finds a \$70,000 sale recorded twice, an error Grizzly's monthly review of billing exceptions should have caught. The auditor proposes the adjustment and also concludes that the review did not operate effectively, assesses control risk for billing higher, and evaluates the deficiency. At Polar Inc., by contrast, the auditor's tests of details of payroll find no misstatements, but the auditor did not test payroll controls, so it draws no conclusion about them.
 
 ```drawing
+id: FIG-AUD-00186
 # What a test of amounts can say about a control
 text: Two results of substantive tests. At Grizzly, the test found a sale recorded twice, which the monthly review should have caught, so the review did not work. At Polar, the test found no misstatements in payroll, which says nothing about the payroll controls.
 tree
@@ -270,6 +273,7 @@ The auditor tailors substantive procedures to the **assessed risk of material mi
 Suppose the risk at Panda Industries is that some of its customers do not exist. Asking more and more of its employees adds very little:
 
 ```drawing
+id: FIG-AUD-00187
 # Four weak answers, or one strong one?
 text: Two ways to test whether Panda's customers exist. Four of Panda's employees all say yes, but all four work for Panda, and asking more of them doesn't make the evidence strong. One reply from a customer comes from outside and goes directly to the auditor, so it is more reliable.
 slide: aud/5.3/nature/2
@@ -337,6 +341,7 @@ The usual result is more persuasive work for the remaining period and less relia
 **Example:** The auditor confirms Bear Co.'s receivables at September 30 because the assessed risk is low, planning only analytical procedures for October through December. The confirmations reveal \$45,000 of credit memos for returned goods that were never recorded, a problem the auditor had not expected. The auditor raises its assessment of the risk for receivables, examines credit memos and returns for the remaining period, and confirms a further sample of balances at December 31.
 
 ```drawing
+id: FIG-AUD-00188
 # A surprise in September changes the rest of Bear's audit
 text: Bear Co.'s audit from September 30 to December 31. The confirmations at September 30 find $45,000 of credit memos that were never recorded. For October through December, the auditor had planned only analytical procedures. Now it examines credit memos and returns, and confirms more balances at December 31.
 timeline 8..13

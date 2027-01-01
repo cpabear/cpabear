@@ -46,6 +46,7 @@ The same kind of event can fall on either side of the line. A customer's bankrup
 **Example:** On February 5, Year 2, a fire destroys Polar Inc.'s main warehouse. The warehouse was intact at December 31, so the Year 1 statements are not adjusted. Polar Inc. discloses the fire and an estimate of its financial effect.
 
 ```drawing
+id: FIG-AUD-00316
 # Bear's problem was there on December 31, and Polar's was not
 text: A timeline from December of Year 1 to February of Year 2, under U.S. GAAP. The trouble of Bear Co.'s customer runs across December 31 to its bankruptcy on January 20, so Bear adjusts. Polar Inc.'s fire begins a new condition on February 5, so Polar discloses it.
 slide: aud/12.1/test/2
@@ -70,6 +71,7 @@ A recognized event can take away a year's profit. Starbucks' fiscal 2013 ended o
 Under U.S. GAAP, the period over which management evaluates subsequent events depends on whether the entity is an SEC filer. **SEC filers** evaluate subsequent events through the date the financial statements are **issued** (widely distributed for general use and reliance in a form and format that complies with GAAP) and are not required to disclose that date in the notes. **Entities that are not SEC filers** evaluate subsequent events through the date the financial statements are **available to be issued** (complete in GAAP form and format, with all approvals required for issuance obtained). Because readers cannot otherwise tell how far a nonissuer's evaluation went, a non-SEC filer must disclose in the notes both the date through which subsequent events were evaluated and whether that date is the date the statements were **issued** or **available to be issued**, even if no subsequent events occurred. Meanwhile, the auditor's responsibility to actively search for subsequent events runs through the date of the auditor's report.
 
 ```drawing
+id: FIG-AUD-00317
 # Two searches, under two sets of rules
 text: A timeline from year-end. Under AICPA and PCAOB standards, the auditor searches from year-end to the report date. Under U.S. GAAP, management evaluates events from year-end until the statements are issued, for an SEC filer, or available to be issued, for another entity.
 slide: aud/12.1/weeks/2
@@ -270,6 +272,7 @@ The auditor's report is dated **no earlier than** the date on which the auditor 
 Those facts, known as **subsequently discovered facts**, are facts that become known to the auditor after the report date and that, had they been known at that date, might have caused the auditor to revise the report. How the auditor responds depends on whether the report has been released.
 
 ```drawing
+id: FIG-AUD-00318
 # Two dates change what the auditor has to do
 text: A timeline with a report date and a release date. Up to the report date, the auditor searches for events. Between the two dates, the auditor does not search but acts on any fact that comes to it and might change the report, old or new. After the release, the auditor acts only on facts that existed at the report date.
 slide: aud/12.2/periods/2
@@ -380,6 +383,7 @@ If management **does not take the necessary steps** (it neither revises the stat
 A new event has a different result. On February 3, 2023, at 2:24 p.m., the SEC [received](https://www.sec.gov/Archives/edgar/data/702165/000070216523000010/0000702165-23-000010-index.html) Norfolk Southern's annual report for 2022, with its auditor's report in it. At about 8:54 that evening, one of the railroad's trains [derailed](https://www.ntsb.gov/investigations/AccidentReports/Reports/RIR2405%20CORRECTED.pdf) in East Palestine, Ohio. The derailment did not exist at the report date, so, as we read the rule, the auditor had no duty to do anything about the 2022 report. The company's [first charge](https://www.sec.gov/Archives/edgar/data/702165/000155278123000242/e23230_ex99-1.htm) for it, \$387 million, went into the first quarter of 2023, and the 2022 numbers did not change.
 
 ```drawing
+id: FIG-AUD-00319
 # After release, a fact has to pass two tests
 text: Two questions in order. Did the fact exist at the report date? If not, there is no duty to act. Might it have changed the report? If not, there is no duty to act. After two yes answers, the auditor has to act.
 slide: aud/12.2/after
@@ -451,6 +455,7 @@ For **issuers**, **PCAOB AS 2901**, *Responding to Engagement Deficiencies After
 | **If the opinion is unsupported** | Follow post-issuance fact-discovery steps (or consult legal counsel if procedures cannot be performed) | Follow post-issuance fact-discovery steps: notify management, the audit committee, and the SEC as appropriate, and prevent further reliance |
 
 ```drawing
+id: FIG-AUD-00320
 # For a nonissuer, does the auditor have to go back?
 text: Two questions in order for a nonissuer audit under AICPA auditing standards (GAAS). Does the omission weaken the support for the opinion? If not, other work covers it, and nothing more is needed. Is anyone relying on the report, or likely to? If not, the auditor does not have to go back. After two yes answers, the auditor promptly performs the procedure or an alternative.
 slide: aud/12.2/skipped/2
@@ -516,6 +521,7 @@ Suppose a subsequent event comes to the auditor's attention after the report dat
 **Example:** Grizzly Industries' report was originally dated March 5, Year 2. On March 22, before the report is released, the auditor learns that a major lawsuit was filed on March 18 over an accident at one of Grizzly's plants on March 12. The condition arose after year-end, so Grizzly adds a disclosure in Note 15 rather than adjusting the statements. The auditor dual dates the report: "March 5, Year 2, except for Note 15, as to which the date is March 22, Year 2." The auditor's responsibility for other events still ends on March 5.
 
 ```drawing
+id: FIG-AUD-00321
 # How far the auditor's work reaches after March 5
 text: A timeline of March, Year 2. The report date is March 5, the accident is March 12, the lawsuit is filed on March 18, and the auditor learns of it on March 22. With two dates, the auditor covers everything up to March 5 and only Note 15 up to March 22. With one later date, it covers everything up to March 22.
 slide: aud/12.2/dates/2
@@ -608,6 +614,7 @@ On March 13, a storm tears the roof off Honey's largest theater. Nobody mentions
 | **Written representations** | About Note 14, if any | A new letter, dated March 17 |
 
 ```drawing
+id: FIG-AUD-00322
 # With two dates, the storm is outside the search
 text: A timeline of March, Year 2. The report date is March 4, the deal is signed on March 9, the storm hits on March 13, and Note 14 is finished on March 17. With two dates, the auditor covers everything up to March 4 and only Note 14 up to March 17. With one later date, it covers everything up to March 17, the storm included.
 slide: aud/12.9/choices/2
@@ -686,6 +693,7 @@ The auditor of Norwegian Cruise Line signed its report on the 2019 statements on
 A report can carry more than two dates. Airbnb's auditor dated its report on the 2019 statements March 3, 2020, while the company was still private. To sell shares to the public, Airbnb had to add information that a private company does not have to give, such as its loss per share and its segments, and the report got a second date, August 19, for those additions. In October, Airbnb split its stock two for one. A split after year-end changes the share counts of the past years that the statements show, so the report got a third date: "except for the effects of the stock split discussed in Note 2 to the consolidated financial statements, as to which the date is [October 26, 2020](https://www.sec.gov/Archives/edgar/data/1559720/000119312520306257/d81668dex231.htm)." Each later date covers its own matter and nothing more.
 
 ```drawing
+id: FIG-AUD-00323
 # Airbnb's report had three dates
 text: A timeline of 2020. The report on Airbnb's 2019 statements was dated March 3 for the audit, August 19 for the loss per share, segments, and other additions, and October 26 for the stock split.
 slide: aud/12.9/three/2
@@ -733,6 +741,7 @@ It is different when the auditor has learned of an event since the original date
 **Example.** The auditor of Polar Inc., an issuer, dated its report March 5, Year 2. In June, Polar asks for a copy to give to a lender. The auditor knows of nothing that has happened since, so it reissues the report, still dated March 5, and does no new work. If it dated the copy in June, it would be saying that it had searched for subsequent events for three more months.
 
 ```drawing
+id: FIG-AUD-00324
 # The copy tells the lender when the search ended
 text: A timeline of Year 2. The search for events ran up to the report date, March 5. Nothing between then and June, when the lender gets its copy, was looked at, so the copy is still dated March 5.
 slide: aud/12.9/copy/2
@@ -795,6 +804,7 @@ A **predecessor auditor** whose report on earlier years appears in the filing ha
 **Example:** Panda Industries' auditor dates its report on the December 31, Year 1, statements March 5, Year 2. Panda then files a registration statement for a stock offering, which becomes effective on May 20, Year 2. The auditor's subsequent events procedures now run to May 20: it reads the entire prospectus, reads the latest minutes and interim statements, and obtains written representations from Panda's CEO and CFO near the effective date. If these procedures reveal an event that requires adjustment or disclosure, the auditor responds as described earlier in this chapter.
 
 ```drawing
+id: FIG-AUD-00325
 # The stock offering takes Panda's auditor from March 5 to May 20
 text: A timeline of Year 2. The usual search runs from December 31, Year 1, to the report date of March 5. Because the statements are in a registration statement under the 1933 Act, the search goes on to the effective date, May 20.
 timeline 0..160 pad=0 down=88

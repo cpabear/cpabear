@@ -40,6 +40,7 @@ These limits differ in how strictly they apply. The ban on campaign activity is 
 Every Section 501(c)(3) organization is either a **public charity** or a **private foundation**. Private foundation status is the default; an organization must show that it qualifies as a public charity to avoid it.
 
 ```drawing
+id: FIG-REG-00271
 # Two kinds of 501(c)(3) organization
 text: Two groups. A public charity gets its money from many people or from the government, or does the charitable work itself, as a church, a school, or a hospital does. A private foundation usually gets its money from one person, family, or company, and mostly makes grants to other groups.
 slide: reg/14.1/split
@@ -103,6 +104,7 @@ Because the gift is complete when it is made, the donor deducts it in that year,
 > **Example:** In December 2026, Marcus, whose AGI is \$400,000, gives \$100,000 of cash to a donor-advised fund at Bruin Community Foundation. At his advice, the fund makes \$20,000 of grants in 2027 and the rest in later years. Marcus deducts the gift in 2026, within the 60% limit for cash given to a public charity: \$100,000 less the 0.5%-of-AGI floor of \$2,000, or \$98,000.
 
 ```drawing
+id: FIG-REG-00272
 # The deduction comes with the gift, not with the grants
 text: A timeline from 2026 to 2028 and later. In December 2026, Marcus gives $100,000 to the fund and has a $98,000 deduction for 2026. In 2027 the fund grants $20,000 to charities, and later the other $80,000. Neither grant gives him a deduction.
 timeline pad=0 0..36
@@ -153,6 +155,7 @@ Donors to a private nonoperating foundation face **lower deduction limits**: gen
 > **Example:** Marcus gives \$500,000 of cash to the Bear Family Foundation, a private foundation he created to make grants to local schools, in a year when his AGI is \$1,000,000. Under the AGI limits alone, his deduction is limited to 30% of AGI, or \$300,000, and the \$200,000 excess carries forward 5 years. Had he given the same cash to Ursa University, a public charity, the 60% limit (\$600,000) would have let him deduct all \$500,000 that year. Starting in 2026, each result is also reduced by the floor on itemized charitable deductions, 0.5% of AGI or \$5,000 here: Marcus would deduct \$295,000 and carry forward \$205,000 from the foundation gift (the floor amount carries forward because the 30% limit was exceeded), or deduct \$495,000 from the university gift and lose the \$5,000. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#charitable-contributions).
 
 ```drawing
+id: FIG-REG-00273
 # The same $500,000, under two limits
 text: Two bars of Marcus's $500,000 cash gift, before the 0.5% floor. If it goes to his foundation, $300,000 is within the limit of 30% of AGI, and $200,000 carries forward. If it goes to the university, all $500,000 is within the limit of 60% of AGI.
 stack max=500000 To his foundation: up to 30% of AGI
@@ -324,6 +327,7 @@ AARP, the large membership group for older Americans, [says that it is](https://
 A question to ask about any of these groups is whom it serves. A charity serves the public. The others mostly serve a community, or their own members:
 
 ```drawing
+id: FIG-REG-00274
 # Whom each kind of group serves
 text: Four pictures. A civic league serves its community. A labor union serves its workers. A chamber of commerce serves local business. A rowing club serves its own members.
 slide: reg/14.1/club

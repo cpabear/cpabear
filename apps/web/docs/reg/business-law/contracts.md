@@ -59,6 +59,7 @@ A valid contract requires **mutual assent** (an offer and an acceptance), **cons
 An offer must be made with **intent to be bound** (judged objectively), must be **definite** in its terms, and must be **communicated** to the offeree. Advertisements, price lists, and catalogs are generally invitations to negotiate, not offers.
 
 ```drawing
+id: FIG-REG-00041
 # An offer has to pass three tests
 text: Three questions in order. Does it show an intent to be bound, judged objectively? Are its terms definite? Was it communicated to the offeree? A no to any of them means there is no offer, and three yes answers make an offer.
 slide: reg/3.4/offer/2
@@ -116,6 +117,7 @@ The mailbox rule has three limits. An offer may say that an acceptance counts on
 > **Example:** On May 1, Grizzly Inc. mails an acceptance of Panda Industries' offer. On May 2, before the letter arrives, Panda phones to revoke the offer. A contract was formed on May 1, because the acceptance took effect when it was mailed and the revocation came too late.
 
 ```drawing
+id: FIG-REG-00042
 # Grizzly's acceptance counts from the day it is mailed
 text: A timeline. Grizzly Inc. mails its acceptance on May 1, and the contract exists from that day. Panda's call to revoke the offer on May 2 comes too late, and it does not matter that the letter arrives only days later.
 slide: reg/3.4/dates
@@ -184,6 +186,7 @@ An **unliquidated** debt is one whose existence or amount is disputed honestly a
 > **Example:** Panda Industries owes Grizzly Inc. \$8,000 for consulting work, and Panda agrees the work was done well. On the due date, Grizzly accepts \$6,000 "in full payment." Grizzly may still recover \$2,000. If Panda had honestly claimed that the work was defective and the parties had settled the dispute for \$6,000, Grizzly could recover nothing more.
 
 ```drawing
+id: FIG-REG-00043
 # The same $6,000 payment, with two results
 text: Two bars for the same $8,000 bill. If Panda agrees that it owes the $8,000, a payment of $6,000 leaves $2,000 that Grizzly may still recover. If the bill is honestly disputed and the parties settle for $6,000, nothing more is owed.
 slide: reg/3.5/debt/3
@@ -341,6 +344,7 @@ The one-year rule applies only if performance within one year is **impossible** 
 The year runs from the day the contract is made, not from the day the work starts. Suppose that on June 1, Grizzly Partners and a consultant agree on a one-year job that starts on October 1. The job cannot end before September 30 of the next year, almost 16 months after the agreement, so the contract needs a signed writing:
 
 ```drawing
+id: FIG-REG-00044
 # A one-year job can take longer than a year
 text: A timeline of two years. The parties agree on June 1, the job starts on October 1, and it ends on September 30 of the next year. One year from the agreement runs out on the next June 1, before the job ends, so the contract falls within the one-year rule.
 slide: reg/3.6/writing/3
@@ -466,6 +470,7 @@ On April 10, Vera signs a contract with Gus, who will build a dock at her small 
 | Gus: "the season" means the hotel's, from June 15, and not the fishing season, from May 15 | Yes. It explains an ambiguous term. |
 
 ```drawing
+id: FIG-REG-00045
 # Before the paper or after it?
 text: A timeline of the first two claims. The free bench was promised in March, before Vera and Gus signed on April 10, so it stays out. The change of May 3, 10 more feet for $4,000, came after the paper, so it gets in.
 slide: reg/3.7/four/2
@@ -599,6 +604,7 @@ After that, the parties can no longer take the promise away without the benefici
 > **Example:** Vera's contract with Gus also has him build a small landing for her neighbor, Rosa, as a gift from Vera. Rosa is a donee beneficiary. If Vera and Gus drop the landing a week later, before Rosa has done anything about it, she has no claim. If Rosa bought a \$6,000 boat on May 20 because of the promise, and they drop the landing after that, her rights have vested, and she can hold Gus to it.
 
 ```drawing
+id: FIG-REG-00046
 # After Rosa buys the boat, it is too late to drop the landing
 text: A timeline. Vera and Gus sign on April 10, and until May 20 they can still change the promise to Rosa. On May 20, she buys a boat for $6,000 because of it, and from then on her rights have vested.
 slide: reg/3.7/gift/3
@@ -677,6 +683,7 @@ The assignee also takes the right subject to the obligor's defenses. The obligor
 > **Example:** Cub Painting assigns to Polar Bank its right to the \$20,000 that Bear Co. owes for a paint job. Before hearing from the bank, Bear pays Cub. Bear owes the bank nothing, and the bank must collect from Cub. Had the bank notified Bear first, Bear's payment to Cub would not have counted, and Bear would still owe the bank \$20,000.
 
 ```drawing
+id: FIG-REG-00047
 # The notice decides whether Bear Co. pays twice
 text: Bear Co. pays Cub Painting $20,000. If it pays before it hears from Polar Bank, the payment counts, and the bank must collect from Cub. If it pays after the bank's notice, the payment does not count, and Bear still owes the bank $20,000.
 slide: reg/3.8/hand/3
@@ -726,6 +733,7 @@ These claims reduce what the obligor owes. They do not make the assignee pay mon
 > Vera owes the bank \$24,000 - \$3,000 - \$500 = **\$20,500**.
 
 ```drawing
+id: FIG-REG-00048
 # The bank gets what Gus would have got
 text: A bridge from the $24,000 that Vera owed Gus for the dock, less $3,000 for the loose boards and $500 for the old hotel bill, to the $20,500 that she owes the bank. The $800 sign is left out, because it came after the letter.
 slide: reg/3.7/less/3
@@ -785,6 +793,7 @@ Other rights change with the person who holds them. An assignment is not allowed
 > **Example:** Back in April, before Gus starts, Vera wants to assign her right to the dock. She may assign it to the buyer of her hotel, because the dock is the same and in the same place. She may not assign it to a friend whose house is on the ocean, where the waves are 10 feet high. That would be a different job, so Gus may refuse.
 
 ```drawing
+id: FIG-REG-00049
 # Can Vera give her right to the dock to somebody else?
 text: Two cases side by side. If Vera sells the hotel, its buyer gets the same dock on the same lake, so Gus still has to build it. If her friend lives by the ocean, where the waves are 10 feet high, it is another job, so Gus can say no.
 slide: reg/3.7/ocean
@@ -911,6 +920,7 @@ Under common law, a party that has substantially performed in good faith has met
 The table's three excuses for an event that nobody expected are easy to mix up. Take them in this order:
 
 ```drawing
+id: FIG-REG-00050
 # What did the event take away?
 text: Three questions in order. Is it still possible to perform? If not, it is impossibility. Is the cost still reasonable? If not, it is commercial impracticability. Does the contract still have a purpose? If not, it is frustration of purpose. With three yes answers, the party must perform.
 slide: reg/3.8/purpose/5
@@ -969,6 +979,7 @@ The injured party has a **duty to mitigate**: it must take reasonable steps to l
 > **Example:** Polar Co. hires Cub Painting to paint its offices for \$20,000. Cub quits before starting, and Polar hires another painter at the going rate of \$26,000. Polar's compensatory damages are \$6,000, the extra cost of getting the performance it was promised. If Polar had turned down a \$22,000 bid and paid a pricier painter \$26,000, it could recover only \$2,000, because the other \$4,000 was a loss it could have avoided.
 
 ```drawing
+id: FIG-REG-00051
 # Polar recovers only what it could not have avoided
 text: Two bars of the $6,000 that Polar paid over the $20,000 price. With no cheaper bid, all $6,000 is damages. If Polar turned down a $22,000 bid, its damages are $2,000, because it could have avoided the other $4,000.
 slide: reg/3.9/mitigate/3

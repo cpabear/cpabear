@@ -24,6 +24,7 @@ Testing controls is different from understanding them. During risk assessment, t
 Otherwise, testing controls is a choice. The auditor may decide that a **substantive approach** is more efficient, for example when there are few, large transactions. In that case, control risk is assessed at the **maximum**, so the risk of material misstatement equals inherent risk, and substantive procedures carry the full load.
 
 ```drawing
+id: FIG-AUD-00171
 # Testing a control has to save more work than it adds
 text: Two ways to get the evidence for one assertion. In the first, the auditor tests the control, finds that it works, and assesses control risk below the maximum, so it tests fewer payments. In the second, the substantive approach, it leaves the control untested, assesses control risk at the maximum, and tests many more payments.
 slide: aud/8.1/why
@@ -86,30 +87,24 @@ Under AICPA auditing standards, tests of operating effectiveness are required in
 For a manual control, such as the matching that Grizzly's clerk does, the auditor does the same work again. Suppose the clerk initialed the invoice for this purchase:
 
 ```drawing
+id: FIG-AUD-00172
 # The initials are there, and the match still failed
 text: Three documents for one purchase at Grizzly. The purchase order and the receiving report show 100 units, and the vendor's invoice shows 120 units and carries the clerk's initials. Inspecting the invoice for initials finds nothing wrong. Matching the three documents again finds the 20 extra units.
 slide: aud/8.1/four/3
-svg h=300
-<rect x="2" y="2" width="516" height="286" rx="8" fill="none" stroke="var(--line)" stroke-width="3" />
-<icon name="file-text" x="64" y="36" size="52" /><text x="112" y="78" font-weight="500">Purchase order</text>
-<text x="38" y="164">100 units</text>
-<rect x="582" y="2" width="516" height="286" rx="8" fill="none" stroke="var(--line)" stroke-width="3" />
-<icon name="package-check" x="644" y="36" size="52" /><text x="692" y="78" font-weight="500">Receiving report</text>
-<text x="618" y="164">100 units</text>
-<rect x="1162" y="2" width="516" height="286" rx="8" fill="none" stroke="var(--line)" stroke-width="3" />
-<icon name="receipt-text" x="1224" y="36" size="52" /><text x="1272" y="78" font-weight="500">Vendor's invoice</text>
-<rect x="1186" y="118" width="166" height="62" rx="8" class="hl" fill="var(--tint)" /><text x="1198" y="164">120 units</text>
-<text x="1198" y="250" class="ax">Initialed by the clerk</text>
+svg h=340
+<picture name="form" x="100" y="160" width="200" height="160" /><text x="20" y="216" font-weight="500">Purchase order</text><text x="20" y="268">100 units</text>
+<picture name="packages" x="680" y="160" width="200" height="160" /><text x="600" y="216" font-weight="500">Receiving report</text><text x="600" y="268">100 units</text>
+<picture name="invoice" x="1260" y="160" width="200" height="160" /><text x="1180" y="216" font-weight="500">Vendor's invoice</text><text x="1180" y="268">120 units</text><text x="1180" y="320" class="ax">Initialed by the clerk</text>
 list plain
 - Inspection: the initials are there
 - Reperformance: the invoice bills for __20 units too many__
 [phone]
-svg h=330
-<icon name="file-text" x="28" y="20" size="50" /><text x="80" y="58">Purchase order</text><text x="740" y="58" text-anchor="end">100 units</text>
-<path class="gr" d="M0 96H760" />
-<icon name="package-check" x="28" y="120" size="50" /><text x="80" y="158">Receiving report</text><text x="740" y="158" text-anchor="end">100 units</text>
-<path class="gr" d="M0 196H760" />
-<icon name="receipt-text" x="28" y="220" size="50" /><text x="80" y="258">Vendor's invoice</text><text x="740" y="258" text-anchor="end">120 units</text>
+svg h=400
+<picture name="form" x="62" y="116" width="120" height="110" /><text x="150" y="74">Purchase order</text><text x="760" y="74" text-anchor="end">100 units</text>
+<path class="gr" d="M0 130H760" />
+<picture name="packages" x="62" y="252" width="120" height="110" /><text x="150" y="210">Receiving report</text><text x="760" y="210" text-anchor="end">100 units</text>
+<path class="gr" d="M0 266H760" />
+<picture name="invoice" x="62" y="388" width="120" height="110" /><text x="150" y="346">Vendor's invoice</text><text x="760" y="346" text-anchor="end">120 units</text>
 list plain
 - Inspection: the initials are there
 - Reperformance: the invoice bills // for __20 units too many__
@@ -169,6 +164,7 @@ Testing a review control centers on three questions developed in the subsections
 **Example:** Grizzly Inc.'s controller investigates every expense variance from budget over \$50,000, and materiality is \$400,000. The auditor selects three months, identifies the variances over \$50,000 in each, and inspects the controller's notes and the corrections that followed. Had the threshold been \$1,000,000, the review could not address the risk of a material misstatement of expenses, however consistently it was performed.
 
 ```drawing
+id: FIG-AUD-00173
 # Could the review catch a material misstatement?
 text: Dollar amounts for Grizzly's expense review. The controller investigates variances over $50,000, far below materiality of $400,000, so the review is precise enough. A threshold of $1,000,000 would be above materiality, and the review could not address the risk.
 slide: aud/8.1/review/4
@@ -275,6 +271,7 @@ One warehouse's pay of \$120,000 was left out of wages, and a \$130,000 packing 
 **Small errors add up.** A threshold well under materiality can still let the same error through every month. Suppose freight is recorded \$45,000 too high each month. No month reaches \$50,000, yet the year is off by 12 × \$45,000 = \$540,000, more than materiality of \$400,000. So the auditor asks whether the criteria would catch misstatements that are material in combination, not only one at a time. Grizzly's controller also compares the **year to date** with the budget, and there the error reaches \$90,000 by the end of February.
 
 ```drawing
+id: FIG-AUD-00174
 # $45,000 a month stays under the threshold, and passes materiality
 text: Grizzly's freight is $45,000 too high each month, which is under the controller's threshold of $50,000. The total error grows by $45,000 a month, passes materiality of $400,000 in September, and reaches $540,000 in December.
 slide: aud/8.3/limit/2
@@ -296,6 +293,7 @@ chart h=460 x=0..12.6 y=0..600000:200000 $ xt="1 Jan, 6 June, 12 Dec"
 JPMorgan Chase had a review whose limits let almost everything through. In 2012, a unit of the bank checked, at each month-end, the prices that its traders in London had put on a large portfolio of credit derivatives. It compared each price with an outside one and corrected any that was too far away. At the end of March, the portfolio had 132 positions, and one person did the check. In some cases, "too far" was set twice as wide as the bank's policy called for, and the check lowered the portfolio's value by about \$17 million. With the right limits, the bank's internal auditors worked out, it would have been \$307 million. The unit "was understaffed, insufficiently supervised, and did not adequately document its actual price-testing policies," says the [SEC's order](https://www.sec.gov/litigation/admin/2013/34-70458.pdf) of September 2013. JPMorgan admitted the facts in an annex to the order, which include the limits and both amounts. The bank restated its first-quarter results, reported a material weakness, and paid the SEC a \$200 million penalty. So a review can be done on time, every month, and still miss almost everything it is there to catch.
 
 ```drawing
+id: FIG-AUD-00175
 # The same price, checked against two limits
 text: A trader's price is some way from the outside price. With the right limits, it falls outside them, so the reviewer corrects it. With limits set twice as wide, the same price falls inside them, so the reviewer lets it go.
 slide: aud/8.3/bank/3
@@ -359,6 +357,7 @@ The auditor asks whether a review's criteria would catch misstatements that are 
 A reviewer can react only to what the report shows. Say that Grizzly opens a new warehouse in August, and nobody adds it to the monthly expense report. The ledger has \$2,150,000 of warehouse expenses for August, and the report shows \$2,000,000, right on budget. The controller sees nothing to chase and signs. The new warehouse's \$150,000 a month is never reviewed at all, and nothing on the report says so.
 
 ```drawing
+id: FIG-AUD-00176
 # August's report leaves out the new warehouse
 text: August's warehouse expenses in two places. The report shows $2,000,000, right on budget. The ledger has the same $2,000,000 and another $150,000 from the new warehouse, which nobody reviewed.
 slide: aud/8.3/data/2
@@ -514,6 +513,7 @@ The auditor may test controls at an **interim date** rather than waiting until y
 **Example:** The auditor tests Bear Co.'s credit approval control on a sample of sales from January through September and finds no deviations. During year-end fieldwork, the auditor asks the credit manager whether the approval process, the people, or the credit limits in the system changed during October through December, inspects the change log for the credit module, and tests a small additional sample of fourth-quarter sales. Together, these procedures extend the conclusion to year-end.
 
 ```drawing
+id: FIG-AUD-00177
 # Rolling the September results forward to year-end
 text: Bear Co.'s year. The auditor tests the credit approval control on sales from January through September and finds no deviations. For the remaining period, October through December, it asks what changed, inspects the change log, and tests a small extra sample.
 slide: aud/8.1/rest
@@ -595,6 +595,7 @@ When controls are tested at an interim date, AICPA auditing standards require ev
 Suppose instead that Moon Bear's time clocks go down for the last three weeks of December. Workers write their hours on paper, and the store managers sign the sheets. That is a **different control**, with 12 × 3 = 36 approvals of its own, and no test of the electronic approvals says anything about it. The auditor tests the paper approvals separately, or treats those three weeks as a time with no control to rely on and tests the pay itself (see [Testing for the Period of Reliance](#testing-for-the-period-of-reliance)).
 
 ```drawing
+id: FIG-AUD-00178
 # What if the clocks stop in December?
 text: The 52 weeks of the year at Moon Bear Grocers. The first 39 weeks, with 468 approvals, were tested at the interim date. The next 10 weeks, with 120 approvals, are covered by rolling that test forward. In the last 3 weeks, 36 approvals were made on paper, and neither covers them.
 slide: aud/8.2/paper
@@ -616,15 +617,16 @@ text The last 3 weeks: 36 approvals on paper, __=yellow a different control__
 This happened to many employers at once. In December 2021, a ransomware attack on the company behind Kronos, a widely used time system, put it out of service. Harford County, Maryland, used it, and the county's auditor was still at work on a report about payroll controls for the two years through June 2021, a period with about 88,000 payments. [The report](https://www.harfordcountymd.gov/ArchiveCenter/ViewFile/Item/2036) came out in March 2022, and found the controls generally effective. By then, the county had gone back to older systems, and the report says plainly what the work did not cover: "We did not confirm the accuracy of the time tracked or test the controls in place during the outage since it was after the audit period." The auditor then went back to look at the next ten months, July 2021 through April 2022, and [reported again](https://www.harfordcountymd.gov/ArchiveCenter/ViewFile/Item/2066) in May 2022 that the data had been fully restored. This was the county's own auditor, not an audit of financial statements, but the thinking is the same: a test covers the period that was tested, and no more. New York's transit agency, the MTA, met the same outage: in its [report on overtime for 2021](https://www.mta.info/document/84736), the figures on how often employees were available for work stop at the end of November.
 
 ```drawing
+id: FIG-AUD-00179
 # The first report covers nothing after June 2021
 text: Four dates at Harford County. June 2021, the auditor's tests stop. December 2021, the time system goes down. March 2022, the report comes out. May 2022, a second report looks at July 2021 through April 2022.
 slide: aud/8.2/hook/3
-svg h=260
-<trail y="116" stops="210, 630, 1050, 1470" />
-<icon name="clipboard-check" x="210" y="4" size="74" /><text x="210" y="192" text-anchor="middle">June 2021</text><text class="ax" x="210" y="244" text-anchor="middle">The tests stop here</text>
-<icon name="clock-alert" x="630" y="4" size="74" /><text x="630" y="192" text-anchor="middle">December 2021</text><text class="ax" x="630" y="244" text-anchor="middle">The time system fails</text>
-<icon name="file-text" x="1050" y="4" size="74" /><text x="1050" y="192" text-anchor="middle">March 2022</text><text class="ax" x="1050" y="244" text-anchor="middle">The report</text>
-<icon name="search-check" x="1470" y="4" size="74" /><text x="1470" y="192" text-anchor="middle">May 2022</text><text class="ax" x="1470" y="244" text-anchor="middle">A second report</text>
+svg h=386
+<trail y="230" stops="210, 630, 1050, 1470" />
+<picture name="plan" x="210" y="170" width="170" height="170" /><text x="210" y="318" text-anchor="middle">June 2021</text><text class="ax" x="210" y="370" text-anchor="middle">The tests stop here</text>
+<picture name="unplugged" x="630" y="170" width="170" height="170" /><text x="630" y="318" text-anchor="middle">December 2021</text><text class="ax" x="630" y="370" text-anchor="middle">The time system fails</text>
+<picture name="report" x="1050" y="170" width="170" height="170" /><text x="1050" y="318" text-anchor="middle">March 2022</text><text class="ax" x="1050" y="370" text-anchor="middle">The report</text>
+<picture name="marked-return" x="1470" y="170" width="170" height="170" /><text x="1470" y="318" text-anchor="middle">May 2022</text><text class="ax" x="1470" y="370" text-anchor="middle">A second report</text>
 [phone]
 timeline 0..11
 - 0 June 2021 ;; The tests stop here
@@ -695,6 +697,7 @@ Under **AICPA auditing standards** (for a financial statement audit), the audito
 Under **PCAOB standards** (and in any integrated audit of internal control), there is no three-year rotation. The auditor obtains evidence each year about the controls it relies on, although knowledge from prior audits can reduce the amount of testing needed.
 
 ```drawing
+id: FIG-AUD-00180
 # When does the auditor have to test a control again?
 text: Four years of audits after a control is tested in Year 1. Under AICPA standards, if nothing changes, the auditor checks for changes in Years 2 and 3 and tests again in Year 4. If the control changes in Year 2, it is tested in Year 2 and checked for changes in Years 3 and 4. If it covers a significant risk, it is tested every year. Under PCAOB standards, the auditor obtains evidence every year about any control it relies on.
 slide: aud/8.1/last/2
@@ -823,6 +826,7 @@ To meet the requirement to test **some controls in every audit**, the auditor st
 "Check" means that the auditor uses the evidence from an earlier audit, and asks and inspects to confirm that the control has not changed. That is three controls tested each year.
 
 ```drawing
+id: FIG-AUD-00181
 # Taking turns, or testing everything in Year 1
 text: The number of Moon Bear Grocers' seven controls tested each year under two plans. If they take turns, three are tested in each of Years 1, 2, and 3. If all seven are tested in Year 1, only control A, which addresses a significant risk, is tested in Years 2 and 3.
 slide: aud/8.2/plan/2
@@ -926,6 +930,7 @@ How much of the year a test of controls must cover depends on when the control o
 The same idea applies when a control **changes during the year**. The old and new versions are different controls, and each is tested for the time it operated. Suppose Cub Entertainment replaced a supervisor's manual approval of refunds with an automated refund limit on July 1. An auditor relying on refund controls for the whole year tests the manual approval for January through June and the automated limit, with its IT general controls, for July through December. Testing only the new control supports reliance for the second half of the year. For the first half, control risk stays at the maximum, and the substantive procedures for refunds recorded in those months are designed accordingly.
 
 ```drawing
+id: FIG-AUD-00182
 # Cub changes a control on July 1, so there are two to test
 text: Cub Entertainment's year. A supervisor approves refunds from January through June, and an automated limit applies from July 1 through December. The auditor tests each control for the months when it operated.
 slide: aud/8.1/rest/4
@@ -1018,6 +1023,7 @@ A **dual-purpose test** uses the same sample of transactions for a test of contr
 Two rules apply. The sample must be large enough for **both** objectives. And the results must be **evaluated separately**: a missing credit approval is a control deviation, while a wrong price is a monetary misstatement. One can occur without the other, and they have different consequences. If the control test reveals deviations, the auditor also reconsiders whether the planned substantive testing is still enough.
 
 ```drawing
+id: FIG-AUD-00183
 # One invoice, and two results to evaluate
 text: One of Panda's 50 invoices answers two questions. Did a supervisor approve the credit? If not, it is a control deviation. Do the amount, date, and customer agree with the documents? If not, it is a misstatement.
 slide: aud/8.1/both/2

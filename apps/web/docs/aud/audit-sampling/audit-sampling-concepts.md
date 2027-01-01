@@ -81,6 +81,7 @@ A sample can only tell the auditor about the population it was drawn from, so th
 **Does the population point in the right direction?** To test whether recorded items are real (existence or occurrence), the auditor samples from the recorded items, such as Bear Co.'s aged list of receivables, and looks for support. To test whether anything was left out (completeness), sampling the recorded items is useless, because an omitted item is not on the list. The auditor instead samples from a population that would contain the omitted items, such as receiving reports or cash disbursements made after year-end, and traces them into the records.
 
 ```drawing
+id: FIG-AUD-00224
 # Which list answers the question?
 text: To test whether recorded receivables are real, the auditor starts from the recorded list and looks for the shipping record behind each one. To test whether any payable was left out, the auditor starts from receiving reports and looks for each one in the records.
 [left 50]
@@ -127,6 +128,7 @@ To test completeness, the auditor samples from a population that would contain t
 What counts as a misstatement (or, in a test of controls, a deviation) depends on the **objective** of the procedure, so the auditor defines it before testing begins. Suppose the auditor confirms Bear Co.'s receivables to test their **existence**. A payment that a customer mailed before year-end and that Bear received a few days after is not a misstatement: the receivable still existed at year-end. A payment posted to the wrong customer's account does not change total receivables, so it is not a misstatement for this test either, although it may matter elsewhere, for example in assessing fraud risk or the allowance for credit losses. A balance billed for goods that were never shipped is a misstatement.
 
 ```drawing
+id: FIG-AUD-00225
 # Which one is a misstatement?
 text: In a test of whether Bear Co.'s receivables exist, a payment in the mail at year-end and a payment posted to the wrong customer are not misstatements. A balance billed for goods that were never shipped is one.
 buckets h=240
@@ -230,6 +232,7 @@ Statistical and nonstatistical sampling differ in how sampling risk is handled, 
 Here are four of these methods at work on the same 40 documents, with four items chosen each time.
 
 ```drawing
+id: FIG-AUD-00226
 # Four ways to pick from the same 40 documents
 text: Forty documents in a row, picked four ways. Random selection takes numbers 6, 13, 16, and 34. Systematic selection takes every tenth one after a random start at 4: numbers 4, 14, 24, and 34. Haphazard selection takes 9, 15, 27, and 38. Block selection takes the last four in a row, 37 to 40.
 slide: aud/9.1/pick/2
@@ -289,6 +292,7 @@ The government's [yearly estimate of improper Medicare payments](https://www.cms
 **Example:** The auditor of Polar Inc. selects 80 receivable balances with a random number generator and finds \$3,200 of overstatements. It projects them to the population and compares the projection with tolerable misstatement using its judgment, without computing an allowance for sampling risk. The selection was random, but the evaluation was not statistical, so the sample is nonstatistical. To make it statistical, the auditor would evaluate the results with a technique that measures sampling risk, such as PPS or classical variables sampling.
 
 ```drawing
+id: FIG-AUD-00227
 # Does the sample have both features?
 text: A sample is statistical only if its items were chosen at random and its results are evaluated with a technique that measures sampling risk. Polar Inc.'s sample was chosen at random, but its results were judged without measuring sampling risk, so it is nonstatistical.
 fork
@@ -327,6 +331,7 @@ Under AICPA auditing standards (GAAS), statistical sampling has two characterist
 **Example:** At Koala Inc., the credit manager must approve every credit sale. Of the year's 320 credit sales, 32, or 10%, were never approved, but the auditor does not know that. The auditor picks 20 sales at random, and all 20 turn out to be approved. The work is done well, and the control still looks better than it is. That is sampling risk.
 
 ```drawing
+id: FIG-AUD-00228
 # The sample missed every unapproved sale
 text: Koala Inc.'s 320 credit sales, drawn one by one. The 32 that nobody approved are marked, and the 20 that the auditor picked at random are green. None of the 20 is one of the 32.
 slide: aud/9.1/luck/3
@@ -346,6 +351,7 @@ svg h=112
 How unlucky was that? If the auditor could draw 20 sales again and again, about 11 of every 100 samples would find no missing approval at all. The other 89 would find at least one, and most of those would find one, two, or three.
 
 ```drawing
+id: FIG-AUD-00229
 # What 100 samples of 20 would find
 text: Of 100 random samples of 20 from Koala Inc.'s 320 credit sales, about 11 would find no unapproved sale, 27 would find one, 29 two, 20 three, 9 four, and 4 five or more.
 slide: aud/9.1/luck/4
@@ -388,26 +394,27 @@ Sampling risk can push the auditor in either direction, and the consequences are
 The effectiveness risks are the dangerous ones. If the auditor relies on a control that does not work, or accepts a balance that is materially wrong, the audit can end in an inappropriate opinion. The efficiency risks are costly but self-correcting: the auditor does more testing than needed, and the extra work usually reveals that the population was fine.
 
 ```drawing
+id: FIG-AUD-00230
 # Where each kind of mistake can lead
 text: When the sample looks better than the truth, the auditor relies on the control or accepts the balance, tests less, misses a misstatement, and may give the wrong opinion. When it looks worse, the auditor tests more, usually finds that the population was fine, and has only lost time.
 slide: aud/9.1/cost
-svg h=210
+svg h=232
 <text x="0" y="34" font-weight="500">The sample looks better than the truth</text>
 <trail y="110" stops="190, 590, 990, 1390" />
-<text x="190" y="176" text-anchor="middle">Rely, or accept</text><text x="590" y="176" text-anchor="middle">Test less</text><text x="990" y="176" text-anchor="middle">Miss a misstatement</text><text x="1390" y="176" text-anchor="middle">Wrong opinion</text>
-svg h=190
+<text x="190" y="198" text-anchor="middle">Rely, or accept</text><text x="590" y="198" text-anchor="middle">Test less</text><text x="990" y="198" text-anchor="middle">Miss a misstatement</text><text x="1390" y="198" text-anchor="middle">Wrong opinion</text>
+svg h=212
 <text x="0" y="34" font-weight="500">The sample looks worse than the truth</text>
 <trail y="110" stops="190, 590, 990, 1390" />
-<text x="190" y="176" text-anchor="middle">Do not rely, or reject</text><text x="590" y="176" text-anchor="middle">Test more</text><text x="990" y="176" text-anchor="middle">It was fine</text><text x="1390" y="176" text-anchor="middle">Lost time</text>
+<text x="190" y="198" text-anchor="middle">Do not rely, or reject</text><text x="590" y="198" text-anchor="middle">Test more</text><text x="990" y="198" text-anchor="middle">It was fine</text><text x="1390" y="198" text-anchor="middle">Lost time</text>
 [phone]
-svg h=250
+svg h=310
 <text x="0" y="34" font-weight="500">The sample looks better than the truth</text>
-<trail y="156" stops="190, 360, 530, 690" />
-<text x="190" y="118" text-anchor="middle">Rely, or accept</text><text x="360" y="216" text-anchor="middle">Test less</text><text x="530" y="118" text-anchor="middle">Miss a misstatement</text><text x="690" y="216" text-anchor="middle">Wrong opinion</text>
-svg h=230
+<trail y="188" stops="190, 360, 530, 690" />
+<text x="190" y="118" text-anchor="middle">Rely, or accept</text><text x="360" y="276" text-anchor="middle">Test less</text><text x="530" y="118" text-anchor="middle">Miss a misstatement</text><text x="690" y="276" text-anchor="middle">Wrong opinion</text>
+svg h=290
 <text x="0" y="34" font-weight="500">The sample looks worse than the truth</text>
-<trail y="156" stops="190, 360, 530, 690" />
-<text x="190" y="118" text-anchor="middle">Do not rely, or reject</text><text x="360" y="216" text-anchor="middle">Test more</text><text x="530" y="118" text-anchor="middle">It was fine</text><text x="690" y="216" text-anchor="middle">Lost time</text>
+<trail y="188" stops="190, 360, 530, 690" />
+<text x="190" y="118" text-anchor="middle">Do not rely, or reject</text><text x="360" y="276" text-anchor="middle">Test more</text><text x="530" y="118" text-anchor="middle">It was fine</text><text x="690" y="276" text-anchor="middle">Lost time</text>
 ```
 
 :::tip[Memory Aid]

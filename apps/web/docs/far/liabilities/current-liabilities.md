@@ -51,6 +51,7 @@ A **refundable deposit** is different, because the company expects to give the m
 On September 1, Year 1, Cub Entertainment sells 1,000 two-year passes for \$480 each, covering September 1, Year 1, through August 31, Year 3. The \$480,000 is earned at \$20,000 a month. At December 31, Year 1, Cub has earned \$80,000 for four months. Of the \$400,000 still unearned, \$240,000 covers the next 12 months and is current, and \$160,000 covers the last eight months and is noncurrent.
 
 ```drawing
+id: FIG-FAR-00141
 # After four months, Cub has earned $80,000 and owes $400,000
 text: A timeline of the 24 months of the passes, from September 1, Year 1, to August 31, Year 3. The 4 months before December 31, Year 1, are $80,000 that Cub has earned. The next 12 months are $240,000, a current liability. The last 8 months are $160,000, a noncurrent liability.
 slide: far/2.1/assets/4
@@ -116,6 +117,7 @@ Two details of the refinancing rule are tested often. First, the amount excluded
 Polar Co. owes a \$500,000 note due February 15, Year 3, and issues its Year 2 statements on March 10, Year 3. On February 1, Year 3, it issues \$400,000 of five-year notes to refinance the note and pays the remaining \$100,000 from its own cash. At December 31, Year 2, Polar reports \$400,000 of the note as noncurrent and \$100,000 as current. Had Polar instead paid the whole note from cash on February 15 and issued the five-year notes on February 20, all \$500,000 would be current.
 
 ```drawing
+id: FIG-FAR-00142
 # The order of the two steps decides it
 text: Two bars of Polar Co.'s $500,000 note at December 31, Year 2. If Polar issues $400,000 of long-term notes and then pays the old note, $400,000 is noncurrent and $100,000 is current. If it pays the whole note from cash and borrows afterward, all $500,000 is current.
 slide: far/2.1/refi/3
@@ -580,6 +582,7 @@ Dr. Wages expense[x] 42,000
 ```
 
 ```drawing
+id: FIG-FAR-00143
 # Seven of the ten working days are in the old year
 text: A calendar of the pay period, two weeks of five working days. December 23 to 27 and December 30 and 31 are in the old year, seven days in all, for $98,000 of wages. January 1, 2, and 3 are in the new year, three days, for $42,000.
 slide: far/7.1/wages
@@ -811,6 +814,7 @@ Dr. Payroll tax expense[x] 20,500
 Notice that the withholdings create liabilities but no extra expense. They are part of the \$200,000 of wages already expensed. Only the employer's own taxes (its matching share of FICA, plus FUTA and SUTA) create payroll tax expense.
 
 ```drawing
+id: FIG-FAR-00144
 # What one month of payroll costs Sloth Security
 text: Two bars. Wages expense is $200,000: $146,700 paid to the employees, and $53,300 withheld from their pay. Payroll tax expense is $20,500, the employer's own taxes.
 slide: far/7.1/payroll
@@ -954,6 +958,7 @@ A company that **self-insures** has chosen to bear its own risk instead of buyin
 Once a loss event has occurred, the ordinary [loss contingency](./contingencies.md#loss-contingencies) rules apply. Claims for events that happened before the balance sheet date are accrued when the loss is probable and reasonably estimable. That includes claims **incurred but not reported (IBNR)**, where the event has happened but no claim has been filed yet.
 
 ```drawing
+id: FIG-FAR-00145
 # Has the loss already happened?
 text: Two costs of a company that insures itself. Medical care that its employees have already had is owed at year-end, even if no claim has come in. The damage from next year's storm is not, however likely a storm is.
 slide: far/7.1/rule/2
@@ -1040,6 +1045,7 @@ Dr. Restructuring expense[x] 500,000
 Change one fact: suppose the employees must keep working until March 15 of the next year, four months after the announcement and beyond the 60-day minimum retention period, to receive the package. Grizzly then recognizes the \$500,000 ratably over those four months, \$125,000 a month, so its December 31 liability is \$187,500 for the month and a half of service already rendered.
 
 ```drawing
+id: FIG-FAR-00146
 # The cost builds up while the employees keep working
 text: A timeline. The employees are told on November 15. The minimum retention period of 60 days ends in mid-January, but they have to work until March 15, so the $500,000 is recorded over four months. On December 31, after a month and a half, the liability is $187,500. On March 15 it is $500,000.
 slide: far/7.2/told/3
@@ -1192,6 +1198,7 @@ Dr. Depreciation expense[x] 77,951
 By the end of the asset's life, accretion has grown the liability to the full \$5,000,000 estimated removal cost, and the ARC is fully depreciated. When the platform is removed, any difference between the liability and the actual settlement cost is a **gain or loss on settlement**.
 
 ```drawing
+id: FIG-FAR-00147
 # The liability grows while the added cost is used up
 text: A line chart over 20 years. Both lines start at $1,559,024. The liability grows by 6% a year, faster and faster, to $5,000,000 at the end of Year 20. The asset retirement cost falls by $77,951 a year, in a straight line, to zero.
 slide: far/7.3/years/3
@@ -1209,6 +1216,7 @@ small In thousands of dollars
 Two more rules are worth remembering. Accretion is classified as an **operating expense**, not interest expense, so it is never capitalized as interest. And when the estimate of the future cost changes, the liability and the asset retirement cost are adjusted together: an increase is discounted at the **current** credit-adjusted risk-free rate, and a decrease at the **original** rate used when the obligation was first recognized.
 
 ```drawing
+id: FIG-FAR-00148
 # Why the two rates differ
 text: Two groups. When the estimate goes up, the increase is a new layer of debt, so it is discounted at today's rate. When the estimate goes down, the decrease takes back part of the old layer, so it is discounted at the original rate.
 slide: far/7.3/change/2
@@ -1228,6 +1236,7 @@ buckets h=220
 Chevron owes the cost of closing its oil and gas wells and taking down the equipment, and one year of that liability has nearly every step in it. During 2025, it grew from about \$12.7 billion to \$15.0 billion. Assets that Chevron bought or built brought new obligations, accretion added to the old ones, and Chevron raised its estimates. In the other direction, it finished some of the work and sold some of the assets. The amounts are from its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R34.htm), rounded, and we grouped some of them:
 
 ```drawing
+id: FIG-FAR-00149
 # Chevron's asset retirement obligations in 2025
 text: A running total in billions of dollars. Chevron starts 2025 with $12.7 billion. New obligations add $1.9 billion, accretion adds $0.6 billion, and higher estimates add $1.4 billion. Work that it finished and assets that it sold take off $1.6 billion. It ends the year with $15.0 billion.
 slide: far/7.3/chevron/2

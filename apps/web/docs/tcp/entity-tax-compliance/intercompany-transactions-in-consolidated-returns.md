@@ -72,18 +72,19 @@ When one member sells inventory to another, S's profit is deferred until B sells
 > **Example:** In 2026, Panda Industries sells goods that cost \$150,000 to its subsidiary Panda Retail for \$200,000, a \$50,000 intercompany profit. By year-end, Panda Retail has resold 60% of the goods to customers. Panda Industries takes **\$30,000** (60% × \$50,000) of its profit into account in 2026 and defers the **\$20,000** on goods still in Panda Retail's inventory. When Panda Retail sells the rest in 2027, Panda Industries takes the remaining \$20,000 into account.
 
 ```drawing
+id: FIG-TCP-00058
 # The profit is taxed as the goods leave the group
 text: The goods that Panda Industries sold to its subsidiary Panda Retail, drawn as ten boxes, with a profit of $50,000. By the end of 2026, Panda Retail has resold six of the ten, so $30,000 of the profit is taxed in 2026. The other four are still in its inventory, and their $20,000 waits until they are sold.
 svg h=240
-<many name="package" count="6" across="6" x="0" y="0" size="108" step="150" green="6" />
-<many name="package" count="4" across="4" x="1090" y="0" size="108" step="150" />
+<many picture="box" count="6" across="6" x="0" y="0" size="120" step="150" green="6" />
+<many picture="box" count="4" across="4" x="1090" y="0" size="120" step="150" />
 <text x="0" y="172" font-weight="500">$30,000</text><text class="ax" x="0" y="218">Resold, so taxed in 2026</text>
 <text x="1090" y="172" font-weight="500">$20,000</text><text class="ax" x="1090" y="218">Unsold, so it waits</text>
 [phone]
 svg h=430 w=760
-<many name="package" count="6" across="6" x="0" y="0" size="92" step="122" green="6" />
+<many picture="box" count="6" across="6" x="0" y="0" size="100" step="122" green="6" />
 <text x="0" y="146" font-weight="500">$30,000</text><text class="ax" x="0" y="188">Resold, so taxed in 2026</text>
-<many name="package" count="4" across="4" x="0" y="230" size="92" step="122" />
+<many picture="box" count="4" across="4" x="0" y="230" size="100" step="122" />
 <text x="0" y="376" font-weight="500">$20,000</text><text class="ax" x="0" y="418">Unsold, so it waits</text>
 ```
 
@@ -135,20 +136,21 @@ For land and other property that is not depreciated, S's entire gain is deferred
 > The group's \$40,000 gain equals \$110,000 - \$70,000, the gain a single corporation would have had. If Panda Industries had sold the land for only \$90,000, it would report a \$10,000 loss, and Panda Retail would still take its full \$30,000 gain into account in 2027, for a group gain of \$20,000 (\$90,000 - \$70,000).
 
 ```drawing
+id: FIG-TCP-00059
 # Both gains count once the land leaves the group
 text: The land's way out of the group. Panda Retail's basis is $70,000. It sells it to Panda Industries for $100,000 in 2026, and that gain of $30,000 waits. Panda Industries sells it to an outsider for $110,000 in 2027. Its own gain is $10,000, and Panda Retail's $30,000 is now taxed too, so the group reports $40,000.
-svg h=330
-<text class="ax" x="545" y="80" text-anchor="middle">$30,000 gain waits</text><text class="ax" x="1135" y="80" text-anchor="middle">$10,000 gain</text>
-<icon name="store" x="250" y="30" size="72" /><icon name="factory" x="840" y="30" size="72" /><icon name="user" x="1430" y="30" size="72" class="green" />
-<trail y="146" stops="250, 840, 1430" />
-<text x="250" y="214" text-anchor="middle"><tspan x="250" font-weight="500">Panda Retail</tspan><tspan class="ax" x="250" dy="46">Basis of $70,000</tspan></text>
-<text x="840" y="214" text-anchor="middle"><tspan x="840" font-weight="500">Panda Industries</tspan><tspan class="ax" x="840" dy="46">Pays $100,000 in 2026</tspan></text>
-<text x="1430" y="214" text-anchor="middle"><tspan x="1430" font-weight="500">An outsider</tspan><tspan class="ax" x="1430" dy="46">Pays $110,000 in 2027</tspan><tspan x="1430" dy="46" fill="var(--green-text)">$40,000 is taxed</tspan></text>
+svg h=424
+<text class="ax" x="545" y="138" text-anchor="middle">$30,000 gain waits</text><text class="ax" x="1135" y="138" text-anchor="middle">$10,000 gain</text>
+<picture name="shop" x="250" y="160" width="160" height="160" /><picture name="factory" x="840" y="160" width="160" height="160" /><picture name="brown-portrait" x="1430" y="160" width="160" height="160" />
+<trail y="220" stops="250, 840, 1430" />
+<text x="250" y="308" text-anchor="middle"><tspan x="250" font-weight="500">Panda Retail</tspan><tspan class="ax" x="250" dy="46">Basis of $70,000</tspan></text>
+<text x="840" y="308" text-anchor="middle"><tspan x="840" font-weight="500">Panda Industries</tspan><tspan class="ax" x="840" dy="46">Pays $100,000 in 2026</tspan></text>
+<text x="1430" y="308" text-anchor="middle"><tspan x="1430" font-weight="500">An outsider</tspan><tspan class="ax" x="1430" dy="46">Pays $110,000 in 2027</tspan><tspan x="1430" dy="46" fill="var(--green-text)">$40,000 is taxed</tspan></text>
 [phone]
-cards
-- :store: Panda Retail ;; Basis of $70,000
-- :factory: Panda Industries ;; Pays $100,000 in 2026, and the $30,000 gain waits
-- :user: An outsider ;; Pays $110,000 in 2027, and __$40,000 is taxed__
+cards h=190
+- ![shop] Panda Retail ;; Basis of $70,000
+- ![factory] Panda Industries ;; Pays $100,000 in 2026, and the $30,000 gain waits
+- ![brown-portrait] An outsider ;; Pays $110,000 in 2027, and __$40,000 is taxed__
 ```
 
 An intercompany **loss** works the same way: it is deferred until B sells outside the group, then taken into account. It is not disallowed, as a loss on a sale to a related party outside a consolidated group can be (see [Related Party Transactions](../property-transactions/related-party-transactions.md#loss-disallowance-irc-267a1)).
@@ -183,6 +185,7 @@ When B buys depreciable property from S, B depreciates its higher cost. S's gain
 > If Panda Retail sells the equipment to an outsider on January 1, 2028 for \$110,000, its basis is \$100,000 (\$130,000 - 2 × \$15,000), so it reports a \$10,000 gain, and Panda Industries takes the remaining **\$40,000** (\$50,000 - 2 × \$5,000) into account. The group's total gain is \$50,000, which equals \$110,000 minus the \$60,000 basis a single corporation would have had after four years of \$10,000 depreciation.
 
 ```drawing
+id: FIG-TCP-00060
 # The gain waits for the equipment to be used or sold
 text: When Panda Industries is taxed on its $50,000 gain from the equipment. In 2026 and in 2027, it takes in $5,000, which matches Panda Retail's extra depreciation. In 2028, when Panda Retail sells the equipment to an outsider, the last $40,000 comes in.
 columns h=340 $
@@ -357,6 +360,7 @@ Kodiak Realty's \$40,000 loss on the distribution (\$110,000 - \$150,000) is an 
 Sometimes the matching rule can no longer work, because S or B is leaving the group, or because the property leaves in a way that will never produce a matching item for B. In that case, the **acceleration rule** takes S's remaining deferred item into account immediately before the event. If Panda Industries sold all of Panda Retail's stock in the depreciation example above at the end of 2027, Panda Industries would take its remaining \$40,000 of deferred gain into account on the group's 2027 return.
 
 ```drawing
+id: FIG-TCP-00061
 # When the buyer leaves, the rest of the gain comes due
 text: Panda Industries' $50,000 gain on the equipment, if it sells all of Panda Retail's stock at the end of 2027. The sale of the equipment is on January 1, 2026. It takes in $5,000 in 2026 and $5,000 in 2027. On December 31, 2027, just before Panda Retail leaves the group, the other $40,000 comes in at once.
 timeline 0..24 pad=170
@@ -409,6 +413,7 @@ The acceleration rule applies whenever the matching rule can no longer work, and
 Bear Co., a manufacturer, has owned all of the stock of **Cub Supply Inc.**, a distributor, and **Kodiak Realty Inc.**, which owns and leases commercial buildings, since 2018. The three calendar-year corporations have filed consolidated returns every year since. Bear Co. also owns 25% of **Polar Inc.**, an unrelated domestic corporation.
 
 ```mermaid
+%% FIG-TCP-00062
 flowchart TD
   B["Bear Co.<br/>common parent"] -->|"100%"| C["Cub Supply Inc."]
   B -->|"100%"| K["Kodiak Realty Inc."]
@@ -521,6 +526,7 @@ Bear Co.'s separate figure is \$700,000 of income before the charitable deductio
 Consolidation lowers 2026 taxable income by **\$255,100** and the tax by **\$53,571**. The pieces are Kodiak Realty's \$100,000 loss, used now instead of carried forward; \$130,000 of deferred intercompany gain (\$30,000 on inventory and \$100,000 on land); Bear Co.'s \$20,000 capital loss, absorbed by the group's §1231 gain; and a charitable deduction that is \$5,100 larger. Most of this is timing. The deferred gains come back in 2027, and on separate returns the NOL and capital loss would have carried forward to later years, usable only if those members had enough income of the right kind. The intercompany dividend changes nothing: separately, Bear Co. would have deducted all of it.
 
 ```drawing
+id: FIG-TCP-00063
 # Filing together takes $255,100 off the group's income
 text: From the Bear Co. group's taxable income on separate returns to its consolidated taxable income for 2026. Separately, the members would report $800,300. Kodiak Realty's loss takes off $100,000, gains that wait take off $130,000, Bear Co.'s capital loss takes off $20,000, and a larger charitable deduction takes off $5,100, which leaves $545,200.
 bridge h=420 $
@@ -619,6 +625,7 @@ A deferred intercompany gain changes basis only when it is taken into account. I
 > **Example:** At the start of 2026, Bear Co.'s basis in its Kodiak Realty stock is \$800,000. In the worked case, the group uses Kodiak's \$150,000 ordinary loss and \$50,000 §1231 gain, a net taxable loss of \$100,000. Assume no tax is allocated to Kodiak and it pays no dividends. Bear Co.'s basis falls to **\$700,000**. In 2027, Kodiak's \$60,000 loss and its \$30,000 gain on the land together reduce the basis by another \$30,000, to **\$670,000**. Cub Supply's \$100,000 land gain increases Bear Co.'s basis in Cub Supply in 2027, the year it is taken into account, not 2026. Cub Supply's \$60,000 dividend in 2026 reduces that basis.
 
 ```drawing
+id: FIG-TCP-00064
 # Kodiak Realty's losses come off Bear Co.'s basis
 text: Bear Co.'s basis in its Kodiak Realty stock. It starts 2026 at $800,000. The $100,000 loss that the group uses in 2026 lowers it to $700,000, and the $30,000 loss of 2027 lowers it to $670,000.
 bridge h=400 $

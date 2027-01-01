@@ -53,6 +53,7 @@ Under the pure cash basis, there are no receivables, payables, accruals, or defe
 Suppose this is the firm's first year, and that at year-end clients owe it \$150,000 and it owes \$40,000 of bills. GAAP would count both, so the same year has two profits, and each is right by its own rules:
 
 ```drawing
+id: FIG-AUD-00402
 # From Sloth Bear's cash-basis profit to its GAAP profit
 text: A bridge from the cash-basis profit of $180,000 to the GAAP profit of $290,000. It adds the $150,000 that clients owe and takes away the $40,000 of unpaid bills.
 slide: aud/14.4/cash/2
@@ -145,6 +146,7 @@ Going the other way, a framework written by a respected body can still be specia
 **Example:** Grizzly Inc. prepares IFRS statements for its foreign lenders, and Cub Entertainment prepares FRF for SMEs statements. Honeycomb & Hollow LLP reports on Grizzly's as general-purpose financial statements, with an opinion that refers to IFRS as issued by the IASB and no Basis of Accounting paragraph. It reports on Cub Entertainment's as special-purpose financial statements, with an opinion that refers to FRF for SMEs and a Basis of Accounting paragraph.
 
 ```drawing
+id: FIG-AUD-00403
 # Neither client uses U.S. GAAP, and only one framework is special-purpose
 text: Two clients. Grizzly Inc. uses IFRS, a general-purpose framework, so the report takes the standard general-purpose form and has no extra paragraph. Cub Entertainment uses the FRF for SMEs, a special-purpose framework of the other basis, so the report follows the special-purpose framework rules and has a Basis of Accounting paragraph.
 slide: aud/14.4/five/3
@@ -212,6 +214,7 @@ For a contractual basis, the statements also describe any significant interpreta
 A real filer shows what suitable titles look like. BP Prudhoe Bay Royalty Trust, an oil trust, passed its royalties on to investors and kept its books on a modified cash basis. In its [Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/850033/000119312525064109/d886855d10k.htm), the balance sheet is called "Statements of Assets, Liabilities and Trust Corpus," and the income statement "Statements of Cash Earnings and Distributions." No royalties came in that year, so the second one is short:
 
 ```drawing
+id: FIG-AUD-00404
 # Where an income statement would be
 text: The trust's statement for 2024, in thousands of dollars. Royalty revenues are 0, interest income is 236, and trust administrative expenses are 1,379, which leaves a cash loss of 1,143. The title says cash earnings and distributions, not income.
 slide: aud/14.4/names/2
@@ -354,6 +357,7 @@ Sometimes statements prepared on a regulatory basis are meant for general use, f
 **Example:** Grizzly Mutual Insurance prepares statutory-basis statements solely for filing with its state insurance department. The auditor's report gives an opinion on the statutory basis, includes a Basis of Accounting paragraph, and restricts use to the insurance department and the company's board and management. If Grizzly Mutual instead distributed the same statements to the public as its general-purpose statements, the auditor would give an adverse opinion on GAAP and a separate opinion on the statutory basis.
 
 ```drawing
+id: FIG-AUD-00405
 # The same statements, and two different reports
 text: Two reports on Grizzly Mutual's statutory-basis statements. If they are only for the insurance department, the report has an opinion on the statutory basis, a Basis of Accounting paragraph, and a restriction on use. If they go to the public, it has an adverse opinion on GAAP and an opinion on the statutory basis, and neither of the two paragraphs.
 slide: aud/14.4/public/4
@@ -429,6 +433,7 @@ The opinion is modified for the same reasons as in any audit under GAAS, but the
 **Example:** Honey Entertainment's tax-basis statements report depreciation under MACRS and record no deferred taxes, as the income tax basis requires, so the \$150,000 by which its depreciation exceeds the straight-line amount GAAP would use is not a misstatement, and the opinion is unmodified. If the statements had instead reported the straight-line amount while the tax return deducted MACRS depreciation, they would depart from their own framework, and a material but not pervasive departure would lead to a qualified opinion on the income tax basis.
 
 ```drawing
+id: FIG-AUD-00406
 # Honey's statements have to follow Honey's framework
 text: Two cases, both with MACRS depreciation on Honey's tax return. If the statements use MACRS too, there is no misstatement, although depreciation is $150,000 more than under GAAP, and the opinion is unmodified. If they use the straight-line amount, they depart from the tax basis, and the opinion is qualified when that is material but not pervasive.
 slide: aud/14.4/tax/4

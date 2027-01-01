@@ -20,6 +20,7 @@ This chapter explains what assertions are and how the two sets of standards grou
 **Assertions** are the representations, explicit or implicit, that management makes when it presents financial statements. A balance sheet line reading "Accounts receivable, \$4 million" asserts that the receivables exist, that all of them are included, that the entity owns them, and that they are stated at the right amount. The auditor uses assertions to decide what could go wrong and to design procedures that address each risk.
 
 ```drawing
+id: FIG-AUD-00066
 # One line on the balance sheet makes four claims
 text: Accounts receivable of $4 million makes four claims. The receivables are real, which is existence. They are all here, which is completeness. They belong to the entity, which is rights and obligations. The amount is right, which is accuracy, valuation, and allocation.
 slide: aud/1.3/who/2
@@ -406,20 +407,21 @@ Managers who want their results to look better overstate assets and revenue and 
 The direction of a test often decides which assertion it addresses. **Vouching** starts with an item in the records and examines the documents that support it, so it tests existence or occurrence: a recorded sale with no shipping document behind it may never have happened. **Tracing** starts with source documents and follows them into the records, so it tests completeness: a shipping document with no matching sale in the sales journal points to a sale that was never recorded.
 
 ```drawing
+id: FIG-AUD-00067
 # The direction of the test decides what it can find
 text: Source documents at the left, the accounting records at the right. Tracing goes from the documents to the records and tests completeness: is anything missing? Vouching goes from the records back to the documents and tests existence or occurrence: is it real?
 slide: aud/1.3/comp/3
-svg h=430
+svg h=510
 <arrow x="180" y="0" width="1320" class="green" text="Tracing tests completeness: is anything missing?" />
-<g><icon name="files" x="250" y="136" size="80" /><text x="250" y="272" text-anchor="middle" font-weight="500">Source documents</text></g>
-<g><icon name="book-text" x="1430" y="136" size="80" /><text x="1430" y="272" text-anchor="middle" font-weight="500">The records</text></g>
-<arrow x="180" y="330" width="1320" class="gray" way="back" text="Vouching tests existence or occurrence: is it real?" />
+<g><picture name="three-folders" x="250" y="296" width="180" height="180" /><text x="250" y="352" text-anchor="middle" font-weight="500">Source documents</text></g>
+<g><picture name="ledger" x="1430" y="296" width="180" height="180" /><text x="1430" y="352" text-anchor="middle" font-weight="500">The records</text></g>
+<arrow x="180" y="410" width="1320" class="gray" way="back" text="Vouching tests existence or occurrence: is it real?" />
 [phone]
-svg h=520
+svg h=560
 <arrow x="0" y="0" width="760" class="green" text="Tracing tests completeness" />
-<g><icon name="files" x="160" y="180" size="80" /><text x="160" y="316" text-anchor="middle" font-weight="500">Source documents</text></g>
-<g><icon name="book-text" x="640" y="180" size="80" /><text x="640" y="316" text-anchor="middle" font-weight="500">The records</text></g>
-<arrow x="0" y="380" width="760" class="gray" way="back" text="Vouching tests existence or occurrence" />
+<g><picture name="three-folders" x="160" y="300" width="170" height="170" /><text x="160" y="356" text-anchor="middle" font-weight="500">Source documents</text></g>
+<g><picture name="ledger" x="640" y="300" width="170" height="170" /><text x="640" y="356" text-anchor="middle" font-weight="500">The records</text></g>
+<arrow x="0" y="420" width="760" class="gray" way="back" text="Vouching tests existence or occurrence" />
 ```
 
 [Audit Evidence](../audit-evidence-and-procedures/audit-evidence.md#direction-of-testing-vouching-and-tracing) works through both directions with one company's sales.
@@ -460,6 +462,7 @@ The auditor asks which way management would want the number to go. Kodiak is clo
 Two assertions often seem to fit the same facts. For an item that is in the records, five questions in order usually settle it. Stop at the first "no":
 
 ```drawing
+id: FIG-AUD-00068
 # Five questions about an item in the records
 text: Five questions in order, each with the assertion that fails if the answer is no. Is it real? Existence or occurrence. Is it the entity's own? Rights and obligations. Is the amount right? Accuracy or valuation. Is it in the right period? Cutoff. Is it in the right account? Classification. If every answer is yes, what is left is how the statements present it.
 fork branch=560
@@ -607,6 +610,7 @@ For Sloth Security's accounts receivable at year-end, the auditor asks:
 Suppose the books show \$400,000, and each question turns up a problem. A customer that owes \$30,000 does not exist. An alarm that Sloth put in on December 18, for \$25,000, was billed only in January and is not in the balance. Honey Entertainment is real, but it is closing, and \$55,000 of what it owes will never be collected. And \$40,000 was billed for another company, Kodiak Alarms, which owns the money. The balance should be \$300,000:
 
 ```drawing
+id: FIG-AUD-00069
 # Four mistakes in one receivables balance
 text: From the $400,000 on Sloth Security's books to the $300,000 that is right. Take off $30,000 from a customer that does not exist, add $25,000 that was left out, take off $55,000 that will not be collected, and take off $40,000 that belongs to another company.
 slide: aud/1.3/val/3
@@ -638,6 +642,7 @@ Grizzly Inc. recorded \$900,000 of sales in Year 2. The auditor finds five mista
 - **Classification:** \$18,000 of interest income was recorded in sales. Take off \$18,000, and report it as interest income.
 
 ```drawing
+id: FIG-AUD-00070
 # Five mistakes in one year's sales
 text: From the $900,000 of sales on Grizzly's books to the $750,000 that is right. Take off $60,000 for a sale that never happened, add $35,000 that was left out, take off $27,000 entered by mistake, take off $80,000 that belongs to next year, and take off $18,000 that is interest income.
 bridge h=440 $

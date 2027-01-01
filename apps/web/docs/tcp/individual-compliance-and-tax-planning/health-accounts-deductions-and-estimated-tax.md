@@ -92,6 +92,7 @@ Both accounts save income tax and, when funded through payroll, FICA. The HSA's 
 :::
 
 ```drawing
+id: FIG-TCP-00007
 # Money in an HSA can escape tax three times
 text: The three tax benefits of a health savings account. Going in, contributions are deducted or left out of wages. While the money stays there, its earnings are not taxed. Coming out, it is tax-free when it pays medical bills.
 cards h=220
@@ -147,6 +148,7 @@ Contributions for a year can be made until the return's original due date, April
 > **Example:** Avery, age 40, starts self-only HDHP coverage on October 1, 2026. Counting only the months of coverage, Avery could contribute 3/12 × \$4,400 = \$1,100 for 2026. Under the last-month rule, Avery can contribute the full \$4,400 instead, as long as Avery keeps HDHP coverage, and no disqualifying coverage, through December 31, 2027. If Avery switches to a plan that is not an HDHP during 2027, Avery includes \$3,300 in 2027 income and owes a \$330 additional tax.
 
 ```drawing
+id: FIG-TCP-00008
 # Avery's full-year limit comes with a long test
 text: Avery's coverage begins on October 1, 2026. Because Avery is covered on December 1, 2026, the full $4,400 limit applies instead of $1,100. The money can go in until April 15, 2027. To keep the benefit, Avery has to stay eligible through December 31, 2027.
 timeline 10..25 pad=0
@@ -220,6 +222,7 @@ These deductions are taken after AGI, so they reduce taxable income but not AGI.
 For the tips, overtime, and senior deductions, the taxpayer's Social Security number must be on the return, and married taxpayers must file jointly. Tips and overtime remain subject to FICA; only income tax is affected. Recall the blueprint assumption as well: a question's reference to wages does not include tips or overtime unless it says so.
 
 ```drawing
+id: FIG-TCP-00009
 # Each deduction fades out at its own income
 text: Four deductions for a single filer, by modified AGI. The tips deduction of up to $25,000 starts to shrink at $150,000 and is gone at $400,000. Overtime, up to $12,500, starts at $150,000 and is gone at $275,000. Car loan interest, up to $10,000, starts at $100,000 and is gone at $150,000. The senior deduction of $6,000 starts at $75,000 and is gone at $175,000.
 svg h=470
@@ -392,6 +395,7 @@ Each installment is 25% of the required annual payment, due April 15, June 15, S
 Two tools help clients with uneven income. Withholding is treated as paid evenly through the year no matter when it was withheld, so increasing withholding in December can cure underpaid earlier installments. And the **annualized income installment method** lets a taxpayer whose income arrives late in the year (for example, a large gain in November) base each installment on the income actually earned through that quarter.
 
 ```drawing
+id: FIG-TCP-00010
 # Last year's tax can be the smaller target
 text: The two ways for Morgan to avoid the 2027 penalty. Paying 90% of the 2027 tax takes $54,000. Paying 110% of the 2026 tax takes $44,000, and $30,000 of that comes from withholding. The other $14,000 is four payments of $3,500.
 stack max=54000 90% of the 2027 tax
@@ -502,6 +506,7 @@ The blueprint asks you to pick the property that minimizes the current year's ta
 > Taylor should give Stock A. If Taylor also wants out of Stock B, Taylor should sell it rather than donate it. The 0.5% floor reduces the deduction by the same amount under every option, so it does not change the choice.
 
 ```drawing
+id: FIG-TCP-00011
 # Give the stock with the gain, sell the one with the loss
 text: Taylor's two blocks of stock, each worth $50,000. Stock A has a basis of $10,000, and if Taylor gives it, the $40,000 gain is never taxed. Stock B has a basis of $60,000, and if Taylor gives it, the $10,000 loss is gone.
 stack max=60000 Stock A, worth $50,000
@@ -564,6 +569,7 @@ The surprise is that a client who sells to a charity at cost, expecting no gain,
 > **Example:** Taylor sells land held for 6 years, with a \$40,000 basis and a \$100,000 FMV, to a public charity for \$40,000. The gift part is \$60,000, deductible as long-term capital gain property. The basis allocated to the sale is \$40,000 × \$40,000 ÷ \$100,000 = \$16,000, so Taylor recognizes \$24,000 of long-term capital gain, even though the price equals the land's full basis.
 
 ```drawing
+id: FIG-TCP-00012
 # A sale at cost can still have a gain
 text: Taylor's sale of property worth $100,000 to a charity for its $40,000 basis. Only $16,000 of the basis belongs to the part that was sold, so $24,000 of the price is taxable gain. The other $60,000 of value is the gift.
 stack max=100000 The charity pays $40,000 for $100,000 of value

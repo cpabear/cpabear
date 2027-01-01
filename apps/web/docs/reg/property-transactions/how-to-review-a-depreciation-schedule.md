@@ -81,6 +81,7 @@ Work every message the same way: find the asset and amount, trace them to the so
 A schedule can also add up perfectly and still be wrong, because of what somebody put into it. In March 2002, the SEC [sued six former officers of Waste Management](https://www.sec.gov/newsroom/press-releases/2002-44-waste-management-founder-five-other-former-top-officers-sued-massive-fraud) over its financial statements for 1992 to 1997. Among other things, the SEC said that they had "avoided depreciation expenses on their garbage trucks by both assigning unsupported and inflated salvage values and extending their useful lives." The company had already corrected its profits in 1998, by about \$1.7 billion, for this and other items. A tax schedule is not open to those two changes, because MACRS sets the years and ignores salvage value. The rest of what goes into it still comes from a person.
 
 ```drawing
+id: FIG-REG-00122
 # What the law sets, and what people enter
 text: Two lists. The law sets the recovery period for each class, and there is no salvage value. Somebody enters the dates, the classes, the business-use percentages, and the elections.
 slide: reg/7.6/hook/4
@@ -143,6 +144,7 @@ The Supreme Court said so in 1943, in [Virginian Hotel Corp. v. Helvering](https
 > **Example:** Panda Industries placed a \$60,000 machine in service in 2024 and depreciated it correctly that year, but left it off its 2025 return. Only one return is wrong, so Panda can amend its 2025 return to claim the missing depreciation. If the machine had been missing from both its 2024 and 2025 returns, Panda would instead file Form 3115 with its 2026 return and deduct the depreciation allowable for both years as a negative §481(a) adjustment in 2026.
 
 ```drawing
+id: FIG-REG-00123
 # How many returns have the mistake?
 text: Panda's machine in two cases. If only the 2025 return left it out, Panda amends the 2025 return. If the 2024 and 2025 returns both left it out, Panda files Form 3115 with its 2026 return.
 slide: reg/7.6/older
@@ -202,6 +204,7 @@ An error can run the other way. An asset in too short a class is written off too
 > 5. **Depreciation for 2026:** \$40,000 × 8.55% = \$3,420, not the \$6,996 that the 7-year table gives
 
 ```drawing
+id: FIG-REG-00124
 # Too much comes back over four years
 text: Polar's positive adjustment of $9,712 is added to its income in four equal parts of $2,428, for 2026, 2027, 2028, and 2029.
 slide: reg/7.7/other/2
@@ -421,6 +424,7 @@ No rule settles a message until a document has settled the fact. Take the date f
 6. **"The tank's cost is more than its invoice."** The tank's invoice is for \$27,500. The file also has a \$1,300 freight bill and \$2,200 from the plumber who installed it. Freight and installation are part of an asset's cost, so **\$31,000** is right. Change nothing, and write a note that names the three papers.
 
 ```drawing
+id: FIG-REG-00125
 # A trade-in is a sale and a purchase
 text: The two halves of the trade-in on September 9, 2026. The sale: the old press goes for $18,000, less its adjusted basis of $14,994, for an ordinary gain of $3,006 on Form 4797. The purchase: the new press costs $70,000, which is $52,000 in cash and $18,000 in value, and all of it gets bonus depreciation on Form 4562.
 slide: reg/7.7/trade/3
@@ -528,6 +532,7 @@ A wrong class on three returns in a row takes Form 3115 and two corrections. Thi
 | **Total, line 22** | **\$433,641** | **\$137,440** | |
 
 ```drawing
+id: FIG-REG-00126
 # From the draft to the corrected total
 text: The draft's depreciation of $433,641, less $160,000 for the bottling line, less $115,122 for the extension, less $36,096 for the pickup truck, plus $15,502 for the two presses together, less $485 for the refrigerated truck, is $137,440.
 slide: reg/7.7/sum
@@ -821,6 +826,7 @@ An asset sold, scrapped, or retired during the year still gets depreciation for 
 An asset keeps the convention it was placed in service under. Equipment that went in under the mid-quarter convention uses the mid-quarter rule in the year it is sold, whatever convention that year's additions use. A schedule that still shows a full year's depreciation for an asset sold during the year, as in [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md#exercise-kodiak-coffee-inc), overstates the deduction. If the gain on the sale is figured from the schedule's adjusted basis, the gain is overstated by the same amount, because the extra depreciation lowers basis.
 
 ```drawing
+id: FIG-REG-00127
 # Under mid-quarter, a later sale keeps more of the year
 text: Four bars, one for a sale in each quarter, across the four quarters of the year. Each is green from January 1 to the middle of the quarter of the sale. A sale in the first quarter keeps 12.5% of the year's depreciation, one in the second quarter 37.5%, one in the third 62.5%, and one in the last 87.5%.
 svg w=1800 h=624

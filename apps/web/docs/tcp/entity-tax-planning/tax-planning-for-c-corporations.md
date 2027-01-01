@@ -91,6 +91,7 @@ A C corporation's capital losses offset only capital gains and expire after a 3-
 > **Example:** Bear Co. has a \$150,000 capital loss from 2022 that can be carried forward through 2027. In 2026 it holds stock with \$200,000 of unrealized gain. If it sells enough stock in 2026 or 2027 to recognize \$150,000 of gain, the carryforward offsets the whole gain and saves **\$31,500** (21% × \$150,000). If it waits until 2028, the carryforward expires unused.
 
 ```drawing
+id: FIG-TCP-00107
 # The 2022 loss has to meet a gain by 2027
 text: Bear Co.'s $150,000 capital loss from 2022 on a line from 2019 to 2028. The loss goes back 3 years first, to 2019 through 2021, and then forward 5 years, to 2023 through 2027. A gain of $150,000 in 2026 or 2027 saves $31,500 of tax. In 2028, whatever is left has expired.
 timeline 2019..2029 pad=0
@@ -225,6 +226,7 @@ A corporation that does business in several states divides its income among them
 > Under a single sales factor, where Cub's employees work does not matter, only where its customers are. Under a three-factor formula, moving payroll or property out of State A lowers its share.
 
 ```drawing
+id: FIG-TCP-00108
 # Moving the payroll helps only if the formula counts it
 text: Cub Entertainment's State A tax before and after it moves $300,000 of payroll to State B. When State A looks at sales alone, the tax is $60,000 both times. When State A weighs sales, payroll, and property equally, the tax falls from $100,000 to $80,000.
 columns h=380 $
@@ -523,6 +525,7 @@ A **large corporation** (taxable income of \$1 million or more in any of the 3 p
 > | **Total** | **\$480,000** | |
 
 ```drawing
+id: FIG-TCP-00109
 # In June, Grizzly makes up what April fell short
 text: Grizzly Inc.'s four installments. In April, it pays $75,000, a quarter of last year's tax, which is all that the safe harbor asks for then. In June, it pays the regular $120,000 and the $45,000 that April fell short, $165,000 in all. In September and December, it pays $120,000 each.
 columns h=400 $ stacked
@@ -602,6 +605,7 @@ A corporation may elect other periods instead (2, 4, 7, and 10 months, or 3, 5, 
 > The method keeps cash in the business early in the year, when the income has not yet been earned.
 
 ```drawing
+id: FIG-TCP-00110
 # Panda pays as the income comes in
 text: A running total of Panda Industries' four installments under the annualized method. It pays $21,000 in April and $21,000 in June, when little has been earned, then $52,500 in September and $73,500 in December, for $168,000 in all.
 bridge h=400 $
@@ -763,6 +767,7 @@ A distribution of appreciated property is taxed twice: the corporation recognize
 A corporation recognizes **no loss** when it distributes property worth less than its basis, and the shareholder takes an FMV basis, so the loss disappears. The better plan is to sell the property to an unrelated buyer, deduct the loss, and distribute the cash.
 
 ```drawing
+id: FIG-TCP-00111
 # Polar's land is taxed twice on its way to Dana
 text: Polar Inc. hands its sole shareholder, Dana, land worth $300,000 with a basis of $180,000. Polar pays $25,200 of tax on its $120,000 gain. Dana pays $71,400 on a $300,000 dividend. The distribution costs $96,600.
 svg h=430
@@ -812,6 +817,7 @@ Ownership is measured after the **constructive ownership** rules of §318, which
 > **Example:** Alex owns 60 of Bear Co.'s 100 shares, and an unrelated investor owns the other 40. Bear Co. redeems 30 of Alex's shares. Afterward Alex owns 30 of 70 shares, or 42.9%. That is less than 50%, and less than 80% of his former 60% (48%), so the redemption is substantially disproportionate and Alex has a capital gain or loss. If the other 40 shares belonged to Alex's daughter, Alex would be treated as owning all 70 remaining shares, and the redemption would be a dividend to the extent of Bear Co.'s E&P.
 
 ```drawing
+id: FIG-TCP-00112
 # Who owns the other shares decides Alex's tax
 text: Alex's share of Bear Co. before and after it buys back 30 shares. Before, Alex owns 60%. Afterward, if an unrelated investor owns the other shares, Alex owns 42.9%, below the 48% limit, so the payment is a sale. If Alex's daughter owns them, Alex counts as owning 100%, and the payment is a dividend.
 stack max=100 Before the buyback

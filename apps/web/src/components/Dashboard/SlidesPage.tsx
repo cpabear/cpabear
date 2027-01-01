@@ -1,9 +1,9 @@
-import React, { useEffect, useLayoutEffect, useRef } from "react";
+import React, { useRef } from "react";
 import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import useIsBrowser from "@docusaurus/useIsBrowser";
-import { useHistory, useLocation } from "@docusaurus/router";
-import { ChevronLeft, ChevronRight, CirclePlay } from "lucide-react";
+import { useLocation } from "@docusaurus/router";
+import { CirclePlay } from "lucide-react";
 import { withCodes } from "@site/src/components/SectionCode";
 import {
   slideId,
@@ -13,15 +13,18 @@ import {
   type VideoStatus,
 } from "@cpabear/core/account/videos";
 import { EXAM_SECTIONS } from "@cpabear/core/sections";
+import CopyId from "./CopyId";
+import Pages from "./Pages";
 import Shell from "./Shell";
 import { Message, plural, styles, useDialog } from "./shared";
 import { Bone, rowsOf, Skeleton } from "./Skeletons";
 import { slidesUrl } from "./slideAddress";
-import SlideId from "./SlideId";
 import { filesOf, pictureOf, useSlides } from "./slides";
 import SlideView, { type SlideOnPage } from "./SlideView";
+import { useKeptPlace } from "./keptPlace";
 import { sectionIn, sectionUrl, shownIn, useVideoList, VideoTabBones, VideoTabs } from "./videoLists";
 import { Status, videoUrl } from "./VideoReview";
+import pageLinks from "./pages.module.css";
 import video from "./videos.module.css";
 
 // /admin/videos/slides: the slides of a section's videos, as wide as the
@@ -89,10 +92,6 @@ function Slides(): React.JSX.Element {
   );
 }
 
-/** How far down each page the admin was, by its address, for coming back to it
- *  from a video. */
-const places = new Map<string, number>();
-
 function Page({
   videos,
   opened,
@@ -107,31 +106,12 @@ function Page({
   count: string;
   pager: (label: string) => React.JSX.Element | null;
 }): React.JSX.Element {
-  const { search } = useLocation();
-  const { action } = useHistory();
   const slides = useSlides(videos.map(filesOf));
   const ready = videos.every((v) => slides[filesOf(v)]);
   const view = useDialog<number>();
   const target = useRef<HTMLElement>(null);
 
-  // Each page starts at its top, or at the video asked for, which has its place
-  // once the slides above it are there. Going back to a page returns to the
-  // same place on it.
-  const settled = useRef(false);
-  useLayoutEffect(() => {
-    if (!settled.current && action === "PUSH" && !opened) window.scrollTo(0, 0);
-    if (!ready || settled.current) return;
-    settled.current = true;
-    const before = action === "POP" ? places.get(search) : undefined;
-    if (before !== undefined) window.scrollTo(0, before);
-    else target.current?.scrollIntoView();
-  }, [ready]);
-  useEffect(() => {
-    if (!ready) return undefined;
-    const keep = () => places.set(search, window.scrollY);
-    window.addEventListener("scroll", keep, { passive: true });
-    return () => window.removeEventListener("scroll", keep);
-  }, [ready, search]);
+  useKeptPlace(ready, target);
 
   const all: SlideOnPage[] = videos.flatMap((v) =>
     (slides[filesOf(v)] ?? []).map((slide, at, own) => ({ video: v, slide, at, count: own.length })),
@@ -189,7 +169,7 @@ function Page({
         );
       })}
       {videos.length === 0 ? <p className={styles.empty}>No videos here.</p> : null}
-      <div className={video.pagesFoot}>{pager("Pages, at the bottom")}</div>
+      <div className={pageLinks.foot}>{pager("Pages, at the bottom")}</div>
       {view.item !== null && all[view.item] ? (
         <SlideView
           slides={all}
@@ -219,7 +199,7 @@ function SlideFoot({
   return (
     <div className={video.wideFoot}>
       <span className={clsx(styles.count, video.time)}>{start}</span>
-      <SlideId id={slideId(v, slide)} />
+      <CopyId id={slideId(v, slide)} of="slide" />
       <Link
         to={videoUrl(v.id, show, slide.start)}
         className={clsx(styles.textButton, styles.textButtonLink, "cpab-tap")}
@@ -230,82 +210,6 @@ function SlideFoot({
         Watch
       </Link>
     </div>
-  );
-}
-
-/** The pages to give links to: the first, the last, and those around this one,
- *  always as many, so that the links stay where they are. A 0 is a gap. */
-function pageLinks(page: number, pages: number): number[] {
-  if (pages <= 7) return rowsOf(pages).map((n) => n + 1);
-  const from = Math.min(Math.max(page - 1, 3), pages - 4);
-  if (page <= 4) return [1, 2, 3, 4, 5, 0, pages];
-  if (page >= pages - 3) return [1, 0, ...rowsOf(5).map((n) => pages - 4 + n)];
-  return [1, 0, from, from + 1, from + 2, 0, pages];
-}
-
-function Pages({
-  page,
-  pages,
-  label,
-  url,
-}: {
-  /** From 1. */
-  page: number;
-  pages: number;
-  label: string;
-  url: (page: number) => string;
-}): React.JSX.Element | null {
-  if (pages <= 1) return null;
-  const step = (to: number, children: React.ReactNode) =>
-    to >= 1 && to <= pages ? (
-      <Link to={url(to)} className={clsx(styles.textButton, "cpab-tap")}>
-        {children}
-      </Link>
-    ) : (
-      <span className={clsx(styles.textButton, video.pageOff)} aria-hidden>
-        {children}
-      </span>
-    );
-  return (
-    <nav className={video.pages} aria-label={label}>
-      {step(
-        page - 1,
-        <>
-          <ChevronLeft size={15} aria-hidden />
-          Previous
-        </>,
-      )}
-      <span className={video.pageOf}>
-        Page {page} of {pages}
-      </span>
-      <ol className={clsx(styles.list, video.pageLinks)}>
-        {pageLinks(page, pages).map((n, i) => (
-          <li key={n || `gap ${i}`}>
-            {n ? (
-              <Link
-                to={url(n)}
-                className={clsx(styles.textButton, video.page)}
-                aria-label={`Page ${n}`}
-                aria-current={n === page ? "page" : undefined}
-              >
-                {n}
-              </Link>
-            ) : (
-              <span className={video.page} aria-hidden>
-                ...
-              </span>
-            )}
-          </li>
-        ))}
-      </ol>
-      {step(
-        page + 1,
-        <>
-          Next
-          <ChevronRight size={15} aria-hidden />
-        </>,
-      )}
-    </nav>
   );
 }
 

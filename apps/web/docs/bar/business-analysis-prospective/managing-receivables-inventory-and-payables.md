@@ -162,6 +162,7 @@ Banks add other terms that raise the effective rate. Each is handled the same wa
 The line costs 6.67% against 9.57% for factoring, a difference of about \$117,500 a year on \$4,050,000. Factoring could still be the better choice for a company that cannot get a bank line, or that values handing off credit risk and collections, but on cost alone Panda should use the line.
 
 ```drawing
+id: FIG-BAR-00081
 # Counting what factoring saves makes it far cheaper
 text: The yearly cost of $4,050,000 for Panda Industries. The bank line costs 6.67%. Factoring costs 9.57% once the savings on credit work and bad debts are counted, and would look like 23.52% without them.
 columns h=380 %
@@ -344,6 +345,7 @@ At the EOQ, ordering cost equals holding cost. The total cost curve is flat near
 When a supplier offers a discount for larger orders, the EOQ is no longer the whole answer, because the price now depends on the order size. Compare the price savings with the change in ordering and holding costs. Suppose Panda's tent supplier offers 1% off orders of 4,000 tents or more. The discount saves \$10,000 a year (1% × \$25 × 40,000). The table shows that ordering 4,000 at a time raises ordering and holding costs from \$10,000 to \$12,500, an increase of \$2,500, so the larger orders leave Panda \$7,500 a year ahead. (The lower price also trims the holding cost slightly, because part of it is a percentage of the tent's cost; ignoring that, as here, understates the gain a little.)
 
 ```drawing
+id: FIG-BAR-00082
 # Cost is lowest where the two lines cross
 text: Panda Industries' yearly cost for its tents, by order size. The cost of ordering falls as orders get larger, and the cost of holding rises. They cross at 2,000 tents, $5,000 each, where the total is lowest at $10,000. At 1,000 or 4,000 tents the total is $12,500.
 chart h=520 x=0..4 y=0..15000:5000 $ xt="0 0, 1 1, 2 2, 3 3, 4 4"
@@ -458,6 +460,7 @@ Panda sells tents on 250 days a year, 160 a day, and the supplier takes 5 days t
 With no safety stock, Panda runs 200 short 20% of the time and 400 short 10% of the time, an expected 80 units per order (0.2 × 200 + 0.1 × 400). The best choice is 200 units, for a reorder point of 1,000. Going to 400 would cost \$1,000 more a year to hold and save only \$800 of rush shipping. The rule is marginal: add safety stock until the holding cost of the next block exceeds the stockout cost it saves. If a stockout meant a lost sale rather than a \$2 rush charge, the cost of running short would be several times higher and the full 400 units would pay.
 
 ```drawing
+id: FIG-BAR-00083
 # A safety stock of 200 tents costs the least
 text: Panda Industries' yearly cost at three levels of safety stock. With none, running short costs $3,200. With 200 tents, running short costs $800 and holding them $1,000, for $1,800 in all. With 400 tents, holding them costs $2,000.
 stack max=3200 No safety stock: $3,200
@@ -724,6 +727,7 @@ $$
 Panda buys \$7,300,000 a year, \$20,000 a day, from its main tent supplier on these terms and now pays on day 30. Taking the discount would save \$146,000 a year (2% × \$7,300,000). To pay on day 10, Panda must pay each day's \$19,600 net amount 20 days sooner, which keeps about \$392,000 more drawn on its bank line (20 × \$19,600). At the line's 6.67% effective rate, that costs \$26,133, so taking the discount adds \$119,867 a year. The rule gives the same answer more quickly: \$146,000 ÷ \$392,000 is the 37.24% cost of skipping the discount, far above the 6.67% cost of borrowing. **Borrow to take the discount whenever the borrowing rate is below the cost of skipping it.**
 
 ```drawing
+id: FIG-BAR-00084
 # Skipping the discount buys 20 days for $2
 text: An invoice of $100 on terms of 2/10, net 30. Panda Industries can pay $98 on day 10 or $100 on day 30. The $2 buys only 20 more days, which is a rate of 37.24% a year. Its bank line costs 6.67%.
 timeline 0..30
@@ -952,6 +956,7 @@ The JIT cost is the higher prices (\$127,750), added ordering (\$60,000), and ad
 **Recommendation.** Adopt JIT to fund the stove line, since it is the cheapest source and a permanent one. Arrange the term loan as a fallback in case JIT is delayed or suppliers prove unreliable, and keep the bank line for seasonal needs, as the matching strategy intends. Reject stretching and factoring. The cash discount can be judged on its own merits as a credit policy, where it adds a modest \$15,000 a year.
 
 ```drawing
+id: FIG-BAR-00085
 # Only the bank line lowers the current ratio
 text: Panda Industries' current ratio after each way to fund the stoves. It is 2.00 now. Drawing on the bank line lowers it to 1.73. Cutting inventory with JIT leaves it at 2.00. The term loan raises it to 2.33.
 columns h=380

@@ -88,6 +88,7 @@ In Part III the building shows a gross sales price of \$800,000, cost plus expen
 | | **Total** | **\$393,551** | **\$51,051** | **\$362,500** | **(\$20,000)** |
 
 ```drawing
+id: FIG-TCP-00144
 # Nearly half of Logan's gain is taxed at up to 25%
 text: Logan's net long-term capital gain of $342,500 has two layers. $162,500 of it is taxed at up to 25%, and $180,000 is taxed at 0%, 15%, or 20%.
 stack max=342500 Net long-term capital gain: $342,500
@@ -114,6 +115,7 @@ stack max=342500 Net long-term capital gain: $342,500
 The recapture on line 14 is the truck's \$31,051 plus the skid steer's \$45,000. Logan's \$342,500 net long-term capital gain is \$162,500 taxed at up to 25% and \$180,000 taxed at 0%, 15%, or 20%; the \$20,000 capital loss is long-term, so it offsets the lower-rate gain first, not the 25% gain. Recognized gain rose by \$401,051 in all: \$340,000 on the building and land (\$310,000 from the mortgage payoff and \$30,000 from allowable depreciation), \$31,051 from the trade-in, and \$30,000 of recapture pulled into 2026 from the installment years.
 
 ```drawing
+id: FIG-TCP-00145
 # The mortgage payoff hid most of Logan's gain
 text: What the draft left out of Logan's recognized gain, $401,051 in all. The mortgage payoff hid $310,000, the depreciation that was allowable but never deducted $30,000, the truck trade-in $31,051, and the skid steer's recapture that was spread over later years $30,000.
 bridge h=460 $
@@ -229,6 +231,7 @@ Basis includes the expense of sale, as Form 4797 does. Line 8 is a \$550,000 net
 | | **Total** | **\$988,000** | **\$540,000** | **\$448,000** |
 
 ```drawing
+id: FIG-TCP-00146
 # More than half of Panda's gain is ordinary
 text: Panda's gain before and after the review. The draft shows $550,000, all of it Section 1231 gain. The corrected schedule shows $988,000, of which $540,000 is ordinary income and $448,000 is Section 1231 gain.
 stack max=988000 The draft: $550,000
@@ -255,6 +258,7 @@ stack max=988000 The corrected schedule: $988,000
 The recapture on line 14 is the router's \$330,000, the §291 amount of \$72,000, and the forklift's \$28,000. Panda's gains in taxable income rise from \$50,000 to \$540,000, an increase of \$490,000, or \$102,900 of tax at 21%. Only \$438,000 of that is new gain: \$340,000 on the router, \$28,000 on the forklift, and \$70,000 from the land loss that can no longer offset the building's gain. The other \$52,000 comes from character. A corporation pays one rate on all its income, but only capital gains, including a net §1231 gain, can absorb a capital loss carryover. The net §1231 gain fell from \$550,000 to \$448,000, so \$52,000 of the carryover goes unused and carries to 2027 (it expires after 2029).
 
 ```drawing
+id: FIG-TCP-00147
 # The router adds the most to Panda's gain
 text: Panda's gains in taxable income, from the draft to the corrected return. The draft has $50,000. The router adds $340,000, the forklift $28,000, and the land loss that is disallowed $70,000. The capital loss carryover that can no longer be used adds $52,000. The total is $540,000.
 bridge h=460 $
@@ -328,6 +332,7 @@ Simulations plant a familiar set of errors: a sales price copied from cash to se
 :::
 
 ```drawing
+id: FIG-TCP-00148
 # A message means check, not change
 text: Two messages with two different answers. Logan's sales price was entered as $640,000, which was only the cash he received, so the reviewer corrects it to $1,000,000. Panda's price of $1,200,000 includes a $500,000 mortgage that the buyer assumed. It is right as reported, so the reviewer leaves it and writes a note.
 cards h=240

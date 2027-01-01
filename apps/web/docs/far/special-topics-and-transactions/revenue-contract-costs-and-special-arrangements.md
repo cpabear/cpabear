@@ -135,6 +135,7 @@ When a repurchase agreement is a **financing arrangement**, the entity keeps the
 The two prices show what the customer is paying for. Say that Grizzly Inc. sells 50 bikes to a dealer for \$50,000 and has to buy them all back in a year:
 
 ```drawing
+id: FIG-FAR-00230
 # The price of the buyback decides what the deal is
 text: Two bars. If Grizzly buys the bikes back for $40,000, the dealer has paid $10,000 to use them for a year, so the deal is a lease. If Grizzly buys them back for $55,000, it has borrowed $50,000 and pays $5,000 of interest, so the deal is a financing arrangement.
 slide: far/10.10/buyback/2
@@ -318,6 +319,7 @@ Dr. Contract liability[l]       5,000
 ```
 
 ```drawing
+id: FIG-FAR-00231
 # Half the expected redemptions unlocks half the breakage
 text: Two bars for $10,000 of gift cards with 10% expected breakage. When customers redeem $4,500, half of the $9,000 expected to be used, Cub recognizes $500 of breakage in the same entry, leaving $5,000 as a contract liability.
 stack max=10000 Expected over the cards' life
@@ -325,8 +327,8 @@ stack max=10000 Expected over the cards' life
 - green 1000 $1,000 ;; Expected breakage
 stack max=10000 After $4,500 is redeemed (half of $9,000)
 - gray 4500 $4,500 ;; Redeemed
-- green 500 $500 ;; Breakage recognized
 - (hatch) 5000 $5,000 ;; Contract liability left
+- green 500 $500 ;; Breakage recognized
 ```
 
 <RealExample logos="starbucks" title="Gift cards that nobody will use">
@@ -380,6 +382,7 @@ Two license rules frequently appear on the exam:
 Bear Co. licenses its logo to a clothing maker for five years for \$100,000 upfront plus a 5% royalty on sales of clothing that bears the logo. The logo is symbolic, so the \$100,000 is recognized at \$20,000 a year. In Year 1 the maker sells \$400,000 of logo clothing, so Bear also recognizes \$20,000 of royalties, for \$40,000 of license revenue. Had Bear instead licensed functional software for \$100,000, it would have recognized the whole fee when the license began.
 
 ```drawing
+id: FIG-FAR-00232
 # The same $100,000 fee, at two speeds
 text: Two bars of a $100,000 license fee. For functional software, all $100,000 is revenue when the license begins. For the logo, which is symbolic, $20,000 is revenue in each of the five years.
 slide: far/10.11/licenses/2

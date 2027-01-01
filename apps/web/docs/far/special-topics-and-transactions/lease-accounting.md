@@ -22,6 +22,7 @@ A **lease** is a contract that conveys the right to control the use of an identi
 The asset must also be **identified**, either named in the contract or implicitly specified when it is made available. A supplier's right to swap in a different asset during the period of use means there is no identified asset if the right is **substantive**: the supplier has the practical ability to substitute and would benefit economically from doing so. A portion of a larger asset's capacity, such as 20% of a power plant's output, is an identified asset only if it is physically distinct or is substantially all of the asset's capacity.
 
 ```drawing
+id: FIG-FAR-00233
 # Three questions decide whether a contract holds a lease
 text: Three questions, in order. Is the asset identified, with no substantive right for the supplier to swap it? Does the customer get substantially all of its economic benefits? Does the customer direct how and for what purpose it is used? If the answer to any of them is no, there is no lease. With three yes answers, it is a lease.
 slide: far/11.1/lease/3
@@ -151,6 +152,7 @@ Four items deserve a closer look, because the exam tests them by name.
 **Residual value guarantees.** In a residual value guarantee, the lessee promises the lessor that the asset will be worth at least a stated amount at the end of the lease and agrees to make up any shortfall. The lessee includes only the amount it **expects to owe**, not the full guaranteed amount. Grizzly Inc. guarantees that a leased truck will be worth \$10,000 at the end of the lease and expects it to be worth \$7,000. Grizzly includes the expected \$3,000 shortfall in its lease payments. (For the 90% classification test, by contrast, the full guaranteed amount is used.)
 
 ```drawing
+id: FIG-FAR-00234
 # One $10,000 guarantee counts as two different amounts
 text: Two bars of the $10,000 guarantee. In the lease payments, only the $3,000 that Grizzly expects to owe is counted, because it expects the truck to be worth the other $7,000. In the 90% test, the whole $10,000 is counted.
 slide: far/11.2/guar/2
@@ -224,6 +226,7 @@ The **ROU asset** starts at the amount of the lease liability, adjusted for thre
 The first adjustment matters whenever payments are due at the **start** of each period. Kodiak Partners leases a machine for 3 years at \$10,000 per year, paid each January 1, and its discount rate is 10%. The first payment is made at commencement, so the lease liability is the PV of the two remaining payments, \$17,355 (\$10,000 × 1.73554). The ROU asset is \$27,355: the \$17,355 liability plus the \$10,000 paid at commencement, which equals the PV of all three payments as an annuity due.
 
 ```drawing
+id: FIG-FAR-00235
 # The first payment is in the asset, but not in the liability
 text: A timeline and a bar. Kodiak pays $10,000 at the start of each of three years. The first payment is made at commencement, and the other two are still to come. The ROU asset of $27,355 is the $10,000 paid at commencement and the $17,355 lease liability, the present value of the other two.
 slide: far/11.2/due/3
@@ -346,6 +349,7 @@ At the end of Year 1, both the lease liability and the ROU asset are \$83,163 (\
 Each later year works the same way. The interest shrinks as the liability is paid down, the ROU asset amortization grows by the same amount, and lease expense never moves:
 
 ```drawing
+id: FIG-FAR-00236
 # The two parts change, and the expense stays at $24,000
 text: Stacked columns of Polar's lease expense, $24,000 in each of five years. Interest on the liability is $6,066 in Year 1, then $4,990, $3,849, $2,640, and $1,358. ROU asset amortization is the rest: $17,934 in Year 1, then $19,010, $20,151, $21,360, and $22,642.
 slide: far/11.3/plug/3
@@ -417,6 +421,7 @@ Dr. Lease liability[l]         15,959
 The debit to `Lease liability` (\$15,959) is the Year 1 cash payment minus Year 1 interest (\$20,000 - \$4,041), and the credit to `Right-of-use asset` (\$25,959) is straight-line lease cost minus interest (\$30,000 - \$4,041). (If a year's cash payment were smaller than interest, `Lease liability` would be credited instead, increasing the liability.)
 
 ```drawing
+id: FIG-FAR-00237
 # Accrued rent keeps the asset $10,000 below the liability
 text: A line chart of Grizzly's lease liability and ROU asset. Both start at $80,812. At the end of Year 1, the liability is $64,853 and the asset $54,853. At the end of Year 2, they are $38,096 and $28,096. Both are zero at the end of Year 3, when the last and largest payment has been made.
 slide: far/11.3/rise/4
@@ -623,6 +628,7 @@ Year 1 interest is \$126,371 × 6% = \$7,582, so the liability at December 31, Y
 Grizzly's machine shows the difference in timing. As a finance lease, it costs \$23,404 in Year 1 and less in each year after that. Had the same lease been an operating lease, it would have cost \$22,000 every year. Over four years, either one costs \$88,000, the total of the payments:
 
 ```drawing
+id: FIG-FAR-00238
 # The finance lease costs more early and less later
 text: A line chart of the yearly expense of Grizzly's machine. As a finance lease, it is $23,404 in Year 1, $22,499 in Year 2, $21,548 in Year 3, and $20,549 in Year 4. As an operating lease, it would be $22,000 in every year. Both add up to $88,000.
 slide: far/11.4/chart
@@ -801,6 +807,7 @@ Landlords often pay part of the cost of a tenant's build-out through a **tenant 
 Bear Co. signs a 10-year operating lease of office space, with a lease liability of \$400,000. At commencement the landlord pays Bear \$50,000 toward improvements Bear will make and own, and Bear spends \$150,000 on improvements with a 15-year useful life. Bear records leasehold improvements of \$150,000, amortized over the 10-year lease term at \$15,000 a year, and an ROU asset of \$400,000 - \$50,000 = \$350,000.
 
 ```drawing
+id: FIG-FAR-00239
 # The landlord's $50,000 comes off the lease, not the improvements
 text: Two assets. The improvements are recorded at their full cost of $150,000 and amortized over 10 years. The ROU asset is the $400,000 liability less the $50,000 allowance, or $350,000.
 slide: far/11.6/allowance/2

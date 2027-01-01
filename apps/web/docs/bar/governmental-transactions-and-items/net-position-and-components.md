@@ -147,6 +147,7 @@ $$
 The \$3,500,000 of debt that was left out goes to restricted net position, where it offsets the \$3,500,000 of restricted cash. The net effect of the unspent proceeds on restricted net position is zero.
 
 ```drawing
+id: FIG-BAR-00220
 # What the city still owes comes off its capital assets
 text: Bear City's net investment in capital assets, in thousands of dollars. Capital assets, net of depreciation, are 32,000. The bonds and their premium take off 22,400. The debt behind the unspent proceeds is left out, which adds back 3,500, and the deferred loss on refunding adds 600. The result is 13,700.
 bridge h=380 max=34000
@@ -340,6 +341,7 @@ The restricted component is not simply the total of the restricted assets. Under
 Deferred inflows matter most when restricted cash arrives early. Suppose Bear City receives a \$900,000 state grant in June, Year 2, restricted to library programs and usable only in Year 3. The grantor's purpose restriction makes the cash a restricted asset, but the time requirement is not yet met, so the city reports a \$900,000 deferred inflow of resources rather than revenue. The two offset, and the grant adds nothing to restricted net position, or to total net position, at the end of Year 2. In Year 3 the deferred inflow becomes revenue, and restricted net position rises by \$900,000 until the city spends the money on library programs.
 
 ```drawing
+id: FIG-BAR-00221
 # An early grant adds nothing until its year
 text: Bear City's $900,000 library grant, received in June, Year 2, for use only in Year 3. Through the end of Year 2, a deferred inflow of $900,000 offsets the restricted cash, so restricted net position does not change. In Year 3 the grant becomes revenue, and restricted net position rises by $900,000.
 timeline 0..6 pad=20
@@ -616,6 +618,7 @@ Cr. Gain on Sale of Land[g] 150,000
 Total net position rises by the \$150,000 gain. Had the land sold for \$250,000, unrestricted net position would have risen by \$250,000 and total net position would have fallen by the \$50,000 loss, while net investment in capital assets would still fall by the full \$300,000. For a depreciable asset, the amount that leaves net investment in capital assets is its cost less accumulated depreciation.
 
 ```drawing
+id: FIG-BAR-00222
 # The land's amount moves, and the gain adds to it
 text: Grizzly County sells land carried at $300,000 for $450,000 in cash. Before the sale, $300,000 of its net position is in net investment in capital assets. After it, $450,000 is in unrestricted net position: the $300,000 that moved and the $150,000 gain.
 stack max=450000 Before, in net investment in capital assets
@@ -744,6 +747,7 @@ $$
 The deficit in unrestricted net position comes mainly from the \$21,000,000 net pension liability, a common result under GASB 68. Compute the components in this order (total, then NICA, then restricted, then unrestricted as the residual) and they will always sum to the total.
 
 ```drawing
+id: FIG-BAR-00223
 # The deficit cancels most of the other two
 text: The components of Bear City's net position at December 31, 20X4. Net investment in capital assets of $19,650,000 and restricted net position of $3,000,000 come to $22,650,000. The unrestricted deficit of $18,700,000, which comes mainly from the net pension liability, takes back all but $3,950,000, the total net position.
 stack max=22650000 The two positive components

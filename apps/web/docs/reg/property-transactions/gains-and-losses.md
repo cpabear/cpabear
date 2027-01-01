@@ -144,6 +144,7 @@ The debt must also be beyond hope. The lender does not have to sue if a court ju
 > **Example:** Thea lent a friend \$9,000 under a signed note with interest, and in 2025 the friend goes bankrupt. If nothing will be paid on the note, Thea has a \$9,000 short-term capital loss for 2025. If creditors are still expected to get a third of what they are owed, she deducts nothing for 2025. She waits for the last payment, and if it brings her total to \$3,000, she deducts the other \$6,000 for the year when no more can come.
 
 ```drawing
+id: FIG-REG-00098
 # Does Thea's bad loan count?
 text: Two questions, in order. Did both sides expect the loan to be paid back? If not, it was a gift. Is all of it gone? If not, there is no deduction yet. If both answers are yes, as with Thea's signed note and bankrupt friend, it is a short-term capital loss.
 slide: reg/6.7/loan/3
@@ -360,6 +361,7 @@ Because long-term gains are taxed at different rates, an individual cannot simpl
 > The \$50,000 short-term loss first offsets the entire \$40,000 collectibles gain, which would otherwise be taxed at up to 28%. The remaining \$10,000 offsets the long-term gain, leaving \$25,000 - \$10,000 = \$15,000. The taxpayer reports a **net long-term capital gain of \$15,000**, taxed at the 0%, 15%, or 20% rate.
 
 ```drawing
+id: FIG-REG-00099
 # The loss cancels the gain with the highest rate first
 text: A bar of $65,000 of long-term gains. The $50,000 short-term loss cancels all $40,000 of the gain on the guitars, which would be taxed at up to 28%, and then $10,000 of the gain on the funds. The last $15,000 of the gain on the funds is taxed at 0%, 15%, or 20%.
 slide: reg/6.6/rates/3
@@ -449,6 +451,7 @@ The rule is that the \$3,000 deduction comes out of the **net short-term capital
 > **Example:** Avery has a net short-term capital loss of \$2,000 and a net long-term capital loss of \$7,000, a net capital loss of \$9,000. The \$3,000 deduction uses all \$2,000 of the short-term loss and \$1,000 of the long-term loss. Avery carries forward a \$6,000 long-term capital loss and no short-term loss.
 
 ```drawing
+id: FIG-REG-00100
 # The $3,000 uses up the short-term loss first
 text: Two bars. All $2,000 of Avery's net short-term loss is deducted. Of the $7,000 net long-term loss, $1,000 is deducted, and $6,000 is carried forward and stays long-term.
 slide: reg/6.6/second/2
@@ -569,6 +572,7 @@ When stock or a bond held as a capital asset becomes **wholly worthless**, nothi
 > **Example:** Nina paid \$10,000 for Grizzly Inc. bonds on September 1, 2025. In May 2026, Grizzly is liquidated and the bonds become worthless. They are treated as sold on December 31, 2026, so Nina has a \$10,000 long-term capital loss.
 
 ```drawing
+id: FIG-REG-00101
 # December 31 ends the holding period, not the day the company failed
 text: A timeline. Nina buys the bonds on September 1, 2025. Grizzly is liquidated in May 2026, about 8 months later. The bonds count as sold for $0 on December 31, 2026, 16 months after she bought them, so the loss is long-term.
 slide: reg/6.6/nosale/4
@@ -740,6 +744,7 @@ Thea is single and earns \$90,000 every year. Her investments do this:
 - **Carried to 2027:** **\$2,000 long-term.**
 
 ```drawing
+id: FIG-REG-00102
 # What the 2026 gain and deduction use up
 text: Three bars. Thea's $5,000 gain on Panda Industries cancels all $4,000 of the short-term loss that she carried in, and the other $1,000 crosses over to the long-term loss. Of the $6,000 long-term loss, that gain cancels $1,000, $3,000 is deducted, and $2,000 is carried to 2027.
 slide: reg/6.7/two/2
@@ -766,6 +771,7 @@ stack max=6000 Long-term loss carried in: $6,000
 Adding up the years is a quick check that no loss was dropped or used twice. Thea's capital losses are \$9,000 + \$7,000 + \$10,000 = \$26,000. Her gains used \$12,000 of them and three deductions used \$9,000, so \$5,000 is left.
 
 ```drawing
+id: FIG-REG-00103
 # Do the three years add up?
 text: A running total. Thea's capital losses over three years are $26,000. Her gains canceled $12,000 of them, and three deductions of $3,000 used $9,000. The $5,000 that is left is the loss that she carries to 2028.
 slide: reg/6.7/check
@@ -825,6 +831,7 @@ An individual who sells a **principal residence** may exclude up to **\$250,000*
 A tenant who lives in a house for 2 years, then buys it, moves out, and sells it 2 years later passes both tests, even though the years of use came before the years of ownership.
 
 ```drawing
+id: FIG-REG-00104
 # The two years can be different years
 text: A timeline of the 5 years before the sale. The seller lives in the house as a tenant for 2 of them, from the end of year 1 to the end of year 3, then buys it, moves out, and owns it for the last 2.
 slide: reg/6.8/tests/4
@@ -898,6 +905,7 @@ Time after the owner moves out does not count if it falls within the 5 years bef
 > **Example:** Hana and Theo, who file jointly, bought a beach house on January 1, 2019, and used it as a vacation home through 2022. They moved in on January 1, 2023, and sold it on December 31, 2026, at a \$400,000 gain. Four of their 8 years of ownership were nonqualified use, so 4/8 × \$400,000 = \$200,000 of the gain is taxed. They exclude the other \$200,000.
 
 ```drawing
+id: FIG-REG-00105
 # The years before it was their home are taxed
 text: A timeline of the 8 years that Hana and Theo owned the house. For the first 4, from January 2019, it was a vacation home. From January 2023 until the sale in December 2026, it was their home. So 4 of 8 years, or half of the gain, is taxed.
 slide: reg/6.8/before/2
@@ -964,6 +972,7 @@ The rule looks across all of the taxpayer's accounts and also applies when the t
 > - Her holding period for the new shares includes the time she held the old ones.
 
 ```drawing
+id: FIG-REG-00106
 # The window is 30 days on each side
 text: A timeline from October 11 to December 10. Sarah sells on November 10 and buys on November 25, inside the 30 days before and after the sale.
 slide: reg/6.4/window/3
@@ -1012,30 +1021,31 @@ A loss on a sale or exchange between **related parties** (**Section 267**) is di
 - Other related-party relationships, such as a trust's grantor and its fiduciary
 
 ```drawing
+id: FIG-REG-00107
 # Up, down, and to the side, but no farther
 text: A family tree around the seller. In green, the seller's related parties: parents and grandparents, brothers and sisters, a spouse, and children and grandchildren. In gray, the relatives who do not count: aunts and uncles, nieces and nephews, and in-laws.
 slide: reg/6.9/family/2
-svg h=460
-<path d="M960 104V205M960 285V390M600 285V390M1010 245H1240M1335 245H1570M600 205V155H960M355 60H915" fill="none" stroke="var(--line)" stroke-width="4" />
-<g><icon name="user" x="960" y="217" size="56" /><text x="916" y="259" text-anchor="end" font-weight="500">The seller</text></g>
-<g><icon name="users" x="960" y="32" size="56" class="green" /><text x="1020" y="74">Parents, grandparents</text></g>
-<g><icon name="users" x="960" y="402" size="56" class="green" /><text x="1020" y="444">Children, grandchildren</text></g>
-<g><icon name="user" x="600" y="217" size="56" class="green" /><text x="560" y="259" text-anchor="end">Brothers, sisters</text></g>
-<g><icon name="user" x="1288" y="217" size="56" class="green" /><text x="1288" y="325" text-anchor="middle">Spouse</text></g>
-<g><icon name="user" x="1620" y="217" size="56" class="gray" /><text class="ax" x="1620" y="325" text-anchor="middle">In-laws</text></g>
-<g><icon name="user" x="310" y="32" size="56" class="gray" /><text class="ax" x="270" y="74" text-anchor="end">Aunts, uncles</text></g>
-<g><icon name="user" x="600" y="402" size="56" class="gray" /><text class="ax" x="560" y="444" text-anchor="end">Nieces, nephews</text></g>
-small Green: a related party. Gray: not one
+svg h=580
+<path d="M960 120V232M960 352V462M600 352V462M1024 292H1226M1352 292H1554M600 232V172H960M380 62H890" fill="none" stroke="var(--line)" stroke-width="4" />
+<picture name="brown-portrait" x="960" y="350" width="116" height="116" /><text x="884" y="304" text-anchor="end" font-weight="500">The seller</text>
+<picture name="elder-bears" x="960" y="122" width="120" height="120" /><text x="1040" y="74">Parents, grandparents</text>
+<picture name="bear-cubs" x="960" y="578" width="130" height="130" /><text x="1040" y="534">Children, grandchildren</text>
+<picture name="brown-clerk" x="600" y="350" width="116" height="116" /><text x="526" y="304" text-anchor="end">Brothers, sisters</text>
+<picture name="polar-portrait" x="1288" y="350" width="116" height="116" /><text x="1288" y="400" text-anchor="middle">Spouse</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="polar-clerk" x="1620" y="350" width="116" height="116" /></g><text class="ax" x="1620" y="400" text-anchor="middle">In-laws</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-admin" x="310" y="118" width="116" height="116" /></g><text class="ax" x="240" y="74" text-anchor="end">Aunts, uncles</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="bear-cubs" x="600" y="578" width="116" height="116" /></g><text class="ax" x="526" y="534" text-anchor="end">Nieces, nephews</text>
+small Full color: a related party. Gray: not one
 [phone]
-svg w=820 h=615
-<path d="M480 100V228M480 310V445M140 408V445M522 270H695M140 226V165H480" fill="none" stroke="var(--line)" stroke-width="4" />
-<g><icon name="users" x="480" y="28" size="56" class="green" /><text x="524" y="56">Parents,</text><text x="524" y="100">grandparents</text></g>
-<g><icon name="user" x="480" y="242" size="56" /><text x="436" y="284" text-anchor="end" font-weight="500">The seller</text></g>
-<g><icon name="user" x="140" y="242" size="56" class="green" /><text x="0" y="345" class="clear">Brothers,</text><text x="0" y="389" class="clear">sisters</text></g>
-<g><icon name="user" x="740" y="242" size="56" class="green" /><text x="740" y="345" text-anchor="middle">Spouse</text></g>
-<g><icon name="users" x="480" y="457" size="56" class="green" /><text x="524" y="485">Children,</text><text x="524" y="529">grandchildren</text></g>
-<g><icon name="user" x="140" y="457" size="56" class="gray" /><text class="ax" x="0" y="560">Nieces,</text><text x="0" y="604">nephews</text></g>
-small Green: a related party. Gray: not one. Aunts, uncles, cousins, and in-laws are not, either
+svg w=820 h=720
+<path d="M480 124V262M480 376V504M140 462V504M548 318H672M140 260V192H480" fill="none" stroke="var(--line)" stroke-width="4" />
+<picture name="elder-bears" x="480" y="122" width="120" height="120" /><text x="552" y="56">Parents,</text><text x="552" y="100">grandparents</text>
+<picture name="brown-portrait" x="480" y="374" width="112" height="112" /><text x="410" y="330" text-anchor="end" font-weight="500">The seller</text>
+<picture name="brown-clerk" x="140" y="374" width="112" height="112" /><text x="0" y="414">Brothers,</text><text x="0" y="456">sisters</text>
+<picture name="polar-portrait" x="740" y="374" width="112" height="112" /><text x="740" y="414" text-anchor="middle">Spouse</text>
+<picture name="bear-cubs" x="480" y="622" width="120" height="120" /><text x="552" y="556">Children,</text><text x="552" y="600">grandchildren</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="bear-cubs" x="140" y="622" width="112" height="112" /></g><text class="ax" x="0" y="668">Nieces,</text><text class="ax" x="0" y="710">nephews</text>
+small Full color: a related party. Gray: not one. Aunts, uncles, cousins, and in-laws are not, either
 ```
 
 :::info[Real-world example: McWilliams v. Commissioner]
@@ -1054,6 +1064,7 @@ The buyer takes a cost basis. If the buyer later sells to an unrelated party at 
 > - If she sells for \$65,000 instead, her \$5,000 gain is offset by \$5,000 of the disallowed loss, so she reports **no gain**. The other \$15,000 is lost permanently.
 
 ```drawing
+id: FIG-REG-00108
 # Priya's result depends on two numbers
 text: A line of prices in three zones. Below $60,000, what Priya paid, she has a loss of her own. Between $60,000 and $80,000, her father's basis, she has no gain or loss, as at $65,000. Above $80,000, she has a gain: at $90,000, a gain of $10,000.
 slide: reg/6.9/prices/4

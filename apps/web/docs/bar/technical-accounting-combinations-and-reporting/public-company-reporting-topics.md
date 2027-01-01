@@ -93,6 +93,7 @@ Two details trip people up. The comparative balance sheet is the last annual one
 For example, Bear Co., whose fiscal year ends December 31, files its Form 10-Q for the quarter ended September 30, Year 2. It presents balance sheets at September 30, Year 2, and December 31, Year 1; income statements for the three months and the nine months ended September 30, Year 2 and Year 1; and statements of cash flows for the nine months ended September 30, Year 2 and Year 1.
 
 ```drawing
+id: FIG-BAR-00162
 # Only income gets a three-month column
 text: What Bear Co.'s Form 10-Q for September 30, Year 2, covers in Year 2. The balance sheet is at two dates, December 31, Year 1, and September 30, Year 2. The income statement covers all nine months and the last three. The statement of cash flows covers the nine months only.
 svg h=510
@@ -151,6 +152,7 @@ Two recent changes are worth knowing. Item 106, adopted in 2023, added annual cy
 Some SEC rules you may read about are not in force, and proposals are not tested. The climate disclosure rules adopted in March 2024 (Regulation S-K Subpart 1500 and Regulation S-X Article 14) were stayed during litigation and never took effect; the SEC stopped defending them in 2025 and proposed rescinding them in May 2026. Also in May 2026, the SEC proposed letting companies file semiannual reports on a new Form 10-S instead of quarterly 10-Qs, and simplifying filer status categories. As of late 2026 none of these proposals has been adopted, so learn the current rules.
 
 ```drawing
+id: FIG-BAR-00163
 # One rule for the numbers, one for the words
 text: Regulation S-X governs the financial statements and their notes. Regulation S-K governs what surrounds them, such as the description of the business, the risk factors, and management's discussion and analysis.
 cards
@@ -304,6 +306,7 @@ The taxonomy also fixes certain attributes of each element. Its **data type** sa
 For example, Polar's inventory at December 31, Year 2, is tagged with an instant context dated December 31, Year 2, and its Year 2 revenues with a duration context running from January 1 to December 31, Year 2.
 
 ```drawing
+id: FIG-BAR-00164
 # Inventory has a date, and revenue has a span
 text: Two facts that Polar Inc. tags for Year 2, along a line from January 1 to December 31. Its revenues are a duration that runs over the whole year. Its inventory is an instant, on December 31 alone.
 timeline 0..12
@@ -412,6 +415,7 @@ An operating segment is a **reportable segment**, and must be reported separatel
 Then a second check applies: the **external** revenue of the reportable segments must total at least **75% of consolidated revenue**. If it does not, the company adds more operating segments as reportable, even ones that fail every 10% test, until the 75% level is reached. Intersegment sales count in the 10% revenue test but not in this one. Operating segments that are not reportable are combined and shown as **"all other."** As a practical matter, once a company has more than about 10 reportable segments, it should consider whether the information has become too detailed.
 
 ```mermaid
+%% FIG-BAR-00165
 flowchart TD
     A["Identify operating segments<br/>using the management approach"] --> B{"Revenue at least 10%<br/>of combined segment<br/>revenue?"}
     B -- Yes --> F["Reportable segment"]
@@ -500,6 +504,7 @@ Segments A through D are reportable, and E goes in "all other." The 75% check is
 The most common mistake on this test is to compare each segment with 10% of **net** profit. The comparison base is the larger of total profits or total losses, each taken separately.
 
 ```drawing
+id: FIG-BAR-00166
 # The larger total sets the test, not the net
 text: The profits and losses of Bear Co.'s five segments, added up apart. Segments A, B, and C earned $120,000, $60,000, and $20,000, for $200,000. Segments D and E lost $150,000 and $10,000, for $160,000. The larger total is $200,000, so a segment needs a profit or a loss of at least 10% of it, $20,000.
 stack max=200000 Profits: $200,000, so the test is $20,000
@@ -776,6 +781,7 @@ For example, Bear Co.'s reportable segments earned \$900,000 of segment profit, 
 | **Consolidated income before income taxes** | **\$600,000** |
 
 ```drawing
+id: FIG-BAR-00167
 # The segments leave out costs that Bear still has
 text: Bear Co.'s segments earned $960,000 in all, $900,000 in the reportable segments and $60,000 in the others. Of that, $250,000 goes to corporate expenses, $80,000 to interest, and $30,000 is profit on sales between segments. That leaves $600,000 of income before taxes.
 stack max=960000 Profit of all the segments: $960,000

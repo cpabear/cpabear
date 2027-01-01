@@ -76,6 +76,7 @@ Life insurance proceeds on an **employee** are excluded in full only if the empl
 Four rows of the table are easier to remember as two pairs. The interest that a city bond pays is not taxed, so the interest on a loan that paid for the bond is not deducted. Life insurance that pays the corporation follows the same logic: the proceeds are normally not taxed, so the premiums are not deducted.
 
 ```drawing
+id: FIG-REG-00201
 # What is not taxed is not deducted either
 text: Two pairs. For city bonds, the interest earned is not taxed, and the interest on the loan that bought them is not deducted. For life insurance that pays the corporation, the proceeds are normally not taxed, and the premiums are not deducted.
 slide: reg/11.1/perm/4
@@ -153,6 +154,7 @@ A **nonqualified stock option** (NQSO) gives the corporation a deduction in the 
 Suppose that the \$40,000 is all of the book expense that the nonqualified options will ever have, and that employees exercise them in 2028, when the spread is \$55,000. The return then deducts \$55,000. The first \$40,000 of it reverses the earlier add-back, and the other \$15,000 is a deduction that the books never record.
 
 ```drawing
+id: FIG-REG-00202
 # Only part of the deduction evens out
 text: A bar in two parts. Polar deducts $55,000 when the nonqualified options are exercised. Of that, $40,000 was already an expense on the books, and $15,000 never is.
 slide: reg/11.1/both/3
@@ -216,6 +218,7 @@ The first \$60,000 of the deduction reverses the three add-backs. The books neve
 - **A share is worth \$20 or less until the options expire.** Nobody exercises them, so there is no deduction, and none of the \$60,000 turns around.
 
 ```drawing
+id: FIG-REG-00203
 # The share price decides the deduction
 text: Three columns. The books expense $60,000 for Ada's options, fixed in 2026. If a share is worth $32 when she exercises, the return deducts $120,000. If a share is worth $23, it deducts $30,000.
 slide: reg/11.2/price
@@ -285,6 +288,7 @@ A **temporary difference** arises when an item is recognized in **different year
 Two questions tell the two kinds apart. When the return counts only part of an item, ask them about each part: the half of a business meal that is deducted makes no difference, and the other half is permanent.
 
 ```drawing
+id: FIG-REG-00204
 # Two questions sort any amount
 text: Two questions, in order. Will both the books and the return count this amount, sooner or later? If not, the difference is permanent. Will they count it in different years? If not, there is no difference. If both answers are yes, the difference is temporary.
 slide: reg/11.1/ask
@@ -320,6 +324,7 @@ Starting in 2026, a corporation may deduct charitable contributions only to the 
 When tax depreciation runs **ahead** of book depreciation, taxable income is lower now and will be higher later, so the corporation records a deferred tax liability.
 
 ```drawing
+id: FIG-REG-00205
 # Panda's gap closes at the end of 2035
 text: Two lines over ten years. The return deducts all $100,000 in 2026. The books deduct $10,000 a year. The gap is $90,000 at the end of 2026, gets smaller each year, and closes at the end of 2035.
 slide: reg/11.1/closes/2
@@ -349,6 +354,7 @@ For a company that keeps buying equipment, the deferred tax can grow large. At t
 For example, in December 2027, Polar Co. receives \$30,000 for services that it will perform evenly over 2028, 2029, and 2030. Its books count \$10,000 a year. Its return counts all \$30,000 in 2027, or, under the deferral method, all \$30,000 in 2028.
 
 ```drawing
+id: FIG-REG-00206
 # The return can wait one year at most
 text: A timeline from 2027 to 2030 for $30,000 received in December 2027. The books count $10,000 in each of 2028, 2029, and 2030. The return counts all $30,000 in 2027, or, under the deferral method, all $30,000 in 2028.
 slide: reg/11.1/early/2
@@ -440,6 +446,7 @@ From the purchase to the sale, the books and the return count the same total, so
 Schedule M-1 starts from net income, so this adjustment is only for changes in value that go **through net income**. An available-for-sale debt security is carried at fair value too, but its unrealized gains and losses go to other comprehensive income (apart from credit losses). They never enter net income while the security is held, so there is nothing to take out.
 
 ```drawing
+id: FIG-REG-00207
 # The gap closes at the sale
 text: Two lines for the gain counted so far. The books count $30,000 at the end of 2026, a loss of $10,000 in all at the end of 2027, and a gain of $15,000 in all at the sale in 2028. The return counts nothing until the sale, and then the same $15,000.
 slide: reg/11.2/fair/2
@@ -488,6 +495,7 @@ The dividends then qualify for the dividends-received deduction, a permanent dif
 > **Example:** Bear Co. owns 30% of Polar Inc., a domestic corporation. Polar earns \$200,000 in 2026 and pays \$50,000 of dividends. Bear's books include \$60,000 of equity income (30% × \$200,000), and the \$15,000 of dividends Bear receives reduces its investment account. On Schedule M-1, Bear subtracts \$60,000 and adds \$15,000. It then deducts 65% × \$15,000 = \$9,750 as a dividends-received deduction.
 
 ```drawing
+id: FIG-REG-00208
 # The same 30%, taken from two amounts
 text: Two bars on one scale. Polar earns $200,000, and Bear's 30%, or $60,000, is income on its books. Polar pays $50,000 of dividends, and Bear's 30%, or $15,000, is income on its return.
 stack max=200000 Books: 30% of the $200,000 that Polar earns
@@ -749,6 +757,7 @@ Start with net income per books and add federal income tax expense (\$70,000), t
 On the form itself, the federal income tax has a line of its own, and Polar's other two additions go together on line 5. The interest and the extra depreciation go on lines 7 and 8.
 
 ```drawing
+id: FIG-REG-00209
 # Where Polar's amounts go on Schedule M-1
 text: Polar's Schedule M-1 for 2026. Line 1, net income per books, $400,000. Line 2, federal income tax, $100,000. Line 5, premiums and fines, $13,000. Line 6, the total so far, $513,000. Line 7, tax-exempt interest, $15,000. Line 8, extra tax depreciation, $25,000. Line 9, lines 7 and 8, $40,000. Line 10, line 6 less line 9, $473,000.
 slide: reg/11.3/less/4
@@ -825,6 +834,7 @@ Column (a) + Column (b) + Column (c) = Column (d).
 Expenses are entered in Part III as positive amounts, so a difference that makes the tax deduction **smaller** than the book expense is a negative amount in column (b) or (c). A nondeductible fine, for example, appears in column (a) and again, as a negative amount, in column (c), leaving \$0 in column (d). One line can even use both adjustment columns at once: if Kodiak Inc. records \$90,000 of book stock-option expense (\$50,000 nonqualified options not yet exercised and \$40,000 incentive stock options), Part III reports \$90,000 in column (a), (\$50,000) in column (b) as temporary, (\$40,000) in column (c) as permanent, and \$0 in column (d).
 
 ```drawing
+id: FIG-REG-00210
 # One Part III line can split across both columns
 text: Kodiak Inc.'s $90,000 book stock-option expense splits into $50,000 temporary in column (b) for unexercised nonqualified options and $40,000 permanent in column (c) for incentive stock options, leaving $0 in column (d).
 slide: reg/11.11/both
@@ -905,6 +915,7 @@ When you review an adjusted trial balance, certain accounts should prompt you to
 > **Example:** Salmon Entertainment's allowance for doubtful accounts was \$40,000 at the start of the year and \$50,000 at year end, and it wrote off \$12,000 of specific accounts during the year. Book bad debt expense is \$50,000 - \$40,000 + \$12,000 = \$22,000. The tax deduction is only the \$12,000 written off. Salmon adds back \$10,000 on Schedule M-1, a **temporary** difference that reverses when the remaining accounts are written off.
 
 ```drawing
+id: FIG-REG-00211
 # The return takes only what was written off
 text: A T account of Salmon's allowance. It starts at $40,000, goes up by $22,000 of expense, goes down by $12,000 written off, and ends at $50,000. The books deduct the $22,000, the return deducts the $12,000, and Salmon adds back the $10,000 between them.
 slide: reg/11.9/bad
@@ -1021,6 +1032,7 @@ For deferred revenue, the balance alone does not give the answer. Ask **when the
 For the older plans, the return counted \$6,000 in 2025, as the books did, and all of the other \$18,000 in 2026. The newer plans have not waited a year yet, so they make no difference until 2027.
 
 ```drawing
+id: FIG-REG-00212
 # The plans from 2025: in 2026, the year is up
 text: The $24,000 of service plans sold in July 2025, by the year that each side counts them. On the books: $6,000 in 2025, $12,000 in 2026, and $6,000 in 2027. On the return: $6,000 in 2025, and all of the other $18,000 in 2026.
 slide: reg/11.4/early/2
@@ -1077,6 +1089,7 @@ An expense account can hold costs that the return treats in different ways. Its 
 - **Insurance.** Fire insurance is an ordinary business expense, even though it pays Sun Bear after a fire. For **life** insurance, ask who gets the money. If it is the corporation, the premiums are not deductible.
 
 ```drawing
+id: FIG-REG-00213
 # Three kinds of cost in one account
 text: Sun Bear's meals and entertainment account holds three kinds of cost. Dinners with customers, $8,000: half is deducted, $4,000. Hockey tickets, $5,000: nothing is deducted. A holiday party for all employees, $5,000: all of it is deducted.
 slide: reg/11.4/meals
@@ -1206,6 +1219,7 @@ Two checks catch many of the mistakes in a list like this:
 2. **Test the tax on the books.** Temporary differences move tax from one year to another, but they do not change the total of current and deferred tax expense. So when the 21% rate has not changed and there are no credits, special deductions, valuation allowance, or other tax adjustments, that expense is 21% of the income before tax plus the permanent differences: 21% × (\$189,000 + \$11,000) = \$42,000, which is Sun Bear's. If the two did not match, a permanent difference might be missing from the list. A missing temporary difference would not show here.
 
 ```drawing
+id: FIG-REG-00214
 # The first check: add it up a second way
 text: Four columns. Income before tax is $189,000. The permanent differences, without the federal income tax, add $11,000. The temporary differences take away $24,000. Taxable income is $176,000.
 slide: reg/11.4/list/3

@@ -8,6 +8,7 @@ import {
   useMermaidConfig,
 } from "@docusaurus/theme-mermaid/client";
 import { loadMermaid } from "@docusaurus/theme-mermaid/lib/client/loadMermaid.js";
+import { diagramId } from "@site/plugins/figure-ids";
 import { Maximize2, RotateCcw, X, ZoomIn, ZoomOut } from "lucide-react";
 import styles from "./styles.module.css";
 
@@ -110,7 +111,8 @@ function MermaidDiagram({ value }: Props): React.JSX.Element | null {
 // an overlay, where it can be zoomed and scrolled. The control (and clicking
 // the diagram) is offered only when the diagram is drawn smaller than its
 // natural size to fit the column; a diagram already shown in full needs no
-// enlarged view.
+// enlarged view. Its ID, the comment on its first line (plugins/figure-ids.ts),
+// is its anchor.
 export default function Mermaid(props: Props): React.JSX.Element {
   const figureRef = useRef<HTMLDivElement>(null);
   const expandButtonRef = useRef<HTMLButtonElement>(null);
@@ -152,7 +154,7 @@ export default function Mermaid(props: Props): React.JSX.Element {
   }, []);
 
   return (
-    <div className={styles.figure} ref={figureRef}>
+    <div id={diagramId(props.value) ?? undefined} className={styles.figure} ref={figureRef}>
       <div
         className={scaledDown ? styles.zoomable : undefined}
         onClick={scaledDown ? open : undefined}

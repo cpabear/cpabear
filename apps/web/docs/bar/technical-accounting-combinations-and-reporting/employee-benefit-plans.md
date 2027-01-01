@@ -62,6 +62,7 @@ Items 3 and 4 may be presented as separate statements, combined with the net ass
 A defined contribution plan has no benefit obligation to report, because the benefit is simply whatever is in each participant's account.
 
 ```drawing
+id: FIG-BAR-00168
 # A promised benefit has to be reported too
 text: Two kinds of plan. A defined contribution plan presents two statements, about what it has and how that changed. A defined benefit plan presents the same two, and also the value of the benefits it has promised and what changed that value.
 cards
@@ -418,6 +419,7 @@ Net assets available for benefits, end of year | $17,850,000
 The ending balance agrees with the statement of net assets: \$16,800,000 + \$4,060,000 - \$3,010,000 = \$17,850,000.
 
 ```drawing
+id: FIG-BAR-00169
 # The plan took in $1,050,000 more than it paid out
 text: Two bars. The plan took in $4,060,000: $2,380,000 of investment income and $1,680,000 of contributions. It paid out $3,010,000: $2,850,000 of benefits and $160,000 of expenses. Net assets grew by the difference, $1,050,000.
 stack max=4060000 In: $4,060,000
@@ -485,6 +487,7 @@ Actuarial present value of accumulated plan benefits | $16,500,000
 Comparing the two amounts at the same date shows the plan's funded status: net assets of \$17,850,000 exceed accumulated plan benefits of \$16,500,000, so the plan is **overfunded** by \$1,350,000. If the obligation were larger, the plan would be underfunded.
 
 ```drawing
+id: FIG-BAR-00170
 # The plan has more than it has promised
 text: On December 31, Year 2, the plan has net assets of $17,850,000. It has promised benefits with a present value of $16,500,000, so it is overfunded by $1,350,000.
 stack max=17850000 Net assets: $17,850,000
@@ -545,6 +548,7 @@ Actuarial present value of accumulated plan benefits, end of year | $16,500,000
 ```
 
 ```drawing
+id: FIG-BAR-00171
 # In one year, the plan went from short to ahead
 text: Two lines over Year 2. Net assets rise from $16,800,000 to $17,850,000. The value of the benefits promised falls from $17,300,000 to $16,500,000. The plan starts the year short and ends it ahead.
 chart h=380 x=0..100 y=16..18:1 $ left=110 right=110 xt="0 January 1, 100 December 31"
@@ -701,6 +705,7 @@ Unlike a new loan or a repayment, a default changes net assets. A loan in good s
 For example, the Polar Inc. 401(k) Plan begins Year 3 with notes receivable from participants of \$450,000. During the year, participants borrow \$200,000 and repay \$120,000 of principal, and loans of \$30,000 go into default and are treated as distributions. Notes receivable at December 31, Year 3, are \$450,000 + \$200,000 - \$120,000 - \$30,000 = \$500,000, and the plan's benefits paid include the \$30,000.
 
 ```drawing
+id: FIG-BAR-00172
 # Only the default takes money out of the plan
 text: The plan's notes receivable from participants over Year 3. They start at $450,000. New loans add $200,000, and repayments take away $120,000, which only moves money within the plan. Loans in default take away $30,000, which is reported as benefits paid. They end at $500,000.
 bridge h=400 $

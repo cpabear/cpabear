@@ -20,6 +20,7 @@ The BAR section tests the COSO Enterprise Risk Management (ERM) framework, inclu
 COSO defines **risk** as the possibility that events will occur and affect the achievement of strategy and business objectives. That effect can be negative or positive: the same uncertainty that creates a threat can also create an opportunity. Managing risk follows a continuous cycle:
 
 ```mermaid
+%% FIG-BAR-00068
 graph LR
     A["Identify<br/>risks"] --> B["Assess likelihood<br/>and impact"]
     B --> C["Select<br/>responses"]
@@ -228,6 +229,7 @@ Every response has a cost. COSO lists the factors management weighs when it sele
 The upgrades have the lowest expected cost. The insurance costs more than accepting the risk, which is normal: the premium must cover the insurer's expected payouts, \$190,000 here (10% × \$1,900,000), plus its own costs and profit. But expected cost is not the whole test. After the upgrades, Bear still faces a 4% chance of a \$2,000,000 loss. If its tolerance for any single loss is \$500,000, only a response that caps the loss, such as the insurance, brings the residual risk within it. In practice Bear might combine the two, since an insurer charges less to cover a company with stronger security.
 
 ```drawing
+id: FIG-BAR-00069
 # Only the insurance keeps a loss within the tolerance
 text: Three bars on one scale. Bear Co. tolerates a single loss of up to $500,000. After the upgrades, which cost the least in all at $150,000 a year, a breach could still cost $2,000,000. With insurance, at $240,000 a year, the most that Bear could lose is $100,000.
 stack max=2000000 Bear's tolerance for a single loss
@@ -382,6 +384,7 @@ Interest rate risk is the risk that rate changes will raise borrowing costs (on 
 The swap converts variable-rate debt into synthetic fixed-rate debt. The reverse swap, receiving fixed and paying variable, converts fixed-rate debt into synthetic variable-rate debt, which suits a borrower that expects rates to fall. Either way, add up every rate the borrower pays and subtract what it receives. Accounting for swaps as hedges is covered in [Derivatives and Hedge Accounting](../technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting.md).
 
 ```drawing
+id: FIG-BAR-00070
 # The SOFR that comes in pays the SOFR that goes out
 text: Bear Co. between its lender and a swap bank. Bear pays the lender SOFR plus 2%. The swap bank pays Bear SOFR, and Bear pays the swap bank 5%. The two SOFR payments cancel, so Bear's cost is 2% plus 5%, or 7%, wherever SOFR goes.
 svg h=400
@@ -443,6 +446,7 @@ A swap fixes the borrower's rate, so the borrower gives up the benefit if rates 
 With SOFR at 6%, the cap pays Bear 1% (\$100,000), so Bear pays 8% on the loan, less 1%, plus the 0.6% premium: 7.6%. With SOFR at 2%, the cap pays nothing, but under the collar Bear must pay the floor's buyer 1% (3% - 2%), which brings its cost to 5%. The cap costs a premium and keeps all of the benefit of falling rates; the collar costs nothing up front and keeps the benefit only down to the floor. As with swaps, add every rate the borrower pays, including the premium, and subtract every rate it receives.
 
 ```drawing
+id: FIG-BAR-00071
 # The collar keeps Bear's rate between 5% and 7%
 text: Bear Co.'s all-in interest rate as SOFR goes from 2% to 6%. Without a hedge, it rises from 4% to 8%. With the cap, it rises from 4.6% and stops at 7.6%. With the collar, it stays between 5% and 7%.
 chart h=480 left=110 x=2..6 y=4..8:1 % xt="2 2%, 3 3%, 4 4%, 5 5%, 6 6%"
@@ -514,6 +518,7 @@ Currency risk arises when an entity has assets, liabilities, or expected cash fl
 Suppose Polar instead buys an option to sell €2,000,000 at \$1.09 in 90 days, paying a premium of \$0.01 per euro, or \$20,000. If the euro falls to \$1.05, Polar exercises the option and receives \$2,180,000, or \$2,160,000 net of the premium. If the euro rises to \$1.15, Polar lets the option lapse and sells its euros at the market rate for \$2,300,000, or \$2,280,000 net. The option sets a floor under the proceeds while keeping the upside, and the premium is the price of that flexibility.
 
 ```drawing
+id: FIG-BAR-00072
 # The option sets a floor and keeps the upside
 text: What Polar gets for its 2,000,000 euros at different rates in 90 days. The forward contract gives $2,180,000 at any rate. The option, after its $20,000 premium, gives $2,160,000 at any rate up to $1.09, and more above that: $2,280,000 at $1.15.
 chart h=480 x=1.05..1.15 y=2100000..2300000:100000 $ xt="1.05 $1.05, 1.09 $1.09, 1.15 $1.15"
@@ -592,28 +597,29 @@ A **SWOT analysis** looks at an entity's **Strengths, Weaknesses, Opportunities,
 | **Threats** | External | Unfavorable | New competitors, economic downturn, changing customer preferences |
 
 ```drawing
+id: FIG-BAR-00073
 # Two questions place every fact
 text: A grid of four kinds of facts, sorted by two questions: is it inside the company or outside, and is it favorable or not? A strong brand is a strength, inside and favorable. Aging equipment is a weakness, inside and unfavorable. A growing market is an opportunity, outside and favorable. A new competitor is a threat, outside and unfavorable.
 slide: bar/6.9/sort
 svg h=470
 <text x="620" y="36" text-anchor="middle" class="ax">Favorable</text><text x="1310" y="36" text-anchor="middle" class="ax">Unfavorable</text>
 <text x="0" y="172" class="ax">Internal</text><text x="0" y="382" class="ax">External</text>
-<rect x="280" y="66" width="680" height="190" fill="var(--tint)" /><rect x="970" y="66" width="710" height="190" fill="var(--track)" />
-<rect x="280" y="268" width="680" height="190" fill="var(--tint)" /><rect x="970" y="268" width="710" height="190" fill="var(--track)" />
-<icon name="gem" x="370" y="127" size="68" /><text x="460" y="150" font-weight="500">Strength</text><text x="460" y="198" class="ax">A strong brand</text>
-<icon name="wrench" x="1060" y="127" size="68" /><text x="1150" y="150" font-weight="500">Weakness</text><text x="1150" y="198" class="ax">Aging equipment</text>
-<icon name="trending-up" x="370" y="329" size="68" /><text x="460" y="352" font-weight="500">Opportunity</text><text x="460" y="400" class="ax">A growing market</text>
-<icon name="swords" x="1060" y="329" size="68" /><text x="1150" y="352" font-weight="500">Threat</text><text x="1150" y="400" class="ax">A new competitor</text>
+<rect x="280" y="66" width="680" height="190" fill="#ecffef" /><rect x="970" y="66" width="710" height="190" fill="var(--track)" />
+<rect x="280" y="268" width="680" height="190" fill="#ecffef" /><rect x="970" y="268" width="710" height="190" fill="var(--track)" />
+<picture name="medal" x="370" y="231" width="140" height="140" /><text x="476" y="150" font-weight="500">Strength</text><text x="476" y="198" class="ax">A strong brand</text>
+<picture name="forgotten-tool" x="1060" y="231" width="140" height="140" /><text x="1166" y="150" font-weight="500">Weakness</text><text x="1166" y="198" class="ax">Aging equipment</text>
+<picture name="share-price" x="370" y="433" width="140" height="140" /><text x="476" y="352" font-weight="500">Opportunity</text><text x="476" y="400" class="ax">A growing market</text>
+<picture name="openday" x="1060" y="433" width="140" height="140" /><text x="1166" y="352" font-weight="500">Threat</text><text x="1166" y="400" class="ax">A new competitor</text>
 [phone]
-svg h=580 w=760
+svg h=664 w=760
 <text x="0" y="36" class="ax">Internal</text>
-<rect x="0" y="60" width="374" height="200" fill="var(--tint)" /><rect x="386" y="60" width="374" height="200" fill="var(--track)" />
-<text x="24" y="146" font-weight="500">Strength</text><text x="24" y="196" class="ax">A strong brand</text>
-<text x="410" y="146" font-weight="500">Weakness</text><text x="410" y="196" class="ax">Aging equipment</text>
-<text x="0" y="326" class="ax">External</text>
-<rect x="0" y="350" width="374" height="200" fill="var(--tint)" /><rect x="386" y="350" width="374" height="200" fill="var(--track)" />
-<text x="24" y="436" font-weight="500">Opportunity</text><text x="24" y="486" class="ax">A growing market</text>
-<text x="410" y="436" font-weight="500">Threat</text><text x="410" y="486" class="ax">A new competitor</text>
+<rect x="0" y="60" width="374" height="244" fill="#ecffef" /><rect x="386" y="60" width="374" height="244" fill="var(--track)" />
+<picture name="medal" x="76" y="186" width="120" height="112" /><text x="24" y="234" font-weight="500">Strength</text><text x="24" y="280" class="ax">A strong brand</text>
+<picture name="forgotten-tool" x="462" y="186" width="120" height="112" /><text x="410" y="234" font-weight="500">Weakness</text><text x="410" y="280" class="ax">Aging equipment</text>
+<text x="0" y="372" class="ax">External</text>
+<rect x="0" y="396" width="374" height="244" fill="#ecffef" /><rect x="386" y="396" width="374" height="244" fill="var(--track)" />
+<picture name="share-price" x="76" y="522" width="120" height="112" /><text x="24" y="570" font-weight="500">Opportunity</text><text x="24" y="616" class="ax">A growing market</text>
+<picture name="openday" x="462" y="522" width="120" height="112" /><text x="410" y="570" font-weight="500">Threat</text><text x="410" y="616" class="ax">A new competitor</text>
 small Green is favorable, and gray is not.
 ```
 
@@ -763,6 +769,7 @@ The worked example said Bear's EPS would likely rise. Whether it does turns on a
 The bonds cost 4.5% after tax, below the 7.5% earnings yield, so EPS rises by 8%. If Bear's shares traded at \$80 instead, an earnings yield of 3.75%, the same \$1,000,000 would buy only 12,500 shares, and EPS would fall to \$2.95 (\$405,000 ÷ 137,500). Higher EPS does not by itself make shareholders better off: the added leverage makes each share riskier, as the jump in debt-to-equity shows. These figures assume the buyback happens at the start of the year. Reported EPS uses the weighted-average shares outstanding, so a buyback during the year counts the retired shares for the part of the year they were outstanding.
 
 ```drawing
+id: FIG-BAR-00074
 # The buyback lifts EPS only when the shares are cheap enough
 text: What the same $1,000,000 buys at two prices, out of 150,000 shares. At $40 a share, it buys 25,000 shares, and EPS rises from $3.00 to $3.24. At $80 a share, it buys 12,500 shares, and EPS falls to $2.95.
 stack max=150000 At $40 a share: EPS rises from $3.00 to $3.24

@@ -20,6 +20,7 @@ Under ASC 850, related parties include the entity's affiliates and equity method
 Importance alone does not make a party related. A customer that buys much of the entity's output, a bank that lends to it on ordinary terms, and a shareholder that owns 10% or less of the voting interests and has no other means of influence are not related parties unless they can significantly influence the entity's policies. Heavy dependence on one customer is a concentration that may call for disclosure under other guidance, not a related party relationship. A company that a member of management controls is different: that person's influence over both companies could keep them from dealing at arm's length, so the company is a related party.
 
 ```drawing
+id: FIG-AUD-00310
 # Being important does not make a party related
 text: Four pictures. A customer that buys much of the output is not related, and neither is a bank that lends on ordinary terms. An owner with 12% of the votes is related, and so is the pension plan that management runs.
 slide: aud/11.7/who
@@ -35,6 +36,7 @@ The financial statements must disclose material related party transactions: the 
 Suppose that Bear Co. buys \$2,000,000 of parts during the year from a supplier that its CEO owns, and still owes \$300,000 of it at year-end:
 
 ```drawing
+id: FIG-AUD-00311
 # Bear's note gives four facts
 text: A page from Bear Co.'s notes, with four lines. The relationship: a supplier that Bear's CEO owns. The transactions: purchases of parts. The amount: $2,000,000. The balance owed at year-end: $300,000.
 slide: aud/11.7/note
@@ -152,6 +154,7 @@ Other warning signs include prices or terms far from market (a loan to an office
 Suppose that Cub Entertainment, which runs movie theaters, sells 40 old projectors to a company called Juniper LLC for \$600,000. They were on its books at \$150,000, so the sale adds a gain of \$450,000. The auditor reads the agreement line by line and asks whether a stranger would have signed it:
 
 ```drawing
+id: FIG-AUD-00312
 # Every line of Cub's sale raises a question
 text: A sale agreement with five lines and a remark beside each. The date is December 29, two days before year-end. The price is $600,000, when a dealer would pay about $200,000. Payment is due in 18 months with no interest, so nobody has paid yet. The buyer is Juniper LLC, which was formed in November. Rosa Vega, the CEO, signed, and nobody else approved it.
 slide: aud/11.7/strange
@@ -182,28 +185,29 @@ list
 Juniper is not on management's list of related parties, and Rosa Vega describes it as just a buyer. But Juniper's address in the state's records (14 Alder Lane) is also the address that Rosa gave for her brother, Leo Vega, on last year's conflict-of-interest questionnaire. Leo owns all of Juniper, while Rosa runs Cub and owns 60% of it, so Cub has sold to a related party that nobody told the auditor about:
 
 ```drawing
+id: FIG-AUD-00313
 # The buyer looks like a stranger until you ask who owns it
 text: Cub Entertainment sold 40 projectors to Juniper LLC for $600,000. Above the two companies are two people. Rosa Vega runs Cub and owns 60% of it, and her brother Leo Vega owns all of Juniper. The two are siblings, so the companies are related.
 slide: aud/11.7/behind
-svg h=560
-<picture name="theater" x="330" y="500" width="230" height="200" /><text x="330" y="550" text-anchor="middle" font-weight="500">Cub Entertainment</text>
-<picture name="mailbox" x="1350" y="500" width="230" height="190" /><text x="1350" y="550" text-anchor="middle" font-weight="500">Juniper LLC</text>
-<path d="M480 420H1210" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="845" y="474" text-anchor="middle">40 projectors, $600,000</text>
-<icon name="user" x="330" y="66" size="72" /><text x="330" y="36" text-anchor="middle" font-weight="500">Rosa Vega, CEO</text>
-<path d="M330 154V296" stroke="var(--green)" stroke-width="6" /><text x="362" y="236">Runs it, owns 60%</text>
-<icon name="user" x="1350" y="66" size="72" /><text x="1350" y="36" text-anchor="middle" font-weight="500">Leo Vega</text>
-<path d="M394 102H1286" stroke="var(--green)" stroke-width="6" /><text x="840" y="76" text-anchor="middle">Siblings</text>
-<path d="M1350 154V296" stroke="var(--green)" stroke-width="6" /><text x="1318" y="236" text-anchor="end">Owns all of it</text>
+svg h=620
+<picture name="theater" x="330" y="560" width="230" height="200" /><text x="330" y="610" text-anchor="middle" font-weight="500">Cub Entertainment</text>
+<picture name="mailbox" x="1350" y="560" width="230" height="190" /><text x="1350" y="610" text-anchor="middle" font-weight="500">Juniper LLC</text>
+<path d="M480 480H1210" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="845" y="534" text-anchor="middle">40 projectors, $600,000</text>
+<picture name="brown-portrait" x="330" y="210" width="160" height="150" /><text x="330" y="36" text-anchor="middle" font-weight="500">Rosa Vega, CEO</text>
+<path d="M330 226V350" stroke="var(--green)" stroke-width="6" /><text x="362" y="302">Runs it, owns 60%</text>
+<picture name="brown-clerk" x="1350" y="210" width="160" height="150" /><text x="1350" y="36" text-anchor="middle" font-weight="500">Leo Vega</text>
+<path d="M430 140H1250" stroke="var(--green)" stroke-width="6" /><text x="840" y="114" text-anchor="middle">Siblings</text>
+<path d="M1350 226V350" stroke="var(--green)" stroke-width="6" /><text x="1318" y="302" text-anchor="end">Owns all of it</text>
 [phone]
-svg h=600
-<picture name="theater" x="170" y="500" width="210" height="180" /><text x="170" y="550" text-anchor="middle" font-weight="500">Cub</text>
-<picture name="mailbox" x="650" y="500" width="210" height="174" /><text x="650" y="550" text-anchor="middle" font-weight="500">Juniper LLC</text>
-<path d="M300 420H530" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="410" y="470" text-anchor="middle">$600,000</text>
-<icon name="user" x="170" y="66" size="72" /><text x="170" y="36" text-anchor="middle" font-weight="500">Rosa Vega</text>
-<path d="M170 154V300" stroke="var(--green)" stroke-width="6" /><text x="202" y="240">Runs it, 60%</text>
-<icon name="user" x="650" y="66" size="72" /><text x="650" y="36" text-anchor="middle" font-weight="500">Leo Vega</text>
-<path d="M234 102H586" stroke="var(--green)" stroke-width="6" /><text x="410" y="84" text-anchor="middle">Siblings</text>
-<path d="M650 154V300" stroke="var(--green)" stroke-width="6" /><text x="618" y="240" text-anchor="end">Owns it</text>
+svg h=650
+<picture name="theater" x="170" y="556" width="210" height="180" /><text x="170" y="606" text-anchor="middle" font-weight="500">Cub</text>
+<picture name="mailbox" x="650" y="556" width="210" height="174" /><text x="650" y="606" text-anchor="middle" font-weight="500">Juniper LLC</text>
+<path d="M300 476H530" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="410" y="526" text-anchor="middle">$600,000</text>
+<picture name="brown-portrait" x="170" y="196" width="146" height="138" /><text x="170" y="36" text-anchor="middle" font-weight="500">Rosa Vega</text>
+<path d="M170 212V364" stroke="var(--green)" stroke-width="6" /><text x="202" y="302">Runs it, 60%</text>
+<picture name="brown-clerk" x="650" y="196" width="146" height="138" /><text x="650" y="36" text-anchor="middle" font-weight="500">Leo Vega</text>
+<path d="M262 132H558" stroke="var(--green)" stroke-width="6" /><text x="410" y="112" text-anchor="middle">Siblings</text>
+<path d="M650 212V364" stroke="var(--green)" stroke-width="6" /><text x="618" y="302" text-anchor="end">Owns it</text>
 ```
 
 **Example.** While auditing Grizzly Industries, the auditor learns from inquiry that the CEO's brother owns Panda Industries, which supplies promotional materials. The proxy statement shows that a director owns 15% of Cub Entertainment, a major customer. The prior-year file notes purchases from Kodiak Partners, a company co-owned by Grizzly's CFO. The auditor obtains a list of all transactions and year-end balances with all three companies and tests them as described below.
@@ -290,15 +294,16 @@ For each significant related party transaction identified, the auditor:
 A related party that management never disclosed is a serious finding. The auditor shares the information with the engagement team promptly, asks management to identify every transaction with that party, asks why the entity's controls failed to identify it, and performs substantive procedures on the transactions. The auditor also reconsiders whether other undisclosed related parties may exist. If the nondisclosure appears intentional, the auditor evaluates the implications for fraud and for the reliability of management's other representations.
 
 ```drawing
+id: FIG-AUD-00314
 # What the auditor does about a related party that nobody disclosed
 text: Four steps on a line. Tell the engagement team promptly. Ask management for every transaction with that party. Ask why the controls did not identify it. Test the transactions with substantive procedures.
 slide: aud/11.7/hidden
-svg h=280
-<trail y="100" stops="180, 620, 1060, 1480" />
-<icon name="users" x="180" y="12" size="54" /><text x="180" y="166" text-anchor="middle" font-weight="500">Tell the team</text><text x="180" y="214" text-anchor="middle">Promptly</text>
-<icon name="files" x="620" y="12" size="54" /><text x="620" y="166" text-anchor="middle" font-weight="500">Get every deal</text><text x="620" y="214" text-anchor="middle">From management</text>
-<icon name="search" x="1060" y="12" size="54" /><text x="1060" y="166" text-anchor="middle" font-weight="500">Ask what failed</text><text x="1060" y="214" text-anchor="middle">Why did controls miss it?</text>
-<icon name="clipboard-check" x="1480" y="12" size="54" /><text x="1480" y="166" text-anchor="middle" font-weight="500">Test the deals</text><text x="1480" y="214" text-anchor="middle">Substantively</text>
+svg h=422
+<trail y="220" stops="180, 620, 1060, 1480" />
+<picture name="team" x="180" y="160" width="160" height="160" /><text x="180" y="308" text-anchor="middle" font-weight="500">Tell the team</text><text x="180" y="356" text-anchor="middle">Promptly</text>
+<picture name="handshake" x="620" y="160" width="160" height="160" /><text x="620" y="308" text-anchor="middle" font-weight="500">Get every deal</text><text x="620" y="356" text-anchor="middle">From management</text>
+<picture name="magnifier" x="1060" y="160" width="160" height="160" /><text x="1060" y="308" text-anchor="middle" font-weight="500">Ask what failed</text><text x="1060" y="356" text-anchor="middle">Why did controls miss it?</text>
+<picture name="checklist" x="1480" y="160" width="160" height="160" /><text x="1480" y="308" text-anchor="middle" font-weight="500">Test the deals</text><text x="1480" y="356" text-anchor="middle">Substantively</text>
 [phone]
 list numbers
 - Tell the team ;; Promptly
@@ -366,6 +371,7 @@ Finding the related party is not enough if the note stays wrong. The founding fa
 If the auditor cannot obtain sufficient appropriate evidence, the problem is a scope limitation. That happens, for example, when management will not provide the records of transactions with a company the CEO owns and the auditor cannot get the evidence another way. The opinion is qualified or disclaimed, depending on whether the possible effects are pervasive. Because the limitation is imposed by management, the auditor also tells those charged with governance and considers what the refusal says about management's integrity and its other representations; when the possible effects are pervasive, withdrawing from the engagement may be appropriate where practicable.
 
 ```drawing
+id: FIG-AUD-00315
 # Two questions decide the opinion
 text: Two questions in order. Does the auditor have enough evidence about the related party transactions? If not, the opinion is qualified or a disclaimer. Are the accounting and the notes right? If not, the opinion is qualified or adverse. After two yes answers, it is unmodified.
 slide: aud/11.7/report

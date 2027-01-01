@@ -81,6 +81,7 @@ with this rollforward:
 **Count to owned goods.** The count captured what was in the building, which is not the same as what Kodiak owns. The Sloth Bear sleeping bags (\$8,000) were Kodiak's from the moment they shipped FOB shipping point, and the goods at Bear Valley Outfitters (\$9,000) remain Kodiak's until Bear Valley sells them; both are added. The Sun Bear Boats kayaks (\$6,000) belong to the consignor and come out. Owned inventory is \$256,000. None of these needs an entry: the records already treat each item correctly.
 
 ```drawing
+id: FIG-FAR-00190
 # From goods counted to goods owned
 text: The count of $245,000, plus $8,000 of sleeping bags in transit, plus $9,000 of goods on consignment at Bear Valley, less $6,000 of Sun Bear's kayaks, is owned inventory of $256,000.
 slide: far/4.6/sheet/3
@@ -109,6 +110,7 @@ table From the count | Amount
 The \$16,300 that the staff wanted to write off was three things. The count was \$11,000 short of what Kodiak owns (\$8,000 + \$9,000 - \$6,000), the ledger was \$3,500 too high because of its own errors, and only the last \$1,800 was shrinkage.
 
 ```drawing
+id: FIG-FAR-00191
 # Most of the $16,300 was never missing
 text: The staff's $16,300 in three parts. $11,000 corrects the count, $3,500 is the ledger's own errors, net, and only $1,800 is shrinkage.
 slide: far/4.6/left/2
@@ -483,6 +485,7 @@ Never force one record to the other's total. Reconcile cost and accumulated depr
 **The impairment is missing from the register.** The ledger recorded it correctly, so this is a register error with no ledger entry. It still matters: left alone, the register would depreciate the packaging machine at \$15,000 in 2027 instead of \$9,000 (its \$45,000 new carrying amount over the remaining 5 years), and the 2027 ledger would be wrong.
 
 ```drawing
+id: FIG-FAR-00192
 # A net $8,000 hides two large differences
 text: Two bars. The ledger's cost is $65,000 higher than the register's, $25,000 for the forklift and $40,000 for the warehouse addition. Its accumulated depreciation is $57,000 higher, $25,000 for the forklift, $30,000 for the impairment, and $2,000 for the mixer. The ledger is wrong about the forklift and the mixer, and the register about the other two.
 slide: far/5.7/explain
@@ -652,6 +655,7 @@ Solve each rollforward for its disposal line. Cost: \$480,000 + \$90,000 + \$30,
 The additions line is where capitalization errors collect, so reviewers test it in both directions. Vouching each addition to its invoice and work order finds costs that were capitalized but should have been expensed, such as ordinary repairs and maintenance, which keep an asset in working order without extending its life or adding capacity (the rules are in [Costs After Acquisition](../assets/property-plant-and-equipment.md#costs-after-acquisition)). Scanning repairs and maintenance expense for large items finds the opposite: costs that belong in an asset, such as the freight, installation, and testing needed to get a new machine ready for use, or an overhaul that extends an asset's life.
 
 ```drawing
+id: FIG-FAR-00193
 # Test additions from both sides
 text: Two directions. Going from the additions to their invoices finds repairs recorded as assets. Going through repairs expense finds an asset's costs recorded as repairs.
 slide: far/5.7/adds
@@ -731,6 +735,7 @@ Bear Co.'s CIP at December 31 holds \$90,000 for a packing line that began opera
 If Bear pays the project's last invoice on December 15, the answer is the same, because the line has been in use since October 1.
 
 ```drawing
+id: FIG-FAR-00194
 # Depreciation starts when the line is in use
 text: A timeline from October to December. Bear Co.'s packing line is in use from October 1, so it has three months of depreciation, $2,250. The last invoice, paid on December 15, does not matter.
 slide: far/5.7/adds/4
@@ -781,6 +786,7 @@ On the other side, a disposal's investing inflow is its cash proceeds, which equ
 Polar Co.'s equipment additions for the year are \$400,000, including a \$100,000 machine bought with a note payable to the seller, and its payables for equipment rose from \$20,000 to \$35,000. Polar paid \$285,000 for equipment (\$400,000 - \$100,000 - \$15,000).
 
 ```drawing
+id: FIG-FAR-00195
 # Not every addition was paid for in cash
 text: Polar Co.'s additions of $400,000, less the $100,000 machine bought with a note, less the $15,000 rise in payables for equipment, are $285,000 of cash paid.
 bridge h=430 $
@@ -960,6 +966,7 @@ Dr. Legal fees expense[x] 9,500
 **The search for unrecorded liabilities was too narrow.** Searching only January payments over \$5,000 misses invoices that are still unpaid and smaller items. The unpaid invoices on hand include Ursa Legal's \$9,500 bill for December services, an expense of 2026 that must be accrued. The Cub Nut Co. invoice is for almonds shipped January 5, a 2027 purchase, and is correctly left out. With SB-5521, which the vendor statement turned up, unrecorded liabilities total \$17,300.
 
 ```drawing
+id: FIG-FAR-00196
 # What had happened by December 31?
 text: A timeline around the end of 2026. The film shipped on December 29 is owed at year-end. The almonds shipped on January 5 are not. The lawyer's bill, dated January 14, is for work in December, so it is owed.
 slide: far/7.8/cutoff/2
@@ -1191,6 +1198,7 @@ An invoice that arrives after the statements have been issued is a different mat
 Grizzly accrued \$18,000 for December electricity, estimated from November's bill. The invoice arrives on January 12 for \$19,200, and Grizzly issues its statements on February 20, so it raises the year-end accrual to \$19,200, and the extra \$1,200 is an expense of the year just ended. Had the invoice arrived in March, after the statements were issued, the \$1,200 would be an expense of the new year.
 
 ```drawing
+id: FIG-FAR-00197
 # Which year gets the $1,200?
 text: A timeline. Grizzly issues its statements on February 20. An invoice that comes before then, on January 12, adjusts the old year's accrual. An invoice that comes after, in March, is an expense of the new year.
 slide: far/7.8/trueup/2

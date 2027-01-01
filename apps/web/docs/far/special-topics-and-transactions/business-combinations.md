@@ -115,6 +115,7 @@ The fair value of a noncontrolling share is often lower than the price the acqui
 Panda Industries buys 90,000 of the 100,000 outstanding shares of Kodiak Corp. for \$12 per share, \$1,080,000 in total. On the acquisition date, Kodiak's remaining shares trade at \$10, and the fair value of its identifiable net assets is \$1,000,000. The noncontrolling interest is 10,000 × \$10 = \$100,000, and goodwill is (\$1,080,000 + \$100,000) - \$1,000,000 = \$180,000. Grossing up Panda's price would have valued the noncontrolling interest at \$120,000 and overstated goodwill by \$20,000.
 
 ```drawing
+id: FIG-FAR-00283
 # The control premium is in Panda's price alone
 text: Two bars for one share of Kodiak Corp. Panda pays $12, which is the $10 that the share trades at and a control premium of $2. To another owner, a share is worth the $10 alone.
 stack max=12 What Panda pays for one share: $12
@@ -164,6 +165,7 @@ $$
 The assets must also be stepped up from book value to fair value: \$850,000 - \$700,000 = \$150,000. Assume \$50,000 of that step-up is a customer relationship intangible that Polar never recorded (internally developed intangibles are not on the acquiree's books), and \$100,000 relates to Polar's equipment.
 
 ```drawing
+id: FIG-FAR-00284
 # Goodwill is what is left of Polar's $800,000
 text: Two bars of $800,000, the value of all of Polar on the acquisition date. The first is $640,000 that Bear paid for 80% and $160,000 for the other 20%. The second is what is inside: $500,000 of net assets on Polar's books, a step-up of $150,000, and $150,000 of goodwill.
 slide: far/14.1/bought/5
@@ -269,6 +271,7 @@ A write-down of an asset and a write-up of a liability both reduce the fair valu
 Suppose instead that one of Polar's buildings had been worth \$30,000 less than its carrying amount and its notes payable \$20,000 more. Polar's identifiable net assets would be \$650,000 - \$30,000 - \$20,000 = \$600,000, and goodwill would be \$800,000 - \$600,000 = \$200,000. The elimination entry would add credits of \$30,000 to the building and \$20,000 to a premium on the notes, and its debit to goodwill would rise by \$50,000, so it would still balance.
 
 ```drawing
+id: FIG-FAR-00285
 # When the net assets are worth less, goodwill is more
 text: Two bars of the same $800,000. In the original example, net assets of $650,000 leave goodwill of $150,000. With the building worth $30,000 less and the notes payable $20,000 more, net assets of $600,000 leave goodwill of $200,000.
 stack max=800000 The original example: $800,000
@@ -314,6 +317,7 @@ A question that asks for consolidated amounts "immediately after the acquisition
 Back in the original example, suppose Bear paid cash for its 80% of Polar, and after recording the payment, Bear's own balance sheet shows total assets of \$2,000,000, including the \$640,000 investment in Polar, liabilities of \$700,000, and equity of \$1,300,000. Consolidated total assets are \$2,000,000 - \$640,000 + \$850,000 of Polar's assets at fair value (including the customer relationships) + \$150,000 of goodwill = \$2,360,000. Consolidated liabilities are \$700,000 + \$200,000 = \$900,000, and consolidated equity is Bear's \$1,300,000 plus the \$160,000 noncontrolling interest, \$1,460,000. The two sides balance at \$2,360,000, a useful check on the work.
 
 ```drawing
+id: FIG-FAR-00286
 # The group's two sides balance at $2,360,000
 text: Two bars of $2,360,000. The assets are $1,360,000 of Bear's own, without its investment in Polar, $850,000 of Polar's at fair value, and $150,000 of goodwill. The other side is $900,000 of liabilities, $1,300,000 of Bear's equity, and $160,000 of noncontrolling interest.
 slide: far/14.1/sheet
@@ -353,6 +357,7 @@ The subsidiary keeps its own books at its old carrying amounts unless it elects 
 Each adjustment is expensed the way its asset is used. An inventory step-up becomes cost of goods sold when the goods are sold, usually in the first year. A step-up on a building or equipment is depreciated over the asset's remaining useful life, and an identifiable intangible with a finite life, such as a customer list, is amortized over its useful life. A step-up on land is never depreciated. Indefinite-lived intangibles are not amortized, and neither is goodwill for a public business entity; both are tested for impairment instead. In each later year the worksheet reduces the step-ups by all the depreciation and amortization since the acquisition, not just the current year's.
 
 ```drawing
+id: FIG-FAR-00287
 # What happens to each amount later
 text: Four pictures. The step-up on inventory is expensed when the goods are sold. The step-up on equipment is depreciated. The step-up on land is never depreciated. Goodwill is tested for impairment.
 slide: far/14.1/later/3
@@ -378,6 +383,7 @@ Dr. Amortization expense[x] 10,000
 In Year 2 only the depreciation and amortization recur, \$40,000 in all, and by December 31, Year 2, the equipment step-up has been reduced to \$90,000 and the customer list to \$40,000.
 
 ```drawing
+id: FIG-FAR-00288
 # What is left of Sloth's step-ups
 text: Three bars. At the acquisition, January 1, Year 1, the step-ups are $150,000 for equipment, $60,000 for the customer list, and $40,000 for inventory, $250,000 in all. A year later, $120,000 and $50,000 are left, $170,000 in all. At the end of Year 2, $90,000 and $40,000 are left, $130,000 in all.
 slide: far/14.1/later/2
@@ -481,6 +487,7 @@ Dr. Acquisition expense[x]      25,000
 The one exception is the cost of issuing the debt or equity securities used to pay for the acquisition. Those costs follow the related standard: debt issue costs reduce the carrying amount of the debt, and stock issue costs reduce APIC.
 
 ```drawing
+id: FIG-FAR-00289
 # Where each cost of the deal goes
 text: Three pictures. Fees for lawyers and advisers are an expense right away. The cost of issuing bonds lowers the carrying amount of the debt. The cost of issuing stock lowers additional paid-in capital.
 slide: far/14.1/costs/3

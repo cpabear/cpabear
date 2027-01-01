@@ -74,6 +74,7 @@ Each step answers a what-could-go-wrong. Listing and endorsing checks on arrival
 **Example:** At Honey Entertainment, the receptionist opens the mail, lists and endorses each check, and sends the checks to the cashier and the remittance advices to the receivables clerk. Each afternoon the assistant controller compares the list with the bank's deposit record and the day's postings. No one person could take a check and hide it.
 
 ```drawing
+id: FIG-AUD-00133
 # The checks and the paper go different ways
 text: Three things leave the receptionist, who opens Honey Entertainment's mail. The checks go to the cashier, who deposits them. The remittance advices go to the receivables clerk, who posts from them. The list goes to the assistant controller, who compares it with the bank's deposit record and the day's postings.
 svg h=540
@@ -218,6 +219,7 @@ The daily comparison gives more than a yes or a no. Which total is short says wh
 - **Wednesday:** The postings are **\$750 short**. The money is in the bank, and a customer who paid still shows as owing. Hugo asks receivables.
 
 ```drawing
+id: FIG-AUD-00134
 # The total that's short says where to look
 text: On Tuesday, the list and the postings are $7,500 and the deposit is $6,300, so $1,200 went missing between the list and the bank. On Wednesday, the list and the deposit are $8,100 and the postings are $7,350, so $750 is in the bank and not in the customers' accounts.
 slide: aud/6.10/days/2
@@ -362,6 +364,7 @@ Payroll divides into four functions, and a sound design keeps them apart:
 The **payroll bank account** is reconciled by someone outside all of this, such as an accountant in the controller's office. Whoever releases the pay should not also be the one who checks that the bank paid the right amounts.
 
 ```drawing
+id: FIG-AUD-00135
 # Payroll works out the pay, and decides none of it
 text: Human resources gives payroll the names and the pay rates, and supervisors give it the approved hours. Payroll works out the pay, and treasury sends it. An accountant outside all of this reconciles the payroll bank account.
 slide: aud/6.12/plan
@@ -496,34 +499,35 @@ A count of names tests a whole pay run at once. Start with the number paid last 
 For a manufacturer, the inventory process follows goods as they move: received into the storeroom, issued to production, completed as finished goods, and shipped. Each move should leave a record, and each record is only as good as the authority behind the move.
 
 ```drawing
+id: FIG-AUD-00136
 # Every move leaves a record
 text: Goods pass through five places, and each move has its own record. From the vendor to the storeroom it is a receiving report, from the storeroom to production a materials requisition, from production to finished goods a move ticket, and from finished goods to the customer a shipping document.
-svg h=262
-<trail y="150" stops="100, 470, 840, 1210, 1580" />
-<g><icon name="truck" x="100" y="0" size="72" /><text x="100" y="118" text-anchor="middle" font-weight="500">Vendor</text></g>
-<g><icon name="warehouse" x="470" y="0" size="72" /><text x="470" y="118" text-anchor="middle" font-weight="500">Storeroom</text></g>
-<g><icon name="factory" x="840" y="0" size="72" /><text x="840" y="118" text-anchor="middle" font-weight="500">Production</text></g>
-<g><icon name="package" x="1210" y="0" size="72" /><text x="1210" y="118" text-anchor="middle" font-weight="500">Finished goods</text></g>
-<g><icon name="store" x="1580" y="0" size="72" /><text x="1580" y="118" text-anchor="middle" font-weight="500">Customer</text></g>
-<text x="285" y="206" text-anchor="middle" class="ax">Receiving</text><text x="285" y="250" text-anchor="middle" class="ax">report</text>
-<text x="655" y="206" text-anchor="middle" class="ax">Materials</text><text x="655" y="250" text-anchor="middle" class="ax">requisition</text>
-<text x="1025" y="206" text-anchor="middle" class="ax">Move</text><text x="1025" y="250" text-anchor="middle" class="ax">ticket</text>
-<text x="1395" y="206" text-anchor="middle" class="ax">Shipping</text><text x="1395" y="250" text-anchor="middle" class="ax">document</text>
+svg h=420
+<trail y="276" stops="100, 470, 840, 1210, 1580" />
+<g><picture name="truck" x="100" y="160" width="160" height="160" /><text x="100" y="206" text-anchor="middle" font-weight="500">Vendor</text></g>
+<g><picture name="warehouse" x="470" y="160" width="160" height="160" /><text x="470" y="206" text-anchor="middle" font-weight="500">Storeroom</text></g>
+<g><picture name="factory" x="840" y="160" width="160" height="160" /><text x="840" y="206" text-anchor="middle" font-weight="500">Production</text></g>
+<g><picture name="packages" x="1210" y="160" width="160" height="160" /><text x="1210" y="206" text-anchor="middle" font-weight="500">Finished goods</text></g>
+<g><picture name="store" x="1580" y="160" width="160" height="160" /><text x="1580" y="206" text-anchor="middle" font-weight="500">Customer</text></g>
+<text x="285" y="364" text-anchor="middle" class="ax">Receiving</text><text x="285" y="408" text-anchor="middle" class="ax">report</text>
+<text x="655" y="364" text-anchor="middle" class="ax">Materials</text><text x="655" y="408" text-anchor="middle" class="ax">requisition</text>
+<text x="1025" y="364" text-anchor="middle" class="ax">Move</text><text x="1025" y="408" text-anchor="middle" class="ax">ticket</text>
+<text x="1395" y="364" text-anchor="middle" class="ax">Shipping</text><text x="1395" y="408" text-anchor="middle" class="ax">document</text>
 [phone]
-svg h=846 w=760
-<g><icon name="truck" x="156" y="6" size="72" /><text x="230" y="55" font-weight="500">Vendor</text></g>
-<path d="M156 92L156 184M164.9 169.5L156 184L147.1 169.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<text x="230" y="151" class="ax">Receiving report</text>
-<g><icon name="warehouse" x="156" y="196" size="72" /><text x="230" y="245" font-weight="500">Storeroom</text></g>
-<path d="M156 282L156 374M164.9 359.5L156 374L147.1 359.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<text x="230" y="341" class="ax">Materials requisition</text>
-<g><icon name="factory" x="156" y="386" size="72" /><text x="230" y="435" font-weight="500">Production</text></g>
-<path d="M156 472L156 564M164.9 549.5L156 564L147.1 549.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<text x="230" y="531" class="ax">Move ticket</text>
-<g><icon name="package" x="156" y="576" size="72" /><text x="230" y="625" font-weight="500">Finished goods</text></g>
-<path d="M156 662L156 754M164.9 739.5L156 754L147.1 739.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<text x="230" y="721" class="ax">Shipping document</text>
-<g><icon name="store" x="156" y="766" size="72" /><text x="230" y="815" font-weight="500">Customer</text></g>
+svg h=890 w=760
+<g><picture name="truck" x="156" y="122" width="120" height="120" /><text x="230" y="75" font-weight="500">Vendor</text></g>
+<path d="M156 124L156 186M164.9 171.5L156 186L147.1 171.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="230" y="171" class="ax">Receiving report</text>
+<g><picture name="warehouse" x="156" y="312" width="120" height="120" /><text x="230" y="265" font-weight="500">Storeroom</text></g>
+<path d="M156 314L156 376M164.9 361.5L156 376L147.1 361.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="230" y="361" class="ax">Materials requisition</text>
+<g><picture name="factory" x="156" y="502" width="120" height="120" /><text x="230" y="455" font-weight="500">Production</text></g>
+<path d="M156 504L156 566M164.9 551.5L156 566L147.1 551.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="230" y="551" class="ax">Move ticket</text>
+<g><picture name="packages" x="156" y="692" width="120" height="120" /><text x="230" y="645" font-weight="500">Finished goods</text></g>
+<path d="M156 694L156 756M164.9 741.5L156 756L147.1 741.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="230" y="741" class="ax">Shipping document</text>
+<g><picture name="store" x="156" y="882" width="120" height="120" /><text x="230" y="835" font-weight="500">Customer</text></g>
 ```
 
 - **Materials requisitions.** The storeroom releases materials only against an approved, prenumbered requisition tied to a production order, so nothing leaves without being charged to a job.
@@ -596,6 +600,7 @@ Each move in a plant has its own risk, and the record of that move is what shows
 - **Shipped:** Shipping documents show 60 bookcases sent to customers, so 34 should be in the warehouse.
 
 ```drawing
+id: FIG-AUD-00137
 # Wood for 100 bookcases, and records for 98
 text: The storeroom issued 500 boards, enough for 100 bookcases. 94 bookcases are finished and on move tickets, 4 bookcases' worth of boards is on scrap tickets, and the wood for 2 bookcases, 10 boards, has no record.
 slide: aud/6.11/make
@@ -703,6 +708,7 @@ A manufacturer that uses standard costs prices everything that it makes from one
 - **At year-end:** 700 bookcases are carried at 700 × \$50 = \$35,000, and they cost 700 × \$60 = \$42,000. Inventory is **\$7,000 too low**, if the whole variance has gone to cost of goods sold.
 
 ```drawing
+id: FIG-AUD-00138
 # A bookcase that costs $60, carried at $50
 text: The standard cost file still says $30 of boards, $14 of labor, and $6 of overhead, or $50. The boards now cost $40, so a bookcase costs $60.
 slide: aud/6.11/stale

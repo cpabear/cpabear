@@ -202,6 +202,7 @@ Using annual averages, the three strategies produce these results:
 The conservative plan pays \$800,000 of interest on \$10,000,000 of long-term debt and earns \$80,000 on an average \$2,000,000 of Treasury bills, for a net cost of \$720,000. The matching plan pays \$480,000 on long-term debt and \$120,000 on short-term debt. The aggressive plan pays \$80,000 and \$300,000.
 
 ```drawing
+id: FIG-BAR-00075
 # The aggressive plan cuts Panda's interest by $340,000
 text: A running total of Panda Industries' net interest cost for a year. The conservative plan pays $720,000. Matching takes off $120,000. The aggressive plan then holds fewer current assets, which takes off $160,000, and borrows short term at a lower rate, which takes off $60,000. It pays $380,000.
 slide: bar/6.11/three/4
@@ -272,6 +273,7 @@ The risks run the other way, and the exam expects you to name them:
 No strategy is right for every company. Matching is the usual starting point. A company with stable demand, a strong credit rating, and dependable access to bank credit can lean aggressive. One with volatile sales, a weak balance sheet, or tight covenants should lean conservative. A good exam answer states the trade-off in both directions: the aggressive plan earns more, at the cost of refinancing, rate, and stockout risk, and a thinner margin under the covenants.
 
 ```drawing
+id: FIG-BAR-00076
 # The aggressive plan never gets out of short-term debt
 text: Panda's short-term borrowing over the year. Under matching, it is zero in the first quarter, $2,000,000 in the second, $4,000,000 at the third-quarter peak, and $2,000,000 in the fourth. Under the aggressive plan, it is $3,000,000 higher all year, so $3,000,000 is still owed at the seasonal low.
 chart h=480 x=1..4 y=0..8000000:2000000 $ xt="1 First quarter, 2 Second, 3 Third, 4 Fourth"
@@ -349,6 +351,7 @@ A shorter cycle means the company gets its money back sooner and needs less fina
 | **Cash conversion cycle** | 135 - 40 | **95** |
 
 ```mermaid
+%% FIG-BAR-00077
 graph LR
     A["Day 0<br/>Goods arrive"] --> B["Day 40<br/>Supplier paid"]
     B --> C["Day 90<br/>Goods sold<br/>on credit"]
@@ -409,6 +412,7 @@ The cycle falls from 95 days to 34 (34 + 60 - 60), a cut of 61 days, and release
 Each lever has a price. Collecting faster usually means offering a cash discount, holding less inventory means more frequent orders and more stockouts, and paying later can cost discounts and supplier goodwill. [Managing Receivables, Inventory, and Payables](./managing-receivables-inventory-and-payables.md) prices each lever, and its [integrated case](./managing-receivables-inventory-and-payables.md#integrated-case-funding-pandas-new-product-line) decides which are worth it.
 
 ```drawing
+id: FIG-BAR-00078
 # Panda pays for 34 days of the cycle instead of 95
 text: Two bars on one scale. Now goods and receivables take 135 days to turn into cash: suppliers fund 40 days, and Panda funds the other 95. With the targets, the cycle takes 94 days: suppliers fund 60, and Panda funds 34.
 stack max=135 Now: 135 days from receiving goods to cash
@@ -491,6 +495,7 @@ Growth ties up another \$1,600,000, even though suppliers fund \$560,000 more of
 A few businesses run a negative cycle, because they collect from customers before they pay suppliers. A retailer that is paid by card within 2 days, holds 20 days of inventory, and pays suppliers in 45 days has a cycle of 20 + 2 - 45 = -23 days. Its payables exceed its receivables and inventory combined, so suppliers finance its operations and then some, and growth releases cash instead of using it.
 
 ```drawing
+id: FIG-BAR-00079
 # This retailer is paid 23 days before it pays
 text: A timeline of one purchase by the retailer with a negative cycle. The goods arrive on day 0 and are sold on day 20. The card payment arrives on day 22. The supplier is paid on day 45, so for 23 days the retailer holds the supplier's money.
 timeline 0..45
@@ -557,6 +562,7 @@ Panda receives \$100,000 a day, as about 50 checks averaging \$2,000, and it tak
 A lockbox pays when days saved × daily receipts × the interest rate exceeds its cost. Here the break-even is about 1.9 days, so the bank's estimate has some room for error.
 
 ```drawing
+id: FIG-BAR-00080
 # The lockbox pays once it saves 1.9 days
 text: A line chart of what Panda's lockbox saves in a year by the days of float it cuts. Each day saves $6,000 of interest. The fees are $11,475 at any level, so the lockbox breaks even at about 1.9 days. At the 2.5 days that the bank expects, it saves $15,000.
 chart h=460 x=0..3 y=0..18000:6000 $ xt="0 0, 1 1 day, 2 2 days, 3 3 days"

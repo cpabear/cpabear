@@ -91,6 +91,7 @@ The **Federal Unemployment Tax Act (FUTA)** tax is paid **only by the employer**
 Each of these taxes reaches a different part of a worker's pay. In 2026, Social Security tax stops at \$184,500 (\$192,300 in 2027), Medicare tax never stops, the additional Medicare tax is withheld only from pay above \$200,000, and FUTA covers only the first \$7,000.
 
 ```drawing
+id: FIG-REG-00073
 # Which part of the pay each tax reaches
 text: Four bars, one for each tax in 2026. Social Security, 6.2% from each side, covers the first $184,500. Medicare, 1.45% from each side, covers every dollar. Additional Medicare tax, 0.9% from the employee only, is withheld from wages over $200,000. FUTA, usually 0.6% from the employer only, covers the first $7,000.
 slide: reg/5.1/four
@@ -141,6 +142,7 @@ Self-employed people pay both halves of Social Security and Medicare themselves,
 Compare \$100 of earnings, below the Social Security wage base. An employee pays \$7.65 of FICA on it, and the employer adds another \$7.65. A self-employed person pays 15.3% × \$92.35 = \$14.13, and nobody adds anything.
 
 ```drawing
+id: FIG-REG-00074
 # The same $100, earned in two ways
 text: Two bars. As an employee, the worker keeps $92.35 of $100 before income tax and pays $7.65 of FICA, and the business adds $7.65. As a contractor, the worker keeps $85.87 before income tax and pays $14.13 of self-employment tax, and the business adds nothing.
 slide: reg/5.1/hundred/2
@@ -200,6 +202,7 @@ The income tax and employee FICA an employer withholds are held **in trust** for
 > **Example:** Kodiak Corp. leaves \$77,200 of quarterly payroll taxes unpaid: \$44,000 of federal income tax withheld from employees, \$16,000 of employee FICA, \$16,000 of matching employer FICA, and \$1,200 of FUTA. The trust fund recovery penalty reaches the **\$60,000** withheld from employees' paychecks (\$44,000 plus \$16,000), while the remaining **\$17,200** of employer payroll tax stays strictly a corporate debt.
 
 ```drawing
+id: FIG-REG-00075
 # Only the withheld payroll taxes reach a person
 text: A bar of Kodiak Corp.'s $77,200 unpaid payroll taxes split into two parts. The $60,000 withheld from employees' pay ($44,000 income tax plus $16,000 employee FICA) is a personal trust fund penalty. The $17,200 of employer FICA and FUTA stays a corporate debt.
 slide: reg/5.7/trust
@@ -241,6 +244,7 @@ The trust fund recovery penalty equals 100% of the unpaid taxes an employer with
 An employer deposits the income tax it withholds and both shares of FICA on one of two schedules. It does not choose: the schedule for each calendar year is set by the total of these taxes it reported for a **lookback period**, the 12 months ending on June 30 of the prior year. For 2026, the lookback period runs from July 1, 2024, through June 30, 2025.
 
 ```drawing
+id: FIG-REG-00076
 # The taxes of one year set the schedule for another
 text: A timeline of 2024 to 2026. The taxes reported from July 1, 2024, to June 30, 2025, decide whether the employer deposits monthly or semiweekly in 2026. The second half of 2025 does not count.
 timeline 0..36 pad=0
@@ -383,6 +387,7 @@ For a few kinds of workers, the Internal Revenue Code settles the question by st
 **Statutory employees** are treated as employees for FICA even if the common law test would make them independent contractors. They are full-time life insurance sales agents; full-time traveling or city salespeople who take orders for the business from retailers, wholesalers, restaurants, and similar customers; agent or commission drivers who distribute food, beverages other than milk, or laundry services; and home workers who make goods to the business's specifications from materials it supplies. Each must do the work personally, have no substantial investment in facilities other than transportation, and have a continuing relationship with the business. The business withholds and pays Social Security and Medicare tax on their pay, but it does **not withhold income tax**. They receive a Form W-2 with the statutory employee box checked and deduct their business expenses on Schedule C, and they owe no self-employment tax on that pay.
 
 ```drawing
+id: FIG-REG-00077
 # Four kinds of statutory employees
 text: The four kinds of statutory employees: a full-time life insurance agent, a full-time traveling salesperson who takes orders from businesses, a driver who distributes food, laundry, or beverages other than milk, and a home worker who uses the business's materials.
 slide: reg/5.1/statute/2
@@ -464,6 +469,7 @@ Two standards decide whether an employer's offer avoids Penalty B:
 ALEs report their offers of coverage to the IRS and employees on **Forms 1094-C and 1095-C**. The IRS has **6 years** after the due date of those forms (or the date they were filed, if later) to assess an employer shared responsibility payment, and an employer has at least **90 days** to respond to the IRS's first letter proposing one.
 
 ```drawing
+id: FIG-REG-00078
 # Which payment does an employer owe?
 text: Three questions. Is it an applicable large employer? If not, it owes nothing. Did a full-time employee get a premium tax credit? If not, it owes nothing. Did it offer coverage to at least 95% of its full-time employees? If not, it pays for all of them, minus 30. If so, it pays only for each one who got the credit.
 slide: reg/5.2/none
@@ -502,6 +508,7 @@ Whether an employer is an ALE for a year depends on its workforce in the **prior
 > **Example:** In every month of 2025, Grizzly Inc. had 40 full-time employees and 30 part-time employees who each worked 80 hours. The part-time hours total 2,400 a month, or 20 full-time equivalents, so Grizzly averaged 60 and is an ALE for 2026. It risks an employer shared responsibility payment if it does not offer coverage to its full-time employees, but it need not offer coverage to the part-time ones.
 
 ```drawing
+id: FIG-REG-00079
 # Part-time hours take Grizzly over the line
 text: A bar in two parts for each month of 2025: 40 full-time employees and 20 full-time equivalents, which are 2,400 part-time hours divided by 120. The total is 60, over the line at 50.
 slide: reg/5.2/fifty
@@ -599,6 +606,7 @@ Both reductions are figured on the credit before any reduction. An employer with
 Kodiak's \$16,000 is 40% of the premiums it pays, down from 50%.
 
 ```drawing
+id: FIG-REG-00080
 # Above 10 FTEs, the credit shrinks
 text: A line that shows the credit as a share of premiums for a taxable employer with low average wages. It is 50% up to 10 full-time equivalents, then falls in a straight line to zero at 25. With 13, Kodiak Corp. gets 40%.
 chart h=460 x=0..30 y=0..60:20 % xt="0 0 FTEs, 10 10, 13 13, 25 25" left=112 right=40
@@ -684,6 +692,7 @@ The anti-bribery provisions reach payments to a **foreign official**, and the st
 The word instrumentality catches many companies off guard. A business that a foreign government owns or controls and that performs a function the government treats as its own, such as a national oil company, a state-owned utility, or a public hospital, is an instrumentality, so its employees are foreign officials even though they work for a company. Paying a purchasing manager at a state-owned oil company to win a supply contract violates the FCPA just as paying a minister would.
 
 ```drawing
+id: FIG-REG-00081
 # The people who work here are foreign officials
 text: Three kinds of organizations that a foreign government can own or control: a national oil company, a state-owned utility, and a public hospital. Their employees are foreign officials.
 slide: reg/5.3/official/2

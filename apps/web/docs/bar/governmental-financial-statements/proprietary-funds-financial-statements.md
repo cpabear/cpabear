@@ -43,6 +43,7 @@ An **internal service fund** is never required. Management chooses to use one wh
 Enterprise funds are subject to the **major fund** test. A fund is major if its assets plus deferred outflows, liabilities plus deferred inflows, revenues, or expenses are at least 10 percent of the enterprise fund total for that element **and** at least 5 percent of the combined governmental and enterprise fund total for the same element. A government may also present any fund it considers particularly important as major. Internal service funds are never major funds.
 
 ```drawing
+id: FIG-BAR-00183
 # The customer decides the kind of fund
 text: The two kinds of proprietary fund. An enterprise fund, such as a transit system, charges the public. An internal service fund, such as central printing, charges the government's own departments.
 cards h=260
@@ -542,6 +543,7 @@ Fund net position, end of year | $13,960,000
 Two classifications are worth a second look. **Interest expense** on the revenue bonds is nonoperating because it is a financing expense, even though the bonds paid for the utility's core plant. **Connection fees** that only recover the cost of hooking up a new customer are operating revenue; fees that also help pay for system capacity (often called system development or capital recovery fees) are capital contributions.
 
 ```drawing
+id: FIG-BAR-00184
 # The transfer now comes before a new subtotal
 text: A running total for Bear City's water utility. Operating income is $1,380,000. The $150,000 transfer to the General Fund, a noncapital subsidy, comes off first, for a subtotal of $1,230,000. The other nonoperating items add $160,000, so net position goes up by $1,390,000.
 bridge h=420 lines=2 min=1000000 $
@@ -642,6 +644,7 @@ The four categories move several items to different places than FASB uses. Most 
 | Operating grants received | Noncapital financing | Generally operating |
 
 ```drawing
+id: FIG-BAR-00185
 # The new pipes and their bonds share one category
 text: The four categories of a proprietary fund's cash flows, with an example of each for a water utility. Operating has the bills that customers pay. Noncapital financing has the transfer to the General Fund. Capital and related financing has the new pipes and the bonds that paid for them, with their interest. Investing has the interest received.
 cards h=200
@@ -723,6 +726,7 @@ Cash and cash equivalents, end of year | $2,450,000
 The ending cash ties to the statement of net position. Significant noncash investing, capital, and financing activities, such as capital assets contributed by developers or acquired through a lease, are disclosed in a separate schedule rather than in the body of the statement.
 
 ```drawing
+id: FIG-BAR-00186
 # Operations brought in more than the plant took
 text: A running total of cash for Bear City's water utility. It begins the year with $1,370,000. Operating activities bring in $2,670,000. The transfer to the General Fund uses $150,000, and capital and related financing uses $1,525,000. Investing brings in $85,000. Cash ends at $2,450,000.
 bridge h=420 lines=2 $
@@ -817,6 +821,7 @@ Net cash provided by operating activities | $2,670,000
 The direct-method lines come from the same changes. Customers paid \$8,540,000 of revenue less the \$220,000 increase in receivables, or \$8,320,000. Employees were paid \$2,800,000 of personnel cost less the \$40,000 increase in accrued salaries, or \$2,760,000. Suppliers were paid the \$2,960,000 of purchased water, utilities, supplies, and repairs, less the \$30,000 drawn from inventory and the \$40,000 increase in payables, or \$2,890,000.
 
 ```drawing
+id: FIG-BAR-00187
 # Depreciation is the one cost that takes no cash
 text: What the water utility reported next to the cash that moved. Customers were billed $8,540,000 and paid $8,320,000. Employees cost $2,800,000 and were paid $2,760,000. Suppliers cost $2,960,000 and were paid $2,890,000. Depreciation of $1,400,000 took no cash at all.
 columns h=380 $

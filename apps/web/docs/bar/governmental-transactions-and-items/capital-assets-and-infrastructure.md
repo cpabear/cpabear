@@ -220,6 +220,7 @@ Cr. Accumulated Depreciation (Machinery and Equipment)[ca] 60,000
 In the statement of activities, depreciation is charged to the **function** that uses the asset, here public safety. Depreciation of an asset that serves essentially all functions, such as city hall, may be reported as a separate "unallocated depreciation" line. Depreciation of general infrastructure is usually charged to the function that builds and maintains it (often public works) or shown as a separate line.
 
 ```drawing
+id: FIG-BAR-00229
 # The fund counts the whole truck in Year 1
 text: Bear City's $650,000 fire truck in two sets of statements. In the General Fund, all $650,000 is an expenditure in Year 1. In the government-wide statements, $600,000 becomes depreciation expense at $60,000 a year for 10 years, and $50,000 is the salvage value, which is never depreciated.
 stack max=650000 General Fund
@@ -399,6 +400,7 @@ If the lease is paid from a governmental fund, the fund records the lease at com
 **Public-private and public-public partnerships** (GASB 94), such as a contract that lets a private company run a city's parking garage and keep the fees, work differently. The government that hands over the right to operate the facility generally keeps reporting it as a capital asset. A government on the operator side reports an intangible right-to-use asset, which is amortized and, like lease assets, disclosed separately in the capital asset note.
 
 ```drawing
+id: FIG-BAR-00230
 # The lease asset loses $84,000 a year
 text: The carrying amount of Bear City's lease asset, an office leased for 5 years. It starts at $420,000 and falls by $84,000 of amortization a year, to $336,000, $252,000, $168,000, $84,000, and zero.
 columns h=320 $
@@ -455,6 +457,7 @@ Training costs are expensed whatever the stage. The subscription asset equals th
 Bear City subscribes to a permitting system for five years. The present value of the payments is \$400,000, and the city pays \$90,000 at commencement. It also spends \$60,000 configuring and testing the system, \$15,000 choosing the vendor, and \$20,000 training staff. The subscription asset is \$400,000 + \$90,000 + \$60,000 = \$550,000, amortized at \$110,000 a year, and the \$35,000 spent choosing the vendor and training staff is expensed.
 
 ```drawing
+id: FIG-BAR-00231
 # Three costs go in the asset, and two are expensed
 text: The $585,000 that Bear City's permitting system costs. The subscription asset gets $550,000: $400,000 for the present value of the payments, $90,000 paid at commencement, and $60,000 for configuring and testing. The other $35,000, for choosing the vendor and training staff, is expensed.
 slide: bar/14.9/sbita/2
@@ -513,6 +516,7 @@ When computing net capital assets, include every class: land and CIP (which have
 :::
 
 ```drawing
+id: FIG-BAR-00232
 # Infrastructure is about half of what is left
 text: Kodiak County's capital assets at June 30, 20X5. They cost $105,700,000: $52,000,000 of infrastructure, $28,000,000 of buildings, and $25,700,000 of other assets. After depreciation and amortization, $72,920,000 is left: $36,400,000 of infrastructure, $19,600,000 of buildings, and $16,920,000 of other assets.
 stack max=105700000 Cost: $105,700,000
@@ -574,6 +578,7 @@ To use the modified approach, the government must:
 If the requirements stop being met, the government begins depreciating the network **prospectively**, as a change in accounting estimate. The condition assessments and the estimated versus actual preservation costs are presented as RSI (see [Required Supplementary Information](../governmental-financial-statements/required-supplementary-information.md)).
 
 ```drawing
+id: FIG-BAR-00233
 # A road kept in condition needs no depreciation
 text: Two questions about a network of roads. Does a system track and assess it? Is it kept at the condition level that the government set? If either answer is no, the government depreciates the network. If both are yes, it may use the modified approach, which expenses the upkeep in place of depreciation.
 stairs

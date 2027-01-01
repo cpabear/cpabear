@@ -87,6 +87,7 @@ The auditor may also add an emphasis-of-matter paragraph for other matters that 
 **Example.** In February, after year-end but before the report date, a fire destroys Panda Industries' main manufacturing plant. Management discloses the fire and its expected effects in Note 15. The auditor adds an emphasis-of-matter paragraph: "As discussed in Note 15 to the financial statements, the Company's principal manufacturing facility was destroyed by fire in February, Year 2. Our opinion is not modified with respect to this matter."
 
 ```drawing
+id: FIG-AUD-00370
 # The fire came after the year that was audited
 text: A timeline for Panda Industries. The audit covers Year 1. The fire is in February, Year 2, after the year-end and before the report date. Note 15 to the Year 1 statements discloses it, and the report points to that note.
 slide: aud/13.5/fire
@@ -131,6 +132,7 @@ The two matters stay in separate parts of the report. The matter that causes the
 **Example.** Grizzly Industries has not written its inventory down to net realizable value, a material but not pervasive misstatement, so the auditor qualifies its opinion. Grizzly also discloses in Note 11 that, after year-end, it agreed to sell its largest division. The report includes a Basis for Qualified Opinion section on the inventory and an Emphasis of Matter section on the sale, which states that the opinion is not modified with respect to that matter.
 
 ```drawing
+id: FIG-AUD-00371
 # One report, two matters, two places
 text: Two matters in the auditor's report on Grizzly Industries. The overstated inventory goes in the Basis for Qualified Opinion section. The sale of a division, which Note 11 discloses properly, goes in an Emphasis of Matter section.
 slide: aud/13.5/cure/2
@@ -181,6 +183,7 @@ Information that accompanies the statements is **not** reported in an other-matt
 **Example.** Cub Entertainment changed auditors this year. The predecessor issued an unmodified opinion on the Year 1 statements dated March 10, Year 2, and is not reissuing it. The successor's Year 2 report includes an other-matter paragraph: "The financial statements of Cub Entertainment as of and for the year ended December 31, Year 1, were audited by other auditors, whose report dated March 10, Year 2, expressed an unmodified opinion on those statements."
 
 ```drawing
+id: FIG-AUD-00372
 # Each firm answers for the year it audited
 text: A timeline for Cub Entertainment. Another firm audited Year 1 and dated its report March 10, Year 2. The current auditor audits Year 2, and its report on Year 2 has an other-matter paragraph about the Year 1 audit.
 slide: aud/13.5/last
@@ -244,6 +247,7 @@ The wording differs from the other two cases for a reason. A reviewed period get
 **Example.** Cub Entertainment engages Honeycomb & Hollow LLP for its first audit, of Year 2, and presents its internally prepared Year 1 statements, marked "unaudited," for comparison. The report includes an other-matter paragraph such as: "The Year 1 financial statements of Cub Entertainment were not audited, reviewed, or compiled by us, and we assume no responsibility for them."
 
 ```drawing
+id: FIG-AUD-00373
 # What the paragraph says about a prior year without an audit
 text: Three kinds of prior year in a nonissuer's report. If it was reviewed, a review is substantially less in scope than an audit and provides no basis for an opinion. If it was compiled, the accountant did not provide any assurance. If no CPA performed a service, the auditor assumes no responsibility for it.
 slide: aud/13.5/last/3
@@ -283,6 +287,7 @@ When comparative prior-period statements were not audited, reviewed, or compiled
 | **Typical examples** | Change in accounting principle, restatement, special-purpose framework | Predecessor auditor, prior period reviewed, restricted use |
 
 ```drawing
+id: FIG-AUD-00374
 # Which paragraph fits a nonissuer's report?
 text: Three questions, in order, about a matter in a nonissuer's report. Are the statements right, with nothing missing? If not, the opinion is modified, if the problem is material. Is the matter in the statements? If not, it is an other matter, if it helps users understand the audit or the report. Is it fundamental to understanding the statements? If not, no paragraph is needed. If all three are yes, it is an emphasis of matter.
 slide: aud/13.5/which/2

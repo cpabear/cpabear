@@ -96,6 +96,7 @@ A **grantor trust** is one in which the grantor keeps enough control or benefit 
 | Income that is or may be paid to, or accumulated for, the **grantor or the grantor's spouse** | §677 |
 
 ```drawing
+id: FIG-TCP-00088
 # Who pays the tax depends on the kind of trust
 text: Three kinds of trusts and who pays the tax on their income. In a grantor trust, the grantor pays, because the grantor keeps control or a benefit. In a simple trust, the beneficiaries pay on the income, which the trust must pay out to them. In a complex trust, the beneficiaries pay on what they receive, and the trust pays on what it keeps.
 cards h=220
@@ -206,6 +207,7 @@ The §645 election treats a trust that was a grantor trust because the decedent 
 A non-grantor trust is taxed only on income it keeps. It deducts what it distributes, and the beneficiaries report that income on their own returns from Schedule K-1 (Form 1041).
 
 ```mermaid
+%% FIG-TCP-00089
 flowchart TD
     A[Trust Receives Income] --> B{"Income Distributed to Beneficiaries?"}
     B -->|Yes| C["Taxed to Beneficiaries (via K-1)"]
@@ -318,6 +320,7 @@ Deductible expenses reduce DNI whether the trustee charges them to income or to 
 > | **DNI** | **\$80,000** |
 
 ```drawing
+id: FIG-TCP-00090
 # DNI leaves out the gain that stays in corpus
 text: From the Kodiak Family Trust's taxable income before the distribution deduction to its DNI. It starts at $95,900. Adding back the $100 exemption and $9,000 of net tax-exempt interest, and taking out the $25,000 capital gain, leaves DNI of $80,000.
 bridge h=400 $
@@ -436,6 +439,7 @@ $$\text{Trust taxable income} = \text{Gross income} - \text{Deductions} - \text{
 > Dana reports \$60,000 of interest and \$20,000 of dividends. For a simple trust that distributes all of its income, the trust's taxable income is usually just its corpus capital gains less the exemption.
 
 ```drawing
+id: FIG-TCP-00091
 # Dana is taxed on what the trust pays out to her
 text: The Bear Family Trust's $115,000 of income in two bars. It earns $60,000 of interest, $20,000 of dividends, and a $35,000 capital gain. Dana is taxed on the $80,000 of interest and dividends, which the trust pays to her and deducts. The trust is taxed on the $35,000 gain that it keeps, less its $300 exemption.
 stack max=115000 What the trust earns: $115,000
@@ -528,6 +532,7 @@ Distributions carry out each class of income in DNI in proportion to its share o
 > Sam reports \$37,500 + \$15,750 = **\$53,250** and excludes the \$6,750. The trust's distribution deduction is the lesser of \$60,000 or \$80,000, minus the \$6,750 of tax-exempt interest, which is **\$53,250**, matching what Sam reports. The trust's taxable income is \$95,900 - \$53,250 = **\$42,650**: the \$25,000 capital gain plus the \$17,750 of interest and dividends it kept, less the \$100 exemption.
 
 ```drawing
+id: FIG-TCP-00092
 # Sam gets three-quarters of each kind of income
 text: The kinds of income in the Kodiak Family Trust's $80,000 of DNI, and in the $60,000 that Sam receives, which is 75% of it. Interest is $50,000 of DNI and $37,500 of Sam's part. Dividends are $21,000 and $15,750. Tax-exempt interest is $9,000 and $6,750, and he does not pay tax on it.
 columns h=360 $
@@ -551,6 +556,7 @@ small In thousands
 > **Example:** Suppose instead that the Kodiak Family Trust must pay Dana \$50,000 of income each year, and this year it also makes a \$60,000 discretionary distribution to Sam. Dana's first-tier \$50,000 carries out \$50,000 of the \$80,000 of DNI. Only \$30,000 of DNI is left for the second tier, so Sam's \$60,000 carries out \$30,000 of DNI, and the other \$30,000 reaches him tax-free.
 
 ```drawing
+id: FIG-TCP-00093
 # Dana's required income uses the trust's DNI first
 text: The Kodiak Family Trust's $80,000 of DNI and Sam's payment, on one scale. Dana's required $50,000 uses DNI first, which leaves $30,000. Sam receives $60,000, so $30,000 of it is taxed and the other $30,000 is tax-free.
 stack max=80000 The trust's DNI: $80,000
@@ -686,12 +692,13 @@ Tax benefits the trust can no longer use pass to the beneficiaries who receive i
 > **Example:** The Cub Family Trust terminates in 2026, when its income beneficiary dies, and distributes all of its property to Pat, the remainderman. It has a \$12,000 long-term capital loss carryover from earlier years that it never used. Pat reports the \$12,000 as a long-term capital loss carryover on her own 2026 return, where it offsets her capital gains and up to \$3,000 of ordinary income, with the rest carried forward.
 
 ```drawing
+id: FIG-TCP-00094
 # A trust's last tax items go with its property
 text: What the beneficiaries take over when a trust ends. The gains of the final year are taxed to them through DNI. Unused loss carryovers, such as Pat's $12,000 capital loss from the Cub Family Trust, carry forward on their returns. Excess deductions count only in the year in which the trust ends.
-cards
-- :trending-up: Final gains ;; Taxed to them // through DNI
-- :trending-down: Unused losses ;; Carry forward on // their returns
-- :receipt: Excess deductions ;; Count only in // the final year
+cards h=220
+- ![coins] Final gains ;; Taxed to them // through DNI
+- ![coins-down] Unused losses ;; Carry forward on // their returns
+- ![receipts] Excess deductions ;; Count only in // the final year
 ```
 
 <MultipleChoice id="MCQ-TCP-00460">

@@ -84,6 +84,7 @@ A **positive confirmation** asks the confirming party to respond **in every case
 Say that Koala Stores owes Bear Co. \$42,000 according to Bear's records. The two forms put the question to Koala in different ways:
 
 ```drawing
+id: FIG-AUD-00205
 # The same balance, asked in two ways
 text: Two confirmation requests from Bear Co. to its customer, Koala Stores. The blank form leaves the amount empty for Koala to fill in, so Koala has to look it up. The formatted form states the $42,000 in Bear's records and asks whether Koala agrees, which it could sign without checking.
 slide: aud/8.7/forms
@@ -199,6 +200,7 @@ Letters to the entity's lawyers about litigation are a related form of external 
 **Example:** Bear Co., a nonissuer, has three banks and 365 customers. The auditor sends positive confirmations to all three banks, positive confirmations to the 25 largest customers (78% of receivables), and negative confirmations to the other 340 customers, whose balances are all under \$5,000. The negative requests are acceptable as the only substantive procedure for those small balances because all four conditions are met: the auditor assessed the risk as low and tested controls over billing and cash receipts, the balances are small and similar, few exceptions are expected, and nothing suggests customers would ignore the requests. If Bear Co. were an issuer, the negative requests would have to be combined with other substantive procedures.
 
 ```drawing
+id: FIG-AUD-00206
 # 25 of Bear's 365 customers owe most of its receivables
 text: Two bars. The first splits Bear Co.'s 365 customers into 25 that get positive requests and 340 that get negative ones. The second splits its receivables: the 25 customers owe 78% of them, and the 340 owe the other 22%. Under the AICPA's rules, the negative requests may stand alone for the 340, because all four conditions are met. Under the PCAOB's, they never may.
 stack max=365 365 customers
@@ -285,24 +287,25 @@ The value of a confirmation depends on management having no opportunity to inter
 A client who insists on mailing the requests, or a response that arrives at the client's office, undermines the evidence.
 
 ```drawing
+id: FIG-AUD-00207
 # The request and the reply never pass through the client
 text: The auditor picks the balances, checks the addresses, and sends the request straight to the bank or customer, which answers from its own records and sends the reply straight back to the auditor. The client may authorize the request, which banks often require, but never sends it.
 slide: aud/8.7/direct
-svg h=560
-<g><icon name="briefcase-business" x="210" y="70" size="84" /><text x="210" y="212" text-anchor="middle" font-weight="500">The auditor</text><text x="210" y="262" text-anchor="middle" class="ax">Picks the balances and</text><text x="210" y="308" text-anchor="middle" class="ax">checks the addresses</text></g>
-<g><icon name="landmark" x="1430" y="70" size="84" /><text x="1430" y="212" text-anchor="middle" font-weight="500">The bank or customer</text><text x="1430" y="262" text-anchor="middle" class="ax">Answers from its</text><text x="1430" y="308" text-anchor="middle" class="ax">own records</text></g>
-<g><icon name="building-2" x="820" y="350" size="84" /><text x="820" y="492" text-anchor="middle" font-weight="500">The client</text><text x="820" y="542" text-anchor="middle" class="ax">May authorize it, but never sends it</text></g>
-<pointer from="330 96" to="1310 96" class="green" bend="-0.04" /><text x="820" y="42" text-anchor="middle">1. The request</text>
-<pointer from="1310 136" to="330 136" class="green" bend="-0.04" /><text x="820" y="212" text-anchor="middle">2. The reply</text>
-<pointer from="910 390" to="1260 330" class="gray" bend="0.12" />
+svg h=640
+<picture name="audit" x="210" y="210" width="220" height="210" /><text x="210" y="266" text-anchor="middle" font-weight="500">The auditor</text><text x="210" y="316" text-anchor="middle" class="ax">Picks the balances and</text><text x="210" y="362" text-anchor="middle" class="ax">checks the addresses</text>
+<picture name="teller" x="1430" y="210" width="230" height="200" /><text x="1430" y="266" text-anchor="middle" font-weight="500">The bank or customer</text><text x="1430" y="316" text-anchor="middle" class="ax">Answers from its</text><text x="1430" y="362" text-anchor="middle" class="ax">own records</text>
+<picture name="office" x="820" y="520" width="200" height="190" /><text x="820" y="576" text-anchor="middle" font-weight="500">The client</text><text x="820" y="626" text-anchor="middle" class="ax">May authorize it, but never sends it</text>
+<pointer from="340 96" to="1290 96" class="green" bend="-0.04" /><text x="820" y="42" text-anchor="middle">1. The request</text>
+<pointer from="1290 136" to="340 136" class="green" bend="-0.04" /><text x="820" y="212" text-anchor="middle">2. The reply</text>
+<pointer from="930 430" to="1270 376" class="gray" bend="0.12" />
 [phone]
-svg w=760 h=940
-<g><icon name="briefcase-business" x="80" y="10" size="84" /><text x="170" y="42" font-weight="500">The auditor</text><text x="170" y="90" class="ax">Picks the balances and</text><text x="170" y="136" class="ax">checks the addresses</text></g>
-<g><icon name="landmark" x="80" y="420" size="84" /><text x="170" y="452" font-weight="500">The bank or customer</text><text x="170" y="500" class="ax">Answers from its own records</text></g>
-<g><icon name="building-2" x="80" y="790" size="84" /><text x="170" y="822" font-weight="500">The client</text><text x="170" y="870" class="ax">May authorize the request,</text><text x="170" y="916" class="ax">but never sends it</text></g>
-<pointer from="58 115" to="58 398" class="green" bend="0.06" /><text x="170" y="246">1. The request goes down</text>
-<pointer from="102 398" to="102 115" class="green" bend="0.06" /><text x="170" y="304">2. The reply comes back</text>
-<pointer from="80 768" to="80 525" class="gray" bend="0.08" />
+svg w=760 h=990
+<picture name="audit" x="84" y="160" width="160" height="160" /><text x="190" y="56" font-weight="500">The auditor</text><text x="190" y="104" class="ax">Picks the balances and</text><text x="190" y="150" class="ax">checks the addresses</text>
+<picture name="teller" x="84" y="590" width="160" height="146" /><text x="190" y="504" font-weight="500">The bank or customer</text><text x="190" y="552" class="ax">Answers from its own records</text>
+<picture name="office" x="84" y="984" width="160" height="150" /><text x="190" y="880" font-weight="500">The client</text><text x="190" y="928" class="ax">May authorize the request,</text><text x="190" y="974" class="ax">but never sends it</text>
+<pointer from="62 180" to="62 426" class="green" bend="0.06" /><text x="190" y="290">1. The request goes down</text>
+<pointer from="106 426" to="106 180" class="green" bend="0.06" /><text x="190" y="348">2. The reply comes back</text>
+<pointer from="84 812" to="84 612" class="gray" bend="0.08" />
 ```
 
 Peregrine Financial Group, a futures broker that held its customers' money, shows what happens when the client is allowed in. In the audit for 2011, [the CFTC found](https://www.cftc.gov/PressRoom/PressReleases/6675-13), its auditor "relied on Peregrine's accounting staff to prepare the confirmation request and identify the proper recipient." According to the CFTC, the request went to "a post office box that was secretly controlled by" its chief executive, who forged a bank employee's signature and confirmed a false balance. In July 2012, [the CFTC said](https://www.cftc.gov/PressRoom/PressReleases/6300-12), Peregrine claimed to hold more than \$220 million of its customers' money and held about \$5.1 million.
@@ -368,6 +371,7 @@ If the refusal is **unreasonable**, or alternative procedures cannot provide suf
 **Example:** Grizzly Inc.'s management refuses to let the auditor confirm balances with its five largest customers, saying the customers would take their business elsewhere if they received audit confirmations. The auditor finds the explanation unreasonable, because confirmations are routine business practice, and tells the audit committee. Alternative procedures (subsequent cash receipts, shipping documents, contracts) do not provide enough evidence for these material balances, so the auditor issues a qualified opinion because of the scope limitation.
 
 ```drawing
+id: FIG-AUD-00208
 # After a refusal, the other evidence decides
 text: Two outcomes after management refuses to allow a confirmation. If alternative procedures give enough evidence, the refusal does not by itself limit the scope of the audit, but an unreasonable one still goes to those charged with governance. If they do not, as at Grizzly, the auditor tells those charged with governance, and the usual result is a scope limitation, with a qualified opinion or a disclaimer.
 slide: aud/8.7/refuse/2
@@ -445,6 +449,7 @@ When restrictive language raises doubt, the auditor may ask the respondent to cl
 **Example:** Polar Inc.'s bank confirms a \$2,000,000 loan balance and adds, "This information is provided as a courtesy and without liability." The auditor can rely on the reply. A second bank confirms a deposit balance but adds, "This response may not include all accounts or obligations." That wording undercuts the completeness of the reply, so the auditor asks the bank to clarify and reads Polar's loan agreements and board minutes for borrowings that might be missing.
 
 ```drawing
+id: FIG-AUD-00209
 # One bank protects itself, and the other doubts its answer
 text: Two bank replies about Polar. The first confirms a $2,000,000 loan and says that the information is provided as a courtesy and without liability, which only protects the bank, so the auditor can rely on it. The second confirms a deposit and says that the response may not include all accounts or obligations, which casts doubt on the answer, so the auditor asks the bank to clarify.
 slide: aud/8.8/bank
@@ -493,6 +498,7 @@ An **exception** is a response that differs from the entity's records. Not every
 **Example:** Bear Co.'s auditor sends positive confirmations to 30 customers. Twenty-five agree without exception. Three report payments mailed before year-end that arrived in January, which the auditor verifies in the January cash receipts records. One customer disputes a \$12,000 invoice for goods it returned as defective in November; receiving records show the return arrived but was never recorded, so the auditor proposes a \$12,000 reduction of receivables. The last customer reports owing nothing on a recorded \$45,000 balance, and investigation shows that a sales manager recorded a fictitious sale. That finding triggers expanded fraud procedures.
 
 ```drawing
+id: FIG-AUD-00210
 # Five replies do not match, and two of them are misstatements
 text: The replies of Bear's 30 customers, one dot for each. 25 agree. 3 paid before year-end and the money came in January, a timing difference that the auditor checks in the January cash receipts. 1 returned $12,000 of goods in November, which nobody recorded, so receivables are reduced by $12,000. 1 owes nothing on a $45,000 balance, a fictitious sale, so the auditor expands the fraud procedures.
 slide: aud/8.8/five/4
@@ -554,6 +560,7 @@ When a positive confirmation is not returned, the auditor sends a second request
 One exception matters. If the auditor has decided that a response to a positive confirmation is **necessary** to obtain sufficient evidence (for example, to confirm the terms of a large, unusual sale), alternative procedures will not provide that evidence. Without the response, the auditor must consider the effect on the audit and the opinion.
 
 ```drawing
+id: FIG-AUD-00211
 # When a positive request gets no reply
 text: Two questions after a positive request goes unanswered. If a second request brings a reply, the auditor evaluates it. If not, and the auditor had decided that a reply is necessary, nothing else will do, and the auditor considers the effect on the audit and the opinion. Otherwise, the auditor performs alternative procedures, of which cash received after year-end is the strongest.
 slide: aud/8.8/koala/2

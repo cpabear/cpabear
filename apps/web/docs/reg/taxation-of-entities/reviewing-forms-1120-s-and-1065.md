@@ -341,6 +341,7 @@ The items fall into four groups, and each has a reason:
 - **Items 14 to 16 depend on a fact:** what the loan bought, what the boiler sold for, and what is rented out for how long.
 
 ```drawing
+id: FIG-REG-00261
 # What waits for items 5 to 10 on the owner's return
 text: Three groups. Dividends and the long-term gain meet a rate of their own. The Section 179 deduction, the gift, and the bank interest each count toward a limit. The interest on a city's bonds is not taxed, but it still raises basis.
 slide: reg/13.4/own/2
@@ -360,6 +361,7 @@ buckets h=190
 The boiler shows how much one fact can change. At \$23,000, its gain is split between the two places. Had it sold for \$5,000, there would be no recapture: the \$3,000 loss would be a §1231 loss on Schedule K, and nothing would go on page 1.
 
 ```drawing
+id: FIG-REG-00262
 # One boiler, two prices
 text: Two bars for a boiler with an adjusted basis of $8,000. Sold for $23,000, it has a gain of $15,000: $12,000 of recapture on page 1 and a $3,000 Section 1231 gain on Schedule K. Sold for $5,000, it has a loss of $3,000, all of it on Schedule K.
 slide: reg/13.4/loan/4
@@ -418,6 +420,7 @@ The last four are about an owner who works in the business. An S corporation sha
 | 20. Net earnings from self-employment | None | Schedule K, line 14a |
 
 ```drawing
+id: FIG-REG-00263
 # Item 19: the same bonus, deducted in two different years
 text: A timeline of 2026 and 2027. Each shop sets Clara's $10,000 bonus in December 2026 and pays it in January 2027. Panda Tea Partners deducts it in 2026, when it is accrued. Panda Tea Inc. deducts it in 2027, when Clara is paid.
 slide: reg/13.4/late
@@ -515,6 +518,7 @@ The \$70,000 has two names, wages for the shareholder and a guaranteed payment f
 For tax year 2023, the IRS estimates that S corporations filed about 5.4 million returns. About 96% of them had an amount for ordinary business income or loss, and about 54% had nondeductible expenses. Far fewer had the common separately stated items: about 22% passed through charitable contributions, 21% interest, 11% a §179 deduction, and 4% a net §1231 gain or loss. (The counts are in [Publication 5108](https://www.irs.gov/pub/irs-pdf/p5108.pdf). The percentages are ours.) So on more than half of the returns, somebody had to decide that an expense in the books was not deductible, which is a good reason to read the expense accounts one by one.
 
 ```drawing
+id: FIG-REG-00264
 # What S corporations put on their returns
 text: Five columns, for every 100 S corporation returns for tax year 2023. About 96 had ordinary business income or loss, 54 had nondeductible expenses, 22 had charitable contributions, 21 had interest, and 11 had a Section 179 deduction.
 slide: reg/13.4/nobody/4
@@ -992,6 +996,7 @@ Some messages are about an amount that somebody entered, and others are about a 
 **Message 4: the bill of sale.** In October, a collector paid \$45,000 for an old hand press that Inkpaw had used for years. The depreciation schedule shows a cost of \$40,000 and \$30,000 of depreciation, so the adjusted basis was \$10,000 and the gain is \$35,000. The first \$30,000, up to the depreciation taken, is §1245 recapture. It stays on page 1, but on line 6, from Form 4797, Part II. The other \$5,000, the part of the price above the original cost, is §1231 gain and goes to Schedule K, line 10. Ordinary business income **decreases \$5,000**. Now change the price: at \$35,000, the gain would be \$25,000, less than the depreciation taken, so all of it would be recapture and line 10 would be zero.
 
 ```drawing
+id: FIG-REG-00265
 # The gain on the press has two parts
 text: The $45,000 price of the old press as a bar in three parts. The first $10,000 is its adjusted basis. The next $30,000, up to the depreciation taken, is ordinary income on page 1, line 6. The last $5,000, above the original cost, is Section 1231 gain on Schedule K, line 10.
 slide: reg/12.8/press/3
@@ -1008,6 +1013,7 @@ stack max=45000 The price: $45,000
 **Message 6: the amendment.** The partners shared profits and losses 60% to Goldie and 40% to Mabel until July 1. On that day Mabel put in another \$30,000 of cash, and they signed an amendment that made it 50% each from then on. Percentages may change during a year, so the message is only a question, but its answer is that both K-1s are wrong: the draft gave each partner half of the whole year. A partnership closes its books at the change unless the partners agree to prorate, and these two did not. With the other corrections made, the books show:
 
 ```drawing
+id: FIG-REG-00266
 # The books close at the change
 text: Ordinary business income in two columns, one for each half of 2026. From January to June, $80,000 is shared $48,000 to Goldie and $32,000 to Mabel. From July to December, $120,000 is shared $60,000 to each.
 slide: reg/12.8/shares/2
@@ -1087,6 +1093,7 @@ The five papers bring line 23 to \$200,000:
 **Message 1 clears by itself.** The preparer built Schedule M-1 from the books: \$208,000 of net income plus Goldie's \$60,000, which the books call a guaranteed payment, for \$268,000. The return had no guaranteed payment on Schedule K, and that was the whole gap. Now the Analysis of Net Income (Loss) is \$200,000 + \$15,000 + \$60,000 + \$5,000 = **\$280,000**, and Schedule M-1 is \$220,000 + \$60,000 = **\$280,000**. Book income went up by \$12,000 because the books had called the roof a repair too. So this check could never have found the roof. It compares the return with the books, and when both have the same mistake, it passes.
 
 ```drawing
+id: FIG-REG-00267
 # Now both totals are $280,000
 text: Two bars of the same length, $280,000. Schedule M-1 is $220,000 of book income, with the roof corrected, and Goldie's $60,000 guaranteed payment. The Analysis of Net Income (Loss) is $200,000 of ordinary business income, the $60,000 guaranteed payment, and $20,000 for the apartments and the press's Section 1231 gain.
 slide: reg/12.8/rerun/3
@@ -1106,6 +1113,7 @@ stack max=280000 Schedule K, added up
 **Message 8 needs only a note.** After the corrections, Goldie's capital account ends at -\$10,000, so the message comes back. Nothing is wrong. Inkpaw owes the bank \$200,000, and Goldie and Mabel would each have to repay half of it. Goldie's outside basis is the capital account plus that share of the debt, -\$10,000 + \$100,000 = \$90,000, and it is outside basis, not tax capital, that can never go below zero. Leave the balance as it is, and write down what you found and which paper shows it.
 
 ```drawing
+id: FIG-REG-00268
 # Goldie's basis is well above zero
 text: A line marks zero. Goldie's tax capital account is a short bar that ends $10,000 below it. Half of the bank loan, $100,000, is a long bar that starts at the same place, $10,000 below zero, and ends at $90,000, Goldie's outside basis.
 slide: reg/12.8/note/3
@@ -1364,6 +1372,7 @@ Each shareholder's K-1 shows a pro rata share of every Schedule K item, based on
 Line 18 is now \$220,000 + \$4,000 + \$18,000 - \$40,000 - \$12,000 = **\$190,000**, which agrees with Schedule M-1. Notice what the M-1 check could and could not catch. Moving the capital gain, the contributions, and the §179 deduction between page 1 and Schedule K changed ordinary business income by \$34,000 but left line 18 untouched, because line 18 includes both. Only turning a deduction into a nondeductible expense changed line 18. A clean reconciliation therefore does not prove the classification is right; the account-level diagnostics and your own reading of the source data do that.
 
 ```drawing
+id: FIG-REG-00269
 # Moving items changes only page 1
 text: Ordinary business income and Schedule K, line 18, at three points. In the draft, they are $174,000 and $178,000. Once the gain, the contributions, and the Section 179 deduction are moved, ordinary business income is $208,000 and line 18 is still $178,000. Once the nondeductible items are taken out, they are $220,000 and $190,000.
 slide: reg/13.10/mone/6
@@ -1537,6 +1546,7 @@ As before, work each message yourself before reading on.
 **Message 5: Schedule M-1 does not reconcile.** The workpaper reconciliation is \$317,000 of book income, plus the \$60,000 guaranteed payment (line 3) and \$2,000 of nondeductible meals (line 4b), less \$5,000 of tax-exempt interest (line 6a) and \$15,000 of excess tax depreciation (line 7a), for \$359,000. The \$155,000 gap breaks down into three errors already found: the \$60,000 guaranteed payment missing from Schedule K, plus the \$100,000 of draws deducted, less the \$5,000 of tax-exempt interest counted as taxable. The land gain is not part of the gap, because moving it from page 1 to line 10 keeps it within the lines the analysis adds up. Once messages 1, 2, and 4 are fixed, the M-1 reconciles with no adjustment of its own.
 
 ```drawing
+id: FIG-REG-00270
 # Three errors explain the whole gap
 text: The way from the draft's total to Schedule M-1. The draft's Analysis of Net Income (Loss) shows $204,000. Adding the $60,000 guaranteed payment and the $100,000 of draws, and taking away the $5,000 of tax-exempt interest, gives the $359,000 on Schedule M-1.
 bridge h=360 $

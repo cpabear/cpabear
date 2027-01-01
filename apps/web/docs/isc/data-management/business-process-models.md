@@ -79,6 +79,7 @@ A **flowchart** shows a process as steps connected by arrows, with the documents
 | **Off-page connector** | The flow continues on another page | A pentagon shaped like home plate, which Mermaid lacks; here, the small circle |
 
 ```mermaid
+%% FIG-ISC-00062
 flowchart TB
     A@{ shape: doc, label: "Vendor<br/>invoice" } --> B@{ shape: sl-rect, label: "Clerk keys<br/>invoice" }
     B --> C["ERP compares<br/>invoice, PO,<br/>and receipt"]
@@ -147,6 +148,7 @@ A **data flow diagram (DFD)** shows how data moves, not the order in which thing
 Drawing styles differ only in shapes (Gane and Sarson draw processes as rounded rectangles, Yourdon and DeMarco as circles). A **context diagram** shows the whole process as one process, numbered 0, with the external entities around it. It marks the system's boundary: what comes in and what goes out.
 
 ```mermaid
+%% FIG-ISC-00063
 flowchart LR
     V["Vendor"] -->|Invoice| P("0<br/>Approve vendor<br/>invoices")
     U["Purchasing"] -->|PO and receipt| P
@@ -156,6 +158,7 @@ flowchart LR
 A **level 0** diagram opens that process into its main processes and adds the data stores. (Some texts call these two levels 0 and 1 instead.) Its inputs and outputs must match the context diagram's, a rule called **balancing**: the invoice still comes from the vendor, and the exception still goes to Purchasing.
 
 ```mermaid
+%% FIG-ISC-00064
 flowchart LR
     V["Vendor"] -->|Invoice| P1("1<br/>Record<br/>invoice")
     D1@{ shape: datastore, label: "D1 Vendor master" } -->|Vendor<br/>data| P1
@@ -212,23 +215,24 @@ Each has its use. A physical DFD records the current implementation, workarounds
 **Example:** a physical DFD of Polar Inc.'s invoice recording would show the AP clerk receiving each invoice as an emailed PDF and keying it into the ERP system, and, if the clerk also logged each invoice in a spreadsheet, as the case in [Reconciling and Improving Processes](./reconciling-and-improving-processes.md#the-walkthrough-notes) finds, that spreadsheet too. The logical DFD shows only "1 Record invoice" writing invoice data to "D2 Open payables." The spreadsheet has no place in the logical design, because it performs no business function of its own, which is a clue that it can go.
 
 ```drawing
+id: FIG-ISC-00065
 # The logical diagram has no place for the spreadsheet
 text: Polar Inc.'s invoice recording, drawn twice. The physical diagram shows how it runs today: an invoice arrives as an emailed PDF, the AP clerk keys it, and it goes to the ERP system and to a side spreadsheet. The logical diagram shows only what must happen: invoice data goes to process 1, Record invoice, which writes to the data store D2, Open payables. The spreadsheet is not there, a clue that it can go.
-svg h=470
-<text x="0" y="60" font-weight="500">Physical</text><text class="ax" x="0" y="108">How it runs today</text>
-<icon name="mail" x="620" y="14" size="64" /><road y="46" from="730" to="930" /><icon name="user" x="1040" y="14" size="64" /><road y="46" from="1150" to="1330" /><icon name="database" x="1420" y="14" size="64" /><icon name="sheet" x="1530" y="14" size="64" class="green" />
-<text x="620" y="136" text-anchor="middle">Emailed PDF</text><text x="1040" y="136" text-anchor="middle">AP clerk keys it</text><text x="1475" y="136" text-anchor="middle"><tspan x="1475">ERP system and</tspan><tspan x="1475" dy="46" fill="var(--green-text)">a spreadsheet</tspan></text>
-<text x="0" y="330" font-weight="500">Logical</text><text class="ax" x="0" y="378">What has to happen</text>
-<icon name="file-text" x="620" y="284" size="64" /><road y="316" from="730" to="930" /><icon name="pencil-line" x="1040" y="284" size="64" /><road y="316" from="1150" to="1330" /><icon name="database" x="1475" y="284" size="64" />
-<text x="620" y="406" text-anchor="middle">Invoice data</text><text x="1040" y="406" text-anchor="middle">1 Record invoice</text><text x="1475" y="406" text-anchor="middle">D2 Open payables</text>
+svg h=622
+<text x="0" y="136" font-weight="500">Physical</text><text class="ax" x="0" y="184">How it runs today</text>
+<picture name="envelope" x="620" y="154" width="140" height="140" /><road y="122" from="730" to="930" /><picture name="clerk" x="1040" y="154" width="140" height="140" /><road y="122" from="1150" to="1290" /><picture name="database" x="1395" y="154" width="140" height="140" /><picture name="spreadsheet" x="1555" y="154" width="140" height="140" />
+<text x="620" y="212" text-anchor="middle">Emailed PDF</text><text x="1040" y="212" text-anchor="middle">AP clerk keys it</text><text x="1475" y="212" text-anchor="middle"><tspan x="1475">ERP system and</tspan><tspan x="1475" dy="46" fill="var(--green-text)">a spreadsheet</tspan></text>
+<text x="0" y="482" font-weight="500">Logical</text><text class="ax" x="0" y="530">What has to happen</text>
+<picture name="invoice" x="620" y="500" width="140" height="140" /><road y="468" from="730" to="930" /><picture name="pen-change" x="1040" y="500" width="140" height="140" /><road y="468" from="1150" to="1330" /><picture name="database" x="1475" y="500" width="140" height="140" />
+<text x="620" y="558" text-anchor="middle">Invoice data</text><text x="1040" y="558" text-anchor="middle">1 Record invoice</text><text x="1475" y="558" text-anchor="middle">D2 Open payables</text>
 [phone]
-svg h=640 w=760
+svg h=706 w=760
 <text x="0" y="36" font-weight="500">Physical: how it runs today</text>
-<icon name="mail" x="110" y="80" size="64" /><road y="112" from="180" to="290" /><icon name="user" x="370" y="80" size="64" /><road y="112" from="440" to="530" /><icon name="database" x="590" y="80" size="64" /><icon name="sheet" x="690" y="80" size="64" class="green" />
-<text class="sm" x="110" y="194" text-anchor="middle"><tspan x="110">Emailed</tspan><tspan x="110" dy="42">PDF</tspan></text><text class="sm" x="370" y="194" text-anchor="middle"><tspan x="370">AP clerk</tspan><tspan x="370" dy="42">keys it</tspan></text><text class="sm" x="640" y="194" text-anchor="middle"><tspan x="640">ERP system and</tspan><tspan x="640" dy="42" fill="var(--green-text)">a spreadsheet</tspan></text>
-<text x="0" y="376" font-weight="500">Logical: what has to happen</text>
-<icon name="file-text" x="110" y="420" size="64" /><road y="452" from="180" to="290" /><icon name="pencil-line" x="370" y="420" size="64" /><road y="452" from="440" to="560" /><icon name="database" x="640" y="420" size="64" />
-<text class="sm" x="110" y="534" text-anchor="middle"><tspan x="110">Invoice</tspan><tspan x="110" dy="42">data</tspan></text><text class="sm" x="370" y="534" text-anchor="middle"><tspan x="370">1 Record</tspan><tspan x="370" dy="42">invoice</tspan></text><text class="sm" x="640" y="534" text-anchor="middle"><tspan x="640">D2 Open</tspan><tspan x="640" dy="42">payables</tspan></text>
+<picture name="envelope" x="100" y="200" width="130" height="130" /><road y="134" from="180" to="276" /><picture name="clerk" x="350" y="200" width="130" height="130" /><road y="134" from="430" to="506" /><picture name="database" x="568" y="200" width="104" height="104" /><picture name="spreadsheet" x="692" y="200" width="116" height="116" />
+<text class="sm" x="100" y="246" text-anchor="middle"><tspan x="100">Emailed</tspan><tspan x="100" dy="42">PDF</tspan></text><text class="sm" x="350" y="246" text-anchor="middle"><tspan x="350">AP clerk</tspan><tspan x="350" dy="42">keys it</tspan></text><text class="sm" x="630" y="246" text-anchor="middle"><tspan x="630">ERP system and</tspan><tspan x="630" dy="42" fill="var(--green-text)">a spreadsheet</tspan></text>
+<text x="0" y="440" font-weight="500">Logical: what has to happen</text>
+<picture name="invoice" x="100" y="604" width="130" height="130" /><road y="538" from="180" to="276" /><picture name="pen-change" x="350" y="604" width="130" height="130" /><road y="538" from="430" to="540" /><picture name="database" x="630" y="604" width="120" height="120" />
+<text class="sm" x="100" y="650" text-anchor="middle"><tspan x="100">Invoice</tspan><tspan x="100" dy="42">data</tspan></text><text class="sm" x="350" y="650" text-anchor="middle"><tspan x="350">1 Record</tspan><tspan x="350" dy="42">invoice</tspan></text><text class="sm" x="630" y="650" text-anchor="middle"><tspan x="630">D2 Open</tspan><tspan x="630" dy="42">payables</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00288">
@@ -280,6 +284,7 @@ A logical DFD states what a process must do, its activities and the data they us
 | **Message flow** | Communication between pools | A dashed arrow starting from a small circle |
 
 ```mermaid
+%% FIG-ISC-00066
 flowchart LR
     V["Vendor"]
     subgraph POLAR["Polar Inc."]
@@ -359,6 +364,7 @@ The difference matters when reading a model. Activities after a parallel split r
 **Example:** after "Receive order," Bear Co.'s order process splits at a parallel gateway into "Check credit" (4 hours) and "Check inventory" (3 hours), and a second parallel gateway merges the two paths before "Release order." Every order gets both checks, it is released only after both are done, and the checks together take 4 hours rather than 7. Drawn with exclusive gateways, the same diagram would mean that each order gets one check or the other.
 
 ```drawing
+id: FIG-ISC-00067
 # Two checks at once take 4 hours, not 7
 text: Bear Co.'s two order checks on a time line in hours. After a parallel gateway, the credit check, 4 hours, and the inventory check, 3 hours, start together, and the order is released at hour 4, when the longer one is done. One after the other, the two checks would take 7 hours.
 timeline 0..7 pad=0
@@ -444,6 +450,7 @@ A boundary event sits on the edge of an activity and fires while the activity is
 A review often uses more than one model, each for the question it answers best. A DFD at level 0 or below shows every data store each process reads and writes, which makes it the starting point for planning tests of who can reach the data; the context diagram above it, with the whole process as one process, is too coarse to show any stores. A document flowchart traces each copy of a form from the department that prepares it to every department that receives it, down to the file where it ends. A flowchart or BPMN diagram then shows where the approvals and checks fall in the sequence, and a narrative fills in what no diagram shows, such as how an exception is resolved.
 
 ```drawing
+id: FIG-ISC-00068
 # Each notation answers a different question
 text: A small sketch of each notation, with the part it is best at in green. A flowchart shows the order of the steps and, with diamonds, where they branch. A data flow diagram shows the data each process reads and writes, with data stores drawn as two parallel lines. A BPMN diagram shows who does each step, with a lane for each role.
 svg h=340
@@ -521,6 +528,7 @@ To investigate a model, ask of each step whether it adds value, whether it is co
 The checklist already raises two questions about the diagrams above. The flowchart's loop from the buyer back to the match is rework: if 225 of the 1,500 invoices a month (15%) fail the first match, someone should ask why (out-of-date PO prices? partial shipments?) instead of simply staffing the exception queue. And the DFD shows that recording an invoice reads the vendor master file, so whoever can change that file can change whom Polar pays. No diagram shows who that is. The walkthrough must find out, judged against [segregation of duties](../../aud/internal-control/coso-framework.md#segregation-of-duties): authorization, recording, and custody kept apart.
 
 ```drawing
+id: FIG-ISC-00069
 # 15 of every 100 invoices go around again
 text: One hundred invoice icons, 15 of them green. Of Polar Inc.'s 1,500 invoices a month, 225, or 15%, fail the first match and loop back through the buyer. The other 1,275 pass the first time.
 svg h=430
@@ -601,6 +609,7 @@ Value-added analysis sorts every step by whom it serves. Value-adding steps deli
 Two measures put numbers on the waiting and the bottlenecks a diagram shows. **Cycle time** is the elapsed time from the start of a process to its end for one item, such as an invoice from receipt to approval for payment. **Touch time** is the time someone, or some system, actually works on the item. Touch time divided by cycle time, often called **cycle time efficiency**, shows how much of the cycle is spent working rather than waiting, and in administrative processes it is usually tiny. An invoice that takes 5 working days of 8 hours (2,400 minutes) to approve but only 12 minutes of work has an efficiency of 12 ÷ 2,400 = 0.5%. Working faster would hardly change the cycle time; removing the waits would.
 
 ```drawing
+id: FIG-ISC-00070
 # 12 minutes of work in a five-day cycle
 text: One bar for the 2,400 minutes, or five working days of 8 hours, that an invoice takes to be approved. For 2,388 of them the invoice waits. For 12 minutes, or 0.5%, someone works on it.
 stack max=2440
@@ -611,6 +620,7 @@ stack max=2440
 **Capacity** is how many items a step can handle in a period. The step with the lowest capacity is the **bottleneck**, and the process as a whole can handle no more than its bottleneck. If invoices are captured at 120 an hour, matched at 90 an hour, and approved at 60 an hour, the process can handle 60 an hour, however fast the other steps run. Adding staff anywhere else adds nothing to the output; it only lengthens the queue in front of the bottleneck. And once the bottleneck is relieved, the next slowest step becomes the limit: an extra approver who raises approval to 90 an hour raises the process to 90, not beyond, because matching, also at 90, now limits it.
 
 ```drawing
+id: FIG-ISC-00071
 # The narrowest step sets the pace
 text: Two pipes with three sections each, as wide as the invoices each step can handle in an hour. With one approver, capture handles 120, matching 90, and approval 60, so the process handles 60. With one more approver, approval rises to 90, so the process handles 90, and matching now limits it too.
 svg h=390

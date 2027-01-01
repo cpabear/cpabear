@@ -162,6 +162,7 @@ The election is made on **Form 2553** (Election by a Small Business Corporation)
 For a calendar-year corporation that wants S status for all of 2027, the window opens at the start of 2026 and closes on March 15, 2027:
 
 ```drawing
+id: FIG-REG-00249
 # Form 2553 can be filed early, but not late
 text: A timeline of 2026 and 2027. A Form 2553 filed from January 1, 2026, to March 15, 2027, makes the corporation an S corporation for all of 2027. One filed after March 15, 2027, counts from 2028.
 slide: reg/13.1/form
@@ -277,6 +278,7 @@ When an election ends mid-year, the year's income is split between the short S y
 Suppose Sun Bear Co., a calendar-year S corporation, earns \$500,000 in 2027, and on May 27 one of its shareholders sells 2% of the stock to a partnership. The election ends that day for every shareholder, however small the sale. The S year has 146 of the 365 days, so by the day it gets \$200,000 of the income, which goes on the shareholders' returns. The C year gets the other \$300,000, which is taxed to Sun Bear at 21%.
 
 ```drawing
+id: FIG-REG-00250
 # One small sale splits the year
 text: A timeline of 2027. Sun Bear Co. is an S corporation until May 26 and has $200,000 of the year's income for those 146 days. A partnership buys 2% of the stock on May 27, and from that day Sun Bear is a C corporation, with $300,000 of income for the last 219 days.
 slide: reg/13.2/broke/2
@@ -353,6 +355,7 @@ An S corporation usually pays no federal income tax. The exceptions apply to for
 The built-in gains tax looks at what the property was worth on the day of the conversion. Say that Den Corp., until then a C corporation, became an S corporation on January 1, 2025, when land that had cost it \$60,000 was worth \$100,000, and that it sells the land in 2028 for \$130,000:
 
 ```drawing
+id: FIG-REG-00251
 # Only the gain from the C corporation years is taxed to Den Corp.
 text: A bar of the $130,000 that Den Corp. gets for its land, in three parts. The first $60,000 is what the land cost. The next $40,000 is gain from before 2025, on which Den Corp. pays the built-in gains tax. The last $30,000 is gain since then, which only its shareholders are taxed on.
 slide: reg/13.3/tax/2
@@ -458,6 +461,7 @@ Because Maya owns more than 2% of the stock, she is treated like a partner for f
 The 2% test looks through the family and across the whole year. A person is a more-than-2% shareholder if he or she owns, or is treated as owning under the family attribution (constructive ownership) rules, more than 2% of the stock on any day of the year. Those attribution rules treat an individual as owning the stock owned by his or her spouse, children, grandchildren, and parents, but not by siblings or grandparents. So the son of a 40% shareholder who works for the corporation is a more-than-2% shareholder even though he owns no stock himself, and the health insurance premiums the corporation pays for him go into his W-2 wages. A shareholder who sold down to 1% in June is still a more-than-2% shareholder for that whole year. An employee who owns exactly 2%, with no relatives who own stock, is not, because the test is more than 2%; his premiums remain a tax-free fringe benefit.
 
 ```drawing
+id: FIG-REG-00252
 # Whose stock counts as yours
 text: Two groups of relatives. Stock owned by your spouse, your children and grandchildren, and your parents counts as yours. Stock owned by your brothers and sisters or your grandparents does not.
 slide: reg/13.9/two
@@ -524,6 +528,7 @@ AAA starts at zero on the first day of the S election and is adjusted each year 
 One timing rule matters in a year when losses and deductions (other than distributions) exceed the items that increase AAA. In applying that year's distributions, AAA is measured before the year's **net negative adjustment**, the amount of that excess, so a distribution can come out of AAA as it stood before the loss. The loss is then subtracted after the distribution and can take AAA below zero. With AAA of \$40,000 at the start of a year, a \$50,000 loss, and a \$30,000 distribution, the whole distribution comes out of AAA, and AAA ends the year at \$40,000 - \$30,000 - \$50,000 = (\$40,000).
 
 ```drawing
+id: FIG-REG-00253
 # The distribution goes first, and the loss can take AAA below zero
 text: AAA during a year with a loss. It starts at $40,000. The $30,000 distribution comes out first, and then the $50,000 loss, which takes AAA to negative $40,000 at the end of the year.
 slide: reg/13.8/lossy/2
@@ -569,6 +574,7 @@ AAA and stock basis start from different amounts and move differently. AAA falls
 > The shareholder has \$40,000 of dividend income and ends with \$20,000 of stock basis.
 
 ```drawing
+id: FIG-REG-00254
 # Bear's $120,000 comes out in three layers
 text: A bar of the $120,000 distribution in the order it comes out. The first $60,000 is AAA, tax free. The next $40,000 is accumulated E&P, a dividend. The last $20,000 is remaining stock basis, tax free.
 slide: reg/13.8/deep
@@ -638,6 +644,7 @@ Because distributions come off **before** losses, a large distribution can use u
 Suppose a shareholder starts the year with \$30,000 of stock basis, receives \$18,000 of distributions, and has a \$20,000 share of the year's loss. Together that is \$8,000 more than the basis. In the law's order, it is the loss that runs out of basis, not the distribution:
 
 ```drawing
+id: FIG-REG-00255
 # The order protects the distribution
 text: Two bars, each of the $18,000 distribution and the $20,000 loss, against $30,000 of basis. In the law's order, the $18,000 distribution is tax free, $12,000 of the loss is deducted, and $8,000 of the loss is suspended. In the wrong order, the $20,000 loss is deducted, $10,000 of the distribution is tax free, and $8,000 of it is taxed as a capital gain.
 slide: reg/13.5/orders/2
@@ -728,6 +735,7 @@ Two refinements of the guarantee rule come up often. First, a shareholder who ac
 Second, what matters is to whom the corporation owes the money, not where the money came from. If a shareholder borrows from a bank personally and lends the proceeds to the corporation, the corporation's debt runs to the shareholder, so the loan creates debt basis even though a bank supplied the cash. The reverse arrangement, a bank loan to the corporation that the shareholder guarantees, does not. A loan to the corporation from anyone else, such as a relative of the shareholder or another company the shareholder owns, creates no basis for the shareholder either.
 
 ```drawing
+id: FIG-REG-00256
 # The same bank's money, with two results
 text: Two ways for a bank's money to reach the corporation. When the bank lends to the corporation and the shareholder guarantees the loan, the corporation owes the bank, and there is no debt basis. When the bank lends to the shareholder, who lends the money to the corporation, the corporation owes the shareholder, and the loan is debt basis.
 slide: reg/13.6/owe/4
@@ -916,6 +924,7 @@ If the corporation repays a shareholder loan whose debt basis was reduced by los
 > - **If losses had reduced it only to \$5,000:** the gain would be \$6,000 × (\$10,000 ÷ \$15,000) = \$4,000. The other \$2,000 would recover basis, leaving \$5,000 - \$2,000 = \$3,000.
 
 ```drawing
+id: FIG-REG-00257
 # With $5,000 of debt basis, two thirds of the repayment is gain
 text: Two bars. The $15,000 loan has $5,000 of debt basis and $10,000 that losses used up, two thirds of it. The $6,000 repayment splits the same way: $2,000 is tax free and $4,000 is gain.
 slide: reg/13.6/early/3
@@ -965,6 +974,7 @@ The timing helps the shareholder. The net increase for the whole year is added j
 The distribution itself is tax free, because income raises her stock basis before the distribution is taken off. But it uses up \$8,000 of the net increase that would have restored the note. Without it, the note needs only \$10,000 to be whole, and the other \$2,000 of income stays in her stock basis.
 
 ```drawing
+id: FIG-REG-00258
 # With the distribution, a fifth of the repayment is gain
 text: Two bars, for the year with the $8,000 distribution. The $30,000 note has $24,000 of basis, or 80%, and $6,000 that losses used up. The $10,000 repayment splits the same way: $8,000 is tax free and $2,000 is gain.
 slide: reg/13.7/third/3
@@ -1009,6 +1019,7 @@ Netting has a limit. If the balance is more than \$25,000 at the end of a year, 
 The limit comes from a case. In 1997, each of the two owners of an S corporation in Alabama lent it \$500,000 without a note, and two years of losses used up that basis. The corporation repaid the loans in January 1999, but on the last day of that year each owner lent it \$800,000. It repaid that three days later, and in December 2000 each owner lent \$1.1 million. The IRS taxed the repayments. In [Brooks v. Commissioner](https://law.onecle.com/tax/2005/br2ooks.tcm.wpd01.html) (2005), the Tax Court ruled for the owners: with no note, a year's advances and repayments are netted at year-end, so the new advances "shielded petitioners from the realization of gain upon the repayments during those years." In 2008, the Treasury [changed the regulations](https://www.govinfo.gov/content/pkg/FR-2008-10-20/pdf/E8-24926.pdf) in response, and added the \$25,000 limit.
 
 ```drawing
+id: FIG-REG-00259
 # Each new loan covered that year's repayment
 text: A timeline of one owner's loans in the Brooks case. January 1999: $500,000 is repaid. December 31, 1999: $800,000 is lent. January 3, 2000: $800,000 is repaid. December 29, 2000: $1.1 million is lent.
 slide: reg/13.7/kind/2
@@ -1075,6 +1086,7 @@ Questions about basis often run over more than one year, and the order matters i
 | **End of 2028** | **\$0** | **\$16,000** |
 
 ```drawing
+id: FIG-REG-00260
 # Ramona's two accounts over three years
 text: Columns for stock basis and debt basis at four dates. Start of 2026: $10,000 and $30,000. End of 2026: both zero. End of 2027: stock zero and debt $20,000. End of 2028: stock zero and debt $16,000.
 slide: reg/13.7/form/2

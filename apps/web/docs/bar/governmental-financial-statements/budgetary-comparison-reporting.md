@@ -115,6 +115,7 @@ GASB Statement No. 103, *Financial Reporting Model Improvements*, effective for 
 Because the schedule is RSI, it sits after the notes to the basic financial statements and is not covered by the auditor's opinion on those statements. The auditor applies limited procedures to it instead.
 
 ```drawing
+id: FIG-BAR-00201
 # The budget comparison now sits outside the opinion
 text: The order of the pages in a government's report. The financial statements and the notes come first, and the auditor's opinion covers both. The budgetary comparison schedule comes after them, as required supplementary information, and gets only limited procedures.
 svg h=430
@@ -168,6 +169,7 @@ For example, Grizzly County adopts general fund appropriations of \$8,000,000 in
 The original-to-final variance column shows the \$350,000 of changes made during and after the year.
 
 ```drawing
+id: FIG-BAR-00202
 # A change approved in August still counts
 text: When Grizzly County's general fund appropriations were approved. The county adopts $8,000,000 in June and adds $300,000 before July 1, counting the carryover, so the original budget is $8,300,000. It adds $300,000 during the year and another $50,000 in August, after the year has ended, so the final budget is $8,650,000.
 timeline 0..15
@@ -253,6 +255,7 @@ Reading the schedule tells a story. During the year the council raised the sales
 For the final-to-actual column, a revenue variance is favorable when actual revenue **exceeds** the budget, and an expenditure variance is favorable when actual spending is **less** than the budget. GASB's own illustrations label the variance columns "over (under)" instead. Either labeling works if it is applied consistently.
 
 ```drawing
+id: FIG-BAR-00203
 # Only public works overspent its final budget
 text: How far each function's actual spending was from its final budget. General government came in $30,000 under, public safety $20,000 under, and culture and recreation $30,000 under. Public works went $50,000 over.
 svg h=370
@@ -405,6 +408,7 @@ Budgets may place transfers with revenues or expenditures, but GAAP reports them
 The reconciliation is a schedule, not a set of journal entries. Nothing is posted to the ledger to prepare it.
 
 ```drawing
+id: FIG-BAR-00204
 # GAAP counts the goods, and the budget counts the order
 text: A running total from Bear City's budgetary result to its GAAP result. The net change in fund balance is $1,670,000 on the budgetary basis. Orders still open at year-end add $95,000, last year's orders that arrived this year take off $72,000, and the increase in inventory adds $15,000. On the GAAP basis it is $1,708,000.
 bridge h=420 lines=2 min=1500000 $
@@ -503,6 +507,7 @@ A government whose budget structure differs so much from its fund structure that
 ## Decision Flow {/* #decision-flow */}
 
 ```mermaid
+%% FIG-BAR-00205
 flowchart TD
     A{"General fund or major<br/>special revenue fund?"} -->|No| C["No budgetary comparison<br/>required"]
     A -->|Yes| B{"Legally adopted<br/>annual budget?"}

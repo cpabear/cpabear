@@ -14,6 +14,7 @@ AICPA auditing standards (GAAS) govern communications with those charged with go
 **Those charged with governance** are the people responsible for overseeing the entity's strategic direction and accountability, including the financial reporting process. In a public company that is usually the audit committee. In a small private company it may be the full board, or the owner-manager.
 
 ```drawing
+id: FIG-AUD-00049
 # Who is charged with governance depends on the entity
 text: Three kinds of entities. At a public company, those charged with governance are usually the audit committee. At a private company, they may be the full board. At a small business, it may be the owner-manager alone.
 slide: aud/3.6/who/2
@@ -50,6 +51,7 @@ The auditor also coordinates practical matters with **management**: the fieldwor
 **Example:** Before the audit of Bear Co. begins, the engagement partner meets with the audit committee. She explains that revenue recognition and inventory valuation are significant risks, that the firm will use a valuation specialist for the goodwill impairment test, and that inventory counts will be observed at three warehouses in late December. She asks the committee whether it is aware of any fraud or concerns about management. Separately, the audit senior sends Bear Co.'s controller a PBC list and schedules interim fieldwork for October.
 
 ```drawing
+id: FIG-AUD-00050
 # The committee gets the plan, and the controller gets a list
 text: Three columns for the start of Bear Co.'s audit. The audit committee hears about the significant risks, the valuation specialist, and the timing of the counts. The controller gets a list of the schedules to prepare and the dates of interim fieldwork. The auditor usually does not share the dollar amount of materiality or the detailed sample sizes.
 slide: aud/3.6/plan/2
@@ -169,6 +171,7 @@ Two factors drive the classification: the **likelihood** that the deficiency cou
 **Example:** Polar Inc. has no effective controls over its financial close. Journal entries are posted without review, account reconciliations are not prepared, and nobody reviews the trial balance before the statements are drafted. A material misstatement could easily go undetected, so the auditor concludes there is a **material weakness**.
 
 ```drawing
+id: FIG-AUD-00051
 # Two questions sort the three levels
 text: Two questions, in order. Is a material misstatement reasonably possible? If yes, it is a material weakness, such as Polar's financial close that nobody reviews. If not, is it important enough for those charged with governance? If yes, it is a significant deficiency, such as Bear's clerk who enters and pays invoices. If not, it is only a deficiency.
 slide: aud/12.7/levels
@@ -230,6 +233,7 @@ Classifying a deficiency comes down to the two questions above, how likely and h
 **Example:** At Polar Inc., materiality is \$200,000. The clerk who records payments to freight carriers also approves them, and no one reviews the payments. Freight payments for the year total \$2,400,000, and the auditor's sample of 40 payments found one \$1,500 overpayment. For magnitude, the auditor looks to the \$2,400,000 exposed to the deficiency, not to the \$1,500 it found. For likelihood, it considers that cash disbursements are susceptible to fraud, and whether any other control, such as a monthly comparison of freight expense with the budget, would catch an improper payment.
 
 ```drawing
+id: FIG-AUD-00052
 # Compare materiality with what could go wrong, not with what did
 text: Three bars drawn to the same scale. The auditor's sample found an error of $1,500, which is almost too small to see. Materiality is $200,000. The deficiency exposes all freight payments for the year, $2,400,000, which is 12 times materiality.
 slide: aud/12.7/could
@@ -328,6 +332,7 @@ The written communication to those charged with governance should include:
 One thing the auditor may **not** do is issue a written communication stating that no significant deficiencies were identified. Because the audit was not designed to find them, such a statement could be misunderstood as assurance on internal control.
 
 ```drawing
+id: FIG-AUD-00053
 # The two serious levels always go in writing
 text: Two columns. Significant deficiencies and material weaknesses go in writing to those charged with governance and to management, even if they are already fixed or were reported last year. Under the AICPA's standards, other deficiencies that merit attention go to management alone, in writing or in a conversation.
 slide: aud/12.7/tell
@@ -417,6 +422,7 @@ A finding is useful only if the board can see what is wrong and why it matters. 
 A letter that says only "Controls over vendors are weak" gives the board nothing to act on. A better one says that one employee can both add a vendor and pay it, so a payment to a vendor that does not exist could be made and not be found in time.
 
 ```drawing
+id: FIG-AUD-00054
 # Say what could happen
 text: Two versions of one finding. The first says only that controls over vendors are weak. The better one says that one person can add a vendor and pay it, that a payment to a fake vendor could be made, and that it might not be found in time.
 slide: aud/12.8/one
@@ -518,6 +524,7 @@ The auditor may also ask why nothing was done. If there is no rational explanati
 **Other deficiencies** work differently. If the auditor told management about one in an earlier year, and management chose not to fix it, the auditor need not bring it up again. It may do so when there is new management, or when new information changes the picture. But a small problem left alone for years can grow into a significant deficiency, which then goes to those charged with governance in writing.
 
 ```drawing
+id: FIG-AUD-00055
 # Does it go in this year's letter?
 text: Two questions in order. Was the deficiency there this year, even if it was fixed later in the year? If not, leave it out. Is it a significant deficiency or a material weakness, even if last year's letter described it? If not, tell management if it merits attention. If both answers are yes, it goes in the letter.
 slide: aud/12.8/small/2
@@ -532,6 +539,7 @@ fork
 The letters that the auditor of Fort Worth, Texas, wrote to the mayor and the city council show several of these rules at once. The city publishes them. In the letter for [fiscal 2011](https://www.fortworthtexas.gov/files/assets/public/finance/documents/2011_controls_letter.pdf), a material weakness comes first: how the city accounted for what it builds and owns. It had over \$4 billion of capital assets, and over 2,000 projects for tracking what was still being built, on what the letter calls an "Excel-based approach." It warns: "Errors in accounting for capital assets could have a material effect on the City's financial statements." The heading says that the item goes back to fiscal 2004. In the letter for [fiscal 2012](https://www.fortworthtexas.gov/files/assets/public/v/2/finance/documents/2012_reporttomanagement.pdf), the same item is a significant deficiency, and the same sentence says "a significant effect." It had moved down a level, but it was still there, so it was still in the letter. Two other problems from the year before, with grants and with access to the computer system, are listed as remediated. Each letter is dated the same day as the auditor's report, gives no opinion on internal control, disclaims an opinion on management's responses, and restricts its use.
 
 ```drawing
+id: FIG-AUD-00056
 # One year later, the words went down one level
 text: The same finding about capital assets in two letters to the City of Fort Worth. For fiscal 2011, it is a material weakness, whose errors could have "a material effect." For fiscal 2012, it is a significant deficiency, whose errors could have "a significant effect." It is in both letters.
 slide: aud/12.8/again/2
@@ -644,6 +652,7 @@ The 60-day outer limit under GAAS matches the 60-day documentation completion da
 Suppose that an auditor's report is released on March 15. If the client is a nonissuer, the letter on control deficiencies should ideally be there by the same day, and it may not come later than May 14. If the client is an issuer, the letter has to come before the report.
 
 ```drawing
+id: FIG-AUD-00057
 # An issuer's letter comes before the report
 text: A timeline around a report released on March 15. Under the PCAOB's standards, the letter on significant deficiencies and material weaknesses comes before the report is issued. Under the AICPA's, it may come up to 60 days after the report release date, which is May 14.
 slide: aud/12.7/tell/3

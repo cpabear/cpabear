@@ -81,6 +81,7 @@ When none of the five sales-type criteria is met, the lessor classifies the leas
 A lease that is neither sales-type nor direct financing is an **operating lease**. One more rule applies here: if a lease has variable payments that do not depend on an index or rate, and classifying it as sales-type or direct financing would produce a selling loss at commencement, the lessor classifies it as an operating lease.
 
 ```mermaid
+%% FIG-BAR-00155
 graph TD
     A["Lease contract,<br/>lessor's view"] --> B{"Any of the five<br/>sales-type criteria met?"}
     B -->|Yes| C["Sales-type lease"]
@@ -281,6 +282,7 @@ Cr. Net Investment in Lease[a] 15,670
 Total interest income (\$13,410) is the total cash collected (\$100,000) minus the initial net investment (\$86,590). Over the lease, Bear Co. earns \$14,590 of selling profit plus \$13,410 of interest.
 
 ```drawing
+id: FIG-BAR-00156
 # Bear profits on day one and again as time passes
 text: The $100,000 that Polar pays over five years, in three parts: $72,000 is the cost of the machine, $14,590 is the selling profit on the first day, and $13,410 is interest over the five years.
 stack max=100000 Polar's five payments: $100,000
@@ -365,6 +367,7 @@ Cr. Machinery Inventory[a] 72,000
 Interest income then accrues on the whole \$94,425 net investment, so the residual asset grows to \$10,000 by the end of the lease.
 
 ```drawing
+id: FIG-BAR-00157
 # Bear keeps the residual, so it is not sold
 text: Two bars. The machine's fair value of $94,425 is $86,590 of revenue and $7,835 for the residual. The machine's cost of $72,000 is $64,165 of cost of goods sold and the same $7,835. The profit is $22,425 either way.
 stack max=94425 Fair value: $94,425
@@ -664,6 +667,7 @@ Bear Co. leases three assets on January 1. None transfers ownership, has a purch
 | Office furniture | 3-year lease, 15-year life; PV of payments is 36% of FV; no guarantee | Operating |
 
 ```drawing
+id: FIG-BAR-00158
 # An outsider's promise lifts the van over 90%
 text: The present value of two leases as a share of each asset's fair value, against the common benchmark of 90%. The delivery van's payments come to 73%, and a third party's guarantee adds 25%, for 98%, so its lease is direct financing. The office furniture's payments come to 36%, so its lease is operating.
 stack max=100 Delivery van: direct financing
@@ -689,6 +693,7 @@ The transfer is **not** a sale in two common situations:
 - The seller-lessee has an **option to repurchase** the asset, unless the exercise price is the asset's fair value at the time of exercise and substantially similar assets are readily available in the market.
 
 ```mermaid
+%% FIG-BAR-00159
 graph TD
     A["Sale and leaseback"] --> B{"Is the transfer a sale<br/>under ASC 606?"}
     B -->|Yes| C["Seller-lessee: derecognize asset,<br/>recognize gain or loss,<br/>account for the leaseback"]
@@ -849,6 +854,7 @@ Cr. Financial Liability[l] 600,000
 Its "lease" payments are then split between interest expense and repayment of the liability, like payments on a loan.
 
 ```drawing
+id: FIG-BAR-00160
 # Bear sold nothing and took out a loan
 text: When the transfer is not a sale, three things follow for the seller-lessee. The building stays on its books, and it goes on depreciating it. The cash it received, $600,000, is a liability. Each rent payment is part interest and part repayment.
 slide: bar/11.12/test
@@ -1061,6 +1067,7 @@ Cr. Right-of-Use Asset[a] 67,426
 Renewal and termination options are where agreements most often change the answer. Measured over the 7-year noncancelable term alone, this lease would cover only 58% of the machine's life; including the renewal that Bear Co. is reasonably certain to exercise turns it into a finance lease.
 
 ```drawing
+id: FIG-BAR-00161
 # The renewal makes this a finance lease
 text: The milling machine's economic life of 12 years. The noncancelable term is 7 years, or 58% of it. The renewal that Bear Co. is reasonably certain to exercise adds 3 years, for 10 years, or 83%, which is over the common benchmark of 75%, at 9 years.
 stack max=12 The machine's 12 years

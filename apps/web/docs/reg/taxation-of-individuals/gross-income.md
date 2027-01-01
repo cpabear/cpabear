@@ -166,6 +166,7 @@ On its [flight attendant careers FAQ](https://flightattendants.aa.com/faq.html),
 > **Example:** Grizzly Inc., a furniture retailer, earns a 30% gross profit percentage. It sells an employee a sofa priced at \$2,000 for \$1,200, an \$800 discount. The excluded discount is limited to 30% × \$2,000 = \$600, so the employee includes \$200 in wages.
 
 ```drawing
+id: FIG-REG-00128
 # Part of the sofa's discount is income
 text: A bar of the sofa's $2,000 price in three parts: $1,200 that the employee pays, $200 of income, and $600 of tax-free discount.
 slide: reg/8.1/disc/3
@@ -240,6 +241,7 @@ Bond interest accrues every day but is paid only on fixed dates, usually twice a
 > **Example:** On April 1, Pilar buys a \$100,000 corporate bond at par. It pays 6% interest, \$3,000 each June 30 and December 31. She pays the seller \$100,000 plus \$1,500 of interest accrued since January 1. She receives \$6,000 of interest during the year but reports only \$6,000 - \$1,500 = **\$4,500**, and her basis in the bond is \$100,000. The seller reports the \$1,500 as interest income.
 
 ```drawing
+id: FIG-REG-00129
 # The first three months are the seller's
 text: A timeline of the year in which Pilar buys the bond. The $1,500 of interest from January 1 to April 1 is the seller's. The $4,500 from April 1 to December 31 is Pilar's.
 slide: reg/8.2/bond/2
@@ -370,6 +372,7 @@ The base amounts catch far more people than they used to, because Congress never
 > 4. **Taxable benefits:** the lesser, **\$11,900**
 
 ```drawing
+id: FIG-REG-00130
 # $6,000 of Hector's income is over $25,000
 text: A bar of Hector's $31,000 of provisional income. The first $25,000 is under the first base amount, and the other $6,000 is over it. Half of the $6,000, or $3,000, is the taxable part of his benefits.
 slide: reg/8.3/less/2
@@ -440,6 +443,7 @@ The ratio stays fixed, with an adjustment at each end. Once the annuitant has re
 > After 16 years, when all \$96,000 has been recovered, the full \$9,600 is taxable each year.
 
 ```drawing
+id: FIG-REG-00131
 # Every payment splits the same way
 text: Two bars, each 62.5% gray and 37.5% green. Of the $153,600 that Lou expects over 16 years, $96,000 is his own money and $57,600 is income. Of the $9,600 that he gets each year, $6,000 is tax free and $3,600 is income.
 slide: reg/8.3/ann/3
@@ -609,6 +613,7 @@ The 2027 REG blueprint names digital assets in its capital gain task. The IRS tr
 **Capital gain or loss on disposition.** Selling a digital asset for dollars, exchanging it for a different digital asset, or spending it on goods or services is a taxable disposition. The gain or loss is the amount realized minus basis (generally cost plus fees), and it is long-term if the asset was held more than one year. A like-kind exchange is not available, because like-kind exchange treatment applies only to real property. An NFT that represents a collectible can be taxed at the 28% collectibles rate. Buying a digital asset with dollars, holding it, or moving it between one's own wallets is not a taxable event.
 
 ```drawing
+id: FIG-REG-00132
 # Selling or spending a digital asset counts, and keeping it does not
 text: Two columns. Selling a digital asset for dollars, exchanging it for another one, and spending it are taxed. Buying it with dollars, holding it, and moving it between one's own wallets are not.
 slide: reg/8.5/quiet/2
@@ -636,6 +641,7 @@ The question and the form help to close a wide gap. The IRS went to court for th
 > **Example:** In June 2025, Marcus buys 10 units of a digital asset for \$5,000 plus a \$50 fee, a basis of \$5,050. In August 2026 he exchanges all 10 units for a different token worth \$8,000. He has a **long-term capital gain of \$2,950** (\$8,000 - \$5,050), and his basis in the new token is \$8,000. In September 2026 he receives staking rewards worth \$300; he reports **\$300 of ordinary income** and takes a \$300 basis in those units.
 
 ```drawing
+id: FIG-REG-00133
 # The exchange ends one holding period and starts another
 text: A timeline. Marcus buys 10 units in June 2025, with a basis of $5,050. In August 2026, 14 months later, he exchanges them for a token worth $8,000. The token's own holding period starts then, with a basis of $8,000.
 slide: reg/8.5/swap/3
@@ -904,6 +910,7 @@ Recovering an amount that was deducted in an earlier year is income only to the 
 The SALT cap adds one more step. Tax paid above the cap was never deducted, so the part of a refund that merely reverses that excess is not income. Suppose a taxpayer paid \$45,000 of state and local taxes last year but could deduct only the \$40,400 cap. Of a \$6,000 refund, the first \$4,600 reverses tax that was never deducted, so at most \$1,400 is taxable, and then only to the extent it passes the lesser-of test above.
 
 ```drawing
+id: FIG-REG-00134
 # Most of this refund never reduced any tax
 text: A bar of the $6,000 refund. The first $4,600 was never deducted, because it was over the cap, so it is not income. The other $1,400 is the most that can be income.
 slide: reg/8.6/back/4
@@ -957,6 +964,7 @@ When a taxpayer dies, a **final Form 1040** covers the period from January 1 thr
 > **Example:** Walt, a cash-method taxpayer, dies on June 30. Before his death he received \$60,000 of salary and \$1,000 of interest. In July his employer pays his final \$5,000 paycheck to his estate. Walt's final return reports \$61,000. The \$5,000 is IRD, taxable to the estate.
 
 ```drawing
+id: FIG-REG-00135
 # Walt's return stops on the day he dies
 text: A timeline of the year. Walt's final return covers January 1 to June 30 and reports $61,000. His last $5,000 paycheck comes in July, so it goes on the return of his estate.
 slide: reg/8.7/cut/2

@@ -24,6 +24,7 @@ The auditor agrees the beginning balances to the prior year's audited figures, a
 Say that Sloth Security's equipment account starts the year at \$2,400,000. The company buys \$450,000 of equipment and sells equipment that had cost \$120,000, so the account should end the year at \$2,730,000:
 
 ```drawing
+id: FIG-AUD-00279
 # Each end of the rollforward has its own check
 text: A rollforward of Sloth Security's equipment, at cost. It starts at $2,400,000, which agrees to last year's audited statements. Equipment bought adds $450,000, and equipment sold takes off its cost of $120,000. It ends at $2,730,000, which agrees to the general ledger.
 slide: aud/10.7/roll/2
@@ -95,6 +96,7 @@ The auditor also checks that each addition was properly capitalized under the en
 Physical inspection works in two directions, just as test counts do for inventory. Selecting items from the asset register and finding them on the premises tests **existence**. Selecting assets on the premises and finding them in the register tests **completeness**.
 
 ```drawing
+id: FIG-AUD-00280
 # Where the test starts decides what it shows
 text: Two directions between the asset register and the premises. Picking items from the register and finding them on the premises tests existence. Picking items on the premises and looking them up in the register tests completeness.
 slide: aud/10.7/gone/3
@@ -143,6 +145,7 @@ When vouching a significant addition, the auditor agrees the cost to vendor invo
 Seeing an asset proves that it exists, not that the entity owns it. A machine on the plant floor may be leased, or on loan from a supplier for a trial, so the auditor tests the **rights** assertion separately, with documents that show title. For land and buildings, the best evidence is the **deed**, which the auditor can compare with the copy recorded in the county's public records, supported by the **title insurance policy** and **property tax bills** addressed to the entity. For vehicles, the auditor examines the **certificates of title**. Equipment has no title document, so paid vendor invoices and purchase contracts in the entity's name serve the same purpose.
 
 ```drawing
+id: FIG-AUD-00281
 # Which paper shows who owns it
 text: Three kinds of property and the document to examine for each. For land and buildings, the deed. For vehicles, the certificate of title. For equipment, a paid invoice in the entity's name.
 slide: aud/10.7/own
@@ -258,6 +261,7 @@ When the evidence shows that an estimate no longer fits how the assets are actua
 **Example.** Grizzly Industries depreciates forklifts over five years with no salvage value, but it keeps them about eight years and records a gain on nearly every sale. A forklift that cost \$40,000 has a carrying amount of \$16,000 after three years. If Grizzly revises the total life to eight years, leaving five, and the salvage value to \$4,000, depreciation becomes (\$16,000 - \$4,000) ÷ 5 = \$2,400 a year, starting with the year of the change.
 
 ```drawing
+id: FIG-AUD-00282
 # After year 3, the forklift's depreciation slows down
 text: The forklift's carrying amount over eight years. It falls from $40,000 by $8,000 a year to $16,000 at the end of year 3. On the old plan it would reach $0 at the end of year 5. After the change it falls by $2,400 a year, to its salvage value of $4,000 at the end of year 8.
 chart h=520 x=0..8 y=0..40000:10000 $ xt="0 Bought, 3 Year 3, 5 Year 5, 8 Year 8"
@@ -316,6 +320,7 @@ After two years at \$15,000 a year, the truck's carrying amount at January 1, Ye
 One of the most productive PP&E procedures looks outside PP&E entirely. The auditor scans **repairs and maintenance expense** for large or unusual charges and examines the invoices for any that extend an asset's life, increase its capacity, or improve its efficiency, since those costs should be capitalized. Data analytics makes it easy to list every repair invoice over a threshold for review.
 
 ```drawing
+id: FIG-AUD-00283
 # A new system is an asset, and a repair is an expense
 text: Two groups of costs. A cost that extends an asset's life, adds capacity, or makes it work better is an asset. A cost that only keeps it running is an expense.
 slide: aud/10.7/both/2
@@ -391,6 +396,7 @@ The auditor tests both steps. It compares the cash flow forecasts with budgets t
 **Example.** Panda Industries' idle production line has a carrying amount of \$900,000. Management forecasts undiscounted cash flows of \$700,000, and an appraiser values the line at \$550,000. The line fails the recoverability test, so the loss is \$900,000 - \$550,000 = \$350,000. Panda recorded \$200,000, the shortfall against the undiscounted cash flows, so the auditor proposes an adjustment of \$150,000.
 
 ```drawing
+id: FIG-AUD-00284
 # The write-down goes to fair value, not to the cash flows
 text: Three amounts for Panda Industries' idle line. Its carrying amount is $900,000. Its undiscounted cash flows are $700,000, so it is not recoverable. Its fair value is $550,000, so the loss is $350,000.
 slide: aud/10.7/imp/2

@@ -79,6 +79,7 @@ Equal percentage changes treat every assumption as equally uncertain, and they a
 Read the table from the top. Volume's swing is three times the next one, and **volume is the only assumption whose plausible range crosses zero**. Any other assumption could land at its worst value and the project would still have a positive NPV. Management should check the volume forecast first, then the labor savings, and spend little effort on the service contract.
 
 ```drawing
+id: FIG-BAR-00052
 # Only volume could turn the project into a loss
 text: A tornado chart of Bear Co.'s five assumptions, widest first. Annual volume moves the net present value from a loss of $102,459 to a gain of $238,712, and is the only bar that crosses zero. Labor savings run from $53,911 to $167,634, the discount rate from $75,896 to $148,633, the investment from $70,249 to $126,982, and the service contract from $82,342 to $124,988.
 svg h=470
@@ -311,6 +312,7 @@ $$
 **Example (Bear Co.):** Automation's three NPVs differ from the expected \$95,136 by -\$240,242 in the worst case, \$15,637 in the base case, and \$208,967 in the best case. Squaring those differences, weighting them 25%, 50%, and 25%, adding, and taking the square root gives a standard deviation of about \$159,600, so the CV is \$159,600 ÷ \$95,136 = 1.68. A smaller project with an expected NPV of \$40,000 and a standard deviation of \$50,000 swings less in dollars, and it also carries less risk per dollar, with a CV of 1.25.
 
 ```drawing
+id: FIG-BAR-00053
 # Automation carries more risk for each dollar it earns
 text: Two projects compared by expected NPV and standard deviation. Automation has an expected NPV of $95,136 and a standard deviation of $159,600, a coefficient of variation of 1.68. The smaller project has an expected NPV of $40,000 and a standard deviation of $50,000, a coefficient of variation of 1.25.
 columns h=360 $
@@ -372,6 +374,7 @@ Trees make it easy to put a price on information. Information is valuable when i
 **Example (Bear Co.):** Bear is deciding whether to launch a new cooler line. There is a 40% chance the line succeeds, with an NPV of \$500,000, and a 60% chance it fails, with an NPV of -\$200,000. Launching has an expected NPV of 0.40 × \$500,000 + 0.60 × (-\$200,000) = \$80,000, better than the \$0 of not launching, so Bear would launch. A market test that revealed the outcome for certain would let Bear launch only if the line will succeed, for an expected NPV of 0.40 × \$500,000 = \$200,000. The EVPI is \$200,000 - \$80,000 = \$120,000, which equals the expected loss the test lets Bear avoid, 0.60 × \$200,000. If such a test costs \$30,000, buying it leaves Bear with an expected NPV of \$170,000, well above the \$80,000 of launching blind.
 
 ```drawing
+id: FIG-BAR-00054
 # Knowing the outcome first is worth $120,000
 text: Two ways for Bear Co. to decide on the new cooler line. If it launches now, there is a 40% chance of a gain of $500,000 and a 60% chance of a loss of $200,000, worth $80,000 on average. If a perfect test comes first, Bear launches only when the line will succeed, so the 60% branch costs nothing and the choice is worth $200,000. The difference is $120,000.
 svg h=430
@@ -658,6 +661,7 @@ A regression with an intercept reproduces the total of the data it was fitted on
 **Extrapolation.** A model is reliable only within the range of its data. Change the territory above to 25 dealers and the model returns 621 coolers, but nothing in data drawn from 6 to 15 dealers says the relationship stays linear that far out; dealers crowded into one territory may take sales from each other. The same caution applies across time: a model fitted on one year's territories says nothing about a recession that lowers sales everywhere at once.
 
 ```drawing
+id: FIG-BAR-00055
 # The data stop at 15 dealers, and the line does not
 text: A line chart of predicted cooler sales for a territory with $15,000 of advertising. Within the data, from 6 to 15 dealers, the model can be trusted: 12 dealers should sell 366 coolers. Past 15 dealers, the line runs on to 621 coolers at 25 dealers, where there are no data behind it.
 slide: bar/4.7/predict/2
@@ -812,6 +816,7 @@ $$
 **Example (Bear Co.):** Suppose a sales visit costs \$1,000 and keeps a dealer who would otherwise leave, and each lost dealer costs Bear \$20,000 of contribution margin. At the current cutoff, the model flags 45 dealers and misses 9 who leave, for a total cost of 45 × \$1,000 + 9 × \$20,000 = \$225,000. At a lower cutoff, it flags 70 dealers and catches 33 of the 36 who would leave, missing only 3, for a total cost of 70 × \$1,000 + 3 × \$20,000 = \$130,000. Precision falls from 60% to 47% (33 ÷ 70), but recall rises from 75% to 92% (33 ÷ 36): the 25 extra visits cost \$25,000 and save 6 dealers worth \$120,000. When a miss costs far more than a false alarm, a lower cutoff pays.
 
 ```drawing
+id: FIG-BAR-00056
 # More visits cost less than more lost dealers
 text: What two cutoffs cost Bear Co. At the current cutoff, 45 visits cost $45,000 and 9 lost dealers cost $180,000, $225,000 in all. At a lower cutoff, 70 visits cost $70,000 and 3 lost dealers cost $60,000, $130,000 in all.
 stack max=225000 Current cutoff: $225,000

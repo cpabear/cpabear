@@ -25,6 +25,7 @@ A **commitment** is a promise to act in the future, such as a contract to buy in
 Southwest Airlines had promised to buy a lot of airplanes. At December 31, 2025, it had firm orders with Boeing through 2031 that would cost it \$14.8 billion, and its notes gave the amount for each year ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/R49.htm)). The airplanes had not come yet, so the \$14.8 billion was a commitment and not a liability.
 
 ```drawing
+id: FIG-FAR-00161
 # Southwest's note says how much, and when
 text: Columns of what Southwest had promised to pay for airplanes at December 31, 2025, in billions of dollars: $4.2 in 2026, $2.7 in 2027, $2.7 in 2028, $2.5 in 2029, $1.5 in 2030, and $1.2 in 2031, or $14.8 in all.
 slide: far/7.6/commit/3
@@ -132,6 +133,7 @@ The loss is recognized only to the extent it is not protected. When firm, noncan
 Once a loss on a firm purchase commitment has been accrued, **subsequent pre-delivery market price recoveries are not reversed** under U.S. GAAP. Consistent with the lower of cost and net realizable value rule for inventory, the write-down establishes a new cost basis for the committed goods: if market prices rebound before delivery, the buyer records no recovery gain and still brings the goods onto its books at the written-down amount when they arrive.
 
 ```drawing
+id: FIG-FAR-00162
 # When a purchase commitment brings a loss before delivery
 text: Three questions, in order. Is the contract firm and noncancelable? Is the market price below the contract price? Are some of the goods not covered by firm sales contracts? If the answer to any of them is no, there is no loss to record. With three yes answers, the buyer records the loss on the goods that are not covered.
 slide: far/7.6/drop/4
@@ -200,6 +202,7 @@ Everything is then measured as of the commencement date: the lease term, the lea
 On November 1, Year 1, Polar Co. signs a four-year lease of a warehouse, with \$50,000 due at the start of each year beginning on the commencement date, March 1, Year 2. Polar's incremental borrowing rate is 5% when it signs and 6% on March 1. At December 31, Year 1, Polar records nothing and discloses the lease. On March 1, Year 2, it measures the liability at 6%, using the present value factor for an annuity due of four payments, 3.673012: \$50,000 × 3.673012 = \$183,651. The 5% rate in effect at signing plays no part.
 
 ```drawing
+id: FIG-FAR-00163
 # The lease goes on the books when Polar gets the warehouse
 text: A timeline. Polar signs the lease on November 1, Year 1, when its rate is 5%. At December 31, Year 1, it has recorded nothing and discloses the lease. On March 1, Year 2, the commencement date, it gets the warehouse and records a liability of $183,651, measured at 6%.
 timeline pad=0 -1..6
@@ -266,6 +269,7 @@ Product warranties and premium offers create estimated liabilities that are accr
 Revenue recognition rules sort warranties into two kinds. An **assurance-type warranty** promises only that the product works as intended, so its expected cost is accrued as an expense at the time of sale. A **service-type warranty** is sold separately or provides a service beyond that assurance. It is a separate performance obligation, so part of the price is deferred and recognized as revenue over the coverage period. The [Revenue Recognition](../special-topics-and-transactions/revenue-recognition.md) chapter lists the indicators that separate the two.
 
 ```drawing
+id: FIG-FAR-00164
 # Does it come with the product, or is it something more?
 text: Two kinds of warranty. An assurance-type warranty comes with the product and only promises that it works, so its cost is an expense at the sale. A service-type warranty is bought separately or gives more than that, so it brings revenue over the years that it covers.
 slide: far/7.6/warranty
@@ -408,6 +412,7 @@ The ending balance is the \$18,000 still expected on Year 1 sales plus the \$45,
 Ford's note has the same lines. It accrues the expected cost of its warranties and recalls when it sells a vehicle. During 2025, it added about \$6.7 billion for the vehicles that it sold that year and another \$2.3 billion because the ones it had sold before were costing more than it had expected. The amounts are from its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/R134.htm), rounded:
 
 ```drawing
+id: FIG-FAR-00165
 # Ford's older vehicles have a line of their own
 text: A running total of Ford's warranty liability in 2025, in billions of dollars. It starts at $14.0 billion. Payments take off $5.7 billion, warranties issued in the year add $6.7 billion, higher estimates for older vehicles add $2.3 billion, and other changes take off $0.1 billion. It ends at $17.2 billion.
 slide: far/7.6/change/3
@@ -482,6 +487,7 @@ Dr. Cash[a] 9,600
 ```
 
 ```drawing
+id: FIG-FAR-00166
 # The $9,600 becomes revenue at two speeds
 text: A bar of the $9,600 price. Panda recognizes $8,640 for the generator at the sale, and $480 for the maintenance in each of the next two years.
 stack max=9600
@@ -566,6 +572,7 @@ Dr. Premium expense[x] 8,000
 Total Year 1 premium expense is \$24,000 (\$16,000 + \$8,000), which equals the estimate.
 
 ```drawing
+id: FIG-FAR-00167
 # Some of the toys are still owed
 text: A bar of the $24,000 of premium expense in Year 1. The 8,000 toys already sent cost $16,000. The 4,000 toys still expected to be redeemed cost $8,000, which is the liability at December 31.
 slide: far/7.6/gifts/2
@@ -1113,6 +1120,7 @@ Dr. Environmental remediation expense[x] 750,000
 ```
 
 ```drawing
+id: FIG-FAR-00168
 # The notice is new, but the contamination is not
 text: A timeline, not to scale. Grizzly ran the plant for years before closing it prior to Year 1. Its year ends on December 31, Year 2. The notice comes on January 18, Year 3, and the statements are available to be issued on March 12, Year 3. The notice arrives before that day, about something that happened years before the year-end, so the loss belongs in Year 2.
 slide: far/7.9/ollinger

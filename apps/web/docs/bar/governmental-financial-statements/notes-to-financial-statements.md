@@ -62,6 +62,7 @@ The first note gives the reader the framework for everything that follows. It de
 The availability period deserves a closer look because it drives modified accrual revenue. For **property taxes**, "available" generally means collected within 60 days after year-end; a longer period is allowed only in unusual circumstances, and the period and the reasons for it must be disclosed. For other revenues, such as grants and charges, each government sets its own period (60 days, 90 days, and one year are all seen in practice) and discloses it.
 
 ```drawing
+id: FIG-BAR-00192
 # Property taxes get 60 days to arrive
 text: When property taxes count as available under modified accrual. Taxes collected within 60 days after the year ends are available, so they can be this year's revenue. Taxes collected later are not available.
 timeline 0..120
@@ -147,6 +148,7 @@ Here is a condensed rollforward for governmental activities. The lease asset row
 Notice that the \$1,800,000 decrease in construction in progress matches the \$1,800,000 increase in buildings: a finished project moves from one class to another.
 
 ```drawing
+id: FIG-BAR-00193
 # A finished project moves from one class to another
 text: One building in the capital asset note. While it is being built, its cost is in construction in progress. When it is finished, $1,800,000 comes out of construction in progress and goes into buildings.
 svg h=420
@@ -340,6 +342,7 @@ A schedule of debt service requirements for the bonds above looks like this. Not
 The \$82,000,000 total principal ties to the \$55,000,000 of general obligation bonds plus the \$27,000,000 of revenue bonds in the rollforward.
 
 ```drawing
+id: FIG-BAR-00194
 # Only 8% of the debt is due within a year
 text: Long-term liabilities of $144,100,000 at year-end, in two parts. $11,530,000 is due within one year, which is 8% of the total, and $132,570,000 is due later.
 stack max=144100000 Long-term liabilities: $144,100,000
@@ -495,6 +498,7 @@ Four recent GASB statements added disclosures that a 2027 candidate should know:
 Finally, under GASB 103 the notes are no longer an option for major component unit information. Each major component unit is shown in its own column on the government-wide statements or, if that would make them hard to read, in combining statements after the fund financial statements.
 
 ```drawing
+id: FIG-BAR-00195
 # Only one of these changes the recorded figures
 text: Two events after year-end but before the statements are available to be issued. A major customer goes bankrupt, which shows that a receivable was already doubtful, so the year-end estimates are adjusted. The government issues new bonds, which is described in the notes and not recorded.
 cards h=260

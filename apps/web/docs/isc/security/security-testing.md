@@ -132,6 +132,7 @@ So before relying on a completion rate, the CPA tests the population. The CPA ob
 **Example:** **Polar Inc.**'s training system reports that 285 of 300 enrolled people completed this year's course, or 95%. HR's roster shows 310 active employees, and the policy also covers 20 contractors on procurement's list. All 300 enrolled people are current employees. Measured against the 330 people required to be trained, completion is 285 ÷ 330, or about 86%, and 30 people, including every contractor, were never enrolled at all.
 
 ```drawing
+id: FIG-ISC-00106
 # The training report leaves out 30 people
 text: Two bars on one scale of 330 people. On Polar Inc.'s training report, 285 of the 300 people enrolled completed the course, or 95%, and 15 did not. The policy covers 330 people, and 30 of them were never enrolled, so 45 did not complete it, and the real completion rate is 285 of 330, or about 86%.
 stack max=330 The training report: 285 of 300, or 95%
@@ -213,16 +214,17 @@ A recommendation should fix the **cause** of a finding, not just its condition. 
 Management decides what to do. Its response to each finding (the action it will take, who owns it, and a target date) is usually recorded beside the finding, and open items are tracked until they are fixed or the risk is formally accepted.
 
 ```drawing
+id: FIG-ISC-00107
 # Fix the cause, or the finding comes back
 text: Two ways to answer one finding, that Polar Inc.'s signatures are six months out of date. Updating the signatures fixes only the condition, and since the task still belongs to no one, the same finding turns up at the next test. Assigning the task to a role and automating the updates, with alerts on failure, fixes the cause, and the finding does not come back.
-svg h=500
+svg h=740
 <text class="ax" x="300" y="36" text-anchor="middle">The finding</text><text class="ax" x="840" y="36" text-anchor="middle">The fix</text><text class="ax" x="1380" y="36" text-anchor="middle">The next test</text>
-<icon name="calendar-x" x="300" y="74" size="64" /><icon name="refresh-cw" x="840" y="74" size="64" /><icon name="calendar-x" x="1380" y="74" size="64" />
-<trail y="180" stops="300, 840, 1380" />
-<text x="300" y="242" text-anchor="middle">Signatures out of date</text><text x="840" y="242" text-anchor="middle">Update them once</text><text x="1380" y="242" text-anchor="middle">Out of date again</text>
-<icon name="calendar-x" x="300" y="324" size="64" /><icon name="user-round-check" x="840" y="324" size="64" class="green" /><icon name="calendar-check" x="1380" y="324" size="64" class="green" />
-<trail y="430" stops="300, 840, 1380" />
-<text x="300" y="492" text-anchor="middle">Signatures out of date</text><text x="840" y="492" text-anchor="middle">Give the task to a role, with alerts</text><text x="1380" y="492" text-anchor="middle">Up to date</text>
+<picture name="unplugged" x="300" y="214" width="140" height="140" /><picture name="cycle" x="840" y="214" width="140" height="140" /><picture name="unplugged" x="1380" y="214" width="140" height="140" />
+<trail y="274" stops="300, 840, 1380" />
+<text x="300" y="362" text-anchor="middle">Signatures out of date</text><text x="840" y="362" text-anchor="middle">Update them once</text><text x="1380" y="362" text-anchor="middle">Out of date again</text>
+<picture name="unplugged" x="300" y="584" width="140" height="140" /><picture name="id-badge" x="840" y="584" width="140" height="140" /><picture name="shield" x="1380" y="584" width="140" height="140" />
+<trail y="644" stops="300, 840, 1380" />
+<text x="300" y="732" text-anchor="middle">Signatures out of date</text><text x="840" y="732" text-anchor="middle">Give the task to a role, with alerts</text><text x="1380" y="732" text-anchor="middle">Up to date</text>
 [phone]
 buckets
 - Fix the condition
@@ -278,6 +280,7 @@ Likelihood depends on the facts around the weakness, including other controls. A
 **Example:** **Bear Co.** scores likelihood and impact from 1 to 5 and rates a product of 1 to 4 as low, 5 to 9 as medium, 10 to 16 as high, and 20 to 25 as critical. Default passwords on a payroll server that can be reached from the internet score 4 for likelihood and 5 for impact, a product of 20: critical. The same default passwords on an isolated lab server holding test data score 2 and 2, a product of 4: low.
 
 ```drawing
+id: FIG-ISC-00108
 # One weakness, critical here and low there
 text: Bear Co.'s grid of 25 ratings, with likelihood from 1 to 5 across and impact from 1 to 5 up. A product of 20 to 25 is critical, 10 to 16 high, 5 to 9 medium, and 1 to 4 low. Default passwords on the payroll server, which can be reached from the internet, score 4 times 5, or 20: critical. The same passwords on an isolated lab server with test data score 2 times 2, or 4: low.
 svg h=480
@@ -473,19 +476,20 @@ To learn whether everything in the system is supported, start from the system an
 **Example:** A CPA walking through **Grizzly Inc.**'s access procedures selects a departure from HR's list and finds the account disabled the next day, as policy requires. She then selects five accounts from the general ledger system's list of active users and finds one belonging to a consultant whose engagement ended four months ago. The consultant was never in the HR system, so no departure notice was ever sent.
 
 ```drawing
+id: FIG-ISC-00109
 # Where a trace starts decides what it can find
 text: Two directions between HR's records and the system's list of active accounts. Tracing forward, from HR's list of departures to the accounts, finds a person who left and still has access. Working back, from the active accounts to HR's records, finds an account that HR never knew about, such as the consultant's at Grizzly Inc.
-svg h=470
+svg h=536
 <arrow x="180" y="0" width="1320" class="green" text="Forward: did everyone who left lose access?" />
-<icon name="clipboard-list" x="290" y="140" size="84" /><text x="290" y="282" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="290" y="328" text-anchor="middle">Who left</text>
-<icon name="users" x="1390" y="140" size="84" /><text x="1390" y="282" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="1390" y="328" text-anchor="middle">Active accounts</text>
-<arrow x="180" y="370" width="1320" class="gray" way="back" text="Back: does every account belong to someone HR knows?" />
+<picture name="notes" x="290" y="286" width="150" height="150" /><text x="290" y="348" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="290" y="394" text-anchor="middle">Who left</text>
+<picture name="customer-cards" x="1390" y="286" width="150" height="150" /><text x="1390" y="348" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="1390" y="394" text-anchor="middle">Active accounts</text>
+<arrow x="180" y="436" width="1320" class="gray" way="back" text="Back: does every account belong to someone HR knows?" />
 [phone]
-svg h=560
+svg h=620
 <arrow x="0" y="0" width="760" class="green" text="Forward: who left with access?" />
-<icon name="clipboard-list" x="160" y="170" size="80" /><text x="160" y="306" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="160" y="354" text-anchor="middle">Who left</text>
-<icon name="users" x="600" y="170" size="80" /><text x="600" y="306" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="600" y="354" text-anchor="middle">Active accounts</text>
-<arrow x="0" y="420" width="760" class="gray" way="back" text="Back: whose account is this?" />
+<picture name="notes" x="160" y="306" width="140" height="140" /><text x="160" y="366" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="160" y="414" text-anchor="middle">Who left</text>
+<picture name="customer-cards" x="600" y="306" width="140" height="140" /><text x="600" y="366" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="600" y="414" text-anchor="middle">Active accounts</text>
+<arrow x="0" y="480" width="760" class="gray" way="back" text="Back: whose account is this?" />
 ```
 
 <MultipleChoice id="MCQ-ISC-00520">
@@ -541,17 +545,18 @@ The Trust Services Criteria point to both kinds of testing. A point of focus for
 **Example:** **Polar Inc.**'s policy requires monthly vulnerability scans and remediation of critical findings within 15 days. The service auditor inspects the scan reports and finds that two monthly scans were skipped during a tool migration and that one critical finding stayed open for 60 days with no documented risk acceptance. Both are operating deviations: the policy is suitably designed, but it did not operate as described.
 
 ```drawing
+id: FIG-ISC-00110
 # How much the testers can see when they start
 text: Three penetration tests, by what the testers know at the start. In a black-box test, they know nothing beyond what is public. In a gray-box test, they have some information, such as a user account or a network diagram. In a white-box test, they have everything, down to the source code.
 svg h=310
-<rect x="0" y="0" width="500" height="190" fill="var(--track)" /><icon name="user-round" x="100" y="57" size="76" class="gray" /><icon name="network" x="250" y="57" size="76" class="gray" /><icon name="code-xml" x="400" y="57" size="76" class="gray" /><text x="0" y="248" font-weight="500">Black-box</text><text class="ax" x="0" y="294">Only what is public</text>
-<rect x="590" y="0" width="500" height="190" fill="var(--track)" /><icon name="user-round" x="690" y="57" size="76" class="green" /><icon name="network" x="840" y="57" size="76" class="green" /><icon name="code-xml" x="990" y="57" size="76" class="gray" /><text x="590" y="248" font-weight="500">Gray-box</text><text class="ax" x="590" y="294">An account or a diagram</text>
-<rect x="1180" y="0" width="500" height="190" fill="var(--track)" /><icon name="user-round" x="1280" y="57" size="76" class="green" /><icon name="network" x="1430" y="57" size="76" class="green" /><icon name="code-xml" x="1580" y="57" size="76" class="green" /><text x="1180" y="248" font-weight="500">White-box</text><text class="ax" x="1180" y="294">Everything, source code too</text>
+<rect x="0" y="0" width="500" height="190" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="id-badge" x="100" y="163" width="136" height="136" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="network" x="250" y="163" width="136" height="136" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="400" y="163" width="136" height="136" /></g><text x="0" y="248" font-weight="500">Black-box</text><text class="ax" x="0" y="294">Only what is public</text>
+<rect x="590" y="0" width="500" height="190" fill="var(--track)" /><picture name="id-badge" x="690" y="163" width="136" height="136" /><picture name="network" x="840" y="163" width="136" height="136" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="990" y="163" width="136" height="136" /></g><text x="590" y="248" font-weight="500">Gray-box</text><text class="ax" x="590" y="294">An account or a diagram</text>
+<rect x="1180" y="0" width="500" height="190" fill="var(--track)" /><picture name="id-badge" x="1280" y="163" width="136" height="136" /><picture name="network" x="1430" y="163" width="136" height="136" /><picture name="code-screen" x="1580" y="163" width="136" height="136" /><text x="1180" y="248" font-weight="500">White-box</text><text class="ax" x="1180" y="294">Everything, source code too</text>
 [phone]
 svg h=950 w=760
-<rect x="0" y="0" width="760" height="170" fill="var(--track)" /><icon name="user-round" x="152" y="47" size="76" class="gray" /><icon name="network" x="380" y="47" size="76" class="gray" /><icon name="code-xml" x="608" y="47" size="76" class="gray" /><text x="0" y="228" font-weight="500">Black-box</text><text class="ax" x="0" y="274">Only what is public</text>
-<rect x="0" y="330" width="760" height="170" fill="var(--track)" /><icon name="user-round" x="152" y="377" size="76" class="green" /><icon name="network" x="380" y="377" size="76" class="green" /><icon name="code-xml" x="608" y="377" size="76" class="gray" /><text x="0" y="558" font-weight="500">Gray-box</text><text class="ax" x="0" y="604">An account or a diagram</text>
-<rect x="0" y="660" width="760" height="170" fill="var(--track)" /><icon name="user-round" x="152" y="707" size="76" class="green" /><icon name="network" x="380" y="707" size="76" class="green" /><icon name="code-xml" x="608" y="707" size="76" class="green" /><text x="0" y="888" font-weight="500">White-box</text><text class="ax" x="0" y="934">Everything, source code too</text>
+<rect x="0" y="0" width="760" height="170" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="id-badge" x="152" y="155" width="140" height="140" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="network" x="380" y="155" width="140" height="140" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="608" y="155" width="140" height="140" /></g><text x="0" y="228" font-weight="500">Black-box</text><text class="ax" x="0" y="274">Only what is public</text>
+<rect x="0" y="330" width="760" height="170" fill="var(--track)" /><picture name="id-badge" x="152" y="485" width="140" height="140" /><picture name="network" x="380" y="485" width="140" height="140" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="608" y="485" width="140" height="140" /></g><text x="0" y="558" font-weight="500">Gray-box</text><text class="ax" x="0" y="604">An account or a diagram</text>
+<rect x="0" y="660" width="760" height="170" fill="var(--track)" /><picture name="id-badge" x="152" y="815" width="140" height="140" /><picture name="network" x="380" y="815" width="140" height="140" /><picture name="code-screen" x="608" y="815" width="140" height="140" /><text x="0" y="888" font-weight="500">White-box</text><text class="ax" x="0" y="934">Everything, source code too</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00522">
@@ -599,6 +604,7 @@ Three details decide most cases. First, the evidence of a fix is a rescan that n
 **Example:** **Kodiak Corp.**'s policy requires critical findings to be fixed within 15 days. Of its four critical findings for the year, one was confirmed fixed by a rescan after 9 days, one after 22 days, one was still open at year-end 30 days after it was first reported, with no risk acceptance, and one was formally accepted by the CIO on day 10. The CPA reports two deviations: the finding fixed in 22 days and the finding still open past its deadline.
 
 ```drawing
+id: FIG-ISC-00111
 # Two critical findings ran past the 15 days
 text: Four critical findings at Kodiak Corp., measured in days from the first scan against the 15-day deadline. One was fixed after 9 days, and the risk of one was accepted on day 10, both in time. One was fixed after 22 days, 7 days late, and one was still open after 30 days, 15 days late. The last two are deviations.
 svg h=500

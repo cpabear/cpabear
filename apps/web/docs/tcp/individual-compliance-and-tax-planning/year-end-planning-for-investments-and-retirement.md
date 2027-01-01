@@ -28,6 +28,7 @@ A full case then follows one couple, Drew and Kelly Bruin, from a December proje
 The **net investment income tax** is 3.8% of the lesser of net investment income or MAGI above \$250,000 for a joint return (\$200,000 single), thresholds that are not indexed. When investment income is the smaller amount, reduce it: harvest losses, hold municipal bonds, or spread a gain with an installment sale. When MAGI above the threshold is smaller, anything that lowers MAGI lowers the NIIT, including a deferred invoice or a pretax retirement contribution. And a client who buys a mutual fund in December, just before its annual capital gain distribution, is taxed on gains the fund earned before the purchase.
 
 ```drawing
+id: FIG-TCP-00019
 # Stay away for 30 days before and after
 text: The 61 days around a sale at a loss. From 30 days before the sale to 30 days after it, buying the same security takes the loss away. From day 31 on, the client can buy it back.
 timeline -36..40 pad=0
@@ -159,6 +160,7 @@ An S corporation shareholder's share of the corporation's income is not self-emp
 > **Example:** Oakley owns 30% of Panda Industries, an S corporation, and expects a \$100,000 share of its income. Oakley files jointly, with MAGI of \$400,000 and \$20,000 of other investment income. If Oakley does not materially participate, net investment income is \$120,000 and the NIIT is 3.8% × \$120,000 = \$4,560. If Oakley does, the NIIT falls to 3.8% × \$20,000 = \$760.
 
 ```drawing
+id: FIG-TCP-00020
 # Working in the business saves Oakley $3,800
 text: Oakley's net investment income in two cases. If Oakley does not materially participate, Panda's $100,000 counts beside $20,000 of other investment income, and the 3.8% tax is $4,560. If Oakley does, only the $20,000 counts, and the tax is $760.
 stack max=120000 Oakley does not take part: $4,560 of tax
@@ -256,6 +258,7 @@ Missing an RMD is expensive. The excise tax is 25% of the amount that should hav
 > **Example:** Lou was born in 1953, reached 73 in 2026, and has a \$20,000 RMD for 2026. Taking it by December 31, 2026, puts \$20,000 in 2026 and leaves a 2027 RMD of \$21,000. If Lou waits until March 2027, the \$20,000 is still in the IRA on December 31, 2026, and adds about \$784 (\$20,000 ÷ 25.5, the life expectancy factor at age 74) to the 2027 RMD, so about \$41,784 lands in 2027.
 
 ```drawing
+id: FIG-TCP-00021
 # Waiting puts both of Lou's distributions in 2027
 text: Lou's required distributions in two cases. If Lou takes the first one in 2026, it is $20,000 in 2026 and $21,000 in 2027. If Lou waits until March 2027, there is none in 2026 and about $41,784 in 2027.
 columns h=400 $
@@ -310,6 +313,7 @@ Because the test is measured at year end and counts only the client's own IRAs, 
 > **Example:** In March 2026, Brett contributes \$7,000 to a traditional IRA, deducts none of it, and converts it to a Roth IRA a week later. On December 31, 2026, Brett's rollover IRA, which holds only pretax money from a former employer's plan, is worth \$63,000. The basis share is \$7,000 ÷ (\$63,000 + \$7,000) = 10%, so \$700 of the conversion is nontaxable, \$6,300 is taxable, and \$6,300 of basis carries forward. Had Brett rolled the \$63,000 into a current employer's 401(k) by December 31, the whole conversion would have been nontaxable.
 
 ```drawing
+id: FIG-TCP-00022
 # An old IRA makes 90% of Brett's conversion taxable
 text: Brett's $7,000 conversion in two cases. With $63,000 still in the old IRA on December 31, only 10% of the conversion, $700, is not taxed, and $6,300 is taxable. If the $63,000 has gone into the employer's 401(k) by then, none of the $7,000 is taxed.
 stack max=7000 The old $63,000 IRA is still open
@@ -585,6 +589,7 @@ Tax below is regular tax, self-employment tax, and NIIT; the last row is the pla
 **Option C** saves \$7,238, again a little less than A plus B.
 
 ```drawing
+id: FIG-TCP-00023
 # Deferring half saves more than deferring all
 text: What each plan saves the Bruins over two years. The donor-advised fund alone saves $2,400. Deferring $40,000 and harvesting the loss saves $5,038. Doing both saves $7,238. Doing both but deferring only $20,000 saves the most, $7,570.
 columns h=400 $
@@ -644,6 +649,7 @@ The wash sale rule disallows a loss when the seller buys substantially identical
 The deferral in B overshoots. Measured from the baseline, the first \$20,000 deferred saves \$3,998 of 2026 income tax and NIIT and adds \$1,882 in 2027, a net \$2,116. The second \$20,000 saves \$3,324 but adds \$3,425, a loss of \$101: it pushes 2027 taxable income past the 12% bracket and the 0% band, which moves the Bruins' \$8,000 of dividends to 15%, and it cuts further into Drew's senior deduction. So the team recommended A, the harvest, and a \$20,000 deferral: Kelly invoices half the work now and half on January 2. The plan's 2027 taxable income is \$101,129, just under both breakpoints, and the two-year saving is \$7,570.
 
 ```drawing
+id: FIG-TCP-00024
 # The second $20,000 costs more than it saves
 text: What each half of the $40,000 deferral does for the Bruins. The first $20,000 saves $3,998 in 2026 and adds $1,882 in 2027, a net saving of $2,116. The second $20,000 saves $3,324 in 2026 and adds $3,425 in 2027, a net cost of $101.
 columns h=400 $

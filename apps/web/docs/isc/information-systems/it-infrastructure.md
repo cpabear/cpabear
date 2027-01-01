@@ -59,6 +59,7 @@ A **server** is a computer, or a program, that provides data or services to othe
 Virtualization saves hardware and makes new servers quick to create, but it concentrates risk. A failure or compromise of the physical host or the hypervisor reaches every virtual machine on it, so the host and the hypervisor need tight access control and patching of their own. Each virtual machine still runs its own operating system, which must be patched, hardened, and logged like the operating system of a physical server.
 
 ```drawing
+id: FIG-ISC-00001
 # Three servers stand on one hypervisor
 text: Three virtual servers, for the application, the web, and the database, each with an operating system of its own that must be patched on its own. All three run on one hypervisor and one physical host, so a failure or a compromise of either one reaches all three servers.
 slide: isc/1.1/below
@@ -222,36 +223,29 @@ Each layer has its own controls. A database administrator who can change data di
 **Example:** Kodiak Corp.'s general ledger application stores its data in a DBMS on a Linux server. In reviewing access, the auditor lists who holds administrator rights at each layer (the application, the DBMS, and the operating system), because a person with those rights at any of the three can change the ledger.
 
 ```drawing
+id: FIG-ISC-00002
 # Three kinds of administrator can change the ledger
 text: Lines from three administrators to Kodiak Corp.'s general ledger: those of the application, of the database management system, and of the operating system. A person with administrator rights at any of the three can change the ledger.
 slide: isc/1.1/stack
-svg h=326
-<icon name="user-cog" x="40" y="2" size="68" />
-<text x="106" y="49" font-weight="500">Application administrator</text>
-<path d="M740 36C920 36 930 160 1110 160" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="user-cog" x="40" y="126" size="68" />
-<text x="106" y="173" font-weight="500">Database system administrator</text>
-<path d="M740 160C920 160 930 160 1110 160" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="user-cog" x="40" y="250" size="68" />
-<text x="106" y="297" font-weight="500">Operating system administrator</text>
-<path d="M740 284C920 284 930 160 1110 160" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="book-open-text" x="1180" y="116" size="92" class="green" />
-<text x="1260" y="152" font-weight="500" fill="var(--green-text)">General ledger</text>
-<text class="ax" x="1260" y="200">Kodiak Corp.</text>
+svg h=464
+<picture name="brown-admin" x="70" y="140" width="140" height="140" />
+<text x="170" y="84" font-weight="500">Application administrator</text>
+<picture name="panda-manager" x="70" y="300" width="140" height="140" />
+<text x="170" y="244" font-weight="500">Database system administrator</text>
+<picture name="polar-clerk" x="70" y="460" width="140" height="140" />
+<text x="170" y="404" font-weight="500">Operating system administrator</text>
+<path d="M800 70C980 70 980 230 1130 230" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M800 230H1130" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M800 390C980 390 980 230 1130 230" fill="none" stroke="var(--road)" stroke-width="4" />
+<picture name="logbook" x="1240" y="320" width="180" height="180" /><text x="1360" y="226" font-weight="500" fill="var(--green-text)">General ledger</text>
+<text class="ax" x="1360" y="274">Kodiak Corp.</text>
 [phone]
-svg h=534 w=760
-<icon name="user-cog" x="110" y="0" size="66" />
-<text x="110" y="110" text-anchor="middle" font-weight="500">Application</text>
-<path d="M110 178C110 270 380 210 380 306" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="user-cog" x="380" y="0" size="66" />
-<text x="380" y="110" text-anchor="middle" font-weight="500"><tspan x="380">Database</tspan><tspan x="380" dy="44">system</tspan></text>
-<path d="M380 178C380 270 380 210 380 306" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="user-cog" x="650" y="0" size="66" />
-<text x="650" y="110" text-anchor="middle" font-weight="500"><tspan x="650">Operating</tspan><tspan x="650" dy="44">system</tspan></text>
-<path d="M650 178C650 270 380 210 380 306" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="book-open-text" x="380" y="326" size="92" class="green" />
-<text x="380" y="472" text-anchor="middle" font-weight="500" fill="var(--green-text)">General ledger</text>
-<text class="ax" x="380" y="520" text-anchor="middle">Kodiak Corp.</text>
+svg h=640 w=760
+<picture name="brown-admin" x="110" y="140" width="140" height="140" />
+<picture name="panda-manager" x="380" y="140" width="140" height="140" />
+<picture name="polar-clerk" x="650" y="140" width="140" height="140" />
+<text x="110" y="188" text-anchor="middle" font-weight="500">Application</text><text x="380" y="188" text-anchor="middle" font-weight="500"><tspan x="380">Database</tspan><tspan x="380" dy="44">system</tspan></text><text x="650" y="188" text-anchor="middle" font-weight="500"><tspan x="650">Operating</tspan><tspan x="650" dy="44">system</tspan></text>
+<path d="M110 252C110 340 380 290 380 360" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M380 252V360" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M650 252C650 340 380 290 380 360" fill="none" stroke="var(--road)" stroke-width="4" />
+<picture name="logbook" x="380" y="530" width="160" height="160" /><text x="380" y="580" text-anchor="middle" font-weight="500" fill="var(--green-text)">General ledger</text>
+<text class="ax" x="380" y="626" text-anchor="middle">Kodiak Corp.</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00006">
@@ -382,54 +376,29 @@ The **deployment model** describes who shares the cloud environment:
 **Example:** **Bear Co.** runs its CRM system in the public cloud but keeps its core financial reporting database in a private cloud because the database is subject to stricter regulatory requirements. This hybrid approach balances cost against control.
 
 ```drawing
+id: FIG-ISC-00003
 # Cloud models differ in who shares the servers
 text: Who shares four kinds of cloud, with Bear Co. in green. A public cloud is shared by many unrelated customers. A community cloud is shared by organizations with common needs, such as government agencies. A private cloud serves one organization alone. A hybrid cloud combines the public and the private, as Bear Co. does with its CRM system in one and its core database in the other.
 slide: isc/1.3/map
-svg h=236
-<icon name="store" x="30" y="0" size="60" />
-<icon name="factory" x="112" y="0" size="60" />
-<icon name="hospital" x="194" y="0" size="60" />
-<icon name="building-2" x="276" y="0" size="60" class="green" />
-<text x="0" y="128" font-weight="500">Public cloud</text>
-<text class="ax" x="0" y="176"><tspan x="0">Many unrelated</tspan><tspan x="0" dy="44">customers</tspan></text>
-<icon name="landmark" x="470" y="0" size="60" />
-<icon name="landmark" x="552" y="0" size="60" />
-<icon name="landmark" x="634" y="0" size="60" />
-<text x="440" y="128" font-weight="500">Community cloud</text>
-<text class="ax" x="440" y="176"><tspan x="440">Organizations with</tspan><tspan x="440" dy="44">the same needs</tspan></text>
-<icon name="building-2" x="930" y="0" size="60" class="green" />
-<text x="900" y="128" font-weight="500">Private cloud</text>
-<text class="ax" x="900" y="176"><tspan x="900">One organization</tspan><tspan x="900" dy="44">alone</tspan></text>
-<icon name="store" x="1280" y="0" size="60" />
-<icon name="factory" x="1362" y="0" size="60" />
-<icon name="building-2" x="1444" y="0" size="60" class="green" />
-<path d="M1526 2V58" fill="none" stroke="var(--text)" stroke-width="3" />
-<icon name="building-2" x="1608" y="0" size="60" class="green" />
-<text x="1250" y="128" font-weight="500">Hybrid cloud</text>
-<text class="ax" x="1250" y="176"><tspan x="1250">Public and private,</tspan><tspan x="1250" dy="44">used together</tspan></text>
+svg h=276
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="store" x="46" y="100" width="92" height="92" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="factory" x="144" y="100" width="92" height="92" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="hospital" x="242" y="100" width="92" height="92" /></g><picture name="office" x="340" y="100" width="92" height="92" />
+<text x="0" y="166" font-weight="500">Public cloud</text>
+<text class="ax" x="0" y="214"><tspan x="0">Many unrelated</tspan><tspan x="0" dy="44">customers</tspan></text>
+<picture name="bank" x="496" y="100" width="92" height="92" /><picture name="bank" x="594" y="100" width="92" height="92" /><picture name="bank" x="692" y="100" width="92" height="92" />
+<text x="450" y="166" font-weight="500">Community cloud</text>
+<text class="ax" x="450" y="214"><tspan x="450">Organizations with</tspan><tspan x="450" dy="44">the same needs</tspan></text>
+<picture name="office" x="914" y="100" width="92" height="92" />
+<text x="868" y="166" font-weight="500">Private cloud</text>
+<text class="ax" x="868" y="214"><tspan x="868">One organization</tspan><tspan x="868" dy="44">alone</tspan></text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="store" x="1268" y="100" width="92" height="92" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="factory" x="1366" y="100" width="92" height="92" /></g><picture name="office" x="1464" y="100" width="92" height="92" /><path d="M1540 14V98" fill="none" stroke="var(--text)" stroke-width="3" /><picture name="office" x="1606" y="100" width="92" height="92" />
+<text x="1222" y="166" font-weight="500">Hybrid cloud</text>
+<text class="ax" x="1222" y="214"><tspan x="1222">Public and private,</tspan><tspan x="1222" dy="44">used together</tspan></text>
 [phone]
-svg h=796 w=760
-<text x="0" y="34" font-weight="500">Public cloud</text>
-<text class="ax" x="0" y="80">Many unrelated customers</text>
-<icon name="store" x="27" y="102" size="54" />
-<icon name="factory" x="101" y="102" size="54" />
-<icon name="hospital" x="175" y="102" size="54" />
-<icon name="building-2" x="249" y="102" size="54" class="green" />
-<text x="0" y="246" font-weight="500">Community cloud</text>
-<text class="ax" x="0" y="292">Organizations with the same needs</text>
-<icon name="landmark" x="27" y="314" size="54" />
-<icon name="landmark" x="101" y="314" size="54" />
-<icon name="landmark" x="175" y="314" size="54" />
-<text x="0" y="458" font-weight="500">Private cloud</text>
-<text class="ax" x="0" y="504">One organization alone</text>
-<icon name="building-2" x="27" y="526" size="54" class="green" />
-<text x="0" y="670" font-weight="500">Hybrid cloud</text>
-<text class="ax" x="0" y="716">Public and private, used together</text>
-<icon name="store" x="27" y="738" size="54" />
-<icon name="factory" x="101" y="738" size="54" />
-<icon name="building-2" x="175" y="738" size="54" class="green" />
-<path d="M249 740V790" fill="none" stroke="var(--text)" stroke-width="3" />
-<icon name="building-2" x="323" y="738" size="54" class="green" />
+svg h=990 w=760
+<text x="0" y="34" font-weight="500">Public cloud</text><text class="ax" x="0" y="82">Many unrelated customers</text><g style="filter:grayscale(1) opacity(0.5)"><picture name="store" x="56" y="212" width="112" height="112" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="factory" x="180" y="212" width="112" height="112" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="hospital" x="304" y="212" width="112" height="112" /></g><picture name="office" x="428" y="212" width="112" height="112" />
+<text x="0" y="290" font-weight="500">Community cloud</text><text class="ax" x="0" y="338">Organizations with the same needs</text><picture name="bank" x="56" y="468" width="112" height="112" /><picture name="bank" x="180" y="468" width="112" height="112" /><picture name="bank" x="304" y="468" width="112" height="112" />
+<text x="0" y="546" font-weight="500">Private cloud</text><text class="ax" x="0" y="594">One organization alone</text><picture name="office" x="56" y="724" width="112" height="112" />
+<text x="0" y="802" font-weight="500">Hybrid cloud</text><text class="ax" x="0" y="850">Public and private, used together</text><g style="filter:grayscale(1) opacity(0.5)"><picture name="store" x="56" y="980" width="112" height="112" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="factory" x="180" y="980" width="112" height="112" /></g><picture name="office" x="304" y="980" width="112" height="112" /><path d="M382 888V976" fill="none" stroke="var(--text)" stroke-width="3" /><picture name="office" x="452" y="980" width="112" height="112" />
 ```
 
 <MultipleChoice id="MCQ-ISC-00010">
@@ -511,6 +480,7 @@ When an organization moves to the cloud, responsibility for controls is divided 
 Two lessons follow. First, moving to the cloud never transfers all of the responsibility: even under SaaS, the customer decides who gets access and how its data is classified. Second, the customer still needs assurance over the controls the provider runs. It usually gets that assurance from the provider's **SOC reports**: a SOC 1® report for controls relevant to financial reporting, or a SOC 2® report for security, availability, and the other Trust Services categories. Those reports list **complementary user entity controls (CUECs)**, which are controls the provider assumes the customer will perform. When evaluating **Kingfisher Industries**' cloud environment, you would read the provider's SOC report and confirm that Kingfisher actually performs the CUECs and every other control that remains its responsibility.
 
 ```drawing
+id: FIG-ISC-00004
 # The provider's part grows from IaaS to SaaS
 text: Six layers of a system under four service models. On premises, the customer runs all six. Under IaaS, the provider runs the data center and the network and virtualization. Under PaaS, it also runs the operating system, and under SaaS the application too. The data and the users' access stay with the customer in every model.
 slide: isc/1.2/stairs
@@ -637,6 +607,7 @@ The second is **timing**. A Type 2 report covers a stated period, often 12 month
 **Example:** Bear Co.'s year ends December 31. Its SaaS payroll provider's SOC 1® Type 2 report covers October 1, Year 1, through September 30, Year 2, and carves out the IaaS provider that hosts the application. For Year 2, Bear obtains the IaaS provider's SOC report and a bridge letter from the payroll provider covering October 1 through December 31, Year 2, and confirms that it performs the complementary user entity controls both reports list.
 
 ```drawing
+id: FIG-ISC-00005
 # A bridge letter covers the last three months
 text: A time line from October 1, Year 1, to December 31, Year 2, Bear Co.'s year-end. The payroll provider's SOC 1 Type 2 report covers October 1, Year 1, through September 30, Year 2. A bridge letter from the provider's management covers the gap from October 1 through December 31, Year 2.
 timeline 0..15 pad=130 down=92
@@ -735,46 +706,47 @@ In practice, cloud governance asks a handful of questions:
 COSO's guidance organizes questions like these by the five components of the ERM framework: governance and culture (board oversight of cloud use), strategy and objective-setting (aligning cloud adoption with strategy and appetite), performance (identifying, assessing, and responding to cloud risks), review and revision (monitoring changes), and information, communication, and reporting (keeping decision makers informed). The [Mitigation](../security/mitigation.md) chapter applies the same framework to cyber risk.
 
 ```drawing
+id: FIG-ISC-00006
 # Five components keep a cloud decision in view
 text: The five components of COSO's enterprise risk management framework applied to the cloud. Governance and culture: the board oversees cloud use. Strategy and objective-setting: cloud adoption fits the strategy and the risk appetite. Performance: cloud risks are identified, assessed, and answered. Review and revision: changes are monitored. Information, communication, and reporting: decision makers are kept informed.
-svg h=286
-<trail y="110" stops="168, 504, 840, 1176, 1512" />
-<icon name="landmark" x="168" y="0" size="68" />
-<text x="168" y="178" text-anchor="middle" font-weight="500"><tspan x="168">Governance</tspan><tspan x="168" dy="44">and culture</tspan></text>
-<text class="ax" x="168" y="272" text-anchor="middle">Board oversight</text>
-<icon name="target" x="504" y="0" size="68" />
-<text x="504" y="178" text-anchor="middle" font-weight="500"><tspan x="504">Strategy and</tspan><tspan x="504" dy="44">objective-setting</tspan></text>
-<text class="ax" x="504" y="272" text-anchor="middle">Fit with appetite</text>
-<icon name="gauge" x="840" y="0" size="68" />
-<text x="840" y="178" text-anchor="middle" font-weight="500">Performance</text>
-<text class="ax" x="840" y="272" text-anchor="middle">Risks assessed</text>
-<icon name="refresh-cw" x="1176" y="0" size="68" />
-<text x="1176" y="178" text-anchor="middle" font-weight="500"><tspan x="1176">Review and</tspan><tspan x="1176" dy="44">revision</tspan></text>
-<text class="ax" x="1176" y="272" text-anchor="middle">Changes watched</text>
-<icon name="megaphone" x="1512" y="0" size="68" />
-<text x="1512" y="178" text-anchor="middle" font-weight="500"><tspan x="1512">Information and</tspan><tspan x="1512" dy="44">reporting</tspan></text>
-<text class="ax" x="1512" y="272" text-anchor="middle">Leaders informed</text>
+svg h=416
+<trail y="220" stops="168, 504, 840, 1176, 1512" />
+<picture name="boss" x="168" y="160" width="160" height="160" />
+<text x="168" y="308" text-anchor="middle" font-weight="500"><tspan x="168">Governance</tspan><tspan x="168" dy="44">and culture</tspan></text>
+<text class="ax" x="168" y="402" text-anchor="middle">Board oversight</text>
+<picture name="target" x="504" y="160" width="160" height="160" />
+<text x="504" y="308" text-anchor="middle" font-weight="500"><tspan x="504">Strategy and</tspan><tspan x="504" dy="44">objective-setting</tspan></text>
+<text class="ax" x="504" y="402" text-anchor="middle">Fit with appetite</text>
+<picture name="gauge" x="840" y="160" width="160" height="160" />
+<text x="840" y="308" text-anchor="middle" font-weight="500">Performance</text>
+<text class="ax" x="840" y="402" text-anchor="middle">Risks assessed</text>
+<picture name="cycle" x="1176" y="160" width="160" height="160" />
+<text x="1176" y="308" text-anchor="middle" font-weight="500"><tspan x="1176">Review and</tspan><tspan x="1176" dy="44">revision</tspan></text>
+<text class="ax" x="1176" y="402" text-anchor="middle">Changes watched</text>
+<picture name="megaphone" x="1512" y="160" width="160" height="160" />
+<text x="1512" y="308" text-anchor="middle" font-weight="500"><tspan x="1512">Information and</tspan><tspan x="1512" dy="44">reporting</tspan></text>
+<text class="ax" x="1512" y="402" text-anchor="middle">Leaders informed</text>
 [phone]
-svg h=600 w=760
-<path d="M34 448V492" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 322V366" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 196V240" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 70V114" fill="none" stroke="var(--line)" stroke-width="4" />
-<icon name="landmark" x="34" y="0" size="58" />
-<text x="104" y="36" font-weight="500">Governance and culture</text>
-<text class="ax" x="104" y="82">Board oversight</text>
-<icon name="target" x="34" y="126" size="58" />
-<text x="104" y="162" font-weight="500">Strategy and objective-setting</text>
-<text class="ax" x="104" y="208">Fit with appetite</text>
-<icon name="gauge" x="34" y="252" size="58" />
-<text x="104" y="288" font-weight="500">Performance</text>
-<text class="ax" x="104" y="334">Risks assessed</text>
-<icon name="refresh-cw" x="34" y="378" size="58" />
-<text x="104" y="414" font-weight="500">Review and revision</text>
-<text class="ax" x="104" y="460">Changes watched</text>
-<icon name="megaphone" x="34" y="504" size="58" />
-<text x="104" y="540" font-weight="500">Information and reporting</text>
-<text class="ax" x="104" y="586">Leaders informed</text>
+svg h=713 w=760
+<path d="M54 116V140" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 264V288" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 412V436" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 560V584" fill="none" stroke="var(--line)" stroke-width="4" />
+<picture name="boss" x="54" y="108" width="108" height="108" />
+<text x="132" y="61" font-weight="500">Governance and culture</text>
+<text class="ax" x="132" y="107">Board oversight</text>
+<picture name="target" x="54" y="256" width="108" height="108" />
+<text x="132" y="209" font-weight="500">Strategy and objective-setting</text>
+<text class="ax" x="132" y="255">Fit with appetite</text>
+<picture name="gauge" x="54" y="404" width="108" height="108" />
+<text x="132" y="357" font-weight="500">Performance</text>
+<text class="ax" x="132" y="403">Risks assessed</text>
+<picture name="cycle" x="54" y="552" width="108" height="108" />
+<text x="132" y="505" font-weight="500">Review and revision</text>
+<text class="ax" x="132" y="551">Changes watched</text>
+<picture name="megaphone" x="54" y="700" width="108" height="108" />
+<text x="132" y="653" font-weight="500">Information and reporting</text>
+<text class="ax" x="132" y="699">Leaders informed</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00018">

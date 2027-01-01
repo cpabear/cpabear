@@ -41,6 +41,7 @@ There is one override. If the subsidiary operates in a **highly inflationary eco
 The functional currency decision determines which method applies:
 
 ```mermaid
+%% FIG-BAR-00139
 graph TD
     A["What is the subsidiary's<br/>functional currency?"] -->|"Its local currency"| C["Translate<br/>current rate method"]
     A -->|"Parent's currency,<br/>or highly inflationary"| D["Remeasure<br/>temporal method"]
@@ -141,6 +142,7 @@ Because net assets are translated at the current rate while equity is carried at
 The direction of the adjustment is intuitive: when the foreign currency weakens against the dollar, the parent's investment in the subsidiary's net assets is worth fewer dollars, and the adjustment is a debit (a loss in OCI). When the foreign currency strengthens, the adjustment is a credit.
 
 ```drawing
+id: FIG-BAR-00140
 # Each item takes the rate of its own time
 text: Which exchange rate each item takes, along a line of time. Common stock takes the rate on the day the shares were issued. Revenues and expenses take the average rate of the year. Dividends take the rate on the day they are declared. Assets and liabilities take the rate at year-end.
 timeline 0..16
@@ -246,6 +248,7 @@ Grizzly's Year 2 figures in pounds: total assets £960,000, total liabilities £
 The loss makes sense: the pound weakened during the year, so Grizzly's net assets are worth fewer dollars. The dividend line is a small gain because the pounds paid out left the company at \$1.23, before the pound fell to \$1.20.
 
 ```drawing
+id: FIG-BAR-00141
 # Net assets fall $81,000 short of the equity
 text: Two bars. Common stock of $300,000 and retained earnings of $453,000 come to $753,000. Net assets at the year-end rate of $1.20 come to $672,000. The $81,000 between them is the cumulative translation adjustment.
 stack max=753000 Equity at the older rates: $753,000
@@ -468,6 +471,7 @@ The NCI's comprehensive income is \$19,520 - \$5,200 = \$14,320, which is 20% of
 On the balance sheet, the AOCI line in Bear Co.'s equity holds only Bear Co.'s 80% of the CTA: a debit of \$44,000 at the start of the year, plus its \$20,800 share of the year's loss, for \$64,800 at year-end. The NCI's 20% (a \$16,200 debit) is not in that line. It is part of the NCI balance, which is 20% × \$672,000 = \$134,400.
 
 ```drawing
+id: FIG-BAR-00142
 # Bear's AOCI holds only its own 80%
 text: The cumulative translation adjustment, split between Bear Co. and the noncontrolling interest. At the start of the year, Bear's 80% is $44,000 and the others' 20% is $11,000. Year 2's loss adds $20,800 and $5,200. At year-end, Bear's part is $64,800, and the others' is $16,200.
 columns h=440 $ stacked
@@ -531,6 +535,7 @@ Cr. OCI: Translation Adjustment[oci] 20,000
 Bear's OCI from Grizzly for Year 2 becomes the \$26,000 translation loss less the \$20,000 hedge gain, a net loss of \$6,000.
 
 ```drawing
+id: FIG-BAR-00143
 # The loan in pounds wins back most of the loss
 text: As the pound falls, Bear Co. loses $26,000 on Grizzly's net assets and gains $20,000 on its loan in pounds. The loss left in OCI is $6,000.
 columns h=360 $
@@ -690,6 +695,7 @@ The exam point is which events release the CTA:
 The rows on control follow the consolidation rules in [Changes in the Parent's Ownership Interest](./consolidated-financial-statements.md#changes-in-the-parents-ownership-interest). If Bear Co. sold only 20% of Grizzly and kept control, the sale would be an equity transaction with no gain or loss in net income, and none of the CTA would be released. Instead, 20% of the \$81,000 debit, or \$16,200, would be reattributed from Bear Co.'s AOCI to the NCI, with the offset in additional paid-in capital. If Bear Co. sold 60% and kept 40%, it would lose control and deconsolidate Grizzly, and the **entire** \$81,000 would be released into the gain or loss, even though Bear Co. keeps an equity method investment.
 
 ```drawing
+id: FIG-BAR-00144
 # Selling above the books still brings a loss
 text: Two bars of $753,000. What leaves the books is $672,000 of net assets and $81,000 of translation losses that waited in AOCI. What Bear Co. gets is $700,000 of cash, so the loss is $53,000.
 stack max=753000 What leaves the books: $753,000

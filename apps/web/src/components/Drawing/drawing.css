@@ -169,6 +169,16 @@
   font-size: 36px;
 }
 
+/* A tree has more room in the book than on a slide, over and under the words
+   in the middle of it, between the lines that come to them and go on. */
+.cpab-drawing .drawn .tk:has(> .tn > .tk) > .tn > .tb {
+  padding-top: 0.35em;
+}
+
+.cpab-drawing .drawn .tk > .tn > .tb:has(+ .tk) {
+  padding-bottom: 0.35em;
+}
+
 /* Infima has a class by this name, a box with a shadow. */
 .cpab-drawing .drawn .card {
   display: block;

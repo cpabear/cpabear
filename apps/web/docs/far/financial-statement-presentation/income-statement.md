@@ -16,6 +16,7 @@ The income statement is an accrual-basis statement: revenues are recognized when
 **Revenues** and **expenses** come from the entity's ongoing major or central operations (the wording the Codification uses to define revenue): sales revenue, service revenue, and interest revenue for a bank on one side; cost of goods sold, salaries, and depreciation on the other. **Gains** and **losses** are increases and decreases in equity from other transactions and events, typically peripheral or incidental ones such as selling a piece of equipment or settling a lawsuit. The distinction drives where an item appears on the statement, and it also drives how the item is reported.
 
 ```drawing
+id: FIG-FAR-00041
 # Only revenues and expenses come from the main business
 text: Four pictures in two pairs. Revenues, such as selling the goods, and expenses, such as paying wages, come from the main business. Gains, such as selling an old truck for more than its carrying amount, and losses, such as settling a lawsuit, come from other events.
 slide: far/2.2/four
@@ -145,6 +146,7 @@ Income from continuing operations | $71,400
 Net income is the same under both formats; only the subtotals differ. (With no discontinued operations, income from continuing operations is net income.) The multiple-step format is tested more often, so know its order: sales, cost of goods sold, gross profit, operating expenses, operating income, other revenues, gains, expenses, and losses, income tax expense, income from continuing operations, discontinued operations (net of tax), and net income.
 
 ```drawing
+id: FIG-FAR-00042
 # The multiple-step statement stops on the way down
 text: A running total. Sales of $500,000 less cost of goods sold of $300,000 leave gross profit of $200,000. Less operating expenses of $90,000, that leaves operating income of $110,000. Less $8,000 of other items and $30,600 of income tax, net income is $71,400.
 slide: far/2.2/multi/3
@@ -305,6 +307,7 @@ An unusual or infrequent item stays in income from continuing operations. Grizzl
 The first lines of a multiple-step statement are small calculations of their own. **Net sales** is gross sales less sales returns and allowances and sales discounts, which reduce revenue rather than count as expenses. **Cost of goods sold** for a company using a periodic inventory system is beginning inventory plus net purchases, less ending inventory. Net purchases add the cost of bringing goods in, **freight-in**, and subtract purchase returns and allowances and purchase discounts. The cost of shipping goods out to customers, **freight-out**, is different: it is a selling expense, reported below gross profit.
 
 ```drawing
+id: FIG-FAR-00043
 # Freight-in and freight-out go to different lines of the income statement
 text: Goods travel from a supplier to the company and from the company to its customer. The freight-in on the first trip becomes part of cost of goods sold. The freight-out on the second trip is a selling expense.
 slide: far/2.2/sales/2
@@ -352,6 +355,7 @@ The \$12,000 of freight-out appears with selling expenses, below gross profit, a
 The computation works because everything that Panda had to sell during the year was either sold or still on hand at the end:
 
 ```drawing
+id: FIG-FAR-00044
 # What is not left at year-end was sold
 text: Two bars of the same length, $580,000. The first is what Panda had to sell: $80,000 of beginning inventory and $500,000 of net purchases. The second is where it went: $485,000 to cost of goods sold, and $95,000 to ending inventory.
 slide: far/2.2/sales/4
@@ -442,6 +446,7 @@ Discontinued operations are reported **separately**, **net of tax**, **below** i
 A disposal of a **component** of an entity (operations and cash flows that can be clearly distinguished from the rest of the entity) is reported as a discontinued operation when it represents a **strategic shift** that has, or will have, a major effect on the entity's operations and financial results. Examples include the disposal of a major line of business, a major geographical area, or a major equity method investment. The component must either have been disposed of (by sale or otherwise) or be classified as **held for sale**, using the same six criteria that apply to long-lived assets (see the property, plant, and equipment chapter). Closing one store in a chain of hundreds is usually not a strategic shift.
 
 ```drawing
+id: FIG-FAR-00045
 # Is it a discontinued operation?
 text: Three questions, in order. Is it a component of the company? If not, its results stay in continuing operations. Is disposing of it a strategic shift? If not, they stay in continuing operations. By year-end, has it been sold or classified as held for sale? If not, they stay in continuing operations. With three yes answers, it is a discontinued operation.
 slide: far/2.3/qualify/7
@@ -455,6 +460,7 @@ stairs
 The size of the disposal is judged against the whole company. Koala Inc. sells tea in grocery stores and also runs 60 cafes. Closing 3 cafes changes little, but selling all 60 takes Koala out of a line of business:
 
 ```drawing
+id: FIG-FAR-00046
 # Two disposals by Koala Inc., which has 60 cafes
 text: The same 60 cafes, twice. In the first picture, 3 of them are closed, and their results stay in continuing operations, because Koala still runs cafes. In the second, all 60 are sold, and their results go to discontinued operations, because Koala leaves a whole line of business.
 slide: far/2.3/koala
@@ -496,6 +502,7 @@ Timing matters. A component is reported in discontinued operations only in the s
 Panda Industries' year ends on December 31, and its Year 2 statements are issued on March 1, Year 3. On February 10, Year 3, its board commits to a plan to sell the apparel division, a component whose sale will be a strategic shift, and the division meets all the held-for-sale criteria that day. In the Year 2 statements, the apparel division is held and used: its Year 2 results are in continuing operations, and the planned sale is disclosed in the notes. In the Year 3 statements, the division is reported in discontinued operations, and its Year 2 results are reclassified there too, so that both years are presented on the same basis.
 
 ```drawing
+id: FIG-FAR-00047
 # The criteria are met after year-end, but before the statements are issued
 text: A timeline. On December 31, Year 2, the division is held and used. On February 10, Year 3, it meets the held-for-sale criteria. On March 1, Year 3, the Year 2 statements are issued. The Year 2 statements report the division in continuing operations, with a note. The Year 3 statements report it in discontinued operations, for both years.
 slide: far/2.3/date
@@ -589,6 +596,7 @@ Dr. Net assets of discontinued component[a]    60,000
 Because of the limit, a component can never be written up above its carrying amount before the impairment.
 
 ```drawing
+id: FIG-FAR-00048
 # Carrying amount of the consulting division, in thousands
 text: A line chart. The carrying amount starts at $800,000, drops by the $150,000 loss to $650,000 when the division is classified as held for sale, and rises by the $60,000 gain to $710,000 later. A dashed line at $800,000 marks the most it can go back to.
 slide: far/2.3/recover/3
@@ -753,6 +761,7 @@ The same table must include certain expense amounts that GAAP already requires t
 For example, if Grizzly Inc., a public company, reports "Cost of sales" of \$600,000 on its income statement, its note might show that the caption includes \$380,000 of inventory purchases, \$150,000 of employee compensation, and \$40,000 of depreciation, with the remaining \$30,000 described as freight and other costs.
 
 ```drawing
+id: FIG-FAR-00049
 # What is inside Grizzly's $600,000 of cost of sales
 text: The $600,000 of cost of sales in four parts. Inventory purchases are $380,000, employee compensation is $150,000, depreciation is $40,000, and the last $30,000 is described in words.
 slide: far/2.2/inside/2
@@ -825,6 +834,7 @@ Dr. Accounts payable[l]                 115,000
 Over the life of the transaction, Grizzly's net loss is \$2,000, the difference between the \$110,000 originally recorded and the \$112,000 paid.
 
 ```drawing
+id: FIG-FAR-00050
 # Each year has its own gain or loss
 text: A line chart of what Grizzly owes in dollars for its €100,000 payable. It is $110,000 at the purchase, when a euro costs $1.10, and $115,000 at year-end, at $1.15, a loss of $5,000 for the first year. It is $112,000 at the payment, at $1.12, a gain of $3,000 for the second year.
 slide: far/14.5/settle/2
@@ -1029,6 +1039,7 @@ Cr. Cost of goods sold[x] 20,000
 **The storm loss** is unusual, but it is still part of continuing operations, and it is shown before tax. The \$40,000 gets a line of its own (describing it in the notes would do, too). GAAP does not say where in continuing operations a storm loss goes, but an impairment loss on an asset that a company keeps using belongs in operating income. This loss is damage to a warehouse that Black Bear works from, so its line goes with the operating expenses. The \$10,000 of tax that the loss saves becomes part of the one line for income tax expense. Operating income falls by \$40,000 and income from continuing operations by \$30,000, while net income, which already had the \$30,000 in it, stays the same.
 
 ```drawing
+id: FIG-FAR-00051
 # One amount becomes two lines
 text: The storm loss, twice. In the corrected statement, the whole $40,000 is among the operating expenses, before tax. In the draft, $30,000 was an extraordinary loss, net of the $10,000 of tax that it saves. That $10,000 is now part of income tax expense.
 slide: far/2.8/storm/3
@@ -1125,6 +1136,7 @@ Two items are in the wrong year.
 **The tents that left in January** were Black Bear's own at December 31, because FOB shipping point means that the customer takes them over when they are shipped. The sale belongs to Year 3, and so does its cost.
 
 ```drawing
+id: FIG-FAR-00052
 # The tents were still in the warehouse at year-end
 text: A timeline. In December, Year 2, the customer orders the tents. On December 31, they are still in the warehouse. On January 3, Year 3, they are shipped, FOB shipping point, so the sale is Year 3's.
 slide: far/2.8/year
@@ -1241,6 +1253,7 @@ Net income | $66,000
 Net income was off by only \$2,000, because the errors nearly cancel out:
 
 ```drawing
+id: FIG-FAR-00053
 # How the mistakes hid each other
 text: A running total of net income. The draft's $68,000 goes up by $7,000 for the tax on the ski shops' loss, down by $9,000 for the bonds, up by $18,000 for the dividends, and down by $18,000 for January's sale and December's commissions, which were in the wrong year, to $66,000. Freight-out, interest, and the storm loss do not change it.
 slide: far/2.8/finish/3

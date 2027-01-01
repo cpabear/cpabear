@@ -22,6 +22,7 @@ A manufacturer allocates fixed production overhead to units on the basis of the 
 Polar Co. sews tents. Its fixed production overhead is \$300,000 a year, and in a normal year it makes 15,000 tents, so each tent takes \$20. In a year with a long strike, it makes only 10,000. Each tent still takes \$20, not \$30, so \$200,000 goes into inventory, and the other \$100,000 is an expense of the year.
 
 ```drawing
+id: FIG-FAR-00097
 # The unused capacity is an expense
 text: The factory's fixed overhead of $300,000 in the year of the strike, in two parts. The 10,000 tents take $200,000, still $20 each. The other $100,000 is an expense of the year.
 slide: far/4.1/cost/3
@@ -130,46 +131,41 @@ For goods in transit, the shipping terms decide. Under free on board (FOB) terms
 At December 31, Year 1, two trucks are on their way to Panda Industries. One carries \$30,000 of canvas, shipped FOB shipping point on December 29. The other carries \$20,000 of poles, shipped FOB destination, and arrives on January 3. A count of Panda's warehouse finds neither, but Panda already owns the canvas.
 
 ```drawing
+id: FIG-FAR-00098
 # FOB names the place where title passes
 text: Two trucks between a supplier and Panda Industries. Shipped FOB shipping point, the $30,000 of canvas is Panda's from December 29, when it leaves the supplier, so Panda adds $30,000. Shipped FOB destination, the $20,000 of poles is the supplier's until it reaches Panda on January 3, so Panda leaves it out.
 slide: far/4.1/buy/2
-svg h=712 w=1680
-<g><text x="0" y="32" text-anchor="start" font-weight="500">FOB shipping point</text></g>
-<g><icon name="warehouse" x="54" y="148" size="72" /><icon name="warehouse" x="1626" y="148" size="72" /><text x="0" y="258" text-anchor="start" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1680" y="258" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text></g>
-<road y="184" from="172" to="1508" around="840" />
-<road y="184" from="172" to="1508" around="840" class="green" />
-<g><icon name="truck" x="840" y="144" size="78" /></g>
-<g><text x="840" y="258" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">$30,000 of canvas</text></g>
-<arrow x="140" y="74" width="620" height="64" class="green" size="34" text="Title passes here" date="December 29" />
-<path d="M143 74V218" pathLength="1000" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
-<g><text x="1680" y="32" text-anchor="end" font-weight="500">The buyer's: add $30,000</text></g>
-<wave y="357" />
-<g><text x="0" y="476" text-anchor="start" font-weight="500">FOB destination</text></g>
-<g><icon name="warehouse" x="54" y="592" size="72" /><icon name="warehouse" x="1626" y="592" size="72" /><text x="0" y="702" text-anchor="start" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1680" y="702" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text></g>
-<road y="628" from="172" to="1508" around="840" />
-<g><icon name="truck" x="840" y="588" size="78" /></g>
-<g><text x="840" y="702" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">$20,000 of poles</text></g>
-<path d="M1537 550V662" pathLength="1000" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
-<arrow x="920" y="518" width="620" height="64" class="green" size="34" text="Title passes here" date="January 3" tip="plain" />
-<g><text x="1680" y="476" text-anchor="end" font-weight="500">The seller's: leave it out</text></g>
+svg h=800 w=1680
+<text x="0" y="32" font-weight="500">FOB shipping point</text><text x="1680" y="32" text-anchor="end" font-weight="500">The buyer's: add $30,000</text>
+<picture name="warehouse" x="80" y="264" width="160" height="150" /><picture name="warehouse" x="1600" y="264" width="160" height="150" /><text x="0" y="314" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1680" y="314" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
+<road y="212" from="224" to="1490" around="840" class="green" />
+<picture name="truck" x="840" y="262" width="180" height="140" /><text x="840" y="314" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">$30,000 of canvas</text>
+<arrow x="190" y="70" width="620" height="64" class="green" size="34" text="Title passes here" date="December 29" />
+<path d="M193 70V252" style="stroke:var(--green);stroke-width:6;fill:none" />
+<wave y="396" />
+<text x="0" y="512" font-weight="500">FOB destination</text><text x="1680" y="512" text-anchor="end" font-weight="500">The seller's: leave it out</text>
+<picture name="warehouse" x="80" y="744" width="160" height="150" /><picture name="warehouse" x="1600" y="744" width="160" height="150" /><text x="0" y="794" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1680" y="794" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
+<road y="692" from="190" to="1456" around="840" />
+<picture name="truck" x="840" y="742" width="180" height="140" /><text x="840" y="794" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">$20,000 of poles</text>
+<path d="M1487 550V732" style="stroke:var(--green);stroke-width:6;fill:none" />
+<arrow x="870" y="550" width="620" height="64" class="green" size="34" text="Title passes here" date="January 3" tip="plain" />
 [phone]
-svg h=880 w=820
-<text x="0" y="32" text-anchor="start" font-weight="500">FOB shipping point</text>
-<icon name="warehouse" x="40" y="164" size="72" /><icon name="warehouse" x="780" y="164" size="72" /><text x="0" y="274" text-anchor="start" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="820" y="274" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
-<road y="200" from="130" to="690" around="410" />
-<road y="200" from="130" to="690" around="410" class="green" />
-<icon name="truck" x="410" y="160" size="78" />
-<arrow x="100" y="80" width="600" height="64" class="green" size="34" text="Title passes here" date="December 29" />
-<path d="M103 80V234" style="stroke:var(--green);stroke-width:6;fill:none" />
-<text x="0" y="344" text-anchor="start" font-weight="500">The buyer's: add $30,000 of canvas</text>
-<wave y="430" />
-<text x="0" y="546" text-anchor="start" font-weight="500">FOB destination</text>
-<icon name="warehouse" x="40" y="678" size="72" /><icon name="warehouse" x="780" y="678" size="72" /><text x="0" y="788" text-anchor="start" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="820" y="788" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
-<road y="714" from="130" to="690" around="410" />
-<icon name="truck" x="410" y="674" size="78" />
-<path d="M717 626V748" style="stroke:var(--green);stroke-width:6;fill:none" />
-<arrow x="160" y="594" width="560" height="64" class="green" size="34" text="Title passes here" date="January 3" tip="plain" />
-<text x="0" y="858" text-anchor="start" font-weight="500">The seller's: leave out $20,000 of poles</text>
+svg h=960 w=820
+<text x="0" y="32" font-weight="500">FOB shipping point</text>
+<picture name="warehouse" x="68" y="284" width="136" height="130" /><picture name="warehouse" x="752" y="284" width="136" height="130" /><text x="0" y="332" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="820" y="332" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
+<road y="238" from="182" to="670" around="410" class="green" />
+<picture name="truck" x="410" y="282" width="160" height="120" />
+<arrow x="150" y="74" width="580" height="64" class="green" size="34" text="Title passes here" date="December 29" />
+<path d="M153 74V276" style="stroke:var(--green);stroke-width:6;fill:none" />
+<text x="0" y="402" font-weight="500">The buyer's: add $30,000 of canvas</text>
+<wave y="470" />
+<text x="0" y="580" font-weight="500">FOB destination</text>
+<picture name="warehouse" x="68" y="832" width="136" height="130" /><picture name="warehouse" x="752" y="832" width="136" height="130" /><text x="0" y="880" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="820" y="880" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
+<road y="786" from="150" to="640" around="410" />
+<picture name="truck" x="410" y="830" width="160" height="120" />
+<path d="M667 622V824" style="stroke:var(--green);stroke-width:6;fill:none" />
+<arrow x="90" y="622" width="580" height="64" class="green" size="34" text="Title passes here" date="January 3" tip="plain" />
+<text x="0" y="950" font-weight="500">The seller's: leave out $20,000 of poles</text>
 ```
 
 <RealExample logos="tjx" title="A quarter of the inventory, still in transit">
@@ -217,6 +213,7 @@ The rule that goods belong to whoever holds title has two exceptions worth knowi
 In a **repurchase agreement**, a company sells inventory and either must buy it back (a forward) or has the right to buy it back (a call option). A buyer that must or may have to return the goods cannot direct their use, so control has not passed and no sale is recorded. When the repurchase price is **at least the original selling price**, the arrangement is a **financing**: the seller keeps the goods in its inventory, records the cash received as a liability, and recognizes the excess of the repurchase price over the cash received as interest over the term. (A repurchase price below the original selling price makes the arrangement a lease.) Grizzly Inc. transfers goods that cost \$60,000 to a finance company on December 1 for \$80,000 and must buy them back on March 1 for \$83,000. Grizzly keeps the goods in inventory at \$60,000, records an \$80,000 liability, and accrues interest of \$1,000 a month, so the liability is \$81,000 at December 31.
 
 ```drawing
+id: FIG-FAR-00099
 # Grizzly has borrowed $80,000
 text: A timeline from December 1 to March 1. Grizzly receives $80,000 on December 1, owes $81,000 on December 31, and pays $83,000 on March 1. Interest is $1,000 a month, and the goods stay in Grizzly's inventory at $60,000 the whole time.
 slide: far/4.1/control
@@ -233,6 +230,7 @@ timeline 0..3 pad=120
 In a **bill-and-hold** arrangement, the seller bills the customer but keeps the goods at the customer's request. The customer obtains control, and the goods leave the seller's inventory, only when all four of these criteria are met: the reason for the arrangement is substantive (the customer has no space for the goods yet, say); the goods are identified separately as the customer's; they are ready for physical transfer; and the seller cannot use them or direct them to another customer. If any one fails, the goods stay in the seller's inventory, and no revenue is recognized.
 
 ```drawing
+id: FIG-FAR-00100
 # Bill-and-hold: all four must be true
 text: The four criteria. There is a real reason to wait, the goods are set aside as the customer's, they are ready to go, and the seller cannot use them or sell them to anybody else.
 slide: far/4.1/control/4
@@ -340,6 +338,7 @@ Goods available for sale are 300 units costing \$3,600. Bear sells 220 units, so
 FIFO leaves the newest costs in ending inventory, and LIFO leaves the oldest. So when prices are rising, FIFO produces the highest ending inventory and the highest net income, LIFO produces the lowest of both, and weighted average falls in between. A simple memory aid: when prices rise, LIFO means lowest. The exam often asks which method gives the highest income or the highest ending inventory rather than for every journal entry.
 
 ```drawing
+id: FIG-FAR-00101
 # The same 300 units, and which 80 are left
 text: Bear Co.'s 300 units, twice, in three rows of 100, one for each purchase. Under FIFO, the 80 units left are from October, at $14, or $1,120. Under LIFO, they are from January, at $10, or $800.
 slide: far/4.2/fifo
@@ -347,16 +346,16 @@ slide: far/4.2/fifo
 cap FIFO
 svg w=760 h=290
 <text x="0" y="56">January, $10</text><text x="0" y="156">March, $12</text><text x="0" y="256">October, $14</text>
-<many name="package" count="5" across="5" x="280" y="10" size="68" step="88" /><many name="package" count="5" across="5" x="280" y="110" size="68" step="88" /><many name="package" count="5" across="5" x="280" y="210" size="68" step="88" green="2 3 4 5" />
+<many picture="box" count="5" across="5" x="280" y="10" size="68" step="88" /><many picture="box" count="5" across="5" x="280" y="110" size="68" step="88" /><many picture="box" count="5" across="5" x="280" y="210" size="68" step="88" green="2 3 4 5" />
 big __80 units at $14: $1,120__
 small Each box is 20 units
 [right]
 cap LIFO
 svg w=760 h=290
 <text x="0" y="56">January, $10</text><text x="0" y="156">March, $12</text><text x="0" y="256">October, $14</text>
-<many name="package" count="5" across="5" x="280" y="10" size="68" step="88" green="4" /><many name="package" count="5" across="5" x="280" y="110" size="68" step="88" /><many name="package" count="5" across="5" x="280" y="210" size="68" step="88" />
+<many picture="box" count="5" across="5" x="280" y="10" size="68" step="88" green="4" /><many picture="box" count="5" across="5" x="280" y="110" size="68" step="88" /><many picture="box" count="5" across="5" x="280" y="210" size="68" step="88" />
 big __80 units at $10: $800__
-small The green boxes are left
+small The boxes in full color are left
 ```
 
 <MultipleChoice id="MCQ-FAR-00212">
@@ -410,6 +409,7 @@ Ending inventory under dollar-value LIFO is \$122,000. In a later year when inve
 Suppose that Grizzly's inventory at base-year prices is \$135,000 at the end of Year 2 and \$112,000 at the end of Year 3. Year 2 adds a \$15,000 layer. The \$23,000 decrease in Year 3 takes all of that layer and \$8,000 of the Year 1 layer, so ending inventory is (\$100,000 × 1.00) + (\$12,000 × 1.10) = \$113,200.
 
 ```drawing
+id: FIG-FAR-00102
 # The newest layer comes off first
 text: Grizzly's inventory at base-year prices, in layers. At the end of Year 1, the $100,000 base and a $20,000 layer from Year 1. At the end of Year 2, a $15,000 layer from Year 2 on top. At the end of Year 3, the Year 2 layer is gone, and $12,000 of the Year 1 layer is left on the $100,000 base.
 slide: far/4.3/three/2
@@ -557,6 +557,7 @@ The written-down amount becomes the new cost basis. GAAP does not allow the writ
 If Bear still has the goods at the end of Year 2, when their NRV is back up to \$46,000, they stay on its books at \$41,500.
 
 ```drawing
+id: FIG-FAR-00103
 # The write-down is the new cost
 text: A line chart, in thousands of dollars. Bear Co.'s inventory is on the books at its cost of $48 until the end of Year 1, when it is written down to its NRV of $41.5. By the end of Year 2, NRV is back up to $46, and the inventory stays at $41.5.
 slide: far/4.4/basis
@@ -632,6 +633,7 @@ Grizzly Inc. uses LIFO. One item has a cost of \$100, a replacement cost of \$70
 With the same ceiling and floor, a replacement cost of \$95 would make market \$90, and one of \$80 would make it \$80.
 
 ```drawing
+id: FIG-FAR-00104
 # Market stays between the floor and the ceiling
 text: Three replacement costs, against the floor of $75 and the ceiling of $90. At $95, market is the ceiling, $90. At $80, market is $80. At Grizzly's $70, market is the floor, $75.
 slide: far/4.4/line/2
@@ -787,6 +789,7 @@ $$
 Bear Co. has beginning inventory of \$50,000 and purchases of \$200,000, so goods available for sale are \$250,000. Net sales for the period are \$275,000, and the historical gross profit percentage is 40%. Estimated cost of goods sold is \$165,000 (\$275,000 × 60%), so estimated ending inventory is \$85,000 (\$250,000 - \$165,000).
 
 ```drawing
+id: FIG-FAR-00105
 # From sales back to the goods that are left
 text: Two bars. Bear Co.'s net sales of $275,000 are $165,000 of estimated cost, 60%, and $110,000 of gross profit, 40%. Its goods available for sale of $250,000, less the same $165,000, leave estimated ending inventory of $85,000.
 slide: far/4.5/flood/2

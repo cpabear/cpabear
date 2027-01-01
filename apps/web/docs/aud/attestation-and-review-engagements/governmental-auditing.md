@@ -124,6 +124,7 @@ GAGAS requires 80 hours of CPE every two years, at least 20 hours in each year, 
 Not everyone who works on a GAGAS engagement needs the full 80 hours. The audit organization may exempt an auditor from the **56-hour** part of the requirement, but never from the **24 hours** of government-related CPE, if the auditor both charges **less than 20%** of his or her time each year to GAGAS engagements and only performs engagement procedures, with no role in planning, directing, or reporting on the engagement. A **nonsupervisory** auditor who charges **less than 40 hours** a year to GAGAS engagements may be exempted from the CPE requirements altogether.
 
 ```drawing
+id: FIG-AUD-00422
 # What each exemption can take away
 text: Three bars of the 80 hours of CPE for two years. The full requirement is 24 government-related hours and 56 other hours. An auditor who charges less than 20% of the time to GAGAS engagements and only performs procedures may be exempted from the 56 hours, but the 24 are still required. A nonsupervisory auditor who charges less than 40 hours a year may be exempted from all 80.
 slide: aud/15.8/us/2
@@ -142,6 +143,7 @@ An auditor who is hired or assigned to GAGAS work after a two-year CPE period ha
 **Example:** Honeycomb & Hollow LLP's CPE period runs from January 1, Year 1, through December 31, Year 2. A new auditor is assigned to a GAGAS engagement in May, Year 1. Three full six-month intervals remain (July to December of Year 1 and both halves of Year 2), so the auditor needs 3/4 × 80 = 60 hours, of which 3/4 × 24 = 18 must relate directly to government.
 
 ```drawing
+id: FIG-AUD-00423
 # Three of the four half years are still ahead
 text: A timeline of the two-year CPE period, in half years. The auditor is assigned in May, Year 1. The rest of that half year does not count, and three full half years are left, so the auditor needs three-fourths of 80 hours, or 60, and three-fourths of 24 government-related hours, or 18.
 slide: aud/15.8/us/3
@@ -215,7 +217,7 @@ GAGAS requires an external audit organization, such as a CPA firm, to make its m
 
 ## Additional Reporting in a GAGAS Financial Audit {/* #additional-reporting-in-a-gagas-financial-audit */}
 
-<Picture name="report" />
+<Picture name="typing" />
 
 The defining feature of a GAGAS financial audit is the extra reporting. The auditor's report states that the audit was conducted in accordance with GAGAS (in practice, the opinion cites both GAAS and *Government Auditing Standards*, issued by the Comptroller General of the United States). Besides the opinion on the financial statements, the auditor reports on **internal control over financial reporting** and on **compliance with provisions of laws, regulations, contracts, and grant agreements**. In practice this is usually one report, issued separately from the opinion and titled along the lines of "Report on Internal Control Over Financial Reporting and on Compliance and Other Matters Based on an Audit of Financial Statements Performed in Accordance With Government Auditing Standards." When the report is separate, the opinion on the financial statements refers to it and states that it is an integral part of a GAGAS audit.
 
@@ -236,19 +238,21 @@ Each finding is developed using the **elements of a finding**: the **criteria** 
 Suppose that Bear City's own rules require two signatures on every payment over \$5,000. The auditor tests 50 of these payments and finds that 7, for \$62,000 in all, have only one signature, because one of the two signers left and nobody took over.
 
 ```drawing
+id: FIG-AUD-00424
 # The four elements of Bear City's finding
 text: The four elements in Bear City's finding. The criteria are what should be: two signatures on each payment over $5,000. The condition is what is: 7 of 50 payments have one signature. The cause is why it happened: a signer left, and nobody took over. The effect is the consequence: $62,000 was paid with no second look.
 slide: aud/15.8/finding/2
-cards
-- :scale: Criteria ;; What should be: two signatures on each payment over $5,000
-- :search-check: Condition ;; What is: 7 of the 50 payments have only one
-- :circle-help: Cause ;; Why it happened: a signer left, and nobody took over
-- :coins: Effect ;; The consequence: $62,000 was paid with no second look
+cards h=200
+- ![law-scale] Criteria ;; What should be: two signatures on each payment over $5,000
+- ![magnifier] Condition ;; What is: 7 of the 50 payments have only one
+- ![shrug] Cause ;; Why it happened: a signer left, and nobody took over
+- ![cash] Effect ;; The consequence: $62,000 was paid with no second look
 ```
 
 **Example:** Polar Foundation, a nonprofit that receives state and federal grants, has a GAGAS audit. The auditor issues an unmodified opinion on the financial statements. The separate report on internal control and compliance describes the scope of testing, reports one significant deficiency in how grant expenditures are tracked, and states that the tests disclosed no instances of noncompliance required to be reported.
 
 ```drawing
+id: FIG-AUD-00425
 # Polar Foundation's audit ends in two reports
 text: Two reports from one GAGAS audit of Polar Foundation. The first is the opinion on the financial statements, which is unmodified. The second is the report on internal control and compliance. It describes the scope of the testing, reports one significant deficiency over grant expenditures, says that no noncompliance has to be reported, and gives no opinion.
 slide: aud/15.8/extra
@@ -313,6 +317,7 @@ These duties outlast the engagement: they apply even if the auditor resigns or i
 **Example:** During Bear City's audit, Honeycomb & Hollow LLP finds that a department has been billing a federal grant for fictitious costs, a fraud the firm judges likely to have a material effect on the financial statements. Management does nothing about it. The firm tells the city council, which oversees the audit. When the city still takes no timely action, the firm reports the failure to the federal agency that funded the grant.
 
 ```drawing
+id: FIG-AUD-00426
 # The city gets two chances before the auditor goes to the agency
 text: Two questions, in order, about Bear City's fictitious grant costs. Does management take timely and appropriate steps? If so, the auditor makes no direct report to the agency. Does the city act once the auditor has told its council? If so, there is no direct report either. If both answers are no, the auditor reports the failure directly to the federal agency that funded the grant.
 slide: aud/15.8/outside/2
@@ -377,6 +382,7 @@ The **Single Audit Act** (as amended) and OMB's **Uniform Guidance** require a *
 A single audit is a GAGAS financial audit plus a **compliance audit** of the entity's major federal programs. On top of the GAGAS reports described above, the auditor issues an **opinion on compliance for each major program**, a report on **internal control over compliance**, an opinion on the **schedule of expenditures of federal awards** in relation to the financial statements, and a **schedule of findings and questioned costs**. The [Uniform Guidance for Single Audits](./uniform-guidance-for-single-audits.md) chapter covers the threshold, major program determination, compliance testing, and the reporting package.
 
 ```drawing
+id: FIG-AUD-00427
 # Each kind of audit adds reports to the one before
 text: The auditor's reports in three audits. An audit under GAAS ends in one report, the opinion on the financial statements. A GAGAS audit adds a report on internal control over financial reporting and on compliance, with no opinion. A single audit adds two more: an opinion on compliance for each major program, and a report on internal control over compliance, with no opinion. Its opinion on the financial statements comes with one on the schedule of expenditures of federal awards.
 slide: aud/15.8/layers/3
@@ -387,24 +393,24 @@ svg h=590
 <g><text x="1538" y="36" text-anchor="middle" font-weight="500">Internal control</text><text x="1538" y="82" text-anchor="middle" font-weight="500">over compliance</text><text class="ax" x="1538" y="128" text-anchor="middle">No opinion</text></g>
 <path class="gr" d="M0 158H1680M0 302H1680M0 446H1680" />
 <g><text x="0" y="243">GAAS audit</text></g>
-<icon name="file-text" x="400" y="188" size="84" class="green" />
+<picture name="report" x="400" y="292" width="124" height="124" />
 <g><text x="0" y="387">GAGAS audit</text></g>
-<icon name="file-text" x="400" y="332" size="84" class="gray" /><icon name="file-text" x="720" y="332" size="84" class="green" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="report" x="400" y="436" width="124" height="124" /></g><picture name="report" x="720" y="436" width="124" height="124" />
 <g><text x="0" y="531">Single audit</text></g>
-<icon name="file-text" x="400" y="476" size="84" class="gray" /><icon name="file-text" x="720" y="476" size="84" class="gray" /><icon name="file-text" x="1128" y="476" size="84" class="green" /><icon name="file-text" x="1538" y="476" size="84" class="green" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="report" x="400" y="580" width="124" height="124" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="report" x="720" y="580" width="124" height="124" /></g><picture name="report" x="1128" y="580" width="124" height="124" /><picture name="report" x="1538" y="580" width="124" height="124" />
 small In a single audit, the first opinion comes with one on the schedule of federal awards
 [phone]
 svg h=708
 <g><text x="428" y="36" text-anchor="middle" font-weight="500">GAAS</text><text x="564" y="36" text-anchor="middle" font-weight="500">GAGAS</text><text x="700" y="36" text-anchor="middle" font-weight="500">Single</text></g>
 <path class="gr" d="M0 66H760M0 192H760M0 364H760M0 536H760" />
 <g><text x="0" y="120">Financial statements</text><text class="ax" x="0" y="164">Opinion</text></g>
-<icon name="file-text" x="428" y="91" size="76" class="green" /><icon name="file-text" x="564" y="91" size="76" class="gray" /><icon name="file-text" x="700" y="91" size="76" class="gray" />
+<picture name="report" x="428" y="184" width="110" height="110" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="report" x="564" y="184" width="110" height="110" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="report" x="700" y="184" width="110" height="110" /></g>
 <g><text x="0" y="246">Internal control</text><text x="0" y="290">and compliance</text><text class="ax" x="0" y="334">No opinion</text></g>
-<icon name="file-text" x="564" y="240" size="76" class="green" /><icon name="file-text" x="700" y="240" size="76" class="gray" />
+<picture name="report" x="564" y="333" width="110" height="110" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="report" x="700" y="333" width="110" height="110" /></g>
 <g><text x="0" y="418">Compliance, for each</text><text x="0" y="462">major program</text><text class="ax" x="0" y="506">Opinion</text></g>
-<icon name="file-text" x="700" y="412" size="76" class="green" />
+<picture name="report" x="700" y="505" width="110" height="110" />
 <g><text x="0" y="590">Internal control</text><text x="0" y="634">over compliance</text><text class="ax" x="0" y="678">No opinion</text></g>
-<icon name="file-text" x="700" y="584" size="76" class="green" />
+<picture name="report" x="700" y="677" width="110" height="110" />
 small In a single audit, the first opinion comes with one on the schedule of federal awards
 ```
 

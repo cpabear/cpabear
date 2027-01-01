@@ -30,6 +30,7 @@ A contribution of appreciated property is tax-free under §721, and the partners
 > | **Total gain** | **\$225,000** | **\$25,000** |
 
 ```drawing
+id: FIG-TCP-00119
 # The gain Jordan brought in stays Jordan's
 text: The $350,000 that Kodiak Partners gets for the land. The first $100,000 is its basis. The next $200,000 is the gain that was there when Jordan contributed the land, and it all goes to Jordan. The last $50,000 came afterward, and Jordan and Dana split it equally.
 stack max=350000 Kodiak sells the land for $350,000
@@ -70,6 +71,7 @@ The built-in gain also affects depreciation. A partnership keeps two sets of num
 The ceiling rule also applies when the partnership sells contributed property that has lost value since the contribution. The tax gain is then smaller than the built-in gain, and there is a book loss to share. Under the traditional method, the contributor is allocated only the tax gain that actually exists, and the other partners get no tax loss to match their share of the book loss. The remedial method fixes this with notional items: a tax loss for the noncontributing partners and an equal amount of extra gain for the contributor.
 
 ```drawing
+id: FIG-TCP-00120
 # Three ways to treat the $2,000 that Dana is short
 text: Dana's share of the year's book depreciation is $10,000, but the partnership has only $8,000 of tax depreciation to give. Under the traditional method, Dana stays $2,000 short. With curative allocations, $2,000 of other deductions fills the gap, if there are any. The remedial method makes up a $2,000 deduction for Dana, and $2,000 of income for Jordan.
 stack max=10000 Traditional
@@ -213,6 +215,7 @@ A **guaranteed payment** is a payment to a partner for services or for the use o
 > | **Total ordinary income** | **\$180,000** | **\$120,000** |
 
 ```drawing
+id: FIG-TCP-00121
 # Pat's payment comes first, then the partners share
 text: Sun Bear Partners' $300,000 of income before Pat's payment. The first $100,000 is Pat's guaranteed payment. Of the $200,000 left, 40%, or $80,000, goes to Pat, and $120,000 goes to the other partners. Pat reports $180,000.
 stack max=300000 Sun Bear's $300,000 of income
@@ -484,6 +487,7 @@ The part of the gain attributable to the partnership's **hot assets** is ordinar
 > Morgan's \$80,000 gain is **\$50,000 ordinary income** (\$40,000 + \$10,000 from the hot assets) and **\$30,000 capital gain**.
 
 ```drawing
+id: FIG-TCP-00122
 # What is inside the partnership decides the character
 text: Morgan's 25% share of what Sun Bear Partners owns, and what each asset does to the $80,000 gain. The cash brings no gain. The receivables bring $40,000 and the equipment $10,000, both ordinary income. The land brings $30,000 of capital gain.
 cards h=200
@@ -536,6 +540,7 @@ For an individual, that is an unwelcome mix. The ordinary income is taxed at ful
 > **Example:** Riley sells her interest in Sun Bear Partners for \$100,000. Her outside basis is \$150,000, Sun Bear has no liabilities, and her share of its cash-method receivables is worth \$20,000 and has a basis of \$0. Her overall loss is \$50,000, but the receivables give her **\$20,000** of ordinary income, so her capital loss is \$50,000 + \$20,000 = **\$70,000**.
 
 ```drawing
+id: FIG-TCP-00123
 # Riley's $50,000 loss has income inside it
 text: Riley's sale of an interest in Sun Bear Partners. The receivables bring $20,000 of ordinary income, and the rest is a $70,000 capital loss. Together they make the $50,000 loss on the whole sale.
 bridge h=380 $
@@ -658,6 +663,7 @@ If a partner contributes property and receives a related distribution of money o
 > **Example:** Sam contributes property (FMV \$400,000, basis \$150,000) to Grizzly Partners and receives a \$400,000 cash distribution 6 months later. The transfer is presumed to be a sale, and Sam recognizes **\$250,000** of gain (\$400,000 - \$150,000). If he had received only \$200,000, he would be treated as selling half the property: an amount realized of \$200,000, minus half the basis (\$75,000), for a **\$125,000** gain, and contributing the other half.
 
 ```drawing
+id: FIG-TCP-00124
 # Two clocks start when property goes in
 text: A line of 8 years from the day a partner contributes property. For the first 2 years, cash paid back to the partner is presumed to be a sale. For the first 7 years, the partner can be taxed on the old gain if the property goes to another partner, or if the partner receives other property.
 svg h=330

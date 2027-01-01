@@ -12,6 +12,7 @@ The auditor works for the shareholders, but day to day the auditor deals with ma
 **Those charged with governance** are the people responsible for overseeing the entity's strategic direction and its accountability, including the financial reporting process. In a public company this is usually the **audit committee** of the board. In a small private company it may be the full board, or even the owner who also runs the business.
 
 ```drawing
+id: FIG-AUD-00346
 # The auditor reports to the people who oversee management
 text: Three parties in a row. The auditor tells the audit committee what the audit found, and the audit committee oversees management, which prepares the financial statements.
 slide: aud/3.6/hook
@@ -92,6 +93,7 @@ This is a communication, not a misstatement. An acceptable practice, correctly a
 **Example.** Kodiak Partners estimates its warranty liability using an industry-average claims rate. The result falls within the auditor's range of reasonable amounts, so the liability is not misstated. But Kodiak now has five years of its own claims history, and its products fail less often than the industry's. The auditor tells the audit committee that the method is acceptable but, in the auditor's view, not the most appropriate for Kodiak, and explains that Kodiak's own history would better reflect its products.
 
 ```drawing
+id: FIG-AUD-00347
 # An acceptable method may not be the best fit
 text: Two ways to estimate Kodiak's warranty liability. Kodiak uses the industry's average claims rate, which is acceptable and falls within the auditor's range. Its own five years of claims would fit better, because its products fail less often. The auditor tells the audit committee why, and nothing has to be corrected.
 slide: aud/3.6/accept/2
@@ -182,6 +184,7 @@ The issuer's list looks long because it follows the audit from the day the audit
 4. **Finishing.** The auditor presents the critical accounting policies and estimates, the significant unusual transactions, the related parties, the uncorrected misstatements, and a draft of its report.
 
 ```drawing
+id: FIG-AUD-00348
 # The list follows the audit
 text: A timeline of one audit of an issuer for Year 1. On March 10, Year 1, the auditor and the audit committee agree on the terms. On September 16, the committee hears the plan. From then until late February, Year 2, it hears about what comes up. On February 24, it hears what the auditor found. On February 28, after all of that, the auditor issues its report.
 slide: aud/3.7/list
@@ -273,6 +276,7 @@ The auditor also reports on something that no single estimate shows: **possible 
 | **Total** | **\$800,000** | **\$950,000** | **\$150,000** |
 
 ```drawing
+id: FIG-AUD-00349
 # Each estimate is reasonable, and each one leans the same way
 text: Three pairs of columns, Polar Inc.'s estimate beside the auditor's. For warranty claims, Polar Inc. recorded $400,000, and the evidence best supports $460,000. For the write-down of old models, $250,000 against $290,000. For customers who will not pay, $150,000 against $200,000. Polar Inc.'s column is the shorter one in every pair.
 slide: aud/3.7/bias
@@ -446,6 +450,7 @@ Most of the communications on the issuer's list may be made orally, as long as t
 - **End of Year 3:** \$80,000 + \$40,000 = **\$120,000**, which is more than materiality.
 
 ```drawing
+id: FIG-AUD-00350
 # A small error can grow
 text: Three bars against a materiality of $100,000. The vacation pay that Polar Inc. leaves out is $40,000 at the end of Year 1, $80,000 at the end of Year 2, and $120,000 at the end of Year 3. Only the third bar passes the line at $100,000.
 slide: aud/3.7/papers/3
@@ -511,6 +516,7 @@ The auditor accumulates every misstatement found during the audit other than tho
 Some **corrected** misstatements are communicated too, because they say something about the entity's own financial reporting process. Under AICPA auditing standards, unless everyone charged with governance also manages the entity, the auditor communicates the material corrected misstatements that its audit procedures brought to management's attention. For issuers, PCAOB standards go further on two points. The auditor gives the audit committee the schedule of uncorrected misstatements that was presented to management, and it communicates every corrected misstatement, other than clearly trivial ones, that might not have been detected except through the audit procedures, material or not.
 
 ```drawing
+id: FIG-AUD-00351
 # Which misstatements does the committee hear about?
 text: Two questions. Is the misstatement more than clearly trivial? If not, it is left out. Did management correct it? If not, the auditor tells the committee and asks for a correction. A corrected one depends on the rules. Under the AICPA's, the committee hears about it if it is material. Under the PCAOB's, the committee hears about it if it might have been missed without the audit, material or not.
 fork
@@ -687,6 +693,7 @@ At the other extreme, **everyone charged with governance may also manage the ent
 Finally, the auditor often discusses a matter with **management first**, to clarify the facts and give management a chance to provide information. That is usually sensible, but not when the matter concerns management's own competence or integrity. Evidence that the CFO may have manipulated an estimate, for example, goes to those charged with governance without a preview for the CFO.
 
 ```drawing
+id: FIG-AUD-00352
 # Who hears about it first?
 text: Three columns. Most matters go to management first, which can clear up the facts. A matter about management's own competence or integrity goes to the audit committee first. A serious fraud by a senior executive should reach the whole board, not only the committee.
 slide: aud/3.6/first
@@ -773,6 +780,7 @@ Under GAAS, the auditor communicates significant findings from the audit in writ
 Management often presents its own accounting policies and estimates to the audit committee, and the auditor does not have to repeat the whole presentation in the same detail. It may rely on what management said about them if it (1) **took part in the discussion** and (2) **affirmatively confirmed** to the committee that management had communicated the matters adequately. Anything that management left out or described poorly, the auditor communicates itself. AICPA auditing standards have the same two conditions for nonissuers. For an issuer, there is a third: the auditor (3) **identifies which policies and practices the auditor considers critical**, because management may have a different list.
 
 ```drawing
+id: FIG-AUD-00353
 # Can management tell the committee for the auditor?
 text: Three questions in order, for an issuer. Did the auditor take part in the discussion? Did it confirm to the committee that management had explained enough? Did it identify the critical policies? If the answer to any of them is no, the auditor explains the matters itself. If all three are yes, it need not repeat them.
 slide: aud/3.7/when/3
@@ -817,6 +825,7 @@ The rule for the quarters is similar. When the auditor reviews an issuer's inter
 - **February 28:** the report is issued.
 
 ```drawing
+id: FIG-AUD-00354
 # For five weeks, only the chair knows
 text: A timeline of Year 2. On January 20, the auditor calls the chair. From then until February 24, only the chair knows. On February 24, the auditor tells the whole committee. On February 28, it issues its report.
 slide: aud/3.7/when

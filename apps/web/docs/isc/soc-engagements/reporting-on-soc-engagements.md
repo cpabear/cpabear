@@ -79,21 +79,22 @@ A SOC 1® opinion is conditioned on user entities applying the complementary con
 CSOCs work like CUECs, one level over: they are controls the service organization assumes its **subservice organization** performs, disclosed but not tested. The carve-out method is the more common in practice, because many subservice organizations, especially large cloud providers, will not take part in their customers' examinations. The inclusive method is most practical when the two organizations are closely related, such as members of the same corporate group, and the subservice organization agrees to participate.
 
 ```drawing
+id: FIG-ISC-00156
 # A carve-out leaves users with two reports to read
 text: How many reports a user needs. Under the carve-out method, one report covers Bear Co., and users need Kingfisher Industries' own SOC report for the controls there. Under the inclusive method, one report covers both.
 svg h=290
 <text x="0" y="74">Carve-out</text>
-<rect x="300" y="0" width="684" height="120" fill="var(--track)" /><icon name="file-text" x="360" y="32" size="56" /><text x="420" y="74">Bear Co.'s report</text>
-<rect x="996" y="0" width="684" height="120" fill="var(--tint)" /><icon name="file-text" x="1056" y="32" size="56" class="green" /><text x="1116" y="74">Kingfisher's own SOC report</text>
+<rect x="300" y="0" width="684" height="120" fill="var(--track)" /><picture name="form" x="366" y="112" width="104" height="104" /><text x="438" y="74">Bear Co.'s report</text>
+<rect x="996" y="0" width="684" height="120" fill="#ecffef" /><picture name="form" x="1062" y="112" width="104" height="104" /><text x="1134" y="74">Kingfisher's own SOC report</text>
 <text x="0" y="234">Inclusive</text>
-<rect x="300" y="160" width="1380" height="120" fill="var(--track)" /><icon name="file-text" x="360" y="192" size="56" /><text x="420" y="234">One report covers Bear Co. and Kingfisher</text>
+<rect x="300" y="160" width="1380" height="120" fill="var(--track)" /><picture name="form" x="366" y="272" width="104" height="104" /><text x="438" y="234">One report covers Bear Co. and Kingfisher</text>
 [phone]
 svg h=470 w=760
 <text x="0" y="36">Carve-out</text>
-<rect x="0" y="60" width="374" height="150" fill="var(--track)" /><icon name="file-text" x="50" y="107" size="56" /><text x="98" y="128">Bear Co.'s</text><text x="98" y="174">report</text>
-<rect x="386" y="60" width="374" height="150" fill="var(--tint)" /><icon name="file-text" x="436" y="107" size="56" class="green" /><text x="484" y="128">Kingfisher's</text><text x="484" y="174">own report</text>
+<rect x="0" y="60" width="374" height="150" fill="var(--track)" /><picture name="form" x="60" y="187" width="104" height="104" /><text x="122" y="128">Bear Co.'s</text><text x="122" y="174">report</text>
+<rect x="386" y="60" width="374" height="150" fill="#ecffef" /><picture name="form" x="446" y="187" width="104" height="104" /><text x="508" y="128">Kingfisher's</text><text x="508" y="174">own report</text>
 <text x="0" y="290">Inclusive</text>
-<rect x="0" y="314" width="760" height="110" fill="var(--track)" /><icon name="file-text" x="50" y="341" size="56" /><text x="98" y="382">One report covers both</text>
+<rect x="0" y="314" width="760" height="110" fill="var(--track)" /><picture name="form" x="60" y="421" width="104" height="104" /><text x="122" y="382">One report covers both</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00788">
@@ -146,6 +147,7 @@ In a SOC 1® or SOC 2® report, the service auditor's opinion addresses the same
 | **Disclaimer** | The service auditor cannot obtain sufficient appropriate evidence, and the possible effects are pervasive, so no opinion is expressed |
 
 ```drawing
+id: FIG-ISC-00157
 # In a Type 2 report, the opinion adds a third matter
 text: The three matters that a service auditor's opinion addresses. The description: does it present the system fairly (SOC 1), or in accordance with the description criteria (SOC 2)? The design: would the controls work? The operation, only in a Type 2 report: did the controls work throughout the period?
 cards h=210
@@ -172,6 +174,7 @@ A deviation in test results does **not** automatically modify the opinion. The q
 When the opinion is modified, a paragraph before the opinion describes all the reasons for the modification, and the opinion is phrased to fit. A qualified opinion in a SOC 2® Type 2 report might read: "In our opinion, except for the effects of the matter giving rise to the modification described in the preceding paragraph, in all material respects... the controls stated in the description operated effectively throughout the period..." The opinion is expressed **directly on the subject matter** (the description and the controls). The attestation examination standards require a qualified or adverse opinion caused by a misstatement to be expressed that way, even if management revises its assertion to acknowledge the problem. A disclaimer, by contrast, does not describe the procedures the service auditor performed, because doing so might overshadow the disclaimer, but it still identifies any deficiencies the service auditor found.
 
 ```drawing
+id: FIG-ISC-00158
 # One material problem, three possible opinions
 text: Two questions about a material problem. If it is confined to one part of the report, the opinion is qualified. If it could be pervasive and the service auditor could not get the evidence, there is a disclaimer. If the evidence shows a pervasive failure, the opinion is adverse.
 fork
@@ -225,6 +228,7 @@ The limit lies in the condition. Emphasis can only point to something that is pr
 **Example:** In June, **Polar Inc.** replaced its whole change management process with an automated pipeline. Its description discloses the change, as the description criteria require for significant changes during the period, and describes the controls before and after it. Honeycomb & Hollow LLP finds the description and the controls in order, but judges the change so central to how users should read the report that it adds an emphasis-of-matter paragraph pointing to the disclosure. The opinion is unmodified.
 
 ```drawing
+id: FIG-ISC-00159
 # Emphasis cannot fill a hole in the description
 text: Three pages that stand for the description. An emphasis-of-matter paragraph points to something the description already says. An other-matter paragraph adds something it does not say. When something required is missing from the description, neither is enough, and the opinion is modified.
 svg h=384
@@ -351,6 +355,7 @@ When an exception is found, the results should state **how many items were teste
 **Example:** The service auditor for **Illini Security**, a managed security provider, finds that 2 of 25 sampled terminations had access removed 25 to 48 hours after termination, against a 24-hour requirement. The results column reads: "Exception noted: For 2 of the 25 terminations sampled, access was removed between 25 and 48 hours after termination." The exception alone does not modify the opinion; the service auditor evaluates whether CC6.2 was still met.
 
 ```drawing
+id: FIG-ISC-00160
 # A test result gives the facts and stops there
 text: The result for Illini Security: Exception noted. For 2 of the 25 terminations sampled, access was removed between 25 and 48 hours after termination. Two things stay out of it: words that make the exception sound small, and what management has done about it since.
 [left 54]
@@ -447,6 +452,7 @@ A SOC 1® report is commonly organized as the service auditor's report (Section 
 Section V is where management may put information that is not part of the description of the system during the period, such as its responses to exceptions or plans for future changes. The service auditor reads it for material inconsistencies with the description and the test results and asks management to correct any, but the opinion does not cover it, and the service auditor's report says that it expresses no opinion on that information.
 
 ```drawing
+id: FIG-ISC-00161
 # The last section is outside the opinion
 text: The five sections of a SOC 2 report and who writes them. The service auditor writes Section I, its report. Management writes Section II, its assertion, and Section III, the description of the system. Section IV has the controls from management and the tests and results from the service auditor. Section V, other information from management, is not covered by the opinion.
 svg h=300

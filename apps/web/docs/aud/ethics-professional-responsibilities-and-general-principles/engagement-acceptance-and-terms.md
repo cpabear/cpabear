@@ -30,6 +30,7 @@ Second, **management must acknowledge and understand its responsibilities**:
 Management also agrees to provide written representations at the end of the audit confirming these responsibilities. If a precondition is missing, the auditor should not accept the engagement unless law or regulation requires it. Likewise, if management imposes a limitation on the scope of the work so severe that the auditor expects to disclaim an opinion, the auditor should decline, unless law or regulation requires the audit.
 
 ```drawing
+id: FIG-AUD-00037
 # One no is enough to decline, unless the law requires the audit
 text: Three questions before accepting an audit, in order. Is the framework acceptable? Does management accept all of its responsibilities? Will management allow enough work for an opinion? A no to any of them means that the firm declines, unless law or regulation requires the audit. With three yes answers, the firm goes on to judge the client.
 slide: aud/3.1/koala/2
@@ -85,6 +86,7 @@ AICPA auditing standards point the auditor to several factors: the **nature of t
 For general purpose financial statements, the frameworks established by recognized standard setters, the FASB, the GASB, the FASAB, and the IASB, are presumed acceptable for the kinds of entities they were written for. The GASB's standards fit a county, not a privately held manufacturer. A **special purpose framework**, such as the cash basis, the tax basis, a regulatory basis, or a contractual basis, can also be acceptable when it suits the purpose of the statements and the needs of their intended users. When the statements use one, GAAS adds specific requirements for special purpose frameworks, starting with an understanding of the purpose of the statements, their intended users, and the steps management took to decide that the framework is acceptable.
 
 ```drawing
+id: FIG-AUD-00038
 # Each recognized framework has its own kind of entity
 text: Three kinds of entities and the frameworks presumed acceptable for their general purpose statements. For a business, U.S. GAAP from the FASB or IFRS from the IASB. For a state or a county, the GASB's standards. For a federal agency, the FASAB's standards.
 slide: aud/3.1/fit/2
@@ -149,6 +151,7 @@ AICPA auditing standards explicitly require inquiries about fraud and noncomplia
 The predecessor should respond promptly and fully unless unusual circumstances, such as pending litigation, prevent it; if the response is limited, the predecessor should say so. If management refuses to let the predecessor respond, or limits the response, the successor should ask why and weigh that refusal heavily in deciding whether to accept the engagement. Issuer audits follow the same sequence under PCAOB standards, which also require the successor to make these inquiries before accepting the engagement.
 
 ```drawing
+id: FIG-AUD-00039
 # The call comes before acceptance, and the workpapers after
 text: Four steps in order. First, the client allows the predecessor to answer. Second, the successor asks the predecessor. Third, the firm accepts or declines. Those three are required before acceptance. Fourth, after acceptance, the successor may review the predecessor's workpapers, which is optional.
 slide: aud/3.1/papers
@@ -319,25 +322,26 @@ For a continuing client, the auditor does not have to issue a new engagement let
 Issuer audits work differently. Under PCAOB standards, the auditor establishes the terms of the engagement with the **audit committee**, records them in an engagement letter, and provides the letter to the audit committee **every year**. If someone other than the audit committee (such as an officer in management) signs the engagement letter on the company's behalf, the auditor must determine that the audit committee has **acknowledged and agreed to** the terms.
 
 ```drawing
+id: FIG-AUD-00040
 # A private client's letter lasts until something changes
 text: Two rows for six years. Under the AICPA's standards, Grizzly Industries, a private company, gets an engagement letter in Year 1, a reminder of the terms in Years 2 to 5, and a revised letter in Year 6, when it doubles in size. Under the PCAOB's, an issuer's audit committee gets a letter in each of the six years.
 slide: aud/3.2/again
 svg h=420
 <g><text x="0" y="110" font-weight="500">Grizzly,</text><text x="0" y="154" font-weight="500">a private company</text><text x="0" y="332" font-weight="500">An issuer</text></g>
 <g><text class="ax" x="480" y="36" text-anchor="middle">Year 1</text><text class="ax" x="700" y="36" text-anchor="middle">Year 2</text><text class="ax" x="920" y="36" text-anchor="middle">Year 3</text><text class="ax" x="1140" y="36" text-anchor="middle">Year 4</text><text class="ax" x="1360" y="36" text-anchor="middle">Year 5</text><text class="ax" x="1580" y="36" text-anchor="middle">Year 6</text></g>
-<g><icon name="file-text" x="480" y="78" size="76" class="green" /><icon name="message-square" x="700" y="86" size="60" class="gray" /><icon name="message-square" x="920" y="86" size="60" class="gray" /><icon name="message-square" x="1140" y="86" size="60" class="gray" /><icon name="message-square" x="1360" y="86" size="60" class="gray" /><icon name="file-text" x="1580" y="78" size="76" class="green" /></g>
+<g><picture name="letter" x="480" y="172" width="120" height="120" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="bell" x="700" y="167" width="106" height="106" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="bell" x="920" y="167" width="106" height="106" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="bell" x="1140" y="167" width="106" height="106" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="bell" x="1360" y="167" width="106" height="106" /></g><picture name="letter" x="1580" y="172" width="120" height="120" /></g>
 <g><text x="480" y="210" text-anchor="middle">Letter</text><text x="1030" y="210" text-anchor="middle">A reminder, while nothing changes</text><text x="1580" y="210" text-anchor="middle">New letter</text></g>
-<g><icon name="file-text" x="480" y="282" size="76" class="green" /><icon name="file-text" x="700" y="282" size="76" class="green" /><icon name="file-text" x="920" y="282" size="76" class="green" /><icon name="file-text" x="1140" y="282" size="76" class="green" /><icon name="file-text" x="1360" y="282" size="76" class="green" /><icon name="file-text" x="1580" y="282" size="76" class="green" /></g>
+<g><picture name="letter" x="480" y="376" width="120" height="120" /><picture name="letter" x="700" y="376" width="120" height="120" /><picture name="letter" x="920" y="376" width="120" height="120" /><picture name="letter" x="1140" y="376" width="120" height="120" /><picture name="letter" x="1360" y="376" width="120" height="120" /><picture name="letter" x="1580" y="376" width="120" height="120" /></g>
 <g><text x="1030" y="412" text-anchor="middle">A letter to the audit committee every year</text></g>
 [phone]
-svg w=760 h=560
+svg w=760 h=614
 <g><text x="0" y="36" font-weight="500">Grizzly, a private company</text></g>
-<g><icon name="file-text" x="50" y="62" size="72" class="green" /><icon name="message-square" x="182" y="71" size="54" class="gray" /><icon name="message-square" x="314" y="71" size="54" class="gray" /><icon name="message-square" x="446" y="71" size="54" class="gray" /><icon name="message-square" x="578" y="71" size="54" class="gray" /><icon name="file-text" x="710" y="62" size="72" class="green" /></g>
-<g><text x="0" y="190">Letter</text><text x="380" y="190" text-anchor="middle">A reminder</text><text x="760" y="190" text-anchor="end">New letter</text></g>
-<g><text class="ax" x="0" y="234">Year 1</text><text class="ax" x="380" y="234" text-anchor="middle">Years 2 to 5</text><text class="ax" x="760" y="234" text-anchor="end">Year 6</text></g>
-<g><text x="0" y="346" font-weight="500">An issuer</text></g>
-<g><icon name="file-text" x="50" y="372" size="72" class="green" /><icon name="file-text" x="182" y="372" size="72" class="green" /><icon name="file-text" x="314" y="372" size="72" class="green" /><icon name="file-text" x="446" y="372" size="72" class="green" /><icon name="file-text" x="578" y="372" size="72" class="green" /><icon name="file-text" x="710" y="372" size="72" class="green" /></g>
-<g><text x="380" y="502" text-anchor="middle">A letter to the audit committee</text><text x="380" y="546" text-anchor="middle">every year</text></g>
+<g><picture name="letter" x="54" y="170" width="104" height="104" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="bell" x="182" y="167" width="94" height="94" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="bell" x="314" y="167" width="94" height="94" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="bell" x="446" y="167" width="94" height="94" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="bell" x="578" y="167" width="94" height="94" /></g><picture name="letter" x="706" y="170" width="104" height="104" /></g>
+<g><text x="0" y="214">Letter</text><text x="380" y="214" text-anchor="middle">A reminder</text><text x="760" y="214" text-anchor="end">New letter</text></g>
+<g><text class="ax" x="0" y="258">Year 1</text><text class="ax" x="380" y="258" text-anchor="middle">Years 2 to 5</text><text class="ax" x="760" y="258" text-anchor="end">Year 6</text></g>
+<g><text x="0" y="370" font-weight="500">An issuer</text></g>
+<g><picture name="letter" x="54" y="510" width="104" height="104" /><picture name="letter" x="182" y="510" width="104" height="104" /><picture name="letter" x="314" y="510" width="104" height="104" /><picture name="letter" x="446" y="510" width="104" height="104" /><picture name="letter" x="578" y="510" width="104" height="104" /><picture name="letter" x="706" y="510" width="104" height="104" /></g>
+<g><text x="380" y="556" text-anchor="middle">A letter to the audit committee</text><text x="380" y="600" text-anchor="middle">every year</text></g>
 ```
 
 <MultipleChoice id="MCQ-AUD-00107">
@@ -390,6 +394,7 @@ A change is not justified when it is an attempt to avoid an unfavorable result, 
 If the auditor agrees to a justified change, the auditor and management agree on the new terms in writing. The report for the new engagement should **not mention** the original engagement, any procedures performed under it, or any scope limitation that led to the change. If the auditor does not agree and management will not let the original engagement continue, the auditor should withdraw where law or regulation permits, communicate the circumstances to those charged with governance, and consider whether there is any obligation to report them to others.
 
 ```drawing
+id: FIG-AUD-00041
 # What happens after a client asks for less than an audit
 text: Two questions. Is there a reasonable justification for the change? If yes, both sides agree on new terms in writing. If not, will management let the audit go on? If yes, the auditor finishes the audit. If not, the auditor withdraws where the law permits, tells those charged with governance, and considers whether to report to others.
 slide: aud/3.2/deal/3
@@ -443,6 +448,7 @@ An auditor may change an audit to a lower level of service when there is reasona
 The rule that the new report does not mention procedures performed under the original engagement has one exception. When an audit is changed to an **agreed-upon procedures** engagement, the report lists the procedures performed and the findings, because that is what an agreed-upon procedures report is. So if work the auditor did before the change, such as confirming receivables, is among the procedures the engaging party agrees to, the report describes that procedure and its findings like any other. The report still does not refer to the original audit engagement or describe the work as audit procedures, and it expresses no opinion.
 
 ```drawing
+id: FIG-AUD-00042
 # Only one of the two new reports lists the work already done
 text: Two reports after a change from an audit. A review report does not mention the audit, the procedures performed, or a scope limitation. An agreed-upon procedures report lists each agreed procedure and its findings, even one performed before the change, but it does not mention the audit and gives no opinion.
 slide: aud/3.2/deal/2

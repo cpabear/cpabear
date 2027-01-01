@@ -27,18 +27,19 @@ The comparison is a worksheet with one row for each criterion: DC1 to DC9 for SO
 6. **Conclude** on each row, ask management to correct each misstatement, and accumulate those not corrected, other than clearly trivial ones, to evaluate together.
 
 ```drawing
+id: FIG-ISC-00138
 # Compare both ways, for what is missing and what is not so
 text: What the service auditor found beside what the draft description says. Both show a vendor, so they agree. An outage that the auditor found is not in the draft: an omission. A firewall review that the draft describes was never performed: an overstatement.
 svg h=370
 <text class="ax" x="0" y="74">You found</text><text class="ax" x="0" y="224">The draft says</text>
-<rect x="300" y="0" width="430" height="120" fill="var(--building)" /><icon name="handshake" x="370" y="30" size="60" /><text x="424" y="74">A vendor</text><rect x="300" y="150" width="430" height="120" fill="var(--building)" /><icon name="handshake" x="370" y="180" size="60" /><text x="424" y="224">A vendor</text><text x="515" y="340" text-anchor="middle" font-weight="500">They agree</text>
-<rect x="775" y="0" width="430" height="120" fill="var(--building)" /><icon name="siren" x="845" y="30" size="60" /><text x="899" y="74">An outage</text><rect x="775" y="150" width="430" height="120" fill="var(--track)" /><text class="ax" x="990" y="224" text-anchor="middle">Nothing</text><text x="990" y="340" text-anchor="middle" font-weight="500" fill="var(--green-text)">An omission</text>
-<rect x="1250" y="0" width="430" height="120" fill="var(--track)" /><text class="ax" x="1465" y="74" text-anchor="middle">Nothing</text><rect x="1250" y="150" width="430" height="120" fill="var(--building)" /><icon name="brick-wall-shield" x="1320" y="180" size="60" /><text x="1374" y="224">A firewall review</text><text x="1465" y="340" text-anchor="middle" font-weight="500" fill="var(--green-text)">An overstatement</text>
+<rect x="300" y="0" width="430" height="120" fill="var(--building)" /><picture name="handshake" x="376" y="112" width="104" height="104" /><text x="446" y="74">A vendor</text><rect x="300" y="150" width="430" height="120" fill="var(--building)" /><picture name="handshake" x="376" y="262" width="104" height="104" /><text x="446" y="224">A vendor</text><text x="515" y="340" text-anchor="middle" font-weight="500">They agree</text>
+<rect x="775" y="0" width="430" height="120" fill="var(--building)" /><picture name="unplugged" x="851" y="112" width="104" height="104" /><text x="921" y="74">An outage</text><rect x="775" y="150" width="430" height="120" fill="var(--track)" /><text class="ax" x="990" y="224" text-anchor="middle">Nothing</text><text x="990" y="340" text-anchor="middle" font-weight="500" fill="var(--green-text)">An omission</text>
+<rect x="1250" y="0" width="430" height="120" fill="var(--track)" /><text class="ax" x="1465" y="74" text-anchor="middle">Nothing</text><rect x="1250" y="150" width="430" height="120" fill="var(--building)" /><picture name="firewall" x="1326" y="262" width="104" height="104" /><text x="1396" y="224">Firewall review</text><text x="1465" y="340" text-anchor="middle" font-weight="500" fill="var(--green-text)">An overstatement</text>
 [phone]
 svg h=930 w=760
-<text x="0" y="36" font-weight="500">They agree</text><rect x="0" y="62" width="370" height="120" fill="var(--building)" /><icon name="handshake" x="70" y="92" size="60" /><text x="124" y="136">A vendor</text><text class="ax" x="0" y="228">You found</text><rect x="390" y="62" width="370" height="120" fill="var(--building)" /><icon name="handshake" x="460" y="92" size="60" /><text x="514" y="136">A vendor</text><text class="ax" x="390" y="228">The draft says</text>
-<text x="0" y="356" font-weight="500" fill="var(--green-text)">An omission</text><rect x="0" y="382" width="370" height="120" fill="var(--building)" /><icon name="siren" x="70" y="412" size="60" /><text x="124" y="456">An outage</text><text class="ax" x="0" y="548">You found</text><rect x="390" y="382" width="370" height="120" fill="var(--track)" /><text class="ax" x="575" y="456" text-anchor="middle">Nothing</text><text class="ax" x="390" y="548">The draft says</text>
-<text x="0" y="676" font-weight="500" fill="var(--green-text)">An overstatement</text><rect x="0" y="702" width="370" height="120" fill="var(--track)" /><text class="ax" x="185" y="776" text-anchor="middle">Nothing</text><text class="ax" x="0" y="868">You found</text><rect x="390" y="702" width="370" height="120" fill="var(--building)" /><icon name="brick-wall-shield" x="460" y="732" size="60" /><text x="514" y="776">A review</text><text class="ax" x="390" y="868">The draft says</text>
+<text x="0" y="36" font-weight="500">They agree</text><rect x="0" y="62" width="370" height="120" fill="var(--building)" /><picture name="handshake" x="70" y="172" width="100" height="100" /><text x="134" y="136">A vendor</text><text class="ax" x="0" y="228">You found</text><rect x="390" y="62" width="370" height="120" fill="var(--building)" /><picture name="handshake" x="460" y="172" width="100" height="100" /><text x="524" y="136">A vendor</text><text class="ax" x="390" y="228">The draft says</text>
+<text x="0" y="356" font-weight="500" fill="var(--green-text)">An omission</text><rect x="0" y="382" width="370" height="120" fill="var(--building)" /><picture name="unplugged" x="70" y="492" width="100" height="100" /><text x="134" y="456">An outage</text><text class="ax" x="0" y="548">You found</text><rect x="390" y="382" width="370" height="120" fill="var(--track)" /><text class="ax" x="575" y="456" text-anchor="middle">Nothing</text><text class="ax" x="390" y="548">The draft says</text>
+<text x="0" y="676" font-weight="500" fill="var(--green-text)">An overstatement</text><rect x="0" y="702" width="370" height="120" fill="var(--track)" /><text class="ax" x="185" y="776" text-anchor="middle">Nothing</text><text class="ax" x="0" y="868">You found</text><rect x="390" y="702" width="370" height="120" fill="var(--building)" /><picture name="firewall" x="460" y="812" width="100" height="100" /><text x="524" y="776">A review</text><text class="ax" x="390" y="868">The draft says</text>
 ```
 
 A **description misstatement** is a difference between the description and the criteria, including an omission. The SOC 2® guide gives four kinds:
@@ -102,6 +103,7 @@ Most misstatements end with an amended description. If management refuses to ame
 The opinion on the description is separate from the opinions on design and operating effectiveness, so one can be qualified while the others are not, but the SOC 2® guide says that if any of the three is adverse, the others should be adverse too. A SOC 1® report works the same way, with "fairly presented" in place of "in accordance with the description criteria." The SOC 1® attestation standards also require the service auditor to describe in its report any significant changes the description leaves out. The wording is in [Types of Opinions and Report Modifications](./reporting-on-soc-engagements.md#types-of-opinions-and-report-modifications).
 
 ```drawing
+id: FIG-ISC-00139
 # What an error in the description does to the opinion
 text: Three questions about a misstatement in the description. If management corrects it, the report does not mention it. If it is not corrected but is not material, the opinion is not modified. If it is material and pervasive, the opinion on the description is adverse. If it is material but confined to a part of the description, the opinion is qualified, "except for" that part.
 fork
@@ -227,16 +229,17 @@ Deviations in a Type 2 report work differently. The service auditor's descriptio
 **Example:** Honeycomb & Hollow LLP's comparison of a client's draft found an advertising claim and an omitted CUEC, and management corrected both. Testing found two quarterly access reviews performed late, after which management added a reminder in its ticketing system. The report says nothing about the advertising claim or the CUEC, and it lists the two late reviews in the results of tests.
 
 ```drawing
+id: FIG-ISC-00140
 # A corrected draft leaves no trace, and a late review does
 text: Two problems that management fixed, in the example of Honeycomb & Hollow's client. The advertising claim in the draft was deleted, and the report says nothing about it. After two quarterly access reviews were performed late, management added a reminder to its ticketing system, and the report still lists both late reviews in the results of tests.
-svg h=500
+svg h=748
 <text class="ax" x="300" y="36" text-anchor="middle">The team finds</text><text class="ax" x="840" y="36" text-anchor="middle">Management fixes it</text><text class="ax" x="1380" y="36" text-anchor="middle">The report</text>
-<icon name="megaphone" x="300" y="74" size="64" /><icon name="eraser" x="840" y="74" size="64" /><icon name="file" x="1380" y="74" size="64" class="gray" />
-<trail y="180" stops="300, 840, 1380" />
-<text x="300" y="242" text-anchor="middle">An advertising claim</text><text x="840" y="242" text-anchor="middle">Deletes it from the draft</text><text class="ax" x="1380" y="242" text-anchor="middle">Says nothing about it</text>
-<icon name="calendar-clock" x="300" y="324" size="64" /><icon name="bell" x="840" y="324" size="64" /><icon name="file-text" x="1380" y="324" size="64" class="green" />
-<trail y="430" stops="300, 840, 1380" />
-<text x="300" y="492" text-anchor="middle">Two late access reviews</text><text x="840" y="492" text-anchor="middle">Adds a reminder</text><text x="1380" y="492" text-anchor="middle" fill="var(--green-text)">Lists both in the results</text>
+<picture name="megaphone" x="300" y="218" width="144" height="144" /><picture name="eraser" x="840" y="218" width="144" height="144" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="empty-page" x="1380" y="218" width="144" height="144" /></g>
+<trail y="278" stops="300, 840, 1380" />
+<text x="300" y="366" text-anchor="middle">An advertising claim</text><text x="840" y="366" text-anchor="middle">Deletes it from the draft</text><text class="ax" x="1380" y="366" text-anchor="middle">Says nothing about it</text>
+<picture name="missed-date" x="300" y="592" width="144" height="144" /><picture name="bell" x="840" y="592" width="144" height="144" /><picture name="report" x="1380" y="592" width="144" height="144" />
+<trail y="652" stops="300, 840, 1380" />
+<text x="300" y="740" text-anchor="middle">Two late access reviews</text><text x="840" y="740" text-anchor="middle">Adds a reminder</text><text x="1380" y="740" text-anchor="middle" fill="var(--green-text)">Lists both in the results</text>
 [phone]
 buckets
 - An advertising claim
@@ -311,6 +314,7 @@ The opinion on the description addresses the description as finally presented, s
 | **Overall** | "Industry-leading, bank-grade" (3) | Cannot be evaluated | Misstatement |
 
 ```drawing
+id: FIG-ISC-00141
 # An unnamed vendor watches the system most of the week
 text: The 168 hours of a week of monitoring at Polar Inc. Polar's own team covers 50 of them, on weekdays from 8 a.m. to 6 p.m. Sun Bear Security, which the draft never mentions, covers the other 118, or 70.2%.
 svg h=250
@@ -338,6 +342,7 @@ svg h=700 w=760
 **DC4: an incident is missing.** The outage qualifies on both grounds: a control failed (the failover configuration was not updated when the database changed), and a principal commitment was significantly missed. A 99.95% commitment allows about 22 minutes of downtime in a 31-day month; 9 hours is more than 24 times that, and March availability was 98.79%. That it was not a security incident is irrelevant, because DC4 covers availability failures. A suitable disclosure: "On March 10, 2026, a failed database update made Polar Ledger unavailable for nine hours because automatic failover did not occur. Availability for March was 98.79%, below the 99.95% commitment, and affected customers received service credits. Since April, Polar tests failover after every database change."
 
 ```drawing
+id: FIG-ISC-00142
 # The outage was too long to leave out
 text: Two bars on one scale of minutes. A commitment to be available 99.95% of the time allows about 22 minutes of downtime in a 31-day month. The outage on March 10 lasted 9 hours, more than 24 times that.
 stack max=540 What 99.95% allows in March
@@ -466,6 +471,7 @@ The tax service is the serious finding: it produces amounts in most clients' fin
 The same judgment works in the other direction. A SOC 1® examination addresses controls likely to be relevant to user entities' internal control over financial reporting, so the description must cover the services that feed clients' financial statements and the records behind them, but it need not cover a service that produces nothing for them. The tax service had to come in because it creates liabilities and expense that clients record; an advisory service with no effect on clients' accounting could stay out without making the description unfair or the control objectives incomplete.
 
 ```drawing
+id: FIG-ISC-00143
 # The draft leaves out a service that most clients use
 text: Of Bear Co.'s 640 payroll clients, 544, or 85.0%, also have Bear Co. calculate, deposit, and file their payroll taxes. The draft description says nothing of that service, though it feeds those clients' financial statements. The other 96 clients use payroll processing alone.
 stack max=640 Bear Co.'s 640 payroll clients

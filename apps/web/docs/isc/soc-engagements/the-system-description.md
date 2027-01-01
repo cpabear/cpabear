@@ -36,6 +36,7 @@ The description is management's account of the system: the services, the infrast
 The 2022 revision of DC section 200 changed only the implementation guidance, not the nine criteria. The AICPA's late-2026 proposals to revise the criteria are not in effect, so study the 2018 criteria.
 
 ```drawing
+id: FIG-ISC-00132
 # Management writes it, and the auditor judges it
 text: Who does what with the description. Management of the service organization writes it. The service auditor evaluates it, and should not draft it. Customers, their auditors, and other specified parties rely on it.
 cards h=220
@@ -246,6 +247,7 @@ SOC 1® and SOC 2® meet the test in different ways. The SOC 2® description cri
 **Example:** **Bear Co.**'s draft SOC 1® assertion lists criteria that include every minimum SOC 1® element except item 6, because Bear Co. regards Kingfisher Industries as "just a landlord for our servers." Kingfisher's controls are needed to achieve Bear Co.'s control objectives, so criteria without item 6 would let the description omit a subservice organization that user auditors need to know about. The criteria are not complete, and Bear Co. must add the element before the service auditor can use them.
 
 ```drawing
+id: FIG-ISC-00133
 # One element left out makes the criteria incomplete
 text: The eight elements that the criteria for a SOC 1 description must include, as numbered tiles. Bear Co.'s draft criteria leave out number 6, the services of a subservice organization, so they are not complete.
 svg h=190
@@ -314,6 +316,7 @@ Criteria must be suitable and also available to the intended users. In a SOC 2®
 Under DC section 200, a description is ordinarily presented in accordance with the description criteria when it (a) describes the system actually implemented, (b) includes information about each criterion, to the extent relevant, and (c) does not inadvertently or intentionally omit or distort information likely to be relevant to users' decisions. It is **not** in accordance if it states or implies that IT components exist when they do not, states or implies that processes and controls have been implemented when they are not being performed, or contains statements that cannot be objectively evaluated, such as advertising claims. The nine criteria follow, grouped where they work together.
 
 ```drawing
+id: FIG-ISC-00134
 # Nine criteria, in three groups
 text: The nine SOC 2 description criteria in three groups. The system: services (DC1), commitments (DC2), and components (DC3). Who controls what: the company's own controls (DC5), customers' controls (DC6), and vendors' controls (DC7). What readers should know: incidents (DC4), criteria that are not relevant (DC8), and, in Type 2 only, changes (DC9).
 buckets h=190
@@ -613,6 +616,7 @@ The line decides where each control goes in the description. Controls on the pro
 **Example:** Grizzly Inc. runs its document storage service on IaaS virtual servers from a cloud provider that it presents by the carve-out method. Physical access to the provider's data centers and the security of its hypervisors are CSOCs. Grizzly's patching of its servers' operating systems and its quarterly review of who can administer its cloud account are Grizzly's own controls under DC5.
 
 ```drawing
+id: FIG-ISC-00135
 # Who patches the operating system?
 text: Two kinds of cloud service in three layers. Under infrastructure as a service, the provider looks after the servers and buildings, and the company that uses the cloud looks after the operating system and its data and access. Under platform as a service, the operating system moves to the provider, and the company keeps its data and access.
 svg h=386
@@ -665,6 +669,7 @@ The shared responsibility line moves with the type of service. Under IaaS, the p
 **DC9** applies to Type 2 reports. It asks for the relevant details of significant changes to the system and controls during the period, including the **date** of each and how the system differed **before and after**. Examples include changes to the services, to IT and security personnel, to processes, architecture, and applications, to laws that affect the system requirements, and to the organizational structure. A Type 1 description has no DC9 disclosures: it presents the system as designed and implemented as of a specified date, so a change made before that date simply appears as part of the system.
 
 ```drawing
+id: FIG-ISC-00136
 # Only a Type 2 description looks back at the change
 text: The same change in two descriptions. A Type 2 description covers a period, so it gives the date of a significant change and the system before and after it. A Type 1 description speaks as of one date, so it shows only the system on that date.
 svg h=266
@@ -816,33 +821,34 @@ Reading a subservice organization's SOC report helps the service auditor underst
 One question decides each item: is it needed to provide the payroll service or to meet Bear Co.'s commitments? Items 1 and 2 are the software, data, and infrastructure of the service; Kingfisher's controls are not tested under the carve-out method, but its services are part of the system, so the description discloses them and lists the CSOCs. Items 3 and 4 mark the edges, where data arrives ready to process and leaves for the bank. Item 5 operates Bear Co.'s security controls, and item 6 is how clients report errors and security concerns, which criterion CC2.3 and the incident criteria depend on. Items 7 and 8 are legitimately out, but a reader could assume the examination covered them, so the description names them. Item 9 is split: the HR system is not part of the service, but its termination notice starts the procedure for removing a departing employee's access. Item 10 has nothing to do with the service.
 
 ```drawing
+id: FIG-ISC-00137
 # What belongs inside Bear Co.'s payroll system
 text: The boundary of Bear Co.'s payroll system. Inside are the client portal, payroll application, and databases, Kingfisher Industries' data center, the security tools, and the service line for clients. Outside are the billing system, employers' own timekeeping systems, Bear Co.'s human resources system, and office cleaning. One thing crosses in: the human resources system's notice of who has left, which starts the removal of access.
-svg h=440
+svg h=540
 <text x="0" y="36" font-weight="500">Inside</text><text x="1130" y="36" font-weight="500">Outside</text>
-<rect x="0" y="60" width="1060" height="370" fill="var(--building)" />
-<icon name="app-window" x="60" y="82" size="56" /><text x="116" y="122">Portal, payroll application, databases</text>
-<icon name="server" x="60" y="170" size="56" /><text x="116" y="210">Kingfisher's data center</text>
-<icon name="shield" x="60" y="258" size="56" /><text x="116" y="298">Security tools</text>
-<icon name="headphones" x="60" y="346" size="56" /><text x="116" y="386">Service line for clients</text>
-<icon name="receipt" x="1158" y="82" size="56" class="gray" /><text class="ax" x="1214" y="122">Billing system</text>
-<icon name="clock" x="1158" y="170" size="56" class="gray" /><text class="ax" x="1214" y="210">Employers' time systems</text>
-<icon name="contact" x="1158" y="258" size="56" class="gray" /><text class="ax" x="1214" y="298">Bear Co.'s HR system</text>
-<icon name="brush-cleaning" x="1158" y="346" size="56" class="gray" /><text class="ax" x="1214" y="386">Office cleaning</text>
-<arrow x="560" y="250" width="540" class="green" way="back" text="Notice of who left" />
+<rect x="0" y="60" width="1060" height="476" fill="var(--building)" />
+<picture name="laptops" x="80" y="176" width="104" height="104" /><text x="156" y="136">Portal, payroll application, databases</text>
+<picture name="servers" x="80" y="292" width="104" height="104" /><text x="156" y="252">Kingfisher's data center</text>
+<picture name="shield" x="80" y="408" width="104" height="104" /><text x="156" y="368">Security tools</text>
+<picture name="headphones" x="80" y="524" width="104" height="104" /><text x="156" y="484">Service line for clients</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="bills" x="1180" y="176" width="100" height="100" /></g><text class="ax" x="1252" y="136">Billing system</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="clock" x="1180" y="292" width="100" height="100" /></g><text class="ax" x="1252" y="252">Employers' time systems</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="id-badge" x="1180" y="408" width="100" height="100" /></g><text class="ax" x="1252" y="368">Bear Co.'s HR system</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="mop-bucket" x="1180" y="524" width="100" height="100" /></g><text class="ax" x="1252" y="484">Office cleaning</text>
+<arrow x="560" y="314" width="552" class="green" way="back" text="Notice of who left" />
 [phone]
-svg h=860 w=760
-<text x="0" y="36" font-weight="500">Inside</text><rect x="0" y="60" width="760" height="350" fill="var(--building)" />
-<icon name="app-window" x="56" y="78" size="52" /><text x="108" y="116">Portal, application, databases</text>
-<icon name="server" x="56" y="162" size="52" /><text x="108" y="200">Kingfisher's data center</text>
-<icon name="shield" x="56" y="246" size="52" /><text x="108" y="284">Security tools</text>
-<icon name="headphones" x="56" y="330" size="52" /><text x="108" y="368">Service line for clients</text>
-<text x="0" y="480" font-weight="500">Outside</text>
-<icon name="receipt" x="56" y="506" size="52" class="gray" /><text class="ax" x="108" y="544">Billing system</text>
-<icon name="clock" x="56" y="590" size="52" class="gray" /><text class="ax" x="108" y="628">Employers' time systems</text>
-<icon name="contact" x="56" y="674" size="52" class="gray" /><text class="ax" x="108" y="712">Bear Co.'s HR system</text>
-<icon name="brush-cleaning" x="56" y="804" size="52" class="gray" /><text class="ax" x="108" y="842">Office cleaning</text>
-<text x="108" y="758" fill="var(--green-text)">Its notice of who left comes in</text>
+svg h=1036 w=760
+<text x="0" y="36" font-weight="500">Inside</text><rect x="0" y="60" width="760" height="436" fill="var(--building)" />
+<picture name="laptops" x="68" y="166" width="96" height="96" /><text x="136" y="130">Portal, application, databases</text>
+<picture name="servers" x="68" y="272" width="96" height="96" /><text x="136" y="236">Kingfisher's data center</text>
+<picture name="shield" x="68" y="378" width="96" height="96" /><text x="136" y="342">Security tools</text>
+<picture name="headphones" x="68" y="484" width="96" height="96" /><text x="136" y="448">Service line for clients</text>
+<text x="0" y="566" font-weight="500">Outside</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="bills" x="68" y="686" width="96" height="96" /></g><text class="ax" x="136" y="650">Billing system</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="clock" x="68" y="792" width="96" height="96" /></g><text class="ax" x="136" y="756">Employers' time systems</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="id-badge" x="68" y="898" width="96" height="96" /></g><text class="ax" x="136" y="842">Bear Co.'s HR system</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="mop-bucket" x="68" y="1028" width="96" height="96" /></g><text class="ax" x="136" y="992">Office cleaning</text>
+<text x="136" y="890" fill="var(--green-text)">Its notice of who left comes in</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00691">

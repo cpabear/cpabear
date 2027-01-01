@@ -29,6 +29,7 @@ A basis schedule is a roll-forward: a beginning balance, increases, decreases, a
 Two shortcuts never substitute for this work. Item L of a partner's K-1 is a tax-basis capital account, which leaves out the partner's share of liabilities, so it is a cross-check, not a basis figure. And a schedule forced to agree with something by plugging a line is still wrong.
 
 ```drawing
+id: FIG-TCP-00077
 # Errors come from three places
 text: Three places where errors in a basis schedule come from. A line that does not match its source document. Lines that are applied in the wrong order. And a beginning balance or a carryforward that does not match last year's schedule.
 cards h=220
@@ -82,6 +83,7 @@ Three explanations are legitimate. First, a partner who bought or inherited the 
 > **Example:** Kim's item L shows ending capital of \$12,000, and item K1 shows \$18,000 of liabilities, but her draft basis schedule ends at \$36,000. She has been a partner since the partnership was formed, and none of her losses or distributions has ever exceeded her basis. Her basis should be \$30,000, so the reviewer traces the \$6,000 difference to a line on the schedule.
 
 ```drawing
+id: FIG-TCP-00078
 # Kim's draft basis is $6,000 too high
 text: Kim's basis in two bars on one scale. Her K-1 supports $30,000: $12,000 of ending capital from item L and $18,000 of liabilities from item K1. Her draft schedule shows $36,000, so $6,000 has no explanation, and the reviewer traces it.
 stack max=36000 What the K-1 supports: $30,000
@@ -208,6 +210,7 @@ Only a loan the shareholder makes directly to the corporation creates debt basis
 > **Example:** Alex lent Polar Inc. \$40,000 on a written note. Losses in earlier years used up his stock basis and reduced his debt basis to \$10,000. In 2026 Polar earns \$50,000 of ordinary income and distributes \$20,000. The net increase is \$30,000 (\$50,000 - \$20,000), and it all goes to debt basis, restoring it to \$40,000; stock basis ends where it began, at zero (\$50,000 - \$20,000 - \$30,000). Now change the facts: Polar has no income in 2026 and repays \$20,000 of the note. Alex's \$10,000 of debt basis is one-quarter of the \$40,000 balance, so one-quarter of the repayment (\$5,000) is tax-free and **\$15,000 is capital gain**. His debt basis falls to \$5,000 on the remaining \$20,000 balance.
 
 ```drawing
+id: FIG-TCP-00079
 # With a quarter of the basis left, a quarter is tax-free
 text: Alex's $40,000 note from Polar in two bars. Losses have used $30,000 of its basis, so $10,000, a quarter, is left. When Polar repays $20,000, a quarter of the repayment, $5,000, is tax-free and $15,000 is capital gain. The other $20,000 is still owed.
 stack max=40000 Basis in the $40,000 note
@@ -291,6 +294,7 @@ Cash, including deemed cash, in excess of outside basis is gain (§731(a)). A di
 Beginning with 2025 returns, box 19 of the partner's K-1 codes distributions separately: code A for cash and marketable securities, code C for other property at the partnership's adjusted basis (with FMV in an attached statement), and code D for **deemed distributions of money** from a net decrease in the partner's share of liabilities, including the partner's own liabilities that the partnership assumed. Code D lets a reviewer tie the liability lines directly to the K-1.
 
 ```drawing
+id: FIG-TCP-00080
 # A bank loan helps a partner, but not a shareholder
 text: What an owner's basis gets from money that the business borrows. A partner adds her share of the partnership's bank loan. An S corporation's shareholder adds nothing for the corporation's bank loan, even with a guarantee, until the shareholder pays. A shareholder who lends his own money to the corporation has debt basis in that loan.
 cards h=220
@@ -510,6 +514,7 @@ A loss passes through the limits in order, and each limit sees only what cleared
 Basis and the amount at risk fall by the loss that cleared them, even when a later limit suspends it. For §461(l), wages are not business income, the limit applies after §469, and the excess joins the next year's net operating loss carryforward. OBBBA made the limit permanent and reset the base year for its indexing; the 2027 threshold is \$264,000 (\$528,000 joint).
 
 ```drawing
+id: FIG-TCP-00081
 # Each limit sees only what cleared the one before
 text: A loss passes four limits in order: basis, at-risk, passive activity, and excess business loss. At each limit, part of the loss may stop and wait, and only the rest goes on to the next. What clears all four is deducted this year.
 svg h=435
@@ -658,6 +663,7 @@ Passive losses that cleared the basis and at-risk limits are not simply lost, bu
 > **Example:** Kim dies holding Cub Inc. stock with a basis of \$2,000 and an FMV of \$10,000, and \$20,000 of passive losses from Cub are suspended. The step-up is \$8,000, so \$12,000 of the losses is deductible on her final return. Had she given the stock to her son instead, his basis would have been \$22,000 (\$2,000 + \$20,000), though for figuring a loss it could not exceed the stock's \$10,000 FMV at the time of the gift.
 
 ```drawing
+id: FIG-TCP-00082
 # Kim's $20,000 loss depends on how the stock leaves her
 text: What becomes of Kim's $20,000 of suspended passive losses in three cases. If she sells the stock to a stranger in a taxable sale, all $20,000 is deducted. If she dies holding it, $12,000 is deducted on her final return, and the $8,000 of the step-up is lost. If she gives it to her son, nobody deducts it, and the $20,000 is added to the son's basis.
 stack max=20000 She sells it to a stranger

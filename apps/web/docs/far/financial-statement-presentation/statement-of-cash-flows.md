@@ -79,6 +79,7 @@ The statement of cash flows explains the \$30,000 net increase from \$145,000 to
 Operating is also the default category: a cash flow that is not an investing or financing activity is operating. So ask about the other two sections first:
 
 ```drawing
+id: FIG-FAR-00069
 # Two questions, and the rest is operating
 text: Two questions, in order. Is the cash for a long-term asset, a loan to someone else, or an investment that is not held for trading? If so, it is investing. Is it for the company's own stock, its dividends, or its own debt? If so, it is financing. If both answers are no, it is operating. Interest, paid or received, and dividends received are operating too.
 slide: far/2.9/buckets/2
@@ -346,6 +347,7 @@ A distribution is either a return **on** the investment, an operating inflow, or
 Suppose Bear's equity in Polar's earnings was \$40,000 in Year 1 and \$20,000 in Year 2, and Bear received distributions of \$30,000 in Year 1 and \$45,000 in Year 2. Under the cumulative earnings approach, the Year 1 distribution is operating. In Year 2, cumulative distributions of \$75,000 exceed cumulative earnings of \$60,000 by \$15,000, so \$15,000 of the Year 2 distribution is investing and the other \$30,000 is operating.
 
 ```drawing
+id: FIG-FAR-00070
 # The distributions go past the earnings
 text: Two bars with the same scale. Bear's share of Polar's earnings is $40,000 in Year 1 and $20,000 in Year 2, or $60,000. Its distributions are $30,000 in Year 1 and $45,000 in Year 2, or $75,000. Of the Year 2 distribution, $30,000 falls within the $60,000 and is operating, and the $15,000 past it is investing.
 slide: far/2.9/loans/4
@@ -551,6 +553,7 @@ Depreciation is not a source of cash. It is added back only because it was subtr
 The gain surprises more people. Suppose that Bear's equipment had a carrying amount of \$30,000 and sold for \$42,000. All \$42,000 is an investing inflow, and the \$12,000 gain is part of it. Net income holds the same \$12,000, so Bear subtracts it in operating activities. Otherwise, the statement would count that cash twice.
 
 ```drawing
+id: FIG-FAR-00071
 # The $12,000 gain is already in investing
 text: A bar of the $42,000 that Bear Co. received for its equipment, all of it in investing. The first $30,000 is the equipment's carrying amount. The other $12,000 is the gain, which is also in net income and so comes out of operating.
 slide: far/2.11/gains/3
@@ -566,6 +569,7 @@ stack max=42000 $42,000 from the sale, all in investing
 The adjustments can turn a profit into a cash outflow. In 2019, Netflix had net income of about \$1.9 billion, yet its operating activities used about \$2.9 billion of cash ([Form 10-K for 2019](https://www.sec.gov/Archives/edgar/data/1065280/000106528020000040/R5.htm)). The cost of its shows reaches the income statement a piece at a time, as amortization, which was \$9.2 billion that year. But it paid \$14.6 billion for shows in the same year, and Netflix reports those payments in operating activities:
 
 ```drawing
+id: FIG-FAR-00072
 # Netflix paid for its shows before it expensed them
 text: Netflix's 2019 net income of $1.9 billion, plus $9.2 billion of amortization of its shows, less $14.6 billion paid for shows, plus $0.6 billion for everything else, comes to negative $2.9 billion of cash from operating activities.
 slide: far/2.11/real/2
@@ -718,6 +722,7 @@ In the first formula, write-offs (net of recoveries) lowered gross accounts rece
 The supplier formula is two steps in one: cost of goods sold and inventory give what the entity bought, and then accounts payable gives how much of that it paid for. Suppose that Panda's cost of goods sold was \$565,000, its inventory rose from \$60,000 to \$90,000, and its accounts payable rose from \$40,000 to \$55,000. It bought \$595,000 of goods and paid \$580,000, the amount in the table above:
 
 ```drawing
+id: FIG-FAR-00073
 # What Panda bought, and then what it paid
 text: Two T accounts. Inventory starts at $60,000 and ends at $90,000 after $565,000 of goods were sold, so Panda bought $595,000. Accounts payable starts at $40,000, goes up by the same $595,000, and ends at $55,000, so Panda paid $580,000.
 slide: far/2.14/supp/3
@@ -844,6 +849,7 @@ Notice that the \$5,000 loss on the equipment is added back in operating activit
 However many lines it has, the statement comes down to three totals, which explain the whole change in cash:
 
 ```drawing
+id: FIG-FAR-00074
 # Three totals take Polar's cash from $84,000 to $180,000
 text: Polar Co.'s cash of $84,000 at the beginning of the year, plus $301,000 from operating activities, less $155,000 used in investing and $50,000 used in financing, comes to $180,000 at the end of the year.
 slide: far/2.9/whole/2
@@ -943,6 +949,7 @@ Start with the sale. The account loses what the books carried the jar filler at,
 - **What was paid.** Grizzly owed the seller \$15,000 at the start and bought \$230,000 more. It still owed \$45,000 at the end, so it paid \$15,000 + \$230,000 - \$45,000 = **\$200,000**.
 
 ```drawing
+id: FIG-FAR-00075
 # First what was bought, then what was paid
 text: Two T accounts for Grizzly Inc. Equipment, net, starts at $500,000. Depreciation takes out $80,000 and the sale $30,000. It ends at $620,000, so $230,000 was bought. The amount owed for equipment starts at $15,000, rises by the $230,000 bought, and ends at $45,000, so $200,000 was paid.
 slide: far/2.13/equip/4
@@ -1143,6 +1150,7 @@ The method works on real balance sheets, and there the cash flow statement tells
 Ulta Beauty's property and equipment, net, went from \$1,182,335 thousand to \$1,239,295 thousand in fiscal 2024, a rise of only \$57 million. Depreciation of \$266,736 thousand came out of the account (depreciation and amortization of \$267,042 thousand, less the \$306 thousand that was for intangible assets), and so did \$11,566 thousand of losses on stores and equipment that it scrapped. (The statement shows no cash from selling equipment, so the loss stands for the whole carrying amount of what went out.) To end where it did, the account needed \$335,262 thousand of additions. What it had bought and not yet paid for fell from \$61,757 thousand to \$22,561 thousand, so it paid \$39,196 thousand more than it bought. That makes \$374,458 thousand of cash paid, and its cash flow statement reports capital expenditures of \$374,458 thousand ([balance sheets](https://www.sec.gov/Archives/edgar/data/1403568/000155837025003810/R2.htm) and [statements of cash flows](https://www.sec.gov/Archives/edgar/data/1403568/000155837025003810/R5.htm), Form 10-K for fiscal 2024).
 
 ```drawing
+id: FIG-FAR-00076
 # What Ulta bought, and what it paid, in thousands
 text: Two T accounts, in thousands of dollars. Ulta Beauty's property and equipment, net, starts at 1,182,335. Depreciation takes out 266,736 and scrapped assets 11,566. It ends at 1,239,295, so 335,262 was bought. What was bought and not yet paid for starts at 61,757, rises by the 335,262 bought, and ends at 22,561, so 374,458 was paid.
 slide: far/2.13/ulta/2

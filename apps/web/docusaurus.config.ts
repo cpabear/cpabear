@@ -4,13 +4,13 @@ import type { Config, PluginConfig } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
+import bears from "./plugins/bears";
 import bookRefs from "./plugins/book-refs";
 import homeContent from "./plugins/home-content";
 import practicePages from "./plugins/practice-pages";
 import flashcards from "./plugins/flashcards";
-import bearGallery from "./plugins/bear-gallery";
-import illustrationStyles from "./plugins/illustration-styles";
 import drawings from "./plugins/drawings";
+import figures from "./plugins/figures";
 import remarkDrawings from "./plugins/remark-drawings";
 import remarkPictures from "./plugins/remark-pictures";
 import remarkRealExamples from "./plugins/remark-real-examples";
@@ -262,12 +262,10 @@ const config: Config = {
     // The look and the pictures of the chapters' drawings, which the videos
     // share.
     drawings,
-    // /dev/bears: the illustrations in brand/bears, for browsing while working
-    // on the book.
-    bearGallery,
-    // /dev/illustration-styles: sample illustration styles, for choosing one
-    // for the book's pictures.
-    illustrationStyles,
+    // /admin/figures: every drawing and diagram in the chapters, for admins.
+    figures,
+    // /admin/bears: every bear illustration, with where each is used, for admins.
+    bears,
     // The stylesheets of the exam view (src/components/Exam) and the privacy
     // banner (src/components/SiteData) load with their code. Docusaurus puts
     // every other stylesheet in one file, which each page loads, and the
@@ -440,8 +438,6 @@ const config: Config = {
             },
             { label: "Brand guidelines", to: "/brand" },
             { label: "GitHub", href: repository },
-            { label: "Bear illustrations", to: "/dev/bears" },
-            { label: "Illustration styles", to: "/dev/illustration-styles" },
           ],
         },
       ],

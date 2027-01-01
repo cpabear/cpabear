@@ -26,6 +26,7 @@ Capital gains and losses are first netted within each holding-period group, then
 > **Example:** Pat has a short-term gain of \$8,000, a short-term loss of \$3,000, a long-term gain of \$2,000, and a long-term loss of \$10,000. Net short-term is a \$5,000 gain, and net long-term is an \$8,000 loss. Offsetting them leaves a **\$3,000 net capital loss** (long-term in character).
 
 ```drawing
+id: FIG-REG-00159
 # Pat's short-term gain cancels part of the long-term loss
 text: Two bars. Pat's net short-term gain of $5,000 is canceled by $5,000 of the $8,000 net long-term loss. The other $3,000 of the loss is left, and it is long-term.
 slide: reg/6.6/groups/2
@@ -91,6 +92,7 @@ Netting within each group gives a \$2,000 net short-term loss (\$1,000 - \$3,000
 A loss allocated from a partnership or S corporation must clear **four hurdles, in order**, before it can reduce the owner's other income. A loss stopped at one hurdle never reaches the next one in that year; it is suspended and tested again in a later year.
 
 ```mermaid
+%% FIG-REG-00160
 flowchart TD
     A["Loss on Schedule K-1"] --> B{"1. Basis"}
     B -->|Excess| B2["Suspended until<br/>basis is restored"]
@@ -170,6 +172,7 @@ Other **nonrecourse** debt does not count. That is the usual gap between basis a
 > **Example:** Nora contributes \$20,000 cash to Grizzly Partners, which buys equipment with a nonrecourse loan; Nora's share of the loan is \$30,000. Her basis is \$50,000, but she has only \$20,000 at risk. If the partnership allocates her a \$35,000 loss, all of it clears the basis hurdle, but the at-risk rule allows only **\$20,000**. The other \$15,000 is suspended until her amount at risk increases.
 
 ```drawing
+id: FIG-REG-00161
 # Nora has $50,000 of basis, but only $20,000 at risk
 text: Two bars on one scale. Nora's $50,000 basis is $20,000 of cash and $30,000 of nonrecourse debt, and only the cash is at risk. Of her $35,000 loss, the first $20,000 is deducted, and the other $15,000 waits.
 slide: reg/9.8/risk/2
@@ -246,6 +249,7 @@ An individual who owns at least 10% of a rental real estate activity and **activ
 > **Example:** Sam actively participates in a rental property that produces a \$30,000 loss, and Sam's modified AGI is \$120,000. The allowance is reduced by 50% × (\$120,000 - \$100,000) = \$10,000, leaving \$15,000. Sam deducts **\$15,000** and suspends the other \$15,000.
 
 ```drawing
+id: FIG-REG-00162
 # The allowance shrinks as income goes up
 text: A line chart of the rental allowance against modified AGI. It is $25,000 up to $100,000 of modified AGI, falls by 50 cents for each extra dollar, and is zero from $150,000. At Sam's $120,000, it is $15,000.
 slide: reg/9.9/shrink/3
@@ -328,6 +332,7 @@ At death, suspended passive losses are deductible on the decedent's final return
 For the passive activity rules, income falls into three baskets. **Active income** includes wages and income from businesses in which the taxpayer materially participates. **Passive income** is net income from passive activities, including a gain on selling an interest in one. **Portfolio income** is interest, dividends, annuities, and royalties not earned in the ordinary course of a business, plus gains on property held for investment. Passive losses can offset only the passive basket, so they cannot shelter wages or portfolio income.
 
 ```drawing
+id: FIG-REG-00163
 # Three baskets of income
 text: Three groups. Active income is wages and a business the taxpayer works in. Portfolio income is interest, dividends, and gains on investments. Passive income is most rentals and a business the taxpayer does not work in, and it is the only one that absorbs passive losses.
 slide: reg/9.9/passive
@@ -405,6 +410,7 @@ All four hurdles can stop part of one loss. Say that Percy, who is single, has a
 If he does materially participate, the whole \$360,000 clears the third hurdle. His net business loss is then \$360,000 - \$25,000 = \$335,000, which is \$79,000 over the \$256,000 threshold. He uses the other \$281,000 of the loss, and the \$79,000 becomes an NOL carryforward.
 
 ```drawing
+id: FIG-REG-00164
 # Where Percy's $500,000 loss stops
 text: Two bars of the same $500,000 loss. If Percy does not work there, basis stops $80,000, the at-risk rule $60,000, and the passive rule $335,000, so he uses $25,000. If he works there, the first two stop as much, the excess business loss rule stops $79,000, and he uses $281,000.
 slide: reg/9.8/excess/4
@@ -464,6 +470,7 @@ Change one fact at a time, and the excess moves:
 - **Separate returns.** If that couple filed separately, Celeste would have the \$256,000 threshold and none of the bakery's income, so \$100,000 would be excess again.
 
 ```drawing
+id: FIG-REG-00165
 # The same loss, on one return or two
 text: On a joint return, a net business loss of $306,000 is under the $512,000 threshold, so all of it counts this year. On her own separate return, $256,000 of the $356,000 loss counts and $100,000 is over the threshold.
 slide: reg/9.10/facts/3
@@ -542,6 +549,7 @@ An activity that shows a profit in **3 of the last 5 years** (2 of 7 for horse b
 A couple in Illinois bred Tennessee Walking Horses and reported a loss in every year from 1994 to 2009 but one. For 2003 to 2005 alone, they deducted about \$430,000 of those losses. In 2016, a [federal appeals court](https://static.case.law/f3d/811/html/0890-01.html) agreed with the IRS that they had not run it for profit. Their records were poor, and as the losses went on, not much changed.
 
 ```drawing
+id: FIG-REG-00166
 # Sixteen years of horses, and one profit
 text: Sixteen blocks, one for each year from 1994 to 2009. Only 1997 is green, for a profit of $1,500. The other fifteen years are losses.
 slide: reg/6.9/motive/4
@@ -713,6 +721,7 @@ The rule also looks beyond the taxpayer's own brokerage account. A purchase of s
 > **Example:** Rafe owns 200 shares of Polar Co. stock that cost \$10,000, or \$50 a share, and sells all 200 for \$6,000, a \$4,000 loss (\$20 a share). Two weeks later he buys 50 Polar shares for \$1,600. The loss on 50 shares, \$1,000, is disallowed and added to the new shares' basis, which becomes \$2,600, and Rafe deducts the other \$3,000. The same \$1,000 would be disallowed if his wife had bought the 50 shares instead.
 
 ```drawing
+id: FIG-REG-00167
 # Only the shares that Rafe replaces are a wash sale
 text: A bar of the 200 shares that Rafe sold. The loss on 150 of them, $3,000, is deducted. The loss on the 50 he replaced, $1,000, goes into the basis of the new shares.
 stack max=200 200 shares sold at a loss of $20 each
@@ -858,6 +867,7 @@ Every result for a vacation home starts from two counts, the days of rental use 
 > - **The test:** 10% of 73 is 7.3 days, so the larger number is 14, and 73 days of personal use are far over it. Cora used the house as a residence.
 
 ```drawing
+id: FIG-REG-00168
 # The year has three kinds of days
 text: Of the 365 days in the year, 73 are rental days, 73 are personal days, and 219 are neither, because the house was empty or being painted.
 slide: reg/9.11/days/3
@@ -957,6 +967,7 @@ The courts' way comes from a [1981 Tax Court case](https://static.case.law/tc/77
 Either way, Cora deducts \$12,000 against \$12,000 of rent, and her rental income is \$0. The courts' way moves \$3,600 of interest and taxes from the rental to Schedule A, where they can still be deducted, subject to the usual limits, and lets \$3,600 more depreciation come off this year instead of waiting.
 
 ```drawing
+id: FIG-REG-00169
 # What the two ways change
 text: Under the IRS's way, $4,000 of depreciation waits and $6,000 of interest and taxes is left to itemize. Under the courts' way, only $400 waits and $9,600 is left to itemize.
 slide: reg/9.11/court/4
@@ -1100,6 +1111,7 @@ An individual has a **net operating loss (NOL)** when business deductions exceed
 > **Example:** Morgan has a \$100,000 NOL carryforward from 2025. In 2026, Morgan's taxable income before the NOL deduction is \$80,000. The NOL deduction is limited to 80% × \$80,000 = **\$64,000**, and the remaining \$36,000 carries forward to 2027.
 
 ```drawing
+id: FIG-REG-00170
 # An NOL cannot wipe out a year's income
 text: Two bars. Morgan's NOL takes $64,000, or 80%, off the $80,000 of taxable income for 2026, and $16,000 is still taxed. Of the $100,000 NOL, $64,000 is used and $36,000 is carried to 2027.
 slide: reg/9.8/nol/2
@@ -1233,6 +1245,7 @@ That is not her NOL, because some of it did not come from a business. Two steps 
 A short check: the \$256,000 of business loss that counted this year, less \$180,000 of wages, is \$76,000. And the whole \$356,000 loss, less the wages, is \$176,000. So wages do not shrink the excess business loss, but they do shrink the NOL.
 
 ```drawing
+id: FIG-REG-00171
 # Where did the whole loss go?
 text: The planetarium's $356,000 loss in three parts. Wages used $180,000 of it, $76,000 is the NOL for 2026, and $100,000 is the excess business loss. The last two, $176,000 together, go on to 2027.
 slide: reg/9.10/nol/5
@@ -1298,6 +1311,7 @@ The excess business loss is \$400,000 - \$256,000 = \$144,000, and wages do not 
 > In 2027, the limit stops her. In 2028, the NOL runs out first.
 
 ```drawing
+id: FIG-REG-00172
 # In 2027, the loss meets a limit
 text: Of Celeste's $120,000 of taxable income in 2027, the NOL takes off 80%, or $96,000, and $24,000 is taxed. Of the $176,000 loss that she brought, $96,000 is used and $80,000 goes on to 2028.
 slide: reg/9.10/later/2

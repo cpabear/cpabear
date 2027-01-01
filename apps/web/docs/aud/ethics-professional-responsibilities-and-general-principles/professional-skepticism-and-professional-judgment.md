@@ -18,6 +18,7 @@ Both sets of standards require them. For nonissuers, GAAS require the auditor to
 **Professional skepticism** is an attitude that includes a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence. A skeptical auditor does not assume management is dishonest, but also does not assume management is unquestionably honest. The auditor lets the evidence decide.
 
 ```drawing
+id: FIG-AUD-00026
 # A skeptical auditor stands in the middle
 text: A line with three points. At one end, the auditor assumes that management is honest and stops asking. At the other end, the auditor assumes that management is dishonest and believes nothing. Professional skepticism is in the middle: the evidence decides.
 slide: aud/1.6/mid
@@ -169,6 +170,7 @@ That test rules out hindsight. An estimate can turn out wrong because of events 
 **Example:** Honeycomb & Hollow LLP dated its report on Bear Co.'s Year 1 financial statements February 15, Year 2. The team concluded that Bear's warranty reserve was reasonable, based on Bear's claims history and its engineers' reports. In July, Year 2, a design flaw that no one had detected causes a surge of claims. The firm's inspectors evaluate the team's judgment against the accounting and auditing principles and the facts known up to February 15, not against the July claims.
 
 ```drawing
+id: FIG-AUD-00027
 # Only what was known by the report date counts
 text: A timeline of Year 2. The auditor's report on Bear Co.'s Year 1 statements is dated February 15. The facts known up to that date are the test of the auditor's judgment. The design flaw that comes to light in July does not count.
 slide: aud/1.6/judge/3
@@ -250,6 +252,7 @@ Biases are systematic errors in thinking that the auditor usually does not notic
 On the exam, as on an audit, a bias shows up as something that sounds reasonable:
 
 ```drawing
+id: FIG-AUD-00028
 # What each bias sounds like
 text: Five things an auditor might say, one for each bias. Confirmation bias: most of the evidence agrees with me. Anchoring bias: it is close to last year's number. Availability bias: I just read about a fraud like this. Overconfidence bias: I know them, so nothing changed. Automation bias: the software matched it.
 slide: aud/1.6/bias/3
@@ -388,6 +391,7 @@ Under time or cognitive pressure, auditors fall back on mental shortcuts: accept
 **Example:** Polar Inc. records an \$84,000 sale to Kodiak Partners in Year 2. Its invoice and shipping record show 120 heaters, at 40 pounds each, leaving the warehouse on December 30. The trucking company's bill shows 1,600 pounds, picked up on January 4. The sales manager says that the trucker always gets it wrong. That explanation is quick, and it would let the auditor count two papers against one. But Polar wrote both of those papers, and only the trucker's came from outside. The buyer's receiving record agrees with the trucker: 40 heaters arrived, in January.
 
 ```drawing
+id: FIG-AUD-00029
 # Two papers against one, but who wrote them?
 text: Two bars of the weight of one shipment. Polar's own invoice and shipping record say 4,800 pounds, which is 120 heaters, on December 30. The trucking company's bill says 1,600 pounds, which is 40 heaters, on January 4. The other 3,200 pounds, or 80 heaters, were not on the truck.
 slide: aud/1.6/papers/3

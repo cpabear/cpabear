@@ -101,6 +101,7 @@ No list of rules can anticipate every situation. The Code therefore includes **c
 The order matters. If a specific rule or interpretation addresses the situation, the member follows it, and safeguards cannot rescue a relationship that a rule prohibits. The framework fills the gaps between the rules. Note also that **safeguards implemented by the client alone cannot eliminate or reduce a significant threat to an acceptable level**; client safeguards (such as governance oversight or internal controls) are effective only alongside safeguards created by the profession, law, or the firm, and they cannot on their own cure self-review or management-participation threats.
 
 ```drawing
+id: FIG-AUD-00003
 # The AICPA's framework, one question at a time
 text: If a specific rule addresses the situation, follow it, and no safeguard changes that. If none does, go on if the threat is at an acceptable level, or if a safeguard can bring it down to one. If no safeguard can, decline or end the service.
 slide: aud/2.1/steps
@@ -227,36 +228,37 @@ Independence rules apply to **covered members**. A covered member is:
 - an entity whose policies any of the above can control.
 
 ```drawing
+id: FIG-AUD-00004
 # Who is covered under the AICPA's Code?
 text: In the lead partner's office, the team and every partner are covered, but staff who work only on other clients are not. In another office, a person who supervises the lead partner is covered, and so is a manager with 10 hours or more of nonattest services for the client, but a partner with no part in any of it is not. The firm itself is covered, with its employee benefit plans.
 slide: aud/2.2/who/5
 svg h=520
 <building x="0" y="0" width="900" height="430" />
-<g><icon name="user" x="115" y="140" size="96" class="green" /><text x="115" y="290" text-anchor="middle">Lead<tspan x="115" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="335" y="140" size="96" class="green" /><text x="335" y="290" text-anchor="middle">Team<tspan x="335" dy="46">member</tspan></text></g>
-<g><icon name="user" x="555" y="140" size="96" class="green" /><text x="555" y="290" text-anchor="middle">Any other<tspan x="555" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="780" y="140" size="96" class="gray" /><text class="ax" x="780" y="290" text-anchor="middle">Staff on<tspan x="780" dy="46">other clients</tspan></text></g>
+<g><picture name="polar-portrait" x="115" y="240" width="144" height="144" /><text x="115" y="290" text-anchor="middle">Lead<tspan x="115" dy="46">partner</tspan></text></g>
+<g><picture name="panda-portrait" x="335" y="240" width="144" height="144" /><text x="335" y="290" text-anchor="middle">Team<tspan x="335" dy="46">member</tspan></text></g>
+<g><picture name="brown-portrait" x="555" y="240" width="144" height="144" /><text x="555" y="290" text-anchor="middle">Any other<tspan x="555" dy="46">partner</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-clerk" x="780" y="240" width="144" height="144" /></g><text class="ax" x="780" y="290" text-anchor="middle">Staff on<tspan x="780" dy="46">other clients</tspan></text></g>
 <text x="450" y="496" text-anchor="middle" font-weight="500">The lead partner's office</text>
 <building x="940" y="0" width="740" height="430" />
-<g><icon name="user" x="1065" y="140" size="96" class="green" /><text x="1065" y="290" text-anchor="middle">Supervises<tspan x="1065" dy="46">the lead</tspan><tspan x="1065" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="1310" y="140" size="96" class="green" /><text x="1310" y="290" text-anchor="middle">Manager, 10<tspan x="1310" dy="46">hours of other</tspan><tspan x="1310" dy="46">services</tspan></text></g>
-<g><icon name="user" x="1555" y="140" size="96" class="gray" /><text class="ax" x="1555" y="290" text-anchor="middle">Partner<tspan x="1555" dy="46">with no part</tspan><tspan x="1555" dy="46">in it</tspan></text></g>
+<g><picture name="panda-manager" x="1065" y="240" width="144" height="144" /><text x="1065" y="290" text-anchor="middle">Supervises<tspan x="1065" dy="46">the lead</tspan><tspan x="1065" dy="46">partner</tspan></text></g>
+<g><picture name="polar-clerk" x="1310" y="240" width="144" height="144" /><text x="1310" y="290" text-anchor="middle">Manager, 10<tspan x="1310" dy="46">hours of other</tspan><tspan x="1310" dy="46">services</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-portrait" x="1555" y="240" width="144" height="144" /></g><text class="ax" x="1555" y="290" text-anchor="middle">Partner<tspan x="1555" dy="46">with no part</tspan><tspan x="1555" dy="46">in it</tspan></text></g>
 <text x="1310" y="496" text-anchor="middle" font-weight="500">Another office</text>
-text Green is covered. So is __the firm itself__, with its employee benefit plans.
+text Whoever is in full color is covered. So is __the firm itself__, with its employee benefit plans.
 [phone]
 svg w=820 h=1080
 <building x="0" y="0" width="820" height="430" />
-<g><icon name="user" x="105" y="140" size="96" class="green" /><text x="105" y="290" text-anchor="middle">Lead<tspan x="105" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="300" y="140" size="96" class="green" /><text x="300" y="290" text-anchor="middle">Team<tspan x="300" dy="46">member</tspan></text></g>
-<g><icon name="user" x="500" y="140" size="96" class="green" /><text x="500" y="290" text-anchor="middle">Any other<tspan x="500" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="708" y="140" size="96" class="gray" /><text class="ax" x="708" y="290" text-anchor="middle">Staff on<tspan x="708" dy="46">other clients</tspan></text></g>
+<g><picture name="polar-portrait" x="105" y="238" width="136" height="136" /><text x="105" y="290" text-anchor="middle">Lead<tspan x="105" dy="46">partner</tspan></text></g>
+<g><picture name="panda-portrait" x="300" y="238" width="136" height="136" /><text x="300" y="290" text-anchor="middle">Team<tspan x="300" dy="46">member</tspan></text></g>
+<g><picture name="brown-portrait" x="500" y="238" width="136" height="136" /><text x="500" y="290" text-anchor="middle">Any other<tspan x="500" dy="46">partner</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-clerk" x="708" y="238" width="136" height="136" /></g><text class="ax" x="708" y="290" text-anchor="middle">Staff on<tspan x="708" dy="46">other clients</tspan></text></g>
 <text x="410" y="490" text-anchor="middle" font-weight="500">The lead partner's office</text>
 <building x="0" y="560" width="820" height="440" />
-<g><icon name="user" x="135" y="700" size="96" class="green" /><text x="135" y="850" text-anchor="middle">Supervises<tspan x="135" dy="46">the lead</tspan><tspan x="135" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="410" y="700" size="96" class="green" /><text x="410" y="850" text-anchor="middle">Manager, 10<tspan x="410" dy="46">hours of other</tspan><tspan x="410" dy="46">services</tspan></text></g>
-<g><icon name="user" x="685" y="700" size="96" class="gray" /><text class="ax" x="685" y="850" text-anchor="middle">Partner<tspan x="685" dy="46">with no part</tspan><tspan x="685" dy="46">in it</tspan></text></g>
+<g><picture name="panda-manager" x="135" y="798" width="136" height="136" /><text x="135" y="850" text-anchor="middle">Supervises<tspan x="135" dy="46">the lead</tspan><tspan x="135" dy="46">partner</tspan></text></g>
+<g><picture name="polar-clerk" x="410" y="798" width="136" height="136" /><text x="410" y="850" text-anchor="middle">Manager, 10<tspan x="410" dy="46">hours of other</tspan><tspan x="410" dy="46">services</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-portrait" x="685" y="798" width="136" height="136" /></g><text class="ax" x="685" y="850" text-anchor="middle">Partner<tspan x="685" dy="46">with no part</tspan><tspan x="685" dy="46">in it</tspan></text></g>
 <text x="410" y="1060" text-anchor="middle" font-weight="500">Another office</text>
-text Green is covered. So is __the firm itself__, with its employee benefit plans.
+text Whoever is in full color is covered. So is __the firm itself__, with its employee benefit plans.
 ```
 
 A covered member's **immediate family** (spouse, spousal equivalent, and dependents) is generally subject to the same rules as the covered member. **Close relatives** (parents, siblings, and nondependent children) are treated more leniently, as described below.
@@ -264,6 +266,7 @@ A covered member's **immediate family** (spouse, spousal equivalent, and depende
 In addition, one financial interest rule reaches **every partner and professional employee of the firm** (even those who are not covered members, such as a partner in another office or a staff accountant with no role on the audit), together with their immediate families: independence is impaired if any such individual or immediate family member owns **more than 5%** of an attest client's outstanding equity securities or other ownership interests.
 
 ```drawing
+id: FIG-AUD-00005
 # Two circles of family in the AICPA's Code
 text: Immediate family is a spouse, a spousal equivalent, and dependents, and generally the same rules apply to them as to the covered member. Close relatives are parents, siblings, and children who are not dependents, and the rules for them are more lenient.
 slide: aud/2.2/family
@@ -329,6 +332,7 @@ The point candidates miss is what this means for a recurring client. The period 
 **Example:** Honeycomb & Hollow LLP has audited Polar Inc. for years. After issuing its report on Polar's Year 1 statements in March, Year 2, the firm signs the Year 2 engagement letter in October. The engagement partner's wife buys Polar stock in June and sells it in September. The relationship never ended, so she held the stock during the period of the professional engagement, and the firm's independence is impaired.
 
 ```drawing
+id: FIG-AUD-00006
 # The AICPA's period does not stop between audits
 text: In Year 2, the firm issues its report on Year 1 in March and signs the Year 2 letter in October, and the partner's wife holds Polar stock from June to September, between the two. Polar is the firm's client all year, so under the AICPA's Code she held the stock during the period of the professional engagement.
 slide: aud/2.2/period
@@ -378,6 +382,7 @@ An accident is no excuse. The SEC found that in May 2000, KPMG put \$25 million 
 The 30 days need both halves: knowing about the shares and being able to sell them. Suppose the partner hears about the inheritance on March 12, but the estate cannot hand over the shares until April 1. The 30 days run from April 1, so May 1 is the last day, and a partner who can reasonably sell sooner must do so. If the shares were material to the partner, the partner would also have to stay off the engagement team until April 1.
 
 ```drawing
+id: FIG-AUD-00007
 # When do the AICPA's 30 days start?
 text: The partner hears about the shares on March 12 and can sell them from April 1. The 30 days start on April 1, when both are true, and end on May 1.
 slide: aud/2.2/inherit/2
@@ -502,15 +507,16 @@ Before performing the service, the firm should document in writing its understan
 **Example:** Kodiak Partners engages its audit firm to help with bookkeeping. Independence is maintained if Kodiak Partners' controller, who has the needed accounting knowledge, reviews and approves every proposed journal entry and accepts responsibility for the records. If the firm starts approving transactions on its own, it has taken over a management responsibility and independence is impaired.
 
 ```drawing
+id: FIG-AUD-00008
 # Under the AICPA's rule, Kodiak makes the decisions
 text: The audit firm proposes a journal entry, Kodiak's controller approves it, the firm posts it, and Kodiak accepts responsibility for the records. The approval and the responsibility have to stay with the client.
 slide: aud/2.3/books/2
-svg h=310
-<trail y="150" stops="180, 620, 1060, 1500" />
-<g><icon name="pencil" x="180" y="52" size="56" /><text x="180" y="228" text-anchor="middle">Propose the entry</text><text class="ax" x="180" y="280" text-anchor="middle">The firm</text></g>
-<g><icon name="stamp" x="620" y="52" size="56" class="green" /><text x="620" y="228" text-anchor="middle">Approve it</text><text x="620" y="280" text-anchor="middle" style="fill:var(--green-text)">Kodiak's controller</text></g>
-<g><icon name="notebook-text" x="1060" y="52" size="56" /><text x="1060" y="228" text-anchor="middle">Post it</text><text class="ax" x="1060" y="280" text-anchor="middle">The firm</text></g>
-<g><icon name="signature" x="1500" y="52" size="56" class="green" /><text x="1500" y="228" text-anchor="middle">Take responsibility</text><text x="1500" y="280" text-anchor="middle" style="fill:var(--green-text)">Kodiak</text></g>
+svg h=390
+<trail y="220" stops="180, 620, 1060, 1500" />
+<g><picture name="pen-change" x="180" y="160" width="160" height="160" /><text x="180" y="308" text-anchor="middle">Propose the entry</text><text class="ax" x="180" y="360" text-anchor="middle">The firm</text></g>
+<g><picture name="stamp" x="620" y="160" width="160" height="160" /><text x="620" y="308" text-anchor="middle">Approve it</text><text x="620" y="360" text-anchor="middle" style="fill:var(--green-text)">Kodiak's controller</text></g>
+<g><picture name="logbook" x="1060" y="160" width="160" height="160" /><text x="1060" y="308" text-anchor="middle">Post it</text><text class="ax" x="1060" y="360" text-anchor="middle">The firm</text></g>
+<g><picture name="signing" x="1500" y="160" width="160" height="160" /><text x="1500" y="308" text-anchor="middle">Take responsibility</text><text x="1500" y="360" text-anchor="middle" style="fill:var(--green-text)">Kodiak</text></g>
 [phone]
 list numbers
 - Propose the entry ;; The firm
@@ -592,19 +598,20 @@ For the books, the payroll, and other payments, an interpretation shows where he
 **Example:** Sun Bear Foods, a private company that makes jam, asks its auditor to run its payroll. Every two weeks, a manager at Sun Bear approves the time records. The firm computes the pay and prints the checks, and Sun Bear's controller reviews them and signs. The firm stays independent. If the controller went on vacation and the firm signed the checks instead, it would not, whatever the reason.
 
 ```drawing
+id: FIG-AUD-00009
 # Help with the payroll, step by step
 text: Four steps in order. A manager at Sun Bear approves the hours, the audit firm computes the pay, the firm prints the checks, and Sun Bear's controller reviews and signs them. The first and last steps are the client's, and the firm has the two in the middle.
 slide: aud/2.8/pay
-svg h=300
-<icon name="calendar-check" x="175" y="0" size="104" class="green" /><icon name="calculator" x="618" y="0" size="104" /><icon name="printer" x="1062" y="0" size="104" /><icon name="signature" x="1505" y="0" size="104" class="green" />
-<trail y="150" stops="a0 175, a1 618, a2 1062, a3 1505" />
-<text x="175" y="230" text-anchor="middle">Sun Bear approves<tspan x="175" dy="46">the hours</tspan></text><text x="618" y="230" text-anchor="middle">The firm computes<tspan x="618" dy="46">the pay</tspan></text><text x="1062" y="230" text-anchor="middle">The firm prints<tspan x="1062" dy="46">the checks</tspan></text><text x="1505" y="230" text-anchor="middle">Sun Bear reviews<tspan x="1505" dy="46">and signs</tspan></text>
+svg h=398
+<picture name="calendar" x="175" y="180" width="180" height="180" /><picture name="calculator-tape" x="618" y="180" width="180" height="180" /><picture name="pay-stubs" x="1062" y="180" width="180" height="180" /><picture name="check" x="1505" y="180" width="180" height="180" />
+<trail y="240" stops="a0 175, a1 618, a2 1062, a3 1505" />
+<text x="175" y="328" text-anchor="middle">Sun Bear approves<tspan x="175" dy="46">the hours</tspan></text><text x="618" y="328" text-anchor="middle">The firm computes<tspan x="618" dy="46">the pay</tspan></text><text x="1062" y="328" text-anchor="middle">The firm prints<tspan x="1062" dy="46">the checks</tspan></text><text x="1505" y="328" text-anchor="middle">Sun Bear reviews<tspan x="1505" dy="46">and signs</tspan></text>
 [phone]
 svg w=820 h=580
-<icon name="calendar-check" x="50" y="10" size="84" class="green" /><text x="140" y="44">Sun Bear approves<tspan x="140" dy="46">the hours</tspan></text><path class="gr" d="M0 126H820" />
-<icon name="calculator" x="50" y="160" size="84" /><text x="140" y="194">The firm computes<tspan x="140" dy="46">the pay</tspan></text><path class="gr" d="M0 276H820" />
-<icon name="printer" x="50" y="310" size="84" /><text x="140" y="344">The firm prints<tspan x="140" dy="46">the checks</tspan></text><path class="gr" d="M0 426H820" />
-<icon name="signature" x="50" y="460" size="84" class="green" /><text x="140" y="494">Sun Bear reviews<tspan x="140" dy="46">and signs</tspan></text>
+<picture name="calendar" x="64" y="108" width="112" height="112" /><text x="150" y="44">Sun Bear approves<tspan x="150" dy="46">the hours</tspan></text><path class="gr" d="M0 126H820" />
+<picture name="calculator-tape" x="64" y="258" width="112" height="112" /><text x="150" y="194">The firm computes<tspan x="150" dy="46">the pay</tspan></text><path class="gr" d="M0 276H820" />
+<picture name="pay-stubs" x="64" y="408" width="112" height="112" /><text x="150" y="344">The firm prints<tspan x="150" dy="46">the checks</tspan></text><path class="gr" d="M0 426H820" />
+<picture name="check" x="64" y="558" width="112" height="112" /><text x="150" y="494">Sun Bear reviews<tspan x="150" dy="46">and signs</tspan></text>
 ```
 
 A related interpretation covers **hosting services**, which means having custody or control of the client's data or systems. Independence is impaired if the firm is the only host of one of the client's systems, financial or not, if it keeps data or records that the client does not have itself, so that the client's own records are incomplete, or if it is the client's backup or disaster recovery provider. A firm that keeps Sun Bear's general ledger on its own server, with no copy at Sun Bear, is not independent. Keeping a copy of its own work, such as a payroll calculation, is not hosting, and neither is a portal for exchanging documents, if the client's access ends within a reasonable time after the engagement does.
@@ -656,20 +663,21 @@ For a system that produces information significant to the financial statements, 
 - **Running** it afterward, such as by operating the client's network, its help desk, or its security, impairs independence. A separate, one-time project, such as training the staff or assessing the network's security, does not.
 
 ```drawing
+id: FIG-AUD-00010
 # How far the auditor can go with a vendor's software
 text: Four steps in order. Installing a vendor's software and configuring it with the client's choices are allowed. Changing the vendor's code and running the system afterward impair independence.
 slide: aud/2.8/system
-svg h=390
-<icon name="download" x="175" y="0" size="104" class="green" /><icon name="sliders-horizontal" x="618" y="0" size="104" class="green" /><icon name="code-xml" x="1062" y="0" size="104" class="gray" /><icon name="monitor-cog" x="1505" y="0" size="104" class="gray" />
-<trail y="150" stops="a0 175, a1 618, a2 1062, a3 1505" />
-<text x="175" y="230" text-anchor="middle">Install<tspan x="175" dy="46">the software</tspan></text><text x="618" y="230" text-anchor="middle">Configure, with<tspan x="618" dy="46">the client's choices</tspan></text><text x="1062" y="230" text-anchor="middle">Change<tspan x="1062" dy="46">the vendor's code</tspan></text><text x="1505" y="230" text-anchor="middle">Run it<tspan x="1505" dy="46">afterward</tspan></text>
-<text x="175" y="366" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="618" y="366" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="1062" y="366" text-anchor="middle" font-weight="500">Impairs</text><text x="1505" y="366" text-anchor="middle" font-weight="500">Impairs</text>
+svg h=488
+<picture name="software-box" x="175" y="180" width="180" height="180" /><picture name="control-panel" x="618" y="180" width="180" height="180" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="1062" y="180" width="180" height="180" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="system-setup" x="1505" y="180" width="180" height="180" /></g>
+<trail y="240" stops="a0 175, a1 618, a2 1062, a3 1505" />
+<text x="175" y="328" text-anchor="middle">Install<tspan x="175" dy="46">the software</tspan></text><text x="618" y="328" text-anchor="middle">Configure, with<tspan x="618" dy="46">the client's choices</tspan></text><text x="1062" y="328" text-anchor="middle">Change<tspan x="1062" dy="46">the vendor's code</tspan></text><text x="1505" y="328" text-anchor="middle">Run it<tspan x="1505" dy="46">afterward</tspan></text>
+<text x="175" y="464" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="618" y="464" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="1062" y="464" text-anchor="middle" font-weight="500">Impairs</text><text x="1505" y="464" text-anchor="middle" font-weight="500">Impairs</text>
 [phone]
 svg w=820 h=580
-<icon name="download" x="50" y="10" size="84" class="green" /><text x="140" y="44">Install<tspan x="140" dy="46">the software</tspan></text><text x="820" y="44" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Allowed</text><path class="gr" d="M0 126H820" />
-<icon name="sliders-horizontal" x="50" y="160" size="84" class="green" /><text x="140" y="194">Configure, with<tspan x="140" dy="46">the client's choices</tspan></text><text x="820" y="194" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Allowed</text><path class="gr" d="M0 276H820" />
-<icon name="code-xml" x="50" y="310" size="84" class="gray" /><text x="140" y="344">Change<tspan x="140" dy="46">the vendor's code</tspan></text><text x="820" y="344" text-anchor="end" font-weight="500">Impairs</text><path class="gr" d="M0 426H820" />
-<icon name="monitor-cog" x="50" y="460" size="84" class="gray" /><text x="140" y="494">Run it<tspan x="140" dy="46">afterward</tspan></text><text x="820" y="494" text-anchor="end" font-weight="500">Impairs</text>
+<picture name="software-box" x="64" y="108" width="112" height="112" /><text x="150" y="44">Install<tspan x="150" dy="46">the software</tspan></text><text x="820" y="44" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Allowed</text><path class="gr" d="M0 126H820" />
+<picture name="control-panel" x="64" y="258" width="112" height="112" /><text x="150" y="194">Configure, with<tspan x="150" dy="46">the client's choices</tspan></text><text x="820" y="194" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Allowed</text><path class="gr" d="M0 276H820" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="64" y="408" width="112" height="112" /></g><text x="150" y="344">Change<tspan x="150" dy="46">the vendor's code</tspan></text><text x="820" y="344" text-anchor="end" font-weight="500">Impairs</text><path class="gr" d="M0 426H820" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="system-setup" x="64" y="558" width="112" height="112" /></g><text x="150" y="494">Run it<tspan x="150" dy="46">afterward</tspan></text><text x="820" y="494" text-anchor="end" font-weight="500">Impairs</text>
 ```
 
 The general requirements apply to each step that is allowed. For a system with no part in the financial statements or in internal control over financial reporting, such as one that schedules the delivery trucks, the firm may go further and even design and build it, if those requirements are met. Running any system for the client still impairs independence, and so does being its only host.
@@ -906,6 +914,7 @@ Fees can create self-interest threats, and several rules address them.
 **Example:** Panda Records' auditor plans to issue its report on the Year 1 financial statements on March 15, Year 2. Panda Records still owes \$85,000 for tax work the firm performed in January, Year 1, more than one year before the report date. The amount is significant to the firm, so unless Panda Records pays before the report is issued, or the firm applies other safeguards that bring the threat down to an acceptable level, independence is impaired. For a side-by-side comparison of unpaid fee timing under AICPA and SEC rules, see [Last Year's Bill](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#last-years-bill).
 
 ```drawing
+id: FIG-AUD-00011
 # Is Panda's unpaid bill too old for the AICPA?
 text: The report on Year 1 is dated March 15, Year 2, so the AICPA's one-year line falls on March 15, Year 1. The $85,000 of tax work was done in January, Year 1, before that line, so it is more than one year old.
 slide: aud/2.3/bill/2
@@ -1169,6 +1178,7 @@ Contingent fees can hide behind hourly wording. EY audited Cintas, a uniform ren
 </RealExample>
 
 ```drawing
+id: FIG-AUD-00012
 # When does the AICPA allow a contingent fee?
 text: Under the AICPA's Code, a contingent fee is never allowed if the firm audits or reviews the client, or does an examination of prospective financial information or a compilation for third parties with no independence disclosure. It is never allowed for a tax return or a refund claim either. For any other client and any other work, it is allowed.
 slide: aud/2.3/share/5

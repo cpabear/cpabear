@@ -15,6 +15,8 @@
     "check-questions": "node --no-warnings scripts/check-questions.mjs",
     "check-drawings": "jiti scripts/check-drawings.ts",
     "write-question-ids": "node --no-warnings scripts/write-question-ids.mjs",
+    "write-figure-ids": "node --no-warnings scripts/write-figure-ids.mjs",
+    "write-bear-ids": "node --no-warnings scripts/write-bear-ids.mjs",
     "write-ask-ai-answers": "jiti scripts/write-ask-ai-answers.ts",
     "keep-ask-ai-answers": "jiti scripts/keep-ask-ai-answers.ts",
     "test": "vitest run",

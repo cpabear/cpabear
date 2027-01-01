@@ -100,6 +100,7 @@ $$
 Here 3.79079 is the present value factor for a five-year ordinary annuity at 10%. The positive NPV means the savings repay the investment and the 10% return Bear Co. requires on it, with \$110,773 to spare. Related measures say the same thing in other units: the **benefit-cost ratio** (the profitability index) is \$710,773 ÷ \$600,000 = 1.18, the internal rate of return is about 17%, and the payback period is \$600,000 ÷ \$187,500 = 3.2 years.
 
 ```drawing
+id: FIG-BAR-00047
 # In today's dollars, the savings beat the cost by $110,773
 text: Two bars on one scale. Added up, five years of savings come to $937,500, which is $337,500 more than the $600,000 cost. Discounted at 10%, they are worth $710,773, which is still $110,773 more than the cost.
 stack max=937500 Five years of savings, added up: $937,500
@@ -310,6 +311,7 @@ A breakeven point is only as good as the mix behind it. Suppose a recession push
 So when a company sells as many units as planned and still misses its profit target, look at the mix. Variance analysis measures the same effect after the fact as the [sales mix variance](../business-analysis-historical/mix-yield-and-sales-variances.md#sales-variances-price-volume-mix-and-quantity).
 
 ```drawing
+id: FIG-BAR-00048
 # The cheaper mix costs either plant $50,000
 text: Bear Co.'s operating income at 10,000 coolers with two mixes. When the mix moves from 60% Standard and 40% Premium to 70% and 30%, the current plant's operating income falls from $240,000 to $190,000, and the automated plant's from $330,000 to $280,000.
 columns h=360 $
@@ -442,6 +444,7 @@ DOL is a multiplier. With a DOL of 2.73, a 10% drop in volume cuts the automated
 DOL is not a constant. It climbs steeply as sales approach breakeven: at 7,000 coolers, the current plant's DOL is 7.0 and the automated plant's is 10.5. [Capital Structure](./capital-structure.md#operating-and-financial-leverage) pairs operating leverage with financial leverage.
 
 ```drawing
+id: FIG-BAR-00049
 # Leverage climbs steeply as sales near breakeven
 text: A line chart of the degree of operating leverage from 7,000 to 12,000 coolers. At the budget of 10,000 coolers, it is 2.50 for the current plant and 2.73 for the automated plant. At 7,000 coolers, close to breakeven, it is 7.0 for the current plant and 10.5 for the automated plant.
 chart h=480 x=7..12 y=0..12:3 xt="7 7, 8 8, 9 9, 10 10, 11 11, 12 12"
@@ -519,6 +522,7 @@ $$
 Each cooler above 7,000 adds \$30 more to the automated plant's income than to the current plant's, and each cooler below takes \$30 away. The indifference point compares operating income, which charges the investment as depreciation and ignores the time value of money, so it is not the volume at which automating stops paying. The sensitivity analysis in [Sensitivity, Scenarios, and Predictive Analytics](./sensitivity-scenarios-and-predictive-analytics.md#where-the-decision-flips) finds that volume, and it is higher.
 
 ```drawing
+id: FIG-BAR-00050
 # Above 7,000 coolers, the automated plant earns more
 text: Two profit lines from 5,000 to 12,000 coolers. They cross at 7,000 coolers, where both plants earn $60,000. Below that the current plant earns more. Above it the automated plant does: at the budget of 10,000 coolers, it earns $330,000 against $240,000.
 chart h=520 x=5..12 y=-200000..600000:200000 $ xt="5 5, 6 6, 7 7, 8 8, 9 9, 10 10, 11 11, 12 12"
@@ -656,6 +660,7 @@ $$
 Cash breakeven measures liquidity, not profitability. A plant that only breaks even in cash is not earning back the \$600,000 Bear spent on the line, so cash breakeven is a floor for surviving a bad year, not a target.
 
 ```drawing
+id: FIG-BAR-00051
 # From 5,000 to 6,333 coolers, only the books show a loss
 text: Three stretches of the automated plant's volume. Below 5,000 coolers, it does not cover the $450,000 of fixed costs that it pays in cash. From 5,000 to 6,333, it brings in more cash than it pays out but reports an operating loss, because of $120,000 of depreciation. Above 6,333, it covers all $570,000 of fixed costs and reports a profit.
 svg h=236

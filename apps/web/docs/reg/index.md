@@ -41,6 +41,7 @@ The REG material in this book follows the **2027 CPA Exam Blueprints**, which ta
 Take the middle of each range, and the three tax areas come to about two thirds of the exam. Individuals and entities alone are more than half:
 
 ```drawing
+id: FIG-REG-00001
 # Where the points are
 text: A bar of the exam by the middle of each area's range. Area I, ethics and tax procedures, is 15%. Area II, business law, is 20%. Area III, property, is 10%. Area IV, individuals, is 27%. Area V, entities, is 28%.
 slide: reg/0.1/areas/3
@@ -137,16 +138,17 @@ Individual taxation follows Form 1040 from gross income to the final tax:
 Before you compute anything, find an item's place on this path. The same \$1,000 is worth more as a credit, which comes off the tax, than as a deduction, which comes off the income that is taxed.
 
 ```drawing
+id: FIG-REG-00002
 # The path through Form 1040
 text: Five stops in order. Income comes first. Adjustments take it down to adjusted gross income, or AGI. Deductions take that down to taxable income. The tax is computed on taxable income, and credits come off the tax.
 slide: reg/0.1/asks/3
-svg h=400
-<trail y="258" stops="g 150, a 470, d 790, x 1110, c 1430" />
-<g><picture name="cash" x="150" y="210" width="200" height="180" /><text x="150" y="340" text-anchor="middle">Income</text></g>
-<g><picture name="piggybank" x="470" y="210" width="200" height="180" /><text x="470" y="340" text-anchor="middle">Adjustments</text><text class="ax" x="470" y="390" text-anchor="middle">Down to AGI</text></g>
-<g><picture name="receipts" x="790" y="210" width="200" height="180" /><text x="790" y="340" text-anchor="middle">Deductions</text><text class="ax" x="790" y="390" text-anchor="middle">To taxable income</text></g>
-<g><picture name="tax-return" x="1110" y="210" width="200" height="180" /><text x="1110" y="340" text-anchor="middle">The tax</text></g>
-<g><picture name="coins" x="1430" y="210" width="200" height="180" /><text x="1430" y="340" text-anchor="middle">Credits</text><text class="ax" x="1430" y="390" text-anchor="middle">Off the tax</text></g>
+svg h=418
+<trail y="270" stops="g 150, a 470, d 790, x 1110, c 1430" />
+<g><picture name="cash" x="150" y="210" width="200" height="180" /><text x="150" y="358" text-anchor="middle">Income</text></g>
+<g><picture name="piggybank" x="470" y="210" width="200" height="180" /><text x="470" y="358" text-anchor="middle">Adjustments</text><text class="ax" x="470" y="408" text-anchor="middle">Down to AGI</text></g>
+<g><picture name="receipts" x="790" y="210" width="200" height="180" /><text x="790" y="358" text-anchor="middle">Deductions</text><text class="ax" x="790" y="408" text-anchor="middle">To taxable income</text></g>
+<g><picture name="tax-return" x="1110" y="210" width="200" height="180" /><text x="1110" y="358" text-anchor="middle">The tax</text></g>
+<g><picture name="coins" x="1430" y="210" width="200" height="180" /><text x="1430" y="358" text-anchor="middle">Credits</text><text class="ax" x="1430" y="408" text-anchor="middle">Off the tax</text></g>
 [phone]
 svg h=770
 <g><picture name="cash" x="75" y="140" width="150" height="130" /><text x="190" y="86">Income</text></g>

@@ -30,6 +30,7 @@ Governmental funds account for activities financed mainly by taxes, grants, and 
 The general fund is always reported as a **major fund** and is the only fund every government must have. Permanent funds are easy to confuse with private-purpose trust funds. The difference is whose resources they are: a permanent fund holds the **government's own** resources, whose earnings support its programs or its residents (for example, an endowment for a city cemetery, or a donor's gift whose earnings pay scholarships for local students), while a private-purpose trust fund holds resources **in trust for others**, such as escheat property held for its owners. Under GASB 84, a gift the government receives is never a fiduciary activity, whoever its earnings benefit.
 
 ```drawing
+id: FIG-BAR-00178
 # Five kinds of funds, each with its own money
 text: The five governmental fund types and what each is for. The general fund holds everything that is not in another fund. Special revenue funds hold money that is tied to one purpose. Debt service funds pay principal and interest. Capital projects funds pay for buildings and other big assets. Permanent funds may spend only their earnings.
 svg h=410
@@ -635,6 +636,7 @@ Fund balances, ending | $5,630,000 | $1,500,000 | $2,700,000 | $660,000 | $10,49
 The ending fund balances tie to the balance sheet. Transfers in and out offset to zero in the total column, and the \$3,000,000 of bond proceeds is an other financing source, never revenue.
 
 ```drawing
+id: FIG-BAR-00179
 # Borrowing, not revenue, raised the fund balances
 text: A running total of Bear City's governmental fund balances. They begin at $7,760,000. Revenues add $20,960,000, and expenditures take off a little more, $21,230,000. Bond proceeds, an other financing source, add $3,000,000. The balances end at $10,490,000.
 bridge h=420 lines=2 $
@@ -854,6 +856,7 @@ Each **major** fund gets its own column; all other governmental funds are combin
 - management believes it is particularly important to users and chooses to report it as major.
 
 ```mermaid
+%% FIG-BAR-00180
 flowchart TD
     A{"General fund?"} -->|Yes| B["Major fund"]
     A -->|No| C{"Any element at least 10%<br/>of the total for all<br/>governmental funds?"}
@@ -866,6 +869,7 @@ flowchart TD
 Nonmajor funds appear in a **single aggregated column**, usually labeled "Other Governmental Funds" or "Nonmajor Governmental Funds." Detail for each nonmajor fund is presented in **combining statements**, which are supplementary information, not part of the basic financial statements.
 
 ```drawing
+id: FIG-BAR-00181
 # Three of Bear City's funds clear the 10% line
 text: The assets of Bear City's governmental funds against 10% of their $13,100,000 total, or $1,310,000. The general fund has $6,850,000, the capital projects fund $3,500,000, and the debt service fund $1,600,000. The nonmajor funds together have $1,150,000.
 svg h=420
@@ -968,6 +972,7 @@ Net position of governmental activities | $23,550,000
 ```
 
 ```drawing
+id: FIG-BAR-00182
 # The funds leave out both the buildings and the debt
 text: A running total from Bear City's fund balances to the net position of its governmental activities. Fund balances are $10,490,000. Capital assets, after depreciation, add $46,000,000. Bonds, pensions, compensated absences, and accrued interest take off $35,150,000. Everything else adds $2,210,000. Net position is $23,550,000.
 bridge h=420 lines=2 $

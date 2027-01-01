@@ -29,28 +29,29 @@ When a firm has no working system, the damage is not one bad audit. In May 2024,
 The system has eight components. Two are **processes** that run through everything else: the firm's risk assessment process and its monitoring and remediation process. The other six cover the areas in which the firm sets quality objectives.
 
 ```drawing
-# In the AICPA quality management system, two processes run through the other six components
+id: FIG-AUD-00058
+# Two processes run through the other six AICPA components
 text: Two of the system's eight components are processes that run the whole length of the system: risk assessment, and monitoring and remediation. Between them are the other six: governance and leadership, ethical requirements, accepting and keeping clients, engagement performance, resources, and information and communication.
 slide: aud/3.8/parts
-svg h=450
-<text x="0" y="40" font-weight="500">The risk assessment process</text><path d="M4 72H1676" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" />
-<g><icon name="crown" x="140" y="126" size="56" /><text x="140" y="230" text-anchor="middle">Governance<tspan x="140" dy="46">and leadership</tspan></text></g>
-<g><icon name="scale" x="420" y="126" size="56" /><text x="420" y="230" text-anchor="middle">Ethical<tspan x="420" dy="46">requirements</tspan></text></g>
-<g><icon name="handshake" x="700" y="126" size="56" /><text x="700" y="230" text-anchor="middle">Accepting and<tspan x="700" dy="46">keeping clients</tspan></text></g>
-<g><icon name="clipboard-check" x="980" y="126" size="56" /><text x="980" y="230" text-anchor="middle">Engagement<tspan x="980" dy="46">performance</tspan></text></g>
-<g><icon name="users" x="1260" y="126" size="56" /><text x="1260" y="230" text-anchor="middle">Resources</text></g>
-<g><icon name="megaphone" x="1540" y="126" size="56" /><text x="1540" y="230" text-anchor="middle">Information and<tspan x="1540" dy="46">communication</tspan></text></g>
-<path d="M4 350H1676" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" /><text x="0" y="416" font-weight="500">The monitoring and remediation process</text>
+svg h=560
+<arrow x="0" y="0" width="1680" height="88" class="gray" text="The risk assessment process" />
+<picture name="crown" x="140" y="304" width="200" height="176" /><text x="140" y="356" text-anchor="middle">Governance<tspan x="140" dy="46">and leadership</tspan></text>
+<picture name="law-scale" x="420" y="304" width="200" height="176" /><text x="420" y="356" text-anchor="middle">Ethical<tspan x="420" dy="46">requirements</tspan></text>
+<picture name="handshake" x="700" y="304" width="200" height="176" /><text x="700" y="356" text-anchor="middle">Accepting and<tspan x="700" dy="46">keeping clients</tspan></text>
+<picture name="checklist" x="980" y="304" width="200" height="176" /><text x="980" y="356" text-anchor="middle">Engagement<tspan x="980" dy="46">performance</tspan></text>
+<picture name="laptops" x="1260" y="304" width="200" height="176" /><text x="1260" y="356" text-anchor="middle">Resources</text>
+<picture name="megaphone" x="1540" y="304" width="200" height="176" /><text x="1540" y="356" text-anchor="middle">Information and<tspan x="1540" dy="46">communication</tspan></text>
+<arrow x="0" y="462" width="1680" height="88" class="gray" way="back" text="The monitoring and remediation process" />
 [phone]
-svg w=820 h=890
-<text x="0" y="40" font-weight="500">The risk assessment process</text><path d="M4 72H816" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" />
-<g><icon name="crown" x="205" y="126" size="56" /><text x="205" y="230" text-anchor="middle">Governance<tspan x="205" dy="46">and leadership</tspan></text></g>
-<g><icon name="scale" x="615" y="126" size="56" /><text x="615" y="230" text-anchor="middle">Ethical<tspan x="615" dy="46">requirements</tspan></text></g>
-<g><icon name="handshake" x="205" y="356" size="56" /><text x="205" y="460" text-anchor="middle">Accepting and<tspan x="205" dy="46">keeping clients</tspan></text></g>
-<g><icon name="clipboard-check" x="615" y="356" size="56" /><text x="615" y="460" text-anchor="middle">Engagement<tspan x="615" dy="46">performance</tspan></text></g>
-<g><icon name="users" x="205" y="586" size="56" /><text x="205" y="690" text-anchor="middle">Resources</text></g>
-<g><icon name="megaphone" x="615" y="586" size="56" /><text x="615" y="690" text-anchor="middle">Information and<tspan x="615" dy="46">communication</tspan></text></g>
-<path d="M4 790H816" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" /><text x="0" y="856" font-weight="500">The monitoring and remediation process</text>
+svg w=820 h=1110
+<arrow x="0" y="0" width="820" height="88" class="gray" text="The risk assessment process" />
+<picture name="crown" x="205" y="268" width="180" height="140" /><text x="205" y="320" text-anchor="middle">Governance<tspan x="205" dy="46">and leadership</tspan></text>
+<picture name="law-scale" x="615" y="268" width="180" height="140" /><text x="615" y="320" text-anchor="middle">Ethical<tspan x="615" dy="46">requirements</tspan></text>
+<picture name="handshake" x="205" y="542" width="180" height="140" /><text x="205" y="594" text-anchor="middle">Accepting and<tspan x="205" dy="46">keeping clients</tspan></text>
+<picture name="checklist" x="615" y="542" width="180" height="140" /><text x="615" y="594" text-anchor="middle">Engagement<tspan x="615" dy="46">performance</tspan></text>
+<picture name="laptops" x="205" y="816" width="180" height="140" /><text x="205" y="868" text-anchor="middle">Resources</text>
+<picture name="megaphone" x="615" y="816" width="180" height="140" /><text x="615" y="868" text-anchor="middle">Information and<tspan x="615" dy="46">communication</tspan></text>
+<arrow x="0" y="1010" width="820" height="88" class="gray" way="back" text="The monitoring and remediation process" />
 ```
 
 | Component | What it covers |
@@ -102,13 +103,14 @@ Responsibility is assigned to people. The firm's managing partner (or equivalent
 Behind that risk is a quality objective: the people assigned to each engagement have the competence to perform it well.
 
 ```drawing
-# From an objective to a response under AICPA quality management standards
+id: FIG-AUD-00059
+# From an objective to a response, under AICPA standards
 text: The objective is that every team has the competence its engagement needs. The risk is that teams on clients with complex Level 3 fair values may lack valuation expertise. The response is to put a member with valuation training on each such team and to consult the firm's specialists.
 slide: aud/3.8/risk
-cards
-- :target: Quality objective ;; Every team has the skills its engagement needs
-- :triangle-alert: Quality risk ;; Teams on Level 3 fair values may lack valuation expertise
-- :shield-check: Response ;; A trained member on each team, and specialists to consult
+cards h=220
+- ![target] Quality objective ;; Every team has the skills its engagement needs
+- ![clear] Quality risk ;; Teams on Level 3 fair values may lack valuation expertise
+- ![shield] Response ;; A trained member on each team, and specialists to consult
 ```
 
 <MultipleChoice id="MCQ-AUD-00155">
@@ -158,6 +160,7 @@ An **engagement quality review** is an objective evaluation of the significant j
 Under AICPA quality management standards, a firm's policies must require an engagement quality review when law or regulation requires one, and for any other engagement for which the firm decides a review is an appropriate response to its quality risks. Common triggers include significant public interest (for example, an entity with many outside lenders or investors), unusual circumstances or new industries, significant going concern doubt, and complex estimates. Under PCAOB standards, every **audit of an issuer**, and every review of an issuer's interim financial information, requires an engagement quality review.
 
 ```drawing
+id: FIG-AUD-00060
 # When does an engagement need a quality review?
 text: The audit of an issuer, or a review of its interim financial information, always needs one under PCAOB standards. Any other engagement needs one under AICPA standards if law or regulation requires it, or if the firm's own policies call for it. Otherwise none is required.
 slide: aud/3.8/which/2
@@ -194,6 +197,7 @@ The reviewer must have the competence, capability, time, and authority to perfor
 Suppose that a partner led the audits of Grizzly Industries, an issuer, for Years 1 and 2. For the Year 3 audit, the two audits before it are Years 1 and 2, and for the Year 4 audit, they are Years 2 and 3. The partner led at least one of each pair, so the partner can review neither. The two audits before Year 5 are Years 3 and 4, so the partner may review that one.
 
 ```drawing
+id: FIG-AUD-00061
 # The PCAOB's two years before a former lead can review
 text: Five audit years of an issuer. The partner leads the audits of Years 1 and 2, sits out Years 3 and 4 under PCAOB standards, and can be the quality reviewer from Year 5. For a nonissuer, AICPA standards set no number of years.
 slide: aud/3.8/can/2
@@ -551,6 +555,7 @@ Monitoring and remediation feed the evaluation that AICPA quality management sta
 The three conclusions mirror the auditor's unmodified, qualified, and adverse opinions. A deficiency is pervasive when, for example, it affects several components of the system, several offices, or a substantial share of a type of engagement, or when the part of the firm it affects is fundamental to the firm as a whole. A severe deficiency that has been remediated, with its effects corrected by the time of the evaluation, need not stand in the way of the first conclusion. After either of the other two, the firm must take prompt and appropriate action and communicate the conclusion to engagement teams and others whose responsibilities it affects, and to outside parties as its policies require.
 
 ```drawing
+id: FIG-AUD-00062
 # The three conclusions of the annual evaluation
 text: If no severe deficiency is still open, the system provides reasonable assurance, like an unmodified opinion. If one is open but is not pervasive, the system provides it except for that matter, like a qualified opinion. If it is severe and pervasive, the system does not provide it, like an adverse opinion.
 slide: aud/3.8/yearly/2

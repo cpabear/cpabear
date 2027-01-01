@@ -104,6 +104,7 @@ Message 4 points to an error without naming it, and one error raised no message 
 | **Line 15, ending stock basis** | **\$0** |
 
 ```drawing
+id: FIG-TCP-00083
 # With distributions first, none of the $55,000 is taxed
 text: Dana's distributions in the draft and in the corrected schedule, on one scale. The draft takes losses first, which leaves only $13,000 of basis for the $37,000 that it enters, so $24,000 is taxed as gain. The corrected schedule takes distributions first, and basis of $63,000 covers all $55,000.
 stack max=55000 The draft, with losses first: $37,000
@@ -136,15 +137,16 @@ In Part II, debt basis starts at \$30,000 (line 21), no net increase restores it
 The draft overstated Dana's deductions by \$45,000 and her capital gains by \$9,000 (\$42,000 against \$33,000). The \$31,500 ordinary loss still has to clear the at-risk and passive limits; Dana's stock and loan were funded with her own money and she works in the business full time, so it does. Two carryforwards go to 2027: \$45,000 of suspended losses and a note with zero basis. Until a net increase restores that basis, **every dollar Sun Bear repays on the note is capital gain**, which is worth a note in the file.
 
 ```drawing
+id: FIG-TCP-00084
 # Basis lets through $35,000 of Dana's $80,000
 text: Dana's $80,000 of losses and deductions as 16 coins of $5,000 each. Seven coins, or $35,000, are allowed, one by her stock basis and six by her debt basis. The other nine, or $45,000, wait for a later year.
 svg h=250
-<many name="circle-dollar-sign" count="16" across="16" x="0" y="0" size="84" step="106" green="7" />
+<many picture="coin" count="16" across="16" x="0" y="0" size="92" step="106" green="7" />
 <text x="0" y="146" font-weight="500">$35,000 is allowed</text><text class="ax" x="0" y="192">$5,000 of it by stock basis</text><text class="ax" x="0" y="238">and $30,000 by debt basis</text>
 <text x="742" y="146" font-weight="500">$45,000 waits</text><text class="ax" x="742" y="192">Carried forward to 2027</text>
 [phone]
 svg h=440 w=760
-<many name="circle-dollar-sign" count="16" across="8" x="0" y="0" size="76" step="97" green="7" />
+<many picture="coin" count="16" across="8" x="0" y="0" size="86" step="97" green="7" />
 <text x="0" y="238" font-weight="500">$35,000 is allowed</text><text class="ax" x="0" y="280">$5,000 of it by stock basis</text><text class="ax" x="0" y="322">and $30,000 by debt basis</text>
 <text x="0" y="386" font-weight="500">$45,000 waits</text><text class="ax" x="0" y="428">Carried forward to 2027</text>
 ```
@@ -326,6 +328,7 @@ The preparer made no entry for the refinancing because Grizzly's total debt did 
 Jamie reports a \$10,000 gain in the same year that he cannot deduct a \$24,000 loss. That is the order working as designed: distributions claim basis before losses do, so when basis runs short, the excess distribution is taxed and the loss waits. The \$12,000 of basis the stock did not take is not necessarily lost; if Grizzly has a §754 election in effect, it increases the basis of its remaining property under §734(b).
 
 ```drawing
+id: FIG-TCP-00085
 # Jamie's distributions go $10,000 past his basis
 text: Jamie's outside basis in Grizzly for 2026. It starts at $44,000, and the land and tax-exempt interest add $31,000. The $35,000 of cash and the $50,000 of deemed cash from the lower share of debt then take it $10,000 below zero. That $10,000 is taxed as gain, and his basis ends at zero.
 bridge h=400 $ min=-10000
@@ -488,6 +491,7 @@ The \$44,000 is added back on Riley's return through Form 461 and becomes part o
 The five amounts add back to the \$430,000 of K-1 losses. The draft overstated Riley's deductions by \$99,000: \$40,000 from the guarantee, \$15,000 from netting against portfolio income, and the \$44,000 excess business loss. Its adjusted gross income was a loss of \$40,000; the corrected figure is \$59,000 (\$180,000 + \$15,000 + \$120,000 + \$25,000 - \$281,000).
 
 ```drawing
+id: FIG-TCP-00086
 # Four limits hold back $149,000 of Riley's losses
 text: Riley's $430,000 of losses as they pass the four limits. Basis stops $50,000, the at-risk limit $20,000, the passive activity limit $35,000, and the excess business loss limit $44,000. He deducts the other $281,000 in 2026.
 bridge h=400 $
@@ -568,6 +572,7 @@ An excess business loss is added back on Form 461 and becomes a net operating lo
 - **Carry each suspended amount under its own limit.**
 
 ```drawing
+id: FIG-TCP-00087
 # Each file held an error that no message flagged
 text: One error in each exercise that the software did not flag. The mortgage on Dana's land was $15,000 above her basis, which is taxed as gain. Jamie received $10,000 more cash and deemed cash than his basis, which is also gain. And Riley's carryforwards were added together, although each comes back under its own rule.
 cards h=220

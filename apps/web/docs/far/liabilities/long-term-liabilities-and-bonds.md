@@ -38,6 +38,7 @@ In the 10%, three-year example below, if the three \$100,000 payments arrived at
 Each payment is divided by $1 + r$ once for every period it is away, so the later it comes, the less it is worth today. At 10%, \$100,000 due in one year is worth \$90,909 today, \$100,000 due in two years is worth \$82,645, and \$100,000 due in three years is worth \$75,131. A company that promises all three payments records a liability for their total, \$248,685, not for \$300,000:
 
 ```drawing
+id: FIG-FAR-00169
 # Each payment is brought back to today
 text: A line from today to Year 3, with a payment of $100,000 at the end of each year. At 10%, the first is divided by 1.10 once and is worth $90,909 today, the second twice and is worth $82,645, and the third three times and is worth $75,131. The total is $248,685.
 slide: far/8.1/back
@@ -102,6 +103,7 @@ Dr. Interest expense[x]         4,132
 Year 2's expense is the rest of the discount, \$4,546, which is about 10% of the \$45,454 that Polar then owes. No cash leaves in either year. The interest builds up in the debt instead, and the debt reaches the \$50,000 face amount on the day it is due:
 
 ```drawing
+id: FIG-FAR-00170
 # The interest builds up inside the debt
 text: What Polar owes, net of the discount. It starts at $41,322, grows by $4,132 of interest in Year 1 and by $4,546 in Year 2, and is $50,000 when the note is due.
 slide: far/8.2/grow
@@ -172,6 +174,7 @@ Dr. Notes payable[l] 100,000
 At December 31, Year 1, Panda reports the \$231,000 balance in two parts: \$110,000, the principal in the Year 2 installment, as a current liability, and \$121,000 as a noncurrent liability.
 
 ```drawing
+id: FIG-FAR-00171
 # Three equal payments of $133,100, and what is in each
 text: Of the $133,100 payment in Year 1, $33,100 is interest and $100,000 is principal. Year 2 has $23,100 of interest and $110,000 of principal, which is the current liability at the end of Year 1. Year 3 has $12,100 of interest and $121,000 of principal, which is noncurrent at the end of Year 1.
 slide: far/8.2/equal/3
@@ -342,6 +345,7 @@ The bonds' **carrying value** is face value minus any unamortized discount, or p
 Grizzly's bonds start at \$461,391. If the market rate had been 6% instead of 10%, the same bonds would have sold for \$542,651, at a premium. Either way, they end at the \$500,000 that Grizzly has to pay back:
 
 ```drawing
+id: FIG-FAR-00172
 # With a discount or a premium, it ends at face value
 text: The carrying value of Grizzly's bonds over their ten half-years. With a discount, it rises from $461,391 to $500,000. With a premium, it falls from $542,651 to $500,000.
 slide: far/8.3/premium/4
@@ -419,6 +423,7 @@ $$
 Each of the bond's two rates goes with an amount of its own. For Grizzly's first half-year:
 
 ```drawing
+id: FIG-FAR-00173
 # Two rates, and two jobs
 text: The stated rate, 4% for a half-year, goes with the $500,000 face value and gives the $20,000 of cash interest. The market rate, 5% for a half-year, goes with the $461,391 carrying value and gives the $23,070 of interest expense.
 slide: far/8.4/rates/2
@@ -600,6 +605,7 @@ Dr. Interest expense[x]         4,000
 The buyers held the bonds for four of the six months, so \$4,000 is what they keep, and the other \$2,000 is their own money coming back:
 
 ```drawing
+id: FIG-FAR-00174
 # Two months came before the sale
 text: The bonds are sold on March 1, two months after the last interest date, and the buyers pay $2,000 for those two months. The $4,000 for March through June is Kodiak's interest expense. On July 1, Kodiak pays all $6,000.
 slide: far/8.5/dates/2
@@ -715,6 +721,7 @@ Three related classification rules are frequently tested alongside those two exc
 A waiver of a few weeks is not enough. In March 2025, the auditor's report on iRobot, which makes the Roomba, raised doubt about its ability to continue as a going concern, and that broke a covenant of its term loan. The lenders waived the breach, but only until May 6, 2025. In its next balance sheet, at March 29, 2025, iRobot [moved the whole loan to current liabilities](https://www.sec.gov/Archives/edgar/data/1159167/000115916725000051/irbt-20250329.htm), and the total of its current liabilities went from about \$218 million three months earlier to about \$428 million:
 
 ```drawing
+id: FIG-FAR-00175
 # When does the waiver end?
 text: A timeline from iRobot's balance sheet date, March 29, 2025. A waiver that ends within a year, by March 29, 2026, leaves the loan current, and iRobot's ended on May 6, 2025. Only a waiver that ends later would keep the loan noncurrent.
 slide: far/8.7/waive/2
@@ -769,6 +776,7 @@ Compliance is measured with the definitions in the agreement. Earnings before in
 Borrowers and lenders often renegotiate debt: a lower rate, a longer maturity, a smaller principal. The accounting depends on two questions, asked in order. First, is the change a **troubled debt restructuring**? If not, is it a **modification** or an **extinguishment**?
 
 ```drawing
+id: FIG-FAR-00176
 # Two questions, in this order
 text: If the debtor is in financial difficulty and the lender granted a concession, the change is a troubled debt restructuring. If not, it is an extinguishment when the present value of the payments changes by 10% or more, and a modification when it changes by less.
 slide: far/8.6/order/2
@@ -867,6 +875,7 @@ Dr. Interest payable[l]        50,000
 The test adds up every payment still to come, the interest included, and discounts none of them:
 
 ```drawing
+id: FIG-FAR-00177
 # What Sloth will never pay is its gain
 text: A bar of the $550,000 on Sloth's books. It will still pay $400,000 of principal and $40,000 of interest. The other $110,000 will never be paid and is the gain.
 slide: far/8.6/forgive/3

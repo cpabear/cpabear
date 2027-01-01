@@ -31,6 +31,7 @@ The **responsible party** is the party responsible for the subject matter, usual
 **Example:** Bear Co. engages a CPA to examine its cybersecurity risk management program. The subject matter is management's description of the program and the effectiveness of its controls. The criteria are the description criteria and trust services criteria the AICPA publishes for cybersecurity examinations. Because those criteria are suitable and publicly available, the engagement can proceed.
 
 ```drawing
+id: FIG-AUD-00407
 # The three parts of Bear's cybersecurity examination
 text: Three parts. The subject matter is Bear's program, its description and its controls. The criteria are the AICPA's published criteria. The responsible party is Bear's management.
 slide: aud/15.5/parts
@@ -87,6 +88,7 @@ Suitable criteria are relevant, objective, measurable, and complete. These crite
 The assurance ladder mirrors the one for financial statements: an examination is like an audit, a review is like a review of financial statements, and an AUP engagement gives only findings.
 
 ```drawing
+id: FIG-AUD-00408
 # The same ladder, for statements and for almost anything else
 text: A ladder with three levels of assurance: none, limited, and reasonable. On a nonissuer's financial statements, a preparation and a compilation give none and a review gives limited assurance, all under the SSARSs, and an audit gives reasonable assurance under the SASs. (An issuer's audit follows PCAOB standards.) On other subject matter, under the SSAEs, agreed-upon procedures give none, a review gives limited assurance, and an examination gives reasonable assurance. The SSAEs allow no review of prospective information, internal control, or compliance.
 slide: aud/15.6/hook/2
@@ -257,6 +259,7 @@ In an **agreed-upon procedures (AUP) engagement** under the SSAEs, the practitio
 Under the current AICPA attestation standards, AUP engagements are flexible. The practitioner may help develop the procedures, and procedures may be added or changed during the engagement, as long as the engaging party acknowledges that they are appropriate before the report is issued. The responsible party no longer has to provide a written assertion. Independence is still required, but the AICPA Code applies a modified version of the independence rules: the practitioner needs to be independent only of the responsible party (the borrower, say, and not the lender that engages the CPA to perform procedures on the borrower's records).
 
 ```drawing
+id: FIG-AUD-00409
 # Three parties, when a lender hires the CPA
 text: Three parties in an agreed-upon procedures engagement. The lender is the engaging party and agrees to the procedures. The borrower is the responsible party, and the CPA has to be independent of it. The CPA performs the procedures and reports the findings.
 slide: aud/15.6/who/2
@@ -327,6 +330,7 @@ Because users draw their own conclusions in an AUP engagement, the practitioner 
 **Example:** Kodiak Bank engages a CPA to compare 30 of Panda Industries' customer balances with the related invoices and agrees that differences under \$100 need not be reported. The CPA finds five differences: \$40, \$60, \$95, \$180, and \$2,300. The report describes the \$100 limit and lists the two differences above it, \$180 and \$2,300. Without the agreed limit, the report would list all five, including the \$195 of small differences.
 
 ```drawing
+id: FIG-AUD-00410
 # Kodiak Bank's $100 limit leaves out three differences
 text: The five differences, sorted by the agreed limit of $100. Under it are $40, $60, and $95, which the report leaves out. Over it are $180 and $2,300, which the report lists, and it describes the limit, too.
 slide: aud/15.6/limit/2
@@ -380,6 +384,7 @@ A practitioner may **examine**, **compile**, or perform **agreed-upon procedures
 Suppose Grizzly's revenue is \$10 million this year. At 8% a year, the forecast reaches about \$12.6 million in the third year. If Grizzly also showed revenue of \$16 million by then, supposing that it started selling abroad, that second set would be a projection, because it rests on a "what if" and not on what Grizzly expects:
 
 ```drawing
+id: FIG-AUD-00411
 # Grizzly's forecast, and a "what if"
 text: Two lines of Grizzly's revenue from $10 million this year. The forecast, what Grizzly expects, grows 8% a year to about $12.6 million in Year 3. The projection, if it starts selling abroad, reaches $16 million in Year 3.
 slide: aud/15.5/ahead
@@ -466,6 +471,7 @@ A compilation of prospective financial information is an SSARS engagement. Users
 **Example:** Cub Entertainment acquires a smaller media company and prepares pro forma statements showing combined operations as if the acquisition had occurred at the beginning of the year. Because Cub's historical statements were reviewed, not audited, the CPA can review the pro forma information but cannot examine it.
 
 ```drawing
+id: FIG-AUD-00412
 # The weakest historical statements set the limit
 text: Two questions about the historical statements of every significant part of the combined company. Were all of them audited? If so, the CPA can examine or review the pro forma information. Were all of them at least reviewed? If so, the CPA can only review it. If not, the CPA can do neither.
 slide: aud/15.5/asif/3

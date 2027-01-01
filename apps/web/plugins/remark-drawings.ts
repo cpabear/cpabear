@@ -4,6 +4,7 @@
 // drawing; videos/README.md says how to write each block):
 //
 //   ```drawing
+//   id: FIG-FAR-00123
 //   # Is it a discontinued operation?
 //   text: Three questions in order. If the answer to one is no, ...
 //   stairs | phone: fork branch=250
@@ -11,7 +12,8 @@
 //   - (end) Discontinued // operations
 //   ```
 //
-// The first line is the title. "text:" says in words what the drawing shows,
+// "id:" is the figure's ID, which `npm run write-figure-ids` gives it (see
+// figure-ids.ts). Then comes the title. "text:" says in words what the drawing shows,
 // for screen readers, search, and Ask AI, none of which can see it. Then come
 // the blocks. What follows "| phone:" is drawn in place of a block on a narrow
 // screen. A line [left 46], with the share of the width it takes, and a line
@@ -32,13 +34,15 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 
-import { BLOCKS } from "@cpabear/core/drawing/blocks";
+import { BLOCKS as SHARED } from "@cpabear/core/drawing/blocks";
 import { itemOf } from "@cpabear/core/drawing/cues";
 import type { Page, Picture } from "@cpabear/core/drawing/page";
 import { insideOf, webpShape } from "@cpabear/core/drawing/sources";
 import { wideOf } from "@cpabear/core/drawing/sizes";
 import { still } from "@cpabear/core/drawing/still";
 import { ink } from "@cpabear/core/drawing/strokes";
+
+import { bookFork } from "./book-fork";
 
 type Node = {
   type: string;
@@ -52,6 +56,9 @@ type Node = {
 };
 
 type VFile = { path?: string };
+
+/** The videos' blocks, but for one that has more room in the book. */
+const BLOCKS: typeof SHARED = { ...SHARED, fork: bookFork };
 
 /** How wide a drawing is, in pixels of a slide, whose labels are 36 of them
  *  tall. The narrower it is, the larger its labels come out in the chapter's
@@ -100,6 +107,8 @@ function iconOf(name: string): string | null {
 }
 
 export type DrawingParts = {
+  /** The figure's ID, where it has one (see figure-ids.ts). */
+  id?: string;
   title: string;
   /** What the drawing shows, in words. */
   text: string;
@@ -167,6 +176,7 @@ const forPhone = (head: string): string =>
 /** Reads the lines of a `drawing` fence, and draws it for the three widths. */
 export function drawingOf(source: string, id: string): DrawingParts {
   const problems: string[] = [];
+  let figure = "";
   let title = "";
   let text = "";
   let slide = "";
@@ -178,6 +188,7 @@ export function drawingOf(source: string, id: string): DrawingParts {
     const block = part.blocks[part.blocks.length - 1];
     const side = /^\[(left|right)(?: (\d+))?\]$/.exec(line.trim());
     if (line.startsWith("# ")) title = line.slice(2).trim();
+    else if (line.startsWith("id:")) figure = line.slice(3).trim();
     else if (line.startsWith("text:")) text = line.slice(5).trim();
     else if (line.startsWith("slide:")) slide = line.slice(6).trim();
     else if (line.trim() === "[phone]") own = [{ share: 100, blocks: [] }];
@@ -248,7 +259,7 @@ export function drawingOf(source: string, id: string): DrawingParts {
   };
   const [wide, middle, phone] = [draw("wide", WIDE), draw("middle", MIDDLE), draw("phone", PHONE)];
   if (problems.length) throw new Error([...new Set(problems)].join("; "));
-  return { title, text, wide, middle, phone };
+  return { ...(figure ? { id: figure } : {}), title, text, wide, middle, phone };
 }
 
 function element(name: string, attributes: Record<string, string>): Node {

@@ -47,6 +47,7 @@ The year's items are split between the two short years pro rata by days, unless 
 > **Example:** Grizzly Inc., a calendar-year S corporation, earns \$365,000 for 2026 and loses its election on April 1, the 91st day of the year. Under the default rule, the 90-day S short year gets \$90,000 and the 275-day C short year gets \$275,000. If Grizzly actually earned only \$60,000 through March 31, closing the books would move \$30,000 of income into the C short year, and if half of Grizzly's stock had been sold during 2026, the closing would be required.
 
 ```drawing
+id: FIG-TCP-00065
 # Closing the books moves $30,000 into the C year
 text: Grizzly's $365,000 of income for 2026, split between its S and C short years in two ways. By days, the S short year gets $90,000 and the C short year $275,000. If Grizzly closes its books on April 1, the S short year gets the $60,000 that it really earned, and the C short year $305,000.
 stack max=365000 Split by days
@@ -106,6 +107,7 @@ One deduction has its own measure. When the corporation gives property to charit
 > | **Ending stock basis** | **\$82,000** |
 
 ```drawing
+id: FIG-TCP-00066
 # Income goes in first, and deductions come out last
 text: Alex's stock basis in Polar over the year. It starts at $75,000. Income of $42,000 goes in first, the $30,000 distribution comes out next, and the $5,000 charitable contribution comes out last, which leaves $82,000.
 bridge h=380 $
@@ -231,6 +233,7 @@ Here S corporations differ sharply from partnerships. A partner's basis includes
 | **Shareholder pays on a guarantee** | Creates debt basis only when, and to the extent, the shareholder actually pays |
 
 ```drawing
+id: FIG-TCP-00067
 # Only the shareholder's own money adds debt basis
 text: Three ways to fund an S corporation, and what each does to the shareholder's basis. A bank loan adds nothing, even if the shareholder guarantees it. A loan straight from the shareholder adds debt basis equal to the loan. A payment that the shareholder makes on a guarantee adds debt basis for the amount paid.
 cards h=220
@@ -269,6 +272,7 @@ In a later year, the **net increase** (income less losses and distributions) res
 > **Example:** Dana's stock basis in Bear Co. is \$10,000, and her debt basis is \$25,000 from a direct loan evidenced by a note. Bear Co. allocates a \$30,000 loss to her. The first \$10,000 reduces stock basis to zero, and the next \$20,000 reduces debt basis to \$5,000. If Bear Co. repays the full \$25,000 next year and has no net income that year to restore her debt basis, Dana recognizes a **\$20,000 capital gain** (\$25,000 - \$5,000).
 
 ```drawing
+id: FIG-TCP-00068
 # Debt basis that a loss used comes back as gain
 text: Dana's $35,000 of stock and debt basis in Bear Co., and the repayment of her loan, on one scale. The $30,000 loss uses all $10,000 of stock basis and $20,000 of debt basis, which leaves $5,000. When Bear Co. repays the $25,000 loan, $5,000 is tax-free and $20,000 is capital gain.
 stack max=35000 A $30,000 loss uses her basis
@@ -413,6 +417,7 @@ An S corporation that distributes appreciated property recognizes **gain** as if
 > **Example:** Bear Co., an S corporation owned entirely by Jordan, distributes equipment (FMV \$45,000, adjusted basis \$20,000). Jordan's stock basis before the distribution is \$30,000. Bear Co. recognizes a \$25,000 gain (ordinary §1245 recapture, because the drop in basis came from depreciation), which passes through and raises Jordan's basis to \$55,000. The \$45,000 distribution then reduces it to **\$10,000**. Jordan's basis in the equipment is **\$45,000**.
 
 ```drawing
+id: FIG-TCP-00069
 # The corporation's gain goes in before the value comes out
 text: Jordan's stock basis when Bear Co. distributes equipment to him. It starts at $30,000. Bear Co.'s $25,000 gain on the equipment goes in first and raises it to $55,000. Then the equipment's $45,000 of fair market value comes out, which leaves $10,000.
 bridge h=380 $
@@ -521,6 +526,7 @@ When a shareholder sells stock during the year, the corporation's items are allo
 > **Example:** Cub Entertainment, an S corporation with \$365,000 of ordinary income for the year, has one shareholder, Marcus. Marcus sells all of his stock to Pat on July 1, the 182nd day of the year. Under the per-day method, Marcus is allocated 182/365 × \$365,000 = **\$182,000**, and Pat is allocated 183/365 × \$365,000 = **\$183,000**.
 
 ```drawing
+id: FIG-TCP-00070
 # The seller's share runs through the day of the sale
 text: Cub Entertainment's year of 365 days and $365,000 of income. Marcus sells his stock to Pat on July 1, day 182. Marcus is taxed on the 182 days through the sale, or $182,000. Pat is taxed on the 183 days after it, or $183,000.
 timeline 0..365 pad=60

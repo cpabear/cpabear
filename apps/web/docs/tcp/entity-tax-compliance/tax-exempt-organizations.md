@@ -75,6 +75,7 @@ Section 501(c)(3) lists the qualifying purposes: religious, charitable, scientif
 Every §501(c)(3) organization is presumed to be a **private foundation** unless it shows that it is a public charity, typically by showing broad public support. The distinction matters because private foundations are subject to additional excise taxes and stricter rules.
 
 ```drawing
+id: FIG-TCP-00095
 # File within 27 months to be exempt from day one
 text: A timeline from the month in which an organization is formed. If it files Form 1023 or 1023-EZ within 27 months from the end of that month, its exemption is retroactive to the date of formation.
 timeline 0..32 pad=150
@@ -125,6 +126,7 @@ An organization below one-third can still be a public charity if its public supp
 > Public support is \$416,000 ÷ \$800,000 = 52% of total support, so Bruin is a public charity.
 
 ```drawing
+id: FIG-TCP-00096
 # Bruin passes, with 52% of its support from the public
 text: Bruin Literacy Fund's $800,000 of support over five years, in two bars on one scale. The founder gave $300,000, donors and the city $400,000, and investments $100,000. Only $416,000, or 52%, counts as public support, because just $16,000 of the founder's gifts counts. That is well past the one-third that it needs.
 stack max=800000 Where the $800,000 came from
@@ -283,6 +285,7 @@ For 2026, Panda's lobbying exceeds its \$100,000 nontaxable amount by \$60,000, 
 Churches are not required to file the annual information return. An organization whose exemption is automatically revoked must apply again to be recognized.
 
 ```drawing
+id: FIG-TCP-00097
 # A charity's yearly receipts decide which form it files
 text: The annual return of a charity that is not a church or a private foundation, on a scale of yearly gross receipts. Up to $50,000, it files Form 990-N. Above that and under $200,000, it files Form 990-EZ, if its total assets are under $500,000. From $200,000, it files Form 990.
 stack max=300 Yearly gross receipts
@@ -328,6 +331,7 @@ Revoking an exemption punishes the whole organization and the people it serves. 
 > **Example:** The executive director of an educational §501(c)(3) organization is paid \$500,000 when comparable positions pay \$300,000. The \$200,000 excess benefit triggers a 25% tax of **\$50,000** on the executive director. If the director does not correct it by repaying the excess, an additional 200% tax of **\$400,000** applies.
 
 ```drawing
+id: FIG-TCP-00098
 # The heavy tax is for not paying the excess back
 text: What the executive director owes on $200,000 of excess pay. The first tax is 25%, or $50,000. If the director does not repay the excess, a second tax of 200%, or $400,000, is added.
 columns h=340 $
@@ -593,6 +597,7 @@ Even when the three-part test is met, most passive investment income is excluded
 Certain activities are also excluded entirely: a business in which **substantially all the work is done by volunteers**; a business run primarily for the **convenience** of members, students, patients, or employees (such as a university cafeteria); the sale of **donated merchandise** (such as a thrift shop); **qualified sponsorship payments**, which acknowledge a sponsor without advertising its products; and **bingo** games that are legal where they are played.
 
 ```drawing
+id: FIG-TCP-00099
 # Income is taxed only if it meets all three tests
 text: Three questions about an exempt organization's income, in order. If it is not from a trade or business, it is not taxed. If the business is not carried on regularly, it is not taxed. If it is substantially related to the exempt purpose, it is not taxed. Income that passes all three is unrelated business income, unless the law excludes it.
 stairs
@@ -728,6 +733,7 @@ Since 2018, an organization with more than one unrelated business must compute U
 > **Example:** Suppose Grizzly Foundation's parking garage from the example above has \$60,000 of income before the specific deduction, and the advertising in its newsletter has a \$15,000 loss. Grizzly's UBTI is \$60,000 - \$1,000 = **\$59,000**, not \$44,000. The \$15,000 loss carries forward and can offset only future advertising income.
 
 ```drawing
+id: FIG-TCP-00100
 # One business's loss cannot shelter another's income
 text: Grizzly Foundation's two unrelated businesses, on one scale. The parking garage earns $60,000, and all of it but the $1,000 deduction is taxed, so its taxable income is $59,000. The newsletter's advertising loses $15,000, which lowers nothing this year and waits for later advertising income.
 stack max=60000 The parking garage's income

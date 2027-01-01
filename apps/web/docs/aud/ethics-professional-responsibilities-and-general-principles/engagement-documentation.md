@@ -28,6 +28,7 @@ An experienced auditor here means someone who understands audit processes, the s
 Beyond supporting the opinion, documentation helps the team plan and supervise the work, lets reviewers and engagement quality reviewers evaluate it, provides a record for next year's audit, and supports external inspections and peer reviews.
 
 ```drawing
+id: FIG-AUD-00043
 # Three kinds of readers depend on the file
 text: Three kinds of readers of an audit file. The reviewers read it before the report is issued, next year's team reads it to plan its audit, and inspectors read it later, to judge the audit.
 slide: aud/3.4/thin/3
@@ -99,6 +100,7 @@ The auditor also documents discussions of significant findings or issues with ma
 **Example:** For Bear Co.'s accounts receivable, the team confirms 40 customer balances. The file shows how the sample was selected, lists each customer and balance, includes the confirmations sent and received, describes the alternative procedures for nonresponses, and concludes on whether receivables are materially misstated. The staff accountant who did the work and the senior who reviewed it each sign off with the date.
 
 ```drawing
+id: FIG-AUD-00044
 # The same test, written down in two ways
 text: Two workpapers for the test of Bear Co.'s accounts receivable. The first says only that a sample was tested with no exceptions, so nobody could find the same items. The second says how the sample was chosen, lists 40 customers with their balances, covers the customers who did not reply, gives the conclusion, and shows who prepared it and who reviewed it, with the dates.
 slide: aud/3.4/sign
@@ -184,6 +186,7 @@ Documentation is also not a substitute for the entity's own accounting records. 
 **Example:** A reviewer of Polar Inc.'s audit file suggests adding a checklist confirming that the team planned the audit and agreed the terms with management. The engagement partner points out that the file already contains the documented audit plan and the engagement letter signed by Polar's CFO, which demonstrate both, so the checklist would add nothing. The partner also has the senior remove three earlier drafts of the inventory memo, keeping only the final, reviewed version.
 
 ```drawing
+id: FIG-AUD-00045
 # What Polar's file keeps, loses, and never needed
 text: Three groups of papers. The final inventory memo, the audit plan, and the signed engagement letter stay in the file. The three earlier drafts of the memo can go. A checklist that only repeats what the file shows does not have to be made.
 slide: aud/3.4/keep
@@ -247,6 +250,7 @@ A retention policy is no reason to destroy papers when an investigation is comin
 **Example:** Panda Industries, a private company, receives its audit report on March 15. Under GAAS, the team must complete the final file by May 14, 60 days later. If Polar Inc., an issuer, receives its report on the same day, its file must be complete by March 29.
 
 ```drawing
+id: FIG-AUD-00046
 # The PCAOB allows 14 days, and the AICPA allows 60
 text: A timeline. The reports on Polar Inc., an issuer, and Panda Industries, a private company, are both released on March 15. Under the PCAOB's 14 days, Polar's file must be complete by March 29. Under the AICPA's 60 days, Panda's must be complete by May 14.
 slide: aud/3.5/clocks
@@ -311,6 +315,7 @@ After the report date, the assembly period is for administrative work. Besides d
 **Example:** Fieldwork on Bear Co.'s audit ends on February 24. The engagement partner finishes reviewing the documentation on February 25, and on February 27 management completes the notes and asserts its responsibility for the statements in its representation letter. The firm dates its report February 27. During assembly in March, the senior writes up a cutoff test that she performed and discussed with the manager on February 24. The write-up is a normal part of assembly, because the evidence was obtained and agreed before the report date.
 
 ```drawing
+id: FIG-AUD-00047
 # After the report date, only the paperwork is left
 text: A timeline of Bear Co.'s audit. The senior does the cutoff test on February 24, the partner finishes the review on February 25, and the report is dated February 27. In March, during assembly, the senior may write up the test, because the evidence was obtained and agreed before the report date. A new test in March would not be part of assembly.
 slide: aud/3.5/tidy/2
@@ -370,6 +375,7 @@ Additions typically arise when the auditor learns of a fact that existed at the 
 **Example:** Six months after the documentation completion date for Ursa Security's audit, the firm learns that a large receivable it confirmed was fictitious. The auditor adds a dated memorandum describing the discovery, the additional procedures performed, and the effect on the report. The original confirmation workpaper is not removed; it stays in the file alongside the new memo.
 
 ```drawing
+id: FIG-AUD-00048
 # The old workpaper stays, and a memo goes in beside it
 text: Two papers in Ursa Security's file. The original confirmation of the receivable stays, though it proved to be wrong. A new memo goes in beside it, with the date it was added, who made and reviewed it, why, and what the auditor did.
 slide: aud/3.5/late/3

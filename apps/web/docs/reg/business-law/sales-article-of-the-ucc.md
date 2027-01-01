@@ -89,6 +89,7 @@ At common law, an offer can be revoked at any time before acceptance unless the 
 > **Example:** Polar Co., a merchant, sends Bear Co. a signed letter promising to hold its offer open for 6 months. The offer is firm for only **3 months**. After that, Polar Co. may revoke it at any time before Bear Co. accepts.
 
 ```drawing
+id: FIG-REG-00052
 # A six-month promise is firm for three months
 text: A timeline of Polar Co.'s letter, which promises to hold the offer open for six months. The offer is firm for the first three months. For the last three, Polar can revoke it at any time before Bear Co. accepts.
 slide: reg/3.10/firm/3
@@ -129,6 +130,7 @@ The UCC rejects the common law mirror image rule. Under **UCC Article 2**, a def
 > **Example:** Kodiak Inc. offers to sell 500 units of inventory to Salmon Entertainment at \$20 each. Salmon replies, "We accept; delivery to our loading dock by 8 a.m." Both are merchants, and the delivery-time term does not materially alter the deal, so it becomes part of the contract unless Kodiak objects within a reasonable time. A new term requiring arbitration of all disputes is more likely to be a material alteration that does not become part of the contract without Kodiak's agreement.
 
 ```drawing
+id: FIG-REG-00053
 # Is the 8 a.m. delivery in the contract?
 text: Four questions in order about the term that Salmon added. Are both parties merchants? If not, it is only a proposal. Is Kodiak's offer open to new terms, is the change a minor one, and does Kodiak let it stand? A no to any of these keeps the term out. With four yes answers, delivery by 8 a.m. is part of the contract.
 slide: reg/3.10/out
@@ -383,6 +385,7 @@ Identification occurs when specific goods are designated as the goods the contra
 Suppose Kodiak Inc. sells \$20,000 of conforming goods to Grizzly Inc., and the carrier's truck burns on the way, through nobody's fault. The kind of contract decides who loses the \$20,000:
 
 ```drawing
+id: FIG-REG-00054
 # The same fire under two contracts
 text: Two roads from Kodiak Inc. to Grizzly Inc., with a truck fire halfway. Under a shipment contract, the risk passed when the carrier got the goods, so Grizzly bears the $20,000 loss. Under a destination contract, the risk would have passed only on tender at the end of the road, so Kodiak bears it.
 slide: reg/3.11/road/2
@@ -391,26 +394,26 @@ svg w=1800 h=520
 <g><picture name="warehouse" x="1640" y="350" width="270" height="235" /><text x="1640" y="408" text-anchor="middle" font-weight="500">Grizzly Inc.</text></g>
 <text x="350" y="60" font-weight="500">Shipment contract</text><text x="1450" y="60" text-anchor="end">Grizzly bears the loss</text>
 <road y="126" from="356" to="1444" around="900" class="green" />
-<icon name="flame" x="900" y="92" size="68" />
+<picture name="burned" x="900" y="211" width="190" height="150" />
 <path d="M347 92V206" stroke="var(--green)" stroke-width="6" fill="none" /><text x="370" y="200" class="ax">The risk passes here</text>
 <text x="350" y="340" font-weight="500">Destination contract</text><text x="1450" y="340" text-anchor="end">Kodiak bears the loss</text>
 <road y="406" from="356" to="1444" around="900" />
-<icon name="flame" x="900" y="372" size="68" />
+<picture name="burned" x="900" y="491" width="190" height="150" />
 <path d="M1453 372V486" stroke="var(--green)" stroke-width="6" fill="none" /><text x="1430" y="480" text-anchor="end" class="ax">The risk passes here</text>
 [phone]
-svg h=850
+svg h=882
 <g><picture name="factory" x="115" y="180" width="205" height="180" /><text x="0" y="236" font-weight="500">Kodiak Inc.</text></g>
 <g><picture name="warehouse" x="705" y="180" width="205" height="180" /><text x="820" y="236" text-anchor="end" font-weight="500">Grizzly Inc.</text></g>
 <text x="0" y="344" font-weight="500">Shipment contract</text>
 <road y="410" from="14" to="806" around="410" class="green" />
-<icon name="flame" x="410" y="376" size="68" />
-<path d="M3 376V484" stroke="var(--green)" stroke-width="6" fill="none" /><text x="24" y="482" class="ax">The risk passes here</text>
-<text x="24" y="530">Grizzly bears the loss</text>
-<text x="0" y="650" font-weight="500">Destination contract</text>
-<road y="716" from="14" to="806" around="410" />
-<icon name="flame" x="410" y="682" size="68" />
-<path d="M817 682V790" stroke="var(--green)" stroke-width="6" fill="none" /><text x="796" y="788" text-anchor="end" class="ax">The risk passes here</text>
-<text x="796" y="836" text-anchor="end">Kodiak bears the loss</text>
+<picture name="burned" x="410" y="462" width="150" height="112" />
+<path d="M3 376V500" stroke="var(--green)" stroke-width="6" fill="none" /><text x="24" y="498" class="ax">The risk passes here</text>
+<text x="24" y="546">Grizzly bears the loss</text>
+<text x="0" y="666" font-weight="500">Destination contract</text>
+<road y="732" from="14" to="806" around="410" />
+<picture name="burned" x="410" y="784" width="150" height="112" />
+<path d="M817 698V822" stroke="var(--green)" stroke-width="6" fill="none" /><text x="796" y="820" text-anchor="end" class="ax">The risk passes here</text>
+<text x="796" y="868" text-anchor="end">Kodiak bears the loss</text>
 ```
 
 > **Example:** Bear Co., a merchant, sells office furniture to a customer who will pick it up. Bear Co. calls to say the furniture is ready, but a fire destroys it overnight before the customer arrives. Bear Co. bears the loss, because a merchant seller keeps the risk until the buyer actually receives the goods.
@@ -418,6 +421,7 @@ svg h=850
 If the seller had not been a merchant, the risk would have passed on tender, with the call, and the customer would have borne the loss:
 
 ```drawing
+id: FIG-REG-00055
 # Who has the risk when the furniture burns?
 text: A timeline. Bear Co. calls to say that the furniture is ready, a fire destroys it that night, and the customer comes the next day. A merchant such as Bear Co. has the risk until the customer receives the goods. With a seller who is not a merchant, the customer has the risk from the call.
 slide: reg/3.11/pickup/2
@@ -589,6 +593,7 @@ This warranty arises when the seller has reason to know the buyer's **particular
 > **Example:** Honey Security tells Kodiak Inc., a chemical supplier, that it needs a solution that removes adhesive residue from camera lenses without harming their coatings, and Kodiak recommends Product X. If Product X damages the coatings, Kodiak has breached the warranty of fitness for a particular purpose, even if Product X works well for ordinary cleaning.
 
 ```drawing
+id: FIG-REG-00056
 # When a recommendation becomes a warranty
 text: Three questions in order. Did Kodiak have reason to know what Honey Security needed the product for? Did it have reason to know that Honey was relying on its advice? Did Honey rely on it? A no to any of them means there is no warranty of fitness, and with three yes answers, Product X has to do that job.
 slide: reg/3.12/hilltop/2
@@ -720,6 +725,7 @@ A party that has clearly said no may take it back by any method that clearly sho
 > **Example:** On April 1, Kodiak Inc. agrees to build 100 bicycles for Panda Industries at \$500 each, for delivery on June 1. On May 5, Panda writes, "We will not take them." Kodiak may act on that at once, or wait a commercially reasonable time. On May 20, Panda writes that it wants the bicycles after all. If Kodiak has not canceled, sold the bicycles to someone else, or told Panda that its answer is final, the contract is back on. If Kodiak sold them on May 12, Panda's change of mind comes too late.
 
 ```drawing
+id: FIG-REG-00057
 # Until when can Panda take back its "no"?
 text: A timeline of the order for 100 bicycles. It is signed on April 1, Panda says no on May 5, and the bicycles are due on June 1. From May 5 until June 1, Panda can still take its refusal back, unless Kodiak has canceled the contract, sold the bicycles, or said that its answer is final.
 slide: reg/3.13/order/3
@@ -846,6 +852,7 @@ Subtracting the resale price assumes that the second buyer took the first buyer'
 Two buyers once ordered a new boat from a dealer for \$12,587.40, put down \$4,250, and canceled six days later. About four months after that, the dealer sold the boat to someone else for the same price, so the contract price less the resale price was \$0. In 1972, [New York's highest court](https://static.case.law/ny-2d/30/html/0393-01.html) held that the dealer had still lost a sale. It could keep \$3,253 of the deposit, \$2,579 for its lost profit and \$674 for incidental costs such as storage and insurance, and had to return the other \$997. The court refused the dealer's claim for \$1,250 of lawyer's fees, which are not incidental damages.
 
 ```drawing
+id: FIG-REG-00058
 # The dealer lost one of its two sales
 text: Two rows of boats. When the first buyers cancel, the dealer sells one boat, to the second buyer. If they had kept their word, it would have sold two.
 slide: reg/3.13/boat/2
@@ -1001,6 +1008,7 @@ A seller that discovers the buyer **received goods on credit while insolvent** m
 Suppose that the 100 bicycles reached Panda on June 1, on 30-day credit, while Panda was insolvent, and that Panda has sold 30 of them to customers by June 6, when Kodiak finds out and demands them back. The demand is in time, but it reaches only the 70 that Panda still has. For those 70, Kodiak can claim nothing more. For the other 30, it is an unsecured creditor for their price, \$15,000.
 
 ```drawing
+id: FIG-REG-00059
 # Ten days, and only what is left
 text: A timeline and a bar. The bicycles are delivered on June 1, Kodiak finds out on June 6 that Panda is insolvent, and June 11 is the last day to demand them back. Of the 100 bicycles, the 70 that Panda still has go back, and the 30 it has sold do not.
 slide: reg/3.13/back
@@ -1064,6 +1072,7 @@ When the **seller** breaches or repudiates, the buyer may:
 > **Example:** Grizzly Inc. contracts to buy 1,000 units from Panda Industries at \$10 each (\$10,000). Panda fails to deliver, and Grizzly promptly buys the same units elsewhere for \$12 each (\$12,000), paying \$300 in extra shipping. Grizzly's cover damages are \$2,000 (\$12,000 minus \$10,000) plus \$300 of incidental damages, or \$2,300. Grizzly can also recover consequential damages, such as profits lost on resales, that Panda had reason to know about and that Grizzly could not reasonably have avoided.
 
 ```drawing
+id: FIG-REG-00060
 # Panda owes what the breach added
 text: Two bars. Grizzly's contract with Panda was for $10,000, which it never paid. Buying elsewhere cost $12,300. Of that, $10,000 is what Grizzly always had to pay, and Panda owes the other $2,300: $2,000 of higher price and $300 of extra shipping.
 slide: reg/3.12/cover/2
@@ -1079,6 +1088,7 @@ The perfect tender rule is softened by the seller's **right to cure**. If the bu
 Suppose Panda has until May 20 to deliver 50 pumps to Grizzly. It delivers the wrong model on May 1, and Grizzly rejects the pumps on May 6. Panda still has two weeks to make it right:
 
 ```drawing
+id: FIG-REG-00061
 # The seller can cure while there is still time
 text: A timeline of May. Panda delivers the wrong pumps on May 1, and Grizzly rejects them on May 6. Delivery is due on May 20, so from May 6 to May 20 Panda may tell Grizzly that it will cure, and deliver the right pumps.
 slide: reg/3.12/reject/2
@@ -1179,6 +1189,7 @@ A seller's damages and a buyer's mirror each other, with two differences:
 > **Example:** On May 5, Kodiak tells Panda that it will not deliver the 100 bicycles due on June 1 for \$50,000. Panda does not buy others. Such bicycles cost \$52,000 on May 5 and \$56,000 on June 1. Panda's damages are measured on the day that it learned of the breach, so they are \$2,000, not \$6,000, plus any incidental damages and minus any expenses it saved. Panda could have bought other bicycles in May, so it cannot add the profit on sales that it lost in June for lack of them.
 
 ```drawing
+id: FIG-REG-00062
 # The day that Panda learns of the breach
 text: A line for the market price of 100 bicycles, which rises from $52,000 on May 5, when Panda learns of the breach, to $56,000 on June 1, when they were due. The contract price is a flat line at $50,000. Panda's damages are the $2,000 between the two lines on May 5.
 slide: reg/3.13/cover/2
@@ -1325,6 +1336,7 @@ The UCC lets the parties limit remedies and exclude consequential damages, unles
 > **Example:** Salmon Entertainment leaves a vintage guitar at a music store that both repairs and sells guitars. The store mistakenly sells the guitar to a customer who buys it in good faith. The customer gets good title, and Salmon Entertainment's remedy is a claim against the store.
 
 ```drawing
+id: FIG-REG-00063
 # The customer keeps the guitar
 text: Salmon Entertainment gives its guitar to a music store for repair, and the store sells it to a customer by mistake. The customer, who bought in good faith, gets good title. Salmon has only a claim against the store.
 slide: reg/3.11/clock
@@ -1383,6 +1395,7 @@ The purchaser must act in good faith and must give **value**, which means any co
 > **Example:** Ben buys a tractor from Grizzly Inc. with a check that bounces, and before Grizzly learns of it, Ben sells the tractor to Cara, who pays a fair price and knows nothing of the bad check. Cara keeps the tractor. Grizzly's remedy is a claim against Ben.
 
 ```drawing
+id: FIG-REG-00064
 # Ben's title is weak, and Cara's is good
 text: A timeline. Ben pays Grizzly with a bad check and gets voidable title, which Grizzly could still undo. Then Cara buys the tractor for a fair price in good faith and gets good title. When Grizzly learns of the check, it is too late to take the tractor back.
 slide: reg/3.11/clock/3

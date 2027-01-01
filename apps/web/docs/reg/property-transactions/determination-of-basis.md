@@ -29,6 +29,7 @@ When a taxpayer buys land and a building together, the cost must be **allocated*
 Suppose Polar Co. pays \$260,000, fees included, for a small store and the land under it. An appraiser values the building at \$150,000 and the land at \$100,000. The building is 60% of the \$250,000 total value, so it takes 60% of what Polar paid, \$156,000, and the land takes the other \$104,000.
 
 ```drawing
+id: FIG-REG-00090
 # The cost is split the way the values are
 text: Two bars. The appraised values are $100,000 for the land, or 40%, and $150,000 for the building, or 60%. The $260,000 that Polar Co. paid is split by the same percentages: $104,000 to the land and $156,000 to the building.
 slide: reg/6.1/split/2
@@ -213,6 +214,7 @@ $$\text{Basis Increase} = \text{Gift Tax Paid} \times \frac{\text{FMV} - \text{D
 The taxable gift is the FMV minus the annual exclusion. For example, a donor gives land with a basis of \$40,000 and an FMV of \$100,000. Assume the taxable gift is \$80,000 and the donor pays \$16,000 of gift tax. The increase is \$16,000 × \$60,000 ÷ \$80,000 = \$12,000, so the donee's basis is \$40,000 + \$12,000 = **\$52,000**.
 
 ```drawing
+id: FIG-REG-00091
 # Only the tax on the growth is added
 text: Two bars. Of the $80,000 taxable gift, $60,000 is growth while the donor owned the land, and $20,000 is the rest. The $16,000 of gift tax is split the same way: $12,000 is added to the donee's basis, and $4,000 is not.
 slide: reg/6.2/tax/3
@@ -258,6 +260,7 @@ If the FMV at the date of the gift is **less than** the donor's adjusted basis, 
 > - If Sarah sells for \$8,500, the price falls between \$7,000 and \$10,000, so there is **no gain or loss**.
 
 ```drawing
+id: FIG-REG-00092
 # Sarah's price decides which basis she uses
 text: A line of prices in three zones. Below $7,000, the value at the gift, Sarah has a loss: at $5,000, a loss of $2,000. Between $7,000 and $10,000, she has no gain or loss, as at $8,500. Above $10,000, her uncle's basis, she has a gain: at $12,000, a gain of $2,000.
 slide: reg/6.2/sales
@@ -344,6 +347,7 @@ The basis of property acquired from a decedent is generally its **FMV at the dat
 Take the property in the first case, bought for \$10,000 and worth \$50,000 when the owner dies. If the heir then sells it for \$55,000, the gain is \$5,000. If the owner had given it away while alive instead, the donee would have kept the \$10,000 basis, and the same sale would produce a gain of \$45,000.
 
 ```drawing
+id: FIG-REG-00093
 # The same property, inherited or given
 text: Two bars, each a sale for $55,000. An heir's basis is $50,000, so the gain is $5,000. A donee's basis is the $10,000 that the owner paid, so the gain is $45,000.
 slide: reg/6.3/step/3
@@ -451,6 +455,7 @@ When a married couple owns property as **joint tenants with right of survivorshi
 **Community property** gets a better result. In the community property states, such as California, Texas, and Arizona, both halves of a couple's community property take a basis equal to the fair market value at the first spouse's death, as long as at least half of the property's value is included in that spouse's estate. If Robin and Sam's land had been community property, Robin's basis would be the full \$600,000.
 
 ```drawing
+id: FIG-REG-00094
 # One half steps up, or both
 text: Three columns, each in two halves. The land cost $200,000, or $100,000 for each half. After Sam's death, when it is worth $600,000, joint owners have a basis of $400,000: Robin's half at $100,000 and Sam's half at $300,000. For community property, both halves are at $300,000, for $600,000.
 slide: reg/6.3/pair/4
@@ -585,6 +590,7 @@ If the sale price falls between the two figures, there is no gain or loss.
 Two bases are needed because the building lost \$50,000 while it was Marcus's home, and that is a personal loss. With his gain basis of \$270,000, a sale for \$200,000 would look like a loss of \$70,000, but only \$20,000 of it came after he converted the home to a rental.
 
 ```drawing
+id: FIG-REG-00095
 # Only the rental's part of the loss counts
 text: A bar of $70,000, the difference between Marcus's gain basis of $270,000 and his price of $200,000. He deducts the $20,000 lost while it was a rental. Nobody deducts the $50,000 lost while it was his home.
 slide: reg/6.4/sell/4
@@ -639,6 +645,7 @@ When the price exceeds the total value of the identifiable assets, each of them 
 > **Example:** Polar Co. pays \$900,000 for the assets of a retail business. Their fair market values are cash \$20,000, receivables \$80,000, inventory \$150,000, equipment \$250,000, a customer list \$100,000, and a covenant not to compete \$50,000, a total of \$650,000. Each asset's basis is its fair market value, and goodwill takes the residual: \$900,000 - \$650,000 = **\$250,000**, amortized over 15 years.
 
 ```drawing
+id: FIG-REG-00096
 # Goodwill is what the other assets leave
 text: From the $900,000 that Polar Co. paid, take $100,000 for cash and receivables, $150,000 for inventory, $250,000 for equipment, and $150,000 for the customer list and the covenant. The $250,000 left is goodwill.
 slide: reg/6.5/left
@@ -717,6 +724,7 @@ Each category is treated separately, under the same three-step rule:
 A business with \$52,000 of start-up costs, for example, is \$2,000 over the limit, so it may deduct only \$3,000 of them right away.
 
 ```drawing
+id: FIG-REG-00097
 # The $5,000 shrinks above $50,000
 text: A line of what may be deducted right away, by the total cost of the category. It is $5,000 for costs up to $50,000, then falls dollar for dollar, to $3,000 at $52,000 and to zero at $55,000.
 slide: reg/6.5/five/2

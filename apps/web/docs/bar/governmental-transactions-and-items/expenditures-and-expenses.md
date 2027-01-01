@@ -157,6 +157,7 @@ Cr. Prepaid Insurance[a] 6,000
 ```
 
 ```drawing
+id: FIG-BAR-00247
 # Two methods for the same $24,000 of insurance
 text: Bear City pays $24,000 on October 1 for a one-year policy. Under the purchase method, all $24,000 is an expenditure of this year. Under the consumption method, as in the government-wide statements, three months or $6,000 is this year's cost, and nine months or $18,000 is prepaid at December 31.
 stack max=24000 Purchase method
@@ -200,6 +201,7 @@ Cr. Cash[a] 575,000
 There is one optional exception. If the government has already provided resources to the debt service fund for principal and interest that fall due **early in the next year** (no more than one month after year-end), it may accrue the expenditure and the liability at year-end.
 
 ```drawing
+id: FIG-BAR-00248
 # The debt service fund waits for the due date
 text: Debt service on Bear City's bonds. Government-wide, interest expense builds up from one payment date to the next. The debt service fund records nothing in between. On the due date it records expenditures of $575,000, which is $500,000 of principal and $75,000 of interest.
 timeline 0..6 pad=210
@@ -346,6 +348,7 @@ The exception is a government that serves only as a **cash conduit**: it merely 
 For example, Kodiak County receives \$500,000 of state road aid that it must distribute to its cities. If the county chooses which city projects qualify and monitors the cities' compliance, it reports \$500,000 of revenue and \$500,000 of intergovernmental expenditures. If state law fixes each city's share and the county only writes the checks, it reports the money in a custodial fund.
 
 ```drawing
+id: FIG-BAR-00249
 # Writing the checks is not running the program
 text: Kodiak County passes $500,000 of state road aid on to its cities. If it chooses the projects and monitors the cities, it reports revenue and expenditures of $500,000. If it only writes the checks, it reports the money in a custodial fund.
 cards h=220
@@ -423,6 +426,7 @@ Cr. Accrued Wages Payable[l] 150,000
 ```
 
 ```drawing
+id: FIG-BAR-00250
 # Leave costs $120,000, but the fund shows $90,000
 text: Employees earn $120,000 of leave in the year. The $90,000 that matures and is paid is both an expenditure of the fund and an expense. The other $30,000 is an expense in the government-wide statements alone.
 stack max=120000 Expenditure in the fund
@@ -502,6 +506,7 @@ The supplies adjustment works because the purchase method expensed everything bo
 A lease paid from a governmental fund needs two more adjustments. At commencement the fund records a capital outlay expenditure and an equal other financing source for the initial lease liability, and each later payment is a debt service expenditure for principal and interest. Government-wide, the capital outlay becomes a lease asset that is amortized, and the principal payments reduce the lease liability, so only the amortization and the interest are expenses.
 
 ```drawing
+id: FIG-BAR-00251
 # From fund expenditures to $2,640,000 of expenses
 text: Bear City's General Fund, in thousands of dollars. Expenditures of 3,050 become expenses of 2,640. Capital outlay takes off 400 and depreciation adds 180. Debt principal takes off 250. The other items add a net 60: 60 more owed for leave and 15 more interest, less 15 of supplies still on hand.
 bridge h=380 min=2000 max=3200

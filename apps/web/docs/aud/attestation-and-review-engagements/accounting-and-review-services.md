@@ -24,6 +24,7 @@ SSARSs never apply to issuers. Reviews of quarterly information are a separate t
 A simple way to keep the three apart: each step up the ladder adds something. A compilation adds a report. A review adds independence, procedures, and limited assurance. All three engagements require a written engagement letter (or other suitable written agreement) signed by the accountant and by management or those charged with governance. When a client asks to step down to a lower level of service after work has begun (for example, changing an audit to a review or a review to a compilation), the accountant may agree only with reasonable justification and must not mention the original engagement in the new report; see [Changes in the Terms of the Engagement](../ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms.md#changes-in-the-terms-of-the-engagement).
 
 ```drawing
+id: FIG-AUD-00413
 # Each step up the ladder adds something
 text: Four services on a nonissuer's financial statements. Under the SSARSs, a preparation gives the statements alone, a compilation adds a report, and neither gives any assurance; a review adds independence and procedures, and gives limited assurance. An audit, under the SASs, adds an opinion and gives reasonable assurance (an issuer's audit follows PCAOB standards).
 slide: aud/15.1/hook/3
@@ -77,6 +78,7 @@ All three also follow the general principles of the SSARSs, which cover ethics, 
 Often it is the reader who picks the step. The Small Business Administration runs a program, called 8(a), for small disadvantaged companies, and [its rule](https://www.law.cornell.edu/cfr/text/13/124.602) asks for more assurance as a company grows. Under \$7.5 million of gross annual receipts, statements prepared in-house or compiled will do. From \$7.5 million to \$20 million, they have to be reviewed, and over \$20 million, audited. (The line for an audit was \$10 million until a rule published in December 2024.)
 
 ```drawing
+id: FIG-AUD-00414
 # In the SBA's 8(a) program, a bigger company needs more assurance
 text: Three sizes of company in the SBA's 8(a) program, by gross annual receipts. Under $7.5 million, its own statements or a compilation are enough. From $7.5 million to $20 million, it needs a review. Over $20 million, it needs an audit.
 slide: aud/15.1/hook/5
@@ -247,6 +249,7 @@ An accountant who is not independent may still perform a compilation but must ad
 **Example:** Polar Inc. engages its CPA to compile its annual financial statements. The CPA's spouse owns 10% of Polar Inc., so the CPA is not independent. The CPA can still perform the compilation, with the independence statement in the report, but could not perform a review.
 
 ```drawing
+id: FIG-AUD-00415
 # What Polar's CPA can do without independence
 text: Three services for Polar Inc. by a CPA whose spouse owns 10% of it. A preparation is possible, and nothing has to be said about independence. A compilation is possible, and the report says that the CPA is not independent. A review is not possible.
 slide: aud/15.1/change/3
@@ -492,6 +495,7 @@ When an amount differs from the expectation by more than the acceptable differen
 These additional procedures may be more questions or closer comparisons. They may also be a test of details, or even a confirmation from an outside party, which a review does not otherwise call for. Doing one does not turn the review into an audit: the assurance is still limited. If the accountant cannot reach either conclusion, there is not enough evidence for a report, and the accountant **withdraws**.
 
 ```drawing
+id: FIG-AUD-00416
 # When does the accountant stop asking?
 text: Two questions about an amount that looks wrong. After asking management, does the accountant know enough to say whether there is a material misstatement? If so, the review goes on. If not, the accountant does more, such as closer comparisons, a test of details, or even a confirmation. Is that enough? If so, the review goes on. If not, the accountant withdraws.
 slide: aud/15.2/gap/6
@@ -504,6 +508,7 @@ fork
 **Example (continued):** Koala Tennis's lesson revenue is \$60,000 higher than expected.
 
 ```drawing
+id: FIG-AUD-00417
 # The whole $60,000 is in one month
 text: Koala Tennis's lesson revenue by month in Year 2. October and November show $40,000 each, like every month before them. December shows $100,000, which is $60,000 more.
 slide: aud/15.2/gap
@@ -812,6 +817,7 @@ If the accountant becomes aware during a compilation or review that the statemen
 A review has no disclaimer. If the accountant cannot complete the review procedures (for example, because management will not answer key inquiries or refuses to sign the representation letter), the review is incomplete and **no review report is issued**.
 
 ```drawing
+id: FIG-AUD-00418
 # Three questions decide the review report
 text: Three questions about a review. Can the accountant complete it? If not, there is no report. Are the statements free of a material and pervasive departure? If not, the conclusion is adverse. Are they free of any other material departure? If not, it is qualified. With three yes answers, it is unmodified.
 slide: aud/15.3/tents/2
@@ -942,6 +948,7 @@ In a compilation, leaving out all the notes is easier to report than leaving out
 - **One or more notes are left out, and the rest are there.** This is a departure like any other. The report names what is missing, and its effects if they are known. The reason is easy to see from the reader's chair. Someone who gets no notes knows that they are missing. Someone who gets nine notes has no way to know that there should be a tenth.
 
 ```drawing
+id: FIG-AUD-00419
 # Notes are missing from a compilation
 text: Two questions about missing notes in a compilation. Did management leave out substantially all of them? If not, the missing note is a departure from GAAP, and gets a paragraph of its own. Would the statements be fair to the reader without them? If not, because they would mislead, there is no report. Otherwise the report adds the paragraph with three statements.
 fork
@@ -1029,6 +1036,7 @@ If the statements are plainly wrong, can the accountant simply say that they are
 The adverse conclusion is fairly new. Before the SSARSs were revised for periods ending on or after December 15, 2021, an accountant who reviewed statements that were wrong as a whole was not allowed to say so either, and could withdraw. The AICPA's committee [decided](https://assets.ctfassets.net/rb9cdnjh59cm/37wTF1wRjO6Gg0XZmCAfg5/3eb4c95d450c4c45a693b25690e10ab5/ssars-25-at-a-glance.pdf) that this rule was not in the public interest: when an accountant withdraws, the people who use the statements may never learn what was wrong with them.
 
 ```drawing
+id: FIG-AUD-00420
 # When a review can say that the statements are wrong
 text: A timeline. Before the 2021 SSARS revision, an accountant could not say in a review that the statements were not in accordance with GAAP, and could withdraw. For periods ending on or after December 15, 2021, the accountant gives an adverse conclusion.
 slide: aud/15.4/adv/2

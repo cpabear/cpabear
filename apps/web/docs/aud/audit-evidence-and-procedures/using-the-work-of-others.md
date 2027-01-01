@@ -31,6 +31,7 @@ Under AICPA auditing standards (GAAS), the external auditor can use the function
 If objectivity is not adequately supported, competence is lacking, or the function does not work in a systematic and disciplined way, the external auditor cannot use its work at all. Under PCAOB standards for issuers, the auditor evaluates two gates, **competence** and **objectivity**, rather than a separate systematic-and-disciplined-approach gate.
 
 ```drawing
+id: FIG-AUD-00212
 # Three questions before using internal audit's work (AICPA)
 text: Under AICPA auditing standards, the external auditor asks three questions about the internal audit function, in any order. Is it objective? Is it competent? Is its approach systematic and disciplined? If the answer to any of them is no, the auditor cannot use its work. If all three are yes, the auditor can.
 slide: aud/8.9/three/3
@@ -131,6 +132,7 @@ Two qualities decide how much of that work the auditor can use: the **competence
 **Example:** In the integrated audit of Kodiak Corp., an issuer, the auditor plans to use tests of the controls over routine cash disbursements performed by a consulting firm that Kodiak's audit committee hired. It will not use the tests that Kodiak's inventory supervisor performed on the count controls she runs herself, and it performs most of the testing of the controls over Kodiak's warranty reserve, a judgmental estimate, itself.
 
 ```drawing
+id: FIG-AUD-00213
 # How much of others' testing Kodiak's auditor uses (PCAOB)
 text: Controls at Kodiak, an issuer, in three groups under PCAOB standards. For routine cash disbursements, the auditor uses the tests of the consulting firm that the audit committee hired. For the warranty reserve, a judgmental estimate, it does most of the testing itself. For the inventory counts, it uses none of the tests, because the supervisor who did them also runs the controls.
 slide: aud/8.9/much
@@ -226,6 +228,7 @@ When the work arrives, the auditor evaluates whether it is adequate for the audi
 **Example:** The appraiser that Honeycomb & Hollow LLP engaged for its audit of Grizzly Inc. values one office building using occupancy figures from two years ago, although a major tenant has since left. The findings are inconsistent with the vacancy reports the team examined, so Honeycomb asks the appraiser to update the analysis with current occupancy before it evaluates the result.
 
 ```drawing
+id: FIG-AUD-00214
 # When the appraiser's work falls short
 text: Two questions about a specialist's work that is not adequate, under AICPA auditing standards, in either order. If further work by the specialist can fix it, the auditor agrees on that work, as Honeycomb does with the appraiser. If not, but the auditor's own additional procedures can settle the matter, the auditor performs them. If neither does, the auditor faces a scope limitation, which may call for a modified opinion.
 slide: aud/8.9/check/6
@@ -350,6 +353,7 @@ Correcting the acres alone gives 40 × \$130,000 = \$5,200,000, which is already
 - **Impairment loss:** \$6,000,000 - \$4,200,000 = **\$1,800,000**
 
 ```drawing
+id: FIG-AUD-00215
 # Four values for one field
 text: A line from $3.5 million to $7 million. The auditor's appraiser gives a range of $3.8 million to $4.4 million. Management's appraiser, with the facts corrected, gives $4.2 million, inside that range. The field's carrying amount of $6 million is far above it, and the first appraisal, $6.5 million, is higher still.
 slide: aud/8.10/range/4
@@ -473,6 +477,7 @@ A mention of the auditor's own specialist never divides responsibility, under ei
 For a nonissuer, there are two narrow exceptions to the general bar in an unmodified report: when reference to the auditor's specialist is **required by law or regulation**, or when the auditor is engaged to report **key audit matters** and explains in describing one that it used an internal or external specialist. In either case, the reference does not reduce the auditor's sole responsibility for the opinion (and when required by law or regulation, the report explicitly states that it does not).
 
 ```drawing
+id: FIG-AUD-00216
 # May the report mention the auditor's specialist? (AICPA)
 text: Two questions under AICPA auditing standards. If the opinion is modified, the report may mention an external specialist to explain why. If the opinion is unmodified, a reference is allowed only if required by law or regulation, or in describing a key audit matter (internal or external). Otherwise, the report does not mention one.
 slide: aud/8.10/report/3

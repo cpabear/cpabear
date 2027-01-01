@@ -4959,5 +4959,257 @@
   "confirmation-refusal-stop": "At a gray desk, a brown bear places a paw over a sealed white confirmation envelope while a giant panda auditor in a green vest opens a ledger binder with a green magnifying glass.",
   "going-concern-lifeline": "A giant panda auditor in glasses inspecting a white bank loan folder, a miniature white warehouse with a green tag, and a rolled white guarantee scroll lined up on a gray table.",
   "adverse-vs-disclaimer-twin": "A polar bear auditor in a green vest standing between a reading stand with a cracked wax seal and broken scale beam and a second stand holding a padlocked white report folder.",
-  "compilation-review-notes-missing": "A brown bear CPA in a light gray cardigan holding a green divider tab over an open white financial binder with empty pages beside stacked report folders."
+  "compilation-review-notes-missing": "A brown bear CPA in a light gray cardigan holding a green divider tab over an open white financial binder with empty pages beside stacked report folders.",
+  "padlock": {
+    "shape": "square",
+    "shows": "One big closed padlock, a green body with a small charcoal keyhole and a thick silver shackle, standing upright on a small tile, green over brown."
+  },
+  "green-key": {
+    "shape": "square",
+    "shows": "One big bright green key with a round head and two simple teeth, standing upright on its tip on a small tile, green over brown."
+  },
+  "database": {
+    "shape": "square",
+    "shows": "A database as a thing: three thick round discs stacked into one short, wide drum, charcoal, white, and charcoal, each with one small green light on its front, on a small tile, green over brown."
+  },
+  "monitor": {
+    "shape": "square",
+    "shows": "One desktop computer monitor on its stand, charcoal, its screen showing one plain white window with a green top bar and three gray lines, on a small tile, green over brown."
+  },
+  "robot": {
+    "shape": "square",
+    "shows": "One small friendly robot clerk, white with a green chest panel, round charcoal face screen with two plain round eyes, holding a white paper with gray lines, standing upright on a small tile, green over brown."
+  },
+  "funnel": {
+    "shape": "square",
+    "shows": "One big green funnel in a light gray stand, with a few small white paper sheets sliding in at the top and one clean green cube below its spout, on a small tile, green over brown."
+  },
+  "bug": {
+    "shape": "square",
+    "shows": "One big round computer beetle, charcoal with a green stripe down its back, six short legs, and two short feelers, on a small gray tile."
+  },
+  "rocket-ship": {
+    "shape": "square",
+    "shows": "One short, round toy rocket, white with a green nose, green fins, and one round charcoal window, standing upright on a small tile, green over brown."
+  },
+  "approval-seal": {
+    "shape": "square",
+    "shows": "One big round green seal with a scalloped edge, a bold white check mark in its middle, and two short green ribbon tails, standing upright on a small tile, green over brown."
+  },
+  "ticket": {
+    "shape": "square",
+    "shows": "One big paper ticket, white with a green band at one end, a row of small punched holes, and round notches at its sides, standing upright on a small tile, green over brown."
+  },
+  "code-screen": {
+    "shape": "square",
+    "shows": "One open charcoal laptop seen from the front, its dark screen filled with short indented bars in green, white, and gray, like lines of program code but with no letters, on a small tile, green over brown."
+  },
+  "spreadsheet": {
+    "shape": "square",
+    "shows": "One big white sheet with a grid of plain empty cells under a solid green header row, one cell filled with green, standing upright on a small tile, green over brown."
+  },
+  "bar-chart": {
+    "shape": "square",
+    "shows": "A chart of four thick standing bars that rise from left to right, three light gray and the last and tallest one green, on a small tile, green over brown."
+  },
+  "lightbulb": {
+    "shape": "square",
+    "shows": "One big light bulb of clear white glass, glowing softly, with a green loop inside and a charcoal screw base, standing upright on a small tile, green over brown."
+  },
+  "unplugged": {
+    "shape": "square",
+    "shows": "A charcoal electric plug on a thick green cord lying pulled out just beside a white wall socket block, a clear gap between the two, on a small tile, green over brown."
+  },
+  "power-button": {
+    "shape": "square",
+    "shows": "One big round push button, green in a charcoal ring, with a simple white power symbol (a circle open at the top with one short upright bar) on it, set in a white block, on a small tile, green over brown."
+  },
+  "hard-drive": {
+    "shape": "square",
+    "shows": "One computer hard drive with its cover off: a charcoal case with one shiny silver disc and a small reading arm, and one green edge, standing tilted toward the viewer on a small tile, green over brown."
+  },
+  "router": {
+    "shape": "square",
+    "shows": "One white internet router box with two upright charcoal antennas and a row of small green lights on its front, on a small tile, green over brown."
+  },
+  "smartphone": {
+    "shape": "square",
+    "shows": "One big charcoal smartphone, its screen plain white with a grid of a few green and gray rounded squares, standing upright on a small tile, green over brown."
+  },
+  "television": {
+    "shape": "square",
+    "shows": "One wide charcoal television on two short legs, its screen showing a plain white play triangle on solid green, on a small tile, green over brown."
+  },
+  "siren": {
+    "shape": "square",
+    "shows": "One alarm beacon: a big glowing green dome lamp on a thick charcoal round base, on a small tile, green over brown."
+  },
+  "radar": {
+    "shape": "square",
+    "shows": "One big white radar dish on a charcoal stand, tilted up to one side, with a green tip at its middle, on a small tile, green over brown."
+  },
+  "compass": {
+    "shape": "square",
+    "shows": "One big round compass, charcoal rim and white face with plain gray ticks and no letters, its needle half green and half charcoal, standing tilted toward the viewer on a small tile, green over brown."
+  },
+  "phishing": {
+    "shape": "square",
+    "shows": "One white envelope with a green seal caught on a large silver fish hook that hangs on a thin line from above, over a small tile, green over brown."
+  },
+  "closed-door": {
+    "shape": "square",
+    "shows": "One solid green door, closed, with a silver round knob, in a thick white door frame, standing upright on a small tile, green over brown."
+  },
+  "open-door": {
+    "shape": "square",
+    "shows": "One green door standing wide open in a thick white door frame, with plain darkness behind it, standing upright on a small tile, green over brown."
+  },
+  "eraser": {
+    "shape": "square",
+    "shows": "One big green and white rubber eraser lying on a white sheet of paper with gray lines, half of the lines rubbed out, with a few crumbs beside it, on a small tile, green over brown."
+  },
+  "crown": {
+    "shape": "square",
+    "shows": "One big silver crown with five plain points and green round gems, on a small green cushion on a small gray tile."
+  },
+  "network": {
+    "shape": "square",
+    "shows": "A small computer network as things: one green cube in the middle joined by thick gray cables to four small charcoal computer boxes around it, on a small gray tile."
+  },
+  "moon": {
+    "shape": "square",
+    "shows": "One big light gray crescent moon standing over a small dark charcoal tile with two tiny white stars beside it."
+  },
+  "bell": {
+    "shape": "square",
+    "shows": "One big green hand bell with a wooden handle, standing upright on a small tile, green over brown."
+  },
+  "medal": {
+    "shape": "square",
+    "shows": "One big round silver medal with a plain star on it, hanging from a wide green ribbon on a small wooden stand, on a small tile, green over brown."
+  },
+  "clock": {
+    "shape": "square",
+    "shows": "One big round wall clock seen from the front, a thick green rim, a plain white face with four charcoal ticks and no numbers, and two charcoal hands. Nothing else, and no tile."
+  },
+  "coin": {
+    "shape": "square",
+    "shows": "One big thick round coin standing on its edge and seen almost from the front, bright green with a lighter green rim and a plain raised square in its middle. Nothing else, and no tile."
+  },
+  "box": {
+    "shape": "square",
+    "shows": "One closed brown cardboard box with a strip of green tape across its top. Nothing else, and no tile."
+  },
+  "target": {
+    "shape": "square",
+    "shows": "One big round target with white and green rings and one charcoal arrow stuck in its middle, on a small wooden stand on a small tile, green over brown."
+  },
+  "price-tag": {
+    "shape": "square",
+    "shows": "One big blank green price tag with a round hole and a loop of white string, standing upright on a small tile, green over brown."
+  },
+  "puzzle-fit": {
+    "shape": "square",
+    "shows": "Four big jigsaw puzzle pieces lying together as a square, three light gray and one green, the green one just dropping into its place, on a small tile, green over brown."
+  },
+  "firewall": {
+    "shape": "square",
+    "shows": "One short, thick brick wall, charcoal bricks with light gray joints, with one closed green gate in its middle, on a small tile, green over brown."
+  },
+  "keyboard": {
+    "shape": "square",
+    "shows": "One white computer keyboard with plain blank keys and one big green key at its right end, lying tilted toward the viewer on a small tile, green over brown."
+  },
+  "id-badge": {
+    "shape": "square",
+    "shows": "One big white identity card on a green neck strap, with a plain gray picture of a bear's head and shoulders and two gray lines, standing upright on a small tile, green over brown."
+  },
+  "gauge": {
+    "shape": "square",
+    "shows": "One big round dial gauge in a charcoal case, a white face with an arc of light gray and green and one charcoal needle that points into the green part, no numbers, standing upright on a small tile, green over brown."
+  },
+  "cycle": {
+    "shape": "square",
+    "shows": "Two thick curved arrows, one green and one charcoal, chasing each other around to make one circle, standing upright on a small tile, green over brown."
+  },
+  "control-panel": {
+    "shape": "square",
+    "shows": "One charcoal control panel, tilted toward the viewer, with three white slider tracks and a big green knob on each at a different height, on a small tile, green over brown."
+  },
+  "brown-portrait": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a white shirt and a green tie, seen from the front. Only the head, shoulders, and upper chest, cut off cleanly below, like a portrait bust, large in the picture, and no tile."
+  },
+  "panda-portrait": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sweater, seen from the front. Only the head, shoulders, and upper chest, cut off cleanly below, like a portrait bust, large in the picture, and no tile."
+  },
+  "polar-portrait": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a charcoal suit jacket, a white shirt, and a green tie, seen from the front. Only the head, shoulders, and upper chest, cut off cleanly below, like a portrait bust, large in the picture, and no tile."
+  },
+  "brown-clerk": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a gray cardigan over a white shirt, with a green pencil behind one ear, seen from the front. Only the head, shoulders, and upper chest, cut off cleanly below, like a portrait bust, large in the picture, and no tile."
+  },
+  "panda-manager": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal suit jacket and a white shirt with round charcoal glasses, seen from the front. Only the head, shoulders, and upper chest, cut off cleanly below, like a portrait bust, large in the picture, and no tile."
+  },
+  "polar-clerk": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green vest over a white shirt, seen from the front. Only the head, shoulders, and upper chest, cut off cleanly below, like a portrait bust, large in the picture, and no tile."
+  },
+  "brown-admin": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green hooded sweatshirt with a charcoal headset and a small microphone, seen from the front. Only the head, shoulders, and upper chest, cut off cleanly below, like a portrait bust, large in the picture, and no tile."
+  },
+  "bear-trio": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda",
+      "polar"
+    ],
+    "shows": "A brown bear in a green sweater in front, with a giant panda in a gray sweater at its left and a polar bear in a charcoal jacket at its right, standing close together. Only the head, shoulders, and upper chest, cut off cleanly below, like a portrait bust, large in the picture, and no tile."
+  },
+  "bear-cubs": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "Two small brown bear cubs side by side, one in a green sweater and one in a gray sweater, seen from the front. Only their heads, shoulders, and upper chests, cut off cleanly below, like a portrait bust, large in the picture, and no tile."
+  },
+  "elder-bears": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "Two elderly brown bears side by side, a little gray around their muzzles, one with round glasses and a green cardigan and one in a gray shawl, seen from the front. Only their heads, shoulders, and upper chests, cut off cleanly below, like a portrait bust, large in the picture, and no tile."
+  },
+  "mop-bucket": {
+    "shape": "square",
+    "shows": "One green mop with white strings standing in a gray cleaning bucket on small wheels, on a small tile, green over brown."
+  }
 }

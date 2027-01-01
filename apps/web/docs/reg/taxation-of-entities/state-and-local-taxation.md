@@ -34,6 +34,7 @@ P.L. 86-272 is a federal statute that limits a state's power to impose a **net i
 > **Example:** Bear Co. is based in Illinois and sends sales representatives into Indiana to solicit orders for the widgets it manufactures. Every order is approved in Illinois and shipped from Illinois. Under P.L. 86-272, Indiana cannot impose its income tax on Bear Co. If Bear Co. also began performing consulting services for Indiana customers, the protection would not cover that activity, and Indiana could tax Bear Co.
 
 ```drawing
+id: FIG-REG-00275
 # When P.L. 86-272 protects a company
 text: Three questions about what the company does in the state. Are the orders for goods, which the law calls tangible personal property? Is asking for orders all it does there? Are the orders approved and filled from outside the state? A no to any of them means no protection. Three yeses mean that the state cannot tax its net income.
 slide: reg/14.2/shield/2
@@ -214,6 +215,7 @@ Property that was never part of the business is different. Gain on land held onl
 Suppose that the states' formulas give 50% of Bear's business income to State A, 25% to State B, and 25% to State C:
 
 ```drawing
+id: FIG-REG-00276
 # The building's use decides which states tax the gain
 text: Two bars of Bear's $600,000 gain. If the business used the warehouse, the gain is shared: $300,000 to State A, $150,000 to State B, and $150,000 to State C. If Bear only rented the building out as an investment, all $600,000 goes to State C, where it stands.
 slide: reg/14.3/tests/4
@@ -306,6 +308,7 @@ Assigning sales of goods to the state of delivery leaves a gap when the seller i
 > **Example:** Polar Co. ships all of its products from its only factory, in State A. Of its \$10,000,000 of sales, \$3,000,000 are delivered to customers in State A, \$5,000,000 to customers in State B, where Polar has a sales office and files returns, and \$2,000,000 to customers in State C, where Polar's only activity is soliciting orders. P.L. 86-272 protects Polar in State C, so if State A has a throwback rule, those sales are thrown back to State A. Its State A sales factor is (\$3,000,000 + \$2,000,000) ÷ \$10,000,000 = 50%, instead of 30%.
 
 ```drawing
+id: FIG-REG-00277
 # State C's sales move to State A, and the total stays the same
 text: Two bars of Polar's $10,000,000 of sales. By delivery, State A has $3,000,000, or 30%, State C $2,000,000, and State B $5,000,000. With State A's throwback rule, State A has $5,000,000, or 50%, since State C's sales count there, and State B still has $5,000,000.
 slide: reg/14.4/back/2
@@ -394,6 +397,7 @@ Most states have moved away from equal weighting. Some **double-weight the sales
 The single sales factor was once the exception. Moorman, which made animal feed in Illinois, sold about 20% of its goods in Iowa, and Iowa's formula counted only sales. According to a dissent in the case, 44 of the 45 other states with a corporate income tax used three factors. Moorman argued that Iowa's formula was unconstitutional, and in 1978 the [Supreme Court](https://www.law.cornell.edu/supremecourt/text/437/267) ruled for Iowa. Now most states do what Iowa did. For 2026, the [Tax Foundation](https://taxfoundation.org/tax-basics/apportionment/), a private research group, sorts the states by their main formula this way:
 
 ```drawing
+id: FIG-REG-00278
 # In 2026, most states count sales alone
 text: States by their main apportionment formula for 2026. Thirty-seven use sales alone, six use three equal factors, and two give sales half of the weight.
 slide: reg/14.4/why/3
@@ -521,6 +525,7 @@ Other states use **separate entity reporting**, in which each corporation files 
 Suppose that Panda Manufacturing's own books show \$300,000 of income and Panda Sales' show \$1,700,000. On separate returns, California would start from the \$300,000. With combined reporting, it starts from the group's \$2,000,000 and takes its share of that:
 
 ```drawing
+id: FIG-REG-00279
 # California starts from the income of both
 text: Two buildings. Panda Manufacturing, in California, has $300,000 of income and sells everything it makes to Panda Sales, in Nevada, which has $1,700,000. Combined reporting adds the two, and California apportions the $2,000,000.
 slide: reg/14.4/extra

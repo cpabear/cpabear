@@ -22,6 +22,7 @@ They are **necessary but not sufficient** evidence. They never replace procedure
 **Example:** In auditing Bear Co.'s revenue, the auditor tests contracts, shipments, and cash receipts. The auditor also asks Bear Co.'s CEO and CFO to represent in writing that there are no side agreements with customers that change the terms of the recorded sales. The representation supports, but does not replace, the revenue testing.
 
 ```drawing
+id: FIG-AUD-00331
 # The letter adds to the evidence, and replaces none of it
 text: A scale on which a stack of audit evidence outweighs a letter. When Bear Co. writes that it has no side agreements with customers, the auditor still tests contracts, shipments, and cash receipts. When a company writes that it will hold a bond to maturity, the auditor still looks at what it did with earlier bonds.
 slide: aud/12.4/worth/2
@@ -73,11 +74,12 @@ Management also often states that its representations are made **"to the best of
 **Example:** Bear Co.'s CFO cannot personally know whether any salesperson made side agreements with customers, so before signing the letter she asks the controllers of Bear's three divisions. The letter, signed by the CEO and CFO, states that the representations are made to the best of their knowledge and belief, after making the inquiries they considered necessary. The auditor accepts it, because the signers have the responsibility and knowledge the standard requires.
 
 ```drawing
+id: FIG-AUD-00332
 # They may ask others, but they sign it themselves
 text: Three steps in a row. Bear Co.'s three division controllers tell the CFO what they know. The CEO and the CFO sign the representation letter. The letter goes to the auditor.
 slide: aud/12.4/who
 svg h=370
-<g><icon name="user" x="70" y="140" size="92" /><icon name="user" x="170" y="140" size="92" /><icon name="user" x="270" y="140" size="92" /><text x="170" y="320" text-anchor="middle" font-weight="500">Three controllers</text></g>
+<g><picture name="bear-trio" x="170" y="260" width="320" height="250" /><text x="170" y="320" text-anchor="middle" font-weight="500">Three controllers</text></g>
 <g><picture name="two-signers" x="860" y="260" width="380" height="260" /><text x="860" y="320" text-anchor="middle" font-weight="500">The CFO and the CEO</text></g>
 <g><picture name="audit" x="1530" y="260" width="260" height="250" /><text x="1530" y="320" text-anchor="middle" font-weight="500">The auditor</text></g>
 <road y="140" from="370" to="640" />
@@ -86,7 +88,7 @@ svg h=370
 <text x="1225" y="204" text-anchor="middle">A signed letter</text>
 [phone]
 svg w=760 h=740
-<g><icon name="user" x="46" y="50" size="80" /><icon name="user" x="130" y="50" size="80" /><icon name="user" x="214" y="50" size="80" /><text x="330" y="80" font-weight="500">Three controllers</text><text class="ax" x="330" y="126">Tell what they know</text></g>
+<g><picture name="bear-trio" x="130" y="170" width="250" height="170" /><text x="330" y="80" font-weight="500">Three controllers</text><text class="ax" x="330" y="126">Tell what they know</text></g>
 <g><picture name="two-signers" x="130" y="430" width="260" height="200" /><text x="330" y="320" font-weight="500">The CFO and the CEO</text><text class="ax" x="330" y="366">Sign the letter</text></g>
 <g><picture name="audit" x="130" y="720" width="210" height="210" /><text x="330" y="600" font-weight="500">The auditor</text><text class="ax" x="330" y="646">Receives it</text></g>
 ```
@@ -144,6 +146,7 @@ The auditor requests additional representations when they are needed to support 
 **Materiality.** Many representations may be limited to matters that are material, individually or collectively, provided management and the auditor have reached an understanding of what material means for this purpose; representation letters often include a paragraph defining it. Materiality does not limit representations that are not tied to amounts in the financial statements, such as management's acknowledgment of its responsibilities or the availability of all records. Nor does it limit representations about fraud involving management or employees with significant roles in internal control, because any such fraud matters to the audit regardless of its size (PCAOB standards state this explicitly).
 
 ```drawing
+id: FIG-AUD-00333
 # Where the letter may say "material," and where it may not
 text: Two columns. Representations about amounts, such as lawsuits, estimates, and subsequent events, may be limited to material matters once both sides agree on what that means. Management's responsibilities, the availability of all records, and fraud by management or by people with key roles in internal control may not.
 slide: aud/12.4/lines/4
@@ -188,6 +191,7 @@ Whether an item is a misstatement is the auditor's judgment, not management's. T
 **Example:** Kodiak Partners' summary lists four uncorrected misstatements totaling \$90,000, against materiality of \$200,000. Management agrees with three of them but argues that a \$40,000 understatement of its warranty liability is not a misstatement, because its own estimate is reasonable. The letter keeps the item on the summary and adds management's reasons for disagreeing. The auditor is not persuaded, evaluates all \$90,000, and concludes that the uncorrected misstatements are not material.
 
 ```drawing
+id: FIG-AUD-00334
 # The disputed $40,000 still counts
 text: Two bars drawn to the same scale. Kodiak's uncorrected misstatements are $90,000: three items of $50,000 in all, which management accepts, and $40,000 for the warranty, which it disputes. The auditor evaluates all $90,000 against materiality of $200,000.
 slide: aud/12.4/marks/2
@@ -278,6 +282,7 @@ The representation letter is dated **as of the date of the auditor's report**, n
 Suppose that Polar Inc.'s year ends on December 31 and its auditor's report is dated March 6. A letter dated December 31 would say nothing about the next nine weeks, when a lawsuit could be filed or a customer could fail.
 
 ```drawing
+id: FIG-AUD-00335
 # The letter has to reach the date of the report
 text: A timeline from Polar's year-end on December 31 to its auditor's report on March 6. A letter dated December 31 stops at year-end and leaves a gap of nine weeks. A letter dated March 6 covers the whole time to the report.
 slide: aud/12.4/who/3
@@ -337,6 +342,7 @@ If the auditor has concerns about the competence, integrity, or ethical values o
 Suppose that Panda Industries' letter says that every related party has been disclosed. Then the auditor learns from an invoice file that one of Panda's suppliers belongs to the CEO's sister, which nobody had mentioned. The immediate families of management are related parties, so the letter and the file disagree. The auditor cannot settle the matter by believing the letter. It asks management to identify every transaction with the supplier, tests those transactions, and considers whether the rest of the letter can be relied on.
 
 ```drawing
+id: FIG-AUD-00336
 # The letter says one thing, and the file says another
 text: Two papers side by side. Panda's letter says that all related parties were disclosed. The invoice file shows that the CEO's sister owns one of Panda's suppliers, which management did not disclose.
 slide: aud/12.4/worth/3
@@ -375,6 +381,7 @@ If management does not provide one or more requested representations, the audito
 The consequences depend on which representations are involved. If management will not provide the representations about **its responsibilities** (preparing the financial statements, maintaining internal control, providing information and access, and recording all transactions), or if the auditor concludes that those representations are unreliable because of serious doubts about management's integrity, the auditor **disclaims an opinion or withdraws** from the engagement. Without those representations, the foundation of the audit is missing. If management refuses some other representation, the auditor evaluates its importance; the result may be a qualified opinion or a disclaimer. PCAOB standards reach a similar result for issuers: a refusal is a scope limitation that precludes an unqualified opinion and is ordinarily sufficient to cause the auditor to disclaim or withdraw, although, depending on the representation and the circumstances, the auditor may conclude that a qualified opinion is appropriate.
 
 ```drawing
+id: FIG-AUD-00337
 # For a nonissuer, it matters which representation is missing
 text: Three questions under the AICPA's standards, in order. Did management give the representations about its responsibilities? Does the auditor believe them? A no to either means a disclaimer or withdrawal. Did management give the other representations? If not, the result may be a qualified opinion or a disclaimer.
 slide: aud/12.4/refuse/2

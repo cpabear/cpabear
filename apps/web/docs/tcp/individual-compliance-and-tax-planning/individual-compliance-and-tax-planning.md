@@ -131,6 +131,7 @@ Any option that does not meet the ISO rules is a **nonqualified stock option**. 
 If Riley's options above had been NQSOs, Riley would report \$30,000 of wages at exercise. A later sale at \$70 per share would produce \$20,000 of capital gain, long-term if Riley held the shares more than 1 year after exercise.
 
 ```drawing
+id: FIG-TCP-00001
 # Riley's $50,000 gain, taxed in two ways
 text: Riley's $50,000 gain on 1,000 Polar Inc. shares under two kinds of options, with an exercise price of $20, a value of $50 at exercise, and a sale at $70. With an incentive stock option held long enough, the whole $50,000 is long-term capital gain. With a nonqualified option, $30,000 is wages at exercise, and $20,000 is capital gain at the sale.
 stack max=50000 Incentive stock option, held long enough
@@ -197,6 +198,7 @@ With or without the election, the employee's basis in the shares is the amount p
 > Total income is the same either way. The election converts \$35,000 of ordinary income into long-term capital gain. The price is paying tax on \$5,000 at grant, with no deduction if Casey later forfeits the shares.
 
 ```drawing
+id: FIG-TCP-00002
 # Casey's election turns ordinary income into capital gain
 text: Casey's $60,000 of income from 1,000 Bear Co. shares, without and with a Section 83(b) election. Without it, $40,000 is ordinary income and $20,000 is long-term capital gain. With it, only $5,000 is ordinary income and $55,000 is long-term capital gain.
 columns h=440 $ stacked
@@ -320,6 +322,7 @@ The AMT is a second tax computation that runs alongside the regular one. It star
 OBBBA made the larger TCJA exemption permanent but made it disappear faster at high incomes. Starting in 2026, the exemption is reduced by 50 cents (previously 25 cents) for each dollar of AMTI above the phase-out threshold, and the threshold was reset to \$500,000 (\$1,000,000 for joint filers) for 2026, indexed starting in 2027 (\$515,950 and \$1,031,900 for 2027). The exemption amounts are indexed (for 2026, \$90,100 single and \$140,200 joint; for 2027, \$93,000 and \$144,700). The faster phase-out means a large ISO exercise is more likely to trigger AMT than it was in 2025.
 
 ```drawing
+id: FIG-TCP-00003
 # The AMT exemption now fades twice as fast
 text: The 2026 exemption for a single filer, by AMTI. It is $90,100 up to $500,000 of AMTI. At the new rate of 50 cents for each dollar over that, it is gone at $680,200. At the old rate of 25 cents, it would last until $860,400.
 chart h=460 x=400..900 y=0..100:25 $ xt="500 $500, 680.2 $680.2, 860.4 $860.4"
@@ -431,6 +434,7 @@ The credit carries forward indefinitely, with no carryback. In a later year it r
 > **Example:** Riley pays \$12,000 of AMT for 2026, all of it caused by an ISO exercise, so the whole \$12,000 becomes a credit. In 2027, Riley's regular tax is \$46,000 and tentative minimum tax is \$41,000. Riley uses \$5,000 of the credit, pays \$41,000, and carries the other \$7,000 to 2028.
 
 ```drawing
+id: FIG-TCP-00004
 # The credit stops at the tentative minimum tax
 text: Riley's regular tax of $46,000 for 2027 and the $12,000 credit from 2026. The credit can bring the tax down only to the tentative minimum tax of $41,000, so Riley uses $5,000 of it. The other $7,000 is carried to 2028.
 stack max=46000 Riley's regular tax for 2027: $46,000
@@ -502,6 +506,7 @@ The child's unearned income (interest, dividends, capital gains, and other inves
 > | Total | | **\$871** |
 
 ```drawing
+id: FIG-TCP-00005
 # Only the top layer is taxed at Dana's rate
 text: The child's $5,000 of interest, in three layers. The first $1,350 is not taxed. The next $1,350 is taxed at the child's 10%, for $135. The last $2,300 is taxed at Dana's 32%, for $736. The total tax is $871.
 svg h=440
@@ -664,6 +669,7 @@ Two rules surprise people. First, the exclusion does not remove income from the 
 > **Example:** Kodiak Partners sends Avery, a U.S. citizen, to work in Germany for all of 2026 at a salary of \$150,000. Avery meets the physical presence test and elects the exclusion (\$132,900 for 2026). Only \$17,100 of salary is taxable, but it is taxed at the rates that apply to income between \$132,900 and \$150,000, not at the 10% and 12% rates. When the foreign country's tax rate is higher than the U.S. rate, the foreign tax credit alone often eliminates U.S. tax on the salary, so the exclusion adds little.
 
 ```drawing
+id: FIG-TCP-00006
 # The excluded pay still fills the low brackets
 text: Avery's $150,000 salary. The first $132,900 is excluded, but it still uses up the low brackets. The last $17,100 is taxed at the rates that apply above $132,900.
 stack max=150000 Avery's salary: $150,000

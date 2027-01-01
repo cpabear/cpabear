@@ -14,6 +14,7 @@ When a U.S. company sells to a customer in London and agrees to be paid in pound
 Every entity has a **functional currency**, the currency of the primary economic environment in which it operates. For a U.S. company, that is usually the U.S. dollar (USD). A **foreign currency transaction** is a transaction **denominated** (to be settled) in a currency other than the functional currency, such as a sale invoiced in pounds or a purchase payable in yen. What matters is the currency of settlement, not where the customer is: a sale to a British customer invoiced in dollars is not a foreign currency transaction for a U.S. company, because its receivable is fixed in dollars and the customer bears the exchange risk. The same test applies to borrowing and lending: a loan that must be repaid in euros is a foreign currency transaction for a U.S. company, even if the lender is a U.S. bank.
 
 ```drawing
+id: FIG-FAR-00298
 # Is it a foreign currency transaction? Look at the money
 text: Three pictures. A sale to a customer in London who pays in pounds is a foreign currency transaction for a U.S. company. A sale to a customer in London who pays in dollars is not. A loan from a U.S. bank that is repaid in euros is one.
 slide: far/14.5/counts/2
@@ -59,6 +60,7 @@ The accounting is the same with either quote, but the arithmetic differs. To con
 Bear Co. owes a supplier ¥3,000,000, recorded when the rate was 150 yen per dollar, at ¥3,000,000 ÷ 150 = \$20,000. At year-end the rate is 160 yen per dollar. The yen has weakened, so the payable falls to ¥3,000,000 ÷ 160 = \$18,750, and Bear reports a \$1,250 transaction gain.
 
 ```drawing
+id: FIG-FAR-00299
 # The quote goes up, and Bear owes fewer dollars
 text: Two bars for the same debt of ¥3,000,000. At 150 yen for a dollar, it is $20,000. At 160 yen for a dollar, it is $18,750, so $1,250 is a gain.
 slide: far/14.5/quote/2
@@ -103,6 +105,7 @@ The transaction date is the date on which the transaction is recorded under GAAP
 Bear Co. orders a machine from a manufacturer in Germany on November 1 for €100,000, when the spot rate is \$1.08/€. The machine is shipped FOB destination and arrives on December 1, when the rate is \$1.10/€, and Bear pays on January 15. Bear records nothing on November 1. On December 1 it records the machine and the payable at €100,000 × \$1.10 = \$110,000. The machine stays at \$110,000 however the euro moves before Bear pays; only the payable changes.
 
 ```drawing
+id: FIG-FAR-00300
 # The order is not recorded, and the arrival is
 text: A timeline. On November 1, Bear orders the machine at a rate of $1.08 and records nothing. On December 1, the machine arrives at a rate of $1.10, and Bear records $110,000. On January 15, Bear pays. From December 1 on, the payable moves with the rate.
 slide: far/14.5/record
@@ -244,6 +247,7 @@ Dr. Foreign currency loss[lo]   7,000
 Over the life of the transaction, Bear Co. recognized a \$5,000 gain in the first year and a \$7,000 loss in the second, a net loss of \$2,000. That equals the difference between the \$130,000 recorded at the sale and the \$128,000 actually collected.
 
 ```drawing
+id: FIG-FAR-00301
 # Each year has its own part of the change
 text: A line chart of the £100,000 receivable in dollars. It is $130,000 on November 1, at $1.30 for a pound. It rises to $135,000 on December 31, at $1.35, a gain of $5,000 for the first year. It falls to $128,000 on February 1, at $1.28, a loss of $7,000 for the second year.
 slide: far/14.5/settle/2
@@ -319,6 +323,7 @@ Dr. Accounts payable[l] 72,000
 The inventory stays at its original \$70,000 cost throughout.
 
 ```drawing
+id: FIG-FAR-00302
 # The payable moves, and the inventory does not
 text: A line chart. The payable of ¥10,000,000 is $70,000 on December 1, $72,000 on December 31, a loss of $2,000, and $69,000 on January 30, a gain of $3,000. The inventory stays at $70,000 the whole time.
 slide: far/14.5/yearend
@@ -384,6 +389,7 @@ Dr. Foreign currency loss[lo] 60,000
 Bear reports interest expense of \$16,800 and a transaction loss of \$60,600 for the year.
 
 ```drawing
+id: FIG-FAR-00303
 # Three rates in one loan
 text: A timeline from October 1 to December 31. On October 1, a euro is $1.10, and Bear owes $1,100,000. Interest expense builds up over the three months at the average rate of $1.12. On December 31, a euro is $1.16, and Bear owes $1,160,000 and $17,400 of interest.
 slide: far/14.5/loan/3

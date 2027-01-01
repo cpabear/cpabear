@@ -87,6 +87,7 @@ A legally separate organization is a **component unit** of a primary government 
 **3. Misleading to exclude.** The nature and significance of the relationship is such that leaving the organization out would make the reporting entity's statements **misleading**. GASB 39 applies this idea to legally separate, tax-exempt organizations such as foundations. Such an organization is a discretely presented component unit if all three of these are true: its resources are entirely or almost entirely for the direct benefit of the primary government, its component units, or its constituents; the primary government or its component units are entitled to, or can otherwise access, a majority of those resources; and those resources are significant to the primary government.
 
 ```mermaid
+%% FIG-BAR-00210
 flowchart TD
     A["Legally separate<br/>organization"] --> B{"Appoints voting majority,<br/>plus impose will or<br/>benefit or burden?"}
     B -->|Yes| CU["Component unit"]
@@ -98,6 +99,7 @@ flowchart TD
 ```
 
 ```drawing
+id: FIG-BAR-00211
 # Choosing the board is not enough by itself
 text: What makes a legally separate organization a component unit through appointment. The city appoints most of the board, and it can also either impose its will on the organization or share in its gains or debts.
 svg h=360
@@ -219,6 +221,7 @@ A blended component unit's funds are reported as funds of the primary government
 **Example:** A city creates a **Building Authority** whose only purpose is to issue bonds to build facilities for the city. The city council serves as the Authority's board, and the city's lease payments will repay all of the Authority's debt. The Authority is blended, because its debt will be repaid entirely with the city's resources (and it exclusively benefits the city).
 
 ```mermaid
+%% FIG-BAR-00212
 flowchart TD
     CU["Component unit"] --> Q1{"Same governing body, plus<br/>benefit or burden or<br/>operational responsibility?"}
     Q1 -->|Yes| BL["Blended"]
@@ -302,16 +305,17 @@ Discretely presented component units appear **only** in the government-wide stat
 | **Fiduciary component unit** | Not included | Reported in the fiduciary fund statements |
 
 ```drawing
+id: FIG-BAR-00213
 # Discretely presented units get columns of their own
 text: The columns of the government-wide statements. Governmental activities and business-type activities make up the primary government, and blended component units are counted inside them. The Housing Authority, which is discretely presented, stands to the right in a column of its own.
 svg h=440
-<rect x="0" y="0" width="500" height="330" fill="var(--track)" /><rect x="512" y="0" width="500" height="330" fill="var(--track)" /><rect x="1180" y="0" width="500" height="330" fill="var(--tint)" />
+<rect x="0" y="0" width="500" height="330" fill="var(--track)" /><rect x="512" y="0" width="500" height="330" fill="var(--track)" /><rect x="1180" y="0" width="500" height="330" fill="#ecffef" />
 <picture name="government" x="250" y="220" width="290" height="190" /><picture name="well-pump" x="762" y="220" width="200" height="190" /><picture name="apartments" x="1430" y="220" width="220" height="200" />
 <text x="250" y="286" text-anchor="middle">Governmental activities</text><text x="762" y="286" text-anchor="middle">Business-type activities</text><text x="1430" y="286" text-anchor="middle" font-weight="500">Housing Authority</text>
 <text x="506" y="396" text-anchor="middle" class="ax">The primary government, with its blended units</text><text x="1430" y="396" text-anchor="middle" class="ax">Discretely presented</text>
 [phone]
 svg h=840 w=760
-<rect x="0" y="0" width="760" height="230" fill="var(--track)" /><rect x="0" y="242" width="760" height="230" fill="var(--track)" /><rect x="0" y="590" width="760" height="230" fill="var(--tint)" />
+<rect x="0" y="0" width="760" height="230" fill="var(--track)" /><rect x="0" y="242" width="760" height="230" fill="var(--track)" /><rect x="0" y="590" width="760" height="230" fill="#ecffef" />
 <picture name="government" x="150" y="205" width="230" height="170" /><picture name="well-pump" x="150" y="447" width="180" height="170" /><picture name="apartments" x="150" y="800" width="180" height="180" />
 <text x="300" y="130">Governmental activities</text><text x="300" y="372">Business-type activities</text>
 <text x="0" y="530" class="ax">Blended units are counted in here</text>
@@ -442,6 +446,7 @@ The measurement works like the equity method in business accounting. The governm
 For example, Bear City pays \$4,000,000 for a 40% equity interest in the Bear Valley Landfill Authority, a joint venture. In the first year the authority's net position increases by \$1,000,000, and it distributes \$250,000 to the city. The city reports its investment at \$4,000,000 + (40% × \$1,000,000) - \$250,000 = \$4,150,000. The notes describe the joint venture, the city's ongoing financial interest or responsibility, and where the joint venture's own financial statements can be obtained.
 
 ```drawing
+id: FIG-BAR-00214
 # A distribution makes the investment smaller
 text: Bear City's investment in the Bear Valley Landfill Authority over the first year. It starts at the $4,000,000 that the city paid, goes up by $400,000, the city's 40% share of the increase in net position, and goes down by the $250,000 distribution. It ends at $4,150,000.
 bridge h=420 lines=2 min=3000000 $
@@ -510,6 +515,7 @@ Bear City has relationships with four organizations:
 | County Library District | No: the city does not appoint the board and the district is fiscally independent | Not part of the reporting entity |
 
 ```drawing
+id: FIG-BAR-00215
 # Four organizations end up in four different places
 text: Where Bear City reports four organizations. The Parking Garage Corp. is blended with the city. The Transit Authority is discretely presented, in a column of its own. The Arts Foundation appears only in a note. The County Library District is left out.
 cards h=200

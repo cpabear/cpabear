@@ -170,6 +170,7 @@ Cr. Cash[a] 5,000,000
 The trade name and the goodwill are both indefinite-lived and will be tested for impairment. The customer relationships are finite-lived and will be amortized.
 
 ```drawing
+id: FIG-BAR-00091
 # Goodwill is the rest of the price
 text: The $5,000,000 that Bear Co. pays for Cub Entertainment. Cub's identifiable net assets have a fair value of $2,800,000, which is $4,600,000 of assets less $1,800,000 of liabilities. The other $2,200,000 is goodwill.
 stack max=5000000 $5,000,000 for Cub Entertainment
@@ -280,6 +281,7 @@ The indefinite-lived test is **one step**: fair value against carrying amount. D
 :::
 
 ```drawing
+id: FIG-BAR-00092
 # One comparison sets Polar's loss
 text: Polar Inc.'s trademark. Its carrying amount is $760,000 and its fair value $580,000, so Polar records an impairment loss of $180,000, and the new carrying amount is $580,000.
 columns h=340 max=800000 $
@@ -320,6 +322,7 @@ The impairment test for an indefinite-lived intangible other than goodwill compa
 Goodwill cannot be sold or valued on its own, so it is tested at the level of a **reporting unit**: an operating segment or one level below it (a component). Goodwill is assigned to reporting units at the acquisition date.
 
 ```mermaid
+%% FIG-BAR-00093
 flowchart TD
     A["Annual test or<br/>triggering event"] --> B{"Optional qualitative<br/>assessment"}
     B -->|"More likely than not<br/>FV below carrying"| C["Quantitative test"]
@@ -340,6 +343,7 @@ $$
 Under this single-step test (**ASC 350**), there is no second step to compute an "implied fair value" of goodwill, and a shortfall larger than goodwill is not pushed onto the unit's other assets; goodwill simply goes to zero. The annual test can be performed at any time of year, as long as it is the same time each year.
 
 ```drawing
+id: FIG-BAR-00094
 # The unit is tested with its goodwill inside
 text: What the goodwill test compares. The carrying amount of the reporting unit, which is its identifiable net assets and its goodwill, is compared with the fair value of the whole unit. The part of the carrying amount above fair value is the impairment loss, but the loss is no more than the goodwill.
 svg h=214
@@ -460,6 +464,7 @@ Cr. Goodwill[a] 350,000
 Bear Co.'s tax advisory reporting unit has identifiable net assets of \$6,000,000 and goodwill of \$2,500,000, a carrying amount of \$8,500,000. Its fair value is \$9,200,000. Fair value exceeds carrying amount, so there is no impairment and no entry.
 
 ```drawing
+id: FIG-BAR-00095
 # Polar's loss stops at its goodwill
 text: Two shortfalls. Bear Co.'s reporting unit is carried $600,000 above its fair value and has $1,200,000 of goodwill, so the whole $600,000 is an impairment loss. Polar Inc.'s unit is $500,000 above its fair value but has only $300,000 of goodwill, so the loss is $300,000, and the other $200,000 is not recognized by the goodwill test.
 stack max=600000 Bear Co., with $1,200,000 of goodwill
@@ -655,6 +660,7 @@ Cr. Gain on Disposal[g] 160,000
 The \$360,000 of goodwill that remains with the reporting unit is then tested for impairment.
 
 ```drawing
+id: FIG-BAR-00096
 # The business sold takes its share of goodwill
 text: Bear Co.'s gain on the sale of a business, in thousands of dollars. The price is 1,500. The net assets sold are 1,100, and the goodwill that goes with them is 240, which is 40% of the unit's 600. The gain is 160.
 bridge h=380 max=1600

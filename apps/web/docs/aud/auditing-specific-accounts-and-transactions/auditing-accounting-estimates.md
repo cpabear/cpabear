@@ -35,6 +35,7 @@ Before responding, the auditor learns how management makes each estimate: the me
 Suppose that Polar Inc. makes skis and estimates, at each year-end, how much its customers will not pay. Over three years it set aside \$150,000, \$160,000, and \$170,000, and the customers failed to pay \$190,000, \$205,000, and \$220,000. One miss is normal. Three misses in the same direction are a pattern, and they raise the risk in this year's allowance:
 
 ```drawing
+id: FIG-AUD-00297
 # Polar's allowance was too low every time
 text: Three pairs of columns. Three years ago, Polar Inc. estimated $150,000 and $190,000 went unpaid. Two years ago, it estimated $160,000 and $205,000 went unpaid. Last year, it estimated $170,000 and $220,000 went unpaid.
 slide: aud/11.4/signs/5
@@ -102,6 +103,7 @@ An estimate near the top of the spectrum of inherent risk may be a significant r
 The auditor's further procedures for an estimate use one or more of three approaches. For a high-risk estimate, the auditor often combines them to obtain more persuasive evidence. PCAOB standards list the same three for issuers, in their own words: testing the company's process, developing an independent expectation, and evaluating evidence from events or transactions after the measurement date.
 
 ```drawing
+id: FIG-AUD-00298
 # Three ways to test an estimate, and the PCAOB's name for each
 text: Three pictures. See how it turned out: the PCAOB calls it evaluating evidence from events after the measurement date. Test management's process: the PCAOB calls it testing the company's process. Make your own estimate: the PCAOB calls it developing an independent expectation.
 slide: aud/11.3/events
@@ -166,6 +168,7 @@ Testing how management made an estimate has three parts: whether the method is a
 Bear Co. records a warranty reserve of \$500,000. The auditor tests how management made it by tracing the claim rate (2% of units sold) to three years of claim records and recalculating the reserve. Using the same history and industry data, the auditor develops a range of \$480,000 to \$530,000. The auditor also reviews claims paid in January and February, which run at the expected pace. Management's \$500,000 falls inside the auditor's range and is supported by subsequent events, so the auditor concludes the estimate is reasonable.
 
 ```drawing
+id: FIG-AUD-00299
 # All three ways support Bear's $500,000
 text: A line at Bear Co.'s warranty reserve of $500,000. The claims in January and February came in at the expected pace. The 2% claim rate and the math held up. The auditor's own range runs from $480,000 to $530,000, and $500,000 is inside it.
 slide: aud/11.3/together
@@ -189,6 +192,7 @@ svg h=690
 If management's estimate lies outside the auditor's range, the misstatement is at least the difference between management's amount and the **nearest end** of the range. Suppose Grizzly Industries records an allowance for credit losses of \$400,000 and the auditor's supported range is \$450,000 to \$520,000. The allowance is understated by at least \$50,000 (\$450,000 minus \$400,000), and that amount goes on the summary of misstatements as a judgmental misstatement.
 
 ```drawing
+id: FIG-AUD-00300
 # Grizzly's misstatement is measured to the nearest end
 text: A line of amounts. Grizzly Industries' allowance is $400,000, and the auditor's range runs from $450,000 to $520,000. The nearest end is $50,000 away, which is the misstatement, at least. The far end is $120,000 away and does not count.
 slide: aud/11.4/range/2
@@ -237,6 +241,7 @@ Two kinds of estimates get little help from this approach. One is an estimate wh
 The auditor also asks whether a later event reflects a year-end condition or a new one. Suppose a customer of Bear Co. that owed \$80,000 at year-end, and was paying on time, files for bankruptcy in February after a fire destroys its only plant in January. The fire is a new condition, so it does not show that Bear's allowance was understated at December 31, although Bear may need to disclose the loss as a nonrecognized subsequent event. A customer that had been sliding toward bankruptcy all year would be a different matter: its failure would confirm a condition that existed at year-end.
 
 ```drawing
+id: FIG-AUD-00301
 # Two customers fail in February, for different reasons
 text: Two pictures. In one, a fire in January is a new condition, so the allowance at December 31 stands and the notes may have to mention the loss. In the other, the customer had been sliding all year, so the allowance at December 31 was too low.
 slide: aud/11.3/limits/2
@@ -360,6 +365,7 @@ When management uses a specialist, such as an actuary for pension obligations, t
 The last indicator is easier to see over a few years. Suppose that Kermode Corp. earns \$150,000, \$100,000, and \$80,000 in three years. In the first year, it adds \$40,000 more to a reserve than it needs. It then releases \$10,000 in the second year and \$30,000 in the third:
 
 ```drawing
+id: FIG-AUD-00302
 # An extra reserve turns three different years into a flat line
 text: Three pairs of columns. Kermode Corp. earned $150,000, $100,000, and $80,000. It added $40,000 to a reserve in Year 1 and released $10,000 in Year 2 and $30,000 in Year 3, so it reported $110,000 every year.
 slide: aud/11.4/over/4
@@ -385,6 +391,7 @@ Indicators of possible bias do not, by themselves, make an estimate misstated. T
 Suppose that Polar Inc.'s auditor has a range for each of four estimates and that overall materiality is \$100,000. Polar records \$200,000 for credit losses (auditor's range \$200,000 to \$260,000), \$310,000 for warranties (range \$300,000 to \$380,000), \$145,000 for slow-moving inventory (range \$140,000 to \$200,000), and \$790,000 for an investment (range \$700,000 to \$800,000). Every one of management's amounts is inside its range, so none is a misstatement. But all four sit near the end that raises profit: the low end for the three reserves, since a smaller reserve means a smaller expense, and the high end for the investment, since a higher value means a gain. Together, they are \$125,000 away from the middles of the ranges, which is more than materiality:
 
 ```drawing
+id: FIG-AUD-00303
 # All four of Polar's estimates lean toward a higher profit
 text: Four ranges, each with management's amount inside it and near the end that raises profit. Credit losses are recorded at $200,000 in a $200,000 to $260,000 range ($30,000 from the middle), warranties at $310,000 in a $300,000 to $380,000 range ($30,000 from the middle), slow-moving inventory at $145,000 in a $140,000 to $200,000 range ($25,000 from the middle), and an investment at $790,000 in a $700,000 to $800,000 range ($40,000 from the middle). The total is $125,000.
 slide: aud/11.4/four/3

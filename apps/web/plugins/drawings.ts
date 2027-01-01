@@ -9,8 +9,8 @@
 // those names, and what only the book needs.
 //
 // The pictures: the videos' own, in videos/, so there is one copy of each. A
-// build takes along those that a chapter shows, to /img/drawings, and the dev
-// server serves them all. The companies' logos over the real examples
+// build takes along those that a chapter shows, and every bear for /admin/bears
+// (bears.ts), to /img/drawings, and the dev server serves them all. The companies' logos over the real examples
 // (remark-real-examples.ts) and the pictures beside the text
 // (remark-pictures.ts) go the same way.
 
@@ -21,6 +21,7 @@ import type { LoadContext, Plugin } from "@docusaurus/types";
 import type { Root } from "postcss";
 
 import { bookValue } from "@cpabear/core/drawing/still";
+import { kindOf, readBears } from "./bear-ids";
 import { besideText } from "./remark-pictures";
 import { logosIn } from "./remark-real-examples";
 import { drawingOf, PICTURES_URL, VIDEOS } from "./remark-drawings";
@@ -44,13 +45,18 @@ export const bookStyles = {
 };
 
 /** The places in videos/ of the pictures that a chapter's drawings show. */
-export function picturesIn(source: string): string[] {
-  const places: string[] = [];
-  for (const [, fence] of source.matchAll(/^```drawing\n([\s\S]*?)^```/gm)) {
+export const picturesIn = (source: string): string[] =>
+  [...source.matchAll(/^```drawing\n([\s\S]*?)^```/gm)].flatMap(([, fence]) => picturesOf(fence));
+
+/** One drawing's. They are kept, since more than one plugin asks (bears.ts) and
+ *  the drawing has to be made to know. */
+const shown = new Map<string, string[]>();
+export function picturesOf(fence: string): string[] {
+  let places = shown.get(fence);
+  if (!places) {
     const { wide, phone } = drawingOf(fence, "drawing");
-    for (const [, at] of (wide + phone).matchAll(/\/img\/drawings\/([\w/-]+\.webp)/g)) {
-      places.push(at);
-    }
+    places = [...(wide + phone).matchAll(/\/img\/drawings\/([\w/-]+\.webp)/g)].map(([, at]) => at);
+    shown.set(fence, places);
   }
   return places;
 }
@@ -71,7 +77,11 @@ export default function drawings(context: LoadContext): Plugin {
       } as object;
     },
     async postBuild({ outDir }) {
-      const used = new Set<string>();
+      const used = new Set<string>(
+        Object.values(readBears(context.siteDir).bears)
+          .filter(({ file }) => kindOf(file) === "video")
+          .map(({ file }) => file.slice("videos/".length)),
+      );
       for (const dir of ["docs", "src/pages"]) {
         const files = await readdir(path.join(context.siteDir, dir), { recursive: true });
         for (const file of files.filter((name) => /\.mdx?$/.test(name))) {

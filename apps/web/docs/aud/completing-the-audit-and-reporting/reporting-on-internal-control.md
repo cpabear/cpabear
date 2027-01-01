@@ -28,6 +28,7 @@ In an integrated audit, the auditor:
 **Example:** Bear Co. is a large accelerated filer. Its auditor issues two opinions each year: one on whether the financial statements are fairly presented for the year, and one on whether Bear Co. maintained effective ICFR as of December 31.
 
 ```drawing
+id: FIG-AUD-00375
 # One opinion covers a year, and the other covers a day
 text: A timeline of one fiscal year. The opinion on the financial statements covers the whole year. The opinion on internal control over financial reporting is as of one day, December 31.
 slide: aud/13.6/two/2
@@ -86,6 +87,7 @@ The auditor does not test every control. PCAOB standards require a **top-down ap
 The amount of evidence the auditor needs for each control depends on the risk associated with it. Higher-risk controls get more testing, and the auditor can use the work of others, such as internal auditors, for lower-risk areas.
 
 ```drawing
+id: FIG-AUD-00376
 # From the whole company down to the controls to test
 text: A funnel with five levels, each narrower than the one above it. The financial statements as a whole, entity-level controls, significant accounts and assertions, likely sources of misstatement, and, at the bottom, the controls to test.
 slide: aud/13.6/path
@@ -153,6 +155,7 @@ Management may also change a control before year-end, often to fix a deficiency.
 **Example.** In June, Grizzly Industries' auditor finds that the review of manual journal entries is not being performed, a deficiency that would be a material weakness if it still existed at year-end. Grizzly puts a new review process in place in August, and the auditor tests it in November and December and finds it designed and operating effectively. With no other material weakness, the opinion on ICFR as of December 31 is unqualified. For the months before August, the auditor does not rely on the journal entry review in the financial statement audit and tests journal entries substantively instead.
 
 ```drawing
+id: FIG-AUD-00377
 # Grizzly fixes its controls before December 31
 text: A timeline for Grizzly Industries. In June, the auditor finds that nobody reviews manual journal entries. In August, a new review starts. In November and December, the auditor tests it. On December 31, with no other material weakness, the opinion on internal control is unqualified. For the months before August, the auditor tests journal entries substantively in the audit of the statements.
 slide: aud/13.6/time
@@ -224,6 +227,7 @@ Some situations are **indicators of a material weakness**: fraud of any size by 
 **Example:** During Polar Inc.'s integrated audit, the auditor finds that the accounts payable clerk who processes cash disbursements also prepares the bank reconciliation, and no one reviews it. No compensating control exists, and the cash balance is material. Because there is a reasonable possibility that a material misstatement of cash would not be prevented or detected, the deficiency is a **material weakness**.
 
 ```drawing
+id: FIG-AUD-00378
 # Is Polar's deficiency a material weakness?
 text: Three questions, in order, about Polar Inc. Is a misstatement reasonably possible? Yes: one clerk pays the bills and reconciles the bank account. Could it be material? Yes: the cash balance is material. Would it go undetected? Yes: nobody reviews the reconciliation. So it is a material weakness. If any answer were no, it would be a less severe deficiency.
 slide: aud/13.6/weak/3
@@ -268,6 +272,7 @@ PCAOB standards also have the auditor consider what would satisfy prudent offici
 **Example.** Polar Inc.'s controls over the completeness of accrued liabilities do not operate. The recorded balance is only \$90,000, against materiality of \$500,000, but unrecorded liabilities could be far larger. The CFO's quarterly review of total expenses flags only variances above \$2 million, so it is too coarse to catch a \$500,000 omission and does not compensate. The auditor concludes that a material misstatement is reasonably possible, so the deficiency is a material weakness.
 
 ```drawing
+id: FIG-AUD-00379
 # Which missing liabilities would anybody notice?
 text: A bar for the size of a missing liability at Polar Inc. Under $500,000 is not material. From $500,000 to $2 million is material, and no control catches it. The CFO's review flags only variances above $2 million.
 stack max=2500 The size of a missing liability
@@ -466,6 +471,7 @@ Management's report on ICFR states management's responsibility for ICFR, identif
 The two opinions are related but separate. A material weakness means the controls could fail to prevent or detect a material misstatement, not that one actually occurred. The auditor responds to a material weakness by revisiting the nature, timing, and extent of substantive procedures in the financial statement audit. If the expanded procedures show that the financial statements are fairly presented, the auditor can give an **unqualified opinion on the financial statements** (the PCAOB's term for what the AICPA calls an unmodified opinion) together with an **adverse opinion on ICFR**. That combination is common.
 
 ```drawing
+id: FIG-AUD-00380
 # Two opinions answer two questions
 text: Two questions. For the financial statements: did a material misstatement stay in them? For internal control: could a material misstatement get through? The first can be no when the second is yes.
 slide: aud/13.6/weak/2

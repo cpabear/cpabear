@@ -32,6 +32,7 @@ An **ERP system** is an integrated software platform that runs an organization's
 The value of an ERP system is **integration**: one entry updates every module it touches.
 
 ```mermaid
+%% FIG-ISC-00007
 graph LR
     A["Sales Order<br/>(Sales Module)"] --> B["Invoice<br/>(AR Module)"]
     B --> C["Revenue Entry<br/>(GL Module)"]
@@ -44,36 +45,27 @@ graph LR
 Integration cuts both ways, though. If the sales module lets a clerk override prices without approval, the wrong price flows automatically into revenue, receivables, and margin reports. When you evaluate an ERP system, follow a control weakness downstream to every module it feeds.
 
 ```drawing
+id: FIG-ISC-00008
 # One wrong price reaches every module it feeds
 text: A clerk overrides a price in the sales module, and nobody approves it. Because the modules of an ERP system share their data, the wrong price flows by itself into revenue, receivables, and margin reports.
 slide: isc/1.4/hub
-svg h=326
-<icon name="tag" x="44" y="122" size="88" class="green" />
-<text x="120" y="154" font-weight="500" fill="var(--green-text)">A price nobody approved</text>
-<text class="ax" x="120" y="202">A clerk overrides it in the sales module</text>
-<path d="M830 166C1000 166 1010 36 1180 36" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="trending-up" x="1240" y="4" size="64" />
-<text x="1310" y="49" font-weight="500">Revenue</text>
-<path d="M830 166C1000 166 1010 160 1180 160" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="receipt-text" x="1240" y="128" size="64" />
-<text x="1310" y="173" font-weight="500">Receivables</text>
-<path d="M830 166C1000 166 1010 284 1180 284" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="chart-column" x="1240" y="252" size="64" />
-<text x="1310" y="297" font-weight="500">Margin reports</text>
+svg h=450
+<picture name="price-tag" x="80" y="300" width="160" height="160" />
+<text x="190" y="216" font-weight="500" fill="var(--green-text)">A price nobody approved</text>
+<text class="ax" x="190" y="264">A clerk overrides it in the sales module</text>
+<path d="M900 226C1040 226 1040 70 1170 70" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M900 226H1170" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M900 226C1040 226 1040 382 1170 382" fill="none" stroke="var(--road)" stroke-width="4" />
+<picture name="trend" x="1260" y="136" width="136" height="136" /><text x="1360" y="84" font-weight="500">Revenue</text>
+<picture name="bills" x="1260" y="292" width="136" height="136" /><text x="1360" y="240" font-weight="500">Receivables</text>
+<picture name="bar-chart" x="1260" y="448" width="136" height="136" /><text x="1360" y="396" font-weight="500">Margin reports</text>
 [phone]
-svg h=388 w=760
-<icon name="tag" x="44" y="0" size="80" class="green" />
-<text x="112" y="34" font-weight="500" fill="var(--green-text)">A price nobody approved</text>
-<text class="ax" x="112" y="80">A clerk overrides it in Sales</text>
-<path d="M44 104C44 200 100 130 100 236" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="trending-up" x="100" y="256" size="62" />
-<text x="100" y="374" text-anchor="middle" font-weight="500">Revenue</text>
-<path d="M44 104C44 200 370 130 370 236" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="receipt-text" x="370" y="256" size="62" />
-<text x="370" y="374" text-anchor="middle" font-weight="500">Receivables</text>
-<path d="M44 104C44 200 620 130 620 236" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="chart-column" x="620" y="256" size="62" />
-<text x="620" y="374" text-anchor="middle" font-weight="500">Margin reports</text>
+svg h=500 w=760
+<picture name="price-tag" x="70" y="140" width="140" height="140" />
+<text x="160" y="62" font-weight="500" fill="var(--green-text)">A price nobody approved</text>
+<text class="ax" x="160" y="110">A clerk overrides it in Sales</text>
+<path d="M70 156C70 250 100 210 100 290" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M70 156C70 250 366 190 366 290" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M70 156C70 250 626 180 626 290" fill="none" stroke="var(--road)" stroke-width="4" />
+<picture name="trend" x="100" y="436" width="136" height="136" /><text x="100" y="486" text-anchor="middle" font-weight="500">Revenue</text>
+<picture name="bills" x="366" y="436" width="136" height="136" /><text x="366" y="486" text-anchor="middle" font-weight="500">Receivables</text>
+<picture name="bar-chart" x="626" y="436" width="136" height="136" /><text x="626" y="486" text-anchor="middle" font-weight="500">Margin reports</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00027">
@@ -204,6 +196,7 @@ Many systems mix the two: orders are entered and edited online, while posting to
 **Example:** Polar Inc.'s web store checks inventory in real time, so a customer cannot order an item that is out of stock. Its payroll, by contrast, runs every two weeks as a batch of approved time records.
 
 ```drawing
+id: FIG-ISC-00009
 # A batch waits for its run
 text: The same transactions processed in two ways. In a batch, the master files stay as they were while transactions come in, then change all at once at the run, so they are out of date in between. In online real-time processing, the files change with every entry, so they are always current.
 svg h=410
@@ -343,39 +336,40 @@ EDI speeds up the order-to-cash (selling and collecting) and purchase-to-pay (bu
 **Example:** **Polar Inc.** sends purchase orders to **Bear Co.** by EDI, and each order automatically becomes a sales order in Bear Co.'s ERP system. Bear Co.'s system checks every incoming order against its customer master file and approved price list, sends Polar Inc. an acknowledgment, and compares the day's count of orders received with the count Polar Inc. reports sending.
 
 ```drawing
+id: FIG-ISC-00010
 # Checks stand in for the person who typed it
 text: What happens to a purchase order that Polar Inc. sends to Bear Co. by EDI. Bear Co.'s system checks it against its customer master file and approved price list, turns it into a sales order in the ERP system with no retyping, and sends Polar Inc. an acknowledgment.
-svg h=286
-<trail y="110" stops="210, 630, 1050, 1470" />
-<icon name="file-text" x="210" y="0" size="68" />
-<text x="210" y="178" text-anchor="middle" font-weight="500">Purchase order</text>
-<text class="ax" x="210" y="226" text-anchor="middle">Polar Inc. sends it</text>
-<icon name="list-checks" x="630" y="0" size="68" class="green" />
-<text x="630" y="178" text-anchor="middle" font-weight="500" fill="var(--green-text)">Checks</text>
-<text class="ax" x="630" y="226" text-anchor="middle"><tspan x="630">Customer file and</tspan><tspan x="630" dy="46">price list</tspan></text>
-<icon name="file-check" x="1050" y="0" size="68" />
-<text x="1050" y="178" text-anchor="middle" font-weight="500">Sales order</text>
-<text class="ax" x="1050" y="226" text-anchor="middle"><tspan x="1050">In Bear Co.&apos;s ERP,</tspan><tspan x="1050" dy="46">with no retyping</tspan></text>
-<icon name="mail-check" x="1470" y="0" size="68" />
-<text x="1470" y="178" text-anchor="middle" font-weight="500">Acknowledgment</text>
-<text class="ax" x="1470" y="226" text-anchor="middle"><tspan x="1470">Goes back to</tspan><tspan x="1470" dy="46">Polar Inc.</tspan></text>
+svg h=416
+<trail y="220" stops="210, 630, 1050, 1470" />
+<picture name="form" x="210" y="160" width="160" height="160" />
+<text x="210" y="308" text-anchor="middle" font-weight="500">Purchase order</text>
+<text class="ax" x="210" y="356" text-anchor="middle">Polar Inc. sends it</text>
+<picture name="checklist" x="630" y="160" width="160" height="160" />
+<text x="630" y="308" text-anchor="middle" font-weight="500" fill="var(--green-text)">Checks</text>
+<text class="ax" x="630" y="356" text-anchor="middle"><tspan x="630">Customer file and</tspan><tspan x="630" dy="46">price list</tspan></text>
+<picture name="invoice" x="1050" y="160" width="160" height="160" />
+<text x="1050" y="308" text-anchor="middle" font-weight="500">Sales order</text>
+<text class="ax" x="1050" y="356" text-anchor="middle"><tspan x="1050">In Bear Co.&apos;s ERP,</tspan><tspan x="1050" dy="46">with no retyping</tspan></text>
+<picture name="envelope" x="1470" y="160" width="160" height="160" />
+<text x="1470" y="308" text-anchor="middle" font-weight="500">Acknowledgment</text>
+<text class="ax" x="1470" y="356" text-anchor="middle"><tspan x="1470">Goes back to</tspan><tspan x="1470" dy="46">Polar Inc.</tspan></text>
 [phone]
-svg h=520 w=760
-<path d="M34 322V412" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 196V240" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 70V114" fill="none" stroke="var(--line)" stroke-width="4" />
-<icon name="file-text" x="34" y="0" size="58" />
-<text x="104" y="36" font-weight="500">Purchase order</text>
-<text class="ax" x="104" y="82">Polar Inc. sends it</text>
-<icon name="list-checks" x="34" y="126" size="58" class="green" />
-<text x="104" y="162" font-weight="500" fill="var(--green-text)">Checks</text>
-<text class="ax" x="104" y="208">Customer file and price list</text>
-<icon name="file-check" x="34" y="252" size="58" />
-<text x="104" y="288" font-weight="500">Sales order</text>
-<text class="ax" x="104" y="334"><tspan x="104">In Bear Co.&apos;s ERP,</tspan><tspan x="104" dy="46">with no retyping</tspan></text>
-<icon name="mail-check" x="34" y="424" size="58" />
-<text x="104" y="460" font-weight="500">Acknowledgment</text>
-<text class="ax" x="104" y="506">Goes back to Polar Inc.</text>
+svg h=611 w=760
+<path d="M54 116V140" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 264V288" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 412V482" fill="none" stroke="var(--line)" stroke-width="4" />
+<picture name="form" x="54" y="108" width="108" height="108" />
+<text x="132" y="61" font-weight="500">Purchase order</text>
+<text class="ax" x="132" y="107">Polar Inc. sends it</text>
+<picture name="checklist" x="54" y="256" width="108" height="108" />
+<text x="132" y="209" font-weight="500" fill="var(--green-text)">Checks</text>
+<text class="ax" x="132" y="255">Customer file and price list</text>
+<picture name="invoice" x="54" y="404" width="108" height="108" />
+<text x="132" y="357" font-weight="500">Sales order</text>
+<text class="ax" x="132" y="403"><tspan x="132">In Bear Co.&apos;s ERP,</tspan><tspan x="132" dy="46">with no retyping</tspan></text>
+<picture name="envelope" x="54" y="598" width="108" height="108" />
+<text x="132" y="551" font-weight="500">Acknowledgment</text>
+<text class="ax" x="132" y="597">Goes back to Polar Inc.</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00035">
@@ -421,6 +415,7 @@ A **blockchain** is a ledger that is shared across a network of participants (ca
 For the exam, see blockchain as one more system that exchanges data with the ERP and accounting systems. A company might track inventory across its supply chain on a shared blockchain, settle payments on one, or hold digital assets recorded on one. The ERP system receives data from the blockchain, or sends data to it, through an interface. The blockchain does not replace the company's own books. The entity still records its transactions in its general ledger, and the same interface questions apply: is the data coming from the blockchain complete and accurate, does it reconcile to the ledger, and who controls the private keys that authorize transactions?
 
 ```drawing
+id: FIG-ISC-00011
 # Alter one old block, and the next one shows it
 text: Four blocks of a blockchain in a row. Each block carries the hash, a digital fingerprint, of the block before it. A record in block 2 is altered, so the hash that block 3 carries no longer matches block 2, and everyone can see the break.
 svg h=222
@@ -542,6 +537,7 @@ Input validation deserves special attention because errors are cheapest to stop 
 A **hash total** is the sum of a field that has no meaning as a total, such as vendor or employee numbers. Nobody uses the figure itself; it exists only so that a record added, dropped, or altered between two points changes the total and shows up.
 
 ```drawing
+id: FIG-ISC-00012
 # One invoice, stopped by three different checks
 text: An entry screen for a vendor invoice with three fields, each stopped by its own check. The purchase order number is empty, so the completeness check stops it. The last digit of the bank routing number does not fit the formula, so the check digit stops it. The invoice number was entered before, so the duplicate check stops it.
 slide: isc/1.6/screen
@@ -708,6 +704,7 @@ A **sequence check** confirms that records are in order and that a series of pre
 **Example:** Bear Co.'s time entry run for one week closes with 310 time cards and 12,480 hours. The pay calculation run opens with 309 cards and 12,440 hours. The run-to-run comparison shows that one card with 40 hours was lost between the runs, and payroll stops until the card is found and processed.
 
 ```drawing
+id: FIG-ISC-00013
 # One time card was lost between two runs
 text: The run-to-run comparison for one week of Bear Co.'s payroll. Time entry closed with 310 cards and 12,480 hours, and the pay calculation opened with 309 cards and 12,440 hours. One card with 40 hours was lost between the runs, so payroll stops until it is found.
 doc Run-to-run comparison ;; Hours in one week of Bear Co.'s payroll
@@ -832,6 +829,7 @@ The blueprint also asks you to determine changes that would improve how an AIS p
 **Example:** **Grizzly Inc.**'s accounts payable clerks match 2,000 vendor invoices a month to purchase orders and receiving reports by hand, at about 6 minutes each, or 200 hours a month. The work follows fixed rules and draws on stable systems, so it suits RPA. A bot matches the invoices that agree and routes the rest to a clerk. If 90% match automatically, the clerks review only 200 exceptions a month, about 20 hours of work. Grizzly Inc. should also add the bot's own controls: approval and testing of its matching rules, a clerk who works the exception queue every day, and a bot account that can match invoices but cannot approve payments.
 
 ```drawing
+id: FIG-ISC-00014
 # The bot leaves only the exceptions to the clerks
 text: Hours that Grizzly Inc.'s clerks spend each month matching 2,000 vendor invoices. By hand, they need 200 hours. When a bot matches the 90% that agree, the clerks work only the 200 exceptions, which takes about 20 hours.
 stack max=200 Matched by hand

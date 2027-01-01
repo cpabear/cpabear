@@ -69,6 +69,7 @@ Land is recorded at all costs to acquire it and prepare it for use: the purchase
 Polar Co. buys a site for \$300,000. It also pays \$5,000 of title and legal fees, \$8,000 of property taxes that the seller owed, \$20,000 to tear down an old building, and \$10,000 to grade and drain the site, and it sells the building's scrap for \$3,000. The land goes on its books at \$340,000.
 
 ```drawing
+id: FIG-FAR-00106
 # The land takes every cost of getting it ready
 text: The cost of Polar Co.'s land, in thousands of dollars. The price of $300, plus $5 of title and legal fees, $8 of the seller's back taxes, and $20 to tear down the old building, less $3 from the scrap, plus $10 for grading and draining, comes to $340.
 slide: far/5.1/land
@@ -232,6 +233,7 @@ Kodiak Partners begins constructing a warehouse on January 1. Expenditures durin
 | **WAAE** | | | | **\$375,000** |
 
 ```drawing
+id: FIG-FAR-00107
 # Later payments count for fewer months
 text: A timeline of the year. The $200,000 paid on January 1 is outstanding for 12 months, the $300,000 paid on July 1 for 6 months, and the $100,000 paid on October 1 for 3 months.
 slide: far/5.2/average
@@ -302,6 +304,7 @@ Interest is capitalized only during the **capitalization period**. It begins whe
 Polar Co. starts to build a warehouse on January 1. It is ready to use on October 31, and Polar moves in on December 1. The interest from January through October goes into the warehouse, and the interest for November and December is expensed.
 
 ```drawing
+id: FIG-FAR-00108
 # Capitalization stops when the asset is ready
 text: A timeline of the year. Interest goes into the warehouse from January 1, when work starts, to October 31, when it is ready to use. After that it is an expense, even though Polar moves in on December 1.
 slide: far/5.2/period/2
@@ -376,6 +379,7 @@ Dr. Discount on notes payable[cl]     14,266
 Bear depreciates the \$105,734 cost, and the \$14,266 discount becomes interest expense over the two years, \$6,859 of it in the first year (8% × \$85,734).
 
 ```drawing
+id: FIG-FAR-00109
 # Part of the $120,000 is interest
 text: The $120,000 that Bear Co. pays, in three parts. $20,000 today and $85,734, what the note is worth today, make the $105,734 cost of the equipment. The other $14,266 is interest.
 slide: far/5.1/noprice/4
@@ -578,6 +582,7 @@ Panda Industries purchases equipment for \$100,000 with a \$10,000 salvage value
 SYD uses a denominator of 15 (5 × 6 ÷ 2), so Year 1 is 5/15 of \$90,000. DDB uses a 40% rate (2 × 1/5) applied to beginning book value: \$100,000 in Year 1, \$60,000 in Year 2, and so on. Book value at the start of Year 5 is \$12,960, so Year 5 DDB depreciation is limited to \$2,960, which brings book value down to the \$10,000 salvage value and no lower. Every method depreciates the same \$90,000 in total; only the timing differs.
 
 ```drawing
+id: FIG-FAR-00110
 # Two ways down to the same $10,000
 text: A line chart of the equipment's book value, in thousands of dollars, from $100 when it is bought to $10 at the end of Year 5. Straight-line falls by $18 each year. Double-declining-balance falls to $60 after one year and $36 after two, then more and more slowly.
 slide: far/5.3/compare
@@ -710,6 +715,7 @@ The depletion base is \$4,800,000 + \$600,000 + \$400,000 - \$300,000 = \$5,500,
 An asset's carrying amount should not exceed what the company can recover from it. Under U.S. GAAP (**ASC 360**), a long-lived asset held for use is tested for impairment whenever events or changes in circumstances (**triggering events**) indicate that its carrying amount may not be recoverable. Examples include a significant drop in the asset's market price, a major adverse change in how it is used, or a history of operating losses tied to it. The test has two steps:
 
 ```mermaid
+%% FIG-FAR-00111
 graph TD
     A[Triggering event occurs] --> B{"Step 1: Recoverability test"}
     B -->|Undiscounted cash flows ≥ carrying amount| C[No impairment]
@@ -727,6 +733,7 @@ Dr. Impairment loss[lo]          300,000
 ```
 
 ```drawing
+id: FIG-FAR-00112
 # Cash flows decide whether, and fair value how much
 text: Three columns for Cub's ride. Its carrying amount is $800,000. Its undiscounted cash flows, $600,000, are lower, so it is impaired. Its fair value is $500,000, so the loss is $300,000.
 slide: far/5.4/step2/2
@@ -864,6 +871,7 @@ Polar Co. makes ice cream in several plants. When a large customer leaves, it te
 - **The test.** \$1,600,000 + \$300,000 = **\$1,900,000**, which is less than \$2,100,000. The plant is not recoverable, so Polar goes on to fair value.
 
 ```drawing
+id: FIG-FAR-00113
 # The cash does not cover the $2,100,000
 text: Two bars. The cash that Polar Co.'s plant should bring in is $1,600,000 from 10 years of $160,000, and $300,000 from selling it after that, or $1,900,000. The plant is on the books at $2,100,000, which is more.
 slide: far/5.6/test/3
@@ -979,6 +987,7 @@ Polar Co.'s ice cream plant, from [the test above](#estimating-a-groups-cash-flo
 - **Second round.** The \$50,000 goes to the other two, by the amounts they have now, \$630,000 and \$420,000: \$30,000 to the building and \$20,000 to the machines.
 
 ```drawing
+id: FIG-FAR-00114
 # The trucks' $50,000 goes to the other two
 text: Two bars, split at the same place. After the first round, the building has $630,000 and the machines have $420,000, which is 60% and 40%. So of the $50,000 that the trucks could not take, $30,000 goes to the building and $20,000 to the machines.
 slide: far/5.6/floor/2
@@ -1063,6 +1072,7 @@ An asset (or group of assets) that a company plans to sell is classified as **he
 If any criterion is not met, the asset continues to be classified as held for use, depreciated, and tested for impairment under the held-for-use model.
 
 ```drawing
+id: FIG-FAR-00115
 # Held for sale: all six must be true
 text: The six criteria. The plan is approved by management, the asset is ready to sell now, the company is looking for a buyer, a sale is likely within a year, the asset is offered at a fair price, and the plan is not likely to change.
 slide: far/5.5/six/2
@@ -1095,6 +1105,7 @@ Dr. Loss on write-down of asset held for sale[lo] 35,000
 If fair value less costs to sell rises to \$395,000 at year-end, Sloth recognizes a \$20,000 gain. If it rose to \$420,000, the gain would be limited to \$35,000, the loss previously recognized, so the building would never be carried above its \$410,000 carrying amount at the date it was classified as held for sale.
 
 ```drawing
+id: FIG-FAR-00116
 # The gain stops at the old carrying amount
 text: A line chart, in thousands of dollars. On June 30, Sloth's building is written down to $375. By December 31, its fair value less costs to sell is $420, but it goes back up only to $410, its carrying amount before it was held for sale.
 slide: far/5.5/back/2
@@ -1240,6 +1251,7 @@ Cr. Plant held for sale[a] 1,025,000
 ```
 
 ```drawing
+id: FIG-FAR-00117
 # From a plant in use, to one for sale, and back
 text: Five columns for the building, machines, and trucks together, in thousands. They are $1,800 before the impairment, $1,260 after it, $1,125 after a year of depreciation, $1,025 once they are held for sale, and $960 when Polar Co. decides to keep them.
 columns h=440 $K
@@ -1333,6 +1345,7 @@ Dr. Accumulated depreciation[ca]  35,000
 ```
 
 ```drawing
+id: FIG-FAR-00118
 # The gain is measured from book value
 text: Two bars. The equipment's cost of $50,000 is $15,000 of book value and $35,000 of accumulated depreciation. The buyer's $20,000 covers the $15,000 of book value, and the other $5,000 is the gain.
 slide: far/5.5/gone/2

@@ -61,6 +61,7 @@ Two details matter. First, the population recorded amount **excludes the items t
 **Example.** Bear Co.'s receivables total \$2,400,000. The auditor will confirm all 8 balances over \$60,000, which total \$900,000, and sample the rest. Tolerable misstatement is \$60,000, and the auditor's risk assessments call for an assurance factor of 2.3. The sample size is (\$2,400,000 - \$900,000) ÷ \$60,000 × 2.3 = 25 × 2.3 = 57.5, rounded up to 58 balances, in addition to the 8 balances tested in full.
 
 ```drawing
+id: FIG-AUD-00242
 # Only part of the balance is sampled
 text: Bear Co.'s receivables of $2,400,000 in two parts. The 8 balances over $60,000 come to $900,000 and are all confirmed. The other $1,500,000 is the amount that goes into the formula, which gives a sample of 58 balances.
 stack max=2400000 Bear Co.'s receivables: $2,400,000
@@ -98,6 +99,7 @@ Items chosen this way are not a sample, however many there are. In a sample, eve
 The PCAOB [penalized a small audit firm in Texas](https://assets.pcaobus.org/pcaob-dev/docs/default-source/enforcement/decisions/documents/105-2025-002-ssa.pdf?sfvrsn=5bc62ca7_2) in January 2025 for missing this difference, among other failures. The firm audited China Green Agriculture, a fertilizer company, and had identified revenue at one subsidiary as a fraud risk. For fiscal 2021 its only test of details of that revenue was the 35 largest customer sales, about \$6.5 million of \$59.4 million, or 11%. For fiscal 2022 it was sales to the 121 customers that owed the most at year-end, about \$8.6 million of \$54 million, or 16%. Not every sale had an opportunity to be picked, so "the selection did not constitute audit sampling," the order says, and its results could not be projected. More than 80% of the subsidiary's revenue went untested in each year. The order does not say that the revenue was misstated. The firm and its partner settled, with a \$65,000 penalty, without admitting or denying the findings.
 
 ```drawing
+id: FIG-AUD-00243
 # Most of the sales never had a chance to be picked
 text: The subsidiary of China Green Agriculture had $59.4 million of sales in fiscal 2021. The firm tested the 35 largest, $6.5 million. The other $52.9 million was not tested in detail.
 slide: aud/9.6/hook/3
@@ -206,6 +208,7 @@ The reliability factor is still the one for zero misstatements. The expansion fa
 **Example.** Cub Entertainment's receivables are recorded at \$2,000,000. Tolerable misstatement is \$100,000, the auditor expects \$10,000 of misstatement, and it wants 95% confidence. The denominator is \$100,000 - (\$10,000 × 1.6) = \$84,000, so the sample size is \$2,000,000 × 3.00 ÷ \$84,000 = 71.4, rounded up to 72, and the sampling interval is about \$28,000. Had no misstatement been expected, 60 items would have been enough. The expected misstatement shrinks the interval and enlarges the sample, which leaves room for the misstatements the auditor expects to find.
 
 ```drawing
+id: FIG-AUD-00244
 # Expecting misstatement makes the sample larger
 text: Cub Entertainment's tolerable misstatement is $100,000. With no misstatement expected, all of it goes into the formula, and the sample is 60 balances. With $10,000 expected, $16,000 is set aside, only $84,000 goes into the formula, and the sample is 72 balances.
 slide: aud/9.4/decide/4
@@ -305,6 +308,7 @@ Customer 2 covers dollars \$901 to \$3,000, so it contains the \$1,200th dollar.
 Any logical unit (such as a customer balance or invoice) whose recorded book value equals or exceeds the sampling interval is automatically selected (100% tested), and a large logical unit may be hit by more than one selected monetary dollar. For instance, if Bear Co. had a \$12,000 balance with a \$5,000 interval, at least two selected dollars would land inside that single customer's range (and even Customer 3's \$7,500 balance could catch two selected dollars under a different random start). Because the auditor tests that logical unit only once, the number of **unique physical items** examined can be **fewer** than the calculated monetary-unit sample size.
 
 ```drawing
+id: FIG-AUD-00245
 # Every 5,000th dollar picks a customer
 text: Bear Co.'s customers 1 to 5 laid end to end as a line of 15,700 dollars. Starting at $1,200, every 5,000th dollar is selected. The $1,200 falls in customer 2, the $6,200 in customer 3, and the $11,200 in customer 4. The $16,200 falls past the end, so customers 1 and 5 are not selected.
 slide: aud/9.4/picking/2
@@ -399,6 +403,7 @@ $$
 The upper misstatement limit is \$21,500 + \$150,000 + \$12,125 = \$183,625, which exceeds the \$150,000 tolerable misstatement. In fact, basic precision alone used up the entire tolerable misstatement, so any misstatement at all would have pushed the limit over. (Had the sample turned up no misstatements, the limit would have been exactly \$150,000, and the auditor could have accepted the balance.) The auditor cannot conclude that receivables are fairly stated at 95% confidence and would ask Polar Inc. to investigate and correct the population, perform additional testing, or propose an adjustment. Had the auditor expected some misstatement during planning, the sample would have been larger and left room for these findings.
 
 ```drawing
+id: FIG-AUD-00246
 # Basic precision uses up the whole tolerable amount
 text: Polar Inc.'s upper misstatement limit of $183,625, against tolerable misstatement of $150,000. Basic precision takes up the first $150,000, which is exactly the tolerable amount. The projected misstatement of $21,500 and the incremental allowance of $12,125 go past it.
 slide: aud/9.4/decide
@@ -460,6 +465,7 @@ PPS is popular because it is efficient when few misstatements are expected. It a
 The weaknesses come from the same design. Because PPS selects dollars from recorded book values, **zero-balance accounts** (and unrecorded items) have **zero chance of selection**, and **understated balances** have a lower probability of selection in proportion to how much they are understated. When understatement is a primary risk (such as the completeness of accounts payable or understated liabilities), PPS requires special design considerations or separate substantive testing (such as searching unrecorded items, testing zero or small balances separately, or using classical variables sampling). Credit balances in a debit population also need separate treatment. When many misstatements exist, the allowance for sampling risk grows quickly and the projection can be overly conservative.
 
 ```drawing
+id: FIG-AUD-00247
 # What PPS can and cannot see
 text: A balance recorded too high has extra dollars, so it is more likely to be selected. A balance recorded too low has fewer dollars, so it is less likely to be selected. An amount that was never recorded has no dollars at all, so it can never be selected.
 slide: aud/9.4/blind/2
@@ -567,6 +573,7 @@ If 80 of Polar Inc.'s fixed asset records show an average overstatement of \$45 
 Both ratio and difference estimation need the recorded value of each item, and both need a reasonable number of misstatements in the sample to produce a reliable estimate. When the sample contains few or no misstatements, PPS is usually the better choice.
 
 ```drawing
+id: FIG-AUD-00248
 # Does the misstatement grow with the item?
 text: Two patterns of misstatement, by the recorded amount of the item. If it is about 2% of each item, it rises from $20 on a $1,000 item to $100 on a $5,000 item, which suits ratio estimation. If it is about $45 on every item, whatever its size, it suits difference estimation.
 slide: aud/9.5/choose
@@ -610,6 +617,7 @@ The classical methods differ in what they assume about misstatements. Mean-per-u
 The auditor compares the client's recorded amount to the confidence interval around the estimate. The width of that interval, called **precision** (the allowance for sampling risk in classical sampling), depends on the confidence level, the variability of the sample, and the sample size: a larger sample or a less variable population gives a tighter interval. Suppose the auditor estimates Kodiak Partners' receivables at \$4,850,000 with a precision of ±\$200,000, giving an interval of \$4,650,000 to \$5,050,000. The recorded balance of \$4,920,000 falls inside the interval, so the auditor concludes the balance is not materially misstated. A recorded amount outside the interval would mean the balance may be materially misstated, and the auditor would investigate further or propose an adjustment.
 
 ```drawing
+id: FIG-AUD-00249
 # The recorded balance falls inside the range
 text: The auditor estimates Kodiak Partners' receivables at $4,850,000, with precision of $200,000 each way, so the interval runs from $4,650,000 to $5,050,000. The recorded balance of $4,920,000 is inside it.
 slide: aud/9.5/room
@@ -661,6 +669,7 @@ Stratification matters most for classical variables sampling, where variability 
 Government auditors stratify too. In 2021 the inspector general of the Department of Health and Human Services [reported on one Medicare contract of the insurer Humana](https://oig.hhs.gov/documents/audit/8733/A-07-16-01165-Complete%20Report.pdf). Medicare pays insurers more for sicker members, and the auditors checked its payments for 2015 against medical records. They split 255,518 of the contract's members into three groups by health risk score and drew 200 at random. In the group with the highest scores, the net overpayment averaged \$1,827 for each of the 100 members sampled, and \$1,827 × the group's 85,145 members is about \$155.6 million. The report prints only the total, so the amount for each group is our own arithmetic. It is the arithmetic of difference estimation, done one stratum at a time.
 
 ```drawing
+id: FIG-AUD-00250
 # Each group is projected, and then they are added up
 text: Estimated overpayments for 2015 on the Humana contract, projected group by group: about $20.6 million for the members with the lowest risk scores, $92.8 million for those in the middle, and $155.6 million for those with the highest, or about $269 million in all.
 slide: aud/9.5/humana/3
@@ -792,6 +801,7 @@ Knowing the cause is still useful. When several misstatements share a feature, s
 **Example.** Honey Entertainment's inventory is recorded at \$2,400,000. A nonstatistical sample of items with recorded amounts of \$300,000 turns up \$3,000 of pricing errors and a \$5,000 overstatement from a pallet counted twice when a handheld scanner malfunctioned during the year-end count. The auditor examines every count recorded on that scanner and finds no other errors. The double count is projected all the same: \$8,000 ÷ \$300,000 × \$2,400,000 = \$64,000. Projecting the pricing errors alone would have given only \$24,000.
 
 ```drawing
+id: FIG-AUD-00251
 # Setting the one-off aside would hide $40,000
 text: Honey Entertainment's projected misstatement of $64,000 in two parts: $24,000 from the pricing errors and $40,000 from the double count. The standards require both to be projected.
 slide: aud/9.5/oneoff/2
@@ -847,22 +857,23 @@ Kodiak Corp., a nonissuer, makes canoes, and its customers owe it \$1,600,000 at
 5. **Project each group on its own.** The auditor applies each sample's rate of misstatement to the group it came from.
 
 ```drawing
+id: FIG-AUD-00252
 # Half of the dollars, so half of the sample
 text: Kodiak Corp.'s 665 customers in three groups. All 5 store chains, which owe $400,000, are tested. 30 of the 60 shops, which owe $600,000, are tested. 30 of the 600 small customers, which also owe $600,000, are tested.
 slide: aud/9.6/pick/2
-svg h=430
+svg h=442
 <text x="0" y="40">All 5 store chains</text><text x="0" y="84" class="ax">$400,000</text>
 <text x="440" y="40">30 of the 60 shops</text><text x="440" y="84" class="ax">$600,000</text>
 <text x="1040" y="40">30 of the 600 small customers</text><text x="1040" y="84" class="ax">$600,000</text>
-<many name="building-2" count="5" across="3" x="0" y="116" size="72" step="96" green="1 2 3 4 5" />
-<many name="store" count="60" across="10" x="440" y="116" size="40" step="52" green="1 3 4 6 9 10 12 15 16 18 20 21 23 26 27 29 30 32 35 36 38 41 43 44 47 49 52 54 57 60" />
+<many picture="supermarket" count="5" across="3" x="0" y="116" size="104" step="116" green="5" />
+<many picture="shop" count="60" across="10" x="440" y="116" size="50" step="54" green="1 3 4 6 9 10 12 15 16 18 20 21 23 26 27 29 30 32 35 36 38 41 43 44 47 49 52 54 57 60" />
 <many name="circle" count="600" across="40" x="1040" y="116" size="11" step="16" green="8 31 47 66 89 104 127 142 163 188 201 226 239 262 281 297 318 335 356 377 391 414 433 452 470 493 511 536 558 587" />
 [phone]
 svg h=1010 w=800
 <text x="0" y="40">All 5 store chains</text><text x="0" y="84" class="ax">$400,000</text>
-<many name="building-2" count="5" across="5" x="0" y="108" size="72" step="96" green="1 2 3 4 5" />
+<many picture="supermarket" count="5" across="5" x="0" y="104" size="92" step="108" green="5" />
 <text x="0" y="250">30 of the 60 shops</text><text x="0" y="294" class="ax">$600,000</text>
-<many name="store" count="60" across="15" x="0" y="318" size="40" step="52" green="1 3 4 6 9 10 12 15 16 18 20 21 23 26 27 29 30 32 35 36 38 41 43 44 47 49 52 54 57 60" />
+<many picture="shop" count="60" across="15" x="0" y="318" size="50" step="53" green="1 3 4 6 9 10 12 15 16 18 20 21 23 26 27 29 30 32 35 36 38 41 43 44 47 49 52 54 57 60" />
 <text x="0" y="600">30 of the 600 small customers</text><text x="0" y="644" class="ax">$600,000</text>
 <many name="circle" count="600" across="40" x="0" y="668" size="14" step="20" green="8 31 47 66 89 104 127 142 163 188 201 226 239 262 281 297 318 335 356 377 391 414 433 452 470 493 511 536 558 587" />
 ```
@@ -879,6 +890,7 @@ svg h=1010 w=800
 One rate for everything would be wrong. Dividing the \$6,480 by the \$724,000 tested, and applying that rate to \$1,600,000, gives only \$14,320. It lets the large balances, which were tested in full, hide the higher rate among the small ones. Both AICPA and PCAOB standards require projection to the population the sample came from, and when the auditor has split that population, the PCAOB says to project each group separately and add the results.
 
 ```drawing
+id: FIG-AUD-00253
 # More than half of it comes from the small balances
 text: Kodiak Corp.'s projected misstatement. $3,000 from the 5 store chains, as found, plus $6,000 projected to the 60 shops, plus $12,000 projected to the 600 small customers, is $21,000.
 slide: aud/9.6/rate/3
@@ -953,6 +965,7 @@ Now suppose that one small customer in the sample, who owes \$1,200, never answe
 - **Total for Kodiak:** \$3,000 + \$6,000 + \$42,000 = **\$51,000**
 
 ```drawing
+id: FIG-AUD-00254
 # One balance of $1,200 moves the projection to $51,000
 text: A line from $0 to Kodiak Corp.'s tolerable misstatement of $60,000. The projection was $21,000 before the unanswered balance of $1,200, and it is $51,000 with it.
 slide: aud/9.6/judge/5

@@ -4,6 +4,8 @@ import "@cpabear/core/drawing/drawing.css";
 import "./drawing.css";
 
 type Props = {
+  /** The figure's ID (plugins/figure-ids.ts), which is its anchor too. */
+  id?: string;
   title: string;
   /** What the drawing shows, in words. */
   text: string;
@@ -22,6 +24,7 @@ type Props = {
  * too, for screen readers and for Pagefind.
  */
 export default function Drawing({
+  id,
   title,
   text,
   wide,
@@ -29,7 +32,7 @@ export default function Drawing({
   phone,
 }: Props): ReactNode {
   return (
-    <figure className="cpab-drawing">
+    <figure id={id} className="cpab-drawing">
       <figcaption>{title}</figcaption>
       <p className="cpab-drawing-text">{text}</p>
       {[

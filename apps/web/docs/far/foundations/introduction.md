@@ -24,6 +24,7 @@ Two of those judgments sound alike but are not the same. **Liquidity** is an ent
 A company can be strong on one and weak on the other. Suppose Polar Co. has \$900,000 of current assets and \$300,000 of current liabilities, so it can cover its near-term obligations three times over. It also owes \$5,000,000 of long-term debt, against only \$500,000 of stockholders' equity. Polar looks liquid today, yet a lender considering a ten-year loan would worry about its solvency. The reverse happens too: a company with little debt can still run short of cash if its customers are slow to pay.
 
 ```drawing
+id: FIG-FAR-00003
 # Strong this year, weak in the long run
 text: Two pairs of columns on one scale. For liquidity, Polar has $900,000 of current assets against $300,000 of current liabilities. For solvency, it has $5,000,000 of long-term debt against $500,000 of equity.
 [left 50]
@@ -85,6 +86,7 @@ Each statement answers a different kind of exam question. Classification questio
 The dates at the top of the statements differ, too. Four of them cover a whole period, and only the balance sheet is about a single day, so it takes two balance sheets to see what changed in between:
 
 ```drawing
+id: FIG-FAR-00004
 # Only the balance sheet is about a single day
 text: A line for Year 2. One balance sheet is dated December 31, Year 1, and the next is dated December 31, Year 2. The other four statements cover all of Year 2, from one of those days to the other.
 slide: far/1.3/five/3
@@ -123,6 +125,7 @@ Dr. Cash[a]                      24,000
 The balance sheet changes immediately: cash goes up, and so does a liability for services Sloth still owes. The statement of cash flows also shows the \$24,000 right away, as an operating inflow. The income statement is affected only later, as Sloth earns the revenue at \$4,000 per month.
 
 ```drawing
+id: FIG-FAR-00005
 # The cash comes at once, and the revenue comes by the month
 text: Six months of security monitoring. Sloth collects all $24,000 on the first day, and then earns $4,000 of revenue in each month. By the end of the sixth month, all $24,000 is earned and the liability is gone.
 slide: far/1.3/one/4
@@ -169,6 +172,7 @@ The statements share numbers as well as transactions. Accountants say they **art
 Here are the five statements of Sloth Security for one year, cut down to the lines that tie together. Follow the green lines from one statement to the next:
 
 ```drawing
+id: FIG-FAR-00006
 # Each green line joins the same amount on two statements
 text: Sloth Security's five statements, with lines between the amounts they share. Net income of $18,000 goes from the income statement to retained earnings in the statement of changes in equity, where $28,000 plus $18,000 less $6,000 of dividends is $40,000, the retained earnings on the balance sheet. OCI of $1,000 goes from the statement of comprehensive income to AOCI, which rises from $2,000 to $3,000, the AOCI on the balance sheet. The statement of cash flows takes cash from $20,000 to $25,000, the cash on the balance sheet.
 slide: far/1.3/income
@@ -212,6 +216,7 @@ $$\$500{,}000 + \text{Net income} - \$40{,}000 = \$560{,}000$$
 Notice that retained earnings fall by the dividends declared, whether or not they have been paid; the payments appear in the statement of cash flows. Simulations use these links both ways: to fill in a missing amount, and to find an error when one statement does not tie to another.
 
 ```drawing
+id: FIG-FAR-00007
 # When does a dividend count?
 text: Two statements, two dates. Retained earnings fall when the dividend is declared. The statement of cash flows shows the payment when the dividend is paid.
 slide: far/1.3/income/3
@@ -289,6 +294,7 @@ Because the first condition requires the same two parties, a receivable from one
 For example, Bear Co. sells to Polar Co. and also buys supplies from it. At year-end, Polar owes Bear \$80,000 and Bear owes Polar \$30,000. Their contract gives each company a legally enforceable right to settle net, and Bear intends to do so. Bear may report a single \$50,000 receivable from Polar. Without the intent to settle net, it would report the \$80,000 receivable and the \$30,000 payable separately.
 
 ```drawing
+id: FIG-FAR-00008
 # With a right of setoff, two amounts can become one
 text: Bear's balance sheet, two ways. Reported separately, it has an $80,000 receivable from Polar and a $30,000 payable to Polar. Offset, the $30,000 comes off the receivable, and Bear reports only a $50,000 receivable.
 [left 50]

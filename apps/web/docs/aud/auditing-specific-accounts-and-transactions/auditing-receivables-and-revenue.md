@@ -28,6 +28,7 @@ A well-controlled revenue cycle splits the work so that no one person can both c
 When payments arrive, the person opening the mail lists them on the remittance list. The checks go to the cashier for deposit intact each day, a copy of the list goes to accounts receivable for posting to customer accounts, and another copy goes to general accounting to compare against the deposit. Because the person who handles the cash never records it, a theft would show up as a difference between the deposit and the postings. Without this split, an employee could steal payments and hide the theft by lapping (see [Auditing Cash and Investments](./auditing-cash-and-investments.md)).
 
 ```drawing
+id: FIG-AUD-00262
 # One payment, and three records to compare
 text: What happens when a customer's check comes in the mail. The check goes to the cashier, who deposits it that day. One copy of the remittance list goes to accounts receivable, which posts it to the customer's account. Another copy goes to general accounting, which compares it with the deposit.
 cards h=220
@@ -68,6 +69,7 @@ The response typically combines several procedures: confirming contract terms (i
 Say that customers return \$40,000 to \$60,000 of Grizzly Inc.'s goods a month for the last three months of the year, and \$410,000 in January. The auditor asks why so much is coming back now: customers may have been pushed to buy too early, or promised in a side agreement that they could send back what they did not sell.
 
 ```drawing
+id: FIG-AUD-00263
 # January's returns raise a question about December's sales
 text: Four columns for the goods returned to Grizzly Inc. each month: $40,000 in October, $50,000 in November, $60,000 in December, and $410,000 in January.
 slide: aud/10.4/whole/2
@@ -151,6 +153,7 @@ The direction of a test determines which assertion it addresses.
 Say that Grizzly Inc.'s sales journal for December lists three sales, of \$18,000, \$25,000, and \$40,000, and its shipping log lists three shipments, of \$18,000, \$25,000, and \$12,000. A sample from the journal can find the \$40,000 sale that never shipped, and a sample from the log can find the \$12,000 shipment that was never recorded. Neither test can find what the other one does.
 
 ```drawing
+id: FIG-AUD-00264
 # Each direction finds a different error
 text: Two papers side by side, Grizzly's sales journal and its shipping log for December. The $18,000 and $25,000 sales are in both. Vouching from the journal to the log finds a $40,000 sale with no shipment, an occurrence error. Tracing from the log to the journal finds a $12,000 shipment with no sale, a completeness error.
 slide: aud/10.4/both
@@ -213,6 +216,7 @@ If Cub Entertainment shipped goods FOB shipping point on January 2 but recorded 
 Goods that leave in December can be recorded too early, too. If Cub ships goods FOB destination on December 30 and records the sale that day, and the truck arrives on January 2, control passes in January, and the sale belongs in the new year.
 
 ```drawing
+id: FIG-AUD-00265
 # Both sales are recorded in December, and both belong in January
 text: Two timelines across year-end. Under FOB shipping point, Cub records a sale on December 30 and ships the goods on January 2, when control passes. Under FOB destination, Cub records the sale and ships the goods on December 30, and control passes on January 2, when the truck arrives. Both sales belong in Year 2.
 slide: aud/10.4/cutoff/3
@@ -273,6 +277,7 @@ Consignment shipments look like sales in the shipping records, so a cutoff test 
 **Example.** On December 20, Bear Co. shipped goods priced at \$100,000, with a cost of \$60,000, to a dealer on consignment and recorded a \$100,000 sale. By December 31, the dealer had sold \$30,000 of the goods to its customers. Bear's revenue from the shipment for the year is \$30,000, so the auditor proposes reducing revenue and receivables by \$70,000 and moving the \$42,000 cost of the unsold goods (70% of \$60,000) from cost of goods sold back to inventory.
 
 ```drawing
+id: FIG-AUD-00266
 # Only what the dealer sold is Bear's revenue
 text: Two bars. Of the $100,000 price of the goods that Bear shipped, $30,000 is revenue, for the goods that the dealer sold, and $70,000 comes out of revenue and receivables. Of their $60,000 cost, $18,000 is cost of goods sold, and $42,000 goes back to inventory.
 slide: aud/10.4/shelf/2
@@ -492,6 +497,7 @@ On the \$150,000 that is really more than 90 days late, a rate of 60% rather tha
 Hertz shows both tests. When a renter or another driver damages a car, Hertz tries to collect the cost, and it used to carry a 100% allowance on claims more than 360 days old. In 2012, it began to send its old claims to attorneys and gave them the average write-off rate for all claims instead, 11% to 16%. According to the [SEC's order](https://www.sec.gov/files/litigation/admin/2018/33-10601.pdf) of December 2018, the attorneys were collecting only about 2% of those claims, and later about 3%, so about 97% was being lost. Then, in May 2013, Hertz's internal auditors found that a spreadsheet had no allowance at all for claims over 360 days. At 100%, the correction would have cost \$7 million. Hertz used 11%, and it cost less than \$1 million, which the SEC found was not in accordance with GAAP. Hertz settled without admitting or denying the findings. The years are before the current expected credit loss model, and these were damage claims rather than ordinary sales, but the lesson about rates is the same: compare each group's rate with what that group really paid.
 
 ```drawing
+id: FIG-AUD-00267
 # An average did not fit Hertz's oldest claims
 text: Two bars. On its claims over 360 days old, Hertz allowed for a loss of 11%, its average for all claims. It was losing about 97%, since its attorneys collected about 3%.
 slide: aud/11.5/hertz/2
@@ -558,6 +564,7 @@ An aging schedule is not built to show this, because a customer can fail before 
 McKesson delivers medicines to drugstores, and Rite Aid was one of its big customers until Rite Aid filed for bankruptcy in October 2023. In the [fiscal year](https://www.sec.gov/Archives/edgar/data/927653/000092765324000035/mck-20240331.htm) that ended on March 31, 2024, McKesson took a charge of \$725 million for what Rite Aid owed it. It had begun that year with an allowance of \$114 million for all of its customers together. Of the \$725 million, \$210 million was still unpaid from September 30, and \$515 million was for goods sold in October, just before the filing. That one customer was 89% of the \$819 million that McKesson charged to expense for credit losses that year, and its allowance went from 0.7% of its receivables to 4.5%. As we see it, an aging schedule would have given little warning, because goods delivered a few days earlier are not late yet.
 
 ```drawing
+id: FIG-AUD-00268
 # Most of the $725 million came from new sales
 text: One bar for the $725 million that McKesson charged for Rite Aid. $210 million was still unpaid from September 30, 2023, and $515 million was for goods sold in October, just before the bankruptcy.
 slide: aud/11.5/chain/4
@@ -613,6 +620,7 @@ Two more tests use what has happened since. The first is cash received after yea
 The second test looks back. The auditor compares last year's allowance with the write-offs that followed, a part of the [retrospective review](./auditing-accounting-estimates.md#why-estimates-carry-risk) of estimates. At the end of Year 1, Grizzly's allowance was \$90,000, and in Year 2 it wrote off \$130,000 of the receivables that the allowance was for. The \$40,000 shortfall does not prove that last year's statements were wrong, since new facts may have come in after they were issued. But it says that Grizzly's method has been running low, and it agrees with what the auditor found about the rate for old invoices.
 
 ```drawing
+id: FIG-AUD-00269
 # Last year's allowance fell $40,000 short
 text: Two bars. Grizzly's allowance at the end of Year 1 was $90,000. In Year 2, it wrote off $130,000 of the receivables that the allowance was for.
 slide: aud/11.5/later/3
@@ -675,6 +683,7 @@ The auditor agrees the beginning balance to last year's audited statements, vouc
 **Example.** Kodiak Partners' allowance was \$50,000 at the start of Year 1. During the year, Kodiak wrote off \$42,000 of accounts and recovered \$5,000 of accounts written off in earlier years. Management's year-end estimate of expected credit losses, which the auditor accepts, is \$60,000. Credit loss expense for Year 1 should be \$60,000 - \$50,000 + \$42,000 - \$5,000 = \$47,000.
 
 ```drawing
+id: FIG-AUD-00270
 # The expense is what it takes to reach $60,000
 text: A running total of Kodiak's allowance in Year 1. It starts at $50,000, falls by $42,000 of write-offs, rises by $5,000 of recoveries, and rises by $47,000 of credit loss expense, to the $60,000 estimate at year-end.
 bridge h=400 $
@@ -725,6 +734,7 @@ The last step puts the findings together. For Grizzly Inc., the company in the s
 Grizzly recorded \$101,000, which is what its own schedule and rates come to. The allowance is **\$168,000** too low, and the three findings explain all of it: \$19,500 from the ages, \$30,000 from the rate, and \$118,500 from the chain.
 
 ```drawing
+id: FIG-AUD-00271
 # Three findings add $168,000
 text: A running total of Grizzly's allowance. It recorded $101,000. The ages add $19,500, the old rate adds $30,000, and the chain of cafes adds $118,500, which brings the allowance to $269,000.
 slide: aud/11.5/adds

@@ -32,6 +32,7 @@ The boards work together through the **National Association of State Boards of A
 The key contrast is with the **AICPA**. The AICPA is a voluntary professional association, and its Code of Professional Conduct binds only its members. A state board's authority comes from statute and reaches every licensee in the state, whether or not that person belongs to the AICPA.
 
 ```drawing
+id: FIG-REG-00013
 # A board's rules reach every CPA it licenses
 text: A state board of accountancy is a government agency, and its rules bind every CPA it licenses. The AICPA is an association that a CPA chooses to join, and its Code binds only its members.
 slide: reg/1.6/jobs/3
@@ -148,6 +149,7 @@ The board also makes **peer review** a condition of renewing the permit of a fir
 > **Example:** Grizzly CPAs has ten owners with equal interests: seven licensed CPAs and three tax specialists who are not CPAs but work in the firm full-time. It meets the ownership rules. Because it performs audits, its peer review every three years is a system review.
 
 ```drawing
+id: FIG-REG-00014
 # CPAs have to own more than half
 text: A bar of the ownership of Grizzly CPAs. Seven CPAs own 70%, which is past the line at half. Three tax specialists who work in the firm own the other 30%.
 slide: reg/1.6/firm/2
@@ -274,17 +276,18 @@ A board of accountancy may discipline a licensee for, among other things, dishon
 Discipline usually begins with a **complaint** from a client, another CPA, a government agency, or the board's own review. The board investigates, and if it finds grounds, the licensee receives notice and an opportunity for a **hearing**. A licensee who disagrees with the board's final decision can generally ask a court to review it.
 
 ```drawing
+id: FIG-REG-00015
 # From a complaint to the board's decision
 text: The five steps of board discipline in order: a complaint, an investigation, notice to the licensee, the chance for a hearing, and the board's decision, which a court can review.
 slide: reg/1.6/trouble/3
-svg w=1800 h=458
-<trail y="268" stops="s1 150, s2 520, s3 890, s4 1260, s5 1630" />
-<g><picture name="letter" x="150" y="220" width="210" height="190" /><text x="150" y="350" text-anchor="middle">Complaint</text></g>
-<g><picture name="magnifier" x="520" y="220" width="210" height="190" /><text x="520" y="350" text-anchor="middle">Investigation</text></g>
-<g><picture name="envelope" x="890" y="220" width="210" height="190" /><text x="890" y="350" text-anchor="middle">Notice</text></g>
-<g><picture name="hearing" x="1260" y="220" width="250" height="200" /><text x="1260" y="350" text-anchor="middle">Hearing</text></g>
-<g><picture name="gavel" x="1630" y="220" width="210" height="190" /><text x="1630" y="350" text-anchor="middle">Decision</text></g>
-<g><text class="ax" x="1630" y="402" text-anchor="middle">A court can</text><text class="ax" x="1630" y="446" text-anchor="middle">review it</text></g>
+svg w=1800 h=476
+<trail y="280" stops="s1 150, s2 520, s3 890, s4 1260, s5 1630" />
+<g><picture name="letter" x="150" y="220" width="210" height="190" /><text x="150" y="368" text-anchor="middle">Complaint</text></g>
+<g><picture name="magnifier" x="520" y="220" width="210" height="190" /><text x="520" y="368" text-anchor="middle">Investigation</text></g>
+<g><picture name="envelope" x="890" y="220" width="210" height="190" /><text x="890" y="368" text-anchor="middle">Notice</text></g>
+<g><picture name="hearing" x="1260" y="220" width="250" height="200" /><text x="1260" y="368" text-anchor="middle">Hearing</text></g>
+<g><picture name="gavel" x="1630" y="220" width="210" height="190" /><text x="1630" y="368" text-anchor="middle">Decision</text></g>
+<g><text class="ax" x="1630" y="420" text-anchor="middle">A court can</text><text class="ax" x="1630" y="464" text-anchor="middle">review it</text></g>
 [phone]
 list numbers
 - Complaint
@@ -340,6 +343,7 @@ A CPA license is granted under state law by a board of accountancy, and only tha
 The privilege comes with a condition: by practicing in a state, the CPA **consents to the jurisdiction** of that state's board. The CPA therefore answers to both the home state board and the board of any state where the CPA practices. A firm that performs attest work in another state needs a permit from that state as well, unless it qualifies for [firm mobility](#firm-permits).
 
 ```drawing
+id: FIG-REG-00016
 # A second state brings a second board
 text: A CPA licensed in State A has a client in State B. State A's board can take the CPA's license. State B's board can take the right to practice there.
 slide: reg/1.6/cross/2

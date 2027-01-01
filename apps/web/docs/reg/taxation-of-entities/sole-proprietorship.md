@@ -27,6 +27,7 @@ It is also very common. About 30.5 million individual returns for 2023, almost o
 All business income and deductible expenses go on **Schedule C (Profit or Loss From Business)**. Net profit flows to Schedule 1 of Form 1040 and is also the starting point for self-employment tax on **Schedule SE**.
 
 ```drawing
+id: FIG-REG-00215
 # One profit, taxed in two ways
 text: A tree. The net profit on Schedule C goes to Form 1040, through Schedule 1, for the income tax, and to Schedule SE for the self-employment tax.
 slide: reg/10.3/profit/2
@@ -123,6 +124,7 @@ The table above allows a home office used regularly and exclusively for the busi
 Running a business from home is not enough by itself. In an October 2024 survey of its sellers in six countries, [Etsy](https://investors.etsy.com/_assets/_00ce1b62c9dddcc346d8c8749d03c62f/etsy/db/1016/10068/pdf/ETSY+12.31.2025+10K.pdf) found that 97% ran their business from home, and 89% were a business of one. For any of them who file a Schedule C, the deduction still depends on the space:
 
 ```drawing
+id: FIG-REG-00216
 # Is there a home office deduction?
 text: Three questions about the space. Is it used only for the business? Is it used regularly? Is it the main place of business, a place to meet clients, or a separate building? A no to any of them means no deduction. Three yeses allow it.
 slide: reg/10.3/home
@@ -240,6 +242,7 @@ Travel, gifts, and the use of a car also face strict substantiation rules. The o
 > **Example:** Jamie sends each of 20 clients a holiday gift basket that costs \$40, plus \$6 to ship it. She deducts \$25 + \$6 = \$31 per client, or \$620.
 
 ```drawing
+id: FIG-REG-00217
 # Only the gift itself has a limit
 text: A bar of the $46 that Jamie spends on each client. She deducts $25 of the basket's $40 cost and all $6 of the shipping. The other $15 of the basket is not deductible.
 slide: reg/10.3/costs/4
@@ -418,6 +421,7 @@ The owner deducts **half** of the SE tax as an adjustment to income on Schedule 
 > **Example:** Marcus operates Salmon Entertainment as a sole proprietorship and has \$120,000 of net profit. His SE earnings are \$120,000 × 92.35% = \$110,820, and his SE tax is \$110,820 × 15.3% = **\$16,955**. He deducts half, \$8,478, as an adjustment to income. See [Other Individual Taxes](../taxation-of-individuals/other-individual-taxes.md) for the full SE tax rules.
 
 ```drawing
+id: FIG-REG-00218
 # SE tax leaves out a small part of the profit
 text: A bar of Marcus's $120,000 net profit. SE tax applies to $110,820 of it, which is 92.35%. The other $9,180, or 7.65%, is left out.
 slide: reg/10.3/se/2

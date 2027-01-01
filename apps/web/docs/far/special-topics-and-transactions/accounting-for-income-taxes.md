@@ -60,6 +60,7 @@ Both items are permanent differences. The \$50,000 of life insurance proceeds is
 **Temporary differences** arise when the book basis of an asset or liability differs from its tax basis. They reverse in future periods, and they create **deferred tax assets (DTAs)** or **deferred tax liabilities (DTLs)**. To classify one, ask what it will do when it reverses. If it will **increase** future taxable income (a future taxable amount), it creates a **DTL**. If it will **decrease** future taxable income (a future deductible amount), it creates a **DTA**.
 
 ```drawing
+id: FIG-FAR-00240
 # Two questions sort every difference
 text: Two questions, in order. Will the difference reverse in a later year? If not, it is permanent, and there is no deferred tax. Will taxable income go up when it does? If not, it creates a deferred tax asset. If so, it creates a deferred tax liability.
 slide: far/12.1/hook/2
@@ -84,6 +85,7 @@ These are the temporary differences to know:
 Compare two expenses of \$10,000 that look the same in Grizzly Inc.'s Year 1 books: a fine for an overloaded truck, and an accrual for warranty repairs that it will make in Year 2. The Year 1 return deducts neither one. In Year 2, Grizzly pays for the repairs and deducts the \$10,000, so the return has caught up with the books. It never deducts the fine, so that difference stays.
 
 ```drawing
+id: FIG-FAR-00241
 # Two expenses that start alike and end differently
 text: Two $10,000 expenses in Grizzly Inc.'s Year 1 books. The return deducts the warranty in Year 2, so that difference is temporary. It never deducts the fine, so that difference is permanent.
 slide: far/12.1/twins/2
@@ -255,6 +257,7 @@ Dr. Income tax expense[x]       2,730
 In later years, the liability follows the difference, and each year's entry is only the change. Say that the return deducts another \$27,000 in Year 2, \$20,000 in Year 3, \$13,000 in Year 4, and \$7,000 in Year 5. The difference grows to \$20,000 at the end of Year 2, stays there in Year 3, falls to \$13,000 in Year 4, and is gone at the end of Year 5, when the books and the return have both deducted the whole \$100,000. So the liability is \$2,730, then \$4,200, \$4,200, \$2,730, and zero, and the entries for Years 4 and 5 debit it.
 
 ```drawing
+id: FIG-FAR-00242
 # The gap opens, and then it closes
 text: Two lines from $100,000 to zero over five years. The equipment's book basis falls by $20,000 a year. Its tax basis falls faster at first: $67,000 at the end of Year 1, then $40,000, $20,000, $7,000, and zero. The gap between them is $20,000 at the end of Year 2 and at the end of Year 3, and it is gone at the end of Year 5.
 slide: far/12.2/gap
@@ -379,6 +382,7 @@ $$
 $$
 
 ```drawing
+id: FIG-FAR-00243
 # From book income to taxable income
 text: Panda's pretax financial income of $500,000, less $20,000 of municipal bond interest and $40,000 of excess tax depreciation, plus the $15,000 warranty accrual, is taxable income of $455,000.
 slide: far/12.1/walk/4
@@ -423,6 +427,7 @@ $$
 Check: (\$500,000 - \$20,000) × 21% = \$100,800. Temporary differences shift tax between years but do not change total tax expense; only the permanent difference does.
 
 ```drawing
+id: FIG-FAR-00244
 # The temporary differences move $5,250 to later years
 text: A bar of Panda's total tax expense of $100,800, in two parts. $95,550 is on this year's return. The other $5,250 is the net tax of later years, the $8,400 liability less the $3,150 asset.
 slide: far/12.1/rate/3
@@ -535,6 +540,7 @@ Dr. Deferred tax asset[a] 40,000
 Deferred taxes are measured using **enacted** rates, never rates that are only proposed. When a new rate is enacted, the deferred tax balances are remeasured, and the entire effect goes to income tax expense from continuing operations in the **period of enactment**.
 
 ```drawing
+id: FIG-FAR-00245
 # The day the law is enacted is the one that counts
 text: A timeline of two years. A new tax rate is proposed in Year 1, and nothing is recorded. It is enacted later in Year 1, and the deferred tax balances are remeasured then. It takes effect at the start of Year 2, when the change is already recorded.
 slide: far/12.4/rate
@@ -662,6 +668,7 @@ Dr. Income tax expense[x]      18,480
 The remaining DTA is \$2,520 (\$12,000 × 21%). Sloth also records current tax expense on the \$22,000 of taxable income that the NOL could not shelter (\$22,000 × 21% = \$4,620), so its total Year 2 tax expense is \$18,480 + \$4,620 = \$23,100, the same as \$110,000 × 21%.
 
 ```drawing
+id: FIG-FAR-00246
 # The 80% limit leaves some income taxed and some of the loss unused
 text: Two bars. Of Sloth's Year 2 income of $110,000, the NOL covers $88,000, or 80%, and $22,000 is still taxed. Of the Year 1 NOL of $100,000, the same $88,000 is used in Year 2, and $12,000 carries forward.
 slide: far/12.4/forward/2
@@ -751,6 +758,7 @@ Polar Co. takes a deduction worth \$21,000 of tax on its return and concludes th
 The largest benefit with a cumulative probability above 50% is \$15,000, so Polar recognizes \$15,000.
 
 ```drawing
+id: FIG-FAR-00247
 # The halfway mark falls in the $15,000 part
 text: A bar of every way the examination could end, starting with the largest benefit. There is a 30% chance that Polar keeps $21,000, a 30% chance that it keeps $15,000, and a 40% chance that it keeps $8,000. The 50% mark falls in the second part, so Polar recognizes $15,000.
 slide: far/12.5/second/3
@@ -814,6 +822,7 @@ Dr. Income tax expense[x] 20,000
 A tax position is reassessed at every reporting date. A position that did not meet the more-likely-than-not threshold is recognized in the first period in which any of three things happens: it meets the threshold, because of new information such as a court ruling on a similar case; it is effectively settled through examination, negotiation, or litigation; or the statute of limitations for the tax authority to examine and challenge it expires. In the other direction, a benefit recognized earlier is derecognized in the first period in which the position no longer meets the threshold, and a recognized benefit is remeasured when new information changes the possible outcomes or their probabilities.
 
 ```drawing
+id: FIG-FAR-00248
 # Three ways that the wait can end
 text: Three things that let a company recognize a benefit it had not counted. New information, such as a court ruling on a similar case, lifts the position over the threshold. The matter is settled with the tax authority or in court. Or the statute of limitations expires.
 slide: far/12.5/ends

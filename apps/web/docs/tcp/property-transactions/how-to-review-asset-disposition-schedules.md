@@ -18,18 +18,19 @@ This page sets out how to work that review. It starts with three passes, in orde
 Work the schedule in three passes, in this order. There is no point characterizing a gain whose amount is wrong, or checking amounts on a list that is missing a sale.
 
 ```drawing
+id: FIG-TCP-00139
 # Three passes, and the order matters
 text: Three passes over the schedule, in order. First, completeness: is every sale on the list? Second, accuracy: is each amount right? Third, character: is each gain the right kind?
-svg h=300
-<icon name="list-checks" x="280" y="8" size="96" /><icon name="calculator" x="840" y="8" size="96" /><icon name="tags" x="1400" y="8" size="96" />
-<trail y="150" stops="280, 840, 1400" />
-<text x="280" y="228" text-anchor="middle" font-weight="500">Completeness</text><text x="840" y="228" text-anchor="middle" font-weight="500">Accuracy</text><text x="1400" y="228" text-anchor="middle" font-weight="500">Character</text>
-<text x="280" y="274" text-anchor="middle" class="ax">Is every sale on the list?</text><text x="840" y="274" text-anchor="middle" class="ax">Is each amount right?</text><text x="1400" y="274" text-anchor="middle" class="ax">Is each gain the right kind?</text>
+svg h=400
+<picture name="plan" x="280" y="180" width="180" height="180" /><picture name="calculator-tape" x="840" y="180" width="180" height="180" /><picture name="price-tag" x="1400" y="180" width="180" height="180" />
+<trail y="240" stops="280, 840, 1400" />
+<text x="280" y="328" text-anchor="middle" font-weight="500">Completeness</text><text x="840" y="328" text-anchor="middle" font-weight="500">Accuracy</text><text x="1400" y="328" text-anchor="middle" font-weight="500">Character</text>
+<text x="280" y="374" text-anchor="middle" class="ax">Is every sale on the list?</text><text x="840" y="374" text-anchor="middle" class="ax">Is each amount right?</text><text x="1400" y="374" text-anchor="middle" class="ax">Is each gain the right kind?</text>
 [phone]
-cards
-- :list-checks: Completeness ;; Is every sale on the list?
-- :calculator: Accuracy ;; Is each amount right?
-- :tags: Character ;; Is each gain the right kind?
+cards h=190
+- ![plan] Completeness ;; Is every sale on the list?
+- ![calculator-tape] Accuracy ;; Is each amount right?
+- ![price-tag] Character ;; Is each gain the right kind?
 ```
 
 ### Completeness: Find Every Disposition {/* #completeness-find-every-disposition */}
@@ -90,6 +91,7 @@ Most foreclosed property is worth less than the debt it secures, and then the ki
 For example, Kodiak Corp.'s parking lot has an adjusted basis of \$300,000 and an FMV of \$350,000 and secures a \$420,000 mortgage. If the lender forecloses on a nonrecourse mortgage, Kodiak's amount realized is \$420,000, for a \$120,000 §1231 gain. If the mortgage is recourse and the lender forgives the \$70,000 left after the foreclosure, Kodiak has a \$50,000 §1231 gain and \$70,000 of ordinary cancellation of debt income. The total is the same, but the character is not.
 
 ```drawing
+id: FIG-TCP-00140
 # The kind of debt splits Kodiak's $120,000
 text: Kodiak Corp. loses its parking lot in a foreclosure and reports $120,000 either way. If the mortgage is nonrecourse, all $120,000 is Section 1231 gain. If it is recourse and the lender forgives the rest, $50,000 is Section 1231 gain and $70,000 is ordinary income from canceled debt.
 stack max=120000 Nonrecourse mortgage
@@ -392,12 +394,13 @@ Tax software raises two kinds of messages. **Validation checks** test whether th
 Work every message the same way. Trace it to the source document, apply the rule, correct the input (the sales price, asset type, depreciation, or buyer) and recompute. If the item is right as reported, leave it and write a workpaper note explaining why. Never override a computed amount to clear a message. And expect errors that raise no message, because software cannot read a purchase agreement to see who the buyer is, or know about a §1231 loss on a return prepared in another program.
 
 ```drawing
+id: FIG-TCP-00141
 # Some errors raise no message at all
 text: Three kinds of errors and what the software says. When two forms disagree, a validation check fails. When an input looks wrong, such as a building in Part I with depreciation, a diagnostic appears. When the buyer is a related party, nothing appears, because software cannot read the purchase agreement.
-cards
-- :files: Two forms disagree ;; A validation check fails
-- :triangle-alert: An input looks wrong ;; A diagnostic appears
-- :user-search: The buyer is related ;; __No message appears__
+cards h=220
+- ![two-forms] Two forms disagree ;; A validation check fails
+- ![clear] An input looks wrong ;; A diagnostic appears
+- ![search] The buyer is related ;; __No message appears__
 ```
 
 <MultipleChoice id="MCQ-TCP-00741">
@@ -589,6 +592,7 @@ Since 2018, only real property qualifies for §1031, and real estate is rarely e
 The personal property usually appears on a bill of sale signed at closing or in the purchase agreement, while a Form 8824 prepared from the deed alone treats the whole exchange as real property. For example, if a client gives up land worth \$500,000 and receives a building worth \$470,000 with \$30,000 of furniture, \$30,000 of its realized gain is recognized, and the furniture goes on the depreciation schedule at \$30,000.
 
 ```drawing
+id: FIG-TCP-00142
 # The furniture in the deal is taxed like cash
 text: A client gives up land worth $500,000 and receives a building worth $470,000 with $30,000 of furniture. The building is like-kind property. The furniture is not, so $30,000 of the realized gain is taxed now.
 cards h=230
@@ -790,12 +794,18 @@ Part II totals on line 19. A corporation carries it to Form 1120, line 9; an ind
 An individual's unrecaptured §1250 gain is figured on a worksheet in the Schedule D instructions and entered on Schedule D, line 19. The worksheet starts from the lesser of the depreciation (line 24) or the gain (line 26) for each building in Part III, less any §1250 recapture (line 28g), limits the total to the net §1231 gain on line 8, and then subtracts the lookback on line 9.
 
 ```drawing
+id: FIG-TCP-00143
 # Part III splits a gain in two
 text: The path of a gain on depreciable property held more than a year. The sale is entered in Part III. The recapture goes to Part II, line 14, as ordinary income. The rest goes to Part I, line 6, as Section 1231 gain.
-tree
-- Part III ;; Depreciable property sold at a gain
-  - gray Part II, line 14 ;; Recapture, ordinary income
-  - green Part I, line 6 ;; The rest, Section 1231 gain
+svg h=330
+<picture name="form" x="130" y="200" width="220" height="200" /><text x="0" y="262" font-weight="500">Part III</text><text class="ax" x="0" y="310">Depreciable property, at a gain</text>
+<arrow x="300" y="10" width="640" class="gray" text="The recapture" /><text x="980" y="42" font-weight="500">Part II, line 14</text><text class="ax" x="980" y="90">Ordinary income</text>
+<arrow x="300" y="126" width="640" class="green" text="The rest of the gain" /><text x="980" y="158" font-weight="500">Part I, line 6</text><text class="ax" x="980" y="206">Section 1231 gain</text>
+[phone]
+svg h=590 w=760
+<picture name="form" x="75" y="150" width="150" height="150" /><text x="180" y="72" font-weight="500">Part III</text><text class="ax" x="180" y="120">Depreciable property, at a gain</text>
+<arrow x="0" y="186" width="760" class="gray" text="The recapture" /><text x="0" y="324" font-weight="500">Part II, line 14</text><text class="ax" x="280" y="324">Ordinary income</text>
+<arrow x="0" y="390" width="760" class="green" text="The rest of the gain" /><text x="0" y="528" font-weight="500">Part I, line 6</text><text class="ax" x="280" y="528">Section 1231 gain</text>
 ```
 
 <MultipleChoice id="MCQ-TCP-00757">

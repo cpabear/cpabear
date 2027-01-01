@@ -81,6 +81,7 @@ Many messages come from a mismatch between the return and an information return.
 The nominee's entries are the least familiar of the three. Suppose that a Form 1099-INT in the taxpayer's name reports \$1,000 of interest, and \$600 of it belongs to a brother who shares the account. Schedule B starts with the whole \$1,000, so that it matches the form, and then takes the \$600 back out.
 
 ```drawing
+id: FIG-REG-00189
 # Schedule B shows the whole form, then the share that is taxed
 text: Three lines of Schedule B. Interest on the form is $1,000. A line labeled Nominee Distribution subtracts $600. The taxpayer is taxed on the other $400.
 slide: reg/10.6/mismatch/2
@@ -156,6 +157,7 @@ The interest and the penalty go on separate lines: the \$900 in box 1 on Schedul
 An information return is evidence, and it can be wrong. In 1991, a federal appeals court heard the case of a house painter in El Paso, [Portillo v. Commissioner](https://static.case.law/f2d/932/html/1128-01.html). The painter had reported \$10,800 from one contractor for 1984, and the contractor's Form 1099 said \$35,305. The painter agreed that \$3,125 had been missed, which brought the total to \$13,925, exactly the checks that the contractor could show. The contractor said that the other \$21,380 had been paid in cash, with nothing to prove it. The IRS taxed the painter on the whole gap because of the form, and the court held that the form alone was not enough: the IRS's notice "lacks any 'ligaments of fact.'"
 
 ```drawing
+id: FIG-REG-00190
 # What could the contractor prove?
 text: A bar of the $35,305 on the contractor's form, in three parts. The painter had reported $10,800, and had missed $3,125 more, both paid by check. The other $21,380 was said to be cash, and nothing showed it.
 slide: reg/10.7/painter/2
@@ -221,6 +223,7 @@ The IRS receives a copy of almost every form in the stack. In its 2025 fiscal ye
 What people get wrong depends a good deal on what the IRS can see. For tax years 2014 to 2016, it estimates that about 1% of wages were misreported, since they come with a Form W-2 and withholding. For income with substantial reporting but no withholding, the figure was 6%, and for income with little or no reporting, such as a sole proprietor's, it was 55% ([IRS Publication 5869](https://www.irs.gov/pub/irs-pdf/p5869.pdf)).
 
 ```drawing
+id: FIG-REG-00191
 # Less reporting, more mistakes
 text: Three columns with the share of income that people misreported, by the IRS's estimates for tax years 2014 to 2016. Wages, with a Form W-2 and withholding, 1%. Income with substantial reporting but no withholding, 6%. Income with little or no reporting, 55%.
 slide: reg/10.7/none/2
@@ -246,6 +249,7 @@ When a return and a form differ, the IRS usually sends a [**CP2000**](https://ww
 The answer is due within 30 days of the notice's date, or 60 days for a taxpayer outside the United States, and the IRS may give more time to someone who asks for it. On a joint return, both spouses sign. A taxpayer who does not answer gets a statutory notice of deficiency by certified mail, which gives 90 days to petition the Tax Court, and then a bill. And a taxpayer who agrees should look at other years too. If the same form was missed before, amend those returns.
 
 ```drawing
+id: FIG-REG-00192
 # What happens to a CP2000 with no answer
 text: A line in time. The CP2000 comes, and an answer is due 30 days after its date. With no answer, a statutory notice of deficiency comes by certified mail, and the taxpayer has 90 days from then to petition the Tax Court.
 slide: reg/10.7/letter/3
@@ -330,16 +334,17 @@ The line numbers below follow the 2026 forms: the final Form 1040 and Schedules 
 Form 1040 totals income on line 9, subtracts the adjustments from Schedule 1 (line 10) to reach **AGI** on line 11a, and subtracts the deductions on lines 12e through 13b (totaled on line 14) to reach **taxable income** on line 15.
 
 ```drawing
+id: FIG-REG-00193
 # The lines that hold the return together
 text: Five steps in the order of the form: total income on line 9, adjustments on line 10, AGI on line 11a, deductions on line 14, and taxable income on line 15.
 slide: reg/10.6/plan
-svg w=1800 h=400
-<trail y="258" stops="150, 525, 900, 1275, 1650" />
-<g><picture name="w2" x="150" y="210" width="200" height="180" /><text x="150" y="330" text-anchor="middle">Total income</text><text class="ax" x="150" y="380" text-anchor="middle">Line 9</text></g>
-<g><picture name="form" x="525" y="210" width="200" height="180" /><text x="525" y="330" text-anchor="middle">Less adjustments</text><text class="ax" x="525" y="380" text-anchor="middle">Line 10</text></g>
-<g><picture name="scale" x="900" y="210" width="200" height="180" /><text x="900" y="330" text-anchor="middle">AGI</text><text class="ax" x="900" y="380" text-anchor="middle">Line 11a</text></g>
-<g><picture name="receipts" x="1275" y="210" width="200" height="180" /><text x="1275" y="330" text-anchor="middle">Less deductions</text><text class="ax" x="1275" y="380" text-anchor="middle">Line 14</text></g>
-<g><picture name="tax-return" x="1650" y="210" width="200" height="180" /><text x="1650" y="330" text-anchor="middle">Taxable income</text><text class="ax" x="1650" y="380" text-anchor="middle">Line 15</text></g>
+svg w=1800 h=428
+<trail y="270" stops="150, 525, 900, 1275, 1650" />
+<g><picture name="w2" x="150" y="210" width="200" height="180" /><text x="150" y="358" text-anchor="middle">Total income</text><text class="ax" x="150" y="408" text-anchor="middle">Line 9</text></g>
+<g><picture name="form" x="525" y="210" width="200" height="180" /><text x="525" y="358" text-anchor="middle">Less adjustments</text><text class="ax" x="525" y="408" text-anchor="middle">Line 10</text></g>
+<g><picture name="scale" x="900" y="210" width="200" height="180" /><text x="900" y="358" text-anchor="middle">AGI</text><text class="ax" x="900" y="408" text-anchor="middle">Line 11a</text></g>
+<g><picture name="receipts" x="1275" y="210" width="200" height="180" /><text x="1275" y="358" text-anchor="middle">Less deductions</text><text class="ax" x="1275" y="408" text-anchor="middle">Line 14</text></g>
+<g><picture name="tax-return" x="1650" y="210" width="200" height="180" /><text x="1650" y="358" text-anchor="middle">Taxable income</text><text class="ax" x="1650" y="408" text-anchor="middle">Line 15</text></g>
 [phone]
 svg h=900
 <g><picture name="w2" x="90" y="150" width="170" height="145" /><text x="230" y="78">Total income</text><text class="ax" x="230" y="126">Line 9</text></g>
@@ -665,6 +670,7 @@ Line 1a takes box 1 of each Form W-2, and box 1 is already net of the pay that i
 Suppose that a Form W-2 shows \$84,300 in box 1, \$91,500 in box 5, and \$7,200 in box 12 with code D. The deferral is the whole difference between the two boxes, and line 1a takes the \$84,300.
 
 ```drawing
+id: FIG-REG-00194
 # Box 1 leaves out the 401(k) deferral
 text: A bar of the $91,500 of Medicare wages in box 5, in two parts. The first $84,300 is box 1, which goes on line 1a. The other $7,200 was deferred into a 401(k), so income tax does not apply to it yet.
 slide: reg/10.6/wages/2
@@ -850,6 +856,7 @@ The broker's Form 1099-B does not reflect this. For shares from options granted 
 > **Example:** In 2026, Lou exercises an option to buy 500 shares of Grizzly Inc. at \$20 a share when the stock is worth \$50. His Form W-2 includes the \$15,000 bargain element in box 1 and in box 12 with code V. His basis is \$25,000: the \$10,000 he paid plus \$15,000 of income. If he sells the shares four months later for \$27,000, his gain is \$2,000, short-term, even though the Form 1099-B shows a basis of \$10,000.
 
 ```drawing
+id: FIG-REG-00195
 # Only the last $2,000 is new income
 text: A bar of the $27,000 that Lou gets for the shares, in three parts. He paid $10,000, the only basis that the broker reports. Another $15,000 was already taxed as pay. The last $2,000 is his gain.
 slide: reg/10.6/gain/3
@@ -1194,6 +1201,7 @@ The broker left both basis boxes blank, and the draft used \$0 for one and the f
 - **The fund** takes what they paid plus every distribution that was reinvested: \$20,000 + \$6,400 = \$26,400. The gain is \$31,000 - \$26,400 = **\$4,600**, also long-term.
 
 ```drawing
+id: FIG-REG-00196
 # How Form 8949 shows the inherited shares
 text: One line of Form 8949, Part II, for long-term sales. Column (a), Grizzly Inc. shares. Column (b), the word INHERITED in place of a date. Column (d), proceeds of $38,000. Column (e), basis of $36,500. Column (h), a gain of $1,500.
 slide: reg/10.7/basis/3

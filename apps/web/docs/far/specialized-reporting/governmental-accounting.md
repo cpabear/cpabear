@@ -44,6 +44,7 @@ The current financial resources focus answers a narrow question: what resources 
 Take one fire truck. On January 1, Year 1, Bear City pays \$200,000 for it from the General Fund. The truck should last ten years, with no residual value. The General Fund reports a \$200,000 expenditure in Year 1 and nothing after that, because a truck is not a resource the fund can spend. The government-wide statements report an asset that is used up over ten years, at \$20,000 of straight-line depreciation a year:
 
 ```drawing
+id: FIG-FAR-00329
 # One large year in the fund, or ten small ones government-wide
 text: Columns for each year of the $200,000 fire truck. The General Fund reports a $200,000 expenditure in Year 1 and nothing in later years. The government-wide statements report $20,000 of depreciation expense in Year 1 and in each year through Year 10.
 slide: far/15.10/truck/5
@@ -111,6 +112,7 @@ Dr. Deferred inflows of resources[di]  150,000
 The government-wide statements use accrual accounting, which has no availability test. There, Bear City reports all \$4,950,000 of collectible taxes levied for the year (\$5,000,000 - \$50,000) as revenue of the current year.
 
 ```drawing
+id: FIG-FAR-00330
 # In the fund, revenue stops 60 days after year-end
 text: A timeline of the current year and the start of the next. The $4,800,000 collected during the year or within 60 days after year-end is General Fund revenue of the current year. The $150,000 collected 61 to 120 days after year-end is a deferred inflow in the General Fund at year-end.
 slide: far/15.10/tax/3
@@ -205,6 +207,7 @@ The when-due rule for bond principal and interest is one case of a broader GASB 
 Suppose a court orders Bear City in Year 1 to pay \$900,000 to settle a claim, in three yearly installments of \$300,000, the first due and paid in December, Year 1. The General Fund reports a \$300,000 expenditure for Year 1 and no liability. Governmental activities report a \$900,000 expense and a \$600,000 liability at year-end.
 
 ```drawing
+id: FIG-FAR-00331
 # The fund reports only the installment that has come due
 text: Two bars of the $900,000 settlement at the end of Year 1. The General Fund reports a $300,000 expenditure, and the $600,000 due in Years 2 and 3 is left out. Government-wide, the $300,000 paid and the $600,000 still owed, a liability, are both part of the $900,000 expense.
 slide: far/15.10/due/2
@@ -315,6 +318,7 @@ An enterprise fund uses the economic resources measurement focus and the accrual
 Governments group their funds into three categories, each with its own fund types:
 
 ```mermaid
+%% FIG-FAR-00332
 graph TD
     A[Government Funds] --> B[Governmental Funds]
     A --> C[Proprietary Funds]
@@ -392,6 +396,7 @@ An internal service fund and an enterprise fund can do the same kind of work. Bo
 Grizzly County's printing office prints forms and reports for county departments. In Year 1 it began selling printing at cost to five towns and the local school district, which together bought 30% of its output. The county is still the predominant participant, so the internal service fund remains the right choice. If the outside governments came to buy most of the office's work, the county would report the office in an enterprise fund instead. The choice matters beyond the fund statements: an internal service fund is generally folded into governmental activities in the government-wide statements, while an enterprise fund is reported in business-type activities.
 
 ```drawing
+id: FIG-FAR-00333
 # The county still buys most of the printing
 text: Ten blocks for the printing office's output. The county's own departments buy 70% of it, seven blocks, and the towns and the school district buy 30%, three blocks. The county is the predominant participant, so the office stays in an internal service fund.
 slide: far/15.11/customers/4
@@ -476,6 +481,7 @@ Two contrasts trip up candidates. A **permanent fund** holds the government's ow
 For an activity that is not in the table, two questions narrow the choice to one of the three categories. After that, the fund's purpose decides:
 
 ```drawing
+id: FIG-FAR-00334
 # Two questions find the category
 text: Two questions, in order. Does the money belong to others, held in trust or in custody? If so, it goes in a fiduciary fund. Is the activity financed mainly by user charges? If so, it goes in a proprietary fund. If neither, it goes in a governmental fund, and the purpose of the money decides which one.
 slide: far/15.11/kinds/3
@@ -488,6 +494,7 @@ fork
 San Francisco's [annual report](https://api.sf.gov/documents/71081/CCSF_ACFR_FY2026.pdf) for the year ended June 30, 2026, has nearly every kind of fund, and each goes with something you can point to in the city. The shop that maintains the city's vehicles bills the departments. State gas taxes are restricted to streets and highways, and \$41.2 billion is restricted for the pensions of the city's employees.
 
 ```drawing
+id: FIG-FAR-00335
 # Four of San Francisco's funds
 text: Four activities of the City and County of San Francisco and the fund that reports each. The airport is an enterprise fund. The shop that maintains the city's vehicles is an internal service fund. State gas taxes for streets are in a special revenue fund. The employees' retirement system is a pension trust fund.
 slide: far/15.11/real
@@ -583,6 +590,7 @@ Because governmental funds and governmental activities are measured differently,
 San Francisco shows how far apart the two views can be. On June 30, 2026, its General Fund had \$1.1 billion that was not set aside for anything. On the same day, the government-wide statements showed a \$2.3 billion deficit in the unrestricted net position of governmental activities. Both are right: the second also counts what the city owes later, such as pensions and retirees' health care. Total net position of governmental activities was still a positive \$6.4 billion, and the city's [annual report](https://api.sf.gov/documents/71081/CCSF_ACFR_FY2026.pdf) reconciles it to the \$7.1 billion of fund balances in all of the governmental funds:
 
 ```drawing
+id: FIG-FAR-00336
 # From San Francisco's fund balances to its net position
 text: A running total in billions of dollars at June 30, 2026. Fund balances of all governmental funds are $7.1 billion. Capital assets add $8.3 billion. Long-term liabilities take off $6.5 billion, pensions $1.3 billion, and retirees' health care $2.0 billion. Other items add $0.8 billion. The net position of governmental activities is $6.4 billion.
 slide: far/15.10/gap/2

@@ -47,6 +47,7 @@ What makes a rollforward evidence rather than arithmetic is where each part come
 Cub Co. begins the year with receivables of \$40,000. Its journals and registers show \$120,000 of credit sales, \$105,000 of collections on account, \$3,500 of credit memos, and \$2,000 of approved write-offs. Those sources support an ending balance of \$49,500, whatever Cub's own records say:
 
 ```drawing
+id: FIG-FAR-00178
 # What flowed through Cub Co.'s receivables
 text: A rollforward of Cub Co.'s receivables. They start the year at $40,000, rise by $120,000 of credit sales, and fall by $105,000 of collections, $3,500 of credit memos, and $2,000 of write-offs, to $49,500 at the end.
 slide: far/3.7/roll
@@ -131,6 +132,7 @@ Cub Co.'s receivables subledger totals \$50,000, and its general ledger shows \$
 Both halves arrive at the \$49,500 that Cub's rollforward supports. The errors ran in the same direction, so the two balances looked closer than they were:
 
 ```drawing
+id: FIG-FAR-00179
 # A $1,000 difference was hiding $2,000 of errors
 text: Two bars. Cub Co.'s ledger was too high by $1,500, the credit memo that it missed. Its subledger was too high by $500, the invoice keyed twice. The comparison shows only the $1,000 between them.
 slide: far/3.7/halves/4
@@ -204,6 +206,7 @@ Once a reconciling item is traced to its source, it falls into one of four kinds
 The two timing rows are easy to confuse, because both items cross the balance sheet date. What matters is when the ledger has the item. Say that Polar Co. mails a check on December 29 that the bank pays on January 5, and ships goods FOB shipping point on December 30 but records the sale on January 4:
 
 ```drawing
+id: FIG-FAR-00180
 # Both cross year-end, and only one is an error
 text: Two timelines across December 31. The ledger records the check on December 29, when it is mailed, and the bank pays it on January 5, so the ledger is right and needs no entry. The goods ship on December 30, but the ledger records the sale on January 4, in the wrong year, so it needs an entry.
 slide: far/3.7/cutoff/2
@@ -270,6 +273,7 @@ Dr. Depreciation expense[x] 1,500
 An unexplained difference is not an answer; it is work not yet done. A few clues narrow the search. A difference equal to a single transaction suggests a posting made in one record and not the other. A difference equal to twice an item suggests that the item was added when it should have been subtracted. A difference evenly divisible by 9 suggests a transposition, such as \$2,930 recorded as \$2,390 (a \$540 difference, which is 9 × \$60). Comparing this period's reconciliation with earlier ones shows when the difference first appeared, and the control account's manual entries for that period are the first place to look, because they bypass the subledger. Check the reports themselves, too: two reports run on different days, or with different parameters, will not agree.
 
 ```drawing
+id: FIG-FAR-00181
 # The size of a difference is a clue
 text: Three clues. A difference equal to one item suggests that the item is in only one of the records. A difference of twice an item suggests that it was added when it should have been subtracted. A difference that divides evenly by 9 suggests two switched digits.
 slide: far/3.7/kinds/2
@@ -346,6 +350,7 @@ The reconciling items move between the columns in a predictable way. A deposit i
 Polar Co.'s November 30 reconciliation listed deposits in transit of \$4,000. Its December cash receipts journal totals \$75,000. The December bank statement shows deposits of \$73,500, which include the \$4,000 from November and a \$2,500 note that the bank collected for Polar and Polar has not yet recorded. Polar's own deposits credited in December are \$71,000 (\$73,500 - \$2,500), so deposits in transit at December 31 are \$8,000 (\$4,000 + \$75,000 - \$71,000). That \$8,000 should appear among the first deposits on the January statement. A deposit in transit that does not, or one carried from month to month, is a warning sign: an inflated deposit in transit is a common way to hide a cash shortage.
 
 ```drawing
+id: FIG-FAR-00182
 # The books and the bank count a deposit in different months
 text: A timeline of November, December, and January. The $4,000 is in the books' receipts in November and reaches the bank in December. The $8,000 is in the books' receipts in December and reaches the bank in January. Between the two dates, each is in transit.
 timeline pad=0 0..3
@@ -405,6 +410,7 @@ A proof of cash runs across as well as down. In every row, the opening (or begin
 - An item from last month that is **still open** changes the opening and ending balances, and neither flow. A check mailed in May that the bank has not paid by June 30 is on both lists of outstanding checks, so its two effects on June's disbursements cancel. An error in May's books that nobody has corrected does the same.
 
 ```drawing
+id: FIG-FAR-00183
 # Which two columns? Ask when it happened
 text: Four columns: opening, receipts, disbursements, and ending. An item from last month that is settled this month changes the opening balance and either receipts or disbursements. A new item of this month changes either receipts or disbursements, and the ending balance.
 slide: far/3.3/rule/3
@@ -461,6 +467,7 @@ svg h=420
 Two of these are easy to get wrong. Last month's deposits in transit are added to the bank's opening balance but *subtracted* from its receipts, because the bank received them this month although they belong to last month. And this month's outstanding checks are *added* to the bank's disbursements but subtracted from its ending balance, because they are payments of this month that the bank has not made yet. Paying more leaves less, so an amount added to disbursements always lowers the ending balance. In the example that the next section works in full, the bank paid \$58,000 in June and ended the month at \$34,000, and \$8,000 of June's checks were still outstanding:
 
 ```drawing
+id: FIG-FAR-00184
 # This month's checks go up, then down
 text: Two bars for June. The bank paid $58,000. Checks for $8,000 that it has not paid yet are added, for disbursements of $66,000 before any other item. The same $8,000 is taken off the June 30 balance of $34,000, which leaves $26,000 before any other item.
 slide: far/3.3/this/2
@@ -748,6 +755,7 @@ Before reading on, decide what the \$2,980 is made of.
 **The check error has the wrong sign.** The check cleared at \$2,930, its correct amount, but Bear recorded \$2,390. Bear's books understate the disbursement, so the book balance is \$540 too high and the \$540 is subtracted. The draft added it, which leaves a \$1,080 error, twice the item. Two clues point to it: the original \$540 error is divisible by 9, the mark of a transposition, and a difference of twice an item suggests a sign error. This explains the remaining \$1,080 (\$1,200 + \$700 + \$1,080 = \$2,980).
 
 ```drawing
+id: FIG-FAR-00185
 # What the $2,980 was made of
 text: A bar of the $2,980 difference in three parts: $1,200 for check 2188, which had cleared, $700 for the bank error that was left out, and $1,080 for check 2209, twice its $540 error because the draft added it.
 stack max=2980 The unreconciled difference: $2,980
@@ -977,6 +985,7 @@ Trouble starts when the two sides are recorded in different periods. If the rece
 On December 30, Bear transfers \$15,000 from its operating account to its payroll account by check and records both sides that day. The payroll bank credits the deposit on January 2, and the operating bank pays the check on January 3. At December 31, the \$15,000 is an outstanding check in the operating account's reconciliation and a deposit in transit in the payroll account's, and Bear's total cash is unaffected.
 
 ```drawing
+id: FIG-FAR-00186
 # On December 31, neither bank has moved the money
 text: A timeline across year-end. Bear Co. records both sides of the $15,000 transfer on December 30. It is a deposit in transit in the payroll account until January 2, when the payroll bank credits it, and an outstanding check in the operating account until January 3, when the operating bank pays it.
 slide: far/3.2/trans
@@ -1018,6 +1027,7 @@ A company with several accounts can check all of its transfers at once. A **sche
 | 3: \$4,000 | Dec. 31 | **Jan. 2** | Jan. 4 | Jan. 3 | \$4,000 too low |
 
 ```drawing
+id: FIG-FAR-00187
 # Where is each transfer on December 31?
 text: Two timelines across year-end. In transfer 2, $9,000 goes into payroll on December 31 and out of the main account on January 2, so on December 31 it is in both accounts, and cash is too high. In transfer 3, $4,000 goes out of the main account on December 31 and into payroll on January 2, so on December 31 it is in neither, and cash is too low.
 slide: far/3.3/years/2
@@ -1187,6 +1197,7 @@ The amount is small, but the entry shows that someone outside accounting could p
 With CM-418 and the duplicate invoice, that explains the whole \$11,100, and it shows that neither record was right. Corrected for these items, both come to the \$217,000 of the rebuilt rollforward:
 
 ```drawing
+id: FIG-FAR-00188
 # From the subledger to the ledger
 text: A running total. The subledger as run is $210,500. Adding back $9,000 of January 4 receipts and taking off the $2,500 duplicate invoice gives $217,000, the balance that the documents support. The ledger is higher than that by the $4,000 credit memo it missed and the $600 manual entry, at $221,600.
 bridge h=420 max=223000 min=204000 $
@@ -1373,6 +1384,7 @@ Two are common. When a customer with a past-due account signs a note for the bal
 Receivables that are only pledged as collateral for a loan stay in the rollforward and the subledger, because the company still owns and collects them. The loan is recorded as a liability, and the pledge is disclosed. The same is true of receivables transferred in a transfer that fails the sale conditions, which is accounted for as a borrowing.
 
 ```drawing
+id: FIG-FAR-00189
 # What comes off receivables without a collection
 text: Three cases. When a customer signs a note, its balance moves to notes receivable. When accounts are sold to a factor, they come off at their face amount. When accounts are only pledged, nothing comes off.
 slide: far/3.7/reduce

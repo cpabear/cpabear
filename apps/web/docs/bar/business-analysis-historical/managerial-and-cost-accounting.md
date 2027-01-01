@@ -31,6 +31,7 @@ Before choosing a costing method, you need to know how each cost behaves when ac
 The **relevant range** is the band of activity over which these patterns hold. Outside it, a "fixed" cost such as rent may change because the company needs another building.
 
 ```drawing
+id: FIG-BAR-00014
 # Four ways a total cost can move
 text: Four small graphs of total cost as activity rises. A fixed cost, the $120,000 lease, stays flat. A variable cost, $4 a unit, rises from zero. A mixed cost, the utility bill, starts at $500 and rises $0.08 an hour. A step-fixed cost stays flat and then jumps, as when each 30 employees need another supervisor.
 svg h=440
@@ -152,6 +153,7 @@ Segment margin is the best measure of a segment's long-run profitability, becaus
 A traceable cost is not always avoidable. Depreciation on equipment used only by the line is traceable, but if the equipment has no other use and no resale value, the cost is sunk and continues whether the line is kept or dropped. For a keep-or-drop decision, compare the contribution margin lost with the fixed costs that would actually be avoided.
 
 ```drawing
+id: FIG-BAR-00015
 # Dropping the canoe line loses more than it saves
 text: What Bear Co. gives up and saves if it drops its canoe line. It loses $140,000 of contribution margin. It saves at most $90,000, the line's own fixed costs. The $70,000 of common costs that were allocated to the line stay.
 stack max=160000 What Bear would lose
@@ -239,6 +241,7 @@ The cost formula is **Total Utility Cost = \$900 + \$0.60 per machine-hour**. Us
 The method is quick, but it uses only two data points, so one unusual month can distort the estimate. Regression analysis uses every observation and is more accurate (see the [worked regression example](../business-analysis-prospective/budgeting-forecasting-and-projection.md#forecasting-techniques)). The exam tests both, with high-low appearing most often in calculations.
 
 ```drawing
+id: FIG-BAR-00016
 # Only April and May set the line
 text: Bear Co.'s six months of utility costs against machine-hours. The high-low line runs through the lowest month, May, at 1,600 hours and $1,860, and the highest, April, at 4,000 hours and $3,300. Carried back to zero hours, it meets the axis at $900, the fixed cost. The other four months lie close to the line but do not set it.
 chart h=500 x=0..4400 y=0..4000:1000 $ xt="0 0, 1000 1, 2000 2, 3000 3, 4000 4"
@@ -383,6 +386,7 @@ Polar Inc. sells its product for \$50 per unit. Variable cost is \$30 per unit, 
 These results hold only under CVP's assumptions: costs are linear and can be split cleanly into fixed and variable, the selling price does not change with volume, and for a company with several products, the sales mix stays constant. When a question changes one of those facts, the breakeven point changes too. [Planning Techniques](../business-analysis-prospective/planning-techniques.md#breakeven-analysis-beyond-the-basics) takes CVP further, to breakeven for several products with a sales mix, after-tax profit targets, and operating leverage.
 
 ```drawing
+id: FIG-BAR-00017
 # Past 8,000 units, each one adds to profit
 text: Polar Inc.'s sales and total cost as volume rises. Total cost starts at $160,000 of fixed costs and rises $30 a unit. Sales rise $50 a unit. They meet at the breakeven point, 8,000 units and $400,000. Past it, the gap between the lines is profit.
 chart h=520 x=0..12000 y=0..600000:200000 $ xt="0 0, 4000 4, 8000 8, 12000 12"
@@ -498,6 +502,7 @@ The breakeven and target profit formulas assume one level of fixed costs. When a
 Suppose Polar Inc. can make only 10,000 units a year on one shift, and a second shift would raise its fixed costs from \$160,000 to \$220,000. Breakeven on one shift is \$160,000 ÷ \$20 = 8,000 units, inside the one-shift range, so it holds. The \$60,000 target profit needs (\$160,000 + \$60,000) ÷ \$20 = 11,000 units on one shift, but one shift cannot make 11,000. With the second shift, it needs (\$220,000 + \$60,000) ÷ \$20 = 14,000 units, which is inside the two-shift range, so that is the answer. Note also that the second shift has its own breakeven point, \$220,000 ÷ \$20 = 11,000 units: at volumes just above 10,000, adding the shift would turn a \$40,000 profit into a loss.
 
 ```drawing
+id: FIG-BAR-00018
 # With a second shift, Polar breaks even twice
 text: Polar Inc.'s operating income as volume rises. On one shift it breaks even at 8,000 units and earns $40,000 at 10,000, the most that one shift can make. The second shift adds $60,000 of fixed costs, so income falls to a loss of $20,000 and breaks even again at 11,000 units. It reaches the $60,000 target at 14,000 units.
 chart h=520 x=6000..15000 y=-40000..80000:40000 $ xt="6000 6, 8000 8, 10000 10, 11000 11, 14000 14"

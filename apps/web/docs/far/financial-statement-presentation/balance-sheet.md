@@ -28,6 +28,7 @@ The dividing line is **one year from the balance sheet date or the operating cyc
 If the winery's cycle is three years, all the wine that it expects to sell within those three years is current:
 
 ```drawing
+id: FIG-FAR-00031
 # The line falls after one year, or after one cycle if that is longer
 text: Two bars, each of the next five years. For most companies, whose cycle is shorter than a year, only the first year is current, and the other four are noncurrent. For a winery with a cycle of three years, the first three years are current, and the last two are noncurrent.
 slide: far/2.1/line/4
@@ -141,6 +142,7 @@ The one-year (or operating cycle) test has a few refinements for receivables and
 On December 31, Year 2, Bear Co. pays \$36,000 for a three-year insurance policy that starts on January 1, Year 3, and lends \$50,000 to its chief financial officer, repayable in Year 5. Bear also sells furniture on 24-month installment terms, its normal practice, and holds \$80,000 of such receivables, \$35,000 of which are due after Year 3. Bear reports \$12,000 of prepaid insurance and all \$80,000 of the installment receivables as current assets, and the other \$24,000 of prepaid insurance and the \$50,000 loan to the officer as noncurrent assets.
 
 ```drawing
+id: FIG-FAR-00032
 # Who owes the money, and why, decides where it goes
 text: Two receivables of Bear Co. Its customers owe $80,000 on Bear's normal terms, so all of it is current. An officer owes $50,000, due in Year 5, so it is noncurrent.
 slide: far/2.1/assets/2
@@ -152,6 +154,7 @@ cards h=230
 The insurance is a single payment that becomes two assets, because only the first 12 months of the policy fall within the coming year:
 
 ```drawing
+id: FIG-FAR-00033
 # One payment for insurance, two assets
 text: Thirty-six blocks, one for each month of the policy, from January, Year 3, to December, Year 5. The first 12 are the $12,000 of prepaid insurance that is current. The other 24 are the $24,000 that is noncurrent.
 slide: far/2.1/assets/4
@@ -306,6 +309,7 @@ Two classification rules for debt come up often.
 Panda Industries, for example, owes \$100,000 on a note due February 15, Year 3. On February 1, it issues \$75,000 of five-year notes, and on February 15 it uses that money and \$25,000 of its own cash to pay the old note. It issues its Year 2 statements on March 10. In its December 31, Year 2, balance sheet, \$75,000 of the old note is noncurrent, and only the \$25,000 that it paid from its own cash is current:
 
 ```drawing
+id: FIG-FAR-00034
 # The new notes came before the statements were issued
 text: A timeline. December 31 is year-end. On February 1, Panda issues new five-year notes of $75,000. On February 15, it pays the old note. On March 10, it issues its statements. Under it, a bar of the $100,000 note at December 31: $75,000 is noncurrent, and $25,000 is current.
 slide: far/2.1/refi/2
@@ -334,6 +338,7 @@ An agreement can show the ability too. At the end of 2025, Marriott owed about \
 Suppose that Bear Co. has violated a covenant on a bank loan due in Year 7, so the bank could call the loan at December 31, Year 2. If the bank waives that right until July 1, Year 3, the loan is still current, because the waiver covers only six months. If the waiver runs until February 1, Year 4, the loan stays noncurrent:
 
 ```drawing
+id: FIG-FAR-00035
 # A waiver has to run past the one-year line
 text: A timeline from the balance sheet date, December 31, Year 2, into Year 4, with a line one year later. A waiver until July 1, Year 3, ends before that line, so the loan is current. A waiver until February 1, Year 4, runs past it, so the loan is noncurrent.
 slide: far/2.1/covenant/4
@@ -503,6 +508,7 @@ The current portion of long-term debt is current because it will be paid with cu
 Kodiak Corp. has \$600,000 of bonds payable due on June 30, Year 3. At December 31, Year 2, its bond sinking fund, reported with investments and funds, holds \$600,000 set aside to retire them, so Kodiak reports the bonds as a noncurrent liability. If the fund held only \$450,000 and Kodiak planned to pay the other \$150,000 from its general cash, the \$150,000 would be a current liability and the \$450,000 would stay noncurrent.
 
 ```drawing
+id: FIG-FAR-00036
 # Only the part that Kodiak pays with cash is current
 text: A bar of the $600,000 of bonds due June 30, Year 3, when the sinking fund holds $450,000. The fund will pay $450,000, which is noncurrent. Cash will pay the other $150,000, which is current.
 slide: far/2.1/liabs/3
@@ -623,6 +629,7 @@ Bear Co. has current assets of \$548,000 and current liabilities of \$310,000. I
 Now suppose that Bear left a \$150,000 bank loan in noncurrent liabilities, although it had violated a covenant and the bank could call the loan at year-end. Its current liabilities are really \$460,000, so its working capital is \$88,000, not \$238,000, and its current ratio is about 1.19, not 1.77. Total liabilities and net income are the same either way, so neither one would reveal the mistake.
 
 ```drawing
+id: FIG-FAR-00037
 # One misplaced loan makes Bear look safer than it is
 text: Three bars. Current assets are $548,000. With the loan left out, current liabilities are $310,000, and working capital is $238,000. With the loan of $150,000, current liabilities are $460,000, and working capital is $88,000.
 slide: far/2.1/matters/2
@@ -897,6 +904,7 @@ Amounts that Panda owes and amounts that it is owed are shown separately unless 
 Property, plant, and equipment is property that a company uses in its operations. Where a piece of land goes depends on what the company is doing with it, not on what it is:
 
 ```drawing
+id: FIG-FAR-00038
 # One piece of land could go to three places
 text: Land that a company works on is property, plant, and equipment. Land that it holds in the hope of a better price is an investment. Land that it is selling, and that meets all six held-for-sale criteria, has a line of its own.
 slide: far/2.7/lot/3
@@ -983,6 +991,7 @@ Leave a covenant that depends on a ratio until the other lines are right, becaus
 3. **The bank's rights.** The bank may now call the loan. The agreement gives no grace period, and the bank has waived nothing. So the other \$120,000 is current too, although its last installment is due in Year 7.
 
 ```drawing
+id: FIG-FAR-00039
 # The broken covenant moves the rest of the loan
 text: The $150,000 loan, twice. With only the next installment moved, $30,000 is current and $120,000 is noncurrent, and the current ratio is 1.87. That breaks the covenant, so all $150,000 becomes current, and the ratio is 1.23.
 slide: far/2.7/loan/2
@@ -1064,6 +1073,7 @@ Total liabilities and stockholders' equity | $880,000
 ```
 
 ```drawing
+id: FIG-FAR-00040
 # The current ratio, one correction at a time
 text: A line chart. The current ratio starts at 2.65 in the draft and falls to 2.35 with the cash corrected, 2.28 with the customers, and 2.15 with the supplier. The lot and the treasury stock leave it at 2.15. The loan takes it down to 1.23, below the 2.0 that the bank wants.
 slide: far/2.7/finish/2

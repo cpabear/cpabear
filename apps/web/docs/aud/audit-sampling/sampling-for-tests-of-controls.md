@@ -109,6 +109,7 @@ The **sampling unit** is the individual item the auditor selects and examines. I
 A few practical rules follow from the definition of a deviation. If a selected document has been properly voided, the auditor replaces it with another item, because a voided purchase order was never subject to the control. If a selected document cannot be found, the auditor treats it as a **deviation**, because there is no evidence the control was performed.
 
 ```drawing
+id: FIG-AUD-00231
 # A document that cannot be tested as planned
 text: If a selected document was properly voided, the auditor replaces it with another item, because the control never applied to it. If a selected document cannot be found, it counts as a deviation, because nothing shows that the control was performed.
 slide: aud/9.3/count/2
@@ -162,6 +163,7 @@ The method can differ too. A manual control is tested with an attribute sample d
 **Example.** Through April, Bear Co.'s purchasing manager approved each purchase order by signing it. On May 1, Bear moved approvals into its purchasing system, which blocks any order that a manager has not approved electronically. To rely on approval for the whole year, the auditor samples the signed purchase orders from January through April and separately tests the system's approval workflow, together with Bear's IT general controls, for May through December.
 
 ```drawing
+id: FIG-AUD-00232
 # One year, two controls, two tests
 text: From January through April, a manager signed each of Bear Co.'s purchase orders, so the auditor samples the signed orders. From May 1 through December, the system blocked any order without electronic approval, so the auditor tests the approval workflow with one or a few instances, together with IT general controls.
 slide: aud/9.2/pile/2
@@ -234,6 +236,7 @@ Confidence level and the expected deviation rate move in the **same direction** 
 To see the size of the effect, consider a sample planned at 95% confidence with no deviations expected. A tolerable rate of 5% requires 59 items. Doubling the tolerable rate to 10% cuts the sample to 29 items. The expected rate pushes the other way: keeping the 5% tolerable rate, an expected rate of 1% raises the sample to 93 items, and an expected rate of 2% raises it to 181. These sizes come from published sampling tables, so you do not need to memorize them; what you need to know is which way each factor moves the sample size.
 
 ```drawing
+id: FIG-AUD-00233
 # Two rates that move the sample size
 text: At 95% confidence with no deviations expected, a tolerable rate of 10% takes 29 items and a tolerable rate of 5% takes 59. With the tolerable rate held at 5%, an expected rate of 1% raises the sample to 93 items, and an expected rate of 2% raises it to 181.
 slide: aud/9.2/dials/2
@@ -263,6 +266,7 @@ columns h=340 max=181
 Population size matters less than most people expect. In 2008 the Government Accountability Office (GAO) [reported on purchases that federal employees made with government credit cards](https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-333/html/GAOREPORTS-GAO-08-333.htm). It tested 96 purchases drawn at random from over 16 million, and another 96 drawn from over 600,000 larger ones. The first group was more than 25 times the size of the second, yet both estimates were about equally precise: within 10 percentage points, at 95% confidence. (The GAO was estimating a rate rather than testing a control against a tolerable rate, so its 96 does not come from the tables behind the sizes above.)
 
 ```drawing
+id: FIG-AUD-00234
 # Two very different groups, the same sample
 text: The GAO drew one sample of 96 from over 16 million purchases of more than $50, and another sample of 96 from over 600,000 purchases of more than $2,500. Bars drawn to scale show how much larger the first group was.
 slide: aud/9.2/hook/3
@@ -312,6 +316,7 @@ These are the smallest samples that have a 95% chance of catching at least one d
 | 50,000 | 59 |
 
 ```drawing
+id: FIG-AUD-00235
 # Ten times the invoices, and the same sample
 text: The smallest sample with a 95% chance of catching a deviation when 5% of the items are deviations. 45 out of 100 items, 56 out of 500, 59 out of 5,000, and 59 out of 50,000.
 slide: aud/9.7/crowd
@@ -379,6 +384,7 @@ Each one moves both samples the same way. Take Cub Entertainment, whose receivab
 The two columns are so close because PPS sampling borrows the mathematics of attribute sampling and applies it to dollars.
 
 ```drawing
+id: FIG-AUD-00236
 # The same change moves both samples the same way
 text: Sample sizes at Cub Entertainment for the control and for the balance. At the start, 59 items and 60. If the auditor accepts only 2%, 149 and 150. If it expects 2%, 181 and 167. If it is only 90% sure, 45 and 47.
 slide: aud/9.7/tol
@@ -448,6 +454,7 @@ An exam question rarely names the factor. It gives a fact about the client or th
 Two traps come up often. The first is the confidence level and the risk, which are two ways to say one thing: raising the acceptable risk from 5% to 10% lowers the confidence from 95% to 90%, so the sample gets smaller.
 
 ```drawing
+id: FIG-AUD-00237
 # Risk is the other side of confidence
 text: 95% confidence leaves a 5% risk. 90% confidence leaves a 10% risk. The auditor who accepts more risk tests fewer items.
 slide: aud/9.7/sure/2
@@ -538,6 +545,7 @@ Honey Entertainment requires two approvals on every vendor invoice over \$1,000.
 The allowance for sampling risk is the gap between the two rates: 3.7 percentage points in the first row (4.7% - 1%) and 4.2 points in the second (6.2% - 2%). The second row is the classic exam trap. A 2% sample rate looks comfortably below the 6% tolerable rate, but once the allowance for sampling risk is added, the auditor cannot be 95% confident that the true rate is 6% or less. The decision always turns on the **upper** deviation rate, never the sample rate alone.
 
 ```drawing
+id: FIG-AUD-00238
 # With one more deviation, the upper rate passes 6%
 text: Honey Entertainment's sample of 100 invoices, against a tolerable rate of 6%. With one deviation, the 1% sample rate and an allowance of 3.7 points give an upper deviation rate of 4.7%, below the limit. With two, the 2% sample rate and an allowance of 4.2 points give 6.2%, above it.
 slide: aud/9.3/compare
@@ -556,6 +564,7 @@ stack max=8 Two deviations: __=yellow 6.2%__
 The GAO's 2008 credit card report, mentioned earlier, also looked past the sample rate. It checked each of its 96 purchases of more than \$50 for two controls: was it approved, and did someone other than the buyer receive the goods? It estimated that 41% of all such purchases failed at least one, and it was 95% confident that the true rate was between 31% and 51%. The GAO set no tolerable rate, but even the low end of that range is far over the 6% that Honey Entertainment's auditor would tolerate. The GAO concluded that "both controls were ineffective." (This range runs both ways from the estimate. The upper deviation rate is a limit on the high side only.)
 
 ```drawing
+id: FIG-AUD-00239
 # How often the two controls failed
 text: The GAO's estimates for purchases over $50, each with its 95% confidence range. Not approved: 15%, with a range of 8% to 23%. Not received by someone else: 34%, with a range of 25% to 44%. Failed at least one of the two: 41%, with a range of 31% to 51%.
 slide: aud/9.3/cards/3
@@ -623,6 +632,7 @@ The logic mirrors statistical sampling, where sample sizes are planned so that f
 **Example.** The auditor of Sloth Security plans a nonstatistical sample of 60 shipping documents, with an expected deviation rate of 1% and a tolerable rate of 7%. It finds 2 deviations, a sample rate of 3.3%. That is well below 7%, but it exceeds the 1% expected rate, so the auditor does not rely on the control as planned.
 
 ```drawing
+id: FIG-AUD-00240
 # Below the tolerable rate, and still too high
 text: Sloth Security's auditor expected a deviation rate of 1% and could tolerate 7%. The sample's rate was 3.3%, less than the tolerable rate but more than the expected rate, so the auditor does not rely on the control as planned.
 slide: aud/9.3/kinds/2
@@ -732,6 +742,7 @@ The lower the critical rate and the higher the confidence, the larger the sample
 **Example.** To test whether any of Grizzly Industries' wire transfers lacked authorization, the auditor chooses 95% confidence and a critical rate of 2%, so it examines 149 randomly selected transfers. If unauthorized transfers made up 2% or more of the population, a sample of 149 would contain at least one of them with 95% probability. If the sample contains none, the auditor concludes, with 95% confidence, that the rate is below 2%.
 
 ```drawing
+id: FIG-AUD-00241
 # The chance of catching at least one
 text: If 2% of the wire transfers are unauthorized, the chance that a sample holds at least one of them rises quickly at first and then levels off. It reaches 90% at 114 transfers and 95% at 149.
 chart h=520 x=0..200 y=0..100:25 % left=130 xt="0 0, 50 50, 100 100, 150 150, 200 200"

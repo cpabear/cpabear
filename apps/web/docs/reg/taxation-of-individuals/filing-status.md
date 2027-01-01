@@ -30,6 +30,7 @@ An **interlocutory decree** (a divorce that is not yet final) does not make the 
 The divorce also has to be a real one. A Maryland couple got a divorce in Haiti in December 1975 and married each other again in January 1976. That November they got another one, in the Dominican Republic, and in February 1977 they married again. They kept living together, and they filed as unmarried people for both years, to pay less tax. The Tax Court treated them as married for both years, because Maryland would not recognize the divorces. In 1981, a [federal appeals court](https://law.resource.org/pub/us/case/reporter/F2/668/668.F2d.1382.80-1792.html) sent the case back, to ask whether the divorces were a sham.
 
 ```drawing
+id: FIG-REG-00136
 # On paper, they were divorced on both December 31s
 text: A timeline from December 1975 to February 1977. The couple divorces in December 1975, marries again in January 1976, divorces again in November 1976, and marries again in February 1977. Both times that they are divorced run across a December 31.
 slide: reg/8.8/hook/2
@@ -72,6 +73,7 @@ From most to least favorable, the statuses rank this way: married filing jointly
 How common they are is another matter. [IRS figures for 2023](https://www.irs.gov/pub/irs-pdf/p4801.pdf) show that half of all returns came from single filers and about a third were joint returns, each of which counts once, for two people. Qualifying surviving spouses filed only about 77,000 of about 160.6 million.
 
 ```drawing
+id: FIG-REG-00137
 # Half of the returns for 2023 came from single filers
 text: Five columns for the returns filed for 2023: about 80.3 million single, 54.5 million joint, 21.6 million head of household, 4.1 million married filing separately, and about 77,000 qualifying surviving spouse. A joint return counts once, for two people.
 slide: reg/8.8/five
@@ -153,6 +155,7 @@ QSS lets a surviving spouse keep the MFJ brackets and standard deduction for the
 > **Example:** Maria's spouse died in March 2025. Maria files a joint return for 2025. For 2026 and 2027, she files as a qualifying surviving spouse if she keeps a home for her dependent son and does not remarry. In 2028 she becomes HOH or single.
 
 ```drawing
+id: FIG-REG-00138
 # Two more years of the joint brackets
 text: A timeline of four tax years. Maria files a joint return for 2025, the year of the death. She is a qualifying surviving spouse for 2026 and 2027, and head of household or single from 2028.
 slide: reg/8.8/todd/2
@@ -215,6 +218,7 @@ A qualifying person must be **related** to the taxpayer. A boyfriend or girlfrie
 > **Example:** Robin is married but has lived apart from Casey since March 1. Robin keeps up the family home for their daughter all year and pays all of its costs. Because Casey was gone for the last six months of the year, Robin is considered unmarried and files as HOH.
 
 ```drawing
+id: FIG-REG-00139
 # Casey was gone for all of the last six months
 text: A timeline of one year. Casey moves out on March 1. The period that counts runs from July 1 to December 31, and Casey does not live in the home at any time in it.
 slide: reg/8.8/lila/3
@@ -318,6 +322,7 @@ Going from a joint return to separate returns is far more limited. Once spouses 
 > **Example:** Ivo and Jen file separate 2026 returns on April 15, 2027. In 2029 they learn that a joint return would have cost less. They may file a joint 2026 return as late as April 15, 2030. Had they filed jointly on March 1, 2027, they could have switched to separate returns only until April 15, 2027.
 
 ```drawing
+id: FIG-REG-00140
 # Ivo and Jen have three years to change to a joint return
 text: A timeline from 2027 to 2030. The window for changing from separate returns to a joint one runs from the due date, April 15, 2027, to April 15, 2030. A change from a joint return to separate ones has to be made by April 15, 2027.
 slide: reg/8.8/sep/4
@@ -355,6 +360,7 @@ Spouses who filed separately may file a joint return for the same year within 3 
 This chart follows the order in which the statuses are tested. "Married" includes a taxpayer whose spouse died during the year.
 
 ```mermaid
+%% FIG-REG-00141
 flowchart TD
     A{"Married on<br/>Dec 31?"} -->|Yes| B{"Joint<br/>return?"}
     B -->|Yes| MFJ["MFJ"]
@@ -412,6 +418,7 @@ Three rules apply to every dependent, whether a qualifying child or a qualifying
 When two taxpayers could claim the same child, **tiebreaker rules** decide: a parent wins over a non-parent; between two parents, the one the child lived with longer wins, and if that is equal, the parent with the higher AGI. If the parents do not claim the child, another eligible person may claim the child only if his or her AGI is higher than either parent's.
 
 ```drawing
+id: FIG-REG-00142
 # Who gets the child when two people qualify
 text: Three steps in order. If just one of the two is a parent, that parent claims the child. If the child lived longer with one parent, that parent does. Otherwise the claim goes to the one with the higher AGI.
 slide: reg/8.9/tie/2
@@ -498,6 +505,7 @@ When no single person provides more than half of a relative's support, a **multi
 Say that a niece gives 40% of her aunt's support, a nephew 35%, and the aunt's brother 8%, and that the aunt pays the other 17% herself. None of the three gives more than half, but together they give 83%. If the aunt meets the other tests, the niece or the nephew may claim her, as long as the other one signs a statement agreeing not to. The brother may not, because he gives only 8%.
 
 ```drawing
+id: FIG-REG-00143
 # Two of the three may claim the aunt
 text: A bar of the aunt's support in four parts: 40% from her niece and 35% from her nephew, who may each claim her, 8% from her brother, who gives too little, and 17% that she pays herself.
 slide: reg/8.9/nobody
@@ -564,6 +572,7 @@ Scholarships get special treatment. When the person is the taxpayer's child and 
 > **Example:** Hal's mother lives in his home, where her room has a fair rental value of \$6,000 a year. Hal also pays \$3,000 for her food and \$2,000 for her health insurance. She spends \$4,000 of her Social Security benefits on clothing and travel and saves another \$2,000. Her total support is \$6,000 + \$3,000 + \$2,000 + \$4,000 = \$15,000, of which Hal provides \$11,000, more than half.
 
 ```drawing
+id: FIG-REG-00144
 # Hal gives well over half of the $15,000
 text: A bar of the $15,000 spent on the mother's support. Hal's $11,000 is past the halfway mark at $7,500, and the other $4,000 is her own.
 slide: reg/8.9/support/3

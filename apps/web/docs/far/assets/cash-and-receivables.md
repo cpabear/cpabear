@@ -16,6 +16,7 @@ Cash and receivables are the most liquid assets on the balance sheet, and they a
 The "original maturity" test trips up many candidates. Bear Co. buys a Treasury bill on December 1 that matures on February 1. Because only two months remained when Bear bought it, the bill is a cash equivalent. Polar Co. buys a note on March 1 that matures on August 1. Five months remain at purchase, so the note is **not** a cash equivalent, even when only one month remains at a later balance sheet date.
 
 ```drawing
+id: FIG-FAR-00087
 # The months count from the day of purchase
 text: A timeline. Polar Co. buys its note on March 1 of Year 1, five months before it matures on August 1, so it is not a cash equivalent. Bear Co. buys its Treasury bill on December 1, two months before it matures on February 1 of Year 2, so it is a cash equivalent.
 slide: far/3.1/months/3
@@ -197,6 +198,7 @@ Dr. Petty cash[a] 200
 The cash balance in the general ledger rarely agrees with the bank statement on the same date, because each side knows about items the other has not yet recorded. A **bank reconciliation** brings both balances to the same **true (adjusted) cash balance**, the amount reported on the balance sheet.
 
 ```drawing
+id: FIG-FAR-00088
 # Each side knows something the other does not
 text: The company's books on the left and the bank's record on the right, each with an arrow to the true cash balance between them. The books still lack the bank's fees, interest, and returned checks. The bank still lacks the latest deposits and the checks that nobody has cashed.
 slide: far/3.2/two/3
@@ -335,6 +337,7 @@ Use deposits and checks only. The bank statement's credits may also include a no
 At November 30, Bear Co. had deposits in transit of \$4,000 and outstanding checks of \$6,500. In December, Bear recorded deposits of \$70,000 and checks of \$58,000. The bank's December statement shows credits of \$72,500, including a \$1,500 note it collected for Bear, and charges of \$61,300, including a \$300 NSF check. The bank credited \$71,000 of deposits, so \$3,000 is in transit at December 31 (\$4,000 + \$70,000 - \$71,000). It paid \$61,000 of checks, so \$3,500 is outstanding (\$6,500 + \$58,000 - \$61,000).
 
 ```drawing
+id: FIG-FAR-00089
 # What is left at the end is still on its way
 text: Two T accounts for Bear Co. in December. Deposits in transit start at $4,000, rise by $70,000 of deposits recorded, fall by $71,000 credited by the bank, and end at $3,000. Outstanding checks start at $6,500, rise by $58,000 of checks written, fall by $61,000 paid by the bank, and end at $3,500.
 slide: far/3.2/find/2
@@ -551,6 +554,7 @@ The **direct write-off method**, which records expense only when a specific acco
 Say that Bear Co. sells \$3,000 of skis on credit to a shop in June of Year 1, and the shop closes in November of Year 2 without having paid:
 
 ```drawing
+id: FIG-FAR-00090
 # Waiting puts the loss in the wrong year
 text: A timeline of two years. Bear Co. makes the sale in June of Year 1, and the shop closes in November of Year 2. With an allowance, the expected loss is recorded in Year 1, with the sale. With direct write-off, the loss is recorded in Year 2.
 slide: far/3.4/early/2
@@ -679,6 +683,7 @@ Polar reports accounts receivable of \$200,000 less an allowance of \$6,000, or 
 Before the adjustment, always check which side the allowance's balance is on. Had Polar written off \$2,000 more during the year, with the same aging at the end of it, the allowance would have a \$1,000 debit balance (\$5,000 - \$6,500 + \$500). Credit loss expense would then have to cover that shortfall too, for \$7,000 in all:
 
 ```drawing
+id: FIG-FAR-00091
 # From a debit balance, it takes more expense to get there
 text: Two bars that end at the $6,000 credit balance the aging requires. From a $1,000 credit balance, the expense is $5,000. From a $1,000 debit balance, on the other side of zero, it is $7,000.
 slide: far/3.4/debit/2
@@ -831,6 +836,7 @@ Dr. Notes receivable[a] 50,000
 The \$7,133 discount becomes interest income under the effective interest method: \$3,429 in the first year (\$42,867 × 8%) and \$3,704 in the second (\$46,296 × 8%), which brings the carrying amount to \$50,000 at maturity. Recording the full \$50,000 as revenue would overstate sales and understate interest income. When payment is due within one year of the sale, the revenue recognition standard lets the seller skip this discounting as a practical expedient. Long-term notes receivable are financial assets carried at amortized cost subject to the CECL model; because they are not current trade accounts receivable or contract assets from customer revenue contracts, they are **ineligible** for the 2025 FASB short-term receivable practical expedient and non-PBE subsequent-collections election.
 
 ```drawing
+id: FIG-FAR-00092
 # The note grows to its face amount
 text: The carrying amount of Sloth Security's note. It starts at $42,867 at the sale, grows by $3,429 of interest in the first year and $3,704 in the second, and reaches $50,000 at maturity.
 slide: far/3.5/grow
@@ -915,6 +921,7 @@ Dr. Loss on sale of note receivable[lo] 236
 Why a loss, when the note still pays interest? In its last four months, the note earns \$600 (\$20,000 × 9% × 4/12), but the bank charges \$836 for them, at a higher rate and on the whole maturity value. Grizzly covers the difference:
 
 ```drawing
+id: FIG-FAR-00093
 # The bank charges more than the note will still earn
 text: A timeline from March 1 to September 1. Grizzly Inc. earns $300 of interest in the first two months. It takes the $20,000 note to the bank on May 1, and the bank waits four months for the $20,900. Under it, a bar of the bank's $836 charge: $600 is the interest that the note still earns, and $236 is Grizzly's loss.
 slide: far/3.5/bank/2
@@ -992,6 +999,7 @@ Dr. Loss on sale of note receivable[lo] 590
 When a note received in a sale states no interest or an unreasonably low rate, the seller has to split the note into a sale and a loan. Discounting at the market rate is one way to do it, used when the goods have no established cash price. When they do have one, the cash selling price is the better evidence: it is what the customer would have paid without financing, so it is the revenue, and everything the note adds above it is interest. (The general rule for a note exchanged for goods or services is to use the fair value of the goods or the market value of the note, whichever is more clearly determinable.) The rate that discounts the note's payments to the cash price, its **implicit rate**, then drives interest income under the effective interest method.
 
 ```drawing
+id: FIG-FAR-00094
 # Which amount is the sale?
 text: Three questions about a note from a sale. Is its rate below the market rate? If not, the sale is the face amount. Is it due more than a year after the sale? If not, the face amount is allowed. Is the goods' cash price unknown? If the goods have an established one, that is the sale. If all three answers are yes, the sale is the note's present value.
 slide: far/3.5/price/4
@@ -1057,6 +1065,7 @@ Companies also raise cash from receivables before customers pay. The accounting 
 Under U.S. GAAP for transfers of financial assets, a transfer is a **sale** only if the transferor gives up control. All three conditions must be met: the receivables are legally isolated from the transferor (beyond the reach of its creditors, even in bankruptcy), the transferee has the right to pledge or exchange them, and the transferor does not keep effective control (for example, through an agreement to repurchase them). If any condition fails, the transfer is a **secured borrowing**: the receivables stay on the balance sheet, and the cash received is recorded as a liability.
 
 ```drawing
+id: FIG-FAR-00095
 # Three yeses make it a sale
 text: Three questions, in order. Are the receivables out of reach of the seller's creditors? Can the buyer pledge or exchange them? Has the seller given up effective control? A no to any of them makes the transfer a secured borrowing. Three yeses make it a sale.
 slide: far/3.6/test/2
@@ -1136,6 +1145,7 @@ Dr. Loss on sale of receivables[lo]   2,400
 Two amounts keep the cash below \$120,000, but only the fee is a loss. The holdback is still Bear's money:
 
 ```drawing
+id: FIG-FAR-00096
 # Where the $120,000 goes
 text: From $120,000 of receivables, the factor keeps a 2% fee of $2,400, which is Bear Co.'s loss, and holds back 5%, or $6,000, which it will pay later. Bear gets $111,600 in cash today.
 slide: far/3.6/factor/2

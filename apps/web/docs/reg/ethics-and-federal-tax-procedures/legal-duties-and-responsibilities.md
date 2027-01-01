@@ -56,6 +56,7 @@ The standard is reasonable competence, not perfection. Evidence that the CPA ign
 > **Example:** Kodiak Partners' CPA fails to make a time-sensitive election that the facts clearly called for. As a result, the partners lose deductions and pay \$12,000 more tax than they would have. The CPA may be liable in negligence for that extra tax, because the partners would not have owed it if the work had been done properly.
 
 ```drawing
+id: FIG-REG-00026
 # Kodiak Partners needs all four elements
 text: Four questions in order. The CPA owed the partners a duty as clients, breached it by missing the election, and so cost them deductions. The damages are the $12,000 of extra tax. A no to any question ends the claim. If all four are yes, the CPA may be liable for the $12,000.
 slide: reg/2.7/parts
@@ -130,6 +131,7 @@ A CPA sued by a client typically argues one or more of the following:
 The client's own fault can matter as much as the CPA's. Say that a client sends its CPA the wrong sales numbers, the CPA uses them without a question, and the mistake costs the client \$40,000. A court finds the CPA 70% at fault and the client 30%. Under comparative negligence, the rule in most states, the client recovers 70% of its loss. Under contributory negligence, which a few states keep, any fault of its own ends the claim.
 
 ```drawing
+id: FIG-REG-00027
 # The same fault, under two rules
 text: The client's loss is $40,000, and 30% of the fault is its own. Under comparative negligence, it recovers $28,000. Under contributory negligence, it recovers nothing.
 slide: reg/2.7/fault/2
@@ -170,6 +172,7 @@ That limit has an important exception. A CPA who **notices signs of a problem** 
 What the CPA owes for staying silent follows from causation. Say that a bookkeeper has already stolen \$30,000 when, in May, the CPA who prepares the client's return notices large checks with no invoices. The CPA tells nobody, and the bookkeeper takes another \$24,000 before the client finds out in November. A warning in May would have stopped only the second amount, so that is the loss the silence caused.
 
 ```drawing
+id: FIG-REG-00028
 # What a warning in May would have stopped
 text: The bookkeeper stole $30,000 before the CPA saw the checks in May, and another $24,000 before the client found out in November. The CPA's silence caused only the $24,000.
 slide: reg/2.7/duty/4
@@ -229,6 +232,7 @@ A lender, investor, or buyer who relies on a CPA's work may also suffer a loss. 
 > **Example:** Kodiak Inc. tells its CPA that it will give its tax returns and financial statements to "a bank" to support a loan application, though it has not chosen the bank. First National Bank lends in reliance on the returns, which contain a negligent error. Under the Restatement approach, the bank is a foreseen user and may sue. Under Ultramares, it may not, because the CPA did not know the bank's identity or engage in conduct linking the CPA to that bank.
 
 ```drawing
+id: FIG-REG-00029
 # Each approach lets in more people
 text: Three circles, one inside the other. The smallest is Ultramares, for a reader the CPA knew. The Restatement adds a group the CPA knew about, such as "a bank", so First National Bank is inside it. The largest takes in anyone the CPA could have foreseen.
 slide: reg/2.8/rings/2
@@ -341,6 +345,7 @@ A **privilege** lets a client refuse to disclose a communication, even in litiga
 > **Example:** Cub Entertainment asks its CPA how to treat a disputed deduction, and the CPA answers in a memo. In a later IRS examination, the memo is protected by the tax practitioner privilege. The worksheets the CPA used to prepare the return are not, and if the IRS opens a criminal investigation, the tax practitioner privilege does not apply at all.
 
 ```drawing
+id: FIG-REG-00030
 # What the IRS can see in an examination
 text: The memo to Cub Entertainment is tax advice, so the tax practitioner privilege protects it in a noncriminal examination. The worksheets were for preparing the return, so the IRS can see them. In a criminal investigation, the tax practitioner privilege protects neither.
 slide: reg/2.9/civil
@@ -383,6 +388,7 @@ Federal law has no general accountant-client privilege. The federally authorized
 The attorney-client privilege can reach an accountant's work in one setting, often called a **Kovel arrangement** after *United States v. Kovel*, a 1961 federal appeals case. An attorney who needs help understanding a client's finances may engage an accountant to interpret them, much as the attorney might hire a translator for a client who speaks another language. Communications made in confidence **for the purpose of obtaining legal advice from the attorney** are then privileged, even though an accountant takes part in them.
 
 ```drawing
+id: FIG-REG-00031
 # A CPA who works for the attorney
 text: The client asks an attorney for legal advice, and the attorney engages a CPA to help give it. What the three say in confidence for that purpose is privileged, even in a criminal matter.
 slide: reg/2.9/kovel/2

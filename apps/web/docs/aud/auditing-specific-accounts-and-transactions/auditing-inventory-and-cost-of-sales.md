@@ -42,6 +42,7 @@ Test counts run in two directions. **From the floor to the count records** tests
 Each direction can find what the other one misses. Say that Kodiak Partners has 48 tents on the shelf and 48 on its count sheet, so the tents agree both ways. A pallet of 60 backpacks has no tag and is not on the sheet, and the sheet lists 200 compasses where the shelf is empty.
 
 ```drawing
+id: FIG-AUD-00272
 # Which test finds the mistake?
 text: Goods on Kodiak's floor beside its count sheet. The 48 tents are in both places. The 60 backpacks are on the floor and not on the sheet, and a test from the floor to the sheet finds them, which is completeness. The 200 compasses are on the sheet and not on the floor, and a test from the sheet to the floor finds that, which is existence.
 slide: aud/10.5/two/3
@@ -70,6 +71,7 @@ list plain
 Not every count happens on the balance sheet date. If the count takes place before year-end, the auditor tests the transactions between the count date and year-end (a rollforward). If the entity keeps reliable perpetual records and counts sections of inventory throughout the year (cycle counts), the auditor observes some of those counts and evaluates the counting program. If the auditor cannot attend on the planned date because of unforeseen circumstances, the auditor makes or observes some counts on another date and tests the transactions in between. If attending the count is impracticable, for example because the inventory is in a location that would be unsafe for the auditor, or because the auditor was engaged after year-end, the auditor performs alternative procedures, such as observing a current count and reconciling it back to the year-end quantities, or examining documentation of later sales of specific items purchased before the count. General inconvenience, difficulty, or cost does not make attendance impracticable. If no alternative procedure provides sufficient appropriate evidence, the auditor has a scope limitation and modifies the opinion.
 
 ```drawing
+id: FIG-AUD-00273
 # When may the auditor miss the count?
 text: Two questions about attending the count. Is attending impracticable? If not, the auditor attends, because cost and inconvenience are not reasons. Do alternative procedures give enough evidence? If not, there is a scope limitation, and the opinion is modified. If both answers are yes, the auditor relies on the alternative procedures.
 slide: aud/10.5/cant/3
@@ -128,6 +130,7 @@ The usual tool is a **rollforward**: inventory at the count, plus purchases rece
 **Example.** Kodiak Partners counts its inventory on October 31 at a cost of \$900,000. From November 1 to December 31 it receives purchases of \$400,000 and records sales of \$750,000 at a gross margin of 40%, so its cost of goods sold is \$450,000. The rollforward supports year-end inventory of \$900,000 + \$400,000 - \$450,000 = \$850,000. If Kodiak's perpetual records show \$910,000, the auditor investigates the \$60,000 difference before accepting the year-end balance.
 
 ```drawing
+id: FIG-AUD-00274
 # The rollforward falls $60,000 short of Kodiak's records
 text: A running total of Kodiak's inventory. The count on October 31 is $900,000. Purchases add $400,000 and the cost of goods sold takes off $450,000, which gives $850,000 at December 31. Kodiak's records show $910,000, or $60,000 more.
 slide: aud/10.5/early/2
@@ -185,6 +188,7 @@ A warehouse receipt is good evidence, and it is still worth an inspection when s
 Ownership runs the other way, too. Goods the entity has shipped **out** on consignment still belong to the entity and belong in its inventory. Goods it holds **for** a consignor do not.
 
 ```drawing
+id: FIG-AUD-00275
 # Who owns the goods matters more than where they are
 text: Three places where goods may sit. Goods stored in a public warehouse and goods shipped out on consignment are the entity's, so they are in its inventory. Goods on its own shelves that it holds for a consignor are not its own, so they are left out.
 slide: aud/10.6/gap/2
@@ -271,6 +275,7 @@ The auditor compares the year's production with normal capacity, recalculates th
 **Example.** Polar Inc.'s fixed production overhead is \$1,200,000 a year, and its normal capacity is 100,000 units, so the rate is \$12 a unit. A three-month strike cut Year 1 production to 75,000 units. Polar assigns \$900,000 (75,000 × \$12) to the units produced and expenses the other \$300,000 as incurred. Had Polar spread the whole \$1,200,000 over 75,000 units, at \$16 a unit, each unit left in ending inventory would have carried \$4 of idle-plant cost.
 
 ```drawing
+id: FIG-AUD-00276
 # A strike does not make each unit cost more
 text: Two bars of Polar's fixed overhead for the strike year, $1,200,000. At the normal rate, $900,000 goes to the 75,000 units at $12 each, and $300,000 is an expense of the year. Spread over 75,000 units, all $1,200,000 would go to the units at $16 each, which overstates inventory.
 slide: aud/10.6/worth/5
@@ -308,34 +313,35 @@ Cutoff testing makes sure inventory transactions near year-end land in the right
 - **Sales.** Goods shipped before year-end under FOB shipping point terms are excluded from inventory and recorded in cost of sales. Goods shipped under **FOB destination** terms remain the seller's inventory until they are delivered.
 
 ```drawing
+id: FIG-AUD-00277
 # Both trucks are carrying Kodiak's inventory on December 31
 text: Two trucks on the road at year-end. Goods coming in from a supplier under FOB shipping point became Kodiak's when they left the supplier. Goods going out to a customer under FOB destination stay Kodiak's until they arrive in January. Both are in Kodiak's inventory on December 31.
 slide: aud/10.6/roads/3
-svg h=650 w=1680
+svg h=712 w=1680
 <text x="0" y="36" font-weight="500">Coming in, FOB shipping point</text>
-<icon name="warehouse" x="50" y="96" size="80" class="gray" /><icon name="warehouse" x="1630" y="96" size="80" class="green" /><text x="0" y="240" class="ax">Supplier</text><text x="1680" y="240" text-anchor="end" class="ax">Kodiak Partners</text>
-<road y="136" from="180" to="1500" around="840" /><road y="136" from="180" to="1500" around="840" class="green" />
-<icon name="truck" x="840" y="94" size="84" /><text x="840" y="240" text-anchor="middle" class="ax">December 31</text>
-<path d="M136 80V194" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="160" y="96">Title passes here, in December</text>
-<wave y="316" />
-<text x="0" y="436" font-weight="500">Going out, FOB destination</text>
-<icon name="warehouse" x="50" y="496" size="80" class="green" /><icon name="store" x="1630" y="496" size="80" class="gray" /><text x="0" y="640" class="ax">Kodiak Partners</text><text x="1680" y="640" text-anchor="end" class="ax">Customer</text>
-<road y="536" from="180" to="1500" around="840" /><road y="536" from="180" to="1500" around="840" class="green" />
-<icon name="truck" x="840" y="494" size="84" /><text x="840" y="640" text-anchor="middle" class="ax">December 31</text>
-<path d="M1544 480V594" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="1520" y="496" text-anchor="end">Title passes here, in January</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="warehouse" x="80" y="222" width="160" height="150" /></g><picture name="warehouse" x="1600" y="222" width="160" height="150" /><text x="0" y="274" class="ax">Supplier</text><text x="1680" y="274" text-anchor="end" class="ax">Kodiak Partners</text>
+<road y="168" from="222" to="1490" around="840" class="green" />
+<picture name="truck" x="840" y="218" width="180" height="140" /><text x="840" y="274" text-anchor="middle" class="ax">December 31</text>
+<path d="M190 82V212" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="214" y="112">Title passes in December</text>
+<wave y="348" />
+<text x="0" y="464" font-weight="500">Going out, FOB destination</text>
+<picture name="warehouse" x="80" y="650" width="160" height="150" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="store" x="1600" y="650" width="160" height="150" /></g><text x="0" y="702" class="ax">Kodiak Partners</text><text x="1680" y="702" text-anchor="end" class="ax">Customer</text>
+<road y="596" from="190" to="1456" around="840" class="green" />
+<picture name="truck" x="840" y="646" width="180" height="140" /><text x="840" y="702" text-anchor="middle" class="ax">December 31</text>
+<path d="M1488 510V640" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="1464" y="540" text-anchor="end">Title passes in January</text>
 [phone]
-svg h=690 w=760
+svg h=760 w=760
 <text x="0" y="32" font-weight="500">Coming in, FOB shipping point</text>
-<icon name="warehouse" x="40" y="146" size="72" class="gray" /><icon name="warehouse" x="720" y="146" size="72" class="green" /><text x="0" y="280" class="ax">Supplier</text><text x="760" y="280" text-anchor="end" class="ax">Kodiak Partners</text>
-<road y="182" from="130" to="640" around="380" /><road y="182" from="130" to="640" around="380" class="green" />
-<icon name="truck" x="380" y="142" size="78" />
-<path d="M103 84V240" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="124" y="106">Title passes in December</text>
-<wave y="350" />
-<text x="0" y="446" font-weight="500">Going out, FOB destination</text>
-<icon name="warehouse" x="40" y="560" size="72" class="green" /><icon name="store" x="720" y="560" size="72" class="gray" /><text x="0" y="684" class="ax">Kodiak Partners</text><text x="760" y="684" text-anchor="end" class="ax">Customer</text>
-<road y="596" from="130" to="640" around="380" /><road y="596" from="130" to="640" around="380" class="green" />
-<icon name="truck" x="380" y="556" size="78" />
-<path d="M660 498V650" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="638" y="520" text-anchor="end">Title passes in January</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="warehouse" x="66" y="260" width="132" height="124" /></g><picture name="warehouse" x="694" y="260" width="132" height="124" /><text x="0" y="308" class="ax">Supplier</text><text x="760" y="308" text-anchor="end" class="ax">Kodiak Partners</text>
+<road y="216" from="176" to="614" around="380" class="green" />
+<picture name="truck" x="380" y="256" width="150" height="116" />
+<path d="M149 80V250" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="172" y="106">Title passes in December</text>
+<wave y="376" />
+<text x="0" y="480" font-weight="500">Going out, FOB destination</text>
+<picture name="warehouse" x="66" y="706" width="132" height="124" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="store" x="694" y="706" width="132" height="124" /></g><text x="0" y="754" class="ax">Kodiak Partners</text><text x="760" y="754" text-anchor="end" class="ax">Customer</text>
+<road y="662" from="146" to="584" around="380" class="green" />
+<picture name="truck" x="380" y="702" width="150" height="116" />
+<path d="M611 526V696" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="588" y="552" text-anchor="end">Title passes in January</text>
 ```
 
 <RealExample logos="trafigura" title="Nickel on the papers, but not in the containers">
@@ -412,6 +418,7 @@ Several procedures can supply it. If another auditor audited the prior year, the
 If none of this provides enough evidence, the problem is confined to the statements that report the year's activity. Opening inventory affects this year's results of operations and cash flows, but not the year-end balance sheet, which rests on the year-end count the auditor did observe. So, when the possible effects are material but not pervasive, the auditor can express an unmodified opinion on financial position and a qualified opinion on results of operations and cash flows. If the possible effects are pervasive, the auditor disclaims an opinion on results of operations and cash flows instead, and the opinion on financial position can still be unmodified.
 
 ```drawing
+id: FIG-AUD-00278
 # Opening inventory touches the year, and not its last day
 text: A timeline of the first year audited. The auditor did not observe the opening inventory on January 1 and did observe the count on December 31. When the possible effect is material but not pervasive, results of operations and cash flows, which cover the year between, get a qualified opinion. The balance sheet, at December 31, gets an unmodified one.
 slide: aud/10.5/cant/5

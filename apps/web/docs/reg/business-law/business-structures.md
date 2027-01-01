@@ -76,6 +76,7 @@ An act that is **not** apparently in the ordinary course of the partnership's bu
 > **Example:** Kodiak Partners, a sporting goods retailer, has an agreement that no partner may order more than \$10,000 of inventory without the others' approval. One partner orders \$15,000 of ski gear from a supplier that has never heard of the limit. Kodiak is bound, because buying inventory is in the ordinary course of a retailer's business and the supplier had no notice of the limit.
 
 ```drawing
+id: FIG-REG-00082
 # Two questions decide if Kodiak is bound
 text: Two questions in order. Does the order look like ordinary business? Yes, because a retailer buys inventory. If not, the other partners must agree. Is the limit news to the supplier? Yes, because it had never heard of the limit. If not, Kodiak is not bound. Two yeses mean that Kodiak is bound.
 slide: reg/5.4/sign/2
@@ -157,6 +158,7 @@ Before the partners are paid, any gain or loss on selling the assets is allocate
 Now suppose that the loss is \$70,000 instead. Each partner still bears half of it, although one had put in much more than the other. The smaller account cannot absorb \$35,000, so it ends \$5,000 below zero, and that partner has to pay \$5,000 into the partnership. Kodiak has \$30,000 left after its creditors, and with the \$5,000 it can pay the other partner's full \$35,000.
 
 ```drawing
+id: FIG-REG-00083
 # An equal share of the loss overdraws the smaller account
 text: The two capital accounts before the sale and after a loss of $35,000 each. The first partner's falls from $70,000 to $35,000. The second partner's falls from $30,000 to $5,000 below zero, which that partner must pay in.
 slide: reg/5.4/short
@@ -220,6 +222,7 @@ For obligations incurred **after** dissociation, the departed partner is general
 > **Example:** Ben leaves Grizzly Partners, and Ava and Cal continue the business and buy out Ben's interest. Grizzly still owes a bank \$60,000 on a loan made while Ben was a partner, and the bank never agreed to release him. If Grizzly cannot pay, the bank may collect from Ben, who may then recover from the partnership.
 
 ```drawing
+id: FIG-REG-00084
 # Which of Grizzly's debts can reach Ben
 text: A timeline of Grizzly's debts around the day Ben leaves. He still owes the debts from before that day. For 2 years after it, a new debt can reach him only if the other party reasonably believes that he is still a partner. After the 2 years, new debts cannot reach him.
 slide: reg/5.4/leave
@@ -405,6 +408,7 @@ People often sign contracts for a corporation before it exists. A **promoter** w
 For example, a promoter signs an office lease in May for Cub Records Inc., which does not exist yet. The articles are filed in June, and the board adopts the lease in July. Neither step releases the promoter. The filing alone does not change who owes the rent, and the adoption adds Cub Records beside the promoter.
 
 ```drawing
+id: FIG-REG-00085
 # Adopting the lease does not free the promoter
 text: A timeline from May to July. The promoter signs the lease in May and owes the rent from then on. The articles are filed in June. The board adopts the lease in July, and from then on Cub Records owes the rent too.
 slide: reg/5.5/early/2
@@ -448,6 +452,7 @@ Shareholders have no right to a dividend until the board declares one, and the b
 Suppose Koala Inc. has assets of \$800,000 and liabilities of \$500,000, and its preferred shareholders would receive \$100,000 in a dissolution. The most it can pay on its common stock is \$200,000, and only if it could still pay its debts as they come due. If its directors carelessly vote for a dividend of \$260,000, they owe Koala the \$60,000 excess.
 
 ```drawing
+id: FIG-REG-00086
 # How much Koala can pay out
 text: Koala's assets of $800,000 in three parts. Its liabilities take $500,000 and its preferred shareholders' claim takes $100,000, which leaves $200,000, the most it can pay on its common stock.
 slide: reg/5.6/dividend/2
@@ -497,6 +502,7 @@ The shareholder must have owned shares when the wrong occurred and must first ma
 > **Example:** A director of Panda Industries sells Panda a parcel of land for twice its value. A shareholder demands that the board sue, the board refuses, and the shareholder wins a \$400,000 judgment against the director. The \$400,000 is paid to Panda.
 
 ```drawing
+id: FIG-REG-00087
 # The suit goes around the board
 text: Panda's board should sue the director, who owes $400,000, but it will not. So a shareholder sues the director for Panda, in a derivative suit that goes around the board.
 slide: reg/5.6/suit/2
@@ -672,6 +678,7 @@ Directors, officers, general partners, and managers of an LLC owe fiduciary duti
 The **business judgment rule** protects directors and officers from liability for decisions made in good faith, on an informed basis, and in the honest belief that the action was in the corporation's best interest, even if the decision turns out badly. It does **not** protect decisions tainted by a conflict of interest or made in bad faith.
 
 ```drawing
+id: FIG-REG-00088
 # What earns the rule's protection
 text: Three questions about the directors, in order. Were they free of any conflict of interest? Did they inform themselves first? Did they honestly believe it was best for the corporation? A no to any of them means no protection. Three yeses mean that they are protected, even if the decision loses money.
 slide: reg/5.6/rule/2
@@ -762,6 +769,7 @@ A director's conflicting interest transaction cannot be set aside because of the
 The row on owners' liability is easiest to see with one debt. Nina and Omar own a bowling alley together. It closes, and \$120,000 of its debts are still unpaid. If it is a general partnership, a creditor can collect the whole amount from either of them. If it is a limited partnership in which Nina is the general partner and Omar only invests, Nina alone owes it. In an LLP, an LLC, or a corporation, neither one does, although a partner in an LLP still answers for his or her own negligence.
 
 ```drawing
+id: FIG-REG-00089
 # The same $120,000 debt in four kinds of business
 text: One unpaid debt of $120,000 and two owners, Nina and Omar. In a general partnership, both can owe all of it. In an LP, only the general partner, Nina, owes it. In an LLP, a partner owes it only if it comes from his or her own negligence. In an LLC or a corporation, neither one owes it.
 slide: reg/5.5/four

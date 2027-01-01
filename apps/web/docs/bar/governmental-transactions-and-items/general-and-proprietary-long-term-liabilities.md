@@ -437,6 +437,7 @@ Cr. Cash[a] 1,250,000
 On December 31, Year 2, after three periods of amortization (December 31, Year 1; July 1, Year 2; and December 31, Year 2), the **net general long-term debt** for this issue is \$9,000,000 of bonds plus \$255,000 of unamortized premium (\$300,000 less 3 × \$15,000), or \$9,255,000. (Older questions and the statistical section's debt ratios sometimes use "net" in a different sense: general bonded debt less the resources already set aside in debt service funds to repay it. Read the question for which meaning it intends.) Each reconciling difference between the two sets of entries (the proceeds, the principal payment, the accrued interest, and the premium amortization) becomes an item in the reconciliation described in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md).
 
 ```drawing
+id: FIG-BAR-00234
 # The fund waits, but interest expense does not
 text: Bear City's bonds on two dates. On December 31, Year 1, the funds record no expenditure, and the government-wide statements record interest expense of $235,000. On July 1, Year 2, the debt service fund records expenditures of $1,250,000, which is $1,000,000 of principal and $250,000 of interest, and the government-wide statements record another $235,000 of interest expense.
 columns h=360 $
@@ -503,6 +504,7 @@ Total indebtedness in the government-wide statement of net position includes eve
 | **Total indebtedness** | **\$95,060,000** |
 
 ```drawing
+id: FIG-BAR-00235
 # Bonds are two thirds of Grizzly County's debt
 text: Grizzly County's total indebtedness of $95,060,000. General obligation bonds, less their discount, are $44,100,000. Net pension and OPEB liabilities are $20,900,000. Revenue bonds, with their premium, are $18,360,000. Leases, leave, claims, and landfill costs are $11,700,000.
 svg h=316
@@ -675,6 +677,7 @@ Employer contributions made **after the measurement date** but before year-end a
 :::
 
 ```drawing
+id: FIG-BAR-00236
 # Some pension costs take years to reach expense
 text: When three kinds of changes in the net pension liability reach pension expense. Service cost and interest are expense this year. Investment results above or below projected earnings are spread over five years. Experience differences and changes of assumptions are spread over the average expected remaining service lives of all employees in the plan.
 svg h=260
@@ -734,6 +737,7 @@ Benefit payments reduce both balances equally, so they do not change the NPL. Ev
 For example, Bear City's total pension liability is \$50,000,000 and the plan's fiduciary net position \$40,000,000 at the start of the year, an NPL of \$10,000,000. During the year, service cost is \$1,500,000, interest is \$3,500,000, an assumption change adds \$1,000,000 to the total pension liability, and benefits paid are \$2,500,000. The plan receives \$2,000,000 of employer and \$600,000 of employee contributions, earns \$2,400,000 against projected earnings of \$2,800,000, and pays \$100,000 of administrative expense. The total pension liability ends at \$53,500,000 and the fiduciary net position at \$42,400,000, so the NPL is \$11,100,000. If the average remaining service life of all employees is five years, \$800,000 of the assumption change remains a deferred outflow, along with \$320,000 of the \$400,000 earnings shortfall.
 
 ```drawing
+id: FIG-BAR-00237
 # What moved Bear City's pension liability
 text: Bear City's net pension liability, in thousands of dollars. It starts the year at 10,000. Service cost of 1,500 and interest of 3,500 add 5,000, and a new assumption adds 1,000. Contributions of 2,000 from the city and 600 from employees take off 2,600. Earnings of 2,400, less 100 of administrative expense, take off 2,300. It ends at 11,100. The $2,500,000 of benefits paid does not change it.
 bridge h=380 max=17500
@@ -899,6 +903,7 @@ Cr. Cash[a] 400,000
 In the General Fund, the expenditure is the \$400,000 of benefits paid as they came due.
 
 ```drawing
+id: FIG-BAR-00238
 # A $950,000 cost, and $400,000 in the fund
 text: Kodiak County's retiree health benefits for the year, with no trust. Government-wide, OPEB expense is $950,000: $500,000 of service cost, $350,000 of interest, and $100,000 of the $600,000 change of assumptions, whose other $500,000 is deferred. In the General Fund, the expenditure is the $400,000 of benefits paid.
 stack max=950000 OPEB expense, government-wide

@@ -9,10 +9,10 @@ import {
   type AdminVideo,
   type VideoStatus,
 } from "@cpabear/core/account/videos";
+import CopyId from "./CopyId";
 import { styles } from "./shared";
 import { Bone, rowsOf, Skeleton } from "./Skeletons";
 import { slidesOfUrl } from "./slideAddress";
-import SlideId from "./SlideId";
 import { pictureOf, useSlides } from "./slides";
 import video from "./videos.module.css";
 
@@ -89,7 +89,7 @@ export default function VideoSlides({
                 >
                   {videoTime(slide.start)}
                 </button>
-                <SlideId id={slideId(v, slide)} />
+                <CopyId id={slideId(v, slide)} of="slide" />
               </div>
             </li>
           ))}

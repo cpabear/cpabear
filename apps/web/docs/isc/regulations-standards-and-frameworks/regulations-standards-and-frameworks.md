@@ -99,41 +99,34 @@ The conduit idea is narrow, and storage does not fit it. A company that **mainta
 For example, Grizzly Health's billing clerks, the cardiologist it refers patients to, and the internet provider that carries its claims to insurers need no business associate agreements. The firm that stores its encrypted backup tapes offsite needs one.
 
 ```drawing
+id: FIG-ISC-00080
 # Only the storage firm needs an agreement
 text: Four parties that handle Grizzly Health's records. Three need no business associate agreement: its billing clerks, who are its own workforce, the cardiologist, who treats the patient, and the internet provider, which only carries the data. The firm that stores its encrypted backup tapes keeps the records, so it needs one.
-svg h=268
-<icon name="user" x="170" y="64" size="76" />
-<text x="170" y="204" text-anchor="middle" font-weight="500">Billing clerks</text>
-<text class="ax" x="170" y="252" text-anchor="middle">Its own workforce</text>
-<icon name="stethoscope" x="560" y="64" size="76" />
-<text x="560" y="204" text-anchor="middle" font-weight="500">Cardiologist</text>
-<text class="ax" x="560" y="252" text-anchor="middle">Treats the patient</text>
-<icon name="router" x="950" y="64" size="76" />
-<text x="950" y="204" text-anchor="middle" font-weight="500">Internet provider</text>
-<text class="ax" x="950" y="252" text-anchor="middle">Only carries data</text>
-<icon name="archive" x="1470" y="64" size="76" class="green" />
-<text x="1470" y="204" text-anchor="middle" font-weight="500" fill="var(--green-text)">Backup storage</text>
-<text class="ax" x="1470" y="252" text-anchor="middle">Keeps the records</text>
+svg h=362
+<picture name="clerk" x="170" y="234" width="170" height="170" />
+<text x="170" y="298" text-anchor="middle" font-weight="500">Billing clerks</text>
+<text class="ax" x="170" y="346" text-anchor="middle">Its own workforce</text>
+<picture name="medicine" x="560" y="234" width="170" height="170" />
+<text x="560" y="298" text-anchor="middle" font-weight="500">Cardiologist</text>
+<text class="ax" x="560" y="346" text-anchor="middle">Treats the patient</text>
+<picture name="router" x="950" y="234" width="170" height="170" />
+<text x="950" y="298" text-anchor="middle" font-weight="500">Internet provider</text>
+<text class="ax" x="950" y="346" text-anchor="middle">Only carries data</text>
+<picture name="storage-units" x="1470" y="234" width="170" height="170" />
+<text x="1470" y="298" text-anchor="middle" font-weight="500" fill="var(--green-text)">Backup storage</text>
+<text class="ax" x="1470" y="346" text-anchor="middle">Keeps the records</text>
 <text class="ax" x="560" y="34" text-anchor="middle">No agreement needed</text>
 <text class="ax" x="1470" y="34" text-anchor="middle">Agreement needed</text>
-<path d="M1210 10V262" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M1210 10V356" fill="none" stroke="var(--line)" stroke-width="4" />
 [phone]
-svg h=590 w=760
-<icon name="user" x="34" y="70" size="64" />
-<text x="104" y="96" font-weight="500">Billing clerks</text>
-<text class="ax" x="104" y="142">Its own workforce</text>
-<icon name="stethoscope" x="34" y="186" size="64" />
-<text x="104" y="212" font-weight="500">Cardiologist</text>
-<text class="ax" x="104" y="258">Treats the patient</text>
-<icon name="router" x="34" y="302" size="64" />
-<text x="104" y="328" font-weight="500">Internet provider</text>
-<text class="ax" x="104" y="374">Only carries data</text>
-<icon name="archive" x="34" y="504" size="64" class="green" />
-<text x="104" y="530" font-weight="500" fill="var(--green-text)">Backup storage</text>
-<text class="ax" x="104" y="576">Keeps the records</text>
+svg h=716 w=760
 <text class="ax" x="0" y="34">No agreement needed</text>
-<text class="ax" x="0" y="468">Agreement needed</text>
-<path d="M0 402H760" fill="none" stroke="var(--line)" stroke-width="4" />
+<picture name="clerk" x="60" y="180" width="120" height="120" /><text x="148" y="112" font-weight="500">Billing clerks</text><text class="ax" x="148" y="158">Its own workforce</text>
+<picture name="medicine" x="60" y="322" width="120" height="120" /><text x="148" y="254" font-weight="500">Cardiologist</text><text class="ax" x="148" y="300">Treats the patient</text>
+<picture name="router" x="60" y="464" width="120" height="120" /><text x="148" y="396" font-weight="500">Internet provider</text><text class="ax" x="148" y="442">Only carries data</text>
+<path d="M0 500H760" fill="none" stroke="var(--line)" stroke-width="4" />
+<text class="ax" x="0" y="566">Agreement needed</text>
+<picture name="storage-units" x="60" y="714" width="120" height="120" /><text x="148" y="646" font-weight="500" fill="var(--green-text)">Backup storage</text><text class="ax" x="148" y="692">Keeps the records</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00342">
@@ -175,6 +168,7 @@ Remember **TPO**: treatment, payment, and health care operations. These are the 
 :::
 
 ```drawing
+id: FIG-ISC-00081
 # Three noes, and the records stay private
 text: Three questions under the Privacy Rule. If the patient asks for his or her own information, or HHS asks for it in an investigation, the hospital must disclose it. If the use is one of the six permitted ones, such as treatment, payment, or operations, it may disclose. If the patient signed an authorization, it may disclose. If every answer is no, the information stays private.
 stairs
@@ -270,31 +264,32 @@ The Security Rule is flexible and risk-based: each covered entity chooses safegu
 The two rules reach different information. The Security Rule's safeguards apply only to ePHI. The Privacy Rule covers PHI in every form, on paper and spoken as well as electronic, and it carries its own, more general requirement that a covered entity keep appropriate administrative, technical, and physical safeguards to protect the privacy of that information.
 
 ```drawing
+id: FIG-ISC-00082
 # The Security Rule stops at electronic records
 text: Three forms of health information: electronic, on paper, and spoken. The bar of the Privacy Rule runs under all three. The bar of the Security Rule runs under the electronic form alone.
-svg h=330
-<icon name="monitor" x="690" y="0" size="70" />
-<text x="690" y="114" text-anchor="middle">Electronic</text>
-<icon name="file-text" x="1090" y="0" size="70" />
-<text x="1090" y="114" text-anchor="middle">On paper</text>
-<icon name="message-circle" x="1490" y="0" size="70" />
-<text x="1490" y="114" text-anchor="middle">Spoken</text>
-<text x="0" y="196" font-weight="500">Privacy Rule</text>
-<bar x="500" y="156" width="1180" height="60" class="gray" />
-<text x="0" y="296" font-weight="500" fill="var(--green-text)">Security Rule</text>
-<bar x="500" y="256" width="380" height="60" class="green" />
+svg h=410
+<picture name="monitor" x="690" y="150" width="150" height="150" />
+<text x="690" y="194" text-anchor="middle">Electronic</text>
+<picture name="form" x="1090" y="150" width="150" height="150" />
+<text x="1090" y="194" text-anchor="middle">On paper</text>
+<picture name="phonecall" x="1490" y="150" width="150" height="150" />
+<text x="1490" y="194" text-anchor="middle">Spoken</text>
+<text x="0" y="276" font-weight="500">Privacy Rule</text>
+<bar x="500" y="236" width="1180" height="60" class="gray" />
+<text x="0" y="376" font-weight="500" fill="var(--green-text)">Security Rule</text>
+<bar x="500" y="336" width="380" height="60" class="green" />
 [phone]
-svg h=410 w=760
-<icon name="monitor" x="125" y="0" size="64" />
-<text x="125" y="106" text-anchor="middle">Electronic</text>
-<icon name="file-text" x="380" y="0" size="64" />
-<text x="380" y="106" text-anchor="middle">On paper</text>
-<icon name="message-circle" x="635" y="0" size="64" />
-<text x="635" y="106" text-anchor="middle">Spoken</text>
-<text x="0" y="184" font-weight="500">Privacy Rule</text>
-<bar x="0" y="204" width="760" height="56" class="gray" />
-<text x="0" y="322" font-weight="500" fill="var(--green-text)">Security Rule</text>
-<bar x="0" y="342" width="250" height="56" class="green" />
+svg h=486 w=760
+<picture name="monitor" x="125" y="140" width="140" height="140" />
+<text x="125" y="182" text-anchor="middle">Electronic</text>
+<picture name="form" x="380" y="140" width="140" height="140" />
+<text x="380" y="182" text-anchor="middle">On paper</text>
+<picture name="phonecall" x="635" y="140" width="140" height="140" />
+<text x="635" y="182" text-anchor="middle">Spoken</text>
+<text x="0" y="260" font-weight="500">Privacy Rule</text>
+<bar x="0" y="280" width="760" height="56" class="gray" />
+<text x="0" y="398" font-weight="500" fill="var(--green-text)">Security Rule</text>
+<bar x="0" y="418" width="250" height="56" class="green" />
 ```
 
 HHS proposed a major overhaul of the Security Rule in January 2025. It is still not final (HHS's regulatory agenda now projects final action in July 2027), and the exam tests the rule as currently in force. In November 2026 HHS did finalize narrower changes to the Privacy Rule, such as cutting the time a covered entity has to act on an individual's request for access to his or her PHI from 30 days to 15. Those changes take effect in January 2027. Under the AICPA's policy, a change in federal law becomes eligible for testing in the calendar quarter that begins six months after its effective date, so they are not tested before October 2027.
@@ -439,37 +434,22 @@ The GDPR applies to processing of personal data by:
 Two points about this reach are often tested. First, for an organization outside the EU, what matters is where the people are when the organization offers them goods or services or monitors them, not their citizenship. A U.S. bank that serves French citizens living in Chicago is not brought under the GDPR by those customers, while a U.S. app that tracks users while they are in Italy is. Second, a website that people in the EU can visit does not by itself mean the organization offers goods or services to them. Signs that it does include prices in euros, a site in German or French with the option to order in that language, and delivery to EU addresses. **Monitoring** includes tracking people's behavior online, such as profiling them to target ads or predict their preferences.
 
 ```drawing
+id: FIG-ISC-00083
 # Where people are counts, not their citizenship
 text: Customers of three U.S. organizations. Subscribers in Spain who pay Cub Entertainment in euros and people whom an app tracks while they are in Italy are in the EU, so the GDPR applies. French citizens living in Chicago, whom a U.S. bank serves, are outside the EU, so those customers do not bring the bank under it.
-svg h=330
-<rect x="0" y="0" width="1090" height="330" fill="var(--tint)" />
-<rect x="1120" y="0" width="560" height="330" fill="var(--track)" />
-<text x="36" y="56" font-weight="500" fill="var(--green-text)">In the EU, so the GDPR applies</text>
-<text x="1156" y="56" font-weight="500">Outside the EU</text>
-<icon name="tv" x="72" y="104" size="72" />
-<text x="36" y="232" font-weight="500">Viewers in Spain</text>
-<text x="36" y="280">Pay in euros</text>
-<icon name="smartphone" x="602" y="104" size="72" />
-<text x="566" y="232" font-weight="500">App users in Italy</text>
-<text x="566" y="280">Tracked by the app</text>
-<icon name="landmark" x="1192" y="104" size="72" />
-<text x="1156" y="232" font-weight="500">French citizens in Chicago</text>
-<text class="ax" x="1156" y="280">Served by a U.S. bank</text>
+svg h=390
+<rect x="0" y="0" width="1090" height="390" fill="#ecffef" /><rect x="1120" y="0" width="560" height="390" fill="var(--track)" />
+<text x="36" y="56" font-weight="500" fill="var(--green-text)">In the EU, so the GDPR applies</text><text x="1156" y="56" font-weight="500">Outside the EU</text>
+<picture name="television" x="111" y="244" width="150" height="150" /><text x="36" y="298" font-weight="500">Viewers in Spain</text><text x="36" y="346">Pay in euros</text>
+<picture name="smartphone" x="641" y="244" width="150" height="150" /><text x="566" y="298" font-weight="500">App users in Italy</text><text x="566" y="346">Tracked by the app</text>
+<picture name="bank" x="1231" y="244" width="150" height="150" /><text x="1156" y="298" font-weight="500">French citizens in Chicago</text><text class="ax" x="1156" y="346">Served by a U.S. bank</text>
 [phone]
-svg h=588 w=760
-<rect x="0" y="0" width="760" height="356" fill="var(--tint)" />
-<rect x="0" y="376" width="760" height="212" fill="var(--track)" />
-<text x="30" y="56" font-weight="500" fill="var(--green-text)">In the EU, so the GDPR applies</text>
-<text x="30" y="432" font-weight="500">Outside the EU</text>
-<icon name="tv" x="64" y="96" size="64" />
-<text x="130" y="122" font-weight="500">Viewers in Spain</text>
-<text x="130" y="168">Pay in euros</text>
-<icon name="smartphone" x="64" y="226" size="64" />
-<text x="130" y="252" font-weight="500">App users in Italy</text>
-<text x="130" y="298">Tracked by the app</text>
-<icon name="landmark" x="64" y="472" size="64" />
-<text x="130" y="498" font-weight="500">French citizens in Chicago</text>
-<text class="ax" x="130" y="544">Served by a U.S. bank</text>
+svg h=644 w=760
+<rect x="0" y="0" width="760" height="394" fill="#ecffef" /><rect x="0" y="412" width="760" height="232" fill="var(--track)" />
+<text x="30" y="56" font-weight="500" fill="var(--green-text)">In the EU, so the GDPR applies</text><text x="30" y="468" font-weight="500">Outside the EU</text>
+<picture name="television" x="88" y="214" width="122" height="122" /><text x="172" y="144" font-weight="500">Viewers in Spain</text><text x="172" y="190">Pay in euros</text>
+<picture name="smartphone" x="88" y="364" width="122" height="122" /><text x="172" y="294" font-weight="500">App users in Italy</text><text x="172" y="340">Tracked by the app</text>
+<picture name="bank" x="88" y="620" width="122" height="122" /><text x="172" y="550" font-weight="500">French citizens in Chicago</text><text class="ax" x="172" y="596">Served by a U.S. bank</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00351">
@@ -612,47 +592,26 @@ Article 6 lists six lawful bases: consent, performance of a contract, legal obli
 In November 2025 the European Commission proposed amendments to the GDPR as part of its "Digital Omnibus" package, including a longer, 96-hour deadline for notifying the supervisory authority of a breach. As of late 2026 they are still working through the EU legislative process and are not law, so the exam tests the GDPR as currently in force, with the 72-hour deadline.
 
 ```drawing
+id: FIG-ISC-00084
 # The controller has 72 hours to tell the authority
 text: Who tells whom about a breach under the GDPR. The processor tells the controller without undue delay. The controller tells the supervisory authority within 72 hours of becoming aware of the breach, unless it is unlikely to result in a risk, and tells the affected people without undue delay if the risk is high.
-svg h=312
-<g transform="translate(0 26)">
-<icon name="server" x="110" y="78" size="80" />
-<text x="110" y="212" text-anchor="middle" font-weight="500">Processor</text>
-<path d="M210 118H650" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M630 98L650 118L630 138" fill="none" stroke="var(--text)" stroke-width="4" />
-<text class="ax" x="430" y="92" text-anchor="middle">Without undue delay</text>
-<icon name="building-2" x="760" y="78" size="80" />
-<text x="760" y="212" text-anchor="middle" font-weight="500">Controller</text>
-<path d="M860 118C960 118 960 40 1060 40H1300" fill="none" stroke="var(--green)" stroke-width="5" />
-<path d="M1280 20L1300 40L1280 60" fill="none" stroke="var(--green)" stroke-width="5" />
-<path d="M860 118C960 118 960 212 1060 212H1300" fill="none" stroke="var(--text)" stroke-width="3" />
-<path d="M1280 192L1300 212L1280 232" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="1160" y="16" text-anchor="middle" font-weight="500" fill="var(--green-text)">Within 72 hours</text>
-<text class="ax" x="1150" y="266" text-anchor="middle">If the risk is high</text>
-<icon name="landmark" x="1360" y="0" size="80" class="green" />
-<text x="1424" y="54" font-weight="500" fill="var(--green-text)">The authority</text>
-<icon name="users" x="1360" y="172" size="80" />
-<text x="1424" y="226" font-weight="500">The people</text>
-</g>
+svg h=400
+<picture name="servers" x="110" y="276" width="180" height="180" /><text x="110" y="330" text-anchor="middle" font-weight="500">Processor</text>
+<path d="M230 196H620" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M600 176L620 196L600 216" fill="none" stroke="var(--text)" stroke-width="4" /><text class="ax" x="425" y="164" text-anchor="middle">Without undue delay</text>
+<picture name="office" x="740" y="276" width="180" height="180" /><text x="740" y="330" text-anchor="middle" font-weight="500">Controller</text>
+<path d="M860 196C960 196 960 96 1040 96H1230" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1210 76L1230 96L1210 116" fill="none" stroke="var(--green)" stroke-width="5" /><text x="1120" y="66" text-anchor="middle" font-weight="500" fill="var(--green-text)">Within 72 hours</text>
+<path d="M860 196C960 196 960 316 1040 316H1230" fill="none" stroke="var(--text)" stroke-width="3" /><path d="M1210 296L1230 316L1210 336" fill="none" stroke="var(--text)" stroke-width="3" /><text class="ax" x="1090" y="374" text-anchor="middle">If the risk is high</text>
+<picture name="government" x="1330" y="172" width="160" height="160" /><text x="1430" y="110" font-weight="500" fill="var(--green-text)">The authority</text>
+<picture name="waiting-line" x="1330" y="394" width="160" height="160" /><text x="1430" y="330" font-weight="500">The people</text>
 [phone]
-svg h=626 w=760
-<icon name="server" x="380" y="0" size="70" />
-<text x="440" y="48" font-weight="500">Processor</text>
-<path d="M380 90V186" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M360 166L380 186L400 166" fill="none" stroke="var(--text)" stroke-width="4" />
-<text class="ax" x="410" y="150">Without undue delay</text>
-<icon name="building-2" x="380" y="206" size="70" />
-<text x="440" y="254" font-weight="500">Controller</text>
-<path d="M380 296C380 350 170 330 170 426" fill="none" stroke="var(--green)" stroke-width="5" />
-<path d="M150 406L170 426L190 406" fill="none" stroke="var(--green)" stroke-width="5" />
-<path d="M380 296C380 350 590 330 590 426" fill="none" stroke="var(--text)" stroke-width="3" />
-<path d="M570 406L590 426L610 406" fill="none" stroke="var(--text)" stroke-width="3" />
-<icon name="landmark" x="170" y="448" size="70" class="green" />
-<text x="170" y="562" text-anchor="middle" font-weight="500" fill="var(--green-text)">The authority</text>
-<text x="170" y="610" text-anchor="middle" fill="var(--green-text)">Within 72 hours</text>
-<icon name="users" x="590" y="448" size="70" />
-<text x="590" y="562" text-anchor="middle" font-weight="500">The people</text>
-<text class="ax" x="590" y="610" text-anchor="middle">If the risk is high</text>
+svg h=800 w=760
+<picture name="servers" x="380" y="150" width="150" height="150" /><text x="474" y="90" font-weight="500">Processor</text>
+<path d="M380 166V254" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M360 234L380 254L400 234" fill="none" stroke="var(--text)" stroke-width="4" /><text class="ax" x="414" y="222">Without undue delay</text>
+<picture name="office" x="380" y="414" width="150" height="150" /><text x="474" y="354" font-weight="500">Controller</text>
+<path d="M380 430C380 490 170 460 170 540" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M150 520L170 540L190 520" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M380 430C380 490 590 460 590 540" fill="none" stroke="var(--text)" stroke-width="3" /><path d="M570 520L590 540L610 520" fill="none" stroke="var(--text)" stroke-width="3" />
+<picture name="government" x="170" y="700" width="144" height="144" /><text x="170" y="748" text-anchor="middle" font-weight="500" fill="var(--green-text)">The authority</text><text x="170" y="794" text-anchor="middle" fill="var(--green-text)">Within 72 hours</text>
+<picture name="waiting-line" x="590" y="700" width="144" height="144" /><text x="590" y="748" text-anchor="middle" font-weight="500">The people</text><text class="ax" x="590" y="794" text-anchor="middle">If the risk is high</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00356">
@@ -856,42 +815,43 @@ PCI DSS applies to the cardholder data environment, the systems that store, proc
 How an entity proves compliance is set by the card brands and acquiring banks, not by PCI DSS. In general, the largest merchants and service providers need an annual Report on Compliance prepared by a Qualified Security Assessor (QSA), while smaller merchants complete a Self-Assessment Questionnaire (SAQ). The transaction thresholds for these "merchant levels" are card-brand programs outside the exam References.
 
 ```drawing
+id: FIG-ISC-00085
 # A firewall shrinks what PCI DSS covers
 text: Two networks, each with a card system and three other systems. On the flat network all four are in scope. On the other, a firewall isolates the card system from the rest, so only the card system is in scope.
 svg h=318
 <text x="0" y="34" font-weight="500">Flat network</text>
 <text x="910" y="34" font-weight="500">With a firewall</text>
-<rect x="0" y="76" width="770" height="170" fill="var(--tint)" />
-<icon name="credit-card" x="100" y="127" size="68" class="green" />
-<icon name="monitor" x="293" y="127" size="68" />
-<icon name="monitor" x="477" y="127" size="68" />
-<icon name="monitor" x="670" y="127" size="68" />
-<rect x="910" y="76" width="200" height="170" fill="var(--tint)" />
+<rect x="0" y="76" width="770" height="170" fill="#ecffef" />
+<picture name="register" x="100" y="228" width="134" height="134" />
+<picture name="monitor" x="293" y="228" width="134" height="134" />
+<picture name="monitor" x="477" y="228" width="134" height="134" />
+<picture name="monitor" x="670" y="228" width="134" height="134" />
+<rect x="910" y="76" width="200" height="170" fill="#ecffef" />
 <rect x="1172" y="76" width="508" height="170" fill="var(--track)" />
 <path d="M1141 64V258" fill="none" stroke="var(--text)" stroke-width="7" />
-<icon name="credit-card" x="1010" y="127" size="68" class="green" />
-<icon name="monitor" x="1272" y="127" size="68" class="gray" />
-<icon name="monitor" x="1426" y="127" size="68" class="gray" />
-<icon name="monitor" x="1580" y="127" size="68" class="gray" />
+<picture name="register" x="1010" y="228" width="134" height="134" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="monitor" x="1272" y="228" width="134" height="134" /></g>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="monitor" x="1426" y="228" width="134" height="134" /></g>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="monitor" x="1580" y="228" width="134" height="134" /></g>
 <text class="ax" x="0" y="302">Every system is in scope</text>
 <text x="910" y="302" fill="var(--green-text)">Only the card systems are in scope</text>
 [phone]
 svg h=632 w=760
 <text x="0" y="34" font-weight="500">Flat network</text>
-<rect x="0" y="58" width="760" height="150" fill="var(--tint)" />
-<icon name="credit-card" x="99" y="99" size="68" class="green" />
-<icon name="monitor" x="289" y="99" size="68" />
-<icon name="monitor" x="471" y="99" size="68" />
-<icon name="monitor" x="661" y="99" size="68" />
+<rect x="0" y="58" width="760" height="150" fill="#ecffef" />
+<picture name="register" x="99" y="193" width="120" height="120" />
+<picture name="monitor" x="289" y="193" width="120" height="120" />
+<picture name="monitor" x="471" y="193" width="120" height="120" />
+<picture name="monitor" x="661" y="193" width="120" height="120" />
 <text class="ax" x="0" y="258">Every system is in scope</text>
 <text x="0" y="372" font-weight="500">With a firewall</text>
-<rect x="0" y="406" width="198" height="150" fill="var(--tint)" />
+<rect x="0" y="406" width="198" height="150" fill="#ecffef" />
 <rect x="258" y="406" width="502" height="150" fill="var(--track)" />
 <path d="M228 394V568" fill="none" stroke="var(--text)" stroke-width="7" />
-<icon name="credit-card" x="99" y="447" size="68" class="green" />
-<icon name="monitor" x="357" y="447" size="68" class="gray" />
-<icon name="monitor" x="509" y="447" size="68" class="gray" />
-<icon name="monitor" x="661" y="447" size="68" class="gray" />
+<picture name="register" x="99" y="541" width="120" height="120" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="monitor" x="357" y="541" width="120" height="120" /></g>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="monitor" x="509" y="541" width="120" height="120" /></g>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="monitor" x="661" y="541" width="120" height="120" /></g>
 <text x="0" y="616" fill="var(--green-text)">Only the card systems are in scope</text>
 ```
 
@@ -1036,6 +996,7 @@ One vendor carries three labels, each with its own required contract. An exam qu
 Each source sets its own scope and its own clock, but one good control can count under more than one. Had the records been encrypted, with the key out of the attacker's reach, they would not have been "unsecured" PHI, so HIPAA's breach notices would not apply. Article 34 of the GDPR would not require notice to the patients either, though Grizzly Health would still document the breach and judge whether the authority must be told. PCI DSS takes the same view of stored card numbers, which Requirement 3 says must be rendered unreadable.
 
 ```drawing
+id: FIG-ISC-00086
 # One breach on March 1 starts three clocks
 text: Three clocks that start when Grizzly Health learns of its breach on March 1, 2027, drawn to scale. Under the GDPR, it has 72 hours, until March 4, to notify Ireland's Data Protection Commission. Under HIPAA, it has 60 days at the latest, until April 30, to notify the patients and HHS. Under PCI DSS, its response plan starts, with notice to its bank and the card brands and no deadline for telling cardholders.
 svg h=450

@@ -61,6 +61,7 @@ Fraud is harder to detect than error because it is concealed, sometimes through 
 Fraudulent financial reporting usually involves management and misstates the statements directly, typically by overstating revenue or assets or understating liabilities and expenses. Misappropriation is usually committed by employees and is often immaterial, though it can be material when amounts are large or the concealment distorts the records.
 
 ```drawing
+id: FIG-AUD-00090
 # One misstates the books, and the other is theft
 text: Two frauds side by side. At Polar Inc., the CFO has fictitious sales recorded so that earnings meet expectations, which is fraudulent financial reporting. At Grizzly Inc., a warehouse supervisor takes finished goods and changes the inventory records, which is misappropriation of assets.
 slide: aud/5.4/kinds
@@ -105,6 +106,7 @@ The **fraud triangle** describes three conditions that are generally present whe
 **Example:** An accounts payable clerk at Sloth Security sets up a fictitious vendor and pays its invoices. The **opportunity** exists because the same person can create vendors and approve payments. The **pressure** is mounting personal credit card debt. The **rationalization** is "I've been underpaid for years, so this is what the company owes me."
 
 ```drawing
+id: FIG-AUD-00091
 # The three sides of the fraud triangle at Sloth Security
 text: A triangle with a side for each condition. Pressure: the clerk's credit card debt. Opportunity: the clerk can create vendors and approve payments. Rationalization: the clerk feels underpaid. The opportunity side is green, because it is the one that controls can change.
 slide: aud/5.4/chance
@@ -133,6 +135,7 @@ Internal controls act mainly on **opportunity**. Strong controls reduce it, but 
 A control also has to cover every way out. Koss makes headphones in Milwaukee. From fiscal 2005 to December 2009, a senior accounting officer stole more than \$30 million from it, used the money to pay personal credit card bills, and had false entries put in the books to hide the theft. According to the [SEC](https://www.sec.gov/files/litigation/complaints/2011/comp22138.pdf), the CEO was supposed to approve every invoice of \$5,000 or more, but the officer paid with wire transfers and cashier's checks, which were not invoices, so the rule never saw them. The officer [pleaded guilty](https://www.sec.gov/litigation/litreleases/lr-22138) in 2010, and Koss restated two fiscal years and three quarters of a third. The theft grew until it was found, by the company's own count:
 
 ```drawing
+id: FIG-AUD-00092
 # The theft at Koss kept growing
 text: Three columns of what was stolen from Koss, by the company's own count. $5.1 million in fiscal 2008, $8.5 million in fiscal 2009, and $10.3 million from July to December 2009.
 slide: aud/5.4/hook/3
@@ -243,6 +246,7 @@ The response should fit the scheme the auditor is worried about. A risk that a c
 **Example:** The auditor of Sloth Security assesses a risk that someone in purchasing has set up a fictitious vendor. It matches the addresses and bank accounts in the vendor master file against the employee master file and finds a vendor whose remittance address is an accounts payable clerk's home.
 
 ```drawing
+id: FIG-AUD-00093
 # The same address is on both of Sloth's lists
 text: Two of Sloth Security's lists. In the vendor list, Evergreen Supply is at 12 Elm Lane. In the employee list, so is an accounts payable clerk.
 slide: aud/5.4/match/2
@@ -377,6 +381,7 @@ The second is **weak control over those assets**: inadequate segregation of duti
 **Example:** Grizzly Inc. stores steel beams in an open yard at its main plant. At a remote plant that its manager seldom visits, it keeps boxes of programmable controllers, each worth \$2,000 and small enough to fit in a backpack, in an unlocked supply room. The auditor assesses a higher risk of misappropriation for the controllers than for the beams, because both the asset and the controls over it invite theft.
 
 ```drawing
+id: FIG-AUD-00094
 # Which one would a thief take?
 text: Two of Grizzly's assets. Steel beams in the open yard are heavy and hard to carry off. Controllers in an unlocked room at a remote plant are worth $2,000 each and fit in a backpack, so their risk of theft is higher.
 slide: aud/5.4/chance/3
@@ -470,6 +475,7 @@ Revenue and receivables move together in the same way. Fictitious or premature s
 **Example:** Polar Inc.'s revenue rose 5%, from \$40,000,000 to \$42,000,000, while its year-end receivables rose from \$4,000,000 to \$7,000,000. Days sales outstanding rose from \$4,000,000 ÷ \$40,000,000 × 365 = 36.5 days to \$7,000,000 ÷ \$42,000,000 × 365 = 60.8 days, although Polar's credit terms and customers did not change. The auditor treats the change as a possible sign of fictitious or premature sales and responds, for example by confirming balances and terms with customers and testing sales recorded near year-end.
 
 ```drawing
+id: FIG-AUD-00095
 # Polar's receivables grew 15 times as fast as its revenue
 text: Two columns. Polar's revenue grew 5%, from $40,000,000 to $42,000,000. Its receivables grew 75%, from $4,000,000 to $7,000,000.
 columns h=400 max=75
