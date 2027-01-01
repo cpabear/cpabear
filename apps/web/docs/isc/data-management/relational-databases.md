@@ -11,7 +11,7 @@ Every ledger, subledger, and master file an auditor relies on sits in a database
 
 The ISC blueprint tests this at the **Application** skill level: "Examine a relational database's structure to determine whether it applies data integrity rules, uses a data dictionary, and normalizes the data." The AUD blueprint asks for the vocabulary at the **Remembering and Understanding** level: "Explain the components of a relational database (e.g., tables, records, fields/ attributes, primary and foreign keys, normalization)." On the exam you may be shown a table layout, a list of constraints, an excerpt from a data dictionary, or a few sample rows, and asked what is wrong and what could go wrong because of it.
 
-This chapter builds the vocabulary on a small Bear Co. sales database, the same one the [SQL Queries](./sql-queries.md) chapter queries: tables, records, and fields, then the keys that identify records and the relationships the keys create. It then takes the first two of the blueprint's three tests, the data integrity rules and the data dictionary, and closes with practice questions. The third test, normalization, is in [Normalization and Database Review](./normalization-and-database-review.md), which then combines all three tests in a checklist and a worked examination of Polar Inc.'s purchasing database with six planted problems. Storage types, warehouse schemas, and the data life cycle are in [Data Management](./data-management.md).
+This chapter builds the vocabulary on a small Bear Co. sales database, the same one the [SQL Queries](./sql-queries.md) chapter queries. (A few queries appear here too. You can run them without knowing SQL, which that chapter teaches from the beginning.) It covers tables, records, and fields, then the keys that identify records and the relationships the keys create. It then takes the first two of the blueprint's three tests, the data integrity rules and the data dictionary, and closes with practice questions. The third test, normalization, is in [Normalization and Database Review](./normalization-and-database-review.md), which then combines all three tests in a checklist and a worked examination of Polar Inc.'s purchasing database with six planted problems. Storage types, warehouse schemas, and the data life cycle are in [Data Management](./data-management.md).
 
 ---
 
@@ -171,7 +171,7 @@ A numeric type stores a number's value, and a leading zero adds nothing to the v
 
 A **view** is a saved query that users and programs can read as though it were a table. It stores no data of its own. Each time someone reads it, the database runs the query against the tables underneath, the **base tables**, so a view always shows their current contents. Bear Co. could define a view of its open receivables:
 
-```sql
+```sql db=bear-sales
 CREATE VIEW OpenInvoices AS
 SELECT InvoiceID, CustomerID, InvoiceDate, Amount
 FROM Invoices
@@ -540,7 +540,7 @@ In a one-to-many relationship, the foreign key goes in the table on the many sid
 
 A foreign key can refer to its own table. Bear Co.'s payroll database records each employee's manager in a ManagerID field of its Employees table, and a manager is an employee too, so ManagerID refers to Employees.EmployeeID. This is a **self-referencing** (or **recursive**) relationship. It is one-to-many inside a single table, one manager with many direct reports, and it is how databases store hierarchies: the reporting lines along which approvals are routed, or a chart of accounts in which each account rolls up to a parent account.
 
-```sql
+```sql db=empty
 CREATE TABLE Employees (
   EmployeeID   INTEGER PRIMARY KEY,
   EmployeeName VARCHAR(60) NOT NULL,
@@ -597,7 +597,7 @@ A `CHECK` tests each row on its own, and it can compare two fields of that row. 
 
 Every table has a primary key, and no primary key value is NULL or duplicated, so every record can be identified without ambiguity. Without it, two invoices could both be numbered 5003: a payment applied to "invoice 5003" could clear the wrong one, a sales total could count one of them twice, and an auditor selecting 5003 for testing would not know which document to ask for. With the key declared, the database rejects the second one. (This is SQLite's message; other products word it differently.)
 
-```sql
+```sql db=bear-sales error
 INSERT INTO Invoices VALUES (5003, 102, '2026-12-05', 5000, 'Open');
 -- Error: UNIQUE constraint failed: Invoices.InvoiceID
 ```
@@ -623,7 +623,7 @@ Entity integrity means every row has a key value that is unique and not NULL. Wh
 
 Every foreign key value must match an existing record in the parent table, or be NULL where the design allows a missing link. Invoice 5007 shows what happens without it: a \$4,000 receivable from customer 199, whom the system does not know, with no credit limit to check and no address to send a statement to. It also vanishes from any report that joins invoices to customers, as [SQL Joins and Query Review](./sql-joins-and-query-review.md#inner-joins) shows. A child record with no parent is called an **orphan**. An enforced foreign key refuses it:
 
-```sql
+```sql db=bear-sales-enforced error
 INSERT INTO Invoices VALUES (5007, 199, '2026-12-20', 4000, 'Open');
 -- Error: FOREIGN KEY constraint failed
 ```
@@ -742,14 +742,14 @@ The referential action and the field's own constraint work together. `SET NULL` 
 
 A foreign key does not look at that field. It tests only whether the parent row exists, and an inactive vendor's row still exists, so the database accepts a new purchase order or payment for it. Something else has to refuse new transactions: the application, or a **trigger**, a routine the database runs automatically when a row is inserted or changed, which can look up the vendor's InactiveDate and reject the row. Either can be bypassed or switched off, so the examiner also tests the data. This query lists payments made to vendors after they were deactivated:
 
-```sql
+```sql db=inactive-vendors
 SELECT p.PaymentID, p.VendorID, p.PaymentDate, p.Amount
 FROM Payments AS p
 JOIN Vendors AS v ON p.VendorID = v.VendorID
 WHERE p.PaymentDate > v.InactiveDate;
 ```
 
-For a vendor still in use, InactiveDate is NULL, the comparison is unknown, and its payments drop out, as they should. Payments to inactive vendors matter because a dormant vendor record that nobody watches is a convenient place to send a fraudulent payment.
+It finds one: payment 9005, \$2,400 to vendor 303 on November 9, though that vendor has been inactive since September 30. For a vendor still in use, InactiveDate is NULL, the comparison is unknown, and its payments drop out, as they should. Payments to inactive vendors matter because a dormant vendor record that nobody watches is a convenient place to send a fraudulent payment.
 
 <MultipleChoice id="MCQ-ISC-00168">
 
@@ -870,7 +870,7 @@ A default supplies a value when an insert leaves a field out, and `NOT NULL` is 
 
 A required text field therefore needs a `CHECK` that refuses empty and all-space values, such as `CHECK (TRIM(TaxID) <> '')`, or better, a check of the field's format. The examiner's test for missing values covers blanks as well as NULLs:
 
-```sql
+```sql db=blank-tax-ids
 SELECT VendorID, VendorName
 FROM Vendors
 WHERE TaxID IS NULL OR TRIM(TaxID) = '';
@@ -960,7 +960,7 @@ Each rule becomes one or more constraints in the table definitions, with `UNIQUE
 
 Here is the sample database with every rule written in. It is a fuller version of the Invoices definition in [SQL Joins and Query Review](./sql-joins-and-query-review.md#commands-that-change-data-or-structure), and it runs as shown in SQLite:
 
-```sql
+```sql db=empty
 CREATE TABLE Customers (
   CustomerID   INTEGER PRIMARY KEY,
   CustomerName VARCHAR(60) NOT NULL,
@@ -1045,7 +1045,7 @@ A primary key and a `UNIQUE` constraint both refuse duplicates, but they differ 
 
 Schema listings also show **indexes**, which can look like constraints. An index is a sorted lookup structure that lets the database find rows by a field's value without reading the whole table, the way a book's index finds a page. A plain index enforces nothing:
 
-```sql
+```sql db=bear-purchases
 CREATE INDEX ix_vendor_tin ON Vendors (TaxID);         -- faster searches only
 CREATE UNIQUE INDEX ux_vendor_tin ON Vendors (TaxID);  -- also refuses duplicates
 ```
@@ -1104,7 +1104,7 @@ Reading the table definitions is not enough, because a declared rule may not be 
 
 So test the data as well as the design. This orphan check, the left join the SQL chapter uses to [find unmatched records](./sql-joins-and-query-review.md#left-joins-and-finding-unmatched-records), should return nothing in a database that applies referential integrity:
 
-```sql
+```sql db=bear-sales
 SELECT i.InvoiceID, i.CustomerID, i.Amount
 FROM Invoices AS i
 LEFT JOIN Customers AS c ON i.CustomerID = c.CustomerID

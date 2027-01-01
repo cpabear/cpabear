@@ -68,8 +68,9 @@ export function layoutTables(): void {
   observer?.disconnect();
   const tables = Array.from(
     // Financial statements (src/components/FinancialStatement) are always
-    // centered, so they are left out.
-    document.querySelectorAll<HTMLTableElement>(".markdown table:not([data-statement])"),
+    // centered, and the tables of runnable SQL (src/components/SqlBlock) fill
+    // their card, so both are left out.
+    document.querySelectorAll<HTMLTableElement>(".markdown table:not([data-statement], [data-sql-block] *)"),
   );
   if (tables.length === 0) return;
   const runs = runsOf(tables);

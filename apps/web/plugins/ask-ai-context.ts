@@ -128,7 +128,8 @@ export function cleanLines(
           continue;
         }
       }
-      if (!drawing) out.push(line);
+      // A runnable query's fence also names its database, for the page alone.
+      if (!drawing) out.push(line.replace(/^(\s*[`~]+sql)\s.*$/, "$1"));
       continue;
     }
     if (fence !== null) {

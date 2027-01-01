@@ -165,6 +165,7 @@ const SITE_USES: Record<string, (SiteUse & { from?: string; each?: boolean })[]>
   "static/img/flashcards": [{ label: "Flashcards", to: "/flashcards" }],
   "static/img/auth": [{ label: "Sign-in pages", to: "/sign-in", from: "src/components/Auth/AuthGlobe.tsx" }],
   "static/img/ask-ai": [{ label: "Ask AI's panel, before the first question" }],
+  "static/img/sql": [{ label: "The chapters' SQL, while SQLite starts" }],
   "static/img/about": [{ label: "About", to: "/about" }, { label: "The last slide of every video" }],
   "static/img/blueprint": [{ label: "Blueprint guide", to: "/blueprint/2027" }],
   [OUTLINES]: [{ label: "Home page", to: "/", from: "src/components/Home/shared.tsx" }],
