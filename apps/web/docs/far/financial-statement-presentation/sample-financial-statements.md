@@ -111,16 +111,6 @@ At December 31, Year 2, Bear Co. owes \$800,000 on a term loan, payable in insta
 
 Debt is current to the extent it is due within one year of the balance sheet date (or the operating cycle, if longer). The term loan has \$100,000 due December 31, Year 3, and the note has \$20,000 due July 1, Year 3, so the current portion is \$120,000. The remaining \$880,000 (\$700,000 + \$180,000) is reported as long-term debt, less current portion.
 
-```drawing
-id: FIG-FAR-00729
-# One payment on each debt falls within a year
-text: A table. Term loan, Due in Year 3: $100,000; Due later: $700,000. Supplier's note, Due in Year 3: 20,000; Due later: 180,000. Total, Due in Year 3: $120,000; Due later: $880,000.
-table | Due in Year 3 | Due later
-- Term loan | $100,000 | $700,000
-- Supplier's note | 20,000 | 180,000
-- (total) Total | __$120,000__ | $880,000
-```
-
 </MultipleChoice>
 
 ### Income Statements {/* #income-statements */}
@@ -247,25 +237,6 @@ Bear Co. holds available-for-sale debt securities. During Year 2, unrealized hol
 
 Other comprehensive income is the year's unrealized holding gains less the reclassification of the gain realized on the sale, net of tax: (\$12,000 - \$10,000) × (1 - 25%) = \$1,500. Bear adds it to the \$15,000 beginning balance of accumulated other comprehensive income, which ends Year 2 at \$16,500.
 
-```drawing
-id: FIG-FAR-00731
-# The balance went from $15,000 to $16,500, up $1,500
-text: A running total: Beginning balance, $15,000; new gains, plus $9,000; realized gain, minus $7,500; ending balance, $16,500. Accumulated other comprehensive income. Both gains are net of 25% tax.
-bridge h=360 $
-- (start) Beginning // balance | 15000
-- New gains | +9000
-- Realized // gain | -7500
-- (total) Ending // balance | 16500
-small Accumulated other comprehensive income. Both gains are net of 25% tax.
-[phone]
-table | Amount
-- Beginning balance | $15,000
-- New gains | 9,000
-- Realized gain | (7,500)
-- (total) Ending balance | $16,500
-small Accumulated other comprehensive income. Both gains are net of 25% tax.
-```
-
 </MultipleChoice>
 
 ### Statements of Changes in Stockholders' Equity {/* #statements-of-changes-in-stockholders-equity */}
@@ -334,25 +305,6 @@ At December 31, Year 1, Bear Co. had retained earnings of \$1,621,000 and 200,00
 
 Retained earnings increases by net income and decreases by dividends. When Bear declared the dividend, it had 210,000 shares issued and 5,000 in the treasury, so 205,000 shares were outstanding and the dividend was \$1.20 × 205,000 = \$246,000. Retained earnings is \$1,621,000 + \$591,000 - \$246,000 = \$1,966,000. Other comprehensive income goes to accumulated other comprehensive income, not to retained earnings.
 
-```drawing
-id: FIG-FAR-00732
-# The dividend goes only to shares still outstanding
-text: A running total: January 1, 200,000; issued, plus 10,000; bought back, minus 5,000; paid a dividend, 205,000. 205,000 × $1.20 = $246,000.
-bridge h=360 min=190000
-- (start) January 1 | 200000
-- Issued | +10000
-- Bought back | -5000
-- (total) Paid a // dividend | 205000
-small The columns start at 190,000 shares. 205,000 × $1.20 = $246,000
-[phone]
-table | Shares
-- January 1 | 200,000
-- Issued | 10,000
-- Bought back | (5,000)
-- (total) Paid a dividend | 205,000
-small 205,000 × $1.20 = $246,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00981">
@@ -369,17 +321,6 @@ On October 1, Year 2, Bear Co. bought back 5,000 shares of its \$1 par common st
   > Under the cost method, treasury stock is carried at its cost of 5,000 × \$45 and subtracted in arriving at total stockholders' equity.
 
 Under the cost method, the purchase of treasury stock is debited to a treasury stock account at cost, \$225,000, and the balance sheet shows it as a deduction in stockholders' equity, usually after the other components. Common stock still shows all 210,000 shares issued, at par; the caption or a note says how many are held in the treasury.
-
-```drawing
-id: FIG-FAR-00733
-# Bear cannot own a part of itself
-text: A table. An investment?: No: own shares are not an asset. A cut in retained earnings?: No: it is not a dividend. A cut in common stock?: No: the shares are still issued. A deduction from equity?: Yes, at cost: $225,000.
-table Could it be | Answer
-- An investment? | No: own shares are not an asset
-- A cut in retained earnings? | No: it is not a dividend
-- A cut in common stock? | No: the shares are still issued
-- A deduction from equity? | __Yes, at cost: $225,000__
-```
 
 </MultipleChoice>
 
@@ -601,17 +542,6 @@ Bear Co.'s deferred tax liability was \$137,000 at December 31, Year 1, and \$15
   > This includes the \$500 of deferred tax on the unrealized gains. That tax is charged to other comprehensive income along with the gains, not to income tax expense.
 
 Total income tax expense is current tax expense plus deferred tax expense. The deferred tax liability increased by \$20,500, but \$500 of the increase is the tax on unrealized gains reported in other comprehensive income, so it goes to OCI. Deferred tax expense is the \$20,000 increase from depreciation, and total income tax expense is \$177,000 + \$20,000 = \$197,000.
-
-```drawing
-id: FIG-FAR-00736
-# The tax follows the income it belongs to
-text: A table. Current tax, In net income: $177,000. Deferred, on depreciation, In net income: 20,000. Deferred, on securities, In OCI: $500. Tax, In net income: $197,000; In OCI: $500.
-table | In net income | In OCI
-- Current tax | $177,000 |
-- Deferred, on depreciation | 20,000 |
-- Deferred, on securities | | __$500__
-- (total) Tax | $197,000 | $500
-```
 
 </MultipleChoice>
 
@@ -1010,19 +940,6 @@ Panda Industries settles the restricted stock units that vest for its employees 
   > Cash paid to a taxing authority for shares withheld from an employee's award is a financing outflow, because it is in substance a repurchase of the withheld shares.
 
 When a company withholds shares from a vesting award to cover the employee's taxes and pays the tax in cash, the result is the same as delivering all the shares and buying some of them back. GAAP therefore classifies the cash paid to the taxing authority as a financing outflow, the treatment Apple's statement of cash flows shows on its first financing line.
-
-```drawing
-id: FIG-FAR-00739
-# Keeping the shares comes to the same as buying them back
-text: What Panda does: Keeps $400,000 of the shares; Pays $400,000 to the tax authorities. What it amounts to: Issues all the shares; Buys back $400,000 of them.
-buckets
-- What Panda does
-  - Keeps $400,000 of the shares
-  - Pays $400,000 to the tax authorities
-- What it amounts to
-  - Issues all the shares
-  - __Buys back $400,000 of them__
-```
 
 </MultipleChoice>
 
@@ -1451,25 +1368,6 @@ Kodiak Bank, a commercial bank, reports the following for Year 2: interest incom
 
 A bank's revenue is reported net of the interest it pays: net interest income is \$9,000,000 - \$3,500,000 = \$5,500,000, and adding noninterest revenue of \$2,000,000 gives total net revenue of \$7,500,000. The provision for credit losses and noninterest expense come after that subtotal.
 
-```drawing
-id: FIG-FAR-00741
-# A bank's revenue is net of the interest it pays
-text: A running total: Interest income, $9,000,000; interest expense, minus $3,500,000; noninterest revenue, plus $2,000,000; total net revenue, $7,500,000. The provision and noninterest expense come after this subtotal.
-bridge h=360 $
-- (start) Interest // income | 9000000
-- Interest // expense | -3500000
-- Noninterest // revenue | +2000000
-- (total) Total net // revenue | 7500000
-small The provision and noninterest expense come after this subtotal.
-[phone]
-table | Amount
-- Interest income | $9,000,000
-- Interest expense | (3,500,000)
-- Noninterest revenue | 2,000,000
-- (total) Total net revenue | $7,500,000
-small The provision and noninterest expense come after this subtotal.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00990">
@@ -1509,15 +1407,6 @@ At December 31, Year 2, Bear Co. holds available-for-sale debt securities with a
   > This records the deferred tax liability but leaves AOCI before tax. The tax on the gain is charged to OCI along with the gain, so AOCI is net of tax.
 
 The unrealized gain is \$460,000 - \$438,000 = \$22,000. It is not taxable until the securities are sold, so Bear records a deferred tax liability of 25% × \$22,000 = \$5,500 and charges it to OCI along with the gain. Accumulated other comprehensive income is the net \$16,500.
-
-```drawing
-id: FIG-FAR-00742
-# A quarter of the gain is the tax to come
-text: A bar. Unrealized gain: $22,000: $16,500 (accumulated other comprehensive income) and $5,500 (deferred tax liability).
-stack max=22000 Unrealized gain: $22,000
-- green 16500 $16,500 ;; Accumulated other comprehensive income
-- gray 5500 $5,500 ;; Deferred tax liability
-```
 
 </MultipleChoice>
 
@@ -1647,16 +1536,5 @@ Bear Co. declared and paid all of its Year 2 cash dividends in December, Year 2.
   > The equity statement deducts the dividends declared from retained earnings, and the cash flow statement reports the dividends paid as a financing outflow.
 
 The equity statement shows dividends declared, and the statement of cash flows shows dividends paid in financing activities. Bear declared and paid its dividends in the same year, so the same \$246,000 appears in both. The other items affect equity only through net income or AOCI, or never reach the equity statement as a line of their own.
-
-```drawing
-id: FIG-FAR-00746
-# Only the dividends are a line in both
-text: A table. OCI, Changes in equity: Yes; Cash flows: No. Gain on equipment, Changes in equity: No; Cash flows: Yes. Deferred taxes, Changes in equity: No; Cash flows: Yes. Dividends, Changes in equity: Yes; Cash flows: Yes.
-table Year 2 amount | Changes in equity | Cash flows
-- OCI | Yes | No
-- Gain on equipment | No | Yes
-- Deferred taxes | No | Yes
-- Dividends | __Yes__ | __Yes__
-```
 
 </MultipleChoice>

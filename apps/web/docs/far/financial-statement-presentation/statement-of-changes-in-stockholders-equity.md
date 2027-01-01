@@ -32,20 +32,6 @@ Bear Co. presents comparative balance sheets, statements of income and comprehen
 
 GAAP requires disclosure of the changes in each separate component of stockholders' equity, and in the number of shares outstanding, whenever both a balance sheet and an income statement are presented. Bear's statement of retained earnings covers one component, so Bear must add the changes in common stock, APIC, treasury stock, and AOCI, either in a statement of changes in stockholders' equity or in the notes.
 
-```drawing
-id: FIG-FAR-01039
-# A statement of retained earnings covers only one column
-text: Already covered: Retained earnings. Still to disclose: Common stock and APIC; Treasury stock; AOCI; The number of shares.
-buckets
-- Already covered
-  - Retained earnings
-- Still to disclose
-  - Common stock and APIC
-  - Treasury stock
-  - AOCI
-  - The number of shares
-```
-
 </MultipleChoice>
 
 ### Reconciling Shares Outstanding {/* #reconciling-shares-outstanding */}
@@ -110,29 +96,6 @@ How many shares of common stock should Kodiak report as outstanding at December 
 | **December 31, Year 2** | **104,000** | **6,000** | **98,000** |
 
 Shares outstanding are the shares issued less the shares in treasury, 104,000 - 6,000 = 98,000. The stock dividend is computed on the 90,000 shares outstanding on June 30, after the March issuance, and the treasury shares held then receive none.
-
-```drawing
-id: FIG-FAR-01040
-# The stock dividend goes only to the shares outstanding
-text: A running total: January 1, 75,000; issued for cash, plus 15,000; 10% of 90,000, plus 9,000; bought back, minus 3,000; reissued, plus 2,000; December 31, 98,000. Shares.
-bridge h=360 min=60000
-- (start) January 1 | 75000
-- Issued // for cash | +15000
-- 10% of // 90,000 | +9000
-- Bought // back | -3000
-- Reissued | +2000
-- (total) December 31 | 98000
-small Shares. The columns start at 60,000.
-[phone]
-table | Amount
-- January 1 | 75,000
-- Issued for cash | 15,000
-- 10% of 90,000 | 9,000
-- Bought back | (3,000)
-- Reissued | 2,000
-- (total) December 31 | 98,000
-small Shares. 
-```
 
 </MultipleChoice>
 
@@ -231,19 +194,6 @@ Bear Co. converted bonds payable with a face amount of \$500,000 and an unamorti
   > This measures the new shares at their \$30 market price: 20,000 shares × \$30. A conversion on the bonds' original terms is recorded at the bonds' carrying amount, with no gain or loss.
 
 The bond conversion credits common stock for \$20,000 (20,000 shares × \$1 par) and APIC for \$460,000, the rest of the bonds' \$480,000 carrying amount (\$500,000 - \$20,000), and removes the bonds from liabilities, so total equity rises by \$480,000. The preferred conversion debits preferred stock for \$100,000 and APIC from preferred stock for \$10,000, and credits common stock for \$5,000 and APIC for \$105,000, leaving the total unchanged.
-
-```drawing
-id: FIG-FAR-01042
-# Only debt that becomes equity adds to the total
-text: A table. Bonds: $480,000, It was: A liability; Total equity: Up $480,000. Preferred: $110,000, It was: Equity; Total equity: No change.
-table Converted | It was | Total equity
-- Bonds: $480,000 | A liability | __Up $480,000__
-- Preferred: $110,000 | Equity | No change
-[phone]
-table Converted | It was | In total
-- Bonds: $480,000 | A liability | __+$480,000__
-- Preferred: $110,000 | Equity | No change
-```
 
 </MultipleChoice>
 
@@ -444,28 +394,6 @@ Panda Industries reported retained earnings of \$900,000 at December 31, Year 1.
 
 The stock split changes only the par value and the number of shares, so it has no effect on retained earnings.
 
-```drawing
-id: FIG-FAR-01045
-# Fix the opening balance, then add the year
-text: A running total: As first reported, $900,000; error, net of tax, minus $30,000; net income, plus $300,000; cash dividend, minus $60,000; stock dividend, minus $80,000; December 31, Year 2, $1,030,000.
-bridge h=360 min=800000 $
-- (start) As first // reported | 900000
-- Error, // net of tax | -30000
-- Net // income | +300000
-- Cash // dividend | -60000
-- Stock // dividend | -80000
-- (total) December 31, // Year 2 | 1030000
-small The columns start at $800,000.
-[phone]
-table | Amount
-- As first reported | $900,000
-- Error, net of tax | (30,000)
-- Net income | 300,000
-- Cash dividend | (60,000)
-- Stock dividend | (80,000)
-- (total) December 31, Year 2 | $1,030,000
-```
-
 </MultipleChoice>
 
 #### Opening Balance Adjustments in Comparative Statements {/* #opening-balance-adjustments-in-comparative-statements */}
@@ -535,17 +463,6 @@ During Year 3, Bear Co. made each of the following changes, all of them material
 
 Only error corrections and changes in accounting principle reach back to opening retained earnings. Changing from weighted-average cost to FIFO is a change in principle, applied retrospectively: the prior years presented are restated, and the cumulative effect on the years before them adjusts the opening balance of the earliest period presented. The other three changes are changes in estimate, or a change in method treated as one, so they affect current and future net income only.
 
-```drawing
-id: FIG-FAR-01047
-# Of these four, only a new principle reaches back
-text: A table. Useful lives, What it is: New estimate; Opening balance: No change. Depreciation method, What it is: Treated as an estimate; Opening balance: No change. Lawsuit settled for more, What it is: New information; Opening balance: No change. Average cost to FIFO, What it is: New principle; Opening balance: Adjusted.
-table Change | What it is | Opening balance
-- Useful lives | New estimate | No change
-- Depreciation method | Treated as an estimate | No change
-- Lawsuit settled for more | New information | No change
-- Average cost to FIFO | New principle | __Adjusted__
-```
-
 </MultipleChoice>
 
 ### The AOCI Column {/* #the-aoci-column */}
@@ -596,26 +513,6 @@ Polar's income tax rate is 25%. What amount should Polar report as AOCI in its D
 | **Ending AOCI** | **\$62,000** |
 
 The reclassification adjustment removes a gain from AOCI in the year it is realized and counted in net income, so it is not counted twice in comprehensive income. Net income of \$210,000 goes to retained earnings, not to AOCI.
-
-```drawing
-id: FIG-FAR-01048
-# A gain that is realized leaves AOCI for net income
-text: A running total: January 1, $50,000; new gain, after tax, plus $30,000; realized gain moved, minus $9,000; translation loss, minus $9,000; December 31, $62,000.
-bridge h=360 min=30000 $
-- (start) January 1 | 50000
-- New gain, // after tax | +30000
-- Realized // gain moved | -9000
-- Translation // loss | -9000
-- (total) December 31 | 62000
-small The columns start at $30,000.
-[phone]
-table | Amount
-- January 1 | $50,000
-- New gain, after tax | 30,000
-- Realized gain moved | (9,000)
-- Translation loss | (9,000)
-- (total) December 31 | $62,000
-```
 
 </MultipleChoice>
 
@@ -907,19 +804,6 @@ Bear Co., a U.S. company, owns a subsidiary in Germany whose functional currency
   > Translating a foreign subsidiary's statements from its functional currency into the reporting currency produces a translation adjustment, which is OCI and accumulates in AOCI.
 
 The AOCI column collects only items of other comprehensive income, such as unrealized gains and losses on available-for-sale debt securities, translation adjustments, and pension adjustments. A translation gain arises from consolidating a subsidiary whose functional currency is the euro, so it is OCI. A transaction gain on a euro payable, and unrealized gains on equity securities and trading debt securities, are all recognized in net income and reach equity through retained earnings.
-
-```drawing
-id: FIG-FAR-01052
-# Two ways for a gain to reach equity
-text: Through OCI, into AOCI: Translating the German subsidiary. Through net income, into retained earnings: The euro payable; Equity securities; Trading debt securities.
-buckets
-- Through OCI, into AOCI
-  - __Translating the German subsidiary__
-- Through net income, into retained earnings
-  - The euro payable
-  - Equity securities
-  - Trading debt securities
-```
 
 </MultipleChoice>
 

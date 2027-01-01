@@ -66,15 +66,6 @@ On November 1, Year 1, Bear Co. signed a noncancelable \$4,000,000 contract for 
 
 A signed contract to acquire plant creates no liability until the contractor performs, so Bear records nothing beyond the \$600,000 deposit it paid. A significant commitment such as this is disclosed, at the amount still to be paid: \$4,000,000 - \$600,000 = \$3,400,000. As the contractor builds the warehouse in Year 2, Bear will record construction in progress and the amounts it owes.
 
-```drawing
-id: FIG-FAR-01170
-# A signed contract is only disclosed until work begins
-text: A bar. The warehouse contract: $4,000,000: $600,000 (deposit paid) and $3,400,000 (only in the notes).
-stack max=4000000 The warehouse contract: $4,000,000
-- green 600000 $600,000 ;; Deposit paid
-- (hatch) 3400000 $3,400,000 ;; Only in the notes
-```
-
 </MultipleChoice>
 
 ### Unconditional Purchase Obligations {/* #unconditional-purchase-obligations */}
@@ -239,21 +230,6 @@ What amount should Kodiak report as loss on purchase commitments in its Year 1 i
   > This treats B's \$12,000 difference as a loss too. B's market price is above its contract price, so Kodiak has lost nothing on it.
 
 Kodiak recognizes a loss on a firm, noncancelable purchase commitment when the market price falls below the contract price and firm sales contracts do not protect it: 8,000 × (\$25 - \$21) = \$32,000, with a matching liability. Commitment B lets Kodiak buy materials worth \$44 for \$40, but a commitment priced below market produces no gain, so nothing is recorded for B.
-
-```drawing
-id: FIG-FAR-01174
-# A bad price is a loss, and a good price is not a gain
-text: A table. Contract price, Commitment A: $25; Commitment B: $40. Market price, Commitment A: 21; Commitment B: 44. Recorded, Commitment A: $32,000 loss; Commitment B: Nothing.
-table | Commitment A | Commitment B
-- Contract price | $25 | $40
-- Market price | 21 | 44
-- (total) Recorded | __$32,000 loss__ | Nothing
-[phone]
-table | A | B
-- Contract price | $25 | $40
-- Market price | 21 | 44
-- (total) Recorded | __$32,000 loss__ | Nothing
-```
 
 </MultipleChoice>
 
@@ -459,18 +435,6 @@ The expected cost of claims on Year 2 sales is 6,000 × 5% × \$120 = \$36,000, 
 
 The \$900 selling price is not used: the accrual depends on the expected number of claims and their cost.
 
-```drawing
-id: FIG-FAR-01177
-# Claims on either year's sales use up the same liability
-text: Bars to compare. Before the claims paid: $76,000: $40,000 (January 1 balance) and $36,000 (Year 2 sales). After the claims paid: $31,000 (still owed) and $45,000 (paid).
-stack max=76000 Before the claims paid: $76,000
-- gray 40000 $40,000 ;; January 1 balance
-- dark 36000 $36,000 ;; Year 2 sales
-stack max=76000 After the claims paid
-- green 31000 $31,000 ;; Still owed
-- (hatch) 45000 $45,000 ;; Paid
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00399">
@@ -655,21 +619,6 @@ On January 1, Year 1, Kodiak Corp. sold 200 e-bikes for \$2,700 each. The price 
 
 The standalone selling prices total \$3,000, so the \$2,700 price is allocated \$2,700 × 2,550/3,000 = \$2,295 to the e-bike and \$2,700 × 450/3,000 = \$405 to the plan. Year 1 revenue per e-bike is \$2,295 + \$405/3 = \$2,430, or \$486,000 for 200. The \$40 expected cost of the assurance warranty, \$8,000 in all, is accrued as warranty expense and does not reduce revenue.
 
-```drawing
-id: FIG-FAR-01181
-# The e-bike counts at once, and the plan a third each year
-text: A table. Sold alone, E-bike: $2,550; Plan: $450. Share of the $2,700 price, E-bike: 2,295; Plan: 405. Year 1 revenue, E-bike: $2,295; Plan: $135.
-table For one e-bike | E-bike | Plan
-- Sold alone | $2,550 | $450
-- Share of the $2,700 price | 2,295 | 405
-- (total) Year 1 revenue | __$2,295__ | __$135__
-[phone]
-table For one sale | E-bike | Plan
-- Sold alone | $2,550 | $450
-- Of the $2,700 | 2,295 | 405
-- (total) Year 1 | __$2,295__ | __$135__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00403">
@@ -779,16 +728,6 @@ During Year 1, Polar Co. sold 500,000 candy bars, each with a coupon. Customers 
 
 Premium expense for Year 1 is the full expected net cost, 15,000 × \$3 = \$45,000, recognized in the year of the candy sales.
 
-```drawing
-id: FIG-FAR-01183
-# The customer pays for part of each toy
-text: A bar. Cost of each toy: $4: $1 (paid by the customer) and $3 (Polar's net cost). Polar still expects to send 6,000 toys.
-stack max=4 Cost of each toy: $4
-- gray 1 $1 ;; Paid by the customer
-- green 3 $3 ;; Polar's net cost
-small Polar still expects to send 6,000 toys.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00405">
@@ -813,16 +752,6 @@ During Year 1, Panda Industries sold 240,000 cans of soup and offered a mug, whi
 | **Premiums inventory ((20,000 - 18,000) × \$3)** | **\$6,000** |
 
 Premium expense for Year 1 is the full expected cost, 30,000 × \$3 = \$90,000: \$54,000 for the mugs sent plus the \$36,000 accrued for those still to be claimed.
-
-```drawing
-id: FIG-FAR-01184
-# Panda has promised more mugs than it has left
-text: Bars to compare. Mugs still to be claimed: 12,000 mugs (a liability of $36,000). Mugs on hand: 2,000 mugs (inventory of $6,000).
-stack max=12000 Mugs still to be claimed
-- green 12000 12,000 mugs ;; A liability of $36,000
-stack max=12000 Mugs on hand
-- gray 2000 2,000 mugs ;; Inventory of $6,000
-```
 
 </MultipleChoice>
 
@@ -964,18 +893,6 @@ What total amount should Panda report as liabilities for these matters in its De
 
 Read each document for the condition, the likelihood, and the amount. The injury suit is probable with a best estimate, so Panda accrues \$180,000 and discloses up to \$120,000 more as reasonably possible. The guarantee is recognized at the \$30,000 fee received and disclosed with its \$1,000,000 maximum, even though default is remote. The remote suit needs neither accrual nor disclosure, and the price war is not a contingency at all. The total is \$180,000 + \$30,000 = \$210,000.
 
-```drawing
-id: FIG-FAR-01187
-# Two of the four matters are liabilities
-text: A table. Injury suit: probable, best estimate: $180,000. Guarantee: the fee received: 30,000. $2,000,000 suit: remote: None. Price war: a business risk: None. Total: $210,000.
-table Matter | Liability
-- Injury suit: probable, best estimate | $180,000
-- Guarantee: the fee received | 30,000
-- $2,000,000 suit: remote | None
-- Price war: a business risk | None
-- (total) Total | $210,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00409">
@@ -1000,21 +917,6 @@ What amounts should Kodiak report as a litigation liability and as an insurance 
   > This recognizes a recovery the insurer has denied. A recovery is recognized only when it is probable, and counsel expects the denial to stand.
 
 Read each document for its part. The lawyer's letter makes the loss probable with a best estimate, so Kodiak accrues \$300,000 and discloses a reasonably possible additional loss of up to \$200,000. The policy would cover the loss above the deductible, but the insurer's letter, received before the statements are issued, shows that a recovery is not probable, so Kodiak recognizes no receivable. If the insurer later accepts the claim, Kodiak recognizes the receivable then, reported separately from the liability.
-
-```drawing
-id: FIG-FAR-01188
-# One letter supports the loss, and one denies the recovery
-text: A table. Evidence, Liability: Lawyer's letter; Insurance receivable: Insurer's letter. Is it probable?, Liability: Yes; Insurance receivable: No. Recognized, Liability: $300,000; Insurance receivable: $0.
-table | Liability | Insurance receivable
-- Evidence | Lawyer's letter | Insurer's letter
-- Is it probable? | Yes | __No__
-- (total) Recognized | $300,000 | $0
-[phone]
-table | Liability | Receivable
-- Letter from | Lawyer | Insurer
-- Probable? | Yes | __No__
-- (total) Recognized | $300,000 | $0
-```
 
 </MultipleChoice>
 
@@ -1081,19 +983,6 @@ Polar Co.'s controller is drafting the note on commitments for the December 31, 
   > Loan papers often hold promises like this one. The loan is on the books, but the promise is not, so the notes have to tell readers about it.
 
 U.S. GAAP requires disclosure of several commitments that are easy to miss because the related loan is already on the balance sheet: unused letters of credit, assets pledged as security for loans, and promises to reduce debt, to keep a certain amount of working capital, or to limit dividends. The other three matters do not bind Polar. It can cancel the order, has not accepted the offer, and has not decided on the expansion.
-
-```drawing
-id: FIG-FAR-01190
-# Only one of the four binds Polar
-text: Polar is bound: Keep enough working capital. Polar is still free: An order it may cancel; An offer it has not accepted; A plan to discuss in Year 2.
-buckets
-- Polar is bound
-  - __Keep enough working capital__
-- Polar is still free
-  - An order it may cancel
-  - An offer it has not accepted
-  - A plan to discuss in Year 2
-```
 
 </MultipleChoice>
 
@@ -1211,16 +1100,6 @@ Take the papers one at a time, and ask what stands on the other side of each lia
 
 The \$1,300,000 of work still to be done and the \$600,000 maximum payment under the guarantee go in the notes.
 
-```drawing
-id: FIG-FAR-01191
-# Only the parts order brings a loss
-text: A bar. Added to liabilities: $182,000: $150,000 (finished work: also an asset), $20,000 (fee: cash) and $12,000 (loss).
-stack max=182000 Added to liabilities: $182,000
-- gray 150000 $150,000 ;; Finished work: also an asset
-- gray 20000 $20,000 ;; Fee: cash
-- green 12000 $12,000 ;; Loss
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01572">
@@ -1313,17 +1192,6 @@ In Year 1, Polar Co. guaranteed an unrelated dealer's \$900,000 bank loan for an
   > The words of the agreement have not changed, but the facts have. A guarantee is reviewed at the end of each year with the borrower's condition at that time.
 
 A guarantee has two parts. The obligation to stand ready was recorded at the fee when Polar signed. The obligation to pay is a credit loss, measured by what Polar expects to pay, and it changes with the borrower's condition. In Year 1 Polar expected to pay little or nothing. After the bankruptcy it expects to pay \$600,000, so it recognizes that loss and liability in Year 2 without restating Year 1.
-
-```drawing
-id: FIG-FAR-01194
-# The loss belongs to the year the dealer failed
-text: A timeline. Polar signs: Default is remote. November: bankruptcy: A loss of $600,000.
-timeline 0..24 pad=0
-- year gray 0..12 Year 1
-- year gray 12..24 Year 2
-- 6 ^ w=460 Polar signs ;; Default is remote
-- 22 ^ w=460 November: bankruptcy ;; A loss of $600,000
-```
 
 </MultipleChoice>
 
@@ -1589,18 +1457,6 @@ By what amount should correcting these items decrease Bear's total liabilities?
 
 A possible recession is a general business risk, not a contingency, so the draft's reserve is removed. The guarantee fee is a liability first, earned as Bear is released from risk, and warranty costs belong to the year of sale, with claims paid charged against the liability.
 
-```drawing
-id: FIG-FAR-01196
-# The reserve that comes off is larger than what goes on
-text: Bars to compare. Taken off: $200,000 (recession reserve). Added: $72,000: $42,000 (guarantee fee), $30,000 (warranty) and $128,000 (net decrease).
-stack max=200000 Taken off
-- gray 200000 $200,000 ;; Recession reserve
-stack max=200000 Added: $72,000
-- green 42000 $42,000 ;; Guarantee fee
-- green 30000 $30,000 ;; Warranty
-- (hatch) 128000 $128,000 ;; Net decrease
-```
-
 </MultipleChoice>
 
 ---
@@ -1655,21 +1511,6 @@ Under a noncancelable contract that Polar Co. used to finance its plant, Kodiak 
   > This includes the surcharge at its current \$3. The surcharge moves with an index, so it is a variable component, described in the note but not part of the fixed and determinable amount.
 
 The contract is noncancelable, was negotiated as part of the supplier's financing, and has more than one year left, so it is an unconditional purchase obligation that Kodiak discloses but does not record. The fixed and determinable portion is 7 × 5,000 × \$20 = \$700,000 in total, \$100,000 for each of the next five years. Kodiak also describes the variable surcharge and discloses its Year 2 purchases under the contract.
-
-```drawing
-id: FIG-FAR-01197
-# The minimum units at the fixed price, and nothing else
-text: A table. 5,000 units at $20, for 7 years, Fixed?: Yes; Disclosed total: $700,000. Surcharge, $3 in Year 2, Fixed?: No; Disclosed total: Described only. Units beyond 5,000, Fixed?: No; Disclosed total: None.
-table Part of the contract | Fixed? | Disclosed total
-- 5,000 units at $20, for 7 years | Yes | __$700,000__
-- Surcharge, $3 in Year 2 | No | Described only
-- Units beyond 5,000 | No | None
-[phone]
-table Part | Fixed? | Total
-- 5,000 units at $20, 7 years | Yes | __$700,000__
-- Surcharge | No | Described
-- Extra units | No | None
-```
 
 </MultipleChoice>
 
@@ -1737,18 +1578,6 @@ What total amount should Grizzly report as liabilities for warranties and premiu
 | **Total** | **\$83,000** |
 
 The assurance-type warranty and the premiums are accrued as costs at the sale and reduced as claims are paid and premiums sent. The extended warranties are service-type warranties, so the cash received is a contract liability earned over the coverage period.
-
-```drawing
-id: FIG-FAR-01199
-# A quarter of the extended coverage is earned by year-end
-text: A timeline. July 1, Year 1: Sold for $48,000. December 31, Year 1: Year-end. June 30, Year 3: Coverage ends. A period: $12,000 earned. A period: $36,000 unearned: a liability.
-timeline 0..24 pad=40
-- 0 w=340 July 1, Year 1 ;; Sold for $48,000
-- 6 w=340 December 31, Year 1 ;; Year-end
-- 24 w=340 June 30, Year 3 ;; Coverage ends
-- span gray 0..6 $12,000 earned
-- span green 6..24 $36,000 unearned: a liability
-```
 
 </MultipleChoice>
 
