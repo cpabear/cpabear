@@ -59,6 +59,19 @@ To test the warranty liability of Kodiak Corp., the auditor asks for a list of o
 
 The four attributes of reliable data are completeness, accuracy, authenticity, and susceptibility to management bias. A list whose contents a person with an incentive selected by judgment raises bias, and the omissions it could hide raise completeness. Testing the items on the list cannot address either problem. The auditor obtains the full population of open claims directly from the claims system (validating that extract in turn) and applies its own selection criteria.
 
+```drawing
+id: FIG-AUD-00848
+# A claim left off the list cannot be tested
+text: Two lists. The claims system has an open claim that the controller's list leaves out. Starting from the system finds it. Testing the claims on the controller's list never would.
+svg h=350
+<text x="0" y="38" font-weight="600">Claims system</text><path d="M0 58H560" stroke="var(--text)" stroke-width="3" /><text x="1120" y="38">Controller's list</text><path d="M1120 58H1680" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="560" height="40" fill="var(--line)" /><rect x="1120" y="78" width="560" height="40" fill="var(--line)" /><path d="M574 98H1106M1092 86L1106 98L1092 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="560" height="40" fill="var(--line)" /><rect x="1120" y="134" width="560" height="40" fill="var(--line)" /><path d="M574 154H1106M1092 142L1106 154L1092 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="560" height="40" fill="var(--line)" /><rect x="1120" y="190" width="560" height="40" fill="var(--line)" /><path d="M574 210H1106M1092 198L1106 210L1092 222" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="246" width="560" height="40" fill="var(--green)" /><rect x="1122" y="248" width="556" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M574 266H1106M1092 254L1106 266L1092 278" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="302" width="560" height="40" fill="var(--line)" /><rect x="1120" y="302" width="560" height="40" fill="var(--line)" /><path d="M574 322H1106M1092 310L1106 322L1092 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Testing the controller's list would never reach the missing claim.
+[phone]
+svg h=350
+<text x="0" y="38" font-weight="600">Claims system</text><path d="M0 58H290" stroke="var(--text)" stroke-width="3" /><text x="470" y="38">Controller's list</text><path d="M470 58H760" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="290" height="40" fill="var(--line)" /><rect x="470" y="78" width="290" height="40" fill="var(--line)" /><path d="M304 98H456M442 86L456 98L442 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="290" height="40" fill="var(--line)" /><rect x="470" y="134" width="290" height="40" fill="var(--line)" /><path d="M304 154H456M442 142L456 154L442 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="290" height="40" fill="var(--line)" /><rect x="470" y="190" width="290" height="40" fill="var(--line)" /><path d="M304 210H456M442 198L456 210L442 222" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="246" width="290" height="40" fill="var(--green)" /><rect x="472" y="248" width="286" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M304 266H456M442 254L456 266L442 278" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="302" width="290" height="40" fill="var(--line)" /><rect x="470" y="302" width="290" height="40" fill="var(--line)" /><path d="M304 322H456M442 310L456 322L442 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Testing the controller's list would never reach the missing claim.
+```
+
 </MultipleChoice>
 
 ---
@@ -115,6 +128,17 @@ The auditor of Polar Inc., an issuer, receives year-end security prices that Pol
 
 External information that reaches the auditor through the company sits between internal and external evidence: it started with an independent source but passed through the company's hands. Under PCAOB standards, the auditor understands where the information came from and how the company received, maintained, and processed it, and then either tests the company's controls over it or tests the information itself for modification. Because the auditor chose not to test controls, it compares a selection of Polar's prices with the same prices obtained directly from the pricing service.
 
+```drawing
+id: FIG-AUD-00849
+# A second copy shows whether the first was changed
+text: The path of two copies of the same prices. Polar's file goes from the pricing service to Polar and then to the auditor. The auditor's own copy comes straight from the service, and the two are compared.
+svg h=202
+<text x="540" y="36" class="ax" text-anchor="start">Pricing service</text><text x="1110" y="36" class="ax" text-anchor="middle">Polar</text><text x="1680" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="100">Polar's price file</text><path d="M560 86H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="560" cy="86" r="13" fill="var(--quiet)" /><circle cx="1110" cy="86" r="13" fill="var(--quiet)" /><circle cx="1660" cy="86" r="13" fill="var(--quiet)" /><text x="0" y="178">The auditor's copy</text><path d="M560 164H1660" stroke="var(--green)" stroke-width="5" /><circle cx="560" cy="164" r="13" fill="var(--green)" /><circle cx="1660" cy="164" r="13" fill="var(--green)" />
+[phone]
+svg h=294
+<text x="0" y="36" class="ax" text-anchor="start">Pricing service</text><text x="380" y="36" class="ax" text-anchor="middle">Polar</text><text x="760" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="110">Polar's price file</text><path d="M20 148H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="20" cy="148" r="13" fill="var(--quiet)" /><circle cx="380" cy="148" r="13" fill="var(--quiet)" /><circle cx="740" cy="148" r="13" fill="var(--quiet)" /><text x="0" y="228">The auditor's copy</text><path d="M20 266H740" stroke="var(--green)" stroke-width="5" /><circle cx="20" cy="266" r="13" fill="var(--green)" /><circle cx="740" cy="266" r="13" fill="var(--green)" />
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00467">
@@ -131,6 +155,17 @@ The auditor of Grizzly Inc. is gathering evidence for the year-end audit. Which 
   > The prices come from an independent source and reached the auditor directly, without passing through Grizzly.
 
 The source of data strongly affects how much testing it needs. Information from management's own systems, such as general ledger extracts and management-prepared schedules, has low independence from management and is reliable only to the extent it is supported by effective controls and testing: reconciling to control totals, agreeing items to source documents, and testing IT general controls. Information produced by parties independent of the entity and obtained directly by the auditor is generally more reliable and needs much less testing.
+
+```drawing
+id: FIG-AUD-00850
+# Only one of the four starts with Grizzly
+text: The path of four pieces of evidence. The bank confirmation, the credit report, and the closing prices go straight from an outside source to the auditor. The schedule of accruals starts with Grizzly.
+svg h=358
+<text x="540" y="36" class="ax" text-anchor="start">Outside source</text><text x="1110" y="36" class="ax" text-anchor="middle">Grizzly</text><text x="1680" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="100">Bank confirmation</text><path d="M560 86H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="560" cy="86" r="13" fill="var(--quiet)" /><circle cx="1660" cy="86" r="13" fill="var(--quiet)" /><text x="0" y="178">Credit report</text><path d="M560 164H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="560" cy="164" r="13" fill="var(--quiet)" /><circle cx="1660" cy="164" r="13" fill="var(--quiet)" /><text x="0" y="256">Closing prices</text><path d="M560 242H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="560" cy="242" r="13" fill="var(--quiet)" /><circle cx="1660" cy="242" r="13" fill="var(--quiet)" /><text x="0" y="334">Accruals schedule</text><path d="M1110 320H1660" stroke="var(--green)" stroke-width="5" /><circle cx="1110" cy="320" r="13" fill="var(--green)" /><circle cx="1660" cy="320" r="13" fill="var(--green)" />
+[phone]
+svg h=530
+<text x="0" y="36" class="ax" text-anchor="start">Outside source</text><text x="380" y="36" class="ax" text-anchor="middle">Grizzly</text><text x="760" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="110">Bank confirmation</text><path d="M20 148H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="20" cy="148" r="13" fill="var(--quiet)" /><circle cx="740" cy="148" r="13" fill="var(--quiet)" /><text x="0" y="228">Credit report</text><path d="M20 266H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="20" cy="266" r="13" fill="var(--quiet)" /><circle cx="740" cy="266" r="13" fill="var(--quiet)" /><text x="0" y="346">Closing prices</text><path d="M20 384H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="20" cy="384" r="13" fill="var(--quiet)" /><circle cx="740" cy="384" r="13" fill="var(--quiet)" /><text x="0" y="464">Accruals schedule</text><path d="M380 502H740" stroke="var(--green)" stroke-width="5" /><circle cx="380" cy="502" r="13" fill="var(--green)" /><circle cx="740" cy="502" r="13" fill="var(--green)" />
+```
 
 </MultipleChoice>
 
@@ -164,6 +199,19 @@ Panda Industries' auditor is evaluating Panda's estimate of the net realizable v
 
 Information from outside the entity varies in reliability. The auditor considers the source's independence from the entity, including whether the entity could influence it; its authority, competence, and regulatory oversight; whether others use the information for the same purpose; and how the information was developed. A study that Panda commissioned and reviewed in draft could reflect management's preferences, so it needs the most evaluation, such as understanding its methods and comparing its conclusions with independent data. Exchange prices, government indexes, and a widely used trade publication are outside Panda's influence.
 
+```drawing
+id: FIG-AUD-00851
+# Which source could Panda influence?
+text: Out of Panda's reach: Exchange prices; Government indexes; The trade publication. Within its reach: The study that it paid for and read in draft.
+buckets
+- Out of Panda's reach
+  - Exchange prices
+  - Government indexes
+  - The trade publication
+- __Within its reach__
+  - The study that it paid for and read in draft
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00469">
@@ -180,6 +228,16 @@ Polar Inc. uses a pricing service to value exchange-listed shares and rarely tra
   > When an external source provides a model's output rather than an observed price, the auditor needs to understand the method and inputs before relying on it, and may compare the price with a second source.
 
 How an external source develops information affects its reliability. The listed share price is an observed fact from an exchange, so the auditor can rely on it with little evaluation. The bond price is the output of the service's model, built on similar bonds and the service's own assumptions, so the auditor needs to understand the method and inputs, and may compare the price with a second source, before relying on it. Agreeing the price to the service's report or recomputing the fair value would show only that Polar used the price correctly.
+
+```drawing
+id: FIG-AUD-00852
+# One service, and two kinds of price
+text: The pricing service: Share price: Seen on an exchange; Bond price: Worked out by a model.
+tree
+- The pricing service
+  - Share price ;; Seen on an exchange
+  - __Bond price__ ;; Worked out by a model
+```
 
 </MultipleChoice>
 
@@ -234,6 +292,16 @@ Grizzly Inc. gives the auditor a report of all manual journal entries. Some manu
 
 When data come from a query or report, the auditor validates the criteria that produced them: reviewing the query logic, testing boundary conditions such as date ranges and account codes, reperforming the extraction, and looking for filters that could exclude relevant items. Here the risk is a filter on entry source that treats uploaded manual entries as automated. Manual entries posted outside routine processing carry a high risk of management override, so a report that misses them would undermine the journal entry testing.
 
+```drawing
+id: FIG-AUD-00853
+# The tag decides what the report shows
+text: Manual entries: Typed in: Tagged "Manual": in the report; Uploaded: Tagged "Interface": left out.
+tree
+- Manual entries
+  - Typed in ;; Tagged "Manual": in the report
+  - Uploaded ;; Tagged "Interface": __=yellow left out__
+```
+
 </MultipleChoice>
 
 ### Reconciling to Control Totals {/* #reconciling-to-control-totals */}
@@ -258,6 +326,15 @@ To search for duplicate payments, the auditor extracts Kodiak Corp.'s cash disbu
   > A record count that does not agree with the source system means the extraction dropped or added records, and the auditor investigates any difference, however small.
 
 Reconciling an extract to control totals in the source system shows whether the extraction dropped or added records. The auditor compares the extract's dollar total with the general ledger and its record count with the source system's count, and investigates any difference, however small. Here the totals agree but four records are missing, which could happen if the missing records net to zero, such as a payment and its reversal. Until the auditor knows why, it cannot conclude that the extract is complete, and the size of performance materiality does not change that.
+
+```drawing
+id: FIG-AUD-00854
+# The dollars agree, but four records are gone
+text: A table. Dollar total, System: $41,250,000; Extract: $41,250,000. Records, System: 19,000; Extract: 18,996.
+table | System | Extract
+- Dollar total | $41,250,000 | $41,250,000
+- Records | 19,000 | __=yellow 18,996__
+```
 
 </MultipleChoice>
 
@@ -309,6 +386,17 @@ To validate an extract of Grizzly Inc.'s 12,500 sales invoices for a revenue ana
 
 A record count detects records that were dropped or added, and a dollar total detects changes in amounts, but neither changes when a non-amount field such as the customer number is altered. A hash total, the sum of a field that has no meaning as a total, changes when any value in the field changes. Computing it in the billing system and on the extract and comparing the two shows whether any customer number differs. A count of distinct customers would miss a change from one existing customer to another.
 
+```drawing
+id: FIG-AUD-00855
+# Change one customer number, and only one total moves
+text: A table. Number of records: The same. Sum of the amounts: The same. Number of customers: Maybe the same. Sum of customer numbers: Different.
+table Control total | After the change
+- Number of records | The same
+- Sum of the amounts | The same
+- Number of customers | Maybe the same
+- Sum of customer numbers | __Different__
+```
+
 </MultipleChoice>
 
 ### Testing Completeness in More Detail {/* #testing-completeness-in-more-detail */}
@@ -338,6 +426,19 @@ Sloth Security's auditor obtains an extract of the year's prenumbered invoices, 
   > Looking for outliers can find suspicious recorded items, but it cannot reveal invoices that are not in the extract at all.
 
 Agreeing an extract's total to the general ledger shows that the extraction did not drop or add records relative to the ledger. It cannot show that the ledger itself is complete. Finer completeness tests look for items missing from both: sequence gap analysis of prenumbered documents, record counts compared with the source system's log, and cross-referencing to an independent population such as shipping records.
+
+```drawing
+id: FIG-AUD-00856
+# A gap in the numbers shows what both files lack
+text: A row of prenumbered invoices, in order, with one number missing. The gap shows that an invoice is in neither the extract nor the ledger.
+svg h=162
+<rect x="0" y="6" width="96" height="96" fill="var(--line)" /><path d="M96 54H140" stroke="var(--line)" stroke-width="5" /><rect x="140" y="6" width="96" height="96" fill="var(--line)" /><path d="M236 54H280" stroke="var(--line)" stroke-width="5" /><rect x="280" y="6" width="96" height="96" fill="var(--line)" /><path d="M376 54H420" stroke="var(--line)" stroke-width="5" /><rect x="420" y="6" width="96" height="96" fill="var(--line)" /><path d="M516 54H560" stroke="var(--line)" stroke-width="5" /><rect x="560" y="6" width="96" height="96" fill="var(--line)" /><path d="M656 54H700" stroke="var(--line)" stroke-width="5" /><rect x="700" y="6" width="96" height="96" fill="var(--line)" /><path d="M796 54H840" stroke="var(--line)" stroke-width="5" /><rect x="840" y="6" width="96" height="96" fill="var(--line)" /><path d="M936 54H980" stroke="var(--green)" stroke-width="5" /><rect x="982" y="8" width="92" height="92" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="10 9" /><path d="M1076 54H1120" stroke="var(--green)" stroke-width="5" /><rect x="1120" y="6" width="96" height="96" fill="var(--line)" /><path d="M1216 54H1260" stroke="var(--line)" stroke-width="5" /><rect x="1260" y="6" width="96" height="96" fill="var(--line)" /><path d="M1356 54H1400" stroke="var(--line)" stroke-width="5" /><rect x="1400" y="6" width="96" height="96" fill="var(--line)" /><path d="M1496 54H1540" stroke="var(--line)" stroke-width="5" /><rect x="1540" y="6" width="96" height="96" fill="var(--line)" /><text x="1028" y="148" text-anchor="middle" style="fill:var(--green)">Missing</text>
+small The extract still agrees with the ledger, which lacks the same invoice.
+[phone]
+svg h=112
+<rect x="0" y="6" width="46" height="46" fill="var(--line)" /><path d="M46 29H63" stroke="var(--line)" stroke-width="5" /><rect x="63" y="6" width="46" height="46" fill="var(--line)" /><path d="M109 29H126" stroke="var(--line)" stroke-width="5" /><rect x="126" y="6" width="46" height="46" fill="var(--line)" /><path d="M172 29H189" stroke="var(--line)" stroke-width="5" /><rect x="189" y="6" width="46" height="46" fill="var(--line)" /><path d="M235 29H252" stroke="var(--line)" stroke-width="5" /><rect x="252" y="6" width="46" height="46" fill="var(--line)" /><path d="M298 29H315" stroke="var(--line)" stroke-width="5" /><rect x="315" y="6" width="46" height="46" fill="var(--line)" /><path d="M361 29H378" stroke="var(--line)" stroke-width="5" /><rect x="378" y="6" width="46" height="46" fill="var(--line)" /><path d="M424 29H441" stroke="var(--green)" stroke-width="5" /><rect x="443" y="8" width="42" height="42" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="10 9" /><path d="M487 29H504" stroke="var(--green)" stroke-width="5" /><rect x="504" y="6" width="46" height="46" fill="var(--line)" /><path d="M550 29H567" stroke="var(--line)" stroke-width="5" /><rect x="567" y="6" width="46" height="46" fill="var(--line)" /><path d="M613 29H630" stroke="var(--line)" stroke-width="5" /><rect x="630" y="6" width="46" height="46" fill="var(--line)" /><path d="M676 29H693" stroke="var(--line)" stroke-width="5" /><rect x="693" y="6" width="46" height="46" fill="var(--line)" /><text x="464" y="98" text-anchor="middle" style="fill:var(--green)">Missing</text>
+small The extract still agrees with the ledger, which lacks the same invoice.
+```
 
 </MultipleChoice>
 
@@ -387,6 +488,18 @@ Cub Entertainment calculates its allowance for credit losses in a spreadsheet th
 
 Spreadsheets rarely have the change and access controls of a system module, and their errors, such as typed-in values over formulas, sum ranges that miss rows, and stale inputs, are hard to see. A spreadsheet total that agrees to the ledger proves little, because the ledger entry was made from the spreadsheet. The auditor agrees the inputs to their sources, recomputes the result or tests the key formulas, and looks for typed-in values in cells that should hold formulas. A representation or a comparison with last year's rates does not test the calculation.
 
+```drawing
+id: FIG-AUD-00857
+# The ledger only copies the spreadsheet's total
+text: A timeline. Aging and loss rates. Spreadsheet: $420,000. General ledger: $420,000. A period: Recompute this step. A period: Only a copy.
+timeline 0..2 pad=60
+- 0 w=420 Aging and loss rates
+- 1 w=420 Spreadsheet ;; $420,000
+- 2 w=420 General ledger ;; $420,000
+- span green 0..1 Recompute this step
+- span gray 1..2 Only a copy
+```
+
 </MultipleChoice>
 
 ---
@@ -423,6 +536,16 @@ The auditor of Sloth Security planned to use invoice data from Sloth's billing s
 
 The reliability of system-generated data depends on the IT general controls over the system that produces it. Uncontrolled program changes mean the billing logic could have been altered in ways that corrupt the data, so the auditor cannot rely on it as planned. The auditor responds by testing the data more extensively (for example, agreeing more invoices to contracts and shipping evidence), obtaining it from another source, or shifting to substantive procedures that do not depend on the data. The deficiency is also evaluated for communication, but that does not replace the extra testing.
 
+```drawing
+id: FIG-AUD-00858
+# When the program is open to change, test what comes out
+text: Questions in order. Do the controls over the billing program work? (Programmers changed it without approval). If yes: Use the data as planned. Can the data be tested directly? If yes: Test more of the data. At the end: Use evidence from another source.
+fork
+- Do the controls over the billing program work? ;; Programmers changed it without approval | Yes > Use the data as planned
+- Can the data be tested directly? | Yes > __Test more of the data__
+- (end) Use evidence from another source
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00476">
@@ -439,6 +562,17 @@ A nightly batch interface from Bear Co.'s point-of-sale system to the general le
   > Program development controls make sure new applications are tested before they go live. The interface is in routine use, and the failure is in how its runs are monitored.
 
 The reliability of electronic data depends on the IT general controls over the systems that produce it. Access controls limit who can change data, program change management protects processing logic, program development covers new applications, and IT operations make sure scheduled jobs and interfaces run completely and correctly. An interface that can fail without anyone noticing is an IT operations deficiency that threatens the completeness of sales in the ledger, so the auditor tests the sales data more extensively or obtains it from another source.
+
+```drawing
+id: FIG-AUD-00859
+# Some sales never reach the ledger, and no one knows
+text: A timeline. Point of sale: All of the sales. Nightly batch: Stops partway. General ledger: Some of the sales. Seeing that jobs run to the end is the task of IT operations.
+timeline 0..2 pad=60
+- 0 w=420 Point of sale ;; All of the sales
+- 1 w=420 Nightly batch ;; __=yellow Stops partway__
+- 2 w=420 General ledger ;; Some of the sales
+small Seeing that jobs run to the end is the task of IT operations.
+```
 
 </MultipleChoice>
 
@@ -485,6 +619,21 @@ Panda Industries estimates its reserve for obsolete inventory with a vendor's ma
   > Opacity limits reliance on the tool, not the audit. The auditor can still develop its own expectation or test the reserve directly, so a scope limitation does not follow.
 
 Information produced with technology is only as reliable as its inputs, its logic, and the controls over it. If the auditor cannot understand or test the model's logic, the output is less reliable, however good the inputs. The typical procedures are to understand the technology, validate the inputs, test the processing, assess the controls, and compare the output with independent expectations, involving specialists for complex models. Because the processing cannot be tested here, the auditor relies on other evidence, such as its own expectation of obsolete inventory built from the tested data.
+
+```drawing
+id: FIG-AUD-00860
+# Good inputs do not vouch for a closed box
+text: A table. Data going in: Yes: complete and accurate. The model: No: the vendor will not say. The estimate: Only against its own expectation.
+table Part | Can the auditor test it?
+- Data going in | Yes: complete and accurate
+- The model | __=yellow No: the vendor will not say__
+- The estimate | Only against __its own expectation__
+[phone]
+table Part | Can it be tested?
+- Data going in | Yes
+- The model | __=yellow No__
+- The estimate | Against __another one__
+```
 
 </MultipleChoice>
 
@@ -544,6 +693,23 @@ Cub Entertainment uses a generative AI tool to read its customer contracts and p
 
 Each attribute calls for its own procedure. For an AI-generated schedule, the auditor agrees a sample of terms to the contracts (accuracy), reconciles the contracts processed to the repository (completeness), compares the schedule received with the tool's own output and checks that the tool read executed contracts (authenticity), and reviews the prompts, settings, and overrides (susceptibility to management bias).
 
+```drawing
+id: FIG-AUD-00861
+# Each comparison answers its own question
+text: A table. The signed contracts: Accuracy. The number of contracts: Completeness. The tool's own run log: Authenticity. The prompts and overrides: Management bias.
+table Compare the schedule with | To test
+- The signed contracts | Accuracy
+- The number of contracts | Completeness
+- The tool's own run log | __Authenticity__
+- The prompts and overrides | Management bias
+[phone]
+table Compare with | To test
+- The contracts | Accuracy
+- Their number | Completeness
+- The run log | __Authenticity__
+- The overrides | Bias
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00479">
@@ -560,6 +726,17 @@ The audit team for Polar Inc. uses an AI tool that its own firm has approved to 
   > Evidence produced by the firm's own software is only as reliable as the data it used and the team's understanding of how it works, so the team checks the output against source documents.
 
 The same reliability thinking applies to the audit team's own tools. Evidence produced by the firm's software, including AI tools the firm has approved, is only as reliable as the data it used and the team's understanding of how it works. So the team checks the extracted terms against the signed contracts before using them, just as it would review a staff member's work.
+
+```drawing
+id: FIG-AUD-00862
+# An approved tool can still misread a lease
+text: A timeline. 240 contracts: Signed. The firm's AI tool: Reads them. List of terms: Check it here. Lease liability: Recalculated.
+timeline 0..3 pad=60
+- 0 w=300 240 contracts ;; Signed
+- 1 w=300 The firm's AI tool ;; Reads them
+- 2 w=300 List of terms ;; __Check it here__
+- 3 w=300 Lease liability ;; Recalculated
+```
 
 </MultipleChoice>
 
@@ -590,6 +767,17 @@ Grizzly Inc. reconciles its cash ledger to its bank statements with software tha
 
 Matching rules decide what an automated reconciliation treats as reconciled. A tolerance that matches items differing by less than \$100 and writes off the difference can hide many small differences that add up to a material amount, or a pattern such as a steady leak of cash. The auditor reads the rules and tolerances, asks who can change them, and obtains the total of the differences written off, investigating any pattern. Rerunning the tool with the same settings or agreeing one side of the reconciliation would not reveal what the tolerance cleared.
 
+```drawing
+id: FIG-AUD-00863
+# Each one is small, and no one adds them up
+text: Many small bars, each under a dashed line at $100: the differences that the software wrote off. Beside them, one large block for their total.
+svg h=244
+<rect x="0" y="128" width="36" height="52" fill="var(--line)" /><rect x="56" y="110" width="36" height="70" fill="var(--line)" /><rect x="112" y="142" width="36" height="38" fill="var(--line)" /><rect x="168" y="119" width="36" height="61" fill="var(--line)" /><rect x="224" y="105" width="36" height="75" fill="var(--line)" /><rect x="280" y="136" width="36" height="44" fill="var(--line)" /><rect x="336" y="114" width="36" height="66" fill="var(--line)" /><rect x="392" y="123" width="36" height="57" fill="var(--line)" /><rect x="448" y="108" width="36" height="72" fill="var(--line)" /><rect x="504" y="131" width="36" height="49" fill="var(--line)" /><rect x="560" y="117" width="36" height="63" fill="var(--line)" /><rect x="616" y="102" width="36" height="78" fill="var(--line)" /><rect x="672" y="139" width="36" height="41" fill="var(--line)" /><rect x="728" y="112" width="36" height="68" fill="var(--line)" /><rect x="784" y="125" width="36" height="55" fill="var(--line)" /><rect x="840" y="106" width="36" height="74" fill="var(--line)" /><rect x="896" y="133" width="36" height="47" fill="var(--line)" /><rect x="952" y="120" width="36" height="60" fill="var(--line)" /><path d="M0 88H988" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 9" /><text x="0" y="68">Under $100 each</text><rect x="1180" y="10" width="300" height="170" fill="var(--green)" /><path d="M0 180H1480" stroke="var(--text)" stroke-width="3" /><text x="0" y="228" class="ax">Differences written off</text><text x="1180" y="228" class="ax">Their total</text>
+[phone]
+svg h=244
+<rect x="0" y="128" width="24" height="52" fill="var(--line)" /><rect x="36" y="110" width="24" height="70" fill="var(--line)" /><rect x="72" y="142" width="24" height="38" fill="var(--line)" /><rect x="108" y="119" width="24" height="61" fill="var(--line)" /><rect x="144" y="105" width="24" height="75" fill="var(--line)" /><rect x="180" y="136" width="24" height="44" fill="var(--line)" /><rect x="216" y="114" width="24" height="66" fill="var(--line)" /><rect x="252" y="123" width="24" height="57" fill="var(--line)" /><rect x="288" y="108" width="24" height="72" fill="var(--line)" /><rect x="324" y="131" width="24" height="49" fill="var(--line)" /><rect x="360" y="117" width="24" height="63" fill="var(--line)" /><rect x="396" y="102" width="24" height="78" fill="var(--line)" /><path d="M0 88H420" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 9" /><text x="0" y="68">Under $100 each</text><rect x="520" y="10" width="240" height="170" fill="var(--green)" /><path d="M0 180H760" stroke="var(--text)" stroke-width="3" /><text x="0" y="228" class="ax">Differences written off</text><text x="520" y="228" class="ax">Their total</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00481">
@@ -606,6 +794,17 @@ In Bear Co.'s automated year-end bank reconciliation, the book balance agrees wi
   > This tests one reconciling item, which the auditor also does, but it gives no evidence about the bank balance itself.
 
 A reconciliation is only as good as the two balances it starts from. The book balance agrees with the general ledger, but Bear's treasury staff typed in the bank balance, so the auditor agrees it to evidence from the bank that does not pass through Bear's hands, such as a confirmation or a statement the auditor obtains directly. A copy from Bear's files could have been altered, recomputing the arithmetic takes the balance as given, and tracing deposits in transit tests a reconciling item. The auditor also tests the reconciling items and checks the arithmetic.
+
+```drawing
+id: FIG-AUD-00864
+# Only one balance has not been in Bear's hands
+text: The path of three bank balances. The one that the treasury staff entered and the statement copy in Bear's files pass through Bear. The bank's confirmation comes straight to the auditor.
+svg h=280
+<text x="540" y="36" class="ax" text-anchor="start">Bank</text><text x="1110" y="36" class="ax" text-anchor="middle">Bear</text><text x="1680" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="100">Treasury's entry</text><path d="M560 86H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="560" cy="86" r="13" fill="var(--quiet)" /><circle cx="1110" cy="86" r="13" fill="var(--quiet)" /><circle cx="1660" cy="86" r="13" fill="var(--quiet)" /><text x="0" y="178">Copy in Bear's files</text><path d="M560 164H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="560" cy="164" r="13" fill="var(--quiet)" /><circle cx="1110" cy="164" r="13" fill="var(--quiet)" /><circle cx="1660" cy="164" r="13" fill="var(--quiet)" /><text x="0" y="256">Confirmation</text><path d="M560 242H1660" stroke="var(--green)" stroke-width="5" /><circle cx="560" cy="242" r="13" fill="var(--green)" /><circle cx="1660" cy="242" r="13" fill="var(--green)" />
+[phone]
+svg h=412
+<text x="0" y="36" class="ax" text-anchor="start">Bank</text><text x="380" y="36" class="ax" text-anchor="middle">Bear</text><text x="760" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="110">Treasury's entry</text><path d="M20 148H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="20" cy="148" r="13" fill="var(--quiet)" /><circle cx="380" cy="148" r="13" fill="var(--quiet)" /><circle cx="740" cy="148" r="13" fill="var(--quiet)" /><text x="0" y="228">Copy in Bear's files</text><path d="M20 266H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="20" cy="266" r="13" fill="var(--quiet)" /><circle cx="380" cy="266" r="13" fill="var(--quiet)" /><circle cx="740" cy="266" r="13" fill="var(--quiet)" /><text x="0" y="346">Confirmation</text><path d="M20 384H740" stroke="var(--green)" stroke-width="5" /><circle cx="20" cy="384" r="13" fill="var(--green)" /><circle cx="740" cy="384" r="13" fill="var(--green)" />
+```
 
 </MultipleChoice>
 
@@ -637,6 +836,16 @@ An analytic shows no March merchandise sales at 14 of Cub Entertainment's 60 sto
   > Proposing an adjustment before understanding the cause would treat a possible data problem as a misstatement.
 
 Validating data is a prerequisite to any audit data analytic, and when an analysis produces odd results, the auditor considers whether a data problem, rather than a misstatement, is the cause. Open stores with no March sales, alongside unusually high March sales elsewhere and a total that agrees with the ledger, suggest sales coded to the wrong stores or a flaw in the extraction. The auditor resolves that first and evaluates only results that survive the data check as possible misstatements.
+
+```drawing
+id: FIG-AUD-00865
+# The missing sales may sit in the other stores
+text: A bar. Cub's 60 stores in March: 46 (unusually high sales) and 14 (no sales). The year's total agrees with the ledger.
+stack max=60 Cub's 60 stores in March
+- green 46 46 ;; Unusually high sales
+- (hatch) 14 14 ;; No sales
+small The year's total agrees with the ledger.
+```
 
 </MultipleChoice>
 
@@ -673,6 +882,19 @@ For a test of Bear Co.'s additions to equipment, the auditor selects 40 records 
 
 Each attribute calls for its own procedure. Agreeing records from the data to original source documents tests accuracy, by comparing the key fields, and authenticity, by showing that each record has legitimate support. Because the selection starts from records already in the extract, it cannot reveal additions that were left out, so completeness needs a different test, such as reconciling the extract to the ledger or tracing purchase invoices for equipment to the extract. Management bias is addressed by asking who selected or filtered the data and by reviewing adjustments.
 
+```drawing
+id: FIG-AUD-00866
+# The extract cannot show what it lacks
+text: Two lists. The vendor invoices include one for an addition that is not in the extract. Going from the extract to the invoices tests each record that is there, but never reaches the missing one.
+svg h=350
+<text x="0" y="38" font-weight="600">Extract of additions</text><path d="M0 58H560" stroke="var(--text)" stroke-width="3" /><text x="1120" y="38">Vendor invoices</text><path d="M1120 58H1680" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="560" height="40" fill="var(--line)" /><rect x="1120" y="78" width="560" height="40" fill="var(--line)" /><path d="M574 98H1106M1092 86L1106 98L1092 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="560" height="40" fill="var(--line)" /><rect x="1120" y="134" width="560" height="40" fill="var(--line)" /><path d="M574 154H1106M1092 142L1106 154L1092 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="560" height="40" fill="var(--line)" /><rect x="1120" y="190" width="560" height="40" fill="var(--line)" /><path d="M574 210H1106M1092 198L1106 210L1092 222" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="2" y="248" width="556" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="1120" y="246" width="560" height="40" fill="var(--green)" /><rect x="0" y="302" width="560" height="40" fill="var(--line)" /><rect x="1120" y="302" width="560" height="40" fill="var(--line)" /><path d="M574 322H1106M1092 310L1106 322L1092 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Each arrow tests accuracy and authenticity. Nothing leads to the missing one.
+[phone]
+svg h=350
+<text x="0" y="38" font-weight="600">Extract of additions</text><path d="M0 58H290" stroke="var(--text)" stroke-width="3" /><text x="470" y="38">Vendor invoices</text><path d="M470 58H760" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="290" height="40" fill="var(--line)" /><rect x="470" y="78" width="290" height="40" fill="var(--line)" /><path d="M304 98H456M442 86L456 98L442 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="290" height="40" fill="var(--line)" /><rect x="470" y="134" width="290" height="40" fill="var(--line)" /><path d="M304 154H456M442 142L456 154L442 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="290" height="40" fill="var(--line)" /><rect x="470" y="190" width="290" height="40" fill="var(--line)" /><path d="M304 210H456M442 198L456 210L442 222" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="2" y="248" width="286" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="470" y="246" width="290" height="40" fill="var(--green)" /><rect x="0" y="302" width="290" height="40" fill="var(--line)" /><rect x="470" y="302" width="290" height="40" fill="var(--line)" /><path d="M304 322H456M442 310L456 322L442 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Each arrow tests accuracy and authenticity. Nothing leads to the missing one.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00484">
@@ -689,6 +911,16 @@ For journal entry testing, Kodiak Partners' IT staff extract every entry with a 
   > Nothing suggests the filter was chosen to shape the results. A routine date filter simply misses entries posted after year-end, which makes the population incomplete.
 
 When data come from a query, the auditor validates the criteria, including boundary conditions such as date ranges. Filtering on posting date leaves out entries posted after year-end with a year-end effective date, here the year-end adjusting entries. Those period-end entries, made outside routine processing, are among the most important for journal entry testing, so the extract is incomplete for its purpose. The auditor has the extract rerun on effective date and reconciles the entries to the change in the trial balance for the year.
+
+```drawing
+id: FIG-AUD-00867
+# The filter stops just before the adjusting entries
+text: A timeline. Mid-January: Adjusting entries posted. A period: What the filter keeps.
+timeline 0..14 pad=60
+- year gray 0..12 Year 2
+- 12.5 w=420 Mid-January ;; __=yellow Adjusting entries posted__
+- span green 0..12 What the filter keeps
+```
 
 </MultipleChoice>
 
@@ -707,6 +939,18 @@ In the first quarter, the auditor tested the vendor's machine learning tool that
 
 The reliability of system output depends on the IT general controls over the system, and for technology tools that includes change management over models and their settings. Program change controls keep processing logic from changing without testing; here the model changed in August without testing or approval, so the first-quarter tests no longer show how the tool produced the year-end estimate. The auditor tests the new version's output, for example by recalculating it or comparing it with known outcomes, or obtains evidence another way, such as its own expectation of the reserve. The deficiency is also evaluated for communication.
 
+```drawing
+id: FIG-AUD-00868
+# The tests stop where the new version starts
+text: A timeline. First quarter: Tested. August: New version. Year-end: Estimate. A period: Old version. A period: Test this one.
+timeline 0..12 pad=60
+- 2 w=300 First quarter ;; Tested
+- 7.5 w=300 August ;; New version
+- 12 w=300 Year-end ;; Estimate
+- span gray 0..7.5 Old version
+- span green 7.5..12 Test this one
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00486">
@@ -724,6 +968,15 @@ Bear Co.'s staff may override lease terms that a generative AI tool extracts fro
 
 Susceptibility to management bias is the degree to which management could influence the data. For an AI-generated schedule, management writes the prompts, chooses the settings, and decides which outputs to override. Overrides that nearly all push the lease liability down, approved by one manager, are the kind of pattern the auditor looks for. The auditor agrees the overridden terms to the signed contracts and asks why the tool's readings were changed. Completeness and authenticity concern whether all contracts were processed and whether the schedule was altered after the tool produced it.
 
+```drawing
+id: FIG-AUD-00869
+# Of 30 changes, 27 push the same way
+text: A bar. 30 overrides: 27 (shorter lease, smaller liability) and 3 (other).
+stack max=30 30 overrides
+- green 27 27 ;; __Shorter lease, smaller liability__
+- gray 3 3 ;; Other
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00487">
@@ -740,5 +993,16 @@ The auditor plans an analytic that compares every one of Grizzly Inc.'s purchase
   > A representation adds management's word, not evidence. The auditor tests the extracts itself.
 
 Validating data is a prerequisite to any audit data analytic: unreliable data can create false exceptions or hide real misstatements. Before matching invoices, purchase orders, and receiving reports, the auditor reconciles each extract to its source system's totals and record counts and validates the query criteria used to produce it. Vouching matched items tests results after the fact, and neither an inquiry nor a representation validates the data.
+
+```drawing
+id: FIG-AUD-00870
+# The match is only as good as its three extracts
+text: Match all purchases: Once each extract is reconciled: Invoices; Purchase orders; Receiving reports.
+tree
+- Match all purchases ;; __Once each extract is reconciled__
+  - Invoices
+  - Purchase orders
+  - Receiving reports
+```
 
 </MultipleChoice>

@@ -27,6 +27,18 @@ Polar Inc.'s analyst has exported five years of monthly sales, removed duplicate
 
 The data a budget rests on passes through five steps. Collecting gathers it, here the export of five years of sales. Cleaning removes duplicates and errors, scrubbing tests each record against business rules, and structuring puts the records in one consistent format. Enriching then appends outside data, here housing starts and the CPI, so the forecast can relate sales to their external drivers and later produce inflation-adjusted projections.
 
+```drawing
+id: FIG-BAR-00803
+# Only the last step brings in data from outside
+text: A timeline. Collect: Export five years of sales. Clean: Remove duplicates. Scrub: Check the business rules. Structure: Put all in one format. Enrich: Add housing starts and the CPI.
+timeline 0..4
+- 0 w=300 Collect ;; Export five years of sales
+- 1 w=300 Clean ;; Remove duplicates
+- 2 w=300 Scrub ;; Check the business rules
+- 3 w=300 Structure ;; Put all in one format
+- 4 w=300 __Enrich__ ;; Add housing starts and the CPI
+```
+
 </MultipleChoice>
 
 ## Budgeting Overview {/* #budgeting-overview */}
@@ -47,6 +59,15 @@ The production department of Panda Industries has planned from its own demand es
   > Planning makes management put numbers on its goals. Panda's departments already made their own estimates; the problem was that the estimates did not fit together.
 
 A budget does four jobs: planning, coordination, control, and performance evaluation. Coordination is the one at work when one department's plan feeds the next: the sales budget sets the production budget, which sets the direct materials budget and the purchases that go with it. Panda's shortages and overstocks came from departments planning in isolation, from different starting points. Building production and purchasing from one sales budget fixes that. Control and performance evaluation come later, when actual results are compared with the budget.
+
+```drawing
+id: FIG-BAR-00804
+# Each plan now starts from the one before it
+text: A table. Production, Was built from: Its own guess at demand; Is now built from: The sales budget. Purchases, Was built from: The prior year's usage; Is now built from: The production plan.
+table Plan | Was built from | Is now built from
+- Production | Its own guess at demand | The sales budget
+- Purchases | The prior year's usage | The production plan
+```
 
 </MultipleChoice>
 
@@ -69,6 +90,16 @@ Cub Co. budgets sales of 15,000 units at \$60 each for the second quarter of Yea
 
 The selling and administrative budget is built from the sales budget, not the production budget, because commissions and shipping vary with the units sold. Variable expenses are 15,000 × \$60 × 5% = \$45,000 of commissions and 15,000 × \$2 = \$30,000 of shipping, a total of \$75,000. Adding the \$40,000 of fixed expenses gives \$115,000. The budget keeps the variable and fixed parts apart so a flexible budget can be prepared later. When these expenses move into the cash budget, the \$8,000 of depreciation drops out, leaving \$107,000 of cash payments.
 
+```drawing
+id: FIG-BAR-00805
+# Commissions and shipping follow the 15,000 units sold
+text: A bar. Selling and administrative expense: $115,000: $45,000 (commissions), $30,000 (shipping) and $40,000 (fixed).
+stack max=115000 Selling and administrative expense: $115,000
+- green 45000 $45,000 ;; Commissions
+- green 30000 $30,000 ;; Shipping
+- gray 40000 $40,000 ;; Fixed
+```
+
 </MultipleChoice>
 
 ## Worked Example: Bear Co. Cash Budget {/* #worked-example-bear-co-cash-budget */}
@@ -89,6 +120,18 @@ Kodiak Partners buys merchandise each month equal to 50% of the next month's bud
   > This is June's purchases, as if they were paid in full in June. Part of June's purchases is paid in July, and part of May's is paid in June.
 
 Find each month's purchases first. May's purchases are 50% of June's sales, 50% × \$260,000 = \$130,000, and June's purchases are 50% of July's sales, 50% × \$300,000 = \$150,000. June's payments are 30% of June's purchases plus 70% of May's: \$45,000 + \$91,000 = \$136,000. The collection pattern drives cash receipts, not payments, so it plays no part here.
+
+```drawing
+id: FIG-BAR-00806
+# June pays for parts of two months' purchases
+text: Bars to compare. Bought in May, for June's sales: $130,000: $39,000 (paid in May) and $91,000 (paid in June). Bought in June, for July's sales: $150,000: $45,000 (paid in June) and $105,000 (paid in July).
+stack max=150000 Bought in May, for June's sales: $130,000
+- gray 39000 $39,000 ;; Paid in May
+- green 91000 $91,000 ;; Paid in June
+stack max=150000 Bought in June, for July's sales: $150,000
+- green 45000 $45,000 ;; Paid in June
+- gray 105000 $105,000 ;; Paid in July
+```
 
 </MultipleChoice>
 
@@ -111,6 +154,16 @@ Bear Co. owes \$60,000 on its bank line of credit. Its November cash budget show
 
 Cash before financing is beginning cash plus collections less every cash payment: \$24,000 + \$310,000 - \$268,000 = \$66,000. Bear must keep \$20,000, so \$46,000 is available to repay the loan. A borrowing rounds up to the bank's increment so that the minimum is restored; a repayment rounds down so that the minimum is kept. Bear repays \$45,000, ends November with \$21,000, and still owes \$15,000. Depreciation is not a cash payment, and November's interest is already in the disbursements.
 
+```drawing
+id: FIG-BAR-00807
+# A repayment rounds down, so that the minimum stays
+text: A bar. Cash before financing: $66,000: $20,000 (the minimum), $45,000 (repaid) and $1,000 (not enough for $5,000 more).
+stack max=66000 Cash before financing: $66,000
+- gray 20000 $20,000 ;; The minimum
+- green 45000 $45,000 ;; Repaid
+- dark 1000 $1,000 ;; Not enough for $5,000 more
+```
+
 </MultipleChoice>
 
 ## Budget Approaches {/* #budget-approaches */}
@@ -131,6 +184,16 @@ Panda Industries' static budget for May, based on selling 10,000 units, shows sa
   > This restates sales for 12,000 units but leaves variable costs at the static budget's \$300,000. Variable costs rise with volume, to \$360,000.
 
 The static budget implies a price of \$500,000 ÷ 10,000 = \$50 and a variable cost of \$300,000 ÷ 10,000 = \$30 a unit, so each unit contributes \$20. At the 12,000 units actually sold, contribution margin is 12,000 × \$20 = \$240,000, and operating income after the \$120,000 of fixed costs is \$120,000. Panda's actual \$105,000 is \$25,000 above the static budget but \$15,000 below the flexible budget: the comparison with the static budget mixes the effect of selling more units with the effect of performance, and hides the shortfall.
+
+```drawing
+id: FIG-BAR-00808
+# May beat the plan and still fell short
+text: Columns. Static budget, 10,000 units: $80,000. Flexible budget, 12,000 units: $120,000. Actual, 12,000 units: $105,000.
+columns h=380 $
+- gray Static budget, // 10,000 units | 80000
+- green Flexible budget, // 12,000 units | 120000
+- dark Actual, // 12,000 units | 105000
+```
 
 </MultipleChoice>
 
@@ -153,6 +216,17 @@ Kodiak Partners forecasts monthly sales with a three-month moving average. Its a
 
 A three-month moving average forecasts the next period as the average of the three most recent actual results, each weighted equally. The forecast for June is (\$210,000 + \$235,000 + \$275,000) ÷ 3 = \$720,000 ÷ 3 = \$240,000. Because every month in the average counts equally, the forecast lags behind a strong trend: Kodiak's sales have risen every month and reached \$275,000 in May, well above the \$240,000 forecast. Exponential smoothing with a high smoothing constant would respond faster.
 
+```drawing
+id: FIG-BAR-00809
+# The average trails behind sales that keep rising
+text: Columns. March: $210,000. April: $235,000. May: $275,000. June's forecast: $240,000.
+columns h=380 $
+- gray March | 210000
+- gray April | 235000
+- gray May | 275000
+- green June's // forecast | 240000
+```
+
 </MultipleChoice>
 
 ## Seasonal Indexes {/* #seasonal-indexes */}
@@ -173,6 +247,18 @@ Polar Inc.'s sales were \$5,000,000 in Year 1, and its trend analysis supports g
   > This divides the average quarter by the index, which deseasonalizes. To forecast a season's sales, multiply the average quarter by the index.
 
 Quarterly indexes average 1.00, so the four add up to 4.00, and the fourth quarter's index is 4.00 - (0.90 + 1.20 + 1.30) = 0.60. Year 2 sales are \$5,000,000 × 1.20 = \$6,000,000, an average of \$1,500,000 a quarter. The fourth quarter typically runs 40% below an average quarter, so its forecast is \$1,500,000 × 0.60 = \$900,000. The four quarters' forecasts (\$1,350,000, \$1,800,000, \$1,950,000, and \$900,000) add back to \$6,000,000.
+
+```drawing
+id: FIG-BAR-00810
+# The four indexes have to add up to 4.00
+text: A bar. Seasonal indexes: 0.90 (first), 1.20 (second), 1.30 (third) and 0.60 (fourth). An average quarter is $1,500,000, so the fourth is $900,000.
+stack max=4 Seasonal indexes
+- gray 0.9 0.90 ;; First
+- gray 1.2 1.20 ;; Second
+- gray 1.3 1.30 ;; Third
+- green 0.6 0.60 ;; Fourth
+small An average quarter is $1,500,000, so the fourth is $900,000.
+```
 
 </MultipleChoice>
 
@@ -195,6 +281,22 @@ Cub Co. used 200 direct labor hours to make the first unit of a new drone and 32
 
 Under the cumulative average-time model, the average time per unit for all units made so far falls to a fixed percentage each time cumulative output doubles. The first doubling gives the rate: the average for 2 units is 320 ÷ 2 = 160 hours, 80% of the first unit's 200. At 4 units, the average is 160 × 0.80 = 128 hours, so the first 4 units take 4 × 128 = 512 hours in total, and units 3 and 4 take 512 - 320 = 192 of them.
 
+```drawing
+id: FIG-BAR-00811
+# The first doubling gives the rate for the second
+text: A table. 1, Average hours: 200; Total hours: 200. 2, Average hours: 160, or 80% of 200; Total hours: 320. 4, Average hours: 128, or 80% of 160; Total hours: 512.
+table Units made | Average hours | Total hours
+- 1 | 200 | 200
+- 2 | 160, or 80% of 200 | 320
+- 4 | 128, or 80% of 160 | __512__
+[phone]
+table Units | Average | Total
+- 1 | 200 | 200
+- 2 | 160 | 320
+- 4 | 128 | __512__
+small Each average is 80% of the one before it.
+```
+
 </MultipleChoice>
 
 ## Projection Techniques: Pro Forma Financial Statements {/* #projection-techniques-pro-forma-financial-statements */}
@@ -215,6 +317,28 @@ Polar Inc.'s pro forma income statement for Year 2 shows net income of \$500,000
   > This reverses the signs of the working capital changes. An increase in an asset such as receivables uses cash; an increase in payables provides it.
 
 The last step of a pro forma build derives the cash flows from the projected income statement and the changes in the projected balance sheet. Operating cash flow is \$500,000 + \$120,000 - \$80,000 - \$50,000 + \$30,000 = \$520,000. The \$200,000 of capital spending is an investing outflow and the \$100,000 of dividends a financing outflow, so neither enters operating activities.
+
+```drawing
+id: FIG-BAR-00812
+# From net income to the cash that operations bring in
+text: A running total: Net income, $500,000; depreciation, plus $120,000; receivables rise, minus $80,000; inventory rises, minus $50,000; payables rise, plus $30,000; operating cash, $520,000.
+bridge h=360 min=400000 $
+- (start) Net income | 500000
+- Depreciation | +120000
+- Receivables // rise | -80000
+- Inventory // rises | -50000
+- Payables // rise | +30000
+- (total) Operating // cash | 520000
+small The columns start at $400,000.
+[phone]
+table | Amount
+- Net income | $500,000
+- Depreciation | 120,000
+- Receivables rise | (80,000)
+- Inventory rises | (50,000)
+- Payables rise | 30,000
+- (total) Operating cash | $520,000
+```
 
 </MultipleChoice>
 
@@ -237,6 +361,25 @@ Kodiak Partners projects Year 2 sales of \$6,000,000, all on credit, and a gross
 
 Each working capital balance is projected from the flow that drives it, and accounts payable are driven by purchases. Cost of goods sold is 60% of sales, \$3,600,000. Purchases equal cost of goods sold plus ending inventory less beginning inventory: \$3,600,000 + \$700,000 - \$500,000 = \$3,800,000. A payables turnover of 8 means purchases are eight times the payables balance, so projected payables are \$3,800,000 ÷ 8 = \$475,000. The receivables turnover is used for receivables instead: \$6,000,000 ÷ 10 = \$600,000.
 
+```drawing
+id: FIG-BAR-00813
+# Payables follow what Kodiak buys, not what it sells
+text: A running total: Cost of goods sold, $3,600,000; ending inventory, plus $700,000; beginning inventory, minus $500,000; purchases, $3,800,000. An eighth of purchases is $475,000.
+bridge h=360 min=3000000 $
+- (start) Cost of // goods sold | 3600000
+- Ending // inventory | +700000
+- Beginning // inventory | -500000
+- (total) Purchases | 3800000
+small The columns start at $3,000,000. An eighth of purchases is $475,000.
+[phone]
+table | Amount
+- Cost of goods sold | $3,600,000
+- Ending inventory | 700,000
+- Beginning inventory | (500,000)
+- (total) Purchases | $3,800,000
+small An eighth of purchases is $475,000.
+```
+
 </MultipleChoice>
 
 ## Analyzing Forecasts and Projections {/* #analyzing-forecasts-and-projections */}
@@ -257,6 +400,25 @@ Polar Inc.'s analyst is reviewing the assumptions behind its Year 2 pro forma st
   > A 3% rise in wage rates matches the expected 3% rise in the CPI, so the assumption is consistent with expected inflation.
 
 Each assumption is tested against the index that answers its question. Revenue growth is compared with industry growth, which here shows Polar holding its market share. Interest is compared with the expected borrowing rate, and 4% + 2% = 6% matches. Wage and cost increases are compared with the CPI: wages rising 3% match the 3% inflation forecast, but purchased services rising 9% with no change in volume is three times expected inflation. A projection that departs sharply from the indices needs an explanation, so the analyst should ask for support for that assumption or revise it.
+
+```drawing
+id: FIG-BAR-00814
+# Only one assumption breaks away from its index
+text: Columns. Revenue: 5% (What economists expect), 5% (Polar's assumption). Loan rate: 6% (What economists expect), 6% (Polar's assumption). Wage rates: 3% (What economists expect), 3% (Polar's assumption). Purchased services: 3% (What economists expect), 9% (Polar's assumption).
+columns h=380
+- (legend) gray What economists expect
+- (legend) green Polar's assumption
+- Revenue | 5% | 5%
+- Loan rate | 6% | 6%
+- Wage rates | 3% | 3%
+- Purchased // services | 3% | 9%
+[phone]
+table Growth or rate | Expected | Polar's
+- Revenue | 5% | 5%
+- Loan rate | 6% | 6%
+- Wage rates | 3% | 3%
+- Purchased services | 3% | __9%__
+```
 
 </MultipleChoice>
 
@@ -287,5 +449,18 @@ Which method was more accurate, and how were that method's forecasts biased, if 
   > Method Y's misses average \$10,000, against \$25,000 for Method X, and actual sales exceeded its forecast by \$10,000 in every quarter.
 
 The errors, actual minus forecast, are -\$20,000, +\$30,000, -\$30,000, and +\$20,000 for Method X, and +\$10,000 in every quarter for Method Y. Mean absolute deviation measures accuracy: \$100,000 ÷ 4 = \$25,000 for Method X and \$40,000 ÷ 4 = \$10,000 for Method Y, so Method Y was more accurate. Bias is the average error with its sign: zero for Method X, whose misses cancel, and +\$10,000 for Method Y, whose forecasts fell short of actual sales every quarter. Method Y is the better method, but its forecasts should be adjusted upward.
+
+```drawing
+id: FIG-BAR-00815
+# Method Y misses by less, but always the same way
+text: A table. First quarter, Method X: -$20,000; Method Y: $10,000. Second quarter, Method X: 30,000; Method Y: 10,000. Third quarter, Method X: -30,000; Method Y: 10,000. Fourth quarter, Method X: 20,000; Method Y: 10,000. Average size, Method X: $25,000; Method Y: $10,000. Average with signs, Method X: $0; Method Y: $10,000.
+table Actual less forecast | Method X | Method Y
+- First quarter | -$20,000 | $10,000
+- Second quarter | 30,000 | 10,000
+- Third quarter | -30,000 | 10,000
+- Fourth quarter | 20,000 | 10,000
+- (total) Average size | $25,000 | __$10,000__
+- Average with signs | $0 | __$10,000__
+```
 
 </MultipleChoice>

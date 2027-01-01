@@ -42,6 +42,18 @@ An analyst at Panda Industries tests sales orders exported from the ERP system a
 
 Exporting the orders from the ERP system is collecting. Checking each line against the company's rules (a quantity cannot be negative, and an order cannot ship before it is placed) and resolving the exceptions with the people who know the facts is scrubbing. If the analyst skipped this step, the bad lines would flow into the sales forecast and every budget built on it, and later into the variance analysis: garbage in, garbage out.
 
+```drawing
+id: FIG-BAR-00671
+# Scrubbing stops a bad line before it spreads
+text: A timeline. Export: Orders leave the ERP system. Scrub: Test each line against the rules. Forecast: Sales for next year. Budgets: Built on the forecast. Variances: Measured from the budgets.
+timeline 0..4
+- 0 w=300 Export ;; Orders leave the ERP system
+- 1 w=300 __Scrub__ ;; Test each line against the rules
+- 2 w=300 Forecast ;; Sales for next year
+- 3 w=300 Budgets ;; Built on the forecast
+- 4 w=300 Variances ;; Measured from the budgets
+```
+
 </MultipleChoice>
 
 ---
@@ -74,6 +86,17 @@ Bear Co. is preparing its budgets for Year 2. Which of the following belongs to 
   > Selling and administrative costs are operating expenses, so their budget is part of the operating budget.
 
 Budgets fall into three types. The operating budget plans revenue, production, and operating expenses: the sales, production, materials, labor, overhead, and selling and administrative budgets. The financial budget shows what those plans mean for cash and financial position: the cash budget, the budgeted balance sheet, and the budgeted statement of cash flows. The capital budget plans long-term investments in plant, equipment, and other capital assets.
+
+```drawing
+id: FIG-BAR-00672
+# The cash budget sits with the financial plans
+text: Bear's budgets for Year 2: Operating: Sales, production, and expenses; Financial: Cash, the balance sheet, and cash flows; Capital: Plant and equipment.
+tree
+- Bear's budgets for Year 2
+  - Operating ;; Sales, production, and expenses
+  - __Financial__ ;; Cash, the balance sheet, and cash flows
+  - Capital ;; Plant and equipment
+```
 
 </MultipleChoice>
 
@@ -135,6 +158,25 @@ Cub Co. budgets sales of 20,000 units for the first quarter of Year 2. It expect
   > This adds the \$6 overhead rate to the \$24 wage rate. Variable overhead applied on labor hours belongs in the manufacturing overhead budget, not the direct labor budget.
 
 The production budget comes first: 20,000 units to sell + 4,500 desired ending units - 3,000 on hand = 21,500 units to make. Those take 21,500 × 0.5 = 10,750 direct labor hours, so budgeted labor cost is 10,750 × \$24 = \$258,000. The \$6 overhead rate is used in the manufacturing overhead budget, which would show 10,750 × \$6 = \$64,500 of variable overhead for the same hours.
+
+```drawing
+id: FIG-BAR-00673
+# Labor follows the units made, not the units sold
+text: A running total: To sell, 20,000; wanted at the end, plus 4,500; on hand at the start, minus 3,000; to make, 21,500. At 0.5 hour each and $24 an hour, labor costs $258,000.
+bridge h=360
+- (start) To sell | 20000
+- Wanted at // the end | +4500
+- On hand at // the start | -3000
+- (total) To make | 21500
+small At 0.5 hour each and $24 an hour, labor costs $258,000.
+[phone]
+table Finished goods | Units
+- To sell | 20,000
+- Wanted at the end | 4,500
+- On hand at the start | (3,000)
+- (total) To make | 21,500
+small At 0.5 hour each and $24 an hour, labor costs $258,000.
+```
 
 </MultipleChoice>
 
@@ -202,6 +244,18 @@ Panda Industries budgets sales of 12,000 units at \$45 each for the third quarte
 
 The production budget comes first: 12,000 units to sell + 3,000 desired ending finished units - 2,000 on hand = 13,000 units to make. Those need 13,000 × 4 = 52,000 pounds of material. Purchases are production needs + desired ending material - beginning material = 52,000 + 10,000 - 9,000 = 53,000 pounds, which cost 53,000 × \$2.50 = \$132,500. The \$45 selling price belongs in the sales budget and plays no part in purchases.
 
+```drawing
+id: FIG-BAR-00674
+# The same three steps, first for units and then for pounds
+text: A table. Needed, Finished units: 12,000; Pounds of material: 52,000. Wanted at the end, Finished units: 3,000; Pounds of material: 10,000. On hand at the start, Finished units: (2,000); Pounds of material: (9,000). To make or to buy, Finished units: 13,000; Pounds of material: 53,000. Each of the 13,000 units takes 4 pounds, and a pound costs $2.50.
+table | Finished units | Pounds of material
+- Needed | 12,000 | 52,000
+- Wanted at the end | 3,000 | 10,000
+- On hand at the start | (2,000) | (9,000)
+- (total) To make or to buy | 13,000 | 53,000
+small Each of the 13,000 units takes 4 pounds, and a pound costs $2.50.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00187">
@@ -218,6 +272,16 @@ Kodiak Partners sells only on credit. It collects 50% of each month's sales in t
   > This collects 20% of March sales in May, including the 2% that is never collected. Uncollectible sales never appear as receipts in a cash budget.
 
 May's collections come from three months of sales: 50% × \$400,000 = \$200,000 from May, 30% × \$360,000 = \$108,000 from April, and 18% × \$300,000 = \$54,000 from March, for a total of \$362,000. June sales have not happened yet and contribute nothing to May. The 2% of each month's sales that is never collected is a bad debt expense in the budgeted income statement but never a cash receipt.
+
+```drawing
+id: FIG-BAR-00675
+# Three months of sales pay in May
+text: A bar. May's collections: $362,000: $200,000 (50% of May's sales), $108,000 (30% of April's) and $54,000 (18% of March's).
+stack max=362000 May's collections: $362,000
+- green 200000 $200,000 ;; 50% of May's sales
+- gray 108000 $108,000 ;; 30% of April's
+- dark 54000 $54,000 ;; 18% of March's
+```
 
 </MultipleChoice>
 
@@ -256,6 +320,18 @@ Panda Industries will begin September with \$35,000 of cash. It expects collecti
 
 Cash before financing is beginning cash plus collections less every cash payment: \$35,000 + \$410,000 - \$440,000 - \$40,000 = -\$35,000. To end the month with at least \$30,000, Panda needs \$65,000, and because it borrows in multiples of \$10,000, it borrows \$70,000 and ends September with \$35,000. Depreciation is not a cash payment, so the \$18,000 plays no part.
 
+```drawing
+id: FIG-BAR-00676
+# The loan has to climb past zero and up to the minimum
+text: A timeline. -$35,000: Before financing. $0. $30,000: The minimum. $35,000: After borrowing $70,000. A period: $65,000 needed.
+timeline -40..40
+- -35 w=340 -$35,000 ;; Before financing
+- 0 w=200 $0
+- 30 ^ w=340 $30,000 ;; The minimum
+- 35 w=340 $35,000 ;; After borrowing $70,000
+- span green -35..30 $65,000 needed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00189">
@@ -272,6 +348,17 @@ Polar Inc. borrowed \$60,000 from its bank on March 1 at an annual interest rate
   > This repays the principal but leaves out the interest. The interest that accrued over the life of the loan is paid in cash in June.
 
 The financing section shows the repayment and the interest in the month they are paid. The loan was outstanding for four months (March, April, May, and June), so the interest is \$60,000 × 12% × 4/12 = \$2,400. Ending cash is \$140,000 - \$60,000 - \$2,400 = \$77,600, comfortably above the \$25,000 minimum, so Polar can repay in full.
+
+```drawing
+id: FIG-BAR-00677
+# Four months of interest fall due on one day
+text: A timeline. March 1: Borrows $60,000. June 30: Pays $60,000 and $2,400 of interest. A period: 4 months at $600. June's $140,000, less $62,400, leaves $77,600.
+timeline 0..4
+- 0 w=420 March 1 ;; Borrows $60,000
+- 4 w=420 June 30 ;; Pays $60,000 and $2,400 of interest
+- span green 0..4 4 months at $600
+small June's $140,000, less $62,400, leaves $77,600.
+```
 
 </MultipleChoice>
 
@@ -324,6 +411,19 @@ Cub actually made 10,000 units in March. What total manufacturing cost should Cu
 
 A flexible budget keeps the budgeted cost behavior and applies it to the actual volume. Variable costs per unit are \$12 for materials (\$96,000 ÷ 8,000) and \$8 for labor (\$64,000 ÷ 8,000), so 10,000 units call for \$120,000 and \$80,000. Utilities are \$6,000 + (\$2 × 10,000) = \$26,000. Supervision and depreciation stay at \$40,000 and \$30,000. The total is \$296,000, the benchmark against which March's actual costs should be judged.
 
+```drawing
+id: FIG-BAR-00678
+# More units raise only the variable costs
+text: Bars to compare. Static budget, 8,000 units: $176,000 (variable) and $76,000 (fixed). Flexible budget, 10,000 units: $220,000 (variable) and $76,000 (fixed). Utilities are split: $6,000 is fixed, and $2 a unit is variable.
+stack max=296000 Static budget, 8,000 units
+- gray 176000 $176,000 ;; Variable
+- dark 76000 $76,000 ;; Fixed
+stack max=296000 Flexible budget, 10,000 units
+- green 220000 $220,000 ;; Variable
+- dark 76000 $76,000 ;; Fixed
+small Utilities are split: $6,000 is fixed, and $2 a unit is variable.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00191">
@@ -340,6 +440,16 @@ Bear Co.'s chief financial officer believes that managers have built slack into 
   > Zero-based budgeting requires every expense to be justified from zero each period, which removes budgetary slack at the cost of more time and effort.
 
 Incremental budgeting is quick, but because it starts from last year's numbers, it carries forward whatever slack and inefficiency they contain. Zero-based budgeting starts each expense at zero and makes managers justify it, which removes the slack but takes much longer to prepare. Rolling and activity-based budgets answer other problems: keeping a full planning horizon in view, and budgeting overhead from its cost drivers.
+
+```drawing
+id: FIG-BAR-00679
+# Where each budget starts decides what happens to slack
+text: A table. Starts from, Incremental: Last year's amounts; Zero-based: Zero. Managers justify, Incremental: The increase; Zero-based: Every expense. Old slack, Incremental: Carried forward; Zero-based: Taken out.
+table | Incremental | Zero-based
+- Starts from | Last year's amounts | Zero
+- Managers justify | The increase | Every expense
+- Old slack | Carried forward | __Taken out__
+```
 
 </MultipleChoice>
 
@@ -398,6 +508,15 @@ Kodiak Partners regressed its monthly shipping cost on the number of orders ship
 
 The cost formula is Shipping Cost = \$6,000 + \$4.20 × Orders, so a month with 4,000 orders should cost about \$6,000 + \$16,800 = \$22,800. The $R^2$ of 0.64 means orders explain 64% of the month-to-month variation in shipping cost, and the correlation coefficient is its square root, 0.80. Two cautions limit what the output supports: the formula should not be stretched beyond the 2,000 to 5,000 orders it was fitted on, and a strong fit shows that two things move together, not that one causes the other.
 
+```drawing
+id: FIG-BAR-00680
+# What the 0.64 says about shipping cost
+text: A bar. Month-to-month variation in shipping cost: 64% (explained by orders shipped) and 36% (everything else).
+stack max=100 Month-to-month variation in shipping cost
+- green 64 64% ;; Explained by orders shipped
+- gray 36 36% ;; Everything else
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00193">
@@ -414,6 +533,18 @@ Kodiak Partners forecasts monthly sales with exponential smoothing, using a smoo
   > This uses March's actual sales as the forecast, which is exponential smoothing with a constant of 1. With a constant of 0.4, only 40% of the latest result enters the forecast.
 
 The next forecast is $\alpha$ times the latest actual plus $(1 - \alpha)$ times the latest forecast: 0.4 × \$280,000 + 0.6 × \$250,000 = \$262,000. Put another way, the forecast moves 40% of the way from the \$250,000 forecast toward the \$280,000 actual: \$250,000 + 0.4 × \$30,000. January and February sales are not needed, because the March forecast already reflects them. A constant closer to 1 would react faster to the jump in March.
+
+```drawing
+id: FIG-BAR-00681
+# The forecast moves 40% of the way to the actual
+text: A timeline. $250,000: March's forecast. $262,000: April's forecast. $280,000: March's actual sales. A period: 40%. A period: 60%.
+timeline 250..280 pad=40
+- 250 w=360 $250,000 ;; March's forecast
+- 262 ^ w=360 __$262,000__ ;; April's forecast
+- 280 w=360 $280,000 ;; March's actual sales
+- span green 250..262 40%
+- span gray 262..280 60%
+```
 
 </MultipleChoice>
 
@@ -461,6 +592,25 @@ What amount should Bear forecast for sales in the third quarter of Year 2?
 
 Start with the annual forecast: \$4,000,000 × 1.20 = \$4,800,000. An average quarter is \$4,800,000 ÷ 4 = \$1,200,000. The third-quarter index of 1.25 means that quarter typically runs 25% above average, so the forecast is \$1,200,000 × 1.25 = \$1,500,000. The four quarters' forecasts (\$900,000, \$1,020,000, \$1,500,000, and \$1,380,000) add back to \$4,800,000 because the indexes sum to 4.00.
 
+```drawing
+id: FIG-BAR-00682
+# The index lifts the third quarter above the average
+text: Columns. First: $900,000. Second: $1,020,000. Third: $1,500,000. Fourth: $1,380,000. An average quarter of the $4,800,000 year is $1,200,000.
+columns h=380 $
+- gray First | 900000
+- gray Second | 1020000
+- green Third | 1500000
+- gray Fourth | 1380000
+small An average quarter of the $4,800,000 year is $1,200,000.
+[phone]
+table Quarter | Index | Forecast
+- First | 0.75 | $900,000
+- Second | 0.85 | 1,020,000
+- Third | 1.25 | __1,500,000__
+- Fourth | 1.15 | 1,380,000
+- (total) Year 2 | 4.00 | $4,800,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00195">
@@ -477,6 +627,16 @@ Kodiak Partners budgeted annual sales of \$7,000,000 for Year 2. Its seasonal in
   > This multiplies by the index instead of dividing. Multiplying adds a seasonal effect; dividing removes it.
 
 To deseasonalize, divide actual results by the seasonal index: \$2,000,000 ÷ 1.25 = \$1,600,000, the sales of an average quarter at the current pace. Four such quarters make \$6,400,000 a year, about 8.6% below the \$7,000,000 budget. The fourth quarter's \$2,000,000 looks strong only because it is normally Kodiak's busiest quarter.
+
+```drawing
+id: FIG-BAR-00683
+# A busy quarter makes the year look better than it is
+text: Columns. Budget: $7,000,000. Four times the quarter: $8,000,000. With the season taken out: $6,400,000.
+columns h=380 $
+- gray Budget | 7000000
+- gray Four times // the quarter | 8000000
+- green With the season // taken out | 6400000
+```
 
 </MultipleChoice>
 
@@ -533,6 +693,17 @@ Panda Industries has made 2 batches of a new pump, and the first batch took 500 
 
 Under the cumulative average-time model, the average time per batch falls to 80% of its previous level each time cumulative output doubles: 500 hours for 1 batch, 400 for 2 (800 in total), and 320 for 4 (1,280 in total). The 2 new batches take 1,280 - 800 = 480 hours, which cost 480 × \$30 = \$14,400. Materials cost \$6,000 a batch whatever the learning rate, so they belong in the materials budget and are not affected by the curve.
 
+```drawing
+id: FIG-BAR-00684
+# Two more batches take less time than the first one did
+text: A bar. 1,280 hours for 4 batches, an average of 320: 500 (batch 1), 300 (batch 2) and 480 (batches 3 and 4). At $30 an hour, the 480 hours cost $14,400.
+stack max=1280 1,280 hours for 4 batches, an average of 320
+- gray 500 500 ;; Batch 1
+- dark 300 300 ;; Batch 2
+- green 480 480 ;; Batches 3 and 4
+small At $30 an hour, the 480 hours cost $14,400.
+```
+
 </MultipleChoice>
 
 ---
@@ -583,6 +754,18 @@ Polar Inc. projects Year 2 sales 20% higher than Year 1 sales of \$5,000,000. Cu
 
 Sales rise by \$1,000,000, to \$6,000,000. Only the assets that must grow with sales count, here current assets, which rise by \$300,000. Spontaneous liabilities supply \$100,000, and retained earnings supply \$144,000 (net income of \$240,000 less dividends of \$96,000). External financing needed is \$300,000 - \$100,000 - \$144,000 = \$56,000. Had the plant been at full capacity, fixed assets would also have had to grow, and the need would have been \$456,000.
 
+```drawing
+id: FIG-BAR-00685
+# Spare capacity keeps the outside money small
+text: Bars to compare. As planned: $300,000 of new current assets: $244,000 (payables and earnings) and $56,000 (external). With a full plant: $400,000 of fixed assets too: $244,000 (payables and earnings) and $456,000 (external).
+stack max=700000 As planned: $300,000 of new current assets
+- gray 244000 $244,000 ;; Payables and earnings
+- green 56000 $56,000 ;; External
+stack max=700000 With a full plant: $400,000 of fixed assets too
+- gray 244000 $244,000 ;; Payables and earnings
+- dark 456000 $456,000 ;; External
+```
+
 </MultipleChoice>
 
 ### Projecting Working Capital with Turnover Ratios {/* #projecting-working-capital-with-turnover-ratios */}
@@ -615,6 +798,21 @@ Kodiak Partners projects Year 2 sales of \$5,475,000, all on credit, and a gross
   > This divides sales by the inventory turnover. Inventory is carried at cost, so its turnover is measured against cost of goods sold, not sales.
 
 Inventory is driven by cost of goods sold. With a 40% gross margin, cost of goods sold is 60% of sales: \$5,475,000 × 60% = \$3,285,000. A turnover of 5 means the year's cost of goods sold is five times the inventory balance, so projected inventory is \$3,285,000 ÷ 5 = \$657,000, or 73 days of cost of goods sold at \$9,000 a day. The 40-day collection period is used to project receivables instead: \$5,475,000 ÷ 365 × 40 = \$600,000.
+
+```drawing
+id: FIG-BAR-00686
+# Five turns a year: inventory is a fifth of the cost
+text: Bars to compare. Sales: $5,475,000: $3,285,000 (cost of goods sold, 60%) and $2,190,000 (gross margin). The cost of goods sold, in five turns: $657,000 (inventory), Turn 2, Turn 3, Turn 4 and Turn 5.
+stack max=5475000 Sales: $5,475,000
+- gray 3285000 $3,285,000 ;; Cost of goods sold, 60%
+- (hatch) 2190000 $2,190,000 ;; Gross margin
+stack max=5475000 The cost of goods sold, in five turns
+- green 657000 $657,000 ;; Inventory
+- gray 657000 Turn 2
+- gray 657000 Turn 3
+- gray 657000 Turn 4
+- gray 657000 Turn 5
+```
 
 </MultipleChoice>
 
@@ -660,6 +858,18 @@ Kodiak Partners projects 12% revenue growth for Year 2: 3% from price increases 
 
 Test each part of the projection against the index that answers its question. The 3% price assumption matches expected inflation of 3%, so it is reasonable. The 9% volume assumption is the problem: an industry growing 4% in dollars, with prices rising about 3%, is selling only about 1% more units, so Kodiak would have to win a large share of its competitors' customers. Without a new product, location, or acquisition to explain that, the analyst should ask for support or revise the volume assumption downward.
 
+```drawing
+id: FIG-BAR-00687
+# The price part fits, and the volume part does not
+text: Bars to compare. Kodiak's projected growth: 12%: 3% (prices) and 9% (more units). The industry's: 4%: 3% (prices) and About 1% (more units).
+stack max=12 Kodiak's projected growth: 12%
+- gray 3 3% ;; Prices
+- green 9 9% ;; __More units__
+stack max=12 The industry's: 4%
+- gray 3 3% ;; Prices
+- green 1 About 1% ;; More units
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00200">
@@ -676,6 +886,17 @@ Polar Inc.'s pro forma balance sheet shows current assets of \$1,200,000, total 
   > This divides total assets by equity, which is the equity multiplier. Debt-to-equity puts total liabilities, not total assets, on top.
 
 Projected equity is \$4,800,000 - \$2,700,000 = \$2,100,000, so the projected debt-to-equity ratio is \$2,700,000 ÷ \$2,100,000 = 1.29, above the covenant's 1.2 limit. The current ratio, \$1,200,000 ÷ \$600,000 = 2.0, meets its 1.5 minimum, so the debt covenant is the problem. The analyst should flag it before the plan is adopted: Polar would need to change how the plan is financed, for example with more equity and less borrowing, or reach an agreement with its lender.
+
+```drawing
+id: FIG-BAR-00688
+# Polar owes $180,000 more than its equity allows
+text: Bars to compare. The most it may owe: 1.2 times equity of $2,100,000: $2,520,000. Projected liabilities: 1.29 times equity: $2,520,000 and $180,000 (over).
+stack max=2700000 The most it may owe: 1.2 times equity of $2,100,000
+- gray 2520000 $2,520,000
+stack max=2700000 Projected liabilities: 1.29 times equity
+- gray 2520000 $2,520,000
+- green 180000 $180,000 ;; Over
+```
 
 </MultipleChoice>
 
@@ -714,6 +935,25 @@ What were the mean absolute deviation of Panda's forecasts and the direction of 
   > This is the total of the absolute errors for the four quarters. The mean absolute deviation divides that total by the number of periods.
 
 The errors, actual minus forecast, are -\$20,000, -\$30,000, +\$10,000, and -\$20,000. Without their signs they total \$80,000, so MAD is \$80,000 ÷ 4 = \$20,000. With their signs they total -\$60,000, an average of -\$15,000: the forecasts exceeded actual sales by \$15,000 a quarter on average. Panda's forecasts are biased upward, and the analyst should look for the optimistic assumption behind them.
+
+```drawing
+id: FIG-BAR-00689
+# Drop the signs for accuracy, and keep them for bias
+text: A table. First, Actual less forecast: -$20,000; Without the sign: $20,000. Second, Actual less forecast: -30,000; Without the sign: 30,000. Third, Actual less forecast: 10,000; Without the sign: 10,000. Fourth, Actual less forecast: -20,000; Without the sign: 20,000. Average, Actual less forecast: -$15,000; Without the sign: $20,000.
+table Quarter | Actual less forecast | Without the sign
+- First | -$20,000 | $20,000
+- Second | -30,000 | 30,000
+- Third | 10,000 | 10,000
+- Fourth | -20,000 | 20,000
+- (total) Average | __-$15,000__ | __$20,000__
+[phone]
+table Quarter | Error | No sign
+- First | -$20,000 | $20,000
+- Second | -30,000 | 30,000
+- Third | 10,000 | 10,000
+- Fourth | -20,000 | 20,000
+- (total) Average | __-$15,000__ | __$20,000__
+```
 
 </MultipleChoice>
 
@@ -780,6 +1020,16 @@ Polar Inc. budgets sales of 8,000 units in April and 10,000 units in May, at \$4
 
 The policy sets both inventory levels. Ending inventory for April is 25% of May's sales, 2,500 units. Beginning inventory is March's ending inventory, which under the same policy was 25% of April's sales, 2,000 units. Required production is 8,000 + 2,500 - 2,000 = 8,500 units. The \$40 price belongs in the sales budget, not the production budget.
 
+```drawing
+id: FIG-BAR-00690
+# Each month-end stock is 25% of the month ahead
+text: A timeline. March 31: 2,000 units: 25% of April's 8,000. April 30: 2,500 units: 25% of May's 10,000. A period: Sell 8,000 and add 500: make 8,500.
+timeline 0..30
+- 0 w=440 March 31: 2,000 units ;; 25% of April's 8,000
+- 30 w=440 April 30: 2,500 units ;; 25% of May's 10,000
+- span green 0..30 Sell 8,000 and add 500: make 8,500
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00204">
@@ -796,6 +1046,27 @@ Panda Industries budgets sales of \$300,000 for July, \$350,000 for August, and 
   > This bases August's purchases on August's sales, \$210,000. Panda buys in August for September's sales, 60% × \$400,000 = \$240,000.
 
 August collections are 70% of August sales (\$245,000) plus 28% of July sales (\$84,000), or \$329,000. August purchases are 60% of September's sales, \$240,000, paid in August. Cash operating expenses are \$70,000 less \$10,000 of depreciation, or \$60,000. Ending cash is \$40,000 + \$329,000 - \$240,000 - \$60,000 = \$69,000.
+
+```drawing
+id: FIG-BAR-00691
+# August's cash, from the first of the month to the last
+text: A running total: August 1, $40,000; August's sales, plus $245,000; July's sales, plus $84,000; goods for September, minus $240,000; expenses paid, minus $60,000; August 31, $69,000.
+bridge h=360 $
+- (start) August 1 | 40000
+- August's // sales | +245000
+- July's // sales | +84000
+- Goods for // September | -240000
+- Expenses // paid | -60000
+- (total) August 31 | 69000
+[phone]
+table | Amount
+- August 1 | $40,000
+- August's sales | 245,000
+- July's sales | 84,000
+- Goods for September | (240,000)
+- Expenses paid | (60,000)
+- (total) August 31 | $69,000
+```
 
 </MultipleChoice>
 
@@ -814,6 +1085,17 @@ Cub Co. uses a 12-month rolling budget, updated monthly. The budget it prepared 
 
 A rolling (continuous) budget adds a new period as each period ends, so it always looks a full planning horizon ahead. Cub's budget drops January, February, and March as each ends and adds January, February, and March of Year 3, so after the March update it covers April, Year 2, through March, Year 3. The cost is more administrative effort than an annual budget.
 
+```drawing
+id: FIG-BAR-00692
+# The 12-month window slides as each month ends
+text: Bars to compare. At the start of Year 2: 12 months (January to December, Year 2). Once March is over: Ended and 12 months (April, Year 2, to March, Year 3).
+stack max=15 At the start of Year 2
+- gray 12 12 months ;; January to December, Year 2
+stack max=15 Once March is over
+- (hatch) 3 Ended
+- green 12 12 months ;; April, Year 2, to March, Year 3
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00206">
@@ -830,6 +1112,23 @@ Cub Co. regressed its monthly utilities cost on machine hours, which ranged from
   > This leaves out the \$15,000 intercept, the fixed part of the cost formula, so the flexible budget is only the \$19,200 variable part.
 
 The regression gives the cost formula Utilities = \$15,000 + \$2.40 × machine hours, and 8,000 hours lie within the 4,000 to 9,000 hours the formula was fitted on. A flexible budget applies the formula to the actual activity: \$15,000 + \$19,200 = \$34,200. Actual cost of \$36,500 exceeds it by \$2,300, an unfavorable flexible budget variance. The static budget of \$29,400 for 6,000 hours is not the right benchmark, because Cub ran more hours than planned.
+
+```drawing
+id: FIG-BAR-00693
+# June's bill is above the line at the hours it ran
+text: Cub Co.'s cost line for utilities, $15,000 plus $2.40 for each machine hour. At the 8,000 hours it ran in June, the line gives a budget of $34,200. The actual cost, $36,500, is $2,300 above it.
+chart h=520 x=4..9 y=20000..40000:5000 $ xt="4 4, 6 6, 8 8"
+- line gray 4,24600 9,36600 at=5,31500 ;; $15,000 + $2.40 an hour
+- dot dark 8,34200 at=8.15,31000 ;; Budget: $34,200
+- dot green 8,36500 at=7.1,38700 ;; Actual: $36,500
+small Machine hours, in thousands
+[phone]
+chart h=560 x=4..9 y=20000..40000:5000 $ xt="4 4, 6 6, 8 8"
+- line gray 4,24600 9,36600
+- dot dark 8,34200 at=6.3,26500 ;; Budget: $34,200
+- dot green 8,36500 at=5.2,37700 ;; Actual: $36,500
+small Machine hours, in thousands
+```
 
 </MultipleChoice>
 
@@ -848,6 +1147,17 @@ Bear Co. projects Year 2 sales of \$6,000,000, up from \$5,000,000 in Year 1. Cu
 
 The percentage-of-sales method projects the items that move with sales at their historical percentages: current assets of 30% × \$6,000,000 = \$1,800,000 and spontaneous liabilities of 12% × \$6,000,000 = \$720,000. The note payable stays at \$480,000 because it is a financing decision, not a spontaneous liability. Projected current liabilities are \$1,200,000, so the current ratio is 1.50. The long-term debt is not a current liability and does not enter the ratio. The analyst would then compare 1.50 with Bear's history, its industry, and any covenant minimum.
 
+```drawing
+id: FIG-BAR-00694
+# Each $1.00 due within a year has $1.50 behind it
+text: Bars to compare. Current assets, 30% of sales: $1,800,000. Current liabilities: $1,200,000: $720,000 (12% of sales) and $480,000 (the note, which stays as it is).
+stack max=1800000 Current assets, 30% of sales
+- green 1800000 $1,800,000
+stack max=1800000 Current liabilities: $1,200,000
+- gray 720000 $720,000 ;; 12% of sales
+- dark 480000 $480,000 ;; The note, which stays as it is
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00208">
@@ -864,5 +1174,17 @@ Kodiak Partners' pro forma income statement for Year 2 shows interest expense of
   > This uses today's SOFR of 5.0%. The projection should reflect the rate expected over Year 2, 4.5%.
 
 Interest on a variable-rate loan should be tested against the expected path of its benchmark rate. With SOFR expected to average 4.5%, the loan's rate is 4.5% + 2% = 6.5%, and interest is 6.5% × \$8,000,000 = \$520,000. The projection's \$420,000 understates interest expense by \$100,000, so the analyst should find the assumption that produced it, such as an outdated rate, and correct it. Inflation forecasts test projected cost increases, not interest on a loan tied to SOFR.
+
+```drawing
+id: FIG-BAR-00695
+# The projection leaves out $100,000 of interest
+text: Bars to compare. At the expected rate, 6.5% of $8,000,000: $360,000 (SOFR, 4.5%) and $160,000 (the extra 2%). In the projection: $420,000 and $100,000.
+stack max=520000 At the expected rate, 6.5% of $8,000,000
+- gray 360000 $360,000 ;; SOFR, 4.5%
+- dark 160000 $160,000 ;; The extra 2%
+stack max=520000 In the projection
+- gray 420000 $420,000
+- (hatch) 100000 __$100,000__
+```
 
 </MultipleChoice>

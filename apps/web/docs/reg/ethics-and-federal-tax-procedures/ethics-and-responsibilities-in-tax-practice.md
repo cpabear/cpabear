@@ -61,6 +61,23 @@ Derek is an unenrolled tax return preparer who holds an Annual Filing Season Pro
 
 Circular 230 gives AFSP participants only limited representation rights. They may represent a client whose return they prepared and signed, and only before revenue agents, customer service representatives, and similar IRS employees during an examination of that return. Derek may therefore represent Marcus before the revenue agent, but not before Appeals, in collection, or for a return he did not prepare. CPAs, attorneys, and enrolled agents have none of these limits.
 
+```drawing
+id: FIG-REG-00689
+# Only one of these jobs passes both of Derek's tests
+text: A table. Revenue agent, this year's, Did he sign it?: Yes; In the examination?: Yes. Appeals officer, this year's, Did he sign it?: Yes; In the examination?: No. Revenue officer, this year's, Did he sign it?: Yes; In the examination?: No. Revenue agent, last year's, Did he sign it?: No; In the examination?: Yes.
+table Before whom, about which return | Did he sign it? | In the examination?
+- Revenue agent, this year's | Yes | Yes
+- Appeals officer, this year's | Yes | __No__
+- Revenue officer, this year's | Yes | __No__
+- Revenue agent, last year's | __No__ | Yes
+[phone]
+table The job | He signed it? | In the exam?
+- Revenue agent, this year | Yes | Yes
+- Appeals, this year | Yes | __No__
+- Collection, this year | Yes | __No__
+- Revenue agent, last year | __No__ | Yes
+```
+
 </MultipleChoice>
 
 #### Limited Practice Without Enrollment {/* #limited-practice-without-enrollment */}
@@ -92,6 +109,17 @@ Marcus owns all of Bear Co., a corporation, and is taking an IRS examination of 
   > A corporation's full-time employee may represent the corporation, not its shareholder. Marcus is not the employer, so the employee has no relationship with him that Circular 230 recognizes.
 
 Circular 230 lets certain people who are not practitioners represent a taxpayer because of their relationship to the taxpayer: a member of an individual's immediate family, a full-time employee of an individual employer, a general partner or full-time employee of a partnership, and an officer or full-time employee of a corporation. Unlike AFSP rights, these rights are not limited to the examination. Marcus's daughter is a member of his immediate family, so she may represent him before Appeals. Bear's employee could represent Bear, but Marcus's own return is not Bear's matter.
+
+```drawing
+id: FIG-REG-00690
+# Bear's employee stands in for Bear, not for its owner
+text: Marcus: The return is his own: His daughter: Can represent him; Bear Co.: Its returns are its own; Its employee: Can represent only Bear.
+tree
+- Marcus ;; The return is his own
+  - His daughter ;; __Can represent him__
+  - Bear Co. ;; Its returns are its own
+    - Its employee ;; Can represent only Bear
+```
 
 </MultipleChoice>
 
@@ -147,6 +175,19 @@ While preparing Grizzly Inc.'s current-year return, its CPA learns that Grizzly'
 
 Under Circular 230, a practitioner who knows that a client has not complied with the tax law, or has made an error in or omission from a return, must promptly advise the client of the problem and of its consequences. The rule applies even though another firm prepared the prior-year return. The practitioner has no duty to notify the IRS, and the decision to amend belongs to Grizzly. The CPA must still make sure the omission does not carry into the current-year return it is preparing.
 
+```drawing
+id: FIG-REG-00691
+# The CPA speaks up, and Grizzly decides
+text: The CPA must: Tell Grizzly of the missing $40,000; Explain what can follow; Keep the error out of this year's return. Grizzly decides: Whether to amend last year's return.
+buckets
+- The CPA must
+  - Tell Grizzly of the // missing $40,000
+  - Explain what can follow
+  - Keep the error out of // this year's return
+- Grizzly decides
+  - Whether to amend // last year's return
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00004">
@@ -163,6 +204,16 @@ Ava, a CPA, has prepared only individual income tax returns. Bear Co. asks her t
   > A CPA's unlimited representation rights say who may practice, not how well. The competence duty applies to every practitioner.
 
 Circular 230 requires a practitioner to be competent for any matter she takes on, which means having the knowledge, skill, thoroughness, and preparation the matter requires. A practitioner who lacks competence at the start may acquire it by studying the subject or by consulting a practitioner who is competent in it. Ava may accept Bear's engagement as long as she becomes competent in the consolidated return rules before she does the work. Her CPA license and any waiver from Bear do not satisfy the duty.
+
+```drawing
+id: FIG-REG-00692
+# Ava can learn the rules after she says yes
+text: Questions in order. Does she still have to learn the rules? If no: Accept. Can she study, or consult an expert, in time? If no: Decline. At the end: Accept, and learn before the work.
+fork
+- Does she still have to learn the rules? | No > Accept
+- Can she study, or consult an expert, in time? | No > Decline
+- (end) Accept, and learn before the work
+```
 
 </MultipleChoice>
 
@@ -207,6 +258,16 @@ The IRS is examining a joint return of Alex and Morgan. Both want the CPA who pr
   > Telling the IRS does not cure a conflict of interest. The consent that matters is that of each affected client.
 
 Representing Alex in an innocent spouse claim is directly adverse to Morgan, so a conflict of interest exists under Circular 230. The CPA may still represent both if she reasonably believes she can represent each competently and diligently, the representation is not prohibited by law, and each affected client gives informed consent, confirmed in writing within a reasonable time and no later than 30 days after the consent. She must keep the written confirmations for at least 36 months after the representation ends.
+
+```drawing
+id: FIG-REG-00693
+# What helps Alex hurts Morgan, so both must agree
+text: A table. If the relief is granted, Alex: Owes less; Morgan: Owes more. Informed consent, Alex: Needed; Morgan: Needed. Confirmed in writing, Alex: Within 30 days; Morgan: Within 30 days.
+table | Alex | Morgan
+- If the relief is granted | Owes less | __Owes more__
+- Informed consent | Needed | Needed
+- Confirmed in writing | Within 30 days | Within 30 days
+```
 
 </MultipleChoice>
 
@@ -257,6 +318,17 @@ Until last year, a CPA prepared Panda Industries' returns. Grizzly Inc. now asks
 
 Under Circular 230, a conflict of interest exists when representing one client is directly adverse to another, or when there is a significant risk that the work for a client will be materially limited by the practitioner's duties to someone else, including a former client, or by her own interests. To help Grizzly, the CPA would have to show that the allocation she prepared for Panda was wrong. She may take the case only if she reasonably believes that she can still represent Grizzly competently and diligently, no law prohibits it, and each affected client gives informed consent, confirmed in writing.
 
+```drawing
+id: FIG-REG-00694
+# Her duties to Panda did not end with the work
+text: A timeline. Until last year: She allocates a price for Panda. Now: Grizzly wants it proved wrong. A period: Panda's preparer. A period: Still owes duties to Panda.
+timeline 0..10
+- 1.6 w=420 Until last year ;; She allocates a price for Panda
+- 7.4 w=420 Now ;; Grizzly wants it proved wrong
+- span gray 0..3 Panda's preparer
+- span green 3..10 Still owes duties to Panda
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01376">
@@ -273,6 +345,19 @@ A CPA represents two companies whose positions in IRS examinations are adverse t
   > This counts the 30 days from the end of the engagement, and then the 36 months from the writing. The first runs from the consent and the second from the end of the engagement.
 
 Two periods start on two different days. Each affected client has to confirm an informed consent in writing within a reasonable time, and no later than 30 days after giving it: 30 days after April 10, 2027, is May 10, 2027. The practitioner then keeps the written consents for at least 36 months after the engagement ends: 36 months after September 15, 2027, is September 15, 2030. The IRS may ask to see them during that time.
+
+```drawing
+id: FIG-REG-00695
+# One clock starts with the consent, one with the end
+text: A timeline. April 10, 2027: Both consent. May 10, 2027: Last day to confirm. September 15, 2027: Her work ends. September 15, 2030: She can let them go. A period: 30 days. A period: 36 months.
+timeline 0..100 pad=4
+- 0 w=330 April 10, 2027 ;; Both consent
+- 26 w=330 __May 10, 2027__ ;; Last day to confirm
+- 54 w=360 September 15, 2027 ;; Her work ends
+- 100 w=360 __September 15, 2030__ ;; She can let them go
+- span green 0..26 30 days
+- span gray 54..100 36 months
+```
 
 </MultipleChoice>
 
@@ -300,6 +385,17 @@ A CPA advises Polar Co. in writing that a deduction has a reasonable basis but n
   > Disclosure is the client's choice, made on its return. Circular 230 does not require the CPA to report a client's position to the IRS.
 
 A practitioner may not advise a position that lacks a reasonable basis, and this one has a reasonable basis. The practitioner must also tell the client about any penalties reasonably likely to apply to the position and explain how disclosure could avoid them. Here, disclosing the deduction on Form 8275 would protect Polar from the accuracy-related penalty, and the CPA must say so. Polar's audit history is irrelevant: written advice may not take into account the chance that a return will not be audited.
+
+```drawing
+id: FIG-REG-00696
+# Disclosure is what keeps the penalty away
+text: Questions in order. Does it have a reasonable basis? If no: The CPA may not advise it. Does it lack substantial authority? If no: No disclosure is needed. Will Polar disclose it on Form 8275? If no: A penalty is likely. At the end: No accuracy-related penalty.
+fork
+- Does it have a reasonable basis? | No > The CPA may not advise it
+- Does it lack substantial authority? | No > No disclosure is needed
+- Will Polar disclose it on Form 8275? | No > A penalty is likely
+- (end) No accuracy-related penalty
+```
 
 </MultipleChoice>
 
@@ -341,6 +437,17 @@ Bear Co. closed one of its plants and sold the building. Its CPA is writing a le
   > A practitioner may rely on what the client says unless doing so would be unreasonable. Nothing here looks incorrect, incomplete, or inconsistent.
 
 Circular 230 lets a practitioner rely in written advice on what the client or somebody else says, unless relying on it would be unreasonable. It is unreasonable when the practitioner knows, or should know, that a statement is incorrect, incomplete, or inconsistent, that another professional's opinion is not reliable, that its author is not competent or qualified to give it, or that its author has a conflict of interest that the rules do not allow. The two opinions and the statement about the empty plant each fail one of these tests. The list of costs fails none, because it agrees with everything that the CPA knows.
+
+```drawing
+id: FIG-REG-00697
+# Three reasons to ask before relying on something
+text: Questions in order. Does it fit what the CPA knows? If no: An "empty" plant that earned rent. Is its author qualified? If no: A lawyer who never did a tax matter. Is its author free of a conflict? If no: The lawyer for both sides. At the end: The list that fits the invoices.
+fork
+- Does it fit what the CPA knows? | No > An "empty" plant that earned rent
+- Is its author qualified? | No > A lawyer who never did a tax matter
+- Is its author free of a conflict? | No > The lawyer for both sides
+- (end) The list that fits the invoices
+```
 
 </MultipleChoice>
 
@@ -389,6 +496,21 @@ Bear Co. refuses to pay the \$9,000 fee for a return that its CPA has prepared b
 
 Under Circular 230, a practitioner must, at the client's request, promptly return the client's records needed to comply with federal tax obligations, even when the fee is in dispute, and may keep copies. Client records include the documents Bear provided, such as bank statements, Forms 1099, and prior-year returns. They do not include a return the practitioner prepared and is withholding until the client pays for it. Only if state law allowed the CPA to keep records during a fee dispute would the duty shrink to the documents Bear must attach to its return, with reasonable access to the rest.
 
+```drawing
+id: FIG-REG-00698
+# Only the CPA's own work can wait for the fee
+text: What the CPA is holding: Statements, 1099s, old returns: Bear's records: go back now; The finished return: The CPA's work: waits for $9,000.
+tree
+- What the CPA is holding
+  - Statements, 1099s, old returns ;; Bear's records: __go back now__
+  - The finished return ;; The CPA's work: waits for $9,000
+[phone]
+table What the CPA holds | When it goes back
+- Bear's statements and 1099s | __Now__
+- Bear's prior-year returns | __Now__
+- The finished return | Once the $9,000 is paid
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00008">
@@ -405,6 +527,20 @@ Bear Co. proposes several fee arrangements to its CPA. Under Circular 230, which
   > A ruling request is a matter before the IRS, and a fee that is due only if it succeeds is contingent. None of the three exceptions covers a ruling request.
 
 A practitioner generally may not charge a fee that depends on the outcome of a matter before the IRS. The exceptions are services in connection with an IRS examination of, or challenge to, an original return, or an amended return or refund claim filed within 120 days after the client received written notice of the examination; services on a refund claim solely for statutory interest or penalties; and services in a judicial proceeding under the Code. Only the fee for representing Bear in the examination of its original return fits an exception.
+
+```drawing
+id: FIG-REG-00699
+# A share of the result is fine only in some matters
+text: A timeline. Original return: 20% of the refund. IRS notice: 25% of the tax saved. 120 days later. 8 months later: 25% of a new refund. A period: Banned. A period: Allowed. A period: Banned for a new claim.
+timeline 0..10
+- 1.3 w=360 Original return ;; 20% of the refund
+- 4 w=360 IRS notice ;; 25% of the tax saved
+- 6.4 w=330 120 days later
+- 9 w=330 8 months later ;; 25% of a new refund
+- span gray 0..4 Banned
+- span green 4..6.4 __Allowed__
+- span gray 6.4..10 Banned for a new claim
+```
 
 </MultipleChoice>
 
@@ -459,6 +595,21 @@ Grizzly Inc.'s original return will claim a large research credit that the IRS m
 
 A contingent fee is any fee that depends, even in part, on the result. It includes a percentage of the refund or of the tax saved, an extra amount for success, and a promise to pay all or part of a fee back if the IRS challenges a position or does not accept it. Preparing an original return is not one of the exceptions to Circular 230's ban, so the CPA may charge only a fee that stays the same whatever happens: the \$8,000 due on delivery. The CPA cannot share Grizzly's risk through the fee.
 
+```drawing
+id: FIG-REG-00700
+# Only the flat fee is the same whatever the IRS does
+text: A table. $8,000, whatever happens, Credit accepted: $8,000; Credit turned down: $8,000. $8,000, paid back on a loss, Credit accepted: $8,000; Credit turned down: $0. $5,000, and $3,000 on a win, Credit accepted: $8,000; Credit turned down: $5,000.
+table What the CPA keeps | Credit accepted | Credit turned down
+- $8,000, whatever happens | $8,000 | __$8,000__
+- $8,000, paid back on a loss | $8,000 | $0
+- $5,000, and $3,000 on a win | $8,000 | $5,000
+[phone]
+table The fee | Accepted | Turned down
+- A flat $8,000 | $8,000 | __$8,000__
+- Paid back on a loss | $8,000 | $0
+- $3,000 more on a win | $8,000 | $5,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01379">
@@ -475,6 +626,17 @@ The IRS mails Panda Industries a notice that it will examine Panda's original re
   > This counts four calendar months from March 10. The rule counts 120 days, which end two days sooner.
 
 A fee of 20% of the refund is contingent, and Circular 230 generally bans it. One exception covers services in connection with an examination, and it reaches an amended return or a refund claim only if it is filed within 120 days after the client receives written notice of the examination. Count from March 10, not from the March 3 date on the letter: 21 days are left in March, then 30 in April, 31 in May, and 30 in June make 112, and the 120th day is July 8, 2027.
+
+```drawing
+id: FIG-REG-00701
+# The 120 days start when the notice arrives
+text: A timeline. March 3: The date on the notice. March 10: It arrives. July 8: The last day. A period: 120 days for a fee of 20% of the refund.
+timeline 0..130 pad=60
+- 0 ^ w=300 March 3 ;; The date on the notice
+- 7 w=300 March 10 ;; It arrives
+- 127 w=300 __July 8__ ;; The last day
+- span green 7..127 120 days for a fee of 20% of the refund
+```
 
 </MultipleChoice>
 
@@ -524,6 +686,15 @@ Bear Co. has paid its CPA in full for its current-year return, which is finished
 
 A practitioner has to return the client's records on request, even in a fee dispute. A document that the practitioner prepared is an exception, but only while the practitioner is waiting for the fee for that document. Bear has paid for its return, so the unpaid \$6,000 for the lease advice gives the CPA no reason to hold it. The CPA may still bill Bear for the advice and collect it in the ordinary ways.
 
+```drawing
+id: FIG-REG-00702
+# Each paper waits only for its own fee
+text: A table. Its fee, The return: Paid; The lease advice: $6,000 unpaid. What the CPA may do, The return: Hand it over; The lease advice: Bill Bear and collect.
+table | The return | The lease advice
+- Its fee | Paid | $6,000 unpaid
+- What the CPA may do | __Hand it over__ | Bill Bear and collect
+```
+
 </MultipleChoice>
 
 #### Publishing Fees and Soliciting Clients {/* #publishing-fees-and-soliciting-clients */}
@@ -563,6 +734,19 @@ Polar Tax Services ran a weekly newspaper advertisement from January 5 through F
 
 Under Circular 230, a practitioner who publishes fee information must adhere to it for at least 30 calendar days after the last date on which it was published. Polar's advertisement last ran on February 10, and the 30 days that follow end in mid-March, so on March 1 Polar may charge Marcus no more than the \$250 it advertised. The date the advertisement first ran, January 5, does not matter, and neither do Polar's rising costs.
 
+```drawing
+id: FIG-REG-00703
+# On March 1, Polar is still bound by its $250 ad
+text: A timeline. January 5: First ad. February 10: Last ad. March 1: Marcus comes. Mid-March: Free to charge $300. A period: The ad runs. A period: 30 more days at $250.
+timeline 0..70 pad=60
+- 0 w=280 January 5 ;; First ad
+- 36 w=280 February 10 ;; Last ad
+- 55 w=280 __March 1__ ;; Marcus comes
+- 66 ^ w=300 Mid-March ;; Free to charge $300
+- span gray 0..36 The ad runs
+- span green 36..66 30 more days at $250
+```
+
 </MultipleChoice>
 
 ### Best Practices {/* #best-practices */}
@@ -593,6 +777,17 @@ Ava, who has principal authority over Grizzly Tax Advisors' tax practice, learns
   > Best practices are aspirations, whereas practitioner compliance oversight is a separate requirement that OPR enforces through discipline.
 
 A fee based on the refund shown on an original return is a contingent fee that Circular 230 prohibits, and charging it on every return for two seasons is a pattern or practice of noncompliance. Under Circular 230's practitioner compliance oversight rule, an individual with principal authority for a firm's tax practice who knows or should know of such a pattern and, through willfulness, recklessness, or gross incompetence, fails to take prompt corrective action is subject to discipline. The firm's written procedures do not protect Ava, because the duty also requires her to act on what she knows.
+
+```drawing
+id: FIG-REG-00704
+# Ava knew of a pattern and did nothing
+text: Questions in order. Is there a pattern of violations? If no: Ava is not disciplined. Did she know, or should she have? If no: Ava is not disciplined. Did she act on it promptly? If yes: Ava is not disciplined. At the end: Her inaction can be disciplined.
+fork
+- Is there a pattern of violations? | No > Ava is not disciplined
+- Did she know, or should she have? | No > Ava is not disciplined
+- Did she act on it promptly? | Yes > Ava is not disciplined
+- (end) Her inaction can be disciplined
+```
 
 </MultipleChoice>
 
@@ -625,6 +820,18 @@ Sarah, a CPA, earned \$30,000 of fees from engagements in which she knowingly ga
   > A Circular 230 monetary penalty may be as large as the gross income derived from the conduct, here the \$30,000 of fees.
 
 For incompetence, disreputable conduct, or a willful violation, OPR may censure, suspend, or disbar a practitioner, or impose a monetary penalty. The penalty may be imposed alone or with another sanction, on the practitioner, the firm, or both, and it may not exceed the gross income derived (or to be derived) from the conduct giving rise to it. Sarah derived \$30,000 from the false opinions, so that is the maximum. The 50% and 75% formulas belong to separate Code penalties on tax return preparers.
+
+```drawing
+id: FIG-REG-00705
+# Circular 230 can take all that Sarah earned from it
+text: Bars to compare. Circular 230: up to all of it: $30,000. Not the 75% of the Code's preparer penalty: $22,500. Nor its 50%: $15,000.
+stack max=30000 Circular 230: up to all of it
+- green 30000 __$30,000__
+stack max=30000 Not the 75% of the Code's preparer penalty
+- gray 22500 $22,500
+stack max=30000 Nor its 50%
+- gray 15000 $15,000
+```
 
 </MultipleChoice>
 
@@ -687,6 +894,23 @@ Morgan, a tax consultant, is paid to advise on one deduction on a corporate clie
 
 A paid adviser who neither prepares nor signs the return is a nonsigning preparer if the advice concerns a substantial portion of it. The regulations treat a portion as not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return (adjusted gross income for an individual). Only the \$120,000 deduction fails both tests: it is at least \$10,000, and although it is under \$400,000, it is 24% of gross income. Outside the safe harbor, a portion is substantial when the tax it affects is a substantial part of the tax the return should show, as it is here, so Morgan is a nonsigning preparer and is subject to the preparer penalties for that return.
 
+```drawing
+id: FIG-REG-00706
+# Only the $120,000 is over both limits
+text: A table. $9,500, At least $10,000?: No; Share of gross income: 32%. $90,000, At least $10,000?: Yes; Share of gross income: 15%, under 20%. $300,000, At least $10,000?: Yes; Share of gross income: 15%, under 20%. $120,000, At least $10,000?: Yes; Share of gross income: 24%.
+table Deduction | At least $10,000? | Share of gross income
+- $9,500 | __No__ | 32%
+- $90,000 | Yes | __15%__, under 20%
+- $300,000 | Yes | __15%__, under 20%
+- (total) $120,000 | Yes | 24%
+[phone]
+table Deduction | $10,000 or more? | Share of income
+- $9,500 | __No__ | 32%
+- $90,000 | Yes | __15%__
+- $300,000 | Yes | __15%__
+- (total) $120,000 | Yes | 24%
+```
+
 </MultipleChoice>
 
 #### Advice Before and After the Deal {/* #advice-before-and-after-the-deal */}
@@ -736,6 +960,16 @@ Dana, a tax lawyer, spent 95 hours advising Polar Co. on a sale that it was plan
 
 Advice makes a person a nonsigning preparer only when it is about events that have already happened. Dana's 95 hours of planning do not count, because nothing suggests that she gave the advice early mainly to avoid becoming a preparer. Her 4 later hours would count, but time after the event is ignored when it is less than 5% of all the time that the person spent on the position: 4 ÷ 99 is about 4%. So Dana is not a preparer, although the gain is a substantial portion of the return. At 5 hours of 100, exactly 5%, the later advice would have counted.
 
+```drawing
+id: FIG-REG-00707
+# Four hours after the sale are too few to count
+text: A bar. Dana's 99 hours on the gain: 95 (planning before the sale: does not count) and 4. 4 of 99 is about 4%, and less than 5% is ignored.
+stack max=99 Dana's 99 hours on the gain
+- gray 95 95 ;; Planning before the sale: does not count
+- green 4 4
+small 4 of 99 is about 4%, and less than 5% is ignored.
+```
+
 </MultipleChoice>
 
 #### Items Are Added Together {/* #items-are-added-together */}
@@ -765,6 +999,21 @@ A consultant is paid for part of the work on an individual's return, which shows
 
 For a nonsigning preparer, a portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of gross income (adjusted gross income for an individual). Everything that one person worked on is added together before the test. With \$200,000 of adjusted gross income, the total has to be under \$40,000. Only \$20,000 + \$15,000 = \$35,000 is. Outside the safe harbor, the work is not substantial automatically: it depends on how much of the tax rests on it.
 
+```drawing
+id: FIG-REG-00708
+# Add up everything she works on before the test
+text: Bars to compare. The line: under 20% of $200,000: $40,000. Two deductions: $20,000 and $15,000 ($35,000 in all: inside). Three deductions: $15,000, $15,000 and $15,000 ($45,000 in all: outside).
+stack max=45000 The line: under 20% of $200,000
+- gray 40000 $40,000
+stack max=45000 Two deductions
+- green 20000 $20,000
+- green 15000 $15,000 ;; __$35,000 in all: inside__
+stack max=45000 Three deductions
+- gray 15000 $15,000
+- gray 15000 $15,000
+- gray 15000 $15,000 ;; $45,000 in all: outside
+```
+
 </MultipleChoice>
 
 #### When One Return Feeds Another {/* #when-one-return-feeds-another */}
@@ -789,6 +1038,21 @@ Lena is paid to prepare the return of Kodiak Partners, a partnership, and is its
   > A Schedule K-1 alone is not enough. Its amounts have to be a substantial portion of the partner's return, which has to be tested for each partner.
 
 Preparing one return does not make a person the preparer of another only because the first affects the second. It does when an entry goes directly onto the other return and is a substantial portion of it. The amounts on a Schedule K-1 go directly onto the partner's return, so the only preparer of the partnership's return is also a preparer of a partner's return if those amounts are a substantial portion of it, as Omar's loss is. Another partner with a small share and a large salary might not meet that test.
+
+```drawing
+id: FIG-REG-00709
+# The Schedule K-1 carries Lena onto Omar's return
+text: Kodiak's return: Lena prepares it: Omar's return: The loss is a large part: hers too; Another partner's return: A small part: not hers.
+tree
+- Kodiak's return ;; Lena prepares it
+  - Omar's return ;; The loss is a large part: __hers too__
+  - Another partner's return ;; A small part: not hers
+[phone]
+table Return | Lena's part | Hers?
+- Kodiak's | All of it | Yes
+- Omar's | A large part | __Yes__
+- Another partner's | A small part | No
+```
 
 </MultipleChoice>
 
@@ -821,6 +1085,23 @@ Each of the following people prepares the entire federal income tax return of so
 
 A tax return preparer prepares all or a substantial portion of a return for compensation. Compensation can be anything of value that the two sides agree on, in words or not, so a month of dog walking counts, and an unexpected present does not. Two of the others are paid and still excluded: a person who prepares a return for a regular employer, or for its owners, officers, or employees, and a person who prepares a return as a fiduciary, such as a trustee or an executor.
 
+```drawing
+id: FIG-REG-00710
+# Dog walking is pay, if the two agree on it
+text: A table. Neighbor, surprise fruit basket, Pay agreed on?: No; Excluded kind of work?: No. Neighbor, dog walking, Pay agreed on?: Yes; Excluded kind of work?: No. President's accountant, Pay agreed on?: Yes; Excluded kind of work?: Yes, for an employer. The trust's trustee, Pay agreed on?: Yes; Excluded kind of work?: Yes, as a trustee.
+table Who prepares it | Pay agreed on? | Excluded kind of work?
+- Neighbor, surprise fruit basket | __No__ | No
+- Neighbor, dog walking | Yes | No
+- President's accountant | Yes | __Yes, for an employer__
+- The trust's trustee | Yes | __Yes, as a trustee__
+[phone]
+table Who | Pay agreed? | Excluded?
+- Neighbor, fruit basket | __No__ | No
+- Neighbor, dog walks | Yes | No
+- Company accountant | Yes | __Yes__
+- Trustee | Yes | __Yes__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01385">
@@ -837,6 +1118,19 @@ Polar Co. tells a payroll service what each worker earns and whether the worker 
   > Deciding how a worker is classified takes tax judgment, and it decides what goes on the payroll returns. Paid advice of that kind makes the service a preparer.
 
 A service that only processes the client's numbers gives mechanical help, so it is not a tax return preparer, even though it is paid and files the returns. That changes when it is also paid for advice that decides what the returns say. Whether a worker is an employee or a contractor decides whether the pay belongs on a payroll return at all. Payment, printing, and electronic filing carry out what has already been decided.
+
+```drawing
+id: FIG-REG-00711
+# Advice decides, and everything else only processes
+text: Carries out a decision: Computing the withholding; Paying and filing; Printing copies. Decides what returns say: Which workers are employees.
+buckets
+- Carries out a decision
+  - Computing the withholding
+  - Paying and filing
+  - Printing copies
+- __Decides what returns say__
+  - Which workers // are employees
+```
 
 </MultipleChoice>
 
@@ -874,6 +1168,16 @@ A consultant paid by Kodiak Inc. computes the depreciation and passive activity 
 
 Under the Internal Revenue Code, a tax return preparer is anyone who prepares all or a substantial portion of a return, or gives advice on it, for compensation. The regulations name one signing preparer, the individual with primary responsibility for the return's overall substantive accuracy, and treat every other paid preparer of a substantial portion as a nonsigning preparer. The consultant was paid and prepared a substantial portion, but the CPA holds primary responsibility, so the consultant is a nonsigning preparer and is subject to the preparer penalties.
 
+```drawing
+id: FIG-REG-00712
+# One person signs, and the other paid help is nonsigning
+text: The owner's return: The CPA: Primary responsibility: signs; The consultant: Paid, a large part: nonsigning preparer.
+tree
+- The owner's return
+  - The CPA ;; Primary responsibility: signs
+  - The consultant ;; Paid, a large part: __nonsigning preparer__
+```
+
 </MultipleChoice>
 
 #### One Return, Many Hands {/* #one-return-many-hands */}
@@ -907,6 +1211,16 @@ Ines, a partner in a CPA firm, has primary responsibility for Panda Industries' 
 
 The signing preparer is the individual with primary responsibility for the overall substantive accuracy of the return. If that person is not available when the return is ready, another preparer may sign it, but only after reviewing the whole preparation of the return, because the signature carries that responsibility with it. Yusuf can do that although he has not worked on the return before. Rank, hours, and Kim's word that the return is complete do not take the place of the review.
 
+```drawing
+id: FIG-REG-00713
+# A review, not rank or hours, lets Yusuf sign
+text: Questions in order. Is Ines away? If no: Ines signs. Has Yusuf reviewed all of it? If no: Not yet. At the end: Yusuf signs the return.
+stairs
+- Is Ines // away? | No > Ines signs
+- Has Yusuf reviewed // all of it? | No > Not yet
+- (end) Yusuf signs // the return
+```
+
 </MultipleChoice>
 
 #### Preparers Who Will Not Sign {/* #preparers-who-will-not-sign */}
@@ -931,6 +1245,17 @@ Casey, who has no PTIN, charges Omar \$350 to prepare his whole Form 1040. She d
   > A PTIN is something that a paid preparer of a whole return must have. Working without one breaks a rule but does not take her outside the definition.
 
 A signing preparer is the individual with primary responsibility for the overall substantive accuracy of the return. Responsibility decides it, not a signature. Casey prepared the whole return for \$350 and nobody else worked on it, so she is its signing preparer. By leaving off her signature and a PTIN, she has failed two of a signing preparer's duties, and each failure has its own penalty. The IRS calls someone who works this way a ghost preparer, because the return looks as if the taxpayer had prepared it.
+
+```drawing
+id: FIG-REG-00714
+# Responsibility makes Casey the signer, not a signature
+text: Questions in order. Was she paid for it? If no: Not a tax return preparer. Was it her responsibility? If no: A nonsigning preparer. Did she sign it? If no: Still the signing preparer. At the end: The signing preparer.
+fork
+- Was she paid for it? | No > Not a tax return preparer
+- Was it her responsibility? | No > A nonsigning preparer
+- Did she sign it? | No > __Still the signing preparer__
+- (end) The signing preparer
+```
 
 </MultipleChoice>
 
@@ -966,6 +1291,17 @@ Taylor, a CPA, signs Panda Industries' current-year income tax return as its pai
   > This is 75% of the fee, the willful or reckless understatement rate, and even that penalty would be its \$5,000 minimum here, since 75% × \$6,000 is only \$4,500. Nothing suggests Taylor tried to understate the tax, and Taylor disclosed the position.
 
 The unreasonable position penalty applies when an understatement is caused by a position the preparer knew or should have known was unreasonable. An undisclosed position must have substantial authority, but a position disclosed on Form 8275 needs only a reasonable basis (tax shelters and reportable transactions need a reasonable belief that the position is more likely than not to be sustained, disclosed or not). Taylor's position was disclosed and has a reasonable basis, so the penalty is \$0. Had Taylor not disclosed it, the penalty would have been the greater of \$1,000 or 50% × \$6,000, which is \$3,000.
+
+```drawing
+id: FIG-REG-00715
+# Disclosure takes Taylor's penalty to zero
+text: Questions in order. Is it an ordinary position, not a tax shelter? If no: Disclosing is not enough. Does it lack substantial authority? If no: No penalty. Did Taylor keep it off Form 8275? If no: With a reasonable basis: $0. At the end: Half of the $6,000 fee: $3,000.
+fork
+- Is it an ordinary position, not a tax shelter? | No > Disclosing is not enough
+- Does it lack substantial authority? | No > No penalty
+- Did Taylor keep it off Form 8275? | No > __With a reasonable basis: $0__
+- (end) Half of the $6,000 fee: $3,000
+```
 
 </MultipleChoice>
 
@@ -1006,6 +1342,25 @@ A return takes an unreasonable, undisclosed position. Ines signed it, but credib
 
 The penalty for an unreasonable position is the greater of \$1,000 or 50% of the preparer's income from it. In one firm, one individual answers for each position. That is the signing preparer, unless credible information shows that somebody else in the firm was primarily responsible, as it does for Kofi. Kofi owes the greater of \$1,000 or 50% × \$3,600 = \$1,800, and Ines owes nothing. A preparer in another firm is judged separately, so the lawyer owes the greater of \$1,000 or 50% × \$4,400 = \$2,200. The total is \$1,800 + \$2,200 = \$4,000.
 
+```drawing
+id: FIG-REG-00716
+# One person in each firm answers for the position
+text: Penalties of $4,000: The CPA firm; Ines: $0; Kofi, responsible: Half of $3,600: $1,800; The other firm; The lawyer: Half of $4,400: $2,200.
+tree
+- Penalties of $4,000
+  - The CPA firm
+    - Ines ;; $0
+    - Kofi, responsible ;; Half of $3,600: __$1,800__
+  - The other firm
+    - The lawyer ;; Half of $4,400: __$2,200__
+[phone]
+table Who | Responsible? | Penalty
+- Ines | No, Kofi is | $0
+- Kofi | Yes, in his firm | 1,800
+- The lawyer | Yes, in hers | 2,200
+- (total) Total | | $4,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01389">
@@ -1022,6 +1377,16 @@ A lawyer spent 40 hours advising Kodiak Inc. on a deal before it closed, and 12 
   > This takes 50% of the pay for all 52 hours, \$20,800. The 40 hours before the deal closed were tax planning, and their pay is left out.
 
 The penalty for an unreasonable position is the greater of \$1,000 or 50% of the income that the preparer derived from it. For advice, only the hours after the events count, because advice on a deal that is still a plan is not return preparation. The lawyer's 12 later hours came to 12 × \$400 = \$4,800, and 50% × \$4,800 = \$2,400, which is more than \$1,000. The 40 earlier hours, \$16,000 of pay, do not enter the computation.
+
+```drawing
+id: FIG-REG-00717
+# Only the hours after the closing count
+text: A bar. What the lawyer was paid: 52 hours at $400: $16,000 (40 hours before the closing) and $4,800 (12 after). 50% × $4,800 = $2,400, which is more than $1,000.
+stack max=20800 What the lawyer was paid: 52 hours at $400
+- gray 16000 $16,000 ;; 40 hours before the closing
+- green 4800 __$4,800__ ;; 12 after
+small 50% × $4,800 = $2,400, which is more than $1,000.
+```
 
 </MultipleChoice>
 
@@ -1068,6 +1433,15 @@ Alex, a paid preparer, fabricated deductions that understated a client's tax by 
 
 The willful or reckless understatement penalty applies to a preparer whose willful attempt to understate tax, or reckless or intentional disregard of the rules, causes an understatement. The penalty is the greater of \$5,000 or 75% of the income the preparer derived from the return: 75% × \$12,000 = \$9,000. The Code reduces it by any unreasonable position penalty paid for the same return, so Alex owes \$9,000 - \$6,000 = \$3,000 more, for \$9,000 of understatement penalties in all.
 
+```drawing
+id: FIG-REG-00718
+# What Alex paid already comes off the larger penalty
+text: A bar. Willful or reckless: 75% of the $12,000 fee: $6,000 (already paid, for an unreasonable position) and $3,000 (still owed).
+stack max=9000 Willful or reckless: 75% of the $12,000 fee
+- gray 6000 $6,000 ;; Already paid, for an unreasonable position
+- green 3000 __$3,000__ ;; Still owed
+```
+
 </MultipleChoice>
 
 ### Compliance Failures {/* #compliance-failures-6695 */}
@@ -1106,6 +1480,16 @@ Jamie, a paid preparer who filed 300 returns in 2027, did not sign 4 client retu
   > This also charges \$65 for her brother's return. She prepared it without compensation, so she is not a tax return preparer for that return.
 
 The Code's compliance penalties apply to administrative failures whether or not any tax is understated. Jamie owes 4 × \$65 = \$260 for the unsigned client returns and 2 × \$665 = \$1,330 for the refund checks, a total of \$1,590, far below the \$33,000 annual cap. Her brother's return carries no penalty, because a person who prepares a return without compensation is not a tax return preparer. The 300 returns she filed do not affect the computation.
+
+```drawing
+id: FIG-REG-00719
+# Two cashed checks cost more than four signatures
+text: A bar. Jamie's penalty: $1,590: $260 (4 × $65) and $1,330 (2 refund checks × $665). Nothing for the return she prepared for her brother without pay.
+stack max=1590 Jamie's penalty: $1,590
+- gray 260 $260 ;; 4 × $65
+- green 1330 $1,330 ;; 2 refund checks × $665
+small Nothing for the return she prepared for her brother without pay.
+```
 
 </MultipleChoice>
 
@@ -1150,6 +1534,22 @@ Ravi, who works for a CPA firm, prepared only the Schedule C, a substantial port
 
 Ravi prepared a substantial portion of the return for pay, and a partner had primary responsibility for it, so Ravi is a nonsigning preparer. Signing the return and putting a PTIN on it are the signing preparer's duties, and when that person works for a firm, the firm has to give the client a copy. No preparer, signing or not, may endorse or cash a client's refund check, so Ravi owes \$665 for the one check. The three missing items may cost the partner and the firm \$65 each, but not Ravi.
 
+```drawing
+id: FIG-REG-00720
+# Only the cashed check is Ravi's to pay for
+text: What went wrong: No signature, no PTIN: The partner: $65 each; No copy: The firm: $65; Cashed check: Ravi: $665.
+tree
+- What went wrong
+  - No signature, no PTIN ;; The partner: $65 each
+  - No copy ;; The firm: $65
+  - Cashed check ;; __Ravi: $665__
+[phone]
+table What went wrong | Who pays
+- No signature, no PTIN | The partner, $65 each
+- No copy for the client | The firm, $65
+- The cashed check | __Ravi, $665__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01391">
@@ -1166,6 +1566,17 @@ Four people work on Grizzly Inc.'s income tax return, which a partner in a CPA f
   > An employee who works on the regular employer's return is not a tax return preparer, so the controller needs no PTIN.
 
 A PTIN is the number that identifies a paid preparer to the IRS. Anyone who is paid to prepare, or help prepare, all or substantially all of a return must have one, whether or not that person signs. The staff accountant prepares nearly all of Grizzly's return for pay, so the staff accountant needs a PTIN as well as the partner, though only the signing preparer's number goes on the return. The lawyer advises on one item, the clerk only enters data, and the controller works on the employer's own return.
+
+```drawing
+id: FIG-REG-00721
+# Nearly the whole return means a PTIN
+text: Questions in order. Is it a client's return? If no: The controller: no PTIN. Is it more than data entry? If no: The clerk: no PTIN. Is it nearly all of the return? If no: The lawyer, one item: no PTIN. At the end: The staff accountant needs a PTIN.
+fork
+- Is it a client's return? | No > The controller: no PTIN
+- Is it more than data entry? | No > The clerk: no PTIN
+- Is it nearly all of the return? | No > The lawyer, one item: no PTIN
+- (end) The staff accountant needs a PTIN
+```
 
 </MultipleChoice>
 
@@ -1201,6 +1612,17 @@ Jamie, a paid preparer, prepares Ava's current-year return for a \$450 fee. The 
 
 The paid preparer due diligence rules cover the earned income credit, the child tax credit (with the additional child tax credit and the credit for other dependents), the American Opportunity credit, and head of household status, and a separate penalty applies to each one for which the preparer fails the requirements. Ava's return has three covered items, so Jamie owes 3 × \$665 = \$1,995. The child and dependent care credit is outside the rules, and the \$450 fee does not affect the computation.
 
+```drawing
+id: FIG-REG-00722
+# Three of the four items carry the penalty
+text: A bar. $665 for each item on the due diligence list: $665 (earned income credit), $665 (child tax credit), $665 (head of household) and $0 (dependent care).
+stack max=2660 $665 for each item on the due diligence list
+- green 665 $665 ;; Earned income credit
+- green 665 $665 ;; Child tax credit
+- green 665 $665 ;; Head of household
+- (hatch) 665 $0 ;; Dependent care
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00019">
@@ -1217,6 +1639,17 @@ Morgan, a paid preparer, is preparing the current-year return of Lee, a 22-year-
   > Inconsistent information calls for questions, not refusal. If Lee's answers resolve the doubt, Morgan may claim the credit.
 
 The knowledge requirement of the paid preparer due diligence rules lets a preparer rely on the client's information only if the preparer does not know, or have reason to know, that it is incorrect. When information appears incorrect, inconsistent, or incomplete, the preparer must make reasonable inquiries and document them, and the client's responses, at the time. A 22-year-old claiming sons aged 10 and 11 is inconsistent on its face, so Morgan must ask, for example, how the boys are related to Lee, and record the questions and answers.
+
+```drawing
+id: FIG-REG-00723
+# Lee would have been about 11 when the first boy was born
+text: A timeline. Lee is born. About age 11: The older boy is born. About age 12: The younger boy is born. Age 22: Lee claims both.
+timeline 0..22 pad=40
+- 0 w=300 Lee is born
+- 11 w=360 __About age 11__ ;; The older boy is born
+- 12 ^ w=360 About age 12 ;; The younger boy is born
+- 22 w=300 Age 22 ;; Lee claims both
+```
 
 </MultipleChoice>
 
@@ -1241,6 +1674,21 @@ Lee is the salaried bookkeeper of Polar Co., a corporation, and prepares Polar's
   > The aiding and abetting penalty is \$1,000 per document, or \$10,000 when the document relates to a corporation's tax, as Polar's return does.
 
 The aiding and abetting penalty applies to anyone, not only a tax return preparer, who helps prepare a return or other document knowing it will be used to understate tax. The penalty is \$1,000 per document, or \$10,000 if the document relates to a corporation's tax. Lee prepared Polar's return for her regular employer, so she is not a tax return preparer and the preparer understatement penalties do not apply to her, but she knowingly helped prepare a return that understates a corporation's tax, so she faces a \$10,000 penalty.
+
+```drawing
+id: FIG-REG-00724
+# Lee is not a tax return preparer, but this rule is for all
+text: A table. Who can owe it, Preparer penalties: Paid preparers; Aiding and abetting: Anyone who helps knowingly. Lee, a salaried employee, Preparer penalties: Not covered; Aiding and abetting: Covered. Penalty, Preparer penalties: $0; Aiding and abetting: $10,000, for a corporation.
+table | Preparer penalties | Aiding and abetting
+- Who can owe it | Paid preparers | __Anyone who helps knowingly__
+- Lee, a salaried employee | Not covered | Covered
+- (total) Penalty | $0 | $10,000, for a corporation
+[phone]
+table | As a preparer | For aiding
+- Who can owe it | Paid preparers | __Anyone__
+- Lee, an employee | Not covered | Covered
+- (total) Penalty | $0 | $10,000
+```
 
 </MultipleChoice>
 
@@ -1279,6 +1727,20 @@ Kai, an unenrolled preparer who is not a CPA, has for four filing seasons prepar
 
 The Internal Revenue Code lets the United States, at the IRS's request, sue a tax return preparer in federal district court for an injunction. A preparer who has engaged in conduct subject to understatement or compliance penalties can be ordered to stop that conduct, and one who has done so continually or repeatedly can be barred from acting as a tax return preparer if a narrower order would not suffice. Kai's four seasons of penalized returns fit that description. Penalties alone, a client's Tax Court case, and a board of accountancy cannot stop him from preparing returns.
 
+```drawing
+id: FIG-REG-00725
+# Four seasons of penalties did not stop Kai
+text: A timeline. Season 1. Season 2. Season 3. Season 4. A court order: He has to stop. A period: Penalties, and he keeps preparing returns. A period: Barred.
+timeline 0..10
+- 1 w=260 Season 1
+- 2.8 w=260 Season 2
+- 4.6 w=260 Season 3
+- 6.4 w=260 Season 4
+- 8.4 w=330 __A court order__ ;; He has to stop
+- span gray 0.4..8.4 Penalties, and he keeps preparing returns
+- span green 8.4..10 Barred
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00022">
@@ -1295,6 +1757,16 @@ Casey, a paid preparer, willfully adds fictitious charitable deductions to the r
   > Criminal prosecution does not depend on a civil penalty. The government may prosecute whether or not the IRS has assessed one.
 
 The Internal Revenue Code makes it a felony to willfully aid or assist in, or advise on, the preparation of a return that is false or fraudulent as to any material matter, whether or not the taxpayer knows of the falsity. The punishment is a fine and up to 3 years in prison. Casey added the fictitious deductions willfully, so each false return exposes her to prosecution, separately from any civil willful understatement penalty.
+
+```drawing
+id: FIG-REG-00726
+# A false return is the more serious crime
+text: Bars to compare. Preparing a false return: a felony: Up to 3 years in prison. Disclosing a client's information: a misdemeanor: Up to 1 year.
+stack max=3 Preparing a false return: a felony
+- green 3 __Up to 3 years in prison__
+stack max=3 Disclosing a client's information: a misdemeanor
+- gray 1 Up to 1 year
+```
 
 </MultipleChoice>
 
@@ -1335,6 +1807,16 @@ In an examination of Bear Co.'s return, an IRS agent properly and lawfully asks 
 
 Circular 230 requires a practitioner, on a proper and lawful request by the IRS, to promptly submit records or information in any matter before the IRS, unless the practitioner believes in good faith and on reasonable grounds that they are privileged. Bear's preference for a summons is not a reason to delay, and the CPA has no reason to think the journals are privileged, so she must provide them promptly.
 
+```drawing
+id: FIG-REG-00727
+# What Bear would prefer is not one of the questions
+text: Questions in order. Is the request lawful? If no: She can refuse. Are the journals not privileged? If no: She can refuse. At the end: Hand them over promptly.
+stairs
+- Is the request // lawful? | No > She can refuse
+- Are the journals // not privileged? | No > She can refuse
+- (end) Hand them over // promptly
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00024">
@@ -1351,6 +1833,23 @@ A CPA signs Grizzly Inc.'s current-year return as its preparer for a \$1,600 fee
   > This is the minimum willful or reckless understatement penalty. The CPA believed the position had substantial authority and disclosed it, so nothing suggests willfulness or recklessness.
 
 For a tax shelter or reportable transaction, a position is unreasonable unless the preparer reasonably believes it is more likely than not to be sustained, and disclosure does not change that. The CPA concluded that the position fell short of that standard, so it was unreasonable, and without reasonable cause the unreasonable position penalty applies. The penalty is the greater of \$1,000 or 50% of the income derived from the return. Half of \$1,600 is \$800, so the \$1,000 minimum controls.
+
+```drawing
+id: FIG-REG-00728
+# For a tax shelter, disclosing is not enough
+text: A table. What it needs, An ordinary position: A reasonable basis; A tax shelter: More likely than not. Does this one have it?, An ordinary position: Yes; A tax shelter: No. Penalty, An ordinary position: $0; A tax shelter: $1,000. Half of the $1,600 fee is only $800, so the $1,000 minimum applies.
+table With substantial authority, and disclosed | An ordinary position | A tax shelter
+- What it needs | A reasonable basis | More likely than not
+- Does this one have it? | Yes | __No__
+- (total) Penalty | $0 | $1,000
+small Half of the $1,600 fee is only $800, so the $1,000 minimum applies.
+[phone]
+table Once disclosed | Ordinary | Shelter
+- It needs | A reasonable basis | More likely than not
+- It has that? | Yes | __No__
+- (total) Penalty | $0 | $1,000
+small Half of the $1,600 fee is only $800, so the $1,000 minimum applies.
+```
 
 </MultipleChoice>
 
@@ -1369,6 +1868,19 @@ Kodiak Inc. ends its engagement with its CPA after she files Kodiak's current-ye
 
 Two different rules apply. Under Circular 230, a practitioner must promptly return a client's records on request, which the CPA did, and she may keep copies if she wishes. Under the Code's preparer compliance rules, a tax return preparer is penalized for failing to keep a copy of each return prepared, or a list of the returns with each taxpayer's name and identifying number, for 3 years. Returning Kodiak's records does not relieve the CPA of that duty.
 
+```drawing
+id: FIG-REG-00729
+# Records go back, but the CPA still has to keep a trace
+text: Goes back to Kodiak: Bank statements; Invoices; Prior-year returns. Stays for 3 years: A copy of the return, or a list of the returns.
+buckets
+- Goes back to Kodiak
+  - Bank statements
+  - Invoices
+  - Prior-year returns
+- __Stays for 3 years__
+  - A copy of the return, // or a list of the returns
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00026">
@@ -1385,6 +1897,16 @@ Priya, an enrolled agent, willfully understated a client's tax on a current-year
   > OPR may suspend Priya and add a monetary penalty of up to the gross income derived from the conduct, the \$8,000 fee, on top of the Code penalty.
 
 For disreputable conduct, OPR may censure, suspend, or disbar a practitioner, and it may impose a monetary penalty alone or in addition to another sanction, up to the gross income derived from the conduct. Priya derived \$8,000 from the return, so OPR may suspend her and impose a monetary penalty of up to \$8,000. The \$6,000 willful understatement penalty, the greater of \$5,000 or 75% × \$8,000, is a separate Code penalty and neither bars nor limits the Circular 230 sanction.
+
+```drawing
+id: FIG-REG-00730
+# One false return, and two separate penalties
+text: Priya's false return: Her fee was $8,000: The Code: $6,000 preparer penalty; Circular 230: Up to $8,000 more, and a suspension.
+tree
+- Priya's false return ;; Her fee was $8,000
+  - The Code ;; $6,000 preparer penalty
+  - Circular 230 ;; __Up to $8,000 more__, and a suspension
+```
 
 </MultipleChoice>
 
@@ -1403,6 +1925,17 @@ Polar Co. pays an outside consultant \$4,000 to advise on a single \$150,000 ded
 
 A paid adviser who neither prepares nor signs a return is a nonsigning preparer if the advice concerns a substantial portion of it. A portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return. The \$150,000 deduction is under \$400,000 but is 25% of the \$600,000 of gross income, so it falls outside the safe harbor, and the \$31,500 of tax it saved is half the \$63,000 of tax the return shows, so it is substantial. Because the undisclosed position lacked substantial authority, the unreasonable position penalty applies: the greater of \$1,000 or 50% × \$4,000, which is \$2,000. The \$31,500 of tax saved shows that the portion is substantial, but it does not enter the penalty computation.
 
+```drawing
+id: FIG-REG-00731
+# The deduction is too big for the safe harbor
+text: Bars to compare. The line: 20% of $600,000 of gross income: $120,000. The deduction: 25% of it: $150,000. So the consultant is a preparer, and owes half of the $4,000 fee: $2,000.
+stack max=150000 The line: 20% of $600,000 of gross income
+- gray 120000 $120,000
+stack max=150000 The deduction: 25% of it
+- green 150000 __$150,000__
+small So the consultant is a preparer, and owes half of the $4,000 fee: $2,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00028">
@@ -1420,6 +1953,16 @@ Derek, a paid preparer, recklessly disregarded the regulations in claiming a ded
 
 The willful or reckless understatement penalty applies when an understatement results from a willful attempt to understate tax or from a reckless or intentional disregard of rules or regulations. The penalty is the greater of \$5,000 or 75% of the income derived from the return. 75% × \$4,000 = \$3,000, so the \$5,000 minimum controls. No unreasonable position penalty was assessed, so there is nothing to subtract.
 
+```drawing
+id: FIG-REG-00732
+# 75% of a small fee is less than the $5,000 minimum
+text: Bars to compare. 75% of the $4,000 fee: $3,000. The least that the penalty can be: $5,000.
+stack max=5000 75% of the $4,000 fee
+- gray 3000 $3,000
+stack max=5000 The least that the penalty can be
+- green 5000 __$5,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00029">
@@ -1436,5 +1979,14 @@ Without her clients' written consent, Taylor, a paid preparer, sold the names, i
   > This charges \$250 for each of the 60 disclosures without applying the \$10,000 annual cap.
 
 The Code imposes a civil penalty of \$250 for each unauthorized disclosure or use of return information, up to \$10,000 a year. Taylor's 60 disclosures would come to 60 × \$250 = \$15,000, so the cap limits the penalty to \$10,000. Knowing or reckless disclosure is also a criminal misdemeanor punishable by a fine of up to \$1,000, up to 1 year in prison, or both, but that criminal penalty is not part of the civil amount.
+
+```drawing
+id: FIG-REG-00733
+# The yearly limit cuts off the last $5,000
+text: A bar. 60 disclosures at $250 each: $15,000: $10,000 (the most for one year) and $5,000 (over the limit).
+stack max=15000 60 disclosures at $250 each: $15,000
+- green 10000 $10,000 ;; The most for one year
+- (hatch) 5000 $5,000 ;; Over the limit
+```
 
 </MultipleChoice>

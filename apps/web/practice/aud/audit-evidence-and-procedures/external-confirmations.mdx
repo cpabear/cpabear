@@ -27,6 +27,21 @@ Kodiak Corp., a nonissuer, has material receivables from 600 customers that the 
 
 AU-C 330 presumes that the auditor of a nonissuer will confirm accounts receivable unless the overall balance is immaterial, confirmation procedures would be ineffective, or the assessed risk of material misstatement is low and other planned substantive procedures address that risk. Kodiak's receivables are material, so the first exception does not apply, but the risk is assessed as low and the auditor plans to examine subsequent cash receipts and perform substantive analytical procedures, so the third one does. The auditor may omit confirmation and documents the reason. The number of customers does not affect the answer.
 
+```drawing
+id: FIG-AUD-01013
+# One of the three exceptions is enough
+text: A table. The balance is immaterial: No: they are material. Confirming would be ineffective: Nothing suggests it. Low risk, tested in other ways: Yes: write down why.
+table Exception | Kodiak's receivables
+- The balance is immaterial | No: they are material
+- Confirming would be ineffective | Nothing suggests it
+- Low risk, tested in other ways | __Yes: write down why__
+[phone]
+table Exception | Kodiak
+- Immaterial balance | No
+- Ineffective requests | No sign of it
+- Low risk, other tests | __Yes: document it__
+```
+
 </MultipleChoice>
 
 ## Issuers: PCAOB AS 2310 {/* #issuers-pcaob-as-2310 */}
@@ -47,6 +62,17 @@ Customers of Polar Inc., an issuer, do not answer confirmation requests or allow
   > When the auditor responds to a significant risk involving cash or receivables without confirming or using direct access, AS 2310 requires the auditor to communicate that response to the audit committee.
 
 AS 2310 requires the auditor of an issuer to confirm accounts receivable or to obtain the evidence by directly accessing information held by a knowledgeable external source. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as comparing cash received after year-end with remittance advices and shipping documents. Because the auditor responded to a significant risk involving receivables without confirmation or direct access, AS 2310 also requires the auditor to communicate that response to the audit committee.
+
+```drawing
+id: FIG-AUD-01014
+# A significant risk adds one more step
+text: Questions in order. Do the customers answer requests? If yes: Confirm. Do they allow direct access? If yes: Use direct access. Is the risk a significant one? If no: Other procedures are enough. At the end: Also tell the audit committee.
+fork
+- Do the customers answer requests? | Yes > Confirm
+- Do they allow direct access? | Yes > Use direct access
+- Is the risk a significant one? | No > Other procedures are enough
+- (end) Also tell the audit committee
+```
 
 </MultipleChoice>
 
@@ -69,6 +95,21 @@ Grizzly Inc., a nonissuer, has ten large, material customer balances with a high
 
 Both forms of positive request ask the customer to reply in every case. A blank (open) form leaves the amount out, so the customer must look up and state what it owes, and the reply reflects the customer's own records rather than agreement with Grizzly's figure. That makes it the most reliable form, the one for high-risk, material balances. It usually draws fewer replies, so the auditor plans to follow up on nonresponses and perform alternative procedures. A formatted form invites a respondent to agree without checking, as two of these customers did last year, and a negative form is the weakest of all.
 
+```drawing
+id: FIG-AUD-01015
+# This year, the customer has to look it up
+text: Two requests from Grizzly. Last year's showed the recorded balance and asked whether the customer agreed, and two customers signed wrong balances. This year's leaves the amount empty, so the answer comes from the customer's own records.
+[left 50]
+doc Last year ;; Formatted
+- Amount you owe Grizzly | Wrong balance
+- Do you agree? | Yes
+note __=yellow Two signed without checking__
+[right]
+doc This year ;; Blank
+- Amount you owe Grizzly | $______
+note The customer's own records answer
+```
+
 </MultipleChoice>
 
 ## Negative Confirmations {/* #negative-confirmations */}
@@ -89,6 +130,18 @@ Kodiak Corp., a nonissuer, has 2,500 small, similar retail accounts with a low a
   > Positive requests for large balances and negative requests for many small ones are a common combination. The positive requests do not affect whether the negative ones may stand alone.
 
 Under AICPA standards, negative confirmations may be the only substantive procedure for an assertion only when all four conditions are met: a low assessed risk of material misstatement with evidence that the relevant controls operate effectively, a large number of small, homogeneous balances, a very low expected exception rate, and no known circumstances that would cause recipients to disregard the requests. Kodiak's facts meet the first two, and an expected low exception rate meets the third. Customers known to discard Kodiak's mail fail the fourth, because their silence would be treated as agreement although no one read the request. Under PCAOB standards, negative confirmations could never stand alone.
+
+```drawing
+id: FIG-AUD-01016
+# Silence means nothing when no one opens the mail
+text: Questions in order. Is the risk low, and do controls work? If no: Not alone. Are there many small, similar balances? If no: Not alone. Are very few exceptions expected? If no: Not alone. Will customers read the requests? (Most throw them away). If no: Not alone. At the end: Negative requests may stand alone.
+fork
+- Is the risk low, and do controls work? | No > Not alone
+- Are there many small, similar balances? | No > Not alone
+- Are very few exceptions expected? | No > Not alone
+- Will customers read the requests? ;; Most throw them away | No > __Not alone__
+- (end) Negative requests may stand alone
+```
 
 </MultipleChoice>
 
@@ -111,6 +164,15 @@ At December 31, Year 2, Panda Industries has finished goods costing \$640,000 at
 
 Confirmations reach well beyond receivables. Inventory held by others, such as goods in a public warehouse or with consignees, is confirmed with the party holding it, which states the quantities it holds for the entity. Panda keeps title to consigned goods until the retailers sell them, so the goods belong in Panda's inventory, and the retailers are the external sources that know what is on their shelves. Shipping records and reports routed through Panda are Panda's own or under its control, and a receivable confirmation asks about goods already sold. The goods in Panda's own warehouse were covered by the count the auditor observed.
 
+```drawing
+id: FIG-AUD-01017
+# The count covers only Panda's own warehouse
+text: A bar. Panda's finished goods: $1,100,000 (own warehouse: counted) and $640,000 (three retailers: confirm quantities).
+stack max=1740000 Panda's finished goods
+- gray 1100000 $1,100,000 ;; Own warehouse: counted
+- green 640000 $640,000 ;; Three retailers: __confirm quantities__
+```
+
 </MultipleChoice>
 
 ## Maintaining Control Over the Process {/* #maintaining-control-over-the-process */}
@@ -131,6 +193,18 @@ Bear Co.'s bank answers confirmation requests only if an authorized Bear officer
   > A statement that passes through Bear's hands is not a direct written response from the bank to the auditor, so it is not an external confirmation.
 
 The value of a confirmation depends on management having no chance to intercept, alter, or fabricate it, so the auditor controls the process from start to finish: it selects the items, prepares the requests, verifies contact details independently, sends the requests directly, and receives the responses directly. The client may authorize a request, and banks often require its consent, but the client does not send it. Here Bear's treasurer signs, the auditor mails the request to an address it has verified, and the bank replies to the auditor.
+
+```drawing
+id: FIG-AUD-01018
+# Once signed, the request stays out of Bear's hands
+text: A timeline. Bear: Signs the request. Auditor: Sends it. Bank: Answers it. Auditor: Receives the reply. A period: The auditor's control.
+timeline 0..3 pad=60
+- 0 w=300 Bear ;; Signs the request
+- 1 w=300 Auditor ;; Sends it
+- 2 w=300 Bank ;; Answers it
+- 3 w=300 Auditor ;; Receives the reply
+- span green 0.5..3 The auditor's control
+```
 
 </MultipleChoice>
 
@@ -153,6 +227,17 @@ Management of Grizzly Inc., a nonissuer, unreasonably refuses to let the auditor
 
 When management refuses to allow a confirmation, the auditor asks why, evaluates the implications for the assessed risks, including fraud risk, and performs alternative procedures. If the refusal is unreasonable, or alternative procedures cannot provide sufficient evidence, the auditor communicates with those charged with governance and considers the effect on the audit and the opinion. Here both happened. The audit committee was told, but the auditor still lacks sufficient appropriate evidence about material balances, which is a scope limitation. Because the possible effects are material but not pervasive, the auditor expresses a qualified opinion. If they were also pervasive, a disclaimer would follow.
 
+```drawing
+id: FIG-AUD-01019
+# What the missing evidence does to the opinion
+text: Questions in order. Is there enough evidence from elsewhere? If yes: No scope limitation. Could the effects be material? If no: Unmodified opinion. Could they be pervasive? If yes: Disclaimer. At the end: Qualified opinion.
+fork
+- Is there enough evidence from elsewhere? | Yes > No scope limitation
+- Could the effects be material? | No > Unmodified opinion
+- Could they be pervasive? | Yes > Disclaimer
+- (end) Qualified opinion
+```
+
 </MultipleChoice>
 
 ## Is the Response Reliable? {/* #is-the-response-reliable */}
@@ -173,6 +258,16 @@ Instead of returning a positive confirmation request, the controller of a Panda 
   > An oral response is not an external confirmation. The auditor can ask the customer to reply in writing directly to the auditor and, if no written reply arrives, obtain the evidence another way.
 
 An external confirmation is audit evidence obtained as a direct written response to the auditor from a third party. A phone call, however credible the caller, does not meet that definition. The auditor can ask the controller to send a written reply directly to the auditor. If none arrives, the auditor obtains the evidence another way, as it would for a nonresponse, for example by examining cash received from the customer after year-end and the related shipping documents. Because no response was judged necessary, those alternative procedures can provide the evidence.
+
+```drawing
+id: FIG-AUD-01020
+# The phone call fails one test of a confirmation
+text: A table. From a third party: Yes. Straight to the auditor: Yes. In writing: No.
+table What a confirmation is | The call
+- From a third party | Yes
+- Straight to the auditor | Yes
+- In writing | __=yellow No__
+```
 
 </MultipleChoice>
 
@@ -205,6 +300,27 @@ By what amount do these responses show that Bear's receivables are overstated?
 
 Not every exception is a misstatement. The check mailed December 31 is a timing difference: Bear correctly carried the receivable until the cash arrived. The goods shipped FOB shipping point are a timing difference on the customer's side, since Bear's sale was complete at shipment. The disputed invoice is resolved in Bear's favor by the customer's own signed delivery receipt. The rebate Bear agreed to but never recorded and the shipment billed twice are misstatements: \$9,000 + \$6,000 = \$15,000. The auditor proposes the adjustment and considers why Bear's controls missed both errors.
 
+```drawing
+id: FIG-AUD-01021
+# In each difference, whose records are right?
+text: A table. Check in the mail, Bear's records: Right; Overstated by: $0. Signed for, but disputed, Bear's records: Right; Overstated by: 0. Goods on the way, Bear's records: Right; Overstated by: 0. Rebate not recorded, Bear's records: Wrong; Overstated by: 9,000. Shipment billed twice, Bear's records: Wrong; Overstated by: 6,000. Misstatement, Overstated by: $15,000.
+table Difference | Bear's records | Overstated by
+- Check in the mail | Right | $0
+- Signed for, but disputed | Right | 0
+- Goods on the way | Right | 0
+- Rebate not recorded | Wrong | 9,000
+- Shipment billed twice | Wrong | 6,000
+- (total) Misstatement | | $15,000
+[phone]
+table Difference | Bear is | Misstated
+- Check in the mail | Right | $0
+- Disputed | Right | 0
+- On the way | Right | 0
+- Rebate | Wrong | 9,000
+- Billed twice | Wrong | 6,000
+- (total) Total | | $15,000
+```
+
 </MultipleChoice>
 
 ## Nonresponses {/* #nonresponses */}
@@ -226,6 +342,18 @@ The auditor judged a positive response necessary to confirm the terms of a large
 
 When a positive request goes unanswered, the auditor ordinarily follows up and then performs alternative procedures, such as examining cash received after year-end. The exception is a response the auditor has decided is necessary to obtain sufficient appropriate evidence, as when the risk lies in the terms of a large, unusual sale. Kodiak's own documents and later payments cannot show that no side agreement exists, so alternative procedures will not provide that evidence. Without the response, the auditor determines the implications for the audit and the opinion, which can lead to a modified opinion because of a scope limitation. The January payment supports the existence of part of the receivable but says nothing about the terms.
 
+```drawing
+id: FIG-AUD-01022
+# The payment proves the debt, but not the terms
+text: The January payment shows: Part of the receivable is real. Only the distributor's reply shows: What was agreed; That there is no side agreement.
+buckets
+- The January payment shows
+  - Part of the receivable is real
+- Only the distributor's reply shows
+  - __What was agreed__
+  - That there is no side agreement
+```
+
 </MultipleChoice>
 
 ## AICPA and PCAOB Requirements Compared {/* #aicpa-and-pcaob-requirements-compared */}
@@ -246,5 +374,19 @@ Polar Inc., an issuer, and Bear Co., a nonissuer, each hold material cash balanc
   > Under both standards, a response that differs from the records is investigated, because not every exception is a misstatement.
 
 The two sets of standards agree on most of the confirmation process: the auditor controls the requests and responses, evaluates any refusal by management, and investigates exceptions. They differ on what must be confirmed. AS 2310 requires the auditor of an issuer to confirm cash and cash equivalents held by third parties or to obtain the evidence by directly accessing the information an external source holds. Current AICPA standards create a presumption only for accounts receivable, and bank confirmations, though standard practice in a nonissuer audit, are not required. SAS 150 adds a requirement to confirm cash held by third parties, but only once it takes effect. The electronic platform does not change either requirement.
+
+```drawing
+id: FIG-AUD-01023
+# The difference lies in the cash, not the receivables
+text: A table. Receivables, Polar, an issuer: Yes; Bear, a nonissuer: Presumed. Cash at banks, Polar, an issuer: Yes, or by direct access; Bear, a nonissuer: No.
+table Must be confirmed? | Polar, an issuer | Bear, a nonissuer
+- Receivables | Yes | Presumed
+- Cash at banks | __Yes, or by direct access__ | No
+[phone]
+table Confirm? | Polar: issuer | Bear: not one
+- Receivables | Yes | Presumed
+- Cash at banks | __Yes__ | No
+small For cash, direct access to the bank's records also works.
+```
 
 </MultipleChoice>

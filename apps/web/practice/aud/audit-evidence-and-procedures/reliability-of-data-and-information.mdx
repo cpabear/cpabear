@@ -48,6 +48,16 @@ Grizzly Inc., an issuer, downloads transaction data from its bank to a shared dr
 
 External information that reaches the auditor through the company sits between internal and external evidence: it began with an independent source, but the company could have altered it along the way. PCAOB amendments to AS 1105 set out the auditor's responsibilities. The auditor understands where the information came from and how the company received, maintained, and processed it, and then either tests the company's controls over that information or tests the information to determine whether the company modified it, for example by comparing it with the same data obtained directly from the bank. Because Grizzly's staff can edit the files, treating them as bank evidence or relying on a representation would not do.
 
+```drawing
+id: FIG-AUD-00984
+# Grizzly could have edited the files
+text: Bank data on a shared drive: One of the two is enough: Test Grizzly's controls; Test the data: Compare with the bank's copy.
+tree
+- Bank data on a shared drive ;; __One of the two is enough__
+  - Test Grizzly's controls
+  - Test the data ;; Compare with the bank's copy
+```
+
 </MultipleChoice>
 
 ## Agreeing Information to Original Sources {/* #agreeing-information-to-original-sources */}
@@ -68,6 +78,18 @@ The total of Bear Co.'s receivables aging report agrees with the general ledger.
   > A comparison with last year might hint at a shift, but an analytic cannot show which invoices, if any, sit in the wrong category.
 
 The most direct procedure for testing the accuracy of data is to select items and agree their key fields, such as date, amount, customer, and description, to the original source documents. In an aging report, the date decides the aging category, so the auditor agrees a selection of invoices, with their aging categories, to the invoices and shipping documents. The selection should reach different customers, aging categories, and dollar ranges, plus any large or unusual items. A total that agrees with the ledger shows that the report is complete in total, but not that each invoice sits in the right category.
+
+```drawing
+id: FIG-AUD-00985
+# The total agrees, and the categories can still be wrong
+text: Two bars of the same length for Bear's receivables. By invoice date, a large part is old. In the report, a smaller part is, because some old invoices are shown as newer. The total is the same.
+stack max=100 By invoice date
+- gray 60 Newer
+- green 40 Older
+stack max=100 In the aging report
+- gray 78 Newer
+- green 22 Older
+```
 
 </MultipleChoice>
 
@@ -90,6 +112,17 @@ Kodiak Corp.'s fiscal year runs from January 1 through December 31, Year 2. The 
 
 When data come from a query, the auditor validates the criteria that produced them: reviewing the query logic, testing boundary conditions such as date ranges and account codes, reperforming the extraction, and looking for filters that could leave out relevant transactions. A filter of "after January 1" and "before December 31" excludes both boundary dates, so every sale dated on the first or last day of the year is missing. The auditor has the criteria corrected to on or after January 1 and on or before December 31, reperforms the extraction, and compares the result with the original extract.
 
+```drawing
+id: FIG-AUD-00986
+# Two days of sales fall outside the filter
+text: A timeline. January 1: Left out. December 31: Left out. A period: Between the two dates. Use "on or after" and "on or before".
+timeline 0..12 pad=60
+- 0 w=420 January 1 ;; __=yellow Left out__
+- 12 w=420 December 31 ;; __=yellow Left out__
+- span green 0.4..11.6 Between the two dates
+small Use "on or after" and "on or before".
+```
+
 </MultipleChoice>
 
 ## Reconciling to Control Totals {/* #reconciling-to-control-totals */}
@@ -110,6 +143,18 @@ The auditor extracts Polar Inc.'s 22,600 purchase transactions for the year from
   > Agreeing totals cannot show that a recorded purchase is genuine. A fabricated purchase in the system would appear in both the ledger and the extract. Authenticity is tested by agreeing records to legitimate support.
 
 Reconciling an extract to control totals in the source system shows that the extraction did not drop or add records. The auditor compares the extract's dollar total with the general ledger and its record count with the source system's count, and investigates any difference. When both agree, the extract is complete and accurate in total, though not yet at the level of individual records: a changed field in one record, such as a vendor number, leaves both totals unchanged, and purchases missing from both the system and the ledger would not show up. The 8% increase in purchases plays no part in the conclusion.
+
+```drawing
+id: FIG-AUD-00987
+# What two matching totals leave open
+text: They show: No record dropped or added. They cannot show: A wrong vendor number in one record; A purchase missing from the system too.
+buckets
+- They show
+  - No record dropped or added
+- They cannot show
+  - __A wrong vendor number in one record__
+  - A purchase missing from the system too
+```
 
 </MultipleChoice>
 
@@ -132,6 +177,21 @@ An extract of Sloth Security's vendor payments, for a duplicate payment test, ag
 
 Record counts catch dropped or added records and dollar totals catch changed amounts, but neither moves when a field that is not an amount changes. A hash total, the sum of a field that has no meaning as a total, such as invoice or vendor numbers, does. Here the count and the dollar total agree, but the two sums of invoice numbers differ, so at least one invoice number in the extract differs from the system's, which matters directly to a test that looks for duplicate invoices. The sum means nothing in itself, so its difference is never compared with materiality. The auditor compares the files record by record to find the change and learns why before relying on the extract.
 
+```drawing
+id: FIG-AUD-00988
+# Only the sum of invoice numbers sees the change
+text: A table. Record count: Agrees. Dollar total: Agrees. Sum of invoice numbers: 2,246 more.
+table Control total | Extract against the system
+- Record count | Agrees
+- Dollar total | Agrees
+- Sum of invoice numbers | __=yellow 2,246 more__
+[phone]
+table Control total | Extract
+- Record count | Agrees
+- Dollar total | Agrees
+- Sum of invoice numbers | __=yellow 2,246 more__
+```
+
 </MultipleChoice>
 
 ## Testing Completeness in More Detail {/* #testing-completeness-in-more-detail */}
@@ -152,6 +212,19 @@ Panda Industries' system numbers each cash receipt when it is recorded, and the 
   > Date range coverage detects a truncated period, such as data that starts February 1. It cannot find individual payments missing from inside the period.
 
 Totals and record counts can agree with the system while items are missing from both, so the auditor also tests completeness more finely. Record counts compared with the system's log find missing or duplicated records, date range coverage finds truncated periods, and sequence gap analysis finds missing or renumbered documents. All three compare the data with Panda's own records, and a payment that was never recorded is in none of them. Cross-referencing the population to an independent source, here the deposits on Panda's bank statements, finds items recorded in one place but missing from the other.
+
+```drawing
+id: FIG-AUD-00989
+# A payment never recorded leaves no gap in the numbers
+text: Two lists. The bank statement shows a deposit that is not in the cash receipts journal. Going from the bank's deposits to the journal finds it.
+svg h=350
+<text x="0" y="38" font-weight="600">Bank deposits</text><path d="M0 58H560" stroke="var(--text)" stroke-width="3" /><text x="1120" y="38">Cash receipts journal</text><path d="M1120 58H1680" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="560" height="40" fill="var(--line)" /><rect x="1120" y="78" width="560" height="40" fill="var(--line)" /><path d="M574 98H1106M1092 86L1106 98L1092 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="560" height="40" fill="var(--green)" /><rect x="1122" y="136" width="556" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M574 154H1106M1092 142L1106 154L1092 166" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="190" width="560" height="40" fill="var(--line)" /><rect x="1120" y="190" width="560" height="40" fill="var(--line)" /><path d="M574 210H1106M1092 198L1106 210L1092 222" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="246" width="560" height="40" fill="var(--line)" /><rect x="1120" y="246" width="560" height="40" fill="var(--line)" /><path d="M574 266H1106M1092 254L1106 266L1092 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="560" height="40" fill="var(--line)" /><rect x="1120" y="302" width="560" height="40" fill="var(--line)" /><path d="M574 322H1106M1092 310L1106 322L1092 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small The journal's own numbers run on without a gap.
+[phone]
+svg h=350
+<text x="0" y="38" font-weight="600">Bank deposits</text><path d="M0 58H290" stroke="var(--text)" stroke-width="3" /><text x="470" y="38">Cash receipts journal</text><path d="M470 58H760" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="290" height="40" fill="var(--line)" /><rect x="470" y="78" width="290" height="40" fill="var(--line)" /><path d="M304 98H456M442 86L456 98L442 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="290" height="40" fill="var(--green)" /><rect x="472" y="136" width="286" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M304 154H456M442 142L456 154L442 166" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="190" width="290" height="40" fill="var(--line)" /><rect x="470" y="190" width="290" height="40" fill="var(--line)" /><path d="M304 210H456M442 198L456 210L442 222" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="246" width="290" height="40" fill="var(--line)" /><rect x="470" y="246" width="290" height="40" fill="var(--line)" /><path d="M304 266H456M442 254L456 266L442 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="290" height="40" fill="var(--line)" /><rect x="470" y="302" width="290" height="40" fill="var(--line)" /><path d="M304 322H456M442 310L456 322L442 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small The journal's own numbers run on without a gap.
+```
 
 </MultipleChoice>
 
@@ -184,6 +257,23 @@ What amount should the auditor compute as Cub's allowance for credit losses?
 
 A spreadsheet total that agrees with the ledger proves little, because the ledger entry was made from the spreadsheet. The auditor agrees the inputs to their sources, which was done here, then recomputes the result and looks for typed-in values and formula errors. Two errors appear: the 61-90 days cell shows a typed-in \$18,000 instead of \$250,000 × 10% = \$25,000, and the total's range stops before the over-90 row. Recomputed, the allowance is \$20,000 + \$24,000 + \$25,000 + \$64,000 = \$133,000, so the recorded \$62,000 is understated by \$71,000. Last year's allowance does not enter the computation.
 
+```drawing
+id: FIG-AUD-00990
+# What the two errors left out of the allowance
+text: A running total: Recorded, $62,000; typed-in cell, plus $7,000; row not added, plus $64,000; recomputed, $133,000.
+bridge h=360 $
+- (start) Recorded | 62000
+- Typed-in // cell | 7000
+- Row not // added | 64000
+- (total) Recomputed | 133000
+[phone]
+table | Amount
+- Recorded | $62,000
+- Typed-in cell | __7,000__
+- Over 90 days, not added | __64,000__
+- (total) Recomputed | $133,000
+```
+
 </MultipleChoice>
 
 ## IT General Controls Over Data-Generating Systems {/* #it-general-controls-over-data-generating-systems */}
@@ -204,6 +294,21 @@ In April, Kodiak Corp. put a purchased payroll application into use without test
   > IT operations make sure batch jobs, interfaces, and backups run completely and correctly. The IT manager reviews the nightly logs, so the application's runs are monitored.
 
 The reliability of electronic data depends on the IT general controls over the systems that produce it. Access controls limit who can change data, program change management keeps changes to existing systems from corrupting data or altering logic, IT operations make sure scheduled jobs and interfaces run completely and correctly, and program development makes sure new applications are tested before they go live. Kodiak's untested new payroll application is a program development deficiency. Payroll data from April on are less reliable, so the auditor tests them more extensively, obtains them from another source, or relies less on procedures that depend on them.
+
+```drawing
+id: FIG-AUD-00991
+# A new program went live untested
+text: A table. Access: Payroll staff only. Operations: Logs reviewed. Program development: Not tested before use.
+table Area of control | At Kodiak
+- Access | Payroll staff only
+- Operations | Logs reviewed
+- Program development | __=yellow Not tested before use__
+[phone]
+table Area | At Kodiak
+- Access | Limited
+- Operations | Logs reviewed
+- Development | __=yellow Not tested__
+```
 
 </MultipleChoice>
 
@@ -226,6 +331,16 @@ Polar Inc. estimates its warranty reserve with its own machine learning model. T
 
 Information produced with technology is only as reliable as its inputs, its logic, and the controls over it. The typical procedures are to understand the technology, validate the inputs, test the processing, assess the controls, compare the outputs with independent expectations, and involve specialists for complex models. Testing the processing means recalculating or reperforming what the tool does, where possible. Agreeing input data to claim forms validates inputs, evaluating change approval assesses controls, and comparing the estimate with an expectation compares outputs. Each is useful, but only recalculation tests the processing itself.
 
+```drawing
+id: FIG-AUD-00992
+# Only recalculating looks inside the model
+text: A timeline. Claims data: Agree to claim forms. Model: Recalculate. Estimate: Compare with past claims.
+timeline 0..2 pad=60
+- 0 w=420 Claims data ;; Agree to claim forms
+- 1 w=420 Model ;; __Recalculate__
+- 2 w=420 Estimate ;; Compare with past claims
+```
+
 </MultipleChoice>
 
 ## Applying the Four Attributes to an AI-Generated Schedule {/* #applying-the-four-attributes-to-an-ai-generated-schedule */}
@@ -247,6 +362,19 @@ Grizzly Inc. uses a generative AI tool to read its lease contracts, some of whic
 
 The auditor asks the same four questions of an AI-generated schedule as of any other. For completeness, the risk is that the tool skipped contracts it could not read, such as poor scans or handwritten amendments, or was never given some contracts. The auditor agrees the number of contracts processed to the contract repository and the tool's error log, and traces recurring payments to lessors in the cash disbursements records to the schedule to find missing leases. Agreeing terms to contracts tests accuracy, comparing the schedule with the run log tests authenticity, and reviewing overrides addresses management bias.
 
+```drawing
+id: FIG-AUD-00993
+# The payments lead to a lease that the tool skipped
+text: Two lists. Cash disbursements show payments to a lessor whose lease is not in the schedule. Going from the payments to the schedule finds the missing lease.
+svg h=350
+<text x="0" y="38" font-weight="600">Lessor payments</text><path d="M0 58H560" stroke="var(--text)" stroke-width="3" /><text x="1120" y="38">Lease schedule</text><path d="M1120 58H1680" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="560" height="40" fill="var(--line)" /><rect x="1120" y="78" width="560" height="40" fill="var(--line)" /><path d="M574 98H1106M1092 86L1106 98L1092 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="560" height="40" fill="var(--line)" /><rect x="1120" y="134" width="560" height="40" fill="var(--line)" /><path d="M574 154H1106M1092 142L1106 154L1092 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="560" height="40" fill="var(--green)" /><rect x="1122" y="192" width="556" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M574 210H1106M1092 198L1106 210L1092 222" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="246" width="560" height="40" fill="var(--line)" /><rect x="1120" y="246" width="560" height="40" fill="var(--line)" /><path d="M574 266H1106M1092 254L1106 266L1092 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="560" height="40" fill="var(--line)" /><rect x="1120" y="302" width="560" height="40" fill="var(--line)" /><path d="M574 322H1106M1092 310L1106 322L1092 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Agreeing the schedule's leases to contracts would not find it.
+[phone]
+svg h=350
+<text x="0" y="38" font-weight="600">Lessor payments</text><path d="M0 58H290" stroke="var(--text)" stroke-width="3" /><text x="470" y="38">Lease schedule</text><path d="M470 58H760" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="290" height="40" fill="var(--line)" /><rect x="470" y="78" width="290" height="40" fill="var(--line)" /><path d="M304 98H456M442 86L456 98L442 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="290" height="40" fill="var(--line)" /><rect x="470" y="134" width="290" height="40" fill="var(--line)" /><path d="M304 154H456M442 142L456 154L442 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="290" height="40" fill="var(--green)" /><rect x="472" y="192" width="286" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M304 210H456M442 198L456 210L442 222" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="246" width="290" height="40" fill="var(--line)" /><rect x="470" y="246" width="290" height="40" fill="var(--line)" /><path d="M304 266H456M442 254L456 266L442 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="290" height="40" fill="var(--line)" /><rect x="470" y="302" width="290" height="40" fill="var(--line)" /><path d="M304 322H456M442 310L456 322L442 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Agreeing the schedule's leases to contracts would not find it.
+```
+
 </MultipleChoice>
 
 ## Reconciliations Produced by Automation {/* #reconciliations-produced-by-automation */}
@@ -267,5 +395,16 @@ Bear Co.'s bank reconciliation software lists only the items it cannot match. Th
   > Old items and items that never clear call for investigation. A ledger entry the software has not matched since March is not a timing difference and could hide an error or a misappropriation.
 
 A reconciliation is only as good as the balances it starts from and the items that reconcile them. With the bank balance agreed to a confirmation, the auditor examines the reconciling items that remain, paying attention to large or old items and to items that never seem to clear. The deposit in transit and the \$96,000 check cleared in early January, which supports them as timing differences, and the service charge is a routine item that Bear records. A ledger entry that has stayed unmatched since March is not a timing difference: it could be an error, a posting that belongs elsewhere, or a concealed misappropriation, so the auditor investigates its source.
+
+```drawing
+id: FIG-AUD-00994
+# The oldest item matters more than the largest
+text: A timeline. March: $4,100 entry. December 31: Still unmatched. A period: Too long for a timing difference. The deposit and the $96,000 check cleared in days.
+timeline 0..12 pad=60
+- 2.5 w=420 March ;; $4,100 entry
+- 12 w=420 December 31 ;; Still unmatched
+- span green 2.5..12 Too long for a timing difference
+small The deposit and the $96,000 check cleared in days.
+```
 
 </MultipleChoice>

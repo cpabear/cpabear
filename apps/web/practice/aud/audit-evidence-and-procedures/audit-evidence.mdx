@@ -27,6 +27,16 @@ Bear Co.'s purchasing manager tells the auditor that the purchasing process has 
 
 Evidence from earlier work is a natural starting point, but it was gathered for an earlier period. Before using the Year 1 understanding, the auditor evaluates whether it remains relevant and reliable, since a change such as a new accounting system, new management, or a new line of business could make it out of date. The auditor learns of changes through inquiry, then confirms what it hears by observation or inspection: here, by walking a Year 2 purchase through the process and comparing what happens with the Year 1 documentation.
 
+```drawing
+id: FIG-AUD-00975
+# The manager's answer is a start, not the end
+text: Questions in order. Does the manager report a change? If yes: Learn the new process. Does a Year 2 purchase go another way? If yes: Learn the new process. At the end: Use the Year 1 understanding.
+fork
+- Does the manager report a change? | Yes > Learn the new process
+- Does a Year 2 purchase go another way? | Yes > Learn the new process
+- (end) Use the Year 1 understanding
+```
+
 </MultipleChoice>
 
 ## Sources of Audit Evidence {/* #sources-of-audit-evidence */}
@@ -69,6 +79,19 @@ Panda Industries uses an AI tool, licensed from a software vendor, to read its 3
 
 Information is not reliable just because software produced it. For a tool's output, the auditor asks about the inputs, the processing, the controls over the tool, and the output risks, and an AI summary carries a particular output risk: plausible but wrong results, such as a commitment the contract does not contain. The direct test is to agree a selection of schedule entries to the contracts themselves, which shows whether the output agrees to its sources. Because a tool can also miss a term, the auditor may also select contracts and trace them to the schedule. Footing tests only arithmetic, and the vendor's general claim is not evidence about this output.
 
+```drawing
+id: FIG-AUD-00976
+# Going back to the contracts finds an invented entry
+text: Two lists. The schedule has five commitments, and the contracts support four of them. Going from each entry of the schedule to its contract finds the one that no contract has.
+svg h=350
+<text x="0" y="38">Contracts</text><path d="M0 58H560" stroke="var(--text)" stroke-width="3" /><text x="1120" y="38" font-weight="600">Schedule</text><path d="M1120 58H1680" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="560" height="40" fill="var(--line)" /><rect x="1120" y="78" width="560" height="40" fill="var(--line)" /><path d="M1106 98H574M588 86L574 98L588 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="560" height="40" fill="var(--line)" /><rect x="1120" y="134" width="560" height="40" fill="var(--line)" /><path d="M1106 154H574M588 142L574 154L588 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="2" y="192" width="556" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="1120" y="190" width="560" height="40" fill="var(--green)" /><path d="M1106 210H574M588 198L574 210L588 222" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="246" width="560" height="40" fill="var(--line)" /><rect x="1120" y="246" width="560" height="40" fill="var(--line)" /><path d="M1106 266H574M588 254L574 266L588 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="560" height="40" fill="var(--line)" /><rect x="1120" y="302" width="560" height="40" fill="var(--line)" /><path d="M1106 322H574M588 310L574 322L588 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Going from the contracts to the schedule finds what the tool left out.
+[phone]
+svg h=350
+<text x="0" y="38">Contracts</text><path d="M0 58H290" stroke="var(--text)" stroke-width="3" /><text x="470" y="38" font-weight="600">Schedule</text><path d="M470 58H760" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="290" height="40" fill="var(--line)" /><rect x="470" y="78" width="290" height="40" fill="var(--line)" /><path d="M456 98H304M318 86L304 98L318 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="290" height="40" fill="var(--line)" /><rect x="470" y="134" width="290" height="40" fill="var(--line)" /><path d="M456 154H304M318 142L304 154L318 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="2" y="192" width="286" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="470" y="190" width="290" height="40" fill="var(--green)" /><path d="M456 210H304M318 198L304 210L318 222" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="246" width="290" height="40" fill="var(--line)" /><rect x="470" y="246" width="290" height="40" fill="var(--line)" /><path d="M456 266H304M318 254L304 266L318 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="290" height="40" fill="var(--line)" /><rect x="470" y="302" width="290" height="40" fill="var(--line)" /><path d="M456 322H304M318 310L304 322L318 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Going from the contracts to the schedule finds what the tool left out.
+```
+
 </MultipleChoice>
 
 ## Sufficiency: How Much Evidence {/* #sufficiency-how-much-evidence */}
@@ -89,6 +112,17 @@ The auditor of Kodiak Partners planned to vouch 60 recorded sales to shipping do
   > Sufficiency cannot rescue poor quality. The auditor needs evidence the clerks cannot shape, such as confirmations sent directly to customers or customers' payments received after year-end.
 
 Sufficiency is the quantity of evidence, and weak controls do mean Kodiak's sales need more evidence. But quantity cannot rescue poor quality: shipping documents the clerks can create or change without approval are internally generated evidence under weak controls, so 120 of them are no more trustworthy than 60. The vouching direction is right for occurrence; what has to change is the source of the evidence. The auditor turns to evidence of higher quality, such as confirmations sent directly to customers or payments customers made after year-end, which the clerks cannot alter.
+
+```drawing
+id: FIG-AUD-00977
+# Twice as many documents, and the same doubt
+text: Bars to compare. The plan: 60 documents that clerks can change. The senior's proposal: 120 documents that clerks can change. Confirmations and later payments are out of the clerks' reach.
+stack max=120 The plan
+- gray 60 60 documents that clerks can change
+stack max=120 The senior's proposal
+- gray 120 120 documents that clerks can change
+small Confirmations and later payments are out of the clerks' reach.
+```
 
 </MultipleChoice>
 
@@ -111,6 +145,17 @@ The auditor of Sloth Security wants evidence of which employees can change pay r
 
 Evidence is reliable when it can be trusted, and the standards offer general guidance, each item subject to exceptions: documentary evidence is more reliable than oral, evidence obtained directly by the auditor is more reliable than evidence obtained indirectly, and originals are more reliable than copies, scans, or other transformed versions. A user list the auditor obtains directly from the payroll system has all three features. The other three all pass through the IT manager, as an oral answer, a retyped list, or a scanned copy. The auditor still considers whether the system's list is accurate and complete, as with any information produced by the entity.
 
+```drawing
+id: FIG-AUD-00978
+# Three of the four pass through the IT manager
+text: The path of four pieces of evidence from the payroll system to the auditor. The list that the auditor obtains goes straight from the system to the auditor. The scanned copy, the retyped list, and the oral answer all pass through the IT manager.
+svg h=358
+<text x="540" y="36" class="ax" text-anchor="start">System</text><text x="1110" y="36" class="ax" text-anchor="middle">IT manager</text><text x="1680" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="100">List obtained directly</text><path d="M560 86H1660" stroke="var(--green)" stroke-width="5" /><circle cx="560" cy="86" r="13" fill="var(--green)" /><circle cx="1660" cy="86" r="13" fill="var(--green)" /><text x="0" y="178">Scanned copy</text><path d="M560 164H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="560" cy="164" r="13" fill="var(--quiet)" /><circle cx="1110" cy="164" r="13" fill="var(--quiet)" /><circle cx="1660" cy="164" r="13" fill="var(--quiet)" /><text x="0" y="256">Retyped list</text><path d="M560 242H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="560" cy="242" r="13" fill="var(--quiet)" /><circle cx="1110" cy="242" r="13" fill="var(--quiet)" /><circle cx="1660" cy="242" r="13" fill="var(--quiet)" /><text x="0" y="334">Oral answer</text><path d="M560 320H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="560" cy="320" r="13" fill="var(--quiet)" /><circle cx="1110" cy="320" r="13" fill="var(--quiet)" /><circle cx="1660" cy="320" r="13" fill="var(--quiet)" />
+[phone]
+svg h=530
+<text x="0" y="36" class="ax" text-anchor="start">System</text><text x="380" y="36" class="ax" text-anchor="middle">IT manager</text><text x="760" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="110">List obtained directly</text><path d="M20 148H740" stroke="var(--green)" stroke-width="5" /><circle cx="20" cy="148" r="13" fill="var(--green)" /><circle cx="740" cy="148" r="13" fill="var(--green)" /><text x="0" y="228">Scanned copy</text><path d="M20 266H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="20" cy="266" r="13" fill="var(--quiet)" /><circle cx="380" cy="266" r="13" fill="var(--quiet)" /><circle cx="740" cy="266" r="13" fill="var(--quiet)" /><text x="0" y="346">Retyped list</text><path d="M20 384H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="20" cy="384" r="13" fill="var(--quiet)" /><circle cx="380" cy="384" r="13" fill="var(--quiet)" /><circle cx="740" cy="384" r="13" fill="var(--quiet)" /><text x="0" y="464">Oral answer</text><path d="M20 502H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="20" cy="502" r="13" fill="var(--quiet)" /><circle cx="380" cy="502" r="13" fill="var(--quiet)" /><circle cx="740" cy="502" r="13" fill="var(--quiet)" />
+```
+
 </MultipleChoice>
 
 ## Evidence About One Assertion Cannot Replace Another {/* #evidence-about-one-assertion-cannot-replace-another */}
@@ -131,6 +176,21 @@ An auditor finds all 12 of Bear Co.'s recorded equipment additions on the factor
   > Whether a machine is in use bears on existence and perhaps impairment, not ownership, and inquiry alone rarely provides sufficient evidence.
 
 A single procedure often gives evidence about more than one assertion, but strong evidence about one assertion is never a substitute for evidence about another. Finding each machine on the factory floor shows that the recorded machines exist, and recomputing depreciation supports the expense's accuracy. Neither shows whether Bear owns the machines, and the plant manager's remark raises exactly that question: equipment on trial from a supplier belongs to the supplier until Bear buys it. Examining the purchase invoices and contracts addresses rights and obligations. Another inspection, tracing from the floor, or asking about use would add evidence about other assertions and leave the gap open.
+
+```drawing
+id: FIG-AUD-00979
+# The machines are there, but are they Bear's?
+text: A table. Do they exist?: All 12 found on the floor. Is the depreciation right?: Recomputed. Does Bear own them?: None: some may be on trial.
+table Question | Evidence so far
+- Do they exist? | All 12 found on the floor
+- Is the depreciation right? | Recomputed
+- Does Bear own them? | __=yellow None: some may be on trial__
+[phone]
+table Question | So far
+- Do they exist? | All 12 found
+- Is depreciation right? | Recomputed
+- Does Bear own them? | __=yellow Nothing__
+```
 
 </MultipleChoice>
 
@@ -153,6 +213,17 @@ No procedure can provide sufficient appropriate evidence about \$900,000 of Griz
 
 At the end of each area, the auditor concludes whether sufficient appropriate evidence has been obtained. If it has not, the auditor obtains more; if more cannot be obtained, the result is a scope limitation, which leads to a qualified opinion or a disclaimer. Which one depends on how far the possible effects reach: material but not pervasive, as here, calls for a qualified opinion, while material and pervasive calls for a disclaimer. An adverse opinion responds to misstatements the auditor has found, not to evidence it could not obtain.
 
+```drawing
+id: FIG-AUD-00980
+# What to do when the evidence is gone for good
+text: Questions in order. Can other procedures replace it? If yes: Perform them. Could the effect be material? If no: Unmodified opinion. Could it be pervasive? If yes: Disclaimer. At the end: Qualified opinion.
+fork
+- Can other procedures replace it? | Yes > Perform them
+- Could the effect be material? | No > Unmodified opinion
+- Could it be pervasive? | Yes > Disclaimer
+- (end) Qualified opinion
+```
+
 </MultipleChoice>
 
 ## Audit Procedures for Obtaining Evidence {/* #audit-procedures-for-obtaining-evidence */}
@@ -173,6 +244,19 @@ To obtain evidence that a recorded delivery truck exists, Bear Co.'s auditor fin
   > Physically examining a tangible asset and examining a document are both inspection, and testing whether a recorded asset exists is a substantive purpose.
 
 The standards describe seven types of audit procedures: inspection, observation, external confirmation, recalculation, reperformance, analytical procedures, and inquiry. Each can serve as a risk assessment procedure, a test of controls, or a substantive procedure, depending on its purpose. Inspection covers both examining records or documents and physically examining tangible assets, so finding the truck and checking its number against the invoice is inspection. Observation means watching others perform a process, such as staff counting inventory. Because the auditor's aim is evidence that a recorded asset exists, the procedure is a substantive test of details.
+
+```drawing
+id: FIG-AUD-00981
+# One answer comes from the act, and one from the aim
+text: A table. What the auditor does, Bear's truck: Looks at the truck and the invoice; So it is: Inspection. Why, Bear's truck: To show that a recorded asset exists; So it is: Substantive.
+table | Bear's truck | So it is
+- What the auditor does | Looks at the truck and the invoice | Inspection
+- Why | To show that a recorded asset exists | Substantive
+[phone]
+table | The truck | So it is
+- Act | Looks at it, and at the invoice | Inspection
+- Aim | To show that it exists | Substantive
+```
 
 </MultipleChoice>
 
@@ -195,6 +279,15 @@ Kodiak Partners' accounts receivable of \$8,000,000 consist of 4,000 customer ba
 
 The auditor used two means of selection in one test. Confirming every balance over \$200,000 is selecting specific items: the results describe those 15 balances and nothing else, with no sampling risk. The sample of 90 was drawn from the other 3,985 balances, so its results are projected to that population: \$8,000,000 - \$3,600,000 = \$4,400,000. Misstatements found in the 15 large balances are counted as they are, not projected.
 
+```drawing
+id: FIG-AUD-00982
+# The sample speaks only for the balances it came from
+text: A bar. Receivables of $8,000,000: $3,600,000 (15 balances, all confirmed) and $4,400,000 (3,985 balances, and a sample of 90).
+stack max=8000000 Receivables of $8,000,000
+- gray 3600000 $3,600,000 ;; 15 balances, all confirmed
+- green 4400000 __$4,400,000__ ;; 3,985 balances, and a sample of 90
+```
+
 </MultipleChoice>
 
 ## Direction of Testing: Vouching and Tracing {/* #direction-of-testing-vouching-and-tracing */}
@@ -215,5 +308,18 @@ In auditing Panda Industries' payroll expense of \$9,600,000, the auditor first 
   > The first test starts from the register, and selecting from the records can never reveal an item missing from them. It tests whether recorded payments are real.
 
 The direction of testing determines the assertion tested. Vouching starts from the recorded entries and goes back to support, asking whether each recorded item is real: the occurrence of payroll payments, which could otherwise include payments to fictitious employees. Tracing starts from an independent record of what actually happened, here approved time cards, and goes forward to the records, asking whether every real event was recorded: completeness. Selecting from the payroll register can never reveal work that was never recorded in it.
+
+```drawing
+id: FIG-AUD-00983
+# Each test finds what the other one cannot
+text: A table. Payroll register, Go to: Personnel and time records; Finds: Pay with no work; Assertion: Occurrence. Approved time cards, Go to: Payroll register; Finds: Work with no pay; Assertion: Completeness.
+table Start from | Go to | Finds | Assertion
+- Payroll register | Personnel and time records | Pay with no work | __Occurrence__
+- Approved time cards | Payroll register | Work with no pay | __Completeness__
+[phone]
+table From | Finds | Assertion
+- Payroll register | Pay with no work | __Occurrence__
+- Time cards | Work with no pay | __Completeness__
+```
 
 </MultipleChoice>

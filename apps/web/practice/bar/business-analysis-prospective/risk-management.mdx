@@ -27,6 +27,18 @@ Polar Inc.'s CFO estimates that the company could absorb losses of up to \$30,00
 
 Risk capacity is the most risk an entity is able to absorb in pursuing its strategy, here a \$30,000,000 loss. The board's risk appetite is a broad statement of the types and amount of risk the entity is willing to accept in pursuit of value, and it must stay within that capacity. Management then translates the appetite into tolerances, specific and measurable limits for individual objectives. The draft that accepts moderate risk for revenue growth fits that description. Of the others, one accepts no risk at all, which no strategy can do, one reaches past Polar's capacity, and one is a tolerance rather than an appetite.
 
+```drawing
+id: FIG-BAR-00843
+# The appetite has to fit inside the capacity
+text: A timeline. No loss: No strategy can promise it. $30,000,000: All that Polar can absorb. $45,000,000: Too much. A period: Room for the board's appetite. A period: Past capacity.
+timeline 0..45
+- 0 w=300 No loss ;; No strategy can promise it
+- 30 w=340 $30,000,000 ;; All that Polar can absorb
+- 45 w=300 $45,000,000 ;; Too much
+- span green 0..30 Room for the board's appetite
+- span gray 30..45 Past capacity
+```
+
 </MultipleChoice>
 
 ## Five Components and Twenty Principles {/* #five-components-and-twenty-principles */}
@@ -47,6 +59,17 @@ Kodiak Partners' management studies industry trends and customer needs, compares
   > Analyzing business context, defining risk appetite, evaluating alternative strategies, and formulating business objectives are principles 6-9, the Strategy and Objective-Setting component.
 
 The Strategy and Objective-Setting component (principles 6-9) covers analyzing business context, defining risk appetite, evaluating alternative strategies, and formulating business objectives. Kodiak's study of industry trends and customer needs is its business context, comparing each strategy's risk with the board's appetite is the evaluation of alternative strategies, and its measurable targets are business objectives. The risk committee's oversight is a Governance and Culture principle, and assessing specific risks to the chosen objectives comes next, in Performance.
+
+```drawing
+id: FIG-BAR-00844
+# Management's three steps all shape the strategy
+text: Strategy and Objective-Setting: Business context: Trends and customer needs; Alternative strategies: Each one's risk; Business objectives: Measurable goals.
+tree
+- Strategy and Objective-Setting
+  - Business context ;; Trends and customer needs
+  - Alternative strategies ;; Each one's risk
+  - Business objectives ;; Measurable goals
+```
 
 </MultipleChoice>
 
@@ -69,6 +92,20 @@ Panda Industries rates two risks as equally likely and equally costly. Each woul
 
 COSO's principle 12 prioritizes risks using agreed criteria: adaptability, complexity, velocity, persistence, and recovery. The facts make Panda's two risks equal in likelihood, cost, speed of onset (velocity), duration (persistence), ability to return to tolerance (recovery), and readiness to respond (adaptability). They differ in scope: the system failure would cut across ordering, production, payroll, and payments and make other risks worse, while the contractor's loss touches one function. That difference in the scope and nature of the risk is complexity.
 
+```drawing
+id: FIG-BAR-00845
+# One failure spreads, and the other stays put
+text: System failure: Ordering; Production; Payroll; Supplier payments. Delivery contractor: Shipping.
+buckets
+- __System failure__
+  - Ordering
+  - Production
+  - Payroll
+  - Supplier payments
+- Delivery contractor
+  - Shipping
+```
+
 </MultipleChoice>
 
 ## Risk Responses {/* #risk-responses */}
@@ -89,6 +126,17 @@ Bear Co.'s risk assessment finds that its exposure to theft of inventory from it
   > Sharing transfers part of the risk to another party, as insurance, hedging, or outsourcing does. Bear left its insurance unchanged and bears the remaining risk itself.
 
 COSO's ERM framework names five risk responses: accept, avoid, pursue, reduce, and share. Bear keeps the activity and its exposure but acts inside the company to lower the likelihood and impact of theft, through physical controls and more frequent counts. That is a reduce response. The theft risk that remains afterward is residual risk, which Bear compares with its tolerance to decide whether it needs to do more.
+
+```drawing
+id: FIG-BAR-00846
+# Bear keeps the risk and works on it from inside
+text: Questions in order. Does Bear give up the warehouse? If yes: Avoid. Does someone else take on the loss? If yes: Share. Does Bear leave things as they are? If yes: Accept. At the end: Reduce: cameras, badges, and counts.
+fork
+- Does Bear give up the warehouse? | Yes > Avoid
+- Does someone else take on the loss? | Yes > Share
+- Does Bear leave things as they are? | Yes > Accept
+- (end) Reduce: cameras, badges, and counts
+```
 
 </MultipleChoice>
 
@@ -117,6 +165,17 @@ Grizzly Industries estimates a 6% chance each year that a cyberattack will cost 
 
 The expected loss is likelihood × impact. With the insurance, Grizzly pays \$210,000 and keeps a 6% chance of a \$200,000 loss, \$12,000, for a total of \$222,000. That is more than accepting the risk, which is normal: the premium covers the insurer's expected payouts, 6% × \$2,800,000 = \$168,000, plus its own costs and profit. The upgrades have the lowest expected cost, but they leave a 3% chance of a \$3,000,000 loss, six times Grizzly's \$500,000 tolerance; only the insurance brings the largest possible loss within it.
 
+```drawing
+id: FIG-BAR-00847
+# Insurance costs $42,000 more than taking the chance
+text: Bars to compare. Accept: $180,000 a year: $180,000 (6% of $3,000,000). Insure: $222,000 a year: $210,000 (premium) and $12,000 (6% of $200,000).
+stack max=222000 Accept: $180,000 a year
+- gray 180000 $180,000 ;; 6% of $3,000,000
+stack max=222000 Insure: $222,000 a year
+- green 210000 $210,000 ;; Premium
+- gray 12000 $12,000 ;; 6% of $200,000
+```
+
 </MultipleChoice>
 
 ## ESG Risk Management {/* #esg-risk-management */}
@@ -138,6 +197,20 @@ Polar Inc. applies COSO's guidance on enterprise risk management for environment
 
 The COSO and WBCSD guidance brings ESG risks into the same ERM process as every other risk. Environmental risks include carbon emissions, water scarcity, and physical climate risks; social risks include labor practices, data privacy, and community relations; and governance risks include board independence, executive pay, anti-corruption policies, and lobbying transparency. A pay plan that rewards executives for short-term profits is a governance risk: it can push managers toward decisions that hurt the company later, with potential impacts such as shareholder activism or a loss of investor confidence.
 
+```drawing
+id: FIG-BAR-00848
+# Only the pay plan is about how Polar is run
+text: Environmental: Carbon taxes on fuel. Social: Customers' personal data; Unsafe work at a supplier. Governance: Executive pay.
+buckets
+- Environmental
+  - Carbon taxes on fuel
+- Social
+  - Customers' personal data
+  - Unsafe work at a supplier
+- Governance
+  - __Executive pay__
+```
+
 </MultipleChoice>
 
 ## Market (Price) Risk {/* #market-price-risk */}
@@ -158,6 +231,17 @@ Bear Co. expects to buy 200,000 bushels of corn in three months. To protect agai
   > Bear pays \$840,000 at the spot price and loses \$60,000 on the futures, the same as paying \$4.60 for 150,000 bushels and \$4.20 for the other 50,000.
 
 Bear buys all 200,000 bushels at the \$4.20 spot price, \$840,000. Settling futures bought at \$4.60 when the market is at \$4.20 is a loss of \$0.40 × 150,000 = \$60,000, so Bear's net cost is \$900,000. Put another way, the hedged 150,000 bushels cost \$4.60 each (\$690,000) and the unhedged 50,000 cost \$4.20 each (\$210,000). The hedge did its job: it locked in \$4.60 on the hedged bushels, which means giving up the benefit when prices fall.
+
+```drawing
+id: FIG-BAR-00849
+# When corn gets cheaper, the futures cost money
+text: A running total: Corn at $4.20, $840,000; loss on the futures, plus $60,000; net cost, $900,000. $0.40 on 150,000 bushels.
+bridge h=360 min=800000 $
+- (start) Corn at // $4.20 | 840000
+- Loss on // the futures | +60000
+- (total) Net cost | 900000
+small $0.40 on 150,000 bushels. The columns start at $800,000.
+```
 
 </MultipleChoice>
 
@@ -187,6 +271,29 @@ Grizzly Industries has an \$8,000,000 loan at SOFR plus 1.5%, with interest paid
 
 The net cost is 5.75% × \$8,000,000 = \$460,000. Whatever SOFR does, Grizzly now pays the fixed 4.25% plus its 1.5% spread: the pay-fixed swap turns its variable-rate loan into synthetic fixed-rate debt. The 3.5% SOFR on the day Grizzly entered the swap does not enter the calculation.
 
+```drawing
+id: FIG-BAR-00850
+# Wherever SOFR goes, Grizzly pays 5.75%
+text: Grizzly's interest rate by the level of SOFR. The loan alone costs SOFR plus 1.5%, or 6.5% when SOFR is 5%. With the swap, Grizzly pays 5.75% at any SOFR.
+chart h=460 left=110 x=3..6 y=4..8:2 % xt="3 3%, 4 4%, 5 5%, 6 6%"
+- line gray 3,4.5 6,7.5
+- line green 3,5.75 6,5.75
+- dot gray 5,6.5
+- dot green 5,5.75
+- note 3.1,6.2 ;; With the swap: 5.75%
+- note 4.1,7.1 ;; Loan alone: 6.5%
+small Grizzly's interest rate, by the level of SOFR
+[phone]
+chart h=520 left=100 x=3..6 y=4..8:2 % xt="3 3%, 4 4%, 5 5%, 6 6%"
+- line gray 3,4.5 6,7.5
+- line green 3,5.75 6,5.75
+- dot gray 5,6.5
+- dot green 5,5.75
+- note 4.3,5.2 ;; With the swap
+- note 3.3,6.9 ;; Loan alone
+small Grizzly's interest rate, by the level of SOFR
+```
+
 </MultipleChoice>
 
 ## Interest Rate Caps and Collars {/* #interest-rate-caps-and-collars */}
@@ -207,6 +314,15 @@ Bear Co. has a \$6,000,000 loan at SOFR plus 2%, with interest paid once a year.
   > This treats the cap payment as a cost to Bear. Bear bought the cap, so when SOFR rises above 5%, the seller pays Bear the difference.
 
 With SOFR at 6.5%, the loan costs 6.5% + 2% = 8.5%, or \$510,000. The cap Bear bought pays (6.5% - 5%) × \$6,000,000 = \$90,000, and the floor it sold costs nothing, because SOFR is above 3%. The net cost is \$420,000, or 7%, the cap rate plus the spread. With no premium, the collar keeps Bear's cost between 5% and 7% whatever SOFR does.
+
+```drawing
+id: FIG-BAR-00851
+# Above 5%, the cap pays and Bear stays at 7%
+text: A bar. The loan's 8.5% on $6,000,000: 7% (Bear pays $420,000) and 1.5% (the cap pays $90,000).
+stack max=8.5 The loan's 8.5% on $6,000,000
+- gray 7 7% ;; Bear pays $420,000
+- green 1.5 1.5% ;; The cap pays $90,000
+```
 
 </MultipleChoice>
 
@@ -229,6 +345,21 @@ Polar Inc. must pay a Swiss supplier 4,000,000 Swiss francs in six months. It wa
 
 Currency risk arises when an entity has assets, liabilities, or expected cash flows in a foreign currency. Polar owes francs, so a stronger franc raises its cost. A forward contract to buy francs would lock in the rate, removing the uncertainty in both directions. A currency option gives the right, but not the obligation, to exchange at a set rate: it protects against loss while keeping the upside, for a premium. That is what Polar wants, and as a buyer of francs it needs the right to buy. Its euro sales cannot serve as a natural hedge, because a natural hedge matches flows in the same currency.
 
+```drawing
+id: FIG-BAR-00852
+# Only the option lets Polar gain from a weaker franc
+text: A table. If the franc rises, Forward to buy: Protected; Option to buy: Protected. If the franc falls, Forward to buy: No gain; Option to buy: Gains. Cost up front, Forward to buy: None; Option to buy: A premium.
+table | Forward to buy | Option to buy
+- If the franc rises | Protected | Protected
+- If the franc falls | No gain | __Gains__
+- Cost up front | None | A premium
+[phone]
+table Franc | Forward | Option
+- Rises | Protected | Protected
+- Falls | No gain | __Gains__
+small Both are to buy francs. The option costs a premium.
+```
+
 </MultipleChoice>
 
 ## From SWOT to Strategy: The TOWS Matrix {/* #from-swot-to-strategy-the-tows-matrix */}
@@ -249,6 +380,16 @@ Bear Co.'s SWOT analysis lists loyal customers, efficient factories, little expe
   > WT strategies are defensive moves, such as retrenching, partnering, or exiting where a weakness meets a threat. Growing online sales are an opportunity, not a threat.
 
 A TOWS matrix pairs internal factors (strengths and weaknesses) with external ones (opportunities and threats) to produce four kinds of strategy. Bear's lack of online experience is an internal weakness, and growing online sales are an external opportunity. Acquiring an online retailer to gain the missing skills and sell into that market uses the opportunity to overcome the weakness, a WO strategy. The loyal customers, efficient factories, and tariffs are factors this strategy does not use.
+
+```drawing
+id: FIG-BAR-00853
+# Bear buys the skill it lacks to reach a growing market
+text: A timeline. Little online experience: A weakness, inside Bear. Buys an online retailer: The strategy. Growing online sales: An opportunity, outside.
+timeline 0..2
+- 0 w=440 Little online experience ;; A weakness, inside Bear
+- 1 w=440 __Buys an online retailer__ ;; The strategy
+- 2 w=440 Growing online sales ;; An opportunity, outside
+```
 
 </MultipleChoice>
 
@@ -271,6 +412,17 @@ Panda Industries has total assets of \$10,000,000, total liabilities of \$4,000,
 
 Apply the transaction to every affected account. The stock issue brings in \$2,000,000 of cash and repaying the notes pays it out, so total assets stay at \$10,000,000, liabilities fall to \$2,000,000, and equity rises to \$8,000,000. The notes' interest of \$160,000 a year goes away, \$120,000 after tax, so net income rises to \$1,020,000. ROE falls from 15.00% (\$900,000 ÷ \$6,000,000) to 12.75%, because the new \$2,000,000 of equity adds only \$120,000 of net income, a 6% return, well below the 15% the existing equity earned. In exchange, debt-to-equity falls from 0.67 to 0.25, and financial risk falls with it. ROA rises from 9.0% to 10.2%, and the current ratio does not change, because the notes are long-term.
 
+```drawing
+id: FIG-BAR-00854
+# The new equity earns 6% and pulls down the average
+text: Columns. The first $6,000,000: 15%. The new $2,000,000: 6%. All $8,000,000: 12.75%. Net income as a percentage of equity.
+columns h=380 %
+- gray The first // $6,000,000 | 15%
+- gray The new // $2,000,000 | 6%
+- green All // $8,000,000 | 12.75%
+small Net income as a percentage of equity
+```
+
 </MultipleChoice>
 
 ## Earnings per Share After a Debt-Financed Buyback {/* #earnings-per-share-after-a-debt-financed-buyback */}
@@ -291,5 +443,17 @@ Polar Inc. has net income of \$2,400,000 and 600,000 common shares outstanding, 
   > This divides the original \$2,400,000 of net income by the smaller share count. The new bonds add \$270,000 of after-tax interest.
 
 At \$80 a share, \$4,000,000 buys 50,000 shares, leaving 550,000. Net income falls by \$360,000 × (1 - 25%) = \$270,000, to \$2,130,000, so EPS falls from \$4.00 to \$3.87. The rule predicts the direction: the bonds cost 6.75% after tax, above the 5% earnings yield on the shares bought (\$4.00 ÷ \$80), so the buyback lowers EPS. The debt-to-equity ratio, which will rise, does not enter the calculation.
+
+```drawing
+id: FIG-BAR-00855
+# Income falls further than the number of shares
+text: Bars to compare. Net income, down 11.25%: $2,130,000 and $270,000 (interest, after tax). Shares, down 8.3%: 550,000 and 50,000 (bought back).
+stack max=100 Net income, down 11.25%
+- green 88.75 $2,130,000
+- (hatch) 11.25 $270,000 ;; Interest, after tax
+stack max=100 Shares, down 8.3%
+- green 91.67 550,000
+- (hatch) 8.33 50,000 ;; Bought back
+```
 
 </MultipleChoice>

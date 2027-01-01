@@ -32,6 +32,15 @@ Bear Co. contracts with Cub Systems for a security system for its warehouse. Cub
 
 When a contract mixes goods and services, courts apply the predominant purpose test. Cub's cameras and control equipment make up \$42,000 of the \$50,000 price, and installation is a one-day job, so the main purpose is to buy goods and Article 2 governs the whole contract, including the perfect tender rule that will decide whether Bear may reject the equipment. The 2022 amendments change the result only for a hybrid contract in which the services predominate.
 
+```drawing
+id: FIG-REG-00783
+# Goods are most of the price, so the UCC governs it all
+text: A bar. The $50,000 contract: $42,000 (cameras and equipment: goods) and $8,000 (installing).
+stack max=50000 The $50,000 contract
+- green 42000 $42,000 ;; Cameras and equipment: goods
+- gray 8000 $8,000 ;; Installing
+```
+
 </MultipleChoice>
 
 ### Merchants {/* #merchants */}
@@ -80,6 +89,17 @@ Kodiak Inc. agrees in a signed contract to sell Grizzly Inc. all the packing foa
 
 A contract for the sale of goods does not fail for indefiniteness if the parties intended to contract and there is a reasonably certain basis for a remedy. Quantity is the one term that generally must be stated, but in a requirements contract the quantity is whatever the buyer needs in good faith. The UCC supplies the missing terms: a reasonable price at the time of delivery, and gap-fillers for the place of delivery and the time of payment. A rise in the market price does not let Kodiak escape the contract.
 
+```drawing
+id: FIG-REG-00784
+# Each delivery sets its own reasonable price
+text: A timeline. The contract: No price stated. First delivery: A reasonable price that day. Next delivery: A reasonable price that day. Last delivery: A reasonable price that day.
+timeline 0..10
+- 0.8 w=340 The contract ;; No price stated
+- 3.6 w=340 First delivery ;; A reasonable price that day
+- 6.4 w=340 Next delivery ;; A reasonable price that day
+- 9.2 w=340 Last delivery ;; A reasonable price that day
+```
+
 </MultipleChoice>
 
 ### Merchant's Firm Offer {/* #merchants-firm-offer */}
@@ -115,6 +135,20 @@ On February 1, Polar Co., an office furniture dealer, offered to sell Bear Co. 5
   > A firm offer is irrevocable only for the time stated or a reasonable time, and never for more than 3 months. After that it can be revoked.
 
 Polar is a merchant, its offer was a signed writing, and it gave assurance that the offer would be held open, so it was a firm offer that needed no consideration. But the irrevocable period cannot exceed 3 months, so the offer was firm only through May 1. After that, it remained open but could be revoked at any time before acceptance. Polar's June 10 revocation was effective when Bear received it, so Bear's June 20 acceptance came too late.
+
+```drawing
+id: FIG-REG-00785
+# The offer was firm only until May 1
+text: A timeline. February 1: The offer. May 1: Three months are up. June 10: Polar revokes. June 20: Bear accepts, too late. September 1: What Polar promised. A period: Firm. A period: Can be revoked.
+timeline 2..9 pad=60
+- 2 w=280 February 1 ;; The offer
+- 5 w=300 __May 1__ ;; Three months are up
+- 6.3 ^ w=300 June 10 ;; Polar revokes
+- 7 w=300 June 20 ;; Bear accepts, too late
+- 9 w=280 September 1 ;; What Polar promised
+- span green 2..5 Firm
+- span gray 5..6.3 Can be revoked
+```
 
 </MultipleChoice>
 
@@ -161,6 +195,21 @@ Polar Co., an appliance dealer, sends Ann a signed written offer to sell her a r
 
 Under UCC Article 2, Ann's definite and timely acceptance formed a contract even though it added a term, because it was not expressly conditioned on Polar's agreement to that term. What happens to the added term depends on the parties. Between merchants, it would become part of the contract unless an exception applied. Because Ann is a consumer, the free delivery and installation term is only a proposal for an addition to the contract, and it becomes part of the deal only if Polar agrees. Polar's silence is not agreement.
 
+```drawing
+id: FIG-REG-00786
+# The same reply, from a merchant and from Ann
+text: A table. Is there a contract?, From a merchant: Yes; From Ann, a consumer: Yes. What the new term is, From a merchant: Part of it, with exceptions; From Ann, a consumer: Only a proposal. If Polar says nothing, From a merchant: It usually comes in; From Ann, a consumer: It stays out.
+table | From a merchant | From Ann, a consumer
+- Is there a contract? | Yes | Yes
+- What the new term is | Part of it, with exceptions | Only a proposal
+- If Polar says nothing | It usually comes in | __It stays out__
+[phone]
+table | Merchant | Ann
+- Is there a contract? | Yes | Yes
+- The new term | Part of it, with exceptions | Only a proposal
+- If Polar says nothing | It usually comes in | __It stays out__
+```
+
 </MultipleChoice>
 
 ### Acceptance by Shipment {/* #acceptance-by-shipment */}
@@ -181,6 +230,17 @@ Kodiak Inc. sends Polar Co. a purchase order for 500 blue storage bins at \$12 e
   > Under the perfect tender rule, Kodiak may reject goods that fail to conform in any respect and may also recover damages for the breach.
 
 An offer to buy goods for prompt shipment may be accepted either by a prompt promise to ship or by prompt shipment. A shipment of nonconforming goods is both an acceptance and a breach unless the seller seasonably notifies the buyer that it is offered only as an accommodation, in which case it is a counteroffer. Polar shipped green bins without explanation, so a contract was formed and breached at once. Kodiak may reject the bins and pursue its remedies for breach.
+
+```drawing
+id: FIG-REG-00787
+# Green bins without a word are a yes and a breach
+text: Questions in order. Did Polar ship promptly? If no: No acceptance yet. Were the bins the wrong color? If no: An acceptance and no breach. Did it ship without an explanation? If no: An accommodation: a counteroffer. At the end: An acceptance and a breach.
+fork
+- Did Polar ship promptly? | No > No acceptance yet
+- Were the bins the wrong color? | No > An acceptance and no breach
+- Did it ship without an explanation? | No > An accommodation: a counteroffer
+- (end) An acceptance and a breach
+```
 
 </MultipleChoice>
 
@@ -208,6 +268,19 @@ At an auction announced as "without reserve," the auctioneer calls for bids on a
   > The auction rules apply to every seller. Whether Polar is a merchant does not matter.
 
 An auction is with reserve unless it is announced otherwise. In an auction with reserve, the auctioneer may withdraw the goods at any time before the hammer falls. In an auction without reserve, once the auctioneer calls for bids and a bid is made, the goods cannot be withdrawn. This auction was announced as without reserve and Bear made the only bid, so Bear can buy the forklift for \$5,000. Bear itself could have retracted its bid before the hammer fell, but the auctioneer could not withdraw the goods.
+
+```drawing
+id: FIG-REG-00788
+# Without reserve, only the bidder can still back out
+text: A table. Can the auctioneer withdraw the forklift?, With reserve: Yes; Without reserve: No, once Bear has bid. Can Bear take back its bid?, With reserve: Yes; Without reserve: Yes.
+table Before the hammer falls | With reserve | Without reserve
+- Can the auctioneer withdraw the forklift? | Yes | __No, once Bear has bid__
+- Can Bear take back its bid? | Yes | Yes
+[phone]
+table Before the hammer falls | Reserve | None
+- Can the auctioneer withdraw it? | Yes | __No__
+- Can Bear take back its bid? | Yes | Yes
+```
 
 </MultipleChoice>
 
@@ -247,6 +320,19 @@ Polar Co. and Bear Co., both merchants, orally agree that Polar will sell Bear 1
 
 A contract for the sale of goods for \$500 or more is enforceable only if a writing signed by the party against whom enforcement is sought shows that a contract was made, and only up to the quantity the writing states. Bear's signed email confirms an order of 600 bins, so the contract is enforceable against Bear up to 600 × \$10 = \$6,000. The 400 bins Bear received and accepted are within that amount; the performance exception alone would have covered only \$4,000.
 
+```drawing
+id: FIG-REG-00789
+# The signed email sets the limit, not the oral deal
+text: Bars to compare. What they agreed on orally: 1,000 bins: $10,000. What Bear's signed email confirms: 600 bins: $6,000 (the most Polar can enforce). What Bear accepted: 400 bins: $4,000 (within the 600).
+stack max=10000 What they agreed on orally: 1,000 bins
+- gray 10000 $10,000
+stack max=10000 What Bear's signed email confirms: 600 bins
+- green 6000 __$6,000__ ;; The most Polar can enforce
+- (hatch) 4000
+stack max=10000 What Bear accepted: 400 bins
+- gray 4000 $4,000 ;; Within the 600
+```
+
 </MultipleChoice>
 
 #### The Parol Evidence Rule Under the UCC {/* #the-parol-evidence-rule-under-the-ucc */}
@@ -279,6 +365,16 @@ Kodiak Inc. and Grizzly Inc., both lumber dealers, sign a contract for 10,000 bo
 
 Under Article 2's parol evidence rule, a final writing cannot be contradicted by an earlier agreement or an oral agreement made at the same time, so the lower price and larger quantity are out. Evidence of consistent additional terms may supplement a writing, but not one intended as complete and exclusive, so the free-delivery term is out too. Course of dealing and usage of trade, however, can explain or supplement even a complete writing, so proof that pine sold this way in the lumber trade is kiln-dried is admissible.
 
+```drawing
+id: FIG-REG-00790
+# Trade custom can explain even a complete writing
+text: Questions in order. Does it contradict the writing? If yes: Out: a lower price, more pine. Does it add a term to a complete writing? If yes: Out: free delivery. At the end: It only explains: kiln-dried.
+fork
+- Does it contradict the writing? | Yes > Out: a lower price, more pine
+- Does it add a term to a complete writing? | Yes > Out: free delivery
+- (end) It only explains: __kiln-dried__
+```
+
 </MultipleChoice>
 
 ### Other Defenses {/* #other-defenses */}
@@ -302,6 +398,17 @@ On January 15, Year 1, Kodiak Inc. contracts to buy a machine from Polar Co., wi
   > This applies the usual 4-year period. The parties may shorten it to as little as 1 year, so their 2-year term controls.
 
 A suit for breach of a sales contract must be brought within 4 years after the breach, and the parties may shorten the period to no less than 1 year. Kodiak and Polar agreed on 2 years, which is valid. A breach of warranty occurs when delivery is tendered, regardless of when the buyer discovers it, unless the warranty explicitly extends to future performance. Polar delivered the nonconforming machine on March 1, Year 1, so Kodiak must sue by March 1, Year 3.
+
+```drawing
+id: FIG-REG-00791
+# The 2 years run from delivery, not from discovery
+text: A timeline. March 1, Year 1: Delivered. August 1, Year 1: Defect found. March 1, Year 3: Last day to sue. A period: The agreed 2 years.
+timeline 0..2.4 pad=60
+- 0.17 w=330 March 1, Year 1 ;; Delivered
+- 0.58 ^ w=330 August 1, Year 1 ;; Defect found
+- 2.17 w=330 __March 1, Year 3__ ;; Last day to sue
+- span green 0.17..2.17 The agreed 2 years
+```
 
 </MultipleChoice>
 
@@ -329,6 +436,16 @@ Panda Industries contracts to supply Bear Co. for a year, at a fixed price, with
   > A seller's own financial trouble is not an event whose nonoccurrence was a basic assumption of the contract. Panda bears that risk.
 
 A seller is excused when performance becomes commercially impracticable because of an event whose nonoccurrence was a basic assumption of the contract. The parties named the Ridge Mine as the only source of the ore, so its continued operation was such an assumption, and its permanent closing excuses Panda. A sharp rise in cost and the seller's own financial problems are risks the seller bears, and the loss of the agreed rail route requires Panda to use a reasonable substitute such as trucks, not stop performing.
+
+```drawing
+id: FIG-REG-00792
+# Only the loss of the one mine excuses Panda
+text: Questions in order. Is it just a higher cost or a lack of cash? If yes: Panda's own risk. Can something else do the job? If yes: No rail: it must use trucks. At the end: The only mine closes: excused.
+fork
+- Is it just a higher cost or a lack of cash? | Yes > Panda's own risk
+- Can something else do the job? | Yes > No rail: it must use trucks
+- (end) The only mine closes: __excused__
+```
 
 </MultipleChoice>
 
@@ -367,6 +484,18 @@ On May 1, Bear Co. contracts to buy 500 display racks that Kodiak Inc. has not y
   > Shipment is one way to identify future goods, but Kodiak had already identified the racks by marking them for Bear five days earlier.
 
 Identification occurs when specific goods are designated as the goods the contract covers, and it gives the buyer an insurable interest in them. Existing goods are identified when the contract is made. Future goods, such as racks not yet built, are identified when the seller ships, marks, or otherwise designates them. Kodiak first designated specific racks for Bear when it tagged them with Bear's name on June 5, so Bear's insurable interest arose that day.
+
+```drawing
+id: FIG-REG-00793
+# The tags make the racks Bear's to insure
+text: A timeline. May 1: The contract. June 1: 2,000 racks finished. June 5: 500 tagged for Bear. June 10: Shipped. A period: Bear can insure them.
+timeline 0..10
+- 1 w=330 May 1 ;; The contract
+- 3.8 w=330 June 1 ;; 2,000 racks finished
+- 6.4 w=330 __June 5__ ;; 500 tagged for Bear
+- 9 w=330 June 10 ;; Shipped
+- span green 6.4..10 Bear can insure them
+```
 
 </MultipleChoice>
 
@@ -457,6 +586,18 @@ Kodiak Inc. contracts to sell Bear Co. 200 security cameras for \$40,000, "CIF B
 
 Unless the parties agree otherwise, a contract that requires the seller to ship goods by carrier is a shipment contract, and FOB shipping point, FAS, and CIF terms all create one. In a shipment contract, risk passes to the buyer when the seller delivers conforming goods to the carrier. The goods were lost after that point, so Bear bears the loss and must still pay the \$40,000; it can claim on the insurance Kodiak bought for the shipment.
 
+```drawing
+id: FIG-REG-00794
+# CIF passes the risk at the start of the trip
+text: A timeline. The carrier: Gets the cameras. The highway: The accident. Bear's city: Never reached. A period: Kodiak's risk. A period: Bear's risk.
+timeline 0..10
+- 2.4 w=360 The carrier ;; Gets the cameras
+- 5.6 w=360 The highway ;; The accident
+- 8.8 w=360 Bear's city ;; Never reached
+- span gray 0..2.4 Kodiak's risk
+- span green 2.4..8.8 Bear's risk
+```
+
 </MultipleChoice>
 
 ### Sale on Approval and Sale or Return {/* #sale-on-approval-and-sale-or-return */}
@@ -482,6 +623,16 @@ Polar Co. delivers 200 jackets to Grizzly Inc., a clothing retailer, on "sale or
   > Goods held on sale or return are subject to the claims of the buyer's creditors while they are in the buyer's possession.
 
 A sale or return is a sale to a buyer who takes the goods mainly to resell them, with the right to return those not sold. Title and risk pass to the buyer on delivery, and while the buyer has the goods, its creditors can reach them. A sale on approval, where the buyer takes the goods mainly to use or try them, works the other way. Grizzly, a retailer, took the jackets to resell them, so its creditor prevails over Polar.
+
+```drawing
+id: FIG-REG-00795
+# Goods taken to resell are open to the buyer's creditors
+text: A table. The buyer takes the goods to, Sale or return: Resell them; Sale on approval: Use or try them. Title and risk pass, Sale or return: On delivery; Sale on approval: On approval. The buyer's creditors, Sale or return: Can take them; Sale on approval: Cannot, until then.
+table | Sale or return | Sale on approval
+- The buyer takes the goods to | Resell them | Use or try them
+- Title and risk pass | On delivery | On approval
+- The buyer's creditors | __Can take them__ | Cannot, until then
+```
 
 </MultipleChoice>
 
@@ -511,6 +662,18 @@ On March 1, Bear Co., a machine tool dealer, contracts to sell Polar Co. a speci
   > Title passes on physical delivery only when the seller is to move the goods. For identified goods delivered without being moved and with no document of title, title passes when the contract is made.
 
 Title and risk of loss follow separate rules. When the goods are not to be moved and no document of title is involved, title passes when the contract is made, provided the goods are identified. The lathe was a specific machine in Bear's showroom, so title passed on March 1. Risk of loss, when no carrier is involved, passes on the buyer's receipt if the seller is a merchant and on tender if it is not. Bear is a merchant, so the risk passed when Polar picked up the lathe on March 10.
+
+```drawing
+id: FIG-REG-00796
+# Title passes first, and the risk nine days later
+text: A timeline of March. Title to the lathe passes to Polar on March 1, when the contract is made. The lathe is ready on March 5. The risk of loss stays with Bear, a merchant, until Polar picks up the lathe on March 10.
+timeline 0..11
+- 1 w=300 March 1 ;; The contract
+- 5 w=300 March 5 ;; The lathe is ready
+- 10 w=300 March 10 ;; Polar picks it up
+- span row=2 green 1..11 Polar has title
+- span row=1 gray 0..10 Bear, a merchant, still has the risk
+```
 
 </MultipleChoice>
 
@@ -553,6 +716,16 @@ Bear Co., a used-equipment dealer, tells Kodiak Inc., "This is the best forklift
 
 An affirmation of fact or a description of the goods that is part of the basis of the bargain creates an express warranty, and an "as is" clause does not disclaim it. The statement that the forklift had a new battery installed this year was a factual description, and it was false, so Bear breached an express warranty. "The best forklift on our lot" is puffery. "As is" disclaims the implied warranties of merchantability and fitness, so Kodiak has no warranty claim for the worn-out pump.
 
+```drawing
+id: FIG-REG-00797
+# "As is" cannot take back a stated fact
+text: A table. What Bear said about it, The battery: New this year; The pump: Nothing. What "as is" does, The battery: Nothing: the fact stands; The pump: Ends the implied warranties. Kodiak's claim, The battery: Yes; The pump: No.
+table | The battery | The pump
+- What Bear said about it | New this year | Nothing
+- What "as is" does | Nothing: the fact stands | Ends the implied warranties
+- (total) Kodiak's claim | __Yes__ | No
+```
+
 </MultipleChoice>
 
 ### Implied Warranty of Title {/* #implied-warranty-of-title */}
@@ -575,6 +748,18 @@ Grizzly Inc., a software company, sells a used generator "as is" to Kodiak Inc. 
   > Only the warranty against infringement is limited to merchants. The warranty of title arises in every sale, by merchants and non-merchants alike.
 
 In every sale, the seller warrants that it has good title, that the transfer is rightful, and that the goods are free of undisclosed liens or claims. A thief has no title, so Grizzly received none and could pass none to Kodiak, which is why Polar could reclaim the generator. Grizzly breached the warranty of title even though it acted in good faith and is not a merchant in generators, and the "as is" clause does not disclaim this warranty. Kodiak's remedy is against Grizzly.
+
+```drawing
+id: FIG-REG-00798
+# No one after the thief had title to sell
+text: A timeline. The thief: Steals it from Polar. Grizzly: Buys it in good faith. Kodiak: Buys it as is. Polar: Takes it back. A period: Title is Polar's all along.
+timeline 0..10
+- 1 w=330 The thief ;; Steals it from Polar
+- 3.7 w=330 Grizzly ;; Buys it in good faith
+- 6.4 w=330 Kodiak ;; Buys it as is
+- 9 w=330 Polar ;; Takes it back
+- span gray 1..9 __Title is Polar's all along__
+```
 
 </MultipleChoice>
 
@@ -619,6 +804,17 @@ Grizzly Inc., a software company, sells Panda Industries a used pickup truck. Pa
 
 The warranty of fitness for a particular purpose arises when the seller has reason to know the buyer's particular purpose and that the buyer is relying on the seller's skill or judgment to select suitable goods, and the buyer does rely. It applies to any seller, merchant or not. Grizzly's manager knew exactly what Panda needed and picked the truck, so Grizzly breached that warranty. Grizzly is not a merchant in trucks, so no warranty of merchantability arose, and the manager made no statement that could be an express warranty.
 
+```drawing
+id: FIG-REG-00799
+# The truck that Grizzly picked cannot do Panda's job
+text: Bars to compare. Panda's trailer, which Grizzly knew about: 9,000 pounds. What the truck can safely tow: 6,000 pounds and 3,000 short.
+stack max=9000 Panda's trailer, which Grizzly knew about
+- gray 9000 9,000 pounds
+stack max=9000 What the truck can safely tow
+- green 6000 6,000 pounds
+- (hatch) 3000 3,000 short
+```
+
 </MultipleChoice>
 
 ### Disclaimers {/* #disclaimers */}
@@ -648,6 +844,17 @@ Polar Co., a dealer in restaurant equipment, sells an oven to Bear Co. Which of 
 
 To exclude the implied warranty of merchantability, the language must mention merchantability and, if it is in writing, must be conspicuous. An oral statement that names merchantability meets that test. A written disclaimer that does not mention merchantability fails, even if it effectively disclaims fitness for a particular purpose, and one that mentions merchantability fails if it is buried in fine print. A disclaimer of express warranties does not touch the implied ones. (Phrases such as "as is" would also work, but none of the choices uses one.)
 
+```drawing
+id: FIG-REG-00800
+# Name merchantability, and do not hide it
+text: Questions in order. Does it name merchantability? If no: No effect on that warranty. Is it in writing? If no: Spoken: it works. Is the writing easy to notice? If no: Fine print: no effect. At the end: It works.
+fork
+- Does it name merchantability? | No > No effect on that warranty
+- Is it in writing? | No > __Spoken: it works__
+- Is the writing easy to notice? | No > Fine print: no effect
+- (end) It works
+```
+
 </MultipleChoice>
 
 ### Who Can Sue for Breach of Warranty {/* #who-can-sue-for-breach-of-warranty */}
@@ -674,6 +881,17 @@ Grizzly Inc., an appliance dealer, sells Ava a defective pressure cooker that is
   > The statute covers guests in the buyer's home, not people who borrow the goods and use them elsewhere.
 
 Under the version of the UCC Article 2 warranty-extension rule that most states use, a seller's warranty extends to any natural person in the buyer's family or household, or a guest in the buyer's home, who can reasonably be expected to use, consume, or be affected by the goods and who is injured in person by the breach. Grizzly, an appliance dealer, gave Ava the implied warranty of merchantability, and the defect breached it. Ava's son is in her household and was injured using the cooker, so he can recover. The neighbor and the friend who borrowed the cooker fall outside the listed groups, and the houseguest suffered only property damage.
+
+```drawing
+id: FIG-REG-00801
+# Only Ava's son meets both tests
+text: A table. Her son, Of Ava's home?: Yes; Hurt in person?: Yes. Her houseguest, Of Ava's home?: Yes; Hurt in person?: No, a laptop. Her friend, who borrowed it, Of Ava's home?: No; Hurt in person?: Yes. Her neighbor, passing by, Of Ava's home?: No; Hurt in person?: Yes.
+table | Of Ava's home? | Hurt in person?
+- Her son | Yes | Yes
+- Her houseguest | Yes | __No, a laptop__
+- Her friend, who borrowed it | __No__ | Yes
+- Her neighbor, passing by | __No__ | Yes
+```
 
 </MultipleChoice>
 
@@ -705,6 +923,18 @@ Polar Co. contracts to deliver 800 cases of paper to Kodiak Inc. on June 1 at \$
   > Polar retracted before performance was due, and Kodiak had not canceled, changed its position, or said it considered the repudiation final, so the contract stands.
 
 A party that repudiates may retract the repudiation until its performance is due, unless the other party has canceled, materially changed its position, or indicated that it considers the repudiation final. Kodiak did none of these between April 1 and April 10, so Polar's retraction restored the contract. Kodiak must buy the paper at \$30 a case on June 1, even though the market price has fallen to \$25.
+
+```drawing
+id: FIG-REG-00802
+# Kodiak waited, so Polar could take its no back
+text: A timeline. April 1: Polar says no. April 10: Polar takes it back. June 1: Paper due at $30. A period: Kodiak does nothing. A period: Both are bound again.
+timeline 0..10
+- 1 w=330 April 1 ;; Polar says no
+- 4 w=330 April 10 ;; Polar takes it back
+- 9 w=330 June 1 ;; Paper due at $30
+- span gray 1..4 Kodiak does nothing
+- span green 4..9 Both are bound again
+```
 
 </MultipleChoice>
 
@@ -754,6 +984,17 @@ On March 1, Bear Co. agrees to buy 300 desks from Kodiak Inc. for delivery on Ju
 
 Reasonable grounds for insecurity do not end a contract. They let the worried party demand adequate assurance in writing and suspend its own performance while it waits. Only a clear refusal to perform, or a failure to give adequate assurance within a reasonable time of at most 30 days, is a repudiation. Kodiak's late deliveries to others were neither, and Bear never asked for assurance. Bear's cancellation was therefore a clear refusal to perform without an excuse, so Bear breached, and Kodiak may use a seller's remedies against it.
 
+```drawing
+id: FIG-REG-00803
+# Bear skipped the step that could end the contract
+text: Questions in order. Is Kodiak late only with others? If no: A refusal to Bear: it may cancel. Did Bear ask for assurance in writing? If no: Bear breaches by canceling. Did a reasonable time pass with no answer? If no: The contract goes on. At the end: Kodiak has repudiated.
+fork
+- Is Kodiak late only with others? | No > A refusal to Bear: it may cancel
+- Did Bear ask for assurance in writing? | No > __Bear breaches by canceling__
+- Did a reasonable time pass with no answer? | No > The contract goes on
+- (end) Kodiak has repudiated
+```
+
 </MultipleChoice>
 
 ### Seller's Remedies {/* #sellers-remedies */}
@@ -784,6 +1025,25 @@ After Bear Co. repudiates its contract to buy 1,000 units of a part from Kodiak 
   > This adds the incidental damages but does not subtract the \$800 of delivery costs Kodiak saved because Bear breached.
 
 A seller that resells in good faith and in a commercially reasonable manner after the buyer's breach recovers the contract price minus the resale price, plus incidental damages, minus expenses saved because of the breach. The contract price was \$50,000 and the resale brought \$42,000, a difference of \$8,000. Adding \$1,500 of incidental damages and subtracting the \$800 of delivery costs Kodiak no longer had to pay gives \$8,700. The market price measure is the alternative for a seller that does not resell.
+
+```drawing
+id: FIG-REG-00804
+# The resale loss, plus its costs, less what was saved
+text: A running total: Lost on the resale, $8,000; storage and commission, plus $1,500; delivery costs saved, minus $800; damages, $8,700. ($50 - $42) × 1,000 units = $8,000.
+bridge h=360 $
+- (start) Lost on // the resale | 8000
+- Storage and // commission | +1500
+- Delivery // costs saved | -800
+- (total) Damages | 8700
+small ($50 - $42) × 1,000 units = $8,000
+[phone]
+table | Amount
+- Lost on the resale | $8,000
+- Storage and commission | 1,500
+- Delivery costs saved | (800)
+- (total) Damages | $8,700
+small ($50 - $42) × 1,000 units = $8,000
+```
 
 </MultipleChoice>
 
@@ -824,6 +1084,24 @@ Polar Co. contracts to sell Bear Co. 400 heaters at \$90 each. Bear repudiates. 
 
 A seller that resells privately must give the buyer reasonable notice that it intends to resell. Without the notice, the seller cannot use the resale price and is left with the contract price minus the market price at the time and place of tender. Here that is (\$90 - \$80) × 400 = \$4,000. Adding \$600 of storage and subtracting the \$400 of delivery costs saved gives \$4,200. With proper notice and a commercially reasonable sale, Polar could have recovered \$8,200.
 
+```drawing
+id: FIG-REG-00805
+# Selling without notice costs Polar $4,000
+text: A table. Contract price, No notice: $36,000; With notice: $36,000. Less, No notice: Market price, $32,000; With notice: Resale price, $28,000. Storage, less costs saved, No notice: 200; With notice: 200. Damages, No notice: $4,200; With notice: $8,200.
+table 400 heaters | No notice | With notice
+- Contract price | $36,000 | $36,000
+- Less | Market price, $32,000 | Resale price, $28,000
+- Storage, less costs saved | 200 | 200
+- (total) Damages | __$4,200__ | $8,200
+[phone]
+table 400 heaters | No notice | Notice
+- Contract price | $36,000 | $36,000
+- Market price | (32,000) |
+- Resale price | | (28,000)
+- Storage, less costs saved | 200 | 200
+- (total) Damages | __$4,200__ | $8,200
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01394">
@@ -840,6 +1118,17 @@ Cub Boats has half finished 20 standard kayaks that Grizzly Inc. ordered for \$2
   > This applies the common law rule for a builder told to stop. The UCC lets a seller finish the goods when that is commercially reasonable, and here finishing makes the damages smaller.
 
 When the buyer breaches while the goods are unfinished, the seller may use reasonable commercial judgment either to complete them or to stop and sell what there is for scrap or salvage value. Finishing the kayaks costs \$6,000 and raises what they will bring from \$1,000 to \$19,000, so it is the reasonable choice. Cub may then resell them and recover the contract price minus the resale price, plus incidental damages, minus expenses saved. It cannot demand the whole price, because the kayaks can be resold.
+
+```drawing
+id: FIG-REG-00806
+# Finishing the kayaks is worth far more than scrap
+text: Bars to compare. Stop now and sell the scrap: $1,000. Finish them and sell for $19,000: $6,000 (cost to finish) and $13,000 (left, against $1,000 of scrap).
+stack max=19000 Stop now and sell the scrap
+- gray 1000 $1,000
+stack max=19000 Finish them and sell for $19,000
+- gray 6000 $6,000 ;; Cost to finish
+- green 13000 $13,000 ;; Left, against $1,000 of scrap
+```
 
 </MultipleChoice>
 
@@ -885,6 +1174,19 @@ Polar Tractors, a dealer that can get as many tractors as it can sell, contracts
 
 A dealer that can get as many goods as it can sell would have made both sales, so the resale does not replace the one that the buyer broke. The contract price less the resale price is \$0 here and would not put Polar where performance would have. Such a lost-volume seller recovers its lost profit, including reasonable overhead, plus incidental damages: (\$48,000 - \$39,000) + \$500 = \$9,500.
 
+```drawing
+id: FIG-REG-00807
+# Polar would have sold two tractors, not one
+text: Bars to compare. If Bear had kept its word: two sales: $9,000 (profit from Bear) and $9,000 (profit from the other customer). After the breach: one sale: $9,000 (lost) and $9,000. Add $500 for the month of storage and insurance: $9,500.
+stack max=18000 If Bear had kept its word: two sales
+- gray 9000 $9,000 ;; Profit from Bear
+- gray 9000 $9,000 ;; Profit from the other customer
+stack max=18000 After the breach: one sale
+- (hatch) 9000 __$9,000__ ;; Lost
+- gray 9000 $9,000
+small Add $500 for the month of storage and insurance: $9,500.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01396">
@@ -901,6 +1203,19 @@ Ava agrees to buy a one-of-a-kind antique desk from Cub Antiques for \$1,800 and
   > This returns the whole deposit because Cub lost nothing. Even a seller with no loss may keep the smaller of \$500 or 20% of the price from a buyer that breaches.
 
 Unless the contract sets reasonable liquidated damages, a seller that proves no loss may keep the smaller of \$500 or 20% of the total price from the deposit of a buyer that breaches, and must return the rest. Cub sold the desk for the same price at no added cost, and because there was only one, it did not lose a second sale. So it keeps \$1,800 × 20% = \$360 and returns \$600 - \$360 = \$240.
+
+```drawing
+id: FIG-REG-00808
+# Cub may keep only the smaller of two limits
+text: Bars to compare. One limit: a flat $500: $500. The other: 20% of the $1,800 price: $360. Ava's $600 deposit: $360 (Cub keeps) and $240 (back to Ava).
+stack max=600 One limit: a flat $500
+- gray 500 $500
+stack max=600 The other: 20% of the $1,800 price
+- gray 360 $360
+stack max=600 Ava's $600 deposit
+- gray 360 $360 ;; Cub keeps
+- green 240 __$240__ ;; Back to Ava
+```
 
 </MultipleChoice>
 
@@ -935,6 +1250,17 @@ Four sellers have not been paid for goods that they contracted to sell. Which of
   > FOB the seller's factory passes the risk to the buyer at the carrier. The buyer owes the price of conforming goods that are lost after the risk has passed.
 
 A seller can recover the full price in three cases: the buyer accepted the goods, conforming goods were lost or damaged after the risk passed to the buyer, or the seller cannot resell identified goods at a reasonable price. Kodiak's tables conformed, and the risk passed when it delivered them to the carrier under an FOB shipping point term, so its buyer owes the price. Bear can resell its chairs, Cub's buyer rightly rejected the printers, and the risk of loss of Panda's lamps had not passed.
+
+```drawing
+id: FIG-REG-00809
+# Three ways to the full price, and Kodiak has one
+text: Questions in order. Did the buyer accept the goods? If yes: The full price. Were they lost at the buyer's risk? If yes: Kodiak's tables: the full price. Could they be sold to someone else? If no: The full price. At the end: Bear's chairs: damages only.
+fork
+- Did the buyer accept the goods? | Yes > The full price
+- Were they lost at the buyer's risk? | Yes > __Kodiak's tables: the full price__
+- Could they be sold to someone else? | No > The full price
+- (end) Bear's chairs: damages only
+```
 
 </MultipleChoice>
 
@@ -974,6 +1300,17 @@ In which of the following cases may a seller stop the delivery of goods that it 
 
 The reason for stopping goods decides how large the shipment must be. An insolvent buyer's goods may be stopped in a shipment of any size. For any other breach, such as a repudiation or a missed payment due before delivery, only a truckload, carload, planeload, or larger shipment may be stopped. In every case the right ends when the buyer receives the goods, when a warehouse or other bailee tells the buyer that it holds them for the buyer, or when the buyer receives a negotiable document of title. Only the full truckload that is still with the carrier meets both tests.
 
+```drawing
+id: FIG-REG-00810
+# A solvent buyer's goods stop only by the truckload
+text: Questions in order. Are the goods still on the way? If no: Too late. Is the buyer solvent? If no: Stop a shipment of any size. Is it a full truckload or more? If no: It cannot be stopped. At the end: The seller may stop it.
+fork
+- Are the goods still on the way? | No > Too late
+- Is the buyer solvent? | No > Stop a shipment of any size
+- Is it a full truckload or more? | No > It cannot be stopped
+- (end) The seller may stop it
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01399">
@@ -990,6 +1327,17 @@ Kodiak Inc. contracts to sell Bear Co. three lots of tile on 30-day credit. Bear
   > This adds the \$2,000 owed under the separate contract. The right to require cash covers goods delivered under the contract in question, not every debt of the buyer.
 
 A seller that learns that its buyer is insolvent may stop goods in transit and refuse to deliver them except for cash, even if the contract gave the buyer credit. The cash may include payment for everything already delivered under the same contract: \$15,000 + \$6,000 = \$21,000. The \$2,000 owed under the separate contract remains an ordinary claim against Bear.
+
+```drawing
+id: FIG-REG-00811
+# Cash for this contract, but not for the other one
+text: A bar. What Bear owes, or would owe: $15,000 (the third lot), $6,000 (first two lots) and $2,000. The $2,000 is from the separate contract, so it stays an ordinary claim.
+stack max=23000 What Bear owes, or would owe
+- green 15000 $15,000 ;; The third lot
+- green 6000 $6,000 ;; First two lots
+- (hatch) 2000 $2,000
+small The $2,000 is from the separate contract, so it stays an ordinary claim.
+```
 
 </MultipleChoice>
 
@@ -1037,6 +1385,17 @@ On June 1, Polar Co. delivers 300 printers to Kodiak Inc. for \$90,000, due in 6
 
 A seller that discovers the buyer received goods on credit while insolvent may reclaim them by demanding them within 10 days after receipt. The 10-day limit is lifted only if the buyer misrepresented its solvency to the seller in writing within 3 months before delivery. Kodiak made no such statement, so Polar had to demand the printers by June 11. Its June 15 demand was late, so Polar is left with a claim for the \$90,000 price as an unsecured creditor. Even a timely demand would not have reached the 50 printers sold to buyers in the ordinary course.
 
+```drawing
+id: FIG-REG-00812
+# Polar asked four days too late
+text: A timeline. June 1: 300 printers delivered. June 11: Last day to ask. June 15: Polar asks. A period: Ten days to ask for them back.
+timeline 0..16
+- 1 w=330 June 1 ;; 300 printers delivered
+- 11 w=330 __June 11__ ;; Last day to ask
+- 15 ^ w=330 June 15 ;; Polar asks
+- span green 1..11 Ten days to ask for them back
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00247">
@@ -1053,6 +1412,18 @@ On June 1, Panda Industries delivers 400 lamps to Grizzly Inc. on 30-day credit.
   > The misrepresentation must come within 3 months before delivery, which reaches back only to March 1. January 15 is too early.
 
 Panda's July 10 demand came 39 days after Grizzly received the lamps, well past the usual 10-day limit. The limit does not apply if the buyer misrepresented its solvency in writing to the seller within 3 months before delivery. Only the false written statement Grizzly gave Panda on May 1 meets all three requirements: it was in writing, it was made to Panda, and it came within the 3 months before the June 1 delivery.
+
+```drawing
+id: FIG-REG-00813
+# A false statement in time lifts the 10-day limit
+text: A timeline. March 1. May 1: False written statement. June 1: Delivered. July 10: Panda asks. A period: The 3 months before delivery.
+timeline 3..7.6 pad=60
+- 3 w=280 March 1
+- 5 w=340 __May 1__ ;; False written statement
+- 6 w=300 June 1 ;; Delivered
+- 7.3 w=300 July 10 ;; Panda asks
+- span green 3..6 The 3 months before delivery
+```
 
 </MultipleChoice>
 
@@ -1120,6 +1491,17 @@ Kodiak Inc. repudiates a contract to sell Bear Co. 2,000 units of a part at \$15
 
 A buyer that covers in good faith and without unreasonable delay recovers the cover price minus the contract price, plus incidental damages and any consequential damages the seller had reason to know about. Cover cost \$35,000 against a contract price of \$30,000, a \$5,000 difference, and the extra shipping adds \$400 of incidental damages, for \$5,400. The market price is used only when the buyer does not cover, and the lost resale profit fails the foreseeability test.
 
+```drawing
+id: FIG-REG-00814
+# Kodiak owes what it could foresee
+text: A bar. What the breach cost Bear: $6,900: $5,000 (the higher price of cover) and $1,500 (lost profit). Add $400 of shipping, but not the profit that Kodiak had no reason to know of: $5,400.
+stack max=6900 What the breach cost Bear: $6,900
+- green 5000 $5,000 ;; The higher price of cover
+- green 400
+- (hatch) 1500 $1,500 ;; Lost profit
+small Add $400 of shipping, but not the profit that Kodiak had no reason to know of: $5,400.
+```
+
 </MultipleChoice>
 
 #### Rejecting, Accepting, and Revoking in Time {/* #rejecting-accepting-and-revoking-in-time */}
@@ -1155,6 +1537,18 @@ Cub Apparel delivers 200 jackets with the wrong lining to Panda Stores, which ha
 
 The jackets did not conform, so Panda could reject them, and it did so in time. After that, it had to hold them with reasonable care until Cub could collect them. Putting them on sale in its own shops treated them as Panda's goods, and Cub, by suing for the price, treats that as an acceptance. A buyer that accepts goods owes the contract price. Because Panda told Cub about the lining within a reasonable time, it keeps its claim for damages.
 
+```drawing
+id: FIG-REG-00815
+# Selling the jackets undid the rejection
+text: A timeline. Jackets arrive: The wrong lining. Panda rejects: In good time. A week later: On sale in its shops. A period: Must hold them for Cub. A period: Accepted.
+timeline 0..10
+- 1 w=330 Jackets arrive ;; The wrong lining
+- 3.8 w=330 Panda rejects ;; In good time
+- 7.4 w=330 A week later ;; On sale in its shops
+- span gray 3.8..7.4 Must hold them for Cub
+- span green 7.4..10 Accepted
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01401">
@@ -1171,6 +1565,17 @@ Polar Co. sells Grizzly Inc. a packaging machine for \$40,000 on 90-day credit. 
   > A buyer can recover damages for accepted goods that are defective, but only if it notified the seller of the breach within a reasonable time.
 
 Acceptance makes the buyer liable for the contract price, but it does not end the buyer's claim for a defect. To keep that claim, the buyer must notify the seller within a reasonable time after it discovers the breach, or should have discovered it. Otherwise, it is barred from any remedy. Grizzly knew of the defect and said nothing for ten months while it used the machine, so it can neither revoke its acceptance nor reduce the price by \$8,000. Polar recovers the full \$40,000.
+
+```drawing
+id: FIG-REG-00816
+# Ten months of silence cost Grizzly its $8,000 claim
+text: A timeline. The sale: Grizzly accepts. A month later: Finds the defect. Polar sues: The first word of a defect. A period: Ten months of silence.
+timeline 0..11.5
+- 0.4 w=330 The sale ;; Grizzly accepts
+- 1.6 ^ w=360 A month later ;; Finds the defect
+- 11 w=360 Polar sues ;; The first word of a defect
+- span gray 1.6..11 __=yellow Ten months of silence__
+```
 
 </MultipleChoice>
 
@@ -1226,6 +1631,17 @@ Bear Co. repudiates a contract to buy machinery from Cub Inc. for \$60,000. Afte
 
 A seller that properly resells recovers the contract price minus the resale price, plus incidental damages, minus expenses saved: \$60,000 - \$52,000 + \$1,000 = \$9,000. The broker's commission is an incidental damage because it is a cost of the resale that the breach made necessary. The profit lost on another deal is a consequential damage. Under the UCC, a buyer may recover consequential damages that the seller had reason to know of, but a seller may not recover them at all.
 
+```drawing
+id: FIG-REG-00817
+# A seller does not recover the profit on another deal
+text: A bar. What the breach cost Cub: $11,500: $8,000 (lower resale price) and $2,500 (the other deal). Add $1,000 for the broker: $9,000.
+stack max=11500 What the breach cost Cub: $11,500
+- green 8000 $8,000 ;; Lower resale price
+- green 1000
+- (hatch) 2500 $2,500 ;; The other deal
+small Add $1,000 for the broker: $9,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01403">
@@ -1242,6 +1658,17 @@ Polar Co. agrees to ship 500 monitors to Bear Co. on May 1 for \$100,000. Polar 
   > This uses the market price on the day that Bear sued. A buyer that does not cover cannot add to its damages by waiting for a higher price.
 
 A buyer that does not cover recovers the market price when it learned of the breach minus the contract price, plus incidental and consequential damages, minus expenses saved because of the breach. Bear learned on May 12 that the monitors were never shipped, when the market price was \$109,000. Its damages are \$109,000 - \$100,000 - \$1,500 = \$7,500. The May 1 date of tender would matter to a seller whose buyer refused the goods, not to a buyer.
+
+```drawing
+id: FIG-REG-00818
+# Use the market price on the day Bear learns
+text: A timeline. May 1: Not shipped: $104,000. May 12: Bear learns: $109,000. June 1: Bear sues: $112,000. $109,000 - $100,000 - $1,500 of freight saved = $7,500.
+timeline 0..10
+- 1 w=330 May 1 ;; Not shipped: // $104,000
+- 4.4 w=330 May 12 ;; Bear learns: // __$109,000__
+- 9 w=330 June 1 ;; Bear sues: // $112,000
+small $109,000 - $100,000 - $1,500 of freight saved = $7,500
+```
 
 </MultipleChoice>
 
@@ -1269,6 +1696,17 @@ Bear Co. contracts to buy 6,000 office chairs from Kodiak Inc. in six monthly lo
   > When the seller gives adequate assurance of cure and the whole contract is not impaired, the buyer must accept the nonconforming installment.
 
 Under UCC Article 2, the buyer in an installment contract may reject an installment only if its nonconformity substantially impairs the value of that installment and cannot be cured, and it must accept the installment if the seller gives adequate assurance of cure. The buyer may cancel the whole contract only if the defect substantially impairs the value of the whole. Kodiak has given adequate assurance that it will replace the 30 chairs, and the later lots are unaffected, so Bear must accept the second lot and the contract continues. Bear keeps its right to damages if the replacement chairs do not arrive.
+
+```drawing
+id: FIG-REG-00819
+# Bear never reaches the step that lets it cancel
+text: Questions in order. Do 30 chairs badly impair the lot? If no: Accept the lot. Has Kodiak promised a prompt fix? If yes: Accept the lot. Is the whole contract badly impaired? If no: Reject this lot only. At the end: Cancel the whole contract.
+fork
+- Do 30 chairs badly impair the lot? | No > Accept the lot
+- Has Kodiak promised a prompt fix? | Yes > __Accept the lot__
+- Is the whole contract badly impaired? | No > Reject this lot only
+- (end) Cancel the whole contract
+```
 
 </MultipleChoice>
 
@@ -1301,6 +1739,18 @@ Polar Co. sells Bear Co. a commercial freezer under a contract that makes repair
 
 Under UCC Article 2, the parties may make a limited remedy, such as repair or replacement, the buyer's exclusive remedy. If that remedy fails of its essential purpose, the buyer may use the general UCC remedies instead. Polar has tried five times over three months and has not made the freezer work, so the repair remedy has failed, and Bear may seek damages or revoke acceptance under the general rules. Punitive damages remain unavailable for breach of contract.
 
+```drawing
+id: FIG-REG-00820
+# Five failed repairs open up the other remedies
+text: A timeline. The sale. Within a month: The freezer fails. Three months of visits: It still shuts down. A period: Repair is the only remedy. A period: All UCC remedies.
+timeline 0..10
+- 0.8 w=300 The sale
+- 2.6 w=360 Within a month ;; The freezer fails
+- 7 w=400 Three months of visits ;; It still shuts down
+- span gray 0.8..7 Repair is the only remedy
+- span green 7..10 All UCC remedies
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00251">
@@ -1317,6 +1767,16 @@ Which of the following contracts for the sale of goods has a clause that is most
   > Liquidated damages are enforceable when the amount is reasonable in light of the anticipated or actual harm. Only an unreasonably large amount is a penalty.
 
 The UCC lets the parties limit remedies and exclude consequential damages, unless the limit is unconscionable or an exclusive remedy fails of its essential purpose. Excluding consequential damages for personal injury caused by consumer goods is presumed unconscionable, so the blender clause is the one a court would most likely refuse to enforce. An exclusion of lost profits between businesses, a repair remedy that works, and a reasonable liquidated damages clause are all enforceable.
+
+```drawing
+id: FIG-REG-00821
+# A clause about injury is not like one about lost profits
+text: A clause that excludes: A retailer's lost profits: Enforceable; A consumer's injury: Presumed unconscionable.
+tree
+- A clause that excludes
+  - A retailer's lost profits ;; Enforceable
+  - A consumer's injury ;; __Presumed unconscionable__
+```
 
 </MultipleChoice>
 
@@ -1378,6 +1838,17 @@ Property of Bear Co. is sold without Bear's permission. In which of the followin
 
 Under the entrusting rule, a merchant who deals in goods of the kind can transfer all of the entruster's rights to a buyer in the ordinary course of business, one who buys in good faith without knowing the sale violates the owner's rights. Only the customer who bought Bear's laptop from a store that sells laptops, without knowing it was Bear's, meets every element. The repair shop does not deal in vehicles, the other laptop customer knew the truth, and a thief cannot pass title at all.
 
+```drawing
+id: FIG-REG-00822
+# Only the laptop customer passes all three tests
+text: Questions in order. Did Bear hand it over? If no: Stolen: no title to pass. Does the seller deal in such goods? If no: The truck: still Bear's. Did the buyer think the sale was proper? If no: The laptop: still Bear's. At the end: The customer owns the laptop.
+fork
+- Did Bear hand it over? | No > Stolen: no title to pass
+- Does the seller deal in such goods? | No > The truck: still Bear's
+- Did the buyer think the sale was proper? | No > The laptop: still Bear's
+- (end) The customer owns the laptop
+```
+
 </MultipleChoice>
 
 ### Voidable Title {/* #voidable-title */}
@@ -1422,6 +1893,16 @@ Ava sells her piano to Ben for \$5,000 and takes his personal check. Ben's bank 
 
 Ben received the piano in a sale, paid with a check that was later dishonored, and so had voidable title. Under UCC Article 2, a person with voidable title can pass good title to a good-faith purchaser for value. Cara paid \$4,800 and knew nothing of the bad check, so she owns the piano. Ava's remedy is to sue Ben for the \$5,000 price.
 
+```drawing
+id: FIG-REG-00823
+# Ben's title is weak, and Cara's is good
+text: A table. Paid with, Ben: A bad check; Cara: $4,800. Knew of the bad check, Ben: Yes; Cara: No. Title, Ben: Ava could undo it; Cara: Good.
+table | Ben | Cara
+- Paid with | A bad check | $4,800
+- Knew of the bad check | Yes | No
+- (total) Title | Ava could undo it | __Good__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00254">
@@ -1438,6 +1919,16 @@ Ben uses a forged cashier's check to buy a forklift from Grizzly Inc., an equipm
   > Grizzly's status as a dealer matters only under the entrusting rule, which protects buyers from a merchant to whom goods were entrusted. Grizzly sold the forklift to Ben; it did not entrust it to anyone.
 
 Ben obtained the forklift by fraud, so he had voidable title. Under UCC Article 2, a person with voidable title can pass good title only to a good-faith purchaser for value. Dan acted in good faith, but he received the forklift as a gift and gave no value, so he took only Ben's voidable title. Grizzly may avoid that title and recover the forklift from Dan.
+
+```drawing
+id: FIG-REG-00824
+# Good faith alone does not make the forklift Dan's
+text: Questions in order. Did Dan act in good faith? If no: Grizzly wins. Did Dan give value? If no: Grizzly wins. At the end: Dan would keep it.
+stairs
+- Did Dan act in // good faith? | No > Grizzly wins
+- Did Dan // give value? | No > __Grizzly wins__
+- (end) Dan would // keep it
+```
 
 </MultipleChoice>
 
@@ -1483,6 +1974,17 @@ Cub Remodeling, which sells and installs kitchen cabinets, remodels Bear Co.'s k
 
 Under the predominant purpose test, the \$30,000 of design and labor outweighs the \$6,000 of cabinets, so services predominate. Before the 2022 amendments, common law would have governed the whole contract. Under the amendments, the Article 2 rules that relate mainly to the goods, such as the implied warranties, still apply to the goods part of a hybrid transaction. Cub deals in cabinets, so it is a merchant for them and gave the implied warranty of merchantability, and cabinet doors that warp in normal use are not fit for their ordinary purpose. The design and labor remain under common law.
 
+```drawing
+id: FIG-REG-00825
+# Under the amendments, the cabinets keep the UCC rules
+text: Bars to compare. Before the 2022 amendments: $36,000 (all under common law, since services are the larger part). After them: $30,000 (design and labor: common law) and $6,000 (cabinets: UCC).
+stack max=36000 Before the 2022 amendments
+- gray 36000 $36,000 ;; All under common law, since services are the larger part
+stack max=36000 After them
+- gray 30000 $30,000 ;; Design and labor: common law
+- green 6000 $6,000 ;; Cabinets: UCC
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00256">
@@ -1499,6 +2001,17 @@ Polar Co. and Kodiak Inc. both deal in shelving. Polar's reply to Kodiak's purch
   > The disclaimer meets the form rules, since it is conspicuous and mentions merchantability, but it still materially alters the contract, so it does not become part of it without Kodiak's agreement.
 
 Under UCC Article 2, Polar's definite acceptance formed a contract even though it added terms. Between merchants, an added term becomes part of the contract unless the offer limited acceptance to its terms, the term materially alters the contract, or the offeror objects. A term that would cause surprise or hardship if added without the other party's express agreement, such as a disclaimer of the implied warranty of merchantability, is a material alteration, so it drops out even though its wording would satisfy the disclaimer rules. Interest on overdue invoices within the range of trade practice is not a material alteration, so that term became part of the contract.
+
+```drawing
+id: FIG-REG-00826
+# Interest passes the last test, and the disclaimer fails it
+text: Questions in order. Are both parties merchants? If no: Both terms are only proposals. Is Kodiak silent about them? If no: Both terms stay out. Is the change a minor one? If no: The disclaimer stays out. At the end: The 1% interest is in.
+fork
+- Are both parties merchants? | No > Both terms are only proposals
+- Is Kodiak silent about them? | No > Both terms stay out
+- Is the change a minor one? | No > __The disclaimer stays out__
+- (end) The 1% interest is in
+```
 
 </MultipleChoice>
 
@@ -1517,6 +2030,17 @@ Ava, a teacher, orally agrees to buy a \$4,000 dining set from the stock of Pola
 
 A contract for the sale of goods for \$500 or more must be evidenced by a writing signed by the party against whom enforcement is sought. Ava signed nothing, so Polar needs an exception. The written confirmation exception applies only between merchants: a merchant who receives a confirmation and fails to object in writing within 10 days is bound. Ava is not a merchant, so her silence does not bind her. The dining set is a standard item from stock, Ava has not admitted the contract in court, and she has neither received the goods nor paid, so no other exception applies.
 
+```drawing
+id: FIG-REG-00827
+# Silence binds a merchant, but not Ava
+text: Questions in order. Did she sign, pay, or take the goods? If yes: Enforceable. Is she a merchant who did not object? If yes: Enforceable. Was it specially made, or admitted in court? If yes: Enforceable. At the end: Polar cannot enforce it.
+fork
+- Did she sign, pay, or take the goods? | Yes > Enforceable
+- Is she a merchant who did not object? | Yes > Enforceable
+- Was it specially made, or admitted in court? | Yes > Enforceable
+- (end) Polar cannot enforce it
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00258">
@@ -1533,6 +2057,18 @@ Bear Co. orally orders 2,000 boxes printed with Bear's logo from Kodiak Inc. for
   > Kodiak cannot resell the boxes at a reasonable price, so it may recover the \$8,000 price plus \$300 of incidental damages for storing them after Bear's breach.
 
 The contract is for \$500 or more and Bear signed nothing, but the boxes were specially made for Bear, are not suitable for sale to others, and were finished before Bear repudiated, so the oral contract is enforceable. Because the boxes are identified to the contract and Kodiak cannot resell them at a reasonable price, Kodiak may recover the price rather than settle for the difference between the price and a scrap sale. It adds incidental damages for the storage it paid after the breach: \$8,000 + \$300 = \$8,300. If Kodiak later sold the boxes before collecting a judgment, it would credit Bear with the net proceeds.
+
+```drawing
+id: FIG-REG-00828
+# No one else wants the boxes, so Bear owes the price
+text: Bars to compare. What Bear owes Kodiak: $8,000 (the full price). What a recycler would pay: $500. $8,000 + $300 of storage = $8,300. The recycler offers only $500.
+stack max=8300 What Bear owes Kodiak
+- green 8000 $8,000 ;; The full price
+- dark 300
+stack max=8300 What a recycler would pay
+- gray 500 $500
+small $8,000 + $300 of storage = $8,300. The recycler offers only $500.
+```
 
 </MultipleChoice>
 
@@ -1551,6 +2087,18 @@ On May 1, Bear Co. sells Polar Co. 5,000 cases of soup stored at Cub Storage, a 
 
 When goods held by a bailee are sold without being moved, the risk of loss passes to the buyer when it receives a negotiable document of title, or, if there is none, when the bailee acknowledges the buyer's right to the goods. Polar received a negotiable warehouse receipt on May 3, so the risk passed then, and Polar bears the loss from the May 5 fire and must still pay the \$60,000. Title passed on May 3 as well, because for goods not to be moved, title passes when the seller delivers a document of title.
 
+```drawing
+id: FIG-REG-00829
+# The receipt passed the risk two days before the fire
+text: A timeline. May 1: The sale. May 3: Polar gets the receipt. May 5: The fire. A period: Bear's risk. A period: Polar's risk.
+timeline 0..6.4
+- 1 w=330 May 1 ;; The sale
+- 3 w=330 May 3 ;; Polar gets the receipt
+- 5 w=330 May 5 ;; The fire
+- span gray 1..3 Bear's risk
+- span green 3..6.4 Polar's risk
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00260">
@@ -1567,6 +2115,17 @@ Polar Co., an office equipment dealer, ships a \$6,000 copier "FOB Polar's wareh
   > That is the rule for a sale or return, in which a merchant takes goods to resell them. Ava took the copier to use it, which makes this a sale on approval.
 
 A sale on approval is one in which the buyer takes goods to try them for its own use, with the right to return them. Title and risk of loss stay with the seller until the buyer approves, and this rule controls over a delivery term such as FOB shipping point, which would otherwise pass the risk to the buyer at the carrier. Ava was still trying the copier when it was destroyed, so Polar bears the \$6,000 loss.
+
+```drawing
+id: FIG-REG-00830
+# While Ava is trying the copier, the risk is Polar's
+text: A timeline. The carrier: FOB would pass the risk here. Day 10: The fire. Day 30: The trial ends. A period: No approval yet: Polar's risk.
+timeline 0..30
+- 0 w=300 The carrier ;; FOB would pass the risk here
+- 10 w=300 Day 10 ;; The fire
+- 30 w=300 Day 30 ;; The trial ends
+- span green 0..30 No approval yet: __Polar's risk__
+```
 
 </MultipleChoice>
 
@@ -1585,6 +2144,17 @@ Four buyers bought goods that later proved unsatisfactory, and none of the contr
 
 The implied warranty of merchantability arises only in a sale by a merchant who deals in goods of the kind, and it promises that the goods are fit for their ordinary purposes, of fair average quality, and would pass without objection in the trade. The dishwasher meets every element of a breach: the dealer is a merchant in appliances, and leaking in normal use makes it unfit for its ordinary purpose. The furniture dealer is not a merchant in vans, the paint was used for a purpose it was not made for, and a drill of fair average quality is merchantable.
 
+```drawing
+id: FIG-REG-00831
+# Only the dishwasher fails at what it is for
+text: Questions in order. Does the seller deal in such goods? If no: The van: no warranty. Was it put to its ordinary use? If no: The paint: no breach. Is it worse than fair average quality? If no: The drill: no breach. At the end: The leaking dishwasher: a breach.
+fork
+- Does the seller deal in such goods? | No > The van: no warranty
+- Was it put to its ordinary use? | No > The paint: no breach
+- Is it worse than fair average quality? | No > The drill: no breach
+- (end) The leaking dishwasher: a breach
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00262">
@@ -1602,6 +2172,18 @@ Polar Co. sells 20 cartons of tools to Grizzly Inc. for \$12,000 on 30-day credi
 
 "FOB Polar's warehouse" makes this a shipment contract, so title and risk passed to Grizzly when Polar delivered the cartons to the carrier on May 1. That does not end Polar's right to stop delivery. A seller that discovers the buyer is insolvent may stop goods in a carrier's possession, whatever the size of the shipment, and may then refuse to deliver them except for cash. For other breaches, only a carload, truckload, planeload, or larger shipment can be stopped.
 
+```drawing
+id: FIG-REG-00832
+# Title has passed, but Polar can still stop the goods
+text: A timeline. On May 1, Polar hands the cartons to the carrier, and title and risk pass to Grizzly. On May 3, Polar learns that Grizzly is insolvent. From then until the delivery, Polar can stop the cartons.
+timeline 0..10
+- 1 w=330 May 1 ;; Handed to the carrier
+- 4.4 w=330 May 3 ;; Polar learns of the insolvency
+- 9 w=330 Delivery ;; Too late
+- span row=1 gray 1..10 Title and risk are Grizzly's
+- span row=2 green 4.4..9 Polar can stop it
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00263">
@@ -1618,5 +2200,17 @@ Polar Co. sells Bear Co. 100 desks for \$20,000 under a contract that describes 
   > This refunds the whole price, as if Bear had rejected the desks or revoked its acceptance. Bear chose to keep them.
 
 The contract's description of the desks as solid oak is part of the basis of the bargain, so it created an express warranty, and veneer over particleboard breaches it. Bear accepted the desks and notified Polar promptly, so it may keep them and recover damages for accepted goods, measured as the difference between their value as warranted and their value as delivered: \$22,000 - \$19,000 = \$3,000. The \$20,000 price does not enter the calculation.
+
+```drawing
+id: FIG-REG-00833
+# Compare what was promised with what came
+text: Bars to compare. The desks, had they been solid oak: $22,000. The desks as delivered: $19,000 and $3,000. The $3,000 is the damages. The $20,000 price plays no part.
+stack max=22000 The desks, had they been solid oak
+- gray 22000 $22,000
+stack max=22000 The desks as delivered
+- gray 19000 $19,000
+- green 3000 $3,000
+small The $3,000 is the damages. The $20,000 price plays no part.
+```
 
 </MultipleChoice>

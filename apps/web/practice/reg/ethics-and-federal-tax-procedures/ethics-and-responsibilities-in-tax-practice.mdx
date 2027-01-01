@@ -27,6 +27,17 @@ Panda Industries, a corporation, wants to contest an income tax deficiency befor
 
 Circular 230 gives CPAs, attorneys, and enrolled agents unlimited representation rights, so an enrolled agent may represent any client in any matter, including a corporate income tax case before Appeals. Enrolled actuaries and enrolled retirement plan agents are limited to retirement plan and actuarial matters. AFSP participants may represent only clients whose returns they prepared and signed, and only during an examination, before revenue agents, customer service staff, and similar employees. Any other paid preparer may prepare returns but may not represent clients. Only the enrolled agent may represent Panda before Appeals.
 
+```drawing
+id: FIG-REG-00834
+# Only the enrolled agent's rights reach this case
+text: Questions in order. Does the adviser have any rights here? If no: The preparer with only a PTIN. Do they go beyond the examination? If no: The AFSP participant. Do they go beyond retirement plans? If no: The enrolled actuary. At the end: The enrolled agent.
+fork
+- Does the adviser have any rights here? | No > The preparer with only a PTIN
+- Do they go beyond the examination? | No > The AFSP participant
+- Do they go beyond retirement plans? | No > The enrolled actuary
+- (end) The enrolled agent
+```
+
 </MultipleChoice>
 
 ## Limited Practice Without Enrollment {/* #limited-practice-without-enrollment */}
@@ -47,6 +58,23 @@ Marcus died last year, and the IRS is examining the income tax return of his est
   > Enrollment is what lets a person represent others as a profession. An executor is treated as the taxpayer, and any taxpayer may represent itself.
 
 Circular 230 lets some people who are not practitioners appear before the IRS because of their relationship to the taxpayer. For a trust or an estate, that is a regular full-time employee. A fiduciary, such as an executor or a trustee, is not a representative at all: the fiduciary is treated as the taxpayer, so Jamie may deal with the IRS for the estate without enrollment. The immediate family rule applies to individual taxpayers, so Marcus's son has no right to represent the estate, and an outside bookkeeper paid by the hour is not a full-time employee.
+
+```drawing
+id: FIG-REG-00835
+# An executor is treated as the taxpayer, not as a helper
+text: The estate: Jamie, the executor: Acts as the taxpayer; A full-time employee: Can represent it; Marcus's son: Cannot: it is not his father's return.
+tree
+- The estate
+  - Jamie, the executor ;; __Acts as the taxpayer__
+  - A full-time employee ;; Can represent it
+  - Marcus's son ;; Cannot: it is not his father's return
+[phone]
+table Who | For the estate
+- Jamie, the executor | __Acts as the taxpayer__
+- A full-time employee | Can represent it
+- Marcus's son | Cannot
+- An hourly bookkeeper | Cannot
+```
 
 </MultipleChoice>
 
@@ -69,6 +97,17 @@ Bear Co. gives its CPA a schedule of \$84,000 of travel expenses, listing the da
 
 Circular 230 requires due diligence in preparing returns, but a practitioner may generally rely in good faith on information the client provides without verifying it. The limit is that the practitioner may not ignore what the information implies and must ask further questions when it appears incorrect, inconsistent, or incomplete, as personal items in a list of business expenses would. Bear's schedule is detailed, agrees with its ledger, is in line with the prior year, and raises no questions, so the CPA may use it as provided. The \$84,000 total and the prior year's \$79,000 do not change that.
 
+```drawing
+id: FIG-REG-00836
+# Nothing in the schedule calls for a question
+text: Questions in order. Does it agree with the ledger? If no: Ask Bear about it. Is $84,000 close to last year's? If no: Ask Bear about it. Does each trip look like business? If no: Ask Bear about it. At the end: Use it, in good faith.
+fork
+- Does it agree with the ledger? | No > Ask Bear about it
+- Is $84,000 close to last year's? | No > Ask Bear about it
+- Does each trip look like business? | No > Ask Bear about it
+- (end) Use it, in good faith
+```
+
 </MultipleChoice>
 
 ## Conflicts of Interest {/* #conflicts-of-interest */}
@@ -89,6 +128,17 @@ A CPA represents Grizzly Inc. and Panda Industries in IRS examinations of how ea
   > A practitioner may go ahead despite a conflict only if she reasonably believes she can represent each affected client competently and diligently. The CPA has concluded she cannot, so the clients' consent does not cure the conflict.
 
 A conflict of interest exists when representing one client is directly adverse to another, as Grizzly's and Panda's allocations are. Circular 230 lets a practitioner go ahead only if all three conditions are met: she reasonably believes she can represent each affected client competently and diligently, the representation is not prohibited by law, and each affected client gives informed consent, confirmed in writing within a reasonable time and no later than 30 days after the consent. Grizzly and Panda met the consent condition, and no law prohibits the representation, but the CPA has concluded she cannot represent each competently and diligently. The first condition fails, so she may not represent both.
+
+```drawing
+id: FIG-REG-00837
+# The clients' consent cannot replace her own belief
+text: Questions in order. Can she serve both well? If no: She may not. Does the law allow it? If no: She may not. Is there written consent? If no: She may not. At the end: She may represent both.
+stairs
+- Can she serve // both well? | No > __She may not__
+- Does the law // allow it? | No > She may not
+- Is there written // consent? | No > She may not
+- (end) She may // represent both
+```
 
 </MultipleChoice>
 
@@ -111,6 +161,21 @@ Marcus disputes the fee for his Form 1040, which his CPA has finished but not de
 
 Circular 230 generally requires a practitioner to return a client's records promptly on request, even during a fee dispute. There is one exception: if state law allows a practitioner to keep a client's records during a fee dispute, the practitioner need return only the records the client must attach to the return, and must give the client reasonable access to review and copy the rest. Marcus's Forms W-2 are attached to his Form 1040, so the CPA must return them, and Marcus may review and copy his brokerage statements and receipts. The completed return is the CPA's work product, which it may hold until it is paid.
 
+```drawing
+id: FIG-REG-00838
+# State law decides what happens to the other records
+text: A table. Forms W-2, which go with the return, No: Go back; Yes, as here: Go back. Statements and gift receipts, No: Go back; Yes, as here: Can stay, but he may copy them. The unpaid return, No: Can wait; Yes, as here: Can wait.
+table If state law lets a CPA keep records | No | Yes, as here
+- Forms W-2, which go with the return | Go back | __Go back__
+- Statements and gift receipts | Go back | __Can stay, but he may copy them__
+- The unpaid return | Can wait | Can wait
+[phone]
+table State law lets a CPA keep them? | No | Yes
+- Forms W-2 | Go back | __Go back__
+- Statements, receipts | Go back | __He may copy them__
+- The unpaid return | Can wait | Can wait
+```
+
 </MultipleChoice>
 
 ## Publishing Fees and Soliciting Clients {/* #publishing-fees-and-soliciting-clients */}
@@ -131,6 +196,20 @@ Bear Tax Services mailed 2,000 households a lawful solicitation letter, offering
   > Three years is how long a preparer keeps a copy or list of the returns it prepared under §6695(d). The solicitation rule covers the letter and everyone it went to, not only new clients.
 
 Circular 230 §10.30 allows a lawful solicitation that clearly identifies itself as a solicitation and names the source of the information used to choose the recipients. For direct mail and electronic communications, the practitioner must keep a copy of the actual communication, with a list or description of the people it went to, for at least 36 months after it was last sent or used. Bear last sent the letter on March 31, so the 36 months run from then. The \$200 fee is a separate commitment: Bear must honor it for at least 30 calendar days after it was last published.
+
+```drawing
+id: FIG-REG-00839
+# Two clocks start with the last mailing
+text: A timeline. Bear mails the letter in January, in February, and for the last time on March 31. From March 31, it has to honor the $200 fee for 30 days, and to keep a copy of the letter and the list of recipients for 36 months.
+timeline 0..10
+- 0.7 w=240 January
+- 2 w=240 February
+- 3.5 w=330 __March 31__ ;; The last mailing
+- 5.6 w=330 30 days later
+- 9.4 w=330 36 months later
+- span row=2 green 3.5..9.4 Keep the letter and the list
+- span row=1 gray 3.5..5.6 Honor $200
+```
 
 </MultipleChoice>
 
@@ -153,6 +232,21 @@ A staff preparer at Panda Tax Partners knowingly charged one client 15% of the r
 
 A fee based on the refund shown on an original return is a contingent fee that Circular 230 prohibits, and the preparer charged it knowingly, so OPR may discipline him for a willful violation. Under §10.36, a person with principal authority for a firm's tax practice is subject to discipline only if, through willfulness, recklessness, or gross incompetence, she fails to take reasonable steps to put adequate procedures in place or to see that they are followed while people in the firm engage in a pattern or practice of noncompliance, or she knows of such a pattern and fails to take prompt action to correct it. One violation is not a pattern, and Ava acted promptly, so §10.36 does not reach her.
 
+```drawing
+id: FIG-REG-00840
+# One violation, quickly fixed, stops with the preparer
+text: A table. What counts, The preparer: One willful violation; Ava, in charge: A pattern left alone. What happened, The preparer: He charged it knowingly; Ava, in charge: One case, fixed at once. Discipline?, The preparer: Yes; Ava, in charge: No.
+table | The preparer | Ava, in charge
+- What counts | One willful violation | A pattern left alone
+- What happened | __He charged it knowingly__ | One case, fixed at once
+- (total) Discipline? | Yes | No
+[phone]
+table | The preparer | Ava
+- What counts | One willful violation | A pattern
+- What happened | __He knew__ | One case, fixed fast
+- (total) Discipline? | Yes | No
+```
+
 </MultipleChoice>
 
 ## Sanctions {/* #sanctions */}
@@ -173,6 +267,18 @@ After notice and a hearing, the Office of Professional Responsibility disbars De
   > The limited practice rights of family members, employees, and officers are not available to a person who is suspended or disbarred from practice before the IRS.
 
 OPR may sanction a practitioner for incompetence, disreputable conduct, or a willful violation, and misappropriating money a client gave the practitioner to pay its taxes is one of Circular 230's examples of disreputable conduct. The sanctions differ in their effect: censure is a public reprimand that leaves the right to practice in place, suspension removes it for a set period, and disbarment removes it, leaving the practitioner to ask for reinstatement after 5 years. A suspended or disbarred person also may not use the limited practice rights that let family members represent an individual. How long Derek had been enrolled does not change any of this.
+
+```drawing
+id: FIG-REG-00841
+# Derek cannot ask to come back for 5 years
+text: A timeline. Enrolled. Disbarred. 5 years later: May ask to be reinstated. A period: 12 years as an enrolled agent. A period: Cannot practice.
+timeline -12..7 pad=40
+- -12 w=300 Enrolled
+- 0 w=300 Disbarred
+- 5 w=360 __5 years later__ ;; May ask to be reinstated
+- span gray -12..0 12 years as an enrolled agent
+- span green 0..5 Cannot practice
+```
 
 </MultipleChoice>
 
@@ -195,6 +301,17 @@ Each of the following people is paid and works on all or a substantial portion o
 
 Under §7701(a)(36), a tax return preparer is any person who prepares for compensation, or employs others to prepare for compensation, all or a substantial portion of a return or refund claim. Three kinds of helpers are excluded even when they are paid: those who give only typing, data entry, or other mechanical help; those who prepare a return for their regular employer; and those who prepare a return as a fiduciary. The clerk, the controller, and the executor each fall within an exclusion. The banker prepared a substantial portion of the friend's return for a fee, so the banker is a preparer.
 
+```drawing
+id: FIG-REG-00842
+# The banker fits none of the three exclusions
+text: Questions in order. Is it only typing? If yes: The clerk: not a preparer. Is it for a regular employer? If yes: The controller: not a preparer. Is it done as an executor? If yes: The executor: not a preparer. At the end: The retired banker is a preparer.
+fork
+- Is it only typing? | Yes > The clerk: not a preparer
+- Is it for a regular employer? | Yes > The controller: not a preparer
+- Is it done as an executor? | Yes > The executor: not a preparer
+- (end) The retired banker is a preparer
+```
+
 </MultipleChoice>
 
 ## Understatements Due to Unreasonable Positions: §6694(a) {/* #understatements-due-to-unreasonable-positions-6694a */}
@@ -215,6 +332,21 @@ Taylor, a CPA, charges \$2,400 to prepare and sign Grizzly Inc.'s current-year i
   > This takes 50% of the client's \$9,000 understatement. The penalty is based on the income the preparer derived from the return, not on the client's tax.
 
 Section 6694(a) penalizes a preparer for an understatement caused by a position the preparer knew or should have known was unreasonable. A position that is not disclosed needs substantial authority; one disclosed on Form 8275 or 8275-R, or on the return, needs only a reasonable basis. Taylor knew the position lacked substantial authority and did not disclose it, so it was unreasonable, and Taylor cannot show reasonable cause. The penalty is the greater of \$1,000 or 50% of the income Taylor derived from the return: 50% × \$2,400 = \$1,200. Had Taylor disclosed the position, the penalty would have been \$0.
+
+```drawing
+id: FIG-REG-00843
+# The same position, if Taylor had disclosed it
+text: A table. What it needs, Not disclosed: Substantial authority; Disclosed: A reasonable basis. Does it have that?, Not disclosed: No; Disclosed: Yes. Penalty, Not disclosed: Half of $2,400: $1,200; Disclosed: $0.
+table | Not disclosed | Disclosed
+- What it needs | Substantial authority | A reasonable basis
+- Does it have that? | __No__ | Yes
+- (total) Penalty | Half of $2,400: $1,200 | $0
+[phone]
+table | Not disclosed | Disclosed
+- It needs | Substantial authority | Reasonable basis
+- It has that? | __No__ | Yes
+- (total) Penalty | $1,200 | $0
+```
 
 </MultipleChoice>
 
@@ -237,6 +369,17 @@ During the 2027 filing season, Jamie, a paid preparer, filed 620 returns for cli
 
 Section 6695 penalizes compliance failures whether or not any tax is understated. Failing to give the taxpayer a copy of the return is penalized per failure with an annual cap: 620 × \$65 = \$40,300, which the cap reduces to \$33,000. Endorsing a client's refund check is penalized per check, with no annual cap: 3 × \$665 = \$1,995. Jamie's total is \$33,000 + \$1,995 = \$34,995.
 
+```drawing
+id: FIG-REG-00844
+# The yearly limit stops one penalty but not the other
+text: Bars to compare. 620 missing copies at $65: $40,300: $33,000 (the most for a year) and $7,300. 3 cashed checks at $665: $1,995 (no yearly limit).
+stack max=40300 620 missing copies at $65: $40,300
+- green 33000 $33,000 ;; The most for a year
+- (hatch) 7300 $7,300
+stack max=40300 3 cashed checks at $665
+- green 1995 $1,995 ;; No yearly limit
+```
+
 </MultipleChoice>
 
 ## Due Diligence for Credits and Head of Household Status {/* #due-diligence-for-credits-and-head-of-household-status */}
@@ -257,6 +400,22 @@ Morgan, a paid preparer, prepares four current-year individual returns. None of 
   > The due diligence rules cover head of household filing status as well as the earned income credit, the child tax credit, and the American Opportunity credit.
 
 The §6695(g) due diligence requirements apply when a paid preparer prepares a return that claims the earned income credit, the child tax credit (including the additional child tax credit and the credit for other dependents), or the American Opportunity credit, or that uses head of household filing status. The preparer must complete Form 8867 and submit it with the return, complete or keep a record of the computations, make and document reasonable inquiries, and keep the records for 3 years. Of Morgan's four returns, only the head of household return is covered. Qualifying surviving spouse status, the child and dependent care credit, and the lifetime learning credit are not on the list.
+
+```drawing
+id: FIG-REG-00845
+# One filing status is on the list with the credits
+text: Needs due diligence: Earned income credit; Child tax credit; American Opportunity credit; Head of household. Does not: Surviving spouse status; Dependent care credit; Lifetime learning credit.
+buckets
+- Needs due diligence
+  - Earned income credit
+  - Child tax credit
+  - American Opportunity credit
+  - __Head of household__
+- Does not
+  - Surviving spouse status
+  - Dependent care credit
+  - Lifetime learning credit
+```
 
 </MultipleChoice>
 
@@ -279,6 +438,22 @@ Lee, an appraiser who is not a tax return preparer, is paid \$2,500 apiece to va
 
 Section 6701 penalizes anyone, not only a tax return preparer, who helps prepare a return or other document knowing it will be used to understate tax. The penalty is \$1,000 per document, or \$10,000 if the document relates to a corporation's tax. Lee prepared four appraisals, each knowingly inflated to understate an individual donor's tax, so the penalty is 4 × \$1,000 = \$4,000. Lee's \$2,500 fees do not enter the computation, because the §6701 penalty is a fixed amount per document rather than a share of the fee.
 
+```drawing
+id: FIG-REG-00846
+# One penalty for each appraisal, whatever the fee
+text: Bars to compare. Lee's fees: $2,500, $2,500, $2,500 and $2,500. Lee's penalty: $4,000: $1,000, $1,000, $1,000 and $1,000.
+stack max=10000 Lee's fees
+- gray 2500 $2,500
+- gray 2500 $2,500
+- gray 2500 $2,500
+- gray 2500 $2,500
+stack max=10000 Lee's penalty: $4,000
+- green 1000 $1,000
+- green 1000 $1,000
+- green 1000 $1,000
+- green 1000 $1,000
+```
+
 </MultipleChoice>
 
 ## Injunctions and Criminal Prosecution {/* #injunctions-and-criminal-prosecution */}
@@ -299,5 +474,15 @@ Casey, a paid preparer, ran one newspaper advertisement falsely calling herself 
   > Conduct subject to a preparer penalty is one ground for an injunction, but misrepresenting eligibility to practice is a separate ground that needs no penalty.
 
 Under §7407, the United States, at the IRS's request, may sue a tax return preparer in federal district court. The court may order the preparer to stop specific conduct if the preparer has engaged in conduct subject to a §6694 or §6695 penalty or a criminal penalty, misrepresented eligibility to practice or experience or education, guaranteed a refund or credit, or engaged in other fraudulent or deceptive conduct that substantially interferes with tax administration, and an injunction is appropriate to prevent the conduct from happening again. Casey's advertisement misrepresented her eligibility, so the court may order her to stop. Only a preparer who has engaged in such conduct continually or repeatedly, where a narrower order would not be enough, may be barred from preparing returns altogether.
+
+```drawing
+id: FIG-REG-00847
+# One false ad can be stopped, but not her whole practice
+text: Questions in order. Did she claim a false credential? If no: No order. Again and again? If no: Stop that claim. At the end: Barred from preparing returns.
+stairs
+- Did she claim a // false credential? | No > No order
+- Again and // again? | No > __Stop that claim__
+- (end) Barred from // preparing returns
+```
 
 </MultipleChoice>

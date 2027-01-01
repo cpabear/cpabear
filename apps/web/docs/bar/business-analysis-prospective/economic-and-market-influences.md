@@ -48,6 +48,36 @@ If the market price of lanterns is \$60, what will the market have?
 
 The equilibrium price is \$50, where quantity demanded equals quantity supplied at 55,000 lanterns. At \$60, the price is above equilibrium: sellers offer 70,000 lanterns and buyers want 40,000, a surplus of 30,000. The unsold lanterns put downward pressure on the price, back toward \$50. At \$40, below equilibrium, the market would have a shortage of 30,000.
 
+```drawing
+id: FIG-BAR-00775
+# At $60, sellers offer more than buyers want
+text: The demand and supply lines for lanterns cross at $50 and 55,000 lanterns. At $60, buyers want 40,000 and sellers offer 70,000, so 30,000 are left over.
+chart h=480 x=30..80 y=30..70:10 $ xt="40 40, 55 55, 70 70"
+- line gray 30,66.67 80,33.33
+- line gray 30,33.33 80,66.67
+- line green 40,60 70,60
+- dot green 40,60
+- dot green 70,60
+- dot dark 55,50
+- note 51,54 ;; Balance: $50
+- note 47,62 ;; Surplus: 30,000
+- note 73,40 ;; Demand
+- note 31,40 ;; Supply
+small Price, by thousands of lanterns a week
+[phone]
+chart h=560 x=30..80 y=30..70:10 $ xt="40 40, 55 55, 70 70"
+- line gray 30,66.67 80,33.33
+- line gray 30,33.33 80,66.67
+- line green 40,60 70,60
+- dot green 40,60
+- dot green 70,60
+- dot dark 55,50
+- note 41,62.5 ;; Surplus: 30,000
+- note 56,33 ;; Demand
+- note 31,46 ;; Supply
+small Price, by thousands of lanterns a week
+```
+
 </MultipleChoice>
 
 ### Shifts in Supply and Demand {/* #shifts-in-supply-and-demand */}
@@ -79,6 +109,33 @@ Several new manufacturers begin making the insulated jackets that Polar Inc. sel
   > This is the effect of an increase in demand. The new manufacturers change the sellers' side of the market, not the buyers'.
 
 The number of sellers is one of the things that shifts the supply curve, along with input costs, technology, and taxes or subsidies. New manufacturers increase supply: at every price, more jackets are offered. Because demand has not shifted, the market moves down along the demand curve to a lower equilibrium price and a larger equilibrium quantity.
+
+```drawing
+id: FIG-BAR-00776
+# More sellers move the market down the demand line
+text: Demand for jackets stays where it is, and supply moves to the right. The new balance is at a lower price and a larger quantity.
+chart h=440 x=0..100 y=0..100:200 xt="48 Before, 64 After"
+- line dark 8,92 92,8
+- line gray 12,12 88,88
+- line green 34,10 100,76
+- dot gray 50,50
+- dot green 62,38
+- note 14,92 ;; Demand
+- note 64,86 ;; Supply before
+- note 84,48 ;; Supply now
+small Price up the side, jackets sold along the foot
+[phone]
+chart h=540 x=0..100 y=0..100:200 xt="42 Before, 70 After"
+- line dark 8,92 92,8
+- line gray 12,12 88,88
+- line green 34,10 100,76
+- dot gray 50,50
+- dot green 62,38
+- note 18,90 ;; Demand
+- note 60,95 ;; Before
+- note 76,36 ;; Now
+small Price up the side, jackets sold along the foot
+```
 
 </MultipleChoice>
 
@@ -136,6 +193,16 @@ Panda Industries makes solar-powered camping lamps. This year, the government be
   > Both shifts lower the price, but the subsidy raises quantity while the fading fad lowers it, so the net change in quantity depends on the sizes of the shifts.
 
 A subsidy lowers producers' costs, so supply increases; a fading fad is a change in tastes, so demand decreases. An increase in supply lowers price and raises quantity, and a decrease in demand lowers both. The two shifts agree on price, which falls, and disagree on quantity, which is indeterminate without knowing which shift is larger.
+
+```drawing
+id: FIG-BAR-00777
+# The two changes agree on price and disagree on quantity
+text: A table. The subsidy: more supply, Price: Falls; Quantity: Rises. The fading fad: less demand, Price: Falls; Quantity: Falls. Both together, Price: Falls; Quantity: Cannot tell.
+table | Price | Quantity
+- The subsidy: more supply | Falls | Rises
+- The fading fad: less demand | Falls | Falls
+- (total) Both together | __Falls__ | Cannot tell
+```
 
 </MultipleChoice>
 
@@ -200,6 +267,16 @@ Polar Inc. raises the price of its insulated jackets from \$45 to \$55. Monthly 
 
 The average quantity is (11,250 + 8,750) ÷ 2 = 10,000 jackets, and the average price is (\$45 + \$55) ÷ 2 = \$50. Quantity falls 25% while price rises 20%, so PED is -1.25. Because its absolute value exceeds 1, demand is elastic, and the price increase lowers total revenue from \$506,250 (11,250 × \$45) to \$481,250 (8,750 × \$55). Revenue is not profit, though. The \$20 variable cost does not affect elasticity, but it shows that contribution margin rises, from \$281,250 (11,250 × \$25) to \$306,250 (8,750 × \$35), so the price increase may still be worth making.
 
+```drawing
+id: FIG-BAR-00778
+# Sales fall by a larger share than the price rises
+text: Bars to compare. Price: up $10 on an average of $50: 20%. Jackets sold: down 2,500 on an average of 10,000: 25%.
+stack max=25 Price: up $10 on an average of $50
+- gray 20 20%
+stack max=25 Jackets sold: down 2,500 on an average of 10,000
+- green 25 25%
+```
+
 </MultipleChoice>
 
 ### Cross-Price and Income Elasticity {/* #cross-price-and-income-elasticity */}
@@ -230,6 +307,23 @@ When the price of fuel canisters rose from \$8 to \$10, sales of Bear Co.'s \$60
   > This drops the sign. Stove sales fell when the canister price rose, so the elasticity is negative, which marks complements, not substitutes.
 
 Cross-price elasticity is the percentage change in the quantity demanded of one good divided by the percentage change in the price of another: -10% ÷ 25% = -0.40. The negative sign means the goods are complements. Buyers use the canisters with the stoves, so a higher canister price makes a stove more expensive to own and lowers demand for it. The \$60 stove price does not enter the calculation; it would matter for the stoves' own price elasticity, which measures the response to a change in the stove's own price.
+
+```drawing
+id: FIG-BAR-00779
+# The sign tells how two products go together
+text: A table. Stove sales fall, Elasticity: Negative; The products are: Complements. Stove sales rise, Elasticity: Positive; The products are: Substitutes. Nothing happens, Elasticity: Zero; The products are: Unrelated. Here, a 25% higher price goes with 10% fewer stoves: -0.40.
+table When canisters cost more | Elasticity | The products are
+- __Stove sales fall__ | Negative | Complements
+- Stove sales rise | Positive | Substitutes
+- Nothing happens | Zero | Unrelated
+small Here, a 25% higher price goes with 10% fewer stoves: -0.40.
+[phone]
+table Stove sales | Elasticity | Products
+- __Fall__ | Negative | Complements
+- Rise | Positive | Substitutes
+- Stay | Zero | Unrelated
+small When canisters cost more. Here, 25% more goes with 10% fewer stoves.
+```
 
 </MultipleChoice>
 
@@ -267,6 +361,19 @@ Average household income in Bear Co.'s market rose from \$80,000 to \$84,000, an
   > This divides the change in income by the change in quantity (5% ÷ 3%). Income elasticity puts the change in quantity demanded on top.
 
 Income rose \$4,000 ÷ \$80,000 = 5%, and quantity rose 600 ÷ 20,000 = 3%, so income elasticity is 3% ÷ 5% = 0.60. Because it is positive, the notebooks are a normal good; because it is below 1, they are a necessity, and their sales should hold up relatively well in a recession. The \$12 price does not enter the calculation, because it did not change.
+
+```drawing
+id: FIG-BAR-00780
+# At 0.60, notebooks are between zero and one
+text: A timeline. 0. 0.60: Bear's notebooks. 1. A period: Inferior good. A period: Necessity. A period: Luxury.
+timeline -1..2
+- 0 w=200 0
+- 0.6 ^ w=400 __0.60__ ;; Bear's notebooks
+- 1 w=200 1
+- span gray -1..0 Inferior good
+- span green 0..1 Necessity
+- span gray 1..2 Luxury
+```
 
 </MultipleChoice>
 
@@ -317,6 +424,16 @@ Kodiak Partners wants a real return of 6% on a one-year investment. A price inde
 
 Expected inflation is the change in the index divided by its starting level: (130.0 - 125.0) ÷ 125.0 = 4%. The exact Fisher relationship is (1 + nominal rate) = (1 + real rate) × (1 + inflation rate), so the nominal rate is 1.06 × 1.04 - 1 = 10.24%. The approximation, 6% + 4% = 10%, understates it a little. Kodiak's 7% borrowing rate does not enter the calculation.
 
+```drawing
+id: FIG-BAR-00781
+# Inflation also takes a little of the return itself
+text: A bar. The nominal rate Kodiak needs: 10.24%: 6% (real return), 4% (inflation) and 0.24% (4% of the 6%).
+stack max=10.24 The nominal rate Kodiak needs: 10.24%
+- green 6 6% ;; Real return
+- gray 4 4% ;; Inflation
+- dark 0.24 0.24% ;; 4% of the 6%
+```
+
 </MultipleChoice>
 
 ### Effects on Investments, Debt, and Future Expenses {/* #effects-on-investments-debt-and-future-expenses */}
@@ -350,6 +467,24 @@ Cub Entertainment pays \$400,000 for Year 1 of a cleaning contract whose price r
 
 To project a future expense, grow today's cost at the expected inflation rate for each year until it is paid. The contract costs \$400,000 × 1.04 = \$416,000 in Year 2 and \$416,000 × 1.04 = \$432,640 in Year 3. The 6% loan rate does not enter the projection; with 4% inflation, it shows that the loan's real cost is only about 2%.
 
+```drawing
+id: FIG-BAR-00782
+# Two increases by Year 3, the second a little larger
+text: A running total: Year 1, $400,000; 4% in Year 2, plus $16,000; 4% in Year 3, plus $16,640; Year 3, $432,640.
+bridge h=360 min=380000 $
+- (start) Year 1 | 400000
+- 4% in // Year 2 | +16000
+- 4% in // Year 3 | +16640
+- (total) Year 3 | 432640
+small The columns start at $380,000.
+[phone]
+table | Amount
+- Year 1 | $400,000
+- 4% in Year 2 | 16,000
+- 4% in Year 3 | 16,640
+- (total) Year 3 | $432,640
+```
+
 </MultipleChoice>
 
 ### Inflation and the Net Monetary Position {/* #inflation-and-the-net-monetary-position */}
@@ -382,6 +517,17 @@ Throughout Year 2, Polar Inc. held cash of \$600,000, accounts receivable of \$9
   > This counts the gain on the liabilities but not the loss on the cash and receivables. Holding \$1,500,000 of monetary assets costs Polar \$75,000 of purchasing power.
 
 Monetary assets are cash and receivables, \$600,000 + \$900,000 = \$1,500,000. Monetary liabilities are the note and the accounts payable, \$2,500,000 + \$400,000 = \$2,900,000. Polar's net monetary liabilities of \$1,400,000 lose 5% of their real burden during the year, a purchasing power gain of about \$1,400,000 × 5% = \$70,000. The gain is an economic effect; Polar's GAAP financial statements do not record it.
+
+```drawing
+id: FIG-BAR-00783
+# Inflation shrinks what Polar owes more than what it holds
+text: Bars to compare. Held in fixed dollars: $1,500,000: $1,500,000 (cash and receivables). Owed in fixed dollars: $2,900,000: $1,500,000 (evened out) and $1,400,000 (a 5% gain: $70,000).
+stack max=2900000 Held in fixed dollars: $1,500,000
+- gray 1500000 $1,500,000 ;; Cash and receivables
+stack max=2900000 Owed in fixed dollars: $2,900,000
+- gray 1500000 $1,500,000 ;; Evened out
+- green 1400000 $1,400,000 ;; A 5% gain: $70,000
+```
 
 </MultipleChoice>
 
@@ -423,6 +569,23 @@ Kodiak Partners holds a bond portfolio with a market value of \$4,000,000, a Mac
   > This uses the Macaulay duration of 6.3 directly. The price change formula uses modified duration, which is the Macaulay duration divided by one plus the yield.
 
 Modified duration is 6.3 ÷ (1 + 0.05) = 6.0. The approximate price change is -6.0 × (-0.005) × \$4,000,000 = +\$120,000, so the portfolio is worth about \$4,120,000. The \$180,000 of annual interest does not affect the calculation. Duration gives an estimate: the longer the duration, the larger the change in value for a given change in rates.
+
+```drawing
+id: FIG-BAR-00784
+# Half a point less in rates adds 3% to the price
+text: The value of Kodiak's bonds by the market interest rate. It is $4,000,000 at 5%. Each percentage point moves it about 6% the other way, so at 4.5% it is about $4,120,000.
+chart h=460 x=4..6 y=3700000..4300000:200000 $ xt="4 4%, 4.5 4.5%, 5 5%, 5.5 5.5%, 6 6%"
+- line gray 4,4240000 6,3760000
+- dot dark 5,4000000 at=5.05,4060000 ;; Now: $4,000,000
+- dot green 4.5,4120000 at=4.55,4200000 ;; About $4,120,000
+small Value of the bonds, by the market interest rate
+[phone]
+chart h=520 x=4..6 y=3700000..4300000:200000 $ xt="4.5 4.5%, 5 5%, 6 6%"
+- line gray 4,4240000 6,3760000
+- dot dark 5,4000000 at=5.1,4060000 ;; Now
+- dot green 4.5,4120000 at=4.7,4190000 ;; $4,120,000
+small Value of the bonds, by the market interest rate
+```
 
 </MultipleChoice>
 
@@ -476,6 +639,24 @@ Kodiak Partners' treasurer is choosing among four bonds of the same credit quali
 
 Price sensitivity to interest rates is measured by duration, and duration is longer when cash flows arrive later: a longer maturity, a lower coupon, or a lower yield. All four bonds yield 6%. Among the 10-year bonds, the zero has the longest duration, 10 years, followed by the 4% coupon bond and then the 8% coupon bond. The 5-year zero's duration is only 5 years. So a 1-point rise in rates hits the 10-year zero hardest, with a price drop of roughly 10 ÷ 1.06, or about 9.4%.
 
+```drawing
+id: FIG-BAR-00785
+# The longer the wait for the cash, the larger the fall
+text: Columns. 10-year, zero coupon: 10. 10-year, 4% coupon: 8.3. 10-year, 8% coupon: 7.4. 5-year, zero coupon: 5. Duration in years, at a yield of 6%.
+columns h=380
+- green 10-year, // zero coupon | 10
+- gray 10-year, // 4% coupon | 8.3
+- gray 10-year, // 8% coupon | 7.4
+- gray 5-year, // zero coupon | 5
+small Duration in years, at a yield of 6%
+[phone]
+table Bond | Duration
+- 10-year zero | __10 years__
+- 10-year, 4% coupon | 8.3
+- 10-year, 8% coupon | 7.4
+- 5-year zero | 5
+```
+
 </MultipleChoice>
 
 ---
@@ -504,6 +685,17 @@ Sloth Security makes all of its alarm systems in the United States, sells them o
   > Translation exposure comes from translating a foreign subsidiary's statements into dollars. Sloth has no foreign operations.
 
 Exchange rates affect an entity in three ways. Transaction exposure comes from foreign currency receivables and payables, and translation exposure from consolidating foreign subsidiaries; Sloth has neither. Economic exposure is broader: exchange rates change an entity's competitive position and long-run cash flows. When the yen weakens, Japanese-made systems become cheaper in dollars, so Sloth may have to cut prices or lose sales even though it never handles a yen.
+
+```drawing
+id: FIG-BAR-00786
+# Sloth never touches a yen, and the yen still hurts it
+text: Questions in order. Does it collect or owe foreign currency? If yes: Transaction exposure. Does it own a foreign subsidiary? If yes: Translation exposure. Does the yen help a competitor cut its prices? If no: No exposure. At the end: Economic exposure.
+fork
+- Does it collect or owe foreign currency? | Yes > Transaction exposure
+- Does it own a foreign subsidiary? | Yes > Translation exposure
+- Does the yen help a competitor cut its prices? | No > No exposure
+- (end) Economic exposure
+```
 
 </MultipleChoice>
 
@@ -552,6 +744,17 @@ Grizzly Industries buys equipment from a German supplier and owes €400,000, du
 
 The forward contract fixes Grizzly's cost at 400,000 × \$1.12 = \$448,000, however the euro moves. Without it, Grizzly would have bought euros at the \$1.17 spot rate on the settlement date, paying \$468,000, so the hedge saved \$20,000. Had the euro instead fallen below \$1.12, Grizzly would still have paid \$448,000 and given up the saving. A hedge buys certainty, not profit.
 
+```drawing
+id: FIG-BAR-00787
+# The forward locks in the cost before the euro climbs
+text: Bars to compare. With the forward, at $1.12: $448,000. Without it, at $1.17: $448,000 and $20,000 (what the hedge saves).
+stack max=468000 With the forward, at $1.12
+- gray 448000 $448,000
+stack max=468000 Without it, at $1.17
+- gray 448000 $448,000
+- green 20000 $20,000 ;; What the hedge saves
+```
+
 </MultipleChoice>
 
 ### Measuring Net Transaction Exposure {/* #measuring-net-transaction-exposure */}
@@ -582,6 +785,17 @@ Cub Entertainment has receivables of £400,000 from British tour operators and p
   > This is the gain on the receivables alone, 400,000 × \$0.05. Cub's larger pound payables lose more than that.
 
 Net exposure is £400,000 - £650,000 = -£250,000, a net liability position. When the pound strengthens by \$0.05, the receivables bring in \$20,000 more and the payables cost \$32,500 more, a net loss of \$12,500, which equals £250,000 × \$0.05. Cub could have hedged the net position by buying £250,000 forward.
+
+```drawing
+id: FIG-BAR-00788
+# Only £250,000 is left exposed to the pound
+text: Bars to compare. Receivables: £400,000. Payables: £650,000: £400,000 (evened out) and £250,000 (costs $0.05 more a pound).
+stack max=650000 Receivables
+- gray 400000 £400,000
+stack max=650000 Payables: £650,000
+- gray 400000 £400,000 ;; Evened out
+- green 250000 £250,000 ;; Costs $0.05 more a pound
+```
 
 </MultipleChoice>
 
@@ -629,6 +843,17 @@ Taking opportunity cost into account, what is the annual net advantage (disadvan
 
 Opportunity cost is the benefit of the best alternative not chosen. The product line adds \$90,000 - \$20,000 = \$70,000 a year, and renting, the best of the other uses, would bring in \$60,000. So the product line leaves Grizzly \$10,000 a year better off than its best alternative. The \$400,000 book value is a sunk cost and does not affect the choice.
 
+```drawing
+id: FIG-BAR-00789
+# The product line only has to beat the rent
+text: Columns. Storing inventory: $45,000. Renting it out: $60,000. New product line: $70,000. The product line is $10,000 ahead of the next best use.
+columns h=380 $
+- gray Storing // inventory | 45000
+- gray Renting // it out | 60000
+- green New // product line | 70000
+small The product line is $10,000 ahead of the next best use.
+```
+
 </MultipleChoice>
 
 ### Special Orders and Capacity {/* #special-orders-and-capacity */}
@@ -662,6 +887,18 @@ Polar Inc. sells jackets for \$80. Unit costs are \$34 of variable manufacturing
 
 With idle capacity, the special order displaces no regular sales, so it has no opportunity cost. The relevant cost per jacket is the \$34 of variable manufacturing cost plus \$2 of setup cost (\$10,000 ÷ 5,000), and any price above \$36 increases operating income. The commission is avoided on this order and the fixed overhead does not change, so neither is relevant. The \$80 regular price is not at stake, because no regular sales are lost.
 
+```drawing
+id: FIG-BAR-00790
+# What the order adds, and what it leaves as it was
+text: Bars to compare. Added by the order: $36 a jacket: $34 (variable manufacturing) and $2 (setup). Not added: $21 a jacket: $15 (fixed overhead) and $6 (commission).
+stack max=36 Added by the order: $36 a jacket
+- green 34 $34 ;; Variable manufacturing
+- dark 2 $2 ;; Setup
+stack max=36 Not added: $21 a jacket
+- (hatch) 15 $15 ;; Fixed overhead
+- (hatch) 6 $6 ;; Commission
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00438">
@@ -678,6 +915,23 @@ Grizzly Industries is operating at its full capacity of 50,000 units a year, all
   > This adds the \$4 commission to the order's cost. The commission is paid only on regular sales, so the order costs \$20 a unit plus the \$16 it gives up.
 
 At full capacity, the special order's units replace regular sales, so their lost contribution margin is an opportunity cost. Regular sales earn \$40 - \$24 = \$16 each. The order's own variable cost is \$24 - \$4 = \$20, because it carries no commission. The minimum price is \$20 + \$16 = \$36: at that price the order earns \$16 a unit, exactly the margin it gives up. The \$8 of fixed overhead is incurred either way and is irrelevant.
+
+```drawing
+id: FIG-BAR-00791
+# A full plant has to win back the sale it gives up
+text: A running total: Variable cost, $24; no commission, minus $4; lost margin, $40 - $24, plus $16; lowest price, $36.
+bridge h=360 $
+- (start) Variable // cost | 24
+- No // commission | -4
+- Lost margin, // $40 - $24 | +16
+- (total) Lowest // price | 36
+[phone]
+table | Amount
+- Variable cost | $24
+- No commission | (4)
+- Lost margin, $40 - $24 | 16
+- (total) Lowest price | $36
+```
 
 </MultipleChoice>
 
@@ -712,6 +966,16 @@ Bear Co. makes notebooks and has bought all of its paper from a single mill. Aft
 
 Relying on a single supplier left Bear exposed to the fire. A company can reduce that concentration risk in two ways: spread its purchases across suppliers and regions, usually at a higher cost, or acquire a supplier. Buying the business that makes its input is backward vertical integration. It secures supply, but it ties up capital in a business Bear must now run.
 
+```drawing
+id: FIG-BAR-00792
+# Bear bought the step before its own
+text: A timeline. A paper mill: Buying a supplier is backward. Bear Co.: Makes the notebooks. A store: Buying a customer is forward.
+timeline 0..2
+- 0 w=440 __A paper mill__ ;; Buying a supplier is backward
+- 1 w=440 Bear Co. ;; Makes the notebooks
+- 2 w=440 A store ;; Buying a customer is forward
+```
+
 </MultipleChoice>
 
 ### Porter's Five Forces {/* #porters-five-forces */}
@@ -742,6 +1006,15 @@ Kodiak Partners makes cleaning products that are sold under retailers' own brand
   > A few large customers buy most of Kodiak's output and can switch cheaply, so they can force Kodiak's prices down.
 
 Buyer power is high when a few customers buy a large share of an industry's output and can switch sellers at little cost. Three retailers taking 85% of Kodiak's output, each able to move its business easily, can demand lower prices, and Kodiak has little choice but to accept them. Its many suppliers, by contrast, have little power over it.
+
+```drawing
+id: FIG-BAR-00793
+# Three customers hold most of Kodiak's sales
+text: A bar. Who buys Kodiak's output: 85% (three retail chains, each free to leave) and 15% (all others).
+stack max=100 Who buys Kodiak's output
+- green 85 85% ;; Three retail chains, each free to leave
+- gray 15 15% ;; All others
+```
 
 </MultipleChoice>
 
@@ -811,6 +1084,15 @@ Grizzly Industries is considering buying all of the shares of a competitor. The 
 
 An EBITDA multiple values the business before any financing, so it gives enterprise value: \$2,500,000 × 7 = \$17,500,000. Equity value is enterprise value minus debt plus cash: \$17,500,000 - \$4,000,000 + \$500,000 = \$14,000,000. The revenue figure is not used, because the multiple is applied to EBITDA. Grizzly would then compare the \$14,000,000 (plus a realistic estimate of synergies) with the price the sellers ask for their shares.
 
+```drawing
+id: FIG-BAR-00794
+# The debt comes out of the $17,500,000 first
+text: A bar. The whole business: 7 times EBITDA: $3,500,000 (debt, less cash) and $14,000,000 (equity).
+stack max=17500000 The whole business: 7 times EBITDA
+- gray 3500000 $3,500,000 ;; Debt, less cash
+- green 14000000 $14,000,000 ;; Equity
+```
+
 </MultipleChoice>
 
 ### Divestitures {/* #divestitures */}
@@ -846,6 +1128,20 @@ Grizzly Industries has agreed to pay \$90,000,000 for a competitor whose standal
   > This counts the realistic synergies as a pure gain. The price already includes an \$18,000,000 premium over standalone value, which the synergies must first earn back.
 
 Grizzly is paying a premium of \$90,000,000 - \$72,000,000 = \$18,000,000 over the competitor's standalone value. The realistic synergies of \$15,000,000 earn back only part of it, so the deal leaves Grizzly \$3,000,000 worse off. The managers' estimate would make the deal look \$7,000,000 better than the price, which shows how an optimistic synergy estimate can justify overpaying. Revenue does not enter the comparison.
+
+```drawing
+id: FIG-BAR-00795
+# The realistic synergies do not cover the premium
+text: Bars to compare. The price: $90,000,000: $72,000,000 (worth on its own) and $18,000,000 (premium). What it is worth to Grizzly: $87,000,000: $72,000,000 (worth on its own) and $15,000,000 (synergies). The $3,000,000 gap is what Grizzly overpays.
+stack max=90000000 The price: $90,000,000
+- gray 72000000 $72,000,000 ;; Worth on its own
+- dark 18000000 $18,000,000 ;; Premium
+stack max=90000000 What it is worth to Grizzly: $87,000,000
+- gray 72000000 $72,000,000 ;; Worth on its own
+- green 15000000 $15,000,000 ;; Synergies
+- (hatch) 3000000
+small The $3,000,000 gap is what Grizzly overpays.
+```
 
 </MultipleChoice>
 
@@ -897,6 +1193,33 @@ The price of paper rises sharply for every notebook maker, including Bear Co. De
 
 An increase in an input cost shifts supply to the left: at every price, makers offer fewer notebooks. The equilibrium price rises and the equilibrium quantity falls. Whether total revenue rises depends on elasticity. With inelastic demand, the percentage fall in quantity is smaller than the percentage rise in price, so total revenue rises. That is why makers facing inelastic demand can pass on much of a cost increase to their customers.
 
+```drawing
+id: FIG-BAR-00796
+# Steep demand: the price jumps, and sales barely fall
+text: Demand for notebooks is steep, because buyers respond little to price. When supply moves to the left, the price rises a lot and the quantity falls only a little, so total revenue rises.
+chart h=440 x=0..100 y=0..100:200 xt="42 After, 53 Before"
+- line dark 34,98 66,10
+- line gray 12,10 84,88
+- line green 4,26 62,88.8
+- dot gray 50.7,52
+- dot green 44.3,69.6
+- note 19,92 ;; Demand
+- note 78,70 ;; Supply before
+- note 2,46 ;; Supply now
+small Price up the side, notebooks sold along the foot
+[phone]
+chart h=540 x=0..100 y=0..100:200 xt="36 After, 60 Before"
+- line dark 34,98 66,10
+- line gray 12,10 84,88
+- line green 4,26 62,88.8
+- dot gray 50.7,52
+- dot green 44.3,69.6
+- note 1,90 ;; Demand
+- note 74,66 ;; Before
+- note 6,48 ;; Now
+small Price up the side, notebooks sold along the foot
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00444">
@@ -913,6 +1236,16 @@ Polar Inc. sold its insulated jackets for \$50 in Year 1, when the Consumer Pric
   > This multiplies by the index instead of dividing. Multiplying inflates the price further rather than removing inflation.
 
 To find a real price, divide the nominal price by the price index, with the base year at 1.00: \$60 ÷ 1.25 = \$48. Although Polar raised its price 20% in nominal terms, its real price fell 4%, from \$50 to \$48, because prices in general rose 25%. In terms of purchasing power, customers pay less for a jacket than they did in Year 1, and if Polar's costs have risen with inflation, each jacket's revenue buys less of its inputs.
+
+```drawing
+id: FIG-BAR-00797
+# The price tag went up, and the real price went down
+text: Columns. Year 1: $50. Year 4, as marked: $60. Year 4, in Year 1 dollars: $48.
+columns h=380 $
+- gray Year 1 | 50
+- gray Year 4, // as marked | 60
+- green Year 4, in // Year 1 dollars | 48
+```
 
 </MultipleChoice>
 
@@ -931,6 +1264,16 @@ Kodiak Partners holds a bond portfolio with a market value of \$5,000,000 and a 
 
 The Fisher relationship says the nominal rate is approximately the real rate plus expected inflation. If the required real rate stays the same and expected inflation rises 1 point, nominal rates rise about 1 point. The approximate change in value is -4.0 × 0.01 × \$5,000,000 = -\$200,000. This is how inflation erodes the value of fixed-income investments: their payments are fixed in nominal dollars, so higher expected inflation lowers what those payments are worth today.
 
+```drawing
+id: FIG-BAR-00798
+# How higher inflation reaches the bonds
+text: A timeline. Expected inflation: Up 1 point. Market interest rates: Up 1 point, as the real rate holds. The portfolio: Down 4%, or $200,000.
+timeline 0..2
+- 0 w=440 Expected inflation ;; Up 1 point
+- 1 w=440 Market interest rates ;; Up 1 point, as the real rate holds
+- 2 w=440 __The portfolio__ ;; Down 4%, or $200,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00446">
@@ -947,6 +1290,15 @@ Polar Inc. owns a subsidiary in Germany whose functional currency is the euro. T
   > This translates only the €16,000,000 of assets at the new rate. The liabilities are also translated at the current rate, and their dollar value rises too, so the adjustment is based on net assets.
 
 Under the current rate method, assets and liabilities are translated at the current rate and equity at historical rates. The subsidiary's net assets are €16,000,000 - €6,000,000 = €10,000,000, and with no income or dividends they did not change during the year. At \$1.06 they were worth \$10,600,000; at \$1.10 they are worth \$11,000,000. The \$400,000 difference is the translation adjustment, reported in other comprehensive income, not net income. This is translation exposure: it changes reported equity but not the parent's cash flows.
+
+```drawing
+id: FIG-BAR-00799
+# Only the net €10,000,000 moves with the euro
+text: A bar. The subsidiary's assets: €16,000,000: €6,000,000 (offset by liabilities) and €10,000,000 (up $0.04 for each euro).
+stack max=16000000 The subsidiary's assets: €16,000,000
+- gray 6000000 €6,000,000 ;; Offset by liabilities
+- green 10000000 €10,000,000 ;; Up $0.04 for each euro
+```
 
 </MultipleChoice>
 
@@ -965,6 +1317,17 @@ Grizzly Industries makes 20,000 units of a part a year at a variable cost of \$1
 
 Relevant costs are those that differ between the alternatives. Making costs \$12 × 20,000 = \$240,000 of variable cost; the \$100,000 of allocated fixed overhead continues either way. Buying costs \$15 × 20,000 = \$300,000, but it frees space that can earn \$40,000 of rent, the opportunity cost of making the part. Buying therefore costs a net \$260,000, \$20,000 more than making, so Grizzly should keep making the part.
 
+```drawing
+id: FIG-BAR-00800
+# Even with the rent given up, making the part costs less
+text: Bars to compare. Make it: $280,000: $240,000 (variable cost) and $40,000 (rent given up). Buy it: $300,000.
+stack max=300000 Make it: $280,000
+- gray 240000 $240,000 ;; Variable cost
+- green 40000 $40,000 ;; Rent given up
+stack max=300000 Buy it
+- gray 300000 $300,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00448">
@@ -982,6 +1345,17 @@ Sloth Security's business, installing home alarm systems, takes little capital a
 
 Barriers to entry, such as large capital requirements, proprietary technology, licenses, and brand loyalty, protect an industry's profits. Alarm installation has almost none, so new installers keep arriving and competing for customers, which limits how much Sloth can charge. Industries with low barriers to entry, like general retail, tend to earn lower margins.
 
+```drawing
+id: FIG-BAR-00801
+# Nothing stands in a new installer's way
+text: Questions in order. Does it take a lot of capital? If yes: Few can enter. Does it take special technology? If yes: Few can enter. Does it take a license? If yes: Few can enter. At the end: New installers keep coming.
+fork
+- Does it take a lot of capital? | Yes > Few can enter
+- Does it take special technology? | Yes > Few can enter
+- Does it take a license? | Yes > Few can enter
+- (end) New installers keep coming
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00449">
@@ -998,5 +1372,16 @@ Panda Industries projects a target company's free cash flows at \$1,100,000 for 
   > This is enterprise value, the value of the whole business to all capital providers. To reach equity value, subtract the lenders' \$3,500,000 claim, which comes ahead of the shareholders', and add the target's cash.
 
 DCF value is the present value of the projected free cash flows plus the present value of the terminal value: \$1,100,000 × 0.909091 and \$1,210,000 × 0.826446 are each about \$1,000,000, and \$12,100,000 × 0.826446 is about \$10,000,000, for an enterprise value of about \$12,000,000. Equity value is enterprise value less debt plus cash: \$12,000,000 - \$3,500,000 + \$500,000 = \$9,000,000. The book value of equity is an accounting figure, not a measure of what the target's future cash flows are worth, so it does not enter the valuation.
+
+```drawing
+id: FIG-BAR-00802
+# Two years of cash and what follows, brought back to today
+text: A timeline. Today: Worth about $12,000,000. Year 1: $1,100,000: $1,000,000 today. Year 2: $13,310,000: $11,000,000 today. Less $3,500,000 of debt, plus $500,000 of cash: $9,000,000 of equity.
+timeline 0..2
+- 0 w=440 Today ;; __Worth about $12,000,000__
+- 1 w=440 Year 1: $1,100,000 ;; $1,000,000 today
+- 2 w=440 Year 2: $13,310,000 ;; $11,000,000 today
+small Less $3,500,000 of debt, plus $500,000 of cash: $9,000,000 of equity.
+```
 
 </MultipleChoice>
