@@ -48,7 +48,7 @@ Some of the site's art and video illustrations are generated, such as the 3D bea
   - **Always batch.** Send every image request through OpenAI's Batch API, a single image included, unless the person says otherwise. It takes GPT Image 2.6 at half price, for both `/v1/images/generations` and `/v1/images/edits`. A batch may take up to 24 hours but is usually much quicker: on December 25, 2026, one with 36 edits took 3 minutes. If a batch is refused, say so and ask before you use the regular endpoint.
   - **For the videos,** use `videos/tools/pictures.py`, which runs the OpenAI Batch workflow from a video's `pictures.json` (see Pictures in `videos/README.md`).
 - **One of each.** Ask for one image per prompt (`n: 1`), to keep the cost down, unless the person asks for a choice. Look at it, and only if it is wrong or failed, fix the prompt and ask for that one again.
-- **Look.** New bears match the look described under 3D bears in DESIGN.md. To keep a bear the same from one picture to the next, pass an existing picture of it as a reference (via `ImagePaths` in Antigravity or `/v1/images/edits` with OpenAI), and ask for a new pose with new props. `static/img/illustration-styles` holds older samples of 30 flat styles, each drawing a balance scale, made by `content/illustration-styles/generate.py`. No page shows them.
+- **Look.** New bears match the look described under 3D bears in DESIGN.md. To keep a bear the same from one picture to the next, pass an existing picture of it as a reference (via `ImagePaths` in Antigravity or `/v1/images/edits` with OpenAI), and ask for a new pose with new props.
 - **Files.** Trim the transparent margin, scale the image to twice the largest size the page shows it (under `static/img/`) or up to 960px on the longer side (under `videos/`, with a 2px margin), and save it as WebP with its alpha channel. For video pictures, record each scene in the video's `pictures.json` (or `videos/pictures/pictures.json` for shared scenes). Then give each new bear its ID and its image model (see [Bear IDs](#bear-ids)): the build fails on a bear without them.
 
 ### Preview links
@@ -195,7 +195,6 @@ apps/web/
 │   └── bears/                # Bear illustrations, one shape in one color each (bear-194-harp.svg). The home page draws them as components
 ├── content/                  # Raw source material (outlines, Q&A CSV, topic checklists)
 │   ├── bears.json            # Every bear illustration, with its ID and the image model that made it (see Bear IDs)
-│   ├── illustration-styles/  # The script that makes the sample illustration styles, and their manifest
 │   └── research/             # Research notes for agents, such as how CPA exam questions are written
 ├── flashcards/               # Flashcard decks (a prototype): key ideas written for a chapter, at the chapter's path (see Flashcards)
 │   ├── far/                  # flashcards/far/assets/inventory.md for docs/far/assets/inventory.md
@@ -335,7 +334,6 @@ apps/web/
 │       ├── brand/            # The logo and its variations, with and without the wordmark, as /brand shows and offers them for download (SVG and WebP; see DESIGN.md)
 │       ├── flashcards/       # The sections' 3D bears on the flashcards pages, each holding up picture cards (WebP, transparent)
 │       ├── home/             # Home page bears, 3D renders; its sections/ are also on the textbook's covers and the blueprint guide (WebP, transparent)
-│       ├── illustration-styles/ # Older samples of flat styles, which no page shows (WebP, transparent)
 │       └── practice/         # The sections' 3D bears on the practice pages, each at work (WebP, transparent)
 ├── docusaurus.config.ts      # Site configuration (title, navbar, footer, plugins)
 ├── sidebars.ts               # Sidebar structure for all six exam sections
