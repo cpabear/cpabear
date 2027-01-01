@@ -44,6 +44,17 @@ Kodiak Corp., an SEC filer for several years, had Year 1 revenue of \$80 million
 
 Public float is measured on the last business day of the second fiscal quarter and leaves out shares held by affiliates such as officers and directors, so Kodiak's is \$500 million. That would make it an accelerated filer, except that a company with annual revenue below \$100 million and public float below \$700 million qualifies as a smaller reporting company under the revenue test and is a non-accelerated filer. A non-accelerated filer files its 10-K within 90 days and includes management's report on internal control, but no auditor's attestation on it.
 
+```drawing
+id: FIG-FAR-01630
+# Low revenue takes Kodiak out of the accelerated group
+text: Questions in order. Is the public float $700 million or more? If yes: Large accelerated filer. Is annual revenue below $100 million? If yes: Non-accelerated filer. At the end: Accelerated filer. Kodiak's float is $500 million, and its revenue is $80 million.
+fork
+- Is the public float $700 million or more? | Yes > Large accelerated filer
+- Is annual revenue below $100 million? | Yes > __Non-accelerated filer__
+- (end) Accelerated filer
+small Kodiak's float is $500 million, and its revenue is $80 million.
+```
+
 </MultipleChoice>
 
 ---
@@ -103,6 +114,17 @@ Grizzly Inc. is a large accelerated filer that does not qualify as a smaller rep
   > 90 days is the 10-K deadline for a non-accelerated filer. A large accelerated filer has 60 days.
 
 A 10-K is due 60 days after year-end for a large accelerated filer, 75 days for an accelerated filer, and 90 days for a non-accelerated filer. Item 8 presents balance sheets for two years and the other statements, including income statements, generally for three; a smaller reporting company presents two years of each. Grizzly's 10-K is due 60 days after December 31, Year 3, and includes income statements for Years 1 through 3.
+
+```drawing
+id: FIG-FAR-01631
+# The larger the filer, the sooner its 10-K is due
+text: Columns. Large accelerated: 60 (Days after year-end). Accelerated: 75 (Days after year-end). Non- accelerated: 90 (Days after year-end).
+columns h=340
+- (legend) green Days after year-end
+- Large // accelerated | 60
+- Accelerated | 75
+- Non- // accelerated | 90
+```
 
 </MultipleChoice>
 
@@ -189,6 +211,15 @@ Polar Co. reported pretax income of \$400,000 for the first quarter of Year 2 an
   > This is the tax on year-to-date income. The first quarter's \$120,000 was already reported, so the second quarter reports only the difference.
 
 Under interim reporting rules, each quarter applies the estimated annual effective tax rate to year-to-date pretax income and then subtracts the tax already reported in earlier quarters. Year-to-date tax at the end of the second quarter is (\$400,000 + \$600,000) × 25% = \$250,000. Subtracting the \$120,000 reported for the first quarter leaves \$130,000 for the second. The first quarter is not restated; the change in estimate is absorbed in the quarter in which it is made.
+
+```drawing
+id: FIG-FAR-01632
+# The second quarter takes what is left of six months' tax
+text: A bar. Tax on six months at 25%: $250,000: $120,000 (reported in the first quarter, at 30%) and $130,000 (left for the second quarter).
+stack max=250000 Tax on six months at 25%: $250,000
+- gray 120000 $120,000 ;; Reported in the // first quarter, at 30%
+- green 130000 $130,000 ;; Left for the // second quarter
+```
 
 </MultipleChoice>
 
@@ -285,6 +316,15 @@ Panda Industries uses the LIFO method and reports quarterly on Form 10-Q. During
 
 When a LIFO base layer is liquidated at an interim date and is expected to be replaced by year-end, interim cost of goods sold includes the expected replacement cost, not the layer's old cost: 10,000 × \$32 = \$320,000. Panda credits inventory for \$200,000 and a liability for the \$120,000 difference, which it clears when it replaces the units.
 
+```drawing
+id: FIG-FAR-01633
+# The old layer's cost covers only part of the charge
+text: A bar. Cost of goods sold: $320,000: $200,000 (comes out of inventory: the old layer, at $20) and $120,000 (a liability, until the units are replaced).
+stack max=320000 Cost of goods sold: $320,000
+- gray 200000 $200,000 ;; Comes out of inventory: the old layer, at $20
+- green 120000 $120,000 ;; A liability, until the // units are replaced
+```
+
 </MultipleChoice>
 
 ---
@@ -343,6 +383,18 @@ On April 20, Year 2, Polar Co.'s information technology staff discovered a ranso
 
 Item 1.05 of Form 8-K requires a company to disclose a material cybersecurity incident within four business days after it determines that the incident is material, and it must make that determination without unreasonable delay after discovering the incident. Polar concluded on May 6, Year 2, so its 8-K is due four business days later.
 
+```drawing
+id: FIG-FAR-01634
+# The clock starts at the conclusion, not the discovery
+text: A timeline. April 20: Attack discovered. May 6: Found to be material. 8-K due. A period: Investigate without delay. A period: Four business days.
+timeline 0..22 pad=120
+- 0 w=340 April 20 ;; Attack discovered
+- 16 w=340 May 6 ;; Found to be material
+- 22 w=240 8-K due
+- span gray 0..16 Investigate without delay
+- span green 16..22 Four business days
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00827">
@@ -390,6 +442,16 @@ Panda Industries is a public company. Its capital structure consists of common s
 
 A public entity reports EPS on the face of the income statement for income from continuing operations and for net income. Nonconvertible preferred stock does not make a capital structure complex, but stock options do, because they are potentially dilutive. So Panda presents both basic and diluted EPS, with equal prominence, on both lines. The per-share amount for the discontinued operation may be shown on the face of the income statement or in the notes.
 
+```drawing
+id: FIG-FAR-01635
+# Two lines must show both figures on the statement itself
+text: A table. Continuing operations, Basic: On the face; Diluted: On the face. Discontinued operation, Basic: Face or notes; Diluted: Face or notes. Net income, Basic: On the face; Diluted: On the face.
+table Per share | Basic | Diluted
+- Continuing operations | On the face | On the face
+- Discontinued operation | Face or notes | Face or notes
+- Net income | On the face | On the face
+```
+
 </MultipleChoice>
 
 ## Basic EPS {/* #basic-eps */}
@@ -430,6 +492,16 @@ The board declared no preferred dividends in Year 1 or Year 2, so the cumulative
   > This subtracts no preferred dividends because none was declared. The current year's cumulative dividend is subtracted whether or not it is declared.
 
 Basic EPS subtracts the dividends that belong to preferred shareholders for the period. For cumulative preferred stock, that is the current year's dividend whether or not it was declared (\$60,000); for noncumulative preferred stock, only dividends declared (none). (\$500,000 - \$60,000) ÷ 100,000 = \$4.40. The Year 1 dividend in arrears was already subtracted in computing Year 1 EPS and is not subtracted again.
+
+```drawing
+id: FIG-FAR-01636
+# Only the noncumulative stock needs a declaration
+text: Questions in order. Is the preferred stock cumulative? If yes: Subtract this year's $60,000. Did the board declare a dividend for it? If yes: Subtract what it declared. At the end: Subtract nothing: 8% stock.
+fork
+- Is the preferred stock cumulative? | Yes > Subtract this year's $60,000
+- Did the board declare a dividend for it? | Yes > Subtract what it declared
+- (end) Subtract nothing: 8% stock
+```
 
 </MultipleChoice>
 
@@ -599,6 +671,18 @@ Polar Co. reported net income of \$1,200,000 for Year 1 and had 400,000 weighted
 
 Under the if-converted method, conversion is assumed at the beginning of the period or at the issue date, if later. Polar's bonds were outstanding for six months, so the numerator adds back six months of after-tax interest, \$2,000,000 × 6% × 6/12 × (1 - 0.25) = \$45,000, and the denominator adds 80,000 × 6/12 = 40,000 weighted shares. Diluted EPS is \$1,245,000 ÷ 440,000 = \$2.83, below basic EPS of \$3.00.
 
+```drawing
+id: FIG-FAR-01637
+# The bonds cannot convert before they exist
+text: A timeline. January 1. July 1: Bonds issued. December 31. A period: No effect. A period: Adds $45,000 and 40,000 shares.
+timeline 0..12 pad=40
+- 0 w=300 January 1
+- 6 w=400 July 1 ;; Bonds issued
+- 12 w=300 December 31
+- span gray 0..6 No effect
+- span green 6..12 Adds $45,000 and 40,000 shares
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00833">
@@ -615,6 +699,21 @@ Kodiak Corp. reported net income of \$800,000 for Year 1 and had 200,000 weighte
   > This is basic EPS. The convertible preferred adds \$2.00 per incremental share (\$120,000 ÷ 60,000), less than \$3.40, so it is dilutive and must be included.
 
 Basic EPS is (\$800,000 - \$120,000) ÷ 200,000 = \$3.40. Under the if-converted method, the preferred stock is assumed converted at the beginning of the year, so the \$120,000 dividend is added back with no tax adjustment, and 20,000 × 3 = 60,000 shares are added to the denominator. The incremental effect, \$120,000 ÷ 60,000 = \$2.00 per share, is below \$3.40, so the preferred is dilutive: \$800,000 ÷ 260,000 = \$3.08.
+
+```drawing
+id: FIG-FAR-01638
+# Conversion adds only $2.00 for each new share
+text: A table. Basic, Income: $680,000; Shares: 200,000; Per share: $3.40. Preferred, if converted, Income: 120,000; Shares: 60,000; Per share: 2.00. Diluted, Income: $800,000; Shares: 260,000; Per share: $3.08.
+table | Income | Shares | Per share
+- Basic | $680,000 | 200,000 | $3.40
+- Preferred, if converted | 120,000 | 60,000 | __2.00__
+- (total) Diluted | $800,000 | 260,000 | $3.08
+[phone]
+table In thousands | Income | Shares | EPS
+- Basic | $680 | 200 | $3.40
+- Preferred | 120 | 60 | __2.00__
+- (total) Diluted | $800 | 260 | $3.08
+```
 
 </MultipleChoice>
 
@@ -640,6 +739,23 @@ Polar Co. reported net income of \$900,000 for Year 2 and had 250,000 weighted a
   > This adds back the \$72,000 of interest expense before tax. Without that deduction Polar would have paid more tax, so only \$54,000 is added back.
 
 The if-converted method adds back the after-tax interest expense on the bonds, \$72,000 × (1 - 0.25) = \$54,000, and adds the 50,000 conversion shares. The incremental effect is \$1.08 per share, below basic EPS of \$3.60, so the bonds are dilutive: \$954,000 ÷ 300,000 = \$3.18.
+
+```drawing
+id: FIG-FAR-01639
+# What the interest really costs Polar
+text: A running total: Interest paid, $80,000; premium amortized, minus $8,000; tax saved, at 25%, minus $18,000; added back, $54,000.
+bridge h=360 $
+- (start) Interest // paid | 80000
+- Premium // amortized | -8000
+- Tax saved, // at 25% | -18000
+- (total) Added back | 54000
+[phone]
+table | Amount
+- Interest paid | $80,000
+- Premium amortized | (8,000)
+- Tax saved, at 25% | (18,000)
+- (total) Added back | $54,000
+```
 
 </MultipleChoice>
 
@@ -703,6 +819,19 @@ Cub's common stock had an average market price of \$50 during Year 1 and closed 
   > This adds every share that would be issued and assumes no buyback. The treasury stock method assumes the exercise proceeds buy back shares at the average market price.
 
 Under the treasury stock method, options and warrants are dilutive only when their exercise price is below the average market price for the period. The options add 10,000 - (10,000 × \$40 ÷ \$50) = 10,000 - 8,000 = 2,000 shares. The warrants' \$55 exercise price is above the \$50 average, so assumed exercise would buy back more shares than it issues. They are antidilutive and excluded, and Cub discloses them among the securities left out of diluted EPS.
+
+```drawing
+id: FIG-FAR-01640
+# Only a price under the average is dilutive
+text: A timeline. $40: Options: included. $50: Average market price. $55: Warrants: left out. $60: Year-end price: not used. A period: Dilutive. A period: Antidilutive.
+timeline 35..65
+- 40 w=300 $40 ;; Options: // __included__
+- 50 w=300 $50 ;; Average // market price
+- 55 ^ w=300 $55 ;; Warrants: left out
+- 60 w=300 $60 ;; Year-end price: // not used
+- span green 35..50 Dilutive
+- span gray 50..65 Antidilutive
+```
 
 </MultipleChoice>
 
@@ -867,6 +996,19 @@ On January 1, Year 2, Bear Co. had 200,000 common shares and 20,000 stock option
 
 Basic EPS weights the 20,000 new shares from April 1: 200,000 + 20,000 × 9/12 = 215,000. For January through March, the options are included under the treasury stock method at that period's \$40 average price: the \$600,000 of proceeds would buy back 15,000 shares, leaving 5,000 incremental shares, weighted for three months, or 1,250. The diluted denominator is 215,000 + 1,250 = 216,250.
 
+```drawing
+id: FIG-FAR-01641
+# Net shares before the exercise, real shares after
+text: A timeline. January 1. April 1: All exercised. December 31. A period: 5,000 net shares. A period: 20,000 shares outstanding. The net shares use the $40 average price of January through March.
+timeline 0..12 pad=40
+- 0 w=300 January 1
+- 3 w=400 April 1 ;; All exercised
+- 12 w=300 December 31
+- span gray 0..3 5,000 net shares
+- span green 3..12 20,000 shares outstanding
+small The net shares use the $40 average price of January through March.
+```
+
 </MultipleChoice>
 
 ## Comprehensive Example {/* #comprehensive-example */}
@@ -963,6 +1105,17 @@ Polar Co. is preparing its Form 10-Q for the first quarter of Year 2. First-quar
 
 Under interim reporting rules, each quarter is an integral part of the year. A cost that benefits the whole year, such as an annual property tax bill, is spread across the quarters, so the first quarter bears \$120,000 ÷ 4 = \$30,000, and its pretax income is \$530,000 - \$30,000 = \$500,000. Income tax expense applies the estimated annual effective tax rate to year-to-date pretax income: \$500,000 × 25% = \$125,000. The 21% statutory rate is not used.
 
+```drawing
+id: FIG-FAR-01642
+# One bill, four quarters
+text: A bar. Property tax paid in January: $120,000: $30,000 (first quarter), $30,000 (second), $30,000 (third) and $30,000 (fourth).
+stack max=120000 Property tax paid in January: $120,000
+- green 30000 $30,000 ;; First quarter
+- (hatch) 30000 $30,000 ;; Second
+- (hatch) 30000 $30,000 ;; Third
+- (hatch) 30000 $30,000 ;; Fourth
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00841">
@@ -1030,6 +1183,21 @@ Kodiak Corp. reported a loss from continuing operations of \$200,000 and income 
   > This leaves out the undeclared preferred dividend. Income available to common shareholders is net of the current year's cumulative dividend, declared or not.
 
 Income from continuing operations after preferred dividends, here a loss of \$220,000, is the control number for antidilution. Adding the option shares would reduce the loss per share, so they are antidilutive and left out of every line, including net income. Diluted EPS for net income equals basic EPS: \$280,000 ÷ 100,000 = \$2.80.
+
+```drawing
+id: FIG-FAR-01643
+# The loss on the first line decides for both
+text: A table. Continuing operations, Without the options: ($2.20); With the options: ($1.83). Net income, Without the options: $2.80; With the options: $2.33. A smaller loss is antidilutive, so the options stay out of every line.
+table Per share | Without the options | With the options
+- Continuing operations | ($2.20) | __=yellow ($1.83)__
+- Net income | __$2.80__ | $2.33
+small A smaller loss is antidilutive, so the options stay out of every line.
+[phone]
+table Options | Left out | Counted
+- Continuing operations | ($2.20) | __=yellow ($1.83)__
+- Net income | __$2.80__ | $2.33
+small A smaller loss is antidilutive, so the options stay out of every line.
+```
 
 </MultipleChoice>
 

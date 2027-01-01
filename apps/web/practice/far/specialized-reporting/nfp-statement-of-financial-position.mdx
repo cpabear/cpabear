@@ -90,6 +90,18 @@ Dr. Pledges receivable[a] 40,000
     Cr. Contributions with donor restrictions[r] 38,000
 ```
 
+```drawing
+id: FIG-FAR-01653
+# A later due date is a restriction in itself
+text: A timeline. November 1: $38,000 of revenue. June 30: Due: free to use. A period: Restricted by time.
+timeline 0..24
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 10 w=420 November 1 ;; $38,000 of revenue
+- 18 w=420 June 30 ;; Due: __free to use__
+- span green 10..18 Restricted by time
+```
+
 </MultipleChoice>
 
 ## 2. Investments at Fair Value {/* #2-investments-at-fair-value */}
@@ -186,6 +198,18 @@ Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, sells calendar-
 
 Dues that buy benefits of roughly equal value are an exchange transaction, earned under ASC 606 as Grizzly provides the benefits over the membership year, not when the cash arrives. Year 2 revenue is the dues for Year 2 memberships: the \$30,000 received in advance in Year 1, which moves from the liability to revenue, plus the \$140,000 collected in Year 2, \$170,000 in all. The \$36,000 collected in December for Year 3 is a contract liability, dues received in advance, at December 31, Year 2. The magazine's cost is an expense and does not change the revenue.
 
+```drawing
+id: FIG-FAR-01654
+# Only Year 2's dues leave the liability in Year 2
+text: A T account of Dues received in advance: credit side, Beginning, $30,000; credit side, For Year 2, $140,000; credit side, For Year 3, $36,000; debit side, Earned, $170,000; credit side, Ending, $36,000.
+tacct Dues received in advance
+- right Beginning | 30,000
+- right For Year 2 | 140,000
+- right For Year 3 | 36,000
+- left __Earned__ | 170,000
+- right (total) Ending | 36,000
+```
+
 </MultipleChoice>
 
 ## Dues That Exceed the Value of Benefits {/* #dues-that-exceed-the-value-of-benefits */}
@@ -234,6 +258,18 @@ On January 1, Year 1, a donor gave Bruin Community Foundation, a nongovernmental
   > This keeps the whole principal restricted. Awarding \$50,000 of scholarships satisfied the restriction on that amount, so it was released.
 
 In a term endowment, the donor requires the gift to be invested for a stated period, and the gift is in net assets with donor restrictions until the term ends. Then the restriction on the principal expires, unless the donor named a purpose for it, in which case the principal stays restricted until it is spent for that purpose. Bruin's donor named scholarships, so on January 1, Year 5, the principal stayed restricted. The \$50,000 awarded in Year 5 was released, leaving \$120,000 - \$50,000 = \$70,000. The board's \$40,000 designation is in net assets without donor restrictions.
+
+```drawing
+id: FIG-FAR-01655
+# The term ends, and the purpose still holds
+text: A timeline. January 1, Year 1: $120,000 given. January 1, Year 5: The term ends. December 31, Year 5: $50,000 awarded, $70,000 left. A period: Must stay invested. A period: Only for scholarships.
+timeline 0..5 pad=160
+- 0 w=340 January 1, Year 1 ;; $120,000 given
+- 4 ^ w=340 January 1, Year 5 ;; The term ends
+- 5 w=340 December 31, Year 5 ;; $50,000 awarded, // __$70,000 left__
+- span row=1 gray 0..4 Must stay invested
+- span row=2 green 0..5 Only for scholarships
+```
 
 </MultipleChoice>
 
@@ -288,6 +324,20 @@ Dr. Net assets with donor restrictions[e] 100,000
     Cr. Net assets without donor restrictions[e] 100,000
 ```
 
+```drawing
+id: FIG-FAR-01656
+# The board's money moves back into its own class
+text: Bars to compare. In the draft: $1,250,000 (without donor restrictions) and $400,000 (with). Corrected: $1,190,000 (undesignated) and $300,000 (with). The short piece is the $160,000 that the board has set aside.
+stack max=1650000 In the draft
+- gray 1250000 $1,250,000 ;; Without donor restrictions
+- dark 400000 $400,000 ;; With
+stack max=1650000 Corrected
+- green 1190000 $1,190,000 ;; Undesignated
+- gray 160000
+- dark 300000 $300,000 ;; With
+small The short piece is the $160,000 that the board has set aside.
+```
+
 </MultipleChoice>
 
 ## Effect on Net Assets {/* #effect-on-net-assets */}
@@ -339,6 +389,17 @@ Bruin Community Foundation, a nongovernmental, not-for-profit entity, is prepari
   > A board designation is an internal limit on spending. The note subtracts it, even though it stays in net assets without donor restrictions, and may explain that the board could undo it.
 
 The quantitative part of the note starts with financial assets, so prepaid expenses and property never enter it. It then subtracts the financial assets that donors or the board have put out of reach, and those that will not turn into cash within the year. A quasi-endowment is board-designated: it stays in net assets without donor restrictions, but it is an internal limit, so it is subtracted. Receivables and a time-restricted pledge that will be collected within the year stay in the total.
+
+```drawing
+id: FIG-FAR-01657
+# Three questions decide what the note counts
+text: Questions in order. Is it a financial asset? If no: Prepaid insurance never enters. Will it be cash within a year? If no: Subtract it. Has a donor or the board put it out of reach? If yes: Subtract the quasi-endowment. At the end: The fees and the pledge stay in.
+fork
+- Is it a financial asset? | No > Prepaid insurance never enters
+- Will it be cash within a year? | No > Subtract it
+- Has a donor or the board put it out of reach? | Yes > __Subtract the quasi-endowment__
+- (end) The fees and the pledge stay in
+```
 
 </MultipleChoice>
 
