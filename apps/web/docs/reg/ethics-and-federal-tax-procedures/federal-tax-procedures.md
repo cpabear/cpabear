@@ -45,16 +45,6 @@ In 2026, Ava, a freelance graphic designer, was paid \$1,800 by Bear Co., which 
 
 Information matching catches only income that a payer reports, and the reporting thresholds decide only whether a payer files a Form 1099-NEC or a payment platform files a Form 1099-K. They do not change what is taxable. Ava must report all \$1,800 + \$6,000 + \$900 = \$8,700 she earned, and her own records must capture the two payments that no information return shows.
 
-```drawing
-id: FIG-REG-00734
-# No form does not mean no income
-text: A bar. What Ava reports: $8,700: $6,000 (on a Form 1099-NEC), $1,800 (no form) and $900 (no form).
-stack max=8700 What Ava reports: $8,700
-- gray 6000 $6,000 ;; On a Form 1099-NEC
-- green 1800 $1,800 ;; No form
-- green 900 $900 ;; No form
-```
-
 </MultipleChoice>
 
 ### Types of Audits {/* #types-of-audits */}
@@ -85,21 +75,6 @@ Which of the following statements about the types of IRS audits is correct?
   > A correspondence audit asks by mail for documents supporting a specific item, such as charitable contributions. The field audit is the most comprehensive.
 
 The IRS conducts three types of audits. A correspondence audit is handled entirely by mail and asks for support for a specific item. An office audit brings the taxpayer, with records, to a local IRS office and is usually limited to a few issues. A field audit, the most comprehensive type, sends a revenue agent to examine the books and records at the taxpayer's home or place of business.
-
-```drawing
-id: FIG-REG-00735
-# The IRS comes to the taxpayer only in a field audit
-text: A table. Correspondence, Where: By mail; How much it covers: One item. Office, Where: A local IRS office; How much it covers: A few issues. Field, Where: The taxpayer's home or business; How much it covers: The books and records.
-table Type of audit | Where | How much it covers
-- Correspondence | By mail | One item
-- Office | A local IRS office | A few issues
-- Field | __The taxpayer's home or business__ | The books and records
-[phone]
-table Type of audit | It covers
-- Correspondence, by mail | One item
-- Office, at the IRS | A few issues
-- Field, at __home or business__ | The books and records
-```
 
 </MultipleChoice>
 
@@ -288,16 +263,6 @@ Grizzly Inc., whose principal office is in a state within the Ninth Circuit, pai
 
 Appeals from the Tax Court and the district courts go to the U.S. Court of Appeals for the taxpayer's circuit. Appeals from the Court of Federal Claims go to the Court of Appeals for the Federal Circuit. Grizzly lost in the Court of Federal Claims, so its appeal goes to the Federal Circuit even though it is located in the Ninth Circuit. Review by the Supreme Court would come only later, and only if the Court granted certiorari.
 
-```drawing
-id: FIG-REG-00739
-# The court that decided it sets where the appeal goes
-text: A table. The Tax Court: The Ninth Circuit. A District Court: The Ninth Circuit. The Court of Federal Claims: The Federal Circuit.
-table If Grizzly loses in | It appeals to
-- The Tax Court | The Ninth Circuit
-- A District Court | The Ninth Circuit
-- The Court of Federal Claims | __The Federal Circuit__
-```
-
 </MultipleChoice>
 
 ---
@@ -391,13 +356,13 @@ A refund claim must be filed within 3 years from the time the return was filed o
 ```drawing
 id: FIG-REG-00741
 # The clock that ends later is the one that counts
-text: A timeline. Polar files on September 15, 2027, so 3 years from filing end on September 15, 2030. It pays the $30,000 on March 1, 2029, so 2 years from payment end later, on March 1, 2031.
+text: A timeline. September 15, 2027: Return filed. March 1, 2029: $30,000 paid. September 15, 2030. March 1, 2031. A period: 3 years from filing. A period: 2 years from payment.
 timeline 0..3.6 pad=90
 - 0 w=300 September 15, 2027 ;; Return filed
 - 1.46 w=300 March 1, 2029 ;; $30,000 paid
-- 2.85 w=300 September 15, 2030
+- 3 ^ w=300 September 15, 2030
 - 3.46 w=300 __March 1, 2031__
-- span row=1 gray 0..2.85 3 years from filing
+- span row=1 gray 0..3 3 years from filing
 - span row=2 green 1.46..3.46 2 years from payment
 ```
 
@@ -578,23 +543,6 @@ Taylor, a sole proprietor, wants to deduct four items for the current year, and 
 
 The Code's strict substantiation rules require adequate records or sufficient evidence for travel, gifts, and listed property: the amount, the time and place, and the business purpose, recorded at or near the time, with no estimates allowed. Documentary evidence, such as a receipt, is also needed for any lodging and for any other expense of \$75 or more. Charitable gifts of \$250 or more need the charity's contemporaneous written acknowledgment. Only the taxi fare, under \$75 and recorded in a contemporaneous log, meets its rule.
 
-```drawing
-id: FIG-REG-00745
-# Only the taxi fare has the record that its rule asks for
-text: A table. Taxi, $60, What it needs: A log; What she has: A log. Hotel, $150, What it needs: A receipt too; What she has: A log. Church, $400, What it needs: The church's letter; What she has: A bank statement. Car, a year of driving, What it needs: Records of each trip; What she has: An estimate.
-table Item | What it needs | What she has
-- Taxi, $60 | A log | __A log__
-- Hotel, $150 | A receipt too | A log
-- Church, $400 | The church's letter | A bank statement
-- Car, a year of driving | Records of each trip | An estimate
-[phone]
-table Item | It needs | She has
-- Taxi, $60 | A log | __A log__
-- Hotel, $150 | A receipt | A log
-- Church, $400 | A letter | A bank statement
-- Car | Trip records | An estimate
-```
-
 </MultipleChoice>
 
 #### When the Burden of Proof Shifts to the IRS {/* #when-the-burden-of-proof-shifts-to-the-irs */}
@@ -665,17 +613,6 @@ Each of the following taxpayers has an underpayment of income tax that the IRS h
   > The defense does not work against the fraud penalty in practice, because fraud is the opposite of good faith. Dee's claim that she meant well cannot overcome the proof of fraud.
 
 A taxpayer avoids the accuracy-related penalty by showing reasonable cause for the underpayment and that it acted in good faith. The IRS considers the taxpayer's efforts to find the correct tax, the complexity of the issue, and whether the taxpayer reasonably relied on a competent tax professional. Cy gave a competent CPA all the facts and followed the advice, so Cy has the strongest defense. Reliance on an untrained coworker is not reasonable, knowingly omitting income is not good faith, and a proven fraud rules out good faith.
-
-```drawing
-id: FIG-REG-00747
-# Cy's reliance passes each of these questions
-text: Questions in order. Did the taxpayer try to get it right? If no: Ben and Dee. Did the adviser know tax? If no: Ava. Did the adviser have all the facts? If no: No defense either. At the end: Cy has the defense.
-fork
-- Did the taxpayer try to get it right? | No > Ben and Dee
-- Did the adviser know tax? | No > Ava
-- Did the adviser have all the facts? | No > No defense either
-- (end) Cy has the defense
-```
 
 </MultipleChoice>
 
@@ -784,16 +721,6 @@ Morgan, a calendar-year individual, obtained an automatic extension to file her 
   > This applies the 5% monthly rate for filing late. Morgan filed within her extension, so only the failure-to-pay penalty applies.
 
 The extension let Morgan file by October 15 without a failure-to-file penalty, but it did not extend the time to pay. Reasonable cause for late payment is presumed only if at least 90% of the tax was paid by the original due date and the balance is paid with a timely extended return. Morgan paid \$42,000 of \$50,000, or 84%, so the presumption does not apply. The \$8,000 balance was unpaid from April 15 to July 10, 2 months and 25 days, which counts as 3 months: 0.5% × 3 × \$8,000 = \$120.
-
-```drawing
-id: FIG-REG-00749
-# Morgan fell short of paying 90% on time
-text: A bar. Her tax of $50,000: $42,000 (84%, paid by April 15) and $8,000 (July 10). 3 months at 0.5% of $8,000 is $120.
-stack max=50000 Her tax of $50,000
-- gray 42000 $42,000 ;; 84%, paid by April 15
-- green 8000 $8,000 ;; July 10
-small 3 months at 0.5% of $8,000 is $120.
-```
 
 </MultipleChoice>
 
@@ -926,15 +853,6 @@ Polar Co. files an amended income tax return claiming a refund of \$80,000. The 
 
 The Internal Revenue Code imposes a penalty of 20% of the excessive amount of a claim for refund or credit, unless the taxpayer shows reasonable cause. The excessive amount is the part of the claim that exceeds the amount allowable: \$80,000 - \$30,000 = \$50,000. Polar has no reasonable cause, so its penalty is 20% × \$50,000 = \$10,000.
 
-```drawing
-id: FIG-REG-00752
-# The penalty is on the part that the IRS refused
-text: A bar. Polar's claim of $80,000: $30,000 (allowed) and $50,000 (refused: 20% is $10,000).
-stack max=80000 Polar's claim of $80,000
-- gray 30000 $30,000 ;; Allowed
-- green 50000 $50,000 ;; Refused: 20% is __$10,000__
-```
-
 </MultipleChoice>
 
 ### Interest on Underpayments and Refunds {/* #interest-on-underpayments-and-refunds */}
@@ -967,16 +885,6 @@ Casey obtained an automatic extension for her current-year return and filed it o
   > An extension of time to file is not an extension of time to pay. Interest runs from the original due date.
 
 Interest on an underpayment runs from the original due date of the return, without regard to extensions, until the tax is paid, and reasonable cause does not excuse it. The failure-to-pay penalty is different: because Casey paid at least 90% of her tax by April 15 and paid the balance with a return filed within the extension, reasonable cause is presumed and no penalty applies. She owes interest on the \$5,000 from April 15 to October 1.
-
-```drawing
-id: FIG-REG-00753
-# More time to file does not stop the interest
-text: A timeline. April 15: 95% is paid. October 1: She files and pays $5,000. A period: Interest on $5,000, but no penalty.
-timeline 0..10
-- 1 w=330 April 15 ;; 95% is paid
-- 8.4 w=360 October 1 ;; She files and pays $5,000
-- span green 1..8.4 Interest on $5,000, but no penalty
-```
 
 </MultipleChoice>
 
@@ -1070,21 +978,6 @@ Bear Co. wants to know whether an undisclosed position on its current-year retur
 
 Substantial authority is an objective test that weighs the authorities for a position against those against it. The regulations list what counts: the Code and other statutes; final, temporary, and proposed regulations; revenue rulings and procedures; treaties; court cases; committee reports and the Blue Book; private letter rulings and technical advice memoranda; and IRS notices, announcements, and press releases. Treatises, articles, and professional opinions are not on the list. A private letter ruling issued to another taxpayer cannot be cited as precedent and does not bind the IRS for Bear, but it still counts in the substantial authority analysis.
 
-```drawing
-id: FIG-REG-00755
-# Official sources count, and commentary does not
-text: Counts as authority: Code and regulations; Court cases; Private letter rulings. Does not: A tax treatise; A journal article; Counsel's opinion.
-buckets
-- Counts as authority
-  - Code and regulations
-  - Court cases
-  - __Private letter rulings__
-- Does not
-  - A tax treatise
-  - A journal article
-  - Counsel's opinion
-```
-
 </MultipleChoice>
 
 ### Weighing Tax Court Decisions {/* #weighing-tax-court-decisions */}
@@ -1115,22 +1008,6 @@ While researching a position for Polar Co., its CPA finds four court decisions t
   > A nonacquiescence means the IRS will keep challenging the issue, but the decision remains precedent and authority.
 
 The Tax Court issues regular opinions on new or important points of law, memorandum opinions that apply settled law to the facts, and summary opinions in small tax cases. Regular opinions carry the most weight, and memorandum opinions less, but both may be cited. A summary opinion in a small tax case is not precedent for any other case and cannot be appealed. A Court of Appeals decision binds the trial courts in its circuit, and an IRS nonacquiescence does not change a decision's status as authority.
-
-```drawing
-id: FIG-REG-00756
-# Only one kind of Tax Court opinion stops with its own case
-text: Tax Court opinions: Regular: Precedent, most weight; Memorandum: Precedent, less weight; Summary: No precedent.
-tree
-- Tax Court opinions
-  - Regular ;; Precedent, most weight
-  - Memorandum ;; Precedent, less weight
-  - Summary ;; __No precedent__
-[phone]
-table Tax Court opinion | Precedent?
-- Regular | Yes, the most weight
-- Memorandum | Yes, with less weight
-- Summary | __No__
-```
 
 </MultipleChoice>
 
@@ -1235,18 +1112,6 @@ Each of the following U.S. citizens has a connection to a foreign financial acco
 
 A U.S. person counts every foreign financial account in which the person has a financial interest or signature authority. A financial interest includes the accounts of a corporation in which the person owns, directly or indirectly, more than 50% of the vote or value. Jordan owns 60% of the corporation, so its account counts for Jordan, and because its value exceeded \$10,000, Jordan must file even without signature authority. Kai's 40% interest is not enough, Lee has no interest in his wife's separate account, and an account holding only virtual currency is not currently reportable.
 
-```drawing
-id: FIG-REG-00758
-# More than half makes the corporation's account count
-text: Bars to compare. Jordan owns: 60% (must file) and 50%. Kai owns: 40% (does not file) and 50%.
-stack max=100 Jordan owns
-- green 60 60% ;; __Must file__
-- (mark) 50 50%
-stack max=100 Kai owns
-- gray 40 40% ;; Does not file
-- (mark) 50 50%
-```
-
 </MultipleChoice>
 
 ---
@@ -1285,18 +1150,6 @@ After an examination, Polar Co. receives a 30-day letter proposing \$120,000 of 
 
 The 30-day letter tells the taxpayer about the proposed changes and the right to appeal; it is an administrative step, not a statutory notice. The Independent Office of Appeals is separate from the examination function and may settle a case based on the hazards of litigation. Going to Appeals is optional: if Polar does not settle, or never asks for a conference, the IRS issues a statutory notice of deficiency, and Polar may petition the Tax Court within 90 days.
 
-```drawing
-id: FIG-REG-00759
-# Polar can settle at Appeals, or skip it
-text: A timeline. 30-day letter: Proposes $120,000. Notice of deficiency: If nothing is settled. 90 days later. A period: Appeals, if Polar asks. A period: Tax Court.
-timeline 0..10
-- 0.8 w=330 30-day letter ;; Proposes $120,000
-- 5.2 w=330 Notice of deficiency ;; If nothing is settled
-- 9.2 w=300 90 days later
-- span green 0.8..5.2 Appeals, if Polar asks
-- span gray 5.2..9.2 Tax Court
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00073">
@@ -1313,19 +1166,6 @@ Taylor receives a statutory notice of deficiency for \$35,000 of current-year in
   > The small tax case procedure, available for disputes of \$50,000 or less for a year, is informal, and its decisions cannot be appealed.
 
 A taxpayer with a dispute of \$50,000 or less for a year may elect the Tax Court's small tax case procedure. It is informal, but its decisions cannot be appealed. Had Taylor used the regular procedure, she could have appealed to the U.S. Court of Appeals for her circuit. The Federal Circuit hears appeals from the Court of Federal Claims, and district courts are trial courts, not appellate courts.
-
-```drawing
-id: FIG-REG-00760
-# Taylor traded the right to appeal for a simpler case
-text: A table. The procedure, Small tax case: Informal; Regular case: Formal. If she loses, Small tax case: No appeal; Regular case: Her circuit's Court of Appeals.
-table Her dispute of $35,000 | Small tax case | Regular case
-- The procedure | Informal | Formal
-- If she loses | __No appeal__ | Her circuit's Court of Appeals
-[phone]
-table | Small case | Regular
-- Procedure | Informal | Formal
-- If she loses | __No appeal__ | She can appeal
-```
 
 </MultipleChoice>
 
@@ -1374,15 +1214,6 @@ Casey, a single taxpayer who does not claim the qualified business income deduct
 
 Items with substantial authority, and adequately disclosed items with a reasonable basis, are removed from the understatement first: \$20,000 - \$6,000 = \$14,000. For an individual who does not claim the QBI deduction, an understatement is substantial if it exceeds the greater of 10% of the correct tax (\$10,000) or \$5,000. \$14,000 exceeds \$10,000, so the 20% penalty applies to the whole \$14,000, which is \$2,800. Casey was not negligent, so no penalty applies to the \$6,000.
 
-```drawing
-id: FIG-REG-00762
-# The supported $6,000 comes out first
-text: A bar. The understatement of $20,000: $14,000 (over $10,000, so 20% of it: $2,800) and $6,000 (had authority).
-stack max=20000 The understatement of $20,000
-- green 14000 $14,000 ;; Over $10,000, so 20% of it: __$2,800__
-- (hatch) 6000 $6,000 ;; Had authority
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00076">
@@ -1399,19 +1230,6 @@ Lee donated a painting to an art museum, a qualified charity, and wants to deduc
   > A canceled check documents a cash gift, and even then a gift of \$250 or more needs the charity's written acknowledgment. What Lee lacks is a qualified appraisal.
 
 Charitable contributions of \$250 or more need a contemporaneous written acknowledgment from the charity, and Lee has one. A noncash contribution of more than \$5,000 also generally needs a qualified appraisal. An auction catalog listing similar works is not an appraisal, so Lee's \$8,000 deduction is not adequately substantiated.
-
-```drawing
-id: FIG-REG-00763
-# A gift over $5,000 needs a second paper
-text: A table. $250 or more, What it needs: A written acknowledgment; Does Lee have it?: Yes. Over $5,000, What it needs: And a qualified appraisal; Does Lee have it?: No.
-table A gift of property | What it needs | Does Lee have it?
-- $250 or more | A written acknowledgment | Yes
-- Over $5,000 | And a qualified appraisal | __No__
-[phone]
-table A gift of | It needs | Lee has it?
-- $250 or more | The museum's letter | Yes
-- Over $5,000 | And an appraisal | __No__
-```
 
 </MultipleChoice>
 
@@ -1430,16 +1248,6 @@ Derek earned \$70,000 of wages as an employee in the current year. He files a re
 
 A frivolous position sits below the bottom rung of the ladder of return positions. Disclosure on Form 8275 lowers the standard a position must meet to reasonable basis, but it cannot save a position that lacks one, and it cannot save a frivolous one. A return based on a frivolous position, such as the claim that wages are not income, draws a \$5,000 frivolous return penalty. Derek may also face the accuracy-related penalty on his underpayment, because his disclosed position has no reasonable basis.
 
-```drawing
-id: FIG-REG-00764
-# Form 8275 cannot save a frivolous position
-text: Questions in order. Is it more than frivolous? If no: $5,000 penalty either way. Does it have a reasonable basis? If no: Disclosure does not help. At the end: Disclosure protects it.
-fork
-- Is it more than frivolous? | No > __$5,000 penalty either way__
-- Does it have a reasonable basis? | No > Disclosure does not help
-- (end) Disclosure protects it
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00078">
@@ -1456,17 +1264,6 @@ Grizzly Inc. is litigating a deficiency that turns on a final Treasury regulatio
   > Revenue rulings carry less weight than regulations, and they do not bind courts.
 
 In *Loper Bright Enterprises v. Raimondo* (2024), the Supreme Court overruled the *Chevron* doctrine. Courts no longer defer to an agency's reasonable reading of an ambiguous statute; they decide for themselves what the statute means. Treasury regulations remain highly persuasive, and courts still respect them where Congress expressly gave Treasury the authority to fill in details, but Congress gave no such authority here. The Code controls over any regulation or ruling that conflicts with it.
-
-```drawing
-id: FIG-REG-00765
-# Since 2024, the court reads the statute for itself
-text: A timeline. 2024: The Supreme Court overrules Chevron. Grizzly's case. A period: Courts defer to the agency. A period: Courts decide for themselves.
-timeline 0..10
-- 5 w=330 2024 ;; The Supreme Court overrules Chevron
-- 8 w=300 Grizzly's case
-- span gray 0.5..5 Courts defer to the agency
-- span green 5..10 Courts decide for themselves
-```
 
 </MultipleChoice>
 

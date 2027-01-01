@@ -485,15 +485,6 @@ Jordan's mother bought land as an investment for \$400,000. When she died in 202
 
 Property acquired from a decedent takes a basis equal to its fair market value at the date of death. The rule works in both directions: appreciation escapes income tax through the step-up, and a decline in value disappears through the step-down. Jordan's basis is \$250,000, so his sale at that price produces no gain or loss, and the \$150,000 decline is never deductible by his mother, her estate, or Jordan. Had his mother sold the land before she died, she would have had a capital loss.
 
-```drawing
-id: FIG-REG-00288
-# The decline disappears with the owner
-text: A bar. What Jordan's mother paid: $400,000: $250,000 (value at death: Jordan's basis and price) and $150,000 (deducted by no one).
-stack max=400000 What Jordan's mother paid: $400,000
-- gray 250000 $250,000 ;; Value at death: Jordan's basis and price
-- (hatch) 150000 $150,000 ;; Deducted by no one
-```
-
 </MultipleChoice>
 
 ### Alternate Valuation Date {/* #alternative-valuation-date */}
@@ -565,17 +556,6 @@ When Lee died in 2026, his daughter inherited his home, worth \$450,000, and his
   > The daughter takes Lee's zero basis in the IRA, so the whole \$310,000 she withdraws is income, ordinary income as it would have been to Lee.
 
 A traditional IRA is income in respect of a decedent, so the rule giving inherited property a basis equal to its value at death does not apply. The daughter takes Lee's basis, zero, and includes the full \$310,000 in gross income when she withdraws it, with the same ordinary character it would have had for Lee. Because the IRA also bore estate tax, she may deduct the \$120,000 of estate tax attributable to it, but that deduction does not reduce the amount included in gross income. The home, by contrast, takes a basis equal to its \$450,000 value at death.
-
-```drawing
-id: FIG-REG-00290
-# An IRA gets no new basis at death
-text: Bars to compare. The home: $450,000 (basis, from its value at death). The IRA that she withdraws: $310,000 (all income: her basis is zero). She deducts the $120,000 of estate tax separately.
-stack max=450000 The home
-- gray 450000 $450,000 ;; Basis, from its value at death
-stack max=450000 The IRA that she withdraws
-- green 310000 $310,000 ;; All income: her basis is zero
-small She deducts the $120,000 of estate tax separately.
-```
 
 </MultipleChoice>
 
@@ -1077,16 +1057,6 @@ In February 2026, Derek, a web designer, was paid for a project with 2 units of 
 
 A digital asset received as payment for services is income at its fair market value, and that value becomes its basis: \$9,000 for each unit Derek received in February. Because he did not specifically identify the unit sold, the unit held longest in the account is treated as sold first, which is one of the February units. His gain is \$12,500 - \$9,000 = \$3,500, a short-term gain because he held the unit for less than a year.
 
-```drawing
-id: FIG-REG-00299
-# What he reported as income is now his basis
-text: A bar. Derek's October price for one unit: $12,500: $9,000 (income from a February unit) and $3,500 (gain). The $8,100 unit he bought in March stays in the account.
-stack max=12500 Derek's October price for one unit: $12,500
-- gray 9000 $9,000 ;; Income from a February unit
-- green 3500 __$3,500__ ;; Gain
-small The $8,100 unit he bought in March stays in the account.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00284">
@@ -1103,25 +1073,6 @@ At January 1, 2026, Polar Co.'s adjusted basis in its warehouse, not counting th
   > This adds the roof but leaves out the year's depreciation. Depreciation reduces adjusted basis each year.
 
 Adjusted basis is cost plus capital improvements minus depreciation and other recoveries. A new roof is an improvement that must be capitalized, while painting and routine repairs, such as fixing a door, keep the property in its ordinary operating condition and are deducted. Polar's adjusted basis is \$500,000 + \$60,000 - \$14,000 = \$546,000.
-
-```drawing
-id: FIG-REG-00300
-# The roof goes into basis, and the repairs do not
-text: A running total: January 1, $500,000; new roof, plus $60,000; depreciation, minus $14,000; December 31, $546,000. Painting and the door are deducted.
-bridge h=340 min=450000 $
-- (start) January 1 | 500000
-- New roof | +60000
-- Depreciation | -14000
-- (total) December 31 | 546000
-small The columns start at $450,000. Painting and the door are deducted.
-[phone]
-table | Amount
-- January 1 | $500,000
-- New roof | 60,000
-- Depreciation | (14,000)
-- (total) December 31 | $546,000
-small Painting and the door are deducted.
-```
 
 </MultipleChoice>
 
@@ -1169,18 +1120,6 @@ On December 1, 2025, Sarah sold 100 shares of Kodiak Corp. stock for \$7,000. Sh
 
 Sarah's December 1 sale produced a \$3,000 loss (\$7,000 - \$10,000), and buying identical shares 14 days later made it a wash sale. The loss was disallowed and added to the basis of the new shares: \$7,500 + \$3,000 = \$10,500. Selling them for \$9,000 produces a \$1,500 loss, and it is long-term, because the holding period of the shares sold in December, which began in January 2024, tacks on to the new shares.
 
-```drawing
-id: FIG-REG-00302
-# December's loss waits inside the new shares
-text: Bars to compare. Basis of the shares bought on December 15: $7,500 (what she paid) and $3,000 (December's disallowed loss). The sale on March 10: $9,000 (price) and $1,500 (loss).
-stack max=10500 Basis of the shares bought on December 15
-- gray 7500 $7,500 ;; What she paid
-- dark 3000 $3,000 ;; December's disallowed loss
-stack max=10500 The sale on March 10
-- gray 9000 $9,000 ;; Price
-- green 1500 $1,500 ;; Loss
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00287">
@@ -1197,18 +1136,6 @@ In 2018, Alex bought a home; the building portion cost \$300,000. In 2021, he co
   > No gain or loss results only when the price falls between the basis for a loss, \$240,000, and the basis for a gain, \$280,000. A price of \$230,000 is below both.
 
 When personal-use property is converted to business or rental use, the basis for a loss is the lesser of the adjusted basis or the fair market value at conversion, minus depreciation taken after conversion: \$260,000 - \$20,000 = \$240,000. The basis for a gain would be \$300,000 - \$20,000 = \$280,000. Alex's \$230,000 price is below the basis for a loss, so he recognizes a \$10,000 loss. The \$40,000 decline in value while the home was personal-use property is never deductible.
-
-```drawing
-id: FIG-REG-00303
-# One basis for a loss, another for a gain
-text: A table. At conversion, For a loss: $260,000; For a gain: $300,000. Depreciation, For a loss: (20,000); For a gain: (20,000). Basis, For a loss: 240,000; For a gain: 280,000. Price, For a loss: 230,000; For a gain: 230,000. Result, For a loss: $10,000 loss; For a gain: No gain.
-table | For a loss | For a gain
-- At conversion | $260,000 | $300,000
-- Depreciation | (20,000) | (20,000)
-- Basis | 240,000 | 280,000
-- Price | 230,000 | 230,000
-- (total) Result | __$10,000 loss__ | No gain
-```
 
 </MultipleChoice>
 

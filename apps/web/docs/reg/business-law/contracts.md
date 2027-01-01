@@ -46,23 +46,6 @@ Grizzly Inc. makes each of the following agreements. Which of them is voidable?
 
 The labels describe a contract's legal effect. A void agreement, such as one to fix prices, has no legal effect at all. A voidable contract is valid, but one party may choose to cancel it, as a minor may. An unenforceable contract is valid but cannot be enforced in court, as with an oral contract for land. An executed contract has been fully performed. Only the sale to the 17-year-old is voidable.
 
-```drawing
-id: FIG-REG-00509
-# Only the sale to the minor can be called off
-text: A table. Fixing prices, What happens to it: It never had any effect; Name: Void. Selling a van to a 17-year-old, What happens to it: The minor may cancel it; Name: Voidable. Buying land, orally, What happens to it: No court will enforce it; Name: Unenforceable. Services, all performed, What happens to it: Nothing is left to do; Name: Executed.
-table The agreement | What happens to it | Name
-- Fixing prices | It never had any effect | Void
-- Selling a van to a 17-year-old | The minor may cancel it | __Voidable__
-- Buying land, orally | No court will enforce it | Unenforceable
-- Services, all performed | Nothing is left to do | Executed
-[phone]
-table Agreement | The result | Name
-- Price fixing | No effect | Void
-- A minor's van | May cancel | __Voidable__
-- Oral land sale | No court | Unenforceable
-- All performed | Finished | Executed
-```
-
 </MultipleChoice>
 
 ---
@@ -215,21 +198,6 @@ Polar Co. hires Cub Construction to build a warehouse for \$500,000 under a sign
 
 A contract to build a warehouse is a contract for services, so the common law governs. Under the preexisting duty rule, a promise to do what one is already obligated to do is not consideration, so a modification that raises one party's price without any new duty for the other is unenforceable. Nothing unforeseen changed Cub's job, and Cub took on no new obligation, so Polar's promise to pay \$40,000 more is not binding, even though it was in writing. Cub recovers nothing beyond the \$500,000 it was paid.
 
-```drawing
-id: FIG-REG-00512
-# Polar promised more, and Cub promised nothing new
-text: A table. Cub builds, First contract: The warehouse; New promise: The same warehouse. Polar pays, First contract: $500,000; New promise: $540,000. New from Cub, First contract: All of it; New promise: Nothing.
-table | First contract | New promise
-- Cub builds | The warehouse | The same warehouse
-- Polar pays | $500,000 | $540,000
-- (total) New from Cub | All of it | __Nothing__
-[phone]
-table | At first | Later
-- Cub builds | A warehouse | The same
-- Polar pays | $500,000 | $540,000
-- (total) New from Cub | All of it | __Nothing__
-```
-
 </MultipleChoice>
 
 #### Settling a Debt for Less {/* #settling-a-debt-for-less */}
@@ -317,16 +285,6 @@ Sam, age 17, lives on his own with no support from his parents. He signs a 12-mo
 
 Sam, as a minor, may disaffirm the lease, so Polar cannot enforce it. But a minor living on his own needs shelter, and a minor is liable in quasi-contract for the reasonable value of necessaries actually furnished. Sam lived in the apartment for 3 months, and the reasonable rental value was \$1,000 a month, so Polar recovers \$3,000. The \$1,200 contract rent and the remaining 9 months of the lease are not recoverable.
 
-```drawing
-id: FIG-REG-00514
-# Sam pays for the shelter used, not for the lease
-text: Bars to compare. The lease: 12 months at $1,200: $14,400 (Sam may cancel it). The shelter Sam had: 3 months at $1,000: $3,000 (reasonable value).
-stack max=14400 The lease: 12 months at $1,200
-- (hatch) 14400 $14,400 ;; Sam may cancel it
-stack max=14400 The shelter Sam had: 3 months at $1,000
-- green 3000 __$3,000__ ;; Reasonable value
-```
-
 </MultipleChoice>
 
 #### Licensing Statutes and Noncompete Agreements {/* #licensing-statutes-and-noncompete-agreements */}
@@ -355,21 +313,6 @@ State law requires building contractors to pass an exam on the building code and
   > This is the rule for a revenue-raising license, which anyone can get by paying a fee. This license requires an exam and a bond, so it is regulatory.
 
 Whether an unlicensed party can enforce a contract depends on the purpose of the license. A regulatory license protects the public by requiring proof of skill or character, and a contract made without one is unenforceable. A revenue-raising license only collects a fee, and a contract made without one is enforceable. This statute requires an exam on the building code and a bond, so it is regulatory, and Cub cannot recover from Polar, even though its work was good.
-
-```drawing
-id: FIG-REG-00515
-# Good work does not make up for a missing safety license
-text: Questions in order. Does the law require a license? If no: Cub could collect. Is it only a way to raise money? If yes: Cub could collect. At the end: It protects the public: Cub gets nothing.
-fork
-- Does the law require a license? | No > Cub could collect
-- Is it only a way to raise money? | Yes > Cub could collect
-- (end) It protects the public: Cub gets nothing
-[phone]
-fork
-- Does the law require a license? | No > Cub could collect
-- Is it only a way to raise money? | Yes > Cub could collect
-- (end) Cub gets nothing
-```
 
 </MultipleChoice>
 
@@ -507,23 +450,6 @@ Panda Industries makes four oral agreements. Which of the following is unenforce
 
 The one-year category of the Statute of Frauds covers only contracts that cannot possibly be performed within one year from the date they are made. An 18-month employment term starting next week ends more than a year after the agreement, so it must be evidenced by a writing signed by the party against whom enforcement is sought. A project of uncertain length could end sooner, services such as painting are not goods, and a \$450 sale of goods is below the UCC's \$500 threshold, so the other three agreements are enforceable without a writing.
 
-```drawing
-id: FIG-REG-00518
-# Only one of these has to be in writing
-text: A table. Painting, within 6 months, Why: Services, under a year; Writing needed?: No. 9 chairs for $450, Why: Goods under $500; Writing needed?: No. A consultant, until a project ends, Why: Could end within a year; Writing needed?: No. A manager for 18 months, Why: Cannot end within a year; Writing needed?: Yes.
-table The agreement | Why | Writing needed?
-- Painting, within 6 months | Services, under a year | No
-- 9 chairs for $450 | Goods under $500 | No
-- A consultant, until a project ends | Could end within a year | No
-- A manager for 18 months | __Cannot end within a year__ | Yes
-[phone]
-table Agreement | Why | Writing?
-- Painting | Under a year | No
-- 9 chairs | Under $500 | No
-- A consultant | Could be short | No
-- 18 months | __Over a year__ | Yes
-```
-
 </MultipleChoice>
 
 ### Exceptions to the Writing Requirement {/* #exceptions-to-the-writing-requirement */}
@@ -552,23 +478,6 @@ Polar Co. orally agrees to sell a vacant lot to Bear Co. for \$200,000. Polar la
   > Testimony that an oral agreement was made does not satisfy the Statute of Frauds, which requires a writing signed by the party against whom enforcement is sought.
 
 A contract to sell land falls within the Statute of Frauds, so an oral agreement is usually unenforceable. Under the part performance exception, most courts enforce an oral land contract when the buyer, relying on it and with the seller's consent, has taken possession and either paid part of the price or made substantial improvements. Moving onto the lot and paving it is possession plus an improvement. A deposit alone can be refunded, spending money off the land does not show the contract, and witnesses are not a signed writing.
-
-```drawing
-id: FIG-REG-00519
-# What Bear did on the land speaks for the agreement
-text: A table. A $20,000 deposit, What a court sees: It can be paid back; Enough?: No. $15,000 for an architect, What a court sees: It was spent off the land; Enough?: No. Two witnesses, What a court sees: They are not a signed writing; Enough?: No. Moved in and paved the lot, What a court sees: Possession and improvements; Enough?: Yes.
-table Bear's evidence | What a court sees | Enough?
-- A $20,000 deposit | It can be paid back | No
-- $15,000 for an architect | It was spent off the land | No
-- Two witnesses | They are not a signed writing | No
-- Moved in and paved the lot | __Possession and improvements__ | Yes
-[phone]
-table Evidence | A court sees | Enough?
-- The deposit | A refund | No
-- The architect | Work off the lot | No
-- Two witnesses | No writing | No
-- Paving the lot | __Possession__ | Yes
-```
 
 </MultipleChoice>
 
@@ -634,23 +543,6 @@ Bear Co. and Cub Construction sign a written contract for Cub to build a garage 
   > This is an earlier agreement that adds a term to a writing the parties intended as complete and final, which is exactly what the rule bars.
 
 When the parties sign a writing intended as their final and complete agreement, the parol evidence rule bars evidence of earlier or contemporaneous agreements, oral or written, that contradict or add to it. The promise to pave the driveway came the day before signing and adds a term, so it is barred. Evidence of fraud and evidence explaining an ambiguous term fall within the rule's exceptions, and the change to the doors came after the writing, so the rule does not reach it.
-
-```drawing
-id: FIG-REG-00521
-# A complete contract shuts out earlier promises
-text: A table. The driveway, a day before signing, What it does: Adds an earlier promise; Heard?: No. The doors, a month after signing, What it does: Changes the deal later; Heard?: Yes. The false claim of a license, What it does: Shows fraud; Heard?: Yes. The meaning of "standard finish", What it does: Explains a term; Heard?: Yes.
-table The evidence | What it does | Heard?
-- The driveway, a day before signing | Adds an earlier promise | __No__
-- The doors, a month after signing | Changes the deal later | Yes
-- The false claim of a license | Shows fraud | Yes
-- The meaning of "standard finish" | Explains a term | Yes
-[phone]
-table Evidence | What it does | Heard?
-- The driveway | Adds a promise | __No__
-- The doors | Came later | Yes
-- The license | Shows fraud | Yes
-- The finish | Explains | Yes
-```
 
 </MultipleChoice>
 
@@ -741,23 +633,6 @@ Polar Co. signs a detailed written contract to buy Bear Co.'s warehouse for \$60
 
 An oral side agreement may come in beside a written contract only if it meets three conditions: it is separate in form, it does not contradict the writing, and the parties would not ordinarily be expected to put it in the writing. The sale of the table meets all three. The lower price for cash contradicts the contract. The furnace and the forklifts are parts of the warehouse deal itself, so a detailed contract would naturally have mentioned them.
 
-```drawing
-id: FIG-REG-00523
-# Only the table is a deal of its own
-text: A table. $590,000 if paid in cash, Beside the contract: Contradicts the price; Comes in?: No. A new furnace, Beside the contract: Would have been in it; Comes in?: No. The four forklifts, Beside the contract: Would have been in it; Comes in?: No. A table for $300, Beside the contract: A separate deal; Comes in?: Yes.
-table The oral agreement | Beside the contract | Comes in?
-- $590,000 if paid in cash | Contradicts the price | No
-- A new furnace | Would have been in it | No
-- The four forklifts | Would have been in it | No
-- A table for $300 | __A separate deal__ | Yes
-[phone]
-table Oral deal | The contract | In?
-- $590,000 | Says $600,000 | No
-- The furnace | Should say so | No
-- The forklifts | Should say so | No
-- A $300 table | __Is separate__ | Yes
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01347">
@@ -774,19 +649,6 @@ Bear Co. contracts in writing to buy 2,000 "standard bales" of hay from Polar Co
   > This contradicts the quantity in the writing. The UCC keeps out an oral agreement made at the same time as the writing, not only earlier ones.
 
 Hay is a good, so Article 2 of the UCC applies. A final writing may not be contradicted by an earlier agreement or by an oral one made at the same time, which keeps out the \$15,000 price and the 2,200 bales. The writing may be supplemented with consistent additional terms, such as free delivery, only if it was not meant to be the complete and exclusive statement of the deal, and this one was. But it may always be explained by a course of performance, a course of dealing, or a usage of trade. The earlier contracts are a course of dealing that shows what "standard bales" means.
-
-```drawing
-id: FIG-REG-00524
-# Evidence may explain the contract, not change it
-text: Changes it: kept out: A $15,000 price; 2,200 bales; Free delivery. Explains it: comes in: Earlier contracts, with bales of 50 pounds.
-buckets
-- Changes it: kept out
-  - A $15,000 price
-  - 2,200 bales
-  - Free delivery
-- __Explains it: comes in__
-  - Earlier contracts, with // bales of 50 pounds
-```
 
 </MultipleChoice>
 
@@ -823,16 +685,6 @@ Morgan gives Cub Construction a truck. In return, Cub promises to build a deck a
   > Ana gave nothing for the deck, but that does not make her an incidental beneficiary. The contract was made in part to give it to her.
 
 An intended beneficiary is a person whom the parties meant to benefit, and there are two types. A donee beneficiary is a person to whom a party wants to make a gift, as Morgan does to Ana. A creditor beneficiary is a person to whom a party owes something that the contract will pay, as Morgan owes the bank. Both can enforce Cub's promise once their rights vest. An incidental beneficiary would gain only indirectly and could not.
-
-```drawing
-id: FIG-REG-00525
-# A gift makes one kind, and a debt makes the other
-text: What Cub promises Morgan: A deck for Ana: A gift: donee beneficiary; $4,000 for Polar Bank: A debt: creditor beneficiary.
-tree
-- What Cub promises Morgan
-  - A deck for Ana ;; A gift: donee beneficiary
-  - $4,000 for Polar Bank ;; A debt: creditor beneficiary
-```
 
 </MultipleChoice>
 
@@ -908,19 +760,6 @@ Panda Industries agrees to sell Grizzly Inc. a machine. In exchange, Grizzly pro
   > The bank's innocence does not help it. Its claim depends on the contract between Panda and Grizzly, and Panda did not do what Grizzly was to pay for.
 
 The bank is an intended beneficiary of Grizzly's promise, and its rights vested when it agreed to the promise at Panda's request. But those rights come from the contract between Panda and Grizzly. The party who made the promise may raise against the beneficiary any defense that it has under that contract. Panda never delivered the machine, so Grizzly would not have to pay Panda, and it does not have to pay the bank. The bank still has its claim against Panda for the debt.
-
-```drawing
-id: FIG-REG-00527
-# The bank's right is only as good as Panda's
-text: A table. Could Panda collect from Grizzly?, If Panda delivers: Yes; If it does not: No. Can the bank collect from it?, If Panda delivers: Yes; If it does not: No.
-table | If Panda delivers | If it does not
-- Could Panda collect from Grizzly? | Yes | No
-- (total) Can the bank collect from it? | Yes | __No__
-[phone]
-table Could collect | Delivered | Not
-- Panda | Yes | No
-- (total) The bank | Yes | __No__
-```
 
 </MultipleChoice>
 
@@ -1139,19 +978,6 @@ Cub Cleaning's contract to clean Polar Co.'s offices says that neither party may
 
 Most contract rights can be assigned without the other party's consent, and a contract may often forbid it. But a right to be paid money is the easiest to assign, since the obligor pays the same amount either way, and the UCC generally makes a ban ineffective against the assignment of a business's right to be paid for goods or services. Cub's right to \$9,000 for cleaning is such a right. The assignment is good, and since Polar has notice and proof of it, Polar must pay the bank.
 
-```drawing
-id: FIG-REG-00532
-# For Polar, only the name on the check changes
-text: A table. Polar pays, Before: $9,000; After the assignment: $9,000. It pays, Before: Cub Cleaning; After the assignment: Kodiak Bank.
-table | Before | After the assignment
-- Polar pays | $9,000 | $9,000
-- It pays | Cub Cleaning | __Kodiak Bank__
-[phone]
-table | Before | After
-- Polar pays | $9,000 | $9,000
-- It pays | Cub | __The bank__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01354">
@@ -1168,23 +994,6 @@ None of the following contracts mentions assignment. In each case, the party who
   > Coaching depends on the person who receives it. A right that is personal in nature cannot be assigned.
 
 A contract right can generally be assigned without the consent of the party who owes the performance. An assignment is not allowed if it would materially change that party's duty, increase its burden or risk, or reduce its chance of getting what it was promised in return, or if the right is personal. Coffee for a national chain is a much bigger burden, a new owner is a new risk for the fire insurer, and private coaching is personal. Washing the same windows for the store's new owner is the same job, so that assignment is most likely valid.
-
-```drawing
-id: FIG-REG-00533
-# Only the window washer's job stays the same
-text: A table. Coffee, to a national chain, For the one who performs: Much more coffee; Valid?: No. Fire cover, to the store's buyer, For the one who performs: A new risk; Valid?: No. Private coaching, to a colleague, For the one who performs: A different person to teach; Valid?: No. Window washing, to the store's buyer, For the one who performs: The same windows; Valid?: Yes.
-table What is assigned | For the one who performs | Valid?
-- Coffee, to a national chain | Much more coffee | No
-- Fire cover, to the store's buyer | A new risk | No
-- Private coaching, to a colleague | A different person to teach | No
-- Window washing, to the store's buyer | __The same windows__ | Yes
-[phone]
-table Assigned | It becomes | Valid?
-- Coffee | A bigger job | No
-- Fire cover | A new risk | No
-- Coaching | A new person | No
-- Windows | __The same job__ | Yes
-```
 
 </MultipleChoice>
 
@@ -1218,21 +1027,6 @@ Bear Co. hires Cub Landscaping to plant trees for \$15,000. Cub delegates the jo
   > Both are liable, but for the same loss. Collecting \$4,000 from each would pay Bear \$8,000 for a loss of \$4,000.
 
 After a delegation, the other party has two people to look to. The delegating party, Cub, stays liable, because letting somebody else do the work does not release it. The delegate, Grizzly, is liable too, because it promised to do work that was meant for Bear, which makes Bear an intended beneficiary of that promise. Only a novation, to which all three agree, would have released Cub. Bear may collect its \$4,000 from either of them, but not more than \$4,000 in all.
-
-```drawing
-id: FIG-REG-00534
-# Two may have to pay, but Bear collects only once
-text: A table. Cub, Why: Bear never released it; Up to: $4,000. Grizzly, Why: It promised to do Bear's work; Up to: 4,000. From both together, Up to: $4,000.
-table From | Why | Up to
-- Cub | Bear never released it | $4,000
-- Grizzly | It promised to do Bear's work | 4,000
-- (total) From both together | | __$4,000__
-[phone]
-table From | Why | Up to
-- Cub | Not released | $4,000
-- Grizzly | It promised | 4,000
-- (total) In all | | __$4,000__
-```
 
 </MultipleChoice>
 
@@ -1548,19 +1342,6 @@ Grizzly Inc. and Panda Industries orally agree that Grizzly will buy Panda's war
 
 A contract to buy land falls within the Statute of Frauds, so it is unenforceable unless evidenced by a writing signed by the party against whom enforcement is sought. Grizzly's signed letter states the essential terms, so it satisfies the statute against Grizzly. Panda signed nothing, so Grizzly cannot enforce the contract against Panda, though Panda could have enforced it against Grizzly. The rise in prices only explains why Panda wants out.
 
-```drawing
-id: FIG-REG-00541
-# Only the one who signed can be held to the deal
-text: A table. Signed a writing?, Grizzly: Yes, its letter; Panda: No. Can be held to the sale?, Grizzly: Yes; Panda: No.
-table | Grizzly | Panda
-- Signed a writing? | Yes, its letter | __No__
-- (total) Can be held to the sale? | Yes | No
-[phone]
-table | Grizzly | Panda
-- Signed? | Its letter | __Nothing__
-- (total) Held to it? | Yes | No
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00141">
@@ -1577,23 +1358,6 @@ Cub Construction contracts to renovate Polar Co.'s warehouse for \$300,000, with
   > Destruction of the subject matter makes performance objectively impossible and discharges the contract.
 
 Impossibility discharges a contract when performance becomes objectively impossible, as when the subject matter is destroyed. The warehouse Cub was hired to renovate no longer exists, so both parties are discharged. A 15% rise in lumber prices is a foreseeable cost increase, not commercial impracticability; losing a foreman makes performance harder for Cub but not impossible for anyone; and a unilateral mistake in Cub's own bid does not excuse it unless Polar knew or should have known of the error.
-
-```drawing
-id: FIG-REG-00542
-# Harder is not the same as impossible
-text: A table. Lumber rises 15%, What it means for the job: It costs more; Excused?: No. The foreman quits, What it means for the job: It takes a new foreman; Excused?: No. Cub underbid by $20,000, What it means for the job: It pays less than hoped; Excused?: No. Fire destroys the warehouse, What it means for the job: Nothing is left to renovate; Excused?: Yes.
-table What happens | What it means for the job | Excused?
-- Lumber rises 15% | It costs more | No
-- The foreman quits | It takes a new foreman | No
-- Cub underbid by $20,000 | It pays less than hoped | No
-- Fire destroys the warehouse | __Nothing is left to renovate__ | Yes
-[phone]
-table Event | The job is | Excused?
-- Lumber up 15% | Costlier | No
-- No foreman | Harder | No
-- A low bid | Less paying | No
-- The fire | __Gone__ | Yes
-```
 
 </MultipleChoice>
 

@@ -55,19 +55,6 @@ Bear Co. has been an S corporation since it was formed. It has 40 shareholders, 
 
 An S corporation must have only eligible shareholders (U.S. citizen or resident individuals, estates, certain trusts, and certain exempt organizations, including §501(c)(3) charities), no more than 100 shareholders, and one class of stock. A sale to a nonresident alien breaks the first rule, so the election terminates on the date of the sale. Voting differences are allowed, and the excess passive income test applies only to former C corporations with accumulated E&P.
 
-```drawing
-id: FIG-REG-00391
-# What ends Bear's election, and what does not
-text: Ends it: A nonresident alien buys stock. Does not: Nonvoting common stock; A charity as a shareholder; Passive income, with no C corporation past.
-buckets
-- Ends it
-  - __A nonresident alien buys stock__
-- Does not
-  - Nonvoting common stock
-  - A charity as a shareholder
-  - Passive income, with no C corporation past
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00774">
@@ -184,17 +171,6 @@ How many shareholders does Grizzly have for purposes of the 100-shareholder limi
   > This also counts the ESBT's 4 remainder beneficiaries. Only beneficiaries who may receive distributions now count; the remainder beneficiaries can receive nothing yet.
 
 For the 100-shareholder limit, a grantor trust counts as its grantor, a QSST as its income beneficiary, and an ESBT as each of its potential current beneficiaries. Grizzly has 90 individuals, 1 grantor, 1 QSST beneficiary, and 6 ESBT beneficiaries, or 98 shareholders. Remainder beneficiaries of the ESBT do not count until they become eligible for distributions, so if the 6 current beneficiaries died and the 4 took their place, the count would fall to 96.
-
-```drawing
-id: FIG-REG-00394
-# An ESBT counts as everyone it can pay now
-text: The ESBT's 10 people: 6 it may pay now: Count as 6; 4 who come later: Do not count yet. 90 + 1 + 1 + 6 = 98 shareholders.
-tree
-- The ESBT's 10 people
-  - 6 it may pay now ;; Count as 6
-  - 4 who come later ;; Do not count yet
-small 90 + 1 + 1 + 6 = 98 shareholders
-```
 
 </MultipleChoice>
 
@@ -578,16 +554,6 @@ In 2026, Panda Industries, an S corporation, pays its sole shareholder, Lin, \$9
 
 The QBI deduction is the lesser of 20% of qualified business income or 20% of taxable income before the deduction (minus net capital gain), and Lin claims it on his own return. His QBI is Panda's \$150,000 of ordinary business income. The \$90,000 of reasonable compensation is wages, not QBI, and Panda has already deducted it. The deduction is the lesser of 20% × \$150,000 = \$30,000 or 20% × \$260,000 = \$52,000, so \$30,000.
 
-```drawing
-id: FIG-REG-00402
-# The lesser amount is Lin's deduction
-text: Columns. 20% of Panda's $150,000: $30,000. 20% of taxable income, $260,000: $52,000. The $90,000 of wages is not qualified business income.
-columns h=360 $
-- green 20% of Panda's // $150,000 | 30000
-- 20% of taxable // income, $260,000 | 52000
-small The $90,000 of wages is not qualified business income.
-```
-
 </MultipleChoice>
 
 ### Fringe benefits for more-than-2% shareholders {/* #fringe-benefits-for-more-than-2-shareholders */}
@@ -812,25 +778,6 @@ Polar Co. converted from a C corporation to an S corporation several years ago. 
   > This uses only the \$30,000 of AAA at the start of the year. AAA is increased by the year's income before the year-end distribution is applied to it.
 
 AAA at year end, before the distribution, is \$30,000 + \$50,000 = \$80,000 (the tax-exempt interest is left out). Sarah's stock basis before the distribution is \$40,000 + \$50,000 + \$6,000 = \$96,000. The first \$80,000 comes from AAA: tax free, and it reduces her basis to \$16,000. The remaining \$20,000 comes from accumulated E&P and is a dividend that does not reduce basis. Nothing is left over for the return-of-capital or capital gain layers.
-
-```drawing
-id: FIG-REG-00406
-# What AAA does not cover is a dividend
-text: A running total: Distribution, $100,000; AAA on January 1, minus $30,000; 2026 income in AAA, minus $50,000; dividend from E&P, $20,000. The $6,000 of tax-exempt interest never enters AAA.
-bridge h=380 $
-- (start) Distribution | 100000
-- AAA on // January 1 | -30000
-- 2026 income // in AAA | -50000
-- (total) Dividend // from E&P | 20000
-small The $6,000 of tax-exempt interest never enters AAA.
-[phone]
-table | Amount
-- Distribution | $100,000
-- AAA on January 1 | (30,000)
-- 2026 income in AAA | (50,000)
-- (total) Dividend from E&P | $20,000
-small The $6,000 of tax-exempt interest never enters AAA.
-```
 
 </MultipleChoice>
 
@@ -1229,16 +1176,6 @@ On January 2, 2027, Derek sells all of the stock of Kodiak Inc., an S corporatio
 
 Derek's stock basis is zero, so he recognizes a \$40,000 gain. Losses suspended under the basis limit carry forward only while the shareholder still owns stock. They do not transfer to Nora, they do not increase Derek's basis, and they are not freed by the sale. Only a transfer to a spouse, or to a former spouse incident to a divorce, would have carried them over to the new owner.
 
-```drawing
-id: FIG-REG-00414
-# The suspended losses end with the sale
-text: Bars to compare. The price: $40,000: $40,000 (all gain, since the stock's basis is zero). The suspended losses: $15,000: Lost, and not passed on to Nora.
-stack max=40000 The price: $40,000
-- green 40000 __$40,000__ ;; All gain, since the stock's basis is zero
-stack max=40000 The suspended losses: $15,000
-- (hatch) 15000 Lost, and not passed on to Nora
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00797">
@@ -1586,22 +1523,6 @@ Ana, an individual, owns 40% of the stock of Polar Co., an S corporation that ha
 
 A shareholder files Form 7203 for a year in which he or she deducts a loss from the S corporation, receives a distribution other than a dividend, disposes of stock, or receives a repayment of a loan. In each of them, the tax result depends on stock basis or debt basis, so the form shows the IRS how the basis was figured. The repayment requires it even if Ana's debt basis is whole and she has no gain. In other years, she should still keep the same computation in her own records.
 
-```drawing
-id: FIG-REG-00421
-# When Ana files Form 7203
-text: She files: Her loan is repaid; She deducts a loss; She sells stock; A distribution that is not a dividend. She does not: Income passes through; She guarantees a loan; A dividend.
-buckets
-- She files
-  - __Her loan is repaid__
-  - She deducts a loss
-  - She sells stock
-  - A distribution that is not a dividend
-- She does not
-  - Income passes through
-  - She guarantees a loan
-  - A dividend
-```
-
 </MultipleChoice>
 
 ---
@@ -1751,29 +1672,6 @@ What amounts should Honey Security report as ordinary business income and as Jam
 
 Honey Security deducts the wages, all of the health insurance premiums, and the depreciation: \$400,000 - \$120,000 - \$90,000 - \$12,000 - \$18,000 - \$30,000 = \$130,000. The contributions are separately stated, and the distributions are not deductible. Because Jamie owns more than 2% of the stock, she is treated like a partner for fringe benefits: the \$12,000 of premiums paid for her is added to her W-2 wages, for \$102,000 in box 1, and she may deduct it as self-employed health insurance if she qualifies. The other employees exclude their premiums from income.
 
-```drawing
-id: FIG-REG-00424
-# The premiums come off too, and Jamie's are also wages
-text: A running total: Gross profit, $400,000; others' wages, minus $120,000; Jamie's salary, minus $90,000; all the premiums, minus $30,000; depreciation, minus $30,000; ordinary income, $130,000. Jamie's box 1: $90,000 + $12,000 = $102,000.
-bridge h=400 $
-- (start) Gross // profit | 400000
-- Others' // wages | -120000
-- Jamie's // salary | -90000
-- All the // premiums | -30000
-- Depreciation | -30000
-- (total) Ordinary // income | 130000
-small Jamie's box 1: $90,000 + $12,000 = $102,000
-[phone]
-table | Amount
-- Gross profit | $400,000
-- Others' wages | (120,000)
-- Jamie's salary | (90,000)
-- All the premiums | (30,000)
-- Depreciation | (30,000)
-- (total) Ordinary income | $130,000
-small Jamie's box 1: $90,000 + $12,000 = $102,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00802">
@@ -1827,18 +1725,6 @@ Nora owns all of the stock of Kodiak Inc., an S corporation. Over the years she 
 
 The gain on repaying a shareholder loan with reduced basis is the repayment times (face amount - debt basis) ÷ face amount: \$5,000 × (\$10,000 - \$4,000) ÷ \$10,000 = \$3,000. The other \$2,000 recovers basis, leaving \$2,000 of basis in the remaining \$5,000 of advances. Because the advances are an open account rather than a loan evidenced by a written note, the gain is ordinary income, not capital gain.
 
-```drawing
-id: FIG-REG-00426
-# With no note, the gain is ordinary income
-text: Bars to compare. Nora's advances: $10,000: $4,000 (basis) and $6,000 (used up by losses). The repayment: $5,000: $2,000 (basis) and $3,000 (ordinary income).
-stack max=10000 Nora's advances: $10,000
-- gray 4000 $4,000 ;; Basis
-- (hatch) 6000 $6,000 ;; Used up by losses
-stack max=10000 The repayment: $5,000
-- gray 2000 $2,000 ;; Basis
-- green 3000 __$3,000__ ;; Ordinary income
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00804">
@@ -1883,14 +1769,5 @@ Lin owns all of the stock of Panda Industries, an S corporation. For 2026, Panda
   > This treats Lin like a sole proprietor, whose entire net earnings are subject to self-employment tax. An S corporation's pass-through income is not self-employment income.
 
 An S corporation's owner-employee pays Social Security and Medicare taxes only on wages. The rest of the income, \$200,000 - \$90,000 = \$110,000, passes through as ordinary business income, which is taxed to Lin but is not self-employment income, and its distribution is tax free to the extent of his stock basis. That difference is the payroll tax advantage that leads many closely held businesses to choose S status, and it is why the IRS insists on reasonable compensation.
-
-```drawing
-id: FIG-REG-00428
-# Payroll taxes stop at the wages
-text: A bar. Lin's income from Panda: $200,000: $90,000 (wages: payroll taxes too) and $110,000 (passes through: income tax only).
-stack max=200000 Lin's income from Panda: $200,000
-- green 90000 __$90,000__ ;; Wages: payroll taxes too
-- gray 110000 $110,000 ;; Passes through: income tax only
-```
 
 </MultipleChoice>

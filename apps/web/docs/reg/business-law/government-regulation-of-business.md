@@ -94,24 +94,6 @@ In 2026, Bear Co. pays Ava a salary of \$104,000. Ava elects to defer \$20,000 o
 
 Ava's FICA wages start with her \$104,000 salary. Her \$20,000 of elective deferrals stay in, because 401(k) deferrals are excluded from income tax withholding but not from FICA. Her \$4,000 of cafeteria plan salary reductions for health coverage come out, and Bear's \$6,000 match never enters, because employer contributions to a qualified plan are not wages. Her FICA wages are \$100,000, well below the wage base, so Bear withholds 6.2% + 1.45% = 7.65% of \$100,000, or \$7,650.
 
-```drawing
-id: FIG-REG-00573
-# Her deferral stays in, and the match never enters
-text: A table. Salary, with the $20,000 she defers, Amount: $104,000; FICA wages: $104,000. Health premiums out of it, Amount: 4,000; FICA wages: (4,000). Bear's match, Amount: 6,000; FICA wages: 0. Taxed at 7.65%, FICA wages: $100,000.
-table What Ava gets | Amount | FICA wages
-- Salary, with the $20,000 she defers | $104,000 | $104,000
-- Health premiums out of it | 4,000 | (4,000)
-- Bear's match | 6,000 | 0
-- (total) Taxed at 7.65% | | __$100,000__
-[phone]
-table Ava's pay | Amount | FICA
-- Salary | $104,000 | $104,000
-- Premiums | 4,000 | (4,000)
-- Match | 6,000 | 0
-- (total) Taxed | | __$100,000__
-small The salary includes the $20,000 that she defers.
-```
-
 </MultipleChoice>
 
 ### FUTA {/* #futa */}
@@ -427,21 +409,6 @@ In 2026, Polar Co. pays a freelance graphic designer \$9,000 for a new logo and 
 
 Worker classification decides a business's employment tax duties. For an employee, it withholds income tax and FICA, pays its own share of FICA and FUTA, and issues a Form W-2. For an independent contractor, it does none of these; it reports the payments on Form 1099-NEC once they reach the threshold (\$2,000 for payments made after 2025). The designer controls how, when, and where she works, so Polar's only duty is to file a Form 1099-NEC, and she pays self-employment tax on what she earns.
 
-```drawing
-id: FIG-REG-00579
-# For a contractor, one form and nothing else
-text: A table. Withhold income tax and FICA, For an employee: Yes; For the designer: No. Pay its own FICA and FUTA, For an employee: Yes; For the designer: No. Send a form, For an employee: W-2; For the designer: 1099-NEC.
-table Polar must | For an employee | For the designer
-- Withhold income tax and FICA | Yes | No
-- Pay its own FICA and FUTA | Yes | No
-- Send a form | W-2 | __1099-NEC__
-[phone]
-table | Employee | Designer
-- Withhold tax | Yes | No
-- Pay its share | Yes | No
-- The form | W-2 | __1099-NEC__
-```
-
 </MultipleChoice>
 
 ### The Common Law Control Test {/* #the-common-law-control-test */}
@@ -488,20 +455,6 @@ Polar Co. engages a web designer to redesign its online store. Which of the foll
   > Payment by the job, rather than regular wages, points toward an independent contractor.
 
 For employment taxes, the IRS asks whether the business has the right to control what work is done and how it is done. Evidence falls into behavioral control, financial control, and the relationship of the parties. Setting a worker's hours and training her in the company's methods is strong evidence of behavioral control and points to an employee. Her own equipment and a flat fee per project point the other way, and the contract's label does not control.
-
-```drawing
-id: FIG-REG-00580
-# Who decides how she works?
-text: Points to an employee: Polar sets her hours and trains her. Points to a contractor: Her own computer and software; A flat fee for each project. Decides nothing: What the contract calls her.
-buckets
-- __Points to an employee__
-  - Polar sets her hours // and trains her
-- Points to a contractor
-  - Her own computer // and software
-  - A flat fee for each project
-- Decides nothing
-  - What the contract calls her
-```
 
 </MultipleChoice>
 
@@ -649,16 +602,6 @@ Throughout 2026, Bear Co., an applicable large employer, offers its 100 full-tim
 
 An applicable large employer that offers minimum essential coverage to at least 95% of its full-time employees cannot owe the no-coverage penalty (Penalty A). If the coverage is unaffordable or lacks minimum value, the employer owes the unaffordable-or-inadequate coverage penalty (Penalty B) for each full-time employee who buys exchange coverage and receives a premium tax credit, but never more than the no-coverage penalty. Bear owes 5 × \$5,010 = \$25,050, well below the \$233,800 cap. The 10 employees with unaffordable offers who did not receive a credit trigger nothing.
 
-```drawing
-id: FIG-REG-00583
-# Bear pays for five employees, far below the cap
-text: Bars to compare. 5 with a credit × $5,010: $25,050. The cap: 70 employees × $3,340: $233,800.
-stack max=233800 5 with a credit × $5,010
-- green 25050 __$25,050__
-stack max=233800 The cap: 70 employees × $3,340
-- (hatch) 233800 $233,800
-```
-
 </MultipleChoice>
 
 ### Counting Full-Time Equivalents {/* #counting-full-time-equivalents */}
@@ -740,23 +683,6 @@ Four individuals bought health insurance for all of 2026. None of them was eligi
 
 The premium tax credit is a refundable credit that helps individuals and families with household income of at least 100% of the federal poverty line pay for coverage bought on an exchange. For 2026, income is again generally limited to 400% of the poverty line. A person offered affordable employer coverage that provides minimum value is not eligible. Only Eve meets every condition: exchange coverage, income of 250% of the poverty line, and no employer offer.
 
-```drawing
-id: FIG-REG-00585
-# The other three each miss one condition
-text: A table. Ben, What stands in the way: An affordable plan at work; A credit?: No. Cy, What stands in the way: Income of 90%, under 100%; A credit?: No. Dee, What stands in the way: Coverage from outside an exchange; A credit?: No. Eve, What stands in the way: Nothing; A credit?: Yes.
-table Who | What stands in the way | A credit?
-- Ben | An affordable plan at work | No
-- Cy | Income of 90%, under 100% | No
-- Dee | Coverage from outside an exchange | No
-- Eve | __Nothing__ | Yes
-[phone]
-table Who | In the way | Credit?
-- Ben | A plan at work | No
-- Cy | Income too low | No
-- Dee | No exchange | No
-- Eve | __Nothing__ | Yes
-```
-
 </MultipleChoice>
 
 ### The Small Business Health Care Credit {/* #the-small-business-health-care-credit */}
@@ -830,15 +756,6 @@ Grizzly Inc., a taxable employer, has 16 full-time equivalent employees, and its
 
 A taxable small employer's credit starts at 50% of the premiums it pays, here 50% × \$60,000 = \$30,000; the premiums its employees pay are not part of the base. Grizzly has 16 FTEs, 6 more than 10, so the credit is reduced by 6/15, or 40%, which is \$12,000. Its average wages are below the indexed amount, so there is no wage reduction. The credit is \$30,000 - \$12,000 = \$18,000.
 
-```drawing
-id: FIG-REG-00587
-# Six workers over 10 cost 40% of the credit
-text: A bar. Half of what Grizzly pays: $30,000: $18,000 (the other 9/15 is the credit) and $12,000 (6/15 is lost).
-stack max=30000 Half of what Grizzly pays: $30,000
-- green 18000 __$18,000__ ;; The other 9/15 is the credit
-- (hatch) 12000 $12,000 ;; 6/15 is lost
-```
-
 </MultipleChoice>
 
 ---
@@ -874,23 +791,6 @@ Panda Industries, a U.S. company, is trying to sell its water treatment equipmen
 
 The FCPA bars corruptly paying, offering, or promising anything of value to a foreign official, a foreign political party, or a candidate for foreign office to obtain or keep business. It is a defense that a payment was lawful under the foreign country's written laws, or that it was a reasonable and bona fide expenditure directly related to promoting products or performing a contract. Paying officials' reasonable travel costs to see Panda's equipment demonstrated fits the second defense. The customary gift is not allowed by written law, the permit payment buys a discretionary decision, and the contribution seeks future contracts, so each is prohibited.
 
-```drawing
-id: FIG-REG-00588
-# Panda may show its product, not buy a decision
-text: A table. A gift to a deputy minister, What decides it: Written laws do not allow it; Permitted?: No. $300 to a licensing official, What decides it: The official may say no; Permitted?: No. A campaign contribution, What decides it: It is for future contracts; Permitted?: No. Airfare and lodging, What decides it: To see the equipment; Permitted?: Yes.
-table The payment | What decides it | Permitted?
-- A gift to a deputy minister | Written laws do not allow it | No
-- $300 to a licensing official | The official may say no | No
-- A campaign contribution | It is for future contracts | No
-- Airfare and lodging | __To see the equipment__ | Yes
-[phone]
-table Payment | For | OK?
-- A gift | Not lawful there | No
-- $300 | A permit decision | No
-- Campaign | Future contracts | No
-- Travel | __A demonstration__ | Yes
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00189">
@@ -907,19 +807,6 @@ Panda Industries, a U.S. company, makes the following payments in a foreign coun
   > A small payment that only speeds up a routine, nondiscretionary action the official must take anyway is a facilitating payment.
 
 The FCPA bars corruptly paying, offering, or promising anything of value to a foreign official to obtain or keep business or to win preferential treatment. The narrow exception is a facilitating payment to speed up a routine governmental action, such as processing a permit, that the official has no discretion to refuse. Reducing a duty, steering a contract through a consultant, and a vacation for the officer judging a bid all seek a favorable decision, so each is prohibited whatever its size.
-
-```drawing
-id: FIG-REG-00589
-# Paying for a decision, or only for speed
-text: Buys a decision: A lower import duty; A minister's contract; The bid judge's favor. Buys only speed: A clerk's routine step, for $40.
-buckets
-- Buys a decision
-  - A lower import duty
-  - A minister's contract
-  - The bid judge's favor
-- __Buys only speed__
-  - A clerk's routine step, // for $40
-```
 
 </MultipleChoice>
 
@@ -967,23 +854,6 @@ Panda Industries, a U.S. company, is trying to sell its water pumps abroad and i
 
 The FCPA defines a foreign official as any officer or employee of a foreign government or of a department, agency, or instrumentality of one, or of a public international organization. A business owned and controlled by a foreign government that performs a governmental function, such as a public utility, is an instrumentality, so its buyer is a foreign official whatever his or her rank. Employees of private companies, private consultants, and U.S. officials are not foreign officials, although payments to them may break other laws.
 
-```drawing
-id: FIG-REG-00590
-# What counts is who owns the employer
-text: A table. Purchasing manager, Works for: A private firm abroad; Foreign official?: No. Consultant, Works for: Panda; Foreign official?: No. Customs officer, Works for: The U.S. government; Foreign official?: No. Utility's buyer, Works for: A foreign government's utility; Foreign official?: Yes.
-table Who is paid | Works for | Foreign official?
-- Purchasing manager | A private firm abroad | No
-- Consultant | Panda | No
-- Customs officer | The U.S. government | No
-- Utility's buyer | __A foreign government's utility__ | Yes
-[phone]
-table Who | Works for | Official?
-- Manager | A private firm | No
-- Consultant | Panda | No
-- Customs | The U.S. | No
-- Buyer | __A state utility__ | Yes
-```
-
 </MultipleChoice>
 
 ### Accounting Provisions {/* #accounting-provisions */}
@@ -1022,19 +892,6 @@ Grizzly Inc. is a privately held U.S. company with no securities registered with
   > The accounting provisions do not apply to a company that is not an issuer, and the payment itself is a bribe under the anti-bribery provisions.
 
 The FCPA's anti-bribery provisions apply to U.S. companies, public or private, and to anyone acting in the United States. A payment to a foreign official to win a government contract is a bribe, not a facilitating payment, so Grizzly violated them. The accounting provisions, which require accurate books and records and internal accounting controls, apply only to issuers. Grizzly has no securities registered with the SEC, so recording the bribe as a consulting fee does not violate the FCPA, though it may break other laws.
-
-```drawing
-id: FIG-REG-00591
-# Two sets of rules, and only one reaches Grizzly
-text: A table. Anti-bribery, Whom they bind: Every U.S. company; Grizzly: Violated. Accounting, Whom they bind: Only issuers; Grizzly: Do not apply.
-table The rules | Whom they bind | Grizzly
-- Anti-bribery | Every U.S. company | __Violated__
-- Accounting | Only issuers | Do not apply
-[phone]
-table Rules | Bind | Grizzly
-- Bribery | U.S. companies | __Violated__
-- Books | Issuers only | Exempt
-```
 
 </MultipleChoice>
 
@@ -1134,17 +991,6 @@ In 2026, Kodiak Corp. pays \$50,000 for packaging design to Dee, an independent 
 
 Dee controls how, when, and where she works, so she is an independent contractor. Kodiak withholds nothing and owes no FICA or FUTA on her pay; it only reports the payments on Form 1099-NEC. Dee pays both halves of Social Security and Medicare herself as self-employment tax: \$50,000 × 92.35% = \$46,175, and \$46,175 × 15.3% = \$7,065, rounded. She deducts half of the unrounded tax, \$3,532, in computing AGI.
 
-```drawing
-id: FIG-REG-00594
-# Dee pays both halves, and Kodiak pays neither
-text: A table. Taxed on, Kodiak: Nothing; Dee: $46,175. Rate, Kodiak: None; Dee: 15.3%. Tax, Kodiak: $0; Dee: $7,065. $46,175 is 92.35% of Dee's $50,000.
-table | Kodiak | Dee
-- Taxed on | Nothing | $46,175
-- Rate | None | 15.3%
-- (total) Tax | $0 | __$7,065__
-small $46,175 is 92.35% of Dee's $50,000.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00194">
@@ -1190,23 +1036,6 @@ In every month of 2025, Grizzly Inc. had 42 full-time employees and 12 part-time
 
 Whether Grizzly is an applicable large employer for 2026 depends on its employees in 2025: full-time employees plus full-time equivalents, figured as the part-time employees' total monthly hours divided by 120. The part-time employees worked 12 × 60 = 720 hours a month, or 6 equivalents, so Grizzly counts 42 + 6 = 48. The contractors are not employees under the common law control test, so their hours do not count, however many they work. With fewer than 50, Grizzly is not an applicable large employer for 2026.
 
-```drawing
-id: FIG-REG-00596
-# Contractors do not count, however long they work
-text: A table. Full-time employees, Each month: 42 people; Counts as: 42. Part-time employees, Each month: 720 hours ÷ 120; Counts as: 6. Contractors, Each month: 8 people; Counts as: 0. Total, under 50, Counts as: 48.
-table Who works | Each month | Counts as
-- Full-time employees | 42 people | 42
-- Part-time employees | 720 hours ÷ 120 | 6
-- Contractors | 8 people | 0
-- (total) Total, under 50 | | __48__
-[phone]
-table Who | Monthly | Counts
-- Full-time | 42 people | 42
-- Part-time | 720 hours | 6
-- Contractors | 8 people | 0
-- (total) Under 50 | | __48__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00196">
@@ -1224,21 +1053,6 @@ Bear Co., an applicable large employer, offers all its full-time employees affor
 
 The premium tax credit is not available to a person offered employer coverage that is affordable and provides minimum value, so Ben's income within the eligible range does not help him once he turns down Bear's offer. The employer shared responsibility payment, in either version, is triggered only when at least one full-time employee buys exchange coverage and receives a premium tax credit. Bear offered affordable, minimum-value coverage to everyone, and Ben receives no credit, so Bear owes nothing.
 
-```drawing
-id: FIG-REG-00597
-# No credit for Ben, so no payment from Bear
-text: A table. It takes, Ben's credit: No affordable offer at work; Bear's payment: An employee with a credit. Here, Ben's credit: He turned one down; Bear's payment: Nobody has one. Result, Ben's credit: No; Bear's payment: No.
-table | Ben's credit | Bear's payment
-- It takes | No affordable offer at work | An employee with a credit
-- Here | He turned one down | Nobody has one
-- (total) Result | No | No
-[phone]
-table | Ben's credit | Bear's bill
-- It takes | No offer | A credit
-- Here | An offer | No credit
-- (total) Result | No | No
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00197">
@@ -1255,16 +1069,5 @@ Honey Security, a U.S. company whose stock is registered with the SEC, pays \$60
   > The payment was a permitted facilitating payment, but as an issuer, Honey must keep books that accurately reflect it, and "office supplies" does not.
 
 The anti-bribery provisions do not reach a facilitating payment that only speeds up a routine, nondiscretionary governmental action, such as processing a visa, so the \$60 payment itself was permitted. But Honey is an issuer, so it must keep books and records that accurately and fairly reflect its transactions in reasonable detail. Recording a payment to a government clerk as office supplies misstates what it was, which violates the books and records provisions however small the amount.
-
-```drawing
-id: FIG-REG-00598
-# A permitted payment, falsely recorded
-text: The payment: permitted: $60 to speed up a routine visa. The books: a violation: They call it office supplies.
-buckets
-- The payment: permitted
-  - $60 to speed up // a routine visa
-- __The books: a violation__
-  - They call it // office supplies
-```
 
 </MultipleChoice>
