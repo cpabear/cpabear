@@ -1,0 +1,65 @@
+/* Links to the pages of a long list (Pages.tsx) */
+
+.pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.25rem;
+}
+
+.foot {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 3.5rem;
+}
+
+.pageOff {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.pageOf {
+  display: none;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+.pageLinks {
+  display: flex;
+}
+
+.pageLinks li {
+  margin: 0;
+}
+
+.page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  height: 2rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.page[aria-current],
+.page[aria-current]:hover {
+  color: var(--ifm-link-color);
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .pages {
+    flex: 1;
+    justify-content: space-between;
+  }
+
+  .pageOf {
+    display: block;
+  }
+
+  .pageLinks {
+    display: none;
+  }
+}

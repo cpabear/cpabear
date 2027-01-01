@@ -14,6 +14,7 @@ import {
   isQuestionRef,
   type QuestionKind,
 } from "./question-ids";
+import { FIGURE_ID, findFigures, isFigureRef } from "./figure-ids";
 import {
   cleanLines,
   logSavedAnswers,
@@ -76,6 +77,9 @@ import { isQuestionSetTitle } from "@cpabear/core/ask-ai/reading";
 // reads that chapter section with a question from a set, and the set's URL
 // leads to its chapter in paths.json, so the panel works on the set's page
 // as on the chapter's.
+//
+// Every figure has a fixed ID as well, such as FIG-AUD-00123 (see
+// plugins/figure-ids.ts), which this plugin checks the same way.
 //
 // Retired IDs (a page or section that was removed, merged, or split) map to
 // their replacement in `retired-refs.json` in the site's folder, apps/web.
@@ -284,6 +288,7 @@ export function collectRefs(
   const questions: Record<string, QuestionRef> = {};
   const uidFiles = new Map<string, string>();
   const questionPlaces = new Map<string, string>();
+  const figurePlaces = new Map<string, string>();
   const version = content.loadedVersions[0];
   const parts = partsByDoc(version.sidebars);
   const askAi: AskAiContext = {
@@ -365,6 +370,21 @@ export function collectRefs(
       });
       stack.push(heading);
     });
+
+    for (const figure of findFigures(lines)) {
+      const where = `${relative}:${figure.line + 1}`;
+      if (figure.id === null) {
+        errors.push(`${where}: this ${figure.kind} has no ID. Run npm run write-figure-ids.`);
+      } else if (!FIGURE_ID.test(figure.id)) {
+        errors.push(
+          `${where}: "${figure.id}" is not a figure ID (FIG, the exam section, and five digits, such as FIG-AUD-00123).`,
+        );
+      } else if (figurePlaces.has(figure.id)) {
+        errors.push(
+          `${where}: figure ID "${figure.id}" is already used at ${figurePlaces.get(figure.id)}.`,
+        );
+      } else figurePlaces.set(figure.id, where);
+    }
 
     const found = findQuestions(lines);
     const answers = practiceAnswers(
@@ -559,6 +579,7 @@ export function collectRefs(
   const retired = readRetired(siteDir, errors);
   const isLive = (ref: string) => {
     if (isQuestionRef(ref)) return Boolean(questions[ref]);
+    if (isFigureRef(ref)) return figurePlaces.has(ref);
     const [uid, section, extra] = ref.split("#");
     if (extra !== undefined || !pages[uid]) return false;
     return section === undefined || Boolean(pages[uid].sections[section]);
@@ -596,7 +617,7 @@ function redirects(refs: Refs): string {
     lines.push(`/ref/${uid} ${page.url} 302`);
   }
   for (const [from, to] of Object.entries(refs.retired)) {
-    if (from.includes("#") || isQuestionRef(from)) continue;
+    if (from.includes("#") || isQuestionRef(from) || isFigureRef(from)) continue;
     const target = refs.pages[to.split("#")[0]];
     if (target) lines.push(`/ref/${from} ${target.url} 302`);
   }

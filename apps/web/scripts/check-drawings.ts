@@ -23,6 +23,7 @@ import path from "node:path";
 
 import postcss from "postcss";
 
+import { isFigureRef } from "../plugins/figure-ids";
 import { bookStyles } from "../plugins/drawings";
 import { drawingOf, PICTURES_URL, VIDEOS } from "../plugins/remark-drawings";
 
@@ -47,11 +48,20 @@ const chapters = (place: string): string[] =>
         .map((file) => path.join(place, String(file)))
         .filter((file) => /\.mdx?$/.test(file))
     : [place];
-const files = (args.length ? args : ["docs"]).flatMap((place) =>
-  chapters(path.resolve(SITE, place)),
-);
+/** Figures named by their IDs (FIG-AUD-00123), which are looked for in the book. */
+const wanted = args.filter(isFigureRef);
+const places = args.filter((arg) => !isFigureRef(arg));
+const files = [
+  ...new Set([
+    ...(args.length ? places : ["docs"]).flatMap((place) => chapters(path.resolve(SITE, place))),
+    ...(wanted.length ? chapters(path.join(SITE, "docs")) : []).filter((file) => {
+      const source = readFileSync(file, "utf8");
+      return wanted.some((id) => source.includes(`\nid: ${id}\n`));
+    }),
+  ]),
+];
 
-type Drawn = { line: number; n: number; html: string };
+type Drawn = { line: number; n: number; id: string; html: string };
 let wrong = 0;
 let count = 0;
 const pages: { name: string; drawn: Drawn[] }[] = [];
@@ -62,13 +72,15 @@ for (const file of files) {
   let n = 0;
   for (const found of source.matchAll(/^```drawing\n([\s\S]*?)^```/gm)) {
     n += 1;
+    const id = /^id:\s*(\S+)/m.exec(found[1])?.[1] ?? "";
     if (only && !only.includes(n)) continue;
+    if (wanted.length && !places.length && !wanted.includes(id)) continue;
     const line = source.slice(0, found.index).split("\n").length;
     count += 1;
     try {
       const { title, wide, middle, phone } = drawingOf(found[1].replace(/\n$/, ""), `drawing-${n}`);
       const html = `<figure class="cpab-drawing"><figcaption>${title}</figcaption><div class="drawn wide">${wide}</div><div class="drawn phone middle">${middle}</div><div class="drawn phone">${phone}</div></figure>`;
-      drawn.push({ line, n, html });
+      drawn.push({ line, n, id, html });
     } catch (error) {
       wrong += 1;
       console.log(`${short}:${line}: drawing ${n} cannot be drawn: ${(error as Error).message}`);
@@ -95,14 +107,14 @@ const pageOf = (drawn: Drawn[], theme: string, columns: number, width: number): 
 body { width: ${columns * (width + 40)}px; columns: ${columns}; column-gap: 0; }
 section { break-inside: avoid; box-sizing: border-box; width: ${width + 40}px; padding: 8px 20px; border-bottom: 1px solid #8884; }
 section > small { color: #888; } section .cpab-drawing { margin: 8px 0 !important; }</style></head>
-<body>${drawn.map(({ n, line, html }) => `<section data-n="${n}" data-line="${line}"><small>${n} (line ${line})</small><div class="markdown">${html}</div></section>`).join("")}</body></html>`.replaceAll(PICTURES_URL, `file://${VIDEOS}`);
+<body>${drawn.map(({ n, line, id, html }) => `<section data-n="${n}" data-line="${line}" data-id="${id}"><small>${n} (line ${line}) ${id}</small><div class="markdown">${html}</div></section>`).join("")}</body></html>`.replaceAll(PICTURES_URL, `file://${VIDEOS}`);
 
 /** Runs in the page: words over words, and what sticks out of its column or its svg. */
 const look = (): string[] =>
   [...document.querySelectorAll("section")].flatMap((section) => {
     const drawn = [...section.querySelectorAll<HTMLElement>(".drawn")].find((one) => one.offsetParent);
     if (!drawn) return [];
-    const at = `drawing ${section.dataset.n} (line ${section.dataset.line})`;
+    const at = `drawing ${section.dataset.n} (line ${section.dataset.line}) ${section.dataset.id}`.trim();
     const column = drawn.getBoundingClientRect();
     const words: { text: string; box: DOMRect }[] = [];
     const said = new Set<string>();

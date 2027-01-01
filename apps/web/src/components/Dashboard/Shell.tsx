@@ -18,6 +18,7 @@ import {
   FlaskConical,
   History,
   LogIn,
+  Shapes,
   UserRound,
   Users,
   VenetianMask,
@@ -40,6 +41,7 @@ export type DashboardPage =
   | "users"
   | "all-history"
   | "usage"
+  | "figures"
   | "videos"
   | "test-users";
 
@@ -49,6 +51,7 @@ const PAGES: { key: DashboardPage; label: string; to: string; icon: typeof UserR
   { key: "users", label: "Users", to: "/admin", icon: Users, admin: true },
   { key: "all-history", label: "Readers' history", to: "/admin/history", icon: History, admin: true },
   { key: "usage", label: "Ask AI usage", to: "/admin/usage", icon: ChartColumn, admin: true },
+  { key: "figures", label: "Figures", to: "/admin/figures", icon: Shapes, admin: true },
   { key: "videos", label: "Videos", to: "/admin/videos", icon: Clapperboard, admin: true },
   { key: "test-users", label: "Test users", to: "/admin/test-users", icon: FlaskConical, admin: true },
 ];

@@ -21,6 +21,7 @@
     "check-questions": "npm run check-questions -w @cpabear/web --",
     "check-drawings": "npm run check-drawings -w @cpabear/web --",
     "write-question-ids": "npm run write-question-ids -w @cpabear/web --",
+    "write-figure-ids": "npm run write-figure-ids -w @cpabear/web --",
     "write-ask-ai-answers": "npm run write-ask-ai-answers -w @cpabear/web --",
     "keep-ask-ai-answers": "npm run keep-ask-ai-answers -w @cpabear/web --"
   },

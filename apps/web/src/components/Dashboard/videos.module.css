@@ -336,20 +336,6 @@
   margin-top: 0.4rem;
 }
 
-/* A long one breaks rather than reach the next slide. */
-.slideId {
-  flex-shrink: 1;
-  min-width: 0;
-  font-weight: 400;
-  text-align: left;
-  white-space: normal;
-  overflow-wrap: anywhere;
-}
-
-.slideId svg {
-  flex-shrink: 0;
-}
-
 .playerBone {
   background: var(--dash-bone);
   box-shadow: none;
@@ -397,55 +383,6 @@
 
 .wideFoot > :nth-child(2) {
   margin-right: auto;
-}
-
-.pages {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.25rem 1.25rem;
-}
-
-.pagesFoot {
-  display: flex;
-  justify-content: flex-end;
-  margin-top: 3.5rem;
-}
-
-.pageOff {
-  opacity: 0.45;
-  cursor: default;
-}
-
-.pageOf {
-  display: none;
-  color: var(--ifm-color-emphasis-700);
-  font-size: 0.8125rem;
-}
-
-.pageLinks {
-  display: flex;
-}
-
-.pageLinks li {
-  margin: 0;
-}
-
-.page {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 2rem;
-  height: 2rem;
-  color: var(--ifm-color-emphasis-700);
-  font-size: 0.8125rem;
-  font-variant-numeric: tabular-nums;
-}
-
-.page[aria-current],
-.page[aria-current]:hover {
-  color: var(--ifm-link-color);
-  font-weight: 600;
 }
 
 /* One slide, as large as the window allows with its title and its links */
@@ -599,19 +536,6 @@
   .slideGridWide {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
-  }
-
-  .pages {
-    flex: 1;
-    justify-content: space-between;
-  }
-
-  .pageOf {
-    display: block;
-  }
-
-  .pageLinks {
-    display: none;
   }
 
   .view {

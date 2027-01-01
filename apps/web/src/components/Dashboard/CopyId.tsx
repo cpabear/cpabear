@@ -2,11 +2,10 @@ import React, { useEffect, useState } from "react";
 import clsx from "clsx";
 import { Check, Copy } from "lucide-react";
 import { styles } from "./shared";
-import video from "./videos.module.css";
 
-/** A slide's ID, which copies itself, to name the slide in a request for a
- *  change. */
-export default function SlideId({ id }: { id: string }): React.JSX.Element {
+/** The ID of a slide or a figure, which copies itself, to name it in a request
+ *  for a change. */
+export default function CopyId({ id, of }: { id: string; of: "slide" | "figure" }): React.JSX.Element {
   const [state, setState] = useState<"ready" | "copied" | "failed">("ready");
   useEffect(() => {
     if (state === "ready") return;
@@ -17,9 +16,9 @@ export default function SlideId({ id }: { id: string }): React.JSX.Element {
   return (
     <button
       type="button"
-      className={clsx(styles.textButton, video.slideId, "cpab-tap")}
+      className={clsx(styles.textButton, styles.copyId, "cpab-tap")}
       aria-label={state === "copied" ? `Copied ${id}` : `Copy the ID ${id}`}
-      title="Copy the slide's ID"
+      title={`Copy the ${of}'s ID`}
       onClick={() => {
         navigator.clipboard.writeText(id).then(
           () => setState("copied"),

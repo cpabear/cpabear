@@ -1,5 +1,6 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { diagramId } from "./figure-ids";
 import type { FoundQuestion } from "./question-ids";
 import { drawingText } from "./remark-drawings";
 import type {
@@ -99,7 +100,7 @@ function partialBody(content: string): string {
 
 /**
  * A stretch of a chapter's lines as the model reads it: heading ID comments,
- * imports, exports, and pictures removed, each partial written in, a real
+ * imports, exports, pictures, and diagrams' IDs removed, each partial written in, a real
  * example's title as a line of text, and each multiple-choice question replaced
  * by a marker such as `[Practice question MCQ-FAR-00123]`.
  */
@@ -131,7 +132,7 @@ export function cleanLines(
       continue;
     }
     if (fence !== null) {
-      (drawing ?? out).push(line);
+      if (!diagramId(line)) (drawing ?? out).push(line);
       continue;
     }
     const open = MCQ_OPEN.exec(line);

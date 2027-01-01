@@ -374,10 +374,10 @@ kbd {
   display: none;
 }
 
-/* Question anchors (plugins/remark-question-ids.ts): a link to an open-ended
-   question or an exercise stops below the sticky navbar, as heading links
-   do. */
-.markdown :is([id^="MCQ-"], [id^="PRB-"], [id^="EX-"]) {
+/* Question anchors (plugins/remark-question-ids.ts) and figure anchors
+   (plugins/figure-ids.ts): a link to an open-ended question, an exercise, or
+   a figure stops below the sticky navbar, as heading links do. */
+.markdown :is([id^="MCQ-"], [id^="PRB-"], [id^="EX-"], [id^="FIG-"]) {
   scroll-margin-top: calc(var(--ifm-navbar-height) + 0.5rem);
 }
 

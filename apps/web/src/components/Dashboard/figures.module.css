@@ -1,0 +1,127 @@
+/* The book's figures (/admin/figures), in the dashboard's look
+   (styles.module.css). Each is a row: its ID and a link to it, then the figure
+   in a column as wide as a chapter's, beside the same figure on a phone. */
+
+.sections {
+  margin-bottom: 1rem;
+}
+
+.tabCount {
+  margin-left: 0.15rem;
+  font-weight: 400;
+}
+
+.search {
+  max-width: 28rem;
+}
+
+.chapters {
+  width: 20rem;
+  max-width: 100%;
+  cursor: pointer;
+}
+
+/* The list that opens is the system's own, which takes these. */
+.chapters :is(option, optgroup) {
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  min-height: 2rem;
+  margin: 1rem 0 2rem;
+}
+
+.row {
+  /* As a reader who has not changed the text size sees them, whatever size
+     the admin reads at */
+  --cpab-text-scale: 1;
+  --phone: 390px;
+  display: grid;
+  grid-template-columns: minmax(0, 56rem) var(--phone);
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem 3rem;
+  margin: 0;
+  padding: 2.25rem 0 2.75rem;
+}
+
+.row:first-child {
+  padding-top: 0;
+}
+
+.row + .row {
+  border-top: 1px solid var(--dash-rule);
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  grid-column: 1 / -1;
+  gap: 0.25rem 1.25rem;
+  font-size: 0.875rem;
+}
+
+.place {
+  min-width: 0;
+}
+
+.desktop,
+.phone {
+  min-width: 0;
+}
+
+/* A phone's screen, with the margins that a chapter has on one */
+.phone {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--phone);
+  padding: 1.25rem 1rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 0 1px var(--dash-field);
+}
+
+.row :is(.desktop, .phone) > * {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* With no room for both side by side, the phone goes under the desktop. */
+@media (max-width: 1180px) {
+  .row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* A window too narrow for the desktop's layout has the phone's alone. */
+@media (max-width: 760px) {
+  .desktop {
+    display: none;
+  }
+
+  .phone {
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .search,
+  .chapters {
+    width: 100%;
+    max-width: none;
+  }
+
+  .tabCount {
+    display: none;
+  }
+
+  .summary > nav {
+    flex: 1 0 100%;
+  }
+}
