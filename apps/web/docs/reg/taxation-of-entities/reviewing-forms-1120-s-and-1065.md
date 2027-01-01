@@ -1406,18 +1406,6 @@ A preparer built Schedule M-1 of Kodiak Partners' draft 2026 Form 1065 from the 
 
 Schedule M-1 compares the return with the books. It finds an error that is in one of them and not in the other, such as a deduction that the books never took or income that the return left out. It cannot find an error that they share. If a partner's personal bill was recorded as a repair, book income and the return's income are both too low by the same amount, and the check passes. Only the invoice shows whose house was repaired, which is why a reviewer reads the source documents even when every total agrees.
 
-```drawing
-id: FIG-REG-01071
-# Both totals are short by the same repair, so they agree
-text: Bars to compare. Income in the books: Reported and Missing (the home repair). Income on the return: Reported and Missing (the home repair).
-stack max=100 Income in the books
-- gray 80 Reported
-- (hatch) 20 Missing ;; The home repair
-stack max=100 Income on the return
-- gray 80 Reported
-- (hatch) 20 Missing ;; The home repair
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01415">

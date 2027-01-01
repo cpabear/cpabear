@@ -82,7 +82,7 @@ svg h=430 w=1680
 [phone]
 table Check | On the list | At the bank
 - 5098, $6,830 | Yes | Yes
-- 5102, $9,640 | __=No__ | Yes
+- 5102, $9,640 | __=yellow No__ | Yes
 - 5105, $11,920 | Yes | Yes
 ```
 

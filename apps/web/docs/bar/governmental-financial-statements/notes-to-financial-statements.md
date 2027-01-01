@@ -503,16 +503,6 @@ At June 30, Year 2, its fiscal year-end, Grizzly County has \$15,000,000 of vari
 
 Because a variable rate changes, GASB 38 requires interest requirements for variable-rate debt to be computed using the rate in effect at the statement date, with the terms by which the rate changes described in the notes. The \$1,000,000 principal payment is due on June 30, Year 3, so \$15,000,000 is outstanding for the whole year. Interest is \$15,000,000 × 3% = \$450,000.
 
-```drawing
-id: FIG-BAR-00981
-# The schedule uses the rate on the statement date
-text: A timeline. At issuance: 2%. June 30, Year 2: 3%. Forecast for Year 3: 4%.
-timeline 0..4
-- 0.5 w=300 At issuance ;; 2%
-- 2 w=420 June 30, Year 2 ;; __3%__
-- 3.5 w=420 Forecast for Year 3 ;; 4%
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00950">
