@@ -159,7 +159,16 @@ Which `WHERE` clause, added to the query, returns exactly those invoices?
 - `WHERE c.CustomerID <> i.CustomerID`
   > On matched rows the two IDs are equal, and on invoice 5007's row `c.CustomerID` is NULL, which makes the comparison unknown. The query returns no rows.
 
-A left join keeps every invoice and fills the Customers columns with NULLs where no customer matches. The test for unmatched records looks for those NULLs in a column of the right table that cannot be NULL on a matched row, and the primary key is the safest choice. Here `c.CustomerID IS NULL` returns invoice 5007 (customer 199) and nothing else. Testing CreditLimit would also pull in invoice 5009, because Sun Bear Sporting's limit is NULL on its own row, and the invoice's own CustomerID is not NULL at all. Invoice 5009 raises a credit question, billing a customer with no approved limit, but it is not an orphan.
+A left join keeps every invoice and fills the Customers columns with NULLs where no customer matches. The test for unmatched records looks for those NULLs in a column of the right table that cannot be NULL on a matched row, and the primary key is the safest choice.
+
+```breakdown
+LEFT JOIN Customers AS c | keeps every invoice
+
+ON i.CustomerID = c.CustomerID | how they match
+WHERE c.CustomerID IS NULL | keeps the ones with no match
+```
+
+Here `c.CustomerID IS NULL` returns invoice 5007 (customer 199) and nothing else. Testing CreditLimit would also pull in invoice 5009, because Sun Bear Sporting's limit is NULL on its own row, and the invoice's own CustomerID is not NULL at all. Invoice 5009 raises a credit question, billing a customer with no approved limit, but it is not an orphan.
 
 </MultipleChoice>
 
@@ -402,7 +411,19 @@ What total does the query return?
 - \$11,500
   > This treats `SUBSTRING` as a search for IL anywhere in the reference, which adds INVIL-0043. `SUBSTRING` takes characters from a fixed position, and that reference has IL at positions 4 and 5.
 
-`SUBSTRING(InvoiceRef, 5, 2)` takes two characters starting at the fifth, which is the state code when the reference follows the pattern. Two Illinois references pass, for \$5,000 + \$2,500 = \$7,500. INVIL-0043 was keyed without its first dash, so everything after INV shifts left by one place and positions 5 and 6 read L-. The query misses it without any warning, along with inv-il-0044, whose small letters fail the case-sensitive comparison. Both are Illinois sales, so the total is \$5,000 short. `UPPER` fixes the second problem but not the first. A function that reads fixed positions is only as reliable as the format of the data, so a reviewer should look for values that break the pattern: `LENGTH(InvoiceRef) <> 11`, for example, finds INVIL-0043.
+`SUBSTRING(InvoiceRef, 5, 2)` takes two characters starting at the fifth, which is the state code when the reference follows the pattern.
+
+```breakdown
+SUBSTRING(
+InvoiceRef | the text to take from
+,
+5 | the character to start at
+,
+2 | how many to take
+)
+```
+
+Two Illinois references pass, for \$5,000 + \$2,500 = \$7,500. INVIL-0043 was keyed without its first dash, so everything after INV shifts left by one place and positions 5 and 6 read L-. The query misses it without any warning, along with inv-il-0044, whose small letters fail the case-sensitive comparison. Both are Illinois sales, so the total is \$5,000 short. `UPPER` fixes the second problem but not the first. A function that reads fixed positions is only as reliable as the format of the data, so a reviewer should look for values that break the pattern: `LENGTH(InvoiceRef) <> 11`, for example, finds INVIL-0043.
 
 </MultipleChoice>
 
@@ -646,7 +667,16 @@ How many rows does the query return?
 - 18
   > This lists each pair in both orders, as `<>` would. The `<` condition keeps only the order in which the first ID is smaller, so each pair appears once.
 
-The self-join pairs each payment with every other payment that has the same vendor and amount, and `p1.PaymentID < p2.PaymentID` keeps each pair once and stops a payment from matching itself. Vendor 50 has four \$700 payments (601, 603, 606, and 607), which form six pairs: 601 with 603, 606, and 607; 603 with 606 and 607; and 606 with 607. Vendor 51's three \$1,250 payments (602, 605, and 608) form three pairs. Payment 604 has the same amount as vendor 50's but a different vendor, so it matches nothing. The result has 9 rows. Steady amounts like these are often a recurring fee, which is why auditors usually add a condition on the payment dates to keep only the pairs paid close together.
+The self-join pairs each payment with every other payment that has the same vendor and amount, and `p1.PaymentID < p2.PaymentID` keeps each pair once and stops a payment from matching itself.
+
+```breakdown
+ON p1.VendorID = p2.VendorID | the same vendor
+AND p1.Amount = p2.Amount | the same amount
+
+AND p1.PaymentID < p2.PaymentID | each pair once
+```
+
+Vendor 50 has four \$700 payments (601, 603, 606, and 607), which form six pairs: 601 with 603, 606, and 607; 603 with 606 and 607; and 606 with 607. Vendor 51's three \$1,250 payments (602, 605, and 608) form three pairs. Payment 604 has the same amount as vendor 50's but a different vendor, so it matches nothing. The result has 9 rows. Steady amounts like these are often a recurring fee, which is why auditors usually add a condition on the payment dates to keep only the pairs paid close together.
 
 </MultipleChoice>
 
@@ -686,6 +716,17 @@ What is the total of the amounts the query returns?
 - An error, because `TOP` is not standard SQL
   > `TOP` is SQL Server's way of keeping the first rows, as `LIMIT` and `FETCH FIRST` are in other databases. The query runs; it simply sorts the wrong way.
 
-`TOP 3` keeps the first three rows of the sorted result, and `ORDER BY Amount` with no direction sorts ascending, so the query returns payments 703 (\$900), 706 (\$2,600), and 701 (\$4,000), \$7,500 in all. A reviewer who tests these as the three largest payments is in fact testing the three smallest. The fix is `ORDER BY Amount DESC`, which returns payments 705, 702, and 704, \$34,700. Whenever a query keeps only the first rows, read its `ORDER BY`, direction included, as carefully as its `WHERE`.
+`TOP 3` keeps the first three rows of the sorted result, and `ORDER BY Amount` with no direction sorts ascending, so the query returns payments 703 (\$900), 706 (\$2,600), and 701 (\$4,000), \$7,500 in all.
+
+```breakdown
+SELECT
+TOP 3 | the first three rows
+PaymentID, Amount
+FROM Payments
+
+ORDER BY Amount | smallest first, with no DESC
+```
+
+A reviewer who tests these as the three largest payments is in fact testing the three smallest. The fix is `ORDER BY Amount DESC`, which returns payments 705, 702, and 704, \$34,700. Whenever a query keeps only the first rows, read its `ORDER BY`, direction included, as carefully as its `WHERE`.
 
 </MultipleChoice>

@@ -483,6 +483,14 @@ Which of the following changes produces the list the analyst wanted?
 
 The left join keeps Sun Bear Sporting as a row with NULL in every invoice column. `WHERE i.Status = 'Open'` is unknown for that row, so it is discarded, and the query returns what an inner join would: Polar Inc. 1, Grizzly Inc. 2, Panda Industries 1, and Kodiak Partners 1. Moving the test into the `ON` clause makes it part of the matching, so Sun Bear Sporting survives the join with no matched invoice, and `COUNT(i.InvoiceID)` counts 0 for it.
 
+```breakdown
+LEFT JOIN Invoices AS i | keeps every customer
+
+ON c.CustomerID = i.CustomerID
+AND i.Status = 'Open' | matches open invoices only
+```
+
+
 </MultipleChoice>
 
 ### Right and Full Outer Joins {/* #right-and-full-outer-joins */}
@@ -638,7 +646,16 @@ How many rows does the query return?
 - 6
   > This assumes the NULL makes every comparison true. Comparisons with NULL are unknown, never true, so they remove rows rather than add them.
 
-`PostedBy NOT IN (list)` means PostedBy differs from every value in the list. For entry 703, xpark differs from jlee, mkim, and tnoor, but its comparison with the NULL is unknown, so the whole test is unknown and the row is dropped. Entries by listed users fail the test anyway, so the query returns nothing, and a test for unauthorized posting reports no exceptions and looks clean. Adding `WHERE UserID IS NOT NULL` inside the subquery returns entry 703. A left join from JournalEntries to AuthorizedUsers, keeping the rows with no match, returns 703 and 706, and entry 706, posted with no user recorded, deserves follow-up as well.
+`PostedBy NOT IN (list)` means PostedBy differs from every value in the list. For entry 703, xpark differs from jlee, mkim, and tnoor, but its comparison with the NULL is unknown, so the whole test is unknown and the row is dropped.
+
+```breakdown
+WHERE PostedBy NOT IN | must differ from every value
+(
+SELECT UserID FROM AuthorizedUsers | a list with a NULL in it
+)
+```
+
+Entries by listed users fail the test anyway, so the query returns nothing, and a test for unauthorized posting reports no exceptions and looks clean. Adding `WHERE UserID IS NOT NULL` inside the subquery returns entry 703. A left join from JournalEntries to AuthorizedUsers, keeping the rows with no match, returns 703 and 706, and entry 706, posted with no user recorded, deserves follow-up as well.
 
 </MultipleChoice>
 
@@ -802,7 +819,19 @@ WHERE EXISTS (SELECT 1 FROM Invoices AS i
 - 6
   > This counts the six open invoices, including orphan 5007. The query counts customers, and customer 199 has no row in Customers.
 
-The outer query reads Customers, and `EXISTS` keeps a customer if the subquery finds at least one open invoice for it. Polar Inc. (5003), Grizzly Inc. (5002 and 5005), Panda Industries (5008), and Kodiak Partners (5006) qualify; Sun Bear Sporting has no invoices at all. So the count is 4. A join on the same condition would return Grizzly twice, and orphan invoice 5007 cannot be counted because the query starts from Customers.
+The outer query reads Customers, and `EXISTS` keeps a customer if the subquery finds at least one open invoice for it.
+
+```breakdown
+WHERE EXISTS | true if it finds a row
+(
+SELECT 1 FROM Invoices AS i
+
+WHERE i.CustomerID = c.CustomerID | for this customer
+AND i.Status = 'Open' | and not yet paid
+)
+```
+
+Polar Inc. (5003), Grizzly Inc. (5002 and 5005), Panda Industries (5008), and Kodiak Partners (5006) qualify; Sun Bear Sporting has no invoices at all. So the count is 4. A join on the same condition would return Grizzly twice, and orphan invoice 5007 cannot be counted because the query starts from Customers.
 
 </MultipleChoice>
 
@@ -1027,7 +1056,17 @@ What number does the query return?
 - 5
   > This is the count with no cleaning at all, where the small letter and the trailing space make each K-200 variant look different. `UPPER` and `TRIM` remove those differences.
 
-`UPPER` turns k-200 into K-200, and `TRIM` removes the trailing space from payment 9203's number, so three payments now read K-200. K200, keyed without the dash, still differs, and K-201 is a different invoice: three distinct values. The result should prompt follow-up rather than comfort. Four payments of \$2,500 under variants of one invoice number look like one invoice paid four times, and grouping on `REPLACE(UPPER(TRIM(InvoiceNumber)), '-', '')` would show all four together.
+`UPPER` turns k-200 into K-200, and `TRIM` removes the trailing space from payment 9203's number, so three payments now read K-200. K200, keyed without the dash, still differs, and K-201 is a different invoice: three distinct values.
+
+```breakdown
+COUNT(DISTINCT | counts each value once
+UPPER( | in capitals
+TRIM( | with no spaces at its ends
+InvoiceNumber
+)))
+```
+
+The result should prompt follow-up rather than comfort. Four payments of \$2,500 under variants of one invoice number look like one invoice paid four times, and grouping on `REPLACE(UPPER(TRIM(InvoiceNumber)), '-', '')` would show all four together.
 
 </MultipleChoice>
 
@@ -1102,7 +1141,17 @@ Which `WHERE` clause returns entries 901 through 904 and no others?
 - [o] `WHERE UPPER(Description) LIKE '%REVERS%'`
   > `UPPER` removes the differences in capitals, and `%` on both sides finds the stem anywhere in the text, so entries 901 through 904 match.
 
-`UPPER(Description)` turns each description into capitals, and `'%REVERS%'` matches any text that contains REVERS anywhere, with any characters, or none, before and after it. Entries 901 through 904 all contain the stem. Entry 905's REVENUE shares only its first four letters, REVE, and entry 906's NULL description makes the test unknown, so neither is returned. An entry like 906 deserves its own test, because a journal entry with no description is itself worth a look.
+`UPPER(Description)` turns each description into capitals, and `'%REVERS%'` matches any text that contains REVERS anywhere, with any characters, or none, before and after it.
+
+```breakdown
+UPPER(Description) | the description in capitals
+LIKE
+'% | anything, or nothing
+REVERS | the stem
+%' | anything, or nothing
+```
+
+Entries 901 through 904 all contain the stem. Entry 905's REVENUE shares only its first four letters, REVE, and entry 906's NULL description makes the test unknown, so neither is returned. An entry like 906 deserves its own test, because a journal entry with no description is itself worth a look.
 
 </MultipleChoice>
 
@@ -1207,7 +1256,17 @@ What does `SELECT SUM(CreditLimit) FROM Customers` return afterward?
 - [o] \$375,000
   > With no `WHERE` clause, the statement changes all five customers, including Sun Bear Sporting, whose limit was NULL: 5 × \$75,000.
 
-`UPDATE` changes every row its `WHERE` clause selects, and with no `WHERE` clause that is every row in the table. All five customers now have a \$75,000 limit, including Sun Bear Sporting, which now looks approved for credit though no one approved it. No constraint stops the statement, because \$75,000 is a valid limit. The controls lie outside the statement: limiting who can run data changes directly in production, requiring an approved request for each, and logging and reviewing what was run.
+`UPDATE` changes every row its `WHERE` clause selects, and with no `WHERE` clause that is every row in the table.
+
+```breakdown
+UPDATE
+Customers | the table to change
+SET
+CreditLimit = 75000 | the new value
+WHERE CustomerID = 102 | the part left out
+```
+
+All five customers now have a \$75,000 limit, including Sun Bear Sporting, which now looks approved for credit though no one approved it. No constraint stops the statement, because \$75,000 is a valid limit. The controls lie outside the statement: limiting who can run data changes directly in production, requiring an approved request for each, and logging and reviewing what was run.
 
 </MultipleChoice>
 
@@ -1506,7 +1565,16 @@ How many rows does the query return?
 - 9
   > This also counts each of the three payments matched with itself. The `<>` condition rules out a payment pairing with itself.
 
-Only vendor 40 has more than one payment of the same amount: 501, 503, and 504, each \$1,200. Payments 502 and 506 share an amount but not a vendor, and vendor 41's two payments differ in amount. The three payments form three pairs (501 and 503, 501 and 504, 503 and 504), and because `<>` is true in both directions, each pair is returned twice, for 6 rows. Changing `<>` to `<` returns each pair once, 3 rows, which is the list the analyst should review.
+Only vendor 40 has more than one payment of the same amount: 501, 503, and 504, each \$1,200. Payments 502 and 506 share an amount but not a vendor, and vendor 41's two payments differ in amount. The three payments form three pairs (501 and 503, 501 and 504, 503 and 504), and because `<>` is true in both directions, each pair is returned twice, for 6 rows.
+
+```breakdown
+ON p1.VendorID = p2.VendorID | the same vendor
+AND p1.Amount = p2.Amount | the same amount
+
+AND p1.PaymentID <> p2.PaymentID | not the payment itself
+```
+
+Changing `<>` to `<` returns each pair once, 3 rows, which is the list the analyst should review.
 
 </MultipleChoice>
 
@@ -1921,7 +1989,18 @@ Bear Co.'s internal auditors need to run queries against the Invoices table but 
 - `REVOKE SELECT ON Invoices FROM internal_audit`
   > `REVOKE` removes a right. Taking away `SELECT` would stop the auditors from reading the invoices at all.
 
-`GRANT` and `REVOKE` are data control commands, and each names a right on a table. Granting only `SELECT` gives the internal auditors read access, the least privilege their work requires, and keeps them from changing the records they audit. Rights to change data (`INSERT`, `UPDATE`, and `DELETE`) belong to the people and programs that process transactions, under restrictions, approvals, and logging.
+`GRANT` and `REVOKE` are data control commands, and each names a right on a table.
+
+```breakdown
+GRANT
+SELECT | the right to read
+ON
+Invoices | the table
+TO
+internal_audit | who gets it
+```
+
+Granting only `SELECT` gives the internal auditors read access, the least privilege their work requires, and keeps them from changing the records they audit. Rights to change data (`INSERT`, `UPDATE`, and `DELETE`) belong to the people and programs that process transactions, under restrictions, approvals, and logging.
 
 </MultipleChoice>
 

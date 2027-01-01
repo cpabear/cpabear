@@ -1005,6 +1005,11 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   font-size: calc(13px * var(--cpab-text-scale));
 }
 
+/* The book's own components go by the book's link color. */
+:is(.exam-note, .exam-explanation, .exam-key) {
+  --ifm-color-primary: var(--exam-book-link);
+}
+
 :is(.exam-note, .exam-explanation) :is(b, strong, th) {
   font-weight: 600;
 }
@@ -1033,14 +1038,15 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
 }
 
 /* The chapters' tables: rules in the text color between rows and columns, and
-   more room around them, and around a journal entry, than between paragraphs. */
+   more room around them, and around a journal entry or a line of code taken
+   apart, than between paragraphs. */
 :is(.exam-note, .exam-explanation) .exam-prose table {
   margin-left: 24px;
   color: #111827;
 }
 
-:is(.exam-note, .exam-explanation) .exam-prose > :is(table, div):not(:first-child),
-:is(.exam-note, .exam-explanation) .exam-prose > :is(table, div) + :not(:first-child) {
+:is(.exam-note, .exam-explanation) .exam-prose > :is(table, div, figure):not(:first-child),
+:is(.exam-note, .exam-explanation) .exam-prose > :is(table, div, figure) + :not(:first-child) {
   margin-top: 23px;
 }
 

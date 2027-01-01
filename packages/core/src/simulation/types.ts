@@ -9,6 +9,23 @@
  */
 export type RichText = string;
 
+/**
+ * Why a response is right, which the reader sees after answering: a paragraph,
+ * or a list of blocks.
+ */
+export type Why = RichText | WhyBlock[];
+
+/**
+ * One block of it: a paragraph, or something a component draws. To add a kind,
+ * such as a video, add it here. The type check then asks for the two places
+ * that have to know it: how it looks (src/components/Exam/simulation/Why.tsx
+ * in apps/web) and how it reads in words, for Ask AI (why.ts).
+ */
+export type WhyBlock =
+  | RichText
+  /** A line of code taken apart, as in a `breakdown` fence (../breakdown.ts). */
+  | { kind: "breakdown"; code: string };
+
 export type Align = "left" | "center" | "right";
 
 /** A block of prose, in the task itself or in an exhibit. */
@@ -45,8 +62,8 @@ export type GridCell =
   | { kind: "text"; text: RichText; align?: Align }
   /** A shaded column heading. */
   | { kind: "head"; text: RichText }
-  | { kind: "options"; options: string[]; answer: number; why: RichText }
-  | { kind: "number"; format?: NumberFormat; answer: number; why: RichText };
+  | { kind: "options"; options: string[]; answer: number; why: Why }
+  | { kind: "number"; format?: NumberFormat; answer: number; why: Why };
 
 /**
  * A response table. Cells are addressed as in a spreadsheet, A1 being the
@@ -67,7 +84,7 @@ export interface ReviewSegment {
   alternatives: string[];
   /** The index of the right alternative, or what to do with the original. */
   answer: number | "original" | "delete";
-  why: RichText;
+  why: Why;
 }
 
 export type ReviewInline = RichText | ReviewSegment;
@@ -99,7 +116,7 @@ export interface JournalBlock {
   lines: number;
   /** The entry, in any order, or "none" when no entry is required. */
   answer: JournalLine[] | "none";
-  why: RichText[];
+  why: WhyBlock[];
 }
 
 export type TbsBlock = DocBlock | GridBlock | ReviewDocument | JournalBlock;

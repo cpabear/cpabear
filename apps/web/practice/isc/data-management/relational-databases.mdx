@@ -451,7 +451,15 @@ Grizzly Inc.'s Vendors table declares TaxID as `VARCHAR(20)` with no constraint,
 - [o] `TaxID IS NULL OR TRIM(TaxID) = ''`
   > A vendor is listed if its TaxID is missing or if nothing is left once its spaces are trimmed away, which covers all three cases.
 
-In most databases an empty string, `''`, is a value, and so is a string of spaces, so a vendor saved with either looks complete to any test that searches only for NULLs. `TRIM` removes the spaces, so `TRIM(TaxID) = ''` catches both empty and all-space values, and `IS NULL` catches the missing ones. Joined with `OR`, the two tests list every vendor with no TIN. Placeholders such as 00-0000000 would still slip past both, so the auditor also counts how often each TaxID occurs, which brings placeholders to the top of the list.
+In most databases an empty string, `''`, is a value, and so is a string of spaces, so a vendor saved with either looks complete to any test that searches only for NULLs. `TRIM` removes the spaces, so `TRIM(TaxID) = ''` catches both empty and all-space values, and `IS NULL` catches the missing ones.
+
+```breakdown
+TaxID IS NULL | nothing was saved
+OR
+TRIM(TaxID) = '' | blank, or only spaces
+```
+
+Joined with `OR`, the two tests list every vendor with no TIN. Placeholders such as 00-0000000 would still slip past both, so the auditor also counts how often each TaxID occurs, which brings placeholders to the top of the list.
 
 </MultipleChoice>
 

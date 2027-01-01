@@ -6,6 +6,7 @@ import type { SimulationWork } from "@cpabear/core/ask-ai/protocol";
 import { onLeaveToSignIn, reportWork } from "@site/src/components/AskAI/store";
 import { formatNumber, parseEntry, storeNumber } from "@cpabear/core/simulation/format";
 import { Rich } from "@site/src/components/Exam/simulation/RichText";
+import { WhyView } from "@site/src/components/Exam/simulation/Why";
 import {
   answerKey,
   cellAddress,
@@ -583,9 +584,7 @@ function Answers({ section, right }: { section: AnswerSection; right: boolean[] 
                 <Rich text={row.answer} />
               </strong>
             </p>
-            <p>
-              <Rich text={row.why} />
-            </p>
+            <WhyView why={row.why} />
           </li>
         ))}
       </ul>
@@ -621,11 +620,7 @@ function Answers({ section, right }: { section: AnswerSection; right: boolean[] 
             </tbody>
           </table>
         )}
-        {section.why.map((text, i) => (
-          <p key={i}>
-            <Rich text={text} />
-          </p>
-        ))}
+        <WhyView why={section.why} />
       </li>
     </ul>
   );

@@ -308,7 +308,16 @@ Kodiak Corp.'s Vendors table stores each vendor's state as a two-letter code in 
 - `WHERE State = 'Texas'`
   > The clause is well formed, but the column holds two-letter codes. No row holds the word Texas, so nothing comes back.
 
-Text goes in single quotes, and the names of columns do not. The text also has to match what the column really holds, here a two-letter code. The wrong clauses fail in different ways. Leaving out the quotes stops the query with an error, which nobody can miss. Quoting the column's name or testing for the full name of the state gives an empty result with no error, which looks the same as having no vendors in Texas.
+Text goes in single quotes, and the names of columns do not. The text also has to match what the column really holds, here a two-letter code.
+
+```breakdown
+WHERE
+State | a column, with no quotes
+=
+'TX' | text, in quotes, as the column holds it
+```
+
+The wrong clauses fail in different ways. Leaving out the quotes stops the query with an error, which nobody can miss. Quoting the column's name or testing for the full name of the state gives an empty result with no error, which looks the same as having no vendors in Texas.
 
 </MultipleChoice>
 
@@ -751,7 +760,15 @@ What happens when the query runs?
 - [o] It returns an error, because no totals exist when `WHERE` runs.
   > `WHERE` is step 2, before `GROUP BY` forms the groups in step 3, so there is no total to test. The database rejects an aggregate function in `WHERE`.
 
-Processing order explains the rule. `WHERE` keeps or discards individual rows before any grouping, so it can test only values in a row, and aggregate functions such as `SUM` are not allowed in it. `HAVING` runs after `GROUP BY` and filters the groups on their totals. Moving the condition to `HAVING SUM(Amount) > 20000` returns customers 101 (\$30,000) and 102 (\$75,000).
+Processing order explains the rule. `WHERE` keeps or discards individual rows before any grouping, so it can test only values in a row, and aggregate functions such as `SUM` are not allowed in it. `HAVING` runs after `GROUP BY` and filters the groups on their totals.
+
+```breakdown
+GROUP BY CustomerID | makes one group a customer
+HAVING
+SUM(Amount) > 20000 | tests each group's total
+```
+
+Moving the condition to `HAVING SUM(Amount) > 20000` returns customers 101 (\$30,000) and 102 (\$75,000).
 
 </MultipleChoice>
 
@@ -867,7 +884,16 @@ What total does the query return?
 - \$45,500
   > This totals every invoice of both customers, ignoring the status test altogether.
 
-SQL reads the condition as `CustomerID = 101 OR (CustomerID = 103 AND Status = 'Open')`. Every invoice of customer 101 qualifies, paid invoice 5001 (\$12,000) and open invoice 5003 (\$18,000), and of customer 103's two invoices only open invoice 5008 (\$6,000) does, for \$36,000. Paid invoice 5001 has slipped into a total of open invoices. The fix is `WHERE CustomerID IN (101, 103) AND Status = 'Open'`, or parentheses around the two customer conditions, which returns the \$24,000 the analyst wanted.
+SQL reads the condition as `CustomerID = 101 OR (CustomerID = 103 AND Status = 'Open')`.
+
+```breakdown
+WHERE
+CustomerID = 101 | any status
+OR
+CustomerID = 103 AND Status = 'Open' | read together, before OR
+```
+
+Every invoice of customer 101 qualifies, paid invoice 5001 (\$12,000) and open invoice 5003 (\$18,000), and of customer 103's two invoices only open invoice 5008 (\$6,000) does, for \$36,000. Paid invoice 5001 has slipped into a total of open invoices. The fix is `WHERE CustomerID IN (101, 103) AND Status = 'Open'`, or parentheses around the two customer conditions, which returns the \$24,000 the analyst wanted.
 
 </MultipleChoice>
 
@@ -896,7 +922,16 @@ Kodiak Corp.'s JournalEntries table records the Source of every entry as AP, AR,
 - [o] `WHERE NOT (Source = 'AP' OR Source = 'AR')`
   > The parentheses make `NOT` apply to the whole condition, so an entry is kept only if it is neither AP nor AR: the Payroll and Manual entries.
 
-The auditor wants entries that are not AP and not AR. By De Morgan's law, `NOT (Source = 'AP' OR Source = 'AR')` means `Source <> 'AP' AND Source <> 'AR'`, which keeps only the Payroll and Manual entries; `Source NOT IN ('AP', 'AR')` says the same thing more briefly. The two `<>` conditions joined by `OR` are true for every entry, so that clause returns the whole table, and a test of manual entries drawn from it would be diluted with every routine interface posting.
+The auditor wants entries that are not AP and not AR. By De Morgan's law, `NOT (Source = 'AP' OR Source = 'AR')` means `Source <> 'AP' AND Source <> 'AR'`, which keeps only the Payroll and Manual entries; `Source NOT IN ('AP', 'AR')` says the same thing more briefly.
+
+```breakdown
+WHERE NOT | the opposite of what follows
+(
+Source = 'AP' OR Source = 'AR' | from either interface
+)
+```
+
+The two `<>` conditions joined by `OR` are true for every entry, so that clause returns the whole table, and a test of manual entries drawn from it would be diluted with every routine interface posting.
 
 </MultipleChoice>
 
@@ -1170,7 +1205,17 @@ FROM SalesLines
 - \$3,850
   > This treats the missing discount as zero, so line 2 adds \$1,000. Arithmetic with NULL returns NULL; it does not ignore the NULL and use the other values.
 
-Each row's expression is computed first, and the results are then summed. Line 1 is 10 × \$100 - \$50 = \$950, line 3 is 20 × \$50 - \$0 = \$1,000, and line 4 is 8 × \$125 - \$100 = \$900. Line 2 is 5 × \$200 minus an unknown discount, which is unknown, so its result is NULL, and `SUM` ignores it: \$950 + \$1,000 + \$900 = \$2,850. The \$1,000 of sales on line 2 has vanished from the total without an error. `COALESCE(Discount, 0)` inside the expression would bring it back, giving \$3,850, if a missing discount really means no discount.
+Each row's expression is computed first, and the results are then summed.
+
+```breakdown
+SUM(
+Quantity * UnitPrice | the sale before its discount
+-
+Discount | NULL makes the whole row NULL
+)
+```
+
+Line 1 is 10 × \$100 - \$50 = \$950, line 3 is 20 × \$50 - \$0 = \$1,000, and line 4 is 8 × \$125 - \$100 = \$900. Line 2 is 5 × \$200 minus an unknown discount, which is unknown, so its result is NULL, and `SUM` ignores it: \$950 + \$1,000 + \$900 = \$2,850. The \$1,000 of sales on line 2 has vanished from the total without an error. `COALESCE(Discount, 0)` inside the expression would bring it back, giving \$3,850, if a missing discount really means no discount.
 
 </MultipleChoice>
 
@@ -1203,7 +1248,15 @@ WHERE State <> 'NY'
 - \$33,333
   > This is the average without `COALESCE`: `AVG` would skip the NULL and divide \$100,000 by 3. `COALESCE` turns the NULL into a 0, which `AVG` counts.
 
-`WHERE State <> 'NY'` keeps Polar Inc. (\$50,000), Panda Industries (\$30,000), Kodiak Partners (\$20,000), and Sun Bear Sporting (NULL). `COALESCE(CreditLimit, 0)` replaces the NULL with 0 before `AVG` sees it, so all four rows count: \$100,000 ÷ 4 = \$25,000. Without `COALESCE`, `AVG` would ignore Sun Bear Sporting and return \$33,333 (rounded). Which figure is useful depends on the question: \$25,000 is the average credit approved per customer, counting a customer with no limit as approved for nothing, and \$33,333 is the average of the limits on file.
+`WHERE State <> 'NY'` keeps Polar Inc. (\$50,000), Panda Industries (\$30,000), Kodiak Partners (\$20,000), and Sun Bear Sporting (NULL). `COALESCE(CreditLimit, 0)` replaces the NULL with 0 before `AVG` sees it, so all four rows count: \$100,000 ÷ 4 = \$25,000.
+
+```breakdown
+AVG(
+COALESCE(CreditLimit, 0) | the limit, or 0 if it is NULL
+)
+```
+
+Without `COALESCE`, `AVG` would ignore Sun Bear Sporting and return \$33,333 (rounded). Which figure is useful depends on the question: \$25,000 is the average credit approved per customer, counting a customer with no limit as approved for nothing, and \$33,333 is the average of the limits on file.
 
 </MultipleChoice>
 
@@ -1557,7 +1610,15 @@ HAVING COUNT(*) > 1
 - Five rows: customers 101, 102, 103, 104, and 199
   > This lists every customer with an open invoice, ignoring `HAVING`, which drops the groups that have only one row.
 
-The clauses run in order: `WHERE` filters rows, `GROUP BY` forms groups from the rows that remain, and `HAVING` filters the groups. The six open invoices are 5002 and 5005 (customer 102), 5003 (101), 5006 (104), 5007 (199), and 5008 (103). Only customer 102 has more than one, so the result is one row: customer 102, 2 invoices, \$75,000.
+The clauses run in order: `WHERE` filters rows, `GROUP BY` forms groups from the rows that remain, and `HAVING` filters the groups.
+
+```breakdown
+WHERE Status = 'Open' | tests each invoice
+GROUP BY CustomerID | makes one group a customer
+HAVING COUNT(*) > 1 | tests each group
+```
+
+The six open invoices are 5002 and 5005 (customer 102), 5003 (101), 5006 (104), 5007 (199), and 5008 (103). Only customer 102 has more than one, so the result is one row: customer 102, 2 invoices, \$75,000.
 
 </MultipleChoice>
 
@@ -1885,7 +1946,15 @@ WHERE CustomerName NOT LIKE '%Inc.'
 - [o] 3; \$50,000
   > `NOT LIKE '%Inc.'` keeps Panda Industries, Kodiak Partners, and Sun Bear Sporting. `COUNT(*)` counts all three rows, and `SUM` adds \$30,000 + \$20,000, skipping the NULL.
 
-`'%Inc.'` matches names that end in "Inc.", Polar Inc. and Grizzly Inc., so `NOT LIKE` keeps the other three customers. `COUNT(*)` counts rows whatever their values, giving 3, while `SUM(CreditLimit)` adds only the values present: \$30,000 + \$20,000 = \$50,000. The pairing hides something a reviewer should notice: one of the three customers counted has no limit at all, which `COUNT(CreditLimit)`, returning 2, would reveal.
+`'%Inc.'` matches names that end in "Inc.", Polar Inc. and Grizzly Inc., so `NOT LIKE` keeps the other three customers.
+
+```breakdown
+CustomerName NOT LIKE
+'% | anything, or nothing
+Inc.' | then these letters, at the end
+```
+
+`COUNT(*)` counts rows whatever their values, giving 3, while `SUM(CreditLimit)` adds only the values present: \$30,000 + \$20,000 = \$50,000. The pairing hides something a reviewer should notice: one of the three customers counted has no limit at all, which `COUNT(CreditLimit)`, returning 2, would reveal.
 
 </MultipleChoice>
 
@@ -1972,6 +2041,17 @@ GROUP BY CASE WHEN CreditLimit >= 40000 THEN 'High'
 - High 2, Low 2, and NULL 1
   > This is what the query would show without an `ELSE`. Here the `ELSE` gives the row the label None.
 
-`CASE` tests each customer's limit in order. Polar Inc. (\$50,000) and Grizzly Inc. (\$60,000) are High; Panda Industries (\$30,000) and Kodiak Partners (\$20,000) are Low. Sun Bear Sporting's NULL makes both comparisons unknown, and `CASE` treats unknown as not true, so the row reaches the `ELSE` and is labeled None. The two tests look as if they cover every possible limit, yet a third band appears. The bands total 5 customers, which reconciles to the table.
+`CASE` tests each customer's limit in order. Polar Inc. (\$50,000) and Grizzly Inc. (\$60,000) are High; Panda Industries (\$30,000) and Kodiak Partners (\$20,000) are Low. Sun Bear Sporting's NULL makes both comparisons unknown, and `CASE` treats unknown as not true, so the row reaches the `ELSE` and is labeled None.
+
+```breakdown
+CASE
+WHEN CreditLimit >= 40000 | unknown for a NULL
+WHEN CreditLimit < 40000 | unknown for a NULL
+
+ELSE 'None' | what is left, NULLs included
+END
+```
+
+The two tests look as if they cover every possible limit, yet a third band appears. The bands total 5 customers, which reconciles to the table.
 
 </MultipleChoice>

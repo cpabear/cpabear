@@ -6,6 +6,7 @@ import { formatNumber, parseEntry, storeNumber } from "@cpabear/core/simulation/
 import { reviewSegments, scoreSimulation } from "@cpabear/core/simulation/responses";
 import { parseRichText } from "@cpabear/core/simulation/markup";
 import type { TbsQuestion } from "@cpabear/core/simulation/types";
+import { whyText } from "@cpabear/core/simulation/why";
 import { BLUEPRINT_SKILLS, SKILL_EXCEPTIONS, SKILL_MARKS } from "./blueprint-skills";
 import { BANNED_CHARACTERS, perfectResponses, strings } from "./check";
 
@@ -183,15 +184,15 @@ describe.each(files)("simulations in %s", (path, load) => {
         if (block.kind === "grid") {
           for (const cell of block.rows.flat()) {
             if (cell.kind === "options" || cell.kind === "number") {
-              expect(cell.why.trim().length, `${s.id} grid ${block.id}`).toBeGreaterThan(20);
+              expect(whyText(cell.why).trim().length, `${s.id} grid ${block.id}`).toBeGreaterThan(20);
             }
           }
         } else if (block.kind === "review") {
           for (const segment of reviewSegments(block)) {
-            expect(segment.why.trim().length, `${s.id} segment ${segment.id}`).toBeGreaterThan(20);
+            expect(whyText(segment.why).trim().length, `${s.id} segment ${segment.id}`).toBeGreaterThan(20);
           }
         } else if (block.kind === "journal") {
-          expect(block.why.length, `${s.id} journal ${block.id}`).toBeGreaterThan(0);
+          expect(whyText(block.why).trim().length, `${s.id} journal ${block.id}`).toBeGreaterThan(20);
         }
       }
     }

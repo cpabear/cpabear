@@ -2,6 +2,7 @@ import type { TbsQuestion } from "@cpabear/core/simulation/types";
 import {
   ANY_TIMES,
   SCROLL,
+  breakdown,
   cell,
   decimals,
   exhibit,
@@ -194,7 +195,15 @@ export const simulations: TbsQuestion[] = [
           cell(VALUE),
           num(
             7,
-            "The Year 2 rows are invoices 7102 to 7111. Invoices 7102 and 7104 are Paid, and 7109 has a NULL status: comparing NULL with 'Paid' is unknown, not true, so WHERE drops it. That leaves 7103, 7105, 7106, 7107, 7108, 7110 and 7111, a count of 7. Counting 7109 as not paid gives 8, the usual mistake.",
+            [
+              "The Year 2 rows are invoices 7102 to 7111. Invoices 7102 and 7104 are Paid, and 7109 has a NULL status: comparing NULL with 'Paid' is unknown, not true, so WHERE drops it. That leaves 7103, 7105, 7106, 7107, 7108, 7110 and 7111, a count of 7. Counting 7109 as not paid gives 8, the usual mistake.",
+              breakdown(
+                "WHERE",
+                "FiscalYear = 2 | the Year 2 rows",
+                "AND",
+                "Status <> 'Paid' | unknown when Status is NULL",
+              ),
+            ],
           ),
         ],
         [
@@ -202,7 +211,15 @@ export const simulations: TbsQuestion[] = [
           cell(VALUE),
           num(
             93700,
-            "AND is applied before OR, so the condition reads Status = 'Open' OR (Status = 'Disputed' AND Amount > 10000). Every open invoice of any year counts: $22,000 + $4,500 + $18,000 + $6,200 + $27,000 + $5,000 = $82,700. The only disputed invoice over $10,000 is 7110, $11,000, so the sum is $82,700 + $11,000 = $93,700. With parentheses around the two status tests, it would be $78,000.",
+            [
+              "AND is applied before OR, so the condition reads Status = 'Open' OR (Status = 'Disputed' AND Amount > 10000). Every open invoice of any year counts: $22,000 + $4,500 + $18,000 + $6,200 + $27,000 + $5,000 = $82,700. The only disputed invoice over $10,000 is 7110, $11,000, so the sum is $82,700 + $11,000 = $93,700. With parentheses around the two status tests, it would be $78,000.",
+              breakdown(
+                "WHERE",
+                "Status = 'Open' | of any amount",
+                "OR",
+                "Status = 'Disputed' AND Amount > 10000 | read together, before OR",
+              ),
+            ],
           ),
         ],
         [
@@ -222,7 +239,17 @@ export const simulations: TbsQuestion[] = [
           cell(VALUE),
           num(
             1,
-            "The left join keeps every customer and, because the year test sits in the ON clause, matches only Year 2 invoices. Fenwick Hospitality (360) has only invoice 7101, from Year 1, so it has no match and its InvoiceID is NULL; every other customer has a Year 2 invoice. The count is 1. Invoice 7108 plays no part, because the query starts from Customers.",
+            [
+              "The left join keeps every customer and, because the year test sits in the ON clause, matches only Year 2 invoices. Fenwick Hospitality (360) has only invoice 7101, from Year 1, so it has no match and its InvoiceID is NULL; every other customer has a Year 2 invoice. The count is 1. Invoice 7108 plays no part, because the query starts from Customers.",
+              breakdown(
+                "LEFT JOIN Invoices AS i | keeps every customer",
+                "",
+                "ON c.CustomerID = i.CustomerID",
+                "AND i.FiscalYear = 2 | matches Year 2 invoices only",
+                "",
+                "WHERE i.InvoiceID IS NULL | keeps those with no match",
+              ),
+            ],
           ),
         ],
         [
@@ -232,7 +259,14 @@ export const simulations: TbsQuestion[] = [
           cell(ROWS),
           num(
             2,
-            "Year 2 totals by customer: 310, $22,000 + $11,000 + $27,000 = $60,000; 320, $12,500 + $15,000 = $27,500; 330, $9,000; 340, $31,000 + $18,000 = $49,000; 350, $4,500; and 390, $6,200. HAVING keeps the groups whose total exceeds $30,000, customers 310 and 340, so the query returns 2 rows. Testing each invoice against $30,000, as WHERE would, finds only invoice 7104.",
+            [
+              "Year 2 totals by customer: 310, $22,000 + $11,000 + $27,000 = $60,000; 320, $12,500 + $15,000 = $27,500; 330, $9,000; 340, $31,000 + $18,000 = $49,000; 350, $4,500; and 390, $6,200. HAVING keeps the groups whose total exceeds $30,000, customers 310 and 340, so the query returns 2 rows. Testing each invoice against $30,000, as WHERE would, finds only invoice 7104.",
+              breakdown(
+                "WHERE FiscalYear = 2 | tests each invoice",
+                "GROUP BY CustomerID | makes one group a customer",
+                "HAVING SUM(Amount) > 30000 | tests each total",
+              ),
+            ],
           ),
         ],
         [
@@ -248,7 +282,15 @@ export const simulations: TbsQuestion[] = [
           cell(VALUE),
           num(
             3,
-            "BETWEEN includes both endpoints, so periods 10, 11 and 12 qualify: invoices 7108 (customer 390), 7109 (320), 7110 (310) and 7111 (310). DISTINCT counts customer 310 once, and customer 390 counts even though it is not in Customers, so the result is 3. Counting rows gives 4, and leaving out the endpoints gives 1.",
+            [
+              "BETWEEN includes both endpoints, so periods 10, 11 and 12 qualify: invoices 7108 (customer 390), 7109 (320), 7110 (310) and 7111 (310). DISTINCT counts customer 310 once, and customer 390 counts even though it is not in Customers, so the result is 3. Counting rows gives 4, and leaving out the endpoints gives 1.",
+              breakdown(
+                "COUNT(DISTINCT CustomerID) | counts each customer once",
+                "",
+                "WHERE FiscalYear = 2 AND",
+                "Period BETWEEN 10 AND 12 | 10, 11, or 12",
+              ),
+            ],
           ),
         ],
         [
@@ -1278,7 +1320,17 @@ export const simulations: TbsQuestion[] = [
           cell("Which vendors in the vendor master file received no payment in Year 2?"),
           query(
             "Query H",
-            "The left join keeps every vendor, and because FiscalYear = 2 sits in the ON clause, only Year 2 payments are matched. Vendors with none come back with a NULL PaymentID, and WHERE keeps exactly them. Query A puts the year test in WHERE, where it is unknown for the unmatched rows, so it returns nothing.",
+            [
+              "The left join keeps every vendor, and because FiscalYear = 2 sits in the ON clause, only Year 2 payments are matched. Vendors with none come back with a NULL PaymentID, and WHERE keeps exactly them. Query A puts the year test in WHERE, where it is unknown for the unmatched rows, so it returns nothing.",
+              breakdown(
+                "LEFT JOIN Payments AS p | keeps every vendor",
+                "",
+                "ON v.VendorID = p.VendorID",
+                "AND p.FiscalYear = 2 | matches Year 2 payments only",
+                "",
+                "WHERE p.PaymentID IS NULL | keeps those with no match",
+              ),
+            ],
           ),
         ],
         [
@@ -1313,7 +1365,15 @@ export const simulations: TbsQuestion[] = [
           cell("Which vendor records have no Tax ID, whether NULL or blank?"),
           query(
             "None of the queries",
-            "Query E is the only candidate, and its first test, TaxID = NULL, is never true: any comparison with NULL is unknown. It returns the blank Tax IDs but none of the NULL ones. The test needs TaxID IS NULL OR TRIM(TaxID) = '', and no query in the library has it.",
+            [
+              "Query E is the only candidate, and its first test, TaxID = NULL, is never true: any comparison with NULL is unknown. It returns the blank Tax IDs but none of the NULL ones. The test needs TaxID IS NULL OR TRIM(TaxID) = '', and no query in the library has it.",
+              breakdown(
+                "WHERE",
+                "TaxID IS NULL | nothing was saved",
+                "OR",
+                "TRIM(TaxID) = '' | blank, or only spaces",
+              ),
+            ],
           ),
         ],
         [
@@ -1327,7 +1387,14 @@ export const simulations: TbsQuestion[] = [
           cell("How many Year 2 payments did each vendor in the master file receive, showing zero for vendors that received none?"),
           query(
             "Query J",
-            "The left join keeps every vendor and matches only its Year 2 payments. COUNT(p.PaymentID) counts only matched payments, so a vendor with none shows 0. Query K uses COUNT(\\*), which counts the vendor's own row and shows 1 for a vendor with no payments.",
+            [
+              "The left join keeps every vendor and matches only its Year 2 payments. COUNT(p.PaymentID) counts only matched payments, so a vendor with none shows 0. Query K uses COUNT(\\*), which counts the vendor's own row and shows 1 for a vendor with no payments.",
+              breakdown(
+                "COUNT(p.PaymentID) | counts the payments that matched",
+                "",
+                "COUNT(*) | counts rows, a vendor with none included",
+              ),
+            ],
           ),
         ],
       ]),

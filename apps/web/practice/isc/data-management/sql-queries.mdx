@@ -228,7 +228,17 @@ Which change makes the query return only the invoices the analyst wants?
 - Move the Disputed test to the start of the condition
   > Where a test is written does not change which operator is applied first. `AND` still binds the amount test to the Open test alone.
 
-`AND` is evaluated before `OR`, so SQL reads the condition as `(Amount > 10000 AND Status = 'Open') OR Status = 'Disputed'`. Every disputed invoice comes back whatever its amount, so the result holds invoices 5002, 5003, and 5005 plus disputed invoice 5004, whose \$9,500 is below the threshold. Parentheses around the two status tests make the amount test apply to both: `Amount > 10000 AND (Status = 'Open' OR Status = 'Disputed')` returns 5002 (\$45,000), 5003 (\$18,000), and 5005 (\$30,000). `Status IN ('Open', 'Disputed')` in place of the two status tests would do the same.
+`AND` is evaluated before `OR`, so SQL reads the condition as `(Amount > 10000 AND Status = 'Open') OR Status = 'Disputed'`. Every disputed invoice comes back whatever its amount, so the result holds invoices 5002, 5003, and 5005 plus disputed invoice 5004, whose \$9,500 is below the threshold.
+
+```breakdown
+WHERE Amount > 10000 | applies to both tests
+AND
+(
+Status = 'Open' OR Status = 'Disputed' | read first
+)
+```
+
+Parentheses around the two status tests make the amount test apply to both: `Amount > 10000 AND (Status = 'Open' OR Status = 'Disputed')` returns 5002 (\$45,000), 5003 (\$18,000), and 5005 (\$30,000). `Status IN ('Open', 'Disputed')` in place of the two status tests would do the same.
 
 </MultipleChoice>
 
@@ -301,7 +311,17 @@ WHERE AccountCode LIKE '4_0%'
 - 6
   > This treats `_` like `%`, as any number of characters, which would add 4010 and 40. `_` stands for exactly one character, so the 0 must be the third character.
 
-`LIKE '4_0%'` reads left to right: the first character must be 4, `_` takes exactly one character of any kind, the third character must be 0, and `%` accepts whatever follows, including nothing. 400, 4000, 410, and 4100 fit. 4010 fails because its third character is 1, 40 fails because it has no third character, and 5400 fails because it starts with 5. A pattern test relies on the coding convention behind it, so a reviewer should confirm that the accounts the procedure needs all follow the convention before treating the result as complete.
+`LIKE '4_0%'` reads left to right: the first character must be 4, `_` takes exactly one character of any kind, the third character must be 0, and `%` accepts whatever follows, including nothing.
+
+```breakdown
+AccountCode LIKE
+'4 | starts with a 4
+_ | any one character
+0 | then a 0
+%' | anything, or nothing
+```
+
+400, 4000, 410, and 4100 fit. 4010 fails because its third character is 1, 40 fails because it has no third character, and 5400 fails because it starts with 5. A pattern test relies on the coding convention behind it, so a reviewer should confirm that the accounts the procedure needs all follow the convention before treating the result as complete.
 
 </MultipleChoice>
 
@@ -566,6 +586,19 @@ What does the query return for Invoices and OpenAmount, respectively?
 - 6; \$99,000
   > This reads `IN (101, 103)` as a range, which would add customer 102's two invoices. `IN` matches only the values listed.
 
-`WHERE CustomerID IN (101, 103)` keeps invoices 5001 (Paid, \$12,000), 5003 (Open, \$18,000), 5004 (Disputed, \$9,500), and 5008 (Open, \$6,000), so `COUNT(*)` returns 4. The `CASE` gives each open invoice its amount and every other invoice 0, so `SUM` adds \$18,000 + \$0 + \$0 + \$6,000 = \$24,000. Unlike `WHERE`, `CASE` removes no rows, which is why one query can count every invoice and total only the open ones. A second column, `SUM(CASE WHEN Status = 'Open' THEN 0 ELSE Amount END)`, would show the other \$21,500 beside it, and the two would reconcile to the \$45,500 total.
+`WHERE CustomerID IN (101, 103)` keeps invoices 5001 (Paid, \$12,000), 5003 (Open, \$18,000), 5004 (Disputed, \$9,500), and 5008 (Open, \$6,000), so `COUNT(*)` returns 4. The `CASE` gives each open invoice its amount and every other invoice 0, so `SUM` adds \$18,000 + \$0 + \$0 + \$6,000 = \$24,000.
+
+```breakdown
+SUM( | adds one value a row
+CASE
+WHEN Status = 'Open' | the test
+
+THEN Amount | the value if it passes
+ELSE 0 | the value if not
+END
+)
+```
+
+Unlike `WHERE`, `CASE` removes no rows, which is why one query can count every invoice and total only the open ones. A second column, `SUM(CASE WHEN Status = 'Open' THEN 0 ELSE Amount END)`, would show the other \$21,500 beside it, and the two would reconcile to the \$45,500 total.
 
 </MultipleChoice>
