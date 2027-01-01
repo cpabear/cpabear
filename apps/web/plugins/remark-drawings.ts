@@ -30,6 +30,11 @@
 //
 // The look and the pictures are the videos' own (see drawings.ts).
 //
+// A multiple-choice question may have one in its overall explanation, where it
+// is a size smaller, like the text around it, and nowhere else, since anywhere
+// else it would give the answer away or crowd the choices
+// (remark-multiple-choice.ts checks that).
+//
 // Each drawing is drawn three times: for a wide column, for a phone, and, in
 // the phone's layout with more room across, for a column between the two, as on
 // a small laptop. src/components/Drawing shows the one that fits. The build
@@ -58,6 +63,9 @@ type Node = {
   data?: Record<string, unknown>;
   position?: { start: { line: number } };
 };
+
+/** Every `drawing` fence in a source, with what is inside it. */
+export const DRAWINGS = /^```drawing\n([\s\S]*?)^```/gm;
 
 type VFile = { path?: string };
 
@@ -309,15 +317,15 @@ function element(name: string, attributes: Record<string, string>): Node {
 export default function remarkDrawings() {
   return (tree: Node, file: VFile): void => {
     let count = 0;
-    const visit = (node: Node): void => {
+    const visit = (node: Node, asked: boolean): void => {
       node.children?.forEach((child, i) => {
         if (child.type !== "code" || child.lang !== "drawing") {
-          visit(child);
+          visit(child, asked || child.name === "MultipleChoice");
           return;
         }
         try {
           const drawn = drawingOf(child.value ?? "", `drawing-${++count}`);
-          node.children![i] = element("Drawing", drawn);
+          node.children![i] = element("Drawing", { ...drawn, ...(asked ? { size: "question" } : {}) });
         } catch (error) {
           const line = child.position?.start.line;
           throw new Error(
@@ -326,13 +334,18 @@ export default function remarkDrawings() {
         }
       });
     };
-    visit(tree);
+    visit(tree, false);
   };
 }
 
-/** A `drawing` fence as Ask AI reads it: its title and what it shows. */
+/** A `drawing` fence as Ask AI reads it: its title and what it shows, on a
+ *  line of its own. */
 export function drawingText(source: string): string {
   const title = /^# (.+)$/m.exec(source)?.[1].trim() ?? "";
   const text = /^text:\s*(.+)$/m.exec(source)?.[1].trim() ?? "";
   return `[Figure: ${title}${/[.?!:]$/.test(title) ? "" : "."} ${text}]`;
 }
+
+/** A question's text as Ask AI reads it, without its drawings, for the app,
+ *  which cannot show them yet. The words around one say all of it too. */
+export const withoutDrawings = (text: string): string => text.replace(/^\[Figure: .*\]$\n*/gm, "").trim();

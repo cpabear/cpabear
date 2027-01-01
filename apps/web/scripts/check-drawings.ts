@@ -1,8 +1,8 @@
-// Draws every `drawing` fence of the chapters it is given, without building
-// the site, says what is wrong with each, and takes pictures of them all at
+// Draws every `drawing` fence of the chapters and practice sets it is given,
+// without building the site, says what is wrong with each, and takes pictures of them all at
 // three widths, to look at (npm run check-drawings -- docs/reg/index.md).
 //
-//   npm run check-drawings -- <files or folders>   (none: every chapter)
+//   npm run check-drawings -- <files or folders>   (none: every chapter and practice set)
 //     --dark        pictures of the dark page too
 //     --only 2,5    only the second and the fifth drawing of the file
 //     --out <dir>   where the pictures go (.docusaurus/drawings)
@@ -24,8 +24,9 @@ import path from "node:path";
 import postcss from "postcss";
 
 import { isFigureRef } from "../plugins/figure-ids";
+import { QUESTION_DIRS } from "../plugins/question-ids";
 import { bookStyles } from "../plugins/drawings";
-import { drawingOf, PICTURES_URL, VIDEOS } from "../plugins/remark-drawings";
+import { DRAWINGS, drawingOf, PICTURES_URL, VIDEOS } from "../plugins/remark-drawings";
 
 const SITE = path.join(__dirname, "..");
 const args = process.argv.slice(2);
@@ -53,8 +54,8 @@ const wanted = args.filter(isFigureRef);
 const places = args.filter((arg) => !isFigureRef(arg));
 const files = [
   ...new Set([
-    ...(args.length ? places : ["docs"]).flatMap((place) => chapters(path.resolve(SITE, place))),
-    ...(wanted.length ? chapters(path.join(SITE, "docs")) : []).filter((file) => {
+    ...(args.length ? places : QUESTION_DIRS).flatMap((place) => chapters(path.resolve(SITE, place))),
+    ...(wanted.length ? QUESTION_DIRS.flatMap((dir) => chapters(path.join(SITE, dir))) : []).filter((file) => {
       const source = readFileSync(file, "utf8");
       return wanted.some((id) => source.includes(`\nid: ${id}\n`));
     }),
@@ -70,7 +71,7 @@ for (const file of files) {
   const short = path.relative(SITE, file);
   const drawn: Drawn[] = [];
   let n = 0;
-  for (const found of source.matchAll(/^```drawing\n([\s\S]*?)^```/gm)) {
+  for (const found of source.matchAll(DRAWINGS)) {
     n += 1;
     const id = /^id:\s*(\S+)/m.exec(found[1])?.[1] ?? "";
     if (only && !only.includes(n)) continue;
@@ -79,7 +80,10 @@ for (const file of files) {
     count += 1;
     try {
       const { title, wide, middle, phone } = drawingOf(found[1].replace(/\n$/, ""), `drawing-${n}`);
-      const html = `<figure class="cpab-drawing"><figcaption>${title.replace(/`([^`]+)`/g, "<code>$1</code>")}</figcaption><div class="drawn wide">${wide}</div><div class="drawn phone middle">${middle}</div><div class="drawn phone">${phone}</div></figure>`;
+      // One in a question's explanation is a size smaller, as on the page.
+      const before = source.slice(0, found.index);
+      const asked = before.lastIndexOf("<MultipleChoice") > before.lastIndexOf("</MultipleChoice>");
+      const html = `<figure class="cpab-drawing"${asked ? ' data-size="question"' : ""}><figcaption>${title.replace(/`([^`]+)`/g, "<code>$1</code>")}</figcaption><div class="drawn wide">${wide}</div><div class="drawn phone middle">${middle}</div><div class="drawn phone">${phone}</div></figure>`;
       drawn.push({ line, n, id, html });
     } catch (error) {
       wrong += 1;
@@ -87,7 +91,7 @@ for (const file of files) {
     }
   }
   if (drawn.length) {
-    const name = short.replace(/^(docs|src\/pages)\//, "").replace(/^(\.\.\/)+(.*\/)?/, "").replace(/\.mdx?$/, "").replaceAll("/", "-");
+    const name = short.replace(/^(docs|src\/pages)\//, "").replace(/^practice\//, "set-").replace(/^(\.\.\/)+(.*\/)?/, "").replace(/\.mdx?$/, "").replaceAll("/", "-");
     pages.push({ name, drawn });
   }
 }

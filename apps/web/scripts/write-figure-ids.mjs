@@ -11,13 +11,13 @@ import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { FIGURE_ID, findFigures, idLine, isFigureRef, newFigureId } from "../plugins/figure-ids.ts";
-import { sectionOf } from "../plugins/question-ids.ts";
+import { QUESTION_DIRS, sectionOf } from "../plugins/question-ids.ts";
 import sidebars from "../sidebars.ts";
 
 const ROOT = resolve(fileURLToPath(new URL("..", import.meta.url)));
-const DOCS = join(ROOT, "docs");
 
-// The chapters in the book's order, so that a run numbers new figures in it.
+// The chapters in the book's order, so that a run numbers new figures in it,
+// then the practice sets, whose explanations may have drawings too.
 const idsOf = (item) =>
   typeof item === "string" ? [item] : item.items ? item.items.flatMap(idsOf) : item.id ? [item.id] : [];
 const order = new Map(
@@ -26,24 +26,27 @@ const order = new Map(
     .map((id, place) => [id, place]),
 );
 const placeOf = (file) => order.get(file.replace(/\.mdx?$/, "")) ?? Infinity;
-const files = readdirSync(DOCS, { recursive: true })
-  .filter((file) => /\.mdx?$/.test(file))
-  .sort()
-  .sort((a, b) => (placeOf(a) === placeOf(b) ? 0 : placeOf(a) - placeOf(b)));
+const files = QUESTION_DIRS.flatMap((dir) =>
+  readdirSync(join(ROOT, dir), { recursive: true })
+    .filter((file) => /\.mdx?$/.test(file))
+    .sort()
+    .sort((a, b) => (placeOf(a) === placeOf(b) ? 0 : placeOf(a) - placeOf(b)))
+    .map((file) => ({ file, full: join(ROOT, dir, file) })),
+);
 
 const taken = new Set(
   Object.keys(JSON.parse(readFileSync(join(ROOT, "retired-refs.json"), "utf8"))).filter(isFigureRef),
 );
-const sources = files.map((file) => {
-  const lines = readFileSync(join(DOCS, file), "utf8").split("\n");
+const sources = files.map(({ file, full }) => {
+  const lines = readFileSync(full, "utf8").split("\n");
   const figures = findFigures(lines);
   for (const { id } of figures) if (id) taken.add(id);
-  return { file, lines, figures };
+  return { file, full, lines, figures };
 });
 
 let added = 0;
 let malformed = 0;
-for (const { file, lines, figures } of sources) {
+for (const { file, full, lines, figures } of sources) {
   const section = sectionOf(file);
   const missing = [];
   for (const figure of figures) {
@@ -52,14 +55,14 @@ for (const { file, lines, figures } of sources) {
     } else if (figure.id === null || !FIGURE_ID.test(figure.id)) {
       malformed++;
       const why = figure.id === null ? "is outside the six exam sections' folders" : `has "${figure.id}", which is not a figure ID`;
-      console.log(`${relative(ROOT, join(DOCS, file))}:${figure.line + 1}: this figure ${why}.`);
+      console.log(`${relative(ROOT, full)}:${figure.line + 1}: this figure ${why}.`);
     }
   }
   // Written from the end, so a new line does not move the figures still to come.
   for (const { figure, id } of missing.reverse()) {
     lines.splice(figure.line + 1, 0, idLine(figure.kind, id));
   }
-  if (missing.length) writeFileSync(join(DOCS, file), lines.join("\n"));
+  if (missing.length) writeFileSync(full, lines.join("\n"));
   added += missing.length;
 }
 

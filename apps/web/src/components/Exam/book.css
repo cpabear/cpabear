@@ -348,11 +348,11 @@
   margin: 14px 0 0 68px;
 }
 
-.exam.exam--book .exam-prose :is(th, td) {
+.exam.exam--book .exam-prose :is(th, td):where(:not(.cpab-drawing *)) {
   padding-block: 5px;
 }
 
-.exam.exam--book :is(.exam-note, .exam-explanation) .exam-prose :is(th, td) {
+.exam.exam--book :is(.exam-note, .exam-explanation) .exam-prose :is(th, td):where(:not(.cpab-drawing *)) {
   padding-block: 8px;
 }
 
@@ -364,7 +364,7 @@
   font: calc(13.5px * var(--cpab-text-scale)) / 1.55 var(--ifm-font-family-monospace);
 }
 
-.exam.exam--book :is(.exam-prose, .exam-mcq__choice > :not(.exam-note)) code {
+.exam.exam--book :is(.exam-prose, .exam-mcq__choice > :not(.exam-note)) code:where(:not(.cpab-drawing *)) {
   font-family: var(--ifm-font-family-monospace);
 }
 

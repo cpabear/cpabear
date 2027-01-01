@@ -21,7 +21,8 @@
 // marked with data-mcq, and fails the build when a question breaks the rules
 // in "Practice Questions" in AGENTS.md: exactly one correct choice
 // (`[o]`, or GFM's `[x]`), an explanation under every choice, an overall
-// explanation, and no explanation that opens with "Correct" or the like.
+// explanation, no explanation that opens with "Correct" or the like, and no
+// drawing but in the overall explanation, which nobody sees before answering.
 //
 // Doing this at build time, rather than parsing a Markdown string in the
 // browser as Dataslope does, keeps every part in the book's own pipeline
@@ -36,6 +37,7 @@ type Node = {
   ordered?: boolean | null;
   depth?: number;
   name?: string | null;
+  lang?: string | null;
   attributes?: { type: string; name?: string; value?: unknown }[];
   data?: Record<string, unknown>;
 };
@@ -83,6 +85,10 @@ function stripMarker(item: Node): void {
   if (text.value === "") paragraph.children = paragraph.children?.slice(1);
   if (paragraph.children?.length === 0) item.children = item.children?.slice(1);
 }
+
+/** Whether a drawing is in a node (remark-drawings.ts draws it first). */
+const hasDrawing = (node: Node): boolean =>
+  node.name === "Drawing" || (node.type === "code" && node.lang === "drawing") || Boolean(node.children?.some(hasDrawing));
 
 function part(
   kind: string,
@@ -150,6 +156,14 @@ function transform(element: Node, file: VFileLike): void {
     file.fail(
       `<MultipleChoice> needs an overall explanation after the choices. ${SYNTAX}`,
       element,
+    );
+  }
+
+  const early = [...stem, list].find(hasDrawing);
+  if (early) {
+    file.fail(
+      "A question's drawing goes in its overall explanation, after the choices.",
+      early,
     );
   }
 

@@ -181,8 +181,17 @@ for (const file of files(args.length ? args : defaults)) {
     if (lines[start + 1] !== "" || lines[end - 1] !== "")
       report(file, at, "leave a blank line after <MultipleChoice> and before </MultipleChoice>");
 
+    // A drawing in the explanation has "-" lines and dollar signs of its own.
+    let drawing = false;
+    const drawn = block.map((line) => {
+      const was = drawing;
+      if (/^```/.test(line)) drawing = !drawing && line === "```drawing";
+      return was || drawing;
+    });
+
     const choices = [];
     block.forEach((line, k) => {
+      if (drawn[k]) return;
       const m = line.match(/^- (\[o\] )?(.*)$/);
       if (m) choices.push({ correct: !!m[1], text: m[2], line: start + k + 1 });
     });
@@ -205,14 +214,16 @@ for (const file of files(args.length ? args : defaults)) {
         report(file, choices[key].line, "the answer is the longest choice");
     }
 
+    // In a drawing, 2000 may be an amount, which its bars are drawn from.
+    const words = (line, k) => (drawn[k] ? line.replace(/(\| ?|^- (?:\([a-z]+\) )?(?:[a-z]+ )?|=)-?\d+\b/g, "$1") : line);
     block.forEach((line, k) => {
       const n = start + k + 1;
       if (BANNED.test(line)) report(file, n, `banned character: ${JSON.stringify(line.match(BANNED)[0])}`);
-      if (/(^|[^\\])\$/.test(line) && !/\$\$|\$[^$\s][^$]*[^$\s\\]\$/.test(line))
+      if (!drawn[k] && /(^|[^\\])\$/.test(line) && !/\$\$|\$[^$\s][^$]*[^$\s\\]\$/.test(line))
         report(file, n, "unescaped $ (write \\$ for dollars)");
-      if (!["reg", "tcp"].includes(exam) && /(?<![\d.,])\b(19|20)\d\d\b(?![.,]\d)/.test(line.replace(/\b(?:(?:Act|Code|Standard|Rule) of|COBIT|ISO\/IEC [0-9]+:) ?(19|20)\d\d\b/g, "")))
+      if (!["reg", "tcp"].includes(exam) && /(?<![\d.,])\b(19|20)\d\d\b(?![.,]\d)/.test(words(line, k).replace(/\b(?:(?:Act|Code|Standard|Rule) of|COBIT|ISO\/IEC [0-9]+:) ?(19|20)\d\d\b/g, "")))
         report(file, n, "calendar year: use Year 1, Year 2 outside REG and TCP");
-      if (/^\s*(Dr|Cr)\. /.test(line) && !/\[[^\][]+\]\s+[$0-9.,]+\s*$/.test(line))
+      if (!drawn[k] && /^\s*(Dr|Cr)\. /.test(line) && !/\[[^\][]+\]\s+[$0-9.,]+\s*$/.test(line))
         report(file, n, "journal line without a type code");
       if (/\bchoice [A-D]\b/.test(line)) report(file, n, 'refers to "choice A-D"; the card shows no letters');
       const leans = line.replace(/\[[^\]]*\]\([^)]*\)/g, "").match(LEANS_ON_BOOK);
@@ -222,6 +233,7 @@ for (const file of files(args.length ? args : defaults)) {
     // explanations, which may cite by number.
     const firstChoice = choices.length ? choices[0].line : end + 1;
     for (let n = start + 2; n <= end; n++) {
+      if (drawn[n - 1 - start]) continue;
       const line = lines[n - 1];
       const isStem = n < firstChoice;
       if (!isStem && !/^- /.test(line)) continue;

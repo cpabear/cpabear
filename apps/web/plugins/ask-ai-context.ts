@@ -2,7 +2,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import path from "node:path";
 import { diagramId } from "./figure-ids";
 import type { FoundQuestion } from "./question-ids";
-import { drawingText } from "./remark-drawings";
+import { DRAWINGS, drawingText } from "./remark-drawings";
 import type {
   AskAiChoice,
   AskAiPage,
@@ -176,9 +176,11 @@ export function parseMultipleChoice(lines: string[]): {
   choices: AskAiChoice[];
   explanation: string;
 } {
-  const body = lines.filter(
-    (line) => !MCQ_OPEN.test(line) && !MCQ_CLOSE.test(line),
-  );
+  const body = lines
+    .filter((line) => !MCQ_OPEN.test(line) && !MCQ_CLOSE.test(line))
+    .join("\n")
+    .replace(DRAWINGS, (_, source: string) => drawingText(source))
+    .split("\n");
   const stem: string[] = [];
   const explanation: string[] = [];
   const choices: { text: string[]; note: string[]; correct: boolean }[] = [];

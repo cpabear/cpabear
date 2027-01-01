@@ -37,6 +37,18 @@ What amount should Panda report as inventory in its December 31, Year 2, balance
 
 Fixed production overhead is allocated on the basis of normal capacity, but when production is abnormally high, the rate per unit is lowered so that inventory is not carried above actual cost. Panda produced 25,000 units, so the fixed overhead rate is \$500,000 ÷ 25,000 = \$20 a unit, not \$25. Variable production costs are (\$450,000 + \$350,000 + \$200,000) ÷ 25,000 = \$40 a unit, so each unit costs \$60. The 4,000 units on hand (25,000 produced less 21,000 sold) are reported at 4,000 × \$60 = \$240,000. The selling and administrative expenses are expensed as incurred.
 
+```drawing
+id: FIG-FAR-00387
+# In a record year, fixed cost spreads thinner
+text: Bars to compare. At the normal 20,000 units: $40 (variable) and $25 (fixed). At the actual 25,000 units: $40 (variable) and $20 (fixed).
+stack max=65 At the normal 20,000 units
+- gray 40 $40 ;; Variable
+- dark 25 $25 ;; Fixed
+stack max=65 At the actual 25,000 units
+- gray 40 $40 ;; Variable
+- green 20 __$20__ ;; Fixed
+```
+
 </MultipleChoice>
 
 ## Purchase Discounts: Gross and Net Methods {/* #purchase-discounts-gross-and-net-methods */}
@@ -74,6 +86,17 @@ Dr. Purchase discounts lost[x] 500
 
 The freight is part of the cost of the goods and has no bearing on the discounts.
 
+```drawing
+id: FIG-FAR-00388
+# Only the late payments lose a discount
+text: A table. $20,000, paid in time, Discount: $400; Lost?: No. $30,000, paid late, Discount: 300; Lost?: Yes. $25,000, paid late, Discount: 500; Lost?: Yes. Purchase discounts lost, Lost?: $800.
+table Invoice | Discount | Lost?
+- $20,000, paid in time | $400 | No
+- $30,000, paid late | 300 | Yes
+- $25,000, paid late | 500 | Yes
+- (total) Purchase discounts lost | | $800
+```
+
 </MultipleChoice>
 
 ## Ownership of Goods {/* #ownership-of-goods */}
@@ -94,6 +117,23 @@ At December 31, Year 2, Bear Co.'s records showed inventory of \$410,000, from a
   > This treats both shipments as Bear's (\$410,000 + \$22,000 + \$16,000 and \$150,000 + \$22,000). Goods shipped FOB destination belong to the seller until the buyer receives them.
 
 Title to goods in transit passes under the shipping terms. Polar shipped FOB shipping point, so the goods became Bear's on December 28: Bear adds them to its inventory and records the liability, for inventory of \$410,000 + \$22,000 = \$432,000. Grizzly shipped FOB destination, so its goods were still Grizzly's on December 31. They rightly stay out of inventory, and the payable Bear recorded before it owned them is reversed. Accounts payable is \$150,000 + \$22,000 - \$16,000 = \$156,000.
+
+```drawing
+id: FIG-FAR-00389
+# Who owned the goods on December 31?
+text: A table. Terms, Polar's goods: FOB shipping point; Grizzly's goods: FOB destination. Owner on December 31, Polar's goods: Bear; Grizzly's goods: Grizzly. Inventory, Polar's goods: Add $22,000; Grizzly's goods: No change. Accounts payable, Polar's goods: Add $22,000; Grizzly's goods: Take off $16,000.
+table In transit | Polar's goods | Grizzly's goods
+- Terms | FOB shipping point | FOB destination
+- Owner on December 31 | Bear | Grizzly
+- Inventory | Add $22,000 | No change
+- (total) Accounts payable | Add $22,000 | Take off $16,000
+[phone]
+table In transit | Polar's | Grizzly's
+- FOB | Shipping point | Destination
+- Owner | Bear | Grizzly
+- Inventory | +$22,000 | No change
+- (total) Payables | +$22,000 | -$16,000
+```
 
 </MultipleChoice>
 
@@ -122,6 +162,25 @@ The count left out goods costing \$50,000 that Panda transferred to Polar Co., a
   > This keeps the \$30,000 of goods billed and held for the first customer (\$400,000 + \$50,000). Those goods meet all four criteria, so the customer controls them, and they leave Panda's inventory.
 
 A bill-and-hold customer obtains control only when the reason for the arrangement is substantive, the goods are identified separately as the customer's, they are ready for physical transfer, and the seller cannot use them or direct them to another customer. Group 1 meets all four, so it comes out of Panda's inventory. Group 2 fails the last criterion, so it stays. The goods at Polar stay in Panda's inventory too: Panda must buy them back, and because the \$63,000 repurchase price is at least the \$60,000 it received, the transfer is a financing, recorded as a \$60,000 liability with interest accruing to the repurchase date. Inventory is \$400,000 - \$30,000 + \$50,000 = \$420,000.
+
+```drawing
+id: FIG-FAR-00390
+# Group 1 leaves, and the goods at Polar stay
+text: A running total: Counted, $400,000; group 1: the customer's, minus $30,000; at Polar: a loan, plus $50,000; Panda's inventory, $420,000. Group 2 is in the count, and it stays.
+bridge h=360 min=300000 $
+- (start) Counted | 400000
+- Group 1: // the customer's | -30000
+- At Polar: // a loan | +50000
+- (total) Panda's // inventory | 420000
+small The columns start at $300,000. Group 2 is in the count, and it stays.
+[phone]
+table | Amount
+- Counted | $400,000
+- Group 1: the customer's | (30,000)
+- At Polar: a loan | 50,000
+- (total) Panda's inventory | $420,000
+small Group 2 is in the count, and it stays.
+```
 
 </MultipleChoice>
 
@@ -154,6 +213,17 @@ Polar sold the units for \$15 each. What amount should Polar report as inventory
 
 Under FIFO, the oldest units go out first, so the units left are the most recent purchases, and FIFO gives the same answer under a perpetual or a periodic system. Units on hand are 300 - 200 + 400 - 350 + 250 = 400. Tracing the sales confirms it: the March 5 sale takes 200 of the beginning units, and the March 20 sale takes the last 100 beginning units and 250 of the March 12 units, leaving 150 at \$9. With the March 28 purchase, inventory is 150 × \$9 + 250 × \$10 = \$3,850. The \$15 selling price affects revenue, not the cost of inventory.
 
+```drawing
+id: FIG-FAR-00391
+# The oldest units go out first
+text: A bar. The 950 units of March, oldest first: 300 at $8 (sold), 250 at $9 (sold), 150 at $9 ($1,350) and 250 at $10 ($2,500).
+stack max=950 The 950 units of March, oldest first
+- gray 300 300 at $8 ;; Sold
+- gray 250 250 at $9 ;; Sold
+- green 150 150 at $9 ;; $1,350
+- green 250 250 at $10 ;; $2,500
+```
+
 </MultipleChoice>
 
 ## Comparing the Methods {/* #comparing-the-methods */}
@@ -174,6 +244,17 @@ Polar Co. began operations on January 1, Year 2, selling a single product. The p
   > FIFO leaves the newest costs, the lowest when prices are falling, in ending inventory and sends the oldest, highest costs to cost of goods sold, which lowers net income.
 
 FIFO leaves the newest costs in ending inventory, and LIFO leaves the oldest. When prices are rising, that gives FIFO the highest ending inventory and net income. When prices are falling, as Polar's are, the newest costs are the lowest, so FIFO gives the lower ending inventory. Polar had no beginning inventory, so its goods available for sale, its Year 2 purchases, are the same under either method, and a lower ending inventory means a higher cost of goods sold and a lower net income.
+
+```drawing
+id: FIG-FAR-00392
+# What is left on the shelf when prices fall
+text: A table. Left in inventory, FIFO: The newest, cheapest; LIFO: The oldest, dearest. Ending inventory, FIFO: Lower; LIFO: Higher. Cost of goods sold, FIFO: Higher; LIFO: Lower. Net income, FIFO: Lower; LIFO: Higher.
+table When prices fall | FIFO | LIFO
+- Left in inventory | The newest, cheapest | The oldest, dearest
+- Ending inventory | __Lower__ | Higher
+- Cost of goods sold | Higher | Lower
+- (total) Net income | __Lower__ | Higher
+```
 
 </MultipleChoice>
 
@@ -203,6 +284,23 @@ What amount should Bear report as inventory in its December 31, Year 2, balance 
 
 Convert each year-end inventory to base-year prices: \$176,000 ÷ 1.10 = \$160,000 at December 31, Year 1, a \$10,000 layer, and \$216,000 ÷ 1.20 = \$180,000 at December 31, Year 2, a \$20,000 layer. Then price each layer at the index for the year it was added: \$150,000 × 1.00 + \$10,000 × 1.10 + \$20,000 × 1.20 = \$150,000 + \$11,000 + \$24,000 = \$185,000.
 
+```drawing
+id: FIG-FAR-00393
+# Each layer keeps the price of its own year
+text: A table. Base, Base-year prices: $150,000; Index: 1.00; Inventory: $150,000. Year 1, Base-year prices: 10,000; Index: 1.10; Inventory: 11,000. Year 2, Base-year prices: 20,000; Index: 1.20; Inventory: 24,000. Total, Base-year prices: $180,000; Inventory: $185,000.
+table Layer | Base-year prices | Index | Inventory
+- Base | $150,000 | 1.00 | $150,000
+- Year 1 | 10,000 | 1.10 | 11,000
+- Year 2 | 20,000 | 1.20 | 24,000
+- (total) Total | $180,000 | | $185,000
+[phone]
+table Layer | Base | Index | Now
+- Base | $150,000 | 1.00 | $150,000
+- Year 1 | 10,000 | 1.10 | 11,000
+- Year 2 | 20,000 | 1.20 | 24,000
+- (total) | $180,000 | | $185,000
+```
+
 </MultipleChoice>
 
 ## Lower of Cost and Net Realizable Value {/* #lower-of-cost-and-net-realizable-value */}
@@ -231,6 +329,27 @@ Dr. Loss on inventory write-down[lo] 2,600
 ```
 
 The \$69,400 becomes the furniture's new cost basis. The normal profit margin matters only under lower of cost or market.
+
+```drawing
+id: FIG-FAR-00394
+# What the furniture will really bring in
+text: A running total: Selling price, $90,000; to finish, minus $15,000; freight, minus $2,000; commissions, minus $3,600; NRV, $69,400. Cost is $72,000, so the write-down is $2,600.
+bridge h=360 $
+- (start) Selling // price | 90000
+- To finish | -15000
+- Freight | -2000
+- Commissions | -3600
+- (total) NRV | 69400
+small Cost is $72,000, so the write-down is $2,600.
+[phone]
+table | Amount
+- Selling price | $90,000
+- To finish | (15,000)
+- Freight | (2,000)
+- Commissions | (3,600)
+- (total) NRV | $69,400
+small Cost is $72,000, so the write-down is $2,600.
+```
 
 </MultipleChoice>
 
@@ -263,6 +382,17 @@ What amount should Kodiak report for the heaters in its December 31, Year 2, bal
 
 Inventory measured using LIFO is carried at the lower of cost or market, where market is replacement cost limited by a ceiling (NRV) and a floor (NRV less a normal profit margin). The ceiling is \$30 - \$4 = \$26, and the floor is \$26 - \$6 = \$20. Replacement cost of \$21 lies between them, so market is \$21, the middle value of the three. Market is below the \$28 cost, so the heaters are reported at 2,000 × \$21 = \$42,000, a write-down of \$14,000.
 
+```drawing
+id: FIG-FAR-00395
+# Replacement cost lies between the floor and the ceiling
+text: A timeline. $20: Floor. $21: Replacement cost. $26: Ceiling. $28: Cost.
+timeline 18..30 pad=40 | phone: timeline 18..30 pad=40
+- 20 $20 ;; Floor
+- 21 ^ __$21__ ;; Replacement cost
+- 26 $26 ;; Ceiling
+- 28 ^ $28 ;; Cost
+```
+
 </MultipleChoice>
 
 ## Commitments Protected by Sales Contracts {/* #commitments-protected-by-sales-contracts */}
@@ -288,6 +418,15 @@ A decline in market price below the price of a noncancelable purchase commitment
 Dec 31, Year 2
 Dr. Estimated loss on purchase commitment[lo] 24,000
     Cr. Estimated liability on purchase commitment[l] 24,000
+```
+
+```drawing
+id: FIG-FAR-00396
+# The sales contract protects only its own motors
+text: A bar. 10,000 motors, each $6 over the market price: 6,000 (covered by a sale: no loss) and 4,000 (not covered: $24,000 loss).
+stack max=10000 10,000 motors, each $6 over the market price
+- gray 6000 6,000 ;; Covered by a sale: no loss
+- green 4000 4,000 ;; Not covered: $24,000 loss
 ```
 
 </MultipleChoice>
@@ -322,6 +461,21 @@ Grizzly's gross profit has averaged 30% of net sales. What amount should Grizzly
 
 Goods available for sale are \$120,000 + \$390,000 + \$12,000 = \$522,000. Net sales are \$560,000 - \$20,000 = \$540,000, and with a gross profit of 30% of sales, estimated cost of goods sold is \$540,000 × 70% = \$378,000. Estimated ending inventory is \$522,000 - \$378,000 = \$144,000. The gross profit method is acceptable for interim reports like this one, though not for annual financial statements. The selling expenses play no part in the estimate.
 
+```drawing
+id: FIG-FAR-00397
+# The estimate, from goods available down
+text: A running total: Goods available, $522,000; cost of sales: 70% of net sales, minus $378,000; Inventory, $144,000.
+bridge h=360 $
+- (start) Goods // available | 522000
+- Cost of sales: // 70% of net sales | -378000
+- (total) Inventory | 144000
+[phone]
+table | Amount
+- Goods available | $522,000
+- Cost of sales: 70% of net sales | (378,000)
+- (total) Inventory | $144,000
+```
+
 </MultipleChoice>
 
 ## Retail Inventory Method {/* #retail-inventory-method */}
@@ -353,6 +507,18 @@ What amount should Polar report as inventory at cost in its December 31, Year 2,
 
 Goods available are \$45,000 + \$189,000 = \$234,000 at cost and \$75,000 + \$290,000 + \$15,000 - \$20,000 = \$360,000 at retail. The average cost version includes both net markups and net markdowns in the ratio's denominator, so the ratio is \$234,000 ÷ \$360,000 = 65%. Ending inventory at retail is \$360,000 - \$280,000 = \$80,000, and at cost it is \$80,000 × 65% = \$52,000. The conventional method, which approximates lower of cost or market, leaves markdowns out of the denominator, giving a lower ratio (61.58%) and a lower inventory, \$49,263.
 
+```drawing
+id: FIG-FAR-00398
+# Average cost leaves markdowns in the ratio
+text: A table. Cost, Average cost: $234,000; Conventional: $234,000. Retail for the ratio, Average cost: 360,000; Conventional: 380,000. Ratio, Average cost: 65%; Conventional: 61.58%. On hand at retail, Average cost: 80,000; Conventional: 80,000. Inventory, Average cost: $52,000; Conventional: $49,263.
+table | Average cost | Conventional
+- Cost | $234,000 | $234,000
+- Retail for the ratio | 360,000 | 380,000
+- Ratio | 65% | 61.58%
+- On hand at retail | 80,000 | 80,000
+- (total) Inventory | __$52,000__ | $49,263
+```
+
 </MultipleChoice>
 
 ## Rollforwards and Count Reconciliations {/* #rollforwards-and-count-reconciliations */}
@@ -382,5 +548,24 @@ What is Bear's correct cost of goods sold for Year 2?
   > This adds the \$8,000 of consigned goods to beginning inventory instead of removing it (\$98,000 + \$490,000 - \$110,000). The goods were already in the count, which overstated it.
 
 Every inventory balance satisfies the identity beginning inventory + net purchases - cost of goods sold = ending inventory, so cost of goods sold is beginning inventory plus net purchases less ending inventory. The Year 1 count included goods Bear held as consignee, which belong to the consignor, so the correct beginning inventory for Year 2 is \$90,000 - \$8,000 = \$82,000. Net purchases are \$500,000 - \$10,000 = \$490,000. Cost of goods sold is \$82,000 + \$490,000 - \$110,000 = \$462,000. Left uncorrected, the overstated beginning inventory would have overstated Year 2 cost of goods sold by \$8,000, reversing the overstatement of Year 1 income.
+
+```drawing
+id: FIG-FAR-00399
+# Goods held for Grizzly were never Bear's
+text: A running total: Counted in Year 1, $90,000; Grizzly's goods, minus $8,000; net purchases, plus $490,000; ending inventory, minus $110,000; Cost of goods sold, $462,000.
+bridge h=360 $
+- (start) Counted // in Year 1 | 90000
+- Grizzly's // goods | -8000
+- Net // purchases | +490000
+- Ending // inventory | -110000
+- (total) Cost of // goods sold | 462000
+[phone]
+table | Amount
+- Counted in Year 1 | $90,000
+- Grizzly's goods | (8,000)
+- Net purchases | 490,000
+- Ending inventory | (110,000)
+- (total) Cost of goods sold | $462,000
+```
 
 </MultipleChoice>

@@ -688,14 +688,16 @@
   list-style: decimal;
 }
 
-.exam-prose table {
+/* A drawing (src/components/Drawing) has tables and code of its own, with a look
+   of their own, so the rules for a question's leave those out. */
+.exam-prose table:where(:not(.cpab-drawing *)) {
   margin-left: 24px;
   border-collapse: collapse;
 }
 
 /* A column's alignment comes from the Markdown, inline. */
-.exam-prose th,
-.exam-prose td {
+.exam-prose th:where(:not(.cpab-drawing *)),
+.exam-prose td:where(:not(.cpab-drawing *)) {
   padding: 3px 0;
   border-bottom: 1px solid #ccc;
   text-align: left;
@@ -703,12 +705,12 @@
   font-variant-numeric: tabular-nums;
 }
 
-.exam-prose th {
+.exam-prose th:where(:not(.cpab-drawing *)) {
   font-weight: 700;
   vertical-align: bottom;
 }
 
-.exam-prose :is(th, td) + :is(th, td) {
+.exam-prose :is(th, td) + :is(th, td):where(:not(.cpab-drawing *)) {
   padding-left: 40px;
 }
 
@@ -719,8 +721,8 @@
 
 /* Queries are plain type, without the book's syntax colors. */
 .exam-prose pre,
-.exam-prose code,
-.exam-mcq__choice > :not(.exam-note) code,
+.exam-prose code:where(:not(.cpab-drawing *)),
+.exam-mcq__choice > :not(.exam-note) code:where(:not(.cpab-drawing *)),
 .exam-prose pre span {
   background: none !important;
   box-shadow: none;
@@ -739,8 +741,8 @@
   padding: 0 0 0 24px;
 }
 
-.exam-prose pre code,
-:is(.exam-prose, .exam-mcq__choice > :not(.exam-note)) :not(pre) > code {
+.exam-prose pre code:where(:not(.cpab-drawing *)),
+:is(.exam-prose, .exam-mcq__choice > :not(.exam-note)) :not(pre) > code:where(:not(.cpab-drawing *)) {
   padding: 0;
 }
 
@@ -1024,7 +1026,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   text-decoration-color: currentColor;
 }
 
-:is(.exam-note, .exam-explanation) :not(pre) > code {
+:is(.exam-note, .exam-explanation) :not(pre) > code:where(:not(.cpab-drawing *)) {
   padding: 1px 5px;
   border-radius: 4px;
   background: var(--note-code-fill) !important;
@@ -1040,7 +1042,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
 /* The chapters' tables: rules in the text color between rows and columns, and
    more room around them, and around a journal entry or a line of code taken
    apart, than between paragraphs. */
-:is(.exam-note, .exam-explanation) .exam-prose table {
+:is(.exam-note, .exam-explanation) .exam-prose table:where(:not(.cpab-drawing *)) {
   margin-left: 24px;
   color: #111827;
 }
@@ -1050,13 +1052,13 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   margin-top: 23px;
 }
 
-:is(.exam-note, .exam-explanation) .exam-prose :is(th, td) {
+:is(.exam-note, .exam-explanation) .exam-prose :is(th, td):where(:not(.cpab-drawing *)) {
   padding: 8px 12px;
   border: 1px solid currentColor;
   border-inline-width: 0;
 }
 
-:is(.exam-note, .exam-explanation) .exam-prose :is(th, td) + :is(th, td) {
+:is(.exam-note, .exam-explanation) .exam-prose :is(th, td) + :is(th, td):where(:not(.cpab-drawing *)) {
   padding-left: 12px;
   border-left-width: 1px;
 }
@@ -2084,26 +2086,26 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   }
 
   /* What is wider than the screen scrolls by itself. */
-  .exam-prose table {
+  .exam-prose table:where(:not(.cpab-drawing *)) {
     display: block;
     max-width: 100%;
     margin-left: 0;
     overflow-x: auto;
   }
 
-  .exam-prose :is(th, td) + :is(th, td) {
+  .exam-prose :is(th, td) + :is(th, td):where(:not(.cpab-drawing *)) {
     padding-left: 18px;
   }
 
-  :is(.exam-note, .exam-explanation) .exam-prose table {
+  :is(.exam-note, .exam-explanation) .exam-prose table:where(:not(.cpab-drawing *)) {
     margin-left: 0;
   }
 
-  :is(.exam-note, .exam-explanation) .exam-prose :is(th, td):first-child {
+  :is(.exam-note, .exam-explanation) .exam-prose :is(th, td):where(:not(.cpab-drawing *)):first-child {
     padding-left: 0;
   }
 
-  :is(.exam-note, .exam-explanation) .exam-prose :is(th, td):last-child {
+  :is(.exam-note, .exam-explanation) .exam-prose :is(th, td):where(:not(.cpab-drawing *)):last-child {
     padding-right: 0;
   }
 

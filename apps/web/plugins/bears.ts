@@ -69,24 +69,30 @@ const docIds = (items: SidebarItem[]): string[] =>
 
 // ------------------------------------------------------------- the chapters
 
-/** A heading with its ID, a drawing, or a picture beside the text. */
+/** A heading with its ID, a drawing, a picture beside the text, or where a
+ *  question opens or closes. */
 const PARTS =
-  /^#{2,6}\s+(.*?)\s*\{\/\*\s*#([a-z0-9-]+)\s*\*\/\}\s*$|^```drawing\n([\s\S]*?)^```|^<Picture name="([^"]*)" \/>$/gm;
+  /^#{2,6}\s+(.*?)\s*\{\/\*\s*#([a-z0-9-]+)\s*\*\/\}\s*$|^```drawing\n([\s\S]*?)^```|^<Picture name="([^"]*)" \/>$|^<MultipleChoice id="([^"]*)">$|^<\/MultipleChoice>$/gm;
 
-/** The pictures of a chapter, from the repository's root, each with the
- *  heading it is under and the anchor nearest to it: its drawing's or the
- *  heading's. */
+/** The pictures of a chapter or a practice set, from the repository's root, each
+ *  with the heading it is under and the anchor nearest to it: its question's, its
+ *  drawing's, or the heading's. */
 function inChapter(source: string): { file: string; heading: string | null; anchor: string | null }[] {
   let heading: string | null = null;
   let under: string | null = null;
-  return [...source.matchAll(PARTS)].flatMap(([, title, id, fence, name]) => {
+  let question: string | null = null;
+  return [...source.matchAll(PARTS)].flatMap(([, title, id, fence, name, asked]) => {
     if (id) {
       heading = plainText(title);
       under = id;
       return [];
     }
+    if (!fence && !name) {
+      question = asked ?? null;
+      return [];
+    }
     const places = fence ? [...new Set(picturesOf(fence))] : [placeOf(name)];
-    const anchor = (fence && /^id:\s*(\S+)/m.exec(fence)?.[1]) || under;
+    const anchor = question ?? ((fence && /^id:\s*(\S+)/m.exec(fence)?.[1]) || under);
     return places.map((place) => ({ file: `videos/${place}`, heading, anchor }));
   });
 }
@@ -242,12 +248,14 @@ export default function bears(context: LoadContext): Plugin {
         byFile.set(file, bear);
       }
 
-      const docs = allContent["docusaurus-plugin-content-docs"]?.default as DocsContent | undefined;
-      const version = docs?.loadedVersions[0];
-      const byId = new Map(version?.docs.map((doc) => [doc.id, doc]));
-      for (const [sidebar, items] of Object.entries(version?.sidebars ?? {})) {
-        for (const id of docIds(items)) {
-          const doc = byId.get(id);
+      const plugins = allContent["docusaurus-plugin-content-docs"];
+      // The chapters, then the practice sets, which have the chapters' paths.
+      const [book, sets] = ["default", "practice"].map(
+        (id) => (plugins?.[id] as DocsContent | undefined)?.loadedVersions[0],
+      );
+      const docs = [book, sets].map((version) => new Map(version?.docs.map((doc) => [doc.id, doc])));
+      for (const [sidebar, items] of Object.entries(book?.sidebars ?? {})) {
+        for (const doc of docIds(items).flatMap((id) => docs.map((byId) => byId.get(id)))) {
           if (!doc) continue;
           const source = readFileSync(path.join(siteDir, doc.source.replace(/^@site\//, "")), "utf8");
           const used = inChapter(source).filter(({ file }) => byFile.has(file));

@@ -4,6 +4,7 @@ import type { LoadContext, Plugin } from "@docusaurus/types";
 import { QUERIES, type HomeQuery } from "../src/components/Home/queries";
 import { linesOf } from "../src/components/SqlBlock/language";
 import { findQuestions, sectionOf } from "./question-ids";
+import { DRAWINGS } from "./remark-drawings";
 
 // What the home page shows of the book, read from the chapters at build time
 // so it never drifts from them: a few real practice questions for the hero's
@@ -102,9 +103,10 @@ type DocsContent = { loadedVersions: { docs: Doc[] }[] };
 const MCQ_ITEM = /^- (\[o\] )?(.*)$/;
 
 /** Splits a <MultipleChoice> block's lines into its stem, choices, and
- *  explanation, as plugins/remark-multiple-choice.ts does at build time. */
+ *  explanation, as plugins/remark-multiple-choice.ts does at build time. The
+ *  home page's card has no room for a drawing. */
 function readMultipleChoice(lines: string[]): Omit<HomeMultipleChoice, "id" | "url" | "chapter"> {
-  const body = lines.slice(1, -1);
+  const body = lines.slice(1, -1).join("\n").replace(DRAWINGS, "").split("\n");
   const first = body.findIndex((line) => MCQ_ITEM.test(line));
   const stem = body.slice(0, first).join("\n").trim();
   const choices: HomeChoice[] = [];

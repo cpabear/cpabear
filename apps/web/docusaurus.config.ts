@@ -51,6 +51,7 @@ const practiceSets: PluginConfig = [
     showLastUpdateTime: hasFullGitHistory(),
     remarkPlugins: [
       remarkMath,
+      remarkDrawings,
       [remarkMultipleChoice, { label: "Question" }],
       remarkQuestionIds,
       remarkPracticeSet,

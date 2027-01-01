@@ -43,8 +43,9 @@
 }
 
 /* The colors that a drawing names in itself, each written there with its
-   value for a light page (see still.ts in packages/core/src/drawing) */
-[data-theme="dark"] .cpab-drawing {
+   value for a light page (see still.ts in packages/core/src/drawing). The exam
+   view stays light in dark mode. */
+[data-theme="dark"] .cpab-drawing:not(.exam-screen *) {
   --quiet: #a3a8af;
   --line: #3a3d41;
   --track: #2c2f33;
@@ -155,6 +156,23 @@
   .cpab-drawing .drawn {
     --label: 36;
   }
+}
+
+/* In a question's explanation, whose text is a size smaller than a chapter's,
+   so is a drawing: labels of 13px beside text of 14.4px, and 14px on a phone.
+   Its own font size sets the widths where it changes its layout. */
+.cpab-drawing[data-size="question"] {
+  margin: 1.5em 0;
+  font-size: calc(var(--cpab-text-base) * var(--cpab-text-scale) * 0.875);
+}
+
+.cpab-drawing[data-size="question"] :is(.drawn, figcaption) {
+  --largest: 0.0213;
+}
+
+.cpab-drawing[data-size="question"] figcaption {
+  margin-bottom: 1em;
+  font-size: 0.9143em; /* 14.4px, as the explanation's text */
 }
 
 .cpab-drawing-text {
@@ -400,7 +418,7 @@
 }
 
 /* A paper's shadow does not show on a dark page, so it has an edge there. */
-[data-theme="dark"] .cpab-drawing .drawn .doc {
+[data-theme="dark"] .cpab-drawing:not(.exam-screen *) .drawn .doc {
   background: #242526;
   box-shadow: 0 0 0 1px var(--line);
 }
