@@ -24,6 +24,8 @@ interface ExhibitWindowProps {
   /** The task's place, which depends on the look. */
   pane: Pane;
   zIndex: number;
+  /** Leaves the keyboard where it is as the window opens. */
+  quiet?: boolean;
   onChange: (rect: Rect) => void;
   onActivate: () => void;
   onClose: () => void;
@@ -39,7 +41,7 @@ export function ExhibitWindow(props: ExhibitWindowProps) {
   const windowRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    windowRef.current?.focus({ preventScroll: true });
+    if (!props.quiet) windowRef.current?.focus({ preventScroll: true });
   }, []);
 
   // Both drags start from the window as it stands, measured rather than read

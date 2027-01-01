@@ -1,12 +1,14 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
+import { QUERIES, type HomeQuery } from "../src/components/Home/queries";
+import { linesOf } from "../src/components/SqlBlock/language";
 import { findQuestions, sectionOf } from "./question-ids";
 
 // What the home page shows of the book, read from the chapters at build time
 // so it never drifts from them: a few real practice questions for the hero's
 // tabs, how many questions, chapters, and journal entries the book has, and
-// the chapters' titles. The home page reads it with usePluginData("home-content").
+// the chapters' titles. With them go the SQL queries to try, colored. The home page reads it with usePluginData("home-content").
 
 /** The questions the hero shows. Multiple choice: five per exam section,
  *  easiest first, picked to be approachable for a visitor who has not
@@ -67,6 +69,8 @@ export type HomeContent = {
   problems: Record<string, HomeProblem>;
   /** Every chapter's title, exam section, and URL. */
   chapters: { section: string; title: string; url: string }[];
+  /** The SQL to try, with its lines colored, as plugins/remark-sql.ts does for a chapter. */
+  queries: (HomeQuery & { html: string })[];
 };
 
 /** How many simulations each folder of simulations/ holds. */
@@ -196,6 +200,7 @@ export default function homeContent(context: LoadContext): Plugin {
         multipleChoice: {},
         problems: {},
         chapters: [],
+        queries: QUERIES.map((query) => ({ ...query, html: linesOf(query.code).join("\n") })),
       };
 
       for (const doc of docs) {

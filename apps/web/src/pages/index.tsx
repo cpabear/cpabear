@@ -13,6 +13,7 @@ import HeroInteractive from "@site/src/components/Home/HeroInteractive";
 import SectionsBeam from "@site/src/components/Home/SectionsBeam";
 import StatsBento from "@site/src/components/Home/StatsBento";
 import SimulationPreview from "@site/src/components/Home/SimulationPreview";
+import SqlPreview from "@site/src/components/Home/SqlPreview";
 import Pricing from "@site/src/components/Home/Pricing";
 import Faq from "@site/src/components/Home/Faq";
 import {
@@ -26,8 +27,8 @@ import styles from "@site/src/components/Home/styles.module.css";
 
 // The home page, after Dataslope's: two scrolling rows and a question to try
 // from the book, the six exam sections joined to the logo, CPA Bear at a
-// glance, a preview of a task-based simulation, pricing, and questions
-// readers ask. The parts are in src/components/Home, and the Magic UI
+// glance, a task-based simulation and a few SQL queries to try, pricing, and
+// questions readers ask. The parts are in src/components/Home, and the Magic UI
 // components they use in src/components/magicui.
 
 /** Words underlined in the link color as they come into view, kept on one
@@ -137,6 +138,9 @@ export default function Home(): React.JSX.Element {
           <AnimationPauseGate>
             <SimulationPreview />
           </AnimationPauseGate>
+        </section>
+        <section className={styles.section}>
+          <SqlPreview />
         </section>
         <section className={styles.section}>
           <BlurFade inView>

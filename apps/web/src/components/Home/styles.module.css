@@ -1340,14 +1340,14 @@
   margin-inline: auto;
 }
 
-/* 16 by 10, or as tall as the simulation needs: clip, unlike hidden, lets
-   the content set the least height, so nothing scrolls inside the window. */
+/* 16 by 10, or tall enough on a small screen for the exam's layout there. */
 .window {
   position: relative;
   display: flex;
   flex-direction: column;
   width: 100%;
   aspect-ratio: 16 / 10;
+  min-height: 42.5rem;
   overflow: clip;
   border: 1px solid var(--home-hairline);
   border-radius: 1rem;
@@ -1401,307 +1401,50 @@
   white-space: nowrap;
 }
 
-/* In the window: a sample simulation */
-
-.tbs {
-  display: flex;
+/* In the window: the exam view, which goes by this box rather than by the
+   window (Exam/screen.ts). Until it has loaded, the box shows its bands, as
+   custom.css does on the practice pages: the ribbon, the toolbar over its rule,
+   and the page. */
+.simulationScreen {
+  position: relative;
   flex: 1;
-  flex-direction: column;
-  background: var(--cpab-page-background);
-  color: var(--land-ink);
-  font-size: 0.875rem;
+  background: linear-gradient(
+      #043a4e 38px,
+      #fff 38px 114px,
+      #d5440b 114px 115px,
+      #ececec 115px
+    )
+    no-repeat #ececec;
+  color-scheme: light;
 }
 
-.tbsGrid {
-  display: grid;
-  flex: 1;
-  grid-template-columns: minmax(0, 1fr);
-}
-
-@media (min-width: 900px) {
-  .tbsGrid {
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+@media (max-width: 749px) {
+  .simulationScreen {
+    background-image: linear-gradient(
+      #043a4e 40px,
+      #fff 40px 97px,
+      #d5440b 97px 98px,
+      #ececec 98px
+    );
   }
 }
 
-.tbsExhibits {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  border-bottom: 1px solid var(--home-hairline);
+.simulationScreen > * {
+  position: absolute;
+  inset: 0;
 }
 
-@media (min-width: 900px) {
-  .tbsExhibits {
-    border-right: 1px solid var(--home-hairline);
-    border-bottom: 0;
-  }
+.simulationFailed {
+  top: 9rem;
+  color: #000;
+  text-align: center;
 }
 
-/* The rule under the tabs is a shadow inside the bar, so the current tab's
-   underline covers it from within. A tab that hung over a border instead
-   would give the bar, which scrolls sideways, a vertical scrollbar too. */
-.tbsExhibitTabs {
-  display: flex;
-  gap: 0.25rem;
-  padding: 0.25rem 0.75rem 0;
-  overflow-x: auto;
-  box-shadow: inset 0 -1px 0 var(--home-hairline);
-}
-
-.tbsExhibitTab {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.375rem;
-  padding: 0.5rem 0.75rem;
-  border: 0;
-  border-bottom: 2px solid transparent;
-  background: none;
+.affiliation {
+  margin: 1.5rem 0 0;
   color: var(--land-ink-3);
-  font: inherit;
   font-size: 0.8125rem;
-  font-weight: 500;
-  white-space: nowrap;
-  cursor: pointer;
-}
-
-.tbsExhibitTab:hover,
-.tbsExhibitTab[data-active] {
-  color: var(--land-ink);
-}
-
-.tbsExhibitTab[data-active] {
-  border-bottom-color: var(--cpab-link-accent);
-}
-
-.tbsExhibitBody {
-  padding: 1rem 1.25rem;
-  font-family: var(--cpab-font-body);
-  font-size: 0.9375rem;
-  line-height: 1.6;
-}
-
-.tbsExhibitBody p {
-  margin: 0 0 0.75rem;
-}
-
-.tbsTableWrap {
-  margin-top: 0.5rem;
-  overflow-x: auto;
-}
-
-.tbsTable {
-  display: table;
-  width: 100%;
-  margin: 0;
-  border-collapse: collapse;
-  font-family: var(--ifm-font-family-base);
-  font-size: 0.8125rem;
-  line-height: 1.45;
-}
-
-.tbsTable thead,
-.tbsTable tr,
-.tbsTable tr:nth-child(2n) {
-  border: 0;
-  background: none;
-}
-
-.tbsTable th,
-.tbsTable td {
-  padding: 0.4375rem 0.625rem;
-  border: 0;
-  border-bottom: 1px solid var(--land-line);
-  text-align: left;
-  vertical-align: top;
-}
-
-.tbsTable th {
-  border-bottom-color: var(--land-ink);
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.tbsTable th:first-child,
-.tbsTable td:first-child {
-  padding-left: 0;
-}
-
-.tbsResponse {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  padding: 1rem 1.25rem 1.25rem;
-}
-
-.tbsTitle {
-  margin: 0 0 0.25rem;
-  color: var(--land-ink);
-  font-size: 1rem;
-  font-weight: 600;
-}
-
-.tbsInstructions {
-  margin: 0 0 1rem;
-  color: var(--land-ink-2);
-  line-height: 1.55;
-}
-
-.tbsRows {
-  margin: 0;
-  padding: 0;
-  border-top: 1px solid var(--home-hairline);
-  list-style: none;
-}
-
-.tbsRow {
-  margin: 0;
-  padding: 0.625rem 0;
-  border-bottom: 1px solid var(--home-hairline);
-}
-
-.tbsRowMain {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-}
-
-.tbsRowText {
-  min-width: 0;
-  line-height: 1.45;
-}
-
-.tbsRowLabel {
-  margin-right: 0.25rem;
-  font-weight: 600;
-}
-
-.tbsRowControl {
-  display: flex;
-  flex-shrink: 0;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.tbsSelect {
-  min-width: 9.5rem;
-  padding: 0.375rem 0.5rem;
-  border: 1px solid var(--land-line);
-  border-radius: 0.375rem;
-  background: var(--cpab-page-background);
-  color: var(--land-ink);
-  font: inherit;
-  font-size: 0.8125rem;
-  cursor: pointer;
-}
-
-[data-theme="dark"] .tbsSelect {
-  color-scheme: dark;
-}
-
-.tbsSelect:focus-visible {
-  outline: 2px solid var(--ifm-color-primary);
-  outline-offset: 1px;
-}
-
-.tbsSelect:disabled {
-  opacity: 1;
-  cursor: default;
-}
-
-.tbsRow[data-state="right"] .tbsSelect {
-  border-color: var(--cpab-right-accent);
-}
-
-.tbsRow[data-state="wrong"] .tbsSelect {
-  border-color: var(--cpab-wrong-accent);
-}
-
-.tbsMark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 1.125rem;
-  height: 1.125rem;
-  border-radius: 9999px;
-  color: var(--cpab-on-red);
-}
-
-.tbsMark[data-state="right"] {
-  background: var(--cpab-right-accent);
-  color: var(--cpab-on-green);
-}
-
-.tbsMark[data-state="wrong"] {
-  background: var(--cpab-wrong-accent);
-}
-
-.tbsWhy {
-  margin: 0.5rem 0 0;
-  padding-left: 0.75rem;
-  border-left: 2px solid var(--land-line);
-  color: var(--land-ink-2);
-  font-size: 0.8125rem;
-  line-height: 1.5;
-}
-
-.tbsWhy strong {
-  color: var(--land-ink);
-}
-
-.tbsActions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.75rem;
-  margin-top: 1rem;
-}
-
-.tbsCheck {
-  padding: 0.5rem 1rem;
-  border: 0;
-  border-radius: 0.5rem;
-  background: var(--land-ink);
-  color: var(--cpab-page-background);
-  font: inherit;
-  font-size: 0.875rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: opacity 0.15s;
-}
-
-.tbsCheck:hover {
-  opacity: 0.88;
-}
-
-.tbsCheck:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
-}
-
-.tbsScore {
-  font-size: 0.875rem;
-  font-weight: 600;
-}
-
-.tbsReset {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.375rem;
-  padding: 0.25rem 0.5rem;
-  border: 0;
-  border-radius: 0.375rem;
-  background: none;
-  color: var(--land-ink);
-  font: inherit;
-  font-size: 0.875rem;
-  font-weight: 500;
-  cursor: pointer;
-}
-
-.tbsReset:hover {
-  background: var(--ifm-color-emphasis-100);
+  text-align: center;
 }
 
 /* A line from the window down to a dot over the link. */
@@ -1772,6 +1515,125 @@
 
 .connectorLink:hover .connectorArrow {
   transform: translateX(0.25rem);
+}
+
+/* SQL to run (SqlPreview.tsx): questions at the left, the block at the right,
+   and on a narrow screen one over the other */
+
+.sql {
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+.sqlGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.sqlSide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sqlBear {
+  width: 11rem;
+  height: auto;
+  margin-bottom: 1.25rem;
+}
+
+.sqlQuestions {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sqlQuestions li {
+  margin: 0;
+}
+
+.sqlQuestion {
+  width: 100%;
+  padding: 0.5rem 0;
+  border: 0;
+  background: none;
+  color: var(--land-ink-3);
+  font: inherit;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.sqlQuestion:hover {
+  color: var(--land-ink);
+}
+
+.sqlQuestion[aria-pressed="true"] {
+  color: var(--ifm-color-primary);
+  cursor: default;
+}
+
+.sqlNext {
+  margin: 0 0 0.75rem;
+  color: var(--land-ink-2);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+/* The block's sizes go by the chapters' text. */
+.sqlBlock {
+  min-width: 0;
+  font-size: 1.125rem;
+}
+
+.sqlBlock.sqlBlock > * {
+  margin-block: 0;
+}
+
+.sqlMore {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 640px) {
+  .sql {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .sqlGrid {
+    grid-template-columns: 19rem minmax(0, 1fr);
+    gap: 3.5rem;
+  }
+
+  .sqlSide {
+    align-items: flex-start;
+  }
+
+  .sqlBear {
+    width: 15rem;
+  }
+
+  /* As tall as the longest query makes it, so that nothing under it moves when
+     the reader picks another. */
+  .sqlBlock {
+    min-height: 33.25rem;
+  }
+}
+
+@media (pointer: coarse) {
+  .sqlQuestion {
+    min-height: 2.75rem;
+  }
 }
 
 /* Pricing (Pricing.tsx) */

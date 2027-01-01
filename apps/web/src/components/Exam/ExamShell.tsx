@@ -69,14 +69,25 @@ interface ExamShellProps {
   visible: boolean;
   /** The id of the question to open on; the first question without it. */
   startAt?: string;
-  onQuestionChange: (questionId: string) => void;
+  onQuestionChange?: (questionId: string) => void;
   /** Called as a question shows its result: on a pick, or as the answer to a
    *  simulation with responses in it is opened. */
   onResult?: (result: QuestionResult) => void;
-  onSwitchView: () => void;
+  onSwitchView?: () => void;
   /** Leaves the test. */
-  onClose: () => void;
+  onClose?: () => void;
+  /** Set where the exam is a sample in a page of its own, as on the home page:
+   *  it fills the box it is put in, and has no Ask AI, settings, or study view.
+   *  The page puts it in the CPA exam's look (ExamLookContext). */
+  preview?: {
+    /** Runs the clock, while the sample is in view. */
+    running: boolean;
+    /** The exhibits that are open from the start, where they have room beside the task. */
+    exhibits: string[];
+  };
 }
+
+const nothing = (): void => {};
 
 /**
  * A practice test, with multiple-choice questions and task-based simulations.
@@ -92,7 +103,8 @@ interface ExamShellProps {
  * so the reader can go from one look to the other in the middle of a question.
  */
 export default function ExamShell(props: ExamShellProps) {
-  const { exam, visible, questionOf, onQuestionChange, onResult, onClose } = props;
+  const { exam, visible, questionOf, onResult, preview } = props;
+  const { onQuestionChange = nothing, onSwitchView = nothing, onClose = nothing } = props;
   const look = useExamLook();
   const bookLook = look === "book";
   const reducer = useMemo(() => sessionReducer(exam), [exam]);
@@ -165,7 +177,7 @@ export default function ExamShell(props: ExamShellProps) {
   // can turn one on later. It stops while a result shows: the exam shows none,
   // so the time spent reading an explanation is not exam time.
   const [clock] = useState(() => new TestClock(kept?.times));
-  const running = visible && !answered;
+  const running = visible && !answered && (preview?.running ?? true);
   useEffect(() => (running ? clock.run(item.id) : undefined), [clock, running, item.id]);
   // Coming back from the study view counts too, where the reader may have gone
   // on to another question.
@@ -173,7 +185,7 @@ export default function ExamShell(props: ExamShellProps) {
     if (visible) onQuestionChange(item.id);
   }, [item.id, visible, onQuestionChange]);
 
-  useAskAi({ exam, visible, session, question, questionOf, clock });
+  useAskAi({ exam, visible: visible && !preview, session, question, questionOf, clock });
 
   // A simulation the reader has been to stays mounted, with its exhibits as
   // they were left.
@@ -308,10 +320,8 @@ export default function ExamShell(props: ExamShellProps) {
     <>
       <HeaderRibbon
         title={exam.title}
-        // As in the exam, this leaves at once, without asking.
-        onClose={onClose}
-        settings={settings}
-        onSwitchView={props.onSwitchView}
+        // As in the exam, Close leaves at once, without asking.
+        actions={preview ? null : { settings, onSwitchView, onClose }}
       />
       <Toolbar
         timer={<ToolbarTimer clock={clock} exam={exam} item={item} />}
@@ -324,14 +334,18 @@ export default function ExamShell(props: ExamShellProps) {
         hasSpreadsheet={hasSpreadsheet}
         onOpenOverview={() => setOverviewOpen(true)}
         onToggleHelp={toggleHelp}
+        hasAskAi={!preview}
       />
     </>
   );
 
+  // A page has one main part, and a preview is only in it.
+  const Main = preview ? "div" : "main";
+
   // The frame is the room the exam has under the bar and beside the Ask AI
   // panel (screen.ts).
   return (
-    <div className="exam-screen" hidden={!visible}>
+    <div className={`exam-screen${preview ? " exam-screen--preview" : ""}`} hidden={!visible}>
       {bookLook && (
         <Bar
           title={exam.title}
@@ -350,7 +364,7 @@ export default function ExamShell(props: ExamShellProps) {
           settings={settings}
           onSwitchView={() => {
             setOverviewOpen(false);
-            props.onSwitchView();
+            onSwitchView();
           }}
           onClose={onClose}
         />
@@ -362,7 +376,7 @@ export default function ExamShell(props: ExamShellProps) {
         >
           {top}
 
-          <main className={`exam-items${item.kind === "tbs" ? " exam-items--tbs" : ""}`}>
+          <Main className={`exam-items${item.kind === "tbs" ? " exam-items--tbs" : ""}`}>
             <ItemPager
               items={exam.items}
               itemIndex={session.itemIndex}
@@ -403,6 +417,7 @@ export default function ExamShell(props: ExamShellProps) {
                         raise(exhibitIds.map((exhibitId) => exhibitKey(id, exhibitId)))
                       }
                       onReveal={reveal}
+                      preview={preview}
                       footer={
                         bookLook ? null : (
                           <>
@@ -453,7 +468,7 @@ export default function ExamShell(props: ExamShellProps) {
                 />
               )}
             </section>
-          </main>
+          </Main>
 
           <CalculatorWindow
             open={calculatorOpen}

@@ -168,6 +168,7 @@ const SITE_USES: Record<string, (SiteUse & { from?: string; each?: boolean })[]>
   "static/img/sql": [{ label: "The chapters' SQL, while SQLite starts" }],
   "static/img/about": [{ label: "About", to: "/about" }, { label: "The last slide of every video" }],
   "static/img/blueprint": [{ label: "Blueprint guide", to: "/blueprint/2027" }],
+  "videos/pictures/sql-table-join.webp": [{ label: "Home page, beside the SQL", to: "/" }],
   [OUTLINES]: [{ label: "Home page", to: "/", from: "src/components/Home/shared.tsx" }],
 };
 

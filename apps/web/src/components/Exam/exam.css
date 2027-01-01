@@ -1,6 +1,6 @@
 /*
- * The exam interface in the CPA exam's look. book.css sets the book's look, the
- * default, over it. Dimensions are in px on purpose: the screen this follows
+ * The exam interface in the CPA exam's look, the default. book.css sets the
+ * book's look over it. Dimensions are in px on purpose: the screen this follows
  * is a fixed desktop layout, and every number here was measured against it at
  * 1920x1080. It keeps that layout on tablets, and the end of the file
  * rearranges it for phones, which the exam itself does not run on.
@@ -23,6 +23,11 @@
 
 .exam-screen[hidden] {
   display: none;
+}
+
+/* The home page's preview fills the box it is in. */
+.exam-screen--preview {
+  height: 100%;
 }
 
 /*

@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { createContext, useContext, useMemo } from "react";
 
 import { createChoice, createSetting } from "@site/src/components/setting";
 import {
@@ -95,7 +95,13 @@ export const usePracticeView = view.use;
 export const setPracticeView = view.set;
 
 /** How the exam view looks: "exam" for the CPA exam's layout, or "book". */
-export const useExamLook = look.use;
+/** Sets one look for the exam under it, whatever the reader has chosen: the home
+ *  page's preview is always in the CPA exam's. */
+export const ExamLookContext = createContext<ExamLook | null>(null);
+export function useExamLook(): ExamLook {
+  const chosen = look.use();
+  return useContext(ExamLookContext) ?? chosen;
+}
 export function setExamLook(value: ExamLook): void {
   if (value === "exam") document.documentElement.setAttribute(LOOK_ATTRIBUTE, "exam");
   else document.documentElement.removeAttribute(LOOK_ATTRIBUTE);

@@ -15,6 +15,8 @@ interface ToolbarProps {
   onToggleSpreadsheet: () => void;
   onOpenOverview: () => void;
   onToggleHelp: () => void;
+  /** False in a preview, whose page has no Ask AI. */
+  hasAskAi: boolean;
 }
 
 function Tool(props: {
@@ -101,7 +103,7 @@ export function Toolbar(props: ToolbarProps) {
         />
       </div>
 
-      <AskTool />
+      {props.hasAskAi && <AskTool />}
     </div>
   );
 }
