@@ -84,7 +84,7 @@ The number of sellers is one of the things that shifts the supply curve, along w
 
 #### When Both Curves Shift {/* #when-both-curves-shift */}
 
-<Picture name="sale-coat" />
+<Picture name="cold-snap-jackets" />
 
 The table above shifts one curve at a time. In practice both often move together, as when a cold winter raises demand for jackets while the cost of insulation rises. Each shift on its own predicts a direction for price and for quantity. Where the two shifts push a variable the same way, its direction is certain. Where they push it in opposite directions, its direction depends on which shift is larger, so without the sizes of the shifts it is **indeterminate**.
 
@@ -249,6 +249,8 @@ Its size matters, not just its sign, because normal goods split into two groups.
 | Between 0 and 1 | Necessity | Falls by a smaller percentage than incomes |
 | Less than 0 | Inferior | Rises |
 
+<Picture name="bread-or-yacht" />
+
 This is why income elasticity matters for planning: it tells a company how hard an economic downturn will hit its sales.
 
 **Example (Cub Entertainment):** When household incomes in its market rose 4%, attendance at Cub Entertainment's theme parks rose 10%, an income elasticity of 10% ÷ 4% = 2.5. The parks are a luxury, so Cub should expect attendance to fall about 10% if incomes drop 4% in a recession, and it should plan its staffing and borrowing with that in mind.
@@ -354,7 +356,7 @@ To project a future expense, grow today's cost at the expected inflation rate fo
 
 ### Inflation and the Net Monetary Position {/* #inflation-and-the-net-monetary-position */}
 
-<Picture name="cash" />
+<Picture name="melting-banknotes" />
 
 Inflation does not hit every asset and liability the same way. The difference lies in whether the item is fixed in dollars. **Monetary items** are cash and claims to receive or pay a fixed number of dollars: cash, receivables, payables, and most debt. **Nonmonetary items**, such as inventory, equipment, and land, tend to rise in price along with the general price level, so inflation does not erode their real value in the same way.
 
@@ -436,7 +438,7 @@ Duration is a weighted-average time to receive a bond's cash flows, so anything 
 | Lower coupon rate | Longer | Less cash arrives early, so the final principal payment carries more weight |
 | Lower yield | Longer | Distant cash flows are discounted less, so they carry more weight |
 
-<Picture name="hourglass" />
+<Picture name="zero-coupon-wait" />
 
 A **zero-coupon bond** pays nothing until maturity, so its Macaulay duration equals its maturity. Any bond that pays coupons has a duration shorter than its maturity, because part of its cash arrives early.
 
@@ -633,7 +635,7 @@ Opportunity cost is the benefit of the best alternative not chosen. The product 
 
 ### Special Orders and Capacity {/* #special-orders-and-capacity */}
 
-<Picture name="factory" />
+<Picture name="rush-special-order" />
 
 A special order is a one-time request from a customer, usually at a price below the regular price. Whether to accept it turns on capacity, because capacity decides whether the order has an opportunity cost.
 

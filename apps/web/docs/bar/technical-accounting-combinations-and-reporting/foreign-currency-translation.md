@@ -19,7 +19,7 @@ The chapter starts with the functional currency, which decides whether a subsidi
 
 ## Functional Currency {/* #functional-currency */}
 
-<Picture name="register" />
+<Picture name="three-coin-purses" />
 
 Three currencies can be involved. The **local currency** is the one the subsidiary keeps its books in, usually the currency of the country where it operates. The **functional currency** is the currency of the primary economic environment in which the subsidiary operates: the currency in which it mainly generates and spends cash. The **reporting currency** is the one the consolidated statements are presented in, which for a U.S. parent is the U.S. dollar. The local and functional currencies are usually the same, but not always.
 
@@ -215,7 +215,7 @@ Bear Co. owns 100% of Grizzly Ltd., a U.K. subsidiary whose functional currency 
 | When common stock was issued | \$1.50 |
 | When dividends were declared | \$1.23 |
 
-<Picture name="ledger" />
+<Picture name="pounds-to-dollars" />
 
 Grizzly's Year 2 figures in pounds: total assets £960,000, total liabilities £400,000, common stock £200,000, beginning retained earnings £300,000, revenues £500,000, expenses £420,000, and dividends declared £20,000. From last year's translation, beginning retained earnings were \$380,000 and beginning AOCI was a debit of \$55,000.
 

@@ -11,7 +11,7 @@ A budget is a single set of numbers, and every one of them is an estimate. Befor
 
 The BAR blueprint tests all five techniques in one task at the **Analysis** skill level: "Prepare and interpret the results of planning techniques including cost benefit analysis, sensitivity analysis, what-if scenarios, breakeven analysis and predictive analytics." Preparing the numbers is half the task. The other half is saying what they mean: whether a project earns more than it costs, how much room for error a plan has, and how a change in cost structure shifts the risk.
 
-<Picture name="factory-machine" />
+<Picture name="automate-question" />
 
 The two pages run one decision through every technique, so that each builds on the last: Bear Co. is deciding whether to automate its plant. This page costs the project and works out how automation changes breakeven and operating leverage, and it ends with a summary, common traps, and practice questions. [Sensitivity, Scenarios, and Predictive Analytics](./sensitivity-scenarios-and-predictive-analytics.md) carries the same decision forward: it ranks the assumptions, builds base, best, and worst cases, tests the sales forecast with a regression model, and pulls the results of both pages into a recommendation with a review checklist and an integrated case. Single-product cost-volume-profit analysis is in [Managerial and Cost Accounting](../business-analysis-historical/managerial-and-cost-accounting.md#cost-volume-profit-cvp-analysis), budgets and forecasting methods are in [Budgeting, Forecasting, and Projection](./budgeting-forecasting-and-projection.md), and net present value is taught in [Investment Alternatives](./investment-alternatives.md#net-present-value-npv).
 
@@ -29,6 +29,8 @@ The two pages run one decision through every technique, so that each builds on t
 | Budgeted units | 6,000 | 4,000 |
 
 Fixed costs are \$360,000 a year, so the budgeted 10,000 coolers produce contribution margin of \$600,000 (6,000 × \$40 + 4,000 × \$90) and operating income of \$240,000. Bear Co. has no debt, and its combined income tax rate is 25%.
+
+<Picture name="cooler-assembly-line" />
 
 The proposal is an automated molding and assembly line. It costs \$600,000 installed and would last five years with no salvage value, so straight-line depreciation is \$120,000 a year. It would cut direct labor by \$30 per cooler on both models, and it needs a service contract and a technician that together cost \$90,000 a year. Bear Co. requires a 10% return on investments of this kind.
 
@@ -85,7 +87,7 @@ Depreciation is not a cash cost, so it appears only through the \$30,000 of tax 
 
 ### Discount the Benefits {/* #discount-the-benefits */}
 
-<Picture name="calendar" />
+<Picture name="shrinking-future-savings" />
 
 Added up without regard to timing, five years of savings (\$937,500) exceed the \$600,000 cost by \$337,500. That overstates the case, because the \$600,000 is spent now and the savings arrive over five years. Discounting the savings at Bear Co.'s 10% required return puts them in today's dollars:
 
@@ -264,6 +266,8 @@ Split the total by the mix: 3,600 Standard and 2,400 Premium. To check, 3,600 ×
 
 The **composite unit** method gives the same answer and is handy when the mix is stated as a ratio. A 60/40 mix is 3 Standard for every 2 Premium, so one composite unit is a bundle of 3 Standard and 2 Premium with contribution margin of 3 × \$40 + 2 × \$90 = \$300. Breakeven is \$360,000 ÷ \$300 = 1,200 bundles, which is 3,600 Standard and 2,400 Premium.
 
+<Picture name="sales-mix-bundle" />
+
 For breakeven in sales dollars, use the **weighted-average CM ratio**, total contribution margin divided by total revenue at the planned mix. A bundle sells for 3 × \$120 + 2 × \$240 = \$840, so the ratio is \$300 ÷ \$840 = 35.71%, and breakeven sales are \$360,000 ÷ (\$300 ÷ \$840) = \$1,008,000. Shortcuts that skip the weighting go wrong in both directions. A simple average of the two products' margins (\$65) ignores that Bear Co. sells more of the cheaper cooler and understates breakeven at 5,538 coolers. A simple average of their CM ratios (35.42%) ignores that the Premium cooler, with the higher ratio, brings in more of the revenue, and overstates breakeven sales at about \$1,016,000.
 
 Under automation, the weighted-average CM is 0.60 × \$70 + 0.40 × \$120 = \$90, and breakeven is \$570,000 ÷ \$90 = 6,333 coolers (3,800 Standard and 2,533 Premium), or \$1,064,000 of sales. Breakeven rises because fixed costs rise 58% while contribution margin per cooler rises only 50%.
@@ -304,7 +308,7 @@ The contribution margins are \$12 for the Day pack and \$20 for the Expedition p
 
 ### When the Mix Shifts {/* #when-the-mix-shifts */}
 
-<Picture name="trend" />
+<Picture name="mix-shift-recession" />
 
 A breakeven point is only as good as the mix behind it. Suppose a recession pushes buyers toward the cheaper model and the mix becomes 70/30. Under the current plant, the weighted-average CM falls to 0.70 × \$40 + 0.30 × \$90 = \$55, so breakeven rises to \$360,000 ÷ \$55 = 6,545 coolers, and operating income at 10,000 coolers falls from \$240,000 to \$190,000. Under automation, the weighted-average CM falls from \$90 to \$85, breakeven rises to 6,706 coolers, and operating income at 10,000 coolers falls from \$330,000 to \$280,000.
 
@@ -423,7 +427,7 @@ The contribution margin is \$50 - \$30 = \$20 a lamp. Net income of 8% of sales 
 
 ### Margin of Safety and Operating Leverage {/* #margin-of-safety-and-operating-leverage */}
 
-<Picture name="seesaw" />
+<Picture name="safety-margin-cliff" />
 
 The **margin of safety** is how far budgeted sales can fall before the company reaches breakeven. **Operating leverage** describes how sharply operating income responds to a change in sales, and the **degree of operating leverage** (DOL) measures it at a given level of sales:
 

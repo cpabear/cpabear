@@ -210,7 +210,7 @@ GASB 104 requires separate disclosure, by major class of underlying asset, of le
 
 ### The Modified Approach {/* #the-modified-approach */}
 
-<Picture name="new-bridge" />
+<Picture name="road-condition-check" />
 
 A government may elect the **modified approach** for an infrastructure network or subsystem instead of depreciating it. It must keep an up-to-date inventory, assess condition at least every three years, estimate each year what it will cost to preserve the assets at a condition level it has set, and document that the assets are being preserved at or above that level. Preservation costs are then expensed, and only additions and improvements are capitalized. The accounting is covered in [Capital Assets and Infrastructure](../governmental-transactions-and-items/capital-assets-and-infrastructure.md).
 
@@ -395,7 +395,7 @@ The long-term liabilities note rolls each liability forward and shows the amount
 
 ### Variable-Rate and Short-Term Debt {/* #variable-rate-and-short-term-debt */}
 
-<Picture name="hourglass" />
+<Picture name="floating-rate-buoy" />
 
 Two kinds of debt need more than the standard rollforward and debt service schedule.
 
@@ -449,7 +449,7 @@ Under GASB 91, the issuer **does not report a conduit debt obligation as a liabi
 
 Because the debt carries the government's name, the notes still report it. The issuer discloses a general description of its conduit debt obligations and of its commitments, and the **aggregate outstanding principal** of all its conduit debt obligations that share the same type of commitment at year-end. Additional commitments bring more detail, such as the legal authority for them, how long they last, and any arrangements for recovering payments from the third party.
 
-<Picture name="factory" />
+<Picture name="city-helps-factory" />
 
 For example, Bear City issues \$30,000,000 of bonds to finance a new factory for Panda Industries, which receives the proceeds and pays all debt service. The city's only commitment is to keep the bonds tax-exempt. By June 30, Year 2, Panda has repaid \$2,000,000 of principal. The city reports no liability for the bonds; its notes describe them and its limited commitment and disclose the \$28,000,000 aggregate outstanding principal.
 
@@ -542,7 +542,7 @@ GASB 102 requires disclosure of a concentration (a lack of diversity in a signif
 
 ### Tax Abatements {/* #tax-abatements */}
 
-<Picture name="handshake" />
+<Picture name="tax-abatement-deal" />
 
 Governments often give up tax revenue to attract jobs or investment. Under GASB 77, a **tax abatement** is a reduction in tax revenues that results from an agreement in which a government promises to forgo taxes it would otherwise be entitled to, and an individual or entity promises to take a specific action afterward that contributes to economic development or otherwise benefits the government or its citizens. A tax rate cut that applies to every taxpayer is not a tax abatement, because there is no agreement and no promise from the taxpayer.
 

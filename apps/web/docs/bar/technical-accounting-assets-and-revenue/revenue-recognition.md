@@ -105,7 +105,7 @@ A contract that met the Step 1 criteria is reassessed only after a significant c
 
 ## Counting Performance Obligations {/* #counting-performance-obligations */}
 
-<Picture name="packages" />
+<Picture name="inseparable-or-not" />
 
 Reading a contract and deciding **how many performance obligations** it contains is the most heavily tested skill in this area, because every later step depends on it. A promised good or service is a separate performance obligation only if it is **distinct**, and it is distinct only if both of these are true:
 
@@ -151,6 +151,8 @@ Bear Co. sells Panda Industries a software license, implementation services, and
 | Software license | Yes (it runs on its own) | No (the implementation significantly modifies it) | Combined with implementation |
 | Implementation | Yes (other firms offer it) | No (it customizes the license) | Combined with license |
 | PCS (2 years) | Yes (sold separately) | Yes (standard support, not tied to the customization) | Separate obligation |
+
+<Picture name="tailor-made-software" />
 
 The contract has **two** performance obligations: the customized software (license plus implementation) and PCS. Implementation that a third party could perform still passes the first test, but significant customization makes it fail the second. If the implementation were routine setup instead, the contract would have three performance obligations.
 
@@ -212,7 +214,7 @@ When variable consideration has many possible outcomes and the entity has many s
 
 #### Implicit Price Concessions {/* #implicit-price-concessions */}
 
-<Picture name="sale-coat" />
+<Picture name="price-haggle" />
 
 The stated price is not always the price. If the seller's customary business practices, published policies, or specific statements lead the customer to expect that the seller will accept less than the contract price, or other facts show that the seller intends to offer a concession when it enters into the contract, the consideration is variable even though the contract states a fixed amount. The concession the seller expects to grant is an implicit price concession, and it reduces the transaction price.
 
@@ -331,7 +333,7 @@ When variable consideration has only two possible outcomes, such as a bonus that
 
 **Noncash consideration**, such as goods, services, or shares received from the customer, is measured at fair value at contract inception. **Consideration payable to a customer**, such as a coupon, a slotting fee, or equity instruments the seller grants to the customer, reduces the transaction price unless it pays for a distinct good or service the customer provides to the seller. Even then, only the fair value of that good or service is a purchase; any payment above fair value reduces the transaction price, and if the seller cannot estimate the fair value, the whole payment does.
 
-<Picture name="shares" />
+<Picture name="paid-in-shares" />
 
 Two ASUs refine how these rules apply to shares and options. Both are effective for annual periods beginning after December 15, 2026, and are eligible for testing starting January 1, 2027.
 
@@ -376,7 +378,7 @@ Noncash consideration, such as shares received from a customer, is measured at f
 
 ## Over Time or at a Point in Time {/* #over-time-or-at-a-point-in-time */}
 
-<Picture name="hourglass" />
+<Picture name="key-or-construction" />
 
 When revenue is recognized depends on when the customer obtains **control** of the good or service. A performance obligation is satisfied **over time** if **any one** of three criteria is met. If none is met, it is satisfied at the **point in time** when control passes. Indicators that control has passed are that the seller has a present right to payment and the customer has legal title, physical possession, the significant risks and rewards of ownership, and has accepted the asset. No single indicator decides the question.
 
@@ -497,7 +499,7 @@ The boiler meets the conditions for uninstalled materials: it is not distinct, P
 
 ### Example: Polar Inc. Builds a Warehouse {/* #example-polar-inc-builds-a-warehouse */}
 
-<Picture name="warehouse" />
+<Picture name="warehouse-going-up" />
 
 Polar Inc. agrees to build a warehouse on Bear Co.'s land for a fixed price of \$3,000,000, with total estimated costs of \$2,400,000. Because Bear Co. controls the asset as it is built (the second criterion), Polar Inc. recognizes revenue over time using cost-to-cost.
 
@@ -692,7 +694,7 @@ At inception, the \$600,000 is allocated by standalone selling price: two-thirds
 
 ### Contract Modifications {/* #contract-modifications */}
 
-<Picture name="pen-change" />
+<Picture name="order-gets-bigger" />
 
 Bear Co. agrees to deliver 100 units to Polar Inc. at \$50 each. After 60 units are delivered, the parties add 40 more units at \$42 each. A modification is a **separate contract** only if it adds distinct goods **and** the added price reflects their standalone selling price.
 
@@ -999,7 +1001,7 @@ For subscriptions billed in advance, billings flow into the contract liability, 
 
 ### Reading Credit Memos After Year-End {/* #reading-credit-memos-after-year-end */}
 
-<Picture name="calendar" />
+<Picture name="january-returns" />
 
 Some of the best evidence about December revenue arrives in January. A report of credit memos issued in the first weeks of the new year, matched to the invoices they cancel or reduce, is a standard cutoff analytic. A cluster of January credit memos against late-December invoices suggests that some December revenue should never have been recorded, or should have been recorded at a lower amount. The usual explanations are goods shipped without an order, side agreements that let customers return goods they cannot sell, and price reductions promised at the time of sale.
 

@@ -338,7 +338,7 @@ The second pension schedule shows whether the employer is paying what its fundin
 | Covered payroll | The payroll on which contributions to the plan are based |
 | Contributions as a percentage of covered payroll | Actual contributions divided by covered payroll |
 
-<Picture name="piggybank" />
+<Picture name="employer-contribution-only" />
 
 Only the **employer's** contributions count. Contributions withheld from employees' pay also go to the plan, but they belong to the employees and are not part of this schedule. When contributions are set by statute or contract instead, the schedule compares that required amount with the actual contributions in the same way. The contributions schedule is measured as of the employer's **fiscal year-end**, while the schedule of changes in the net pension liability is measured as of the plan's **measurement date**, which may be as much as a year earlier.
 
@@ -441,7 +441,7 @@ A cost-sharing employer's schedule of its proportionate share of the net pension
 
 ## OPEB Schedules (GASB 74 and 75) {/* #opeb-schedules-gasb-74-and-75 */}
 
-<Picture name="locked-fund" />
+<Picture name="retiree-health-trust" />
 
 Other postemployment benefits (OPEB), mainly retiree health care, follow the same framework as pensions, with one important fork: **is the plan administered through a trust?** A qualifying trust is one in which contributions are irrevocable, the assets are dedicated to paying benefits under the plan's terms, and the assets are legally protected from the creditors of the employer, the plan administrator, and the plan members. The 2027 BAR blueprint covers both cases.
 
@@ -505,7 +505,7 @@ A trust qualifies when contributions are irrevocable, the assets are dedicated t
 
 ## Modified Approach Schedules for Infrastructure {/* #modified-approach-schedules-for-infrastructure */}
 
-<Picture name="paving" />
+<Picture name="bridge-inspection" />
 
 A government that elects the **modified approach** for an infrastructure network (roads or bridges, for example) does not depreciate those assets. In exchange, it must show readers that it is actually keeping them in the condition it promised. That evidence is RSI, and it is required **only** when the modified approach is used.
 

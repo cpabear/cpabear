@@ -5,7 +5,7 @@ description: "Activity-based costing, and absorption and variable costing compar
 
 # Activity-Based, Absorption, and Variable Costing
 
-<Picture name="warehouse" />
+<Picture name="costing-crossroads" />
 
 Every manufacturer chooses how to accumulate product costs, job by job or department by department, as [Job Order and Process Costing](./costing-methods.md) explains. It makes two other choices as well, and they are the subject of this chapter. The first is how finely to assign overhead. **Activity-based costing** traces overhead to the activities that cause it, such as setups and inspections, and then to the products and customers that use those activities, and it often shows that low-volume specialty products cost far more than a single volume-based rate suggests. The second is what to put in inventory. **Absorption costing**, which GAAP requires, inventories fixed manufacturing overhead, while **variable costing** expenses it as incurred. The two can report very different incomes in the same year, which matters to any manager whose bonus depends on reported profit.
 
@@ -90,7 +90,7 @@ $$
 \text{Inspection Rate} = \frac{\$90{,}000}{1{,}500} = \$60 \text{ per inspection hour}
 $$
 
-<Picture name="factory" />
+<Picture name="machine-setup" />
 
 Product A requires 200 setups and 900 inspection hours, so its allocated overhead is (200 × \$300) + (900 × \$60) = \$60,000 + \$54,000 = **\$114,000**. Product B, a low-volume specialty product, uses the other 400 setups and 600 inspection hours, so it is allocated (400 × \$300) + (600 × \$60) = **\$156,000**.
 
@@ -143,7 +143,7 @@ A rate per labor hour charges each product with overhead in proportion to its la
 
 ### When ABC Is Worth It {/* #when-abc-is-worth-it */}
 
-<Picture name="factory-machine" />
+<Picture name="custom-vs-standard" />
 
 ABC costs more to design and run than a single plantwide rate: someone has to define the activities, track the drivers, and update the rates. It earns that cost when overhead is a large share of total cost, when products differ in batch sizes, complexity, or the support they need (so they consume activities in proportions that differ from their volumes), and when the company makes pricing, product mix, or outsourcing decisions based on product cost. A telling symptom is a company that keeps losing its high-volume products to competitors while winning the specialty work no one else wants: its traditional costs overstate the first and understate the second. When a company makes one product, or several products that use every activity in proportion to volume, ABC and traditional allocation give about the same answer and ABC is not worth the effort.
 
@@ -193,7 +193,7 @@ ABC earns its cost when overhead is a large share of total cost, when products c
 
 ### Activity-Based Costing for Customers {/* #activity-based-costing-for-customers */}
 
-<Picture name="delivery-truck" />
+<Picture name="demanding-customer" />
 
 The activity rates that cost products can also cost customers. **Customer profitability analysis** starts with the gross margin on each customer's purchases and subtracts the cost of the activities that customer causes: processing its orders, making its deliveries, answering its service calls. Two customers that buy the same amount can earn very different profits, because one orders in large, planned lots and the other in small rush orders. These are selling and administrative costs, so they never enter inventory. The analysis serves internal decisions about prices, minimum order sizes, and service levels.
 
@@ -265,7 +265,7 @@ $$
 \text{Absorption Income} - \text{Variable Income} = \text{Change in Inventory (units)} \times \text{Fixed MOH per unit}
 $$
 
-<Picture name="packages" />
+<Picture name="inventory-buildup" />
 
 When production exceeds sales, inventory grows, fixed costs are deferred, and absorption income is **higher**. When sales exceed production, previously deferred fixed costs flow into cost of goods sold and absorption income is **lower**. When production equals sales, the two incomes are **the same**.
 
@@ -564,7 +564,7 @@ What to inventory is a separate choice from how costs are accumulated and how ov
 
 ### Operation Costing {/* #operation-costing */}
 
-<Picture name="sale-coat" />
+<Picture name="wool-and-nylon" />
 
 Some products are made in batches that differ in their materials but go through the same standard operations. A clothing maker cuts and sews every jacket the same way, but a wool jacket and a nylon one use very different cloth, and only some jackets are waterproofed. **Operation costing** is the hybrid built for this. Like job order costing, it traces direct materials to each batch, or work order, because materials differ from batch to batch. Like process costing, it accumulates conversion costs (direct labor and overhead) by operation, computes one conversion cost per unit for each operation, and charges that amount to every unit that passes through the operation. A batch's cost is its own materials plus the conversion cost of each operation it goes through.
 

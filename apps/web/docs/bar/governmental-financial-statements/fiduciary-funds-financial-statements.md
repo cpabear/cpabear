@@ -5,7 +5,7 @@ description: "Fiduciary funds: pension, investment, private-purpose, and custodi
 
 # Fiduciary Funds Financial Statements
 
-<Picture name="locked-fund" />
+<Picture name="held-for-others" />
 
 Governments sometimes hold money that is not theirs to spend. A pension plan holds assets for retired employees. A county collects property taxes on behalf of school districts. A state holds unclaimed property in trust until its owners come forward. **Fiduciary funds** report these resources, which the government holds as a **trustee** or **custodian** for individuals, private organizations, or other governments.
 
@@ -359,7 +359,7 @@ Additions are \$5,000,000 + \$2,400,000 + \$1,800,000 + \$2,700,000 = \$11,900,0
 
 #### Investment Expense and Administrative Expense {/* #investment-expense-and-administrative-expense */}
 
-<Picture name="pension-nest-egg" />
+<Picture name="custodian-fees" />
 
 A pension plan pays two kinds of costs, and the statement of changes reports them in different places. **Investment expense** is the cost of earning investment income: fees paid to investment managers and custodians, and other investment costs that can be separated from the plan's other costs. It is not a deduction. GASB Statement No. 67 reports it within additions, as a separately displayed reduction of investment income, so net investment income is the change in the fair value of investments plus interest, dividends, and other investment income, less investment expense. **Administrative expense** covers the cost of running the plan itself, such as staff salaries, actuarial and audit fees, and office costs. It is a deduction, reported with benefit payments and refunds.
 
@@ -460,7 +460,7 @@ When the fund pays in July, it debits benefits payable and credits cash, with no
 
 ### The Plan's Net Pension Liability {/* #the-plans-net-pension-liability */}
 
-<Picture name="retired" />
+<Picture name="promised-benefits" />
 
 The pension trust fund's statements show what the plan owns and what it owes now, such as benefits already due. They do not show a liability for the benefits members have earned that will be paid in the future. That obligation is measured actuarially as the **total pension liability**: the present value of projected benefit payments attributable to members' past service. The plan's **fiduciary net position**, from its statement of fiduciary net position, is what it has set aside to pay those benefits. The total pension liability less the fiduciary net position is the **net pension liability**.
 
@@ -551,7 +551,7 @@ A government is obligated in some manner unless one of two things is true: it is
 
 When the government is not obligated in any manner, it acts only as an agent for the property owners and the bondholders. It collects the assessments and pays the bondholders through a **custodial fund**, and it reports no liability for the debt. The notes disclose the amount of the debt and the fact that the government is not liable for it. The construction itself is reported like the government's other capital projects, usually in a capital projects fund, where the source of the money is described as a contribution from property owners rather than bond proceeds.
 
-<Picture name="paving" />
+<Picture name="new-subdivision-street" />
 
 For example, Bear City issues \$2,000,000 of special assessment bonds to pave streets in a new subdivision, and city law prohibits it from paying the bonds if owners default. The city reports no liability for the bonds, collects the assessments and pays the bondholders through a custodial fund, and reports the \$2,000,000 in a capital projects fund as a contribution from property owners.
 
@@ -613,7 +613,7 @@ Fiduciary funds report resources a government holds for others. The pension plan
 
 ### Pass-Through Grants {/* #pass-through-grants */}
 
-<Picture name="moves-cash" />
+<Picture name="grant-hand-to-hand" />
 
 A **pass-through grant** is one a government receives and then passes to, or spends on behalf of, a secondary recipient, such as a state grant that a city passes on to a library district. GASB Statement No. 24 decides how the city reports it by asking whether the city is involved in the program beyond handing over the cash.
 

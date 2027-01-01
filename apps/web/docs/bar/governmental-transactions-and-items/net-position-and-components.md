@@ -5,7 +5,7 @@ description: "Net investment in capital assets, restricted, and unrestricted net
 
 # Net Position and Components
 
-<Picture name="safe" />
+<Picture name="city-net-worth" />
 
 **Net position** is what is left when a government's obligations are subtracted from its resources, measured on the economic resources measurement focus and accrual basis. It is the bottom line of the government-wide statement of net position and of each proprietary fund. Like fund balance, a single total says little on its own, so GASB requires it to be split into three components: **net investment in capital assets**, **restricted**, and **unrestricted**.
 
@@ -196,7 +196,7 @@ Net investment in capital assets is capital assets net of accumulated depreciati
 
 ### Mixed-Purpose Debt and Refunding Bonds {/* #mixed-purpose-debt-and-refunding-bonds */}
 
-<Picture name="city-bond" />
+<Picture name="one-bond-two-projects" />
 
 Debt is capital-related because of what the borrowed money paid for, not because of the kind of debt it is or how it will be repaid. Two common cases follow from that.
 
@@ -452,7 +452,7 @@ It can be positive or negative. Many governments report a **negative** unrestric
 | Debt for assets the government does not own | The debt is not capital-related, so it falls into unrestricted |
 | Compensated absences, claims, and landfill obligations | Liabilities funded from future revenues |
 
-<Picture name="retired" />
+<Picture name="underwater-but-afloat" />
 
 A government can have a negative unrestricted net position and still have healthy fund balances in its governmental funds, because the funds do not report these long-term liabilities. Governments also have taxing power and ongoing revenues to meet obligations over time.
 

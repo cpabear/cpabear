@@ -5,7 +5,7 @@ description: "The statement of net position and statement of activities, prepare
 
 # Government-Wide Financial Statements
 
-<Picture name="government" />
+<Picture name="whole-city-model" />
 
 Fund statements tell readers whether a government lived within this year's resources. They do not show whether the government as a whole is better or worse off: they leave out its roads and buildings, its long-term debt, and its pension liability. The **government-wide financial statements**, required by GASB Statement No. 34, fill that gap. They report the whole government, other than its fiduciary activities, on the **economic resources measurement focus** and the **full accrual basis of accounting**, much as a business would.
 
@@ -114,7 +114,7 @@ Discretely presented component units are reported to the right of the total prim
 
 ### Balances With Fiduciary Funds {/* #balances-with-fiduciary-funds */}
 
-<Picture name="pension-nest-egg" />
+<Picture name="owed-to-pension-fund" />
 
 Because fiduciary activities are left out of the government-wide statements, a balance between one of the government's own funds and a fiduciary fund has no partner inside those statements. The general fund may owe the pension trust fund employer contributions for the last month of the year, or a custodial fund may owe the general fund a fee for collecting taxes on behalf of other governments. In the fund statements, these appear as amounts due to or from other funds.
 
@@ -455,7 +455,7 @@ The statement of activities subtracts each function's program revenues (charges 
 
 #### Classifying Program Revenues {/* #classifying-program-revenues */}
 
-<Picture name="foundation-grant" />
+<Picture name="program-fees-swimming-pool" />
 
 Two rules decide which function a program revenue belongs to. Charges for services belong to the function that **generates** them. Grants and contributions belong to the function whose purposes they are **restricted** to.
 
@@ -628,7 +628,7 @@ Net position, ending | $55,000,000 | $21,100,000 | $76,100,000
 ===
 ```
 
-<Picture name="tax-return" />
+<Picture name="taxes-fill-the-gap" />
 
 The ending net position ties to the statement of net position. Read the net (expense) revenue column as the burden each function places on general revenues. Negative amounts are functions supported by taxes, which is typical of governmental activities. Positive amounts are self-supporting, which is typical of business-type activities. Bear City had no unusual or infrequent items this year; if it had, they would appear after transfers.
 

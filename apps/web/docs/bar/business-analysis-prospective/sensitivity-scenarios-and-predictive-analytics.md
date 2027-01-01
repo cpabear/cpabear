@@ -5,7 +5,7 @@ description: "Sensitivity analysis, what-if scenarios, and predictive analytics 
 
 # Sensitivity, Scenarios, and Predictive Analytics
 
-<Picture name="telescope" />
+<Picture name="what-if-weather" />
 
 A positive net present value or a comfortable margin of safety says that a plan works if its estimates hold. This page asks what happens when they miss. Sensitivity analysis changes one assumption at a time to find which one matters most and where the decision flips. What-if scenarios change several assumptions together, around a coherent story such as a recession, and weigh the outcomes by their probabilities. Predictive analytics uses statistical models to forecast the inputs that the other techniques depend on, such as next year's sales volume.
 
@@ -13,7 +13,7 @@ The BAR blueprint tests these three techniques, with cost-benefit and breakeven 
 
 This page builds on [Planning Techniques](./planning-techniques.md), which teaches cost-benefit and breakeven analysis, and continues its running case, [Bear Co. Considers Automation](./planning-techniques.md#the-running-case-bear-co-considers-automation). Bear Co. makes two insulated coolers, the Standard (a \$120 price and an \$80 variable cost) and the Premium (\$240 and \$150), and budgets 10,000 coolers a year in a 60/40 mix, with fixed costs of \$360,000 and a 25% income tax rate. It is considering an automated line that costs \$600,000 installed and would last five years with no salvage value, so straight-line depreciation is \$120,000 a year. The line would cut direct labor by \$30 a cooler and needs a service contract and a technician that together cost \$90,000 a year. Bear Co. requires a 10% return.
 
-<Picture name="factory-machine" />
+<Picture name="one-slider-at-a-time" />
 
 Planning Techniques found that the line adds \$187,500 a year of after-tax cash flow, for an NPV of \$110,773 at 10% (3.79079 is the present value factor for a five-year ordinary annuity at 10%). Automation raises fixed costs to \$570,000 and the weighted-average contribution margin from \$60 to \$90 a cooler, so breakeven rises from 6,000 to 6,333 coolers, operating income at the budgeted 10,000 coolers rises from \$240,000 to \$330,000, and the degree of operating leverage rises from 2.50 to 2.73. The two plants earn the same operating income at 7,000 coolers, the indifference point. And the factors the NPV leaves out would have to cost Bear Co. more than about \$39,000 a year before tax to reverse the decision.
 
@@ -129,7 +129,7 @@ A tornado ranking sorts the assumptions by the swing in NPV between the two ends
 
 ### Where the Decision Flips {/* #where-the-decision-flips */}
 
-<Picture name="seesaw" />
+<Picture name="tipping-point" />
 
 The most useful sensitivity result is often a breakeven of a different kind: the value of each assumption at which the NPV is exactly zero. For volume, the annual after-tax cash flow must reach \$600,000 ÷ 3.79079 = \$158,278, so:
 
@@ -365,7 +365,7 @@ The coefficient of variation is the standard deviation divided by the expected v
 
 #### Decision Trees and the Value of Information {/* #decision-trees-and-the-value-of-information */}
 
-<Picture name="signpost" />
+<Picture name="decision-tree-path" />
 
 A **decision tree** lays out a choice in the order it unfolds: a decision, then the uncertain outcomes that can follow it, each with a probability and a payoff. To solve it, work backward from the payoffs. At each uncertain point, take the expected value of the outcomes; at each decision, choose the branch with the highest expected value.
 
@@ -489,7 +489,7 @@ Scenario analysis shows a few coherent stories. Monte Carlo simulation draws eac
 
 ## Predictive Analytics {/* #predictive-analytics */}
 
-<Picture name="dashboard-inspector" />
+<Picture name="weather-vane-data" />
 
 Predictive analytics uses historical data and statistical or machine-learning models to predict an outcome that is not yet known. It follows **descriptive** analytics (what happened) and **diagnostic** analytics (why), and it comes before **prescriptive** analytics (what to do about it). The two models you will meet most often are **regression**, which predicts a number such as next year's unit sales, and **classification**, which predicts a category such as whether a dealer will leave. Simple regression (intercept, slope, correlation, and $R^2$) is introduced in [Budgeting, Forecasting, and Projection](./budgeting-forecasting-and-projection.md#forecasting-techniques). This section reads a full regression output and uses it to test the assumption the sensitivity analysis flagged: Bear Co.'s volume.
 
@@ -865,7 +865,7 @@ Total cost is the number of flags times the cost of investigating each, plus the
 
 ## Reviewing a Planning Analysis {/* #reviewing-a-planning-analysis */}
 
-<Picture name="checklist" />
+<Picture name="analysis-review-list" />
 
 Whether you prepared an analysis or someone else did, work through it in this order before drawing a conclusion:
 
@@ -881,7 +881,7 @@ Whether you prepared an analysis or someone else did, work through it in this or
 
 ## Integrated Case: Bear Co.'s Recommendation {/* #integrated-case-bear-cos-recommendation */}
 
-<Picture name="contract" />
+<Picture name="controller-recommends" />
 
 Bear Co.'s controller must recommend whether to automate. She has every result above and in [Planning Techniques](./planning-techniques.md), and one new fact: if Bear Co. prefers, the vendor will price the service contract at \$9 per cooler instead of \$90,000 a year. These are the questions the board will ask, with her analysis.
 

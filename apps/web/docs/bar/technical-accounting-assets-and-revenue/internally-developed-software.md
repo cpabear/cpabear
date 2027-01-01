@@ -552,7 +552,7 @@ Purchased software to be sold that has no alternative future use is accounted fo
 
 ### Which Costs Are Capitalized {/* #which-costs-are-capitalized-1 */}
 
-<Picture name="workshop" />
+<Picture name="master-copy" />
 
 Between technological feasibility and general release, the costs of producing the **product masters** are capitalized. A product master is the completed version of the software, documentation, and training materials, ready for copying. Coding and testing done after technological feasibility are part of this cost.
 
@@ -723,6 +723,8 @@ In Year 1, the revenue-based amount, \$700,000 × (\$800,000 ÷ \$2,000,000) = \
 ### Impairment: The Net Realizable Value Test {/* #impairment-the-net-realizable-value-test */}
 
 At **each balance sheet date**, the company compares the unamortized capitalized cost with the product's **net realizable value (NRV)**: the estimated future gross revenue from the product, minus the estimated future costs of completing and disposing of it (including maintenance and customer support). Any excess of cost over NRV is written off. The reduced amount becomes the new cost basis and is not written back up later.
+
+<Picture name="rival-release" />
 
 Polar Inc. has a software product with unamortized capitalized cost of \$180,000. After a competitor releases a better product, Polar Inc. expects \$200,000 of remaining revenue and \$90,000 of remaining costs. NRV is \$200,000 - \$90,000 = \$110,000, so the write-down is \$180,000 - \$110,000 = \$70,000.
 

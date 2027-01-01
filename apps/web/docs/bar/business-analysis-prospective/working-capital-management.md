@@ -34,7 +34,7 @@ Here are Panda Industries' average current balances for 2026. All of its sales a
 | Short-term bank borrowing | \$2,000,000 |
 | **Current liabilities** | **\$6,000,000** |
 
-<Picture name="calculator-tape" />
+<Picture name="daily-sales-till" />
 
 Panda's sales are \$36,500,000 and its cost of goods sold (COGS) is \$25,550,000, or 70% of sales. Commissions and freight add variable costs of 10% of sales, so its contribution margin is 20% of sales and its variable cost ratio is 80%. It also has \$10,000,000 of fixed assets, \$6,000,000 of long-term debt at 8%, and \$10,000,000 of equity. Operating income (EBIT) is \$3,000,000, and the tax rate is 25%.
 
@@ -106,7 +106,7 @@ The quick ratio is (cash + short-term investments + receivables) ÷ current liab
 
 ### Two Decisions: How Much to Hold and How to Finance It {/* #two-decisions-how-much-to-hold-and-how-to-finance-it */}
 
-<Picture name="signpost" />
+<Picture name="bare-or-full-pantry" />
 
 Every working capital strategy answers two questions. The first is about **investment**: how much to hold in current assets for a given level of sales. A relaxed policy carries extra cash, generous safety stock, and liberal credit terms. A restricted policy runs lean. The second is about **financing**: how to pay for those assets, and in particular how much short-term debt to use.
 
@@ -257,7 +257,7 @@ Current liabilities are \$2,500,000 of payables and accruals plus \$3,500,000 of
 
 ### Reading the Trade-Off {/* #reading-the-trade-off */}
 
-<Picture name="seesaw" />
+<Picture name="thin-ice-skater" />
 
 Moving from conservative to aggressive raises return on equity by about 2.6 percentage points and cuts the current ratio from 3.50 to 1.11. It helps to see where the extra return comes from. Against matching, the aggressive plan saves \$220,000 of interest: \$160,000 because it holds \$2,000,000 less in current assets and so needs \$2,000,000 less long-term debt at 8%, and \$60,000 because it pays 6% rather than 8% on the \$3,000,000 of permanent assets it finances short term. The conservative plan costs \$120,000 more than matching: \$80,000 from borrowing at 8% to hold Treasury bills that earn 4%, and \$40,000 from paying long-term rates on the seasonal need.
 
@@ -477,7 +477,7 @@ At 8%, the \$640,000 of cash freed cuts interest by \$51,200 a year. Convert eac
 
 ### Sales Growth and the Cash Conversion Cycle {/* #sales-growth-and-the-cash-conversion-cycle */}
 
-<Picture name="warehouse" />
+<Picture name="growing-pains-stock" />
 
 The cash conversion cycle also shows why a growing company can run short of cash while every sale is profitable. If the days figures stay the same as sales grow, receivables, inventory, and payables all grow in proportion to sales, and so does the net investment the company must finance. The added investment is each days figure times the increase in its daily amount: DSO times the increase in sales per day, plus DIO less DPO times the increase in COGS per day.
 

@@ -122,7 +122,7 @@ An interfund advance is a long-term receivable, so the lending governmental fund
 
 #### Borrowing From Another Fund vs. Issuing Bonds {/* #borrowing-from-another-fund-vs-issuing-bonds */}
 
-<Picture name="city-bond" />
+<Picture name="borrow-next-door" />
 
 A governmental fund reports money it borrows from another fund very differently from money it borrows from investors. When a capital projects fund issues bonds, the proceeds are an **other financing source**, and the bonds themselves are not a liability of the fund: they are general long-term debt, reported only in the government-wide statements. When the same fund borrows from the General Fund instead, nothing is reported among other financing sources. Interfund loans are reported only as interfund receivables and payables, so the borrowing fund records a liability, due to the General Fund or, for a long-term loan, an **advance from** the General Fund, and keeps it on its own balance sheet until the loan is repaid, however many years that takes. Its fund balance does not change, because the cash it received is matched by the liability.
 

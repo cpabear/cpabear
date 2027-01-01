@@ -5,7 +5,7 @@ description: "The acquisition method in depth: the acquirer, consideration, good
 
 # Business Combinations
 
-<Picture name="handshake" />
+<Picture name="company-handover-deal" />
 
 When one company buys another, the buyer's balance sheet suddenly has to show assets and liabilities it never recorded before, plus whatever premium it paid for the business as a whole. **ASC 805** governs how that happens: every business combination uses the **acquisition method**, under which the acquirer records what it bought at fair value on the date it obtains control. The 2027 BAR blueprint (Area II, Group F) asks you to recall the key concepts (business versus asset acquisition, contingent consideration, measurement period adjustments), calculate the consideration transferred, and prepare the acquisition entry when the deal produces goodwill, a bargain purchase gain, or a noncontrolling interest. This chapter follows a deal from the threshold question (is it a business at all?) through the acquisition-date entry and the adjustments that come after.
 
@@ -99,7 +99,7 @@ The screen test is applied first. The building's \$19,400,000 is 97% of the \$20
 
 ## Identifying the Acquirer and the Acquisition Date {/* #identifying-the-acquirer-and-the-acquisition-date */}
 
-<Picture name="two-shops" />
+<Picture name="who-takes-control" />
 
 The **acquirer** is the entity that obtains control. When the deal is paid for in cash or other assets, or by taking on liabilities, the entity that pays is usually the acquirer. When the deal is done mainly by exchanging shares, the acquirer is usually the entity that issues them, but not always. The acquirer weighs factors such as which group of former owners holds the larger share of the combined entity's voting rights, which group controls the board and senior management, which entity is significantly larger, and which entity paid a premium. If the entity that issues shares turns out not to be the acquirer, the deal is a **reverse acquisition**: the legal acquiree is the acquirer for accounting purposes.
 
@@ -145,7 +145,7 @@ The acquisition date is the date the acquirer obtains control, usually the closi
 
 ## Recognizing Identifiable Assets and Liabilities {/* #recognizing-identifiable-assets-and-liabilities */}
 
-<Picture name="scale" />
+<Picture name="unrecorded-treasures" />
 
 On the acquisition date, the acquirer recognizes all identifiable assets acquired and liabilities assumed, generally at fair value, even items the acquiree never recorded. A few items, such as income taxes, employee benefits, and leases, follow their own standards instead of fair value. Contract assets and contract liabilities from the acquiree's revenue contracts are one such exception: the acquirer measures them under ASC 606 as if it had originated the contracts itself (ASU 2021-08).
 
@@ -203,7 +203,7 @@ The acquirer generally measures assets acquired and liabilities assumed at fair 
 
 ### Reacquired Rights {/* #reacquired-rights */}
 
-<Picture name="note-swap" />
+<Picture name="franchise-comes-home" />
 
 Sometimes the acquiree holds a right that the acquirer itself granted before the combination, such as a franchise, a license to use the acquirer's trade name, or a technology license. Once the deal closes, the acquirer has bought that right back. It recognizes the **reacquired right** as an intangible asset separately from goodwill, under two rules that differ from those for other intangibles. The right is measured on the basis of the **remaining contractual term** of the contract, without the renewals that market participants would expect, so it is an exception to fair value measurement. And it is amortized over that same remaining contractual term. If the contract's terms are favorable or unfavorable compared with current market terms, the acquirer also recognizes a gain or loss on settling that preexisting relationship, separately from the business combination.
 
@@ -255,7 +255,7 @@ The acquisition method measures each acquired asset at fair value based on its u
 
 ### Contingencies and Indemnification Assets {/* #contingencies-and-indemnification-assets */}
 
-<Picture name="gavel" />
+<Picture name="lawsuit-comes-along" />
 
 An acquiree's contingencies, such as a pending lawsuit or a warranty dispute, follow their own recognition rule. If the acquisition-date fair value of an asset or liability arising from a contingency can be determined during the measurement period, the acquirer recognizes it at that fair value. This can put on the balance sheet a liability that ASC 450 would not accrue, such as a lawsuit whose loss is only reasonably possible, because the fair value reflects the chance of losing. If the fair value cannot be determined, the acquirer recognizes the item only if it is probable that the asset existed or the liability had been incurred at the acquisition date and the amount can be reasonably estimated. Otherwise nothing is recognized at the acquisition date, and the contingency is accounted for afterward under ASC 450.
 
@@ -359,7 +359,7 @@ The consideration transferred is the acquisition-date fair value of what Panda g
 
 ### Example: Bear Co. Acquires Cub Entertainment {/* #example-bear-co-acquires-cub-entertainment */}
 
-<Picture name="projector" />
+<Picture name="acquire-film-studio" />
 
 On July 1, Bear Co. acquires 100% of Cub Entertainment. Bear Co. pays \$500,000 in cash, issues 20,000 shares of its \$1 par common stock with a fair value of \$30 per share, and agrees to an earn-out payable if Cub's revenue exceeds a target, with a fair value of \$80,000. Bear Co. also pays its investment bank \$45,000 in advisory fees.
 
@@ -611,7 +611,7 @@ U.S. GAAP requires the NCI to be measured at its **acquisition-date fair value**
 
 ### Example: Bear Co. Acquires 80% of Grizzly Inc. {/* #example-bear-co-acquires-80-of-grizzly-inc */}
 
-<Picture name="stake" />
+<Picture name="eighty-percent-stake" />
 
 On January 1, Bear Co. pays \$720,000 in cash for 80% of Grizzly Inc. Grizzly's identifiable assets have a fair value of \$1,100,000 and its liabilities \$250,000, so its identifiable net assets are \$850,000. The fair value of the 20% NCI is \$175,000.
 

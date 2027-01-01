@@ -97,7 +97,7 @@ An option is the right, but not the obligation, to buy (a call) or sell (a put) 
 
 ## Freestanding and Embedded Derivatives {/* #freestanding-and-embedded-derivatives */}
 
-<Picture name="contract" />
+<Picture name="hidden-in-the-host" />
 
 A **freestanding derivative** is a separate contract, such as a purchased option, a commodity forward, or a swap. It is recognized at fair value.
 
@@ -345,7 +345,7 @@ A fair value hedge covers changes in the fair value of a recognized asset or lia
 
 ## Fair Value Hedges {/* #fair-value-hedges */}
 
-<Picture name="shield" />
+<Picture name="swap-partners" />
 
 A fixed-rate borrower has a fair value exposure: if market rates fall, its fixed-rate debt becomes more expensive relative to the market, and the debt's fair value rises. A **receive-fixed, pay-variable** swap converts the debt to variable rate, so the borrower's interest cost floats with the market, and changes in the debt's fair value are offset by opposite changes in the swap's fair value.
 

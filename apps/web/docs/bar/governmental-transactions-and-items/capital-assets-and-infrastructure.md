@@ -49,7 +49,7 @@ Works of art and historical treasures are generally capitalized. The exception i
 
 ### Donated Items for Noncapitalized Collections {/* #donated-items-for-noncapitalized-collections */}
 
-<Picture name="painting-gift" />
+<Picture name="donated-artwork" />
 
 A government that chooses not to capitalize a collection still has to account for what it adds to it. Leaving the collection off the statement of net position does not leave its additions out of the statement of activities.
 
@@ -115,7 +115,7 @@ Governmental funds focus on current financial resources, so the General Fund rep
 
 ## Initial Measurement {/* #initial-measurement */}
 
-<Picture name="scale" />
+<Picture name="cost-to-place-asset" />
 
 Capital assets are recorded at **historical cost**, including the charges needed to place the asset into its intended location and condition, such as freight, site preparation, and professional fees. Donated capital assets, and assets received in a service concession arrangement, are recorded at **acquisition value**: the price that would be paid to acquire an asset with equivalent service potential on the acquisition date (an entry price, not fair value).
 
@@ -258,7 +258,7 @@ Depreciation is charged to the function that uses the asset. The fire station's 
 
 ### Changes in Useful Life {/* #changes-in-useful-life */}
 
-<Picture name="hourglass" />
+<Picture name="school-bus-lasts-longer" />
 
 Useful lives and salvage values are estimates, and estimates change. After years of use, a government may find that a building will wear out sooner than planned, or that a renovation will make equipment last longer. Under GASB 100, a change in an asset's useful life or salvage value is a change in accounting estimate, applied **prospectively**: the carrying amount at the date of the change, less the revised salvage value, is spread over the revised remaining life. Depreciation already recorded is not restated, and no catch-up adjustment is made.
 
@@ -290,6 +290,8 @@ Depreciation for Years 1 through 8 was (\$4,800,000 - \$300,000) ÷ 30 = \$150,0
 ### Intangible Assets With Indefinite Useful Lives {/* #intangible-assets-with-indefinite-useful-lives */}
 
 Most intangible assets are used up on a schedule set by a contract or by technology, but a few are not. Under GASB 51, an intangible asset has an **indefinite useful life** when no legal, contractual, regulatory, technological, or other factor limits its useful life. A permanent right-of-way easement is the usual example. An intangible asset with an indefinite useful life is not amortized.
+
+<Picture name="water-right" />
 
 An intangible asset that comes from a legal or contractual right, such as a water right granted for a fixed term, has a useful life no longer than the term of the right. Renewal periods may be counted in its useful life only if there is evidence that the government will seek renewal and be able to achieve it, and any outlays needed to renew are nominal compared with the service capacity the renewal provides. A right that can be renewed only by paying something close to its market price does not qualify.
 
@@ -560,7 +562,7 @@ Net capital assets are historical cost less accumulated depreciation and amortiz
 
 ## Infrastructure and the Modified Approach {/* #infrastructure-and-the-modified-approach */}
 
-<Picture name="paving" />
+<Picture name="pavement-crew" />
 
 GASB 34 offers an alternative to depreciation for **eligible infrastructure assets** that are part of a network or subsystem. Under the **modified approach**, the government does not depreciate the network. It expenses the costs of preserving it instead, on the theory that a road kept in the same condition year after year has not been "used up."
 
@@ -659,7 +661,7 @@ Physical damage is measured with the restoration cost approach. Restoration cost
 
 ### Other Measurement Approaches {/* #other-measurement-approaches */}
 
-<Picture name="law-books" />
+<Picture name="flooded-school" />
 
 The restoration cost approach fits physical damage, where a repaired asset goes back to doing the same job. When a new law, regulation, or technology instead reduces how much an asset can do, the **service units approach** measures the loss. The government compares the service units the asset can provide (its capacity in seats, beds, or gallons treated, say) before and after the change, and the impairment loss is the carrying amount times the share of service units lost.
 

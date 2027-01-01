@@ -5,7 +5,7 @@ description: "Materials mix and yield variances, and sales price, volume, mix, a
 
 # Mix, Yield, and Sales Variances
 
-<Picture name="budget-blueprint-desk" />
+<Picture name="recipe-yield" />
 
 [Variance Analysis](./variance-analysis.md) split the static budget variance into a sales volume variance and a flexible budget variance, and broke the cost side down into price and quantity variances for materials, labor, and overhead. This chapter carries the analysis one step further on each side and then puts the variances to work. On the cost side, when a product blends inputs that can substitute for one another, the quantity variance splits into a mix variance and a yield variance. On the revenue side, sales variances explain why revenue or contribution margin missed the budget: the prices charged, the number of units sold, and, for a company with several products, the mix of products sold. These are the variances that tell a manager whether a price cut paid off, or why a sales team that hit its unit target still left profit short.
 
@@ -204,7 +204,7 @@ The budgeted mix was 60% Alpha and 40% Beta. The actual mix was 50% of each.
 | **Quantity:** (11,000 - 10,000) × budget % × budgeted CM | 1,000 × 60% × \$16 = \$9,600 F | 1,000 × 40% × \$30 = \$12,000 F | \$21,600 F |
 | **Volume (mix + quantity):** (actual - budgeted units) × budgeted CM | (5,500 - 6,000) × \$16 = \$8,000 U | (5,500 - 4,000) × \$30 = \$45,000 F | \$37,000 F |
 
-<Picture name="calculator-tape" />
+<Picture name="two-product-display" />
 
 To check the result, budgeted CM was (6,000 × \$16) + (4,000 × \$30) = \$216,000. Actual CM was 5,500 × (\$42 - \$24) + 5,500 × (\$58 - \$30) = \$99,000 + \$154,000 = \$253,000, where \$24 and \$30 are the budgeted variable costs. The \$37,000 increase equals the price variance (\$0) plus the volume variance (\$37,000). A shortcut confirms the quantity variance: the budgeted average CM was \$216,000 ÷ 10,000 = \$21.60 per unit, and 1,000 extra units × \$21.60 = \$21,600.
 
@@ -285,7 +285,7 @@ The sales quantity variance is (total actual units - total budgeted units) × bu
 
 ### Market Size and Market Share Variances {/* #market-size-and-market-share-variances */}
 
-<Picture name="stake" />
+<Picture name="market-pie-growing" />
 
 The sales quantity variance says that a company sold more or fewer units than planned, but not why. When industry data is available, it splits into a **market size variance**, the effect of the whole market growing or shrinking, and a **market share variance**, the effect of winning or losing a share of it. The first is largely outside management's control; the second measures how the company did against its competitors.
 
@@ -441,7 +441,7 @@ A variance is charged to the manager who could have influenced it, which is not 
 
 ### Interrelated Variances {/* #interrelated-variances */}
 
-<Picture name="dominoes" />
+<Picture name="rookie-crew" />
 
 Variances often have one cause that shows up in several places. Panda's labor variances in [Variance Analysis](./variance-analysis.md#direct-labor-variances) are a small example. The \$525 favorable rate variance suggests a crew paid less than standard, perhaps a less experienced one. The same crew took 50 hours longer than standard, which cost \$900 of labor efficiency and, because overhead is applied on labor hours, \$400 of variable overhead efficiency. Judged together, the cheaper crew cost Panda \$775 (\$900 + \$400 - \$525).
 

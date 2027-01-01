@@ -147,7 +147,7 @@ An equity-classified award to a nonemployee is measured at its grant-date fair v
 
 ### Employee Stock Purchase Plans {/* #employee-stock-purchase-plans */}
 
-<Picture name="shares" />
+<Picture name="payday-share-plan" />
 
 Many companies let employees buy shares through payroll withholding, usually at a discount. An employee stock purchase plan (ESPP) falls within ASC 718, but a plan that gives employees nothing more than any shareholder could get is **noncompensatory**, and no cost is recognized for it. A plan is noncompensatory only if it meets all three of these conditions:
 
@@ -412,7 +412,7 @@ Total cost was 3,000 × \$40 = \$120,000, and Grizzly recognized a deferred tax 
 
 ## Liability-Classified Awards {/* #liability-classified-awards */}
 
-<Picture name="cash" />
+<Picture name="settled-in-cash" />
 
 An award is **liability-classified** when the entity must, or can be required to, settle it in **cash** or other assets. Cash-settled **stock appreciation rights (SARs)** and phantom stock plans are the common examples. Shares the employee can put back to the company for cash within six months after the shares are issued are also liabilities, because the employee never bears the risks and rewards of owning them for a reasonable period.
 
@@ -734,7 +734,7 @@ When an entity estimates forfeitures, a change in the estimate is recognized thr
 
 ## Modifications {/* #modifications */}
 
-<Picture name="pen-change" />
+<Picture name="underwater-options" />
 
 A **modification** is any change to the terms of an award, such as lowering the exercise price of options that are underwater (a **repricing**) or extending the time to exercise. ASC 718 treats it as an exchange of the original award for a new one, and the extra value given to the employee is extra compensation:
 

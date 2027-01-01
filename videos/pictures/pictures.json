@@ -5401,7 +5401,7 @@
     "bears": [
       "brown"
     ],
-    "shows": "A brown bear in a green apron sits on the floor and puts together a small wooden stool, with three finished stools behind it that look straighter from left to right."
+    "shows": "A brown bear in a green apron sits on the ground and puts together a small wooden stool, beside a short row of three finished wooden stools. No floor, no platform, and no tile under them."
   },
   "plan-stress-test": {
     "shape": "square",
@@ -5708,7 +5708,7 @@
   },
   "whole-city-model": {
     "shape": "square",
-    "shows": "A round model of a small town on one big tile, with a town hall, a road with a bridge, a water tower, a park, and a fire station, seen from above."
+    "shows": "A round model of a small town on one big tile, with a white town hall in the middle, a gray road around it, a water tower, a park with green trees, and a fire station with a green door, seen from above. No river, no lake, and no water."
   },
   "owed-to-pension-fund": {
     "shape": "square",
@@ -5881,7 +5881,7 @@
   },
   "water-right": {
     "shape": "square",
-    "shows": "A small river that flows past a stone marker with a green seal on it, with a wooden water gate and a full bucket on its bank."
+    "shows": "A small stream of calm pale green water that flows past a gray stone marker with a green seal on it, with a wooden water gate and a wooden bucket full of green water on its bank, all on one square tile. The water is green, never blue."
   },
   "pavement-crew": {
     "shape": "square",
@@ -6279,7 +6279,7 @@
     "bears": [
       "panda"
     ],
-    "shows": "A giant panda in a green jacket at an airport-like exchange counter holds three coins of different shapes, one round, one with a square hole, and one with eight sides."
+    "shows": "A giant panda in a green jacket stands behind a small white exchange counter and looks at three big coins that stand upright on the counter in a row, one round and dark gray, one light gray with a square hole in its middle, and one brown with eight sides."
   },
   "three-coin-purses": {
     "shape": "square",
@@ -6328,9 +6328,10 @@
   "sells-and-stays": {
     "shape": "square",
     "bears": [
-      "panda"
+      "brown",
+      "polar"
     ],
-    "shows": "A giant panda in a charcoal suit hands over the deed of a white office building and then sits back down at its own desk inside, seen through a cut-away wall."
+    "shows": "A brown bear in a charcoal suit sits at its own desk inside a small white office, seen through a cut-away wall, and hands the rolled deed of the building across the desk to a polar bear in a gray suit who stands in front of it. A green plant and a full bookcase show that the brown bear is staying."
   },
   "lease-agreement-clues": {
     "shape": "square",

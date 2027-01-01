@@ -5,7 +5,7 @@ description: "Remeasurement by the temporal method, highly inflationary economie
 
 # Foreign Currency Remeasurement and Consolidation
 
-<Picture name="globe" />
+<Picture name="parent-abroad" />
 
 [Foreign Currency Translation](./foreign-currency-translation.md) showed how a subsidiary whose functional currency is its local currency is translated into dollars, with the translation adjustment in other comprehensive income (OCI). Not every subsidiary fits that pattern. A Mexican subsidiary that sells mainly to U.S. customers and is financed in dollars by its parent keeps its books in pesos, but its business runs in dollars, so its functional currency is the dollar. Its statements are **remeasured** instead, to give the dollar amounts it would have reported had it kept its books in dollars from the start, and the exchange rate effect goes to net income. The same happens, whatever the indicators say, to a subsidiary in a highly inflationary economy. Because the two methods send exchange rate effects to different places, applying the wrong one misstates both net income and OCI.
 
@@ -103,7 +103,7 @@ Under the temporal method, monetary items (cash and amounts to be received or pa
 
 ### Example: Bear Co. Remeasures Panda Industries {/* #example-bear-co-remeasures-panda-industries */}
 
-<Picture name="conveyor" />
+<Picture name="peso-factory-ships-north" />
 
 Bear Co. owns 100% of Panda Industries, a subsidiary in Mexico that keeps its books in pesos (MXN). Panda sells mainly to U.S. customers and is financed in dollars by Bear Co., so its functional currency is the U.S. dollar.
 
@@ -288,7 +288,7 @@ Under the temporal method, a nonmonetary item takes the rate on the date of the 
 
 ## Highly Inflationary Economies {/* #highly-inflationary-economies */}
 
-<Picture name="price-basket" />
+<Picture name="money-by-the-wheelbarrow" />
 
 Translation at current rates works only when the functional currency holds its value reasonably well. Suppose a subsidiary bought a building for 10,000,000 local currency units (LCU) when one LCU was worth \$0.10, so the building cost \$1,000,000. After three years of high inflation, the LCU is worth \$0.04. Translated at the current rate, the building would appear at \$400,000, eroded by the currency alone (the "disappearing plant" problem).
 
@@ -383,7 +383,7 @@ When a subsidiary keeps its books in a local currency that is neither its functi
 
 ### Example: Cub Entertainment {/* #example-cub-entertainment */}
 
-<Picture name="projector" />
+<Picture name="three-currency-studio" />
 
 Cub Entertainment operates in Hong Kong and keeps its books in Hong Kong dollars (HK\$), but its business is tied to the Japanese market, so its functional currency is the yen. Its parent, Bear Co., reports in U.S. dollars. Cub began operations on January 1, Year 1, when it issued common stock for HK\$1,000,000 and bought equipment for HK\$600,000 in cash. During the year it earned cash revenues of HK\$800,000, paid cash expenses of HK\$500,000, and recorded depreciation of HK\$60,000. At December 31 it has cash of HK\$700,000, equipment, net, of HK\$540,000, no liabilities, and retained earnings of HK\$240,000.
 

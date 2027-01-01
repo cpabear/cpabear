@@ -5,7 +5,7 @@ description: "Expenditures under modified accrual and expenses under accrual, an
 
 # Expenditures and Expenses
 
-<Picture name="two-books" />
+<Picture name="cash-out-vs-used-up" />
 
 Governments report two different measures of what they spend. Governmental funds report **expenditures**: decreases in current financial resources, recognized on the modified accrual basis. The government-wide statements and proprietary funds report **expenses**: the cost of economic resources used up, recognized on the accrual basis. Buying a \$500,000 fire truck with a 10-year life and no salvage value is a \$500,000 expenditure this year but only \$50,000 of expense per year over its life.
 
@@ -30,7 +30,7 @@ If a question says "General Fund" or "governmental fund," think expenditures. If
 
 ## Expenditures Under Modified Accrual {/* #expenditures-under-modified-accrual */}
 
-<Picture name="packages" />
+<Picture name="goods-received" />
 
 The general rule is that an expenditure is recognized when the related **fund liability is incurred**: when the goods are received or the services are performed. Most expenditures (salaries, utilities, supplies under the purchase method) follow this rule, just as they would under accrual.
 
@@ -335,7 +335,7 @@ The capital outlay expenditure is recognized as the contractor performs and bill
 
 ### Pass-Through Grants {/* #pass-through-grants */}
 
-<Picture name="moves-cash" />
+<Picture name="state-aid-river" />
 
 Governments often receive grant money that they must hand on to others. A state education grant may flow through a county to its school districts, or a federal housing grant through a city to local nonprofit organizations. The government in the middle is the recipient, and the entities it pays are subrecipients.
 
@@ -556,7 +556,7 @@ Start from the fund's expenditures of \$3,092,000. Remove the \$240,000 capital 
 
 ### Short-Term Leases {/* #short-term-leases */}
 
-<Picture name="calendar" />
+<Picture name="rented-stage-for-summer" />
 
 Not every rental creates a lease liability. GASB 87 exempts **short-term leases**: leases whose maximum possible term under the contract, at commencement, is 12 months or less, **including any options to extend**, however likely or unlikely their exercise. A short-term lease creates no lease asset and no lease liability. The lessee reports its payments as outflows of resources based on the contract's payment provisions, as expenditures in a governmental fund and as expenses government-wide, so no conversion adjustment is needed.
 

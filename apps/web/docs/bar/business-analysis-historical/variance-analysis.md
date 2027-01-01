@@ -589,7 +589,7 @@ The spending variance is \$184,500 - \$180,000 = \$4,500 unfavorable: Panda spen
 
 #### The Denominator Level and Variable Costing {/* #the-denominator-level-and-variable-costing */}
 
-<Picture name="factory-machine" />
+<Picture name="half-used-plant" />
 
 The production volume variance depends on a choice made before the period begins: the **denominator level** used to set the fixed overhead rate. **Theoretical capacity** assumes the plant runs at full speed with no downtime, an ideal it never reaches. **Practical capacity** allows for unavoidable downtime such as maintenance, setups, and holidays. **Normal capacity utilization** is the average demand expected over several years, and **master-budget capacity utilization** is the demand expected for the current period, the level Panda uses. The same budgeted fixed overhead spread over a larger denominator gives a lower rate, so when output falls short of the denominator, the production volume variance is larger. That is the argument for practical capacity: it shows the cost of capacity the business has but does not use, which managers can act on, while a denominator set to expected demand buries that cost in a higher rate.
 

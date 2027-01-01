@@ -38,7 +38,7 @@ A non-GAAP measure starts from a GAAP amount and adds or removes items to highli
 
 ### EBITDA {/* #ebitda */}
 
-<Picture name="calculator-tape" />
+<Picture name="stripped-layers" />
 
 EBITDA (earnings before interest, taxes, depreciation, and amortization) removes the effects of financing decisions (interest), tax jurisdictions (taxes), and noncash cost allocations (depreciation and amortization). The result is a rough measure of operating earning power that is easier to compare across companies with different capital structures.
 
@@ -148,7 +148,7 @@ EBITDA starts from net income and adds back interest, income taxes, depreciation
 
 #### Net Debt and Net Leverage {/* #net-debt-and-net-leverage */}
 
-<Picture name="cash" />
+<Picture name="net-debt-balance" />
 
 Lenders and analysts often measure leverage on **net debt** rather than total debt. Net debt is total debt less cash and cash equivalents, on the reasoning that a company could use its cash to pay down debt today. Like EBITDA, it has no GAAP definition, so each loan agreement or company spells out what counts. Definitions usually include both the current and the noncurrent portions of borrowings, some add finance lease liabilities, and many subtract only unrestricted cash, since cash set aside for a specific purpose cannot repay the loan.
 
@@ -261,7 +261,7 @@ Under Kodiak's definition, free cash flow is \$560,000 - \$210,000 = \$350,000, 
 
 ### Core Earnings and Adjusted Net Income {/* #core-earnings-and-adjusted-net-income */}
 
-<Picture name="gavel" />
+<Picture name="one-off-storm" />
 
 Both measures try to show sustainable earning power. **Core earnings** remove gains and losses that are not expected to recur, such as gains on asset sales, impairment charges, and litigation settlements. **Adjusted net income** removes similar items on an **after-tax** basis, so the result is still a bottom-line figure.
 
@@ -442,7 +442,7 @@ A non-GAAP measure may add or remove amounts, but it may not change the accounti
 
 ### Key Performance Indicators in MD&A {/* #key-performance-indicators-in-mda */}
 
-<Picture name="shops" />
+<Picture name="same-store-shop" />
 
 Same-store sales, subscriber counts, and customer retention rates are not non-GAAP financial measures, so Regulation G and Item 10(e) do not apply to them. Their disclosure still has rules. In 2020 the SEC issued interpretive guidance on MD&A that covers key performance indicators (KPIs) and other metrics that management uses to run the business. When a company presents such a metric in MD&A, the SEC generally expects it to come with three things: a clear definition of the metric and how it is calculated, a statement of why the metric gives investors useful information, and a statement of how management uses it to manage or monitor the business. If the metric rests on estimates or assumptions, the company should consider describing them too.
 
@@ -574,7 +574,7 @@ The employee turnover rate is separations ÷ average headcount. Average headcoun
 
 ### Partial and Total Factor Productivity {/* #partial-and-total-factor-productivity */}
 
-<Picture name="factory-machine" />
+<Picture name="worker-and-machine" />
 
 Labor productivity is a **partial productivity** measure: it divides output by a single input. Partial measures are easy to compute and to benchmark, but they can mislead when one input replaces another. A plant that buys a faster machine, or starts buying a part it used to make, needs fewer labor hours for the same output, so its labor productivity rises even if the total cost of its inputs does not fall.
 
@@ -765,7 +765,7 @@ Benchmarking compares an entity's measures with a reference point: its own resul
 | **External (competitive)** | Compares the entity with direct competitors or industry averages | Bear Co. compares its EBITDA margin with the industry median of 22%. |
 | **Functional** | Compares one function or process with best-in-class performers, even in other industries | Polar Inc. studies a leading online retailer's warehouse operations to improve its own order fulfillment. |
 
-<Picture name="race-winner" />
+<Picture name="height-chart-rivals" />
 
 A competitor analysis follows a simple sequence:
 

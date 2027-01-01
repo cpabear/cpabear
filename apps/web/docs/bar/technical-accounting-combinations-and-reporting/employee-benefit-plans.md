@@ -5,7 +5,7 @@ description: "Pension and 401(k) plan financial statements: net assets, changes,
 
 # Financial Statements of Employee Benefit Plans
 
-<Picture name="retired" />
+<Picture name="plan-trust-building" />
 
 A pension plan is a separate legal entity, usually a trust, that holds assets for employees and pays them benefits. It issues its own financial statements, separate from those of the employer that sponsors it. These plan-level statements answer a participant's basic question: are there enough assets to pay the benefits? **ASC 960** covers defined benefit pension plans and **ASC 962** covers defined contribution pension plans. The 2027 BAR blueprint (Area II, Group K) asks you to identify the required statements for each kind of plan, recall the note disclosures, and prepare the two core statements: the **statement of net assets available for benefits** and the **statement of changes in net assets available for benefits**. This chapter explains how the two kinds of plan differ, walks through each statement with an example, and then covers the disclosures.
 
@@ -135,7 +135,7 @@ Defined benefit pension plans that report under ASC 960, and other employee bene
 
 ## Measuring Plan Assets {/* #measuring-plan-assets */}
 
-<Picture name="share-price" />
+<Picture name="plan-investments" />
 
 Plan investments are reported at **fair value**, and changes in fair value are part of the plan's activity for the year. Fair value measurement follows ASC 820: publicly traded stocks, Treasury securities, and mutual funds with published daily prices are Level 1; corporate bonds priced from observable market inputs are Level 2; real estate partnerships, private equity, and similar holdings valued with unobservable inputs are Level 3. Investments such as hedge funds or collective trusts may be measured at net asset value (NAV) as a practical expedient, and those are not categorized in the hierarchy.
 
@@ -194,7 +194,7 @@ Plan investments are reported at fair value under ASC 820, and the plan disclose
 
 ### Contributions Receivable {/* #contributions-receivable */}
 
-<Picture name="check" />
+<Picture name="withheld-not-yet-sent" />
 
 Plan statements are prepared on the accrual basis, so contributions owed to the plan at year-end are assets even though the cash arrives later. Participant contributions withheld from pay but not yet sent to the plan are the simplest case. Employer contributions take more judgment. A contribution is receivable when it is due to the plan at the reporting date under a legal or contractual requirement or under a formal commitment by the employer. Evidence of a formal commitment includes any of these:
 
@@ -788,7 +788,7 @@ When forfeitures reduce the employer's contribution, the plan reports as employe
 
 ## Note Disclosures {/* #note-disclosures */}
 
-<Picture name="notes" />
+<Picture name="plan-booklet-readers" />
 
 The notes explain the plan to participants and regulators. Most disclosures apply to both kinds of plan:
 
