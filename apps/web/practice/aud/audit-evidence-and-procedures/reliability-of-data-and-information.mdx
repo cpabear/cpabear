@@ -69,6 +69,18 @@ The total of Bear Co.'s receivables aging report agrees with the general ledger.
 
 The most direct procedure for testing the accuracy of data is to select items and agree their key fields, such as date, amount, customer, and description, to the original source documents. In an aging report, the date decides the aging category, so the auditor agrees a selection of invoices, with their aging categories, to the invoices and shipping documents. The selection should reach different customers, aging categories, and dollar ranges, plus any large or unusual items. A total that agrees with the ledger shows that the report is complete in total, but not that each invoice sits in the right category.
 
+```drawing
+id: FIG-AUD-00985
+# The total agrees, and the categories can still be wrong
+text: Two bars of the same length for Bear's receivables. By invoice date, a large part is old. In the report, a smaller part is, because some old invoices are shown as newer. The total is the same.
+stack max=100 By invoice date
+- gray 60 Newer
+- green 40 Older
+stack max=100 In the aging report
+- gray 78 Newer
+- green 22 Older
+```
+
 </MultipleChoice>
 
 ## Validating Search or Query Criteria {/* #validating-search-or-query-criteria */}
@@ -153,6 +165,19 @@ Panda Industries' system numbers each cash receipt when it is recorded, and the 
 
 Totals and record counts can agree with the system while items are missing from both, so the auditor also tests completeness more finely. Record counts compared with the system's log find missing or duplicated records, date range coverage finds truncated periods, and sequence gap analysis finds missing or renumbered documents. All three compare the data with Panda's own records, and a payment that was never recorded is in none of them. Cross-referencing the population to an independent source, here the deposits on Panda's bank statements, finds items recorded in one place but missing from the other.
 
+```drawing
+id: FIG-AUD-00989
+# A payment never recorded leaves no gap in the numbers
+text: Two lists. The bank statement shows a deposit that is not in the cash receipts journal. Going from the bank's deposits to the journal finds it.
+svg h=350
+<text x="0" y="38" font-weight="600">Bank deposits</text><path d="M0 58H560" stroke="var(--text)" stroke-width="3" /><text x="1120" y="38">Cash receipts journal</text><path d="M1120 58H1680" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="560" height="40" fill="var(--line)" /><rect x="1120" y="78" width="560" height="40" fill="var(--line)" /><path d="M574 98H1106M1092 86L1106 98L1092 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="560" height="40" fill="var(--green)" /><rect x="1122" y="136" width="556" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M574 154H1106M1092 142L1106 154L1092 166" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="190" width="560" height="40" fill="var(--line)" /><rect x="1120" y="190" width="560" height="40" fill="var(--line)" /><path d="M574 210H1106M1092 198L1106 210L1092 222" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="246" width="560" height="40" fill="var(--line)" /><rect x="1120" y="246" width="560" height="40" fill="var(--line)" /><path d="M574 266H1106M1092 254L1106 266L1092 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="560" height="40" fill="var(--line)" /><rect x="1120" y="302" width="560" height="40" fill="var(--line)" /><path d="M574 322H1106M1092 310L1106 322L1092 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small The journal's own numbers run on without a gap.
+[phone]
+svg h=350
+<text x="0" y="38" font-weight="600">Bank deposits</text><path d="M0 58H290" stroke="var(--text)" stroke-width="3" /><text x="470" y="38">Cash receipts journal</text><path d="M470 58H760" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="290" height="40" fill="var(--line)" /><rect x="470" y="78" width="290" height="40" fill="var(--line)" /><path d="M304 98H456M442 86L456 98L442 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="290" height="40" fill="var(--green)" /><rect x="472" y="136" width="286" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M304 154H456M442 142L456 154L442 166" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="190" width="290" height="40" fill="var(--line)" /><rect x="470" y="190" width="290" height="40" fill="var(--line)" /><path d="M304 210H456M442 198L456 210L442 222" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="246" width="290" height="40" fill="var(--line)" /><rect x="470" y="246" width="290" height="40" fill="var(--line)" /><path d="M304 266H456M442 254L456 266L442 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="290" height="40" fill="var(--line)" /><rect x="470" y="302" width="290" height="40" fill="var(--line)" /><path d="M304 322H456M442 310L456 322L442 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small The journal's own numbers run on without a gap.
+```
+
 </MultipleChoice>
 
 ## Spreadsheets and Other User-Developed Tools {/* #spreadsheets-and-other-user-developed-tools */}
@@ -183,6 +208,23 @@ What amount should the auditor compute as Cub's allowance for credit losses?
   > Recomputed from the tested inputs: \$20,000 + \$24,000 + \$25,000 + \$64,000 = \$133,000, with \$250,000 × 10% in place of the typed-in value and the over-90 row included.
 
 A spreadsheet total that agrees with the ledger proves little, because the ledger entry was made from the spreadsheet. The auditor agrees the inputs to their sources, which was done here, then recomputes the result and looks for typed-in values and formula errors. Two errors appear: the 61-90 days cell shows a typed-in \$18,000 instead of \$250,000 × 10% = \$25,000, and the total's range stops before the over-90 row. Recomputed, the allowance is \$20,000 + \$24,000 + \$25,000 + \$64,000 = \$133,000, so the recorded \$62,000 is understated by \$71,000. Last year's allowance does not enter the computation.
+
+```drawing
+id: FIG-AUD-00990
+# What the two errors left out of the allowance
+text: A running total: Recorded, $62,000; typed-in cell, plus $7,000; row not added, plus $64,000; recomputed, $133,000.
+bridge h=360 $
+- (start) Recorded | 62000
+- Typed-in // cell | 7000
+- Row not // added | 64000
+- (total) Recomputed | 133000
+[phone]
+table | Amount
+- Recorded | $62,000
+- Typed-in cell | __7,000__
+- Over 90 days, not added | __64,000__
+- (total) Recomputed | $133,000
+```
 
 </MultipleChoice>
 
@@ -225,6 +267,16 @@ Polar Inc. estimates its warranty reserve with its own machine learning model. T
   > Comparing the output with an independent expectation is a separate step that tests the result, not how the model reached it.
 
 Information produced with technology is only as reliable as its inputs, its logic, and the controls over it. The typical procedures are to understand the technology, validate the inputs, test the processing, assess the controls, compare the outputs with independent expectations, and involve specialists for complex models. Testing the processing means recalculating or reperforming what the tool does, where possible. Agreeing input data to claim forms validates inputs, evaluating change approval assesses controls, and comparing the estimate with an expectation compares outputs. Each is useful, but only recalculation tests the processing itself.
+
+```drawing
+id: FIG-AUD-00992
+# Only recalculating looks inside the model
+text: A timeline. Claims data: Agree to claim forms. Model: Recalculate. Estimate: Compare with past claims.
+timeline 0..2 pad=60
+- 0 w=420 Claims data ;; Agree to claim forms
+- 1 w=420 Model ;; __Recalculate__
+- 2 w=420 Estimate ;; Compare with past claims
+```
 
 </MultipleChoice>
 

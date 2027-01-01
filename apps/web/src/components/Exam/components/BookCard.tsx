@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 
@@ -8,12 +9,13 @@ import { RibbonIcon } from "../icons";
 // exam's has arrows on both sides of a large number in their place
 // (ExamShell.tsx). Set in book.css.
 
-/** Which question it is, a reminder to come back to it, and Ask AI. */
+/** Which question it is, a reminder to come back to it, the timer, and Ask AI. */
 export function CardHead(props: {
   number: number;
   total: number;
   reminder: boolean;
   onToggleReminder: () => void;
+  timer: ReactNode;
 }) {
   return (
     <div className="exam-card__head">
@@ -30,6 +32,7 @@ export function CardHead(props: {
       >
         <RibbonIcon />
       </button>
+      {props.timer}
       <AskButton />
     </div>
   );

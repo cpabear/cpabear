@@ -571,6 +571,15 @@ Kodiak Partners reports notes payable that averaged \$1,000,000 during Year 2, a
 
 Interest expense gives the auditor a view of debt that does not depend on the list of notes. The recorded notes should have cost about \$1,000,000 × 6% = \$60,000. Kodiak paid \$96,000, which at 6% is the interest on \$1,600,000. The likely reason is debt that Kodiak has not recorded, a failure of completeness. The auditor would ask for the loan agreements behind each payment, read the minutes for new borrowing, and confirm balances with every lender that Kodiak paid.
 
+```drawing
+id: FIG-AUD-01033
+# Kodiak pays interest on debt that its books do not show
+text: A bar. Interest paid: $96,000: $60,000 (6% of the $1,000,000 recorded) and $36,000 (6% of another $600,000).
+stack max=96000 Interest paid: $96,000
+- gray 60000 $60,000 ;; 6% of the $1,000,000 recorded
+- green 36000 __$36,000__ ;; 6% of another $600,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01906">
@@ -691,6 +700,26 @@ What amount should Panda report as revenue for Year 2?
 
 Three findings change revenue. The duplicate fails occurrence (minus \$50,000), the unrecorded December shipment fails completeness (plus \$30,000), and the January shipment fails cutoff (minus \$45,000): \$3,000,000 - \$50,000 + \$30,000 - \$45,000 = \$2,935,000. The bankrupt customer's sale happened, for the right amount and in the right year. Its problem is the valuation of the receivable, which Panda corrects through credit loss expense and the allowance.
 
+```drawing
+id: FIG-AUD-01034
+# Three findings change revenue, and the bankruptcy does not
+text: A running total: Recorded, $3,000,000; recorded twice, minus $50,000; left out, plus $30,000; shipped in Year 3, minus $45,000; Year 2 revenue, $2,935,000.
+bridge h=360 min=2800000 $
+- (start) Recorded | 3000000
+- Recorded // twice | -50000
+- Left out | +30000
+- Shipped in // Year 3 | -45000
+- (total) Year 2 // revenue | 2935000
+small The columns start at $2,800,000.
+[phone]
+table | Amount
+- Recorded | $3,000,000
+- Recorded twice | (50,000)
+- Left out | 30,000
+- Shipped in Year 3 | (45,000)
+- (total) Year 2 revenue | $2,935,000
+```
+
 </MultipleChoice>
 
 ---
@@ -764,6 +793,19 @@ Honeycomb & Hollow LLP audits both nonissuers and issuers, and its staff use the
   > Existence is in the PCAOB's list, where it is joined with occurrence as existence or occurrence.
 
 The PCAOB's five assertions are existence or occurrence, completeness, valuation or allocation, rights and obligations, and presentation and disclosure. The AICPA's list separates transactions from balances and names cutoff and classification on their own. In a PCAOB audit, recording next year's sale early is a failure of existence or occurrence, and recording this year's sale late is a failure of completeness. The ideas match, so an auditor who understands one list can use the other.
+
+```drawing
+id: FIG-AUD-01035
+# One AICPA name covers two PCAOB ones
+text: A table. Next year's sale, recorded early, AICPA: Cutoff; PCAOB: Existence or occurrence. This year's sale, recorded late, AICPA: Cutoff; PCAOB: Completeness.
+table The error | AICPA | PCAOB
+- Next year's sale, recorded early | Cutoff | __Existence or occurrence__
+- This year's sale, recorded late | Cutoff | __Completeness__
+[phone]
+table Cutoff error (AICPA) | PCAOB assertion
+- Next year's sale, early | __Existence or occurrence__
+- This year's sale, late | __Completeness__
+```
 
 </MultipleChoice>
 

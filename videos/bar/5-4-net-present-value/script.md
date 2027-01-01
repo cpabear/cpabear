@@ -3,7 +3,6 @@ number: 5.4
 title: Net present value: // only the cash that changes
 subtitle: What would be different if we said yes?
 bear: watering-can
-question: MCQ-BAR-00313
 ---
 
 ## The machine that got a no (hook)
@@ -170,31 +169,6 @@ recap
 ```
 
 So that's four questions, and then the math. [k1] Does this cash change if we say yes? [k1b] If it doesn't, leave it out. [k2] What goes out today? [k2b] Remember the old machine, after tax. [k3] What comes in every year? [k3b] Remember the tax shield. [k4] What comes back at the end? [k4b] Remember the working capital. [k5] Then bring it all to today, [k5b] and if it's above zero, say yes.
-
-## One from the book (question)
-
-Now one from the book. Panda is replacing a warehouse system, and it wants only the first of our numbers, what goes out on day one. There's a sale in it, and there's an item that's trying to fool you. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Panda needs $145,000 to start
-[left 55]
-table Panda's day one | Amount
-- @a New system, installed | $180,000
-- @b Sale of the old system | (30,000)
-- @c (quiet) Loss: $50,000 - $30,000 |
-- @d Tax saved, 25% × $20,000 | (5,000)
-- (total) @e Net initial outlay | $145,000
-[right]
-answers
-- @x1 $130,000 ;; Uses the book value
-- @ok $145,000
-- @x2 $150,000 ;; Skips the tax
-- @x3 $155,000 ;; Taxes a loss
-```
-
-[a] The new system is $180,000. [b] The old one sells for $30,000, so that comes off. [c] Its book value is $50,000, so that's a loss of $20,000. [d] The loss saves 25%, or $5,000, and that comes off, too. [e] [ok] $145,000. And the consultant was paid last year, so that's sunk. [x1] $130,000 takes off the book value, but nobody pays you book value. [x2] $150,000 stops at the sale and forgets the tax. [x3] $155,000 remembers the tax, but adds it, as if Panda had sold at a gain.
 
 ## Where to go next (outro)
 

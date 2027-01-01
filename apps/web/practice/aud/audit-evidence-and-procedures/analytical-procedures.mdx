@@ -27,6 +27,18 @@ The auditor of Polar Inc. uses 36 months of data to build a statistical model th
 
 The four types of analytical procedures, ranked by their typical precision, are trend analysis (lowest), ratio analysis (low to moderate), reasonableness tests (moderate to high), and regression analysis (highest). Polar's auditor fits a statistical model that predicts utilities expense from two drivers, machine hours and cold days, so the procedure is regression analysis. Precision is how close the expectation is likely to be to the correct amount, and a more precise expectation can detect smaller misstatements, so it provides more assurance. The 36 months of history are what the model learns from.
 
+```drawing
+id: FIG-AUD-00995
+# From the least precise type to the most
+text: A timeline. Trend. Ratio. Reasonableness test. Regression: Polar's model. A period: A more precise expectation.
+timeline 0..3 pad=60
+- 0 w=300 Trend
+- 1 w=300 Ratio
+- 2 w=380 Reasonableness test
+- 3 w=300 __Regression__ ;; Polar's model
+- span green 0..3 A more precise expectation
+```
+
 </MultipleChoice>
 
 ## Ratios That Point to Misstatements {/* #ratios-that-point-to-misstatements */}
@@ -48,6 +60,21 @@ Grizzly Inc.'s inventory turnover was 10.0 times in Year 1. In Year 2, sales are
 
 Inventory turnover is cost of goods sold divided by average inventory. Average inventory is (\$600,000 + \$1,200,000) ÷ 2 = \$900,000, so turnover is \$5,400,000 ÷ \$900,000 = 6.0 times, down from 10.0 times in Year 1. Inventory doubled while cost of goods sold did not keep pace. Obsolete goods that should have been written down, or quantities overstated in the count, produce that pattern, so the fall points the auditor toward the valuation and existence of inventory. Sales do not enter the ratio.
 
+```drawing
+id: FIG-AUD-00996
+# Average inventory goes into cost of goods sold six times
+text: Two bars. Cost of goods sold is $5,400,000, which is six pieces of $900,000. Average inventory, of $600,000 and $1,200,000, is one such piece.
+stack max=5400000 Cost of goods sold: $5,400,000
+- green 900000
+- green 900000
+- green 900000
+- green 900000
+- green 900000
+- green 900000
+stack max=5400000 Average of $600,000 and $1,200,000
+- gray 900000 $900,000
+```
+
 </MultipleChoice>
 
 ## Analytical Procedures Related to Revenue {/* #analytical-procedures-related-to-revenue */}
@@ -68,6 +95,17 @@ Kodiak Corp.'s plant can produce at most 80,000 units a year, and Kodiak buys no
   > This divides sales by the \$90 production cost, giving 130,000 units. Revenue is recorded at selling prices, so units sold are revenue divided by the \$130 selling price.
 
 Units sold come either from production or from inventory on hand. Recorded net sales imply \$11,700,000 ÷ \$130 = 90,000 units sold. Finished goods inventory fell by 9,000 - 5,000 = 4,000 units, so the plant had to produce 90,000 - 4,000 = 86,000 units, which is 86,000 - 80,000 = 6,000 more than it can make. Since Kodiak buys no finished goods, recorded sales are more than it could have made and sold, which suggests fictitious sales. The auditor treats the occurrence of revenue as a fraud risk and plans procedures that respond to it, such as examining shipping records for sales near year-end. The production cost per unit is not used.
+
+```drawing
+id: FIG-AUD-00997
+# Where could 90,000 units have come from?
+text: Bars to compare. Units sold, by the recorded sales: 90,000. Units that Kodiak could have sold: 84,000 (80,000 made, and 4,000 from stock) and 6,000.
+stack max=90000 Units sold, by the recorded sales
+- gray 90000 90,000
+stack max=90000 Units that Kodiak could have sold
+- gray 84000 84,000 ;; 80,000 made, and 4,000 from stock
+- green 6000 __6,000__
+```
 
 </MultipleChoice>
 
@@ -132,6 +170,17 @@ Polar Inc.'s repairs expense exceeds the auditor's expectation by \$85,000, more
 
 For a difference above the threshold, the auditor inquires of management, corroborates the explanation with evidence, and performs other procedures if it cannot be corroborated. Polar's controller offered a reason, but no work orders, invoices, or insurance claims support it, and the other procedures did not either. A difference that cannot be explained and corroborated means the procedure has not provided the planned assurance. The auditor treats the \$85,000 difference as a potential misstatement, evaluates it with the other misstatements found in the audit, and usually performs tests of details on the account, such as vouching recorded repairs to invoices.
 
+```drawing
+id: FIG-AUD-01000
+# The storm is a reason without any support
+text: Questions in order. Is the difference above the threshold? If no: Accept it. Do records support the storm damage? If yes: Accept the part that it explains. Do other procedures explain the difference? If yes: Accept the part that they explain. At the end: $85,000 is a potential misstatement.
+fork
+- Is the difference above the threshold? | No > Accept it
+- Do records support the storm damage? | Yes > Accept the part that it explains
+- Do other procedures explain the difference? | Yes > Accept the part that they explain
+- (end) $85,000 is a potential misstatement
+```
+
 </MultipleChoice>
 
 ## Worked Example {/* #worked-example */}
@@ -152,6 +201,25 @@ The auditor of Grizzly Inc. expected Year 2 revenue from 500 contracts at \$200 
   > This applies the \$220 fee to all 12 months. The fee was \$200 from January through August and \$220 only from September through December.
 
 The auditor refines the expectation for the corroborated price change: (500 × \$200 × 8) + (500 × \$220 × 4) = \$800,000 + \$440,000 = \$1,240,000. Recorded revenue of \$1,290,000 exceeds it by \$50,000, more than the \$35,000 threshold. The price increase explains only part of the difference. The auditor seeks an explanation for the remaining \$50,000, corroborates it, and performs other procedures if needed; a difference that stays unexplained is treated as a potential misstatement.
+
+```drawing
+id: FIG-AUD-01001
+# The higher fee explains less than half the gap
+text: A running total: Expected at $200 a month, $1,200,000; $20 more for 4 months, plus $40,000; still not explained, plus $50,000; recorded, $1,290,000. The $50,000 is above the $35,000 threshold.
+bridge h=360 min=1100000 $
+- (start) Expected at // $200 a month | 1200000
+- $20 more // for 4 months | +40000
+- Still not // explained | +50000
+- (total) Recorded | 1290000
+small The columns start at $1,100,000. The $50,000 is above the $35,000 threshold.
+[phone]
+table | Amount
+- Expected at $200 a month | $1,200,000
+- $20 more for 4 months | 40,000
+- Still not explained | 50,000
+- (total) Recorded | $1,290,000
+small The $50,000 is above the $35,000 threshold.
+```
 
 </MultipleChoice>
 

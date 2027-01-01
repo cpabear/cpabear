@@ -144,6 +144,19 @@ Kodiak Holdings LLC, a domestic LLC formed in 2020 with three members, elected o
 
 Default classification depends on the number of members, but elected classification does not. Kodiak Holdings elected to be taxed as a C corporation, and an LLC classified as a corporation stays one however many members it has, so it continues to file Form 1120 after June 1. To become a disregarded entity, it would have to elect that status on Form 8832, which the 60-month rule generally bars until January 1, 2029.
 
+```drawing
+id: FIG-REG-01024
+# The election outlasts two of the members
+text: A timeline. 2020: Three members. January 1, 2024: The election. June 1, 2026: Down to one member. January 1, 2029: Soonest another election can start. A period: Partnership. A period: C corporation.
+timeline 2020..2029.6
+- 2020 w=300 2020 ;; Three members
+- 2024 w=340 January 1, 2024 ;; The election
+- 2026.4 ^ w=460 June 1, 2026 ;; Down to one member
+- 2029 w=480 January 1, 2029 ;; Soonest another election can start
+- span gray 2020..2024 Partnership
+- span green 2024..2029 C corporation
+```
+
 </MultipleChoice>
 
 ## Elections {/* #elections */}
@@ -278,6 +291,21 @@ Which of the following changes in classification is generally a taxable event fo
 
 The regulations treat a classification election as a set of deemed transactions. Becoming a corporation is treated as a contribution of assets for stock, generally tax free under §351 because the owners control the corporation, followed, for a partnership, by a tax-free liquidating distribution of the stock. Leaving corporate status is treated as a complete liquidation: the corporation recognizes gain as if it had sold its assets at fair market value, and the members recognize gain or loss on their interests. That is why an LLC taxed as a C corporation that elects partnership status generally pays tax on the change.
 
+```drawing
+id: FIG-REG-01025
+# Becoming a corporation is tax free, and leaving is not
+text: Becoming a corporation: Assets go in for stock; The owners control it; No gain or loss. Leaving corporate status: Treated as a liquidation; The corporation is taxed on its gain; The members are taxed on theirs.
+buckets
+- Becoming a corporation
+  - Assets go in for stock
+  - The owners control it
+  - No gain or loss
+- Leaving corporate status
+  - Treated as a liquidation
+  - The corporation is taxed on its gain
+  - __=yellow The members are taxed on theirs__
+```
+
 </MultipleChoice>
 
 ## Why LLCs are popular {/* #why-llcs-are-popular */}
@@ -341,6 +369,17 @@ Morgan is the sole member of Honey Consulting LLC, a domestic LLC. In 2026, the 
 
 Identify the classification first. With no election, a single-member LLC is a disregarded entity, so Morgan reports the business on Schedule C and all \$90,000 of net profit is self-employment income; the \$40,000 he withdraws does not matter. With a valid S election, Morgan is an employee: his \$50,000 of wages are subject to payroll taxes rather than self-employment tax, and the remaining income passes through to him on a K-1 as income that is not self-employment income.
 
+```drawing
+id: FIG-REG-01026
+# What an S election does to the same $90,000
+text: Bars to compare. No election: the business is Morgan's own: $90,000 (all of it is self-employment income). S election: Morgan is also an employee: $50,000 (wages, with payroll taxes) and The rest (on a K-1, with neither tax).
+stack max=90000 No election: the business is Morgan's own
+- green 90000 $90,000 ;; All of it is self-employment income
+stack max=90000 S election: Morgan is also an employee
+- gray 50000 $50,000 ;; Wages, with payroll taxes
+- (hatch) 40000 The rest ;; On a K-1, with neither tax
+```
+
 </MultipleChoice>
 
 ## Advantages and disadvantages {/* #advantages-and-disadvantages */}
@@ -395,6 +434,16 @@ Grizzly Inc., a C corporation, is the only member of Grizzly Freight LLC, a dome
 
 With one member and no election, Grizzly Freight is a disregarded entity: it files no income tax return, and its income and deductions go on Grizzly Inc.'s Form 1120. For employment taxes, though, it is treated as a separate entity, so it is the employer of its 20 workers and reports their payroll taxes under its own employer identification number. Under state law it also keeps its liability protection.
 
+```drawing
+id: FIG-REG-01027
+# Disregarded for income tax, and for nothing else here
+text: Income tax: On Grizzly Inc.'s Form 1120. Payroll taxes: Its own, as the employer. State law: A company of its own.
+cards h=200
+- ![tax-return] Income tax ;; On Grizzly Inc.'s Form 1120
+- ![pay-stubs] Payroll taxes ;; __Its own, as the employer__
+- ![shield] State law ;; A company of its own
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00739">
@@ -412,6 +461,17 @@ Panda Studio LLC, a domestic LLC owned equally by Jamie and Sarah, filed a timel
 
 Filing Form 2553 made Panda Studio both a corporation and an S corporation. When it admits a partnership, an ineligible shareholder, the S election terminates on that date, September 1, 2026. Its election of corporate classification remains in effect, so from September 1 it is a C corporation. Its 2026 tax year is split into an S short year ending August 31 and a C short year beginning September 1.
 
+```drawing
+id: FIG-REG-01028
+# The S election ends, and the corporation goes on
+text: A timeline. January 1, 2025: Form 2553 takes effect. September 1, 2026: A partnership joins. A period: S corporation. A period: C corporation.
+timeline 0..27
+- 0 w=440 January 1, 2025 ;; Form 2553 takes effect
+- 20 w=420 September 1, 2026 ;; A partnership joins
+- span green 0..20 S corporation
+- span gray 20..27 C corporation
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00740">
@@ -428,6 +488,17 @@ Polar Ventures LLC, which has three members, elected on Form 8832 to be taxed as
   > This taxes dividends of the full \$100,000. The members receive only what is left after the \$21,000 of corporate tax, \$79,000.
 
 Because Polar Ventures elected to be taxed as a C corporation, it pays tax at the entity level: 21% × \$100,000 = \$21,000. The \$79,000 left is distributed as dividends, and the members pay 15% × \$79,000 = \$11,850, for a total of \$32,850. Had the LLC kept its default partnership classification, the \$100,000 would have passed through and been taxed once, on the members' own returns.
+
+```drawing
+id: FIG-REG-01029
+# One income, taxed two times
+text: A bar. The LLC's income: $100,000: $21,000 (the LLC's tax), $11,850 (members' tax) and $67,150 (kept). The members pay 15% of the $79,000 that the LLC has left.
+stack max=100000 The LLC's income: $100,000
+- green 21000 $21,000 ;; The LLC's tax
+- dark 11850 $11,850 ;; Members' // tax
+- gray 67150 $67,150 ;; Kept
+small The members pay 15% of the $79,000 that the LLC has left.
+```
 
 </MultipleChoice>
 

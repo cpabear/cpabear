@@ -2,9 +2,11 @@
 
 As of January 1, 2027. All 810 scripts are written and checked. What is left is the voice, and the new format for the older scripts in the three discipline sections.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 147 REG scripts, all 174 FAR scripts, and all 184 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 502 of them wait for Rob: the owner asked for no voice yet. The 53 new discipline expansion scripts (20 in BAR, 13 in ISC, and 20 in TCP), and ISC 4.5, are also in the new `voice: Rob` format and wait for the owner's word; the older BAR, ISC, and TCP scripts wait for the owner's word before any rewrite or voicing. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). AUD 11.5 (Brendon) and REG 7.2 (Gillian) are also voiced with MOSS-TTS-2.0-Pro-Preview. The owner has approved the new format for REG, FAR, and AUD. **All 147 REG scripts, all 174 FAR scripts, and all 184 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 500 of them wait for a voice: the owner asked for no voice yet. The 53 new discipline expansion scripts (20 in BAR, 13 in ISC, and 20 in TCP), and ISC 4.5, are also in the new `voice: Rob` format and wait for the owner's word; the older BAR, ISC, and TCP scripts wait for the owner's word before any rewrite or voicing. Every script that changes needs a new recording, so the counts below will change too.
 
-**The end scenes no longer talk about cpabear.com.** On January 1, 2027, the project's owner asked for the narration about the chapter, its questions, and its simulations being free there to come out of every video, and for the end screen to stay as it is. In the videos that were voiced, it was cut out of the recordings at the pauses around it, so nothing was recorded again. The owner also asked that they don't all end on "See you there.", so about half now stop on what the next video holds, and the others say goodbye in 79 different ways. A video that was voiced could only keep its "See you there." (11 did) or lose it, since anything else has to be recorded. The counts of characters and credits below are from before both, so they are about 1% high.
+**The end scenes no longer talk about cpabear.com.** On January 1, 2027, the project's owner asked for the narration about the chapter, its questions, and its simulations being free there to come out of every video, and for the end screen to stay as it is. In the videos that were voiced, it was cut out of the recordings at the pauses around it, so nothing was recorded again. The owner also asked that they don't all end on "See you there.", so about half now stop on what the next video holds, and the others say goodbye in 79 different ways. A video that was voiced could only keep its "See you there." (11 did) or lose it, since anything else has to be recorded. The counts of characters below are from before both, so they are about 1% high.
+
+**No lesson stops for a practice question now.** On January 1, 2027, the project's owner asked for the questions to come out of the 231 older scripts that still ended with one (87 in BAR, 72 in ISC, and 72 in TCP), as they had from FAR, AUD, and REG. Each was two scenes of its own, `question` and `answer`, so nothing was recorded again: of the 79 that were voiced, only the captions were made again, and the videos are about a minute shorter. The recordings of those scenes are still in [cpabear/narration](https://github.com/cpabear/narration), and no video uses them. The credits below are counted without the questions. 118 of the 231 still have a "Stop the video" earlier on, over a short problem of their own. That goes when a script moves to the new format. `list.json` and the plans keep each video's question, for the practice videos to come.
 
 **The series is to grow by 246 lessons.** All 246 are written: all 84 in AUD, all 62 in FAR, all 47 in REG, all 20 in BAR, all 13 in ISC, and all 20 in TCP. [TODO.md](../TODO.md) has the steps, with links to the plan and the list. One more is outside that plan: ISC 4.5, which teaches SQL from the beginning. The owner asked for it on January 1, 2027, since most candidates have never seen a query.
 
@@ -15,14 +17,14 @@ In the current design, 503 videos were rendered before the rewrite: 213 with the
 | Section | Scripts | Voiced | To voice | A few passages again | Credits, about |
 |---|---:|---:|---:|---:|---:|
 | FAR | 174 | 1 | 173 | None | None (Rob: $19) |
-| AUD | 184 | 1 | 183 | None | None (Rob: $20) |
-| REG | 147 | 1 | 146 | None | None (Rob: $16) |
-| BAR | 114 | 5 | 109 | None | 139,000 (+20 Rob: $2.50) |
+| AUD | 184 | 2 | 182 | None | None (Rob: $20) |
+| REG | 147 | 2 | 145 | None | None (Rob: $16) |
+| BAR | 114 | 5 | 109 | None | 121,000 (+20 Rob: $2.50) |
 | ISC | 92 | 78 | 14 | None | None (Rob: $1.60) |
-| TCP | 99 | 5 | 94 | None | 116,000 (+20 Rob: $2.00) |
-| **All** | **810** | **91** | **719** | **None** | **255,000 (plus Rob: $61)** |
+| TCP | 99 | 5 | 94 | None | 101,000 (+20 Rob: $2.00) |
+| **All** | **810** | **93** | **717** | **None** | **222,000 (plus Rob: $61)** |
 
-The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
+The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,350 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
 ## When a video moves to the new format
 
@@ -56,7 +58,15 @@ All 78 ISC videos have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob
 - **The model is a public preview,** so it can change without notice. The section was voiced in one afternoon (December 26, 2026), so listen to a passage recorded later beside the ones around it.
 - **Disclosure.** Mistral's terms say its speech may not be passed off as a person's, so say wherever the videos are published that the voice is generated.
 
-## To voice: 718 videos, about 255,000 credits and $61
+## MOSS-TTS-2.0-Pro-Preview voices: Brendon and Gillian
+
+AUD 11.5 (`voice: Brendon`) and REG 7.2 (`voice: Gillian`) use MOSS AI's `moss-tts-2.0-pro-preview-2026-12-15` snapshot.
+
+- **How.** `narrate.py` selects `Moss` whenever a script names `Brendon` or `Gillian` in its front matter (`MOSS_VOICES`), using `MOSS_TTS_API_KEY` (or `MOSS_API_KEY`). Requests use `language: "English"` and `text_normalization_mode: "basic"` so inline IPA overrides (`MOSS_IPA`) are preserved instead of rewritten. Like Voxtral, MOSS returns audio without word timestamps, so [`align.py`](align.py) aligns the decoded 48 kHz mono audio against the plain ASCII spoken text from `moss_says()`.
+- **Cost.** About $3 per million characters (CNY 0.20 per 10,000 characters). `narrate.py` logs sent characters to `~/.cache/cpabear-videos/moss-characters.txt` and stops before `MOSS_ASK_AT` (4,000,000 characters, about $12).
+- **Recordings.** All 22 passages for AUD 11.5 (Brendon) and REG 7.2 (Gillian) are saved in [cpabear/narration](https://github.com/cpabear/narration).
+
+## To voice: 717 videos, about 222,000 credits and $61
 
 A video whose present words are voiced has a `captions.srt` beside its `script.md`, and one that waits does not. This lists them, and it stays right when the tables below do not. Run it from the repository's root:
 
@@ -90,7 +100,7 @@ One of them tells a story that isn't over, so look it up again before you voice 
 | 15. Not-for-profits and governments | 14 of 14 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10, 15.11, 15.12, 15.13, 15.14 | 118,000 |
 | 16. Public companies, other bases, and ratios | 13 of 13 | 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8, 16.9, 16.10, 16.11, 16.12, 16.13 | 108,800 |
 
-### AUD: 183 videos with Rob, about 1,554,000 characters, or $20
+### AUD: 182 videos with Rob, about 1,546,000 characters, or $20
 
 These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. That is before any retakes, and it passes `ASK_AT`, so ask the project's owner before raising it. The 61 that had Lauren's voice need a new recording too, since every script has new words.
 
@@ -107,13 +117,13 @@ These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. Tha
 | 8. Tests, analytics, and confirmations | 16 of 16 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9, 8.10, 8.11, 8.12, 8.13, 8.14, 8.15, 8.16 | 135,600 |
 | 9. Sampling | 9 of 9 | 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8, 9.9 | 73,300 |
 | 10. Cash, investments, revenue, and inventory | 10 of 10 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9, 10.10 | 85,100 |
-| 11. Liabilities, estimates, and sensitive areas | 13 of 13 | 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.8, 11.9, 11.10, 11.11, 11.12, 11.13 | 110,600 |
+| 11. Liabilities, estimates, and sensitive areas | 12 of 13 | 11.1, 11.2, 11.3, 11.4, 11.6, 11.7, 11.8, 11.9, 11.10, 11.11, 11.12, 11.13 | 102,700 |
 | 12. Finishing the audit | 13 of 14 | 12.1, 12.2, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9, 12.10, 12.11, 12.12, 12.13, 12.14 | 109,400 |
 | 13. The auditor's report | 10 of 10 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8, 13.9, 13.10 | 88,200 |
 | 14. Other reporting | 8 of 8 | 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8 | 70,700 |
 | 15. Reviews, attestation, and government audits | 15 of 15 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10, 15.11, 15.12, 15.13, 15.14, 15.15 | 126,900 |
 
-### REG: 146 videos with Rob, about 1,202,000 characters, or $16
+### REG: 145 videos with Rob, about 1,194,000 characters, or $16
 
 These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. That is before any retakes, and it passes `ASK_AT` with what ISC and the pilot took, so ask the project's owner before raising it. Five of them had Lauren's voice until their scripts were rewritten: 3.11, 6.2, 10.1, 11.3, and 11.5.
 
@@ -128,7 +138,7 @@ Some of these tell a story that isn't over, so look it up again before you voice
 | 4. Debtors and creditors | 6 of 6 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6| 49,400 |
 | 5. Federal rules and business structures | 7 of 8 | 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8| 61,500 |
 | 6. Basis, gains, and losses | 12 of 12 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10, 6.11, 6.12| 98,800 |
-| 7. Depreciation and amortization | 7 of 7 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7| 55,800 |
+| 7. Depreciation and amortization | 6 of 7 | 7.1, 7.3, 7.4, 7.5, 7.6, 7.7| 47,900 |
 | 8. Income and filing status | 11 of 11 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9, 8.10, 8.11| 88,700 |
 | 9. Deductions, K-1s, and loss limits | 13 of 13 | 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8, 9.9, 9.10, 9.11, 9.12, 9.13| 107,100 |
 | 10. Tax, credits, and the finished return | 11 of 11 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9, 10.10, 10.11| 88,500 |
@@ -137,25 +147,25 @@ Some of these tell a story that isn't over, so look it up again before you voice
 | 13. S corporations | 11 of 11 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8, 13.9, 13.10, 13.11| 89,500 |
 | 14. Exempt organizations and states | 6 of 6 | 14.1, 14.2, 14.3, 14.4, 14.5, 14.6| 51,000 |
 
-### BAR: 109 videos (89 older at about 139,000 credits, plus 20 new `voice: Rob` expansion lessons at about $2.50)
+### BAR: 109 videos (89 older at about 121,000 credits, plus 20 new `voice: Rob` expansion lessons at about $2.50)
 
 | Unit | To voice | Videos | Credits |
 |---|---:|---|---:|
 | 0. Start here | 1 of 1 | 0.1 | 1,400 |
-| 1. Reading a company's results | 9 of 10 | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.8, 1.9, 1.10 | 10,200 (+2 Rob) |
-| 2. What a product costs | 7 of 7 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7 | 11,100 |
-| 3. Variances | 4 of 5 | 3.1, 3.3, 3.4, 3.5 | 6,900 |
-| 4. Budgets, forecasts, and what-ifs | 7 of 7 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7 | 9,500 (+1 Rob) |
-| 5. Raising money and spending it | 9 of 9 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9 | 12,900 (+1 Rob) |
-| 6. Risk, working capital, and the economy | 12 of 12 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10, 6.11, 6.12 | 12,000 (+4 Rob) |
-| 7. Intangibles, software, and research | 6 of 6 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6 | 8,200 (+1 Rob) |
-| 8. Revenue contracts and stock compensation | 9 of 9 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9 | 10,300 (+2 Rob) |
-| 9. Buying a business | 5 of 5 | 9.1, 9.2, 9.3, 9.4, 9.5 | 6,200 (+1 Rob) |
-| 10. Groups and foreign subsidiaries | 6 of 6 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6 | 9,700 |
-| 11. Derivatives and leases | 10 of 12 | 11.1, 11.2, 11.3, 11.6, 11.7, 11.8, 11.9, 11.10, 11.11, 11.12 | 11,200 (+3 Rob) |
-| 12. Public companies and benefit plans | 6 of 6 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6 | 6,200 (+2 Rob) |
-| 13. A government's statements | 9 of 10 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.8, 13.9, 13.10 | 10,700 (+2 Rob) |
-| 14. A government's transactions | 9 of 9 | 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8, 14.9 | 12,000 (+1 Rob) |
+| 1. Reading a company's results | 9 of 10 | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.8, 1.9, 1.10 | 8,800 (+2 Rob) |
+| 2. What a product costs | 7 of 7 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7 | 9,600 |
+| 3. Variances | 4 of 5 | 3.1, 3.3, 3.4, 3.5 | 6,000 |
+| 4. Budgets, forecasts, and what-ifs | 7 of 7 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7 | 8,200 (+1 Rob) |
+| 5. Raising money and spending it | 9 of 9 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9 | 11,400 (+1 Rob) |
+| 6. Risk, working capital, and the economy | 12 of 12 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10, 6.11, 6.12 | 10,300 (+4 Rob) |
+| 7. Intangibles, software, and research | 6 of 6 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6 | 7,300 (+1 Rob) |
+| 8. Revenue contracts and stock compensation | 9 of 9 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9 | 9,000 (+2 Rob) |
+| 9. Buying a business | 5 of 5 | 9.1, 9.2, 9.3, 9.4, 9.5 | 5,200 (+1 Rob) |
+| 10. Groups and foreign subsidiaries | 6 of 6 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6 | 8,400 |
+| 11. Derivatives and leases | 10 of 12 | 11.1, 11.2, 11.3, 11.6, 11.7, 11.8, 11.9, 11.10, 11.11, 11.12 | 9,800 (+3 Rob) |
+| 12. Public companies and benefit plans | 6 of 6 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6 | 5,500 (+2 Rob) |
+| 13. A government's statements | 9 of 10 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.8, 13.9, 13.10 | 9,400 (+2 Rob) |
+| 14. A government's transactions | 9 of 9 | 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8, 14.9 | 10,300 (+1 Rob) |
 
 ### ISC: 14 new videos with Rob, about 127,500 characters, or about $1.60
 
@@ -173,29 +183,29 @@ All 78 original ISC videos already have Rob's voice. The 13 expansion lessons an
 | 10. Confidentiality, privacy, and incident response | 1 of 10 | 10.10 | 9,600 |
 | 11. Planning a SOC engagement | 2 of 11 | 11.10, 11.11 | 18,700 |
 
-### TCP: 94 videos (74 legacy, about 116,000 credits; plus 20 new expansion scripts with Rob, about 172,500 characters, or $2)
+### TCP: 94 videos (74 legacy, about 101,000 credits; plus 20 new expansion scripts with Rob, about 172,500 characters, or $2)
 
 Read the opening of 8.4 once before you voice it. It tells the story of *Bob Jones University v. United States*, a sensitive subject. The 20 expansion scripts (`2.10`, `3.6`, `4.8` to `4.11`, `6.7`, `7.9` to `7.13`, `8.6`, `9.5`, `10.9` to `10.11`, `12.9` to `12.11`) have `voice: Rob` at their top, so `narrate.py` sends them to Mistral (about 172,500 characters total, or $2.24 at $13 per million characters).
 
 | Unit | To voice | Videos | Credits / Rob chars |
 |---|---:|---|---:|
 | 0. Start here | 1 of 1 | 0.1 | 1,400 |
-| 1. Pay in stock, children, and work abroad | 5 of 6 | 1.2, 1.3, 1.4, 1.5, 1.6 | 8,200 |
-| 2. Year-end planning for individuals | 10 of 10 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 2.10 (Rob) | 14,600 + 8,200 Rob |
-| 3. Loss limits | 6 of 6 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 (Rob) | 7,700 + 8,600 Rob |
-| 4. Gifts and family finances | 11 of 11 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 4.11 (4.8-4.11 Rob) | 10,700 + 35,200 Rob |
-| 5. C corporations and their shareholders | 7 of 8 | 5.1, 5.2, 5.3, 5.5, 5.6, 5.7, 5.8 | 10,800 |
-| 6. Groups and borders | 7 of 7 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7 (Rob) | 9,700 + 8,700 Rob |
-| 7. Owners of S corporations and partnerships | 13 of 13 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9, 7.10, 7.11, 7.12, 7.13 (7.9-7.13 Rob) | 12,000 + 43,700 Rob |
-| 8. Trusts and exempt organizations | 6 of 6 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6 (Rob) | 7,500 + 8,400 Rob |
-| 9. Choosing, forming, and closing an entity | 4 of 5 | 9.1, 9.2, 9.4, 9.5 (Rob) | 5,400 + 8,600 Rob |
-| 10. Planning for companies and their owners | 11 of 11 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9, 10.10, 10.11 (10.9-10.11 Rob) | 13,200 + 25,300 Rob |
-| 11. Exchanges and conversions | 4 of 4 | 11.1, 11.2, 11.3, 11.4 | 6,000 |
-| 12. Character of gain, and related parties | 9 of 11 | 12.1, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9, 12.10, 12.11 (12.9-12.11 Rob) | 9,200 + 25,900 Rob |
+| 1. Pay in stock, children, and work abroad | 5 of 6 | 1.2, 1.3, 1.4, 1.5, 1.6 | 7,000 |
+| 2. Year-end planning for individuals | 10 of 10 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 2.10 (Rob) | 13,000 + 8,200 Rob |
+| 3. Loss limits | 6 of 6 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 (Rob) | 6,700 + 8,600 Rob |
+| 4. Gifts and family finances | 11 of 11 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 4.11 (4.8-4.11 Rob) | 9,300 + 35,200 Rob |
+| 5. C corporations and their shareholders | 7 of 8 | 5.1, 5.2, 5.3, 5.5, 5.6, 5.7, 5.8 | 9,200 |
+| 6. Groups and borders | 7 of 7 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7 (Rob) | 8,600 + 8,700 Rob |
+| 7. Owners of S corporations and partnerships | 13 of 13 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9, 7.10, 7.11, 7.12, 7.13 (7.9-7.13 Rob) | 10,200 + 43,700 Rob |
+| 8. Trusts and exempt organizations | 6 of 6 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6 (Rob) | 6,700 + 8,400 Rob |
+| 9. Choosing, forming, and closing an entity | 4 of 5 | 9.1, 9.2, 9.4, 9.5 (Rob) | 4,900 + 8,600 Rob |
+| 10. Planning for companies and their owners | 11 of 11 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9, 10.10, 10.11 (10.9-10.11 Rob) | 11,500 + 25,300 Rob |
+| 11. Exchanges and conversions | 4 of 4 | 11.1, 11.2, 11.3, 11.4 | 5,000 |
+| 12. Character of gain, and related parties | 9 of 11 | 12.1, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9, 12.10, 12.11 (12.9-12.11 Rob) | 7,800 + 25,900 Rob |
 
 ## How to voice them
 
-1. Set up the tools and put the key in `ELEVENLABS_API_KEY` (for ISC, and for the scripts with `voice: Rob`, `MISTRAL_API_KEY`), as the [README](README.md) says, and read [PRONUNCIATION.md](PRONUNCIATION.md).
+1. Set up the tools and put the key in `ELEVENLABS_API_KEY` (for ISC and scripts with `voice: Rob`, `MISTRAL_API_KEY`; for scripts with `voice: Brendon` or `voice: Gillian`, `MOSS_TTS_API_KEY`), as the [README](README.md) says, and read [PRONUNCIATION.md](PRONUNCIATION.md).
 2. Make any changes to the words first, since a passage that changes later is paid for again. Pictures can come later: they do not change the voice.
 3. Voice a section, in order (change `aud` to the one you want). `narrate.py` checks before each video that there are enough credits for it, at about twice what is usually charged, and this stops at the first video there are not enough for. Run it again later and it goes on from there:
 

@@ -36,6 +36,28 @@ The draft included the \$4,000 of municipal bond interest on Schedule B. The For
 
 Work each message back to its source. Box 8 interest is from state and local bonds, excluded under §103, so it moves from Schedule B to line 2a, outside total income: -\$4,000. The gift is excluded under §102 and comes off line 8z: -\$50,000. Punitive damages are taxable even in a physical injury case, while the compensatory damages stay excluded under §104(a)(2): +\$15,000 on line 8z. Box 14, code A is box 1 plus the guaranteed payments, so the draft left the \$25,000 of guaranteed payments off Schedule E: +\$25,000 (and on Schedule SE). The \$30,000 of distributions reduces Lea's basis and is not income. Corrected total income is \$300,000 - \$4,000 - \$50,000 + \$15,000 + \$25,000 = \$286,000. The draft held \$54,000 of excluded items and left out \$40,000 of taxable ones, so its total was off by only \$14,000.
 
+```drawing
+id: FIG-REG-01386
+# Large errors nearly cancel out in total income
+text: A running total: Draft, $300,000; municipal interest, minus $4,000; gift, minus $50,000; punitive damages, plus $15,000; guaranteed payments, plus $25,000; corrected, $286,000.
+bridge h=400 min=200000 $
+- (start) Draft | 300000
+- Municipal // interest | -4000
+- Gift | -50000
+- Punitive // damages | +15000
+- Guaranteed // payments | +25000
+- (total) green Corrected | 286000
+small The columns start at $200,000.
+[phone]
+table | Amount
+- Draft | $300,000
+- Municipal interest | (4,000)
+- Gift | (50,000)
+- Punitive damages | 15,000
+- Guaranteed payments | 25,000
+- (total) Corrected | $286,000
+```
+
 </MultipleChoice>
 
 ## Solution {/* #solution */}
@@ -57,6 +79,17 @@ Vic, who files single and has no wages, is a general partner in Grizzly Partners
 
 Box 14, code A is box 1 plus the guaranteed payments, \$180,000 + \$120,000 = \$300,000, so Schedule SE must start from \$300,000. Net earnings are \$300,000 × 92.35% = \$277,050. The 12.4% Social Security part stops at the \$184,500 wage base: \$184,500 × 12.4% = \$22,878. The 2.9% Medicare part applies to all of it: \$277,050 × 2.9% = \$8,034. Self-employment tax is \$22,878 + \$8,034 = \$30,912, and the deduction is half, \$15,456, up \$2,739 from the draft. Both parts grew: the draft's net earnings of \$166,230 were below the wage base, so the Social Security part rose until it reached the cap, and the Medicare part has no cap. The \$50,000 of distributions is not income, and the 0.9% additional Medicare tax on earnings over \$200,000 is figured separately on Form 8959 and is not part of the deduction.
 
+```drawing
+id: FIG-REG-01387
+# The Social Security part stops growing at $184,500
+text: Bars to compare. Draft net earnings: $166,230: $166,230 (all at 15.3%). Corrected: $277,050: $184,500 (15.3%) and $92,550 (2.9%: Medicare alone).
+stack max=277050 Draft net earnings: $166,230
+- green 166230 $166,230 ;; All at 15.3%
+stack max=277050 Corrected: $277,050
+- green 184500 $184,500 ;; 15.3%
+- gray 92550 $92,550 ;; 2.9%: Medicare alone
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01212">
@@ -73,6 +106,19 @@ Lars and Mina's draft joint 2026 return shows AGI of \$180,000 and itemized dedu
   > AGI rises \$20,000 to \$200,000. The medical floor rises \$1,500 and the charitable floor \$100, so itemized deductions fall \$1,600, to \$37,000.
 
 Fix AGI first, then recheck every deduction that depends on it. Corrected AGI is \$180,000 + \$20,000 = \$200,000. Medical expenses are deductible above 7.5% of AGI: \$20,000 - \$15,000 = \$5,000, down from \$6,500. Gifts to charity are deductible above 0.5% of AGI: \$6,000 - \$1,000 = \$5,000, down from \$5,100. The taxes, under the \$40,400 cap with AGI far below \$505,000, and the mortgage interest do not change. Itemized deductions are \$5,000 + \$18,000 + \$9,000 + \$5,000 = \$37,000, still more than the \$32,200 standard deduction, so taxable income rises by \$20,000 + \$1,600 = \$21,600.
+
+```drawing
+id: FIG-REG-01388
+# A higher AGI raises the floor under medical expenses
+text: Bars to compare. Draft: $20,000 of expenses, AGI of $180,000: $13,500 (under the 7.5% floor) and $6,500 (deducted). Corrected: AGI of $200,000: $15,000 (under the floor) and $5,000 (deducted). The floor under their gifts rises too, by $100.
+stack max=20000 Draft: $20,000 of expenses, AGI of $180,000
+- (hatch) 13500 $13,500 ;; Under the 7.5% floor
+- green 6500 $6,500 ;; Deducted
+stack max=20000 Corrected: AGI of $200,000
+- (hatch) 15000 $15,000 ;; Under the floor
+- green 5000 $5,000 ;; Deducted
+small The floor under their gifts rises too, by $100.
+```
 
 </MultipleChoice>
 
@@ -95,6 +141,15 @@ Leo, who files single, works full time as an engineer and photographs weekend ev
 
 With a loss every year, no separate account or plan, a salary to absorb the losses, and an activity pursued for enjoyment, the photography is a hobby under §183. Its income is reported in full on Schedule 1, line 8j, and its expenses are not deductible at all. The draft's AGI included a \$3,000 loss; the corrected return includes \$8,000 of income instead, so AGI rises by \$3,000 + \$8,000 = \$11,000, exactly the expenses the draft deducted. Hobby income is not self-employment income, so no Schedule SE is needed.
 
+```drawing
+id: FIG-REG-01389
+# The loss comes out, and the fees stay in
+text: A bar. The rise in Leo's AGI: $11,000: $3,000 (the loss, now gone) and $8,000 (the fees, with no expenses against them).
+stack max=11000 The rise in Leo's AGI: $11,000
+- gray 3000 $3,000 ;; The loss, now gone
+- green 8000 $8,000 ;; The fees, with no expenses against them
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01214">
@@ -111,6 +166,18 @@ Remy files single and earns \$90,000 of wages. His draft 2026 Schedule D shows a
   > This treats the removed losses as if they had been deducted in 2026. The \$3,000 limit binds before and after the correction, so the change falls on the carryover.
 
 Neither loss belongs on Schedule D. The wash sale loss is deferred into the basis of the replacement Polar shares, and a loss on a personal-use boat is never deductible. Removing them cuts the net capital loss from \$25,000 to \$25,000 - \$5,000 - \$4,000 = \$16,000. Before and after the correction, the net loss exceeds the \$3,000 annual limit, so Remy deducts \$3,000 either way and his taxable income does not change. His carryover to 2027 falls from \$25,000 - \$3,000 = \$22,000 to \$16,000 - \$3,000 = \$13,000, a decrease of \$9,000. Once the limit binds, these errors show up only in what carries forward, which is why a loss review is not finished at taxable income.
+
+```drawing
+id: FIG-REG-01390
+# The $3,000 stays, and the carryover shrinks
+text: Bars to compare. Draft net loss: $25,000: $3,000 (in 2026) and $22,000 (carried to 2027). Corrected: $16,000: $3,000 (in 2026) and $13,000 (carried to 2027).
+stack max=25000 Draft net loss: $25,000
+- green 3000 $3,000 ;; In 2026
+- (hatch) 22000 $22,000 ;; Carried to 2027
+stack max=25000 Corrected: $16,000
+- green 3000 $3,000 ;; In 2026
+- (hatch) 13000 __$13,000__ ;; Carried to 2027
+```
 
 </MultipleChoice>
 

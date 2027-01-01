@@ -27,6 +27,17 @@ Kodiak Partners, a nonissuer, issues audited annual statements under U.S. GAAP. 
 
 AU-C 930, the interim review standard in the SASs, applies only when three conditions hold: the entity's latest annual statements were audited, by the auditor or a predecessor; the auditor has been engaged to audit the current year's statements (or audited the latest ones, with no other auditor's appointment taking effect before the interim period begins); and the interim information uses the same financial reporting framework as the annual statements. A predecessor's Year 1 audit meets the first condition, and the Year 2 engagement meets the second whether or not fieldwork has started. Interim information on the income tax basis, with annual statements under U.S. GAAP, fails the third, so the review would be performed under the SSARSs instead. The lender's role has no bearing on the standard.
 
+```drawing
+id: FIG-AUD-01468
+# The third condition is the one that fails
+text: Questions in order. Was the latest year audited? (Yes, by a predecessor). If no: The SSARSs. Is the firm engaged to audit this year? (Yes, for Year 2). If no: The SSARSs. Is the framework the same for both? (Annual: U.S. GAAP. Interim: income tax). If no: The SSARSs. At the end: The interim review standard.
+fork
+- Was the latest year audited? ;; Yes, by a predecessor | No > The SSARSs
+- Is the firm engaged to audit this year? ;; Yes, for Year 2 | No > The SSARSs
+- Is the framework the same for both? ;; Annual: U.S. GAAP. Interim: income tax | No > __The SSARSs__
+- (end) The interim review standard
+```
+
 </MultipleChoice>
 
 ## Agreeing on the Terms of the Review {/* #agreeing-on-the-terms-of-the-review */}
@@ -69,6 +80,27 @@ In an interim review, the auditor estimates Bear Co.'s third-quarter payroll fro
 
 Analytical procedures in a review compare the interim information with expected relationships among accounts, such as payroll expense to headcount, and the auditor investigates results that differ from its expectation. Payroll per employee in the prior-year quarter was \$1,200,000 / 100 = \$12,000. The raise brings it to \$12,000 × 1.05 = \$12,600, and 110 employees at that rate give an expectation of \$1,386,000. Recorded payroll of \$1,520,000 exceeds it by \$134,000, which the auditor takes up with management through inquiry.
 
+```drawing
+id: FIG-AUD-01469
+# Pay and headcount explain all but $134,000 of it
+text: A running total: Year 1 payroll, $1,200,000; 5% raise for 100 people, plus $60,000; 10 more people at $12,600, plus $126,000; not explained, plus $134,000; recorded, $1,520,000. The expectation is $1,386,000.
+bridge h=360 min=1000000 $
+- (start) Year 1 // payroll | 1200000
+- 5% raise for // 100 people | +60000
+- 10 more people // at $12,600 | +126000
+- Not // explained | +134000
+- (total) Recorded | 1520000
+small The columns start at $1,000,000. The expectation is $1,386,000.
+[phone]
+table | Amount
+- Year 1 payroll | $1,200,000
+- 5% raise for 100 people | 60,000
+- 10 more people at $12,600 | 126,000
+- Not explained | 134,000
+- (total) Recorded | $1,520,000
+small The expectation is $1,386,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01810">
@@ -85,6 +117,19 @@ The auditor expects to finish its review of Polar Inc.'s September 30, Year 2, i
   > A review report is not modified for a scope limitation, and there is none here: inquiry about the meeting completes the procedure.
 
 The core review procedures include reading the minutes of meetings of shareholders, the board, and its committees, and inquiring about meetings for which minutes are not yet available. The October 15 meeting may have dealt with matters that affect the September 30 interim information, such as subsequent events, so the auditor asks management what was discussed and decided there and considers whether the answers are reasonable and consistent with what else it knows. Waiting for approved minutes is not required. A review report is never modified for a scope limitation: a review that cannot be completed gets no report at all.
+
+```drawing
+id: FIG-AUD-01470
+# The review ends long before the minutes are approved
+text: A timeline. September 30: Quarter ends. October 15: Board meets. October 24: Review ends: ask by now. December: Minutes approved. A period: Ask. A period: Too late for the review.
+timeline 0..80 pad=60
+- 0 w=260 September 30 ;; Quarter ends
+- 15 ^ w=300 October 15 ;; Board meets
+- 24 w=420 __October 24__ ;; Review ends: ask by now
+- 76 w=300 December ;; Minutes approved
+- span green 15..24 Ask
+- span gray 24..76 Too late for the review
+```
 
 </MultipleChoice>
 
@@ -106,6 +151,16 @@ In an interim review of Grizzly Industries, a nonissuer, the auditor learns that
   > The auditor may not disclose confidential client information to the lender without Grizzly's consent. The communication runs to Grizzly's governance.
 
 The auditor communicates possible fraud that comes to its attention during a review to the appropriate level of management. When the fraud involves senior management, or causes a material misstatement of the interim information, the auditor communicates it directly to those charged with governance. Grizzly's chief financial officer is senior management, so the \$9,000 payment goes to those charged with governance even though it is not material to the interim information. The size of the amount matters only to whether the interim information needs a material modification.
+
+```drawing
+id: FIG-AUD-01471
+# Who did it matters more than how much it was
+text: Questions in order. Is senior management involved? (Yes: the chief financial officer). If yes: Those charged with governance. Is the misstatement material? (No: only $9,000). If yes: Those charged with governance. At the end: The right level of management.
+fork
+- Is __senior management__ involved? ;; Yes: the chief financial officer | Yes > Those charged // with governance
+- Is the misstatement material? ;; No: only $9,000 | Yes > Those charged // with governance
+- (end) The right level of management
+```
 
 </MultipleChoice>
 
@@ -149,6 +204,17 @@ In an interim review of Panda Industries, a nonissuer, the auditor concludes tha
 
 When interim information is materially affected by a departure from the applicable framework and management will not correct it, the auditor modifies the review report: a separate paragraph describes the departure and, if practicable, its effects, and the conclusion begins "with the exception of the matter described in the following paragraph." Leaving out the write-down overstates inventory by the full \$600,000. It overstates net income by the write-down net of its tax effect: \$600,000 × (1 - 0.25) = \$450,000.
 
+```drawing
+id: FIG-AUD-01472
+# Tax softens the error in income, but not in inventory
+text: Bars to compare. Inventory is too high by $600,000: $600,000 (the whole write-down). Net income is too high by $450,000: $450,000 (after tax) and $150,000 (tax, at 25%).
+stack max=600000 Inventory is too high by $600,000
+- green 600000 $600,000 ;; The whole write-down
+stack max=600000 Net income is too high by $450,000
+- green 450000 $450,000 ;; After tax
+- (hatch) 150000 $150,000 ;; Tax, at 25%
+```
+
 </MultipleChoice>
 
 ## Evaluating Uncorrected Misstatements {/* #evaluating-uncorrected-misstatements */}
@@ -179,6 +245,20 @@ By what amounts do the uncorrected misstatements understate Bear's liabilities a
 
 The auditor accumulates the misstatements it identifies and evaluates those the entity has not corrected, individually and in the aggregate, considering among other things whether they originated in the preceding year or in an earlier interim period. Misstatements from earlier periods that were never corrected still affect the June 30 balance sheet, so liabilities are understated by \$30,000 + \$50,000 + \$40,000 = \$120,000. Expenses for the six months include only the items that belong to Year 2: the June commissions and the March legal work, \$30,000 + \$50,000 = \$80,000. The corrected interest accrual is left out, and the revenue figure is not needed.
 
+```drawing
+id: FIG-AUD-01473
+# December's bill is still owed, but it is a Year 1 cost
+text: Bars to compare. Liabilities at June 30: $120,000 too low: $30,000 (June), $50,000 (March) and $40,000 (December). Expenses of the six months: $80,000 too low: $30,000 (June), $50,000 (March) and Year 1's.
+stack max=120000 Liabilities at June 30: $120,000 too low
+- gray 30000 $30,000 ;; June
+- gray 50000 $50,000 ;; March
+- green 40000 $40,000 ;; December
+stack max=120000 Expenses of the six months: $80,000 too low
+- gray 30000 $30,000 ;; June
+- gray 50000 $50,000 ;; March
+- (hatch) 40000 Year 1's
+```
+
 </MultipleChoice>
 
 ## Going Concern and Emphasis Paragraphs {/* #going-concern-and-other-emphasis-paragraphs */}
@@ -200,6 +280,19 @@ The auditor's Year 1 report on Kodiak Partners, a nonissuer, included a going co
 
 When substantial doubt about going concern exists, for example because the conditions behind a going concern section in the prior year's audit report continue, the auditor considers whether the interim information discloses it adequately. If it does, the conclusion is unmodified, and the report of a nonissuer such as Kodiak includes a separate section on the doubt. If it does not, that is a departure from the applicable framework, which no added section or paragraph can cure. Kodiak's interim information says nothing about the doubt and management will not add a disclosure, so the auditor modifies the report: a separate paragraph describes the omitted disclosure, and the conclusion excepts it.
 
+```drawing
+id: FIG-AUD-01474
+# An extra section cannot stand in for a missing note
+text: A table. Conclusion, In the notes: Unmodified; Left out: With an exception. Going concern section, In the notes: Added; Left out: No cure for the missing note.
+table The doubt is | In the notes | Left out
+- Conclusion | Unmodified | __With an exception__
+- Going concern section | Added | No cure for the missing note
+[phone]
+table The doubt is | In the notes | Left out
+- Conclusion | Unmodified | __An exception__
+- Extra section | Added | Does not cure it
+```
+
 </MultipleChoice>
 
 ## Interim Reviews for Issuers {/* #interim-reviews-for-issuers */}
@@ -220,5 +313,15 @@ Grizzly Industries, an issuer, proposes to file its Form 10-Q on August 9, when 
   > The SEC requires the interim statements in each Form 10-Q to be reviewed by an independent accountant under AS 4105 before the 10-Q is filed.
 
 For issuers, the SEC requires the interim financial statements in each Form 10-Q to be reviewed by an independent accountant under AS 4105 before the 10-Q is filed. Filing on August 9 and finishing the review on August 20 does not meet that requirement. The statements are condensed and labeled unaudited either way. The review report itself is filed only when the company states in the filing that its accountant reviewed the statements, so Grizzly's silence about the review means the report need not be included, but it does not excuse the review.
+
+```drawing
+id: FIG-AUD-01475
+# The filing would come before the review is done
+text: A timeline. August 9: Form 10-Q filed. August 20: Review finished. A period: Public, but not yet reviewed.
+timeline 0..11 pad=60
+- 0 w=300 August 9 ;; Form 10-Q filed
+- 11 w=300 August 20 ;; Review finished
+- span gray 0..11 __=yellow Public, but not yet reviewed__
+```
 
 </MultipleChoice>

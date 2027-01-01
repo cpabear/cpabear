@@ -3,7 +3,6 @@ number: 5.5
 title: IRR, payback, and // the profitability index: // when rankings disagree
 subtitle: The higher rate, or the bigger pile of money
 bear: trophy
-question: MCQ-BAR-00324
 ---
 
 ## Two good ideas, one budget (hook)
@@ -138,31 +137,6 @@ image working-capital-pipes 1:1 w=380
 ```
 
 So here's how to use all of them. When there's just one project, and the question is yes or no, the first three always agree. [r1] If net present value [r1b] is above zero, [r2] then the IRR [r2b] is above the cost of the money, [r3] and the index [r3b] is above 1. They're three ways to say the same thing. [r4] Payback is the odd one out. [r4b] It tells you how soon, and not how much. [two] And when you can take only one of two, and the rankings don't agree, [two2] take the higher net present value.
-
-## One from the book (question)
-
-Now one from the book, and there's almost no math in it. Polar has one project, and you know a few things about it. The question is what else has to be true. One of the numbers won't help you at all. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Polar's project falls short
-[left 48]
-table Polar's project | Amount
-- @a Inflows, today's value | $460,000
-- @b Cost | (500,000)
-- (total) @c Net present value | ($40,000)
-- @d Index | 0.92
-- @e IRR | Below 10%
-[right]
-answers
-- @x1 Its NPV is positive, and its IRR is above 10% ;; Needs an index above 1.0
-- @x2 Its NPV is positive, but its IRR is below 10% ;; They can't disagree
-- @x3 Its NPV is negative, but its IRR is above 10% ;; They can't disagree
-- @ok Its NPV is negative, and its IRR is below 10%
-```
-
-[a] In today's dollars, the project brings in $460,000. [b] It costs $500,000. [c] So its net present value is negative $40,000. [d] The index of 0.92 tells you the same thing, because it's under 1. [e] And if the value is already below zero at 10%, then the rate that gets it back to zero has to be lower than 10. [ok] So it's negative, and the IRR is below 10%. [x1] For both to be good, the index would have to be above 1. [x2] [x3] The two in the middle can't happen here. With one ordinary project, the value and the rate always land on the same side. And the payback of 4.1 years? It told you nothing about value.
 
 ## Where to go next (outro)
 

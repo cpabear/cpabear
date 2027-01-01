@@ -343,298 +343,234 @@ Somebody who steals the ticket
 still doesn't have your coat.
 
 78
-00:03:12,875 --> 00:03:14,895
+00:03:12,876 --> 00:03:14,896
 And the last one is the nightly copy.
 
 79
-00:03:14,995 --> 00:03:18,955
+00:03:14,996 --> 00:03:18,956
 If there's a fire, the hotel needs
 everything back, just as it was.
 
 80
-00:03:18,955 --> 00:03:21,635
+00:03:18,956 --> 00:03:21,636
 So it can't use X's, and
 it can't use a hash.
 
 81
-00:03:21,855 --> 00:03:23,195
+00:03:21,856 --> 00:03:23,196
 It encrypts the copy.
 
 82
-00:03:23,195 --> 00:03:25,275
+00:03:23,196 --> 00:03:25,276
 The number's still in
 there, but it's locked.
 
 83
-00:03:25,275 --> 00:03:27,075
+00:03:25,276 --> 00:03:27,076
 With the key, you get it back.
 
 84
-00:03:27,075 --> 00:03:29,455
+00:03:27,076 --> 00:03:29,456
 And that's true for
 anybody who has the key.
 
 85
-00:03:31,023 --> 00:03:32,183
+00:03:31,024 --> 00:03:32,184
 So let's test it.
 
 86
-00:03:32,183 --> 00:03:35,070
+00:03:32,184 --> 00:03:35,071
 One night, somebody gets
 into the hotel's computers,
 
 87
-00:03:35,070 --> 00:03:36,743
+00:03:35,071 --> 00:03:36,744
 and copies five things.
 
 88
-00:03:36,743 --> 00:03:41,603
+00:03:36,744 --> 00:03:41,604
 The receipts, the test system, the
 list, the tokens, and the nightly copy.
 
 89
-00:03:41,603 --> 00:03:44,883
+00:03:41,604 --> 00:03:44,884
 And whoever set up that copy
 left the key in the same folder.
 
 90
-00:03:44,883 --> 00:03:47,343
+00:03:44,884 --> 00:03:47,344
 Which of the five gives
 the thief a card number?
 
 91
-00:03:47,343 --> 00:03:49,143
+00:03:47,344 --> 00:03:49,144
 Stop the video, and decide.
 
 92
-00:03:56,892 --> 00:03:59,972
+00:03:56,893 --> 00:03:59,973
 The receipts are masked, and
 nobody can turn those back.
 
 93
-00:03:59,972 --> 00:04:01,552
+00:03:59,973 --> 00:04:01,553
 The test numbers are scrambled.
 
 94
-00:04:01,552 --> 00:04:02,412
+00:04:01,553 --> 00:04:02,413
 Nobody.
 
 95
-00:04:02,412 --> 00:04:03,772
+00:04:02,413 --> 00:04:03,773
 The list is hashed.
 
 96
-00:04:03,772 --> 00:04:08,152
+00:04:03,773 --> 00:04:08,153
 Nobody can work backward from that,
 but a thief can guess, and compare.
 
 97
-00:04:08,332 --> 00:04:10,172
+00:04:08,333 --> 00:04:10,173
 It's slow, if there's a salt.
 
 98
-00:04:10,332 --> 00:04:12,918
+00:04:10,333 --> 00:04:12,919
 The tokens can be turned
 back, but only by the vault,
 
 99
-00:04:12,918 --> 00:04:14,992
+00:04:12,919 --> 00:04:14,993
 and the vault isn't at the hotel.
 
 100
-00:04:15,132 --> 00:04:16,992
+00:04:15,133 --> 00:04:16,993
 And the nightly copy's encrypted.
 
 101
-00:04:17,232 --> 00:04:19,912
+00:04:17,233 --> 00:04:19,913
 That sounds like the
 strongest one on the list.
 
 102
-00:04:19,912 --> 00:04:21,972
+00:04:19,913 --> 00:04:21,973
 But the key was right beside it.
 
 103
-00:04:21,972 --> 00:04:24,427
+00:04:21,973 --> 00:04:24,428
 So that's how the thief
 gets every number at once,
 
 104
-00:04:24,427 --> 00:04:26,512
+00:04:24,428 --> 00:04:26,513
 and it wasn't the lock that failed.
 
 105
-00:04:28,145 --> 00:04:29,985
+00:04:28,146 --> 00:04:29,986
 This matters for the rules, too.
 
 106
-00:04:29,985 --> 00:04:32,362
+00:04:29,986 --> 00:04:32,363
 If you take cards, you follow PCI DSS,
 
 107
-00:04:32,362 --> 00:04:35,565
+00:04:32,363 --> 00:04:35,566
 and it covers every system
 that has card data.
 
 108
-00:04:35,565 --> 00:04:39,065
+00:04:35,566 --> 00:04:39,066
 A system that has only tokens, and
 can't trade them in for card numbers,
 
 109
-00:04:39,065 --> 00:04:40,085
+00:04:39,066 --> 00:04:40,086
 doesn't have any.
 
 110
-00:04:40,265 --> 00:04:43,785
+00:04:40,266 --> 00:04:43,786
 Wall it off from the ones that do,
 and it can fall outside the rules.
 
 111
-00:04:43,785 --> 00:04:45,707
+00:04:43,786 --> 00:04:45,708
 But an encrypted number is still a card
 
 112
-00:04:45,707 --> 00:04:47,805
+00:04:45,708 --> 00:04:47,806
 number to anybody who can decrypt it.
 
 113
-00:04:47,805 --> 00:04:49,447
+00:04:47,806 --> 00:04:49,448
 So locking it up is a good idea,
 
 114
-00:04:49,447 --> 00:04:52,085
+00:04:49,448 --> 00:04:52,086
 and it doesn't get the
 hotel out of anything.
 
 115
-00:04:53,693 --> 00:04:55,233
+00:04:53,694 --> 00:04:55,234
 So start with one question.
 
 116
-00:04:55,233 --> 00:04:56,993
+00:04:55,234 --> 00:04:56,994
 Does anybody need the number back?
 
 117
-00:04:56,993 --> 00:05:00,013
+00:04:56,994 --> 00:05:00,014
 If nobody does, mask it, or
 scramble it, or hash it,
 
 118
-00:05:00,013 --> 00:05:03,473
+00:05:00,014 --> 00:05:03,474
 and then there's no key or
 vault for a thief to find.
 
 119
-00:05:03,473 --> 00:05:05,626
+00:05:03,474 --> 00:05:05,627
 If somebody does, then there's a way back,
 
 120
-00:05:05,626 --> 00:05:07,693
+00:05:05,627 --> 00:05:07,694
 and your next question is who holds it.
 
 121
-00:05:07,693 --> 00:05:09,213
+00:05:07,694 --> 00:05:09,214
 For a token, it's the vault.
 
 122
-00:05:09,213 --> 00:05:10,993
+00:05:09,214 --> 00:05:10,994
 For encryption, it's the key.
 
 123
-00:05:10,993 --> 00:05:14,093
+00:05:10,994 --> 00:05:14,094
 That's the thing to check, because
 that's what the thief needs.
 
 124
-00:05:15,690 --> 00:05:17,070
-Here's one from the chapter.
-
-125
-00:05:17,070 --> 00:05:21,150
-Polar keeps bank account numbers,
-and it uses them to send refunds.
-
-126
-00:05:21,150 --> 00:05:24,650
-So read it twice, once for the
-thief and once for the refund.
-
-127
-00:05:24,650 --> 00:05:26,650
-Stop the video here, and work it out.
-
-128
-00:05:35,450 --> 00:05:38,110
-All four of these would hide
-the numbers from a thief.
-
-129
-00:05:38,110 --> 00:05:40,290
-But Polar has to send
-money to that account,
-
-130
-00:05:40,290 --> 00:05:42,090
-so it needs the whole number back.
-
-131
-00:05:42,190 --> 00:05:45,050
-A hash only goes one way, so that's out.
-
-132
-00:05:45,250 --> 00:05:50,210
-MD5 has been broken, too, but don't
-let that send you to SHA-256.
-
-133
-00:05:50,210 --> 00:05:53,110
-It's a better hash, and it
-still doesn't come back.
-
-134
-00:05:53,350 --> 00:05:56,150
-Masking what's stored throws
-the other digits away.
-
-135
-00:05:56,150 --> 00:05:59,730
-So it's encryption, and look at
-the second half of that choice.
-
-136
-00:05:59,730 --> 00:06:01,410
-The keys are stored separately.
-
-137
-00:06:01,410 --> 00:06:02,870
-The hotel didn't do that.
-
-138
-00:06:04,453 --> 00:06:06,880
+00:05:15,676 --> 00:05:18,103
 So the next time a hotel
 charges you for peanuts,
 
-139
-00:06:06,880 --> 00:06:09,513
+125
+00:05:18,103 --> 00:05:20,736
 that's probably a ticket,
 and not your number.
 
-140
-00:06:09,513 --> 00:06:11,875
+126
+00:05:20,736 --> 00:05:23,098
 In the next video, somebody's
 leaving for a new job,
 
-141
-00:06:11,875 --> 00:06:14,493
+127
+00:05:23,098 --> 00:05:25,716
 and they'd like to take the
 customer list with them.
 
-142
-00:06:14,493 --> 00:06:16,533
+128
+00:05:25,716 --> 00:05:27,756
 There are five ways out of the office.
 
-143
-00:06:16,533 --> 00:06:19,173
+129
+00:05:27,756 --> 00:05:30,396
 We'll see which ones a
 data loss tool can watch.

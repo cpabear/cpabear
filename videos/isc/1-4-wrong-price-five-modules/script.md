@@ -3,7 +3,6 @@ number: 1.4
 title: One wrong price, // five modules
 subtitle: How far a mistake travels, and where to stop it
 bear: bicycle
-question: MCQ-ISC-00028
 ---
 
 ## Two keys the wrong way around (hook)
@@ -148,29 +147,6 @@ image cicd-release-gate 1:1 w=360
 ```
 
 So here's what to remember. [r1] In an ERP system, you enter it once, and every module gets it. [r2] So the modules agreeing with each other doesn't prove much. [r3] The best place for a control is before it's saved. [r4] Master data needs the most care, because one change hits every transaction that uses it. [r5] And when something's wrong, you reverse it and enter it again.
-
-## One from the book (question)
-
-Here's one from the chapter. Kodiak Corp. gives its people access by role, and you're looking at pairs of rights. Which pair would let one person get money sent to a vendor that doesn't exist? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# To pay a fake vendor, you need two things
-[left 42]
-table tight You'd need | <Whose job
-- @n1 A vendor on the list | <Data team
-- @n2 An invoice from it | <Payables clerk
-note @n3 Two jobs, two people
-[right]
-answers
-- @ok Adding new vendors and entering vendor invoices
-- @x1 Entering vendor invoices and viewing the open payables report ;; Looking doesn't add a vendor
-- @x2 Entering sales orders and viewing customer credit limits ;; No vendor, and no payment
-- @x3 Approving purchase requisitions and viewing the vendor master file ;; Looking, again
-```
-
-What would you need to pay a vendor that doesn't exist? [n1] First, it has to be on the vendor list, or the system won't pay it. [n2] And then it has to send an invoice. [ok] So the dangerous pair is adding vendors and entering their invoices. One person could make up a company, and then bill for it. The first right is over master data, and the second is over the transactions that use it. [n3] Those should never be in the same hands. [x1] The next pair has the invoices, but only a look at a report. [x2] The one with sales orders has nothing to do with vendors. [x3] And the last one can see the vendor list, but can't change it. When you read these, watch for the word viewing. Looking at something is a lot less dangerous than changing it.
 
 ## Where to go next (outro)
 

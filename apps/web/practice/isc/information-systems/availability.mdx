@@ -111,6 +111,21 @@ Bear Co. needs a storage array for its ERP database with at least 12 TB of usabl
 
 Surviving any two disk failures points to RAID 6, which stripes data with two sets of parity and gives up two disks' worth of space. Usable space is (number of disks - 2) × 3 TB, so 12 TB takes 12 ÷ 3 + 2 = 6 disks. RAID 5 would reach 12 TB with 5 disks but survives only one failure, and RAID 10 would need 8 disks and could still lose data if both disks of one mirrored pair failed. The price of each disk does not enter the count. Whatever the level, the array still needs backups, because RAID copies a deletion or an encrypted file to every disk.
 
+```drawing
+id: FIG-ISC-00283
+# Three ways to get 12 TB from 3 TB disks
+text: Bars to compare. RAID 5, 5 disks: survives one failure: 12 TB (usable) and 3 TB (parity). RAID 6, 6 disks: survives any two: 12 TB and 6 TB (parity). RAID 10, 8 disks: not always two: 12 TB and 12 TB (mirror copies).
+stack max=24 RAID 5, 5 disks: survives one failure
+- gray 12 12 TB ;; Usable
+- dark 3 3 TB ;; Parity
+stack max=24 RAID 6, 6 disks: __survives any two__
+- green 12 12 TB
+- dark 6 6 TB ;; Parity
+stack max=24 RAID 10, 8 disks: not always two
+- gray 12 12 TB
+- dark 12 12 TB ;; Mirror copies
+```
+
 </MultipleChoice>
 
 ## Business Impact Analysis (BIA) {/* #business-impact-analysis-bia */}
@@ -132,6 +147,23 @@ Polar Inc. could re-enter up to 6 hours of lost orders from paper forms. Custome
 
 A business impact analysis sets objectives from what a disruption would do to the business. The recovery point objective is the largest acceptable data loss, measured in time: Polar can re-enter 6 hours of orders from paper, so the RPO is 6 hours, and the order system must be backed up or replicated at least that often. The recovery time objective is the longest acceptable time to restore the function: customers tolerate 12 hours. The maximum tolerable downtime is 4 days, or 96 hours, the point at which customers leave for good, and the RTO sits well inside it. IT's current 8-hour restore meets the 12-hour RTO, but it is a fact to test against the objective, not the objective itself.
 
+```drawing
+id: FIG-ISC-00284
+# Each fact about the business sets its own measure
+text: A table. It can enter 6 hours of orders again: Recovery point: 6 hours. Customers accept a 12-hour delay: Recovery time: 12 hours. Customers leave after 4 days: Maximum downtime: 96 hours. IT can restore in 8 hours: Nothing: it meets the 12 hours.
+table What Polar knows | Sets
+- It can enter 6 hours of orders again | __Recovery point: 6 hours__
+- Customers accept a 12-hour delay | __Recovery time: 12 hours__
+- Customers leave after 4 days | Maximum downtime: 96 hours
+- IT can restore in 8 hours | Nothing: it meets the 12 hours
+[phone]
+table Polar knows | Sets
+- 6 hours can be entered again | __Recovery point__
+- 12-hour delay is accepted | __Recovery time__
+- Customers leave after 4 days | Maximum downtime
+- IT restores in 8 hours | Nothing
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00853">
@@ -148,6 +180,17 @@ An outage of Grizzly Inc.'s online store would lose about \$8,000 of sales an ho
   > Harm that cannot be undone marks the maximum tolerable downtime, but for payroll that point is days away. The store's harm starts at once, so it needs the shorter objective.
 
 A business impact analysis assesses the impact of a disruption on each function, financial, operational, legal, and reputational, and how that impact grows over time, and then sets recovery objectives from it. The recovery time objective is the longest acceptable time to restore a function. Grizzly's store starts losing about \$8,000 of sales in the first hour, so its RTO must be measured in hours. Payroll causes no harm for five days, so it can wait much longer, though it must be back before payday, when the penalties would start. Severe harm far off calls for a later deadline, not an earlier one: the timing of the harm, not its kind, decides which function must come back first.
+
+```drawing
+id: FIG-ISC-00285
+# When the harm starts decides who comes back first
+text: A timeline of five days from an outage to payday. The online store loses $8,000 an hour from the start. Payroll does no harm until payday, when its harm begins.
+timeline 0..5
+- 0 Outage
+- 5 Payday ;; Payroll's harm begins
+- span green 0..5 Online store: loses $8,000 an hour
+- span row=2 gray 0..5 Payroll: no harm yet
+```
 
 </MultipleChoice>
 
@@ -211,6 +254,19 @@ Panda Industries takes a full backup of a database every Saturday night and a pa
   > This reverses the two. Each differential holds every change since the full backup, so only the latest is needed, while every incremental must be restored.
 
 A differential backup copies everything changed since the last full backup, so a restore needs the full backup and the latest differential: Saturday's full backup and Wednesday night's differential, 2 sets. An incremental backup copies only what changed since the last backup of any type, so a restore needs the full backup and every incremental since, in order: Saturday's full backup and the Sunday, Monday, Tuesday, and Wednesday incrementals, 5 sets. That is the trade-off: incrementals are the quickest to take and use the least storage, but they are the slowest to restore.
+
+```drawing
+id: FIG-ISC-00288
+# Which nights' backups Panda has to restore
+text: A table. Saturday, full, Differential: Restore; Incremental: Restore. Sunday, Incremental: Restore. Monday, Incremental: Restore. Tuesday, Incremental: Restore. Wednesday, Differential: Restore; Incremental: Restore. Sets, Differential: 2; Incremental: 5.
+table Night | Differential | Incremental
+- Saturday, full | Restore | Restore
+- Sunday | | Restore
+- Monday | | Restore
+- Tuesday | | Restore
+- Wednesday | Restore | Restore
+- (total) Sets | 2 | 5
+```
 
 </MultipleChoice>
 

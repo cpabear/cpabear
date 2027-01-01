@@ -73,6 +73,16 @@ On July 1, Year 1, a state agency awarded Bruin Community Foundation, a nongover
 
 The state receives nothing of commensurate value in return, because the training benefits the public, so the grant is a contribution. It is conditional, because it has a barrier (incurring allowable costs) and releases the state from paying amounts Bruin does not spend. Revenue is recognized as the barrier is overcome: \$120,000 in Year 1, with a \$30,000 receivable at year-end. Bruin discloses the remaining \$180,000 as a conditional promise.
 
+```drawing
+id: FIG-FAR-01584
+# Each allowable cost earns its part of the grant
+text: A bar. The grant: $300,000: $90,000 (earned and paid), $30,000 (earned, still due) and $180,000 (not earned yet: only disclosed).
+stack max=300000 The grant: $300,000
+- green 90000 $90,000 ;; Earned // and paid
+- dark 30000 $30,000 ;; Earned, // still due
+- (hatch) 180000 $180,000 ;; Not earned yet: only disclosed
+```
+
 </MultipleChoice>
 
 ### Unconditional Promises to Give (Pledges) {/* #unconditional-promises-to-give-pledges */}
@@ -296,6 +306,25 @@ On December 31, Year 1, a donor unconditionally promised Bruin Community Foundat
 
 The discount is accreted at the original rate and reported as contribution revenue in the pledge's own class: \$272,325 × 5% = \$13,616. The \$100,000 payment collects a receivable, and its time restriction ends when it is due, so \$100,000 is released to net assets without donor restrictions. The class with donor restrictions changes by \$13,616 - \$100,000 = (\$86,384). It ends the year at \$185,941, the same as the net receivable.
 
+```drawing
+id: FIG-FAR-01585
+# The payment takes out more than the discount adds
+text: A running total: January 1, $272,325; discount accreted, plus $13,616; payment due, released, minus $100,000; December 31, $185,941. The change for the year is -$86,384.
+bridge h=360 $
+- (start) January 1 | 272325
+- Discount // accreted | +13616
+- Payment due, // released | -100000
+- (total) December 31 | 185941
+small The change for the year is -$86,384.
+[phone]
+table | Amount
+- January 1 | $272,325
+- Discount accreted | 13,616
+- Payment due, released | (100,000)
+- (total) December 31 | $185,941
+small The change for the year is -$86,384.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01517">
@@ -312,6 +341,23 @@ On December 31, Year 1, Koala College, a nongovernmental, not-for-profit entity,
   > An NFP may skip the discount only for a pledge due within one year. This one is still due in four years.
 
 A pledge due in more than one year is recorded at the present value of the cash that the NFP expects. The discount rate is set on that day and not changed later, unless the NFP has elected to report the pledge at fair value. So Koala keeps the 4% rate: it adds one year of the discount to the receivable and reports that amount as contribution revenue. The rise in market rates has no effect.
+
+```drawing
+id: FIG-FAR-01586
+# The pledge keeps climbing along its own 4% path
+text: A line chart of a $400,000 pledge over five years. It starts at $328,771 and climbs at 4% a year to $400,000. After one year it is at $341,922, on the 4% path. Measured at 6% it would drop to $316,837, which Koala does not do.
+chart h=460 x=0..5 y=300000..400000:50000 $ xt="1 One year later, 5 Due" right=60
+- line green 0,328771 1,341922 2,355599 3,369822 4,384615 5,400000 at=2,388000 ;; At the original 4%
+- dot green 1,341922
+- dot dark 1,316837 at=1.15,312000 ;; At 6%: not used
+[phone]
+chart h=460 x=0..5 y=300000..400000:50000 $ xt="1 One year later, 5 Due" right=60
+- line green 0,328771 1,341922 2,355599 3,369822 4,384615 5,400000
+- dot green 1,341922
+- dot dark 1,316837
+- note 0.2,390000 ;; At the original 4%
+- note 1.3,316000 ;; At 6%: not used
+```
 
 </MultipleChoice>
 
@@ -362,6 +408,17 @@ From February to October, Year 2, Grizzly spent \$75,000 of its other cash on th
 
 A pledge with no stated purpose has only an implied time restriction, which generally ends when the payment is due, not when it is collected: \$40,000 is released in Year 2. The ranger pledge has two restrictions, a date and a purpose, and is released when the last one ends. The \$75,000 was spent before the pledge was due, so it does not meet the purpose. The \$60,000 is released once Grizzly spends that much on the program after December 31, Year 2.
 
+```drawing
+id: FIG-FAR-01587
+# One pledge needs only a date, and the other needs two things
+text: A timeline. December 15, Year 2: Due: $40,000 released. January 12, Year 3: Collected: no effect. A period: $40,000, until it is due. A period: $60,000, until it is due and then spent on rangers.
+timeline 0..14 pad=40
+- 11.5 ^ w=420 December 15, Year 2 ;; Due: __$40,000 released__
+- 12.4 w=420 January 12, Year 3 ;; Collected: no effect
+- span row=1 green 0..11.5 $40,000, until it is due
+- span row=2 gray 0..14 $60,000, until it is due and then spent on rangers
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01519">
@@ -378,6 +435,21 @@ In January, Year 1, a donor unconditionally promised Bear Valley Hospital, a non
   > The donor's purpose was to build the clinic, and it is met once the clinic is ready for use, even with payments still to come.
 
 A pledge to buy or build a long-lived asset is generally released when the asset is placed in service, even if some payments are not due yet, because the donor's stated purpose counts for more than an implied time restriction. With no stipulation about how long the clinic must be used, the whole restriction ends at once, on July 1, Year 2. Depreciation is an expense of later years in the without donor restrictions column, and it releases nothing.
+
+```drawing
+id: FIG-FAR-01588
+# The clinic opens with four payments still to come
+text: A timeline. Year 1: Paid. July 1, Year 2: In service: all released. Year 2: Due. Year 3: Due. Year 4: Due. Year 5: Due. A period: Restricted. Each payment is due on December 31.
+timeline 0..5
+- 1 Year 1 ;; Paid
+- 1.5 ^ w=420 July 1, Year 2 ;; In service: __all released__
+- 2 Year 2 ;; Due
+- 3 Year 3 ;; Due
+- 4 Year 4 ;; Due
+- 5 Year 5 ;; Due
+- span gray 0..1.5 Restricted
+small Each payment is due on December 31.
+```
 
 </MultipleChoice>
 
@@ -457,6 +529,24 @@ At December 31, Year 1, Polar University, a nongovernmental, not-for-profit enti
 
 The note groups unconditional promises by when they are due, counted from the balance sheet date: within one year (June 30, Year 2, \$200,000), in one to five years (June 30 of Years 3 through 6, \$800,000), and in more than five years (June 30 of Years 7 and 8, \$400,000). From the total of \$1,400,000, it subtracts the allowance and the discount to reach the net receivable of \$1,127,000. The conditional promise is disclosed on its own, with the amount and its condition.
 
+```drawing
+id: FIG-FAR-01589
+# Count the years from the balance sheet date
+text: A timeline. A period: $200,000. A period: One to five years: $800,000. A period: Later: $400,000. Year 2. Year 3. Year 4. Year 5. Year 6. Year 7. Year 8. Each payment is $200,000, due on June 30. The line starts at December 31, Year 1.
+timeline 0..8
+- span gray 0..1 $200,000
+- span green 1..5 One to five years: $800,000
+- span gray 5..8 Later: $400,000
+- 0.5 Year 2
+- 1.5 Year 3
+- 2.5 Year 4
+- 3.5 Year 5
+- 4.5 Year 6
+- 5.5 Year 7
+- 6.5 Year 8
+small Each payment is $200,000, due on June 30. The line starts at December 31, Year 1.
+```
+
 </MultipleChoice>
 
 ### Conditional Promises {/* #conditional-promises */}
@@ -510,6 +600,18 @@ In October, Year 1, Kodiak Corp. promised Bruin Community Foundation, a nongover
 
 Kodiak's promise has a barrier (enrolling 500 children by a set date) and a right of release and return if Bruin fails, so it is a conditional promise. Enrolling 320 children is progress, but the barrier is overcome only at 500. Until then, the \$80,000 received is a refundable advance, and the other \$120,000 is disclosed as a conditional promise. When Bruin reaches 500 children, it moves the advance to contribution revenue and records the rest of the promise as a receivable and revenue.
 
+```drawing
+id: FIG-FAR-01590
+# Most of the way there is still no revenue
+text: Bars to compare. Children enrolled by year-end: 320 and 180 to go. What Bruin reports: $80,000 (a liability, until 500) and $120,000 (only disclosed).
+stack max=500 Children enrolled by year-end
+- green 320 320
+- (hatch) 180 180 to go
+stack max=200000 What Bruin reports
+- dark 80000 $80,000 ;; A liability, until 500
+- (hatch) 120000 $120,000 ;; Only disclosed
+```
+
 </MultipleChoice>
 
 ### Contributed Services {/* #contributed-services */}
@@ -554,6 +656,17 @@ Bear Haven, a nongovernmental, not-for-profit animal shelter, relies on voluntee
   > The rewiring enhances a nonfinancial asset, the building. It would also qualify under the second test: it requires specialized skills, the electrician has them, and the shelter would otherwise pay for the work.
 
 An NFP recognizes contributed services, at fair value, only if they create or enhance a nonfinancial asset, or if they require specialized skills, are provided by people who have those skills, and would typically be purchased if not donated. The electrician's work meets both tests. The other three, though useful, meet neither, so Bear Haven records no entry for them and may describe them in the notes.
+
+```drawing
+id: FIG-FAR-01591
+# It is the work that counts, not who does it
+text: Questions in order. Does the work build or improve an asset? If yes: Electrician: revenue. Does it need a skill that the giver has? If no: Feeding, phones: no entry. Would the shelter buy it otherwise? If no: Board meetings: no entry. At the end: Revenue.
+fork
+- Does the work build or improve an asset? | Yes > __Electrician: revenue__
+- Does it need a skill that the giver has? | No > Feeding, phones: no entry
+- Would the shelter buy it otherwise? | No > Board meetings: no entry
+- (end) Revenue
+```
 
 </MultipleChoice>
 
@@ -704,6 +817,23 @@ In November, Year 1, a donor gave Bear Valley Hospital, a nongovernmental, not-f
   > This releases the full cost of the unit. Only the \$400,000 gift was restricted; the hospital's own \$100,000 was never in net assets with donor restrictions.
 
 Absent a donor stipulation about how long a long-lived asset must be used, a restriction on a gift for acquiring the asset expires when the asset is placed in service. Bear Valley releases the full \$400,000 in Year 2. Depreciation of \$25,000 (\$500,000 ÷ 10 × 6/12) is an expense in the without donor restrictions column, and nothing further is released in later years.
+
+```drawing
+id: FIG-FAR-01592
+# Depreciation goes on, but the release comes only once
+text: Columns. Year 2: $400,000 (Released from restrictions), $25,000 (Depreciation). Year 3: $0 (Released from restrictions), $50,000 (Depreciation). Year 4: $0 (Released from restrictions), $50,000 (Depreciation).
+columns h=360 $
+- (legend) green Released from restrictions
+- (legend) gray Depreciation
+- Year 2 | 400000 | 25000
+- Year 3 | 0 | 50000
+- Year 4 | 0 | 50000
+[phone]
+table | Released | Depreciation
+- Year 2 | __$400,000__ | $25,000
+- Year 3 | 0 | 50,000
+- Year 4 | 0 | 50,000
+```
 
 </MultipleChoice>
 
@@ -889,6 +1019,16 @@ Bruin Community Foundation raises money for Polar University, and both are nongo
 
 Because the university appoints the foundation's board and has an ongoing economic interest in its net assets, the two are financially interrelated. The foundation therefore records the \$150,000 as its own contribution revenue, and the university, as the specified beneficiary, reports an interest in the foundation's net assets and adjusts it for its share of the change in them, here an increase of \$150,000. Without the interrelationship, the foundation would record a liability, and the university a receivable and contribution revenue.
 
+```drawing
+id: FIG-FAR-01593
+# The foundation's revenue raises the university's interest
+text: Kodiak: Gives $150,000. The foundation: Contribution revenue of $150,000. The university: Its interest in the foundation rises by $150,000.
+cards h=200
+- ![check] Kodiak ;; Gives $150,000
+- ![office] The foundation ;; Contribution revenue of $150,000
+- ![university] The university ;; Its interest in the foundation rises by $150,000
+```
+
 </MultipleChoice>
 
 ### Other Transfers That Are Not Contributions {/* #other-transfers-that-are-not-contributions */}
@@ -981,6 +1121,24 @@ What amount should Bruin report as contribution revenue from this promise for Ye
 
 Bruin recognized the promise in Year 1 at its present value, \$100,000 × 0.907029 = \$90,703, as contribution revenue with donor restrictions, because the cash is due in a later period. In Year 2 the discount is accreted by \$90,703 × 5% = \$4,535, which is reported as contribution revenue, not interest income. The receivable reaches \$95,238 at the end of Year 2 and \$100,000 when the cash is due.
 
+```drawing
+id: FIG-FAR-01594
+# Each year's 5% is more contribution revenue
+text: A running total: Year 1, $90,703; Year 2, at 5%, plus $4,535; Year 3, at 5%, plus $4,762; collected, $100,000.
+bridge h=360 min=85000 $
+- (start) Year 1 | 90703
+- Year 2, // at 5% | +4535
+- Year 3, // at 5% | +4762
+- (total) Collected | 100000
+small The columns start at $85,000.
+[phone]
+table | Amount
+- Year 1 | $90,703
+- Year 2, at 5% | 4,535
+- Year 3, at 5% | 4,762
+- (total) Collected | $100,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00744">
@@ -1025,5 +1183,16 @@ Panda Industries gave \$250,000 to Bruin Community Foundation for the benefit of
   > Variance power makes the gift Bruin's contribution. Polar has a contribution only when Bruin gives it the money or promises it unconditionally.
 
 Variance power is the unilateral power, explicitly granted by the donor, to redirect a gift to a beneficiary other than the one the donor named. When the recipient has it, the recipient reports contribution revenue, and the specified beneficiary recognizes nothing until the recipient distributes the assets or unconditionally promises them. Polar records nothing for the year.
+
+```drawing
+id: FIG-FAR-01595
+# Whoever can redirect the gift decides who has revenue
+text: A table. No one, Bruin: Liability; Polar University: Revenue. Bruin, Bruin: Revenue; Polar University: Nothing yet. The donor, Bruin: Liability; Polar University: Nothing yet. When the two are not financially interrelated.
+table Who can redirect it | Bruin | Polar University
+- No one | Liability | Revenue
+- Bruin | Revenue | __Nothing yet__
+- The donor | Liability | Nothing yet
+small When the two are not financially interrelated
+```
 
 </MultipleChoice>

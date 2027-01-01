@@ -7,7 +7,7 @@ description: "Stock options and restricted stock, the AMT, the kiddie tax, imput
 
 ## Introduction {/* #introduction */}
 
-<Picture name="tax-return" />
+<Picture name="unusual-return-drawer" />
 
 REG teaches the everyday parts of an individual return: filing status, dependents, gross income, and deductions. This part of TCP picks up the items that make a return nonroutine, the ones TCP expects you to handle when you prepare or review a return and when a client asks what to do before year end. This chapter covers the income items: equity compensation, the alternative minimum tax, the kiddie tax, imputed interest, and income earned abroad. The planning tools (benefit accounts, deductions, estimated taxes, and gifts of property) follow in [Health Accounts, Deductions, and Estimated Tax](./health-accounts-deductions-and-estimated-tax.md). The year-end review that puts these tools to work, including the effect of changing tax law on timing, has two chapters of its own, starting with [Year-End Tax Planning](./year-end-tax-planning.md).
 
@@ -57,6 +57,18 @@ On March 1, 2025, Polar Inc. grants its employee Riley incentive stock options t
 
 An ISO sale is a qualifying disposition only if the shares are held more than 2 years after the grant and more than 1 year after the exercise. Riley meets the 1-year test but sells a month before the 2-year test is met, so the sale is disqualifying. Riley reports the \$30,000 bargain element as ordinary income for 2027 and the remaining \$20,000 as long-term capital gain. For AMT, Riley had a \$30,000 positive adjustment in 2026 and now has an offsetting \$30,000 negative adjustment, because the AMT basis already includes the bargain element. Waiting one more month would have made all \$50,000 long-term capital gain.
 
+```drawing
+id: FIG-TCP-00893
+# Riley sells one month too early
+text: A timeline. March 1, 2025: Grant. January 15, 2026: Exercise. February 1, 2027: Sale. March 1, 2027: 2 years are up. A period: A sale in this time makes the $30,000 ordinary income.
+timeline 0..24
+- 0 w=420 March 1, 2025 ;; Grant
+- 10.5 w=420 January 15, 2026 ;; Exercise
+- 23 ^ w=420 __February 1, 2027__ ;; Sale
+- 24 w=420 March 1, 2027 ;; 2 years are up
+- span gray 0..24 A sale in this time makes the $30,000 ordinary income
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00002">
@@ -74,11 +86,20 @@ On March 1, 2026, Grizzly Inc. grants its employee Kim incentive stock options t
 
 Kim sells within 2 years of the grant and within 1 year of the exercise, so the sale is a disqualifying disposition. The bargain element at exercise is (\$50 - \$20) × 1,000 = \$30,000, but the ordinary income is limited to the actual gain, (\$40 - \$20) × 1,000 = \$20,000. That uses up the whole gain, so Kim has no capital gain or loss: the \$20,000 of ordinary income raises her basis to \$40,000, the amount realized. Because the exercise and the sale fall in the same year, the regular tax already reflects the income, and there is no AMT adjustment.
 
+```drawing
+id: FIG-TCP-00894
+# The drop after exercise takes $10,000 off the income
+text: A bar. Bargain element at exercise: $30,000: $20,000 (actual gain: ordinary income) and $10,000 (gone by the sale: not taxed).
+stack max=30000 Bargain element at exercise: $30,000
+- green 20000 $20,000 ;; Actual gain: ordinary income
+- (hatch) 10000 $10,000 ;; Gone by the sale: not taxed
+```
+
 </MultipleChoice>
 
 #### ISO Qualification Requirements {/* #iso-qualification-requirements */}
 
-<Picture name="contract" />
+<Picture name="option-rules-at-grant" />
 
 An option gets the treatment above only if it meets every requirement of §422; an option that fails one is taxed as a nonqualified option, described next. Most of the requirements concern the plan and are settled at grant: shareholders must approve the plan, the exercise price must be at least the stock's value on the grant date, the option must expire within 10 years, and it can pass to someone else only at death. Two requirements depend on the employee's own facts, so they are the ones to check when you prepare a return.
 
@@ -103,6 +124,18 @@ On January 15, 2025, under a qualifying plan, Kodiak Corp. grants its employee E
 
 The stock covered by the options that first become exercisable in 2026 is worth 8,000 × \$20 = \$160,000 at grant. ISO treatment is limited to \$100,000 of that value, or 5,000 shares, so the options on the other 3,000 shares are nonqualified. The bargain element is \$32 - \$20 = \$12 per share. Emery reports 3,000 × \$12 = \$36,000 of wages for the nonqualified options, and Kodiak deducts the same amount. The ISOs produce no regular income, but because Emery still holds those shares at year end, their 5,000 × \$12 = \$60,000 bargain element is a positive AMT adjustment.
 
+```drawing
+id: FIG-TCP-00895
+# The limit splits one exercise into two kinds of options
+text: Bars to compare. Value of the shares at grant: $160,000: $100,000 (the limit: 5,000 shares are ISOs) and $60,000 (3,000 are nonqualified). Bargain element at $12 a share: $96,000: $60,000 (AMT adjustment) and $36,000 (wages).
+stack max=160000 Value of the shares at grant: $160,000
+- gray 100000 $100,000 ;; The limit: 5,000 shares are ISOs
+- green 60000 $60,000 ;; 3,000 are nonqualified
+stack max=96000 Bargain element at $12 a share: $96,000
+- gray 60000 $60,000 ;; AMT adjustment
+- green 36000 $36,000 ;; Wages
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00004">
@@ -119,6 +152,18 @@ Reese, who is not disabled, resigns from Grizzly Inc. on March 31, 2027. On Sept
   > Because Reese exercised more than 3 months after leaving, the option is taxed as a nonqualified option, and the bargain element is compensation income in 2027.
 
 An ISO holder must be an employee from the grant until 3 months before the exercise (1 year for an employee who leaves because of disability). Reese resigned on March 31 and exercised on September 1, about 5 months later, so the option is taxed as a nonqualified option. Reese reports (\$50 - \$20) × 1,000 = \$30,000 of compensation income for 2027, takes a \$50,000 basis in the shares, and starts the holding period at exercise. There is no AMT adjustment, because the income is already in regular taxable income. Exercising within 3 months after leaving would have kept ISO treatment.
+
+```drawing
+id: FIG-TCP-00896
+# Reese has 3 months to exercise, and takes 5
+text: A timeline. March 31: Reese resigns. June 30: 3 months are up. September 1: Reese exercises. A period: Still an ISO. A period: Taxed as a nonqualified option.
+timeline 0..6
+- 0 w=420 March 31 ;; Reese resigns
+- 3 w=420 June 30 ;; 3 months are up
+- 5 w=420 __September 1__ ;; Reese exercises
+- span green 0..3 Still an ISO
+- span gray 3..6 Taxed as a nonqualified option
+```
 
 </MultipleChoice>
 
@@ -173,13 +218,26 @@ In March 2024, Panda Industries grants its employee Emery nonqualified stock opt
 
 At exercise in 2026, Emery reports the \$15,000 bargain element, (\$25 - \$10) × 1,000, as wages, and the shares take a \$25,000 basis, their value at exercise. The holding period starts on May 1, 2026, not at the grant, so the January 4, 2027, sale is short-term. The gain is \$32,000 - \$25,000 = \$7,000 of short-term capital gain, taxed at ordinary rates. Holding the shares until after May 1, 2027, would have made the gain long-term.
 
+```drawing
+id: FIG-TCP-00897
+# The holding period starts at exercise, not at the grant
+text: A timeline. March 2024: Grant. May 1, 2026: Exercise. January 4, 2027: Sale. May 1, 2027. A period: Does not count. A period: Short-term.
+timeline -26..14
+- -26 w=420 March 2024 ;; Grant
+- 0 w=420 May 1, 2026 ;; Exercise
+- 8 ^ w=420 __January 4, 2027__ ;; Sale
+- 12 w=420 May 1, 2027
+- span gray -26..0 Does not count
+- span green 0..12 Short-term
+```
+
 </MultipleChoice>
 
 ### Restricted Stock and Restricted Stock Units (RSUs) {/* #restricted-stock-and-restricted-stock-units-rsus */}
 
 **Restricted stock** is stock the employee receives now but can forfeit until a vesting condition is met, such as staying with the company for three years. Under §83, the employee has ordinary income when the stock vests, equal to its FMV at vesting minus anything the employee paid. A **restricted stock unit (RSU)** is only a promise to deliver shares later, so the employee has ordinary income when the shares are delivered.
 
-<Picture name="shares" />
+<Picture name="thirty-day-election" />
 
 The **§83(b) election** lets a holder of restricted stock (not RSUs) recognize the income at grant instead. It must be filed within **30 days** after the stock is transferred. The election is a bet that the stock will rise: the ordinary income is locked in at the low grant-date value, later appreciation is capital gain, and the capital gain holding period starts at grant. The risk is forfeiture. If the employee leaves before vesting and forfeits the shares, no deduction is allowed for the income already reported. The only loss allowed is a capital loss for whatever the employee paid for the shares and did not get back.
 
@@ -230,6 +288,20 @@ On March 1, 2026, Grizzly Inc. transfers 2,000 restricted shares, worth \$8 each
 
 The §83(b) election makes Jamie report ordinary income at grant equal to the shares' value less the amount paid: (\$8 - \$1) × 2,000 = \$14,000. Nothing is reported at vesting. Jamie's basis is the amount paid plus the income reported, \$2,000 + \$14,000 = \$16,000, and the holding period starts at grant, so the sale for \$60,000 produces \$44,000 of long-term capital gain. Over the whole period Jamie reports \$58,000 of income (the \$60,000 sale price less the \$2,000 paid), but only \$14,000 of it is ordinary income.
 
+```drawing
+id: FIG-TCP-00898
+# After the election, all the growth is capital gain
+text: A timeline. $1: Paid. $8: Value at grant. $25: Vesting: nothing to report. $30: Sale. A period: $14,000 ordinary. A period: $44,000 of long-term capital gain. Prices are for one share, and the amounts for all 2,000.
+timeline 0..32
+- 1 w=300 $1 ;; Paid
+- 8 w=420 $8 ;; Value at grant
+- 25 ^ w=420 $25 ;; Vesting: nothing to report
+- 30 w=300 $30 ;; Sale
+- span gray 1..8 $14,000 ordinary
+- span green 8..30 $44,000 of long-term capital gain
+small Prices are for one share, and the amounts for all 2,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00008">
@@ -246,6 +318,15 @@ On April 1, 2026, Polar Inc. transfers 1,000 restricted shares to its employee C
   > This uses Casey's full basis, the \$2,000 paid plus the \$10,000 of income reported. Only the amount paid and not returned can be deducted after a forfeiture.
 
 The election made Casey report (\$12 - \$2) × 1,000 = \$10,000 of ordinary income for 2026, giving a \$12,000 basis. On forfeiture, the regulations allow a loss only for the amount paid less any amount received back: \$2,000, a capital loss. The \$10,000 of income reported under the election produces no deduction, which is the price of the bet the election makes. The election is safest when the grant-date value is low and the employee expects to stay until vesting.
+
+```drawing
+id: FIG-TCP-00899
+# Casey gets back a loss only for the cash paid
+text: A bar. Casey's basis in the forfeited shares: $12,000: $2,000 (cash paid: the loss) and $10,000 (taxed in 2026, and never deducted).
+stack max=12000 Casey's basis in the forfeited shares: $12,000
+- green 2000 $2,000 ;; Cash paid: // the loss
+- (hatch) 10000 $10,000 ;; Taxed in 2026, and never deducted
+```
 
 </MultipleChoice>
 
@@ -278,6 +359,15 @@ Grizzly Inc.'s qualified employee stock purchase plan sets the price at 85% of t
 
 Jamie held the shares more than 2 years after the July 1, 2025, grant date and more than 1 year after the December 31, 2025, purchase, so the sale is a qualifying disposition. Ordinary income is the lesser of the actual gain, \$45,000 - \$34,000 = \$11,000, or the discount at the grant date figured as if Jamie had bought that day, (\$50 - \$42.50) × 1,000 = \$7,500. Jamie reports \$7,500 of ordinary income, takes a \$41,500 basis, and reports \$3,500 of long-term capital gain. Grizzly gets no deduction.
 
+```drawing
+id: FIG-TCP-00900
+# Only the discount from the first day is ordinary income
+text: A bar. Jamie's actual gain: $11,000: $7,500 (ordinary income: 15% of $50 a share) and $3,500 (long-term capital gain).
+stack max=11000 Jamie's actual gain: $11,000
+- green 7500 $7,500 ;; Ordinary income: 15% of $50 a share
+- gray 3500 $3,500 ;; Long-term // capital gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00010">
@@ -295,13 +385,26 @@ Under Panda Industries' qualified employee stock purchase plan, Harper buys 1,00
 
 Harper sold 3 months after the purchase, so the sale is a disqualifying disposition. Ordinary income is the value at purchase minus the price paid, (\$50 - \$34) × 1,000 = \$16,000, reported as wages for 2026 and deductible by Panda. Harper's basis is \$34,000 + \$16,000 = \$50,000, so the sale for \$44,000 produces a \$6,000 short-term capital loss. Unlike a disqualifying ISO disposition, the ordinary income is not limited to the \$10,000 actual gain, so the decline after purchase becomes a capital loss rather than a reduction in compensation.
 
+```drawing
+id: FIG-TCP-00901
+# The drop after the purchase does not reduce the wages
+text: A timeline. $34: Price paid. $44: Sale. $50: Value when bought. A period: $16,000 of ordinary income. A period: $6,000 capital loss. Prices are for one share, and the amounts for all 1,000.
+timeline 30..54
+- 34 w=300 $34 ;; Price paid
+- 44 w=300 $44 ;; Sale
+- 50 w=420 $50 ;; Value when bought
+- span green row=1 34..50 $16,000 of ordinary income
+- span gray row=2 44..50 $6,000 capital loss
+small Prices are for one share, and the amounts for all 1,000.
+```
+
 </MultipleChoice>
 
 ---
 
 ## Alternative Minimum Tax (AMT) {/* #alternative-minimum-tax-amt */}
 
-<Picture name="calculator-tape" />
+<Picture name="two-scales-higher-wins" />
 
 The AMT is a second tax computation that runs alongside the regular one. It starts from regular taxable income, adds back certain deductions and exclusions, subtracts a large exemption, and applies a two-rate schedule. If the resulting **tentative minimum tax** is higher than the regular tax, the difference is owed as AMT. TCP expects you to recall which items enter **alternative minimum taxable income (AMTI)** and to follow the computation.
 
@@ -351,6 +454,29 @@ Morgan, a single filer who takes the \$16,100 standard deduction, has 2026 regul
 
 AMTI starts with regular taxable income of \$180,000 and adds back the \$16,100 standard deduction, the \$90,000 ISO bargain element, and the \$10,000 of private activity bond interest, for \$296,100. That is below \$500,000, so the full \$90,100 exemption applies, leaving an AMT base of \$206,000. The tentative minimum tax is 26% × \$206,000 = \$53,560, and the AMT is the excess over regular tax: \$53,560 - \$35,800 = \$17,760. The ISO adjustment is a timing difference that reverses when the shares are sold. The other two add-backs never reverse, but on their own they would not have created any AMT (AMTI of \$206,100 gives a tentative minimum tax of \$30,160, below the regular tax), so the whole \$17,760 becomes a minimum tax credit Morgan can use in later years.
 
+```drawing
+id: FIG-TCP-00902
+# From regular taxable income to what the AMT taxes
+text: A running total: Taxable income, $180,000; standard deduction, plus $16,100; stock options, plus $90,000; bond interest, plus $10,000; exemption, minus $90,100; AMT base, $206,000. At 26%, the tentative minimum tax is $53,560, which is $17,760 over the regular tax.
+bridge h=360 $
+- (start) Taxable // income | 180000
+- Standard // deduction | +16100
+- Stock // options | +90000
+- Bond // interest | +10000
+- Exemption | -90100
+- (total) AMT base | 206000
+small At 26%, the tentative minimum tax is $53,560, which is $17,760 over the regular tax.
+[phone]
+table | Amount
+- Taxable income | $180,000
+- Standard deduction | 16,100
+- Stock options | 90,000
+- Bond interest | 10,000
+- Exemption | (90,100)
+- (total) AMT base | $206,000
+small At 26%, the tentative minimum tax is $53,560, which is $17,760 over the regular tax.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00012">
@@ -367,6 +493,18 @@ Robin, a single filer who takes the \$16,100 standard deduction, has 2026 regula
   > The tentative minimum tax is 26% × \$244,500 + 28% × \$65,400 = \$81,882, which exceeds the \$68,100 regular tax by \$13,782.
 
 AMTI is \$283,900 + \$16,100 standard deduction + \$100,000 bargain element = \$400,000. That is below \$500,000, so the full \$90,100 exemption applies, and the AMT base is \$309,900. The first \$244,500 is taxed at 26% (\$63,570) and the remaining \$65,400 at 28% (\$18,312), for a tentative minimum tax of \$81,882. The AMT is \$81,882 - \$68,100 = \$13,782. Without the ISO exercise, AMTI would be \$300,000 and the tentative minimum tax 26% × \$209,900 = \$54,574, below the regular tax, so all \$13,782 comes from the ISO exercise, a deferral item, and becomes a minimum tax credit for later years.
+
+```drawing
+id: FIG-TCP-00903
+# AMT is what the second tax has over the first
+text: Bars to compare. Tentative minimum tax: $81,882: $63,570 (26% of the first $244,500) and $18,312 (28% of $65,400). What is paid: $81,882: $68,100 (regular tax) and $13,782 (AMT).
+stack max=81882 Tentative minimum tax: $81,882
+- gray 63570 $63,570 ;; 26% of the first $244,500
+- dark 18312 $18,312 ;; 28% of $65,400
+stack max=81882 What is paid: $81,882
+- gray 68100 $68,100 ;; Regular tax
+- green 13782 __$13,782__ ;; AMT
+```
 
 </MultipleChoice>
 
@@ -404,6 +542,19 @@ In 2026, Morgan, a single filer, exercises incentive stock options with a \$100,
 
 AMTI starts with regular taxable income of \$420,000, adds back the \$40,000 of state and local taxes deducted for regular tax, and adds the \$100,000 ISO bargain element, for \$560,000. The charitable contributions are deductible for AMT too, so they stay out. The exemption is \$90,100 - 50% × (\$560,000 - \$500,000) = \$60,100. A large ISO exercise both creates AMTI and shrinks the exemption, which is why the faster phase-out makes AMT more likely after a big exercise.
 
+```drawing
+id: FIG-TCP-00904
+# The options push Morgan over $500,000
+text: A timeline. $420,000: Taxable income. $460,000: With the state taxes. $500,000: Phase-out starts. $560,000: With the options. A period: $60,000 over the line. Half of the $60,000 comes off the exemption: $90,100 falls to $60,100.
+timeline 400..580
+- 420 w=420 $420,000 ;; Taxable income
+- 460 ^ w=420 $460,000 ;; With the state taxes
+- 500 w=420 $500,000 ;; Phase-out starts
+- 560 ^ w=420 $560,000 ;; With the options
+- span green 500..560 $60,000 over the line
+small Half of the $60,000 comes off the exemption: $90,100 falls to $60,100.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00014">
@@ -425,7 +576,7 @@ Most adjustments add to regular taxable income, and preference items always do. 
 
 ### The Minimum Tax Credit {/* #the-minimum-tax-credit */}
 
-<Picture name="coin-jar" />
+<Picture name="credit-thaws-later" />
 
 AMT is not always a permanent cost. The items that create it come in two kinds. **Deferral items**, such as the ISO bargain element and the depreciation adjustment, change only when income is taxed, so they reverse in later years. **Exclusion items**, such as the add-backs for the standard deduction and for state and local taxes, and the preference for private activity bond interest, never reverse. AMT caused by deferral items becomes a **minimum tax credit**; AMT caused by exclusion items is never recovered. To measure the credit, recompute the AMT counting only the exclusion items. The credit is the actual AMT minus that amount.
 
@@ -483,7 +634,7 @@ The minimum tax credit gives back AMT that only changes when income is taxed. De
 
 ## Tax on a Child's Unearned Income (Kiddie Tax) {/* #tax-on-a-childs-unearned-income-kiddie-tax */}
 
-<Picture name="parent-child" />
+<Picture name="toddler-with-stock" />
 
 Parents in high brackets have an obvious incentive to move investment assets to their children, whose income would otherwise be taxed at the lowest rates. The **kiddie tax** under §1(g) blocks most of that benefit by taxing a child's net unearned income at the parent's marginal rate.
 
@@ -560,6 +711,18 @@ Four children each have \$6,000 of interest income in 2026, no other unearned in
 
 The kiddie tax applies to a child who is under 18 at the end of the year, or who is 18 or a full-time student 19 through 23 and whose earned income does not exceed half of the child's own support, provided a parent is living, the child does not file a joint return, and unearned income exceeds the \$2,700 threshold for 2026. The 17-year-old meets these conditions; her wages do not matter at her age, although they are taxed at her own rates. The 18-year-old supports herself with earnings, the 20-year-old is not a full-time student, and the 16-year-old files jointly.
 
+```drawing
+id: FIG-TCP-00905
+# Each of the other three children gets out at one test
+text: Questions in order. Does the child file a joint return? If yes: Out: the 16-year-old. Is the child under 18? If yes: Kiddie tax: the 17-year-old. Is the child 18, or a full-time student under 24? If no: Out: the 20-year-old. Do earnings pay over half of the support? If yes: Out: the 18-year-old. At the end: Kiddie tax.
+fork
+- Does the child file a joint return? | Yes > Out: the 16-year-old
+- Is the child under 18? | Yes > __Kiddie tax: the 17-year-old__
+- Is the child 18, or a full-time student under 24? | No > Out: the 20-year-old
+- Do earnings pay over half of the support? | Yes > Out: the 18-year-old
+- (end) Kiddie tax
+```
+
 </MultipleChoice>
 
 ### The Parent's Election {/* #the-parents-election */}
@@ -601,7 +764,7 @@ The child qualifies for the election: under 19, interest as the only income, gro
 
 ## Imputed Interest on Below-Market Loans {/* #imputed-interest-on-below-market-loans */}
 
-<Picture name="friend-loan" />
+<Picture name="interest-made-visible" />
 
 When a lender charges less than market interest, the borrower receives something of value: the use of money at a discount. **Section 7872** makes that benefit visible. It treats the lender as charging interest at the **applicable federal rate (AFR)** and treats the forgone interest as transferred from the lender to the borrower and then paid back as interest. What the first transfer is called depends on the relationship:
 
@@ -630,6 +793,25 @@ On January 1, 2026, Bear Co. lends \$200,000 to Alex, its sole shareholder, inte
 
 Section 7872 treats Bear Co. as paying Alex the \$8,000 of forgone interest (4% × \$200,000) and Alex as paying it back as interest. Because Alex is a shareholder, the first payment is a dividend: Bear Co. cannot deduct it, but it reports the \$8,000 of deemed interest it receives, so its taxable income rises by \$8,000. Alex reports an \$8,000 dividend, and the deemed interest he pays is personal interest, which is not deductible, so his AGI also rises by \$8,000. Had Alex been an employee rather than a shareholder, Bear Co. would have deducted the deemed compensation and its taxable income would not have changed.
 
+```drawing
+id: FIG-TCP-00906
+# The $8,000 goes around and is taxed twice
+text: Two arrows between Bear Co., at the left, and Alex, at the right. A deemed dividend of $8,000 goes from Bear Co. to Alex: income for Alex, and no deduction for Bear Co. Deemed interest of $8,000 comes back from Alex to Bear Co.: income for Bear Co., and no deduction for Alex.
+svg h=330
+<text x="0" y="34" font-weight="500">Bear Co.</text><text x="1680" y="34" text-anchor="end" font-weight="500">Alex</text>
+<arrow x="0" y="58" width="1680" class="green" text="$8,000 deemed dividend" />
+<text class="ax" x="0" y="172">No deduction</text><text class="ax" x="1680" y="172" text-anchor="end">Income</text>
+<arrow x="0" y="208" width="1680" way="back" class="gray" text="$8,000 deemed interest" />
+<text class="ax" x="0" y="322">Income</text><text class="ax" x="1680" y="322" text-anchor="end">No deduction</text>
+[phone]
+svg h=330 w=760
+<text x="0" y="34" font-weight="500">Bear Co.</text><text x="760" y="34" text-anchor="end" font-weight="500">Alex</text>
+<arrow x="0" y="58" width="760" class="green" text="$8,000 deemed dividend" />
+<text class="ax" x="0" y="172">No deduction</text><text class="ax" x="760" y="172" text-anchor="end">Income</text>
+<arrow x="0" y="208" width="760" way="back" class="gray" text="$8,000 deemed interest" />
+<text class="ax" x="0" y="322">Income</text><text class="ax" x="760" y="322" text-anchor="end">No deduction</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00021">
@@ -653,7 +835,7 @@ This is a gift loan of more than \$100,000, so none of the exceptions applies. I
 
 ## Income Earned Outside the U.S. {/* #income-earned-outside-the-us */}
 
-<Picture name="foreign-tax-baskets" />
+<Picture name="working-abroad" />
 
 U.S. citizens and resident aliens are taxed on **worldwide income**, so wages earned in another country belong on the U.S. return. Two provisions prevent double taxation: the **foreign tax credit** and the **foreign earned income exclusion (FEIE)** under §911. A taxpayer cannot claim a credit for foreign taxes on income that has been excluded.
 
@@ -692,6 +874,17 @@ Avery, a U.S. citizen, lives in Country X for all of 2027, earning \$160,000 of 
 
 The foreign earned income exclusion removes up to \$137,300 of Avery's consulting income from income tax, and does nothing else. The \$22,700 that remains is taxed at the rates for income above \$137,300 (the stacking rule), the bank interest is fully taxable because it is not earned income, foreign tax on the excluded income cannot also be credited, and self-employment tax still applies to all of Avery's net earnings. Had the United States and Country X had a totalization agreement, Avery, who lives in Country X, would generally pay social security tax there instead.
 
+```drawing
+id: FIG-TCP-00907
+# The exclusion works on the income tax alone
+text: Bars to compare. What the income tax reaches: $137,300 (excluded) and $22,700 (taxed). What self-employment tax reaches: $160,000 (all of Avery's net earnings).
+stack max=160000 What the income tax reaches
+- (hatch) 137300 $137,300 ;; Excluded
+- green 22700 $22,700 ;; Taxed
+stack max=160000 What self-employment tax reaches
+- green 160000 $160,000 ;; All of Avery's net earnings
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00023">
@@ -709,11 +902,23 @@ Parker, a U.S. citizen, establishes a tax home in Country Y in 2026 and meets th
 
 Parker qualifies under the physical presence test, but only 146 days of 2026 fall in the qualifying period, so the maximum exclusion is \$132,900 × 146 ÷ 365 = \$53,160. The exclusion is the lesser of that amount or Parker's foreign earned income for the period, \$80,000, so Parker excludes \$53,160. The \$90,000 earned in the United States is not foreign earned income. The other \$26,840 of foreign salary and the U.S. wages are taxable, at the rates that would apply if the excluded amount were still included.
 
+```drawing
+id: FIG-TCP-00908
+# Only 146 days of the year's exclusion are Parker's
+text: Bars to compare. The full-year exclusion: $132,900: $53,160 (146 days) and The other 219 days. Salary earned in Country Y: $80,000: $53,160 (excluded) and $26,840 (taxed).
+stack max=132900 The full-year exclusion: $132,900
+- green 53160 $53,160 ;; 146 days
+- (hatch) 79740 The other 219 days
+stack max=132900 Salary earned in Country Y: $80,000
+- green 53160 $53,160 ;; Excluded
+- gray 26840 $26,840 ;; Taxed
+```
+
 </MultipleChoice>
 
 ### The Foreign Housing Exclusion {/* #the-foreign-housing-exclusion */}
 
-<Picture name="apartments" />
+<Picture name="tiny-flat-abroad" />
 
 Housing abroad often costs more than at home, so §911 adds a second benefit to the earned income exclusion. A taxpayer who qualifies for the FEIE can also exclude a **housing amount**: reasonable housing expenses for the taxpayer and family above a base amount. Housing expenses include rent, utilities other than telephone, insurance, and furniture rental, but not the cost of buying a home, mortgage principal, or domestic help. Two percentages of the maximum exclusion set the amount, and both are prorated by days for a partial qualifying year:
 
@@ -738,6 +943,17 @@ Drew, a U.S. citizen, lives and works in Country Y for all of 2026, meets the bo
   > This excludes all \$45,000 of housing costs. Only expenses above the base amount, and only up to the limit, qualify.
 
 For 2026, the base amount is 16% × \$132,900 = \$21,264, and housing expenses count only up to 30% × \$132,900 = \$39,870. Drew's \$45,000 of expenses is capped at \$39,870, so the housing exclusion is \$18,606. The FEIE is then the lesser of \$132,900 or Drew's \$200,000 salary minus the housing exclusion, so the full \$132,900 applies. Drew excludes \$151,506, and the other \$48,494 of salary is taxed at the rates that would apply if the excluded amounts were still included.
+
+```drawing
+id: FIG-TCP-00909
+# Only the middle of Drew's housing costs counts
+text: A bar. Rent and utilities: $45,000: $21,264 (base amount, 16% of $132,900), $18,606 (housing exclusion) and $5,130 (over the 30% limit). The $18,606 and the $132,900 for salary make $151,506.
+stack max=45000 Rent and utilities: $45,000
+- gray 21264 $21,264 ;; Base amount, // 16% of $132,900
+- green 18606 $18,606 ;; Housing exclusion
+- (hatch) 5130 $5,130 ;; Over the // 30% limit
+small The $18,606 and the $132,900 for salary make $151,506.
+```
 
 </MultipleChoice>
 

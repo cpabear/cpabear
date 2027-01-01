@@ -168,31 +168,6 @@ image one-van 1:1 w=360
 
 Here it is. [r1] An S corporation goes [r1b] by the day, unless they elect to close the books. [r2] A partnership closes the books, [r2b] unless the partners agree to go by the day. [r3] When you count days in an S corporation, [r3b] the day of the sale belongs to the seller. [r4] The seller's income goes into basis [r4b] before you work out the gain. [r5] And the buyer starts with the price, [r5b] and adds the income from after the sale.
 
-## One from the book (question)
-
-Now one from the book. This time you're on the buyer's side. Kim buys a quarter of an S corporation in August. They give you the number of the day, so be careful about who gets it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Kim's share starts the day after
-[left 54]
-text @a1 $1,460,000 ÷ 365 = $4,000 a day
-text @a3 365 - 221 = 144 days
-table Kim's shares | Amount
-- @a4 What she paid | $400,000
-- @a2 Her quarter: 144 × $1,000 | 144,000
-- (total) @a6 Basis on December 31 | $544,000
-[right]
-answers
-- @x0 $400,000 ;; Leaves out her income
-- @ok $544,000
-- @x1 $545,000 ;; Gives her the day of the sale
-- @x2 $765,000 ;; Gives her the whole year
-```
-
-[a1] The company makes $1,460,000, so that's $4,000 a day. Kim has a quarter of the shares, so she gets $1,000 a day. [a3] The sale is on day 221, and that day belongs to the seller. So she has the other 144. [a4] She starts with the $400,000 that she paid, [a2] and she adds $144,000 of income. [a6] [ok] That's $544,000. Now the wrong answers. [x0] $400,000 stops at the price. [x1] $545,000 gives her the day of the sale, and it's only off by one day. [x2] And $765,000 gives her income from before she owned anything.
-
 ## Where to go next (outro)
 
 [links] So the form that Faye got was right. She just didn't ask in time. [next] In the next video, we'll sit on the reviewer's side of the desk. Somebody hands you a shareholder's basis form, and it's your job to find what's wrong with it. [date] See you soon.

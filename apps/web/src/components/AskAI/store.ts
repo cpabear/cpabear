@@ -31,6 +31,7 @@ import {
   readView,
   touchQuestion,
 } from "./page";
+import { noteAsk } from "@site/src/components/SiteData/collect";
 import { holdReadingPlace } from "./keepPlace";
 import { getAskScreen, onAskScreen } from "./screen";
 
@@ -1168,6 +1169,7 @@ export async function ask(input: {
     conversationId: state.conversationId,
     promptId: preset?.id ?? null,
     message: preset ? null : text.slice(0, LIMITS.message),
+    ...(input.suggested && !preset ? { followup: true } : {}),
     context: contextForRequest(view),
     saved: savedSinceLastAnswer(),
   };
@@ -1269,6 +1271,7 @@ export async function ask(input: {
         marks: saved.marks ?? null,
       });
       if (guest) countGuestAnswer();
+      noteAsk(chatQuestion.id, { how: "saved", preset: preset.id });
       await playSaved(answerKey, saved, clicked, abort.signal);
       finish();
       if (!abort.signal.aborted) patchChat(chat, { busy: false });
@@ -1339,6 +1342,12 @@ export async function ask(input: {
         patchChat(chat, { conversationId: event.conversationId });
         updateMessage(answerKey, { id: event.messageId });
         setUsage(event.usage);
+        noteAsk(
+          preset ? (chatQuestion?.id ?? null) : about,
+          preset
+            ? { how: "suggested", preset: preset.id }
+            : { how: input.suggested ? "followup" : "typed" },
+        );
         break;
       case "delta": {
         const current = readChat(chat).messages.find((m) => m.key === answerKey);

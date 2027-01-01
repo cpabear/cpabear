@@ -3,7 +3,6 @@ number: 10.2
 title: Buy more, sell some, // lose control
 subtitle: Only one of the three reaches net income
 bear: star
-question: MCQ-BAR-01564
 ---
 
 ## Three deals, one gain (hook)
@@ -156,31 +155,6 @@ recap
 ```
 
 So before you do any math, ask one thing. Does the parent still have control when the deal's done? [r1] If it buys more, lower the noncontrolling interest by the book value of those shares. [r2] If it sells some and still has control, raise it the same way. Either way, the difference goes to paid-in capital. [r3] If it loses control, take everything off, and the gain or loss is in net income. [r4] And if it keeps a few shares, they go to fair value, and that's part of the gain.
-
-## A parent sells 15% (question)
-
-Here's one from the practice set. A parent owns 90% of a subsidiary, and it sells 15% to an outside investor. You want the noncontrolling interest right after that. There are more numbers here than you need, so watch out for the extra ones. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Bear keeps 75%, so everything stays at book value
-[left 50]
-table
-- @a NCI before | $200,000
-- @b 15% of $2,000,000 | 300,000
-- (total) @c NCI after | $500,000
-- @d (quiet) Cash received | $270,000
-- @e (quiet) Taken out of APIC | $30,000
-[right]
-answers
-- @x1 $300,000 ;; Only the shares just sold
-- @x2 $450,000 ;; Uses the appraisal
-- @x3 $470,000 ;; Adds the price, not the book value
-- @ok $500,000
-```
-
-Does Bear still have control? It goes from 90% to 75%, so yes. Everything stays at book value. [a] The outside owners already had $200,000. [b] They're getting 15% more, and 15% of $2 million is $300,000. [c] [ok] So it's $500,000. [d] What about the price? Bear only got $270,000 for those shares. [e] The $30,000 that's missing comes out of paid-in capital. It isn't a loss. [x1] If you got 300, you forgot what the outside owners already had. [x2] 450 is 25% of the appraisal, but nothing is remeasured while Bear has control. [x3] And 470 adds the cash, not the book value of the shares.
 
 ## Where to go next (outro)
 

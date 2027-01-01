@@ -3,7 +3,6 @@ number: 7.1
 title: Who HIPAA covers, // and what it lets out
 subtitle: Seven people want one patient's record
 bear: sitting-cross-legged
-question: MCQ-ISC-00344
 ---
 
 ## Seven people want it (hook)
@@ -138,30 +137,6 @@ image contract 1:1 w=360
 ```
 
 So here's what to keep. [r1] HIPAA covers plans, clearinghouses, and providers, and the companies that handle records for them. [r2] Treatment, payment, and operations don't need a signature. [r3] For family, the patient gets a chance to object. [r4] Marketing needs a signed authorization. [r5] And only two can insist, the patient and HHS.
-
-## One from the book (question)
-
-Here's one from the chapter. Panda Medical Group gets four requests, and the patient hasn't signed anything. Read the last sentence twice, because it isn't asking what Panda may do. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Three are permitted, and one is required
-[left 42]
-table Who asks | HIPAA says
-- @t1 A specialist | May
-- @t2 An insurer | May
-- @t3 A daughter | May
-- @t4 (hl@t4+0.6) HHS | Must
-[right]
-answers
-- @ok Records HHS asks for while investigating a complaint about Panda
-- @x1 Records a specialist asks for in order to treat the patient ;; Treatment is permitted
-- @x2 Claim details the patient's insurer needs in order to pay a claim ;; So is payment
-- @x3 Information the patient's daughter asks for while helping with his care ;; Permitted, if he can object
-```
-
-Panda could say yes to all four. The question is which one it has to. [t1] The specialist is treatment. [x1] That's permitted, but not required. [t2] The insurer is payment. [x2] Panda may send the claim details, and it will, since it wants to be paid. [t3] The daughter helps with her father's care. [x3] That's permitted if he's had a chance to agree or object, and it's never required. [t4] That leaves HHS, looking into a complaint. [ok] It's one of the two that HIPAA requires. The other one is the patient, and he isn't on this list.
 
 ## Where to go next (outro)
 

@@ -54,6 +54,26 @@ Grizzly Partners reported total assets of \$400,000 and total liabilities of \$1
 
 By the accounting equation, equity is assets less liabilities: \$400,000 - \$150,000 = \$250,000 at the start of the year and \$460,000 - \$170,000 = \$290,000 at the end, an increase of \$40,000. Equity changes only through transactions with owners and through income, so \$250,000 + \$25,000 contributed + \$70,000 of net income - withdrawals = \$290,000, and withdrawals were \$55,000. As a check, net income of \$70,000 = \$40,000 change in equity - \$25,000 contributed + \$55,000 withdrawn. The rise in cash is already inside the change in total assets, so it does not enter the computation.
 
+```drawing
+id: FIG-FAR-01245
+# Withdrawals are the gap in the partners' equity
+text: A running total: January 1, $250,000; paid in, plus $25,000; net income, plus $70,000; withdrawn, minus $55,000; December 31, $290,000.
+bridge h=360 min=200000 $
+- (start) January 1 | 250000
+- Paid in | +25000
+- Net // income | +70000
+- __Withdrawn__ | -55000
+- (total) December 31 | 290000
+small The columns start at $200,000.
+[phone]
+table | Amount
+- January 1 | $250,000
+- Paid in | 25,000
+- Net income | 70,000
+- __Withdrawn__ | (55,000)
+- (total) December 31 | $290,000
+```
+
 </MultipleChoice>
 
 ## Contra-Revenue Accounts {/* #contra-revenue-accounts */}
@@ -124,6 +144,24 @@ Bear Co.'s Year 2 net income of \$80,000 includes a \$1,000 increase in the fair
 
 Comprehensive income is net income plus other comprehensive income. Bear's Year 2 OCI has two parts: the \$2,500 unrealized holding gain on the available-for-sale debt securities it still holds, and a \$4,000 reclassification adjustment that moves the gain on the securities it sold out of accumulated other comprehensive income and into net income, so the gain is counted once. Comprehensive income is \$80,000 + \$2,500 - \$4,000 = \$78,500. The \$1,000 gain on the listed equity securities is already in net income and does not go in OCI.
 
+```drawing
+id: FIG-FAR-01248
+# A gain that counted in Year 1 must not count again
+text: A running total: Net income, $80,000; new gain in OCI, plus $2,500; old gain, moved out, minus $4,000; comprehensive income, $78,500.
+bridge h=340 min=72000 $
+- (start) Net // income | 80000
+- New gain // in OCI | +2500
+- Old gain, // moved out | -4000
+- (total) Comprehensive // income | 78500
+small The columns start at $72,000.
+[phone]
+table | Amount
+- Net income | $80,000
+- New gain in OCI | 2,500
+- Old gain, moved out | (4,000)
+- (total) Comprehensive income | $78,500
+```
+
 </MultipleChoice>
 
 ## Closing Entries {/* #closing-entries */}
@@ -157,5 +195,19 @@ What is the balance of income summary just before Grizzly closes it to retained 
   > This leaves out sales discounts. A contra-revenue account is temporary too: it is credited in closing, which puts a \$5,000 debit in income summary and reduces its balance.
 
 Closing entries debit each revenue and gain account and credit each expense, loss, and contra-revenue account, with the other side to income summary, whose balance then equals net income: \$400,000 + \$3,000 - \$5,000 - \$240,000 - \$70,000 - \$8,000 = \$80,000, a credit balance. Grizzly then closes income summary to retained earnings. Dividends are closed directly to retained earnings, never through income summary, and accumulated depreciation is a permanent balance sheet account that is not closed.
+
+```drawing
+id: FIG-FAR-01249
+# Income summary gathers the year, without the dividends
+text: A T account of Income summary: credit side, Sales, $400,000; credit side, Interest income, $3,000; debit side, Cost of goods sold, $240,000; debit side, Operating expenses, $70,000; debit side, Loss on sale, $8,000; debit side, Sales discounts, $5,000; credit side, Net income, $80,000.
+tacct Income summary
+- right Sales | 400,000
+- right Interest income | 3,000
+- left Cost of goods sold | 240,000
+- left Operating expenses | 70,000
+- left Loss on sale | 8,000
+- left Sales discounts | 5,000
+- right (total) Net income | 80,000
+```
 
 </MultipleChoice>

@@ -136,29 +136,6 @@ text @sm Use the smaller one: ==@sm+1 the gain, or the depreciation==
 
 So here's how to do any of these. Find the original cost, and split the gain right there. [m] For equipment, [m1] everything up to the cost is ordinary. [i] For a building that a person owns, [i1] that part is taxed at 25% or less. [k] For a building that a C corporation owns, [k1] 20% of it is ordinary. [m2] And whatever's above [i2] the cost [k2] is {Section 1231|Section twelve thirty-one} gain, every time. [sm] If the price never gets back up to the cost, the gain is the smaller number, so use the gain.
 
-## One from the book (question)
-
-Now one from the chapter. Before you work out anything, look for three things: what's being sold, who's selling it, and how it was depreciated. And read the last line slowly, because it doesn't ask for the ordinary part. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Grizzly gives back 20% of its depreciation
-[left 54]
-table Grizzly's warehouse | Amount
-- @a1 Gain: $700,000 - $400,000 | $300,000
-- @a2 20% of the $200,000 | (40,000)
-- (total) @a3 Section 1231 gain | $260,000
-[right]
-answers
-- @ok $260,000
-- @x1 $100,000 ;; Treats it like equipment
-- @x2 $240,000 ;; Takes 20% of the whole gain
-- @x3 $300,000 ;; Leaves out the 20%
-```
-
-It's a building, the seller is a C corporation, and it's straight-line. So this is {Section 291|Section two ninety-one}. The basis is $600,000 less $200,000, which is $400,000. [a1] So the gain is $300,000. Now put your two numbers side by side. The gain is 300, and the depreciation is 200, so you use the depreciation. [a2] 20% of $200,000 is $40,000, and that's the ordinary part. [a3] The rest is {Section 1231|Section twelve thirty-one} gain, [ok] and that's $260,000. Now the wrong answers. [x1] $100,000 takes back all of the depreciation, and that's the rule for equipment. [x2] $240,000 takes 20% of the whole gain. [x3] And $300,000 is right for a person, but Grizzly is a corporation.
-
 ## Where to go next (outro)
 
 [links] So the next time you see a price, ask if it's above the cost or below it. [next] In the next video, somebody else has already filled in the form, and the software has a couple of complaints about it. We'll work through a full simulation, and review a draft {Form 4797|Form forty-seven ninety-seven}. [date] See you there.

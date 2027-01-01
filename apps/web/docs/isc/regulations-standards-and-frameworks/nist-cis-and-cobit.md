@@ -5,7 +5,7 @@ description: "The NIST CSF, NIST Privacy Framework, NIST SP 800-53, CIS Controls
 
 # NIST, CIS, and COBIT Frameworks
 
-<Picture name="law-books" />
+<Picture name="framework-scaffold" />
 
 Laws such as HIPAA and the GDPR say what an organization must protect, but they say little about how to organize the work. That is the job of frameworks: published structures that an organization adopts to decide what its security and privacy program should achieve, which controls to put in place, and how its board and management should govern technology. Most are voluntary, yet they are everywhere in practice. A CISO's report to the board, a company's security policies, and the control lists that auditors test all tend to speak their language, so a CPA who advises on or tests a security program needs to recognize them.
 
@@ -61,7 +61,7 @@ NIST CSF 2.0 has three parts. The CSF Core is a taxonomy of cybersecurity outcom
 | **Respond (RS)** | Actions regarding a detected incident are taken | Incident management, analysis, reporting and communication, mitigation |
 | **Recover (RC)** | Assets and operations affected by an incident are restored | Recovery plan execution, recovery communication |
 
-<Picture name="board" />
+<Picture name="wheel-with-hub" />
 
 The functions are meant to operate at the same time and continuously, not in sequence. Govern sits at the center, informing how the organization carries out the other five. Govern also took over activities that CSF 1.1 had placed under Identify, including risk management strategy and **cybersecurity supply chain risk management**: setting the cybersecurity requirements suppliers must meet, assessing suppliers before entering into a relationship, and monitoring them for as long as it lasts.
 
@@ -72,8 +72,8 @@ id: FIG-ISC-00087
 # Govern informs the other five Functions
 text: The six Functions of the NIST CSF 2.0 Core as a wheel. Govern is at the center, where it sets strategy, policy, and oversight, with a line to each of the other five: Identify, Protect, Detect, Respond, and Recover. Those five run at the same time, not in sequence.
 svg h=620
-<path d="M480 204L480 152.2" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="magnifier" x="480" y="143.2" width="130" height="130" /><text x="561" y="90.2" font-weight="500">Identify</text>
-<path d="M578.9 270.3L645.3 254.3" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="padlock" x="740.4" y="296.4" width="130" height="130" /><text x="821.4" y="243.4" font-weight="500">Protect</text>
+<path d="M480 204L480 152.2" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="catalog" x="480" y="143.2" width="130" height="130" /><text x="561" y="90.2" font-weight="500">Identify</text>
+<path d="M578.9 270.3L645.3 254.3" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="castle-layers" x="740.4" y="296.4" width="130" height="130" /><text x="821.4" y="243.4" font-weight="500">Protect</text>
 <path d="M568.2 411.6L582.2 419.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="radar" x="640.9" y="544.5" width="130" height="130" /><text x="640.9" y="586.5" text-anchor="middle" font-weight="500">Detect</text>
 <path d="M391.8 411.6L377.8 419.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="siren" x="319.1" y="544.5" width="130" height="130" /><text x="319.1" y="586.5" text-anchor="middle" font-weight="500">Respond</text>
 <path d="M381.1 270.3L314.7 254.3" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="cycle" x="219.6" y="296.4" width="130" height="130" /><text x="138.6" y="243.4" text-anchor="end" font-weight="500">Recover</text>
@@ -84,8 +84,8 @@ svg h=620
 <text class="ax" x="1080" y="442">At the same time, not in sequence</text>
 [phone]
 svg h=610 w=760
-<path d="M380 204L380 155.9" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="magnifier" x="380" y="141.9" width="120" height="120" /><text x="456" y="93.9" font-weight="500">Identify</text>
-<path d="M478.9 270.3L541.1 255.5" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="padlock" x="622.7" y="292.6" width="120" height="120" /><text x="622.7" y="334.6" text-anchor="middle" font-weight="500">Protect</text>
+<path d="M380 204L380 155.9" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="catalog" x="380" y="141.9" width="120" height="120" /><text x="456" y="93.9" font-weight="500">Identify</text>
+<path d="M478.9 270.3L541.1 255.5" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="castle-layers" x="622.7" y="292.6" width="120" height="120" /><text x="622.7" y="334.6" text-anchor="middle" font-weight="500">Protect</text>
 <path d="M468.2 411.6L479.6 416.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="radar" x="530" y="536.4" width="120" height="120" /><text x="530" y="578.4" text-anchor="middle" font-weight="500">Detect</text>
 <path d="M291.8 411.6L280.4 416.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="siren" x="230" y="536.4" width="120" height="120" /><text x="230" y="578.4" text-anchor="middle" font-weight="500">Respond</text>
 <path d="M281.1 270.3L218.9 255.5" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="cycle" x="137.3" y="292.6" width="120" height="120" /><text x="137.3" y="334.6" text-anchor="middle" font-weight="500">Recover</text>
@@ -114,6 +114,18 @@ Polar Inc. uses NIST CSF 2.0. Its board sets the cybersecurity requirements that
 
 CSF 2.0 added Govern as a sixth Function and gathered into it the activities that set direction for the cybersecurity program: organizational context, risk management strategy, roles and responsibilities, policy, oversight, and cybersecurity supply chain risk management. Setting supplier requirements, assessing suppliers before contracting, and monitoring them over the relationship all belong to that last Category.
 
+```drawing
+id: FIG-ISC-00533
+# Suppliers are a matter for Govern from first to last
+text: A timeline. The board sets the rules. Polar assesses the supplier. The contract is signed. It ends. A period: Setting, assessing, and monitoring: all Govern.
+timeline 0..5
+- 0 w=300 The board // sets the rules
+- 1.5 w=300 Polar assesses // the supplier
+- 3 w=300 The contract // is signed
+- 5 w=300 It ends
+- span green 0..5 Setting, assessing, and monitoring: all Govern
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00385">
@@ -130,6 +142,19 @@ Bear Co. uses NIST CSF 2.0. After its team disconnects servers infected with ran
   > Containment is Respond, but improvement is not. CSF 1.1 listed improvements under Respond and Recover; CSF 2.0 moved them into a single Category in Identify.
 
 CSF 2.0 gathered improvement into one Category under Identify, alongside asset management and risk assessment. Bear's lessons reach beyond incident handling to asset tracking and access control, which is why the framework places improvement where the organization understands its risks rather than inside Respond or Recover, as CSF 1.1 did. Containing the attack is a Respond activity (incident mitigation), and restoring from backups is Recover.
+
+```drawing
+id: FIG-ISC-00534
+# The lessons go back to where risks are understood
+text: A timeline. Infected servers are disconnected. Systems come back from backups. The team reviews what it learned. A period: Respond. A period: Recover. A period: Identify.
+timeline 0..3
+- 0 w=380 Infected servers // are disconnected
+- 1.5 w=380 Systems come back // from backups
+- 3 w=380 The team reviews // what it learned
+- span green 0..0.95 Respond
+- span gray 1.05..2.1 Recover
+- span green 2.2..3 Identify
+```
 
 </MultipleChoice>
 
@@ -158,6 +183,17 @@ Kodiak Partners' cybersecurity risk management practices are formally approved a
   > Tier 4 is the board's goal, not the current state. It calls for practices that adapt continuously based on lessons learned and predictive indicators, not an annual update.
 
 The CSF Tiers describe how rigorous an organization's cybersecurity risk governance and management practices are. Formal approval, organization-wide policy, and regular updates mark Tier 3, Repeatable. Tier 4, Adaptive, goes further: the organization continuously improves its practices using lessons learned and predictive indicators. Tiers are not scores to maximize, so the board's goal says nothing about where Kodiak stands today.
+
+```drawing
+id: FIG-ISC-00535
+# Kodiak stops one step short of the highest Tier
+text: Questions in order. Has management approved the practices? If no: Tier 1, Partial. Are they policy for the whole company, kept up to date? If no: Tier 2, Risk Informed. Do they improve all the time, with predictive indicators? If no: Tier 3, Repeatable. At the end: Tier 4, Adaptive.
+fork
+- Has management approved the practices? | No > Tier 1, Partial
+- Are they policy for the whole company, kept up to date? | No > Tier 2, Risk Informed
+- Do they improve all the time, with predictive indicators? | No > __Tier 3, Repeatable__
+- (end) Tier 4, Adaptive
+```
 
 </MultipleChoice>
 
@@ -243,11 +279,24 @@ Grizzly Inc. sets baseline security requirements for key suppliers in written ag
 
 CSF 2.0 describes each Tier's risk management practices, including how the organization shares cybersecurity information and how it handles the risks its suppliers bring. Grizzly's written agreements would be enough for Tier 3, but its near real-time view of its suppliers and its constant sharing with an authorized outside group are the marks of Tier 4, Adaptive. The gaps in Recover do not change the answer: they describe which outcomes Grizzly achieves, which is the job of its Profile, not its Tier.
 
+```drawing
+id: FIG-ISC-00536
+# The gaps in Recover say nothing about the Tier
+text: How rigorous are the practices?: The Tier: Written supplier agreements: enough for Tier 3; Alerts in near real time: Tier 4; Constant sharing with the group: Tier 4. Which outcomes are achieved?: The Profile: Gaps in Recover.
+buckets
+- How rigorous are the practices? ;; The Tier
+  - Written supplier agreements: enough for Tier 3
+  - Alerts in near real time: __Tier 4__
+  - Constant sharing with the group: __Tier 4__
+- Which outcomes are achieved? ;; The Profile
+  - Gaps in Recover
+```
+
 </MultipleChoice>
 
 ### Organizational Profiles {/* #organizational-profiles */}
 
-<Picture name="checklist" />
+<Picture name="now-and-goal-profiles" />
 
 A **Current Profile** describes the Core outcomes an organization is achieving now. A **Target Profile** describes the outcomes it wants to achieve. The gap between them becomes the action plan. CSF 2.0 also describes **Community Profiles**, shared baselines that a sector or other group develops for organizations with similar needs.
 
@@ -278,7 +327,7 @@ CSF 2.0 sets out five steps for creating and using an Organizational Profile:
 4. **Analyze the gaps and create an action plan.** Compare the Current and Target Profiles and develop a prioritized plan for closing the differences, such as a risk register or a plan of action and milestones.
 5. **Implement the action plan and update the Profile.** Carry out the plan to move toward the Target Profile, and update the Profile as the work proceeds.
 
-<Picture name="bike-website" />
+<Picture name="online-store-profile" />
 
 Because cybersecurity risk management never ends, an organization repeats the steps as needed. For example, Bear Co. scopes a Profile to its online store, gathers the store's policies and business impact analysis, and documents its current and target outcomes. The comparison shows that customer data is backed up but restores have never been tested, so the action plan assigns quarterly restore tests to the IT manager, with a deadline. Once the tests are running, Bear updates its Current Profile, and the next gap analysis starts from there.
 
@@ -330,6 +379,19 @@ Panda Industries, at Tier 2, Risk Informed, is preparing a NIST CSF 2.0 Organiza
 
 CSF 2.0's five steps are to scope the Profile, gather the information needed, create the Profile, analyze the gaps between the Current and Target Profiles and create an action plan, and implement the plan and update the Profile. Panda's CISO has finished the first three: the scope is the e-commerce division, the information is gathered, and the current practices and target outcomes are recorded. The next step is the gap analysis and the action plan. Panda's Tier does not change the order of the steps.
 
+```drawing
+id: FIG-ISC-00537
+# Three steps are done, and the gaps come next
+text: A timeline. Scope the Profile. Gather information. Create the Profile. Analyze the gaps, plan the action. Carry it out, update the Profile. A period: Done.
+timeline 0..4
+- 0 w=300 Scope the Profile
+- 1 w=300 Gather information
+- 2 w=300 Create the Profile
+- 3 w=300 __Analyze the gaps__, plan the action
+- 4 w=300 Carry it out, update the Profile
+- span gray 0..2 Done
+```
+
 </MultipleChoice>
 
 ### Online Resources That Support the CSF {/* #online-resources-that-support-the-csf */}
@@ -365,7 +427,7 @@ The CSF states outcomes, and NIST supplements it with online resources. Informat
 
 ## NIST Privacy Framework {/* #nist-privacy-framework */}
 
-<Picture name="locked-files" />
+<Picture name="blinds-on-windows" />
 
 The **NIST Privacy Framework** is a voluntary tool for managing privacy risk as part of enterprise risk management. Version 1.0 was issued in January 2020. NIST released version 1.1 in final form on December 8, 2026; it keeps the five Core Functions and calls the other two parts Organizational Profiles and Tiers, as the CSF does. The 2027 Blueprint uses version 1.0's names, so study those.
 
@@ -431,6 +493,21 @@ Polar Inc. uses the NIST Privacy Framework. Its loyalty app lets users turn loca
 
 The Privacy Framework Core has five Functions. Control-P is about managing data with enough granularity to manage privacy risk: letting individuals choose what is processed, letting them see and delete their data, and disposing of data under policy. The location settings and the 90-day deletion are Control-P activities. The notice is a Communicate-P activity, and safeguards against breaches belong to Protect-P.
 
+```drawing
+id: FIG-ISC-00538
+# Giving people control is not the same as telling them
+text: Control-P: Turn tracking off; View or delete the history; Destroyed after 90 days. Communicate-P: The notice of what the app collects. Protect-P: Safeguards against a breach.
+buckets
+- Control-P
+  - Turn tracking off
+  - View or delete the history
+  - Destroyed after 90 days
+- Communicate-P
+  - The notice of what the app collects
+- Protect-P
+  - Safeguards against a breach
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00393">
@@ -447,6 +524,23 @@ Panda Industries' privacy officer is sorting four recent events using the NIST P
   > This is an integrity failure, a cybersecurity event, but inventory quantities are not personal data.
 
 The Privacy Framework separates two kinds of risk. Cybersecurity risk comes from threats to the confidentiality, integrity, or availability of systems and data; privacy risk comes from data processing that causes problems for individuals. They overlap in cybersecurity-related privacy events, where a security failure affects personal data, as when an attacker steals customer records. A security failure with no personal data is a cybersecurity matter only, and data processing that works as designed but still harms people is a privacy matter only.
+
+```drawing
+id: FIG-ISC-00539
+# Only the theft is both kinds of event
+text: A table. Customer file copied, Security failure?: Yes; Personal data?: Yes. Catalog site knocked offline, Security failure?: Yes; Personal data?: No. Inventory quantities corrupted, Security failure?: Yes; Personal data?: No. Locations shared, as designed, Security failure?: No; Personal data?: Yes.
+table Event | Security failure? | Personal data?
+- __Customer file copied__ | Yes | Yes
+- Catalog site knocked offline | Yes | No
+- Inventory quantities corrupted | Yes | No
+- Locations shared, as designed | No | Yes
+[phone]
+table Event | Security failure? | Personal data?
+- __File copied__ | Yes | Yes
+- Site offline | Yes | No
+- Bad quantities | Yes | No
+- Shared locations | No | Yes
+```
 
 </MultipleChoice>
 
@@ -465,7 +559,7 @@ A privacy risk assessment finds the problematic data actions, estimates how like
 | **Avoid** | Decide that the risks outweigh the benefits, and forgo or end the processing |
 | **Accept** | Decide that problems for individuals are minimal or unlikely, so the benefits outweigh the risks and further mitigation is not needed |
 
-<Picture name="mailbox" />
+<Picture name="awkward-coupon" />
 
 For example, Grizzly Inc. plans to use purchase histories to infer which customers are expecting a baby and mail them coupons. Its assessment flags the inference as a problematic data action, since a coupon arriving at a shared home could reveal a pregnancy to others. Grizzly could mitigate the risk by showing the offers only inside each customer's password-protected account, share it by explaining the inference and asking customers to opt in, or avoid it by dropping the plan.
 
@@ -483,6 +577,18 @@ Kodiak Partners gives its employees a wellness app that records how many steps e
   > Costs to Kodiak, such as noncompliance costs, follow from the problems employees experience and help Kodiak weigh privacy risk against its other risks, but privacy risk itself is measured by the problems for individuals.
 
 The NIST Privacy Framework defines privacy risk as the likelihood that individuals will experience problems resulting from data processing, and the impact should they occur. A daily step count could, for example, lead a manager to draw conclusions about an employee's health, a problem that has nothing to do with whether the app is secure. Kodiak's privacy officer therefore looks for problematic data actions and estimates how likely and how serious the employees' problems would be. Security threats are cybersecurity risk, and costs to Kodiak are a consequence of privacy risk, not its measure.
+
+```drawing
+id: FIG-ISC-00540
+# No breach, and an employee can still be harmed
+text: A timeline. The app counts steps: Secure, as designed. A manager sees the counts. Conclusions about someone's health. Costs to Kodiak: Only a consequence. A period: How likely? How serious?
+timeline 0..3
+- 0 w=340 The app counts steps ;; Secure, as designed
+- 1 w=340 A manager sees // the counts
+- 2 w=340 __Conclusions about // someone's health__
+- 3 w=340 Costs to Kodiak ;; Only a consequence
+- span green 1.5..2.5 How likely? How serious?
+```
 
 </MultipleChoice>
 
@@ -585,6 +691,20 @@ Under NIST SP 800-53, Polar Inc.'s security operations center provides one incid
 
 SP 800-53 distinguishes three ways to implement a control. A common control is provided once and inherited by many systems, such as a data center's physical security. A system-specific control is implemented for one system alone. A hybrid control is partly each: here the central policy, team, and tools are inherited by every system, and each system owner supplies a procedure for that system. Control enhancements are a different idea: optional additions that strengthen a control.
 
+```drawing
+id: FIG-ISC-00541
+# Each system inherits one part and adds its own
+text: From the center, for every system: Common: One incident response policy; A trained team; Monitoring tools. From each system's owner: System-specific: A written procedure. Together they make the control hybrid.
+buckets
+- From the center, for every system ;; Common
+  - One incident response policy
+  - A trained team
+  - Monitoring tools
+- From each system's owner ;; System-specific
+  - A written procedure
+small Together they make the control hybrid.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00399">
@@ -635,7 +755,7 @@ Many SP 800-53 controls contain organization-defined parameters, written in brac
 
 ## CIS Controls v8.1 {/* #cis-controls-v81 */}
 
-<Picture name="shield" />
+<Picture name="prioritized-armor" />
 
 The **CIS Controls**, published by the Center for Internet Security, are a prioritized set of security actions that defend against the most common attacks. Version 8.1, released in 2024, kept the 18 Controls of version 8 and added a **Govern** security function to align with NIST CSF 2.0. Each Control contains specific actions called safeguards. The References cover each Control's overview and its "Why is this Control critical?" explanation.
 
@@ -729,11 +849,27 @@ Each month, Grizzly Inc. runs automated scans of its servers and workstations fo
 
 The CIS Controls separate finding known weaknesses from testing defenses the way an attacker would. Control 7, Continuous Vulnerability Management, assesses assets for known vulnerabilities on a regular cycle and tracks each to remediation. Control 18, Penetration Testing, goes further: testers try to exploit weaknesses in people, processes, and technology to see whether an attack would succeed. Grizzly does both, but the monthly scanning and remediation is Control 7.
 
+```drawing
+id: FIG-ISC-00542
+# Looking for known flaws, or trying to break in
+text: A table. Who, Monthly work: Grizzly's automated scans; Yearly test: An outside firm. Looks for, Monthly work: Missing patches, known flaws; Yearly test: A way into the network. Then, Monthly work: Fixes each by a deadline; Yearly test: Shows if an attack would work. CIS Control, Monthly work: 7, vulnerabilities; Yearly test: 18, penetration testing.
+table | Monthly work | Yearly test
+- Who | Grizzly's automated scans | An outside firm
+- Looks for | Missing patches, known flaws | A way into the network
+- Then | Fixes each by a deadline | Shows if an attack would work
+- (total) CIS Control | __7, vulnerabilities__ | 18, penetration testing
+[phone]
+table | Monthly | Yearly
+- Who | Own scans | Outside firm
+- Looks for | Known flaws | A way in
+- (total) Control | __7__ | 18
+```
+
 </MultipleChoice>
 
 ### Controls That Are Easy to Confuse {/* #controls-that-are-easy-to-confuse */}
 
-<Picture name="two-books" />
+<Picture name="two-lookalike-tools" />
 
 A few Controls sit side by side and sound alike. Their overviews and "Why is this Control critical?" sections draw the lines between them.
 
@@ -781,6 +917,8 @@ Controls 12 and 13 both concern the network but do different jobs. Control 12 ma
 
 ## COBIT 2019 {/* #cobit-2019 */}
 
+<Picture name="captain-and-crew" />
+
 **COBIT 2019** is ISACA's framework for the governance and management of enterprise information and technology (I&T). The References cover *COBIT 2019 Framework: Introduction and Methodology*, Chapters 1 through 5. COBIT's starting point is that **governance** and **management** are different activities. Governance, usually the board's job, **evaluates** stakeholder needs, **directs** the enterprise by setting priorities, and **monitors** performance. Management **plans, builds, runs, and monitors** activities in line with that direction. COBIT organizes its 40 governance and management objectives into five domains on that basis: Evaluate, Direct and Monitor (EDM) for governance, and Align, Plan and Organize (APO); Build, Acquire and Implement (BAI); Deliver, Service and Support (DSS); and Monitor, Evaluate and Assess (MEA) for management.
 
 <MultipleChoice id="MCQ-ISC-00405">
@@ -798,6 +936,17 @@ Each year, Polar Inc.'s board reviews the options for technology strategy, sets 
 
 COBIT separates governance from management. Governance, usually the board's job, evaluates stakeholder needs, directs the enterprise, and monitors performance, and its objectives sit in the EDM domain. Management plans, builds, runs, and monitors in the four management domains (APO, BAI, DSS, and MEA). Both include monitoring, which is the trap: the board's monitoring is EDM, while management's monitoring of performance and compliance is MEA.
 
+```drawing
+id: FIG-ISC-00543
+# The board's checking belongs with its directing
+text: Evaluate: Reviews the options for strategy. Direct: Sets priorities and risk limits. Monitor: Checks results against them. All three are in EDM. The compliance team's checks are in MEA.
+cards h=200
+- ![scale] Evaluate ;; Reviews the options for strategy
+- ![compass] Direct ;; Sets priorities and risk limits
+- ![gauge] Monitor ;; Checks results against them
+small All three are in EDM. The compliance team's checks are in MEA.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00406">
@@ -814,6 +963,19 @@ Bear Co.'s board directs management to replace its aging accounting system. Mana
   > DSS covers delivering and operating I&T services, such as the service desk's support after go-live. The question asks about acquiring and implementing the system.
 
 COBIT 2019 sorts its objectives by who does the work and what kind of work it is. The board's governance (evaluate, direct, and monitor) is EDM. Management's work follows a cycle: plan (APO), build (BAI), run (DSS), and monitor (MEA). Selecting, buying, and implementing a new ERP system and managing the changes as it goes live is building, so it falls in BAI. The service desk's support afterward is running, in DSS.
+
+```drawing
+id: FIG-ISC-00544
+# Buying and installing the system is building
+text: A timeline. The board says to replace it: EDM. The team buys it, installs it, and goes live: BAI. The service desk helps users: DSS. A period: Govern. A period: Build. A period: Run.
+timeline 0..3
+- 0 w=380 The board says to replace it ;; EDM
+- 1.4 w=380 The team buys it, installs it, and goes live ;; __BAI__
+- 3 w=340 The service desk helps users ;; DSS
+- span gray 0..0.6 Govern
+- span green 0.7..2.3 Build
+- span gray 2.4..3 Run
+```
 
 </MultipleChoice>
 
@@ -842,6 +1004,18 @@ Polar Inc. is shifting its strategy from cutting costs to growing through acquis
   > The holistic principle says the governance system is built from components of different types that work together. It does not address change over time.
 
 Two of COBIT's six governance system principles involve design factors, which is what makes them easy to confuse. Tailored to enterprise needs uses design factors, such as strategy, risk profile, and the role of technology, to customize the governance system in the first place. Dynamic governance system means that when a design factor changes, as Polar's strategy and technology have, the enterprise considers the effect on its governance system and adapts it.
+
+```drawing
+id: FIG-ISC-00545
+# Tailoring comes first, and adapting never stops
+text: A timeline. The system is designed: Strategy: cut costs. The strategy changes: Acquisitions and the cloud. The system is adjusted. A period: Tailored to enterprise needs. A period: Dynamic.
+timeline 0..4
+- 0 w=380 The system is designed ;; Strategy: cut costs
+- 2.4 w=420 The strategy changes ;; Acquisitions and the cloud
+- 4 w=300 The system is adjusted
+- span gray 0..2.3 Tailored to enterprise needs
+- span green 2.4..4 __Dynamic__
+```
 
 </MultipleChoice>
 
@@ -924,6 +1098,20 @@ Polar Inc.'s policy requires prompt reporting of suspected security incidents, i
 
 COBIT's seven components of a governance system work together, and a weakness in one can undo the others. Polar's policies, procedures, and training are sound, but managers who blame people for reporting mistakes create a culture in which incidents go unreported. Culture, ethics, and behavior is the component COBIT singles out as often underestimated, and fixing it takes leadership action, such as thanking people who report incidents, rather than another policy.
 
+```drawing
+id: FIG-ISC-00546
+# Good rules, good training, and still no report
+text: A timeline. The policy says: report it. Training shows how. Someone clicks a bad link. Managers blame those who tell. No one reports it. A period: Sound. A period: Culture, ethics, and behavior.
+timeline 0..4
+- 0 w=290 The policy says: report it
+- 1 w=290 Training shows how
+- 2 w=290 Someone clicks a bad link
+- 3 w=290 Managers blame those who tell
+- 4 w=290 __No one reports it__
+- span gray 0..1.5 Sound
+- span green 2..4 Culture, ethics, and behavior
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00411">
@@ -944,6 +1132,8 @@ COBIT 2019 builds a governance system from seven components that must work toget
 </MultipleChoice>
 
 ### Design Factors and Focus Areas {/* #design-factors-and-focus-areas */}
+
+<Picture name="tailor-made-suit" />
 
 COBIT 2019 offers a core model of 40 governance and management objectives, but it does not expect every enterprise to give them equal weight. Two concepts adapt the model to the enterprise.
 
@@ -1090,6 +1280,17 @@ After comparing Bear Co.'s NIST CSF Current Profile with its Target Profile, the
 
 The frameworks work at different levels. COBIT governs I&T at the enterprise level, the CSF and the Privacy Framework describe outcomes, and SP 800-53 and the CIS Controls supply the controls that produce those outcomes. Between the two control sources, SP 800-53 is a comprehensive catalog to select and tailor from, while the CIS Controls are a short, prioritized list grouped into Implementation Groups, which suits a small team closing gaps in Protect.
 
+```drawing
+id: FIG-ISC-00547
+# What does a small team with gaps to close need?
+text: Questions in order. Is it a way to govern all technology? If yes: COBIT 2019. Is it a set of outcomes to aim for? If yes: NIST CSF or Privacy Framework. Is it a full catalog to choose from and tailor? If yes: NIST SP 800-53. At the end: A short list: CIS Controls.
+fork
+- Is it a way to govern all technology? | Yes > COBIT 2019
+- Is it a set of outcomes to aim for? | Yes > NIST CSF or Privacy Framework
+- Is it a full catalog to choose from and tailor? | Yes > NIST SP 800-53
+- (end) A short list: CIS Controls
+```
+
 </MultipleChoice>
 
 ---
@@ -1160,6 +1361,19 @@ Grizzly Inc.'s new CISO plans to adopt NIST CSF 2.0 one Function at a time: Gove
 
 The CSF 2.0 Core has six Functions: Govern, Identify, Protect, Detect, Respond, and Recover. They are not steps to complete in order. They operate concurrently and continuously, and Govern sits at the center, informing how the organization carries out the other five. A plan that leaves incident response and recovery for the fifth and sixth years would leave Grizzly unable to handle an incident in the meantime. Grizzly's Tier describes how rigorous its practices are and does not change how the Functions relate.
 
+```drawing
+id: FIG-ISC-00548
+# One at a time leaves years with no way to respond
+text: A timeline. Now. Year 5 begins. End of Year 6. A period: No plan for an incident. A period: Respond. A period: Recover.
+timeline 0..6
+- 0 w=300 Now
+- 4 w=340 Year 5 begins
+- 6 w=300 End of Year 6
+- span dark 0..4 __=yellow No plan for an incident__
+- span gray 4..5 Respond
+- span gray 5..6 Recover
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00417">
@@ -1176,6 +1390,19 @@ Panda Industries' privacy officer inventories the systems that process employees
   > Communicate-P covers the notice, which explains Panda's practices to employees. The question asks about the inventory, mapping, and assessment.
 
 The Privacy Framework Core's Identify-P Function builds the understanding needed to manage privacy risk to individuals from data processing. Inventorying systems and mapping their data actions shows what processing takes place, and a privacy risk assessment finds the problematic data actions and estimates the likelihood and impact of the problems they could cause. Those results then inform the work of the other four Functions.
+
+```drawing
+id: FIG-ISC-00549
+# First know the risk, and then tell people
+text: A timeline. List the systems: What holds the data? Map the data actions: What happens to it? Assess the problems: How likely, how severe? Post the notice. A period: Identify-P. A period: Communicate-P.
+timeline 0..3
+- 0 w=340 List the systems ;; What holds the data?
+- 1 w=340 Map the data actions ;; What happens to it?
+- 2 w=340 Assess the problems ;; How likely, how severe?
+- 3 w=300 Post the notice
+- span green 0..2.3 Identify-P
+- span gray 2.4..3 Communicate-P
+```
 
 </MultipleChoice>
 
@@ -1194,6 +1421,21 @@ Kodiak Partners' IT director tells its board that NIST SP 800-53, Revision 5, de
 
 SP 800-53 states its purpose broadly: its security and privacy controls protect organizational operations and assets, individuals, other organizations, and the nation from a diverse set of threats and risks, including hostile attacks, human errors, natural disasters, structural failures, foreign intelligence entities, and privacy risks. Kodiak can draw its controls for floods, power failures, and employee mistakes from the same catalog: the Physical and Environmental Protection family, whose controls include emergency power and water damage protection, guards the facility itself, Contingency Planning restores operations after a disruption, and Awareness and Training reduces mistakes. As a private company, Kodiak uses the catalog voluntarily.
 
+```drawing
+id: FIG-ISC-00550
+# One catalog covers more than attackers
+text: A table. Floods, power failures: Physical and Environmental Protection. Getting back to work afterward: Contingency Planning. Employee mistakes: Awareness and Training.
+table What can go wrong | Where the controls are
+- Floods, power failures | Physical and Environmental Protection
+- Getting back to work afterward | Contingency Planning
+- Employee mistakes | Awareness and Training
+[phone]
+table Problem | Control family
+- Floods, power failures | Physical protection
+- Restoring operations | Contingency planning
+- Employee mistakes | Awareness, training
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00419">
@@ -1210,6 +1452,19 @@ Kodiak Partners uses NIST SP 800-53, Revision 5, and the CIS Controls v8.1. Its 
   > The CIS Control is right, but System and Information Integrity covers technical protections such as malicious code protection and monitoring. Training people is Awareness and Training.
 
 Both frameworks treat training as a control of its own. In SP 800-53, the Awareness and Training (AT) family covers security and privacy awareness and training for the workforce. Among the CIS Controls, Control 14, Security Awareness and Skills Training, calls for a program that influences the workforce's behavior to reduce cybersecurity risk. Kodiak's email gateway is a technical control: Control 9 among the CIS Controls, and the System and Information Integrity family in SP 800-53.
+
+```drawing
+id: FIG-ISC-00551
+# Training people is one control, and the filter another
+text: A table. Phishing training, SP 800-53 family: Awareness and Training; CIS Control: 14. Email gateway filter, SP 800-53 family: System and Information Integrity; CIS Control: 9.
+table Kodiak's defense | SP 800-53 family | CIS Control
+- __Phishing training__ | Awareness and Training | 14
+- Email gateway filter | System and Information Integrity | 9
+[phone]
+table Defense | SP 800-53 | CIS
+- __Training__ | Awareness and Training | 14
+- Email filter | System Integrity | 9
+```
 
 </MultipleChoice>
 
@@ -1228,6 +1483,16 @@ Polar Inc. has an IT staff that manages its infrastructure, several departments 
 
 The CIS Controls group their safeguards into three Implementation Groups. IG1 is essential cyber hygiene for small organizations with limited IT and security expertise; IG2 serves organizations with more complex IT and more sensitive data; and IG3 serves organizations with security specialists and data subject to regulatory oversight. Polar fits IG2. Because each group builds on the one before it, adopting IG2 means implementing the IG1 safeguards plus the IG2 safeguards.
 
+```drawing
+id: FIG-ISC-00552
+# Polar goes past the first group and keeps it
+text: Questions in order. Is its technology complex or its data sensitive? If no: IG1 alone. Has it security specialists and regulated data? If no: IG1 and IG2: Polar. At the end: All three groups.
+fork
+- Is its technology complex or its data sensitive? | No > IG1 alone
+- Has it security specialists and regulated data? | No > __IG1 and IG2: Polar__
+- (end) All three groups
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00421">
@@ -1244,6 +1509,19 @@ Grizzly Inc. classifies its data by sensitivity, keeps an inventory of where its
   > Control 11 covers backup and recovery, like Grizzly's nightly backups. Classifying data and disposing of it on schedule is data protection.
 
 CIS Control 3, Data Protection, covers the life cycle of data: identifying it, classifying it, handling it securely, retaining it as long as needed, and disposing of it securely. Grizzly's classification scheme, data inventory, retention periods, and secure erasure all serve that Control. Its nightly backups fall under Control 11, Data Recovery, which restores assets to a trusted state after an incident.
+
+```drawing
+id: FIG-ISC-00553
+# From the first label to the last erase
+text: A timeline. Classified: By sensitivity. Inventoried: Where is it stored? Kept: For its set period. Erased: When the period ends. A period: Control 3: the whole life of the data. The nightly backups are Control 11, Data Recovery.
+timeline 0..3
+- 0 w=340 Classified ;; By sensitivity
+- 1 w=340 Inventoried ;; Where is it stored?
+- 2 w=340 Kept ;; For its set period
+- 3 w=340 Erased ;; When the period ends
+- span green 0..3 Control 3: the whole life of the data
+small The nightly backups are Control 11, Data Recovery.
+```
 
 </MultipleChoice>
 
@@ -1329,5 +1607,16 @@ Polar Inc.'s board uses COBIT 2019 to govern information and technology, and its
   > This is a governance system principle about the scope of the enterprise's governance system, which covers all of its information and technology. It does not address other frameworks.
 
 COBIT 2019's three governance framework principles describe the framework itself: it is based on a conceptual model, open and flexible, and aligned to major standards. The last means COBIT is designed to sit alongside related standards, frameworks, and regulations. That is why Polar can govern I&T with COBIT while its cybersecurity program uses the CSF for outcomes and SP 800-53 and the CIS Controls for controls, with COBIT's governance objectives meeting the CSF at its Govern Function.
+
+```drawing
+id: FIG-ISC-00554
+# Each framework does its own job for Polar
+text: COBIT 2019: The board governs technology: NIST CSF 2.0: Outcomes to reach; SP 800-53: A full catalog of controls; CIS Controls: A short list of them.
+tree
+- COBIT 2019 ;; The board governs technology
+  - NIST CSF 2.0 ;; Outcomes to reach
+    - SP 800-53 ;; A full catalog of controls
+    - CIS Controls ;; A short list of them
+```
 
 </MultipleChoice>

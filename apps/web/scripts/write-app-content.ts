@@ -34,6 +34,7 @@ import type { ChapterCards, FlashcardCatalog, SectionOutline } from "@cpabear/co
 import { chaptersOf } from "@cpabear/core/picks";
 import type { PracticeCatalog, SectionIndex } from "@cpabear/core/practice/session";
 import type { RichText } from "@cpabear/core/rich-text";
+import { withoutDrawings } from "../plugins/remark-drawings";
 import { toRichText } from "./rich-text";
 
 const ROOT = path.resolve(__dirname, "..");
@@ -88,7 +89,7 @@ function questionsOf(uid: string, index: SectionIndex): AppQuestion[] {
         note: rich(id, `choice ${i + 1}'s explanation`, note),
         correct,
       })),
-      explanation: rich(id, "explanation", question.explanation),
+      explanation: rich(id, "explanation", withoutDrawings(question.explanation)),
     };
   });
 }

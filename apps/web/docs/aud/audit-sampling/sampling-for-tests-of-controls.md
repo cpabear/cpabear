@@ -44,6 +44,16 @@ The auditor of Grizzly Industries plans to rely on four controls over sales. The
 
 Attribute sampling suits manual controls that leave evidence of performance and may be performed inconsistently. An automated control, such as a system edit that rejects a sale over the customer's credit limit, performs the same way each time it runs. When the IT general controls that protect it, such as controls over program changes, are effective, the auditor usually tests one or a few instances and relies on those IT general controls for the rest of the period.
 
+```drawing
+id: FIG-AUD-00475
+# The system does the same thing every time
+text: Questions in order. Does the system perform it, without a person? If no: Take an attribute sample. Are the IT general controls effective? If no: One instance proves little. At the end: Test one or a few instances.
+fork
+- Does the system perform it, without a person? | No > Take an attribute sample
+- Are the IT general controls effective? | No > One instance proves little
+- (end) Test one or a few instances
+```
+
 </MultipleChoice>
 
 ### Testing Several Attributes With One Sample {/* #testing-several-attributes-with-one-sample */}
@@ -70,6 +80,17 @@ The auditor of Kodiak Corp. examines a sample of 60 disbursement vouchers for tw
   > This adds the deviations for both attributes (5 ÷ 60). The attributes are evaluated separately, each with its own rate.
 
 Each attribute is evaluated on its own. For the approval attribute, only the vouchers missing approval count: 2 ÷ 60 = 3.3%. The receiving report attribute has its own rate, 3 ÷ 60 = 5.0%, and the voucher missing both is a deviation for each attribute. Each rate then leads to its own upper deviation rate, which is compared with that attribute's tolerable rate.
+
+```drawing
+id: FIG-AUD-00476
+# The voucher that lacks both counts once in each column
+text: A table. Lacks this one only, Approval: 1; Receiving report: 2. Lacks both, Approval: 1; Receiving report: 1. Deviations, Approval: 2; Receiving report: 3. Rate, out of 60, Approval: 3.3%; Receiving report: 5.0%.
+table | Approval | Receiving report
+- Lacks this one only | 1 | 2
+- Lacks both | 1 | 1
+- Deviations | 2 | 3
+- (total) Rate, out of 60 | __3.3%__ | 5.0%
+```
 
 </MultipleChoice>
 
@@ -133,6 +154,16 @@ The auditor of Kodiak Partners tests the approval of disbursement vouchers using
 
 The sample must come from items subject to the control. A properly voided document never was, so the auditor replaces it with another randomly selected item. A selected document that cannot be found is different: the auditor has no evidence that the control was performed, so it is treated as a deviation. Here the auditor replaces the two voided vouchers and counts one deviation.
 
+```drawing
+id: FIG-AUD-00478
+# A voided voucher is replaced, and a missing one counts
+text: Questions in order. Was it properly voided before use? If yes: Two vouchers: replace them. Can the auditor find it? If no: One voucher: a deviation. At the end: Check it for the approval.
+fork
+- Was it properly voided before use? | Yes > Two vouchers: replace them
+- Can the auditor find it? | No > One voucher: __a deviation__
+- (end) Check it for the approval
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00623">
@@ -149,6 +180,19 @@ In October, the auditor of Polar Inc. tests 60 purchase orders issued January th
   > A selected document that cannot be found is treated as a deviation, but these orders are not missing. They simply were not part of the population tested.
 
 The population for a test of controls must include every item subject to the control during the period the auditor intends to rely on it. A sample drawn from January through September supports a conclusion about those nine months only. To rely on the control for the full year, the auditor either extends testing to October through December or performs other procedures that cover those months.
+
+```drawing
+id: FIG-AUD-00479
+# The test stops three months short
+text: A timeline. January 1. September 30. December 31. A period: 60 orders tested. A period: No evidence.
+timeline 0..12
+- year gray 0..12 Year 2
+- 0 January 1
+- 9 September 30
+- 12 December 31
+- span green 0..9 60 orders tested
+- span gray 9..12 __=yellow No evidence__
+```
 
 </MultipleChoice>
 
@@ -192,6 +236,19 @@ After June 30, Year 2, an automated approval workflow with effective IT general 
   > Each version of the control is tested for the part of the year it operated: an attribute sample of the signed vouchers, and a test of one or a few instances of the workflow.
 
 When substantially different controls operate at different times during the period, the auditor considers each separately. The signed approvals from January through June form one population, tested with an attribute sample. The automated workflow, which ran from July through December, is tested separately; because it performs the same way every time and Kodiak's IT general controls are effective, one or a few instances usually suffice. Together the two tests cover the whole period of reliance.
+
+```drawing
+id: FIG-AUD-00480
+# Two controls in one year need two tests
+text: A timeline. January 1. June 30: The workflow replaces the signature. December 31. A period: Signatures: a sample. A period: Workflow: one or a few tests.
+timeline 0..12
+- year gray 0..12 Year 2
+- 0 January 1
+- 6 June 30 ;; The workflow replaces the signature
+- 12 December 31
+- span gray 0..6 Signatures: a sample
+- span green 6..12 Workflow: one or a few tests
+```
 
 </MultipleChoice>
 
@@ -296,6 +353,17 @@ The auditor of Bear Co. is planning an attribute sample to test the approval of 
 
 In attribute sampling, the confidence level and the expected deviation rate move in the same direction as sample size, and the tolerable deviation rate moves in the opposite direction. Population size matters little except for very small populations. Of the four changes, only a higher tolerable deviation rate reduces the sample.
 
+```drawing
+id: FIG-AUD-00482
+# Only a higher tolerable rate makes the sample smaller
+text: A table. Confidence level, From: 90%; To: 95%; Sample: Larger. Expected rate, From: 1%; To: 2%; Sample: Larger. Population, From: 5,000; To: 50,000; Sample: About the same. Tolerable rate, From: 5%; To: 8%; Sample: Smaller.
+table Change | From | To | Sample
+- Confidence level | 90% | 95% | Larger
+- Expected rate | 1% | 2% | Larger
+- Population | 5,000 | 50,000 | About the same
+- (total) Tolerable rate | 5% | 8% | __Smaller__
+```
+
 </MultipleChoice>
 
 ### Why the Size of the Population Hardly Matters {/* #why-the-size-of-the-population-hardly-matters */}
@@ -358,6 +426,15 @@ For its planned confidence and deviation rates, Grizzly Industries' auditor find
 
 How much a random sample can show depends mainly on how many items are tested, not on what share of the population they are. For a large population, the size of the population has almost no effect, so 59 items are enough for 60,000. In a population of a few hundred, each item tested leaves noticeably fewer untested, so the sample can be somewhat smaller, but nowhere near in proportion. Testing 10% gives 20 and 6,000 items: too few for the first control, and far too many for the second.
 
+```drawing
+id: FIG-AUD-00483
+# The same share is too few here and too many there
+text: A table. 200 times a year, 10% gives: 20; What it takes: Somewhat under 59. 60,000 times a year, 10% gives: 6,000; What it takes: 59.
+table Performed | 10% gives | What it takes
+- 200 times a year | __=yellow 20__ | Somewhat under 59
+- 60,000 times a year | __=yellow 6,000__ | 59
+```
+
 </MultipleChoice>
 
 ### The Same Factors in a Test of Details {/* #the-same-factors-in-a-test-of-details */}
@@ -417,6 +494,21 @@ In sizing a sample to test Panda Industries' credit approvals, the auditor sets 
   > Each is the risk that the sample makes things look better than they are, and in each case a lower acceptable risk means a larger sample.
 
 Both kinds of test are sized with the same three judgments: how much error the auditor can accept, how much it expects to find, and what risk of being wrong it accepts. In a test of controls, they are the tolerable deviation rate, the expected deviation rate, and the risk of overreliance. In a test of details, they are tolerable misstatement, expected misstatement, and the risk of incorrect acceptance. The risk of overreliance is relying on a control that does not work, and the risk of incorrect acceptance is accepting a balance that is materially misstated.
+
+```drawing
+id: FIG-AUD-00484
+# The same three judgments, under two sets of names
+text: A table. Error it can accept, Test of controls: Tolerable deviation rate; Test of details: Tolerable misstatement. Error it expects, Test of controls: Expected deviation rate; Test of details: Expected misstatement. Risk of trusting wrongly, Test of controls: Risk of overreliance; Test of details: Risk of incorrect acceptance.
+table | Test of controls | Test of details
+- Error it can accept | Tolerable deviation rate | Tolerable misstatement
+- Error it expects | Expected deviation rate | Expected misstatement
+- Risk of trusting wrongly | Risk of overreliance | __Risk of incorrect acceptance__
+[phone]
+table Test of controls | Test of details
+- Tolerable deviation rate | Tolerable misstatement
+- Expected deviation rate | Expected misstatement
+- Risk of overreliance | __Risk of incorrect acceptance__
+```
 
 </MultipleChoice>
 
@@ -483,6 +575,17 @@ The auditor of Cub Entertainment is setting the size of a sample of receivables 
 
 Each fact works through one judgment. Lower performance materiality brings tolerable misstatement down. Misstatements found last year raise expected misstatement. Weak controls lower the acceptable risk of incorrect acceptance. All three enlarge the sample. A second substantive procedure for the same assertion works the other way: it shares the work of detecting a misstatement, so the auditor can accept a higher risk of incorrect acceptance in this sample, which is a lower confidence level.
 
+```drawing
+id: FIG-AUD-00486
+# Other evidence for the same assertion shares the work
+text: A table. Lower performance materiality, What it changes: Tolerable misstatement falls; Sample: Larger. Misstatements last year, What it changes: Expected misstatement rises; Sample: Larger. Weak billing controls, What it changes: Acceptable risk falls; Sample: Larger. Cash collections tested too, What it changes: Acceptable risk rises; Sample: Smaller.
+table The fact | What it changes | Sample
+- Lower performance materiality | Tolerable misstatement falls | Larger
+- Misstatements last year | Expected misstatement rises | Larger
+- Weak billing controls | Acceptable risk falls | Larger
+- Cash collections tested too | Acceptable risk rises | __Smaller__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01960">
@@ -499,6 +602,17 @@ Polar Inc.'s receivables doubled in dollars this year, and its payment vouchers 
   > This is right for the vouchers. For the receivables, it would be right only if the number of customers had doubled and the dollars had not.
 
 A PPS sample with no misstatement expected is the recorded balance times the reliability factor, divided by tolerable misstatement. If the balance doubles and tolerable misstatement stays the same, the sample doubles. An attribute sample is sized from the tolerable deviation rate, the expected deviation rate, and the confidence level, none of which changed, and a population of 40,000 is already so large that doubling it makes almost no difference.
+
+```drawing
+id: FIG-AUD-00487
+# Twice the balance, with no more dollars to tolerate
+text: A table. The population, Receivables: Doubles; Vouchers: Doubles. What the auditor tolerates, Receivables: The same dollars; Vouchers: The same rate. As a share of the population, Receivables: Half as much; Vouchers: No change. Sample, Receivables: Doubles; Vouchers: Little change.
+table | Receivables | Vouchers
+- The population | Doubles | Doubles
+- What the auditor tolerates | The same dollars | The same rate
+- As a share of the population | Half as much | No change
+- (total) Sample | __Doubles__ | Little change
+```
 
 </MultipleChoice>
 
@@ -619,6 +733,16 @@ In testing the approval of 100 Panda Industries vendor payments, the auditor fin
 
 Numbers are not the whole story. Even when the upper deviation rate is below the tolerable rate, the auditor considers whether deviations were intentional, whether they cluster in one period or with one employee, and whether they suggest management override or fraud. A forged approval on a payment to an address linked to the manager is an indicator of fraud, so the auditor investigates it and considers its effect on the assessed risks and the rest of the audit, whatever the deviation rate says.
 
+```drawing
+id: FIG-AUD-00489
+# The rate passes, but the forged approval does not
+text: Questions in order. Is the upper rate within the tolerable rate? (Yes: 4.7% against 6%). If no: Do not rely as planned. Is the deviation an honest mistake? (No: the manager signed for someone else). If no: Investigate possible fraud. At the end: Rely as planned.
+fork
+- Is the upper rate within the tolerable rate? ;; Yes: 4.7% against 6% | No > Do not rely as planned
+- Is the deviation an honest mistake? ;; No: the manager signed for someone else | No > __Investigate possible fraud__
+- (end) Rely as planned
+```
+
 </MultipleChoice>
 
 ### Evaluating a Nonstatistical Sample {/* #evaluating-a-nonstatistical-sample */}
@@ -657,6 +781,18 @@ The auditor of Polar Inc. uses nonstatistical sampling to test whether the human
   > Replacement is only for items never subject to the control, such as voided forms. A form without the required approval is a deviation.
 
 A nonstatistical sample yields no upper deviation rate, so the auditor compares the sample deviation rate with the expected rate used to plan the sample. Here 2 ÷ 50 = 4%, which exceeds the 1% expected rate. The auditor therefore generally concludes that the risk that the true deviation rate exceeds the 6% tolerable rate is unacceptably high and does not rely on the control as planned: it assesses control risk higher and expands substantive procedures, or tests other controls that address the same risk.
+
+```drawing
+id: FIG-AUD-00490
+# Compare 4% with what was expected, not with the limit
+text: A timeline. 1%: Expected. 4%: Found: 2 of 50. 6%: Tolerable. A period: Rely. A period: Too much risk to rely as planned.
+timeline 0..7 pad=60
+- 1 1% ;; Expected
+- 4 w=300 __=yellow 4%__ ;; Found: 2 of 50
+- 6 6% ;; Tolerable
+- span green 0..1 Rely
+- span gray 1..7 Too much risk to rely as planned
+```
 
 </MultipleChoice>
 
@@ -722,6 +858,17 @@ The auditor of Polar Inc. is choosing a sampling approach for four procedures. F
   > Discovery sampling assumes an expected deviation rate near zero. A control expected to fail 4% of the time would produce deviations in almost any sample, so the method would add nothing.
 
 Discovery sampling is a form of attribute sampling used when the expected deviation rate is near zero and a single deviation would be significant, as with fraud or unauthorized transactions. The sample is sized so that, if the population rate were at or above a critical rate, at least one deviation would almost certainly appear. Finding none supports the conclusion that the rate is below the critical rate; finding one usually leads the auditor to investigate rather than continue sampling.
+
+```drawing
+id: FIG-AUD-00491
+# When one deviation would be enough to matter
+text: Questions in order. Is the question how often, not how many dollars? If no: Variables sampling: inventory pricing. Is the expected rate near zero? If no: Ordinary attribute sampling. Would a single deviation be serious? If no: Ordinary attribute sampling. At the end: Discovery sampling: wire transfers.
+fork
+- Is the question how often, not how many dollars? | No > Variables sampling: inventory pricing
+- Is the expected rate near zero? | No > Ordinary attribute sampling
+- Would a single deviation be serious? | No > Ordinary attribute sampling
+- (end) Discovery sampling: wire transfers
+```
 
 </MultipleChoice>
 
@@ -813,6 +960,19 @@ At Panda Industries, a billing clerk matches each prenumbered shipping document 
 
 The population for a test of controls is every item subject to the control during the period of reliance, and the sampling unit should match the way the control operates. Panda's clerk matches each shipping document to an invoice so that every shipment is billed, so the auditor samples shipping documents from all of Year 2 and checks each for the clerk's match and initials. Sampling invoices would point in the wrong direction: a shipment that was never billed has no invoice to select.
 
+```drawing
+id: FIG-AUD-00494
+# A shipment that was never billed has no invoice to pick
+text: Bars to compare. Shipping documents: every shipment: Billed and Never billed. Sales invoices: only what was billed: Billed and Not there to pick. The lengths only illustrate the idea.
+stack max=100 Shipping documents: every shipment
+- gray 82 Billed
+- green 18 Never billed
+stack max=100 Sales invoices: only what was billed
+- gray 82 Billed
+- (hatch) 18 Not there to pick
+small The lengths only illustrate the idea.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00635">
@@ -846,6 +1006,16 @@ The auditor of Polar Inc. planned to rely on the three-way match performed befor
   > A deviation means the control was not performed, not that an amount is wrong. The sample grows because the assessed risk is higher, not because deviations count as misstatements.
 
 Reliance on the three-way match was what allowed a smaller substantive sample. With an upper deviation rate of 9% against a 5% tolerable rate, the auditor cannot rely on the control, so it assesses control risk higher and expands its substantive procedures. A higher risk of material misstatement leaves less room for detection risk, so the auditor accepts a lower risk of incorrect acceptance in its substantive tests, which calls for a larger sample. The deviations themselves are evaluated as a control deficiency, not added to the misstatements.
+
+```drawing
+id: FIG-AUD-00496
+# When the control fails, the dollar tests do more
+text: A table. Control risk, As planned: Lower; After the test: Higher. Acceptable detection risk, As planned: Higher; After the test: Lower. Sample of payables, As planned: Smaller; After the test: Larger.
+table | As planned | After the test
+- Control risk | Lower | Higher
+- Acceptable detection risk | Higher | Lower
+- (total) Sample of payables | Smaller | __Larger__
+```
 
 </MultipleChoice>
 

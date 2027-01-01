@@ -143,26 +143,6 @@ image foreign-tax-baskets 1:1 w=360
 
 So let's put it together. [r1] [r1b] He needs a foreign tax home, and either a full year of living there, or 330 days. [r2] [r2b] Pay for work comes off, up to the maximum, and some of his housing. Interest doesn't. [r3] [r3b] What's left is taxed as if nothing had come off. [r4] [r4b] Self-employment tax is still there, unless there's an agreement. [r5] [r5b] And there's no credit for foreign tax on income that he excluded.
 
-## One from the book (question)
-
-This one's from the chapter, and it has no arithmetic. Avery is a self-employed consultant in another country, and takes the exclusion for 2027. You'll see four statements, and only one of them is true. Check each one against what we just did with Owen. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# It's an income tax rule, and nothing more
-[left 64]
-answers
-- @ok The excluded earnings are still subject to self-employment tax.
-- @x1 The $4,000 of interest is also excluded from gross income. ;; Interest isn't pay for work
-- @x2 The $22,700 of taxable earnings is taxed starting at the 10% rate. ;; It's stacked on top of the excluded $137,300
-- @x3 Country X tax on the excluded earnings is eligible for the credit. ;; Not on income that was excluded
-[right]
-image globe 1:1 w=380
-```
-
-[ok] The one about self-employment tax is true. The exclusion only touches income tax, and the question says that there's no agreement with Country X. So nothing takes the self-employment tax away. Now the other three. [x1] The interest isn't excluded, because it isn't earned. [x2] The $22,700 is what's left after the $137,300 comes off, so that number is right. But it isn't taxed from the bottom. It's stacked on top, at the rates for income over $137,300. [x3] And there's no credit for foreign tax on earnings that were already excluded. The same dollar can't be used twice.
-
 ## Where to go next (outro)
 
 [links] So the exclusion is generous, but it's narrower than it sounds. [next] In the next video, we're back home, with a benefits form to fill in by Friday. We'll find out what an {FSA|F S A}, an HSA, and a 401(k) really save.

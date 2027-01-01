@@ -5,7 +5,7 @@ description: "First, second, and third normal form, and how to review the struct
 
 # Normalization and Database Review
 
-<Picture name="sql-table-join" />
+<Picture name="two-address-books" />
 
 A database can declare every integrity rule and document every field in its dictionary and still store the same fact in several places. When it does, the copies drift apart: a customer's credit limit is raised on one row but not on another, and the database gives two answers to one question. **Normalization** is the discipline of table design that prevents this. It is the third of the three tests in the ISC blueprint task, at the **Application** skill level: "Examine a relational database's structure to determine whether it applies data integrity rules, uses a data dictionary, and normalizes the data." The AUD blueprint also lists normalization among the components of a relational database that a candidate should be able to explain, at the **Remembering and Understanding** level.
 
@@ -25,6 +25,8 @@ InvoiceLines records each product on each invoice, with the quantity sold and th
 ---
 
 ## Normalization {/* #normalization */}
+
+<Picture name="each-thing-one-drawer" />
 
 **Normalization** organizes fields into tables so that each fact is stored in exactly one place. It works by finding fields that describe something other than the record they sit in and moving them to a table of their own. Each **normal form** removes one kind of misplaced field, and the test to remember is the old one: every non-key field must depend on *the key, the whole key, and nothing but the key*.
 
@@ -96,7 +98,7 @@ Storing facts about two kinds of things in one table invites update, insert, and
 
 ### First Normal Form {/* #first-normal-form */}
 
-<Picture name="sorting" />
+<Picture name="one-cell-one-item" />
 
 A table is in **first normal form (1NF)** when every field holds a single, atomic value, there are no repeating groups, and each row is identified by a key. The Items column holds several products in one cell. Numbered columns such as Product1, Qty1, Product2, Qty2 are the same problem in another shape: the third product has nowhere to go. The fix is one row per invoice line, identified by the composite key (InvoiceID, ProductID):
 
@@ -149,7 +151,7 @@ Work up the forms. First normal form requires every field to hold one atomic val
 
 ### Second Normal Form {/* #second-normal-form */}
 
-<Picture name="two-key-encryption" />
+<Picture name="half-a-key" />
 
 A table is in **second normal form (2NF)** when it is in 1NF and every non-key field depends on the *whole* primary key. A field that depends on only part of a composite key is a **partial dependency**. A table with a single-field key cannot have one, so it is in 2NF as soon as it is in 1NF, unless some other combination of fields also identifies each row: strictly, the test applies to every [candidate key](./relational-databases.md#primary-and-candidate-keys), not only the one declared primary. That is why replacing a composite key with a system-assigned number cures nothing. The old fields still identify each row, and a field that depends on part of them still repeats. To test each field, ask what you need to know to determine it:
 
@@ -199,6 +201,39 @@ Polar Inc.'s Budget table has the composite primary key (DepartmentID, AccountCo
   > Forty tables would each still repeat the account descriptions, and every report across departments would have to combine them.
 
 A table is in second normal form when every non-key field depends on the whole primary key. BudgetAmount does: it takes both a department and an account to know it. AccountDescription does not: it depends on AccountCode alone, a partial dependency that repeats each description on up to 40 rows, so renaming an account means changing all of them. The fix keeps (DepartmentID, AccountCode, BudgetAmount) in Budget and moves the description to an Accounts table keyed by AccountCode, with Budget.AccountCode as a foreign key to it.
+
+```drawing
+id: FIG-ISC-00349
+# The description needs only half of the key
+text: The primary key has two parts, DepartmentID and AccountCode. BudgetAmount needs both parts. AccountDescription needs AccountCode alone, so it moves to another table.
+svg h=402 w=1250
+<text x="0" y="34" class="ax">Primary key</text>
+<path d="M2 62H358V146H2Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="180" y="117" text-anchor="middle" font-weight="500">`DepartmentID`</text>
+<path d="M362 62H718V146H362Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="540" y="117" text-anchor="middle" font-weight="500">`AccountCode`</text>
+<path d="M180 158L330 246" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M323.6 232.4L330 246L315 247" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M510 158L390 246" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M405 245.5L390 246L395 231.8" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M580 158L1010 246" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M999.6 235.2L1010 246L996.2 251.8" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M206 258H514A16 16 0 0 1 530 274V326A16 16 0 0 1 514 342H206A16 16 0 0 1 190 326V274A16 16 0 0 1 206 258Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="360" y="313" text-anchor="middle">`BudgetAmount`</text>
+<path d="M796 258H1224A16 16 0 0 1 1240 274V326A16 16 0 0 1 1224 342H796A16 16 0 0 1 780 326V274A16 16 0 0 1 796 258Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="1010" y="313" text-anchor="middle">`AccountDescription`</text>
+<text x="360" y="388" class="ax" text-anchor="middle">Needs both parts</text>
+<text x="1010" y="388" class="ax" text-anchor="middle">Needs one part, so it moves</text>
+[phone]
+svg h=402 w=760
+<text x="0" y="34" class="ax">Primary key</text>
+<path d="M2 62H338V146H2Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="170" y="117" class="sm" text-anchor="middle" font-weight="500">`DepartmentID`</text>
+<path d="M352 62H688V146H352Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="520" y="117" class="sm" text-anchor="middle" font-weight="500">`AccountCode`</text>
+<path d="M170 158L130 246" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M142.8 238.2L130 246L127.4 231.2" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M490 158L190 246" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M204.3 250.6L190 246L199.5 234.4" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M560 158L540 246" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M551 235.8L540 246L534.5 232.1" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M26 258H294A16 16 0 0 1 310 274V326A16 16 0 0 1 294 342H26A16 16 0 0 1 10 326V274A16 16 0 0 1 26 258Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="160" y="313" class="sm" text-anchor="middle">`BudgetAmount`</text>
+<path d="M338 258H742A16 16 0 0 1 758 274V326A16 16 0 0 1 742 342H338A16 16 0 0 1 322 326V274A16 16 0 0 1 338 258Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="540" y="313" class="sm" text-anchor="middle">`AccountDescription`</text>
+<text x="160" y="388" class="ax" text-anchor="middle">Needs both</text>
+<text x="540" y="388" class="ax" text-anchor="middle">Needs one, so it moves</text>
+```
 
 </MultipleChoice>
 
@@ -336,6 +371,19 @@ Kodiak Corp.'s receivables aging lists invoices more than 45 days old as past du
 
 Days outstanding is calculated from the calendar, so a stored value is right only on the day it was computed. On November 21 the invoice was 15 days old (November 6 to November 21), and the field still says 15. At December 31 it is 55 days old (24 days left in November plus 31 in December). The aging therefore lists a \$9,000 past-due invoice as current. The fix is for the aging to calculate each invoice's age from InvoiceDate every time it runs.
 
+```drawing
+id: FIG-ISC-00350
+# The stored age stopped counting on November 21
+text: A timeline. November 6: Invoice date. November 21: Last edit. Day 45: Then past due. December 31: Report. A period: Stored: 15 days. A period: Actual age: 55 days.
+timeline 0..55
+- 0 w=280 November 6 ;; Invoice date
+- 15 w=280 November 21 ;; Last edit
+- 45 w=250 Day 45 ;; Then past due
+- 55 w=250 December 31 ;; Report
+- span green 0..15 Stored: 15 days
+- span row=2 gray 0..55 Actual age: 55 days
+```
+
 </MultipleChoice>
 
 ### When Denormalization Is Deliberate {/* #when-denormalization-is-deliberate */}
@@ -408,6 +456,21 @@ What does the query return?
 
 The query joins each invoice to its lines, totals the lines, and keeps the invoices whose stored Amount differs. Invoice 801 agrees (10 × \$100 + 5 × \$100 = \$1,500), and invoice 802 does not (\$800 against \$900). Invoice 803, a \$600 invoice with no lines at all, is the bigger problem, and the inner join hides it. That is why a complete test also looks for invoices with no lines, with a left join from Invoices and `WHERE l.InvoiceID IS NULL`. A stored total is safe only when a reconciliation like this is run and its exceptions are followed up.
 
+```drawing
+id: FIG-ISC-00351
+# The join hides the invoice with no lines
+text: A table. 801, Amount: $1,500; Its lines: $1,500; What the query does: Leaves it out: they agree. 802, Amount: $900; Its lines: $800; What the query does: Returns it. 803, Amount: $600; Its lines: None; What the query does: Never sees it.
+table Invoice | Amount | Its lines | What the query does
+- 801 | $1,500 | $1,500 | Leaves it out: they agree
+- 802 | $900 | $800 | __Returns it__
+- 803 | $600 | None | __=yellow Never sees it__
+[phone]
+table Invoice | Amount | Lines | Result
+- 801 | $1,500 | $1,500 | Agrees
+- 802 | $900 | $800 | __Returned__
+- 803 | $600 | None | __=yellow Hidden__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00209">
@@ -431,7 +494,7 @@ Denormalization stores data redundantly on purpose, usually to make reading fast
 
 The normal forms are tests of **dependencies**. One field determines another when each value of the first goes with exactly one value of the second: CustomerID determines CustomerName, and InvoiceID determines CustomerID. On the exam, as in practice, dependencies often have to be judged from a table layout and a few sample rows, and sample rows can do only half the job.
 
-<Picture name="dashboard-inspector" />
+<Picture name="broken-pattern" />
 
 Rows can **disprove** a dependency. If two rows have the same value in one field and different values in another, the first does not determine the second. Bear Co.'s 1NF table shows the Trail Tent at \$400 on every line, but a single line billing it at \$380 would prove that ProductID does not determine UnitPrice.
 
@@ -461,13 +524,58 @@ Which dependency do the rows disprove?
 
 Sample rows can disprove a dependency but never prove one: two rows with the same value in one field and different values in another show that the first does not determine the second. Only CarrierID and DriverID fail that test, since carrier C1 appears with drivers D7 and D8. The other three pairings fit the rows. Two of them, the carrier's name and the driver's name, are dependencies the business would confirm, and they put the table out of third normal form, because each name depends on a non-key ID. The weight pattern is a coincidence of four rows, which is why the rows rule dependencies out and the dictionary rules them in.
 
+```drawing
+id: FIG-ISC-00352
+# One carrier with two drivers settles it
+text: Two sets of lines drawn from the rows. Each carrier leads to one name: C1 to Glacier Freight and C2 to Arctic Haul, so the rows fit. But C1 leads to two drivers, D7 and D8, which disproves that the carrier determines the driver. C2 leads to D9.
+svg h=372 w=1400
+<text x="4" y="36" font-weight="500">Carrier and its name</text>
+<path d="M134 104L312 104" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M299.6 95.5L312 104L299.6 112.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M134 188L312 188" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M299.6 179.5L312 188L299.6 196.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M20 72H108A16 16 0 0 1 124 88V120A16 16 0 0 1 108 136H20A16 16 0 0 1 4 120V88A16 16 0 0 1 20 72Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="64" y="117" text-anchor="middle">C1</text>
+<path d="M20 156H108A16 16 0 0 1 124 172V204A16 16 0 0 1 108 220H20A16 16 0 0 1 4 204V172A16 16 0 0 1 20 156Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="64" y="201" text-anchor="middle">C2</text>
+<path d="M340 72H608A16 16 0 0 1 624 88V120A16 16 0 0 1 608 136H340A16 16 0 0 1 324 120V88A16 16 0 0 1 340 72Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="474" y="117" text-anchor="middle">Glacier Freight</text>
+<path d="M340 156H608A16 16 0 0 1 624 172V204A16 16 0 0 1 608 220H340A16 16 0 0 1 324 204V172A16 16 0 0 1 340 156Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="474" y="201" text-anchor="middle">Arctic Haul</text>
+<text x="4" y="278" class="ax">One name for each: the rows fit</text>
+<text x="860" y="36" font-weight="500">Carrier and its driver</text>
+<path d="M990 146L1168 104" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1154 98.6L1168 104L1157.9 115.1" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M990 146L1168 188" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1157.9 176.9L1168 188L1154 193.4" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M990 272L1168 272" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1155.6 263.5L1168 272L1155.6 280.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M876 114H964A16 16 0 0 1 980 130V162A16 16 0 0 1 964 178H876A16 16 0 0 1 860 162V130A16 16 0 0 1 876 114Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="920" y="159" text-anchor="middle">C1</text>
+<path d="M876 240H964A16 16 0 0 1 980 256V288A16 16 0 0 1 964 304H876A16 16 0 0 1 860 288V256A16 16 0 0 1 876 240Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="920" y="285" text-anchor="middle">C2</text>
+<path d="M1196 72H1304A16 16 0 0 1 1320 88V120A16 16 0 0 1 1304 136H1196A16 16 0 0 1 1180 120V88A16 16 0 0 1 1196 72Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="1250" y="117" text-anchor="middle">D7</text>
+<path d="M1196 156H1304A16 16 0 0 1 1320 172V204A16 16 0 0 1 1304 220H1196A16 16 0 0 1 1180 204V172A16 16 0 0 1 1196 156Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="1250" y="201" text-anchor="middle">D8</text>
+<path d="M1196 240H1304A16 16 0 0 1 1320 256V288A16 16 0 0 1 1304 304H1196A16 16 0 0 1 1180 288V256A16 16 0 0 1 1196 240Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="1250" y="285" text-anchor="middle">D9</text>
+<text x="860" y="362" font-weight="500" fill="var(--green-text)">Two drivers for C1: disproved</text>
+[phone]
+svg h=680 w=760
+<text x="4" y="36" font-weight="500">Carrier and its name</text>
+<path d="M134 104L312 104" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M299.6 95.5L312 104L299.6 112.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M134 188L312 188" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M299.6 179.5L312 188L299.6 196.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M20 72H108A16 16 0 0 1 124 88V120A16 16 0 0 1 108 136H20A16 16 0 0 1 4 120V88A16 16 0 0 1 20 72Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="64" y="117" text-anchor="middle">C1</text>
+<path d="M20 156H108A16 16 0 0 1 124 172V204A16 16 0 0 1 108 220H20A16 16 0 0 1 4 204V172A16 16 0 0 1 20 156Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="64" y="201" text-anchor="middle">C2</text>
+<path d="M340 72H628A16 16 0 0 1 644 88V120A16 16 0 0 1 628 136H340A16 16 0 0 1 324 120V88A16 16 0 0 1 340 72Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="484" y="117" text-anchor="middle">Glacier Freight</text>
+<path d="M340 156H628A16 16 0 0 1 644 172V204A16 16 0 0 1 628 220H340A16 16 0 0 1 324 204V172A16 16 0 0 1 340 156Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="484" y="201" text-anchor="middle">Arctic Haul</text>
+<text x="4" y="278" class="ax">One name for each: the rows fit</text>
+<text x="4" y="348" font-weight="500">Carrier and its driver</text>
+<path d="M134 458L312 416" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M298 410.6L312 416L301.9 427.1" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M134 458L312 500" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M301.9 488.9L312 500L298 505.4" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M134 584L312 584" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M299.6 575.5L312 584L299.6 592.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M20 426H108A16 16 0 0 1 124 442V474A16 16 0 0 1 108 490H20A16 16 0 0 1 4 474V442A16 16 0 0 1 20 426Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="64" y="471" text-anchor="middle">C1</text>
+<path d="M20 552H108A16 16 0 0 1 124 568V600A16 16 0 0 1 108 616H20A16 16 0 0 1 4 600V568A16 16 0 0 1 20 552Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="64" y="597" text-anchor="middle">C2</text>
+<path d="M340 384H628A16 16 0 0 1 644 400V432A16 16 0 0 1 628 448H340A16 16 0 0 1 324 432V400A16 16 0 0 1 340 384Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="484" y="429" text-anchor="middle">D7</text>
+<path d="M340 468H628A16 16 0 0 1 644 484V516A16 16 0 0 1 628 532H340A16 16 0 0 1 324 516V484A16 16 0 0 1 340 468Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="484" y="513" text-anchor="middle">D8</text>
+<path d="M340 552H628A16 16 0 0 1 644 568V600A16 16 0 0 1 628 616H340A16 16 0 0 1 324 600V568A16 16 0 0 1 340 552Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="484" y="597" text-anchor="middle">D9</text>
+<text x="4" y="674" font-weight="500" fill="var(--green-text)">Two drivers for C1: disproved</text>
+```
+
 </MultipleChoice>
 
 ---
 
 ## Examining a Database's Structure {/* #examining-a-databases-structure */}
 
-<Picture name="checklist" />
+<Picture name="schema-inspection" />
 
 The blueprint task combines the three tests. Work through them in this order:
 
@@ -498,7 +606,7 @@ The last step of an examination is to conclude on each finding: the rule it brea
 
 ### Rules That Span Rows or Tables {/* #rules-that-span-rows-or-tables */}
 
-<Picture name="cicd-release-gate" />
+<Picture name="min-max-gate" />
 
 Each kind of constraint tests one thing. A `CHECK` tests a condition on the fields of the row being saved, so it can do arithmetic with them and compare them, as in `CHECK (Quantity * UnitCost <= 100000)`, but in most databases it cannot look at other rows or other tables. `UNIQUE` and the primary key compare one value across rows, and a foreign key looks up one row in another table, but neither adds anything up. Many business rules need more than that:
 
@@ -548,6 +656,8 @@ Rules that span rows or tables are applied by triggers or by the application, an
 ---
 
 ## Example: Examining Polar Inc.'s Purchasing Database {/* #example-examining-polar-incs-purchasing-database */}
+
+<Picture name="new-purchasing-system" />
 
 **Polar Inc.** moved its purchasing system to a new database during the year, and its internal auditor examines the structure before relying on the system's reports. Polar's policy requires the purchasing manager's approval for any purchase order (PO) of \$15,000 or more; below that, the buyer's own approval is enough. The auditor receives the schema, an excerpt from the data dictionary, and sample rows. Six problems are planted in them. Try to find them before reading the solution.
 
@@ -696,7 +806,7 @@ GROUP BY BuyerID
 HAVING COUNT(DISTINCT BuyerName) > 1;
 ```
 
-<Picture name="review-talk" />
+<Picture name="same-buyer-two-names" />
 
 The query returns buyer 31, who is "Dana Cole" on POs 7001 and 7003 but "D. Cole" on PO 7004, the \$12,000 order to the unknown vendor. A review of purchasing by buyer name splits Dana Cole's activity in two. **Fix:** a Buyers table keyed by BuyerID, holding the name and approval limit, with BuyerID in PurchaseOrders declared a foreign key to it and BuyerName removed.
 
@@ -864,6 +974,69 @@ Grizzly Inc. tracks sales in one table with a row for each product on each order
   > Order lines, products, orders, and customers each get a table keyed by what their fields depend on.
 
 Test each field against the key. Quantity depends on the whole key, so it stays in the lines table, keyed by (OrderID, ProductID). ProductName depends on ProductID alone, and OrderDate and CustomerID on OrderID alone, so second normal form moves them to Products and Orders. CustomerName depends on CustomerID, a non-key field in Orders, so third normal form moves it to Customers. The result is four tables, and joining them on their keys rebuilds the original rows.
+
+```drawing
+id: FIG-ISC-00353
+# Each field sits with the key that it depends on
+text: Four tables joined by their keys. Customers has CustomerID and CustomerName. Orders has OrderID, OrderDate, and CustomerID. Order lines has OrderID, ProductID, and Quantity, with the first two as its key. Products has ProductID and ProductName.
+svg h=304 w=1642
+<path d="M4 54H332V118H4Z" fill="var(--tint)" />
+<text x="8" y="34" font-weight="500">Customers</text>
+<path d="M4 54H332V240H4Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="26" y="100" font-weight="500">`CustomerID`</text>
+<text x="26" y="158">`CustomerName`</text>
+<path d="M440 54H768V118H440Z" fill="var(--tint)" />
+<text x="444" y="34" font-weight="500">Orders</text>
+<path d="M440 54H768V240H440Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="462" y="100" font-weight="500">`OrderID`</text>
+<text x="462" y="158">`OrderDate`</text>
+<text x="462" y="216">`CustomerID`</text>
+<path d="M876 118H1204V176H876Z" fill="var(--tint)" />
+<path d="M876 54H1204V118H876Z" fill="var(--tint)" />
+<text x="880" y="34" font-weight="500">Order lines</text>
+<path d="M876 54H1204V240H876Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="898" y="100" font-weight="500">`OrderID`</text>
+<text x="898" y="158" font-weight="500">`ProductID`</text>
+<text x="898" y="216">`Quantity`</text>
+<path d="M1312 54H1640V118H1312Z" fill="var(--tint)" />
+<text x="1316" y="34" font-weight="500">Products</text>
+<path d="M1312 54H1640V240H1312Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1334" y="100" font-weight="500">`ProductID`</text>
+<text x="1334" y="158">`ProductName`</text>
+<path d="M332 89L386 89L386 205L440 205" fill="none" stroke="var(--road)" stroke-width="5" />
+<path d="M768 89L822 89L822 89L876 89" fill="none" stroke="var(--road)" stroke-width="5" />
+<path d="M1204 147L1258 147L1258 89L1312 89" fill="none" stroke="var(--road)" stroke-width="5" />
+<text x="0" y="296" class="ax">Shaded: the primary key</text>
+[phone]
+svg h=594 w=800
+<path d="M2 54H338V118H2Z" fill="var(--tint)" />
+<text x="6" y="34" font-weight="500">Customers</text>
+<path d="M2 54H338V240H2Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="24" y="100" font-weight="500">`CustomerID`</text>
+<text x="24" y="158">`CustomerName`</text>
+<path d="M422 54H758V118H422Z" fill="var(--tint)" />
+<text x="426" y="34" font-weight="500">Orders</text>
+<path d="M422 54H758V240H422Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="444" y="100" font-weight="500">`OrderID`</text>
+<text x="444" y="158">`OrderDate`</text>
+<text x="444" y="216">`CustomerID`</text>
+<path d="M2 344H338V408H2Z" fill="var(--tint)" />
+<text x="6" y="324" font-weight="500">Products</text>
+<path d="M2 344H338V530H2Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="24" y="390" font-weight="500">`ProductID`</text>
+<text x="24" y="448">`ProductName`</text>
+<path d="M422 408H758V466H422Z" fill="var(--tint)" />
+<path d="M422 344H758V408H422Z" fill="var(--tint)" />
+<text x="426" y="324" font-weight="500">Order lines</text>
+<path d="M422 344H758V530H422Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="444" y="390" font-weight="500">`OrderID`</text>
+<text x="444" y="448" font-weight="500">`ProductID`</text>
+<text x="444" y="506">`Quantity`</text>
+<path d="M338 89L380 89L380 205L422 205" fill="none" stroke="var(--road)" stroke-width="5" />
+<path d="M338 379L380 379L380 437L422 437" fill="none" stroke="var(--road)" stroke-width="5" />
+<path d="M758 89L790 89L790 379L758 379" fill="none" stroke="var(--road)" stroke-width="5" />
+<text x="0" y="586" class="ax">Shaded: the primary key</text>
+```
 
 </MultipleChoice>
 

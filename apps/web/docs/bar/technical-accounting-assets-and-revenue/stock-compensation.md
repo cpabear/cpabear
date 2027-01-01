@@ -73,7 +73,7 @@ id: FIG-BAR-00114
 text: Three ways to miss a condition. An employee who leaves early misses the service condition, and the cost is reversed. When revenue will not reach its target, the performance condition is missed, and the cost is reversed. When the share price does not reach its target, the market condition is missed, and the cost stays, because the chance of missing it was already in the grant-date fair value.
 cards h=220
 - ![leaving] Leaves before vesting ;; The cost is reversed
-- ![trend] Misses the revenue target ;; The cost is reversed
+- ![small-harvest] Misses the revenue target ;; The cost is reversed
 - ![share-drop] Misses the share price ;; __The cost stays__, because // the fair value allowed for it
 ```
 
@@ -92,6 +92,15 @@ On January 1, Year 1, Polar Inc. grants managers 12,000 stock options that vest 
 
 The share price target is a market condition. Its effect is already reflected in the \$6 grant-date fair value, so missing the target reverses nothing, as long as the employees provide the required service. The requirement to stay employed through Year 3 is a service condition, and the manager who left in Year 2 did not meet it, so the cost for those 1,000 options is reversed when they are forfeited. Total cost is 11,000 × \$6 = \$66,000, recognized over the three years. The options never become exercisable, but the cost remains in paid-in capital.
 
+```drawing
+id: FIG-BAR-01303
+# The manager who left takes cost away, the target does not
+text: A bar. 12,000 options at $6: $72,000: $66,000 (held by managers who stayed) and $6,000 (reversed).
+stack max=72000 12,000 options at $6: $72,000
+- green 66000 $66,000 ;; Held by managers who stayed
+- (hatch) 6000 $6,000 ;; Reversed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00544">
@@ -108,6 +117,17 @@ On January 1, Year 1, Bear Co. grants managers 9,000 stock options with a grant-
   > This recognizes the whole cost as soon as the target becomes probable. The cost is still attributed over the 3-year service period, so only two-thirds of it belongs to the first two years.
 
 A revenue target is a performance condition. It is not built into the \$10 grant-date fair value; instead, cost is recognized only while meeting the target is probable, and the cumulative cost is adjusted when that assessment changes. Total cost if the options vest is 9,000 × \$10 = \$90,000. At the end of Year 2, two of the three years of service are complete, so the cumulative cost is \$60,000, and because nothing was recognized in Year 1, all \$60,000 is Year 2 cost. The options are settled in shares, so their \$8 fair value at December 31, Year 2, is not used.
+
+```drawing
+id: FIG-BAR-01304
+# Year 2 makes up for the cost that Year 1 left out
+text: Columns. Year 1: $0. Year 2: $60,000. Year 3: $30,000. The cost of each year, with the target judged probable from the end of Year 2.
+columns h=360 $
+- Year 1 | 0
+- green Year 2 | 60000
+- Year 3 | 30000
+small The cost of each year, with the target judged probable from the end of Year 2.
+```
 
 </MultipleChoice>
 
@@ -147,7 +167,7 @@ An equity-classified award to a nonemployee is measured at its grant-date fair v
 
 ### Employee Stock Purchase Plans {/* #employee-stock-purchase-plans */}
 
-<Picture name="shares" />
+<Picture name="payday-share-plan" />
 
 Many companies let employees buy shares through payroll withholding, usually at a discount. An employee stock purchase plan (ESPP) falls within ASC 718, but a plan that gives employees nothing more than any shareholder could get is **noncompensatory**, and no cost is recognized for it. A plan is noncompensatory only if it meets all three of these conditions:
 
@@ -173,6 +193,16 @@ All employees with six months of service may join Grizzly Inc.'s stock purchase 
   > The entire 12% discount, \$6 a share (12% × \$50), on the 20,000 shares the employees bought.
 
 An ESPP is noncompensatory only if any discount is no more than 5% or no more than the per-share issuance costs avoided, substantially all employees may participate, and it has no option features beyond those allowed. Grizzly's 12% discount exceeds both the 5% safe harbor and its 2% of avoided costs, so the plan is compensatory, and the entire discount is compensation cost: 20,000 × (\$50 - \$44) = \$120,000, recognized over the January 1 to June 30 offering period, all in Year 1.
+
+```drawing
+id: FIG-BAR-01305
+# Past the limit, the whole discount is cost
+text: Bars to compare. Discount on each $50 share: $6.00, or 12%. The most that the 5% limit allows: $2.50.
+stack max=6 Discount on each $50 share
+- green 6 $6.00, or 12%
+stack max=6 The most that the 5% limit allows
+- gray 2.5 $2.50
+```
 
 </MultipleChoice>
 
@@ -243,6 +273,23 @@ On January 1, Year 1, Polar Inc. grants employees 10,000 options to buy its \$1 
   > This values the shares issued at the \$40 market price on exercise. Equity increases by the cash the employees pay; the options' value was already recognized at the grant-date fair value.
 
 Over the vesting period, Polar debits compensation expense and credits APIC (stock options) for \$80,000, so paid-in capital rises and retained earnings falls by the same amount, with no net effect on total equity. On exercise, Polar receives \$200,000 of cash and moves \$64,000 from APIC (stock options) into common stock (\$8,000) and APIC (\$256,000). On expiration, the remaining \$16,000 moves to ordinary APIC and is not reversed. Only the \$200,000 of cash changes total equity.
+
+```drawing
+id: FIG-BAR-01306
+# Only cash from employees changes total equity
+text: A table. Vesting, 4 years of cost, Paid-in capital: $80,000; Retained earnings: ($80,000); Total equity: $0. Exercise, 8,000 at $25, Paid-in capital: 200,000; Retained earnings: 0; Total equity: 200,000. Expiration of 2,000, Paid-in capital: 0; Retained earnings: 0; Total equity: 0. In all, Paid-in capital: $280,000; Retained earnings: ($80,000); Total equity: $200,000.
+table | Paid-in capital | Retained earnings | Total equity
+- Vesting, 4 years of cost | $80,000 | ($80,000) | $0
+- Exercise, 8,000 at $25 | 200,000 | 0 | __200,000__
+- Expiration of 2,000 | 0 | 0 | 0
+- (total) In all | $280,000 | ($80,000) | $200,000
+[phone]
+table In thousands | Paid-in capital | Retained earnings
+- Vesting | $80 | ($80)
+- Exercise | __200__ | 0
+- Expiration | 0 | 0
+- (total) In all | $280 | ($80)
+```
 
 </MultipleChoice>
 
@@ -345,6 +392,26 @@ On January 1, Year 1, Grizzly Inc. grants employees 8,000 restricted stock units
 
 Total cost is 8,000 × \$30 = \$240,000, or \$60,000 for each of the four tranches. Under graded attribution, each tranche is expensed over its own vesting period: tranche 1 over 1 year, tranche 2 over 2 years, tranche 3 over 3 years, and tranche 4 over 4 years. Year 1 cost is \$60,000 + \$30,000 + \$20,000 + \$15,000 = \$125,000, and Year 2 cost is \$30,000 + \$20,000 + \$15,000 = \$65,000. Straight-line attribution would recognize \$60,000 in each year; both methods total \$240,000.
 
+```drawing
+id: FIG-BAR-01307
+# Four awards in one, each with its own clock
+text: A table. Vests in Year 1, Year 1: $60. Vests in Year 2, Year 1: 30; Year 2: $30. Vests in Year 3, Year 1: 20; Year 2: 20; Year 3: $20. Vests in Year 4, Year 1: 15; Year 2: 15; Year 3: 15; Year 4: $15. Cost, Year 1: $125; Year 2: $65; Year 3: $35; Year 4: $15.
+table In thousands | Year 1 | Year 2 | Year 3 | Year 4
+- Vests in Year 1 | $60 | | |
+- Vests in Year 2 | 30 | $30 | |
+- Vests in Year 3 | 20 | 20 | $20 |
+- Vests in Year 4 | 15 | 15 | 15 | $15
+- (total) Cost | $125 | __$65__ | $35 | $15
+[phone]
+table Vests in | Yr 1 | Yr 2 | Yr 3 | Yr 4
+- Year 1 | $60 | | |
+- Year 2 | 30 | $30 | |
+- Year 3 | 20 | 20 | $20 |
+- Year 4 | 15 | 15 | 15 | $15
+- (total) Cost | $125 | __$65__ | $35 | $15
+small In thousands.
+```
+
 </MultipleChoice>
 
 ### Income Tax Effects {/* #income-tax-effects */}
@@ -412,7 +479,7 @@ Total cost was 3,000 × \$40 = \$120,000, and Grizzly recognized a deferred tax 
 
 ## Liability-Classified Awards {/* #liability-classified-awards */}
 
-<Picture name="cash" />
+<Picture name="settled-in-cash" />
 
 An award is **liability-classified** when the entity must, or can be required to, settle it in **cash** or other assets. Cash-settled **stock appreciation rights (SARs)** and phantom stock plans are the common examples. Shares the employee can put back to the company for cash within six months after the shares are issued are also liabilities, because the employee never bears the risks and rewards of owning them for a reasonable period.
 
@@ -663,6 +730,17 @@ Grizzly Inc., a nonpublic entity, grants employees at-the-money stock options wi
 
 For a simple at-the-money option with only a service condition, a nonpublic entity may estimate the expected term as the midpoint between the vesting date and the end of the contractual term: (4 + 10) / 2 = 7 years. The industry index volatility is a separate expedient, the calculated value, and does not affect the expected term.
 
+```drawing
+id: FIG-BAR-01308
+# The expected term is halfway from vesting to expiration
+text: A timeline. Grant date. Year 4: Options vest. Year 7: The midpoint. Year 10: Options expire.
+timeline 0..10
+- 0 w=300 Grant date
+- 4 w=300 Year 4 ;; Options vest
+- 7 ^ w=300 __Year 7__ ;; The midpoint
+- 10 w=300 Year 10 ;; Options expire
+```
+
 </MultipleChoice>
 
 ---
@@ -711,6 +789,23 @@ On January 1, Year 1, Panda Industries grants employees 20,000 stock options wit
 
 Under the as-they-occur election, Panda recognizes cost as if every option will vest until one is actually forfeited, so the 10% history plays no part. Year 1 cost is 20,000 × \$6 × 1/4 = \$30,000. In Year 2, the cumulative cost for the 18,000 options still outstanding is 18,000 × \$6 × 2/4 = \$54,000, so Year 2 expense is \$54,000 - \$30,000 = \$24,000. That equals a year's cost for the remaining options (\$27,000) less the \$3,000 reversed for the forfeited ones.
 
+```drawing
+id: FIG-BAR-01309
+# The leavers' Year 1 cost comes back in Year 2
+text: A running total: Year 1, all 20,000, $30,000; Year 2, for those who stay, plus $27,000; Year 1 cost of the leavers, minus $3,000; cost through Year 2, $54,000.
+bridge h=360 $
+- (start) Year 1, // all 20,000 | 30000
+- Year 2, for // those who stay | +27000
+- Year 1 cost // of the leavers | -3000
+- (total) Cost through // Year 2 | 54000
+[phone]
+table | Amount
+- Year 1, all 20,000 | $30,000
+- Year 2, for those who stay | 27,000
+- Year 1 cost of the leavers | (3,000)
+- (total) Cost through Year 2 | $54,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00560">
@@ -734,7 +829,7 @@ When an entity estimates forfeitures, a change in the estimate is recognized thr
 
 ## Modifications {/* #modifications */}
 
-<Picture name="pen-change" />
+<Picture name="underwater-options" />
 
 A **modification** is any change to the terms of an award, such as lowering the exercise price of options that are underwater (a **repricing**) or extending the time to exercise. ASC 718 treats it as an exchange of the original award for a new one, and the extra value given to the employee is extra compensation:
 
@@ -758,6 +853,19 @@ On January 1, Year 1, Polar Inc. grants employees 5,000 stock options with a gra
   > The original grant-date cost, 5,000 × \$10. The modification lowered the options' value, so there is no incremental cost to add, and the original cost is not reduced.
 
 A modification is treated as an exchange of the original award for a new one. The incremental cost is the fair value of the modified award less the fair value of the original immediately before the modification: (\$5 - \$7) × 5,000, a decrease of \$10,000. A decrease adds no cost, and because the options were expected to vest before the modification, Polar still recognizes the full \$50,000 grant-date cost, \$12,500 in each of the four years.
+
+```drawing
+id: FIG-BAR-01310
+# A change that makes options worth less is ignored
+text: Bars to compare. Grant date: sets the cost: $10 (times 5,000 options is $50,000). Just before the change: $7. Just after the change: $5 and $2 less: no effect.
+stack max=10 Grant date: sets the cost
+- green 10 $10 ;; Times 5,000 options is $50,000
+stack max=10 Just before the change
+- gray 7 $7
+stack max=10 Just after the change
+- gray 5 $5
+- (hatch) 2 $2 less: no effect
+```
 
 </MultipleChoice>
 
@@ -817,6 +925,16 @@ Grizzly Inc. granted employees 8,000 stock options with a 10-year contractual te
   > The incremental fair value, (\$5 - \$2) × 8,000, is recognized immediately because the options are already vested.
 
 A repricing is a modification, treated as an exchange of the original options for new ones. The incremental cost is the fair value of the modified options less the fair value of the original options immediately before the modification: (\$5 - \$2) × 8,000 = \$24,000. Because the options are vested, no service period remains, and Grizzly expenses the \$24,000 in Year 5. The \$32,000 already recognized stays as it is.
+
+```drawing
+id: FIG-BAR-01311
+# With no service left, the new value is expensed at once
+text: A timeline. December 31, Year 4: Options vest. January 1, Year 5: $24,000, all at once. A period: $32,000, already recognized over the service.
+timeline 0..5
+- 4 ^ w=440 December 31, Year 4 ;; Options vest
+- 4 w=440 January 1, Year 5 ;; __$24,000, all at once__
+- span gray 0..4 $32,000, already recognized over the service
+```
 
 </MultipleChoice>
 
@@ -899,6 +1017,23 @@ On January 1, Year 1, Bear Co. grants managers 9,000 restricted stock units (RSU
 
 An RSU's grant-date fair value is generally the share price on the grant date, so total cost if the RSUs vest is 9,000 × \$20 = \$180,000, or \$60,000 a year. An earnings target is a performance condition: it is not built into fair value, cost is recognized only while meeting it is probable, and if the award does not vest because the target is missed, the cumulative cost is reversed. At the end of Year 3, cumulative cost falls from \$120,000 to zero, so Bear recognizes a \$120,000 benefit. The \$14 share price at year-end plays no role.
 
+```drawing
+id: FIG-BAR-01312
+# One missed target takes back both years
+text: A running total: Year 1, $60,000; Year 2, plus $60,000; Year 3, target missed, minus $120,000; cost in all, $0.
+bridge h=360 $
+- (start) Year 1 | 60000
+- Year 2 | +60000
+- Year 3, // target missed | -120000
+- (total) Cost in all | 0
+[phone]
+table | Amount
+- Year 1 | $60,000
+- Year 2 | 60,000
+- Year 3, target missed | (120,000)
+- (total) Cost in all | $0
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00566">
@@ -915,6 +1050,27 @@ On January 1, Year 1, Grizzly Inc. grants employees 8,000 restricted stock units
   > This is plain straight-line cost, \$240,000 over 3 years. The floor raised Year 1 cost to \$120,000 and sets cumulative cost at \$180,000 by the end of Year 2.
 
 Total cost is 8,000 × \$30 = \$240,000. Under straight-line attribution, cost is spread over the 3-year total service period, but the cumulative cost recognized at any date must at least equal the value of the RSUs vested by then. At the end of Year 1, straight-line gives \$80,000, but half of the award (\$120,000) has vested, so Year 1 cost is \$120,000. At the end of Year 2, straight-line gives \$160,000, but three quarters of the award (\$180,000) has vested, so cumulative cost is \$180,000 and Year 2 cost is \$180,000 - \$120,000 = \$60,000. Year 3 cost is the remaining \$60,000.
+
+```drawing
+id: FIG-BAR-01313
+# The cost to date can never trail what has vested
+text: Columns. Year 1: $80,000 (Straight-line to date), $120,000 (Vested to date). Year 2: $160,000 (Straight-line to date), $180,000 (Vested to date). Year 3: $240,000 (Straight-line to date), $240,000 (Vested to date). Year 2 cost is $180,000 - $120,000 = $60,000.
+columns h=380 $
+- (legend) gray Straight-line to date
+- (legend) green Vested to date
+- Year 1 | 80000 | 120000
+- Year 2 | 160000 | 180000
+- Year 3 | 240000 | 240000
+small Year 2 cost is $180,000 - $120,000 = $60,000.
+[phone]
+columns h=380 $
+- (legend) gray Straight-line to date
+- (legend) green Vested to date
+- Year 1 | 80 | 120
+- Year 2 | 160 | 180
+- Year 3 | 240 | 240
+small In thousands. Year 2 cost is $180 - $120.
+```
 
 </MultipleChoice>
 
@@ -1008,6 +1164,17 @@ On January 1, Year 1, Grizzly Inc. grants employees 12,000 stock options with a 
 
 Total grant-date cost is 12,000 × \$5 = \$60,000, of which \$30,000 was recognized in Years 1 and 2. Canceling an award without granting a replacement or paying anything for it does not undo the cost; the \$30,000 not yet recognized is recognized immediately at the cancellation date, so Year 3 cost is \$30,000. Had Grizzly granted replacement options, the cancellation would have been a modification, measured by comparing the fair value of the replacement with that of the canceled options.
 
+```drawing
+id: FIG-BAR-01314
+# Canceling the options brings the last two years forward
+text: Columns. Year 1: $15,000. Year 2: $15,000. Year 3: $30,000. Year 4: $0.
+columns h=360 $
+- Year 1 | 15000
+- Year 2 | 15000
+- green Year 3 | 30000
+- Year 4 | 0
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00572">
@@ -1024,5 +1191,15 @@ Kodiak Partners LLC grants a manager phantom units. If Kodiak is sold, each phan
   > The cash payout is based on the price of Kodiak's equity, which makes the units a share-based payment under Topic 718, and cash settlement makes them a liability, remeasured at each reporting date until settled.
 
 An award is in Topic 718 if the holder receives an equity interest or if its payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity. These phantom units pay cash equal to the fair value of Kodiak's equity units, so they are share-based payments, and because they are settled in cash, they are liability-classified. A liability award is remeasured at fair value at each reporting date until it is settled. Because the units pay only if Kodiak is sold, the sale is a performance condition: Kodiak recognizes cost only once a sale is probable, which is generally not until it happens.
+
+```drawing
+id: FIG-BAR-01315
+# What the phantom units pay on decides the accounting
+text: Questions in order. Does the payout depend on the value of Kodiak's equity? If no: Profit-sharing. Can Kodiak be made to pay cash? If no: An equity award, measured once. At the end: A liability award, remeasured.
+fork
+- Does the payout depend on the value of Kodiak's equity? | No > Profit-sharing
+- Can Kodiak be made to pay cash? | No > An equity award, measured once
+- (end) A liability award, remeasured
+```
 
 </MultipleChoice>

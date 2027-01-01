@@ -149,7 +149,7 @@ A legally separate organization is a component unit if the primary government ap
 
 ### Imposing Will and Financial Benefit or Burden {/* #imposing-will-and-financial-benefit-or-burden */}
 
-<Picture name="boss" />
+<Picture name="board-chairs-appointed" />
 
 Appointing a voting majority of an organization's board is not enough by itself. GASB 14 also requires either the ability to impose its will on the organization or a financial benefit or burden relationship, and it spells out what each means.
 
@@ -272,7 +272,7 @@ A blended component unit is reported as though it were part of the primary gover
 
 ## Discretely Presented Component Units {/* #discretely-presented-component-units */}
 
-<Picture name="two-books" />
+<Picture name="city-and-annex" />
 
 A component unit that meets none of the blending criteria is **discretely presented**: reported in the government-wide statements, but separately from the primary government, so readers can tell the two apart. Discretely presented component units do **not** appear in the fund financial statements.
 
@@ -310,13 +310,13 @@ id: FIG-BAR-00213
 text: The columns of the government-wide statements. Governmental activities and business-type activities make up the primary government, and blended component units are counted inside them. The Housing Authority, which is discretely presented, stands to the right in a column of its own.
 svg h=440
 <rect x="0" y="0" width="500" height="330" fill="var(--track)" /><rect x="512" y="0" width="500" height="330" fill="var(--track)" /><rect x="1180" y="0" width="500" height="330" fill="#ecffef" />
-<picture name="government" x="250" y="220" width="290" height="190" /><picture name="well-pump" x="762" y="220" width="200" height="190" /><picture name="apartments" x="1430" y="220" width="220" height="200" />
+<picture name="firehouse" x="250" y="220" width="290" height="190" /><picture name="well-pump" x="762" y="220" width="200" height="190" /><picture name="apartments" x="1430" y="220" width="220" height="200" />
 <text x="250" y="286" text-anchor="middle">Governmental activities</text><text x="762" y="286" text-anchor="middle">Business-type activities</text><text x="1430" y="286" text-anchor="middle" font-weight="500">Housing Authority</text>
 <text x="506" y="396" text-anchor="middle" class="ax">The primary government, with its blended units</text><text x="1430" y="396" text-anchor="middle" class="ax">Discretely presented</text>
 [phone]
 svg h=840 w=760
 <rect x="0" y="0" width="760" height="230" fill="var(--track)" /><rect x="0" y="242" width="760" height="230" fill="var(--track)" /><rect x="0" y="590" width="760" height="230" fill="#ecffef" />
-<picture name="government" x="150" y="205" width="230" height="170" /><picture name="well-pump" x="150" y="447" width="180" height="170" /><picture name="apartments" x="150" y="800" width="180" height="180" />
+<picture name="firehouse" x="150" y="205" width="230" height="170" /><picture name="well-pump" x="150" y="447" width="180" height="170" /><picture name="apartments" x="150" y="800" width="180" height="180" />
 <text x="300" y="130">Governmental activities</text><text x="300" y="372">Business-type activities</text>
 <text x="0" y="530" class="ax">Blended units are counted in here</text>
 <text x="300" y="696" font-weight="500">Housing Authority</text><text x="300" y="744" class="ax">Discretely presented</text>
@@ -366,7 +366,7 @@ A **blended** component unit is part of the primary government, so its transacti
 
 A **discretely presented** component unit sits outside the primary government's columns, so resource flows between the two are reported as if they were **external** transactions, as revenues and expenses. The exception is a flow that affects only the balance sheet, such as a loan or a loan repayment, which creates a receivable and a payable but no revenue or expense. Amounts receivable from and payable to discretely presented component units are reported on separate lines, apart from other receivables and payables, and they are not eliminated.
 
-<Picture name="check" />
+<Picture name="transit-subsidy" />
 
 For example, Bear City pays a \$2,000,000 operating subsidy to its discretely presented Transit Authority and lends it \$500,000. In the government-wide statement of activities, the city reports the \$2,000,000 as an expense of the primary government, and the authority reports \$2,000,000 of revenue in its own rows. The loan is not an expense: the primary government's column of the statement of net position shows a \$500,000 receivable from component units, and the authority's column shows the payable.
 
@@ -401,6 +401,32 @@ Grizzly County's general fund has a \$400,000 receivable from its Airport Author
   > The balance with the discretely presented airport authority is reported on its own line, and the balance with the blended building authority, between two governmental funds, is eliminated.
 
 A blended component unit is part of the primary government, so the \$250,000 between the general fund and the Building Authority's governmental funds is internal activity, eliminated within governmental activities. A discretely presented component unit is not, so the \$400,000 due from the Airport Authority is reported on a separate line as a receivable from component units, and the authority's column shows the matching payable.
+
+```drawing
+id: FIG-BAR-00912
+# One balance stays inside the county, and one leaves it
+text: A diagram. Inside a box for governmental activities, the general fund has a $250,000 receivable from the Building Authority, and it is eliminated. A $400,000 receivable leads out of the box to the Airport Authority, and it is reported as a receivable from component units.
+svg h=330
+<rect x="0" y="0" width="1130" height="330" fill="var(--track)" />
+<text x="36" y="58" class="ax">Governmental activities</text>
+<text x="36" y="200" font-weight="500">Building Authority</text><text x="870" y="200" font-weight="500">General fund</text>
+<path stroke="var(--quiet)" stroke-width="4" d="M390 187H840" stroke-dasharray="10 10" />
+<text x="615" y="164" text-anchor="middle">$250,000</text><text x="615" y="242" text-anchor="middle" class="ax">Eliminated</text>
+<path d="M1112 187H1360" stroke="var(--green)" stroke-width="5" />
+<text x="1244" y="164" text-anchor="middle">$400,000</text><text x="1244" y="242" text-anchor="middle" class="ax">Reported</text>
+<text x="1385" y="200" font-weight="500">Airport Authority</text>
+[phone]
+svg h=640 w=760
+<rect x="0" y="0" width="760" height="410" fill="var(--track)" />
+<text x="28" y="54" class="ax">Governmental activities</text>
+<text x="28" y="140" font-weight="500">Building Authority</text>
+<path stroke="var(--quiet)" stroke-width="4" d="M60 164V316" stroke-dasharray="10 10" />
+<text x="100" y="252">$250,000: eliminated</text>
+<text x="28" y="362" font-weight="500">General fund</text>
+<path d="M60 386V550" stroke="var(--green)" stroke-width="5" />
+<text x="100" y="490">$400,000: reported</text>
+<text x="28" y="600" font-weight="500">Airport Authority</text>
+```
 
 </MultipleChoice>
 
@@ -437,7 +463,7 @@ A joint venture is a legally separate organization that two or more participants
 
 ### Reporting an Equity Interest in a Joint Venture {/* #reporting-an-equity-interest-in-a-joint-venture */}
 
-<Picture name="garbage-truck" />
+<Picture name="shared-recycling-plant" />
 
 An **equity interest** in a joint venture is a participant's explicit, measurable right to the joint venture's net resources, such as a share of its net position set out in the joint venture agreement. A participating government reports that interest as an investment, an asset, in its government-wide statement of net position, and in a proprietary fund if one holds the interest.
 
@@ -631,6 +657,21 @@ Bear City's reporting entity includes the Bear City Building Authority, a blende
   > The blended Building Authority is reported as funds of the city, and the fiduciary Pension Plan is reported in the fiduciary fund statements.
 
 The three kinds of component units are reported in different places. A blended component unit's funds are reported as funds of the primary government, in both the fund and the government-wide statements. A discretely presented component unit appears only in the government-wide statements, in its own rows and columns. A fiduciary component unit appears only in the fiduciary fund statements, never in the government-wide statements. So the Building Authority and the Pension Plan appear in the fund financial statements, and the Airport Authority does not.
+
+```drawing
+id: FIG-BAR-00913
+# The fund statements leave out discretely presented units
+text: A table. Building Authority, blended, Fund statements: Yes; Government-wide: Yes. Airport Authority, discretely presented, Fund statements: No; Government-wide: Yes. Pension Plan, fiduciary, Fund statements: Yes; Government-wide: No.
+table Component unit | Fund statements | Government-wide
+- Building Authority, blended | __Yes__ | Yes
+- Airport Authority, discretely presented | No | Yes
+- Pension Plan, fiduciary | __Yes__ | No
+[phone]
+table Unit | Funds | Government-wide
+- Building Authority | __Yes__ | Yes
+- Airport Authority | No | Yes
+- Pension Plan | __Yes__ | No
+```
 
 </MultipleChoice>
 

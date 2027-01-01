@@ -30,6 +30,7 @@ import {
   type AppQuestions,
 } from "@cpabear/core/app-content";
 import { questionShard, type AskAiQuestion } from "@cpabear/core/ask-ai/protocol";
+import { breakdownText, readBreakdown } from "@cpabear/core/breakdown";
 import { cardKey } from "@cpabear/core/flashcards/address";
 import { studyUrl } from "@cpabear/core/flashcards/session";
 import { chaptersOf } from "@cpabear/core/picks";
@@ -90,6 +91,8 @@ const words = (text: RichText): string =>
           return block.rows.map((row) => row.map(inlineWords).join(" ")).join(" ");
         case "math":
           return formulaWords(block.tex);
+        case "breakdown":
+          return breakdownText(readBreakdown(block.code));
         default:
           // An entry, without the types of its accounts.
           return block.code.replace(/\[[a-z]+(?:=[^\]]*)?\]/g, "");

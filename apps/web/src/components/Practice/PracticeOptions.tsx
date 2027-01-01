@@ -1,4 +1,4 @@
-import React, { useEffect, useId, useRef, type ReactNode } from "react";
+import React, { useEffect, useId, useRef } from "react";
 import {
   Blend,
   BookOpen,
@@ -10,11 +10,12 @@ import {
   Shuffle,
   type LucideIcon,
 } from "lucide-react";
-import clsx from "clsx";
 import { number } from "@cpabear/core/picks";
 import InfoTip from "@site/src/components/InfoTip";
 import Switch from "@site/src/components/Switch";
 import PictureChoice, { type Picture } from "./PictureChoice";
+import { Name, Segments, type Option } from "./Segments";
+import { TimerKind, TimerPace } from "./TimerOptions";
 import { BookThumbnail, ExamThumbnail, TestThumbnail } from "./thumbnails";
 import { checkCount, LENGTHS, type PracticeKind, type PracticeLength } from "@cpabear/core/practice/session";
 import {
@@ -65,14 +66,6 @@ const VIEWS: Record<ExamLook, Picture<PracticeView>[]> = {
   ],
 };
 
-type Option<T extends string> = {
-  value: T;
-  label: string;
-  /** What a short label stands for, for screen readers and on hover. */
-  name?: string;
-  icon?: LucideIcon;
-};
-
 const KINDS: Option<PracticeKind>[] = [
   { value: "both", label: "Both", icon: Blend },
   { value: "mcq", label: "MCQ", name: "Multiple-choice questions", icon: ListChecks },
@@ -86,7 +79,8 @@ const LENGTH_OPTIONS: Option<PracticeLength>[] = [
 ];
 
 /** How to practice: the view, picked by a small picture of each, the kind of
- *  question, and how they are drawn. */
+ *  question, and how they are drawn, and under those, the exam view's
+ *  timer. */
 export default function PracticeOptions({
   available,
   unit,
@@ -127,74 +121,13 @@ export default function PracticeOptions({
           disabled={kind === "tbs"}
         />
       </div>
-    </div>
-  );
-}
-
-/** A setting's name, after its icon. */
-function Name({ icon: Icon, children }: { icon: LucideIcon; children: ReactNode }) {
-  return (
-    <>
-      <Icon className={styles.settingIcon} aria-hidden />
-      {children}
-    </>
-  );
-}
-
-/** One of a few choices, side by side on a gray track. */
-function Segments<T extends string>({
-  icon,
-  label,
-  options,
-  value,
-  onChange,
-  children,
-}: {
-  icon: LucideIcon;
-  label: string;
-  options: Option<T>[];
-  value: T;
-  onChange: (value: T, byPointer: boolean) => void;
-  /** Takes the place of the last choice's label while it is picked. */
-  children?: ReactNode;
-}) {
-  const id = useId();
-  const pointer = useRef(false);
-  return (
-    <div className={styles.setting}>
-      <span id={id} className={styles.settingName}>
-        <Name icon={icon}>{label}</Name>
-      </span>
-      <span className={styles.segments} role="radiogroup" aria-labelledby={id}>
-        {options.map(({ value: option, label: text, name, icon: Icon }, i) => {
-          const replaced = children && i === options.length - 1 && value === option;
-          return (
-            <span key={option} className={styles.segment}>
-              <label
-                title={name}
-                className={clsx(replaced && styles.replaced)}
-                onPointerDown={() => (pointer.current = true)}
-              >
-                <input
-                  type="radio"
-                  name={id}
-                  checked={value === option}
-                  aria-label={name ? `${text}: ${name}` : undefined}
-                  onChange={() => {
-                    onChange(option, pointer.current);
-                    pointer.current = false;
-                  }}
-                />
-                <span>
-                  {Icon ? <Icon aria-hidden /> : null}
-                  {text}
-                </span>
-              </label>
-              {replaced ? children : null}
-            </span>
-          );
-        })}
-      </span>
+      {/* Only the exam view has a timer. */}
+      <div className={styles.timer}>
+        <TimerKind disabled={view === "book"} />
+      </div>
+      <div className={styles.timer}>
+        <TimerPace disabled={view === "book"} kinds={kind} />
+      </div>
     </div>
   );
 }

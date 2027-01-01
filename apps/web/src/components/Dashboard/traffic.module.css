@@ -1,0 +1,84 @@
+/* /admin/traffic: lists of pages, sites, countries, devices, and browsers, each
+   with a bar for its share, in the dashboard's look. */
+
+.lists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem 3.5rem;
+}
+
+/* The pages have the longest names. */
+.wide {
+  grid-column: 1 / -1;
+}
+
+.list {
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) 4rem;
+  align-items: center;
+  gap: 0 1.25rem;
+  margin: 0;
+  padding: 0.45rem 0;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.row + .row {
+  border-top: 1px solid var(--dash-rule);
+}
+
+.name {
+  overflow-wrap: anywhere;
+}
+
+.bar {
+  --bar: var(--cpab-link-accent);
+  display: block;
+  min-width: 2px;
+  height: 0.5rem;
+  border-radius: 0 4px 4px 0;
+  background: var(--bar);
+}
+
+[data-theme="dark"] .bar {
+  --bar: color-mix(in srgb, var(--cpab-link-accent) 88%, #000000);
+}
+
+.count {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.none {
+  margin: 0.5rem 0 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+}
+
+/* How to connect the page to Cloudflare. */
+.steps {
+  max-width: 44rem;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.steps li + li {
+  margin-top: 0.6rem;
+}
+
+@media (max-width: 760px) {
+  .lists {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .row {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) 3rem;
+    gap: 0 0.75rem;
+  }
+}

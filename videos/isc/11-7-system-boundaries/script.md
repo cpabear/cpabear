@@ -3,7 +3,6 @@ number: 11.7
 title: Inside the line, or outside it?
 subtitle: The boundaries of Bear's payroll system
 bear: laptop
-question: MCQ-ISC-00691
 links: The System Description: the chapter, its practice questions, and a simulation
 ---
 
@@ -188,28 +187,6 @@ image sql-table-join 1:1 w=370
 ```
 
 How do you know that you haven't forgotten something? For a {SOC 2|sock two}, there are five kinds of things to look for. We've got all of them already. [k1] Infrastructure is the servers and the network. [k2] Software is the portal and the program. [k3] People are the ones who run it, watch it, and answer the phone. [k4] Procedures are what they do, like shutting off a login when that notice comes. [k5] And data is the hours, the pay rates, and the bank file. If the draft only has the first two, it's described a pile of computers. It hasn't described a system.
-
-## One from the book (question)
-
-This time, it's Grizzly, which stores documents in the cloud and promises to keep them safe. Ask our one question, and don't forget the second half. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Needed for the service, or for the promise?
-[left 32]
-note @w1 The service ;; Storing documents
-note @w2 The promise ;; Keeping them safe
-image data-center 1:1 w=260
-[right]
-answers
-- @x1 The website Grizzly uses to market the service to prospects ;; It sells the service
-- @x2 The billing system that invoices customers each month ;; Outside, and the description can say so
-- @x3 The general ledger system Grizzly uses for its own books ;; It's about Grizzly itself
-- @ok The key management service that encrypts stored documents
-```
-
-[w1] The service is storing documents. [w2] The promise is security. [x1] The website brings in new customers, but nobody's documents depend on it. [x2] The billing system's outside, the same as Bear's. Customers see those invoices, so the description should say that it isn't covered, if they might think it was. [x3] The general ledger is for Grizzly's own books. [ok] That leaves the keys. Every document is locked with one. If somebody gets the keys, they get the documents. It's a tool that makes a control work, so it's inside.
 
 ## Where to go next (outro)
 

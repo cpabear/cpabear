@@ -171,30 +171,6 @@ svg h=580
 
 So here they are together. [k1] The stranger opens all of it. $12,000 covers the gain, and $30,000 comes off anything. [k2] His sister lets out only enough to cover the gain. [k3] A gift gives nobody a deduction. It turns into basis, and some of that can be wasted. [k4] And a death lets out what's left after the step-up. So when you see a sale in a question, the first thing to check is who's buying.
 
-## One from the book (question)
-
-Here's one from the chapter. Skyler sells everything, for what it's worth. Read who the buyer is, and then read what kind of income the question asks about. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# A brother is not an outsider
-[left 54]
-table Skyler's sale | Amount
-- @a1 Losses still waiting | $40,000
-- @a2 Cover the gain, which is passive | (10,000)
-- (total) @a3 Still locked | $30,000
-- @a4 Against nonpassive income | $0
-[right]
-answers
-- @ok $0
-- @x1 $10,000 ;; That is passive income
-- @x2 $30,000 ;; Treats him as a stranger
-- @x3 $40,000 ;; Skips the gain, too
-```
-
-The buyer is Skyler's brother, so nothing's released. [a1] There's $40,000 waiting, [a2] and $10,000 of it covers the gain. [a3] The other $30,000 stays locked. [a4] And against nonpassive income, [ok] it's zero. Now the wrong answers. [x1] The $10,000 is used, but the gain that it covers is passive income. [x2] $30,000 is the right answer if a stranger buys it. [x3] And $40,000 lets everything out, and forgets about the gain.
-
 ## Where to go next (outro)
 
 [links] So before you use a suspended loss, ask how the owner let go. [next] We gave those storage units away without asking about one thing, the gift tax. In the next video, we'll find out which gifts count for it, and which ones never do. [date] What's your guess?

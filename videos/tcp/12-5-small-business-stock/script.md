@@ -161,31 +161,6 @@ image obbba-cost-recovery-flow 1:1 w=380
 
 So when you see stock in a small company, [r1] ask if they got it from the company itself. [r2] If there's a loss, up to $50,000 a year is ordinary, or $100,000 on a joint return. [r3] If there's a gain, count the years. [r4] And check the date they got it, because that tells you which rule to use. And if the owner of the stock is a corporation, it can't use either rule.
 
-## One from the book (question)
-
-Here's one from the chapter, and it's a loss. Read the first sentence slowly. It has two facts that matter, and one's a date. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Two dates, and one other shareholder
-[left 50]
-table Her shares | The facts
-- @b Bought | September 2026
-- @w Worthless | April 2027
-- @d Counts as sold | The end of 2027
-- @s Seller | A shareholder
-text @s2 So Section 1244 ==@s2+1 can't help==
-[right]
-answers
-- @ok A long-term capital loss for 2027
-- @x1 A short-term capital loss for 2027 ;; Stops the clock in April
-- @x2 An ordinary loss for 2027 ;; She isn't the first owner
-- @x3 No deductible loss until she sells ;; It counts as sold
-```
-
-[b] Morgan bought the stock in September 2026. [w] It was worthless by the next April, so that looks like seven months. [d] But the law treats it as sold on the last day of 2027. That's more than a year, so it's long-term. [s] And who did she buy it from? Another shareholder. [s2] So she isn't the first owner, and Section 1244 is out. [ok] That makes it a long-term capital loss for 2027. [x1] If you picked short-term, you stopped the clock in April. [x2] Ordinary could be right if she'd bought new stock from Honey. [x3] And she doesn't have to wait for a sale. Worthless stock counts as one.
-
 ## Where to go next (outro)
 
 [links] So with small company stock, start with the day that they got it. [next] In the next video, we'll check a whole year of sales, and find the one that nobody wrote down. [date] Bring a calculator.

@@ -5,7 +5,7 @@ description: "Net investment in capital assets, restricted, and unrestricted net
 
 # Net Position and Components
 
-<Picture name="safe" />
+<Picture name="city-net-worth" />
 
 **Net position** is what is left when a government's obligations are subtracted from its resources, measured on the economic resources measurement focus and accrual basis. It is the bottom line of the government-wide statement of net position and of each proprietary fund. Like fund balance, a single total says little on its own, so GASB requires it to be split into three components: **net investment in capital assets**, **restricted**, and **unrestricted**.
 
@@ -55,6 +55,19 @@ What amount should Polar report as total net position of governmental activities
   > This leaves out the deferred inflows because they are not liabilities. They are not, but they still decrease net position.
 
 Net position equals assets plus deferred outflows of resources less liabilities and deferred inflows of resources: \$90,000,000 + \$4,000,000 - \$60,000,000 - (\$2,000,000 + \$1,500,000) = \$30,500,000. The governmental funds' \$15,000,000 of fund balances is measured on a different basis and does not enter the calculation.
+
+```drawing
+id: FIG-BAR-01195
+# Deferrals count on both sides of net position
+text: Bars to compare. Assets and deferred outflows: $90,000,000 (assets) and $4,000,000 (outflows). What comes off, and what is left: $60,000,000 (liabilities), $30,500,000 (net position) and $3,500,000 (inflows).
+stack max=94000000 Assets and deferred outflows
+- gray 90000000 $90,000,000 ;; Assets
+- dark 4000000 $4,000,000 ;; Outflows
+stack max=94000000 What comes off, and what is left
+- gray 60000000 $60,000,000 ;; Liabilities
+- green 30500000 $30,500,000 ;; Net position
+- dark 3500000 $3,500,000 ;; Inflows
+```
 
 </MultipleChoice>
 
@@ -116,6 +129,20 @@ What amount should Grizzly report as net investment in capital assets in its Dec
   > This leaves out the lease liabilities. Lease liabilities finance the right-to-use assets included in capital assets, so they are capital-related debt.
 
 Net investment in capital assets is capital assets, net, less capital-related debt, plus or minus related deferrals: \$45,000,000 - \$20,000,000 - \$3,000,000 - \$200,000 = \$21,800,000. The school bonds financed assets the county does not own, and the deficit notes financed operations, so neither is capital-related; both reduce unrestricted net position.
+
+```drawing
+id: FIG-BAR-01196
+# Only debt behind the county's own assets comes off
+text: Comes off capital assets: Road bonds, $20,000,000; Office leases, $3,000,000; Refunding gain, $200,000. Goes to unrestricted: Bonds for another government's schools; Notes for a deficit.
+buckets
+- Comes off capital assets
+  - Road bonds, $20,000,000
+  - Office leases, $3,000,000
+  - Refunding gain, $200,000
+- Goes to unrestricted
+  - Bonds for another // government's schools
+  - Notes for a deficit
+```
 
 </MultipleChoice>
 
@@ -196,7 +223,7 @@ Net investment in capital assets is capital assets net of accumulated depreciati
 
 ### Mixed-Purpose Debt and Refunding Bonds {/* #mixed-purpose-debt-and-refunding-bonds */}
 
-<Picture name="city-bond" />
+<Picture name="one-bond-two-projects" />
 
 Debt is capital-related because of what the borrowed money paid for, not because of the kind of debt it is or how it will be repaid. Two common cases follow from that.
 
@@ -255,6 +282,19 @@ What amount should Bear City report as net investment in capital assets in its D
   > This treats all of the refunding bonds as unrelated to capital assets because their proceeds retired old bonds. Bonds that refund capital-related debt are capital-related, and so is the deferred loss on the refunding.
 
 Refunding bonds take the character of the debt they refund. The courthouse refunding bonds are capital-related, and the deferred loss on that refunding is a deferred outflow attributable to capital-related debt: \$50,000,000 - \$18,000,000 + \$700,000 = \$32,700,000. The bonds that refunded the pension obligation bonds financed no capital asset, so they reduce unrestricted net position.
+
+```drawing
+id: FIG-BAR-01197
+# New bonds count as the old ones they retired did
+text: A table. $18,000,000, The old bonds paid for: The courthouse; Off capital assets?: Yes. $4,000,000, The old bonds paid for: Pensions; Off capital assets?: No.
+table Refunding bonds | The old bonds paid for | Off capital assets?
+- $18,000,000 | The courthouse | Yes
+- $4,000,000 | Pensions | __No__
+[phone]
+table Old bonds for | New bonds | Count?
+- The courthouse | $18,000,000 | Yes
+- Pensions | $4,000,000 | __No__
+```
 
 </MultipleChoice>
 
@@ -330,6 +370,24 @@ Bear City's governmental activities include a cemetery permanent fund. The donor
 
 When a permanent fund is involved, restricted net position is split in two. The \$2,000,000 principal, which the donor requires the city to keep intact, is nonexpendable. The \$150,000 of unspent earnings, which the donor restricted to cemetery maintenance, is expendable. The library endowment is a board designation, and board designations are never shown as restricted, so the \$500,000 is unrestricted net position.
 
+```drawing
+id: FIG-BAR-01198
+# The donor sets limits that the council cannot
+text: Money held for a purpose: By the donor: Restricted; $2,000,000 kept: Nonexpendable; $150,000 earned: Expendable; By the council: Unrestricted; $500,000: Can be reversed.
+tree
+- Money held for a purpose
+  - By the donor ;; Restricted
+    - $2,000,000 kept ;; Nonexpendable
+    - $150,000 earned ;; Expendable
+  - By the council ;; Unrestricted
+    - $500,000 ;; Can be reversed
+[phone]
+table Set aside | Amount | Net position
+- Donor's principal | $2,000,000 | Nonexpendable
+- Its earnings | 150,000 | Expendable
+- Council's library | 500,000 | Unrestricted
+```
+
 </MultipleChoice>
 
 ### Liabilities and Deferred Inflows Related to Restricted Assets {/* #liabilities-and-deferred-inflows-related-to-restricted-assets */}
@@ -376,6 +434,20 @@ What amount should Bear City report as restricted net position in its December 3
 
 Restricted net position is restricted assets reduced by the liabilities and deferred inflows of resources related to them. The road grant contributes \$700,000 - \$120,000 = \$580,000 and the debt service cash \$300,000 - \$50,000 = \$250,000. The library grant cash is a restricted asset, but because its time requirement is not yet met it came with an equal deferred inflow, so it contributes nothing. Restricted net position is \$580,000 + \$250,000 = \$830,000.
 
+```drawing
+id: FIG-BAR-01199
+# What is owed from restricted cash is not net position
+text: Bars to compare. Road repair grant: $580,000 and Bills to pay. Library grant, for use in Year 3: All a deferred inflow. Debt service cash: $250,000 and Interest due.
+stack max=700000 Road repair grant
+- green 580000 $580,000
+- (hatch) 120000 Bills to pay
+stack max=700000 Library grant, for use in Year 3
+- (hatch) 400000 All a deferred inflow
+stack max=700000 Debt service cash
+- green 250000 $250,000
+- (hatch) 50000 Interest due
+```
+
 </MultipleChoice>
 
 ### Restrictions From Enabling Legislation {/* #restrictions-from-enabling-legislation */}
@@ -415,6 +487,17 @@ What amount should Bear City disclose in its notes as net position restricted by
 
 GASB 46 requires governments to disclose the portion of total net position restricted by enabling legislation, meaning legally enforceable restrictions that the government itself created when it imposed a revenue. The hotel tax and the 911 fee qualify, for \$500,000. The grant, the state motor fuel tax law, and the bond covenant are restrictions imposed by external parties: they are restricted net position, but not part of this disclosure.
 
+```drawing
+id: FIG-BAR-01200
+# Only $500,000 is restricted by the city's own ordinances
+text: A bar. Restricted net position of $2,200,000: $500,000 (hotel tax and 911 fee), $800,000 (federal grant), $500,000 (state law) and $400,000 (bond covenant).
+stack max=2200000 Restricted net position of $2,200,000
+- green 500000 $500,000 ;; Hotel tax and 911 fee
+- gray 800000 $800,000 ;; Federal grant
+- gray 500000 $500,000 ;; State law
+- gray 400000 $400,000 ;; Bond covenant
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01070">
@@ -452,7 +535,7 @@ It can be positive or negative. Many governments report a **negative** unrestric
 | Debt for assets the government does not own | The debt is not capital-related, so it falls into unrestricted |
 | Compensated absences, claims, and landfill obligations | Liabilities funded from future revenues |
 
-<Picture name="retired" />
+<Picture name="underwater-but-afloat" />
 
 A government can have a negative unrestricted net position and still have healthy fund balances in its governmental funds, because the funds do not report these long-term liabilities. Governments also have taxing power and ongoing revenues to meet obligations over time.
 
@@ -483,6 +566,17 @@ What amount should the water utility report as unrestricted net position in its 
   > This includes the cash restricted by the bond covenant. A constraint imposed by creditors makes that amount restricted net position.
 
 Total net position is \$40,000,000 + \$1,500,000 + \$6,000,000 + \$800,000 - \$25,000,000 - \$2,000,000 - \$3,000,000 - \$300,000 = \$18,000,000. Net investment in capital assets is \$40,000,000 - \$25,000,000 = \$15,000,000, and the restricted cash, with no liabilities payable from it, is \$1,500,000 of restricted net position. Unrestricted net position is the residual: \$18,000,000 - \$15,000,000 - \$1,500,000 = \$1,500,000. The net pension liability, which has no related asset, is what keeps it small.
+
+```drawing
+id: FIG-BAR-01201
+# Unrestricted is whatever the other two leave
+text: A bar. The water utility's net position of $18,000,000: $15,000,000 (net investment in capital assets) and $1,500,000 (unrestricted). Between them is the restricted cash, also $1,500,000.
+stack max=18000000 The water utility's net position of $18,000,000
+- gray 15000000 $15,000,000 ;; Net investment in capital assets
+- dark 1500000
+- green 1500000 $1,500,000 ;; Unrestricted
+small Between them is the restricted cash, also $1,500,000.
+```
 
 </MultipleChoice>
 
@@ -545,6 +639,17 @@ In Year 2, Polar County received a \$1,500,000 state grant restricted to bridge 
 
 Receiving the grant raises restricted net position by \$1,500,000. Spending \$900,000 of it on capitalized bridge improvements moves that amount into net investment in capital assets, since no debt is related to the improvements, and leaves \$600,000 restricted. The two components together equal the \$1,500,000 increase in total net position.
 
+```drawing
+id: FIG-BAR-01202
+# Spending the grant on bridges moves it, and nothing is lost
+text: Bars to compare. When the grant is received: $1,500,000 (restricted). December 31, Year 2: $600,000 (restricted) and $900,000 (net investment in capital assets).
+stack max=1500000 When the grant is received
+- green 1500000 $1,500,000 ;; Restricted
+stack max=1500000 December 31, Year 2
+- green 600000 $600,000 ;; Restricted
+- dark 900000 $900,000 ;; Net investment in capital assets
+```
+
 </MultipleChoice>
 
 ### Depreciation {/* #depreciation */}
@@ -592,6 +697,25 @@ By what net amount do these transactions increase (decrease) Grizzly's net inves
   > The jail bond payment (\$400,000) and the equipment purchase (\$250,000) increase it, and depreciation (\$600,000) decreases it. The pension obligation bonds are not capital-related.
 
 Paying capital-related debt and buying capital assets with unrestricted cash each move resources from unrestricted net position into net investment in capital assets without changing total net position. Depreciation reduces both net investment in capital assets and total net position. The net effect is \$400,000 + \$250,000 - \$600,000 = \$50,000. Paying the pension obligation bonds reduces cash and a liability that both belong to unrestricted net position, so it changes no component.
+
+```drawing
+id: FIG-BAR-01203
+# Only depreciation makes the total smaller
+text: A table. Paid jail bonds, Net investment: $400; Unrestricted: ($400); Total: $0. Bought equipment, Net investment: 250; Unrestricted: (250); Total: 0. Paid pension bonds, Net investment: 0; Unrestricted: 0; Total: 0. Depreciation, Net investment: (600); Unrestricted: 0; Total: (600). Change, Net investment: $50; Unrestricted: ($650); Total: ($600).
+table In thousands | Net investment | Unrestricted | Total
+- Paid jail bonds | $400 | ($400) | $0
+- Bought equipment | 250 | (250) | 0
+- Paid pension bonds | 0 | 0 | 0
+- Depreciation | (600) | 0 | (600)
+- (total) Change | __$50__ | ($650) | ($600)
+[phone]
+table In thousands | Net investment | Total
+- Paid jail bonds | $400 | $0
+- Bought equipment | 250 | 0
+- Paid pension bonds | 0 | 0
+- Depreciation | (600) | (600)
+- (total) Change | __$50__ | ($600)
+```
 
 </MultipleChoice>
 
@@ -669,6 +793,24 @@ Bear City's governmental activities reported net position of \$10,000,000 at Dec
   > This applies the new standard prospectively. GASB 100 reports changes in accounting principle retroactively, so the \$500,000 cumulative effect restates beginning net position.
 
 GASB 100 reports changes in accounting principle and error corrections retroactively, and changes in accounting estimate prospectively. Beginning net position is restated to \$10,000,000 - \$300,000 - \$500,000 = \$9,200,000, and the notes reconcile the \$10,000,000 previously reported to the restated amount. The longer useful lives simply lower depreciation in Year 2 and later years.
+
+```drawing
+id: FIG-BAR-01204
+# Two changes reach back, and the new useful lives do not
+text: A running total: As reported, $10,000,000; error in depreciation, minus $300,000; new GASB standard, minus $500,000; as restated, $9,200,000.
+bridge h=360 min=8500000 $
+- (start) As reported | 10000000
+- Error in // depreciation | -300000
+- New GASB // standard | -500000
+- (total) As restated | 9200000
+small The columns start at $8,500,000.
+[phone]
+table | Amount
+- As reported | $10,000,000
+- Error in depreciation | (300,000)
+- New GASB standard | (500,000)
+- (total) As restated | $9,200,000
+```
 
 </MultipleChoice>
 
@@ -819,6 +961,20 @@ What total amount of these balances should Bear City report as restricted net po
 
 Restricted net position comes from constraints imposed by external parties or by enabling legislation. The road grant is restricted by the grantor, and the permanent fund principal by the donor, who requires it to be kept intact, so restricted net position is \$400,000 + \$1,000,000 = \$1,400,000, of which \$1,000,000 is nonexpendable. Inventories, committed amounts, and assigned amounts carry no external restriction, so they are unrestricted net position.
 
+```drawing
+id: FIG-BAR-01205
+# Nonspendable balances can land on either side
+text: Restricted net position: Permanent fund, $1,000,000; Road grant, $400,000. Unrestricted net position: Inventories, $150,000; Committed, $300,000; Assigned, $200,000.
+buckets
+- Restricted net position
+  - __Permanent fund__, // $1,000,000
+  - Road grant, $400,000
+- Unrestricted net position
+  - __Inventories__, $150,000
+  - Committed, $300,000
+  - Assigned, $200,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01078">
@@ -891,6 +1047,26 @@ What amount should Grizzly report as net investment in capital assets at Decembe
   > This adds the equipment without the note that financed it. A note issued to buy a capital asset is capital-related debt, so the two offset.
 
 Depreciation lowers net investment in capital assets by \$1,500,000, and paying jail bond principal raises it by \$1,000,000. Selling the land removes its \$400,000 carrying amount; the \$600,000 of cash goes to unrestricted net position. The equipment adds \$500,000 of capital assets and \$500,000 of capital-related debt. Net investment in capital assets is \$20,000,000 - \$1,500,000 + \$1,000,000 - \$400,000 = \$19,100,000.
+
+```drawing
+id: FIG-BAR-01206
+# The equipment and the note that paid for it cancel out
+text: A running total: January 1, $20,000,000; depreciation, minus $1,500,000; jail bonds paid, plus $1,000,000; land sold, minus $400,000; December 31, $19,100,000.
+bridge h=360 min=17000000 $
+- (start) January 1 | 20000000
+- Depreciation | -1500000
+- Jail bonds // paid | +1000000
+- Land sold | -400000
+- (total) December 31 | 19100000
+small The columns start at $17,000,000.
+[phone]
+table | Amount
+- January 1 | $20,000,000
+- Depreciation | (1,500,000)
+- Jail bonds paid | 1,000,000
+- Land sold | (400,000)
+- (total) December 31 | $19,100,000
+```
 
 </MultipleChoice>
 

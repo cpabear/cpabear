@@ -63,6 +63,17 @@ Kodiak Corp. distills whiskey and ages it in barrels for four years before selli
 
 The dividing line between current and noncurrent is one year from the balance sheet date or the operating cycle, whichever is longer. Kodiak's cycle runs about four and a half years, so all of the whiskey it expects to sell within that cycle is a current asset, even the barrels that will not be sold for several years.
 
+```drawing
+id: FIG-FAR-00625
+# The line moves out to the end of Kodiak's cycle
+text: A timeline. December 31, Year 2: Balance sheet date. One year later: The line for most companies. One cycle later: Kodiak's line. A period: All the whiskey is sold: current.
+timeline 0..4.5 pad=150
+- 0 w=340 December 31, Year 2 ;; Balance sheet date
+- 1 ^ w=420 One year later ;; The line for most companies
+- 4.5 w=300 One cycle later ;; __Kodiak's line__
+- span green 0..4 All the whiskey is sold: current
+```
+
 </MultipleChoice>
 
 ---
@@ -128,6 +139,19 @@ What amount should Bear report as cash and cash equivalents in its December 31, 
   > This adds the six-month Treasury bill because it matures within three months of year-end: \$125,000 + \$30,000. A cash equivalent must have an original maturity of three months or less when the holder buys it, and this bill had six months, so it is a short-term investment.
 
 Cash and cash equivalents are \$60,000 + \$25,000 + \$40,000 = \$125,000. The six-month Treasury bill is a short-term investment, a current asset reported separately, and the sinking fund is restricted for a long-term purpose, so it is a noncurrent investment.
+
+```drawing
+id: FIG-FAR-00626
+# What counts is how long a bill had left when Bear bought it
+text: A timeline from September 1 to February 28, when both Treasury bills are due. The bill bought on September 1 had six months left, so it is a short-term investment. The bill bought on December 1 had three months left, so it is a cash equivalent. With the checking account and the money market fund, cash and cash equivalents are $125,000.
+timeline 0..6 pad=130
+- 0 September 1 ;; Buys one bill
+- 3 December 1 ;; Buys the other
+- 6 February 28 ;; Both are due
+- span gray 0..6 Six months: an investment
+- span row=2 green 3..6 Three months: cash equivalent
+small $60,000 + $25,000 + $40,000 = $125,000
+```
 
 </MultipleChoice>
 
@@ -206,6 +230,26 @@ On January 1, Year 2, Panda Industries paid \$90,000 in advance for three years'
 
 Of the \$90,000 rent prepayment, \$30,000 expired in Year 2, \$30,000 covers Year 3 and is current, and \$30,000 covers Year 4 and is noncurrent. Of the \$24,000 insurance premium, \$6,000 (3/12) expired in Year 2 and \$18,000 (9/12) covers Year 3. Prepaid expenses within current assets are \$30,000 + \$18,000 = \$48,000, and the other \$30,000 of prepaid rent is reported with other noncurrent assets.
 
+```drawing
+id: FIG-FAR-00628
+# Only what covers Year 3 is a current asset
+text: A timeline of three years. Of the $90,000 of rent, $30,000 covers Year 2 and is used up, $30,000 covers Year 3 and is current, and $30,000 covers Year 4 and is noncurrent. Of the $24,000 of insurance, $6,000 is used up in Year 2, and $18,000 covers the first nine months of Year 3 and is current.
+timeline 0..36
+- year gray 0..12 Year 2
+- year gray 12..24 Year 3
+- year gray 24..36 Year 4
+- span gray 0..12 Rent: $30,000 used up
+- span green 12..24 Rent: $30,000 current
+- span gray 24..36 Rent: $30,000 noncurrent
+- span row=2 green 12..21 Insurance: $18,000
+[phone]
+table | Rent | Insurance
+- Year 2, used up | $30,000 | $6,000
+- Year 3, current | __30,000__ | __18,000__
+- Year 4, noncurrent | 30,000 | 0
+- (total) Paid | $90,000 | $24,000
+```
+
 </MultipleChoice>
 
 ### Noncurrent Assets {/* #noncurrent-assets */}
@@ -259,6 +303,22 @@ Panda's operating cycle is shorter than one year. What amount should Panda repor
   > This adds the sinking fund: \$433,000 + \$50,000. Cash set aside to retire long-term debt is restricted for a noncurrent purpose and is reported with investments and funds, even though it is cash.
 
 Current assets are those expected to be converted to cash, sold, or consumed within one year (or the operating cycle, if longer): \$70,000 + \$134,000 + \$180,000 + \$9,000 + \$40,000 = \$433,000. The sinking fund (\$50,000) and the cash surrender value of life insurance (\$12,000) are noncurrent investments and funds, and the deferred tax asset (\$15,000) is noncurrent by rule.
+
+```drawing
+id: FIG-FAR-00629
+# The plan to sell counts, not when the bonds mature
+text: A table. Cash, Current: $70,000. Receivables, net, Current: 134,000. Inventory, Current: 180,000. Prepaid insurance, Current: 9,000. Bonds to be sold in March, Current: 40,000. Sinking fund, Noncurrent: $50,000. Deferred tax asset, Noncurrent: 15,000. Life insurance, Noncurrent: 12,000. Total, Current: $433,000; Noncurrent: $77,000.
+table | Current | Noncurrent
+- Cash | $70,000 |
+- Receivables, net | 134,000 |
+- Inventory | 180,000 |
+- Prepaid insurance | 9,000 |
+- Bonds to be sold in March | __40,000__ |
+- Sinking fund | | $50,000
+- Deferred tax asset | | 15,000
+- Life insurance | | 12,000
+- (total) Total | $433,000 | $77,000
+```
 
 </MultipleChoice>
 
@@ -380,6 +440,18 @@ At December 31, Year 2, Polar Co. was in violation of a covenant, which made its
 
 Debt that is callable at the balance sheet date because of a covenant violation is a current liability, unless the lender has waived (or lost) its right to demand repayment for more than one year from the balance sheet date, or a grace period makes a cure probable. A waiver obtained after year-end but before the statements are issued counts. Polar's waiver to April 1, Year 4, keeps the note noncurrent; a waiver to October 1, Year 3, would not.
 
+```drawing
+id: FIG-FAR-00631
+# The waiver has to run for more than a year
+text: Bars to compare. Waiver until April 1, Year 4: 15 months: noncurrent and One year. Waiver until October 1, Year 3: Nine months: current and One year.
+stack max=15 Waiver until April 1, Year 4
+- green 15 15 months: noncurrent
+- (mark) 12 One year
+stack max=15 Waiver until October 1, Year 3
+- gray 9 Nine months: current
+- (mark) 12 One year
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00093">
@@ -439,6 +511,16 @@ Kodiak Corp. owes First Bank \$400,000 on a demand note that it expects to repay
 
 Obligations that are due on demand are current liabilities even if the lender is not expected to demand payment, so the First Bank note is current. Debt with a subjective acceleration clause stays noncurrent unless circumstances make acceleration likely. For a strong borrower whose lender has never used similar clauses, acceleration is remote, so the Second Bank note is noncurrent and the clause need not even be disclosed.
 
+```drawing
+id: FIG-FAR-00633
+# A right to call at any time outweighs the plan to pay later
+text: A table. It can call the note, First Bank: At any time; Second Bank: If it judges Kodiak weaker. Will it call?, First Bank: Does not matter; Second Bank: Remote. The note is, First Bank: Current; Second Bank: Noncurrent.
+table | First Bank | Second Bank
+- It can call the note | At any time | If it judges Kodiak weaker
+- Will it call? | Does not matter | Remote
+- (total) The note is | __Current__ | Noncurrent
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00095">
@@ -455,6 +537,18 @@ At December 31, Year 2, Grizzly Inc. has accounts payable of \$200,000, accrued 
   > This also moves the bonds to current liabilities: \$515,000 + \$500,000. Financial difficulty makes debt current only when the lender has a right to demand repayment, and the bond indenture gives none.
 
 When recurring losses or liquidity problems make acceleration likely, debt subject to a subjective acceleration clause is a current liability. Current liabilities are \$200,000 + \$15,000 + \$300,000 = \$515,000. The bonds have no acceleration clause and are not due until Year 9, so they stay noncurrent.
+
+```drawing
+id: FIG-FAR-00634
+# Trouble at Grizzly makes the whole note current
+text: Bars to compare. The note, by its installments: $100,000 (due in Year 3) and $200,000 (due later). The note, now that a call is likely: $300,000 (all of it is current). Current liabilities: $200,000 + $15,000 + $300,000 = $515,000.
+stack max=300000 The note, by its installments
+- gray 100000 $100,000 ;; Due in Year 3
+- (hatch) 200000 $200,000 ;; Due later
+stack max=300000 The note, now that a call is likely
+- green 300000 $300,000 ;; All of it is current
+small Current liabilities: $200,000 + $15,000 + $300,000 = $515,000
+```
 
 </MultipleChoice>
 
@@ -541,6 +635,25 @@ A bond sinking fund, reported with investments and funds, holds \$380,000 set as
 
 Debt due within a year is current to the extent that it will be paid with current assets. Of the \$500,000 of bonds due March 31, Year 3, \$380,000 will come from the sinking fund, a noncurrent asset, so it stays noncurrent, and the other \$120,000 is current. Current liabilities are \$150,000 + \$30,000 + \$120,000 = \$300,000. The bonds due in Year 10 are noncurrent.
 
+```drawing
+id: FIG-FAR-00636
+# Bonds are current only as far as cash will pay them
+text: A running total: Accounts payable, $150,000; accrued interest, plus $30,000; bonds due March 31, plus $500,000; paid by the sinking fund, minus $380,000; current liabilities, $300,000.
+bridge h=360 $
+- (start) Accounts // payable | 150000
+- Accrued // interest | +30000
+- Bonds due // March 31 | +500000
+- Paid by the // sinking fund | -380000
+- (total) Current // liabilities | 300000
+[phone]
+table | Amount
+- Accounts payable | $150,000
+- Accrued interest | 30,000
+- Bonds due March 31 | 500,000
+- Paid by the sinking fund | (380,000)
+- (total) Current liabilities | $300,000
+```
+
 </MultipleChoice>
 
 ---
@@ -606,6 +719,31 @@ What amount should Grizzly report as total equity in its December 31, Year 2, co
 
 Equity attributable to Grizzly is \$100,000 + \$400,000 + \$350,000 + \$20,000 + \$10,000 - \$60,000 = \$820,000. Adding the \$90,000 noncontrolling interest gives total equity of \$910,000. The cash dividends payable are a current liability: declaring a cash dividend creates an obligation to transfer assets.
 
+```drawing
+id: FIG-FAR-00637
+# Total equity includes the share that others own
+text: A running total: Stock and paid-in capital, $510,000; retained earnings, plus $350,000; AOCI, plus $20,000; treasury stock, minus $60,000; Grizzly's equity, $820,000; the others' share, plus $90,000; total equity, $910,000. The $510,000 includes the stock dividend, but not the cash dividends.
+bridge h=360 min=400000 $
+- (start) Stock and // paid-in capital | 510000
+- Retained // earnings | +350000
+- AOCI | +20000
+- Treasury // stock | -60000
+- (total) Grizzly's // equity | 820000
+- The others' // share | +90000
+- (total) Total // equity | 910000
+small The columns start at $400,000. The $510,000 includes the stock dividend, but not the cash dividends.
+[phone]
+table | Amount
+- Stock and paid-in capital | $510,000
+- Retained earnings | 350,000
+- AOCI | 20,000
+- Treasury stock | (60,000)
+- (total) Grizzly's equity | $820,000
+- The others' share | 90,000
+- (total) Total equity | $910,000
+small The $510,000 includes the stock dividend, but not the cash dividends.
+```
+
 </MultipleChoice>
 
 ---
@@ -658,6 +796,24 @@ At December 31, Year 2, before its year-end transactions, Polar Co. had current 
   > This counts only the cash paid. The payment also removes a \$60,000 current liability, so working capital does not change.
 
 Working capital is \$240,000 - \$300,000 = -\$60,000 before the payment and \$180,000 - \$240,000 = -\$60,000 after it. The current ratio moves from 0.80 (\$240,000 ÷ \$300,000) to 0.75 (\$180,000 ÷ \$240,000). Paying a current liability with a current asset raises a current ratio that is above 1.0 and lowers one that is below 1.0.
+
+```drawing
+id: FIG-FAR-00638
+# The same gap weighs more once both sides are smaller
+text: Columns. Before: a ratio of 0.80: $240,000 (Current assets), $300,000 (Current liabilities). After: a ratio of 0.75: $180,000 (Current assets), $240,000 (Current liabilities). Working capital is -$60,000 both times.
+columns h=360 $
+- (legend) gray Current assets
+- (legend) green Current liabilities
+- Before: a ratio of 0.80 | 240000 | 300000
+- After: a ratio of 0.75 | 180000 | 240000
+small Working capital is -$60,000 both times.
+[phone]
+table | Before | After
+- Current assets | $240,000 | $180,000
+- Current liabilities | 300,000 | 240,000
+- Working capital | (60,000) | (60,000)
+- (total) Current ratio | 0.80 | __0.75__
+```
 
 </MultipleChoice>
 
@@ -830,6 +986,17 @@ Polar Co.'s accountant prepares a draft balance sheet from an adjusted trial bal
 
 A draft stays in balance when an item sits in the wrong section, or when it is netted on one side instead of being shown on the other, because both totals change by the same amount or not at all. Only an error that changes one side alone, such as a wrong sign, leaves the two totals different. So a draft that balances has not been checked: each line still has to be agreed to the document behind it.
 
+```drawing
+id: FIG-FAR-00641
+# Most mistakes leave both sides equal
+text: A table. Loan installment in the wrong group, Assets: Correct; Liabilities and equity: Correct. Customer's credit netted, Assets: Too low; Liabilities and equity: Too low. Own shares as an investment, Assets: Too high; Liabilities and equity: Too high. Depreciation added to cost, Assets: Too high; Liabilities and equity: Correct.
+table Mistake | Assets | Liabilities and equity
+- Loan installment in the wrong group | Correct | Correct
+- Customer's credit netted | Too low | Too low
+- Own shares as an investment | Too high | Too high
+- Depreciation added to cost | __Too high__ | __Correct__
+```
+
 </MultipleChoice>
 
 #### Cash That Is Set Aside {/* #cash-that-is-set-aside */}
@@ -980,6 +1147,22 @@ Kodiak Corp.'s draft balance sheet at December 31, Year 2, reports total assets 
 
 The draft's equity is \$900,000 - \$340,000 = \$560,000. Repurchased shares are treasury stock, a deduction from equity rather than an asset, so equity falls by \$50,000. A reserve that the board sets aside from retained earnings is an appropriation, which stays in equity, so equity rises by \$30,000. Equity is \$540,000, which agrees with corrected assets of \$850,000 less corrected liabilities of \$310,000.
 
+```drawing
+id: FIG-FAR-00645
+# One error puts equity too high, and the other too low
+text: A table. Draft, Assets: $900,000; Liabilities: $340,000; Equity: $560,000. Own shares, Assets: (50,000); Equity: (50,000). Board's reserve, Liabilities: (30,000); Equity: 30,000. Corrected, Assets: $850,000; Liabilities: $310,000; Equity: $540,000.
+table | Assets | Liabilities | Equity
+- Draft | $900,000 | $340,000 | $560,000
+- Own shares | (50,000) | | (50,000)
+- Board's reserve | | (30,000) | 30,000
+- (total) Corrected | $850,000 | $310,000 | $540,000
+[phone]
+table | Draft | Corrected
+- Assets, less own shares | $900,000 | $850,000
+- Liabilities, less the reserve | 340,000 | 310,000
+- (total) Equity | $560,000 | $540,000
+```
+
 </MultipleChoice>
 
 #### The Loan, Last {/* #the-loan-last */}
@@ -1018,6 +1201,23 @@ At December 31, Year 2, Polar Co. has current assets of \$420,000 and current li
   > The \$250,000 of other current liabilities and the whole \$200,000 loan, which the bank may call at year-end.
 
 A covenant that depends on the current ratio is tested after the other lines are right, and that includes the loan's own next installment. With it, current liabilities are \$290,000 and the ratio is \$420,000 ÷ \$290,000, or about 1.45. Polar has broken the covenant, there is no grace period or waiver, and the bank may call the loan, so the other \$160,000 is current as well: \$290,000 + \$160,000 = \$450,000. Tested without the installment, the ratio would have been 1.68, and the violation would have gone unseen.
+
+```drawing
+id: FIG-FAR-00646
+# The next installment itself breaks the covenant
+text: A bar of the current liabilities, $450,000: $250,000 before the loan, $40,000 for the next installment, and $160,000 for the rest of the loan, which the bank may now call. A line at $280,000 marks the most that keeps the current ratio at 1.5. The installment crosses it.
+stack max=450000 Current liabilities
+- gray 250000 $250,000 ;; Before the loan
+- green 40000 $40,000 ;; Due in // Year 3
+- dark 160000 $160,000 ;; The rest of the loan, // now callable
+- (mark) 280000 Ratio of 1.5
+[phone]
+table Current liabilities | Amount | Ratio
+- Before the loan | $250,000 | 1.68
+- With the next installment | 290,000 | __1.45__
+- (total) With all of the loan | $450,000 |
+small Below 1.5, the bank may call the loan.
+```
 
 </MultipleChoice>
 
@@ -1260,6 +1460,16 @@ On December 20, Year 2, Grizzly Inc.'s board declared a \$50,000 cash dividend, 
   > The cash dividend adds \$50,000 to current liabilities when it is declared, while the stock dividend only moves an amount within equity.
 
 Working capital is current assets minus current liabilities. Declaring the cash dividend creates \$50,000 of dividends payable, a current liability, so working capital falls by \$50,000 on December 20, Year 2, even though no cash leaves until January. Declaring the stock dividend moves an amount from retained earnings to common stock dividend distributable, both within equity, so working capital is unaffected.
+
+```drawing
+id: FIG-FAR-00650
+# A promise of cash is a debt, and a promise of stock is not
+text: A table. Retained earnings, Cash dividend: Go down; Stock dividend: Go down. What goes up, Cash dividend: A current liability; Stock dividend: Equity. Working capital, Cash dividend: Down $50,000; Stock dividend: No effect.
+table | Cash dividend | Stock dividend
+- Retained earnings | Go down | Go down
+- What goes up | A current liability | Equity
+- (total) Working capital | __Down $50,000__ | No effect
+```
 
 </MultipleChoice>
 

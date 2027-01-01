@@ -5,7 +5,7 @@ description: "Expenditures under modified accrual and expenses under accrual, an
 
 # Expenditures and Expenses
 
-<Picture name="two-books" />
+<Picture name="cash-out-vs-used-up" />
 
 Governments report two different measures of what they spend. Governmental funds report **expenditures**: decreases in current financial resources, recognized on the modified accrual basis. The government-wide statements and proprietary funds report **expenses**: the cost of economic resources used up, recognized on the accrual basis. Buying a \$500,000 fire truck with a 10-year life and no salvage value is a \$500,000 expenditure this year but only \$50,000 of expense per year over its life.
 
@@ -30,7 +30,7 @@ If a question says "General Fund" or "governmental fund," think expenditures. If
 
 ## Expenditures Under Modified Accrual {/* #expenditures-under-modified-accrual */}
 
-<Picture name="packages" />
+<Picture name="goods-received" />
 
 The general rule is that an expenditure is recognized when the related **fund liability is incurred**: when the goods are received or the services are performed. Most expenditures (salaries, utilities, supplies under the purchase method) follow this rule, just as they would under accrual.
 
@@ -70,6 +70,24 @@ What amount should Bear City report as current expenditures in its classificatio
   > This counts the street sweeper as current. Spending to acquire capital assets is capital outlay.
 
 Character tells the reader what kind of spending it was: current (salaries, supplies, services), intergovernmental (payments to other governments), capital outlay (acquiring capital assets), and debt service (principal and interest). Current expenditures are the police salaries and the parks supplies, \$900,000 + \$60,000 = \$960,000. The \$250,000 sweeper is capital outlay, the \$120,000 of note payments is debt service, and the \$80,000 grant is intergovernmental. Function, the other classification, would place the salaries in public safety and the supplies in culture and recreation.
+
+```drawing
+id: FIG-BAR-01097
+# Only one of the four kinds is current
+text: General Fund expenditures: Current: Police salaries $900,000, parks supplies $60,000; Capital outlay: Street sweeper $250,000; Debt service: Principal $100,000, interest $20,000; Intergovernmental: Library grant $80,000.
+tree
+- General Fund expenditures
+  - __Current__ ;; Police salaries $900,000, parks supplies $60,000
+  - Capital outlay ;; Street sweeper $250,000
+  - Debt service ;; Principal $100,000, interest $20,000
+  - Intergovernmental ;; Library grant $80,000
+[phone]
+table Expenditures | Amount
+- __Current: salaries, supplies__ | $960,000
+- Capital outlay: sweeper | 250,000
+- Debt service: the note | 120,000
+- Intergovernmental: grant | 80,000
+```
 
 </MultipleChoice>
 
@@ -128,6 +146,19 @@ Polar County's General Fund uses the purchase method for supplies and reports it
   > The purchase method charges all \$90,000 bought to expenditures, and the \$20,000 on hand is reported as an asset with an equal amount of nonspendable fund balance.
 
 Under the purchase method, supplies are expenditures when bought, so Year 2 expenditures are \$90,000 however much was used. At year-end, the inventory on hand is reported as an asset with an equal nonspendable fund balance of \$20,000; the \$8,000 increase (\$20,000 - \$12,000) is recorded in inventory and fund balance, not in expenditures. The consumption method would report \$82,000 of expenditures (\$12,000 + \$90,000 - \$20,000) with the same balance sheet.
+
+```drawing
+id: FIG-BAR-01098
+# The purchase method also counts what went on the shelf
+text: Bars to compare. Purchase method: everything bought: $82,000 (used) and $8,000 (added to the shelf). Consumption method: only what was used: $82,000 (used). Either way, $20,000 is on hand and nonspendable.
+stack max=90000 Purchase method: everything bought
+- gray 82000 $82,000 ;; Used
+- green 8000 $8,000 ;; Added to the shelf
+stack max=90000 Consumption method: only what was used
+- gray 82000 $82,000 ;; Used
+- (hatch) 8000
+small Either way, $20,000 is on hand and nonspendable.
+```
 
 </MultipleChoice>
 
@@ -225,6 +256,17 @@ On July 1, Year 2, Bear City issued \$4,000,000 of 6% general obligation bonds a
 
 Under modified accrual, principal and interest on general long-term debt are expenditures when they are due, and interest is not accrued between payment dates. The first interest payment is due January 1, Year 3, and the first principal installment July 1, Year 3. The optional exception, which lets a government accrue debt service due no more than one month after year-end, applies only if it has already provided the resources to the debt service fund, and Bear had not. The fund reports no Year 2 expenditures, while the government-wide statements accrue \$120,000 of interest expense.
 
+```drawing
+id: FIG-BAR-01099
+# The January 1 payment misses the exception
+text: Questions in order. Is it due by December 31? If yes: Record it. Is it due within one month after? If no: Too early. Does the debt service fund have the money? If no: Bear: $0 in Year 2. At the end: It may be recorded now.
+fork
+- Is it due by December 31? | Yes > Record it
+- Is it due within one month after? | No > Too early
+- Does the debt service fund have the money? | No > __Bear: $0 in Year 2__
+- (end) It may be recorded now
+```
+
 </MultipleChoice>
 
 ### Compensated Absences {/* #compensated-absences */}
@@ -298,6 +340,26 @@ During Year 2, Bear City's General Fund paid \$700,000 of pension contributions,
 
 A governmental fund's pension expenditure is the amount paid plus the change in matured, unpaid amounts: \$700,000 + (\$80,000 - \$50,000) = \$730,000. A settlement is an expenditure to the extent it is due and payable at year-end, here the \$100,000 installment due December 31. Total expenditures are \$730,000 + \$100,000 = \$830,000. The \$950,000 of pension expense under GASB 68 is the government-wide measure.
 
+```drawing
+id: FIG-BAR-01100
+# What matured this year, whenever it is paid
+text: A running total: Pension paid, $700,000; due last December, minus $50,000; due this December, plus $80,000; settlement due, plus $100,000; expenditures, $830,000.
+bridge h=360 min=500000 $
+- (start) Pension // paid | 700000
+- Due last // December | -50000
+- Due this // December | +80000
+- Settlement // due | +100000
+- (total) Expenditures | 830000
+small The columns start at $500,000.
+[phone]
+table | Amount
+- Pension paid | $700,000
+- Due last December | (50,000)
+- Due this December | 80,000
+- Settlement due | 100,000
+- (total) Expenditures | $830,000
+```
+
 </MultipleChoice>
 
 ### Construction Contracts and Retained Percentages {/* #construction-contracts-and-retained-percentages */}
@@ -331,11 +393,22 @@ On March 1, Year 2, Polar County's capital projects fund recorded an encumbrance
 
 The capital outlay expenditure is recognized as the contractor performs and bills the work, because that is when the fund liability is incurred. Year 2 billings were \$1,500,000. Of that amount, \$1,200,000 was paid, \$150,000 (\$1,350,000 due less \$1,200,000 paid) is contracts payable, and \$150,000 is contracts payable (retained percentage). The other \$1,500,000 of the contract is still an encumbrance at year-end.
 
+```drawing
+id: FIG-BAR-01101
+# Work that is billed is spent, even when it is not paid
+text: A bar. Billed in Year 2: $1,500,000: $1,200,000 (paid), $150,000 (due) and $150,000 (withheld). The other $1,500,000 of the contract is still encumbered.
+stack max=1500000 Billed in Year 2: $1,500,000
+- gray 1200000 $1,200,000 ;; Paid
+- green 150000 $150,000 ;; Due
+- dark 150000 $150,000 ;; Withheld
+small The other $1,500,000 of the contract is still encumbered.
+```
+
 </MultipleChoice>
 
 ### Pass-Through Grants {/* #pass-through-grants */}
 
-<Picture name="moves-cash" />
+<Picture name="state-aid-river" />
 
 Governments often receive grant money that they must hand on to others. A state education grant may flow through a county to its school districts, or a federal housing grant through a city to local nonprofit organizations. The government in the middle is the recipient, and the entities it pays are subrecipients.
 
@@ -370,6 +443,17 @@ In Year 2, Polar County received a \$600,000 federal housing grant and passed al
   > Revenue is the \$600,000 grant. Expenditures are the \$600,000 passed through plus the county's \$150,000 match.
 
 Under GASB 24, a cash pass-through grant is the recipient government's revenue and expenditure unless the government serves only as a cash conduit. Polar selects and monitors the subrecipients, which is administrative involvement, and its matching requirement is direct financial involvement as well. It reports the \$600,000 grant as revenue, and its expenditures are the \$600,000 passed through plus the \$150,000 match paid from its own resources, \$750,000. The match is not grant revenue; it comes from the county's own general fund.
+
+```drawing
+id: FIG-BAR-01102
+# The match goes out, but it never came in as a grant
+text: Bars to compare. Revenue: $600,000: $600,000 (federal grant). Expenditures: $750,000: $600,000 (passed through) and $150,000 (the county's match).
+stack max=750000 Revenue: $600,000
+- gray 600000 $600,000 ;; Federal grant
+stack max=750000 Expenditures: $750,000
+- gray 600000 $600,000 ;; Passed through
+- green 150000 $150,000 ;; The county's match
+```
 
 </MultipleChoice>
 
@@ -462,6 +546,23 @@ What total amounts should Bear City report for these items as general fund expen
 
 The general fund recognizes expenditures on the modified accrual basis: supplies when bought (purchase method), leave only as it matures and is paid, and pension cost equal to the contribution paid or due for the year. That is \$80,000 + \$90,000 + \$800,000 = \$970,000. The government-wide statements use accrual: supplies as used, leave as earned, and pension expense as measured under GASB 68, or \$65,000 + \$120,000 + \$1,050,000 = \$1,235,000.
 
+```drawing
+id: FIG-BAR-01103
+# The same year, measured in two ways
+text: A table. Supplies, General fund: $80,000 bought; Government-wide: $65,000 used. Vacation leave, General fund: $90,000 paid; Government-wide: $120,000 earned. Pensions, General fund: $800,000 contributed; Government-wide: $1,050,000 expense. Total, General fund: $970,000; Government-wide: $1,235,000.
+table | General fund | Government-wide
+- Supplies | $80,000 bought | $65,000 used
+- Vacation leave | $90,000 paid | $120,000 earned
+- Pensions | $800,000 contributed | $1,050,000 expense
+- (total) Total | $970,000 | $1,235,000
+[phone]
+table | Spent | Expense
+- Supplies | $80,000 | $65,000
+- Vacation leave | 90,000 | 120,000
+- Pensions | 800,000 | 1,050,000
+- (total) Total | $970,000 | $1,235,000
+```
+
 </MultipleChoice>
 
 ---
@@ -552,11 +653,33 @@ Supplies on hand decreased from \$45,000 to \$30,000 during the year. The lease 
 
 Start from the fund's expenditures of \$3,092,000. Remove the \$240,000 capital outlay and the \$40,000 of principal, which are an asset and a reduction of the liability government-wide. Add amortization of \$48,000 (\$240,000 ÷ 5) and the \$15,000 decrease in supplies inventory, because the city used \$315,000 of supplies while buying \$300,000. \$3,092,000 - \$240,000 - \$40,000 + \$48,000 + \$15,000 = \$2,875,000. The interest is an expense on both bases because it was due and paid at year-end.
 
+```drawing
+id: FIG-BAR-01104
+# From what the fund spent to what the year cost
+text: A running total: Expenditures, $3,092,000; leased equipment, minus $240,000; lease principal, minus $40,000; a year of amortization, plus $48,000; supplies used up, plus $15,000; expenses, $2,875,000.
+bridge h=360 min=2500000 $
+- (start) Expenditures | 3092000
+- Leased // equipment | -240000
+- Lease // principal | -40000
+- A year of // amortization | +48000
+- Supplies // used up | +15000
+- (total) Expenses | 2875000
+small The columns start at $2,500,000.
+[phone]
+table | Amount
+- Expenditures | $3,092,000
+- Leased equipment | (240,000)
+- Lease principal | (40,000)
+- A year of amortization | 48,000
+- Supplies used up | 15,000
+- (total) Expenses | $2,875,000
+```
+
 </MultipleChoice>
 
 ### Short-Term Leases {/* #short-term-leases */}
 
-<Picture name="calendar" />
+<Picture name="rented-stage-for-summer" />
 
 Not every rental creates a lease liability. GASB 87 exempts **short-term leases**: leases whose maximum possible term under the contract, at commencement, is 12 months or less, **including any options to extend**, however likely or unlikely their exercise. A short-term lease creates no lease asset and no lease liability. The lessee reports its payments as outflows of resources based on the contract's payment provisions, as expenditures in a governmental fund and as expenses government-wide, so no conversion adjustment is needed.
 
@@ -578,6 +701,18 @@ On July 1, Year 2, Bear City's general fund leased a street sweeper for 12 month
   > This measures the liability over 24 months. The lease term includes the option period only if the city is reasonably certain to exercise the option, and it does not expect to.
 
 A short-term lease has a maximum possible term of 12 months or less, counting every option to extend regardless of its probability. With the option, this lease could run 24 months, so it is not short-term. At commencement the general fund reports a capital outlay expenditure and an other financing source equal to the initial lease liability. The liability is measured over the lease term, which excludes the option period because the city is not reasonably certain to exercise it: the present value of the 12 payments, \$35,000. The six payments made in Year 2 are debt service expenditures.
+
+```drawing
+id: FIG-BAR-01105
+# The option counts for the first question, not the second
+text: Bars to compare. Is it short-term? Count 24 months: no: 12 months (the lease) and 12 more (the option). How much is owed? Count 12 months: $35,000: 12 months (the lease) and Not expected to be used.
+stack max=24 Is it short-term? Count 24 months: no
+- gray 12 12 months ;; The lease
+- dark 12 12 more ;; The option
+stack max=24 How much is owed? Count 12 months: $35,000
+- green 12 12 months ;; The lease
+- (hatch) 12 Not expected to be used
+```
 
 </MultipleChoice>
 
@@ -632,6 +767,17 @@ Polar County's general fund uses the consumption method for supplies. Supplies o
 
 Under the consumption method, purchases are recorded as inventory, and the expenditure is the amount used: beginning inventory of \$30,000 + purchases of \$150,000 - ending inventory of \$18,000 = \$162,000. The \$18,000 still on hand is an asset, and an equal amount of fund balance is nonspendable because it is not in spendable form. The government-wide statements report the same \$162,000 as expense.
 
+```drawing
+id: FIG-BAR-01106
+# More was used than was bought
+text: A T account of Supplies inventory: debit side, January 1, $30,000; debit side, Bought, $150,000; credit side, Used: the expenditure, $162,000; debit side, December 31, $18,000.
+tacct Supplies inventory
+- left January 1 | 30,000
+- left Bought | 150,000
+- right Used: the expenditure | __162,000__
+- left (total) December 31 | 18,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01217">
@@ -648,6 +794,18 @@ Bear City pays interest on \$5,000,000 of 6% bonds each January 15 and July 15, 
   > The expense amount uses the fund's interest expenditures, including the January 15, Year 3, payment. Government-wide, interest expense is the interest that accrued during Year 2.
 
 Debt service expenditures are normally recognized when due, but a government that has provided resources to the debt service fund for principal and interest due early in the next year (no more than one month after year-end) may accrue them. Bear City did both, so its Year 2 expenditures are \$150,000 (January 15) + \$150,000 (July 15) + \$650,000 (January 15, Year 3) = \$950,000. Government-wide, interest expense is \$5,000,000 × 6% = \$300,000 for the year, and the \$500,000 of principal reduces the bonds rather than being an expense.
+
+```drawing
+id: FIG-BAR-01107
+# The fund takes next January's payment early
+text: Bars to compare. Debt service fund: $950,000: $150,000 (January 15), $150,000 (July 15) and $650,000 (January 15, Year 3, with $500,000 of principal). Government-wide: a year of interest: $300,000 (6% of $5,000,000).
+stack max=950000 Debt service fund: $950,000
+- gray 150000 $150,000 ;; January 15
+- gray 150000 $150,000 ;; July 15
+- green 650000 $650,000 ;; January 15, Year 3, with $500,000 of principal
+stack max=950000 Government-wide: a year of interest
+- dark 300000 $300,000 ;; 6% of $5,000,000
+```
 
 </MultipleChoice>
 
@@ -674,6 +832,18 @@ At December 31, Year 2, the utility owed its employees \$55,000 of wages. Deprec
   > This includes the \$300,000 of principal. Repaying principal reduces the bond liability; it is not an expense.
 
 An enterprise fund uses the economic resources measurement focus and the accrual basis, as a business does. Wages are expensed as earned: \$900,000 paid - \$40,000 earned in Year 1 + \$55,000 earned but unpaid = \$915,000. The pump is capitalized and depreciated, and the principal payment reduces the liability. Expenses are \$915,000 + \$120,000 + \$150,000 = \$1,185,000.
+
+```drawing
+id: FIG-BAR-01108
+# What was paid is not what was earned
+text: A T account of Wages payable: credit side, January 1, $40,000; credit side, Earned: the expense, $915,000; debit side, Paid, $900,000; credit side, December 31, $55,000. With $120,000 of interest and $150,000 of depreciation: $1,185,000.
+tacct Wages payable
+- right January 1 | 40,000
+- right Earned: the expense | __915,000__
+- left Paid | 900,000
+- right (total) December 31 | 55,000
+small With $120,000 of interest and $150,000 of depreciation: $1,185,000.
+```
 
 </MultipleChoice>
 

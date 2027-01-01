@@ -57,6 +57,16 @@ How much will the account hold at the end of five years?
 
 The future value is the deposit times $(1.08)^5$: \$300,000 × 1.469328 = \$440,798. The account earns \$140,798 of interest, \$20,798 more than simple interest of \$120,000, because interest compounds. The present value factor answers the opposite question: how much must be deposited today to have a given amount in five years.
 
+```drawing
+id: FIG-BAR-00287
+# Interest on interest adds the last $20,798
+text: A bar. The account after five years: $440,798: $300,000 (deposit), $120,000 (8% a year on the deposit) and $20,798.
+stack max=440798 The account after five years: $440,798
+- gray 300000 $300,000 ;; Deposit
+- dark 120000 $120,000 ;; 8% a year on the deposit
+- green 20798 $20,798
+```
+
 </MultipleChoice>
 
 ### Annuities {/* #annuities */}
@@ -89,6 +99,19 @@ Polar Inc. licenses a patent to another company for five annual payments of \$40
   > The ordinary annuity value, \$40,000 × 3.992710 = \$159,708, times 1.08 gives \$172,485.
 
 Payments at the beginning of each period form an annuity due, and each one is discounted one period less than in an ordinary annuity. Convert by multiplying: \$40,000 × 3.992710 × 1.08 = \$172,485. A check gives the same answer: the payment today is worth \$40,000, and the four later payments form a four-year ordinary annuity worth \$40,000 × 3.312127 = \$132,485, for a total of \$172,485.
+
+```drawing
+id: FIG-BAR-00288
+# The first payment is already worth its full $40,000
+text: A timeline. Today: $40,000. Year 1: $40,000. Year 2: $40,000. Year 3: $40,000. Year 4: $40,000. A period: The last four: worth $132,485 today.
+timeline 0..4
+- 0 Today ;; $40,000
+- 1 Year 1 ;; $40,000
+- 2 Year 2 ;; $40,000
+- 3 Year 3 ;; $40,000
+- 4 Year 4 ;; $40,000
+- span green 1..4 The last four: worth $132,485 today
+```
 
 </MultipleChoice>
 
@@ -127,6 +150,16 @@ Grizzly Inc. can buy the right to receive \$45,000 at the end of every year, for
 
 A perpetuity is worth its payment divided by the discount rate: \$45,000 ÷ 0.09 = \$500,000. The plan to sell after 20 years does not change the value. The 20 payments are worth \$410,785, and at the end of Year 20 the buyer will pay the value of the payments that remain, again \$45,000 ÷ 0.09 = \$500,000, which is worth \$89,215 today. Together they total \$500,000, the value of the whole perpetuity.
 
+```drawing
+id: FIG-BAR-00289
+# Selling in Year 20 changes nothing in the $500,000
+text: A bar. What the right is worth today: $410,785 (the 20 payments to Grizzly) and $89,215 (the sale). The buyer will pay $500,000 in Year 20, which is worth $89,215 today.
+stack max=500000 What the right is worth today
+- gray 410785 $410,785 ;; The 20 payments to Grizzly
+- green 89215 $89,215 ;; The sale
+small The buyer will pay $500,000 in Year 20, which is worth $89,215 today.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00300">
@@ -143,6 +176,17 @@ Kodiak Partners is valuing a business at a 12% required return. The free cash fl
   > The terminal value at the end of Year 4 is \$208,000 ÷ (0.12 - 0.04) = \$2,600,000, worth \$1,652,347 today, and \$1,200,000 + \$1,652,347 = \$2,852,347.
 
 The cash flows after Year 4 form a growing perpetuity whose first payment is the Year 5 cash flow, \$200,000 × 1.04 = \$208,000. Its value at the end of Year 4 is \$208,000 ÷ (0.12 - 0.04) = \$2,600,000. Discounted four periods, that is \$2,600,000 × 0.635518 = \$1,652,347. Adding the \$1,200,000 present value of the Year 1 to 4 cash flows gives \$2,852,347.
+
+```drawing
+id: FIG-BAR-00290
+# The value of Year 5 and on lands at the end of Year 4
+text: A timeline. Today: $2,852,347. End of Year 4: $2,600,000, or $1,652,347 today. A period: $1,200,000 today. A period: $208,000, and 4% more each year.
+timeline 0..8
+- 0 w=300 Today ;; $2,852,347
+- 4 w=520 End of Year 4 ;; $2,600,000, or $1,652,347 today
+- span gray 0..4 $1,200,000 today
+- span green 4..8 $208,000, and 4% more each year
+```
 
 </MultipleChoice>
 
@@ -209,6 +253,23 @@ What is the net present value of the sound system?
 
 The after-tax salvage value is \$10,000 × (1 - 25%) = \$7,500, received at the end of Year 5. NPV = \$32,000 × 3.790787 + \$7,500 × 0.620921 - \$120,000 = \$121,305 + \$4,657 - \$120,000 = \$5,962. The NPV is positive, so Cub should buy the system. Charging the sunk study to the project would turn the NPV negative and reject a project that creates value.
 
+```drawing
+id: FIG-BAR-00291
+# A system worth $5,962, with the old study left out
+text: A running total: Five years of cash, $121,305; sale, after tax, plus $4,657; cost, minus $120,000; net present value, $5,962.
+bridge h=360 $
+- (start) Five years // of cash | 121305
+- Sale, // after tax | +4657
+- Cost | -120000
+- (total) Net present // value | 5962
+[phone]
+table | Amount
+- Five years of cash | $121,305
+- Sale, after tax | 4,657
+- Cost | (120,000)
+- (total) Net present value | $5,962
+```
+
 </MultipleChoice>
 
 ### Estimating the Cash Flows {/* #estimating-the-cash-flows */}
@@ -244,6 +305,16 @@ What is the net present value of the machine?
   > This ignores income taxes. The \$80,000 a year of added pretax cash flow is taxed at 25%, and the depreciation tax shield offsets only part of that tax.
 
 The initial outlay is the \$200,000 machine plus \$20,000 of working capital, \$220,000 in all. The annual after-tax cash flow is (\$150,000 - \$70,000) × (1 - 25%) + \$50,000 × 25% = \$60,000 + \$12,500 = \$72,500. NPV = \$72,500 × 3.169865 + \$20,000 × 0.683013 - \$220,000 = \$229,815 + \$13,660 - \$220,000 = \$23,475. Working capital is neither depreciated nor taxed: it goes out at the start and comes back at the end, so its cost is the time value of the money tied up.
+
+```drawing
+id: FIG-BAR-00292
+# Working capital goes out first and comes back last
+text: A timeline. Today: pays $220,000: $20,000 of it for inventory. End of Year 4: $20,000 comes back. A period: $72,500 a year after tax.
+timeline 0..4
+- 0 w=440 Today: pays $220,000 ;; $20,000 of it for inventory
+- 4 w=440 End of Year 4 ;; __$20,000__ comes back
+- span green 0..4 $72,500 a year after tax
+```
 
 </MultipleChoice>
 
@@ -305,6 +376,25 @@ The present value of an ordinary annuity of \$1 for four periods is 3.169865. Wh
 
 The tax shield depends on the deductions on the tax return. Each year's saving is 25% of that year's deduction: \$40,000, \$30,000, \$20,000, and \$10,000. Discounted at 10%, they are worth \$83,013. Straight-line deductions would save the same \$100,000 in total but would be worth only \$25,000 × 3.169865 = \$79,247, because more of the savings would come later. The \$130,000 of operating savings is part of the machine's cash flows but not of its tax shield.
 
+```drawing
+id: FIG-BAR-00293
+# The deductions on the tax return set the savings
+text: A table. 1, Deduction: $160,000; Tax saved, 25%: $40,000; Worth today: $36,364. 2, Deduction: 120,000; Tax saved, 25%: 30,000; Worth today: 24,793. 3, Deduction: 80,000; Tax saved, 25%: 20,000; Worth today: 15,026. 4, Deduction: 40,000; Tax saved, 25%: 10,000; Worth today: 6,830. Total, Deduction: $400,000; Tax saved, 25%: $100,000; Worth today: $83,013.
+table Year | Deduction | Tax saved, 25% | Worth today
+- 1 | $160,000 | $40,000 | $36,364
+- 2 | 120,000 | 30,000 | 24,793
+- 3 | 80,000 | 20,000 | 15,026
+- 4 | 40,000 | 10,000 | 6,830
+- (total) Total | $400,000 | $100,000 | $83,013
+[phone]
+table Year | Tax saved | Worth today
+- 1 | $40,000 | $36,364
+- 2 | 30,000 | 24,793
+- 3 | 20,000 | 15,026
+- 4 | 10,000 | 6,830
+- (total) Total | $100,000 | $83,013
+```
+
 </MultipleChoice>
 
 ---
@@ -317,7 +407,7 @@ $$
 0 = \sum_{t=1}^{n} \frac{CF_t}{(1 + IRR)^t} - C_0
 $$
 
-<Picture name="calculator-tape" />
+<Picture name="rate-finder" />
 
 Accept the project if its IRR exceeds the required rate of return, and reject it if the IRR is lower. When the cash flows are an even annuity, you can find the IRR from the annuity factor. For Polar Inc.'s project, the factor is \$50,000 ÷ \$15,000 = 3.3333. The five-year annuity factors are 3.3522 at 15% and 3.2743 at 16%, so the IRR is a little over 15% (about 15.2%). That beats the 10% required return, which agrees with the positive NPV.
 
@@ -385,6 +475,18 @@ Polar Inc. needs a pump for a process it will run indefinitely. Pump X costs \$5
 
 Pump X's costs have a present value of \$50,000 + \$8,000 × 2.486852 = \$69,895, an equivalent annual cost of \$69,895 ÷ 2.486852 = \$28,106. Pump Y's have a present value of \$106,132, an equivalent annual cost of \$106,132 ÷ 4.355261 = \$24,369. Comparing the present values directly would favor Pump X, but they cover different periods. Per year of service, Pump Y costs \$3,737 less, so Polar should choose it.
 
+```drawing
+id: FIG-BAR-00295
+# Spread over the years it lasts, Pump Y costs less
+text: Bars to compare. Pump X, for each of its three years: $28,106: $20,106 (its price) and $8,000 (operating cost). Pump Y, for each of its six years: $24,369: $18,369 (its price) and $6,000 (operating cost).
+stack max=28106 Pump X, for each of its three years: $28,106
+- gray 20106 $20,106 ;; Its price
+- dark 8000 $8,000 ;; Operating cost
+stack max=28106 Pump Y, for each of its six years: $24,369
+- green 18369 $18,369 ;; Its price
+- dark 6000 $6,000 ;; Operating cost
+```
+
 </MultipleChoice>
 
 ---
@@ -410,7 +512,7 @@ $$
 \text{Payback} = 2 + \frac{40{,}000 - 26{,}000}{16{,}000} = 2 + \frac{14{,}000}{16{,}000} = 2.875 \text{ years}
 $$
 
-<Picture name="calendar" />
+<Picture name="payback-hole" />
 
 Payback is simple and highlights how quickly cash comes back, which matters to a cash-constrained company and serves as a rough risk screen. Its weaknesses are just as clear: it ignores everything after the payback date, and the simple version ignores the time value of money. The **discounted payback period** fixes the second problem by using the present values of the cash flows, but it still ignores cash flows after payback.
 
@@ -507,6 +609,19 @@ Grizzly Industries is considering equipment that costs \$90,000, has a four-year
 
 Depreciation is (\$90,000 - \$10,000) ÷ 4 = \$20,000 a year, so average annual net income is \$32,000 - \$20,000 = \$12,000. The carrying amount falls from \$90,000 to \$10,000, an average of \$50,000. ARR = \$12,000 ÷ \$50,000 = 24%. Unlike NPV and IRR, ARR uses income rather than cash flows and ignores when the returns arrive.
 
+```drawing
+id: FIG-BAR-00297
+# The average investment is halfway down to salvage
+text: The amount invested in each year: $90,000 at the start, $70,000 after Year 1, $50,000 after Year 2, $30,000 after Year 3, and $10,000 after Year 4. The average is $50,000, and income of $12,000 on it is 24%.
+columns h=340 $
+- gray Start | 90000
+- gray Year 1 | 70000
+- green Year 2 | 50000
+- gray Year 3 | 30000
+- gray Year 4 | 10000
+small Income of $12,000 on an average of $50,000 is 24%.
+```
+
 </MultipleChoice>
 
 ---
@@ -557,6 +672,19 @@ If Polar chooses the projects that create the most value within its budget, what
 
 The profitability indexes are Cedar 1.40, Alder 1.30, Birch 1.25, and Dogwood 1.20. Taking projects in that order, Cedar and Alder use \$300,000, Birch (\$300,000) no longer fits, and Dogwood (\$200,000) uses the rest. Their total NPV is \$40,000 + \$60,000 + \$40,000 = \$140,000, more than any other combination that fits, including Alder and Birch (\$135,000). When projects cannot be split, the PI ranking is a starting point; the test is the largest total NPV the budget can buy.
 
+```drawing
+id: FIG-BAR-00298
+# Three projects fill the budget with the most value
+text: Bars to compare. Cedar, Alder, and Dogwood add $140,000: Cedar ($40,000), Alder ($60,000) and Dogwood ($40,000). Alder and Birch add $135,000: Alder ($60,000) and Birch ($75,000).
+stack max=500000 Cedar, Alder, and Dogwood add $140,000
+- green 100000 Cedar ;; $40,000
+- green 200000 Alder ;; $60,000
+- green 200000 Dogwood ;; $40,000
+stack max=500000 Alder and Birch add $135,000
+- gray 200000 Alder ;; $60,000
+- gray 300000 Birch ;; $75,000
+```
+
 </MultipleChoice>
 
 ---
@@ -598,7 +726,7 @@ EVA = NOPAT - (WACC × invested capital) = \$900,000 - \$660,000 = \$240,000. NO
 
 ### EVA Versus Return on Investment {/* #eva-versus-return-on-investment */}
 
-<Picture name="boss" />
+<Picture name="manager-says-no" />
 
 Many companies judge division managers by **return on investment** (ROI), a percentage such as NOPAT divided by invested capital. ROI is easy to compare across divisions of different sizes, but it can steer a manager away from investments the company wants. A manager whose division already earns a high ROI will turn down a project that earns more than the cost of capital but less than the division's current return, because taking it would pull the average down.
 
@@ -641,6 +769,21 @@ Kodiak Partners' Eastern division earns NOPAT of \$900,000 on invested capital o
 
 The project's 13% return exceeds Kodiak's 10% cost of capital, so it adds value: the division's EVA rises from \$900,000 - \$600,000 = \$300,000 to \$1,160,000 - \$800,000 = \$360,000. But it earns less than the division's current 15% ROI, so it drags ROI down to 14.5%. A manager paid on ROI rejects a project the company would want, which is the goal-congruence problem that EVA avoids.
 
+```drawing
+id: FIG-BAR-00300
+# The project lowers ROI but raises EVA
+text: A table. NOPAT, Now: $900,000; With the project: $1,160,000. Invested capital, Now: $6,000,000; With the project: $8,000,000. Return on investment, Now: 15%; With the project: 14.5%. Economic value added, Now: $300,000; With the project: $360,000.
+table Eastern division | Now | With the project
+- NOPAT | $900,000 | $1,160,000
+- Invested capital | $6,000,000 | $8,000,000
+- Return on investment | 15% | __=yellow 14.5%__
+- Economic value added | $300,000 | __$360,000__
+[phone]
+table Division | Now | After
+- ROI | 15% | __=yellow 14.5%__
+- EVA | $300,000 | __$360,000__
+```
+
 </MultipleChoice>
 
 ---
@@ -678,13 +821,30 @@ Which of the following capital budgeting methods ignores the time value of money
 
 Of the common methods, only the accounting rate of return fails both tests: it uses accounting income and does no discounting. Simple payback fails only the first (it ignores the time value of money but uses cash), and EVA only the second (it uses NOPAT but charges for capital at the WACC). NPV, IRR, discounted payback, and the profitability index use discounted cash flows.
 
+```drawing
+id: FIG-BAR-00301
+# Only one method fails both tests
+text: A table. Accounting rate of return, Time value of money: Ignored; Cash or income: Income. Simple payback, Time value of money: Ignored; Cash or income: Cash. EVA, Time value of money: In the charge for capital; Cash or income: Income. NPV and IRR, Time value of money: Discounted; Cash or income: Cash.
+table Method | Time value of money | Cash or income
+- Accounting rate of return | __Ignored__ | __Income__
+- Simple payback | Ignored | Cash
+- EVA | In the charge for capital | Income
+- NPV and IRR | Discounted | Cash
+[phone]
+table Method | Time value | Uses
+- Accounting rate // of return | __Ignored__ | __Income__
+- Payback | Ignored | Cash
+- EVA | Charged | Income
+- NPV, IRR | Discounted | Cash
+```
+
 </MultipleChoice>
 
 ---
 
 ## Relevant Costs: Make, Buy, or Replace {/* #relevant-costs-make-buy-or-replace */}
 
-<Picture name="signpost" />
+<Picture name="make-or-buy" />
 
 Make-or-buy and system replacement decisions use the same principle: only **differential (incremental)** costs and revenues matter. Sunk costs, and fixed costs that will be incurred whichever option is chosen, are irrelevant.
 
@@ -747,6 +907,24 @@ Panda Industries plans to replace its warehouse system. The new system costs \$1
   > This treats the \$5,000 tax effect as a cost, as if the sale produced a taxable gain. Selling below book value produces a deductible loss, which saves tax.
 
 The initial outlay is the cost of the new system less the after-tax proceeds from selling the old one. The sale brings in \$30,000, and the \$20,000 loss (\$50,000 - \$30,000) saves \$20,000 × 25% = \$5,000 of tax, so the old system contributes \$35,000. The net outlay is \$180,000 - \$35,000 = \$145,000. The old system's book value is sunk except for this tax effect, and the \$12,000 consultant's fee is sunk entirely.
+
+```drawing
+id: FIG-BAR-00303
+# The old system pays part of the way
+text: A running total: New system, $180,000; sale of the old one, minus $30,000; tax saved on the loss, minus $5,000; net outlay, $145,000.
+bridge h=360 min=100000 $
+- (start) New system | 180000
+- Sale of // the old one | -30000
+- Tax saved // on the loss | -5000
+- (total) Net outlay | 145000
+small The columns start at $100,000.
+[phone]
+table | Amount
+- New system | $180,000
+- Sale of the old one | (30,000)
+- Tax saved on the loss | (5,000)
+- (total) Net outlay | $145,000
+```
 
 </MultipleChoice>
 
@@ -812,6 +990,8 @@ A lease-or-buy analysis compares the cost of leasing an asset with the cost of b
 | Maintenance | Often included in the lease | Buyer's responsibility |
 | Obsolescence risk | Borne by the lessor | Borne by the buyer |
 
+<Picture name="lease-or-buy-van" />
+
 **Decision approach:** Discount the after-tax cash flows of each alternative and choose the one with the **lower present value of cost**. Because leasing is a substitute for borrowing, the usual discount rate is the **after-tax cost of debt**.
 
 **Example (Sloth Security):** Sloth Security needs equipment that costs \$100,000, has a five-year life, and has no salvage value. It can lease the equipment for \$24,000 a year, paid at the end of each year, or buy it with a five-year loan at 8%. Its tax rate is 25%, so its after-tax cost of debt is 8% × (1 - 0.25) = 6%. The five-year annuity factor at 6% is 4.2124.
@@ -835,6 +1015,18 @@ Sloth Security can lease delivery vans for \$50,000 a year for four years, paid 
   > This discounts the full \$50,000 payments. Lease payments are deductible, so each one costs Sloth only \$37,500 after tax.
 
 The after-tax lease payment is \$50,000 × 75% = \$37,500. Because leasing is a substitute for borrowing, the discount rate is the after-tax cost of debt, 8% × 75% = 6%. The present value of the after-tax cost of leasing is \$37,500 × 3.465106 = \$129,941. Sloth would compare it with the present value of the after-tax cost of buying, discounted at the same 6%, and choose the lower.
+
+```drawing
+id: FIG-BAR-00306
+# Tax takes a quarter off both the payment and the rate
+text: Bars to compare. Each lease payment: $37,500 (after tax) and $12,500 (tax saved). The discount rate: 6% (after-tax cost of debt) and 2% (tax saved).
+stack max=50000 Each lease payment
+- green 37500 $37,500 ;; After tax
+- (hatch) 12500 $12,500 ;; Tax saved
+stack max=8 The discount rate
+- green 6 6% ;; After-tax cost of debt
+- (hatch) 2 2% ;; Tax saved
+```
 
 </MultipleChoice>
 
@@ -888,6 +1080,17 @@ Polar Inc. holds a European call option and a European put option on the same st
   > Dividends lower the stock price when they are paid, which lowers the value of the call and raises the value of the put.
 
 Most inputs move calls and puts in opposite directions, because a call pays off when the stock rises and a put when it falls. A higher stock price, a higher risk-free rate, and lower expected dividends help the call and hurt the put. Volatility is the exception: it raises the value of both, because the holder of either option gains from a large move in its favor and can lose no more than the premium if the move goes the other way.
+
+```drawing
+id: FIG-BAR-00308
+# Volatility lifts both the call and the put
+text: A table. Stock price, Call: More; Put: Less. Risk-free rate, Call: More; Put: Less. Expected dividends, Call: Less; Put: More. Volatility, Call: More; Put: More.
+table A rise in | Call | Put
+- Stock price | More | Less
+- Risk-free rate | More | Less
+- Expected dividends | Less | More
+- Volatility | __More__ | __More__
+```
 
 </MultipleChoice>
 
@@ -954,7 +1157,7 @@ Grizzly Industries is choosing between two mutually exclusive projects. Each cos
 | IRR | 13.6% | 17.7% | Beta |
 | Payback | 2.83 years | 3.56 years | Alpha |
 
-<Picture name="coins" />
+<Picture name="alpha-beta-plans" />
 
 Alpha pays back faster because its cash flows come early. Beta's larger later cash flows create far more value even after discounting. Because the projects are mutually exclusive, **Grizzly Industries should choose Project Beta**. This is the classic exam scenario showing why payback should not override NPV.
 
@@ -993,6 +1196,19 @@ At Kodiak Partners' 10% required return, two mutually exclusive \$300,000 projec
   > A higher rate shrinks cash flows in Years 4 and 5 far more than those in Years 1 and 2, so the project whose cash arrives late is the more sensitive.
 
 A cash flow received in year $t$ is divided by $(1 + r)^t$, so raising the rate cuts the value of distant cash flows the most. Late's NPV falls further than Early's, and its small lead at 10% is likely to disappear: Early may well have the higher NPV at 14%. That is why a project whose cash arrives late deserves a careful look at the discount rate before it is chosen.
+
+```drawing
+id: FIG-BAR-00310
+# A higher rate takes the most from the latest cash
+text: What present value loses when the rate goes from 10% to 14%, by the year of the cash: 3.5% for Year 1, 6.9% for Year 2, 10.2% for Year 3, 13.3% for Year 4, and 16.4% for Year 5.
+columns h=340 %
+- gray Year 1 | 3.5%
+- gray Year 2 | 6.9%
+- gray Year 3 | 10.2%
+- green Year 4 | 13.3%
+- green Year 5 | 16.4%
+small What present value loses, by the year of the cash, when the rate goes from 10% to 14%.
+```
 
 </MultipleChoice>
 
@@ -1036,6 +1252,17 @@ What is the most Panda should pay for the note?
 
 The note's value is the present value of both streams at Panda's 8% required return: the five interest payments, an ordinary annuity, and the single face payment at the end of Year 5. \$20,000 × 3.992710 + \$200,000 × 0.680583 = \$79,854 + \$136,117 = \$215,971. The note pays 10% on its face, more than the 8% Panda requires, so it is worth more than its face amount.
 
+```drawing
+id: FIG-BAR-00311
+# A note that pays more than 8% is worth more than its face
+text: Bars to compare. Worth at 8%: $215,971: $79,854 (interest, five payments) and $136,117 (face amount, in Year 5). Face amount: $200,000.
+stack max=215971 Worth at 8%: $215,971
+- gray 79854 $79,854 ;; Interest, five payments
+- green 136117 $136,117 ;; Face amount, in Year 5
+stack max=215971 Face amount
+- gray 200000 $200,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00322">
@@ -1053,6 +1280,25 @@ Grizzly Industries is considering a \$180,000 investment that would return \$50,
 
 With even cash flows, the IRR is the rate whose annuity factor equals the investment divided by the annual cash flow: \$180,000 ÷ \$50,000 = 3.6. The five-year factor at 12% is 3.604776, so the IRR is just over 12%. NPV at the 10% required return is \$189,539 - \$180,000 = \$9,539. The two measures agree: the IRR exceeds the required return, and the NPV is positive.
 
+```drawing
+id: FIG-BAR-00312
+# Net present value crosses zero just past 12%
+text: The investment's net present value at three rates: $9,539 at 10%, $239 at 12%, and minus $8,346 at 14%. The line crosses zero just past 12%, which is the internal rate of return.
+chart h=480 x=10..14 y=-10000..15000:5000 $ xt="10 10%, 12 12%, 14 14%"
+- line green 10,9539 12,239 14,-8346
+- dot dark 10,9539 at=10.15,12500 ;; $9,539
+- dot green 12,239 at=12.15,2700 ;; $239
+- dot dark 14,-8346 at=13.1,-7400 ;; -$8,346
+small Net present value, by discount rate
+[phone]
+chart h=480 x=10..14 y=-10000..15000:5000 $ xt="10 10%, 12 12%, 14 14%"
+- line green 10,9539 12,239 14,-8346
+- dot dark 10,9539 at=10.15,12500 ;; $9,539
+- dot green 12,239 at=12.15,2700 ;; $239
+- dot dark 14,-8346 at=11.5,-7400 ;; -$8,346
+small Net present value, by discount rate
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00323">
@@ -1069,6 +1315,20 @@ Cub Entertainment is considering a \$120,000 video system with a four-year life 
   > This uses the after-tax savings of \$37,500 but leaves out the \$7,500 of tax saved each year by depreciation.
 
 Depreciation is \$120,000 ÷ 4 = \$30,000 a year. The annual after-tax cash flow is \$50,000 × (1 - 25%) + \$30,000 × 25% = \$37,500 + \$7,500 = \$45,000. Because the cash flows are even, payback is \$120,000 ÷ \$45,000 = 2.67 years. Simple payback does not discount, so the 10% required return is not needed.
+
+```drawing
+id: FIG-BAR-00313
+# At $45,000 a year, the cost is back during Year 3
+text: A timeline. Today: Pays $120,000. Year 1: $45,000. Year 2: $90,000. 2.67 years: $120,000. Year 3: $135,000. Year 4: $180,000. Each amount is the cash brought in so far.
+timeline 0..4
+- 0 Today ;; Pays $120,000
+- 1 Year 1 ;; $45,000
+- 2 Year 2 ;; $90,000
+- 2.67 ^ __2.67 years__ ;; $120,000
+- 3 Year 3 ;; $135,000
+- 4 Year 4 ;; $180,000
+small Each amount is the cash brought in so far.
+```
 
 </MultipleChoice>
 
@@ -1103,6 +1363,16 @@ Kodiak Partners' Western division has invested capital of \$5,000,000, financed 
   > The division needs NOPAT of \$150,000 + 10% × \$5,000,000 = \$650,000, which requires EBIT of \$650,000 ÷ 0.75 = \$866,667.
 
 EVA = NOPAT - (WACC × invested capital), so the NOPAT needed is \$150,000 + \$500,000 = \$650,000. NOPAT = EBIT × (1 - tax rate), so EBIT must be \$650,000 ÷ 0.75 = \$866,667. Check: \$866,667 × 75% = \$650,000, and \$650,000 - \$500,000 = \$150,000.
+
+```drawing
+id: FIG-BAR-00315
+# EBIT has to cover the tax, the capital, and the target
+text: A bar. The EBIT needed: $866,667: $216,667 (tax at 25%), $500,000 (10% on the capital) and $150,000 (EVA).
+stack max=866667 The EBIT needed: $866,667
+- gray 216667 $216,667 ;; Tax at 25%
+- gray 500000 $500,000 ;; 10% on the capital
+- green 150000 $150,000 ;; EVA
+```
 
 </MultipleChoice>
 
@@ -1154,5 +1424,22 @@ Bear Co. holds a European put option on Polar Inc.'s common stock. Holding all o
   > Dividends lower the stock price when they are paid, which helps the holder of a put. Lower expected dividends therefore lower the put's value.
 
 The usual rules for how each input moves an option's value are stated for a call. A put pays off when the stock falls below the exercise price, so most inputs move it the other way: a higher exercise price, a lower stock price, a lower risk-free rate, and higher expected dividends all raise a put's value. Volatility is the exception: it raises the value of both.
+
+```drawing
+id: FIG-BAR-00318
+# A higher exercise price lifts the put's whole payoff
+text: What a put pays at expiration. It pays the exercise price less the stock price, and nothing once the stock is above the exercise price. With a higher exercise price, the whole line moves up and to the right, so the put pays more at every stock price below the higher exercise price.
+chart h=440 x=0..100 y=0..80:100 xt="0 Stock at zero, 50 Exercise price, 75 Higher price"
+- line gray 0,50 50,0 100,0
+- line green 0,75 75,0 100,0
+- note 52,48 ;; Pays more with the higher price
+small What the put pays at expiration, by the stock's price
+[phone]
+chart h=440 x=0..100 y=0..80:100 xt="50 Old, 75 Higher"
+- line gray 0,50 50,0 100,0
+- line green 0,75 75,0 100,0
+- note 48,56 ;; Pays more
+small What the put pays at expiration, by the stock's price, with the old and the higher exercise price
+```
 
 </MultipleChoice>

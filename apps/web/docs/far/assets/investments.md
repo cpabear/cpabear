@@ -89,6 +89,26 @@ Grizzly Inc. holds a portfolio of bonds, bought at par and classified as trading
 
 Trading securities are remeasured to fair value at each reporting date, and the change since the last remeasurement goes to net income. Grizzly's carrying amount before the Year 2 remeasurement was \$260,000 + \$40,000 = \$300,000, so the Year 2 unrealized holding gain is \$310,000 - \$300,000 = \$10,000. The \$15,000 of interest is reported separately as interest income and does not affect the holding gain.
 
+```drawing
+id: FIG-FAR-00748
+# The bond that Grizzly bought is not a gain
+text: A running total: Fair value, Year 1, $260,000; new bond, plus $40,000; before the remeasurement, $300,000; gain, plus $10,000; fair value, Year 2, $310,000.
+bridge h=360 min=200000 $
+- (start) Fair value, // Year 1 | 260000
+- New bond | +40000
+- (total) Before the // remeasurement | 300000
+- Gain | +10000
+- (total) Fair value, // Year 2 | 310000
+small The columns start at $200,000.
+[phone]
+table | Amount
+- Fair value, Year 1 | $260,000
+- New bond | 40,000
+- (total) Before the remeasurement | $300,000
+- Gain | 10,000
+- (total) Fair value, Year 2 | $310,000
+```
+
 </MultipleChoice>
 
 ### Available-for-Sale Securities {/* #available-for-sale-securities */}
@@ -209,6 +229,15 @@ Dr. Cash[a] 204,000
 
 Net income includes the \$4,000 gain, and OCI includes the \$10,000 reversal of the Year 1 loss, so the bonds add \$14,000 to Year 2 comprehensive income, the rise in their value from \$190,000 to \$204,000.
 
+```drawing
+id: FIG-FAR-00750
+# Only the part above cost is a gain in net income
+text: A bar. From $190,000 at the end of Year 1 to $204,000: $10,000 (Year 1's loss comes back: OCI) and $4,000 (above cost: net income).
+stack max=14000 From $190,000 at the end of Year 1 to $204,000
+- gray 10000 $10,000 ;; Year 1's loss // comes back: OCI
+- green 4000 $4,000 ;; Above cost: // net income
+```
+
 </MultipleChoice>
 
 ### Held-to-Maturity Securities {/* #held-to-maturity-securities */}
@@ -328,6 +357,26 @@ On January 1, Year 1, Panda Industries paid \$417,318, a price that yields 5%, f
 
 Held-to-maturity securities are reported at amortized cost less an allowance for lifetime expected credit losses. Year 1 interest income is \$417,318 × 5% = \$20,866, and the cash interest is \$400,000 × 6% = \$24,000, so \$3,134 of premium is amortized and amortized cost is \$414,184. Less the \$4,000 allowance, the bonds are reported at \$410,184. The \$405,000 fair value is not used, because held-to-maturity securities are not remeasured to fair value.
 
+```drawing
+id: FIG-FAR-00752
+# Two amounts come off the price, and fair value is not one
+text: A running total: Price paid, $417,318; premium amortized, minus $3,134; amortized cost, $414,184; allowance, minus $4,000; balance sheet, $410,184.
+bridge h=360 min=400000 $
+- (start) Price paid | 417318
+- Premium // amortized | -3134
+- (total) Amortized // cost | 414184
+- Allowance | -4000
+- (total) Balance // sheet | 410184
+small The columns start at $400,000.
+[phone]
+table | Amount
+- Price paid | $417,318
+- Premium amortized | (3,134)
+- (total) Amortized cost | $414,184
+- Allowance | (4,000)
+- (total) Balance sheet | $410,184
+```
+
 </MultipleChoice>
 
 ### Available-for-Sale Bonds Bought at a Discount or Premium {/* #available-for-sale-bonds-bought-at-a-discount-or-premium */}
@@ -369,6 +418,15 @@ On January 1, Year 1, Panda Industries paid \$478,938, a price that yields 6%, f
   > This measures the gain from the \$478,938 purchase price. Part of the rise in value is the \$3,736 of discount amortization, which is already reported as interest income.
 
 Interest income on an available-for-sale bond is measured on amortized cost, just as for a held-to-maturity bond: \$478,938 × 6% = \$28,736. The cash interest is \$500,000 × 5% = \$25,000, so \$3,736 of discount is amortized, and amortized cost at December 31, Year 1, is \$482,674. The unrealized holding gain is fair value minus amortized cost: \$490,000 - \$482,674 = \$7,326, recorded in OCI. The bonds are reported at their \$490,000 fair value.
+
+```drawing
+id: FIG-FAR-00753
+# Part of the $11,062 rise is already in interest income
+text: A bar. From $478,938 to $490,000: $3,736 (discount amortized: interest income) and $7,326 (unrealized gain: OCI).
+stack max=11062 From $478,938 to $490,000
+- gray 3736 $3,736 ;; Discount amortized: // interest income
+- green 7326 $7,326 ;; Unrealized gain: // OCI
+```
 
 </MultipleChoice>
 
@@ -514,6 +572,18 @@ At December 31, Year 1, Panda Industries' available-for-sale bonds had an amorti
 
 At December 31, Year 2, amortized cost is \$488,000 - \$460,000 = \$28,000 above fair value. The credit loss is amortized cost less the present value of the expected cash flows, \$488,000 - \$470,000 = \$18,000. It is less than \$28,000, so all of it goes to net income through the allowance. The other \$10,000 is the loss that belongs in accumulated other comprehensive income, which had a \$3,000 gain, so OCI for Year 2 is a \$13,000 loss.
 
+```drawing
+id: FIG-FAR-00756
+# Year 2's loss in OCI also takes back Year 1's gain
+text: Bars to compare. Below amortized cost at the end of Year 2: $28,000: $18,000 (credit loss: net income) and $10,000 (the rest: a loss in AOCI). Year 2's other comprehensive loss: $13,000: $3,000 (Year 1's gain) and $10,000.
+stack max=28000 Below amortized cost at the end of Year 2: $28,000
+- dark 18000 $18,000 ;; Credit loss: net income
+- green 10000 $10,000 ;; The rest: a loss in AOCI
+stack max=28000 Year 2's other comprehensive loss: __$13,000__
+- gray 3000 $3,000 ;; Year 1's gain
+- green 10000 $10,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01548">
@@ -530,6 +600,18 @@ Bear Co. holds available-for-sale bonds that it bought at par for \$400,000. At 
   > This sends the whole rise in fair value to net income. The first \$10,000 of it reverses the part of the Year 1 decline that was in OCI.
 
 The allowance on an available-for-sale bond is the smaller of the credit loss and the amount by which fair value is below amortized cost. At December 31, Year 2, the bonds are \$400,000 - \$388,000 = \$12,000 below amortized cost, so the allowance goes from \$30,000 to \$12,000, and the \$18,000 is a reversal of credit loss expense in net income. The other \$10,000 of the rise in fair value goes to OCI and removes the unrealized loss recorded there in Year 1.
+
+```drawing
+id: FIG-FAR-00757
+# The allowance cannot be more than the drop below cost
+text: Bars to compare. End of Year 1: $40,000 below amortized cost: $30,000 (allowance) and $10,000 (AOCI). End of Year 2: only $12,000 below: $12,000 (allowance) and $18,000 reversed in net income.
+stack max=40000 End of Year 1: $40,000 below amortized cost
+- dark 30000 $30,000 ;; Allowance
+- gray 10000 $10,000 ;; AOCI
+stack max=40000 End of Year 2: only $12,000 below
+- dark 12000 $12,000 ;; Allowance
+- (hatch) 18000 __$18,000__ reversed in net income
+```
 
 </MultipleChoice>
 
@@ -673,6 +755,22 @@ On January 1, Year 1, Bear Co. bought three-year bonds at par for \$200,000 and 
 
 At maturity, fair value and amortized cost are both the \$200,000 face amount, so the unrealized loss closes by itself. OCI is (\$9,000) in Year 1, \$5,000 in Year 2, and \$4,000 in Year 3, which adds up to zero. Nothing is reclassified, and over the three years, Bear's net income from the bonds is only the interest.
 
+```drawing
+id: FIG-FAR-00760
+# The gap closes by itself when the bonds mature
+text: A line chart of the bonds over three years. Amortized cost stays at $200,000. Fair value falls to $191,000 at the end of Year 1, rises to $196,000 at the end of Year 2, and is back at $200,000 when the issuer pays at the end of Year 3, so Year 3's rise is $4,000.
+chart h=480 x=0..3.4 y=188000..204000:4000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3"
+- line gray 0,200000 3,200000 at=1.1,202000 ;; Amortized cost
+- line green 0,200000 1,191000 2,196000 3,200000 at=1.35,190000 ;; Fair value
+- span 2,200000 2,196000 dx=0 anchor=end ;; $4,000
+[phone]
+table At the end of | Fair value | OCI
+- Year 1 | $191,000 | ($9,000)
+- Year 2 | 196,000 | 5,000
+- Year 3, paid in full | 200,000 | __4,000__
+- (total) Three years | | $0
+```
+
 </MultipleChoice>
 
 ### Transfers Between Categories {/* #transfers-between-categories */}
@@ -771,6 +869,23 @@ Dr. Unrealized holding loss (net income)[lo] 9,000
 
 The rise to \$245,000 by December 31 is a \$4,000 trading gain, so Year 2 net income includes a net loss of \$9,000 - \$4,000 = \$5,000. That is the whole decline from \$250,000 to \$245,000, because none of it reached net income before the transfer.
 
+```drawing
+id: FIG-FAR-00762
+# The move to trading brings the old loss into net income
+text: A table. Year 1: down to $238,000, OCI: ($12,000). June 30: moved at $241,000, OCI: 12,000; Net income: ($9,000). December 31: up to $245,000, Net income: 4,000. Since the purchase, OCI: $0; Net income: ($5,000).
+table | OCI | Net income
+- Year 1: down to $238,000 | ($12,000) |
+- June 30: moved at $241,000 | 12,000 | ($9,000)
+- December 31: up to $245,000 | | 4,000
+- (total) Since the purchase | $0 | __($5,000)__
+[phone]
+table | OCI | Net income
+- Year 1 | ($12,000) |
+- June 30, moved | 12,000 | ($9,000)
+- December 31 | | 4,000
+- (total) Total | $0 | __($5,000)__
+```
+
 </MultipleChoice>
 
 ### Accrued Interest Purchased Between Interest Dates {/* #accrued-interest-purchased-between-interest-dates */}
@@ -859,6 +974,23 @@ What amount should Bear report as net unrealized holding gains in net income for
   > The \$8,000 gain on the trading bonds and the \$12,000 gain on the stock go to net income.
 
 Unrealized gains and losses go to net income for trading debt securities and for equity securities with readily determinable fair values: \$8,000 + \$12,000 = \$20,000. The \$15,000 gain on the available-for-sale bonds goes to other comprehensive income, and the held-to-maturity bonds stay at their \$150,000 amortized cost.
+
+```drawing
+id: FIG-FAR-00763
+# Four changes in value, and only two reach net income
+text: A table. Trading bonds, Change: $8,000; Where it goes: Net income. Available-for-sale bonds, Change: 15,000; Where it goes: OCI. Held-to-maturity bonds, Change: (9,000); Where it goes: Not recorded. Common stock, Change: 12,000; Where it goes: Net income.
+table Investment | Change | Where it goes
+- Trading bonds | $8,000 | __Net income__
+- Available-for-sale bonds | 15,000 | OCI
+- Held-to-maturity bonds | (9,000) | Not recorded
+- Common stock | 12,000 | __Net income__
+[phone]
+table | Change | Goes to
+- Trading | $8,000 | __Net income__
+- Available-for-sale | 15,000 | OCI
+- Held-to-maturity | (9,000) | Nowhere
+- Common stock | 12,000 | __Net income__
+```
 
 </MultipleChoice>
 
@@ -1016,6 +1148,18 @@ Bear Co. owns 40% of Polar Co.'s common stock and uses the equity method. The in
 
 Bear's share of the Year 2 loss is \$120,000 (40% × \$300,000). With no guarantee or commitment, Bear recognizes only \$100,000, which brings the investment to zero, and tracks the other \$20,000. In Year 3, Bear's \$60,000 share of income (40% × \$150,000) first covers the \$20,000, so Bear recognizes \$40,000 of equity in earnings, and the investment's carrying amount is \$40,000 at December 31, Year 3.
 
+```drawing
+id: FIG-FAR-00765
+# Year 3's income first covers the loss that was left out
+text: Bars to compare. Bear's share of the Year 2 loss: $120,000: $100,000 (recorded, down to zero) and $20,000 (left out). Bear's share of Year 3 income: $60,000: $20,000 (covers it) and $40,000 (equity in earnings).
+stack max=120000 Bear's share of the Year 2 loss: $120,000
+- gray 100000 $100,000 ;; Recorded, down to zero
+- (hatch) 20000 $20,000 ;; Left out
+stack max=120000 Bear's share of Year 3 income: $60,000
+- (hatch) 20000 $20,000 ;; Covers it
+- green 40000 $40,000 ;; Equity in earnings
+```
+
 </MultipleChoice>
 
 #### Losses Beyond the Common Stock {/* #losses-beyond-the-common-stock */}
@@ -1108,6 +1252,16 @@ Bear Co. owns 25% of Polar Co.'s common stock and uses the equity method. Unrela
 
 An investor's share of earnings is computed after the investee's cumulative preferred dividends, declared or not: 25% × (\$500,000 - \$60,000) = \$110,000. Bear also records its \$10,000 share of Polar's OCI (25% × \$40,000) in its own OCI. Both amounts increase the investment, by \$120,000 in total, and no dividends reduce it.
 
+```drawing
+id: FIG-FAR-00768
+# Preferred dividends come off first, declared or not
+text: A bar. Polar's net income: $500,000: $60,000 (preferred), $110,000 (Bear's 25%) and $330,000 (the other common stockholders).
+stack max=500000 Polar's net income: $500,000
+- dark 60000 $60,000 ;; Preferred
+- green 110000 $110,000 ;; Bear's 25%
+- gray 330000 $330,000 ;; The other common stockholders
+```
+
 </MultipleChoice>
 
 ### Excess of Cost Over Book Value {/* #excess-of-cost-over-book-value */}
@@ -1174,6 +1328,18 @@ On January 1, Year 2, Bear Co. paid \$1,000,000 for 40% of Polar Co.'s common st
 
 Bear's \$1,000,000 cost exceeds its \$800,000 share of Polar's book value (40% × \$2,000,000) by \$200,000: \$40,000 for inventory (40% × \$100,000), \$100,000 for land (40% × \$250,000), and \$60,000 of goodwill. The inventory excess is expensed as Polar sells the inventory, all of it in Year 2. The land excess and the goodwill are not amortized. Equity in earnings is \$120,000 - \$40,000 = \$80,000, and the year-end carrying amount is \$1,000,000 + \$80,000 - \$32,000 = \$1,048,000.
 
+```drawing
+id: FIG-FAR-00770
+# Only the inventory's extra cost is used up in Year 2
+text: A table. Inventory, all sold, Amount: $40,000; Year 2 expense: $40,000. Land, Amount: 100,000; Year 2 expense: 0. Goodwill, Amount: 60,000; Year 2 expense: 0. Total, Amount: $200,000; Year 2 expense: $40,000. 40% of $300,000, less $40,000, is $80,000.
+table What Bear paid extra for | Amount | Year 2 expense
+- Inventory, all sold | $40,000 | __$40,000__
+- Land | 100,000 | 0
+- Goodwill | 60,000 | 0
+- (total) Total | $200,000 | $40,000
+small 40% of $300,000, less $40,000, is $80,000.
+```
+
 </MultipleChoice>
 
 #### Intra-Entity Profits {/* #intra-entity-profits */}
@@ -1205,6 +1371,17 @@ Grizzly Inc. owns 40% of Kodiak Corp.'s common stock, bought at book value, and 
   > This makes no elimination, as if only sales by the investor to the investee mattered. Intra-entity profit is eliminated for upstream and downstream sales alike.
 
 Kodiak's gross profit rate on the sales is 40% (\$60,000 ÷ \$150,000), so the \$50,000 of goods Grizzly still holds carries \$20,000 of unrealized profit. Grizzly eliminates its 40% share, \$8,000: equity in earnings is 40% × \$400,000 - \$8,000 = \$152,000. The \$40,000 of dividends Grizzly receives reduces the investment, not equity in earnings, and the \$8,000 is recognized in Year 3 if Grizzly sells the goods then.
+
+```drawing
+id: FIG-FAR-00771
+# Grizzly holds back its share of the profit on unsold goods
+text: A bar. The $50,000 of goods that Grizzly still holds: $30,000 (their cost to Kodiak), $8,000 (40% of the profit) and $12,000 (60%). 40% of $400,000, less $8,000, is $152,000.
+stack max=50000 The $50,000 of goods that Grizzly still holds
+- gray 30000 $30,000 ;; Their cost to Kodiak
+- green 8000 $8,000 ;; 40% of // the profit
+- gray 12000 $12,000 ;; 60%
+small 40% of $400,000, less $8,000, is $152,000.
+```
 
 </MultipleChoice>
 
@@ -1238,6 +1415,19 @@ In Year 1, Bear Co. bought 10% of Polar Co.'s common stock for \$160,000 and mea
   > This records 30% of Polar's income for the whole year. The equity method applies prospectively from July 1, when Bear obtained significant influence, and earlier periods are not restated.
 
 When an investment becomes qualified for the equity method, the investor adds the cost of the new shares to the carrying amount of the shares it already holds and applies the equity method from that date. Bear's basis is \$200,000 + \$400,000 = \$600,000, exactly 30% of Polar's \$2,000,000 of net assets, so there is no excess to amortize. Bear then adds \$45,000 (30% × \$300,000 × 6/12) and subtracts \$12,000 (30% × \$40,000): \$600,000 + \$45,000 - \$12,000 = \$633,000. The change in the first shares' fair value before July 1 is already in net income.
+
+```drawing
+id: FIG-FAR-00772
+# The equity method starts on July 1, with the whole stake
+text: A timeline of Year 2. Until July 1, Bear carries its 10% at fair value. On July 1, the equity method starts with $200,000 + $400,000. Then come 30% of six months of income, $45,000, and a $12,000 dividend on December 1, which leaves $633,000 on December 31.
+timeline 0..12
+- year gray 0..12 Year 2
+- 6 w=420 July 1 ;; $200,000 + $400,000
+- 11 ^ w=420 December 1 ;; Dividend: -$12,000
+- 12 w=300 December 31 ;; __$633,000__
+- span gray 0..6 10%, at fair value
+- span green 6..12 30% of income: $45,000
+```
 
 </MultipleChoice>
 
@@ -1403,6 +1593,18 @@ Cub receives 20,000 × \$50 = \$1,000,000, and Grizzly's share falls to 30,000 �
 | **Gain** | **\$150,000** |
 
 The new investors paid \$50 a share for a company whose net assets were \$20 a share, so part of what they paid went to the shares that Grizzly already had. Grizzly still has significant influence, so it continues the equity method with \$750,000.
+
+```drawing
+id: FIG-FAR-00777
+# A smaller share of a larger company
+text: Bars to compare. Before: 30% of $2,000,000: $600,000 (Grizzly) and $1,400,000 (others). After: 25% of $3,000,000: $750,000 (Grizzly) and $2,250,000 (others).
+stack max=3000000 Before: 30% of $2,000,000
+- green 600000 $600,000 ;; Grizzly
+- gray 1400000 $1,400,000 ;; Others
+stack max=3000000 After: 25% of $3,000,000
+- green 750000 $750,000 ;; Grizzly
+- gray 2250000 $2,250,000 ;; Others
+```
 
 </MultipleChoice>
 
@@ -1662,6 +1864,17 @@ Dr. Impairment loss on AFS securities[lo] 30,000
 
 The bonds' new amortized cost is \$270,000, and the \$12,000 credit loss estimate does not change the amount recognized.
 
+```drawing
+id: FIG-FAR-00781
+# The plan to sell leaves nothing for OCI
+text: Bars to compare. If Kodiak could wait for the bonds to recover: $12,000 (net income) and $18,000 (OCI). Kodiak intends to sell them: $30,000 (all of it: net income).
+stack max=30000 If Kodiak could wait for the bonds to recover
+- dark 12000 $12,000 ;; Net income
+- gray 18000 $18,000 ;; OCI
+stack max=30000 Kodiak intends to sell them
+- green 30000 $30,000 ;; All of it: net income
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00283">
@@ -1716,6 +1929,25 @@ In Year 1, Kodiak Corp. paid \$300,000 for shares of Cub Entertainment, a privat
 
 Under the measurement alternative, the carrying amount is cost, plus or minus observable price changes, less impairment. Kodiak's shares were carried at \$330,000 after the Year 1 observable price change. When the qualitative assessment indicates impairment, the entity estimates fair value and writes the security down to it, with the loss in net income: \$330,000 - \$250,000 = \$80,000. The undiscounted cash flows play no part in the measurement.
 
+```drawing
+id: FIG-FAR-00783
+# The loss counts from the last carrying amount, not from cost
+text: A running total: Cost, $300,000; price change in Year 1, plus $30,000; carrying amount, $330,000; impairment, minus $80,000; fair value, $250,000.
+bridge h=360 $
+- (start) Cost | 300000
+- Price change // in Year 1 | +30000
+- (total) Carrying // amount | 330000
+- Impairment | -80000
+- (total) Fair value | 250000
+[phone]
+table | Amount
+- Cost | $300,000
+- Price change in Year 1 | 30,000
+- (total) Carrying amount | $330,000
+- Impairment | (80,000)
+- (total) Fair value | $250,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00285">
@@ -1733,6 +1965,23 @@ Grizzly Inc. owns 30% of Kodiak Corp.'s common stock, which it carried at \$120,
 
 The equity method loss is Grizzly's share of Kodiak's loss (30% × \$500,000 = \$150,000) plus the year's amortization of the excess paid for the equipment (\$8,000), or \$158,000. An investor normally stops at zero, but one that has guaranteed the investee's obligations keeps recording losses. The investment's \$120,000 balance becomes a \$38,000 credit balance, which Grizzly reports as a liability.
 
+```drawing
+id: FIG-FAR-00784
+# With a guarantee, the account goes below zero
+text: A running total: January 1, $120,000; 30% of the loss, minus $150,000; extra cost of equipment, minus $8,000; a liability, $38,000.
+bridge h=400 $
+- (start) January 1 | 120000
+- 30% of // the loss | -150000
+- Extra cost of // equipment | -8000
+- (total) A liability | -38000
+[phone]
+table | Amount
+- January 1 | $120,000
+- 30% of the loss | (150,000)
+- Extra cost of equipment | (8,000)
+- (total) A liability | ($38,000)
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00286">
@@ -1749,6 +1998,23 @@ On January 1, Year 2, Bear Co. paid \$600,000 for 30% of the common stock of Pol
   > This adds Bear's \$60,000 share of Polar's net income to the \$40,000 change in fair value. Under the fair value option, Bear records no share of Polar's income.
 
 An investor that qualifies for the equity method may instead elect the fair value option. The investment is then measured at fair value, with every change in net income, and the equity method is not applied, so dividends are income: \$40,000 (\$640,000 - \$600,000) + \$15,000 = \$55,000. The election cannot be reversed.
+
+```drawing
+id: FIG-FAR-00785
+# Under the fair value option, dividends are income
+text: A table. Rise in fair value, Fair value option: $40,000; Equity method: Not counted. 30% of Polar's income, Fair value option: Not counted; Equity method: $60,000. 30% of dividends, Fair value option: 15,000; Equity method: Off the investment. Net income, Fair value option: $55,000; Equity method: $60,000.
+table | Fair value option | Equity method
+- Rise in fair value | $40,000 | Not counted
+- 30% of Polar's income | Not counted | $60,000
+- 30% of dividends | 15,000 | Off the investment
+- (total) Net income | __$55,000__ | $60,000
+[phone]
+table | Fair value option | Equity method
+- Rise in value | $40,000 | 0
+- Polar's income | 0 | $60,000
+- Dividends | 15,000 | 0
+- (total) Net income | __$55,000__ | $60,000
+```
 
 </MultipleChoice>
 

@@ -104,6 +104,16 @@ On January 1, Year 1, Grizzly Inc. acquired 80% of the voting stock of Sloth Sec
 
 A bargain purchase arises when the fair value of the identifiable net assets exceeds the consideration transferred plus the fair value of the noncontrolling interest. Before recognizing a gain, the acquirer reassesses whether it has identified all assets acquired and liabilities assumed, and here it found an unrecorded \$40,000 obligation. Identifiable net assets are \$540,000 - \$40,000 = \$500,000, and the gain is \$500,000 - (\$340,000 + \$85,000) = \$75,000, recognized in earnings on the acquisition date. Sloth's carrying amount plays no part.
 
+```drawing
+id: FIG-FAR-01427
+# The second look makes the gain smaller
+text: A bar. Net assets, as first measured: $540,000: $425,000 (price and noncontrolling interest), $75,000 (gain) and $40,000 (warranty).
+stack max=540000 Net assets, as first measured: $540,000
+- gray 425000 $425,000 ;; Price and noncontrolling interest
+- green 75000 $75,000 ;; Gain
+- (hatch) 40000 $40,000 ;; Warranty
+```
+
 </MultipleChoice>
 
 ### Measuring the Noncontrolling Interest {/* #measuring-the-noncontrolling-interest */}
@@ -258,6 +268,17 @@ Dr. Goodwill[a] 100,000
     Cr. Noncontrolling interest[e] 200,000
 ```
 
+```drawing
+id: FIG-FAR-01428
+# Polar's own equity drops out
+text: Bars to compare. Consolidated equity: $1,600,000: $1,400,000 (Bear's equity, unchanged) and $200,000 (noncontrolling). Polar's stock and retained earnings: $400,000 (eliminated).
+stack max=1600000 Consolidated equity: $1,600,000
+- gray 1400000 $1,400,000 ;; Bear's equity, unchanged
+- green 200000 $200,000 ;; Noncontrolling
+stack max=1600000 Polar's stock and retained earnings
+- (hatch) 400000 $400,000 ;; Eliminated
+```
+
 </MultipleChoice>
 
 ### When Fair Value Reduces Net Assets {/* #when-fair-value-reduces-net-assets */}
@@ -346,6 +367,26 @@ After it paid \$540,000 in cash for 90% of Polar Co.'s voting stock, Bear Co. ha
 
 Goodwill is (\$540,000 + \$60,000) - (\$620,000 - \$150,000) = \$130,000. Bear's balance sheet already reflects the cash it paid, so the only change to its own assets is removing the \$540,000 investment. Consolidated total assets are \$1,800,000 - \$540,000 + \$620,000 + \$130,000 = \$2,010,000. As a check, consolidated liabilities are \$600,000 + \$150,000 = \$750,000, and consolidated equity is Bear's \$1,200,000 plus the \$60,000 noncontrolling interest, \$1,260,000, which together also total \$2,010,000.
 
+```drawing
+id: FIG-FAR-01429
+# The investment goes out, and what it bought comes in
+text: A running total: Bear's assets, $1,800,000; investment in Polar, minus $540,000; Polar's assets, plus $620,000; goodwill, plus $130,000; group assets, $2,010,000.
+bridge h=360 min=1000000 $
+- (start) Bear's // assets | 1800000
+- Investment // in Polar | -540000
+- Polar's // assets | +620000
+- Goodwill | +130000
+- (total) Group // assets | 2010000
+small The columns start at $1,000,000.
+[phone]
+table | Amount
+- Bear's assets | $1,800,000
+- Investment in Polar | (540,000)
+- Polar's assets | 620,000
+- Goodwill | 130,000
+- (total) Group assets | $2,010,000
+```
+
 </MultipleChoice>
 
 ### Fair Value Adjustments in Later Years {/* #fair-value-adjustments-in-later-years */}
@@ -431,6 +472,17 @@ On January 1, Year 1, Bear Co. acquired 80% of Polar Co.'s voting stock. Polar's
 
 Polar's books carry the equipment at its old basis, \$400,000 less two years of depreciation at \$40,000 a year, \$320,000. The \$100,000 step-up is added in the worksheet and depreciated over the same 10-year life, \$10,000 a year, so \$80,000 of it remains at the end of Year 2. Consolidated equipment is \$1,000,000 + \$320,000 + \$80,000 = \$1,400,000, which equals Bear's own equipment plus Polar's \$500,000 fair value less two years of depreciation at \$50,000 a year. Bear's 80% ownership does not change the amount: all of Polar's equipment is consolidated.
 
+```drawing
+id: FIG-FAR-01430
+# The step-up wears out over the same 10 years
+text: A bar. Equipment, net, after two years: $1,400,000: $1,000,000 (Bear's books), $320,000 (Polar's books) and $80,000 (step-up left). Two years of $10,000 have come off the $100,000 step-up.
+stack max=1400000 Equipment, net, after two years: $1,400,000
+- gray 1000000 $1,000,000 ;; Bear's books
+- dark 320000 $320,000 ;; Polar's books
+- green 80000 $80,000 ;; Step-up left
+small Two years of $10,000 have come off the $100,000 step-up.
+```
+
 </MultipleChoice>
 
 ---
@@ -468,6 +520,16 @@ When Bear Co. acquired all of the stock of Polar Co., Polar had the following it
   > A customer list meets the separability criterion: it could be sold, licensed, or exchanged on its own, so it is recognized at fair value apart from goodwill.
 
 In consolidation, an intangible asset of the acquiree is recognized separately from goodwill if it arises from contractual or legal rights or is separable. A customer list is separable, so it is recognized even though Polar never recorded it. An assembled workforce, expected synergies, and contracts still under negotiation meet neither criterion and are part of goodwill.
+
+```drawing
+id: FIG-FAR-01431
+# Two ways to stand apart from goodwill
+text: Questions in order. Does it rest on a contract or a legal right? If yes: Separate asset. Could it be sold or licensed on its own? If yes: The customer list. At the end: Part of goodwill.
+fork
+- Does it rest on a contract or a legal right? | Yes > Separate asset
+- Could it be sold or licensed on its own? | Yes > __The customer list__
+- (end) Part of goodwill
+```
 
 </MultipleChoice>
 
@@ -587,6 +649,17 @@ On January 1, Year 1, Panda Industries acquired all of the voting stock of Sloth
   > Its acquisition-date fair value, not amortized while the project is still in process. The \$120,000 spent after the acquisition is research and development expense.
 
 In-process research and development acquired in a business combination is recognized at its acquisition-date fair value, \$300,000, even though Sloth expensed its own costs. It is an indefinite-lived intangible until the project is completed or abandoned, so it is not amortized in Year 1. Once the project is completed, Panda will amortize it over the product's useful life. The \$120,000 spent on the project after the acquisition is research and development expense in the consolidated income statement; it is not added to the asset.
+
+```drawing
+id: FIG-FAR-01432
+# The purchase is an asset, and later spending is not
+text: A timeline. January 1: Recorded at $300,000. December 31: Still $300,000. A period: Sloth's $150,000: expensed. A period: Panda's $120,000: expensed.
+timeline 0..4
+- 2 w=440 January 1 ;; Recorded at $300,000
+- 4 w=440 December 31 ;; __Still $300,000__
+- span gray 0..2 Sloth's $150,000: expensed
+- span gray 2..4 Panda's $120,000: expensed
+```
 
 </MultipleChoice>
 

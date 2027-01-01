@@ -78,7 +78,7 @@ id: FIG-BAR-00122
 # Another use keeps the cost on the balance sheet
 text: Three things bought for research and development. Equipment built for one experiment has no alternative future use, so its whole cost is expense now. Equipment that can be used in other projects or in regular operations is an asset, and its depreciation is the expense. A license bought from others that has another use is an asset too, and its amortization is the expense.
 cards h=220
-- ![factory-machine] Equipment for // one experiment ;; All expense now
+- ![test-once-machine] Equipment for // one experiment ;; All expense now
 - ![tool-cabinet] Equipment with // other uses ;; An asset, depreciated
 - ![patent-seal-vault] A license with // other uses ;; An asset, amortized
 ```
@@ -106,6 +106,17 @@ Kodiak uses the straight-line method with no residual values. What amount should
   > This expenses the license in full. A purchased intangible used in several research projects has an alternative future use, so it is capitalized and only its amortization (\$60,000) is R&D expense.
 
 Items acquired for R&D that have an alternative future use, in other research projects or in operations, are capitalized, and only their depreciation or amortization for the period is R&D expense: \$1,800,000 ÷ 20 = \$90,000 for the building and \$300,000 ÷ 5 = \$60,000 for the license. The testing rig has no other use, so its \$160,000 cost is expensed at once, and only the \$50,000 of supplies consumed is expensed. R&D expense is \$90,000 + \$60,000 + \$160,000 + \$50,000 = \$360,000.
+
+```drawing
+id: FIG-BAR-01184
+# The rig for one project adds the most expense
+text: A bar. Year 1 expense of $360,000: $160,000 (the whole rig), $90,000 (building, 1 year of 20), $60,000 (license, 1 of 5) and $50,000 (supplies).
+stack max=360000 Year 1 expense of $360,000
+- green 160000 $160,000 ;; The whole rig
+- gray 90000 $90,000 ;; Building, 1 year of 20
+- gray 60000 $60,000 ;; License, 1 of 5
+- gray 50000 $50,000 ;; Supplies
+```
 
 </MultipleChoice>
 
@@ -147,7 +158,7 @@ R&D expense includes the salaries and benefits of the people doing the work, con
 
 ### Nonrefundable Advance Payments {/* #nonrefundable-advance-payments */}
 
-<Picture name="check" />
+<Picture name="lab-paid-up-front" />
 
 Contract research often starts with a check. A laboratory or contract research organization may require a nonrefundable payment up front before it begins work that will take months. Because the money cannot be returned, it is tempting to expense it when paid, but ASC 730-20 does not allow that. A nonrefundable advance payment for goods or services that will be used or rendered in future R&D activities is deferred and capitalized as an asset, then recognized as R&D expense as the goods are delivered or the services are performed.
 
@@ -201,6 +212,17 @@ In Year 1, Polar Inc. paid a contract research organization a nonrefundable \$40
 
 The advance was capitalized when paid and expensed as services were performed: \$120,000 in Year 1 and \$100,000 in Year 2. When Polar halted the project, it no longer expected the remaining services to be rendered, so the remaining \$180,000 is charged to expense at once. Year 2 expense is \$100,000 + \$180,000 = \$280,000, and no asset remains.
 
+```drawing
+id: FIG-BAR-01185
+# Halting the project makes the rest an expense at once
+text: A bar. The $400,000 advance: $120,000 (performed in Year 1), $100,000 (performed in Year 2) and $180,000 (never to be performed). Everything after the first part is Year 2 expense.
+stack max=400000 The $400,000 advance
+- gray 120000 $120,000 ;; Performed in Year 1
+- green 100000 $100,000 ;; Performed in Year 2
+- green 180000 $180,000 ;; Never to be performed
+small Everything after the first part is Year 2 expense.
+```
+
 </MultipleChoice>
 
 ---
@@ -250,6 +272,21 @@ What amount should Polar report as research and development expense for Year 2?
   > This adds the engineering follow-through. Engineering work in an early phase of commercial production is production start-up, not R&D.
 
 ASC 730 covers the search for new knowledge and the work of turning it into a design for a new product or process, up to the start of commercial production: laboratory research, preproduction prototypes, and a pilot plant that is not of a scale economically feasible for commercial production. R&D expense is \$250,000 + \$180,000 + \$120,000 = \$550,000. The other \$205,000 supports production or serves one customer. Polar expenses it too, but as production or contract costs, not as R&D.
+
+```drawing
+id: FIG-BAR-01186
+# The start of production ends research and development
+text: A timeline. A period: Research and development: $550,000. A period: Production: $135,000. Search for a material. Prototypes. Pilot plant. Follow-through. Quality control. Changing a product for one customer, $70,000, is a contract cost.
+timeline 0..6
+- span green 0..3.6 Research and development: $550,000
+- span gray 3.6..6 Production: $135,000
+- 0.6 w=300 Search for a material
+- 1.8 ^ w=300 Prototypes
+- 3 w=300 Pilot plant
+- 4.3 ^ w=300 Follow-through
+- 5.5 w=300 Quality control
+small Changing a product for one customer, $70,000, is a contract cost.
+```
 
 </MultipleChoice>
 
@@ -437,6 +474,23 @@ What amount should Polar report as research and development expense for Year 2?
 
 Under ASC 730-20, the question is who bears the risk that the project fails. Polar must repay Gamma's investors whatever happens, so the \$350,000 is a liability and Gamma's costs are R&D expense. Delta's investors are repaid only if the project succeeds, so they bear the risk; Polar is performing R&D for them and accounts for Delta as a contract to perform services, not as R&D expense. R&D expense is \$400,000 + \$500,000 = \$900,000.
 
+```drawing
+id: FIG-BAR-01187
+# Who loses the money if the project fails?
+text: A table. Own project, Who loses: Polar; Polar's expense: $400,000. Gamma, Who loses: Polar, which must repay; Polar's expense: 500,000. Delta, Who loses: The investors; Polar's expense: None. Total, Polar's expense: $900,000.
+table Project | Who loses | Polar's expense
+- Own project | Polar | $400,000
+- Gamma | Polar, which must repay | 500,000
+- Delta | __The investors__ | None
+- (total) Total | | $900,000
+[phone]
+table Project | Who loses | Expense
+- Own | Polar | $400,000
+- Gamma | Polar | 500,000
+- Delta | __Investors__ | None
+- (total) Total | | $900,000
+```
+
 </MultipleChoice>
 
 ### When Repayment Is Presumed {/* #when-repayment-is-presumed */}
@@ -491,6 +545,17 @@ On July 1, Year 1, with a new process essentially complete, Kodiak Corp. receive
 
 A company that had essentially completed the project before entering into a funding arrangement is presumed to have an obligation to repay the funders, whatever the written terms say, unless substantial evidence shows otherwise. Kodiak therefore accounts for the \$800,000 as a borrowing and reports it as a liability. Its own R&D costs, including the \$100,000 spent finishing the funded process, are R&D expense: \$100,000 + \$400,000 = \$500,000.
 
+```drawing
+id: FIG-BAR-01188
+# The investors came after the risk was gone
+text: A timeline. A period: Kodiak takes the risk. A period: $100,000 to finish. July 1: $800,000 arrives: a loan. December 31.
+timeline 0..12
+- span gray 0..6 Kodiak takes the risk
+- span green 6..12 $100,000 to finish
+- 6 w=420 July 1 ;; $800,000 arrives: __a loan__
+- 12 w=340 December 31
+```
+
 </MultipleChoice>
 
 ---
@@ -504,6 +569,8 @@ A company that had essentially completed the project before entering into a fund
 | In a **business combination** | Recognize as an intangible asset at fair value, whether or not it has an alternative future use. Classify it as **indefinite-lived** until the project is completed or abandoned. |
 | In an **asset acquisition**, no alternative future use | Expense immediately as R&D |
 | In an **asset acquisition**, with an alternative future use | Capitalize and amortize |
+
+<Picture name="unfinished-invention" />
 
 While IPR&D from a business combination is indefinite-lived, it is not amortized and is tested for impairment at least annually. When the project is **completed**, the asset becomes finite-lived and is amortized over its useful life. When the project is **abandoned**, the carrying amount is written off.
 
@@ -527,6 +594,23 @@ On January 1, Year 1, Grizzly Inc. acquired Kodiak Biotech in a business combina
   > This leaves Kodiak's project unamortized after completion. When the project is completed, the asset becomes finite-lived and is amortized over its useful life.
 
 In-process R&D acquired in a business combination is capitalized at fair value as an indefinite-lived intangible until the project is completed or abandoned. Kodiak's project was not amortized in Year 1, and Year 2 amortization is \$600,000 ÷ 5 = \$120,000, leaving \$480,000. In-process R&D bought in an asset acquisition is capitalized when it has an alternative future use, so the compound is amortized at \$200,000 ÷ 4 = \$50,000 a year, leaving \$100,000 after two years. The total is \$480,000 + \$100,000 = \$580,000.
+
+```drawing
+id: FIG-BAR-01189
+# Only the unfinished project waits to be amortized
+text: A table. January 1, Year 1, Project: $600,000; Compound: $200,000. Year 1, Project: 0; Compound: (50,000). Year 2, Project: (120,000); Compound: (50,000). December 31, Year 2, Project: $480,000; Compound: $100,000.
+table | Project | Compound
+- January 1, Year 1 | $600,000 | $200,000
+- Year 1 | __0__ | (50,000)
+- Year 2 | (120,000) | (50,000)
+- (total) December 31, Year 2 | $480,000 | $100,000
+[phone]
+table | Project | Compound
+- Acquired | $600,000 | $200,000
+- Year 1 | __0__ | (50,000)
+- Year 2 | (120,000) | (50,000)
+- (total) Left | $480,000 | $100,000
+```
 
 </MultipleChoice>
 
@@ -634,6 +718,23 @@ Grizzly Inc. recognized \$1,000,000 for an in-process research and development p
 
 In-process R&D acquired in a business combination is an indefinite-lived intangible until the project is completed or abandoned, and it is tested for impairment by comparing its fair value with its carrying amount, with no recoverability step. The \$250,000 spent in Year 2 is R&D expense, so the carrying amount is still \$1,000,000. The impairment loss is \$1,000,000 - \$600,000 = \$400,000, and \$600,000 becomes the asset's new basis.
 
+```drawing
+id: FIG-BAR-01190
+# Large cash flows do not save the project
+text: Columns. Carrying amount: $1,000,000. Fair value: $600,000. Undiscounted cash flows: $1,400,000. The loss is the gap between the first two, $400,000.
+columns h=360 $
+- Carrying // amount | 1000000
+- green Fair value | 600000
+- Undiscounted // cash flows | 1400000
+small The loss is the gap between the first two, $400,000.
+[phone]
+table December 31, Year 2 |
+- Carrying amount | $1,000,000
+- Fair value | (600,000)
+- (total) Loss | $400,000
+small The undiscounted cash flows of $1,400,000 are not part of the test.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00587">
@@ -651,11 +752,24 @@ On January 1, Year 1, Panda Industries recognized \$750,000 in a business combin
 
 Panda recognized the project at its \$750,000 fair value as an indefinite-lived intangible asset, so it was not amortized during Year 1. The \$200,000 Panda spent to finish the project is R&D expense, not part of the asset. The project became a finite-lived asset when it was completed on December 31, Year 1, so amortization of \$750,000 ÷ 5 = \$150,000 a year begins in Year 2. The carrying amount at December 31, Year 1, is \$750,000.
 
+```drawing
+id: FIG-BAR-01191
+# Amortization waits until the project is finished
+text: A timeline. A period: Not yet. A period: $150,000 a year for 5 years. January 1, Year 1: $750,000. December 31: Finished: $750,000. End of Year 6: $0. The $200,000 spent to finish it is expense in Year 1.
+timeline 0..6
+- span gray 0..1 Not yet
+- span green 1..6 $150,000 a year for 5 years
+- 0 w=340 January 1, Year 1 ;; $750,000
+- 1 ^ w=340 December 31 ;; Finished: __$750,000__
+- 6 w=340 End of Year 6 ;; $0
+small The $200,000 spent to finish it is expense in Year 1.
+```
+
 </MultipleChoice>
 
 ### In-Process R&D Bought with Other Assets {/* #in-process-rd-bought-with-other-assets */}
 
-<Picture name="price-basket" />
+<Picture name="lab-bundle-price" />
 
 An asset acquisition rarely brings a single asset. A buyer may pay one price for a research project together with laboratory equipment and a patent on a finished process, and the deal is still an asset acquisition if the group is not a business. An asset acquisition is measured at cost: the consideration paid plus the transaction costs, such as legal and appraisal fees. That total cost is allocated to the assets acquired in proportion to their relative fair values, and no goodwill arises, even when the price exceeds the total fair value. The in-process R&D then follows the rule in the table above: the cost allocated to it is R&D expense at once if the project has no alternative future use.
 
@@ -715,7 +829,7 @@ An asset acquisition is measured at cost, including transaction costs: \$2,880,0
 
 ## Presentation and Summary {/* #presentation-and-summary */}
 
-<Picture name="report" />
+<Picture name="microscope-on-books" />
 
 Total R&D expense is shown on the face of the income statement or disclosed in the notes for each period. Equipment with an alternative future use is reported in property, plant, and equipment, and acquired IPR&D is a separate intangible asset until the project is completed or abandoned.
 
@@ -821,6 +935,17 @@ In Year 2, Panda Industries paid its engineers salaries of \$800,000. They spent
 
 Only the prototype work is R&D. Its share of salaries is \$800,000 × 50% = \$400,000, its share of the building depreciation is \$100,000 × 50% = \$50,000, and the materials it consumed cost \$60,000, for a total of \$510,000. Engineering follow-through and quality control testing support commercial production, so their shares are production costs, not R&D.
 
+```drawing
+id: FIG-BAR-01192
+# Half of the engineers' time is research and development
+text: A bar. Salaries and depreciation: $900,000: $450,000 (prototypes, 50%), $270,000 (follow-through, 30%) and $180,000 (quality control, 20%). The prototypes' materials add $60,000, for $510,000 in all.
+stack max=900000 Salaries and depreciation: $900,000
+- green 450000 $450,000 ;; Prototypes, 50%
+- gray 270000 $270,000 ;; Follow-through, 30%
+- gray 180000 $180,000 ;; Quality control, 20%
+small The prototypes' materials add $60,000, for $510,000 in all.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00593">
@@ -846,6 +971,23 @@ Polar paid Bear a fixed fee of \$250,000 for the contract research. What amount 
 
 Who owns the results decides the treatment. Research that others perform for Bear's own projects is Bear's R&D, so the university's fees are R&D expense along with Bear's staff salaries: \$400,000 + \$150,000 = \$550,000. Research Bear performs for Polar, which owns the results, is a contract cost matched with the \$250,000 of contract revenue.
 
+```drawing
+id: FIG-BAR-01193
+# The owner of the results has the research expense
+text: A table. Bear's staff, Who owns the results: Bear; Bear's expense: $400,000. The university, Who owns the results: Bear; Bear's expense: 150,000. Bear's staff, Who owns the results: Polar; Bear's expense: None. Total, Bear's expense: $550,000.
+table Who does the work | Who owns the results | Bear's expense
+- Bear's staff | Bear | $400,000
+- The university | __Bear__ | 150,000
+- Bear's staff | __Polar__ | None
+- (total) Total | | $550,000
+[phone]
+table Work by | Owned by | Expense
+- Bear | Bear | $400,000
+- University | __Bear__ | 150,000
+- Bear | __Polar__ | None
+- (total) Total | | $550,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00594">
@@ -862,6 +1004,23 @@ On January 1, Year 1, Kodiak Corp. recognized two in-process research and develo
   > This keeps Project South on the books. When a project is abandoned, its carrying amount is written off.
 
 In-process R&D acquired in a business combination is an indefinite-lived intangible until the project is completed or abandoned. Project North was not amortized until July 1, Year 2, and then was amortized for six months: \$900,000 ÷ 5 × 6/12 = \$90,000, leaving \$810,000. The \$150,000 spent to complete it is R&D expense. Project South's \$400,000 was written off when Kodiak abandoned it. The total carrying amount is \$810,000.
+
+```drawing
+id: FIG-BAR-01194
+# One project is written off, and the other is in use
+text: A running total: Both projects, $1,300,000; South, abandoned, minus $400,000; North, half of a year, minus $90,000; end of Year 2, $810,000.
+bridge h=360 $
+- (start) Both projects | 1300000
+- South, // abandoned | -400000
+- North, half // of a year | -90000
+- (total) End of // Year 2 | 810000
+[phone]
+table | Amount
+- Both projects | $1,300,000
+- South, abandoned | (400,000)
+- North, half of a year | (90,000)
+- (total) End of Year 2 | $810,000
+```
 
 </MultipleChoice>
 

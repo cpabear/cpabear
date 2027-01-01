@@ -3,7 +3,6 @@ number: 9.6
 title: Passwords fail: // factors, codes, and keys
 subtitle: What was guessed, what was borrowed, and what can't be
 bear: far
-question: MCQ-ISC-00489
 links: Security Mitigation: the chapter, its practice questions, and simulations
 years: as recorded
 ---
@@ -301,28 +300,6 @@ image data-center 1:1 w=340
 ```
 
 Here's what to take with you. [r1] Many guesses at one account, and the lock works. [r2] One guess at many accounts, and it doesn't, so count across all of them, and add a second factor. [r3] Two factors means two different kinds: [r4] something you know, something you have, or something you are. [r5] Against a fake page, you want a key. [r6] And in an audit, ask who has it switched off.
-
-## One from the book (question)
-
-Here's one from the chapter. Kingfisher wants multi-factor authentication for its treasury system, and you get four pairs to choose from. For each half of a pair, say which kind it is. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Are they two different kinds?
-[left 32]
-note @a1 A smart card ;; Something you have
-note @a2 A PIN ;; Something you know
-image cabinet-guard 1:1 w=260
-[right]
-answers
-- @ok A smart card and a PIN
-- @x1 A password and a PIN ;; Know, and know
-- @x2 A fingerprint scan and a facial scan ;; Are, and are
-- @x3 A password and the answer to a security question ;; Know, and know
-```
-
-[a1] A smart card is something you have. [a2] A {PIN|pin} is something you know. [ok] That's two different kinds, so that's the one. [x1] A password and a {PIN|pin} are both something you know. [x2] The fingerprint and the face look very modern, and they're still one kind, because they're both something you are. [x3] And the answer to a security question is really one more password, and somebody who knows you might guess it.
 
 ## Where to go next (outro)
 

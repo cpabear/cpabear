@@ -163,6 +163,17 @@ In an integrated audit of Grizzly Industries, an issuer, payroll processing is r
 
 PCAOB standards let the auditor in an integrated audit use the work of internal auditors, other company personnel, and third parties working under the direction of management or the audit committee. The auditor assesses their competence and objectivity: the higher both are, the more of their work it can use, and it does not use the work of people with low objectivity (a supervisor testing his own controls) or low competence (an untrained staff accountant), whatever their other qualities. Use also falls as risk rises, so Honeycomb does more of the work on the complex revenue estimates itself. A compliance team that reports to the audit committee and tests routine payroll controls is the work Honeycomb can use the most.
 
+```drawing
+id: FIG-AUD-01069
+# The testers have to pass first, and then the area
+text: Questions in order. Are the testers objective? If no: The payables supervisor: none. Are they competent? If no: The new accountant: none. Is the area low in risk? If no: Revenue estimates: less. At the end: The compliance team's payroll tests.
+fork
+- Are the testers objective? | No > The payables supervisor: none
+- Are they competent? | No > The new accountant: none
+- Is the area low in risk? | No > Revenue estimates: less
+- (end) The compliance team's payroll tests
+```
+
 </MultipleChoice>
 
 ---
@@ -207,6 +218,20 @@ Polar Inc., a nonissuer, engages an independent actuarial firm to measure its pe
   > Direction, supervision, and review apply to engagement team members, such as the firm's IT auditors. A management's specialist works for the entity, not the auditor.
 
 The actuary is a management's specialist: an expert in a field other than accounting or auditing whose work the entity uses to prepare its statements. AICPA auditing standards require the auditor to evaluate the specialist's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence for the relevant assertion. Agreeing on the scope of work belongs to an auditor's specialist. If the auditor needs actuarial expertise to evaluate the obligation, it may also engage an auditor's specialist, and either way it generally does not mention the specialist in an unmodified report.
+
+```drawing
+id: FIG-AUD-01070
+# The actuary works for Polar, not for the auditor
+text: A table. Engaged by, Management's specialist: Polar; Auditor's specialist: The auditor. Evaluate competence and objectivity, Management's specialist: Yes; Auditor's specialist: Yes. Agree on the scope of the work, Management's specialist: No; Auditor's specialist: Yes.
+table | Management's specialist | Auditor's specialist
+- Engaged by | Polar | The auditor
+- Evaluate competence and objectivity | __Yes__ | Yes
+- Agree on the scope of the work | No | Yes
+[phone]
+table Specialist | Polar's | The auditor's
+- Evaluate competence and objectivity? | __Yes__ | Yes
+- Agree on the scope? | No | Yes
+```
 
 </MultipleChoice>
 
@@ -398,6 +423,16 @@ Kodiak Partners, a nonissuer investment fund, reports a building at its appraise
 
 The area is source data, and the building's plans show that the appraiser's figure was wrong. With 24,000 square feet at the same \$200, the building is worth \$4,800,000, so the reported value falls by \$6,000,000 - \$4,800,000 = \$1,200,000. The auditor's specialist puts the building between \$4,560,000 and \$5,160,000, and the corrected value lies inside that range, so the evidence supports it. An appraiser's method and price can both be sound while the value is wrong, which is why the auditor evaluates the source data as well.
 
+```drawing
+id: FIG-AUD-01071
+# One fifth of the building was never there
+text: A bar. Reported: 30,000 square feet at $200: $4,800,000 (24,000 on the plans) and $1,200,000 (6,000 too many). The price of $200 is inside the range of $190 to $215, so it stays.
+stack max=6000000 Reported: 30,000 square feet at $200
+- gray 4800000 $4,800,000 ;; 24,000 on the plans
+- green 1200000 __$1,200,000__ ;; 6,000 too many
+small The price of $200 is inside the range of $190 to $215, so it stays.
+```
+
 </MultipleChoice>
 
 ### Employed or Engaged: Which Rules Apply {/* #employed-or-engaged-which-rules-apply */}
@@ -520,6 +555,19 @@ In its unqualified report on Grizzly Industries, an issuer, the auditor describe
   > The auditor decides what its report says about a critical audit matter. The audit committee's agreement is not a condition.
 
 The rules differ by the kind of client. For an issuer, PCAOB standards do not forbid a mention of the auditor's specialist, and the usual place for one is the description of a critical audit matter, where it helps to explain how the auditor addressed the matter. The wording may not seem to reduce the auditor's responsibility for the opinion. For a nonissuer, a report with an unmodified opinion generally does not mention the auditor's specialist, unless required by law or regulation or in describing a key audit matter.
+
+```drawing
+id: FIG-AUD-01072
+# The kind of client decides where a mention may go
+text: A table. Mention the appraiser?, Nonissuer: By law, or in a key audit matter; Issuer: No rule against it. Share responsibility?, Nonissuer: Never; Issuer: Never.
+table Opinion not modified | Nonissuer | Issuer
+- Mention the appraiser? | By law, or in a key audit matter | __No rule against it__
+- Share responsibility? | Never | Never
+[phone]
+table | Nonissuer | Issuer
+- Mention? | In two cases | __Allowed__
+- Share responsibility? | Never | Never
+```
 
 </MultipleChoice>
 

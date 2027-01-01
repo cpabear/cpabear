@@ -5,7 +5,7 @@ description: "HIPAA, GDPR, and PCI DSS: whom each one covers, what it requires, 
 
 # HIPAA, GDPR, and PCI DSS
 
-<Picture name="hospital" />
+<Picture name="telehealth-visit" />
 
 A hospital system that takes credit card payments and offers telehealth visits to patients in Europe can be bound by HIPAA, the GDPR, and PCI DSS all at once. Two of these are laws and the third is an industry standard enforced by contract, and each one reaches a different kind of data: health information, the personal data of people in the EU, and payment card data. CPAs who advise on or test a security program need to know what each source requires and who it applies to. These sources also supply the vocabulary for the rest of Area II: when a later chapter talks about breach notification, a business associate, or data minimization, it is drawing on the material here.
 
@@ -82,11 +82,23 @@ Ursa Cloud stores patient records for Grizzly Health, a hospital that bills insu
 
 HIPAA's obligations follow PHI down the chain of vendors. A covered entity needs a business associate agreement with each business associate, and each business associate needs one with any subcontractor that creates, receives, maintains, or transmits PHI on its behalf. The subcontractor is itself a business associate, directly subject to parts of the HIPAA rules, even though it has no contract with the covered entity.
 
+```drawing
+id: FIG-ISC-00519
+# Each link in the chain needs its own agreement
+text: A timeline. Grizzly Health: Covered entity. Ursa Cloud: Business associate. Den Backup Services: Business associate too. A period: Agreement. A period: Agreement.
+timeline 0..2
+- 0 w=420 Grizzly Health ;; Covered entity
+- 1 w=420 Ursa Cloud ;; Business associate
+- 2 w=420 Den Backup Services ;; __Business associate too__
+- span gray 0..0.97 Agreement
+- span green 1.03..2 Agreement
+```
+
 </MultipleChoice>
 
 #### Who Is Not a Business Associate {/* #who-is-not-a-business-associate */}
 
-<Picture name="team" />
+<Picture name="hospital-janitor" />
 
 A business associate creates, receives, maintains, or transmits PHI on behalf of a covered entity, or provides it a service that involves PHI. Several parties that handle PHI still fall outside the definition:
 
@@ -148,7 +160,7 @@ A business associate creates, receives, maintains, or transmits PHI on behalf of
 
 ### Permitted Uses and Disclosures {/* #permitted-uses-and-disclosures */}
 
-<Picture name="locked-files" />
+<Picture name="authorization-signed" />
 
 The **Privacy Rule** starts from a simple position: a covered entity may not use or disclose PHI unless the rule permits or requires it, or the individual gives written **authorization**. Two disclosures are **required**: to the individual (when the individual asks for his or her own information) and to HHS (when it investigates compliance). The rule then **permits** use and disclosure without authorization in six situations:
 
@@ -239,6 +251,23 @@ For a cost study, Bear Co., a health insurer, will give Polar University researc
 
 De-identified information is not PHI, but meeting the standard takes more than removing names. Under the safe harbor method, Bear would also have to remove the dates (except years) and shorten the ZIP codes, and no expert has determined the file to be de-identified. A file that drops direct identifiers but keeps dates and ZIP codes is a limited data set. It is still PHI, and Bear may disclose it for research without the members' authorization only under a data use agreement in which the researchers promise, among other things, not to identify or contact the members.
 
+```drawing
+id: FIG-ISC-00520
+# Taking out the names is only part of the way
+text: A table. Names, Social Security numbers, De-identified: Out; Limited data set: Out. Birth and service dates, De-identified: Only the year; Limited data set: May stay. Five-digit ZIP codes, De-identified: Shortened; Limited data set: May stay. Still protected?, De-identified: No; Limited data set: Yes, under an agreement.
+table In the file | De-identified | Limited data set
+- Names, Social Security numbers | Out | Out
+- Birth and service dates | Only the year | __May stay__
+- Five-digit ZIP codes | Shortened | __May stay__
+- (total) Still protected? | No | Yes, under an agreement
+[phone]
+table In the file | De-identified | Limited
+- Names | Out | Out
+- Full dates | Year only | __May stay__
+- Full ZIP codes | Shortened | __May stay__
+- (total) Protected? | No | Yes
+```
+
 </MultipleChoice>
 
 ### The Three HIPAA Rules {/* #the-three-hipaa-rules */}
@@ -259,7 +288,7 @@ The Security Rule is flexible and risk-based: each covered entity chooses safegu
 | **Physical** | Facility access controls, workstation use and security, device and media controls |
 | **Technical** | Access controls, audit controls, integrity controls, authentication, transmission security |
 
-<Picture name="filing-cabinet" />
+<Picture name="paper-spoken-electronic" />
 
 The two rules reach different information. The Security Rule's safeguards apply only to ePHI. The Privacy Rule covers PHI in every form, on paper and spoken as well as electronic, and it carries its own, more general requirement that a covered entity keep appropriate administrative, technical, and physical safeguards to protect the privacy of that information.
 
@@ -309,6 +338,19 @@ On June 10, Year 1, Bear Co., a health insurer, discovers a breach of unsecured 
 
 Every breach of unsecured PHI requires notice to the affected individuals without unreasonable delay and no later than 60 days after discovery. What else is required depends on size. A breach affecting 500 or more individuals is reported to HHS at the same time, and one affecting more than 500 residents of a state also requires notice to prominent media outlets there. Smaller breaches, like this one, go in a log that the covered entity reports to HHS within 60 days after the end of the calendar year in which they were discovered.
 
+```drawing
+id: FIG-ISC-00521
+# HHS hears about a small breach after the year ends
+text: A timeline. June 10: Bear finds the breach. August 9: 350 members told. December 31. 60 days later: HHS told. A period: 60 days. A period: 60 days.
+timeline 0..264
+- 0 w=280 June 10 ;; Bear finds the breach
+- 60 w=280 August 9 ;; __350 members told__
+- 204 w=250 December 31
+- 264 w=280 60 days later ;; __HHS told__
+- span green 0..60 60 days
+- span green 204..264 60 days
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00347">
@@ -330,7 +372,7 @@ The Privacy Rule and the Security Rule reach different information. The Security
 
 #### The Right to an Accounting of Disclosures {/* #the-right-to-an-accounting-of-disclosures */}
 
-<Picture name="pass-file" />
+<Picture name="who-got-my-file" />
 
 Among the individual rights in the Privacy Rule, the right to an **accounting of disclosures** is often misunderstood. It is not a record of everyone who looked at a patient's file. It is a list, given on the individual's request, of certain disclosures of his or her PHI that the covered entity made in the six years before the request.
 
@@ -366,7 +408,7 @@ An individual may request an accounting of certain disclosures of her protected 
 
 #### What Counts as a Breach {/* #what-counts-as-a-breach */}
 
-<Picture name="laptop-thief" />
+<Picture name="snooping-in-the-records" />
 
 The Breach Notification Rule defines a **breach** as the acquisition, access, use, or disclosure of PHI in a manner the Privacy Rule does not permit, which compromises the security or privacy of the PHI. Two parts of the definition settle most questions.
 
@@ -411,6 +453,17 @@ Bear Co., a health insurer, mistakenly faxes three members' names and claim numb
   > The Breach Notification Rule applies to unsecured PHI in any form, including paper. Only the Security Rule is limited to ePHI.
 
 An impermissible disclosure is presumed to be a breach unless a risk assessment shows a low probability that the PHI has been compromised. The assessment weighs the nature and extent of the PHI, the person who received it, whether it was actually acquired or viewed, and how far the risk has been mitigated. Here the PHI was limited, the recipient is a covered entity bound by HIPAA, the page was never read, and it was shredded with written confirmation. If Bear documents that assessment, it may conclude that no breach occurred and that no notice is required.
+
+```drawing
+id: FIG-ISC-00522
+# Only the last test saves Bear's fax
+text: Questions in order. Was the disclosure permitted? If yes: No breach. Does one of the three exceptions fit? If yes: No breach. Is the chance of compromise low? If yes: No breach: Bear's fax. At the end: A breach, with notices due.
+fork
+- Was the disclosure permitted? | Yes > No breach
+- Does one of the three exceptions fit? | Yes > No breach
+- Is the chance of compromise low? | Yes > __No breach: Bear's fax__
+- (end) A breach, with notices due
+```
 
 </MultipleChoice>
 
@@ -484,6 +537,17 @@ Sun Bear Analytics is established in Dublin, and it runs its whole business from
 
 The GDPR's reach has two branches. An organization established in the EU is covered for processing in the context of that establishment, wherever the processing happens and wherever the people are. An organization outside the EU is covered only when it offers goods or services to people in the EU or monitors their behavior there. Sun Bear falls under the first branch, so the U.S. location of its servers and of the data subjects does not matter.
 
+```drawing
+id: FIG-ISC-00523
+# A Dublin company is in at the first question
+text: Questions in order. Is the company established in the EU? If yes: GDPR applies: Sun Bear. Does it sell to people in the EU, or track them there? If yes: GDPR applies. At the end: GDPR does not apply. At the first question, it does not matter where the servers or the customers are.
+fork
+- Is the company established in the EU? | Yes > __GDPR applies: Sun Bear__
+- Does it sell to people in the EU, or track them there? | Yes > GDPR applies
+- (end) GDPR does not apply
+small At the first question, it does not matter where the servers or the customers are.
+```
+
 </MultipleChoice>
 
 #### Representatives of Organizations Outside the EU {/* #representatives-of-organizations-outside-the-eu */}
@@ -512,6 +576,17 @@ For three years, Kingfisher Industries, established only in the United States, h
   > A representative is required, but it must be established in one of the member states where the data subjects are, here France or Germany.
 
 Article 27 requires a controller or processor that is subject to the GDPR but not established in the EU to designate a representative in the EU in writing. The exemption for occasional, low-risk processing that involves no large-scale processing of special categories or criminal data does not apply to daily sales over three years. The representative must be established in a member state where the data subjects are, so Kingfisher must choose France or Germany. Designating one does not shield Kingfisher from legal action against it directly.
+
+```drawing
+id: FIG-ISC-00524
+# Three years of daily orders are not occasional
+text: Questions in order. Does Kingfisher sell to people in the EU? If no: No representative. Is it established in the EU? If yes: No representative. Is its processing only occasional and low in risk? If yes: No representative. At the end: One in France or Germany.
+fork
+- Does Kingfisher sell to people in the EU? | No > No representative
+- Is it established in the EU? | Yes > No representative
+- Is its processing only occasional and low in risk? | Yes > No representative
+- (end) One in France or Germany
+```
 
 </MultipleChoice>
 
@@ -548,6 +623,18 @@ Sun Bear Analytics, based in Dublin, still keeps the encrypted names and purchas
   > Storage limitation allows personal data to be kept in identifiable form only as long as the purpose needs. That purpose ended when the accounts closed.
 
 Storage limitation, one of the GDPR's six data protection principles, requires a controller to keep personal data in a form that identifies people no longer than its purpose requires. Once the accounts closed and Sun Bear had no further use for the records, it should have deleted or anonymized them. Encryption serves the integrity and confidentiality principle, but it does not cure keeping data too long.
+
+```drawing
+id: FIG-ISC-00525
+# The purpose ended, and the records stayed
+text: A timeline. Orders are filled. Accounts close. Five years later: Still on file. A period: Needed. A period: No purpose left.
+timeline 0..8
+- 0 w=300 Orders are filled
+- 3 w=300 Accounts close
+- 8 w=340 Five years later ;; Still on file
+- span gray 0..2.95 Needed
+- span dark 3..8 __=yellow No purpose left__
+```
 
 </MultipleChoice>
 
@@ -596,7 +683,7 @@ id: FIG-ISC-00084
 # The controller has 72 hours to tell the authority
 text: Who tells whom about a breach under the GDPR. The processor tells the controller without undue delay. The controller tells the supervisory authority within 72 hours of becoming aware of the breach, unless it is unlikely to result in a risk, and tells the affected people without undue delay if the risk is high.
 svg h=400
-<picture name="servers" x="110" y="276" width="180" height="180" /><text x="110" y="330" text-anchor="middle" font-weight="500">Processor</text>
+<picture name="data-center" x="110" y="276" width="180" height="180" /><text x="110" y="330" text-anchor="middle" font-weight="500">Processor</text>
 <path d="M230 196H620" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M600 176L620 196L600 216" fill="none" stroke="var(--text)" stroke-width="4" /><text class="ax" x="425" y="164" text-anchor="middle">Without undue delay</text>
 <picture name="office" x="740" y="276" width="180" height="180" /><text x="740" y="330" text-anchor="middle" font-weight="500">Controller</text>
 <path d="M860 196C960 196 960 96 1040 96H1230" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1210 76L1230 96L1210 116" fill="none" stroke="var(--green)" stroke-width="5" /><text x="1120" y="66" text-anchor="middle" font-weight="500" fill="var(--green-text)">Within 72 hours</text>
@@ -605,7 +692,7 @@ svg h=400
 <picture name="waiting-line" x="1330" y="394" width="160" height="160" /><text x="1430" y="330" font-weight="500">The people</text>
 [phone]
 svg h=800 w=760
-<picture name="servers" x="380" y="150" width="150" height="150" /><text x="474" y="90" font-weight="500">Processor</text>
+<picture name="data-center" x="380" y="150" width="150" height="150" /><text x="474" y="90" font-weight="500">Processor</text>
 <path d="M380 166V254" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M360 234L380 254L400 234" fill="none" stroke="var(--text)" stroke-width="4" /><text class="ax" x="414" y="222">Without undue delay</text>
 <picture name="office" x="380" y="414" width="150" height="150" /><text x="474" y="354" font-weight="500">Controller</text>
 <path d="M380 430C380 490 170 460 170 540" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M150 520L170 540L190 520" fill="none" stroke="var(--green)" stroke-width="5" />
@@ -650,7 +737,7 @@ Among the GDPR's data subject rights is the right not to be subject to a decisio
 
 #### When a Processor Hires Another Processor {/* #when-a-processor-hires-another-processor */}
 
-<Picture name="contract" />
+<Picture name="processor-follows-orders" />
 
 Article 28 governs the relationship between a controller and its processors. The contract it requires binds the processor to act only on the controller's documented instructions, keep the data confidential and secure, help the controller respond to data subjects, and delete or return the data when the service ends. Two further rules apply when processing passes down a chain or strays from the controller's instructions.
 
@@ -703,6 +790,17 @@ On October 5, Year 1, Sun Bear Analytics, based in Dublin, receives a customer's
   > This is one month from receipt plus the two-month extension that Sun Bear announced, with its reasons, within the first month.
 
 Article 12 gives a controller one month from receipt to act on a data subject's request, extendable by two further months where necessary because of the complexity or number of requests, provided the controller tells the data subject of the extension and the reasons within the first month. Sun Bear received the request on October 5, Year 1, and told her of the extension on October 20, within the first month, so its deadline moves from November 5, Year 1, to January 5, Year 2.
+
+```drawing
+id: FIG-ISC-00526
+# The notice came inside the first month
+text: A timeline. October 5: Request received. October 20: She is told of the delay. November 5: First deadline. January 5: New deadline.
+timeline 0..92
+- 0 w=260 October 5 ;; Request received
+- 15 ^ w=420 October 20 ;; She is told of the delay
+- 31 w=260 November 5 ;; First deadline
+- 92 w=260 January 5 ;; __New deadline__
+```
 
 </MultipleChoice>
 
@@ -870,6 +968,21 @@ Kodiak Outfitters encrypts the card numbers stored in its customer database with
 
 PCI DSS protects account data at rest and in transit under two separate requirements. Requirement 3 protects stored account data, for example by rendering stored card numbers unreadable, which Kodiak does. Requirement 4 requires strong cryptography whenever cardholder data is sent over open, public networks. A checkout page that sends card numbers to the processor in plain text fails Requirement 4, however well the database is protected.
 
+```drawing
+id: FIG-ISC-00527
+# Safe where it rests, and open on the way
+text: A table. Encrypted?, In the database: Yes; On the way to the processor: No. PCI DSS requirement, In the database: 3, stored data; On the way to the processor: 4, data in transmission. Result, In the database: Met; On the way to the processor: Failed.
+table Card numbers | In the database | On the way to the processor
+- Encrypted? | Yes | No
+- PCI DSS requirement | 3, stored data | 4, data in transmission
+- (total) Result | Met | __Failed__
+[phone]
+table Card numbers | Stored | Sent
+- Encrypted? | Yes | No
+- Requirement | 3 | 4
+- (total) Result | Met | __Failed__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00365">
@@ -885,13 +998,13 @@ Kodiak Outfitters processes about 400,000 card transactions a year. Its CFO asks
 - [o] The card brands and Kodiak's acquiring bank
   > Each card brand runs its own compliance program, which sets merchant levels and the validation each level needs, and the acquiring bank enforces it through its contract with Kodiak.
 
-PCI DSS sets the security requirements; it does not say how a particular entity proves it meets them. The card brands and the acquiring banks decide that, generally requiring the largest merchants and service providers to have an annual Report on Compliance by a Qualified Security Assessor and letting smaller merchants complete a Self-Assessment Questionnaire. The transaction count in the stem matters only under the brands' programs, whose thresholds are outside the exam References.
+PCI DSS sets the security requirements; it does not say how a particular entity proves it meets them. The card brands and the acquiring banks decide that, generally requiring the largest merchants and service providers to have an annual Report on Compliance by a Qualified Security Assessor and letting smaller merchants complete a Self-Assessment Questionnaire. Kodiak's transaction count matters only under the brands' programs, which set their own thresholds.
 
 </MultipleChoice>
 
 #### Defined and Customized Approaches {/* #defined-and-customized-approaches */}
 
-<Picture name="signpost" />
+<Picture name="two-ways-up-the-hill" />
 
 PCI DSS v4.0.1 offers two ways to meet a requirement. Under the **defined approach**, the traditional one, the entity puts in place the controls the requirement states, and the assessor follows the testing procedures the standard gives for it. Under the **customized approach**, the entity meets the requirement's stated **customized approach objective** with controls it designs itself, which need not follow the requirement's wording. This approach is meant for entities with mature, robust risk management. For each requirement it meets this way, the entity documents its controls and performs a **targeted risk analysis**, and the assessor develops testing procedures to fit the controls. An entity may use the defined approach for some requirements and the customized approach for others.
 
@@ -914,6 +1027,17 @@ Panda Industries could meet a PCI DSS v4.0.1 requirement as written. The company
 
 PCI DSS v4.0.1 offers two approaches. The defined approach puts each requirement in place as written and tests it with the standard's procedures; compensating controls are part of it, but only for an entity with a legitimate, documented constraint. The customized approach, meant for entities with mature risk management, lets an entity meet a requirement's customized approach objective with controls it designs, supported by documentation and a targeted risk analysis, and tested with procedures the assessor develops. Panda has no constraint, wants to use its own design, and has the risk management the approach expects, so the customized approach fits.
 
+```drawing
+id: FIG-ISC-00528
+# Panda could comply as written, and chooses its own design
+text: Questions in order. Will it meet the requirement as written? If yes: Defined approach. Does a documented constraint stand in the way? If yes: Compensating control. At the end: Customized approach. Panda also documents the control and performs a targeted risk analysis.
+fork
+- Will it meet the requirement as written? | Yes > Defined approach
+- Does a documented constraint stand in the way? | Yes > Compensating control
+- (end) Customized approach
+small Panda also documents the control and performs a targeted risk analysis.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00367">
@@ -935,7 +1059,7 @@ A compensating control is an option under the defined approach for an entity tha
 
 #### Managing Third-Party Service Providers {/* #managing-third-party-service-providers */}
 
-<Picture name="data-center" />
+<Picture name="outsourced-payment-page" />
 
 Many merchants hand card processing, hosting, or their payment pages to **third-party service providers (TPSPs)**. Outsourcing the work does not outsource the responsibility: PCI DSS states that using a compliant service provider does not make an entity compliant and does not remove its responsibility for its own compliance. Requirement 12.8 sets out how the entity manages every TPSP with which it shares account data or that could affect the security of that data. The entity must:
 
@@ -964,13 +1088,24 @@ Kodiak Outfitters moves its online checkout page to Ursa Cloud, whose current At
 
 Outsourcing card processing does not outsource responsibility. Under Requirement 12.8, Kodiak must list Ursa among its service providers, with a description of its services; keep a written agreement in which Ursa acknowledges its responsibility for the security of the account data it handles; perform due diligence before engaging it; monitor its PCI DSS compliance status at least once every 12 months; and record which requirements Ursa manages, which Kodiak manages, and which they share. The CFO is wrong: Ursa's compliance helps, but it does not make Kodiak compliant.
 
+```drawing
+id: FIG-ISC-00529
+# Ursa runs the page, and Kodiak's duties go on
+text: A timeline. Before hiring: Due diligence. In writing: Ursa's duties, and who manages what. At least every 12 months: Check Ursa's compliance. A period: Kodiak stays responsible.
+timeline 0..4
+- 0 w=300 Before hiring ;; Due diligence
+- 1.3 w=420 In writing ;; Ursa's duties, and who manages what
+- 4 w=420 At least every 12 months ;; __Check Ursa's compliance__
+- span green 0..4 Kodiak stays responsible
+```
+
 </MultipleChoice>
 
 ---
 
 ## One Organization Under All Three {/* #one-organization-under-all-three */}
 
-<Picture name="laptop" />
+<Picture name="one-hospital-three-hats" />
 
 The three sources come from different places (a U.S. statute, an EU regulation, and a contract with the card brands), but they often land on the same organization. **Grizzly Health** is a U.S. hospital system based in Illinois. It bills insurers electronically, so it is a covered health care provider under HIPAA. Its telehealth service offers second-opinion consultations to patients in Ireland, marketed there and priced in euros, so the GDPR applies to those patients' data even though Grizzly Health has no office in the EU. It accepts credit cards for copays and telehealth fees, so its acquiring bank requires PCI DSS compliance. Its patient portal and payment page are hosted by **Ursa Cloud**.
 
@@ -1045,6 +1180,16 @@ A stolen laptop holds the PHI of 2,000 members of Bear Co., a health insurer. Th
   > Seventy-two hours is the GDPR's deadline for notifying the supervisory authority. HIPAA has no 72-hour rule, and here no notice is due at all.
 
 HIPAA's breach notices apply to unsecured PHI, meaning PHI not rendered unusable, unreadable, or indecipherable to unauthorized people under HHS's guidance. Encryption that meets that guidance, with the key kept separate and uncompromised, secures the PHI, so the theft of the laptop does not trigger notice to members, HHS, or the media. Had the data been unencrypted, the 2,000 members would have been notified within 60 days, with notice to HHS at the same time.
+
+```drawing
+id: FIG-ISC-00530
+# Two things mean no notice for the stolen laptop
+text: Questions in order. Is the data encrypted as HHS's guidance says? If no: Notify all 2,000 members. Is the key safe, away from the laptop? If no: Notify all 2,000 members. At the end: No notice.
+fork
+- Is the data encrypted as HHS's guidance says? | No > Notify all 2,000 members
+- Is the key safe, away from the laptop? | No > Notify all 2,000 members
+- (end) No notice
+```
 
 </MultipleChoice>
 
@@ -1201,6 +1346,17 @@ Sun Bear Analytics, based in Dublin, checks payment details to block fraud on it
 
 Article 6 lists six lawful bases: consent, performance of a contract, legal obligation, vital interests, public interest, and legitimate interests. The legitimate interests basis applies when processing is necessary for the legitimate interests of the controller or a third party, unless the data subject's interests or rights override them. Preventing fraud on its marketplace is Sun Bear's legitimate interest, and no law requires the checks, Sun Bear has not sought consent, and it is not performing a public task.
 
+```drawing
+id: FIG-ISC-00531
+# The basis that is left when no other one fits
+text: Questions in order. Have the customers consented? If yes: Consent. Does a law require the checks? If yes: Legal obligation. Do the customers' interests come first? If yes: No basis: stop the checks. At the end: Sun Bear's legitimate interests.
+fork
+- Have the customers consented? | Yes > Consent
+- Does a law require the checks? | Yes > Legal obligation
+- Do the customers' interests come first? | Yes > No basis: stop the checks
+- (end) Sun Bear's legitimate interests
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00376">
@@ -1268,6 +1424,17 @@ Cub Payments runs a payment gateway. It receives card numbers from online mercha
   > Merchants remain responsible for their own compliance, but a service provider that handles their account data must meet PCI DSS too.
 
 PCI DSS applies to every entity that stores, processes, or transmits account data, including merchants, processors, acquirers, issuers, and service providers, and to any system that could affect the security of that data. A gateway that passes card numbers from checkout pages to acquirers transmits account data, so Cub is in scope as a service provider even though it stores nothing and sells nothing to cardholders. Its merchants, in turn, must manage Cub as a third-party service provider.
+
+```drawing
+id: FIG-ISC-00532
+# The numbers only pass through, and that is enough
+text: A timeline. Merchant's checkout page: Takes the card number. Cub Payments: Passes it on, keeps nothing. Acquiring bank: Authorizes the sale. A period: Transmits: in scope.
+timeline 0..2
+- 0 w=420 Merchant's checkout page ;; Takes the card number
+- 1 w=420 __Cub Payments__ ;; Passes it on, keeps nothing
+- 2 w=420 Acquiring bank ;; Authorizes the sale
+- span green 0.6..1.4 Transmits: in scope
+```
 
 </MultipleChoice>
 

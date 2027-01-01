@@ -3,7 +3,6 @@ number: 7.5
 title: From a goal to a control: // SP 800-53 and the CIS Controls
 subtitle: One catalog with blanks in it, and one short list
 bear: watering-can
-question: MCQ-ISC-00401
 ---
 
 ## The blank in the middle (hook)
@@ -122,29 +121,6 @@ image board 1:1 w=360
 ```
 
 So here's what to keep. [r1] The framework from the last video says what should be true. [r2] {SP 800-53|S P eight hundred, fifty-three} is a catalog of controls, and you fill in the blanks. [r3] An auditor tests what you filled in. [r4] The CIS Controls are a shorter list, 18 of them, against the most common attacks. [r5] And the Implementation Groups tell you how far to go.
-
-## One from the book (question)
-
-Here's one from the chapter. Grizzly Inc. finds programs on its computers that nobody approved. Read what the question tells you about them, because it's there to rule something out. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The programs aren't harmful, they're unknown
-[left 38]
-table What's wrong? | Here
-- @t1 Unknown device? | No
-- @t2 Harmful? | No
-- @t3 (hl@t3+0.6) Not on any list? | Yes
-[right]
-answers
-- @x1 Control 1, Inventory and Control of Enterprise Assets ;; That's the devices
-- @ok Control 2, Inventory and Control of Software Assets
-- @x2 Control 10, Malware Defenses ;; Nothing here is malicious
-- @x3 Control 16, Application Software Security ;; That's how software is made safe
-```
-
-[t1] Is there a device that nobody knew about? No. They know about the computers. [x1] So it isn't Control 1. [t2] Are the programs harmful? The question goes out of its way to say no. [x2] So it isn't Control 10, even though that's where your mind goes first. [t3] The trouble is that nobody approved them, and nobody has a list. [ok] That's Control 2, the inventory of software. If you know what's supposed to be there, you can find what isn't, and take it off. [x3] Control 16 has the word software in it, too. But that's about making sure that the software you build or buy is safe. It doesn't say what people can install.
 
 ## Where to go next (outro)
 

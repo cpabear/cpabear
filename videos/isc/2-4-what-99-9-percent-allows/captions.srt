@@ -460,110 +460,29 @@ fails and how long the repair takes,
 and see which one's cheaper to change.
 
 103
-00:05:19,154 --> 00:05:20,554
-Here's one from the chapter.
-
-104
-00:05:20,554 --> 00:05:23,637
-Kodiak's warehouse system is
-available 98% of the time,
-
-105
-00:05:23,637 --> 00:05:26,154
-and you've got four ways to improve it.
-
-106
-00:05:26,154 --> 00:05:27,703
-There's a fast way through this one,
-
-107
-00:05:27,703 --> 00:05:30,214
-if you remember what halving
-the repair is worth.
-
-108
-00:05:30,214 --> 00:05:32,234
-Stop the video here, and work it out.
-
-109
-00:05:41,065 --> 00:05:45,465
-Today, it runs for 490 hours,
-and it takes 10 to repair.
-
-110
-00:05:45,605 --> 00:05:50,965
-Cutting the repair to five would be
-the same as doubling the 490, to 980.
-
-111
-00:05:50,965 --> 00:05:53,597
-So the biggest number on the page, 990,
-
-112
-00:05:53,597 --> 00:05:56,825
-is about as good as a
-repair of five hours.
-
-113
-00:05:56,925 --> 00:05:58,805
-It gets you to 99.0%.
-
-114
-00:05:58,905 --> 00:06:01,365
-And one of these gets
-the repair down to four.
-
-115
-00:06:01,465 --> 00:06:07,185
-That's 490 divided by 494, or 99.2%.
-
-116
-00:06:07,305 --> 00:06:08,545
-So that's the one.
-
-117
-00:06:08,545 --> 00:06:11,973
-If you picked 990, you went for
-the biggest change in hours,
-
-118
-00:06:11,973 --> 00:06:13,665
-and it comes in second.
-
-119
-00:06:13,905 --> 00:06:19,225
-Going to 740 is only half again
-as long, so it gets you to 98.7.
-
-120
-00:06:19,225 --> 00:06:23,365
-And a repair of seven hours
-is about the same, at 98.6.
-
-121
-00:06:24,948 --> 00:06:28,708
+00:05:19,149 --> 00:05:22,909
 A string of nines sounds good,
 so ask two things about it.
 
-122
-00:06:28,708 --> 00:06:29,908
+104
+00:05:22,909 --> 00:05:24,109
 Nines of which hours?
 
-123
-00:06:29,908 --> 00:06:31,748
+105
+00:05:24,109 --> 00:05:25,949
 And how many minutes does that leave?
 
-124
-00:06:31,958 --> 00:06:35,578
+106
+00:05:26,159 --> 00:05:29,779
 In the next video, we'll put this
 whole unit to work on a simulation.
 
-125
-00:06:35,578 --> 00:06:38,442
+107
+00:05:29,779 --> 00:05:32,643
 There's an online grocer,
 with three backup schedules,
 
-126
-00:06:38,442 --> 00:06:42,018
+108
+00:05:32,643 --> 00:05:36,219
 and you have to say which recovery
 objectives each one meets.

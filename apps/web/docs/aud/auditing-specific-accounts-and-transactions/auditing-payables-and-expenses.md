@@ -106,6 +106,15 @@ Bear Co.'s auditor is evaluating controls in the expenditure cycle. Several of B
 
 The risk here is a second payment of a valid invoice. The control that addresses it is the treasurer's cancellation of the voucher package (stamping or perforating the invoice and its supporting documents "paid") when the payment is signed or released, so the documents cannot be presented again. The three-way match is the central control over paying only for goods that were ordered and received, but on its own it does not stop a duplicate copy of an invoice that matches the same documents. As a detective backup, the auditor can use data analytics to scan the year's disbursements for payments with the same vendor, amount, and invoice number.
 
+```drawing
+id: FIG-AUD-01228
+# A second copy passes the match but not the stamp
+text: A table. Three-way match, First invoice: Passes; Second copy: Passes too. Supporting papers, First invoice: Not yet canceled; Second copy: Canceled.
+table | First invoice | Second copy
+- Three-way match | Passes | __=yellow Passes too__
+- Supporting papers | Not yet canceled | __Canceled__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00731">
@@ -122,6 +131,25 @@ Bear Co. ordered 1,000 units of a part at \$8.00 each, which purchasing confirms
   > This pays the invoice as billed, skipping the match. The invoice overstates both the quantity received and the agreed price.
 
 The three-way match compares the purchase order (what was authorized, at what price), the receiving report (what actually arrived), and the vendor invoice (what the vendor is billing). All three must agree on items and quantities, the invoice must charge the price on the purchase order, and any difference is resolved before payment. Bear should pay for the 950 units received at the agreed \$8.00, or \$7,600.
+
+```drawing
+id: FIG-AUD-01229
+# The match takes two things off the vendor's bill
+text: A running total: Invoice, $8,200; 20 cents over the price, minus $200; 50 units that never came, minus $400; to pay, $7,600. The 50 units are at the agreed $8.00.
+bridge h=340 min=7000 $
+- (start) Invoice | 8200
+- 20 cents // over the price | -200
+- 50 units // that never came | -400
+- (total) To pay | 7600
+small The columns start at $7,000. The 50 units are at the agreed $8.00.
+[phone]
+table | Amount
+- Invoice | $8,200
+- 20 cents over the price | (200)
+- 50 units that never came | (400)
+- (total) To pay | $7,600
+small The 50 units are at the agreed $8.00.
+```
 
 </MultipleChoice>
 
@@ -181,6 +209,19 @@ The auditor of Bear Co. examines payments made in January, Year 2. Except where 
   > Bear had received nothing by December 31, so it owed nothing then. The deposit is a prepayment made in Year 2, and the order is at most a purchase commitment.
 
 The search for unrecorded liabilities starts outside the payables records and asks, for each item, when the goods or services were received. A January payment for goods or services received in December is a December 31 liability whatever the invoice date, so if it is not on the year-end listing, it was left out. Payments for goods received in January or for items not yet delivered belong to Year 2, and paying an invoice that is already on the listing confirms a recorded liability rather than revealing a missing one.
+
+```drawing
+id: FIG-AUD-01230
+# Ask when Bear got what it paid for
+text: A timeline. December 28: Repairs completed: owed. January 3: Materials shipped. March: Equipment comes. Bear paid for all three in January.
+timeline -6..60 pad=0
+- year gray -6..26 Year 1
+- year gray 26..60 Year 2
+- 15 w=420 December 28 ;; Repairs completed: __owed__
+- 32 w=300 January 3 ;; Materials shipped
+- 54 w=300 March ;; Equipment comes
+small Bear paid for all three in January.
+```
 
 </MultipleChoice>
 
@@ -288,6 +329,23 @@ At December 31, Year 1, Bear Co.'s records show \$60,000 owed to Polar Inc., but
 
 The auditor reconciles the vendor statement to Bear's records and asks which side is right for each difference. Bear mailed and recorded the \$15,000 payment in December, so it is a timing difference that needs no entry. The \$10,000 invoice is for goods Bear owned at year-end under FOB shipping point terms, so Bear should have recorded it. The correct balance is \$60,000 + \$10,000 = \$70,000, which also equals Polar's \$85,000 less the \$15,000 payment in transit.
 
+```drawing
+id: FIG-AUD-01231
+# Each side is missing one thing that the other knows
+text: A table. Balance, Bear's records: $60,000; Polar's statement: $85,000. Goods shipped December 28, Bear's records: 10,000; Polar's statement: Already in. Check in the mail, Bear's records: Already in; Polar's statement: (15,000). Owed, Bear's records: $70,000; Polar's statement: $70,000.
+table | Bear's records | Polar's statement
+- Balance | $60,000 | $85,000
+- Goods shipped December 28 | 10,000 | Already in
+- Check in the mail | Already in | (15,000)
+- (total) Owed | $70,000 | $70,000
+[phone]
+table | Bear | Polar
+- Balance | $60,000 | $85,000
+- Goods shipped | 10,000 |
+- Check in the mail | | (15,000)
+- (total) Owed | $70,000 | $70,000
+```
+
 </MultipleChoice>
 
 ---
@@ -378,6 +436,19 @@ Kodiak Corp.'s accounts payable subsidiary ledger shows credit balances of \$620
 
 The accounts payable listing should not net debit balances against credit balances owed to other vendors. Kodiak reports accounts payable of \$620,000 and reclassifies the \$35,000 of debit balances to current assets: a receivable for the duplicate payments and a prepayment for the advances. The auditor also follows up on the duplicate payments, which point to a weakness in the controls over disbursements.
 
+```drawing
+id: FIG-AUD-01232
+# Netting hides $35,000 on both sides of the balance sheet
+text: Bars to compare. The general ledger's net payables: $585,000. What Kodiak owes its vendors: $620,000 (accounts payable). What other vendors owe Kodiak: $35,000 (current asset).
+stack max=620000 The general ledger's net payables
+- gray 585000 $585,000
+- (hatch) 35000
+stack max=620000 What Kodiak owes its vendors
+- green 620000 $620,000 ;; Accounts payable
+stack max=620000 What other vendors owe Kodiak
+- green 35000 $35,000 ;; Current asset
+```
+
 </MultipleChoice>
 
 ### Purchase Commitments {/* #purchase-commitments */}
@@ -415,6 +486,29 @@ On October 1, Year 1, when the market price was \$16, Panda Industries signed a 
   > This measures the decline from the \$16 price at signing. The loss is the excess of the contract price over the year-end market price, not the change in market price.
 
 A loss on a firm, noncancelable, unhedged commitment to buy inventory is recognized when the market price falls below the contract price, measured as it would be for inventory on hand: (\$15 - \$12) × 20,000 = \$60,000, with a liability for the same amount. The measurement uses the price at the balance sheet date, so the partial recovery in February does not reduce it. Panda also discloses the commitment.
+
+```drawing
+id: FIG-AUD-01233
+# The loss is the gap on December 31
+text: A line of the market price against the contract price of $15. The market price is $16 on October 1, $12 on December 31, and $13 on February 20. The loss is the $3 between the contract price and the price on December 31, for 20,000 units.
+chart h=480 x=0..5 y=0..20:5 $ xt="0 October 1, 3 December 31, 4.7 February 20" left=130 right=130
+- hline gray 15
+- line green 0,16 3,12 4.7,13
+- dot green 3,12
+- note 0.9,18.3 ;; Contract: $15
+- note 2.45,8.5 ;; $12: a loss of $3 a unit
+- note 4.25,10.3 ;; $13
+small Market price of a unit. The $3 on 20,000 units is $60,000.
+[phone]
+chart h=480 x=0..5 y=0..20:5 $ xt="0 Oct. 1, 3 Dec. 31, 4.7 Feb. 20" left=95 right=80
+- hline gray 15
+- line green 0,16 3,12 4.7,13
+- dot green 3,12
+- note 0.8,18.3 ;; Contract: $15
+- note 2.2,8.3 ;; $12: $3 lost
+- note 4.3,10 ;; $13
+small Market price of a unit. The $3 on 20,000 units is $60,000.
+```
 
 </MultipleChoice>
 
@@ -480,6 +574,19 @@ What amount of unrecorded liabilities should the auditor propose adding to accou
   > This also adds the goods shipped FOB destination. The seller owned those goods until they arrived on January 3, so Bear owed nothing for them at year-end.
 
 The search for unrecorded liabilities asks, for each later payment, when the services were received or the goods became Bear's. The legal services were performed in December, and the goods shipped FOB shipping point became Bear's when they shipped on December 29, so both were liabilities at December 31: \$22,000 + \$30,000 = \$52,000. The goods shipped FOB destination and the January advertising belong to Year 2, and the rent was already recorded.
+
+```drawing
+id: FIG-AUD-01234
+# Two of the five payments were owed and left out
+text: Bars to compare. Owed at year-end, and not on the listing: $52,000: $22,000 (legal services in December) and $30,000 (goods shipped December 29). Nothing to add: $16,000 (came January 3), $9,000 (on the list) and $14,000 (January ads).
+stack max=52000 Owed at year-end, and not on the listing: $52,000
+- green 22000 $22,000 ;; Legal services in December
+- green 30000 $30,000 ;; Goods shipped December 29
+stack max=52000 Nothing to add
+- (hatch) 16000 $16,000 ;; Came January 3
+- (hatch) 9000 $9,000 ;; On the list
+- (hatch) 14000 $14,000 ;; January ads
+```
 
 </MultipleChoice>
 

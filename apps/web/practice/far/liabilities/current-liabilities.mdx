@@ -90,6 +90,17 @@ Before issuing its Year 2 financial statements on March 1, Year 3, Grizzly Inc. 
 
 A financing agreement demonstrates the ability to refinance only if it does not expire within one year of the balance sheet date and cannot be canceled in that time except for an objectively measurable violation, no provision is violated at the balance sheet date or afterward before the statements are issued (unless the lender waives the violation), and the lender can honor it. As described, Grizzly's agreement meets every condition. A current ratio of 1.3 in February breaches its covenant before the statements are issued, and without a waiver the agreement no longer shows that Grizzly can refinance, so all \$500,000 is current. When the agreement is signed, which lender signs it, and when Grizzly borrows do not matter.
 
+```drawing
+id: FIG-FAR-01292
+# The covenant broke before the statements came out
+text: A timeline. December 31, Year 2: Owes $500,000. February: Ratio of 1.3, below the 1.5 limit. March 1: Statements issued. March 15: The note comes due.
+timeline 0..10 pad=130
+- 0 w=440 December 31, Year 2 ;; Owes $500,000
+- 5 w=480 February ;; Ratio of 1.3, // __=yellow below the 1.5 limit__
+- 7.8 ^ w=440 March 1 ;; Statements issued
+- 10 w=420 March 15 ;; The note comes due
+```
+
 </MultipleChoice>
 
 ## Trade Accounts Payable {/* #trade-accounts-payable */}
@@ -140,6 +151,25 @@ There are no other differences, and Panda's search for unrecorded liabilities fo
 
 Each error is corrected in the record that has it. The control account has two: the \$6,000 invoice posted twice and the \$4,000 credit memo never posted, so it falls to \$365,000 - \$6,000 - \$4,000 = \$355,000. The subledger has one: the \$7,000 supplies invoice is missing, so it rises to \$348,000 + \$7,000 = \$355,000. With both records corrected and in agreement, Panda reports accounts payable of \$355,000.
 
+```drawing
+id: FIG-FAR-01294
+# Fix each error where it is, and the two records agree
+text: A table. As shown, Control account: $365,000; Subledger: $348,000. Posted twice, Control account: (6,000). Credit memo, Control account: (4,000). Supplies invoice, Subledger: 7,000. Corrected, Control account: $355,000; Subledger: $355,000.
+table | Control account | Subledger
+- As shown | $365,000 | $348,000
+- Posted twice | (6,000) |
+- Credit memo | (4,000) |
+- Supplies invoice | | 7,000
+- (total) Corrected | $355,000 | $355,000
+[phone]
+table | Control | Subledger
+- As shown | $365,000 | $348,000
+- Posted twice | (6,000) |
+- Credit memo | (4,000) |
+- Supplies | | 7,000
+- (total) Corrected | $355,000 | $355,000
+```
+
 </MultipleChoice>
 
 ## Goods in Transit and Vendor Debit Balances {/* #goods-in-transit-and-vendor-debit-balances */}
@@ -160,6 +190,19 @@ Bear Co.'s December 31, Year 1, balance sheet shows current assets of \$600,000 
   > This leaves out the goods shipped FOB shipping point: \$612,000 ÷ \$312,000. Title passed to Bear when the seller shipped them on December 29, so Bear owned the goods and owed for them at year-end.
 
 Two corrections are needed. Reporting the \$12,000 of debit balances as a receivable instead of netting them adds \$12,000 to both current assets and accounts payable. Recording the goods shipped FOB shipping point, which Bear owned once they were shipped, adds \$30,000 to both inventory and accounts payable. The goods shipped FOB destination are still the seller's. Current assets are \$600,000 + \$12,000 + \$30,000 = \$642,000, current liabilities are \$300,000 + \$12,000 + \$30,000 = \$342,000, and the current ratio is \$642,000 ÷ \$342,000 = 1.88. Working capital stays \$300,000, but the ratio falls, because adding the same amount to both sides pulls a ratio above 1 toward 1.
+
+```drawing
+id: FIG-FAR-01295
+# The same $42,000 weighs more on the smaller side
+text: Bars to compare. Current assets: $642,000: $600,000 and $42,000. Current liabilities: $342,000: $300,000 and $42,000. The ratio falls from 2.00 to 1.88.
+stack max=642000 Current assets: $642,000
+- gray 600000 $600,000
+- green 42000 $42,000
+stack max=642000 Current liabilities: $342,000
+- gray 300000 $300,000
+- green 42000 $42,000
+small The ratio falls from 2.00 to 1.88.
+```
 
 </MultipleChoice>
 
@@ -182,6 +225,18 @@ On May 1, Year 1, Kodiak Corp. borrowed \$200,000 on a two-year, 12% note. Inter
 
 Interest is \$200,000 × 12% = \$24,000 a year, or \$2,000 a month. Kodiak paid six months, \$12,000, on November 1, Year 1. At December 31, it accrues interest from the last payment date: \$200,000 × 12% × 2/12 = \$4,000 of interest payable. Interest expense for Year 1 covers the eight months from May 1 to December 31: the \$12,000 paid plus the \$4,000 accrued, or \$16,000.
 
+```drawing
+id: FIG-FAR-01296
+# After each payment, interest starts to build again
+text: A timeline. May 1: Borrows $200,000. November 1: Pays $12,000. December 31: Owes $4,000. A period: $12,000 of expense, paid. A period: $4,000.
+timeline 0..8 pad=80
+- 0 May 1 ;; Borrows $200,000
+- 6 November 1 ;; Pays $12,000
+- 8 December 31 ;; Owes $4,000
+- span gray 0..6 $12,000 of expense, paid
+- span green 6..8 $4,000
+```
+
 </MultipleChoice>
 
 ## Current Portion of Long-Term Debt {/* #current-portion-of-long-term-debt */}
@@ -202,6 +257,15 @@ Panda Industries has a 6% mortgage note payable with a balance of \$500,000 at D
   > This reports the whole mortgage as current because an installment falls due within the year. Only the principal due within 12 months is current; the other \$470,000 is noncurrent.
 
 The current portion of long-term debt is the principal due within one year (or the operating cycle, if longer) of the balance sheet date. The next installment, on June 30, Year 2, is \$60,000, of which \$500,000 × 6% = \$30,000 is interest and \$30,000 reduces principal. Panda reports \$30,000 as the current portion and \$470,000 as long-term debt, net of current portion. Separately, it reports interest payable of \$500,000 × 6% × 6/12 = \$15,000 for July through December. The warehouse's carrying amount does not affect the classification.
+
+```drawing
+id: FIG-FAR-01297
+# Half of the next installment is only interest
+text: A bar. The $60,000 due on June 30, Year 2: $30,000 (interest, at 6%) and $30,000 (principal: the current portion).
+stack max=60000 The $60,000 due on June 30, Year 2
+- gray 30000 $30,000 ;; Interest, at 6%
+- green 30000 $30,000 ;; Principal: the current portion
+```
 
 </MultipleChoice>
 
@@ -371,6 +435,25 @@ Sloth Security self-insures its employees' medical costs. In Year 2, it paid \$1
 
 A self-insurer recognizes the cost of loss events in the period they occur, whether or not a claim has been filed. Year 2 care cost \$150,000 - \$40,000 = \$110,000 paid, plus \$35,000 submitted and \$20,000 incurred but not reported, for \$165,000. Equivalently, expense is the ending liability of \$55,000, plus payments of \$150,000, less the beginning liability of \$40,000. The \$170,000 expected for Year 3 is not a Year 2 expense or liability, because that care has not been received.
 
+```drawing
+id: FIG-FAR-01304
+# From what was paid to what Year 2 care cost
+text: A running total: Paid in Year 2, $150,000; for Year 1 care, minus $40,000; submitted, unpaid, plus $35,000; not yet submitted, plus $20,000; Year 2 expense, $165,000.
+bridge h=360 $
+- (start) Paid in // Year 2 | 150000
+- For Year 1 // care | -40000
+- Submitted, // unpaid | +35000
+- Not yet // submitted | +20000
+- (total) Year 2 // expense | 165000
+[phone]
+table | Amount
+- Paid in Year 2 | $150,000
+- For Year 1 care | (40,000)
+- Submitted, unpaid | 35,000
+- Not yet submitted | 20,000
+- (total) Year 2 expense | $165,000
+```
+
 </MultipleChoice>
 
 ## Exit or Disposal Activities (ASC 420) {/* #exit-or-disposal-activities-asc-420 */}
@@ -391,6 +474,18 @@ On November 20, Year 1, Grizzly Inc.'s board approved closing a distribution cen
   > This adds the consolidation costs. Other associated exit costs are recognized when incurred, and the consolidation will not happen until March, Year 2.
 
 ASC 420 recognizes each exit cost when it is incurred, not when the plan is approved. One-time termination benefits are incurred when the plan is communicated, and because the employees are not required to work beyond the minimum retention period, the full \$360,000 is recognized on December 10. The contract cost waits for the cease-use date in Year 2, and the consolidation cost waits until it is incurred in March, Year 2.
+
+```drawing
+id: FIG-FAR-01305
+# Each exit cost waits for its own event
+text: A timeline. November 20: Board approves: $0. December 10: Employees told: $360,000. December 31: Year 1 ends. January 31: Contract unused: $50,000. March: Consolidating: $80,000.
+timeline 0..10 pad=130
+- 0.3 w=400 November 20 ;; Board approves: $0
+- 2.8 ^ w=440 December 10 ;; Employees told: __$360,000__
+- 4.6 w=380 December 31 ;; Year 1 ends
+- 7 ^ w=460 January 31 ;; Contract unused: $50,000
+- 10 w=420 March ;; Consolidating: $80,000
+```
 
 </MultipleChoice>
 
@@ -420,6 +515,17 @@ What amount should Bear report as accretion expense on the liability for Year 3?
 
 The liability started at \$25,000 × 3.312127 = \$82,803. In Year 2, accretion of \$6,624 (8%) and the \$25,000 payment left \$64,427, the present value of the three remaining payments at 8% (\$25,000 × 2.577097). Year 3 accretion is \$64,427 × 8% = \$5,154. The change in Bear's rate does not matter: both accretion and any revision of the cash flows use the rate from the liability's first measurement. Accretion is not interest cost, so it is never capitalized.
 
+```drawing
+id: FIG-FAR-01306
+# A smaller liability grows by less
+text: A table. January 1, Year 2: $82,803; Year 3: $64,427. Accretion, at 8%, Year 2: 6,624; Year 3: 5,154. Payment, Year 2: (25,000); Year 3: (25,000). December 31, Year 2: $64,427; Year 3: $44,581.
+table | Year 2 | Year 3
+- January 1 | $82,803 | $64,427
+- Accretion, at 8% | 6,624 | __5,154__
+- Payment | (25,000) | (25,000)
+- (total) December 31 | $64,427 | $44,581
+```
+
 </MultipleChoice>
 
 ## Asset Retirement Obligations (ASC 410-20) {/* #asset-retirement-obligations-asc-410-20 */}
@@ -441,6 +547,26 @@ On January 1, Year 1, Polar Co. placed in service a pipeline that cost \$6,000,0
 
 The obligation is recognized at the present value of the removal cost, \$2,000,000 × 0.362446 = \$724,892, and the same amount is added to the pipeline as an asset retirement cost. Accretion compounds: Year 1 accretion of \$724,892 × 7% = \$50,742 raises the obligation to \$775,634, and Year 2 accretion is \$775,634 × 7% = \$54,294. Depreciation of the asset retirement cost (\$48,326 a year) and of the pipeline's own \$6,000,000 cost (\$400,000 a year) is reported separately. Accretion is an operating expense, not interest expense.
 
+```drawing
+id: FIG-FAR-01307
+# Year 2 accretion is earned on Year 1 accretion too
+text: A running total: Year 1, start, $724,892; at 7%, plus $50,742; Year 2, start, $775,634; at 7%, plus $54,294; Year 3, start, $829,928.
+bridge h=360 min=700000 $
+- (start) Year 1, // start | 724892
+- At 7% | +50742
+- (total) Year 2, // start | 775634
+- At 7% | +54294
+- (total) Year 3, // start | 829928
+small The columns start at $700,000.
+[phone]
+table | Amount
+- Year 1, start | $724,892
+- At 7% | 50,742
+- (total) Year 2, start | $775,634
+- At 7% | 54,294
+- (total) Year 3, start | $829,928
+```
+
 </MultipleChoice>
 
 ## Conditional Asset Retirement Obligations {/* #conditional-asset-retirement-obligations */}
@@ -461,5 +587,17 @@ On January 1, Year 1, Panda Industries bought a building whose asbestos the law 
   > This records the undiscounted removal cost. An asset retirement obligation is measured at fair value, the present value of the expected cost.
 
 A conditional asset retirement obligation that cannot be reasonably estimated is disclosed, and it is recognized in the first period in which a reasonable estimate can be made. The board's plan gives Panda a settlement date, so on December 31, Year 3, it measures the obligation at fair value: \$150,000 × 0.747258 = \$112,089. It adds the same amount to the building's carrying amount as an asset retirement cost, and from then on accretes the liability and depreciates the cost.
+
+```drawing
+id: FIG-FAR-01308
+# The board's plan gives the removal a date
+text: A timeline. January 1, Year 1: Buys the building. December 31, Year 3: Plan approved: $112,089. End of Year 8: Pays $150,000. A period: No date: disclose it. A period: Five years at 6%.
+timeline 0..8 pad=130
+- 0 w=420 January 1, Year 1 ;; Buys the building
+- 3 w=440 December 31, Year 3 ;; Plan approved: __$112,089__
+- 8 w=420 End of Year 8 ;; Pays $150,000
+- span gray 0..3 No date: disclose it
+- span green 3..8 Five years at 6%
+```
 
 </MultipleChoice>

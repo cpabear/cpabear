@@ -2,15 +2,15 @@
 
 A series of 92 videos for the ISC section (78 original voiced videos, 13 expansion lessons in the modern Rob format, and 4.5, which teaches SQL from the beginning in that format), about 14.5 hours in total. The average is 9.5 minutes, and the longest is 12. The order follows the book, with the moves explained under Units.
 
-- **Lesson** (26 videos): one idea, a drawing that builds as you talk, and one question at the end.
-- **Worked problem** (47): one case, with something to look at from start to finish. A query is run, a schedule is worked, a document is marked up, or a test is carried to its conclusion. One question at the end.
+- **Lesson** (26 videos): one idea, and a drawing that builds as you talk.
+- **Worked problem** (47): one case, with something to look at from start to finish. A query is run, a schedule is worked, a document is marked up, or a test is carried to its conclusion.
 - **Simulation** (5): one of the site's own simulations worked in the exam view. Another 52 videos have a simulation listed to link to as the next step.
 
 More than half of this exam tests remembering and understanding, so the danger is a series of word lists. Every video here has a system, a document, or a timeline to draw instead, and the list of terms stays in the chapter.
 
 Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
 
-The questions have short stems: a median of 47 words. 62 of the 72 are 55 words or fewer, and the longest is 76. The 10 longer ones are listed under Longer questions, near the end.
+The videos ended with one of the book's questions until January 2027, when the project's owner asked for those to come out. The Question column below is for the practice videos to come. The questions have short stems: a median of 47 words. 62 of the 72 are 55 words or fewer, and the longest is 76. The 10 longer ones are listed under Longer questions, near the end.
 
 ## Units
 
@@ -83,8 +83,7 @@ They cover all three formats and all three content areas, with five kinds of pic
 2. **Draw the system.** Add one part at a time as you say it. Name a term when the viewer can already see the thing it names.
 3. **Make something happen to it.** A record goes missing, a server fails, or an attacker gets in. Show what the attack does and which control stops it, never how to carry it out.
 4. **Come to a decision.** End with what the CPA concludes or recommends, and why the easy answer is wrong.
-5. **Pause on the question.** Show it, tell the viewer to stop the video, then solve it and say why each wrong choice is wrong.
-6. **Send them on** to the chapter section, its practice set, and the simulation.
+5. **Send them on** to the chapter section, its practice set, and the simulation.
 
 Keep one company's facts through a run of videos where the book does: Bear Co.'s sample database in 4.2, 4.5, 5.1, 5.2, and 5.3, Bear's payroll system in 11.7, and Polar's SOC 2 engagement from its draft description (11.8) through the four control cases (12.3 to 12.5).
 

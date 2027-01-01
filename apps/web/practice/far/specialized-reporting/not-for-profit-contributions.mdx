@@ -35,6 +35,18 @@ Polar awarded no scholarships. What amounts should Polar report as tuition reven
 
 Tuition is an exchange transaction under ASC 606: revenue is recognized as Polar satisfies its performance obligation, so the fall semester's \$5,000,000 is Year 1 revenue, without donor restrictions, and the \$2,000,000 collected for spring is a liability (deferred revenue) at December 31, Year 1. The lecture gift is a contribution: unconditional, so recognized when received, and reported as \$300,000 of revenue with donor restrictions until Polar holds the lectures.
 
+```drawing
+id: FIG-FAR-01646
+# Tuition waits for the semester, and the gift does not
+text: A timeline. A period: Fall: $5,000,000. A period: Spring: $2,000,000. December: Spring tuition and the gift arrive: only the gift is revenue.
+timeline 0..18
+- year gray 0..12 Year 1
+- year gray 12..18 Year 2
+- span green 7.8..12 Fall: $5,000,000
+- span gray 12..16.5 Spring: $2,000,000
+- 11.5 w=560 December ;; Spring tuition and the gift arrive: // __only the gift is revenue__
+```
+
 </MultipleChoice>
 
 ## Contributions: General Rules {/* #contributions-general-rules */}
@@ -92,6 +104,18 @@ What amount should Bear Haven report as contribution revenue with donor restrict
 
 An unconditional pledge is recognized when it is made, at the present value of the cash Bear Haven expects to collect when the payments stretch beyond a year: \$20,000 × 2.673012 = \$53,460. Because the cash comes in later periods, the pledge carries an implied time restriction and is reported with donor restrictions. The \$6,540 discount is accreted over Year 2 to Year 4 as additional contribution revenue, not interest income.
 
+```drawing
+id: FIG-FAR-01647
+# The first payment is a full year away
+text: A timeline. December 31, Year 1: Worth $53,460. December 31, Year 2: $20,000. December 31, Year 3: $20,000. December 31, Year 4: $20,000. A period: $6,540 of discount, accreted as the years pass.
+timeline 0..3 pad=150
+- 0 w=340 December 31, Year 1 ;; Worth __$53,460__
+- 1 w=340 December 31, Year 2 ;; $20,000
+- 2 w=340 December 31, Year 3 ;; $20,000
+- 3 w=340 December 31, Year 4 ;; $20,000
+- span green 0..3 $6,540 of discount, accreted as the years pass
+```
+
 </MultipleChoice>
 
 ## Conditional Gifts Received in Advance {/* #conditional-gifts-received-in-advance */}
@@ -118,6 +142,18 @@ May 15, Year 2
 Dr. Refundable advance[l] 150,000
 Dr. Pledges receivable[a] 250,000
     Cr. Contribution revenue[r] 400,000
+```
+
+```drawing
+id: FIG-FAR-01648
+# One date makes all of it revenue
+text: A timeline. October, Year 1: $150,000 arrives. May 15, Year 2: Accredited: $400,000 of revenue. February, Year 3: $250,000 arrives. A period: The advance is a liability. A period: The rest is a pledge.
+timeline 9.5..25.5 pad=150
+- 9.5 w=340 October, Year 1 ;; $150,000 arrives
+- 16.5 w=420 May 15, Year 2 ;; Accredited: // __$400,000 of revenue__
+- 25.5 w=340 February, Year 3 ;; $250,000 arrives
+- span gray 9.5..16.5 The advance is a liability
+- span green 16.5..25.5 The rest is a pledge
 ```
 
 </MultipleChoice>
@@ -167,6 +203,17 @@ Polar University, a nongovernmental, not-for-profit entity, received a painting 
   > The third condition requires proceeds to buy other collection items or care for the collection. A policy that lets them pay general costs fails it.
 
 Collection items need not be capitalized only if all three conditions are met: they are held for public exhibition, education, or research; they are protected, kept unencumbered, cared for, and preserved; and the NFP's policy requires proceeds from their sale to be used to acquire other collection items or for the direct care of existing collections. A policy that lets sale proceeds pay general operating costs fails the third condition, so Polar cannot use the election and must recognize the painting at fair value as an asset and as contribution revenue.
+
+```drawing
+id: FIG-FAR-01649
+# The collection may stay off the books only after three yeses
+text: Questions in order. Held for exhibition? If no: Record it. Protected and preserved? If no: Record it. Sale money kept for collections? If no: Record it. At the end: May stay off.
+stairs
+- Held for // exhibition? | No > Record it
+- Protected and // preserved? | No > Record it
+- Sale money kept // for collections? | No > __Record it__
+- (end) May stay off
+```
 
 </MultipleChoice>
 
@@ -219,6 +266,20 @@ In November, Year 1, Bruin Community Foundation, a nongovernmental, not-for-prof
 
 A restriction affects classification, not timing. Bruin recognizes the \$50,000 pledge as contribution revenue with donor restrictions in Year 1, when it is made. Collecting the cash in Year 2 changes the receivable to cash but releases nothing, because the donor's purpose is still unmet. In Year 3, when Bruin runs the camp, it reports \$50,000 of net assets released from restrictions, moving the amount to the without donor restrictions column, where the camp's costs are reported.
 
+```drawing
+id: FIG-FAR-01650
+# The promise, the cash, and the camp fall in three years
+text: A timeline. November: pledged: Revenue. June: collected: Nothing changes. July: the camp: Released. A period: With donor restrictions.
+timeline 0..36
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- year gray 24..36 Year 3
+- 10.5 w=340 November: pledged ;; __Revenue__
+- 17.5 w=340 June: collected ;; Nothing changes
+- 30.5 w=340 July: the camp ;; __Released__
+- span green 10.5..30.5 With donor restrictions
+```
+
 </MultipleChoice>
 
 ## Fundraising Events {/* #fundraising-events */}
@@ -239,6 +300,18 @@ Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, held a golf tou
   > This subtracts Grizzly's \$110 cost instead of the \$150 fair value. The split between exchange and contribution depends on the value the donor receives.
 
 A payment for a special event is part exchange and part contribution. The exchange part, the fair value of the benefits, is special event revenue: 200 × \$150 = \$30,000. The rest is contribution revenue: 200 × (\$400 - \$150) = \$50,000. Grizzly's cost of the golf and lunch, 200 × \$110 = \$22,000, is reported as costs of direct benefits to donors, and the \$6,000 spent promoting the event is fundraising expense.
+
+```drawing
+id: FIG-FAR-01651
+# Two kinds of revenue, and two kinds of cost
+text: Bars to compare. Paid by the players: $80,000: $50,000 (contribution revenue) and $30,000 (golf and lunch, at fair value). Spent by Grizzly: $28,000: $22,000 (benefits to donors) and $6,000 (fundraising).
+stack max=80000 Paid by the players: $80,000
+- green 50000 $50,000 ;; Contribution revenue
+- gray 30000 $30,000 ;; Golf and lunch, // at fair value
+stack max=80000 Spent by Grizzly: $28,000
+- dark 22000 $22,000 ;; Benefits // to donors
+- green 6000 $6,000 ;; Fundraising
+```
 
 </MultipleChoice>
 
@@ -268,5 +341,15 @@ Bruin had passed none of the gifts on by December 31, Year 1. What amount should
   > This treats every gift that names a beneficiary as an agency transaction. Variance power or a financial interrelationship makes the gift the recipient's contribution.
 
 A recipient that receives assets for a specified beneficiary reports contribution revenue if the donor explicitly granted it variance power or if the recipient and the beneficiary are financially interrelated. Otherwise it is an agent and reports a liability to the beneficiary. Bruin reports \$100,000 + \$40,000 = \$140,000 of contribution revenue and a \$60,000 liability to Bear Haven.
+
+```drawing
+id: FIG-FAR-01652
+# Two ways for the money to be Bruin's own revenue
+text: Questions in order. May Bruin redirect the gift? If yes: Polar's $100,000: revenue. Are the two financially interrelated? If yes: The hospital's $40,000: revenue. At the end: Bear Haven's $60,000: a liability.
+fork
+- May Bruin redirect the gift? | Yes > Polar's $100,000: revenue
+- Are the two financially interrelated? | Yes > The hospital's $40,000: revenue
+- (end) Bear Haven's $60,000: a liability
+```
 
 </MultipleChoice>

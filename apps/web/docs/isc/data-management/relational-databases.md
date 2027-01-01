@@ -119,6 +119,16 @@ Kodiak Corp.'s Payments table stores each payment's Amount in a `VARCHAR` field.
 
 The data type is the first integrity rule. Text is compared one character at a time from the left, so in descending order "900" comes first, then "4500", then "12000". Stored as a number, \$12,000 would come first. Every report built on the field inherits the problem, such as a list of the largest payments or a filter for payments over a threshold. Amounts belong in an exact decimal type such as `DECIMAL(12, 2)`, not text and not a floating-point type.
 
+```drawing
+id: FIG-ISC-00459
+# Text looks at the first digit, not the size
+text: A table. First, Sorted as text: $900; Sorted as numbers: $12,000. Second, Sorted as text: $4,500; Sorted as numbers: $4,500. Third, Sorted as text: $12,000; Sorted as numbers: $900.
+table Largest first | Sorted as text | Sorted as numbers
+- First | __=yellow $900__ | $12,000
+- Second | $4,500 | $4,500
+- Third | $12,000 | $900
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00146">
@@ -170,6 +180,13 @@ A numeric type stores a number's value, and a leading zero adds nothing to the v
 <Picture name="dashboard-inspector" />
 
 A **view** is a saved query that users and programs can read as though it were a table. It stores no data of its own. Each time someone reads it, the database runs the query against the tables underneath, the **base tables**, so a view always shows their current contents. Bear Co. could define a view of its open receivables:
+
+```breakdown
+CREATE VIEW
+OpenInvoices | the name people read it by
+AS
+SELECT ... FROM Invoices WHERE Status = 'Open' | the query it runs each time
+```
 
 ```sql db=bear-sales
 CREATE VIEW OpenInvoices AS
@@ -232,6 +249,17 @@ What total does a report built on the view show today?
 
 A view holds no data of its own: each time it is read, the database runs its query against the current base table. So the view's age does not matter, and its definition does. `WHERE Status = 'Open'` keeps invoices 701 and 704, for \$7,500. The \$4,000 disputed invoice is still owed, so a report that relies on this view understates what customers owe Kodiak. The auditor would read the view's definition and reconcile the report to the Invoices table itself.
 
+```drawing
+id: FIG-ISC-00460
+# The view leaves out $4,000 that Kodiak is still owed
+text: A bar for the $11,500 that customers still owe Kodiak. The view keeps the two open invoices, 701 for $5,000 and 704 for $2,500, which make $7,500. It leaves out disputed invoice 703, for $4,000.
+stack max=11500 Not yet paid: $11,500
+- green 5000 $5,000 ;; 701, open
+- green 2500 $2,500 ;; 704, open
+- (hatch) 4000 $4,000 ;; 703, disputed
+small The view keeps the two open invoices, for $7,500.
+```
+
 </MultipleChoice>
 
 ---
@@ -287,6 +315,23 @@ Kodiak gives every asset its own tag when the asset is received, but some assets
 
 A primary key is the field, or set of fields, whose value identifies exactly one record, so it must be unique and it must never be NULL. AssetTag passes both tests. SerialNumber fails the second: it is missing for assets that have no manufacturer's number, so it cannot identify every record, though it remains useful evidence that a recorded asset exists. Description and Location repeat across assets and fail the first test.
 
+```drawing
+id: FIG-ISC-00461
+# A primary key has to pass two tests
+text: A table. AssetTag, Never repeats?: Yes; Never missing?: Yes. SerialNumber, Never repeats?: Yes; Never missing?: No: the furniture has none. Description, Never repeats?: No: two forklifts; Never missing?: Yes. Location, Never repeats?: No: two in the warehouse; Never missing?: Yes.
+table Field | Never repeats? | Never missing?
+- __AssetTag__ | Yes | Yes
+- SerialNumber | Yes | No: the furniture has none
+- Description | No: two forklifts | Yes
+- Location | No: two in the warehouse | Yes
+[phone]
+table Field | Never repeats? | Never missing?
+- __AssetTag__ | Yes | Yes
+- SerialNumber | Yes | No
+- Description | No | Yes
+- Location | No | Yes
+```
+
 </MultipleChoice>
 
 ### Foreign Keys {/* #foreign-keys */}
@@ -340,7 +385,7 @@ A foreign key holds the primary key of a record in another table. The table that
 
 ### Composite Keys {/* #composite-keys */}
 
-<Picture name="two-key-encryption" />
+<Picture name="two-halves-one-ticket" />
 
 A **composite key** is a primary key made of two or more fields that identify a record only together. No single field in InvoiceLines is unique (invoice 5001 has two lines, and product 201 appears on three invoices), but the pair (InvoiceID, ProductID) is, so it is the table's primary key.
 
@@ -359,6 +404,19 @@ Bear Co.'s InvoiceLines table has the composite primary key (InvoiceID, ProductI
 
 A composite key identifies a record only by all of its fields together. (InvoiceID, ProductID) allows a product on many invoices and many products on one invoice, but each product only once on each invoice. That is a business rule built into the key, and here it blocks a legitimate sale of one product at two prices. If Bear needs to record such sales, the key must change: number the lines and key the table on (InvoiceID, LineNumber). See [Normalization and Database Review](./normalization-and-database-review.md#example-examining-polar-incs-purchasing-database).
 
+```drawing
+id: FIG-ISC-00462
+# The price may differ, but the key is the same
+text: A table. On file, InvoiceID: 5006; ProductID: 202; Quantity: 20; Price: $150. Refused, InvoiceID: 5006; ProductID: 202; Quantity: 10; Price: $120.
+table | InvoiceID | ProductID | Quantity | Price
+- On file | __5006__ | __202__ | 20 | $150
+- Refused | __5006__ | __202__ | 10 | $120
+[phone]
+table | InvoiceID | ProductID | Price
+- On file | __5006__ | __202__ | $150
+- Refused | __5006__ | __202__ | $120
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00155">
@@ -375,6 +433,21 @@ Polar Inc.'s ExchangeRates table holds the fields CurrencyCode, RateDate, and Ra
   > Neither field is unique alone, but each currency appears only once on each day, so the pair identifies each row and refuses a second rate for the same currency and day.
 
 A composite key is a primary key made of two or more fields that identify a record only together, and it should hold no field it does not need. (CurrencyCode, RateDate) allows many rates for each currency and many currencies on each day, but only one rate for each currency on each day, which is the business rule. Adding Rate to the key would keep the key unique even when the rule is broken. With the right key, a second euro rate for the same day is refused, so a currency conversion cannot pick up the wrong one.
+
+```drawing
+id: FIG-ISC-00463
+# Currencies repeat across, and dates repeat down
+text: A table. Euro, Monday: A rate; Tuesday: Only one rate; Wednesday: A rate. Yen, Monday: A rate; Tuesday: A rate; Wednesday: A rate. Peso, Monday: A rate; Tuesday: A rate; Wednesday: A rate.
+table | Monday | Tuesday | Wednesday
+- Euro | A rate | __Only one rate__ | A rate
+- Yen | A rate | A rate | A rate
+- Peso | A rate | A rate | A rate
+[phone]
+table | Monday | Tuesday
+- Euro | A rate | __Only one__
+- Yen | A rate | A rate
+- Peso | A rate | A rate
+```
 
 </MultipleChoice>
 
@@ -399,10 +472,10 @@ id: FIG-ISC-00037
 # Two valid IDs can be one customer
 text: Polar Inc. set up twice in a customer table. The records have two CustomerIDs, 101 and the next number the system assigns, and both are valid. The TIN is the same on both, so a UNIQUE constraint on the TIN would refuse the second record.
 svg h=350
-<text x="0" y="34" class="ax">CustomerID</text><rect x="0" y="58" width="470" height="84" fill="var(--track)" /><text x="28" y="113">101</text><rect x="0" y="148" width="470" height="84" fill="var(--track)" /><text x="28" y="203">The next number</text><text x="480" y="34" class="ax">CustomerName</text><rect x="480" y="58" width="560" height="84" fill="var(--track)" /><text x="508" y="113">Polar Inc.</text><rect x="480" y="148" width="560" height="84" fill="var(--track)" /><text x="508" y="203">Polar Inc.</text><text x="1050" y="34" class="ax">TIN</text><rect x="1050" y="58" width="630" height="84" fill="var(--tint)" /><text x="1078" y="113">Its number</text><rect x="1050" y="148" width="630" height="84" fill="var(--tint)" /><text x="1078" y="203">The same number</text><text x="0" y="286">Both IDs are valid</text><text x="1050" y="286" fill="var(--green-text)"><tspan x="1050">UNIQUE here would</tspan><tspan x="1050" dy="46">refuse the second record</tspan></text>
+<text x="0" y="34" class="ax">CustomerID</text><rect x="0" y="58" width="470" height="84" fill="var(--track)" /><text x="28" y="113">101</text><rect x="0" y="148" width="470" height="84" fill="var(--track)" /><text x="28" y="203">The next number</text><text x="480" y="34" class="ax">CustomerName</text><rect x="480" y="58" width="560" height="84" fill="var(--track)" /><text x="508" y="113">Polar Inc.</text><rect x="480" y="148" width="560" height="84" fill="var(--track)" /><text x="508" y="203">Polar Inc.</text><text x="1050" y="34" class="ax">TIN</text><rect x="1050" y="58" width="630" height="84" fill="var(--tint)" /><text x="1078" y="113">Its number</text><rect x="1050" y="148" width="630" height="84" fill="var(--tint)" /><text x="1078" y="203">The same number</text><text x="0" y="286">Both IDs are valid</text><text x="1050" y="286" fill="var(--green-text)"><tspan x="1050">`UNIQUE` here would</tspan><tspan x="1050" dy="46">refuse the second record</tspan></text>
 [phone]
 svg h=400 w=760
-<text x="0" y="34" class="ax sm">CustomerID</text><rect x="0" y="58" width="226" height="78" fill="var(--track)" /><text x="18" y="110" class="sm">101</text><rect x="0" y="142" width="226" height="78" fill="var(--track)" /><text x="18" y="194" class="sm">Next one</text><text x="234" y="34" class="ax sm">Name</text><rect x="234" y="58" width="226" height="78" fill="var(--track)" /><text x="252" y="110" class="sm">Polar Inc.</text><rect x="234" y="142" width="226" height="78" fill="var(--track)" /><text x="252" y="194" class="sm">Polar Inc.</text><text x="468" y="34" class="ax sm">TIN</text><rect x="468" y="58" width="292" height="78" fill="var(--tint)" /><text x="486" y="110" class="sm">Its number</text><rect x="468" y="142" width="292" height="78" fill="var(--tint)" /><text x="486" y="194" class="sm">The same one</text><text x="0" y="274" class="sm"><tspan x="0">Both IDs</tspan><tspan x="0" dy="46">are valid</tspan></text><text x="468" y="274" class="sm" fill="var(--green-text)"><tspan x="468">UNIQUE here</tspan><tspan x="468" dy="42">would refuse it</tspan></text>
+<text x="0" y="34" class="ax sm">CustomerID</text><rect x="0" y="58" width="226" height="78" fill="var(--track)" /><text x="18" y="110" class="sm">101</text><rect x="0" y="142" width="226" height="78" fill="var(--track)" /><text x="18" y="194" class="sm">Next one</text><text x="234" y="34" class="ax sm">Name</text><rect x="234" y="58" width="226" height="78" fill="var(--track)" /><text x="252" y="110" class="sm">Polar Inc.</text><rect x="234" y="142" width="226" height="78" fill="var(--track)" /><text x="252" y="194" class="sm">Polar Inc.</text><text x="468" y="34" class="ax sm">TIN</text><rect x="468" y="58" width="292" height="78" fill="var(--tint)" /><text x="486" y="110" class="sm">Its number</text><rect x="468" y="142" width="292" height="78" fill="var(--tint)" /><text x="486" y="194" class="sm">The same one</text><text x="0" y="274" class="sm"><tspan x="0">Both IDs</tspan><tspan x="0" dy="46">are valid</tspan></text><text x="468" y="274" class="sm" fill="var(--green-text)"><tspan x="468">`UNIQUE` here</tspan><tspan x="468" dy="42">would refuse it</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00156">
@@ -437,6 +510,25 @@ Social Security number (SSN) is the primary key of Grizzly Inc.'s Employees tabl
 
 Natural keys make poor primary keys because they can change, and changing a primary key means changing every foreign key that points to it. A surrogate key means nothing outside the system, so it never needs correcting: Grizzly's other tables would carry EmployeeID, and the SSN would sit once in Employees, declared `UNIQUE` so that the same person cannot be set up twice. The design also keeps a confidential number out of every payroll, benefits, and time record.
 
+```drawing
+id: FIG-ISC-00464
+# Where the wrong SSN has to be corrected
+text: A table. Employees, SSN as the key: SSN; A system-assigned key: EmployeeID and SSN. Payroll, SSN as the key: SSN; A system-assigned key: EmployeeID. Benefits, SSN as the key: SSN; A system-assigned key: EmployeeID. TimeCards, SSN as the key: SSN; A system-assigned key: EmployeeID. To correct, SSN as the key: Thousands of rows; A system-assigned key: One field.
+table Table | SSN as the key | A system-assigned key
+- Employees | __=yellow SSN__ | EmployeeID and __SSN__
+- Payroll | __=yellow SSN__ | EmployeeID
+- Benefits | __=yellow SSN__ | EmployeeID
+- TimeCards | __=yellow SSN__ | EmployeeID
+- (total) To correct | Thousands of rows | One field
+[phone]
+table Table | SSN as the key | System key
+- Employees | __=yellow SSN__ | ID and __SSN__
+- Payroll | __=yellow SSN__ | ID
+- Benefits | __=yellow SSN__ | ID
+- TimeCards | __=yellow SSN__ | ID
+- (total) To correct | Thousands | One field
+```
+
 </MultipleChoice>
 
 ### Gaps in System-Assigned Numbers {/* #gaps-in-system-assigned-numbers */}
@@ -463,6 +555,16 @@ Panda Industries' Invoices table takes InvoiceID from an identity column. For th
   > This is every missing ID, before the failed inserts are taken into account. The error log explains 6 of them.
 
 IDs 7001 to 7400 are 400 numbers. The table holds 391 of them, so 9 are missing. Most databases never reuse an identity value, so the 6 inserts that failed a constraint explain 6 gaps. The other 3 have no recorded cause, and the auditor follows them up, for example in the database's audit log, because a deleted invoice leaves exactly this kind of gap. The 2 voided invoices are still in the table, which is how a voided document should be handled.
+
+```drawing
+id: FIG-ISC-00465
+# Nine numbers are missing, and only six have a reason
+text: A bar for the 9 IDs that are missing from the 400. Six were used up by failed inserts. Three are unexplained. The 2 voided invoices are still in the table, so they are not missing.
+stack max=9 400 IDs less the 391 in the table
+- gray 6 6 ;; Failed inserts
+- green 3 __3__ ;; Unexplained
+small The 2 voided invoices are still in the table, so they are not missing.
+```
 
 </MultipleChoice>
 
@@ -515,6 +617,21 @@ Panda Industries is designing a database to track time charged to projects. Each
 
 A foreign key field holds one value, so a foreign key in either table could link each of its records to only one record in the other. A junction table solves it: EmployeeProjects, with the composite primary key (EmployeeID, ProjectID), each field a foreign key to its parent table, and a HoursWorked field. Each row is one employee on one project, so the hours, which depend on both, have a home. The design turns one many-to-many relationship into two one-to-many relationships, just as InvoiceLines does for invoices and products.
 
+```drawing
+id: FIG-ISC-00466
+# Each pairing gets a row of its own, with its hours
+text: Employees: EmployeeID. EmployeeProjects: EmployeeID; ProjectID; HoursWorked. Projects: ProjectID.
+buckets
+- Employees
+  - EmployeeID
+- __EmployeeProjects__
+  - EmployeeID
+  - ProjectID
+  - HoursWorked
+- Projects
+  - ProjectID
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00160">
@@ -536,7 +653,7 @@ In a one-to-many relationship, the foreign key goes in the table on the many sid
 
 ### Self-Referencing Relationships {/* #self-referencing-relationships */}
 
-<Picture name="staff-class" />
+<Picture name="org-chart-dolls" />
 
 A foreign key can refer to its own table. Bear Co.'s payroll database records each employee's manager in a ManagerID field of its Employees table, and a manager is an employee too, so ManagerID refers to Employees.EmployeeID. This is a **self-referencing** (or **recursive**) relationship. It is one-to-many inside a single table, one manager with many direct reports, and it is how databases store hierarchies: the reporting lines along which approvals are routed, or a chart of accounts in which each account rolls up to a parent account.
 
@@ -566,6 +683,17 @@ In Grizzly Inc.'s ChartOfAccounts table, ParentAccount holds the AccountCode, th
 
 ParentAccount is a self-referencing foreign key: it holds the primary key of another row in the same table, which makes the relationship one-to-many within ChartOfAccounts (one parent, many children). Referential integrity makes every parent a real account, so no account can roll up to a code that does not exist and fall out of the statements. The field must allow NULL for the top-level accounts, which have no parent, and it must not be unique, because a parent's code repeats on each of its children.
 
+```drawing
+id: FIG-ISC-00467
+# The top account has no parent, and children share one
+text: Total Assets: ParentAccount is NULL: Current assets: Parent: Total Assets; Investments: Parent: Total Assets; Property and equipment: Parent: Total Assets.
+tree
+- Total Assets ;; ParentAccount is NULL
+  - Current assets ;; Parent: Total Assets
+  - Investments ;; Parent: Total Assets
+  - Property and equipment ;; Parent: Total Assets
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00162">
@@ -593,7 +721,7 @@ A `CHECK` tests each row on its own, and it can compare two fields of that row. 
 
 ### Entity Integrity {/* #entity-integrity */}
 
-<Picture name="bills" />
+<Picture name="twin-claim-tickets" />
 
 Every table has a primary key, and no primary key value is NULL or duplicated, so every record can be identified without ambiguity. Without it, two invoices could both be numbered 5003: a payment applied to "invoice 5003" could clear the wrong one, a sales total could count one of them twice, and an auditor selecting 5003 for testing would not know which document to ask for. With the key declared, the database rejects the second one. (This is SQLite's message; other products word it differently.)
 
@@ -615,7 +743,14 @@ Polar Inc.'s Receipts table should hold one row per receiving report, identified
 - `SELECT COUNT(DISTINCT ReceiptNo), COUNT(*) FROM Receipts`
   > A gap between the two counts shows that something is wrong but lists no receipt numbers. The gap can also come from NULL numbers, which `COUNT(DISTINCT)` ignores.
 
-Entity integrity means every row has a key value that is unique and not NULL. When the schema does not enforce it, the auditor tests the data: `GROUP BY` the intended key with `HAVING COUNT(*) > 1` lists the duplicated values, and a second query, `WHERE ReceiptNo IS NULL`, finds rows with no number at all. Duplicate receipt numbers matter because receipts are matched to purchase orders and vendor invoices by number, so a shared number can attach a receipt to the wrong order, and a receipt entered twice can support two payments for goods received once. Once the data is corrected, declaring ReceiptNo the primary key stops new duplicates.
+Entity integrity means every row has a key value that is unique and not NULL. When the schema does not enforce it, the auditor tests the data: `GROUP BY` the intended key with `HAVING COUNT(*) > 1` lists the duplicated values, and a second query, `WHERE ReceiptNo IS NULL`, finds rows with no number at all.
+
+```breakdown
+GROUP BY ReceiptNo | one group a receipt number
+HAVING COUNT(*) > 1 | keeps those with several rows
+```
+
+Duplicate receipt numbers matter because receipts are matched to purchase orders and vendor invoices by number, so a shared number can attach a receipt to the wrong order, and a receipt entered twice can support two payments for goods received once. Once the data is corrected, declaring ReceiptNo the primary key stops new duplicates.
 
 </MultipleChoice>
 
@@ -643,6 +778,16 @@ Polar Inc.'s Orders table has a CustomerID field that is a foreign key to Custom
 
 Referential integrity requires every foreign key value either to match a record in the parent table or, where the design allows a missing link, to be NULL. The orphan order is the only violation: its customer cannot be checked for credit, billed, or found in any report that joins orders to customers. An inactive customer, a customer number that repeats, and a NULL for a cash sale are all allowed. Whether a NULL is allowed is itself a design decision, recorded in the data dictionary and enforced with `NOT NULL` when the answer is no.
 
+```drawing
+id: FIG-ISC-00468
+# No customer is allowed, but an unknown one is not
+text: Questions in order. Does the order name a customer? If no: Allowed: a cash sale. Is that customer in the Customers table? If no: A violation: an orphan. At the end: Allowed, even on forty orders.
+fork
+- Does the order name a customer? | No > Allowed: a cash sale
+- Is that customer in the Customers table? | No > __A violation: an orphan__
+- (end) Allowed, even on forty orders
+```
+
 </MultipleChoice>
 
 #### Links Between Databases {/* #links-between-databases */}
@@ -668,6 +813,18 @@ Kodiak Corp. records sales orders in its order system and maintains its customer
 
 Referential integrity across two systems cannot come from a foreign key between them, because a foreign key refers only to a table in its own database. The copy of the customer list in the order system can carry a real foreign key, so the database refuses an order for any customer not in the copy, whatever program or person enters it. The copy is then the weak point, because an interface can fail or pick up the wrong records, so reconciling it to the CRM's approved customers, by record count and customer number, completes the control.
 
+```drawing
+id: FIG-ISC-00469
+# Two links, and each needs its own control
+text: Three places in a row. The CRM, where the credit department approves customers, then the nightly copy in the order system, then the orders. A reconciliation controls the link from the CRM to the copy, and a foreign key controls the link from the copy to the orders.
+timeline 0..2
+- 0 w=420 CRM ;; Credit approves each customer
+- 1 w=420 Nightly copy ;; In the order system
+- 2 w=420 Orders
+- span gray 0..1 Reconciliation
+- span green 1..2 Foreign key
+```
+
 </MultipleChoice>
 
 ### What Happens When a Parent Record Changes {/* #what-happens-when-a-parent-record-changes */}
@@ -690,14 +847,14 @@ id: FIG-ISC-00040
 # One delete could erase $30,000 of sales
 text: What happens to Polar Inc.'s two invoices, for $12,000 and $18,000, when someone deletes Polar Inc. Under RESTRICT, the delete is refused, so all three records stay. Under CASCADE, the invoices are deleted too. Under SET NULL, the invoices stay, with no customer to bill.
 svg h=280
-<text x="0" y="34" font-weight="500">RESTRICT</text><rect x="0" y="60" width="500" height="72" fill="var(--tint)" /><text x="250" y="108" text-anchor="middle">Polar Inc.</text><rect x="0" y="138" width="247" height="72" fill="var(--tint)" /><text x="123.5" y="186" text-anchor="middle">$12,000</text><rect x="253" y="138" width="247" height="72" fill="var(--tint)" /><text x="376.5" y="186" text-anchor="middle">$18,000</text><text x="0" y="262" class="ax">The delete is refused</text>
-<text x="590" y="34" font-weight="500">CASCADE</text><rect x="590" y="60" width="500" height="72" fill="var(--track)" /><text x="840" y="108" text-anchor="middle">Polar Inc.</text><rect x="590" y="138" width="247" height="72" fill="var(--track)" /><text x="713.5" y="186" text-anchor="middle">$12,000</text><rect x="843" y="138" width="247" height="72" fill="var(--track)" /><text x="966.5" y="186" text-anchor="middle">$18,000</text><path d="M590 96H1090" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M590 174H1090" fill="none" stroke="var(--text)" stroke-width="4" /><text x="590" y="262" class="ax">The invoices go too</text>
-<text x="1180" y="34" font-weight="500">SET NULL</text><rect x="1180" y="60" width="500" height="72" fill="var(--track)" /><text x="1430" y="108" text-anchor="middle">Polar Inc.</text><rect x="1180" y="138" width="247" height="72" fill="var(--track)" /><text x="1303.5" y="186" text-anchor="middle">$12,000</text><rect x="1433" y="138" width="247" height="72" fill="var(--track)" /><text x="1556.5" y="186" text-anchor="middle">$18,000</text><path d="M1180 96H1680" fill="none" stroke="var(--text)" stroke-width="4" /><text x="1180" y="262" class="ax">No customer to bill</text>
+<text x="0" y="34" font-weight="500">`RESTRICT`</text><rect x="0" y="60" width="500" height="72" fill="var(--tint)" /><text x="250" y="108" text-anchor="middle">Polar Inc.</text><rect x="0" y="138" width="247" height="72" fill="var(--tint)" /><text x="123.5" y="186" text-anchor="middle">$12,000</text><rect x="253" y="138" width="247" height="72" fill="var(--tint)" /><text x="376.5" y="186" text-anchor="middle">$18,000</text><text x="0" y="262" class="ax">The delete is refused</text>
+<text x="590" y="34" font-weight="500">`CASCADE`</text><rect x="590" y="60" width="500" height="72" fill="var(--track)" /><text x="840" y="108" text-anchor="middle">Polar Inc.</text><rect x="590" y="138" width="247" height="72" fill="var(--track)" /><text x="713.5" y="186" text-anchor="middle">$12,000</text><rect x="843" y="138" width="247" height="72" fill="var(--track)" /><text x="966.5" y="186" text-anchor="middle">$18,000</text><path d="M590 96H1090" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M590 174H1090" fill="none" stroke="var(--text)" stroke-width="4" /><text x="590" y="262" class="ax">The invoices go too</text>
+<text x="1180" y="34" font-weight="500">`SET NULL`</text><rect x="1180" y="60" width="500" height="72" fill="var(--track)" /><text x="1430" y="108" text-anchor="middle">Polar Inc.</text><rect x="1180" y="138" width="247" height="72" fill="var(--track)" /><text x="1303.5" y="186" text-anchor="middle">$12,000</text><rect x="1433" y="138" width="247" height="72" fill="var(--track)" /><text x="1556.5" y="186" text-anchor="middle">$18,000</text><path d="M1180 96H1680" fill="none" stroke="var(--text)" stroke-width="4" /><text x="1180" y="262" class="ax">No customer to bill</text>
 [phone]
 svg h=900 w=760
-<text x="0" y="34" font-weight="500">RESTRICT</text><rect x="0" y="60" width="600" height="72" fill="var(--tint)" /><text x="300" y="108" text-anchor="middle">Polar Inc.</text><rect x="0" y="138" width="297" height="72" fill="var(--tint)" /><text x="148.5" y="186" text-anchor="middle">$12,000</text><rect x="303" y="138" width="297" height="72" fill="var(--tint)" /><text x="451.5" y="186" text-anchor="middle">$18,000</text><text x="0" y="262" class="ax">The delete is refused</text>
-<text x="0" y="344" font-weight="500">CASCADE</text><rect x="0" y="370" width="600" height="72" fill="var(--track)" /><text x="300" y="418" text-anchor="middle">Polar Inc.</text><rect x="0" y="448" width="297" height="72" fill="var(--track)" /><text x="148.5" y="496" text-anchor="middle">$12,000</text><rect x="303" y="448" width="297" height="72" fill="var(--track)" /><text x="451.5" y="496" text-anchor="middle">$18,000</text><path d="M0 406H600" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M0 484H600" fill="none" stroke="var(--text)" stroke-width="4" /><text x="0" y="572" class="ax">The invoices go too</text>
-<text x="0" y="654" font-weight="500">SET NULL</text><rect x="0" y="680" width="600" height="72" fill="var(--track)" /><text x="300" y="728" text-anchor="middle">Polar Inc.</text><rect x="0" y="758" width="297" height="72" fill="var(--track)" /><text x="148.5" y="806" text-anchor="middle">$12,000</text><rect x="303" y="758" width="297" height="72" fill="var(--track)" /><text x="451.5" y="806" text-anchor="middle">$18,000</text><path d="M0 716H600" fill="none" stroke="var(--text)" stroke-width="4" /><text x="0" y="882" class="ax">No customer to bill</text>
+<text x="0" y="34" font-weight="500">`RESTRICT`</text><rect x="0" y="60" width="600" height="72" fill="var(--tint)" /><text x="300" y="108" text-anchor="middle">Polar Inc.</text><rect x="0" y="138" width="297" height="72" fill="var(--tint)" /><text x="148.5" y="186" text-anchor="middle">$12,000</text><rect x="303" y="138" width="297" height="72" fill="var(--tint)" /><text x="451.5" y="186" text-anchor="middle">$18,000</text><text x="0" y="262" class="ax">The delete is refused</text>
+<text x="0" y="344" font-weight="500">`CASCADE`</text><rect x="0" y="370" width="600" height="72" fill="var(--track)" /><text x="300" y="418" text-anchor="middle">Polar Inc.</text><rect x="0" y="448" width="297" height="72" fill="var(--track)" /><text x="148.5" y="496" text-anchor="middle">$12,000</text><rect x="303" y="448" width="297" height="72" fill="var(--track)" /><text x="451.5" y="496" text-anchor="middle">$18,000</text><path d="M0 406H600" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M0 484H600" fill="none" stroke="var(--text)" stroke-width="4" /><text x="0" y="572" class="ax">The invoices go too</text>
+<text x="0" y="654" font-weight="500">`SET NULL`</text><rect x="0" y="680" width="600" height="72" fill="var(--track)" /><text x="300" y="728" text-anchor="middle">Polar Inc.</text><rect x="0" y="758" width="297" height="72" fill="var(--track)" /><text x="148.5" y="806" text-anchor="middle">$12,000</text><rect x="303" y="758" width="297" height="72" fill="var(--track)" /><text x="451.5" y="806" text-anchor="middle">$18,000</text><path d="M0 716H600" fill="none" stroke="var(--text)" stroke-width="4" /><text x="0" y="882" class="ax">No customer to bill</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00166">
@@ -793,11 +950,25 @@ The auditor runs a query that keeps the payments whose PaymentDate is later than
 
 The query joins each payment to its vendor and keeps the rows in which PaymentDate is later than InactiveDate. Payment 1 came before vendor 410 was deactivated, and payment 3 on the day vendor 420 was, so neither is later. Payments 2 (\$8,000) and 4 (\$5,000) are, for \$13,000. Vendor 430's InactiveDate is NULL, so the comparison is unknown and its payment drops out, which is right for an active vendor. The \$13,000 calls for follow-up: who approved paying vendors that Kodiak had retired, and to which bank accounts did the money go?
 
+```drawing
+id: FIG-ISC-00470
+# Two payments came after their vendor was retired
+text: A timeline. A period: 410 is active. A period: 420 is active. March 15: To 410. April 20: $8,000 to 410. June 30: To 420. August 5: $5,000 to 420.
+timeline 0..12
+- year gray 0..12 Year 2
+- span gray 0..3 410 is active
+- span row=2 gray 0..6 420 is active
+- 2.5 ^ w=230 March 15 ;; To 410
+- 3.7 w=300 April 20 ;; __$8,000 to 410__
+- 6 ^ w=230 June 30 ;; To 420
+- 7.15 w=300 August 5 ;; __$5,000 to 420__
+```
+
 </MultipleChoice>
 
 ### Domain Integrity {/* #domain-integrity */}
 
-<Picture name="form" />
+<Picture name="shape-sorter" />
 
 Every value must belong to its field's **domain**: the values that make sense for it, defined by data type, size, format, allowed values or range, and whether it may be empty. Beyond the data type, two constraints apply the rule. `NOT NULL` requires a value; an invoice with no date cannot be assigned to a period and escapes every cutoff test. `CHECK` tests each value against a condition, such as `CHECK (Amount > 0)` or `CHECK (Status IN ('Open', 'Paid', 'Disputed'))`. Without the status check, a clerk can type "Pd," and the invoice drops out of every report that filters on the recognized statuses.
 
@@ -818,6 +989,16 @@ Polar Inc.'s data dictionary says every vendor must have a payment term, stated 
 
 A `CHECK` constraint applies domain integrity by rejecting a value only when its condition is false. A NULL makes the condition unknown, so it passes. The dictionary says the payment term is required, so the schema should also declare it `NOT NULL`: `PaymentDays INTEGER NOT NULL CHECK (PaymentDays BETWEEN 0 AND 90)`. Until it does, vendors can be saved with no payment term, and anything that schedules payments from the term has nothing to work with.
 
+```drawing
+id: FIG-ISC-00471
+# A `CHECK` refuses only what is false
+text: A table. 90, From 0 to 90?: True; The database: Accepts it. 120, From 0 to 90?: False; The database: Refuses it. Nothing (NULL), From 0 to 90?: Unknown; The database: Accepts it.
+table Days entered | From 0 to 90? | The database
+- 90 | True | Accepts it
+- 120 | False | Refuses it
+- Nothing (NULL) | Unknown | __=yellow Accepts it__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00171">
@@ -834,6 +1015,20 @@ Grizzly Inc.'s Invoices table declares Status as `VARCHAR(10) NOT NULL` with no 
   > 'Pd' matches no recognized status, so both conditions are false and the invoice drops out of each report.
 
 Domain integrity requires every value to belong to its field's allowed values. With only a data type and `NOT NULL`, the database accepts any text of up to 10 characters, so 'Pd' is saved. Reports that filter on the recognized statuses then skip the invoice altogether: as far as either report is concerned, it is neither paid nor outstanding, and the two reports together no longer account for every invoice. `CHECK (Status IN ('Open', 'Paid', 'Disputed'))`, or a lookup table of statuses, would have refused the entry.
+
+```drawing
+id: FIG-ISC-00472
+# 'Pd' falls between the two reports
+text: Paid invoices: 'Paid'. Receivables aging: 'Open'; 'Disputed'. Neither report: 'Pd'.
+buckets
+- Paid invoices
+  - 'Paid'
+- Receivables aging
+  - 'Open'
+  - 'Disputed'
+- Neither report
+  - __'Pd'__
+```
 
 </MultipleChoice>
 
@@ -859,6 +1054,17 @@ Grizzly Inc., whose year ends December 31, reports sales by InvoiceDate, which i
   > The default fills in the date the invoice was keyed, so a Year 1 shipment is reported as a Year 2 sale.
 
 A default supplies a value when an insert leaves a field out, and `NOT NULL` is then satisfied. Here the default is the current date, while the dictionary defines the field as the shipping date, so the two conflict whenever an invoice is keyed after the day the goods ship. Across a year-end, that moves a sale into the wrong period, and because the field holds a real-looking date, the error escapes any test for missing dates. Without the default, the database would have refused the invoice until the clerk supplied the shipping date, so the examiner reports the default as a design finding and tests cutoff against shipping records.
+
+```drawing
+id: FIG-ISC-00473
+# The default moves the sale into the wrong year
+text: A timeline. December 29: Goods ship: the right date. January 4: Keyed, and dated by the default.
+timeline 0..8
+- year gray 0..3.5 Year 1
+- year gray 3.5..8 Year 2
+- 1 w=420 December 29 ;; Goods ship: the right date
+- 7 w=420 January 4 ;; Keyed, and __=yellow dated by the default__
+```
 
 </MultipleChoice>
 
@@ -958,6 +1164,18 @@ Each rule becomes one or more constraints in the table definitions, with `UNIQUE
 | `UNIQUE` | Uniqueness of an alternate key | The same vendor set up twice, so one invoice can be paid to each record |
 | Data type | Domain integrity | Amounts stored as text that sort wrongly; dates that cannot be compared |
 
+In a schema, a field's rules follow its name and its data type. This is how Invoices declares its CustomerID:
+
+```breakdown
+CustomerID | the field
+INTEGER | its data type
+NOT NULL | never empty
+REFERENCES Customers (CustomerID) | always a customer on file
+
+ON DELETE RESTRICT | a customer with invoices cannot be deleted
+ON UPDATE CASCADE | a new customer number reaches the invoices
+```
+
 Here is the sample database with every rule written in. It is a fuller version of the Invoices definition in [SQL Joins and Query Review](./sql-joins-and-query-review.md#commands-that-change-data-or-structure), and it runs as shown in SQLite:
 
 ```sql db=empty
@@ -1037,6 +1255,17 @@ Which error can the design still let through?
 
 Read a schema field by field and ask which rule each constraint applies. Here the primary key applies entity integrity, the foreign key referential integrity, and `NOT NULL` with the `CHECK` domain integrity for Amount. PaymentDate has only its data type, so it may be NULL. A payment with no date cannot be assigned to a period, so it escapes a cutoff test of disbursements and the search for unrecorded liabilities, which selects payments made after year-end. The fix is `PaymentDate DATE NOT NULL`, once any payments already missing a date are corrected.
 
+```drawing
+id: FIG-ISC-00474
+# Read the design one field at a time
+text: A table. PaymentID, May be empty?: No; What else it must be: Different in every row. VendorID, May be empty?: No; What else it must be: A vendor on file. PaymentDate, May be empty?: Yes; What else it must be: A real date. Amount, May be empty?: No; What else it must be: More than zero.
+table Field | May be empty? | What else it must be
+- PaymentID | No | Different in every row
+- VendorID | No | A vendor on file
+- __PaymentDate__ | __=yellow Yes__ | A real date
+- Amount | No | More than zero
+```
+
 </MultipleChoice>
 
 #### Unique Keys, NULLs, and Indexes {/* #unique-keys-nulls-and-indexes */}
@@ -1066,6 +1295,16 @@ Polar Inc.'s Vendors table declares VendorID as its primary key and `TaxID CHAR(
   > NULL is not a value that can be shared; it marks a missing one. Two NULLs are not equal, so they are not duplicates.
 
 A `UNIQUE` constraint keeps a field's values from repeating, but unlike a primary key it does not require a value, and in most databases it accepts many NULLs, since one unknown is not equal to another. The 25 vendors therefore passed every constraint in the schema. The finding is the gap between dictionary and schema: the dictionary says the TIN is required, and the schema never says so. Polar should obtain the 25 TINs, checking each against the existing vendors because any of them could be a duplicate in disguise, and then declare `TaxID CHAR(10) NOT NULL UNIQUE`.
+
+```drawing
+id: FIG-ISC-00475
+# A rule against repeats is not a rule against blanks
+text: A table. UNIQUE, A value that repeats: Refused; A NULL: Accepted. NOT NULL, A value that repeats: Accepted; A NULL: Refused. Both together, A value that repeats: Refused; A NULL: Refused.
+table Constraint | A value that repeats | A NULL
+- `UNIQUE` | Refused | __=yellow Accepted__
+- `NOT NULL` | Accepted | Refused
+- Both together | Refused | Refused
+```
 
 </MultipleChoice>
 
@@ -1154,13 +1393,28 @@ Polar Inc.'s order entry screen refuses unknown customer numbers, but its databa
 
 A rule enforced only in an application protects only the data that passes through that application. Imports, interfaces, and direct `INSERT` statements bypass the order entry screen, so the rule belongs in the database as a declared foreign key, with enforcement turned on. The auditor would also run the orphan check on the existing orders, because a constraint stops new orphans but, depending on the database, may not check the rows already there.
 
+```drawing
+id: FIG-ISC-00476
+# The screen guards one door, and the database all three
+text: A table. Order entry screen, Screen's check: Checked; Foreign key: Checked. Nightly web store import, Screen's check: Not checked; Foreign key: Checked. Administrator's inserts, Screen's check: Not checked; Foreign key: Checked.
+table How orders arrive | Screen's check | Foreign key
+- Order entry screen | Checked | Checked
+- Nightly web store import | __=yellow Not checked__ | Checked
+- Administrator's inserts | __=yellow Not checked__ | Checked
+[phone]
+table Orders from | Screen | Foreign key
+- The screen | Checked | Checked
+- Web store | __=yellow Not checked__ | Checked
+- Administrator | __=yellow Not checked__ | Checked
+```
+
 </MultipleChoice>
 
 ---
 
 ## The Data Dictionary {/* #the-data-dictionary */}
 
-<Picture name="law-books" />
+<Picture name="dictionary-of-fields" />
 
 A **data dictionary** is a catalog of **metadata**, or data about the data: for every table and field, what it means, how it is stored, what values it may hold, and who is responsible for it. It lets someone who did not design the database read it correctly. For an examiner it is also the standard: it states what the database is *supposed* to enforce, so both the schema and the data are tested against it.
 
@@ -1194,6 +1448,17 @@ Kodiak Corp. documents the meaning, source, and owner of each database field in 
   > Referential integrity governs foreign key values, not new fields. The database accepts the field; the problem is that nobody documented it.
 
 A data dictionary holds the metadata for every field. The technical half (names, types, keys, and constraints) is in the database's system catalog, which updates itself, so a dictionary built on it is active. The business half (meaning, source, and owner) usually sits in a separately maintained document or tool, a passive dictionary, which drifts whenever the structure changes without it. The control is to make updating the dictionary a required step of change management and to compare the dictionary with the schema from time to time. Until then, no one has written down what DiscountCode means or who owns it.
+
+```drawing
+id: FIG-ISC-00477
+# The catalog updates itself, and the spreadsheet waits
+text: A timeline. A field is added: DiscountCode. Six months later. A period: System catalog: lists the field. A period: Spreadsheet: still does not.
+timeline 0..6
+- 0 w=420 A field is added ;; DiscountCode
+- 6 w=420 Six months later
+- span green 0..6 System catalog: lists the field
+- span row=2 gray 0..6 Spreadsheet: still does not
+```
 
 </MultipleChoice>
 
@@ -1273,14 +1538,14 @@ id: FIG-ISC-00042
 # Compare three sources two at a time
 text: The three comparisons an examiner makes, and the kind of problem each finds. The dictionary against the schema finds a rule nobody enforces. The dictionary against the data finds a value the rules forbid. The schema against the data finds a constraint that was switched off.
 svg h=240
-<picture name="catalog" x="66" y="118" width="118" height="118" /><path d="M138 62H188" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="code-screen" x="260" y="118" width="118" height="118" /><text x="0" y="186" font-weight="500">Dictionary and schema</text><text x="0" y="234" class="ax">A rule nobody enforces</text>
+<picture name="catalog" x="66" y="118" width="118" height="118" /><path d="M138 62H188" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="star-schema-model" x="260" y="118" width="118" height="118" /><text x="0" y="186" font-weight="500">Dictionary and schema</text><text x="0" y="234" class="ax">A rule nobody enforces</text>
 <picture name="catalog" x="656" y="118" width="118" height="118" /><path d="M728 62H778" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="850" y="118" width="118" height="118" /><text x="590" y="186" font-weight="500">Dictionary and data</text><text x="590" y="234" class="ax">A value the rules forbid</text>
-<picture name="code-screen" x="1246" y="118" width="118" height="118" /><path d="M1318 62H1368" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="1440" y="118" width="118" height="118" /><text x="1180" y="186" font-weight="500">Schema and data</text><text x="1180" y="234" class="ax">A constraint switched off</text>
+<picture name="star-schema-model" x="1246" y="118" width="118" height="118" /><path d="M1318 62H1368" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="1440" y="118" width="118" height="118" /><text x="1180" y="186" font-weight="500">Schema and data</text><text x="1180" y="234" class="ax">A constraint switched off</text>
 [phone]
 svg h=460 w=760
-<picture name="catalog" x="54" y="112" width="104" height="104" /><path d="M112 62H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="code-screen" x="200" y="112" width="104" height="104" /><text x="280" y="54" font-weight="500">Dictionary and schema</text><text x="280" y="102" class="ax">A rule nobody enforces</text>
+<picture name="catalog" x="54" y="112" width="104" height="104" /><path d="M112 62H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="star-schema-model" x="200" y="112" width="104" height="104" /><text x="280" y="54" font-weight="500">Dictionary and schema</text><text x="280" y="102" class="ax">A rule nobody enforces</text>
 <picture name="catalog" x="54" y="284" width="104" height="104" /><path d="M112 234H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="200" y="284" width="104" height="104" /><text x="280" y="226" font-weight="500">Dictionary and data</text><text x="280" y="274" class="ax">A value the rules forbid</text>
-<picture name="code-screen" x="54" y="456" width="104" height="104" /><path d="M112 406H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="200" y="456" width="104" height="104" /><text x="280" y="398" font-weight="500">Schema and data</text><text x="280" y="446" class="ax">A constraint switched off</text>
+<picture name="star-schema-model" x="54" y="456" width="104" height="104" /><path d="M112 406H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="200" y="456" width="104" height="104" /><text x="280" y="398" font-weight="500">Schema and data</text><text x="280" y="446" class="ax">A constraint switched off</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00184">
@@ -1297,6 +1562,23 @@ Panda Industries' data dictionary says Invoices.Status may be Open, Paid, or Dis
   > A value that the constraint forbids can be in the table only if the rule was not enforced when the row was saved: the constraint was disabled, or added without checking the rows already there.
 
 The examiner compares three things. Dictionary against schema: here they agree. Schema against data: here they do not, and a constraint that the data breaks was disabled, was added without checking the old rows, or was never enforced. The next steps are to find out how and when the Void rows were saved, to ask the controller whether Void is a legitimate status (if it is, add it to the dictionary and the `CHECK` through change management; if not, correct the rows), and to confirm that the constraint is now enforced.
+
+```drawing
+id: FIG-ISC-00478
+# Two sources agree, and the data breaks the rule
+text: A table. Open, Dictionary: Allowed; Schema: Allowed; Data: Found. Paid, Dictionary: Allowed; Schema: Allowed; Data: Found. Disputed, Dictionary: Allowed; Schema: Allowed; Data: Found. Void, Dictionary: No; Schema: No; Data: Found.
+table Status | Dictionary | Schema | Data
+- Open | Allowed | Allowed | Found
+- Paid | Allowed | Allowed | Found
+- Disputed | Allowed | Allowed | Found
+- Void | No | No | __=yellow Found__
+[phone]
+table Status | Dictionary | Schema | Data
+- Open | Yes | Yes | Yes
+- Paid | Yes | Yes | Yes
+- Disputed | Yes | Yes | Yes
+- Void | No | No | __=yellow Yes__
+```
 
 </MultipleChoice>
 
@@ -1363,6 +1645,28 @@ How many exceptions does a comparison of the dictionary with the catalog produce
   > This also counts CheckNumber, but the dictionary makes it optional, so allowing NULL agrees with its definition.
 
 Compare in both directions. Of the fields in both lists, PaymentDate and Amount are required by the dictionary but nullable in the database, two exceptions, while CheckNumber is optional and nullable, which agrees. ApprovedBy is in the catalog only, so nobody has documented it, a serious gap for a field that sounds like evidence of approval. Memo is in the dictionary only, so the table does not have it. That is 4 exceptions, each a different finding, and the two nullable required fields also call for a data test for payments already saved with no date or amount.
+
+```drawing
+id: FIG-ISC-00479
+# Four rows where the two lists disagree
+text: A table. PaymentID, VendorID, Dictionary: Required; Catalog: Required. PaymentDate, Dictionary: Required; Catalog: May be empty. Amount, Dictionary: Required; Catalog: May be empty. CheckNumber, Dictionary: Optional; Catalog: May be empty. ApprovedBy, Dictionary: Not listed; Catalog: May be empty. Memo, Dictionary: Optional; Catalog: Not listed.
+table Field | Dictionary | Catalog
+- PaymentID, VendorID | Required | Required
+- PaymentDate | Required | __=yellow May be empty__
+- Amount | Required | __=yellow May be empty__
+- CheckNumber | Optional | May be empty
+- ApprovedBy | __=yellow Not listed__ | May be empty
+- Memo | Optional | __=yellow Not listed__
+[phone]
+table Field | Dictionary | Catalog
+- PaymentID | Required | Required
+- VendorID | Required | Required
+- PaymentDate | Required | __=yellow Optional__
+- Amount | Required | __=yellow Optional__
+- CheckNumber | Optional | Optional
+- ApprovedBy | __=yellow Not there__ | Optional
+- Memo | Optional | __=yellow Not there__
+```
 
 </MultipleChoice>
 
@@ -1451,6 +1755,18 @@ Each row of Polar Inc.'s Vendors table has a VendorID, the system-assigned prima
 
 A candidate key is any field, or minimal set of fields, that could identify each record: it must be unique and never NULL. VendorID, TaxID, and DUNSNumber all qualify, the system-assigned key included. The designer chose VendorID as the primary key, which makes TaxID and DUNSNumber alternate keys, and each should be declared `NOT NULL UNIQUE` so that the database keeps it required and unique. VendorName fails the test because names can repeat.
 
+```drawing
+id: FIG-ISC-00480
+# One candidate is chosen, and the rest become alternate keys
+text: Three candidate keys: Never repeat, never missing: VendorID: The primary key; TaxID: An alternate key; DUNSNumber: An alternate key. VendorName can repeat, so it is not a candidate.
+tree
+- Three candidate keys ;; Never repeat, never missing
+  - VendorID ;; The primary key
+  - TaxID ;; An alternate key
+  - DUNSNumber ;; An alternate key
+small VendorName can repeat, so it is not a candidate.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00189">
@@ -1467,6 +1783,17 @@ Kodiak Corp. plans to make each vendor's taxpayer identification number (TIN) th
   > An orphan is a child row whose foreign key matches no parent. Here the parent row itself cannot be saved, so its orders cannot be saved either.
 
 A natural key such as a TIN makes a poor primary key partly because it can be missing when the record is created. A primary key must be unique and never NULL, so a vendor with no TIN cannot be saved at all. In practice clerks then enter placeholders such as 00-0000000 to get past the rule, which turns missing data into wrong data. A surrogate VendorID as the primary key, with the TIN declared `UNIQUE` and required before the vendor is approved for payment, avoids both problems.
+
+```drawing
+id: FIG-ISC-00481
+# The key is needed before anyone knows it
+text: A timeline. New vendor: The row needs its key. First purchase order. Form W-9 arrives: The TIN at last. A period: No TIN, so no vendor can be saved.
+timeline 0..2
+- 0 w=420 New vendor ;; The row needs its key
+- 1 w=420 First purchase order
+- 2 w=420 Form W-9 arrives ;; The TIN at last
+- span green 0..2 No TIN, so no vendor can be saved
+```
 
 </MultipleChoice>
 
@@ -1510,6 +1837,27 @@ Bear wants a list of each customer's name beside the name of every product the c
   > Customers links to Invoices by CustomerID, Invoices to InvoiceLines by InvoiceID, and InvoiceLines to Products by ProductID.
 
 Customers and products have a many-to-many relationship: a customer buys many products, and a product is sold to many customers. The database resolves it through the sales. Invoices sits on the many side of Customers, and InvoiceLines is the junction table between Invoices and Products. A query that pairs customers with products must follow the foreign keys along that whole chain, joining all four tables. Leaving out a link either breaks the query or, if the analyst joins on some other field, produces pairings that never happened.
+
+```drawing
+id: FIG-ISC-00482
+# The path from a customer to a product
+text: Four tables in a row, each linked to the next by a key. Customers to Invoices by CustomerID, Invoices to InvoiceLines by InvoiceID, and InvoiceLines to Products by ProductID. Invoices and InvoiceLines are the two in the middle.
+svg h=160
+<path d="M300 110H460" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M760 110H920" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M1220 110H1380" fill="none" stroke="var(--road)" stroke-width="4" />
+<rect x="0" y="66" width="300" height="88" fill="var(--track)" /><text x="150" y="122" text-anchor="middle">Customers</text>
+<rect x="460" y="66" width="300" height="88" fill="var(--tint)" /><text x="610" y="122" text-anchor="middle">Invoices</text>
+<rect x="920" y="66" width="300" height="88" fill="var(--tint)" /><text x="1070" y="122" text-anchor="middle">InvoiceLines</text>
+<rect x="1380" y="66" width="300" height="88" fill="var(--track)" /><text x="1530" y="122" text-anchor="middle">Products</text>
+<text x="380" y="36" class="ax" text-anchor="middle">CustomerID</text><text x="840" y="36" class="ax" text-anchor="middle">InvoiceID</text><text x="1300" y="36" class="ax" text-anchor="middle">ProductID</text>
+[phone]
+svg h=520 w=760
+<path d="M150 76V148" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M150 224V296" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M150 372V444" fill="none" stroke="var(--road)" stroke-width="4" />
+<rect x="0" y="0" width="340" height="76" fill="var(--track)" /><text x="24" y="50">Customers</text>
+<rect x="0" y="148" width="340" height="76" fill="var(--tint)" /><text x="24" y="198">Invoices</text>
+<rect x="0" y="296" width="340" height="76" fill="var(--tint)" /><text x="24" y="346">InvoiceLines</text>
+<rect x="0" y="444" width="340" height="76" fill="var(--track)" /><text x="24" y="494">Products</text>
+<text x="176" y="122" class="ax">CustomerID</text><text x="176" y="270" class="ax">InvoiceID</text><text x="176" y="418" class="ax">ProductID</text>
+```
 
 </MultipleChoice>
 
@@ -1563,6 +1911,26 @@ What total of Amount does the view return?
 
 A view runs its query each time it is read, so its definition decides what the report sees. Six invoices are Open, totaling \$110,000, but invoice 5007 points to customer 199, an orphan that the inner join drops, so the view returns \$106,000. The orphan's \$4,000 is invisible in every report built on the view, which is why a referential integrity failure is also a completeness problem, and why the report should be reconciled to the Invoices table itself. The view also leaves out disputed invoice 5004, for which Bear has not been paid either.
 
+```drawing
+id: FIG-ISC-00483
+# What falls out between the table and the report
+text: A running total: All eight invoices, $131,500; paid, minus $12,000; disputed, minus $9,500; customer 199, not on file, minus $4,000; the view, $106,000.
+bridge h=360 min=90000 $
+- (start) All eight // invoices | 131500
+- Paid | -12000
+- Disputed | -9500
+- Customer 199, // not on file | -4000
+- (total) The view | 106000
+small The columns start at $90,000.
+[phone]
+table | Amount
+- All eight invoices | $131,500
+- Paid | (12,000)
+- Disputed | (9,500)
+- Customer 199, not on file | (4,000)
+- (total) The view | $106,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00193">
@@ -1580,6 +1948,21 @@ Bear Co.'s Invoices table declares `CustomerID INTEGER NOT NULL REFERENCES Custo
 
 A foreign key's referential actions cover updates as well as deletes. With `ON UPDATE CASCADE`, changing a customer's key changes it in every child row that points to it, so invoice 5006 follows Kodiak from 104 to 404. Its two lines are children of the invoice, not of the customer: they refer to InvoiceID, which did not change. That is why `ON UPDATE CASCADE` is the usual choice even where deletes are restricted, though a surrogate key that never changes makes the question rare.
 
+```drawing
+id: FIG-ISC-00484
+# The change reaches the customer's rows and stops there
+text: A table. Customers: CustomerID, Before: 104; After: 404. Invoice 5006: CustomerID, Before: 104; After: 404. Its two lines: InvoiceID, Before: 5006; After: 5006.
+table What the row holds | Before | After
+- Customers: CustomerID | 104 | 404
+- Invoice 5006: CustomerID | 104 | __404__
+- Its two lines: InvoiceID | 5006 | 5006
+[phone]
+table | Before | After
+- Customer's ID | 104 | 404
+- Invoice's customer | 104 | __404__
+- Lines' invoice | 5006 | 5006
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00194">
@@ -1596,6 +1979,19 @@ Grizzly Inc. is deciding how to apply domain integrity to four coded fields. For
   > Three values that rarely change suit a `CHECK`, which applies the list in the table definition with nothing more to maintain.
 
 Both designs apply domain integrity. A `CHECK` listing the values suits a short list that rarely changes, such as Grizzly's three payment methods. When the list is long or changes often, a lookup table referred to by a foreign key fits better: the data's owner adds new values as rows, each value's description is stored once, and the schema stays unchanged. Whoever can add rows to a lookup table then decides what the database accepts, so that right must be limited.
+
+```drawing
+id: FIG-ISC-00485
+# The more a list changes, the more it needs its own table
+text: The four fields in order of how often their lists change. Payment methods have been the same for years and suit a CHECK. Sales regions change every year, product categories each season, and account codes several times a year, so those three suit a lookup table.
+timeline 0..3
+- 0 w=380 Payment method ;; The same for years
+- 1 w=380 Sales region ;; Every year
+- 2 w=380 Product category ;; Each season
+- 3 w=380 Account code ;; Several times a year
+- span green 0..0.5 `CHECK`
+- span gray 0.5..3 Lookup table
+```
 
 </MultipleChoice>
 

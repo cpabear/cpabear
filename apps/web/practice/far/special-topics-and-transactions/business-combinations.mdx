@@ -35,6 +35,17 @@ Their carrying amount on January 2, Year 2, was \$1,400,000. What amount should 
 
 The acquisition date is the date Bear obtains control of Polar, here January 2, Year 2, when it paid the cash and received the shares. Polar's identifiable assets and liabilities are measured at their fair values on that date, \$1,720,000 net, whatever they were worth when the agreement was signed or approved. Goodwill is \$2,000,000 - \$1,720,000 = \$280,000.
 
+```drawing
+id: FIG-FAR-01464
+# The values that count are those of the day of control
+text: A timeline. October 1: agreed: $1,650,000. December 15: approved: $1,700,000. January 2: control: $1,720,000. Goodwill is $2,000,000 - $1,720,000 = $280,000.
+timeline 0..3.05
+- 0 w=420 October 1: agreed ;; $1,650,000
+- 2.5 ^ w=460 December 15: approved ;; $1,700,000
+- 3.05 w=460 January 2: __control__ ;; $1,720,000
+small Goodwill is $2,000,000 - $1,720,000 = $280,000.
+```
+
 </MultipleChoice>
 
 ## Goodwill and Bargain Purchases {/* #goodwill-and-bargain-purchases */}
@@ -148,6 +159,27 @@ Part of Sloth's inventory had become hard to sell. Sloth's notes bear interest a
 
 Every identifiable asset and liability is remeasured to fair value, in whichever direction it moves. The inventory is written down by \$50,000, and the equipment is written up by \$120,000. The notes pay a fixed 5% when the market asks 7%, so they are worth less than their carrying amount, and the \$40,000 difference is recorded as a discount, which increases the net assets. Sloth's identifiable net assets are \$300,000 + \$150,000 + \$820,000 - \$460,000 = \$810,000, and goodwill is \$1,200,000 - \$810,000 = \$390,000.
 
+```drawing
+id: FIG-FAR-01465
+# A note worth less adds to the net assets
+text: A running total: Carrying amount, $700,000; inventory, minus $50,000; equipment, plus $120,000; notes payable, plus $40,000; fair value, $810,000. Goodwill is the rest of $1,200,000.
+bridge h=360 min=600000 $
+- (start) Carrying // amount | 700000
+- Inventory | -50000
+- Equipment | +120000
+- Notes // payable | +40000
+- (total) Fair // value | 810000
+small The columns start at $600,000. Goodwill is the rest of $1,200,000.
+[phone]
+table | Amount
+- Carrying amount | $700,000
+- Inventory | (50,000)
+- Equipment | 120,000
+- Notes payable | 40,000
+- (total) Fair value | $810,000
+small Goodwill is the rest of $1,200,000.
+```
+
 </MultipleChoice>
 
 ## The Consolidated Balance Sheet on the Acquisition Date {/* #the-consolidated-balance-sheet-on-the-acquisition-date */}
@@ -199,6 +231,19 @@ All of the inventory was sold in Year 1, and no asset was impaired. The building
   > This expenses the inventory step-up again. All of the inventory was sold in Year 1, so its step-up went to cost of goods sold that year and does not recur.
 
 The step-ups exist only in the consolidation worksheet, which expenses each one as its asset is used. The inventory step-up became cost of goods sold in Year 1, when the goods were sold. The building step-up is depreciated over 20 years, \$240,000 ÷ 20 = \$12,000 a year, and the customer list is amortized over 6 years, \$90,000 ÷ 6 = \$15,000 a year. Land is not depreciated, and a public business entity does not amortize goodwill. The Year 2 expense is \$12,000 + \$15,000 = \$27,000. By December 31, Year 2, the worksheet has reduced the building step-up to \$216,000 and the customer list to \$60,000.
+
+```drawing
+id: FIG-FAR-01466
+# The inventory step-up was used up in Year 1
+text: Bars to compare. Year 1 expense: $77,000: $15,000 (list), $12,000 (building) and $50,000 (inventory sold). Year 2 expense: $27,000: $15,000 (list) and $12,000 (building).
+stack max=77000 Year 1 expense: $77,000
+- gray 15000 $15,000 ;; List
+- dark 12000 $12,000 ;; Building
+- (hatch) 50000 $50,000 ;; Inventory sold
+stack max=77000 Year 2 expense: $27,000
+- green 15000 $15,000 ;; List
+- green 12000 $12,000 ;; Building
+```
 
 </MultipleChoice>
 

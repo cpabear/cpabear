@@ -174,6 +174,17 @@ On Friday, the auditor of Grizzly Inc., an issuer, reports to its board under Se
 
 Section 10A sets a sequence for illegal acts found in an audit of an issuer. The auditor first informs management and the audit committee. If the act is material, senior management and the board fail to take timely and appropriate remedial action, and the failure is expected to lead to a modified report or the auditor's resignation, the auditor reports its conclusions directly to the board. The board then has one business day to notify the SEC and give the auditor a copy of the notice, so a report received on Friday must reach the SEC no later than Monday. If the auditor receives no copy in time, it must furnish its own report to the SEC within one business day.
 
+```drawing
+id: FIG-AUD-01080
+# The weekend does not use up the board's one day
+text: A timeline. Friday: The auditor reports to the board. Monday: The board notifies the SEC. Tuesday: With no copy, the auditor does. A period: Saturday and Sunday.
+timeline 0..4 pad=90
+- 0 w=300 Friday ;; The auditor reports to the board
+- 3 w=340 __Monday__ ;; The board notifies the SEC
+- 4 w=340 Tuesday ;; With no copy, the auditor does
+- span gray 1..3 Saturday and Sunday
+```
+
 </MultipleChoice>
 
 ## Evaluating the Accounting for Fines and Penalties {/* #evaluating-the-accounting-for-fines-and-penalties */}
@@ -202,5 +213,19 @@ Overall materiality is \$100,000. In evaluating Bear's accounting, what total li
   > This accrues the reasonably possible back pay along with the two probable fines (\$150,000 + \$80,000 + \$200,000). A reasonably possible loss is disclosed, not accrued.
 
 A possible fine, penalty, or damages award is a loss contingency, so the auditor compares Bear's accounting with ASC 450. A probable loss that can be reasonably estimated is accrued at the best estimate within the range, or at the minimum when no amount is a better estimate than another. The environmental fine is accrued at \$150,000, the minimum, and the customs penalty at its best estimate, \$80,000: \$150,000 + \$80,000 = \$230,000. The reasonably possible back pay is disclosed, not accrued, and Bear also discloses the reasonably possible losses above its accruals, up to \$300,000 more for the environmental fine and \$40,000 more for the customs penalty. Any difference between what Bear records or discloses and what ASC 450 requires is a misstatement.
+
+```drawing
+id: FIG-AUD-01081
+# Only the likely losses go on the balance sheet
+text: Bars to compare. Environmental fine: probable, no best estimate: $150,000 (accrue the minimum) and $300,000 (disclose). Customs penalty: probable, with a best estimate: $80,000 (accrue) and $40,000 (disclose). Back pay: reasonably possible: $200,000 (disclose only).
+stack max=450000 Environmental fine: probable, no best estimate
+- green 150000 $150,000 ;; Accrue the minimum
+- (hatch) 300000 $300,000 ;; Disclose
+stack max=450000 Customs penalty: probable, with a best estimate
+- green 80000 $80,000 ;; Accrue
+- (hatch) 40000 $40,000 ;; Disclose
+stack max=450000 Back pay: reasonably possible
+- (hatch) 200000 $200,000 ;; Disclose only
+```
 
 </MultipleChoice>

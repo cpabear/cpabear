@@ -149,6 +149,16 @@ What amount should Bruin report as net assets released from restrictions in Year
 
 Net assets are released from restrictions when the donor's purpose is met or a time restriction expires: \$25,000 for the pledge that came due and \$30,000 spent on tutoring, \$55,000 in all. The building gift stays restricted until Bruin uses it for the building. The camp gift was received and spent in the same year, and Bruin's disclosed policy reports such gifts directly as without donor restrictions, so it never enters the restricted column.
 
+```drawing
+id: FIG-FAR-01567
+# Two gifts stop on the way to a release
+text: Questions in order. Was the gift ever reported as restricted? If no: Camp: met in the year it came. Has its purpose or its date been met? If no: Building: still restricted. At the end: Pledge and tutoring: $55,000.
+fork
+- Was the gift ever reported as restricted? | No > Camp: met in the year it came
+- Has its purpose or its date been met? | No > Building: still restricted
+- (end) Pledge and tutoring: $55,000
+```
+
 </MultipleChoice>
 
 ### Program Services vs. Supporting Services {/* #program-services-vs-supporting-services */}
@@ -189,6 +199,18 @@ What amount should Grizzly report as program services expense for Year 1?
 
 Expenses are classified by function: program services carry out the mission, and supporting services are management and general and fundraising. Grizzly's program services are \$420,000 + \$60,000 + \$20,000 = \$500,000. The executive office and the audit (\$140,000) are management and general, and the grant writer (\$45,000) is fundraising. Salaries and depreciation are natural classes, assigned to whichever function they serve.
 
+```drawing
+id: FIG-FAR-01568
+# What the money was for decides the function
+text: Grizzly's expenses: Program services: $500,000: Care, hospital, brochures; Supporting services; Management and general: $140,000: Executive office, audit; Fundraising: $45,000: Grant writer.
+tree
+- Grizzly's expenses
+  - Program services: $500,000 ;; Care, hospital, brochures
+  - Supporting services
+    - Management and general: $140,000 ;; Executive office, audit
+    - Fundraising: $45,000 ;; Grant writer
+```
+
 </MultipleChoice>
 
 ### Joint Cost Allocation {/* #joint-cost-allocation */}
@@ -225,6 +247,17 @@ Bruin Community Foundation, a nongovernmental, not-for-profit entity, spent \$90
   > This treats the whole mailing as a program activity. It asks for donations, and its audience was picked for its giving history, so it is a fundraising activity.
 
 Joint costs of an activity with both program and fundraising elements may be allocated between functions only if the activity meets all three criteria: purpose, audience, and content. The brochure's call to action (read to your children every day) can satisfy the purpose and content criteria, but the audience was selected only for its likelihood to contribute, so the audience criterion is not met. When any criterion fails, all costs of the activity, including those of the educational content, are reported as fundraising expense: \$90,000.
+
+```drawing
+id: FIG-FAR-01569
+# One missed criterion takes the whole $90,000
+text: Questions in order. Purpose: a call to act? If no: All fundraising. Audience: not just likely givers? If no: All fundraising. Content that helps the mission? If no: All fundraising. At the end: Split the cost.
+stairs
+- Purpose: a call // to act? | No > All fundraising
+- Audience: not just // likely givers? | No > __All fundraising__
+- Content that // helps the mission? | No > All fundraising
+- (end) Split the cost
+```
 
 </MultipleChoice>
 
@@ -329,6 +362,17 @@ Both gifts were received in cash during Year 1 and are included in the increase 
 
 \$600,000 + \$80,000 + \$15,000 - \$250,000 = \$445,000. The \$250,000 appears in financing activities as proceeds from contributions restricted for endowment. The \$100,000 the board set aside for a building stays in operating activities, because only a donor's restriction to a long-term purpose moves a contribution to financing.
 
+```drawing
+id: FIG-FAR-01570
+# The donor's gift leaves, and the board's fund stays
+text: A bar. Increase in net assets: $600,000: $250,000 (everything else), $100,000 (board's building fund) and $250,000 (endowment gift: financing). Then add $80,000 of depreciation and $15,000 of payables to get $445,000.
+stack max=600000 Increase in net assets: $600,000
+- green 250000 $250,000 ;; Everything else
+- green 100000 $100,000 ;; Board's // building fund
+- (hatch) 250000 $250,000 ;; Endowment gift: financing
+small Then add $80,000 of depreciation and $15,000 of payables to get $445,000.
+```
+
 </MultipleChoice>
 
 #### Noncash Contributions and Investment Gains {/* #noncash-contributions-and-investment-gains */}
@@ -389,6 +433,30 @@ No contributions were restricted by donors to long-term purposes. What amount sh
 
 \$500,000 + \$40,000 - \$70,000 + \$10,000 - \$25,000 - \$5,000 = \$450,000. The realized loss is added back because the full \$150,000 of sale proceeds is reported as an investing inflow, and the unrealized gains and the donated equipment are subtracted because they increased net assets without bringing in cash.
 
+```drawing
+id: FIG-FAR-01571
+# Take out what brought no cash, and add back what cost none
+text: A running total: Change in net assets, $500,000; depreciation, plus $40,000; unrealized gains, minus $70,000; loss on sale, plus $10,000; donated equipment, minus $25,000; payables fell, minus $5,000; operating cash, $450,000.
+bridge h=360 min=350000 $
+- (start) Change in // net assets | 500000
+- Depreciation | +40000
+- Unrealized // gains | -70000
+- Loss // on sale | +10000
+- Donated // equipment | -25000
+- Payables // fell | -5000
+- (total) Operating // cash | 450000
+small The columns start at $350,000.
+[phone]
+table | Amount
+- Change in net assets | $500,000
+- Depreciation | 40,000
+- Unrealized gains | (70,000)
+- Loss on sale | 10,000
+- Donated equipment | (25,000)
+- Payables fell | (5,000)
+- (total) Operating cash | $450,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00719">
@@ -405,6 +473,16 @@ On March 1, Year 1, Polar University, a nongovernmental, not-for-profit entity, 
   > Polar held the donated shares in its portfolio and sold them months later, so the proceeds come from a sale of investments.
 
 Proceeds from selling donated financial assets are classified as if the donor had given cash (an operating inflow, or a financing inflow if the gift is restricted to a long-term purpose) only when the NFP had no limitations of its own on selling them and converted them to cash nearly immediately. Otherwise, the proceeds are investing inflows. In the indirect-method reconciliation, Polar subtracts both the \$80,000 noncash contribution and the \$6,000 realized gain, because the whole \$86,000 is reported in investing activities.
+
+```drawing
+id: FIG-FAR-01572
+# Holding the shares makes their sale an investing inflow
+text: Questions in order. Did Polar sell nearly at once, with no limits of its own? If no: Investing: $86,000. Did the donor restrict the gift to a long-term purpose? If no: Operating, like a cash gift. At the end: Financing, like a cash gift.
+fork
+- Did Polar sell nearly at once, with no limits of its own? | No > __Investing: $86,000__
+- Did the donor restrict the gift to a long-term purpose? | No > Operating, like a cash gift
+- (end) Financing, like a cash gift
+```
 
 </MultipleChoice>
 
@@ -439,6 +517,27 @@ What amount should Bruin report as investment return in its Year 1 statement of 
 
 NFPs measure these investments at fair value and report realized and unrealized gains and losses in the statement of activities. Investment return is reported net of external and direct internal investment expenses: \$40,000 + \$15,000 + \$25,000 - \$6,000 - \$4,000 = \$70,000. It is without donor restrictions because no donor or law restricted it.
 
+```drawing
+id: FIG-FAR-01573
+# All the gains count, and the costs of investing come off
+text: A running total: Interest and dividends, $40,000; realized gains, plus $15,000; unrealized gains, plus $25,000; outside adviser, minus $6,000; investment staff, minus $4,000; investment return, $70,000.
+bridge h=360 $
+- (start) Interest and // dividends | 40000
+- Realized // gains | +15000
+- Unrealized // gains | +25000
+- Outside // adviser | -6000
+- Investment // staff | -4000
+- (total) Investment // return | 70000
+[phone]
+table | Amount
+- Interest and dividends | $40,000
+- Realized gains | 15,000
+- Unrealized gains | 25,000
+- Outside adviser | (6,000)
+- Investment staff | (4,000)
+- (total) Investment return | $70,000
+```
+
 </MultipleChoice>
 
 ### Underwater Endowments {/* #underwater-endowments */}
@@ -468,6 +567,15 @@ On January 2, Year 1, a donor gave Bruin Community Foundation, a nongovernmental
   > This charges the whole decline to net assets without donor restrictions. The endowment and its return are donor-restricted, so the loss stays in that class.
 
 The \$60,000 Year 1 gain was never appropriated, so it remained in net assets with donor restrictions. The Year 2 decline of \$1,060,000 - \$950,000 = \$110,000 first eliminates that gain and then puts the fund \$50,000 underwater, and all of it is reported in net assets with donor restrictions. Bruin discloses the fund's fair value of \$950,000, the original gift of \$1,000,000, the \$50,000 deficiency, and its policy on spending from underwater endowments.
+
+```drawing
+id: FIG-FAR-01574
+# The decline uses up the gain, then goes under the gift
+text: A bar. The Year 2 decline: $110,000, all with donor restrictions: $60,000 (takes back the Year 1 gain) and $50,000 (falls below the gift).
+stack max=110000 The Year 2 decline: $110,000, all with donor restrictions
+- gray 60000 $60,000 ;; Takes back the // Year 1 gain
+- dark 50000 $50,000 ;; Falls below // the gift
+```
 
 </MultipleChoice>
 
@@ -525,6 +633,20 @@ A donor gave Bear Valley Hospital, a nongovernmental, not-for-profit entity, a p
   > This releases the return as it is earned. The return stays with donor restrictions until the board appropriates it.
 
 The return on a donor-restricted endowment stays in net assets with donor restrictions until the board appropriates it for spending and any purpose that the donor gave it has been met. This donor named none, so the appropriation is the only step. An approval for a later period counts when that period is reached: \$60,000 is released in Year 2, and the \$40,000 will be released in Year 3.
+
+```drawing
+id: FIG-FAR-01575
+# The year that the money is for decides the release
+text: A timeline. November: Approves $60,000. November: Approves $40,000. A period: $60,000 released. A period: $40,000 released.
+timeline 0..36
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- year gray 24..36 Year 3
+- 10.5 w=400 November ;; Approves $60,000
+- 22.5 w=400 November ;; Approves $40,000
+- span green 12..24 __$60,000 released__
+- span gray 24..36 $40,000 released
+```
 
 </MultipleChoice>
 
@@ -630,6 +752,16 @@ On January 1, Year 1, a donor gave Grizzly Wildlife Fund, a nongovernmental, not
   > This adds the return on the board's fund. The board can undo its own designation, so that fund and its \$20,000 return are without donor restrictions.
 
 The class of an endowment's return follows the fund. The donor's fund earns \$800,000 × 8% = \$64,000, which is with donor restrictions. The board-designated fund earns \$250,000 × 8% = \$20,000, which is without donor restrictions and never needs a release. The donor's return is released once it has been appropriated and has met the donor's purpose: \$35,000. The other \$15,000 that was appropriated stays with donor restrictions until it is spent on ranger training.
+
+```drawing
+id: FIG-FAR-01576
+# The return has two gates to pass
+text: A bar. The donor's fund earns $64,000: $35,000 (appropriated and spent: released), $15,000 (appropriated, not spent) and $14,000 (not appropriated).
+stack max=64000 The donor's fund earns $64,000
+- green 35000 $35,000 ;; Appropriated and spent: released
+- gray 15000 $15,000 ;; Appropriated, // not spent
+- (hatch) 14000 $14,000 ;; Not // appropriated
+```
 
 </MultipleChoice>
 
@@ -748,6 +880,26 @@ What amount should Koala disclose as the total by which its endowment funds are 
 
 An endowment is underwater when its fair value is below the original gift or the level that the donor or the law requires to be kept. The note gives three totals for the underwater funds: their fair value (\$460,000 + \$185,000 = \$645,000), the amounts to be kept (\$500,000 + \$210,000 = \$710,000), and the difference, \$65,000. The Library fund is above its gift, so it is left out, and the General fund is the board's own.
 
+```drawing
+id: FIG-FAR-01577
+# Only two of the funds count as underwater
+text: Columns. Scholarships, $40,000 short: 500 (Amount to keep, in thousands), 460 (Fair value). Library, above its gift: 300 (Amount to keep, in thousands), 345 (Fair value). Music, $25,000 short: 210 (Amount to keep, in thousands), 185 (Fair value). General, the board's own: 400 (Amount to keep, in thousands), 370 (Fair value).
+columns h=360
+- (legend) gray Amount to keep, in thousands
+- (legend) green Fair value
+- Scholarships, // $40,000 short | 500 | 460
+- Library, // above its gift | 300 | 345
+- Music, // $25,000 short | 210 | 185
+- General, // the board's own | 400 | 370
+[phone]
+table In thousands | To keep | Now | Short
+- Scholarships | 500 | 460 | __40__
+- Library | 300 | 345 | 0
+- Music | 210 | 185 | __25__
+- General | None | 370 | 0
+small The general fund is the board's own, so it is left out.
+```
+
 </MultipleChoice>
 
 ---
@@ -795,6 +947,27 @@ What amount should Bear Valley report as net patient service revenue for Year 1?
   > This leaves the charity care charges in revenue. Charity care is never recognized as revenue, because the hospital never expected to collect for it.
 
 Under the revenue recognition standard, patient service revenue is the amount the hospital expects to be entitled to: gross charges less contractual adjustments and implicit price concessions. Charity care is excluded from revenue entirely and disclosed at cost. A decline in a patient's ability to pay after the service is a credit loss, reported as bad debt expense. \$8,000,000 - \$400,000 - \$1,500,000 - \$200,000 = \$5,900,000.
+
+```drawing
+id: FIG-FAR-01578
+# What the hospital expects to collect
+text: A running total: Gross charges, $8,000,000; charity care, minus $400,000; insurers' adjustments, minus $1,500,000; price concessions, minus $200,000; patient revenue, $5,900,000. The later $50,000 write-off is an expense.
+bridge h=360 min=5000000 $
+- (start) Gross // charges | 8000000
+- Charity // care | -400000
+- Insurers' // adjustments | -1500000
+- Price // concessions | -200000
+- (total) Patient // revenue | 5900000
+small The columns start at $5,000,000. The later $50,000 write-off is an expense.
+[phone]
+table | Amount
+- Gross charges | $8,000,000
+- Charity care | (400,000)
+- Insurers' adjustments | (1,500,000)
+- Price concessions | (200,000)
+- (total) Patient revenue | $5,900,000
+small The later $50,000 write-off is an expense.
+```
 
 </MultipleChoice>
 
@@ -914,6 +1087,26 @@ What amount should Polar report as the change in net assets without donor restri
   > This adds the \$20,000 endowment gain. Unappropriated return on a donor-restricted endowment stays in net assets with donor restrictions.
 
 All expenses are reported in the without donor restrictions column, so the release of restrictions for the lecture series is added there: \$500,000 + \$30,000 + \$90,000 - \$420,000 - \$80,000 - \$40,000 = \$80,000. Net assets with donor restrictions change by \$150,000 + \$20,000 - \$90,000 = \$80,000, so total net assets increase by \$160,000. The board designation changes neither figure.
+
+```drawing
+id: FIG-FAR-01579
+# The release moves $90,000 over to meet its cost
+text: A table. Contributions, Without donor restrictions: 500; With donor restrictions: 150. Investment return, Without donor restrictions: 30; With donor restrictions: 20. Released, Without donor restrictions: +90; With donor restrictions: -90. All expenses, Without donor restrictions: -540; With donor restrictions: 0. Change, Without donor restrictions: 80; With donor restrictions: 80.
+table In thousands | Without donor // restrictions | With donor // restrictions
+- Contributions | 500 | 150
+- Investment return | 30 | 20
+- Released | __+90__ | __-90__
+- All expenses | -540 | 0
+- (total) Change | 80 | 80
+[phone]
+table Restrictions | Without | With
+- Contributions | 500 | 150
+- Return | 30 | 20
+- Released | __+90__ | __-90__
+- All expenses | -540 | 0
+- (total) Change | 80 | 80
+small In thousands
+```
 
 </MultipleChoice>
 
@@ -1087,6 +1280,20 @@ What amount should Grizzly report as fundraising expense for Year 1?
 
 Joint costs of an activity that meets the purpose, audience, and content criteria are allocated between program services and fundraising: \$42,000 and \$18,000. The gala invitations promote the event, so they are fundraising, but the dinner and entertainment are costs of direct benefits to donors. Fundraising expense is \$18,000 + \$8,000 + \$70,000 = \$96,000.
 
+```drawing
+id: FIG-FAR-01580
+# Part of the mailing and all of the dinner go elsewhere
+text: Bars to compare. Fundraising: $96,000: $70,000 (development director) and $18,000 (30% of the mailing). Elsewhere: $72,000: $42,000 (70% of the mailing: program services) and $30,000 (gala dinner: benefits to donors). The short piece is $8,000 for the gala invitations.
+stack max=96000 Fundraising: $96,000
+- green 70000 $70,000 ;; Development director
+- green 18000 $18,000 ;; 30% of // the mailing
+- green 8000
+stack max=96000 Elsewhere: $72,000
+- gray 42000 $42,000 ;; 70% of the mailing: // program services
+- dark 30000 $30,000 ;; Gala dinner: // benefits to donors
+small The short piece is $8,000 for the gala invitations.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00742">
@@ -1143,6 +1350,28 @@ What amount should Polar report as the increase in net assets with donor restric
 
 Investment return is reported net of external investment expenses: \$60,000 + \$30,000 + \$60,000 - \$10,000 = \$140,000, all with donor restrictions because the donors restricted it to scholarships. The \$70,000 spent on scholarships is released. The increase in net assets with donor restrictions is \$400,000 + \$140,000 - \$70,000 = \$470,000.
 
+```drawing
+id: FIG-FAR-01581
+# Gifts and return come in, and what is spent goes out
+text: A running total: New gifts, $400,000; interest and dividends, plus $60,000; gains, both kinds, plus $90,000; manager's fees, minus $10,000; spent on scholarships, minus $70,000; increase, $470,000.
+bridge h=360 min=300000 $
+- (start) New // gifts | 400000
+- Interest and // dividends | +60000
+- Gains, // both kinds | +90000
+- Manager's // fees | -10000
+- Spent on // scholarships | -70000
+- (total) Increase | 470000
+small The columns start at $300,000.
+[phone]
+table | Amount
+- New gifts | $400,000
+- Interest and dividends | 60,000
+- Gains, both kinds | 90,000
+- Manager's fees | (10,000)
+- Spent on scholarships | (70,000)
+- (total) Increase | $470,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00747">
@@ -1159,6 +1388,16 @@ Bear Valley Hospital, a nongovernmental, not-for-profit entity, provided care in
   > Charity care is never recognized as revenue, and the notes disclose the policy and the level of care provided, measured at cost.
 
 Health care NFPs do not recognize revenue or receivables for charity care, because they never expect to collect for it. They disclose their charity care policy and the amount of care provided, measured at the cost of providing it: \$350,000 for Bear Valley. Implicit price concessions apply to patients from whom some payment is expected, and bad debt expense to patients whose ability to pay declines after the service.
+
+```drawing
+id: FIG-FAR-01582
+# Three patients who do not pay, three ways to report it
+text: Questions in order. Does the patient qualify for charity care? If yes: Notes only: $350,000 cost. Did the hospital expect less from the start? If yes: Less revenue: a price concession. At the end: Later loss: bad debt expense.
+fork
+- Does the patient qualify for charity care? | Yes > __Notes only: $350,000 cost__
+- Did the hospital expect less from the start? | Yes > Less revenue: a price concession
+- (end) Later loss: bad debt expense
+```
 
 </MultipleChoice>
 
@@ -1188,5 +1427,21 @@ What amount should Bruin report as the change in total net assets for Year 2?
   > This leaves out the endowment loss. Unrealized losses on an NFP's investments are reported in its statement of activities, here as a decrease in net assets with donor restrictions.
 
 The donated accounting services are recognized as both revenue and expense, so they have no net effect. Releases and board designations move amounts within net assets and do not change the total. The change in total net assets is \$600,000 + \$120,000 + \$15,000 - \$90,000 - \$480,000 - \$15,000 - \$40,000 = \$110,000.
+
+```drawing
+id: FIG-FAR-01583
+# Only the first group changes the total
+text: Changes the total: Contributions: $720,000; Expenses: -$570,000; Unrealized loss: -$40,000. Moves inside the total: Release: $90,000; Quasi-endowment: $200,000. Cancels itself out: Donated accounting: $15,000 of revenue, $15,000 of expense.
+buckets
+- Changes the total
+  - Contributions: $720,000
+  - Expenses: -$570,000
+  - Unrealized loss: -$40,000
+- Moves inside the total
+  - Release: $90,000
+  - Quasi-endowment: $200,000
+- Cancels itself out
+  - Donated accounting: $15,000 of revenue, $15,000 of expense
+```
 
 </MultipleChoice>

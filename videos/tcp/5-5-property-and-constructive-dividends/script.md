@@ -139,30 +139,6 @@ table | The company | The owner
 
 Every one of these has two sides, so work them both. [a] When the property has gone up, [a1] the company has a gain, [a2] and the owner has a dividend for what it's worth, as far as the E&P goes. [b] When it's gone down, [b1] the company gets no loss, [b2] and the dividend is still what it's worth. [c] If a loan comes with it, [c1] the company never counts the value as less than the loan, [c2] and the owner's dividend is what's left after the loan. [d] And when the owner gets more than a stranger would, [d1] there's no deduction for the extra, [d2] and it's a dividend.
 
-## One from the book (question)
-
-Here's one from the practice set. Bear Co. hands over two lots at once. One has gone up, and one has gone down, so be careful how you put them together. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Take the two parcels one at a time
-[left 56]
-table | Parcel 1 | Parcel 2
-- @a Worth | $200,000 | $100,000
-- @b Basis | (120,000) | (160,000)
-- (total) @c Bear's gain | @c1 $80,000 | @c2 No loss
-- @d Alex's dividend | @d1 $200,000 | @d2 $100,000
-[right]
-answers
-- @x1 $0; $300,000 ;; Leaves out Bear's gain
-- @x2 $20,000; $300,000 ;; Nets the loss
-- @x3 $80,000; $280,000 ;; Uses the basis
-- @ok $80,000; $300,000
-```
-
-[a] [b] [c] Take the lots one at a time. [c1] The first one has gone up by $80,000, and Bear is taxed on that. [c2] The second one has gone down by $60,000, and Bear can't use that at all. [d] For Alex, you add up what the land is worth. [d1] $200,000, [d2] and $100,000. [ok] So it's $80,000 for Bear, and $300,000 for Alex. Now the wrong answers. [x1] Zero says that Bear isn't taxed, because it didn't sell anything. It's treated as if it did. [x2] $20,000 takes the loss on one lot off the gain on the other. [x3] And $280,000 is what the land cost Bear, not what Alex got. Bear should have sold that second lot, and given Alex the cash.
-
 ## Where to go next (outro)
 
 [links] So before anybody puts it in the owner's name, look at what it's worth, and what it cost. [next] In the next video, money goes back and forth between a company and its owner, and they call it a loan. We'll see when the tax law believes them, and what happens when nobody pays it back. [date] Bye for now.

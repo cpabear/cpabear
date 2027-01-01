@@ -3,7 +3,6 @@ number: 2.7
 title: A profit made by // building inventory
 subtitle: Nothing sold better, and income still went up
 bear: piggy
-question: MCQ-BAR-00117
 ---
 
 ## Where did it come from? (hook)
@@ -169,30 +168,6 @@ recap
 ```
 
 So here's what to remember. [r1] There's only one cost that they treat differently, [r1b] and it's fixed factory overhead. [r2] When inventory goes up, [r2b] absorption income is higher. [r3] When it goes down, [r3b] variable income is. [r4] The gap [r4b] is the change in units, times the fixed overhead in each one. [r5] And selling costs [r5b] never go into inventory, under either method.
-
-## One from the book (question)
-
-Here's one from the book. The managers at Grizzly Industries are judged on absorption income, and you're looking for something that raises it, but leaves variable costing income alone. So the action has to do something to inventory. A real saving would show up in both. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one moves only one of the two?
-[left 48]
-table  | Absorption | Variable
-- @a Build | Up | Same
-- @b Upkeep | Up | Up
-- @c Selling | Up | Up
-- @d Use up | Down | Same
-[right]
-answers
-- @ok Producing more units than it sells
-- @x1 Cutting fixed factory maintenance ;; Both see the saving
-- @x2 Lowering sales commissions per unit ;; Both see the saving
-- @x3 Drawing down inventory instead of producing ;; The wrong way
-```
-
-[a] If the plant makes more than it sells, part of the year's overhead goes into inventory. Absorption income goes up, and variable costing income doesn't move. [ok] That's the answer, and it's just what Bear's manager did. [b] If Grizzly cuts the maintenance, that's real money, [x1] so both of them go up. [c] Lower commissions are a real saving, too, [x2] and commissions are a period cost either way. [d] And if it sells what's in the warehouse and doesn't make any more, the old overhead comes out. [x3] So absorption income goes down, not up.
 
 ## Where to go next (outro)
 

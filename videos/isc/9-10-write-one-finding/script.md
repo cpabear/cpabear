@@ -3,7 +3,6 @@ number: 9.10
 title: Write one finding, // in five parts
 subtitle: A sentence that gets the right thing fixed
 bear: reg
-question: MCQ-ISC-01074
 links: Security Testing: the chapter, its practice questions, and simulations
 ---
 
@@ -316,28 +315,6 @@ image zero-trust-keycard 1:1 w=340
 ```
 
 So here's the whole thing. [r1] The condition is what you found, with numbers. [r2] The criteria's the rule. [r3] The cause is why, [r4] and the effect is what could happen because of it. [r5] The recommendation fixes the cause, and it has somebody's name on it. [r6] And for the rating, it's how likely, times how bad.
-
-## One from the book (question)
-
-Here's one from the practice set. Bear Co. has a server that still uses the password it came with, and you're given four facts about it. Three of them are about how likely it is that somebody gets in, and only one's about the damage. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Getting in, or what happens then?
-[left 32]
-note @a1 Likelihood ;; How easy is it to get in?
-note @a2 Impact ;; What would they find?
-image siem-log-radar 1:1 w=260
-[right]
-answers
-- @ok The server holds the payroll records of every Bear employee
-- @x1 The server can be reached by anyone on the internet ;; More people can try
-- @x2 Default passwords for this product are published on the vendor's website ;; Easier to get in
-- @x3 Monitoring would alert the security team to any sign-in within minutes ;; Harder to get away with
-```
-
-[a1] For each fact, ask if it's about getting in, [a2] or about what's there. [ok] The payroll records are what's there. If somebody gets in, that's the damage, so this one's the impact. [x1] If anyone on the internet can reach it, more people can try. That's likelihood. [x2] A password that's on the vendor's website makes it easier. That's likelihood, too. [x3] And monitoring's another control. It would catch somebody quickly, so it brings the likelihood down.
 
 ## Where to go next (outro)
 

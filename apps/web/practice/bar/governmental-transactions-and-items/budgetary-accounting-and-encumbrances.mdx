@@ -56,6 +56,26 @@ Cr. Estimated Other Financing Uses[bud] 180,000
 Cr. Budgetary Fund Balance[bud] 120,000
 ```
 
+```drawing
+id: FIG-BAR-01144
+# What revenues must cover to leave the planned surplus
+text: A running total: Appropriations, $4,300,000; transfer out, plus $180,000; planned surplus, plus $120,000; transfer in, minus $250,000; estimated revenues, $4,350,000.
+bridge h=360 min=4000000 $
+- (start) Appropriations | 4300000
+- Transfer // out | +180000
+- Planned // surplus | +120000
+- Transfer // in | -250000
+- (total) Estimated // revenues | 4350000
+small The columns start at $4,000,000.
+[phone]
+table | Amount
+- Appropriations | $4,300,000
+- Transfer out | 180,000
+- Planned surplus | 120,000
+- Transfer in | (250,000)
+- (total) Estimated revenues | $4,350,000
+```
+
 </MultipleChoice>
 
 ## Budget Amendments and the Final Budget {/* #budget-amendments-and-the-final-budget */}
@@ -97,6 +117,18 @@ Polar Township's legal level of budgetary control for its general fund is the de
   > This lowers the parks appropriation for the transfer but measures police against its original \$4,000,000. The transfer debits one appropriation and credits the other, so it raises police's appropriation by the same \$120,000.
 
 A transfer between appropriations debits one department's appropriation and credits another's, so both departments' final budgets reflect it. Police's final appropriation is \$4,000,000 + \$120,000 = \$4,120,000, and it spent \$4,090,000, within its limit. Parks' final appropriation is \$900,000 - \$120,000 = \$780,000, and it spent \$800,000, an overexpenditure of \$20,000. Because control is at the department level, the police department's \$30,000 of unused appropriation cannot offset the parks overrun, even though total spending is within total appropriations.
+
+```drawing
+id: FIG-BAR-01145
+# The money that went to police left parks short
+text: Bars to compare. Parks: the original appropriation of $900,000: $780,000 (left after the move) and $120,000 (to police). Parks: actual spending of $800,000: $780,000 and $20,000 over.
+stack max=900000 Parks: the original appropriation of $900,000
+- gray 780000 $780,000 ;; Left after the move
+- (hatch) 120000 $120,000 ;; To police
+stack max=900000 Parks: actual spending of $800,000
+- gray 780000 $780,000
+- green 20000 __$20,000 over__
+```
 
 </MultipleChoice>
 
@@ -148,6 +180,20 @@ Polar Township's road department has a final appropriation of \$900,000 for Year
 
 Available appropriation = appropriations - expenditures - outstanding encumbrances. When the salt arrives, the township reverses the encumbrance at its \$60,000 estimate and records the expenditure at the \$58,800 invoice. Expenditures become \$520,000 + \$58,800 = \$578,800, and outstanding encumbrances fall to \$180,000 - \$60,000 = \$120,000. The available appropriation is \$900,000 - \$578,800 - \$120,000 = \$201,200, up \$1,200 from \$200,000 before the salt arrived, because the salt cost \$1,200 less than was set aside.
 
+```drawing
+id: FIG-BAR-01146
+# When the salt arrives, its estimate gives way to its cost
+text: Bars to compare. October 31: $520,000 (spent), $180,000 (on order) and $200,000 (available). November 30, with the salt received: $578,800 (spent: $58,800 more), $120,000 ($60,000 less) and $201,200 (available).
+stack max=900000 October 31
+- gray 520000 $520,000 ;; Spent
+- dark 180000 $180,000 ;; On order
+- green 200000 $200,000 ;; Available
+stack max=900000 November 30, with the salt received
+- gray 578800 $578,800 ;; Spent: $58,800 more
+- dark 120000 $120,000 ;; $60,000 less
+- green 201200 $201,200 ;; Available
+```
+
 </MultipleChoice>
 
 ## Partial Deliveries and Canceled Orders {/* #partial-deliveries-and-canceled-orders */}
@@ -168,6 +214,18 @@ Bear City's general fund ordered 400 folding chairs for its community centers at
   > This prices the canceled chairs at the actual cost of those received (\$38,750 / 250 = \$155 each). The open part of an order stays encumbered at its original estimate.
 
 The order was encumbered at 400 × \$150 = \$60,000. When 250 chairs arrived, the city reversed the encumbrance for their estimated cost, 250 × \$150 = \$37,500, and recorded expenditures at the \$38,750 invoiced. The remaining encumbrance was \$60,000 - \$37,500 = \$22,500, the estimate for the 150 chairs still on order. Canceling them reverses that \$22,500, so that much of the appropriation becomes available again. In all, the order used \$38,750 of the appropriation, the actual cost of what arrived.
+
+```drawing
+id: FIG-BAR-01147
+# Two entries take the whole order back off
+text: A T account of Encumbrances: debit side, Ordered: 400 chairs at $150, $60,000; credit side, Arrived: 250 at $150, $37,500; credit side, Canceled: 150 at $150, $22,500; debit side, Still on order, $0. The $38,750 invoice is the expenditure, in an account of its own.
+tacct Encumbrances
+- left Ordered: 400 chairs at $150 | 60,000
+- right Arrived: 250 at $150 | 37,500
+- right Canceled: 150 at $150 | __22,500__
+- left (total) Still on order | 0
+small The $38,750 invoice is the expenditure, in an account of its own.
+```
 
 </MultipleChoice>
 
@@ -190,6 +248,18 @@ In Year 2, Polar Township signed a \$3,200,000 contract to build a community cen
 
 Each progress billing is an expenditure and a liability, because the work has been done and the township owes for it, and the encumbrance is reversed for the amount billed. Retainage does not reduce the liability: the township still owes the full billing and simply pays part of it later. At year-end the township owes the \$600,000 December billing and the \$1,200,000 × 10% = \$120,000 withheld from earlier payments, a total of \$720,000. The \$1,400,000 of the contract not yet billed remains encumbered and is not a liability.
 
+```drawing
+id: FIG-BAR-01148
+# Billed but not yet paid is what the township owes
+text: Bars to compare. Earlier billings: $1,200,000: $1,080,000 (paid) and $120,000 (held back). December billing: $600,000: $600,000 (not paid yet). The $1,400,000 not yet billed is still encumbered.
+stack max=1200000 Earlier billings: $1,200,000
+- gray 1080000 $1,080,000 ;; Paid
+- green 120000 $120,000 ;; Held back
+stack max=1200000 December billing: $600,000
+- green 600000 $600,000 ;; Not paid yet
+small The $1,400,000 not yet billed is still encumbered.
+```
+
 </MultipleChoice>
 
 ## Outstanding Encumbrances {/* #outstanding-encumbrances */}
@@ -210,6 +280,21 @@ Grizzly County's general fund appropriations do not lapse. At December 31, Year 
   > The order is payable from resources with no other constraint and reflects an intended use approved by management, so the encumbered amount is reported as assigned.
 
 Whether appropriations lapse decides only the budgetary bookkeeping. Because Grizzly's appropriations do not lapse, the authority carries into Year 3 and the encumbrance can stay open until the equipment arrives, with no need to close it and re-establish it. The GAAP reporting is the same either way: an outstanding encumbrance is not an expenditure or a liability, and GASB 54 has no encumbrances category of fund balance. The \$75,000 is reported within the classification that applies to the resources that will pay for it, which for ordinary general fund resources and a purchase order approved by management is assigned fund balance. Significant encumbrances are also disclosed in the notes.
+
+```drawing
+id: FIG-BAR-01149
+# Lapsing changes the bookkeeping, not the statements
+text: A table. At year-end, Lapse: Close the encumbrance; Do not lapse: Leave it open. In Year 3, Lapse: Record it again; Do not lapse: Nothing to record. In the Year 2 balance sheet, Lapse: Assigned; Do not lapse: Assigned.
+table Appropriations | Lapse | Do not lapse
+- At year-end | Close the encumbrance | Leave it open
+- In Year 3 | Record it again | Nothing to record
+- (total) In the Year 2 balance sheet | __Assigned__ | __Assigned__
+[phone]
+table Appropriations | Lapse | Do not lapse
+- At year-end | Close it | Leave it open
+- In Year 3 | Record it again | Nothing
+- (total) Fund balance | __Assigned__ | __Assigned__
+```
 
 </MultipleChoice>
 
@@ -243,6 +328,23 @@ Cr. Other Financing Uses (Transfer Out)[ofu] 150,000
 
 The \$70,000 of open purchase orders is then moved from unassigned to assigned fund balance, which leaves total fund balance at \$800,000. Unassigned fund balance is \$900,000 - \$100,000 - \$70,000 = \$730,000. The planned surplus plays no part, because the budgetary closing entry only reverses the budget.
 
+```drawing
+id: FIG-BAR-01150
+# The deficit shrinks the total, the open orders only move it
+text: A table. January 1, Unassigned: $900,000; Assigned: $0; Total: $900,000. Actual results for the year, Unassigned: (100,000); Assigned: 0; Total: (100,000). Open purchase orders, Unassigned: (70,000); Assigned: 70,000; Total: 0. December 31, Unassigned: $730,000; Assigned: $70,000; Total: $800,000.
+table Fund balance | Unassigned | Assigned | Total
+- January 1 | $900,000 | $0 | $900,000
+- Actual results for the year | (100,000) | 0 | (100,000)
+- Open purchase orders | (70,000) | 70,000 | 0
+- (total) December 31 | __$730,000__ | $70,000 | $800,000
+[phone]
+table Fund balance | Unassigned | Assigned
+- January 1 | $900,000 | $0
+- Results | (100,000) | 0
+- Open orders | (70,000) | 70,000
+- (total) December 31 | __$730,000__ | $70,000
+```
+
 </MultipleChoice>
 
 ## Complete Worked Example {/* #complete-worked-example */}
@@ -268,6 +370,17 @@ The \$45,000 assignment at the end of Year 2 lasts only until the encumbrance is
 Dec 31
 Dr. Fund Balance (Unassigned)[e] 30,000
 Cr. Fund Balance (Assigned)[e] 30,000
+```
+
+```drawing
+id: FIG-BAR-01151
+# Last year's assignment leaves before the new one is made
+text: A T account of Fund balance, assigned: credit side, December 31, Year 2, $45,000; debit side, Encumbrance recorded again, $45,000; credit side, Open orders at year-end, $30,000; credit side, December 31, Year 3, $30,000.
+tacct Fund balance, assigned
+- right December 31, Year 2 | 45,000
+- left Encumbrance recorded again | 45,000
+- right Open orders at year-end | __30,000__
+- right (total) December 31, Year 3 | 30,000
 ```
 
 </MultipleChoice>

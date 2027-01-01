@@ -3,7 +3,6 @@ number: 6.6
 title: How much to order, // and when to pay for it
 subtitle: 2,000 tents at a time, and never on day 4
 bear: laptop
-question: MCQ-BAR-00404
 links: Managing Receivables, Inventory, and Payables: the chapter, its practice questions, and a simulation
 ---
 
@@ -168,30 +167,6 @@ recap
 ```
 
 So that's one tent, from the order to the check. [r1] Order the amount [r1b] where the two costs are equal. [r2] If a bigger order gets a better price, [r2b] add up both sides. [r3] Order again [r3b] while you still have enough to get you to the truck, plus a little extra. [r4] And when the bill comes, find out what it costs to skip the discount. [r4b] If you can borrow for less than that, borrow, and pay on the last day of the discount.
-
-## One from the book (question)
-
-Here's one from the book. It's Panda again, with a different supplier, and different terms. The discount's bigger, but there's also a lot more time to pay. It asks for the simple formula, so don't compound it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# 3 over 97, for 50 more days
-[left 52]
-table 3/10, net 60 |
-- @a What waiting costs | 3 ÷ 97 = 3.09%
-- @b Extra days | 60 - 10 = 50
-- @c Times a year | 365 ÷ 50 = 7.3
-- (total) @d Annual cost | 22.58%
-[right]
-answers
-- @x1 18.81% ;; Uses all 60 days
-- @x2 21.90% ;; 3%, not 3 ÷ 97
-- @ok 22.58%
-- @x3 24.90% ;; Compounded
-```
-
-[a] Panda pays $3 to keep $97. That's a little over 3%. [b] It gets 50 extra days for that, because the first 10 are free. [c] There are 7.3 of those in a year. [d] Multiply, [ok] and it's 22.58%. [x1] If you got 18.81, you counted all 60 days. [x2] 21.9 is 3% of the full price, but Panda never had the full price to use. [x3] And 24.9 is right if you compound it, but the question asked for the simple one. Did you use the 6.67%? You don't need it for this. It's there so that you can say what to do next, which is to borrow at 6.67, and take the discount.
 
 ## Where to go next (outro)
 

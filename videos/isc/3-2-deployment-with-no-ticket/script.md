@@ -3,7 +3,6 @@ number: 3.2
 title: The deployment // with no ticket
 subtitle: How an auditor finds a change that nobody asked for
 bear: knitting
-question: MCQ-ISC-00085
 links: Change Management: the chapter, its practice questions, and a simulation
 ---
 
@@ -192,28 +191,6 @@ image product-test 1:1 w=360
 ```
 
 So let's put it together. [r1] If you start with the tickets, you find out what happened to the changes that people asked for. [r2] If you start with the log, you find out if anybody asked for the changes that happened. [r3] When you do get a match, compare the dates. [r4] And an emergency can go first and get its approval later, but it still has to get it.
-
-## One from the book (question)
-
-Here's one from the chapter. It's a different company, and the auditor suspects the same thing. Watch where each procedure starts. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Look for the change where it left a mark
-[left 32]
-note @a1 Looking for ;; A change with no ticket
-note @a2 It shows up in ;; Production's own log
-image checklist 1:1 w=260
-[right]
-answers
-- @ok Trace changes in the production change log back to approved tickets
-- @x1 Trace a sample of approved tickets forward to changes in production ;; Starts from the tickets
-- @x2 Inspect the rollback procedures documented for each ticketed change ;; Ticketed changes again
-- @x3 Ask the developers whether any change has been deployed without a ticket ;; Only their word for it
-```
-
-[a1] We're looking for a change that never had a ticket. [a2] So where did it leave a mark? In production, where the server logged it. [ok] That means you start with the production log, and trace each change back to a ticket. [x1] If you went forward from the tickets, that's the folder again. It only has the changes that somebody wrote down. [x2] The rollback procedures belong to ticketed changes, too. [x3] And asking the developers is worth doing, but the ones who skipped the ticket would have to tell on themselves.
 
 ## Where to go next (outro)
 

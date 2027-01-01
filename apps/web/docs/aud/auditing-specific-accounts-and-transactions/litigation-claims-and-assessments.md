@@ -58,6 +58,19 @@ On February 10, Year 2, before Bear Co.'s Year 1 financial statements are issued
 
 For each legal matter, the auditor needs evidence about the period in which the underlying cause occurred, the likelihood of an unfavorable outcome, and the amount or range of the potential loss. The injury occurred in Year 1, so the lawsuit, though filed in February, gives evidence about a liability that existed at December 31, Year 1. Because the loss is probable and can be reasonably estimated before the statements are issued, Bear should accrue \$250,000 and disclose the matter. If Bear refused, the auditor would consider the effect on the opinion.
 
+```drawing
+id: FIG-AUD-01243
+# The injury decides the year, not the lawsuit
+text: A timeline. December: The injury. February 10: The lawsuit. Later: Statements issued. A period: $250,000 goes back to Year 1.
+timeline -1.2..3.4 pad=0
+- year gray -1.2..0 Year 1
+- year gray 0..3.4 Year 2
+- -0.5 w=300 December ;; The injury
+- 1.4 w=300 February 10 ;; The lawsuit
+- 2.8 w=380 Later ;; Statements issued
+- span green -0.5..2.8 __$250,000__ goes back to Year 1
+```
+
 </MultipleChoice>
 
 ### Unasserted Claims and Assessments {/* #unasserted-claims-and-assessments */}
@@ -148,6 +161,17 @@ At December 31, Year 1, Kodiak Corp. accrued \$300,000 for a suit seeking \$1,00
 
 The lawsuit arose from a Year 1 shipment and was pending at December 31, Year 1, so the settlement in February provides additional evidence about a condition that existed at the balance sheet date. That makes it a recognized subsequent event, and Kodiak adjusts the liability from its \$300,000 estimate to the \$450,000 settlement. The auditor learns of the settlement through its subsequent events procedures and an updated response from counsel.
 
+```drawing
+id: FIG-AUD-01244
+# The settlement replaces the estimate
+text: A bar. The suit: $1,000,000 sought: $300,000 (accrued), $150,000 (to add) and $550,000 (sought, but never owed). The settlement of $450,000 is the liability at December 31.
+stack max=1000000 The suit: $1,000,000 sought
+- gray 300000 $300,000 ;; Accrued
+- green 150000 $150,000 ;; To add
+- (hatch) 550000 $550,000 ;; Sought, but never owed
+small The settlement of $450,000 is the liability at December 31.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00777">
@@ -164,6 +188,17 @@ Before Panda Industries' Year 1 financial statements were issued, a jury awarded
   > Gain contingencies are not recognized, but they are disclosed, with care to avoid misleading implications about the likelihood of realization.
 
 ASC 450-30 does not allow a gain contingency to be recognized before it is realized, because doing so could recognize income that is never received. A jury award under appeal remains a gain contingency, even when the verdict comes before the statements are issued and the lawyer expects it to stand. Panda discloses the award and the appeal, carefully, and records the gain when it is realized. The auditor watches for exactly this: management may be eager to recognize gains early even while it is slow to recognize losses.
+
+```drawing
+id: FIG-AUD-01245
+# A gain waits until nobody can take it away
+text: A timeline. Jury's verdict: $2,000,000. Statements issued: Disclosed in the notes. Gain realized: Recorded then. A period: Under appeal: a gain contingency.
+timeline 0..2 pad=150
+- 0 w=420 Jury's verdict ;; $2,000,000
+- 1 w=420 Statements issued ;; __Disclosed in the notes__
+- 2 w=420 Gain realized ;; Recorded then
+- span gray 0..2 Under appeal: a gain contingency
+```
 
 </MultipleChoice>
 
@@ -278,6 +313,16 @@ Honeycomb & Hollow LLP audits Panda Industries. Panda's management prepares a le
 
 Unasserted claims are handled delicately because the attorney-client privilege belongs to the client, and disclosing a possible claim could prompt someone to assert it. The letter lists the unasserted claims that management considers probable of assertion and asks the lawyer to comment where the lawyer's views differ. For claims management has not listed, the lawyer is not asked to name them. Instead, the letter asks the lawyer to confirm that whenever the lawyer concludes that an unasserted claim requires disclosure, the lawyer will advise the client and consult with it. That gives the auditor comfort that an unlisted claim needing disclosure would come to management's attention.
 
+```drawing
+id: FIG-AUD-01246
+# The auditor never gets the names of the unlisted claims
+text: Claims that nobody has made yet: On management's list: Lawyer comments to the auditor; Known only to the lawyer: Lawyer advises Panda.
+tree
+- Claims that nobody has made yet
+  - On management's list ;; Lawyer comments to the auditor
+  - Known only to the lawyer ;; __Lawyer advises Panda__
+```
+
 </MultipleChoice>
 
 ### Limits on the Lawyer's Response {/* #limits-on-the-lawyers-response */}
@@ -333,6 +378,21 @@ For the breach of contract suit, no amount in the range is a better estimate tha
   > This accrues the top of the range. The amount above the minimum is disclosed as a possible additional loss, not accrued.
 
 A loss that is probable and can be reasonably estimated is accrued; when the estimate is a range with no better amount in it, the accrual is the minimum of the range. A reasonably possible loss is disclosed but not accrued, and a remote one generally needs no disclosure. The auditor checks that Kodiak accrues \$400,000, discloses the contract suit with the possible additional loss of up to \$600,000, and discloses the environmental claim with its \$250,000 estimate. The amounts the plaintiffs seek are not the measure of the loss.
+
+```drawing
+id: FIG-AUD-01247
+# Each lawyer's word has its own treatment
+text: A table. Contract suit, Chance of loss: Probable; In the statements: Accrue $400,000. Environmental claim, Chance of loss: Reasonably possible; In the statements: Disclose $250,000. Customer suit, Chance of loss: Remote; In the statements: Nothing.
+table Matter | Chance of loss | In the statements
+- Contract suit | Probable | __Accrue $400,000__
+- Environmental claim | Reasonably possible | Disclose $250,000
+- Customer suit | Remote | Nothing
+[phone]
+list
+- Contract suit: probable ;; __Accrue $400,000__
+- Environmental claim: reasonably possible ;; Disclose $250,000
+- Customer suit: remote ;; Nothing
+```
 
 </MultipleChoice>
 
@@ -442,6 +502,16 @@ Management of Cub Entertainment, a nonissuer, gives a written representation abo
 
 The letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation, and management's written representations cannot take its place. When management will not let the auditor communicate with its lawyer, the limitation is imposed by management, and AICPA auditing standards (GAAS) require the auditor to modify the opinion if alternative procedures cannot supply the evidence. With possible effects that are material and pervasive, the auditor disclaims an opinion or, where practicable, withdraws. If the possible effects were material but not pervasive, the opinion would be qualified.
 
+```drawing
+id: FIG-AUD-01248
+# How a blocked letter turns into a disclaimer
+text: Questions in order. Can other procedures supply the evidence? If yes: Unmodified opinion. Are the possible effects pervasive? If no: Qualified opinion. At the end: Disclaimer of opinion.
+fork
+- Can other procedures supply the evidence? | Yes > Unmodified opinion
+- Are the possible effects pervasive? | No > Qualified opinion
+- (end) Disclaimer of opinion
+```
+
 </MultipleChoice>
 
 ### Issuers {/* #issuers */}
@@ -521,6 +591,17 @@ What total amount should the auditor expect Panda to accrue for these lawsuits i
 
 A probable loss that can be reasonably estimated is accrued at the best estimate within the range; only when no amount is better than another does the entity accrue the minimum. The product liability suit is accrued at \$350,000. The employment suit's loss is probable but cannot be estimated, so Panda discloses the suit and states that an estimate cannot be made. The supplier suit is reasonably possible, so it is disclosed with its \$150,000 estimate. The total accrual is \$350,000.
 
+```drawing
+id: FIG-AUD-01249
+# A best estimate takes the place of the low end
+text: Columns. Low end: $200,000. Best estimate: $350,000. High end: $600,000. Estimates of the product liability loss. The low end is for a range with no best estimate.
+columns h=360 $
+- gray Low end | 200000
+- green Best estimate | 350000
+- gray High end | 600000
+small Estimates of the product liability loss. The low end is for a range with no best estimate.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00789">
@@ -555,6 +636,19 @@ Outside counsel's response to the letter of audit inquiry, effective February 1,
 
 The letter asks the lawyer to state the date as of which the response is effective, which should be close to the date of the auditor's report. Nearly two months separate Bear's response from the report date, so the auditor obtains an updated response, often by a short letter asking whether anything has changed since February 1. Management's representations, dated with the report, supplement that corroboration but cannot replace it, and the report itself is dated when the auditor has sufficient appropriate evidence, March 25.
 
+```drawing
+id: FIG-AUD-01250
+# The lawyer's answer stops two months before the report
+text: A timeline. February 1: Response effective. March 25: Report date. A period: Covered by the response. A period: Needs an update.
+timeline -1.3..3.3 pad=0
+- year gray -1.3..0 Year 1
+- year gray 0..3.3 Year 2
+- 1 w=380 February 1 ;; Response effective
+- 2.8 w=300 March 25 ;; Report date
+- span gray -1.3..1 Covered by the response
+- span green 1..2.8 __Needs an update__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00791">
@@ -572,6 +666,17 @@ During the audit of Polar Inc.'s Year 1 financial statements, the auditor learns
 
 When the auditor learns that the entity has changed law firms or that its lawyer has resigned, it considers asking why, because a lawyer may be required to resign when the client disregards the lawyer's advice on accounting for or disclosing a legal matter. A resignation over such a disagreement would point to a litigation matter that is misstated or left out. Management's assurance that the change was routine does not settle the question, and the resignation by itself does not limit the scope of the audit.
 
+```drawing
+id: FIG-AUD-01251
+# The new firm can speak for only the last weeks
+text: A timeline. November: The firm resigns. A period: The former firm handled the cases: ask why it left. A period: New firm.
+timeline 0..12 pad=0
+- year gray 0..12 Year 1
+- 10.5 w=360 November ;; The firm resigns
+- span green 0..10.5 The former firm handled the cases: __ask why it left__
+- span gray 10.5..12 New firm
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00792">
@@ -588,5 +693,16 @@ Grizzly Industries, an issuer but not an emerging growth company, has a material
   > An uncertain outcome is not a scope limitation. The auditor obtained sufficient appropriate evidence, so there is no basis for a disclaimer.
 
 For an issuer that is not an emerging growth company, the report must communicate critical audit matters (CAMs). PCAOB standards define a critical audit matter as "any matter arising from the audit of the financial statements that was communicated or required to be communicated to the audit committee and that: (1) relates to accounts or disclosures that are material to the financial statements; and (2) involved especially challenging, subjective, or complex auditor judgment." A large, judgmental litigation reserve is a common CAM. Because the reserve is properly accounted for and disclosed and the auditor has the evidence it needs, the opinion is unqualified; the CAM section identifies the reserve, describes why it was a CAM and how it was addressed, and refers to the litigation note.
+
+```drawing
+id: FIG-AUD-01252
+# It takes three yeses to be a critical audit matter
+text: Questions in order. Discussed with the audit committee? If no: Stays out. Material to the statements? If no: Stays out. Especially hard to judge? If no: Stays out. At the end: Critical audit matter.
+stairs
+- Discussed with the // audit committee? | No > Stays out
+- Material to the // statements? | No > Stays out
+- Especially hard // to judge? | No > Stays out
+- (end) Critical // audit matter
+```
 
 </MultipleChoice>

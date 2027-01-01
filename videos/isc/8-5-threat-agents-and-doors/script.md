@@ -3,7 +3,6 @@ number: 8.5
 title: Who attacks Grizzly, // and through which door?
 subtitle: Five doors, seven kinds of attacker, and a plan
 bear: questions
-question: MCQ-ISC-00427
 links: Threats and Attacks: the chapter, its practice questions, and a simulation
 ---
 
@@ -185,28 +184,6 @@ svg h=520
 ```
 
 So here's the whole thing, with everybody where we put them. [z1] At the vendors' door, an {APT|A P T}, who's patient, and maybe working for a government. [z2] At the customers' door, somebody with a cause. [z3] In the cloud, a beginner who's trying every handle. [z4] A competitor, with the phone. [z5] Criminals, collecting cameras. [z6] And one who's already inside. Your company's map won't look like this one. A hospital's won't look like a bank's. But you'd draw it in the same way.
-
-## One from the book (question)
-
-Here's one from the chapter. Remember the two questions, and ask them one at a time. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Bear gave them that access
-[left 42]
-note @q1 Did Bear let them in? ;; Yes, through the contractor
-note @q2 For a government? ;; No, for money
-image zero-trust-keycard 1:1 w=260
-[right]
-answers
-- @x1 External; nation-state sponsored ;; Wrong on both questions
-- @x2 External; not nation-state sponsored ;; A contractor's access is still access
-- @x3 Internal; nation-state sponsored ;; A criminal group isn't a government
-- @ok Internal; not nation-state sponsored
-```
-
-[q1] First, did Bear let this person in? They don't work for Bear. But Bear gave their company the access, and that's how they got to the list. So they're internal. [x2] If you said external, you were probably thinking about who pays them. It's about who was let in. [q2] Second, are they working for a government? They want to sell the list to criminals. [x3] That's bad, but it isn't a government. [x1] So one choice misses both. [ok] So it's internal, and not nation-state sponsored.
 
 ## Where to go next (outro)
 

@@ -175,30 +175,6 @@ table The deal | Cash | Gain | And
 
 Here are all four of Polar's Mondays. [r1] At fair value, the gain is $200,000. [r2] If the price is above fair value, it's the same gain, and the extra is a loan. [r3] If the price is below, it's the same gain, and the missing part is prepaid rent. [r4] And if it isn't a sale, there's no gain, and all of the cash is a loan. So always settle two things before you compute anything. Did the buyer get control? And what's the building worth?
 
-## One from the book (question)
-
-Here's one from the book. Panda sells a warehouse, and leases it back. The buyer gets the title, there's no option to buy it back, and it's an operating lease, so you know that it's a sale. But look at the price, and then look at the fair value. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Start from the fair value, not the price
-[left 50]
-table The warehouse
-- @w Fair value | $1,000,000
-- @b Carrying amount | 700,000
-- (total) (hl@g+0.6) @g Gain | $300,000
-- (quiet) @x Extra, a loan | 100,000
-[right]
-answers
-- @x1 $0 ;; Only if it were not a sale
-- @x2 $80,000 ;; Spreads the gain over 5 years
-- @ok $300,000
-- @x3 $400,000 ;; Starts from the price
-```
-
-[w] The warehouse is worth $1,000,000, [b] and it's on the books for $700,000. [g] [ok] So the gain is $300,000. [x] The other $100,000 is what Kodiak paid on top of the fair value, and that's a loan. [x3] $400,000 is what you get if you start from the price, so the loan ends up in the gain. [x2] $80,000 takes that same $400,000, and spreads it over the 5 years of the lease. The old rules did something like that. [x1] And $0 would be right if this weren't a sale, but it is.
-
 ## Where to go next (outro)
 
 [links] So what happened on Monday? Look for control first, and then compare the price with what the building's worth. [next] In the next video, we'll sit on the lessee's side again, with the whole contract in front of us, and we'll decide which clauses go into the liability.

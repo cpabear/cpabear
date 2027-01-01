@@ -121,6 +121,27 @@ Overall materiality is \$200,000. Ignoring income taxes, by what net amount do t
 
 In forming the opinion, the auditor evaluates whether the uncorrected misstatements are material, individually or in the aggregate. Aggregating them starts with each one's effect on income. Revenue recognized too early (\$90,000) overstates revenue. Unaccrued wages (\$70,000) understate expense. Overstated ending inventory (\$60,000) understates cost of sales. All three overstate pretax income. Depreciation recorded twice (\$40,000) overstates expense, which understates income. The debt classification affects the balance sheet only. The net overstatement is \$90,000 + \$70,000 + \$60,000 - \$40,000 = \$180,000. The auditor then judges whether this total, together with the classification error, is material to the financial statements as a whole.
 
+```drawing
+id: FIG-AUD-01376
+# Three errors raise income, and one lowers it
+text: A running total: Early revenue, $90,000; missing wages, plus $70,000; extra inventory, plus $60,000; double depreciation, minus $40,000; income too high by, $180,000. The debt is in the wrong place on the balance sheet, so income does not change.
+bridge h=360 $
+- (start) Early // revenue | 90000
+- Missing // wages | +70000
+- Extra // inventory | +60000
+- Double // depreciation | -40000
+- (total) Income // too high by | 180000
+small The debt is in the wrong place on the balance sheet, so income does not change.
+[phone]
+table | Amount
+- Early revenue | $90,000
+- Missing wages | 70,000
+- Extra inventory | 60,000
+- Double depreciation | (40,000)
+- (total) Income too high by | $180,000
+small The debt is in the wrong place on the balance sheet, so income does not change.
+```
+
 </MultipleChoice>
 
 ## Different Opinions on Different Statements {/* #different-opinions-on-different-statements */}
@@ -142,6 +163,16 @@ In its first audit of Sloth Security, the auditor obtained sufficient appropriat
 
 The auditor's report covers each statement presented, and the opinions need not match. In a first-year audit, an unverified opening inventory does not affect the year-end balance sheet, which the auditor fully supported, but it enters Year 2 cost of sales and net income, so the statements of income, retained earnings, and cash flows depend on it. Because the possible effects are material and pervasive, the auditor disclaims an opinion on those three statements and may express an unmodified opinion on the balance sheet. Had the effects been material but not pervasive, those statements would receive a qualified opinion instead. This is not a piecemeal opinion, because no opinion covers the statements as a whole.
 
+```drawing
+id: FIG-AUD-01377
+# Three statements lean on January 1, and one does not
+text: A timeline. January 1: Inventory: no evidence. December 31: Balance sheet: unmodified. A period: Income, retained earnings, and cash flows: disclaimer.
+timeline 0..14 pad=40
+- 0 w=420 January 1 ;; Inventory: no evidence
+- 12 w=420 December 31 ;; Balance sheet: __unmodified__
+- span gray 0..12 Income, retained earnings, and cash flows: disclaimer
+```
+
 </MultipleChoice>
 
 ## Reporting on a Single Statement or Element {/* #reporting-on-a-single-statement-or-element */}
@@ -162,6 +193,16 @@ At Polar Inc.'s request, Grizzly Inc.'s auditor will audit a schedule of the \$6
   > Materiality for the schedule is set for the schedule itself and is lower than \$1.2 million. Detecting smaller misstatements calls for more work on royalties than the audit of the complete set did.
 
 AU-C 805 governs audits of a single financial statement or of a specific element, account, or item of a financial statement. Materiality is set for the statement or element being reported on, not for the complete set. Grizzly's royalties total \$600,000, less than the \$1.2 million used for the complete statements, so that figure would treat even a misstatement of the entire schedule as immaterial. Materiality for the schedule must be lower, and lower materiality calls for more evidence, so the audit of the schedule usually involves more work on royalties than the audit of the complete statements did.
+
+```drawing
+id: FIG-AUD-01378
+# The old figure is twice the size of the whole schedule
+text: Bars to compare. Materiality for Grizzly's complete statements: $1,200,000. All of the royalties: $600,000 (materiality has to be lower than this).
+stack max=1200000 Materiality for Grizzly's complete statements
+- gray 1200000 $1,200,000
+stack max=1200000 All of the royalties
+- green 600000 $600,000 ;; Materiality has to be __lower than this__
+```
 
 </MultipleChoice>
 
@@ -201,6 +242,17 @@ Honeycomb & Hollow LLP is the group auditor of Panda Industries. Another indepen
 
 Before making reference to another firm's report on a component, the group auditor confirms that the referred-to auditor is independent and competent, that its report is not restricted as to use, and that its audit was performed under standards that permit reference, such as GAAS or PCAOB standards. The other firm's report on Kodiak is restricted as to use, so one condition fails, and Honeycomb may not make reference to it. Honeycomb can instead involve the other firm in the group audit as a component auditor, directing, supervising, and reviewing its work, or perform the work itself. Either way, the group report does not mention the other firm.
 
+```drawing
+id: FIG-AUD-01380
+# One failed condition rules out the reference
+text: Questions in order. Is the other firm independent and competent? If no: No reference. Did its audit follow GAAS or PCAOB standards? If no: No reference. Is its report free of restrictions? If no: No reference, Involve the firm, or do the work. At the end: Honeycomb may make reference.
+fork
+- Is the other firm independent and competent? | No > No reference
+- Did its audit follow GAAS or PCAOB standards? | No > No reference
+- Is its report free of restrictions? | No > __No reference__ ;; Involve the firm, or do the work
+- (end) Honeycomb may make reference
+```
+
 </MultipleChoice>
 
 ## Serving as Lead Auditor {/* #serving-as-lead-auditor */}
@@ -221,5 +273,19 @@ Honeycomb & Hollow LLP plans to audit only the headquarters and consolidation of
   > If the firm's participation falls short, it must take on more of the work itself before it can serve as lead auditor, for example by performing the audit procedures at one of the large subsidiaries.
 
 Under AS 2101, the engagement partner on an issuer audit determines whether the participation of the partner's firm is sufficient for it to carry out the responsibilities of a lead auditor and to report as such. The partner weighs the importance of the portion of the financial statements the firm audits, including its risks of material misstatement, against the portions other auditors audit. With 80% of the assets at subsidiaries audited by others, Honeycomb's share falls short, so it must take on more of the work itself, such as the audit procedures at one of the large subsidiaries. Dividing responsibility, disclosing the other firms' share, or obtaining the audit committee's approval leaves Honeycomb's own share unchanged. When other firms perform significant parts of the audit, Honeycomb also tells the audit committee the basis for concluding that it can serve as lead auditor.
+
+```drawing
+id: FIG-AUD-01381
+# Honeycomb has to audit more, not say more
+text: Two bars for Polar's assets. As planned, Honeycomb audits 20% and other firms audit 80%. If Honeycomb also audits one large subsidiary, its share grows and the other firms' share shrinks.
+stack max=100 As planned
+- green 20 20% ;; Honeycomb
+- gray 80 80% ;; Other firms
+stack max=100 With more of the work
+- green 20 20% ;; Honeycomb
+- green 30 __A large subsidiary__ ;; Honeycomb
+- gray 50 The rest ;; Other firms
+small The size of the subsidiary is an example.
+```
 
 </MultipleChoice>

@@ -143,29 +143,6 @@ recap
 
 So when you see one of these plans, [r1] ask how it's paid. [r1b] If it's cash, it's a liability. [r2] At the end of the year, find what's owed so far. [r2b] That's today's value, times the number of rights, times the part of the service that's done. [r3] Then compare it with last year. [r3b] The change is the expense, and it can go either way. [r4] And after they vest, [r4b] keep doing it until somebody gets paid.
 
-## One from the book (question)
-
-Now it's your turn. Bear has 9,000 of these rights, and the service period is four years. There are three values, and you only need two of them. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Two liabilities, and the change between them
-[left 58]
-table End of | Work | Liability
-- @w1 Year 2 | 9,000 × $7 × 2/4 | $31,500
-- @w2 Year 1 | 9,000 × $6 × 1/4 | (13,500)
-- (total) @w3 Expense | | $18,000
-[right]
-answers
-- @x1 $11,250 ;; Uses the $5 from the grant date
-- @x2 $13,500 ;; Never measures it again
-- @x3 $15,750 ;; Skips the change on Year 1
-- @ok $18,000
-```
-
-Start with the end of Year 2. [w1] It's 9,000 rights, at $7, with two years out of four done. That's $31,500. [w2] At the end of Year 1, it was $6, and one year out of four. That's $13,500. [w3] So the expense is $18,000. [ok] If you got it, you've got the whole method. [x1] $11,250 uses the $5 from the grant date, and that only works for a plan that's paid in shares. [x2] $13,500 records Year 1 all over again. [x3] And $15,750 is just this year's work at $7. It leaves out the extra dollar on last year's.
-
 ## Where to go next (outro)
 
 [links] So if you ever see a pay plan with a negative expense, look up the share price before you call it a mistake. [next] Next, we'll start a new unit, on buying a business. And the first question is if you've bought a business at all, or just a group of assets. [date] Stretch your legs first.

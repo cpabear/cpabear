@@ -27,6 +27,17 @@ A local foundation gives Bear City \$2,000,000 in cash. The gift agreement requi
 
 The fund type follows the purpose of the resources. The foundation restricted the gift to building a capital facility, and capital projects funds account for resources restricted, committed, or assigned to acquiring or building capital facilities and other capital assets. A permanent fund would fit only if the principal had to be kept intact; a special revenue fund is for purposes other than debt service or capital projects; and a private-purpose trust fund holds resources in trust for others, never a gift the city receives. Until it is spent, the gift is restricted fund balance in the capital projects fund, because an outside party, the foundation, imposed the constraint.
 
+```drawing
+id: FIG-BAR-01003
+# What the gift is for picks the fund
+text: Questions in order. Does the city hold it in trust for others? If yes: Private-purpose trust fund. Must the principal be kept forever? If yes: Permanent fund. Is it for building or buying a capital asset? If no: Special revenue fund. At the end: Capital projects fund.
+fork
+- Does the city hold it in trust for others? | Yes > Private-purpose trust fund
+- Must the principal be kept forever? | Yes > Permanent fund
+- Is it for building or buying a capital asset? | No > Special revenue fund
+- (end) Capital projects fund
+```
+
 </MultipleChoice>
 
 ## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
@@ -80,6 +91,18 @@ What amount should Grizzly County report as property tax revenue for Year 2 in i
 
 Under modified accrual, property taxes are revenue of the year for which they are levied, to the extent they are available: collected during the year or within 60 days after it. Taxes receivable that are not yet available are reported as deferred inflows of resources (unavailable revenue), and they become revenue in the period they become available. Year 2 revenue therefore has two parts: the Year 2 levy collected during Year 2 or within 60 days after it, \$7,200,000 + \$450,000 = \$7,650,000, and the \$250,000 of Year 1 taxes that became available when they were collected in April, Year 2. \$7,650,000 + \$250,000 = \$7,900,000. The \$200,000 expected later in Year 3 is a receivable offset by a deferred inflow of resources at December 31, Year 2.
 
+```drawing
+id: FIG-BAR-01004
+# Last year's late taxes are this year's revenue
+text: A T account of Unavailable revenue (a deferred inflow): credit side, Start of Year 2, $250,000; debit side, Collected in April: revenue, $250,000; credit side, Year 2 levy, due later, $200,000; credit side, End of Year 2, $200,000. With $7,650,000 of the Year 2 levy, revenue is $7,900,000.
+tacct Unavailable revenue (a deferred inflow)
+- right Start of Year 2 | 250,000
+- left Collected in April: revenue | __250,000__
+- right Year 2 levy, due later | 200,000
+- right (total) End of Year 2 | 200,000
+small With $7,650,000 of the Year 2 levy, revenue is $7,900,000.
+```
+
 </MultipleChoice>
 
 ## Property Taxes Collected in Advance {/* #property-taxes-collected-in-advance */}
@@ -100,6 +123,17 @@ Bear City levied \$5,000,000 of property taxes for Year 2, all of which it expec
   > This recognizes the Year 3 taxes when they are received. Neither the fund nor the government-wide statements report property taxes as revenue before the year for which they are levied.
 
 Property taxes are revenue of the period for which they are levied, a time requirement that early payment does not change. Cash received for a later year's levy is not a liability either, because the city will not have to give it back, so it is a deferred inflow of resources until the levy year begins, in the general fund and in the government-wide statements alike. The Year 2 levy is Year 2 revenue in both: the government-wide statements recognize the whole collectible levy, and the general fund recognizes all of it as well, because it was collected during Year 2 or within 60 days after (\$4,700,000 + \$300,000 = \$5,000,000). The \$600,000 becomes revenue in Year 3.
+
+```drawing
+id: FIG-BAR-01005
+# Cash crosses the year-end both ways, but each levy stays put
+text: A timeline. Late in Year 2: $600,000: For Year 3's levy: wait. January: $300,000: For Year 2's levy: count it.
+timeline 10..14
+- year gray 10..12 Year 2
+- year gray 12..14 Year 3
+- 11.2 ^ w=420 Late in Year 2: $600,000 ;; For Year 3's levy: wait
+- 12.8 w=420 January: $300,000 ;; For Year 2's levy: count it
+```
 
 </MultipleChoice>
 
@@ -153,6 +187,17 @@ In October, Year 2, Bear City's capital projects fund issued \$4,000,000 of nine
 
 Bond anticipation notes are short-term borrowing, so they are fund liabilities unless the government has taken all legal steps to refinance them and has shown that it can do so on a long-term basis. Two events after year-end but before the statements are issued show that ability: selling the long-term bonds, or signing a financing agreement that clearly permits the refinancing. The February agreement meets the second test, so the notes are general long-term liabilities, reported only in the government-wide statements, and the capital projects fund reports the \$4,000,000 as an other financing source, as it would bond proceeds. A statement of intent, the purpose of the notes, or a bond sale after the statements are issued leaves a \$4,000,000 note payable in the fund.
 
+```drawing
+id: FIG-BAR-01006
+# What turns short-term notes into long-term debt
+text: Questions in order. Have all legal steps to refinance been taken? If no: Fund liability. Are bonds sold, or a financing agreement signed? If no: Fund liability. Was that before the statements were issued? If no: Fund liability. At the end: Other financing source.
+fork
+- Have all legal steps to refinance been taken? | No > Fund liability
+- Are bonds sold, or a financing agreement signed? | No > Fund liability
+- Was that before the statements were issued? | No > Fund liability
+- (end) Other financing source
+```
+
 </MultipleChoice>
 
 ## Balance Sheet: Format and Components {/* #balance-sheet-format-and-components */}
@@ -205,6 +250,21 @@ At December 31, Year 2, Bear City's road fund, a special revenue fund, reports a
   > This assumes a fund other than the general fund never reports unassigned fund balance. Only the general fund reports a positive unassigned balance, but another governmental fund with a deficit reports negative unassigned fund balance.
 
 GASB 54 classifies fund balance from most to least constrained, and the classifications add up to total fund balance. The \$80,000 of inventories is nonspendable because it is not in spendable form. Nothing is restricted, committed, or assigned, so unassigned is the residual: a total of (\$120,000) less \$80,000 nonspendable is (\$200,000). Only the general fund reports a positive unassigned balance, but another governmental fund reports negative unassigned fund balance when it has a deficit.
+
+```drawing
+id: FIG-BAR-01007
+# The inventories make the hole deeper
+text: A running total: Nonspendable inventories, $80,000; unassigned, minus $200,000; total fund balance, $120,000.
+bridge h=360 $
+- (start) Nonspendable // inventories | 80000
+- Unassigned | -200000
+- (total) Total // fund balance | -120000
+[phone]
+table | Amount
+- Nonspendable inventories | $80,000
+- Unassigned | (200,000)
+- (total) Total fund balance | ($120,000)
+```
 
 </MultipleChoice>
 
@@ -267,6 +327,17 @@ What amount should the general fund report as current expenditures for public sa
 
 The operating statement classifies expenditures by function for current operations, then reports debt service and capital outlay separately. The salaries, supplies, and maintenance are current public safety expenditures; the maintenance counts because interfund services provided and used are reported as if the funds were outside parties. The patrol vehicles are capital outlay, and the lease payment is debt service. \$3,400,000 + \$250,000 + \$60,000 = \$3,710,000. All five items are expenditures, so the sheriff's department's total is \$3,930,000.
 
+```drawing
+id: FIG-BAR-01008
+# All five are expenditures, but on three kinds of lines
+text: Sheriff's department: $3,930,000: Current: $3,710,000: Salaries, supplies, maintenance; Capital outlay: $180,000: Patrol vehicles; Debt service: $40,000: Lease payment.
+tree
+- Sheriff's department: $3,930,000
+  - Current: __$3,710,000__ ;; Salaries, supplies, maintenance
+  - Capital outlay: $180,000 ;; Patrol vehicles
+  - Debt service: $40,000 ;; Lease payment
+```
+
 </MultipleChoice>
 
 ## Leases Paid from Governmental Funds {/* #leases-paid-from-governmental-funds */}
@@ -287,6 +358,17 @@ On January 1, Year 1, Bear City's general fund leased a street sweeper with an e
   > This is the government-wide expense: amortization of \$25,274 plus interest of \$6,237. The fund reports the payment due, split between interest and principal, and no amortization.
 
 At commencement on January 1, Year 1, the general fund reported a capital outlay expenditure and an other financing source equal to the initial lease liability, \$30,000 × 4.212364 = \$126,371. After that, each payment is treated like a payment on general long-term debt: a debt service expenditure, split between interest and principal, recognized when it is due. Year 1 interest was \$126,371 × 6% = \$7,582, so the Year 1 payment reduced the liability by \$22,418, to \$103,953. Year 2 interest is \$103,953 × 6% = \$6,237, and principal is \$30,000 - \$6,237 = \$23,763. Total Year 2 expenditures are the \$30,000 payment, with no new capital outlay. The sweeper's useful life matters only in the government-wide statements.
+
+```drawing
+id: FIG-BAR-01009
+# Only the first year has the capital outlay
+text: A table. Capital outlay, Year 1: $126,371; Year 2: $0. Interest, Year 1: 7,582; Year 2: 6,237. Principal, Year 1: 22,418; Year 2: 23,763. Total, Year 1: $156,371; Year 2: $30,000.
+table Expenditures | Year 1 | Year 2
+- Capital outlay | $126,371 | __$0__
+- Interest | 7,582 | 6,237
+- Principal | 22,418 | 23,763
+- (total) Total | $156,371 | $30,000
+```
 
 </MultipleChoice>
 
@@ -339,6 +421,16 @@ In Year 2, Grizzly County's debt service fund issued \$6,000,000 of refunding bo
 
 The debt service fund reports the \$6,000,000 face amount of the refunding bonds as an other financing source. A payment to the escrow agent is an other financing use only to the extent it comes from refunding bond proceeds, here \$5,900,000. The \$400,000 that came from resources the fund already had is a debt service expenditure, because no new debt brought it in, and the \$100,000 of issuance costs is a debt service expenditure too. Other financing uses are \$5,900,000, and debt service expenditures are \$100,000 + \$400,000 = \$500,000. Fund balance falls by \$400,000, the cash the fund contributed from its own resources.
 
+```drawing
+id: FIG-BAR-01010
+# Where the escrow's money came from decides what it is
+text: A bar. Paid to the escrow agent: $6,300,000: $5,900,000 (from the new bonds: other financing use) and $400,000 (own cash: expenditure). The $100,000 of issuance costs is an expenditure too.
+stack max=6300000 Paid to the escrow agent: $6,300,000
+- gray 5900000 $5,900,000 ;; From the new bonds: other financing use
+- green 400000 $400,000 ;; Own cash: expenditure
+small The $100,000 of issuance costs is an expenditure too.
+```
+
 </MultipleChoice>
 
 ## Major Fund Reporting {/* #major-fund-reporting */}
@@ -368,6 +460,27 @@ Which element requires Bear City to report the Street Fund as a major fund?
   > Expenditures are 12.5% of governmental fund expenditures and 5.2% of governmental fund expenditures and enterprise fund expenses combined, so this one element passes both tests.
 
 A governmental fund other than the general fund is major when the same element is at least 10% of the total for all governmental funds and at least 5% of the total for all governmental and enterprise funds combined. The Street Fund's ratios are: revenues 11% and 4.4%; assets and deferred outflows 9.2% and 5.5%; liabilities and deferred inflows 12.5% and 3.3%; and expenditures \$7,000,000 ÷ \$56,000,000 = 12.5% and \$7,000,000 ÷ \$135,000,000 = 5.2%. Only expenditures pass both tests, and one element is enough, so the Street Fund gets its own column in the governmental fund statements.
+
+```drawing
+id: FIG-BAR-01011
+# One element has to pass both tests at once
+text: The Street Fund's share of governmental funds against its share of governmental and enterprise funds together. Revenues are 11% and 4.4%, assets 9.2% and 5.5%, liabilities 12.5% and 3.3%, and expenditures 12.5% and 5.2%. Only expenditures reach both 10% and 5%.
+chart h=520 x=8..14 y=2..7:1 % left=90 right=40 xt="8 8%, 10 10%, 12 12%, 14 14%"
+- vline 10
+- hline 5
+- dot gray 11,4.4 at=11.15,4.3 ;; Revenues
+- dot gray 9.2,5.5 at=8.5,5.8 ;; Assets
+- dot gray 12.5,3.3 at=12.65,3.2 ;; Liabilities
+- dot green 12.5,5.2 at=12.3,5.7 ;; Expenditures
+small Across: share of governmental funds. Up: share of governmental and enterprise funds.
+[phone]
+table Share of | Governmental | All
+- Revenues | 11.0% | 4.4%
+- Assets | 9.2% | 5.5%
+- Liabilities | 12.5% | 3.3%
+- Expenditures | __12.5%__ | __5.2%__
+- (total) Needed | 10% | 5%
+```
 
 </MultipleChoice>
 
@@ -466,5 +579,26 @@ The county board, the county's highest decision-making authority, has committed 
   > This leaves the committed amount in unassigned. An ordinance of the highest decision-making authority commits fund balance.
 
 Build the balance sheet first. Assets are \$1,800,000 + \$500,000 + \$150,000 + \$90,000 + \$30,000 = \$2,570,000. Liabilities are \$640,000 + \$70,000 = \$710,000, and deferred inflows are \$210,000, so total fund balance is \$2,570,000 - \$710,000 - \$210,000 = \$1,650,000. The inventories and prepaid rent, \$120,000, are nonspendable, and \$400,000 is committed. The rest, \$1,650,000 - \$120,000 - \$400,000 = \$1,130,000, is unassigned, a positive amount that only the general fund may report.
+
+```drawing
+id: FIG-BAR-01012
+# From the assets down to what no one has a claim on
+text: A running total: Assets, $2,570,000; liabilities, minus $710,000; deferred inflows, minus $210,000; nonspendable, minus $120,000; committed, minus $400,000; unassigned, $1,130,000.
+bridge h=400 $
+- (start) Assets | 2570000
+- Liabilities | -710000
+- Deferred // inflows | -210000
+- Nonspendable | -120000
+- Committed | -400000
+- (total) Unassigned | 1130000
+[phone]
+table | Amount
+- Assets | $2,570,000
+- Liabilities | (710,000)
+- Deferred inflows | (210,000)
+- Nonspendable | (120,000)
+- Committed | (400,000)
+- (total) Unassigned | $1,130,000
+```
 
 </MultipleChoice>

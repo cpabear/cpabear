@@ -5,6 +5,7 @@ import type { Align, Block, Inline, RichText } from "@cpabear/core/rich-text";
 import { fonts, useTheme } from "@/theme";
 import Text from "../Text";
 import { withCodes } from "../SectionCode";
+import Breakdown from "./Breakdown";
 import { CELL_GAP, columnWidths } from "./columns";
 import Journal from "./Journal";
 import MathView from "./MathView";
@@ -177,6 +178,8 @@ function BlockView({ block, look }: { block: Block; look: Look }): React.JSX.Ele
       );
     case "journal":
       return <Journal code={block.code} size={look.size} />;
+    case "breakdown":
+      return <Breakdown code={block.code} size={look.size} mono={MONO} />;
     case "code":
       return (
         <Sideways>

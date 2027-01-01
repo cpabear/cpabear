@@ -130,6 +130,11 @@
   fill: var(--cpab-right-accent);
 }
 
+/* The timer's rows start level with each other, under the other options. */
+.timer {
+  align-self: start;
+}
+
 /* The other choices, one to a row. */
 .setting {
   display: flex;
@@ -157,6 +162,11 @@
   cursor: pointer;
 }
 
+.settingLabel {
+  display: inline-flex;
+  align-items: center;
+}
+
 .settingIcon {
   flex: none;
   width: 1.0625rem;
@@ -166,6 +176,7 @@
 }
 
 /* The note beside its name stays readable, and in use. */
+.setting[data-disabled] .settingLabel,
 .setting[data-disabled] label,
 .setting[data-disabled] [role="switch"] {
   opacity: 0.45;

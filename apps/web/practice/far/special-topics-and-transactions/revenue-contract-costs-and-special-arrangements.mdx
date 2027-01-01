@@ -27,6 +27,18 @@ At December 31, Year 2, after amortization, Bear Co.'s capitalized costs to obta
 
 Capitalized contract costs are impaired when their carrying amount exceeds the remaining consideration the entity expects to receive, less the costs of providing the related goods or services that have not yet been recognized as expenses. Bear expects \$200,000 - \$170,000 = \$30,000 to remain, so the \$50,000 asset is written down to \$30,000, an impairment loss of \$20,000. Under U.S. GAAP, the loss is never reversed, even if Bear's estimates later improve. The contract's original price does not enter the test.
 
+```drawing
+id: FIG-FAR-01534
+# The asset can be no more than what is left to earn
+text: Bars to compare. Still to come in: $200,000: $170,000 (costs of the remaining services) and $30,000 (left over). The asset, at $50,000: $30,000 and $20,000 (loss).
+stack max=200000 Still to come in: $200,000
+- gray 170000 $170,000 ;; Costs of the remaining services
+- green 30000 $30,000 ;; Left over
+stack max=200000 The asset, at $50,000
+- green 30000 $30,000
+- (hatch) 20000 $20,000 ;; Loss
+```
+
 </MultipleChoice>
 
 ## Principal vs. Agent {/* #principal-vs-agent */}
@@ -69,6 +81,18 @@ On January 1, Year 1, Bear Co. sold equipment to Grizzly Inc. for \$200,000. Gri
 
 Grizzly holds a put option: the right to require Bear to repurchase the equipment. With a put option priced below the original selling price, the accounting turns on whether the customer has a significant economic incentive to exercise it. Grizzly does, because it can sell the equipment back for \$150,000 when it expects it to be worth only \$110,000. So Grizzly in effect pays \$50,000 (\$200,000 - \$150,000) for the use of the equipment for two years, and Bear accounts for the arrangement as a lease, with Bear as the lessor, rather than as a sale. Without that incentive, the transaction would be a sale with a right of return.
 
+```drawing
+id: FIG-FAR-01535
+# Selling back to Bear brings Grizzly $40,000 more
+text: Bars to compare. Of its $200,000, if Grizzly sells back to Bear: $150,000 (comes back) and $50,000 (rent for two years). If Grizzly sells in the market: $110,000 (comes back) and $90,000 (lost).
+stack max=200000 Of its $200,000, if Grizzly sells back to Bear
+- gray 150000 $150,000 ;; Comes back
+- green 50000 $50,000 ;; Rent for two years
+stack max=200000 If Grizzly sells in the market
+- gray 110000 $110,000 ;; Comes back
+- (hatch) 90000 $90,000 ;; Lost
+```
+
 </MultipleChoice>
 
 ## Warranties {/* #warranties */}
@@ -110,5 +134,18 @@ On July 1, Year 1, Polar Co. signed 200 customers to one-year payroll service co
   > This recognizes the fees when the accounts are set up. The setup work is not a performance obligation, so the fees are an advance payment for the service and are earned as it is provided.
 
 Setting up an account transfers nothing to the customer, so it is not a performance obligation, and the setup fees, 200 × \$300 = \$60,000, are an advance payment for the payroll service. Because customers renew without paying the fee again and that option is a material right, the fees are recognized over the expected three-year stay rather than the one-year term: \$60,000 × 6/36 = \$10,000 for July through December, and \$50,000 remains a contract liability. The \$15,000 of setup costs is expensed, or capitalized if it meets the criteria for costs to fulfill a contract; it does not affect revenue.
+
+```drawing
+id: FIG-FAR-01536
+# A free renewal stretches the fee over three years
+text: A timeline. July 1, Year 1: $60,000. December 31, Year 1: 6 of 36 months. July 1, Year 2: Renews, no fee. July 1, Year 3: Renews, no fee. A period: $10,000. A period: $50,000: contract liability.
+timeline 0..36 pad=60
+- 0 w=300 July 1, Year 1 ;; $60,000
+- 6 ^ w=340 December 31, Year 1 ;; 6 of 36 months
+- 12 w=340 July 1, Year 2 ;; Renews, no fee
+- 24 w=340 July 1, Year 3 ;; Renews, no fee
+- span green 0..6 $10,000
+- span gray 6..36 $50,000: contract liability
+```
 
 </MultipleChoice>

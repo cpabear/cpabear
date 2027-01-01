@@ -3,7 +3,6 @@ number: 3.3
 title: Overhead variances: // spending, efficiency, // and volume
 subtitle: One of the three has nothing to do with spending
 bear: coffee
-question: MCQ-BAR-00142
 ---
 
 ## $580 is missing (hook)
@@ -162,27 +161,6 @@ recap
 ```
 
 So here's how to work any of these. Write down four totals. [r1] The actual overhead, [r1b] what was really spent. [r2] The budget for the hours worked. [r2b] The step to there is spending. [r3] The budget for the hours allowed. [r3b] That step is efficiency. [r4] And the hours allowed, times the full rate. [r4b] That step is volume. [r5] And remember that fixed overhead [r5b] never has an efficiency variance.
-
-## What does the $1,600 mean? (question)
-
-Here's one from the book, about Polar. It gives you the number, and it asks you what the number means. Don't go by the name of the variance. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# It counts labor hours, not supplies
-[left 50]
-eq @a 200 hours × $8 | @b **= $1,600**
-note @c The strip on the side ;; Extra hours, at the standard rate
-[right]
-answers
-- @x1 Higher prices paid... ;; The spending variance
-- @x2 Supplies and power wasted... ;; Spending again
-- @ok Overhead assumed to be driven...
-- @x3 Fixed overhead left unabsorbed... ;; The volume variance
-```
-
-How did Polar get $1,600? [a] The crews worked 200 hours too many, and the rate is $8. [b] That's all there is to it. [c] It's the strip on the side, and it's made of labor hours. So the answer is the one that says so: [ok] overhead that's assumed to be driven by the extra labor hours. [x1] Higher prices for supplies and electricity would be the strip on top, the spending variance. [x2] And so would supplies wasted in each hour. That one's the tempting choice, because it sounds like efficiency. But this variance never looks at how much was used in an hour. [x3] And fixed overhead that wasn't absorbed is the volume variance. This one is variable.
 
 ## Where to go next (outro)
 

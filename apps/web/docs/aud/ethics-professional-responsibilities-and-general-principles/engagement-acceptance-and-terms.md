@@ -235,6 +235,16 @@ After accepting the audit of Polar Inc., Honeycomb & Hollow LLP asks to review t
 
 After accepting an engagement, the successor may ask the client to authorize the predecessor to allow a review of the predecessor's audit documentation, which helps with opening balances and consistency. The predecessor decides which documentation to make available and which may be copied, and it may first obtain a consent and acknowledgment letter from the client and a letter from the successor about how the documentation will be used. Polar's predecessor is following that practice, so Honeycomb should provide the letter and proceed with the review.
 
+```drawing
+id: FIG-AUD-01595
+# Two letters first, and then the files it chooses to show
+text: From Polar: Consent and acknowledgment. From Honeycomb: How it will use the files. From the predecessor: The files that it picks.
+cards h=190
+- ![letter] From Polar ;; Consent and acknowledgment
+- ![envelope] From Honeycomb ;; How it will use the files
+- ![filing-cabinet] From the predecessor ;; The files that it picks
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00105">
@@ -359,6 +369,20 @@ A CPA firm has audited Bear Co., an issuer, and Grizzly Industries, a nonissuer,
 
 For a recurring nonissuer audit, GAAS does not require a new engagement letter every year. The auditor assesses whether circumstances, such as a change in management, ownership, the business, or the reporting framework, or signs that management misunderstands the audit, require revising the terms. If not, it reminds management of the terms and documents the reminder. For an issuer, PCAOB standards require the auditor to establish the terms with the audit committee, record them in an engagement letter, and provide that letter to the audit committee annually.
 
+```drawing
+id: FIG-AUD-01596
+# A letter every year for one client, a reminder for the other
+text: A table. This year, Bear, an issuer: A letter; Grizzly, a nonissuer: A reminder, documented. Goes to, Bear, an issuer: The audit committee; Grizzly, a nonissuer: Management. A new letter comes, Bear, an issuer: Every year; Grizzly, a nonissuer: When something changes.
+table Nothing has changed | Bear, an issuer | Grizzly, a nonissuer
+- This year | __A letter__ | A reminder, documented
+- Goes to | The audit committee | Management
+- A new letter comes | Every year | When something changes
+[phone]
+table | Bear, issuer | Grizzly, nonissuer
+- This year | __A letter__ | A reminder
+- New letter | Every year | After a change
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00108">
@@ -482,6 +506,21 @@ During its audit of Panda Industries, a nonissuer, a CPA firm agrees to a justif
 
 When an auditor agrees to a justified change in the engagement, the report is the one appropriate for the new engagement, and it does not refer to the original engagement. Ordinarily it does not mention procedures performed under the original engagement either, but when the new engagement is agreed-upon procedures, reporting the procedures performed is a normal part of the report. The confirmation procedure is one of the agreed procedures, so the report lists it and its findings with the others, without calling it an audit procedure and without expressing an opinion.
 
+```drawing
+id: FIG-AUD-01597
+# Only one of the new reports lists the earlier work
+text: A table. Mentions the audit?, A review: No; Agreed-upon procedures: No. Lists the confirmations?, A review: No; Agreed-upon procedures: Yes, with the findings. Gives an opinion?, A review: No; Agreed-upon procedures: No.
+table After a change to | A review | Agreed-upon procedures
+- Mentions the audit? | No | No
+- Lists the confirmations? | No | __Yes, with the findings__
+- Gives an opinion? | No | No
+[phone]
+table Change to | Review | Agreed-upon procedures
+- Mentions the audit | No | No
+- Lists the work | No | __Yes__
+- Opinion | No | No
+```
+
 </MultipleChoice>
 
 ---
@@ -533,6 +572,18 @@ An independent CPA firm is asked to audit Polar Inc.'s U.S. GAAP financial state
   > The firm is independent of Polar, so independence does not stand in the way of acceptance.
 
 Meeting the preconditions is necessary but not sufficient. The firm also considers management's integrity, its own competence and resources, and its ability to meet independence and other ethical requirements. Polar's integrity, the preconditions, and independence raise no concerns, but a captive insurance subsidiary requires expertise in insurance reserves that the firm does not have and cannot obtain before fieldwork. A firm that cannot staff the engagement properly should not accept it.
+
+```drawing
+id: FIG-AUD-01598
+# Three tests passed, and the last one failed
+text: Questions in order. Are the preconditions present? If no: Decline. Is management honest? If no: Decline. Is the firm independent? If no: Decline. Can it staff the audit properly? (Nobody knows insurance reserves). If no: Decline. At the end: Accept.
+fork
+- Are the preconditions present? | No > Decline
+- Is management honest? | No > Decline
+- Is the firm independent? | No > Decline
+- Can it staff the audit properly? ;; Nobody knows insurance reserves | No > __Decline__
+- (end) Accept
+```
 
 </MultipleChoice>
 

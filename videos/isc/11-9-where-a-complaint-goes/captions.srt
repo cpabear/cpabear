@@ -495,100 +495,29 @@ Whatever's new this
 year is what's missing.
 
 112
-00:04:50,153 --> 00:04:51,293
-We're back at Polar.
-
-113
-00:04:51,293 --> 00:04:54,253
-All four choices are good
-things for an auditor to do.
-
-114
-00:04:54,253 --> 00:04:57,173
-The question asks about
-customers, and what they're told.
-
-115
-00:04:57,293 --> 00:04:59,373
-Stop the video here, and work it out.
-
-116
-00:05:08,205 --> 00:05:09,399
-Who's being told?
-
-117
-00:05:09,399 --> 00:05:13,119
-Customers, so it's
-external, and that's CC2.3.
-
-118
-00:05:13,119 --> 00:05:14,779
-And what do you want to know about them?
-
-119
-00:05:14,779 --> 00:05:16,699
-How they find out where to report.
-
-120
-00:05:16,899 --> 00:05:21,379
-The handbook tells people how to report,
-but only the 240 who work there.
-
-121
-00:05:21,539 --> 00:05:23,638
-Following tickets to the end is about what
-
-122
-00:05:23,638 --> 00:05:25,739
-happens after somebody's reported.
-
-123
-00:05:25,739 --> 00:05:28,539
-It's a good test, and it
-answers another question.
-
-124
-00:05:28,719 --> 00:05:32,319
-Watching the security team shows
-you how Polar handles an alert.
-
-125
-00:05:32,419 --> 00:05:34,339
-So where would a customer look?
-
-126
-00:05:34,539 --> 00:05:37,499
-In the contract, and on
-the support website.
-
-127
-00:05:37,499 --> 00:05:38,579
-That's what you read.
-
-128
-00:05:40,269 --> 00:05:43,225
+00:04:50,293 --> 00:04:53,250
 So for every complaint, ask
 who hears it, who fixes it,
 
-129
-00:05:43,225 --> 00:05:47,271
+113
+00:04:53,250 --> 00:04:57,296
 who writes it down, and which way
 it goes if the boss is the problem.
 
-130
-00:05:47,271 --> 00:05:48,191
+114
+00:04:57,296 --> 00:04:58,215
 That's the planning.
 
-131
-00:05:48,191 --> 00:05:51,431
+115
+00:04:58,215 --> 00:05:01,455
 In the next video, we'll start
 testing Polar's controls.
 
-132
-00:05:51,431 --> 00:05:52,877
+116
+00:05:01,455 --> 00:05:02,901
 Four things have gone wrong,
 
-133
-00:05:52,877 --> 00:05:55,671
+117
+00:05:02,901 --> 00:05:05,695
 and we'll sort the bad
 design from the bad days.

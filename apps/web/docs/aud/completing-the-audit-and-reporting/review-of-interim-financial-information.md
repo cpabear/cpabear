@@ -80,6 +80,21 @@ The auditor of Bear Co., a nonissuer, is engaged to review Bear's quarterly inte
 
 A review of interim financial information is substantially narrower than an audit. It consists mainly of analytical procedures and inquiries, generally without evidence from outside the entity, and provides limited assurance. The report therefore expresses a conclusion, that the auditor is not aware of any material modifications that should be made for the information to conform with the applicable framework, rather than an opinion that the information is fairly presented.
 
+```drawing
+id: FIG-AUD-01430
+# A review says what was not found, and an audit what is fair
+text: A table. Assurance, Review: Limited; Audit: Reasonable. The report gives, Review: A conclusion; Audit: An opinion. It says, Review: No changes known to be needed; Audit: Fairly presented.
+table | Review | Audit
+- Assurance | __Limited__ | Reasonable
+- The report gives | A conclusion | An opinion
+- It says | No changes known to be needed | Fairly presented
+[phone]
+table | Review | Audit
+- Assurance | __Limited__ | Reasonable
+- It gives | A conclusion | An opinion
+- It says | No changes known | Fairly presented
+```
+
 </MultipleChoice>
 
 ### Agreeing on the Terms of the Review {/* #agreeing-on-the-terms-of-the-review */}
@@ -223,6 +238,18 @@ An interim review of Bear Co., a nonissuer, shows warranty expense at 2% of sale
 
 In a review, the auditor investigates unexpected analytical results mainly through inquiry. It is not required to corroborate management's responses with other evidence, but it considers whether they are reasonable and consistent with the results of other review procedures and its knowledge of the entity. The controller's explanation agrees with the claims data the auditor has reviewed, so the auditor can accept it. Had the explanation conflicted with what the auditor knew, the auditor would have made additional inquiries or performed other procedures.
 
+```drawing
+id: FIG-AUD-01431
+# The expense fell by half, and so did the claims
+text: Bars to compare. Warranty expense, down from 4% of sales: 2% (this quarter) and 2% (no longer needed). Warranty claims, down after the redesign: Half (still coming in) and Half (gone).
+stack max=4 Warranty expense, down from 4% of sales
+- green 2 2% ;; This quarter
+- (hatch) 2 2% ;; No longer needed
+stack max=100 Warranty claims, down after the redesign
+- green 50 Half ;; Still coming in
+- (hatch) 50 Half ;; Gone
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01097">
@@ -239,6 +266,17 @@ In an interim review of Polar Inc., a nonissuer, the auditor reads minutes showi
   > When the auditor becomes aware of information suggesting the interim information may not conform with the framework, it makes additional inquiries or performs other procedures until it has a basis for reporting.
 
 A settlement offer recorded in the minutes, a material amount, and no liability or explanation together suggest that the interim information may not conform with the applicable framework. When that happens, the auditor makes additional inquiries or performs other procedures it considers appropriate, such as reading correspondence with Polar's lawyers or discussing the case with them, to provide a basis for reporting whether it is aware of any material modifications. If it concludes that a liability or disclosure is required and Polar will not make it, the auditor modifies the review report.
+
+```drawing
+id: FIG-AUD-01432
+# The CFO's short answer does not end the matter
+text: Questions in order. Does anything point to a misstatement? (A material offer, and no liability). If no: Nothing more to do. Do further inquiries clear it up? If yes: No modification. Will Polar correct it? If yes: No modification. At the end: Modify the review report.
+fork
+- Does anything point to a misstatement? ;; A material offer, and no liability | No > Nothing more to do
+- Do __further inquiries__ clear it up? | Yes > No modification
+- Will Polar correct it? | Yes > No modification
+- (end) Modify the review report
+```
 
 </MultipleChoice>
 
@@ -264,6 +302,18 @@ The auditor in an interim review of Grizzly Industries, a nonissuer, tells the c
   > The auditor considers resigning as the annual auditor only after those charged with governance have also failed to respond appropriately.
 
 Under AICPA auditing standards, when the auditor believes a material modification should be made to the interim information, it tells the appropriate level of management. If management does not respond appropriately within a reasonable time, the auditor informs those charged with governance. Only if they also fail to respond appropriately does the auditor consider whether to modify the review report, withdraw from the review engagement, and resign as auditor of the annual statements.
+
+```drawing
+id: FIG-AUD-01433
+# The matter goes up one level before the auditor acts
+text: A timeline. Management is told: Write-down needed. Now: Tell those charged with governance. If they fail too: Modify, withdraw, or resign. A period: Three weeks, no response. A period: Time to respond.
+timeline 0..6 pad=60
+- 0 w=380 Management is told ;; Write-down needed
+- 3 w=420 __Now__ ;; Tell those charged with governance
+- 6 w=380 If they fail too ;; Modify, withdraw, or resign
+- span gray 0..3 Three weeks, no response
+- span gray 3..6 Time to respond
+```
 
 </MultipleChoice>
 
@@ -298,6 +348,18 @@ The auditor completes its review of Panda Industries' June 30, Year 2, interim i
   > This is the date Panda sent the information to its lender, which has no bearing on the date of the report.
 
 A review report under AICPA auditing standards includes a title with the word independent, an addressee, an identification of the information reviewed, a statement of management's responsibility, a description of the review, the conclusion, the firm's signature, and the date. The report is dated as of the date the review procedures, including obtaining management's written representations, were completed: August 6, Year 2. The quarter-end, the delivery date, and the date Panda sends the report to its lender do not set it.
+
+```drawing
+id: FIG-AUD-01434
+# The date follows the work, not the quarter or the mail
+text: A timeline. June 30: Quarter ends. August 6: Review complete. August 9: Delivered. August 15: To lender. A period: Procedures, then the representations.
+timeline 0..46 pad=60
+- 0 w=300 June 30 ;; Quarter ends
+- 37 w=300 __August 6__ ;; Review complete
+- 40 ^ w=300 August 9 ;; Delivered
+- 46 w=200 August 15 ;; To lender
+- span green 0..37 Procedures, then the representations
+```
 
 </MultipleChoice>
 
@@ -507,6 +569,19 @@ Grizzly Industries, an issuer, files its quarterly report on Form 10-Q. Its audi
 
 The SEC requires an issuer's interim statements in each Form 10-Q to be reviewed by its independent accountant before filing, but the review report itself is filed only when the company states in the filing that the statements were reviewed. The interim statements are condensed and labeled unaudited either way. Because a review report filed with the SEC tells readers that an accountant has looked at the statements, the rule makes sure readers who are told of the review can see what the accountant actually concluded.
 
+```drawing
+id: FIG-AUD-01435
+# The review is always required, and the report only sometimes
+text: A table. Does not mention the review, Review before filing: Yes; Review report filed: No. Says the auditor reviewed it, Review before filing: Yes; Review report filed: Yes.
+table If the 10-Q | Review before filing | Review report filed
+- Does not mention the review | Yes | No
+- Says the auditor reviewed it | Yes | __Yes__
+[phone]
+table If the 10-Q is | Review | Report
+- Silent about it | Yes | No
+- Says it was reviewed | Yes | __Yes__
+```
+
 </MultipleChoice>
 
 ### Other Information in the Form 10-Q {/* #other-information-in-the-form-10-q */}
@@ -533,6 +608,21 @@ Under PCAOB standards, an auditor reviews the interim financial statements of Gr
   > An exception in the conclusion is for a departure from the framework in the interim financial information. The interim statements here are right; the error is in the MD&A.
 
 Under PCAOB interim review standards, the auditor reads the other information in documents containing the reviewed interim financial information, such as the MD&A in a Form 10-Q, and considers whether it, or its presentation, is materially inconsistent with the interim information. Growth of 18% in the MD&A against 7% in the reviewed statements is a material inconsistency, and the interim statements are the correct figures, so the auditor asks management to correct the MD&A. The auditor does not corroborate or review the other information and gives no assurance on it. If management refused to correct it, the auditor would decide on further action using the considerations in PCAOB other-information standards.
+
+```drawing
+id: FIG-AUD-01436
+# The same growth, told two ways in one filing
+text: A table. Revenue growth, Interim statements: 7%; MD&A: 18%. The auditor, Interim statements: Reviews them; MD&A: Reads it. Assurance, Interim statements: Limited; MD&A: None.
+table | Interim statements | MD&A
+- Revenue growth | 7% | __=yellow 18%__
+- The auditor | Reviews them | Reads it
+- Assurance | Limited | None
+[phone]
+table | Statements | MD&A
+- Revenue growth | 7% | __=yellow 18%__
+- The auditor | Reviews them | Reads it
+- Assurance | Limited | None
+```
 
 </MultipleChoice>
 
@@ -570,6 +660,18 @@ Another CPA firm audited Polar Inc., a nonissuer, for Year 1. Engaged to audit Y
 
 The interim review standard in the Statements on Auditing Standards (SASs) applies when the entity's latest annual financial statements have been audited, by the auditor or a predecessor; the auditor has been engaged to audit the current year's statements (or audited the latest ones); and the interim information uses the same framework as the annual statements. All three conditions are met here, even though Honeycomb & Hollow did not audit Year 1. The review consists mainly of analytical procedures and inquiries and provides limited assurance, so the report expresses a conclusion rather than an opinion.
 
+```drawing
+id: FIG-AUD-01437
+# Another firm's audit of last year counts too
+text: A timeline of two years. Another firm audited Year 1. Honeycomb & Hollow is engaged for the Year 2 audit, and reviews the quarter that ends on March 31, Year 2, under the SASs.
+timeline 0..8 pad=0
+- year gray 0..4 Year 1
+- year gray 4..8 Year 2
+- 5 w=420 March 31 ;; Interim review, under the SASs
+- span gray 0..4 Audited by the other firm
+- span green 4..8 Honeycomb & Hollow engaged to audit
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01107">
@@ -587,6 +689,22 @@ In an interim review of Bear Co., a nonissuer, the auditor learns that the contr
 
 A review is not designed to identify significant deficiencies or material weaknesses, but the auditor communicates any that come to its attention to management and those charged with governance. The review report is not affected, because a deficiency in internal control is not a departure from the framework, and the review found no material modifications. The deficiency also matters for the annual audit: the auditor considers it in assessing the risk of material misstatement in cash disbursements and payables and plans its year-end procedures accordingly. A review does not include tests of controls.
 
+```drawing
+id: FIG-AUD-01438
+# Where the deficiency goes, and where it does not
+text: One person enters and approves payments: Management, and those charged with governance: Told now; The annual audit: More work on payments; The review report: No change.
+tree
+- One person enters and approves payments
+  - __Management, and those // charged with governance__ ;; Told now
+  - __The annual audit__ ;; More work on payments
+  - The review report ;; No change
+[phone]
+table The deficiency goes to | What happens
+- Management, and those charged with governance | __Told now__
+- The annual audit | __More work on payments__
+- The review report | No change
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01108">
@@ -603,6 +721,16 @@ In reviewing the interim financial information of Panda Industries, a nonissuer,
   > An emphasis-of-matter paragraph points to a matter that is properly accounted for and disclosed. The impairment is not recorded, and the review is incomplete in any case.
 
 Two problems arise here. The unrecorded impairment is a departure from the framework, which alone would lead to a modified report with an exception in the conclusion. But the CFO's refusal to sign the written representations means the review cannot be completed, and an incomplete review is not a basis for any review report. The auditor therefore issues no report, communicates the reasons to management and those charged with governance (along with the unrecorded impairment), and considers what both matters mean for the annual audit.
+
+```drawing
+id: FIG-AUD-01439
+# The missing signature outranks the missing write-down
+text: A table. Impairment not recorded, alone: A modified report. Representations not signed, alone: No report. Both: No report.
+table Problem | What it leads to
+- Impairment not recorded, alone | A modified report
+- Representations not signed, alone | No report
+- (total) Both | __No report__
+```
 
 </MultipleChoice>
 

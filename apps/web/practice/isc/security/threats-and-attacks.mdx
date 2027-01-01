@@ -48,6 +48,19 @@ A criminal group pays a Grizzly Inc. supervisor, who can both add vendors and ap
 
 The internal or external label follows the person behind the activity. A recruited insider acts through access the organization gave her, so she is an internal threat, while the group that paid her is an external one. Controls aimed at stolen credentials, such as multi-factor authentication and alerts on unfamiliar sign-ins, do not help here, because the supervisor really is who she says she is. The controls that answer people who hold access legitimately are background checks, least privilege, and segregation of duties. Had adding vendors and approving payments been assigned to different people, the scheme would have needed a second insider.
 
+```drawing
+id: FIG-ISC-00754
+# With two people, the gang has to bribe twice
+text: A table. Add the gang's vendor, At Grizzly: The supervisor; With duties split: The supervisor. Approve its payments, At Grizzly: The supervisor; With duties split: Someone else.
+table Step of the scheme | At Grizzly | With duties split
+- Add the gang's vendor | The supervisor | The supervisor
+- Approve its payments | __The supervisor__ | __Someone else__
+[phone]
+table Step | Now | Split
+- Add the vendor | Supervisor | Supervisor
+- Approve payments | __Supervisor__ | __Someone else__
+```
+
 </MultipleChoice>
 
 ## Physical Attacks {/* #physical-attacks */}
@@ -132,6 +145,16 @@ A woman at Bear Co.'s front desk says that she is a new accountant at Bear's aud
 
 Pretexting is social engineering built on a story. The attacker invents a believable scenario to win trust and extract information, and a visit from the company's own audit firm is a scenario a receptionist has every reason to accept. None of the facts she gave away looked secret, but together they tell an attacker whom to impersonate and when a fake payment request would look routine. Technical controls cannot stop an attack aimed at people, so the key control is security awareness training, with procedures such as confirming a visitor's identity by calling the firm at a known number before discussing company business.
 
+```drawing
+id: FIG-ISC-00755
+# Three harmless facts make one convincing fake
+text: A table. Who works in accounts payable: Whom to ask for money. Which bank Bear uses: Whom to pretend to be. When payments go out: When to ask.
+table What she told the visitor | What it is good for
+- Who works in accounts payable | Whom to ask for money
+- Which bank Bear uses | Whom to pretend to be
+- When payments go out | __When to ask__
+```
+
 </MultipleChoice>
 
 ## Pharming and Watering Hole Attacks {/* #pharming-and-watering-hole-attacks */}
@@ -152,6 +175,17 @@ An altered hosts file on a Polar Inc. analyst's laptop sends the address of Pola
   > The fake page looks exactly like the real one, so its appearance tells her nothing.
 
 Pharming sends a victim who types the correct address to a fake site by corrupting the lookup that turns the address into a server: the records on a DNS server, a DNS server's cache, or, as here, the hosts file on the victim's own computer, which the computer checks before it asks DNS. Because the victim does nothing wrong, training people to spot suspicious links does not help. What the attacker cannot fake is the bank's security certificate, so the browser warns that the certificate is not valid, and users should be taught to stop at that warning. Tight control over who can change hosts files would have kept the attack from starting.
+
+```drawing
+id: FIG-ISC-00756
+# The warning was the last chance to stop
+text: A timeline. The correct address: Typed by the analyst. The altered hosts file: Sends her to the attacker. Certificate warning: She clicks past it. The fake page: Gets her password.
+timeline 0..3
+- 0 w=380 The correct address ;; Typed by the analyst
+- 1 w=380 The altered hosts file ;; Sends her to the attacker
+- 2 w=380 __Certificate warning__ ;; She clicks past it
+- 3 w=380 The fake page ;; Gets her password
+```
 
 </MultipleChoice>
 
@@ -174,6 +208,19 @@ A Grizzly Inc. sales manager on a hotel's network signs in to a web-based system
 
 After a user signs in, a web application recognizes later requests by a session token, so whoever holds the token is treated as that user. Session hijacking steals or predicts the token to impersonate a logged-in user, which skips the sign-in entirely: strong passwords and multi-factor authentication protect the sign-in, not the session that follows it. Here the system sent the token unencrypted over the hotel's network, so an attacker on the same network could capture it. Encrypting all traffic between the browser and the system would have kept the token from being read in transit.
 
+```drawing
+id: FIG-ISC-00757
+# The sign-in was safe, and the session after it was not
+text: A timeline. She signs in: Password and code. The token is sent: Not encrypted. The attacker copies it. He acts as her: No sign-in needed. A period: Protected by two factors. A period: Protected by nothing.
+timeline 0..3
+- 0 w=380 She signs in ;; Password and code
+- 1 w=380 The token is sent ;; Not encrypted
+- 2 w=380 The attacker copies it
+- 3 w=380 He acts as her ;; No sign-in needed
+- span gray 0..1 Protected by two factors
+- span green 1..3 __Protected by nothing__
+```
+
 </MultipleChoice>
 
 ## Password Attacks {/* #password-attacks */}
@@ -194,6 +241,25 @@ Kodiak Corp. has a 10-character password minimum and locks an account after five
   > This ignores the lockout for Attacker 1. The controller's account locks after five failures within 30 minutes, long before the list of 400 is used up.
 
 Lockout counts failures on one account. Attacker 1 runs a dictionary attack against a single account, so the fifth failure within 30 minutes locks the account and ends the attack after 5 guesses, however long the list. Attacker 2 is password spraying: each round puts one failure on each account, and with an hour between rounds no account reaches five failures within 30 minutes. Attacker 2 makes 8 × 3,000 = 24,000 guesses without locking a single account. The 10-character minimum does not affect the count. That is why the defenses against spraying work across accounts: multi-factor authentication, screening passwords against lists of common and breached passwords, and monitoring for failed sign-ins spread across many accounts from one source.
+
+```drawing
+id: FIG-ISC-00758
+# One account locks at 5, and 3,000 accounts never do
+text: A table. Accounts, Attacker 1: 1; Attacker 2: 3,000. Passwords on the list, Attacker 1: 400; Attacker 2: 8. Failures on an account in 30 minutes, Attacker 1: 5; Attacker 2: 1. Locked out?, Attacker 1: After the fifth; Attacker 2: Never. Guesses, Attacker 1: 5; Attacker 2: 24,000.
+table | Attacker 1 | Attacker 2
+- Accounts | 1 | 3,000
+- Passwords on the list | 400 | 8
+- Failures on an account in 30 minutes | 5 | 1
+- Locked out? | After the fifth | Never
+- (total) Guesses | __5__ | __24,000__
+[phone]
+table Attacker | 1 | 2
+- Accounts | 1 | 3,000
+- Passwords | 400 | 8
+- Failures in 30 minutes | 5 | 1
+- Locked? | Yes | Never
+- (total) Guesses | __5__ | __24,000__
+```
 
 </MultipleChoice>
 
@@ -216,6 +282,29 @@ An attacker enters a name several thousand characters long in a 40-character fie
 
 A buffer overflow sends more data to a memory buffer than it can hold, overwriting adjacent memory, sometimes with code the attacker supplies, which can crash the program or run the attacker's code. Like SQL injection and cross-site scripting, it exploits software that trusts its input, so input validation and secure coding practices prevent it: a program that checks the length of each input and rejects anything over 40 characters never writes past the end of its buffer. The defenses in the other choices fit other techniques: one-time tokens defeat replay attacks, parameterized queries defeat SQL injection, and locking defeats race conditions.
 
+```drawing
+id: FIG-ISC-00759
+# What does not fit spills into the memory next door
+text: Two rows of memory: the space for the name, and the memory next to it. A name of up to 40 characters stays in its own space. A name several thousand characters long fills that space and runs over into the next memory, where the server runs it as instructions.
+svg h=450
+<text class="ax" x="0" y="34">Space for the name</text><text class="ax" x="740" y="34">The memory next to it</text>
+<rect x="0" y="56" width="700" height="112" fill="var(--track)" /><rect x="740" y="56" width="700" height="112" fill="var(--track)" />
+<bar x="20" y="76" width="420" class="gray" />
+<text x="0" y="216">Up to 40 characters</text><text x="740" y="216">Untouched</text>
+<rect x="0" y="276" width="700" height="112" fill="var(--track)" /><rect x="740" y="276" width="700" height="112" fill="var(--track)" />
+<bar x="20" y="296" width="660" class="gray" /><bar x="760" y="296" width="660" class="green" />
+<text x="0" y="436">Several thousand characters</text><text x="740" y="436" fill="var(--green-text)">The attacker's instructions</text>
+[phone]
+svg h=450 w=760
+<text class="ax" x="0" y="34">Space for the name</text><text class="ax" x="390" y="34">Memory next to it</text>
+<rect x="0" y="56" width="370" height="112" fill="var(--track)" /><rect x="390" y="56" width="370" height="112" fill="var(--track)" />
+<bar x="16" y="76" width="220" class="gray" />
+<text x="0" y="216">Up to 40</text><text x="390" y="216">Untouched</text>
+<rect x="0" y="276" width="370" height="112" fill="var(--track)" /><rect x="390" y="276" width="370" height="112" fill="var(--track)" />
+<bar x="16" y="296" width="338" class="gray" /><bar x="406" y="296" width="338" class="green" />
+<text x="0" y="436">Thousands</text><text x="390" y="436" fill="var(--green-text)">New instructions</text>
+```
+
 </MultipleChoice>
 
 ## Race Conditions in Practice {/* #race-conditions-in-practice */}
@@ -236,6 +325,17 @@ Grizzly Inc.'s reporting program, which runs with administrator rights, checks t
   > A replay attack resends captured authentication data or messages. The user resent nothing; he changed the file between two steps.
 
 A race condition exploits the gap between when a system checks a condition and when it acts on it, a time-of-check to time-of-use flaw. The flaw can give away money, as when several orders spend the same gift card balance at once, or access, as here: the program checked the user's rights to one file and then wrote to whatever stood in that file's place a moment later. The impact is privilege escalation. The weakness is in the program's logic, not its input, and the fix is to make the check and the action one indivisible step so that nothing can change between them.
+
+```drawing
+id: FIG-ISC-00760
+# The file was swapped between the check and the write
+text: A timeline. The program checks the file: The user may write to it. The user swaps the file: For a shortcut to the permissions file. The program writes: He becomes an administrator. A period: No second check.
+timeline 0..2
+- 0 w=440 The program checks the file ;; The user may write to it
+- 1 w=440 __The user swaps the file__ ;; For a shortcut to the permissions file
+- 2 w=440 The program writes ;; He becomes an administrator
+- span gray 0..2 No second check
+```
 
 </MultipleChoice>
 
@@ -258,6 +358,16 @@ With a help desk technician's phished password, an attacker signs in to Polar In
 
 The blueprint's stages are reconnaissance, gaining access, escalation of privileges, maintaining access, network exploitation, and covering tracks. Signing in with the technician's phished password was gaining access. Using that account's limited reset rights to take over an administrator's account moved the attacker from ordinary access to administrator-level access, which is escalation of privileges. The earlier the defender breaks the chain, the less damage the attack does, so an alert at this stage, before the attacker moves on to Polar's data, can stop the attack before any data leaves.
 
+```drawing
+id: FIG-ISC-00761
+# One small right was enough to reach the top
+text: The technician's account: Can only reset passwords. One reset: For an administrator's account. The administrator's account: Escalation of privileges.
+cards h=190
+- ![keys] The technician's account ;; Can only reset passwords
+- ![typing] One reset ;; For an administrator's account
+- ![crown] The administrator's account ;; __Escalation of privileges__
+```
+
 </MultipleChoice>
 
 ## Covering Tracks and Protecting Logs {/* #covering-tracks-and-protecting-logs */}
@@ -278,6 +388,17 @@ Bear Co.'s investigators cannot tell whether an attacker's VPN sign-in came befo
   > Longer retention keeps older entries available. Every entry the investigators needed was available; they could not be put in order.
 
 Logs are useful evidence only if investigators can trust them and read them together. Bear did the first part well: sending entries as they are written to a SIEM run by people other than the server administrators keeps them out of an attacker's reach. Write-once storage or hashes show whether anything was altered, and alerts when a log is cleared or a system stops sending flag an attacker covering tracks. Building one timeline from several systems' logs also needs their clocks to agree. With clocks up to nine minutes apart, events a few minutes apart cannot be put in order.
+
+```drawing
+id: FIG-ISC-00762
+# Nine minutes of doubt hides which came first
+text: A timeline. Earlier. Later. A period: VPN sign-in: somewhere here. A period: Files copied: somewhere here.
+timeline 0..20
+- 0 Earlier
+- 20 Later
+- span gray 3..12 VPN sign-in: somewhere here
+- span row=2 green 7..16 Files copied: somewhere here
+```
 
 </MultipleChoice>
 
@@ -362,6 +483,16 @@ Grizzly Inc.'s auditors often work from hotels, where an attacker could set up a
   > Wireless intrusion detection spots rogue access points near Grizzly's own premises. It cannot see an access point at a hotel.
 
 An evil twin broadcasts the same network name as a legitimate access point, and when the password is shared, as a hotel's is, the attacker uses the same password. Once a laptop joins, its traffic passes through the attacker's equipment. Grizzly cannot control the hotel's network, so the protection has to travel with the laptop: an always-on VPN, which mobile device management can require on company devices, encrypts traffic from the laptop to Grizzly whatever network carries it. Settings that stop laptops from joining open networks automatically also help. Certificate-based authentication and wireless intrusion detection protect only the company's own Wi-Fi, and disk encryption protects a lost laptop, not traffic over the air.
+
+```drawing
+id: FIG-ISC-00763
+# The VPN carries the traffic past any access point
+text: The auditor's laptop: Encrypts everything it sends. A hotel's access point, real or fake: Sees nothing it can read. Grizzly's network: Decrypts it.
+cards h=190
+- ![laptop] The auditor's laptop ;; Encrypts everything it sends
+- ![router] A hotel's access point, real or fake ;; __Sees nothing it can read__
+- ![servers] Grizzly's network ;; Decrypts it
+```
 
 </MultipleChoice>
 

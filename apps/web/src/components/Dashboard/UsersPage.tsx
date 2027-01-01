@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import clsx from "clsx";
 import { RefreshCw, Search } from "lucide-react";
 import { request } from "./api";
-import { HistoryLink, Methods, Role, Status, useUserActions, Who } from "./adminActions";
+import { Methods, ReaderLink, Role, Status, useUserActions, Who } from "./adminActions";
 import Shell, { useDashboard } from "./Shell";
 import {
   ADMIN_PAGE_SIZE,
@@ -254,13 +254,24 @@ function Users(): React.JSX.Element {
                     <td className={clsx(styles.nowrap, styles.quiet)}>
                       {timeAgo(user.lastActiveAt)}
                       <div className={styles.historyLink}>
-                        <HistoryLink user={user}>
+                        <ReaderLink page="history" user={user}>
                           {user.history > 0 ? plural(user.history, "entry", "entries") : "No history"}
-                        </HistoryLink>
+                        </ReaderLink>
+                      </div>
+                      <div className={styles.historyLink}>
+                        <ReaderLink page="answers" user={user}>
+                          Practice answers
+                        </ReaderLink>
                       </div>
                     </td>
                     <td className={clsx(styles.alignRight, styles.numeric)}>
-                      {user.questions.toLocaleString()}
+                      {user.questions > 0 ? (
+                        <ReaderLink page="questions" user={user}>
+                          {user.questions.toLocaleString()}
+                        </ReaderLink>
+                      ) : (
+                        0
+                      )}
                     </td>
                     <td className={styles.alignRight}>{actions(user)}</td>
                   </tr>
@@ -283,10 +294,19 @@ function Users(): React.JSX.Element {
                       ? `Active ${timeAgo(user.lastActiveAt).toLowerCase()}`
                       : "Not active yet"}
                   </span>
-                  <span>{plural(user.questions, "question")}</span>
-                  <HistoryLink user={user}>
+                  {user.questions > 0 ? (
+                    <ReaderLink page="questions" user={user}>
+                      {plural(user.questions, "question")}
+                    </ReaderLink>
+                  ) : (
+                    <span>No questions</span>
+                  )}
+                  <ReaderLink page="history" user={user}>
                     {plural(user.history, "history entry", "history entries")}
-                  </HistoryLink>
+                  </ReaderLink>
+                  <ReaderLink page="answers" user={user}>
+                    Practice answers
+                  </ReaderLink>
                 </span>
                 <span className={styles.actions}>
                   {actions(user)}

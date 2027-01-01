@@ -104,6 +104,18 @@ Morgan contributes a building to Polar Partners, a general partnership, for a 25
 
 Morgan's basis starts at the building's \$20,000 adjusted basis. He is relieved of the \$60,000 mortgage and takes on a 25% share of it, \$15,000, so the net decrease in his liabilities, \$45,000, is a deemed cash distribution. A cash distribution reduces basis but not below zero, and the \$45,000 - \$20,000 = \$25,000 excess is recognized as gain. Morgan's basis in his interest is \$0, and the partnership's inside basis in the building is \$20,000.
 
+```drawing
+id: FIG-REG-00999
+# More debt leaves than Morgan's basis can cover
+text: Bars to compare. The mortgage that Polar takes over: $60,000: $15,000 (still his share) and $45,000 (off his hands, like cash to him). That $45,000, against his basis: $20,000 (uses up his basis) and $25,000 (gain).
+stack max=60000 The mortgage that Polar takes over: $60,000
+- gray 15000 $15,000 ;; Still his share
+- dark 45000 $45,000 ;; Off his hands, like cash to him
+stack max=60000 That $45,000, against his basis
+- gray 20000 $20,000 ;; Uses up his basis
+- green 25000 $25,000 ;; Gain
+```
+
 </MultipleChoice>
 
 ### Inside basis {/* #inside-basis */}
@@ -152,6 +164,17 @@ Sarah contributes land to Grizzly Partners, a general partnership, for a 25% int
   > This gives the partnership a fair market value basis. Because the contribution is tax free, Grizzly takes the land at Sarah's \$30,000 adjusted basis, which preserves the \$20,000 of built-in gain for later.
 
 Because the contribution is tax free, Grizzly's inside basis in the land is Sarah's carryover basis, \$30,000, and her holding period carries over with it. Sarah's outside basis starts with the same \$30,000. The partnership's assumption of the \$20,000 mortgage is treated as a distribution of cash to her, and her 25% share of the partnership's liability, \$5,000, as a contribution of cash: \$30,000 - \$20,000 + \$5,000 = \$15,000. The net deemed distribution of \$15,000 does not exceed her \$30,000 basis, so she recognizes no gain. The mortgage changes her outside basis but not the partnership's basis in the land.
+
+```drawing
+id: FIG-REG-01000
+# The mortgage moves Sarah's basis, not Grizzly's
+text: Bars to compare. Grizzly's basis in the land: $30,000 (carried over from Sarah). Sarah's basis in her interest: $15,000 (what is left) and $15,000 (net debt that leaves her: $20,000 - $5,000).
+stack max=30000 Grizzly's basis in the land
+- gray 30000 $30,000 ;; Carried over from Sarah
+stack max=30000 Sarah's basis in her interest
+- green 15000 $15,000 ;; What is left
+- (hatch) 15000 $15,000 ;; Net debt that leaves her: $20,000 - $5,000
+```
 
 </MultipleChoice>
 
@@ -289,6 +312,25 @@ What amount should Polar Partners report as ordinary business income on its 2026
 
 Ordinary business income nets the items every partner treats the same way: \$500,000 - \$180,000 - \$50,000 - \$40,000 - \$30,000 = \$200,000. The guaranteed payment is deducted here and also reported to Sarah on her K-1. The §179 expense, the interest income, and the charitable contributions go to Schedule K as separately stated items, and the \$60,000 of distributions reduces the partners' bases but is not a deduction.
 
+```drawing
+id: FIG-REG-01001
+# Nine amounts go to three places
+text: Netted on page 1: Revenue, $500,000; Wages, $180,000; Guaranteed payment, $50,000; Rent, $40,000; Depreciation, $30,000. Alone on Schedule K: Section 179, $20,000; Interest, $3,000; Charity, $6,000. Not a deduction: Distributions, $60,000.
+buckets
+- Netted on page 1
+  - Revenue, $500,000
+  - Wages, $180,000
+  - Guaranteed payment, $50,000
+  - Rent, $40,000
+  - Depreciation, $30,000
+- Alone on Schedule K
+  - Section 179, $20,000
+  - Interest, $3,000
+  - Charity, $6,000
+- Not a deduction
+  - Distributions, $60,000
+```
+
 </MultipleChoice>
 
 ### Nondeductible expenses {/* #nondeductible-expenses */}
@@ -334,6 +376,19 @@ What amount should Bruin Partners report as ordinary business income on its 2026
   > Revenue of \$300,000 less wages, rent, and half of the meals (\$155,000). The tickets, the fine, the premiums, and the other half of the meals are nondeductible.
 
 Ordinary business income is \$300,000 - \$120,000 - \$30,000 - \$5,000 = \$145,000, where \$5,000 is the deductible half of the \$10,000 of meals. The other \$5,000 of meals, the \$6,000 of tickets, the \$2,000 fine, and the \$4,000 of premiums on insurance that benefits Bruin are nondeductible expenses. Bruin reports their \$17,000 total on Schedule K and the K-1s, where it reduces each partner's basis but is never deducted.
+
+```drawing
+id: FIG-REG-01002
+# Only half of the meals gets through
+text: A bar. The last four costs on the list: $22,000: $5,000 (half of meals), $5,000 (other half), $6,000 (hockey tickets), $2,000 (fine) and $4,000 (insurance). The other $17,000 reduces the partners' bases but is never deducted.
+stack max=22000 The last four costs on the list: $22,000
+- green 5000 $5,000 ;; Half of meals
+- (hatch) 5000 $5,000 ;; Other half
+- (hatch) 6000 $6,000 ;; Hockey tickets
+- (hatch) 2000 $2,000 ;; Fine
+- (hatch) 4000 $4,000 ;; Insurance
+small The other $17,000 reduces the partners' bases but is never deducted.
+```
 
 </MultipleChoice>
 
@@ -432,6 +487,19 @@ Kodiak Partners, a general partnership, pays Jordan a \$70,000 guaranteed paymen
 
 A guaranteed payment is ordinary income to the partner whether or not the partnership has income, and it is deductible in computing ordinary business income. Kodiak's ordinary business income is \$50,000 - \$70,000 = (\$20,000), and Jordan's 40% share is an \$8,000 loss. Jordan reports \$70,000 of guaranteed payment income and an \$8,000 ordinary loss, a net \$62,000. The other partners share the remaining \$12,000 of loss.
 
+```drawing
+id: FIG-REG-01003
+# Jordan's own pay creates a loss to share
+text: Bars to compare. Jordan's guaranteed payment: $70,000: $50,000 (covered by Kodiak's income) and $20,000 (Kodiak's loss). Who takes the $20,000 loss: $8,000 (Jordan) and $12,000 (the others). Jordan reports $70,000 - $8,000 = $62,000.
+stack max=70000 Jordan's guaranteed payment: $70,000
+- gray 50000 $50,000 ;; Covered by Kodiak's income
+- dark 20000 $20,000 ;; Kodiak's loss
+stack max=70000 Who takes the $20,000 loss
+- green 8000 $8,000 ;; Jordan
+- gray 12000 $12,000 ;; The others
+small Jordan reports $70,000 - $8,000 = $62,000.
+```
+
 </MultipleChoice>
 
 ### Health insurance premiums paid for a partner {/* #health-insurance-premiums-paid-for-a-partner */}
@@ -458,6 +526,27 @@ For her services in 2026, and without regard to its income, Grizzly Partners pay
   > Her \$90,000 share of ordinary business income, the \$40,000 guaranteed payment, and the \$9,000 of premiums are gross income, and the premiums are deductible as self-employed health insurance.
 
 Grizzly deducts the premiums as a guaranteed payment, so Sarah's gross income from Grizzly is her \$90,000 share of ordinary business income (50% × \$180,000), her \$40,000 guaranteed payment, and the \$9,000 of premiums, or \$139,000. Because she is not eligible for any subsidized employer plan and her earned income from Grizzly exceeds the premiums, she deducts the \$9,000 as self-employed health insurance in computing AGI. That deduction does not reduce her self-employment income, which includes the premiums.
+
+```drawing
+id: FIG-REG-01004
+# The premiums go in, and then come out
+text: A running total: Half of the income, $90,000; guaranteed payment, plus $40,000; premiums: income, plus $9,000; premiums: deduction, minus $9,000; in AGI, $130,000. Gross income from Grizzly is $139,000, before the deduction.
+bridge h=360 min=60000 $
+- (start) Half of // the income | 90000
+- Guaranteed // payment | +40000
+- Premiums: // income | +9000
+- Premiums: // deduction | -9000
+- (total) In AGI | 130000
+small The columns start at $60,000. Gross income from Grizzly is $139,000, before the deduction.
+[phone]
+table | Amount
+- Half of the income | $90,000
+- Guaranteed payment | 40,000
+- Premiums: income | 9,000
+- Premiums: deduction | (9,000)
+- (total) In AGI | $130,000
+small Gross income from Grizzly is $139,000, before the deduction.
+```
 
 </MultipleChoice>
 
@@ -536,6 +625,17 @@ Sarah, who is single, is a general partner in Grizzly Partners, which is not a s
 
 Below the threshold, the QBI deduction is the lesser of 20% of qualified business income and 20% of taxable income minus net capital gain. Sarah's QBI is her \$90,000 share of ordinary business income; the guaranteed payment and the capital gain are excluded. Twenty percent of QBI is \$18,000, and the overall limit is 20% × (\$150,000 - \$10,000) = \$28,000, so her deduction is \$18,000, claimed on her own Form 1040.
 
+```drawing
+id: FIG-REG-01005
+# One of the three K-1 amounts is QBI
+text: A bar. Sarah's K-1: $140,000: $90,000 (QBI: her share of business income), $40,000 (payment for services) and $10,000 (gain). 20% of $90,000 is $18,000.
+stack max=140000 Sarah's K-1: $140,000
+- green 90000 $90,000 ;; QBI: her share of business income
+- (hatch) 40000 $40,000 ;; Payment for services
+- (hatch) 10000 $10,000 ;; Gain
+small 20% of $90,000 is $18,000.
+```
+
 </MultipleChoice>
 
 ---
@@ -596,6 +696,29 @@ What is Jamie's outside basis at December 31, 2026?
 
 Using BASE: beginning basis of \$40,000; add ordinary income of \$28,000, tax-exempt interest of \$2,000, and the \$6,000 increase in her share of liabilities (from \$10,000 to \$16,000); subtract the \$30,000 distribution and \$1,000 of nondeductible expenses. Ending basis is \$45,000. The distribution is tax free because it does not exceed her basis before it.
 
+```drawing
+id: FIG-REG-01006
+# New debt counts like cash that Jamie puts in
+text: A running total: January 1, $40,000; income, plus $28,000; tax-exempt interest, plus $2,000; more debt, plus $6,000; cash received, minus $30,000; costs not deducted, minus $1,000; dec. 31, $45,000.
+bridge h=380 $
+- (start) January 1 | 40000
+- Income | +28000
+- Tax-exempt // interest | +2000
+- More debt | +6000
+- Cash // received | -30000
+- Costs not // deducted | -1000
+- (total) Dec. 31 | 45000
+[phone]
+table | Amount
+- January 1 | $40,000
+- Income | 28,000
+- Tax-exempt interest | 2,000
+- More debt | 6,000
+- Cash received | (30,000)
+- Costs not deducted | (1,000)
+- (total) Dec. 31 | $45,000
+```
+
 </MultipleChoice>
 
 ### Guaranteed payments and outside basis {/* #guaranteed-payments-and-outside-basis */}
@@ -618,6 +741,27 @@ At January 1, 2026, Lee, the general partner of Sun Bear Partners, has an outsid
   > This adds the guaranteed payment as an income item. Sun Bear deducted it, so it is not part of the partnership income that flows through and increases basis.
 
 Using BASE: beginning basis of \$45,000, plus Lee's \$60,000 share of ordinary business income and his \$12,000 share of long-term capital gain, less the \$50,000 of distributions, is \$67,000. The \$30,000 guaranteed payment is ordinary income to Lee, but it is neither a distribution nor part of the income that passes through to the partners, so it does not change his basis. It affects basis only by reducing the ordinary business income that every partner shares.
+
+```drawing
+id: FIG-REG-01007
+# What is income to Lee does not always change his basis
+text: A table. Share of business income, In his income: $60,000; In his basis: $60,000. Long-term capital gain, In his income: 12,000; In his basis: 12,000. Guaranteed payment, In his income: 30,000; In his basis: 0. Cash distributions, In his income: 0; In his basis: (50,000). Total, In his income: $102,000; In his basis: $22,000. $45,000 + $22,000 = $67,000.
+table | In his income | In his basis
+- Share of business income | $60,000 | $60,000
+- Long-term capital gain | 12,000 | 12,000
+- Guaranteed payment | 30,000 | __0__
+- Cash distributions | __0__ | (50,000)
+- (total) Total | $102,000 | $22,000
+small $45,000 + $22,000 = $67,000
+[phone]
+table | Income | Basis
+- Business income | $60,000 | $60,000
+- Capital gain | 12,000 | 12,000
+- Payment for services | 30,000 | __0__
+- Cash | __0__ | (50,000)
+- (total) Total | $102,000 | $22,000
+small $45,000 + $22,000 = $67,000
+```
 
 </MultipleChoice>
 
@@ -671,6 +815,25 @@ At January 1, 2026, Jamie's outside basis in Grizzly Partners, a general partner
 
 Jamie's basis is increased by the \$8,000 increase in her share of liabilities and reduced by the \$5,000 distribution before the loss is applied: \$12,000 + \$8,000 - \$5,000 = \$15,000. She deducts \$15,000 of the \$30,000 loss, bringing her basis to zero, and the remaining \$15,000 is suspended until she has more basis. Because the distribution did not exceed her basis before it, it is tax free.
 
+```drawing
+id: FIG-REG-01008
+# New debt makes room for the loss, and cash takes some away
+text: A running total: January 1, $12,000; more debt, plus $8,000; cash received, minus $5,000; room for the loss, $15,000. Jamie's loss is $30,000, so the other $15,000 waits.
+bridge h=360 $
+- (start) January 1 | 12000
+- More debt | +8000
+- Cash // received | -5000
+- (total) Room for // the loss | 15000
+small Jamie's loss is $30,000, so the other $15,000 waits.
+[phone]
+table | Amount
+- January 1 | $12,000
+- More debt | 8,000
+- Cash received | (5,000)
+- (total) Room for the loss | $15,000
+small Jamie's loss is $30,000, so the other $15,000 waits.
+```
+
 </MultipleChoice>
 
 ---
@@ -695,6 +858,18 @@ Lee, the general partner of Sun Bear Partners, a limited partnership, has a 60% 
   > Lee has his \$60,000 share of ordinary business income plus his \$30,000 guaranteed payment, and Dana has only her \$10,000 guaranteed payment for services.
 
 A general partner's self-employment income is his distributive share of ordinary business income plus guaranteed payments for services: Lee's is 60% × \$100,000 + \$30,000 = \$90,000. A limited partner's distributive share is generally not self-employment income, but a guaranteed payment for services is, so Dana's is \$10,000. Neither partner's share of the capital gain is self-employment income.
+
+```drawing
+id: FIG-REG-01009
+# Profit counts as Lee's work, but not as Dana's
+text: Bars to compare. Lee, the general partner: $60,000 (60% of business income) and $30,000 (payment for managing). Dana, a limited partner: $40,000 (40% of business income) and $10,000 (payment for bookkeeping).
+stack max=90000 Lee, the general partner
+- green 60000 $60,000 ;; 60% of business income
+- green 30000 $30,000 ;; Payment for managing
+stack max=90000 Dana, a limited partner
+- (hatch) 40000 $40,000 ;; 40% of business income
+- green 10000 $10,000 ;; Payment for bookkeeping
+```
 
 </MultipleChoice>
 
@@ -740,6 +915,17 @@ Her share of ordinary business income includes \$3,000 of Section 1245 recapture
   > This counts the net rental real estate income. Rents from real estate are excluded from self-employment income unless the partnership is a dealer.
 
 A general partner's self-employment income is the share of ordinary business income plus guaranteed payments for services, with the statutory exclusions (rents, investment income, and property gains) removed. The \$3,000 of recapture is gain on the sale of equipment, which is not inventory, so it comes out of the \$48,000: \$48,000 - \$3,000 + \$50,000 = \$95,000. The rental real estate income, the interest, and the §1231 gain are excluded entirely. Schedule SE then multiplies the \$95,000 by 92.35%.
+
+```drawing
+id: FIG-REG-01010
+# Work counts, and property does not
+text: A bar. The five amounts on Sarah's K-1: $109,200: $45,000 (business income, less recapture), $50,000 (payment for services) and $14,200 (left out). Left out: $3,000 of recapture, $6,000 of rent, $1,200 of interest, and $4,000 of Section 1231 gain.
+stack max=109200 The five amounts on Sarah's K-1: $109,200
+- green 45000 $45,000 ;; Business income, less recapture
+- green 50000 $50,000 ;; Payment for services
+- (hatch) 14200 $14,200 ;; Left out
+small Left out: $3,000 of recapture, $6,000 of rent, $1,200 of interest, and $4,000 of Section 1231 gain.
+```
 
 </MultipleChoice>
 
@@ -808,6 +994,17 @@ Sarah's outside basis in Grizzly Partners is \$20,000 just before a current dist
 
 A current distribution reduces outside basis by cash first. Sarah's \$26,000 of cash exceeds her \$20,000 basis, so she recognizes \$6,000 of gain, treated as gain from the sale of her partnership interest, and her basis falls to zero. Distributed property takes the partnership's basis, \$18,000, but no more than the partner's remaining outside basis, which is now zero, so Sarah's basis in the land is zero. The land's fair market value plays no part.
 
+```drawing
+id: FIG-REG-01011
+# Cash uses up Sarah's basis before the land gets any
+text: Bars to compare. The cash: $26,000: $20,000 (all of her basis) and $6,000 (gain). The land, $18,000 to the partnership: $0 to Sarah (no basis is left for it).
+stack max=26000 The cash: $26,000
+- gray 20000 $20,000 ;; All of her basis
+- green 6000 $6,000 ;; Gain
+stack max=26000 The land, $18,000 to the partnership
+- (hatch) 18000 $0 to Sarah ;; No basis is left for it
+```
+
 </MultipleChoice>
 
 ### Liquidating distributions {/* #liquidating-distributions */}
@@ -828,6 +1025,16 @@ Kodiak Partners liquidates. In complete liquidation of his interest, Jordan rece
   > This leaves out the inventory. Jordan takes the inventory with a \$15,000 basis, which uses up that much of his outside basis.
 
 In a liquidating distribution, cash reduces outside basis first. Inventory and unrealized receivables then take the partnership's basis in them, never more, and any other property would absorb whatever outside basis remains. Because Jordan received only cash and inventory, \$50,000 - \$10,000 - \$15,000 = \$25,000 of basis has nowhere to go, and he recognizes it as a capital loss. Had he received a parcel of land as well, the land would have taken the remaining basis, and he would have recognized no loss.
+
+```drawing
+id: FIG-REG-01012
+# With only cash and inventory, some basis has nowhere to go
+text: A bar. Jordan's basis in his interest: $50,000: $10,000 (cash), $15,000 (inventory: no more than the partnership's basis) and $25,000 (capital loss).
+stack max=50000 Jordan's basis in his interest: $50,000
+- gray 10000 $10,000 ;; Cash
+- gray 15000 $15,000 ;; Inventory: no more than // the partnership's basis
+- green 25000 $25,000 ;; Capital loss
+```
 
 </MultipleChoice>
 
@@ -896,6 +1103,25 @@ Panda Partners, a general partnership, owes \$45,000 to a bank. Dana joins the p
 
 After the contribution, Panda's liabilities are the \$45,000 bank loan plus the \$30,000 mortgage it assumed, or \$75,000, and Dana's one-third share is \$25,000. Her basis is the land's \$40,000 adjusted basis, less the \$30,000 of her own debt the partnership assumed, plus her \$25,000 share of all partnership liabilities: \$35,000. The net decrease in her liabilities, \$5,000, is a deemed distribution that does not exceed her basis, so she recognizes no gain.
 
+```drawing
+id: FIG-REG-01013
+# Dana's third is a third of all of Panda's debt
+text: A running total: Basis of her land, $40,000; her mortgage leaves her, minus $30,000; a third of $75,000, plus $25,000; her basis, $35,000. The $75,000 is the $45,000 bank loan and her $30,000 mortgage.
+bridge h=360 $
+- (start) Basis of // her land | 40000
+- Her mortgage // leaves her | -30000
+- A third of // $75,000 | +25000
+- (total) Her basis | 35000
+small The $75,000 is the $45,000 bank loan and her $30,000 mortgage.
+[phone]
+table | Amount
+- Basis of her land | $40,000
+- Her mortgage leaves her | (30,000)
+- A third of $75,000 | 25,000
+- (total) Her basis | $35,000
+small The $75,000 is the $45,000 bank loan and her $30,000 mortgage.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00713">
@@ -913,6 +1139,18 @@ Cub Partners, a general partnership, has a fiscal tax year that ends on October 
 
 A guaranteed payment is included in the partner's tax year in which the partnership's tax year ends. Cub's tax year ending October 31, 2026, ends in Casey's 2026 tax year, so Casey reports every guaranteed payment for that year: November 2025 through April 2026 at \$4,000 (\$24,000) and May through October 2026 at \$5,000 (\$30,000), or \$54,000. The payments for November and December 2026 are reported on Casey's 2027 return.
 
+```drawing
+id: FIG-REG-01014
+# Casey reports the payments of Cub's year
+text: A timeline. November 2025: Cub's year begins. October 31, 2026: Cub's year ends. A period: $4,000 a month: $24,000. A period: $5,000 a month: $30,000. A period: 2027.
+timeline 0..14
+- 0 w=320 November 2025 ;; Cub's year begins
+- 12 w=420 October 31, 2026 ;; Cub's year ends
+- span green 0..6 $4,000 a month: $24,000
+- span green 6..12 $5,000 a month: $30,000
+- span gray 12..14 2027
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00714">
@@ -929,6 +1167,24 @@ Kodiak Partners, a calendar-year general partnership, began business on April 1,
   > This takes the full \$5,000 start-up deduction. Because start-up costs exceed \$50,000 by \$3,000, the deduction is reduced dollar for dollar to \$2,000.
 
 The \$4,000 of organizational costs is under the \$5,000 limit, so all of it is deducted. Start-up costs of \$53,000 exceed \$50,000 by \$3,000, which reduces their first-year deduction to \$2,000, and the remaining \$51,000 is amortized over 180 months starting in April: \$51,000 ÷ 180 × 9 = \$2,550. The total is \$4,000 + \$2,000 + \$2,550 = \$8,550. The \$12,000 of commissions are syndication costs, which are never deductible or amortizable.
+
+```drawing
+id: FIG-REG-01015
+# Three kinds of cost, and three rules
+text: A table. Cost, Organizational: $4,000; Start-up: $53,000; Commissions: $12,000. Deducted at once, Organizational: 4,000; Start-up: 2,000; Commissions: 0. April to December, Organizational: 0; Start-up: 2,550; Commissions: 0. 2026 deduction, Organizational: $4,000; Start-up: $4,550; Commissions: $0.
+table | Organizational | Start-up | Commissions
+- Cost | $4,000 | $53,000 | $12,000
+- Deducted at once | 4,000 | 2,000 | 0
+- April to December | 0 | 2,550 | 0
+- (total) 2026 deduction | $4,000 | $4,550 | $0
+[phone]
+table Kind | Cost | 2026
+- Organizational | $4,000 | $4,000
+- Start-up | 53,000 | 4,550
+- Commissions | 12,000 | 0
+- (total) Deduction | | $8,550
+small Start-up: $2,000 at once, and $2,550 for April to December.
+```
 
 </MultipleChoice>
 

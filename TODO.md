@@ -32,6 +32,14 @@ The code is in place (`worker/apple.ts`), but the Apple button shows only once p
 
 `apps/mobile` has the textbook, practice questions, and flashcards, and is in neither store. "What it does not do yet" and "Before the first release" in [its README](apps/mobile/README.md) list what is left, in an order that works: the license and the price first, since they decide the rest; then the store accounts, updates over the air, and the privacy policy. Saved progress and sign-in come after that, and need changes to the Worker too.
 
+## Show the drawings of explanations in the mobile app
+
+On the site, many questions' explanations end with a drawing (see Drawings in explanations in `AGENTS.md`). The app shows the explanation without it, because it draws everything with native views and a drawing is HTML and SVG.
+
+1. In `apps/web/scripts/write-app-content.ts`, put each drawing's HTML for a phone (`drawingOf` in `plugins/remark-drawings.ts` makes it) into the content, as a new kind of block in `packages/core/src/rich-text.ts`, with its title and its words for a screen reader. Once the app is in a store, a new kind of block needs a new number in `APP_CONTENT_DIR`.
+2. In `apps/mobile/src/components/rich`, show the block in a web view of its own, as tall as its content, with the drawings' stylesheet and Inter, in the phone's color mode and text size.
+3. Take out `withoutDrawings`, and the notes in `AGENTS.md` and `apps/mobile/README.md` that the app leaves the drawings out.
+
 ## Make the video series longer
 
 The series is about 76 hours of lessons, and the project's owner wants more: 27 to 30 hours for each of FAR and AUD, and 22 to 25 for REG, with the new time given to what the exam weighs most. The plan is written, and all 246 of the 246 expansion lessons are done: all 84 in AUD, all 62 in FAR, all 47 in REG, all 20 in BAR, all 13 in ISC, and all 20 in TCP. One more, ISC 4.5, teaches SQL from the beginning.

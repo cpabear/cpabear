@@ -11,7 +11,7 @@ A budget is a single set of numbers, and every one of them is an estimate. Befor
 
 The BAR blueprint tests all five techniques in one task at the **Analysis** skill level: "Prepare and interpret the results of planning techniques including cost benefit analysis, sensitivity analysis, what-if scenarios, breakeven analysis and predictive analytics." Preparing the numbers is half the task. The other half is saying what they mean: whether a project earns more than it costs, how much room for error a plan has, and how a change in cost structure shifts the risk.
 
-<Picture name="factory-machine" />
+<Picture name="automate-question" />
 
 The two pages run one decision through every technique, so that each builds on the last: Bear Co. is deciding whether to automate its plant. This page costs the project and works out how automation changes breakeven and operating leverage, and it ends with a summary, common traps, and practice questions. [Sensitivity, Scenarios, and Predictive Analytics](./sensitivity-scenarios-and-predictive-analytics.md) carries the same decision forward: it ranks the assumptions, builds base, best, and worst cases, tests the sales forecast with a regression model, and pulls the results of both pages into a recommendation with a review checklist and an integrated case. Single-product cost-volume-profit analysis is in [Managerial and Cost Accounting](../business-analysis-historical/managerial-and-cost-accounting.md#cost-volume-profit-cvp-analysis), budgets and forecasting methods are in [Budgeting, Forecasting, and Projection](./budgeting-forecasting-and-projection.md), and net present value is taught in [Investment Alternatives](./investment-alternatives.md#net-present-value-npv).
 
@@ -29,6 +29,8 @@ The two pages run one decision through every technique, so that each builds on t
 | Budgeted units | 6,000 | 4,000 |
 
 Fixed costs are \$360,000 a year, so the budgeted 10,000 coolers produce contribution margin of \$600,000 (6,000 × \$40 + 4,000 × \$90) and operating income of \$240,000. Bear Co. has no debt, and its combined income tax rate is 25%.
+
+<Picture name="cooler-assembly-line" />
 
 The proposal is an automated molding and assembly line. It costs \$600,000 installed and would last five years with no salvage value, so straight-line depreciation is \$120,000 a year. It would cut direct labor by \$30 per cooler on both models, and it needs a service contract and a technician that together cost \$90,000 a year. Bear Co. requires a 10% return on investments of this kind.
 
@@ -56,6 +58,25 @@ Sun Bear Co. sells one product for \$90, with a variable cost of \$55 a unit and
   > This charges the machine's whole \$500,000 cost to one year: \$400,000 + \$60,000 + \$500,000. Its cost is spread over its five-year life as straight-line depreciation of \$100,000 a year.
 
 Fixed costs become \$400,000 + \$60,000 + (\$500,000 ÷ 5) = \$560,000, and variable cost falls from \$55 to \$43, so the contribution margin rises from \$35 to \$47. The machine trades variable cost for fixed cost: breakeven rises from about 11,429 units (\$400,000 ÷ \$35) to about 11,915 (\$560,000 ÷ \$47).
+
+```drawing
+id: FIG-BAR-00696
+# The machine adds $160,000 a year before it makes a unit
+text: A running total: Fixed costs now, $400,000; maintenance, plus $60,000; depreciation, plus $100,000; with the machine, $560,000. In return, each unit's margin rises by $12, from $35 to $47.
+bridge h=360 $
+- (start) Fixed costs // now | 400000
+- Maintenance | +60000
+- Depreciation | +100000
+- (total) With the // machine | 560000
+small In return, each unit's margin rises by $12, from $35 to $47.
+[phone]
+table | Amount
+- Fixed costs now | $400,000
+- Maintenance | 60,000
+- Depreciation | 100,000
+- (total) With the machine | $560,000
+small In return, each unit's margin rises by $12, from $35 to $47.
+```
 
 </MultipleChoice>
 
@@ -85,7 +106,7 @@ Depreciation is not a cash cost, so it appears only through the \$30,000 of tax 
 
 ### Discount the Benefits {/* #discount-the-benefits */}
 
-<Picture name="calendar" />
+<Picture name="shrinking-future-savings" />
 
 Added up without regard to timing, five years of savings (\$937,500) exceed the \$600,000 cost by \$337,500. That overstates the case, because the \$600,000 is spent now and the savings arrive over five years. Discounting the savings at Bear Co.'s 10% required return puts them in today's dollars:
 
@@ -150,6 +171,17 @@ Grizzly Inc. is evaluating a \$400,000 project that would produce after-tax cash
 
 The benefit-cost ratio, also called the profitability index, is the present value of the benefits divided by the present value of the costs. The cash flows are worth \$125,000 × 3.790787 = \$473,848 today, so the ratio is \$473,848 ÷ \$400,000 = 1.18: each dollar invested returns about \$1.18 in present value. A ratio above 1 says the same thing as the positive NPV of \$73,848.
 
+```drawing
+id: FIG-BAR-00698
+# Each dollar spent brings back $1.18
+text: Bars to compare. What the project costs: $400,000. What it brings in, in today's dollars: $473,848: $400,000 and $73,848 (18% more).
+stack max=473848 What the project costs
+- gray 400000 $400,000
+stack max=473848 What it brings in, in today's dollars: $473,848
+- gray 400000 $400,000
+- green 73848 $73,848 ;; 18% more
+```
+
 </MultipleChoice>
 
 #### Inflation: Keep the Cash Flows and the Rate Consistent {/* #inflation-keep-the-cash-flows-and-the-rate-consistent */}
@@ -175,6 +207,17 @@ Kodiak Partners expects a new scheduling system to save \$50,000 a year after ta
 
 Because the 10% rate is nominal, the cash flows must be nominal too: \$50,000 × 1.05 = \$52,500 in Year 1 and \$50,000 × 1.05 × 1.05 = \$55,125 in Year 2. Their present value is \$52,500 × 0.909091 + \$55,125 × 0.826446 = \$47,727 + \$45,558 = \$93,285. Compared with the \$85,000 cost, the NPV is \$8,285. Discounting the uninflated savings would give \$86,777 and an NPV of only \$1,777.
 
+```drawing
+id: FIG-BAR-00699
+# The savings grow first, and then they are discounted
+text: A timeline. Today: Worth $93,285. Year 1: $52,500: $47,727 today. Year 2: $55,125: $45,558 today. Each year's savings are 5% more than the last, from $50,000 at today's prices.
+timeline 0..2
+- 0 w=440 Today ;; __Worth $93,285__
+- 1 w=440 Year 1: $52,500 ;; $47,727 today
+- 2 w=440 Year 2: $55,125 ;; $45,558 today
+small Each year's savings are 5% more than the last, from $50,000 at today's prices.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00213">
@@ -191,6 +234,21 @@ A project would save Polar Inc. labor of \$80,000 a year after tax at today's wa
   > This also inflates the depreciation tax savings. Depreciation is based on the machine's cost when bought, so its tax savings do not rise with prices.
 
 A nominal rate calls for nominal cash flows. The labor savings rise with wages, to \$82,400 in Year 1 and \$84,872 in Year 2. Depreciation is fixed in dollars by the \$400,000 cost, so it saves \$20,000 of tax every year whatever inflation does. Inflating it would overstate the project's value.
+
+```drawing
+id: FIG-BAR-00700
+# Wages rise with inflation, and depreciation does not
+text: Labor savings rise from $80,000 at today's wages to $82,400 in Year 1 and $84,872 in Year 2. The tax saved by depreciation is $20,000 in both years.
+chart h=440 x=0..2 y=0..100000:50000 $ xt="0 Today, 1 Year 1, 2 Year 2"
+- line green 0,80000 1,82400 2,84872
+- line dark 1,20000 2,20000
+- dot green 2,84872 at=1.6,66000 ;; $84,872 of labor
+- dot dark 2,20000 at=1.5,33000 ;; $20,000 of tax saved
+[phone]
+table | Year 1 | Year 2
+- Labor saved | $82,400 | __$84,872__
+- Tax saved | $20,000 | $20,000
+```
 
 </MultipleChoice>
 
@@ -238,6 +296,18 @@ Polar Inc. is considering a new control over vendor payments that would cost \$4
 
 A control is worth adding when the expected losses it prevents exceed its cost. Expected annual losses are 20% × \$400,000 = \$80,000 without the control and 5% × \$400,000 = \$20,000 with it, so the control prevents \$60,000 a year. Against its \$45,000 cost, the net benefit is \$15,000 a year. The \$30,000,000 of vendor payments does not enter the calculation.
 
+```drawing
+id: FIG-BAR-00702
+# The control costs less than the losses it prevents
+text: Bars to compare. Without the control: $80,000 (expected loss each year). With the control: $20,000 (expected loss), $45,000 (cost of the control) and $15,000 (saved).
+stack max=80000 Without the control
+- gray 80000 $80,000 ;; Expected loss each year
+stack max=80000 With the control
+- gray 20000 $20,000 ;; Expected loss
+- dark 45000 $45,000 ;; Cost of the control
+- green 15000 $15,000 ;; Saved
+```
+
 </MultipleChoice>
 
 ---
@@ -264,6 +334,8 @@ Split the total by the mix: 3,600 Standard and 2,400 Premium. To check, 3,600 ×
 
 The **composite unit** method gives the same answer and is handy when the mix is stated as a ratio. A 60/40 mix is 3 Standard for every 2 Premium, so one composite unit is a bundle of 3 Standard and 2 Premium with contribution margin of 3 × \$40 + 2 × \$90 = \$300. Breakeven is \$360,000 ÷ \$300 = 1,200 bundles, which is 3,600 Standard and 2,400 Premium.
 
+<Picture name="sales-mix-bundle" />
+
 For breakeven in sales dollars, use the **weighted-average CM ratio**, total contribution margin divided by total revenue at the planned mix. A bundle sells for 3 × \$120 + 2 × \$240 = \$840, so the ratio is \$300 ÷ \$840 = 35.71%, and breakeven sales are \$360,000 ÷ (\$300 ÷ \$840) = \$1,008,000. Shortcuts that skip the weighting go wrong in both directions. A simple average of the two products' margins (\$65) ignores that Bear Co. sells more of the cheaper cooler and understates breakeven at 5,538 coolers. A simple average of their CM ratios (35.42%) ignores that the Premium cooler, with the higher ratio, brings in more of the revenue, and overstates breakeven sales at about \$1,016,000.
 
 Under automation, the weighted-average CM is 0.60 × \$70 + 0.40 × \$120 = \$90, and breakeven is \$570,000 ÷ \$90 = 6,333 coolers (3,800 Standard and 2,533 Premium), or \$1,064,000 of sales. Breakeven rises because fixed costs rise 58% while contribution margin per cooler rises only 50%.
@@ -282,6 +354,19 @@ Panda Industries sells two lanterns in a constant mix of four Standard lanterns 
   > This multiplies the 25,000 lanterns sold at breakeven by a simple average price of \$35. At the four-to-one mix, the average price is \$26 (\$130 ÷ 5).
 
 A bundle of four Standard lanterns and one Deluxe has contribution margin of 4 × \$8 + \$30 = \$62 and revenue of 4 × \$20 + \$50 = \$130, so the weighted-average CM ratio is \$62 ÷ \$130, about 47.7%. Breakeven is \$310,000 ÷ \$62 = 5,000 bundles (20,000 Standard and 5,000 Deluxe lanterns), or \$310,000 ÷ (\$62 ÷ \$130) = \$650,000 of sales. Any shortcut that averages the two products without weighting them by the mix gets a different, wrong answer.
+
+```drawing
+id: FIG-BAR-00703
+# One bundle sells for $130 and leaves $62
+text: Bars to compare. What a bundle sells for: $130: $80 (four Standard) and $50 (one Deluxe). What it leaves for fixed costs: $62: $32 (four Standard) and $30 (one Deluxe). 5,000 bundles cover the $310,000, and they sell for $650,000.
+stack max=130 What a bundle sells for: $130
+- gray 80 $80 ;; Four Standard
+- green 50 $50 ;; One Deluxe
+stack max=130 What it leaves for fixed costs: $62
+- gray 32 $32 ;; Four Standard
+- green 30 $30 ;; One Deluxe
+small 5,000 bundles cover the $310,000, and they sell for $650,000.
+```
 
 </MultipleChoice>
 
@@ -304,7 +389,7 @@ The contribution margins are \$12 for the Day pack and \$20 for the Expedition p
 
 ### When the Mix Shifts {/* #when-the-mix-shifts */}
 
-<Picture name="trend" />
+<Picture name="mix-shift-recession" />
 
 A breakeven point is only as good as the mix behind it. Suppose a recession pushes buyers toward the cheaper model and the mix becomes 70/30. Under the current plant, the weighted-average CM falls to 0.70 × \$40 + 0.30 × \$90 = \$55, so breakeven rises to \$360,000 ÷ \$55 = 6,545 coolers, and operating income at 10,000 coolers falls from \$240,000 to \$190,000. Under automation, the weighted-average CM falls from \$90 to \$85, breakeven rises to 6,706 coolers, and operating income at 10,000 coolers falls from \$330,000 to \$280,000.
 
@@ -343,6 +428,18 @@ Kodiak Partners sells two camp chairs. The Basic sells for \$80 and has a variab
   > This reverses the weights, applying 75% to the Pro chair's \$70 margin. The 75% share belongs to the Basic chair.
 
 The contribution margins are \$30 for the Basic (\$80 - \$50) and \$70 for the Pro (\$150 - \$80). At the budgeted mix, the weighted-average contribution margin is \$46 and operating income is \$102,000. At the new mix it is \$40, so operating income falls to 12,000 × \$40 - \$450,000 = \$30,000, even though unit sales meet the budget. Breakeven rises too, from about 9,783 chairs to 11,250.
+
+```drawing
+id: FIG-BAR-00705
+# The same 12,000 chairs earn $72,000 less
+text: Bars to compare. The budgeted mix earns $102,000: 7,200 (Basic, $30 each) and 4,800 (Pro, $70 each). The new mix earns $30,000: 9,000 (Basic, $30 each) and 3,000 (Pro, $70 each).
+stack max=12000 The budgeted mix earns $102,000
+- gray 7200 7,200 ;; Basic, $30 each
+- green 4800 4,800 ;; Pro, $70 each
+stack max=12000 The new mix earns $30,000
+- gray 9000 9,000 ;; Basic, $30 each
+- green 3000 3,000 ;; Pro, $70 each
+```
 
 </MultipleChoice>
 
@@ -388,6 +485,17 @@ Panda Industries sells a lantern for \$40. Variable costs are \$24 a lantern, fi
 
 The contribution margin is \$40 - \$24 = \$16 a lantern. Pretax income must be \$84,000 ÷ 0.70 = \$120,000, so the volume needed is (\$240,000 + \$120,000) ÷ \$16 = 22,500 lanterns. To check: contribution margin of \$360,000 less fixed costs of \$240,000 is \$120,000 before tax; tax of \$36,000 leaves \$84,000.
 
+```drawing
+id: FIG-BAR-00707
+# The lanterns also have to pay the income tax
+text: A bar. Contribution margin needed: $360,000: $240,000 (fixed costs), $36,000 (tax) and $84,000 (net income). At $16 a lantern, that takes 22,500 lanterns.
+stack max=360000 Contribution margin needed: $360,000
+- gray 240000 $240,000 ;; Fixed costs
+- dark 36000 $36,000 ;; Tax
+- green 84000 $84,000 ;; Net income
+small At $16 a lantern, that takes 22,500 lanterns.
+```
+
 </MultipleChoice>
 
 #### Targets Stated as a Percentage of Sales {/* #targets-stated-as-a-percentage-of-sales */}
@@ -423,7 +531,7 @@ The contribution margin is \$50 - \$30 = \$20 a lamp. Net income of 8% of sales 
 
 ### Margin of Safety and Operating Leverage {/* #margin-of-safety-and-operating-leverage */}
 
-<Picture name="seesaw" />
+<Picture name="safety-margin-cliff" />
 
 The **margin of safety** is how far budgeted sales can fall before the company reaches breakeven. **Operating leverage** describes how sharply operating income responds to a change in sales, and the **degree of operating leverage** (DOL) measures it at a given level of sales:
 
@@ -494,6 +602,18 @@ Grizzly Inc. budgets Year 2 sales of \$2,400,000, a contribution margin ratio of
   > This measures operating leverage as sales ÷ operating income (13.3), which would lift income 133%. The degree of operating leverage uses contribution margin, not sales.
 
 The budgeted contribution margin is 30% × \$2,400,000 = \$720,000, and operating income is \$720,000 - \$540,000 = \$180,000, so the degree of operating leverage (contribution margin divided by operating income) is \$720,000 ÷ \$180,000 = 4.0. A 10% rise in sales raises operating income 4.0 × 10% = 40%, to \$252,000. The direct check agrees: contribution margin of 30% × \$2,640,000 = \$792,000, less \$540,000 of fixed costs, is \$252,000.
+
+```drawing
+id: FIG-BAR-00710
+# Fixed costs stay put, so all of the growth is income
+text: Bars to compare. The budget's contribution margin: $720,000: $540,000 (fixed costs) and $180,000 (income). With 10% more sales: $792,000: $540,000 (fixed costs) and $252,000 (income, 40% more).
+stack max=792000 The budget's contribution margin: $720,000
+- gray 540000 $540,000 ;; Fixed costs
+- green 180000 $180,000 ;; Income
+stack max=792000 With 10% more sales: $792,000
+- gray 540000 $540,000 ;; Fixed costs
+- green 252000 $252,000 ;; Income, 40% more
+```
 
 </MultipleChoice>
 
@@ -578,6 +698,18 @@ Sun Bear Co. breaks even at 7,500 units of its only product. Its plant can make 
 
 Cost-volume-profit analysis assumes that revenue and costs are linear within the relevant range: the price does not fall to move more units, and variable cost per unit does not change with volume. Above 9,000 units, Sun Bear's contribution margin per unit would drop, so any target profit, margin of safety, or operating income computed at those volumes with the old price would be overstated. The 7,500-unit breakeven still holds, because it lies below 9,000 units.
 
+```drawing
+id: FIG-BAR-00712
+# Past 9,000 units, one price no longer holds
+text: A timeline. 7,500 units: Breakeven. 9,000 units. 12,000: The plant's limit. A period: The price stays the same. A period: 5% lower.
+timeline 0..12
+- 7.5 w=300 7,500 units ;; Breakeven
+- 9 ^ w=300 9,000 units
+- 12 w=300 12,000 ;; The plant's limit
+- span gray 0..9 The price stays the same
+- span green 9..12 5% lower
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00226">
@@ -594,6 +726,29 @@ Panda Industries' only product sells for \$50 and has a variable cost of \$30. O
   > Above 10,000 units, fixed costs step up to \$240,000, so Panda needs (\$240,000 + \$50,000) ÷ \$20 = 14,500 units, within the second shift's capacity.
 
 The contribution margin is \$50 - \$30 = \$20 a unit. With one shift, the target calls for (\$180,000 + \$50,000) ÷ \$20 = 11,500 units, which lies outside that shift's relevant range: one shift can make only 10,000 units and earn at most \$20,000. The second shift adds a step to fixed costs, so recompute with \$240,000: (\$240,000 + \$50,000) ÷ \$20 = 14,500 units. To check, 14,500 × \$20 - \$240,000 = \$50,000.
+
+```drawing
+id: FIG-BAR-00713
+# One shift cannot reach the target at any volume
+text: Contribution margin rises by $20 a unit. With one shift, up to 10,000 units, Panda needs $230,000 and can earn only $200,000. With two shifts it needs $290,000, which it reaches at 14,500 units.
+chart h=500 x=0..20 y=0..400000:100000 $ xt="0 0, 5 5, 10 10, 14.5 14.5, 20 20"
+- line green 0,0 20,400000
+- line dark 0,230000 10,230000 10,290000 20,290000
+- dot green 14.5,290000
+- note 1,262000 ;; Needed with one shift: $230,000
+- note 10.6,330000 ;; With two: $290,000
+- note 8,100000 ;; Contribution margin, $20 a unit
+small Dollars, by thousands of units
+[phone]
+chart h=560 x=0..20 y=0..400000:100000 $ xt="0 0, 10 10, 14.5 14.5, 20 20"
+- line green 0,0 20,400000
+- line dark 0,230000 10,230000 10,290000 20,290000
+- dot green 14.5,290000
+- note 0.5,262000 ;; One shift
+- note 5,335000 ;; Two shifts
+- note 9.5,90000 ;; $20 a unit
+small Dollars needed and earned, by thousands of units
+```
 
 </MultipleChoice>
 
@@ -626,6 +781,23 @@ Grizzly Inc. sells 20,000 camp stoves a year at \$50 each. Variable costs are \$
 
 The price rises to \$55, so the contribution margin rises from \$20 to \$25 a stove, and volume falls to 20,000 × 85% = 17,000 stoves. Total contribution margin becomes 17,000 × \$25 = \$425,000, against \$400,000 now. Because fixed costs do not change, operating income rises by \$25,000, from \$150,000 to \$175,000. The same answer comes from the two pieces: \$5 more on 17,000 stoves (\$85,000) less \$20 lost on 3,000 stoves (\$60,000).
 
+```drawing
+id: FIG-BAR-00714
+# $5 more on 17,000 stoves beats $20 lost on 3,000
+text: A running total: Income now, $150,000; $5 more on 17,000, plus $85,000; $20 lost on 3,000, minus $60,000; income at $55, $175,000.
+bridge h=360 $
+- (start) Income // now | 150000
+- $5 more on // 17,000 | +85000
+- $20 lost on // 3,000 | -60000
+- (total) Income at // $55 | 175000
+[phone]
+table | Amount
+- Income now | $150,000
+- $5 more on 17,000 | 85,000
+- $20 lost on 3,000 | (60,000)
+- (total) Income at $55 | $175,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00228">
@@ -642,6 +814,19 @@ Polar Inc. sells 12,000 water filters a year at \$80 each, with variable costs o
   > The current contribution margin is 12,000 × \$24 = \$288,000. At \$72, the margin is \$16 a filter, so Polar must sell \$288,000 ÷ \$16 = 18,000 filters.
 
 The contribution margin falls from \$80 - \$56 = \$24 to \$72 - \$56 = \$16 a filter. To earn the same \$288,000 of total contribution margin, and so the same operating income of \$288,000 - \$180,000 = \$108,000, Polar must sell \$288,000 ÷ \$16 = 18,000 filters, 50% more than now. A 10% price cut pays only if it lifts volume by more than half.
+
+```drawing
+id: FIG-BAR-00715
+# A 10% price cut takes a third of the margin
+text: Bars to compare. At $80 a filter: $56 (variable cost) and $24 (margin). At $72 a filter: $56 (variable cost) and $16 (margin). So it takes 18,000 filters to earn what 12,000 earn now.
+stack max=80 At $80 a filter
+- gray 56 $56 ;; Variable cost
+- green 24 $24 ;; Margin
+stack max=80 At $72 a filter
+- gray 56 $56 ;; Variable cost
+- green 16 $16 ;; Margin
+small So it takes 18,000 filters to earn what 12,000 earn now.
+```
 
 </MultipleChoice>
 
@@ -689,6 +874,16 @@ Kodiak Partners sells a tent for \$60, and its variable costs are \$36 a tent. I
   > This is the accounting breakeven point, \$900,000 ÷ \$24. It includes depreciation, which uses no cash.
 
 The contribution margin is \$60 - \$36 = \$24 a tent. Depreciation uses no cash, so the cash fixed costs are \$600,000, and the cash breakeven point is \$600,000 ÷ \$24 = 25,000 tents. Between 25,000 and 37,500 tents, Kodiak would report an operating loss but still cover its cash costs. The tax rate does not matter, because there is no operating income to tax below 37,500 tents.
+
+```drawing
+id: FIG-BAR-00716
+# A third of the fixed costs take no cash
+text: A bar. Fixed costs: $900,000: $600,000 (paid in cash) and $300,000 (depreciation). At $24 a tent, 25,000 tents cover the cash.
+stack max=900000 Fixed costs: $900,000
+- green 600000 $600,000 ;; Paid in cash
+- (hatch) 300000 $300,000 ;; Depreciation
+small At $24 a tent, 25,000 tents cover the cash.
+```
 
 </MultipleChoice>
 
@@ -764,6 +959,27 @@ Grizzly Inc. is considering a \$320,000 robotic welder with a four-year life and
 
 Only incremental cash flows count. The labor savings and the added maintenance change with the decision; the allocated overhead does not. Depreciation is \$320,000 ÷ 4 = \$80,000 a year and enters only through the \$20,000 of tax it saves. The annual cash flow is \$82,500 + \$20,000 = \$102,500, so payback is \$320,000 ÷ \$102,500 = 3.12 years.
 
+```drawing
+id: FIG-BAR-00717
+# The welder brings in $102,500 a year
+text: A running total: Labor saved, $140,000; added maintenance, minus $30,000; tax on $110,000, minus $27,500; tax saved by depreciation, plus $20,000; cash each year, $102,500. $320,000 ÷ $102,500 = 3.12 years. The allocated overhead stays out.
+bridge h=380 $
+- (start) Labor // saved | 140000
+- Added // maintenance | -30000
+- Tax on // $110,000 | -27500
+- Tax saved by // depreciation | +20000
+- (total) Cash // each year | 102500
+small $320,000 ÷ $102,500 = 3.12 years. The allocated overhead stays out.
+[phone]
+table | Amount
+- Labor saved | $140,000
+- Added maintenance | (30,000)
+- Tax on $110,000 | (27,500)
+- Tax saved by depreciation | 20,000
+- (total) Cash each year | $102,500
+small $320,000 ÷ $102,500 = 3.12 years. The allocated overhead stays out.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00231">
@@ -787,6 +1003,17 @@ What is the net present value of the system?
   > This is the present value of the benefits. The NPV subtracts the \$250,000 cost.
 
 The present value of the benefits is \$60,000 × 0.909091 + \$110,000 × 0.826446 + \$130,000 × 0.751315 = \$54,545 + \$90,909 + \$97,671 = \$243,125. The NPV is \$243,125 - \$250,000 = (\$6,875), so the system does not earn Panda's 10% return; its benefit-cost ratio is just under 1 (0.97). The feasibility study is sunk and stays out.
+
+```drawing
+id: FIG-BAR-00718
+# Three years of benefits fall just short of the cost
+text: A bar. The benefits in today's dollars, against $250,000: $54,545 (Year 1), $90,909 (Year 2), $97,671 (Year 3) and $6,875 (short).
+stack max=250000 The benefits in today's dollars, against $250,000
+- gray 54545 $54,545 ;; Year 1
+- dark 90909 $90,909 ;; Year 2
+- green 97671 $97,671 ;; Year 3
+- (hatch) 6875 $6,875 ;; Short
+```
 
 </MultipleChoice>
 
@@ -821,6 +1048,16 @@ Polar Inc.'s budget shows sales of \$2,000,000 and breakeven sales of \$1,600,00
   > The margin of safety is \$400,000 ÷ \$2,000,000 = 20%, so DOL is 1 ÷ 20% = 5.0, and an 8% drop in sales cuts operating income by 5.0 × 8% = 40%.
 
 The margin of safety is \$2,000,000 - \$1,600,000 = \$400,000, or 20% of budgeted sales, so the degree of operating leverage is 1 ÷ 20% = 5.0. An 8% shortfall cuts operating income by 5.0 × 8% = 40%. To check: budgeted operating income is \$400,000 × 35% = \$140,000; at sales of \$1,840,000 it is \$240,000 × 35% = \$84,000, which is \$56,000, or 40%, lower.
+
+```drawing
+id: FIG-BAR-00720
+# The shortfall takes 40% of what lies above breakeven
+text: A bar. Budgeted sales: $2,000,000: $1,600,000 (breakeven: earns no income), $240,000 (kept) and $160,000 (lost).
+stack max=2000000 Budgeted sales: $2,000,000
+- gray 1600000 $1,600,000 ;; Breakeven: earns no income
+- green 240000 $240,000 ;; Kept
+- (hatch) 160000 $160,000 ;; Lost
+```
 
 </MultipleChoice>
 

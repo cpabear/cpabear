@@ -3,7 +3,6 @@ number: 10.1
 title: Two keys: // seal it or sign it
 subtitle: Which key locks it, and which key opens it
 bear: aud
-question: MCQ-ISC-00537
 ---
 
 ## A bid for a boat (hook)
@@ -150,29 +149,6 @@ image data-center 1:1 w=360
 ```
 
 So here's how to keep them apart. [r1] If only one person should be able to read it, that person's private key has to open it, so you lock it with their public key. [r2] If everybody should know that it came from you, you lock it with your own private key. [r3] One shared key is fast, but you've got to get it there. [r4] And a pair of keys is slower, so it's for sending keys, and for signing.
-
-## One from the book (question)
-
-Here's one from the chapter. This time, it's Bear, with a price list for Polar. There are four keys again. Before you look at them, ask who should be able to open it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only Polar should be able to open it
-[left 42]
-note @w1 Who should read it? ;; Only Polar
-note @w2 What opens it? ;; @w2b Polar's private key
-note @w3 What locks it? ;; @w3b ==Polar's public key==
-image three-folders 1:1 w=260
-[right]
-answers
-- @x1 Bear's private key ;; That signs it, and anybody could read it
-- @x2 Bear's public key ;; Then only Bear could open it
-- @x3 Polar's private key ;; Bear should never have this one
-- @ok Polar's public key
-```
-
-[w1] Bear wants only Polar to read it. [w2] What does only Polar have? [w2b] Its own private key. That has to open it. [w3] So the key that locks it is its partner, [w3b] [ok] Polar's public key, and Bear already has that. [x1] Bear's private key is the signature. It would prove that the list came from Bear, but anybody with Bear's public key could read the prices. [x2] With Bear's public key, only Bear could open it, so Polar would get a file it can't read. [x3] And Polar's private key would never leave Polar, so Bear doesn't have it.
 
 ## Where to go next (outro)
 

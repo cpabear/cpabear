@@ -3,7 +3,6 @@ number: 7.2
 title: Goodwill later on: sell part // of the unit, or amortize it
 subtitle: A slice that leaves, and a line that slopes down
 bear: pie
-question: MCQ-BAR-01473
 ---
 
 ## A gain that shrank (hook)
@@ -151,30 +150,6 @@ recap
 ```
 
 Let's put it together. [k1] When you sell a business out of a unit, it takes a share of the goodwill, [k1b] by relative fair value. [k2] An asset that isn't a business [k2b] takes none. [k3] And a business that always ran by itself [k3b] takes its own. [k4] A private company may amortize, [k4b] over 10 years or less. [k5] And it can fold in some intangibles, [k5b] but only if it amortizes.
-
-## One from the practice set (question)
-
-Here's one from the practice set. Polar is a private company, and it's choosing its policies. Read each choice as a pair. What is it doing with goodwill, and what is it doing with the intangibles? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The link runs one way
-[left 40]
-table | Allowed?
-- @a1 Amortize only | @a1b Yes
-- @a2 Fold in only | @a2b No
-- @a3 15 years | @a3b No
-- @a4 Fold in a list it could sell | @a4b No
-[right]
-answers
-- @ok Amortizing goodwill without making the intangibles election
-- @x1 Making the intangibles election without ... ;; Backwards
-- @x2 Amortizing goodwill over 15 years ... ;; 10 is the most
-- @x3 Subsuming a customer list ... ;; It could be sold separately
-```
-
-[a1] Polar can amortize goodwill, and still list every intangible apart. [a1b] Those are two choices, and it can stop after the first one. [ok] So that's the answer. [a2] Can it make the intangibles election without amortizing? [a2b] [x1] No. That one has the link backwards. [a3] What about 15 years, if the benefits really last that long? [a3b] [x2] It doesn't matter how long they last. 10 is the most. [a4] And the customer list [a4b] [x3] could be sold separately, so it can't go into goodwill at all. "Subsume" is just the formal word for folding it in.
 
 ## Where to go next (outro)
 

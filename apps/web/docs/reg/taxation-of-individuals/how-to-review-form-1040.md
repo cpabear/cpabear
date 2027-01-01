@@ -148,6 +148,21 @@ Early in 2026, Pat cashed in a five-year certificate of deposit at Kodiak Bank. 
 
 The interest and the penalty go on separate lines: the \$900 in box 1 on Schedule B, and the \$1,200 in box 2 as an adjustment to income on Schedule 1, which Pat can take whether or not she itemizes. The correction lowers her AGI by \$300, the amount the draft gave up, and Schedule B now agrees with the IRS's copy of the form.
 
+```drawing
+id: FIG-REG-01309
+# The two amounts land on two lines
+text: A table. Interest, Schedule B, Draft: $0; Corrected: $900. Penalty, Schedule 1, Draft: 0; Corrected: (1,200). Change in AGI, Draft: $0; Corrected: ($300).
+table Pat's return | Draft | Corrected
+- Interest, Schedule B | $0 | $900
+- Penalty, Schedule 1 | 0 | (1,200)
+- (total) Change in AGI | $0 | __($300)__
+[phone]
+table Pat's return | Draft | Corrected
+- Interest | $0 | $900
+- Penalty | 0 | (1,200)
+- (total) AGI | $0 | __($300)__
+```
+
 </MultipleChoice>
 
 #### A Form the Taxpayer Disputes {/* #a-form-the-taxpayer-disputes */}
@@ -287,6 +302,16 @@ Remy, who files single, receives a CP2000 notice. It proposes \$620 more tax for
 
 A CP2000 proposes a change because an information return does not match the taxpayer's return. It is not a bill. A taxpayer who agrees with all of it signs the response form and sends it back by the date in the notice, generally 30 days after the notice's date. One who disagrees, in whole or in part, sends the form with a signed statement and copies of the proof. An amended return, with "CP2000" written on top, is for a taxpayer with other items to report. Remy should also check other years for the same bank's interest.
 
+```drawing
+id: FIG-REG-01310
+# Two questions decide how to answer a CP2000
+text: Questions in order. Does Remy agree with all of it? If no: A signed statement and proof. Is anything else on the return wrong? If yes: An amended return. At the end: Sign the form and send it back.
+fork
+- Does Remy agree with all of it? | No > A signed statement and proof
+- Is anything else on the return wrong? | Yes > An amended return
+- (end) Sign the form and send it back
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01486">
@@ -417,6 +442,15 @@ In June 2026, Ana, age 52, leaves her job at Polar Inc. and takes a distribution
 
 A distribution paid to the participant rather than rolled over directly is subject to 20% withholding, and only the amount deposited in an IRA or another plan within 60 days is excluded. Ana rolled over \$40,000, so the \$10,000 withheld is taxable because she did not make it up from other funds. She is under 59½, and the exception for leaving an employer applies only to a separation in or after the year the employee turns 55, so the \$10,000 also bears the 10% additional tax of \$1,000. The \$10,000 withheld is credited against her 2026 tax as a payment.
 
+```drawing
+id: FIG-REG-01311
+# The $10,000 withheld never reached the IRA
+text: A bar. Ana's distribution: $50,000: $40,000 (in her IRA by July: not taxed) and $10,000 (income, plus 10%).
+stack max=50000 Ana's distribution: $50,000
+- gray 40000 $40,000 ;; In her IRA by July: not taxed
+- green 10000 __$10,000__ ;; Income, plus 10%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00601">
@@ -433,6 +467,20 @@ Olga, who is 70 and files single, has \$20,000 of taxable pension income, \$2,00
   > This is 85% of the benefits, the most that can ever be taxable. The taxable amount is the lesser of that cap or the amount the formula gives.
 
 Provisional income is AGI before the benefits (\$22,000), plus tax-exempt interest (\$5,000), plus half of the benefits (\$8,000), or \$35,000, above the \$34,000 second base amount for a single filer. The taxable amount is the lesser of 85% × \$16,000 = \$13,600 or 85% × (\$35,000 - \$34,000) plus the smaller of \$8,000 or \$4,500, which is \$850 + \$4,500 = \$5,350. Entering \$5,000 of interest that is itself tax-exempt raises gross income by \$2,850 through the benefits, which is why a reviewer checks line 2a even though it is outside total income.
+
+```drawing
+id: FIG-REG-01312
+# City bond interest pulls more of her benefits into tax
+text: Bars to compare. Draft: provisional income of $30,000: $25,000 and $5,000 (50%: $2,500). With the bonds: provisional income of $35,000: $25,000 and $9,000 (50%: $4,500). The last $1,000 is over $34,000 and counts at 85%: $4,500 + $850 = $5,350.
+stack max=35000 Draft: provisional income of $30,000
+- gray 25000 $25,000
+- dark 5000 $5,000 ;; 50%: $2,500
+stack max=35000 With the bonds: provisional income of $35,000
+- gray 25000 $25,000
+- dark 9000 $9,000 ;; 50%: $4,500
+- green 1000
+small The last $1,000 is over $34,000 and counts at 85%: $4,500 + $850 = $5,350.
+```
 
 </MultipleChoice>
 
@@ -477,6 +525,17 @@ Which of the following 2026 transfers is a qualified charitable distribution?
   > A qualified charitable distribution must come from an IRA. A distribution from a 401(k) or other employer plan does not qualify.
 
 A qualified charitable distribution must meet each condition: the owner is 70½ or older on the date of the transfer, the money comes from an IRA, and the custodian pays it directly to a qualifying public charity. Ann is too young, Bob received the money himself, and Cyd's came from a 401(k) plan. Only Dot's \$5,000 is excluded from her income and counts toward her required minimum distribution.
+
+```drawing
+id: FIG-REG-01313
+# Each gift but Dot's misses one condition
+text: Questions in order. Is the giver 70½ or older? If no: Ann is 68. Does the money come from an IRA? If no: Cyd's is from a 401(k). Does the custodian pay the church itself? If no: Bob took the money first. At the end: Dot: excluded from her income.
+fork
+- Is the giver 70½ or older? | No > Ann is 68
+- Does the money come from an IRA? | No > Cyd's is from a 401(k)
+- Does the custodian pay the church itself? | No > Bob took the money first
+- (end) Dot: excluded from her income
+```
 
 </MultipleChoice>
 
@@ -561,6 +620,19 @@ When Dan, age 50, leaves his job at Kodiak Corp. in March 2026, the 401(k) plan 
 
 A loan offset is an actual distribution, so it can be rolled over, and an offset triggered by leaving the job or the end of the plan is a qualified plan loan offset. Dan has until the due date of his 2026 return, including extensions, to deposit \$15,000 of other money in his IRA: April 15, 2027, or October 15, 2027, if he extends. Whatever he does not roll over is taxable in 2026 and, because he is 50 and left his job before the year he turns 55, also bears the 10% additional tax. The \$45,000 direct rollover is not taxable.
 
+```drawing
+id: FIG-REG-01314
+# Dan has far longer than 60 days
+text: A timeline. March 2026: Dan leaves, and the loan is offset. 60 days: For most rollovers. April 15, 2027: His return is due. October 15, 2027: If he extends. A period: Time to deposit $15,000. A period: With an extension.
+timeline 0..20 pad=40
+- 1 w=300 March 2026 ;; Dan leaves, and the loan is offset
+- 3 ^ w=300 60 days ;; For most rollovers
+- 13.5 w=300 April 15, 2027 ;; His return is due
+- 19.5 w=300 October 15, 2027 ;; If he extends
+- span green 1..13.5 Time to deposit $15,000
+- span gray 13.5..19.5 With an extension
+```
+
 </MultipleChoice>
 
 #### Medicare Premiums and Tax Withheld From Benefits {/* #medicare-premiums-and-tax-withheld-from-benefits */}
@@ -587,6 +659,16 @@ Edna, age 68 and single, had \$21,000 of Social Security benefits deposited in h
   > Box 3 includes both amounts withheld: \$21,000 + \$4,200 + \$1,800. With no repayments, box 5 is the same \$27,000.
 
 Box 3 of Form SSA-1099 is the total paid before anything was withheld: the \$21,000 deposited, the \$4,200 of Medicare premiums, and the \$1,800 of federal income tax, or \$27,000. Edna repaid nothing, so box 5 is also \$27,000, and that is the amount that enters provisional income with her \$30,000 of pension income. The \$4,200 of premiums is a medical expense if she itemizes, and the \$1,800 is a payment credited against her 2026 tax.
+
+```drawing
+id: FIG-REG-01315
+# Edna's benefits are more than her bank shows
+text: A bar. Box 5 of her form: $27,000: $21,000 (reached her bank), $4,200 (Medicare) and $1,800 (tax).
+stack max=27000 Box 5 of her form: $27,000
+- gray 21000 $21,000 ;; Reached her bank
+- green 4200 $4,200 ;; Medicare
+- green 1800 $1,800 ;; Tax
+```
 
 </MultipleChoice>
 
@@ -615,6 +697,18 @@ Tess, age 62, has \$15,000 of basis from nondeductible contributions to her trad
 
 All of Tess's traditional IRAs are combined: \$30,000 + \$100,000 at year-end, plus the \$20,000 distributed, is \$150,000. Her \$15,000 of basis is 10% of that, so 10% of the distribution, \$2,000, is a tax-free return of basis, and \$18,000 is taxable. She is over 59½, so no additional tax applies, and Form 8606 carries her remaining \$13,000 of basis to 2027.
 
+```drawing
+id: FIG-REG-01316
+# The withdrawal is 10% basis, like all her IRAs together
+text: Bars to compare. All her IRAs and the withdrawal: $150,000: $15,000 (basis) and $135,000 (never taxed yet). What she withdrew: $20,000: $2,000 (basis) and $18,000 (income).
+stack max=150000 All her IRAs and the withdrawal: $150,000
+- green 15000 $15,000 ;; Basis
+- gray 135000 $135,000 ;; Never taxed yet
+stack max=20000 What she withdrew: $20,000
+- green 2000 $2,000 ;; Basis
+- gray 18000 __$18,000__ ;; Income
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00609">
@@ -631,6 +725,18 @@ Rae, age 45, opened a Roth IRA in 2015 and has made \$20,000 of regular contribu
   > This is the draft's figure. A Roth IRA distribution that is not qualified is taxable only to the extent it exceeds the owner's contributions.
 
 Rae is under 59½ and not disabled, so the distribution is not qualified, and the ordering rules matter. Unlike a traditional IRA, a Roth IRA returns contributions first: the first \$20,000 is tax free, and the remaining \$6,000 comes from earnings and is taxable. Because she is under 59½, the \$6,000 also bears the 10% additional tax of \$600. Form 8606 shows the computation.
+
+```drawing
+id: FIG-REG-01317
+# A Roth IRA gives back contributions first
+text: Bars to compare. In the account: $32,000: $20,000 (what Rae put in) and $12,000 (earnings). What she takes out: $26,000: $20,000 (tax free) and $6,000 (income, plus 10%).
+stack max=32000 In the account: $32,000
+- gray 20000 $20,000 ;; What Rae put in
+- green 12000 $12,000 ;; Earnings
+stack max=32000 What she takes out: $26,000
+- gray 20000 $20,000 ;; Tax free
+- green 6000 __$6,000__ ;; Income, plus 10%
+```
 
 </MultipleChoice>
 
@@ -658,6 +764,25 @@ In 2026, Jon, age 40, made a \$7,500 nondeductible contribution to a new traditi
   > This ignores Jon's basis. His nondeductible contribution gives him \$7,500 of basis, and part of it is allocated to the conversion.
 
 Jon's \$7,500 of basis is spread over all of his traditional IRAs: the year-end value, \$142,500, plus the \$7,500 converted, or \$150,000. Basis is 5% of that, so \$375 of the conversion is a tax-free return of basis, and \$7,125 is taxable. Code 2 on the Form 1099-R reflects that the 10% additional tax does not apply to a conversion. The remaining \$7,125 of basis stays with his rollover IRA and carries forward on Form 8606.
+
+```drawing
+id: FIG-REG-01318
+# The old rollover IRA spoils a tax-free conversion
+text: A table. His basis, The new IRA alone: $7,500; All of his IRAs: $7,500. Total in the IRAs, The new IRA alone: 7,500; All of his IRAs: 150,000. Share that is basis, The new IRA alone: 100%; All of his IRAs: 5%. Taxable, The new IRA alone: $0; All of his IRAs: $7,125. The law looks at all of them together.
+table Jon's conversion | The new IRA alone | All of his IRAs
+- His basis | $7,500 | $7,500
+- Total in the IRAs | 7,500 | 150,000
+- Share that is basis | 100% | 5%
+- (total) Taxable | $0 | __$7,125__
+small The law looks at all of them together.
+[phone]
+table Conversion | New IRA | All IRAs
+- His basis | $7,500 | $7,500
+- Total in them | 7,500 | 150,000
+- Basis share | 100% | 5%
+- (total) Taxable | $0 | __$7,125__
+small The law looks at all of them together.
+```
 
 </MultipleChoice>
 
@@ -740,6 +865,17 @@ Cal worked only for Polar Inc. during 2026. The draft return reports \$84,000 of
 
 Box 1 already treats both kinds of deferral correctly: the \$6,000 of traditional deferrals is excluded, and the \$10,000 of Roth deferrals is included, because Roth contributions come from after-tax pay. Line 1a is box 1, \$94,000. Boxes 3 and 5 show \$100,000 because both kinds of deferral are subject to payroll taxes. The draft understated wages by the \$10,000 of Roth deferrals, and Cal's \$16,000 of total deferrals is within the 2026 limit.
 
+```drawing
+id: FIG-REG-01319
+# Only the traditional deferral stays out of box 1
+text: A bar. Box 5, Medicare wages: $100,000: $84,000 (not deferred), $10,000 (Roth) and $6,000. Box 1 is the first two parts, $94,000. The dotted part is the traditional deferral.
+stack max=100000 Box 5, Medicare wages: $100,000
+- gray 84000 $84,000 ;; Not deferred
+- green 10000 $10,000 ;; Roth
+- (hatch) 6000 $6,000
+small Box 1 is the first two parts, $94,000. The dotted part is the traditional deferral.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00613">
@@ -756,6 +892,18 @@ In 2026, Eli, age 38, worked for Grizzly Inc. and then for Polar Co. His Forms W
   > This adds back all of the deferrals. Deferrals within the \$24,500 limit stay excluded from income.
 
 The limit on elective deferrals applies to Eli, not to each plan. His deferrals total \$10,000 + \$17,000 = \$27,000, which is \$2,500 over the \$24,500 limit, so wages are \$50,000 + \$70,000 + \$2,500 = \$122,500. Because the excess is not returned to him by April 15, 2027, it stays in the plan and will be taxed again when it is distributed.
+
+```drawing
+id: FIG-REG-01320
+# Each plan is under the limit, and Eli is over it
+text: A bar. His deferrals: $27,000: $10,000 (Grizzly's plan), $14,500 (Polar's plan), $2,500 and $24,500. Polar's plan took in $17,000. The part over the limit is added to his wages.
+stack max=27000 His deferrals: $27,000
+- gray 10000 $10,000 ;; Grizzly's plan
+- dark 14500 $14,500 ;; Polar's plan
+- green 2500 __$2,500__
+- (mark) 24500 $24,500
+small Polar's plan took in $17,000. The part over the limit is added to his wages.
+```
 
 </MultipleChoice>
 
@@ -788,6 +936,19 @@ Pia's basis in the shares is more than \$10,000. The draft return reports \$8,50
 
 Box 1a, \$5,000, goes on line 3b, with the \$3,500 from box 1b on line 3a to show how much of it is taxed at capital gain rates. Box 2a adds \$1,200 of long-term capital gain. The \$800 in box 3 reduces Pia's basis instead of being taxed, and the \$600 in box 12 is reported on line 2a but excluded. Gross income from the form is \$5,000 + \$1,200 = \$6,200.
 
+```drawing
+id: FIG-REG-01321
+# What each box adds to Pia's income
+text: Bars to compare. Counts: $6,200: $3,500 (box 1b, already in 1a), $1,500 (rest of box 1a) and $1,200 (box 2a). Does not count: $1,400: $800 (box 3) and $600 (box 12).
+stack max=6200 Counts: $6,200
+- dark 3500 $3,500 ;; Box 1b, already in 1a
+- dark 1500 $1,500 ;; Rest of box 1a
+- green 1200 $1,200 ;; Box 2a
+stack max=6200 Does not count: $1,400
+- (hatch) 800 $800 ;; Box 3
+- (hatch) 600 $600 ;; Box 12
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00615">
@@ -804,6 +965,17 @@ Ned's 2026 Form 1099-DIV from Sun Bear Securities reports \$2,000 of total ordin
   > This is the draft's figure, which taxes the nondividend distribution as a dividend. It is a return of capital up to Ned's basis.
 
 Box 1a, \$2,000, goes on line 3b, with the \$1,500 from box 1b on line 3a. The \$3,000 in box 3 is a return of capital: the first \$1,800 reduces Ned's basis to zero, and the other \$1,200 is long-term capital gain, because he has held the shares for more than a year. Gross income from the form is \$2,000 + \$1,200 = \$3,200, and Ned's basis in the shares is now zero.
+
+```drawing
+id: FIG-REG-01322
+# Once the basis is gone, the rest is gain
+text: Bars to compare. The nondividend distribution: $3,000: $1,800 (uses up his basis) and $1,200 (long-term gain). The ordinary dividends: $2,000: $2,000 (income).
+stack max=3000 The nondividend distribution: $3,000
+- gray 1800 $1,800 ;; Uses up his basis
+- green 1200 __$1,200__ ;; Long-term gain
+stack max=3000 The ordinary dividends: $2,000
+- green 2000 $2,000 ;; Income
+```
 
 </MultipleChoice>
 
@@ -826,6 +998,17 @@ Lena inherited Polar Co. stock from her uncle, who had bought it in 2009 for \$1
 
 Lena's basis is the \$40,000 fair market value at her uncle's death, so her gain is \$43,000 - \$40,000 = \$3,000. The gain is long-term automatically, even though she held the shares for less than six months. Because the broker did not report a basis, Lena reports the sale on Form 8949 as a long-term sale with basis not reported to the IRS (box E), entering the \$40,000 basis herself. The correction cuts the draft's gain by \$40,000 and changes its character.
 
+```drawing
+id: FIG-REG-01323
+# The uncle's gain is never taxed
+text: A bar. The price of the stock: $43,000: $12,000 (what he paid), $28,000 (rise in his lifetime) and $3,000 (gain). The first two parts make Lena's basis, $40,000. The last is her gain.
+stack max=43000 The price of the stock: $43,000
+- gray 12000 $12,000 ;; What he paid
+- dark 28000 $28,000 ;; Rise in his lifetime
+- green 3000 __$3,000__ ;; Gain
+small The first two parts make Lena's basis, $40,000. The last is her gain.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00617">
@@ -842,6 +1025,16 @@ In June 2026, Bea's mother gave her Grizzly Inc. stock worth \$14,000 that the m
   > This is the draft's figure, which treats the blank basis as zero. A noncovered security still has a basis, and the taxpayer must supply it.
 
 Gifted shares generally take the donor's basis and holding period. The shares were worth more than the mother's basis at the date of the gift, so no special loss rule applies: Bea's basis is \$10,000, her gain is \$16,000 - \$10,000 = \$6,000, and it is long-term because the holding period runs from 2009. She reports the sale on Form 8949 as a long-term sale with basis not reported to the IRS, entering the \$10,000 basis herself. The correction cuts the draft's gain by \$10,000 and changes its character.
+
+```drawing
+id: FIG-REG-01324
+# Bea is taxed on her mother's gain too
+text: A bar. The price of the stock: $16,000: $10,000 (her mother's basis), $4,000 (rise before the gift) and $2,000 (after it).
+stack max=16000 The price of the stock: $16,000
+- gray 10000 $10,000 ;; Her mother's basis
+- green 4000 $4,000 ;; Rise before the gift
+- green 2000 $2,000 ;; After it
+```
 
 </MultipleChoice>
 
@@ -908,6 +1101,17 @@ In 2010, Hank invested \$30,000 in the Kodiak Value Fund. Until 2020, he reinves
 
 Each reinvested distribution was taxed when paid and bought shares with a basis equal to the amount reinvested, so Hank's basis is \$30,000 + \$14,000 = \$44,000. The \$6,000 taken in cash was also taxed, but it bought nothing, so it does not affect basis. His gain is \$62,000 - \$44,000 = \$18,000, all long-term, because his last reinvestment was years before the sale. He reports the sale on Form 8949 as long-term with basis not reported to the IRS, entering the \$44,000 basis himself.
 
+```drawing
+id: FIG-REG-01325
+# The reinvested money was already taxed
+text: A bar. The price of the shares: $62,000: $30,000 (what Hank invested), $14,000 (reinvested) and $18,000 (gain). The $6,000 that he took in cash bought no shares, so it is not in the bar.
+stack max=62000 The price of the shares: $62,000
+- gray 30000 $30,000 ;; What Hank invested
+- dark 14000 $14,000 ;; Reinvested
+- green 18000 __$18,000__ ;; Gain
+small The $6,000 that he took in cash bought no shares, so it is not in the bar.
+```
+
 </MultipleChoice>
 
 #### Home Sales on Form 1099-S {/* #home-sales-on-form-1099-s */}
@@ -930,6 +1134,27 @@ Ron and Sue file jointly. In 2026 they sell the home they have owned and lived i
   > This uses the \$250,000 exclusion for a single filer. On a joint return where both spouses meet the use test, the exclusion is \$500,000.
 
 The amount realized is \$900,000 - \$50,000 = \$850,000, and the adjusted basis is \$250,000 + \$60,000 = \$310,000, so the gain is \$540,000. Both spouses meet the ownership and use tests, so they exclude \$500,000 and report \$40,000 of long-term capital gain on Form 8949 and Schedule D. Because they received a Form 1099-S, the sale belongs on the return in any case.
+
+```drawing
+id: FIG-REG-01326
+# What is left of $900,000 to tax
+text: A running total: Price, $900,000; selling costs, minus $50,000; bought for, minus $250,000; kitchen, minus $60,000; excluded, minus $500,000; taxable, $40,000.
+bridge h=400 $
+- (start) Price | 900000
+- Selling // costs | -50000
+- Bought // for | -250000
+- Kitchen | -60000
+- Excluded | -500000
+- (total) Taxable | 40000
+[phone]
+table | Amount
+- Price | $900,000
+- Selling costs | (50,000)
+- Bought for | (250,000)
+- Kitchen | (60,000)
+- Excluded | (500,000)
+- (total) Taxable | $40,000
+```
 
 </MultipleChoice>
 
@@ -996,6 +1221,16 @@ Nell writes novels full time. Box 2 of her 2026 Forms 1099-MISC reports royaltie
 
 Royalties on Nell's own novels come from her trade or business as a writer, so they move to Schedule C and are net earnings from self-employment: \$40,000 × 92.35% = \$36,940, and \$36,940 × 15.3% = \$5,652. The royalties from the inherited oil well come from property she holds as an investment, so they stay on Schedule E and bear no self-employment tax. The interest is investment income on Schedule B. Half of the self-employment tax, \$2,826, is an adjustment to income on Schedule 1.
 
+```drawing
+id: FIG-REG-01327
+# Her own novels are work, and the well is not
+text: A bar. Nell's royalties: $45,000: $40,000 (her novels: Schedule C, with self-employment tax) and $5,000 (the well). The well is an investment, so it goes on Schedule E.
+stack max=45000 Nell's royalties: $45,000
+- green 40000 $40,000 ;; Her novels: Schedule C, with self-employment tax
+- gray 5000 $5,000 ;; The well
+small The well is an investment, so it goes on Schedule E.
+```
+
 </MultipleChoice>
 
 ### Unemployment and Tax Refunds on Form 1099-G {/* #unemployment-and-tax-refunds-on-form-1099-g */}
@@ -1033,6 +1268,17 @@ Ivy's 2026 Form 1099-G reports \$4,000 of unemployment compensation in box 1 and
   > This is the draft's figure, which includes the whole refund. Only the part of the refund that reversed a deduction that reduced her tax is income.
 
 Unemployment compensation is fully taxable, so the \$4,000 in box 1 is income. Under the tax benefit rule, the \$1,800 refund is income only to the extent the 2025 deduction reduced tax: the lesser of the refund or the \$17,000 - \$15,750 = \$1,250 by which her itemized deductions exceeded the standard deduction. Her \$9,000 of taxes was far below the SALT cap, so the cap does not matter. Gross income from the form is \$4,000 + \$1,250 = \$5,250.
+
+```drawing
+id: FIG-REG-01328
+# Only part of the refund had saved Ivy any tax
+text: Bars to compare. How far itemizing beat the standard deduction: $1,250. The refund: $1,800: $1,250 (income) and $550 (not income).
+stack max=1800 How far itemizing beat the standard deduction
+- green 1250 $1,250
+stack max=1800 The refund: $1,800
+- green 1250 __$1,250__ ;; Income
+- (hatch) 550 $550 ;; Not income
+```
 
 </MultipleChoice>
 
@@ -1093,6 +1339,18 @@ Abe and Lin, who file jointly, have \$12,000 of slot machine winnings, reported 
 
 Gambling winnings are gross income in full, so Schedule 1 should show \$12,000. Losses are deductible only as an itemized deduction, at 90% starting in 2026 and limited to winnings: 90% × \$10,000 = \$9,000. Even with them, itemized deductions would be \$27,000, below the \$32,200 standard deduction, so the couple takes the standard deduction and gets no benefit from the losses. Correcting the draft raises AGI and taxable income by \$10,000.
 
+```drawing
+id: FIG-REG-01329
+# Even with the losses, itemizing falls short
+text: Bars to compare. The couple's itemized deductions: $27,000: $18,000 (other deductions) and $9,000 (90% of the losses). Their standard deduction: $32,200.
+stack max=32200 The couple's itemized deductions: $27,000
+- gray 18000 $18,000 ;; Other deductions
+- green 9000 $9,000 ;; 90% of the losses
+- (hatch) 5200
+stack max=32200 Their standard deduction
+- dark 32200 $32,200
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00629">
@@ -1109,6 +1367,23 @@ Cora, who files single, itemizes deductions for 2026. A Form W-2G reports \$8,00
   > This is the draft's figure, which deducts every dollar of losses. Starting in 2026 only 90% of losses count, and the deduction cannot exceed winnings.
 
 Gambling losses are an itemized deduction, and starting in 2026 only 90% of them count: 90% × \$12,000 = \$10,800. The deduction is then limited to the year's winnings, \$8,000, and the excess cannot be carried to another year. With \$30,000 of other itemized deductions, Cora still itemizes, so the correction lowers her deduction by \$4,000 and raises taxable income by the same amount.
+
+```drawing
+id: FIG-REG-01330
+# Two cuts come off Cora's losses
+text: A running total: Losses, $12,000; 10% that never counts, minus $1,200; over her winnings, minus $2,800; deducted, $8,000.
+bridge h=380 $
+- (start) Losses | 12000
+- 10% that // never counts | -1200
+- Over her // winnings | -2800
+- (total) Deducted | 8000
+[phone]
+table | Amount
+- Losses | $12,000
+- 10% that never counts | (1,200)
+- Over her winnings | (2,800)
+- (total) Deducted | $8,000
+```
 
 </MultipleChoice>
 
@@ -1160,6 +1435,16 @@ In 2026, the 401(k) plan of Kai's old employer sent his whole \$45,000 balance s
 
 Code G is a direct rollover, and moving money from a 401(k) plan to a traditional IRA is not taxable. It still goes on the return. The distribution came from an employer's plan, so it belongs with pensions and annuities: \$45,000 as the gross amount on line 5a, \$0 as the taxable amount on line 5b, and a check in the Rollover box. That way the return agrees with the IRS's copy of the form and shows why nothing is taxed.
 
+```drawing
+id: FIG-REG-01331
+# What Kai's Form 1040 shows
+text: Three entries under pensions and annuities on Form 1040. Line 5a, the gross amount, is $45,000. Line 5b, the taxable amount, is $0. The Rollover box is checked.
+doc Form 1040 ;; Pensions and annuities
+- Line 5a, gross amount | $45,000
+- Line 5b, taxable amount | __$0__
+- Box checked | Rollover
+```
+
 </MultipleChoice>
 
 #### A Wrong Form, and No Form {/* #a-wrong-form-and-no-form */}
@@ -1190,6 +1475,16 @@ In 2026, Kit, a self-employed gardener, is paid \$1,700 by Polar Co. for work at
   > The gross receipts are right, but the family does not file a form. Only a payer in a trade or business reports what it pays for services.
 
 Kit reports all of the pay on Schedule C, line 1: \$1,700 + \$2,600 + \$3,000 = \$7,300. The forms will show less. A business files a Form 1099-NEC when its payments for the year reach the threshold, \$2,000 for 2026, so Grizzly files and Polar does not. The family paid more than \$2,000, but for its own garden rather than a business, so it files nothing. The gap between the forms and the income is why a reviewer asks what a client was paid without a form.
+
+```drawing
+id: FIG-REG-01332
+# Only one of three customers sends a form
+text: A bar. Kit's gross receipts: $7,300: $1,700 (polar: under $2,000), $2,600 (Grizzly files a form) and $3,000 (a family: not a business).
+stack max=7300 Kit's gross receipts: $7,300
+- gray 1700 $1,700 ;; Polar: under $2,000
+- green 2600 __$2,600__ ;; Grizzly files a form
+- gray 3000 $3,000 ;; A family: not a business
+```
 
 </MultipleChoice>
 
@@ -1232,6 +1527,17 @@ Zoe exercised a stock option and later sold the shares for \$25,000. The broker'
 
 Which columns to use depends on what the broker told the IRS. If it reported a wrong basis, the taxpayer leaves that basis in place, enters the correction in the adjustment column, and gives code B, which says that the basis on the form is wrong: \$25,000 - \$12,000 - \$8,000 = \$5,000 of gain. If it reported no basis, there is nothing to correct, and the taxpayer enters the right one directly. Either way, the return starts from the figures that the IRS already has and shows how the gain follows from them.
 
+```drawing
+id: FIG-REG-01333
+# The line starts from the basis that the IRS has
+text: A line of Form 8949 with code B, which says that the basis on the form is wrong. Proceeds of $25,000, less the $12,000 basis that the broker reported, less an $8,000 adjustment for what was already taxed as wages, leave a gain of $5,000.
+doc Form 8949 ;; Code B: the basis on the form is wrong
+- Proceeds | $25,000
+- Basis, as the broker reported it | (12,000)
+- Adjustment, already taxed as wages | __(8,000)__
+- (total) Gain | $5,000
+```
+
 </MultipleChoice>
 
 #### From the Draft to Line 9 {/* #from-the-draft-to-line-9 */}
@@ -1272,6 +1578,28 @@ What total income should the corrected return show?
   > This leaves the \$12,000 in wages. Code DD is the cost of employer-sponsored health coverage, shown for information only.
 
 Each amount is sorted by what it is, not by the fact that a form shows it. Code DD is for information only. Qualified dividends are already inside ordinary dividends. A direct rollover from a 401(k) plan to a traditional IRA is reported but not taxed. Those three come out, \$43,800 in all. The fees go in, although nobody sent a form. Total income is \$140,000 - \$43,800 + \$2,500 = \$98,700. Profit from a side business also brings self-employment tax, and half of that tax reduces AGI, not total income.
+
+```drawing
+id: FIG-REG-01334
+# Three amounts come out, and one goes in
+text: A running total: Draft, $140,000; health plan cost, minus $12,000; dividends counted twice, minus $1,800; direct rollover, minus $30,000; side business, plus $2,500; corrected, $98,700.
+bridge h=400 min=80000 $
+- (start) Draft | 140000
+- Health plan // cost | -12000
+- Dividends // counted twice | -1800
+- Direct // rollover | -30000
+- Side // business | +2500
+- (total) Corrected | 98700
+small The columns start at $80,000.
+[phone]
+table | Amount
+- Draft | $140,000
+- Health plan cost | (12,000)
+- Dividends counted twice | (1,800)
+- Direct rollover | (30,000)
+- Side business | 2,500
+- (total) Corrected | $98,700
+```
 
 </MultipleChoice>
 
@@ -1355,6 +1683,18 @@ Wes, age 70, files single and itemizes deductions. His 2026 Form SSA-1099 shows 
 
 The \$4,200 of Medicare premiums withheld from Wes's benefits is part of his benefits and also a medical expense, so his medical expenses are \$7,000 + \$4,200 = \$11,200. Because AGI must be fixed before any deduction that depends on it, the floor is 7.5% × \$60,000 = \$4,500, and the deduction is \$11,200 - \$4,500 = \$6,700.
 
+```drawing
+id: FIG-REG-01335
+# Medical expenses and AGI were both too low
+text: Bars to compare. Draft: $7,000 of medical expenses: $4,275 (7.5% of $57,000) and $2,725 (deducted). Corrected: $11,200, with the premiums: $4,500 (7.5% of $60,000) and $6,700 (deducted).
+stack max=11200 Draft: $7,000 of medical expenses
+- gray 4275 $4,275 ;; 7.5% of $57,000
+- green 2725 $2,725 ;; Deducted
+stack max=11200 Corrected: $11,200, with the premiums
+- gray 4500 $4,500 ;; 7.5% of $60,000
+- green 6700 __$6,700__ ;; Deducted
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00633">
@@ -1389,6 +1729,17 @@ Mo bought shares of Panda Industries in 2009 for \$10,000. In March 2026, he rec
 
 Box 1a, \$1,500, is the only dividend. Box 3 is a return of capital: it is not income, but it reduces Mo's basis from \$10,000 to \$8,000. When he sells, his gain is \$15,000 - \$8,000 = \$7,000, long-term because he has held the shares since 2009, and he enters the \$8,000 basis himself on Form 8949 as a long-term sale with basis not reported to the IRS. Mo reports \$8,500 of income in all, \$10,000 less than the draft.
 
+```drawing
+id: FIG-REG-01336
+# The $2,000 is not taxed in March, but in October
+text: A bar. The price of the shares: $15,000: $8,000 (basis that is left), $2,000 (box 3) and $5,000 (rise since 2009). The gain is the last two parts, $7,000.
+stack max=15000 The price of the shares: $15,000
+- gray 8000 $8,000 ;; Basis that is left
+- dark 2000 $2,000 ;; Box 3
+- green 5000 $5,000 ;; Rise since 2009
+small The gain is the last two parts, $7,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00635">
@@ -1406,6 +1757,24 @@ Which of the following belongs on Schedule C, where it is subject to self-employ
 
 Schedule E is for rents and royalties from property the taxpayer holds as an investment, and that income is not subject to self-employment tax. Income moves to Schedule C when it comes from a trade or business: royalties a writer, artist, or inventor earns on his or her own work, or rent from property where the owner provides substantial services for the occupants' convenience. A bed and breakfast that serves meals provides those services, so its room charges go on Schedule C and bear self-employment tax.
 
+```drawing
+id: FIG-REG-01337
+# The same kind of income can go on either schedule
+text: A table. Royalties, Schedule C: a business: On a novel you wrote; Schedule E: an investment: On an oil well you inherited. Rent, Schedule C: a business: Rooms with daily meals; Schedule E: an investment: A duplex on one-year leases. Self-employment tax, Schedule C: a business: Yes; Schedule E: an investment: No.
+table | Schedule C: a business | Schedule E: an investment
+- Royalties | On a novel you wrote | On an oil well you inherited
+- Rent | __Rooms with daily meals__ | A duplex on one-year leases
+- Self-employment tax | Yes | No
+[phone]
+buckets
+- Schedule C: a business
+  - Royalties on a novel you wrote
+  - __Rooms with daily meals__
+- Schedule E: an investment
+  - Royalties on a well you inherited
+  - A duplex on one-year leases
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00636">
@@ -1422,6 +1791,16 @@ Rex, age 50 and single, itemizes deductions and has 2026 AGI of \$60,000. He pai
   > This treats the distributions as taxable so that the expenses become deductible. The exclusion is not elective: a distribution that pays qualified medical expenses is excluded, and those expenses are not deductible.
 
 An HSA distribution that pays qualified medical expenses is excluded from gross income, and the same expenses cannot also be deducted on Schedule A. Only the \$7,000 Rex paid from his checking account counts, and the floor is 7.5% × \$60,000 = \$4,500, so the deduction is \$2,500. The correction lowers itemized deductions by \$5,000, so the reviewer then compares the new total with the \$16,100 standard deduction.
+
+```drawing
+id: FIG-REG-01338
+# A bill that the HSA paid is not deducted again
+text: A bar. Rex's medical expenses: $12,000: $5,000 (paid by the HSA), $4,500 (7.5% of AGI) and $2,500 (deducted).
+stack max=12000 Rex's medical expenses: $12,000
+- (hatch) 5000 $5,000 ;; Paid by the HSA
+- gray 4500 $4,500 ;; 7.5% of AGI
+- green 2500 __$2,500__ ;; Deducted
+```
 
 </MultipleChoice>
 

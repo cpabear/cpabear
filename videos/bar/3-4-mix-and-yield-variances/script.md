@@ -3,7 +3,6 @@ number: 3.4
 title: A cheaper recipe: mix, yield, // and what a variance hides
 subtitle: Judge the decision, not the label
 bear: birthday-cake
-question: MCQ-BAR-00177
 ---
 
 ## The report says $1,400 saved (hook)
@@ -147,29 +146,6 @@ image currency-option-floor 1:1 w=380
 ```
 
 So favorable is just arithmetic. It doesn't mean good. Here are four that the exam likes. [b1] A favorable price variance. [b1a] Did somebody buy a lower grade? [b2] Fixed overhead came in under budget. [b2a] Or did somebody put off the maintenance? You'll pay for that later. [b3] The volume variance is favorable. [b3a] But is Grizzly making more than anybody wants to buy? [b4] And the crew beat the standard hours. [b4a] Did they rush, and will the bags come back?
-
-## A granola recipe (question)
-
-Here's one from the book. It's granola this time, and somebody swapped out some of the honey. You get both variances, and you have to say what they mean together. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Put the two halves back together
-[left 46]
-table June | Variance
-- @a Mix | $3,000 F
-- @b Yield | 4,500 U
-- (total) @c Quantity | $1,500 U
-[right]
-answers
-- @ok The cheaper blend needed more...
-- @x1 The cheaper blend saved... ;; Stops at the mix variance
-- @x2 Oats and honey cost less... ;; These are at standard prices
-- @x3 The blend matched the recipe... ;; Then there's no mix variance
-```
-
-[a] The cheaper blend saved $3,000 on the mix. [b] But it took more oats and honey to make the same granola, and that cost $4,500. [c] So all together, it's $1,500 the wrong way. [ok] The answer is the one that puts both halves together. The cheaper blend needed more input, and it cost $1,500 more. [x1] The one that says it saved $3,000 stops halfway, just like Grizzly's report. [x2] The one about prices can't be right, because mix and yield are both at standard prices. [x3] And if the blend had matched the recipe, there wouldn't be any mix variance.
 
 ## Where to go next (outro)
 

@@ -27,6 +27,17 @@ In the second half of Year 1, the operating cash flows of Kodiak Partners, a non
 
 For a nonissuer, AU-C 570 builds going concern into the audit from the start. When performing risk assessment procedures, the auditor considers whether conditions or events raise substantial doubt and whether management has made a preliminary evaluation. The auditor then evaluates management's evaluation and stays alert throughout the audit for new conditions, such as those the review of subsequent events may reveal. Kodiak's negative operating cash flows are the kind of condition the auditor would note at that first stage.
 
+```drawing
+id: FIG-AUD-01361
+# The question is asked first, and never closed
+text: A timeline. Risk assessment: First look. Management's evaluation: Is it sound? Subsequent events: Anything new? A period: Alert for new conditions all the way.
+timeline 0..10 pad=40
+- 0.6 w=300 Risk assessment ;; __First look__
+- 5 w=400 Management's evaluation ;; Is it sound?
+- 9.2 w=320 Subsequent events ;; Anything new?
+- span green 0.6..9.2 Alert for new conditions all the way
+```
+
 </MultipleChoice>
 
 ## What Management Must Disclose {/* #what-management-must-disclose */}
@@ -68,6 +79,20 @@ Grizzly Industries, an issuer, issues its December 31, Year 1, financial stateme
   > This applies the GAAP period to the auditor as well. AU-C 570 would use it for a nonissuer's auditor, but Grizzly is an issuer, so its auditor looks ahead at most one year beyond the balance sheet date.
 
 ASC 205-40 has management look ahead one year after the date the financial statements are issued, and that holds for an issuer's management too: March 5, Year 3, for Grizzly. PCAOB AS 2415 sets the auditor's own period at a reasonable period not to exceed one year beyond the date of the financial statements being audited: December 31, Year 2. The auditor still evaluates whether management's disclosures, which follow the GAAP period, are adequate. Neither period runs from the report date.
+
+```drawing
+id: FIG-AUD-01362
+# Management and the auditor look ahead to different dates
+text: A timeline. March 5: Issued. December 31. March 5. A period: Management: one year from issue. A period: Auditor: at most a year from the balance sheet.
+timeline 0..17 pad=0
+- year gray 0..12 Year 2
+- year gray 12..17 Year 3
+- 2.17 w=300 March 5 ;; Issued
+- 12 w=260 December 31
+- 14.17 ^ w=260 March 5
+- span green 2.17..14.17 Management: one year from issue
+- span gray row=2 0..12 Auditor: at most a year from the balance sheet
+```
 
 </MultipleChoice>
 
@@ -132,6 +157,17 @@ To repay a \$4,000,000 loan due in six months that raises substantial doubt abou
 
 Management's plans alleviate substantial doubt only if it is probable that they will be effectively implemented and probable that, once implemented, they will mitigate the conditions within the look-ahead period. For a plan to sell assets, the auditor asks whether the assets are marketable, whether any restriction prevents the sale, and whether the proceeds will be enough. The center is free of liens, and a binding contract at \$4,600,000 that closes next month answers the other two questions: a buyer is committed, and the proceeds cover the \$4,000,000 loan before it is due. An appraisal, a board authorization, and management's representation each fall short of a commitment.
 
+```drawing
+id: FIG-AUD-01363
+# The cash comes in first, and it is enough
+text: A timeline. Today. The sale closes: $4,600,000 in. The loan is due: $4,000,000 out. A period: The cash is there, with $600,000 to spare.
+timeline 0..7 pad=40
+- 0 w=260 Today
+- 1 w=300 The sale closes ;; __$4,600,000 in__
+- 6 w=300 The loan is due ;; $4,000,000 out
+- span green 1..6 The cash is there, with $600,000 to spare
+```
+
 </MultipleChoice>
 
 ## Support from an Owner or Parent {/* #support-from-an-owner-or-parent */}
@@ -152,6 +188,18 @@ To alleviate substantial doubt about Cub Entertainment's ability to continue as 
   > Marketable securities are liquid, and unpledged ones are free of other claims. At \$1,200,000, they exceed the \$800,000 of projected shortfalls, which is evidence of ability.
 
 Support from an owner or parent mitigates conditions only if the supporter both intends and is able to provide it, so the auditor needs evidence of each. The signed letter, which the auditor may confirm with her directly, shows intent. Ability comes from the supporter's own financial position: liquid resources free of other demands. \$1,200,000 of unpledged marketable securities covers the \$800,000 of projected shortfalls; \$3,000,000 of real estate pledged on other loans does not, because it is neither liquid nor free. Management's representations add to the evidence but cannot replace it.
+
+```drawing
+id: FIG-AUD-01364
+# The larger asset is the weaker evidence
+text: Bars to compare. Shortfalls to cover: $800,000. Her marketable securities: $1,200,000 (free, and quick to sell). Her real estate: $3,000,000 (pledged on other loans, and slow to sell).
+stack max=3000000 Shortfalls to cover
+- gray 800000 $800,000
+stack max=3000000 Her marketable securities
+- green 1200000 $1,200,000 ;; __Free, and quick to sell__
+stack max=3000000 Her real estate
+- (hatch) 3000000 $3,000,000 ;; Pledged on other loans, and slow to sell
+```
 
 </MultipleChoice>
 
@@ -174,6 +222,15 @@ The auditor of Sloth Security, a nonissuer, concludes that substantial doubt abo
 
 When substantial doubt remains and the disclosure is adequate, the opinion is not modified. The nonissuer report adds a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" (the AICPA illustration says "Company's"). The section uses the terms "substantial doubt" and "going concern," avoids conditional language, refers to the note that describes the conditions and management's plans, and closes by stating that the opinion is not modified with respect to this matter. It draws attention to an uncertainty rather than predicting how it will turn out.
 
+```drawing
+id: FIG-AUD-01365
+# The section states the doubt and leaves the opinion alone
+text: A sample going concern section. Its heading is Substantial Doubt About the Company's Ability to Continue as a Going Concern. It says that substantial doubt exists, points to the note on the conditions and management's plans, and ends by saying that the opinion is not modified with respect to this matter.
+doc Substantial Doubt About the Company's Ability to Continue as a Going Concern
+- The note on this matter describes the conditions and management's plans, and states that __substantial doubt__ exists about the Company's ability to continue as a going concern. |
+- __Our opinion is not modified__ with respect to this matter. |
+```
+
 </MultipleChoice>
 
 ## Other Outcomes {/* #other-outcomes */}
@@ -194,5 +251,20 @@ In November, Year 1, the board of Bear Co., a nonissuer, approved a plan of liqu
   > When the statements use the going concern basis and the auditor judges that basis inappropriate, as it is once liquidation is imminent, the auditor expresses an adverse opinion.
 
 Once liquidation is imminent, the going concern basis no longer fits: the statements belong on the liquidation basis, and the auditor typically reports on them with an emphasis-of-matter paragraph about the basis. Bear's management used the going concern basis anyway. When the statements use the going concern basis but the auditor judges that basis inappropriate, the auditor expresses an adverse opinion, however complete the notes are. A going concern section is for statements properly on the going concern basis with adequately disclosed substantial doubt, and a qualified opinion fits inadequate disclosure whose effect is material but not pervasive. Bear's number of employees does not affect the answer.
+
+```drawing
+id: FIG-AUD-01366
+# Full notes cannot repair the wrong basis
+text: A table. Substantial doubt, Basis used: Going concern; Opinion: Unmodified. Liquidation is imminent, Basis used: Liquidation; Opinion: Unmodified. Liquidation is imminent: Bear, Basis used: Going concern; Opinion: Adverse.
+table Where the company stands | Basis used | Opinion
+- Substantial doubt | Going concern | Unmodified
+- Liquidation is imminent | Liquidation | Unmodified
+- (total) Liquidation is imminent: Bear | __=yellow Going concern__ | Adverse
+[phone]
+table | Basis used | Opinion
+- Substantial doubt | Going concern | Unmodified
+- About to liquidate | Liquidation | Unmodified
+- (total) About to liquidate: Bear | Going concern | __=yellow Adverse__
+```
 
 </MultipleChoice>

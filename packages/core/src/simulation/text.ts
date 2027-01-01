@@ -18,6 +18,7 @@ import {
   reviewSegments,
 } from "./responses";
 import { plainText } from "./markup";
+import { whyText } from "./why";
 import type {
   DocBlock,
   GridBlock,
@@ -130,7 +131,7 @@ function answersText(section: AnswerSection, prefix: string): string {
     return section.rows
       .map(({ label, answer, why }, i) => {
         const name = section.heading === "Cell" ? `${prefix}${label}` : `Passage ${i + 1}`;
-        return `- ${name}: ${plainText(answer)}. Why: ${plainText(why)}`;
+        return `- ${name}: ${plainText(answer)}. Why: ${whyText(why)}`;
       })
       .join("\n");
   }
@@ -141,7 +142,7 @@ function answersText(section: AnswerSection, prefix: string): string {
           ["Account", "Debit", "Credit"],
           ...section.lines.map(({ account, debit, credit }) => [account, debit, credit]),
         ]);
-  return [`Journal entry ${section.number}:`, entry, ...section.why.map(plainText)].join("\n\n");
+  return [`Journal entry ${section.number}:`, entry, ...section.why.map((block) => whyText([block]))].join("\n\n");
 }
 
 /** The whole simulation: exhibits, task, and answers. */

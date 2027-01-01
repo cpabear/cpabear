@@ -165,26 +165,6 @@ small @sm Before the bank's fee and the trust's exemption
 
 So here's the same $60,000, under four agreements. [a1] If it all has to go to Clara, she's taxed. [a2] If the bank can hold some back, she's taxed on what she gets, [sm] and the trust is taxed on the rest. [a3] If Ruth picks who gets it, [b3] Ruth is taxed on everything. [a4] And if she can take it all back, it's the same. So ask two questions, in this order. Did the grantor keep a string? If so, you're done. If not, follow the money. Did it go out, or did it stay?
 
-## One from the book (question)
-
-Here's one from the chapter. Alex sets up a trust, and a bank runs it. There are four versions of the agreement, and in only one of them, Alex is taxed on the income. Look for a string, and look at who's holding it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one of these is a string
-[left 64]
-answers
-- @ok Income may be accumulated and later paid to Alex's wife ;; Income that may go to a spouse counts
-- @x1 Alex keeps a reversion worth 3% of the trust's value ;; It has to be worth more than 5%
-- @x2 All income must be paid currently to Alex's adult son ;; He is not Alex, and not his spouse
-- @x3 The bank may sell trust assets and reinvest the proceeds ;; That is a trustee's ordinary job
-[right]
-image paper-mill 1:1 w=380
-```
-
-It's the one about his wife. [ok] She hasn't been paid anything yet, and maybe she never will be. But the income may go to her, so that's a string, and Alex is taxed. Now the others. [x1] A reversion means that the property could come back to him. But this one's worth 3%, and it has to be more than 5%. [x2] The income that has to go to his son is really gone. A son isn't a spouse, so here, the son is taxed. [x3] And a bank that sells some stocks and buys others is just doing a trustee's job.
-
 ## Where to go next (outro)
 
 [links] So before you tax a trust, read the agreement, and look for strings. [next] In the next video, Ruth has let go, and the bank has its receipts for the year. We'll work out how much of Clara's check is taxable income. [date] Thanks for listening.

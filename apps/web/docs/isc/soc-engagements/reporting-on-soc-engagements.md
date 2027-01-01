@@ -5,7 +5,7 @@ description: "SOC reports: opinions, carve-out and inclusive methods, CUECs, and
 
 # Reporting on SOC Engagements
 
-<Picture name="report" />
+<Picture name="user-auditor-reads-report" />
 
 All the planning and testing in a SOC engagement ends in a report, and the report is what users actually read. A user auditor deciding how much to rely on a payroll processor, or a customer deciding whether to trust a cloud provider with its data, will look first at the opinion, then at the system description, and then at the exceptions in the test results. The service auditor has to put each of those pieces together correctly.
 
@@ -21,7 +21,7 @@ This chapter covers how complementary user entity controls and subservice organi
 - **The service auditor's report** explains that the description includes CUECs, that the service auditor did not evaluate them, and that the control objectives or criteria can be achieved only if user entities perform them.
 - **The opinion itself is conditioned on them.** It says, in effect, that the controls were suitably designed (and, in a Type 2 report, operated effectively) to achieve the objectives **if** user entities applied the complementary controls assumed in the design.
 
-<Picture name="review-talk" />
+<Picture name="your-half-of-the-lock" />
 
 The existence of CUECs does not cause a modified opinion; nearly every SOC report has them. Their effect falls on the users. A user auditor relying on a SOC 1® report must consider whether the client actually performs the CUECs relevant to its audit, and a SOC 2® user should check the same for its own operations.
 
@@ -58,6 +58,16 @@ Bear Co.'s SOC 1® Type 2 report, which contains an unmodified opinion, lists a 
   > The controls achieve the related control objective only if user entities perform the CUEC. Grizzly does not, so its auditor cannot use the report as planned and must obtain other evidence.
 
 A SOC 1® opinion is conditioned on user entities applying the complementary controls assumed in the system's design. A user auditor relying on the report must therefore obtain evidence that its client performs the CUECs relevant to the audit. Grizzly stopped reconciling payroll registers in March, so Bear Co.'s controls alone do not achieve the related control objective for Grizzly, and its auditor cannot use the report to reduce control risk for payroll as planned. The auditor plans other procedures instead, such as more extensive substantive tests of payroll expense. Bear Co.'s report and opinion are unaffected.
+
+```drawing
+id: FIG-ISC-00653
+# The opinion counts on both controls, and one has stopped
+text: Two bars on one time line. Bear Co.'s own controls are covered by the unmodified opinion for the whole time. The control that the opinion assumes at Grizzly, the reconciliation of payroll registers, stops in March.
+timeline 0..12
+- 2.5 w=420 March ;; Grizzly stops // reconciling
+- span gray 0..12 Bear Co.'s controls: covered by the opinion
+- span row=2 green 0..2.5 Grizzly's part
+```
 
 </MultipleChoice>
 
@@ -129,13 +139,23 @@ Bear Co.'s SOC 2® Type 2 report presents Kingfisher Industries, its hosting pro
 
 Under the carve-out method, Kingfisher's controls are excluded from the examination: the description identifies Kingfisher, describes its services, and lists the CSOCs, the scope section states that Kingfisher's controls were not evaluated, and the opinion is conditioned on the CSOCs operating as assumed, as well as on user entities applying the CUECs. Neither condition modifies the opinion. Bear Co.'s customers must check that they perform the CUECs and obtain separate assurance about Kingfisher, usually from Kingfisher's own SOC report.
 
+```drawing
+id: FIG-ISC-00654
+# The opinion rests on three parties but tests only one
+text: Bear Co.'s customers: CUECs: assumed. Bear Co.: Its own controls: tested. Kingfisher: CSOCs: assumed.
+cards h=210
+- ![laptops] Bear Co.'s customers ;; CUECs: __assumed__
+- ![office] Bear Co. ;; Its own controls: // tested
+- ![servers] Kingfisher ;; CSOCs: __assumed__
+```
+
 </MultipleChoice>
 
 ---
 
 ## Types of Opinions and Report Modifications {/* #types-of-opinions-and-report-modifications */}
 
-<Picture name="audit" />
+<Picture name="three-opinions-on-trial" />
 
 In a SOC 1® or SOC 2® report, the service auditor's opinion addresses the same matters as management's assertion: (1) the description (fairly presented in SOC 1®, or presented in accordance with the description criteria in SOC 2®), (2) the suitability of design of the controls, and, in a Type 2 report, (3) their operating effectiveness throughout the period.
 
@@ -151,9 +171,9 @@ id: FIG-ISC-00157
 # In a Type 2 report, the opinion adds a third matter
 text: The three matters that a service auditor's opinion addresses. The description: does it present the system fairly (SOC 1), or in accordance with the description criteria (SOC 2)? The design: would the controls work? The operation, only in a Type 2 report: did the controls work throughout the period?
 cards h=210
-- ![typing] The description ;; Does it present the // system fairly?
+- ![owner-writes-the-story] The description ;; Does it present the // system fairly?
 - ![bike-design] The design ;; Would the controls // do their job?
-- ![factory-machine] The operation ;; Did they, all period? // __Type 2 only__
+- ![samples-through-the-year] The operation ;; Did they, all period? // __Type 2 only__
 ```
 
 The causes of modification and their usual results:
@@ -165,7 +185,7 @@ The causes of modification and their usual results:
 | Deviations show that controls did not operate effectively enough to achieve an objective or meet a criterion (Type 2 only) | Qualified or adverse |
 | A scope limitation prevents the service auditor from obtaining sufficient evidence | Qualified or disclaimer, depending on pervasiveness |
 
-<Picture name="lost-records" />
+<Picture name="wrong-or-unknown" />
 
 Keep the two pervasive outcomes apart. An **adverse** opinion means the service auditor obtained the evidence, and it shows that the description or the controls fail to meet the criteria with pervasive effects; a **disclaimer** means the service auditor could not obtain enough evidence to form an opinion at all. Pervasive control failures that the evidence documents call for an adverse opinion, not a disclaimer.
 
@@ -197,6 +217,19 @@ In Polar Inc.'s SOC 2® Type 2 examination, the service auditor obtained all the
   > When controls fail to meet the criteria and the effects are both material and pervasive, the opinion on operating effectiveness is adverse.
 
 The type of modified opinion depends on the cause and on pervasiveness. Controls that fail to meet the criteria, through design deficiencies or operating deviations, lead to a qualified opinion when the problem is confined to one or a few criteria and an adverse opinion when it is material and pervasive. A disclaimer is reserved for scope limitations whose possible effects are pervasive. Polar's failures span access, change management, and monitoring and leave most of the criteria unmet, so the opinion on operating effectiveness is adverse, with a paragraph before the opinion describing the reasons.
+
+```drawing
+id: FIG-ISC-00655
+# The cause and its reach choose the opinion together
+text: A table. The controls failed, One or a few criteria: Qualified; Pervasive: Adverse. The evidence is missing, One or a few criteria: Qualified; Pervasive: Disclaimer.
+table | One or a few criteria | Pervasive
+- The controls failed | Qualified | __Adverse__
+- The evidence is missing | Qualified | Disclaimer
+[phone]
+table | Confined | Pervasive
+- Controls failed | Qualified | __Adverse__
+- Evidence missing | Qualified | Disclaimer
+```
 
 </MultipleChoice>
 
@@ -319,6 +352,17 @@ Polar Inc.'s security manager must review and sign off on a report of privileged
 
 Each entry in the description of tests gives the criterion, the control, the test performed, and the results. The test performed states the nature of the test (inquiry, observation, inspection, or reperformance) and its extent, such as the number of items tested. Inquiry alone never supports a conclusion that a control operated effectively, a policy shows only the design, and a representation is not a test, so only the inquiry combined with inspection of a sample from across the year supports "No exceptions noted."
 
+```drawing
+id: FIG-ISC-00656
+# What it takes to write "No exceptions noted"
+text: Questions in order. Is it the service auditor's own test? If no: Management's representation. Does it show the reviews took place? If no: The policy: design only. Is there more than inquiry? If no: Asking the manager. At the end: Inquiry, and sign-offs for 10 weeks.
+fork
+- Is it the service auditor's own test? | No > Management's representation
+- Does it show the reviews took place? | No > The policy: design only
+- Is there more than inquiry? | No > Asking the manager
+- (end) Inquiry, and sign-offs for 10 weeks
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00795">
@@ -336,6 +380,23 @@ Each week, Polar Inc.'s identity team compares HR's list of terminated employees
 
 The four tests of controls are inquiry (asking), observation (watching the control being performed), inspection (examining documents, records, or settings), and reperformance (performing the control independently). Here the service auditor repeated the identity team's comparison on its own, so the test performed column would read something like "Reperformed the comparison of terminated employees to active accounts for a sample of 5 weeks." Reperformance gives direct evidence that the control achieved its purpose, rather than evidence that someone signed off on it.
 
+```drawing
+id: FIG-ISC-00657
+# Who makes the comparison tells the tests apart
+text: A table. Inquiry, The identity team: Explains the comparison; The service auditor: Asks. Observation, The identity team: Makes it; The service auditor: Watches. Inspection, The identity team: Made it earlier; The service auditor: Reads the record. Reperformance, The identity team: Made it earlier; The service auditor: Makes it again.
+table Test | The identity team | The service auditor
+- Inquiry | Explains the comparison | Asks
+- Observation | Makes it | Watches
+- Inspection | Made it earlier | Reads the record
+- __Reperformance__ | Made it earlier | __Makes it again__
+[phone]
+table Test | The team | The auditor
+- Inquiry | Explains it | Asks
+- Observation | Makes it | Watches
+- Inspection | Made it | Reads the record
+- Reperformance | Made it | __Makes it again__
+```
+
 </MultipleChoice>
 
 ### Results With and Without Exceptions {/* #results-with-and-without-exceptions */}
@@ -346,7 +407,7 @@ The four tests of controls are inquiry (asking), observation (watching the contr
 | CC7.2 | Security events are monitored with a SIEM tool that alerts on anomalies | Inspected the SIEM alert rules and, for a sample of 25 days, evidence that alerts were reviewed | No exceptions noted |
 | CC6.2 | Access is removed within 24 hours of an employee's termination | Inspected access removal records for a sample of 30 employees terminated during the period | **Exception noted:** For 3 of the 30 terminations sampled, access was removed 2 to 5 days after termination |
 
-<Picture name="leaving" />
+<Picture name="twenty-four-of-twenty-five" />
 
 When an exception is found, the results should state **how many items were tested** and the **number and nature of the deviations**, factually and without minimizing them. The service auditor also investigates the cause of each deviation and considers its effect on whether the criterion was met; that evaluation shapes the opinion. [Evaluating SOC 2® Controls](./evaluating-soc-2-controls.md#writing-the-test-result) works through that evaluation and writes results for exceptions that do and do not change the opinion.
 
@@ -401,7 +462,7 @@ SOC reports are commonly organized in the sections below. The numbering is conve
 | **IV** | Control Objectives, Controls, and Tests | The control objectives and related controls; in a Type 2 report, the tests of controls and results |
 | **V** | Other Information (optional) | Information from management not covered by the opinion, such as responses to exceptions |
 
-<Picture name="locked-files" />
+<Picture name="readers-by-name" />
 
 The service auditor's report in Section I ends by restricting its use to the specified parties: management of the service organization, user entities of the system (as of the date, in a Type 1 report, or during some or all of the period, in a Type 2 report), and the auditors who audit those user entities' financial statements. These parties are expected to understand the system well enough to consider the report, together with information about the user entities' own controls, in assessing the risks of material misstatement. Prospective customers are not among them, unlike in a SOC 2® report, whose specified parties may include prospective user entities.
 
@@ -510,11 +571,21 @@ In Section V, other information, of Bear Co.'s SOC 2® Type 2 report, management
 
 The service auditor reads the other information for material inconsistencies with the description and the test results, and for material misstatements of fact, and asks management to correct any it finds. Bear Co.'s claim of no security incidents contradicts the incident disclosed in its own description. Because the opinion does not cover Section V, management's refusal does not lead to a modified opinion. Instead the service auditor considers further action: describing the inconsistency in its report, withholding the report, or withdrawing from the engagement, usually after consulting legal counsel.
 
+```drawing
+id: FIG-ISC-00658
+# A false claim outside the opinion cannot modify it
+text: Questions in order. Will management correct Section V? If yes: The problem is gone. Does the opinion cover Section V? If yes: Modify the opinion. At the end: Describe it, withhold, or withdraw.
+fork
+- Will management correct Section V? | Yes > The problem is gone
+- Does the opinion cover Section V? | Yes > Modify the opinion
+- (end) Describe it, withhold, or withdraw
+```
+
 </MultipleChoice>
 
 #### Additional Subject Matter and Criteria {/* #additional-subject-matter-and-criteria */}
 
-<Picture name="hospital" />
+<Picture name="extra-topic-attached" />
 
 Some users want assurance on more than the Trust Services Criteria cover. A health insurer may want to know how a claims processor's controls address the requirements of the HIPAA Security Rule; a cloud customer may ask about the Cloud Security Alliance's Cloud Controls Matrix. Rather than arrange a separate engagement, a service organization can expand its SOC 2® examination to address **additional subject matter** or **additional criteria**, a report often called **SOC 2+**.
 
@@ -541,7 +612,7 @@ A service organization can expand its SOC 2® examination to address additional 
 
 ### The Service Auditor's Report {/* #the-service-auditors-report */}
 
-<Picture name="checklist" />
+<Picture name="report-anatomy" />
 
 Deciding the appropriate form and content of the report comes down to including the right elements. A SOC 2® Type 2 report from the service auditor typically contains:
 
@@ -573,6 +644,21 @@ Polar Inc. receives both a SOC 2® Type 2 report and a SOC 3® report from Honey
 
 A SOC 3® report covers the same system and criteria as a SOC 2® report but is written for general use, so it can be posted on a website. It contains the service auditor's opinion, management's assertion, and a brief description of the system and its boundaries. It leaves out what makes a SOC 2® report a restricted-use document: the detailed description of the system, including CUECs and subservice organization details, and the service auditor's description of the tests of controls and their results.
 
+```drawing
+id: FIG-ISC-00659
+# A SOC 3 report leaves out what an expert needs
+text: In both reports: The opinion; Management's assertion; The system and its boundaries. Only in SOC 2: The detailed description; Customers' and vendors' controls; Tests and their results.
+buckets
+- In both reports
+  - The opinion
+  - Management's assertion
+  - The system and its boundaries
+- Only in SOC 2
+  - The detailed description
+  - Customers' and vendors' controls
+  - __Tests and their results__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00803">
@@ -589,6 +675,18 @@ In September, Year 2, Grizzly Inc. reads Polar Inc.'s SOC 2® Type 2 report for 
   > The tests show what the service auditor did during Year 1 and what it found. They do not warn about relying on the results for later periods.
 
 Every SOC 2® service auditor's report includes a section on inherent limitations. It notes that the description serves the common needs of a broad range of users, that any system of internal control has inherent limitations, including the possibility of human error and the circumvention of controls, and that projecting any conclusions about the controls to future periods is subject to the risk that controls may become inadequate because of changes in conditions or that the degree of compliance with policies or procedures may deteriorate. Polar's Type 2 opinion covers Year 1 only; Grizzly needs other evidence about Polar's controls since then.
+
+```drawing
+id: FIG-ISC-00660
+# The opinion stops eight months before Grizzly reads it
+text: A timeline. September: Grizzly reads the report. A period: Covered by the opinion. A period: No evidence yet.
+timeline 0..20
+- year gray 0..12 Year 1
+- year gray 12..20 Year 2
+- 20 w=340 September ;; Grizzly reads // the report
+- span green 0..12 Covered by the opinion
+- span gray 12..20 No evidence yet
+```
 
 </MultipleChoice>
 
@@ -651,6 +749,18 @@ In Kodiak Corp.'s SOC 2® Type 2 examination for the year ended March 31, Year 2
 
 A service auditor's report is dated no earlier than the date on which the service auditor has obtained sufficient appropriate evidence to support its opinion, including management's final description and written assertion and the review of the engagement documentation. The last of those arrived on May 16, Year 2. The report can be dated that day or later, up to when Kodiak wants it, and management's written representations carry the same date as the report, so they cover events through the end of the service auditor's work.
 
+```drawing
+id: FIG-ISC-00661
+# The last piece of evidence sets the earliest date
+text: A timeline. March 31: The period ends. May 6: Tests finished. May 12: Review finished. May 16: Final description and signed assertion. May 31: Wanted by Kodiak.
+timeline 0..4
+- 0 w=320 March 31 ;; The period ends
+- 1 w=320 May 6 ;; Tests finished
+- 2 w=320 May 12 ;; Review finished
+- 3 w=320 __May 16__ ;; Final description // and signed assertion
+- 4 w=320 May 31 ;; Wanted by Kodiak
+```
+
 </MultipleChoice>
 
 #### What a Type 1 Report Leaves Out {/* #what-a-type-1-report-leaves-out */}
@@ -678,6 +788,17 @@ Sun Bear Co.'s SOC 1® Type 1 report as of September 30, Year 2, has an unmodifi
 
 A Type 1 report addresses the description and the suitability of design of controls as of a date, and it states that the service auditor performed no procedures regarding operating effectiveness and expresses no opinion on it. A user auditor who plans to reduce control risk needs evidence that the controls operated effectively during the period under audit, which a Type 2 report covering a period that overlaps Grizzly's year would provide. Grizzly's auditor can use the Type 1 report to understand Sun Bear's controls, but before reducing control risk it needs other evidence, such as a later Type 2 report or its own tests of the controls.
 
+```drawing
+id: FIG-ISC-00662
+# One day of design cannot cover a year of reliance
+text: A timeline. January 1. September 30: Type 1: design, on this day alone. December 31. A period: What the auditor needs: controls that worked all year.
+timeline 0..12
+- 0 January 1
+- 9 w=420 __September 30__ ;; Type 1: design, // on this day alone
+- 12 December 31
+- span gray 0..12 What the auditor needs: controls that worked all year
+```
+
 </MultipleChoice>
 
 ### SOC 1® and SOC 2® Compared {/* #soc-1-and-soc-2-compared */}
@@ -689,6 +810,8 @@ A Type 1 report addresses the description and the suitability of design of contr
 | **Primary users** | User auditors and user entity management | User entities and other specified parties: customers, business partners, regulators |
 | **Use** | Restricted (Type 1 and Type 2) | Restricted (Type 1 and Type 2); SOC 3® is the general-use alternative |
 | **Supports a financial statement audit?** | Yes, directly | Not designed to; it addresses operational and compliance concerns |
+
+<Picture name="two-reports-two-readers" />
 
 **Example:** **Kingfisher Industries** runs its accounting on a cloud ERP application and receives two reports from the provider. Its external auditor uses the **SOC 1®** report to evaluate controls relevant to financial reporting, such as controls over automated calculations, interfaces, and changes to the application. Kingfisher's IT governance team uses the **SOC 2®** report to evaluate the provider's security, availability, and confidentiality controls.
 
@@ -810,6 +933,20 @@ Bear Co.'s SOC 2® Type 2 report presents Kingfisher Industries by the carve-out
 
 Under the carve-out method, the description identifies Kingfisher, describes its services, and lists the CSOCs; the scope section states that Kingfisher's controls were excluded and not evaluated; and the opinion is conditioned on the CSOCs operating as assumed. None of this is a modification. Because Bear Co.'s own controls, including its monitoring of Kingfisher, met the criteria, the opinion is unmodified, and users look to Kingfisher's own report for assurance about Kingfisher's controls.
 
+```drawing
+id: FIG-ISC-00663
+# A choice of scope is not a lack of evidence
+text: A table. Why there is no test, Carve-out: Management leaves Kingfisher out; Scope limitation: The evidence cannot be had. The report says, Carve-out: Kingfisher is excluded; Scope limitation: Why evidence is missing. The opinion, Carve-out: Unmodified; Scope limitation: Qualified or disclaimed.
+table | Carve-out | Scope limitation
+- Why there is no test | Management leaves Kingfisher out | The evidence cannot be had
+- The report says | Kingfisher is excluded | Why evidence is missing
+- (total) The opinion | __Unmodified__ | Qualified or disclaimed
+[phone]
+table | Carve-out | Scope limitation
+- Not tested because | Kingfisher is left out | Evidence is missing
+- (total) Opinion | __Unmodified__ | Qualified or disclaimed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00811">
@@ -911,6 +1048,17 @@ In Polar Inc.'s SOC 2® Type 2 examination, 2 of 40 sampled production changes w
   > The results report both exceptions factually, while the opinion stays unmodified because the weekly review means CC8.1 was still met.
 
 Two rules combine. The results must state the number of items tested and the number and nature of the deviations: here, for 2 of the 40 changes sampled, the change was deployed without the required second approval. And a deviation modifies the opinion only if, considering all the evidence, including other controls that address the same criterion, the criterion was not met. The weekly review of all deployments caught both changes, so CC8.1 was met and the opinion is unmodified. A Type 2 report often contains exceptions alongside an unmodified opinion.
+
+```drawing
+id: FIG-ISC-00664
+# What the first control missed, the second one caught
+text: Bars to compare. Approval before deployment: 38 approved and 2 missed (exceptions in the results). Weekly review of every deployment: All 40, with both misses caught (CC8.1 is met).
+stack max=40 Approval before deployment
+- gray 38 38 approved
+- green 2 2 missed ;; Exceptions in the results
+stack max=40 Weekly review of every deployment
+- gray 40 All 40, with both misses caught ;; CC8.1 is met
+```
 
 </MultipleChoice>
 

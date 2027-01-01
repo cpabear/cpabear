@@ -157,31 +157,6 @@ image loss-inside 1:1 w=360
 
 So here's the order. [r1] First, look at who's renting. [r1b] Net rent from your own business stays out of the pile. [r2] Then net everything that's passive. [r2b] The income covers the losses. [r3] If there's a rental that the owner helps to manage, use the allowance, [r3b] on what's left. [r4] And split the rest among the losses, [r4b] by their size. Never give a share to an activity that made money.
 
-## One from the book (question)
-
-Here's one from the chapter. Kerry has three activities, and only one of them made money. It asks for the part that belongs to Activity B. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# B made three quarters of the losses
-[left 58]
-table Kerry's activities | Amount
-- @a1 Losses from B and C | $60,000
-- @a2 Income from A | (20,000)
-- (total) @a3 Losses that wait | $40,000
-- @a4 B's share, $45,000 of the $60,000 | 75%
-- @a5 Waiting for B | $30,000
-[right]
-answers
-- @ok $30,000
-- @x1 $25,000 ;; Gives B all of A's income
-- @x2 $40,000 ;; Gives B the whole net loss
-- @x3 $45,000 ;; Never nets anything
-```
-
-[a1] B and C lost $60,000 between them, [a2] and A's income covers $20,000 of it. [a3] So $40,000 waits. [a4] B lost $45,000 of the $60,000, and that's 75%. [a5] So B's part is 75% of $40,000, [ok] which is $30,000. Now the wrong answers. [x1] $25,000 uses all of A's income on B, and leaves nothing for C. [x2] $40,000 puts the whole net loss on B. [x3] And $45,000 is just B's loss, with nothing covered at all.
-
 ## Where to go next (outro)
 
 [links] So the next time a rental looks like an easy way out, ask who the tenant is. [next] In the next video, somebody has already done all of this for you, and they've done some of it wrong. We'll check a return through all four limits, and see what's left at the end.

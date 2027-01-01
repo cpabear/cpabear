@@ -168,35 +168,6 @@ image four-envelopes 1:1 w=380
 
 So when a client says, "It's only a loan to my son," [r1] add up everything they've lent him. [r2] Find the interest that's missing. [r3] Send it around the circle, out as a gift and back as interest. [r4] And remember that you're doing two taxes. The limit is for one of them, and not for the other.
 
-## One from the book (question)
-
-Here's one from the chapter. This time, a company is lending to its owner, and they'd like to stay out of all this. Three of these sound like they'd work. Ask what each one really changes. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# What each choice changes
-[left 64]
-answers
-- @x1 Making it a demand loan... ;; Uses the short-term rate
-- @x2 Making the loan payable... ;; Uses the short-term rate, too
-- @x3 Keeping the loan at... ;; A line for sellers, not lenders
-- @ok Charging interest at least... ;; No interest is missing
-[right]
-image qsbs-exclusion-shield 1:1 w=380
---- @more
-# Set it up like a real loan
-[left 64]
-list
-- @m1 A note, in writing
-- @m2 Dates for the payments
-- @m3 Payments that really happen
-[right]
-image obbba-cost-recovery-flow 1:1 w=380
-```
-
-If it's a demand loan, you use the short-term rate, [x1] but you still use one. A shorter loan does the same thing. [x2] It changes which rate, and that's all. And $250,000 or less? That number's real, but it belongs somewhere else. It's for somebody who sells property, and lets the buyer pay later. [x3] It picks between two other sections. For a loan like this, the line that matters is $10,000. So what's left is to charge enough. [ok] If Bear charges at least the federal rate, there's no missing interest, and nothing goes around the circle. [more] And if you're helping them set it up, don't stop there. [m1] Put it in writing, [m2] with dates for the payments. [m3] And then make sure that he pays.
-
 ## The end of the series (outro)
 
 [links] And that's the last video in the TCP series. We started with Dana's stock options, and we've ended with interest that nobody paid. If there's a topic that you're still not sure about, go back to its video, and then do its questions. [date] Good luck on the exam.

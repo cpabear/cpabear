@@ -90,6 +90,18 @@ Bear Co.'s cyber policy has a \$2 million limit, a \$60,000 retention on forensi
 
 The insurer pays the covered loss above the retention, up to the applicable sub-limit or limit. Forensic and legal costs: \$240,000 - \$60,000 retention = \$180,000. Ransom: \$350,000, capped at the \$200,000 sub-limit. Total: \$180,000 + \$200,000 = \$380,000, well within the \$2 million limit. Bear bears the \$60,000 retention and the \$150,000 of ransom above the sub-limit.
 
+```drawing
+id: FIG-ISC-00326
+# The retention comes off one cost, and the cap off the other
+text: Bars to compare. Forensic and legal costs: $240,000: $60,000 (Bear's retention) and $180,000 (the insurer pays). Ransom: $350,000: $200,000 (the insurer pays) and $150,000 (Bear, above the sub-limit).
+stack max=350000 Forensic and legal costs: $240,000
+- dark 60000 $60,000 ;; Bear's retention
+- green 180000 $180,000 ;; The insurer pays
+stack max=350000 Ransom: $350,000
+- green 200000 $200,000 ;; The insurer pays
+- dark 150000 $150,000 ;; Bear, above the sub-limit
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-01104">
@@ -106,6 +118,24 @@ Polar Inc.'s cyber policy has a \$1 million limit and a \$250,000 sub-limit for 
   > This pays the full \$300,000 fine and ignores both caps: the \$250,000 sub-limit on fines and the \$1 million overall limit.
 
 A policy's limit is the ceiling on everything it pays. A sub-limit caps one kind of loss, such as regulatory fines, and it sits inside the overall limit rather than adding to it. The fine is capped first: \$300,000 is more than the \$250,000 sub-limit, so \$250,000 is covered. Then the total is capped: \$900,000 + \$250,000 = \$1,150,000, more than the \$1 million limit, so the insurer pays \$1,000,000. Polar bears the other \$200,000 (\$50,000 of the fine above the sub-limit and \$150,000 above the overall limit), plus its retention. The premium does not affect the payment.
+
+```drawing
+id: FIG-ISC-00327
+# Two caps, one after the other
+text: A running total: Losses and fine, $1,200,000; over the fine's sub-limit, minus $50,000; over the policy's limit, minus $150,000; the insurer pays, $1,000,000.
+bridge h=360 min=800000 $
+- (start) Losses // and fine | 1200000
+- Over the fine's // sub-limit | -50000
+- Over the // policy's limit | -150000
+- (total) The insurer // pays | 1000000
+small The columns start at $800,000.
+[phone]
+table | Amount
+- Losses and fine | $1,200,000
+- Over the fine's sub-limit | (50,000)
+- Over the policy's limit | (150,000)
+- (total) The insurer pays | $1,000,000
+```
 
 </MultipleChoice>
 
@@ -191,6 +221,38 @@ Polar Clinic, a covered entity under HIPAA, discovers a breach of unsecured heal
 
 HIPAA's notices depend on the breach's size. Affected individuals are notified without unreasonable delay and within 60 days of discovery. When 500 or more people are affected in total, HHS is notified at the same time as the individuals; smaller breaches go in a log reported within 60 days after the end of the calendar year. Media notice turns on the residents of one state: prominent media outlets there must be told when more than 500 of its residents are affected. Polar's 1,400 patients put HHS on the same schedule as the patients, and only State A, with 700, passes the media test. State B's 500 is not more than 500.
 
+```drawing
+id: FIG-ISC-00329
+# The media rule looks at one state at a time
+text: Columns for the patients affected in each state, with a line at 500. State A has 700, above the line, so its media must be told. State B has exactly 500, which is not more than 500, and State C has 200.
+svg h=420 w=1500
+<column x="10" y="10" width="170" height="300" class="green" />
+<text x="95" y="360" text-anchor="middle" font-weight="500">700</text>
+<text class="ax" x="95" y="406" text-anchor="middle">State A</text>
+<column x="215" y="95.7143" width="170" height="214.286" class="gray" />
+<text x="300" y="360" text-anchor="middle">500</text>
+<text class="ax" x="300" y="406" text-anchor="middle">State B</text>
+<column x="420" y="224.286" width="170" height="85.7143" class="gray" />
+<text x="505" y="360" text-anchor="middle">200</text>
+<text class="ax" x="505" y="406" text-anchor="middle">State C</text>
+<path d="M0 310H615" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M0 95.7143H615" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text x="635" y="107.714" font-weight="500">More than 500: tell the media</text>
+[phone]
+svg h=288 w=760
+<text class="ax" x="0" y="106">State A</text>
+<text x="270" y="106" text-anchor="end" font-weight="500">700</text>
+<bar x="290" y="66" width="470" height="56" class="green" />
+<text class="ax" x="0" y="180">State B</text>
+<text x="270" y="180" text-anchor="end">500</text>
+<bar x="290" y="140" width="335.714" height="56" class="gray" />
+<text class="ax" x="0" y="254">State C</text>
+<text x="270" y="254" text-anchor="end">200</text>
+<bar x="290" y="214" width="134.286" height="56" class="gray" />
+<path d="M625.714 50V288" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text x="625.714" y="34" text-anchor="middle" font-weight="500">More than 500</text>
+```
+
 </MultipleChoice>
 
 ## When the HIPAA Clock Starts {/* #when-the-hipaa-clock-starts */}
@@ -211,6 +273,18 @@ Polar Clinic, a covered entity under HIPAA, discovers a breach on April 4. On Ap
   > Sixty days is HIPAA's outer limit for notifying individuals after discovery. The delay for an unconfirmed oral statement is shorter.
 
 HIPAA requires notice without unreasonable delay and within 60 days of discovery, and the one permitted delay is at the request of law enforcement. When an official states that notice would impede a criminal investigation or damage national security, the entity delays for the period a written statement specifies, or for up to 30 days after an oral statement that is not confirmed in writing. The detective spoke on April 20 and never followed up in writing, so Polar may hold the notices for up to 30 days, until May 20, and should then send them. A written statement specifying a longer period would have allowed a longer delay.
+
+```drawing
+id: FIG-ISC-00330
+# A phone call buys at most 30 days
+text: A timeline. April 4: Breach discovered. April 20: The detective phones. May 20: The delay ends. June 3: 60 days are up. A period: Up to 30 days.
+timeline 0..60
+- 0 w=280 April 4 ;; Breach discovered
+- 16 w=280 April 20 ;; The detective phones
+- 46 w=280 May 20 ;; __The delay ends__
+- 60 w=280 June 3 ;; 60 days are up
+- span green 16..46 Up to 30 days
+```
 
 </MultipleChoice>
 
@@ -254,6 +328,16 @@ Polar Clinic, a covered entity under HIPAA, mistakenly emails an unencrypted fil
 
 HIPAA requires notice only for a breach of unsecured protected health information. Information encrypted as HHS guidance specifies is secured, but Polar's file was not encrypted, so it was unsecured, and an impermissible disclosure of unsecured information is presumed to be a breach. The presumption gives way when a documented risk assessment shows a low probability that the information was compromised. Polar's assessment, supported by Kodiak's written confirmation that the file was deleted unopened, shows that, so no notices are due to the patients, HHS, or the media. Had the file been encrypted as HHS specifies, with the key kept safe, the information would have been secured and outside the notice rule from the start.
 
+```drawing
+id: FIG-ISC-00332
+# A low probability of compromise ends it
+text: Questions in order. Was the file encrypted as HHS specifies? If yes: No notices. Is the probability of compromise low? If yes: No notices: Polar's case. At the end: It is a breach: notify the patients.
+fork
+- Was the file encrypted as HHS specifies? | Yes > No notices
+- Is the probability of compromise low? | Yes > __No notices: Polar's case__
+- (end) It is a breach: notify the patients
+```
+
 </MultipleChoice>
 
 ## Phases of Incident Response {/* #phases-of-incident-response */}
@@ -274,6 +358,17 @@ Grizzly Inc.'s incident response plan follows the four phases of NIST SP 800-61 
   > Updating detection rules after a lessons-learned review is post-incident activity, even though it improves future detection.
 
 NIST SP 800-61 Revision 2 describes four phases. Preparation readies the organization before an incident: the plan, roles, tools, training, tabletop exercises, and arrangements with outside specialists and insurers. Detection and analysis recognizes and confirms an incident by monitoring alerts, analyzing logs, correlating events, and determining scope and severity. Containment, eradication, and recovery limits the damage, removes the threat, and restores operations: isolating systems, preserving evidence, removing malware, closing the vulnerability, restoring from clean backups, and verifying systems before returning them to service. Post-incident activity learns from the incident through a lessons-learned review, the incident report, and updates to the plan and detection rules. In Revision 3's terms, checking the rebuilt server falls under Recover.
+
+```drawing
+id: FIG-ISC-00333
+# One step for each phase, and the check is part of recovery
+text: A timeline. Preparation: The tabletop exercise. Detection and analysis: Correlating alerts. Containment, eradication, recovery: Checking the server. Post-incident: The new detection rule.
+timeline 0..3
+- 0 w=380 Preparation ;; The tabletop exercise
+- 1 w=380 Detection and analysis ;; Correlating alerts
+- 2 w=400 Containment, // eradication, recovery ;; __Checking the server__
+- 3 w=340 Post-incident ;; The new detection rule
+```
 
 </MultipleChoice>
 
@@ -333,6 +428,19 @@ Bear Co.'s incident response plan requires notice to its cyber insurer within 24
   > Late notice can jeopardize coverage on a future claim. The insurer's past payments do not show that the plan meets the policy's terms.
 
 Testing whether an entity followed its plan compares what happened with what the plan required, and the CPA also reports flaws in the plan itself. A missed target is an operating deviation, and a gap in the plan that lets a failure recur is a design deficiency. Bear met its plan's 24-hour target every time, so there is no operating deviation. But the plan's timelines should reflect every deadline Bear must meet, including the policy's notice requirement, and because the plan allows 24 hours where the policy allows 12, following the plan produces late notice, which can jeopardize coverage. That is a design deficiency, and the fix is to bring the plan's timeline within the policy's 12 hours.
+
+```drawing
+id: FIG-ISC-00335
+# Inside the plan's 24 hours, and outside the policy's 12
+text: Columns in hours after the incident was declared. The policy allows 12 hours and the plan 24. The three notices came after 18, 20, and 22 hours, between the two.
+columns h=340
+- dark Policy // allows | 12
+- gray Notice 1 | 18
+- gray Notice 2 | 20
+- gray Notice 3 | 22
+- green Plan // allows | 24
+small Hours after the incident was declared.
+```
 
 </MultipleChoice>
 

@@ -397,19 +397,19 @@ page, but the key can't.
 That's why it's called phishing-resistant.
 
 89
-00:04:04,396 --> 00:04:05,576
+00:04:04,395 --> 00:04:05,575
 Here's why that matters.
 
 90
-00:04:05,576 --> 00:04:07,076
+00:04:05,575 --> 00:04:07,075
 These are two addresses.
 
 91
-00:04:07,076 --> 00:04:09,376
+00:04:07,075 --> 00:04:09,375
 One belongs to Grizzly, and one doesn't.
 
 92
-00:04:09,376 --> 00:04:10,456
+00:04:09,375 --> 00:04:10,455
 Can you tell which?
 
 93
@@ -449,12 +449,12 @@ The person can be wrong,
 and it still holds.
 
 101
-00:04:30,673 --> 00:04:34,354
+00:04:30,673 --> 00:04:34,353
 So if the question asks for the
 best protection against phishing,
 
 102
-00:04:34,354 --> 00:04:37,653
+00:04:34,353 --> 00:04:37,653
 look for a security key, a
 passkey, or a smart card.
 
@@ -505,132 +505,73 @@ when it goes back on.
 And ask what can reset the password.
 
 113
-00:05:09,021 --> 00:05:10,323
+00:05:09,021 --> 00:05:10,322
 If a phone number can do it,
 
 114
-00:05:10,323 --> 00:05:13,101
+00:05:10,322 --> 00:05:13,101
 then the account is only as
 safe as the phone number.
 
 115
-00:05:14,664 --> 00:05:15,984
+00:05:14,663 --> 00:05:15,983
 Here's what to take with you.
 
 116
-00:05:15,984 --> 00:05:18,744
+00:05:15,983 --> 00:05:18,743
 Many guesses at one account,
 and the lock works.
 
 117
-00:05:18,864 --> 00:05:22,732
+00:05:18,863 --> 00:05:22,732
 One guess at many accounts, and it
 doesn't, so count across all of them,
 
 118
-00:05:22,732 --> 00:05:24,404
+00:05:22,732 --> 00:05:24,403
 and add a second factor.
 
 119
-00:05:24,404 --> 00:05:27,663
+00:05:24,403 --> 00:05:27,662
 Two factors means two different
 kinds: something you know,
 
 120
-00:05:27,663 --> 00:05:29,864
+00:05:27,662 --> 00:05:29,863
 something you have, or something you are.
 
 121
-00:05:30,004 --> 00:05:32,324
+00:05:30,003 --> 00:05:32,323
 Against a fake page, you want a key.
 
 122
-00:05:32,424 --> 00:05:34,984
+00:05:32,423 --> 00:05:34,983
 And in an audit, ask who
 has it switched off.
 
 123
-00:05:36,534 --> 00:05:37,822
-Here's one from the chapter.
-
-124
-00:05:37,822 --> 00:05:41,387
-Kingfisher wants multi-factor
-authentication for its treasury system,
-
-125
-00:05:41,387 --> 00:05:43,682
-and you get four pairs to choose from.
-
-126
-00:05:43,682 --> 00:05:46,302
-For each half of a pair,
-say which kind it is.
-
-127
-00:05:46,302 --> 00:05:48,342
-Stop the video here, and work it out.
-
-128
-00:05:57,167 --> 00:05:59,067
-A smart card is something you have.
-
-129
-00:05:59,067 --> 00:06:01,007
-A PIN is something you know.
-
-130
-00:06:01,007 --> 00:06:03,427
-That's two different
-kinds, so that's the one.
-
-131
-00:06:03,727 --> 00:06:06,487
-A password and a PIN are
-both something you know.
-
-132
-00:06:06,487 --> 00:06:08,746
-The fingerprint and the
-face look very modern,
-
-133
-00:06:08,746 --> 00:06:12,367
-and they're still one kind, because
-they're both something you are.
-
-134
-00:06:12,507 --> 00:06:15,789
-And the answer to a security question
-is really one more password,
-
-135
-00:06:15,789 --> 00:06:18,247
-and somebody who knows you might guess it.
-
-136
-00:06:19,852 --> 00:06:22,232
+00:05:36,590 --> 00:05:38,970
 So the next time a system
 asks you for two things,
 
-137
-00:06:22,232 --> 00:06:24,645
+124
+00:05:38,970 --> 00:05:41,382
 check whether they're two different kinds.
 
-138
-00:06:24,645 --> 00:06:26,625
+125
+00:05:41,382 --> 00:05:43,362
 Once you're in, there's another question.
 
-139
-00:06:26,625 --> 00:06:27,625
+126
+00:05:43,362 --> 00:05:44,362
 What can you open?
 
-140
-00:06:27,765 --> 00:06:30,729
+127
+00:05:44,502 --> 00:05:47,467
 In the next video, we'll take
 five people and five files,
 
-141
-00:06:30,729 --> 00:06:33,685
+128
+00:05:47,467 --> 00:05:50,422
 and decide who gets what,
 in three different ways.

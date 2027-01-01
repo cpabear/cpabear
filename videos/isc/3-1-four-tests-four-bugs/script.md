@@ -3,7 +3,6 @@ number: 3.1
 title: Four tests, and the bug // each one catches
 subtitle: Why one kind of test is never enough
 bear: fishing
-question: MCQ-ISC-00090
 links: Change Management: the chapter, its practice questions, and a simulation
 ---
 
@@ -216,28 +215,6 @@ image product-test 1:1 w=360
 ```
 
 On the exam, you'll usually get a short story, and you have to name the test. So ask what somebody's trying to find out. [r1] If it's one piece, it's a unit test. [r2] If it's one piece handing something to another, that's integration. [r3] The whole system against its specification is a system test. [r4] The users, and what they asked for, that's acceptance. [r5] And if they're running old tests again after a change, it's regression.
-
-## One from the book (question)
-
-Here's one from the chapter. It's Bear Co. this time, and a new sales tax module. Look at what's been tested already, and then at what the team is checking now. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# One module hands a number to two others
-[left 42]
-note @a1 Tested already ;; The tax module, alone
-note @a2 Being tested now ;; Tax, passed to receivables and the ledger
-image system-setup 1:1 w=260
-[right]
-answers
-- @ok Integration testing
-- @x1 Unit testing ;; Already done
-- @x2 System testing ;; Three modules, not all of it
-- @x3 User acceptance testing ;; The users come last
-```
-
-[a1] The developers have tested the module alone, so the unit test is done. [a2] Now {QA|Q A} wants to know if the tax gets passed correctly to two other modules. [ok] One piece hands a number to another, so it's integration testing. [x1] If you picked unit testing, that's the step before this one. [x2] System testing would take in the whole system and its specification, and this is only three modules. [x3] And acceptance testing asks the users if it's what they wanted. Nobody has asked them yet.
 
 ## Where to go next (outro)
 

@@ -27,6 +27,27 @@ Polar's capital balance in Kodiak Partners was \$80,000 at January 1, Year 2, an
 
 Rearrange the capital account: ending capital = beginning capital + contributions + share of income - drawings. So \$95,000 = \$80,000 + \$10,000 + share of income - \$25,000, and Polar's share of income is \$95,000 - \$80,000 - \$10,000 + \$25,000 = \$30,000. The land goes in at its \$10,000 fair value, not Polar's cost. The \$7,000 of income tax is Polar's own: a partnership is not a separate taxable entity, and tax that Polar pays from its own funds never touches Polar's capital account.
 
+```drawing
+id: FIG-FAR-00967
+# Income is whatever closes the gap to $95,000
+text: A running total: January 1, $80,000; land, at fair value, plus $10,000; cash withdrawn, minus $25,000; without any income, $65,000; income, plus $30,000; December 31, $95,000.
+bridge h=360 $
+- (start) January 1 | 80000
+- Land, at // fair value | +10000
+- Cash // withdrawn | -25000
+- (total) Without any // income | 65000
+- Income | +30000
+- (total) December 31 | 95000
+[phone]
+table | Amount
+- January 1 | $80,000
+- Land, at fair value | 10,000
+- Cash withdrawn | (25,000)
+- (total) Without any income | $65,000
+- Income | 30,000
+- (total) December 31 | $95,000
+```
+
 </MultipleChoice>
 
 ## Loans From Partners {/* #loans-from-partners */}
@@ -55,6 +76,17 @@ Dr. Interest Expense[x] 1,200
 ```
 
 Kodiak owes Bear \$40,000 + \$1,200 = \$41,200. Net income is \$81,200 - \$1,200 = \$80,000, divided equally, so Bear's capital is \$120,000 + \$40,000 = \$160,000. Bear earns the \$1,200 of interest as a lender, not as a partner.
+
+```drawing
+id: FIG-FAR-00968
+# Bear the lender and Bear the partner are kept apart
+text: A table. Put in, As a lender: $40,000; As a partner: $120,000. Six months of interest, As a lender: 1,200. Half of net income, As a partner: 40,000. At year-end, As a lender: $41,200; As a partner: $160,000.
+table | As a lender | As a partner
+- Put in | $40,000 | $120,000
+- Six months of interest | 1,200 |
+- Half of net income | | 40,000
+- (total) At year-end | $41,200 | $160,000
+```
 
 </MultipleChoice>
 
@@ -166,6 +198,18 @@ Dr. Cash[a] 130,000
 
 Bear's capital becomes \$165,000 and Polar's \$135,000.
 
+```drawing
+id: FIG-FAR-00972
+# Grizzly's share is 25% of everything, its own cash too
+text: Bars to compare. New total: $270,000 + $130,000 = $400,000: $300,000 (Bear and Polar, 75%) and $100,000 (Grizzly, 25%). What Grizzly paid: $130,000: $100,000 (Grizzly's capital) and $30,000 (bonus to Bear and Polar).
+stack max=400000 New total: $270,000 + $130,000 = $400,000
+- gray 300000 $300,000 ;; Bear and Polar, 75%
+- green 100000 $100,000 ;; Grizzly, 25%
+stack max=400000 What Grizzly paid: $130,000
+- green 100000 $100,000 ;; Grizzly's capital
+- dark 30000 $30,000 ;; Bonus to Bear and Polar
+```
+
 </MultipleChoice>
 
 ## Goodwill Method {/* #goodwill-method */}
@@ -260,6 +304,16 @@ Dr. Polar, Capital[e] 12,000
 
 Polar's capital becomes \$150,000 - \$12,000 = \$138,000, and Bear's becomes \$86,000.
 
+```drawing
+id: FIG-FAR-00975
+# The others pay for Grizzly's extra $16,000
+text: A bar. What Grizzly is paid: $76,000: $60,000 (its own capital), $12,000 (from Polar) and $4,000 (from Bear).
+stack max=76000 What Grizzly is paid: $76,000
+- gray 60000 $60,000 ;; Its own capital
+- green 12000 $12,000 ;; From Polar
+- dark 4000 $4,000 ;; From Bear
+```
+
 </MultipleChoice>
 
 ## A Simple Liquidation {/* #a-simple-liquidation */}
@@ -280,6 +334,17 @@ Bear, Polar, and Panda share the profits and losses of Kodiak Partners 50:30:20 
   > This treats Bear's \$15,000 decrease as the whole loss on the sale. Bear absorbs only 50% of the loss, so the total loss is \$30,000.
 
 Each partner receives its capital balance after the gain or loss on realization is allocated. Bear received \$65,000, so its \$80,000 capital fell by \$15,000, its 50% share of the loss. The total loss is \$15,000 ÷ 50% = \$30,000, and the noncash assets sold for \$225,000 - \$30,000 = \$195,000. To check: Polar absorbs \$9,000 and Panda \$6,000, leaving \$51,000 and \$54,000. Cash after paying the liabilities is \$25,000 + \$195,000 - \$50,000 = \$170,000, which equals the final balances, \$65,000 + \$51,000 + \$54,000.
+
+```drawing
+id: FIG-FAR-00976
+# Bear's $15,000 loss is half of the whole loss
+text: A bar. The loss on the sale: $30,000: $15,000 (Bear, 50%), $9,000 (Polar, 30%) and $6,000 (Panda, 20%). The assets were $225,000, so they sold for $195,000.
+stack max=30000 The loss on the sale: $30,000
+- green 15000 $15,000 ;; Bear, 50%
+- gray 9000 $9,000 ;; Polar, 30%
+- dark 6000 $6,000 ;; Panda, 20%
+small The assets were $225,000, so they sold for $195,000.
+```
 
 </MultipleChoice>
 

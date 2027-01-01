@@ -107,6 +107,17 @@ Panda Industries' ERP system is configured to block payment of any invoice that 
 
 A walkthrough shows how a process works and whether a control has been implemented, not that it operated throughout a period: one invoice held in November says nothing about the rest of the year. For a manual control, the auditor would test a sample from across the period. For an automated control like this block, the auditor can test the configuration, which shows that the system holds every unmatched invoice, together with the IT general controls, such as change management and access, that keep the configuration from changing. If those controls worked all year, the block worked the same way all year.
 
+```drawing
+id: FIG-ISC-00414
+# One day in November, or the whole year
+text: A timeline. January. November: One invoice held. Year end. A period: Configuration tested, and controls that kept it from changing.
+timeline 0..12
+- 0 w=260 January
+- 10.5 w=300 November ;; One invoice held
+- 12 w=200 Year end
+- span green 0..12 Configuration tested, and controls that kept it from changing
+```
+
 </MultipleChoice>
 
 ## Process Mining {/* #process-mining */}
@@ -127,6 +138,25 @@ Grizzly Inc.'s internal auditors want to use process mining to list vendor invoi
   > The vendor number groups invoices by vendor. It says nothing about which user performed each step.
 
 Process mining rebuilds a process from an event log in which each event has at least a case ID, an activity, and a timestamp. Those three fields let the software discover the paths the cases took and check each case against the documented process, but they cannot show who did each step. Most logs also carry the user ID that performed each activity, and that field is what a segregation of duties test needs: conformance checking compares the user on each invoice's recording event with the user on its approval event and lists every invoice where they match, across the whole year rather than the one or two invoices a walkthrough traces.
+
+```drawing
+id: FIG-ISC-00415
+# Without the user ID, the two invoices look alike
+text: A table. First, Activity: Recorded; Time: 9:00; User ID: Clerk A. First, Activity: Approved; Time: 9:30; User ID: Manager B. Second, Activity: Recorded; Time: 9:10; User ID: Clerk A. Second, Activity: Approved; Time: 9:40; User ID: Clerk A. Made-up entries, to show an event log.
+table Invoice | Activity | Time | __User ID__
+- First | Recorded | 9:00 | Clerk A
+- First | Approved | 9:30 | Manager B
+- Second | Recorded | 9:10 | __=yellow Clerk A__
+- Second | Approved | 9:40 | __=yellow Clerk A__
+small Made-up entries, to show an event log
+[phone]
+table Invoice | Activity | __User ID__
+- First | Recorded | Clerk A
+- First | Approved | Manager B
+- Second | Recorded | __=yellow Clerk A__
+- Second | Approved | __=yellow Clerk A__
+small Made-up entries, to show an event log
+```
 
 </MultipleChoice>
 
@@ -344,5 +374,59 @@ Polar Inc.'s old flowchart of accounts payable shows a clerk keying each vendor 
   > The vendor master is stored data in both processes, so it is drawn as a database on both flowcharts.
 
 On a flowchart, keying data is a manual input, drawn as a shape with a sloped top, and every manual input is a point where data can be keyed wrong. The old flowchart shows a clerk keying each invoice into the ERP system. In the improved process, the system reads the e-invoice or PDF, so the manual input is gone and invoice data is captured once. The match moves from the clerk to the system, leaving the clerk only the exceptions. Documents, decisions, and databases all remain, because invoices still arrive, the system still decides whether each one matches, and it still reads stored vendor and purchase order data.
+
+```drawing
+id: FIG-ISC-00416
+# The shape with the sloped top is gone
+text: Two flowcharts. In the old one, an invoice, drawn as a document, goes to a clerk who keys it, drawn as a manual input with a sloped top, and then to a clerk who matches it. In the improved one, the invoice goes to the ERP system, which reads it, and then to a decision, whether it matches. If not, a clerk works the exception.
+svg h=330 w=1750
+<text x="0" y="64" font-weight="500">Old</text>
+<text x="0" y="108" class="ax">Keyed by hand</text>
+<path d="M405 14H635V116.1C577.5 90.6 543 110.3 520 123C492.4 137 451 137 405 118.4Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="520" y="79" class="sm" text-anchor="middle">Invoice</text>
+<path d="M775 48.8L1005 14V130H775Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="890" y="74" class="sm" text-anchor="middle"><tspan x="890">Clerk</tspan><tspan x="890" dy="38">keys it</tspan></text>
+<path d="M649 72L761 72" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M748.6 63.5L761 72L748.6 80.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1145 14H1375L1334.4 130H1185.6Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1260" y="60" class="sm" text-anchor="middle"><tspan x="1260">Clerk</tspan><tspan x="1260" dy="38">matches</tspan></text>
+<path d="M1019 72L1131 72" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1118.6 63.5L1131 72L1118.6 80.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="0" y="246" font-weight="500">Improved</text>
+<text x="0" y="290" class="ax">Captured once</text>
+<path d="M405 196H635V298.1C577.5 272.6 543 292.3 520 305C492.4 319 451 319 405 300.4Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="520" y="261" class="sm" text-anchor="middle">Invoice</text>
+<path d="M649 254L761 254" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M748.6 245.5L761 254L748.6 262.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M775 196H1005V312H775Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="890" y="248" class="sm" text-anchor="middle"><tspan x="890">ERP</tspan><tspan x="890" dy="38">reads it</tspan></text>
+<path d="M1019 254L1119.5 254" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1107.1 245.5L1119.5 254L1107.1 262.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1133.5 254L1260 186L1386.5 254L1260 322Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1260" y="267" class="sm" text-anchor="middle">Match?</text>
+<path d="M1400 254L1500 254" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1487.6 245.5L1500 254L1487.6 262.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1440" y="236" class="ax" text-anchor="middle">No</text>
+<text x="1518" y="249" class="sm">Clerk works</text>
+<text x="1518" y="287" class="sm">the exception</text>
+[phone]
+svg h=492 w=770
+<text x="0" y="36" font-weight="500">Old: keyed by hand</text>
+<path d="M4 52H204V154.1C154 128.6 124 148.3 104 161C80 175 44 175 4 156.4Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="104" y="117" class="sm" text-anchor="middle">Invoice</text>
+<path d="M276 86.8L476 52V168H276Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="376" y="112" class="sm" text-anchor="middle"><tspan x="376">Clerk</tspan><tspan x="376" dy="38">keys it</tspan></text>
+<path d="M218 110L262 110" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M249.6 101.5L262 110L249.6 118.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M548 52H748L707.4 168H588.6Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="648" y="98" class="sm" text-anchor="middle"><tspan x="648">Clerk</tspan><tspan x="648" dy="38">matches</tspan></text>
+<path d="M490 110L534 110" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M521.6 101.5L534 110L521.6 118.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="0" y="232" font-weight="500">Improved: captured once</text>
+<path d="M4 260H204V362.1C154 336.6 124 356.3 104 369C80 383 44 383 4 364.4Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="104" y="325" class="sm" text-anchor="middle">Invoice</text>
+<path d="M218 318L262 318" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M249.6 309.5L262 318L249.6 326.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M276 260H476V376H276Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="376" y="312" class="sm" text-anchor="middle"><tspan x="376">ERP</tspan><tspan x="376" dy="38">reads it</tspan></text>
+<path d="M490 318L524 318" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M511.6 309.5L524 318L511.6 326.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M538 318L648 250L758 318L648 386Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="648" y="331" class="sm" text-anchor="middle">Match?</text>
+<path d="M648 390L648 434" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M656.5 421.6L648 434L639.5 421.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="670" y="420" class="ax">No</text>
+<text x="648" y="476" class="sm" text-anchor="middle">Clerk works it</text>
+```
 
 </MultipleChoice>

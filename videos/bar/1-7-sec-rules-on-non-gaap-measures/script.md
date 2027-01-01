@@ -3,7 +3,6 @@ number: 1.7
 title: What the SEC will not // let a company say
 subtitle: One earnings release, marked up rule by rule
 bear: checklist
-question: MCQ-BAR-00035
 years: as recorded
 ---
 
@@ -264,29 +263,6 @@ recap
 ```
 
 So when a question shows you an adjusted number, ask five things. [r1] Where's the GAAP number? [r1b] It has to be at least as easy to find. [r2] Does the name fit? [r2b] EBITDA is only what the letters say. [r3] Is it per share? [r3b] Not if it's a liquidity measure. [r4] What came out? [r4b] Not the normal cash costs of the business, and if charges come out, gains do, too. [r5] And can a reader check it? [r5b] There has to be a reconciliation, and in anything that goes to the SEC, a reason.
-
-## One from the book (question)
-
-Now try one from the book. Grizzly Industries is writing its annual report, and it has four ways to show a non-GAAP number. It's already doing the easy parts right for all of them. Only one of the four is allowed. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Three of the four break a rule
-[left 30]
-list
-- @t1 Is it per share?
-- @t2 Does the name fit?
-- @t3 Is it in the notes?
-[right]
-answers
-- @x1 Free cash flow per share... ;; Liquidity measures are never per share
-- @x2 A measure titled EBITDA... ;; Restructuring is not one of the letters
-- @x3 Adjusted net income... ;; Not in the notes to the statements
-- @ok Adjusted EBITDA, presented after net income
-```
-
-Every one of them has the GAAP number, a reconciliation, and a reason. So we have to look for something else. [t1] Is it per share? [x1] Free cash flow per share is out. It comes after operating cash flow, which is good, but that doesn't save it. [t2] Does the name fit? [x2] A measure called EBITDA that also leaves out restructuring charges doesn't stop at the letters. It needs another name. [t3] And where is it? [x3] Adjusted net income is fine in MD&A, but not in the notes. [ok] That leaves adjusted EBITDA, presented after net income. The name is honest, and the GAAP number goes first.
 
 ## Where to go next (outro)
 

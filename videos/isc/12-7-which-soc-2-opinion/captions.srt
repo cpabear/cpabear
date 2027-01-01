@@ -33,623 +33,552 @@ Yes or no is fine."
 So, yes or no?
 
 9
-00:00:22,027 --> 00:00:24,907
+00:00:22,028 --> 00:00:24,908
 You can't answer that, because
 it isn't one question.
 
 10
-00:00:25,007 --> 00:00:27,067
+00:00:25,008 --> 00:00:27,068
 On the description, your opinion's clean.
 
 11
-00:00:27,067 --> 00:00:28,767
+00:00:27,068 --> 00:00:28,768
 On the design, it's clean.
 
 12
-00:00:28,767 --> 00:00:31,467
+00:00:28,768 --> 00:00:31,468
 And on how the controls
 operated, it's qualified.
 
 13
-00:00:31,667 --> 00:00:33,667
+00:00:31,668 --> 00:00:33,668
 One report, and three opinions.
 
 14
-00:00:35,217 --> 00:00:38,906
+00:00:35,218 --> 00:00:38,908
 In this video, we'll send Kodiak through
 the same three gates five times,
 
 15
-00:00:38,906 --> 00:00:42,897
+00:00:38,908 --> 00:00:42,898
 with something different wrong each
 time, and see which opinion changes.
 
 16
-00:00:44,447 --> 00:00:45,559
+00:00:44,448 --> 00:00:45,561
 Here are the gates.
 
 17
-00:00:45,559 --> 00:00:47,799
+00:00:45,561 --> 00:00:47,801
 The first one is about the description.
 
 18
-00:00:47,979 --> 00:00:50,759
+00:00:47,981 --> 00:00:50,761
 Is it what the description
 criteria ask for?
 
 19
-00:00:51,059 --> 00:00:53,139
+00:00:51,061 --> 00:00:53,141
 That's what you checked in 11.8.
 
 20
-00:00:53,459 --> 00:00:55,439
+00:00:53,461 --> 00:00:55,441
 The second one's about design.
 
 21
-00:00:55,699 --> 00:00:58,699
+00:00:55,701 --> 00:00:58,701
 If the controls worked, would
 they meet the criteria?
 
 22
-00:00:58,939 --> 00:01:01,019
+00:00:58,941 --> 00:01:01,021
 And the third is about operation.
 
 23
-00:01:01,179 --> 00:01:03,439
+00:01:01,181 --> 00:01:03,441
 Did they work, all through the period?
 
 24
-00:01:03,719 --> 00:01:07,159
+00:01:03,721 --> 00:01:07,161
 If you only do a Type 1,
 the third gate isn't there.
 
 25
-00:01:07,379 --> 00:01:09,239
+00:01:07,381 --> 00:01:09,241
 Now, what closes a gate?
 
 26
-00:01:09,419 --> 00:01:11,099
+00:01:09,421 --> 00:01:11,101
 Not every exception does.
 
 27
-00:01:11,239 --> 00:01:13,959
+00:01:11,241 --> 00:01:13,961
 In 12.2, one missed morning didn't.
 
 28
-00:01:14,159 --> 00:01:17,179
+00:01:14,161 --> 00:01:17,181
 The question is whether a
 criterion still got met.
 
 29
-00:01:17,359 --> 00:01:19,960
+00:01:17,361 --> 00:01:19,961
 If it did, the exception
 goes in the results,
 
 30
-00:01:19,960 --> 00:01:21,999
+00:01:19,961 --> 00:01:22,001
 and your opinion stays clean.
 
 31
-00:01:22,139 --> 00:01:25,299
+00:01:22,141 --> 00:01:25,301
 The technical word for
 clean is unmodified.
 
 32
-00:01:26,878 --> 00:01:28,978
+00:01:26,880 --> 00:01:28,980
 So here's Kodiak, the first time.
 
 33
-00:01:29,258 --> 00:01:32,993
+00:01:29,260 --> 00:01:32,995
 One night in April, somebody
 signs in with a stolen password,
 
 34
-00:01:32,993 --> 00:01:34,638
+00:01:32,995 --> 00:01:34,640
 and reads 300 claims.
 
 35
-00:01:34,638 --> 00:01:37,318
+00:01:34,640 --> 00:01:37,320
 The alarm goes off, and
 Kodiak shuts them out.
 
 36
-00:01:37,518 --> 00:01:40,012
+00:01:37,520 --> 00:01:40,014
 It's a serious incident,
 and in the description,
 
 37
-00:01:40,012 --> 00:01:41,618
+00:01:40,014 --> 00:01:41,620
 there isn't a word about it.
 
 38
-00:01:41,878 --> 00:01:43,138
+00:01:41,880 --> 00:01:43,140
 Take it through the gates.
 
 39
-00:01:43,138 --> 00:01:45,678
+00:01:43,140 --> 00:01:45,680
 The description has to
 disclose something like that.
 
 40
-00:01:45,838 --> 00:01:48,118
+00:01:45,840 --> 00:01:48,120
 It doesn't, and management won't add it.
 
 41
-00:01:48,238 --> 00:01:50,018
+00:01:48,240 --> 00:01:50,020
 So that gate says no.
 
 42
-00:01:50,018 --> 00:01:51,698
+00:01:50,020 --> 00:01:51,700
 Were the controls designed well?
 
 43
-00:01:51,698 --> 00:01:53,298
+00:01:51,700 --> 00:01:53,300
 You've looked, and yes.
 
 44
-00:01:53,298 --> 00:01:54,238
+00:01:53,300 --> 00:01:54,240
 Did they work?
 
 45
-00:01:54,238 --> 00:01:56,838
+00:01:54,240 --> 00:01:56,840
 You've tested them, and
 the criteria were met.
 
 46
-00:01:56,838 --> 00:01:59,278
+00:01:56,840 --> 00:01:59,280
 So you modify the opinion
 on the description.
 
 47
-00:01:59,278 --> 00:02:02,045
+00:01:59,280 --> 00:02:02,046
 The rest of the description
 is fine, so it's qualified,
 
 48
-00:02:02,045 --> 00:02:03,858
+00:02:02,046 --> 00:02:03,860
 and the other two stay clean.
 
 49
-00:02:05,534 --> 00:02:06,514
+00:02:05,535 --> 00:02:06,515
 Second Kodiak.
 
 50
-00:02:06,514 --> 00:02:09,314
+00:02:06,515 --> 00:02:09,315
 When people leave, their logins
 come off once a quarter.
 
 51
-00:02:09,314 --> 00:02:12,194
+00:02:09,315 --> 00:02:12,195
 And that gets done, every
 quarter, right on time.
 
 52
-00:02:12,194 --> 00:02:14,411
+00:02:12,195 --> 00:02:14,413
 But somebody who quits
 in January can still
 
 53
-00:02:14,411 --> 00:02:16,374
+00:02:14,413 --> 00:02:16,375
 sign in until the end of March.
 
 54
-00:02:16,374 --> 00:02:18,594
+00:02:16,375 --> 00:02:18,595
 The description says all
 of that, truthfully.
 
 55
-00:02:18,714 --> 00:02:20,134
+00:02:18,715 --> 00:02:20,135
 So the first gate's fine.
 
 56
-00:02:20,134 --> 00:02:21,214
+00:02:20,135 --> 00:02:21,215
 The design isn't.
 
 57
-00:02:21,414 --> 00:02:22,952
+00:02:21,415 --> 00:02:22,953
 Even when it's done perfectly,
 
 58
-00:02:22,952 --> 00:02:26,974
+00:02:22,953 --> 00:02:26,975
 it doesn't take people's access away
 in time, so the criterion isn't met.
 
 59
-00:02:27,134 --> 00:02:29,134
+00:02:27,135 --> 00:02:29,135
 Now, what about the third gate?
 
 60
-00:02:29,134 --> 00:02:30,594
+00:02:29,135 --> 00:02:30,595
 They never missed a quarter.
 
 61
-00:02:30,594 --> 00:02:33,054
+00:02:30,595 --> 00:02:33,055
 So did the control operate effectively?
 
 62
-00:02:34,809 --> 00:02:35,229
+00:02:34,810 --> 00:02:35,230
 No.
 
 63
-00:02:35,229 --> 00:02:36,929
+00:02:35,230 --> 00:02:36,930
 This is the one that people get wrong.
 
 64
-00:02:36,929 --> 00:02:39,871
+00:02:36,930 --> 00:02:39,872
 The third opinion asks whether
 the controls did the job,
 
 65
-00:02:39,871 --> 00:02:44,109
+00:02:39,872 --> 00:02:44,110
 and a control that can't do it by design
 didn't do it in practice, either.
 
 66
-00:02:44,109 --> 00:02:46,969
+00:02:44,110 --> 00:02:46,970
 So a design problem changes two opinions.
 
 67
-00:02:46,969 --> 00:02:49,729
+00:02:46,970 --> 00:02:49,730
 And it's only one criterion,
 so both are qualified.
 
 68
-00:02:51,324 --> 00:02:52,324
+00:02:51,321 --> 00:02:52,321
 Third Kodiak.
 
 69
-00:02:52,624 --> 00:02:55,684
+00:02:52,621 --> 00:02:55,681
 Before anybody gets a login,
 their manager has to approve it.
 
 70
-00:02:55,684 --> 00:02:56,844
+00:02:55,681 --> 00:02:56,841
 That's a good control.
 
 71
-00:02:56,844 --> 00:02:59,734
+00:02:56,841 --> 00:02:59,731
 But in your sample, for
 six out of 25, nobody did,
 
 72
-00:02:59,734 --> 00:03:01,684
+00:02:59,731 --> 00:03:01,681
 and nothing else caught it.
 
 73
-00:03:01,684 --> 00:03:02,884
+00:03:01,681 --> 00:03:02,881
 The description is right.
 
 74
-00:03:02,884 --> 00:03:04,184
+00:03:02,881 --> 00:03:04,181
 The design is right.
 
 75
-00:03:04,184 --> 00:03:06,204
+00:03:04,181 --> 00:03:06,201
 If people did this, it would work.
 
 76
-00:03:06,204 --> 00:03:07,304
+00:03:06,201 --> 00:03:07,301
 And they didn't do it.
 
 77
-00:03:07,424 --> 00:03:10,824
+00:03:07,421 --> 00:03:10,821
 So here, you modify the third
 opinion, and only that one.
 
 78
-00:03:10,824 --> 00:03:15,044
+00:03:10,821 --> 00:03:15,041
 That's the Kodiak from the email, and
 it's the kind that you saw in 12.4.
 
 79
-00:03:16,594 --> 00:03:19,001
+00:03:16,591 --> 00:03:18,998
 The last two are worse, so you try them.
 
 80
-00:03:19,001 --> 00:03:22,249
+00:03:18,998 --> 00:03:22,246
 Fourth Kodiak: there's a layoff
 in February, and after that,
 
 81
-00:03:22,249 --> 00:03:23,921
+00:03:22,246 --> 00:03:23,918
 nobody does the controls.
 
 82
-00:03:23,921 --> 00:03:27,121
+00:03:23,918 --> 00:03:27,118
 Not for access, not for changes,
 and not for monitoring.
 
 83
-00:03:27,121 --> 00:03:29,621
+00:03:27,118 --> 00:03:29,618
 You've tested all of it,
 and it's in your files.
 
 84
-00:03:29,841 --> 00:03:33,021
+00:03:29,838 --> 00:03:33,018
 And the fifth: in week
 two, Kodiak locks you out.
 
 85
-00:03:33,021 --> 00:03:35,537
+00:03:33,018 --> 00:03:35,534
 You can't see the records,
 you can't talk to the staff,
 
 86
-00:03:35,537 --> 00:03:37,281
+00:03:35,534 --> 00:03:37,278
 and nobody will tell you why.
 
 87
-00:03:37,281 --> 00:03:39,041
+00:03:37,278 --> 00:03:39,038
 Neither one's going to be qualified.
 
 88
-00:03:39,041 --> 00:03:40,121
+00:03:39,038 --> 00:03:40,118
 So what's each one?
 
 89
-00:03:40,121 --> 00:03:41,981
+00:03:40,118 --> 00:03:41,978
 Stop the video, and decide.
 
 90
-00:03:49,751 --> 00:03:51,451
+00:03:49,748 --> 00:03:51,448
 The fourth is adverse.
 
 91
-00:03:51,451 --> 00:03:54,251
+00:03:51,448 --> 00:03:54,248
 You know what happened, and
 it's bad nearly everywhere.
 
 92
-00:03:54,251 --> 00:03:57,851
+00:03:54,248 --> 00:03:57,848
 The description's still true, and it
 even tells readers about the layoff.
 
 93
-00:03:57,851 --> 00:03:59,251
+00:03:57,848 --> 00:03:59,248
 The design's still good.
 
 94
-00:03:59,251 --> 00:04:01,311
+00:03:59,248 --> 00:04:01,308
 So it's adverse on operation.
 
 95
-00:04:02,861 --> 00:04:04,521
+00:04:02,858 --> 00:04:04,518
 The fifth is a disclaimer.
 
 96
-00:04:04,521 --> 00:04:05,801
+00:04:04,518 --> 00:04:05,798
 You don't know if it's bad.
 
 97
-00:04:05,801 --> 00:04:06,961
+00:04:05,798 --> 00:04:06,958
 You couldn't find out.
 
 98
-00:04:06,961 --> 00:04:09,281
+00:04:06,958 --> 00:04:09,278
 So you say that you
 aren't giving an opinion.
 
 99
-00:04:10,880 --> 00:04:13,580
+00:04:10,877 --> 00:04:13,577
 So once a gate says no,
 there are two questions.
 
 100
-00:04:13,580 --> 00:04:15,620
+00:04:13,577 --> 00:04:15,617
 What do you have, and how far does it go?
 
 101
-00:04:15,780 --> 00:04:18,500
+00:04:15,777 --> 00:04:18,497
 If you have the evidence, and it
 shows that something's wrong,
 
 102
-00:04:18,500 --> 00:04:22,900
+00:04:18,497 --> 00:04:22,897
 and it stays in one place, such as
 one criterion, that's qualified.
 
 103
-00:04:22,900 --> 00:04:25,860
+00:04:22,897 --> 00:04:25,857
 If it reaches nearly
 everything, that's adverse.
 
 104
-00:04:25,860 --> 00:04:27,900
+00:04:25,857 --> 00:04:27,897
 The word for that is pervasive.
 
 105
-00:04:28,100 --> 00:04:31,043
+00:04:28,097 --> 00:04:31,040
 If you couldn't get the evidence,
 and it's only for one small part,
 
 106
-00:04:31,043 --> 00:04:32,520
+00:04:31,040 --> 00:04:32,517
 that's qualified, too.
 
 107
-00:04:32,740 --> 00:04:35,720
+00:04:32,737 --> 00:04:35,717
 And if it could reach nearly
 everything, you disclaim.
 
 108
-00:04:35,860 --> 00:04:38,020
+00:04:35,857 --> 00:04:38,017
 All of this is for things
 that are material.
 
 109
-00:04:38,020 --> 00:04:41,067
+00:04:38,017 --> 00:04:41,064
 And in a disclaimer, you don't
 list the tests that you did do,
 
 110
-00:04:41,067 --> 00:04:44,260
+00:04:41,064 --> 00:04:44,257
 because they could draw attention
 away from the disclaimer.
 
 111
-00:04:44,260 --> 00:04:47,120
+00:04:44,257 --> 00:04:47,117
 But if you'd already found a
 problem, you still have to say so.
 
 112
-00:04:48,721 --> 00:04:51,681
+00:04:48,718 --> 00:04:51,678
 Let's go back to the third
 Kodiak, and write it down.
 
 113
-00:04:51,681 --> 00:04:54,801
+00:04:51,678 --> 00:04:54,798
 There's a paragraph before the
 opinion that gives the reason.
 
 114
-00:04:54,901 --> 00:04:57,141
+00:04:54,898 --> 00:04:57,138
 All of the reasons, if
 there's more than one.
 
 115
-00:04:57,141 --> 00:04:58,931
+00:04:57,138 --> 00:04:58,928
 It has the facts and the numbers,
 
 116
-00:04:58,931 --> 00:05:01,541
+00:04:58,928 --> 00:05:01,538
 the way you learned to write them in 12.6.
 
 117
-00:05:01,741 --> 00:05:04,801
+00:05:01,738 --> 00:05:04,798
 Then comes the opinion,
 and it says "except for."
 
 118
-00:05:04,961 --> 00:05:09,121
+00:05:04,958 --> 00:05:09,118
 Except for the effects of that matter,
 the controls operated effectively.
 
 119
-00:05:09,121 --> 00:05:10,861
+00:05:09,118 --> 00:05:10,858
 And look at what your opinion's about.
 
 120
-00:05:10,861 --> 00:05:12,841
+00:05:10,858 --> 00:05:12,838
 It's about the controls themselves.
 
 121
-00:05:14,436 --> 00:05:15,956
+00:05:14,432 --> 00:05:15,952
 So here are all five of them.
 
 122
-00:05:15,956 --> 00:05:17,725
+00:05:15,952 --> 00:05:17,722
 Something's missing from the description,
 
 123
-00:05:17,725 --> 00:05:19,536
+00:05:17,722 --> 00:05:19,532
 and it changes the first opinion.
 
 124
-00:05:19,536 --> 00:05:22,776
+00:05:19,532 --> 00:05:22,772
 A bad design changes the
 second one, and the third.
 
 125
-00:05:22,956 --> 00:05:26,136
+00:05:22,952 --> 00:05:26,132
 Good controls that people
 skip change only the third.
 
 126
-00:05:26,136 --> 00:05:28,596
+00:05:26,132 --> 00:05:28,592
 If they skip nearly all
 of them, it's adverse.
 
 127
-00:05:28,596 --> 00:05:30,816
+00:05:28,592 --> 00:05:30,812
 And if you can't find out, you disclaim.
 
 128
-00:05:30,816 --> 00:05:35,136
+00:05:30,812 --> 00:05:35,132
 So when somebody asks you whether
 they passed, ask them, "Which part?"
 
 129
-00:05:36,695 --> 00:05:38,175
-Here's one from the chapters.
-
-130
-00:05:38,175 --> 00:05:41,750
-Polar has a problem with
-CC8.1, which is about changes,
-
-131
-00:05:41,750 --> 00:05:44,875
-and its management has
-decided to admit it.
-
-132
-00:05:44,875 --> 00:05:46,335
-Does that change your report?
-
-133
-00:05:46,335 --> 00:05:48,455
-Stop the video here, and work it out.
-
-134
-00:05:57,310 --> 00:06:01,910
-It's material, and it stays in one
-criterion, so the word is qualified.
-
-135
-00:06:01,910 --> 00:06:03,310
-It isn't adverse.
-
-136
-00:06:03,310 --> 00:06:05,590
-Management admitting it
-doesn't make it any bigger.
-
-137
-00:06:05,770 --> 00:06:07,810
-And it isn't unmodified.
-
-138
-00:06:07,810 --> 00:06:09,930
-Admitting it doesn't
-make it go away, either.
-
-139
-00:06:10,050 --> 00:06:12,170
-So that leaves two that say "qualified."
-
-140
-00:06:12,370 --> 00:06:14,530
-This one's about management's assertion.
-
-141
-00:06:14,530 --> 00:06:16,210
-But what do you give your opinion on?
-
-142
-00:06:16,210 --> 00:06:17,574
-On the controls themselves,
-
-143
-00:06:17,574 --> 00:06:20,290
-even though management
-has changed what it says.
-
-144
-00:06:20,290 --> 00:06:23,710
-So it's qualified, and
-directly on the controls.
-
-145
-00:06:25,299 --> 00:06:29,479
+00:05:36,724 --> 00:05:40,904
 So if somebody asks you for a yes
 or a no, give them three answers.
 
-146
-00:06:29,479 --> 00:06:33,049
+130
+00:05:40,904 --> 00:05:44,474
 In the next video, we'll open
 two whole reports side by side,
 
-147
-00:06:33,049 --> 00:06:36,559
+131
+00:05:44,474 --> 00:05:47,984
 a SOC 1 and a SOC 2, and read
 them from front to back.

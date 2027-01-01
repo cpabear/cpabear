@@ -3,7 +3,6 @@ number: 14.7
 title: Fund balance in five layers
 subtitle: How much of the money is really free?
 bear: pie
-question: MCQ-BAR-01784
 links: Fund Balances and Components: the chapter, practice questions, and a simulation
 ---
 
@@ -148,30 +147,6 @@ recap
 ```
 
 So don't look at what the money is for. Look at who said so. [z1] If it can't be spent, [z1b] it's nonspendable. [z2] If an outsider or a law said so, [z2b] it's restricted. [z3] If the council voted on it, [z3b] it's committed. [z4] If it's somebody's plan, [z4b] it's assigned. [z5] And if nobody has said anything, [z5b] it's unassigned.
-
-## Four piles of road money (question)
-
-This question is from the book. A county has four amounts, and every one of them is for road work. So the purpose won't help you. Find out who's behind each one, and pick the one that's restricted. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one came from outside the county
-[left 44]
-table Who said so? | Layer
-- @w1 The state | Restricted
-- @w2 The board | Committed
-- @w3 The director | Assigned
-- @w4 No one, formally | Unassigned
-[right]
-answers
-- @x1 Property taxes that the board set aside ... ;; The board can undo it
-- @x2 Sales taxes that the finance director ... ;; It's a plan
-- @x3 A road emergency amount kept under an ... ;; It's rainy day money
-- @ok Fuel tax revenue that state law requires ...
-```
-
-Go through them by who said so. [w1] The fuel tax has a state law behind it. The county can't change a state law, so that money is restricted. [ok] That's the answer. [w2] The property taxes were set aside by the board, with an ordinance. [x1] The board could undo that with another one, so it's committed. [w3] The sales taxes are the finance director's plan. [x2] The board gave the director that job, so it's assigned. [w4] And the emergency money only has an informal policy. [x3] That's a rainy day fund, so it stays in unassigned. All four are for roads, and they're in four different layers.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 8.3
 title: What the program took on trust: // attack techniques
 subtitle: Five attacks on one online shop
 bear: piggy
-question: MCQ-ISC-00443
 ---
 
 ## Five boxes, one gift card (hook)
@@ -248,29 +247,6 @@ svg h=430
 ```
 
 So when you get one of these, ask what the program believed. [z1] If it was the text, it's SQL injection when it goes to the database, and cross-site scripting when it goes to other people's browsers. [z2] If it was the length, it's a buffer overflow. [z3] If it was two steps, one right after the other, it's a race condition. [z4] And if it was the date, it's a replay. [z5] For these two, you check what comes in, and the exam calls that input validation. [z6] For a race, you make the two steps into one. [z7] And for a replay, each message works once.
-
-## One from the book (question)
-
-Here's one from the chapter. As you read it, ask where the script ends up running. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Follow the script to where it runs
-[left 44]
-note @n1 Where it was typed ;; In a comment
-note @n2 Where it runs ;; In each customer's browser
-note @n3 What comes after ;; Session hijacking
-image tracker 1:1 w=260
-[right]
-answers
-- @ok Cross-site scripting
-- @y1 SQL injection ;; Goes to the database
-- @y2 Buffer overflow ;; Nothing was too long
-- @y3 Return-oriented programming ;; Brings no code of its own
-```
-
-[n1] Somebody typed it into a comment, [n2] and it runs in the browser of every customer who opens the page. [ok] So it's cross-site scripting. [y1] If you picked SQL injection, you saw that somebody typed something they shouldn't have, and that's true. But the database was never the target. [y2] Nothing here was too long, so nothing overflowed. [y3] And return-oriented programming uses code that's already there. This attacker brought a script. Then the script copies the thing that keeps each customer signed in, and somebody else uses it to pass for them. [n3] That part has a name, too. It's session hijacking.
 
 ## Where to go next (outro)
 

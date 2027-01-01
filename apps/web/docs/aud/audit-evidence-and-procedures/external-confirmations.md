@@ -38,6 +38,17 @@ The auditor of Bear Co., a nonissuer, is deciding whether to confirm Bear's acco
 
 AICPA auditing standards presume that the auditor will confirm accounts receivable. The auditor may omit confirmation only when the overall balance is immaterial, when confirmation procedures would be ineffective, or when the assessed risk of material misstatement is low and other planned substantive procedures address it, and the auditor documents which exception applies. Customers with a known practice of not answering make confirmation ineffective. A management request triggers the separate procedures for a refusal, and small, homogeneous balances bear on the form of the request, not on whether to confirm.
 
+```drawing
+id: FIG-AUD-00916
+# Only three things let a nonissuer's auditor skip it
+text: Questions in order. Is the whole balance immaterial? If yes: May be omitted. Would confirming be ineffective? (Bear's customers never answer). If yes: May be omitted. Is the risk low, and tested in other ways? If yes: May be omitted. At the end: Confirm the receivables.
+fork
+- Is the whole balance immaterial? | Yes > May be omitted
+- Would confirming be ineffective? ;; Bear's customers never answer | Yes > __May be omitted__
+- Is the risk low, and tested in other ways? | Yes > May be omitted
+- (end) Confirm the receivables
+```
+
 </MultipleChoice>
 
 ### Issuers: PCAOB Standards {/* #issuers-pcaob-as-2310 */}
@@ -67,6 +78,17 @@ Polar Inc. is an issuer with a December 31, Year 2, year-end. It holds cash at t
   > Reconciliations and the ledger are Polar's own records, so agreeing them to each other provides no evidence from outside Polar.
 
 PCAOB standards require the auditor of an issuer to confirm cash and cash equivalents held by third parties, or to obtain the evidence by directly accessing information held by a knowledgeable external source, as when the auditor, not the company, retrieves the institution's records. Documents that pass through the company's hands and the company's own reconciliations do not meet the requirement. The AICPA exceptions for an immaterial balance, ineffective procedures, or low risk apply to the presumption to confirm receivables in a nonissuer audit, not to cash under PCAOB standards, so the low assessed risk does not change the answer.
+
+```drawing
+id: FIG-AUD-00917
+# Direct access never goes through Polar
+text: The path of three pieces of evidence to the auditor. Direct access goes straight from the bank or broker to the auditor. The statements that the treasurer downloads pass through Polar. Polar's reconciliation starts at Polar.
+svg h=280
+<text x="540" y="36" class="ax" text-anchor="start">Bank or broker</text><text x="1110" y="36" class="ax" text-anchor="middle">Polar</text><text x="1680" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="100">Direct access</text><path d="M560 86H1660" stroke="var(--green)" stroke-width="5" /><circle cx="560" cy="86" r="13" fill="var(--green)" /><circle cx="1660" cy="86" r="13" fill="var(--green)" /><text x="0" y="178">Downloaded statements</text><path d="M560 164H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="560" cy="164" r="13" fill="var(--quiet)" /><circle cx="1110" cy="164" r="13" fill="var(--quiet)" /><circle cx="1660" cy="164" r="13" fill="var(--quiet)" /><text x="0" y="256">Reconciliation</text><path d="M1110 242H1660" stroke="var(--quiet)" stroke-width="5" /><circle cx="1110" cy="242" r="13" fill="var(--quiet)" /><circle cx="1660" cy="242" r="13" fill="var(--quiet)" />
+[phone]
+svg h=412
+<text x="0" y="36" class="ax" text-anchor="start">Bank or broker</text><text x="380" y="36" class="ax" text-anchor="middle">Polar</text><text x="760" y="36" class="ax" text-anchor="end">Auditor</text><text x="0" y="110">Direct access</text><path d="M20 148H740" stroke="var(--green)" stroke-width="5" /><circle cx="20" cy="148" r="13" fill="var(--green)" /><circle cx="740" cy="148" r="13" fill="var(--green)" /><text x="0" y="228">Downloaded statements</text><path d="M20 266H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="20" cy="266" r="13" fill="var(--quiet)" /><circle cx="380" cy="266" r="13" fill="var(--quiet)" /><circle cx="740" cy="266" r="13" fill="var(--quiet)" /><text x="0" y="346">Reconciliation</text><path d="M380 384H740" stroke="var(--quiet)" stroke-width="5" /><circle cx="380" cy="384" r="13" fill="var(--quiet)" /><circle cx="740" cy="384" r="13" fill="var(--quiet)" />
+```
 
 </MultipleChoice>
 
@@ -114,6 +136,16 @@ Kodiak Corp.'s auditor is considering blank positive confirmation forms for rece
 
 Both forms are positive confirmations, so the auditor expects a reply in every case and follows up on nonresponses. A blank (open) form gives no amount, so a reply reflects the customer's own records and is more reliable, but it takes more effort and usually gets fewer responses. A formatted (closed) form gets more responses, but a respondent may agree to the amount shown without checking it.
 
+```drawing
+id: FIG-AUD-00918
+# The form that is harder to answer is the better evidence
+text: A table. The customer has to, Blank form: Look up the amount; Formatted form: Agree to the amount. Replies, Blank form: Fewer; Formatted form: More. Each reply is, Blank form: More reliable; Formatted form: Less reliable.
+table | Blank form | Formatted form
+- The customer has to | Look up the amount | Agree to the amount
+- Replies | __Fewer__ | More
+- Each reply is | __More reliable__ | Less reliable
+```
+
 </MultipleChoice>
 
 #### Confirming Invoices Instead of Balances {/* #confirming-invoices-instead-of-balances */}
@@ -140,6 +172,21 @@ Polar Inc.'s auditor sends positive requests asking customers to confirm their y
   > A request is designed around what the respondent can confirm. Customers that track invoices individually can confirm each open invoice from their own records.
 
 In designing a confirmation request, the auditor considers whether the confirming party can readily confirm or provide the information requested. Customers whose payment systems track invoices individually often cannot confirm a total balance, so the auditor lists the open invoices that make up the balance and asks the customer to confirm each. The replies are more likely to come back and more reliable, because the customers check them against their own records. Negative and blank requests do not solve the problem, and planning on alternative procedures gives up evidence the auditor could have obtained.
+
+```drawing
+id: FIG-AUD-00919
+# Ask for what the customer's system can answer
+text: Two requests to the same large customer. One asks for the total balance that it owes Polar, which its system cannot report. The other lists its open invoices and asks about each one, which it can look up.
+[left 50]
+doc One total ;; To a large customer
+- Balance that you owe Polar | $______
+note The system cannot report it
+[right]
+doc A list of invoices ;; To the same customer
+- First open invoice | Yes / No
+- Second open invoice | Yes / No
+note __Each one can be looked up__
+```
 
 </MultipleChoice>
 
@@ -226,6 +273,19 @@ The auditor of Panda Industries is concerned that Panda understated its accounts
 
 The risk is understatement, so the relevant assertion is completeness, and the sample must come from a source that includes liabilities missing from the records. For payables that source is the list of vendors Panda does business with, so the auditor confirms major suppliers, including those with small or zero recorded balances. The requests usually ask the vendor to state the balance (a blank form) rather than agree to Panda's figure. The auditor also searches for unrecorded liabilities by examining payments after year-end.
 
+```drawing
+id: FIG-AUD-00921
+# A payable left out is not on Panda's own list
+text: Two lists. Panda's suppliers during the year include one that is not on the year-end payables listing. Going from the suppliers to the listing finds it. A selection made from the listing never would.
+svg h=350
+<text x="0" y="38" font-weight="600">Suppliers</text><path d="M0 58H560" stroke="var(--text)" stroke-width="3" /><text x="1120" y="38">Payables listing</text><path d="M1120 58H1680" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="560" height="40" fill="var(--line)" /><rect x="1120" y="78" width="560" height="40" fill="var(--line)" /><path d="M574 98H1106M1092 86L1106 98L1092 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="560" height="40" fill="var(--line)" /><rect x="1120" y="134" width="560" height="40" fill="var(--line)" /><path d="M574 154H1106M1092 142L1106 154L1092 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="560" height="40" fill="var(--green)" /><rect x="1122" y="192" width="556" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M574 210H1106M1092 198L1106 210L1092 222" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="246" width="560" height="40" fill="var(--line)" /><rect x="1120" y="246" width="560" height="40" fill="var(--line)" /><path d="M574 266H1106M1092 254L1106 266L1092 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="560" height="40" fill="var(--line)" /><rect x="1120" y="302" width="560" height="40" fill="var(--line)" /><path d="M574 322H1106M1092 310L1106 322L1092 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small A selection from the payables listing would never include the missing one.
+[phone]
+svg h=350
+<text x="0" y="38" font-weight="600">Suppliers</text><path d="M0 58H290" stroke="var(--text)" stroke-width="3" /><text x="470" y="38">Payables listing</text><path d="M470 58H760" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="290" height="40" fill="var(--line)" /><rect x="470" y="78" width="290" height="40" fill="var(--line)" /><path d="M304 98H456M442 86L456 98L442 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="290" height="40" fill="var(--line)" /><rect x="470" y="134" width="290" height="40" fill="var(--line)" /><path d="M304 154H456M442 142L456 154L442 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="290" height="40" fill="var(--green)" /><rect x="472" y="192" width="286" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M304 210H456M442 198L456 210L442 222" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="246" width="290" height="40" fill="var(--line)" /><rect x="470" y="246" width="290" height="40" fill="var(--line)" /><path d="M304 266H456M442 254L456 266L442 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="290" height="40" fill="var(--line)" /><rect x="470" y="302" width="290" height="40" fill="var(--line)" /><path d="M304 322H456M442 310L456 322L442 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small A selection from the payables listing would never include the missing one.
+```
+
 </MultipleChoice>
 
 ### Confirming Terms and Side Agreements {/* #confirming-terms-and-side-agreements */}
@@ -252,6 +312,21 @@ Kodiak Corp., whose sales director earns a revenue bonus, recorded unusually lar
   > A statement from the person whose bonus depends on the sales is weak evidence and cannot replace evidence from the distributor.
 
 A balance confirmation shows that the distributor agrees it owes the amount, but it says nothing about terms that could make the revenue premature, such as a right to return unsold goods or to delay payment until the goods are resold. Large year-end sales to a new customer, with a bonus tied to revenue, point to that risk. Confirming the relevant terms, and the absence of side agreements, with someone at the distributor who knows the arrangement addresses it directly. Kodiak's own invoices and shipping documents show what was billed and shipped, not what was agreed outside the written contract.
+
+```drawing
+id: FIG-AUD-00922
+# A balance can be right, and the sale still too early
+text: A table. Do you owe this amount?, Balance: Yes; Terms: Yes. May you return the goods?, Balance: Not asked; Terms: Yes. May you pay after you resell them?, Balance: Not asked; Terms: Yes.
+table What the distributor is asked | Balance | Terms
+- Do you owe this amount? | Yes | Yes
+- May you return the goods? | __=yellow Not asked__ | Yes
+- May you pay after you resell them? | __=yellow Not asked__ | Yes
+[phone]
+table Is it asked? | Balance | Terms
+- Do you owe it? | Yes | Yes
+- May you return it? | __=yellow No__ | Yes
+- May you pay later? | __=yellow No__ | Yes
+```
 
 </MultipleChoice>
 
@@ -685,6 +760,21 @@ To test the completeness of Bear Co.'s accounts payable, the auditor will send c
 
 For payables the risk is understatement, so confirmations test completeness, and the request should draw out amounts missing from Bear's records. A blank positive request asks the supplier to state what Bear owes, so an unrecorded liability shows up as a difference. A formatted request or a list of recorded invoices invites the supplier to agree with what Bear already recorded, and a negative request treats silence as agreement. Blank requests draw fewer replies, so the auditor follows up on nonresponses and also searches for unrecorded liabilities among payments made after year-end.
 
+```drawing
+id: FIG-AUD-00933
+# Only the blank request can bring out a missing bill
+text: Two requests to a supplier with no recorded balance. The blank one leaves the amount that Bear owes empty, so the supplier states what is owed. The formatted one shows $0 and asks whether the supplier agrees, which it may do without checking.
+[left 50]
+doc Blank ;; To a supplier with no recorded balance
+- Amount that Bear owes you | $______
+note __The supplier states what is owed__
+[right]
+doc Formatted ;; To the same supplier
+- Amount that Bear owes you | $0
+- Do you agree? | Yes / No
+note The supplier may just agree
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00580">
@@ -718,6 +808,21 @@ Bear Co.'s management asks the auditor not to confirm its largest customer's bal
   > Withdrawal is far too severe. The auditor has evidence about the balance and considers what the refusal implies for the rest of the audit.
 
 When management refuses to let the auditor send a confirmation request, AICPA auditing standards require the auditor to ask why and seek evidence about the reason, evaluate the implications for the assessed risks, including fraud risk, and perform alternative procedures. If the refusal is unreasonable, or alternative procedures fail, the auditor communicates with those charged with governance and determines the implications for the audit and the opinion. Here the refusal is unreasonable, so the communication is required even though the January payment gives good evidence that the balance existed. Because sufficient evidence was obtained, a scope limitation does not follow.
+
+```drawing
+id: FIG-AUD-00935
+# Evidence settles the scope, but not the refusal
+text: A table. Reasonable, Other procedures work: Go on; They fail: Report it: scope limitation. Unreasonable, Other procedures work: Report it; They fail: Report it: scope limitation. Reported to those charged with governance.
+table The refusal was | Other procedures work | They fail
+- Reasonable | Go on | Report it: scope limitation
+- Unreasonable | __Report it__ | Report it: scope limitation
+small Reported to those charged with governance.
+[phone]
+table Refusal | Others work | Others fail
+- Reasonable | Go on | Report it
+- Unreasonable | __Report it__ | Report it
+small Reported to those charged with governance. Only failed procedures limit the scope.
+```
 
 </MultipleChoice>
 

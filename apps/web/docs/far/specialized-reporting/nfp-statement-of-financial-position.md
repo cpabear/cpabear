@@ -196,6 +196,17 @@ What amount should Grizzly report as pledges receivable, net, in its December 31
 
 An unconditional promise collected over several years is measured at the present value of the cash the NFP expects to receive. Grizzly expects \$228,000 in all (95% of \$240,000), worth \$203,149 today. On the face of the statement, Grizzly can show the \$240,000 face amount less an allowance of \$12,000 and a discount of \$24,851 (\$228,000 - \$203,149). The revenue is with donor restrictions, both for the visitor center and because the cash arrives in later years.
 
+```drawing
+id: FIG-FAR-01596
+# What the $240,000 promise is worth today
+text: A bar. Promised over three years: $240,000: $203,149 (pledges receivable, net) and $24,851 (discount). The last piece is the $12,000 that Grizzly does not expect to collect.
+stack max=240000 Promised over three years: $240,000
+- green 203149 $203,149 ;; Pledges receivable, net
+- gray 24851 $24,851 ;; Discount
+- dark 12000
+small The last piece is the $12,000 that Grizzly does not expect to collect.
+```
+
 </MultipleChoice>
 
 #### Pledges Due Within One Year {/* #pledges-due-within-one-year */}
@@ -237,6 +248,17 @@ What amount should Bruin report as pledges receivable, net, in its December 31, 
 
 Bruin measures the Polar pledge, due within one year, at net realizable value: \$60,000 × 95% = \$57,000. The Kodiak pledge is due in two years, so it is measured at present value: \$100,000 × 0.907029 = \$90,703. Pledges receivable, net, total \$57,000 + \$90,703 = \$147,703. Both pledges are with donor restrictions: Kodiak's for the reading center and its timing, and Polar's because its cash arrives in Year 2.
 
+```drawing
+id: FIG-FAR-01597
+# Only the later pledge is worth discounting
+text: A timeline. December 31, Year 1: Both: $147,703. March 31, Year 2: 95% of $60,000: $57,000. December 31, Year 3: $100,000, worth $90,703 in Year 1. A period: Two years of discount, at 5%.
+timeline 0..24 pad=150
+- 0 w=340 December 31, Year 1 ;; Both: __$147,703__
+- 3.5 ^ w=460 March 31, Year 2 ;; 95% of $60,000: $57,000
+- 24 w=380 December 31, Year 3 ;; $100,000, worth // $90,703 in Year 1
+- span green 0..24 Two years of discount, at 5%
+```
+
 </MultipleChoice>
 
 ### 2. Investments at Fair Value {/* #2-investments-at-fair-value */}
@@ -269,6 +291,25 @@ These investments earned \$14,000 of interest and dividends in Year 1. Bruin's d
   > This adds the \$25,000 of endowment appreciation. Return on a donor-restricted endowment stays in net assets with donor restrictions until it is appropriated for spending.
 
 An NFP reports debt securities, and equity securities with readily determinable fair values, at fair value, whatever it intends to do with them. It has no other comprehensive income, so unrealized gains and losses go to investment return in the statement of activities. Return on investments no donor restricted is without donor restrictions: \$14,000 + \$18,000 - \$10,000 = \$22,000. The endowment's \$25,000 of appreciation is investment return with donor restrictions.
+
+```drawing
+id: FIG-FAR-01598
+# Both changes in value go straight into the return
+text: A running total: Interest and dividends, $14,000; gain on equity securities, plus $18,000; loss on debt securities, minus $10,000; investment return, $22,000. The endowment's $25,000 belongs to the other class.
+bridge h=360 $
+- (start) Interest and // dividends | 14000
+- Gain on equity // securities | +18000
+- Loss on debt // securities | -10000
+- (total) Investment // return | 22000
+small The endowment's $25,000 belongs to the other class.
+[phone]
+table | Amount
+- Interest and dividends | $14,000
+- Gain on equity securities | 18,000
+- Loss on debt securities | (10,000)
+- (total) Investment return | $22,000
+small The endowment's $25,000 belongs to the other class.
+```
 
 </MultipleChoice>
 
@@ -341,6 +382,16 @@ Dr. Cash[a] 30,000
     Cr. Refundable advance[l] 30,000
 ```
 
+```drawing
+id: FIG-FAR-01599
+# First ask about a condition, then about a restriction
+text: Questions in order. Must Bruin clear a barrier, or give it back? If yes: Panda: $30,000 is a liability. Did the donor limit the use or the time? If no: Without donor restrictions. At the end: Kodiak: $50,000, restricted.
+fork
+- Must Bruin clear a barrier, or give it back? | Yes > Panda: $30,000 is a liability
+- Did the donor limit the use or the time? | No > Without donor restrictions
+- (end) Kodiak: $50,000, restricted
+```
+
 </MultipleChoice>
 
 #### When the Barrier Is Overcome {/* #when-the-barrier-is-overcome */}
@@ -384,6 +435,23 @@ In Year 1, Polar Co. promised Bruin Community Foundation, a nongovernmental, not
 
 A conditional promise is recognized in full when its barrier is overcome. Until April 20, Year 2, the \$50,000 advance was a refundable advance, and the rest of the promise was only disclosed. On that date the whole \$150,000 became contribution revenue. The \$50,000 is without donor restrictions, because the gift is for general operations, and the \$100,000 receivable is with donor restrictions until it is due, because its payment comes in Year 3.
 
+```drawing
+id: FIG-FAR-01600
+# The revenue comes in a year with no cash at all
+text: Columns. Year 1: $50,000 (Cash received), $0 (Contribution revenue). Year 2: $0 (Cash received), $150,000 (Contribution revenue). Year 3: $100,000 (Cash received), $0 (Contribution revenue).
+columns h=360 $
+- (legend) gray Cash received
+- (legend) green Contribution revenue
+- Year 1 | 50000 | 0
+- Year 2 | 0 | 150000
+- Year 3 | 100000 | 0
+[phone]
+table | Cash | Revenue
+- Year 1 | $50,000 | $0
+- Year 2 | 0 | __150,000__
+- Year 3 | 100,000 | 0
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00756">
@@ -400,6 +468,20 @@ In Year 1, the Ursa Family Trust promised Grizzly Wildlife Fund, a nongovernment
   > Once Grizzly obtained the license, the promise became unconditional, and because the donor limited it to the clinic, all \$80,000 is revenue with donor restrictions.
 
 A conditional promise is recognized when its barrier is overcome, here in March, Year 2. Its class then follows any donor restriction: the gift is for the clinic, so all \$80,000 is contributions with donor restrictions. As Grizzly spends on the clinic, it releases the restriction, \$30,000 in Year 2, leaving \$50,000 in net assets with donor restrictions at year-end.
+
+```drawing
+id: FIG-FAR-01601
+# First the condition falls, then the restriction
+text: A timeline. The promise: No revenue. March: the license: $80,000 of revenue. December 31: $30,000 released, $50,000 left. A period: Conditional. A period: With donor restrictions.
+timeline 0..24 pad=60
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 6 w=300 The promise ;; No revenue
+- 14.5 w=380 March: the license ;; __$80,000 of revenue__
+- 23.5 w=340 December 31 ;; $30,000 released, // $50,000 left
+- span gray 6..14.5 Conditional
+- span green 14.5..23.5 With donor restrictions
+```
 
 </MultipleChoice>
 
@@ -426,6 +508,18 @@ On October 1, Year 1, 400 people joined Grizzly Wildlife Fund, a nongovernmental
   > This treats the dues as a contribution, recognized when received. Members receive benefits worth about what they pay, so the dues are an exchange transaction earned over the membership year.
 
 Dues that buy benefits of roughly equal value are an exchange transaction under the revenue recognition standard, earned as Grizzly provides the benefits over the membership year. By December 31, Year 1, three months have passed: \$60,000 × 3/12 = \$15,000 of revenue, and the other \$45,000 is a contract liability, dues received in advance. Had the dues been well above the value of the benefits, the excess would have been a contribution.
+
+```drawing
+id: FIG-FAR-01602
+# Three of the twelve months fall in Year 1
+text: A timeline. October 1: $60,000 received. A period: $15,000. A period: $45,000 still to be earned.
+timeline 0..24
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 9 w=420 October 1 ;; $60,000 received
+- span green 9..12 $15,000
+- span gray 12..21 $45,000 still to be earned
+```
 
 </MultipleChoice>
 
@@ -461,6 +555,17 @@ On October 1, Year 1, 200 people joined the art museum of Polar University, a no
 
 Dues worth more than the benefits they buy are part exchange and part contribution. Of the \$80,000 received, \$20,000 (200 × \$100) pays for benefits and is earned evenly over the 12 months: by December 31, \$5,000 is dues revenue and \$15,000 is dues received in advance, a contract liability. The other \$60,000 is contribution revenue without donor restrictions, recognized on October 1: \$60,000 + \$5,000 = \$65,000.
 
+```drawing
+id: FIG-FAR-01603
+# Most of each payment is a gift
+text: A bar. Received on October 1: $80,000: $60,000 (a gift: revenue at once) and $15,000 (benefits still to come). The short piece is $5,000, for three months of benefits.
+stack max=80000 Received on October 1: $80,000
+- green 60000 $60,000 ;; A gift: revenue at once
+- green 5000
+- (hatch) 15000 $15,000 ;; Benefits // still to come
+small The short piece is $5,000, for three months of benefits.
+```
+
 </MultipleChoice>
 
 ### 6. Perpetual Endowment {/* #6-perpetual-endowment */}
@@ -495,6 +600,26 @@ On January 2, Year 1, a donor gave Bruin Community Foundation, a nongovernmental
   > This keeps the \$20,000 spent on scholarships in the restricted class. Spending it for the donor's purpose satisfies the restriction, so it is released to net assets without donor restrictions.
 
 The gift is a contribution with donor restrictions that must be held in perpetuity. Its return is also restricted, both by the donor's scholarship purpose and because endowment return stays with donor restrictions until the board appropriates it. Once the board appropriated \$20,000 and Bruin spent it on scholarships, that amount was released: \$500,000 + \$15,000 + \$25,000 - \$20,000 = \$520,000. The quasi-endowment is a board designation and stays in net assets without donor restrictions.
+
+```drawing
+id: FIG-FAR-01604
+# The gift stays whole, and the return waits to be spent
+text: A running total: The gift, $500,000; dividends, plus $15,000; appreciation, plus $25,000; spent on scholarships, minus $20,000; December 31, $520,000.
+bridge h=360 min=450000 $
+- (start) The gift | 500000
+- Dividends | +15000
+- Appreciation | +25000
+- Spent on // scholarships | -20000
+- (total) December 31 | 520000
+small The columns start at $450,000.
+[phone]
+table | Amount
+- The gift | $500,000
+- Dividends | 15,000
+- Appreciation | 25,000
+- Spent on scholarships | (20,000)
+- (total) December 31 | $520,000
+```
 
 </MultipleChoice>
 
@@ -546,6 +671,18 @@ The gifts had earned no investment return by year-end. What amount should Bruin 
 
 Only donors impose restrictions. The term endowment is with donor restrictions until its ten years end, even though its principal will then be free for any use, and the permanent endowment is with donor restrictions in perpetuity: \$250,000 + \$400,000 = \$650,000. The quasi-endowment is a board designation and stays in net assets without donor restrictions.
 
+```drawing
+id: FIG-FAR-01605
+# Donors' limits bind, and the board can lift its own
+text: A timeline. Year 1: The gifts. Ten years later: $250,000 is free to use. A period: Donor: $250,000, for ten years. A period: Donor: $400,000, for good. A period: Board: $150,000, for as long as it likes.
+timeline 0..15 pad=60
+- 0 w=300 Year 1 ;; The gifts
+- 10 w=420 Ten years later ;; $250,000 is free to use
+- span row=1 green 0..10 Donor: $250,000, for ten years
+- span row=2 green 0..15 Donor: $400,000, for good
+- span row=3 gray 0..15 Board: $150,000, for as long as it likes
+```
+
 </MultipleChoice>
 
 ### 7. Release for the X-Ray Unit {/* #7-release-for-the-x-ray-unit */}
@@ -571,6 +708,17 @@ At January 1, Year 2, Bruin Community Foundation, a nongovernmental, not-for-pro
   > This releases the van's full \$90,000 cost. Only the \$80,000 the donor restricted can be released; the other \$10,000 came from resources without donor restrictions.
 
 A purpose restriction expires when the NFP spends the money for the purpose. For a gift restricted to buying a long-lived asset, that happens when the asset is placed in service, unless the donor says how long it must be used, so the whole \$80,000 is released on October 1, Year 2. The summer program gift is released as it is spent: \$15,000 in Year 2, with the other \$15,000 still restricted. Total releases are \$95,000.
+
+```drawing
+id: FIG-FAR-01606
+# One gift is released whole, and the other as it is spent
+text: Bars to compare. Van gift: $80,000, with the van in service: $80,000 (released). Reading program gift: $30,000: $15,000 (released) and $15,000 (not spent yet).
+stack max=80000 Van gift: $80,000, with the van in service
+- green 80000 $80,000 ;; Released
+stack max=80000 Reading program gift: $30,000
+- green 15000 $15,000 ;; Released
+- (hatch) 15000 $15,000 ;; Not spent yet
+```
 
 </MultipleChoice>
 
@@ -609,6 +757,18 @@ On January 2, Year 1, Kodiak Corp. gave Bruin Community Foundation, a nongovernm
   > This keeps the whole gift restricted until the six years are over. The restriction expires as the van is used over the required period, so part of it is released each year.
 
 A gift of a long-lived asset that the donor requires to be used for a stated period is a contribution with donor restrictions. The restriction expires over that period, here the van's six-year life, so Bruin releases \$90,000 ÷ 6 = \$15,000 a year, matching depreciation. After two years, \$60,000 remains in net assets with donor restrictions.
+
+```drawing
+id: FIG-FAR-01607
+# Two of the six years are behind Bruin
+text: A timeline. January 2, Year 1: A van worth $90,000. December 31, Year 2. End of Year 6: Nothing restricted. A period: $30,000 released. A period: $60,000 still restricted.
+timeline 0..6 pad=150
+- 0 w=340 January 2, Year 1 ;; A van worth $90,000
+- 2 w=340 December 31, Year 2
+- 6 w=340 End of Year 6 ;; Nothing restricted
+- span gray 0..2 $30,000 released
+- span green 2..6 $60,000 still restricted
+```
 
 </MultipleChoice>
 
@@ -654,6 +814,18 @@ Dr. Net assets with donor restrictions[e] 25,000
     Cr. Net assets without donor restrictions[e] 25,000
 ```
 
+```drawing
+id: FIG-FAR-01608
+# The gift covers only what the state did not
+text: Bars to compare. Program expenses: $70,000: $45,000 (paid by the state grant) and $25,000 (meets the restriction). The donor's gift: $50,000: $25,000 (released) and $25,000 (still restricted).
+stack max=70000 Program expenses: $70,000
+- gray 45000 $45,000 ;; Paid by the state grant
+- green 25000 $25,000 ;; Meets the restriction
+stack max=70000 The donor's gift: $50,000
+- green 25000 $25,000 ;; Released
+- (hatch) 25000 $25,000 ;; Still restricted
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01513">
@@ -670,6 +842,17 @@ In Year 1, Bruin Community Foundation, a nongovernmental, not-for-profit entity,
   > The expense is for the donor's purpose, the gift was available in Year 1, and no other outside source paid, so the restriction is met up to the amount of the bill.
 
 An expense releases a donor's gift when it is for the purpose the donor named, the time the donor named (if any) has come, and no other specific outside source paid for it. The account that paid the bill does not matter. Only the tutors' pay passes: the camp gift is for a later year, the rent is for a different purpose, and the roof reserve is the board's own limit, not a donor's. Bruin releases the tutoring gift up to the amount of the tutors' pay, although the donor's cash is still in its own account.
+
+```drawing
+id: FIG-FAR-01609
+# Three bills fail a test, and one passes them all
+text: Questions in order. Did a donor set the limit? If no: Roof repairs: the board did. Is the bill for the donor's purpose? If no: Rent: the gift is for books. Has the donor's time come? If no: Camp: the gift is for Year 2. At the end: Tutors' pay: the gift is released.
+fork
+- Did a donor set the limit? | No > Roof repairs: the board did
+- Is the bill for the donor's purpose? | No > Rent: the gift is for books
+- Has the donor's time come? | No > Camp: the gift is for Year 2
+- (end) Tutors' pay: the gift is released
+```
 
 </MultipleChoice>
 
@@ -773,6 +956,26 @@ What amount should Bruin report as net assets without donor restrictions at Dece
 
 Work through each correction's effect on the class. Moving the endowment gift to the restricted class removes \$90,000, and the release, the unrealized gain, and the reversal of the board designation add \$30,000, \$20,000, and \$50,000: \$800,000 - \$90,000 + \$30,000 + \$20,000 + \$50,000 = \$810,000. Only the gain changes total net assets, because it is the only correction that changes an asset or a liability.
 
+```drawing
+id: FIG-FAR-01610
+# Only one correction changes the total
+text: A table. Endowment gift, moved, Without donor restrictions: -90; With donor restrictions: +90; Total: 0. Release, recorded, Without donor restrictions: +30; With donor restrictions: -30; Total: 0. Gain, recorded, Without donor restrictions: +20; With donor restrictions: 0; Total: +20. Board's reserve, moved back, Without donor restrictions: +50; With donor restrictions: -50; Total: 0. Change, Without donor restrictions: +10; With donor restrictions: +10; Total: +20.
+table In thousands | Without donor // restrictions | With donor // restrictions | Total
+- Endowment gift, moved | -90 | +90 | 0
+- Release, recorded | +30 | -30 | 0
+- Gain, recorded | +20 | 0 | __+20__
+- Board's reserve, moved back | +50 | -50 | 0
+- (total) Change | +10 | +10 | +20
+[phone]
+table Restrictions | Without | With | Total
+- Endowment | -90 | +90 | 0
+- Release | +30 | -30 | 0
+- Gain | +20 | 0 | __+20__
+- Reserve | +50 | -50 | 0
+- (total) Change | +10 | +10 | +20
+small In thousands
+```
+
 </MultipleChoice>
 
 ---
@@ -857,6 +1060,16 @@ On December 31, Year 1, Panda Industries unconditionally promised Bruin Communit
 
 The pledge is measured at the present value of the cash Bruin expects to collect: \$50,000 × (0.9524 + 0.9070 + 0.8638) = \$136,160. In a classified statement, the present value of the installment due within the next year, \$47,620, is a current asset, and the other \$88,540 is noncurrent. The whole \$136,160 is in net assets with donor restrictions, both for the literacy program and because the cash arrives in later years.
 
+```drawing
+id: FIG-FAR-01611
+# Current means the present value of the next payment
+text: A bar. The pledge, at present value: $136,160: $47,620 (due in Year 2: current), $45,350 (due in Year 3) and $43,190 (due in Year 4).
+stack max=136160 The pledge, at present value: $136,160
+- green 47620 $47,620 ;; Due in Year 2: current
+- gray 45350 $45,350 ;; Due in Year 3
+- gray 43190 $43,190 ;; Due in Year 4
+```
+
 </MultipleChoice>
 
 ---
@@ -937,6 +1150,18 @@ The board has designated \$100,000 of the other investments as a quasi-endowment
   > This keeps the board-designated investments. The designation leaves them in net assets without donor restrictions, but it is an internal limit, so the note subtracts them and may explain that the board could undo it.
 
 The note starts from financial assets: cash, receivables, pledges, and investments, \$1,100,000 in all. Prepaid expenses and property never enter it. It subtracts what donors or the board have put out of reach and what will not become cash within a year: \$1,100,000 - \$500,000 - \$60,000 - \$100,000 = \$440,000.
+
+```drawing
+id: FIG-FAR-01612
+# Less than half of the financial assets can be spent
+text: Bars to compare. Financial assets: $1,100,000: $440,000 (available), $500,000 (endowment) and $160,000 (quasi-endowment and Year 3 pledge). Never in the count: $915,000 (property and prepaid expenses).
+stack max=1100000 Financial assets: $1,100,000
+- green 440000 $440,000 ;; Available
+- gray 500000 $500,000 ;; Endowment
+- dark 160000 $160,000 ;; Quasi-endowment // and Year 3 pledge
+stack max=1100000 Never in the count
+- (hatch) 915000 $915,000 ;; Property and prepaid expenses
+```
 
 </MultipleChoice>
 
@@ -1207,6 +1432,23 @@ What amount should Bruin report as total assets?
 
 Take each paper to its line. The food is a contribution of nonfinancial assets, recorded at fair value on December 29: \$40,000 more inventory. The clinic promise has a barrier and releases the donor if it is not met, so it is conditional. It is only disclosed, and the \$25,000 receivable comes off. The county's advance is conditional too, but the cash is in the bank, so the correction moves \$70,000 from revenue to a refundable advance and leaves assets alone. Total assets are \$2,000,000 + \$40,000 - \$25,000 = \$2,015,000.
 
+```drawing
+id: FIG-FAR-01613
+# Each paper lands on a different line
+text: A table. Food, recorded, Assets: +$40,000; Liabilities: $0; Net assets: +$40,000. Clinic promise, removed, Assets: -$25,000; Liabilities: $0; Net assets: -$25,000. County's advance, moved, Assets: $0; Liabilities: +$70,000; Net assets: -$70,000. Change, Assets: +$15,000; Liabilities: +$70,000; Net assets: -$55,000.
+table Correction | Assets | Liabilities | Net assets
+- Food, recorded | +$40,000 | $0 | +$40,000
+- Clinic promise, removed | -$25,000 | $0 | -$25,000
+- County's advance, moved | __$0__ | +$70,000 | -$70,000
+- (total) Change | +$15,000 | +$70,000 | -$55,000
+[phone]
+table In thousands | Assets | Owed | Net
+- Food | +40 | 0 | +40
+- Clinic | -25 | 0 | -25
+- County | __0__ | +70 | -70
+- (total) Change | +15 | +70 | -55
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01515">
@@ -1244,6 +1486,16 @@ At December 31, Year 1, Bruin Community Foundation, a nongovernmental, not-for-p
   > This is total net assets. It includes the \$900,000 that donors have restricted, which is reported as the other class.
 
 The statement reports total assets, total liabilities, and total net assets, split into two classes. Total net assets are \$3,200,000 - \$700,000 = \$2,500,000. Net assets with donor restrictions, \$900,000, include the endowment as well as the other restricted gifts, so net assets without donor restrictions are \$2,500,000 - \$900,000 = \$1,600,000, including the \$250,000 board-designated reserve.
+
+```drawing
+id: FIG-FAR-01614
+# Take off the debts, then what donors have limited
+text: A bar. Total assets: $3,200,000: $700,000 (liabilities), $900,000 (with donor restrictions) and $1,600,000 (without donor restrictions, the board's $250,000 included).
+stack max=3200000 Total assets: $3,200,000
+- gray 700000 $700,000 ;; Liabilities
+- dark 900000 $900,000 ;; With donor // restrictions
+- green 1600000 $1,600,000 ;; Without donor restrictions, // the board's $250,000 included
+```
 
 </MultipleChoice>
 
@@ -1314,6 +1566,17 @@ What amount should Bruin report as total liabilities in its December 31, Year 1,
 
 Only amounts Bruin owes are liabilities: accounts payable, the conditional grant advance, which is a refundable advance until Bruin opens the center, and dues paid for Year 2, a contract liability for benefits it has yet to provide: \$45,000 + \$40,000 + \$25,000 = \$110,000. The endowment gift and the pledge are contributions with donor restrictions. A restriction changes the class of net assets; it does not create a liability.
 
+```drawing
+id: FIG-FAR-01615
+# Three parties that Bruin still owes something
+text: A table. Vendors, What: Payment of their bills; Amount: $45,000. The foundation, What: A center, or its money back; Amount: 40,000. Members, What: Benefits in Year 2; Amount: 25,000. Liabilities, Amount: $110,000.
+table Owed to | What | Amount
+- Vendors | Payment of their bills | $45,000
+- The foundation | A center, or its money back | 40,000
+- Members | Benefits in Year 2 | 25,000
+- (total) Liabilities | | $110,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00775">
@@ -1338,6 +1601,18 @@ What amount should Bruin report as net assets with donor restrictions at Decembe
   > This keeps the computer gift restricted. A gift for buying a long-lived asset is released when the asset is placed in service, unless the donor says how long it must be used.
 
 A purpose restriction on a gift for buying a long-lived asset expires when the asset is placed in service, so the computer gift was released in June, Year 1, while the machine gift stays restricted until January 10, Year 2. The tutoring gift is released as it is spent. Net assets with donor restrictions are \$70,000 + (\$25,000 - \$10,000) = \$85,000.
+
+```drawing
+id: FIG-FAR-01616
+# Buying the machine does not release the gift
+text: A timeline. December 15: Bought. December 31: Year 1 ends. January 10: In service. A period: The $70,000 is still restricted. With $15,000 left of the tutoring gift, $85,000 is restricted at year-end.
+timeline 0..28 pad=150
+- 0 w=300 December 15 ;; Bought
+- 16 w=340 December 31 ;; Year 1 ends
+- 26 w=300 January 10 ;; __In service__
+- span green 0..26 The $70,000 is still restricted
+small With $15,000 left of the tutoring gift, $85,000 is restricted at year-end.
+```
 
 </MultipleChoice>
 

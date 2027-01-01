@@ -127,6 +127,15 @@ Polar Co.'s December 31, Year 2, balance sheet reports total stockholders' equit
 
 The framework says that general purpose financial reports are not designed to show the value of a reporting entity; they provide information that helps users estimate it. Because many assets are measured at cost and some sources of value, such as reputation, are not recognized at all, equity on the balance sheet usually differs from the market value of the shares. The auditor's unmodified opinion fits that conclusion: the difference is no sign of an error.
 
+```drawing
+id: FIG-FAR-01013
+# The balance sheet does not try to show what Polar is worth
+text: A bar. Market value of Polar's stock: $8,000,000: $3,000,000 (on the balance sheet) and $5,000,000 (assets kept at cost, and value that is never recognized).
+stack max=8000000 Market value of Polar's stock: $8,000,000
+- green 3000000 $3,000,000 ;; On the balance sheet
+- (hatch) 5000000 $5,000,000 ;; Assets kept at cost, and value // that is never recognized
+```
+
 </MultipleChoice>
 
 ---
@@ -341,6 +350,17 @@ Panda Industries has depreciated its delivery vehicles on the straight-line meth
 
 Consistency means using the same methods for the same items, from period to period within an entity or across entities in a single period. Panda's unchanged policy makes its own statements consistent. Comparability is the goal that consistency serves, and permitting different methods for similar items diminishes it, so a reader comparing Panda with Kodiak must adjust for the two depreciation methods. Because comparability does not mean uniformity, neither company is required to change.
 
+```drawing
+id: FIG-FAR-01015
+# The same every year, but not the same as Kodiak
+text: A table. Year 1, Panda: Straight-line; Kodiak: Double-declining. Year 2, Panda: Straight-line; Kodiak: Double-declining. Year 3, Panda: Straight-line; Kodiak: Double-declining. Down Panda's column: consistent. Across a row: harder to compare.
+table | Panda | Kodiak
+- Year 1 | Straight-line | Double-declining
+- Year 2 | Straight-line | Double-declining
+- Year 3 | Straight-line | Double-declining
+small Down Panda's column: consistent. Across a row: harder to compare.
+```
+
 </MultipleChoice>
 
 ### The Cost Constraint {/* #the-cost-constraint */}
@@ -439,6 +459,19 @@ What total amount should Polar report as liabilities for these items in its Dece
 
 A liability is a present obligation of an entity to transfer an economic benefit. The accrued interest (\$6,000), the customer's advance (\$18,000), and the declared dividend (\$10,000) are all obligations that exist at December 31, Year 2, for a total of \$34,000. The approved roof repairs and the expected store losses are future spending that Polar can still avoid, so neither is a liability yet.
 
+```drawing
+id: FIG-FAR-01017
+# Plans that Polar can still drop are not liabilities
+text: Bars to compare. Owed on December 31: $34,000: $6,000 (interest), $18,000 (advance) and $10,000 (dividend). Only expected in Year 3: $70,000: $40,000 (roof repairs) and $30,000 (store losses).
+stack max=70000 Owed on December 31: $34,000
+- green 6000 $6,000 ;; Interest
+- green 18000 $18,000 ;; Advance
+- green 10000 $10,000 ;; Dividend
+stack max=70000 Only expected in Year 3: $70,000
+- (hatch) 40000 $40,000 ;; Roof repairs
+- (hatch) 30000 $30,000 ;; Store losses
+```
+
 </MultipleChoice>
 
 ### Income Statement Elements {/* #income-statement-elements */}
@@ -493,6 +526,28 @@ Kodiak Corp.'s total stockholders' equity was \$800,000 at January 1, Year 2, an
   > The \$150,000 increase in equity, less the \$120,000 invested by owners, plus the \$70,000 distributed to owners through treasury stock (\$30,000) and dividends (\$40,000).
 
 Comprehensive income is the change in equity from nonowner sources: \$950,000 - \$800,000 - \$120,000 + \$30,000 + \$40,000 = \$100,000. Of that, \$85,000 is net income, so other comprehensive income was \$15,000. Whether the dividends have been paid does not matter, because the declaration is what reduces equity.
+
+```drawing
+id: FIG-FAR-01019
+# The part of the change that did not come from the owners
+text: A running total: January 1, $800,000; stock issued, plus $120,000; treasury stock, minus $30,000; dividends declared, minus $40,000; comprehensive income, plus $100,000; December 31, $950,000.
+bridge h=360 min=700000 $
+- (start) January 1 | 800000
+- Stock // issued | +120000
+- Treasury // stock | -30000
+- Dividends // declared | -40000
+- __Comprehensive // income__ | +100000
+- (total) December 31 | 950000
+small The columns start at $700,000.
+[phone]
+table | Amount
+- January 1 | $800,000
+- Stock issued | 120,000
+- Treasury stock | (30,000)
+- Dividends declared | (40,000)
+- __Comprehensive income__ | 100,000
+- (total) December 31 | $950,000
+```
 
 </MultipleChoice>
 
@@ -630,6 +685,17 @@ What total amount should Bear report for these three assets in its December 31, 
 
 Each asset uses its own measurement attribute: FIFO inventory at the lower of cost and net realizable value, \$46,000; equity securities with readily determinable fair values at fair value, \$34,000 (an exit price system); and equipment at depreciated historical cost, \$100,000 - \$40,000 = \$60,000. The total is \$140,000.
 
+```drawing
+id: FIG-FAR-01020
+# Three assets, three ways to measure
+text: A table. Inventory, Measured at: Net realizable value, below cost; Amount: $46,000. Equity securities, Measured at: Fair value; Amount: 34,000. Equipment, Measured at: Cost less depreciation; Amount: 60,000. Total, Amount: $140,000.
+table Asset | Measured at | Amount
+- Inventory | Net realizable value, below cost | $46,000
+- Equity securities | Fair value | 34,000
+- Equipment | Cost less depreciation | 60,000
+- (total) Total | | $140,000
+```
+
 </MultipleChoice>
 
 ---
@@ -662,6 +728,16 @@ At December 31, Year 1, Panda Industries' management identifies conditions that 
   > Management's plans are part of the disclosure in both cases. When they alleviate the doubt, they are the reason no explicit statement of substantial doubt is needed.
 
 Under GAAP, management evaluates whether conditions raise substantial doubt about the entity's ability to continue as a going concern within one year after the date the statements are issued (or available to be issued). If they do, disclosure is required either way. When management's plans alleviate the doubt, Panda discloses the principal conditions, management's evaluation of them, and the plans. Only if the plans do not alleviate the doubt must the notes also state that there is substantial doubt.
+
+```drawing
+id: FIG-FAR-01021
+# Plans can remove the doubt, but not the disclosure
+text: Questions in order. Do conditions raise substantial doubt? If no: No disclosure. Will management's plans probably remove the doubt? If no: Also say that there is substantial doubt. At the end: Disclose the conditions and plans.
+fork
+- Do conditions raise substantial doubt? | No > No disclosure
+- Will management's plans probably remove the doubt? | No > Also say that there is substantial doubt
+- (end) Disclose the conditions and plans
+```
 
 </MultipleChoice>
 
@@ -724,6 +800,18 @@ Polar Co., an SEC filer, issues its December 31, Year 1, financial statements on
   > Management looks ahead one year after the date the financial statements are issued, so obligations due through March 10, Year 3, are part of the evaluation.
 
 Under GAAP, substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within one year after the date the financial statements are issued (or available to be issued). Polar is an SEC filer, so the issuance date, March 10, Year 2, starts the period, and management must look through March 10, Year 3.
+
+```drawing
+id: FIG-FAR-01023
+# The one year starts when Polar issues the statements
+text: A timeline. December 31, Year 1: Balance sheet date. March 10, Year 2: Statements are issued. December 31, Year 2: Too early to stop. March 10, Year 3: The last day that counts. A period: The year that management looks at.
+timeline -0.5..16 pad=60
+- 0 w=300 December 31, Year 1 ;; Balance sheet date
+- 2.3 ^ w=320 March 10, Year 2 ;; Statements are issued
+- 12 ^ w=300 December 31, Year 2 ;; Too early to stop
+- 14.3 w=320 __March 10, Year 3__ ;; The last day that counts
+- span green 2.3..14.3 The year that management looks at
+```
 
 </MultipleChoice>
 
@@ -798,6 +886,17 @@ Panda Industries owns 100% of Polar Co. At December 31, Year 2, Panda's separate
 
 Consolidated statements present Panda and Polar as one economic entity, although they are separate legal entities. The \$200,000 intercompany note is eliminated against Polar's note payable: \$500,000 + \$150,000 - \$200,000 = \$450,000. The 6% interest rate does not affect the answer; the interest income and expense on the loan are eliminated as well.
 
+```drawing
+id: FIG-FAR-01026
+# A group cannot owe money to itself
+text: Bars to compare. Panda's notes receivable: $500,000: $300,000 (from outsiders) and $200,000 (from Polar: eliminated). Polar's notes receivable: $150,000 (from outsiders).
+stack max=500000 Panda's notes receivable: $500,000
+- green 300000 $300,000 ;; From outsiders
+- (hatch) 200000 $200,000 ;; From Polar: eliminated
+stack max=500000 Polar's notes receivable
+- green 150000 $150,000 ;; From outsiders
+```
+
 </MultipleChoice>
 
 ## Principles of Financial Reporting {/* #principles-of-financial-reporting */}
@@ -855,6 +954,18 @@ On October 1, Year 1, Cub Entertainment sold 600 annual streaming subscriptions 
   > This recognizes revenue when the cash is collected. Under GAAP, revenue is recognized as the performance obligation is satisfied, not when the customer pays.
 
 Cub collects \$72,000 (600 × \$120) and records it as unearned revenue, then recognizes \$6,000 a month as it provides the service. By December 31, Year 1, three months have passed, so Year 1 revenue is \$18,000 and the remaining \$54,000 is unearned revenue, a liability. The \$9,000 of marketing costs is an expense; it does not change the revenue.
+
+```drawing
+id: FIG-FAR-01027
+# Three months of streaming are done, and nine are owed
+text: A timeline. October 1: Collects $72,000. December 31: Year-end. September 30: Subscriptions end. A period: $18,000 earned. A period: $54,000 unearned.
+timeline 0..12 pad=40
+- 0 w=320 October 1 ;; Collects $72,000
+- 3 w=320 December 31 ;; Year-end
+- 12 w=320 September 30 ;; Subscriptions end
+- span green 0..3 $18,000 earned
+- span gray 3..12 $54,000 unearned
+```
 
 </MultipleChoice>
 
@@ -948,6 +1059,24 @@ What amount should Polar report as operating expenses for Year 2 under the accru
 
 Accrual-basis expense is cash paid, adjusted for the changes in the related prepaid and accrued balances: \$250,000 - (\$18,000 - \$12,000) + (\$9,000 - \$5,000) = \$248,000. The \$410,000 collected from customers relates to revenue, not expenses, and is not used.
 
+```drawing
+id: FIG-FAR-01029
+# Paid ahead is not expense yet, and owed already is
+text: A running total: Cash paid, $250,000; paid ahead for Year 3, minus $6,000; used, and not yet paid, plus $4,000; operating expenses, $248,000.
+bridge h=340 min=235000 $
+- (start) Cash paid | 250000
+- Paid ahead // for Year 3 | -6000
+- Used, and // not yet paid | +4000
+- (total) Operating // expenses | 248000
+small The columns start at $235,000.
+[phone]
+table | Amount
+- Cash paid | $250,000
+- Paid ahead for Year 3 | (6,000)
+- Used, and not yet paid | 4,000
+- (total) Operating expenses | $248,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00036">
@@ -971,6 +1100,25 @@ What amount should Kodiak report as revenue for Year 2 under the accrual basis?
   > This reverses both adjustments, adding the decrease in receivables and the increase in unearned revenue: \$500,000 + \$15,000 + \$12,000. Both changes mean some of the Year 2 cash was not Year 2 revenue, so both are subtracted.
 
 Accrual-basis revenue is cash collected plus the increase in accounts receivable plus the decrease in unearned revenue. Here receivables fell by \$15,000 and unearned revenue rose by \$12,000, so both adjustments are subtracted: \$500,000 - \$15,000 - \$12,000 = \$473,000. The \$300,000 paid for operating expenses relates to expenses, not revenue.
+
+```drawing
+id: FIG-FAR-01030
+# Some of the cash was for other years' work
+text: A running total: Cash collected, $500,000; for Year 1's work, minus $15,000; for Year 3's work, minus $12,000; Year 2 revenue, $473,000. The net changes.
+bridge h=340 min=440000 $
+- (start) Cash // collected | 500000
+- For Year 1's // work | -15000
+- For Year 3's // work | -12000
+- (total) Year 2 // revenue | 473000
+small The net changes. The columns start at $440,000.
+[phone]
+table | Amount
+- Cash collected | $500,000
+- For Year 1's work | (15,000)
+- For Year 3's work | (12,000)
+- (total) Year 2 revenue | $473,000
+small The net changes. 
+```
 
 </MultipleChoice>
 
@@ -1023,6 +1171,18 @@ Grizzly Inc. reported Year 2 sales of \$5,000,000. The analysts who follow Grizz
 
 Information is relevant if it can make a difference in users' decisions, through predictive value, confirmatory value, or both. The reported sales figure gives feedback on the analysts' \$4,800,000 forecast (confirmatory value) and is an input to their Year 3 projection (predictive value). Information does not have to be a forecast itself to have predictive value.
 
+```drawing
+id: FIG-FAR-01031
+# One number looks back and looks ahead
+text: A timeline. Earlier forecast: $4,800,000. Year 2 sales: $5,000,000. Year 3 projection: Still to come. A period: Tests the forecast: confirmatory. A period: Shapes the next one: predictive.
+timeline 0..2 pad=80
+- 0 w=420 Earlier forecast ;; $4,800,000
+- 1 w=420 Year 2 sales ;; $5,000,000
+- 2 w=420 Year 3 projection ;; Still to come
+- span gray 0..1 Tests the forecast: confirmatory
+- span green 1..2 Shapes the next one: predictive
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00038">
@@ -1040,6 +1200,16 @@ Bear Co. has a written policy of expensing any piece of equipment that costs les
 
 Under the matching principle, an item that benefits several years would normally be capitalized and depreciated. But an omission or misstatement matters only if it is material, that is, if it would probably change or influence the judgment of a reasonable person relying on the report. Expensing \$12,000 of small items against \$4,000,000 of pretax income would not, so the policy rests on materiality. The cost constraint points the same way: tracking and depreciating each small item would cost more than the information is worth.
 
+```drawing
+id: FIG-FAR-01032
+# Too small to change anyone's decision
+text: Bars to compare. Bear's pretax income: $4,000,000. Small equipment expensed right away: $12,000.
+stack max=4000000 Bear's pretax income
+- gray 4000000 $4,000,000
+stack max=4000000 Small equipment expensed right away
+- green 12000 $12,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00039">
@@ -1056,6 +1226,16 @@ Kodiak Corp. is a defendant in a material lawsuit. At December 31, Year 2, its a
   > An item that is not recognized may still need disclosure. Leaving out a material lawsuit would make the statements misleading.
 
 An item is recognized only when it meets the definition of an element, is measurable with a relevant measurement attribute, and can be depicted and measured with faithful representation. Kodiak's probable obligation may meet the definition of a liability, but with no reasonable estimate of the amount it fails the measurement criteria, so no liability is recognized. Under the full disclosure principle, a material item that is not recognized still belongs in the notes; the contingencies guidance requires Kodiak to describe the lawsuit and state that an estimate cannot be made.
+
+```drawing
+id: FIG-FAR-01033
+# Without an amount, the loss goes in the notes alone
+text: Questions in order. Will Kodiak probably have to pay? If no: No liability. Can it estimate the amount, even as a range? If no: No liability, but a note. At the end: Recognize a liability.
+fork
+- Will Kodiak probably have to pay? | No > No liability
+- Can it estimate the amount, even as a range? | No > __No liability, but a note__
+- (end) Recognize a liability
+```
 
 </MultipleChoice>
 
@@ -1107,6 +1287,16 @@ What amount, if any, should Grizzly report as a gain on the sale in Year 2?
 
 When no price is observable for the land or the note, the note is measured at the present value of its future cash flow at the market rate: \$100,000 × 0.826446 = \$82,645 (rounded). The gain is that amount less the land's carrying amount: \$82,645 - \$70,000 = \$12,645. The remaining \$17,355 of the face amount is interest income, earned over Year 2 and Year 3 as the discount is amortized. The annuity factors do not apply, because the note has one payment.
 
+```drawing
+id: FIG-FAR-01035
+# The note hides interest inside its face amount
+text: A bar. Face amount of the note: $100,000: $70,000 (carrying amount of the land), $12,645 (gain) and $17,355 (interest, later).
+stack max=100000 Face amount of the note: $100,000
+- gray 70000 $70,000 ;; Carrying amount of the land
+- green 12645 $12,645 ;; Gain
+- (hatch) 17355 $17,355 ;; Interest, // later
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00042">
@@ -1148,6 +1338,23 @@ What total amount of expense should Panda recognize for these costs in Year 2?
   > This expenses all \$36,000 of rent when it is paid: \$36,000 + \$5,000 + \$8,000. Rent paid for later periods is a prepaid asset, allocated to the months it covers.
 
 Costs that benefit several periods are allocated in a systematic and rational way: rent of \$36,000 × 9/36 = \$9,000, and depreciation of \$50,000 / 5 × 6/12 = \$5,000. The trade show booth has no benefit beyond the September show, so its \$8,000 is expensed immediately. Total expense is \$9,000 + \$5,000 + \$8,000 = \$22,000.
+
+```drawing
+id: FIG-FAR-01037
+# How much of each cost did Year 2 use?
+text: A table. Rent, It lasts: 36 months; In Year 2: 9 months; Expense: $9,000. Equipment, It lasts: 60 months; In Year 2: 6 months; Expense: 5,000. Trade show booth, It lasts: September; In Year 2: All of it; Expense: 8,000. Total, Expense: $22,000.
+table Cost | It lasts | In Year 2 | Expense
+- Rent | 36 months | 9 months | $9,000
+- Equipment | 60 months | 6 months | 5,000
+- Trade show booth | September | All of it | 8,000
+- (total) Total | | | $22,000
+[phone]
+table Cost | In Year 2 | Expense
+- Rent | 9 of 36 months | $9,000
+- Equipment | 6 of 60 months | 5,000
+- Booth | All of it | 8,000
+- (total) Total | | $22,000
+```
 
 </MultipleChoice>
 

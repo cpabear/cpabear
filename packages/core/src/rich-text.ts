@@ -1,7 +1,8 @@
 // The book's Markdown as data. The site turns Markdown into HTML, but the apps
 // draw it with native views, so the build reads each card and question once
 // (apps/web/scripts/rich-text.ts) and gives them this, with nothing left to
-// parse on a phone but journal entries (journal.ts) and formulas (math.ts).
+// parse on a phone but journal entries (journal.ts), syntax breakdowns
+// (breakdown.ts), and formulas (math.ts).
 
 /** A run of text: plain, or marked bold, italic, as code, or as a formula. */
 export type Inline =
@@ -20,8 +21,9 @@ export type Block =
   | { kind: "list"; start: number | null; items: Block[][] }
   /** The first row is the header. */
   | { kind: "table"; align: Align[]; rows: Inline[][][] }
-  /** A fence, as it is written in the book. */
-  | { kind: "journal" | "code"; code: string }
+  /** A fence, as it is written in the book: an entry (journal.ts), a line of
+   *  code taken apart (breakdown.ts), or any other code. */
+  | { kind: "journal" | "breakdown" | "code"; code: string }
   /** A formula on a line of its own. */
   | { kind: "math"; tex: string };
 

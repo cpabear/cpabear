@@ -87,6 +87,15 @@ In 2026, Ivy, who files single, earns \$160,000 of W-2 wages as an employee of P
 
 Net earnings from self-employment are \$50,000 × 92.35% = \$46,175. Ivy's \$160,000 of wages leave \$184,500 - \$160,000 = \$24,500 of the Social Security wage base, so the 12.4% portion is \$24,500 × 12.4% = \$3,038. The 2.9% Medicare portion has no cap: \$46,175 × 2.9% = \$1,339. Her SE tax is \$4,377, and half of it, \$2,189, is an adjustment to income on Schedule 1.
 
+```drawing
+id: FIG-REG-01299
+# Only part of Ivy's earnings bears the full 15.3%
+text: A bar. Ivy's net earnings: $46,175: $24,500 (15.3%: the room under the wage base) and $21,675 (2.9%: Medicare alone).
+stack max=46175 Ivy's net earnings: $46,175
+- green 24500 $24,500 ;; 15.3%: the room under the wage base
+- gray 21675 $21,675 ;; 2.9%: Medicare alone
+```
+
 </MultipleChoice>
 
 ### Several Businesses and Self-Employed Spouses {/* #several-businesses-and-self-employed-spouses */}
@@ -226,6 +235,16 @@ In 2026, Kira, who files single, earns \$150,000 of wages from Bear Co. She also
 
 A self-employed person combines wages and self-employment income in applying the threshold. Kira's \$150,000 of wages use up that much of the \$200,000 single threshold, so only \$50,000 of her self-employment income is below it, and the other \$30,000 bears the 0.9% tax: \$270. Bear Co. withheld none, because her wages are under \$200,000, so she pays the tax with her return on Form 8959. The dividends are investment income, which matters for the net investment income tax but not this one.
 
+```drawing
+id: FIG-REG-01300
+# Kira's wages fill most of the $200,000 first
+text: A bar. Wages and SE earnings: $230,000: $150,000 (her wages), $50,000 (SE, no tax) and $30,000 (SE, 0.9%).
+stack max=230000 Wages and SE earnings: $230,000
+- gray 150000 $150,000 ;; Her wages
+- dark 50000 $50,000 ;; SE, no tax
+- green 30000 __$30,000__ ;; SE, 0.9%
+```
+
 </MultipleChoice>
 
 ### Self-Employment Losses and the Threshold {/* #self-employment-losses-and-the-threshold */}
@@ -336,6 +355,19 @@ In 2026, Abby and Cole file jointly. They sell the home they have owned and live
 
 The couple excludes \$500,000 of the gain, so \$80,000 is taxable. MAGI is \$260,000 + \$10,000 + \$80,000 = \$350,000, which exceeds the \$250,000 joint threshold by \$100,000. Net investment income is \$10,000 + \$80,000 = \$90,000, the smaller amount, so the tax is 3.8% × \$90,000 = \$3,420. Their wages above \$250,000 also bring a separate additional Medicare tax of 0.9% × \$10,000 = \$90.
 
+```drawing
+id: FIG-REG-01301
+# Wages push up MAGI, but not investment income
+text: Bars to compare. Net investment income: $90,000: $80,000 (gain left after the exclusion) and $10,000 (dividends). MAGI above $250,000: $100,000: $80,000 (the same gain), $10,000 (dividends) and $10,000 (wages).
+stack max=100000 Net investment income: $90,000
+- green 80000 $80,000 ;; Gain left after the exclusion
+- dark 10000 $10,000 ;; Dividends
+stack max=100000 MAGI above $250,000: $100,000
+- green 80000 $80,000 ;; The same gain
+- dark 10000 $10,000 ;; Dividends
+- (hatch) 10000 $10,000 ;; Wages
+```
+
 </MultipleChoice>
 
 ---
@@ -406,6 +438,20 @@ For 2026, four children each have \$6,000 of interest and dividends and at least
 
 The kiddie tax applies to a child with unearned income above the threshold who does not file jointly, has a living parent, and at year-end is under 18; is 18 with earned income not more than half of his or her own support; or is a full-time student age 19 through 23 with earned income not more than half of his or her own support. Only Dee fits, so \$6,000 - \$2,700 = \$3,300 of her unearned income is taxed at her parent's rate.
 
+```drawing
+id: FIG-REG-01302
+# Dee is inside the student years, and Cal is past them
+text: A timeline. Ava, 18: Supports herself. Dee, 20: Full time. Ben, 21: Part time. Cal, 24: Full time. A period: Under 18. A period: 18. A period: 19 through 23: full-time students.
+timeline 16..25 pad=40
+- 18.5 ^ Ava, 18 ;; Supports herself
+- 20.5 ^ Dee, 20 ;; Full time
+- 21.5 Ben, 21 ;; Part time
+- 24.5 ^ Cal, 24 ;; Full time
+- span gray 16..18 Under 18
+- span dark 18..19 18
+- span green 19..24 19 through 23: full-time students
+```
+
 </MultipleChoice>
 
 ---
@@ -439,6 +485,21 @@ Pam is a self-employed, calendar-year taxpayer who must make estimated tax payme
   > This is the due date of the 2026 return. Paying the last installment with the return is three months late, and the penalty runs from January 15.
 
 An individual's estimated tax installments are due April 15, June 15, and September 15 of the tax year and January 15 of the next year. The periods they cover are not equal quarters: the fourth covers September 1 through December 31, so Pam's payment for that period is due January 15, 2027.
+
+```drawing
+id: FIG-REG-01303
+# The four periods are 3, 2, 3, and 4 months long
+text: A timeline. April 15. June 15. September 15. January 15. A period: January to March. A period: 2 months. A period: June to August. A period: September to December.
+timeline 0..13 pad=40
+- 3.5 ^ w=260 April 15
+- 5.5 w=260 June 15
+- 8.5 ^ w=260 September 15
+- 12.5 ^ w=260 __January 15__
+- span gray 0..3 January to March
+- span dark 3..5 2 months
+- span gray 5..8 June to August
+- span green 8..12 September to December
+```
 
 </MultipleChoice>
 
@@ -524,6 +585,17 @@ Victor is self-employed and files single. His 2025 return, for a full 12-month y
 
 To avoid the penalty, a taxpayer pays the lesser of 90% of the current year's tax or 100% of the prior year's tax, which becomes 110% when the prior year's AGI exceeded \$150,000. Victor's choices are 90% × \$50,000 = \$45,000 and 110% × \$40,000 = \$44,000. Paying \$11,000 by each due date, \$44,000 in all, avoids the penalty even though he will owe \$6,000 more with his return.
 
+```drawing
+id: FIG-REG-01304
+# At 110%, last year's tax is still the cheaper test
+text: Columns. Tax for 2026: $50,000. 90% of it: $45,000. Tax for 2025: $40,000. 110% of it: $44,000.
+columns h=360 $
+- gray Tax for // 2026 | 50000
+- dark 90% // of it | 45000
+- gray Tax for // 2025 | 40000
+- green 110% // of it | 44000
+```
+
 </MultipleChoice>
 
 ### Farmers and Fishermen {/* #farmers-and-fishermen */}
@@ -587,6 +659,17 @@ In 2026, Hank, who files single, has no wages. His sole proprietorship reports \
 
 The additional Medicare tax on self-employment income starts from the same net earnings as SE tax: \$250,000 × 92.35% = \$230,875. Hank has no wages to use up the \$200,000 single threshold, so \$30,875 is above it, and the tax is \$30,875 × 0.9% = \$278, paid with his return on Form 8959. No employer withholds it, and none of it is part of the deduction for half of SE tax. The dividends are investment income and do not affect this tax.
 
+```drawing
+id: FIG-REG-01305
+# The 0.9% starts from 92.35% of Hank's profit
+text: A bar. Net profit: $250,000: $200,000 (below the threshold), $30,875 (0.9%) and $19,125. The dotted part is the 7.65% that SE earnings leave out.
+stack max=250000 Net profit: $250,000
+- gray 200000 $200,000 ;; Below the threshold
+- green 30875 __$30,875__ ;; 0.9%
+- (hatch) 19125 $19,125
+small The dotted part is the 7.65% that SE earnings leave out.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00589">
@@ -603,6 +686,18 @@ Tess is a qualifying surviving spouse for 2026. She earns \$240,000 of wages fro
   > This uses the \$200,000 threshold for the net investment income tax. A qualifying surviving spouse uses the \$250,000 joint threshold for that tax.
 
 The two thresholds match except for a qualifying surviving spouse. For the additional Medicare tax she uses \$200,000, so (\$240,000 - \$200,000) × 0.9% = \$360, which Panda withholds. For the net investment income tax she uses \$250,000, so the tax is 3.8% of the lesser of \$30,000 of net investment income or \$270,000 - \$250,000 = \$20,000: 3.8% × \$20,000 = \$760.
+
+```drawing
+id: FIG-REG-01306
+# A surviving spouse has a different line for each tax
+text: Bars to compare. Additional Medicare tax: wages of $240,000: $200,000 (below the line) and $40,000 (0.9%). Net investment income tax: MAGI of $270,000: $250,000 (below the line) and $20,000 (3.8%).
+stack max=270000 Additional Medicare tax: wages of $240,000
+- gray 200000 $200,000 ;; Below the line
+- green 40000 __$40,000__ ;; 0.9%
+stack max=270000 Net investment income tax: MAGI of $270,000
+- gray 250000 $250,000 ;; Below the line
+- green 20000 __$20,000__ ;; 3.8%
+```
 
 </MultipleChoice>
 
@@ -621,6 +716,16 @@ Finn, age 16, is claimed as a dependent by his parents. In 2026 he earns \$1,000
 
 Finn's gross income is \$5,000, and his standard deduction is the greater of \$1,350 or \$1,000 + \$450 = \$1,450, so his taxable income is \$3,550. Unearned income above two times the base amount, \$4,000 - \$2,700 = \$1,300, is taxed at his parents' rate. The rest of his taxable income, \$3,550 - \$1,300 = \$2,250, is taxed at his own rate. The larger standard deduction lowers the income taxed at his rate, not the amount taxed at his parents'.
 
+```drawing
+id: FIG-REG-01307
+# Finn's own rate gets the middle layer
+text: A bar. Finn's wages, interest, and dividends: $5,000: $1,450 (standard deduction), $2,250 (at his own rate) and $1,300 (at his parents' rate).
+stack max=5000 Finn's wages, interest, and dividends: $5,000
+- (hatch) 1450 $1,450 ;; Standard deduction
+- green 2250 __$2,250__ ;; At his own rate
+- gray 1300 $1,300 ;; At his parents' rate
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00591">
@@ -637,6 +742,18 @@ Iris is self-employed and files single. For 2026 she expects \$14,000 of regular
   > This applies the 110% rule for high-income taxpayers. Iris's 2025 AGI was \$95,000, not more than \$150,000, so 100% of last year's tax is enough.
 
 For the estimated tax rules, a self-employed person's tax includes SE tax (and the additional Medicare and net investment income taxes, if any), because none of it is withheld. Iris's 2026 tax is \$14,000 + \$9,000 = \$23,000, and 90% of it is \$20,700. Her 2025 AGI was not over \$150,000, so the prior-year safe harbor is 100% of \$19,000. The lesser is \$19,000, or \$4,750 by each due date.
+
+```drawing
+id: FIG-REG-01308
+# Last year's tax is the lower bar to clear
+text: Bars to compare. Iris's 2026 tax: $23,000: $14,000 (income tax), $9,000 (self-employment tax) and 90%: $20,700. Her 2025 tax: $19,000 (the smaller safe harbor).
+stack max=29000 Iris's 2026 tax: $23,000
+- gray 14000 $14,000 ;; Income tax
+- dark 9000 $9,000 ;; Self-employment tax
+- (mark) 20700 90%: $20,700
+stack max=29000 Her 2025 tax
+- green 19000 __$19,000__ ;; The smaller safe harbor
+```
 
 </MultipleChoice>
 

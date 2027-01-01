@@ -5,7 +5,7 @@ description: "Sensitivity analysis, what-if scenarios, and predictive analytics 
 
 # Sensitivity, Scenarios, and Predictive Analytics
 
-<Picture name="telescope" />
+<Picture name="what-if-weather" />
 
 A positive net present value or a comfortable margin of safety says that a plan works if its estimates hold. This page asks what happens when they miss. Sensitivity analysis changes one assumption at a time to find which one matters most and where the decision flips. What-if scenarios change several assumptions together, around a coherent story such as a recession, and weigh the outcomes by their probabilities. Predictive analytics uses statistical models to forecast the inputs that the other techniques depend on, such as next year's sales volume.
 
@@ -13,7 +13,7 @@ The BAR blueprint tests these three techniques, with cost-benefit and breakeven 
 
 This page builds on [Planning Techniques](./planning-techniques.md), which teaches cost-benefit and breakeven analysis, and continues its running case, [Bear Co. Considers Automation](./planning-techniques.md#the-running-case-bear-co-considers-automation). Bear Co. makes two insulated coolers, the Standard (a \$120 price and an \$80 variable cost) and the Premium (\$240 and \$150), and budgets 10,000 coolers a year in a 60/40 mix, with fixed costs of \$360,000 and a 25% income tax rate. It is considering an automated line that costs \$600,000 installed and would last five years with no salvage value, so straight-line depreciation is \$120,000 a year. The line would cut direct labor by \$30 a cooler and needs a service contract and a technician that together cost \$90,000 a year. Bear Co. requires a 10% return.
 
-<Picture name="factory-machine" />
+<Picture name="one-slider-at-a-time" />
 
 Planning Techniques found that the line adds \$187,500 a year of after-tax cash flow, for an NPV of \$110,773 at 10% (3.79079 is the present value factor for a five-year ordinary annuity at 10%). Automation raises fixed costs to \$570,000 and the weighted-average contribution margin from \$60 to \$90 a cooler, so breakeven rises from 6,000 to 6,333 coolers, operating income at the budgeted 10,000 coolers rises from \$240,000 to \$330,000, and the degree of operating leverage rises from 2.50 to 2.73. The two plants earn the same operating income at 7,000 coolers, the indifference point. And the factors the NPV leaves out would have to cost Bear Co. more than about \$39,000 a year before tax to reverse the decision.
 
@@ -59,6 +59,18 @@ Cub Entertainment is evaluating \$600,000 of ticket kiosks that would save \$6 o
   > This lowers the NPV by 10%, as if it moved in proportion to volume. The investment is fixed, so a 10% drop in volume moves the NPV by far more than 10%.
 
 At 27,000 tickets, the annual after-tax cash flow is 27,000 × \$6 × 75% + \$30,000 = \$151,500, and the NPV is \$151,500 × 3.790787 - \$600,000 = (\$25,696). A 10% miss on volume swings the NPV by \$51,176, about twice the base-case NPV, and turns the decision from accept to reject. Volume is an assumption Cub should verify before it commits.
+
+```drawing
+id: FIG-BAR-00869
+# A 10% miss on volume sinks the project
+text: Bars to compare. At 30,000 tickets, the cash is worth $625,480 today: $600,000 (pays for the kiosks) and $25,480 (NPV). At 27,000 tickets: $574,304 and $25,696 short.
+stack max=625480 At 30,000 tickets, the cash is worth $625,480 today
+- gray 600000 $600,000 ;; Pays for the kiosks
+- green 25480 $25,480 ;; NPV
+stack max=625480 At 27,000 tickets
+- gray 574304 $574,304
+- (hatch) 51176 __$25,696 short__
+```
 
 </MultipleChoice>
 
@@ -125,11 +137,32 @@ Which assumption should management verify first?
 
 A tornado ranking sorts the assumptions by the swing in NPV between the two ends of each one's plausible range: unit sales \$220,000, labor cost \$95,000, selling price \$90,000, and discount rate \$38,000. Unit sales lead the ranking, and theirs is the only range that crosses zero, so they are the assumption that could reverse the decision. The 10% table ranks price first only because it moves every assumption by the same percentage, which ignores how uncertain each one really is.
 
+```drawing
+id: FIG-BAR-00870
+# Only unit sales could turn the project into a loss
+text: A tornado chart of Grizzly's four assumptions, widest first. Unit sales move the net present value from a loss of $50,000 to a gain of $170,000, a swing of $220,000, and are the only bar that crosses zero. Labor cost swings it by $95,000, the selling price by $90,000, and the discount rate by $38,000, all of them above zero.
+svg h=392
+<path d="M670 56V376" stroke="var(--text)" stroke-width="3" /><text x="670" y="34" text-anchor="middle" font-weight="500">$0</text><text x="1680" y="34" text-anchor="end" fill="var(--quiet)">Swing</text>
+<text x="0" y="110" font-weight="500">Unit sales</text><bar x="460" y="70" width="924" height="56" class="green" /><text x="1680" y="110" text-anchor="end" font-weight="500">$220,000</text>
+<text x="0" y="188">Labor cost</text><bar x="754" y="148" width="399" height="56" class="gray" /><text x="1680" y="188" text-anchor="end">$95,000</text>
+<text x="0" y="266">Selling price</text><bar x="817" y="226" width="378" height="56" class="gray" /><text x="1680" y="266" text-anchor="end">$90,000</text>
+<text x="0" y="344">Discount rate</text><bar x="922" y="304" width="160" height="56" class="gray" /><text x="1680" y="344" text-anchor="end">$38,000</text>
+small Net present value over each plausible range
+[phone]
+svg h=508 w=760
+<path d="M176 54V498" stroke="var(--text)" stroke-width="3" /><text x="176" y="38" text-anchor="middle" font-weight="500">$0</text><text x="760" y="38" text-anchor="end" fill="var(--quiet)">Swing</text>
+<text x="196" y="90" font-weight="500">Unit sales</text><text x="760" y="90" text-anchor="end" font-weight="500">$220,000</text><bar x="16" y="106" width="704" height="44" class="green" />
+<text x="196" y="202">Labor cost</text><text x="760" y="202" text-anchor="end">$95,000</text><bar x="240" y="218" width="304" height="44" class="gray" />
+<text x="196" y="314">Selling price</text><text x="760" y="314" text-anchor="end">$90,000</text><bar x="288" y="330" width="288" height="44" class="gray" />
+<text x="196" y="426">Discount rate</text><text x="760" y="426" text-anchor="end">$38,000</text><bar x="368" y="442" width="122" height="44" class="gray" />
+small Net present value over each plausible range
+```
+
 </MultipleChoice>
 
 ### Where the Decision Flips {/* #where-the-decision-flips */}
 
-<Picture name="seesaw" />
+<Picture name="tipping-point" />
 
 The most useful sensitivity result is often a breakeven of a different kind: the value of each assumption at which the NPV is exactly zero. For volume, the annual after-tax cash flow must reach \$600,000 ÷ 3.79079 = \$158,278, so:
 
@@ -176,6 +209,25 @@ $$
 
 Volume could fall about 18% from the budgeted 8,000 units before the machine stops earning its 10% return. The 5,200-unit volume, where the machine's added operating income is zero, is lower because it ignores the time value of money.
 
+```drawing
+id: FIG-BAR-00871
+# Covering its costs is not yet earning 10%
+text: A line chart of the machine's net present value by units a year. At 5,200 units, where added operating income is zero, the net present value is still about $97,000 below zero. It reaches zero at 6,561 units, and is about $102,000 at the budgeted 8,000.
+chart h=480 x=5000..8200 y=-120000..120000:60000 $ xt="5200 Income is zero, 6561 NPV is zero, 8000 Budget"
+- line gray 5200,-96737 8000,102279
+- dot dark 5200,-96737 at=5320,-100000 ;; 5,200 units
+- dot green 6561,0 at=6680,-22000 ;; 6,561 units
+- dot dark 8000,102279 at=7340,104000 ;; 8,000 units
+small Net present value, by units a year. Income is the added operating income.
+[phone]
+chart h=500 x=5000..8200 y=-120000..120000:60000 $ xt="5200 Too few, 8000 Budget"
+- line gray 5200,-96737 8000,102279
+- dot dark 5200,-96737 at=5500,-100000 ;; 5,200 units
+- dot green 6561,0 at=6720,-26000 ;; 6,561 units
+- dot dark 8000,102279 at=6560,104000 ;; 8,000 units
+small Net present value, by units a year. At 5,200 units, added operating income is zero.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00239">
@@ -192,6 +244,18 @@ Sun Bear Co. is negotiating the price of a machine, quoted at \$300,000, that wo
   > This ignores income taxes, discounting the \$100,000 of pre-tax savings. The savings are taxed at 25%, and the depreciation tax shield gives back only part of that tax.
 
 At the quoted price, the annual cash flow is \$75,000 of after-tax savings plus \$15,000 of tax saved by depreciation, and the NPV is \$90,000 × 3.790787 - \$300,000 = \$41,171. To find where the decision flips, let the price be P. Depreciation is P ÷ 5, so the tax shield is 0.05P, and the NPV is zero when (\$75,000 + 0.05P) × 3.790787 = P, or \$284,309 + 0.189539P = P. Then P = \$284,309 ÷ 0.810461 = \$350,799, about 17% above the quote. Because the shield grows with the price, the flip value is higher than the \$341,171 present value of the cash flows at the quoted price.
+
+```drawing
+id: FIG-BAR-00872
+# A higher price also saves more tax
+text: Bars to compare. At the $300,000 quote, the cash is worth $341,171: $284,309 (after-tax savings) and $56,862 (tax saved). At a price of $350,799, it is worth just the price: $284,309 (after-tax savings) and $66,490 (tax saved).
+stack max=350799 At the $300,000 quote, the cash is worth $341,171
+- gray 284309 $284,309 ;; After-tax savings
+- green 56862 $56,862 ;; Tax saved
+stack max=350799 At a price of $350,799, it is worth just the price
+- gray 284309 $284,309 ;; After-tax savings
+- green 66490 $66,490 ;; Tax saved
+```
 
 </MultipleChoice>
 
@@ -239,6 +303,23 @@ A machine would save Kodiak Partners \$12 of direct labor on every unit of both 
 
 A scenario can include assumptions that matter for the budget but not for the decision. Because the labor saving is the same on both products, the machine's cash flow depends on total units and the saving per unit, not on which products are sold. The shift toward the lower-margin backpack lowers operating income whether or not Kodiak buys the machine, so it does not change the NPV of buying it. The analyst should say which assumptions drive the decision and which only affect the budget.
 
+```drawing
+id: FIG-BAR-00873
+# One change touches the budget and not the decision
+text: A table. Sales fall 20%, Operating income: Lower; The machine's NPV: Lower. Mix shifts to the backpack, Operating income: Lower; The machine's NPV: No change. Labor saving falls to $10, Operating income: Lower; The machine's NPV: Lower. Required return rises, Operating income: No change; The machine's NPV: Lower.
+table In the recession | Operating income | The machine's NPV
+- Sales fall 20% | Lower | Lower
+- Mix shifts to the backpack | __Lower__ | __No change__
+- Labor saving falls to $10 | Lower | Lower
+- Required return rises | No change | Lower
+[phone]
+table Recession | Income | NPV
+- Sales fall | Lower | Lower
+- Mix shifts | __Lower__ | __Same__
+- Saving falls | Lower | Lower
+- Return rises | Same | Lower
+```
+
 </MultipleChoice>
 
 ### Probability-Weighted Expected Value {/* #probability-weighted-expected-value */}
@@ -274,6 +355,25 @@ Panda's required return is 10%, and the present value of an ordinary annuity of 
 
 The scenario NPVs are -\$148,369 for the worst case, \$41,171 for the base case, and \$154,894 for the best case. Weighting them by their probabilities gives 0.30 × (-\$148,369) + 0.50 × \$41,171 + 0.20 × \$154,894 = \$7,054, the same as discounting the expected cash flow. The expected NPV is barely positive, and it hides a 30% chance of losing about \$148,000 in present value, which management must decide whether it can accept.
 
+```drawing
+id: FIG-BAR-00874
+# The worst case takes back most of what the others add
+text: A running total: Best case, 20%, $30,979; base case, 50%, plus $20,586; worst case, 30%, minus $44,511; expected NPV, $7,054. Each case's NPV, times its probability.
+bridge h=360 $
+- (start) Best case, // 20% | 30979
+- Base case, // 50% | +20586
+- Worst case, // 30% | -44511
+- (total) Expected // NPV | 7054
+small Each case's NPV, times its probability
+[phone]
+table | Amount
+- Best case, 20% | $30,979
+- Base case, 50% | 20,586
+- Worst case, 30% | (44,511)
+- (total) Expected NPV | $7,054
+small Each case's NPV, times its probability
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00242">
@@ -290,6 +390,16 @@ Sun Bear Co. estimates the NPV of a new product line at -\$120,000 in a worst ca
   > The base case ignores the other two scenarios. The expected value weights all three by their probabilities, and here the worst case is more likely than the best.
 
 The expected NPV is 0.30 × (-\$120,000) + 0.50 × \$60,000 + 0.20 × \$230,000 = -\$36,000 + \$30,000 + \$46,000 = \$40,000. On average, the product line creates value. But the average combines very different outcomes, including a 30% chance of a loss of about \$120,000, and whether Sun Bear can accept that is a judgment the numbers inform but do not make. The probabilities are estimates too.
+
+```drawing
+id: FIG-BAR-00875
+# The $40,000 average hides a 30% chance of a large loss
+text: A bar. Chances, with the NPV of each case: 30% (-$120,000), 50% ($60,000) and 20% ($230,000).
+stack max=100 Chances, with the NPV of each case
+- green 30 30% ;; __-$120,000__
+- gray 50 50% ;; $60,000
+- gray 20 20% ;; $230,000
+```
 
 </MultipleChoice>
 
@@ -344,6 +454,25 @@ Grizzly Inc. estimates the NPV of a new store at -\$200,000 (25% probability), \
 
 The differences from the expected NPV of \$50,000 are -\$250,000, \$50,000, and \$150,000. Working in thousands of dollars, the weighted squares are 0.25 × 62,500 + 0.50 × 2,500 + 0.25 × 22,500 = 15,625 + 1,250 + 5,625 = 22,500, and the square root is 150, so the standard deviation is \$150,000. The required return is already reflected in the NPVs and is not needed. With a CV of \$150,000 ÷ \$50,000 = 3.0, the store is risky for the value it is expected to add.
 
+```drawing
+id: FIG-BAR-00876
+# Square each distance from $50,000, then weight it
+text: A table. -$200, Distance: -$250; Squared: 62,500; Chance: 25%; Weighted: 15,625. $100, Distance: $50; Squared: 2,500; Chance: 50%; Weighted: 1,250. $200, Distance: $150; Squared: 22,500; Chance: 25%; Weighted: 5,625. Total, Weighted: 22,500. In thousands. The square root of 22,500 is 150, or $150,000.
+table NPV | Distance | Squared | Chance | Weighted
+- -$200 | -$250 | 62,500 | 25% | 15,625
+- $100 | $50 | 2,500 | 50% | 1,250
+- $200 | $150 | 22,500 | 25% | 5,625
+- (total) Total | | | | 22,500
+small In thousands. The square root of 22,500 is 150, or $150,000.
+[phone]
+table NPV | Squared | Chance | Share
+- -$200 | 62,500 | 25% | 15,625
+- $100 | 2,500 | 50% | 1,250
+- $200 | 22,500 | 25% | 5,625
+- (total) Total | | | 22,500
+small In thousands, with each distance from $50 squared. The square root is 150.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00244">
@@ -361,11 +490,21 @@ Panda Industries is choosing between two projects. The North project has an expe
 
 The coefficient of variation is the standard deviation divided by the expected value. North's is \$160,000 ÷ \$200,000 = 0.80 and South's is \$96,000 ÷ \$80,000 = 1.20. South's standard deviation is smaller in dollars only because the project is smaller. Per dollar of expected NPV, North is the less risky project, and it also has the higher expected NPV.
 
+```drawing
+id: FIG-BAR-00877
+# Per dollar expected, the smaller project is riskier
+text: Bars to compare. North: $160,000 ÷ $200,000: $0.80 of risk for each dollar. South: $96,000 ÷ $80,000: $1.20 of risk for each dollar.
+stack max=1.2 North: $160,000 ÷ $200,000
+- green 0.8 $0.80 of risk for each dollar
+stack max=1.2 South: $96,000 ÷ $80,000
+- gray 1.2 $1.20 of risk for each dollar
+```
+
 </MultipleChoice>
 
 #### Decision Trees and the Value of Information {/* #decision-trees-and-the-value-of-information */}
 
-<Picture name="signpost" />
+<Picture name="decision-tree-path" />
 
 A **decision tree** lays out a choice in the order it unfolds: a decision, then the uncertain outcomes that can follow it, each with a probability and a payoff. To solve it, work backward from the payoffs. At each uncertain point, take the expected value of the outcomes; at each decision, choose the branch with the highest expected value.
 
@@ -410,6 +549,23 @@ Kodiak Partners is deciding whether to launch a new product. It estimates a 30% 
   > This is the expected NPV of deciding with perfect information, but it leaves out the \$40,000 Kodiak pays for the test.
 
 Without the test, launching has an expected NPV of 0.30 × \$600,000 + 0.70 × (-\$150,000) = \$180,000 - \$105,000 = \$75,000. With the test, Kodiak launches only when the product will succeed, so the expected NPV is 0.30 × \$600,000 + 0.70 × \$0 = \$180,000, less the \$40,000 test, or \$140,000. The test is worth buying: the information is worth \$105,000, the expected loss it avoids, and costs only \$40,000.
+
+```drawing
+id: FIG-BAR-00878
+# The test costs $40,000 and avoids a $105,000 loss
+text: A running total: Launch untested, $75,000; failures avoided, plus $105,000; cost of the test, minus $40,000; test, then decide, $140,000.
+bridge h=360 $
+- (start) Launch // untested | 75000
+- Failures // avoided | +105000
+- Cost of // the test | -40000
+- (total) Test, then // decide | 140000
+[phone]
+table | Amount
+- Launch untested | $75,000
+- Failures avoided | 105,000
+- Cost of the test | (40,000)
+- (total) Test, then decide | $140,000
+```
 
 </MultipleChoice>
 
@@ -456,6 +612,19 @@ Polar Inc.'s analyst tested a project's NPV by moving each assumption 10% up and
 
 Sensitivity analysis changes one assumption at a time and holds the rest at their base values, so it misses assumptions that move together, as sales, prices, and wages do in a recession. Scenario analysis changes several assumptions together, each set built around a coherent story, but it covers only the few stories chosen. The two work best together: sensitivity analysis finds the assumptions that matter, and scenarios show how they move in combination.
 
+```drawing
+id: FIG-BAR-00879
+# In a recession, nothing moves alone
+text: Sensitivity analysis: Sales move, and prices and wages stay put; Then the next one moves. Scenario analysis: Sales, prices, and wages all fall together; But only in the few stories chosen.
+buckets
+- Sensitivity analysis
+  - Sales move, and prices // and wages stay put
+  - Then the next one moves
+- Scenario analysis
+  - Sales, prices, and wages // all fall together
+  - But only in the few // stories chosen
+```
+
 </MultipleChoice>
 
 ### Monte Carlo Simulation {/* #monte-carlo-simulation */}
@@ -483,13 +652,32 @@ Polar Inc.'s analyst has prepared base, best, and worst cases for a project's NP
 
 Scenario analysis shows a few coherent stories. Monte Carlo simulation draws each uncertain input from its probability distribution, computes the NPV, and repeats the process thousands of times, producing a distribution of NPVs. From it the analyst can read the average, the spread, and the probability of results such as a negative NPV. Its inputs are still estimates, and the decision is still management's.
 
+```drawing
+id: FIG-BAR-00880
+# Three cases are three dots, and thousands are a shape
+text: A curve of how often each net present value comes up in a simulation, low for a large loss, highest near the average, and low again for a large gain. Under it, the worst, base, and best cases are only three points.
+chart h=420 x=0..10 y=0..10:20 xt="1.5 Worst case, 5.5 Base case, 9 Best case"
+- area green 0,0 1,0.5 2,1.5 3,3.5 4,6.5 5,8.8 5.5,9.2 6,8.8 7,6.5 8,3.5 9,1.5 10,0.5 10,0 at=4.35,3 ;; Thousands of trials
+- dot dark 1.5,0
+- dot dark 5.5,0
+- dot dark 9,0
+small How often each NPV comes up, from a loss at the left to a gain at the right
+[phone]
+chart h=420 x=0..10 y=0..10:20 xt="1.5 Worst, 5.5 Base, 9 Best"
+- area green 0,0 1,0.5 2,1.5 3,3.5 4,6.5 5,8.8 5.5,9.2 6,8.8 7,6.5 8,3.5 9,1.5 10,0.5 10,0 at=3.6,3 ;; Trials
+- dot dark 1.5,0
+- dot dark 5.5,0
+- dot dark 9,0
+small How often each NPV comes up, from a loss at the left to a gain at the right
+```
+
 </MultipleChoice>
 
 ---
 
 ## Predictive Analytics {/* #predictive-analytics */}
 
-<Picture name="dashboard-inspector" />
+<Picture name="weather-vane-data" />
 
 Predictive analytics uses historical data and statistical or machine-learning models to predict an outcome that is not yet known. It follows **descriptive** analytics (what happened) and **diagnostic** analytics (why), and it comes before **prescriptive** analytics (what to do about it). The two models you will meet most often are **regression**, which predicts a number such as next year's unit sales, and **classification**, which predicts a category such as whether a dealer will leave. Simple regression (intercept, slope, correlation, and $R^2$) is introduced in [Budgeting, Forecasting, and Projection](./budgeting-forecasting-and-projection.md#forecasting-techniques). This section reads a full regression output and uses it to test the assumption the sensitivity analysis flagged: Bear Co.'s volume.
 
@@ -600,6 +788,24 @@ Using the usual rule of thumb for statistical significance, which driver should 
 
 The t statistic is each coefficient divided by its standard error: 6.0 for machine hours, 3.4 for batches run, -3.0 for average batch size, and 1.6 for overtime hours. A t above about 2 in absolute value (or a p-value below 0.05) marks a significant driver, so only overtime hours fails. Grizzly should consider dropping it and check that adjusted R Square holds up or improves without it.
 
+```drawing
+id: FIG-BAR-00881
+# Only overtime hours falls short of 2
+text: Columns. Machine hours: 6. Batches run: 3.4. Batch size: 3. Overtime hours: 1.6. The t statistic, without its sign: each coefficient, divided by its standard error.
+columns h=340
+- gray Machine hours | 6.0
+- gray Batches run | 3.4
+- gray Batch size | 3.0
+- green Overtime hours | 1.6
+small The t statistic, without its sign: each coefficient, divided by its standard error
+[phone]
+table Driver | t, without its sign
+- Machine hours | 6.0
+- Batches run | 3.4
+- Batch size | 3.0
+- Overtime hours | __1.6__
+```
+
 </MultipleChoice>
 
 ### Using the Model to Predict {/* #using-the-model-to-predict */}
@@ -633,6 +839,17 @@ The intercept's standard error is 30, and the standard error of the estimate is 
 
 The prediction is 80 + (18 × 12) + (4.5 × 20) = 80 + 216 + 90 = 386 units; advertising is measured in thousands, so \$20,000 enters as 20. Two standard errors of the estimate are 2 × 22 = 44 units, so the rough 95% range is 342 to 430 units. The territory's 12 dealers and \$20,000 of advertising lie inside the range of the data, so the prediction is not an extrapolation.
 
+```drawing
+id: FIG-BAR-00882
+# The prediction is the middle of a range
+text: A timeline. 342 units: 44 below. 386 units: The prediction. 430 units: 44 above. A period: About 95% of actual results.
+timeline 320..452
+- 342 w=300 342 units ;; 44 below
+- 386 w=340 __386 units__ ;; The prediction
+- 430 w=300 430 units ;; 44 above
+- span green 342..430 About 95% of actual results
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00253">
@@ -653,6 +870,24 @@ In total, the territories had 300 reps and \$2,400,000 of advertising and sold 1
   > This adds the intercept for every territory, 25 × 200 = 5,000 units, on top of the Year 1 total, which already includes it.
 
 A regression with an intercept reproduces the total of the data it was fitted on: 25 × 200 + 20 × 300 + 3 × 2,400 = 18,200 units. The Year 2 forecast is that total plus the predicted effect of the changes: 10 more reps add 200 units, and \$100,000 more advertising, entered as 100, adds 300, for 18,700 units. Summing the equation over the 25 territories with the new totals gives the same answer: 5,000 + 6,200 + 7,500 = 18,700.
+
+```drawing
+id: FIG-BAR-00883
+# Start from last year's total and add the changes
+text: A running total: Year 1 units, 18,200; 10 more reps, plus 200; $100,000 more advertising, plus 300; Year 2 forecast, 18,700.
+bridge h=360 min=17500
+- (start) Year 1 // units | 18200
+- 10 more // reps | +200
+- $100,000 more // advertising | +300
+- (total) Year 2 // forecast | 18700
+small The columns start at 17,500 units.
+[phone]
+table | Amount
+- Year 1 units | 18,200
+- 10 more reps | 200
+- $100,000 more advertising | 300
+- (total) Year 2 forecast | 18,700
+```
 
 </MultipleChoice>
 
@@ -707,6 +942,23 @@ Which conclusion is best supported?
 
 Adding a variable always raises R Square, because the model bends to fit the quirks of the sample. Adjusted R Square charges a penalty for each variable, so it is the right measure for comparing models of different sizes: Model 1's 0.76 beats Model 2's 0.69. With eight drivers and only 24 observations, none of the six additions significant, Model 2 is overfitted: it matches the past slightly better and is likely to predict the future worse. Testing both models on months they were not fitted on would confirm it.
 
+```drawing
+id: FIG-BAR-00884
+# Six weak drivers raise one measure and lower the other
+text: Columns. Model 1: two drivers: 0.78 (R Square), 0.76 (Adjusted R Square). Model 2: eight drivers: 0.8 (R Square), 0.69 (Adjusted R Square).
+columns h=340
+- (legend) gray R Square
+- (legend) green Adjusted R Square
+- Model 1: two drivers | 0.78 | 0.76
+- Model 2: eight drivers | 0.80 | 0.69
+[phone]
+columns h=340
+- (legend) gray R Square
+- (legend) green Adjusted
+- Two drivers | 0.78 | 0.76
+- Eight drivers | 0.80 | 0.69
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00255">
@@ -723,6 +975,16 @@ Kodiak Partners sets each territory's advertising budget at 3% of its prior-year
   > Every territory stays within the \$20,000 to \$90,000 range of the data, so the forecast is not an extrapolation. The problem is cause and effect.
 
 Correlation is not causation. Because Kodiak sets advertising from each territory's past sales, territories that sell more get more advertising, and the regression picks up that link along with any effect of advertising on sales. The coefficient therefore probably overstates what an extra \$50,000 will buy. Raising advertising in some comparable territories and not in others would show how much of the 6.0 units per \$1,000 is real.
+
+```drawing
+id: FIG-BAR-00885
+# Strong sales come first, and the budget follows
+text: A timeline. Strong sales last year. A large budget: 3% of those sales. Strong sales again: The budget's work, or not?
+timeline 0..2
+- 0 w=460 Strong sales last year
+- 1 w=460 A large budget ;; 3% of those sales
+- 2 w=460 Strong sales again ;; __The budget's work, or not?__
+```
 
 </MultipleChoice>
 
@@ -750,6 +1012,17 @@ Panda Industries regressed its stores' monthly sales on their television and onl
   > Because the online budget is set at about half the television budget, the model cannot separate their effects. That produces a high R Square with low t statistics and an odd sign.
 
 A high R Square with low t statistics and a coefficient whose sign makes no sense is the classic sign of multicollinearity. Panda's two budgets rise and fall together, so the regression cannot tell how much of the sales each one explains. The model may still predict well as long as Panda keeps setting the budgets the same way, but it cannot say what would happen if Panda changed one budget alone. Dropping one driver or combining the two into a total advertising budget would fix it.
+
+```drawing
+id: FIG-BAR-00886
+# A good fit with no clear driver points to one cause
+text: Questions in order. Does the model as a whole fit well? If no: Weak drivers. Is each driver significant by itself? If yes: A healthy model. Do the drivers move together? If no: Look elsewhere. At the end: Multicollinearity.
+fork
+- Does the model as a whole fit well? | No > Weak drivers
+- Is each driver significant by itself? | Yes > A healthy model
+- Do the drivers move together? | No > Look elsewhere
+- (end) Multicollinearity
+```
 
 </MultipleChoice>
 
@@ -782,6 +1055,18 @@ Moon Bear Outdoors tested a model that flags dealers likely to stop carrying its
 
 Of the 60 flagged dealers, 36 left and 24 stayed; of the 440 not flagged, 12 left and 428 stayed. Precision is 36 ÷ 60 = 60%, recall is 36 ÷ 48 = 75%, and accuracy is (36 + 428) ÷ 500 = 92.8%, only a little better than the 90.4% a rule predicting that nobody leaves would score. Precision tells the sales team that 60% of its visits to flagged dealers would go to dealers who really are at risk.
 
+```drawing
+id: FIG-BAR-00887
+# Precision goes by the flags, recall by who left
+text: Bars to compare. Precision: of the 60 dealers flagged: 36 left (60%) and 24 stayed. Recall: of the 48 dealers who left: 36 flagged (75%) and 12 missed.
+stack max=60 Precision: of the 60 dealers flagged
+- green 36 36 left ;; 60%
+- gray 24 24 stayed
+stack max=60 Recall: of the 48 dealers who left
+- green 36 36 flagged ;; 75%
+- gray 12 12 missed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00258">
@@ -798,6 +1083,16 @@ Cub Entertainment is choosing between two models that flag corporate customers l
   > Precision is the share of flagged customers who actually default. It matters most when reviewing a flag is costly, but here a false alarm costs only \$300.
 
 Precision and recall trade off against each other: flagging more customers catches more defaulters (higher recall) but adds false alarms (lower precision). Which to favor depends on the costs. A missed defaulter costs Cub about \$40,000, more than a hundred times the \$300 cost of reviewing a customer who would have paid, so Cub should favor the model that catches more of the defaulters and accept the extra reviews.
+
+```drawing
+id: FIG-BAR-00888
+# One miss costs over a hundred times one extra review
+text: Bars to compare. One customer who defaults, missed: $40,000. One good customer, reviewed: $300.
+stack max=40000 One customer who defaults, missed
+- green 40000 $40,000
+stack max=40000 One good customer, reviewed
+- gray 300 $300
+```
 
 </MultipleChoice>
 
@@ -842,6 +1137,27 @@ Sun Bear Co. calls customers whom a classification model flags as likely to pay 
 
 Lowering the cutoff flags more customers. Recall, the share of actual late payers the model catches, rises because the model now flags every customer it flagged before plus more. Precision, the share of flagged customers who actually pay late, usually falls, because the added customers have lower scores and more of them will pay on time. Whether the trade is worth making depends on what a call costs and what a late payment costs.
 
+```drawing
+id: FIG-BAR-00889
+# A lower cutoff catches more, good payers included
+text: Twelve customers in a row, from the highest score to the lowest. The high cutoff flags the first four, three of whom pay late. The lower cutoff flags nine, which takes in all six late payers and three who pay on time, so recall rises and precision falls.
+svg h=300
+<g fill="var(--green)"><circle cx="100" cy="150" r="42" /><circle cx="235" cy="150" r="42" /><circle cx="370" cy="150" r="42" /><circle cx="640" cy="150" r="42" /><circle cx="910" cy="150" r="42" /><circle cx="1180" cy="150" r="42" /></g>
+<g fill="none" stroke="var(--quiet)" stroke-width="5"><circle cx="505" cy="150" r="40" /><circle cx="775" cy="150" r="40" /><circle cx="1045" cy="150" r="40" /><circle cx="1315" cy="150" r="40" /><circle cx="1450" cy="150" r="40" /><circle cx="1585" cy="150" r="40" /></g>
+<g stroke="var(--text)" stroke-width="5" stroke-dasharray="16 12"><path d="M572 60V240" /><path d="M1247 60V240" /></g>
+<text x="572" y="40" text-anchor="middle" font-weight="500">Cutoff now</text><text x="1247" y="40" text-anchor="middle" font-weight="500">Lower cutoff</text>
+<text x="58" y="280" fill="var(--quiet)">Highest score</text><text x="1627" y="280" text-anchor="end" fill="var(--quiet)">Lowest score</text>
+small A filled circle is a customer who pays late. Those left of a cutoff are flagged.
+[phone]
+svg h=230 w=760
+<g fill="var(--green)"><circle cx="40" cy="116" r="24" /><circle cx="102" cy="116" r="24" /><circle cx="164" cy="116" r="24" /><circle cx="288" cy="116" r="24" /><circle cx="412" cy="116" r="24" /><circle cx="536" cy="116" r="24" /></g>
+<g fill="none" stroke="var(--quiet)" stroke-width="4"><circle cx="226" cy="116" r="22" /><circle cx="350" cy="116" r="22" /><circle cx="474" cy="116" r="22" /><circle cx="598" cy="116" r="22" /><circle cx="660" cy="116" r="22" /><circle cx="722" cy="116" r="22" /></g>
+<g stroke="var(--text)" stroke-width="4" stroke-dasharray="12 9"><path d="M257 56V176" /><path d="M567 56V176" /></g>
+<text x="257" y="38" text-anchor="middle" font-weight="500">Cutoff now</text><text x="567" y="38" text-anchor="middle" font-weight="500">Lower cutoff</text>
+<text x="16" y="216" fill="var(--quiet)">Highest score</text><text x="746" y="216" text-anchor="end" fill="var(--quiet)">Lowest</text>
+small A filled circle is a customer who pays late. Those left of a cutoff are flagged.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00260">
@@ -859,13 +1175,25 @@ Polar Inc. tested two fraud-detection models on last year's 2,000 invoices, 40 o
 
 Total cost is the number of flags times the cost of investigating each, plus the number of missed frauds times the cost of each. Model A: 60 × \$250 + (40 - 30) × \$4,000 = \$15,000 + \$40,000 = \$55,000. Model B: 140 × \$250 + (40 - 38) × \$4,000 = \$35,000 + \$8,000 = \$43,000. Model A is more accurate (98.0% against 94.8%) and more precise (50% against 27%), but a missed fraud costs 16 times as much as an investigation, so Model B's higher recall makes it cheaper.
 
+```drawing
+id: FIG-BAR-00890
+# More reviews cost less than more missed fraud
+text: Bars to compare. Model A: $55,000: $15,000 (60 reviews) and $40,000 (10 frauds missed). Model B: $43,000: $35,000 (140 reviews) and $8,000 (2 missed).
+stack max=55000 Model A: $55,000
+- gray 15000 $15,000 ;; 60 reviews
+- dark 40000 $40,000 ;; 10 frauds missed
+stack max=55000 Model B: $43,000
+- gray 35000 $35,000 ;; 140 reviews
+- green 8000 $8,000 ;; 2 missed
+```
+
 </MultipleChoice>
 
 ---
 
 ## Reviewing a Planning Analysis {/* #reviewing-a-planning-analysis */}
 
-<Picture name="checklist" />
+<Picture name="analysis-review-list" />
 
 Whether you prepared an analysis or someone else did, work through it in this order before drawing a conclusion:
 
@@ -881,7 +1209,7 @@ Whether you prepared an analysis or someone else did, work through it in this or
 
 ## Integrated Case: Bear Co.'s Recommendation {/* #integrated-case-bear-cos-recommendation */}
 
-<Picture name="contract" />
+<Picture name="controller-recommends" />
 
 Bear Co.'s controller must recommend whether to automate. She has every result above and in [Planning Techniques](./planning-techniques.md), and one new fact: if Bear Co. prefers, the vendor will price the service contract at \$9 per cooler instead of \$90,000 a year. These are the questions the board will ask, with her analysis.
 
@@ -981,6 +1309,19 @@ Kodiak Partners' budget shows sales of \$2,000,000, variable costs of \$1,200,00
 
 Budgeted operating income is \$2,000,000 - \$1,200,000 - \$600,000 = \$200,000. A 10% price cut lowers revenue by \$200,000 but leaves variable costs where they are, so operating income falls to \$0, a 100% drop. A 10% volume drop lowers revenue by \$200,000 and variable costs by \$120,000, cutting contribution margin by \$80,000, so operating income falls 40%, to \$120,000. Price is the more sensitive assumption, because a price change goes straight to the bottom line.
 
+```drawing
+id: FIG-BAR-00891
+# A price cut takes it all, a volume drop takes 40%
+text: Bars to compare. Budgeted operating income: $200,000. Volume 10% lower: $120,000 (variable costs fall too) and $80,000 lost. Price 10% lower: $0 is left (costs stay as they were).
+stack max=200000 Budgeted operating income
+- gray 200000 $200,000
+stack max=200000 Volume 10% lower
+- green 120000 $120,000 ;; Variable costs fall too
+- (hatch) 80000 $80,000 lost
+stack max=200000 Price 10% lower
+- (hatch) 200000 __$0 is left__ ;; Costs stay as they were
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00263">
@@ -997,6 +1338,23 @@ Panda Industries sells 10,000 lamps a year in a 50/50 mix of Basic, with a contr
   > This cuts operating income by the same 20% as volume. Fixed costs do not fall with volume, and the mix shift lowers the margin on every lamp, so income falls much further.
 
 A scenario changes several assumptions together. Fewer lamps and a mix weighted toward the Basic both lower contribution margin: 8,000 lamps at a weighted \$30 gives \$240,000, which does not cover the \$250,000 of fixed costs. Operating income falls from \$150,000 to a loss of \$10,000. Changing either assumption alone would still show a profit, which is why scenario analysis matters when assumptions move together.
+
+```drawing
+id: FIG-BAR-00892
+# Either change alone leaves a profit, but not both
+text: A running total: Budget, $150,000; 2,000 fewer lamps, minus $80,000; more Basic, less Deluxe, minus $80,000; worst case, $10,000.
+bridge h=380 $
+- (start) Budget | 150000
+- 2,000 fewer // lamps | -80000
+- More Basic, // less Deluxe | -80000
+- (total) Worst case | -10000
+[phone]
+table | Amount
+- Budget | $150,000
+- 2,000 fewer lamps | (80,000)
+- More Basic, less Deluxe | (80,000)
+- (total) Worst case | ($10,000)
+```
 
 </MultipleChoice>
 
@@ -1036,6 +1394,17 @@ R Square is 0.85, and the standard error of the estimate is 25 units. Which of t
 
 The intercept is the predicted value when every driver is zero: a territory with no dealers and no advertising. The territories in the data have 5 to 18 dealers, so that prediction lies far outside the range of the data and has no business meaning on its own. It matters only as part of the equation. A territory with 10 dealers and \$30,000 of advertising, for example, is predicted to sell 150 + 300 + 120 = 570 units, give or take about 50.
 
+```drawing
+id: FIG-BAR-00893
+# The intercept is for a territory that no one has
+text: A timeline. No dealers: 150 units. 5 dealers. 18 dealers. A period: The territories in the data.
+timeline 0..18
+- 0 w=340 No dealers ;; 150 units
+- 5 w=300 5 dealers
+- 18 w=300 18 dealers
+- span green 5..18 The territories in the data
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00266">
@@ -1070,6 +1439,19 @@ Cub Entertainment receives about 1,000 refund requests a month, and about 25 of 
 
 Only the costs and benefits that change with the decision count. Without the model, Cub loses 25 × \$400 = \$10,000 a month to fraud. With it, Cub loses only the 5 frauds the model misses, \$2,000, but pays \$1,500 for reviews and \$3,000 to run the model, \$6,500 in all. The net benefit is \$10,000 - \$6,500 = \$3,500 a month, the same as the \$8,000 of fraud stopped less the \$4,500 of added costs.
 
+```drawing
+id: FIG-BAR-00894
+# The model replaces $10,000 of fraud with $6,500 of cost
+text: Bars to compare. Lost to fraud today: $10,000. With the model: $2,000 (missed), $1,500 (reviews), $3,000 (model) and $3,500 (net benefit).
+stack max=10000 Lost to fraud today
+- gray 10000 $10,000
+stack max=10000 With the model
+- gray 2000 $2,000 ;; Missed
+- gray 1500 $1,500 ;; Reviews
+- gray 3000 $3,000 ;; Model
+- green 3500 $3,500 ;; Net benefit
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00268">
@@ -1096,5 +1478,18 @@ Q = 4{,}454 \text{ units}
 $$
 
 Under the fixed price, the flip point would be 5,563 units. Turning the contract into a variable cost lowers the volume Kodiak needs, so the decision survives a deeper fall in sales below the 7,000-unit budget.
+
+```drawing
+id: FIG-BAR-00895
+# A per-unit contract leaves more room for sales to fall
+text: Bars to compare. Contract at $80,000 a year: 5,563 units (NPV is zero) and Room to fall. Contract at $8 a unit: 4,454 units (NPV is zero) and Room to fall. Each bar runs to the 7,000-unit budget.
+stack max=7000 Contract at $80,000 a year
+- gray 5563 5,563 units ;; NPV is zero
+- (hatch) 1437 Room to fall
+stack max=7000 Contract at $8 a unit
+- green 4454 4,454 units ;; NPV is zero
+- (hatch) 2546 Room to fall
+small Each bar runs to the 7,000-unit budget.
+```
 
 </MultipleChoice>

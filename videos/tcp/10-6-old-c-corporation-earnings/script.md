@@ -185,31 +185,6 @@ image loss-inside 1:1 w=360
 
 So here's the list. [r1] The usual order [r1b] is {AAA|triple A}, then the old earnings, then the basis that's left, and then gain. {AAA|Triple A} uses up basis. The dividend doesn't. [r2] With an election, [r2b] the old earnings go first. [r3] If there's no cash, [r3b] do it on paper. [r4] And why would you pay early? [r4b] So that passive income can't cost the company a tax, or its election. [r5] If it's a loss year, [r5b] remember that you measure {AAA|triple A} before the loss.
 
-## One from the book (question)
-
-Here's one from the practice set. There's no election this time, so it's the usual order. But it's a big check, and you'll need every layer. Keep track of the basis as you go. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Track the basis through each layer
-[left 56]
-table Morgan | Amount | Basis left
-- @a From AAA | $40,000 | @a2 $20,000
-- @b Old earnings | 30,000 | @b2 20,000
-- @c Basis | 20,000 | @c2 0
-- @d Capital gain | 30,000 | 0
-- (total) The check | $120,000 | $0
-[right]
-answers
-- @x1 $0; $60,000 ;; Skips the old earnings
-- @x2 $30,000; $0 ;; Uses the basis twice
-- @ok $30,000; $30,000
-- @x3 $80,000; $0 ;; Dividend past the old earnings
-```
-
-[a] {AAA|Triple A} goes first. That's $40,000, [a2] and it takes her basis from $60,000 down to $20,000. [b] Next is the $30,000 of old earnings. That's the dividend, [b2] and her basis stays put. [c] Then she gets back the $20,000 of basis that's left. [c2] Now it's zero. [d] That's $90,000 so far, so the last $30,000 is a capital gain. [ok] It's $30,000 of dividend, and $30,000 of gain. [x1] No dividend, and a $60,000 gain, acts as if there were no old earnings. [x2] If you got no gain, you used her whole $60,000 of basis at the end, but {AAA|triple A} had already used $40,000 of it. [x3] And $80,000 calls everything after {AAA|triple A} a dividend, but there's only $30,000 of old earnings.
-
 ## Where to go next (outro)
 
 [links] So when a former C corporation has a lot of passive income, don't just ask what's cheapest this year. [next] In the next video, a partner puts land into a partnership. The old gain in it comes with it, and there are three ways that it can find its way back. [date] We'll see you there.

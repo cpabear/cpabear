@@ -162,32 +162,6 @@ table | The company | A person who owns it
 
 So when a C corporation closes, picture two sales. [a] [a1] The company sold everything that it had, [a2] and the owner sold the stock. [b] [b1] The company pays its tax first, [b2] and the owner is taxed on what's left. [c] [c1] A loss counts for the company, unless somebody has more than half, and one of those two limits fits. [c2] For the owner, it's a capital loss. [d] [d1] And a mortgage sets the lowest value that the company can use, [d2] and it comes off what the owner got.
 
-## One from the book (question)
-
-Here's one from the chapter. Panda Industries closes, and Kim takes some land with a mortgage on it. It asks for Panda's gain, so be careful which numbers are Panda's. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The mortgage is more than the land is worth
-[left 54]
-table Panda's land | Amount
-- @a What it's worth | $100,000
-- @m The mortgage | $130,000
-- (label) @u Use the bigger one |
-- @v Value to use | $130,000
-- @b Panda's basis | (40,000)
-- (total) @g Panda's gain | $90,000
-[right]
-answers
-- @x0 $0 ;; Nothing left for Kim
-- @x3 $30,000 ;; Only the extra debt
-- @x6 $60,000 ;; Uses the real value
-- @ok $90,000
-```
-
-[a] The land is worth $100,000, [m] but there's $130,000 owed on it. [u] So Panda has to use the bigger one. [v] $130,000, [b] less its basis of $40,000, [g] [ok] is $90,000. Panda got to use that borrowed money, and it won't be the one that pays it back. Kim's basis and the cash don't matter here. They're for Kim's side. Now the wrong answers. [x0] Zero says that land with too much debt is worth nothing, so there's no gain. [x3] $30,000 counts only the part of the debt that's over the value. [x6] And $60,000 uses what the land is really worth.
-
 ## Where to go next (outro)
 
 [links] So before you close a company, find both gains, and find the cash to pay for them. [next] In the next video, the company doesn't close. Somebody buys it, because it has big losses from the past. We'll see how much of those they can really use.

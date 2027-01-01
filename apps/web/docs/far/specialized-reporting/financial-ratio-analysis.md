@@ -415,6 +415,20 @@ Kodiak's days sales outstanding for Year 2 were 36.0 days. Using a 365-day year,
 
 Cost of goods sold per day is \$1,095,000 ÷ 365 = \$3,000. Days in inventory are average inventory of \$150,000 ÷ \$3,000 = 50.0 days, and DPO is ending payables of \$90,000 ÷ \$3,000 = 30.0 days. The cash conversion cycle is 50.0 + 36.0 - 30.0 = 56.0 days: Kodiak's cash is tied up for 56 days between paying its suppliers and collecting from its customers.
 
+```drawing
+id: FIG-FAR-01521
+# Suppliers wait for 30 of the 86 days
+text: A timeline. Day 0: Buys the goods. Day 30: Pays the supplier. Day 50: Sells the goods. Day 86: Collects. A period: In inventory. A period: Owed by customers. A period: Cash is tied up: 56 days.
+timeline 0..86 pad=150
+- 0 Day 0 ;; Buys the goods
+- 30 Day 30 ;; Pays the supplier
+- 50 ^ Day 50 ;; Sells the goods
+- 86 Day 86 ;; Collects
+- span gray row=2 0..50 In inventory
+- span gray row=2 50..86 Owed by customers
+- span green row=1 30..86 Cash is tied up: 56 days
+```
+
 </MultipleChoice>
 
 ### Total Asset Turnover {/* #total-asset-turnover */}
@@ -511,6 +525,23 @@ Bear Co. and Polar Co. are identical in every way except that Bear uses LIFO and
 
 With rising prices and stable or growing quantities, LIFO puts the newest, highest costs in cost of goods sold and the oldest, lowest costs in inventory. Bear's lower inventory means lower current assets and a lower current ratio. Its inventory turnover is higher on both counts: the numerator, cost of goods sold, is larger, and the denominator, average inventory, is smaller.
 
+```drawing
+id: FIG-FAR-01522
+# When prices rise, one method moves two ratios
+text: A table. Cost of goods sold, Bear: LIFO: The newest, highest costs; Polar: FIFO: The oldest, lowest costs. Left in inventory, Bear: LIFO: The oldest, lowest costs; Polar: FIFO: The newest, highest costs. Current ratio, Bear: LIFO: Lower; Polar: FIFO: Higher. Inventory turnover, Bear: LIFO: Higher; Polar: FIFO: Lower.
+table | Bear: LIFO | Polar: FIFO
+- Cost of goods sold | The newest, highest costs | The oldest, lowest costs
+- Left in inventory | The oldest, lowest costs | The newest, highest costs
+- Current ratio | __Lower__ | Higher
+- Inventory turnover | __Higher__ | Lower
+[phone]
+table | LIFO | FIFO
+- Cost of goods sold | Higher | Lower
+- Inventory | Lower | Higher
+- Current ratio | __Lower__ | Higher
+- Inventory turnover | __Higher__ | Lower
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00854">
@@ -534,6 +565,22 @@ Kodiak's cost of goods sold under LIFO for Year 2 was \$1,200,000, and its net s
   > This is the turnover at LIFO, \$1,200,000 ÷ \$300,000. Comparing Kodiak with FIFO companies requires restating both cost of goods sold and inventory to FIFO.
 
 FIFO inventory is LIFO inventory plus the LIFO reserve: \$380,000 at January 1 and \$460,000 at December 31, an average of \$420,000. FIFO cost of goods sold is LIFO cost of goods sold less the increase in the reserve: \$1,200,000 - (\$140,000 - \$100,000) = \$1,160,000. Inventory turnover on a FIFO basis is \$1,160,000 ÷ \$420,000 = 2.76 times, well below the 4.00 times Kodiak reports under LIFO. Net sales are not used in inventory turnover.
+
+```drawing
+id: FIG-FAR-01523
+# The reserve changes both parts of the ratio
+text: A table. Cost of goods sold, LIFO: $1,200,000; From the reserve: -$40,000; FIFO: $1,160,000. Average inventory, LIFO: 300,000; From the reserve: +120,000; FIFO: 420,000. Turnover, LIFO: 4.00; FIFO: 2.76.
+table | LIFO | From the reserve | FIFO
+- Cost of goods sold | $1,200,000 | -$40,000 | $1,160,000
+- Average inventory | 300,000 | +120,000 | 420,000
+- (total) Turnover | 4.00 | | 2.76
+[phone]
+table | LIFO | FIFO
+- Cost of goods sold | $1,200,000 | $1,160,000
+- Average inventory | 300,000 | 420,000
+- (total) Turnover | 4.00 | 2.76
+small Cost of goods sold loses the $40,000 increase in the reserve. Inventory gains the average reserve of $120,000.
+```
 
 </MultipleChoice>
 
@@ -606,6 +653,18 @@ At December 31, Year 2, Cub Entertainment had total assets of \$2,000,000 and to
   > This divides total assets by equity (\$2,000,000 ÷ \$1,000,000), which is the equity multiplier. The debt-to-equity ratio divides total liabilities by equity.
 
 Before the transactions, equity was \$2,000,000 - \$1,200,000 = \$800,000, and the debt-to-equity ratio was 1.50. Issuing the stock adds \$200,000 to cash and equity, and retiring the notes takes \$200,000 out of cash and liabilities. Total assets end at \$2,000,000, liabilities at \$1,000,000, and equity at \$1,000,000, so the ratio falls to 1.00. Exchanging debt for equity lowers leverage without changing the size of the company.
+
+```drawing
+id: FIG-FAR-01524
+# Owners take the place of some of the lenders
+text: Bars to compare. Before: a ratio of 1.50: $1,200,000 (liabilities) and $800,000 (equity). After: a ratio of 1.00: $1,000,000 (liabilities) and $1,000,000 (equity).
+stack max=2000000 Before: a ratio of 1.50
+- gray 1200000 $1,200,000 ;; Liabilities
+- green 800000 $800,000 ;; Equity
+stack max=2000000 After: a ratio of 1.00
+- gray 1000000 $1,000,000 ;; Liabilities
+- green 1000000 $1,000,000 ;; Equity
+```
 
 </MultipleChoice>
 
@@ -874,6 +933,19 @@ What was Polar's return on common equity for Year 2?
 
 Return on common equity is (net income - preferred dividends) ÷ average common stockholders' equity. The numerator is \$340,000 - \$40,000 = \$300,000. Common equity is total equity less the preferred stock: \$1,400,000 at January 1 and \$1,600,000 at December 31, an average of \$1,500,000. The return is \$300,000 ÷ \$1,500,000 = 20.0%, above Polar's ROE of \$340,000 ÷ \$1,900,000 = 17.9%.
 
+```drawing
+id: FIG-FAR-01525
+# Take the preferred stock out of both amounts
+text: Bars to compare. Net income: $340,000: $40,000 (preferred) and $300,000 (common). Average equity: $1,900,000: $400,000 (preferred) and $1,500,000 (common). $300,000 is 20% of $1,500,000.
+stack max=340000 Net income: $340,000
+- gray 40000 $40,000 ;; Preferred
+- green 300000 $300,000 ;; Common
+stack max=1900000 Average equity: $1,900,000
+- gray 400000 $400,000 ;; Preferred
+- green 1500000 $1,500,000 ;; Common
+small $300,000 is 20% of $1,500,000.
+```
+
 </MultipleChoice>
 
 ---
@@ -937,6 +1009,16 @@ For Year 2, Kodiak Corp. had a net profit margin of 8% and a total asset turnove
 
 Because assets equal liabilities plus equity, assets are 2.5 times equity when liabilities are 1.5 times equity, so the equity multiplier is 2.5. DuPont analysis then gives ROE = 8% × 1.5 × 2.5 = 30%. Return on assets is 8% × 1.5 = 12%, and leverage multiplies it to the return on equity.
 
+```drawing
+id: FIG-FAR-01526
+# Each $1.00 of equity works with $2.50 of assets
+text: A bar. Assets for each $1.00 of equity: $2.50: $1.50 (from lenders) and $1.00 (from owners). Assets that earn 12% bring in 30 cents, and that is 30% of the owners' $1.00.
+stack max=2.5 Assets for each $1.00 of equity: $2.50
+- gray 1.5 $1.50 ;; From lenders
+- green 1 $1.00 ;; From owners
+small Assets that earn 12% bring in 30 cents, and that is 30% of the owners' $1.00.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00862">
@@ -962,6 +1044,17 @@ Polar's return on equity rose from 15.0% in Year 1 to 18.0% in Year 2. Which of 
   > Sales rose by 20%, but average total assets rose by 20% too, so turnover was 1.25 times in both years.
 
 DuPont analysis splits ROE into margin, turnover, and leverage. Polar's net profit margin was 6.0% and its total asset turnover 1.25 times in both years, so its return on assets stayed at 7.5%. Only the equity multiplier changed, from 2.00 to 2.40: Year 1 ROE is 6.0% × 1.25 × 2.00 = 15.0%, and Year 2 ROE is 6.0% × 1.25 × 2.40 = 18.0%. The higher return to shareholders came from financing more assets with debt, which also adds to Polar's risk.
+
+```drawing
+id: FIG-FAR-01527
+# Only one of the three parts has changed
+text: A table. Net profit margin, Year 1: 6.0%; Year 2: 6.0%. Total asset turnover, Year 1: 1.25; Year 2: 1.25. Equity multiplier, Year 1: 2.00; Year 2: 2.40. Return on equity, Year 1: 15.0%; Year 2: 18.0%.
+table | Year 1 | Year 2
+- Net profit margin | 6.0% | 6.0%
+- Total asset turnover | 1.25 | 1.25
+- Equity multiplier | 2.00 | __2.40__
+- (total) Return on equity | 15.0% | 18.0%
+```
 
 </MultipleChoice>
 
@@ -1008,6 +1101,29 @@ What was Grizzly's EBITDA for Year 2?
   > Net income of \$300,000, plus interest (\$50,000), taxes (\$90,000), depreciation (\$70,000), and amortization (\$30,000).
 
 EBITDA = net income + interest + taxes + depreciation + amortization = \$300,000 + \$50,000 + \$90,000 + \$70,000 + \$30,000 = \$540,000, which is also EBIT of \$440,000 plus \$100,000 of depreciation and amortization. Dividends are distributions of earnings, not expenses, so they do not enter the calculation.
+
+```drawing
+id: FIG-FAR-01528
+# First up to EBIT, and then up to EBITDA
+text: A running total: Net income, $300,000; income tax, plus $90,000; interest, plus $50,000; EBIT, $440,000; depreciation, plus $70,000; amortization, plus $30,000; EBITDA, $540,000.
+bridge h=360 $
+- (start) Net income | 300000
+- Income tax | +90000
+- Interest | +50000
+- (total) EBIT | 440000
+- Depreciation | +70000
+- Amortization | +30000
+- (total) EBITDA | 540000
+[phone]
+table | Amount
+- Net income | $300,000
+- Income tax | 90,000
+- Interest | 50,000
+- (total) EBIT | $440,000
+- Depreciation | 70,000
+- Amortization | 30,000
+- (total) EBITDA | $540,000
+```
 
 </MultipleChoice>
 
@@ -1206,6 +1322,17 @@ On January 1, Year 1, Grizzly Inc. leased equipment for five years at \$100,000 
 
 EBITDA excludes interest, depreciation, and amortization. A finance lease's costs are amortization and interest, so they leave EBITDA at \$1,000,000. An operating lease's single lease cost is an operating expense, so it reduces EBITDA to \$900,000. The finance lease classification therefore gives an EBITDA \$100,000 higher, though Grizzly pays the same \$100,000 in cash either way.
 
+```drawing
+id: FIG-FAR-01529
+# EBITDA stops before a finance lease's costs
+text: A table. Before lease costs, Finance: $1,000,000; Operating: $1,000,000. Operating expense, Finance: None; Operating: (100,000). EBITDA, Finance: $1,000,000; Operating: $900,000. Amortization and interest, Finance: (112,000); Operating: None.
+table | Finance | Operating
+- Before lease costs | $1,000,000 | $1,000,000
+- Operating expense | None | (100,000)
+- (total) EBITDA | __$1,000,000__ | __$900,000__
+- Amortization and interest | (112,000) | None
+```
+
 </MultipleChoice>
 
 ---
@@ -1340,6 +1467,20 @@ At December 31, Year 2, Bear Co. had a current ratio of 1.8 and a quick ratio of
   > Inventory turns into the same amount of cash, so current assets do not change. Quick assets rise, because cash counts in the quick ratio and inventory does not.
 
 A transaction that swaps one current asset for another leaves the current ratio unchanged. It moves the quick ratio only when value passes between a quick asset and inventory or prepaids. Suppose Bear has current assets of \$180,000, quick assets of \$90,000, and current liabilities of \$100,000. Selling \$10,000 of inventory at cost leaves the current ratio at 1.8 and raises the quick ratio to \$100,000 ÷ \$100,000 = 1.0. Selling above cost would raise both ratios.
+
+```drawing
+id: FIG-FAR-01530
+# The sale moves value into the quick assets
+text: Bars to compare. Before: current assets of $180,000: $90,000 (quick assets) and $90,000 (inventory and prepaid). After a sale of $10,000 at cost: still $180,000: $100,000 (quick assets) and $80,000 (inventory and prepaid). Current liabilities: $100,000.
+stack max=180000 Before: current assets of $180,000
+- green 90000 $90,000 ;; Quick assets
+- gray 90000 $90,000 ;; Inventory and prepaid
+stack max=180000 After a sale of $10,000 at cost: still $180,000
+- green 100000 $100,000 ;; Quick assets
+- gray 80000 $80,000 ;; Inventory and prepaid
+stack max=180000 Current liabilities
+- dark 100000 $100,000
+```
 
 </MultipleChoice>
 
@@ -1480,6 +1621,16 @@ At December 31, Year 2, Grizzly Inc. had a current ratio of 2.5, a quick ratio o
 
 Current assets are 2.5 × \$200,000 = \$500,000, and quick assets (cash, marketable securities, and net receivables) are 1.5 × \$200,000 = \$300,000. The \$200,000 difference consists of the assets the quick ratio excludes, inventory and prepaid expenses, so inventory is \$200,000 - \$20,000 = \$180,000.
 
+```drawing
+id: FIG-FAR-01531
+# What the quick ratio leaves out is mostly inventory
+text: A bar. Current assets: 2.5 times $200,000: $300,000 (quick: 1.5 times $200,000), $180,000 (inventory) and $20,000 (prepaid).
+stack max=500000 Current assets: 2.5 times $200,000
+- gray 300000 $300,000 ;; Quick: 1.5 times $200,000
+- green 180000 $180,000 ;; Inventory
+- dark 20000 $20,000 ;; Prepaid
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00874">
@@ -1530,6 +1681,18 @@ Panda Industries reported net sales of \$2,000,000 and a net profit margin of 9%
   > Net income is \$180,000, income before taxes \$180,000 ÷ 0.80 = \$225,000, and EBIT \$225,000 + \$75,000 = \$300,000, which is 4.0 times interest.
 
 Net income is 9% × \$2,000,000 = \$180,000. With a 20% tax rate, income before taxes is \$180,000 ÷ (1 - 0.20) = \$225,000. Adding back interest gives EBIT of \$300,000, and times interest earned is \$300,000 ÷ \$75,000 = 4.0 times.
+
+```drawing
+id: FIG-FAR-01532
+# From net income back up to what covers the interest
+text: Bars to compare. Earnings before interest and taxes: $300,000: $180,000 (net income: 9% of sales), $45,000 (tax: 20%) and $75,000 (interest). Interest, which they cover four times: $75,000.
+stack max=300000 Earnings before interest and taxes: $300,000
+- gray 180000 $180,000 ;; Net income: 9% of sales
+- dark 45000 $45,000 ;; Tax: 20%
+- green 75000 $75,000 ;; Interest
+stack max=300000 Interest, which they cover four times
+- green 75000 $75,000
+```
 
 </MultipleChoice>
 
@@ -1588,5 +1751,17 @@ What were Bear's gross profit variance and the change in its gross profit margin
   > This is the cost of goods sold variance (\$682,000 - \$600,000). Gross profit also reflects the \$100,000 favorable sales variance, which more than offsets it.
 
 Budgeted gross profit is \$1,000,000 - \$600,000 = \$400,000, a 40.0% margin. Actual gross profit is \$1,100,000 - \$682,000 = \$418,000, an \$18,000 favorable variance, but a margin of \$418,000 ÷ \$1,100,000 = 38.0%, 2.0 percentage points lower. Higher sales volume produced more gross profit even though costs grew faster than sales, which is why a favorable dollar variance can hide a weaker margin.
+
+```drawing
+id: FIG-FAR-01533
+# A little more gross profit, from a lot more sales
+text: Bars to compare. Budget: sales of $1,000,000: $600,000 (cost of goods sold) and $400,000 (gross profit: 40%). Actual: sales of $1,100,000: $682,000 (cost of goods sold) and $418,000 (gross profit: 38%).
+stack max=1100000 Budget: sales of $1,000,000
+- gray 600000 $600,000 ;; Cost of goods sold
+- green 400000 $400,000 ;; Gross profit: 40%
+stack max=1100000 Actual: sales of $1,100,000
+- gray 682000 $682,000 ;; Cost of goods sold
+- green 418000 $418,000 ;; Gross profit: __=yellow 38%__
+```
 
 </MultipleChoice>

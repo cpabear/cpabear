@@ -160,6 +160,17 @@ When the machine is returned on December 31, Year 4, Grizzly reclassifies the re
 
 At commencement, Grizzly's net investment is the lease receivable, \$20,000 × 3.545951 = \$70,919, plus the unguaranteed residual asset, \$12,000 × 0.822702 = \$9,872, or \$80,791. Each year, interest at 5% accrues on the whole net investment, and the \$20,000 payment reduces it: the balance falls to \$64,831 at the end of Year 1, then to \$48,073 and \$30,477, and to about \$12,000 after the last payment. The payments retire the lease receivable, while interest on the residual part builds it up to the undiscounted \$12,000 Grizzly expects to get back, and that is the amount it reclassifies to the machine.
 
+```drawing
+id: FIG-BAR-01464
+# The payments go to zero while the residual grows
+text: Bars to compare. At commencement: $80,791: $70,919 (payments to come) and $9,872 (residual). After the last payment: $12,000: $12,000 (residual, after four years of interest).
+stack max=80791 At commencement: $80,791
+- gray 70919 $70,919 ;; Payments to come
+- green 9872 $9,872 ;; Residual
+stack max=80791 After the last payment: $12,000
+- green 12000 $12,000 ;; Residual, after four years of interest
+```
+
 </MultipleChoice>
 
 ## When Collection Is Not Probable {/* #when-collection-is-not-probable */}
@@ -189,6 +200,17 @@ Cr. Lease Income[r] 70,000
 
 The equipment stays on Panda's books, as it has since commencement.
 
+```drawing
+id: FIG-BAR-01465
+# The deposits become income when the contract ends
+text: A timeline. A period: In doubt: each payment is a liability. December 31, Year 1: $35,000 deposit. December 31, Year 2: $70,000 in deposits. December 31, Year 3: Contract over: $70,000 of income.
+timeline 0..3
+- span gray 0..3 In doubt: each payment is a liability
+- 1 w=420 December 31, Year 1 ;; $35,000 deposit
+- 2 w=420 December 31, Year 2 ;; $70,000 in deposits
+- 3 w=420 December 31, Year 3 ;; Contract over: __$70,000 of income__
+```
+
 </MultipleChoice>
 
 ## Direct Financing Leases {/* #direct-financing-leases */}
@@ -210,6 +232,17 @@ On January 1, Year 1, Kodiak Corp. leases equipment with a carrying amount of \$
 
 A direct financing lease is accounted for like a sales-type lease, except that the selling profit is not recognized at commencement. Kodiak's lease receivable is \$105,103, and the \$105,103 - \$96,000 = \$9,103 profit is deferred, so the net investment is \$96,000. Interest income over the lease is everything Kodiak recovers less the net investment: four payments of \$25,000 plus the \$20,000 guaranteed residual left in the net investment at the end, \$120,000 - \$96,000 = \$24,000. That is the \$14,897 Kodiak would have earned on a \$105,103 investment plus the \$9,103 deferred profit, which comes in through the higher interest rate on the smaller net investment.
 
+```drawing
+id: FIG-BAR-01466
+# The deferred profit comes in as interest
+text: A bar. What Kodiak recovers: $120,000: $96,000 (carrying amount), $9,103 (profit) and $14,897 (5% interest). The deferred profit and the 5% make up the $24,000 of interest income.
+stack max=120000 What Kodiak recovers: $120,000
+- gray 96000 $96,000 ;; Carrying amount
+- dark 9103 $9,103 ;; Profit
+- green 14897 $14,897 ;; 5% interest
+small The deferred profit and the 5% make up the $24,000 of interest income.
+```
+
 </MultipleChoice>
 
 ## Operating Leases {/* #operating-leases */}
@@ -230,6 +263,17 @@ On January 1, Year 1, Polar Inc. leases a warehouse to Sloth Security for four y
   > This defers the whole signing payment to the end of the lease, as if it were a refundable deposit. It is a lease payment, so it is spread over the term with the others in the straight-line amount.
 
 In an operating lease, the lessor keeps and depreciates the asset and recognizes lease income straight-line over the lease term, even when the payments are uneven. Total payments are \$20,000 + 4 × \$40,000 = \$180,000, or \$45,000 a year. Through Year 2, Polar has received \$20,000 + \$80,000 = \$100,000 and recognized \$90,000 of lease income, so it reports the \$10,000 difference as a liability, which falls to \$5,000 at the end of Year 3 and to zero at the end of the lease. The \$25,000 of depreciation is a separate expense and does not affect the liability.
+
+```drawing
+id: FIG-BAR-01467
+# Polar has been paid for more than it has earned
+text: A T account of Unearned lease income: credit side, Paid at signing, $20,000; credit side, Two year-end payments, $80,000; debit side, Two years of income, $90,000; credit side, December 31, Year 2, $10,000.
+tacct Unearned lease income
+- right Paid at signing | 20,000
+- right Two year-end payments | 80,000
+- left Two years of income | 90,000
+- right (total) December 31, Year 2 | 10,000
+```
 
 </MultipleChoice>
 
@@ -345,6 +389,24 @@ Cr. Equipment[a] 500,000
 Cr. Lease Liability[l] 100,000
 ```
 
+```drawing
+id: FIG-BAR-01468
+# One drop in price is a loss, and the other is rent
+text: A running total: Carrying amount, $500,000; loss, down to fair value, minus $50,000; rent paid in advance, minus $30,000; cash received, $420,000.
+bridge h=360 min=350000 $
+- (start) Carrying // amount | 500000
+- Loss, down to // fair value | -50000
+- green Rent paid // in advance | -30000
+- (total) Cash // received | 420000
+small The columns start at $350,000.
+[phone]
+table | Amount
+- Carrying amount | $500,000
+- Loss, down to fair value | (50,000)
+- Rent paid in advance | (30,000)
+- (total) Cash received | $420,000
+```
+
 </MultipleChoice>
 
 ## When the Transfer Is Not a Sale {/* #when-the-transfer-is-not-a-sale */}
@@ -386,6 +448,23 @@ On January 1, Year 1, Bear Co. buys a warehouse with a fair value of \$800,000 f
   > This recognizes the whole \$100,000 shortfall as income in Year 1. It is rent Grizzly has paid in advance for the five-year lease, so it is recognized over the lease term.
 
 The transfer is a sale, so Bear records the purchase and accounts for the leaseback as an operating lease. Because Bear paid \$100,000 less than fair value, it adjusts on the same basis as Grizzly: it records the warehouse at its \$800,000 fair value, and the shortfall is rent Grizzly has paid in advance, a liability for Bear. Lease income is recognized straight-line over the lease term: (5 × \$60,000 + \$100,000) ÷ 5 = \$80,000 a year. Depreciation is \$800,000 ÷ 40 = \$20,000, so the net effect is \$80,000 - \$20,000 = \$60,000.
+
+```drawing
+id: FIG-BAR-01469
+# The $100,000 discount is rent that Bear earns over time
+text: A running total: Yearly rent, $60,000; discount, over 5 years, plus $20,000; depreciation, $800,000 ÷ 40, minus $20,000; Year 1, $60,000.
+bridge h=360 $
+- (start) Yearly rent | 60000
+- green Discount, // over 5 years | +20000
+- Depreciation, // $800,000 ÷ 40 | -20000
+- (total) Year 1 | 60000
+[phone]
+table | Amount
+- Yearly rent | $60,000
+- Discount, over 5 years | 20,000
+- Depreciation, $800,000 ÷ 40 | (20,000)
+- (total) Year 1 | $60,000
+```
 
 </MultipleChoice>
 
@@ -463,5 +542,19 @@ What amount should Polar report as its lease liability at commencement, and how 
   > This includes the full \$80,000 guarantee in the liability. A lessee's lease payments include only the amount probable of being owed under a residual value guarantee, here \$15,000.
 
 For classification, Polar's present value test counts the lease payments plus the full residual it guarantees: \$45,000 × 4.100197 = \$184,509, plus \$80,000 × 0.712986 = \$57,039, for \$241,548, or 97% of the \$250,000 fair value. That is substantially all, so the lease is a finance lease, though the term is only 5 ÷ 9 = 56% of the economic life. For measurement, the lease payments include only the amount Polar expects to owe under the guarantee: \$80,000 - \$65,000 = \$15,000, worth \$15,000 × 0.712986 = \$10,695. The lease liability is \$184,509 + \$10,695 = \$195,204.
+
+```drawing
+id: FIG-BAR-01470
+# The guarantee counts in full only for the test
+text: Bars to compare. In the test: $241,548: $184,509 (payments), $57,039 (all $80,000) and 90%. In the liability: $195,204: $184,509 (payments) and $10,695 (only $15,000). Polar expects to owe $15,000. Amounts are present values.
+stack max=250000 In the test: $241,548
+- gray 184509 $184,509 ;; Payments
+- green 57039 $57,039 ;; All $80,000
+- (mark) 225000 90%
+stack max=250000 In the liability: $195,204
+- gray 184509 $184,509 ;; Payments
+- green 10695 $10,695 ;; Only $15,000
+small Polar expects to owe $15,000. Amounts are present values.
+```
 
 </MultipleChoice>

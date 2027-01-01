@@ -3,7 +3,6 @@ number: 4.5
 title: Two ways breakeven moves: // the mix and the machine
 subtitle: The same sales, and a very different profit
 bear: bicycle
-question: MCQ-BAR-00233
 ---
 
 ## Every bike sold (hook)
@@ -160,30 +159,6 @@ recap
 ```
 
 Here's what to keep. [r1] With more than one product, [r1b] weight each margin by its share of the mix. [r2] If you use bundles, [r2b] unpack them at the end. [r3] When two plans have different fixed costs, [r3b] divide the difference by the difference in margins. [r4] And operating leverage [r4b] is the contribution margin over the profit, or 1 over the margin of safety percentage.
-
-## Sales fall short at Polar (question)
-
-Here's one from the book. It gives you budgeted sales and breakeven sales, and it never gives you the profit. You don't need it. Start with the room that Polar has to spare. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# 20% to spare means a multiplier of 5
-[left 54]
-table Polar | Amount
-- @a Room to spare | $400,000
-- @b Out of $2,000,000 | 20%
-- @c 1 ÷ 20% | 5
-- (total) @d 5 × 8% | 40%
-[right]
-answers
-- @x1 1.6% ;; Multiplies by the 20%
-- @x2 8.0% ;; Forgets the fixed costs
-- @x3 10.0% ;; Divides by 80%
-- @ok 40.0%
-```
-
-[a] Polar has $400,000 between its budget and breakeven. [b] Out of $2,000,000, that's 20%. [c] 1 divided by 20% is 5. So whatever happens to sales, profit moves 5 times as far. [d] Sales fall 8%, and profit falls 40%. [ok] There's the answer. [x1] 1.6% multiplies by the 20% when you should divide by it. [x2] 8% says that profit moves right along with sales, and that's only true if there aren't any fixed costs. [x3] And 10% uses the 80% that it takes to break even, not the 20% that's left. The 35% margin ratio is in there, too, but you don't need it.
 
 ## Where to go next (outro)
 

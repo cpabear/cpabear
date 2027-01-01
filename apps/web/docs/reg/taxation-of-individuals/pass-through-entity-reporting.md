@@ -39,6 +39,17 @@ Ursa owns Polar Rentals LLC, a single-member LLC that has not elected to be taxe
 
 A single-member LLC that does not elect corporate status is a disregarded entity: it files no return, and its activities appear on the owner's return as if the owner carried them on directly. Rental real estate goes on Schedule E, Part I, and rents from real estate are excluded from net earnings from self-employment unless the owner is a dealer or provides substantial services, as a hotel does. Ursa's \$40,000 is subject to income tax (and possibly the net investment income tax) but not self-employment tax.
 
+```drawing
+id: FIG-REG-01278
+# Ursa's rent falls through to Schedule E
+text: Questions in order. Did the LLC elect to be a corporation? If yes: A return of its own. Is it a business, not a rental? If yes: Schedule C. Does it give hotel-type services? If yes: Schedule C. At the end: Schedule E, with no SE tax.
+fork
+- Did the LLC elect to be a corporation? | Yes > A return of its own
+- Is it a business, not a rental? | Yes > Schedule C
+- Does it give hotel-type services? | Yes > Schedule C
+- (end) Schedule E, with no SE tax
+```
+
 </MultipleChoice>
 
 ---
@@ -90,6 +101,29 @@ Kodiak Inc., a calendar-year S corporation, has \$365,000 of ordinary business i
 
 S corporation items are allocated per share, per day. Kodiak's \$365,000 of ordinary income works out to \$1,000 a day, and Lee's 40% share for 146 days is \$1,000 × 40% × 146 = \$58,400. Closing the books would have given him 40% of the \$100,000 actually earned through May 26, but that method requires the agreement of the corporation and both Lee and Mia. The \$30,000 distribution reduces Lee's stock basis; it is not income.
 
+```drawing
+id: FIG-REG-01279
+# Lee owns 40% of the stock for 40% of the year
+text: A rectangle stands for the year's $365,000 of income: 365 days across, and all of the stock from bottom to top. Lee's part is 146 days wide and 40% tall, which is $58,400. The rest is Mia's and the other shareholders'.
+svg h=580
+<text x="0" y="36" font-weight="500">The year's income: $365,000</text>
+<bar x="0" y="70" width="1680" height="380" class="gray" />
+<rect x="0" y="298" width="672" height="152" fill="var(--page)" />
+<bar x="0" y="298" width="672" height="152" class="green" />
+<text x="0" y="510" font-weight="500">Lee: $58,400</text>
+<text class="ax" x="0" y="560">40% of the stock, for 146 days</text>
+<text class="ax" x="1680" y="510" text-anchor="end">365 days</text>
+[phone]
+svg h=580
+<text x="0" y="36" font-weight="500">The year's income: $365,000</text>
+<bar x="0" y="70" width="820" height="380" class="gray" />
+<rect x="0" y="298" width="328" height="152" fill="var(--page)" />
+<bar x="0" y="298" width="328" height="152" class="green" />
+<text x="0" y="510" font-weight="500">Lee: $58,400</text>
+<text class="ax" x="0" y="560">40% of the stock, for 146 days</text>
+<text class="ax" x="820" y="510" text-anchor="end">365 days</text>
+```
+
 </MultipleChoice>
 
 ### Netting Section 1231 Items at the Owner Level {/* #netting-section-1231-items-at-the-owner-level */}
@@ -128,6 +162,16 @@ Opal's 2026 Schedule K-1 from Kodiak Partners reports \$40,000 of ordinary busin
   > This treats the partnership's net §1231 gain as a long-term capital gain on its own. Its character is decided only after Opal nets it with her own §1231 items and applies her lookback.
 
 The K-1 states the \$15,000 net §1231 gain separately so that Opal can net it with her own §1231 items: \$15,000 - \$9,000 = \$6,000 of net §1231 gain. Because she deducted a \$4,000 net §1231 loss in 2024 that has not been recaptured, \$4,000 of the gain is ordinary income, and the other \$2,000 is long-term capital gain. The \$40,000 of ordinary business income is ordinary income in any case.
+
+```drawing
+id: FIG-REG-01280
+# Two losses come off before any of it is capital gain
+text: A bar. The gain on Opal's K-1: $15,000: $9,000 (canceled by her own 2026 loss), $4,000 (ordinary: the 2024 loss) and $2,000 (long-term).
+stack max=15000 The gain on Opal's K-1: $15,000
+- (hatch) 9000 $9,000 ;; Canceled by her own 2026 loss
+- dark 4000 $4,000 ;; Ordinary: the 2024 loss
+- green 2000 __$2,000__ ;; Long-term
+```
 
 </MultipleChoice>
 
@@ -218,7 +262,7 @@ Ignore any deductions on Rene's own return that are attributable to the business
 - \$120,000
   > This adds the cash distributions. A distribution is a withdrawal that reduces basis; it is not income, let alone QBI.
 
-QBI is the net income from a qualified trade or business, which for a partner is the share of ordinary business income: \$80,000. Guaranteed payments are excluded by statute, and so are investment items such as interest not allocable to the business and capital gains. Distributions are not income. On a full return, Rene's own deductions attributable to the business, such as the deduction for half of self-employment tax, would also reduce QBI, as the next subsection explains; the question sets them aside. Because Grizzly is not an SSTB, the \$80,000 is QBI however high Rene's taxable income is, although the W-2 wage and property limit can still cap the deduction at higher incomes.
+QBI is the net income from a qualified trade or business, which for a partner is the share of ordinary business income: \$80,000. Guaranteed payments are excluded by statute, and so are investment items such as interest not allocable to the business and capital gains. Distributions are not income. On a full return, Rene's own deductions attributable to the business, such as the deduction for half of self-employment tax, would also reduce QBI; the question sets them aside. Because Grizzly is not an SSTB, the \$80,000 is QBI however high Rene's taxable income is, although the W-2 wage and property limit can still cap the deduction at higher incomes.
 
 </MultipleChoice>
 
@@ -418,6 +462,18 @@ What amount of net profit should Rita report on Schedule C?
 
 A disregarded LLC files no return of its own, so Rita reports the business on Schedule C as if she ran it directly: \$150,000 of gross receipts, less \$40,000 of cost of goods sold and \$30,000 of business expenses, is \$80,000 of net profit, which flows to Schedule 1 and to Schedule SE. Her withdrawals and her income tax payments are not expenses of the business. Her health insurance premiums may be deductible, but as an adjustment to income on Schedule 1, not on Schedule C, so they do not reduce self-employment income.
 
+```drawing
+id: FIG-REG-01281
+# Rita is taxed on the profit, wherever it goes
+text: Bars to compare. Gross receipts: $150,000: $70,000 (cost of goods sold and expenses) and $80,000 (net profit). Where the profit went: $68,000 (to Rita, for herself, her tax, and her insurance) and $12,000 (still in the LLC).
+stack max=150000 Gross receipts: $150,000
+- gray 70000 $70,000 ;; Cost of goods sold and expenses
+- green 80000 __$80,000__ ;; Net profit
+stack max=150000 Where the profit went
+- dark 68000 $68,000 ;; To Rita, for herself, her tax, and her insurance
+- (hatch) 12000 $12,000 ;; Still in the LLC
+```
+
 </MultipleChoice>
 
 ### Spouses Who Own a Business Together {/* #spouses-who-own-a-business-together */}
@@ -470,6 +526,19 @@ Grizzly Partners has elected to use a fiscal year ending September 30. Morgan, a
   > This uses the new \$6,000 rate for 12 months. Payments at that rate belong to the partnership year ending September 30, 2027, which Morgan reports in 2027.
 
 A partner reports guaranteed payments, like the distributive share, in the partner's tax year in which the partnership's tax year ends. Grizzly's year ended September 30, 2026, falls within Morgan's 2026 year, so Morgan reports the twelve \$5,000 payments for that year, \$60,000, including the three made in late 2025. The October through December 2026 payments belong to Grizzly's year ending September 30, 2027, and go on Morgan's 2027 return.
+
+```drawing
+id: FIG-REG-01282
+# Morgan's 2026 return takes Grizzly's year, not 2026
+text: A timeline. October 1. September 30. A period: 12 payments of $5,000: $60,000. A period: 2027's return.
+timeline pad=0 0..15
+- year gray 0..3 2025
+- year gray 3..15 2026
+- 0 w=260 October 1
+- 12 w=260 September 30
+- span green 0..12 12 payments of $5,000: __$60,000__
+- span gray 12..15 2027's return
+```
 
 </MultipleChoice>
 
@@ -528,6 +597,18 @@ Grizzly Partners uses a fiscal year ending September 30. Rob, a calendar-year pa
   > This closes the partnership's year for Rob at the gift. The year closes only for a partner whose entire interest ends; Rob still owns two-thirds of his.
 
 Rob reports his share for the partnership year that ends within his tax year: \$36,000 for the year ended September 30, 2026. Because he gave away only part of his interest, Grizzly's year did not close for him on December 1, so his \$8,000 share for October 1 through December 1 is part of Grizzly's year ending September 30, 2027, and goes on his 2027 return.
+
+```drawing
+id: FIG-REG-01283
+# A partial gift does not close Grizzly's year
+text: A timeline. September 30, 2026. December 1: Rob gives away a third. September 30, 2027. A period: $36,000: 2026 return. A period: $8,000 and the rest: 2027 return.
+timeline 0..24 pad=60
+- 12 w=300 September 30, 2026
+- 14 ^ w=300 December 1 ;; Rob gives away a third
+- 24 w=300 September 30, 2027
+- span green 0..12 $36,000: 2026 return
+- span gray 12..24 $8,000 and the rest: 2027 return
+```
 
 </MultipleChoice>
 
@@ -655,6 +736,15 @@ Bea owns all of the stock of Grizzly Inc., an S corporation, and works full time
 
 A shareholder who works for an S corporation is its employee. Bea's \$70,000 salary is reported on Form W-2 and bears Social Security and Medicare taxes through payroll, half paid by Grizzly, so it is not self-employment income. Her \$110,000 share of ordinary business income is reported on Schedule E but is not self-employment income at all, which is why the IRS insists on reasonable compensation before distributions. The \$50,000 distribution reduces her stock basis.
 
+```drawing
+id: FIG-REG-01284
+# Only Bea's salary pays into Social Security
+text: A bar. What Bea earns from Grizzly's business: $180,000: $70,000 (salary: payroll taxes) and $110,000 (her share: no payroll tax, and no SE tax).
+stack max=180000 What Bea earns from Grizzly's business: $180,000
+- gray 70000 $70,000 ;; Salary: payroll taxes
+- green 110000 $110,000 ;; Her share: no payroll tax, and no SE tax
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00519">
@@ -672,6 +762,20 @@ Bruin Partners is formed in 2026, and all of its partners are calendar-year indi
 
 A partnership generally must use the tax year of its majority partners, here the calendar year. It may elect a fiscal year without a business purpose only if the deferral, the months between the fiscal year-end and December 31, is three months or less, and it must make a required payment that offsets the benefit of the deferral. A year ending September 30, October 31, or November 30 qualifies; the others defer too much.
 
+```drawing
+id: FIG-REG-01285
+# A year may end at most three months early
+text: A timeline. January 31. February 28. August 31. October 31. December 31. A period: Too much deferral. A period: Allowed.
+timeline 0..12 pad=60
+- 1 ^ w=240 January 31
+- 2 w=240 February 28
+- 8 ^ w=240 August 31
+- 10 ^ w=240 __October 31__
+- 12 w=240 December 31
+- span gray 0..9 Too much deferral
+- span green 9..12 Allowed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00520">
@@ -687,6 +791,16 @@ Ned owns 20% of Bear Lofts LLC, which is taxed as a partnership and rents out an
 - Portfolio income, because it is reported on a K-1
   > Portfolio income is interest, dividends, and similar investment income. A share of a rental activity's loss keeps its character as a rental item when it passes through.
 
-Each K-1 item is classified as passive or nonpassive on the owner's return. Income or loss from a business is passive if the owner does not materially participate, but rental activities are passive whatever the owner's participation, with an exception for real estate professionals. Ned's 600 hours would show material participation in a business, but not here, so the \$15,000 is a passive loss. Whether any of it can be deducted in 2026 depends on the passive activity rules in Loss Limitations.
+Each K-1 item is classified as passive or nonpassive on the owner's return. Income or loss from a business is passive if the owner does not materially participate, but rental activities are passive whatever the owner's participation, with an exception for real estate professionals. Ned's 600 hours would show material participation in a business, but not here, so the \$15,000 is a passive loss. Whether any of it can be deducted in 2026 depends on the passive activity loss rules.
+
+```drawing
+id: FIG-REG-01286
+# Ned's 600 hours never get tested
+text: Questions in order. Is it a rental activity? If no: Test his 600 hours. Is he a real estate professional? If yes: Test his 600 hours. At the end: A passive loss.
+fork
+- Is it a rental activity? | No > Test his 600 hours
+- Is he a real estate professional? | Yes > Test his 600 hours
+- (end) A passive loss
+```
 
 </MultipleChoice>

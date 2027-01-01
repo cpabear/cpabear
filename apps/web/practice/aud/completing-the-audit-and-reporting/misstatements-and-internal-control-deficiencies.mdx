@@ -27,6 +27,17 @@ Grizzly Industries depreciates its trucks over 20 years, although the evidence s
 
 Misstatements come in three types. A factual misstatement is one about which there is no doubt. A judgmental misstatement arises from management's judgments about estimates that the auditor considers unreasonable, or accounting policies the auditor considers inappropriate. A projected misstatement is the auditor's best estimate of the misstatement in a population, projected from misstatements found in a sample. Grizzly's 20-year useful life is an estimate the evidence does not support, so the resulting depreciation difference is judgmental. The \$45,000 extends what the auditor found in 60 accounts to all 1,200, so it is projected, and because it carries sampling risk, the true amount could be larger. Both go on the summary of uncorrected misstatements if Grizzly does not correct them.
 
+```drawing
+id: FIG-AUD-01367
+# Three ways to know that an amount is wrong
+text: A misstatement: Factual: There is no doubt; Judgmental: Trucks over 20 years, not about 8; Projected: 60 accounts, extended to all 1,200.
+tree
+- A misstatement
+  - Factual ;; There is no doubt
+  - Judgmental ;; Trucks over 20 years, not about 8
+  - Projected ;; 60 accounts, extended to all 1,200
+```
+
 </MultipleChoice>
 
 ## Accumulating Misstatements {/* #accumulating-misstatements */}
@@ -48,6 +59,16 @@ Materiality for the audit of Polar Inc., a nonissuer, is \$400,000 of pretax inc
 
 The auditor accumulates every misstatement except those that are clearly trivial, and it watches the running total as the audit goes on. Polar's accumulated misstatements of \$370,000 are already about 93% of the \$400,000 materiality, and payables, inventory pricing, and cutoff have not been fully tested. Only \$30,000 of room is left for misstatements the auditor has not found, so the risk that undetected misstatements push the total over materiality may be too high. The auditor responds by performing more procedures, or by asking management to examine the affected areas and correct what it finds, which the auditor then tests. The \$20,000 clearly trivial threshold decides which items are accumulated; it does not change this response.
 
+```drawing
+id: FIG-AUD-01368
+# Little room is left, and three areas are still open
+text: A bar. Materiality of $400,000: $370,000 (already found) and $30,000. Payables, inventory pricing, and revenue cutoff are not fully tested.
+stack max=400000 Materiality of $400,000
+- gray 370000 $370,000 ;; Already found
+- (hatch) 30000 __$30,000__
+small Payables, inventory pricing, and revenue cutoff are not fully tested.
+```
+
 </MultipleChoice>
 
 ## Then Evaluate Individually and in the Aggregate {/* #then-evaluate-individually-and-in-the-aggregate */}
@@ -68,6 +89,18 @@ Materiality for the audit of Bear Co., a nonissuer, is \$300,000. Uncorrected mi
   > Leaving out the projected misstatement leaves \$235,000. A projected misstatement is the auditor's best estimate of the misstatement in the population, it is evaluated with the others, and the true amount could be larger.
 
 The auditor considers whether uncorrected misstatements are material individually or in the aggregate. None of Bear's misstatements is material alone: the largest, \$140,000, is less than half of materiality. But all three overstate pretax income. Overstated ending inventory understates cost of sales, understated accrued wages understate expense, and the overstated receivables come with overstated revenue. Together they total \$140,000 + \$95,000 + \$110,000 = \$345,000, which exceeds the \$300,000 materiality, so the financial statements are materially misstated in the aggregate. If Bear will not correct the misstatements, the auditor modifies the opinion.
+
+```drawing
+id: FIG-AUD-01369
+# None is material alone, and together they are
+text: Bars to compare. Materiality: $300,000. Income overstated by $345,000: $140,000 (inventory), $95,000 (wages) and $110,000 (receivables).
+stack max=345000 Materiality
+- gray 300000 $300,000
+stack max=345000 Income overstated by __$345,000__
+- green 140000 $140,000 ;; Inventory
+- green 95000 $95,000 ;; Wages
+- green 110000 $110,000 ;; Receivables
+```
 
 </MultipleChoice>
 
@@ -100,6 +133,25 @@ What total overstatement of assets and total understatement of liabilities shoul
 
 The summary of uncorrected misstatements shows each uncorrected misstatement's effect on pretax income, assets, and liabilities. Overstated inventory and overstated receivables, including the projected misstatement, overstate assets by \$85,000 + \$50,000 = \$135,000. The unrecorded utility costs understate liabilities by \$30,000. The note payable is a classification misstatement: it shifts \$200,000 from current to long-term liabilities without changing their total, so it has no effect on these columns and is evaluated against the lines it affects. The corrected cutoff error belongs in the separate section for corrected misstatements. The three uncorrected misstatements that change income overstate pretax income by \$165,000, well below the \$450,000 materiality, so the auditor turns to qualitative factors before concluding.
 
+```drawing
+id: FIG-AUD-01370
+# Each misstatement in its own columns
+text: A table. Inventory, Income: 85,000; Assets: 85,000. Utilities, Income: 30,000; Liabilities: (30,000). Receivables, projected, Income: 50,000; Assets: 50,000. Note on the wrong line, Assets: 0; Liabilities: 0. Too high (too low), Income: $165,000; Assets: $135,000; Liabilities: ($30,000).
+table Not corrected | Income | Assets | Liabilities
+- Inventory | 85,000 | 85,000 |
+- Utilities | 30,000 | | (30,000)
+- Receivables, projected | 50,000 | 50,000 |
+- Note on the wrong line | | 0 | 0
+- (total) Too high (too low) | $165,000 | __$135,000__ | __($30,000)__
+[phone]
+table Not corrected | Assets | Liabilities
+- Inventory | 85,000 |
+- Utilities | | (30,000)
+- Receivables | 50,000 |
+- Note payable | 0 | 0
+- (total) Too high (too low) | $135,000 | ($30,000)
+```
+
 </MultipleChoice>
 
 ## Qualitative Factors {/* #qualitative-factors */}
@@ -121,6 +173,16 @@ Kodiak Partners, a nonissuer, reports pretax income of \$30,000, which a cutoff 
 
 A misstatement below materiality can still be material because of its nature or circumstances. One of the factors most often tested is the trend: a misstatement that turns a loss into a profit, or hides a decline in earnings. Kodiak's reported pretax income of \$30,000 includes \$45,000 of revenue that belongs in a later period, so without the misstatement its result is a pretax loss of \$45,000 - \$30,000 = \$15,000. Users would see a small profit where there was a loss, so the misstatement is material although it is only 18% of materiality, and because management declines to correct it, the auditor modifies the opinion.
 
+```drawing
+id: FIG-AUD-01371
+# Without the error, the profit is a loss
+text: A running total: Reported income, $30,000; cutoff error, minus $45,000; without the error, $15,000.
+bridge h=360 $
+- (start) Reported // income | 30000
+- Cutoff // error | -45000
+- (total) Without // the error | -15000
+```
+
 </MultipleChoice>
 
 ## The Effect on the Opinion {/* #the-effect-on-the-opinion */}
@@ -141,6 +203,16 @@ The management of Panda Industries, a nonissuer, declines to correct \$210,000 o
   > A disclaimer is for an inability to obtain sufficient appropriate evidence, and the auditor here has the evidence it needs. The problem is a misstatement, not a lack of evidence.
 
 If uncorrected misstatements are material, individually or in the aggregate, and management will not correct them, the auditor modifies the opinion. Panda's \$210,000 is 70% of materiality, but it lets the CEO reach her bonus target, a management compensation factor that makes it material by its nature. The form of the modification depends on pervasiveness. The misstatements are confined to installation revenue and the related receivables, so their effect is not pervasive, and the auditor expresses a qualified opinion. Had they reached most of the statements, the opinion would be adverse.
+
+```drawing
+id: FIG-AUD-01372
+# The bonus makes it material, and its reach sets the opinion
+text: Questions in order. Is it material? (70% of materiality, but it wins a bonus). If no: Unmodified opinion. Is its effect confined to a few accounts? If no: Adverse opinion. At the end: Qualified opinion.
+fork
+- Is it material? ;; 70% of materiality, but it wins a bonus | No > Unmodified opinion
+- Is its effect confined to a few accounts? | No > Adverse opinion
+- (end) Qualified opinion
+```
 
 </MultipleChoice>
 
@@ -184,6 +256,21 @@ By policy, a manager reviews Bear Co.'s warranty estimate, but the sales manager
 
 A deficiency exists when the design or operation of a control does not allow management or employees, in the normal course of their work, to prevent, or detect and correct, misstatements on a timely basis. A deficiency in design exists when a needed control is missing or would not work even if operated as designed. Bear's reconciliation is one: comparing the subledger with a report drawn from it cannot reveal a difference from the general ledger. A deficiency in operation exists when a well-designed control does not operate as designed or is performed by someone without the authority or competence to do it. Bear's review policy is sound, but the sales manager lacks the competence to carry it out. Whether either deficiency is a significant deficiency or a material weakness depends on how likely a resulting misstatement is and how large it could be.
 
+```drawing
+id: FIG-AUD-01373
+# A good rule done badly, and a bad rule done well
+text: A table. The control as planned, Warranty review: Sound; Receivables reconciliation: Compares a report with itself. How it was done, Warranty review: By someone without the knowledge; Receivables reconciliation: As required. Deficiency in, Warranty review: Operation; Receivables reconciliation: Design.
+table | Warranty review | Receivables reconciliation
+- The control as planned | Sound | __=yellow Compares a report with itself__
+- How it was done | __=yellow By someone without the knowledge__ | As required
+- (total) Deficiency in | Operation | Design
+[phone]
+table | Warranty review | Reconciliation
+- As planned | Sound | Compares a report with itself
+- As done | Without the knowledge | As required
+- (total) Deficiency in | Operation | Design
+```
+
 </MultipleChoice>
 
 ## Evaluating Severity {/* #evaluating-severity */}
@@ -204,6 +291,20 @@ Materiality for the audit of Polar Inc., a nonissuer, is \$350,000. The auditor'
   > A compensating review that would catch an unauthorized purchase makes a material misstatement unlikely. The missed approvals are a deficiency, and at most a significant deficiency.
 
 Certain findings are indicators of a material weakness: fraud of any size by senior management, a restatement of previously issued statements to correct a material misstatement, a material misstatement found by the auditor that the entity's controls would not have caught, and ineffective oversight of financial reporting by those charged with governance. The CFO's fraud is only \$15,000, far below the \$350,000 materiality, but this indicator does not depend on size: fraud by senior management calls into question the integrity of the people at the top of the control system. The clerk's theft was not committed by senior management, the \$90,000 misstatement is not material, and the missed approvals are covered by a compensating review.
+
+```drawing
+id: FIG-AUD-01374
+# The smallest amount is the most serious finding
+text: Bars to compare. Materiality: $350,000. Misstatement that the auditor found: $90,000 (not material). Theft by a warehouse clerk: $40,000 (caught by Polar's controls). Fraud by the chief financial officer: $15,000 (an indicator at any size).
+stack max=350000 Materiality
+- gray 350000 $350,000
+stack max=350000 Misstatement that the auditor found
+- gray 90000 $90,000 ;; Not material
+stack max=350000 Theft by a warehouse clerk
+- gray 40000 $40,000 ;; Caught by Polar's controls
+stack max=350000 Fraud by the chief financial officer
+- green 15000 $15,000 ;; __An indicator at any size__
+```
 
 </MultipleChoice>
 
@@ -246,5 +347,18 @@ In its integrated audit of Polar Inc., an issuer, for the year ended December 31
   > The report on internal control describes material weaknesses, which lead to an adverse opinion. Significant deficiencies and lesser deficiencies are communicated in writing outside the report.
 
 Under PCAOB standards, the auditor communicates significant deficiencies and material weaknesses in writing to management and the audit committee before the auditor's report is issued. In an integrated audit, it also communicates to management, in writing, all other deficiencies it identified, and tells the audit committee that it has done so. Polar's significant deficiency therefore goes in writing to both management and the audit committee, and the six lesser deficiencies go in writing to management, with the audit committee told that the communication was made. A nonissuer's auditor has more latitude: under AU-C 265, other deficiencies that merit management's attention may be communicated to management orally or in writing.
+
+```drawing
+id: FIG-AUD-01375
+# Who gets what in writing
+text: A table. The significant deficiency, Management: In writing; Audit committee: In writing. The other six, Management: In writing; Audit committee: Told that it was done.
+table | Management | Audit committee
+- The significant deficiency | In writing | In writing
+- The other six | In writing | __Told that it was done__
+[phone]
+table | Management | Committee
+- Significant deficiency | In writing | In writing
+- The other six | In writing | Told that it was done
+```
 
 </MultipleChoice>

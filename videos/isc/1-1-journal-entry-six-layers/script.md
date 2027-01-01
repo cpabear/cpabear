@@ -3,7 +3,6 @@ number: 1.1
 title: One journal entry, // six layers of technology
 subtitle: Who can change the number, and which log would notice
 bear: books
-question: MCQ-ISC-00006
 ---
 
 ## The entry that changed over the weekend (hook)
@@ -144,31 +143,6 @@ image cloud-shared-layers 1:1 w=360
 ```
 
 So when a question gives you a list of technology, put each thing on its layer first. [r1] The numbers are data. [r2] If people open it to do their jobs, it's an application. [r3] If it works for the applications, it's middleware, and the database management system is the one to remember. [r4] If it runs one computer, it's the operating system. [r5] And below that, it's the machine, and whatever splits it into many.
-
-## One from the book (question)
-
-Here's one from the chapter. It's about Panda Industries, and it names five different pieces of its accounting system. Before you look at the choices, put each piece on its layer. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Five pieces, and two are in the middle
-[left 48]
-table tight Panda's piece | <Layer
-- @p1 Accounting application | <Application
-- @p2 Journal entries | <Data
-- @p3 Linux | <Operating system
-- @p4 Database management system | <Middleware
-- @p5 Integration software | <Middleware
-[right]
-answers
-- @ok The database management system and the integration software
-- @x1 The Linux operating system and the database management system ;; Linux is below
-- @x2 The accounting application and the integration software ;; People use the application
-- @x3 The stored journal entries and the database management system ;; Entries are data
-```
-
-Let's put them on their layers. [p1] People use the accounting application, so that one's an application. [p2] The journal entries are data. [p3] Linux is an operating system. [p4] That leaves the database management system, [p5] and the software that carries invoices from purchasing to accounting. [ok] Those two work for the applications, so they're the middleware. [x1] Every other choice has one of them, and one thing that isn't. Linux is the layer below. [x2] The accounting application is the layer above. [x3] And the journal entries are what the database holds. They aren't the software that holds them.
 
 ## Where to go next (outro)
 

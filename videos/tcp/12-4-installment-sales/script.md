@@ -184,31 +184,6 @@ image marked-return 1:1 w=380
 
 So here's how to do any of these. [r1] Take out the recapture first, because it doesn't wait. [r2] Find the contract price. That's the price, less any mortgage that the buyer takes over, but only up to the basis. [r3] Divide what's left of the gain by that, [r4] and multiply each payment by the percentage. And if the mortgage is more than the basis, the extra is a payment in the first year.
 
-## One from the book (question)
-
-Here's one from the chapter. Avery sells some equipment, and the buyer pays in four equal parts. You're looking for the gain in the first year. Do the recapture before you do anything else. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Recapture first, then 10% of the payment
-[left 56]
-table Avery's equipment | Amount
-- @a Gain: $200,000 - $80,000 | $120,000
-- @b Recapture, all in 2027 | (100,000)
-- (total) @c Left to spread | $20,000
-- @d 10% of the $50,000 payment | $5,000
-text @e $100,000 + $5,000 = **$105,000**
-[right]
-answers
-- @ok $105,000
-- @x1 $30,000 ;; Spreads the recapture, too
-- @x2 $100,000 ;; Leaves out the payment
-- @x3 $120,000 ;; Taxes all of it now
-```
-
-[a] The gain is $120,000. [b] Avery took $100,000 of depreciation, so the first $100,000 of gain is recapture, and all of it goes in 2027. [c] That leaves $20,000 to spread. Divide it by the $200,000 price, and you get 10%. [d] So the first payment, $50,000, brings in $5,000 more. [e] Add them up, [ok] and it's $105,000. [x1] If you got $30,000, you put the whole gain on the installment method, and recapture can't wait. [x2] $100,000 stops at the recapture, and forgets that there was a payment. [x3] And $120,000 taxes everything in the first year. That's only right if Avery elects out.
-
 ## Where to go next (outro)
 
 [links] So when a buyer pays over time, ask what can't wait. [next] In the next video, we'll buy stock in a small company, and tell its story twice. In one, it fails, and in the other, it takes off.

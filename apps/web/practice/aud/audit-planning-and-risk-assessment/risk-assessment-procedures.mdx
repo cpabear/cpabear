@@ -27,6 +27,18 @@ In planning the audit of Grizzly Inc., a nonissuer, the auditor compares Grizzly
 
 Risk assessment procedures include analytical procedures, usually on high-level data, to spot unusual amounts and relationships. A gross margin that jumps from 31% to 39% while the industry holds at about 30%, and inventory that grows 35% on 4% more sales, are unexpected relationships. One possible cause is costs left in inventory that belong in cost of sales, which would overstate both inventory and gross profit. The results tell the auditor where to look: it identifies a risk of material misstatement in inventory and cost of sales and designs further audit procedures to respond. They do not, on their own, provide sufficient appropriate evidence, and they are not precise enough to measure a misstatement. The unchanged headcount does not bear on the conclusion.
 
+```drawing
+id: FIG-AUD-01181
+# Grizzly's margin jumps while its industry stands still
+text: Columns. Year 1: 30% (Industry), 31% (Grizzly). Year 2: 30% (Industry), 39% (Grizzly). Gross margin. Inventory grew 35% on 4% more sales.
+columns h=340
+- (legend) gray Industry
+- (legend) green Grizzly
+- Year 1 | 30% | 31%
+- Year 2 | 30% | 39%
+small Gross margin. Inventory grew 35% on 4% more sales.
+```
+
 </MultipleChoice>
 
 ## The Engagement Team Discussion {/* #the-engagement-team-discussion */}
@@ -68,6 +80,16 @@ The planned substantive procedures for the existence of Polar Inc.'s receivables
   > Audit risk equals inherent risk times control risk times detection risk, so control risk can be as high as 6% ÷ (60% × 20%) = 6% ÷ 12% = 50%.
 
 Audit risk equals the risk of material misstatement times detection risk, and the risk of material misstatement equals inherent risk times control risk. Solving for control risk gives 6% ÷ (60% × 20%) = 6% ÷ 12% = 50%. Put another way, a detection risk of 20% allows a risk of material misstatement of up to 6% ÷ 20% = 30%, and with inherent risk at 60%, control risk can be up to 30% ÷ 60% = 50%. If the auditor assessed control risk above 50%, the acceptable detection risk would fall below 20%, and the planned procedures would need to become more persuasive.
+
+```drawing
+id: FIG-AUD-01182
+# Audit risk reaches its 6% limit at a control risk of 50%
+text: A line chart of audit risk against control risk, with inherent risk at 60% and detection risk at 20%. Audit risk rises from 0% to 12% as control risk goes from 0% to 100%. It crosses the 6% limit where control risk is 50%.
+chart h=420 x=0..100 y=0..12:3 xt="0 0%, 25 25%, 50 50%, 75 75%, 100 100%"
+- line gray 0,0 100,12 ;; Audit risk, %
+- hline dark 6 ;; Limit
+- dot green 50,6 at=52,3 ;; Control risk of 50%
+```
 
 </MultipleChoice>
 
@@ -132,6 +154,20 @@ The auditor of Bear Co., a nonissuer, learns that Bear has breached a loan coven
 
 Financial statement level risks are pervasive: going concern problems and pressure on management to show results could affect many assertions at once. They call for overall responses that change how the whole audit is conducted, such as emphasizing professional skepticism, assigning more experienced staff, increasing supervision, and building unpredictability into the procedures. Testing sales cutoff and testing purchase controls are further audit procedures aimed at specific assertions. The auditor may still perform them in response to assertion-level risks, but they are not overall responses.
 
+```drawing
+id: FIG-AUD-01183
+# An overall response changes the whole audit
+text: For the whole audit: More experienced staff; More supervision; Tests that come as a surprise. For one assertion: Sales cutoff tests; Tests of purchase controls.
+buckets
+- For the whole audit
+  - __More experienced staff__
+  - __More supervision__
+  - Tests that come as a surprise
+- For one assertion
+  - Sales cutoff tests
+  - Tests of purchase controls
+```
+
 </MultipleChoice>
 
 ## When the Risks Raise Doubts About Auditability {/* #when-the-risks-raise-doubts-about-auditability */}
@@ -153,6 +189,15 @@ For most of Year 2, no one at Grizzly Inc., a nonissuer, recorded transactions o
 
 A few financial statement level risks call the whole audit into question. Concerns about the condition and reliability of the entity's records may lead the auditor to conclude that sufficient appropriate audit evidence is unlikely to be available to support an unmodified opinion. More testing does not help, because any evidence would come from the same missing or unreliable records. The auditor looks to AU-C 705: an inability to obtain sufficient appropriate evidence leads to a qualified opinion when the possible effects are material but not pervasive, and to a disclaimer of opinion when they could be both material and pervasive, as here, where nearly every account is affected. Where withdrawal is possible, the auditor may instead withdraw from the engagement. An adverse opinion is for statements found to be materially and pervasively misstated, not for a lack of evidence.
 
+```drawing
+id: FIG-AUD-01184
+# No evidence is not the same as wrong statements
+text: A table. Material, not pervasive, No evidence: Qualified; Misstated: Qualified. Material and pervasive, No evidence: Disclaimer; Misstated: Adverse.
+table Effect on the statements | No evidence | Misstated
+- Material, not pervasive | Qualified | Qualified
+- Material and pervasive | __Disclaimer__ | Adverse
+```
+
 </MultipleChoice>
 
 ## Significant Risks {/* #significant-risks */}
@@ -173,6 +218,18 @@ The auditor of Kodiak Corp., a nonissuer, plans to rely on controls over the val
   > The auditor may rely on controls over a significant risk, provided it tests them in the current period. Substantive procedures that respond specifically to the risk are required either way.
 
 A significant risk carries extra requirements. The auditor evaluates the design and implementation of the controls that address it, performs substantive procedures that respond specifically to it (including tests of details if the response is substantive procedures only), and, if it relies on controls over the risk, tests those controls in the current period. Last year's tests show how the controls operated last year, and this year's walkthrough confirms their design and implementation; neither shows that they operated effectively this year. So before relying on them, the auditor tests their operating effectiveness now.
+
+```drawing
+id: FIG-AUD-01185
+# Neither check says that the controls worked this year
+text: A timeline. Controls tested: They worked then. Walkthrough: They are still in place. Tests needed now: Do they still work?
+timeline 0..2 pad=0
+- year gray 0..1 Last year
+- year gray 1..2 This year
+- 0.5 w=340 Controls tested ;; They worked then
+- 1.3 w=340 Walkthrough ;; They are still in place
+- 1.8 w=340 __Tests needed now__ ;; Do they still work?
+```
 
 </MultipleChoice>
 
@@ -215,5 +272,16 @@ Last year, with a high assessed risk for the existence of receivables, Panda Ind
   > Detection risk moves opposite to the risk of material misstatement. A lower assessed risk allows a higher acceptable detection risk, not a lower one.
 
 Detection risk moves opposite to the assessed risk of material misstatement. With inherent risk and control risk both low, the auditor can accept a higher detection risk, so less persuasive substantive work may be enough: interim testing may be acceptable (timing), smaller samples may do (extent), and analytical procedures or less rigorous tests may suffice for part of the work (nature). Confirming at an interim date, with procedures covering the period from that date to year-end, is such a change. A significant account still needs substantive procedures, and the lower risk gives no reason to enlarge the sample or lower detection risk.
+
+```drawing
+id: FIG-AUD-01186
+# A low risk lets the work move off year-end
+text: A timeline. Interim date: Confirm this year. December 31: Confirmed last year. A period: Covered by the confirmations. A period: Other procedures.
+timeline 0..12 pad=40
+- 9 w=300 __Interim date__ ;; Confirm this year
+- 12 w=300 December 31 ;; Confirmed last year
+- span green 0..9 Covered by the confirmations
+- span gray 9..12 Other procedures
+```
 
 </MultipleChoice>

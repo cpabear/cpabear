@@ -34,7 +34,7 @@ Here are Panda Industries' average current balances for 2026. All of its sales a
 | Short-term bank borrowing | \$2,000,000 |
 | **Current liabilities** | **\$6,000,000** |
 
-<Picture name="calculator-tape" />
+<Picture name="daily-sales-till" />
 
 Panda's sales are \$36,500,000 and its cost of goods sold (COGS) is \$25,550,000, or 70% of sales. Commissions and freight add variable costs of 10% of sales, so its contribution margin is 20% of sales and its variable cost ratio is 80%. It also has \$10,000,000 of fixed assets, \$6,000,000 of long-term debt at 8%, and \$10,000,000 of equity. Operating income (EBIT) is \$3,000,000, and the tax rate is 25%.
 
@@ -106,7 +106,7 @@ The quick ratio is (cash + short-term investments + receivables) ÷ current liab
 
 ### Two Decisions: How Much to Hold and How to Finance It {/* #two-decisions-how-much-to-hold-and-how-to-finance-it */}
 
-<Picture name="signpost" />
+<Picture name="bare-or-full-pantry" />
 
 Every working capital strategy answers two questions. The first is about **investment**: how much to hold in current assets for a given level of sales. A relaxed policy carries extra cash, generous safety stock, and liberal credit terms. A restricted policy runs lean. The second is about **financing**: how to pay for those assets, and in particular how much short-term debt to use.
 
@@ -257,7 +257,7 @@ Current liabilities are \$2,500,000 of payables and accruals plus \$3,500,000 of
 
 ### Reading the Trade-Off {/* #reading-the-trade-off */}
 
-<Picture name="seesaw" />
+<Picture name="thin-ice-skater" />
 
 Moving from conservative to aggressive raises return on equity by about 2.6 percentage points and cuts the current ratio from 3.50 to 1.11. It helps to see where the extra return comes from. Against matching, the aggressive plan saves \$220,000 of interest: \$160,000 because it holds \$2,000,000 less in current assets and so needs \$2,000,000 less long-term debt at 8%, and \$60,000 because it pays 6% rather than 8% on the \$3,000,000 of permanent assets it finances short term. The conservative plan costs \$120,000 more than matching: \$80,000 from borrowing at 8% to hold Treasury bills that earn 4%, and \$40,000 from paying long-term rates on the seasonal need.
 
@@ -375,6 +375,18 @@ Kodiak Partners reports annual sales of \$29,200,000, all on credit, and cost of
 
 Sales per day are \$29,200,000 ÷ 365 = \$80,000, and cost of goods sold per day is \$21,900,000 ÷ 365 = \$60,000. The cash conversion cycle is DIO + DSO - DPO = 80 + 40 - 35 = 85 days. Kodiak's own money is tied up from day 35, when it pays suppliers, to day 120, when its customers pay.
 
+```drawing
+id: FIG-BAR-00896
+# Kodiak's own money is tied up from day 35 to day 120
+text: A timeline. Day 0: Goods arrive. Day 35: Pays suppliers. Day 80: Goods are sold. Day 120: Customers pay. A period: The cash conversion cycle: 85 days.
+timeline 0..120
+- 0 w=320 Day 0 ;; Goods arrive
+- 35 w=360 Day 35 ;; Pays suppliers
+- 80 w=320 Day 80 ;; Goods are sold
+- 120 w=320 Day 120 ;; Customers pay
+- span green 35..120 The cash conversion cycle: 85 days
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00365">
@@ -477,7 +489,7 @@ At 8%, the \$640,000 of cash freed cuts interest by \$51,200 a year. Convert eac
 
 ### Sales Growth and the Cash Conversion Cycle {/* #sales-growth-and-the-cash-conversion-cycle */}
 
-<Picture name="warehouse" />
+<Picture name="growing-pains-stock" />
 
 The cash conversion cycle also shows why a growing company can run short of cash while every sale is profitable. If the days figures stay the same as sales grow, receivables, inventory, and payables all grow in proportion to sales, and so does the net investment the company must finance. The added investment is each days figure times the increase in its daily amount: DSO times the increase in sales per day, plus DIO less DPO times the increase in COGS per day.
 
@@ -520,6 +532,23 @@ Sun Bear Sporting has annual credit sales of \$18,250,000 and cost of goods sold
 
 Sales per day rise from \$50,000 to \$60,000, and cost of goods sold per day from \$30,000 to \$36,000. With the days figures unchanged, the net investment rises from \$2,900,000 (\$2,000,000 of receivables plus \$1,800,000 of inventory less \$900,000 of payables) to \$3,480,000, an increase of \$580,000, the same 20% as sales. Financing it on the bank line would cost about \$40,600 a year, but because the need lasts as long as the higher sales do, the matching principle points to long-term money instead.
 
+```drawing
+id: FIG-BAR-00897
+# Suppliers pay for only part of the growth
+text: A running total: More receivables, $400,000; more inventory, plus $360,000; more payables, minus $180,000; more money tied up, $580,000.
+bridge h=360 $
+- (start) More // receivables | 400000
+- More // inventory | +360000
+- More // payables | -180000
+- (total) More money // tied up | 580000
+[phone]
+table | Amount
+- More receivables | $400,000
+- More inventory | 360,000
+- More payables | (180,000)
+- (total) More money tied up | $580,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00369">
@@ -536,6 +565,18 @@ Kodiak Partners collects cash 2 days after each sale, holds 25 days of inventory
   > This converts the cycle of -33 days at the increase in sales per day (\$10,000). Days of inventory and payables are worth the increase in cost of goods sold per day, \$6,000.
 
 Sales per day rise by \$10,000, to \$110,000, and cost of goods sold per day by \$6,000, to \$66,000. Kodiak's cash conversion cycle is 25 + 2 - 60 = -33 days: its receivables (\$200,000) and inventory (\$1,500,000) are smaller than its payables (\$3,600,000), so its suppliers fund all of its investment and \$1,900,000 more. With 10% growth, that surplus rises to \$2,090,000, so growth releases \$190,000 of cash instead of using it.
+
+```drawing
+id: FIG-BAR-00898
+# Here growth brings in more cash than it uses
+text: Bars to compare. Now, suppliers' credit is $3,600,000: $1,700,000 (receivables, inventory) and $1,900,000 (extra cash). After 10% growth, it is $3,960,000: $1,870,000 (receivables, inventory) and $2,090,000 ($190,000 more).
+stack max=3960000 Now, suppliers' credit is $3,600,000
+- gray 1700000 $1,700,000 ;; Receivables, inventory
+- green 1900000 $1,900,000 ;; Extra cash
+stack max=3960000 After 10% growth, it is $3,960,000
+- gray 1870000 $1,870,000 ;; Receivables, inventory
+- green 2090000 $2,090,000 ;; __$190,000__ more
+```
 
 </MultipleChoice>
 
@@ -609,6 +650,20 @@ Sun Bear Sporting receives \$60,000 a day in customer checks. Each check spends 
 
 Collection float is made up of mail time, processing time at the company, and bank clearing time. Today the float is 4 + 1 + 1.5 = 6.5 days, or \$390,000 in transit. With the lockbox it is 1.5 + 0 + 1.5 = 3 days, or \$180,000. The 3.5 days saved free \$210,000. Whether the lockbox pays depends on what that cash earns, or saves in interest, compared with the bank's fees.
 
+```drawing
+id: FIG-BAR-00899
+# A check spends 3.5 fewer days on the way
+text: Bars to compare. Today: 6.5 days: 4 days (in the mail), 1 day (office) and 1.5 days (clearing). With the lockbox: 3 days: 1.5 days (in the mail), 1.5 days (clearing) and 3.5 days at $60,000 ($210,000 freed).
+stack max=6.5 Today: 6.5 days
+- gray 4 4 days ;; In the mail
+- dark 1 1 day ;; Office
+- gray 1.5 1.5 days ;; Clearing
+stack max=6.5 With the lockbox: 3 days
+- gray 1.5 1.5 days ;; In the mail
+- gray 1.5 1.5 days ;; Clearing
+- (hatch) 3.5 3.5 days at $60,000 ;; $210,000 freed
+```
+
 </MultipleChoice>
 
 #### Disbursement Float and Net Float {/* #disbursement-float-and-net-float */}
@@ -639,6 +694,23 @@ Grizzly Inc. writes checks averaging \$150,000 a day, which take 5 days to clear
   > This adds the collection float instead of subtracting it. Deposits recorded in the books but not yet available reduce the bank's available balance below the books.
 
 Net float is disbursement float minus collection float, and it equals the available bank balance minus the book balance. Grizzly's outstanding checks add \$750,000 to the bank balance, and its deposits not yet available subtract \$540,000, so the bank shows \$400,000 + \$210,000 = \$610,000. The 4 days of mail time come before Grizzly records the checks, so they are in neither balance. They matter for a lockbox decision, not for net float.
+
+```drawing
+id: FIG-BAR-00900
+# What the bank has not seen yet, both ways
+text: A running total: Book balance, $400,000; 5 days of checks not cleared, plus $750,000; 3 days of deposits not available, minus $540,000; bank balance, $610,000.
+bridge h=380 $
+- (start) Book // balance | 400000
+- 5 days of checks // not cleared | +750000
+- 3 days of deposits // not available | -540000
+- (total) Bank // balance | 610000
+[phone]
+table | Amount
+- Book balance | $400,000
+- 5 days of checks not cleared | 750,000
+- 3 days of deposits not available | (540,000)
+- (total) Bank balance | $610,000
+```
 
 </MultipleChoice>
 
@@ -821,6 +893,18 @@ Kodiak Partners has cash of \$500,000, accounts receivable of \$1,000,000, inven
   > This leaves out the account payable on both measures. Buying on credit adds a current liability equal to the inventory.
 
 Before the purchase, working capital is \$4,000,000 - \$2,000,000 = \$2,000,000, and the quick ratio is (\$500,000 + \$1,000,000) ÷ \$2,000,000 = 0.75. The purchase adds \$400,000 of inventory and \$400,000 of accounts payable, so working capital stays at \$2,000,000 (\$4,400,000 - \$2,400,000). Quick assets stay at \$1,500,000 while current liabilities rise to \$2,400,000, so the quick ratio falls to 0.625. The current ratio falls too, from 2.00 to 1.83. The long-term debt enters none of these measures.
+
+```drawing
+id: FIG-BAR-00901
+# Both sides grow, but quick assets do not
+text: A table. Current assets, Before: $4,000,000; After: $4,400,000. Current liabilities, Before: 2,000,000; After: 2,400,000. Working capital, Before: $2,000,000; After: $2,000,000. Quick assets, Before: 1,500,000; After: 1,500,000. Quick ratio, Before: 0.75; After: 0.625.
+table | Before | After
+- Current assets | $4,000,000 | $4,400,000
+- Current liabilities | 2,000,000 | 2,400,000
+- (total) Working capital | $2,000,000 | __$2,000,000__
+- Quick assets | 1,500,000 | 1,500,000
+- (total) Quick ratio | 0.75 | __0.625__
+```
 
 </MultipleChoice>
 

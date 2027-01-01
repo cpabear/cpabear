@@ -3,7 +3,6 @@ number: 9.4
 title: After the closing: earn-outs // and the measurement period
 subtitle: Was it already true on the day of the deal?
 bear: hourglass
-question: MCQ-BAR-00629
 ---
 
 ## Goodwill that moved (hook)
@@ -156,30 +155,6 @@ recap
 ```
 
 So let's put it together. [r1] An earn-out is in the price [r1b] from the first day, at fair value. [r2] If you may get money back, [r2b] that comes out of the price. [r3] When the earn-out changes later, [r3b] it's income. [r4] If you learn something new about the first day, [r4b] it's goodwill, for up to a year. [r5] And if something new happens, [r5b] it's income, even if it's the very next day.
-
-## One from the book (question)
-
-Here's one from the book. Polar pays cash, but this time the sellers may have to give some of it back. There are also some legal fees. The question is about the first day, and what the price really was. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The price, less what may come back
-[left 54]
-table Polar buys Kodiak | Amount
-- @w1 Cash paid | $1,200,000
-- @w2 Right to a refund | (30,000)
-- (total) @w3 Consideration | $1,170,000
-- @w4 Legal fees | Expense
-[right]
-answers
-- @x1 $1,100,000 ;; Takes off all $100,000
-- @ok $1,170,000
-- @x2 $1,200,000 ;; Leaves out the right
-- @x3 $1,230,000 ;; Adds it, like an earn-out
-```
-
-[w1] Polar paid $1,200,000. [w2] But it got something for that, on top of the company. It got the right to a refund, and that's worth $30,000 on the first day. [w3] So the price for the company is $1,170,000, [ok] and that's the answer. [w4] The legal fees are an expense, so they stay out. [x1] If you took off the whole $100,000, you acted as if the refund was certain. [x2] If you stopped at $1,200,000, you waited to see what happens. You don't get to wait. [x3] And if you added the $30,000, you treated it like an earn-out that Polar owes. This one is coming back to Polar, if it comes at all.
 
 ## Where to go next (outro)
 

@@ -111,6 +111,16 @@ A tax partner who never worked on the audit of Polar Inc., an issuer, retires wi
 
 Two conditions apply when someone leaves the firm for an issuer audit client. The one-year cooling-off period covers former members of the audit engagement team who take a financial reporting oversight role. A second condition covers anyone who leaves for an accounting role or a financial reporting oversight role, whether or not he or she worked on the audit: the firm is not independent unless the former partner has no influence over the firm's operations or financial policies, no capital balance in the firm, and no financial arrangement with it other than regular payments of a fixed dollar amount, not dependent on the firm's revenues or profits, from a fully funded retirement plan or a rabbi trust. The assistant controller holds an accounting role, and a payment equal to 1% of the firm's net profits fails the fixed-amount test, so the firm is not independent.
 
+```drawing
+id: FIG-AUD-00580
+# One tie to the firm is left
+text: A table. Influence, Allowed: None; Tax partner: None. Capital balance, Allowed: None; Tax partner: None. Payments, Allowed: Fixed amounts; Tax partner: 1% of profits.
+table Tie to the firm | Allowed | Tax partner
+- Influence | None | None
+- Capital balance | None | None
+- Payments | Fixed amounts | __=yellow 1% of profits__
+```
+
 </MultipleChoice>
 
 ## PCAOB Rules on Tax Services {/* #pcaob-rules-on-tax-services */}
@@ -153,6 +163,17 @@ Cub Co., a material subsidiary of Kodiak Partners, an issuer, is audited by anot
 
 Rule 3523 bars tax services to people in financial reporting oversight roles at an issuer audit client, with three exceptions: people in such a role only because they sit on the board of directors; people hired or promoted into the role, for an engagement in process before the change and completed within 180 days after it; and a person whose oversight role comes only from a relationship with an affiliate of the audit client, if the affiliate's financial statements are not material to the consolidated financial statements or are audited by another firm. Cub's statements are material, but another firm audits them, so the affiliate exception applies and the firm may prepare the return.
 
+```drawing
+id: FIG-AUD-00582
+# Either of two facts about Cub is enough
+text: Questions in order. Is her role only through an affiliate? If no: No tax services. Are Cub's statements material? If no: The firm may prepare it. Does another firm audit Cub? If no: No tax services. At the end: The firm may prepare it.
+fork
+- Is her role only through an affiliate? | No > No tax services
+- Are Cub's statements material? | No > The firm may prepare it
+- Does another firm audit Cub? | No > No tax services
+- (end) The firm may prepare it
+```
+
 </MultipleChoice>
 
 ## PCAOB Ethics: EI 1000 {/* #pcaob-ethics-ei-1000 */}
@@ -161,18 +182,18 @@ These questions test [PCAOB Ethics: EI 1000](/textbook/aud/ethics-professional-r
 
 <MultipleChoice id="MCQ-AUD-01287">
 
-In the audit of Polar Inc., an issuer, the engagement partner tells a senior to accept a reserve that the senior has concluded needs more support, and the senior signs off without raising the matter further. Under PCAOB EI 1000, *Integrity and Objectivity*, which of the following is accurate about the senior's conduct?
+In the audit of Polar Inc., an issuer, the engagement partner tells a senior to accept a reserve that the senior has concluded needs more support, and the senior signs off without raising the matter further. Under the PCAOB's ethics standard, *Integrity and Objectivity*, which of the following is accurate about the senior's conduct?
 
 - Acceptable, because the engagement partner is responsible for the audit
-  > EI 1000 applies to all firm personnel, not only the engagement partner. Setting aside her own conclusion because a supervisor said so is what the standard forbids.
-- Acceptable, because EI 1000 addresses only conflicts of interest
-  > Avoiding conflicts of interest is one part of EI 1000. The standard also requires personnel to act with integrity and objectivity and to neither misrepresent facts, knowingly or recklessly, nor subordinate their judgment to others.
-- [o] Contrary to EI 1000, because she subordinated her judgment
-  > EI 1000 requires firm personnel to act with integrity and objectivity and not to subordinate their judgment to others. Signing off against her own conclusion at the partner's direction does that.
-- Contrary to EI 1000 only if management misstated the reserve on purpose
-  > Whether management intended a misstatement does not decide the senior's conduct. Her breach is subordinating her own judgment, whatever the reserve turns out to be.
+  > The standard applies to all firm personnel, not only the engagement partner. Setting aside one's own conclusion because a supervisor said so is what it forbids.
+- Acceptable, because the standard addresses only conflicts of interest
+  > Avoiding conflicts of interest is one part of the standard. It also requires personnel to act with integrity and objectivity and to neither misrepresent facts, knowingly or recklessly, nor subordinate their judgment to others.
+- [o] Contrary to the standard, because the senior subordinated judgment
+  > The standard requires firm personnel to act with integrity and objectivity and not to subordinate their judgment to others. Signing off against one's own conclusion at the partner's direction does that.
+- Contrary to the standard only if management misstated the reserve on purpose
+  > Whether management intended a misstatement does not decide the senior's conduct. The breach is subordinating judgment to the partner, whatever the reserve turns out to be.
 
-EI 1000, *Integrity and Objectivity*, replaces the PCAOB's interim ethics standard (ET 102) and takes effect the same day as QC 1000. It requires firm personnel to act with integrity and objectivity, avoid conflicts of interest, and neither misrepresent facts, knowingly or recklessly, nor subordinate their judgment to others. The senior concluded that the reserve needed more support, then signed off on it because the engagement partner told her to, without raising the matter further. That is subordinating her judgment to another, whatever her rank and whatever management intended.
+*Integrity and Objectivity* (EI 1000) replaces the PCAOB's interim ethics standard and takes effect the same day as its new quality control standard. It requires firm personnel to act with integrity and objectivity, avoid conflicts of interest, and neither misrepresent facts, knowingly or recklessly, nor subordinate their judgment to others. The senior concluded that the reserve needed more support, then signed off on it because the engagement partner said to, without raising the matter further. That is subordinating judgment to another, whatever the senior's rank and whatever management intended.
 
 </MultipleChoice>
 
@@ -195,6 +216,19 @@ In February, Year 3, a CPA firm is engaged for its first audit of Bear City unde
 
 Auditors who perform audits or attestation engagements under Government Auditing Standards must be independent in mind and in appearance, both during the period covered by the subject matter and during the engagement. For Bear City's Year 2 financial statements, that means throughout Year 2 and from the engagement's start in February, Year 3, through the report in June. That the firm has not audited the city before does not shorten either period.
 
+```drawing
+id: FIG-AUD-00583
+# Independence starts long before the engagement
+text: A timeline. The firm must be independent for all of Year 2, the period the statements cover, and during the engagement, from February to June, Year 3.
+timeline 2..3.6 pad=0
+- year gray 2..3 Year 2
+- year gray 3..3.6 Year 3
+- 3.12 w=300 February ;; Engaged
+- 3.45 w=260 June ;; Report
+- span green 2..3 Period the statements cover
+- span green 3.12..3.47 Engagement
+```
+
 </MultipleChoice>
 
 ## Threats Under GAGAS {/* #threats-under-gagas */}
@@ -216,6 +250,17 @@ The audit office of a state government audits the state's Department of Transpor
 
 A structural threat is the threat that an audit organization's placement within a government entity, together with the structure of the entity being audited, will affect its ability to perform work and report results objectively. Structural threats are usually addressed by how the government is organized rather than by the auditor's own procedures. For an external government audit organization, GAGAS recognizes safeguards such as being at a different level of government, being in a different branch, or having a head who is elected by the voters or appointed by, accountable to, and removable by the legislature. An elected state auditor does not answer to the governor whose agencies the office audits.
 
+```drawing
+id: FIG-AUD-00584
+# An elected auditor does not answer to the governor
+text: The state's voters: Governor; Transportation: The agency audited; State auditor: Elected, so separate.
+tree
+- The state's voters
+  - Governor
+    - Transportation ;; The agency audited
+  - __State auditor__ ;; Elected, so separate
+```
+
 </MultipleChoice>
 
 ## Department of Labor (ERISA Plan Audits) {/* #department-of-labor-erisa-plan-audits */}
@@ -236,6 +281,20 @@ In February, Year 3, a CPA firm signs its first engagement letter to audit Bear 
   > The DOL's rules expressly allow the firm to be engaged by the plan sponsor for other professional services, such as an audit of the sponsor.
 
 The DOL's independence rules for ERISA plan audits apply during the engagement, at the date of the opinion, and during the period covered by the financial statements, and they reach the plan sponsor as well as the plan. A member of the firm may not have a direct financial interest or a material indirect financial interest in the plan or sponsor, or be connected with either as a promoter, underwriter, investment adviser, voting trustee, director, officer, or employee, during any of those periods. The partner who sat on Bear Co.'s board until April, Year 2, was a director of the sponsor during the period covered. Board service that ended in Year 1, an immaterial indirect interest, and other professional services for the sponsor do not impair independence.
+
+```drawing
+id: FIG-AUD-00585
+# Part of the board service falls in the year audited
+text: A timeline from Year 1 to Year 3. The firm must be independent for all of Year 2, the year audited, and during the engagement, which starts in February, Year 3. Service on Bear's board until October, Year 1, ended before that. Service until April, Year 2, did not.
+timeline 1..3.6 pad=0
+- year gray 1..2 Year 1
+- year gray 2..3 Year 2
+- year gray 3..3.6 Year 3: engaged
+- 1.8 w=300 October ;; One partner leaves
+- 2.3 w=300 April ;; Another leaves
+- span green 2..3.6 Must be independent
+- span gray row=2 1..2.3 __=yellow On the board until April__
+```
 
 </MultipleChoice>
 
@@ -278,5 +337,21 @@ A CPA firm audited the Polar Inc. 401(k) plan for Year 1 but not Year 2. A partn
   > The deadline for the sale is the earlier of signing the initial engagement letter and beginning any audit, review, or attest procedures, not the end of the period the statements cover.
 
 Because the DOL's rules look back over the period covered by the financial statements, a partner's holding of sponsor stock during Year 3 would normally impair independence. The exception for a new auditor applies when the holdings are publicly traded securities of the plan sponsor, the firm did not audit the plan's financial statements for the immediately preceding fiscal year, and the firm, its partners, shareholder employees, and professional employees, and their immediate families disposed of every such holding before the earlier of signing the initial engagement letter and beginning any audit, review, or attest procedures, including planning. Polar's stock is publicly traded, the firm did not audit Year 2, and the partner sold in time. The audit of Year 1 does not matter, because only the immediately preceding year counts.
+
+```drawing
+id: FIG-AUD-00587
+# Only the year just before decides who is new
+text: A timeline. The firm audited Year 1 and not Year 2. A partner held shares throughout Year 3 and sold them before the engagement letter was signed.
+timeline 1..5 pad=0
+- year gray 1..2 Year 1
+- year gray 2..3 Year 2
+- year gray 3..4 Year 3
+- year gray 4..5 Year 4
+- 4.4 w=240 Shares sold
+- 4.8 ^ w=240 Letter signed
+- span gray 1..2 Audited
+- span green 2..3 __Not audited__
+- span gray 3..4.4 Shares held
+```
 
 </MultipleChoice>

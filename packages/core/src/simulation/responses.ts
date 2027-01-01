@@ -14,6 +14,8 @@ import type {
   RichText,
   TbsBlock,
   TbsQuestion,
+  Why,
+  WhyBlock,
 } from "./types";
 
 /** "A" for the first column, "AA" after "Z". */
@@ -184,14 +186,14 @@ export type AnswerSection =
       kind: "cells";
       /** What the first column names: a cell address, or a stretch of text. */
       heading: "Cell" | "Original Text";
-      rows: { label: string; answer: RichText; why: RichText }[];
+      rows: { label: string; answer: RichText; why: Why }[];
     }
   | {
       kind: "journal";
       /** Counted from one, among the task's journal entries. */
       number: number;
       lines: { account: string; debit: string; credit: string }[] | "none";
-      why: RichText[];
+      why: WhyBlock[];
     };
 
 /** Markup characters in plain content would otherwise be read as emphasis. */
@@ -202,7 +204,7 @@ export function answerKey(question: TbsQuestion): AnswerSection[] {
   let journals = 0;
   for (const block of question.body) {
     if (block.kind === "grid") {
-      const rows: { label: string; answer: RichText; why: RichText }[] = [];
+      const rows: { label: string; answer: RichText; why: Why }[] = [];
       block.rows.forEach((cells, row) =>
         cells.forEach((cell, column) => {
           const label = cellAddress(row, column);

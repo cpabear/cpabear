@@ -3,7 +3,6 @@ number: 9.5
 title: Prevent, detect, correct: // one ransomware night
 subtitle: Which control saved Bear Co., and which ones only tried?
 bear: trophy
-question: MCQ-ISC-00486
 links: Security Mitigation: the chapter, its practice questions, and simulations
 ---
 
@@ -154,28 +153,6 @@ image servers 1:1 w=360
 ```
 
 Here's the short version, with something for the auditor in each one. [r1] A preventive control keeps it from happening. [r1b] So look at the settings, and look at every machine, not only one. [r2] A detective control finds out. [r2b] Ask who got the alert, when, and what they did about it. [r3] And a corrective control limits the damage, and repairs it. [r3b] Ask to see the last restore that somebody really tested.
-
-## One from the book (question)
-
-Here's one from the chapter. It's Bear again, on another day, with other computers. It asks for the control, and what kind it is, so watch the moment that the question is asking about. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The files have already been found
-[left 32]
-note @a1 What they want now ;; Stop the files from running and spreading
-note @a2 When that is ;; After the malware got in
-image tracker 1:1 w=260
-[right]
-answers
-- @ok Quarantining the infected files; corrective
-- @x1 Quarantining the infected files; detective ;; Finding them was the detective part
-- @x2 Hardening the workstations; preventive ;; It is too late for that
-- @x3 Analyzing the workstations' logs in the SIEM; detective ;; It explains the attack, and stops nothing
-```
-
-[a1] They want to keep the files from running and spreading, [a2] and the files are already there. [ok] So you quarantine them. That means they're set apart, where they can't run, and it's corrective. [x1] The one that catches people has the right action, and the wrong kind. Anti-malware did find the files, and that was detective. But that part's over. Locking them away is the next step. [x2] Hardening is something you do before. [x3] And the logs will tell you how it got in, but they won't stop anything.
 
 ## Where to go next (outro)
 

@@ -69,6 +69,18 @@ Priya received a statutory notice of deficiency proposing additional income tax,
 
 A taxpayer who petitions the Tax Court may elect the small tax case procedure for a dispute of \$50,000 or less for a year. The limit is measured year by year: Priya disputes \$35,000 for 2024 and \$30,000 for 2025, so she qualifies even though the total is \$65,000. Like every Tax Court case, a small tax case does not require the tax to be paid first and has no jury. The procedure is informal, but its decisions cannot be appealed.
 
+```drawing
+id: FIG-REG-00850
+# Each year is measured on its own
+text: Bars to compare. The limit for one year: $50,000. 2024: $35,000. 2025: $30,000.
+stack max=65000 The limit for one year
+- gray 50000 $50,000
+stack max=65000 2024
+- green 35000 $35,000
+stack max=65000 2025
+- green 30000 $30,000
+```
+
 </MultipleChoice>
 
 ## Statute of Limitations {/* #statute-of-limitations */}
@@ -89,6 +101,18 @@ Polar Co., a calendar-year C corporation, filed its 2023 income tax return on it
   > This refunds the full overpayment. A claim that relies on the 2-year rule recovers only tax paid in the 2 years before the claim, and the \$70,000 paid in April 2024 falls outside that window.
 
 A refund claim must be filed within 3 years from the time the return was filed or 2 years from the time the tax was paid, whichever is later. Polar filed on April 15, 2024, so the 3-year period ended on April 15, 2027, before the claim. Polar paid \$15,000 on June 1, 2026, so the 2-year period runs to June 1, 2028, and the September 1, 2027, claim is timely under it. A claim that relies on the 2-year rule can recover only the tax paid in the 2 years before the claim, from September 1, 2025, to September 1, 2027. Only the \$15,000 falls in that window, so Polar recovers \$15,000 of its \$25,000 overpayment.
+
+```drawing
+id: FIG-REG-00851
+# Only the $15,000 was paid in the last 2 years
+text: A timeline. April 15, 2024: Pays $70,000. September 1, 2025. June 1, 2026: Pays $15,000. September 1, 2027: Files the claim. A period: 2 years back from the claim.
+timeline 0..3.7 pad=60
+- 0 w=330 April 15, 2024 ;; Pays $70,000
+- 1.38 w=330 September 1, 2025
+- 2.13 ^ w=330 __June 1, 2026__ ;; Pays $15,000
+- 3.38 w=330 September 1, 2027 ;; Files the claim
+- span green 1.38..3.38 2 years back from the claim
+```
 
 </MultipleChoice>
 
@@ -163,6 +187,25 @@ Taylor has no other evidence. What total amount of the trip's expenses is adequa
 
 Travel expenses fall under §274(d), which requires adequate records or sufficient evidence of each expense's amount, time and place, and business purpose, with no estimates allowed. Taylor's log provides those records. Documentary evidence, such as a receipt, is also required for any lodging and for any other expense of \$75 or more. The airfare has its receipt, and the taxi fares of \$30 and \$35 are each under \$75, so the log is enough for them. The \$70 of lodging and the \$85 of dry cleaning have no receipts. The substantiated total is \$420 + \$30 + \$35 = \$485.
 
+```drawing
+id: FIG-REG-00854
+# Lodging and anything from $75 up need a receipt
+text: A table. Airfare, $420, Receipt needed?: Yes, and kept; Counts: $420. Lodging, $70, Receipt needed?: Yes, and missing; Counts: 0. Dry cleaning, $85, Receipt needed?: Yes, and missing; Counts: 0. Two taxis, $30 and $35, Receipt needed?: No; Counts: 65. Total, Counts: $485.
+table Expense | Receipt needed? | Counts
+- Airfare, $420 | Yes, and kept | $420
+- Lodging, $70 | __Yes, and missing__ | 0
+- Dry cleaning, $85 | __Yes, and missing__ | 0
+- Two taxis, $30 and $35 | No | 65
+- (total) Total | | $485
+[phone]
+table Expense | Receipt | Counts
+- Airfare, $420 | Kept | $420
+- Lodging, $70 | __Missing__ | 0
+- Dry cleaning, $85 | __Missing__ | 0
+- Taxis, $30 and $35 | Not needed | 65
+- (total) Total | | $485
+```
+
 </MultipleChoice>
 
 ## When the Burden of Proof Shifts to the IRS {/* #when-the-burden-of-proof-shifts-to-the-irs */}
@@ -205,6 +248,17 @@ Four corporations each have an understatement of income tax from a reportable tr
 
 A taxpayer can avoid the accuracy-related penalty by showing reasonable cause for the underpayment and that it acted in good faith. For an ordinary item, reasonable reliance on a competent tax professional may be enough. For a reportable transaction, or a corporation's tax shelter item, the defense requires more: at least substantial authority and a reasonable belief that the position is more likely than not to be sustained, and a reportable transaction must also have been adequately disclosed. Only Grizzly meets all three requirements.
 
+```drawing
+id: FIG-REG-00856
+# A reportable transaction has to pass all three
+text: Questions in order. Was it disclosed? If no: Polar has no defense. Was there substantial authority? If no: Bear has no defense. Did it believe "more likely than not"? If no: Panda has no defense. At the end: Grizzly can use the defense.
+fork
+- Was it disclosed? | No > Polar has no defense
+- Was there substantial authority? | No > Bear has no defense
+- Did it believe "more likely than not"? | No > Panda has no defense
+- (end) Grizzly can use the defense
+```
+
 </MultipleChoice>
 
 ## Filing and Payment Penalties {/* #filing-and-payment-penalties */}
@@ -225,6 +279,18 @@ Bear Co., a calendar-year corporation, did not request an extension and filed it
   > This charges a combined 5% a month for all 8 months. The failure-to-file penalty stops at 25%, which it reaches after 5 months.
 
 Both penalties are based on the \$20,000 of tax unpaid at the due date. The failure-to-pay penalty is 0.5% a month for 8 months: 0.5% × 8 × \$20,000 = \$800. The failure-to-file penalty is 5% a month up to 25%, which it reaches after 5 months: 25% × \$20,000 = \$5,000. In each of those 5 months, it is reduced by the 0.5% failure-to-pay penalty, so it is \$5,000 - (0.5% × 5 × \$20,000) = \$4,500. The total is \$4,500 + \$800 = \$5,300. The minimum penalty for a return more than 60 days late does not matter here, because the computed penalty is far larger.
+
+```drawing
+id: FIG-REG-00857
+# After 5 months, only the late payment still costs
+text: A timeline. Due date. 5 months: Late filing stops at 25%. 8 months: Files and pays. A period: 5% a month: $5,000. A period: 0.5% a month: $300.
+timeline 0..8 pad=40
+- 0 w=300 Due date
+- 5 w=360 5 months ;; Late filing stops at 25%
+- 8 w=300 8 months ;; Files and pays
+- span green 0..5 5% a month: $5,000
+- span gray 5..8 0.5% a month: $300
+```
 
 </MultipleChoice>
 
@@ -247,6 +313,24 @@ Four calendar-year individuals each obtained an automatic extension to file thei
 
 An extension of time to file is not an extension of time to pay, so the failure-to-pay penalty generally runs on any balance from April 15. For an individual with an automatic extension, though, reasonable cause is presumed for the extension period if at least 90% of the tax shown on the return was paid by the original due date and the balance is paid with the return, filed by the extended due date. Dee meets both conditions. Ava paid too little by April 15, Ben did not pay the balance with his return, and Cy filed after October 15. Interest still runs on every balance from April 15, Dee's included.
 
+```drawing
+id: FIG-REG-00858
+# Only Dee is on time with both payments
+text: A table. Ava, Paid by April 15: 88%; The rest: With the return, August 1. Ben, Paid by April 15: 95%; The rest: After the return, in November. Cy, Paid by April 15: 96%; The rest: With the return, November 20. Dee, Paid by April 15: 92%; The rest: With the return, October 10.
+table | Paid by April 15 | The rest
+- Ava | __88%__ | With the return, August 1
+- Ben | 95% | __After the return__, in November
+- Cy | 96% | With the return, __November 20__
+- (total) Dee | 92% | With the return, October 10
+[phone]
+table | By April 15 | The rest
+- Ava | __88%__ | August 1
+- Ben | 95% | __November__
+- Cy | 96% | __November 20__
+- (total) Dee | 92% | October 10
+small The first line is 90%, and the second is a return filed with the balance by October 15.
+```
+
 </MultipleChoice>
 
 ## Accuracy-Related Penalties (§6662) {/* #accuracy-related-penalties-6662 */}
@@ -267,6 +351,18 @@ Casey donated land to a qualified charity in the current year and claimed a char
   > This takes 20% of the \$120,000 overstatement of value. The penalty is a percentage of the underpayment of tax that the misstatement causes, \$30,000.
 
 A substantial valuation misstatement occurs when the value or adjusted basis claimed for property is 150% or more of the correct amount, and it draws the 20% accuracy-related penalty on the underpayment it causes. At 200% or more, the misstatement is gross, and the rate doubles to 40%. Casey claimed \$270,000 for land worth \$150,000, and \$270,000 ÷ \$150,000 = 180%. That is at least 150% but less than 200%, so the penalty is 20% × \$30,000 = \$6,000.
+
+```drawing
+id: FIG-REG-00859
+# 180% of the right value is over the first line only
+text: Bars to compare. The correct value: $150,000. What Casey claimed: $270,000 (20% of the $30,000 underpayment: $6,000) and 150%. The rate doubles to 40% only at 200%, or $300,000.
+stack max=300000 The correct value
+- gray 150000 $150,000
+stack max=300000 What Casey claimed
+- green 270000 $270,000 ;; 20% of the $30,000 underpayment: __$6,000__
+- (mark) 225000 150%
+small The rate doubles to 40% only at 200%, or $300,000.
+```
 
 </MultipleChoice>
 
@@ -310,6 +406,21 @@ The Court of Appeals for the Sixth Circuit, where Polar Co. has its principal pl
 
 A Supreme Court decision binds every court. A Court of Appeals decision binds the trial courts in its circuit, and the Tax Court, which hears cases from every circuit, follows the law of the circuit to which a case would be appealed. Appeals from the Tax Court go to the Court of Appeals for the taxpayer's circuit, so Polar's case would go to the Sixth Circuit. With no Supreme Court decision on the issue, the Tax Court follows the Sixth Circuit and decides for Polar, even though its own earlier opinion went the other way.
 
+```drawing
+id: FIG-REG-00861
+# The circuit that hears the appeal decides for Polar
+text: A table. The Sixth Circuit, For: Taxpayers; Binds Polar's case?: Yes, its own circuit. The Ninth Circuit, For: The IRS; Binds Polar's case?: No, another circuit. The Tax Court, earlier, For: The IRS; Binds Polar's case?: No, the circuit comes first.
+table Who decided the issue | For | Binds Polar's case?
+- The Sixth Circuit | Taxpayers | __Yes, its own circuit__
+- The Ninth Circuit | The IRS | No, another circuit
+- The Tax Court, earlier | The IRS | No, the circuit comes first
+[phone]
+table Who decided it | For | Binding here?
+- The Sixth Circuit | Taxpayers | __Yes__
+- The Ninth Circuit | The IRS | No
+- The Tax Court | The IRS | No
+```
+
 </MultipleChoice>
 
 ## Reporting Foreign Accounts (FBAR) {/* #reporting-foreign-accounts-fbar */}
@@ -351,5 +462,16 @@ Each of the following people had a connection to foreign financial accounts duri
   > The FBAR applies to U.S. persons: citizens, residents, and domestic entities. Dee is none of these.
 
 A U.S. person must file an FBAR when the aggregate value of the foreign financial accounts in which the person has a financial interest or signature authority exceeds \$10,000 at any time during the year. Signature authority means the person can control the disposition of the account's assets by direct communication with the financial institution, so Ava must file for her employer's account even though she owns none of it. Ben's 50% of the corporation is not more than 50%, so he has no financial interest in its account. Cy's accounts total exactly \$10,000, which does not exceed the threshold, and Dee is not a U.S. person.
+
+```drawing
+id: FIG-REG-00863
+# Ava's signature is enough, though she owns nothing
+text: Questions in order. Is the person a U.S. person? If no: Dee, a French citizen. Can they sign, or do they own over half? If no: Ben, with exactly 50%. Do the accounts total over $10,000? If no: Cy, with exactly $10,000. At the end: Ava must file.
+fork
+- Is the person a U.S. person? | No > Dee, a French citizen
+- Can they sign, or do they own over half? | No > Ben, with exactly 50%
+- Do the accounts total over $10,000? | No > Cy, with exactly $10,000
+- (end) Ava must file
+```
 
 </MultipleChoice>

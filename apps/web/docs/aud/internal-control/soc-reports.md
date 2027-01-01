@@ -194,6 +194,16 @@ Grizzly Inc., whose year ends December 31, outsources payroll processing to a se
 
 To rely on controls at a service organization, the user auditor needs evidence that they operated effectively. A SOC 1 Type 2 report provides that evidence for the controls and period it covers, provided the auditor is satisfied with the service auditor's competence and independence and the controls address Grizzly's relevant assertions. The auditor also tests any complementary user entity controls it relies on and obtains evidence about the months the report does not cover.
 
+```drawing
+id: FIG-AUD-01676
+# Two questions leave only one report
+text: Questions in order. Is it about financial reporting? If no: SOC 2 and SOC 3. Were the controls tested over time? If no: SOC 1 Type 1. At the end: SOC 1 Type 2.
+fork
+- Is it about financial reporting? | No > SOC 2 and SOC 3
+- Were the controls tested over time? | No > SOC 1 Type 1
+- (end) SOC 1 Type 2
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00429">
@@ -210,6 +220,17 @@ Ursa Security outsources payroll to a service organization. Ursa's auditor plans
   > No SOC report replaces the auditor's substantive procedures, and a Type 1 report provides no evidence about how the controls operated.
 
 A Type 1 report covers whether management's description of the system is fairly presented and the controls are suitably designed as of a specified date; a Type 2 report adds whether the controls operated effectively throughout a period. A Type 1 report helps the user auditor understand the controls at the service organization, which is part of understanding the user entity's system of internal control, but it cannot support reliance. Ursa's auditor, who plans no reliance, can use it for its understanding and risk assessment.
+
+```drawing
+id: FIG-AUD-01677
+# A Type 1 report speaks of one day
+text: A timeline of the year. The Type 1 report is a point at September 30, when the controls were suitably designed. Whether they worked during the year stays without evidence.
+timeline 0..12 pad=40
+- 0 w=300 January 1
+- 9 w=420 September 30 ;; __Designed well, on this day__
+- 12 w=300 December 31
+- span gray 0..12 Did the controls work? The report does not say
+```
 
 </MultipleChoice>
 
@@ -340,6 +361,18 @@ Grizzly Inc.'s auditor plans to rely on controls at Grizzly's payroll processor,
 
 When a Type 2 report's period ends before the user entity's year-end, the user auditor decides what additional evidence it needs for the remaining months. That depends on the length of the gap, the significance of the risks, the extent of planned reliance, and the controls at the user entity. A six-month gap leaves half the year without tested evidence and calls for more than a bridge letter, such as tests of Grizzly's own controls over the processor's output or more substantive procedures.
 
+```drawing
+id: FIG-AUD-01678
+# The longer the gap, the more evidence it needs
+text: Bars to compare. Grizzly's year, if the report ends six months early: 6 months (tested by the service auditor) and 6 months (needs more than a letter). And if it ends one month early: 11 months (tested by the service auditor) and 1 month.
+stack max=12 Grizzly's year, if the report ends six months early
+- gray 6 6 months ;; Tested by the service auditor
+- (hatch) 6 6 months ;; __Needs more than a letter__
+stack max=12 And if it ends one month early
+- gray 11 11 months ;; Tested by the service auditor
+- (hatch) 1 1 month
+```
+
 </MultipleChoice>
 
 ### Deviations in an Unmodified Report {/* #deviations-in-an-unmodified-report */}
@@ -436,6 +469,18 @@ The SOC 1 Type 2 report of Kodiak Partners' investment custodian shows no deviat
   > The service auditor reports on the custodian's controls for all its customers. One customer's failure to perform its own controls does not change that report.
 
 A service organization designs its controls assuming its customers perform complementary user entity controls, and the system description lists them. The control objectives in a SOC 1 report may not be achieved for a user entity that does not perform them, however well the service organization's controls work. The user auditor determines whether the user entity has the controls and tests them if it plans to rely on the related controls at the service organization. When they are missing, it does more substantive work instead.
+
+```drawing
+id: FIG-AUD-01679
+# Kodiak's side of the bargain stopped in March
+text: A timeline of the year. The custodian's controls show no deviations. Kodiak's monthly reconciliations to the custodian's statements stopped in March, and from then on nobody performed the control that the custodian assumes.
+timeline 0..12 pad=40
+- 0 w=300 January
+- 2.5 w=420 March ;; __=yellow Reconciliations stop__
+- 12 w=300 December
+- span gray 0..12 The custodian's side: no deviations
+- span green row=2 0..2.5 Kodiak's side
+```
 
 </MultipleChoice>
 
@@ -619,6 +664,21 @@ The cloud provider that hosts Ursa Security's customer data wants to post a repo
 
 SOC 1 reports address controls relevant to user entities' financial reporting and go to the service organization, its user entities, and their auditors. SOC 2 reports address the Trust Services Criteria (security, plus availability, processing integrity, confidentiality, or privacy when relevant) and go to specified parties with sufficient knowledge of the system. SOC 3 reports cover the same criteria as SOC 2 without the detailed tests and results, for general use, which suits a public website.
 
+```drawing
+id: FIG-AUD-01680
+# Only one of the three is written for everybody
+text: A table. SOC 1, What it is about: Financial reporting; Who may read it: Customers and their auditors. SOC 2, What it is about: Security and more, with the tests; Who may read it: Parties who know the system. SOC 3, What it is about: Security and more, no tests; Who may read it: Anyone.
+table Report | What it is about | Who may read it
+- SOC 1 | Financial reporting | Customers and their auditors
+- SOC 2 | Security and more, with the tests | Parties who know the system
+- SOC 3 | Security and more, no tests | __Anyone__
+[phone]
+table Report | About | Readers
+- SOC 1 | Financial reporting | Customers, auditors
+- SOC 2 | Security, with tests | Those who know it
+- SOC 3 | Security, no tests | __Anyone__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00441">
@@ -635,6 +695,18 @@ Bear Co.'s year ends December 31, Year 2. The SOC 1 Type 2 report from Bear's pa
   > A Type 2 report does describe the service auditor's tests and results. That is what makes it useful for reliance.
 
 The user auditor checks whether a Type 2 report's period is appropriate for its purposes. This report overlaps Bear's year only from January through March, and the time since those tests grows as the year goes on. To rely on the processor's controls for all of Year 2, the auditor needs evidence about April through December, such as the processor's next report if it is available in time, a bridge letter together with tests of Bear's own controls over the processor's output, or more substantive procedures.
+
+```drawing
+id: FIG-AUD-01681
+# The tests stop when Bear's year has just begun
+text: A timeline of Year 1 and Year 2. The report covers October 1, Year 1, through March 31, Year 2, so it overlaps only the first three months of Bear's Year 2. The last nine months have no tests.
+timeline -6..12 pad=0
+- year gray -6..0 Year 1
+- year gray 0..12 Year 2
+- 3 w=420 March 31 ;; The report ends
+- span gray -3..3 The report
+- span green 3..12 __Nine months with no tests__
+```
 
 </MultipleChoice>
 
@@ -669,6 +741,21 @@ A payroll processor's SOC 1 report uses the carve-out method for the data center
   > The data center's services are still described. Only its controls are excluded from the description and the tests.
 
 Under the inclusive method, the subservice organization's relevant controls are in the description and the service auditor's tests. Under the carve-out method, its services are described but its controls are left out, and the description identifies the complementary subservice organization controls that the service organization assumes the subservice organization performs. A user auditor for whom those controls are relevant obtains evidence about them from another source, such as the data center's own SOC 1 report.
+
+```drawing
+id: FIG-AUD-01682
+# Carved out, the data center's controls are only assumed
+text: A table. Services, Inclusive: Described; Carve-out: Described. Controls, Inclusive: Described and tested; Carve-out: Left out. Controls it is assumed to perform, Inclusive: Not needed; Carve-out: Listed.
+table The data center's | Inclusive | Carve-out
+- Services | Described | Described
+- Controls | Described and tested | Left out
+- Controls it is assumed to perform | Not needed | __Listed__
+[phone]
+table Data center's | Inclusive | Carve-out
+- Services | Yes | Yes
+- Controls | Tested | Left out
+- Assumed controls | No need | __Listed__
+```
 
 </MultipleChoice>
 

@@ -10,7 +10,7 @@ import {
 } from "react";
 
 import { type ExamTool, useExamLook, useExamTools } from "@site/src/components/Practice/settings";
-import { noteAnswer } from "@site/src/components/SiteData/collect";
+import { noteAnswer, noteSimulation } from "@site/src/components/SiteData/collect";
 import { Bar } from "./components/Bar";
 import { CardFoot, CardHead } from "./components/BookCard";
 import { CalculatorWindow } from "./components/Calculator";
@@ -21,7 +21,9 @@ import { ItemPager } from "./components/ItemPager";
 import { McqItem } from "./components/McqItem";
 import { Overview } from "./components/Overview";
 import { Settings } from "./components/Settings";
+import { CardTimer, ToolbarTimer } from "./components/Timer";
 import { Toolbar } from "./components/Toolbar";
+import { TestClock } from "./clock";
 import { ArrowIcon, BookmarkIcon } from "./icons";
 import { examFrame, useSmallScreen } from "./screen";
 import { initialSession, sessionReducer } from "./session";
@@ -49,32 +51,6 @@ const exhibitKey = (questionId: string, exhibitId: string): WindowKey =>
 /** The z-index of the hindmost floating window. The Overview, which blocks the page, lies above them all. */
 const WINDOW_Z = 20;
 
-/**
- * Counts down from the seconds it starts with, against a fixed deadline rather than by subtracting a second per
- * tick, so a throttled background tab cannot make the clock run slow. While it
- * is not running it keeps the time left, and goes on from there.
- */
-function useCountdown(startSeconds: number, running: boolean) {
-  const [remaining, setRemaining] = useState(startSeconds);
-  const left = useRef(startSeconds * 1000);
-
-  useEffect(() => {
-    if (!running) return;
-    const deadline = Date.now() + left.current;
-    const tick = () => {
-      left.current = Math.max(0, deadline - Date.now());
-      setRemaining(Math.ceil(left.current / 1000));
-    };
-    const timer = setInterval(tick, 1000);
-    return () => {
-      tick();
-      clearInterval(timer);
-    };
-  }, [running]);
-
-  return remaining;
-}
-
 /** How a question went: responses right, out of those it asks for. */
 export interface QuestionResult {
   questionId: string;
@@ -93,14 +69,25 @@ interface ExamShellProps {
   visible: boolean;
   /** The id of the question to open on; the first question without it. */
   startAt?: string;
-  onQuestionChange: (questionId: string) => void;
+  onQuestionChange?: (questionId: string) => void;
   /** Called as a question shows its result: on a pick, or as the answer to a
    *  simulation with responses in it is opened. */
   onResult?: (result: QuestionResult) => void;
-  onSwitchView: () => void;
+  onSwitchView?: () => void;
   /** Leaves the test. */
-  onClose: () => void;
+  onClose?: () => void;
+  /** Set where the exam is a sample in a page of its own, as on the home page:
+   *  it fills the box it is put in, and has no Ask AI, settings, or study view.
+   *  The page puts it in the CPA exam's look (ExamLookContext). */
+  preview?: {
+    /** Runs the clock, while the sample is in view. */
+    running: boolean;
+    /** The exhibits that are open from the start, where they have room beside the task. */
+    exhibits: string[];
+  };
 }
+
+const nothing = (): void => {};
 
 /**
  * A practice test, with multiple-choice questions and task-based simulations.
@@ -108,15 +95,16 @@ interface ExamShellProps {
  * result, a simulation's answer is one of its exhibits, and there is nothing to
  * submit.
  *
- * It has two looks. The book's, the default, has one bar over the question's
- * card (book.css). The CPA exam's is laid out like the exam's own screen
- * (exam.css), with its ribbon, its toolbar, and a clock. It came from the test
- * bank (github.com/cpabear/testbank, app/exam), and the book's look is set over
- * it: the tools, the simulations, and everything the test keeps are the same,
+ * It has two looks. The CPA exam's, the default, is laid out like the exam's own
+ * screen (exam.css), with its ribbon, its toolbar, and its clock. The book's is
+ * simpler, with one bar over the question's card (book.css). The first came from
+ * the test bank (github.com/cpabear/testbank, app/exam), and the book's look is
+ * set over it: the tools, the simulations, and everything the test keeps are the same,
  * so the reader can go from one look to the other in the middle of a question.
  */
 export default function ExamShell(props: ExamShellProps) {
-  const { exam, visible, questionOf, onQuestionChange, onResult, onClose } = props;
+  const { exam, visible, questionOf, onResult, preview } = props;
+  const { onQuestionChange = nothing, onSwitchView = nothing, onClose = nothing } = props;
   const look = useExamLook();
   const bookLook = look === "book";
   const reducer = useMemo(() => sessionReducer(exam), [exam]);
@@ -185,21 +173,19 @@ export default function ExamShell(props: ExamShellProps) {
     return task?.kind === "tbs" && simulationAttempted(task, responses);
   };
 
-  // The clock is only in the CPA exam's look, and runs only there. It stops
-  // while a result shows: the exam shows none, so the time spent reading an
-  // explanation is not exam time. At 0:00 it stays there, and the reader can go
-  // on.
-  const remaining = useCountdown(
-    kept?.secondsLeft ?? exam.durationSeconds,
-    visible && !answered && !bookLook,
-  );
+  // The clock runs whether or not the reader has a timer on the screen, so they
+  // can turn one on later. It stops while a result shows: the exam shows none,
+  // so the time spent reading an explanation is not exam time.
+  const [clock] = useState(() => new TestClock(kept?.times));
+  const running = visible && !answered && (preview?.running ?? true);
+  useEffect(() => (running ? clock.run(item.id) : undefined), [clock, running, item.id]);
   // Coming back from the study view counts too, where the reader may have gone
   // on to another question.
   useEffect(() => {
     if (visible) onQuestionChange(item.id);
   }, [item.id, visible, onQuestionChange]);
 
-  useAskAi({ exam, visible, session, question, questionOf, secondsLeft: remaining });
+  useAskAi({ exam, visible: visible && !preview, session, question, questionOf, clock });
 
   // A simulation the reader has been to stays mounted, with its exhibits as
   // they were left.
@@ -225,13 +211,14 @@ export default function ExamShell(props: ExamShellProps) {
   };
   const tryAgain = () => {
     dispatch({ type: "clear", questionId: item.id });
+    clock.restart(item.id);
     // The button goes away with the result, so keyboard focus moves to the first choice.
     card.current?.querySelector<HTMLInputElement>('input[type="radio"]')?.focus();
   };
   const pick = (questionId: string, choiceId: string) => {
     dispatch({ type: "answer", questionId, choiceId });
     if (question?.kind === "mcq") {
-      noteAnswer(questionId, Number(choiceId));
+      noteAnswer(questionId, Number(choiceId), "exam", clock.times.questions[questionId] ?? 0);
       const correct = choiceId === question.answer ? 1 : 0;
       onResult?.({ questionId, kind: "mcq", correct, total: 1 });
     }
@@ -247,6 +234,11 @@ export default function ExamShell(props: ExamShellProps) {
     const responses = session.responses[questionId];
     // Reading the answer first, with nothing tried, is no result.
     if (responses && question?.kind === "tbs") {
+      // The home page's samples are not part of practice.
+      if (!preview) {
+        const spent = clock.times.questions[questionId] ?? 0;
+        noteSimulation(questionId, responses, "exam", spent);
+      }
       onResult?.({ questionId, kind: "tbs", ...scoreSimulation(question, responses) });
     }
   };
@@ -333,13 +325,11 @@ export default function ExamShell(props: ExamShellProps) {
     <>
       <HeaderRibbon
         title={exam.title}
-        // As in the exam, this leaves at once, without asking.
-        onClose={onClose}
-        settings={settings}
-        onSwitchView={props.onSwitchView}
+        // As in the exam, Close leaves at once, without asking.
+        actions={preview ? null : { settings, onSwitchView, onClose }}
       />
       <Toolbar
-        secondsRemaining={remaining}
+        timer={<ToolbarTimer clock={clock} exam={exam} item={item} />}
         calculatorOpen={calculatorOpen}
         spreadsheetOpen={spreadsheetOpen}
         overviewOpen={overviewOpen}
@@ -349,14 +339,18 @@ export default function ExamShell(props: ExamShellProps) {
         hasSpreadsheet={hasSpreadsheet}
         onOpenOverview={() => setOverviewOpen(true)}
         onToggleHelp={toggleHelp}
+        hasAskAi={!preview}
       />
     </>
   );
 
+  // A page has one main part, and a preview is only in it.
+  const Main = preview ? "div" : "main";
+
   // The frame is the room the exam has under the bar and beside the Ask AI
   // panel (screen.ts).
   return (
-    <div className="exam-screen" hidden={!visible}>
+    <div className={`exam-screen${preview ? " exam-screen--preview" : ""}`} hidden={!visible}>
       {bookLook && (
         <Bar
           title={exam.title}
@@ -375,7 +369,7 @@ export default function ExamShell(props: ExamShellProps) {
           settings={settings}
           onSwitchView={() => {
             setOverviewOpen(false);
-            props.onSwitchView();
+            onSwitchView();
           }}
           onClose={onClose}
         />
@@ -387,7 +381,7 @@ export default function ExamShell(props: ExamShellProps) {
         >
           {top}
 
-          <main className={`exam-items${item.kind === "tbs" ? " exam-items--tbs" : ""}`}>
+          <Main className={`exam-items${item.kind === "tbs" ? " exam-items--tbs" : ""}`}>
             <ItemPager
               items={exam.items}
               itemIndex={session.itemIndex}
@@ -407,6 +401,7 @@ export default function ExamShell(props: ExamShellProps) {
                   total={exam.items.length}
                   reminder={hasReminder(item.id)}
                   onToggleReminder={() => dispatch({ type: "toggleReminder", questionId: item.id })}
+                  timer={<CardTimer clock={clock} exam={exam} item={item} />}
                 />
               ) : (
                 <div className="exam-card__nav">{itemArrows("top")}</div>
@@ -427,6 +422,7 @@ export default function ExamShell(props: ExamShellProps) {
                         raise(exhibitIds.map((exhibitId) => exhibitKey(id, exhibitId)))
                       }
                       onReveal={reveal}
+                      preview={preview}
                       footer={
                         bookLook ? null : (
                           <>
@@ -477,7 +473,7 @@ export default function ExamShell(props: ExamShellProps) {
                 />
               )}
             </section>
-          </main>
+          </Main>
 
           <CalculatorWindow
             open={calculatorOpen}

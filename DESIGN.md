@@ -193,7 +193,7 @@ In dark mode a lemon that dark turns olive, so `meadow` uses a green leaning to 
 
 The exam view of a practice set or session (`src/components/Exam`) is light in both color modes and has two looks.
 
-The book's look, the default, takes the palette's light values and a few grays of its own, at the top of `book.css`, so that the question's card stands out from the page:
+The book's look takes the palette's light values and a few grays of its own, at the top of `book.css`, so that the question's card stands out from the page:
 
 | Color | Value | Used for |
 |---|---|---|
@@ -205,7 +205,7 @@ The book's look, the default, takes the palette's light values and a few grays o
 | Small azure | `#0092e4` | The small bookmark on the number of a question with a reminder: a step deeper again, for 3:1 on the page's gray |
 | Pale azure | `#d3ebff` | The square of that number, unless it is the current one, whose square stays ink |
 
-The CPA exam's look copies that exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`. The calculator's keys keep them in both looks, and so does the spreadsheet, whose others are written out in `spreadsheet/ui/spreadsheet.css`.
+The CPA exam's look, the default, copies that exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`. The calculator's keys keep them in both looks, and so does the spreadsheet, whose others are written out in `spreadsheet/ui/spreadsheet.css`.
 
 | Color | Value | Used for |
 |---|---|---|

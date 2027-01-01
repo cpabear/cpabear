@@ -83,6 +83,18 @@ function summaryOf(markdown: string): string {
   return `${text.slice(0, SUMMARY_LENGTH).replace(/\s+\S*$/, "")}...`;
 }
 
+/** What a simulation says, which decides whether its saved answers still fit it.
+ *  Something a component draws in an explanation, such as a syntax breakdown,
+ *  shows again what the words beside it say, so it does not count. */
+function wordsOf(task: TbsQuestion): string {
+  return JSON.stringify(task, function (this: { kind?: string }, key, value: unknown) {
+    if (key !== "why" || !Array.isArray(value)) return value;
+    const words = value.filter((block) => typeof block === "string");
+    // A journal entry's explanation is a list, however long it is.
+    return this.kind !== "journal" && words.length === 1 ? (words[0] as string) : words;
+  });
+}
+
 type SourceQuestion = { id: string; summary: string };
 
 /** The multiple-choice questions of a chapter or a set, under each heading's
@@ -193,7 +205,7 @@ export default function practicePages(context: LoadContext): Plugin {
             task,
             page: uid,
             section: null,
-            hash: hash(JSON.stringify(task)),
+            hash: hash(wordsOf(task)),
           });
         }
         const tbs: ChapterIndex["tbs"] = ownTasks.map((task) => [task.id, summaryOf(firstText(task))]);

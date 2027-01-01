@@ -119,6 +119,17 @@ On January 1, Year 1, Panda Industries bought a machine for \$250,000. It estima
 
 Through Year 3, depreciation was (\$250,000 - \$10,000) ÷ 10 = \$24,000 a year, so accumulated depreciation is \$72,000 and book value is \$178,000. A change in estimate is applied prospectively: the book value less the revised salvage value is depreciated over the remaining life of 8 - 3 = 5 years, so Year 4 depreciation is (\$178,000 - \$4,000) ÷ 5 = \$34,800. Years 1 through 3 are not restated.
 
+```drawing
+id: FIG-FAR-01402
+# What is left is spread over the five years that are left
+text: A bar. The machine's $250,000 cost: $72,000 (years 1 to 3: stays), $34,800 (Year 4), $139,200 (years 5 to 8) and $4,000 (salvage).
+stack max=250000 The machine's $250,000 cost
+- gray 72000 $72,000 ;; Years 1 to 3: stays
+- green 34800 $34,800 ;; Year 4
+- gray 139200 $139,200 ;; Years 5 to 8
+- (hatch) 4000 $4,000 ;; Salvage
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00598">
@@ -135,6 +146,21 @@ On January 1, Year 1, Bear Co. bought equipment for \$250,000, with a 10-year us
   > This keeps applying the 20% double-declining-balance rate to the \$160,000 book value. From Year 3 on, Bear uses straight-line.
 
 A change in depreciation method is a change in estimate effected by a change in principle, so it is applied prospectively. The double-declining-balance rate is 2 ÷ 10 = 20%. Year 1 depreciation is \$250,000 × 20% = \$50,000 and Year 2 is \$200,000 × 20% = \$40,000, leaving a book value of \$160,000. Year 3 depreciation is (\$160,000 - \$10,000) ÷ 8 = \$18,750. Years 1 and 2 are not restated, and the fair value plays no part in depreciation.
+
+```drawing
+id: FIG-FAR-01403
+# The past stays, and the rest becomes a straight line
+text: A line chart of the equipment's book value. It falls from $250,000 to $200,000 in Year 1 and to $160,000 in Year 2, under double-declining balance. From there it falls in a straight line, $18,750 a year, to the $10,000 salvage value at the end of Year 10.
+chart h=440 x=0..10 y=0..250000:50000 $ xt="0 Bought, 2 End of Year 2, 10 End of Year 10"
+- line dark 0,250000 1,200000 2,160000 at=1.7,225000 ;; Double-declining balance
+- line green 2,160000 10,10000 at=5.6,140000 ;; Straight line: $18,750 a year
+- dot dark 2,160000
+[phone]
+chart h=520 x=0..10 y=0..250000:50000 $ xt="0 Bought, 10 Year 10"
+- line dark 0,250000 1,200000 2,160000
+- line green 2,160000 10,10000 at=4,175000 ;; $18,750 a year
+- dot dark 2,160000 at=0.3,90000 ;; Year 2
+```
 
 </MultipleChoice>
 
@@ -178,6 +204,18 @@ Dr. Litigation liability[l] 500,000
     Cr. Gain on litigation settlement[g] 80,000
 ```
 
+```drawing
+id: FIG-FAR-01404
+# The settlement is news, so it belongs to Year 2
+text: A timeline. December 31: Accrues $500,000. March 1: Statements are issued. June: Settles for $420,000. A period: Best estimate. A period: New information: $80,000 of Year 2 income.
+timeline 0..8
+- 0 w=400 December 31 ;; Accrues $500,000
+- 2 w=400 March 1 ;; Statements are issued
+- 7 w=400 June ;; Settles for $420,000
+- span gray 0..2 Best estimate
+- span green 2..8 New information: $80,000 of Year 2 income
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00600">
@@ -194,6 +232,17 @@ Which of the following revisions, all made in Year 2, should Kodiak Corp. correc
   > The goods were on hand at the end of Year 1 and should have been counted. Overlooking facts that existed when the statements were prepared is an error.
 
 A change in estimate comes from new information, more experience, or later events, and it is applied in the current and future periods. An error comes from mistakes or from the oversight or misuse of facts that existed when the statements were prepared, and it is corrected by restating the prior period. The overlooked warehouse held goods at the end of Year 1, so the Year 1 statements were wrong when they were prepared. The other three revisions respond to information that arrived later.
+
+```drawing
+id: FIG-FAR-01405
+# What was already true, and what came to light later
+text: A timeline. December 31, Year 1: Goods in the warehouse. Early Year 2: Statements prepared. A period: Overlooked: an error. A period: Claims, payment, study: new estimates.
+timeline 0..3.4
+- 0 w=400 December 31, Year 1 ;; Goods in the warehouse
+- 1.3 w=400 Early Year 2 ;; Statements prepared
+- span green 0..1.3 Overlooked: an error
+- span gray 1.3..3.4 Claims, payment, study: new estimates
+```
 
 </MultipleChoice>
 
@@ -279,6 +328,17 @@ Which of the following changes, all made during Year 2, should Panda Industries 
 
 Changes in accounting principle are applied retrospectively, as if the new principle had always been used, so that all periods presented are comparable. Changes in estimate, including a change in depreciation method, are applied prospectively. A change to LIFO is the one exception among these inventory changes: it starts from the beginning inventory of the year of change. A change away from LIFO has no such problem, because FIFO costs for earlier years can be determined, so it follows the general rule.
 
+```drawing
+id: FIG-FAR-01406
+# Which inventory and equipment changes reach back
+text: Questions in order. Is it a new estimate, such as a useful life? If yes: Go forward. Is it a new depreciation method? If yes: Go forward. Is it a change to LIFO? If yes: Start with this year's inventory. At the end: Apply it to past years: LIFO to FIFO.
+fork
+- Is it a new estimate, such as a useful life? | Yes > Go forward
+- Is it a new depreciation method? | Yes > Go forward
+- Is it a change to LIFO? | Yes > Start with this year's inventory
+- (end) Apply it to past years: LIFO to FIFO
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00602">
@@ -295,6 +355,16 @@ On January 1, Year 3, Polar Co. changed its inventory method from FIFO to weight
   > This uses the difference at December 31, Year 2, which is the cumulative effect at the beginning of Year 3. Because Year 2 is presented, the adjustment is made at the beginning of Year 2.
 
 A change in principle is applied retrospectively: the Year 2 statements are restated as if weighted-average had always been used, and the beginning retained earnings of the earliest period presented, January 1, Year 2, absorbs the effect on all earlier years. That effect is the \$18,000 inventory difference at December 31, Year 1, net of tax: \$18,000 × (1 - 0.20) = \$14,400. The further \$7,000 difference that arose in Year 2 appears in restated Year 2 cost of goods sold.
+
+```drawing
+id: FIG-FAR-01407
+# Only the part from before Year 2 is a cumulative effect
+text: A bar. The $25,000 difference at December 31, Year 2: $18,000 (before Year 2: retained earnings) and $7,000 (Year 2: cost of goods sold). After tax at 20%, $18,000 is $14,400.
+stack max=25000 The $25,000 difference at December 31, Year 2
+- green 18000 $18,000 ;; Before Year 2: retained earnings
+- gray 7000 $7,000 ;; Year 2: cost of goods sold
+small After tax at 20%, $18,000 is $14,400.
+```
 
 </MultipleChoice>
 
@@ -344,6 +414,19 @@ Retrospective application would restate Year 2, but that needs weighted-average 
 Jan 1, Year 3
 Dr. Retained earnings[e] 30,000
     Cr. Inventory[a] 30,000
+```
+
+```drawing
+id: FIG-FAR-01408
+# Polar goes back only as far as its records allow
+text: A timeline. January 1, Year 3: Inventory and retained earnings fall by $30,000. A period: FIFO: the records are gone. A period: Weighted-average.
+timeline 0..3 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- year gray 2..3 Year 3
+- 2 w=520 January 1, Year 3 ;; Inventory and retained earnings fall by $30,000
+- span gray 0..2 FIFO: the records are gone
+- span green 2..3 Weighted-average
 ```
 
 </MultipleChoice>
@@ -568,6 +651,24 @@ On January 1, Year 4, Panda Industries changed from LIFO to FIFO. FIFO inventory
 
 A year's cost of goods sold changes by the change in the inventory difference during that year. Beginning inventory is added in cost of goods sold, so \$90,000 more of it raises the cost, and ending inventory is subtracted, so \$65,000 more of it lowers the cost. Year 3 cost of goods sold is \$700,000 + \$90,000 - \$65,000 = \$725,000. The \$50,000 difference at December 31, Year 1, would matter only for Year 2.
 
+```drawing
+id: FIG-FAR-01409
+# Both ends of Year 3 change
+text: A running total: On LIFO, $700,000; beginning inventory, plus $90,000; ending inventory, minus $65,000; on FIFO, $725,000.
+bridge h=360 min=600000 $
+- (start) On LIFO | 700000
+- Beginning // inventory | +90000
+- Ending // inventory | -65000
+- (total) On FIFO | 725000
+small The columns start at $600,000.
+[phone]
+table | Amount
+- On LIFO | $700,000
+- Beginning inventory | 90,000
+- Ending inventory | (65,000)
+- (total) On FIFO | $725,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01538">
@@ -584,6 +685,26 @@ On January 1, Year 3, Bear Co. changed from LIFO to FIFO. For Year 2, FIFO gives
   > This adds the higher net income without its adjustments. None of the \$24,000 was collected in cash.
 
 An inventory method decides how costs are divided between inventory and cost of goods sold. It changes no payment to a supplier, no receipt from a customer, and no tax that Bear paid in Year 2, so cash flows stay as they were. In the operating section, net income is \$24,000 higher, the deferred tax added back is \$8,000 higher, and the increase in inventory subtracted is \$32,000 higher: \$210,000 + \$24,000 + \$8,000 - \$32,000 = \$210,000.
+
+```drawing
+id: FIG-FAR-01410
+# Three lines change, and no cash moves
+text: A running total: On LIFO, $210,000; net income, plus $24,000; deferred tax, plus $8,000; inventory, minus $32,000; on FIFO, $210,000.
+bridge h=360 min=180000 $
+- (start) On LIFO | 210000
+- Net income | +24000
+- Deferred tax | +8000
+- Inventory | -32000
+- (total) On FIFO | 210000
+small The columns start at $180,000.
+[phone]
+table | Amount
+- On LIFO | $210,000
+- Net income | 24,000
+- Deferred tax | 8,000
+- Inventory | (32,000)
+- (total) On FIFO | $210,000
+```
 
 </MultipleChoice>
 
@@ -691,6 +812,24 @@ Dr. Land[a] 80,000
     Cr. Retained earnings[e] 60,000
 ```
 
+```drawing
+id: FIG-FAR-01411
+# Part of the land's cost goes back to the tax authorities
+text: A running total: As reported, $700,000; land, plus $80,000; tax owed, at 25%, minus $20,000; restated, $760,000.
+bridge h=360 min=650000 $
+- (start) As reported | 700000
+- Land | +80000
+- Tax owed, // at 25% | -20000
+- (total) Restated | 760000
+small The columns start at $650,000.
+[phone]
+table | Amount
+- As reported | $700,000
+- Land | 80,000
+- Tax owed, at 25% | (20,000)
+- (total) Restated | $760,000
+```
+
 </MultipleChoice>
 
 ### Counterbalancing Errors {/* #counterbalancing-errors */}
@@ -757,6 +896,18 @@ Dr. Income tax refund receivable[a] 5,000
 
 The \$12,500 corrects the deferred tax liability that the missing book depreciation overstated, and the \$5,000 is the tax Polar overpaid on the overstated Year 2 income, which it recovers by amending its Year 2 return.
 
+```drawing
+id: FIG-FAR-01412
+# Tax takes back a quarter of each error
+text: Bars to compare. Year 1 depreciation left out: $50,000: $37,500 (retained earnings) and $12,500 (deferred tax). Year 2 inventory too high: $20,000: $15,000 (retained earnings) and $5,000 (tax refund).
+stack max=50000 Year 1 depreciation left out: $50,000
+- green 37500 $37,500 ;; Retained earnings
+- gray 12500 $12,500 ;; Deferred tax
+stack max=50000 Year 2 inventory too high: $20,000
+- green 15000 $15,000 ;; Retained earnings
+- gray 5000 $5,000 ;; Tax refund
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00607">
@@ -773,6 +924,21 @@ Bear Co. did not accrue \$8,000 of interest owed at December 31, Year 1, but cha
   > The error counterbalanced when the Year 2 books were closed: Year 1 income was overstated and Year 2 income understated by the same \$8,000, so retained earnings is correct.
 
 The missed accrual understated Year 1 interest expense, overstating Year 1 income and retained earnings by \$8,000. Charging the January payment to Year 2 expense overstated Year 2 interest expense by the same amount, so once the Year 2 books were closed, retained earnings at December 31, Year 2, was correct, and no account in the books is wrong. Bear records no entry. Because Year 2 is presented for comparison, its statements are still restated: Year 2 interest expense is \$8,000 lower, and retained earnings at January 1, Year 2, is reduced by \$8,000.
+
+```drawing
+id: FIG-FAR-01413
+# After two years, the books have fixed themselves
+text: A table. Interest expense, Year 1: $8,000 too low; Year 2: $8,000 too high. Net income, Year 1: $8,000 too high; Year 2: $8,000 too low. Retained earnings, December 31, Year 1: $8,000 too high; Year 2: Correct.
+table | Year 1 | Year 2
+- Interest expense | $8,000 too low | $8,000 too high
+- Net income | $8,000 too high | $8,000 too low
+- (total) Retained earnings, December 31 | $8,000 too high | __Correct__
+[phone]
+table Off by $8,000 | Year 1 | Year 2
+- Interest expense | Too low | Too high
+- Net income | Too high | Too low
+- (total) Retained earnings | Too high | __Correct__
+```
 
 </MultipleChoice>
 
@@ -810,6 +976,28 @@ What amount should Polar report as net income for Year 2?
   > This removes the whole \$24,000 premium from expense. Six months of coverage, \$6,000, was used up in Year 2 and is Year 2 expense.
 
 Work out each error's effect on Year 2 income. The overstated December 31, Year 1, inventory is Year 2's beginning inventory, so it overstated Year 2 cost of goods sold by \$30,000; its effect on Year 1 is corrected through opening retained earnings. The understated ending inventory overstated cost of goods sold by another \$20,000. The unrecorded wages understated expense by \$15,000. Of the \$24,000 premium, \$18,000 covers the 18 months after Year 2 and belongs in prepaid insurance. Corrected net income is \$400,000 + \$30,000 + \$20,000 - \$15,000 + \$18,000 = \$453,000.
+
+```drawing
+id: FIG-FAR-01414
+# Each error's effect on Year 2, one at a time
+text: A running total: As reported, $400,000; beginning inventory, plus $30,000; ending inventory, plus $20,000; wages, minus $15,000; insurance, plus $18,000; corrected, $453,000.
+bridge h=360 min=350000 $
+- (start) As reported | 400000
+- Beginning // inventory | +30000
+- Ending // inventory | +20000
+- Wages | -15000
+- Insurance | +18000
+- (total) Corrected | 453000
+small The columns start at $350,000.
+[phone]
+table | Amount
+- As reported | $400,000
+- Beginning inventory | 30,000
+- Ending inventory | 20,000
+- Wages | (15,000)
+- Insurance | 18,000
+- (total) Corrected | $453,000
+```
 
 </MultipleChoice>
 
@@ -871,6 +1059,16 @@ Dr. Equipment[a] 90,000
     Cr. Retained earnings[e] 45,000
 ```
 
+```drawing
+id: FIG-FAR-01415
+# Where the equipment's $90,000 goes in the correction
+text: A bar. The equipment's $90,000 cost: $30,000 (two years of depreciation), $45,000 (retained earnings) and $15,000 (deferred tax asset).
+stack max=90000 The equipment's $90,000 cost
+- gray 30000 $30,000 ;; Two years of depreciation
+- green 45000 $45,000 ;; Retained earnings
+- dark 15000 $15,000 ;; Deferred tax asset
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00610">
@@ -887,6 +1085,21 @@ On January 1, Year 1, Polar Co. bought a truck for \$40,000, with a five-year us
   > This adds the \$40,000 cost back to Year 2 income and deducts Year 2's \$8,000 of depreciation (\$300,000 + \$40,000 - \$8,000). Polar charged the truck to Year 1 expense, so that correction belongs to Year 1 and reaches the comparative statements through opening retained earnings.
 
 Restatement presents each period as if the truck had been capitalized from the start. Year 2 should have recorded \$40,000 ÷ 5 = \$8,000 of depreciation, so restated Year 2 net income is \$300,000 - \$8,000 = \$292,000. Year 1 is not presented, so its effect (\$40,000 of expense removed, less \$8,000 of depreciation) increases retained earnings at January 1, Year 2, by \$32,000.
+
+```drawing
+id: FIG-FAR-01416
+# Year 2 should have had its share of the truck
+text: Columns. Year 1: $40,000 (Expense as recorded), $8,000 (Depreciation it should have had). Year 2: $0 (Expense as recorded), $8,000 (Depreciation it should have had).
+columns h=340 $
+- (legend) gray Expense as recorded
+- (legend) green Depreciation it should have had
+- Year 1 | 40000 | 8000
+- Year 2 | 0 | 8000
+[phone]
+table Expense | As recorded | Corrected
+- Year 1 | $40,000 | $8,000
+- Year 2 | 0 | __8,000__
+```
 
 </MultipleChoice>
 
@@ -949,6 +1162,17 @@ In December, Year 1, Bear Co. collected \$36,000 from customers for training tha
 
 Cash collected before the service is given is unearned revenue, a liability. Bear recorded revenue instead, so Year 1 revenue was \$36,000 too high and current liabilities at December 31, Year 1, were \$36,000 too low, which overstates working capital. Bear earned the \$36,000 in February, Year 2, but had nothing left to record, so Year 2 net income is \$36,000 too low. By the end of Year 2, the two years offset each other in retained earnings.
 
+```drawing
+id: FIG-FAR-01417
+# The $36,000 was owed until the training was given
+text: A timeline. December: Customers pay. December 31: Year 1 ends. February, Year 2: Bear gives the training. A period: Unearned revenue: a liability.
+timeline 0..3
+- 0 w=380 December ;; Customers pay
+- 1 w=380 December 31 ;; Year 1 ends
+- 3 w=380 February, Year 2 ;; Bear gives the training
+- span green 0..3 Unearned revenue: a liability
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01540">
@@ -973,6 +1197,21 @@ By what amount was Panda's retained earnings at December 31, Year 2, understated
   > This restores the equipment's full cost and ignores the \$24,000 of depreciation that Years 1 and 2 should have had.
 
 Sort the errors by whether they reverse within two years. The low inventory count made Year 1 income \$12,000 too low and Year 2 income \$12,000 too high. The missing commissions made Year 1 income \$8,000 too high and Year 2 income \$8,000 too low. Both are gone from retained earnings once Year 2 is closed. The equipment made Year 1 income \$48,000 too low (\$60,000 of expense instead of \$12,000) and Year 2 income \$12,000 too high, so retained earnings at December 31, Year 2, is still \$36,000 too low.
+
+```drawing
+id: FIG-FAR-01418
+# Two errors reverse, and the equipment stays
+text: A table. Inventory, Year 1: -$12,000; Year 2: +$12,000; After two years: $0. Commissions, Year 1: +8,000; Year 2: -8,000; After two years: 0. Equipment, Year 1: -$48,000; Year 2: +$12,000; After two years: -$36,000.
+table Effect on income | Year 1 | Year 2 | After two years
+- Inventory | -$12,000 | +$12,000 | $0
+- Commissions | +8,000 | -8,000 | 0
+- (total) Equipment | -$48,000 | +$12,000 | __-$36,000__
+[phone]
+table Retained earnings | Year 1 | Year 2
+- Inventory | -$12,000 | $0
+- Commissions | +8,000 | 0
+- (total) Equipment | -$48,000 | __-$36,000__
+```
 
 </MultipleChoice>
 
@@ -1061,6 +1300,17 @@ Dr. Income tax refund receivable[a] 5,000
     Cr. Wages expense[x] 20,000
 ```
 
+```drawing
+id: FIG-FAR-01419
+# A closed year is fixed after tax, and an open one before
+text: Bars to compare. Year 1 is closed: $15,000 (retained earnings) and $5,000 (tax refund). Year 2 is open: $20,000 (wages expense).
+stack max=20000 Year 1 is closed
+- green 15000 $15,000 ;; Retained earnings
+- gray 5000 $5,000 ;; Tax refund
+stack max=20000 Year 2 is open
+- green 20000 $20,000 ;; Wages expense
+```
+
 </MultipleChoice>
 
 #### When a New Error Comes in Each Year {/* #when-a-new-error-comes-in-each-year */}
@@ -1111,6 +1361,19 @@ Grizzly Inc. never accrues the wages that its employees have earned but not been
   > This removes Year 2's wages from Year 3 expense but does not add the \$17,000 that employees had earned by the end of Year 3.
 
 Each year-end brings a new error while the last one reverses, so a year's income is off by the change in the error. In Year 3, the wages paid in January overstate expense by \$22,000, and the wages left out in December understate it by \$17,000. Correct net income is \$300,000 + \$22,000 - \$17,000 = \$305,000. The \$14,000 at the end of Year 1 affected only Years 1 and 2. Retained earnings at December 31, Year 3, is off by the \$17,000 that is still missing from liabilities.
+
+```drawing
+id: FIG-FAR-01420
+# Each year pays for the wages of the year before
+text: A timeline. $22,000 left out: Charged to Year 3 by mistake. $17,000 left out: Should be in Year 3. Year 3: $300,000 + $22,000 - $17,000 = $305,000.
+timeline 0..3 pad=0
+- year gray 0..1 Year 2
+- year green 1..2 Year 3
+- year gray 2..3 Year 4
+- 1 w=480 $22,000 left out ;; Charged to Year 3 by mistake
+- 2 w=480 $17,000 left out ;; Should be in Year 3
+small Year 3: $300,000 + $22,000 - $17,000 = $305,000.
+```
 
 </MultipleChoice>
 
@@ -1188,6 +1451,18 @@ On January 1, Year 4, Grizzly Inc. changed from LIFO to FIFO. FIFO inventory was
 
 In the year of a change in principle, the notes give its effect on net income for the current period as well as for each earlier period presented. So Grizzly works out Year 4 on LIFO one last time. A year's effect is the change in the inventory difference during the year: \$110,000 - \$70,000 = \$40,000 less cost of goods sold, or \$40,000 × (1 - 0.25) = \$30,000 more net income. On LIFO, Year 4 net income would have been \$370,000.
 
+```drawing
+id: FIG-FAR-01421
+# Year 4's part is the growth in the difference
+text: Bars to compare. FIFO over LIFO at December 31, Year 3: $70,000. FIFO over LIFO at December 31, Year 4: $70,000 (earlier years) and $40,000 (Year 4, before tax). Less tax at 25%, Year 4's part is $30,000.
+stack max=110000 FIFO over LIFO at December 31, Year 3
+- gray 70000 $70,000
+stack max=110000 FIFO over LIFO at December 31, Year 4
+- gray 70000 $70,000 ;; Earlier years
+- green 40000 $40,000 ;; Year 4, before tax
+small Less tax at 25%, Year 4's part is $30,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01544">
@@ -1228,6 +1503,24 @@ On January 1, Year 1, Kodiak Corp. bought a machine for \$300,000, with an eight
 
 The change in method is a change in estimate effected by a change in principle, and the new useful life is a change in estimate, so both are applied prospectively. The sum of the years' digits for eight years is 36, so depreciation was \$288,000 × 8/36 = \$64,000 in Year 1 and \$288,000 × 7/36 = \$56,000 in Year 2, leaving a book value of \$180,000. Year 3 depreciation is (\$180,000 - \$12,000) ÷ (6 - 2) = \$42,000.
 
+```drawing
+id: FIG-FAR-01422
+# The last $168,000 is spread over the four years left
+text: Columns. Year 1: $64,000. Year 2: $56,000. Year 3: $42,000. Year 4: $42,000. Year 5: $42,000. Year 6: $42,000.
+columns h=360 $
+- gray Year 1 | 64000
+- gray Year 2 | 56000
+- green Year 3 | 42000
+- green Year 4 | 42000
+- green Year 5 | 42000
+- green Year 6 | 42000
+[phone]
+table Depreciation | Amount
+- Year 1, at 8/36 | $64,000
+- Year 2, at 7/36 | 56,000
+- Years 3 to 6, each year | __42,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00613">
@@ -1245,6 +1538,26 @@ On January 1, Year 3, Grizzly Inc. changed from weighted-average to FIFO, under 
 
 A change in principle is applied retrospectively, so Year 2 is restated as if FIFO had always been used. Higher FIFO ending inventory lowers Year 2 cost of goods sold by \$55,000, and higher FIFO beginning inventory raises it by \$40,000, so Year 2 pretax income rises by \$15,000 and net income by \$11,250, to \$511,250. The profit-sharing payments are an indirect effect of the change: they are not restated, and any effect on them is recognized in Year 3, the period of change.
 
+```drawing
+id: FIG-FAR-01423
+# Year 2 gets only the change in the difference
+text: A running total: On average cost, $500,000; ending inventory, plus $55,000; beginning inventory, minus $40,000; tax at 25%, minus $3,750; on FIFO, $511,250.
+bridge h=360 min=450000 $
+- (start) On average // cost | 500000
+- Ending // inventory | +55000
+- Beginning // inventory | -40000
+- Tax at 25% | -3750
+- (total) On FIFO | 511250
+small The columns start at $450,000.
+[phone]
+table | Amount
+- On average cost | $500,000
+- Ending inventory | 55,000
+- Beginning inventory | (40,000)
+- Tax at 25% | (3,750)
+- (total) On FIFO | $511,250
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00614">
@@ -1261,6 +1574,18 @@ Bear Co. made each of the following accounting changes in Year 2. Which of them 
   > Gaining significant influence through more ownership is not a change in reporting entity. The equity method applies from the date the investment qualifies, with no restatement.
 
 Changes in principle, changes in reporting entity, and error corrections all reach back into prior periods. Adopting the equity method because ownership increased is none of these: the entity being reported on is the same, and nothing earlier was wrong. Bear applies the equity method prospectively, from the date its investment qualifies.
+
+```drawing
+id: FIG-FAR-01424
+# The equity method starts when the stake qualifies
+text: A timeline. Stake reaches 25%. A period: A new principle or entity, or an error. A period: The equity method.
+timeline 0..2 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- 1.4 w=520 Stake reaches 25%
+- span gray 0..2 A new principle or entity, or an error
+- span green row=2 1.4..2 The equity method
+```
 
 </MultipleChoice>
 
@@ -1287,6 +1612,23 @@ Dr. Prepaid insurance[a] 5,000
     Cr. Retained earnings[e] 40,000
 ```
 
+```drawing
+id: FIG-FAR-01425
+# What the cash basis left out of the books
+text: A running total: Accounts receivable, $60,000; prepaid insurance, plus $5,000; accrued wages, minus $25,000; retained earnings, $40,000.
+bridge h=360 $
+- (start) Accounts // receivable | 60000
+- Prepaid // insurance | +5000
+- Accrued // wages | -25000
+- (total) Retained // earnings | 40000
+[phone]
+table | Amount
+- Accounts receivable | $60,000
+- Prepaid insurance | 5,000
+- Accrued wages | (25,000)
+- (total) Retained earnings | $40,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00616">
@@ -1303,6 +1645,18 @@ On December 1, Year 1, Bear Co. paid \$24,000 for a year of warehouse rent begin
   > Year 2 income is overstated, but retained earnings is not. The \$22,000 understatement of Year 1 income and the \$22,000 overstatement of Year 2 income cancel by the end of Year 2.
 
 Only \$2,000 of the rent, for December, belongs to Year 1, so Year 1 expense was overstated by \$22,000, understating Year 1 net income and retained earnings. The other \$22,000 belongs to Year 2, which recorded none of it, so Year 2 net income is overstated by \$22,000. The two effects counterbalance, and retained earnings at December 31, Year 2, is correct.
+
+```drawing
+id: FIG-FAR-01426
+# Eleven of the twelve months belong to Year 2
+text: A timeline. December 1: Pays $24,000. December 31: $2,000 is Year 1's. November 30. A period: . A period: Year 2: $22,000 that it never recorded.
+timeline 0..12
+- 0 w=340 December 1 ;; Pays $24,000
+- 1 ^ w=420 December 31 ;; $2,000 is Year 1's
+- 12 w=340 November 30
+- span gray 0..1
+- span green 1..12 Year 2: $22,000 that it never recorded
+```
 
 </MultipleChoice>
 

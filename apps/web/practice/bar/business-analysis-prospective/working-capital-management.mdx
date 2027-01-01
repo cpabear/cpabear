@@ -27,6 +27,18 @@ Polar Inc. has current assets of \$900,000: cash of \$250,000, accounts receivab
 
 Before the payment, the current ratio is \$900,000 ÷ \$1,200,000 = 0.75, and working capital is a negative \$300,000. After it, current assets are \$750,000 and current liabilities \$1,050,000, so the ratio is 0.71, while working capital stays at a negative \$300,000. Paying a current liability with cash raises a ratio above 1.0 and lowers a ratio below 1.0. Here current liabilities exceed current assets, so the \$150,000 is a larger share of the numerator than of the denominator, and the ratio falls. The long-term debt is not a current liability and does not enter the ratio.
 
+```drawing
+id: FIG-BAR-00921
+# The same $150,000 takes a bigger bite of the assets
+text: Bars to compare. Current assets: $900,000: $750,000 left and A sixth. Current liabilities: $1,200,000: $1,050,000 left and An eighth.
+stack max=1200000 Current assets: $900,000
+- gray 750000 $750,000 left
+- green 150000 A sixth
+stack max=1200000 Current liabilities: $1,200,000
+- gray 1050000 $1,050,000 left
+- green 150000 An eighth
+```
+
 </MultipleChoice>
 
 ## Two Decisions: How Much to Hold and How to Finance It {/* #two-decisions-how-much-to-hold-and-how-to-finance-it */}
@@ -57,6 +69,25 @@ Kodiak follows the matching (hedging) strategy. Its fixed assets total \$12,000,
 
 Permanent current assets are the level Kodiak never drops below, \$6,000,000, and under matching they are financed, along with the fixed assets, by long-term debt and equity. Only the seasonal excess is borrowed short term: \$0, \$1,200,000, \$3,600,000, and \$1,200,000 in the four quarters, a total of \$6,000,000 and an average of \$1,500,000. The borrowing is self-liquidating: it rises with the build-up and is repaid as the season's inventory is sold and collected.
 
+```drawing
+id: FIG-BAR-00922
+# The bank lends only the part above the floor
+text: A chart of Kodiak's current assets by quarter: $6,000,000, $7,200,000, $9,600,000, and $7,200,000. The first $6,000,000 is always there. Only the part above it, which is zero, $1,200,000, $3,600,000, and $1,200,000, is borrowed from the bank, $1,500,000 on average.
+chart h=460 x=1..4 y=0..12:4 $ xt="1 First quarter, 2 Second, 3 Third, 4 Fourth"
+- area green 1,6 2,7.2 3,9.6 4,7.2 4,6 at=2.62,7.2 ;; Bank borrowing
+- hline dark 6
+- note 1.1,3 ;; Permanent: long-term money
+- line green 1,6 2,7.2 3,9.6 4,7.2
+small Current assets, in millions
+[phone]
+chart h=480 x=1..4 y=0..12:4 $ xt="1 First, 2 Second, 3 Third, 4 Fourth"
+- area green 1,6 2,7.2 3,9.6 4,7.2 4,6 at=2.72,7.1 ;; Bank
+- hline dark 6
+- note 1.1,3 ;; Long-term money
+- line green 1,6 2,7.2 3,9.6 4,7.2
+small Current assets by quarter, in millions
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01420">
@@ -73,6 +104,17 @@ Panda Industries finances its assets under the matching (hedging) principle. Whi
   > The receivables Panda carries even in its slowest month are a permanent current asset, financed with long-term funds.
 
 The matching principle finances each asset with money of similar maturity. Fixed assets and permanent current assets, the level Panda never drops below even in its slowest month, are financed with long-term debt and equity. Temporary (seasonal) current assets, such as the inventory Panda builds through the summer for holiday orders, are financed with short-term borrowing that is repaid as that inventory is sold and collected: a self-liquidating loan. Being a current asset is not enough to call for short-term financing; what matters is whether the need is temporary.
+
+```drawing
+id: FIG-BAR-00923
+# A loan for holiday inventory pays itself back
+text: A timeline. Summer: Borrows and builds. Holidays: Sells the inventory. New year: Collects and repays. A period: The bank loan.
+timeline 0..8
+- 1 w=360 Summer ;; Borrows and builds
+- 4.5 w=360 Holidays ;; Sells the inventory
+- 7 w=360 New year ;; Collects and repays
+- span green 1..7 The bank loan
+```
 
 </MultipleChoice>
 
@@ -149,6 +191,18 @@ Under an aggressive working capital strategy, Kodiak Partners would finance \$3,
   > Permanent current assets are replaced as they are sold, so they never free cash to repay the notes. Kodiak would owe \$3,000,000 even at its seasonal low.
 
 Seasonal borrowing is self-liquidating: the season's inventory is sold and collected, and the cash repays the loan, so under matching the borrowing falls to zero each year. Notes that fund permanent current assets have no such source of repayment, because the business always needs that level of inventory and receivables. If the bank declines to renew, Kodiak must find long-term funds in a hurry or shrink the business. Interest rate, operating, and covenant risk are the aggressive plan's other risks, but none of them is refinancing risk.
+
+```drawing
+id: FIG-BAR-00924
+# The need goes on, and the loan keeps ending
+text: A timeline. Day 0: Borrows. Day 90: Must renew. Day 180: Must renew. Day 270: Must renew. A period: Assets that Kodiak always needs.
+timeline 0..360
+- 0 w=300 Day 0 ;; Borrows
+- 90 w=300 Day 90 ;; Must renew
+- 180 w=300 Day 180 ;; Must renew
+- 270 w=300 Day 270 ;; Must renew
+- span gray 0..360 Assets that Kodiak always needs
+```
 
 </MultipleChoice>
 
@@ -285,6 +339,16 @@ Grizzly Inc. deposits customer payments at six regional banks, and each account 
 
 Concentration banking gathers deposits from many local or regional accounts into one central account each day, by automated transfer. The regional accounts no longer need to hold idle balances, so the cash freed can be invested or used to repay borrowing, and the treasurer has one balance to invest and one to borrow against. It works on balances already deposited. A lockbox is what cuts mail time, and zero-balance accounts, on the payment side, keep disbursement accounts empty until checks are presented.
 
+```drawing
+id: FIG-BAR-00925
+# Each tool works at its own point in the trip
+text: A timeline. A customer mails a check: Lockbox. It sits in six banks: Concentration banking. Grizzly pays its bills: Zero-balance accounts.
+timeline 0..2
+- 0 w=460 A customer mails a check ;; Lockbox
+- 1 w=460 It sits in six banks ;; __Concentration banking__
+- 2 w=460 Grizzly pays its bills ;; Zero-balance accounts
+```
+
 </MultipleChoice>
 
 ## Comparing After-Tax Yields {/* #comparing-after-tax-yields */}
@@ -305,5 +369,17 @@ Sun Bear Sporting has \$1,000,000 of surplus cash to invest for six months. It c
   > This is 3.6% ÷ 5.0%, the share of the taxable yield that the fund pays. The break-even tax rate is 1 minus that ratio.
 
 The two investments earn the same after tax when 5.0% × (1 - tax rate) = 3.6%. Then 1 - tax rate = 3.6 ÷ 5.0 = 0.72, and the tax rate is 28%. Above 28%, tax takes more of the commercial paper's yield, and the fund comes out ahead. At Sun Bear's 21% rate, the commercial paper is the better choice: 3.95% after tax, or \$19,750 over six months on \$1,000,000, against \$18,000 from the fund. Equivalently, the fund's taxable-equivalent yield at 21% is 3.6% ÷ 0.79 = 4.56%, below the commercial paper's 5.0%.
+
+```drawing
+id: FIG-BAR-00926
+# The two yields meet at a 28% tax rate
+text: A line chart of yield after tax by income tax rate. The commercial paper's falls from 5.0% with no tax to 3.0% at a 40% rate. The fund's stays at 3.6%. At Sun Bear's 21% rate the paper still earns more, 3.95%, and at 28% the two are equal.
+chart h=480 x=0..40 y=0..6:2 % xt="0 No tax, 21 21%, 28 28%, 40 40%" left=90
+- line gray 0,5 40,3 at=8,5.4 ;; Commercial paper
+- line green 0,3.6 40,3.6 at=3,2.5 ;; Tax-exempt fund
+- dot dark 21,3.95 at=21.5,4.6 ;; 3.95%
+- dot green 28,3.6 at=28.4,2.7 ;; Equal
+small What is left after tax, by the income tax rate
+```
 
 </MultipleChoice>

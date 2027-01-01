@@ -65,6 +65,19 @@ At Kodiak Corp., a mailroom clerk lists customer checks, the cashier deposits th
 
 Each cash receipts control covers a different point in the flow. Listing and endorsing checks on arrival makes any check that goes missing afterward visible, and comparing the list with the deposit and with the postings catches checks diverted or misposted after they are listed. A check taken before it is listed leaves no trace in the list, the deposit, the postings, or the bank's records, so every comparison among them agrees. The one record that still shows the problem is the customer's own account, which the payment never reached. Statements sent by someone outside receivables, with customers' questions going to that person, bring out exactly that kind of payment.
 
+```drawing
+id: FIG-AUD-01549
+# Every office record agrees, and the customer knows better
+text: A timeline. Mail opened: $4,800 pocketed. List. Deposit. Postings. Statement: "I already paid that". A period: All agree without it.
+timeline 0..4 pad=50
+- 0 w=300 Mail opened ;; $4,800 pocketed
+- 1 w=230 List
+- 2 w=230 Deposit
+- 3 w=230 Postings
+- 4 w=330 __Statement__ ;; "I already paid that"
+- span gray 1..3.3 All agree without it
+```
+
 </MultipleChoice>
 
 ## What Each Cash Control Stops {/* #what-each-cash-control-stops */}
@@ -107,6 +120,24 @@ Honey Entertainment's prenumbered tickets cost \$8 each. A cashier begins a shif
 
 Prenumbered tickets say how much cash there should be. Count the tickets sold, including both the first and the last number: 2,430 - 2,051 + 1 = 380. At \$8 each, that is \$3,040. The cash turned in, less the change fund, is \$2,992, so \$48 is missing, the price of 6 tickets. The figure does not say what happened, but it puts the question to somebody on the same day. The control works only when someone other than the cashier accounts for the ticket numbers.
 
+```drawing
+id: FIG-AUD-01550
+# The tickets say how much cash there should be
+text: A running total: 380 tickets at $8, $3,040; change fund, plus $100; short, minus $48; turned in, $3,092.
+bridge h=360 min=2900 $
+- (start) 380 tickets // at $8 | 3040
+- Change fund | +100
+- __Short__ | -48
+- (total) Turned in | 3092
+small The columns start at $2,900.
+[phone]
+table | Amount
+- 380 tickets at $8 | $3,040
+- Change fund | 100
+- __Short__ | (48)
+- (total) Turned in | $3,092
+```
+
 </MultipleChoice>
 
 ## Controls in the Payroll Process {/* #controls-in-the-payroll-process */}
@@ -127,6 +158,22 @@ At Grizzly Inc., human resources approves pay rates, but payroll clerks can also
   > The bank paid exactly what payroll sent, so the reconciliation shows no difference.
 
 Payroll's two main risks are paying people who do not work for the entity and paying the wrong amount. The amount depends on hours and rates. Supervisors' approval addresses the hours. HR's approval of rates and its exclusive control of the master file address the rates, and a review of the master file's change log by someone outside payroll detects a rate change that went around HR. Grizzly's design is already weak, since payroll can change the file it pays from, so the change-log review is the control that would catch the clerk. A department manager's review of each pay run's register for her own staff could also notice an unusual amount after the fact.
+
+```drawing
+id: FIG-AUD-01551
+# The hours were right, and the rate was not
+text: A table. On the register, Hours: All were worked; Rate: $31, not $24. Who should approve it, Hours: Supervisors; Rate: Human resources. Did they?, Hours: Yes; Rate: No. What finds that, Hours: Nothing to find; Rate: The change log.
+table The friend's pay | Hours | Rate
+- On the register | All were worked | __=yellow $31, not $24__
+- Who should approve it | Supervisors | Human resources
+- Did they? | Yes | No
+- What finds that | Nothing to find | __The change log__
+[phone]
+table The pay | Hours | Rate
+- On the register | Worked | __=yellow $31, not $24__
+- Approved by | Supervisors | Nobody
+- What finds it | No need | __The change log__
+```
 
 </MultipleChoice>
 
@@ -149,6 +196,19 @@ Kodiak Partners pays its plant workers by paper check. Checks that nobody picks 
 
 A paycheck that nobody claims may belong to a worker who is ill or away, or to one who has left or never existed. The person who prepared it is the wrong person to find out, because a clerk who added a fictitious employee needs only to get the check back. Unclaimed checks go to someone outside payroll, who holds them and looks into the reason. The assertion at risk is occurrence: pay recorded for work that nobody did.
 
+```drawing
+id: FIG-AUD-01552
+# Only someone outside payroll will ask about the check
+text: A table. A worker who is away, Back to the clerk: It waits; Held outside payroll: It waits. A worker who was invented, Back to the clerk: The clerk can keep it; Held outside payroll: Someone finds out.
+table Nobody claims the check of | Back to the clerk | Held outside payroll
+- A worker who is away | It waits | It waits
+- A worker who was invented | __=yellow The clerk can keep it__ | __Someone finds out__
+[phone]
+table Check of | Back to clerk | Held outside
+- A worker who is away | Waits | Waits
+- An invented worker | __=yellow Kept__ | __Found out__
+```
+
 </MultipleChoice>
 
 ## Controls in the Inventory and Production Process {/* #controls-in-the-inventory-and-production-process */}
@@ -169,6 +229,21 @@ At Polar Inc., the storekeeper has custody of the raw materials storeroom and al
   > Variance analysis can point to wrong quantities charged to production, but it is broad and indirect, and it does nothing about a storekeeper who can make the records agree with what is on hand.
 
 In the inventory and production process, each movement of goods should be authorized and recorded, and the records should be kept apart from the goods. The perpetual records are kept by people without custody of the goods, people independent of both compare them with physical counts, and differences are investigated and approved before the records are adjusted. A shortage then becomes a difference that someone else must explain. Polar's storekeeper holds the goods, keeps the records, and takes the count, so she could take materials and adjust the records to match what is left. The lock keeps others out but not her.
+
+```drawing
+id: FIG-AUD-01553
+# The storekeeper does all three jobs, and needs only one
+text: A table. Holds the materials, Now: Storekeeper; Better: Storekeeper. Keeps the records, Now: Storekeeper; Better: Accounting. Counts, Now: Storekeeper; Better: Someone independent.
+table Job | Now | Better
+- Holds the materials | Storekeeper | Storekeeper
+- Keeps the records | Storekeeper | __Accounting__
+- Counts | Storekeeper | __Someone independent__
+[phone]
+table Job | Now | Better
+- Holds goods | Storekeeper | Storekeeper
+- Keeps records | Storekeeper | __Accounting__
+- Counts | Storekeeper | __A third person__
+```
 
 </MultipleChoice>
 

@@ -5211,5 +5211,3473 @@
   "mop-bucket": {
     "shape": "square",
     "shows": "One green mop with white strings standing in a gray cleaning bucket on small wheels, on a small tile, green over brown."
+  },
+  "costing-crossroads": {
+    "shape": "square",
+    "shows": "Three identical white machine parts on a tile, each with a blank green price tag on a string, and the three tags are clearly of different sizes: small, middle, and large."
+  },
+  "machine-setup": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green work apron changes a heavy part on a charcoal press machine with a big wrench, with two other machine parts lying ready on the floor beside it."
+  },
+  "custom-vs-standard": {
+    "shape": "square",
+    "shows": "At the left a neat row of five identical plain gray mugs, and at the right one single ornate green mug with a fancy handle and a raised pattern, all standing on a long wooden board."
+  },
+  "demanding-customer": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A polar bear in a green scarf stands at a shop counter piled high with opened and returned boxes, and a brown bear shopkeeper in a gray apron behind the counter holds up one more box."
+  },
+  "inventory-buildup": {
+    "shape": "square",
+    "shows": "A short conveyor belt pours many white boxes onto a big growing pile at its end, while one single green box stands apart at the far side on a small hand truck, on a small tile, green over brown."
+  },
+  "wool-and-nylon": {
+    "shape": "square",
+    "shows": "One thick knitted gray wool jacket and one smooth shiny green nylon jacket of the same cut, side by side on two wooden tailor's stands."
+  },
+  "chair-and-coins": {
+    "shape": "square",
+    "shows": "One simple wooden chair standing on one pan of a big charcoal balance scale, with stacks of plain silver coins on the other pan, in balance."
+  },
+  "materials-labor-overhead": {
+    "shape": "square",
+    "shows": "Three things in a row on a tile: a stack of wooden boards, a pair of green work gloves, and a small gray electric meter with a round dial and no numbers."
+  },
+  "cost-flow-bins": {
+    "shape": "square",
+    "shows": "Three open wooden bins in a row, joined by two short chutes: the first holds raw wooden boards, the second holds half-built green stools, and the third holds finished green stools."
+  },
+  "maintenance-cart": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in green overalls pushes a small gray cart with a toolbox, an oil can, and a wrench on it past a big charcoal machine."
+  },
+  "mixing-tank": {
+    "shape": "square",
+    "shows": "One big round steel mixing tank with a paddle and a glass front, half full of green liquid, with a pipe coming in at the top and a tap at the bottom that fills a white pail."
+  },
+  "spoiled-units": {
+    "shape": "square",
+    "shows": "A green waste bin with three cracked white ceramic bowls in it, beside a neat stack of five perfect white bowls, on a tile."
+  },
+  "sawdust-by-product": {
+    "shape": "square",
+    "shows": "A big round wooden log on a charcoal saw bench with two neat thick boards beside it, and one small sack of sawdust with a green tie at the foot of the bench."
+  },
+  "statement-detective": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green vest sits at a desk with three white report pages spread out, holds a green pencil, and looks from one page to the other with a thoughtful face."
+  },
+  "slowing-runner": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green running shirt jogs up a path of three steps, where each step is lower than the one before it."
+  },
+  "ratio-toolbox": {
+    "shape": "square",
+    "shows": "An open green toolbox with four neat trays, each tray with one different tool in it: a ruler, a pair of pliers, a tape measure, and a spirit level."
+  },
+  "old-and-new-stock": {
+    "shape": "square",
+    "shows": "A tall warehouse shelf with old dusty gray boxes at the bottom and bright new green boxes at the top, with a small ladder beside it, on a tile."
+  },
+  "frozen-desserts": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a white apron and a green cap stands behind an open ice cream freezer with six tubs in it, and holds up a scoop with one white ball of ice cream."
+  },
+  "missing-invoice": {
+    "shape": "square",
+    "shows": "A row of seven white paper slips pegged on a wooden rail in order, with one clear empty gap in the middle where one slip is missing, marked by an empty green peg."
+  },
+  "recipe-yield": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a white apron and a green scarf weighs flour on a kitchen scale, with a bowl of batter, a wooden spoon, and a tray with a few finished muffins on the counter."
+  },
+  "two-product-display": {
+    "shape": "square",
+    "shows": "A plain gray cooler box and a bigger, sturdy green cooler box with wheels, side by side on a low wooden display stand."
+  },
+  "market-pie-growing": {
+    "shape": "square",
+    "shows": "One big round pie in a dish with one green slice, and behind it a smaller round pie with a green slice of the same width, on a wooden table."
+  },
+  "rookie-crew": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a brand new green hard hat puzzles over a half-built crooked wooden frame, while a giant panda in a gray work vest points at the plan on a small stand."
+  },
+  "stripped-layers": {
+    "shape": "square",
+    "shows": "A big wooden nesting doll without a face opened in halves, with three smaller plain gray shells lying beside it and a small solid green doll left standing in the middle."
+  },
+  "net-debt-balance": {
+    "shape": "square",
+    "shows": "A tall stack of gray paper bills of debt tied with string on a tile, with a smaller stack of green banknotes placed right against it that covers part of its height."
+  },
+  "one-off-storm": {
+    "shape": "square",
+    "shows": "Five small green potted plants in a row on a wooden board, all alike, except that the third one lies knocked over with its soil spilled."
+  },
+  "same-store-shop": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green apron stands at the open door of the same small white shop and turns a small clicker counter in its paw as two shopping baskets stand by the door."
+  },
+  "worker-and-machine": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green work shirt stands beside a tall charcoal robot arm, and both put white caps on a row of bottles on a shared bench."
+  },
+  "height-chart-rivals": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a green sweater and a giant panda in a gray sweater stand back to back beside a tall wooden measuring stick, and compare their heights."
+  },
+  "half-used-plant": {
+    "shape": "square",
+    "shows": "A small factory hall seen from above with the roof cut off: four machines in a row, two of them bright green and working, two of them gray and covered with white dust sheets."
+  },
+  "plan-on-the-table": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a green sweater and a giant panda in a charcoal jacket stand over a long table with an unrolled plan, small white building models, and a pencil."
+  },
+  "april-production": {
+    "shape": "square",
+    "shows": "A pallet with a big stack of green cooler boxes, and beside it a low shelf with two more of them kept in reserve, on a tile."
+  },
+  "short-month-loan": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in a charcoal suit and a green tie hands a small bag of coins over a counter to a brown bear in a green sweater, who holds an empty cash box open."
+  },
+  "dotted-trend": {
+    "shape": "square",
+    "shows": "Four solid green columns that rise from left to right on a gray slab, and after them two more, still taller columns made only of thin white wire."
+  },
+  "winter-and-summer-sales": {
+    "shape": "square",
+    "shows": "One tile split down the middle: on the left snow with a green sled and a pine tree, on the right grass with a white garden chair and a potted plant."
+  },
+  "learning-to-build": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green apron sits on the ground and puts together a small wooden stool, beside a short row of three finished wooden stools. No floor, no platform, and no tile under them."
+  },
+  "plan-stress-test": {
+    "shape": "square",
+    "shows": "A small white model bridge on two wooden blocks, with a heavy gray weight hanging from its middle on a hook and a green measuring dial beside it."
+  },
+  "preferred-first": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "brown"
+    ],
+    "shows": "A giant panda with a green ribbon rosette on its jacket takes the first plate at a buffet table, and a brown bear in a gray sweater waits behind it with an empty plate."
+  },
+  "covenant-tripwire": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green jacket steps very carefully toward a thin green rope that is stretched knee-high between two gray posts."
+  },
+  "convertible-pod": {
+    "shape": "square",
+    "shows": "A green sports car without any logo whose folding roof is half open, standing on a tile."
+  },
+  "own-pocket-first": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a gray suit jacket pulls green banknotes from its own inside pocket, with a closed gray bank counter window behind it."
+  },
+  "cold-snap-jackets": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear and a giant panda, both shivering a little in the snow, reach for the last thick green jacket on a clothes rack that stands outdoors."
+  },
+  "bread-or-yacht": {
+    "shape": "square",
+    "shows": "A plain loaf of bread and a bottle of milk on a small wooden tray at the left, and a shiny white toy yacht with a green stripe on a stand at the right."
+  },
+  "melting-banknotes": {
+    "shape": "square",
+    "shows": "A neat stack of green banknotes made of ice, half melted into a pale puddle on a tile, beside a solid small brick house that is untouched."
+  },
+  "zero-coupon-wait": {
+    "shape": "square",
+    "shows": "A long straight wooden path of gray stepping stones, empty all the way, with one big green gift-wrapped chest at its far end."
+  },
+  "rush-special-order": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "brown"
+    ],
+    "shows": "A giant panda in a green jacket points at a big order slip of plain gray lines, and a brown bear in a work apron looks back at an empty half of its workshop bench."
+  },
+  "rate-finder": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green vest turns a big round dial on a charcoal safe-like machine, with its ear close to it and a pencil behind the ear."
+  },
+  "payback-hole": {
+    "shape": "square",
+    "shows": "A round hole in a small tile of earth that is being filled, with a green shovel and a wheelbarrow of silver coins beside it, the hole nearly full of coins."
+  },
+  "manager-says-no": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in a charcoal suit shakes its head and holds up one paw to turn down a small green model machine that a brown bear in a gray sweater offers on a tray."
+  },
+  "make-or-buy": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green apron stands at a workbench with tools and a half-made wooden toy in one paw, and looks at a closed delivery box with the same toy finished on top of it."
+  },
+  "lease-or-buy-van": {
+    "shape": "square",
+    "shows": "Two identical white vans side by side on a tile, one with a big green gift bow on its roof, the other with a blank hanging rental tag on its door handle."
+  },
+  "alpha-beta-plans": {
+    "shape": "square",
+    "shows": "Two small garden beds side by side in wooden frames: the left with a few short ready plants, the right with low sprouts in front and very tall green plants at its back."
+  },
+  "easier-credit": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "brown"
+    ],
+    "shows": "A giant panda shopkeeper in a green apron opens a low wooden gate wide for a brown bear with an empty shopping cart."
+  },
+  "slow-moving-stock": {
+    "shape": "square",
+    "shows": "A tall gray warehouse rack full of boxes with a small green snail sitting on the lowest box, on a tile."
+  },
+  "daily-small-deliveries": {
+    "shape": "square",
+    "shows": "Three small green delivery vans in a row at an open loading door, each with only one single box in its open back."
+  },
+  "automate-question": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green hard hat stands between a long row of wooden hand tools on a bench and a shiny new charcoal robot arm, and scratches its head."
+  },
+  "cooler-assembly-line": {
+    "shape": "square",
+    "shows": "A short automated line with two charcoal robot arms over a conveyor belt, which carries three green cooler boxes, the first without a lid and the others with white lids."
+  },
+  "shrinking-future-savings": {
+    "shape": "square",
+    "shows": "Five silver coins standing in a row on a tile that goes back into the distance, each one clearly smaller and paler than the one in front of it."
+  },
+  "sales-mix-bundle": {
+    "shape": "square",
+    "shows": "A wooden crate with three small green cooler boxes and two big white cooler boxes packed tightly together and tied with one strap."
+  },
+  "mix-shift-recession": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a gray coat puts a big expensive cooler box back on a shop shelf and takes a small plain green one instead."
+  },
+  "safety-margin-cliff": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green jacket walks along a grassy path, well back from the edge of a low cliff that is marked with a white rope fence."
+  },
+  "storm-or-sail": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green raincoat steers a small white sailing boat, with a dark gray cloud at one side of the sail and a clear patch with a small green island at the other."
+  },
+  "slow-and-fast-fuse": {
+    "shape": "square",
+    "shows": "Two round gray alarm clocks without numbers, one with a small rabbit figure on top and one with a small green tortoise figure on top, on a small tile, green over brown."
+  },
+  "cost-of-fence": {
+    "shape": "square",
+    "shows": "A small wooden chicken coop with a huge thick stone wall around it that is far too big for it, with a little green gate in the wall."
+  },
+  "rainy-day-water-tank": {
+    "shape": "square",
+    "shows": "A round gray water tank on wooden legs with a green tap, beside a small dry garden bed with a few plants."
+  },
+  "what-if-weather": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green sweater stands at an open door and holds an umbrella in one paw and sunglasses in the other, as it looks up at the sky."
+  },
+  "one-slider-at-a-time": {
+    "shape": "square",
+    "shows": "A white mixing desk with five sliders, four of them locked in place with small gray clips and one green slider pushed up, on a small tile, green over brown."
+  },
+  "tipping-point": {
+    "shape": "square",
+    "shows": "A big gray boulder balanced exactly on the sharp top of a small green hill, on a tile."
+  },
+  "decision-tree-path": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a hiking vest stands where a wooden footpath splits into two and then, further on, each path splits again, with small green flags at the four ends."
+  },
+  "weather-vane-data": {
+    "shape": "square",
+    "shows": "A white laptop that is open on a tile, with a small green weather vane in the shape of an arrow standing on top of its screen."
+  },
+  "analysis-review-list": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in round glasses and a gray vest goes down a long white list of plain gray lines with a green marker, which hangs from a clipboard to the floor."
+  },
+  "controller-recommends": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a green blazer presents a small model of a robot arm on a tray to a polar bear in a charcoal suit who sits at a meeting table."
+  },
+  "daily-sales-till": {
+    "shape": "square",
+    "shows": "A gray cash register with its drawer open, a stack of sales slips, and a small green tent in a box ready to be handed over, on a wooden counter."
+  },
+  "bare-or-full-pantry": {
+    "shape": "square",
+    "shows": "Two open kitchen cupboards side by side, the left one packed with jars and green tins on every shelf, the right one with only a few on one shelf."
+  },
+  "thin-ice-skater": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green scarf skates fast over a frozen pond with a few thin cracks in the ice behind it."
+  },
+  "growing-pains-stock": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green apron squeezes sideways through a small shop that is crammed with boxes up to the ceiling, and holds an empty coin purse upside down."
+  },
+  "budget-becomes-law": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda",
+      "polar"
+    ],
+    "shows": "Three council members, a brown bear, a giant panda, and a polar bear, all in charcoal jackets with green ties, sit behind one long wooden bench and each raise one paw to vote."
+  },
+  "over-budget-police-car": {
+    "shape": "square",
+    "shows": "A white and green city police car without any words, with a charcoal cash box standing beside it whose lid will not close over too many green banknotes."
+  },
+  "spending-line-guard": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda guard in a gray uniform cap stands at a green line painted across a hallway floor and holds up one paw to stop."
+  },
+  "ordered-not-arrived": {
+    "shape": "square",
+    "shows": "A small empty wooden pallet with a green outline of a box painted on it, and a white order slip of plain gray lines pinned to a post beside it."
+  },
+  "held-for-others": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a charcoal vest carefully holds a closed green piggy bank with a name tag without words in both paws, behind a town hall counter."
+  },
+  "custodian-fees": {
+    "shape": "square",
+    "shows": "A tall money plant with silver coins for leaves in a gray pot, and a small pair of green garden shears with three coins that have been cut off lying beside it."
+  },
+  "promised-benefits": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "An elderly brown bear in a green cardigan, a little gray around the muzzle, looks at a long empty wooden shelf that has only a few coin jars at its near end."
+  },
+  "new-subdivision-street": {
+    "shape": "square",
+    "shows": "A curved fresh charcoal street with white curbs and young green trees, with five small houses under construction along it, seen from above."
+  },
+  "grant-hand-to-hand": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A polar bear in a charcoal suit passes a green envelope to a brown bear in a gray sweater, who already holds it out with the other paw over a small library model."
+  },
+  "board-chairs-appointed": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a charcoal suit and a green tie puts small green name flags without words at three of the five empty chairs of a board table."
+  },
+  "city-and-annex": {
+    "shape": "square",
+    "shows": "One big white town hall with a green dome, and next to it, behind a low hedge, one separate smaller gray building with a green door, on two tiles that stand apart."
+  },
+  "transit-subsidy": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a charcoal suit puts a bag of coins through the window of a green and white city bus to help it along."
+  },
+  "shared-recycling-plant": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear and a giant panda in gray work jackets stand on two sides of one big green recycling machine and each rest a paw on it, with sorted bales in front."
+  },
+  "whole-city-model": {
+    "shape": "square",
+    "shows": "A round model of a small town on one big tile, with a white town hall in the middle, a gray road around it, a water tower, a park with green trees, and a fire station with a green door, seen from above. No river, no lake, and no water."
+  },
+  "owed-to-pension-fund": {
+    "shape": "square",
+    "shows": "A white envelope with a green ribbon and coins in it, lying on a wooden desk tray beside a small framed gray picture of an armchair, on a tile."
+  },
+  "program-fees-swimming-pool": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green shirt sits in a small ticket booth beside a pale green public swimming pool and hands out a blank ticket."
+  },
+  "taxes-fill-the-gap": {
+    "shape": "square",
+    "shows": "A gray bowl that is a third full of green water from a small tap of its own, with a big watering can pouring in the rest from above."
+  },
+  "early-taxpayer": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a green scarf and winter coat hands an envelope over a tax office counter to a polar bear clerk in a gray vest, with a snowy window behind."
+  },
+  "underwriter-keeps-slice": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal suit lifts one coin off a tall stack of coins and puts it in its own small tray before it passes the stack on over a desk."
+  },
+  "city-tells-its-story": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a charcoal suit stands at a flip chart with a simple green bar chart and talks to three empty chairs and a town model on a table."
+  },
+  "reader-guide-map": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green vest unfolds a big white paper map with a simple gray road on it in front of a small town hall."
+  },
+  "city-crane-project": {
+    "shape": "square",
+    "shows": "A gray construction crane that lifts a green roof onto a new white school building, with a stack of bricks beside it."
+  },
+  "known-factory-closing": {
+    "shape": "square",
+    "shows": "A gray factory with boarded windows and a closed gate behind a small town with green trees, on one tile."
+  },
+  "road-condition-check": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green safety vest kneels on a gray road with a small measuring wheel and a clipboard, and looks at the surface."
+  },
+  "floating-rate-buoy": {
+    "shape": "square",
+    "shows": "A green and white buoy that floats on a small square of wavy pale green water, with a measuring pole behind it, on a tile."
+  },
+  "city-helps-factory": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a charcoal suit hands a white certificate with a green seal to a giant panda in a green hard hat, in front of a small new factory."
+  },
+  "tax-abatement-deal": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear mayor in a charcoal suit with a green sash and a brown bear in a gray suit shake paws in front of an empty building lot with a small planted tree."
+  },
+  "premium-pool-departments": {
+    "shape": "square",
+    "shows": "Three small toy vehicles, a police car, a fire engine, and a garbage truck, green and white without words, parked around one big glass jar of coins."
+  },
+  "pump-wears-out": {
+    "shape": "square",
+    "shows": "Two water pumps side by side on a tile, the left one new, shiny, and green, the right one of the same shape but old, gray, and chipped."
+  },
+  "landfill-closure": {
+    "shape": "square",
+    "shows": "A rounded green grassy hill with a small vent pipe on top and a garbage truck parked in front of a closed gate, with a cutaway side that shows gray layers of trash under the grass."
+  },
+  "direct-cash-counting": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green vest sorts banknotes and coins into four equal wooden trays on a counter."
+  },
+  "home-loan-program": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a charcoal vest gives a door key and a folder to a giant panda in a green sweater, in front of a small, simple white house."
+  },
+  "employer-contribution-only": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in a charcoal suit drops a big silver coin into one glass jar, while a brown bear in a green work shirt drops a small coin into another jar beside it."
+  },
+  "retiree-health-trust": {
+    "shape": "square",
+    "shows": "A white first aid box with a green cross, standing inside a locked glass case with a charcoal padlock, on a tile."
+  },
+  "bridge-inspection": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green safety vest and a white hard hat hangs in a small gray basket under a stone bridge and taps the arch with a little hammer."
+  },
+  "township-deficit-plan": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green cardigan stacks coins on two sides of a table, and looks at the higher side with one last coin in its paw that comes from a small jar."
+  },
+  "purchase-order-reserve": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater writes on an order slip, and with the other paw moves a small stack of banknotes from a big pile into a separate tray."
+  },
+  "partial-delivery": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a gray work vest stands at a loading door with three boxes on a hand truck, and looks at the long empty half of the pallet behind it."
+  },
+  "lapsing-budget": {
+    "shape": "square",
+    "shows": "A glass jar of coins with a paper lid that is slowly falling apart into gray dust, with a small hourglass beside it that has run out."
+  },
+  "donated-artwork": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater gives a small white marble statue to a polar bear museum director in a charcoal suit, in front of an empty pedestal."
+  },
+  "cost-to-place-asset": {
+    "shape": "square",
+    "shows": "A big green machine on a flat trailer that is being set down by a crane onto a fresh concrete base, with surveyor's pegs around the base."
+  },
+  "school-bus-lasts-longer": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear mechanic in green overalls polishes the hood of an old gray and white bus that looks as good as new on one side."
+  },
+  "water-right": {
+    "shape": "square",
+    "shows": "A small stream of calm pale green water that flows past a gray stone marker with a green seal on it, with a wooden water gate and a wooden bucket full of green water on its bank, all on one square tile. The water is green, never blue."
+  },
+  "pavement-crew": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "brown"
+    ],
+    "shows": "A giant panda and a brown bear in green safety vests fill a crack in a gray road, one with a shovel and one with a small roller."
+  },
+  "flooded-school": {
+    "shape": "square",
+    "shows": "A small white school building with a green roof standing in pale green water up to its windows, with sandbags at the door."
+  },
+  "convert-the-funds": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green apron turns the crank of a charcoal machine that takes in thin white pages on one side and gives out a thick bound book on the other."
+  },
+  "near-and-far-view": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green jacket stands on a hill with binoculars that look at a far mountain with a bridge, with an open wallet and a few coins lying at its feet."
+  },
+  "cash-out-vs-used-up": {
+    "shape": "square",
+    "shows": "A new green fire engine with a stack of banknotes in front of it at the left, and the same fire engine faded to gray on one half of its side at the right."
+  },
+  "goods-received": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green vest signs a clipboard at a city storeroom door while it takes a box of office supplies off a small cart."
+  },
+  "state-aid-river": {
+    "shape": "square",
+    "shows": "One wide green river coming out of a white state capitol building that splits into three small streams that end at three small school houses."
+  },
+  "rented-stage-for-summer": {
+    "shape": "square",
+    "shows": "A small open-air stage with a white roof on thin poles and green folding chairs, with a round wall clock hanging on a post beside it."
+  },
+  "inventory-not-spendable": {
+    "shape": "square",
+    "shows": "A glass piggy bank shape filled with road salt, light bulbs, and small boxes instead of coins, on a tile."
+  },
+  "which-jar-first": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater stands before four glass jars of coins with different lids on a kitchen counter, and reaches for the first one on the left."
+  },
+  "fuel-tax-for-roads": {
+    "shape": "square",
+    "shows": "A green gas pump without any words with its hose lying along a small piece of gray road, and silver coins on the road, on a tile."
+  },
+  "permanent-principal": {
+    "shape": "square",
+    "shows": "A big old tree with a thick trunk fenced in by a low white fence, with a few green fruits in a basket outside the fence, on a tile."
+  },
+  "city-owes-list": {
+    "shape": "square",
+    "shows": "A long row of four weights on a wooden board, each tied to a different thing: a bridge, a suitcase, a rocking chair, and a gavel."
+  },
+  "pay-as-you-go-health": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear nurse in a green tunic gives a small bag of medicine to an elderly brown bear in a gray shawl, who pays with one coin."
+  },
+  "unused-vacation": {
+    "shape": "square",
+    "shows": "A packed green suitcase with a white sun hat on top, left standing beside an office desk with a stack of papers."
+  },
+  "borrow-next-door": {
+    "shape": "square",
+    "shows": "Two small green office doors side by side in one gray hallway wall, with a tray of coins on a little cart halfway between them."
+  },
+  "city-net-worth": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a charcoal suit puts a small model of a town on one pan of a big scale and a bundle of white bills on the other."
+  },
+  "one-bond-two-projects": {
+    "shape": "square",
+    "shows": "One white certificate with a green seal from which two gray paths lead to a new library building and a small row of desks with computers."
+  },
+  "underwater-but-afloat": {
+    "shape": "square",
+    "shows": "A small white ferry with a green stripe that rides very low in the water, with a heavy gray load on its deck, and still floats, on a square of pale green water."
+  },
+  "sales-tax-at-till": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda shop clerk in a green apron puts one small coin from a sale into a separate white box next to the cash register."
+  },
+  "income-tax-withheld": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green work shirt opens its pay envelope with banknotes, one corner of which has been cut off neatly."
+  },
+  "property-tax-lineup": {
+    "shape": "square",
+    "shows": "A row of four small houses with green roofs on a street, each with a white envelope sticking out of its mailbox."
+  },
+  "wait-for-next-year": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green cardigan sits before a big wrapped box with a clock without numbers on it and keeps its paws on its knees."
+  },
+  "endowment-gift": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "An elderly brown bear in a green shawl hands a small potted tree with silver coins for leaves across the counter of a town library."
+  },
+  "discipline-choice": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sweater stands in a hallway before three closed doors, a green one, a white one, and a gray one, with a book bag over its shoulder."
+  },
+  "read-between-numbers": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green cardigan sits in an armchair and reads a thick report with a magnifying glass, with a small bar chart model on the side table."
+  },
+  "deeper-end": {
+    "shape": "square",
+    "shows": "A swimming pool cut open from the side, whose floor slopes from a shallow end with a small ladder to a deep end, with pale green water and a white diving board, on a tile."
+  },
+  "read-the-lease": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in round glasses reads a long white contract of gray lines at a kitchen table, with a small model of a building and a set of keys beside it."
+  },
+  "broadcast-tower": {
+    "shape": "square",
+    "shows": "A tall white and green radio tower with a round dish on it, standing on a small grassy hill beside a little gray hut."
+  },
+  "evergreen-brand": {
+    "shape": "square",
+    "shows": "A round evergreen tree trimmed into a perfect ball in a gray pot, with a small silver crown-shaped badge on the pot, on a tile."
+  },
+  "shelved-brand": {
+    "shape": "square",
+    "shows": "A big old green shop sign board without any words, leaning against a wall in a storeroom under a white dust sheet that covers half of it."
+  },
+  "rival-new-product": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green apron looks out of its quiet old shop at a shiny new shop across the street with a long line of boxes carried out of its door."
+  },
+  "goodwill-goes-along": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green jacket carries a small white shop model away under one arm, with a little green balloon tied to its roof."
+  },
+  "master-copy": {
+    "shape": "square",
+    "shows": "One big shiny green disc on a white stand with a row of smaller white discs behind it, on a tile."
+  },
+  "rival-release": {
+    "shape": "square",
+    "shows": "A dusty gray software box on a shelf with a marked-down blank green tag, beside a bigger shiny new white box that pushes it toward the edge."
+  },
+  "lab-paid-up-front": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a charcoal suit puts a bag of coins on a laboratory counter in front of a polar bear in a white lab coat, with empty glass flasks behind it."
+  },
+  "unfinished-invention": {
+    "shape": "square",
+    "shows": "A half-built small white robot without a head on a workbench, with a closed laboratory notebook and tools around it, under a clear glass dome."
+  },
+  "lab-bundle-price": {
+    "shape": "square",
+    "shows": "A big wooden crate that holds a microscope, a rolled white document with a green seal, and a rack of test tubes, with one blank green price tag on the crate."
+  },
+  "microscope-on-books": {
+    "shape": "square",
+    "shows": "A white microscope with green knobs standing on top of two thick closed account books, one gray and one green, on a tile."
+  },
+  "inseparable-or-not": {
+    "shape": "square",
+    "shows": "At the left three bricks that lie apart on a board, at the right a small finished brick wall with a window in it, both on one tile."
+  },
+  "tailor-made-software": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda with a tape measure around its neck measures a big gray laptop on a tailor's stand, with green cloth and scissors on the table."
+  },
+  "price-haggle": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a green coat and a giant panda shopkeeper in a gray apron bargain over a white lamp, and the shopkeeper crosses out a blank price tag."
+  },
+  "paid-in-shares": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in a charcoal suit pays a brown bear in a green work shirt with a fan of white share certificates in place of banknotes, over a finished wooden cabinet."
+  },
+  "key-or-construction": {
+    "shape": "square",
+    "shows": "At the left a green door key on a cushion, at the right a half-built white house with scaffolding, side by side on a tile."
+  },
+  "warehouse-going-up": {
+    "shape": "square",
+    "shows": "A big half-built warehouse with a steel frame, a green roof on one half only, and a small crane beside it, on a tile of earth."
+  },
+  "order-gets-bigger": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a green sweater adds a second, smaller stack of boxes to a stack that is already tied up, while a polar bear in a gray vest writes on a clipboard."
+  },
+  "january-returns": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green scarf and a warehouse vest takes in returned boxes at a snowy loading door, with white slips stuck on the boxes."
+  },
+  "payday-share-plan": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green work shirt drops one coin from its pay envelope into a slot of a white box, and a small white share certificate comes out below."
+  },
+  "settled-in-cash": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sweater gets a stack of green banknotes at an office pay counter and hands in a white share certificate without getting any shares."
+  },
+  "underwater-options": {
+    "shape": "square",
+    "shows": "A white diving mask and a white share certificate at the bottom of a clear tank of pale green water, with a small ladder let down into it, on a tile."
+  },
+  "company-handover-deal": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a charcoal suit and a polar bear in a gray suit shake paws over a table with a small factory model on it that has a green ribbon around it."
+  },
+  "who-takes-control": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "brown"
+    ],
+    "shows": "A giant panda in a charcoal suit sits down in the driver's seat of a big green bus while a brown bear in a gray suit moves over to the passenger seat."
+  },
+  "unrecorded-treasures": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green vest opens the attic of a small white house model and takes out a scroll with a seal, a list, and a crown-shaped badge that lay hidden there."
+  },
+  "franchise-comes-home": {
+    "shape": "square",
+    "shows": "A small green shop model on a wooden cart rolling back through the open gate of a big green shop of the same look, on a tile."
+  },
+  "lawsuit-comes-along": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a charcoal suit who has just bought a white building holds its key, and finds a big gray stone ball on a chain attached to its door."
+  },
+  "acquire-film-studio": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "polar"
+    ],
+    "shows": "A giant panda in a green jacket hands a briefcase and a fan of certificates to a polar bear in a director's chair, in front of a small white film studio."
+  },
+  "eighty-percent-stake": {
+    "shape": "square",
+    "shows": "Five equal wedges of a round white cheese on a wooden board, four of them with little green flags and one with a gray flag."
+  },
+  "control-let-go": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green jacket lets go of the string of a big gray kite shaped like a small building, and keeps only a short piece of ribbon."
+  },
+  "foreign-branch-globe": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green scarf opens a parcel with foreign stamps and takes out a small white building model in front of a big green and white globe."
+  },
+  "hidden-in-the-host": {
+    "shape": "square",
+    "shows": "A big white cake with one slice cut out, in which a small shiny green gear is baked into the middle, on a stand."
+  },
+  "swap-partners": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in a charcoal suit and a brown bear in a green suit trade a straight gray stick for a wavy green one across a small round table."
+  },
+  "plan-trust-building": {
+    "shape": "square",
+    "shows": "A solid small white building with a green roof and a vault door, with a rocking chair and a walking stick beside its steps, on a tile."
+  },
+  "plan-investments": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in round glasses puts small gray price flags without numbers on a tray with a small building, a stack of coins, and a white certificate."
+  },
+  "withheld-not-yet-sent": {
+    "shape": "square",
+    "shows": "An envelope with a green ribbon and coins that waits in the out tray of a white office desk next to a closed door, on a tile."
+  },
+  "plan-booklet-readers": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "An elderly brown bear in a green shawl and a younger giant panda in a gray sweater read one white booklet together on a bench."
+  },
+  "parent-abroad": {
+    "shape": "square",
+    "shows": "A small white factory with a cactus and a stone wall on one tile, joined by a long green bridge to a tall gray office building on another tile."
+  },
+  "peso-factory-ships-north": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a white straw hat and a green vest waves a green truck of boxes off from the gate of a small factory in a dry landscape with two cacti."
+  },
+  "money-by-the-wheelbarrow": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green coat pushes a wheelbarrow full of gray banknotes to a small bread stall to buy a single loaf."
+  },
+  "three-currency-studio": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green jacket stands behind a small white exchange counter and looks at three big coins that stand upright on the counter in a row, one round and dark gray, one light gray with a square hole in its middle, and one brown with eight sides."
+  },
+  "three-coin-purses": {
+    "shape": "square",
+    "shows": "Three small open coin purses in a row on a wooden counter, a gray one, a white one, and a green one, each with coins of a different shape in it."
+  },
+  "pounds-to-dollars": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater puts coins of one kind into a charcoal machine with a round window and takes coins of another kind out at the bottom."
+  },
+  "guarantee-from-outside": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a charcoal suit puts a big green stamp on a paper that a giant panda in a gray vest holds up, with a small machine between them."
+  },
+  "sale-in-disguise": {
+    "shape": "square",
+    "shows": "A green forklift wearing a pair of big black-rimmed glasses with a false mustache, with a blank rental tag on its side, on a tile."
+  },
+  "machine-comes-back": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a charcoal vest takes back an old scratched green machine at its door from a hand truck, and looks at it with its head on one side."
+  },
+  "landlord-keeps-building": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green jacket leans on the wall of its own white building with a ring of keys, as a small gray van parks at the door."
+  },
+  "rent-by-sales": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green apron at a small cafe counter pours some of the day's coins into a second jar for the landlord."
+  },
+  "sells-and-stays": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a charcoal suit sits at its own desk inside a small white office, seen through a cut-away wall, and hands the rolled deed of the building across the desk to a polar bear in a gray suit who stands in front of it. A green plant and a full bookcase show that the brown bear is staying."
+  },
+  "lease-agreement-clues": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in round glasses and a green cardigan marks places with small green sticky flags in a long white contract on a desk."
+  },
+  "will-they-stay": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater in a shop full of its own new shelves and lamps holds a door key and looks at an open door with a suitcase beside it."
+  },
+  "stock-exchange-bell": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "panda",
+      "brown"
+    ],
+    "shows": "A polar bear in a charcoal suit rings a big green bell on a balcony, with a giant panda and a brown bear in suits beside it."
+  },
+  "head-office-not-included": {
+    "shape": "square",
+    "shows": "A tall gray head office building that stands apart behind a rope from a group of three small green and white shops, on a tile."
+  },
+  "it-auditor-at-rack": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green vest with a clipboard stands in front of a tall charcoal server cabinet with its door open and looks at the rows of small green lights."
+  },
+  "blueprint-small-edits": {
+    "shape": "square",
+    "shows": "A rolled-out white building plan with gray lines on a tile, with a green eraser and a green pencil on one corner where a few lines have been redrawn."
+  },
+  "office-in-the-cloud": {
+    "shape": "square",
+    "shows": "A small gray office desk with a laptop on it, standing on top of one thick soft white cloud, with a green cable that hangs down from it."
+  },
+  "law-and-lock": {
+    "shape": "square",
+    "shows": "A thick closed green law book standing upright with a big charcoal padlock leaning on it, on a tile."
+  },
+  "whispered-merger": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a charcoal suit whispers into the ear of a polar bear in a gray jacket behind a raised green folder, in an office corridor."
+  },
+  "public-mail-slot": {
+    "shape": "square",
+    "shows": "A big green mailbox with an open slot that anyone can reach, and its small back door closed with a silver lock, with one single silver key beside it on a tile."
+  },
+  "salted-hash": {
+    "shape": "square",
+    "shows": "A wooden salt shaker that sprinkles white grains over a small green block, which drops into a charcoal meat grinder that gives out fine gray crumbs, on a tile."
+  },
+  "two-person-vault": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "panda"
+    ],
+    "shows": "A polar bear in a charcoal uniform and a giant panda in a gray uniform each turn a key in one of two locks, far apart, on the same big steel vault door."
+  },
+  "arcade-token": {
+    "shape": "square",
+    "shows": "One plain round green arcade token lying in front of a closed steel safe, in which, seen through a small window, a blank white payment card stands."
+  },
+  "breach-odds": {
+    "shape": "square",
+    "shows": "A row of ten small white houses on a board, one of them with its door broken open and its roof off, and a green coin stack in front of it."
+  },
+  "retention-shelf-cleanout": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a gray apron takes old dusty boxes off an archive shelf and puts them on a cart, and leaves the newer green boxes where they are."
+  },
+  "privacy-curtain": {
+    "shape": "square",
+    "shows": "A white folding hospital screen with green trim that stands around a small desk with a closed folder on it, on a tile."
+  },
+  "policy-and-practice-side-by-side": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in round glasses and a green vest holds an open policy binder in one paw and watches a giant panda put papers into a locked gray bin."
+  },
+  "show-me-my-data": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a green coat stands at a counter and receives a thin white folder from a polar bear clerk in a gray vest, who also holds a small identity card of the visitor."
+  },
+  "erase-one-customer": {
+    "shape": "square",
+    "shows": "A wall of small white card drawers with one drawer pulled out and empty, with a green eraser lying in it, on a tile."
+  },
+  "laptop-on-fire-drill": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green vest holds a small gray fire extinguisher ready and looks calmly at a laptop on a desk whose screen shows one big charcoal warning triangle."
+  },
+  "knock-or-break-in": {
+    "shape": "square",
+    "shows": "Two identical white front doors side by side, the left one closed, with a small gray knocker, the right one broken open and hanging on one hinge."
+  },
+  "triage-sorting": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear nurse in a green tunic with a clipboard puts three toy laptops into three trays, a white one, a gray one, and a green one."
+  },
+  "file-seen-by-mistake": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in white hospital clothes closes its eyes and turns an open patient folder face down on a counter."
+  },
+  "tabletop-exercise": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda",
+      "polar"
+    ],
+    "shows": "A brown bear, a giant panda, and a polar bear in office clothes sit around a table with a small model of an office building on it, and move little wooden figures."
+  },
+  "war-room-walkie-talkies": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a charcoal jacket speaks into a green handheld radio while a gray laptop beside it lies closed and wrapped in tape."
+  },
+  "discovery-day": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater sticks a green pin into a wall calendar of plain squares with one paw and has a cracked laptop under the other arm."
+  },
+  "stolen-but-scrambled": {
+    "shape": "square",
+    "shows": "A gray laptop chained shut with a charcoal padlock, lying half in an open dark sack, on a tile."
+  },
+  "evidence-bag": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in white gloves and a green vest puts a hard drive into a clear bag and ties a blank tag on it, beside an open computer."
+  },
+  "plan-against-log": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green cardigan lays a long white paper strip with small gray notches next to a green ruler and compares the two, at a desk."
+  },
+  "map-and-footprints": {
+    "shape": "square",
+    "shows": "A white paper map with one straight gray path on it, and across it muddy brown footprints that take a different, crooked way, on a tile."
+  },
+  "invoice-keying-clerk": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a gray cardigan types on a white keyboard with one paw and keeps a finger of the other on a line of a paper bill beside it."
+  },
+  "context-diagram-hub": {
+    "shape": "square",
+    "shows": "One big round green button in the middle of a white board, with four small gray boxes around it, each tied to it by one string."
+  },
+  "swim-lanes": {
+    "shape": "square",
+    "shows": "A rectangular swimming pool seen from above with three lanes split by green ropes, with a small white ball in a different place in each lane."
+  },
+  "kitchen-timer-event": {
+    "shape": "square",
+    "shows": "A round white kitchen timer with a green knob and ticks without numbers, standing between two wooden trays of papers."
+  },
+  "cheaper-faster-safer": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green vest takes one link out of a long gray chain on a workbench and holds the chain's two ends together to close it."
+  },
+  "data-kitchen": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green apron washes and cuts gray and white blocks on a kitchen counter before they go into a big glass bowl."
+  },
+  "raw-data-lake": {
+    "shape": "square",
+    "shows": "A small round lake of pale green water, with boxes, folders, and small gray cubes floating in it, and a wooden pier with a fishing rod."
+  },
+  "orders-and-archive-halls": {
+    "shape": "square",
+    "shows": "A busy small green market stall with a cash box at the left, and a large quiet gray storehouse with long shelves at the right, joined by a conveyor belt."
+  },
+  "star-schema-model": {
+    "shape": "square",
+    "shows": "One big green cube in the middle of a white board with five smaller gray cubes around it, each joined to it by a wooden stick, like a star."
+  },
+  "coarse-and-fine-sieve": {
+    "shape": "square",
+    "shows": "Two glass jars side by side, one with a few big gray pebbles and one with fine green sand, with a small scoop in front."
+  },
+  "wrong-net-for-fish": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green raincoat pulls a fishing net out of pale water and sees that two fish swim away through a big hole in it."
+  },
+  "two-address-books": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater looks back and forth between two open gray notebooks, one with a small house and the other with a different small house on its page."
+  },
+  "each-thing-one-drawer": {
+    "shape": "square",
+    "shows": "A wooden cabinet with six drawers, one of them open, with only green spools in it, with a few mixed things waiting in a basket on the floor."
+  },
+  "one-cell-one-item": {
+    "shape": "square",
+    "shows": "A wooden egg box of twelve cups with exactly one egg in each cup but one, in which three eggs are crammed, on a tile."
+  },
+  "half-a-key": {
+    "shape": "square",
+    "shows": "A big silver key cut in two halves that lie apart, with a small green tag tied to only one of the halves, on a tile."
+  },
+  "broken-pattern": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in round glasses lays gray and green tiles in a strict pattern on a table and points at the one tile that is out of place."
+  },
+  "schema-inspection": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a charcoal vest looks with a small flashlight into the open back of a wooden cabinet with many drawers and joints."
+  },
+  "min-max-gate": {
+    "shape": "square",
+    "shows": "A white wooden gate with a height bar on a post, under which a small gray cube passes, while a tall green cube is too big for it, on a tile."
+  },
+  "new-purchasing-system": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater unpacks a new gray computer from a cardboard box at a storeroom counter full of parcels."
+  },
+  "same-buyer-two-names": {
+    "shape": "square",
+    "shows": "Two identical white identity cards on green straps with the same gray bear head picture, hanging from two different hooks, on a tile."
+  },
+  "safety-net-below": {
+    "shape": "square",
+    "shows": "A tightrope between two wooden posts, a bit frayed in its middle, with a strong green safety net stretched under it, on a tile."
+  },
+  "process-mining-tunnels": {
+    "shape": "square",
+    "shows": "A small green hill cut open from the side, with a main gray tunnel and several crooked side tunnels, and a tiny mine cart with cubes on the main one."
+  },
+  "remove-a-step": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in green overalls lifts one single stone step out of a long garden stairway and looks at the shorter way up."
+  },
+  "keying-hours-cost": {
+    "shape": "square",
+    "shows": "A tall stack of white paper bills beside a round wall clock with a green rim and no numbers, with a stack of coins in front of the clock."
+  },
+  "early-discount-saved": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sweater hurries with a white envelope to a mailbox and holds on to a few silver coins in the other paw."
+  },
+  "barrier-or-bump": {
+    "shape": "square",
+    "shows": "A short gray road with a lowered green and white barrier at one place and only a low speed bump at another, on a tile."
+  },
+  "clerk-private-list": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a gray cardigan keeps a small notebook half hidden under a pile of white bills on its desk and writes in it."
+  },
+  "straight-through-invoice": {
+    "shape": "square",
+    "shows": "A white bill that slides down a smooth green chute straight through a charcoal machine into a tray, with an empty office chair standing beside it."
+  },
+  "two-halves-one-ticket": {
+    "shape": "square",
+    "shows": "Two halves of one big green ticket that fit together along a zigzag edge, on a tile."
+  },
+  "org-chart-dolls": {
+    "shape": "square",
+    "shows": "A small wooden stand with one wooden bear doll at the top and four on the level below it, all alike, joined by gray rods."
+  },
+  "twin-claim-tickets": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "brown"
+    ],
+    "shows": "A giant panda clerk in a green vest stands behind a low wooden counter and scratches its head, with one gray coat on the counter and two white tickets of exactly the same shape beside it, while a brown bear waits at the front of the counter."
+  },
+  "shape-sorter": {
+    "shape": "square",
+    "shows": "A white wooden shape sorter box with a round, a square, and a three-sided hole, with a green cube that just goes into the square one."
+  },
+  "dictionary-of-fields": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in round glasses and a green cardigan turns the pages of a very thick gray dictionary on a wooden stand."
+  },
+  "odd-socks": {
+    "shape": "square",
+    "shows": "A clothesline with pairs of green and gray socks pegged together, and at its end one single white sock without a partner."
+  },
+  "above-the-average-line": {
+    "shape": "square",
+    "shows": "Seven small wooden figures of different heights in a row, with a green string stretched level behind them, two of them taller than the string."
+  },
+  "messy-to-clean-text": {
+    "shape": "square",
+    "shows": "A wrinkled gray shirt and a smooth ironed green shirt side by side on a board, with a white iron between them."
+  },
+  "one-switch-all-lights": {
+    "shape": "square",
+    "shows": "One huge green lever switch on a wall, with a long row of twelve lamps above it that all changed at once."
+  },
+  "asking-the-shelf": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green cardigan hands a small white slip over a counter to a library robot with a tray, in front of a wall of drawers."
+  },
+  "blank-box-on-form": {
+    "shape": "square",
+    "shows": "A white paper form on a clipboard with five gray filled boxes and one box that is an empty hole through which the green board shows."
+  },
+  "backup-generator-truck": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in green overalls plugs a thick cable from a small gray generator on wheels into the side of a dark little office building."
+  },
+  "server-room-cooling": {
+    "shape": "square",
+    "shows": "A charcoal server cabinet between a big white fan, a gray battery block, and a round smoke detector on a post, on a tile."
+  },
+  "twin-data-centers": {
+    "shape": "square",
+    "shows": "Two identical small white data center buildings on two separate tiles, joined by one long green cable, the left one dark and the right one lit."
+  },
+  "domino-of-downtime": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a charcoal vest puts price tags without numbers on three small shop machines, a cash register, a phone, and a fridge, that have been unplugged."
+  },
+  "restore-test": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green vest takes a hard drive out of a fireproof box and plugs it into a gray computer to try it."
+  },
+  "three-copies-two-media": {
+    "shape": "square",
+    "shows": "Exactly three green cubes of the same size in all: one on a gray computer on a small wooden desk, one in an open gray metal box beside it, and one alone in front of a small brown mountain hut on a separate tile further away."
+  },
+  "jenga-system": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater very carefully pulls one wooden block out of a tall tower of blocks while holding its breath."
+  },
+  "test-kitchen-first": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "panda"
+    ],
+    "shows": "A polar bear in a white chef's hat tastes a new dish with a spoon in a small test kitchen, while a giant panda waits at the door to the dining room with a tray."
+  },
+  "owner-signs-off": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a charcoal suit tries out a new green bicycle and gives a mechanic's clipboard its signature with the other paw."
+  },
+  "after-the-move-in": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green cardigan stands in a newly furnished room with a list and looks at a crooked lamp and one leftover moving box."
+  },
+  "night-repair-crew": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in green overalls with a headlamp fixes a broken pipe at night, with a gray folder of papers waiting unsigned on a toolbox."
+  },
+  "bread-line-quality-gate": {
+    "shape": "square",
+    "shows": "A conveyor belt with white buns that goes under a green scanner arch, where one flat bun is pushed off to the side by a small arm."
+  },
+  "one-bear-it-shop": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "One brown bear in a green hooded sweatshirt sits between two desks with a gray computer on each and types on both keyboards at once."
+  },
+  "one-sale-many-ripples": {
+    "shape": "square",
+    "shows": "One green shopping bag on a small platform from which four gray conveyor arms lead to a box, a small truck, a bill, and a coin stack, on a tile."
+  },
+  "shared-big-table": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda",
+      "polar"
+    ],
+    "shows": "A brown bear, a giant panda, and a polar bear in different work clothes, an apron, a suit, and a warehouse vest, all write in the same huge open book on a round table."
+  },
+  "address-card-master": {
+    "shape": "square",
+    "shows": "A round wooden rotating card file with many white cards, one green card standing up higher than the others, on a tile."
+  },
+  "transactions-funnel-to-books": {
+    "shape": "square",
+    "shows": "A wide gray funnel that takes in small white bills and receipts at the top and gives out one neat green book below, on a wooden stand."
+  },
+  "payroll-batch-oven": {
+    "shape": "square",
+    "shows": "A big tray full of identical white envelopes going into a charcoal oven all at once, on a tile."
+  },
+  "connected-shop-plugs": {
+    "shape": "square",
+    "shows": "One big gray power strip with four green plugs in it, whose cables run to a small shop, a bank, a truck, and a small factory."
+  },
+  "clean-water-pipeline": {
+    "shape": "square",
+    "shows": "A clear glass pipe of pale green water with three round filters in it, from a gray tank at the left to a white cup at the right."
+  },
+  "sum-of-employee-cards": {
+    "shape": "square",
+    "shows": "A stack of white identity cards on green straps on one pan of a small gray scale, with a row of beads on an abacus beside it."
+  },
+  "baton-relay-count": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear and a giant panda in green running shirts hand over a tray with five white cups from one to the other, and both look at the cups."
+  },
+  "payslips-sealed": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green cardigan seals payroll papers into white envelopes and puts them into a locked gray mail cart."
+  },
+  "desk-differs-from-chart": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in a charcoal vest holds a big flowchart of plain boxes next to an untidy desk where a brown bear does the work in its own order."
+  },
+  "robot-matches-invoices": {
+    "shape": "square",
+    "shows": "A small white office robot with green eyes that holds a bill in one hand and a delivery slip in the other, in front of a stack of papers."
+  },
+  "under-the-floor": {
+    "shape": "square",
+    "shows": "A small white office room on a tile whose floor is cut open at the front, with cables, a gray server, and a green light under it."
+  },
+  "conductor-of-the-computer": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a charcoal tailcoat with a small baton conducts a keyboard, a mouse, a printer, and a screen that stand on small orchestra chairs."
+  },
+  "misconfigured-gate": {
+    "shape": "square",
+    "shows": "A thick gray castle wall with a green gate, whose door stands wide open with a silver key left in it, on a tile."
+  },
+  "cook-order-dine": {
+    "shape": "square",
+    "shows": "Three plates in a row on a long board: raw vegetables with a knife, a boxed meal kit in green cardboard, and a ready meal under a silver cover."
+  },
+  "two-clouds-one-office": {
+    "shape": "square",
+    "shows": "One small gray office building with two green ropes that go up to two separate white clouds, on a tile."
+  },
+  "landlord-and-tenant-locks": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A polar bear landlord in gray overalls fixes the front door of an apartment house, while a brown bear in a green sweater locks its own flat door inside."
+  },
+  "report-gap-months": {
+    "shape": "square",
+    "shows": "A row of twelve white wooden blocks for the months, without numbers, with a green ribbon that covers only the first nine of them, on a tile."
+  },
+  "cloud-hosts-duties": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in green overalls with a tool belt checks a row of charcoal server cabinets in a clean white hall with a flashlight."
+  },
+  "board-looks-at-clouds": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear and a brown bear in charcoal suits stand at a boardroom window with a telescope and look at two white clouds outside."
+  },
+  "framework-scaffold": {
+    "shape": "square",
+    "shows": "A wooden house frame without walls on a tile, with a thick green law book lying beside it and a ladder leaning on a beam."
+  },
+  "wheel-with-hub": {
+    "shape": "square",
+    "shows": "A wooden wheel lying on its side like a round table, with a green hub in its middle and five gray segments around it, on a tile."
+  },
+  "now-and-goal-profiles": {
+    "shape": "square",
+    "shows": "Two bear-height door frames with measuring marks side by side, with a low gray flag on the first and a high green flag on the second, and a small ladder between."
+  },
+  "online-store-profile": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green apron photographs a teapot for its online shop, with a laptop and parcels on the table."
+  },
+  "blinds-on-windows": {
+    "shape": "square",
+    "shows": "A small white house with a big window whose green blinds are half closed, with one shutter and a hedge in front, on a tile."
+  },
+  "awkward-coupon": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a green robe at its front door looks surprised at an envelope with a baby rattle on it, and a giant panda behind it looks over its shoulder."
+  },
+  "prioritized-armor": {
+    "shape": "square",
+    "shows": "A wooden stand with a neat suit of gray armor for a bear, with its helmet, shield, and gloves hung from top to bottom, and the green shield in front."
+  },
+  "two-lookalike-tools": {
+    "shape": "square",
+    "shows": "A wrench and a pair of pliers of the same color and length side by side on a green cloth, with a small magnifying glass over them."
+  },
+  "captain-and-crew": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A polar bear captain in a charcoal coat points the way with one paw, while a brown bear in a green sweater steers the big wooden wheel of a ship."
+  },
+  "tailor-made-suit": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "brown"
+    ],
+    "shows": "A giant panda tailor with a tape measure pins the sleeve of a green jacket on a brown bear who stands on a low box."
+  },
+  "telehealth-visit": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear doctor in a white coat with a stethoscope talks to a small brown bear on a laptop screen, with a card reader beside it on the desk."
+  },
+  "hospital-janitor": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in green overalls mops the floor of a hospital corridor and passes a closed file cabinet without looking at it."
+  },
+  "authorization-signed": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "polar"
+    ],
+    "shows": "A giant panda patient in a green gown signs a white form that a polar bear nurse in a gray tunic holds for it, beside a closed folder."
+  },
+  "paper-spoken-electronic": {
+    "shape": "square",
+    "shows": "Three things in a row on a tile: a paper folder with a green tab, a telephone receiver, and a gray laptop."
+  },
+  "who-got-my-file": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater reads a long narrow white list with plain gray lines in a hospital waiting room chair."
+  },
+  "snooping-in-the-records": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a gray hospital tunic pulls a patient folder half out of a green cabinet and looks over its shoulder."
+  },
+  "processor-follows-orders": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a charcoal suit hands a written order to a polar bear in a gray work vest, who stands ready beside a locked cart of files."
+  },
+  "two-ways-up-the-hill": {
+    "shape": "square",
+    "shows": "A small green hill with a straight stone stairway on one side and a winding handmade wooden path on the other, and a flag on its top."
+  },
+  "outsourced-payment-page": {
+    "shape": "square",
+    "shows": "A small green shop joined by a cable to a gray building with a big padlock far behind it, with a card reader at the cable's start."
+  },
+  "one-hospital-three-hats": {
+    "shape": "square",
+    "shows": "A white hospital building with a green cross, with three different hats stacked on its roof: a gray bowler hat, a white sailor's hat, and a green cap."
+  },
+  "castle-layers": {
+    "shape": "square",
+    "shows": "A small gray castle cut open from the side, with a moat of green water, an outer wall, an inner wall, and a small chest in the middle."
+  },
+  "tunnel-through-crowd": {
+    "shape": "square",
+    "shows": "A clear green glass tunnel that leads straight from a small house to an office building through a field of gray bushes, on a tile."
+  },
+  "boarded-extra-doors": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in green overalls nails wooden boards over the last of three extra doors of a small gray shed, and leaves one door with a good lock."
+  },
+  "guard-dog-and-camera": {
+    "shape": "square",
+    "shows": "A friendly brown guard dog with a green collar sitting beside a white security camera on a post, both looking the same way, on a tile."
+  },
+  "guest-list-rope": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal suit stands at a green velvet rope with a clipboard and lets one small white robot through, while others wait."
+  },
+  "outside-and-inside-check": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green vest shines a flashlight on the closed front door of a white house, whose side wall is cut away to show a leaking pipe inside."
+  },
+  "badge-at-every-door": {
+    "shape": "square",
+    "shows": "A long gray corridor of four doors in a row, each with its own small green card reader beside it."
+  },
+  "log-lumber-reader": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green vest pulls a very long strip of white paper out of a gray machine and marks one place on it with a green pin."
+  },
+  "shared-password-note": {
+    "shape": "square",
+    "shows": "One single white coffee mug with four different bear pawprints on it on a shelf with four hooks, and only one gray key under it."
+  },
+  "security-key-touch": {
+    "shape": "square",
+    "shows": "A small green security key with a metal plug stuck into the side of a gray laptop, close up, on a tile."
+  },
+  "role-uniforms": {
+    "shape": "square",
+    "shows": "Three uniforms on hooks in a row, a white coat, a green apron, and a gray work jacket, each with its own ring of keys in the pocket."
+  },
+  "test-the-lock": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green vest pushes hard with one paw against a closed gray steel door to see whether it holds, with a clipboard in the other paw."
+  },
+  "security-training-room": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "panda",
+      "brown"
+    ],
+    "shows": "A polar bear in a charcoal vest shows a big fishing hook with an envelope on it to a giant panda and a brown bear who sit on folding chairs."
+  },
+  "weakness-on-the-street": {
+    "shape": "square",
+    "shows": "Two identical gray sheds with a broken window each, one right on a busy street corner, one behind two tall green fences, on a tile."
+  },
+  "reopened-finding": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green cardigan pulls on a freshly repaired fence board to check that it is really fixed, with a hammer on the grass."
+  },
+  "follow-one-case": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green vest with a notebook follows a single white envelope along a winding line of desks."
+  },
+  "hired-burglar": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a black eye mask and a green sweater climbs through a window and holds up a white permit paper."
+  },
+  "criteria-measuring-stick": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in round glasses holds a tall white measuring stick with green marks against a gray padlock as big as itself."
+  },
+  "weak-lock-or-left-open": {
+    "shape": "square",
+    "shows": "Two gray chests side by side, the left one closed with only a thin string, the right one with a strong green lock that hangs open."
+  },
+  "stolen-badge": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in a dark gray hooded coat walks through an office gate with an identity card that shows a brown bear's head."
+  },
+  "logic-bomb": {
+    "shape": "square",
+    "shows": "A wrapped green gift box with a round alarm clock without numbers on its side and a short gray cable, standing among plain boxes on a shelf."
+  },
+  "switched-road-sign": {
+    "shape": "square",
+    "shows": "A white road sign post with an arrow board being turned toward a dark gray alley, away from a small green bank, on a tile."
+  },
+  "one-key-many-doors": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a dark gray hood tries the same one key on a long row of ten identical white doors."
+  },
+  "wiped-footprints": {
+    "shape": "square",
+    "shows": "A snowy path with footprints that end where a wooden broom has swept them away, on a tile."
+  },
+  "army-of-cameras": {
+    "shape": "square",
+    "shows": "A group of nine small white cameras and gadgets on legs, marching together toward one gray server, with small green lights."
+  },
+  "deepfake-call": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a green sweater looks at a laptop on which a polar bear in a suit lifts its own face like a rubber mask."
+  },
+  "side-door-supplier": {
+    "shape": "square",
+    "shows": "A white theater building with a strong locked front door and a small open green side door to which a cable runs from a gray box."
+  },
+  "good-plan-good-work": {
+    "shape": "square",
+    "shows": "A white drawing of a wooden chair on a stand, and beside it the real chair with one leg too short, on a tile."
+  },
+  "why-did-it-fail": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green vest holds one broken gray light bulb from a row of good ones up to the light and looks at its inside."
+  },
+  "one-bad-apple": {
+    "shape": "square",
+    "shows": "A wooden crate of green apples with one brown spotted apple in front, beside a second crate where one corner of apples is all brown."
+  },
+  "test-once-machine": {
+    "shape": "square",
+    "shows": "A charcoal stamping machine with one single perfect white cube in front of it, with a long row of identical cubes behind, on a tile."
+  },
+  "missing-names-in-list": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green cardigan counts a row of coat hooks with name tags and finds a coat on the floor that has no hook."
+  },
+  "borrowed-helpers": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a charcoal suit looks over the work papers that a giant panda in a green staff vest lays out in front of it."
+  },
+  "supplier-room-opened": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in gray overalls opens the door of its own server room to let a brown bear with a clipboard in."
+  },
+  "photo-against-room": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green vest holds up a big framed picture of a room and compares it with the real room behind it, where a lamp is missing."
+  },
+  "torn-out-page": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a charcoal suit quickly pushes one torn page from a logbook into a desk drawer."
+  },
+  "key-not-handed-over": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in a gray suit holds a ring of keys behind its back, in front of a locked file room where a brown bear with a clipboard waits."
+  },
+  "failover-did-not-start": {
+    "shape": "square",
+    "shows": "Two train tracks with a track switch stuck halfway between them and a small white train that stands still in front of it, on a tile."
+  },
+  "unnamed-night-watch": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a gray night guard uniform with a lantern sits in a little guard hut behind a bright white office building."
+  },
+  "one-change-refused": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal suit signs all pages of a stack but one, which it pushes back over the table."
+  },
+  "tax-tables-left-out": {
+    "shape": "square",
+    "shows": "A wooden puzzle of a payslip with plain gray lines, with one big piece missing and lying green beside it, on a tile."
+  },
+  "many-clients-one-provider": {
+    "shape": "square",
+    "shows": "One gray office building in the middle of a tile, with cables to six small different shops around it."
+  },
+  "too-new-for-history": {
+    "shape": "square",
+    "shows": "A very small green seedling in a pot beside a tall measuring stick, with a wall calendar that has only one page, on a tile."
+  },
+  "promise-to-customers": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "panda"
+    ],
+    "shows": "A polar bear in a charcoal suit gives a giant panda in a green sweater a signed white card over a counter, with one paw on its heart."
+  },
+  "management-signs-assertion": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a charcoal suit signs a single white page at a big desk, with a small model of a server cabinet beside the page."
+  },
+  "independence-fence": {
+    "shape": "square",
+    "shows": "Two small office buildings with a white fence between them, and a third small green shop on the same side as one of them, on a tile."
+  },
+  "company-behind-company": {
+    "shape": "square",
+    "shows": "Three gray buildings in a row behind one another, the first big, the next smaller, joined by green cables, on a long tile."
+  },
+  "include-or-leave-out": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sweater puts one small building model inside a white picture frame and leaves another one outside."
+  },
+  "owner-writes-the-story": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green cardigan writes with a pen in a big white book about a small model of an office with servers in front of it."
+  },
+  "anonymous-drop-box": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a gray coat puts a folded white note into a locked green box on a quiet corridor wall."
+  },
+  "samples-through-the-year": {
+    "shape": "square",
+    "shows": "Twelve small gray drawers in a row, each slightly open with one green bead in it, on a tile."
+  },
+  "stumble-in-the-line": {
+    "shape": "square",
+    "shows": "A long row of white dominoes that stand upright, one of which leans to the side, with a magnifying glass in front of it."
+  },
+  "old-breach-found-later": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green vest finds a cut hole in a wire fence, with long grass grown through it."
+  },
+  "user-auditor-reads-report": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in round glasses and a charcoal vest sits in an armchair and reads a thick white report with a green cover."
+  },
+  "your-half-of-the-lock": {
+    "shape": "square",
+    "shows": "One big charcoal padlock with two keyholes, one with a green key in it and one still empty, on a tile."
+  },
+  "three-opinions-on-trial": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a charcoal suit puts three green stamps in a row on one big white page, and two of them are already there."
+  },
+  "wrong-or-unknown": {
+    "shape": "square",
+    "shows": "At the left a white vase broken into pieces, at the right a closed gray box with a big lock that nobody can open, on a tile."
+  },
+  "twenty-four-of-twenty-five": {
+    "shape": "square",
+    "shows": "A tray of twenty-five small white cubes in five rows of five, one of which is green and turned on its corner."
+  },
+  "readers-by-name": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal suit at a desk hands a sealed report to one of two bears, and checks a short list first."
+  },
+  "extra-topic-attached": {
+    "shape": "square",
+    "shows": "A white first aid box with a green cross tied with a strap on top of a thick gray report, on a tile."
+  },
+  "report-anatomy": {
+    "shape": "square",
+    "shows": "One white report whose pages have been taken apart and float above each other in a neat stack of six, with a green title page on top."
+  },
+  "two-reports-two-readers": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a charcoal suit and a giant panda in a green sweater each take a different folder, a gray one and a green one, from the same tray."
+  },
+  "small-shops-online-books": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear shopkeeper in a green apron does its books on a laptop at the counter of a small bakery after closing time."
+  },
+  "file-that-never-came": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a gray vest looks into an empty mailbox beside a neat stack of four envelopes that did arrive."
+  },
+  "numbered-parcels-gap": {
+    "shape": "square",
+    "shows": "A shelf with a row of parcels that get bigger step by step, with one step missing in the middle and the last parcel there twice, on a tile."
+  },
+  "tank-almost-full": {
+    "shape": "square",
+    "shows": "A tall clear water tank with a green level close to a gray mark near its rim, with a small bell fixed at the mark, on a tile."
+  },
+  "left-but-still-has-keys": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a gray coat with a moving box walks out of an office door, with a big ring of green keys still on its belt."
+  },
+  "access-list-review": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green cardigan goes down a long list with a pencil beside a board of hanging identity cards, and takes one card off its hook."
+  },
+  "copies-everywhere": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green vest with an eraser looks at the same white cube on a desk, on a shelf, and in an open safe."
+  },
+  "backup-ages-out": {
+    "shape": "square",
+    "shows": "A row of five hard drives on a shelf that get paler from left to right, the last one dropping into a green bin."
+  },
+  "tour-of-the-system": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a green blazer shows a giant panda in a gray coat a big cut-open model of an office building with servers and desks in it."
+  },
+  "portrait-of-a-company": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear painter in a green smock paints a small gray office building on a white canvas."
+  },
+  "from-order-to-correction": {
+    "shape": "square",
+    "shows": "A small green model train on a track with five little stations, with a repair shed on a side track, on a tile."
+  },
+  "sales-brochure-trimmed": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in round glasses cuts shiny star shapes off a glossy white brochure with green scissors."
+  },
+  "watching-the-provider": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green cardigan looks through binoculars from its office window at a gray data center on the next hill."
+  },
+  "rented-kitchen": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear cook in a green apron works at a stove in a rented kitchen, while a giant panda in overalls repairs the pipes under the sink."
+  },
+  "not-relevant-or-not-done": {
+    "shape": "square",
+    "shows": "At the left a small garden shed on a plain lawn, and at the right a swimming pool with no fence, on a tile."
+  },
+  "pace-out-the-boundary": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green vest walks around a small campus of gray buildings and puts in little white flags along its edge."
+  },
+  "in-or-out-of-payroll": {
+    "shape": "square",
+    "shows": "A round green hoop lying on a white board with an envelope, a calculator, and a laptop inside it, and a coffee machine and a bicycle outside it."
+  },
+  "interview-the-teams": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in a green cardigan with a notebook asks a brown bear in server room overalls a question beside an open cabinet."
+  },
+  "diary-with-gaps": {
+    "shape": "square",
+    "shows": "An open logbook with a gray cover on a tile, green over brown. Short gray bars stand for the entries down both pages, and in the middle of the right page a wide band is empty, where a green pencil lies."
+  },
+  "tax-adviser-maps-route": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a charcoal vest spreads a paper map on a desk and shows a giant panda in a green sweater two different green routes on it."
+  },
+  "same-plan-new-year": {
+    "shape": "square",
+    "shows": "A rolled white building plan tied with a green ribbon, standing beside a wall calendar whose first page is turned to a new blank page, on a tile."
+  },
+  "permanent-law-stone": {
+    "shape": "square",
+    "shows": "A flat gray stone slab with plain carved lines set firmly in a green lawn, with a small chisel lying on it."
+  },
+  "owner-and-company-bridge": {
+    "shape": "square",
+    "shows": "A small gray office building and a small white house on two tiles, joined by a wooden bridge with a coin, a box, and a little truck on it."
+  },
+  "study-order-stairs": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sweater with a book under its arm climbs a low stairway whose steps are thick gray books."
+  },
+  "twice-sliced-pie": {
+    "shape": "square",
+    "shows": "A round green pie with one slice taken out on a plate, and a second smaller knife cut marked in the rest of it, beside two empty plates, on a tile."
+  },
+  "buying-the-empty-shell": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a charcoal suit looks through a magnifying glass at a run-down gray factory with a for-sale board without letters, and smiles."
+  },
+  "tools-into-the-company": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in green overalls carries a big toolbox into a small new office building and holds a white share certificate in the other paw."
+  },
+  "mortgage-comes-along": {
+    "shape": "square",
+    "shows": "A small white house on a flat cart that is pulled into a gray company gate, with a heavy gray ball on a chain that hangs from the house."
+  },
+  "truck-given-to-owner": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in a charcoal suit hands the keys of a shiny green delivery truck to a brown bear in a sweater in front of a small factory."
+  },
+  "building-with-its-debt": {
+    "shape": "square",
+    "shows": "A white office building on a wooden pallet, tied by a gray chain to a heavy gray block, being handed over between two green hooks, on a tile."
+  },
+  "loan-or-investment": {
+    "shape": "square",
+    "shows": "A wooden balance with a white paper note on one side and a green share certificate on the other, both level, on a tile."
+  },
+  "one-return-many-companies": {
+    "shape": "square",
+    "shows": "One thick green folder on a desk into which papers from three small buildings of different sizes slide along three little chutes."
+  },
+  "foreign-investor-bond": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a white scarf and a charcoal coat with a travel bag receives a bond certificate at a bank counter."
+  },
+  "branch-abroad": {
+    "shape": "square",
+    "shows": "A small globe with a green shop on one side of it and a white parent building on the other, joined by a curved rail with a coin on it."
+  },
+  "border-tax-receipts": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green travel coat sorts foreign receipts into two trays at an airport table, with a suitcase beside it."
+  },
+  "eighty-percent-chain": {
+    "shape": "square",
+    "shows": "Three gray office buildings, one under the other like steps, joined by thick green chains, with a small loose building off to the side."
+  },
+  "member-moves-out": {
+    "shape": "square",
+    "shows": "A small green building on a truck that drives out of a fenced yard in which three gray buildings stay behind, on a tile."
+  },
+  "split-year-by-days": {
+    "shape": "square",
+    "shows": "A long wooden ruler-like board of twelve equal blocks, cut in two by a saw at the fifth block, with the left part gray and the right part green."
+  },
+  "loss-helps-profit": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a green sweater with a sack of coins helps a polar bear in a gray sweater out of a hole in the ground with one paw."
+  },
+  "shares-in-two-boxes": {
+    "shape": "square",
+    "shows": "Two small wooden boxes of white share certificates, one with a green ribbon and dusty, the other new, with a few sheets pulled from each, on a tile."
+  },
+  "whose-name-on-the-note": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear hands a stack of coins straight to a small gray factory model, while a giant panda puts its coins into a box in between."
+  },
+  "shrinking-basis-over-parcels": {
+    "shape": "square",
+    "shows": "Three plots of green land of different sizes on a board under a white blanket that is too short to cover them all."
+  },
+  "inherited-partner-seat": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal suit sits down in an empty chair at a partners' table, with a framed portrait of an elderly giant panda on the wall behind it."
+  },
+  "who-pays-if-it-fails": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a hard hat stands under a big gray block and holds it up, while a polar bear in a green sweater stands safely to the side."
+  },
+  "two-hats-partner": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sweater holds a banker's gray bowler hat in one paw and a green work cap in the other and looks from one to the other."
+  },
+  "loss-cannot-be-gifted": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green cardigan hands over a wrapped gift box, and keeps a small gray suitcase that is chained to its own wrist."
+  },
+  "two-halves-of-a-sale": {
+    "shape": "square",
+    "shows": "One round green wooden disk sawn into two equal halves that stand upright on a tile, green over brown, a little apart, with their flat cut edges facing each other and two small gray pegs on one edge that fit two holes in the other."
+  },
+  "goods-still-in-the-family": {
+    "shape": "square",
+    "shows": "A row of boxes moving from a gray factory through a garden fence door into a small shop that stands inside the same fence, on a tile."
+  },
+  "gain-doled-out-yearly": {
+    "shape": "square",
+    "shows": "A charcoal machine with a row of five small trays in front of it, and one green coin in each of the first two, on a tile."
+  },
+  "pocket-to-pocket": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a charcoal coat takes a few coins from its left pocket and puts them into its right pocket."
+  },
+  "clock-stops-early": {
+    "shape": "square",
+    "shows": "A wind-up gray toy train that has run off the end of its track, with a round clock without numbers lying on its side next to it."
+  },
+  "land-leaves-the-fence": {
+    "shape": "square",
+    "shows": "A piece of green land on a wagon that rolls out of an open garden gate toward a gray road, on a tile."
+  },
+  "bakery-partners-split": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear and a giant panda in green aprons cut a big loaf of bread into two parts on the counter of their bakery."
+  },
+  "mortgaged-land-into-partnership": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "polar"
+    ],
+    "shows": "A giant panda puts a wheelbarrow with a small house and a gray ball on a chain down in front of a polar bear, and both take hold of the chain."
+  },
+  "partners-share-the-load": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear and a giant panda in green overalls carry one long heavy gray beam together on their shoulders."
+  },
+  "sunken-building": {
+    "shape": "square",
+    "shows": "A white office building that has sunk halfway into a green lawn, with a small wooden measuring stick beside it, on a tile."
+  },
+  "founding-lunch": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a green blazer and a polar bear in a charcoal suit sign a paper at a small table with a model of their new shop on it."
+  },
+  "paid-first-then-split": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green apron gets one envelope from a cash box before two bowls beside it are filled with what is left in it."
+  },
+  "basis-poured-into-plots": {
+    "shape": "square",
+    "shows": "A green watering can that pours over three small garden beds of different sizes, the last one still dry, on a tile."
+  },
+  "newcomer-midyear": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown",
+      "panda"
+    ],
+    "shows": "A polar bear with a suitcase enters the door of a small office where a brown bear and a giant panda already sit at a table and wave."
+  },
+  "kayak-worth-more": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green raincoat gives a shiny green kayak a pat in front of a small sports shop, with a price tag without numbers on it."
+  },
+  "holding-clock-restarts": {
+    "shape": "square",
+    "shows": "A white stopwatch without numbers, with a green button, leaning against a stack of white share certificates, on a tile."
+  },
+  "indoor-climbing-gym": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sport shirt with a rope around its waist climbs an indoor wall with gray and green holds."
+  },
+  "rope-ends-here": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in climbing gear hangs close above the floor on a green rope that is exactly used up, and looks at its empty paws."
+  },
+  "one-hundred-seats": {
+    "shape": "square",
+    "shows": "A small theater hall with rows of gray seats and a green rope across its entrance, with only a few seats taken by small wooden bear figures."
+  },
+  "year-cut-in-two": {
+    "shape": "square",
+    "shows": "A white paper wall planner of twelve plain squares cut in two by big green scissors, on a tile."
+  },
+  "kitchen-into-the-company": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a white chef's jacket pushes its own big steel oven on a trolley through the door of a new small restaurant."
+  },
+  "signature-is-not-a-loan": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater signs a white paper at a bank desk, with its own wallet still closed in its other paw."
+  },
+  "refill-the-first-bucket": {
+    "shape": "square",
+    "shows": "Two buckets side by side, a small gray one that is filled first by a green tap above it, and a bigger white one that is still empty, on a tile."
+  },
+  "tractor-to-the-owner": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "brown"
+    ],
+    "shows": "A giant panda in green overalls hands the key of a gray tractor to a brown bear in a straw hat in front of a farm shop."
+  },
+  "charity-soup-table": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "brown"
+    ],
+    "shows": "A giant panda in a green apron gives a bowl of soup and bread to an elderly brown bear at a long table."
+  },
+  "many-small-givers": {
+    "shape": "square",
+    "shows": "A clear glass donation box filled with many small coins, with a ring of small wooden bear figures of all sizes around it, on a tile."
+  },
+  "overpaid-director": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a charcoal suit sits behind a big desk and a much too tall stack of coins, in the plain office of a small charity with a donation box."
+  },
+  "family-foundation-board": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "Three brown bears of different ages in suits sit at a long table in front of a big framed portrait and look at a small model of a school."
+  },
+  "museum-banner": {
+    "shape": "square",
+    "shows": "A white museum building with columns and a big plain green banner without letters hanging between them, on a tile."
+  },
+  "mortgaged-office-of-charity": {
+    "shape": "square",
+    "shows": "A small gray office building with a small white hall beside it, joined by a chain to a bank building, on a tile."
+  },
+  "rewritten-rate-table": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in round glasses replaces one sheet in a thick gray ring binder with a new white sheet."
+  },
+  "tax-bracket-steep-stairs": {
+    "shape": "square",
+    "shows": "Two stairways side by side on a tile, a long gentle gray one and a very short steep green one that both reach the same height."
+  },
+  "rent-and-orchard-income": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "An elderly brown bear in a green cardigan gets a basket of green apples from a polar bear trustee in front of a small orchard."
+  },
+  "trustee-gives-painting": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear trustee in a charcoal suit takes a framed landscape picture off a wall and gives it to a young grown brown bear."
+  },
+  "three-storefronts": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater with a toolbox stands in front of three small empty shops with different doors and thinks which one to take."
+  },
+  "founder-interview": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "panda"
+    ],
+    "shows": "A polar bear adviser in a charcoal vest listens with a notepad to a giant panda inventor who shows a small robot on a desk."
+  },
+  "three-tax-jars": {
+    "shape": "square",
+    "shows": "Three glass jars in a row with the same stack of coins beside each, and a different amount of coins fallen into each jar, on a tile."
+  },
+  "owner-works-the-oven": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a white baker's cap pulls a tray of bread out of an oven in its own bakery, with a small empty pay envelope on the wall behind it."
+  },
+  "four-of-five-blocks": {
+    "shape": "square",
+    "shows": "A single straight row of five equal big cubes on a long tile, green over brown: four green cubes side by side, held together by one brown strap, and one white cube apart at the end. There is only one row."
+  },
+  "new-investor-alone": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal coat puts one small wooden chair at the end of a long table where three big green chairs already stand."
+  },
+  "selling-off-the-shop": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green apron hangs a sold sign without letters on the last oven of its nearly empty bakery."
+  },
+  "five-year-gate": {
+    "shape": "square",
+    "shows": "A garden gate with a big green padlock, behind a path of five flat stepping stones, with a snail on the second one, on a tile."
+  },
+  "sell-the-bakery-whole": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a white baker's cap hands a big silver key over the counter of its bakery to a giant panda in a charcoal coat."
+  },
+  "company-and-owner-table": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a charcoal suit and a polar bear in a green sweater sit on two sides of a table with one coin stack between them and plan with a pencil."
+  },
+  "narrow-loss-pipe": {
+    "shape": "square",
+    "shows": "A big tank of green water with a very thin gray pipe at its foot, from which only a small stream runs into a cup, on a tile."
+  },
+  "sell-and-buy-back-gain": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green vest gives a share certificate through the left window of a counter and gets one just like it back at the right window."
+  },
+  "entity-pays-state-tax": {
+    "shape": "square",
+    "shows": "A small gray office building that holds up a green umbrella over three small wooden bear figures, on a tile."
+  },
+  "order-before-year-end": {
+    "shape": "square",
+    "shows": "A parcel on a doorstep beside a small snowman, with a white delivery slip with a green seal on it, on a tile."
+  },
+  "catch-up-payment": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater adds a big pile of coins to the third of four small boxes, after the first two got only a few."
+  },
+  "company-buys-its-shares": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear behind a company counter pays coins to a brown bear in a green coat, who gives a bundle of share certificates back."
+  },
+  "one-division-closed": {
+    "shape": "square",
+    "shows": "A gray factory building with two halves, one half taken down to its floor plan and the other half still at work with a green door, on a tile."
+  },
+  "flexible-clay": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear and a giant panda in green aprons shape one lump of gray clay together on a potter's wheel."
+  },
+  "land-with-old-price": {
+    "shape": "square",
+    "shows": "A green lot with a wooden post on a tile, with a small old gray price tag and a big new white price tag hanging from the same nail, both blank."
+  },
+  "cracked-vase-contributed": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green cardigan puts a cracked gray vase on a shared table with a small blank tag that names it as its own."
+  },
+  "minimum-promise-bucket": {
+    "shape": "square",
+    "shows": "A white bucket with a green line on its inside, half filled by one tap and topped up to the line by a second small tap, on a tile."
+  },
+  "swap-within-seven-years": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear gives a small model of a building to a polar bear and takes a small model of a farm field from it, over a table with an hourglass."
+  },
+  "goods-remember-the-shop": {
+    "shape": "square",
+    "shows": "A wooden crate of green kettles that stands in a living room beside an armchair, with a small shop awning still fixed on it."
+  },
+  "salary-or-draw": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sweater holds a sealed pay envelope in one paw and scoops coins from an open cash box with the other."
+  },
+  "profit-inside-a-loss": {
+    "shape": "square",
+    "shows": "A big gray box with a dent in it that is cut open to show a small green cube inside, on a tile."
+  },
+  "business-goes-on": {
+    "shape": "square",
+    "shows": "A small green shop that stays open with a light on, while a wooden chair is carried out at one side and a new chair comes in at the other."
+  },
+  "gift-or-sale-in-disguise": {
+    "shape": "square",
+    "shows": "A white building model with a big fake mustache and glasses, next to a stack of coins, on a tile."
+  },
+  "retiring-partner-farewell": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "An elderly polar bear in a gray cardigan with a cardboard box and a plant shakes hands with a brown bear in a green vest at an office door."
+  },
+  "old-shell-new-coat": {
+    "shape": "square",
+    "shows": "A gray office building that wears a new green coat of paint on its front while its side still shows old cracked gray paint, on a tile."
+  },
+  "invoice-from-last-year": {
+    "shape": "square",
+    "shows": "A dusty white bill with a spider web on it, lying on top of a clean new green folder, on a desk."
+  },
+  "wrong-heir-forgiven": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "polar"
+    ],
+    "shows": "A giant panda in a charcoal vest mends a torn white certificate with tape while a polar bear judge in a black robe nods."
+  },
+  "hands-on-landlord": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in green overalls carries clean towels and a toolbox along the corridor of a small hotel."
+  },
+  "joins-with-the-others": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda",
+      "polar"
+    ],
+    "shows": "A brown bear, a giant panda, and a polar bear each put one tool on the same workbench at the same time."
+  },
+  "wages-and-deduction-seesaw": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater stands on a balance board with a pay envelope in one paw and a blank white form in the other."
+  },
+  "borrow-from-own-company": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sweater signs a white loan note at its own company's desk before it takes a small bag of coins."
+  },
+  "midday-price": {
+    "shape": "square",
+    "shows": "A wooden board with a wavy gray line and a green pin set halfway between its highest and lowest points, on a tile."
+  },
+  "no-thank-you-gift": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater politely holds up one paw and pushes a wrapped gift box back over a table."
+  },
+  "one-gift-for-each": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "An elderly polar bear in a green cardigan puts one equal white envelope on each of six plates along a family table."
+  },
+  "piggy-bank-with-guardian": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "young": true,
+    "shows": "A giant panda parent in a green sweater holds a big piggy bank for a small panda cub that stretches up to it."
+  },
+  "gift-above-the-wall": {
+    "shape": "square",
+    "shows": "A stack of white gift boxes that reaches over the top of a gray garden wall, with the one box above it in green, on a tile."
+  },
+  "dented-piano-gift": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear gives an old gray piano with a broken lid and a green bow to a giant panda in a living room."
+  },
+  "shares-for-the-student": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A young grown polar bear in a green hooded sweatshirt with a backpack gets a white share certificate from its grandfather, an elderly polar bear, on a campus lawn."
+  },
+  "pretax-pharmacy": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sweater pays for a white bag at a pharmacy counter with a card with a small green cross on it."
+  },
+  "use-it-or-lose-it": {
+    "shape": "square",
+    "shows": "A glass jar of coins with a small hole at its foot from which a few coins fall out next to a wall calendar with one page left, on a tile."
+  },
+  "two-gifts-in-one-year": {
+    "shape": "square",
+    "shows": "Two donation boxes stacked on one plain calendar page, next to a second calendar page that is empty, on a tile."
+  },
+  "pay-as-you-earn-drip": {
+    "shape": "square",
+    "shows": "A wooden barrel with a tap that drips green water into a row of four equal cups, on a tile."
+  },
+  "piano-to-the-museum": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "Two polar bears in gray overalls push a big black piano up a ramp of a white museum with columns."
+  },
+  "shares-instead-of-cash": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green blazer holds a wallet back in one paw and puts a white share certificate into a donation box with the other."
+  },
+  "half-price-for-charity": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in green overalls sells a piece of farmland to an animal shelter for a small stack of coins, and both shake hands over the fence."
+  },
+  "december-desk": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater works late at a desk with a small snow-covered fir tree outside the dark window and a stack of papers."
+  },
+  "unusual-return-drawer": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in round glasses pulls a very long drawer of a gray cabinet open and finds a globe, a share certificate, and a toy in it."
+  },
+  "option-rules-at-grant": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a charcoal suit explains the small print of a white contract to a giant panda in a green hooded sweatshirt with a laptop."
+  },
+  "thirty-day-election": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sweater runs to a mailbox with a white envelope while a small hourglass sits on the mailbox."
+  },
+  "two-scales-higher-wins": {
+    "shape": "square",
+    "shows": "Two kitchen scales side by side with the same pile of papers on both, one of which has sunk lower and has a green plate, on a tile."
+  },
+  "credit-thaws-later": {
+    "shape": "square",
+    "shows": "A block of pale ice with coins frozen in it that melts slowly into a small green bowl, on a tile."
+  },
+  "toddler-with-stock": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "young": true,
+    "shows": "A small panda cub in a green romper sits on the floor and plays with a big white share certificate like a drawing."
+  },
+  "interest-made-visible": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater breathes on a window pane, and a coin shape shows up on the fogged glass."
+  },
+  "working-abroad": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a charcoal coat with a briefcase walks past a foreign old town street of narrow houses, with a small travel bag on wheels."
+  },
+  "tiny-flat-abroad": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green sweater opens the window of a tiny room high over the roofs of an old foreign town."
+  },
+  "pruning-the-losers": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green apron cuts two dry branches off a small tree that has green leaves everywhere else."
+  },
+  "surtax-sprinkles": {
+    "shape": "square",
+    "shows": "A bowl of green ice cream with a small extra spoon of gray sprinkles on top beside it, on a tile."
+  },
+  "shares-to-grandmother": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A young grown polar bear in a charcoal coat gives a white envelope with a green ribbon to an elderly polar bear in an armchair."
+  },
+  "silent-or-working-owner": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a green apron works at a busy counter, while a giant panda co-owner sits outside in a deck chair with a newspaper."
+  },
+  "must-take-some-out": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "An elderly polar bear in a green cardigan takes one egg out of a well-filled nest on a kitchen table."
+  },
+  "back-door-to-garden": {
+    "shape": "square",
+    "shows": "A small greenhouse whose front door is blocked by a gray barrier and whose small green back door stands open, on a tile."
+  },
+  "couple-at-the-advisers": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A brown bear couple, one in a green sweater and one in a gray dress, sit across a desk from a polar bear adviser with a chart of plain bars."
+  },
+  "january-payment": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a green coat and a white scarf puts an envelope into a mailbox in falling snow."
+  },
+  "autumn-tax-visit": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "brown"
+    ],
+    "shows": "A giant panda in a charcoal vest and a brown bear in a green scarf sit at a desk by a window with brown autumn leaves outside."
+  },
+  "draft-from-pay-stubs": {
+    "shape": "square",
+    "shows": "A pencil drawing of a white house shape on paper beside a neat pile of pay slips and a laptop, on a desk."
+  },
+  "retiree-and-the-bump": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "An elderly polar bear in a green cardigan drives a small gray car up to a steep bump in the road."
+  },
+  "promotion-next-year": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal suit carries its desk things up a few office stairs to a bigger green door."
+  },
+  "farm-sold-in-december": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a green coat and a polar bear in a gray coat shake hands in front of a snowy barn, with a bundle of five envelopes in the brown bear's paw."
+  },
+  "oldest-tree-to-charity": {
+    "shape": "square",
+    "shows": "A row of four young trees in pots, and one tall old tree in a green pot being wheeled on a cart toward a white gate, on a tile."
+  },
+  "straight-from-the-ira": {
+    "shape": "square",
+    "shows": "A white nest egg that rolls along a green chute straight into a donation box, past a small house, on a tile."
+  },
+  "own-money-on-the-table": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater empties its wallet and its pockets onto a table in front of a small model of a windmill."
+  },
+  "bank-loan-on-the-building": {
+    "shape": "square",
+    "shows": "A white apartment house on a tile with a small bank building beside it, joined by a green ribbon that is tied around the house alone."
+  },
+  "reading-is-not-working": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal suit sits in an armchair and reads a white report, while behind it two others carry crates."
+  },
+  "bakery-and-coffee-shop": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a white apron carries a tray of bread across a small street from a green bakery to a gray coffee shop."
+  },
+  "rents-to-itself": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a charcoal suit puts a coin out of its right paw into its own left paw in front of a small workshop door."
+  },
+  "full-time-realtor": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green blazer with a big ring of keys and a clipboard walks fast between three apartment houses."
+  },
+  "rental-house-repair": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in green overalls paints the door of a small white rental house and has a phone at its ear."
+  },
+  "suitcase-opens-at-last": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green coat hands over the key of a small boat house and opens a gray suitcase full of papers with a big smile."
+  },
+  "gift-with-baggage": {
+    "shape": "square",
+    "shows": "A wrapped white gift box with a small gray suitcase tied to it by a green ribbon, on a tile."
+  },
+  "whole-life-on-the-table": {
+    "shape": "square",
+    "bears": [
+      "panda",
+      "brown"
+    ],
+    "shows": "A giant panda adviser in a charcoal vest looks with a brown bear at a table with a small house, a graduation cap, an umbrella, and a nest egg on it."
+  },
+  "early-door-with-exceptions": {
+    "shape": "square",
+    "shows": "A white safe with a small green side flap in its door that is open just enough for one stack of coins, on a tile."
+  },
+  "five-rings-of-a-tree": {
+    "shape": "square",
+    "shows": "A cut tree trunk with five clear rings, standing beside a young green sapling in a pot, on a tile."
+  },
+  "tax-now-or-later-doors": {
+    "shape": "square",
+    "shows": "Two garden gates, one with a toll box in front of the garden and one with a toll box behind it, on a tile."
+  },
+  "heirs-get-a-fresh-price": {
+    "shape": "square",
+    "shows": "An old oak tree with a new blank green tag on it, beside an old gray tag that lies on the grass, on a tile."
+  },
+  "policy-changes-hands": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in a charcoal coat buys a folded paper with a green umbrella seal from a brown bear for a stack of coins."
+  },
+  "two-names-on-the-door": {
+    "shape": "square",
+    "shows": "A white house with two green mailboxes side by side and two coats on hooks at its open door, on a tile."
+  },
+  "old-name-on-the-form": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a gray sweater finds a dusty white form in a drawer and looks alarmed at a small faded framed picture that lies on it."
+  },
+  "ten-year-emptying-jar": {
+    "shape": "square",
+    "shows": "A tall glass jar of coins with ten even gray rings on it and a green tap at its foot, on a tile."
+  },
+  "best-of-both-coat": {
+    "shape": "square",
+    "shows": "A coat hanger with a coat that is green silk on one side and thick gray wool on the other, on a stand, on a tile."
+  },
+  "depreciation-comes-back": {
+    "shape": "square",
+    "shows": "A charcoal machine with a boomerang-shaped green piece lying in front of it, on a tile."
+  },
+  "inherited-tractor": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A young grown brown bear in green overalls finds an old gray tractor under a white cloth in a barn."
+  },
+  "straight-line-staircase": {
+    "shape": "square",
+    "shows": "A white apartment building beside a long stairway with perfectly even steps that lead down from its roof, on a tile."
+  },
+  "commercial-building-sold": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "panda"
+    ],
+    "shows": "A polar bear in a charcoal suit gives a big silver key to a giant panda in a green coat in front of a gray commercial building."
+  },
+  "three-assets-on-the-lawn": {
+    "shape": "square",
+    "shows": "A small truck, a machine, and a plot of land with a tree in a row on three small tiles, each with a blank price tag."
+  },
+  "investor-in-closed-startup": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal coat stands in front of a small empty shop with a broken toy robot in its window and holds a certificate."
+  },
+  "seed-to-big-tree": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green vest stands proud beside a very tall tree that grows out of a small broken flower pot."
+  },
+  "swap-startup-for-startup": {
+    "shape": "square",
+    "shows": "Two small white rockets on two stands, and a green coin pouch on a rail on its way from the first to the second, on a tile."
+  },
+  "tractor-paid-in-parts": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear on a gray tractor gives one of several white envelopes to a brown bear who stands at a farm gate."
+  },
+  "building-and-four-payments": {
+    "shape": "square",
+    "shows": "A white building on a tile, with one rolled mortgage paper, one small coin stack, and three equal envelopes in a row in front of it."
+  },
+  "quick-resale-in-the-family": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a green sweater gets a house key from an elderly brown bear and passes it on right away to a polar bear in a gray coat behind it."
+  },
+  "scrapped-sold-traded": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green vest with a clipboard walks along a yard with an old car, a scrapped machine, and an empty parking place."
+  },
+  "missing-machine-on-floor": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal vest holds a flashlight on a clean rectangle on a dusty factory floor where a machine used to stand."
+  },
+  "keys-back-to-bank": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "A brown bear in a gray coat puts the keys of a small shop on the desk of a polar bear banker."
+  },
+  "old-receipt-in-the-attic": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green cardigan opens an old chest in an attic and finds a faded old paper under a painting."
+  },
+  "business-in-parts": {
+    "shape": "square",
+    "shows": "A small green shop taken apart into its roof, shelves, oven, boxes, and a shining star on a board, neatly laid out in a grid."
+  },
+  "note-given-to-daughter": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "An elderly polar bear in a green cardigan gives a white paper with a green seal to a younger polar bear over a kitchen table."
+  },
+  "building-with-furniture": {
+    "shape": "square",
+    "shows": "A white apartment building with its roof off and a green sofa, a stove, and a fridge lifted out next to it, on a tile."
+  },
+  "highway-through-the-lot": {
+    "shape": "square",
+    "shows": "A wide gray road that is being built right through a green field, with a small house at the side, a white paper on a post, on a tile."
+  },
+  "seat-for-sale": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal suit carries its own wooden chair away from a round meeting table with three other chairs."
+  },
+  "warehouse-for-apartments": {
+    "shape": "square",
+    "shows": "A gray warehouse and a white apartment house on two halves of a round turning plate that swap places, on a tile."
+  },
+  "mortgages-weighed-out": {
+    "shape": "square",
+    "shows": "A wooden balance with a small house with a big gray ball on one pan and a house with a small ball and a few coins on the other."
+  },
+  "old-years-come-along": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in green overalls carries a worn wall calendar from an old house over to a new white one."
+  },
+  "two-owners-trade-buildings": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear and a giant panda in coats trade models of two different buildings over a fence, each with a rolled mortgage paper tied to it."
+  },
+  "two-year-wait-for-family": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear and a brown bear in coats shake hands between two houses, with an hourglass as tall as they are in the middle."
+  },
+  "intermediary-holds-cash": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a charcoal suit stands between two houses and keeps a locked green cash box under its arm."
+  },
+  "one-price-two-houses": {
+    "shape": "square",
+    "shows": "One big green ribbon that is wrapped around two small white houses and a plot of land together, on a tile."
+  },
+  "insurer-pays-lender-first": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a gray coat looks on as a white check goes from an insurance desk right to a bank desk beside it."
+  },
+  "tempted-to-buy-from-cousin": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "Two giant pandas face each other: one in a green sweater holds up one open paw to say no, and the other, in a gray vest, holds out one big gray key."
+  },
+  "price-at-the-kitchen-table": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "Two brown bears in the same knitted green sweaters make a deal over a small model boat at a kitchen table."
+  },
+  "bonus-not-yet-paid": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "panda"
+    ],
+    "shows": "A polar bear in a charcoal suit writes in a ledger while a giant panda in a green work vest still holds out an empty paw."
+  },
+  "partner-sells-to-own-firm": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal coat hands the key of an old green truck to the clerk, also a giant panda, in the doorway of its own small company."
+  },
+  "family-tree-two-rules": {
+    "shape": "square",
+    "shows": "A wooden stand shaped like a tree with small round blank picture frames, some of them framed in green and some in gray, on a tile."
+  },
+  "ownership-through-a-company": {
+    "shape": "square",
+    "shows": "A nest of three open wooden boxes inside one another, with a small green share certificate in the innermost one, on a tile."
+  },
+  "loss-stays-in-the-family": {
+    "shape": "square",
+    "shows": "A gray coin with a crack in it that lies between two houses joined by one garden fence, on a tile."
+  },
+  "no-tacking-new-stopwatch": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a green sweater presses the button of a fresh white stopwatch next to a boat with a bow on it."
+  },
+  "interest-free-for-daughter": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal sweater lends a bag of coins to its grown daughter in a green dress in front of a small house with a for-sale post."
+  },
+  "shareholder-term-loan": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a green cardigan signs a long white loan paper with an hourglass beside it at the desk of a small factory."
+  },
+  "price-hides-interest": {
+    "shape": "square",
+    "shows": "A white price tag peeled open at one corner, with a small green coin hidden under it, on a tile."
+  },
+  "two-years-of-watching": {
+    "shape": "square",
+    "shows": "A white house behind a low fence with a big round clock without numbers on a post and a small security camera, on a tile."
+  },
+  "cheap-cabin-for-nephew": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A young brown bear in a green sweater puts two small coins into the open paw of an older brown bear in a gray cardigan, who holds out a gray key with the other paw, in front of a small log cabin with a green bow on its door."
+  },
+  "net-check-is-not-price": {
+    "shape": "square",
+    "shows": "A tall stack of coins with its top part set aside under a bank building model and a small bill, and only a short stack left, on a tile."
+  },
+  "skid-steer-loader": {
+    "shape": "square",
+    "shows": "A small charcoal skid steer loader with a green shovel in front, on a tile of brown earth."
+  },
+  "mortgage-taken-over": {
+    "shape": "square",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear hands the end of a gray chain that is tied to a small office building to a brown bear, who takes hold of it."
+  },
+  "owner-buys-headquarters": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a charcoal suit stands on both sides of a handshake with its own mirror image in front of a small office building."
+  },
+  "wood-router-machine": {
+    "shape": "square",
+    "shows": "A big workshop machine that carves wood: a wide charcoal flat bed with a light brown board on it, and a gray bridge across the bed that holds a small green motor with one thin upright drill bit, which cuts a curved groove into the board. There is no round saw blade."
   }
 }

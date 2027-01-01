@@ -598,99 +598,19 @@ They looked like deviations,
 until somebody asked why.
 
 137
-00:05:54,381 --> 00:05:55,774
-Here's one from the chapters.
-
-138
-00:05:55,774 --> 00:05:58,654
-This time it's Bear, and there
-are four findings again.
-
-139
-00:05:58,654 --> 00:06:00,234
-Only one of them is a bad day.
-
-140
-00:06:00,234 --> 00:06:02,194
-Stop the video here, and work it out.
-
-141
-00:06:11,069 --> 00:06:13,050
-Put the first question to each one.
-
-142
-00:06:13,050 --> 00:06:16,670
-A scan that covers the servers, and
-leaves out the network devices?
-
-143
-00:06:16,790 --> 00:06:19,350
-Run it perfectly, and it
-still leaves them out.
-
-144
-00:06:19,350 --> 00:06:20,410
-That's design.
-
-145
-00:06:20,510 --> 00:06:22,790
-No control when somebody changes jobs?
-
-146
-00:06:22,790 --> 00:06:24,970
-There's nothing there that
-could have a bad day.
-
-147
-00:06:24,970 --> 00:06:27,730
-A missing control is a
-design deficiency too.
-
-148
-00:06:27,730 --> 00:06:29,710
-A password with four characters?
-
-149
-00:06:29,710 --> 00:06:33,110
-The policy's followed perfectly,
-and the passwords are still weak.
-
-150
-00:06:33,110 --> 00:06:34,150
-Design again.
-
-151
-00:06:34,250 --> 00:06:35,650
-And the monitoring tool?
-
-152
-00:06:35,650 --> 00:06:38,050
-If it had been on all year,
-it would've been enough.
-
-153
-00:06:38,050 --> 00:06:40,230
-Somebody switched it off for three weeks.
-
-154
-00:06:40,230 --> 00:06:43,430
-So that's the operating
-deviation, and it's the answer.
-
-155
-00:06:45,043 --> 00:06:48,743
+00:05:54,445 --> 00:05:58,145
 So the next time that something
 fails, don't ask who slipped.
 
-156
-00:06:48,743 --> 00:06:50,503
+138
+00:05:58,145 --> 00:05:59,905
 Ask if it could ever have worked.
 
-157
-00:06:50,663 --> 00:06:52,892
+139
+00:06:00,065 --> 00:06:02,293
 In the next video, we'll test 25 days,
 
-158
-00:06:52,892 --> 00:06:57,463
+140
+00:06:02,293 --> 00:06:06,865
 find one where nobody did the review,
 and decide whether one is too many.

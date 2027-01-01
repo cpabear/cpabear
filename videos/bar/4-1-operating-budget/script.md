@@ -3,7 +3,6 @@ number: 4.1
 title: From a sales forecast // to a purchase order
 subtitle: Start at the end, and work backward
 bear: knitting
-question: MCQ-BAR-00203
 ---
 
 ## An easy order (hook)
@@ -147,30 +146,6 @@ image scale 1:1 w=380
 ```
 
 You try one. Koala makes wool socks, too, [t1] and it plans to sell 2,000 pairs in January, [t1b] and 1,600 in February. [t2] For socks, the policy is 25% of the next month's sales. [t3] A pair takes 0.2 hours, at $20 an hour. How many pairs should it make in January, and what will the labor cost? [stop] Stop the video here, and work it out. [pause 8] [go] [g1] It sells 2,000. [g2] It has to end with 25% of February, which is 400. [g3] And it started with 25% of January, which is 500. [g4] So it makes 1,900. That's fewer than it sells, because it needs less on the shelf than it used to. When sales are growing, you make more than you sell. When they're falling, you make less. That's a good way to check your answer. [g5] And the labor goes with the 1,900. [g6] $7,600.
-
-## Units for Polar (question)
-
-Here's one from the book. You're looking for units, and you've been given one number that you don't need. Before you work it out, look at the two months. Should the answer be more than April's sales, or less? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Sales are growing, so it makes more
-[left 54]
-table Polar, April | Units
-- @a Sales | 8,000
-- @b Plus 25% of 10,000 | 2,500
-- @c Less 25% of 8,000 | 2,000
-- (total) @d To produce | 8,500
-[right]
-answers
-- @x1 7,500 ;; It's backward
-- @x2 8,000 ;; Forgets the shelf
-- @ok 8,500
-- @x3 10,500 ;; Forgets what's on hand
-```
-
-[a] April sells 8,000. [b] It has to end with 25% of May, and that's 2,500. [c] It started with 25% of April, so there's 2,000 on hand already. [d] That leaves 8,500 to make, [ok] and there's the answer. [x1] 7,500 is backward. It adds what's on hand, and subtracts what you want at the end. You could've crossed it out before you started, because sales are growing, so Polar has to make more than it sells. [x2] 8,000 just makes what it sells. [x3] And 10,500 adds the ending stock, but it forgets that the shelf wasn't empty. The $40 price is for the sales budget. You don't need it here.
 
 ## Where to go next (outro)
 

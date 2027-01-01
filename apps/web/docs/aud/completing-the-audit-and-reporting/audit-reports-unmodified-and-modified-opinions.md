@@ -212,11 +212,24 @@ What is the earliest date Honeycomb & Hollow may use as the date of its report?
 
 Under AICPA auditing standards (GAAS), the report is dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence for the opinion, including evidence that the audit documentation has been reviewed, that all the statements, including the notes, have been prepared, and that management has asserted that it takes responsibility for them. The last of those conditions is met on March 6. The date matters because it ends the auditor's responsibility for searching out subsequent events, so dating the report earlier would leave a gap, and dating it at delivery would stretch that responsibility for no reason.
 
+```drawing
+id: FIG-AUD-00559
+# The last piece of evidence arrives on March 6
+text: A timeline. February 20: Fieldwork. March 2: Partner's review, final draft. March 6: Management takes responsibility. March 15: Delivery. A period: Evidence still to come. A period: All in hand.
+timeline 0..23 pad=60
+- 0 w=300 February 20 ;; Fieldwork
+- 10 ^ w=420 March 2 ;; Partner's review, final draft
+- 14 w=420 __March 6__ ;; Management takes responsibility
+- 23 w=300 March 15 ;; Delivery
+- span green 0..14 Evidence still to come
+- span gray 14..23 All in hand
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00888">
 
-The auditor's report on Bear Co. is dated March 6, Year 2. On March 12, before its release, a fire destroys Bear's warehouse. The same day, the auditor audits Note 15 on the fire but extends no other subsequent events procedures. How should the report be dated?
+The auditor's report on Bear Co. is dated March 6, Year 2. On March 12, before its release on March 20, a fire destroys Bear's warehouse. The same day, the auditor audits Note 15 on the fire but extends no other subsequent events procedures. How should the report be dated?
 
 - March 6, Year 2, with no separate date for Note 15
   > The original date alone would mean the auditor's responsibility for subsequent events ended on March 6, yet Note 15 describes a March 12 event. The note needs its own date.
@@ -228,6 +241,17 @@ The auditor's report on Bear Co. is dated March 6, Year 2. On March 12, before i
   > The release date is not a report date. The report is dated when the auditor obtained sufficient appropriate evidence for the opinion.
 
 The report date marks the end of the auditor's responsibility for searching out subsequent events. When an event that requires disclosure comes to light after the report date but before the report is released, the auditor may dual date the report: the original date for everything except the note describing the new event, which carries its own later date. Dating the whole report later is also possible, but only if the auditor extends its subsequent events procedures to the new date.
+
+```drawing
+id: FIG-AUD-00560
+# Only Note 15 gets the later date
+text: A timeline. March 6: Report date. March 12: Fire, and audit of Note 15. A period: Events of all kinds. A period: Note 15 alone.
+timeline -6..8 pad=40
+- 0 w=300 March 6 ;; Report date
+- 6 w=420 March 12 ;; Fire, and audit of Note 15
+- span green -6..0 Events of all kinds
+- span gray 0..6 Note 15 alone
+```
 
 </MultipleChoice>
 
@@ -278,6 +302,23 @@ Polar Inc. is an issuer and not an emerging growth company. During the audit, th
 
 A critical audit matter is a matter arising from the audit that was communicated or required to be communicated to the audit committee and that both (1) relates to accounts or disclosures that are material to the financial statements and (2) involved especially challenging, subjective, or complex auditor judgment. Many matters reach the audit committee; only those that meet both tests are CAMs. Goodwill impairment testing is a common CAM because it rests on forecasts and discount rates. For each CAM, the report identifies it, describes the principal considerations, describes how the auditor addressed it, and refers to the relevant accounts or disclosures.
 
+```drawing
+id: FIG-AUD-00561
+# Only goodwill passes both tests
+text: A table. Goodwill impairment, Material account?: Yes; Especially hard to judge?: Yes. Small private investment, Material account?: No; Especially hard to judge?: Yes. Cash, all confirmed, Material account?: Yes; Especially hard to judge?: No. The firm's independence, Material account?: No account; Especially hard to judge?: No.
+table Matter | Material account? | Especially hard to judge?
+- Goodwill impairment | __Yes__ | __Yes__
+- Small private investment | No | Yes
+- Cash, all confirmed | Yes | No
+- The firm's independence | No account | No
+[phone]
+table Matter | Material? | Hard?
+- Goodwill | __Yes__ | __Yes__
+- Private investment | No | Yes
+- Cash | Yes | No
+- Independence | No account | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00890">
@@ -294,6 +335,16 @@ Each of the following audits is performed under PCAOB standards. In which audit 
   > Under PCAOB standards, the CAM requirements do not apply when the auditor expresses an adverse opinion or disclaims an opinion.
 
 CAMs are required in issuer audit reports except for audits of emerging growth companies, brokers and dealers, investment companies other than business development companies, and certain employee benefit plans. A large accelerated filer cannot be an emerging growth company, so its audit is covered. The type of opinion matters too: a qualified report still includes the CAM section, but the CAM requirements do not apply to an adverse opinion or a disclaimer. Communicating a CAM never substitutes for a modified opinion.
+
+```drawing
+id: FIG-AUD-00562
+# A qualified opinion still leaves the CAM section in
+text: Questions in order. Is the company exempt? (Emerging growth company, broker-dealer). If yes: No CAMs required. Is the opinion adverse, or a disclaimer? If yes: No CAMs required. At the end: Report CAMs, or say there are none.
+fork
+- Is the company exempt? ;; Emerging growth company, broker-dealer | Yes > No CAMs required
+- Is the opinion adverse, or a disclaimer? | Yes > No CAMs required
+- (end) Report CAMs, or say there are none
+```
 
 </MultipleChoice>
 
@@ -379,6 +430,22 @@ The auditor of Kodiak Partners, a nonissuer, is engaged to communicate key audit
   > The matter is described in the going concern section required under GAAS, and the KAM section refers to that section rather than describing the matter again.
 
 Two kinds of matters are key audit matters by their nature but are not described in the KAM section: a matter that causes a qualified opinion and substantial doubt about going concern. Each is reported in the section its own standard requires (the Basis for Qualified Opinion section, or the section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern"), and the KAM section includes a reference to it. Kodiak's opinion is unmodified, so the auditor reports the going concern section and the KAM section, and the KAM section points to the going concern section.
+
+```drawing
+id: FIG-AUD-00564
+# Described in its own section, and only mentioned in KAMs
+text: A table. Substantial doubt, Described in: Going concern section; KAM section: A reference. Cause of a qualified opinion, Described in: Basis for Qualified Opinion; KAM section: A reference. Any other key audit matter, Described in: The KAM section; KAM section: In full.
+table Matter | Described in | KAM section
+- Substantial doubt | __Going concern section__ | A reference
+- Cause of a qualified opinion | Basis for Qualified Opinion | A reference
+- Any other key audit matter | The KAM section | In full
+[phone]
+table Matter | Described in
+- Substantial doubt | __Going concern section__
+- Cause of a qualified opinion | Basis for Qualified Opinion
+- Any other key audit matter | KAM section
+small The KAM section refers to the first two.
+```
 
 </MultipleChoice>
 
@@ -533,6 +600,16 @@ Bear Co. refuses to use the equity method for an investment, understating it by 
 
 An effect is pervasive if it is not confined to specific elements, accounts, or items; if it is confined but represents a substantial portion of the financial statements; or, for a disclosure, if it is fundamental to users' understanding of the statements. Bear's misstatement is confined to two lines, but the understatement of the investment equals 40% of total assets, a substantial portion of the statements, so the effect is pervasive. What counts is the size of the misstatement, not of the account: had the equity-method amount been close to cost, the same error in the same account could have been material but not pervasive. Because the problem is a misstatement and the effect is material and pervasive, the auditor would express an adverse opinion.
 
+```drawing
+id: FIG-AUD-00565
+# One account, but the error is 40% of total assets
+text: Bars to compare. Total assets, as reported: 100%. Missing from the investment account: 40%.
+stack max=140 Total assets, as reported
+- gray 100 100%
+stack max=140 Missing from the investment account
+- green 40 __40%__
+```
+
 </MultipleChoice>
 
 ### When the Statements Are Misstated {/* #when-the-statements-are-misstated */}
@@ -557,6 +634,15 @@ Polar Inc., a nonissuer, refuses to consolidate a material subsidiary, record si
   > A disclaimer is for an evidence problem. The auditor has the evidence it needs; the problem is what the statements say.
 
 The opinion turns on two questions. The problem is a misstatement, not a lack of evidence, because the auditor obtained sufficient appropriate evidence and management will not correct what it found. And the effect is pervasive, because the misstatements are not confined to specific items but run through most of the statements. A material and pervasive misstatement calls for an adverse opinion, which says the financial statements do not present fairly. A misstatement confined to specific accounts would lead to a qualified opinion instead.
+
+```drawing
+id: FIG-AUD-00566
+# The auditor knows it is wrong, and it is everywhere
+text: A table. Misstated, Confined: Qualified; Pervasive: Adverse. Not enough evidence, Confined: Qualified; Pervasive: Disclaimer.
+table | Confined | Pervasive
+- Misstated | Qualified | __Adverse__
+- Not enough evidence | Qualified | Disclaimer
+```
 
 </MultipleChoice>
 
@@ -661,6 +747,16 @@ Before being engaged, an auditor learns that Panda Industries, a nonissuer, will
   > The auditor has already concluded that the limitations would result in a disclaimer, which takes into account what other procedures could achieve. Planning them does not change the rule against accepting.
 
 AICPA auditing standards (GAAS) address limitations imposed before the engagement is accepted: if management or those charged with governance impose a limitation in the terms of a proposed audit that the auditor believes will result in a disclaimer of opinion on the financial statements as a whole, the auditor should not accept the limited engagement as an audit, unless law or regulation requires it. Panda's restriction reaches a subsidiary holding 70% of assets, so the auditor expects a disclaimer and declines. A limitation that arose after acceptance would instead lead the auditor to ask for its removal, inform those charged with governance, and then qualify, disclaim, or withdraw.
+
+```drawing
+id: FIG-AUD-00568
+# A limit known in advance that would end in a disclaimer
+text: Questions in order. Would it lead to a disclaimer? (Yes: 70% of assets are off limits). If no: The auditor may accept. Does law or regulation require the audit? If yes: The auditor may accept. At the end: Decline it as an audit.
+fork
+- Would it lead to a disclaimer? ;; Yes: 70% of assets are off limits | No > The auditor may accept
+- Does law or regulation require the audit? | Yes > The auditor may accept
+- (end) Decline it as an audit
+```
 
 </MultipleChoice>
 
@@ -811,6 +907,17 @@ A \$2,000,000 to \$3,000,000 loss from a lawsuit against Cub Entertainment, a no
 
 An uncertainty such as pending litigation does not by itself change the opinion. What matters is whether the financial statements account for it and disclose it as the framework requires. For a reasonably possible loss, ASC 450 calls for disclosure of the nature of the contingency and an estimate of the possible loss or range, but no accrual. Cub's statements omit that disclosure, which is a misstatement. Because it is material but not pervasive, the auditor expresses a qualified opinion; if it were pervasive, the opinion would be adverse. Had management disclosed the lawsuit properly, the opinion would be unmodified, perhaps with an emphasis-of-matter paragraph pointing to the note.
 
+```drawing
+id: FIG-AUD-00572
+# The uncertainty is no problem, but hiding it is
+text: Questions in order. Does U.S. GAAP require the note? (Yes: the loss is reasonably possible). If no: Unmodified opinion. Did management leave it out? If no: Unmodified opinion. Is the omission pervasive? If yes: Adverse opinion. At the end: Qualified opinion.
+fork
+- Does U.S. GAAP require the note? ;; Yes: the loss is reasonably possible | No > Unmodified opinion
+- Did management leave it out? | No > Unmodified opinion
+- Is the omission pervasive? | Yes > Adverse opinion
+- (end) Qualified opinion
+```
+
 </MultipleChoice>
 
 ---
@@ -899,6 +1006,17 @@ Kodiak Partners, a nonissuer, refuses to let its auditor confirm material accoun
   > An emphasis-of-matter paragraph points to a matter that is properly presented and supported. It cannot make up for evidence the auditor could not obtain.
 
 A limitation imposed by management goes through set steps: the auditor asks management to remove it, informs those charged with governance when management refuses, and tries alternative procedures. When those fail, the opinion depends on the possible effects: qualified when they are material but not pervasive, as here, and a disclaimer, or withdrawal where practicable, when they are pervasive. The Basis for Qualified Opinion section states the reasons the auditor could not obtain the evidence.
+
+```drawing
+id: FIG-AUD-00576
+# Each step gives the audit one more chance
+text: Questions in order. Does management lift the limit when asked? If yes: No limitation is left. Do other procedures give the evidence? If yes: No limitation is left. Could the effects be pervasive? If yes: Disclaim, or withdraw. At the end: Qualified opinion.
+fork
+- Does management lift the limit when asked? | Yes > No limitation is left
+- Do other procedures give the evidence? | Yes > No limitation is left
+- Could the effects be pervasive? | Yes > Disclaim, or withdraw
+- (end) Qualified opinion
+```
 
 </MultipleChoice>
 

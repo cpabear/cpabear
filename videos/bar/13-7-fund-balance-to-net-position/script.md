@@ -3,7 +3,6 @@ number: 13.7
 title: From fund balance // to net position
 subtitle: One county, ten adjustments
 bear: scale
-question: MCQ-BAR-01043
 years: as recorded
 ---
 
@@ -199,30 +198,6 @@ recap
 ```
 
 Here's the list to keep. [k1] Capital assets: [k1b] add them, net of depreciation. [k2] Bonds, any premium, and accrued interest: [k2b] subtract. [k3] Leave and pensions: [k3b] subtract those too, but add the deferred outflows. [k4] Taxes that are earned but come in late: [k4b] add. [k5] And internal service funds: [k5b] add their net position.
-
-## One that moves only one side (question)
-
-Here's one from the book. It's about the year, and not just the last day of it. For each choice, ask two things. What does it do to fund balance? And what does it do to net position? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Ask what each one does to both
-[left 54]
-table | Fund balance | Net position
-- @a Principal | Down | ==@a2 Same==
-- @b Proceeds | Up | Same
-- @c Salaries | Down | Down
-- @d Depreciation | Same | Down
-[right]
-answers
-- @ok Principal repaid on general obligation bonds
-- @x1 Proceeds of general obligation bonds issued in the year
-- @x2 Salaries paid to police officers during the year
-- @x3 Depreciation of the city's fire trucks for the year
-```
-
-You're looking for something that lowers fund balance and leaves net position alone. [a] When the city repays principal, the fund spends cash, so fund balance goes down. [a2] But the debt goes down by the same amount, so net position doesn't change. [ok] That's the answer. [b] Bond proceeds are the same idea, backward. [x1] They raise fund balance. [c] Salaries are a cost in both sets, [x2] so they lower both. [d] And depreciation is the opposite of what we want. The funds never record it, [x3] so it lowers net position and leaves fund balance alone.
 
 ## Where to go next (outro)
 

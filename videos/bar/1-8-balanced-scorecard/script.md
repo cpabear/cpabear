@@ -3,7 +3,6 @@ number: 1.8
 title: The balanced scorecard: // training today, profit next year
 subtitle: Profit is the last number to find out
 bear: watering-can
-question: MCQ-BAR-00046
 ---
 
 ## An easy way to save (hook)
@@ -144,30 +143,6 @@ recap
 ```
 
 So those are the four. [r1] Financial is the result, [r1b] and it comes last. [r2] Customer is [r2b] what they see, and if they stay. [r3] Internal process [r3b] is how well the work gets done. [r4] And learning and growth is people and skills, [r4b] where all of it starts. [r5] For retention, [r5b] take the new customers out before you divide.
-
-## One from the book (question)
-
-Now try one from the book. Polar wants to win grocery stores by filling their orders faster and more completely. You get four measures, and only one is about the internal process. Two of them are close, so ask who's looking. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Two of them are about speed
-[left 50]
-list plain
-- @a1 Learning and growth ;; Training
-- @a2 Internal process ;; Filling the order
-- @a3 Customer ;; It arrives on time
-- @a4 Financial ;; Revenue
-[right]
-answers
-- @x1 Percentage of orders delivered on time ;; What the store sees
-- @x2 Revenue from grocery chain customers ;; The result, in dollars
-- @x3 Training hours per warehouse employee ;; Where it starts
-- @ok Order fulfillment cycle time
-```
-
-All four of them are part of one story, so put them in order. [a1] Polar trains the people in its warehouse. [a2] So they fill an order in less time. [a3] So it gets to the store when it should. [a4] So the store buys more. [ok] The process is the second one, order fulfillment cycle time. That's a clock inside Polar's own warehouse. [x1] On-time delivery is the close one. But the store is the one that sees the truck, so it's customer. [x2] Revenue is financial, [x3] and training is learning and growth.
 
 ## Where to go next (outro)
 

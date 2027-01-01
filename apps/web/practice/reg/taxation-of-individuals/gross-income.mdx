@@ -48,6 +48,16 @@ In February 2026, Grizzly Inc. pays its engineer, Leo, a bonus of 100 shares of 
 
 All compensation for services is gross income, whether it is paid in cash or in property, and property is valued at its fair market value when the employee receives it: 100 × \$40 = \$4,000 of compensation. That amount becomes Leo's basis in the shares, so only the later appreciation is gain: \$4,600 - \$4,000 = \$600, short-term because Leo held the shares for less than a year. The par value plays no part, and the \$85,000 salary is compensation from Leo's job but not from the shares.
 
+```drawing
+id: FIG-REG-01347
+# First pay, and then gain
+text: A timeline. February: 100 shares at $40: $4,000 of pay. November: Sold at $46: $4,600. A period: Only this $600 is gain.
+timeline 0..12
+- 1.5 w=420 February ;; 100 shares at $40: $4,000 of pay
+- 10.5 w=420 November ;; Sold at $46: $4,600
+- span green 1.5..10.5 Only this $600 is gain
+```
+
 </MultipleChoice>
 
 ## Fringe Benefits {/* #fringe-benefits */}
@@ -119,6 +129,19 @@ Panda Industries operates department stores that sell electronics and, at their 
 
 A qualified employee discount on merchandise is excluded up to the employer's gross profit percentage times the price charged to customers: 25% × \$1,500 = \$375. Omar's \$500 discount on the television exceeds that by \$125, which is also the amount by which he paid less than Panda's \$1,125 cost. The exclusion never applies to investment property such as gold coins, even when the employer sells them to customers, so the \$200 discount on the coins is fully taxable. Omar includes \$125 + \$200 = \$325 in wages.
 
+```drawing
+id: FIG-REG-01348
+# The tax-free discount stops at what Panda paid
+text: Bars to compare. The television: $1,500 to customers: $1,000 (Omar pays), $125 and $375 (tax free). Discount on the gold coins: $200: $200 (income). Panda paid $1,125 for the television, so $125 below that is income.
+stack max=1500 The television: $1,500 to customers
+- gray 1000 $1,000 ;; Omar pays
+- green 125 __$125__
+- dark 375 $375 ;; Tax free
+stack max=1500 Discount on the gold coins: $200
+- green 200 __$200__ ;; Income
+small Panda paid $1,125 for the television, so $125 below that is income.
+```
+
 </MultipleChoice>
 
 ## Bonds Bought Between Interest Dates {/* #bonds-bought-between-interest-dates */}
@@ -139,6 +162,18 @@ In 2021, Vera bought a \$50,000 Polar Co. bond at par when it was issued. The bo
   > This reports a full year's interest. The buyer receives the December 31 payment, and only the \$750 of it that accrued before October 1 is Vera's.
 
 When a bond is sold between interest dates, the interest accrued before the sale belongs to the seller. Vera reports the \$1,500 she received on June 30 and the \$750 the buyer paid her for interest accrued from July 1 to October 1: \$2,250, nine months at \$250 a month. The accrued interest is not part of the amount realized, so her gain is \$52,000 - \$50,000 = \$2,000. The buyer will receive the full \$1,500 on December 31 but report only the \$750 that accrued after the purchase.
+
+```drawing
+id: FIG-REG-01349
+# Interest follows the owner, day by day
+text: A timeline. June 30: Pays $1,500. October 1: Vera sells. December 31: Pays $1,500. A period: Vera: $2,250. A period: Buyer: $750.
+timeline pad=0 0..12
+- 6 June 30 ;; Pays $1,500
+- 9 ^ October 1 ;; Vera sells
+- 12 December 31 ;; Pays $1,500
+- span green 0..9 Vera: $2,250
+- span gray 9..12 Buyer: $750
+```
 
 </MultipleChoice>
 
@@ -168,6 +203,19 @@ Fay's ordinary income is taxed at 24%, and her qualified dividends at 15%. What 
   > This taxes every payment at the 24% ordinary rate. Qualified dividends are taxed at the long-term capital gain rates of 0%, 15%, or 20%.
 
 A dividend from a U.S. corporation is qualified if the shareholder held the stock for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date. Fay's Polar stock easily passes, and so does her Grizzly stock: she bought it 30 days before the ex-dividend date and sold it 40 days after, all within the 121-day period, for 70 days in all. The savings and loan "dividends" are interest. Tax is 15% × (\$2,000 + \$1,000) = \$450, plus 24% × \$500 = \$120, or \$570.
+
+```drawing
+id: FIG-REG-01350
+# Fay's 70 days all fall inside the window
+text: A timeline. 60 days before. She buys Grizzly. Ex-dividend date. She sells. 60 days after. A period: 70 days, and over 60 is enough.
+timeline -60..60 pad=40
+- -60 60 days before
+- -30 ^ w=300 She buys Grizzly
+- 0 w=300 Ex-dividend date
+- 40 ^ w=300 She sells
+- 60 60 days after
+- span green -30..40 70 days, and over 60 is enough
+```
 
 </MultipleChoice>
 
@@ -211,6 +259,17 @@ Since July 2010, Bo has received \$500 a month for life from a commercial annuit
 
 Each annuity payment is split by the exclusion ratio until the annuitant has recovered the entire investment, and every later payment is fully taxable. Bo has \$72,000 - \$69,750 = \$2,250 left to recover, which the first six 2026 payments exclude at \$375 each. Of the 12 × \$500 = \$6,000 he receives in 2026, \$2,250 is excluded and \$3,750 is ordinary income. From 2027 on, the full \$6,000 a year is taxable.
 
+```drawing
+id: FIG-REG-01351
+# Bo's tax-free money runs out in the middle of 2026
+text: Bars to compare. First six payments: $3,000: $2,250 (the last of his own money) and $750 (income). Last six payments: $3,000: $3,000 (income).
+stack max=3000 First six payments: $3,000
+- gray 2250 $2,250 ;; The last of his own money
+- green 750 $750 ;; Income
+stack max=3000 Last six payments: $3,000
+- green 3000 $3,000 ;; Income
+```
+
 </MultipleChoice>
 
 ## Exceptions to the 10% Additional Tax {/* #exceptions-to-the-10-additional-tax */}
@@ -239,6 +298,19 @@ What is Lana's 10% additional tax on early distributions for 2026?
   > This taxes the distribution under the qualified domestic relations order. A payment to a former spouse from an employer plan under a QDRO is an exception.
 
 The 10% additional tax applies to the taxable part of a distribution before age 59½ unless an exception covers it, and some exceptions apply only to IRAs or only to employer plans. A payment from an employer plan to a former spouse under a qualified domestic relations order is an exception, so Lana's \$20,000 escapes the tax, although it is ordinary income to her. The first-time home purchase exception applies to IRAs, up to \$10,000 over a lifetime, leaving \$5,000 subject to the tax. The exception for health insurance premiums paid while unemployed applies only to IRAs, so the \$6,000 from her 401(k) is subject to it. The additional tax is 10% × (\$5,000 + \$6,000) = \$1,100.
+
+```drawing
+id: FIG-REG-01352
+# What each exception leaves open to the 10% tax
+text: Bars to compare. Divorce order, from a 401(k): $20,000 (all covered). First home, from an IRA: $10,000 (covered) and $5,000 (over the limit). Health insurance, from a 401(k): $6,000 (not covered: for IRAs alone).
+stack max=20000 Divorce order, from a 401(k)
+- gray 20000 $20,000 ;; All covered
+stack max=20000 First home, from an IRA
+- gray 10000 $10,000 ;; Covered
+- green 5000 $5,000 ;; Over the limit
+stack max=20000 Health insurance, from a 401(k)
+- green 6000 $6,000 ;; Not covered: for IRAs alone
+```
 
 </MultipleChoice>
 
@@ -286,6 +358,17 @@ During 2026, Kip, whose AGI before any gambling is \$70,000, wins \$15,000 at a 
 
 Gambling winnings are included in gross income in full, so Kip includes \$15,000. Gambling losses are deductible only as an itemized deduction, limited to winnings, and starting in 2026 only 90% of losses count: 90% × \$15,000 = \$13,500, within the \$15,000 of winnings. Kip broke even at the casino but still has \$1,500 of taxable income from gambling. His \$70,000 of other AGI does not affect the computation.
 
+```drawing
+id: FIG-REG-01353
+# Kip broke even, and the return says he won
+text: Bars to compare. Winnings in income: $15,000. Losses he may deduct: $13,500 (90%) and $1,500 (taxed).
+stack max=15000 Winnings in income
+- gray 15000 $15,000
+stack max=15000 Losses he may deduct
+- gray 13500 $13,500 ;; 90%
+- (hatch) 1500 __$1,500__ ;; Taxed
+```
+
 </MultipleChoice>
 
 ## Digital Assets {/* #digital-assets */}
@@ -307,6 +390,18 @@ In 2026, a client pays Nia, a self-employed web designer, with units of a digita
 
 The IRS treats digital assets as property. Units received as payment for services are self-employment income at their \$6,000 value when received, and the mining rewards are ordinary income of \$500, for \$6,500 of ordinary income. The \$6,000 becomes Nia's basis in the client's units, so exchanging them for a token worth \$5,200 is an \$800 short-term capital loss. Buying bitcoin with cash and holding it is not a taxable event, so its \$400 increase in value is not reported.
 
+```drawing
+id: FIG-REG-01354
+# Nia is taxed on what the units were worth that day
+text: Bars to compare. When the client pays her: $6,000 (ordinary income, and her basis). When she exchanges the units: $5,200 (value of the new token) and ($800). The $800 is a capital loss. It does not lower her ordinary income.
+stack max=6000 When the client pays her
+- green 6000 $6,000 ;; Ordinary income, and her basis
+stack max=6000 When she exchanges the units
+- gray 5200 $5,200 ;; Value of the new token
+- (hatch) 800 ($800)
+small The $800 is a capital loss. It does not lower her ordinary income.
+```
+
 </MultipleChoice>
 
 ## Capital Gains, Gifts, and Inherited Property {/* #capital-gains-gifts-and-inherited-property */}
@@ -327,6 +422,19 @@ On March 1, 2026, Pam's father gave her stock that he had bought in 2015 for \$1
   > This applies the loss rule to a gain, using the \$7,000 value and a holding period that starts on the date of the gift. A gain is measured from the donor's basis.
 
 A gift recipient generally takes the donor's basis, and the donor's holding period tacks on. The lower fair market value at the date of the gift replaces the donor's basis only when the recipient sells at a loss. Pam sold for \$13,000, more than her father's \$10,000 basis, so her gain is \$13,000 - \$10,000 = \$3,000. Because she uses his basis, his holding period from 2015 tacks on, and the gain is long-term even though she held the stock for only six and a half months.
+
+```drawing
+id: FIG-REG-01355
+# The father's years count as Pam's
+text: A timeline. 2015: He pays $10,000. March 1, 2026: The gift, worth $7,000. September 15: She sells for $13,000. A period: His years. A period: Hers. Not to scale. Her basis is his $10,000, since she sold for more than that.
+timeline 0..12 pad=40
+- 0 w=300 2015 ;; He pays $10,000
+- 8 w=300 March 1, 2026 ;; The gift, worth $7,000
+- 12 w=300 September 15 ;; She sells for $13,000
+- span gray 0..8 His years
+- span green 8..12 Hers
+small Not to scale. Her basis is his $10,000, since she sold for more than that.
+```
 
 </MultipleChoice>
 
@@ -400,6 +508,18 @@ Four single taxpayers each receive a \$1,000 refund in 2027 of state income tax 
 
 Under the tax benefit rule, a recovery is income only to the extent the earlier deduction reduced tax. For a state income tax refund, the taxable part is the lesser of the refund or the amount by which the prior year's itemized deductions exceeded the standard deduction, and none of it is taxable for a taxpayer who took the standard deduction. The excesses are \$500 for Ben, \$800 for Cal, and \$1,200 for Dee. Only Dee's excess is at least \$1,000, so only she includes the whole refund.
 
+```drawing
+id: FIG-REG-01356
+# Only Dee's extra deductions cover the whole refund
+text: Columns. Ana: $0. Ben: $500. Cal: $800. Dee: $1,200. How far each one's itemized deductions were over $16,100.
+columns h=360 $
+- gray Ana | 0
+- gray Ben | 500
+- gray Cal | 800
+- green Dee | 1200
+small How far each one's itemized deductions were over $16,100
+```
+
 </MultipleChoice>
 
 ## Income in the Year of Death {/* #income-in-the-year-of-death */}
@@ -429,5 +549,24 @@ What amount of income in respect of a decedent does the estate receive in 2026?
   > This adds the stock's \$30,000 of appreciation before death. Inherited property takes a basis equal to its value at death, so that appreciation is never taxed.
 
 Income in respect of a decedent is income the decedent had earned but not received before death. Gus's final \$7,000 paycheck and the \$400 of interest that accrued before he died are income in respect of a decedent, \$7,400 in all, taxed to the estate as ordinary income, as it would have been to Gus. The \$800 of interest that accrued after his death and the June dividends are the estate's own income. The stock took a basis of \$50,000, its value at Gus's death, so the estate has a \$2,000 capital gain on the sale, and the \$30,000 of appreciation during his life is never taxed.
+
+```drawing
+id: FIG-REG-01357
+# April 30 splits what the estate receives
+text: A table. Paycheck, Earned by Gus: $7,000; The estate's own: $0. Interest, Earned by Gus: 400; The estate's own: 800. Dividends, Earned by Gus: 0; The estate's own: 900. Gain on the stock, Earned by Gus: 0; The estate's own: 2,000. Total, Earned by Gus: $7,400; The estate's own: $3,700.
+table Received | Earned by Gus | The estate's own
+- Paycheck | $7,000 | $0
+- Interest | 400 | 800
+- Dividends | 0 | 900
+- Gain on the stock | 0 | 2,000
+- (total) Total | __$7,400__ | $3,700
+[phone]
+table Received | Gus's | The estate's
+- Paycheck | $7,000 | $0
+- Interest | 400 | 800
+- Dividends | 0 | 900
+- Gain on stock | 0 | 2,000
+- (total) Total | __$7,400__ | $3,700
+```
 
 </MultipleChoice>

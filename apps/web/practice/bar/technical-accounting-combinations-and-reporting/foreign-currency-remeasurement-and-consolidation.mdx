@@ -35,6 +35,16 @@ The peso was worth \$0.050 at December 31, Year 2, and averaged \$0.054 during Y
 
 Under the temporal method, monetary liabilities, amounts to be paid in a fixed number of pesos, are remeasured at the current rate: accounts payable of MXN 1,500,000 × \$0.050 = \$75,000 and the note of MXN 4,000,000 × \$0.050 = \$200,000. Advances from customers are deferred revenue, a nonmonetary liability that Panda settles by delivering goods, so they keep the rate from when the cash was received: MXN 800,000 × \$0.058 = \$46,400. Total liabilities are \$75,000 + \$46,400 + \$200,000 = \$321,400. Whether a liability is monetary, not whether it is current or long-term, decides its rate.
 
+```drawing
+id: FIG-BAR-01457
+# Panda repays the advances in goods, not in pesos
+text: A bar. Total liabilities: $321,400: $75,000 (payables, at $0.050), $200,000 (note, at $0.050) and $46,400 (advances, at $0.058).
+stack max=321400 Total liabilities: $321,400
+- gray 75000 $75,000 ;; Payables, // at $0.050
+- gray 200000 $200,000 ;; Note, // at $0.050
+- green 46400 $46,400 ;; Advances, // at $0.058
+```
+
 </MultipleChoice>
 
 ## Example: Bear Co. Remeasures Panda Industries {/* #example-bear-co-remeasures-panda-industries */}
@@ -65,6 +75,21 @@ Remeasured retained earnings were \$150,000 at January 1, Year 2, and remeasured
   > This converts inventory and equipment at the current rate too, which is the current rate method. Grizzly Brasil's functional currency is the dollar, so its nonmonetary assets keep their historical rates.
 
 Equity must equal remeasured net assets, and the remeasurement gain or loss is the difference. Monetary items take the current rate: cash and receivables of BRL 1,000,000 × \$0.20 = \$200,000 and liabilities of BRL 1,500,000 × \$0.20 = \$300,000. Nonmonetary assets keep their historical rates: inventory of BRL 600,000 × \$0.22 = \$132,000 and equipment of BRL 2,000,000 × \$0.25 = \$500,000. Net assets are \$200,000 + \$132,000 + \$500,000 - \$300,000 = \$532,000. Before the remeasurement item, equity is common stock of BRL 1,000,000 × \$0.30 = \$300,000 plus retained earnings of \$150,000 + \$70,000 - \$20,000 = \$200,000, or \$500,000. The \$32,000 difference is a remeasurement gain in net income. It fits the facts: Grizzly Brasil owes more reais than it holds, and the real has fallen, so its net debt costs fewer dollars.
+
+```drawing
+id: FIG-BAR-01458
+# The gain is what it takes to make the two sides equal
+text: Bars to compare. Assets: $832,000: $200,000 (cash, receivables), $132,000 (inventory) and $500,000 (equipment). Liabilities and equity: $800,000 so far: $300,000 (liabilities), $300,000 (stock), $200,000 (retained earnings) and $32,000 (gain).
+stack max=832000 Assets: $832,000
+- gray 200000 $200,000 ;; Cash, receivables
+- gray 132000 $132,000 ;; Inventory
+- gray 500000 $500,000 ;; Equipment
+stack max=832000 Liabilities and equity: $800,000 so far
+- dark 300000 $300,000 ;; Liabilities
+- gray 300000 $300,000 ;; Stock
+- gray 200000 $200,000 ;; Retained earnings
+- green 32000 $32,000 ;; Gain
+```
 
 </MultipleChoice>
 
@@ -126,6 +151,18 @@ Bear Co.'s subsidiary Panda Industries keeps its books in Mexican pesos, but its
 
 The lower of cost and net realizable value test is applied in the functional currency, the dollar, not in the peso books. Cost is remeasured at the historical rate: MXN 3,000,000 × \$0.050 = \$150,000. NRV, a current price, takes the current rate: MXN 2,800,000 × \$0.060 = \$168,000. Cost is lower, so the inventory is reported at \$150,000, and the MXN 200,000 write-down in the peso books is reversed in the remeasured statements. The peso strengthened after the goods were bought, which is why their dollar NRV exceeds their dollar cost. The average rate is not used.
 
+```drawing
+id: FIG-BAR-01459
+# The write-down in pesos disappears in dollars
+text: Bars to compare. In pesos, cost of 3,000,000: 2,800,000 (net realizable value) and 200,000. In dollars, worth $168,000: $150,000 (cost: no write-down) and $18,000 (above).
+stack max=3000000 In pesos, cost of 3,000,000
+- gray 2800000 2,800,000 ;; Net realizable value
+- (hatch) 200000 200,000
+stack max=168000 In dollars, worth $168,000
+- green 150000 $150,000 ;; Cost: no write-down
+- gray 18000 $18,000 ;; Above
+```
+
 </MultipleChoice>
 
 ## Highly Inflationary Economies {/* #highly-inflationary-economies */}
@@ -146,6 +183,17 @@ Polar Inc.'s foreign subsidiary has its local currency unit (LCU) as its functio
   > This is the building's dollar cost with no depreciation. Three years of depreciation, LCU 3,000,000, are deducted at the same historical rate.
 
 ASC 830 overrides the indicators for an entity in a highly inflationary economy, one with cumulative inflation of approximately 100% or more over three years: its statements are remeasured as if the reporting currency were its functional currency. Under the temporal method the building is nonmonetary and keeps the rate from when it was bought. After three years of depreciation at LCU 1,000,000 a year, its carrying amount is LCU 17,000,000 × \$0.05 = \$850,000. Translated at the current rate, it would have shrunk to \$170,000 because of the currency alone, the "disappearing plant" problem that remeasurement avoids.
+
+```drawing
+id: FIG-BAR-01460
+# At today's rate, most of the building would disappear
+text: Bars to compare. At $0.05, the rate when it was bought: $850,000. At $0.01, the rate at the end of Year 3: $170,000 and Gone, but the building still stands.
+stack max=850000 At $0.05, the rate when it was bought
+- green 850000 $850,000
+stack max=850000 At $0.01, the rate at the end of Year 3
+- gray 170000 $170,000
+- (hatch) 680000 Gone, but the building still stands
+```
 
 </MultipleChoice>
 
@@ -197,6 +245,18 @@ What amount should Bear report as depreciation expense from Panda Pacific in its
 
 Remeasure first, then translate. In the remeasurement into yen, depreciation follows the historical rate of the equipment: HK\$900,000 ÷ 10 = HK\$90,000 a year, and HK\$90,000 × ¥15.0 = ¥1,350,000. In the translation into dollars, the yen income statement is translated at the average rate, as all revenues and expenses are under the current rate method: ¥1,350,000 × \$0.0075 = \$10,125. The same expense takes a historical rate in the first step and the average rate in the second, and neither December 31 rate is used for it.
 
+```drawing
+id: FIG-BAR-01461
+# An old rate for the yen, and a new one for the dollars
+text: A timeline. A period: Year 2 average: $0.0075. January 1, Year 1: Bought at ¥15.0: ¥1,350,000 a year. January 1, Year 2. December 31, Year 2: ¥18.0 and $0.0070: not used. ¥1,350,000 at $0.0075 is $10,125.
+timeline 0..2
+- span green 1..2 Year 2 average: $0.0075
+- 0 w=420 January 1, Year 1 ;; Bought at ¥15.0: __¥1,350,000__ a year
+- 1 w=420 January 1, Year 2
+- 2 w=420 December 31, Year 2 ;; ¥18.0 and $0.0070: not used
+small ¥1,350,000 at $0.0075 is $10,125.
+```
+
 </MultipleChoice>
 
 ## Translation in the Consolidation Process {/* #translation-in-the-consolidation-process */}
@@ -217,6 +277,26 @@ Bear Co. uses the equity method in its own books for its wholly owned subsidiary
   > This records Grizzly's income and dividend but not the translation adjustment. Under the equity method, Bear also records the translation loss, in its own OCI, which reduces the investment.
 
 Under the equity method, Bear records Grizzly's translated net income, the dividend, and the translation adjustment, which goes to Bear's own OCI, so the investment ends the year equal to Grizzly's translated equity. Grizzly's net assets are £560,000 + £90,000 - £20,000 = £630,000, and £630,000 × \$1.15 = \$724,500. In detail: \$672,000 + income of £90,000 × \$1.18 = \$106,200, less the dividend of £20,000 × \$1.19 = \$23,800, less a translation loss of \$29,900 (\$28,000 on the opening net assets, plus £90,000 × \$0.03 = \$2,700 on the income, less £20,000 × \$0.04 = \$800 on the dividend paid out before the pound fell further). In consolidation, the investment is eliminated against Grizzly's equity, including its AOCI, and the CTA stays in consolidated equity once, through Bear's own AOCI.
+
+```drawing
+id: FIG-BAR-01462
+# Bear's investment keeps pace with Grizzly's equity
+text: A running total: January 1, $672,000; income, at $1.18, plus $106,200; dividend, at $1.19, minus $23,800; translation loss, minus $29,900; £630,000, at $1.15, $724,500.
+bridge h=360 min=600000 $
+- (start) January 1 | 672000
+- gray Income, // at $1.18 | +106200
+- Dividend, // at $1.19 | -23800
+- Translation // loss | -29900
+- (total) £630,000, // at $1.15 | 724500
+small The columns start at $600,000.
+[phone]
+table | Amount
+- January 1 | $672,000
+- Income, at $1.18 | 106,200
+- Dividend, at $1.19 | (23,800)
+- Translation loss | (29,900)
+- (total) £630,000, at $1.15 | $724,500
+```
 
 </MultipleChoice>
 
@@ -289,5 +369,18 @@ What is the net effect of these items on Bear's Year 2 consolidated net income a
   > The transaction loss and the remeasurement gain go to net income (\$45,000 - \$12,000), and the translation loss and the loss on the long-term loan go to OCI (\$20,000 + \$8,000).
 
 Transaction gains and losses and remeasurement gains and losses go to net income, and translation adjustments go to OCI. The exception among transaction effects is an intercompany balance of a long-term investment nature, one whose settlement is not planned or anticipated in the foreseeable future: its exchange gains and losses go to OCI with the translation adjustment. Net income rises by the \$45,000 remeasurement gain less the \$12,000 transaction loss, or \$33,000. OCI falls by the \$20,000 translation loss plus the \$8,000 loss on the long-term loan, or \$28,000.
+
+```drawing
+id: FIG-BAR-01463
+# Two rate effects reach income, and two wait in OCI
+text: Net income: up $33,000: Remeasuring Panda, $45,000 gain; Paying the supplier, $12,000 loss. OCI: down $28,000: Translating Grizzly, $20,000 loss; Loan with no repayment planned, $8,000 loss.
+buckets
+- Net income: up $33,000
+  - Remeasuring Panda, // $45,000 gain
+  - Paying the supplier, // $12,000 loss
+- OCI: down $28,000
+  - Translating Grizzly, // $20,000 loss
+  - Loan with no repayment // planned, $8,000 loss
+```
 
 </MultipleChoice>

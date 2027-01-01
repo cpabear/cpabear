@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import clsx from "clsx";
 import { useHistory, useLocation } from "@docusaurus/router";
 import { Search } from "lucide-react";
-import { HistoryLink, Reader } from "./adminActions";
+import { Reader, ReaderLink } from "./adminActions";
 import { request } from "./api";
 import HistoryEntries, { KindTabs, MoreEntries } from "./HistoryEntries";
 import Shell from "./Shell";
@@ -136,7 +136,9 @@ function AllHistory(): React.JSX.Element {
               reader
                 ? undefined
                 : ({ user }) => (
-                    <HistoryLink user={user}>{user.name || user.email}</HistoryLink>
+                    <ReaderLink page="history" user={user}>
+                      {user.name || user.email}
+                    </ReaderLink>
                   )
             }
           />

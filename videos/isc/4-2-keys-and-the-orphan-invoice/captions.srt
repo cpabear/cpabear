@@ -498,11 +498,11 @@ But now Polar can owe you twice
 as much as you meant to allow.
 
 112
-00:05:24,495 --> 00:05:25,977
+00:05:24,495 --> 00:05:25,976
 The system made those numbers up,
 
 113
-00:05:25,977 --> 00:05:28,515
+00:05:25,976 --> 00:05:28,515
 so they can't tell you that
 it's the same company.
 
@@ -542,12 +542,12 @@ A primary key names one
 row, so it can't repeat.
 
 122
-00:05:47,828 --> 00:05:50,502
+00:05:47,828 --> 00:05:50,501
 A foreign key points to
 a row in another table,
 
 123
-00:05:50,502 --> 00:05:52,628
+00:05:50,501 --> 00:05:52,628
 and it can repeat all it wants.
 
 124
@@ -569,91 +569,21 @@ To find one, don't read the rule.
 Test the rows.
 
 128
-00:06:02,814 --> 00:06:04,534
-Now you try one, from the chapter.
-
-129
-00:06:04,534 --> 00:06:06,363
-This time, it's Polar's own orders,
-
-130
-00:06:06,363 --> 00:06:09,914
-and Polar has decided that some
-of them don't need a customer.
-
-131
-00:06:10,114 --> 00:06:11,814
-One thing on the list breaks the rule.
-
-132
-00:06:11,814 --> 00:06:13,894
-Stop the video here, and work it out.
-
-133
-00:06:22,848 --> 00:06:25,788
-Follow each number, and see if
-there's somebody at the end of it.
-
-134
-00:06:25,788 --> 00:06:30,168
-An order whose customer number matches
-no customer record is an orphan.
-
-135
-00:06:30,168 --> 00:06:31,288
-That's your answer.
-
-136
-00:06:31,288 --> 00:06:33,508
-The customer with no orders is fine.
-
-137
-00:06:33,508 --> 00:06:35,308
-The rule only goes one way.
-
-138
-00:06:35,468 --> 00:06:39,048
-An order needs its customer, but
-a customer doesn't need an order.
-
-139
-00:06:39,228 --> 00:06:43,168
-The walk-in sale has a null there,
-and Polar has decided to allow that.
-
-140
-00:06:43,368 --> 00:06:45,308
-It isn't pointing to the wrong customer.
-
-141
-00:06:45,308 --> 00:06:46,648
-It isn't pointing at all.
-
-142
-00:06:46,808 --> 00:06:49,448
-And 40 orders with the
-same customer number?
-
-143
-00:06:49,448 --> 00:06:51,008
-That's just a good customer.
-
-144
-00:06:52,615 --> 00:06:55,637
+00:06:02,835 --> 00:06:05,857
 So the primary key names the row,
 the foreign key points to it,
 
-145
-00:06:55,637 --> 00:06:58,165
+129
+00:06:05,857 --> 00:06:08,385
 and somebody has to
 check that it got there.
 
-146
-00:06:58,165 --> 00:07:01,632
+130
+00:06:08,385 --> 00:06:11,853
 In the next video, we'll go back to
 the spreadsheet that Bear used before
 
-147
-00:07:01,632 --> 00:07:05,125
+131
+00:06:11,853 --> 00:06:15,345
 it had tables, where one customer
 has two different credit limits.

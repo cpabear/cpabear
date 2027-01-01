@@ -1,6 +1,7 @@
 import React, {
   Component,
   isValidElement,
+  type ComponentType,
   type ErrorInfo,
   type ReactElement,
   type ReactNode,
@@ -13,16 +14,17 @@ import Link from "@docusaurus/Link";
 import { Check, X } from "lucide-react";
 import JournalEntry from "@site/src/components/JournalEntry";
 import FinancialStatement from "@site/src/components/FinancialStatement";
+import SyntaxBreakdown from "@site/src/components/SyntaxBreakdown";
 import rehypeSectionCodes from "@site/plugins/rehype-section-codes";
 import type { ChoiceMarks } from "@cpabear/core/ask-ai/saved";
 import styles from "./panel.module.css";
 
 // An answer from Ask AI, in Markdown, set like the book: tables, math
 // between double dollar signs (a single dollar sign is just a dollar sign),
-// and `journal` and `statement` fences drawn with the book's own
+// and `journal`, `statement`, and `breakdown` fences drawn with the book's own
 // components. Links go only to the book's own pages.
 
-/** A journal or statement the model wrote wrongly is shown as plain text
+/** A fence the model wrote wrongly is shown as plain text
  *  rather than breaking the answer. */
 class Fallback extends Component<
   { text: string; children: ReactNode },
@@ -46,6 +48,13 @@ class Fallback extends Component<
     );
   }
 }
+
+/** What draws each of the book's own fences. */
+const BOOK_BLOCKS: Record<string, ComponentType<{ code: string }> | undefined> = {
+  journal: JournalEntry,
+  statement: FinancialStatement,
+  breakdown: SyntaxBreakdown,
+};
 
 function codeOf(children: ReactNode): { lang: string | null; text: string } {
   const child = Array.isArray(children) ? children[0] : children;
@@ -119,15 +128,12 @@ export default function Answer({
     },
     pre({ children }) {
       const { lang, text: code } = codeOf(children);
-      if (!streaming && (lang === "journal" || lang === "statement")) {
+      const Block = lang && !streaming ? BOOK_BLOCKS[lang] : undefined;
+      if (Block) {
         return (
           <Fallback key={code} text={code}>
             <div className={styles.bookBlock}>
-              {lang === "journal" ? (
-                <JournalEntry code={code} />
-              ) : (
-                <FinancialStatement code={code} />
-              )}
+              <Block code={code} />
             </div>
           </Fallback>
         );

@@ -43,19 +43,5 @@ export interface ExamItem {
 export interface Exam {
   /** Shown in the header ribbon, e.g. "FAR: Inventory". */
   title: string;
-  durationSeconds: number;
   items: ExamItem[];
 }
-
-/** Time allowed for each question, about what the exam's own timing leaves for one. */
-export const SECONDS_PER_ITEM: Record<Question["kind"], number> = { mcq: 90, tbs: 18 * 60 };
-
-/** A section of the exam lasts four hours, and the clock has room for one digit
- *  of hours, so a longer test gets no more than that. */
-const LONGEST = 4 * 60 * 60;
-
-export const durationOf = (items: Pick<ExamItem, "kind">[]): number =>
-  Math.min(
-    LONGEST,
-    items.reduce((total, item) => total + SECONDS_PER_ITEM[item.kind], 0),
-  );

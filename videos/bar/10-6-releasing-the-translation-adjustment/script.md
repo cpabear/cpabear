@@ -3,7 +3,6 @@ number: 10.6
 title: Where the translation // adjustment waits, // and when it leaves
 subtitle: It sits in equity for years, until you let go of the business
 bear: sitting-cross-legged
-question: MCQ-BAR-00679
 links: Foreign Currency Translation: the chapter, practice questions, and a simulation
 ---
 
@@ -162,26 +161,6 @@ recap
 ```
 
 So when a question gives you a translation adjustment and then something happens, ask one thing. Has the parent let go of the business? [r1] While it owns it, the adjustment goes to OCI every year, and it builds up in equity. [r2] Sell it, lose control, or liquidate it, and all of it goes to net income, as part of the gain or loss. [r3] Keep control, and none of it does. [r4] And in the year that it leaves, put the opposite amount in OCI, so that you don't count it twice.
-
-## Four things that could happen (question)
-
-Here's one from the book. It's a German subsidiary, and the parent owns all of it. You'll see four events, and only one of them releases the entire adjustment. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one ends the business?
-[left 64]
-answers
-- @x1 Polar pays Bear a dividend of half its retained earnings ;; Bear still owns it all
-- @x2 Polar sells one of its three factories to an outside buyer ;; Two factories left
-- @ok Polar sells its operations and is substantially liquidated
-- @x3 Bear sells 20% of Polar's shares to an investor and keeps control ;; A trade between owners
-[right]
-image cash 1:1 w=400
-```
-
-[x1] A dividend can be huge, and Bear still owns the whole business. Nothing's released. [x2] Selling one factory out of three is a sale inside the subsidiary. Two factories are still running. [ok] If it sells its operations, and it's substantially liquidated, that's the end of the business. All of it goes to net income. [x3] And if Bear sells 20% and keeps control, it's a trade between owners. A fifth of the adjustment moves to the noncontrolling interest, and none of it goes to net income. If you picked that one, you saw the word "sells" and stopped reading. Look for who's in control at the end.
 
 ## Where to go next (outro)
 

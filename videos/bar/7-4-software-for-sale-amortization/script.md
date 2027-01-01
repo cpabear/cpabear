@@ -3,7 +3,6 @@ number: 7.4
 title: Software to sell: // amortize, then test
 subtitle: Work it out two ways every year, and take the bigger one
 bear: rocket
-question: MCQ-BAR-00497
 ---
 
 ## A tenth of the money, a quarter of the cost (hook)
@@ -198,31 +197,7 @@ table | To use it yourself | To sell it
 - @r4 Test it | When something goes wrong | @r4b At every balance sheet date
 ```
 
-Before the question, put this next to the last video. [r1] When a company builds software for itself, the asset starts when the money's committed. [r1b] To sell it, it has to be proven to work. [r2] The first one stops when it's ready to use, [r2b] and the other when customers can get it. [r3] Your own software goes in a straight line. [r3b] For sale, it's the bigger of two amounts. [r4] And you test your own software when something goes wrong, [r4b] but you test this one every time that you close the books.
-
-## One from the book (question)
-
-The question is about a video game. Panda is going to sell it, and there isn't a detailed program design. When does it reach technological feasibility? Every one of these four things will happen at some point, so put them on a timeline first. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# It has to be tested
-[left 40]
-list numbers
-- @a1 Management commits
-- @a2 Coding begins
-- @a3 ==@ok The model passes==
-- @a4 It is released
-[right]
-answers
-- @x1 Management commits to funding the game's development ;; For software you use yourself
-- @x2 Coding of the game's main features begins ;; Nothing is proven yet
-- @ok A tested working model matches the product design
-- @x3 The finished game becomes available for general release ;; That is where it stops
-```
-
-[a1] First, management commits to paying for the game. [x1] That's when the asset starts for software that Panda would use itself. But this game is for sale. [a2] Then the coding begins. [x2] But at that point, nobody knows if it'll work, so it's still research and development. [a3] Then the model gets tested, and it matches the design. [ok] That's it. With no detailed program design, this is the proof that Panda needs. [a4] And the last one is general release. [x3] That's where you stop adding cost, not where you start.
+Let's put this next to the last video. [r1] When a company builds software for itself, the asset starts when the money's committed. [r1b] To sell it, it has to be proven to work. [r2] The first one stops when it's ready to use, [r2b] and the other when customers can get it. [r3] Your own software goes in a straight line. [r3b] For sale, it's the bigger of two amounts. [r4] And you test your own software when something goes wrong, [r4b] but you test this one every time that you close the books.
 
 ## Where to go next (outro)
 

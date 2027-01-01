@@ -3,7 +3,6 @@ number: 4.2
 title: Keys, and the invoice // with no customer
 subtitle: What ties one table to another
 bear: crystal-ball
-question: MCQ-ISC-00164
 ---
 
 ## Who gets the bill? (hook)
@@ -210,26 +209,6 @@ image tracker 1:1 w=360
 ```
 
 So here's what to look for. [p1] A primary key names one row, so it can't repeat. [p2] A foreign key points to a row in another table, and it can repeat all it wants. [p3] Sometimes it takes more than one field to name a row. [p4] And an orphan points to somebody who isn't there. To find one, don't read the rule. Test the rows.
-
-## One from the book (question)
-
-Now you try one, from the chapter. This time, it's Polar's own orders, and Polar has decided that some of them don't need a customer. One thing on the list breaks the rule. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Follow each number, and see who's there
-[left 64]
-answers
-- @x1 A customer account with no orders in the past two years ;; A customer doesn't need an order
-- @x2 An order for a walk-in cash sale with a NULL CustomerID ;; This company allows it
-- @ok An order whose CustomerID matches no customer record ;; It points to somebody who isn't there
-- @x3 Forty orders that all carry the same CustomerID ;; A foreign key can repeat
-[right]
-image sql-table-join 1:1 w=390
-```
-
-Follow each number, and see if there's somebody at the end of it. [ok] An order whose customer number matches no customer record is an orphan. That's your answer. [x1] The customer with no orders is fine. The rule only goes one way. An order needs its customer, but a customer doesn't need an order. [x2] The walk-in sale has a null there, and Polar has decided to allow that. It isn't pointing to the wrong customer. It isn't pointing at all. [x3] And 40 orders with the same customer number? That's just a good customer.
 
 ## Where to go next (outro)
 

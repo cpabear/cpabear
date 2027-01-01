@@ -3,7 +3,6 @@ number: 7.3
 title: Software for your own use: // three stages
 subtitle: Two invoices for $12,000, and only one is an asset
 bear: laptop
-question: MCQ-BAR-01480
 ---
 
 ## Two invoices (hook)
@@ -173,30 +172,6 @@ recap
 ```
 
 So ask two questions about every invoice. When, and what for? [r1] If the company's still deciding, [r1b] it's an expense. [r2] Once the money's committed and somebody's building it, [r2b] it can be an asset. [r3] But overhead, new ways of working, and moving old data [r3b] are expenses, even then. [r4] And training [r4b] is always one. [r5] When it's ready, [r5b] stop adding, and start to amortize.
-
-## One from the practice set (question)
-
-Here's one from the practice set. Polar is building a billing system for itself, and it's in the middle stage. So the timing is fine for all four of these. Look at what each one is for. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The stage is right, so check the kind
-[left 42]
-table | What it is
-- @a1 Headquarters | Overhead
-- @a2 Consultants | A new process
-- @a3 Converting data | Data, not software
-- @a4 Benefits | Pay for the coders
-[right]
-answers
-- @x1 Overhead allocated to the project ... ;; It would be there anyway
-- @x2 Consultants' fees for reengineering ... ;; It changes Polar, not the software
-- @x3 Wages of staff converting old data by hand ;; Only a program would count
-- @ok Employee benefits of programmers coding the system
-```
-
-[a1] The overhead from headquarters [x1] is an expense. Sending a piece of it to the project doesn't turn it into software. [a2] The consultants are outsiders, and that might have fooled you. [x2] But they're changing how Polar does its billing. They aren't writing the system. [a3] The staff are converting data by hand, [x3] and that's an expense, too. If they'd built a program to do it, that would be different. [a4] And the last one is benefits, for the programmers who are writing the code. Benefits are part of what it costs to pay them. [ok] So that's the one that Polar capitalizes.
 
 ## Where to go next (outro)
 

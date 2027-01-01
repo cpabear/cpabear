@@ -3,7 +3,6 @@ number: 6.4
 title: A robot, a setting, // or somebody else?
 subtitle: Three ways to fix it, compared over three years
 bear: scale
-question: MCQ-ISC-00048
 ---
 
 ## Three pitches (hook)
@@ -167,30 +166,6 @@ image conveyor 1:1 w=360
 ```
 
 So before you buy a robot, [z1] throw out the steps that nobody needs. [z2] Then see what your own system can already do. [z3] Compare three years of savings, less what it costs to start. [z4] And ask what new control each one needs, because there's always one.
-
-## One from the book (question)
-
-This one's from the chapter. Bear Co. wants a robot too, and it has four jobs in mind. Only one of them is a good fit. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Fixed rules, and a system that stays put
-[left 48]
-table The job | <Fixed rules | <Stable
-- @j1 Estimate losses | <No | <
-- @j2 Negotiate terms | <No | <
-- @j3 Read old bills | <Yes | <No
-- (hl) @j4 Match invoices | <Yes | <Yes
-[right]
-answers
-- @x1 Estimating the allowance for credit losses on overdue customer accounts ;; Judgment
-- @x2 Negotiating payment terms with new suppliers by email ;; Judgment
-- @x3 Pulling data from a legacy billing system scheduled for replacement next month ;; It's about to go
-- @ok Matching 3,000 monthly vendor invoices to purchase orders and receipts
-```
-
-[j1] How much of what customers owe will never come in? That takes judgment, [x1] so it's not for a robot. [j2] Negotiating is different with every supplier, [x2] so there aren't any rules to follow. [j3] The old billing system has rules, but it's gone next month. [x3] The robot would break as soon as it was built. [j4] And matching 3,000 invoices? It's the same thing over and over, with fixed rules, in a system that isn't going anywhere. [ok] That's the one. Polar didn't need a robot for this, because its own system could do the match. But nobody's offering Bear that here, and the other three don't fit at all.
 
 ## Where to go next (outro)
 

@@ -216,12 +216,12 @@ door open for them.
 So the email's stopped.
 
 49
-00:02:11,541 --> 00:02:14,108
+00:02:11,541 --> 00:02:14,109
 He tries a USB stick, and
 he tries the printer,
 
 50
-00:02:14,108 --> 00:02:16,621
+00:02:14,109 --> 00:02:16,621
 and the tool on the laptop stops both.
 
 51
@@ -261,338 +261,269 @@ Stop the video, and for each one,
 ask what the guard could see.
 
 59
-00:02:46,610 --> 00:02:47,310
+00:02:46,614 --> 00:02:47,314
 Ready?
 
 60
-00:02:47,450 --> 00:02:50,470
+00:02:47,454 --> 00:02:50,474
 The first email was stopped,
 and so was the USB stick,
 
 61
-00:02:50,470 --> 00:02:51,730
+00:02:50,474 --> 00:02:51,734
 and so was the printer.
 
 62
-00:02:51,890 --> 00:02:53,370
+00:02:51,894 --> 00:02:53,374
 Now the upload.
 
 63
-00:02:53,510 --> 00:02:57,150
+00:02:53,514 --> 00:02:57,154
 When you go to a website, your browser
 locks everything that it sends.
 
 64
-00:02:57,150 --> 00:02:59,710
+00:02:57,154 --> 00:02:59,714
 That's the encryption that
 we met two videos ago.
 
 65
-00:02:59,710 --> 00:03:01,606
+00:02:59,714 --> 00:03:01,610
 So the guard can see
 where the file's going,
 
 66
-00:03:01,606 --> 00:03:03,270
+00:03:01,610 --> 00:03:03,274
 and it can't see what's in it.
 
 67
-00:03:03,370 --> 00:03:05,430
+00:03:03,374 --> 00:03:05,434
 It looks like anybody using a website.
 
 68
-00:03:05,670 --> 00:03:07,690
+00:03:05,674 --> 00:03:07,694
 Now the email with the password.
 
 69
-00:03:07,850 --> 00:03:10,450
+00:03:07,854 --> 00:03:10,454
 The guard knows there's a
 file, but it can't open it.
 
 70
-00:03:10,450 --> 00:03:13,650
+00:03:10,454 --> 00:03:13,654
 So it doesn't find any numbers,
 and the rule's never broken.
 
 71
-00:03:13,870 --> 00:03:14,710
+00:03:13,874 --> 00:03:14,714
 And the link?
 
 72
-00:03:14,850 --> 00:03:16,850
+00:03:14,854 --> 00:03:16,854
 The guard didn't see anything.
 
 73
-00:03:16,850 --> 00:03:19,203
+00:03:16,854 --> 00:03:19,207
 The file went from the
 cloud to Hugo's kitchen,
 
 74
-00:03:19,203 --> 00:03:21,290
+00:03:19,207 --> 00:03:21,294
 and it never came near the office.
 
 75
-00:03:21,290 --> 00:03:22,650
+00:03:21,294 --> 00:03:22,654
 So three got out.
 
 76
-00:03:22,750 --> 00:03:26,310
+00:03:22,754 --> 00:03:26,314
 And in each case, the tool did
 just what it was told to do.
 
 77
-00:03:27,911 --> 00:03:29,191
+00:03:27,915 --> 00:03:29,195
 What would've caught them?
 
 78
-00:03:29,291 --> 00:03:32,794
+00:03:29,295 --> 00:03:32,797
 For the upload, Larch can open its
 own web traffic at the edge of the
 
 79
-00:03:32,794 --> 00:03:35,011
+00:03:32,797 --> 00:03:35,015
 network, check it, and lock it again.
 
 80
-00:03:35,011 --> 00:03:37,047
+00:03:35,015 --> 00:03:37,051
 People should know that it's doing that,
 
 81
-00:03:37,047 --> 00:03:39,771
+00:03:37,051 --> 00:03:39,775
 and it usually leaves
 banks and doctors alone.
 
 82
-00:03:39,771 --> 00:03:42,991
+00:03:39,775 --> 00:03:42,995
 Or it can watch on the laptop,
 where the file isn't locked yet.
 
 83
-00:03:43,111 --> 00:03:45,451
+00:03:43,115 --> 00:03:45,455
 For the password, don't try to read it.
 
 84
-00:03:45,451 --> 00:03:49,271
+00:03:45,455 --> 00:03:49,275
 Hold any file that the tool can't
 open, until a person has looked at it.
 
 85
-00:03:49,451 --> 00:03:54,011
+00:03:49,455 --> 00:03:54,015
 And for the link, you need cloud DLP,
 because that's where the file was.
 
 86
-00:03:54,011 --> 00:03:55,531
+00:03:54,015 --> 00:03:55,535
 Here's one more for the exam.
 
 87
-00:03:55,731 --> 00:03:59,691
+00:03:55,735 --> 00:03:59,695
 A photo of a list is a picture, and
 the tool won't find a number in it,
 
 88
-00:03:59,691 --> 00:04:01,951
+00:03:59,695 --> 00:04:01,955
 unless it can read words in pictures.
 
 89
-00:04:01,951 --> 00:04:04,311
+00:04:01,955 --> 00:04:04,315
 So you can't buy one of these and be done.
 
 90
-00:04:04,311 --> 00:04:06,800
+00:04:04,315 --> 00:04:06,803
 You have to ask where the
 file was when it got out,
 
 91
-00:04:06,800 --> 00:04:08,491
+00:04:06,803 --> 00:04:08,495
 and who was standing there.
 
 92
-00:04:10,093 --> 00:04:12,693
+00:04:10,097 --> 00:04:12,697
 So you're the auditor, and
 they hand you that report.
 
 93
-00:04:12,693 --> 00:04:13,753
+00:04:12,697 --> 00:04:13,757
 What do you do with it?
 
 94
-00:04:13,953 --> 00:04:15,642
+00:04:13,957 --> 00:04:15,645
 Ask which ways out the tool watches,
 
 95
-00:04:15,642 --> 00:04:17,913
+00:04:15,645 --> 00:04:17,917
 and compare that with the ways there are.
 
 96
-00:04:18,073 --> 00:04:21,613
+00:04:18,077 --> 00:04:21,617
 Ask if the rules cover everything
 that Larch calls confidential.
 
 97
-00:04:21,613 --> 00:04:22,673
+00:04:21,617 --> 00:04:22,677
 Then test it.
 
 98
-00:04:22,673 --> 00:04:25,308
+00:04:22,677 --> 00:04:25,312
 Make up a file of fake
 numbers, send it out each way,
 
 99
-00:04:25,308 --> 00:04:26,813
+00:04:25,312 --> 00:04:26,817
 and see what happens.
 
 100
-00:04:26,813 --> 00:04:28,833
+00:04:26,817 --> 00:04:28,837
 And ask who reads the alerts.
 
 101
-00:04:28,833 --> 00:04:32,762
+00:04:28,837 --> 00:04:32,765
 Because security got one at 4:05,
 about somebody on his last day,
 
 102
-00:04:32,762 --> 00:04:34,253
+00:04:32,765 --> 00:04:34,257
 and then two more.
 
 103
-00:04:34,253 --> 00:04:36,813
+00:04:34,257 --> 00:04:36,817
 The first thing to get out went at 4:30.
 
 104
-00:04:36,813 --> 00:04:40,293
+00:04:36,817 --> 00:04:40,297
 If somebody had read those alerts,
 there was time to shut his account.
 
 105
-00:04:40,293 --> 00:04:42,133
+00:04:40,297 --> 00:04:42,137
 Nobody did, until Monday.
 
 106
-00:04:43,730 --> 00:04:45,070
+00:04:43,733 --> 00:04:45,073
 So here's the whole idea.
 
 107
-00:04:45,070 --> 00:04:48,630
+00:04:45,073 --> 00:04:48,633
 A data loss tool can see what
 passes by it, if it can open it,
 
 108
-00:04:48,630 --> 00:04:50,270
+00:04:48,633 --> 00:04:50,273
 and if it's got a rule for it.
 
 109
-00:04:50,270 --> 00:04:54,130
+00:04:50,273 --> 00:04:54,133
 It can't see a way out that nobody's
 watching, or a file that's locked,
 
 110
-00:04:54,130 --> 00:04:56,670
+00:04:54,133 --> 00:04:56,673
 or a kind of data that
 nobody told it about.
 
 111
-00:04:56,830 --> 00:04:59,930
+00:04:56,833 --> 00:04:59,933
 So when something gets out,
 start with one question.
 
 112
-00:04:59,930 --> 00:05:01,530
+00:04:59,933 --> 00:05:01,533
 Where was the file when it left?
 
 113
-00:05:03,126 --> 00:05:04,546
-Here's one from the chapter.
-
-114
-00:05:04,546 --> 00:05:08,306
-Kingfisher has a guard on its
-network, and files are still leaving.
-
-115
-00:05:08,306 --> 00:05:10,486
-Find out where the file is when it goes.
-
-116
-00:05:10,486 --> 00:05:12,586
-Stop the video here, and work it out.
-
-117
-00:05:21,346 --> 00:05:25,166
-They copy the list to a USB
-drive, from a laptop, at home.
-
-118
-00:05:25,306 --> 00:05:26,967
-And the guard's on the office network,
-
-119
-00:05:26,967 --> 00:05:28,986
-so it isn't even in the same building.
-
-120
-00:05:29,206 --> 00:05:31,066
-More rules for that guard won't help.
-
-121
-00:05:31,166 --> 00:05:32,866
-It's still at the wrong door.
-
-122
-00:05:32,986 --> 00:05:36,152
-You need one on the laptop,
-and that's endpoint DLP,
-
-123
-00:05:36,152 --> 00:05:38,166
-with a rule for USB drives.
-
-124
-00:05:38,286 --> 00:05:39,999
-A guard in the cloud doesn't help either,
-
-125
-00:05:39,999 --> 00:05:41,786
-because the file doesn't go there.
-
-126
-00:05:41,906 --> 00:05:44,340
-And encrypting the laptop's
-drive is a good idea,
-
-127
-00:05:44,340 --> 00:05:46,006
-if the laptop gets stolen.
-
-128
-00:05:46,126 --> 00:05:49,806
-But the salesperson has signed
-in, so to them, nothing's locked.
-
-129
-00:05:51,411 --> 00:05:55,306
+00:05:03,135 --> 00:05:07,030
 So when a report says, blocked,
 3, ask what it couldn't see.
 
-130
-00:05:55,306 --> 00:05:57,368
+114
+00:05:07,030 --> 00:05:09,092
 In the next video, one customer signs up,
 
-131
-00:05:57,368 --> 00:06:00,626
+115
+00:05:09,092 --> 00:05:12,350
 and we'll follow her record
 until the day it's destroyed.
 
-132
-00:06:00,626 --> 00:06:02,642
+116
+00:05:12,350 --> 00:05:14,366
 We'll start with a real
 company that got rid of
 
-133
-00:06:02,642 --> 00:06:04,426
+117
+00:05:14,366 --> 00:05:16,150
 its old servers and hard drives.
 
-134
-00:06:04,426 --> 00:06:07,806
+118
+00:05:16,150 --> 00:05:19,530
 The SEC said that some of them
 turned up on an auction site.

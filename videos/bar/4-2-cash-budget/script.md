@@ -3,7 +3,6 @@ number: 4.2
 title: The cash budget: // which month needs the loan?
 subtitle: Sales can grow while the cash runs out
 bear: piggy
-question: MCQ-BAR-00187
 ---
 
 ## A record month (hook)
@@ -137,30 +136,6 @@ image loan 1:1 w=380
 ```
 
 You try one, with a different company. [t1] Koala starts May with $18,000, [t2] and it'll collect $90,000. [t3] Its operating costs are $74,000, and that includes $4,000 of depreciation. [t4] It's also buying a loom, for $40,000 in cash. [t5] It wants $10,000 on hand, and its bank lends in steps of $5,000, too. How much should it borrow? [stop] Stop the video here, and work it out. [pause 8] [go] [g1] It has $108,000 to work with. [g2] Take out the depreciation, and the operating costs are $70,000. [g3] The loom counts in full, all $40,000. The income statement will spread it over years, but the cash goes out now. [g4] So it ends up at $2,000 below zero. [g5] It needs $12,000 to get back up to the minimum, [g6] and that means a loan of $15,000.
-
-## Three months of sales in one (question)
-
-Here's one from the book. It's only the collections, but this company waits longer for its money. So May collects from three different months. Before you add anything up, write down which percentage goes with which month. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# May collects from three months
-[left 54]
-table Collected in May | Cash
-- @a 50% of May's $400,000 | $200,000
-- @b 30% of April's $360,000 | 108,000
-- @c 18% of March's $300,000 | 54,000
-- (total) @d Total | $362,000
-[right]
-answers
-- @x1 $308,000 ;; Leaves out March
-- @x2 $354,800 ;; Mixes up the months
-- @ok $362,000
-- @x3 $368,000 ;; Collects the 2%
-```
-
-[a] May pays half of its own sales, $200,000. [b] April is one month back, so it's 30%, or $108,000. [c] March is two months back, so it's 18%, or $54,000. [d] That's $362,000, [ok] and there's the answer. [x1] $308,000 stops after two months, and it forgets March. [x2] $354,800 has the right percentages on the wrong months, 30% for March and 18% for April. [x3] And $368,000 collects 20% from March. It figures that everybody pays in the end. But 2% never does, and that never goes in a cash budget. June's sales are in the question, too, and May doesn't get any of that.
 
 ## Where to go next (outro)
 

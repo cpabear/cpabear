@@ -197,6 +197,18 @@ The auditor's report on Panda Industries, a nonissuer, is dated March 3, Year 2.
 
 GAAS evaluate a professional judgment on whether it reflects a competent application of auditing and accounting principles and is appropriate in light of, and consistent with, the facts and circumstances known to the auditor up to the date of the auditor's report. The fire and the bankruptcy happened months after the March 3 report date, so they cannot be used to fault the team's judgment. The inspectors look at the documentation to see what the team knew and how it applied the guidance on estimates.
 
+```drawing
+id: FIG-AUD-01480
+# The September fire is outside the test
+text: A timeline of Year 2. The facts known by the March 3 report date are the test of the team's judgment. The fire and the bankruptcy come in September, and they do not count.
+timeline 0..12 pad=0
+- year gray 0..12 Year 2
+- 2.1 w=330 March 3 ;; Report date
+- 8.5 w=420 September ;; Fire, then bankruptcy
+- span green 0..2.1 Counts
+- span gray 2.1..12 Not known yet
+```
+
 </MultipleChoice>
 
 ---
@@ -290,6 +302,15 @@ The senior auditing Polar Inc. concludes in planning that a new distribution agr
 
 Confirmation bias is the tendency to seek or favor evidence that supports what one already believes. A skeptical auditor would investigate each exception: confirmations reporting balances below the recorded amounts could point to fictitious or overstated sales, the very risk that unusual revenue growth raises. Structural safeguards, such as a reviewer who challenges the "timing" explanation and asks for the reconciling items, counter the bias.
 
+```drawing
+id: FIG-AUD-01481
+# The risk is in the three that the senior explained away
+text: A bar. The 40 confirmations: 37 (agreed: highlighted by the senior) and 3 (well below the records: blamed on timing).
+stack max=40 The 40 confirmations
+- gray 37 37 ;; Agreed: highlighted by the senior
+- green 3 3 ;; Well below the records: blamed on timing
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00043">
@@ -306,6 +327,18 @@ Honeycomb & Hollow LLP's internal inspection finds that on several audits, teams
   > Structure counters unconscious bias. Someone assigned to argue the opposite view pushes the team to build the estimate from current conditions rather than adjust last year's figure.
 
 Starting from last year's allowance and adjusting too little for new conditions is anchoring bias. Because biases are unconscious, reminders do not work; structure does. Effective safeguards include brainstorming sessions that invite alternative explanations, assigning someone to argue the opposite view, explicit criteria for decisions, consultation on difficult matters, and review by someone outside the team, such as an engagement quality reviewer.
+
+```drawing
+id: FIG-AUD-01482
+# The anchor holds the estimate close to last year
+text: A line from last year's allowance to where the customers' credit now points. The team's estimate has moved only a little way from last year's.
+timeline 0..10 pad=40
+- 0 w=300 Last year's allowance
+- 2.5 ^ w=330 The team's estimate
+- 10 w=420 Where customers' credit // now points
+- span gray 0..2.5 Adjusted
+- span green 2.5..10 Still missing
+```
 
 </MultipleChoice>
 
@@ -487,6 +520,21 @@ After a widely reported ransomware attack on a large retailer, the senior auditi
   > Confirmation bias is favoring evidence that supports an existing belief. The senior has not yet gathered or weighed any evidence about Kodiak.
 
 Availability bias leads auditors to overweight information that is recent or vivid, such as a fraud or a cyberattack in the news, even when it has nothing to do with the client. Kodiak's complex long-term contracts point to revenue as a likely risk, so the plan shifts effort away from where misstatement is most likely. Structure counters the bias: a risk assessment built on Kodiak's own facts and reviewed by someone who can challenge it.
+
+```drawing
+id: FIG-AUD-01483
+# The hours followed the news, not the client
+text: A table. In the news, Ransomware: Yes; Long-term contracts: No. Points to a risk at Kodiak, Ransomware: Nothing does; Long-term contracts: Yes, in revenue. The senior's hours, Ransomware: Most of them; Long-term contracts: What is left.
+table | Ransomware | Long-term contracts
+- In the news | Yes | No
+- Points to a risk at Kodiak | Nothing does | __Yes, in revenue__
+- The senior's hours | __=yellow Most of them__ | What is left
+[phone]
+table | Ransomware | Contracts
+- In the news | Yes | No
+- A sign at Kodiak | None | __Yes, in revenue__
+- Hours | __=yellow Most__ | What is left
+```
 
 </MultipleChoice>
 

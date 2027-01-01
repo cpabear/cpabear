@@ -30,11 +30,11 @@ So is this company out of control?
 It could be.
 
 8
-00:00:22,865 --> 00:00:24,690
+00:00:22,865 --> 00:00:24,691
 Or it could be one of the best controlled
 
 9
-00:00:24,690 --> 00:00:26,565
+00:00:24,691 --> 00:00:26,565
 systems that you'll ever look at.
 
 10
@@ -61,534 +61,477 @@ and what happened when
 somebody missed one.
 
 15
-00:00:41,197 --> 00:00:43,417
+00:00:41,198 --> 00:00:43,418
 Why would a company
 want to work like this?
 
 16
-00:00:43,417 --> 00:00:44,857
+00:00:43,418 --> 00:00:44,858
 Well, look at the other way.
 
 17
-00:00:44,857 --> 00:00:47,357
+00:00:44,858 --> 00:00:47,358
 For three months, everybody
 saves up their changes,
 
 18
-00:00:47,357 --> 00:00:49,837
+00:00:47,358 --> 00:00:49,838
 and then 900 of them go out in one night.
 
 19
-00:00:49,837 --> 00:00:51,717
+00:00:49,838 --> 00:00:51,718
 On Monday, something's broken.
 
 20
-00:00:51,717 --> 00:00:53,977
+00:00:51,718 --> 00:00:53,978
 So which one of the 900 did it?
 
 21
-00:00:54,761 --> 00:00:55,464
+00:00:54,760 --> 00:00:55,463
 Good luck.
 
 22
-00:00:55,464 --> 00:00:57,164
+00:00:55,463 --> 00:00:57,163
 Now send them out one at a time.
 
 23
-00:00:57,164 --> 00:01:00,577
+00:00:57,163 --> 00:01:00,576
 If something breaks at 10:15,
 look at the one from 10:15 first,
 
 24
-00:01:00,577 --> 00:01:02,204
+00:01:00,576 --> 00:01:02,203
 and take that one back.
 
 25
-00:01:02,324 --> 00:01:04,344
+00:01:02,323 --> 00:01:04,343
 People call this CI/CD.
 
 26
-00:01:04,344 --> 00:01:06,624
+00:01:04,343 --> 00:01:06,623
 The first half is continuous integration.
 
 27
-00:01:06,784 --> 00:01:10,224
+00:01:06,783 --> 00:01:10,223
 Everybody puts their work into one
 shared copy, many times a day,
 
 28
-00:01:10,224 --> 00:01:11,984
+00:01:10,223 --> 00:01:11,983
 and it's tested every time.
 
 29
-00:01:11,984 --> 00:01:14,324
+00:01:11,983 --> 00:01:14,323
 The second half is continuous deployment.
 
 30
-00:01:14,324 --> 00:01:16,884
+00:01:14,323 --> 00:01:16,883
 If a change passes, it goes out by itself.
 
 31
-00:01:18,454 --> 00:01:20,114
+00:01:18,452 --> 00:01:20,112
 So let's follow one change.
 
 32
-00:01:20,114 --> 00:01:21,154
+00:01:20,112 --> 00:01:21,152
 Somebody writes it.
 
 33
-00:01:21,154 --> 00:01:22,974
+00:01:21,152 --> 00:01:22,972
 The first gate is a person.
 
 34
-00:01:22,974 --> 00:01:25,954
+00:01:22,972 --> 00:01:25,952
 Somebody who didn't write it
 has to read it, and approve it.
 
 35
-00:01:26,054 --> 00:01:29,894
+00:01:26,052 --> 00:01:29,892
 Only then can it be merged, which means
 that it goes into the shared copy.
 
 36
-00:01:30,294 --> 00:01:32,014
+00:01:30,292 --> 00:01:32,012
 The second gate is a machine.
 
 37
-00:01:32,014 --> 00:01:34,974
+00:01:32,012 --> 00:01:34,972
 It tests the new piece, and
 how it works with the others.
 
 38
-00:01:35,114 --> 00:01:38,134
+00:01:35,112 --> 00:01:38,132
 If one test fails, the
 change stops right there.
 
 39
-00:01:38,434 --> 00:01:41,914
+00:01:38,432 --> 00:01:41,912
 Then the whole thing gets put together,
 and all the old tests run again.
 
 40
-00:01:42,034 --> 00:01:43,894
+00:01:42,032 --> 00:01:43,892
 And if they pass, it's live.
 
 41
-00:01:44,134 --> 00:01:46,434
+00:01:44,132 --> 00:01:46,432
 That whole trip might take 20 minutes.
 
 42
-00:01:46,434 --> 00:01:48,444
+00:01:46,432 --> 00:01:48,442
 And the pipeline records every step,
 
 43
-00:01:48,444 --> 00:01:51,234
+00:01:48,442 --> 00:01:51,232
 so the trail is better
 than most paper ones.
 
 44
-00:01:51,374 --> 00:01:53,974
+00:01:51,372 --> 00:01:53,972
 And if something breaks,
 you go back one version.
 
 45
-00:01:54,154 --> 00:01:55,974
+00:01:54,152 --> 00:01:55,972
 So did a control disappear?
 
 46
-00:01:55,974 --> 00:01:56,594
+00:01:55,972 --> 00:01:56,592
 No.
 
 47
-00:01:56,594 --> 00:01:59,654
+00:01:56,592 --> 00:01:59,652
 A change still gets approved,
 tested, and written down.
 
 48
-00:01:59,834 --> 00:02:03,154
+00:01:59,832 --> 00:02:03,152
 It just happens earlier, and the
 pipeline won't let you skip it.
 
 49
-00:02:03,154 --> 00:02:04,954
+00:02:03,152 --> 00:02:04,952
 That is, if the gates work.
 
 50
-00:02:06,567 --> 00:02:08,582
+00:02:06,565 --> 00:02:08,580
 So you do what we did two videos ago,
 
 51
-00:02:08,582 --> 00:02:11,547
+00:02:08,580 --> 00:02:11,545
 when we were looking for
 changes with no ticket.
 
 52
-00:02:11,547 --> 00:02:13,467
+00:02:11,545 --> 00:02:13,465
 You start from the system's own log.
 
 53
-00:02:13,567 --> 00:02:15,927
+00:02:13,565 --> 00:02:15,925
 Here are four of yesterday's changes.
 
 54
-00:02:15,927 --> 00:02:17,427
+00:02:15,925 --> 00:02:17,425
 Two of them shouldn't be live.
 
 55
-00:02:17,427 --> 00:02:18,287
+00:02:17,425 --> 00:02:18,285
 Which two?
 
 56
-00:02:21,068 --> 00:02:22,108
+00:02:21,066 --> 00:02:22,106
 The first one's fine.
 
 57
-00:02:22,108 --> 00:02:24,228
+00:02:22,106 --> 00:02:24,226
 Marsh wrote it, and Ortiz approved it.
 
 58
-00:02:24,228 --> 00:02:25,388
+00:02:24,226 --> 00:02:25,386
 The second one isn't.
 
 59
-00:02:25,388 --> 00:02:27,328
+00:02:25,386 --> 00:02:27,326
 Lin wrote it, and Lin approved it.
 
 60
-00:02:27,328 --> 00:02:30,651
+00:02:27,326 --> 00:02:30,650
 It passed every test, but a test can't
 tell you that anybody wanted it,
 
 61
-00:02:30,651 --> 00:02:33,148
+00:02:30,650 --> 00:02:33,146
 or that there isn't
 something extra in there.
 
 62
-00:02:33,148 --> 00:02:37,388
+00:02:33,146 --> 00:02:37,386
 The third one failed a test, and it
 isn't live, so that gate did its job.
 
 63
-00:02:37,388 --> 00:02:40,568
+00:02:37,386 --> 00:02:40,566
 And the fourth one failed a test,
 too, and it went live anyway.
 
 64
-00:02:40,668 --> 00:02:41,828
+00:02:40,666 --> 00:02:41,826
 How could that happen?
 
 65
-00:02:43,404 --> 00:02:44,284
+00:02:43,403 --> 00:02:44,283
 Here's how.
 
 66
-00:02:44,284 --> 00:02:45,804
+00:02:44,283 --> 00:02:45,803
 A gate isn't made of steel.
 
 67
-00:02:45,804 --> 00:02:48,064
+00:02:45,803 --> 00:02:48,063
 It's a line in a settings file.
 
 68
-00:02:48,064 --> 00:02:50,404
+00:02:48,063 --> 00:02:50,403
 This line says that a review is required.
 
 69
-00:02:50,404 --> 00:02:53,904
+00:02:50,403 --> 00:02:53,903
 And this one says whether the
 pipeline stops when a test fails.
 
 70
-00:02:54,004 --> 00:02:56,244
+00:02:54,003 --> 00:02:56,243
 For a while yesterday, it said no.
 
 71
-00:02:56,404 --> 00:03:00,064
+00:02:56,403 --> 00:03:00,063
 Somebody was in a hurry, the test was
 in the way, and they turned it off.
 
 72
-00:03:01,614 --> 00:03:03,954
+00:03:01,613 --> 00:03:03,953
 At 1:52, the gate goes off.
 
 73
-00:03:04,094 --> 00:03:08,274
+00:03:04,093 --> 00:03:08,273
 At 2:05, change 4104 goes live.
 
 74
-00:03:08,274 --> 00:03:10,534
+00:03:08,273 --> 00:03:10,533
 And at 2:20, the gate's back on.
 
 75
-00:03:10,914 --> 00:03:14,754
+00:03:10,913 --> 00:03:14,753
 So if you'd looked at the settings last
 night, they would've been perfect.
 
 76
-00:03:14,754 --> 00:03:15,894
+00:03:14,753 --> 00:03:15,893
 Who can edit them?
 
 77
-00:03:15,894 --> 00:03:17,354
+00:03:15,893 --> 00:03:17,353
 All 30 developers.
 
 78
-00:03:17,354 --> 00:03:18,834
+00:03:17,353 --> 00:03:18,833
 And who has to approve that?
 
 79
-00:03:18,834 --> 00:03:19,594
+00:03:18,833 --> 00:03:19,593
 Nobody.
 
 80
-00:03:19,694 --> 00:03:23,414
+00:03:19,693 --> 00:03:23,413
 Those three nice gates are
 only as good as that one file.
 
 81
-00:03:23,414 --> 00:03:26,463
+00:03:23,413 --> 00:03:26,462
 So a change to the pipeline
 needs a second person, too,
 
 82
-00:03:26,463 --> 00:03:28,714
+00:03:26,462 --> 00:03:28,713
 exactly like a change to the code.
 
 83
-00:03:30,264 --> 00:03:32,992
+00:03:30,263 --> 00:03:32,991
 Couldn't a careful person
 do this just as well?
 
 84
-00:03:32,992 --> 00:03:36,852
+00:03:32,991 --> 00:03:36,851
 Here's what the SEC found at a
 trading firm called Knight Capital.
 
 85
-00:03:36,852 --> 00:03:41,332
+00:03:36,851 --> 00:03:41,331
 In the summer of 2012, it was
 putting new code on eight servers.
 
 86
-00:03:41,332 --> 00:03:44,592
+00:03:41,331 --> 00:03:44,591
 A technician copied it to seven
 of them, and missed the eighth.
 
 87
-00:03:44,732 --> 00:03:47,032
+00:03:44,731 --> 00:03:47,031
 That one still had old code on it.
 
 88
-00:03:47,032 --> 00:03:49,352
+00:03:47,031 --> 00:03:49,351
 Nobody else checked, and nobody noticed.
 
 89
-00:03:49,692 --> 00:03:53,699
+00:03:49,691 --> 00:03:53,698
 On August 1, the market opened,
 customers' orders reached that server,
 
 90
-00:03:53,699 --> 00:03:55,792
+00:03:53,698 --> 00:03:55,791
 and they set off the old code.
 
 91
-00:03:56,112 --> 00:03:59,052
+00:03:56,111 --> 00:03:59,051
 Knight was trying to fill 212 orders.
 
 92
-00:03:59,052 --> 00:04:03,532
+00:03:59,051 --> 00:04:03,531
 In about 45 minutes, it sent more
 than 4 million into the market.
 
 93
-00:04:03,532 --> 00:04:06,892
+00:04:03,531 --> 00:04:06,891
 And it lost more than $460 million.
 
 94
-00:04:07,272 --> 00:04:10,138
+00:04:07,271 --> 00:04:10,136
 Knight settled with the
 SEC for $12 million,
 
 95
-00:04:10,138 --> 00:04:13,212
+00:04:10,136 --> 00:04:13,211
 without admitting or denying the findings.
 
 96
-00:04:14,869 --> 00:04:16,829
+00:04:14,868 --> 00:04:16,828
 None of this was exotic.
 
 97
-00:04:16,929 --> 00:04:20,309
+00:04:16,928 --> 00:04:20,308
 One server was missed, and no
 second person reviewed the work.
 
 98
-00:04:20,429 --> 00:04:22,465
+00:04:20,428 --> 00:04:22,464
 Nobody noticed, and Knight had no written
 
 99
-00:04:22,465 --> 00:04:24,409
+00:04:22,464 --> 00:04:24,408
 procedure that required a review.
 
 100
-00:04:24,609 --> 00:04:26,128
+00:04:24,608 --> 00:04:26,127
 Before the market opened,
 
 101
-00:04:26,128 --> 00:04:29,449
+00:04:26,127 --> 00:04:29,448
 its own system sent out 97
 emails about the error.
 
 102
-00:04:29,449 --> 00:04:32,329
+00:04:29,448 --> 00:04:32,328
 They weren't set up as alerts,
 and nobody acted on them.
 
 103
-00:04:32,329 --> 00:04:34,248
+00:04:32,328 --> 00:04:34,247
 Then, while people were trying to fix it,
 
 104
-00:04:34,248 --> 00:04:37,429
+00:04:34,247 --> 00:04:37,428
 they took the new code off the
 seven servers that were fine.
 
 105
-00:04:37,429 --> 00:04:38,769
+00:04:37,428 --> 00:04:38,768
 And that made it worse.
 
 106
-00:04:38,869 --> 00:04:40,329
+00:04:38,868 --> 00:04:40,328
 That's what the SEC found.
 
 107
-00:04:40,589 --> 00:04:42,069
+00:04:40,588 --> 00:04:42,068
 Now here's our own point.
 
 108
-00:04:42,069 --> 00:04:44,829
+00:04:42,068 --> 00:04:44,828
 This is the kind of job
 that a pipeline is good at.
 
 109
-00:04:44,829 --> 00:04:47,154
+00:04:44,828 --> 00:04:47,153
 It copies to all eight,
 it checks all eight,
 
 110
-00:04:47,154 --> 00:04:49,569
+00:04:47,153 --> 00:04:49,568
 and it does it the same way every time.
 
 111
-00:04:51,148 --> 00:04:54,288
+00:04:51,147 --> 00:04:54,287
 So when somebody shows you a
 pipeline, ask four things.
 
 112
-00:04:54,288 --> 00:04:57,508
+00:04:54,287 --> 00:04:57,507
 Does somebody other than the author
 approve it, before it's merged?
 
 113
-00:04:57,508 --> 00:04:59,828
+00:04:57,507 --> 00:04:59,827
 Does a failed test really stop it?
 
 114
-00:04:59,828 --> 00:05:02,308
+00:04:59,827 --> 00:05:02,307
 Who can change the pipeline,
 and who approves that?
 
 115
-00:05:02,408 --> 00:05:04,268
+00:05:02,407 --> 00:05:04,267
 And does it log everything?
 
 116
-00:05:04,268 --> 00:05:07,108
+00:05:04,267 --> 00:05:07,107
 If all four are good, then
 nobody has to press a button.
 
 117
-00:05:07,108 --> 00:05:08,748
+00:05:07,107 --> 00:05:08,747
 And that isn't a deficiency.
 
 118
-00:05:10,363 --> 00:05:11,683
-Here's one from the chapter.
-
-119
-00:05:11,683 --> 00:05:15,843
-It's Polar Inc. now, and its changes
-go live with no manual step.
-
-120
-00:05:15,843 --> 00:05:18,623
-You're looking for the place
-where somebody else says yes.
-
-121
-00:05:18,623 --> 00:05:20,643
-Stop the video here, and work it out.
-
-122
-00:05:29,570 --> 00:05:31,430
-Authorization needs two things.
-
-123
-00:05:31,430 --> 00:05:33,990
-It has to be a person, and
-not the one who wrote it.
-
-124
-00:05:33,990 --> 00:05:36,850
-And it has to happen while
-they can still say no.
-
-125
-00:05:37,210 --> 00:05:40,910
-After the merge, it runs by itself,
-so the last chance is the merge.
-
-126
-00:05:41,070 --> 00:05:44,510
-A weekly meeting is too late, because
-the changes are already running.
-
-127
-00:05:44,510 --> 00:05:47,670
-At Polar, nobody presses a button,
-and that's in the question.
-
-128
-00:05:47,670 --> 00:05:50,090
-And the tests can tell
-you that a change works.
-
-129
-00:05:50,090 --> 00:05:52,490
-They can't tell you if
-anybody should've made it.
-
-130
-00:05:54,081 --> 00:05:55,721
+00:05:10,338 --> 00:05:11,978
 So don't look for the button.
 
-131
-00:05:55,721 --> 00:05:58,141
+119
+00:05:11,978 --> 00:05:14,398
 Look for the last person
 who could've said no.
 
-132
-00:05:58,141 --> 00:06:00,841
+120
+00:05:14,398 --> 00:05:17,098
 In the next video, nobody
 touches the code at all.
 
-133
-00:06:00,841 --> 00:06:04,713
+121
+00:05:17,098 --> 00:05:20,970
 Somebody changes one number on a
 settings screen, and for six months,
 
-134
-00:06:04,713 --> 00:06:07,601
+122
+00:05:20,970 --> 00:05:23,858
 a control is on, and it
 stops almost nothing.

@@ -52,74 +52,74 @@ from his basis up to the price,
 and mark what he paid for it.
 
 13
-00:00:49,532 --> 00:00:53,641
+00:00:49,532 --> 00:00:53,644
 Once you can see where the price lands
 on that line, you know the answer.
 
 14
-00:00:55,191 --> 00:00:56,456
+00:00:55,194 --> 00:00:56,458
 Here's the line.
 
 15
-00:00:56,456 --> 00:00:59,896
+00:00:56,458 --> 00:00:59,898
 It's just prices, with the
 low ones at the bottom.
 
 16
-00:01:00,056 --> 00:01:04,736
+00:01:00,058 --> 00:01:04,738
 Malik started here, at the
 $100,000 that he paid.
 
 17
-00:01:04,736 --> 00:01:07,840
+00:01:04,738 --> 00:01:07,842
 Then every year he took some depreciation,
 
 18
-00:01:07,840 --> 00:01:13,936
+00:01:07,842 --> 00:01:13,938
 and every dollar of it moved him
 down, until his basis got to $40,000.
 
 19
-00:01:13,936 --> 00:01:16,976
+00:01:13,938 --> 00:01:16,978
 Now think about what those
 deductions did for him.
 
 20
-00:01:16,976 --> 00:01:19,496
+00:01:16,978 --> 00:01:19,498
 They lowered his ordinary income.
 
 21
-00:01:19,496 --> 00:01:21,108
+00:01:19,498 --> 00:01:21,111
 The tax law gave him that,
 
 22
-00:01:21,108 --> 00:01:24,136
+00:01:21,111 --> 00:01:24,138
 because the oven was
 supposed to be wearing out.
 
 23
-00:01:24,136 --> 00:01:27,678
+00:01:24,138 --> 00:01:27,680
 So if it turns out that the
 oven didn't lose that much,
 
 24
-00:01:27,678 --> 00:01:29,696
+00:01:27,680 --> 00:01:29,698
 the law wants some of it back.
 
 25
-00:01:29,696 --> 00:01:32,056
+00:01:29,698 --> 00:01:32,058
 That's all recapture is.
 
 26
-00:01:32,056 --> 00:01:34,736
+00:01:32,058 --> 00:01:34,738
 Anything above the cost is different.
 
 27
-00:01:34,736 --> 00:01:36,696
+00:01:34,738 --> 00:01:36,698
 He never deducted that part.
 
 28
-00:01:36,696 --> 00:01:39,363
+00:01:36,698 --> 00:01:39,363
 The oven really did go up in value.
 
 29
@@ -369,206 +369,120 @@ it's faster than straight-line, so
 the extra part would be ordinary.
 
 84
-00:04:58,651 --> 00:05:02,308
+00:04:58,651 --> 00:05:02,307
 Let's keep the same building,
 and change who owns it.
 
 85
-00:05:02,308 --> 00:05:05,428
+00:05:02,307 --> 00:05:05,427
 Say that it belongs to a C corporation.
 
 86
-00:05:05,428 --> 00:05:09,557
+00:05:05,427 --> 00:05:09,557
 A corporation doesn't get lower
 rates on long-term gains,
 
 87
-00:05:09,557 --> 00:05:13,028
+00:05:09,557 --> 00:05:13,027
 so a 25% rate doesn't mean anything to it.
 
 88
-00:05:13,028 --> 00:05:17,228
+00:05:13,027 --> 00:05:17,227
 It has its own rule,
 and that's Section 291.
 
 89
-00:05:17,228 --> 00:05:22,028
+00:05:17,227 --> 00:05:22,027
 It goes back to the depreciation
 part, and it takes 20% of that.
 
 90
-00:05:22,028 --> 00:05:28,708
+00:05:22,027 --> 00:05:28,707
 20% of $100,000 is $20,000,
 and that's ordinary income.
 
 91
-00:05:28,708 --> 00:05:35,508
+00:05:28,707 --> 00:05:35,507
 Everything else is Section 1231
 gain, and that's $130,000.
 
 92
-00:05:35,508 --> 00:05:39,828
+00:05:35,507 --> 00:05:39,827
 The usual mistake is to
 take 20% of the whole gain.
 
 93
-00:05:39,828 --> 00:05:40,788
+00:05:39,827 --> 00:05:40,787
 Don't.
 
 94
-00:05:40,788 --> 00:05:44,948
+00:05:40,787 --> 00:05:44,947
 Take it from the depreciation, or
 from the gain if that's smaller.
 
 95
-00:05:44,948 --> 00:05:47,348
+00:05:44,947 --> 00:05:47,337
 It's the same two numbers as before.
 
 96
-00:05:48,898 --> 00:05:51,458
+00:05:48,887 --> 00:05:51,447
 So here's how to do any of these.
 
 97
-00:05:51,618 --> 00:05:55,458
+00:05:51,607 --> 00:05:55,447
 Find the original cost, and
 split the gain right there.
 
 98
-00:05:55,458 --> 00:05:59,378
+00:05:55,447 --> 00:05:59,367
 For equipment, everything
 up to the cost is ordinary.
 
 99
-00:05:59,378 --> 00:06:04,978
+00:05:59,367 --> 00:06:04,967
 For a building that a person owns,
 that part is taxed at 25% or less.
 
 100
-00:06:04,978 --> 00:06:09,858
+00:06:04,967 --> 00:06:09,847
 For a building that a C corporation
 owns, 20% of it is ordinary.
 
 101
-00:06:09,858 --> 00:06:14,898
+00:06:09,847 --> 00:06:14,887
 And whatever's above the cost is
 Section 1231 gain, every time.
 
 102
-00:06:14,898 --> 00:06:17,763
+00:06:14,887 --> 00:06:17,752
 If the price never gets
 back up to the cost,
 
 103
-00:06:17,763 --> 00:06:21,220
+00:06:17,752 --> 00:06:21,209
 the gain is the smaller
 number, so use the gain.
 
 104
-00:06:22,770 --> 00:06:24,610
-Now one from the chapter.
-
-105
-00:06:24,850 --> 00:06:29,872
-Before you work out anything, look
-for three things: what's being sold,
-
-106
-00:06:29,872 --> 00:06:33,410
-who's selling it, and
-how it was depreciated.
-
-107
-00:06:33,650 --> 00:06:35,771
-And read the last line slowly,
-
-108
-00:06:35,771 --> 00:06:39,170
-because it doesn't ask
-for the ordinary part.
-
-109
-00:06:39,170 --> 00:06:41,615
-Stop the video here, and work it out.
-
-110
-00:06:50,315 --> 00:06:55,612
-It's a building, the seller is a C
-corporation, and it's straight-line.
-
-111
-00:06:55,612 --> 00:06:58,412
-So this is Section 291.
-
-112
-00:06:58,412 --> 00:07:05,612
-The basis is $600,000 less
-$200,000, which is $400,000.
-
-113
-00:07:05,612 --> 00:07:09,132
-So the gain is $300,000.
-
-114
-00:07:09,132 --> 00:07:11,612
-Now put your two numbers side by side.
-
-115
-00:07:11,612 --> 00:07:18,412
-The gain is 300, and the depreciation
-is 200, so you use the depreciation.
-
-116
-00:07:18,412 --> 00:07:24,812
-20% of $200,000 is $40,000,
-and that's the ordinary part.
-
-117
-00:07:24,812 --> 00:07:31,052
-The rest is Section 1231
-gain, and that's $260,000.
-
-118
-00:07:31,052 --> 00:07:32,972
-Now the wrong answers.
-
-119
-00:07:32,972 --> 00:07:36,344
-$100,000 takes back all
-of the depreciation,
-
-120
-00:07:36,344 --> 00:07:39,052
-and that's the rule for equipment.
-
-121
-00:07:39,052 --> 00:07:43,852
-$240,000 takes 20% of the whole gain.
-
-122
-00:07:43,852 --> 00:07:49,541
-And $300,000 is right for a person,
-but Grizzly is a corporation.
-
-123
-00:07:51,080 --> 00:07:56,455
+00:06:22,759 --> 00:06:28,134
 So the next time you see a price, ask
 if it's above the cost or below it.
 
-124
-00:07:56,455 --> 00:08:00,157
+105
+00:06:28,134 --> 00:06:31,836
 In the next video, somebody else
 has already filled in the form,
 
-125
-00:08:00,157 --> 00:08:03,415
+106
+00:06:31,836 --> 00:06:35,094
 and the software has a couple
 of complaints about it.
 
-126
-00:08:03,415 --> 00:08:08,695
+107
+00:06:35,094 --> 00:06:40,374
 We'll work through a full simulation,
 and review a draft Form 4797.
 
-127
-00:08:08,695 --> 00:08:09,727
+108
+00:06:40,374 --> 00:06:41,406
 See you there.

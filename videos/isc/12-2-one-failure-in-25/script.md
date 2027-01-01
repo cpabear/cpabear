@@ -3,7 +3,6 @@ number: 12.2
 title: One failure in 25: what now?
 subtitle: When one is too many, and when it isn't
 bear: calculator
-question: MCQ-ISC-00745
 links: Evaluating SOC 2 Controls: the chapter, a simulation on sample sizes, and practice questions
 ---
 
@@ -129,31 +128,6 @@ image soc-trust-boundary 1:1 w=360
 ```
 
 So here's what you do with one failure in 25. [c1] First, find out why. [c2] If it happened once, test more, and keep the first 25 in the count. [c3] If the cause hits every item, don't sample. Find everything that it touched. [c4] If a second one turns up in the 40, the control didn't operate effectively. [c5] And whatever you decide, it goes in the report.
-
-## One from the book (question)
-
-Here's one from the chapters, about Polar. This time, nobody's tested anything yet. They're still planning, and they'd like to test fewer items. Which of these would let them? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# What lets you test less?
-[left 38]
-cap @a0 The sample gets smaller when
-list
-- @k1 You can live with more failure
-- @k2 You expect less of it
-- @k3 The control runs less often
-image torn-report 1:1 w=260
-[right]
-answers
-- @x1 Expecting some deviations rather than none ;; Expect more, and test more
-- @ok Accepting a higher tolerable rate of deviation
-- @x3 Clean results for this control in last year's examination ;; This year needs its own evidence
-- @x4 Learning the review runs several times a day, not once ;; Never fewer for a busier control
-```
-
-[a0] It's our three things, turned around. The sample gets smaller [k1] when you can live with more failure, [k2] when you expect less of it, [k3] or when the control runs less often. [x1] So expecting some deviations goes the wrong way. You'd have to test more. [x3] Clean results last year? They don't count for this year. [x4] A review that runs several times a day? That's a busier control, so you'd test at least as many. [ok] And accepting a higher tolerable rate? That says that you can live with more failure, so fewer items will do. That's the answer.
 
 ## Where to go next (outro)
 

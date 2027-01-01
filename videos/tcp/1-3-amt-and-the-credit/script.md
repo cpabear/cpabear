@@ -156,29 +156,6 @@ image foreign-tax-baskets 1:1 w=360
 
 So when a question brings up the AMT, go in this order. [r1] [r1b] Start with taxable income, and add things back. [r2] [r2b] Take off the exemption, and use the AMT's own rates. [r3] [r3b] Compare that with the regular tax, and the AMT is only the difference. [r4] [r4b] Take out whatever the exclusion items cause by themselves, and the rest is a credit. [r5] [r5b] And use it in any later year, down to the minimum tax. When you see an {ISO|I S O}, do that twice. Once for the year she buys, and once for the year she sells.
 
-## One from the book (question)
-
-Here's one from the chapter, and it's short. Alex owes AMT, and there are four things that could've caused it. Only one of them leaves Alex with a credit. For each one, ask if it ever turns around. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only depreciation turns around
-[left 38]
-table Equipment | For AMT
-- @e Early years | Added
-- @l Later years | Taken off
-text @same The same total in the end
-[right]
-answers
-- @x1 The add-back of state and local income taxes ;; Never deductible for AMT
-- @x2 The add-back of the standard deduction ;; Never allowed for AMT
-- @x3 Interest on private activity bonds... ;; Regular tax never taxes it
-- @ok The AMT depreciation adjustment on equipment
-```
-
-Think about the equipment. [e] In the early years, the AMT allows less depreciation, so you add the difference. [l] In the later years, it allows more, and the difference comes off. [same] Over the whole life, it's the same total. Only the years are different. [ok] So that's the deferral item, and the AMT it causes becomes a credit. The other three never turn around. [x1] State and local taxes aren't deductible for the AMT this year, or any other year. [x2] The standard deduction isn't, either. [x3] And the bond interest is never taxed for regular tax, so there's no later year when the two would even out.
-
 ## Where to go next (outro)
 
 [links] So Dana's $1,200 wasn't lost. It was only early. [next] In the next video, a mother gives her bonds to her son, so that his low rate applies to the interest. We'll see how much of that really works. [date] Thanks for your time.

@@ -15,7 +15,7 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) made no
 
 ## Eligibility in Brief {/* #eligibility-in-brief */}
 
-<Picture name="shareholders" />
+<Picture name="one-hundred-seats" />
 
 REG covers the requirements in depth; TCP assumes you know them. A corporation can elect and keep S status only if it is a **domestic** corporation with no more than **100 shareholders** (family members can count as one), only **eligible shareholders** (individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations, but not partnerships, corporations, or nonresident aliens), and **one class of stock** (differences in voting rights alone are allowed). An S corporation generally must use a calendar year unless it has a business purpose for a fiscal year or makes a §444 election.
 
@@ -40,7 +40,7 @@ An S election terminates when the corporation stops meeting the eligibility rule
 
 When an election terminates partway through a year, the corporation's year splits in two (§1362(e)). The **S short year** runs from the first day of the year through the day before the termination date and is reported on Form 1120-S; the **C short year** begins on the termination date and is reported on Form 1120. Both returns are due on the due date of the C short-year return, including extensions, and the C short year's income is annualized to figure its tax.
 
-<Picture name="weigh-dates" />
+<Picture name="year-cut-in-two" />
 
 The year's items are split between the two short years pro rata by days, unless the corporation elects to close its books on the termination date and assign each item to the period in which it actually arose. That election needs the consent of everyone who was a shareholder at any time during the S short year and everyone who is a shareholder on the first day of the C short year. In one case, closing the books is not a choice: if 50% or more of the corporation's stock is sold or exchanged during the year, the daily method is unavailable, and actual results decide the split. Either way, the S short year's income is then allocated among its shareholders per share, per day, as in any S year.
 
@@ -72,6 +72,17 @@ On July 20, 2026, Kim sells 600 of the 1,000 outstanding shares of Cub Inc., a c
   > This treats the whole year as an S year. The election ended on July 20, so income from that day on belongs to the C short year and is taxed to Cub.
 
 Cub's election ends on July 20, when Grizzly, an ineligible shareholder, acquires its stock, so 2026 splits into an S short year (January 1 through July 19) and a C short year (July 20 through December 31). The default is to split the year's income by days, but that method does not apply when 50% or more of the stock is sold or exchanged during the year. Kim's sale of 60% requires a closing of the books: the \$500,000 earned through July 19 passes through on Form 1120-S, and the other \$230,000 is taxed to Cub on Form 1120 for the C short year.
+
+```drawing
+id: FIG-TCP-00567
+# A sale of 60% means each period keeps what it earned
+text: A timeline. July 20: Grizzly buys 60%. A period: S short year: $500,000. A period: C short year: $230,000. From 50% on, a sale of the stock rules out the split by days.
+timeline 0..365 pad=60
+- 200 w=520 __July 20__ ;; Grizzly buys 60%
+- span green 0..200 S short year: $500,000
+- span gray 200..365 C short year: $230,000
+small From 50% on, a sale of the stock rules out the split by days.
+```
 
 </MultipleChoice>
 
@@ -141,6 +152,27 @@ Jordan owns all of the stock of Bear Co., an S corporation with no accumulated E
 
 The year's income items come first: \$40,000 + \$30,000 + \$2,000 = \$72,000. The \$25,000 distribution is tax-free and reduces basis to \$47,000, the nondeductible penalty to \$46,000, and the charitable contribution to \$40,000. The contribution reduces basis by Bear Co.'s \$6,000 basis in the land, not its \$15,000 FMV (§1367(a)(2)), so the \$9,000 of appreciation that the charitable deduction generally reflects never reduces Jordan's basis.
 
+```drawing
+id: FIG-TCP-00568
+# The gift of land costs Jordan $6,000 of basis, not $15,000
+text: A running total: Start of 2026, $40,000; income and interest, plus $32,000; cash, minus $25,000; penalty, minus $1,000; land, at its basis, minus $6,000; end of 2026, $40,000.
+bridge h=360 $
+- (start) Start of 2026 | 40000
+- Income and // interest | +32000
+- Cash | -25000
+- Penalty | -1000
+- Land, at // its basis | -6000
+- (total) End of 2026 | 40000
+[phone]
+table | Amount
+- Start of 2026 | $40,000
+- Income and interest | 32,000
+- Cash | (25,000)
+- Penalty | (1,000)
+- Land, at its basis | (6,000)
+- (total) End of 2026 | $40,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00330">
@@ -158,11 +190,22 @@ Sam owns all of the stock of Panda Industries, which has always been an S corpor
 
 Stock basis is adjusted in a fixed order: increases first, then distributions, then nondeductible expenses, then losses. The \$4,000 of tax-exempt interest raises Sam's basis from \$20,000 to \$24,000. The \$15,000 distribution is tax-free and reduces basis to \$9,000. The loss comes last, so Sam deducts \$9,000, his basis falls to zero, and the other \$21,000 is suspended until he has basis again. Had the loss come first, it would have used all \$24,000 of basis, and the whole \$15,000 distribution would have been capital gain.
 
+```drawing
+id: FIG-TCP-00569
+# The order decides what the $24,000 of basis is used for
+text: Bars to compare. The right order, with the distribution first: $15,000 (distribution, tax-free) and $9,000 (loss, deducted). The wrong order, with the loss first: $24,000 (loss, so all $15,000 of cash would be taxed).
+stack max=24000 The right order, with the distribution first
+- gray 15000 $15,000 ;; Distribution, tax-free
+- green 9000 $9,000 ;; Loss, deducted
+stack max=24000 The wrong order, with the loss first
+- dark 24000 $24,000 ;; Loss, so all $15,000 of cash would be taxed
+```
+
 </MultipleChoice>
 
 ### Contributions of Noncash Property {/* #contributions-of-noncash-property */}
 
-<Picture name="section-351-control" />
+<Picture name="kitchen-into-the-company" />
 
 A shareholder who contributes property to an S corporation follows the same **§351** rules as for a C corporation. If the contributing shareholders have at least 80% control immediately afterward, no gain or loss is recognized, except to the extent of boot.
 
@@ -224,6 +267,8 @@ Jordan controls Bear Co., so §351 applies, but under §357(c) he recognizes gai
 
 ## Debt Basis {/* #debt-basis */}
 
+<Picture name="signature-is-not-a-loan" />
+
 Here S corporations differ sharply from partnerships. A partner's basis includes a share of the partnership's debts. An S corporation shareholder gets **no** basis from the corporation's debts, even debts the shareholder guarantees. The only debt that counts is **debt basis** from loans the shareholder makes **directly** to the corporation.
 
 | Source of debt | Effect on the shareholder's basis |
@@ -261,11 +306,22 @@ At the start of 2026, Kim, the sole shareholder of Cub Inc., an S corporation, h
 
 The loss reduces stock basis first and then debt basis. Kim's direct loan gives her \$10,000 of debt basis. Her guarantee gave her none until she paid; her \$25,000 payment makes Cub indebted to her for that amount, so it adds \$25,000 of debt basis. She deducts \$15,000 + \$10,000 + \$25,000 = \$50,000 (before the at-risk and passive limits) and carries \$20,000 forward. The \$35,000 of the bank loan she has not paid still adds nothing.
 
+```drawing
+id: FIG-TCP-00572
+# The guarantee counts only for the $25,000 that Kim paid
+text: A bar. Cub's loss: $70,000: $15,000 (stock basis), $10,000 (her loan), $25,000 (paid to the bank) and $20,000 (carried forward).
+stack max=70000 Cub's loss: $70,000
+- gray 15000 $15,000 ;; Stock basis
+- gray 10000 $10,000 ;; Her loan
+- green 25000 $25,000 ;; Paid to the bank
+- (hatch) 20000 $20,000 ;; Carried forward
+```
+
 </MultipleChoice>
 
 ### Restoring Debt Basis and Repayments {/* #restoring-debt-basis-and-repayments */}
 
-<Picture name="basis-two-way-tanks" />
+<Picture name="refill-the-first-bucket" />
 
 In a later year, the **net increase** (income less losses and distributions) restores **debt basis first**, up to its original amount, before increasing stock basis. If the loan is repaid during a year, that year's net increase restores debt basis effective immediately before the repayment. If the corporation repays the loan in full while debt basis is still reduced, the shareholder recognizes gain equal to the repayment minus the reduced debt basis. A partial repayment is gain in proportion: each dollar repaid carries the same fraction of gain as the loan as a whole (see REG's [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) chapter). The gain is capital if the loan is evidenced by a note, and ordinary if it is an open account advance: an advance with no separate written instrument, which the regulations treat, together with the shareholder's other such advances and repayments, as a single debt while the total owed at year-end is \$25,000 or less.
 
@@ -362,6 +418,17 @@ At the start of 2026, Grizzly Inc., an S corporation, has an AAA of \$10,000 and
 
 The year's \$40,000 of income comes first: it raises AAA to \$50,000 and Sam's stock basis to \$65,000. The \$105,000 distribution then comes out in layers. The first \$50,000 is from AAA and is tax-free, reducing basis to \$15,000. The next \$30,000 exhausts AE&P and is a dividend, which does not reduce basis. The remaining \$25,000 is a return of the last \$15,000 of basis, and the \$10,000 excess is capital gain. Sam reports a \$30,000 dividend and a \$10,000 capital gain, and his stock basis ends at zero.
 
+```drawing
+id: FIG-TCP-00575
+# The distribution comes out in four layers
+text: A bar. Cash to Sam: $105,000: $50,000 (AAA: tax-free), $30,000 (E&P: dividend), $15,000 (last of the basis) and $10,000 (capital gain).
+stack max=105000 Cash to Sam: $105,000
+- gray 50000 $50,000 ;; AAA: tax-free
+- green 30000 $30,000 ;; E&P: dividend
+- gray 15000 $15,000 ;; Last of // the basis
+- green 10000 $10,000 ;; Capital // gain
+```
+
 </MultipleChoice>
 
 #### What AAA Leaves Out {/* #what-aaa-leaves-out */}
@@ -389,6 +456,18 @@ At the start of 2026, Panda Industries, an S corporation, has an AAA of \$20,000
 
 The ordinary income raises AAA from \$20,000 to \$60,000; the tax-exempt interest does not enter AAA. The first \$60,000 of the distribution comes from AAA, tax-free, and the remaining \$15,000 comes from AE&P as a dividend, leaving \$15,000 of AE&P. Dana's stock basis rises to \$96,000 with both kinds of income, and only the \$60,000 from AAA reduces it, so it ends at \$36,000. The tax-exempt interest stays in basis and in the other adjustments account; it can come out tax-free only after AE&P is gone.
 
+```drawing
+id: FIG-TCP-00576
+# Only the part from AAA comes off Dana's basis
+text: Bars to compare. Cash to Dana: $75,000: $60,000 (AAA: tax-free) and $15,000 (dividend). Dana's stock basis with the year's income: $96,000: $60,000 (comes off) and $36,000 (left).
+stack max=96000 Cash to Dana: $75,000
+- gray 60000 $60,000 ;; AAA: tax-free
+- green 15000 $15,000 ;; Dividend
+stack max=96000 Dana's stock basis with the year's income: $96,000
+- gray 60000 $60,000 ;; Comes off
+- green 36000 $36,000 ;; Left
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00338">
@@ -410,7 +489,7 @@ AAA starts at \$10,000 and rises by the \$20,000 of income to \$30,000; Jordan's
 
 ### Distributions of Noncash Property {/* #distributions-of-noncash-property */}
 
-<Picture name="factory-machine" />
+<Picture name="tractor-to-the-owner" />
 
 An S corporation that distributes appreciated property recognizes **gain** as if it sold the property at FMV, just as a C corporation would. The difference is that the gain passes through to the shareholders and increases their stock basis before the distribution reduces it. Loss on depreciated property is **not** recognized. The shareholder's basis in the property is its **FMV**.
 
@@ -448,6 +527,18 @@ Polar Inc., an S corporation that has never been a C corporation, is owned entir
 
 Polar recognizes gain as if it sold the land for its \$70,000 FMV (§311(b)), a \$30,000 long-term capital gain that passes through to Alex and raises his stock basis from \$60,000 to \$90,000. The distribution then reduces basis by the land's FMV, leaving \$20,000, and Alex's basis in the land is its \$70,000 FMV. Alex is taxed once, on the \$30,000 of appreciation.
 
+```drawing
+id: FIG-TCP-00578
+# The land takes its full value out of Alex's basis
+text: Bars to compare. Stock basis with Polar's gain: $90,000: $60,000 (before) and $30,000 (Polar's gain). After the distribution: $70,000 (goes to the land, at its FMV) and $20,000 (left).
+stack max=90000 Stock basis with Polar's gain: $90,000
+- gray 60000 $60,000 ;; Before
+- green 30000 $30,000 ;; Polar's gain
+stack max=90000 After the distribution
+- gray 70000 $70,000 ;; Goes to the land, at its FMV
+- green 20000 $20,000 ;; Left
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00340">
@@ -464,6 +555,18 @@ Bear Co., an S corporation that has never been a C corporation, is owned entirel
   > This keeps Bear Co.'s basis in the land, as if the unrecognized loss were saved in it. A shareholder's basis in distributed property is its FMV, so the loss disappears.
 
 An S corporation recognizes gain, but not loss, when it distributes property. Bear Co.'s \$20,000 decline in value goes unrecognized, so nothing passes through to Jordan. The distribution reduces his stock basis by the land's \$30,000 FMV, from \$70,000 to \$40,000, and he takes the land at its \$30,000 FMV. No one ever deducts the \$20,000 loss; Bear Co. could have kept it by selling the land and distributing the cash.
+
+```drawing
+id: FIG-TCP-00579
+# The fall in value drops out, and no one deducts it
+text: Bars to compare. Bear Co.'s basis in the land: $50,000: $50,000. Jordan's basis in the land: its FMV: $30,000 and $20,000 (lost). Stock basis falls by the same $30,000, from $70,000 to $40,000.
+stack max=50000 Bear Co.'s basis in the land: $50,000
+- gray 50000 $50,000
+stack max=50000 Jordan's basis in the land: its FMV
+- green 30000 $30,000
+- (hatch) 20000 $20,000 ;; __Lost__
+small Stock basis falls by the same $30,000, from $70,000 to $40,000.
+```
 
 </MultipleChoice>
 
@@ -487,6 +590,19 @@ In 2026, Bear Co., which has always been an S corporation, liquidates, distribut
   > Bear Co.'s \$80,000 gain on the land passes through and raises Jordan's basis to \$330,000, and he receives \$230,000 for stock with that basis.
 
 Bear Co. recognizes gain as if it sold the land for its \$200,000 FMV (§336): \$80,000 of long-term capital gain, which passes through to Jordan and raises his stock basis from \$250,000 to \$330,000. Jordan then treats the \$230,000 he receives, \$30,000 of cash and land worth \$200,000, as payment for his stock (§331) and recognizes a \$100,000 capital loss. Together, the \$80,000 gain and the \$100,000 loss equal what he received less his original basis: \$230,000 - \$250,000, a \$20,000 net loss. His basis in the land is its \$200,000 FMV.
+
+```drawing
+id: FIG-TCP-00580
+# Bear Co.'s gain goes into the basis, so Jordan has a loss
+text: Bars to compare. Jordan's stock basis: $330,000: $250,000 (before) and $80,000 (Bear Co.'s gain). What Jordan receives: $230,000: $30,000 (cash), $200,000 (land) and $100,000 (capital loss).
+stack max=330000 Jordan's stock basis: $330,000
+- gray 250000 $250,000 ;; Before
+- green 80000 $80,000 ;; Bear Co.'s gain
+stack max=330000 What Jordan receives: $230,000
+- gray 30000 $30,000 ;; Cash
+- gray 200000 $200,000 ;; Land
+- (hatch) 100000 $100,000 ;; Capital loss
+```
 
 </MultipleChoice>
 
@@ -550,6 +666,17 @@ Kodiak Corp., a calendar-year S corporation, has 1,000 shares outstanding: Dana 
 
 Without an election to close the books, an S corporation allocates each item per share, per day, and the seller is treated as the owner on the day of the sale. Kodiak's income is \$2,000 a day, and Sam's shares are half of the stock, so they carry \$1,000 a day. Sam owned them for days 1 through 100, so he is allocated \$100,000, and Pat is allocated \$1,000 × 265 = \$265,000. Dana's \$365,000 share is not affected by the sale.
 
+```drawing
+id: FIG-TCP-00582
+# Sam's half of the income stops with day 100
+text: A timeline. April 10, day 100: Sam sells to Pat. A period: Sam: $100,000. A period: Pat: $265,000. Half of the stock earns $1,000 a day.
+timeline 0..365 pad=60
+- 100 w=520 __April 10, day 100__ ;; Sam sells to Pat
+- span green 0..100 Sam: $100,000
+- span gray 100..365 Pat: $265,000
+small Half of the stock earns $1,000 a day.
+```
+
 </MultipleChoice>
 
 ### The Seller's and the Buyer's Basis {/* #the-sellers-and-the-buyers-basis */}
@@ -574,6 +701,25 @@ Marcus owns 400 of the 1,000 shares of Cub Entertainment, a calendar-year S corp
   > This subtracts the distribution but leaves out the \$24,000 of income allocated to Marcus, which increases his basis before the sale.
 
 Cub earns \$1,000 a day, and Marcus's 400 shares carry 40% of it, or \$400 a day. He owned them for days 1 through 60, so his final K-1 allocates him \$24,000 of ordinary income. That income increases the basis of the shares immediately before the sale, and the February distribution, which was tax-free, reduces it: \$90,000 + \$24,000 - \$8,000 = \$106,000. Selling for \$180,000, Marcus recognizes a \$74,000 capital gain. Taylor is allocated the income for the other 305 days.
+
+```drawing
+id: FIG-TCP-00583
+# Sixty days of income come off the gain
+text: A running total: Price, $180,000; basis on January 1, minus $90,000; income for 60 days, minus $24,000; distribution, plus $8,000; gain, $74,000.
+bridge h=360 $
+- (start) Price | 180000
+- Basis on // January 1 | -90000
+- Income for // 60 days | -24000
+- Distribution | +8000
+- (total) Gain | 74000
+[phone]
+table | Amount
+- Price | $180,000
+- Basis on January 1 | (90,000)
+- Income for 60 days | (24,000)
+- Distribution | 8,000
+- (total) Gain | $74,000
+```
 
 </MultipleChoice>
 
@@ -685,6 +831,17 @@ On October 1, 2026, the 274th day of the year, a shareholder sells 10% of the st
 
 Polar's election ends on October 1, when a nonresident alien, an ineligible shareholder, acquires its stock. The year splits into an S short year (January 1 through September 30, 273 days) and a C short year (October 1 through December 31, 92 days). With no election to close the books, and less than 50% of the stock sold during the year, the income is split by days: \$365,000 × 273/365 = \$273,000 passes through on Form 1120-S, and \$92,000 is taxed to Polar on Form 1120.
 
+```drawing
+id: FIG-TCP-00587
+# With only 10% sold, the year is split by days
+text: A timeline. October 1: The S election ends. A period: S short year: $273,000. A period: C year: $92,000. The income is $1,000 a day, whenever it was earned.
+timeline 0..365 pad=60
+- 273 w=520 __October 1__ ;; The S election ends
+- span green 0..273 S short year: $273,000
+- span gray 273..365 C year: $92,000
+small The income is $1,000 a day, whenever it was earned.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00349">
@@ -701,6 +858,18 @@ Alex owns 90% of the stock of Polar Inc., an S corporation. During 2026, he cont
   > This taxes the whole realized gain and gives the shares their FMV, the result when §351 does not apply. Alex controls Polar after the exchange, so it does.
 
 Alex controls at least 80% of Polar immediately after the exchange, so §351 applies, but the \$10,000 of cash is boot. His realized gain is \$100,000 - \$40,000 = \$60,000, and he recognizes it only to the extent of the boot, a \$10,000 long-term capital gain. His basis in the new shares is the land's \$40,000 basis, less the \$10,000 of boot, plus the \$10,000 of gain, or \$40,000, and Polar's basis in the land is \$40,000 + \$10,000 = \$50,000.
+
+```drawing
+id: FIG-TCP-00588
+# Only the cash part of the gain is taxed now
+text: Bars to compare. Alex's gain on the land: $60,000: $10,000 (taxed: the cash) and $50,000 (waits in the shares). The new shares, worth $90,000: $40,000 (basis) and $50,000 (the gain that waits).
+stack max=90000 Alex's gain on the land: $60,000
+- green 10000 $10,000 ;; Taxed: // the cash
+- gray 50000 $50,000 ;; Waits in the shares
+stack max=90000 The new shares, worth $90,000
+- green 40000 $40,000 ;; Basis
+- (hatch) 50000 $50,000 ;; The gain that waits
+```
 
 </MultipleChoice>
 
@@ -719,6 +888,27 @@ Kim, the sole shareholder of Cub Inc., an S corporation with no accumulated E&P,
 
 The contribution qualifies under §351 and adds \$20,000 - \$5,000 = \$15,000 to Kim's stock basis; the loan is less than the equipment's basis, so there is no §357(c) gain. Stock basis rises to \$10,000 + \$15,000 + \$4,000 = \$29,000, the distribution reduces it to \$23,000, and the nondeductible penalty to \$22,000. The loss then uses the \$22,000 of stock basis and the \$8,000 of debt basis, so Kim deducts \$30,000 and carries \$20,000 forward. Both bases end at zero.
 
+```drawing
+id: FIG-TCP-00589
+# What is there for the $50,000 loss to use
+text: A running total: Stock basis, $10,000; equipment less loan, plus $15,000; capital gain, plus $4,000; cash and penalty, minus $7,000; debt basis, plus $8,000; loss allowed, $30,000.
+bridge h=360 $
+- (start) Stock basis | 10000
+- Equipment // less loan | +15000
+- Capital // gain | +4000
+- Cash and // penalty | -7000
+- Debt basis | +8000
+- (total) Loss // allowed | 30000
+[phone]
+table | Amount
+- Stock basis | $10,000
+- Equipment less loan | 15,000
+- Capital gain | 4,000
+- Cash and penalty | (7,000)
+- Debt basis | 8,000
+- (total) Loss allowed | $30,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00351">
@@ -735,6 +925,16 @@ Dana owns all of the stock of Bear Co., an S corporation with no accumulated E&P
   > This restores debt basis correctly but leaves out the \$10,000 distribution, which reduces stock basis.
 
 The net increase is the year's \$30,000 of income less the \$10,000 distribution, or \$20,000. It restores debt basis first, but only up to the note's \$20,000 face, so \$8,000 of it goes to debt basis. The rest of the income, \$22,000, increases stock basis, and the distribution reduces it to \$12,000. The distribution is tax-free, and if Bear Co. now repaid the note, Dana would recognize no gain.
+
+```drawing
+id: FIG-TCP-00590
+# Debt basis fills up first, and the rest is for the stock
+text: A bar. Income for 2026: $30,000: $8,000 (debt basis, now $20,000), $10,000 (cash to Dana) and $12,000 (stock basis).
+stack max=30000 Income for 2026: $30,000
+- gray 8000 $8,000 ;; Debt basis, now $20,000
+- gray 10000 $10,000 ;; Cash to Dana
+- green 12000 $12,000 ;; Stock basis
+```
 
 </MultipleChoice>
 
@@ -753,6 +953,16 @@ At the start of 2026, Grizzly Inc., an S corporation since January 1, 2016, has 
 
 Grizzly recognizes a \$20,000 gain under §311(b) on distributing the land. Its S election took effect more than 5 years ago, so the built-in gains tax does not apply, and the whole gain passes through to Sam and increases both AAA (to \$30,000) and his stock basis (to \$80,000). The distribution is measured at the land's \$50,000 FMV. The first \$30,000 comes from AAA, tax-free, and reduces basis to \$50,000; the next \$20,000 comes from AE&P and is a dividend, which does not reduce basis. Sam takes the land at its \$50,000 FMV, and Grizzly has \$20,000 of AE&P left.
 
+```drawing
+id: FIG-TCP-00591
+# The gain on the land adds to AAA before the land comes out
+text: A bar. The land, at its value: $50,000: $10,000 (AAA), $20,000 (AAA from the gain) and $20,000 (E&P: dividend).
+stack max=50000 The land, at its value: $50,000
+- gray 10000 $10,000 ;; AAA
+- gray 20000 $20,000 ;; AAA from the gain
+- green 20000 $20,000 ;; E&P: dividend
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00353">
@@ -770,6 +980,18 @@ In 2026, Panda Industries, which has always been an S corporation, liquidates, d
 
 In a complete liquidation, an S corporation recognizes gain and loss as if it sold its assets at FMV (§336), unlike a nonliquidating distribution, which can produce gain but never loss. Panda's \$20,000 loss on the land passes through to Sam as a capital loss and reduces his stock basis from \$40,000 to \$20,000. Sam then receives \$20,000 of cash and land worth \$30,000 for his stock (§331), a \$30,000 capital gain. Together, the \$20,000 loss and the \$30,000 gain equal the \$10,000 by which what he received exceeds his original basis, and his basis in the land is its \$30,000 FMV. Sam owns more than 50%, but the related-party limits on liquidation losses do not apply: Panda bought the land for cash rather than receiving it in a §351 transfer or as a contribution to capital, and a distribution to its only shareholder is pro rata.
 
+```drawing
+id: FIG-TCP-00592
+# Panda's loss takes half of Sam's basis before he is paid
+text: Bars to compare. Sam's stock basis: $40,000: $20,000 (left) and $20,000 (used by Panda's loss). Cash and land to Sam: $50,000: $20,000 (covered by basis) and $30,000 (gain).
+stack max=50000 Sam's stock basis: $40,000
+- gray 20000 $20,000 ;; Left
+- (hatch) 20000 $20,000 ;; Used by Panda's loss
+stack max=50000 Cash and land to Sam: $50,000
+- gray 20000 $20,000 ;; Covered by basis
+- green 30000 $30,000 ;; Gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00354">
@@ -786,5 +1008,20 @@ Taylor starts 2026 with 400 of the 1,000 shares of Bear Co., a calendar-year S c
   > Taylor's 40% of the \$100,000 earned through April 30 raises his basis to \$140,000, and the distribution lowers it to \$128,000.
 
 Because Taylor's entire interest ended, Bear Co. and the affected shareholders, Taylor and Jamie, could elect to close the books, and they did. Taylor's shares are allocated 40% of the \$100,000 actually earned through April 30, or \$40,000, instead of the \$96,000 a per-day allocation would give them. That income raises his basis to \$140,000, and the tax-free February distribution reduces it to \$128,000. Selling for \$250,000, Taylor recognizes a \$122,000 capital gain. Jamie's shares are allocated 40% of the \$630,000 earned after April 30.
+
+```drawing
+id: FIG-TCP-00593
+# Closing the books moves income, and with it the gain
+text: A table. Income to April 30, Books closed: $40,000; By days: $96,000. Basis at the sale, Books closed: 128,000; By days: 184,000. Gain on the sale, Books closed: $122,000; By days: $66,000.
+table Taylor | Books closed | By days
+- Income to April 30 | $40,000 | $96,000
+- Basis at the sale | 128,000 | 184,000
+- (total) Gain on the sale | __$122,000__ | $66,000
+[phone]
+table Taylor | Closed | By days
+- Income | $40,000 | $96,000
+- Basis | 128,000 | 184,000
+- (total) Gain | __$122,000__ | $66,000
+```
 
 </MultipleChoice>

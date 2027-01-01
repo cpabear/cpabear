@@ -54,6 +54,17 @@ At Polar Inc., one employee opens the mail containing customer payments and also
 
 The scheme works because one person can both reach the cash and remove the customer's balance from the records. The control that breaks it is independent authorization of write-offs, typically in the treasurer's office, by someone who handles neither cash receipts nor the receivables records. The stronger fix is to segregate the duties themselves: someone outside accounts receivable opens the mail and lists the payments, so the receivables employee never touches the cash.
 
+```drawing
+id: FIG-AUD-01204
+# A zero balance leaves the customer nothing to report
+text: The mail: The employee keeps the check. The ledger: The same employee writes the balance off. The statement: It shows zero, as the customer expects. Approval in the treasurer's office stops it at the write-off.
+cards h=200
+- ![envelope] The mail ;; The employee keeps // the check
+- ![ledger] The ledger ;; The same employee // writes the balance off
+- ![report] The statement ;; It shows zero, as // the customer expects
+small Approval in the treasurer's office stops it at the write-off.
+```
+
 </MultipleChoice>
 
 ---
@@ -136,6 +147,17 @@ In testing Panda Industries' Year 1 revenue, the auditor examines four bill-and-
   > The customer requested the arrangement, and the units are finished and set aside as the customer's, so they are ready for transfer and not available to fill other orders.
 
 Under ASC 606, revenue on a bill-and-hold arrangement is recognized only when the customer obtains control, which requires a substantive reason for the arrangement (such as the customer's request), goods identified separately as the customer's, goods ready for physical transfer, and no ability for the seller to use the goods or direct them to another customer. Only the finished units set aside for the customer meet all four. The auditor would support that conclusion by reading the customer's request, inspecting the goods, and confirming the terms with the customer.
+
+```drawing
+id: FIG-AUD-01205
+# Each of the other three sales fails one test
+text: Questions in order. Did the customer ask for the hold? If no: Units held for a sales quota. Are they kept for this customer alone? If no: Units used for other orders. Are they finished and ready to ship? If no: Units awaiting assembly. At the end: Revenue in Year 1.
+fork
+- Did the customer ask for the hold? | No > Units held for a sales quota
+- Are they kept for this customer alone? | No > Units used for other orders
+- Are they finished and ready to ship? | No > Units awaiting assembly
+- (end) Revenue in Year 1
+```
 
 </MultipleChoice>
 
@@ -264,6 +286,21 @@ By what amount is Panda's Year 1 revenue overstated?
 
 Control of shipped goods passes at shipment under FOB shipping point and at delivery under FOB destination. Sales 1 and 4 passed control by December 31 and are properly recorded in Year 1. Sale 2 was still in transit to the customer at year-end, and Sale 3 had not shipped, so \$25,000 + \$30,000 = \$55,000 of revenue, and the related receivables, belong to Year 2. The auditor would also review January credit memos and returns for signs of other December sales that should not have been recorded.
 
+```drawing
+id: FIG-AUD-01206
+# Put each sale on the day that control passes
+text: A timeline. December 28: Sale 1 ships. December 31: Sale 4 arrives. January 2: Sale 3 ships. January 4: Sale 2 arrives. A period: $50,000 is right. A period: $55,000 is too early.
+timeline -4..5.4 pad=0
+- year gray -4..0.5 Year 1
+- year gray 0.5..5.4 Year 2
+- -3 w=260 December 28 ;; Sale 1 ships
+- 0 w=260 December 31 ;; Sale 4 arrives
+- 2 w=260 January 2 ;; Sale 3 ships
+- 4 w=260 January 4 ;; Sale 2 arrives
+- span gray -3..0.5 $50,000 is right
+- span green 0.5..4 $55,000 is too early
+```
+
 </MultipleChoice>
 
 ### Consignment Shipments {/* #consignment-shipments */}
@@ -312,6 +349,20 @@ By what amount, if any, is Polar's Year 1 revenue overstated?
 
 Shipment 1 is an outright sale under FOB shipping point terms, so control passed at shipment on December 22 and the revenue belongs in Year 1. Shipments 2 and 3 are consignments, so Polar recognizes revenue only as the dealers sell the goods to their customers. Of Shipment 2, \$20,000 was sold by year-end and \$30,000 was not; none of Shipment 3 was sold. Revenue is overstated by \$30,000 + \$40,000 = \$70,000, receivables are overstated by the same amount, and inventory is understated by the cost of the unsold goods.
 
+```drawing
+id: FIG-AUD-01207
+# On consignment, only what the dealer sold counts
+text: Bars to compare. Shipment 1: an outright sale: $80,000 (revenue). Shipment 2: on consignment: $20,000 (revenue) and $30,000 (not yet sold). Shipment 3: on consignment: $40,000 (not yet sold). Not yet sold: $30,000 plus $40,000, or $70,000.
+stack max=80000 Shipment 1: an outright sale
+- gray 80000 $80,000 ;; Revenue
+stack max=80000 Shipment 2: on consignment
+- gray 20000 $20,000 ;; Revenue
+- (hatch) 30000 $30,000 ;; Not yet sold
+stack max=80000 Shipment 3: on consignment
+- (hatch) 40000 $40,000 ;; Not yet sold
+small Not yet sold: $30,000 plus $40,000, or $70,000.
+```
+
 </MultipleChoice>
 
 ---
@@ -351,6 +402,17 @@ Bear Co., a nonissuer, reports material accounts receivable, and the auditor has
 
 AICPA auditing standards (GAAS) presume that the auditor will confirm accounts receivable. The auditor may skip confirmation only when the balance is immaterial, when confirmation would be ineffective, or when the assessed risk of material misstatement is low and other planned substantive procedures address it. Bear's balance is material and its risk is moderate, so only the ineffectiveness condition can apply, and customers known not to respond meet it. The auditor documents how the presumption was overcome.
 
+```drawing
+id: FIG-AUD-01208
+# Any one yes is enough to skip confirmation
+text: Questions in order. Is the balance immaterial? If yes: May skip. Would confirming be ineffective? If yes: Bear: may skip. Is the risk low, and do other procedures address it? If yes: May skip. At the end: Confirm the receivables.
+fork
+- Is the balance immaterial? | Yes > May skip
+- Would confirming be ineffective? | Yes > __Bear: may skip__
+- Is the risk low, and do other procedures address it? | Yes > May skip
+- (end) Confirm the receivables
+```
+
 </MultipleChoice>
 
 ### Positive, Negative, and Blank Requests {/* #positive-negative-and-blank-requests */}
@@ -381,6 +443,19 @@ The auditor of Polar Inc., an issuer, plans to send negative confirmation reques
   > Blank requests are a form of positive request, chosen when the auditor wants customers to state the balance themselves. Many small, similar balances are the setting where negative requests fit.
 
 The two standard setters treat negative confirmations differently. Under AICPA standards, a nonissuer's auditor may use negative requests as the only substantive procedure for an assertion when all four conditions hold: low assessed risk with evidence that controls operate effectively, a large number of small, homogeneous balances, a very low expected exception rate, and no reason to believe recipients will ignore the requests. Under PCAOB standards, which govern Polar's audit because Polar is an issuer, negative requests are never sufficient on their own; they provide evidence only together with other substantive procedures. Meeting every AICPA condition does not change the PCAOB rule.
+
+```drawing
+id: FIG-AUD-01209
+# The same four conditions, with two different results
+text: A table. May be used, AICPA: nonissuer: Yes; PCAOB: issuer: Yes. Enough alone when all four hold, AICPA: nonissuer: Yes; PCAOB: issuer: No, never.
+table Negative requests | AICPA: nonissuer | PCAOB: issuer
+- May be used | Yes | Yes
+- Enough alone when all four hold | Yes | __No, never__
+[phone]
+table | AICPA | PCAOB
+- May be used | Yes | Yes
+- Enough alone when all four hold | Yes | __Never__
+```
 
 </MultipleChoice>
 
@@ -469,6 +544,15 @@ Polar Inc.'s aging schedule lists \$60,000 of invoices as not due. By their orig
 
 Invoices that are 100 days late belong in the group over 90 days late, where Polar expects to lose 35%. Moving them out of the "not due" group removes \$60,000 × 2% = \$1,200 from the allowance and adds \$60,000 × 35% = \$21,000, so the allowance is understated by \$19,800. Total receivables do not change, which is why agreeing the schedule's total to the ledger would not reveal the error.
 
+```drawing
+id: FIG-AUD-01210
+# At 2%, almost all of the needed allowance is missing
+text: A bar. What $60,000 needs at 35%: $21,000: $19,800 (missing) and $1,200 (recorded, at 2%).
+stack max=21000 What $60,000 needs at 35%: $21,000
+- green 19800 $19,800 ;; Missing
+- gray 1200 $1,200 ;; Recorded, at 2%
+```
+
 </MultipleChoice>
 
 ### Testing the Loss Rates {/* #testing-the-loss-rates */}
@@ -541,6 +625,17 @@ Over the last three years, Panda Industries failed to collect 36% of its receiva
 
 A loss rate starts from the group's own history and is then adjusted for current conditions and for reasonable and supportable forecasts. Panda's recent history for this group is 36%, and the forecast raises it by a quarter, to 45%. The allowance should be \$200,000 × 45% = \$90,000, and Panda recorded \$200,000 × 30% = \$60,000, so it is understated by \$30,000. The 30% rate no longer rests on anything: it matches neither the group's history nor the forecast.
 
+```drawing
+id: FIG-AUD-01211
+# Start from what was really lost, then add the forecast
+text: Columns. Panda's 30%, six years old: $60,000. Its history, 36%: $72,000. With the forecast, 45%: $90,000. The allowance on $200,000 at each rate. Panda is $30,000 short of the last one.
+columns h=340 $
+- gray Panda's 30%, // six years old | 60000
+- gray Its history, // 36% | 72000
+- green With the // forecast, 45% | 90000
+small The allowance on $200,000 at each rate. Panda is $30,000 short of the last one.
+```
+
 </MultipleChoice>
 
 ### A Customer That No Longer Fits the Pool {/* #a-customer-that-no-longer-fits-the-pool */}
@@ -589,6 +684,16 @@ On December 18, Year 1, Ursa Security, which owes Bear Co. \$80,000 due in Janua
   > This reserves the whole balance: \$80,000 - \$1,600. The evidence supports collecting 30% of it, or \$24,000.
 
 A loss rate for a group fits only customers with similar risks. Once Ursa filed for bankruptcy, it no longer shared the risks of the other customers whose invoices are not yet due, so Bear takes its balance out of the pool and estimates the loss on its own. The loss is 70% of \$80,000, or \$56,000. The \$80,000 × 2% = \$1,600 that Bear recorded for the balance in the pool is replaced, not kept, so the allowance rises by \$54,400.
+
+```drawing
+id: FIG-AUD-01212
+# The pool's 2% covered almost none of Ursa's loss
+text: A bar. Ursa's balance: $80,000: $24,000 (to collect), $54,400 (loss to add) and $1,600 (in the pool).
+stack max=80000 Ursa's balance: $80,000
+- gray 24000 $24,000 ;; To collect
+- green 54400 __$54,400__ ;; Loss to add
+- dark 1600 $1,600 ;; In the pool
+```
 
 </MultipleChoice>
 
@@ -647,6 +752,17 @@ A \$90,000 receivable of Kodiak Partners was 60 days past due at December 31, Ye
 
 Cash collected after year-end is direct evidence that a receivable was collectible, but the auditor has to see the cash. An invoice can also leave a customer's account through a credit memo or a write-off, and neither is a collection. So the auditor traces the receipt to the bank statement, which comes from outside the company, rather than stopping at the customer's account.
 
+```drawing
+id: FIG-AUD-01213
+# Three ways to reach zero, and only one brings in cash
+text: A zero balance: Payment: On the bank statement; Credit memo: No cash; Written off: No cash.
+tree
+- A zero balance
+  - Payment ;; __On the bank statement__
+  - Credit memo ;; No cash
+  - Written off ;; No cash
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02045">
@@ -663,6 +779,19 @@ At December 31, Year 1, Polar Inc. had a 10% allowance on \$300,000 of receivabl
   > This is the loss expected on the unpaid balances. Polar already recorded a \$30,000 allowance on the group.
 
 Cash received up to the report date shows which year-end balances were good, and what is left shows where the losses will be. Of the \$300,000, customers have paid \$220,000, so \$80,000 is still at risk, and half of it, \$40,000, is expected to be lost. Because the customers' problems existed at year-end, this is evidence about the December 31 allowance. Polar recorded \$300,000 × 10% = \$30,000, so the allowance is understated by \$10,000.
+
+```drawing
+id: FIG-AUD-01214
+# The losses are all in the part that nobody has paid
+text: Bars to compare. Balances at December 31: $300,000: $220,000 (paid since then), $40,000 (to collect) and $40,000 (to lose). The allowance: $30,000 and $10,000 missing.
+stack max=300000 Balances at December 31: $300,000
+- gray 220000 $220,000 ;; Paid since then
+- dark 40000 $40,000 ;; To collect
+- green 40000 $40,000 ;; To lose
+stack max=300000 The allowance
+- green 30000 $30,000
+- (hatch) 10000 $10,000 missing
+```
 
 </MultipleChoice>
 
@@ -715,6 +844,18 @@ Grizzly Industries' allowance for credit losses was \$80,000 at January 1, Year 
   > This treats the recoveries as reducing the allowance, like write-offs. A recovery reinstates the account and adds back to the allowance.
 
 The rollforward is beginning allowance plus credit loss expense, less write-offs, plus recoveries, equals ending allowance: \$80,000 + expense - \$65,000 + \$9,000 = \$95,000, so expense is \$71,000.
+
+```drawing
+id: FIG-AUD-01215
+# The expense is what the account still needs
+text: A T account of Allowance for credit losses: debit side, Write-offs, $65,000; credit side, January 1, $80,000; credit side, Recoveries, $9,000; credit side, Expense, $71,000; credit side, December 31, $95,000.
+tacct Allowance for credit losses
+- left Write-offs | 65,000
+- right January 1 | 80,000
+- right Recoveries | 9,000
+- right __Expense__ | 71,000
+- right (total) December 31 | 95,000
+```
 
 </MultipleChoice>
 
@@ -781,6 +922,29 @@ Cub Entertainment's allowance for credit losses was \$60,000 at January 1, Year 
   > This is the total expense that Year 2 should have. Cub already recorded \$52,000 of it, so income is overstated only by the rest.
 
 Rolling the allowance forward shows what Cub recorded at year-end: \$60,000 - \$45,000 + \$3,000 + \$52,000 = \$70,000. The tests support \$110,000, so the allowance is \$40,000 too low, net receivables are \$40,000 too high, and so is income before taxes, because the correction is a debit to credit loss expense and a credit to the allowance. The total expense for the year would then be \$92,000. Whether an uncorrected \$40,000 affects the opinion depends on materiality.
+
+```drawing
+id: FIG-AUD-01216
+# First find what Cub recorded, then what is missing
+text: A running total: January 1, $60,000; write-offs, minus $45,000; recoveries, plus $3,000; expense recorded, plus $52,000; recorded, $70,000; missing expense, plus $40,000; supported, $110,000.
+bridge h=380 $
+- (start) January 1 | 60000
+- Write-offs | -45000
+- Recoveries | +3000
+- Expense // recorded | +52000
+- (total) Recorded | 70000
+- Missing // expense | +40000
+- (total) Supported | 110000
+[phone]
+table | Amount
+- January 1 | $60,000
+- Write-offs | (45,000)
+- Recoveries | 3,000
+- Expense recorded | 52,000
+- (total) Recorded | $70,000
+- Missing expense | 40,000
+- (total) Supported | $110,000
+```
 
 </MultipleChoice>
 
@@ -903,6 +1067,25 @@ The 0 to 30 days category includes a \$50,000 sale that Kodiak recorded on Decem
 
 Goods shipped FOB shipping point pass control at shipment, so the \$50,000 sale shipped on January 2 is Year 2 revenue, and its receivable comes out of the December 31 balance. The 0 to 30 days category becomes \$450,000, and the allowance is \$450,000 × 2% + \$100,000 × 10% + \$40,000 × 50% = \$9,000 + \$10,000 + \$20,000 = \$39,000. Net receivables are \$590,000 - \$39,000 = \$551,000.
 
+```drawing
+id: FIG-AUD-01217
+# The January shipment takes its allowance with it
+text: A running total: Aged balances, $640,000; shipped January 2, minus $50,000; allowance, minus $39,000; net receivables, $551,000. Without the sale, the allowance falls from $40,000 to $39,000.
+bridge h=360 min=500000 $
+- (start) Aged // balances | 640000
+- Shipped // January 2 | -50000
+- Allowance | -39000
+- (total) Net // receivables | 551000
+small The columns start at $500,000. Without the sale, the allowance falls from $40,000 to $39,000.
+[phone]
+table | Amount
+- Aged balances | $640,000
+- Shipped January 2 | (50,000)
+- Allowance | (39,000)
+- (total) Net receivables | $551,000
+small Without the sale, the allowance falls from $40,000 to $39,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00697">
@@ -919,6 +1102,15 @@ Four distributors, two of which disputed invoices last year, owe Grizzly Industr
   > AICPA auditing standards (GAAS) presume confirmation of material receivables. Effective controls over the retail balances do not make the distributors' risk low, so no condition for overcoming the presumption is met for them.
 
 Under AICPA auditing standards (GAAS), the auditor confirms receivables unless a condition overcomes the presumption. Positive requests fit large balances, higher assessed risk, and expected disputes, so the distributors get positive requests. Negative requests fit many small, homogeneous balances when the risk is low and controls are effective, few exceptions are expected, and recipients are not expected to ignore them. Because Grizzly is a nonissuer and the retail group meets all four conditions, negative requests may even be the only substantive procedure for that group.
+
+```drawing
+id: FIG-AUD-01218
+# Two kinds of customer call for two kinds of request
+text: A bar. Receivables of $5,000,000: $3,200,000 (4 distributors: positive requests) and $1,800,000 (3,000 customers: negative requests).
+stack max=5000000 Receivables of $5,000,000
+- green 3200000 $3,200,000 ;; 4 distributors: positive requests
+- gray 1800000 $1,800,000 ;; 3,000 customers: negative requests
+```
 
 </MultipleChoice>
 

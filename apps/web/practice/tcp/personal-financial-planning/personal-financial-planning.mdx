@@ -111,6 +111,18 @@ Robin, age 57, retires from Bear Co. in 2026 with a \$400,000 pretax balance in 
 
 Robin is under 59½, so the 10% additional tax applies unless an exception covers the withdrawal. An employee who leaves a job in or after the year he or she turns 55 owes no additional tax on distributions from that employer's plan, but IRAs have no such exception. The direct rollover itself is tax-free, with nothing withheld, but the later IRA withdrawal bears 10% × \$30,000 = \$3,000. Withdrawing from the 401(k) instead costs no additional tax, though the plan withholds 20%, or \$6,000, which is credited against her 2026 tax. Either way, the \$30,000 is ordinary income.
 
+```drawing
+id: FIG-TCP-01006
+# Robin is old enough for the plan, but not for an IRA
+text: A timeline. 55. 57: Robin. 59½. A period: Left the job at 55 or later: the plan pays with no 10%. A period: An IRA pays with no 10%.
+timeline 53..62.5
+- 55 w=200 55
+- 57 w=300 __57__ ;; Robin
+- 59.5 w=200 59½
+- span green row=1 55..62.5 Left the job at 55 or later: the plan pays with no 10%
+- span gray row=2 59.5..62.5 An IRA pays with no 10%
+```
+
 </MultipleChoice>
 
 ## Annuities {/* #annuities */}
@@ -153,6 +165,19 @@ Lee, age 54, is a self-employed consultant with no employees. In 2026, Lee's con
 
 A SEP lets an employer contribute up to 25% of each eligible employee's compensation. For a self-employed owner, compensation is net self-employment earnings after the deduction for half of self-employment tax and after the SEP contribution itself, so the 25% works out to 20% of net earnings after the half-SE-tax deduction. Lee's base is \$100,000 - \$7,065 = \$92,935, and 20% × \$92,935 = \$18,587. As a check, \$92,935 - \$18,587 = \$74,348, and 25% of \$74,348 is \$18,587.
 
+```drawing
+id: FIG-TCP-01007
+# 25% of what is left is 20% of the base
+text: Bars to compare. Lee's profit: $100,000: $74,348 (compensation), $18,587 (SEP: 25% of the $74,348) and $7,065 (half of SE tax). The base: $92,935: 80% and 20%.
+stack max=100000 Lee's profit: $100,000
+- gray 74348 $74,348 ;; Compensation
+- green 18587 $18,587 ;; SEP: 25% of // the $74,348
+- (hatch) 7065 $7,065 ;; Half of // SE tax
+stack max=100000 The base: $92,935
+- gray 74348 80%
+- green 18587 20%
+```
+
 </MultipleChoice>
 
 ## Preparing a Retirement Plan Comparison Schedule {/* #preparing-a-retirement-plan-comparison-schedule */}
@@ -173,6 +198,19 @@ Pat, age 35, a Grizzly Inc. employee, can put \$10,000 of salary into either a t
   > This invests the full \$10,000 in the Roth. Roth deferrals are made with after-tax dollars, so only \$7,600 goes in.
 
 Traditional: the full \$10,000 is invested, grows to \$30,000, and is taxed at 24% when withdrawn, leaving \$30,000 × 76% = \$22,800. Roth: the \$10,000 of salary is taxed at 24% first, so \$7,600 is invested; it grows to \$22,800 and comes out tax-free. When the rate today equals the rate at withdrawal, the two come out equal, so the choice turns on the schedule's other rows, such as the Roth's freedom from lifetime RMDs, tax diversification, and the larger amount a Roth shelters when the client contributes the maximum.
+
+```drawing
+id: FIG-TCP-01008
+# Tax first or tax last, the same 76% is left
+text: A table. Salary, Traditional: $10,000; Roth: $10,000. Tax now, at 24%, Roth: (2,400). Invested, Traditional: 10,000; Roth: 7,600. Three times that, Traditional: 30,000; Roth: 22,800. Tax later, at 24%, Traditional: (7,200). Kept, Traditional: $22,800; Roth: $22,800.
+table | Traditional | Roth
+- Salary | $10,000 | $10,000
+- Tax now, at 24% | | (2,400)
+- Invested | 10,000 | 7,600
+- Three times that | 30,000 | 22,800
+- Tax later, at 24% | (7,200) |
+- (total) Kept | $22,800 | $22,800
+```
 
 </MultipleChoice>
 
@@ -215,6 +253,18 @@ Harper, the CFO of Ursa Security, pays 35% on ordinary income and 15% on qualifi
   > This divides the 4% yield by 1 minus the rate, the tax-equivalent yield formula. An after-tax return multiplies the pretax return by 1 minus the rate.
 
 The after-tax return on a taxable investment is the pretax return × (1 - marginal tax rate), using the rate that applies to that kind of income. Harper's qualified dividends are taxed at 15%, and the 3.8% NIIT applies to dividends too, so the combined rate is 18.8%: 4% × 0.812 = 3.25%. The corporate bond's interest is ordinary income, so it returns 5% × (1 - 0.388) = 3.06% after tax, less than the stock's dividends despite its higher stated yield.
+
+```drawing
+id: FIG-TCP-01009
+# The stock yields less than the bond and keeps more
+text: Bars to compare. Stock: 4% in dividends: 3.25% (kept) and 0.75% (tax at 18.8%). Bond: 5% interest: 3.06% (kept) and 1.94% (tax at 38.8%).
+stack max=5 Stock: 4% in dividends
+- green 3.25 3.25% ;; Kept
+- (hatch) 0.75 0.75% ;; Tax at 18.8%
+stack max=5 Bond: 5% interest
+- gray 3.06 3.06% ;; Kept
+- (hatch) 1.94 1.94% ;; Tax at 38.8%
+```
 
 </MultipleChoice>
 
@@ -290,6 +340,16 @@ In 2026, Taylor's dependent daughter, who lives at home, is a full-time, first-y
 
 Expenses used to figure an education credit cannot also support a tax-free 529 distribution. Taylor's daughter has \$10,000 of qualified expenses, and the \$7,000 distribution needs \$7,000 of them, which leaves \$3,000 for the AOTC. The credit is 100% of the first \$2,000 plus 25% of the next \$1,000: \$2,000 + \$250 = \$2,250. Taylor's modified AGI is below the \$160,000 to \$180,000 joint phase-out range, so the whole credit is allowed. Claiming the full \$2,500 would use \$4,000 of tuition and leave only \$6,000 to support the \$7,000 distribution, so the earnings portion of the other \$1,000 would be taxable.
 
+```drawing
+id: FIG-TCP-01010
+# The $3,000 left earns most of the credit
+text: The American opportunity credit by the tuition it is figured on. It rises to $2,000 at $2,000 of tuition, then by 25 cents a dollar to $2,500 at $4,000, and stays there. Taylor has $3,000 of tuition left for it, which gives a credit of $2,250.
+chart h=460 x=0..5 y=0..3000:1000 $ xt="2 $2, 3 $3, 4 $4" right=40
+- line green 0,0 2,2000 4,2500 5,2500
+- dot dark 3,2250 at=2.9,1600 ;; Taylor: $2,250
+small The credit by tuition not paid from the 529 plan, in thousands
+```
+
 </MultipleChoice>
 
 ## Student Loans {/* #student-loans */}
@@ -352,6 +412,18 @@ Kai and Lee each own 50% of the stock of Grizzly Inc., which must buy a deceased
   > This is the value of all of Grizzly, proceeds included. Kai owned only half of the stock.
 
 When a corporation owns life insurance to fund the redemption of a deceased shareholder's stock, the proceeds increase the corporation's value for estate tax, and the obligation to redeem the shares does not offset them (*Connelly v. United States*, 2024). Grizzly is worth \$3,000,000 + \$1,000,000 = \$4,000,000, and Kai's 50% is worth \$2,000,000. A cross-purchase agreement, in which Kai and Lee insured each other, would have kept the proceeds out of Grizzly's value.
+
+```drawing
+id: FIG-TCP-01011
+# The proceeds make both halves of Grizzly worth more
+text: Bars to compare. Grizzly at Kai's death: $4,000,000: $3,000,000 (business and other assets) and $1,000,000 (insurance proceeds). Split between the owners: $2,000,000 (Kai's half: in the estate) and $2,000,000 (Lee's half).
+stack max=4000000 Grizzly at Kai's death: $4,000,000
+- gray 3000000 $3,000,000 ;; Business and other assets
+- green 1000000 $1,000,000 ;; Insurance proceeds
+stack max=4000000 Split between the owners
+- dark 2000000 $2,000,000 ;; Kai's half: in the estate
+- gray 2000000 $2,000,000 ;; Lee's half
+```
 
 </MultipleChoice>
 
@@ -416,6 +488,18 @@ Jordan and his wife, Casey, live in a community property state. During their mar
 
 In a community property state, property acquired during the marriage is owned equally by the spouses, so only Jordan's half, \$450,000, is included in his gross estate. Unlike spousal joint tenancy, community property gets a basis step-up on both halves: Casey's basis in all of the stock becomes \$900,000, its value at Jordan's death, so she could sell it at once with no gain. Had they held the stock as joint tenants with right of survivorship in a state without community property, her basis would have been \$450,000 for Jordan's half plus \$150,000 for her own, or \$600,000.
 
+```drawing
+id: FIG-TCP-01012
+# Community property steps up both halves
+text: Columns. Community property: $450,000 (Casey's own half), $450,000 (Jordan's half). Joint tenants in another state: $150,000 (Casey's own half), $450,000 (Jordan's half). Casey's basis in the stock after Jordan's death.
+columns h=360 $ stacked
+- (legend) gray Casey's own half
+- (legend) green Jordan's half
+- Community property | 450000 | 450000
+- Joint tenants in // another state | 150000 | 450000
+small Casey's basis in the stock after Jordan's death
+```
+
 </MultipleChoice>
 
 ## Beneficiary Designations {/* #beneficiary-designations */}
@@ -457,5 +541,16 @@ Drew dies in 2026 at age 80, after his required beginning date, having already t
   > This is the rule when the owner dies before the required beginning date. Because Drew had reached it, his son must also take annual distributions in the meantime.
 
 Most individual beneficiaries, including an adult child, must empty an inherited IRA by the end of the tenth year after the year of the owner's death: here, December 31, 2036. Because Drew had already reached his required beginning date, his son must also take annual distributions in 2027 through 2035. Only eligible designated beneficiaries, such as a surviving spouse or a beneficiary not more than 10 years younger than the owner, can stretch distributions over their own life expectancies, and only a spouse can roll the IRA into his or her own. Whatever the son's age, the distributions bear no 10% additional tax, because they are made after Drew's death.
+
+```drawing
+id: FIG-TCP-01013
+# Drew's son has to take something every year
+text: A timeline. 2026: Drew dies at 80. 2027: First distribution. End of 2036: The IRA must be empty. A period: A distribution every year, in any amount above the minimum.
+timeline 2025.5..2037.5
+- 2026 w=420 2026 ;; Drew dies at 80
+- 2027 ^ w=300 2027 ;; First // distribution
+- 2036 w=480 End of 2036 ;; The IRA must be empty
+- span green 2027..2036 A distribution every year, in any amount above the minimum
+```
 
 </MultipleChoice>

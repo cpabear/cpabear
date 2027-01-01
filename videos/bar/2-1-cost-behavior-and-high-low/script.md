@@ -3,7 +3,6 @@ number: 2.1
 title: Fixed, variable, or mixed: // the high-low method
 subtitle: Two bills are enough to take a cost apart
 bear: calculator
-question: MCQ-BAR-00058
 ---
 
 ## Three times the hours (hook)
@@ -171,29 +170,6 @@ recap
 ```
 
 Let's put it together. [r1] In total, [r1b] it's the variable cost that moves with activity. [r2] Per unit, [r2b] it's the fixed cost. [r3] To split a mixed cost, find the months with the most and the least activity, [r3b] whatever they cost. [r4] The variable rate [r4b] is the change in cost, divided by the change in activity. [r5] And the fixed part [r5b] is what's left of either month's cost.
-
-## One from the book (question)
-
-Here's one from the book. Panda Industries is going to make fewer units than usual next month, and you want its cost per unit. So part of the cost will move, and part of it won't. Decide which is which before you touch the numbers. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Fewer units have to carry the same fixed cost
-[left 56]
-table Per unit | At 20,000 | At 16,000
-- @a1 Variable cost | $15.00 | @a2 $15.00
-- @a3 Fixed cost | 10.00 | @a4 12.50
-- (total) @a5 Total | $25.00 | @a6 $27.50
-[right]
-answers
-- @x1 $15.00 ;; Leaves out the fixed cost
-- @x2 $25.00 ;; The cost at 20,000 units
-- @ok $27.50
-- @x3 $31.25 ;; Treats it all as fixed
-```
-
-Start with the month that you know. The variable part is $300,000, for 20,000 units, [a1] so it's $15 a unit. [a2] That stays $15 when Panda makes fewer. [a3] The fixed part is $200,000. At 20,000 units, that's $10 each. [a4] But spread it over 16,000, and it's $12.50. [a5] So the old cost was $25, [a6] and the new one [ok] is $27.50. [x1] If you got $15, you left out the fixed cost. [x2] $25 is the cost at the old volume, as if nothing changed. [x3] And $31.25 takes the whole $500,000 and divides it by 16,000. That acts as if the variable cost didn't go down when Panda made less.
 
 ## Where to go next (outro)
 

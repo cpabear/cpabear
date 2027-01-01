@@ -27,6 +27,18 @@ Polar Inc.'s analyst has exported five years of monthly sales, removed duplicate
 
 The data a budget rests on passes through five steps. Collecting gathers it, here the export of five years of sales. Cleaning removes duplicates and errors, scrubbing tests each record against business rules, and structuring puts the records in one consistent format. Enriching then appends outside data, here housing starts and the CPI, so the forecast can relate sales to their external drivers and later produce inflation-adjusted projections.
 
+```drawing
+id: FIG-BAR-00803
+# Only the last step brings in data from outside
+text: A timeline. Collect: Export five years of sales. Clean: Remove duplicates. Scrub: Check the business rules. Structure: Put all in one format. Enrich: Add housing starts and the CPI.
+timeline 0..4
+- 0 w=300 Collect ;; Export five years of sales
+- 1 w=300 Clean ;; Remove duplicates
+- 2 w=300 Scrub ;; Check the business rules
+- 3 w=300 Structure ;; Put all in one format
+- 4 w=300 __Enrich__ ;; Add housing starts and the CPI
+```
+
 </MultipleChoice>
 
 ## Budgeting Overview {/* #budgeting-overview */}
@@ -90,6 +102,18 @@ Kodiak Partners buys merchandise each month equal to 50% of the next month's bud
 
 Find each month's purchases first. May's purchases are 50% of June's sales, 50% × \$260,000 = \$130,000, and June's purchases are 50% of July's sales, 50% × \$300,000 = \$150,000. June's payments are 30% of June's purchases plus 70% of May's: \$45,000 + \$91,000 = \$136,000. The collection pattern drives cash receipts, not payments, so it plays no part here.
 
+```drawing
+id: FIG-BAR-00806
+# June pays for parts of two months' purchases
+text: Bars to compare. Bought in May, for June's sales: $130,000: $39,000 (paid in May) and $91,000 (paid in June). Bought in June, for July's sales: $150,000: $45,000 (paid in June) and $105,000 (paid in July).
+stack max=150000 Bought in May, for June's sales: $130,000
+- gray 39000 $39,000 ;; Paid in May
+- green 91000 $91,000 ;; Paid in June
+stack max=150000 Bought in June, for July's sales: $150,000
+- green 45000 $45,000 ;; Paid in June
+- gray 105000 $105,000 ;; Paid in July
+```
+
 </MultipleChoice>
 
 ## Financing Section of the Cash Budget {/* #financing-section-of-the-cash-budget */}
@@ -110,6 +134,16 @@ Bear Co. owes \$60,000 on its bank line of credit. Its November cash budget show
   > This repays the whole loan, which would leave only \$6,000 of cash. Bear repays only what it can while keeping its \$20,000 minimum.
 
 Cash before financing is beginning cash plus collections less every cash payment: \$24,000 + \$310,000 - \$268,000 = \$66,000. Bear must keep \$20,000, so \$46,000 is available to repay the loan. A borrowing rounds up to the bank's increment so that the minimum is restored; a repayment rounds down so that the minimum is kept. Bear repays \$45,000, ends November with \$21,000, and still owes \$15,000. Depreciation is not a cash payment, and November's interest is already in the disbursements.
+
+```drawing
+id: FIG-BAR-00807
+# A repayment rounds down, so that the minimum stays
+text: A bar. Cash before financing: $66,000: $20,000 (the minimum), $45,000 (repaid) and $1,000 (not enough for $5,000 more).
+stack max=66000 Cash before financing: $66,000
+- gray 20000 $20,000 ;; The minimum
+- green 45000 $45,000 ;; Repaid
+- dark 1000 $1,000 ;; Not enough for $5,000 more
+```
 
 </MultipleChoice>
 
@@ -132,6 +166,16 @@ Panda Industries' static budget for May, based on selling 10,000 units, shows sa
 
 The static budget implies a price of \$500,000 ÷ 10,000 = \$50 and a variable cost of \$300,000 ÷ 10,000 = \$30 a unit, so each unit contributes \$20. At the 12,000 units actually sold, contribution margin is 12,000 × \$20 = \$240,000, and operating income after the \$120,000 of fixed costs is \$120,000. Panda's actual \$105,000 is \$25,000 above the static budget but \$15,000 below the flexible budget: the comparison with the static budget mixes the effect of selling more units with the effect of performance, and hides the shortfall.
 
+```drawing
+id: FIG-BAR-00808
+# May beat the plan and still fell short
+text: Columns. Static budget, 10,000 units: $80,000. Flexible budget, 12,000 units: $120,000. Actual, 12,000 units: $105,000.
+columns h=380 $
+- gray Static budget, // 10,000 units | 80000
+- green Flexible budget, // 12,000 units | 120000
+- dark Actual, // 12,000 units | 105000
+```
+
 </MultipleChoice>
 
 ## Forecasting Techniques {/* #forecasting-techniques */}
@@ -153,6 +197,17 @@ Kodiak Partners forecasts monthly sales with a three-month moving average. Its a
 
 A three-month moving average forecasts the next period as the average of the three most recent actual results, each weighted equally. The forecast for June is (\$210,000 + \$235,000 + \$275,000) ÷ 3 = \$720,000 ÷ 3 = \$240,000. Because every month in the average counts equally, the forecast lags behind a strong trend: Kodiak's sales have risen every month and reached \$275,000 in May, well above the \$240,000 forecast. Exponential smoothing with a high smoothing constant would respond faster.
 
+```drawing
+id: FIG-BAR-00809
+# The average trails behind sales that keep rising
+text: Columns. March: $210,000. April: $235,000. May: $275,000. June's forecast: $240,000.
+columns h=380 $
+- gray March | 210000
+- gray April | 235000
+- gray May | 275000
+- green June's // forecast | 240000
+```
+
 </MultipleChoice>
 
 ## Seasonal Indexes {/* #seasonal-indexes */}
@@ -173,6 +228,18 @@ Polar Inc.'s sales were \$5,000,000 in Year 1, and its trend analysis supports g
   > This divides the average quarter by the index, which deseasonalizes. To forecast a season's sales, multiply the average quarter by the index.
 
 Quarterly indexes average 1.00, so the four add up to 4.00, and the fourth quarter's index is 4.00 - (0.90 + 1.20 + 1.30) = 0.60. Year 2 sales are \$5,000,000 × 1.20 = \$6,000,000, an average of \$1,500,000 a quarter. The fourth quarter typically runs 40% below an average quarter, so its forecast is \$1,500,000 × 0.60 = \$900,000. The four quarters' forecasts (\$1,350,000, \$1,800,000, \$1,950,000, and \$900,000) add back to \$6,000,000.
+
+```drawing
+id: FIG-BAR-00810
+# The four indexes have to add up to 4.00
+text: A bar. Seasonal indexes: 0.90 (first), 1.20 (second), 1.30 (third) and 0.60 (fourth). An average quarter is $1,500,000, so the fourth is $900,000.
+stack max=4 Seasonal indexes
+- gray 0.9 0.90 ;; First
+- gray 1.2 1.20 ;; Second
+- gray 1.3 1.30 ;; Third
+- green 0.6 0.60 ;; Fourth
+small An average quarter is $1,500,000, so the fourth is $900,000.
+```
 
 </MultipleChoice>
 
@@ -216,6 +283,28 @@ Polar Inc.'s pro forma income statement for Year 2 shows net income of \$500,000
 
 The last step of a pro forma build derives the cash flows from the projected income statement and the changes in the projected balance sheet. Operating cash flow is \$500,000 + \$120,000 - \$80,000 - \$50,000 + \$30,000 = \$520,000. The \$200,000 of capital spending is an investing outflow and the \$100,000 of dividends a financing outflow, so neither enters operating activities.
 
+```drawing
+id: FIG-BAR-00812
+# From net income to the cash that operations bring in
+text: A running total: Net income, $500,000; depreciation, plus $120,000; receivables rise, minus $80,000; inventory rises, minus $50,000; payables rise, plus $30,000; operating cash, $520,000.
+bridge h=360 min=400000 $
+- (start) Net income | 500000
+- Depreciation | +120000
+- Receivables // rise | -80000
+- Inventory // rises | -50000
+- Payables // rise | +30000
+- (total) Operating // cash | 520000
+small The columns start at $400,000.
+[phone]
+table | Amount
+- Net income | $500,000
+- Depreciation | 120,000
+- Receivables rise | (80,000)
+- Inventory rises | (50,000)
+- Payables rise | 30,000
+- (total) Operating cash | $520,000
+```
+
 </MultipleChoice>
 
 ## Projecting Working Capital with Turnover Ratios {/* #projecting-working-capital-with-turnover-ratios */}
@@ -258,6 +347,25 @@ Polar Inc.'s analyst is reviewing the assumptions behind its Year 2 pro forma st
 
 Each assumption is tested against the index that answers its question. Revenue growth is compared with industry growth, which here shows Polar holding its market share. Interest is compared with the expected borrowing rate, and 4% + 2% = 6% matches. Wage and cost increases are compared with the CPI: wages rising 3% match the 3% inflation forecast, but purchased services rising 9% with no change in volume is three times expected inflation. A projection that departs sharply from the indices needs an explanation, so the analyst should ask for support for that assumption or revise it.
 
+```drawing
+id: FIG-BAR-00814
+# Only one assumption breaks away from its index
+text: Columns. Revenue: 5% (What economists expect), 5% (Polar's assumption). Loan rate: 6% (What economists expect), 6% (Polar's assumption). Wage rates: 3% (What economists expect), 3% (Polar's assumption). Purchased services: 3% (What economists expect), 9% (Polar's assumption).
+columns h=380
+- (legend) gray What economists expect
+- (legend) green Polar's assumption
+- Revenue | 5% | 5%
+- Loan rate | 6% | 6%
+- Wage rates | 3% | 3%
+- Purchased // services | 3% | 9%
+[phone]
+table Growth or rate | Expected | Polar's
+- Revenue | 5% | 5%
+- Loan rate | 6% | 6%
+- Wage rates | 3% | 3%
+- Purchased services | 3% | __9%__
+```
+
 </MultipleChoice>
 
 ## Measuring Forecast Accuracy {/* #measuring-forecast-accuracy */}
@@ -287,5 +395,18 @@ Which method was more accurate, and how were that method's forecasts biased, if 
   > Method Y's misses average \$10,000, against \$25,000 for Method X, and actual sales exceeded its forecast by \$10,000 in every quarter.
 
 The errors, actual minus forecast, are -\$20,000, +\$30,000, -\$30,000, and +\$20,000 for Method X, and +\$10,000 in every quarter for Method Y. Mean absolute deviation measures accuracy: \$100,000 ÷ 4 = \$25,000 for Method X and \$40,000 ÷ 4 = \$10,000 for Method Y, so Method Y was more accurate. Bias is the average error with its sign: zero for Method X, whose misses cancel, and +\$10,000 for Method Y, whose forecasts fell short of actual sales every quarter. Method Y is the better method, but its forecasts should be adjusted upward.
+
+```drawing
+id: FIG-BAR-00815
+# Method Y misses by less, but always the same way
+text: A table. First quarter, Method X: -$20,000; Method Y: $10,000. Second quarter, Method X: 30,000; Method Y: 10,000. Third quarter, Method X: -30,000; Method Y: 10,000. Fourth quarter, Method X: 20,000; Method Y: 10,000. Average size, Method X: $25,000; Method Y: $10,000. Average with signs, Method X: $0; Method Y: $10,000.
+table Actual less forecast | Method X | Method Y
+- First quarter | -$20,000 | $10,000
+- Second quarter | 30,000 | 10,000
+- Third quarter | -30,000 | 10,000
+- Fourth quarter | 20,000 | 10,000
+- (total) Average size | $25,000 | __$10,000__
+- Average with signs | $0 | __$10,000__
+```
 
 </MultipleChoice>

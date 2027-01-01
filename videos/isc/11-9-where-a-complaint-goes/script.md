@@ -3,7 +3,6 @@ number: 11.9
 title: Where does a complaint go?
 subtitle: Three reports, and one that has to go round the boss
 bear: reg
-question: MCQ-ISC-01138
 links: Planning and Performing SOC Engagements: the chapter and its practice questions
 ---
 
@@ -175,28 +174,6 @@ buckets
 ```
 
 So how should Bear have written that draft? It goes to the people who know. [f1] For the promises, that's the contracts, and the lawyers. [f2] For the incidents, it's the log and the security team, but this year has shown Bear that the service line and billing know some things, too. [f3] The changes are in the change records. [f5] And if you want to know how a control works, ask the person who does it. [f6] Then somebody who didn't write the draft reads it, before management signs. [f7] And be careful if a draft looks just like last year's, with new dates on it. Whatever's new this year is what's missing.
-
-## One from the book (question)
-
-We're back at Polar. All four choices are good things for an auditor to do. The question asks about customers, and what they're told. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Who is being told?
-[left 30]
-note @w1 Who? ;; Customers, so CC2.3
-note @w2 What about them? ;; How they learn where to report
-image tracker 1:1 w=260
-[right]
-answers
-- @x1 Inspect the employee handbook and security training materials ;; That's for Polar's own staff
-- @x2 Trace a sample of help desk tickets through to their resolution ;; What happens after they report
-- @x3 Observe the security team as it triages an incident alert ;; Nobody's telling customers anything
-- @ok Inspect customer contracts and Polar's support website
-```
-
-[w1] Who's being told? Customers, so it's external, and that's {CC2.3|C C two point three}. [w2] And what do you want to know about them? How they find out where to report. [x1] The handbook tells people how to report, but only the 240 who work there. [x2] Following tickets to the end is about what happens after somebody's reported. It's a good test, and it answers another question. [x3] Watching the security team shows you how Polar handles an alert. [ok] So where would a customer look? In the contract, and on the support website. That's what you read.
 
 ## Where to go next (outro)
 

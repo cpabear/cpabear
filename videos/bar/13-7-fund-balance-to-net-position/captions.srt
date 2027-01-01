@@ -325,37 +325,37 @@ The funds count them as revenue only
 if the money comes in soon enough to
 
 72
-00:04:25,639 --> 00:04:27,174
+00:04:25,639 --> 00:04:27,175
 pay this year's bills.
 
 73
-00:04:27,174 --> 00:04:31,655
+00:04:27,175 --> 00:04:31,655
 Grizzly has $860,000 that won't.
 
 74
-00:04:31,655 --> 00:04:35,254
+00:04:31,655 --> 00:04:35,255
 So the funds hold it back
 as a deferred inflow.
 
 75
-00:04:35,254 --> 00:04:38,775
+00:04:35,255 --> 00:04:38,775
 The government-wide statements
 don't care when the cash arrives.
 
 76
-00:04:38,775 --> 00:04:41,574
+00:04:38,775 --> 00:04:41,575
 The county earned it, so it's revenue.
 
 77
-00:04:41,574 --> 00:04:44,654
+00:04:41,575 --> 00:04:44,655
 Add $860,000.
 
 78
-00:04:46,205 --> 00:04:47,324
+00:04:46,205 --> 00:04:47,325
 But watch out.
 
 79
-00:04:47,324 --> 00:04:51,004
+00:04:47,325 --> 00:04:51,005
 That's one kind of deferred
 inflow, and there's another.
 
@@ -374,267 +374,188 @@ It's the same on both sides,
 so it doesn't get a line.
 
 83
-00:05:01,165 --> 00:05:06,189
+00:05:01,165 --> 00:05:06,174
 Before you add a deferred inflow,
 ask if the two sets really disagree.
 
 84
-00:05:07,739 --> 00:05:09,819
+00:05:07,724 --> 00:05:09,804
 The last one is easy to miss.
 
 85
-00:05:09,819 --> 00:05:14,539
+00:05:09,804 --> 00:05:14,524
 Say that Grizzly has a garage that
 fixes the trucks for every department,
 
 86
-00:05:14,539 --> 00:05:16,459
+00:05:14,524 --> 00:05:16,444
 and it sends them a bill.
 
 87
-00:05:16,459 --> 00:05:18,979
+00:05:16,444 --> 00:05:18,964
 That's an internal service fund.
 
 88
-00:05:18,979 --> 00:05:22,260
+00:05:18,964 --> 00:05:22,245
 Its statements are with
 the proprietary funds,
 
 89
-00:05:22,260 --> 00:05:26,459
+00:05:22,245 --> 00:05:26,444
 so none of it is in the $12.4
 million that we started with.
 
 90
-00:05:26,459 --> 00:05:28,459
+00:05:26,444 --> 00:05:28,444
 But who does it work for?
 
 91
-00:05:28,459 --> 00:05:31,419
+00:05:28,444 --> 00:05:31,404
 The police, the parks, the roads.
 
 92
-00:05:31,419 --> 00:05:35,739
+00:05:31,404 --> 00:05:35,724
 Those are governmental activities,
 so that's where it goes.
 
 93
-00:05:37,289 --> 00:05:39,289
+00:05:37,274 --> 00:05:39,274
 So let's finish the bridge.
 
 94
-00:05:39,289 --> 00:05:43,049
+00:05:39,274 --> 00:05:43,034
 We were at $23.91 million.
 
 95
-00:05:43,049 --> 00:05:47,169
+00:05:43,034 --> 00:05:47,154
 Add the late taxes, $860,000.
 
 96
-00:05:47,169 --> 00:05:52,849
+00:05:47,154 --> 00:05:52,834
 Then add the garage's whole
 net position, $1.23 million.
 
 97
-00:05:52,849 --> 00:05:54,009
+00:05:52,834 --> 00:05:53,994
 And we're there.
 
 98
-00:05:54,009 --> 00:05:58,206
+00:05:53,994 --> 00:05:58,191
 The county's net position is $26 million.
 
 99
-00:05:59,756 --> 00:06:00,944
+00:05:59,741 --> 00:06:00,928
 Here's the whole thing.
 
 100
-00:06:00,944 --> 00:06:03,344
+00:06:00,928 --> 00:06:03,328
 You start with fund balances.
 
 101
-00:06:03,344 --> 00:06:05,424
+00:06:03,328 --> 00:06:05,408
 You add what the county owns.
 
 102
-00:06:05,424 --> 00:06:09,624
+00:06:05,408 --> 00:06:09,608
 You take away what it borrowed,
 and what it owes its workers.
 
 103
-00:06:09,624 --> 00:06:12,304
+00:06:09,608 --> 00:06:12,288
 You add the late taxes and the garage.
 
 104
-00:06:12,304 --> 00:06:15,284
+00:06:12,288 --> 00:06:15,268
 And you end at net position.
 
 105
-00:06:16,834 --> 00:06:19,174
+00:06:16,818 --> 00:06:19,158
 Now you can read New York's page.
 
 106
-00:06:19,174 --> 00:06:22,494
+00:06:19,158 --> 00:06:22,478
 It starts at $5.9 billion.
 
 107
-00:06:22,494 --> 00:06:27,174
+00:06:22,478 --> 00:06:27,158
 The city adds $88.9
 billion of capital assets.
 
 108
-00:06:27,174 --> 00:06:31,934
+00:06:27,158 --> 00:06:31,918
 It takes away $121 billion
 of bonds and notes,
 
 109
-00:06:31,934 --> 00:06:39,174
+00:06:31,918 --> 00:06:39,158
 $96.4 billion for retiree health
 care, and $27.1 billion for pensions.
 
 110
-00:06:39,174 --> 00:06:41,014
+00:06:39,158 --> 00:06:40,998
 There are thirteen other lines,
 
 111
-00:06:41,014 --> 00:06:46,254
+00:06:40,998 --> 00:06:46,238
 and they bring it to
 negative $196.1 billion.
 
 112
-00:06:46,254 --> 00:06:48,494
+00:06:46,238 --> 00:06:48,478
 The funds weren't hiding any of this.
 
 113
-00:06:48,494 --> 00:06:50,703
+00:06:48,478 --> 00:06:50,688
 They were answering a different question.
 
 114
-00:06:52,253 --> 00:06:54,007
+00:06:52,238 --> 00:06:53,992
 Here's the list to keep.
 
 115
-00:06:54,007 --> 00:06:58,087
+00:06:53,992 --> 00:06:58,072
 Capital assets: add them,
 net of depreciation.
 
 116
-00:06:58,247 --> 00:07:02,567
+00:06:58,232 --> 00:07:02,552
 Bonds, any premium, and
 accrued interest: subtract.
 
 117
-00:07:02,727 --> 00:07:08,087
+00:07:02,712 --> 00:07:08,072
 Leave and pensions: subtract those
 too, but add the deferred outflows.
 
 118
-00:07:08,087 --> 00:07:11,607
+00:07:08,072 --> 00:07:11,592
 Taxes that are earned
 but come in late: add.
 
 119
-00:07:11,607 --> 00:07:15,325
+00:07:11,592 --> 00:07:15,310
 And internal service funds:
 add their net position.
 
 120
-00:07:16,937 --> 00:07:18,435
-Here's one from the book.
-
-121
-00:07:18,435 --> 00:07:22,275
-It's about the year, and not
-just the last day of it.
-
-122
-00:07:22,435 --> 00:07:25,155
-For each choice, ask two things.
-
-123
-00:07:25,315 --> 00:07:27,555
-What does it do to fund balance?
-
-124
-00:07:27,555 --> 00:07:30,435
-And what does it do to net position?
-
-125
-00:07:30,595 --> 00:07:33,035
-Stop the video here, and work it out.
-
-126
-00:07:41,735 --> 00:07:44,262
-You're looking for
-something that lowers fund
-
-127
-00:07:44,262 --> 00:07:46,831
-balance and leaves net position alone.
-
-128
-00:07:46,831 --> 00:07:50,665
-When the city repays principal,
-the fund spends cash,
-
-129
-00:07:50,665 --> 00:07:52,751
-so fund balance goes down.
-
-130
-00:07:52,751 --> 00:07:57,871
-But the debt goes down by the same
-amount, so net position doesn't change.
-
-131
-00:07:57,871 --> 00:07:59,231
-That's the answer.
-
-132
-00:07:59,551 --> 00:08:02,831
-Bond proceeds are the same idea, backward.
-
-133
-00:08:02,831 --> 00:08:04,751
-They raise fund balance.
-
-134
-00:08:04,911 --> 00:08:09,151
-Salaries are a cost in both
-sets, so they lower both.
-
-135
-00:08:09,151 --> 00:08:12,591
-And depreciation is the
-opposite of what we want.
-
-136
-00:08:12,591 --> 00:08:14,471
-The funds never record it,
-
-137
-00:08:14,471 --> 00:08:18,276
-so it lowers net position and
-leaves fund balance alone.
-
-138
-00:08:19,811 --> 00:08:23,171
+00:07:16,922 --> 00:07:20,282
 So the next time you see
 two numbers that far apart,
 
-139
-00:08:23,171 --> 00:08:25,409
+121
+00:07:20,282 --> 00:07:22,520
 don't ask which one is right.
 
-140
-00:08:25,409 --> 00:08:28,321
+122
+00:07:22,520 --> 00:07:25,432
 Ask what the first one left out.
 
-141
-00:08:28,321 --> 00:08:31,509
+123
+00:07:25,432 --> 00:07:28,619
 In the next video, we'll do
 the other reconciliation,
 
-142
-00:08:31,509 --> 00:08:34,801
+124
+00:07:28,619 --> 00:07:31,912
 the one for the whole year,
 in a full simulation.

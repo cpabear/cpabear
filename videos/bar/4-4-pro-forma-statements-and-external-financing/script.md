@@ -3,7 +3,6 @@ number: 4.4
 title: Pro forma statements // and the money still missing
 subtitle: Growth has to be paid for
 bear: watering-can
-question: MCQ-BAR-00198
 ---
 
 ## A good year, and a hole in it (hook)
@@ -176,29 +175,6 @@ eq @m3 With the signs, it's -$15,000, | **so they run too high**
 ```
 
 And then somebody has to ask if any of this makes sense. [a] Sun Bear says 25%. [a2] If the industry's growing at 5%, there had better be a reason, like a big new customer. [b] Are the costs going up about as fast as prices are? [b2] There's an index for that. [c] And run the ratios on the new statements, just like you would on the old ones. Say Sun Bear borrows the whole $210,000. [c2] Its debt to equity goes from 1.29 to 1.53. If the bank's limit is 1.5, then the loan that fixes the plan breaks the promise. So maybe it sells some stock instead. [m] It also helps to look at how good the old forecasts were. [m1] Here are three of them. [m2] Take away the signs, and average the misses. That's $25,000. It's called the mean absolute deviation, or {MAD|mad}, and it tells you how far off they usually are. [m3] Now leave the signs in, and it's minus $15,000. That's called bias. So they don't just miss. They lean one way. Somebody's an optimist.
-
-## Inventory for Kodiak (question)
-
-Here's one from the book. You've got sales, a gross margin, a number of days, and a turnover. You only need three of those. So before you calculate anything, ask what inventory goes with. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# From sales to cost, and then the turnover
-[left 54]
-table Kodiak | Amount
-- @a Sales | $5,475,000
-- @b Cost of goods sold, 60% | $3,285,000
-- (total) @c Divided by 5 | $657,000
-[right]
-answers
-- @x1 $438,000 ;; Uses the 40% margin
-- @x2 $600,000 ;; That's receivables
-- @ok $657,000
-- @x3 $1,095,000 ;; Uses sales
-```
-
-[a] Sales are $5,475,000. [b] The gross margin is 40%, so the cost is the other 60%, $3,285,000. [c] It turns 5 times a year, so divide by 5. $657,000, [ok] and that's the answer. [x1] $438,000 takes 40% of sales, and calls that the cost. The 40% is the profit. [x2] $600,000 is a good number, but it's receivables. That's where the 40 days goes. [x3] And $1,095,000 divides the sales by 5. It never got from sales to cost.
 
 ## Where to go next (outro)
 

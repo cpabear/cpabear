@@ -245,6 +245,25 @@ What amount should Polar report as net cash used in investing activities for Yea
 
 Investing outflows of \$180,000 (\$150,000 + \$30,000) less investing inflows of \$75,000 (\$55,000 + \$20,000) leave net cash used in investing activities of \$105,000. The interest collected is an operating inflow, the dividends paid are a financing outflow, and the Treasury bill purchase is not reported at all, because the statement explains the change in cash and cash equivalents together.
 
+```drawing
+id: FIG-FAR-01059
+# Cash put into investments, less the cash that came back
+text: A running total: Equipment bought, $150,000; loan to supplier, plus $30,000; land sold, minus $55,000; note collected, minus $20,000; net cash used, $105,000.
+bridge h=360 $
+- (start) Equipment // bought | 150000
+- Loan to // supplier | +30000
+- Land // sold | -55000
+- Note // collected | -20000
+- (total) Net cash // used | 105000
+[phone]
+table | Amount
+- Equipment bought | $150,000
+- Loan to supplier | 30,000
+- Land sold | (55,000)
+- Note collected | (20,000)
+- (total) Net cash used | $105,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00112">
@@ -270,6 +289,16 @@ What amount should Bruin report as financing inflows from these contributions in
   > This treats every contribution as financing: \$400,000 + \$250,000 + \$500,000 + \$60,000. Gifts without donor restrictions, like gifts for current programs, are operating inflows.
 
 Not-for-profit entities use the same three sections as businesses, with one notable difference: cash contributions that donors restrict for long-term purposes, such as acquiring a building or adding to an endowment, are financing inflows. Bruin reports \$250,000 + \$500,000 = \$750,000 in financing. The \$400,000 of unrestricted gifts and the \$60,000 for the current year's program are operating inflows.
+
+```drawing
+id: FIG-FAR-01060
+# Only gifts for the long term are financing
+text: Questions in order. Did the donor restrict the gift? If no: Operating: $400,000. Is it for a long-term purpose, such as a building or an endowment? If no: Operating: $60,000. At the end: Financing: $750,000.
+fork
+- Did the donor restrict the gift? | No > Operating: $400,000
+- Is it for a long-term purpose, such as a building or an endowment? | No > Operating: $60,000
+- (end) Financing: $750,000
+```
 
 </MultipleChoice>
 
@@ -334,6 +363,16 @@ In Year 1, Grizzly Inc. signed a two-year note to a supplier for inventory. It a
 
 A note to a supplier of inventory pays for goods, so its principal is an operating outflow, whether the note is short-term or long-term. A bank loan is an ordinary borrowing, even when the cash goes to buy inventory: a financing inflow in Year 1, an operating outflow when Grizzly paid for the goods, and a financing outflow when it repaid the bank in Year 3. The interest on both notes is operating.
 
+```drawing
+id: FIG-FAR-01062
+# A debt to the supplier is not a debt to the bank
+text: A table. Year 1: signs the note, Supplier's note: No cash; Bank's note: Financing inflow. Year 1: gets the goods, Supplier's note: No cash; Bank's note: Operating outflow. Year 3: pays the principal, Supplier's note: Operating outflow; Bank's note: Financing outflow.
+table | Supplier's note | Bank's note
+- Year 1: signs the note | No cash | Financing inflow
+- Year 1: gets the goods | No cash | Operating outflow
+- (total) Year 3: pays the principal | __Operating__ outflow | __Financing__ outflow
+```
+
 </MultipleChoice>
 
 #### Distributions From Equity Method Investees {/* #distributions-from-equity-method-investees */}
@@ -391,6 +430,19 @@ Since January 1, Year 1, Kodiak Corp. has held 40% of Cub Entertainment, an equi
   > This treats the whole distribution as a return on the investment. By the end of Year 2, Kodiak has received \$15,000 more than its cumulative share of Cub's earnings, and that excess is a return of investment.
 
 Cumulative equity in earnings is \$60,000 (\$50,000 + \$10,000), and cumulative distributions are \$75,000 (\$35,000 + \$40,000); none was classified as a return of investment before Year 2. The \$15,000 excess is a return of investment, reported in investing, and the other \$25,000 of the Year 2 distribution is operating. The whole Year 1 distribution was operating, because \$35,000 did not exceed \$50,000 of earnings.
+
+```drawing
+id: FIG-FAR-01064
+# The Year 2 cash runs $15,000 past the earnings
+text: Bars to compare. Kodiak's share of the earnings so far: $60,000: $50,000 (Year 1) and $10,000 (Year 2). Distributions so far: $75,000: $35,000 (Year 1), $25,000 (Year 2: operating) and $15,000 (Year 2: investing).
+stack max=75000 Kodiak's share of the earnings so far: $60,000
+- gray 50000 $50,000 ;; Year 1
+- gray 10000 $10,000 ;; Year 2
+stack max=75000 Distributions so far: $75,000
+- gray 35000 $35,000 ;; Year 1
+- green 25000 $25,000 ;; Year 2: // operating
+- dark 15000 $15,000 ;; Year 2: // investing
+```
 
 </MultipleChoice>
 
@@ -630,6 +682,15 @@ What amount should Grizzly report as net cash provided by operating activities f
 
 The dividends paid appear in the financing section, not here.
 
+```drawing
+id: FIG-FAR-01067
+# Assets and liabilities pull cash in opposite ways
+text: A table. An asset, Went up: Receivables: -$40,000; Went down: Inventory: +$30,000. A liability, Went up: Taxes payable: +$10,000; Went down: Accounts payable: -$15,000.
+table | Went up | Went down
+- An asset | Receivables: __-$40,000__ | Inventory: +$30,000
+- A liability | Taxes payable: +$10,000 | Accounts payable: __-$15,000__
+```
+
 </MultipleChoice>
 
 ### Other Operating Adjustments {/* #other-operating-adjustments */}
@@ -773,6 +834,24 @@ What amount should Panda report as cash paid to suppliers for Year 2 under the d
 
 Cash paid to suppliers = cost of goods sold + increase in inventory - increase in accounts payable = \$900,000 + \$40,000 - (-\$15,000) = \$955,000. Work it in two steps if that is easier: cost of goods sold adjusted for inventory gives purchases, and purchases adjusted for payables gives cash paid. The increase in accounts receivable belongs in cash received from customers, not here.
 
+```drawing
+id: FIG-FAR-01069
+# Two reasons to pay more than the goods sold cost
+text: A running total: Cost of goods sold, $900,000; more inventory, plus $40,000; payables paid down, plus $15,000; paid to suppliers, $955,000.
+bridge h=360 min=850000 $
+- (start) Cost of // goods sold | 900000
+- More // inventory | +40000
+- Payables // paid down | +15000
+- (total) Paid to // suppliers | 955000
+small The columns start at $850,000.
+[phone]
+table | Amount
+- Cost of goods sold | $900,000
+- More inventory | 40,000
+- Payables paid down | 15,000
+- (total) Paid to suppliers | $955,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00119">
@@ -798,6 +877,24 @@ What amount should Kodiak report as cash received from customers for Year 2 unde
   > This adds the \$30,000 increase in receivables: \$800,000 + \$30,000 - \$12,000. Sales that customers have not yet paid for brought in no cash, so the increase is subtracted.
 
 Cash received from customers = revenue - increase in accounts receivable + increase in unearned revenue. Unearned revenue decreased, so its change enters as a negative number: \$800,000 - \$30,000 + (-\$12,000) = \$758,000. The increase in inventory belongs in cash paid to suppliers, not here.
+
+```drawing
+id: FIG-FAR-01070
+# Some of the year's sales brought in no cash this year
+text: A running total: Sales, $800,000; not collected yet, minus $30,000; collected in an earlier year, minus $12,000; cash from customers, $758,000.
+bridge h=360 min=700000 $
+- (start) Sales | 800000
+- Not collected // yet | -30000
+- Collected in an // earlier year | -12000
+- (total) Cash from // customers | 758000
+small The columns start at $700,000.
+[phone]
+table | Amount
+- Sales | $800,000
+- Not collected yet | (30,000)
+- Collected in an earlier year | (12,000)
+- (total) Cash from customers | $758,000
+```
 
 </MultipleChoice>
 
@@ -883,6 +980,15 @@ During Year 2, Kodiak Corp. bought new delivery trucks for \$90,000 in cash. It 
   > This reports the trucks' carrying amount as the inflow. The investing inflow is the cash actually received for them.
 
 Under the indirect method, the \$6,000 loss is added back to net income because it reduced income without using cash, and the \$16,000 of proceeds is an investing inflow. Cash flows are reported gross, so Kodiak's investing section shows the \$90,000 purchase of trucks and the \$16,000 of proceeds on separate lines, not a net outflow of \$74,000.
+
+```drawing
+id: FIG-FAR-01071
+# The loss is the part of the trucks that brought in no cash
+text: A bar. Carrying amount of the old trucks: $22,000: $16,000 (cash received: an investing inflow) and $6,000 (loss: added back).
+stack max=22000 Carrying amount of the old trucks: $22,000
+- green 16000 $16,000 ;; Cash received: // an investing inflow
+- (hatch) 6000 $6,000 ;; Loss: // added back
+```
 
 </MultipleChoice>
 
@@ -1071,6 +1177,18 @@ During Year 2, Bear borrowed another \$120,000 in cash from the bank under the s
 
 Add the two portions together before looking for the payment, because moving debt from long-term to current is not a cash flow. The loan went from \$40,000 + \$210,000 = \$250,000 to \$55,000 + \$265,000 = \$320,000. Principal repaid = \$250,000 + \$120,000 - \$320,000 = \$50,000. Financing activities show the \$120,000 inflow and the \$50,000 outflow separately, and the interest paid is operating.
 
+```drawing
+id: FIG-FAR-01075
+# What is no longer owed must have been repaid
+text: Bars to compare. Owed on January 1, and borrowed since: $370,000: $250,000 (January 1, both portions) and $120,000 (borrowed). Where it went: $320,000 (still owed on December 31) and $50,000 (repaid).
+stack max=370000 Owed on January 1, and borrowed since: $370,000
+- gray 250000 $250,000 ;; January 1, both portions
+- dark 120000 $120,000 ;; Borrowed
+stack max=370000 Where it went
+- gray 320000 $320,000 ;; Still owed on December 31
+- green 50000 $50,000 ;; Repaid
+```
+
 </MultipleChoice>
 
 #### When Another Amount Is Missing {/* #when-another-amount-is-missing */}
@@ -1237,6 +1355,24 @@ Grizzly Inc. reported interest expense of \$50,000 for Year 2, including \$4,000
 
 Cash paid for interest, net of amounts capitalized, is \$50,000 - \$4,000 - (\$9,000 - \$6,000) = \$43,000. Under the indirect method, interest paid is buried in net income, so it is disclosed separately, along with income taxes paid. Start from interest expense, take out noncash amortization, and adjust for the change in interest payable.
 
+```drawing
+id: FIG-FAR-01078
+# Not all of the interest expense was paid in cash
+text: A running total: Interest expense, $50,000; discount amortized, minus $4,000; owed, not paid, minus $3,000; interest paid, $43,000.
+bridge h=340 min=40000 $
+- (start) Interest // expense | 50000
+- Discount // amortized | -4000
+- Owed, // not paid | -3000
+- (total) Interest // paid | 43000
+small The columns start at $40,000.
+[phone]
+table | Amount
+- Interest expense | $50,000
+- Discount amortized | (4,000)
+- Owed, not paid | (3,000)
+- (total) Interest paid | $43,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00123">
@@ -1313,6 +1449,24 @@ Polar Co. reported income tax expense of \$150,000 for Year 2, made up of curren
   > This adds the increase in the deferred tax liability instead of subtracting it: \$150,000 + \$12,000 + \$25,000. A growing deferred tax liability means expense exceeded the taxes currently due.
 
 Income taxes paid = \$150,000 - (-\$12,000) - \$25,000 = \$137,000. Put another way, Polar paid its \$125,000 of current tax expense for Year 2 and also reduced its income taxes payable by \$12,000. The \$60,000 of interest paid is a separate disclosure and does not enter the calculation.
+
+```drawing
+id: FIG-FAR-01080
+# Deferred tax is not paid yet, but old taxes owed were
+text: A running total: Income tax expense, $150,000; deferred to later, minus $25,000; taxes payable paid down, plus $12,000; income taxes paid, $137,000.
+bridge h=360 min=100000 $
+- (start) Income tax // expense | 150000
+- Deferred // to later | -25000
+- Taxes payable // paid down | +12000
+- (total) Income // taxes paid | 137000
+small The columns start at $100,000.
+[phone]
+table | Amount
+- Income tax expense | $150,000
+- Deferred to later | (25,000)
+- Taxes payable paid down | 12,000
+- (total) Income taxes paid | $137,000
+```
 
 </MultipleChoice>
 
@@ -1437,6 +1591,16 @@ During Year 2, Bear Co. moved \$200,000 from its operating checking account into
 
 The statement explains the change in cash, cash equivalents, and restricted cash together, so the \$200,000 transfer is not reported in any section. The \$150,000 paid to the contractor left that combined total and was spent to acquire a building, so it is an investing outflow. Because Bear shows restricted cash on its own line, it also reconciles its balance sheet lines to the statement's totals and discloses the nature of the restriction.
 
+```drawing
+id: FIG-FAR-01081
+# Moving cash between two accounts does not spend it
+text: A table. Checking account, The transfer: -$200,000. Restricted account, The transfer: +$200,000; The payment: -$150,000. Both together, The transfer: No change; The payment: -$150,000.
+table Change in | The transfer | The payment
+- Checking account | -$200,000 |
+- Restricted account | +$200,000 | -$150,000
+- (total) Both together | No change | __-$150,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00126">
@@ -1475,6 +1639,17 @@ What amount should Polar report as net cash provided by operating activities for
 | **Net cash provided by operating activities** | **\$822,000** |
 
 The \$32,000 of finance lease principal and the \$30,000 of dividends paid are financing outflows.
+
+```drawing
+id: FIG-FAR-01082
+# Of the finance lease payment, only the interest is operating
+text: Bars to compare. Operating lease payments: $60,000: $60,000 (all operating). Finance lease payments: $40,000: $8,000 (interest: operating) and $32,000 (principal: financing).
+stack max=60000 Operating lease payments: $60,000
+- green 60000 $60,000 ;; All operating
+stack max=60000 Finance lease payments: $40,000
+- green 8000 $8,000 ;; Interest: // operating
+- gray 32000 $32,000 ;; Principal: // financing
+```
 
 </MultipleChoice>
 

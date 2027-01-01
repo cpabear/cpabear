@@ -51,12 +51,12 @@ And it said, that's fine,
 and paid all $4,700.
 
 13
-00:00:41,359 --> 00:00:44,747
+00:00:41,359 --> 00:00:44,746
 In this video, we'll find
 out how a control can be on,
 
 14
-00:00:44,747 --> 00:00:48,719
+00:00:44,746 --> 00:00:48,719
 and do its job every single
 time, and stop almost nothing.
 
@@ -171,56 +171,56 @@ number, from 2 to 20.
 What happens to the same three bills?
 
 40
-00:01:57,255 --> 00:01:58,575
+00:01:57,257 --> 00:01:58,577
 The shelving still gets paid.
 
 41
-00:01:58,575 --> 00:01:59,995
+00:01:58,577 --> 00:01:59,997
 And now the chairs do, too.
 
 42
-00:01:59,995 --> 00:02:02,035
+00:01:59,997 --> 00:02:02,037
 That's our $4,700.
 
 43
-00:02:02,035 --> 00:02:03,875
+00:02:02,037 --> 00:02:03,877
 The laptops still get stopped.
 
 44
-00:02:03,875 --> 00:02:05,275
+00:02:03,877 --> 00:02:05,277
 And that's the nasty part.
 
 45
-00:02:05,395 --> 00:02:07,395
+00:02:05,397 --> 00:02:07,397
 The control still catches
 something now and then,
 
 46
-00:02:07,395 --> 00:02:09,155
+00:02:07,397 --> 00:02:09,157
 so everybody thinks that it works.
 
 47
-00:02:10,750 --> 00:02:13,750
+00:02:10,752 --> 00:02:13,752
 So you're the auditor, and
 it's the end of December.
 
 48
-00:02:13,750 --> 00:02:17,570
+00:02:13,752 --> 00:02:17,572
 Take the bills that Bear Co. paid this
 year, and put a dot for each one.
 
 49
-00:02:17,670 --> 00:02:20,370
+00:02:17,672 --> 00:02:20,372
 The higher the dot, the
 further off the price was.
 
 50
-00:02:20,370 --> 00:02:23,510
+00:02:20,372 --> 00:02:23,512
 Here's the line at 2%, where
 the limit's supposed to be.
 
 51
-00:02:23,670 --> 00:02:27,150
+00:02:23,672 --> 00:02:27,152
 In the first half of the year,
 everything that got paid is under it.
 
@@ -251,11 +251,11 @@ And here's the line that the
 system was really using, up at 20.
 
 58
-00:02:42,940 --> 00:02:44,952
+00:02:42,940 --> 00:02:44,953
 You haven't even opened the settings yet,
 
 59
-00:02:44,952 --> 00:02:48,300
+00:02:44,953 --> 00:02:48,300
 and you already know that something
 changed around the end of June.
 
@@ -316,12 +316,12 @@ the one that Bear Co. thinks it has.
 So putting it back to 2% isn't enough.
 
 73
-00:03:20,041 --> 00:03:23,087
+00:03:20,041 --> 00:03:23,088
 Somebody has to go back
 through every bill since
 
 74
-00:03:23,087 --> 00:03:25,601
+00:03:23,088 --> 00:03:25,601
 June 28 that was more than 2% off.
 
 75
@@ -515,108 +515,34 @@ It needs a ticket, even
 when it's only one number.
 
 118
-00:05:09,153 --> 00:05:10,405
-Here's one from the chapter.
-
-119
-00:05:10,405 --> 00:05:12,510
-Grizzly's buying a new payables system,
-
-120
-00:05:12,510 --> 00:05:14,885
-and the consultant has a suggestion.
-
-121
-00:05:14,885 --> 00:05:16,945
-Ask yourself who should be choosing.
-
-122
-00:05:17,065 --> 00:05:19,105
-Stop the video here, and work it out.
-
-123
-00:05:27,930 --> 00:05:30,693
-The vendor and the consultant
-both know the software.
-
-124
-00:05:30,693 --> 00:05:32,692
-But they don't know how much risk Grizzly
-
-125
-00:05:32,692 --> 00:05:34,853
-wants to take when it pays its bills.
-
-126
-00:05:34,953 --> 00:05:36,833
-The people who run payables do.
-
-127
-00:05:36,933 --> 00:05:40,713
-So they decide, somebody approves
-it, and it goes on the baseline.
-
-128
-00:05:40,893 --> 00:05:43,953
-The vendor's settings did
-work for a lot of customers.
-
-129
-00:05:43,953 --> 00:05:45,853
-That doesn't make them right for this one.
-
-130
-00:05:46,013 --> 00:05:48,678
-The consultant can explain
-what each setting does,
-
-131
-00:05:48,678 --> 00:05:50,333
-but it isn't their call.
-
-132
-00:05:50,533 --> 00:05:54,313
-And the last one's a trap, because
-checking every week sounds great.
-
-133
-00:05:54,313 --> 00:05:56,295
-But if nobody ever approved the list,
-
-134
-00:05:56,295 --> 00:05:59,773
-you're only making sure that
-the wrong settings stay wrong.
-
-135
-00:06:01,375 --> 00:06:04,051
+00:05:09,207 --> 00:05:11,883
 So when somebody tells you
 that a control is automatic,
 
-136
-00:06:04,051 --> 00:06:05,540
+119
+00:05:11,883 --> 00:05:13,372
 ask what it's set to.
 
-137
-00:06:05,540 --> 00:06:09,361
+120
+00:05:13,372 --> 00:05:17,193
 In the next video, somebody at the
 head office asks one big question,
 
-138
-00:06:09,361 --> 00:06:12,600
+121
+00:05:17,193 --> 00:05:20,432
 and the cash registers in
 40 stores slow to a crawl.
 
-139
-00:06:12,600 --> 00:06:14,539
+122
+00:05:20,432 --> 00:05:22,371
 We'll see where a question
 like that belongs,
 
-140
-00:06:14,539 --> 00:06:16,920
+123
+00:05:22,371 --> 00:05:24,752
 and why the data there
 is laid out like a star.
 
-141
-00:06:17,120 --> 00:06:17,980
+124
+00:05:24,952 --> 00:05:25,812
 See you there.

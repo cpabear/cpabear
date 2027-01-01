@@ -3,7 +3,6 @@ number: 9.8
 title: Your phone, our data: // the acceptable use policy
 subtitle: One phone in a taxi, and a page that didn't mention it
 bear: tcp
-question: MCQ-ISC-00501
 links: Security Mitigation: the chapter, its practice questions, and simulations
 ---
 
@@ -152,28 +151,6 @@ image staff-class 1:1 w=360
 ```
 
 On the exam, you'll get a worry, and you'll pick the line that answers it. [r1] If the phone's lost, it's the passcode, encryption, and a remote wipe. [r2] If work's mixed in with personal things, it's a container. [r3] If the phone's old, set a minimum version. [r4] If somebody uses an app that nobody checked, allow only the approved ones. [r5] And if people are worried about their privacy, write down what you can see, and what you can't.
-
-## One from the book (question)
-
-Here's one from the chapter. Polar has a problem with phones, too. All four choices belong in a good policy, so find the worry first, and then the line that answers that one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Where did the documents go?
-[left 32]
-note @a1 The worry ;; Work files, on an app maker's servers
-note @a2 The phone itself ;; Not lost, and not old
-image tracker 1:1 w=260
-[right]
-answers
-- @ok Allowing access to work data only through approved apps
-- @x1 Requiring encryption and a passcode on every enrolled phone ;; That helps when a phone is lost
-- @x2 Requiring a minimum operating system version for access ;; That is for old phones
-- @x3 Stating what Polar can and cannot see on personal phones ;; That is about privacy
-```
-
-[a1] The documents went into an app, and onto somebody else's servers. [a2] Nobody lost a phone, and nobody's phone was old. [ok] So you want work data to open only in the apps that Polar has approved. [x1] Encryption and a passcode are good to have, but these people unlocked their own phones, and copied the files themselves. [x2] A minimum version fixes old software. [x3] And telling people what you can see is about their privacy, and not about where the files go.
 
 ## Where to go next (outro)
 

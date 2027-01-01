@@ -183,11 +183,11 @@ Notice that this line only
 ever looks at one row.
 
 43
-00:01:58,316 --> 00:02:00,156
+00:01:58,316 --> 00:02:00,155
 It can't know what a customer owes in all,
 
 44
-00:02:00,156 --> 00:02:02,036
+00:02:00,155 --> 00:02:02,036
 because nothing's been added up yet.
 
 45
@@ -196,66 +196,66 @@ And did you see whose
 invoice was the first to go?
 
 46
-00:02:06,895 --> 00:02:10,775
+00:02:06,894 --> 00:02:10,774
 Step three gathers those six rows
 into groups, one for each customer.
 
 47
-00:02:10,775 --> 00:02:12,495
+00:02:10,774 --> 00:02:12,494
 Polar has one row left.
 
 48
-00:02:12,495 --> 00:02:14,675
+00:02:12,494 --> 00:02:14,674
 Grizzly has two, so they stack up.
 
 49
-00:02:14,675 --> 00:02:18,475
+00:02:14,674 --> 00:02:18,474
 Panda, Kodiak, and customer
 199 have one each.
 
 50
-00:02:18,675 --> 00:02:22,635
+00:02:18,674 --> 00:02:22,634
 Six rows became five groups,
 and now each group has a total.
 
 51
-00:02:22,635 --> 00:02:24,155
+00:02:22,634 --> 00:02:24,154
 So step four can use it.
 
 52
-00:02:24,155 --> 00:02:28,135
+00:02:24,154 --> 00:02:28,134
 HAVING keeps a group only when
 its total is more than $20,000.
 
 53
-00:02:28,135 --> 00:02:29,955
+00:02:28,134 --> 00:02:29,954
 And that's one group: Grizzly.
 
 54
-00:02:29,955 --> 00:02:33,075
+00:02:29,954 --> 00:02:33,074
 Polar has $18,000, so it just misses.
 
 55
-00:02:33,075 --> 00:02:36,255
+00:02:33,074 --> 00:02:36,254
 But remember that first invoice,
 the one that was already paid?
 
 56
-00:02:36,255 --> 00:02:38,875
+00:02:36,254 --> 00:02:38,874
 It was Polar's, for $12,000.
 
 57
-00:02:38,875 --> 00:02:41,195
+00:02:38,874 --> 00:02:41,194
 With that one, Polar would
 have been over the line.
 
 58
-00:02:41,195 --> 00:02:44,035
+00:02:41,194 --> 00:02:44,034
 But it was gone before
 anybody added anything up.
 
 59
-00:02:44,035 --> 00:02:47,955
+00:02:44,034 --> 00:02:47,954
 So Polar fails at step four, because
 of what happened at step two.
 
@@ -568,84 +568,16 @@ WHERE filters rows, and
 HAVING filters totals.
 
 130
-00:06:04,270 --> 00:06:06,230
-This one is about a single WHERE line.
-
-131
-00:06:06,230 --> 00:06:09,733
-An auditor wants the journal entries
-that came from neither of two
-
-132
-00:06:09,733 --> 00:06:12,650
-systems, and all four
-choices look a lot alike.
-
-133
-00:06:12,650 --> 00:06:15,930
-Test each one the way we just
-did, with one entry of each kind.
-
-134
-00:06:16,050 --> 00:06:18,070
-Stop the video here, and work it out.
-
-135
-00:06:26,963 --> 00:06:30,183
-An AP entry should go, and
-so should an AR entry.
-
-136
-00:06:30,343 --> 00:06:32,223
-Payroll and manual should stay.
-
-137
-00:06:32,343 --> 00:06:36,983
-NOT, with parentheses around
-AP or AR, does exactly that.
-
-138
-00:06:37,123 --> 00:06:39,423
-An entry stays only if it's neither one.
-
-139
-00:06:39,643 --> 00:06:43,083
-The two not-equals joined by
-OR let everything through.
-
-140
-00:06:43,363 --> 00:06:46,343
-An AP entry isn't AR, so it passes.
-
-141
-00:06:46,583 --> 00:06:50,043
-NOT, around AP and AR, sounds strict.
-
-142
-00:06:50,043 --> 00:06:53,883
-But no entry ever comes from both, so
-there's nothing for it to leave out.
-
-143
-00:06:54,063 --> 00:06:57,082
-And without the parentheses,
-NOT covers only AP,
-
-144
-00:06:57,082 --> 00:06:59,823
-and the AR entries come right back in.
-
-145
-00:07:01,424 --> 00:07:05,144
+00:06:04,249 --> 00:06:07,969
 So start at FROM, and follow the rows
 until you see where they drop out.
 
-146
-00:07:05,279 --> 00:07:07,883
+131
+00:06:08,104 --> 00:06:10,708
 In the next video, we'll
 put two tables together,
 
-147
-00:07:07,883 --> 00:07:11,199
+132
+00:06:10,708 --> 00:06:14,024
 and a list that looks perfect
 will come up $4,000 short.

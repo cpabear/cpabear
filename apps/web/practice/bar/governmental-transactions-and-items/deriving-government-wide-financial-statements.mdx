@@ -48,6 +48,23 @@ At June 30, Year 1, Kodiak County's governmental activities had bonds payable of
 
 The long-term debt adjustments replace the funds' flows with changes in the liability. Bond proceeds, an other financing source in the funds, become an increase in bonds payable, and principal repayments, an expenditure in the funds, become a decrease: \$12,000,000 + \$3,000,000 - \$1,000,000 = \$14,000,000. Interest that is owed but not yet due is accrued, because the funds recognize interest only when it is due. The liability rises from \$200,000 to the \$260,000 owed at June 30, Year 2, and the \$60,000 increase is added to interest expense.
 
+```drawing
+id: FIG-BAR-01118
+# Flows in the funds are changes in a liability here
+text: A T account of Bonds payable: credit side, Start, $12,000,000; credit side, Issued, $3,000,000; debit side, Repaid, $1,000,000; credit side, End, $14,000,000. A T account of Accrued interest payable: credit side, Start, $200,000; credit side, Added to expense, $60,000; credit side, End, $260,000.
+[left 48]
+tacct Bonds payable
+- right Start | 12,000,000
+- right Issued | 3,000,000
+- left Repaid | 1,000,000
+- right (total) End | 14,000,000
+[right]
+tacct Accrued interest payable
+- right Start | 200,000
+- right Added to expense | 60,000
+- right (total) End | 260,000
+```
+
 </MultipleChoice>
 
 ## Donated Capital Assets {/* #donated-capital-assets */}
@@ -89,6 +106,23 @@ On January 1, Year 2, Polar County issued \$3,000,000 of 10-year bonds at 98 and
   > This also adds back the \$45,000 of fees, as if they were deferred and amortized. GASB 65 requires issuance costs other than prepaid insurance to be expensed when incurred, as the fund does.
 
 The fund reported the \$3,000,000 face amount as an other financing source and the \$60,000 discount (\$3,000,000 × 2%) as an other financing use, so the bonds added a net \$2,940,000 to fund balance. Government-wide, the bonds are a liability carried at \$2,940,000, so the face amount is subtracted and the discount added back. The discount is then amortized at \$60,000 ÷ 10 = \$6,000 a year, which makes interest expense \$6,000 more than the interest expenditures, so \$6,000 is subtracted. The \$45,000 of fees is a debt service expenditure in the fund and an expense government-wide, so it is not a reconciling item. \$4,000,000 - \$3,000,000 + \$60,000 - \$6,000 = \$1,054,000.
+
+```drawing
+id: FIG-BAR-01119
+# What the fund recorded, and what it should have been
+text: A table. Face amount, In the fund: Source, $3,000,000; Government-wide: Liability; Adjustment: -$3,000,000. Discount, In the fund: Use, $60,000; Government-wide: Lowers the liability; Adjustment: +60,000. Fees, In the fund: Spent, $45,000; Government-wide: Expense, $45,000; Adjustment: None. Discount amortized, In the fund: Nothing; Government-wide: Expense, $6,000; Adjustment: -6,000.
+table | In the fund | Government-wide | Adjustment
+- Face amount | Source, $3,000,000 | Liability | -$3,000,000
+- Discount | Use, $60,000 | Lowers the liability | +60,000
+- Fees | Spent, $45,000 | Expense, $45,000 | None
+- Discount amortized | Nothing | Expense, $6,000 | -6,000
+[phone]
+table Bonds | Government-wide | Adjust
+- Face | A liability | -$3,000,000
+- Discount | Lowers it | +60,000
+- Fees | No change | None
+- Amortized | Expense | -6,000
+```
 
 </MultipleChoice>
 
@@ -196,6 +230,18 @@ Polar County's governmental funds report a net change in fund balances of \$3,00
   > This adds the \$350,000 difference. Pension expense exceeds the contributions, so the statement of activities charges more for pensions than the funds did, and the difference is subtracted.
 
 The reconciling item is the contributions reported as expenditures less pension expense: \$1,100,000 - \$1,450,000 = -\$350,000. All \$1,100,000 counts. The \$300,000 paid after the measurement date is reported government-wide as a deferred outflow of resources rather than a reduction of the net pension liability, but it is still not pension expense, so its expenditure is added back with the rest. \$3,000,000 + \$1,100,000 - \$1,450,000 = \$2,650,000. The size of the net pension liability does not enter the calculation.
+
+```drawing
+id: FIG-BAR-01120
+# Pension expense is more than the county paid in
+text: Bars to compare. In the funds: contributions of $1,100,000: $800,000 (before the measurement date) and $300,000 (after it). Government-wide: pension expense of $1,450,000: $1,100,000 and $350,000 (subtract the rest).
+stack max=1450000 In the funds: contributions of $1,100,000
+- gray 800000 $800,000 ;; Before the measurement date
+- dark 300000 $300,000 ;; After it
+stack max=1450000 Government-wide: pension expense of $1,450,000
+- gray 1100000 $1,100,000
+- green 350000 $350,000 ;; Subtract the rest
+```
 
 </MultipleChoice>
 

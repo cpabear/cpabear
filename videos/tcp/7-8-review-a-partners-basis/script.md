@@ -209,29 +209,6 @@ image desk 1:1 w=360
 
 So that's the review. [r1] Test it. [r1b] Item L plus item K1. [r2] Then match every line, [r2b] and go from the K-1 to the draft. [r3] Question the ones that agree, [r3b] because her pay isn't basis. [r4] Add up your fixes, [r4b] until they explain the whole difference. [r5] And know when it can fail, [r5b] for somebody who bought in, had a big loss, or took out a lot.
 
-## One from the book (question)
-
-Now one from the book, and it covers this whole unit. There are four pieces of land. Two of them go in, and two of them come out. Some belong to an S corporation, and some to a partnership. Only one of these entries is right. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which number goes with the land?
-[left 47]
-table Land | In | Out
-- @a1 Partnership | Basis | @a2! Basis
-- S corporation | Basis | @a2b! ==@ok Value==
-text @a3 Only the S corporation has a gain
-[right]
-answers
-- @ok Stock basis reduced by the FMV of ...
-- @x1 Outside basis reduced by the FMV of ...
-- @x2 Stock basis increased by the FMV of ...
-- @x3 Outside basis increased by the FMV of ...
-```
-
-Start with the land that goes in. [a1] For both kinds of company, it goes in at the owner's basis, not the value. [x2] [x3] So the last two are out. Now the land that comes out. [a2] A partnership uses its own basis, like Birch did with Faye's lot, and it can't be more than the partner's basis. [x1] So the second one's wrong, too. [a2b] That leaves the S corporation. [a3] It has to report the gain when the land leaves, and that gain goes up into the owner's stock basis first. [ok] So the whole value comes back off.
-
 ## Where to go next (outro)
 
 [links] That's the end of unit 7. [next] In the next video, we'll start on trusts. We'll meet everybody who's in one, and find out which of them gets the tax bill. [date] See if you can guess the answer first.

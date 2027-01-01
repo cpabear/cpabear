@@ -48,6 +48,17 @@ Customers of Polar Inc., an issuer, do not answer confirmation requests or allow
 
 AS 2310 requires the auditor of an issuer to confirm accounts receivable or to obtain the evidence by directly accessing information held by a knowledgeable external source. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as comparing cash received after year-end with remittance advices and shipping documents. Because the auditor responded to a significant risk involving receivables without confirmation or direct access, AS 2310 also requires the auditor to communicate that response to the audit committee.
 
+```drawing
+id: FIG-AUD-01014
+# A significant risk adds one more step
+text: Questions in order. Do the customers answer requests? If yes: Confirm. Do they allow direct access? If yes: Use direct access. Is the risk a significant one? If no: Other procedures are enough. At the end: Also tell the audit committee.
+fork
+- Do the customers answer requests? | Yes > Confirm
+- Do they allow direct access? | Yes > Use direct access
+- Is the risk a significant one? | No > Other procedures are enough
+- (end) Also tell the audit committee
+```
+
 </MultipleChoice>
 
 ## Positive Confirmations {/* #positive-confirmations */}
@@ -89,6 +100,18 @@ Kodiak Corp., a nonissuer, has 2,500 small, similar retail accounts with a low a
   > Positive requests for large balances and negative requests for many small ones are a common combination. The positive requests do not affect whether the negative ones may stand alone.
 
 Under AICPA standards, negative confirmations may be the only substantive procedure for an assertion only when all four conditions are met: a low assessed risk of material misstatement with evidence that the relevant controls operate effectively, a large number of small, homogeneous balances, a very low expected exception rate, and no known circumstances that would cause recipients to disregard the requests. Kodiak's facts meet the first two, and an expected low exception rate meets the third. Customers known to discard Kodiak's mail fail the fourth, because their silence would be treated as agreement although no one read the request. Under PCAOB standards, negative confirmations could never stand alone.
+
+```drawing
+id: FIG-AUD-01016
+# Silence means nothing when no one opens the mail
+text: Questions in order. Is the risk low, and do controls work? If no: Not alone. Are there many small, similar balances? If no: Not alone. Are very few exceptions expected? If no: Not alone. Will customers read the requests? (Most throw them away). If no: Not alone. At the end: Negative requests may stand alone.
+fork
+- Is the risk low, and do controls work? | No > Not alone
+- Are there many small, similar balances? | No > Not alone
+- Are very few exceptions expected? | No > Not alone
+- Will customers read the requests? ;; Most throw them away | No > __Not alone__
+- (end) Negative requests may stand alone
+```
 
 </MultipleChoice>
 
@@ -132,6 +155,18 @@ Bear Co.'s bank answers confirmation requests only if an authorized Bear officer
 
 The value of a confirmation depends on management having no chance to intercept, alter, or fabricate it, so the auditor controls the process from start to finish: it selects the items, prepares the requests, verifies contact details independently, sends the requests directly, and receives the responses directly. The client may authorize a request, and banks often require its consent, but the client does not send it. Here Bear's treasurer signs, the auditor mails the request to an address it has verified, and the bank replies to the auditor.
 
+```drawing
+id: FIG-AUD-01018
+# Once signed, the request stays out of Bear's hands
+text: A timeline. Bear: Signs the request. Auditor: Sends it. Bank: Answers it. Auditor: Receives the reply. A period: The auditor's control.
+timeline 0..3 pad=60
+- 0 w=300 Bear ;; Signs the request
+- 1 w=300 Auditor ;; Sends it
+- 2 w=300 Bank ;; Answers it
+- 3 w=300 Auditor ;; Receives the reply
+- span green 0.5..3 The auditor's control
+```
+
 </MultipleChoice>
 
 ## When Management Refuses to Allow a Confirmation {/* #when-management-refuses-to-allow-a-confirmation */}
@@ -152,6 +187,17 @@ Management of Grizzly Inc., a nonissuer, unreasonably refuses to let the auditor
   > A disclaimer is for a scope limitation whose possible effects are both material and pervasive. The auditor judged these effects not pervasive.
 
 When management refuses to allow a confirmation, the auditor asks why, evaluates the implications for the assessed risks, including fraud risk, and performs alternative procedures. If the refusal is unreasonable, or alternative procedures cannot provide sufficient evidence, the auditor communicates with those charged with governance and considers the effect on the audit and the opinion. Here both happened. The audit committee was told, but the auditor still lacks sufficient appropriate evidence about material balances, which is a scope limitation. Because the possible effects are material but not pervasive, the auditor expresses a qualified opinion. If they were also pervasive, a disclaimer would follow.
+
+```drawing
+id: FIG-AUD-01019
+# What the missing evidence does to the opinion
+text: Questions in order. Is there enough evidence from elsewhere? If yes: No scope limitation. Could the effects be material? If no: Unmodified opinion. Could they be pervasive? If yes: Disclaimer. At the end: Qualified opinion.
+fork
+- Is there enough evidence from elsewhere? | Yes > No scope limitation
+- Could the effects be material? | No > Unmodified opinion
+- Could they be pervasive? | Yes > Disclaimer
+- (end) Qualified opinion
+```
 
 </MultipleChoice>
 
@@ -205,6 +251,27 @@ By what amount do these responses show that Bear's receivables are overstated?
 
 Not every exception is a misstatement. The check mailed December 31 is a timing difference: Bear correctly carried the receivable until the cash arrived. The goods shipped FOB shipping point are a timing difference on the customer's side, since Bear's sale was complete at shipment. The disputed invoice is resolved in Bear's favor by the customer's own signed delivery receipt. The rebate Bear agreed to but never recorded and the shipment billed twice are misstatements: \$9,000 + \$6,000 = \$15,000. The auditor proposes the adjustment and considers why Bear's controls missed both errors.
 
+```drawing
+id: FIG-AUD-01021
+# In each difference, whose records are right?
+text: A table. Check in the mail, Bear's records: Right; Overstated by: $0. Signed for, but disputed, Bear's records: Right; Overstated by: 0. Goods on the way, Bear's records: Right; Overstated by: 0. Rebate not recorded, Bear's records: Wrong; Overstated by: 9,000. Shipment billed twice, Bear's records: Wrong; Overstated by: 6,000. Misstatement, Overstated by: $15,000.
+table Difference | Bear's records | Overstated by
+- Check in the mail | Right | $0
+- Signed for, but disputed | Right | 0
+- Goods on the way | Right | 0
+- Rebate not recorded | Wrong | 9,000
+- Shipment billed twice | Wrong | 6,000
+- (total) Misstatement | | $15,000
+[phone]
+table Difference | Bear is | Misstated
+- Check in the mail | Right | $0
+- Disputed | Right | 0
+- On the way | Right | 0
+- Rebate | Wrong | 9,000
+- Billed twice | Wrong | 6,000
+- (total) Total | | $15,000
+```
+
 </MultipleChoice>
 
 ## Nonresponses {/* #nonresponses */}
@@ -246,5 +313,20 @@ Polar Inc., an issuer, and Bear Co., a nonissuer, each hold material cash balanc
   > Under both standards, a response that differs from the records is investigated, because not every exception is a misstatement.
 
 The two sets of standards agree on most of the confirmation process: the auditor controls the requests and responses, evaluates any refusal by management, and investigates exceptions. They differ on what must be confirmed. AS 2310 requires the auditor of an issuer to confirm cash and cash equivalents held by third parties or to obtain the evidence by directly accessing the information an external source holds. Current AICPA standards create a presumption only for accounts receivable, and bank confirmations, though standard practice in a nonissuer audit, are not required. SAS 150 adds a requirement to confirm cash held by third parties, but only once it takes effect. The electronic platform does not change either requirement.
+
+```drawing
+id: FIG-AUD-01023
+# The difference lies in the cash, not the receivables
+text: A table. Receivables, Polar: Yes, or read directly; Bear: Presumed. Cash at banks, Polar: Yes, or read directly; Bear: No. Polar is an issuer, and Bear is not.
+table Must be confirmed? | Polar | Bear
+- Receivables | Yes, or read directly | Presumed
+- Cash at banks | __Yes, or read directly__ | No
+small Polar is an issuer, and Bear is not.
+[phone]
+table Confirm? | Polar | Bear
+- Receivables | Required | Presumed
+- Cash at banks | __Required__ | No
+small Polar is an issuer, and its auditor may read the information directly instead. Bear is not an issuer.
+```
 
 </MultipleChoice>

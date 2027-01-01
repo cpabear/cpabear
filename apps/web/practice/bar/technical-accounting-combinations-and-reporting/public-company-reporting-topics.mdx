@@ -48,6 +48,18 @@ Polar Inc., an accelerated filer whose fiscal year ends June 30, files its Form 
 
 Under Article 10 of Regulation S-X, a Form 10-Q presents income statements (and statements of comprehensive income) for the most recent fiscal quarter and for the year to date, each with the same period of the preceding year. Polar's fiscal year began on July 1, Year 2, so its year to date at March 31, Year 3, is nine months. The 10-Q therefore presents income statements for the three and nine months ended March 31, Year 3 and Year 2. Its balance sheets are at March 31, Year 3, and June 30, Year 2, and its statements of cash flows cover the nine months ended March 31, Year 3 and Year 2.
 
+```drawing
+id: FIG-BAR-01471
+# By March, Polar is nine months into its year
+text: A timeline. A period: First six months. A period: The quarter. July 1, Year 2. March 31, Year 3: Show the three months and the nine. June 30.
+timeline 0..12
+- span gray 0..6 First six months
+- span green 6..9 The quarter
+- 0 w=300 July 1, Year 2
+- 9 w=520 March 31, Year 3 ;; Show the three months __and__ the nine
+- 12 June 30
+```
+
 </MultipleChoice>
 
 ## Regulation S-K: Everything Around the Financial Statements {/* #regulation-s-k-everything-around-the-financial-statements */}
@@ -132,6 +144,16 @@ Polar Inc.'s statement of changes in stockholders' equity for Year 2 shows that 
 
 Each XBRL fact carries an element, a context that identifies the entity, the period, and any dimension members, and, if it is a number, a unit. The element's period type follows what the amount measures: instant for an amount at a point in time, duration for an amount that builds up over a span of time. Shares issued during Year 2 build up over the year, so the fact is a duration, with a start date of January 1 and an end date of December 31, Year 2, and its unit is shares. The 5,000,000 shares outstanding at December 31, Year 2, would be an instant, also in shares, and the \$3,000,000 of proceeds a duration in U.S. dollars.
 
+```drawing
+id: FIG-BAR-01472
+# Issued over the year, outstanding on one day
+text: A table. 200,000 shares issued, Period: Duration; Unit: Shares. $3,000,000 received for them, Period: Duration; Unit: U.S. dollars. 5,000,000 shares outstanding, Period: Instant; Unit: Shares.
+table Fact | Period | Unit
+- 200,000 shares issued | __Duration__ | __Shares__
+- $3,000,000 received for them | Duration | U.S. dollars
+- 5,000,000 shares outstanding | Instant | Shares
+```
+
 </MultipleChoice>
 
 ## The Management Approach {/* #the-management-approach */}
@@ -206,6 +228,28 @@ The combined revenue of the six segments was \$48,000,000. How many of the segme
 
 The profit or loss test compares the absolute amount of each segment's profit or loss with 10% of the greater, in absolute amount, of the combined profit of the segments that reported a profit or the combined loss of the segments that reported a loss. Combined profits are \$300,000 + \$100,000 + \$60,000 + \$40,000 = \$500,000, and combined losses are \$700,000 + \$200,000 = \$900,000. The greater is \$900,000, so the threshold is \$90,000. Boats (a \$700,000 loss), Engines (\$300,000), Trailers (a \$200,000 loss), and Parts (\$100,000) meet it. Apparel and Rentals do not, though either could still be reportable under the revenue or assets test.
 
+```drawing
+id: FIG-BAR-01473
+# A large loss counts as much as a large profit
+text: Columns. Boats, loss: $700,000. Engines: $300,000. Trailers, loss: $200,000. Parts: $100,000. Apparel: $60,000. Rentals: $40,000. The first four reach $90,000, the line for the 10% test.
+columns h=380 $
+- green Boats, // loss | 700000
+- green Engines | 300000
+- green Trailers, // loss | 200000
+- green Parts | 100000
+- gray Apparel | 60000
+- gray Rentals | 40000
+small The green ones reach $90,000.
+[phone]
+table Segment | Size | At least $90,000
+- Boats, loss | $700,000 | __Yes__
+- Engines | 300,000 | __Yes__
+- Trailers, loss | 200,000 | __Yes__
+- Parts | 100,000 | __Yes__
+- Apparel | 60,000 | No
+- Rentals | 40,000 | No
+```
+
 </MultipleChoice>
 
 ## Example: Bear Co.'s Five Segments {/* #example-bear-cos-five-segments */}
@@ -258,6 +302,17 @@ Bear Co., a public entity, has two operating segments, Coolers and Planters, tha
 
 Operating segments that meet none of the 10% tests may be combined into a reportable segment only if they have similar economic characteristics and share a majority of the five aggregation criteria: products and services, production processes, type or class of customer, distribution methods, and regulatory environment. Coolers and Planters have similar margins but share only production processes and regulation, two of the five, so they cannot be combined. Management may also report a small segment separately if it believes the information would be useful, but Bear's management does not, and the 75% test is already met. So both go into all other, whose sources of revenue Bear describes and which it shows apart from the other reconciling items.
 
+```drawing
+id: FIG-BAR-01474
+# Nothing keeps Coolers and Planters out of all other
+text: Questions in order. Do they share most of the five criteria? If yes: Combine them. Would separate information be useful? If yes: Report it alone. Is the 75% test still not met? If yes: Add a segment. At the end: All other.
+fork
+- Do they share most of the five criteria? | Yes > Combine them
+- Would separate information be useful? | Yes > Report it alone
+- Is the 75% test still not met? | Yes > Add a segment
+- (end) All other
+```
+
 </MultipleChoice>
 
 ## Changes in Reportable Segments {/* #changes-in-reportable-segments */}
@@ -278,6 +333,15 @@ At the start of Year 3, Panda Industries, a public entity, reorganizes, and its 
   > Segments follow the way the chief operating decision maker now manages the business, so Year 3 is reported on the new basis. The old basis appears beside it, not in place of it.
 
 When a change in internal structure changes the composition of the reportable segments, the company recasts the segment information for earlier periods, including interim periods, unless that is impracticable, and discloses whether it has done so. Information is impracticable to present when it is not available and the cost to develop it would be excessive, as with Panda's product data for Years 1 and 2. A company that does not recast discloses, in the year of the change, the current period's segment information under both the old basis and the new basis, unless that too is impracticable. Panda has Year 3 data on both bases, so it presents Year 3 under the new product segments and under the old regional segments.
+
+```drawing
+id: FIG-BAR-01475
+# When the past cannot be redone, Year 3 is shown twice
+text: A table. Old regions, Years 1 and 2: Shown; Year 3: Shown. New products, Years 1 and 2: Too costly; Year 3: Shown.
+table | Years 1 and 2 | Year 3
+- Old regions | Shown | __Shown__
+- New products | Too costly | __Shown__
+```
 
 </MultipleChoice>
 
@@ -353,5 +417,20 @@ What amount should Kodiak report as Marine's segment profit in its segment note?
   > Revenue of \$6,000,000 less FIFO cost of sales of \$3,500,000, other operating expenses of \$1,200,000, and the \$150,000 information technology allocation that the CODM's measure includes.
 
 Each amount reported for a segment is the measure reported to the CODM, even when it differs from the way GAAP is applied in the consolidated statements, and allocations of corporate expenses are included in segment profit only if the CODM's measure includes them. Marine's segment profit is \$6,000,000 - \$3,500,000 - \$1,200,000 - \$150,000 = \$1,150,000. The \$120,000 difference between LIFO and FIFO cost of sales, the headquarters overhead, and the interest expense show up instead as reconciling items between total segment profit and consolidated income before income taxes.
+
+```drawing
+id: FIG-BAR-01476
+# Marine's profit holds what the CODM's measure holds
+text: Taken off Marine's profit: $3,500,000 cost at FIFO; $1,200,000 other operating; $150,000 technology. Left for the reconciliation: $120,000 LIFO difference; $250,000 headquarters; $100,000 interest.
+buckets
+- Taken off Marine's profit
+  - $3,500,000 cost at FIFO
+  - $1,200,000 other operating
+  - $150,000 technology
+- Left for the reconciliation
+  - $120,000 LIFO difference
+  - $250,000 headquarters
+  - $100,000 interest
+```
 
 </MultipleChoice>

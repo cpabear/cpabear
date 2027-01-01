@@ -3,7 +3,6 @@ number: 10.1
 title: The company you control // without owning it
 subtitle: Look past the votes, to the power and the losses
 bear: questions
-question: MCQ-BAR-00636
 links: Consolidated Financial Statements: the chapter, practice questions, and a simulation
 ---
 
@@ -166,29 +165,6 @@ recap
 ```
 
 So when you see very thin equity, and somebody else who runs the company or guarantees its debt, don't reach for the percentages. [r1] Ask who wins or loses with it. [r2] Ask if something's missing in the ownership. [r3] Then find the one who has both the power and the losses or gains. [r4] That company brings in all of it, even if it owns 10%.
-
-## What else makes a VIE? (question)
-
-Here's one from the book. This time, the company has enough equity at risk, so the 10% test won't help you. You're looking for one fact that would make it a VIE all by itself. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Look for owners who are missing something
-[left 40]
-table Do Kodiak's owners | 
-- @a Have enough at risk? | Yes
-- @b (hl@ok) Direct it? | @b2 No
-- @c Win and lose with it? | Yes
-[right]
-answers
-- @ok Its equity holders as a group cannot direct its main activities
-- @x1 One investor owns 70% of its voting shares and directs it ;; Control through votes
-- @x2 Its largest equity holder has also made it a subordinated loan ;; A variable interest, not a VIE
-- @x3 Its equity holders absorb its losses in proportion to their shares ;; What owners normally do
-```
-
-[a] The equity is enough, so cross off the first problem. What's left is power, losses and gains, and votes. [b] One choice says that the owners, as a group, can't direct the company's main activities. [b2] Then somebody else does, [ok] and that makes it a VIE, however much equity it has. [x1] One investor with 70% who directs it is just ordinary control. The votes work fine there. [x2] The loan from an owner is a variable interest, but having one doesn't make the company a VIE. That's the first question, not the second. [c] [x3] And owners who take the losses in proportion to their shares are doing what owners do.
 
 ## Where to go next (outro)
 

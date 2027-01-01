@@ -40,6 +40,23 @@ For 2026, the standard deduction is \$16,100 for a single filer and \$24,150 for
 
 The general filing threshold is gross income equal to the standard deduction for the taxpayer's filing status. Avi (\$14,000), Bea (\$22,000 against \$24,150), and Dee (\$12,000, because the gift is excluded) are all below it. Cal's gross income is only \$900, but a separate rule requires a return from anyone with net earnings from self-employment of \$400 or more, because self-employment tax is owed: \$900 × 92.35% = \$831.
 
+```drawing
+id: FIG-REG-01256
+# Cal answers to a much lower limit
+text: A table. Avi, Has: $14,000 of wages; Must file from: $16,100. Bea, Has: $22,000 of wages; Must file from: $24,150. Dee, Has: $12,000 of interest; Must file from: $16,100. Cal, Has: $831 of net earnings; Must file from: $400.
+table Who | Has | Must file from
+- Avi | $14,000 of wages | $16,100
+- Bea | $22,000 of wages | $24,150
+- Dee | $12,000 of interest | $16,100
+- Cal | $831 of net earnings | __$400__
+[phone]
+table Who | Has | Limit
+- Avi, wages | $14,000 | $16,100
+- Bea, wages | $22,000 | $24,150
+- Dee, interest | $12,000 | $16,100
+- Cal, business | $831 | __$400__
+```
+
 </MultipleChoice>
 
 ---
@@ -120,6 +137,19 @@ Iris is not a member of the Armed Forces or the intelligence community. What amo
 
 A fringe benefit is income unless a specific provision excludes it. Employer-paid health insurance is fully excluded, and so is the cost of the first \$50,000 of group-term life coverage. Dependent care assistance is excluded up to \$7,500 starting in 2026, so \$500 of the \$8,000 is income. Moving expense reimbursements are taxable for anyone outside the Armed Forces and the intelligence community. Gross income is \$95,000 + \$3,000 + \$500 = \$98,500.
 
+```drawing
+id: FIG-REG-01257
+# What escapes tax, benefit by benefit
+text: Bars to compare. Health insurance: $14,000: $14,000 (tax free). Dependent care: $8,000: $7,500 (tax free) and $500 (income). Moving expenses: $3,000: $3,000 (income).
+stack max=14000 Health insurance: $14,000
+- gray 14000 $14,000 ;; Tax free
+stack max=14000 Dependent care: $8,000
+- gray 7500 $7,500 ;; Tax free
+- green 500 __$500__ ;; Income
+stack max=14000 Moving expenses: $3,000
+- green 3000 __$3,000__ ;; Income
+```
+
 </MultipleChoice>
 
 #### Group-Term Life Insurance Above \$50,000 {/* #group-term-life-insurance-above-50000 */}
@@ -146,6 +176,16 @@ Panda Industries provides Mara, age 52, with \$150,000 of group-term life insura
   > This uses the premiums Panda actually pays for the coverage above \$50,000 (\$900 × 100/150 = \$600, less \$60). The amount included is measured with the Table I rates, not the employer's cost.
 
 Only the cost of coverage above \$50,000 is income, and the cost is measured with the IRS's Table I rates rather than the premium the employer pays. Mara has \$100,000 of excess coverage, or 100 units of \$1,000, so the cost is 100 × \$0.23 × 12 = \$276. Her \$60 of after-tax payments reduce the amount included to \$216, which Panda reports as wages subject to Social Security and Medicare taxes.
+
+```drawing
+id: FIG-REG-01258
+# Two thirds of Mara's coverage counts
+text: A bar. Her coverage: $150,000: $50,000 (tax free) and $100,000 (priced from the IRS's table). 100 units × $0.23 × 12 months = $276, less the $60 that Mara pays = $216.
+stack max=150000 Her coverage: $150,000
+- gray 50000 $50,000 ;; Tax free
+- green 100000 $100,000 ;; Priced from the IRS's table
+small 100 units × $0.23 × 12 months = $276, less the $60 that Mara pays = $216
+```
 
 </MultipleChoice>
 
@@ -190,6 +230,18 @@ Kodiak Outfitters sells outdoor gear and also runs guided canoe trips, and its e
   > The tent discount exceeds 35% × \$1,000 = \$350 by \$150, and the trip discount exceeds 20% × \$2,000 = \$400 by \$200.
 
 A qualified employee discount on merchandise is excluded up to the employer's gross profit percentage times the customer price: 35% × \$1,000 = \$350, so \$150 of the \$500 tent discount is income. A discount on services is excluded up to 20% of the customer price: 20% × \$2,000 = \$400, so \$200 of the \$600 trip discount is income. Rina includes \$150 + \$200 = \$350. The private trip is not a no-additional-cost service, because Kodiak bears real costs, such as a guide's time, to provide it.
+
+```drawing
+id: FIG-REG-01259
+# Goods and services have limits of their own
+text: Bars to compare. Discount on the tent: $500: $350 (tax free: 35% of $1,000) and $150 (income). Discount on the trip: $600: $400 (tax free: 20% of $2,000) and $200 (income).
+stack max=600 Discount on the tent: $500
+- gray 350 $350 ;; Tax free: 35% of $1,000
+- green 150 __$150__ ;; Income
+stack max=600 Discount on the trip: $600
+- gray 400 $400 ;; Tax free: 20% of $2,000
+- green 200 __$200__ ;; Income
+```
 
 </MultipleChoice>
 
@@ -306,6 +358,17 @@ What amount of Rosa's 2026 income is taxed as qualified dividends?
 
 A dividend is qualified only if it comes from a U.S. corporation or a qualified foreign corporation (including one whose stock trades on an established U.S. market) and the shareholder holds the stock for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date. The Polar and foreign dividends meet both tests, so \$1,200 + \$300 = \$1,500 is taxed at the 0%, 15%, or 20% rates. The Grizzly dividend is an ordinary dividend taxed at ordinary rates, and the credit union payment is interest income.
 
+```drawing
+id: FIG-REG-01260
+# What each of Rosa's four payments has to pass
+text: Questions in order. Is it a dividend on stock? If no: Credit union: $500 of interest. Is the payer a U.S. or qualified foreign company? If no: Ordinary dividend. Did she hold the stock for over 60 days? If no: Grizzly: $800, ordinary. At the end: Polar and foreign: $1,500, qualified.
+fork
+- Is it a dividend on stock? | No > Credit union: $500 of interest
+- Is the payer a U.S. or qualified foreign company? | No > Ordinary dividend
+- Did she hold the stock for over 60 days? | No > Grizzly: $800, ordinary
+- (end) Polar and foreign: $1,500, qualified
+```
+
 </MultipleChoice>
 
 ### Rents {/* #rents */}
@@ -330,6 +393,27 @@ Nadia rents out a house for \$2,000 a month. When a tenant left on June 30, 2026
   > Nadia reports \$23,400 of cash rent, the \$600 tax paid by the tenant, the \$2,000 of advance rent, and the \$1,000 deposit she kept.
 
 Nadia received \$24,000 - \$600 = \$23,400 of cash rent for 2026. The \$600 the tenant paid toward her property tax is also rent, the \$2,000 for January 2027 is advance rent taxed when received, and the \$1,000 she kept from the first deposit is income in the year she kept it: \$23,400 + \$600 + \$2,000 + \$1,000 = \$27,000. The new tenant's \$3,000 deposit is not income, because Nadia must return it. The \$900 repair and the \$600 property tax are rental expenses deducted against that income, not reductions of gross rental income.
+
+```drawing
+id: FIG-REG-01261
+# Rent comes in more ways than a monthly check
+text: A running total: Rent in cash, $23,400; tax bill that the tenant paid, plus $600; January's rent, plus $2,000; deposit she kept, plus $1,000; rental income, $27,000. The new $3,000 deposit has to go back, so it is not here.
+bridge h=380 min=20000 $
+- (start) Rent in // cash | 23400
+- Tax bill that // the tenant paid | +600
+- January's // rent | +2000
+- Deposit she // kept | +1000
+- (total) Rental // income | 27000
+small The columns start at $20,000. The new $3,000 deposit has to go back, so it is not here.
+[phone]
+table | Amount
+- Rent in cash | $23,400
+- Tax bill that the tenant paid | 600
+- January's rent | 2,000
+- Deposit she kept | 1,000
+- (total) Rental income | $27,000
+small The new $3,000 deposit has to go back, so it is not here.
+```
 
 </MultipleChoice>
 
@@ -397,6 +481,18 @@ In 2026, Rita, who is single and 68, receives \$12,000 of Social Security benefi
 
 Provisional income is AGI before the benefits (\$20,000), plus tax-exempt interest (\$3,000), plus half of the benefits (\$6,000), or \$29,000. That falls between the \$25,000 and \$34,000 base amounts for a single filer, so the taxable portion is the lesser of 50% of the benefits (\$6,000) or 50% × (\$29,000 - \$25,000) = \$2,000. The base amounts are fixed by statute, and Rita's senior deduction, which comes later on the return, does not change this computation.
 
+```drawing
+id: FIG-REG-01262
+# Tax-free interest still pushes Rita over the line
+text: A bar. Her provisional income: $29,000: $20,000 (pension and interest), $3,000 (city bonds), $6,000 (half her benefits) and $25,000. Half of the $4,000 over the line, or $2,000, is taxable.
+stack max=29000 Her provisional income: $29,000
+- gray 20000 $20,000 ;; Pension and interest
+- green 3000 $3,000 ;; City bonds
+- dark 6000 $6,000 ;; Half her benefits
+- (mark) 25000 $25,000
+small Half of the $4,000 over the line, or $2,000, is taxable.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00397">
@@ -422,6 +518,25 @@ What amount of these distributions should Gail include in gross income for 2026?
   > This taxes the withdrawal that Gail redeposited. Money rolled over to another IRA within 60 days is not taxable.
 
 Retirement distributions are ordinary income except for the part that returns after-tax contributions, so the pension adds \$18,000 - \$3,000 = \$15,000, and the traditional IRA withdrawal she kept adds all \$6,000. The Roth IRA withdrawal is a qualified distribution, because the account has been open at least 5 years and Gail is over 59½, so it is tax free. The \$25,000 she redeposited within 60 days is a rollover and is not taxed. Gross income from the distributions is \$15,000 + \$6,000 = \$21,000, and because Gail is over 59½, none of it bears the 10% additional tax.
+
+```drawing
+id: FIG-REG-01263
+# Most of the $59,000 is not income
+text: A running total: All four payments, $59,000; her own money back, minus $3,000; qualified Roth, minus $10,000; rolled over in 40 days, minus $25,000; gross income, $21,000.
+bridge h=380 $
+- (start) All four // payments | 59000
+- Her own // money back | -3000
+- Qualified // Roth | -10000
+- Rolled over // in 40 days | -25000
+- (total) Gross // income | 21000
+[phone]
+table | Amount
+- All four payments | $59,000
+- Her own money back | (3,000)
+- Qualified Roth | (10,000)
+- Rolled over in 40 days | (25,000)
+- (total) Gross income | $21,000
+```
 
 </MultipleChoice>
 
@@ -487,6 +602,15 @@ In 2020, Sol paid \$52,000 for a life annuity with no refund feature that pays \
 
 An annuitant who dies before recovering the full investment through the exclusion ratio deducts the unrecovered investment on the final return, as long as nothing more is payable to a beneficiary. Sol's six payments returned 6 × \$5,000 = \$30,000 tax free, leaving \$52,000 - \$30,000 = \$22,000 unrecovered, which is deductible on his 2026 final return.
 
+```drawing
+id: FIG-REG-01264
+# Sol died before he got all of his own money back
+text: A bar. What he paid: $52,000: $30,000 (came back tax free in six payments) and $22,000 (deducted on his final return).
+stack max=52000 What he paid: $52,000
+- gray 30000 $30,000 ;; Came back tax free in six payments
+- green 22000 __$22,000__ ;; Deducted on his final return
+```
+
 </MultipleChoice>
 
 ### Exceptions to the 10% Additional Tax {/* #exceptions-to-the-10-additional-tax */}
@@ -527,6 +651,22 @@ What is Kim's 10% additional tax on early distributions for 2026?
   > This taxes every distribution because Kim is under 59½. Both the separation-from-service exception and the education exception apply here.
 
 All three distributions are ordinary income, but the 10% additional tax applies only where no exception does. The 401(k) distribution follows a separation from service in a year in which Kim was 55 or older, an exception for employer plans. The IRA distribution for her daughter's tuition falls under the higher education exception for IRAs. The IRA distribution used to buy a car has no exception, so the additional tax is 10% × \$15,000 = \$1,500.
+
+```drawing
+id: FIG-REG-01265
+# Each exception fits one kind of account
+text: A table. Left the job at 55 or later, From a 401(k): No 10% tax; From an IRA: 10% tax. College tuition, From a 401(k): 10% tax; From an IRA: No 10% tax. A new car, From a 401(k): 10% tax; From an IRA: 10% tax.
+table Kim's reason | From a 401(k) | From an IRA
+- Left the job at 55 or later | __No 10% tax__ | 10% tax
+- College tuition | 10% tax | __No 10% tax__
+- A new car | 10% tax | 10% tax
+[phone]
+table Kim's reason | 401(k) | IRA
+- Left the job at 55 or later | __No tax__ | 10%
+- College tuition | 10% | __No tax__
+- A new car | 10% | 10%
+small The 10% additional tax alone
+```
 
 </MultipleChoice>
 
@@ -570,6 +710,18 @@ In 2026, Kodiak Bank agrees to settle Rosa's \$200,000 business loan for \$120,0
   > This ignores the insolvency exclusion. A taxpayer whose liabilities exceed the fair market value of his or her assets excludes canceled debt to the extent of the insolvency.
 
 Canceled debt is gross income unless an exclusion applies. A discharge in a Title 11 bankruptcy case is excluded in full, but an insolvent taxpayer outside bankruptcy excludes the discharge only to the extent liabilities exceed the fair market value of assets immediately before it: \$500,000 - \$450,000 = \$50,000. Rosa excludes \$50,000 and includes \$80,000 - \$50,000 = \$30,000. She must also reduce tax attributes, such as an NOL or the basis of her property, by the \$50,000 excluded.
+
+```drawing
+id: FIG-REG-01266
+# Rosa is insolvent by less than the bank forgave
+text: Bars to compare. What she owed just before: $500,000: $450,000 (covered by her assets) and $50,000 (short). Canceled debt: $80,000: $50,000 (excluded: not covered by assets) and $30,000 (income).
+stack max=500000 What she owed just before: $500,000
+- gray 450000 $450,000 ;; Covered by her assets
+- dark 50000 $50,000 ;; Short
+stack max=80000 Canceled debt: $80,000
+- dark 50000 $50,000 ;; Excluded: not covered by assets
+- green 30000 __$30,000__ ;; Income
+```
 
 </MultipleChoice>
 
@@ -708,6 +860,19 @@ On November 1, 2025, Theo's uncle gave him stock that the uncle had bought in 20
 
 A gift recipient generally takes the donor's basis and holding period. The exception applies here: the stock was worth \$9,000 at the date of the gift, less than the uncle's \$12,000 basis, and Theo sold it at a loss, so his basis for the loss is \$9,000 and his loss is \$9,000 - \$7,000 = \$2,000. Using the lower value also starts the holding period on November 1, 2025, so the loss is short-term. Had Theo sold for more than \$12,000, he would have used the uncle's basis and holding period and reported a long-term gain.
 
+```drawing
+id: FIG-REG-01267
+# Theo sold below both amounts, so his loss starts at $9,000
+text: A timeline. $7,000: Theo sells. $9,000: Value at the gift. $12,000: The uncle's basis. A period: A loss. A period: No gain or loss. A period: A gain.
+timeline 5..15 pad=40
+- 7 w=300 $7,000 ;; Theo sells
+- 9 ^ w=300 $9,000 ;; Value at the gift
+- 12 ^ w=300 $12,000 ;; The uncle's basis
+- span green 5..9 A loss
+- span gray 9..12 No gain or loss
+- span gray 12..15 A gain
+```
+
 </MultipleChoice>
 
 ---
@@ -742,6 +907,18 @@ In 2026, Mia, a full-time degree candidate, receives a scholarship, with no serv
 
 A scholarship is excluded only to the extent it pays tuition, required fees, and required books, supplies, and equipment for a degree candidate; the \$9,000 for room and board is income. Life insurance paid because of death is excluded, and when it is paid in installments, the \$100,000 payable at death is spread over the five payments: \$20,000 of each \$22,000 installment is excluded, and \$2,000 is taxable interest. Mia's gross income from these items is \$9,000 + \$2,000 = \$11,000.
 
+```drawing
+id: FIG-REG-01268
+# Part of each payment is income
+text: Bars to compare. The scholarship: $28,000: $19,000 (tuition and books) and $9,000 (room and board). One insurance payment: $22,000: $20,000 (a fifth of the $100,000) and $2,000 (interest).
+stack max=28000 The scholarship: $28,000
+- gray 19000 $19,000 ;; Tuition and books
+- green 9000 __$9,000__ ;; Room and board
+stack max=28000 One insurance payment: $22,000
+- gray 20000 $20,000 ;; A fifth of the $100,000
+- green 2000 __$2,000__ ;; Interest
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00406">
@@ -758,6 +935,16 @@ In 2021, Bruno, an investor, paid Sid, an unrelated individual, \$30,000 for an 
   > This subtracts the price Bruno paid but not the \$12,000 of premiums he paid after buying the policy, which are also excluded.
 
 Life insurance proceeds paid at death are normally excluded, but a policy sold for value loses most of that exclusion. The buyer excludes only the amount paid for the policy and the premiums paid after the purchase: \$30,000 + \$12,000 = \$42,000. Bruno includes \$200,000 - \$42,000 = \$158,000. The premiums Sid paid before the sale were Sid's costs, not Bruno's, so they play no part in the computation.
+
+```drawing
+id: FIG-REG-01269
+# Only what Bruno put in comes back tax free
+text: A bar. The death benefit: $200,000: $42,000 (what he paid in) and $158,000 (income). Bruno paid $30,000 and then $12,000. Sid's $20,000 has no place in the bar.
+stack max=200000 The death benefit: $200,000
+- gray 42000 $42,000 ;; What he paid in
+- green 158000 __$158,000__ ;; Income
+small Bruno paid $30,000 and then $12,000. Sid's $20,000 has no place in the bar.
+```
 
 </MultipleChoice>
 
@@ -805,6 +992,17 @@ Kodiak Corp. has no qualified plan for employee achievement awards. In 2026, it 
 
 An employee achievement award is excluded when it is tangible personal property given for length of service or safety achievement as part of a meaningful presentation, up to \$400 a year without a qualified plan. Dot's \$350 watch, given after 10 years, meets every condition. Ava's safety award fails because she is a manager, Ben's length-of-service award comes in his first five years, and Cy's \$600 award is excluded only up to \$400.
 
+```drawing
+id: FIG-REG-01270
+# Three of the four awards fail one test each
+text: Questions in order. Is a safety award for someone other than a manager? If no: Ava: $300 of income. Has a long-service employee passed five years? If no: Ben: $200 of income. Is it worth $400 or less? If no: Cy: $200 of income. At the end: Dot: nothing to include.
+fork
+- Is a safety award for someone other than a manager? | No > Ava: $300 of income
+- Has a long-service employee passed five years? | No > Ben: $200 of income
+- Is it worth $400 or less? | No > Cy: $200 of income
+- (end) Dot: nothing to include
+```
+
 </MultipleChoice>
 
 ---
@@ -850,6 +1048,19 @@ What amount should Dana include in gross income for 2026?
 
 A cash-method taxpayer reports income when it is actually or constructively received. The \$5,000 bonus check and the \$300 of interest were made available to Dana in 2026, so she constructively received them then, whenever she collected them. The client's check was actually received on December 31, so it is 2026 income even though she deposited it in January. The bonus payable in March 2027 was not available to her in any form during 2026, so it is 2027 income. Gross income is \$80,000 + \$5,000 + \$300 + \$2,000 = \$87,300.
 
+```drawing
+id: FIG-REG-01271
+# When Dana could have had the money
+text: A timeline. December 30: Bonus check is ready. December 31: Interest and a client's check. January 2 and 3: She picks up and deposits. March: The second bonus.
+timeline 0..10 pad=40
+- 1 w=300 December 30 ;; Bonus check is ready
+- 3 ^ w=420 December 31 ;; Interest and a client's check
+- 5 w=300 January 2 and 3 ;; She picks up and deposits
+- 9 w=300 March ;; The second bonus
+- year gray 0..4 2026
+- year gray 4..10 2027
+```
+
 </MultipleChoice>
 
 ### Assignment of Income {/* #assignment-of-income */}
@@ -875,6 +1086,15 @@ Mona, a self-employed consultant, wants some of her income to be taxed to her so
 
 Income is taxed to the person who earns it, or to the owner of the property that produces it. Mona cannot shift income by directing that a fee she earned, interest on her own account, or a dividend on stock she keeps be paid to someone else: in each case the tree is still hers, so the fruit is taxed to her. Giving away the property itself is different. Once her son owns the shares, the dividends they later produce are his income, although a large gift may require Mona to file a gift tax return.
 
+```drawing
+id: FIG-REG-01272
+# To move the income, give away the tree
+text: Mona gives the fruit: A fee, interest, or a dividend: still taxed to her. Mona gives the tree: The shares: later dividends are taxed to her son.
+cards h=200
+- ![coins] Mona gives the fruit ;; A fee, interest, or a dividend: still taxed to her
+- ![tree] Mona gives the tree ;; The shares: later dividends are taxed to her son
+```
+
 </MultipleChoice>
 
 ### Community Property {/* #community-property */}
@@ -895,6 +1115,18 @@ Ray and Dina are married and live all year in Texas, a community property state.
   > Salaries earned during the marriage are community income, so Dina reports half of the couple's \$120,000.
 
 In a community property state, income earned during the marriage generally belongs half to each spouse, and spouses who file separately each report half of it. The couple's salaries total \$90,000 + \$30,000 = \$120,000, so Dina reports \$60,000 and Ray reports \$60,000, whoever actually earned the pay.
+
+```drawing
+id: FIG-REG-01273
+# The state splits the pay in the middle
+text: Bars to compare. What each one earned: $90,000 (Ray) and $30,000 (Dina). What each one reports: $60,000 (Ray) and $60,000 (Dina).
+stack max=120000 What each one earned
+- gray 90000 $90,000 ;; Ray
+- green 30000 $30,000 ;; Dina
+stack max=120000 What each one reports
+- gray 60000 $60,000 ;; Ray
+- green 60000 __$60,000__ ;; Dina
+```
 
 </MultipleChoice>
 
@@ -933,6 +1165,23 @@ In 2027, Mark, who files single, receives a \$1,200 refund of state income tax w
   > This includes the whole refund. Without the refunded tax, Mark would still have had a \$16,100 standard deduction, so only \$900 of the deduction reduced his tax.
 
 Under the tax benefit rule, a recovery is income only to the extent the earlier deduction reduced tax. Had Mark not deducted the \$1,200 that was later refunded, his itemized deductions would have been \$15,800, and he would have taken the \$16,100 standard deduction instead. The deduction therefore saved tax on only \$17,000 - \$16,100 = \$900, and the taxable portion is the lesser of the refund or that excess: \$900. The SALT cap does not matter here, because his \$9,000 of taxes was far below it.
+
+```drawing
+id: FIG-REG-01274
+# Without the $1,200, Mark would have changed methods
+text: A table. Itemized deductions, As filed: $17,000; Without the $1,200: $15,800. Standard deduction, As filed: 16,100; Without the $1,200: 16,100. He deducts, As filed: $17,000; Without the $1,200: $16,100. The $1,200 saved him tax on only $900.
+table Mark's 2026 return | As filed | Without the $1,200
+- Itemized deductions | __$17,000__ | $15,800
+- Standard deduction | 16,100 | __16,100__
+- (total) He deducts | $17,000 | $16,100
+small The $1,200 saved him tax on only $900.
+[phone]
+table Mark's 2026 | As filed | Without it
+- Itemized | __$17,000__ | $15,800
+- Standard | 16,100 | __16,100__
+- (total) He deducts | $17,000 | $16,100
+small The $1,200 saved him tax on only $900.
+```
 
 </MultipleChoice>
 
@@ -1123,6 +1372,17 @@ In 2026, Otto, who is single and 70, receives \$24,000 of Social Security benefi
 
 Provisional income is AGI before the benefits (\$26,000), plus tax-exempt interest (\$2,000), plus half of the benefits (\$12,000), or \$40,000; the gift is excluded and plays no part. That is above the \$34,000 second base amount for a single filer, so the taxable portion is the lesser of 85% of the benefits (\$20,400) or 85% × (\$40,000 - \$34,000) = \$5,100 plus the smaller of 50% of the benefits (\$12,000) or \$4,500. The computation gives \$5,100 + \$4,500 = \$9,600, which is less than \$20,400, so \$9,600 is taxable.
 
+```drawing
+id: FIG-REG-01275
+# Each slice of Otto's income counts at its own rate
+text: A bar. His provisional income: $40,000: $25,000 (adds nothing), $9,000 (50%: $4,500) and $6,000 (85%: $5,100). $4,500 + $5,100 = $9,600, which is under 85% of his benefits, $20,400.
+stack max=40000 His provisional income: $40,000
+- gray 25000 $25,000 ;; Adds nothing
+- dark 9000 $9,000 ;; 50%: $4,500
+- green 6000 $6,000 ;; 85%: $5,100
+small $4,500 + $5,100 = $9,600, which is under 85% of his benefits, $20,400.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00420">
@@ -1139,6 +1399,19 @@ Uma was injured in a car accident in 2025 and had \$11,000 of medical expenses f
   > This includes the whole \$11,000 medical reimbursement. Only the \$5,000 she deducted reduced her tax; the \$6,000 below the floor was never deducted.
 
 Compensatory damages for a personal physical injury are excluded from gross income, except to the extent they reimburse medical expenses deducted in an earlier year. Under the tax benefit rule, that recovery is income to the extent the deduction reduced tax: Uma deducted \$5,000, and her itemized deductions exceeded the standard deduction by far more, so all \$5,000 is income. Punitive damages are always taxable. Uma includes \$5,000 + \$15,000 = \$20,000.
+
+```drawing
+id: FIG-REG-01276
+# The $5,000 that Uma deducted comes back as income
+text: Bars to compare. The settlement: $95,000: $75,000 (for her injury: tax free), $15,000 (punitive) and $5,000. Medical expenses it repays: $11,000: $6,000 (never deducted) and $5,000 (deducted in 2025).
+stack max=95000 The settlement: $95,000
+- gray 75000 $75,000 ;; For her injury: tax free
+- green 15000 $15,000 ;; Punitive
+- green 5000 $5,000
+stack max=11000 Medical expenses it repays: $11,000
+- gray 6000 $6,000 ;; Never deducted
+- green 5000 $5,000 ;; Deducted in 2025
+```
 
 </MultipleChoice>
 
@@ -1190,5 +1463,17 @@ Lars's mother died in March 2026. From her estate, Lars inherited stock, bought 
   > This includes the life insurance proceeds. Life insurance paid because of the insured's death is excluded from gross income.
 
 Inherited property takes a basis equal to its fair market value at the date of death, and its holding period is automatically long-term, so the stock's sale produces a long-term gain of \$43,000 - \$40,000 = \$3,000 even though Lars held it for only two months. The IRA balance is income in respect of a decedent: it gets no step-up, and the \$20,000 withdrawal is ordinary income to Lars, who received it. The life insurance proceeds are excluded. Lars reports \$20,000 of ordinary income and \$3,000 of long-term capital gain.
+
+```drawing
+id: FIG-REG-01277
+# Death washes out the stock's gain, but not the IRA's
+text: Bars to compare. The stock: $43,000: $10,000 (what she paid), $30,000 (rise before her death: never taxed) and $3,000 (gain). The IRA withdrawal: $20,000: $20,000 (all ordinary income).
+stack max=43000 The stock: $43,000
+- gray 10000 $10,000 ;; What she paid
+- dark 30000 $30,000 ;; Rise before her death: never taxed
+- green 3000 __$3,000__ ;; Gain
+stack max=43000 The IRA withdrawal: $20,000
+- green 20000 __$20,000__ ;; All ordinary income
+```
 
 </MultipleChoice>

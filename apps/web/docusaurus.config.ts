@@ -19,6 +19,7 @@ import remarkQuestionIds from "./plugins/remark-question-ids";
 import remarkSql from "./plugins/remark-sql";
 import remarkPracticeAnswers from "./plugins/remark-practice-answers";
 import remarkPracticeSet from "./plugins/remark-practice-set";
+import rehypeInlineSql from "./plugins/rehype-inline-sql";
 import rehypeSectionCodes from "./plugins/rehype-section-codes";
 import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 
@@ -50,11 +51,12 @@ const practiceSets: PluginConfig = [
     showLastUpdateTime: hasFullGitHistory(),
     remarkPlugins: [
       remarkMath,
+      remarkDrawings,
       [remarkMultipleChoice, { label: "Question" }],
       remarkQuestionIds,
       remarkPracticeSet,
     ],
-    rehypePlugins: [rehypeKatex, rehypeSectionCodes],
+    rehypePlugins: [rehypeKatex, rehypeSectionCodes, rehypeInlineSql],
   },
 ];
 
@@ -125,7 +127,8 @@ const config: Config = {
           // the ID comments on open-ended questions and exercises into anchors;
           // remarkPracticeAnswers moves each open-ended question's answer
           // under it, as a <PracticeQuestion>. rehypeSectionCodes sets the
-          // sections' codes (FAR, AUD, ...) in their own typeface.
+          // sections' codes (FAR, AUD, ...) in their own typeface, and
+          // rehypeInlineSql colors the SQL in the text of the SQL chapters.
           // remarkDrawings draws the `drawing` fences, remarkRealExamples
           // finds the logos of the real examples, and remarkPictures sets the
           // pictures beside the text.
@@ -139,7 +142,7 @@ const config: Config = {
             remarkQuestionIds,
             remarkPracticeAnswers,
           ],
-          rehypePlugins: [rehypeKatex, rehypeSectionCodes],
+          rehypePlugins: [rehypeKatex, rehypeSectionCodes, rehypeInlineSql],
         },
         pages: {
           remarkPlugins: [remarkDrawings],
@@ -232,7 +235,7 @@ const config: Config = {
         "(((history.state||{}).state||{}).practiceView||" +
         "localStorage.getItem('cpabear-practice-view'))!=='book'){" +
         "document.documentElement.setAttribute('data-practice-view','exam');}" +
-        "if(localStorage.getItem('cpabear-exam-look')==='exam'){" +
+        "if(localStorage.getItem('cpabear-exam-look')!=='book'){" +
         "document.documentElement.setAttribute('data-exam-look','exam');}" +
         "}catch(e){}})();",
     },

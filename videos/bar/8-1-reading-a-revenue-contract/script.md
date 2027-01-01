@@ -172,30 +172,6 @@ image contract 1:1 w=380
 
 So here's how to read any contract. [r1] See what each promise does to the others, and you'll know how many obligations there are. [r2] A bonus, together with the seller's record, gives you the price. [r3] What the seller charges other customers gives you the split. [r4] The cancellation line tells you if revenue can come in over time. [r5] And the progress and the dates tell you how much belongs in each year.
 
-## One from the book (question)
-
-Here's one from the book. There are four contracts, and each one has two promises. In one of them, the two are really one thing. So for each contract, ask what the second promise does to the first. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Does one promise change the other?
-[left 46]
-table Second promise | Changes the first?
-- @a1 Routine installation | No
-- (hl@a2+0.6) @a2 Heavy customizing | Yes
-- @a3 Standard support | No
-- @a4 Operator course | No
-[right]
-answers
-- @x1 A machine plus routine installation ... ;; Does not modify the machine
-- @ok Software plus implementation ...
-- @x2 A software license plus two years ... ;; Standard, and not tied to any changes
-- @x3 Equipment plus an operator course ... ;; Teaches the operators
-```
-
-[a1] Routine installation doesn't change the machine, [x1] and other vendors do it, too. So those are two obligations. [a2] The implementation is different. It heavily customizes the software, [ok] so you can't separate the two. That's the one. [a3] [x2] Standard support is there to help the customer, but it doesn't turn the license into something new. [a4] [x3] And a course teaches the operators. It does nothing to the equipment. Notice that you could buy any of these on its own, so the first test never helps you here. It's the second one that decides.
-
 ## Where to go next (outro)
 
 [links] So when somebody hands you a contract, don't stop at the price. The line that matters most may be the one at the bottom. [next] In the next video, we'll look at three clauses that change how much revenue you record, or when.

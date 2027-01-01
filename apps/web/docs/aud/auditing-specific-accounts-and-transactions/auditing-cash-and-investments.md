@@ -36,6 +36,25 @@ Kodiak Corp. used four banks during Year 1. It closed its account at North Bank 
 
 The auditor confirms cash with every bank the client did business with during the year, whatever the size of the year-end balance and even where the client closed its account during the year. A reply can reveal a balance or a loan the client did not record, which requests sent only to banks with known material balances would miss. Kodiak used all four banks during Year 1, so all four receive requests.
 
+```drawing
+id: FIG-AUD-01148
+# Every bank used in Year 1 gets a request
+text: Four bars across Year 1. Kodiak used North Bank until April. It used South Bank, with a material balance, East Bank, with a material balance and a loan, and West Bank, with an immaterial balance, all year. All four get a request.
+svg h=270
+<text x="0" y="50" font-weight="500">North Bank</text><path d="M260 38H540" stroke="var(--green)" stroke-width="30" /><text class="ax" x="1140" y="50">Closed in April</text>
+<text x="0" y="120" font-weight="500">South Bank</text><path d="M260 108H1100" stroke="var(--line)" stroke-width="30" /><text class="ax" x="1140" y="120">Material balance</text>
+<text x="0" y="190" font-weight="500">East Bank</text><path d="M260 178H1100" stroke="var(--line)" stroke-width="30" /><text class="ax" x="1140" y="190">Material balance and a loan</text>
+<text x="0" y="260" font-weight="500">West Bank</text><path d="M260 248H1100" stroke="var(--line)" stroke-width="30" /><text class="ax" x="1140" y="260">Immaterial balance</text>
+small Each bar is the part of Year 1 when Kodiak used the bank.
+[phone]
+svg h=470
+<text x="0" y="40"><tspan font-weight="500">North Bank</tspan><tspan dx="22" class="ax">Closed in April</tspan></text><path d="M0 80H266" stroke="var(--green)" stroke-width="30" />
+<text x="0" y="158"><tspan font-weight="500">South Bank</tspan><tspan dx="22" class="ax">Material balance</tspan></text><path d="M0 198H800" stroke="var(--line)" stroke-width="30" />
+<text x="0" y="276"><tspan font-weight="500">East Bank</tspan><tspan dx="22" class="ax">Material balance and a loan</tspan></text><path d="M0 316H800" stroke="var(--line)" stroke-width="30" />
+<text x="0" y="394"><tspan font-weight="500">West Bank</tspan><tspan dx="22" class="ax">Immaterial balance</tspan></text><path d="M0 434H800" stroke="var(--line)" stroke-width="30" />
+small Each bar is the part of Year 1 when Kodiak used the bank.
+```
+
 </MultipleChoice>
 
 ---
@@ -82,7 +101,7 @@ svg h=430 w=1680
 [phone]
 table Check | On the list | At the bank
 - 5098, $6,830 | Yes | Yes
-- 5102, $9,640 | __=No__ | Yes
+- 5102, $9,640 | __=yellow No__ | Yes
 - 5105, $11,920 | Yes | Yes
 ```
 
@@ -137,6 +156,26 @@ Kodiak Partners' bank statement shows checks paid of \$480,000 in December, and 
   > This adds the December 31 outstanding checks but does not subtract the November 30 ones, which the bank paid in December even though the books recorded them in November.
 
 In a proof of cash, checks paid per bank, less outstanding checks at the beginning of the month, plus outstanding checks at the end, should equal disbursements per books: \$480,000 - \$55,000 + \$70,000 = \$495,000. Kodiak's journal shows \$475,000, so \$20,000 of disbursements are missing from the books, which the auditor investigates.
+
+```drawing
+id: FIG-AUD-01149
+# What December's journal should have shown
+text: A running total: Paid by the bank, $480,000; written earlier, minus $55,000; still outstanding, plus $70,000; written in December, $495,000. The journal shows $475,000, so $20,000 is missing.
+bridge h=360 $ min=300000
+- (start) Paid by // the bank | 480000
+- Written // earlier | -55000
+- Still // outstanding | 70000
+- (total) Written in // December | 495000
+small The journal shows $475,000, so $20,000 is missing.
+[phone]
+table December checks | Amount
+- Paid by the bank | $480,000
+- Written before December | (55,000)
+- Still outstanding at month-end | 70,000
+- (total) Written in December | $495,000
+- In the journal | 475,000
+- (total) Missing | __$20,000__
+```
 
 </MultipleChoice>
 
@@ -219,6 +258,19 @@ At Grizzly Inc., one clerk opens the mail, lists the customer checks received, p
   > A required vacation can help detect lapping, because the scheme needs daily upkeep and may come to light while someone else does the work. It exposes the scheme after the fact rather than preventing it.
 
 Lapping requires an employee who handles cash receipts and can also post to customer accounts, so the best prevention is to segregate those duties: the person who opens the mail and prepares the deposit should not post to the subsidiary ledger. Required vacations and confirmations of receivables are detective measures that can expose lapping once it has started. Independent approval of credit memos addresses a different scheme, hiding a theft by writing off a customer's balance.
+
+```drawing
+id: FIG-AUD-01150
+# Split these two jobs, and lapping cannot start
+text: The clerk: Opens the mail; Lists the checks; Prepares the deposit. Another employee: Posts to customer accounts.
+buckets h=200
+- ![mailbox] The clerk
+  - Opens the mail
+  - Lists the checks
+  - Prepares the deposit
+- ![ledger] Another employee
+  - __Posts to customer accounts__
+```
 
 </MultipleChoice>
 
@@ -333,6 +385,21 @@ Bear Co., whose loan agreement requires a current ratio of at least 1.8 to 1, re
   > This adds the \$200,000 back to cash but leaves accounts payable understated. Bear still owed the vendors at year-end, so the payables are restored too.
 
 Checks that are recorded but held until after year-end understate both cash and accounts payable. Because Bear's current ratio is above 1 to 1, reducing both sides by the same amount raises it, here from a true 1.75 to 1 to a reported 2.00 to 1, above the 1.8 to 1 the covenant requires. The correction restores \$200,000 to each: \$1,400,000 ÷ \$800,000 = 1.75 to 1. The auditor would then consider the covenant violation's effect on the classification of the loan.
+
+```drawing
+id: FIG-AUD-01151
+# Put the $200,000 back, and the covenant fails
+text: Columns. Reported $1,200,000 ÷ $600,000: 2. Required: 1.8. Corrected $1,400,000 ÷ $800,000: 1.75.
+columns h=340
+- gray Reported // $1,200,000 ÷ $600,000 | 2.00
+- gray Required | 1.80
+- green Corrected // $1,400,000 ÷ $800,000 | 1.75
+[phone]
+table Ratio of 1.80 required | Reported | Corrected
+- Assets | $1,200,000 | $1,400,000
+- Liabilities | $600,000 | $800,000
+- Ratio | 2.00 | __1.75__
+```
 
 </MultipleChoice>
 
@@ -458,6 +525,18 @@ Kodiak Corp. reports listed equity securities at their fair value of \$5,000,000
 
 The auditor evaluates fair value as of the measurement date, using conditions that existed at that date, and is not responsible for predicting later market moves. A market decline after year-end does not change the December 31 measurement, so no adjustment is made. Because the decline happened before the report date, the auditor considers whether it is significant enough to require disclosure as a nonrecognized subsequent event.
 
+```drawing
+id: FIG-AUD-01152
+# The February price says nothing about December 31
+text: A timeline. December 31: Measured: $5,000,000. February: The market falls: $3,500,000. Later: The auditor's report.
+timeline 0..5 pad=0
+- year gray 0..2 Year 1
+- year gray 2..5 Year 2
+- 1.95 ^ w=330 December 31 ;; __Measured: $5,000,000__
+- 3.2 w=330 February ;; The market falls: $3,500,000
+- 4.3 w=330 Later ;; The auditor's report
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00671">
@@ -508,6 +587,23 @@ Bear Co. holds a thinly traded corporate bond that it measures at fair value. Th
 
 A broker quote is most persuasive when it is timely (as of the measurement date), binding on the broker, free of disclaimers, and from an unaffiliated market maker that trades that type of security. Each wrong choice fails one of those tests: an indicative quote is not binding, a February quote is not as of the measurement date, and a broker owned by an officer is not independent of the entity. When the only available quote is weak, the auditor looks for another pricing source or evaluates how the price was developed.
 
+```drawing
+id: FIG-AUD-01153
+# Only one quote passes all three tests
+text: A table. Independent dealer, binding, December 31?: Yes; Binding?: Yes; Unaffiliated?: Yes. Independent dealer, indicative, December 31?: Yes; Binding?: No; Unaffiliated?: Yes. Independent dealer, February 15, December 31?: No; Binding?: Yes; Unaffiliated?: Yes. Broker owned by Bear's CEO, December 31?: Yes; Binding?: Yes; Unaffiliated?: No.
+table Quote | December 31? | Binding? | Unaffiliated?
+- __Independent dealer, binding__ | Yes | Yes | Yes
+- Independent dealer, indicative | Yes | No | Yes
+- Independent dealer, February 15 | No | Yes | Yes
+- Broker owned by Bear's CEO | Yes | Yes | No
+[phone]
+table Quote | On time | Binding | Independent
+- __The best__ | Yes | Yes | Yes
+- Indicative | Yes | No | Yes
+- February | No | Yes | Yes
+- CEO's broker | Yes | Yes | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00673">
@@ -524,6 +620,15 @@ Polar Inc. measures its investment in a thinly traded equity security at fair va
   > The service reported \$40; the \$46 is management's own estimate. The service cannot confirm an amount it did not produce.
 
 When management adjusts a price from an outside source, for example by replacing a quote it considers stale, the adjustment is a significant assumption. The auditor asks why it was made, obtains evidence that market participants would make it, and notices whether management's adjustments consistently move values in the direction that helps reported results, as this one does by raising the value from \$40 to \$46 per share.
+
+```drawing
+id: FIG-AUD-01154
+# The last $6 a share rests on management's word
+text: A bar. Polar's recorded price: $46 per share: $40 (from the pricing service) and $6 (needs evidence).
+stack max=46 Polar's recorded price: $46 per share
+- gray 40 $40 ;; From the pricing service
+- (hatch) 6 $6 ;; __Needs evidence__
+```
 
 </MultipleChoice>
 
@@ -554,6 +659,21 @@ Panda Industries measures its infrequently traded corporate bonds at fair value 
   > A specialist and a model are typical for Level 3 measurements, such as a private company stake, where observable inputs are lacking. Observable prices for similar bonds make that unnecessary here.
 
 The bonds are a Level 2 measurement: their fair value comes from observable inputs other than quoted prices for the identical security, here trades of similar bonds. The auditor evaluates the pricing service, including its experience with this type of bond and how it develops its prices, and often compares a sample of the prices with a second independent source. Agreeing prices to an exchange fits Level 1, a model and a specialist fit Level 3, and the committee minutes address authorization and classification rather than value.
+
+```drawing
+id: FIG-AUD-01155
+# The test follows from where the price comes from
+text: A table. 1, The price rests on: A quoted price for the same security; A fitting test: Agree it to the exchange. 2, The price rests on: Trades of similar bonds; A fitting test: Compare it with a second source. 3, The price rests on: A model; A fitting test: Bring in a specialist.
+table Level | The price rests on | A fitting test
+- 1 | A quoted price for the same security | Agree it to the exchange
+- 2 | __Trades of similar bonds__ | Compare it with a second source
+- 3 | A model | Bring in a specialist
+[phone]
+table Level | Rests on | Test
+- 1 | A quoted price | Agree it to the exchange
+- 2 | __Similar trades__ | Use a second source
+- 3 | A model | Bring in a specialist
+```
 
 </MultipleChoice>
 
@@ -594,6 +714,16 @@ Grizzly Inc. holds an available-for-sale corporate bond whose fair value (\$420,
   > Confirming holdings with the custodian provides evidence about existence and rights, not about the reasonableness of management's credit-loss estimate or ability to hold the bond.
 
 To audit management's credit-loss assessment for an available-for-sale debt security whose fair value is below amortized cost, the auditor must obtain evidence on two fronts: whether management intends or more likely than not will be required to sell the security before recovery (tested through minutes, cash flow forecasts, debt maturities, and loan covenants), and whether the estimated expected cash flows are reasonable (tested like any accounting estimate against independent evidence such as the issuer's financial condition, credit ratings, and payment history). Recalculating the total decline, confirming holdings, or relying solely on written representations does not test those judgments.
+
+```drawing
+id: FIG-AUD-01156
+# Two judgments decide where the decline goes
+text: The $80,000 decline: Can Grizzly hold the bond?: Minutes, forecasts, covenants; Is $30,000 the credit loss?: Credit ratings, payment history.
+tree
+- The $80,000 decline
+  - Can Grizzly hold the bond? ;; Minutes, forecasts, covenants
+  - Is $30,000 the credit loss? ;; Credit ratings, payment history
+```
 
 </MultipleChoice>
 
@@ -650,6 +780,25 @@ Polar Inc.'s December 31, Year 1, bank reconciliation adjusts the \$300,000 bank
 
 The check was written on December 28 and cleared in January, so it was outstanding at year-end. Outstanding checks were therefore \$52,000, not \$40,000, and the adjusted bank balance is \$300,000 - \$52,000 + \$25,000 = \$273,000. The general ledger's \$285,000 is \$12,000 higher, the pattern left when someone hides a cash shortage by leaving checks off the outstanding list. The auditor proposes reducing cash to \$273,000 and investigates the shortage as a possible fraud.
 
+```drawing
+id: FIG-AUD-01157
+# One check left off the list hides $12,000
+text: A running total: Bank balance, $300,000; listed checks, minus $40,000; omitted check, minus $12,000; deposit in transit, plus $25,000; cash, $273,000.
+bridge h=360 $ min=200000
+- (start) Bank // balance | 300000
+- Listed // checks | -40000
+- Omitted // check | -12000
+- Deposit // in transit | 25000
+- (total) Cash | 273000
+[phone]
+table Bank reconciliation | Amount
+- Bank balance | $300,000
+- Checks on the list | (40,000)
+- __The omitted check__ | (12,000)
+- Deposit in transit | 25,000
+- (total) Cash | $273,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00679">
@@ -675,6 +824,23 @@ What amount should Panda report as cash at December 31, Year 1, after the transf
 
 A transfer between the entity's own accounts should leave total cash unchanged, so both sides belong in the same period. Transfer 2 recorded the receipt in December and the disbursement in January, the kiting pattern that counts the \$60,000 twice. Transfer 3 is the opposite cutoff error: the disbursement was recorded in December and the receipt in January, so \$25,000 is in neither account. Transfer 1 was recorded on both sides in December and needs no correction. Corrected cash is \$600,000 - \$60,000 + \$25,000 = \$565,000.
 
+```drawing
+id: FIG-AUD-01158
+# One transfer counted twice, and one not at all
+text: A running total: Reported, $600,000; transfer 2: in both, minus $60,000; transfer 3: in neither, plus $25,000; corrected, $565,000.
+bridge h=360 $ min=450000
+- (start) Reported | 600000
+- Transfer 2: // in both | -60000
+- Transfer 3: // in neither | 25000
+- (total) Corrected | 565000
+[phone]
+table Cash | Amount
+- Reported | $600,000
+- Transfer 2: in both accounts | (60,000)
+- Transfer 3: in neither | 25,000
+- (total) Corrected | $565,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00680">
@@ -691,6 +857,15 @@ Grizzly Inc.'s broker confirms 10,000 shares of a listed company, 4,000 of them 
   > This uses the February 15 price. Fair value is measured at the balance sheet date, and a later price reflects later market conditions.
 
 The confirmation supports existence and shows that 4,000 shares are pledged. Pledged securities still belong to Grizzly, so all 10,000 shares are reported, and the pledge is disclosed. Fair value is measured as of the balance sheet date using conditions at that date, so the shares are reported at 10,000 × \$50 = \$500,000. The February price reflects later conditions and is not used.
+
+```drawing
+id: FIG-AUD-01159
+# Pledged shares still belong to Grizzly
+text: A bar. 10,000 shares at $50: $500,000: 6,000 (free to sell) and 4,000 (pledged: reported, and disclosed).
+stack max=10000 10,000 shares at $50: $500,000
+- green 6000 6,000 ;; Free to sell
+- green 4000 4,000 ;; __Pledged__: reported, and disclosed
+```
 
 </MultipleChoice>
 

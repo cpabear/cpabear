@@ -142,32 +142,6 @@ image exchange 1:1 w=360
 
 So here it is. [r1] Start with everything they paid, [r1b] and that includes the bank's share. [r2] He's taxed on what he kept, [r2b] but never more than the gain. [r3] His new basis [r3b] is the cost, less the gain that's waiting. [r4] [r4b] He usually needs something with the same use, and he has 2 years after the year of the gain. [r5] [r5b] If the city takes real estate that he holds for business or investment, it's like kind, and he has 3.
 
-## One from the book (question)
-
-Now one from the chapter. It's another fire and another machine, but look at what the new one costs. Find the gain, see how much of it waits, and then find the basis. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The new machine cost more than the check
-[left 54]
-table tight Polar's machine | Amount
-- @a1 Insurance proceeds | $200,000
-- @a2 Its old basis | (80,000)
-- (total) @a3 Gain, and all of it waits | $120,000
-- @a4 Cost of the new machine | $230,000
-- @a5 The gain that waits | (120,000)
-- (total) @a6 Basis in the new machine | $110,000
-[right]
-answers
-- @ok $110,000
-- @x1 $120,000 ;; That's the gain
-- @x2 $200,000 ;; That's the check
-- @x3 $230,000 ;; Forgets the gain
-```
-
-[a1] The insurer pays Polar $200,000, [a2] and the old machine's basis is $80,000. [a3] So that's a gain of $120,000. Is any of it taxed? The new machine costs $230,000, so Polar spent the whole check and then some. It didn't keep anything, and all of the gain waits. [a4] Now take the cost, [a5] and subtract the gain. [a6] [ok] $110,000. What about the others? [x1] $120,000 is the gain itself. [x2] $200,000 is just the insurance check. [x3] And $230,000 is the cost. That would be right if Polar hadn't made the election, but then it would've paid tax on the whole gain.
-
 ## Where to go next (outro)
 
 [links] So before a client spends the insurance money, make sure they know what they have to buy, and by when. [next] Now you know two ways for a gain to wait. In the next video, there are four files on your desk. Each one says how much is taxed, and you'll check whether it's right.

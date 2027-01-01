@@ -48,6 +48,18 @@ Kodiak Corp. owes Polar Bank \$60,000 on a loan that came due on March 1. Grizzl
 
 A surety has four rights, and only one is available before it pays. Exoneration lets a surety ask a court to compel the debtor to pay a debt that is due, so the surety need not pay first and then chase the debtor. Kodiak's loan is due and Kodiak has the money, so Grizzly may seek exoneration now. Reimbursement and subrogation arise only after Grizzly pays Polar Bank, and contribution only after it pays more than its share of the debt.
 
+```drawing
+id: FIG-REG-00650
+# Only one right comes before Grizzly pays
+text: A timeline. March 1: Kodiak's loan is due. Later: Grizzly pays the $60,000. A period: Exoneration. A period: The other three rights. The others are reimbursement, subrogation, and contribution.
+timeline 0..10
+- 1 w=320 March 1 ;; Kodiak's loan is due
+- 6 w=400 Later ;; Grizzly pays the $60,000
+- span green 1..6 __Exoneration__
+- span gray 6..10 The other three rights
+small The others are reimbursement, subrogation, and contribution.
+```
+
 </MultipleChoice>
 
 ## The Surety's Defenses {/* #the-suretys-defenses */}
@@ -89,6 +101,24 @@ Kodiak Corp. borrows \$60,000 from Polar Bank. Grizzly Inc. guarantees the loan 
   > This is everything Panda paid, which it could claim from Kodiak through reimbursement. From a co-surety it recovers only the excess over its own share.
 
 Co-sureties share a loss in proportion to the maximum each agreed to guarantee. The limits total \$60,000 + \$20,000 = \$80,000, so Grizzly bears 75% and Panda 25%. Of the \$60,000 loss, Panda's share is 25% × \$60,000 = \$15,000 and Grizzly's is \$45,000. Polar Bank could collect from each surety up to its limit, so Panda paid \$20,000, \$5,000 more than its share, and Grizzly paid \$40,000, \$5,000 less than its share. Through contribution, Panda recovers \$5,000 from Grizzly, which leaves each with its share.
+
+```drawing
+id: FIG-REG-00652
+# Panda paid more than its share, and Grizzly less
+text: A table. Limit, Grizzly: $60,000; Panda: $20,000. Share of the limits, Grizzly: 75%; Panda: 25%. Share of the $60,000 loss, Grizzly: $45,000; Panda: $15,000. Paid to the bank, Grizzly: 40,000; Panda: 20,000. To even it out, Grizzly: Pays $5,000; Panda: Gets $5,000.
+table | Grizzly | Panda
+- Limit | $60,000 | $20,000
+- Share of the limits | 75% | 25%
+- Share of the $60,000 loss | $45,000 | $15,000
+- Paid to the bank | 40,000 | 20,000
+- (total) To even it out | Pays $5,000 | __Gets $5,000__
+[phone]
+table | Grizzly | Panda
+- Limit | $60,000 | $20,000
+- Share | 45,000 | 15,000
+- Paid | 40,000 | 20,000
+- (total) Then | Pays $5,000 | __Gets $5,000__
+```
 
 </MultipleChoice>
 
@@ -140,6 +170,18 @@ What is the total value of the property subject to Polar Bank's security interes
 
 An after-acquired property clause attaches the security interest to each new item of inventory as soon as the debtor gets rights in it, with no new agreement, so Polar Bank's interest reaches the \$180,000 of inventory Grizzly bought after January 2. The interest also follows the collateral into its identifiable proceeds, whether or not the agreement mentions them, and cash kept in an account that holds nothing else is identifiable. The equipment is outside the agreement. The collateral totals \$180,000 + \$45,000 = \$225,000. The \$200,000 of original inventory is gone: customers who bought it in the ordinary course took it free of the security interest.
 
+```drawing
+id: FIG-REG-00654
+# The bank's claim moves on to new goods and to the cash
+text: Bars to compare. What Grizzly holds in December: $180,000 (new inventory), $45,000 (cash from sales) and $70,000 (equipment: not covered). What it held on January 2: $200,000 (sold to customers, who own it free of the claim).
+stack max=295000 What Grizzly holds in December
+- green 180000 $180,000 ;; New inventory
+- green 45000 $45,000 ;; Cash from sales
+- (hatch) 70000 $70,000 ;; Equipment: not covered
+stack max=295000 What it held on January 2
+- (hatch) 200000 $200,000 ;; Sold to customers, who own it free of the claim
+```
+
 </MultipleChoice>
 
 ## Perfection {/* #perfection */}
@@ -160,6 +202,23 @@ Each of the following secured parties holds a security interest that has attache
   > A purchase money security interest in consumer goods is perfected automatically as soon as it attaches, with no filing.
 
 The method of perfection depends on the collateral. Filing works for most collateral, but a deposit account taken as original collateral can be perfected only by control, and money only by possession, so the two filings accomplish nothing. A purchase money security interest in consumer goods is perfected automatically when it attaches, so Polar Co.'s interest in the refrigerator Ava uses in her kitchen is perfected with no filing. Automatic perfection does not extend to cars and other goods covered by a certificate of title, where the lien must be noted on the title.
+
+```drawing
+id: FIG-REG-00655
+# Each kind of collateral has its own way
+text: A table. A checking account, It takes: Control; What was done: A filing; Perfected?: No. Cash in a safe, It takes: Possession; What was done: A filing; Perfected?: No. Ava's car, It takes: A note on the title; What was done: Nothing; Perfected?: No. Ava's refrigerator, It takes: Nothing more; What was done: Nothing; Perfected?: Yes.
+table Collateral | It takes | What was done | Perfected?
+- A checking account | Control | A filing | No
+- Cash in a safe | Possession | A filing | No
+- Ava's car | A note on the title | Nothing | No
+- Ava's refrigerator | __Nothing more__ | Nothing | Yes
+[phone]
+table Collateral | It takes | Done?
+- Bank account | Control | No
+- Cash | Possession | No
+- Car | The title | No
+- Refrigerator | __Nothing__ | Yes
+```
 
 </MultipleChoice>
 
@@ -182,6 +241,17 @@ On January 10, Polar Bank filed a financing statement covering its security inte
 
 Polar Bank's interest attached to the refrigerators when Panda acquired them, under its after-acquired property clause, and was perfected by its January 10 filing. Ordinarily the first to file or perfect wins. A purchase money security interest in inventory can take priority over an earlier perfected interest, but only if it is perfected when the debtor receives the goods and the PMSI holder notifies the earlier secured party. Kodiak filed in time but never sent notice, so the exception does not apply, and Polar Bank, which filed first, has priority.
 
+```drawing
+id: FIG-REG-00656
+# For inventory, filing in time is not enough
+text: Questions in order. Did Polar Bank file first? If no: Kodiak comes first. Had Kodiak filed by June 1, the delivery? If no: Polar Bank comes first. Did Kodiak notify Polar Bank? If no: Polar Bank comes first. At the end: Kodiak would come first.
+fork
+- Did Polar Bank file first? | No > Kodiak comes first
+- Had Kodiak filed by June 1, the delivery? | No > Polar Bank comes first
+- Did Kodiak notify Polar Bank? | No > __Polar Bank comes first__
+- (end) Kodiak would come first
+```
+
 </MultipleChoice>
 
 ## Default {/* #default */}
@@ -202,6 +272,19 @@ Grizzly Inc. owes Polar Bank \$40,000 on a loan secured by its equipment, now wo
   > This is the equipment's value. Redemption is measured by what Grizzly owes, not by what the collateral is worth.
 
 Until the secured party disposes of the collateral, the debtor may redeem it by paying the entire debt plus the secured party's expenses. Polar Bank accelerated the loan, so the entire \$40,000 is due, and its expenses are \$2,500 + \$1,000 = \$3,500. Grizzly must pay \$40,000 + \$3,500 = \$43,500. Redeeming makes sense for Grizzly here, because the equipment is worth \$55,000, more than it must pay.
+
+```drawing
+id: FIG-REG-00657
+# To get it back, Grizzly pays everything, not two months
+text: Bars to compare. What the equipment is worth: $55,000. What redeeming it costs: $43,500: $40,000 (the whole loan) and $3,500 (expenses). The two missed payments: not enough: $6,000.
+stack max=55000 What the equipment is worth
+- gray 55000 $55,000
+stack max=55000 What redeeming it costs: __$43,500__
+- green 40000 $40,000 ;; The whole loan
+- dark 3500 $3,500 ;; Expenses
+stack max=55000 The two missed payments: not enough
+- (hatch) 6000 $6,000
+```
 
 </MultipleChoice>
 
@@ -232,6 +315,26 @@ What total of the petitioning creditors' claims counts toward the \$21,050 minim
   > This counts all of Polar Bank's \$50,000. Only the part of a secured claim above the value of its collateral counts.
 
 Only claims that are unsecured, not contingent, and not subject to a genuine dispute count toward the minimum, and for a secured claim only the part above the collateral's value counts. Polar Bank's claim counts for \$50,000 - \$35,000 = \$15,000, and Grizzly's \$8,000 counts in full. Kodiak's claim is disputed, and Panda's is contingent on a default that has not happened, so neither counts. The total is \$15,000 + \$8,000 = \$23,000, above the \$21,050 minimum. Because Bear has fewer than 12 creditors, even one creditor holding that much could have filed.
+
+```drawing
+id: FIG-REG-00658
+# Which parts of the four claims count
+text: A table. Polar Bank, Its claim: $50,000, with $35,000 secured; Counts: $15,000. Kodiak, Its claim: $9,000, in dispute; Counts: 0. Grizzly, Its claim: $8,000; Counts: 8,000. Panda, Its claim: $5,000, if the other company defaults; Counts: 0. Total, Counts: $23,000.
+table Creditor | Its claim | Counts
+- Polar Bank | $50,000, with $35,000 secured | $15,000
+- Kodiak | $9,000, in dispute | 0
+- Grizzly | $8,000 | 8,000
+- Panda | $5,000, if the other company defaults | 0
+- (total) Total | | __$23,000__
+[phone]
+table Creditor | Its claim | Counts
+- Polar Bank | $50,000 | $15,000
+- Kodiak | Disputed | 0
+- Grizzly | $8,000 | 8,000
+- Panda | Contingent | 0
+- (total) Total | | __$23,000__
+small $35,000 of Polar Bank's claim is secured.
+```
 
 </MultipleChoice>
 

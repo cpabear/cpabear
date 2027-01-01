@@ -27,6 +27,18 @@ Cub Entertainment chooses to restate every material item in its financial statem
 
 AU-C 800 recognizes five special-purpose frameworks: the cash, tax, regulatory, contractual, and other bases. The other basis uses a definite set of logical, reasonable criteria applied to all material items, and statements prepared on a price-level-adjusted basis are the usual example. Cub's basis is not prescribed by a regulator or by the provisions of an agreement, and it is not the basis of its tax return, so it falls in the other-basis category. The bank's receipt of the statements does not make the basis contractual, because the loan agreement sets no accounting rules.
 
+```drawing
+id: FIG-AUD-01476
+# Rule out four bases, and one is left
+text: Questions in order. Is it cash in and cash out? If yes: Cash basis. Is it the basis of the tax return? If yes: Tax basis. Did a regulator prescribe it? If yes: Regulatory basis. Does an agreement set the rules? (No: the bank only wants an audit). If yes: Contractual basis. At the end: Other basis.
+fork
+- Is it cash in and cash out? | Yes > Cash basis
+- Is it the basis of the tax return? | Yes > Tax basis
+- Did a regulator prescribe it? | Yes > Regulatory basis
+- Does an agreement set the rules? ;; No: the bank only wants an audit | Yes > Contractual basis
+- (end) Other basis
+```
+
 </MultipleChoice>
 
 ## Cash Basis {/* #cash-basis */}
@@ -47,6 +59,25 @@ Panda Industries' modified cash basis differs from the cash basis only in capita
   > This starts from the \$700,000 billed, an accrual-basis amount. A modified cash basis reports revenue when cash is collected.
 
 A modified cash basis records revenues when collected and expenses when paid, with a few modest modifications that have substantial support in practice. Panda's one modification is to capitalize equipment and depreciate it, so the \$90,000 purchase becomes an asset and Year 2 bears \$90,000 / 5 = \$18,000 of depreciation. The excess of revenues over expenses is \$640,000 collected - \$410,000 of operating expenses paid - \$18,000 of depreciation = \$212,000. The \$700,000 billed is an accrual amount that the basis does not record.
+
+```drawing
+id: FIG-AUD-01477
+# Only a fifth of the equipment counts this year
+text: A running total: Collected, $640,000; operating expenses paid, minus $410,000; depreciation, minus $18,000; excess, $212,000. The other $72,000 of the $90,000 equipment stays an asset.
+bridge h=360 $
+- (start) Collected | 640000
+- Operating // expenses paid | -410000
+- Depreciation | -18000
+- (total) Excess | 212000
+small The other $72,000 of the $90,000 equipment stays an asset.
+[phone]
+table | Amount
+- Collected | $640,000
+- Operating expenses paid | (410,000)
+- Depreciation | (18,000)
+- (total) Excess | $212,000
+small The other $72,000 of the $90,000 equipment stays an asset.
+```
 
 </MultipleChoice>
 
@@ -69,6 +100,18 @@ Grizzly Inc., an accrual-method C corporation, prepares income tax basis financi
 
 Under the income tax basis, the statements follow the rules of the tax return, and deferred taxes are not recorded. A C corporation's tax-basis statements therefore report income tax expense equal to the tax currently due for the year: \$800,000 × 21% = \$168,000. GAAP would add \$31,500 of deferred tax expense for the temporary difference that MACRS depreciation creates, for a total of \$199,500, but the tax basis uses MACRS in the statements too, so there is no such difference to record. The \$150,000 of estimated payments reduces the tax still owed at year-end, \$168,000 - \$150,000 = \$18,000, not the expense.
 
+```drawing
+id: FIG-AUD-01478
+# The tax basis stops at the tax on this year's income
+text: Bars to compare. Tax basis: $168,000 of expense: $150,000 (already paid) and $18,000 (still owed). GAAP: $199,500 of expense: $168,000 (current tax) and $31,500 (deferred tax).
+stack max=199500 Tax basis: $168,000 of expense
+- gray 150000 $150,000 ;; Already paid
+- green 18000 $18,000 ;; Still owed
+stack max=199500 GAAP: $199,500 of expense
+- gray 168000 $168,000 ;; Current tax
+- dark 31500 $31,500 ;; Deferred tax
+```
+
 </MultipleChoice>
 
 ## Regulatory and Contractual Bases {/* #regulatory-and-contractual-bases */}
@@ -89,6 +132,24 @@ Polar Inc.'s loan agreement requires GAAP financial statements, except that net 
   > This adds the \$150,000 gain back as if it were a loss. Removing a gain that GAAP included in net income reduces net earnings.
 
 A contractual basis follows the financial reporting provisions of an agreement with a third party, here the loan agreement, rather than GAAP. Polar's provisions start from GAAP but leave unrealized gains and losses on equity securities out of net earnings. GAAP net income includes both items, so the gain comes out and the loss goes back in: \$1,200,000 - \$150,000 + \$40,000 = \$1,090,000.
+
+```drawing
+id: FIG-AUD-01479
+# Take the gain out, and put the loss back in
+text: A running total: GAAP net income, $1,200,000; unrealized gain, minus $150,000; unrealized loss, plus $40,000; net earnings, $1,090,000.
+bridge h=360 min=900000 $
+- (start) GAAP // net income | 1200000
+- Unrealized // gain | -150000
+- Unrealized // loss | +40000
+- (total) Net // earnings | 1090000
+small The columns start at $900,000.
+[phone]
+table | Amount
+- GAAP net income | $1,200,000
+- Unrealized gain | (150,000)
+- Unrealized loss | 40,000
+- (total) Net earnings | $1,090,000
+```
 
 </MultipleChoice>
 

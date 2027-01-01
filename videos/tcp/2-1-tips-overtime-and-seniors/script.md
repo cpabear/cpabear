@@ -145,30 +145,6 @@ text @j On a joint return, ==@j+0.8 double each "shrinks above"== amount
 
 Here they are together. These amounts don't go up with inflation, so they're fair game on the exam. [r1] Tips, up to $25,000, and that's for the whole return. [r2] Overtime, but only the extra half. [r3] The car loan, which goes in steps, so part of a thousand counts as a whole one. [r4] And $6,000 for each person who's 65 or older. [j] For a joint return, double the income where they start to shrink. Take them off after AGI, whether or not you itemize. And they only lower the income tax.
 
-## One from the book (question)
-
-Try this one, from the practice set. It's a joint return, and one of them is 67. Check two things before you start: who qualifies, and where the slide begins. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# One deduction, and one slide
-[left 54]
-table Sam and Pat in 2026 | Amount
-- @a Sam, 67 | $6,000
-- @b Pat, 62 | 0
-- @c 6% of the $30,000 over $150,000 | (1,800)
-- (total) @d Senior deduction | $4,200
-[right]
-answers
-- @x0 $0 ;; Starts the slide at $75,000
-- @ok $4,200
-- @x6 $6,000 ;; Skips the slide
-- @x8 $8,400 ;; Counts Pat, too
-```
-
-[a] Sam is 67, so that's $6,000. [b] Pat is 62, and gets nothing. [c] It's a joint return, so the slide begins at $150,000. They're $30,000 over, and 6% of that is $1,800. [d] [ok] So they deduct $4,200. Now the others. [x0] If you got zero, you started at $75,000, and that's for a single person. [x6] $6,000 is right about Sam, but it forgets their income. [x8] And $8,400 gives Pat a deduction, too, three years too soon.
-
 ## Where to go next (outro)
 
 [links] So everybody in that booth was partly right. [next] In the next video, we'll take just one more dollar of income, and see how much of it is really left. Because of slides like these, it's often less than you'd think.

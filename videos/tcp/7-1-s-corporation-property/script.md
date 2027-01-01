@@ -170,32 +170,6 @@ image section-351-control 1:1 w=360
 
 So here's how it goes. [r1] Property goes in [r1b] with no gain, if the owners who put it in have 80% control. [r2] Subtract a mortgage, [r2b] and if that would take you below zero, the extra is a gain. [r3] When something comes out that's worth more than its basis, [r3b] the gain passes through, and it goes into stock basis first. [r4] Then take off [r4b] what the property is worth. [r5] And if it's worth less, [r5b] nobody gets the loss, so sell it instead.
 
-## One from the book (question)
-
-Now one from the book. This time it's Polar, and two things come out on the same day. One has gone up, and one has gone down. Watch how you treat each of them. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# One gain counts, and one loss does not
-[left 54]
-table Jordan's stock basis | Amount
-- @a1 Before | $100,000
-- @a2 Gain on the land | 60,000
-- @a3 Loss on the equipment | 0
-- @a4 Value of the land | (90,000)
-- @a5 Value of the equipment | (20,000)
-- (total) @a6 After | $50,000
-[right]
-answers
-- @x0 $0 ;; Leaves out the gain
-- @x2 $20,000 ;; Takes off the loss
-- @ok $50,000
-- @x8 $80,000 ;; Uses basis, not value
-```
-
-[a1] Jordan starts at $100,000. [a2] The land is worth $90,000, with a basis of 30,000. So there's a $60,000 gain, and it goes in first. [a3] The equipment lost $30,000, and that counts for nothing. [a4] Then take off what they're worth. $90,000 for the land, [a5] and $20,000 for the equipment. [a6] That's $50,000. [ok] Now the wrong answers. [x0] Zero forgets the gain on the land. Then $110,000 comes out of $100,000, and nothing's left. [x2] $20,000 lets the loss through. [x8] And $80,000 takes the property out at Polar's basis. That's how a partnership does it.
-
 ## Where to go next (outro)
 
 [links] So the land went in for free, and the forklift is what cost Cole. [next] In the next video, somebody sells their stock in the middle of the year, and the income hasn't stopped coming in. So who pays tax on it? [date] Have an answer ready.

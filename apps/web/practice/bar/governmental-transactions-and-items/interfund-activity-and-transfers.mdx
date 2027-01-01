@@ -27,6 +27,19 @@ Bear City's motor pool is an internal service fund, and its transit system is an
 
 GASB 34 sorts interfund activity into two groups. Reciprocal activity, the internal equivalent of an exchange, is interfund loans and interfund services provided and used. Nonreciprocal activity, the internal equivalent of a nonexchange, is interfund transfers and interfund reimbursements. The motor pool's billing is a sale of services, so it is reciprocal: the motor pool reports revenue and the general fund an expenditure. The payment to the debt service fund and the part of the loan that will never be repaid are transfers, and the transit fund's repayment is a reimbursement.
 
+```drawing
+id: FIG-BAR-01256
+# Two kinds go both ways, and two go one way
+text: Reciprocal: both sides give: Loans; Services, such as the motor pool's. Nonreciprocal: one side gives: Transfers; Reimbursements.
+buckets
+- Reciprocal: both sides give
+  - Loans
+  - __Services__, such as // the motor pool's
+- Nonreciprocal: one side gives
+  - Transfers
+  - Reimbursements
+```
+
 </MultipleChoice>
 
 ## Interfund Loans {/* #interfund-loans */}
@@ -78,6 +91,15 @@ During Year 2, Bear City's police station capital projects fund issued \$4,000,0
 
 A governmental fund reports what it borrows from investors and what it borrows from another fund differently. The bond proceeds are an other financing source, and the bonds themselves are general long-term debt, reported in the government-wide statements rather than in the fund. The advance is an interfund loan, so the capital projects fund records a liability, an advance from the general fund, and keeps it on its balance sheet until it is repaid. The fund's liabilities for the borrowings are \$1,000,000. The construction spending and the interest earned affect fund balance, not these liabilities.
 
+```drawing
+id: FIG-BAR-01257
+# The fund owes only what another fund lent it
+text: A bar. The $5,000,000 borrowed for the police station: $4,000,000 of bonds (a liability only government-wide) and $1,000,000 (the fund's liability).
+stack max=5000000 The $5,000,000 borrowed for the police station
+- gray 4000000 $4,000,000 of bonds ;; A liability only government-wide
+- green 1000000 $1,000,000 ;; The fund's liability
+```
+
 </MultipleChoice>
 
 ## Interfund Services Provided and Used {/* #interfund-services-provided-and-used */}
@@ -108,6 +130,17 @@ What amount should the water utility report as operating expenses for these item
 
 Interfund services provided and used are reported as revenue by the seller and as an expense by a proprietary fund that buys them, just as if the seller were an outsider. The utility's operating expenses for these items are \$60,000 + \$90,000 = \$150,000. The \$200,000 subsidy is a transfer, reported among the utility's noncapital subsidies, and the \$100,000 repayment reduces the liability due to the general fund.
 
+```drawing
+id: FIG-BAR-01258
+# A third of what went out paid for services
+text: A bar. The water utility's $450,000 to other funds: $60,000 (billing), $90,000 (trucks), $200,000 (subsidy: a transfer) and $100,000 (loan repaid).
+stack max=450000 The water utility's $450,000 to other funds
+- green 60000 $60,000 ;; Billing
+- green 90000 $90,000 ;; Trucks
+- gray 200000 $200,000 ;; Subsidy: a transfer
+- gray 100000 $100,000 ;; Loan repaid
+```
+
 </MultipleChoice>
 
 ## Payments in Lieu of Taxes {/* #payments-in-lieu-of-taxes */}
@@ -135,6 +168,19 @@ What amount should the electric utility report as noncapital subsidies for these
   > This treats every payment to the general fund as a transfer. The \$180,000 approximates the value of the services the utility receives, so it is an interfund service, reported as an operating expense.
 
 A payment from a utility to the general fund is an interfund service when it is reasonably equivalent in value to the general government services the utility receives, and a transfer when it is not. The name does not decide the treatment. The \$400,000 payment in lieu of taxes is set to support the general fund's budget, so it is a transfer: a transfer in for the general fund and, under GASB 103, a noncapital subsidy provided by the utility. The \$180,000 approximates the value of the services received, so it is an operating expense of the utility and revenue of the general fund.
+
+```drawing
+id: FIG-BAR-01259
+# What the payment buys decides, not its name
+text: For the city's services: $180,000, about what they are worth; Operating expense. To balance the budget: $400,000, "in lieu of taxes"; Noncapital subsidy.
+buckets
+- For the city's services
+  - $180,000, about what // they are worth
+  - Operating expense
+- To balance the budget
+  - $400,000, "in lieu // of taxes"
+  - __Noncapital subsidy__
+```
 
 </MultipleChoice>
 
@@ -167,6 +213,18 @@ What amount should the convention center fund report as operating income (loss) 
 
 In a proprietary fund, interfund services are operating revenue of the seller, while transfers are reported below operating income under GASB 103: as noncapital subsidies, or with the other nonoperating revenues if restricted for capital assets. Operating revenues are \$1,500,000 + \$50,000 = \$1,550,000, and the operating loss is \$1,550,000 - \$1,900,000 = (\$350,000). The \$400,000 operating subsidy follows among the noncapital subsidies, and the \$600,000 for the renovation is reported with the other nonoperating revenues.
 
+```drawing
+id: FIG-BAR-01260
+# Both transfers come in below the operating loss
+text: A table. Rentals, the city's events included: $1,550,000. Operating expenses: (1,900,000). Operating loss: ($350,000). Noncapital subsidy: 400,000. For the exhibit hall: 600,000.
+table The convention center's Year 2 | Amount
+- Rentals, the city's events included | $1,550,000
+- Operating expenses | (1,900,000)
+- (total) Operating loss | __($350,000)__
+- Noncapital subsidy | 400,000
+- For the exhibit hall | 600,000
+```
+
 </MultipleChoice>
 
 ## Interfund Reimbursements {/* #interfund-reimbursements */}
@@ -188,6 +246,21 @@ In Year 2, Bear City's general fund paid \$80,000 of salaries for a special reve
 
 A reimbursement repays the fund that paid for an expenditure belonging to another fund. It is not reported as interfund activity: the paying fund reduces its expenditures, and the responsible fund records them. The general fund's expenditures become \$5,000,000 - \$80,000 = \$4,920,000, and the special revenue fund's become \$600,000 + \$80,000 = \$680,000. The \$150,000 transfer is an other financing use of the general fund and an other financing source of the special revenue fund, so it changes neither fund's expenditures.
 
+```drawing
+id: FIG-BAR-01261
+# The $80,000 moves to the fund that owed it
+text: A table. Before the repayment, General fund: $5,000,000; Special revenue fund: $600,000. The salaries, General fund: (80,000); Special revenue fund: 80,000. Reported, General fund: $4,920,000; Special revenue fund: $680,000.
+table Expenditures | General fund | Special revenue fund
+- Before the repayment | $5,000,000 | $600,000
+- The salaries | (80,000) | 80,000
+- (total) Reported | $4,920,000 | $680,000
+[phone]
+table Expenditures | General | Special revenue
+- Before | $5,000,000 | $600,000
+- The salaries | (80,000) | 80,000
+- (total) Reported | $4,920,000 | $680,000
+```
+
 </MultipleChoice>
 
 ## Nonroutine Transfers and Note Disclosures {/* #nonroutine-transfers-and-note-disclosures */}
@@ -208,6 +281,16 @@ Bear City's general fund has advanced its transit fund \$600,000, repayable \$10
   > This is every interfund receivable the general fund carried before the council's determination. The notes show the balances by fund, but this disclosure covers only the amounts not expected to be repaid within one year.
 
 GASB 38 requires the notes to disclose the amount of interfund balances not expected to be repaid within one year of the statement date. First, the \$200,000 that will never be repaid is not really a loan: it is reported as a transfer from the general fund to the transit fund, and the advance is reduced to \$400,000. Of that, \$100,000 is due on June 30, Year 3, within one year. The remaining \$300,000, due in Years 4 through 6, is the amount disclosed. The water utility's \$50,000 is due in March, Year 3, also within one year.
+
+```drawing
+id: FIG-BAR-01262
+# Take out what will never be repaid, then the next year's
+text: A bar. The $600,000 advanced to the transit fund: $200,000, never (a transfer), $100,000 (June, Year 3) and $300,000, Years 4 to 6 (disclosed).
+stack max=600000 The $600,000 advanced to the transit fund
+- dark 200000 $200,000, never ;; A transfer
+- gray 100000 $100,000 ;; June, Year 3
+- green 300000 $300,000, Years 4 to 6 ;; Disclosed
+```
 
 </MultipleChoice>
 
@@ -270,5 +353,24 @@ What amount should Bear City report on the transfers line for business-type acti
   > Transfers in from the general fund to the garage fund (\$300,000) and the transit fund (\$200,000), less the electric utility's transfer to the general fund (\$150,000).
 
 An internal service fund whose main participants are enterprise funds is reported in the business-type activities column, so its transfers with enterprise funds are eliminated there, and its transfers with governmental funds cross the columns. Three transfers cross: \$300,000 + \$200,000 in from the general fund, less \$150,000 out to it, for \$350,000 on the transfers line for business-type activities and (\$350,000) for governmental activities. The water utility's transfer to the garage fund is eliminated within business-type activities, and the transfer to the debt service fund within governmental activities.
+
+```drawing
+id: FIG-BAR-01263
+# Three transfers cross into the utilities' column
+text: A running total: To the garage fund, $300,000; to the transit fund, plus $200,000; from the electric utility, minus $150,000; transfers, $350,000. All three are with the general fund.
+bridge h=360 $
+- (start) To the // garage fund | 300000
+- To the // transit fund | +200000
+- From the // electric utility | -150000
+- (total) Transfers | 350000
+small All three are with the general fund.
+[phone]
+table | Amount
+- To the garage fund | $300,000
+- To the transit fund | 200,000
+- From the electric utility | (150,000)
+- (total) Transfers | $350,000
+small All three are with the general fund.
+```
 
 </MultipleChoice>

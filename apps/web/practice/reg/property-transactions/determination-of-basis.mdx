@@ -121,6 +121,16 @@ In 2019, Sarah's uncle bought shares of Grizzly Inc. stock for \$50,000. In Octo
 
 When gifted property is worth less than the donor's basis at the date of the gift, the donee's basis depends on the sale price. Sarah sold for \$56,000, more than her uncle's \$50,000 basis, so she uses his basis and recognizes a gain of \$56,000 - \$50,000 = \$6,000. The holding period follows the basis used: because she uses the donor's basis, his holding period, which began in 2019, tacks on, and the gain is long-term even though Sarah held the shares for only five months. Had she sold for less than \$32,000, she would have used that value to compute a loss, with a holding period starting on the date of the gift.
 
+```drawing
+id: FIG-REG-00433
+# Sarah's price picks the basis and the holding period
+text: Questions in order. Did she sell for more than $32,000? If no: A loss, and her own 5 months. Did she sell for more than $50,000? If no: No gain or loss. At the end: A $6,000 gain, with his years.
+fork
+- Did she sell for more than $32,000? | No > A loss, and her own 5 months
+- Did she sell for more than $50,000? | No > No gain or loss
+- (end) A $6,000 gain, with his years
+```
+
 </MultipleChoice>
 
 ## Transfers Between Spouses {/* #transfers-between-spouses */}
@@ -162,6 +172,16 @@ Jordan's father died in February 2026 owning land he had bought for \$250,000 an
   > With the election, the land is valued 6 months after death, because the estate still held it then.
 
 Inherited property generally takes a basis equal to its fair market value at the date of death. An executor may elect the alternate valuation date only if the election reduces both the value of the gross estate and the estate tax, as it does here because of the stock's decline, and the election then applies to all of the estate's property. Each asset is valued at the earlier of 6 months after death or the date it is distributed or sold. The estate still held the land 6 months after the death, so the land is valued then, at \$450,000, and that is Jordan's basis, even though the land was worth less at the date of death. His holding period is long-term.
+
+```drawing
+id: FIG-REG-00435
+# Six months come before the distribution
+text: A timeline. The death: $400,000. Month 6: $450,000. Month 9: Distributed at $430,000.
+timeline 0..9
+- 0 w=420 The death ;; $400,000
+- 6 w=420 __Month 6__ ;; $450,000
+- 9 w=420 Month 9 ;; Distributed at $430,000
+```
 
 </MultipleChoice>
 
@@ -205,6 +225,20 @@ In 2022, Taylor bought 100 shares of Grizzly Inc. stock for \$9,000. On November
 
 Taylor's sale produced a loss of \$9,000 - \$5,000 = \$4,000. Because she bought substantially identical stock within 30 days before the sale, the sale is a wash sale, and the loss is disallowed. It is not lost: it is added to the basis of the replacement shares, \$5,200 + \$4,000 = \$9,200, and the holding period of the shares sold, which began in 2022, tacks on to the new shares. When Taylor later sells them, the deferred loss reduces her gain or increases her loss.
 
+```drawing
+id: FIG-REG-00437
+# The 30 days run backward too
+text: A timeline. November 5. November 20: Buys for $5,200. December 5: Sells at a $4,000 loss. January 4. A period: 30 days before. A period: 30 days after. The loss joins the price of the new shares: a $9,200 basis.
+timeline -30..30
+- -30 w=340 November 5
+- -15 w=340 __November 20__ ;; Buys for $5,200
+- 0 w=340 December 5 ;; Sells at a $4,000 loss
+- 30 w=340 January 4
+- span gray -30..0 30 days before
+- span gray 0..30 30 days after
+small The loss joins the price of the new shares: a $9,200 basis.
+```
+
 </MultipleChoice>
 
 ## Property Converted from Personal to Business Use {/* #property-converted-from-personal-to-business-use */}
@@ -225,6 +259,17 @@ In 2017, Marcus bought a home; the building portion cost \$280,000. In 2023, he 
   > This uses the basis for a loss, \$215,000, to compute a gain. A gain is computed from the \$255,000 basis for a gain, and the price is below it.
 
 When personal-use property is converted to rental use, its basis for a later sale depends on the result. The basis for a gain is the adjusted basis at conversion less depreciation taken after conversion: \$280,000 - \$25,000 = \$255,000. The basis for a loss is the lesser of adjusted basis or fair market value at conversion, less the same depreciation: \$240,000 - \$25,000 = \$215,000. Marcus's \$235,000 price is below the basis for a gain, so there is no gain, and above the basis for a loss, so there is no loss. The \$40,000 decline in value while the home was his residence is never deducted.
+
+```drawing
+id: FIG-REG-00438
+# Marcus's price falls between his two bases
+text: A timeline. $215,000: Basis for a loss. $235,000: The price. $255,000: Basis for a gain. A period: No gain and no loss.
+timeline 205..265 pad=40
+- 215 w=360 $215,000 ;; Basis for a loss
+- 235 ^ w=360 __$235,000__ ;; The price
+- 255 w=360 $255,000 ;; Basis for a gain
+- span gray 215..255 No gain and no loss
+```
 
 </MultipleChoice>
 
@@ -256,6 +301,19 @@ What is Bear's basis in the printing equipment?
   > This gives the equipment its full fair market value. After Classes I through IV take \$220,000, only \$280,000 of the price is left for the equipment.
 
 Under the residual method, the price is assigned to the assets class by class, in a fixed order, and no asset receives more than its fair market value. Bear assigns \$40,000 to cash (Class I), \$60,000 to the receivables (Class III), and \$120,000 to inventory (Class IV), \$220,000 in all. The remaining \$500,000 - \$220,000 = \$280,000 goes to Class V, the equipment, which is less than its \$320,000 value, so nothing is left for the customer list in Class VI or for goodwill. The equipment's basis is the \$280,000 allocated to it, and the seller's basis matters only to the seller.
+
+```drawing
+id: FIG-REG-00439
+# The money runs out at the equipment
+text: Bars to compare. What the assets are worth: $600,000: $220,000 (first in line), $320,000 (equipment) and $60,000 (list). What Bear pays: $500,000: $220,000 (paid for in full) and $280,000 (equipment gets what is left).
+stack max=600000 What the assets are worth: $600,000
+- gray 220000 $220,000 ;; First in line
+- gray 320000 $320,000 ;; Equipment
+- gray 60000 $60,000 ;; List
+stack max=600000 What Bear pays: $500,000
+- gray 220000 $220,000 ;; Paid for in full
+- green 280000 __$280,000__ ;; Equipment gets what is left
+```
 
 </MultipleChoice>
 

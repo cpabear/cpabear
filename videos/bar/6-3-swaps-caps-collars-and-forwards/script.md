@@ -3,7 +3,6 @@ number: 6.3
 title: Fix it, cap it, // or lock it in
 subtitle: Every hedge has a price, even the free ones
 bear: biplane
-question: MCQ-BAR-01460
 links: Risk Management: the chapter, its practice questions, and a simulation
 ---
 
@@ -181,30 +180,6 @@ image city-bond 1:1 w=360
 ```
 
 So, when you see one of these, ask what it takes from you. [r1] A swap and a forward don't charge you anything, but they take the good outcomes along with the bad. [r2] A cap and an option charge a premium, and you keep the good outcomes. [r3] A collar is in between. It takes some of the good ones, and it doesn't charge a premium. [r4] And before any of that, work out how much is really at risk, and which direction would hurt you.
-
-## One from the book (question)
-
-Now one from the book. Sloth Security has customers in Japan, and suppliers in Japan. Look closely at which side is bigger. It's not like Grizzly. Then you need two things, an amount and a direction. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Sloth will need yen, so it buys them
-[left 52]
-table In 90 days | Yen
-- @a Customers pay Sloth | ¥200,000,000
-- @b Suppliers get paid | (350,000,000)
-- (total) @c Net liability | (¥150,000,000)
-note @d What hurts? ;; A stronger yen, so set the price now
-[right]
-answers
-- @ok Buy ¥150,000,000 forward
-- @x1 Buy ¥350,000,000 forward ;; Ignores the yen coming in
-- @x2 Sell ¥150,000,000 forward ;; The wrong direction
-- @x3 Sell ¥200,000,000 forward ;; Hedges the smaller side
-```
-
-Net it first. [a] 200 million yen is coming in, [b] and 350 million is going out. [c] So Sloth will be short 150 million yen. That's a net liability. [d] What would hurt it? If the yen gets stronger, those yen cost more dollars. So it wants to set the price today. [ok] It buys 150 million yen forward. [x1] If you bought 350 million, you forgot that Sloth's customers are bringing 200 million of it. [x2] If you sold 150 million, you had the right amount, but Sloth doesn't have extra yen to sell. It needs them. [x3] And selling 200 million covers what's coming in, and leaves all 350 million of the payables open. By the way, you never needed the exchange rate.
 
 ## Where to go next (outro)
 

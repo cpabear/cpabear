@@ -3,7 +3,6 @@ number: 10.3
 title: Three currencies: the books, // the business, and the report
 subtitle: Which one do you measure a foreign subsidiary in?
 bear: globe
-question: MCQ-BAR-00656
 ---
 
 ## Three currencies, one company (hook)
@@ -147,26 +146,6 @@ recap
 ```
 
 So when a question gives you a foreign subsidiary, don't start with an exchange rate. [r1] Start by asking what the business runs on. [r2] If the books are in a different currency, remeasure them, and that goes to net income. [r3] If the report is in a different one, translate, and that goes to OCI. [r4] And if prices have doubled in three years, go straight to the reporting currency, and remeasure.
-
-## Name the currency (question)
-
-Here's one from the book. It's a Canadian subsidiary with a U.S. parent. You just have to say which description fits its functional currency. All four of them sound reasonable. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Each choice describes something, but only one is it
-[left 64]
-answers
-- @ok The currency in which it mainly generates and spends cash
-- @x1 The currency in which it keeps its books ;; The local currency
-- @x2 The currency in which Bear Co. presents its consolidated statements ;; The reporting currency
-- @x3 The currency in which most of its borrowings are denominated ;; One sign out of six
-[right]
-image working-capital-pipes 1:1 w=400
-```
-
-[ok] It's the one that it mainly earns and spends. That's the business. [x1] The currency of its books is the local currency. For a Canadian company, that's often the same one, but it doesn't have to be. [x2] The currency of the consolidated statements is the reporting currency. [x3] And the currency that it borrows in is just one of the signs. If you picked that, you let one fact decide for you.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 11.8
 title: Polar's draft description, marked up
 subtitle: Nine criteria, and one line at a time
 bear: checklist
-question: MCQ-ISC-00671
 ---
 
 ## It all sounds fine (hook)
@@ -227,30 +226,6 @@ image dark-office 1:1 w=360
 ```
 
 Let's put it together. [r1] If nobody can check a line, it's advertising, so it goes. [r2] If a control exists only in a policy, it goes too. [r3] Ask who else the service depends on. That's how you find the vendors, the customers' part, and the support desk. [r4] Ask what happened during the year, and go and look at the logs yourself. [r5] And if the job was given to somebody else, the criterion still applies.
-
-## One from the book (question)
-
-Here's one from the chapters. This time it's Bear, and its payroll system. Take each line, and put the first question to it: could anybody check this? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which line can nobody check?
-[left 40]
-list
-- @k1 Parts that do not exist
-- @k2 Controls nobody performs
-- @k3 Claims nobody can check
-image two-key-encryption 1:1 w=260
-[right]
-answers
-- @x1 Payroll data is encrypted at rest using keys managed by the security team ;; Look at the settings
-- @x2 The billing system that invoices clients is outside the system boundaries ;; A clear boundary is what DC3 wants
-- @x3 Client user accounts are locked after five failed sign-in attempts ;; Try it and see
-- @ok Bear Co.'s payroll platform is the most secure in the industry
-```
-
-There are three things that spoil a description by themselves. [k1] Parts of the system that don't exist, [k2] controls that nobody performs, [k3] and claims that nobody can check. [x1] Encryption at rest? You can look at the settings, and see who manages the keys. [x2] Billing outside the system? That's fine. Saying it clearly is what {DC3|D C three} asks for. [x3] Accounts that lock after five tries? Sit down and try it. [ok] But "the most secure in the industry"? There's no test for that. That's the answer, and it has to come out.
 
 ## Where to go next (outro)
 

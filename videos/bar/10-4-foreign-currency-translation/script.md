@@ -3,7 +3,6 @@ number: 10.4
 title: Translating a subsidiary, // line by line
 subtitle: Four kinds of rates, and the number that makes them balance
 bear: journal
-question: MCQ-BAR-00446
 links: Foreign Currency Translation: the chapter, practice questions, and a simulation
 ---
 
@@ -170,31 +169,6 @@ recap
 ```
 
 Here's a mistake that feels good. Put $1.10 on everything, equity too, and it all balances. The adjustment is gone. But that's how you know it's wrong. So, one more time. [r1] What it has and owes gets today's rate. [r2] What it earned gets the average. [r3] Stock and dividends get the rate on their own day. [r4] Retained earnings gets carried forward. [r5] And whatever's missing goes to OCI.
-
-## The euro goes up (question)
-
-Here's one from the book. It's a German subsidiary, and this time the euro goes up. It broke even and paid no dividends, so you only need one line of what we just did. You're looking for this year's translation adjustment. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only the net assets are exposed
-[left 52]
-table
-- @a Assets | €16,000,000
-- @b Less liabilities | (6,000,000)
-- (total) @c Net assets, all year | €10,000,000
-- @d The euro went up | $0.04
-- (total) @e Gain in OCI | $400,000
-[right]
-answers
-- @x1 ($400,000) ;; Right size, wrong direction
-- @x2 $0 ;; Waits for a sale
-- @ok $400,000
-- @x3 $640,000 ;; Only the assets
-```
-
-[a] It has 16 million euros of assets, [b] and it owes 6 million. [c] So 10 million euros of net assets, and nothing changed that all year. [d] Each one is worth 4 cents more. [e] [ok] That's $400,000, and it's a gain, because the euro went up. [x1] If you got a negative 400, stop and ask yourself what you'd rather hold when the euro goes up. Euros. [x2] Zero is for people who wait for a sale. You report it every year. [x3] And 640 uses all 16 million of assets. It owes euros too, and those cost more now.
 
 ## Where to go next (outro)
 

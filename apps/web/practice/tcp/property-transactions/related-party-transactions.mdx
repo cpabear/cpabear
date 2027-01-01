@@ -35,6 +35,17 @@ Ellis also has \$90,000 of capital gains from other sales in 2026. What total lo
 
 An individual and a corporation are related under §267(b) only when the individual owns more than 50% of the value of the corporation's stock, directly or constructively. Ellis's common stock is worth \$360,000 of the \$800,000 total, or 45%, so he and Bear are not related even though he controls every vote, and his \$40,000 loss is recognized. His granddaughter is a lineal descendant, so the \$12,000 loss on that sale is disallowed. His wife's brother is an in-law, not family, so the \$8,000 loss is recognized. Ellis recognizes \$40,000 + \$8,000 = \$48,000.
 
+```drawing
+id: FIG-TCP-01140
+# Ellis has every vote but less than half the value
+text: Bars to compare. Votes: 100% (Ellis's common stock). Value: $800,000: 45% (common stock: $360,000) and 55% (preferred stock: $440,000).
+stack max=100 Votes
+- dark 100 100% ;; Ellis's common stock
+stack max=100 Value: $800,000
+- green 45 45% ;; Common stock: $360,000
+- gray 55 55% ;; Preferred stock: $440,000
+```
+
 </MultipleChoice>
 
 ## The Matching Rule for S Corporations {/* #the-matching-rule-for-s-corporations */}
@@ -85,6 +96,16 @@ Riley owns a 35% capital and profits interest in Kodiak Partners and a 40% inter
   > This deducts the loss and also gives Grizzly Kodiak's basis, counting the \$60,000 twice. The loss is disallowed, and Grizzly's basis is its cost.
 
 Under §707(b), a loss on a sale between two partnerships in which the same persons own more than 50% of the capital or profits interests is disallowed, and interests owned constructively count. Riley is treated as owning her husband's interests, so she owns 35% + 20% = 55% of Kodiak and 40% + 15% = 55% of Grizzly. Kodiak's \$60,000 loss (\$190,000 - \$250,000) is disallowed. Grizzly's basis is its \$190,000 cost, and if it later sells the land at a gain, Kodiak's disallowed loss can reduce that gain.
+
+```drawing
+id: FIG-TCP-01141
+# Together, the couple controls both sides of the sale
+text: A table. Riley, Kodiak: 35%; Grizzly: 40%. Sam, Riley's husband, Kodiak: 20%; Grizzly: 15%. Riley's total, Kodiak: 55%; Grizzly: 55%.
+table Interest in | Kodiak | Grizzly
+- Riley | 35% | 40%
+- Sam, Riley's husband | 20% | 15%
+- (total) Riley's total | 55% | 55%
+```
 
 </MultipleChoice>
 
@@ -180,6 +201,17 @@ Avery owns 70% of the stock of Polar Inc. Polar owns 60% of the stock of Cub Ent
 
 For entity attribution, multiply through the chain: Polar is treated as owning 60% × 75% = 45% of Sloth Security, and Avery as owning 70% of that, or 31.5%. Family attribution then adds all of Ellis's 20%, not a proportion of it, for 51.5%. Because that is more than 50%, Avery and Sloth Security are related parties, and a loss on a sale between them would be disallowed.
 
+```drawing
+id: FIG-TCP-01142
+# Each step of the chain shrinks the share
+text: Columns. Cub owns: 75%. Polar's 60% of that: 45%. Avery's 70% of that: 31.5%. Her husband's 20% counts in full, so Avery's total is 51.5%.
+columns h=360 %
+- gray Cub // owns | 75%
+- gray Polar's 60% // of that | 45%
+- green Avery's 70% // of that | 31.5%
+small Her husband's 20% counts in full, so Avery's total is 51.5%.
+```
+
 </MultipleChoice>
 
 ## The Basic Rule {/* #the-basic-rule */}
@@ -230,6 +262,23 @@ What net gain or (loss) does Grizzly recognize on the three sales in 2027?
 
 Each parcel is handled separately, and each falls in a different one of the three outcomes. North: the \$25,000 realized gain (\$70,000 - \$45,000) exceeds Drew's \$15,000 disallowed loss, so Grizzly recognizes \$10,000. South: the \$12,000 realized gain (\$62,000 - \$50,000) is less than the \$30,000 disallowed loss, so Grizzly recognizes no gain and no loss, and the other \$18,000 is gone. West: Grizzly recognizes its own \$8,000 loss (\$27,000 - \$35,000), and Drew's \$5,000 disallowed loss provides no benefit. The net is \$10,000 - \$8,000 = \$2,000.
 
+```drawing
+id: FIG-TCP-01143
+# Drew's old loss can cover a gain but never add to a loss
+text: A table. North, Grizzly's result: $25,000; Drew's old loss: $15,000; Reported: $10,000. South, Grizzly's result: 12,000; Drew's old loss: 30,000; Reported: 0. West, Grizzly's result: (8,000); Drew's old loss: 5,000; Reported: (8,000). Net, Reported: $2,000.
+table Parcel | Grizzly's result | Drew's old loss | Reported
+- North | $25,000 | $15,000 | $10,000
+- South | 12,000 | 30,000 | 0
+- West | (8,000) | 5,000 | (8,000)
+- (total) Net | | | $2,000
+[phone]
+table Parcel | Result | Old loss | Reported
+- North | $25,000 | $15,000 | $10,000
+- South | 12,000 | 30,000 | 0
+- West | (8,000) | 5,000 | (8,000)
+- (total) Net | | | $2,000
+```
+
 </MultipleChoice>
 
 ## Sales Between Spouses {/* #sales-between-spouses */}
@@ -272,6 +321,16 @@ In 2027, Morgan sells Bear Co., which he owns entirely, a mountain cabin and its
 
 Section 1239 applies when property is sold at a gain between related persons and is depreciable in the buyer's hands. Morgan owns all of Bear's stock, so Bear is his controlled entity. To Morgan the cabin was a personal-use capital asset, but the test looks at the buyer, and Bear will depreciate it, so all of the \$300,000 - \$180,000 = \$120,000 gain on the cabin is ordinary income. The land's \$100,000 - \$60,000 = \$40,000 gain stays long-term capital gain, because land is not depreciable. Bear bought the cabin in a taxable sale, so its basis is its \$300,000 cost.
 
+```drawing
+id: FIG-TCP-01144
+# What Bear will do with the property decides
+text: A table. Gain, Cabin: $120,000; Land: $40,000. Will Bear depreciate it?, Cabin: Yes; Land: No. Kind of gain, Cabin: Ordinary; Land: Capital.
+table | Cabin | Land
+- Gain | $120,000 | $40,000
+- Will Bear depreciate it? | Yes | No
+- (total) Kind of gain | Ordinary | Capital
+```
+
 </MultipleChoice>
 
 ## Related Persons Under §1239 {/* #related-persons-under-1239 */}
@@ -301,6 +360,19 @@ What amounts of Drew's gains on Machine A and Machine B are Section 1231 gain, r
 
 Machine A's adjusted basis is \$40,000 - \$25,000 = \$15,000, so its gain is \$30,000. A sister is family under §267 but not a related person under §1239, which has no family category, so the normal rules apply: §1245 recaptures \$25,000 as ordinary income, and the other \$5,000 is §1231 gain. Machine B's adjusted basis is \$60,000 - \$40,000 = \$20,000, so its gain is \$50,000. Section 1239 measures control with the §267(c) attribution rules, which count a sibling's stock, so Drew owns 30% + 25% = 55% of Polar. Polar is his controlled entity and will depreciate the machine, so all \$50,000 is ordinary income and none of it is §1231 gain.
 
+```drawing
+id: FIG-TCP-01145
+# Selling to Polar costs Drew the Section 1231 gain
+text: Bars to compare. Machine A, sold to Blake for $45,000: $15,000 (basis), $25,000 (ordinary) and $5,000 (Section 1231). Machine B, sold to Polar for $70,000: $20,000 (basis) and $50,000 (all ordinary).
+stack max=70000 Machine A, sold to Blake for $45,000
+- gray 15000 $15,000 ;; Basis
+- dark 25000 $25,000 ;; Ordinary
+- green 5000 $5,000 ;; Section // 1231
+stack max=70000 Machine B, sold to Polar for $70,000
+- gray 20000 $20,000 ;; Basis
+- dark 50000 $50,000 ;; All ordinary
+```
+
 </MultipleChoice>
 
 ## Applicable Federal Rates {/* #applicable-federal-rates */}
@@ -322,6 +394,20 @@ On January 1, 2027, Grizzly Inc. makes four interest-free loans, one to each of 
 
 The IRS publishes AFRs monthly in three categories: short-term for a term of 3 years or less, mid-term for more than 3 years up to 9 years, and long-term for more than 9 years. A demand loan, payable whenever the lender asks, has no fixed term and uses the short-term rate. Only the 9-year term loan falls in the mid-term range. The boundaries themselves belong to the lower category: a 3-year term is short-term, and a 9-year term is mid-term.
 
+```drawing
+id: FIG-TCP-01146
+# A loan due in exactly 9 years still takes the mid-term rate
+text: A timeline. Loan made. 3 years. 9 years. A period: Short-term. A period: Mid-term. A period: Long-term. A demand loan has no due date and takes the short-term rate.
+timeline 0..14
+- 0 w=300 Loan made
+- 3 w=300 3 years
+- 9 w=300 __9 years__
+- span gray 0..3 Short-term
+- span green 3..9 Mid-term
+- span gray 9..14 Long-term
+small A demand loan has no due date and takes the short-term rate.
+```
+
 </MultipleChoice>
 
 ## Below-Market Loans (IRC §7872) {/* #below-market-loans-irc-7872 */}
@@ -342,6 +428,15 @@ On July 1, 2027, Kodiak Corp., a C corporation with ample earnings and profits, 
   > This computes a full year of forgone interest. The loan was outstanding only for the last 6 months of 2027.
 
 A corporation-to-shareholder demand loan of more than \$10,000 at less than the AFR is recast for each period it is outstanding. The forgone interest is the interest at the short-term AFR less the interest actually payable: \$400,000 × (4% - 1%) × 6/12 = \$6,000. Kodiak is treated as paying Riley a \$6,000 dividend, which it cannot deduct, and Riley as paying it back as interest. Kodiak reports \$8,000 of interest income: the \$2,000 Riley actually paid plus the \$6,000 imputed.
+
+```drawing
+id: FIG-TCP-01147
+# Riley's dividend is the interest that Kodiak gave up
+text: A bar. Half a year's interest at 4%: $8,000: $2,000 (paid, at 1%) and $6,000 (given up: a dividend).
+stack max=8000 Half a year's interest at 4%: $8,000
+- gray 2000 $2,000 ;; Paid, at 1%
+- green 6000 $6,000 ;; Given up: a dividend
+```
 
 </MultipleChoice>
 
@@ -413,6 +508,19 @@ On January 1, 2027, Pat makes two interest-free demand loans to her son, Casey, 
 
 Both de minimis rules for gift loans between individuals look at the total outstanding loans between the lender and the borrower. Pat's loans to Casey total \$70,000 + \$40,000 = \$110,000, which is more than \$10,000 and more than \$100,000, so neither the \$10,000 exception nor the net investment income cap applies. The forgone interest at the short-term AFR is \$110,000 × 5% = \$5,500. Pat is treated as giving Casey \$5,500, which Casey pays back as interest, so Pat reports \$5,500 of interest income. The annual exclusion covers the \$5,500 gift for gift tax, but it has no effect on the income tax.
 
+```drawing
+id: FIG-TCP-01148
+# Together, the two loans pass the $100,000 limit
+text: A timeline. $0. $70,000. $100,000: The limit on interest ends. $110,000. A period: Home. A period: Student loans.
+timeline 0..125
+- 0 w=300 $0
+- 70 w=300 $70,000
+- 100 ^ w=420 __$100,000__ ;; The limit on interest ends
+- 110 w=300 $110,000
+- span gray 0..70 Home
+- span dark 70..110 Student loans
+```
+
 </MultipleChoice>
 
 ## Seller-Financed Sales and Original Issue Discount (IRC §1274) {/* #seller-financed-sales-and-original-issue-discount-irc-1274 */}
@@ -440,6 +548,16 @@ What amount and character of gain does Harper recognize on the sale?
   > This uses the stated price. Because the note carries no interest and the price is more than \$250,000, §1274 reduces the price to the note's present value.
 
 Because the note carries no interest and the price is more than \$250,000, §1274 reduces the selling price to the note's present value at the AFR for its term. A 5-year note takes the mid-term AFR: \$600,000 × 0.783526 = \$470,116. Harper's gain is \$470,116 - \$350,000 = \$120,116. Kodiak is her controlled entity and will depreciate the warehouse, so §1239 makes all of it ordinary income, and because depreciable property sold to a controlled entity cannot use the installment method, she reports it in 2027 even though the cash arrives in 2031. The other \$129,884 of the payment is original issue discount: interest income to Harper and interest expense to Kodiak as it accrues over the 5 years.
+
+```drawing
+id: FIG-TCP-01149
+# A payment due in 2031 is taxed in 2027
+text: A bar. The $600,000 payment: $350,000 (basis), $120,116 (ordinary income, all in 2027) and $129,884 (interest, over 5 years).
+stack max=600000 The $600,000 payment
+- gray 350000 $350,000 ;; Basis
+- green 120116 $120,116 ;; Ordinary income, // all in 2027
+- dark 129884 $129,884 ;; Interest, // over 5 years
+```
 
 </MultipleChoice>
 
@@ -482,5 +600,18 @@ In 2026, Kai sells investment land to his daughter, Quinn, for \$50,000. At the 
   > This treats the transfer as an ordinary sale to an unrelated buyer, with a cost basis for Quinn. A seller to a family member for less than value never deducts a loss.
 
 Kai sold land worth \$70,000 for \$50,000, so the transfer is part sale and part gift, with a \$20,000 gift. The seller compares the price with his entire basis and never has a loss, so Kai deducts nothing even though the price is \$40,000 below his basis. Quinn's basis is the greater of the \$50,000 price or Kai's \$90,000 basis, so \$90,000, but for figuring a loss it cannot exceed the land's \$70,000 value at the transfer. Her \$60,000 sale is below \$90,000, so she has no gain, and it is \$10,000 below \$70,000, so she recognizes a \$10,000 capital loss.
+
+```drawing
+id: FIG-TCP-01150
+# Quinn's loss starts from the land's value, not Kai's basis
+text: A timeline. $50,000: Price to Quinn. $60,000: Resale price. $70,000: Land's value. $90,000: Kai's basis. A period: $10,000 loss. A period: $20,000: no one's loss.
+timeline 45..95
+- 50 w=300 $50,000 ;; Price to Quinn
+- 60 w=300 $60,000 ;; Resale price
+- 70 w=300 $70,000 ;; Land's value
+- 90 w=300 $90,000 ;; Kai's basis
+- span green 60..70 $10,000 loss
+- span gray 70..90 $20,000: no one's loss
+```
 
 </MultipleChoice>

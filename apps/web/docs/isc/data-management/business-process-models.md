@@ -5,7 +5,7 @@ description: "Flowcharts, data flow diagrams, and BPMN: reading a business proce
 
 # Business Process Models
 
-<Picture name="plan" />
+<Picture name="map-and-footprints" />
 
 Every accounting process exists in two versions: the one in the documentation and the one people actually run. The flowchart says the accounts payable clerk matches every invoice to a purchase order and a receiving report; the clerk, short on time, matches only the large ones. A **business process model** is a picture of how a process is supposed to work: its steps, decisions, documents, data, and the people or systems that perform each step. Process owners read models to find waste, internal auditors and IT auditors to find missing controls, and external auditors to confirm their understanding of the processes that feed the financial statements.
 
@@ -33,6 +33,20 @@ Polar Inc.'s ERP system receives a vendor invoice for 500 cartons at \$4.00 each
   > The invoice bills 50 more cartons than Receiving recorded, a 10% difference, so the match fails and the invoice goes to the buyer to resolve before payment.
 
 The three-way match compares the invoice with the purchase order (what Polar ordered, at what price) and with the receiving record (what actually arrived), so that Polar pays only for goods it ordered and received, at the agreed price. Here the price and the ordered quantity agree, but the invoice bills 500 cartons against 450 received: 50 cartons, or \$200, 10% of the \$2,000 invoice. The invoice fails the match and goes to the buyer, who may find a short shipment, a receipt not yet recorded, or a billing error.
+
+```drawing
+id: FIG-ISC-00354
+# The invoice bills for 50 more than Receiving recorded
+text: Bars to compare. Purchase order: 500 cartons. Receiving record: 450 cartons and 50. Invoice: 500 cartons. The gap is 10% of the invoice, and the limit is 2%.
+stack max=500 Purchase order
+- gray 500 500 cartons
+stack max=500 Receiving record
+- gray 450 450 cartons
+- (hatch) 50 __50__
+stack max=500 Invoice
+- dark 500 500 cartons
+small The gap is 10% of the invoice, and the limit is 2%.
+```
 
 </MultipleChoice>
 
@@ -94,7 +108,7 @@ flowchart TB
     class A,B,G plain
 ```
 
-<Picture name="typing" />
+<Picture name="invoice-keying-clerk" />
 
 The clerk keys each invoice (manual input), and the ERP system compares it with the PO and receipt data in its database (a process). Matched invoices go to the open payables file; mismatches print on an exception report, which the buyer resolves by hand before the invoice is matched again. Connector A continues on the cash disbursements flowchart. Every manual step is a chance for error and delay, and every arrow pointing back up the page is rework.
 
@@ -113,6 +127,33 @@ A document flowchart of Panda Industries' payroll process shows the approved tim
 
 Each flowchart symbol has one meaning: a document has a wavy bottom, a manual input a sloped top, a computer process is a rectangle, a manual operation a trapezoid, a decision a diamond, a database a cylinder, and an offline file an inverted triangle marked A, N, or D for alphabetical, numerical, or date order. Panda's approved time cards are filed on paper in date order. For an auditor, the symbol says where the evidence is kept and how it is arranged, which is where a test of time card approval would select its sample.
 
+```drawing
+id: FIG-ISC-00355
+# The letter in the triangle gives the order of the file
+text: Three flowchart symbols, each an inverted triangle with a letter in it. A is a file in alphabetical order, N a file in numerical order, and D a file in date order, which is how the time cards are kept.
+svg h=182 w=1460
+<path d="M105 2H235L170 114Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="170" y="55" text-anchor="middle" font-weight="500">A</text>
+<text x="170" y="170" text-anchor="middle">Alphabetical order</text>
+<path d="M625 2H755L690 114Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="690" y="55" text-anchor="middle" font-weight="500">N</text>
+<text x="690" y="170" text-anchor="middle">Numerical order</text>
+<path d="M1175 2H1305L1240 114Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="1240" y="55" text-anchor="middle" font-weight="500">D</text>
+<text x="1240" y="170" text-anchor="middle" font-weight="500">Date order: the time cards</text>
+[phone]
+svg h=222 w=760
+<path d="M45 2H175L110 114Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="110" y="55" text-anchor="middle" font-weight="500">A</text>
+<text x="110" y="170" class="sm" text-anchor="middle"><tspan x="110">Alphabetical</tspan><tspan x="110" dy="40">order</tspan></text>
+<path d="M315 2H445L380 114Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="380" y="55" text-anchor="middle" font-weight="500">N</text>
+<text x="380" y="170" class="sm" text-anchor="middle"><tspan x="380">Numerical</tspan><tspan x="380" dy="40">order</tspan></text>
+<path d="M585 2H715L650 114Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="650" y="55" text-anchor="middle" font-weight="500">D</text>
+<text x="650" y="170" class="sm" text-anchor="middle" font-weight="500"><tspan x="650">Date order:</tspan><tspan x="650" dy="40">the time cards</tspan></text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00285">
@@ -130,6 +171,37 @@ Kodiak Corp.'s receiving clerk counts each delivery by hand and then types the q
 
 Each flowchart symbol has one meaning. The clerk's count is a manual operation (a trapezoid), typing the count into the ERP is a manual input (a shape with a sloped top), and the ERP's update of the purchase order is a computer process (a rectangle). The distinction matters to a reviewer: every manual input is a point where data can be keyed wrong, so it is the natural place to look for an input control, or for a way to capture the data electronically, such as scanning bar codes.
 
+```drawing
+id: FIG-ISC-00356
+# Three steps, and a shape for each
+text: Three steps joined by arrows. The clerk counts the delivery, a manual operation, drawn as a trapezoid. The clerk types the quantities, a manual input, drawn as a shape with a sloped top. The ERP system updates the order, a computer process, drawn as a rectangle.
+svg h=232 w=1480
+<path d="M85 7H295L257.9 113H122.1Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="190" y="169" text-anchor="middle" font-weight="500">Counts the delivery</text>
+<text x="190" y="215" class="ax" text-anchor="middle">Manual operation</text>
+<path d="M645 38.8L855 7V113H645Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="750" y="169" text-anchor="middle" font-weight="500">Types the quantities</text>
+<text x="750" y="215" class="ax" text-anchor="middle">Manual input</text>
+<path d="M311 60L629 60" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M616.6 51.5L629 60L616.6 68.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1205 7H1415V113H1205Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1310" y="169" text-anchor="middle" font-weight="500">Updates the order</text>
+<text x="1310" y="215" class="ax" text-anchor="middle">Computer process</text>
+<path d="M871 60L1189 60" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1176.6 51.5L1189 60L1176.6 68.5" fill="none" stroke="var(--text)" stroke-width="4" />
+[phone]
+svg h=480 w=760
+<path d="M4 4H184L150.4 100H37.6Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="230" y="44" font-weight="500">Counts the delivery</text>
+<text x="230" y="88" class="ax">Manual operation</text>
+<path d="M4 218.8L184 190V286H4Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="230" y="230" font-weight="500">Types the quantities</text>
+<text x="230" y="274" class="ax">Manual input</text>
+<path d="M94 110L94 180" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M102.5 167.6L94 180L85.5 167.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M4 376H184V472H4Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="230" y="416" font-weight="500">Updates the order</text>
+<text x="230" y="460" class="ax">Computer process</text>
+<path d="M94 296L94 366" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M102.5 353.6L94 366L85.5 353.6" fill="none" stroke="var(--text)" stroke-width="4" />
+```
+
 </MultipleChoice>
 
 ### Data Flow Diagrams {/* #data-flow-diagrams */}
@@ -143,7 +215,7 @@ A **data flow diagram (DFD)** shows how data moves, not the order in which thing
 | **Data store** | Data at rest: a file, table, or database | Two parallel lines |
 | **Data flow** | Data moving between the other elements | Arrow labeled with what moves |
 
-<Picture name="soc-trust-boundary" />
+<Picture name="context-diagram-hub" />
 
 Drawing styles differ only in shapes (Gane and Sarson draw processes as rounded rectangles, Yourdon and DeMarco as circles). A **context diagram** shows the whole process as one process, numbered 0, with the external entities around it. It marks the system's boundary: what comes in and what goes out.
 
@@ -185,6 +257,55 @@ Grizzly Inc.'s context diagram for payroll shows a quarterly tax return going ou
 
 A context diagram shows the whole process as one process and marks the system boundary: what comes in from external entities and what goes out to them. Each lower level opens a process into smaller processes and data stores, but it must keep the same flows across that boundary, a rule called balancing. Grizzly's level 0 diagram has lost the tax return to the IRS, so either the diagram is incomplete or the process that prepares the return is missing. The reviewer should find out which before relying on the diagram.
 
+```drawing
+id: FIG-ISC-00357
+# The tax return got lost on the way down
+text: Two diagrams of payroll. In the context diagram, a tax return flows from process 0, Payroll, to the IRS. In the level 0 diagram, which has four processes, no flow goes to the IRS.
+svg h=206 w=1524
+<text x="0" y="36" font-weight="500">Context diagram</text>
+<path d="M18 88H202A16 16 0 0 1 218 104V176A16 16 0 0 1 202 192H18A16 16 0 0 1 2 176V104A16 16 0 0 1 18 88Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="110" y="153" text-anchor="middle">0 Payroll</text>
+<path d="M232 140L496 140" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M483.6 131.5L496 140L483.6 148.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="364" y="118" class="ax" text-anchor="middle">Tax return</text>
+<path d="M512 88H658V192H512Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="585" y="153" text-anchor="middle">IRS</text>
+<text x="860" y="36" font-weight="500">Level 0 diagram</text>
+<path d="M874 82H950A12 12 0 0 1 962 94V122A12 12 0 0 1 950 134H874A12 12 0 0 1 862 122V94A12 12 0 0 1 874 82Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="912" y="121" text-anchor="middle">1</text>
+<path d="M990 82H1066A12 12 0 0 1 1078 94V122A12 12 0 0 1 1066 134H990A12 12 0 0 1 978 122V94A12 12 0 0 1 990 82Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1028" y="121" text-anchor="middle">2</text>
+<path d="M874 148H950A12 12 0 0 1 962 160V188A12 12 0 0 1 950 200H874A12 12 0 0 1 862 188V160A12 12 0 0 1 874 148Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="912" y="187" text-anchor="middle">3</text>
+<path d="M990 148H1066A12 12 0 0 1 1078 160V188A12 12 0 0 1 1066 200H990A12 12 0 0 1 978 188V160A12 12 0 0 1 990 148Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1028" y="187" text-anchor="middle">4</text>
+<path d="M1100 140L1356 140" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><path d="M1343.6 131.5L1356 140L1343.6 148.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<text x="1228" y="118" text-anchor="middle" font-weight="500" fill="var(--green-text)">No flow</text>
+<path d="M1372 88H1518V192H1372Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" />
+<text x="1445" y="153" class="ax" text-anchor="middle">IRS</text>
+[phone]
+svg h=470 w=760
+<text x="0" y="36" font-weight="500">Context diagram</text>
+<path d="M18 88H202A16 16 0 0 1 218 104V176A16 16 0 0 1 202 192H18A16 16 0 0 1 2 176V104A16 16 0 0 1 18 88Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="110" y="153" text-anchor="middle">0 Payroll</text>
+<path d="M232 140L476 140" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M463.6 131.5L476 140L463.6 148.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="354" y="118" class="ax" text-anchor="middle">Tax return</text>
+<path d="M492 88H638V192H492Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="565" y="153" text-anchor="middle">IRS</text>
+<text x="0" y="298" font-weight="500">Level 0 diagram</text>
+<path d="M14 344H90A12 12 0 0 1 102 356V384A12 12 0 0 1 90 396H14A12 12 0 0 1 2 384V356A12 12 0 0 1 14 344Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="52" y="383" text-anchor="middle">1</text>
+<path d="M130 344H206A12 12 0 0 1 218 356V384A12 12 0 0 1 206 396H130A12 12 0 0 1 118 384V356A12 12 0 0 1 130 344Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="168" y="383" text-anchor="middle">2</text>
+<path d="M14 410H90A12 12 0 0 1 102 422V450A12 12 0 0 1 90 462H14A12 12 0 0 1 2 450V422A12 12 0 0 1 14 410Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="52" y="449" text-anchor="middle">3</text>
+<path d="M130 410H206A12 12 0 0 1 218 422V450A12 12 0 0 1 206 462H130A12 12 0 0 1 118 450V422A12 12 0 0 1 130 410Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="168" y="449" text-anchor="middle">4</text>
+<path d="M240 402L476 402" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><path d="M463.6 393.5L476 402L463.6 410.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<text x="358" y="380" text-anchor="middle" font-weight="500" fill="var(--green-text)">No flow</text>
+<path d="M492 350H638V454H492Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" />
+<text x="565" y="415" class="ax" text-anchor="middle">IRS</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00287">
@@ -201,6 +322,47 @@ A draft level 0 data flow diagram of Polar Inc.'s accounts payable process shows
   > A black hole is a process with inputs and no output, not a data store. The problem here is the missing process.
 
 In a DFD, every data flow starts or ends at a process, so data never moves directly between two entities, two data stores, or an entity and a data store. An arrow from the vendor into D2 skips the work that turns an invoice into payables data, such as checking the vendor and keying or capturing the invoice. The reviewer should add the missing process, which is also where the input controls over invoices belong.
+
+```drawing
+id: FIG-ISC-00358
+# Data reaches a store only through a process
+text: Two versions of a diagram. As drawn, the invoice goes from the vendor straight to the data store D2 Open payables, and nothing does the work. Corrected, it goes from the vendor to a process, Record the invoice, and from there to D2.
+svg h=286 w=1400
+<text x="0" y="70" font-weight="500">As drawn</text>
+<text x="0" y="114" class="ax">Nothing does the work</text>
+<text x="0" y="226" font-weight="500">Corrected</text>
+<text x="0" y="270" class="ax">A process in between</text>
+<path d="M480 22H670V122H480Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="575" y="85" text-anchor="middle">Vendor</text>
+<path d="M682 72L1148 72" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><path d="M1135.6 63.5L1148 72L1135.6 80.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M1160 22H1390M1160 122H1390" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1275" y="64" text-anchor="middle"><tspan x="1275">D2 Open</tspan><tspan x="1275" dy="42">payables</tspan></text>
+<path d="M480 180H670V280H480Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="575" y="243" text-anchor="middle">Vendor</text>
+<path d="M682 230L778 230" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M765.6 221.5L778 230L765.6 238.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M806 180H1024A16 16 0 0 1 1040 196V264A16 16 0 0 1 1024 280H806A16 16 0 0 1 790 264V196A16 16 0 0 1 806 180Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="915" y="222" text-anchor="middle"><tspan x="915">Record</tspan><tspan x="915" dy="42">the invoice</tspan></text>
+<path d="M1052 230L1148 230" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1135.6 221.5L1148 230L1135.6 238.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1160 180H1390M1160 280H1390" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1275" y="222" text-anchor="middle"><tspan x="1275">D2 Open</tspan><tspan x="1275" dy="42">payables</tspan></text>
+[phone]
+svg h=382 w=760
+<text x="0" y="34" font-weight="500">As drawn</text>
+<path d="M4 62H154V162H4Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="79" y="125" class="sm" text-anchor="middle">Vendor</text>
+<path d="M166 112L538 112" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><path d="M525.6 103.5L538 112L525.6 120.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M550 62H736M550 162H736" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="643" y="104" class="sm" text-anchor="middle"><tspan x="643">D2 Open</tspan><tspan x="643" dy="42">payables</tspan></text>
+<text x="0" y="236" font-weight="500">Corrected</text>
+<path d="M4 264H154V364H4Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="79" y="327" class="sm" text-anchor="middle">Vendor</text>
+<path d="M166 314L232 314" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M219.6 305.5L232 314L219.6 322.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M260 264H444A16 16 0 0 1 460 280V348A16 16 0 0 1 444 364H260A16 16 0 0 1 244 348V280A16 16 0 0 1 260 264Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="352" y="306" class="sm" text-anchor="middle"><tspan x="352">Record</tspan><tspan x="352" dy="42">the invoice</tspan></text>
+<path d="M472 314L538 314" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M525.6 305.5L538 314L525.6 322.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M550 264H736M550 364H736" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="643" y="306" class="sm" text-anchor="middle"><tspan x="643">D2 Open</tspan><tspan x="643" dy="42">payables</tspan></text>
+```
 
 </MultipleChoice>
 
@@ -267,6 +429,17 @@ Kodiak Corp. plans to replace its billing system. The project team wants a model
 
 A logical DFD states what a process must do, its activities and the data they use and produce, independent of the people, documents, and technology that carry it out today. That makes it the starting point for a redesign: the team improves the logical design, then decides how each process will be performed in the new system, which gives the new physical DFD. Physical DFDs and flowcharts of the current process describe today's implementation, which is what a walkthrough needs but what a redesign should look past.
 
+```drawing
+id: FIG-ISC-00359
+# From how it runs today to how it will run
+text: A timeline. Current physical: How billing runs today. Logical: What billing must do. Improved logical: What it should do. New physical: How it will run.
+timeline 0..3
+- 0 w=340 Current physical ;; How billing runs today
+- 1 w=340 __Logical__ ;; What billing must do
+- 2 w=340 Improved logical ;; What it should do
+- 3 w=340 New physical ;; How it will run
+```
+
 </MultipleChoice>
 
 ### BPMN Diagrams {/* #bpmn-diagrams */}
@@ -311,7 +484,7 @@ flowchart LR
     style BUYER fill:transparent
 ```
 
-<Picture name="client-visit" />
+<Picture name="swim-lanes" />
 
 The vendor is its own pool, so its invoice arrives by a message flow that triggers the start event, and sequence flows carry the work between lanes to the end event. Lanes are what make BPMN useful to an auditor: each activity sits in the lane of the role that performs it, so who does what, and whether one role does too much, is visible at a glance. Because Mermaid has no BPMN, this diagram is an approximation: the pool and lanes are boxes Mermaid arranges as it likes rather than parallel bands, the message flow is dotted without its starting circle, and the gateway's question sits inside the diamond instead of beside an X.
 
@@ -329,6 +502,53 @@ Bear Co. is drawing its order-to-cash process in BPMN. Bear Co. is one pool, wit
   > Communication between pools is a message flow, drawn as a dashed arrow that starts from a small circle. It can trigger the start event in Bear's sales lane.
 
 In BPMN, a pool is a participant and a lane is a role within it. Within a pool, sequence flows (solid arrows) carry the work from activity to activity; between pools, message flows (dashed arrows starting from a small circle) show communication. The customer's purchase order crosses from the customer's pool to Bear's, so it is a message flow, and it triggers the start event in the sales lane. Because message flows mark everything that crosses the boundary between Bear and outsiders, they show an auditor where data enters the process and needs input controls.
+
+```drawing
+id: FIG-ISC-00360
+# Dashed between the pools, solid inside one
+text: A sketch of a BPMN diagram. The customer is a pool of its own. Bear's pool has a lane each for sales, the warehouse, and billing. A dashed arrow, a message flow, brings the order from the customer's pool to Bear's sales lane. Solid arrows, the sequence flow, carry the work from lane to lane inside Bear's pool.
+svg h=488 w=1206
+<path d="M2 2H1202V98H2Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="63">Customer</text>
+<path d="M2 196H1202V484H2Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="257">Sales</text>
+<path d="M2 292H1202" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="353">Warehouse</text>
+<path d="M2 388H1202" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="449">Billing</text>
+<path d="M308 26H372A10 10 0 0 1 382 36V64A10 10 0 0 1 372 74H308A10 10 0 0 1 298 64V36A10 10 0 0 1 308 26Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<circle cx="340" cy="244" r="20" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M340 78L340 220" fill="none" stroke="var(--green)" stroke-width="5" stroke-dasharray="12 9" /><path d="M348.5 207.6L340 220L331.5 207.6" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M548 220H612A10 10 0 0 1 622 230V258A10 10 0 0 1 612 268H548A10 10 0 0 1 538 258V230A10 10 0 0 1 548 220Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M788 316H852A10 10 0 0 1 862 326V354A10 10 0 0 1 852 364H788A10 10 0 0 1 778 354V326A10 10 0 0 1 788 316Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1028 412H1092A10 10 0 0 1 1102 422V450A10 10 0 0 1 1092 460H1028A10 10 0 0 1 1018 450V422A10 10 0 0 1 1028 412Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M364 244L532 244" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M519.6 235.5L532 244L519.6 252.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M626 244L820 244L820 312" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M828.5 299.6L820 312L811.5 299.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M866 340L1060 340L1060 408" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1068.5 395.6L1060 408L1051.5 395.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="366" y="160" font-weight="500" fill="var(--green-text)">Message flow: the order arrives</text>
+<text x="840" y="257" class="ax">Sequence flow</text>
+[phone]
+svg h=488 w=760
+<path d="M2 2H754V98H2Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="63">Customer</text>
+<path d="M2 196H754V484H2Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="257">Sales</text>
+<path d="M2 292H754" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="353">Warehouse</text>
+<path d="M2 388H754" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="449">Billing</text>
+<path d="M238 26H302A10 10 0 0 1 312 36V64A10 10 0 0 1 302 74H238A10 10 0 0 1 228 64V36A10 10 0 0 1 238 26Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<circle cx="270" cy="244" r="20" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M270 78L270 220" fill="none" stroke="var(--green)" stroke-width="5" stroke-dasharray="12 9" /><path d="M278.5 207.6L270 220L261.5 207.6" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M378 220H442A10 10 0 0 1 452 230V258A10 10 0 0 1 442 268H378A10 10 0 0 1 368 258V230A10 10 0 0 1 378 220Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M518 316H582A10 10 0 0 1 592 326V354A10 10 0 0 1 582 364H518A10 10 0 0 1 508 354V326A10 10 0 0 1 518 316Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M658 412H722A10 10 0 0 1 732 422V450A10 10 0 0 1 722 460H658A10 10 0 0 1 648 450V422A10 10 0 0 1 658 412Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M294 244L362 244" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M349.6 235.5L362 244L349.6 252.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M456 244L550 244L550 312" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M558.5 299.6L550 312L541.5 299.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M596 340L690 340L690 408" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M698.5 395.6L690 408L681.5 395.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="296" y="160" font-weight="500" fill="var(--green-text)">Message flow</text>
+<text x="488" y="353" class="ax" text-anchor="end">Sequence flow</text>
+```
 
 </MultipleChoice>
 
@@ -389,6 +609,41 @@ In Panda Industries' BPMN diagram, a gateway marked O has three outgoing paths: 
 
 An inclusive gateway, marked O, takes every outgoing path whose condition is true, one or more, and the matching inclusive merge waits until every path that was started has arrived. For this vendor, "Foreign vendor" is false, while "Bank account supplied" and "Expected annual spend over \$100,000" are true. Panda therefore calls back to verify the bank account and obtains a credit report, and it activates the vendor only when both are done. An exclusive gateway would take one path, and a parallel gateway would take all three.
 
+```drawing
+id: FIG-ISC-00361
+# The O takes every path whose condition is true
+text: A gateway marked O with three paths. Foreign vendor is no, so the review of tax forms is skipped. Bank account supplied is yes, so Panda calls back to verify it. Over $100,000 is yes, so Panda obtains a credit report. A second gateway marked O waits for both, and then the vendor is activated.
+svg h=364 w=1504
+<path d="M14 186L60 140L106 186L60 232Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<circle cx="60" cy="186" r="17" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1104 186L1150 140L1196 186L1150 232Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<circle cx="1150" cy="186" r="17" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M60 138L60 56L556 56" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><path d="M543.6 47.5L556 56L543.6 64.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M956 56L1150 56L1150 134" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><path d="M1158.5 121.6L1150 134L1141.5 121.6" fill="none" stroke="var(--road)" stroke-width="4" />
+<text x="140" y="38" class="ax">Foreign vendor? No</text>
+<path d="M588 14H936A16 16 0 0 1 952 30V82A16 16 0 0 1 936 98H588A16 16 0 0 1 572 82V30A16 16 0 0 1 588 14Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" />
+<text x="762" y="69" class="ax" text-anchor="middle">Review tax forms</text>
+<path d="M110 186L556 186" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M543.6 177.5L556 186L543.6 194.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M956 186L1100 186" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1087.6 177.5L1100 186L1087.6 194.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="140" y="168">Bank account supplied? Yes</text>
+<path d="M588 144H936A16 16 0 0 1 952 160V212A16 16 0 0 1 936 228H588A16 16 0 0 1 572 212V160A16 16 0 0 1 588 144Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="762" y="199" text-anchor="middle">Call back to verify it</text>
+<path d="M60 234L60 316L556 316" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M543.6 307.5L556 316L543.6 324.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M956 316L1150 316L1150 238" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1141.5 250.4L1150 238L1158.5 250.4" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="140" y="298">Over $100,000? Yes</text>
+<path d="M588 274H936A16 16 0 0 1 952 290V342A16 16 0 0 1 936 358H588A16 16 0 0 1 572 342V290A16 16 0 0 1 588 274Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="762" y="329" text-anchor="middle">Obtain a credit report</text>
+<path d="M1200 186L1256 186" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1243.6 177.5L1256 186L1243.6 194.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1278 144H1482A16 16 0 0 1 1498 160V212A16 16 0 0 1 1482 228H1278A16 16 0 0 1 1262 212V160A16 16 0 0 1 1278 144Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1380" y="199" text-anchor="middle">Activate</text>
+[phone]
+table Path | This vendor | Activity
+- Foreign | No | Skipped
+- Gives a bank account | Yes | __Callback__
+- Over $100,000 a year | Yes | __Credit report__
+- (total) Activate | | After both
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00293">
@@ -406,11 +661,26 @@ In Grizzly Inc.'s BPMN diagram, "Enter order" (1 hour) leads to a parallel gatew
 
 A parallel gateway starts every outgoing path at once, and the matching parallel merge waits until all of them arrive. So the time between the two gateways is that of the longest path, the 5-hour credit check, not the sum of both checks: 1 hour + 5 hours + 3 hours = 9 hours. Drawn in sequence, the same activities would take 11 hours, which is why running independent checks in parallel is a common way to shorten a process.
 
+```drawing
+id: FIG-ISC-00362
+# The longer check sets the time, not the two together
+text: A timeline. Start. Hour 1. Hour 6. Hour 9: Order released. A period: Enter. A period: Check credit, 5 hours. A period: Inventory, 2 hours. A period: Pick and release.
+timeline 0..9
+- 0 w=260 Start
+- 1 w=260 Hour 1
+- 6 w=260 Hour 6
+- 9 w=260 __Hour 9__ ;; Order released
+- span gray 0..1 Enter
+- span green 1..6 Check credit, 5 hours
+- span row=2 gray 1..3 Inventory, 2 hours
+- span gray 6..9 Pick and release
+```
+
 </MultipleChoice>
 
 #### Intermediate and Boundary Events {/* #intermediate-and-boundary-events */}
 
-<Picture name="hourglass" />
+<Picture name="kitchen-timer-event" />
 
 Events can also happen in the middle of a process. An **intermediate event** is a circle with a double thin border, drawn on the sequence flow between two activities, and the symbol inside says what kind it is: a clock for a **timer** event, which waits for a period or until a date, and an envelope for a **message** event, which waits for, or sends, a message to or from another pool. A timer reading "30 days" between "Send payment reminder" and "Refer to collections" shows a wait built into the process.
 
@@ -434,6 +704,16 @@ Bear Co.'s BPMN diagram of purchase requisitions shows a circle with a clock ins
   > The timer on the activity's edge fires after 2 days if approval is still pending, and its dashed border makes it non-interrupting, so the department head can still approve.
 
 A boundary event sits on the edge of an activity and fires while the activity is under way. A timer fires when its time runs out, here 2 days without approval, and the flow leaving it shows what happens next. The dashed double border makes it non-interrupting: the purchasing manager is notified, and the department head's approval activity continues, so the requisition can still be approved in the normal way. A solid double border would interrupt the activity and send the requisition down the escalation path instead. An escalation like this keeps stalled approvals from pushing work outside the system.
+
+```drawing
+id: FIG-ISC-00363
+# The alarm goes off, and the approval goes on
+text: A timeline. Requisition arrives. 2 days: Purchasing manager notified. A period: The department head can still approve.
+timeline 0..5
+- 0 w=340 Requisition arrives
+- 2 w=420 2 days ;; __Purchasing manager notified__
+- span gray 0..5 The department head can still approve
+```
 
 </MultipleChoice>
 
@@ -502,13 +782,66 @@ Bear Co.'s auditor wants to see what happens to each copy of the three-part rece
 
 A document flowchart is built for this job. It traces each document, and each copy of a multipart form, from the department that prepares it to every department that receives it, ending in an offline file marked for alphabetical, numerical, or date order. The auditor sees at once which department holds each copy as evidence, and whether any copy goes to a department that never uses it, a candidate for elimination.
 
+```drawing
+id: FIG-ISC-00364
+# Every copy is followed until it is filed
+text: A sketch of a document flowchart with a column for each department. The first prepares the receiving report and keeps copy 1. The second gets copy 2, and the third gets copy 3. Each copy ends in an inverted triangle, a paper file, marked for date, numerical, or alphabetical order.
+svg h=376 w=1290
+<text x="215" y="36" text-anchor="middle" font-weight="500">Prepares it</text>
+<path d="M115 78H315V169.5C265 146.6 235 164.3 215 175.8C191 188.2 155 188.2 115 171.6Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="215" y="135" text-anchor="middle">Copy 1</text>
+<path d="M215 192L215 252" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M223.5 239.6L215 252L206.5 239.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M157 266H273L215 366Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="215" y="313" text-anchor="middle" font-weight="500">D</text>
+<text x="645" y="36" text-anchor="middle" font-weight="500">Gets a copy</text>
+<path d="M545 78H745V169.5C695 146.6 665 164.3 645 175.8C621 188.2 585 188.2 545 171.6Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="645" y="135" text-anchor="middle">Copy 2</text>
+<path d="M645 192L645 252" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M653.5 239.6L645 252L636.5 239.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M587 266H703L645 366Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="645" y="313" text-anchor="middle" font-weight="500">N</text>
+<path d="M327 130L531 130" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M518.6 121.5L531 130L518.6 138.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path class="gr" d="M430 0V372" />
+<text x="1075" y="36" text-anchor="middle" font-weight="500">Gets a copy</text>
+<path d="M975 78H1175V169.5C1125 146.6 1095 164.3 1075 175.8C1051 188.2 1015 188.2 975 171.6Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1075" y="135" text-anchor="middle">Copy 3</text>
+<path d="M1075 192L1075 252" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1083.5 239.6L1075 252L1066.5 239.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1017 266H1133L1075 366Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="1075" y="313" text-anchor="middle" font-weight="500">A</text>
+<path d="M757 130L961 130" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M948.6 121.5L961 130L948.6 138.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path class="gr" d="M860 0V372" />
+[phone]
+svg h=376 w=760
+<text x="126.5" y="36" class="sm" text-anchor="middle" font-weight="500">Prepares it</text>
+<path d="M51.5 78H201.5V169.5C164 146.6 141.5 164.3 126.5 175.8C108.5 188.2 81.5 188.2 51.5 171.6Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="126.5" y="135" class="sm" text-anchor="middle">Copy 1</text>
+<path d="M126.5 192L126.5 252" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M135 239.6L126.5 252L118 239.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M68.5 266H184.5L126.5 366Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="126.5" y="313" text-anchor="middle" font-weight="500">D</text>
+<text x="379.5" y="36" class="sm" text-anchor="middle" font-weight="500">Gets a copy</text>
+<path d="M304.5 78H454.5V169.5C417 146.6 394.5 164.3 379.5 175.8C361.5 188.2 334.5 188.2 304.5 171.6Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="379.5" y="135" class="sm" text-anchor="middle">Copy 2</text>
+<path d="M379.5 192L379.5 252" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M388 239.6L379.5 252L371 239.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M321.5 266H437.5L379.5 366Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="379.5" y="313" text-anchor="middle" font-weight="500">N</text>
+<path d="M213.5 130L290.5 130" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M278.1 121.5L290.5 130L278.1 138.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path class="gr" d="M253 0V372" />
+<text x="632.5" y="36" class="sm" text-anchor="middle" font-weight="500">Gets a copy</text>
+<path d="M557.5 78H707.5V169.5C670 146.6 647.5 164.3 632.5 175.8C614.5 188.2 587.5 188.2 557.5 171.6Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="632.5" y="135" class="sm" text-anchor="middle">Copy 3</text>
+<path d="M632.5 192L632.5 252" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M641 239.6L632.5 252L624 239.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M574.5 266H690.5L632.5 366Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="632.5" y="313" text-anchor="middle" font-weight="500">A</text>
+<path d="M466.5 130L543.5 130" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M531.1 121.5L543.5 130L531.1 138.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path class="gr" d="M506 0V372" />
+```
+
 </MultipleChoice>
 
 ---
 
 ## Reading a Model for Improvements {/* #reading-a-model-for-improvements */}
 
-<Picture name="audit" />
+<Picture name="cheaper-faster-safer" />
 
 To investigate a model, ask of each step whether it adds value, whether it is controlled, and whether it could be done faster, cheaper, or with less risk. The middle column of this checklist says how each problem shows on the page, because on the exam the diagram may be all you have.
 
@@ -555,6 +888,53 @@ In Kodiak Corp.'s billing flowchart, a clerk keys packing slips printed by the w
   > Changing the source the clerk reads from does not change how invoice data reaches the ERP. The data would still be keyed by hand.
 
 On a flowchart, manual re-keying shows as a manual input of data that already exists electronically, and the typical improvement is to capture the data once. An interface from the warehouse system to the ERP, with record counts reconciled between the two systems, removes the keying cost and the errors it causes, and lets the supervisor's review move to the interface's exceptions. Reviewing more invoices, adding staff, or changing the document the clerk reads from treats the symptom and leaves the root cause in place.
+
+```drawing
+id: FIG-ISC-00365
+# The system already had what the clerk types
+text: Two rows of pictures. Now, shipment data goes from the warehouse system to a printed packing slip, then to a clerk who types it, and then to the ERP system. Better, it goes from the warehouse system straight to the ERP system.
+svg h=516
+<text x="0" y="90" font-weight="500">Now</text>
+<text x="0" y="134" class="ax">Typed a second time</text>
+<text x="0" y="368" font-weight="500">Better</text>
+<text x="0" y="412" class="ax">Sent once</text>
+<picture name="servers" x="520" y="140" width="136" height="136" />
+<text x="520" y="190" text-anchor="middle"><tspan x="520">Warehouse</tspan><tspan x="520" dy="42">system</tspan></text>
+<picture name="form" x="880" y="140" width="136" height="136" />
+<road y="92" from="608" to="792" />
+<text x="880" y="190" text-anchor="middle"><tspan x="880">Printed</tspan><tspan x="880" dy="42">packing slip</tspan></text>
+<picture name="typing" x="1240" y="140" width="136" height="136" />
+<road y="92" from="968" to="1152" />
+<text x="1240" y="190" text-anchor="middle" fill="var(--green-text)"><tspan x="1240">Clerk</tspan><tspan x="1240" dy="42">types it</tspan></text>
+<picture name="database" x="1600" y="140" width="136" height="136" />
+<road y="92" from="1328" to="1512" />
+<text x="1600" y="190" text-anchor="middle"><tspan x="1600">ERP</tspan><tspan x="1600" dy="42">system</tspan></text>
+<picture name="servers" x="520" y="418" width="136" height="136" />
+<text x="520" y="468" text-anchor="middle"><tspan x="520">Warehouse</tspan><tspan x="520" dy="42">system</tspan></text>
+<picture name="database" x="1600" y="418" width="136" height="136" />
+<road y="370" from="608" to="1512" />
+<text x="1600" y="468" text-anchor="middle"><tspan x="1600">ERP</tspan><tspan x="1600" dy="42">system</tspan></text>
+[phone]
+svg h=580 w=760
+<text x="0" y="36" font-weight="500">Now: typed a second time</text>
+<picture name="servers" x="80" y="176" width="112" height="112" />
+<text x="80" y="226" class="sm" text-anchor="middle"><tspan x="80">Warehouse</tspan><tspan x="80" dy="42">system</tspan></text>
+<picture name="form" x="280" y="176" width="112" height="112" />
+<road y="140" from="156" to="204" />
+<text x="280" y="226" class="sm" text-anchor="middle"><tspan x="280">Printed</tspan><tspan x="280" dy="42">packing slip</tspan></text>
+<picture name="typing" x="480" y="176" width="112" height="112" />
+<road y="140" from="356" to="404" />
+<text x="480" y="226" class="sm" text-anchor="middle" fill="var(--green-text)"><tspan x="480">Clerk</tspan><tspan x="480" dy="42">types it</tspan></text>
+<picture name="database" x="680" y="176" width="112" height="112" />
+<road y="140" from="556" to="604" />
+<text x="680" y="226" class="sm" text-anchor="middle"><tspan x="680">ERP</tspan><tspan x="680" dy="42">system</tspan></text>
+<text x="0" y="344" font-weight="500">Better: sent once</text>
+<picture name="servers" x="80" y="484" width="112" height="112" />
+<text x="80" y="534" class="sm" text-anchor="middle"><tspan x="80">Warehouse</tspan><tspan x="80" dy="42">system</tspan></text>
+<picture name="database" x="680" y="484" width="112" height="112" />
+<road y="448" from="156" to="604" />
+<text x="680" y="534" class="sm" text-anchor="middle"><tspan x="680">ERP</tspan><tspan x="680" dy="42">system</tspan></text>
+```
 
 </MultipleChoice>
 
@@ -650,6 +1030,18 @@ Grizzly Inc. timed a sample of vendor invoices through its approval process. On 
 
 Cycle time efficiency is touch time divided by cycle time. Touch time is the work actually done on the invoice: 18 minutes by the clerk and 6 by the approver, or 24 minutes. Cycle time is 40 working hours, or 2,400 minutes. 24 ÷ 2,400 = 1%, so the invoice spends 99% of its cycle waiting. The clerks' pay rate does not enter the calculation. The improvement to look for is removing the waits, for example by routing approvals through workflow, rather than speeding up the 24 minutes of work.
 
+```drawing
+id: FIG-ISC-00366
+# One minute of work in every hundred
+text: Bars to compare. Five working days: 2,400 minutes: 2,376 minutes (waiting) and 24 (work). The 24 minutes of work: 18 minutes (clerk) and 6 minutes (approver).
+stack max=2440 Five working days: 2,400 minutes
+- gray 2376 2,376 minutes ;; Waiting
+- green 24 24 ;; Work
+stack max=24 The 24 minutes of work
+- green 18 18 minutes ;; Clerk
+- green 6 6 minutes ;; Approver
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00301">
@@ -666,6 +1058,18 @@ Kodiak Corp.'s invoice process has three steps in sequence, each staffed by its 
   > This is capture's capacity. Invoices can be captured that fast, but they then queue in front of the slower steps.
 
 A process can handle no more than its bottleneck, the step with the lowest capacity. Before the change, capture handles 4 × 30 = 120 invoices an hour, matching 3 × 25 = 75, and approval 2 × 45 = 90, so matching is the bottleneck at 75. A fourth matching clerk raises matching to 100, and approval, at 90, becomes the bottleneck. The process can now handle 90 invoices an hour, enough for the peak of 85. More matching clerks would add nothing until approval's capacity rises too.
+
+```drawing
+id: FIG-ISC-00367
+# Widen one narrow step, and the next one sets the pace
+text: Columns. Capture: 120 (Invoices an hour before), 120 (After one more clerk). Matching: 75 (Invoices an hour before), 100 (After one more clerk). Approval: 90 (Invoices an hour before), 90 (After one more clerk).
+columns h=340
+- (legend) gray Invoices an hour before
+- (legend) green After one more clerk
+- Capture | 120 | 120
+- Matching | 75 | 100
+- __Approval__ | 90 | 90
+```
 
 </MultipleChoice>
 
@@ -722,6 +1126,49 @@ Bear Co.'s flowchart of sales order processing ends at the bottom of the page wi
 
 Connectors keep a flowchart readable without long lines across it. An on-page connector, a small circle with a letter, joins two points on the same page; an off-page connector, shaped like home plate, continues the flow on another page, where a symbol with the same letter picks it up. Bear's sales order flowchart therefore hands off to its billing flowchart at connector B.
 
+```drawing
+id: FIG-ISC-00368
+# The same letter picks up the flow on another page
+text: Two pages. The sales order flowchart ends at the bottom of its page with a symbol shaped like home plate, marked B. A dashed line leads to the same symbol, marked B, at the top of the billing flowchart's page.
+svg h=364 w=1080
+<path d="M40.0 2H380.0V300H40.0Z" fill="none" stroke="var(--text)" stroke-width="4" style="stroke:var(--road)" />
+<path d="M74.0 40H346.0" stroke="var(--line)" stroke-width="10" />
+<path d="M74.0 90H286.0" stroke="var(--line)" stroke-width="10" />
+<path d="M74.0 140H346.0" stroke="var(--line)" stroke-width="10" />
+<path d="M74.0 190H286.0" stroke="var(--line)" stroke-width="10" />
+<path d="M172 218H248V262.6L210 290L172 262.6Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="210" y="259" text-anchor="middle" font-weight="500">B</text>
+<path d="M690.0 2H1030.0V300H690.0Z" fill="none" stroke="var(--text)" stroke-width="4" style="stroke:var(--road)" />
+<path d="M724.0 110H996.0" stroke="var(--line)" stroke-width="10" />
+<path d="M724.0 160H936.0" stroke="var(--line)" stroke-width="10" />
+<path d="M724.0 210H996.0" stroke="var(--line)" stroke-width="10" />
+<path d="M724.0 260H936.0" stroke="var(--line)" stroke-width="10" />
+<path d="M822 14H898V58.6L860 86L822 58.6Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="860" y="55" text-anchor="middle" font-weight="500">B</text>
+<path d="M262 254L535 254L535 50L808 50" fill="none" stroke="var(--green)" stroke-width="5" stroke-dasharray="12 9" /><path d="M795.6 41.5L808 50L795.6 58.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="210" y="354" text-anchor="middle" font-weight="500">Sales order processing</text>
+<text x="860" y="354" text-anchor="middle" font-weight="500">Billing</text>
+[phone]
+svg h=364 w=760
+<path d="M45.0 2H335.0V300H45.0Z" fill="none" stroke="var(--text)" stroke-width="4" style="stroke:var(--road)" />
+<path d="M79.0 40H301.0" stroke="var(--line)" stroke-width="10" />
+<path d="M79.0 90H241.0" stroke="var(--line)" stroke-width="10" />
+<path d="M79.0 140H301.0" stroke="var(--line)" stroke-width="10" />
+<path d="M79.0 190H241.0" stroke="var(--line)" stroke-width="10" />
+<path d="M152 218H228V262.6L190 290L152 262.6Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="190" y="259" text-anchor="middle" font-weight="500">B</text>
+<path d="M455.0 2H745.0V300H455.0Z" fill="none" stroke="var(--text)" stroke-width="4" style="stroke:var(--road)" />
+<path d="M489.0 110H711.0" stroke="var(--line)" stroke-width="10" />
+<path d="M489.0 160H651.0" stroke="var(--line)" stroke-width="10" />
+<path d="M489.0 210H711.0" stroke="var(--line)" stroke-width="10" />
+<path d="M489.0 260H651.0" stroke="var(--line)" stroke-width="10" />
+<path d="M562 14H638V58.6L600 86L562 58.6Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="600" y="55" text-anchor="middle" font-weight="500">B</text>
+<path d="M242 254L395 254L395 50L548 50" fill="none" stroke="var(--green)" stroke-width="5" stroke-dasharray="12 9" /><path d="M535.6 41.5L548 50L535.6 58.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="190" y="354" class="sm" text-anchor="middle" font-weight="500">Sales order processing</text>
+<text x="600" y="354" class="sm" text-anchor="middle" font-weight="500">Billing</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00303">
@@ -738,6 +1185,33 @@ Polar Inc.'s flowchart of invoice processing shows a cylinder labeled "Vendor ma
   > The arrow from the store to the process is a data flow, but the vendor master itself is where the data is kept.
 
 The two notations draw the same thing differently. A flowchart shows a database as a cylinder; a DFD shows data at rest as a data store, drawn as two parallel lines, and connects it to a process with a labeled data flow. On Polar's level 0 diagram, a store such as "D1 Vendor master" would send vendor data to a process such as "1 Record invoice." Because every data flow starts or ends at a process, the store connects to the recording process, never directly to the vendor or to another store.
+
+```drawing
+id: FIG-ISC-00369
+# The same file, drawn two ways
+text: The vendor master in two notations. On the flowchart, it is a cylinder. On the data flow diagram, it is a data store, two parallel lines labeled D1 Vendor master, with an arrow to the process 1 Record invoice.
+svg h=226 w=1250
+<text x="0" y="36" font-weight="500">On the flowchart</text>
+<path d="M5 91A105 16 0 0 1 215 91V201A105 16 0 0 1 5 201Z" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M5 91A105 16 0 0 0 215 91" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="110" y="148" text-anchor="middle"><tspan x="110">Vendor</tspan><tspan x="110" dy="42">master</tspan></text>
+<text x="620" y="36" font-weight="500">On the data flow diagram</text>
+<path d="M622 100H898V192H622Z" fill="var(--tint)" /><path d="M622 100H898M622 192H898" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="760" y="138" text-anchor="middle"><tspan x="760">D1 Vendor</tspan><tspan x="760" dy="42">master</tspan></text>
+<path d="M910 146L1020 146" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1007.6 137.5L1020 146L1007.6 154.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1046 94H1226A16 16 0 0 1 1242 110V182A16 16 0 0 1 1226 198H1046A16 16 0 0 1 1030 182V110A16 16 0 0 1 1046 94Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1136" y="138" text-anchor="middle"><tspan x="1136">1 Record</tspan><tspan x="1136" dy="42">invoice</tspan></text>
+[phone]
+svg h=480 w=760
+<text x="0" y="36" font-weight="500">On the flowchart</text>
+<path d="M5 91A105 16 0 0 1 215 91V201A105 16 0 0 1 5 201Z" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M5 91A105 16 0 0 0 215 91" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="110" y="148" text-anchor="middle"><tspan x="110">Vendor</tspan><tspan x="110" dy="42">master</tspan></text>
+<text x="0" y="298" font-weight="500">On the data flow diagram</text>
+<path d="M2 362H278V454H2Z" fill="var(--tint)" /><path d="M2 362H278M2 454H278" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="140" y="400" text-anchor="middle"><tspan x="140">D1 Vendor</tspan><tspan x="140" dy="42">master</tspan></text>
+<path d="M290 408L400 408" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M387.6 399.5L400 408L387.6 416.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M426 356H606A16 16 0 0 1 622 372V444A16 16 0 0 1 606 460H426A16 16 0 0 1 410 444V372A16 16 0 0 1 426 356Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="516" y="400" text-anchor="middle"><tspan x="516">1 Record</tspan><tspan x="516" dy="42">invoice</tspan></text>
+```
 
 </MultipleChoice>
 
@@ -756,6 +1230,47 @@ Kodiak Corp.'s level 0 data flow diagram of cash disbursements shows the process
 
 A DFD process transforms inputs into outputs, so it needs both. A process with inputs but no output is a black hole; one with outputs but no inputs, like process 3, is a miracle. A payment register must be built from payment data, so the diagram probably leaves out a flow into process 3 from a data store of payments made. The reviewer should correct the diagram before relying on it, and confirm where the register's data actually comes from.
 
+```drawing
+id: FIG-ISC-00370
+# A process cannot make something out of nothing
+text: Three processes. A black hole has data coming in and nothing going out. A miracle, like process 3, has data going out and nothing coming in. A sound process has data in and data out.
+svg h=216 w=1420
+<circle cx="190" cy="56" r="50" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="190" y="69" text-anchor="middle" font-weight="500"></text>
+<path d="M40 56L130 56" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M117.6 47.5L130 56L117.6 64.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="190" y="160" text-anchor="middle" font-weight="500">Black hole</text>
+<text x="190" y="206" class="ax" text-anchor="middle">Data in, nothing out</text>
+<circle cx="710" cy="56" r="50" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="710" y="69" text-anchor="middle" font-weight="500">3</text>
+<path d="M770 56L860 56" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M847.6 47.5L860 56L847.6 64.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="710" y="160" text-anchor="middle" font-weight="500">Miracle</text>
+<text x="710" y="206" class="ax" text-anchor="middle">Data out, nothing in</text>
+<circle cx="1230" cy="56" r="50" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1230" y="69" text-anchor="middle" font-weight="500"></text>
+<path d="M1080 56L1170 56" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1157.6 47.5L1170 56L1157.6 64.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1290 56L1380 56" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1367.6 47.5L1380 56L1367.6 64.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1230" y="160" text-anchor="middle" font-weight="500">Sound process</text>
+<text x="1230" y="206" class="ax" text-anchor="middle">Data in and data out</text>
+[phone]
+svg h=416 w=760
+<circle cx="155" cy="56" r="50" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="155" y="69" text-anchor="middle" font-weight="500"></text>
+<path d="M5 56L95 56" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M82.6 47.5L95 56L82.6 64.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="350" y="48" font-weight="500">Black hole</text>
+<text x="350" y="92" class="ax">Data in, nothing out</text>
+<circle cx="155" cy="206" r="50" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="155" y="219" text-anchor="middle" font-weight="500">3</text>
+<path d="M215 206L305 206" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M292.6 197.5L305 206L292.6 214.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="350" y="198" font-weight="500">Miracle</text>
+<text x="350" y="242" class="ax">Data out, nothing in</text>
+<circle cx="155" cy="356" r="50" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="155" y="369" text-anchor="middle" font-weight="500"></text>
+<path d="M5 356L95 356" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M82.6 347.5L95 356L82.6 364.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M215 356L305 356" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M292.6 347.5L305 356L292.6 364.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="350" y="348" font-weight="500">Sound process</text>
+<text x="350" y="392" class="ax">Data in and data out</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00305">
@@ -773,6 +1288,26 @@ Grizzly Inc. is drawing its order-to-cash process in BPMN. Grizzly's ERP system 
 
 In BPMN, a pool is a participant and a lane is a role or system within it. Grizzly, its customers, and its bank are separate participants, each with its own pool, and communication among them is drawn as message flows. The ERP system belongs to Grizzly, so it is a lane in Grizzly's pool beside the lanes for people, and the activities it performs, such as the automated credit check, sit in that lane.
 
+```drawing
+id: FIG-ISC-00371
+# The ERP system works inside Grizzly's pool
+text: Order to cash: Customers: A pool; Grizzly: A pool; Employees: Lanes; ERP system: A lane, too; Bank: A pool.
+tree
+- Order to cash
+  - Customers ;; A pool
+  - Grizzly ;; A pool
+    - Employees ;; Lanes
+    - __ERP system__ ;; A lane, too
+  - Bank ;; A pool
+[phone]
+table Order to cash | Drawn as
+- Customers | A pool
+- Bank | A pool
+- Grizzly | A pool
+- Its employees | Lanes in it
+- __Its ERP system__ | A lane in it
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00306">
@@ -789,6 +1324,47 @@ Bear Co.'s auditor wants a one-page model that shows every flow of data between 
   > Message flows to other pools would show what crosses the boundary, but the lanes would show every internal activity as well.
 
 Each model answers its own question. What crosses the boundary between a process and the parties outside it is shown by a DFD context diagram, or by BPMN message flows, but only the context diagram shows nothing else: payroll as a single process, numbered 0, with time data coming in from employees and pay, payments, and returns going out to employees, the bank, and the tax authorities. Lower-level DFDs, flowcharts, and BPMN diagrams add the internal steps the auditor does not want here.
+
+```drawing
+id: FIG-ISC-00372
+# One process, and everything that crosses its edge
+text: A context diagram. In the middle is one process, 0 Payroll. Time data comes in from the employees, and pay goes out to them. Payments go out to the bank, and returns to the tax authorities.
+svg h=304 w=1444
+<path d="M591 92H809A16 16 0 0 1 825 108V192A16 16 0 0 1 809 208H591A16 16 0 0 1 575 192V108A16 16 0 0 1 591 92Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="700" y="163" text-anchor="middle" font-weight="500">0 Payroll</text>
+<path d="M10 100H250V200H10Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="130" y="163" text-anchor="middle">Employees</text>
+<path d="M1140 10H1440V102H1140Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1290" y="69" text-anchor="middle">Bank</text>
+<path d="M1140 198H1440V290H1140Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1290" y="257" text-anchor="middle">Tax authorities</text>
+<path d="M266 128L558 128" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M545.6 119.5L558 128L545.6 136.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="412" y="108" class="ax" text-anchor="middle">Time data</text>
+<path d="M558 176L266 176" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M278.4 184.5L266 176L278.4 167.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="412" y="222" class="ax" text-anchor="middle">Pay</text>
+<path d="M840 128L900 56L1124 56" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1111.6 47.5L1124 56L1111.6 64.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1010" y="36" class="ax" text-anchor="middle">Payments</text>
+<path d="M840 172L900 244L1124 244" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1111.6 235.5L1124 244L1111.6 252.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1010" y="288" class="ax" text-anchor="middle">Returns</text>
+[phone]
+svg h=492 w=760
+<path d="M260 4H500V92H260Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="380" y="61" text-anchor="middle">Employees</text>
+<path d="M271 196H489A16 16 0 0 1 505 212V280A16 16 0 0 1 489 296H271A16 16 0 0 1 255 280V212A16 16 0 0 1 271 196Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="380" y="259" text-anchor="middle" font-weight="500">0 Payroll</text>
+<path d="M5 400H295V488H5Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="150" y="457" text-anchor="middle">Bank</text>
+<path d="M455 400H745V488H455Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="600" y="457" text-anchor="middle">Tax authorities</text>
+<path d="M350 100L350 184" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M358.5 171.6L350 184L341.5 171.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="330" y="156" class="ax" text-anchor="end">Time data</text>
+<path d="M410 188L410 104" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M401.5 116.4L410 104L418.5 116.4" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="430" y="156" class="ax">Pay</text>
+<path d="M300 304L170 390" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M185 390.2L170 390L175.7 376.1" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="200" y="338" class="ax" text-anchor="end">Payments</text>
+<path d="M460 304L590 390" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M584.3 376.1L590 390L575 390.2" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="560" y="338" class="ax">Returns</text>
+```
 
 </MultipleChoice>
 

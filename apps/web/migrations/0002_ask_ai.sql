@@ -30,7 +30,8 @@ create table "ai_message" (
   -- questions in the chat send them back unchanged.
   "content" text not null,
   -- For a question: the page, section, question, and highlights it came
-  -- with, and the hashes of the book text sent, as JSON.
+  -- with, whether it was picked from the follow-ups under an answer, and the
+  -- hashes of the book text sent, as JSON.
   "context" text,
   "model" text,
   "stop_reason" text,

@@ -148,28 +148,6 @@ image safe 1:1 w=360
 
 So here's what to ask. [r1] When did it elect? [r1b] The five years start on the first day as an S corporation. [r2] How much gain was built in? [r2b] That's the value on that day, less the basis. [r3] Is there a ceiling? [r3b] Net all of the assets from that day. [r4] Are there any old losses? [r4b] Use them before the 21%. [r5] And can it wait? [r5b] After five years, only the owner pays.
 
-## One from the book (question)
-
-Here's one from the book, and there isn't any math in it. It's four plans for a company with land like Koala's. For each one, ask what the company has to pay on the way. [stop] Stop the video here, and pick one. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one plan has no corporate tax
-timeline 0..6 pad=110 w=300
-- 0 S election
-- @t3 2.5 Third year
-- @t6 5.6 After the fifth
-- @five span gray 0..5 Old gain taxed at 21%
-answers
-- @x1 Convert the corporation into an LLC taxed as a partnership ;; It counts as a liquidation
-- @x2 Liquidate the corporation and form a new S corporation ;; The company pays, and then the owners pay
-- @x3 Elect S status and sell the land in its third S year
-- @ok Elect S status and sell the land after its fifth S year
-```
-
-The last one works. [ok] Grizzly elects S status, and that costs nothing today. Then it waits out [five] the five years, [t6] and when it sells, the gain goes only to the owners. [x1] The first one sounds like paperwork. But when a corporation turns into a partnership, the tax law treats it as a liquidation, so Grizzly is taxed on all of that gain right away. [x2] The second one is a real liquidation. Grizzly pays tax, and then the owners pay, too. A brand new S corporation doesn't undo that. [x3] And the third one is on the right path, but it's too soon. [t3] The third year is inside the five, so the old gain gets the 21% tax.
-
 ## Where to go next (outro)
 
 [links] So when a C corporation elects, write down that date, and what everything was worth. [next] In the next video, Opal takes cash out of Koala, and there are old C corporation earnings in there, too. She gets to choose what comes out first, and the tax isn't the same.

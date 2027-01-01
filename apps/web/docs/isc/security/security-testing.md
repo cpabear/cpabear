@@ -5,7 +5,7 @@ description: "Security awareness training, vulnerability scans, penetration test
 
 # Security Testing
 
-<Picture name="soc-trust-boundary" />
+<Picture name="test-the-lock" />
 
 A security policy on paper proves little. The question for a CPA is whether the controls it describes are suitably designed and actually work. **Security testing**, in the blueprint's sense, is the work a CPA does to answer that question: understanding how an entity builds security awareness, walking through its security procedures, documenting what testing finds, and detecting deficiencies against the Trust Services Criteria in a SOC 2® engagement.
 
@@ -48,7 +48,7 @@ An effective program trains people at onboarding and then regularly, at least an
 
 ### Procedures to Understand and Evaluate the Program {/* #procedures-to-understand-and-evaluate-the-program */}
 
-<Picture name="staff-class" />
+<Picture name="security-training-room" />
 
 To understand how the entity communicates security knowledge, and whether the program works, the CPA can:
 
@@ -119,6 +119,17 @@ In a SOC 2® Type 2 examination, the service auditor finds that 9 of 60 sampled 
 
 Ask of each finding whether the program would work if everyone did what it requires. Kodiak's annual training requirement would, so the 9 employees who missed it (15% of the sample) are operating deviations from a suitable design. No amount of faithful training, though, tells Kodiak whether employees can actually spot a phishing email, so a program without simulations or another test cannot measure behavior. That missing element is a design weakness the auditor evaluates along with the deviations.
 
+```drawing
+id: FIG-ISC-00715
+# One finding is a miss, and the other is a gap
+text: Two bars. Of the 60 employees sampled, 51 took the required training and 9 missed it, which is an operating deviation. For whether anyone can spot a phishing email, there is no control at all, which is a design deficiency.
+stack max=60 Annual training, 60 employees sampled
+- gray 51 51 ;; Trained
+- green 9 9 missed it ;; Operating deviation
+stack max=60 A test of who can spot a phishing email
+- (hatch) 60 No such control ;; Design deficiency
+```
+
 </MultipleChoice>
 
 ### Testing Completion Against the HR Roster {/* #testing-completion-against-the-hr-roster */}
@@ -157,6 +168,16 @@ Kodiak Corp.'s policy requires all employees and contractors to complete annual 
   > The policy covers 480 employees and 40 contractors, or 520 people, and 441 completed the course, so 79 did not.
 
 The training system's report covers only enrolled users, so the CPA tests the population against independent lists. The policy covers 480 + 40 = 520 people. Of the 480 employees, 460 are enrolled and 20 are not, and none of the 40 contractors is enrolled. Non-completers are the 19 enrolled users who did not finish (460 - 441), plus the 20 employees and 40 contractors never enrolled: 19 + 20 + 40 = 79, which equals 520 - 441. Actual completion is 441 ÷ 520, or about 85%, not the 96% the system reports.
+
+```drawing
+id: FIG-ISC-00716
+# The training report shows only 19 of the 79
+text: A bar. The 79 who did not complete the training: 19 (enrolled, not done), 20 (employees not listed) and 40 (contractors not listed).
+stack max=79 The 79 who did not complete the training
+- gray 19 19 ;; Enrolled, not done
+- green 20 20 ;; Employees not listed
+- green 40 40 ;; Contractors not listed
+```
 
 </MultipleChoice>
 
@@ -203,6 +224,25 @@ A CPA's draft finding states that 4 of 25 sampled former Bear Co. employees kept
 
 A finding in a security assessment report answers five questions: what was found (condition), what should have happened (criteria), why it happened (cause), what the risk is (effect), and what should be done (recommendation). The quoted sentence states the risk, so it is the effect. The finding would go on to a recommendation, such as an automated workflow that sends each departure from HR to IT, and a risk rating.
 
+```drawing
+id: FIG-ISC-00717
+# Each sentence of a finding has its own job
+text: A table. What was found?: 4 of 25 kept access over 30 days. What should happen?: Removal within one business day. Why did it happen?: HR does not notify IT. What is the risk?: Customer data could be stolen. What should be done?: Not in the draft yet.
+table The question | What this finding says
+- What was found? | 4 of 25 kept access over 30 days
+- What should happen? | Removal within one business day
+- Why did it happen? | HR does not notify IT
+- __What is the risk?__ | __Customer data could be stolen__
+- What should be done? | Not in the draft yet
+[phone]
+table Question | This finding
+- Found? | 4 of 25 kept access
+- Required? | Removal in a day
+- Why? | HR does not tell IT
+- __The risk?__ | __Data theft__
+- The fix? | Not written yet
+```
+
 </MultipleChoice>
 
 ### Writing Recommendations {/* #writing-recommendations */}
@@ -222,7 +262,7 @@ svg h=740
 <picture name="unplugged" x="300" y="214" width="140" height="140" /><picture name="cycle" x="840" y="214" width="140" height="140" /><picture name="unplugged" x="1380" y="214" width="140" height="140" />
 <trail y="274" stops="300, 840, 1380" />
 <text x="300" y="362" text-anchor="middle">Signatures out of date</text><text x="840" y="362" text-anchor="middle">Update them once</text><text x="1380" y="362" text-anchor="middle">Out of date again</text>
-<picture name="unplugged" x="300" y="584" width="140" height="140" /><picture name="id-badge" x="840" y="584" width="140" height="140" /><picture name="shield" x="1380" y="584" width="140" height="140" />
+<picture name="unplugged" x="300" y="584" width="140" height="140" /><picture name="role-uniforms" x="840" y="584" width="140" height="140" /><picture name="shield" x="1380" y="584" width="140" height="140" />
 <trail y="644" stops="300, 840, 1380" />
 <text x="300" y="732" text-anchor="middle">Signatures out of date</text><text x="840" y="732" text-anchor="middle">Give the task to a role, with alerts</text><text x="1380" y="732" text-anchor="middle">Up to date</text>
 [phone]
@@ -250,6 +290,30 @@ A CPA finds that 6 of 25 sampled firewall rule changes at Panda Industries lacke
 
 A finding's recommendation should address its cause. Here the condition (unapproved changes) arises because the firewall lets engineers change rules freely and approval depends on memory. Approving the six changes after the fact clears the condition only for now, and a reminder or a higher rating leaves the cause in place. Restricting changes to an approval workflow, ideally with the engineers' direct access removed, turns a step people must remember into one the system enforces.
 
+```drawing
+id: FIG-ISC-00718
+# Close the road that goes around the approval
+text: Two routes for a firewall rule change. Now, an engineer changes the firewall directly, and approval depends on remembering to ask. With the recommendation, every change passes through the security manager's approval before it reaches the firewall.
+svg h=650
+<text x="0" y="36" font-weight="500">Now: approval is up to memory</text>
+<picture name="laptop" x="300" y="196" width="140" height="130" /><picture name="firewall" x="1380" y="196" width="140" height="130" />
+<trail y="246" stops="300, 1380" />
+<text x="300" y="304" text-anchor="middle">An engineer</text><text x="1380" y="304" text-anchor="middle">The firewall</text>
+<text x="0" y="386" font-weight="500">Recommended: no approval, no change</text>
+<picture name="laptop" x="300" y="546" width="140" height="130" /><picture name="approval-seal" x="840" y="546" width="140" height="130" /><picture name="firewall" x="1380" y="546" width="140" height="130" />
+<trail y="596" stops="300, 840, 1380" />
+<text x="300" y="646" text-anchor="middle">An engineer</text><text x="840" y="646" text-anchor="middle">The manager approves</text><text x="1380" y="646" text-anchor="middle">The firewall</text>
+[phone]
+buckets
+- Now
+  - An engineer changes the firewall
+  - Approval is up to memory
+- Recommended
+  - An engineer asks for a change
+  - __The manager approves__
+  - The firewall takes the change
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00513">
@@ -273,7 +337,7 @@ A recommendation is the CPA's advice, and management decides what to do with it.
 
 A risk rating combines two judgments: how likely the weakness is to be exploited or to cause harm, and how much harm would follow if it were. Many organizations score each on a scale of 1 to 5, multiply the two scores, and map the product to a rating band; others plot the two on a grid, often called a heat map. Either way, the rating follows the organization's own scale, which the report should state.
 
-<Picture name="servers" />
+<Picture name="weakness-on-the-street" />
 
 Likelihood depends on the facts around the weakness, including other controls. A weakness on a system that anyone on the internet can reach is more likely to be exploited than the same weakness on an isolated internal system, and a compensating control, such as monitoring that would catch misuse quickly, lowers likelihood too. Impact depends on what is at stake: the data, systems, and processes the weakness exposes. Because a rating measures risk, the same condition can carry different ratings in different places.
 
@@ -321,11 +385,28 @@ Grizzly Inc. rates a finding by multiplying its likelihood and impact, each scor
 
 A risk rating combines likelihood and impact on the organization's own scale. Grizzly multiplies the two scores: 3 × 4 = 12, which is high. The likelihood score already reflects the fact that the server cannot be reached from the internet; the same unpatched server open to the internet would score higher for likelihood and could rate critical.
 
+```drawing
+id: FIG-ISC-00719
+# A score of 12 falls in the high band
+text: Grizzly's scale from 1 to 25. Low runs from 1 to 4, medium from 5 to 9, high from 10 to 16, and critical from 20 to 25. The file server scores 3 times 4, or 12, which is high.
+timeline 1..25 pad=40
+- 1 1
+- 5 5
+- 10 10
+- 12 ^ w=420 __3 × 4 = 12__
+- 20 20
+- 25 25
+- span gray 1..4 Low
+- span gray 5..9 Medium
+- span green 10..16 High
+- span gray 20..25 Critical
+```
+
 </MultipleChoice>
 
 ### Following Up on Findings {/* #following-up-on-findings */}
 
-<Picture name="checklist" />
+<Picture name="reopened-finding" />
 
 A finding stays open until there is evidence that it has been fixed. Management's statement that the problem is solved, or a ticket marked closed, is where follow-up starts, not where it ends. Whoever tracks findings, often internal audit or the security team, obtains evidence that the fix works before closing the item, usually by retesting: rescanning a system, inspecting a changed configuration, or testing instances of a control.
 
@@ -350,13 +431,24 @@ A CPA found that 12 of Panda Industries' 40 servers lacked critical security pat
 
 A finding is closed on evidence, not on management's word. The finding's cause was manual patching, so the evidence that matters is how patching has worked since the automated tool went live: scans of all 40 servers showing that patches released after September were applied within the policy's deadlines. Fixing the 12 servers cleared the original condition only, and the vendor's documentation and management's statement show intent, not operation.
 
+```drawing
+id: FIG-ISC-00720
+# Only what came after the tool shows that it works
+text: A timeline. August: 12 servers patched by hand. September: The tool goes live. December: Follow-up. A period: New patches on all 40 servers.
+timeline 8..12
+- 8 w=320 August ;; 12 servers patched by hand
+- 9 w=320 September ;; The tool goes live
+- 12 w=320 December ;; Follow-up
+- span green 9..12 __New patches on all 40 servers__
+```
+
 </MultipleChoice>
 
 ---
 
 ## Walkthroughs of IT Security Procedures {/* #walkthroughs-of-it-security-procedures */}
 
-<Picture name="search" />
+<Picture name="follow-one-case" />
 
 A **walkthrough** follows a procedure from start to finish to see how the entity actually performs it, then compares what was observed with what the documented policy requires. The steps are:
 
@@ -402,6 +494,17 @@ In a SOC 2® Type 2 examination covering January 1 through December 31, Year 1, 
 
 A walkthrough confirms the auditor's understanding of a procedure, shows that the control has been implemented, and can reveal design problems. But it covers one instance. To conclude that a control operated effectively throughout a Type 2 period, the auditor tests a sample of instances drawn from across the whole period and evaluates any deviations it finds.
 
+```drawing
+id: FIG-ISC-00721
+# One day in March cannot speak for the year
+text: A timeline. January 1. One March departure: The walkthrough. December 31. A period: Departures sampled from the whole year.
+timeline 0..12
+- 0 w=300 January 1
+- 2.5 w=420 One March departure ;; The walkthrough
+- 12 w=300 December 31
+- span green 0..12 Departures sampled from the whole year
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00517">
@@ -418,6 +521,18 @@ Bear Co.'s change management policy, last updated four years ago, requires a cha
   > A walkthrough documents every difference between practice and policy. An out-of-date policy misleads anyone who relies on it, so the difference is worth reporting.
 
 A difference between practice and policy has three usual explanations: people are not following the procedure, the policy is out of date, or training is inadequate. Each leads to a different recommendation, so the CPA asks why the difference exists. Here management authorized the new process in writing and the engineers follow it, so the written policy is what is wrong. The CPA documents the difference and recommends updating the policy to describe approval in the repository, and can then evaluate whether that process is adequate in its own right.
+
+```drawing
+id: FIG-ISC-00722
+# The practice moved on, and the policy stayed behind
+text: A timeline. 4 years ago: Policy last updated. 2 years ago: CIO approves the new process. Today: Policy still names the board. A period: The board approves changes. A period: Engineers approve changes.
+timeline 0..4
+- 0 w=330 4 years ago ;; Policy last updated
+- 2 w=360 2 years ago ;; CIO approves the new process
+- 4 w=300 Today ;; Policy still names the board
+- span gray 0..2 The board approves changes
+- span green 2..4 Engineers approve changes
+```
 
 </MultipleChoice>
 
@@ -461,6 +576,16 @@ Polar Inc.'s IT risk management policy requires an annual risk assessment and a 
 
 To walk through IT risk management, the CPA picks a recent significant change and traces it: was it assessed, rated for likelihood and impact, given an owner and a response, approved at the right level, and recorded in the register? An annual assessment completed on schedule can still miss the point if a major change since then never reached the register. The Kodiak acquisition is exactly the kind of event the policy says should start a new assessment, so it is the instance to trace.
 
+```drawing
+id: FIG-ISC-00723
+# The big change came after the annual assessment
+text: A timeline. March: Annual assessment. August: Polar buys Kodiak. A period: A new assessment?
+timeline 1..12
+- 3 w=360 March ;; Annual assessment
+- 8 w=360 August ;; Polar buys Kodiak
+- span green 8..12 __A new assessment?__
+```
+
 </MultipleChoice>
 
 ### Choosing Where to Start a Trace {/* #choosing-where-to-start-a-trace */}
@@ -481,13 +606,13 @@ id: FIG-ISC-00109
 text: Two directions between HR's records and the system's list of active accounts. Tracing forward, from HR's list of departures to the accounts, finds a person who left and still has access. Working back, from the active accounts to HR's records, finds an account that HR never knew about, such as the consultant's at Grizzly Inc.
 svg h=536
 <arrow x="180" y="0" width="1320" class="green" text="Forward: did everyone who left lose access?" />
-<picture name="notes" x="290" y="286" width="150" height="150" /><text x="290" y="348" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="290" y="394" text-anchor="middle">Who left</text>
+<picture name="left-but-still-has-keys" x="290" y="286" width="150" height="150" /><text x="290" y="348" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="290" y="394" text-anchor="middle">Who left</text>
 <picture name="customer-cards" x="1390" y="286" width="150" height="150" /><text x="1390" y="348" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="1390" y="394" text-anchor="middle">Active accounts</text>
 <arrow x="180" y="436" width="1320" class="gray" way="back" text="Back: does every account belong to someone HR knows?" />
 [phone]
 svg h=620
 <arrow x="0" y="0" width="760" class="green" text="Forward: who left with access?" />
-<picture name="notes" x="160" y="306" width="140" height="140" /><text x="160" y="366" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="160" y="414" text-anchor="middle">Who left</text>
+<picture name="left-but-still-has-keys" x="160" y="306" width="140" height="140" /><text x="160" y="366" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="160" y="414" text-anchor="middle">Who left</text>
 <picture name="customer-cards" x="600" y="306" width="140" height="140" /><text x="600" y="366" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="600" y="414" text-anchor="middle">Active accounts</text>
 <arrow x="0" y="480" width="760" class="gray" way="back" text="Back: whose account is this?" />
 ```
@@ -524,13 +649,50 @@ A CPA walking through Polar Inc.'s access procedures wants to learn whether its 
 
 The direction of a trace decides what it can find. Following independent records forward, such as HR's departures or approved requests, tests whether each recorded event was handled, but it can never reach an account that no record mentions. To find accounts that should not exist, the CPA starts from the system's list of active accounts and works back to a current, authorized person for each.
 
+```drawing
+id: FIG-ISC-00724
+# Start from the accounts to find one that no one owns
+text: Two lists, traced from Polar's active accounts back to current people with an approved request. The controller's account and the clerk's account each lead to a person. The consultant's account leads to no one, and it is the one the CPA is looking for.
+svg h=256 w=1500
+<text class="ax" x="16" y="34">Start: active accounts</text>
+<text class="ax" x="866" y="34">Current people, with approved requests</text>
+<rect x="0" y="195" width="560" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H560" />
+<path class="gr" d="M850 58H1480" />
+<path d="M574 96H836" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M574 160H836" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M574 224H836" fill="none" stroke="var(--line)" stroke-width="4" stroke-dasharray="10 9" />
+<text class="ax w" x="16" y="109">Controller's account</text>
+<text class="ax w" x="16" y="173">Clerk's account</text>
+<text x="16" y="237">Consultant's account</text>
+<text class="ax w" x="866" y="109">The controller</text>
+<text class="ax w" x="866" y="173">The clerk</text>
+<text x="866" y="237" fill="var(--green-text)">No one</text>
+[phone]
+svg h=256 w=760
+<text class="ax" x="16" y="34">Active accounts</text>
+<text class="ax" x="486" y="34">Current people</text>
+<rect x="0" y="195" width="330" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H330" />
+<path class="gr" d="M470 58H760" />
+<path d="M344 96H456" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M344 160H456" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M344 224H456" fill="none" stroke="var(--line)" stroke-width="4" stroke-dasharray="10 9" />
+<text class="ax w" x="16" y="109">Controller's</text>
+<text class="ax w" x="16" y="173">Clerk's</text>
+<text x="16" y="237">Consultant's</text>
+<text class="ax w" x="486" y="109">The controller</text>
+<text class="ax w" x="486" y="173">The clerk</text>
+<text x="486" y="237" fill="var(--green-text)">No one</text>
+```
+
 </MultipleChoice>
 
 ---
 
 ## Using Vulnerability Scans and Penetration Tests {/* #using-vulnerability-scans-and-penetration-tests */}
 
-<Picture name="firewall-shield-wall" />
+<Picture name="hired-burglar" />
 
 The entity's own technical testing is evidence too. As the [Mitigation](./mitigation.md) chapter explains, a **vulnerability scan** is an automated, frequent check for known weaknesses, and a **penetration test** is a periodic attempt by skilled testers to exploit weaknesses the way a real attacker would. Penetration tests are described by how much the testers know at the start:
 
@@ -573,6 +735,18 @@ Polar Inc.'s policy requires an annual penetration test of the systems within th
   > Eleven months after the prior test is within the annual frequency the policy requires.
 
 When a CPA uses an entity's penetration test as evidence, the CPA asks four questions: did the test cover the in-scope systems, was it performed as often as policy requires, were the testers qualified and independent of the people who run the systems, and were the findings tracked and fixed, or formally accepted, on time? Only the use of the systems' own engineers fails one of those questions.
+
+```drawing
+id: FIG-ISC-00725
+# Four questions before the auditor relies on the test
+text: Questions in order. Did it cover the systems in scope? If no: Weak evidence. Was it done as often as policy requires? If no: Weak evidence. Were the testers independent? If no: Polar's own engineers did it. Were the findings fixed or accepted on time? If no: Weak evidence. At the end: Evidence to rely on.
+fork
+- Did it cover the systems in scope? | No > Weak evidence
+- Was it done as often as policy requires? | No > Weak evidence
+- Were the testers independent? | No > __Polar's own engineers did it__
+- Were the findings fixed or accepted on time? | No > Weak evidence
+- (end) Evidence to rely on
+```
 
 </MultipleChoice>
 
@@ -662,6 +836,31 @@ How many operating deviations should the service auditor report?
 
 The service auditor measures each finding from the scan that first reported it to the clean rescan, and compares the result with 15 days. Finding 1 took 11 days and finding 2 took 21. For findings 3 and 4, the closed tickets do not count, because later rescans still reported the vulnerabilities; they were fixed in 42 and 35 days. At year-end, finding 5 had been open 41 days, past its deadline, and finding 6 only 9 days, within it. The deviations are findings 2, 3, 4, and 5.
 
+```drawing
+id: FIG-ISC-00726
+# Four of six findings ran past the 15 days
+text: Six critical findings, in days from the first scan to the clean rescan, against a deadline of 15 days. Finding 1 took 11 days and is in time. Finding 2 took 21, finding 3 took 42, and finding 4 took 35, all late. At December 31, finding 5 had been open for 41 days, which is late, and finding 6 for 9 days, which is not.
+svg h=640
+<text x="672" y="36" text-anchor="middle">Deadline: 15 days</text>
+<path d="M672 58V640" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 9" fill="none" />
+<text x="0" y="122">Finding 1</text><bar x="300" y="72" width="264" class="gray" /><text x="700" y="122">11 days</text>
+<text x="0" y="218">Finding 2</text><bar x="300" y="168" width="360" class="gray" /><bar x="684" y="168" width="120" class="green" /><text x="828" y="218" fill="var(--green-text)">21 days</text>
+<text x="0" y="314">Finding 3</text><bar x="300" y="264" width="360" class="gray" /><bar x="684" y="264" width="624" class="green" /><text x="1332" y="314" fill="var(--green-text)">42 days</text>
+<text x="0" y="410">Finding 4</text><bar x="300" y="360" width="360" class="gray" /><bar x="684" y="360" width="456" class="green" /><text x="1164" y="410" fill="var(--green-text)">35 days</text>
+<text x="0" y="506">Finding 5</text><bar x="300" y="456" width="360" class="gray" /><bar x="684" y="456" width="600" class="green" /><text x="1308" y="506" fill="var(--green-text)">41 days, still open</text>
+<text x="0" y="602">Finding 6</text><bar x="300" y="552" width="216" class="gray" /><text x="700" y="602">9 days, still open</text>
+[phone]
+svg h=640 w=760
+<text x="280" y="36" text-anchor="middle">Deadline: 15 days</text>
+<path d="M280 58V640" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 9" fill="none" />
+<text x="0" y="122">1</text><bar x="70" y="72" width="154" class="gray" /><text x="306" y="122">11 days</text>
+<text x="0" y="218">2</text><bar x="70" y="168" width="198" class="gray" /><bar x="292" y="168" width="72" class="green" /><text x="384" y="218" fill="var(--green-text)">21 days</text>
+<text x="0" y="314">3</text><bar x="70" y="264" width="198" class="gray" /><bar x="292" y="264" width="314" class="green" /><text x="626" y="314" fill="var(--green-text)">42 days</text>
+<text x="0" y="410">4</text><bar x="70" y="360" width="198" class="gray" /><bar x="292" y="360" width="268" class="green" /><text x="580" y="410" fill="var(--green-text)">35 days</text>
+<text x="0" y="506">5</text><bar x="70" y="456" width="198" class="gray" /><bar x="292" y="456" width="307" class="green" /><text x="619" y="506" fill="var(--green-text)">41, open</text>
+<text x="0" y="602">6</text><bar x="70" y="552" width="126" class="gray" /><text x="306" y="602">9 days, still open</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00525">
@@ -679,13 +878,25 @@ Grizzly Inc. requires high-risk scan findings to be fixed within 30 days unless 
 
 Grizzly's control is that each high-risk finding is fixed, or its risk formally accepted, within 30 days. The deadline for this finding was May 1. On that date the finding was neither fixed nor accepted, so the control did not operate as designed: an operating deviation. The CISO's acceptance on May 20 decides how the risk is handled from then on, but it does not undo the missed deadline.
 
+```drawing
+id: FIG-ISC-00727
+# The signature came 19 days after the deadline
+text: A timeline. April 1: First reported. May 1: Deadline to fix or accept. May 20: Risk accepted. A period: 30 days allowed. A period: Neither fixed nor accepted.
+timeline 0..49
+- 0 w=300 April 1 ;; First reported
+- 30 w=340 May 1 ;; Deadline to fix or accept
+- 49 w=300 May 20 ;; Risk accepted
+- span gray 0..30 30 days allowed
+- span green 30..49 __Neither fixed nor accepted__
+```
+
 </MultipleChoice>
 
 ---
 
 ## Evaluating Security Controls in a SOC 2® Engagement {/* #evaluating-security-controls-in-a-soc-2-engagement */}
 
-<Picture name="audit" />
+<Picture name="criteria-measuring-stick" />
 
 In a SOC 2® engagement, the service auditor evaluates whether the service organization's controls achieve its **service commitments and system requirements** related to security, using the **Trust Services Criteria**. The criteria for security are the **common criteria**, numbered CC1 through CC9, which apply in every SOC 2® engagement whatever other categories are included.
 
@@ -722,7 +933,7 @@ The common criteria apply in every SOC 2® engagement. CC1 through CC5 restate C
 
 ### Design Deficiencies and Operating Deviations {/* #design-deficiencies-and-operating-deviations */}
 
-<Picture name="keys" />
+<Picture name="weak-lock-or-left-open" />
 
 Each finding against these criteria is either a **design deficiency**, where a needed control is missing or would not meet the criterion even if performed perfectly (a password policy that allows 4-character passwords, or no test environment, so changes reach production untested under CC8.1), or an **operating deviation**, where a suitably designed control was not performed as designed during the period (a quarterly access review skipped during staff turnover, or a monitoring tool left offline for three weeks under CC7.2). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains how to tell them apart, how a deviation is investigated, and how the result reaches the report, and its [security case](../soc-engagements/soc-2-control-cases.md#case-3-security) follows late removals of access under CC6.2 from the sample to a qualified opinion.
 
@@ -777,6 +988,16 @@ Bear Co. provides payroll services. In Bear's SOC 2® Type 2 examination coverin
 
 The service auditor maps each finding to the specific criterion it affects. Payroll reports sent over the internet as unencrypted attachments are information in transmission without protection, which CC6.7 addresses. The facts that Bear's firewall, sign-in controls, and anti-malware software work rule out the neighboring criteria for those controls (CC6.6, CC6.1, and CC6.8).
 
+```drawing
+id: FIG-ISC-00728
+# The report is safe only until it leaves Bear
+text: Inside Bear: Firewall, sign-in, and anti-malware all work. On the internet: Unencrypted: CC6.7. At the client: Opens the payroll report.
+cards h=200
+- ![shield] Inside Bear ;; Firewall, sign-in, and anti-malware all work
+- ![letter] On the internet ;; __Unencrypted: CC6.7__
+- ![laptop] At the client ;; Opens the payroll report
+```
+
 </MultipleChoice>
 
 ---
@@ -829,6 +1050,16 @@ Every Panda Industries employee completes an annual security awareness course wr
   > Nothing suggests the same employees keep failing. A click rate that jumps on one new kind of message points to what the training covers, not to how clickers are followed up.
 
 A program can look healthy on familiar metrics and still miss current threats. Panda's simulations test the same tactics its four-year-old course teaches, so their low click rate shows only that employees learned those tactics. The jump to 31% on a message modeled on a recent attack shows that the content has not kept up. Panda should update the course regularly and base some simulations on current attacks.
+
+```drawing
+id: FIG-ISC-00729
+# The same people, tested on old tricks and a new one
+text: Columns. Tactics from the old course: 3%. A recent attack: the CEO's message: 31%. Share of employees who clicked.
+columns h=340
+- gray Tactics from // the old course | 3%
+- green A recent attack: // the CEO's message | 31%
+small Share of employees who clicked.
+```
 
 </MultipleChoice>
 
@@ -914,6 +1145,18 @@ Bear Co.'s SOC 2® examination covers its customer payroll portal. As evidence f
   > A black-box test, starting from public information, is a legitimate approach that simulates an outside attacker, which suits controls over outside threats. The problem is what it covered.
 
 When a CPA uses an entity's penetration test as evidence, four questions apply: did the test cover the in-scope systems, was it performed as often as policy requires, were the testers qualified and independent, and were findings fixed or formally accepted on time? Bear's test passes the frequency and tester questions but fails the first, so it provides little evidence about the payroll portal.
+
+```drawing
+id: FIG-ISC-00730
+# The testers never went near the portal
+text: What was tested: Corporate website; Email system. What the examination covers: Customer payroll portal.
+buckets h=180
+- ![monitor] What was tested
+  - Corporate website
+  - Email system
+- ![pay-stubs] What the examination covers
+  - __Customer payroll portal__
+```
 
 </MultipleChoice>
 

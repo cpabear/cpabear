@@ -3,7 +3,6 @@ number: 3.3
 title: Direct, parallel, phased, // or pilot: switching systems
 subtitle: Four ways to replace a system, and three totals to check
 bear: biplane
-question: MCQ-ISC-00109
 links: Change Management: the chapter, its practice questions, and a simulation
 years: as recorded
 ---
@@ -183,28 +182,6 @@ image two-key-encryption 1:1 w=360
 ```
 
 So here's one question that sorts them out. If the new system fails, what do you have left? [r1] With direct, nothing. It's the riskiest and the cheapest. [r2] With parallel, you have the whole old system, still running. That's the safest, and you pay for it. [r3] With a pilot, only one place is in trouble. [r4] With phased, only one piece is. [r5] And whichever one you pick, prove the data with a count, a dollar total, and a hash total.
-
-## One from the book (question)
-
-Here's one from the chapter, about a payroll system and a holiday weekend. Work out which approach it is first, and then what goes with it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# One weekend, and the old system is off
-[left 34]
-note @a1 The approach ;; Direct cutover
-note @a2 What is left ;; Nothing
-image product-test 1:1 w=260
-[right]
-answers
-- @ok The new system may fail with no old system to fall back on
-- @x1 Payroll staff must enter every transaction in both systems at once ;; Parallel
-- @x2 Some problems may surface only once the system reaches every location ;; Pilot
-- @x3 Differences between the two systems' results must be reconciled ;; Parallel again
-```
-
-[a1] The old one stops, and the new one starts, all in one weekend. So that's a direct cutover. [a2] And what's left if it fails? Nothing. [ok] So the risk is that the new system fails, with no old one to go back to. [x1] Entering everything twice is what you'd pay for with parallel. [x2] Problems that only show up once every location is on it, that's a pilot. [x3] And if you're explaining differences between two systems, they're both still running, so that's parallel again.
 
 ## Where to go next (outro)
 

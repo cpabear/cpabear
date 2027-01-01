@@ -50,6 +50,18 @@ In 2026, Ava works for two unrelated employers. Bear Co. pays her wages of \$120
 
 Social Security tax applies to an employee's wages up to the wage base, but each unrelated employer must withhold on the wages it pays as though it were the only employer. Ava's employers withheld 6.2% of \$120,000 (\$7,440) and 6.2% of \$90,000 (\$5,580), or \$13,020 in all. The tax on one wage base is 6.2% × \$184,500 = \$11,439, so she claims the \$1,581 difference as a credit. Separately, if she files as a single taxpayer, her combined wages exceed the \$200,000 threshold, so she owes 0.9% additional Medicare tax on \$10,000 with her return, which neither employer withheld.
 
+```drawing
+id: FIG-REG-00572
+# Two employers went past one wage base
+text: Bars to compare. Taxed by the two employers: $210,000: $120,000 (Bear withholds $7,440) and $90,000 (Polar withholds $5,580). What Ava owes the tax on: $184,500 ($11,439 of tax) and $25,500 ($1,581 back).
+stack max=210000 Taxed by the two employers: $210,000
+- gray 120000 $120,000 ;; Bear withholds $7,440
+- dark 90000 $90,000 ;; Polar withholds $5,580
+stack max=210000 What Ava owes the tax on
+- green 184500 $184,500 ;; $11,439 of tax
+- (hatch) 25500 $25,500 ;; __$1,581__ back
+```
+
 </MultipleChoice>
 
 #### Wages and Benefits Subject to FICA {/* #wages-and-benefits-subject-to-fica */}
@@ -131,6 +143,18 @@ In 2026, Bear Co. pays one of its employees wages of \$210,000. The Social Secur
 
 The employer's share of FICA matches the employee's regular FICA: Social Security of 6.2% on wages up to the \$184,500 wage base, or \$11,439, and Medicare of 1.45% on all wages, or \$3,045. The 0.9% additional Medicare tax is the employee's alone. FUTA is 6.0% of the first \$7,000 of wages, less the 5.4% credit for state unemployment tax, or 0.6% × \$7,000 = \$42. Bear's total is \$11,439 + \$3,045 + \$42 = \$14,526.
 
+```drawing
+id: FIG-REG-00574
+# How much of the $210,000 each tax reaches
+text: Bars to compare. Social Security, 6.2%: $11,439: The first $184,500. Medicare, 1.45%: $3,045: All $210,000. FUTA, 0.6%: $42: The first $7,000.
+stack max=210000 Social Security, 6.2%: $11,439
+- green 184500 The first $184,500
+stack max=210000 Medicare, 1.45%: $3,045
+- green 210000 All $210,000
+stack max=210000 FUTA, 0.6%: $42
+- green 7000 The first $7,000
+```
+
 </MultipleChoice>
 
 ### Self-Employment Tax {/* #self-employment-tax */}
@@ -191,6 +215,25 @@ In 2026, Ava runs a consulting business as a sole proprietor, and its net profit
 
 A self-employed person pays both halves of Social Security and Medicare as self-employment tax of 15.3% on 92.35% of net self-employment earnings. Ava's tax base is \$80,000 × 92.35% = \$73,880, and her tax is \$73,880 × 15.3% = \$11,304. She deducts half, \$5,652, in computing AGI. Her interest income is not self-employment income and does not enter the computation, and her earnings are well below the Social Security wage base.
 
+```drawing
+id: FIG-REG-00575
+# Ava deducts half of the tax, not all of it
+text: Bars to compare. The profit: $80,000: $73,880 (92.35%, taxed at 15.3%) and $6,120. The self-employment tax: $11,304: $5,652 (Ava deducts this half) and $5,652.
+stack max=80000 The profit: $80,000
+- gray 73880 $73,880 ;; 92.35%, taxed at 15.3%
+- (hatch) 6120 $6,120
+stack max=11304 The self-employment tax: $11,304
+- green 5652 __$5,652__ ;; Ava deducts this half
+- gray 5652 $5,652
+[phone]
+stack max=80000 The profit: $80,000
+- gray 73880 $73,880 ;; 92.35%, taxed at 15.3%
+- (hatch) 6120 $6,120 ;; Not taxed
+stack max=11304 The self-employment tax: $11,304
+- green 5652 __$5,652__ ;; Ava deducts this half
+- gray 5652 $5,652 ;; Not deducted
+```
+
 </MultipleChoice>
 
 ### The Trust Fund Recovery Penalty {/* #the-trust-fund-recovery-penalty */}
@@ -234,6 +277,19 @@ Kodiak's CFO, who signed all of its checks, knew the taxes were unpaid and chose
   > This adds Kodiak's matching share of FICA. The employer's own payroll taxes are not withheld from anyone, so they are not trust fund taxes.
 
 The trust fund recovery penalty equals 100% of the unpaid taxes an employer withheld from its employees: income tax withholding and the employees' share of Social Security and Medicare tax. The CFO is a responsible person, with authority over Kodiak's payments, and acted willfully by paying other creditors while knowing the taxes were unpaid. The penalty is \$40,000 + \$15,300 = \$55,300. Kodiak's matching FICA and its FUTA tax remain debts of the corporation only.
+
+```drawing
+id: FIG-REG-00576
+# What came out of paychecks, and what did not
+text: The CFO may owe $55,300: $40,000: Income tax withheld; $15,300: FICA withheld. Only Kodiak owes $16,140: $15,300: Its own share of FICA; $840: FUTA.
+buckets
+- __The CFO may owe $55,300__
+  - $40,000 ;; Income tax withheld
+  - $15,300 ;; FICA withheld
+- Only Kodiak owes $16,140
+  - $15,300 ;; Its own share of FICA
+  - $840 ;; FUTA
+```
 
 </MultipleChoice>
 
@@ -279,6 +335,18 @@ Panda Industries reported \$72,000 of withheld income tax and FICA for the perio
 
 An employer's deposit schedule for 2026 depends on the taxes it reported for its lookback period, July 1, 2024, through June 30, 2025. Panda reported \$72,000, more than \$50,000, so it is a semiweekly depositor for all of 2026, whatever its total for calendar year 2025. A semiweekly depositor must deposit taxes on wages paid on a Wednesday, Thursday, or Friday by the following Wednesday. Panda paid wages on Friday, March 13, so its \$6,000 deposit is due Wednesday, March 18. The \$100,000 next-day rule does not apply to a \$6,000 liability.
 
+```drawing
+id: FIG-REG-00577
+# Friday's taxes are due the next Wednesday
+text: A timeline. Friday, March 13: Panda pays wages. Monday, March 16: For $100,000 or more. Wednesday, March 18: Semiweekly depositors. April 15: Monthly depositors. Panda reported $72,000 in the lookback period, over $50,000, so it is semiweekly.
+timeline 0..10
+- 1 w=340 Friday, March 13 ;; Panda pays wages
+- 3.7 w=360 Monday, March 16 ;; For $100,000 or more
+- 6.4 w=380 __Wednesday, March 18__ ;; Semiweekly depositors
+- 9 w=300 April 15 ;; Monthly depositors
+small Panda reported $72,000 in the lookback period, over $50,000, so it is semiweekly.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00177">
@@ -295,6 +363,18 @@ Grizzly Inc. is a monthly schedule depositor for 2026. On Tuesday, May 12, 2026,
   > This applies the semiweekly deadline for wages paid on a Tuesday. The \$100,000 rule overrides both schedules and requires deposit by the next business day.
 
 An employer that accumulates \$100,000 or more of withheld income tax and FICA on any day must deposit it by the next business day, whatever its usual schedule. Grizzly's \$110,000 liability arose on Tuesday, May 12, so it must deposit by Wednesday, May 13. A monthly depositor that triggers this rule becomes a semiweekly depositor the next day and stays one for the rest of the calendar year and for the following year, so Grizzly follows the semiweekly schedule for the rest of 2026 and all of 2027.
+
+```drawing
+id: FIG-REG-00578
+# One payday changes the schedule through 2027
+text: A timeline. May 12: $110,000, due the next day. A period: Monthly. A period: Semiweekly.
+timeline 0..24 pad=0
+- year gray 0..12 2026
+- year gray 12..24 2027
+- 4.4 w=420 May 12 ;; $110,000, due the next day
+- span gray 0..4.4 Monthly
+- span green 4.4..24 Semiweekly
+```
 
 </MultipleChoice>
 
@@ -417,6 +497,17 @@ In 2026, Kodiak Realty pays Ben, a licensed real estate agent, \$90,000 of commi
 
 Licensed real estate agents and direct sellers are statutory nonemployees when substantially all of their pay is tied to sales or output rather than hours and a written contract provides that they will not be treated as employees for federal tax purposes. Ben meets every condition, so he is treated as self-employed even though Kodiak's training and set hours would point toward an employee under the control test. Kodiak withholds no income tax or FICA and owes no FICA or FUTA of its own; Ben pays self-employment tax on his commissions.
 
+```drawing
+id: FIG-REG-00581
+# Three conditions, whatever the control test says
+text: Questions in order. Is Ben a licensed real estate agent? If no: The control test decides. Is his pay tied to his sales? If no: The control test decides. Does the contract say he is no employee? If no: The control test decides. At the end: Self-employed by law.
+fork
+- Is Ben a licensed real estate agent? | No > The control test decides
+- Is his pay tied to his sales? | No > The control test decides
+- Does the contract say he is no employee? | No > The control test decides
+- (end) Self-employed by law
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00181">
@@ -433,6 +524,20 @@ In 2026, Cara earns \$50,000 as a full-time commission driver delivering bread f
   > The control test would make Cara a contractor, but the statute treats a commission driver distributing bakery products as an employee for FICA.
 
 Certain workers are statutory employees for FICA even if they would be independent contractors under the common law, including agent or commission drivers who distribute food or beverages other than milk. Cara drives full time distributing bread, does the work personally, and has no substantial investment other than her van, which is transportation. Polar withholds and matches Social Security and Medicare tax on her \$50,000 but withholds no income tax. Cara receives a Form W-2 with the statutory employee box checked and deducts her expenses on Schedule C.
+
+```drawing
+id: FIG-REG-00582
+# Cara stands between an employee and a contractor
+text: A table. FICA withheld?, Contractor: No; Cara: Yes; Employee: Yes. Income tax withheld?, Contractor: No; Cara: No; Employee: Yes. Form, Contractor: 1099-NEC; Cara: W-2; Employee: W-2.
+table | Contractor | Cara | Employee
+- FICA withheld? | No | __Yes__ | Yes
+- Income tax withheld? | No | __No__ | Yes
+- Form | 1099-NEC | W-2 | W-2
+[phone]
+table | Contractor | Cara | Employee
+- FICA | No | __Yes__ | Yes
+- Income tax | No | __No__ | Yes
+```
 
 </MultipleChoice>
 
@@ -538,6 +643,17 @@ In every month of 2025, Panda Industries had 44 full-time employees and 20 part-
 
 ALE status for 2026 depends on Panda's workforce in 2025. Each month, Panda had 44 full-time employees, and its part-time employees worked 20 × 60 = 1,200 hours, which divided by 120 is 10 full-time equivalents, for a total of 54. Because 54 is at least 50, Panda is an applicable large employer for all of 2026, even though it now has only 40 employees, and it risks an employer shared responsibility payment if it does not offer them affordable coverage.
 
+```drawing
+id: FIG-REG-00584
+# The 2025 count decides for all of 2026
+text: Bars to compare. Each month of 2025: 54: 44 (full-time employees) and 10 (1,200 hours ÷ 120). All of 2026: 40: 40 (counts for 2027, not for 2026).
+stack max=54 Each month of 2025: 54
+- gray 44 44 ;; Full-time employees
+- green 10 10 ;; 1,200 hours ÷ 120
+stack max=54 All of 2026: 40
+- (hatch) 40 40 ;; Counts for 2027, not for 2026
+```
+
 </MultipleChoice>
 
 ### The Premium Tax Credit {/* #the-premium-tax-credit */}
@@ -587,6 +703,17 @@ Bruin Community Foundation, a tax-exempt organization, has 8 full-time equivalen
   > This applies the 50% rate for taxable employers to the total premiums. Both the rate and the base are wrong for Bruin.
 
 A small employer with fewer than 25 full-time equivalent employees and low average wages that pays at least half of its employees' premiums for SHOP coverage can claim a credit of up to 50% of its own premium contributions, or 35% for a tax-exempt employer. Bruin has 8 full-time equivalents and pays 60% of the premiums, so it qualifies. Its credit is 35% × \$48,000 = \$16,800. Because 2026 is its first year, it can claim the credit again for 2027.
+
+```drawing
+id: FIG-REG-00586
+# The 35% is of Bruin's part, not of all the premiums
+text: Bars to compare. The premiums: $80,000: $48,000 (Bruin pays 60%) and $32,000 (the employees pay 40%). The credit: 35% of $48,000: $16,800.
+stack max=80000 The premiums: $80,000
+- green 48000 $48,000 ;; Bruin pays 60%
+- gray 32000 $32,000 ;; The employees pay 40%
+stack max=80000 The credit: 35% of $48,000
+- green 16800 __$16,800__
+```
 
 </MultipleChoice>
 
@@ -805,6 +932,17 @@ Ben earns wages of \$260,000 from Bear Co. in 2026, his only job. He is married 
 
 Medicare tax of 1.45% applies to all wages, with no wage base, so Bear withholds 1.45% × \$260,000 = \$3,770. It must also withhold the 0.9% additional Medicare tax once an employee's wages pass \$200,000, without regard to filing status: 0.9% × \$60,000 = \$540. The total withheld is \$4,310. On the joint return, Ben's additional Medicare tax is only 0.9% × (\$260,000 - \$250,000) = \$90, so he claims the other \$450 withheld as a credit.
 
+```drawing
+id: FIG-REG-00592
+# Extra withholding starts at $200,000, married or not
+text: Bars to compare. Medicare, 1.45%: $3,770: $260,000 (all of Ben's wages). Additional Medicare, 0.9%: $540: $200,000 (none on this part) and $60,000.
+stack max=260000 Medicare, 1.45%: $3,770
+- gray 260000 $260,000 ;; All of Ben's wages
+stack max=260000 Additional Medicare, 0.9%: $540
+- (hatch) 200000 $200,000 ;; None on this part
+- green 60000 __$60,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00192">
@@ -821,6 +959,20 @@ In 2026, Bear Co. has three employees, whom it pays wages of \$5,000, \$7,000, a
   > This uses the 6.0% gross rate. An employer that pays its state unemployment tax on time receives a credit of up to 5.4%, for a net rate of 0.6%.
 
 FUTA tax is paid only by the employer, at 6.0% of the first \$7,000 of each employee's wages, less a credit of up to 5.4% for state unemployment tax. Bear's FUTA wages are \$5,000, \$7,000, and \$7,000 (the cap), or \$19,000, and its net rate is 0.6%, so its FUTA tax is \$114. Nothing is withheld from the employees.
+
+```drawing
+id: FIG-REG-00593
+# Only $7,000 of the largest pay counts
+text: Bars to compare. First employee: $5,000. Second employee: $7,000. Third employee: $7,000 and $33,000 (over the limit). $19,000 × 0.6% = $114.
+stack max=40000 First employee
+- green 5000 $5,000
+stack max=40000 Second employee
+- green 7000 $7,000
+stack max=40000 Third employee
+- green 7000 $7,000
+- (hatch) 33000 $33,000 ;; Over the limit
+small $19,000 × 0.6% = $114
+```
 
 </MultipleChoice>
 
@@ -855,6 +1007,17 @@ Throughout 2026, Panda Industries, an applicable large employer, offers minimum 
   > This charges \$3,340 for all 80 full-time employees. The no-offer payment excludes the first 30.
 
 An applicable large employer that fails to offer minimum essential coverage to at least 95% of its full-time employees and their dependents owes the no-coverage penalty (Penalty A) if at least one full-time employee receives a premium tax credit. Panda offered coverage to 70 of 80, or 87.5%, and four employees received credits, so the payment applies. It is figured on all full-time employees, not just those without an offer, minus the first 30: (80 - 30) × \$3,340 = \$167,000.
+
+```drawing
+id: FIG-REG-00595
+# Panda pays for 50 employees, not for the 10 it left out
+text: Bars to compare. All 80 full-time employees: 50 ($3,340 each: $167,000) and 30 (not counted). Those with no offer: 10.
+stack max=80 All 80 full-time employees
+- green 50 50 ;; $3,340 each: __$167,000__
+- (hatch) 30 30 ;; Not counted
+stack max=80 Those with no offer
+- gray 10 10
+```
 
 </MultipleChoice>
 

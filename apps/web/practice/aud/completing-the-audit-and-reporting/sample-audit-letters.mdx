@@ -44,6 +44,19 @@ An auditor begins its third annual audit of Grizzly Industries, an issuer, on un
 
 For an issuer, AS 1301 requires the auditor to establish an understanding of the terms of the audit with the audit committee and to record it in an engagement letter, which the auditor provides to the audit committee annually. That holds in Grizzly's third year even though nothing has changed. A nonissuer audit differs on both points: under AU-C 210 the auditor agrees the terms with management or those charged with governance and, on a recurring audit, assesses whether the terms need revising rather than sending a new letter every year.
 
+```drawing
+id: FIG-AUD-01457
+# An issuer's letter goes out every year, changed or not
+text: A table. Terms agreed with, Issuer: Audit committee; Nonissuer: Management or the board. Engagement letter, Issuer: Provided every year; Nonissuer: New one only if needed.
+table In the third year | Issuer | Nonissuer
+- Terms agreed with | __Audit committee__ | Management or the board
+- Engagement letter | __Provided every year__ | New one only if needed
+[phone]
+table In the third year | Issuer | Nonissuer
+- Agree with | __Audit committee__ | Management or the board
+- New letter | __Every year__ | If needed
+```
+
 </MultipleChoice>
 
 ## Confirmation Request {/* #confirmation-request */}
@@ -82,6 +95,16 @@ Panda Industries ignores two positive confirmation requests for its December 31,
 
 A positive request that is never returned is not evidence of anything, so for each nonresponse the auditor performs alternative procedures, such as examining cash received after year-end, shipping documents, and the signed customer order. Panda has paid nothing, so there are no subsequent receipts to examine, and the auditor turns to the documents that show the sale took place: the shipping documents for the December shipments and Panda's signed orders. Bear's own journals and subledger show only what Bear recorded, and a negative request to a customer that ignores requests adds nothing.
 
+```drawing
+id: FIG-AUD-01458
+# With no reply and no payment, look at the sale itself
+text: Questions in order. Did the customer confirm the balance? (No: two requests ignored). If yes: The reply is the evidence. Has it paid the invoices since year-end? (No: both unpaid). If yes: Match the cash to the invoices. At the end: Shipping documents and signed orders.
+fork
+- Did the customer confirm the balance? ;; No: two requests ignored | Yes > The reply is the evidence
+- Has it paid the invoices since year-end? ;; No: both unpaid | Yes > Match the cash to the invoices
+- (end) Shipping documents and signed orders
+```
+
 </MultipleChoice>
 
 ## Reading Sun Bear's Reply {/* #reading-sun-bears-reply */}
@@ -111,6 +134,27 @@ By what amount is Bear's December 31, Year 1, receivable from Polar overstated?
 
 Each exception is investigated to see whether it reflects a misstatement in Bear's records or only timing. The \$5,000 check was mailed December 30 and deposited January 3, so Bear had not received it at year-end and correctly still showed the amount as owed. The \$2,600 of goods was shipped FOB shipping point on December 31, so the sale and the receivable belonged in Bear's Year 1 records even though Polar recorded the purchase in January. The \$1,000 shipment billed twice is an error: Bear's correct receivable is \$40,000 - \$1,000 = \$39,000, so the balance is overstated by \$1,000, with a matching overstatement of sales. The auditor also considers whether the duplicate billing points to a deficiency in internal control.
 
+```drawing
+id: FIG-AUD-01459
+# From Polar's balance to Bear's, with one real error
+text: A running total: Polar's balance, $31,400; check in the mail, plus $5,000; goods on the way, plus $2,600; billed twice, plus $1,000; Bear's balance, $40,000. Only the double billing is a misstatement.
+bridge h=360 min=30000 $
+- (start) Polar's // balance | 31400
+- Check in // the mail | +5000
+- Goods on // the way | +2600
+- Billed // twice | +1000
+- (total) Bear's // balance | 40000
+small The columns start at $30,000. Only the double billing is a misstatement.
+[phone]
+table | Amount
+- Polar's balance | $31,400
+- Check in the mail | 5,000
+- Goods on the way | 2,600
+- Billed twice | 1,000
+- (total) Bear's balance | $40,000
+small Only the double billing is a misstatement.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01734">
@@ -127,6 +171,17 @@ The auditor sends positive confirmation requests to 60 of Bear Co.'s customers. 
   > All six exceptions must be investigated, including the four that look like timing differences, and the five nonresponses need alternative procedures: 6 + 5 = 11.
 
 Replies that agree with Bear's records settle those 49 balances. AU-C 505 requires the auditor to investigate every exception to determine whether it indicates a misstatement. A customer's statement that it mailed a payment in late December points to a timing difference, but the auditor confirms it with Bear's cash receipts and deposits after year-end before accepting it, so all six exceptions need work. A positive request that is never returned provides no evidence, so each of the five nonresponses needs alternative procedures, such as examining cash received after year-end, shipping documents, and signed customer orders. The auditor performs further procedures on 6 + 5 = 11 balances.
+
+```drawing
+id: FIG-AUD-01460
+# Only an agreeing reply needs no more work
+text: A bar. The 60 requests: 49 (agree: done), 6 (differ) and 5 (silent). 6 + 5 = 11 balances need further procedures.
+stack max=60 The 60 requests
+- gray 49 49 ;; Agree: done
+- green 6 6 ;; Differ
+- dark 5 5 ;; Silent
+small 6 + 5 = 11 balances need further procedures.
+```
 
 </MultipleChoice>
 
@@ -165,6 +220,17 @@ Thicket & Den LLP refuses to answer the audit inquiry letter about the *Ridgeway
   > A disclaimer follows when the possible effects are both material and pervasive, or when management itself refuses to send the letter. Here the effects are not pervasive, and management cooperated.
 
 A refusal by the lawyer to respond is a limitation on the scope of the audit when alternative procedures cannot provide the evidence. The auditor then modifies the opinion, and the form depends on how far the possible effects reach: a qualified opinion when they are material but not pervasive, and a disclaimer when they are material and pervasive. Bear's management consented and asked the lawyer to reply, so the limitation was not imposed by management, which would point to a disclaimer or withdrawal. Because the auditor judged the possible effects material but not pervasive, it expresses a qualified opinion.
+
+```drawing
+id: FIG-AUD-01461
+# Who blocked the evidence, and how much it could matter
+text: Questions in order. Did management keep the lawyer from replying? If yes: Disclaim or withdraw. Do other procedures give the evidence? If yes: No modification. Could the effects be pervasive? If yes: Disclaimer of opinion. At the end: Qualified opinion.
+fork
+- Did management keep the lawyer from replying? | Yes > Disclaim or withdraw
+- Do other procedures give the evidence? | Yes > No modification
+- Could the effects be pervasive? | Yes > Disclaimer of opinion
+- (end) Qualified opinion
+```
 
 </MultipleChoice>
 
@@ -267,6 +333,16 @@ Polar Inc., a nonissuer, did not perform its fourth-quarter sales cutoff review.
 
 The letter defines a material weakness as a deficiency, or a combination of deficiencies, in internal control such that there is a reasonable possibility that a material misstatement of the financial statements will not be prevented, or detected and corrected, on a timely basis. Polar's quarterly cutoff review did not operate, and a material overstatement of sales went undetected; it was corrected only because the auditor found it. That fits the definition of a material weakness. The firm communicates it in writing to management and those charged with governance, describing the deficiency and its potential effects.
 
+```drawing
+id: FIG-AUD-01462
+# The auditor caught what Polar's controls should have
+text: Questions in order. Did a control catch the error? If yes: The control worked. Was the error material? If no: A lesser deficiency. At the end: Material weakness.
+stairs
+- Did a control // catch the error? | Yes > The control worked
+- Was the error // material? | No > A lesser // deficiency
+- (end) Material // weakness
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01742">
@@ -283,6 +359,18 @@ In January, Year 2, the auditor of Bear Co., a nonissuer, meets with the CFO and
   > The written communication is due no later than 60 days after the report release date, March 16: 15 days remain in March, 30 in April, and 15 more reach May 15.
 
 AU-C 265 requires significant deficiencies and material weaknesses to be communicated in writing to management and those charged with governance. The communication is best made by the report release date and must be made no later than 60 days after it. An earlier oral communication of a weakness that needs prompt action is useful, but it does not replace the written letter. Bear's report was released March 16, Year 2, so the deadline is 60 days later: 15 days remain in March, April adds 30 for a total of 45, and 15 more days reach May 15, Year 2.
+
+```drawing
+id: FIG-AUD-01463
+# The meeting does not count, and release starts the clock
+text: A timeline. January: Told in a meeting. March 6: Report date. March 16: Release. May 15: Letter due. A period: 60 days.
+timeline 0..120 pad=60
+- 5 w=300 January ;; Told in a meeting
+- 50 ^ w=300 March 6 ;; Report date
+- 60 w=300 March 16 ;; Release
+- 120 w=300 __May 15__ ;; Letter due
+- span green 60..120 60 days
+```
 
 </MultipleChoice>
 

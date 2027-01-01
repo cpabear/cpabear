@@ -48,6 +48,21 @@ A CPA's report on Polar Inc.'s schedule of water usage ends, "Based on our revie
 
 The SSAEs offer three levels of service, and the report's wording tells them apart. An examination gives reasonable (high) assurance through extensive procedures, similar to an audit, and ends in an opinion. A review gives limited assurance, mainly through inquiry and analytical procedures, and ends in a negative-form conclusion: the practitioner is not aware of any material modifications that should be made. An agreed-upon procedures engagement gives no assurance and reports only the procedures and findings. The quoted sentence is a negative-form conclusion, so the engagement is a review: limited assurance, mainly from inquiry and analytical procedures.
 
+```drawing
+id: FIG-AUD-00768
+# The last sentence gives the service away
+text: A table. "In our opinion", Service: Examination; Assurance: Reasonable. "We are not aware of", Service: Review; Assurance: Limited. Procedures and findings, Service: Agreed-upon procedures; Assurance: None.
+table The report ends | Service | Assurance
+- "In our opinion" | Examination | Reasonable
+- (hl) "We are not aware of" | Review | Limited
+- Procedures and findings | Agreed-upon procedures | None
+[phone]
+table The report ends | Assurance
+- "In our opinion" | Reasonable
+- (hl) "We are not aware of" | Limited
+- Procedures and findings | None
+```
+
 </MultipleChoice>
 
 ## Examination Engagements {/* #examination-engagements */}
@@ -131,6 +146,21 @@ Kodiak Bank engages a CPA to perform agreed-upon procedures on Polar Inc.'s rece
   > This ignores the \$50 limit Kodiak Bank agreed to. Reporting every finding is the rule only when the engaging party has agreed to no limit.
 
 In an agreed-upon procedures engagement, the practitioner reports all findings, because users draw their own conclusions from them. Materiality applies to the findings only when the engaging party agrees to a limit, and the report then describes the limit. Kodiak Bank, the engaging party, agreed to \$50. Polar's request for \$200 has no effect without Kodiak Bank's agreement, and the materiality the CPA would use in an audit plays no part. Of the five differences, only the \$35 difference is below \$50, so the report lists four (\$85, \$150, \$310, and \$1,900) and describes the \$50 limit.
+
+```drawing
+id: FIG-AUD-00772
+# The bank's limit is the only one that counts
+text: A table. $50, Whose it is: Agreed to by the bank; Differences to list: 4. $200, Whose it is: Polar's wish; Differences to list: 2. $500, Whose it is: The CPA's, for an audit; Differences to list: 1.
+table Limit | Whose it is | Differences to list
+- $50 | Agreed to by the bank | __4__
+- $200 | Polar's wish | 2
+- $500 | The CPA's, for an audit | 1
+[phone]
+table Limit | Whose | To list
+- $50 | The bank's | __4__
+- $200 | Polar's wish | 2
+- $500 | For an audit | 1
+```
 
 </MultipleChoice>
 
@@ -216,6 +246,15 @@ On October 1, Year 2, Polar Inc. borrowed \$2,400,000 at 5% a year to acquire a 
 
 An examination opinion on pro forma financial information covers whether management's assumptions provide a reasonable basis for presenting the effects of the transaction, whether the pro forma adjustments give appropriate effect to those assumptions, and whether the pro forma column applies the adjustments properly to the historical amounts. Management assumes the loan was outstanding all year at 5%, which means \$2,400,000 × 5% = \$120,000 of interest for Year 2. Polar's historical income statement already has three months of it: \$120,000 × 3/12 = \$30,000. The adjustment must add the other nine months: \$120,000 - \$30,000 = \$90,000. The 25% tax rate bears on income tax expense, not on the interest adjustment.
 
+```drawing
+id: FIG-AUD-00776
+# The books already have the last three months
+text: A bar. Interest for a full year: $120,000: $90,000 (January to September: to add) and $30,000 (October to December: recorded).
+stack max=120000 Interest for a full year: $120,000
+- green 90000 __$90,000__ ;; January to September: to add
+- gray 30000 $30,000 ;; October to December: recorded
+```
+
 </MultipleChoice>
 
 ## Compliance Attestation {/* #compliance-attestation */}
@@ -236,5 +275,20 @@ A foundation wants a CPA's report on Grizzly Inc.'s compliance with the terms of
   > Compilations under the SSARSs cover financial statements and prospective and pro forma financial information, not compliance, and they give no opinion or conclusion in any case.
 
 Under AT-C 315, a practitioner may examine an entity's compliance with specified requirements, such as the terms of a grant, or perform agreed-upon procedures on compliance or on internal control over compliance. A review is not available. The foundation wants an opinion or a conclusion, which rules out agreed-upon procedures, whose report gives findings only. The engagement that would give a conclusion at less cost, a review, is not permitted for compliance, so the CPA performs an examination, which ends in an opinion.
+
+```drawing
+id: FIG-AUD-00777
+# The cheaper conclusion is not on the menu
+text: A table. Examination, Allowed?: Yes; The report gives: An opinion. Review, Allowed?: No; The report gives: A conclusion. Agreed-upon procedures, Allowed?: Yes; The report gives: Findings only.
+table On compliance | Allowed? | The report gives
+- (hl) Examination | Yes | An opinion
+- Review | No | A conclusion
+- Agreed-upon procedures | Yes | Findings only
+[phone]
+table On compliance | Allowed? | Gives
+- (hl) Examination | Yes | An opinion
+- Review | No | A conclusion
+- Agreed-upon procedures | Yes | Findings
+```
 
 </MultipleChoice>

@@ -55,6 +55,24 @@ What amount, if any, of overexpenditure did Bear City incur in Year 2?
 
 An overexpenditure is spending above an appropriation at the legal level of budgetary control. Bear City controls spending by department, so each department's total actual expenditures are compared with its total final appropriations. Police spent \$3,150,000 + \$380,000 + \$190,000 = \$3,720,000 against \$3,700,000, an overexpenditure of \$20,000. Fire spent \$2,770,000 against \$2,800,000, within its budget. The line-item overruns inside each department are not violations at this level of control.
 
+```drawing
+id: FIG-BAR-01109
+# Only the last row is tested against the budget
+text: A table. Salaries, Police: $150,000 over; Fire: $60,000 under. Supplies, Police: 120,000 under; Fire: 30,000 over. Equipment, Police: 10,000 under. Whole department, Police: $20,000 over; Fire: $30,000 under.
+table Over or under budget | Police | Fire
+- Salaries | $150,000 over | $60,000 under
+- Supplies | 120,000 under | 30,000 over
+- Equipment | 10,000 under |
+- (total) Whole department | __$20,000 over__ | $30,000 under
+[phone]
+table | Police | Fire
+- Salaries | +$150,000 | -$60,000
+- Supplies | -120,000 | +30,000
+- Equipment | -10,000 |
+- (total) Department | __+$20,000__ | -$30,000
+small Above the budget is +, and below it is -.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01221">
@@ -111,6 +129,19 @@ Grizzly County records its general fund budget, which includes an expected trans
 
 The budget entry records expected inflows as debits and authorized outflows as credits, with Budgetary Fund Balance as the balancing figure. Estimated Revenues and Estimated Other Financing Sources therefore normally have debit balances, and Appropriations and Estimated Other Financing Uses have credit balances. Budgetary Fund Balance Reserved for Encumbrances, credited when purchase orders are issued, also has a credit balance.
 
+```drawing
+id: FIG-BAR-01110
+# The budget entry turns the usual sides around
+text: A table. Coming in: revenues, transfers in, When planned: Debit; When it happens: Credit. Going out: spending, transfers out, When planned: Credit; When it happens: Debit.
+table Money | When planned | When it happens
+- Coming in: revenues, transfers in | __Debit__ | Credit
+- Going out: spending, transfers out | Credit | Debit
+[phone]
+table Money | Planned | Actual
+- Coming in | __Debit__ | Credit
+- Going out | Credit | Debit
+```
+
 </MultipleChoice>
 
 ### Example: Original Budget With a Surplus {/* #example-original-budget-with-a-surplus */}
@@ -140,11 +171,29 @@ Bear City's general fund had fund balance of \$1,000,000 at January 1, Year 2. T
 
 The budget entry records plans, not transactions: Estimated Revenues, Appropriations, and Budgetary Fund Balance are budgetary accounts that are reversed at year-end and never reach the fund balance reported in the statements. Fund balance changes only with actual revenues and expenditures: \$1,000,000 + \$5,100,000 - \$4,750,000 = \$1,350,000.
 
+```drawing
+id: FIG-BAR-01111
+# Only what happened reaches fund balance
+text: A table. Revenues, Budget: $5,000,000; Actual: $5,100,000. Spending, Budget: (4,800,000); Actual: (4,750,000). Surplus, Budget: 200,000; Actual: 350,000. Added to the $1,000,000, Budget: Nothing; Actual: $350,000.
+table | Budget | Actual
+- Revenues | $5,000,000 | $5,100,000
+- Spending | (4,800,000) | (4,750,000)
+- Surplus | 200,000 | 350,000
+- (total) Added to the $1,000,000 | Nothing | __$350,000__
+[phone]
+table | Budget | Actual
+- Revenues | $5,000,000 | $5,100,000
+- Spending | (4,800,000) | (4,750,000)
+- Surplus | 200,000 | 350,000
+- (total) Added | Nothing | __$350,000__
+small It is added to the opening $1,000,000.
+```
+
 </MultipleChoice>
 
 ### Example: Original Budget With a Deficit and Transfers {/* #example-original-budget-with-a-deficit-and-transfers */}
 
-<Picture name="plan" />
+<Picture name="township-deficit-plan" />
 
 Polar Township adopts a budget with estimated revenues of \$3,200,000, an expected transfer in from another fund of \$150,000, appropriations of \$3,500,000, and an authorized transfer out of \$100,000. Inflows of \$3,350,000 fall short of outflows of \$3,600,000 by \$250,000, so Budgetary Fund Balance is debited.
 
@@ -318,7 +367,7 @@ Cr. Appropriations (Fire)[bud] 60,000
 
 ## Encumbrances {/* #encumbrances */}
 
-<Picture name="contract" />
+<Picture name="purchase-order-reserve" />
 
 An **encumbrance** is a commitment, such as a purchase order or a signed contract, for goods or services not yet received. Recording it sets aside part of the appropriation so the same money cannot be committed twice. The available appropriation at any moment is:
 
@@ -412,11 +461,22 @@ The remaining purchase orders were still open at year-end. What amount of the pu
 
 Available appropriation = appropriations - expenditures - outstanding encumbrances. The final appropriation is \$2,500,000. Expenditures are the actual invoices of \$690,000 plus \$1,300,000 of costs that were not encumbered, or \$1,990,000. Outstanding encumbrances are the orders not yet filled, at their estimated cost: \$900,000 - \$700,000 = \$200,000. So \$2,500,000 - \$1,990,000 - \$200,000 = \$310,000 remains available.
 
+```drawing
+id: FIG-BAR-01112
+# Open orders take up the appropriation too
+text: A bar. The final appropriation: $2,500,000: $1,300,000 (salaries and other), $690,000 (goods received), $310,000 (available) and $200,000 (on order).
+stack max=2500000 The final appropriation: $2,500,000
+- gray 1300000 $1,300,000 ;; Salaries and other
+- gray 690000 $690,000 ;; Goods received
+- green 310000 $310,000 ;; Available
+- dark 200000 $200,000 ;; On order
+```
+
 </MultipleChoice>
 
 ### Partial Deliveries and Canceled Orders {/* #partial-deliveries-and-canceled-orders */}
 
-<Picture name="packages" />
+<Picture name="partial-delivery" />
 
 Purchase orders do not always arrive in one piece. When only part of an order is received, the government reverses the encumbrance for the **estimated cost of the part received** and leaves the rest open. The expenditure, as always, is the actual invoice for what arrived. When an order is **canceled**, the government reverses the remaining encumbrance, and that part of the appropriation becomes available again. No expenditure is recorded for goods that never arrive.
 
@@ -469,6 +529,17 @@ Grizzly County's general fund issued a purchase order for 200 laptops at an esti
   > This keeps the whole order encumbered until it is complete. The encumbrance for each part of an order is reversed when that part arrives.
 
 The order was encumbered at 200 × \$1,100 = \$220,000. When 120 laptops arrived, the county reversed the encumbrance for their estimated cost, 120 × \$1,100 = \$132,000, and recorded expenditures at the \$129,600 invoiced. The remaining encumbrance is \$220,000 - \$132,000 = \$88,000, the estimate for the 80 laptops still on order.
+
+```drawing
+id: FIG-BAR-01113
+# The estimate goes on the order, and comes off the same way
+text: Bars to compare. Encumbered: 200 laptops at $1,100 each: $132,000 (120 arrived: reversed) and $88,000 (80 still on order). Spent: $129,600 (the invoices for the 120).
+stack max=220000 Encumbered: 200 laptops at $1,100 each
+- gray 132000 $132,000 ;; 120 arrived: reversed
+- green 88000 $88,000 ;; 80 still on order
+stack max=220000 Spent
+- dark 129600 $129,600 ;; The invoices for the 120
+```
 
 </MultipleChoice>
 
@@ -569,7 +640,7 @@ At year-end the budgetary accounts are closed by reversing the original budget a
 
 ### Outstanding Encumbrances {/* #outstanding-encumbrances */}
 
-<Picture name="hourglass" />
+<Picture name="lapsing-budget" />
 
 Some purchase orders are still open at year-end. What happens to them depends on whether the government's appropriations **lapse** at year-end.
 
@@ -607,6 +678,16 @@ What amount should Bear City report as assigned fund balance for these encumbran
   > This includes all three. An encumbered amount is reported within the classification that already applies to its resources: restricted for the grant, committed for the park, and assigned only for the office equipment.
 
 GASB 54 has no separate category for encumbrances. An encumbered amount is reported within the classification that already applies to the resources that will pay it: the \$40,000 payable from the restricted grant stays restricted, and the \$30,000 payable from resources the council committed by ordinance stays committed. Encumbered amounts whose resources are not already restricted or committed may not be reported as unassigned, so the \$60,000 office equipment order is reported as assigned. Significant encumbrances are also disclosed in the notes.
+
+```drawing
+id: FIG-BAR-01114
+# Each order follows the money that will pay for it
+text: Questions in order. Is the money restricted by a grant? If yes: Radios: restricted, $40,000. Did the council commit it by ordinance? If yes: Park: committed, $30,000. At the end: Office equipment: assigned, $60,000.
+fork
+- Is the money restricted by a grant? | Yes > Radios: restricted, $40,000
+- Did the council commit it by ordinance? | Yes > Park: committed, $30,000
+- (end) Office equipment: assigned, $60,000
+```
 
 </MultipleChoice>
 
@@ -828,6 +909,25 @@ Cr. Appropriations[bud] 450,000
 
 The balance is a credit of \$200,000 - \$50,000 = \$150,000, the final planned surplus: (\$9,300,000 + \$100,000) - (\$9,050,000 + \$200,000) = \$150,000.
 
+```drawing
+id: FIG-BAR-01115
+# The final budget is the original plus the changes
+text: A table. Estimated revenues, Original: $9,000,000; Change: $300,000; Final: $9,300,000. Transfer in, Original: 0; Change: 100,000; Final: 100,000. Appropriations, Original: (8,600,000); Change: (450,000); Final: (9,050,000). Transfer out, Original: (200,000); Change: 0; Final: (200,000). Budgetary Fund Balance, Original: $200,000; Change: ($50,000); Final: $150,000.
+table Budget | Original | Change | Final
+- Estimated revenues | $9,000,000 | $300,000 | $9,300,000
+- Transfer in | 0 | 100,000 | 100,000
+- Appropriations | (8,600,000) | (450,000) | (9,050,000)
+- Transfer out | (200,000) | 0 | (200,000)
+- (total) Budgetary Fund Balance | $200,000 | ($50,000) | __$150,000__
+[phone]
+table In thousands | First | Final
+- Estimated revenues | $9,000 | $9,300
+- Transfer in | 0 | 100
+- Appropriations | (8,600) | (9,050)
+- Transfer out | (200) | (200)
+- (total) Surplus | $200 | __$150__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01239">
@@ -853,6 +953,18 @@ What amounts should Bear City report for these items as liabilities and as assig
 
 A liability arises when goods or services are received, not when they are ordered or when they are paid for. The \$100,000 of supplies has arrived, so the city has reversed the encumbrance and recorded expenditures and vouchers payable of \$100,000. The \$60,000 of purchase orders and the \$120,000 contract are encumbrances, which are never liabilities. Because appropriations lapse, the city closes them at year-end and reports \$60,000 + \$120,000 = \$180,000 within fund balance, and because the resources have no other constraint, the classification is assigned.
 
+```drawing
+id: FIG-BAR-01116
+# An order becomes a liability on the day it arrives
+text: The life of an order on a line. Once ordered, it is an encumbrance, as the $60,000 of equipment and the $120,000 of repairs still are. Once it arrives, it is an expenditure and a liability, as the $100,000 of supplies is. Payment ends the liability.
+timeline 0..6
+- 0 Ordered
+- 3 __It arrives__
+- 6 Paid
+- span gray 0..3 Encumbrance: $180,000
+- span green 3..6 Liability: $100,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01240">
@@ -877,6 +989,16 @@ Dr. Estimated Other Financing Uses[bud] 300,000
 Cr. Estimated Revenues[bud] 5,600,000
 Cr. Estimated Other Financing Sources[bud] 200,000
 Cr. Budgetary Fund Balance[bud] 200,000
+```
+
+```drawing
+id: FIG-BAR-01117
+# Closing takes the planned deficit back out
+text: A T account of Budgetary Fund Balance: debit side, Budget entry: planned deficit, $200,000; credit side, Closing entry, $200,000; debit side, After closing, $0.
+tacct Budgetary Fund Balance
+- left Budget entry: planned deficit | 200,000
+- right Closing entry | __200,000__
+- left (total) After closing | 0
 ```
 
 </MultipleChoice>

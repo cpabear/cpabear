@@ -69,6 +69,16 @@ In May, Year 2, Bear City's council voted to sell an office building (historical
 
 Under GASB 104, a capital asset is held for sale if the government has decided to sell it and the sale is probable within one year of the statement date. Assets held for sale stay in their major class in the rollforward, and the note discloses their historical cost and accumulated depreciation by class, plus the carrying amount of any debt they secure. The office building meets both conditions. The land meets the first but not the second, and the snowplows have only a recommendation, not a decision. Bear City discloses a historical cost of \$4,000,000 and accumulated depreciation of \$2,500,000 for buildings held for sale.
 
+```drawing
+id: FIG-BAR-01019
+# A decision and a date make an asset held for sale
+text: Questions in order. Has the council decided to sell it? If no: Snowplows: $600,000. Is the sale probable within a year? If no: Land: $1,200,000. At the end: Office building: $4,000,000.
+fork
+- Has the council decided to sell it? | No > Snowplows: $600,000
+- Is the sale probable within a year? | No > Land: $1,200,000
+- (end) Office building: $4,000,000
+```
+
 </MultipleChoice>
 
 ## The Modified Approach {/* #the-modified-approach */}
@@ -110,6 +120,21 @@ Bear City does not capitalize its history museum's collection, which is exhibite
   > The gift is recorded at its \$250,000 acquisition value as contribution revenue, and because the map joins a noncapitalized collection, an equal program expense is recognized.
 
 Governments generally capitalize works of art and historical treasures, at historical cost or, if donated, at acquisition value. A collection that is held for public exhibition rather than financial gain, is protected and preserved, and is subject to a policy that sale proceeds buy other collection items may be left uncapitalized, as Bear City has chosen. A donated item added to such a collection is still recorded in the government-wide statements: Bear City recognizes \$250,000 of contribution revenue and an equal \$250,000 program expense, so the map never appears among its capital assets. The notes describe the collection and explain why it is not capitalized.
+
+```drawing
+id: FIG-BAR-01020
+# The map comes in and goes out in the same year
+text: A table. Contribution revenue, In this collection: $250,000; If it were capitalized: $250,000. Program expense, In this collection: $250,000; If it were capitalized: $0. Capital asset, In this collection: $0; If it were capitalized: $250,000.
+table A donated map worth $250,000 | In this collection | If it were capitalized
+- Contribution revenue | $250,000 | $250,000
+- Program expense | __$250,000__ | $0
+- (total) Capital asset | $0 | $250,000
+[phone]
+table The map | Not capitalized | Capitalized
+- Revenue | $250,000 | $250,000
+- Expense | __$250,000__ | $0
+- (total) Asset | $0 | $250,000
+```
 
 </MultipleChoice>
 
@@ -165,6 +190,17 @@ What amounts should the long-term liabilities rollforward in the same notes repo
 
 The long-term liabilities note rolls each liability forward and shows the amount due within one year, and the schedule of debt service requirements shows principal and interest for each of the next five years, then in five-year blocks. The two tie together. The schedule's total principal, \$24,000,000, is the bonds' ending balance, and the first year's principal, \$2,400,000, is their amount due within one year. The \$6,000,000 of interest becomes a liability only as time passes, so it is in neither amount. The unused line of credit is disclosed in the same note, but it is not a liability.
 
+```drawing
+id: FIG-BAR-01021
+# Interest that is still to come is not a liability yet
+text: A bar. The schedule's total: $30,000,000: $21,600,000 (principal due later) and $6,000,000 (interest to come). The first part is the $2,400,000 of principal due within one year.
+stack max=30000000 The schedule's total: $30,000,000
+- green 2400000
+- gray 21600000 $21,600,000 ;; Principal due later
+- (hatch) 6000000 $6,000,000 ;; Interest to come
+small The first part is the $2,400,000 of principal due within one year.
+```
+
 </MultipleChoice>
 
 ## Variable-Rate and Short-Term Debt {/* #variable-rate-and-short-term-debt */}
@@ -185,6 +221,19 @@ On July 1, Year 1, the first day of its fiscal year, Bear City owed \$1,000,000 
   > This counts the repayment of the tax anticipation notes but not the \$2,000,000 repaid on the line of credit in May, so it understates decreases, which are \$8,000,000.
 
 Short-term debt, such as tax anticipation notes and draws on lines of credit, stays out of the long-term liability rollforward, but GASB 38 requires a schedule of its activity for the year (beginning balance, increases, decreases, and ending balance) and the purpose of the borrowing. Increases are the \$6,000,000 of notes plus the \$3,000,000 drawn, \$9,000,000. Decreases are the \$6,000,000 of notes repaid plus the \$2,000,000 repaid on the line, \$8,000,000. The ending balance is \$1,000,000 + \$9,000,000 - \$8,000,000 = \$2,000,000. The variable-rate bonds are long-term debt: they belong in the rollforward, and their interest in the debt service schedule is computed at the 3% rate in effect at the statement date.
+
+```drawing
+id: FIG-BAR-01022
+# All the year's short-term borrowing goes in the schedule
+text: A T account of Short-term debt: credit side, July 1: line of credit, $1,000,000; credit side, Notes issued, $6,000,000; credit side, Drawn on the line, $3,000,000; debit side, Notes repaid, $6,000,000; debit side, Line repaid, $2,000,000; credit side, June 30, $2,000,000.
+tacct Short-term debt
+- right July 1: line of credit | 1,000,000
+- right Notes issued | 6,000,000
+- right Drawn on the line | 3,000,000
+- left Notes repaid | 6,000,000
+- left Line repaid | 2,000,000
+- right (total) June 30 | 2,000,000
+```
 
 </MultipleChoice>
 
@@ -215,6 +264,17 @@ Every borrower has made its payments when due, and nothing indicates that the ci
 
 Under GASB 91, an issuer does not report conduit debt obligations as liabilities. An issuer with an additional commitment, such as Bear City's moral obligation pledge for the hospital bonds, would report a liability only if qualitative factors indicated that it is more likely than not to support debt service, and none do. The notes still describe the obligations and the commitments and disclose the aggregate outstanding principal of the obligations that share the same type of commitment. For the limited commitments, \$8,000,000 + \$4,500,000 = \$12,500,000. The hospital bonds' \$22,000,000 is disclosed separately, with more detail about the additional commitment.
 
+```drawing
+id: FIG-BAR-01023
+# Bonds are added up by what the city promised
+text: A bar. Conduit debt still outstanding: $34,500,000: $8,000,000 (factory), $4,500,000 (dormitory) and $22,000,000 (hospital: a further promise). The first two share the limited commitment: $12,500,000.
+stack max=34500000 Conduit debt still outstanding: $34,500,000
+- green 8000000 $8,000,000 ;; Factory
+- green 4500000 $4,500,000 ;; Dormitory
+- gray 22000000 $22,000,000 ;; Hospital: a further promise
+small The first two share the limited commitment: $12,500,000.
+```
+
 </MultipleChoice>
 
 ## Other Required Disclosures {/* #other-required-disclosures */}
@@ -236,6 +296,18 @@ Bear City's financial statements for the year ended June 30, Year 2, were comple
 
 GASB 105 defines subsequent events as those that occur after the statement date but before the statements are available to be issued, meaning they are complete under GAAP and every approval needed for issuance has been obtained. Bear City's statements met the first test on September 15 and the second on October 5, when the council approved them, so the notes disclose October 5, Year 2, as the date through which subsequent events were evaluated. A recognized event in that period adjusts the statements, and a significant nonrecognized event is described in the notes, with an estimate of its effect or a statement that no estimate can be made.
 
+```drawing
+id: FIG-BAR-01024
+# Available means complete and approved, not posted
+text: A timeline. June 30. September 15: Complete. October 5: Complete and approved. October 20: Posted. A period: Events evaluated.
+timeline 6..11
+- 6.2 June 30
+- 8.5 ^ w=420 September 15 ;; Complete
+- 9.2 w=420 October 5 ;; __Complete and approved__
+- 9.7 ^ w=300 October 20 ;; Posted
+- span green 6.2..9.2 Events evaluated
+```
+
 </MultipleChoice>
 
 ## Tax Abatements {/* #tax-abatements */}
@@ -256,5 +328,15 @@ Grizzly County agreed to abate half of Polar Inc.'s \$800,000 of Year 2 county p
   > This adds both the city's abatement and the rate cut. Neither belongs in the county's disclosure of the agreements it entered into.
 
 Under GASB 77, a tax abatement results from an agreement in which a government forgoes taxes and a taxpayer promises a specific action that benefits the government or its citizens. For its own agreements, Grizzly County discloses the gross reduction in its tax revenues, on an accrual basis: \$800,000 × 50% = \$400,000. The city's agreement reduces the county's revenues too, but it is disclosed separately as an abatement entered into by another government, with the city's name, the tax, and the \$300,000 gross reduction. The rate cut is not an abatement at all.
+
+```drawing
+id: FIG-BAR-01025
+# Not every loss of tax revenue is the county's abatement
+text: Questions in order. Did a taxpayer promise something in return? If no: Rate cut: not an abatement. Did the county make the agreement? If no: City's deal: shown separately. At the end: Polar's agreement: $400,000.
+fork
+- Did a taxpayer promise something in return? | No > Rate cut: not an abatement
+- Did the county make the agreement? | No > City's deal: shown separately
+- (end) Polar's agreement: $400,000
+```
 
 </MultipleChoice>

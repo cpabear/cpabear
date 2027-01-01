@@ -9,7 +9,7 @@ import {
 } from "react";
 
 import { useExamLook } from "@site/src/components/Practice/settings";
-import { type Area, examArea } from "../screen";
+import { type Area, examArea, useWidePreview } from "../screen";
 import { AnswerKey } from "./AnswerKey";
 import { DocBlocks } from "./DocBlocks";
 import { DocumentReview } from "./DocumentReview";
@@ -24,6 +24,8 @@ import type { Span } from "./highlight";
 import {
   BOOK_PANE,
   EXAM_PANE,
+  PREVIEW_PANE,
+  PREVIEW_WIDTH,
   type Rect,
   type Viewport,
   cascadeRect,
@@ -44,6 +46,8 @@ interface OpenWindow {
   rect: Rect;
   /** The exam's room when the window was put there. */
   room: Area;
+  /** It was open from the start, so it does not take the keyboard. */
+  quiet?: boolean;
 }
 
 /** Runs of prose are set in one column; a response area between them is on its own. */
@@ -76,6 +80,8 @@ interface SimulationItemProps {
   /** Set under the task, at the end of what scrolls. Null in the book's look,
    *  whose card has it at its foot. */
   footer: ReactNode;
+  /** In a preview, the exhibits that are open from the start. */
+  preview?: { exhibits: string[] };
 }
 
 /**
@@ -87,7 +93,9 @@ export function SimulationItem(props: SimulationItemProps) {
   const { question, active, onRaiseExhibits } = props;
   const responses = props.responses ?? NO_RESPONSES;
   const { onRespond } = props;
-  const pane = useExamLook() === "book" ? BOOK_PANE : EXAM_PANE;
+  const bookLook = useExamLook() === "book";
+  const wide = useWidePreview() && props.preview !== undefined;
+  const pane = bookLook ? BOOK_PANE : wide ? PREVIEW_PANE : EXAM_PANE;
   const respond = useCallback(
     (changes: ResponseChanges) => onRespond(question.id, changes),
     [onRespond, question.id],
@@ -162,6 +170,16 @@ export function SimulationItem(props: SimulationItemProps) {
       return [...now, { id, rect, room }];
     });
   };
+
+  // A preview opens with an exhibit beside the task, where it has the room.
+  const first = props.preview?.exhibits;
+  useEffect(() => {
+    const room = examArea();
+    if (!first || room.width < PREVIEW_WIDTH) return;
+    onRaiseExhibits(first);
+    setWindows(first.map((id, i) => ({ id, rect: cascadeRect(i, room, PREVIEW_PANE), room, quiet: true })));
+    // Once, as it opens: after that the windows are the reader's.
+  }, []);
 
   const raise = (id: string) => {
     onRaiseExhibits([id]);
@@ -263,6 +281,7 @@ export function SimulationItem(props: SimulationItemProps) {
               room={windows[depth].room}
               pane={pane}
               zIndex={props.exhibitZ(link.id)}
+              quiet={windows[depth].quiet}
               onChange={(rect) =>
                 setWindows((now) => now.map((w) => (w.id === link.id ? { ...w, rect, room: examArea() } : w)))
               }

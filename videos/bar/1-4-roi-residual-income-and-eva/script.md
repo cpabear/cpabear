@@ -3,7 +3,6 @@ number: 1.4
 title: The division that says no: // ROI, residual income, and EVA
 subtitle: The project is good. The score is the problem.
 bear: scale
-question: MCQ-BAR-00015
 ---
 
 ## No, thank you (hook)
@@ -144,30 +143,6 @@ recap
 ```
 
 Here they are together. [s1] ROI is a percentage. [s1b] It's margin times turnover, and it's good for comparing a big division with a small one. [s2] Residual income is in dollars. [s2b] It's operating income, minus a charge for the assets. [s3] And EVA [s3b] is the same idea, after tax, at the cost of capital. [s4] The company should want any project [s4b] that earns more than its money costs. ROI is the only one of the three that can tell a manager not to take it.
-
-## One from the book (question)
-
-Now try one from the book. Kodiak's Western division gives you its margin, its turnover, and its assets, and the return that Kodiak requires. You're asked for residual income, in dollars. One number is only there to distract you. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Margin times turnover is the return
-[left 52]
-table tight
-- @q1 ROI: 8% × 2.0 | @q1b 16%
-- @q2 Required | @q2b (10%)
-- (total) @q3 Above the line | @q3b 6%
-eq @q4 6% | @q4+0.3 × $3,000,000 | @q5 **= $180,000**
-[right]
-answers
-- @x1 ($60,000) ;; Used the margin as the return
-- @ok $180,000
-- @x2 $300,000 ;; The charge for the assets
-- @x3 $480,000 ;; Income before the charge
-```
-
-There isn't any operating income given, so begin with the return. [q1] Margin times turnover is 8% times 2, [q1b] and that's 16%. [q2] Kodiak requires [q2b] 10. [q3] So the division earns [q3b] 6% more than it has to, [q4] on $3 million of assets, [q5] and that's $180,000. [ok] The sales growth doesn't matter. [x1] If you got a negative 60, you compared the 8% margin to the 10%. The margin is what it keeps from each sale, not what it earns on its assets. [x2] $300,000 is the charge that you were supposed to subtract. [x3] And $480,000 is the operating income, before you took the charge off.
 
 ## Where to go next (outro)
 

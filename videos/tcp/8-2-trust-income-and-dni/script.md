@@ -156,31 +156,6 @@ table | Accounting income | DNI | Taxable income
 
 So here are all three, side by side. [a1] Taxable interest and dividends are in every one. [a3] Tax-exempt interest is in the first two. [a4] The gain is only in the last one, as long as it stays in the trust. [a5] The fee is different every time. Clara's half, then all of it, then the part that's deductible. [a6] The exemption [a7] and the deduction are just for taxable income. [a8] Three questions, and three answers. What does Clara get? What's the most she can be taxed on? And what's the trust taxed on?
 
-## One from the book (question)
-
-Here's one from the chapter. It's another trust, and it has to pay all of its income to Pat. You want DNI. Before you start, read what the agreement says about capital gains, and about the fees. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Here, the gain stays in
-[left 52]
-table The Sloth Income Trust | DNI
-- @q1 Taxable interest | $40,000
-- @q2 Qualified dividends | 10,000
-- @q3 Capital gain | 25,000
-- @q4 Trustee's fees | (5,000)
-- (total) @q5 DNI | $70,000
-[right]
-answers
-- @ok $70,000
-- @x1 $45,000 ;; Takes out the gain
-- @x2 $69,700 ;; Exemption not added back
-- @x3 $75,000 ;; Leaves out the fees
-```
-
-Start with what came in. [q1] $40,000 of interest, [q2] and $10,000 of dividends. [q3] Now the gain. This agreement says that gains are income, so Pat gets it, and it stays in. [q4] Take off the fees, [q5] and DNI is $70,000. [ok] There's no tax-exempt interest, so there's nothing else to do. Now the wrong ones. [x1] $45,000 takes the gain out, and that's the habit I warned you about. [x2] $69,700 is taxable income before the deduction for Pat. The $300 exemption still has to go back in. [x3] And $75,000 forgets about the fees, and those bring DNI down.
-
 ## Where to go next (outro)
 
 [links] So when you see a trust's receipts, ask which column you're in. [next] In the next video, we'll work a whole simulation. There are two people to pay, and more money goes out than there is DNI. So who gets taxed?

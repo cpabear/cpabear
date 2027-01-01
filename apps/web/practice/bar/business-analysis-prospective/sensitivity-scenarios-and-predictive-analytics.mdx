@@ -48,6 +48,25 @@ Kodiak Partners is evaluating a \$600,000 machine that would save \$24 of direct
 
 Only the labor saving depends on volume; the service contract, the depreciation tax shield, and the investment do not. Each unit adds \$24 × 75% = \$18 of after-tax cash flow a year, so each 1,000 units is worth \$18,000 × 3.790787 = \$68,234 of NPV. At 8,000 units the NPV is \$59,597 - \$136,468 = (\$76,871), and at 11,000 units it is \$59,597 + \$68,234 = \$127,831, a swing of \$204,702. Volume's range runs from a negative NPV to a positive one.
 
+```drawing
+id: FIG-BAR-00914
+# Volume's range runs from a loss to a gain
+text: A line chart of net present value by units a year: a loss of $76,871 at 8,000 units, $59,597 at the budgeted 10,000, and $127,831 at 11,000. The swing between the two ends is $204,702.
+chart h=480 x=7900..11050 y=-100000..150000:50000 $ xt="8000 Low end, 10000 Budget, 11000 High end"
+- line gray 8000,-76871 11000,127831
+- dot green 8000,-76871 at=8120,-78000 ;; -$76,871
+- dot dark 10000,59597 at=10080,30000 ;; $59,597
+- dot green 11000,127831 at=10440,128000 ;; $127,831
+small Net present value, at 8,000, 10,000, and 11,000 units a year
+[phone]
+chart h=500 x=7900..11100 y=-100000..150000:50000 $ xt="8000 Low end, 10000 Budget, 11000 High"
+- line gray 8000,-76871 11000,127831
+- dot green 8000,-76871 at=8260,-80000 ;; -$76,871
+- dot dark 10000,59597 at=10120,22000 ;; $59,597
+- dot green 11000,127831 at=9620,130000 ;; $127,831
+small Net present value, at 8,000, 10,000, and 11,000 units a year
+```
+
 </MultipleChoice>
 
 ## Where the Decision Flips {/* #where-the-decision-flips */}
@@ -89,6 +108,25 @@ Grizzly Inc. is evaluating a \$400,000 machine with a five-year life and no salv
   > This cuts the labor saving to \$18 but keeps volume at 9,000 units. A scenario changes every assumption its story moves, so volume falls too.
 
 A scenario changes several assumptions together. In the worst case, the savings are 7,000 × \$18 = \$126,000 a year, less the \$30,000 contract, or \$96,000 before tax and \$72,000 after tax. Depreciation of \$80,000 a year saves \$20,000 of tax, so the annual cash flow is \$92,000 and the NPV is \$92,000 × 3.790787 - \$400,000 = (\$51,248). The shift in mix lowers operating income but not the NPV, because the machine saves the same amount on each product. The base-case NPV is \$102,279, so the decision does not survive the worst case.
+
+```drawing
+id: FIG-BAR-00915
+# Two of the three changes sink the machine
+text: A running total: Base case, $102,279; $2 less saved on each unit, minus $51,176; 2,000 fewer units, minus $102,351; worst case, $51,248. The shift in mix changes nothing: the machine saves the same on both products.
+bridge h=380 $
+- (start) Base case | 102279
+- $2 less saved // on each unit | -51176
+- 2,000 fewer // units | -102351
+- (total) Worst case | -51248
+small The shift in mix changes nothing: the machine saves the same on both products.
+[phone]
+table | Amount
+- Base case | $102,279
+- $2 less saved on each unit | (51,176)
+- 2,000 fewer units | (102,351)
+- (total) Worst case | ($51,248)
+small The shift in mix changes nothing: the machine saves the same on both products.
+```
 
 </MultipleChoice>
 
@@ -161,6 +199,21 @@ Polar Inc. is deciding whether to launch a new product. It estimates a 25% chanc
   > This is the NPV of a success, not weighted by its 25% probability. The study does not make success more likely; it only tells Polar in advance.
 
 Solve the tree backward. Without the study, launching has an expected NPV of 0.25 × \$600,000 + 0.75 × (-\$300,000) = \$150,000 - \$225,000 = -\$75,000, worse than the \$0 of not launching, so Polar's best choice is not to launch. With perfect information, Polar launches only when the product will succeed: 0.25 × \$600,000 + 0.75 × \$0 = \$150,000. The expected value of perfect information is \$150,000 - \$0 = \$150,000. It is not the expected loss avoided here, because without the study Polar avoids that loss anyway by not launching; what the study adds is the success Polar would otherwise forgo.
+
+```drawing
+id: FIG-BAR-00916
+# Without the study, Polar's best choice is to stay out
+text: A table. Succeeds, 25%, Launch now: $600,000; Stay out: $0; Study first: $600,000. Fails, 75%, Launch now: -$300,000; Stay out: $0; Study first: $0. Worth on average, Launch now: -$75,000; Stay out: $0; Study first: $150,000.
+table Outcome | Launch now | Stay out | Study first
+- Succeeds, 25% | $600,000 | $0 | $600,000
+- Fails, 75% | -$300,000 | $0 | $0
+- (total) Worth on average | -$75,000 | $0 | __$150,000__
+[phone]
+table | Launch | Stay out | Study
+- Good | $600,000 | $0 | $600,000
+- Bad | -$300,000 | $0 | $0
+- (total) Worth | -$75,000 | $0 | __$150,000__
+```
 
 </MultipleChoice>
 
@@ -238,6 +291,25 @@ All three drivers are statistically significant, and the standard error of the e
   > This adds the competing stores' effect instead of subtracting it. Their coefficient is -12, so 4 stores lower the prediction by 48 units.
 
 Substitute each driver's value into the equation, entering advertising in thousands of dollars: 140 + (22 × 10) + (3.5 × 30) - (12 × 4) = 140 + 220 + 105 - 48 = 417 units. Every value lies within the range of the data, so the prediction is not an extrapolation. With a standard error of 20 units, the rough 95% range is 377 to 457 units.
+
+```drawing
+id: FIG-BAR-00917
+# Each driver adds its part, and rivals take some back
+text: A running total: Intercept, 140; 10 dealers, plus 220; $30,000 of advertising, plus 105; 4 competing stores, minus 48; predicted units, 417.
+bridge h=360
+- (start) Intercept | 140
+- 10 dealers | +220
+- $30,000 of // advertising | +105
+- 4 competing // stores | -48
+- (total) Predicted // units | 417
+[phone]
+table | Amount
+- Intercept | 140
+- 10 dealers | 220
+- $30,000 of advertising | 105
+- 4 competing stores | (48)
+- (total) Predicted units | 417
+```
 
 </MultipleChoice>
 
@@ -331,6 +403,23 @@ Kodiak Partners calls every customer its model flags as likely to cancel. A call
 
 Total cost is the number flagged times the cost of a call plus the number missed times the cost of a lost customer. The current cutoff misses 60 - 40 = 20 customers and the lower one 60 - 48 = 12. With M as the cost of a lost customer, the totals are equal when 50 × \$400 + 20M = 90 × \$400 + 12M, or \$20,000 + 20M = \$36,000 + 12M, so M = \$2,000. Above \$2,000 the lower cutoff costs less, even though its precision falls from 80% (40 ÷ 50) to 53% (48 ÷ 90) as its recall rises from 67% to 80%.
 
+```drawing
+id: FIG-BAR-00918
+# Past $2,000 a lost customer, more calls cost less
+text: A chart of total cost by what a lost customer costs. The current cutoff starts at $20,000 and rises faster, the lower cutoff starts at $36,000 and rises more slowly, and they meet at $2,000 a customer, where both cost $60,000.
+chart h=480 x=0..4000 y=0..100000:25000 $ xt="0 Cheap to lose, 4000 Costly to lose" right=40
+- line gray 0,20000 4000,100000 at=2000,92000 ;; Current cutoff
+- line green 0,36000 4000,84000 at=2900,50000 ;; Lower cutoff
+- dot dark 2000,60000 at=2060,38000 ;; $2,000
+small Total cost, by the cost of one lost customer
+[phone]
+chart h=500 x=0..4000 y=0..100000:25000 $ xt="0 Cheap to lose, 4000 Costly to lose" right=40
+- line gray 0,20000 4000,100000 at=700,92000 ;; Current cutoff
+- line green 0,36000 4000,84000 at=2250,30000 ;; Lower cutoff
+- dot dark 2000,60000 at=1150,71000 ;; $2,000
+small Total cost, by the cost of one lost customer
+```
+
 </MultipleChoice>
 
 ## Reviewing a Planning Analysis {/* #reviewing-a-planning-analysis */}
@@ -352,6 +441,23 @@ Panda Industries is evaluating a \$300,000 machine with a five-year life and no 
 
 The review checklist catches both mistakes. Frame the decision as a comparison: the \$20,000 study is paid whether or not Panda buys the machine, so it stays out. And use after-tax cash flows, counting depreciation only through the tax it saves: \$110,000 × 75% = \$82,500 of after-tax savings plus \$60,000 × 25% = \$15,000 of tax saved, or \$97,500 a year, the same as the \$37,500 of net income plus the \$60,000 of depreciation added back. The NPV is \$97,500 × 3.790787 - \$300,000 = \$369,602 - \$300,000 = \$69,602, so the machine earns more than Panda's 10% required return rather than falling far short of it.
 
+```drawing
+id: FIG-BAR-00919
+# Two fixes turn a loss into a gain
+text: A running total: Analyst's NPV, $177,845; study, paid either way, plus $20,000; depreciation, not cash, plus $227,447; correct NPV, $69,602.
+bridge h=380 $
+- (start) Analyst's // NPV | -177845
+- Study, paid // either way | +20000
+- Depreciation, // not cash | +227447
+- (total) Correct // NPV | 69602
+[phone]
+table | Amount
+- Analyst's NPV | ($177,845)
+- Study, paid either way | 20,000
+- Depreciation, not cash | 227,447
+- (total) Correct NPV | $69,602
+```
+
 </MultipleChoice>
 
 ## Integrated Case: Bear Co.'s Recommendation {/* #integrated-case-bear-cos-recommendation */}
@@ -372,5 +478,22 @@ Grizzly Inc. is evaluating an automated line that would save direct labor for fi
   > This discounts the \$16,000 pre-tax difference. The contract is deductible, so the saving after tax is only \$12,000 a year.
 
 Pricing the contract per unit turns a fixed cost into a variable one, so it costs less when volume falls. At 7,000 units, the per-unit price costs \$56,000 a year against \$72,000 for the fixed price, a saving of \$16,000 before tax and \$12,000 after tax. Over five years at 10%, that is worth \$12,000 × 3.790787 = \$45,489 of NPV. The investment, the labor saving, and depreciation are the same under either price, so they drop out. Above 9,000 units the fixed price would be cheaper, so the per-unit price gives up a little upside for less risk in a bad year.
+
+```drawing
+id: FIG-BAR-00920
+# Below 9,000 units, the per-unit contract is cheaper
+text: A chart of the contract's yearly cost. The fixed price is $72,000 at any volume. At $8 a unit, the cost rises with volume: $56,000 at 7,000 units, $72,000 at 9,000, and more above that.
+chart h=460 x=5000..11000 y=0..100000:50000 $ xt="7000 Slow years, 9000 Budget" right=40
+- line gray 5000,72000 11000,72000 at=5300,85000 ;; $72,000 a year
+- line green 5000,40000 11000,88000 at=8500,97000 ;; $8 a unit
+- dot dark 7000,56000 at=7100,36000 ;; $16,000 less
+small That is $12,000 a year after tax, worth $45,489 over five years.
+[phone]
+chart h=480 x=5000..11000 y=0..100000:50000 $ xt="7000 Slow years, 9000 Budget" right=40
+- line gray 5000,72000 11000,72000 at=5300,90000 ;; $72,000 a year
+- line green 5000,40000 11000,88000 at=9100,36000 ;; $8 a unit
+- dot dark 7000,56000 at=6100,20000 ;; $16,000 less
+small After tax, $12,000 a year, worth $45,489 over five years.
+```
 
 </MultipleChoice>

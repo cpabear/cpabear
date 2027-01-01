@@ -36,6 +36,16 @@ The auditor of Bear Co. performs four procedures on Bear's Year 2 records. Which
 
 Audit sampling applies a procedure to less than 100% of a population so that the items selected are expected to be representative, and uses the results to reach a conclusion about the whole population. Selecting specific items, such as every item over a threshold or every entry with an unusual feature, is not sampling, because the results are not projected to the items not tested. A procedure applied to every item, such as a data analytic over all the entries, is not sampling either.
 
+```drawing
+id: FIG-AUD-01138
+# Sampling speaks for the items that nobody looked at
+text: Questions in order. Is every item tested? If yes: Not sampling. Were the items picked for being large or unusual? If yes: Not sampling. At the end: Sampling: 60 stand for 8,000.
+fork
+- Is every item tested? | Yes > Not sampling
+- Were the items picked for being large or unusual? | Yes > Not sampling
+- (end) Sampling: 60 stand for 8,000
+```
+
 </MultipleChoice>
 
 ---
@@ -67,6 +77,16 @@ The auditor of Grizzly Industries selects a sample of 80 sales invoices and exam
   > The pricing errors are evidence about the dollar amount of misstatement and must be projected and evaluated as well.
 
 Attribute sampling measures how often a control fails; variables sampling measures how many dollars of misstatement an account contains. A single sample can serve both purposes, as here, but the auditor evaluates the two results separately: the 3 missing approvals as a deviation rate compared with the tolerable deviation rate, and the \$2,400 of pricing errors as misstatements projected to the population and compared with tolerable misstatement.
+
+```drawing
+id: FIG-AUD-01139
+# One sample, and two separate answers
+text: The same 80 invoices: Were they approved?: 3 were not: a deviation rate; Were they priced correctly?: $2,400 of errors: dollars to project.
+tree
+- The same 80 invoices
+  - Were they approved? ;; 3 were not: a __deviation rate__
+  - Were they priced correctly? ;; $2,400 of errors: __dollars to project__
+```
 
 </MultipleChoice>
 
@@ -118,6 +138,18 @@ The auditor of Polar Inc. plans a sample to test whether Polar's accounts payabl
   > December payments settled liabilities before year-end, so they were no longer payables at December 31. They come from the wrong period to reveal an unrecorded year-end liability.
 
 To test completeness, the auditor samples from a population that would contain the omitted items and traces them into the records. Unrecorded payables at year-end usually show up when they are paid, so cash disbursements after year-end (along with receiving reports and unmatched vendor invoices) are the natural population. Sampling the recorded payables points in the other direction and tests existence. Before sampling, the auditor also obtains evidence that the population listing is complete.
+
+```drawing
+id: FIG-AUD-01140
+# A bill left out of the books shows up when it is paid
+text: A timeline. December: Goods arrive, and no bill is recorded. December 31: Payables are too low. January and February: Polar pays the bill.
+timeline 0..3 pad=0
+- year gray 0..1.5 Year 1
+- year gray 1.5..3 Year 2
+- 0.8 w=340 December ;; Goods arrive, and no bill is recorded
+- 1.45 ^ w=340 December 31 ;; Payables are too low
+- 2.3 w=420 __January and February__ ;; Polar pays the bill
+```
 
 </MultipleChoice>
 
@@ -185,6 +217,16 @@ One of Sloth Security's customers did not reply to two receivable confirmation r
   > When neither the designed procedure nor a suitable alternative can be performed on a selected item, AICPA auditing standards (GAAS) require the auditor to treat it as a misstatement in a test of details.
 
 An unanswered confirmation normally leads to alternative procedures, such as examining cash received after year-end and shipping documents. When no suitable alternative can be performed, AICPA auditing standards (GAAS) require the auditor to treat the item as a misstatement (or, in a test of controls, a deviation) when evaluating the sample. Replacement is only for items to which the procedure does not apply. The auditor also considers whether the reason the item could not be tested has implications for the risk of fraud.
+
+```drawing
+id: FIG-AUD-01141
+# What happens when a customer does not reply
+text: Questions in order. Did the customer reply? If yes: Use the reply. Can shipping or cash records support the balance? (A flood destroyed them). If yes: Use them instead. At the end: Treat it as a misstatement.
+fork
+- Did the customer reply? | Yes > Use the reply
+- Can shipping or cash records support the balance? ;; A flood destroyed them | Yes > Use them instead
+- (end) Treat it as a misstatement
+```
 
 </MultipleChoice>
 
@@ -271,6 +313,23 @@ Sloth Security receives and deposits cash every day of the week. To test the dai
   > That describes monetary unit selection, which favors larger items. Systematic selection by day gives each day the same chance.
 
 Systematic selection picks every nth item after a random start, and with a random start it can be used in statistical sampling. Its weakness is a pattern in the population that lines up with the interval. Here the interval of 7 matches the weekly cycle, so all of the roughly 52 days selected fall on one weekday: if the start is a Monday, the sample holds only the busiest days, and otherwise it never tests a Monday. The auditor should choose an interval that does not match the weekly cycle or use random selection.
+
+```drawing
+id: FIG-AUD-01142
+# Every seventh day is the same day of the week
+text: Four weeks of days in rows, from Monday to Sunday. Every seventh day after a start on Monday is a Monday. After a start on any other day, no Monday is ever picked.
+svg h=432
+<text class="ax" x="32" y="40" text-anchor="middle">Mon</text><text class="ax" x="136" y="40" text-anchor="middle">Tue</text><text class="ax" x="240" y="40" text-anchor="middle">Wed</text><text class="ax" x="344" y="40" text-anchor="middle">Thu</text><text class="ax" x="448" y="40" text-anchor="middle">Fri</text><text class="ax" x="552" y="40" text-anchor="middle">Sat</text><text class="ax" x="656" y="40" text-anchor="middle">Sun</text>
+<many name="calendar" count="28" across="7" x="0" y="62" size="64" step="104" green="1 8 15 22" />
+<text x="860" y="130" font-weight="500">A start on Monday</text><text class="ax" x="860" y="178">Every day picked is a busy Monday</text>
+<text x="860" y="290" font-weight="500">A start on any other day</text><text class="ax" x="860" y="338">No Monday is ever picked</text>
+[phone]
+svg h=660
+<text class="ax" x="32" y="40" text-anchor="middle">Mon</text><text class="ax" x="136" y="40" text-anchor="middle">Tue</text><text class="ax" x="240" y="40" text-anchor="middle">Wed</text><text class="ax" x="344" y="40" text-anchor="middle">Thu</text><text class="ax" x="448" y="40" text-anchor="middle">Fri</text><text class="ax" x="552" y="40" text-anchor="middle">Sat</text><text class="ax" x="656" y="40" text-anchor="middle">Sun</text>
+<many name="calendar" count="28" across="7" x="0" y="62" size="64" step="104" green="1 8 15 22" />
+<text x="0" y="530" font-weight="500">A start on Monday</text><text class="ax" x="330" y="530">Mondays alone</text>
+<text x="0" y="600" font-weight="500">Any other start</text><text class="ax" x="330" y="600">Never a Monday</text>
+```
 
 </MultipleChoice>
 
@@ -380,6 +439,16 @@ The auditor of Kodiak Partners tests a sample of 60 cash disbursements for evide
 
 Sampling risk is the risk that a conclusion based on a sample differs from the conclusion the auditor would reach by testing the entire population, and a larger sample reduces it. Nonsampling risk is the risk of a wrong conclusion for any other reason, such as choosing an inappropriate procedure, misreading evidence, or failing to recognize a deviation. Planning, supervision, and quality management reduce nonsampling risk; sample size does not.
 
+```drawing
+id: FIG-AUD-01143
+# A larger sample cures only one of the two risks
+text: A wrong conclusion: Sampling risk: The sample is unlike the rest: test more items; Nonsampling risk: A missed approval: supervise and review.
+tree
+- A wrong conclusion
+  - Sampling risk ;; The sample is unlike the rest: test more items
+  - Nonsampling risk ;; __A missed approval__: supervise and review
+```
+
 </MultipleChoice>
 
 ### The Four Sampling Risks {/* #the-four-sampling-risks */}
@@ -437,6 +506,21 @@ The auditor of Kodiak Partners tests a sample of purchase orders for the require
   > The sample made the control look better than it is, so control risk was assessed too low, and relying on the control can leave material misstatements undetected.
 
 In a test of controls, the risk of assessing control risk too low (overreliance) threatens effectiveness, and the risk of assessing it too high (underreliance) threatens efficiency. In a test of details, the matching risks are incorrect acceptance (effectiveness) and incorrect rejection (efficiency). The risks that make things look better than they are threaten the opinion, so sample size planning focuses on them.
+
+```drawing
+id: FIG-AUD-01144
+# What looks better than it is can spoil the opinion
+text: A table. Test of controls, Looks better than it is: Overreliance; Looks worse than it is: Underreliance. Test of details, Looks better than it is: Incorrect acceptance; Looks worse than it is: Incorrect rejection. What it threatens, Looks better than it is: Effectiveness; Looks worse than it is: Efficiency.
+table | Looks better than it is | Looks worse than it is
+- Test of controls | __Overreliance__ | Underreliance
+- Test of details | Incorrect acceptance | Incorrect rejection
+- What it threatens | __Effectiveness__ | Efficiency
+[phone]
+table | Looks better | Looks worse
+- Controls | __Overreliance__ | Underreliance
+- Details | Incorrect acceptance | Incorrect rejection
+- Threatens | __Effectiveness__ | Efficiency
+```
 
 </MultipleChoice>
 
@@ -497,6 +581,19 @@ The auditor of Panda Industries plans confirmation samples to test the existence
 
 In a test of details, the acceptable risk of incorrect acceptance rises as the assessed risk of material misstatement falls and as other substantive procedures directed at the same assertion provide more assurance. Only the division with a low assessed risk and an analytical procedure aimed at existence has both. A procedure aimed at another assertion, such as valuation, does not count. In tests of controls, by contrast, auditors usually accept only a low risk of assessing control risk too low, commonly 5% or 10%.
 
+```drawing
+id: FIG-AUD-01145
+# Other evidence lets a sample carry more risk
+text: A table. Low, Another test of existence: The most; No other test of existence: Less. High, Another test of existence: Less; No other test of existence: The least.
+table Assessed risk | Another test of existence | No other test of existence
+- Low | __The most__ | Less
+- High | Less | The least
+[phone]
+table Assessed risk | Other test | No other test
+- Low | __The most__ | Less
+- High | Less | The least
+```
+
 </MultipleChoice>
 
 ---
@@ -523,6 +620,15 @@ To test the existence of Grizzly Industries' receivables, the auditor confirms a
   > Choosing some items deliberately does not keep the random selection of the rest from being a sample. The 60 represent the smaller balances, so their misstatements are projected.
 
 Testing every balance over \$200,000 is selecting specific items: any misstatement in the 12 is an actual misstatement, counted in full and not projected to anything else. The 60 balances chosen at random from the other 3,000 are an audit sample. Because confirmation here is a test of details, the sample is evaluated with variables sampling, which measures dollars of misstatement, and its misstatements are projected to the 3,000 smaller balances only. The auditor then considers the projected misstatement together with the misstatements found in the 12 large balances.
+
+```drawing
+id: FIG-AUD-01146
+# The sample speaks only for the balances it came from
+text: A bar. Grizzly's receivables: 45% (12 large balances, all tested: count what is found) and 55% (3,000 balances, 60 tested: project what is found).
+stack max=100 Grizzly's receivables
+- gray 45 45% ;; 12 large balances, all tested: count what is found
+- green 55 55% ;; 3,000 balances, 60 tested: __project__ what is found
+```
 
 </MultipleChoice>
 
@@ -557,6 +663,15 @@ To test whether Panda Industries' cash disbursements for Year 1 were approved be
   > Block selection is not random-based, so it cannot support a statistical sample at all. The problem is that it seldom represents the population.
 
 Block selection takes a contiguous group of items, such as all the disbursements of one month. It is rarely appropriate on its own, because one block seldom represents a full year: the control may have operated differently in other months, under other staff, or before a change in procedures. Here the auditor tested 400 of about 4,500 disbursements, all from December, so the results say little about the rest of Year 1. Random selection, or systematic selection with a random start, across the whole year would avoid the problem.
+
+```drawing
+id: FIG-AUD-01147
+# All 400 come from one month in twelve
+text: A bar. About 4,500 disbursements in Year 1: About 4,100 (january to November: none tested) and 400 (December).
+stack max=4500 About 4,500 disbursements in Year 1
+- gray 4100 About 4,100 ;; January to November: none tested
+- green 400 400 ;; December
+```
 
 </MultipleChoice>
 

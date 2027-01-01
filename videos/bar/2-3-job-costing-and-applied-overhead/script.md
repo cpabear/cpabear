@@ -3,7 +3,6 @@ number: 2.3
 title: Job costing: an overhead rate // set before the year begins
 subtitle: What a boat costs when the bills aren't in yet
 bear: fishing
-question: MCQ-BAR-00102
 ---
 
 ## A price by Friday (hook)
@@ -159,30 +158,6 @@ recap
 ```
 
 Most mistakes here come from mixing up what's estimated and what's actual. [r1] The rate [r1b] is estimate over estimate. [r2] What you apply [r2b] is that rate, times the actual hours. [r3] If you spent more than you applied, [r3b] it's underapplied, and cost of goods sold goes up. [r4] If you applied more than you spent, [r4b] it's overapplied, and it goes down.
-
-## One from the book (question)
-
-Here's one from the book, and there isn't a number in it. Panda Industries set its rate at the start of the year. Which one thing, all by itself, would leave its overhead overapplied? Think about what each choice does to the applied side, and to the actual side. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which side does each one move?
-[left 40]
-table tight  | Applied | Actual
-- @a More hours | Up | Same
-- @b More spending | Same | Up
-- @c Fewer hours | Down | Same
-- @d Both as planned | Same | Same
-[right]
-answers
-- @ok Actual hours above the estimate...
-- @x1 Actual overhead above the estimate... ;; Underapplied
-- @x2 Actual hours below the estimate... ;; Underapplied
-- @x3 Actual overhead and actual hours both equal... ;; Nothing left over
-```
-
-Overapplied means that the applied side is bigger. So what makes it grow? Hours do. [a] If Panda works more hours than it planned, every one of them applies more overhead. [ok] And the spending stayed where it was, so applied is above actual. That's the one. [b] More spending raises the other side, [x1] so it leaves overhead underapplied. [c] With fewer hours, Panda applies less, [x2] and that's underapplied, too. [d] And if both guesses are perfect, [x3] there's nothing left over at all. That almost never happens.
 
 ## Where to go next (outro)
 

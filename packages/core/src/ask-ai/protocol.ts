@@ -132,6 +132,9 @@ export type ChatRequest = {
   promptId?: string | null;
   /** The reader's own question. */
   message?: string | null;
+  /** Whether that question is one of the follow-ups offered under an answer,
+   *  which the reader picked rather than typed. */
+  followup?: boolean;
   context?: ChatContext;
   /** Saved answers (saved.ts) the panel played since the chat's last answer
    *  from the API, in order. The API adds them to the chat before this

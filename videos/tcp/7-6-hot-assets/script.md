@@ -153,32 +153,6 @@ image partners 1:1 w=360
 
 So do it in this order. [z1] Add up what she realizes, [z1b] and don't forget her share of the debt. [z2] Subtract her basis, [z2b] and that's the total. [z3] Take out her share of the gain in the hot assets, [z3b] and that's ordinary. [z4] The capital part is whatever's left, [z4b] and it can go below zero.
 
-## One from the book (question)
-
-Now one from the book. They want two amounts, the ordinary income and the capital gain. There's some debt in there. And there's a sentence about a Section 754 election, so decide whether you need it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Total gain, then the inventory's share
-[left 54]
-table Sam's sale | Amount
-- @a1 Cash | $90,000
-- @a2 His share of the debt | 20,000
-- @a3 His outside basis | (60,000)
-- (total) @a4 Total gain | $50,000
-- @a5 Ordinary: 25% of $60,000 | 15,000
-- @a6 Capital: the rest | 35,000
-[right]
-answers
-- @ok $15,000; $35,000
-- @x1 $0; $50,000 ;; Skips the hot asset
-- @x2 $15,000; $15,000 ;; Skips the debt
-- @x3 $25,000; $25,000 ;; Uses value, not gain
-```
-
-[a1] Sam gets $90,000 in cash, [a2] and he's rid of $20,000 of debt. [a3] Take off his $60,000 of basis, [a4] and the total's $50,000. [a5] The inventory went up by $60,000, and a quarter of that is $15,000. That's ordinary. [a6] [ok] So $35,000 is capital. [x1] $0 and $50,000 never looked inside. [x2] $15,000 and $15,000 left out the debt. [x3] And $25,000 is a quarter of what the inventory's worth. You only want its gain. The Section 754 election's for the buyer, so Sam can ignore it.
-
 ## Where to go next (outro)
 
 [links] Faye got one check, and two kinds of income. [next] In the next video, we'll sit down with the buyer. Cole paid for a share of those unpaid bills. So when the clients finally pay, does he get taxed on money that he already paid for?

@@ -48,7 +48,7 @@ import {
   type SavedAnswersSource,
 } from "@cpabear/core/ask-ai/saved";
 import { parseMultipleChoice } from "../plugins/ask-ai-context";
-import { hash } from "../plugins/book-refs";
+import { questionHash } from "../plugins/book-refs";
 import { findQuestions, QUESTION_DIRS } from "../plugins/question-ids";
 
 const ROOT = path.resolve(__dirname, "..");
@@ -76,7 +76,7 @@ function questionsIn(source: string): Map<string, Question> {
   for (const { kind, id, line, end } of findQuestions(lines)) {
     if (kind !== "multiple-choice" || !id) continue;
     const own = lines.slice(line, end);
-    questions.set(id, { ...parseMultipleChoice(own), hash: hash(own.join("\n")) });
+    questions.set(id, { ...parseMultipleChoice(own), hash: questionHash(own) });
   }
   return questions;
 }

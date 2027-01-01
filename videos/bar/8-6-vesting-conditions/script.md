@@ -126,30 +126,6 @@ table The gate | In the fair value? | If it's missed
 
 So here are the three gates. [r1] If it's about staying, [r1a] it's not in the fair value, [r1b] and you take the cost back when somebody leaves. [r2] If it's about sales or profit, [r2a] it's not in there either. You record it while it's probable, [r2b] and you take it back if it's missed. [r3] And if it's about the share price, [r3a] it's in the fair value from the first day, [r3b] so a miss changes nothing.
 
-## One from the practice set (question)
-
-Here's one from the practice set, and there's nothing to calculate. Grizzly is choosing a condition for its stock options. Ask your question about each one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one depends on the share price?
-[left 54]
-table The condition | About
-- @a1 Three more years | Staying
-- @a2 Earnings per share | Profit
-- @a3 Revenue | Sales
-- (hl@a4+0.8) @a4 Total shareholder return | The share price
-[right]
-answers
-- @x1 Three more years of employment ... ;; Service
-- @x2 Earnings per share ... ;; Performance
-- @x3 Cumulative revenue ... ;; Performance
-- @ok Total shareholder return above ...
-```
-
-[a1] Three more years at Grizzly is about staying, [x1] so it's a service condition. [a2] Earnings per share is the one that catches people, because it has the word share in it. But it's about profit, [x2] so it's a performance condition. [a3] Revenue is about sales, [x3] so that's performance, too. [a4] And total shareholder return is what you'd make by owning the stock. It comes from the share price, plus dividends. [ok] So it's a market condition, and it's the only one that goes into the fair value on the grant date.
-
 ## Where to go next (outro)
 
 [links] So when somebody misses a target, don't reverse anything until you know what kind of target it was. [next] So far, every award was measured once. In the next one, the cost changes every single year, and one year it's even negative. [date] Try the numbers yourself as we go.

@@ -3,7 +3,6 @@ number: 7.6
 title: COBIT 2019: the board // at the top of the page
 subtitle: How one goal gets from the boardroom to somebody's desk
 bear: flag
-question: MCQ-ISC-00414
 years: as recorded
 ---
 
@@ -113,31 +112,6 @@ image siem-log-radar 1:1 w=360
 ```
 
 So here's what to keep. [r1] The board evaluates, directs, and monitors. [r2] Management plans, builds, runs, and monitors. [r3] The cascade goes from needs, to enterprise goals, to alignment goals, to objectives. [r4] And COBIT is about governance, the two NIST frameworks are about outcomes, and the last two are about controls.
-
-## One from the book (question)
-
-Here's one from the chapter. Polar Inc.'s board has picked its top goal. Find the step that Polar is standing on, and then take one step down, and only one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# One step down from an enterprise goal
-[left 40]
-list numbers
-- @t1 Drivers and needs
-- @t2 ==@t2+0.6 Enterprise goals==
-- @t3 Alignment goals
-- @t4 Objectives
-image cloud-shared-layers 1:1 w=260
-[right]
-answers
-- @ok Alignment goals, such as managed I&T-related risk
-- @x1 Stakeholder drivers and needs, such as new regulations ;; That's a step back up
-- @x2 Focus areas, such as cybersecurity and cloud computing ;; Those are topics, and not a step
-- @x3 Components, such as processes and organizational structures ;; Those are what you build with
-```
-
-Here are the four steps. [t1] Needs, [t2] enterprise goals, [t3] alignment goals, [t4] and objectives. The board ranked managed business risk first, and that's an enterprise goal, so Polar's on the second step. [ok] The next one down is alignment goals. Business risk becomes the risk from information and technology. [x1] Drivers and needs come before that, so it's already been there. [x2] Focus areas are topics that you can use COBIT for, like cloud computing. They aren't on the stairs at all. [x3] And components are what you need to meet an objective, like processes and people. They matter, but you don't know which ones you need yet.
 
 ## Where to go next (outro)
 

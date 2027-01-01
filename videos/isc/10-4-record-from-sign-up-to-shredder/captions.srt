@@ -389,11 +389,11 @@ The old one had 12 disks in it, and
 Nora's record was on one of them.
 
 88
-00:04:12,657 --> 00:04:14,311
+00:04:12,657 --> 00:04:14,310
 Somebody deleted the files first,
 
 89
-00:04:14,311 --> 00:04:16,997
+00:04:14,310 --> 00:04:16,997
 but that's like taking a
 name out of the index.
 
@@ -453,209 +453,129 @@ And if you write over one, you
 can miss some of what's there.
 
 103
-00:04:48,355 --> 00:04:49,895
+00:04:48,354 --> 00:04:49,894
 Now you're the auditor.
 
 104
-00:04:49,895 --> 00:04:52,875
+00:04:49,894 --> 00:04:52,874
 The shop says that it had
 all the old disks shredded.
 
 105
-00:04:53,015 --> 00:04:54,115
+00:04:53,014 --> 00:04:54,114
 What do you ask for?
 
 106
-00:04:54,315 --> 00:04:57,515
+00:04:54,314 --> 00:04:57,514
 Ask for the list of disks that
 came out, by serial number.
 
 107
-00:04:57,515 --> 00:04:58,615
+00:04:57,514 --> 00:04:58,614
 There are 12.
 
 108
-00:04:58,615 --> 00:05:01,215
+00:04:58,614 --> 00:05:01,214
 Then ask for proof that
 each one was destroyed.
 
 109
-00:05:01,215 --> 00:05:02,955
+00:05:01,214 --> 00:05:02,954
 There are 11 certificates.
 
 110
-00:05:02,955 --> 00:05:04,115
+00:05:02,954 --> 00:05:04,114
 So where's the other one?
 
 111
-00:05:04,115 --> 00:05:06,915
+00:05:04,114 --> 00:05:06,914
 It might be in a drawer, and it
 might be on an auction site.
 
 112
-00:05:06,915 --> 00:05:10,575
+00:05:06,914 --> 00:05:10,574
 And if you only ask whether they
 shred their disks, they'll say yes.
 
 113
-00:05:10,675 --> 00:05:12,655
+00:05:10,674 --> 00:05:12,654
 And what if her record's in the cloud?
 
 114
-00:05:12,655 --> 00:05:15,635
+00:05:12,654 --> 00:05:15,634
 You can't shred a disk that
 belongs to somebody else.
 
 115
-00:05:15,635 --> 00:05:17,619
+00:05:15,634 --> 00:05:17,619
 But if the data was always encrypted,
 
 116
-00:05:17,619 --> 00:05:20,857
+00:05:17,619 --> 00:05:20,856
 and you kept the key somewhere
 else, you can destroy the key,
 
 117
-00:05:20,857 --> 00:05:22,615
+00:05:20,856 --> 00:05:22,614
 and every copy of the key.
 
 118
-00:05:22,615 --> 00:05:25,595
+00:05:22,614 --> 00:05:25,594
 Then nobody can read the
 data, wherever it is.
 
 119
-00:05:25,595 --> 00:05:27,535
+00:05:25,594 --> 00:05:27,534
 That's called crypto-shredding.
 
 120
-00:05:29,129 --> 00:05:30,909
+00:05:29,128 --> 00:05:30,908
 So here's one record's life.
 
 121
-00:05:30,909 --> 00:05:34,069
+00:05:30,908 --> 00:05:34,068
 When you collect it, take
 less, check it, and label it.
 
 122
-00:05:34,349 --> 00:05:37,669
+00:05:34,348 --> 00:05:37,668
 While you store it and use it, limit
 who can open it, and encrypt it.
 
 123
-00:05:37,869 --> 00:05:41,429
+00:05:37,868 --> 00:05:41,428
 When you're done with it, archive it
 for as long as the schedule says.
 
 124
-00:05:41,549 --> 00:05:45,229
+00:05:41,548 --> 00:05:45,228
 A legal hold beats the schedule,
 but only for what that case needs.
 
 125
-00:05:45,229 --> 00:05:48,609
+00:05:45,228 --> 00:05:48,608
 And at the end, destroy every
 copy, and keep the proof.
 
 126
-00:05:50,159 --> 00:05:51,813
-Here's one from the practice set.
-
-127
-00:05:51,813 --> 00:05:54,313
-Polar's payday file is
-going to another company.
-
-128
-00:05:54,313 --> 00:05:55,668
-The answer has two parts,
-
-129
-00:05:55,668 --> 00:05:58,713
-so do the first one before
-you look at the second.
-
-130
-00:05:58,713 --> 00:05:59,993
-Which stage is it in?
-
-131
-00:05:59,993 --> 00:06:02,013
-Stop the video here, and work it out.
-
-132
-00:06:10,867 --> 00:06:12,698
-The file's going to the payroll company,
-
-133
-00:06:12,698 --> 00:06:14,596
-so that people get paid this week.
-
-134
-00:06:14,596 --> 00:06:17,236
-It's being shared, and that's active use.
-
-135
-00:06:17,236 --> 00:06:20,256
-It's like the shop sending
-Nora's name to the ski school.
-
-136
-00:06:20,256 --> 00:06:23,016
-It's on the internet, and there
-are bank account numbers in it.
-
-137
-00:06:23,116 --> 00:06:25,256
-So what you need is encryption in transit.
-
-138
-00:06:25,256 --> 00:06:26,636
-That's the first choice.
-
-139
-00:06:26,636 --> 00:06:29,437
-There's another copy that
-stays in Polar's own system,
-
-140
-00:06:29,437 --> 00:06:31,456
-and that one does need backups.
-
-141
-00:06:31,456 --> 00:06:34,116
-But a backup doesn't protect
-the one that's moving.
-
-142
-00:06:34,116 --> 00:06:37,936
-Archival is for when nobody needs
-it day to day, and payday's coming.
-
-143
-00:06:38,136 --> 00:06:41,336
-And input validation was for
-when the data first came in.
-
-144
-00:06:42,921 --> 00:06:45,020
+00:05:50,194 --> 00:05:52,292
 So the next time somebody
 says that the old
 
-145
-00:06:45,020 --> 00:06:47,094
+127
+00:05:52,292 --> 00:05:54,366
 disks were shredded, ask how many.
 
-146
-00:06:47,094 --> 00:06:50,054
+128
+00:05:54,366 --> 00:05:57,326
 In the next video, the customer
 doesn't wait for the schedule.
 
-147
-00:06:50,054 --> 00:06:52,714
+129
+00:05:57,326 --> 00:05:59,986
 She writes in, and says, delete my data.
 
-148
-00:06:52,714 --> 00:06:56,314
+130
+00:05:59,986 --> 00:06:03,587
 We'll follow that one request,
 day by day, for three weeks.

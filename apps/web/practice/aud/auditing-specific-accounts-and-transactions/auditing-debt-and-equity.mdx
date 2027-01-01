@@ -36,6 +36,19 @@ Bear has no recorded loan from Third Bank, but its December board minutes approv
 
 Confirmations go to every lender the client did business with during the year, including those with no recorded balance, because a reply from a lender the client left out of its records is one of the few ways to find an unrecorded borrowing. Third Bank's reply, supported by the board's approval, shows a \$150,000 note that belongs in the balance sheet. Notes payable are \$400,000 + \$250,000 + \$150,000 = \$800,000. The unused line of credit and the repaid Fourth Bank note are not liabilities at year-end, and the interest rate and collateral do not change the amount.
 
+```drawing
+id: FIG-AUD-01290
+# The third bank's reply finds a missing note
+text: Bars to compare. Owed at December 31: $800,000: $400,000 (First Bank), $250,000 (Second Bank) and $150,000 (Third Bank). In the replies, but not owed: $300,000 (unused line of credit) and $200,000 (repaid in September).
+stack max=800000 Owed at December 31: $800,000
+- gray 400000 $400,000 ;; First Bank
+- gray 250000 $250,000 ;; Second Bank
+- green 150000 $150,000 ;; Third Bank
+stack max=800000 In the replies, but not owed
+- (hatch) 300000 $300,000 ;; Unused line of credit
+- (hatch) 200000 $200,000 ;; Repaid in September
+```
+
 </MultipleChoice>
 
 ## Covenants and Classification {/* #covenants-and-classification */}
@@ -65,6 +78,19 @@ What total amount of this debt should the auditor expect Grizzly to classify as 
 
 When a covenant violation lets the lender demand repayment, long-term debt is generally reclassified as current unless the lender has waived that right for more than a year from the balance sheet date, or the agreement provides a grace period and it is probable the violation will be cured within it. The \$3,000,000 note meets the grace period exception and stays noncurrent. The waiver on the \$2,000,000 note runs only to September 30, Year 2, so the whole note is current. The bonds met their covenants, so only the \$500,000 due within the year is current. Current debt is \$2,000,000 + \$500,000 = \$2,500,000. The collateral on the bonds does not change the classification.
 
+```drawing
+id: FIG-AUD-01291
+# How much of each debt could be due within a year
+text: Bars to compare. Note due in Year 6: a cure is probable: $3,000,000 (noncurrent). Note due in Year 4: the waiver is too short: $2,000,000 (current). Serial bonds: one payment is near: $4,500,000 (noncurrent) and $500,000 (current).
+stack max=5000000 Note due in Year 6: a cure is probable
+- gray 3000000 $3,000,000 ;; Noncurrent
+stack max=5000000 Note due in Year 4: the waiver is too short
+- green 2000000 $2,000,000 ;; Current
+stack max=5000000 Serial bonds: one payment is near
+- gray 4500000 $4,500,000 ;; Noncurrent
+- green 500000 $500,000 ;; Current
+```
+
 </MultipleChoice>
 
 ## Short-Term Debt Expected to Be Refinanced {/* #short-term-debt-expected-to-be-refinanced */}
@@ -85,6 +111,18 @@ Before its Year 1 financial statements are issued, Polar Inc. signs a bank agree
   > The amount excluded from current liabilities is limited to the amount available under the agreement, so \$1,500,000 of the note would be noncurrent and only \$500,000 current, not the entire note.
 
 A short-term obligation is excluded from current liabilities when the entity intends to refinance it on a long-term basis and shows its ability to do so before the statements are issued. It can show that ability by actually refinancing, or by a financing agreement that clearly permits long-term refinancing, does not expire within one year of the balance sheet date, cannot be canceled by the lender during that year, is not in violation, and is with a lender that is financially capable of honoring it. An agreement the bank may cancel during Year 2 fails that test, so Polar has shown no ability to refinance, and the entire \$2,000,000 note is current. Because intent is easy to assert, the auditor reads the agreement, confirms its terms with the lender, and evaluates whether the lender can honor it.
+
+```drawing
+id: FIG-AUD-01292
+# Four tests before an agreement can move the note
+text: Questions in order. Was it signed before the statements are issued? If no: Current. Does it run for more than a year from the balance sheet date? If no: Current. Can the bank cancel it in Year 2? If yes: Polar: current. Can the bank honor it? If no: Current. At the end: Noncurrent, up to the amount available.
+fork
+- Was it signed before the statements are issued? | No > Current
+- Does it run for more than a year from the balance sheet date? | No > Current
+- Can the bank cancel it in Year 2? | Yes > __Polar: current__
+- Can the bank honor it? | No > Current
+- (end) Noncurrent, up to the amount available
+```
 
 </MultipleChoice>
 
@@ -107,6 +145,19 @@ Kodiak Corp.'s articles authorize 2,000,000 shares of \$5 par common stock. Its 
 
 The articles of incorporation give the par value and the number of shares authorized, and the transfer agent's confirmation gives the shares issued and outstanding, so the auditor can form an expectation for the common stock account: 1,200,000 issued shares × \$5 par = \$6,000,000. Treasury shares are issued but not outstanding, and under the cost method their \$900,000 cost is recorded in a separate contra-equity account. The auditor agrees the ledger balance to this expectation and investigates any difference.
 
+```drawing
+id: FIG-AUD-01293
+# Par value follows the shares issued, treasury ones included
+text: Bars to compare. Authorized: 2,000,000 shares. Issued: 1,200,000 shares (at $5 par: $6,000,000). Outstanding: 1,140,000 shares and 60,000 in treasury.
+stack max=2000000 Authorized
+- gray 2000000 2,000,000 shares
+stack max=2000000 Issued
+- green 1200000 1,200,000 shares ;; At $5 par: __$6,000,000__
+stack max=2000000 Outstanding
+- gray 1140000 1,140,000 shares
+- (hatch) 60000 60,000 in treasury
+```
+
 </MultipleChoice>
 
 ## Testing Dividends {/* #testing-dividends */}
@@ -127,6 +178,20 @@ On December 15, Year 1, Panda Industries declared a \$0.40 per share dividend pa
   > This adds the dividend declared on January 20, Year 2. A dividend declared after year-end is not a liability at year-end, though it may need to be disclosed as a subsequent event.
 
 A cash dividend becomes a liability when the board declares it, so the December 15 declaration creates a liability at December 31, Year 1, even though the record date and the payment both fall in Year 2. The auditor recalculates it as the rate times the shares outstanding on the record date: 700,000 issued - 50,000 in treasury = 650,000 shares, and 650,000 × \$0.40 = \$260,000. The January 20 declaration came after the balance sheet date, so it is not a Year 1 liability; the auditor considers whether it should be disclosed as a subsequent event.
+
+```drawing
+id: FIG-AUD-01294
+# Only the first dividend was declared in Year 1
+text: A timeline. December 15: First one declared. January 5: Record date. January 20: Second one declared. January 25: First one paid. A period: The first dividend: a liability of $260,000.
+timeline -5..48 pad=0
+- year gray -5..18 Year 1
+- year gray 18..48 Year 2
+- 2 w=300 December 15 ;; First one declared
+- 23 w=260 January 5 ;; Record date
+- 38 w=300 January 20 ;; Second one declared
+- 43 ^ w=300 January 25 ;; First one paid
+- span green 2..43 The first dividend: a liability of __$260,000__
+```
 
 </MultipleChoice>
 
@@ -169,5 +234,22 @@ Bear Co.'s first payroll of Year 2 totals \$95,000 and covers five working days,
   > Bear owes accrued wages of \$38,000, employer payroll taxes of \$3,040 on them, and \$14,500 of withholdings not yet remitted: \$38,000 + \$3,040 + \$14,500.
 
 The auditor recalculates accrued wages from the first payroll after year-end: \$95,000 × 2/5 = \$38,000 for the two working days that fell in Year 1. The employer's payroll taxes on those wages are \$38,000 × 8% = \$3,040, and the \$14,500 withheld from December paychecks was still owed to the taxing authorities at year-end. The total is \$38,000 + \$3,040 + \$14,500 = \$55,540.
+
+```drawing
+id: FIG-AUD-01295
+# Three liabilities come with one payroll
+text: A running total: Two days of wages, $38,000; employer's payroll taxes, plus $3,040; withheld in December, plus $14,500; owed at year-end, $55,540.
+bridge h=360 $
+- (start) Two days // of wages | 38000
+- Employer's // payroll taxes | +3040
+- Withheld // in December | +14500
+- (total) Owed at // year-end | 55540
+[phone]
+table | Amount
+- Two days of wages | $38,000
+- Employer's payroll taxes | 3,040
+- Withheld in December | 14,500
+- (total) Owed at year-end | $55,540
+```
 
 </MultipleChoice>

@@ -48,6 +48,21 @@ Kermode Broadband, an internet service provider, carries electronic claims to in
 
 A business associate creates, receives, maintains, or transmits PHI on behalf of a covered entity. HHS treats a mere conduit, such as the Postal Service or an internet service provider that only carries data and stores it no longer than the transmission requires, as outside that definition, so Grizzly Health needs no agreement with Kermode Broadband. The conduit idea is narrow, and storage does not fit it. Moon Bear Mail maintains ePHI for seven years, so it is a business associate even though the copies are encrypted and it cannot read them: encryption protects the messages' confidentiality, but Moon Bear Mail still controls their integrity and availability.
 
+```drawing
+id: FIG-ISC-00571
+# Carrying the data is not the same as keeping it
+text: A table. What it does, Kermode Broadband: Carries the claims; Moon Bear Mail: Hosts the email. How long it holds them, Kermode Broadband: Only in transit; Moon Bear Mail: Seven years. Agreement needed?, Kermode Broadband: No; Moon Bear Mail: Yes.
+table | Kermode Broadband | Moon Bear Mail
+- What it does | Carries the claims | Hosts the email
+- How long it holds them | Only in transit | __Seven years__
+- (total) Agreement needed? | No | Yes
+[phone]
+table | Kermode | Moon Bear
+- Does what | Carries claims | Hosts email
+- Keeps data | In transit | __7 years__
+- (total) Agreement? | No | Yes
+```
+
 </MultipleChoice>
 
 ## Permitted Uses and Disclosures {/* #permitted-uses-and-disclosures */}
@@ -68,6 +83,16 @@ Testing claims processing at Bear Co., a health insurer, internal auditors ask f
   > A limited data set is one way to share PHI for health care operations, not a requirement. Bear may use identifiable PHI for its own audit, limited to the minimum necessary.
 
 The Privacy Rule permits a covered entity to use and disclose PHI without authorization for treatment, payment, and health care operations, and health care operations include quality review, training, and auditing. Bear's internal audit of its claims processing is a health care operation, so the members' authorization is not needed. But the minimum necessary standard applies to uses for payment and health care operations. Its exceptions cover disclosures to a provider for treatment, disclosures to the individual, authorized uses, disclosures to HHS, and uses required by law, and none of them fits an internal audit. Bear should therefore limit what the auditors see to each claim's amount, dates of service, and billing codes.
+
+```drawing
+id: FIG-ISC-00572
+# No permission is needed, but less may be shown
+text: Questions in order. Is the audit part of health care operations? If no: The members must authorize it. Does an exception fit, such as treatment? If yes: The whole file may be used. At the end: Only amounts, dates, and billing codes.
+fork
+- Is the audit part of health care operations? | No > The members must authorize it
+- Does an exception fit, such as treatment? | Yes > The whole file may be used
+- (end) Only amounts, dates, and billing codes
+```
 
 </MultipleChoice>
 
@@ -111,6 +136,20 @@ Bear Co., a health insurer, discovers a breach of unsecured PHI that affects 1,2
 
 Every breach of unsecured PHI requires notice to the affected individuals without unreasonable delay and within 60 days of discovery. The other notices depend on size, counted two ways. For HHS, the count is everyone affected: a breach affecting 500 or more individuals is reported to HHS at the same time as the individual notices, while a smaller one goes in a log reported within 60 days after the end of the calendar year. For the media, the count is by state or jurisdiction: notice to prominent media outlets is required only where more than 500 residents are affected. Bear's breach affects 1,200 members, so HHS hears at the same time, but no state has more than 500 (460, 430, and 310), so no media notice is required.
 
+```drawing
+id: FIG-ISC-00573
+# HHS adds the states up, and the media rule does not
+text: Bars to compare. For HHS: 460 (Ohio), 430 (Indiana), 310 (Kentucky) and 500 or more. For media: 460 (Ohio, the most in any state) and More than 500.
+stack max=1200 For HHS
+- green 460 460 ;; Ohio
+- green 430 430 ;; Indiana
+- green 310 310 ;; Kentucky
+- (mark) 500 500 or more
+stack max=1200 For media
+- gray 460 460 ;; Ohio, the most in any state
+- (mark) 500 More than 500
+```
+
 </MultipleChoice>
 
 ## The Right to an Accounting of Disclosures {/* #the-right-to-an-accounting-of-disclosures */}
@@ -142,6 +181,21 @@ How many disclosures must Panda list in the accounting?
   > This lists every disclosure made in the six years before the request. The accounting leaves out disclosures for treatment, payment, and health care operations and those made under the individual's authorization.
 
 An individual may request an accounting of certain disclosures of her PHI made in the six years before the request, here from March 1, Year 2, to March 1, Year 8. The accounting leaves out disclosures for treatment, payment, and health care operations, disclosures to the individual or under her authorization, incidental and facility directory disclosures, limited data sets, and a few others. What remains is mostly public interest and benefit disclosures, such as responses to court orders, along with disclosures the rule did not permit at all. Panda lists the court-ordered records (Year 5) and the lab results mailed to the wrong patient (Year 4), for 2 disclosures. The claim (payment), the records sent to the cardiologist (treatment), and the records sent to the life insurer (authorization) are excluded. The health department report is the kind of disclosure an accounting includes, but it was made before March 1, Year 2.
+
+```drawing
+id: FIG-ISC-00574
+# Two disclosures are inside the window and not excused
+text: A timeline. Year 1: Health department: too early. Year 3: Insurer: authorized. Year 4: Wrong patient. Year 5: Court order. Year 6: Cardiologist: treatment. Year 7: Claim: payment. March 1, Year 8: She asks. A period: Six years.
+timeline 0..7.2
+- 0.36 w=300 Year 1 ;; Health department: too early
+- 2.42 w=230 Year 3 ;; Insurer: authorized
+- 3.3 ^ w=230 Year 4 ;; __Wrong patient__
+- 4.69 w=230 Year 5 ;; __Court order__
+- 5.09 ^ w=230 Year 6 ;; Cardiologist: treatment
+- 6.04 w=230 Year 7 ;; Claim: payment
+- 7.16 ^ w=230 March 1, Year 8 ;; She asks
+- span gray 1.16..7.16 Six years
+```
 
 </MultipleChoice>
 
@@ -265,6 +319,16 @@ Sun Bear Analytics, based in Dublin, replaces each customer's name and email add
 
 Pseudonymization is processing personal data so that it can no longer be linked to a particular person without additional information that is kept separately, and pseudonymized data is still personal data. Sun Bear's coded database fits that description: the codes replace the names, and the linking table sits in a separate system. Because Sun Bear can use the table to link every record back to a customer, the database still relates to identifiable people, and the GDPR's principles, lawful bases, and data subject rights still apply to it. Pseudonymization is a safeguard that lowers the risk to customers, not a way out of the regulation.
 
+```drawing
+id: FIG-ISC-00575
+# Two systems together give the names back
+text: Sales database: A code for each customer. Linking table: The code and the customer's name. Sun Bear holds both, so the coded data is still personal data.
+cards h=210
+- ![database] Sales database ;; A code for each customer
+- ![locked-files] Linking table ;; The code and the customer's name
+small Sun Bear holds both, so the coded data is still personal data.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00998">
@@ -281,6 +345,21 @@ An employee of Sun Bear Analytics, based in Dublin, emails 400 customers' names 
   > Both notices are needed only when the risk to the customers is high, as when health records are exposed. Here the risk is not high, so only the authority is told.
 
 The GDPR sets two thresholds for a personal data breach. The controller notifies the supervisory authority within 72 hours of becoming aware of the breach, unless the breach is unlikely to result in a risk to individuals. It also tells the affected individuals without undue delay, but only when the risk to them is high. Sun Bear concluded that the breach is likely to result in a risk, so the 72-hour notice to the authority applies, and that the risk is not high, so the customers need not be told. A breach unlikely to result in any risk needs neither notice, and a high-risk breach needs both.
+
+```drawing
+id: FIG-ISC-00576
+# The customers hear only when the risk is high
+text: A table. Unlikely, Tell the authority?: No; Tell the people?: No. Likely, but not high, Tell the authority?: Yes, in 72 hours; Tell the people?: No. High, Tell the authority?: Yes, in 72 hours; Tell the people?: Yes.
+table Risk to the people | Tell the authority? | Tell the people?
+- Unlikely | No | No
+- __Likely, but not high__ | Yes, in 72 hours | __No__
+- High | Yes, in 72 hours | Yes
+[phone]
+table Risk | Authority? | People?
+- Unlikely | No | No
+- __Likely, not high__ | Yes | __No__
+- High | Yes | Yes
+```
 
 </MultipleChoice>
 
@@ -302,6 +381,18 @@ Sun Bear Analytics, a Dublin company, gave its processor, Ursa Cloud, general wr
   > When another processor fails to meet its data protection obligations, the initial processor that engaged it remains fully liable to the controller for its performance.
 
 Under Article 28, a processor may engage another processor only with the controller's prior written authorization. Under a general authorization, it must tell the controller of any intended addition or replacement, giving the controller the chance to object, and it must bind the other processor by contract to the same data protection obligations. Ursa did all of this, so its use of Den was allowed. But if the other processor fails to meet those obligations, the initial processor remains fully liable to the controller. Den's failure is therefore Ursa's responsibility toward Sun Bear.
+
+```drawing
+id: FIG-ISC-00577
+# Den failed, and Ursa answers for it
+text: A timeline. Sun Bear: Controller. Ursa Cloud: Processor. Den: Ursa's own processor. A period: Ursa stays fully liable. A period: The same duties, by contract.
+timeline 0..2
+- 0 w=420 Sun Bear ;; Controller
+- 1 w=420 Ursa Cloud ;; Processor
+- 2 w=420 Den ;; Ursa's own processor
+- span green 0..0.97 __Ursa stays fully liable__
+- span gray 1.03..2 The same duties, by contract
+```
 
 </MultipleChoice>
 
@@ -345,6 +436,16 @@ A firewall separates Kodiak Outfitters' payment terminals and point-of-sale serv
 
 PCI DSS applies to the cardholder data environment, the systems that store, process, or transmit account data, and to any system connected to it or that could affect the security of that data. Segmentation is not required, but it is how an entity shrinks its scope, by isolating the cardholder data environment from systems that have no path to it. The directory server sits outside the payment segment and never touches card data, yet it decides who can log in to the point-of-sale server. An attacker who took it over could grant access to the payment systems, so it is in scope.
 
+```drawing
+id: FIG-ISC-00578
+# It never sees a card, but it opens the door
+text: Questions in order. Does it store, process, or transmit card data? If yes: In scope. Could it affect the security of the card data? If yes: In scope: the directory server. At the end: Out of scope.
+fork
+- Does it store, process, or transmit card data? | Yes > In scope
+- Could it affect the security of the card data? | Yes > __In scope: the directory server__
+- (end) Out of scope
+```
+
 </MultipleChoice>
 
 ## The 12 Requirements, Grouped by Six Goals {/* #the-12-requirements-grouped-by-six-goals */}
@@ -365,6 +466,25 @@ The 12 cashiers at a Kodiak Outfitters store, who all need the point-of-sale sys
   > The system does log each refund, but a log can record only the account that acted. Until each cashier has an ID of their own under Requirement 8, no log can show who issued a refund.
 
 PCI DSS groups Requirements 7, 8, and 9 under the goal of implementing strong access control measures. Requirement 7 limits access to the people whose jobs need it, and Requirement 8 requires that users be identified and authenticated, so that each action can be traced to one person. Kodiak's cashiers do need the point-of-sale system, so Requirement 7 is met, and the system does log refunds, but because all 12 cashiers share one account, the logs cannot show who issued the false refunds. The shared account fails Requirement 8.
+
+```drawing
+id: FIG-ISC-00579
+# Twelve people, and one name in the log
+text: Twelve cashiers share one account. The log shows that the account issued the false refunds, and no one can tell which of the twelve it was.
+svg h=250
+<many picture="polar-clerk" count="12" across="6" x="0" y="0" size="110" step="125" />
+<path d="M760 120H900" fill="none" stroke="var(--road)" stroke-width="4" />
+<text x="930" y="108" font-weight="500">One account</text>
+<text class="ax" x="930" y="156">The only name in the log</text>
+<path d="M1370 120H1450" fill="none" stroke="var(--road)" stroke-width="4" />
+<text x="1480" y="136" font-weight="500">Who?</text>
+[phone]
+svg h=430 w=760
+<many picture="polar-clerk" count="12" across="6" x="0" y="0" size="110" step="125" />
+<path d="M380 250V300" fill="none" stroke="var(--road)" stroke-width="4" />
+<text x="380" y="346" text-anchor="middle" font-weight="500">One account</text>
+<text class="ax" x="380" y="398" text-anchor="middle">The only name in the log</text>
+```
 
 </MultipleChoice>
 
@@ -445,5 +565,15 @@ At 3:00 p.m. on April 6, Year 1, Grizzly Health, a U.S. hospital that bills insu
   > Sixty days is HIPAA's outer limit for notifying individuals. The GDPR gives the controller only 72 hours to notify the supervisory authority.
 
 Each source starts its own clock when the breach is discovered. Under the GDPR, Grizzly Health is the controller of its Irish telehealth patients' data, so it must notify the supervisory authority, Ireland's Data Protection Commission, within 72 hours of becoming aware of the breach: from 3:00 p.m. on April 6 to 3:00 p.m. on April 9, Year 1. Because the risk is high, it must also tell those patients without undue delay. Under HIPAA, Grizzly Health is a covered entity and this is a breach of unsecured PHI, so it must notify each affected patient without unreasonable delay and no later than 60 days after discovery, which is June 5, Year 1. Because 500 or more people are affected, it notifies HHS at the same time. PCI DSS plays no part, since no card data was exposed.
+
+```drawing
+id: FIG-ISC-00580
+# One discovery, and two very different clocks
+text: A timeline. April 6, 3:00 p.m.: Discovered. April 9, 3:00 p.m.: GDPR: the authority, 72 hours. June 5: HIPAA: the patients, 60 days.
+timeline 0..60
+- 0 w=300 April 6, 3:00 p.m. ;; Discovered
+- 3 ^ w=520 April 9, 3:00 p.m. ;; __GDPR: the authority, 72 hours__
+- 60 w=420 June 5 ;; __HIPAA: the patients, 60 days__
+```
 
 </MultipleChoice>

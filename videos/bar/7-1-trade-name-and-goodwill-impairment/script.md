@@ -3,7 +3,6 @@ number: 7.1
 title: The trade name first, // then goodwill
 subtitle: Why the order changes the size of the loss
 bear: painting
-question: MCQ-BAR-00457
 ---
 
 ## Two write-downs in one quarter (hook)
@@ -179,30 +178,6 @@ recap
 ```
 
 So here's the order. [r1] Something goes wrong, or a year goes by. [r1b] You can take a quick look, or go straight to the numbers. [r2] The trade name goes first, [r2b] against its own fair value. [r3] Then the whole unit, [r3b] at the carrying amount that it has now. [r4] The goodwill loss is the gap, [r4b] but never more than the goodwill. [r5] And once it's down, [r5b] it stays down.
-
-## One from the book (question)
-
-Here's one from the book. Kodiak has one reporting unit to test, and the question gives you more numbers than you need. So before you subtract anything, decide which two you want. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Compare the whole unit with its fair value
-[left 52]
-table Kodiak's reporting unit | Amount
-- @a Carrying amount, with goodwill | $5,000,000
-- @b Fair value of the unit | (4,400,000)
-- (total) @c The gap | $600,000
-- @d Goodwill, the most it can lose | $1,000,000
-[right]
-answers
-- @ok $600,000
-- @x1 $700,000 ;; The old second step
-- @x2 $900,000 ;; Fair value of the net assets, not the unit
-- @x3 $1,000,000 ;; The cap, not the loss
-```
-
-[a] The unit is on the books at $5,000,000, and that already includes the goodwill. Don't add it again. [b] The unit's fair value is $4,400,000. [c] So the gap is $600,000. [d] There's $1,000,000 of goodwill, so there's enough to cover it, [ok] and the loss is $600,000. [x1] If you got $700,000, you worked out what the goodwill was worth by itself. That's the step that's gone. [x2] $900,000 compares the unit with the fair value of its identifiable net assets. That number was there to tempt you. [x3] And $1,000,000 wipes out all of the goodwill. That's the most that Kodiak could lose, not what it lost.
 
 ## Where to go next (outro)
 

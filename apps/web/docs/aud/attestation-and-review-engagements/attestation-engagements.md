@@ -56,6 +56,17 @@ A CPA is asked to examine Bear Co.'s schedule of royalties payable to Grizzly In
 
 Suitable criteria are relevant, objective, measurable, and complete, and they must also be available to the intended users. The license terms meet the first test, and they are available to Bear and Grizzly, so the CPA can examine the schedule. Because the criteria are available only to those specified parties, the examination report includes an alert restricting its use to them. The same alert is needed when criteria suit only a limited group of users, such as the parties that helped develop them.
 
+```drawing
+id: FIG-AUD-00628
+# Criteria that two parties have make a report for two parties
+text: Questions in order. Are the criteria suitable? (Relevant, objective, measurable, complete). If no: Do not accept. Can the users see them? (Yes: Bear and Grizzly have the license). If no: Do not accept. Can everyone else see them too? If no: Examine, with restricted use. At the end: Examine, for general use.
+fork
+- Are the criteria suitable? ;; Relevant, objective, measurable, complete | No > Do not accept
+- Can the users see them? ;; Yes: Bear and Grizzly have the license | No > Do not accept
+- Can everyone else see them too? | No > __Examine, with restricted use__
+- (end) Examine, for general use
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01132">
@@ -205,6 +216,21 @@ Kodiak Partners engages a CPA to measure its greenhouse gas emissions against a 
 
 The SSAEs recognize two kinds of examination. In an assertion-based examination, the responsible party measures the subject matter against the criteria and gives the practitioner a written assertion. In a direct examination, the practitioner measures or evaluates the subject matter and expresses an opinion on the results, with no written assertion needed, though the responsible party must still acknowledge responsibility for the underlying subject matter. Kodiak accepts responsibility for its emissions, wants the CPA to do the measuring, and wants an opinion, so a direct examination fits.
 
+```drawing
+id: FIG-AUD-00632
+# Who does the measuring decides the kind of examination
+text: A table. Measures the emissions, Assertion-based: The company; Direct: The CPA. Written assertion, Assertion-based: Required; Direct: Not needed. Responsible for the emissions, Assertion-based: The company; Direct: The company.
+table | Assertion-based | Direct
+- Measures the emissions | The company | __The CPA__
+- Written assertion | Required | Not needed
+- Responsible for the emissions | The company | The company
+[phone]
+table | By assertion | Direct
+- Measures | The company | __The CPA__
+- Assertion | Required | Not needed
+- Responsible | The company | The company
+```
+
 </MultipleChoice>
 
 ---
@@ -245,6 +271,18 @@ Panda Industries wants a CPA who is independent of it to provide limited assuran
   > The SSAEs permit a review of pro forma financial information. The historical statements of Panda and the company it acquired are both audited, so even an examination would be possible.
 
 The SSAEs allow a review of most subject matters, but not of prospective financial information, internal control, or compliance with specified requirements. For those, the practitioner may perform an examination or an agreed-upon procedures engagement (and, for prospective statements, a compilation). Pro forma financial information may be examined or reviewed under the SSAEs, as long as the assurance does not exceed the assurance on the historical statements it is built on. For an acquisition, that test applies to each significant part of the combined business. Panda's statements and the acquired company's were both audited, so they support either engagement, and a review gives the limited assurance Panda wants.
+
+```drawing
+id: FIG-AUD-00633
+# Three subjects are never open to a review
+text: A table. Financial forecast, Examination: Yes; Review: No. Internal control, Examination: Yes; Review: No. Compliance, Examination: Yes; Review: No. Pro forma information, Examination: Yes; Review: Yes. The pro forma information qualifies because both companies' statements were audited.
+table Subject matter | Examination | Review
+- Financial forecast | Yes | No
+- Internal control | Yes | No
+- Compliance | Yes | No
+- (hl) Pro forma information | Yes | Yes
+small The pro forma information qualifies because both companies' statements were audited.
+```
 
 </MultipleChoice>
 
@@ -318,6 +356,21 @@ Kodiak Bank engages a CPA to perform agreed-upon procedures on the accounts rece
   > This would matter if the bank were the responsible party. Under the modified rules, the CPA need not be independent of the engaging party.
 
 Independence is required in every agreed-upon procedures engagement, but the AICPA Code applies a modified version of the rules: the practitioner must be independent of the responsible party only. Here the responsible party is Panda, the borrower whose records are tested, and the engaging party is Kodiak Bank. A direct financial interest held by the CPA's spouse is attributed to the CPA, so the spouse's stock in Panda impairs independence. The CPA's relationships with Kodiak Bank do not.
+
+```drawing
+id: FIG-AUD-00635
+# The stock matters at the borrower, not at the bank
+text: A table. Role, Panda: Responsible party; Kodiak Bank: Engaging party. CPA must be independent?, Panda: Yes; Kodiak Bank: No. Spouse owns 5%, Panda: Impaired; Kodiak Bank: No problem.
+table | Panda | Kodiak Bank
+- Role | Responsible party | Engaging party
+- CPA must be independent? | Yes | No
+- (total) Spouse owns 5% | __=yellow Impaired__ | No problem
+[phone]
+table | Panda | The bank
+- Role | Responsible | Engaging
+- Must the CPA be independent? | Yes | No
+- (total) Spouse owns 5% | __=yellow Impaired__ | No problem
+```
 
 </MultipleChoice>
 
@@ -414,6 +467,21 @@ Grizzly Inc. prepares financial statements for the next three years based on the
 
 Building a second plant is a hypothetical assumption ("what if we build it?"), so these prospective statements are a projection, not a forecast. A projection is for limited use: the responsible party and third parties negotiating directly with it, who can ask about the assumptions. The examination report on a projection includes an alert restricting its use to those parties. A forecast, based on the conditions the responsible party expects to exist and the course of action it expects to take, is suitable for general use. The audited historical statements do not change the answer.
 
+```drawing
+id: FIG-AUD-00637
+# A what-if goes only to those who can ask about it
+text: A table. Assumes, Forecast: What Grizzly expects; Projection: What if it builds a plant? Examples of readers, Forecast: Bond investors; Projection: A bank in loan talks. Use, Forecast: General; Projection: Limited.
+table | Forecast | Projection
+- Assumes | What Grizzly expects | What if it builds a plant?
+- Examples of readers | Bond investors | __A bank in loan talks__
+- (total) Use | General | Limited
+[phone]
+table | Forecast | Projection
+- Assumes | What it expects | A second plant
+- For | Anyone | __A bank in talks__
+- (total) Use | General | Limited
+```
+
 </MultipleChoice>
 
 ### Compiling Prospective Financial Statements {/* #compiling-prospective-financial-statements */}
@@ -496,6 +564,16 @@ Bear Co. prepares pro forma financial information as if it had acquired Polar In
 
 Under the SSAEs, a practitioner may examine or review pro forma financial information, but the assurance on it cannot exceed the assurance on the historical statements it is built on. For a business combination, each significant constituent part is tested, and the lowest level of assurance among them sets the limit. Bear's statements were audited, but Polar's were only reviewed, so the CPA may review the pro forma information but may not examine it. A compilation of pro forma information is possible too, under the SSARSs, and it gives no assurance.
 
+```drawing
+id: FIG-AUD-00640
+# The weaker of the two sets of statements sets the limit
+text: A table. Bear: audited: An examination or a review. Polar: reviewed: A review. The two together: A review.
+table Historical statements | They support
+- Bear: audited | An examination or a review
+- Polar: reviewed | A review
+- (total) The two together | __A review__
+```
+
 </MultipleChoice>
 
 ### What the Pro Forma Report Covers {/* #what-the-pro-forma-report-covers */}
@@ -526,6 +604,23 @@ A CPA examines Bear Co.'s pro forma income as if it had sold a division on Janua
   > Historical income of \$3,000,000, less the division's \$500,000 of income, plus the \$100,000 of interest removed, is \$2,600,000. The column shows \$2,400,000 because it subtracts the interest instead of adding it back.
 
 An examination opinion on pro forma financial information covers three matters: whether management's assumptions provide a reasonable basis for presenting the significant effects directly attributable to the transaction, whether the pro forma adjustments give appropriate effect to those assumptions, and whether the pro forma column reflects the proper application of those adjustments to the historical amounts. Removing the division takes away \$2,000,000 - \$1,500,000 = \$500,000 of income, and removing the interest expense adds \$100,000, so pro forma income before taxes should be \$3,000,000 - \$500,000 + \$100,000 = \$2,600,000. The column shows \$2,400,000 (\$3,000,000 - \$500,000 - \$100,000), so the adjustments were applied improperly, and that is the part of the opinion affected.
+
+```drawing
+id: FIG-AUD-00641
+# The saved interest went the wrong way
+text: A table. Audited pretax income, Should be: $3,000,000; Pro forma column: $3,000,000. Income of the division, Should be: (500,000); Pro forma column: (500,000). Interest no longer paid, Should be: 100,000; Pro forma column: (100,000). Pro forma income, Should be: $2,600,000; Pro forma column: $2,400,000.
+table | Should be | Pro forma column
+- Audited pretax income | $3,000,000 | $3,000,000
+- Income of the division | (500,000) | (500,000)
+- Interest no longer paid | 100,000 | __=yellow (100,000)__
+- (total) Pro forma income | $2,600,000 | $2,400,000
+[phone]
+table | Should be | Column
+- Audited | $3,000,000 | $3,000,000
+- Division | (500,000) | (500,000)
+- Interest | 100,000 | __=yellow (100,000)__
+- (total) Pro forma | $2,600,000 | $2,400,000
+```
 
 </MultipleChoice>
 
@@ -591,6 +686,16 @@ Kodiak Partners processes payroll for hundreds of employers. The auditors of tho
 
 Controls at a service organization that matter to user entities' financial reporting are reported on in a SOC 1 engagement, an examination under the SSAEs that gives reasonable assurance and ends in an opinion on the description of the system and on the design and operating effectiveness of the controls. A SOC 2 engagement measures controls against the trust services criteria instead. The SSAEs do not permit a review of internal control, and agreed-upon procedures give findings rather than an opinion.
 
+```drawing
+id: FIG-AUD-00643
+# Two answers lead to one engagement
+text: Questions in order. Is it about clients' financial reporting? If no: SOC 2, on the trust services criteria. Is an opinion needed, not just findings? If no: Agreed-upon procedures. At the end: A SOC 1 examination.
+fork
+- Is it about clients' financial reporting? | No > SOC 2, on the trust services criteria
+- Is an opinion needed, not just findings? | No > Agreed-upon procedures
+- (end) A SOC 1 examination
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01147">
@@ -607,6 +712,16 @@ In an examination of Grizzly Inc.'s schedule of royalties receivable, one licens
   > An emphasis paragraph cannot make up for missing evidence, and this choice treats each case one step too leniently. A pervasive limitation calls for a disclaimer.
 
 An examination follows the same logic as an audit. A material misstatement that the practitioner finds leads to a qualified opinion, or to an adverse opinion if it is pervasive. A scope limitation, where the practitioner cannot obtain sufficient appropriate evidence, leads to a qualified opinion if the possible effects are material but not pervasive and to a disclaimer of opinion if they are pervasive. The missing licensee records are a scope limitation, so the answers are a qualified opinion and a disclaimer of opinion.
+
+```drawing
+id: FIG-AUD-00644
+# Missing records are not the same as wrong amounts
+text: A table. Evidence is missing, Not pervasive: Qualified; Pervasive: Disclaimer. Amounts are wrong, Not pervasive: Qualified; Pervasive: Adverse. Here, one licensee withholds its records, so evidence is missing.
+table | Not pervasive | Pervasive
+- Evidence is missing | __Qualified__ | __Disclaimer__
+- Amounts are wrong | Qualified | Adverse
+small Here, one licensee withholds its records, so evidence is missing.
+```
 
 </MultipleChoice>
 

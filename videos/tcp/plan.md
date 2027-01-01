@@ -2,13 +2,13 @@
 
 A series of 99 videos for the TCP section (79 original videos plus 20 expansion lessons in the modern Rob format), about 16.2 hours in total. The average is 9.8 minutes. The order follows the book, with four small moves explained under Units.
 
-- **Worked problem** (85 videos): a short rule, then one problem solved line by line, and one question at the end. TCP is mostly computation, so most of the series is this. A planning video sets two or three choices side by side, with the tax on each.
-- **Lesson** (8): one idea, a diagram that builds as you talk, and one question at the end.
+- **Worked problem** (85 videos): a short rule, then one problem solved line by line. TCP is mostly computation, so most of the series is this. A planning video sets two or three choices side by side, with the tax on each.
+- **Lesson** (8): one idea, and a diagram that builds as you talk.
 - **Simulation** (6): one of the site's own simulations worked in the exam view. Another 55 videos have a simulation listed to link to as the next step.
 
 Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
 
-The questions have short stems: a median of 53 words and at most 79, and none has a table. 41 of the 72 are 55 words or fewer, and 19 are over 60. Each of the longer ones is there because no shorter question in the chapter or its practice set tests the video's main point; almost all of them have one short amount for each choice. For five topics the shortest question is over 75 words, close to the limit of 80: working abroad (1.5), the cost of the next dollar (2.2), the at-risk limit (3.1), hot assets (7.6), and one year's tax by entity (9.1). State apportionment has none under 85, so its video is a simulation.
+The videos ended with one of the book's questions until January 2027, when the project's owner asked for those to come out. The Question column below is for the practice videos to come. The questions have short stems: a median of 53 words and at most 79, and none has a table. 41 of the 72 are 55 words or fewer, and 19 are over 60. Each of the longer ones is there because no shorter question in the chapter or its practice set tests the video's main point; almost all of them have one short amount for each choice. For five topics the shortest question is over 75 words, close to the limit of 80: working abroad (1.5), the cost of the next dollar (2.2), the at-risk limit (3.1), hot assets (7.6), and one year's tax by entity (9.1). State apportionment has none under 85, so its video is a simulation.
 
 ## Units
 
@@ -84,8 +84,7 @@ None of the five is a lesson, since only seven videos are, and the first scripts
 1. **Open with the problem** (about 30 seconds). Use one client and one decision, and no side stories.
 2. **Build the picture.** Add one part at a time as you say it. Keep on-screen text to a few key words.
 3. **Work one example** with the book's companies and people, and round numbers. In a planning video, work each path to its tax, and then compare them.
-4. **Pause on the question.** Show it, tell the viewer to stop the video, then solve it and say why each wrong choice is wrong.
-5. **Send them on** to the chapter section, its practice set, and the simulation.
+4. **Send them on** to the chapter section, its practice set, and the simulation.
 
 ## The videos
 

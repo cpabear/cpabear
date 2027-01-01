@@ -27,6 +27,16 @@ Grizzly Inc.'s purchasing department issues prenumbered purchase orders, and its
 
 Each control in the expenditure cycle targets its own risk. The three-way match keeps Grizzly from paying for goods that were not ordered or received, or at prices the purchase order did not authorize. Canceling the invoice and its supporting documents when the treasurer signs the payment keeps the same invoice from being paid twice. Requiring approval for additions and changes to the vendor master file, by someone other than the people who process invoices and payments, keeps anyone in the cycle from setting up a fictitious vendor and paying it. Grizzly's clerk can both create vendors and prepare the vouchers that pay them, so the clerk could add a vendor that does not exist and send it payments. The treasurer's review does not close the gap, because the vendor appears in the master file as if it had been approved.
 
+```drawing
+id: FIG-AUD-01286
+# Two controls work, and the third is missing
+text: A table. Three-way match, What it stops: Paying for goods that never came; At Grizzly: Yes. Canceled invoices, What it stops: Paying the same invoice twice; At Grizzly: Yes. Someone else approves new vendors, What it stops: A fictitious vendor; At Grizzly: No.
+table Control | What it stops | At Grizzly
+- Three-way match | Paying for goods that never came | Yes
+- Canceled invoices | Paying the same invoice twice | Yes
+- Someone else approves new vendors | A fictitious vendor | __=yellow No__
+```
+
 </MultipleChoice>
 
 ## The Search for Unrecorded Liabilities {/* #the-search-for-unrecorded-liabilities */}
@@ -47,6 +57,17 @@ Sloth Security performed \$45,000 of consulting for Polar Inc. in December, but 
   > Sloth's invoice arrived in February and was still unpaid, so it is among the unpaid invoices. It bills for December services, a liability Polar owed at year-end.
 
 The search for unrecorded liabilities starts with evidence outside the payables records, and each of its procedures reaches a different kind of omission. Payments after year-end reveal liabilities that were paid before the search ended. Unmatched receiving reports reveal goods received before year-end with no recorded invoice. Unpaid invoices and vendor statements received after year-end reveal liabilities that were billed but not yet paid. Sloth's liability is for services, was billed in February, and was still unpaid at the end of fieldwork, so of these procedures only the review of unpaid invoices reaches it. Polar should accrue \$45,000 of consulting expense and accounts payable at December 31, Year 1.
+
+```drawing
+id: FIG-AUD-01287
+# Each search reaches a different kind of missing bill
+text: Questions in order. Was it for goods that came before year-end? If yes: Unmatched receiving reports. Has it been paid since year-end? If yes: Payments after year-end. Has the vendor billed it? If no: None of these searches. At the end: Unpaid invoices: Sloth's $45,000.
+fork
+- Was it for goods that came before year-end? | Yes > Unmatched receiving reports
+- Has it been paid since year-end? | Yes > Payments after year-end
+- Has the vendor billed it? | No > None of these searches
+- (end) Unpaid invoices: Sloth's $45,000
+```
 
 </MultipleChoice>
 
@@ -119,6 +140,24 @@ None of these invoices had been paid at December 31, Year 1. What amount should 
 
 Purchases cutoff tests whether goods received before year-end are recorded as purchases and payables and goods received after year-end are not. Bear buys FOB destination, so it owns goods when they arrive, and the receiving report date decides the period, not the date Bear recorded the invoice. The December 29 receipt was recorded in January, so payables are understated by \$18,000. The January 3 receipt was recorded in December, so payables are overstated by \$11,000. The December 31 receipt was recorded in the right period. Accounts payable should be \$400,000 + \$18,000 - \$11,000 = \$407,000.
 
+```drawing
+id: FIG-AUD-01288
+# The day the goods arrive decides the year
+text: A running total: Before adjustment, $400,000; came December 29, plus $18,000; came January 3, minus $11,000; accounts payable, $407,000.
+bridge h=360 min=380000 $
+- (start) Before // adjustment | 400000
+- Came // December 29 | +18000
+- Came // January 3 | -11000
+- (total) Accounts // payable | 407000
+small The columns start at $380,000.
+[phone]
+table | Amount
+- Before adjustment | $400,000
+- Came December 29 | 18,000
+- Came January 3 | (11,000)
+- (total) Accounts payable | $407,000
+```
+
 </MultipleChoice>
 
 ## Testing Expenses {/* #testing-expenses */}
@@ -168,5 +207,16 @@ What loss on purchase commitments should the auditor expect Panda to recognize i
   > This adds a \$20,000 loss on the resin, 10,000 × (\$12 - \$10). Panda can cancel the resin contract at any time without penalty, so it is not bound to pay the higher price, and no loss is recognized.
 
 A loss on a purchase commitment is recognized when the commitment is firm, noncancelable, and unhedged and the market price has fallen below the contract price by year-end, measured the same way as a write-down of inventory on hand. Copper qualifies: 8,000 × (\$25 - \$21) = \$32,000, recognized in earnings with a liability for the same amount. The aluminum price rose, and a rise is not recognized. The resin contract can be canceled without penalty, so its lower market price does not bind Panda to a loss. The auditor finds commitments like these by reading contracts and board minutes and inquiring of purchasing staff, compares their prices with year-end market prices, and checks that Panda discloses its significant commitments in the notes.
+
+```drawing
+id: FIG-AUD-01289
+# Only copper passes both tests
+text: A table. Must Panda buy?, Copper: Yes; Aluminum: Yes; Resin: No. Contract price, Copper: $25; Aluminum: $40; Resin: $12. Market price, Copper: 21; Aluminum: 44; Resin: 10. Loss, Copper: $32,000; Aluminum: $0; Resin: $0.
+table | Copper | Aluminum | Resin
+- Must Panda buy? | Yes | Yes | __=yellow No__
+- Contract price | $25 | $40 | $12
+- Market price | 21 | __=yellow 44__ | 10
+- (total) Loss | __$32,000__ | $0 | $0
+```
 
 </MultipleChoice>

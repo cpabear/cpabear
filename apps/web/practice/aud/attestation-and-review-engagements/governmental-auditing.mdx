@@ -27,6 +27,23 @@ Polar Foundation, a nongovernmental, not-for-profit entity, receives \$400,000 a
 
 GAGAS covers three kinds of engagements, and all but one build on AICPA standards. Financial audits follow GAAS plus GAGAS. Attestation engagements follow the AICPA's attestation standards (SSAEs) plus GAGAS, and reviews of financial statements follow SSARS plus GAGAS. Performance audits follow GAGAS only. Polar Foundation's grant calls for a review of its financial statements, so the accountant follows SSARS plus the additional GAGAS requirements. The size of the grant does not change which standards apply.
 
+```drawing
+id: FIG-AUD-00800
+# Find the AICPA standards first, and then add GAGAS
+text: A table. Financial audit, AICPA standards: GAAS; GAGAS: Yes. Attestation, AICPA standards: SSAEs; GAGAS: Yes. Review of statements, AICPA standards: SSARSs; GAGAS: Yes. Performance audit, AICPA standards: None; GAGAS: Yes.
+table Engagement | AICPA standards | GAGAS
+- Financial audit | GAAS | Yes
+- Attestation | SSAEs | Yes
+- (hl) Review of statements | SSARSs | Yes
+- Performance audit | None | Yes
+[phone]
+table Engagement | AICPA | GAGAS
+- Financial audit | GAAS | Yes
+- Attestation | SSAEs | Yes
+- (hl) Review | SSARSs | Yes
+- Performance audit | None | Yes
+```
+
 </MultipleChoice>
 
 ## Ethics and Independence {/* #ethics-and-independence */}
@@ -47,6 +64,17 @@ In a GAGAS audit of Grizzly County, the engagement partner identifies a threat t
   > Identifying a threat is only the first step. The framework still requires the partner to evaluate it and, if needed, apply safeguards.
 
 GAGAS applies a conceptual framework to independence. The auditor identifies threats to independence, evaluates their significance, and applies safeguards to eliminate them or reduce them to an acceptable level. If safeguards cannot do that, the auditor declines or withdraws. The partner has identified the threat, so the next step is to evaluate how significant it is. Facts such as the spouse's clerical role feed that evaluation. Only a threat that is not at an acceptable level calls for a safeguard, such as reassigning the senior, and only a threat that no safeguard can address calls for withdrawing.
+
+```drawing
+id: FIG-AUD-00801
+# A threat is weighed before anyone is moved
+text: A timeline. Identify: The senior's spouse is a county clerk. Evaluate: How significant is it? Safeguard: If it is too high. Withdraw: If no safeguard works.
+timeline 0..3 pad=60
+- 0 w=300 Identify ;; The senior's spouse is a county clerk
+- 1 w=300 __Evaluate__ ;; How significant is it?
+- 2 w=300 Safeguard ;; If it is too high
+- 3 w=300 Withdraw ;; If no safeguard works
+```
 
 </MultipleChoice>
 
@@ -131,6 +159,16 @@ In a GAGAS audit, the auditor identifies suspected fraud in a state housing prog
   > The auditor reports directly only if it cannot corroborate the city's claim, or if the city still does not report after the auditor tells those charged with governance. The firm has not yet tried to corroborate the claim.
 
 GAGAS requires auditors to report fraud or noncompliance directly to outside parties in two situations. One is when management fails to meet a legal or regulatory requirement to report the matter to specified external parties: the auditor first tells those charged with governance and, if the entity still does not report as soon as practicable, reports directly to the parties the law specifies. When management says it has already reported, the auditor obtains evidence, such as a confirmation from the outside party, to corroborate the claim, and if it cannot, the auditor reports directly. The auditor's next step is to corroborate the city manager's statement, for example by confirming with the state inspector general's office.
+
+```drawing
+id: FIG-AUD-00805
+# The city's word needs the inspector general's
+text: Questions in order. Does the city say that it reported? If no: Tell the board first. Can the auditor confirm it? (Ask the state inspector general). If no: Report directly. At the end: No direct report needed.
+fork
+- Does the city say that it reported? | No > Tell the board first
+- Can the auditor confirm it? ;; Ask the state inspector general | No > Report directly
+- (end) No direct report needed
+```
 
 </MultipleChoice>
 

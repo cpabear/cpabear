@@ -172,6 +172,21 @@ Kodiak Partners, a nonissuer, presents comparative financial statements for Year
 
 Under AICPA auditing standards, two kinds of matters affect consistency and require an emphasis-of-matter paragraph when material: a change in accounting principle and the correction of a material misstatement in previously issued financial statements. A change in depreciation method counts as a change in principle for this purpose even though it is accounted for prospectively, and because it is not applied retrospectively, the paragraph appears in later reports too until every period presented uses straight-line depreciation. Changes in estimates, reclassifications applied to all periods, and corrections of current-year errors before issuance do not affect consistency.
 
+```drawing
+id: FIG-AUD-01347
+# Booked like an estimate, reported like a principle
+text: A table. An estimate, In the statements: Year 2 and later; In the report: No paragraph. A depreciation method, In the statements: Year 2 and later; In the report: A paragraph. Another principle, In the statements: All years restated; In the report: A paragraph.
+table New in Year 2 | In the statements | In the report
+- An estimate | Year 2 and later | No paragraph
+- A depreciation method | Year 2 and later | __A paragraph__
+- Another principle | All years restated | A paragraph
+[phone]
+table New in Year 2 | Years changed | Paragraph
+- An estimate | Year 2 on | No
+- A depreciation method | Year 2 on | __Yes__
+- Another principle | All years | Yes
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01061">
@@ -188,6 +203,19 @@ In Year 2, Panda Industries, a nonissuer, made a material change from FIFO to we
   > Consistency matters are reported for both kinds of entity: nonissuers through an emphasis-of-matter paragraph under AICPA auditing standards, and issuers through an explanatory paragraph under PCAOB standards.
 
 Under AICPA auditing standards, a material change in accounting principle calls for an emphasis-of-matter paragraph in the report for the period of the change. How long it stays depends on how the change was applied. A change that is not applied retrospectively, such as a change in depreciation method, keeps the paragraph in later reports until every period presented uses the new principle. A change applied retrospectively to all periods presented, like Panda's, puts every period on the same basis at once, so the paragraph is needed only in the year of the change, and the Year 3 report omits it.
+
+```drawing
+id: FIG-AUD-01348
+# Restate every year, and the paragraph lasts one report
+text: A table. To all periods, like Panda's, Year 2 report: A paragraph; Year 3 report: None. From Year 2 on, Year 2 report: A paragraph; Year 3 report: A paragraph, while Year 1 or an older year still shows.
+table How the change was applied | Year 2 report | Year 3 report
+- To all periods, like Panda's | A paragraph | __None__
+- From Year 2 on | A paragraph | A paragraph, while Year 1 or an older year still shows
+[phone]
+table Applied | Year 2 | Year 3
+- To all periods | A paragraph | __None__
+- From Year 2 on | A paragraph | A paragraph, if Year 1 shows
+```
 
 </MultipleChoice>
 
@@ -223,6 +251,16 @@ The auditor of Grizzly Industries, a nonissuer, qualified its Year 1 opinion for
   > A continuing auditor updates its opinion on the prior period in light of what it learned in the current audit. Repeating an opinion it no longer holds would mislead readers.
 
 A continuing auditor reports on both years and updates the opinion on the prior period. Here the evidence that was missing a year ago is now available, so the opinion on Year 1 becomes unmodified. Because that differs from the opinion originally issued, AICPA auditing standards require an other-matter paragraph that discloses the date of the previous report, the type of opinion previously expressed, the substantive reasons for the different opinion (the missing evidence is now available), and that the updated opinion differs. No emphasis-of-matter paragraph is needed, because nothing in the statements was restated or changed.
+
+```drawing
+id: FIG-AUD-01349
+# The opinion on Year 1 changed, and the statements did not
+text: A table. Evidence on the investment, First report: Missing; Year 2 report: Obtained. Statements, First report: As issued; Year 2 report: The same. Opinion, First report: Qualified; Year 2 report: Unmodified.
+table Year 1 | First report | Year 2 report
+- Evidence on the investment | Missing | Obtained
+- Statements | As issued | The same
+- (total) Opinion | Qualified | __Unmodified__
+```
 
 </MultipleChoice>
 
@@ -282,6 +320,19 @@ Kodiak Partners, a nonissuer, asks its predecessor auditor to reissue its unmodi
 
 A predecessor whose report is reissued is still responsible for it, so it checks whether anything since its original report date affects the Year 1 statements. It reads the current-period statements, compares the prior-period statements it reported on with the ones now presented, and obtains representation letters from the former client's management and from the successor. The successor's letter states whether its audit revealed anything that might materially affect the prior-period statements. The predecessor does not audit the later period or review the successor's working papers, and its report keeps its original date unless a revision requires dual dating.
 
+```drawing
+id: FIG-AUD-01350
+# Two letters cover the time since the first report
+text: A timeline. First report: The predecessor's work ends. Before it reissues: Management and the successor write. A period: The predecessor's audit. A period: What did it miss?
+timeline 0..24 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 14.5 w=420 First report ;; The predecessor's work ends
+- 23 ^ w=420 Before it reissues ;; Management and the successor write
+- span gray 0..14.5 The predecessor's audit
+- span green 14.5..23 __What did it miss?__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01064">
@@ -298,6 +349,19 @@ Honeycomb & Hollow LLP audits Year 2 for Polar Inc., a nonissuer. An unrelated f
   > When the predecessor's report is not reissued, the successor's other-matter paragraph states that other auditors audited the prior period, the date of their report, and the type of opinion, with the reasons if it was modified.
 
 When a predecessor audited the prior period and its report is not reissued, the successor's report on the comparative statements includes an other-matter paragraph stating that the prior-period statements were audited by other auditors, the date of their report, the type of opinion expressed, the reasons if the opinion was modified, and the nature of any emphasis-of-matter or other-matter paragraph in that report. The successor does not name the predecessor unless the predecessor's practice was acquired by or merged with the successor's, and its own opinion covers only the year it audited.
+
+```drawing
+id: FIG-AUD-01351
+# Each firm answers for the year it audited
+text: A timeline. March 3: The report on Year 1, not reissued. A period: An unrelated firm. A period: Honeycomb & Hollow. Honeycomb gives the date and the opinion of the other firm's report, and not its name.
+timeline 0..24 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 14.1 w=420 March 3 ;; The report on Year 1, // not reissued
+- span gray 0..12 An unrelated firm
+- span green 12..24 Honeycomb & Hollow
+small Honeycomb gives the date and the opinion of the other firm's report, and not its name.
+```
 
 </MultipleChoice>
 
@@ -475,6 +539,18 @@ Panda Industries, a nonissuer, presents its Year 2 financial statements with Yea
 
 U.S. practice usually presents comparative financial statements, complete statements for each period, and the auditor's opinion covers each period presented. When prior-period amounts appear only as comparative information within the current statements, the opinion addresses only the current period. The auditor does not ignore the prior-period amounts, though: it evaluates whether they are appropriately presented and agree with the statements they came from. That Honeycomb & Hollow also audited Year 1 does not change what the Year 2 opinion covers.
 
+```drawing
+id: FIG-AUD-01352
+# The same two years, and two ways to cover them
+text: Two bars, each with Year 1 and Year 2. With comparative statements, the opinion covers both years. With Year 1 only as comparative information, as at Panda, the opinion covers Year 2 alone, and the auditor evaluates the Year 1 amounts.
+stack max=2 Two complete sets of statements
+- green 1 Year 1 ;; Opinion
+- green 1 Year 2 ;; Opinion
+stack max=2 Year 1 as comparative information only
+- gray 1 Year 1 ;; Evaluated, with no opinion
+- green 1 Year 2 ;; __Opinion__
+```
+
 </MultipleChoice>
 
 ---
@@ -511,6 +587,17 @@ Kodiak Partners, a nonissuer, changes to first-in, first-out inventory costing, 
 
 The auditor's opinion is modified when something is wrong with a change in accounting principle: the new principle is not generally accepted, the method of accounting for the change is inappropriate, management cannot justify a voluntary change as preferable, or the disclosure is inadequate. Raising reported income and meeting a covenant are not reasons that make one inventory method preferable to another, so Kodiak has not justified the change. Its effect is material but not pervasive, so the opinion is qualified. Had management justified the change, the opinion would have been unmodified, with an emphasis-of-matter paragraph.
 
+```drawing
+id: FIG-AUD-01353
+# Kodiak's change passes every test but one
+text: Questions in order. Is the new method generally accepted? If no: Modified opinion. Is it accounted for and disclosed properly? If no: Modified opinion. Did management show that it is preferable? (Only higher income, for a loan covenant). If no: Modified: qualified here. At the end: Unmodified, with a paragraph.
+fork
+- Is the new method generally accepted? | No > Modified opinion
+- Is it accounted for and disclosed properly? | No > Modified opinion
+- Did management show that it is preferable? ;; Only higher income, for a loan covenant | No > __Modified: qualified here__
+- (end) Unmodified, with a paragraph
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01072">
@@ -527,6 +614,20 @@ Effective January 1, Year 2, Grizzly Industries, an issuer, makes a justified, m
   > The paragraph is not permanent. It is needed only until the new principle is applied in all periods presented.
 
 A change in depreciation method is a change in estimate effected by a change in principle: it is accounted for prospectively but treated as a change in principle for the consistency evaluation, and for an issuer PCAOB standards require an explanatory paragraph. Because the change is not applied retrospectively, the paragraph stays in each later report until every period presented uses the new principle. Grizzly presents three years of income and cash flows, so the Year 3 report, which covers Years 1 through 3, still needs the paragraph, and the Year 4 report, which covers Years 2 through 4, does not.
+
+```drawing
+id: FIG-AUD-01354
+# The paragraph stays while the old method still shows
+text: Two reports, each on three years of statements. The Year 3 report covers Years 1, 2, and 3, and Year 1 still uses the old method, so it has a paragraph. The Year 4 report covers Years 2, 3, and 4, all on the new method, so it has none.
+stack max=3 Year 3 report: a paragraph
+- gray 1 Year 1 ;; Old
+- green 1 Year 2 ;; New
+- green 1 Year 3 ;; New
+stack max=3 Year 4 report: __no paragraph__
+- green 1 Year 2 ;; New
+- green 1 Year 3 ;; New
+- green 1 Year 4 ;; New
+```
 
 </MultipleChoice>
 
@@ -545,6 +646,16 @@ In Year 2, Panda Industries, a nonissuer, properly restates its Year 1 statement
 
 When the same auditor audited both periods presented, its report expresses an opinion on each and updates the opinion on the prior period in light of the current audit. Panda corrected a material misstatement by restating Year 1, so the Year 2 report expresses an opinion on the restated Year 1 statements and includes an emphasis-of-matter paragraph about the restatement. Because the opinion on Year 1 was unmodified before and is unmodified now, no other-matter paragraph about a changed opinion is needed.
 
+```drawing
+id: FIG-AUD-01355
+# The statements changed, and the opinion did not
+text: A table. Statements, First report: Material error; Year 2 report: Restated. Opinion, First report: Unmodified; Year 2 report: Unmodified. Paragraph, First report: None; Year 2 report: On the restatement.
+table Year 1 | First report | Year 2 report
+- Statements | Material error | __Restated__
+- Opinion | Unmodified | Unmodified
+- (total) Paragraph | None | On the restatement
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01074">
@@ -562,6 +673,19 @@ Honeycomb & Hollow LLP is auditing the Year 2 financial statements of Cub Entert
 
 In an initial audit, the auditor needs sufficient appropriate evidence that opening balances do not contain misstatements that materially affect the current period. With no prior audit, there is no predecessor documentation to review, so the auditor relies on procedures in the current period, such as testing the collection of opening receivables. The Year 2 report also includes an other-matter paragraph stating that the Year 1 statements were compiled, the date of the compilation report, and that the accountant did not provide any assurance on them.
 
+```drawing
+id: FIG-AUD-01356
+# What customers pay in Year 2 shows what they owed
+text: A timeline. January 1: Opening receivables. Collections: Evidence that they were real. A period: Compiled: no assurance. A period: Audited.
+timeline -4..4 pad=0
+- year gray -4..0 Year 1
+- year gray 0..4 Year 2
+- 0 w=300 January 1 ;; Opening receivables
+- 2.4 w=420 Collections ;; Evidence that they were real
+- span gray -4..0 Compiled: no assurance
+- span green 0..4 Audited
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01075">
@@ -578,5 +702,14 @@ In its first audit of Polar Inc., a nonissuer, the auditor finds that a Year 1 p
   > Opening balances contain a misstatement that materially affects the current period and was not properly accounted for. With a material but not pervasive effect, the opinion is qualified.
 
 In an initial audit, if opening balances contain a misstatement that materially affects the current period and it is not properly accounted for or disclosed, the auditor expresses a qualified or adverse opinion. Under ASC 250, an error in previously issued statements is corrected by restating the prior periods presented or, when only one period is presented, by adjusting the opening balance of retained earnings. Writing the \$300,000 off to Year 2 cost of goods sold understates Year 2 net income by \$300,000. The effect is material but not pervasive, so the opinion is qualified.
+
+```drawing
+id: FIG-AUD-01357
+# Fixing one year through the next makes both wrong
+text: A table. As Polar did it, Year 1: $300,000 too high; Year 2: $300,000 too low. With Year 1 restated, Year 1: Right; Year 2: Right.
+table Net income | Year 1 | Year 2
+- As Polar did it | $300,000 too high | __=yellow $300,000 too low__
+- With Year 1 restated | Right | Right
+```
 
 </MultipleChoice>

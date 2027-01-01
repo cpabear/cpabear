@@ -81,6 +81,16 @@ On January 1, Year 1, Polar Co. sold 2,000 three-year subscriptions to its trade
 
 The subscriptions bring in 2,000 × \$360 = \$720,000, earned at \$240,000 a year. At December 31, Year 1, Polar has earned \$240,000, and \$480,000 is unearned. A liability is current to the extent it will be settled within one year (the operating cycle is shorter), so the \$240,000 for Year 2 issues is current and the \$240,000 for Year 3 issues is noncurrent.
 
+```drawing
+id: FIG-FAR-01088
+# One year is earned, one is current, and one is later
+text: A bar. The $720,000 from subscribers: $240,000 (Year 1: earned), $240,000 (Year 2: current) and $240,000 (Year 3: noncurrent).
+stack max=720000 The $720,000 from subscribers
+- gray 240000 $240,000 ;; Year 1: earned
+- green 240000 $240,000 ;; Year 2: current
+- dark 240000 $240,000 ;; Year 3: noncurrent
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00315">
@@ -97,6 +107,25 @@ Kodiak Corp. charges customers a refundable deposit of \$30 a keg, which they fo
   > This treats the refunds as an expense instead of a reduction of the liability. Returning a deposit settles what Kodiak owed the customer.
 
 Deposits are a liability from the day they are received until they are refunded or forfeited, so the account rolls forward like any liability: \$120,000 + \$450,000 - \$400,000 - \$25,000 = \$145,000. The \$25,000 of forfeited deposits leaves the liability and is accounted for as the price of the kegs that customers kept.
+
+```drawing
+id: FIG-FAR-01089
+# Deposits leave the account in two ways
+text: A running total: January 1, $120,000; received, plus $450,000; refunded, minus $400,000; forfeited, minus $25,000; still owed, $145,000.
+bridge h=360 $
+- (start) January 1 | 120000
+- Received | +450000
+- Refunded | -400000
+- Forfeited | -25000
+- (total) Still owed | 145000
+[phone]
+table | Amount
+- January 1 | $120,000
+- Received | 450,000
+- Refunded | (400,000)
+- Forfeited | (25,000)
+- (total) Still owed | $145,000
+```
 
 </MultipleChoice>
 
@@ -152,6 +181,21 @@ On January 20, Year 3, Bear issued \$250,000 of 10-year bonds and used the proce
 
 Current liabilities are \$120,000 + \$50,000 + \$100,000 + \$50,000 = \$320,000. The bank note is split: \$250,000 noncurrent (refinanced by the bonds) and \$50,000 current. The commercial paper is current because current assets paid it before any long-term borrowing, and only the next year's \$50,000 installment of the term loan is current.
 
+```drawing
+id: FIG-FAR-01090
+# What pays each debt decides where it goes
+text: Bars to compare. Bank note: $250,000 (paid with the bonds: noncurrent) and $50,000 (with cash: current). Commercial paper: $100,000 (paid with cash: current). Term loan: $50,000 (Year 3: current) and $150,000 (later years: noncurrent). Accounts payable of $120,000 bring current liabilities to $320,000.
+stack max=300000 Bank note
+- gray 250000 $250,000 ;; Paid with the bonds: noncurrent
+- green 50000 $50,000 ;; With cash: current
+stack max=300000 Commercial paper
+- green 100000 $100,000 ;; Paid with cash: current
+stack max=300000 Term loan
+- green 50000 $50,000 ;; Year 3: current
+- gray 150000 $150,000 ;; Later years: noncurrent
+small Accounts payable of $120,000 bring current liabilities to $320,000.
+```
+
 </MultipleChoice>
 
 #### Refinancing Under a Financing Agreement {/* #refinancing-under-a-financing-agreement */}
@@ -185,6 +229,18 @@ On February 10, Year 3, before issuing its Year 2 financial statements, Grizzly 
 
 Grizzly's agreement qualifies, so the note can be excluded from current liabilities up to the amount Grizzly can count on borrowing. The amount available moves with inventory, so the limit is a reasonable estimate of the minimum available from April 1 to December 31, Year 3: 75% × \$600,000 = \$450,000. Grizzly reports \$450,000 of the note as noncurrent and the other \$150,000 as current.
 
+```drawing
+id: FIG-FAR-01091
+# Grizzly can count only on the lowest amount
+text: Bars to compare. Inventory at its lowest: $600,000: $450,000 (75% can be borrowed). The $600,000 note: $450,000 (noncurrent) and $150,000 (current).
+stack max=600000 Inventory at its lowest: $600,000
+- green 450000 $450,000 ;; 75% can be borrowed
+- (hatch) 150000
+stack max=600000 The $600,000 note
+- green 450000 $450,000 ;; Noncurrent
+- gray 150000 $150,000 ;; Current
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00318">
@@ -201,6 +257,17 @@ Bear Co. intends to refinance a \$400,000 note, due April 1, Year 3, on a long-t
   > The agreement runs beyond one year from the balance sheet date, and the lender can cancel only for a breach that is objectively measurable, which Bear has not committed.
 
 A financing agreement demonstrates the ability to refinance only if it does not expire within one year of the balance sheet date and cannot be canceled during that time except for a violation that is objectively determinable or measurable, no provision has been violated (or the violation has been waived), and the lender is expected to be financially capable of honoring it. Only the three-year agreement with a current ratio covenant meets all three conditions.
+
+```drawing
+id: FIG-FAR-01092
+# Each agreement that fails has its own weak spot
+text: Questions in order. Does it run past December 31, Year 3? If no: 10-month agreement. Can only a measurable breach end it? If no: Two-year agreement. Can the lender fund the loan? If no: Five-year agreement. At the end: The three-year agreement.
+fork
+- Does it run past December 31, Year 3? | No > 10-month agreement
+- Can only a measurable breach end it? | No > Two-year agreement
+- Can the lender fund the loan? | No > Five-year agreement
+- (end) The three-year agreement
+```
 
 </MultipleChoice>
 
@@ -294,6 +361,18 @@ During Year 1, Bear Co. bought merchandise with a total invoice price of \$300,0
 
 Under the net method, purchases and payables are recorded net of the discount, \$300,000 × 98% = \$294,000, whatever Bear later pays. Paying \$100,000 of invoices late costs an extra \$2,000, which is debited to purchase discounts lost, a financing cost, rather than to inventory. The net method shows the missed discounts as what they are, a cost of paying late; the gross method buries them in the cost of the goods.
 
+```drawing
+id: FIG-FAR-01093
+# Paying late costs the discount, not the merchandise
+text: A table. Invoice price, Paid in time: $200,000; Paid late: $100,000. Recorded, at 98%, Paid in time: 196,000; Paid late: 98,000. Cash paid, Paid in time: 196,000; Paid late: 100,000. Discounts lost, Paid in time: $0; Paid late: $2,000. The merchandise is recorded at $294,000 in all.
+table Invoices | Paid in time | Paid late
+- Invoice price | $200,000 | $100,000
+- Recorded, at 98% | 196,000 | 98,000
+- Cash paid | 196,000 | 100,000
+- (total) Discounts lost | $0 | __$2,000__
+small The merchandise is recorded at $294,000 in all.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00320">
@@ -310,6 +389,16 @@ Bear Co. pays many of its suppliers through a supplier finance program. A bank p
   > Bear still owes the full \$400,000, now to the bank, on the original due dates. The bank's payment does not settle Bear's obligation.
 
 A supplier finance program, sometimes called reverse factoring, changes whom Bear pays but not how much or when. U.S. GAAP leaves the recognition and presentation of the obligation alone. It requires disclosure of the program's key terms, the \$400,000 outstanding at year-end and the balance sheet line where it appears, and a rollforward of the amount during the year.
+
+```drawing
+id: FIG-FAR-01094
+# The bank pays early, and Bear's own bill does not change
+text: A timeline. The purchase: Bear owes $400,000. Soon after: The bank pays the supplier, less a discount. Day 60: Bear pays the bank the full $400,000.
+timeline 0..60 pad=130
+- 0 w=420 The purchase ;; Bear owes $400,000
+- 22 w=480 Soon after ;; The bank pays the supplier, // less a discount
+- 60 w=440 Day 60 ;; Bear pays the bank // the full __$400,000__
+```
 
 </MultipleChoice>
 
@@ -389,6 +478,24 @@ At December 31, Year 1, Kodiak Corp.'s accounts payable subledger totals \$290,0
 
 Accounts payable are the credit balances owed to vendors, \$300,000, plus the unrecorded \$20,000 shipment, for which title passed at shipment: \$320,000. The \$15,000 shipped FOB destination is not Kodiak's until it arrives in Year 2. The \$10,000 of debit balances is reported separately as a current receivable from the vendors, not netted against accounts payable.
 
+```drawing
+id: FIG-FAR-01096
+# What vendors owe Kodiak does not shrink what it owes them
+text: A running total: Subledger, net, $290,000; debit balances, now a receivable, plus $10,000; shipped FOB shipping point, plus $20,000; accounts payable, $320,000.
+bridge h=360 min=270000 $
+- (start) Subledger, // net | 290000
+- Debit balances, // now a receivable | +10000
+- Shipped FOB // shipping point | +20000
+- (total) Accounts // payable | 320000
+small The columns start at $270,000.
+[phone]
+table | Amount
+- Subledger, net | $290,000
+- Debit balances, now a receivable | 10,000
+- Shipped FOB shipping point | 20,000
+- (total) Accounts payable | $320,000
+```
+
 </MultipleChoice>
 
 ---
@@ -466,6 +573,18 @@ On October 1, Year 1, Grizzly Inc. borrowed from its bank by signing a \$100,000
   > This treats the note as if it bore 12% interest on its face amount, adding three months of interest to \$100,000. The interest here is the discount, already inside the face amount.
 
 The note is recorded at \$100,000 with a \$6,000 discount, so its carrying amount starts at \$94,000. By December 31, three of the six months have passed, and Grizzly has amortized \$3,000 of the discount to interest expense. The carrying amount is \$100,000 - \$3,000 = \$97,000, and it will reach \$100,000 at maturity on April 1, Year 2, when Grizzly repays the face amount.
+
+```drawing
+id: FIG-FAR-01097
+# The note grows to its face amount by April
+text: A timeline. October 1: $94,000. December 31: $97,000. April 1: $100,000. A period: $3,000 of interest. A period: $3,000 of interest.
+timeline 0..6 pad=60
+- 0 October 1 ;; $94,000
+- 3 December 31 ;; __$97,000__
+- 6 April 1 ;; $100,000
+- span green 0..3 $3,000 of interest
+- span gray 3..6 $3,000 of interest
+```
 
 </MultipleChoice>
 
@@ -551,6 +670,16 @@ Which of the following should Bear Co. report as a liability in its December 31,
   > Choosing to bear a risk creates no present obligation. Until a storm actually occurs, no past event has created a liability, however likely future losses are.
 
 A liability is a present obligation to transfer an economic benefit, created by a past event. Declaring a cash dividend is that event. A stock dividend transfers no assets, dividends in arrears await a declaration, and future storm losses await the storm.
+
+```drawing
+id: FIG-FAR-01100
+# Something has happened, and it will cost Bear assets
+text: Questions in order. Has the event happened yet? If no: Undeclared dividends, future storms. Will Bear give up assets? If no: Stock dividend: its own shares. At the end: Cash dividend: a liability.
+fork
+- Has the event happened yet? | No > Undeclared dividends, future storms
+- Will Bear give up assets? | No > Stock dividend: its own shares
+- (end) Cash dividend: a liability
+```
 
 </MultipleChoice>
 
@@ -678,6 +807,16 @@ Polar Co. pays its president a bonus equal to 10% of net income after deducting 
 
 With T = 25% × (\$473,000 - B), net income after the bonus and taxes is 75% × (\$473,000 - B). The bonus is 10% of that: B = 0.075 × (\$473,000 - B), so 1.075B = \$35,475 and B = \$33,000. Always check the answer against the formula: income after the bonus is \$440,000, tax is \$110,000, net income is \$330,000, and 10% of it is \$33,000.
 
+```drawing
+id: FIG-FAR-01101
+# The bonus is a tenth of what is left after it and the tax
+text: A bar. The $473,000 before the bonus and taxes: $330,000 (net income: 10% of this is the bonus), $110,000 (taxes) and $33,000 (bonus).
+stack max=473000 The $473,000 before the bonus and taxes
+- gray 330000 $330,000 ;; Net income: __10% of this__ is the bonus
+- dark 110000 $110,000 ;; Taxes
+- green 33000 $33,000 ;; Bonus
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00328">
@@ -694,6 +833,15 @@ Polar Co.'s fiscal year ends on Wednesday, September 30, Year 2. Polar pays its 
   > This accrues the whole payroll. Only the part of the pay period that falls before year-end is a liability at September 30.
 
 Accrued wages are the wages employees have earned but not yet been paid. The September 25 payroll paid everyone through that date, so at September 30 Polar owes for Monday through Wednesday of the new pay period: \$150,000 × 3/10 = \$45,000. The other \$105,000 is wages expense of the new fiscal year, recorded when the payroll is paid on October 9.
+
+```drawing
+id: FIG-FAR-01102
+# Three of the ten working days are in September
+text: A bar. The $150,000 payroll, at $15,000 a day: 3 days (september: $45,000) and 7 days (october: $105,000).
+stack max=10 The $150,000 payroll, at $15,000 a day
+- green 3 3 days ;; September: __$45,000__
+- gray 7 7 days ;; October: $105,000
+```
 
 </MultipleChoice>
 
@@ -730,6 +878,19 @@ Panda Industries' fiscal year ends June 30. Grizzly County levies property taxes
 
 Property taxes are recognized ratably over the taxing authority's fiscal year, here the calendar year. Panda's fiscal year runs from July 1, Year 1, to June 30, Year 2, so it bears 6/12 of the Year 1 taxes (\$15,000) and 6/12 of the Year 2 taxes (\$18,000), \$33,000 in all. At June 30, Year 2, Panda reports prepaid property taxes of \$18,000 for the rest of calendar Year 2.
 
+```drawing
+id: FIG-FAR-01103
+# One fiscal year, half of each tax year
+text: A timeline of two calendar years. The county's tax is $30,000 for calendar Year 1 and $36,000 for calendar Year 2. Panda's fiscal year, from July 1, Year 1, to June 30, Year 2, covers the second half of one and the first half of the other, $15,000 and $18,000.
+timeline 0..24 pad=0
+- 6 July 1, Year 1
+- 12 December 31, Year 1
+- 18 June 30, Year 2
+- span gray 0..12 Calendar Year 1: $30,000
+- span gray 12..24 Calendar Year 2: $36,000
+- span row=2 green 6..18 Panda's year: $15,000 and $18,000
+```
+
 </MultipleChoice>
 
 #### Sales Taxes {/* #sales-taxes */}
@@ -756,6 +917,15 @@ Cub Entertainment collects a 6% state sales tax on its ticket sales and remits i
   > This adds November's \$9,000. Cub remitted that tax on December 15, so it is no longer owed.
 
 When receipts include sales tax, divide by one plus the rate to find sales: \$212,000 ÷ 1.06 = \$200,000. The tax collected is \$212,000 - \$200,000 = \$12,000, which Cub owes until it remits it on January 15, Year 2. If Cub had credited all \$212,000 to sales revenue, it would correct the records by debiting sales revenue and crediting sales taxes payable for \$12,000.
+
+```drawing
+id: FIG-FAR-01104
+# The tax is 6% of the sales, not of the receipts
+text: A bar. December receipts: $212,000: $200,000 (sales) and $12,000 (tax: 6% of the sales).
+stack max=212000 December receipts: $212,000
+- gray 200000 $200,000 ;; Sales
+- green 12000 $12,000 ;; Tax: 6% of the sales
+```
 
 </MultipleChoice>
 
@@ -859,6 +1029,18 @@ Sloth Security's gross payroll for January, Year 2, was \$300,000. Sloth withhel
 
 Payroll tax expense is the employer's own taxes: matching FICA of \$22,950, FUTA of \$1,800, and SUTA of \$6,000, a total of \$30,750. The \$45,000 of income tax and \$22,950 of employee FICA withheld are part of the \$300,000 of wages expense. Sloth owes them to the government until it remits them, but they add no expense.
 
+```drawing
+id: FIG-FAR-01106
+# Only Sloth's own taxes are payroll tax expense
+text: Bars to compare. Taken out of the employees' pay: $45,000 (income tax) and $22,950 (their FICA). On top of their pay: $30,750: $22,950 (Sloth's FICA) and $7,800 (FUTA and SUTA).
+stack max=67950 Taken out of the employees' pay
+- gray 45000 $45,000 ;; Income tax
+- gray 22950 $22,950 ;; Their FICA
+stack max=67950 On top of their pay: $30,750
+- green 22950 $22,950 ;; Sloth's FICA
+- green 7800 $7,800 ;; FUTA and SUTA
+```
+
 </MultipleChoice>
 
 ---
@@ -903,6 +1085,18 @@ Grizzly Inc. began operations on January 1, Year 2, with 40 employees. Each is p
 
 Vacation pay meets all four conditions for accrual: it relates to services already rendered, the rights vest, payment is probable, and the amount can be estimated. The liability covers the 180 unused vacation days, 180 × \$250 = \$45,000. The 90 unused sick days accumulate but do not vest, so accruing them is permitted but not required, and Grizzly has chosen not to.
 
+```drawing
+id: FIG-FAR-01107
+# Unused vacation is owed, and unused sick days need not be
+text: Bars to compare. 480 vacation days earned: 300 (taken) and 180 (owed, at $250 a day: $45,000). 240 sick days earned: 150 (taken) and 90 (do not vest: not accrued).
+stack max=480 480 vacation days earned
+- gray 300 300 ;; Taken
+- green 180 180 ;; Owed, at $250 a day: __$45,000__
+stack max=480 240 sick days earned
+- gray 150 150 ;; Taken
+- (hatch) 90 90 ;; Do not vest: not accrued
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00334">
@@ -919,6 +1113,17 @@ Which of the following must Kodiak Corp. accrue as a liability for compensated a
   > Days that lapse at year-end neither vest nor accumulate. Once they lapse, Kodiak owes nothing for them.
 
 U.S. GAAP requires accrual of compensated absences when the obligation relates to services already rendered, the rights vest or accumulate, payment is probable, and the amount is reasonably estimable. Sick pay has one exception: sick pay that accumulates but does not vest need not be accrued. Sick pay that vests, like the days Kodiak pays in cash when employees leave, falls outside the exception and must be accrued.
+
+```drawing
+id: FIG-FAR-01108
+# Sick pay has one test more than vacation pay
+text: Questions in order. Were the days earned by work already done? If no: Vacation earned in Year 2. Do they vest or carry forward? If no: Days that lapsed. If sick days, do they vest? If no: They may be left out. At the end: Sick days paid in cash: accrue.
+fork
+- Were the days earned by work already done? | No > Vacation earned in Year 2
+- Do they vest or carry forward? | No > Days that lapsed
+- If sick days, do they vest? | No > They may be left out
+- (end) Sick days paid in cash: accrue
+```
 
 </MultipleChoice>
 
@@ -946,6 +1151,17 @@ After five years of service, Bear Co. gives managers a four-month sabbatical at 
   > This also accrues \$22,500 for the research engineer (\$37,500 × 3/5). A leave granted only to do research for Bear pays for that future work, so nothing is accrued in advance.
 
 The manager's leave is unrestricted time off earned by past service, so Bear accrues its cost over the five-year service period: \$90,000 × 4/12 = \$30,000, or \$6,000 a year, and \$18,000 after three years. The research engineer's leave is granted only to perform research that benefits Bear, so it relates to services the engineer will render during the leave, and Bear recognizes that cost when the leave is taken.
+
+```drawing
+id: FIG-FAR-01109
+# One leave builds up, and the other waits
+text: Bars to compare. The manager's rest: $30,000 over five years: $18,000 (three years: accrued) and $12,000 (two years to go). The engineer's research: $37,500: Nothing until the leave.
+stack max=37500 The manager's rest: $30,000 over five years
+- green 18000 $18,000 ;; Three years: accrued
+- gray 12000 $12,000 ;; Two years to go
+stack max=37500 The engineer's research: $37,500
+- (hatch) 37500 Nothing until the leave
+```
 
 </MultipleChoice>
 
@@ -1003,6 +1219,17 @@ Sloth Security self-insures its workers' compensation. At December 31, Year 1, i
   > This adds the \$90,000 expected for Year 2 injuries. Those injuries have not happened, so no past event has created an obligation.
 
 A self-insurer accrues claims for loss events that occurred before the balance sheet date, whether reported or not, when the loss is probable and reasonably estimable: \$60,000 + \$25,000 = \$85,000. Expected future losses are not liabilities, however predictable, and the cost of insurance Sloth did not buy is irrelevant.
+
+```drawing
+id: FIG-FAR-01110
+# The year of the injury decides, not the year of the claim
+text: Bars to compare. Year 1 injuries: $85,000: $60,000 (claims filed) and $25,000 (claims still to come). Year 2 injuries: $90,000 (not owed: they have not happened).
+stack max=90000 Year 1 injuries: $85,000
+- green 60000 $60,000 ;; Claims filed
+- green 25000 $25,000 ;; Claims still to come
+stack max=90000 Year 2 injuries
+- (hatch) 90000 $90,000 ;; Not owed: they have not happened
+```
 
 </MultipleChoice>
 
@@ -1092,6 +1319,20 @@ On November 1, Year 1, Bear Co. told employees that it will close a plant on Apr
 
 Because employees must stay six months, longer than the minimum retention period, Bear measures the termination benefits at the communication date and recognizes them ratably from November 1 to April 30: \$600,000 × 2/6 = \$200,000 by December 31. The contract was terminated in December, so the \$40,000 penalty is a liability now, while relocation costs wait until they are incurred. The total is \$240,000.
 
+```drawing
+id: FIG-FAR-01111
+# By December 31, two months of benefits and the penalty
+text: A timeline. November 1: Employees are told. December 20: Contract ended: $40,000. December 31: $240,000 in all. April 30: Plant closes. May: Moving costs. A period: $200,000. A period: $400,000 still to come.
+timeline 0..7 pad=100
+- 0 w=340 November 1 ;; Employees are told
+- 1.65 ^ w=440 December 20 ;; Contract ended: $40,000
+- 2 w=340 December 31 ;; $240,000 in all
+- 6 w=300 April 30 ;; Plant closes
+- 7 ^ w=300 May ;; Moving costs
+- span green 0..2 $200,000
+- span gray 2..6 $400,000 still to come
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00338">
@@ -1108,6 +1349,21 @@ Under an established practice known to employees, Grizzly Inc. pays two weeks' s
   > Severance paid under an established practice falls under ongoing termination benefit rules, so it is accrued when payment is probable and the amount is reasonably estimable, as both are at year-end.
 
 Termination benefits follow one of two sets of rules. Benefits under an ongoing plan or an established practice are accrued when payment is probable and the amount is reasonably estimable, even before specific employees are notified: \$180,000 here. One-time termination benefits follow exit cost rules and are recognized only once they are communicated to employees, so Grizzly begins recognizing the \$90,000 bonus in Year 2, once it communicates it.
+
+```drawing
+id: FIG-FAR-01112
+# One benefit was expected, and the other is news
+text: A table. Comes from, Severance: A known practice; Bonus for staying: A one-time offer. Starts when it is, Severance: Probable; Bonus for staying: Announced. December 31, Severance: $180,000; Bonus for staying: $0.
+table | Severance | Bonus for staying
+- Comes from | A known practice | A one-time offer
+- Starts when it is | Probable | Announced
+- (total) December 31 | __$180,000__ | $0
+[phone]
+table | Severance | Bonus
+- Comes from | A known // practice | A one-time // offer
+- Starts when | Probable | Announced
+- (total) Accrued | __$180,000__ | $0
+```
 
 </MultipleChoice>
 
@@ -1140,6 +1396,17 @@ By what amount should Grizzly increase the liability on January 1, Year 3?
   > This discounts the increase over three periods, the contract's remaining term when the liability was first measured. Only two payments remain on January 1, Year 3.
 
 A revision of the estimated cash flows is measured at the credit-adjusted risk-free rate used when the liability was first measured, whatever the current rate: \$10,000 × 1.859410 = \$18,594. Grizzly increases the liability by that amount and recognizes the cost in the same income statement line item it used for the original contract cost. From then on, accretion at 5% grows the liability to the remaining payments.
+
+```drawing
+id: FIG-FAR-01113
+# A change in the payments keeps the first rate
+text: A timeline. January 1, Year 3: Liability up by $18,594. December 31, Year 3: $10,000 more. December 31, Year 4: $10,000 more. A period: Discounted at the original 5%, not at 8%.
+timeline 0..24 pad=130
+- 0 w=440 January 1, Year 3 ;; Liability up by __$18,594__
+- 12 w=440 December 31, Year 3 ;; $10,000 more
+- 24 w=440 December 31, Year 4 ;; $10,000 more
+- span green 0..24 Discounted at the original 5%, not at 8%
+```
 
 </MultipleChoice>
 
@@ -1284,6 +1551,16 @@ Dr. Facility (asset retirement cost)[a]   370,554
 
 In Year 1, accretion is \$370,554 × 8% = \$29,644 and depreciation of the asset retirement cost is \$370,554 ÷ 10 = \$37,055, a total of \$66,699. The \$400,000 of depreciation on the facility's own \$4,000,000 cost is separate. Over the 10 years, accretion (\$429,446) and depreciation of the asset retirement cost (\$370,554) add up to the \$800,000 dismantling cost.
 
+```drawing
+id: FIG-FAR-01114
+# Two expenses add up to the $800,000
+text: A bar. The $800,000 to dismantle the facility: $370,554 (worth today: depreciated) and $429,446 (growth to come: accretion). Year 1 has $37,055 of depreciation and $29,644 of accretion.
+stack max=800000 The $800,000 to dismantle the facility
+- gray 370554 $370,554 ;; Worth today: depreciated
+- green 429446 $429,446 ;; Growth to come: accretion
+small Year 1 has $37,055 of depreciation and $29,644 of accretion.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00341">
@@ -1348,6 +1625,17 @@ On January 1, Year 1, Kodiak Corp. bought a building for \$3,000,000. If the bui
   > This records the undiscounted removal cost. An asset retirement obligation is measured at fair value, the present value of the expected cost.
 
 The obligation is a conditional asset retirement obligation: Kodiak must remove the asbestos, and only the timing is uncertain. Because Kodiak can estimate the possible dates and their probabilities, it measures fair value as an expected present value: \$200,000 × 0.508349 × 40% = \$40,668, plus \$200,000 × 0.258419 × 60% = \$31,010, for \$71,678. Kodiak adds the same amount to the building's carrying amount as an asset retirement cost.
+
+```drawing
+id: FIG-FAR-01116
+# Two possible dates, each weighted by its chance
+text: A table. $200,000, worth today, In 10 years: $101,670; In 20 years: $51,684. The chance, In 10 years: 40%; In 20 years: 60%. Weighted, In 10 years: $40,668; In 20 years: $31,010. The obligation is the two together: $71,678.
+table Demolished | In 10 years | In 20 years
+- $200,000, worth today | $101,670 | $51,684
+- The chance | 40% | 60%
+- (total) Weighted | $40,668 | $31,010
+small The obligation is the two together: $71,678.
+```
 
 </MultipleChoice>
 
@@ -1511,6 +1799,21 @@ Kodiak Corp. paid nine employees \$6,000 each for December, Year 1. Before Decem
 
 FICA applies to all \$54,000 of December wages: \$4,131. The eight longtime employees passed both unemployment wage bases long ago, so only the new employee's wages are subject to unemployment taxes, up to the rest of each base. FUTA is 0.6% × (\$7,000 - \$5,000) = \$12, and SUTA is 2.0% × (\$10,000 - \$5,000) = \$100. Payroll tax expense is \$4,131 + \$12 + \$100 = \$4,243.
 
+```drawing
+id: FIG-FAR-01123
+# Unemployment tax reaches only the new employee's wages
+text: Bars to compare. FUTA: 0.6% of the first $7,000: $5,000 (before December), $2,000 ($12 of tax) and Over the base. SUTA: 2.0% of the first $10,000: $5,000 (before December) and $5,000 ($100 of tax). FICA on all nine employees' $54,000 adds $4,131.
+stack max=11000 FUTA: 0.6% of the first $7,000
+- gray 5000 $5,000 ;; Before December
+- green 2000 $2,000 ;; $12 of tax
+- (hatch) 4000 Over the base
+stack max=11000 SUTA: 2.0% of the first $10,000
+- gray 5000 $5,000 ;; Before December
+- green 5000 $5,000 ;; $100 of tax
+- (hatch) 1000
+small FICA on all nine employees' $54,000 adds $4,131.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00350">
@@ -1585,5 +1888,18 @@ By what amount should Bear increase its asset retirement obligation at the begin
   > An increase in the estimated cash flows is discounted at the current credit-adjusted risk-free rate for the 7 remaining periods: \$120,000 × 0.665057.
 
 An upward revision is a new layer of the obligation, so it is measured at the current credit-adjusted risk-free rate of 6%, over the 7 years left until reclamation: \$120,000 × 0.665057 = \$79,807. Bear adds the same amount to the mine's asset retirement cost and depreciates it over the remaining 7 years. A downward revision would be discounted at the original 8% rate.
+
+```drawing
+id: FIG-FAR-01126
+# The direction of the change picks the rate
+text: A table. Which rate, $120,000 more: Today's 6%; $120,000 less: The original 8%. The liability, $120,000 more: Up $79,807; $120,000 less: Down $70,019.
+table | $120,000 more | $120,000 less
+- Which rate | Today's 6% | The original 8%
+- (total) The liability | __Up $79,807__ | Down $70,019
+[phone]
+table $120,000 | More | Less
+- Which rate | Today's 6% | The // original 8%
+- (total) Liability | __Up $79,807__ | Down // $70,019
+```
 
 </MultipleChoice>

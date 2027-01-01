@@ -134,30 +134,6 @@ table The clause | Ask | Then
 
 So when you find one of these in a contract, ask its question. [r1] For a rebate that reaches back to every unit, [r1a] ask what you expect today. [r1b] If that changes, catch up in the same quarter. [r2] For an acceptance test, [r2a] ask if the seller could run it before shipping. [r2b] If it couldn't, wait for the customer. [r3] And for a bonus, [r3a] ask if it'll probably stay. [r3b] If you can't say yes, leave it out, and look again next time.
 
-## One from the practice set (question)
-
-Here's one from the practice set. This time, Kodiak takes care of Bear's orchards, and it earns a bonus if the harvest is big enough. You get four facts, and you're looking for the one that makes the bonus less safe. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one could take the bonus away?
-[left 46]
-table The fact | Risk of a reversal
-- @a1 Many contracts like it | Lower
-- (hl@a2+0.6) @a2 Rain | Higher
-- @a3 Known soon | Lower
-- @a4 All or nothing | No effect
-[right]
-answers
-- @x1 Kodiak has provided the same service ... ;; Experience makes it safer
-- @ok The harvest depends heavily on rainfall ...
-- @x2 The size of the harvest will be known ... ;; A long wait would raise the risk
-- @x3 The bonus is either earned in full ... ;; Decides how you estimate it
-```
-
-Take the facts one at a time. [a1] Kodiak has had many contracts like this one, [x1] and experience makes an estimate safer. [a2] The harvest depends on rain. Kodiak can do everything right and still miss the target, because nobody controls the weather. [ok] That's the one that puts the bonus at risk. [a3] The size of the harvest will be known soon after the season, [x2] and a short wait is safer than a long one. [a4] The last one is a trap. With two possible outcomes, you'd use the most likely amount. [x3] That tells you how to estimate the bonus. It doesn't tell you if the estimate is safe.
-
 ## Where to go next (outro)
 
 [links] So the next time that revenue doesn't move the way the sales did, read the contract before you look for a mistake. [next] In the next video, we'll start from the other end. All we'll have is the data, and there's a mistake in it.

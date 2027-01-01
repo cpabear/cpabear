@@ -69,6 +69,25 @@ The auditor of Polar Inc., an issuer, will test a daily control that did not cha
 
 Because the opinion on ICFR speaks as of year-end, the timing of tests matters. Testing a control over a longer period gives more evidence than testing it over a short one, and testing closer to year-end gives more evidence than testing earlier in the year. The auditor balances the two, testing close enough to year-end and over a long enough period. April 1 through December 31 is as long as the longest alternative and ends at year-end, so it is best on both counts. January through September is as long but ends earlier, leaving a remaining period for which the auditor would need additional evidence; December alone is close to year-end but short; and the first quarter is short and early. The sample size, the same for each plan, does not change the comparison.
 
+```drawing
+id: FIG-AUD-01384
+# Only one sample is both long and late
+text: A timeline. January 1. December 31: The opinion. A period: April to December. A period: January to September: ends early. A period: One quarter. A period: Dec.
+timeline 0..12 pad=40
+- 0 w=260 January 1
+- 12 w=300 December 31 ;; The opinion
+- span green 3..12 __April to December__
+- span gray row=2 0..9 January to September: ends early
+- span gray row=3 0..3 One quarter
+- span gray row=3 11..12 Dec.
+[phone]
+table Sample from | Months | Ends at year-end?
+- April to December | __9__ | __Yes__
+- January to September | 9 | No
+- January to March | 3 | No
+- December | 1 | Yes
+```
+
 </MultipleChoice>
 
 ## Classifying Control Deficiencies {/* #classifying-control-deficiencies */}
@@ -89,6 +108,32 @@ In the integrated audit of Bear Co., an issuer, materiality is \$600,000. The au
   > The likelihood meets the test, but the misstatement could not be material. A deficiency like this one is at most a significant deficiency.
 
 A material weakness is a deficiency, or combination of deficiencies, such that there is a reasonable possibility that a material misstatement of the company's annual or interim financial statements will not be prevented or detected on a timely basis. The test has two parts. On likelihood, a reasonable possibility exists when the chance is reasonably possible or probable, as those terms are used in ASC 450, so anything more than remote. On magnitude, the misstatement that could go undetected must be material. Only the reasonably possible misstatement of up to \$900,000 meets both. The remote \$2,000,000 misstatement fails on likelihood, and the \$100,000 and \$150,000 misstatements fail on magnitude, though either deficiency could be a significant deficiency if it merits the attention of those who oversee Bear's financial reporting.
+
+```drawing
+id: FIG-AUD-01385
+# It has to be both likely enough and large enough
+text: A chart of four possible misstatements, by likelihood and size, with a line at materiality of $600,000. The $2,000,000 one is above the line, but remote. The $150,000 one is reasonably possible and the $100,000 one is probable, but both are below the line. Only the $900,000 one is reasonably possible and above the line.
+svg h=430 w=1680
+<rect x="766" y="10" width="874" height="254" fill="var(--tint)" />
+<text x="1610" y="58" text-anchor="end">Material weakness</text>
+<path d="M330 264H1640" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text class="ax" x="306" y="255" text-anchor="end">Materiality,</text>
+<text class="ax" x="306" y="295" text-anchor="end">$600,000</text>
+<path d="M330 360H1640" fill="none" stroke="var(--text)" stroke-width="3" />
+<circle cx="480" cy="40" r="11" fill="var(--text)" /><text x="506" y="52">$2,000,000</text>
+<circle cx="900" cy="216" r="13" fill="var(--green)" /><text x="928" y="228" font-weight="500">$900,000</text>
+<circle cx="900" cy="336" r="11" fill="var(--text)" /><text x="926" y="345">$150,000</text>
+<circle cx="1340" cy="344" r="11" fill="var(--text)" /><text x="1366" y="347">$100,000</text>
+<text class="ax" x="548" y="410" text-anchor="middle">Remote</text>
+<text class="ax" x="984" y="410" text-anchor="middle">Reasonably possible</text>
+<text class="ax" x="1421" y="410" text-anchor="middle">Probable</text>
+[phone]
+table Could be off by | Remote? | Material?
+- $2,000,000 | Yes | Yes
+- $900,000 | No | __Yes__
+- $150,000 | No | No
+- $100,000 | No | No
+```
 
 </MultipleChoice>
 
@@ -131,6 +176,23 @@ In the integrated audit of Bear Co., an issuer, the auditor identifies a materia
   > Significant deficiencies must be communicated in writing to the audit committee, which oversees the company's financial reporting. Telling management alone is not enough.
 
 AS 2201 requires three written communications. All material weaknesses go to management and the audit committee, before the report on ICFR is issued. All significant deficiencies go to the audit committee. All deficiencies, of any severity, go to management, and the auditor informs the audit committee that it has made this communication. So the inventory weakness goes in writing to management and the audit committee before the report, the payroll significant deficiency goes in writing to the audit committee, and the three lesser deficiencies go in writing to management. Only material weaknesses are described in the adverse report on ICFR. How often the audit committee meets does not change these requirements.
+
+```drawing
+id: FIG-AUD-01386
+# Everything in writing, and not to the same people
+text: A table. Inventory: material weakness, Management: Yes; Audit committee: Yes. Payroll: significant deficiency, Management: Yes; Audit committee: Yes. Three lesser deficiencies, Management: Yes; Audit committee: Told that it was done. The inventory weakness goes out before the report on internal control.
+table In writing to | Management | Audit committee
+- Inventory: material weakness | Yes | Yes
+- Payroll: significant deficiency | Yes | Yes
+- Three lesser deficiencies | Yes | __Told that it was done__
+small The inventory weakness goes out before the report on internal control.
+[phone]
+table To | Management | Committee
+- Inventory | Yes | Yes
+- Payroll | Yes | Yes
+- Other three | Yes | Told that it was done
+small All in writing, and the inventory weakness before the report.
+```
 
 </MultipleChoice>
 
@@ -236,5 +298,15 @@ In its December 31, Year 2, integrated audit of Bear Co., an issuer, Honeycomb &
   > The reports do share a date, but a report is dated when the auditor has obtained sufficient appropriate evidence for its opinion, not when the company files its annual report.
 
 The auditor may issue one combined report or two separate reports, and either way the reports must be dated the same date, because the two audits are performed together and end together. A report is dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence to support its opinion. Honeycomb has that evidence for the ICFR opinion on February 20, but not for the financial statement opinion until February 26, so both reports are dated February 26, Year 3. December 31, Year 2, is the date as of which the ICFR opinion speaks, and March 2 is when Bear files, not when the audit work ends. Because the reports are separate, each also refers to the other.
+
+```drawing
+id: FIG-AUD-01387
+# The later of the two dates goes on both reports
+text: A timeline. February 20: Evidence on internal control. February 26: Evidence on the statements. March 2: Filing.
+timeline 0..14 pad=60
+- 1 w=380 February 20 ;; Evidence on // internal control
+- 7 w=380 __February 26__ ;; Evidence on // the statements
+- 11 w=300 March 2 ;; Filing
+```
 
 </MultipleChoice>

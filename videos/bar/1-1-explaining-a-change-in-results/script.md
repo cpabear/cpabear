@@ -3,7 +3,6 @@ number: 1.1
 title: Two years side by side: // what changed, and why
 subtitle: "It went up" is not a reason
 bear: chart
-question: MCQ-BAR-00003
 ---
 
 ## Five minutes (hook)
@@ -139,30 +138,6 @@ recap
 ```
 
 So here's the routine. [r1] What changed? [r1b] Divide by the earlier year. [r2] Which lines matter? [r2b] The ones that are big in dollars and in percent. [r3] What share of sales is it? [r3b] For that one, divide by the same year's sales. [r4] And why? [r4b] Go and ask, and look for one cause that moves more than one line.
-
-## One from the book (question)
-
-Now try one from the book. Polar gives you its sales and its cost of goods sold for Year 1, and then how fast each of them grew. You're asked for the gross margin in Year 2. There's one growth rate in there that you don't need. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Grow each line first, then take the share
-[left 60]
-table tight | Year 1 | Growth | Year 2
-- @q1 Revenue | $800,000 | 25% | @q1b $1,000,000
-- @q2 Cost of goods | 480,000 | 20% | @q2b 576,000
-- (total) @q3 Gross profit | $320,000 | | @q3b $424,000
-eq @q4 $424,000 | @q4+0.3 ÷ $1,000,000 | @q5 **= 42.4%**
-[right]
-answers
-- @ok 42.4%
-- @x1 45.0% ;; Added the gap in growth to the old margin
-- @x2 53.0% ;; Divided by last year's revenue
-- @x3 57.6% ;; The cost's share, not the profit's
-```
-
-Two of the lines grew, so work out each one. [q1] Revenue was $800,000. Add 25%, [q1b] and it's $1 million. [q2] The cost was 480. Add 20%, [q2b] and it's 576. [q3] So gross profit [q3b] is $424,000. [q4] Now take its share of the same year's revenue, [q5] and that's 42.4%. [ok] The growth in operating expenses doesn't matter here, because gross profit comes before them. [x1] 45% takes the old 40% margin and adds the gap between the two growth rates. But those rates are on two different amounts, so you can't add them to a margin. [x2] 53% divides this year's profit by last year's revenue. [x3] And 57.6% is the share that went to costs, not the share that was left.
 
 ## Where to go next (outro)
 

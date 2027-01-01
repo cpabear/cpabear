@@ -219,6 +219,29 @@ What total amount of long-term debt maturities should Bear disclose for the five
 
 Bear discloses maturities of \$100,000 in Year 3, \$100,000 in Year 4, \$350,000 in Year 5, \$100,000 in Year 6, and \$100,000 in Year 7, a total of \$750,000. The \$100,000 due in Year 3 should also match the current portion of long-term debt on the balance sheet, and the remaining \$100,000 installment and the \$400,000 mortgage are due later.
 
+```drawing
+id: FIG-FAR-00704
+# The bonds come due at their full $250,000
+text: Columns. Year 3: $100,000 (Note payable). Year 4: $100,000 (Note payable). Year 5: $100,000 (Note payable), $250,000 (Bonds). Year 6: $100,000 (Note payable). Year 7: $100,000 (Note payable). The five years add up to $750,000. The last installment and the mortgage come later.
+columns h=360 $ stacked
+- (legend) gray Note payable
+- (legend) green Bonds
+- Year 3 | 100000
+- Year 4 | 100000
+- Year 5 | 100000 | 250000
+- Year 6 | 100000
+- Year 7 | 100000
+small The five years add up to $750,000. The last installment and the mortgage come later.
+[phone]
+table Due in | Note | Bonds
+- Year 3 | $100,000 |
+- Year 4 | 100,000 |
+- Year 5 | 100,000 | __$250,000__
+- Year 6 | 100,000 |
+- Year 7 | 100,000 |
+small The five years add up to $750,000. The last installment and the mortgage come later.
+```
+
 </MultipleChoice>
 
 ### Fair Value Measurements {/* #fair-value-measurements */}
@@ -355,6 +378,18 @@ At December 31, Year 2, Panda Industries is a defendant in two lawsuits. In the 
 
 A loss contingency is accrued when it is probable and reasonably estimable. When the estimate is a range and no amount within it is better than any other, the minimum is accrued and the range is disclosed: Panda accrues \$200,000 and discloses that the loss could be as much as \$500,000. The second lawsuit is disclosed only, and the probable award is not recognized.
 
+```drawing
+id: FIG-FAR-00708
+# Only the low end of the probable loss is accrued
+text: Bars to compare. First lawsuit: a probable loss: $200,000 (accrued) and $300,000 more (disclosed). Second lawsuit: a reasonably possible loss: $250,000 (disclosed). The award that Panda will probably win is not recognized.
+stack max=500000 First lawsuit: a probable loss
+- green 200000 $200,000 ;; Accrued
+- (hatch) 300000 $300,000 more ;; Disclosed
+stack max=500000 Second lawsuit: a reasonably possible loss
+- (hatch) 250000 $250,000 ;; Disclosed
+small The award that Panda will probably win is not recognized.
+```
+
 </MultipleChoice>
 
 ### Commitments {/* #commitments-asc-440 */}
@@ -433,6 +468,17 @@ Polar Co., a public business entity, reported pretax income from continuing oper
   > This applies 5% to pretax income itself: 5% × \$3,000,000. The base is pretax income multiplied by the statutory rate.
 
 Polar's reconciliation starts with tax at the statutory rate, \$630,000 (\$3,000,000 × 21%), and ends with income tax expense of \$780,000, an effective rate of 26%. The eight categories are always presented. A reconciling item outside them gets its own line, described by its nature, if it is at least \$31,500 (5% × \$630,000); smaller items outside the categories are grouped as other adjustments.
+
+```drawing
+id: FIG-FAR-00709
+# The 5% is taken of the tax at the statutory rate
+text: A table. Tax at 21%, Amount: $630,000; 5% of it: $31,500. Income taxes paid, Amount: 700,000; 5% of it: 35,000. Income tax expense, Amount: 780,000; 5% of it: 39,000. Pretax income, Amount: 3,000,000; 5% of it: 150,000.
+table Base | Amount | 5% of it
+- Tax at 21% | $630,000 | __$31,500__
+- Income taxes paid | 700,000 | 35,000
+- Income tax expense | 780,000 | 39,000
+- Pretax income | 3,000,000 | 150,000
+```
 
 </MultipleChoice>
 
@@ -566,6 +612,19 @@ On July 1, Year 1, Panda Industries, a public business entity, signed a \$540,00
 
 Panda recognized \$540,000 × 6/36 = \$90,000 of revenue in Year 1, leaving \$450,000 of transaction price allocated to the unsatisfied part of the performance obligation. Of that amount, \$90,000 has been collected and sits in contract liabilities (\$180,000 - \$90,000), and \$360,000 has not yet been billed; both are part of the remaining performance obligation. Panda also discloses when it expects to recognize the \$450,000: \$180,000 within the next year and \$270,000 after that.
 
+```drawing
+id: FIG-FAR-00713
+# Thirty of the 36 months are still to come
+text: A timeline. July 1, Year 1. December 31, Year 1. June 30, Year 4. A period: $90,000. A period: $450,000 still to be earned. At $15,000 a month, whatever has been billed or collected.
+timeline 0..36 pad=150
+- 0 July 1, Year 1
+- 6 ^ December 31, Year 1
+- 36 June 30, Year 4
+- span gray 0..6 $90,000
+- span green 6..36 $450,000 still to be earned
+small At $15,000 a month, whatever has been billed or collected
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00160">
@@ -582,6 +641,16 @@ Polar Co., a public business entity, sells one-year support plans paid for in ad
   > This is the total plan revenue for Year 2 (\$120,000 + \$300,000 - \$140,000), which includes revenue from cash collected during the year.
 
 Polar's support plan revenue for Year 2 is \$280,000: the \$120,000 opening balance plus the \$300,000 collected, less the \$140,000 still unearned at year-end. The \$120,000 of that revenue that was in the contract liability on January 1 is disclosed separately, because it shows how much of the year's revenue was paid for in an earlier year. Polar also discloses the opening and closing contract liability balances, \$120,000 and \$140,000.
+
+```drawing
+id: FIG-FAR-00714
+# The opening balance was all earned in Year 2
+text: A bar. Opening balance and cash collected: $420,000: $120,000 (opening balance, earned in Year 2), $160,000 (collected and earned in Year 2) and $140,000 (not earned yet).
+stack max=420000 Opening balance and cash collected: $420,000
+- green 120000 $120,000 ;; Opening balance, // earned in Year 2
+- gray 160000 $160,000 ;; Collected and // earned in Year 2
+- (hatch) 140000 $140,000 ;; Not earned yet
+```
 
 </MultipleChoice>
 
@@ -664,6 +733,18 @@ At December 31, Year 2, collective bargaining agreements cover 1,500 of Grizzly 
 
 Grizzly discloses two percentages for this concentration: 60.0% of its labor force (1,500 ÷ 2,500) is covered by collective bargaining agreements, and 16.0% (400 ÷ 2,500) is covered by an agreement that will expire within one year. The agreement covering 400 employees expires 10 months after the balance sheet date, so it counts; the other runs for three more years. The wages under the expiring agreement do not enter either percentage, which is based on the number of employees.
 
+```drawing
+id: FIG-FAR-00716
+# Only one of the agreements ends within the year
+text: A timeline. December 31, Year 2. October 31, Year 3: 400 employees. December 31, Year 5: 1,100 employees. A period: Within one year. 400 ÷ 2,500 employees in all = 16.0%.
+timeline 0..36 pad=150
+- 0 December 31, Year 2
+- 10 ^ w=320 October 31, Year 3 ;; 400 employees
+- 36 December 31, Year 5 ;; 1,100 employees
+- span green 0..12 Within one year
+small 400 ÷ 2,500 employees in all = 16.0%
+```
+
 </MultipleChoice>
 
 ### Going Concern {/* #going-concern */}
@@ -711,6 +792,19 @@ Polar Co. will issue its December 31, Year 1, financial statements on April 10, 
   > Management evaluates whether Polar can meet its obligations as they become due within one year after the date the statements are issued.
 
 The going concern evaluation covers one year after the date the financial statements are issued (or available to be issued), here through April 10, Year 3. The \$3,000,000 note falls due on February 28, Year 3, inside that window, so Polar's inability to repay it is a condition that can raise substantial doubt, even though the note is due more than a year after the balance sheet date.
+
+```drawing
+id: FIG-FAR-00717
+# A year from the balance sheet date would miss the note
+text: A timeline from December 31, Year 1, to April 10, Year 3. A year counted from the balance sheet date ends on December 31, Year 2, before the $3,000,000 note is due on February 28, Year 3. The year counted from the issue date, April 10, Year 2, ends on April 10, Year 3, and takes the note in.
+timeline 0..15.3 pad=150
+- 0 December 31, Year 1
+- 3.3 ^ w=320 April 10, Year 2 ;; Issued
+- 14 ^ w=320 February 28, Year 3 ;; Note due
+- 15.3 April 10, Year 3
+- span gray 0..12 A year from the balance sheet date
+- span row=2 green 3.3..15.3 __A year from the issue date__
+```
 
 </MultipleChoice>
 
@@ -908,6 +1002,25 @@ Kodiak Corp. leases its stores under operating leases. At December 31, Year 2, i
 
 The maturity analysis shows the undiscounted payments for each of the next five years and a total for the years after that: 5 × \$30,000 + \$60,000 = \$210,000. The lease liabilities on the balance sheet are the present value of those payments, \$165,000. The \$45,000 difference is the interest still to be recognized, and the analysis subtracts it to reconcile to the balance sheet.
 
+```drawing
+id: FIG-FAR-00722
+# Interest ties the payments to the liability
+text: A running total: Years 3 through 7, $150,000; later years, plus $60,000; payments, $210,000; interest, minus $45,000; lease liabilities, $165,000.
+bridge h=360 $
+- (start) Years 3 // through 7 | 150000
+- Later years | +60000
+- (total) Payments | 210000
+- Interest | -45000
+- (total) Lease // liabilities | 165000
+[phone]
+table | Amount
+- Years 3 through 7 | $150,000
+- Later years | 60,000
+- (total) Payments | $210,000
+- Interest | (45,000)
+- (total) Lease liabilities | $165,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00169">
@@ -924,6 +1037,17 @@ At December 31, Year 2, Bear Co. owes \$600,000 on a note payable in five annual
   > This classifies all of the debt as current: \$600,000 + \$400,000. The violation affects only the bank loan, and four of the five installments on the note are due after Year 3.
 
 Debt that is callable at the balance sheet date because of a covenant violation is classified as current unless the lender has waived or lost its right to demand repayment for more than one year from the balance sheet date. Bear reports \$520,000 as current: the \$120,000 installment due in Year 3 and the \$400,000 bank loan. The debt note describes the violation; a note describing callable debt beside a balance sheet that shows the debt as noncurrent would be an inconsistency to correct.
+
+```drawing
+id: FIG-FAR-00723
+# The bank can call its loan, so the whole loan is current
+text: A bar. Debt: $1,000,000: $400,000 (bank loan, callable), $120,000 (installment due in Year 3) and $480,000 (later installments). Current: $400,000 + $120,000 = $520,000.
+stack max=1000000 Debt: $1,000,000
+- green 400000 $400,000 ;; Bank loan, callable
+- dark 120000 $120,000 ;; Installment // due in Year 3
+- gray 480000 $480,000 ;; Later installments
+small Current: $400,000 + $120,000 = $520,000
+```
 
 </MultipleChoice>
 
@@ -992,6 +1116,27 @@ What effective tax rate should Bear report?
 
 Tax at the statutory rate is \$420,000 (\$2,000,000 × 21%). State and local taxes add \$60,000, the research credit reduces tax by \$50,000, and the nondeductible fines add \$10,000, so income tax expense is \$440,000 and the effective rate is 22.0% (\$440,000 ÷ \$2,000,000). The reconciliation shows each item in dollars and as a percentage of pretax income: 21.0%, 3.0%, (2.5%), and 0.5%.
 
+```drawing
+id: FIG-FAR-00726
+# From the 21% rate to Bear's own rate
+text: A running total: Tax at 21%, $420,000; state and local taxes, plus $60,000; research credit, minus $50,000; nondeductible fines, plus $10,000; income tax expense, $440,000. $440,000 ÷ $2,000,000 = 22.0%.
+bridge h=360 min=300000 $
+- (start) Tax at 21% | 420000
+- State and // local taxes | +60000
+- Research // credit | -50000
+- Nondeductible // fines | +10000
+- (total) Income tax // expense | 440000
+small The columns start at $300,000. $440,000 ÷ $2,000,000 = 22.0%
+[phone]
+table | Amount
+- Tax at 21% | $420,000
+- State and local taxes | 60,000
+- Research credit | (50,000)
+- Nondeductible fines | 10,000
+- (total) Income tax expense | $440,000
+small $440,000 ÷ $2,000,000 = 22.0%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00173">
@@ -1025,5 +1170,18 @@ On February 15, Year 2, an uninsured fire destroyed Panda Industries' only plant
   > The liquidation basis applies only when liquidation is imminent, and the fire loss belongs in Year 2. Panda still reports on the going concern basis.
 
 Panda's Year 1 statements are not adjusted for the fire, because the condition, a destroyed plant, did not exist at December 31, Year 1; Panda discloses the fire and an estimate of its \$6,000,000 effect. The going concern evaluation, however, considers conditions known when the statements are issued and obligations due within one year after that date. The fire leaves Panda unable to repay \$5,000,000 of loans due in December, Year 2, and with no approved plan to alleviate the doubt, the notes must state that there is substantial doubt about Panda's ability to continue as a going concern, along with the conditions, management's evaluation of them, and its plans.
+
+```drawing
+id: FIG-FAR-00728
+# The fire is too late for the accounts, not for the doubt
+text: A timeline. December 31: Year 1 ends. February 15: Fire. March 31: Issued. December: Loans due. March 31, Year 3. A period: Can Panda pay what falls due here?
+timeline 0..15 pad=160
+- 0 w=300 December 31 ;; Year 1 ends
+- 1.5 ^ w=300 February 15 ;; Fire
+- 3 w=300 March 31 ;; Issued
+- 12 ^ w=300 December ;; Loans due
+- 15 w=300 March 31, Year 3
+- span green 3..15 Can Panda pay what falls due here?
+```
 
 </MultipleChoice>

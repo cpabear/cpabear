@@ -3,7 +3,6 @@ number: 14.3
 title: Bonds, a building, and unused vacation: // expenditure or expense?
 subtitle: The same three events in two sets of books
 bear: journal
-question: MCQ-BAR-01133
 links: General and Proprietary Long-Term Liabilities: the chapter, practice questions, and a simulation
 ---
 
@@ -174,30 +173,6 @@ recap
 ```
 
 So when you see one of these, first look for whose books it's in. [r1] When bonds are sold, [r1b] the fund has a financing source, and the city has a debt. [r2] Issue costs [r2b] are a cost in both. [r3] When something is bought, [r3b] the fund counts all of it now, and the city spreads it out. [r4] Paying back principal [r4b] is spending for the fund, and just less debt for the city. [r5] And interest and leave [r5b] go in the fund when they're due, and in the city's books as they build up.
-
-## Bonds sold below face value (question)
-
-Here's a question from the book, about a city that sells bonds to build a fire station. This time they sell for less than face value, and you're in the fund's books. You'll need two amounts. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Three lines explain the cash
-[left 56]
-table In the capital projects fund | Amount
-- (hl@a1) @a1 Source: face value | $6,000,000
-- @a2 Use: the 2% discount | (120,000)
-- (hl@a3) @a3 Expenditure: issue costs | (50,000)
-- (total) @a4 Cash received | $5,830,000
-[right]
-answers
-- @x1 $5,830,000; $0 ;; Only the cash
-- @x2 $5,880,000; $50,000 ;; Nets the discount
-- @x3 $6,000,000; $0 ;; Misses the costs
-- @ok $6,000,000; $50,000
-```
-
-You need the source and the expenditure. [a1] The source is the face value, all $6 million. [a2] The bonds sold at 98, so there's a discount of $120,000. That's an other financing use, and it stays on its own line. [a3] The issue costs are an expenditure of $50,000. [a4] Then check it against the cash, and it comes to $5,830,000. [ok] So the answer is $6 million, and $50,000. [x1] $5,830,000 just records the cash. [x2] $5,880,000 takes the discount off the bonds. [x3] And $6 million with zero forgets the issue costs, because the underwriter kept them. That doesn't make them disappear.
 
 ## Where to go next (outro)
 

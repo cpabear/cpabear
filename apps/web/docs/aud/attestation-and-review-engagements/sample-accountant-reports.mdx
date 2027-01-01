@@ -69,6 +69,17 @@ Birch & Burrow CPAs compiles Panda Industries' December 31, Year 2, financial st
 
 The SSARSs require the compilation report to carry the accountant's or firm's signature, the city and state, and the date the accountant completed the compilation. Birch & Burrow completed its work on February 10, Year 3, so that is the report date, even though the statements cover the year ended December 31, Year 2, and the report is not released until February 18. The report needs no title and no addressee.
 
+```drawing
+id: FIG-AUD-00687
+# The report takes the date the work was finished
+text: A timeline. December 31: Year-end. February 7: Management approves. February 10: Compilation completed. February 18: Sent to the bank.
+timeline 0..14 pad=60
+- 0 w=300 December 31 ;; Year-end
+- 5 w=300 February 7 ;; Management approves
+- 9 w=300 __February 10__ ;; Compilation completed
+- 14 w=300 February 18 ;; Sent to the bank
+```
+
 </MultipleChoice>
 
 ### Omitted Disclosures and Lack of Independence {/* #omitted-disclosures-and-lack-of-independence */}
@@ -193,6 +204,16 @@ Birch & Burrow CPAs compiles Panda Industries' financial statements, which omit 
 
 The separate paragraph for a known departure describes the departure and gives its effects when management has determined them or the accountant knows them from the compilation work. The accountant is not required to determine the effects, so when no one has, the paragraph states that the effects have not been determined. Here management will not estimate the allowance, and the compilation did not reveal it. The report describes no procedures and gives no conclusion.
 
+```drawing
+id: FIG-AUD-00691
+# The paragraph states the effects only if someone knows them
+text: Questions in order. Has management determined the effects? (No: it declines to estimate). If yes: State them. Does the accountant know them from the work? (No). If yes: State them. At the end: Say they have not been determined.
+fork
+- Has management determined the effects? ;; No: it declines to estimate | Yes > State them
+- Does the accountant know them from the work? ;; No | Yes > State them
+- (end) Say they have __not been determined__
+```
+
 </MultipleChoice>
 
 ---
@@ -313,6 +334,19 @@ During Birch & Burrow's review of the Year 2 financial statements of Polar Inc.,
   > An adverse conclusion is for a departure from GAAP that is material and pervasive. A refusal to answer inquiries limits the work; it is not a misstatement.
 
 A review report gives an unmodified conclusion or, for a known departure from the framework, a qualified or adverse conclusion. Unlike an audit report, it has no qualification or disclaimer for a scope limitation. If the accountant cannot perform the inquiries and analytical procedures the review needs, or management does not provide the representation letter, the review is incomplete, and an incomplete review does not provide an adequate basis for a review report. The bank's deadline does not change that.
+
+```drawing
+id: FIG-AUD-00693
+# A review has no report for missing evidence
+text: A table. A departure from GAAP, Audit: Modified opinion; Review: Modified conclusion. Missing evidence, Audit: Qualified or disclaimer; Review: No report.
+table The problem | Audit | Review
+- A departure from GAAP | Modified opinion | Modified conclusion
+- Missing evidence | Qualified or disclaimer | __No report__
+[phone]
+table Problem | Audit | Review
+- GAAP departure | Modified | Modified
+- Missing evidence | Modified | __No report__
+```
 
 </MultipleChoice>
 
@@ -698,6 +732,23 @@ Polar Inc.'s bank requires financial statements on which a CPA gives limited ass
 
 Independence is required for a review, an examination, and an agreed-upon procedures engagement. Only a preparation or a compilation may be performed by an accountant who is not independent, and only the compilation report must say so. Birch & Burrow must decline the review Polar's bank wants; it could still compile the statements with the statement "We are not independent with respect to Polar Inc.," but a compilation provides no assurance, so the bank would need another, independent CPA for the review.
 
+```drawing
+id: FIG-AUD-00706
+# The shares rule out everything that needs independence
+text: A table. Preparation: Yes. Compilation: Yes, if the report says so. Agreed-upon procedures: No. Review: No.
+table Engagement | Possible here?
+- Preparation | Yes
+- Compilation | __Yes, if the report says so__
+- Agreed-upon procedures | No
+- Review | No
+[phone]
+table Engagement | Possible here?
+- Preparation | Yes
+- Compilation | __Yes, if disclosed__
+- Agreed-upon procedures | No
+- Review | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01192">
@@ -714,6 +765,21 @@ Panda Industries asks Birch & Burrow CPAs to prepare its Year 2 financial statem
   > The SSARS preparation standard calls for a disclaimer only when the accountant cannot include the legend on each page, and independence plays no part in a preparation engagement.
 
 A preparation engagement under the SSARSs is one step below a compilation. The accountant prepares the statements but issues no report; instead, each page carries a legend stating that no CPA provides any assurance on the statements. Independence is not required, and its absence is not disclosed. Only if the accountant cannot include the legend must it issue a disclaimer making the same point, perform a compilation instead, or withdraw.
+
+```drawing
+id: FIG-AUD-00707
+# A preparation puts a line on each page, not a report
+text: A table. Report, Preparation: None; Compilation: Yes. "No assurance" on each page, Preparation: Yes; Compilation: Not required. Lack of independence, Preparation: Not mentioned; Compilation: Disclosed.
+table | Preparation | Compilation
+- Report | None | Yes
+- "No assurance" on each page | __Yes__ | Not required
+- Lack of independence | Not mentioned | Disclosed
+[phone]
+table | Preparation | Compilation
+- Report | None | Yes
+- Line on each page | __Yes__ | No need
+- Not independent | Left out | Disclosed
+```
 
 </MultipleChoice>
 
@@ -765,6 +831,17 @@ Bear Co. asks Honeycomb & Hollow LLP for limited assurance on its financial fore
   > A forecast may be examined, compiled, or the subject of agreed-upon procedures, but not reviewed, so the firm offers one of those engagements instead.
 
 A forecast may not be reviewed, so no report on a forecast can give the negative assurance Bear asks for. Honeycomb & Hollow can examine the forecast and give an opinion on its presentation and on whether its assumptions provide a reasonable basis, with the caveat that actual results usually differ; it can perform agreed-upon procedures and report findings; or the forecast can be compiled, with no assurance. The review report wording belongs to reviews of other subject matter under the SSAEs and of historical statements under the SSARSs.
+
+```drawing
+id: FIG-AUD-00710
+# What a CPA can do with Bear's forecast
+text: A table. Examination, Assurance: Reasonable; Allowed?: Yes. Review, Assurance: Limited; Allowed?: No. Agreed-upon procedures, Assurance: None; Allowed?: Yes. Compilation, Assurance: None; Allowed?: Yes.
+table Engagement | Assurance | Allowed?
+- Examination | Reasonable | Yes
+- Review | Limited | __=yellow No__
+- Agreed-upon procedures | None | Yes
+- Compilation | None | Yes
+```
 
 </MultipleChoice>
 

@@ -5,7 +5,7 @@ description: "Activity-based costing, and absorption and variable costing compar
 
 # Activity-Based, Absorption, and Variable Costing
 
-<Picture name="warehouse" />
+<Picture name="costing-crossroads" />
 
 Every manufacturer chooses how to accumulate product costs, job by job or department by department, as [Job Order and Process Costing](./costing-methods.md) explains. It makes two other choices as well, and they are the subject of this chapter. The first is how finely to assign overhead. **Activity-based costing** traces overhead to the activities that cause it, such as setups and inspections, and then to the products and customers that use those activities, and it often shows that low-volume specialty products cost far more than a single volume-based rate suggests. The second is what to put in inventory. **Absorption costing**, which GAAP requires, inventories fixed manufacturing overhead, while **variable costing** expenses it as incurred. The two can report very different incomes in the same year, which matters to any manager whose bonus depends on reported profit.
 
@@ -90,7 +90,7 @@ $$
 \text{Inspection Rate} = \frac{\$90{,}000}{1{,}500} = \$60 \text{ per inspection hour}
 $$
 
-<Picture name="factory" />
+<Picture name="machine-setup" />
 
 Product A requires 200 setups and 900 inspection hours, so its allocated overhead is (200 × \$300) + (900 × \$60) = \$60,000 + \$54,000 = **\$114,000**. Product B, a low-volume specialty product, uses the other 400 setups and 600 inspection hours, so it is allocated (400 × \$300) + (600 × \$60) = **\$156,000**.
 
@@ -139,11 +139,23 @@ Polar Inc.'s vanilla ice cream uses 85% of its direct labor hours. Its small-bat
 
 A rate per labor hour charges each product with overhead in proportion to its labor hours, so vanilla bears 85% of the setup and inspection costs even though the seasonal flavors cause 60% of them. Activity-based costing assigns those costs by the number of setups and inspections, which moves them to the small-batch seasonal flavors. Total overhead is unchanged, so vanilla's reported cost per gallon falls by the same total that the seasonal flavors' rises. This is the usual pattern: ABC shifts overhead from high-volume, simple products to low-volume, complex ones.
 
+```drawing
+id: FIG-BAR-00553
+# Labor hours charge vanilla for the small batches' setups
+text: Bars to compare. Setup cost charged by labor hours: 85% (vanilla) and 15% (seasonal). Setup cost charged by setups: 40% (vanilla) and 60% (seasonal flavors).
+stack max=100 Setup cost charged by labor hours
+- gray 85 85% ;; Vanilla
+- green 15 15% ;; Seasonal
+stack max=100 Setup cost charged by setups
+- gray 40 40% ;; Vanilla
+- green 60 60% ;; Seasonal flavors
+```
+
 </MultipleChoice>
 
 ### When ABC Is Worth It {/* #when-abc-is-worth-it */}
 
-<Picture name="factory-machine" />
+<Picture name="custom-vs-standard" />
 
 ABC costs more to design and run than a single plantwide rate: someone has to define the activities, track the drivers, and update the rates. It earns that cost when overhead is a large share of total cost, when products differ in batch sizes, complexity, or the support they need (so they consume activities in proportions that differ from their volumes), and when the company makes pricing, product mix, or outsourcing decisions based on product cost. A telling symptom is a company that keeps losing its high-volume products to competitors while winning the specialty work no one else wants: its traditional costs overstate the first and understate the second. When a company makes one product, or several products that use every activity in proportion to volume, ABC and traditional allocation give about the same answer and ABC is not worth the effort.
 
@@ -172,6 +184,21 @@ This year Moon Bear made 19,000 Standard stoves and 1,000 Deluxe stoves. Each De
 
 The activity rates are \$240,000 ÷ 400 = \$600 per setup, \$90,000 ÷ 1,500 = \$60 per move, and \$360,000 ÷ 18,000 = \$20 per machine hour. Deluxe uses \$36,000 + \$9,000 + \$24,000 = \$69,000 of overhead, or \$69 per stove, so its cost is \$40 + \$25 + \$69 = \$134. The plantwide rate assigns it only \$46 of overhead per stove. Deluxe is a low-volume product that needs 15% of the setups and 10% of the moves but only about 7% of the machine hours, so a rate based on machine hours undercosts it.
 
+```drawing
+id: FIG-BAR-00554
+# A machine-hour rate misses $23 of what a Deluxe stove uses
+text: Bars to compare. Activity-based costing: $134: $40 (materials), $25 (labor) and $69 (overhead). One plantwide rate: $111: $40 (materials), $25 (labor), $46 (overhead) and Missed.
+stack max=134 Activity-based costing: $134
+- gray 40 $40 ;; Materials
+- dark 25 $25 ;; Labor
+- green 69 $69 ;; Overhead
+stack max=134 One plantwide rate: $111
+- gray 40 $40 ;; Materials
+- dark 25 $25 ;; Labor
+- green 46 $46 ;; Overhead
+- (hatch) 23 Missed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00111">
@@ -189,11 +216,22 @@ Which of the following companies would most likely benefit from replacing a sing
 
 ABC earns its cost when overhead is a large share of total cost, when products consume activities in proportions that differ from their volumes (because of batch sizes, complexity, or the support they need), and when decisions such as pricing and product mix rely on product cost. A one-product company, a plant where overhead is small, or a plant whose products use every activity in proportion to volume would get about the same answer from a single rate.
 
+```drawing
+id: FIG-BAR-00555
+# When one overhead rate is no longer good enough
+text: Questions in order. Does the company make more than one product? If no: One rate will do. Is overhead a large share of cost? If no: One rate will do. Do products use activities out of step with their volume? If no: One rate will do. At the end: Activity-based costing pays off.
+fork
+- Does the company make more than one product? | No > One rate will do
+- Is overhead a large share of cost? | No > One rate will do
+- Do products use activities out of step with their volume? | No > One rate will do
+- (end) Activity-based costing pays off
+```
+
 </MultipleChoice>
 
 ### Activity-Based Costing for Customers {/* #activity-based-costing-for-customers */}
 
-<Picture name="delivery-truck" />
+<Picture name="demanding-customer" />
 
 The activity rates that cost products can also cost customers. **Customer profitability analysis** starts with the gross margin on each customer's purchases and subtracts the cost of the activities that customer causes: processing its orders, making its deliveries, answering its service calls. Two customers that buy the same amount can earn very different profits, because one orders in large, planned lots and the other in small rush orders. These are selling and administrative costs, so they never enter inventory. The analysis serves internal decisions about prices, minimum order sizes, and service levels.
 
@@ -245,6 +283,19 @@ Trailhead placed 100 orders and received 100 deliveries. Summit placed 500 order
 
 The activity rates are \$30,000 ÷ 600 = \$50 per order and \$42,000 ÷ 350 = \$120 per delivery. Summit causes (500 × \$50) + (250 × \$120) = \$55,000 of activity cost, so its customer profit is \$90,000 - \$55,000 = \$35,000. Trailhead causes (100 × \$50) + (100 × \$120) = \$17,000, so it earns \$73,000 on the same sales. The office rent is not caused by either customer and is left unassigned.
 
+```drawing
+id: FIG-BAR-00556
+# The same $90,000 margin, and less than half the profit
+text: Bars to compare. Trailhead: 100 orders, 100 deliveries: $73,000 (profit) and $17,000 (activities). Summit: 500 orders, 250 deliveries: $35,000 (profit), $25,000 (orders) and $30,000 (deliveries).
+stack max=90000 Trailhead: 100 orders, 100 deliveries
+- green 73000 $73,000 ;; Profit
+- dark 17000 $17,000 ;; Activities
+stack max=90000 Summit: 500 orders, 250 deliveries
+- green 35000 __$35,000__ ;; Profit
+- dark 25000 $25,000 ;; Orders
+- dark 30000 $30,000 ;; Deliveries
+```
+
 </MultipleChoice>
 
 ---
@@ -265,7 +316,7 @@ $$
 \text{Absorption Income} - \text{Variable Income} = \text{Change in Inventory (units)} \times \text{Fixed MOH per unit}
 $$
 
-<Picture name="packages" />
+<Picture name="inventory-buildup" />
 
 When production exceeds sales, inventory grows, fixed costs are deferred, and absorption income is **higher**. When sales exceed production, previously deferred fixed costs flow into cost of goods sold and absorption income is **lower**. When production equals sales, the two incomes are **the same**.
 
@@ -294,6 +345,17 @@ What is the cost of one unit of Panda's inventory under variable costing?
   > This is the absorption cost, which adds fixed manufacturing overhead of \$6 a unit (\$300,000 ÷ 50,000). Variable costing expenses fixed overhead in the period it is incurred.
 
 Under variable costing, product cost is direct materials, direct labor, and variable manufacturing overhead: \$14 + \$9 + \$5 = \$28 a unit. Absorption costing adds fixed manufacturing overhead of \$300,000 ÷ 50,000 = \$6 a unit, for \$34. Under both methods, selling and administrative costs, fixed or variable, are period costs and never enter inventory.
+
+```drawing
+id: FIG-BAR-00557
+# Fixed overhead never gets into a unit of inventory
+text: A bar. One unit under variable costing: $28: $14 (materials), $9 (labor), $5 (variable overhead) and $6 (fixed: only in absorption costing).
+stack max=34 One unit under variable costing: $28
+- gray 14 $14 ;; Materials
+- gray 9 $9 ;; Labor
+- gray 5 $5 ;; Variable // overhead
+- (hatch) 6 $6 ;; Fixed: only in // absorption costing
+```
 
 </MultipleChoice>
 
@@ -397,6 +459,24 @@ Kodiak's Year 2 operating income under variable costing was \$300,000. What was 
 
 Fixed overhead per unit is \$200,000 ÷ 10,000 = \$20 in Year 1 and \$200,000 ÷ 12,500 = \$16 in Year 2. Inventory was 2,000 units at the end of Year 1 and 2,000 + 12,500 - 13,000 = 1,500 units at the end of Year 2. Under FIFO, the 2,000 Year 1 units were sold in Year 2, bringing \$40,000 of Year 1 fixed overhead into cost of goods sold, while the 1,500 Year 2 units left at year-end defer \$24,000. Absorption income is \$300,000 + \$24,000 - \$40,000 = \$284,000. When the rate per unit changes, price the two layers separately rather than using the shortcut.
 
+```drawing
+id: FIG-BAR-00558
+# Year 1's layer comes out at $20, Year 2's goes in at $16
+text: A running total: Variable costing, $300,000; 2,000 old units sold, at $20, minus $40,000; 1,500 new units kept, at $16, plus $24,000; absorption costing, $284,000.
+bridge h=360 min=240000 $
+- (start) Variable // costing | 300000
+- 2,000 old units // sold, at $20 | -40000
+- 1,500 new units // kept, at $16 | +24000
+- (total) Absorption // costing | 284000
+small The columns start at $240,000.
+[phone]
+table | Amount
+- Variable costing | $300,000
+- 2,000 old units sold, at $20 | (40,000)
+- 1,500 new units kept, at $16 | 24,000
+- (total) Absorption costing | $284,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00115">
@@ -420,6 +500,21 @@ What was Moon Bear's operating income under variable costing for Year 2?
   > This adds back \$25,000 for the deferral in Year 1 and another \$25,000 for its release in Year 2. Only the release affects Year 2.
 
 In Year 1, absorption income exceeded variable income by \$25,000, the fixed overhead deferred in the inventory built that year. Moon Bear ended Year 2 with no inventory, so that inventory was sold in Year 2, and the \$25,000 came out of inventory into absorption cost of goods sold. Absorption income is therefore \$25,000 lower than variable income in Year 2: \$310,000 + \$25,000 = \$335,000. Put another way, both methods earn the same total over the life of the inventory: \$260,000 + \$310,000 = \$235,000 + \$335,000 = \$570,000.
+
+```drawing
+id: FIG-BAR-00559
+# Over the two years, both methods earn the same
+text: A table. Absorption costing, Year 1: $260,000; Year 2: $310,000; Both years: $570,000. Variable costing, Year 1: 235,000; Year 2: 335,000; Both years: 570,000. Difference, Year 1: $25,000; Year 2: ($25,000); Both years: $0.
+table Operating income | Year 1 | Year 2 | Both years
+- Absorption costing | $260,000 | $310,000 | $570,000
+- Variable costing | 235,000 | __335,000__ | 570,000
+- (total) Difference | $25,000 | ($25,000) | $0
+[phone]
+table Income | Absorption | Variable
+- Year 1 | $260,000 | $235,000
+- Year 2 | 310,000 | __335,000__
+- (total) Both years | $570,000 | $570,000
+```
 
 </MultipleChoice>
 
@@ -564,7 +659,7 @@ What to inventory is a separate choice from how costs are accumulated and how ov
 
 ### Operation Costing {/* #operation-costing */}
 
-<Picture name="sale-coat" />
+<Picture name="wool-and-nylon" />
 
 Some products are made in batches that differ in their materials but go through the same standard operations. A clothing maker cuts and sews every jacket the same way, but a wool jacket and a nylon one use very different cloth, and only some jackets are waterproofed. **Operation costing** is the hybrid built for this. Like job order costing, it traces direct materials to each batch, or work order, because materials differ from batch to batch. Like process costing, it accumulates conversion costs (direct labor and overhead) by operation, computes one conversion cost per unit for each operation, and charges that amount to every unit that passes through the operation. A batch's cost is its own materials plus the conversion cost of each operation it goes through.
 
@@ -601,6 +696,18 @@ Moon Bear Outdoors uses operation costing, with conversion costs per tent of \$8
   > This also charges Seam Sealing's \$6 to Batch 42. A batch is charged only for the operations it goes through.
 
 Under operation costing, Batch 42 carries its own materials, \$12,000, plus the conversion cost of the two operations it went through, 300 × (\$8 + \$20) = \$8,400. That is \$20,400, or \$68.00 a tent. Batch 41 costs \$9,000 + 200 × (\$8 + \$20 + \$6) = \$15,800, or \$79.00 a tent. Selling costs are period costs and are not part of the tents' cost.
+
+```drawing
+id: FIG-BAR-00565
+# The family tents never see Seam Sealing
+text: A table. Materials, Batch 41: $45; Batch 42: $40. Cutting, Batch 41: 8; Batch 42: 8. Sewing, Batch 41: 20; Batch 42: 20. Seam Sealing, Batch 41: 6; Batch 42: None. Cost, Batch 41: $79; Batch 42: $68.
+table One tent | Batch 41 | Batch 42
+- Materials | $45 | $40
+- Cutting | 8 | 8
+- Sewing | 20 | 20
+- Seam Sealing | 6 | __None__
+- (total) Cost | $79 | $68
+```
 
 </MultipleChoice>
 
@@ -652,6 +759,19 @@ Grizzly Industries' activity-based costing rates are \$600 per setup, \$150 per 
 
 Batch-level costs depend on the number of batches, not the number of units. Product Q now takes 12,000 ÷ 300 = 40 batches, and in batches of 1,200 it would take 10. The 30 batches saved each remove \$600 + \$150 = \$750, a decrease of \$22,500. Machining cost is unit-level: 12,000 × 0.25 × \$20 = \$60,000 either way.
 
+```drawing
+id: FIG-BAR-00566
+# Bigger batches save setups, not machine time
+text: Bars to compare. Batches of 300: 40 setups and inspections: $60,000 (machining) and $30,000 (40 at $750). Batches of 1,200: 10 setups and inspections: $60,000 (machining), $7,500 and $22,500 saved.
+stack max=90000 Batches of 300: 40 setups and inspections
+- gray 60000 $60,000 ;; Machining
+- green 30000 $30,000 ;; 40 at $750
+stack max=90000 Batches of 1,200: 10 setups and inspections
+- gray 60000 $60,000 ;; Machining
+- green 7500 $7,500
+- (hatch) 22500 $22,500 saved
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00123">
@@ -668,6 +788,29 @@ Bear Co. builds custom furniture. It has replaced its plantwide rate of \$15 per
   > This applies the \$30 machine hour rate to the job's 200 direct labor hours. Each activity rate is applied to its own driver, and the job ran 40 machine hours.
 
 The job cost sheet collects the actual direct costs and the overhead applied at each activity rate. Direct materials are \$6,000 and direct labor is 200 × \$20 = \$4,000. Overhead is \$750 for setups, \$800 for design engineering, and \$1,200 for machining, or \$2,750. The job costs \$12,750, or \$12,750 ÷ 20 = \$637.50 a table. The old plantwide rate would have charged \$3,000 of overhead, because Job 512 uses a lot of labor but few setups and little machine time.
+
+```drawing
+id: FIG-BAR-00567
+# Job 512 pays for the activities it uses
+text: A running total: Materials, $6,000; labor, plus $4,000; 3 setups, plus $750; 10 design hours, plus $800; 40 machine hours, plus $1,200; 20 tables, $12,750. One table: $637.50.
+bridge h=360 $
+- (start) Materials | 6000
+- Labor | +4000
+- 3 setups | +750
+- 10 design // hours | +800
+- 40 machine // hours | +1200
+- (total) 20 tables | 12750
+small One table: $637.50
+[phone]
+table | Amount
+- Materials | $6,000
+- Labor | 4,000
+- 3 setups | 750
+- 10 design hours | 800
+- 40 machine hours | 1,200
+- (total) 20 tables | $12,750
+small One table: $637.50
+```
 
 </MultipleChoice>
 
@@ -686,6 +829,25 @@ Panda Industries began Year 2 with no inventory. It produced 40,000 units and so
 
 Sales are 32,000 × \$45 = \$1,440,000. Contribution margin deducts all variable costs: 32,000 × (\$18 + \$3) = \$672,000, leaving \$768,000. Under absorption costing, fixed overhead is \$240,000 ÷ 40,000 = \$6 a unit, so a unit costs \$24, cost of goods sold is 32,000 × \$24 = \$768,000, and gross margin is \$672,000. Fixed selling and administrative cost is deducted after both margins.
 
+```drawing
+id: FIG-BAR-00568
+# Each margin leaves out a cost that the other takes off
+text: A table. Sales, Variable costing: $1,440,000; Absorption costing: $1,440,000. Variable manufacturing, Variable costing: (576,000); Absorption costing: (576,000). Variable selling, Variable costing: (96,000); Absorption costing: Not yet. Fixed overhead, Variable costing: Not yet; Absorption costing: (192,000). Margin, Variable costing: $768,000; Absorption costing: $672,000.
+table For 32,000 units sold | Variable costing | Absorption costing
+- Sales | $1,440,000 | $1,440,000
+- Variable manufacturing | (576,000) | (576,000)
+- Variable selling | (96,000) | __Not yet__
+- Fixed overhead | __Not yet__ | (192,000)
+- (total) Margin | $768,000 | $672,000
+[phone]
+table In thousands | Variable | Absorption
+- Sales | $1,440 | $1,440
+- Variable manufacturing | (576) | (576)
+- Variable selling | (96) | __Not yet__
+- Fixed overhead | __Not yet__ | (192)
+- (total) Margin | $768 | $672
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00125">
@@ -703,6 +865,19 @@ Grizzly Industries' plant has a normal capacity of 20,000 units a year, and its 
 
 The rate per unit is based on normal capacity: \$400,000 ÷ 20,000 = \$20. Production absorbs 16,000 × \$20 = \$320,000, and the other \$80,000 is unallocated overhead, expensed in Year 2. The 13,000 units sold carry \$260,000 into cost of goods sold, and the 3,000 units in ending inventory carry \$60,000. Absorption costing expenses \$260,000 + \$80,000 = \$340,000 of fixed overhead against variable costing's \$400,000, so its income is \$60,000 higher: \$360,000.
 
+```drawing
+id: FIG-BAR-00569
+# The strike's idle overhead is expensed under both methods
+text: Bars to compare. Variable costing expenses all of it: $400,000. Absorption costing, at the normal $20 a unit: $260,000 (13,000 units sold), $80,000 (4,000 never made) and $60,000 (in inventory). Absorption income is $60,000 higher: $360,000.
+stack max=400000 Variable costing expenses all of it
+- gray 400000 $400,000
+stack max=400000 Absorption costing, at the normal $20 a unit
+- gray 260000 $260,000 ;; 13,000 units sold
+- dark 80000 $80,000 ;; 4,000 never made
+- (hatch) 60000 $60,000 ;; In inventory
+small Absorption income is $60,000 higher: $360,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00126">
@@ -719,5 +894,16 @@ In September, Polar Inc.'s Freezing Department added direct labor of \$70,000, v
   > This counts the 4,000 gallons as fully converted. They are 50% complete, so they hold 2,000 equivalent units of conversion.
 
 Under variable costing, conversion cost includes only the variable costs: (\$70,000 + \$30,000) ÷ 20,000 = \$5.00 per equivalent unit. Transferred-in cost is treated like a material added at the start, so each gallon in process has all of it: 4,000 × \$15.00 = \$60,000. Conversion is 4,000 × 50% = 2,000 equivalent units at \$5.00, or \$10,000. Ending work in process is \$70,000. Under absorption costing, conversion would cost \$7.50 per equivalent unit, and ending work in process would be \$75,000.
+
+```drawing
+id: FIG-BAR-00570
+# The gallons arrived complete, and half the freezing is done
+text: Bars to compare. Transferred in, at $15.00 a gallon: 4,000 gallons ($60,000). Variable conversion, at $5.00: 2,000 ($10,000) and Still to do.
+stack max=4000 Transferred in, at $15.00 a gallon
+- gray 4000 4,000 gallons ;; $60,000
+stack max=4000 Variable conversion, at $5.00
+- green 2000 2,000 ;; $10,000
+- (hatch) 2000 Still to do
+```
 
 </MultipleChoice>

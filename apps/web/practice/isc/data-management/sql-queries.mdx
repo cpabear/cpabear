@@ -64,6 +64,25 @@ WHERE Status = 'Open' AND Amount > 1000
 
 The database puts both tests to each row. Bill 1 is open and too small, bill 2 is large enough and already paid, and bill 4 is open for exactly \$1,000, which is not more than \$1,000. Bills 3 and 5 pass both tests, so the query returns two rows: Den Builders and Honey Supply. The result shows neither the status nor the amount, and both still decided which rows came back.
 
+```drawing
+id: FIG-ISC-00292
+# A bill has to pass both tests
+text: A table. 1, $800, Open?: Yes; Over $1,000?: No; Returned?: No. 2, $2,500, Open?: No; Over $1,000?: Yes; Returned?: No. 3, $3,000, Open?: Yes; Over $1,000?: Yes; Returned?: Yes. 4, $1,000, Open?: Yes; Over $1,000?: No; Returned?: No. 5, $4,200, Open?: Yes; Over $1,000?: Yes; Returned?: Yes.
+table Bill | Open? | Over $1,000? | Returned?
+- 1, $800 | Yes | No | No
+- 2, $2,500 | No | Yes | No
+- 3, $3,000 | Yes | Yes | __Yes__
+- 4, $1,000 | Yes | No | No
+- 5, $4,200 | Yes | Yes | __Yes__
+[phone]
+table Bill | Open? | Over $1,000?
+- 1, $800 | Yes | No
+- 2, $2,500 | No | Yes
+- __3, $3,000__ | Yes | Yes
+- 4, $1,000 | Yes | No
+- __5, $4,200__ | Yes | Yes
+```
+
 </MultipleChoice>
 
 ## Counting and Adding Up {/* #counting-and-adding-up */}
@@ -188,6 +207,20 @@ In what order does the database process the query's `WHERE`, `HAVING`, `SELECT`,
 
 The processing order is `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `DISTINCT`, and `ORDER BY`. Here `WHERE` drops the paid invoices, `GROUP BY` forms one group per customer, `HAVING` keeps the groups whose totals exceed \$10,000, `SELECT` computes the output columns and names the total, and `ORDER BY` sorts on that name. The order explains why a total can be tested in `HAVING` but not in `WHERE`, and why `ORDER BY` can use the alias Total. For completeness, the clauses that run first, through `HAVING`, are the ones that lose rows, so they deserve the closest reading.
 
+```drawing
+id: FIG-ISC-00295
+# Rows first, then groups, then what you see
+text: A timeline. WHERE: Drops paid invoices. GROUP BY: One group a customer. HAVING: Totals over $10,000. SELECT: Names the total. ORDER BY: Sorts on the name. A period: Rows can be lost here. A period: No row is lost.
+timeline 0..8
+- 0 w=300 `WHERE` ;; Drops paid invoices
+- 2 w=300 `GROUP BY` ;; One group a customer
+- 4 w=300 `HAVING` ;; Totals over $10,000
+- 6 w=300 `SELECT` ;; Names the total
+- 8 w=300 `ORDER BY` ;; Sorts on the name
+- span green 0..4 Rows can be lost here
+- span gray 6..8 No row is lost
+```
+
 </MultipleChoice>
 
 ## Comparison and Logical Operators {/* #comparison-and-logical-operators */}
@@ -228,7 +261,17 @@ Which change makes the query return only the invoices the analyst wants?
 - Move the Disputed test to the start of the condition
   > Where a test is written does not change which operator is applied first. `AND` still binds the amount test to the Open test alone.
 
-`AND` is evaluated before `OR`, so SQL reads the condition as `(Amount > 10000 AND Status = 'Open') OR Status = 'Disputed'`. Every disputed invoice comes back whatever its amount, so the result holds invoices 5002, 5003, and 5005 plus disputed invoice 5004, whose \$9,500 is below the threshold. Parentheses around the two status tests make the amount test apply to both: `Amount > 10000 AND (Status = 'Open' OR Status = 'Disputed')` returns 5002 (\$45,000), 5003 (\$18,000), and 5005 (\$30,000). `Status IN ('Open', 'Disputed')` in place of the two status tests would do the same.
+`AND` is evaluated before `OR`, so SQL reads the condition as `(Amount > 10000 AND Status = 'Open') OR Status = 'Disputed'`. Every disputed invoice comes back whatever its amount, so the result holds invoices 5002, 5003, and 5005 plus disputed invoice 5004, whose \$9,500 is below the threshold.
+
+```breakdown
+WHERE Amount > 10000 | applies to both tests
+AND
+(
+Status = 'Open' OR Status = 'Disputed' | read first
+)
+```
+
+Parentheses around the two status tests make the amount test apply to both: `Amount > 10000 AND (Status = 'Open' OR Status = 'Disputed')` returns 5002 (\$45,000), 5003 (\$18,000), and 5005 (\$30,000). `Status IN ('Open', 'Disputed')` in place of the two status tests would do the same.
 
 </MultipleChoice>
 
@@ -263,6 +306,20 @@ Another team is testing the open invoices of more than \$10,000. An auditor want
   > An invoice belongs in the population if it fails either of the other team's tests, by not being open or by being \$10,000 or less. That keeps invoices 5001, 5004, 5006, 5007, and 5008.
 
 The invoices to leave out meet both tests: `Status = 'Open' AND Amount > 10000`. Everything else is `NOT (Status = 'Open' AND Amount > 10000)`, and by De Morgan's law that means `Status <> 'Open' OR Amount <= 10000`: negating two tests joined by `AND` gives the negated tests joined by `OR`, just as `NOT (A OR B)` gives `NOT A AND NOT B`. The result is invoices 5001 (paid), 5004 (disputed), and open invoices 5006, 5007, and 5008, each \$10,000 or less. Together with the other team's invoices 5002, 5003, and 5005, that covers all eight invoices once, a quick check that the two populations neither overlap nor leave a gap.
+
+```drawing
+id: FIG-ISC-00297
+# The other team has one corner, and the auditor the rest
+text: A table. Open, Over $10,000: 5002, 5003, 5005; $10,000 or less: 5006, 5007, 5008. Not open, Over $10,000: 5001; $10,000 or less: 5004.
+table | Over $10,000 | $10,000 or less
+- Open | 5002, 5003, 5005 | __5006, 5007, 5008__
+- Not open | __5001__ | __5004__
+[phone]
+table Invoices | Tested by
+- Open, over $10,000 | The other team
+- Open, $10,000 or less | __The auditor__
+- Paid or disputed | __The auditor__
+```
 
 </MultipleChoice>
 
@@ -301,7 +358,92 @@ WHERE AccountCode LIKE '4_0%'
 - 6
   > This treats `_` like `%`, as any number of characters, which would add 4010 and 40. `_` stands for exactly one character, so the 0 must be the third character.
 
-`LIKE '4_0%'` reads left to right: the first character must be 4, `_` takes exactly one character of any kind, the third character must be 0, and `%` accepts whatever follows, including nothing. 400, 4000, 410, and 4100 fit. 4010 fails because its third character is 1, 40 fails because it has no third character, and 5400 fails because it starts with 5. A pattern test relies on the coding convention behind it, so a reviewer should confirm that the accounts the procedure needs all follow the convention before treating the result as complete.
+`LIKE '4_0%'` reads left to right: the first character must be 4, `_` takes exactly one character of any kind, the third character must be 0, and `%` accepts whatever follows, including nothing.
+
+```breakdown
+AccountCode LIKE
+'4 | starts with a 4
+_ | any one character
+0 | then a 0
+%' | anything, or nothing
+```
+
+400, 4000, 410, and 4100 fit. 4010 fails because its third character is 1, 40 fails because it has no third character, and 5400 fails because it starts with 5. A pattern test relies on the coding convention behind it, so a reviewer should confirm that the accounts the procedure needs all follow the convention before treating the result as complete.
+
+```drawing
+id: FIG-ISC-00298
+# Only the first and third characters are tested
+text: The seven account codes, one character to a box, with the first and third boxes marked. 400, 4000, 410, and 4100 have a 4 first and a 0 third, so they are returned. 4010 has a 1 third, 40 has no third character, and 5400 has a 5 first.
+svg h=750 w=1500
+<text class="ax" x="36" y="34" text-anchor="middle">1</text>
+<text class="ax" x="196" y="34" text-anchor="middle">3</text>
+<rect x="0" y="62" width="72" height="72" fill="var(--tint)" /><text x="36" y="111" text-anchor="middle" font-weight="500">4</text>
+<rect x="80" y="62" width="72" height="72" fill="var(--track)" /><text class="ax" x="116" y="111" text-anchor="middle">0</text>
+<rect x="160" y="62" width="72" height="72" fill="var(--tint)" /><text x="196" y="111" text-anchor="middle" font-weight="500">0</text>
+<text x="350" y="111" font-weight="500">Returned</text>
+<rect x="0" y="162" width="72" height="72" fill="var(--tint)" /><text x="36" y="211" text-anchor="middle" font-weight="500">4</text>
+<rect x="80" y="162" width="72" height="72" fill="var(--track)" /><text class="ax" x="116" y="211" text-anchor="middle">0</text>
+<rect x="160" y="162" width="72" height="72" fill="var(--tint)" /><text x="196" y="211" text-anchor="middle" font-weight="500">0</text>
+<rect x="240" y="162" width="72" height="72" fill="var(--track)" /><text class="ax" x="276" y="211" text-anchor="middle">0</text>
+<text x="350" y="211" font-weight="500">Returned</text>
+<rect x="0" y="262" width="72" height="72" fill="var(--tint)" /><text x="36" y="311" text-anchor="middle" font-weight="500">4</text>
+<rect x="80" y="262" width="72" height="72" fill="var(--track)" /><text class="ax" x="116" y="311" text-anchor="middle">1</text>
+<rect x="160" y="262" width="72" height="72" fill="var(--tint)" /><text x="196" y="311" text-anchor="middle" font-weight="500">0</text>
+<text x="350" y="311" font-weight="500">Returned</text>
+<rect x="0" y="362" width="72" height="72" fill="var(--tint)" /><text x="36" y="411" text-anchor="middle" font-weight="500">4</text>
+<rect x="80" y="362" width="72" height="72" fill="var(--track)" /><text class="ax" x="116" y="411" text-anchor="middle">1</text>
+<rect x="160" y="362" width="72" height="72" fill="var(--tint)" /><text x="196" y="411" text-anchor="middle" font-weight="500">0</text>
+<rect x="240" y="362" width="72" height="72" fill="var(--track)" /><text class="ax" x="276" y="411" text-anchor="middle">0</text>
+<text x="350" y="411" font-weight="500">Returned</text>
+<rect x="0" y="462" width="72" height="72" fill="var(--tint)" /><text x="36" y="511" text-anchor="middle" font-weight="500">4</text>
+<rect x="80" y="462" width="72" height="72" fill="var(--track)" /><text class="ax" x="116" y="511" text-anchor="middle">0</text>
+<rect x="160" y="462" width="72" height="72" fill="var(--tint)" /><text x="196" y="511" text-anchor="middle" font-weight="500">1</text>
+<rect x="240" y="462" width="72" height="72" fill="var(--track)" /><text class="ax" x="276" y="511" text-anchor="middle">0</text>
+<text class="ax" x="350" y="511">Third is a 1</text>
+<rect x="0" y="562" width="72" height="72" fill="var(--tint)" /><text x="36" y="611" text-anchor="middle" font-weight="500">4</text>
+<rect x="80" y="562" width="72" height="72" fill="var(--track)" /><text class="ax" x="116" y="611" text-anchor="middle">0</text>
+<text class="ax" x="350" y="611">No third</text>
+<rect x="0" y="662" width="72" height="72" fill="var(--tint)" /><text x="36" y="711" text-anchor="middle" font-weight="500">5</text>
+<rect x="80" y="662" width="72" height="72" fill="var(--track)" /><text class="ax" x="116" y="711" text-anchor="middle">4</text>
+<rect x="160" y="662" width="72" height="72" fill="var(--tint)" /><text x="196" y="711" text-anchor="middle" font-weight="500">0</text>
+<rect x="240" y="662" width="72" height="72" fill="var(--track)" /><text class="ax" x="276" y="711" text-anchor="middle">0</text>
+<text class="ax" x="350" y="711">First is a 5</text>
+[phone]
+svg h=680 w=760
+<text class="ax" x="22" y="34" text-anchor="middle">1</text>
+<text class="ax" x="118" y="34" text-anchor="middle">3</text>
+<rect x="0" y="62" width="44" height="72" fill="var(--tint)" /><text x="22" y="111" text-anchor="middle" font-weight="500">4</text>
+<rect x="48" y="62" width="44" height="72" fill="var(--track)" /><text class="ax" x="70" y="111" text-anchor="middle">0</text>
+<rect x="96" y="62" width="44" height="72" fill="var(--tint)" /><text x="118" y="111" text-anchor="middle" font-weight="500">0</text>
+<text x="206" y="111" font-weight="500">Returned</text>
+<rect x="0" y="152" width="44" height="72" fill="var(--tint)" /><text x="22" y="201" text-anchor="middle" font-weight="500">4</text>
+<rect x="48" y="152" width="44" height="72" fill="var(--track)" /><text class="ax" x="70" y="201" text-anchor="middle">0</text>
+<rect x="96" y="152" width="44" height="72" fill="var(--tint)" /><text x="118" y="201" text-anchor="middle" font-weight="500">0</text>
+<rect x="144" y="152" width="44" height="72" fill="var(--track)" /><text class="ax" x="166" y="201" text-anchor="middle">0</text>
+<text x="206" y="201" font-weight="500">Returned</text>
+<rect x="0" y="242" width="44" height="72" fill="var(--tint)" /><text x="22" y="291" text-anchor="middle" font-weight="500">4</text>
+<rect x="48" y="242" width="44" height="72" fill="var(--track)" /><text class="ax" x="70" y="291" text-anchor="middle">1</text>
+<rect x="96" y="242" width="44" height="72" fill="var(--tint)" /><text x="118" y="291" text-anchor="middle" font-weight="500">0</text>
+<text x="206" y="291" font-weight="500">Returned</text>
+<rect x="0" y="332" width="44" height="72" fill="var(--tint)" /><text x="22" y="381" text-anchor="middle" font-weight="500">4</text>
+<rect x="48" y="332" width="44" height="72" fill="var(--track)" /><text class="ax" x="70" y="381" text-anchor="middle">1</text>
+<rect x="96" y="332" width="44" height="72" fill="var(--tint)" /><text x="118" y="381" text-anchor="middle" font-weight="500">0</text>
+<rect x="144" y="332" width="44" height="72" fill="var(--track)" /><text class="ax" x="166" y="381" text-anchor="middle">0</text>
+<text x="206" y="381" font-weight="500">Returned</text>
+<rect x="0" y="422" width="44" height="72" fill="var(--tint)" /><text x="22" y="471" text-anchor="middle" font-weight="500">4</text>
+<rect x="48" y="422" width="44" height="72" fill="var(--track)" /><text class="ax" x="70" y="471" text-anchor="middle">0</text>
+<rect x="96" y="422" width="44" height="72" fill="var(--tint)" /><text x="118" y="471" text-anchor="middle" font-weight="500">1</text>
+<rect x="144" y="422" width="44" height="72" fill="var(--track)" /><text class="ax" x="166" y="471" text-anchor="middle">0</text>
+<text class="ax" x="206" y="471">Third is a 1</text>
+<rect x="0" y="512" width="44" height="72" fill="var(--tint)" /><text x="22" y="561" text-anchor="middle" font-weight="500">4</text>
+<rect x="48" y="512" width="44" height="72" fill="var(--track)" /><text class="ax" x="70" y="561" text-anchor="middle">0</text>
+<text class="ax" x="206" y="561">No third</text>
+<rect x="0" y="602" width="44" height="72" fill="var(--tint)" /><text x="22" y="651" text-anchor="middle" font-weight="500">5</text>
+<rect x="48" y="602" width="44" height="72" fill="var(--track)" /><text class="ax" x="70" y="651" text-anchor="middle">4</text>
+<rect x="96" y="602" width="44" height="72" fill="var(--tint)" /><text x="118" y="651" text-anchor="middle" font-weight="500">0</text>
+<rect x="144" y="602" width="44" height="72" fill="var(--track)" /><text class="ax" x="166" y="651" text-anchor="middle">0</text>
+<text class="ax" x="206" y="651">First is a 5</text>
+```
 
 </MultipleChoice>
 
@@ -342,6 +484,25 @@ How many rows does the query return?
 
 Any comparison with NULL, including `= NULL`, is unknown rather than true, so the first test returns no rows, not even Sun Bear Sporting, whose limit is missing. The second test is true for Panda Industries (\$30,000) and Kodiak Partners (\$20,000), so for them the whole condition is true. Polar Inc. and Grizzly Inc. fail it, and Sun Bear Sporting's row is unknown on both tests, so `WHERE` drops it. The query returns 2 rows and misses the one customer the review most needs to see. Writing the first test as `CreditLimit IS NULL` returns all 3.
 
+```drawing
+id: FIG-ISC-00299
+# Neither test is true for the customer with no limit
+text: A table. Polar Inc., = NULL: Unknown; <= 30000: No; Returned?: No. Grizzly Inc., = NULL: Unknown; <= 30000: No; Returned?: No. Panda Industries, = NULL: Unknown; <= 30000: Yes; Returned?: Yes. Kodiak Partners, = NULL: Unknown; <= 30000: Yes; Returned?: Yes. Sun Bear Sporting, = NULL: Unknown; <= 30000: Unknown; Returned?: No.
+table Customer | `= NULL` | `<= 30000` | Returned?
+- Polar Inc. | Unknown | No | No
+- Grizzly Inc. | Unknown | No | No
+- Panda Industries | Unknown | Yes | Yes
+- Kodiak Partners | Unknown | Yes | Yes
+- Sun Bear Sporting | __Unknown__ | __Unknown__ | No
+[phone]
+table Customer | `= NULL` | `<= 30000`
+- Polar | Unknown | No
+- Grizzly | Unknown | No
+- Panda | Unknown | Yes
+- Kodiak | Unknown | Yes
+- Sun Bear | __Unknown__ | __Unknown__
+```
+
 </MultipleChoice>
 
 ## NULL in Calculations and COALESCE {/* #null-in-calculations-and-coalesce */}
@@ -376,6 +537,18 @@ FROM Shipments
   > `COALESCE` gives \$1,200 for shipment 1, \$800 for shipment 2, NULL for shipment 3, and \$500 for shipment 4, and `SUM` skips the NULL.
 
 `COALESCE` returns the first of its arguments that is not NULL. Shipments 1 and 4 have actual costs, \$1,200 and \$500; shipment 2 has only an estimate, \$800; shipment 3 has neither, so `COALESCE` returns NULL for it. `SUM` ignores the NULL: \$1,200 + \$800 + \$500 = \$2,500. The total looks complete but leaves out shipment 3 without any error. Adding 0 as a third argument would not fix that, since it would only count the shipment at zero; a reviewer should list the rows where both costs are NULL and find out what shipment 3 cost.
+
+```drawing
+id: FIG-ISC-00300
+# The first cost on file, and for shipment 3 there is none
+text: A table. 1, Actual: $1,200; Estimate: $1,000; Added: $1,200. 2, Actual: NULL; Estimate: 800; Added: 800. 3, Actual: NULL; Estimate: NULL; Added: NULL. 4, Actual: 500; Estimate: 600; Added: 500. Freight, Added: $2,500.
+table Shipment | Actual | Estimate | Added
+- 1 | __$1,200__ | $1,000 | $1,200
+- 2 | `NULL` | __800__ | 800
+- 3 | `NULL` | `NULL` | `NULL`
+- 4 | __500__ | 600 | 500
+- (total) Freight | | | $2,500
+```
 
 </MultipleChoice>
 
@@ -486,6 +659,25 @@ HAVING SUM(Amount) > 10000
 
 `WHERE` filters rows; `HAVING` filters totals. `WHERE Amount < 20000` removes invoices 5002 (\$45,000) and 5005 (\$30,000), both customer 102's. The six remaining invoices group into customer 101 (\$12,000 + \$18,000 = \$30,000), 103 (\$9,500 + \$6,000 = \$15,500), 104 (\$7,000), and 199 (\$4,000), and `HAVING SUM(Amount) > 10000` keeps 101 and 103. Customer 102, with the largest balance in the table, is missing from the result because the row filter removed every one of its invoices: a `WHERE` on individual amounts changes which customers can reach the totals.
 
+```drawing
+id: FIG-ISC-00303
+# The row filter takes both invoices of the largest customer
+text: A table. 101, All invoices: $30,000; Under $20,000: $30,000; Returned?: Yes. 102, All invoices: 75,000; Under $20,000: None; Returned?: No. 103, All invoices: 15,500; Under $20,000: 15,500; Returned?: Yes. 104, All invoices: 7,000; Under $20,000: 7,000; Returned?: No. 199, All invoices: 4,000; Under $20,000: 4,000; Returned?: No.
+table Customer | All invoices | Under $20,000 | Returned?
+- 101 | $30,000 | $30,000 | Yes
+- 102 | 75,000 | __None__ | __No__
+- 103 | 15,500 | 15,500 | Yes
+- 104 | 7,000 | 7,000 | No
+- 199 | 4,000 | 4,000 | No
+[phone]
+table ID | All | Under $20,000 | Kept?
+- 101 | $30,000 | $30,000 | Yes
+- 102 | 75,000 | __None__ | __No__
+- 103 | 15,500 | 15,500 | Yes
+- 104 | 7,000 | 7,000 | No
+- 199 | 4,000 | 4,000 | No
+```
+
 </MultipleChoice>
 
 ## NULLs in Groups {/* #nulls-in-groups */}
@@ -566,6 +758,31 @@ What does the query return for Invoices and OpenAmount, respectively?
 - 6; \$99,000
   > This reads `IN (101, 103)` as a range, which would add customer 102's two invoices. `IN` matches only the values listed.
 
-`WHERE CustomerID IN (101, 103)` keeps invoices 5001 (Paid, \$12,000), 5003 (Open, \$18,000), 5004 (Disputed, \$9,500), and 5008 (Open, \$6,000), so `COUNT(*)` returns 4. The `CASE` gives each open invoice its amount and every other invoice 0, so `SUM` adds \$18,000 + \$0 + \$0 + \$6,000 = \$24,000. Unlike `WHERE`, `CASE` removes no rows, which is why one query can count every invoice and total only the open ones. A second column, `SUM(CASE WHEN Status = 'Open' THEN 0 ELSE Amount END)`, would show the other \$21,500 beside it, and the two would reconcile to the \$45,500 total.
+`WHERE CustomerID IN (101, 103)` keeps invoices 5001 (Paid, \$12,000), 5003 (Open, \$18,000), 5004 (Disputed, \$9,500), and 5008 (Open, \$6,000), so `COUNT(*)` returns 4. The `CASE` gives each open invoice its amount and every other invoice 0, so `SUM` adds \$18,000 + \$0 + \$0 + \$6,000 = \$24,000.
+
+```breakdown
+SUM( | adds one value a row
+CASE
+WHEN Status = 'Open' | the test
+
+THEN Amount | the value if it passes
+ELSE 0 | the value if not
+END
+)
+```
+
+Unlike `WHERE`, `CASE` removes no rows, which is why one query can count every invoice and total only the open ones. A second column, `SUM(CASE WHEN Status = 'Open' THEN 0 ELSE Amount END)`, would show the other \$21,500 beside it, and the two would reconcile to the \$45,500 total.
+
+```drawing
+id: FIG-ISC-00305
+# `CASE` adds a zero, but the row still counts
+text: A table. 5001, Status: Paid; Counted: 1; Added: $0. 5003, Status: Open; Counted: 1; Added: 18,000. 5004, Status: Disputed; Counted: 1; Added: 0. 5008, Status: Open; Counted: 1; Added: 6,000. Result, Counted: 4; Added: $24,000.
+table Invoice | Status | Counted | Added
+- 5001 | Paid | 1 | __$0__
+- 5003 | Open | 1 | 18,000
+- 5004 | Disputed | 1 | __0__
+- 5008 | Open | 1 | 6,000
+- (total) Result | | 4 | $24,000
+```
 
 </MultipleChoice>

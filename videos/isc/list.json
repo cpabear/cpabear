@@ -1277,7 +1277,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Row of numbered bank files with gaps in it, then a year in quarters with one restore test missing, each carried to a conclusion",
-    "question": "MCQ-ISC-00083",
+    "question": "MCQ-ISC-00859",
     "simulation": "TBS-ISC-00006",
     "chapter": "SOC 2® Control Cases",
     "sources": [
@@ -1309,7 +1309,7 @@
     "type": "worked problem",
     "minutes": 8,
     "visual": "Bars for how long each customer's data stayed, against a line at the promised day, with two bars that have a reason to run past it",
-    "question": "MCQ-ISC-00779",
+    "question": "MCQ-ISC-01206",
     "simulation": "TBS-ISC-00036",
     "chapter": "SOC 2® Control Cases",
     "sources": [
@@ -1353,7 +1353,7 @@
     "type": "lesson",
     "minutes": 10,
     "visual": "Two reports opened side by side, section by section, with the lines that a reader must check marked on the auditor's page",
-    "question": "MCQ-ISC-00798",
+    "question": "MCQ-ISC-00817",
     "simulation": "TBS-ISC-00079",
     "chapter": "Reporting on SOC Engagements",
     "sources": [

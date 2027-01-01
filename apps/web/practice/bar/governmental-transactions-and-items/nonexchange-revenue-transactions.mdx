@@ -48,6 +48,17 @@ In March, Year 2, Bear City received an \$800,000 state grant that it had applie
 
 A grant the city applies for is a voluntary nonexchange transaction, recognized as revenue when all eligibility requirements are met. Bear meets the required characteristics, and the grant has no time, reimbursement, or contingency requirement, so the full \$800,000 is revenue in Year 2. Spending only on bridge repairs is a purpose restriction, which is not an eligibility requirement: it shows up as restricted net position, not as delayed revenue. The \$300,000 spent on repairs is an expense, so the grant adds \$800,000 - \$300,000 = \$500,000 to net position at year-end, all of it restricted for bridge repairs.
 
+```drawing
+id: FIG-BAR-01264
+# The purpose delays nothing, and only ties up what is left
+text: Bars to compare. Grant revenue in Year 2: $800,000. Net position at the end of Year 2: $500,000 (restricted for bridges) and $300,000 spent.
+stack max=800000 Grant revenue in Year 2
+- green 800000 $800,000
+stack max=800000 Net position at the end of Year 2
+- dark 500000 $500,000 ;; Restricted for bridges
+- (hatch) 300000 $300,000 spent
+```
+
 </MultipleChoice>
 
 ## What to Record When Cash Arrives Early {/* #what-to-record-when-cash-arrives-early */}
@@ -76,6 +87,16 @@ What amounts should the state report in its June 30, Year 2, government-wide sta
   > This leaves the whole advance as an asset. The county met the reimbursement requirement for the \$150,000 of allowable costs it incurred, so the state expenses that much and the advance falls to \$250,000.
 
 A provider of government-mandated and voluntary nonexchange transactions applies the same eligibility requirements as the recipient. A payment made before a time requirement is met is a deferred outflow of resources: \$600,000. A payment made before another requirement is met, such as incurring allowable costs, is an asset, an advance. The county has met the reimbursement requirement for \$150,000, so the state expenses that amount, and the advance is \$400,000 - \$150,000 = \$250,000. The unrestricted aid met all eligibility requirements, so its \$900,000 is grant expense.
+
+```drawing
+id: FIG-BAR-01265
+# What the state has paid, by what it is still waiting for
+text: A bar. The state's payments of $1,900,000: $1,050,000 (nothing: expense), $600,000 (time: deferred outflow) and $250,000 (costs: advance).
+stack max=1900000 The state's payments of $1,900,000
+- gray 1050000 $1,050,000 ;; Nothing: expense
+- green 600000 $600,000 ;; Time: deferred outflow
+- green 250000 $250,000 ;; Costs: advance
+```
 
 </MultipleChoice>
 
@@ -125,6 +146,15 @@ What amounts should Polar report as sales tax receivable and as deferred inflows
   > All the tax on Year 2 sales not yet received is a receivable, and the \$90,000 that will arrive after 60 days is offset by a deferred inflow of resources.
 
 Sales tax is derived tax revenue, recognized when the underlying sales occur, so all the tax on Year 2 sales not yet remitted is a receivable: \$260,000 + \$90,000 = \$350,000. In the general fund the revenue must also be available. The \$260,000 arrives within 60 days and is Year 2 revenue, but the \$90,000 remitted in April is credited to deferred inflows of resources (unavailable revenue). The \$25,000 paid before the January sales is a liability, because derived taxes received before the underlying exchange are not yet revenue.
+
+```drawing
+id: FIG-BAR-01266
+# All of it is receivable, but part of it comes too late
+text: A bar. Tax on Year 2 sales not yet received: $260,000 by January 20 (Year 2 revenue) and $90,000 in April (deferred inflow).
+stack max=350000 Tax on Year 2 sales not yet received
+- gray 260000 $260,000 by January 20 ;; Year 2 revenue
+- green 90000 $90,000 in April ;; Deferred inflow
+```
 
 </MultipleChoice>
 
@@ -184,6 +214,19 @@ Dr. Deferred Inflows of Resources (Unavailable Revenue)[di] 200,000
 Cr. Property Tax Revenue[r] 200,000
 ```
 
+```drawing
+id: FIG-BAR-01267
+# The general fund catches up a year later
+text: A table. Government-wide, Fiscal Year 2: $7,760,000; Fiscal Year 3: $0. General fund, Fiscal Year 2: 7,560,000; Fiscal Year 3: 200,000.
+table Revenue from the levy | Fiscal Year 2 | Fiscal Year 3
+- Government-wide | $7,760,000 | $0
+- General fund | 7,560,000 | __200,000__
+[phone]
+table Revenue | Year 2 | Year 3
+- Government-wide | $7,760,000 | $0
+- General fund | 7,560,000 | __200,000__
+```
+
 </MultipleChoice>
 
 ## The Lien Date and Next Year's Levy {/* #the-lien-date-and-next-years-levy */}
@@ -204,6 +247,17 @@ On October 15, Year 1, Panda City levied \$9,000,000 of property taxes to financ
   > This records the receivable when the levy was adopted. The enforceable legal claim arises on the lien date, January 1, Year 2, so at December 31, Year 1, there is no receivable to offset with a deferred inflow.
 
 Property tax revenue belongs to the period for which the taxes are levied, Year 2, and the receivable arises only when the government has an enforceable legal claim, here the lien date of January 1, Year 2. Adopting the levy and mailing the bills in Year 1 do not create a claim, so at December 31, Year 1, Panda reports no receivable for the levy. The \$500,000 paid early is a deferred inflow of resources that becomes revenue in Year 2. Had the lien attached in Year 1, Panda would have recorded the net levy of \$9,000,000 - \$180,000 = \$8,820,000 as a receivable with an equal deferred inflow.
+
+```drawing
+id: FIG-BAR-01268
+# At year-end, there is cash but not yet a claim
+text: A timeline. October 15, Year 1: Levy adopted. December: $500,000 paid early. December 31: No receivable. January 1, Year 2: Lien, and revenue.
+timeline 0..4
+- 0.4 w=380 October 15, Year 1 ;; Levy adopted
+- 1.7 w=380 December ;; $500,000 paid early
+- 2.5 ^ w=380 December 31 ;; __No receivable__
+- 3 w=380 January 1, Year 2 ;; Lien, and revenue
+```
 
 </MultipleChoice>
 
@@ -255,6 +309,16 @@ Grizzly County receives a state grant for local library districts and passes all
 
 As a general rule, a government that receives a pass-through grant reports it as its own revenue when the eligibility requirements are met, with expenditures or expenses when it pays the secondary recipients. The exception is a cash conduit: a government that transmits the grantor's money with no administrative involvement, such as choosing the recipients or monitoring their compliance, and no direct financial involvement, such as matching the grant or being liable for disallowed costs. Forwarding the money in amounts the state sets, with no other role, makes Grizzly a cash conduit, so it reports the money in a custodial fund.
 
+```drawing
+id: FIG-BAR-01269
+# When the county only forwards the money
+text: Questions in order. Does it choose or monitor the districts? If yes: Its own revenue. Does it match the grant or bear any risk? If yes: Its own revenue. At the end: A cash conduit: custodial fund.
+fork
+- Does it choose or monitor the districts? | Yes > Its own revenue
+- Does it match the grant or bear any risk? | Yes > Its own revenue
+- (end) A cash conduit: custodial fund
+```
+
 </MultipleChoice>
 
 ## Endowments and Donated Capital Assets {/* #endowments-and-donated-capital-assets */}
@@ -275,5 +339,18 @@ During Year 2, Bear City met all eligibility requirements for two private cash g
   > This adds the term endowment. Its \$400,000 may be spent once the five years have passed, so it is restricted, expendable net position; nonexpendable covers only resources that must be held permanently.
 
 Permanent and term endowments are revenue when received, provided all other eligibility requirements are met, and the resulting net position is restricted for as long as the donor's requirement lasts. Only the permanent endowment's principal, which must be held permanently, is nonexpendable: \$3,000,000. The term endowment (\$400,000) and the unspent earnings (\$120,000 - \$70,000 = \$50,000) are restricted, expendable net position.
+
+```drawing
+id: FIG-BAR-01270
+# Only what must be held forever is nonexpendable
+text: Restricted net position: Nonexpendable; $3,000,000: Kept for good; Expendable; $400,000: Kept five years; $50,000: Earned, not spent.
+tree
+- Restricted net position
+  - Nonexpendable
+    - __$3,000,000__ ;; Kept for good
+  - Expendable
+    - $400,000 ;; Kept five years
+    - $50,000 ;; Earned, not spent
+```
 
 </MultipleChoice>

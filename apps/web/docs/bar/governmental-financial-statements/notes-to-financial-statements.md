@@ -113,6 +113,21 @@ What amount of these receivables should Bear City recognize as Year 2 revenue in
 
 Under modified accrual, revenue must be measurable and available, and the summary of significant accounting policies discloses the period used to define available. Bear City uses 60 days for property taxes, the general rule, and 90 days for reimbursement grants. The \$400,000 of property taxes and the \$250,000 of grants collected inside their periods are Year 2 revenue: \$400,000 + \$250,000 = \$650,000. The other \$250,000 is reported as receivables offset by deferred inflows of resources (unavailable revenue).
 
+```drawing
+id: FIG-BAR-00975
+# Each kind of revenue has a window of its own
+text: A timeline. Day 45: $400,000. Day 75: Too late. A period: Property taxes: 60 days. A timeline. Day 80: $250,000. Day 160: Too late. A period: State grants: 90 days. Days after year-end when the cash came in.
+timeline 0..160 pad=100
+- 45 w=300 Day 45 ;; $400,000
+- 75 w=300 Day 75 ;; Too late
+- span green 0..60 Property taxes: 60 days
+timeline 0..160 pad=100
+- 80 w=300 Day 80 ;; $250,000
+- 160 w=300 Day 160 ;; Too late
+- span green 0..90 State grants: 90 days
+small Days after year-end when the cash came in
+```
+
 </MultipleChoice>
 
 ---
@@ -189,6 +204,24 @@ What amounts should Bear City report as the ending balances of construction in p
 
 The capital asset note rolls each class forward: beginning balance, increases, decreases, and ending balance. When the fire station was finished, \$3,200,000 moved out of construction in progress and into buildings, so construction in progress ends at \$4,000,000 + \$2,500,000 - \$3,200,000 = \$3,300,000 and buildings at \$40,000,000 + \$3,200,000 - \$1,000,000 = \$42,200,000. The building the city plans to sell stays in buildings. GASB 104 adds a disclosure of the historical cost and accumulated depreciation of capital assets held for sale, by major class, without moving them out of their class.
 
+```drawing
+id: FIG-BAR-00976
+# The fire station leaves one class and enters the other
+text: A T account of Construction in progress: debit side, Start, $4,000,000; debit side, Costs, $2,500,000; credit side, Station, $3,200,000; debit side, Ending, $3,300,000. A T account of Buildings: debit side, Start, $40,000,000; debit side, Station, $3,200,000; credit side, Sold, $1,000,000; debit side, Ending, $42,200,000.
+[left 50]
+tacct Construction in progress
+- left Start | 4,000,000
+- left Costs | 2,500,000
+- right Station | __3,200,000__
+- left (total) Ending | 3,300,000
+[right]
+tacct Buildings
+- left Start | 40,000,000
+- left Station | __3,200,000__
+- right Sold | 1,000,000
+- left (total) Ending | 42,200,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00943">
@@ -210,7 +243,7 @@ GASB 104 requires separate disclosure, by major class of underlying asset, of le
 
 ### The Modified Approach {/* #the-modified-approach */}
 
-<Picture name="new-bridge" />
+<Picture name="road-condition-check" />
 
 A government may elect the **modified approach** for an infrastructure network or subsystem instead of depreciating it. It must keep an up-to-date inventory, assess condition at least every three years, estimate each year what it will cost to preserve the assets at a condition level it has set, and document that the assets are being preserved at or above that level. Preservation costs are then expensed, and only additions and improvements are capitalized. The accounting is covered in [Capital Assets and Infrastructure](../governmental-transactions-and-items/capital-assets-and-infrastructure.md).
 
@@ -230,6 +263,16 @@ Grizzly County uses the modified approach for its road network and has documente
   > This expenses the resurfacing and also records depreciation. Under the modified approach, preservation costs are expensed in place of depreciation, not in addition to it.
 
 A government that meets the modified approach requirements does not depreciate the network. Instead, it expenses the costs of preserving the assets at the established condition level and capitalizes only additions and improvements. Grizzly County expenses the \$3,000,000 of resurfacing and capitalizes the \$5,000,000 of new lanes. The election is described in the accounting policies note, and the condition assessments and the comparison of estimated and actual preservation costs are RSI.
+
+```drawing
+id: FIG-BAR-00977
+# Keeping the roads up is an expense, and widening them is not
+text: A bar. Spent on the roads in Year 2: $8,000,000: $3,000,000 (resurfacing: expense) and $5,000,000 (new lanes: capitalized). Under the modified approach, there is no depreciation.
+stack max=8000000 Spent on the roads in Year 2: $8,000,000
+- green 3000000 $3,000,000 ;; Resurfacing: expense
+- gray 5000000 $5,000,000 ;; New lanes: capitalized
+small Under the modified approach, there is no depreciation.
+```
 
 </MultipleChoice>
 
@@ -259,6 +302,17 @@ Grizzly County does not capitalize its art museum's collection of paintings, whi
   > That describes a capitalized asset. Even capitalized collections that are inexhaustible, such as paintings, need not be depreciated, and this collection is not capitalized at all.
 
 Governments generally capitalize works of art and historical treasures, but they are encouraged, not required, to capitalize a collection that is held for public exhibition, education, or research rather than financial gain; is protected, kept unencumbered, cared for, and preserved; and is subject to a policy that sale proceeds buy other collection items. Grizzly County's collection meets all three conditions. Having chosen not to capitalize it, the county discloses a description of the collection and the reasons it is not capitalized.
+
+```drawing
+id: FIG-BAR-00978
+# Three conditions let a collection stay off the books
+text: Questions in order. Is it shown to the public, not held for gain? If no: Capitalize it. Is it protected, conserved, and unencumbered? If no: Capitalize it. Must sale proceeds buy other works? If no: Capitalize it. At the end: May leave it off, and say why.
+fork
+- Is it shown to the public, not held for gain? | No > Capitalize it
+- Is it protected, conserved, and unencumbered? | No > Capitalize it
+- Must sale proceeds buy other works? | No > Capitalize it
+- (end) May leave it off, and say why
+```
 
 </MultipleChoice>
 
@@ -294,6 +348,24 @@ What amount should Grizzly County disclose as the carrying amount of impaired ca
   > This adds the health clinic. The clinic is impaired, but it is still in use, so it is not idle.
 
 GASB 42 requires disclosure of the carrying amount of impaired capital assets that are idle at year-end, whether the impairment is permanent or temporary. The community center is idle and temporarily impaired, so it was not written down, and the garage is idle and permanently impaired. \$3,000,000 + \$400,000 = \$3,400,000. The clinic's impairment loss is described in the notes, with its amount and classification, if it is not apparent from the statements, but the clinic is not idle.
+
+```drawing
+id: FIG-BAR-00979
+# What matters is whether the asset is idle
+text: A table. Health clinic, Written down?: Yes; Idle at year-end?: No; Disclosed as idle: $0. Community center, Written down?: No; Idle at year-end?: Yes; Disclosed as idle: 3,000,000. Vehicle garage, Written down?: Yes; Idle at year-end?: Yes; Disclosed as idle: 400,000. Total, Disclosed as idle: $3,400,000.
+table Impaired asset | Written down? | Idle at year-end? | Disclosed as idle
+- Health clinic | Yes | __No__ | $0
+- Community center | No | Yes | 3,000,000
+- Vehicle garage | Yes | Yes | 400,000
+- (total) Total | | | $3,400,000
+[phone]
+table Asset | Cut? | Idle? | Disclosed
+- Clinic | Yes | __No__ | $0
+- Center | No | Yes | 3,000,000
+- Garage | Yes | Yes | 400,000
+- (total) Total | | | $3,400,000
+small Cut: written down to a lower amount.
+```
 
 </MultipleChoice>
 
@@ -391,11 +463,22 @@ Grizzly County's compensated absences liability for governmental activities rose
 
 The long-term liabilities note rolls each liability forward and shows the amount due within one year. GASB 101 eased two requirements for compensated absences: a government may present only the net change in the liability, as long as it is identified as a net change, and it no longer has to disclose which governmental funds have typically liquidated it. Grizzly can show a net increase of \$300,000 (or the gross \$1,100,000 and \$800,000), along with the \$900,000 due within one year.
 
+```drawing
+id: FIG-BAR-00980
+# Two ways to show the same year of leave
+text: A table. Beginning of Year 2, In full: $2,500,000; Net change: $2,500,000. Earned, In full: 1,100,000; Net change: 300,000. Used, In full: (800,000). End of Year 2, In full: $2,800,000; Net change: $2,800,000.
+table Compensated absences | In full | Net change
+- Beginning of Year 2 | $2,500,000 | $2,500,000
+- Earned | 1,100,000 | __300,000__
+- Used | (800,000) |
+- (total) End of Year 2 | $2,800,000 | $2,800,000
+```
+
 </MultipleChoice>
 
 ### Variable-Rate and Short-Term Debt {/* #variable-rate-and-short-term-debt */}
 
-<Picture name="hourglass" />
+<Picture name="floating-rate-buoy" />
 
 Two kinds of debt need more than the standard rollforward and debt service schedule.
 
@@ -437,6 +520,18 @@ In September, Year 1, Bear City issued \$4,000,000 of tax anticipation notes to 
 
 Short-term debt, such as tax anticipation notes, is left out of the long-term liability rollforward, but GASB 38 requires a schedule of its activity during the year and the purpose for which it was issued, even if none is outstanding at year-end. Bear City's schedule shows a \$0 beginning balance, \$4,000,000 of increases, \$4,000,000 of decreases, and a \$0 ending balance, and explains that the notes financed operations until property taxes were collected.
 
+```drawing
+id: FIG-BAR-00982
+# The notes came and went between two balance sheets
+text: A timeline. July 1: $0. September: Issued. March: Repaid. June 30: $0. A period: $4,000,000 outstanding.
+timeline 0..12 pad=120
+- 0 w=300 July 1 ;; $0
+- 2.5 w=300 September ;; Issued
+- 8.5 w=300 March ;; Repaid
+- 12 w=300 June 30 ;; $0
+- span green 2.5..8.5 $4,000,000 outstanding
+```
+
 </MultipleChoice>
 
 ### Conduit Debt Obligations {/* #conduit-debt-obligations */}
@@ -449,7 +544,7 @@ Under GASB 91, the issuer **does not report a conduit debt obligation as a liabi
 
 Because the debt carries the government's name, the notes still report it. The issuer discloses a general description of its conduit debt obligations and of its commitments, and the **aggregate outstanding principal** of all its conduit debt obligations that share the same type of commitment at year-end. Additional commitments bring more detail, such as the legal authority for them, how long they last, and any arrangements for recovering payments from the third party.
 
-<Picture name="factory" />
+<Picture name="city-helps-factory" />
 
 For example, Bear City issues \$30,000,000 of bonds to finance a new factory for Panda Industries, which receives the proceeds and pays all debt service. The city's only commitment is to keep the bonds tax-exempt. By June 30, Year 2, Panda has repaid \$2,000,000 of principal. The city reports no liability for the bonds; its notes describe them and its limited commitment and disclose the \$28,000,000 aggregate outstanding principal.
 
@@ -467,6 +562,23 @@ Grizzly County issued \$18,000,000 of bonds in its own name for Polar Inc., whic
   > The county reports no liability, but the bonds carry its name, so GASB 91 requires a description of the bonds and the county's commitment and their aggregate outstanding principal.
 
 Bonds issued in a government's name for the benefit of a third party that receives the proceeds and is primarily liable for repayment are conduit debt obligations. Under GASB 91, the issuer does not report them as a liability. An issuer that made an additional commitment would report a liability only if it became more likely than not to support debt service, and Grizzly made only a limited commitment. Its notes give a general description of the bonds and its commitment and the \$16,000,000 aggregate outstanding principal at June 30, Year 2.
+
+```drawing
+id: FIG-BAR-00983
+# The county lends its name, and Polar owes the debt
+text: A table. Name on the bonds, Grizzly County: Yes. Received the $18,000,000, Polar Inc.: Yes. Pays the bondholders, Polar Inc.: Yes. The $16,000,000 left, Grizzly County: Only a note; Polar Inc.: A liability.
+table | Grizzly County | Polar Inc.
+- Name on the bonds | Yes |
+- Received the $18,000,000 | | Yes
+- Pays the bondholders | | Yes
+- (total) The $16,000,000 left | __Only a note__ | A liability
+[phone]
+table | County | Polar
+- Name on the bonds | Yes |
+- Got the cash | | Yes
+- Pays the debt | | Yes
+- (total) Reports | __A note__ | The debt
+```
 
 </MultipleChoice>
 
@@ -521,6 +633,18 @@ While preparing its Year 2 financial statements, Bear City discovered that a for
 
 GASB 100 requires error corrections, like changes in accounting principle, to be reported retroactively. Bear City reduces the beginning net position of governmental activities for Year 2 by \$300,000, the depreciation that Year 1 should have included. The notes describe the error and present, in a table by reporting unit, the beginning balances as previously reported, the adjustment, and the balances as restated. Changes in accounting estimates, by contrast, are applied prospectively. Because depreciation appears only in the accrual-based statements, the governmental funds are unaffected.
 
+```drawing
+id: FIG-BAR-00984
+# Year 1's mistake is fixed where Year 2 begins
+text: A timeline. Depreciation: $300,000 too low. Beginning net position: Restated, $300,000 lower. Year 2's own expense: Not touched.
+timeline 0..24
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 6 ^ w=420 Depreciation ;; $300,000 too low
+- 12 w=420 Beginning net position ;; __Restated, $300,000 lower__
+- 18 ^ w=420 Year 2's own expense ;; Not touched
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00953">
@@ -538,11 +662,21 @@ Grizzly County is preparing its Year 2 financial statements. Sales taxes provide
 
 GASB 102 requires disclosure of a concentration (a lack of diversity in a significant inflow or outflow of resources) or a constraint (a limit imposed by an outside party or by the government's highest decision-making authority) when three conditions are met: the government knows of it before the statements are issued, it makes the government vulnerable to the risk of a substantial impact, and an event associated with it that could cause that impact has occurred, has begun, or is more likely than not to begin within 12 months of the date the statements are issued. Only the mall meets all three. The notes would describe the concentration, the mall's closing, and the actions the county has taken to reduce the risk.
 
+```drawing
+id: FIG-BAR-00985
+# A risk needs both a big impact and an event close at hand
+text: Questions in order. Would it have a substantial impact? If no: Small employer: 2% of the tax base. Is an event likely within 12 months? If no: The rate cap, the electricity contract. At the end: The mall: 45% of sales taxes.
+fork
+- Would it have a substantial impact? | No > Small employer: 2% of the tax base
+- Is an event likely within 12 months? | No > The rate cap, the electricity contract
+- (end) The mall: 45% of sales taxes
+```
+
 </MultipleChoice>
 
 ### Tax Abatements {/* #tax-abatements */}
 
-<Picture name="handshake" />
+<Picture name="tax-abatement-deal" />
 
 Governments often give up tax revenue to attract jobs or investment. Under GASB 77, a **tax abatement** is a reduction in tax revenues that results from an agreement in which a government promises to forgo taxes it would otherwise be entitled to, and an individual or entity promises to take a specific action afterward that contributes to economic development or otherwise benefits the government or its citizens. A tax rate cut that applies to every taxpayer is not a tax abatement, because there is no agreement and no promise from the taxpayer.
 
@@ -573,6 +707,18 @@ Bear City agreed to abate 40% of Polar Inc.'s property taxes, which would otherw
   > This adds the \$1,500,000 road to the abated taxes. The road is another commitment the city made, which it describes separately; it is not a reduction in tax revenues.
 
 GASB 77 requires a government to disclose the gross dollar amount, on an accrual basis, by which its tax revenues were reduced during the period as a result of its tax abatement agreements. Bear City abates \$1,000,000 × 40% = \$400,000 of Year 2 property taxes. The \$100,000 the state reimburses (\$400,000 × 25%) is disclosed separately, as an amount received or receivable from another government, and the road is described among the city's other commitments under the agreement.
+
+```drawing
+id: FIG-BAR-00986
+# The state's share does not make the reduction smaller
+text: Bars to compare. Polar's property taxes: $1,000,000: $400,000 (abated: disclose all of it) and $600,000 (still paid). Who bears the $400,000: $300,000 (the city) and $100,000 (the state).
+stack max=1000000 Polar's property taxes: $1,000,000
+- green 400000 $400,000 ;; Abated: disclose all of it
+- gray 600000 $600,000 ;; Still paid
+stack max=1000000 Who bears the $400,000
+- green 300000 $300,000 ;; The city
+- dark 100000 $100,000 ;; The state
+```
 
 </MultipleChoice>
 
@@ -653,6 +799,17 @@ What amount should Bear City report as accumulated depreciation on owned capital
 
 The capital asset note rolls accumulated depreciation forward the same way as the asset classes: the beginning balance, plus the year's depreciation, less the accumulated depreciation on assets disposed of. \$20,000,000 + \$2,500,000 - \$600,000 = \$21,900,000. The \$1,000,000 cost of the equipment sold is a decrease in the equipment class, and the \$300,000 of proceeds affects only the \$100,000 loss on the sale (\$300,000 less the \$400,000 carrying amount). Lease amortization goes in the separate accumulated amortization line for lease assets.
 
+```drawing
+id: FIG-BAR-00987
+# Accumulated depreciation falls by $600,000, not $1,000,000
+text: A bar. The equipment sold: cost of $1,000,000: $600,000 (off accumulated depreciation), $300,000 (cash) and $100,000 (loss). $20,000,000 + $2,500,000 - $600,000 = $21,900,000.
+stack max=1000000 The equipment sold: cost of $1,000,000
+- green 600000 $600,000 ;; Off accumulated depreciation
+- gray 300000 $300,000 ;; Cash
+- dark 100000 $100,000 ;; Loss
+small $20,000,000 + $2,500,000 - $600,000 = $21,900,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00958">
@@ -703,5 +860,16 @@ Bear City's fiscal year ended June 30, Year 2, and its financial statements were
   > The law changes future aid and gives no evidence about conditions at June 30, so it is a nonrecognized event, disclosed if significant.
 
 Under GASB 105, subsequent events are those after the statement date but before the statements are available to be issued. Recognized events give evidence about conditions that existed at the statement date and adjust the estimates in the statements. Nonrecognized events arise from conditions after the statement date; if significant, they are described in the notes with an estimate of their effect or a statement that one cannot be made. The resident's injury happened in May, so the August award is a recognized event; the other three arise from conditions after June 30. The notes also disclose October 20, Year 2, as the date through which subsequent events were evaluated.
+
+```drawing
+id: FIG-BAR-00988
+# The August award settles what happened in May
+text: A timeline. May: The injury. June 30: Year-end. August: The award: adjust Year 2. October 20: Available to be issued.
+timeline 4..11
+- 5 w=300 May ;; __The injury__
+- 6 ^ w=300 June 30 ;; Year-end
+- 8 w=420 August ;; The award: adjust Year 2
+- 9.7 ^ w=420 October 20 ;; Available to be issued
+```
 
 </MultipleChoice>

@@ -118,11 +118,21 @@ What amount of nonspendable fund balance should the general fund report for thes
 
 An interfund advance is a long-term receivable, so the lending governmental fund reports an equal amount of fund balance as nonspendable, unless the repayments are already restricted, committed, or assigned. The transit fund advance qualifies, so \$400,000 is nonspendable. The parking fund advance adds \$200,000 to committed fund balance, and the short-term loan to the water utility is spendable.
 
+```drawing
+id: FIG-BAR-01207
+# Two tests before a receivable is called nonspendable
+text: Questions in order. Is it repaid within a year? If yes: Spendable: $150,000. Are its repayments already committed? If yes: Committed: $200,000. At the end: Nonspendable: $400,000.
+fork
+- Is it repaid within a year? | Yes > Spendable: $150,000
+- Are its repayments already committed? | Yes > Committed: $200,000
+- (end) Nonspendable: $400,000
+```
+
 </MultipleChoice>
 
 #### Borrowing From Another Fund vs. Issuing Bonds {/* #borrowing-from-another-fund-vs-issuing-bonds */}
 
-<Picture name="city-bond" />
+<Picture name="borrow-next-door" />
 
 A governmental fund reports money it borrows from another fund very differently from money it borrows from investors. When a capital projects fund issues bonds, the proceeds are an **other financing source**, and the bonds themselves are not a liability of the fund: they are general long-term debt, reported only in the government-wide statements. When the same fund borrows from the General Fund instead, nothing is reported among other financing sources. Interfund loans are reported only as interfund receivables and payables, so the borrowing fund records a liability, due to the General Fund or, for a long-term loan, an **advance from** the General Fund, and keeps it on its own balance sheet until the loan is repaid, however many years that takes. Its fund balance does not change, because the cash it received is matched by the liability.
 
@@ -263,6 +273,16 @@ What amount should the general fund report as transfers in for Year 2?
 
 A payment in lieu of taxes is an interfund service provided and used when it is reasonably equivalent in value to the general government services the utility receives, and a transfer when it is not. The electric utility's \$300,000 meets that test, so it is general fund revenue. The parking fund's \$150,000 is set to support the general fund's budget without regard to services, so it is a transfer in, an other financing source. The \$20,000 is a reimbursement that reduces the general fund's expenditures. Transfers in are \$150,000.
 
+```drawing
+id: FIG-BAR-01208
+# Three payments in, and only one is a transfer
+text: Questions in order. Does it repay the utility's own cost? If yes: Reimbursement: $20,000. Is it worth about what the services are? If yes: Service: $300,000. At the end: Transfer in: $150,000.
+fork
+- Does it repay the utility's own cost? | Yes > Reimbursement: $20,000
+- Is it worth about what the services are? | Yes > Service: $300,000
+- (end) Transfer in: $150,000
+```
+
 </MultipleChoice>
 
 ### Interfund Transfers {/* #interfund-transfers */}
@@ -299,6 +319,16 @@ During Year 2, Bear City's transit system, an enterprise fund, collected \$2,000
   > This reports the transfer for buses as a noncapital subsidy. A transfer restricted for capital assets is reported with the other nonoperating revenues.
 
 In a proprietary fund under GASB 103, transfers in are noncapital subsidies, unless they are restricted for capital assets, in which case they are reported with the other nonoperating revenues. The \$300,000 operating subsidy is a noncapital subsidy, and the \$500,000 for buses is an other nonoperating revenue. The \$40,000 for bus passes is an interfund service at standard fares, so it is operating revenue, like the riders' fares.
+
+```drawing
+id: FIG-BAR-01209
+# What the money is for decides where it is reported
+text: Bus passes, $40,000: Operating revenue. Running costs, $300,000: Noncapital subsidy. New buses, $500,000: Other nonoperating revenue.
+cards h=200
+- ![ticket] Bus passes, $40,000 ;; Operating revenue
+- ![coins] Running costs, $300,000 ;; Noncapital subsidy
+- ![buses] New buses, $500,000 ;; Other nonoperating revenue
+```
 
 </MultipleChoice>
 
@@ -346,6 +376,23 @@ What amount should the general fund report as transfers out in its Year 2 statem
   > The transit subsidy (\$400,000), the transfer to the debt service fund (\$650,000), and the part of the loan that will not be repaid (\$200,000).
 
 Transfers are flows of assets between funds with no equivalent flow in return and no requirement for repayment: \$400,000 + \$650,000 + \$200,000 = \$1,250,000 of transfers out, reported as other financing uses. The other \$100,000 of the loan remains a receivable from the transit fund. The water bill is an interfund service at external prices, so it is an expenditure of the general fund, and the special revenue fund's repayment is a reimbursement that reduces the general fund's expenditures.
+
+```drawing
+id: FIG-BAR-01210
+# Part of the loan is a transfer too
+text: A running total: Transit subsidy, $400,000; debt service fund, plus $650,000; loan that will not be repaid, plus $200,000; transfers out, $1,250,000.
+bridge h=360 $
+- (start) Transit // subsidy | 400000
+- Debt service // fund | +650000
+- Loan that will // not be repaid | +200000
+- (total) Transfers // out | 1250000
+[phone]
+table | Amount
+- Transit subsidy | $400,000
+- Debt service fund | 650,000
+- Loan that will not be repaid | 200,000
+- (total) Transfers out | $1,250,000
+```
 
 </MultipleChoice>
 
@@ -395,6 +442,23 @@ What amount should the General Fund report as the excess of revenues over expend
   > Revenues of \$10,000,000 less expenditures of \$9,200,000. Transfers are reported below this line, and the loan is a receivable.
 
 The excess (deficiency) of revenues over expenditures compares revenues with expenditures only: \$10,000,000 - \$9,200,000 = \$800,000. Transfers in and out follow in the other financing sources (uses) section, giving a net change in fund balances of \$800,000 - \$450,000 + \$150,000 = \$500,000. The loan to the transit fund is reported as a due from other funds on the balance sheet.
+
+```drawing
+id: FIG-BAR-01211
+# Transfers come in only after the $800,000
+text: A running total: Revenues less expenditures, $800,000; transfer out, minus $450,000; transfer in, plus $150,000; change in fund balance, $500,000.
+bridge h=360 $
+- (start) Revenues less // expenditures | 800000
+- Transfer out | -450000
+- Transfer in | +150000
+- (total) Change in // fund balance | 500000
+[phone]
+table | Amount
+- Revenues less expenditures | $800,000
+- Transfer out | (450,000)
+- Transfer in | 150,000
+- (total) Change in fund balance | $500,000
+```
 
 </MultipleChoice>
 
@@ -451,6 +515,20 @@ What amount should Bear City disclose in its notes as interfund balances not exp
 
 GASB 38 requires the notes to show interfund balances by fund, to state their purpose, and to disclose the amount not expected to be repaid within one year of the statement date. The parking fund loan and the special revenue fund's balance will be repaid early in Year 3, and the first \$100,000 installment of the transit fund advance falls due on June 30, Year 3. The remaining three installments, \$300,000, are due after December 31, Year 3.
 
+```drawing
+id: FIG-BAR-01212
+# Only the first installment falls inside the next year
+text: A timeline. December 31, Year 2. A period: Within one year. June, Year 3: $100,000. June, Year 4: $100,000. June, Year 5: $100,000. June, Year 6: $100,000. A period: Disclosed: $300,000.
+timeline 0..4
+- 0 w=300 December 31, Year 2
+- span gray 0..1 Within one year
+- 0.5 ^ w=280 June, Year 3 ;; $100,000
+- 1.5 ^ w=280 June, Year 4 ;; $100,000
+- 2.5 ^ w=280 June, Year 5 ;; $100,000
+- 3.5 ^ w=280 June, Year 6 ;; $100,000
+- span green 1..4 Disclosed: $300,000
+```
+
 </MultipleChoice>
 
 ---
@@ -484,7 +562,7 @@ svg h=310
 <rect x="0" y="0" width="1040" height="310" fill="var(--track)" /><rect x="1054" y="0" width="626" height="310" fill="var(--track)" />
 <text x="30" y="56" font-weight="500">Governmental activities</text><text x="1084" y="56" font-weight="500">Business-type activities</text>
 <picture name="workshop" x="150" y="229" width="150" height="150" /><text x="150" y="268" text-anchor="middle">Motor pool</text>
-<picture name="shield" x="790" y="229" width="150" height="150" /><text x="790" y="268" text-anchor="middle">Police</text>
+<picture name="city-safety-hub" x="790" y="229" width="150" height="150" /><text x="790" y="268" text-anchor="middle">Police</text>
 <picture name="well-pump" x="1520" y="229" width="150" height="150" /><text x="1520" y="268" text-anchor="middle">Water utility</text>
 <arrow x="270" y="118" width="410" height="80" class="gray" text="Eliminated" />
 <arrow x="900" y="118" width="500" height="80" class="green" way="back" text="Stays" />
@@ -517,6 +595,17 @@ What amount should Bear City report as internal balances for governmental activi
   > This adds the \$60,000 the general fund owes instead of subtracting it. A payable to business-type activities reduces governmental activities' net internal balance.
 
 Interfund receivables and payables between funds in the same column are eliminated, and those between governmental and business-type activities become internal balances, which offset in the total column. The general fund's \$150,000 receivable from the water utility and its \$60,000 payable to it net to an internal balance of \$90,000 for governmental activities (and a negative \$90,000 for business-type activities). The special revenue fund and the internal service fund are both part of governmental activities, so their balances with the general fund are eliminated.
+
+```drawing
+id: FIG-BAR-01213
+# What each side owes the other nets to $90,000
+text: Bars to compare. The water utility owes the general fund: $60,000 and $90,000 (internal balance). The general fund owes the water utility: $60,000.
+stack max=150000 The water utility owes the general fund
+- gray 60000 $60,000
+- green 90000 $90,000 ;; Internal balance
+stack max=150000 The general fund owes the water utility
+- gray 60000 $60,000
+```
 
 </MultipleChoice>
 
@@ -813,6 +902,25 @@ What amount should the general fund report as the excess of revenues over expend
 
 Revenues are \$9,000,000 + \$200,000 = \$9,200,000, because the payment in lieu of taxes is an interfund service. Expenditures are \$8,600,000 - \$30,000 = \$8,570,000, because the reimbursement removes a cost that belonged to the special revenue fund. The excess of revenues over expenditures is \$9,200,000 - \$8,570,000 = \$630,000. The \$500,000 transfer out follows in the other financing sources (uses) section, so the net change in fund balance is \$130,000.
 
+```drawing
+id: FIG-BAR-01214
+# The excess moves with two items, not with the transfer
+text: A running total: Before the items, $400,000; payment in lieu of taxes, plus $200,000; cost that was repaid, plus $30,000; excess, $630,000. The $500,000 transfer comes below this line.
+bridge h=360 $
+- (start) Before // the items | 400000
+- Payment in lieu // of taxes | +200000
+- Cost that was // repaid | +30000
+- (total) Excess | 630000
+small The $500,000 transfer comes below this line.
+[phone]
+table | Amount
+- Before the items | $400,000
+- Payment in lieu of taxes | 200,000
+- Cost that was repaid | 30,000
+- (total) Excess | $630,000
+small The $500,000 transfer comes below this line.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01176">
@@ -847,6 +955,15 @@ On January 1, Year 2, Bear City's general fund lent \$300,000 to the transit fun
 
 The part of an interfund loan that is not expected to be repaid within a reasonable time is reported as a transfer from the lending fund to the borrowing fund, and the interfund balances are reduced by that amount. The general fund's remaining \$200,000 receivable from the transit fund crosses between the columns, so it is an internal balance of governmental activities, and the \$100,000 transfer appears on the transfers line as (\$100,000) for governmental activities and \$100,000 for business-type activities. Both lines net to zero in the total column.
 
+```drawing
+id: FIG-BAR-01215
+# The part that will never come back is no longer a loan
+text: A bar. The $300,000 lent to the transit fund: $200,000, due in Year 3 (internal balance) and $100,000, never repaid (transfer).
+stack max=300000 The $300,000 lent to the transit fund
+- green 200000 $200,000, due in Year 3 ;; Internal balance
+- dark 100000 $100,000, never repaid ;; Transfer
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01178">
@@ -863,5 +980,20 @@ During Year 2, Bear City's general fund transferred \$400,000 to the transit fun
   > The transfer to the transit fund moves resources to business-type activities, while the transfer to the debt service fund is eliminated within governmental activities. The transfers line nets to zero in the total column.
 
 Only transfers between governmental and business-type activities appear on the transfers line. The \$400,000 subsidy reduces the change in net position of governmental activities and increases that of business-type activities by the same amount, so the total primary government column is unaffected. The \$250,000 transfer to the debt service fund stays inside governmental activities and is eliminated.
+
+```drawing
+id: FIG-BAR-01216
+# A transfer moves net position and never adds any
+text: A table. To the transit fund, Governmental: ($400,000); Business-type: $400,000; Total: $0. To the debt service fund, Governmental: Eliminated; Total: 0. Effect, Governmental: ($400,000); Business-type: $400,000; Total: $0.
+table Transfer | Governmental | Business-type | Total
+- To the transit fund | ($400,000) | $400,000 | $0
+- To the debt service fund | Eliminated | | 0
+- (total) Effect | ($400,000) | $400,000 | __$0__
+[phone]
+table Transfer | Transit | Debt service
+- Governmental | ($400,000) | Eliminated
+- Business-type | 400,000 |
+- (total) Total | __$0__ | $0
+```
 
 </MultipleChoice>

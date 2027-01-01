@@ -3,7 +3,6 @@ number: 7.3
 title: Follow the card: // PCI DSS
 subtitle: One card number, and everything it can touch
 bear: coffee
-question: MCQ-ISC-00364
 ---
 
 ## Why is she looking at the music? (hook)
@@ -152,28 +151,6 @@ image courthouse 1:1 w=360
 ```
 
 So here's what to keep. [r1] It's a contract, and not a law. [r2] You can never keep what's in the chip or on the stripe, or the code, or the PIN. [r3] What's in scope is the systems with card data, and whatever's connected to them. [r4] Requirement 3 is for a number that's stored, and requirement 4 is for one that's moving. [r5] And whether you need an assessor is up to the card brands and your bank.
-
-## One from the book (question)
-
-Here's one from the chapter. Kodiak Outfitters does one thing right with its card numbers, and one thing wrong. Find the thing that's wrong, and ask where the number is when it happens. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The number is on its way when it goes wrong
-[left 40]
-table Where it is | Encrypted?
-- @t1 In the database | Yes
-- @t2 (hl@t2+0.8) On the internet | No
-[right]
-answers
-- @x1 Requirement 1, install and maintain network security controls ;; That's what gets through, not whether it can be read
-- @x2 Requirement 3, protect stored account data ;; It already does this one
-- @ok Requirement 4, protect cardholder data in transmission
-- @x3 Requirement 6, develop and maintain secure systems and software ;; That's safe code, and updates
-```
-
-[t1] In the database, the numbers are encrypted, and the keys are looked after. [x2] So requirement 3 is fine, even though it's the one with encryption written all over it. [t2] But the checkout page sends each number over the internet, and anybody on the way could read it. [ok] That's a number that's moving, so it's requirement 4. [x1] Requirement 1 is the firewall. It decides what gets through, but it doesn't make the number unreadable. [x3] And requirement 6 sounds right, because the page is software. But it's about writing safe code and keeping it up to date.
 
 ## Where to go next (outro)
 
