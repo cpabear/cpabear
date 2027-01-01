@@ -213,17 +213,6 @@ Bear Co.'s purchasing agent, who may spend up to \$10,000, contracts in Bear's n
 
 The agent had actual authority only for purchases up to \$10,000, so the \$18,000 contract did not bind Bear when it was signed. But the agent purported to act for Bear, and Bear later ratified: its president knew all the material facts and, instead of objecting, put the forklift to use for two months. Ratification may be implied from accepting the benefits of a contract, and it covers the entire transaction, so Bear is bound to pay the full \$18,000.
 
-```drawing
-id: FIG-REG-00486
-# Two months of use say yes to the whole price
-text: A timeline. The agent signs: $18,000, over the $10,000 limit. The president learns all the terms. Bear refuses: Too late. A period: Bear uses the forklift.
-timeline 0..10
-- 0 w=420 The agent signs ;; $18,000, over the $10,000 limit
-- 4 w=340 The president learns // all the terms
-- 9 w=300 Bear refuses ;; Too late
-- span green 4..9 Bear uses the forklift
-```
-
 </MultipleChoice>
 
 #### Timing and Effect of Ratification {/* #timing-and-effect-of-ratification */}
@@ -262,17 +251,6 @@ Without authority, an agent signs a contract in Panda Industries' name to buy a 
   > Ratification exists precisely to let a principal adopt an act that was unauthorized when it was done. The problem here is the timing, not the lack of authority.
 
 The agent had no authority, so the contract did not bind Panda when it was signed, and Polar was not bound either. A principal may ratify an unauthorized act, but the ratification must come before the third party withdraws. Polar withdrew on June 10, and Panda's ratification on June 12 came too late, even though Panda knew all the terms. No contract exists.
-
-```drawing
-id: FIG-REG-00487
-# Whoever acts first wins, and Polar acted first
-text: Questions in order. Did the agent sign in Panda's name? If no: Nothing to ratify. Did Panda know all the terms? If no: Panda could undo it. Did Polar withdraw before Panda ratified? If yes: No contract. At the end: Both are bound.
-fork
-- Did the agent sign in Panda's name? | No > Nothing to ratify
-- Did Panda know all the terms? | No > Panda could undo it
-- Did Polar withdraw before Panda ratified? | Yes > __No contract__
-- (end) Both are bound
-```
 
 </MultipleChoice>
 
@@ -523,16 +501,6 @@ With authority from Bear Co., Ivy contracts in her own name to buy 500 sacks of 
 
 Bear is an undisclosed principal, and Ivy had actual authority to buy the cocoa. The contract binds Bear, and Bear may enforce it against Polar. Ivy, who is a party to it, may enforce it too. Polar's wish not to deal with a competitor does not matter, because it got a contract with the person it chose. The answer could change if Polar had asked and Ivy had falsely said that she was buying for herself: Polar might then cancel the contract for fraud.
 
-```drawing
-id: FIG-REG-00492
-# A principal that nobody mentioned can still enforce
-text: Questions in order. Did Ivy have authority to buy? If no: Only Ivy has a contract. Did Polar ask, and did Ivy lie? If yes: Polar might cancel for fraud. At the end: Bear or Ivy may enforce it.
-fork
-- Did Ivy have authority to buy? | No > Only Ivy has a contract
-- Did Polar ask, and did Ivy lie? | Yes > Polar might cancel for fraud
-- (end) Bear or Ivy may enforce it
-```
-
 </MultipleChoice>
 
 #### When Nobody Is Bound {/* #when-nobody-is-bound */}
@@ -741,21 +709,6 @@ Panda Industries tells Lee, its warehouse security guard, never to use force. Wh
 
 An employer is liable for an employee's intentional torts committed within the scope of employment, including force used in doing the job the employee was hired for, even against the employer's instructions. Lee struck the stranger to protect Panda's warehouse, so Panda is liable for that injury, along with Lee. Lee punched the driver over a private debt that had nothing to do with his work, so that tort was outside the scope of employment, and only Lee is liable for it.
 
-```drawing
-id: FIG-REG-00496
-# The same guard, but two very different reasons
-text: A table. Why Lee used force, The stranger: To protect the warehouse; The driver: A gambling debt. Part of guarding?, The stranger: Yes; The driver: No. Who is liable?, The stranger: Panda and Lee; The driver: Lee only.
-table | The stranger | The driver
-- Why Lee used force | To protect the warehouse | A gambling debt
-- Part of guarding? | Yes | No
-- (total) Who is liable? | __Panda and Lee__ | Lee only
-[phone]
-table | Stranger | Driver
-- Why | To guard | A private debt
-- The job? | Yes | No
-- (total) Liable | __Panda, Lee__ | Lee only
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00108">
@@ -772,19 +725,6 @@ Ivy, an independent sales agent, sells forklifts for Bear Co. on commission and 
   > Ivy had authority to sell and describe the forklift, so Bear is liable for her statement about it, and Ivy is liable for her own fraud.
 
 A principal is liable for an agent's misrepresentations to a third party when the agent has actual or apparent authority to make statements on that subject. Ivy was authorized to sell Bear's forklifts, which includes describing their condition, so Bear is liable to Polar even though Ivy is an independent contractor and Bear knew nothing of the lie. Ivy is liable for her own fraud. Polar may rescind the purchase or recover damages.
-
-```drawing
-id: FIG-REG-00497
-# What makes Bear answer for the lie, and what does not
-text: It makes Bear liable: Ivy may sell its forklifts; So she may describe them. It does not help Bear: She sets her own hours; Bear knew nothing.
-buckets
-- It makes Bear liable
-  - Ivy may sell its forklifts
-  - So she may describe them
-- It does not help Bear
-  - She sets her own hours
-  - Bear knew nothing
-```
 
 </MultipleChoice>
 
@@ -892,19 +832,6 @@ Polar Co. hires Cub Roofing, an independent contractor, to replace its office ro
   > When the price is paid says nothing about who controls the work. Payment by the job points to an independent contractor.
 
 A principal is generally not liable for the torts of an independent contractor. One exception is a principal who keeps control over how the work is done. Choosing the color and the finish date, refusing to pay for a bad roof, and paying half in advance all concern the result or the price. Telling the crew where to stack the shingles is control over the work itself, so Polar could be liable to the car's owner together with Cub.
-
-```drawing
-id: FIG-REG-00499
-# Only one of these facts is control over the work
-text: The result or the price: Choosing the color; Setting a finish date; Paying half in advance. How the work is done: Telling the crew where to stack the shingles.
-buckets
-- The result or the price
-  - Choosing the color
-  - Setting a finish date
-  - Paying half in advance
-- How the work is done
-  - Telling the crew where // to stack the shingles
-```
 
 </MultipleChoice>
 
@@ -1077,23 +1004,6 @@ Bear Co. authorizes Sam, age 17, in writing to sell its snowboards at listed pri
 
 An agent's acts bind the principal, so only the principal must have capacity to enter the contract; a minor can serve as an agent. Bear, a corporation with full capacity, gave Sam express written authority to sell at its listed prices, and Sam sold at those prices. The contract binds Bear and Polar, and Sam's age gives Bear no way out.
 
-```drawing
-id: FIG-REG-00503
-# Sam's age would matter only if Sam were the seller
-text: A table. Role, Bear Co.: Principal; Sam: Agent. Bound by the contract?, Bear Co.: Yes; Sam: No. Has to have capacity?, Bear Co.: Yes; Sam: No. Has capacity?, Bear Co.: Yes; Sam: No, age 17.
-table | Bear Co. | Sam
-- Role | Principal | Agent
-- Bound by the contract? | Yes | No
-- Has to have capacity? | Yes | __No__
-- (total) Has capacity? | Yes | No, age 17
-[phone]
-table | Bear Co. | Sam, 17
-- Role | Principal | Agent
-- Bound? | Yes | No
-- Needs capacity? | Yes | __No__
-- (total) Has it? | Yes | No
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00114">
@@ -1139,17 +1049,6 @@ Bear Co. asks Dana, an equipment broker who works on commission, to find a buyer
 
 A principal must pay the agreed compensation or, when none was agreed, the reasonable value of the agent's services, and it must reimburse expenses the agent paid with authority. Dana is a professional broker who works for commissions, so she did not act for free. The reasonable value of her services is the customary 6% commission: 6% × \$200,000 = \$12,000. Bear also authorized the advertising, so it must reimburse the \$800. Bear owes \$12,000 + \$800 = \$12,800.
 
-```drawing
-id: FIG-REG-00505
-# With no agreed fee, custom sets the price
-text: Bars to compare. What Dana asks for: 10%: $20,000. What brokers in the area charge: 6%: $12,000. Bear also owes the $800 of ads that it authorized: $12,800.
-stack max=20000 What Dana asks for: 10%
-- (hatch) 20000 $20,000
-stack max=20000 What brokers in the area charge: 6%
-- green 12000 __$12,000__
-small Bear also owes the $800 of ads that it authorized: $12,800.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00116">
@@ -1193,21 +1092,6 @@ A Bear Co. driver runs a stop sign while making deliveries and injures a cyclist
   > This reverses the duty. A principal indemnifies an agent for losses from authorized acts, not for losses caused by the agent's own negligence.
 
 Under respondeat superior, Bear is liable for its driver's negligence within the scope of employment, and the driver remains liable for his own tort, so the cyclist could collect from either. Between Bear and the driver, however, the loss falls on the one at fault. A principal owes no indemnity for an agent's own negligence; instead, the agent must indemnify the principal that had to pay for the agent's wrong. Bear may recover the full \$60,000 from the driver.
-
-```drawing
-id: FIG-REG-00507
-# Bear pays first, but the loss ends with the driver
-text: A table. Pays the cyclist, Bear: ($60,000); The driver: $0. The driver repays Bear, Bear: 60,000; The driver: (60,000). Who bears the loss?, Bear: $0; The driver: ($60,000).
-table | Bear | The driver
-- Pays the cyclist | ($60,000) | $0
-- The driver repays Bear | 60,000 | (60,000)
-- (total) Who bears the loss? | $0 | __($60,000)__
-[phone]
-table | Bear | Driver
-- To the cyclist | ($60,000) | $0
-- Driver to Bear | 60,000 | (60,000)
-- (total) In the end | $0 | __($60,000)__
-```
 
 </MultipleChoice>
 

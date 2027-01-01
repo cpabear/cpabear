@@ -115,19 +115,6 @@ Ava, Ben, and Cal are partners in Grizzly Partners, which runs a restaurant. The
 
 A partner's act that is apparently for carrying on the partnership's business in the ordinary course binds the partnership, unless the partner lacked authority and the third party knew or had notice of that. Ben and Cal, a majority, objected, so Ava had no actual authority, but the produce seller did not know that, so Grizzly is bound on the produce contract. Selling the restaurant's building, guaranteeing a relative's loan, and opening a car wash are not apparently in the ordinary course of running a restaurant, so they bind Grizzly only if the other partners authorized them, and they did not.
 
-```drawing
-id: FIG-REG-00600
-# Only one of Ava's contracts looks like restaurant business
-text: Ordinary for a restaurant: A month's fresh produce. Not ordinary: Selling the building; Guaranteeing a relative's loan; Opening a car wash.
-buckets
-- Ordinary for a restaurant
-  - A month's fresh produce
-- Not ordinary
-  - Selling the building
-  - Guaranteeing a relative's loan
-  - Opening a car wash
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00200">
@@ -144,19 +131,6 @@ Grizzly Partners' agreement requires all partners' consent to any contract over 
   > This is the result when the third party has no notice of the limit. Polar knew of it, so Grizzly is not bound in the first place.
 
 Buying equipment for a restaurant is apparently in the ordinary course of Grizzly's business, so Ben's contract would normally bind the partnership. But partnership law makes an exception when the partner had no authority in the matter and the third party knew or had notice of that. The agreement denied Ben authority to sign a \$30,000 contract without consent, and Polar's sales manager had seen that clause, so Polar cannot hold Grizzly to the contract.
-
-```drawing
-id: FIG-REG-00601
-# What the seller knew decides who is bound
-text: A table. Has never seen the clause, Ordinary business?: Yes; Grizzly is: Bound. Has seen it, as Polar had, Ordinary business?: Yes; Grizzly is: Not bound.
-table The seller | Ordinary business? | Grizzly is
-- Has never seen the clause | Yes | Bound
-- Has seen it, as Polar had | Yes | __Not bound__
-[phone]
-table The seller | Ordinary? | Grizzly is
-- Never saw the clause | Yes | Bound
-- Saw it, like Polar | Yes | __Not bound__
-```
 
 </MultipleChoice>
 
@@ -361,20 +335,6 @@ Kodiak Partners LP is organized under a state law based on the Revised Uniform L
 
 A limited partner's liability is generally limited to the capital contributed. Under traditional limited partnership law, a limited partner who participates in the control of the business can be personally liable to third parties who transact business with the partnership reasonably believing, from the limited partner's conduct, that she is a general partner. Running daily operations and signing supplier contracts is exactly that kind of conduct. Advising the general partner, voting to remove a general partner, and working as an employee are expressly listed as acts that are not participating in control.
 
-```drawing
-id: FIG-REG-00605
-# What a limited partner can do without becoming liable
-text: Takes part in control: Running daily operations; Signing supplier contracts. Does not: Advising the general partner; Voting to remove a general partner; Working as an employee.
-buckets
-- Takes part in control
-  - Running daily operations
-  - Signing supplier contracts
-- Does not
-  - Advising the general partner
-  - Voting to remove a general partner
-  - Working as an employee
-```
-
 </MultipleChoice>
 
 ### Profits, Losses, and Distributions {/* #profits-losses-and-distributions */}
@@ -507,21 +467,6 @@ Ann, Bo, and Cy are the partners in Kodiak Partners LLP, a CPA firm. Dee, a staf
 
 In an LLP, the firm's assets are exposed to every claim against it, but a partner is not personally liable for the negligence of other partners or of employees the partner does not supervise. Each person remains liable for his or her own negligence, which for a partner includes careless supervision of those he or she directly supervises (and many states keep a partner liable for those under the partner's direct supervision and control even without careless supervision). Dee committed the negligence and Bo supervised her carelessly, so both are personally liable for the \$300,000 the firm cannot pay. Ann and Cy, who had no part in the audit, are not.
 
-```drawing
-id: FIG-REG-00608
-# Dee's mistake and Bo's are their own
-text: A table. Dee, Part in the audit: Did it negligently; Owes personally?: Yes. Bo, Part in the audit: Supervised Dee carelessly; Owes personally?: Yes. Ann and Cy, Part in the audit: None; Owes personally?: No.
-table Who | Part in the audit | Owes personally?
-- Dee | Did it negligently | __Yes__
-- Bo | Supervised Dee carelessly | __Yes__
-- Ann and Cy | None | No
-[phone]
-table Who | In the audit | Owes?
-- Dee | Negligent | __Yes__
-- Bo | Supervised badly | __Yes__
-- Ann, Cy | No part | No
-```
-
 </MultipleChoice>
 
 ---
@@ -572,23 +517,6 @@ Before Polar Co. was incorporated, its promoter signed a two-year lease for offi
   > The promoter is personally liable on contracts signed before incorporation, and the corporation can become liable by adopting them.
 
 A promoter who signs a contract for a corporation that does not yet exist is personally liable on it. The corporation becomes liable only if it adopts the contract after it is formed, expressly or by accepting its benefits, as Polar did. Adoption adds the corporation as a liable party but does not release the promoter; that takes a novation, in which the other party agrees to substitute the corporation. Without one, the landlord can recover from either Polar or the promoter.
-
-```drawing
-id: FIG-REG-00609
-# Adopting the lease adds Polar, and frees no one
-text: A table. Signed the lease, The promoter: Yes; Polar Co.: No, it did not exist yet. Adopted it later, Polar Co.: Yes. Released by the landlord, The promoter: No; Polar Co.: No. Liable for the rent, The promoter: Yes; Polar Co.: Yes.
-table | The promoter | Polar Co.
-- Signed the lease | Yes | No, it did not exist yet
-- Adopted it later | | Yes
-- Released by the landlord | __No__ | No
-- (total) Liable for the rent | Yes | Yes
-[phone]
-table | Promoter | Polar
-- Signed it | Yes | No
-- Adopted it | | Yes
-- Released | __No__ | No
-- (total) Liable | Yes | Yes
-```
 
 </MultipleChoice>
 
@@ -711,23 +639,6 @@ Lee owns shares of Polar Co. Which of the following claims would Lee have to bri
 
 The test is who was injured. A derivative suit enforces a claim that belongs to the corporation, such as a claim against an officer who took its money, and any recovery goes to the corporation. A direct suit enforces the shareholder's own rights, such as the rights to inspect records, to vote, and to receive a declared dividend. Only the CEO's taking of company funds harmed Polar rather than Lee personally.
 
-```drawing
-id: FIG-REG-00611
-# Only one of these wrongs was done to Polar itself
-text: A table. No chance to inspect the records, Who was hurt: Lee; Suit: Direct. No chance to vote, Who was hurt: Lee; Suit: Direct. A declared dividend was not paid, Who was hurt: Lee; Suit: Direct. The CEO took $300,000, Who was hurt: Polar; Suit: Derivative.
-table What went wrong | Who was hurt | Suit
-- No chance to inspect the records | Lee | Direct
-- No chance to vote | Lee | Direct
-- A declared dividend was not paid | Lee | Direct
-- The CEO took $300,000 | __Polar__ | Derivative
-[phone]
-table The wrong | Who was hurt | Suit
-- No records | Lee | Direct
-- No vote | Lee | Direct
-- No dividend | Lee | Direct
-- CEO took cash | __Polar__ | Derivative
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00211">
@@ -744,18 +655,6 @@ Ivy owns 25% of the shares of Grizzly Inc. Grizzly's CEO steered a contract to a
   > This pays the recovery to the shareholder who sued. In a derivative suit, the recovery belongs to the corporation whose claim was enforced.
 
 In a derivative suit, a shareholder enforces a claim that belongs to the corporation, so any recovery goes to the corporation, not to the shareholder who sued or to the shareholders in proportion to their holdings. The CEO's self-dealing injured Grizzly, and the \$200,000 judgment is paid to Grizzly. Ivy benefits only indirectly, because the recovery adds to the value of Grizzly and so of her shares. If the suit substantially benefited Grizzly, the court may order Grizzly to pay Ivy's reasonable expenses, including attorney's fees, but those are not part of the judgment.
-
-```drawing
-id: FIG-REG-00612
-# The whole judgment goes to Grizzly, whoever sued
-text: Bars to compare. Paid by the CEO: $200,000: $200,000 (to Grizzly). Ivy's 25% of it: not paid to her: $50,000. The drop in her shares: not paid to her: $40,000.
-stack max=200000 Paid by the CEO: $200,000
-- green 200000 __$200,000__ ;; To Grizzly
-stack max=200000 Ivy's 25% of it: not paid to her
-- (hatch) 50000 $50,000
-stack max=200000 The drop in her shares: not paid to her
-- (hatch) 40000 $40,000
-```
 
 </MultipleChoice>
 
@@ -783,19 +682,6 @@ A supplier that Polar Co. cannot pay asks a court to hold Polar's shareholders p
   > An S election is a federal tax choice. Under state law, an S corporation is an ordinary corporation, and its shareholders keep limited liability.
 
 Shareholders are generally liable only to the extent of their investment. A court pierces the corporate veil when the corporation is a mere alter ego of its owners, when formalities are ignored and funds are commingled, when it was inadequately capitalized from the start, or when the corporate form is used to commit fraud. Paying personal bills from the corporate account is commingling. A one-person corporation, an unprofitable business, and an S election are all consistent with limited liability.
-
-```drawing
-id: FIG-REG-00613
-# Only one of these treats Polar as the owners' pocket
-text: A reason to pierce the veil: Personal bills paid from Polar's account. Normal for a corporation: A single shareholder; Three years of losses; An S election.
-buckets
-- A reason to pierce the veil
-  - Personal bills paid // from Polar's account
-- Normal for a corporation
-  - A single shareholder
-  - Three years of losses
-  - An S election
-```
 
 </MultipleChoice>
 
@@ -825,17 +711,6 @@ Bear Co. is an S corporation with 40 shareholders, all of them individuals who a
   > A partnership is not an eligible S corporation shareholder, so the sale terminates the election.
 
 An S corporation may have no more than 100 shareholders, and they must be individuals who are U.S. citizens or residents, estates, certain trusts, or certain tax-exempt organizations. It may have only one class of stock, although shares may differ in voting rights. Nonvoting common stock with the same economic rights, a resident alien shareholder, and an estate all fit within these rules. A partnership does not, so selling shares to one would end Bear's S election.
-
-```drawing
-id: FIG-REG-00614
-# Three of these changes fit, and one ends the election
-text: A table. Nonvoting stock, with the same distributions: Yes. Shares sold to a resident who is not a citizen: Yes. Shares passing to an estate: Yes. Shares sold to a partnership: No.
-table The change | S corporation?
-- Nonvoting stock, with the same distributions | Yes
-- Shares sold to a resident who is not a citizen | Yes
-- Shares passing to an estate | Yes
-- Shares sold to a partnership | __No__
-```
 
 </MultipleChoice>
 
@@ -1142,15 +1017,6 @@ Ann and Bea open a food truck together. They never sign an agreement or file any
 
 A general partnership is an association of two or more persons carrying on a business as co-owners for profit, and it can be formed by conduct, with no filing or written agreement. Ann and Bea co-own the business, run it together, and share its profits, so they are general partners. Partners are jointly and severally liable for partnership obligations, with unlimited personal liability, and the supplier must generally look first to the partnership's assets. Those cover only \$4,000 of the \$18,000, so the supplier may collect the remaining \$14,000 from either partner. How the partners then share that loss between themselves is a separate matter.
 
-```drawing
-id: FIG-REG-00619
-# The rest of the debt reaches the partners' own pockets
-text: A bar. Owed to the supplier: $18,000: $4,000 (the business's assets) and $14,000 (ann or Bea, personally).
-stack max=18000 Owed to the supplier: $18,000
-- gray 4000 $4,000 ;; The business's assets
-- green 14000 __$14,000__ ;; Ann or Bea, personally
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00219">
@@ -1201,23 +1067,6 @@ Salmon Entertainment LLC is manager-managed, and its operating agreement is sile
   > The managers of a manager-managed LLC owe it fiduciary duties, including loyalty. Steering the LLC's business to a company Hal owns is self-dealing.
 
 In a manager-managed LLC, fiduciary duties are owed by the managers; in a member-managed LLC, by the members. Hal is a manager, and the duty of loyalty requires him to put Salmon's interests first and avoid self-dealing and taking its business opportunities, so steering a Salmon contract to his own company breaches it. Ivy is a member but not a manager, so she owes Salmon no fiduciary duty just because she is a member, and opening a competing business does not breach one.
-
-```drawing
-id: FIG-REG-00621
-# The manager owes Salmon loyalty, and the member does not
-text: A table. Role, Hal: Manager; Ivy: Member only. Owes a fiduciary duty?, Hal: Yes; Ivy: No. What happened, Hal: Took a Salmon booking; Ivy: Opened a competitor. Breach?, Hal: Yes; Ivy: No.
-table | Hal | Ivy
-- Role | Manager | Member only
-- Owes a fiduciary duty? | Yes | __No__
-- What happened | Took a Salmon booking | Opened a competitor
-- (total) Breach? | Yes | No
-[phone]
-table | Hal | Ivy
-- Role | Manager | Member
-- Owes a duty? | Yes | __No__
-- Did what? | Took a booking | Competed
-- (total) Breach? | Yes | No
-```
 
 </MultipleChoice>
 
@@ -1332,15 +1181,5 @@ After a 20-minute meeting, Panda Industries' directors, none with an interest in
   > The directors may be liable, but a derivative suit enforces Panda's claim. The recovery goes to the corporation, not to the shareholder who brought the suit.
 
 The business judgment rule protects decisions made in good faith, on an informed basis, and in the honest belief that they serve the corporation. Panda's directors had no conflict, but they approved a major sale without reading the agreement, valuing the division, or asking questions, so the decision was not informed, and they may be liable for breaching the duty of care. The harm fell on Panda, which sold the division for about \$20 million less than it was worth, so the claim is Panda's, and any recovery in the derivative suit is paid to Panda.
-
-```drawing
-id: FIG-REG-00625
-# The missing $20 million was Panda's, not the shareholder's
-text: A bar. What the division was worth: about $60 million: $40 million (what the buyer paid) and $20 million (Panda's loss). Nobody read the agreement or asked for a valuation first.
-stack max=60 What the division was worth: about $60 million
-- gray 40 $40 million ;; What the buyer paid
-- green 20 $20 million ;; __Panda's loss__
-small Nobody read the agreement or asked for a valuation first.
-```
 
 </MultipleChoice>

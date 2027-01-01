@@ -222,17 +222,6 @@ In 2023, Nadia transferred \$25,000 to her brother, who planned to open a bakery
 
 The deduction depends on whether both sides intended a real debt when the money changed hands. The courts presume that a transfer between family members is a gift, so Nadia has to prove otherwise. A note from the time of the transfer, interest, and payments under the note are strong evidence of a loan. A note written afterward is weak evidence, a bank record does not show intent, and a letter that forgives the balance points to a gift.
 
-```drawing
-id: FIG-REG-00308
-# What they did in 2023 says the most
-text: A timeline. 2023: Money, a note, interest. 2025: Forgiving it looks like a gift. 2026: A new note proves little. A period: Payments under the note.
-timeline 2023..2026
-- 2023 w=400 __2023__ ;; Money, a note, interest
-- 2025 w=400 2025 ;; Forgiving it looks like a gift
-- 2026 w=400 2026 ;; A new note proves little
-- span green 2023..2025 Payments under the note
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01449">
@@ -287,23 +276,6 @@ In 2026, four individuals each hold a signed note that becomes wholly worthless.
   > The main reason for the loan was the lender's own business, so it is a business bad debt, and the loss is ordinary.
 
 A bad debt is a business bad debt only if a trade or business was the dominant reason for the loan. The sole proprietor lent to keep a business supplied, so the loss is ordinary and has no \$3,000 limit. The investor and the retiree have nonbusiness bad debts, which are short-term capital losses. The engineer's reason was her job, which counts as a business, but an employee's business bad debt is a miscellaneous itemized deduction, and individuals can no longer take those.
-
-```drawing
-id: FIG-REG-00310
-# The main reason for the loan decides
-text: A table. Sole proprietor, Mainly to: Keep goods coming; Loss: Ordinary. Investor, Mainly to: Protect an investment; Loss: Short-term capital. Retiree, Mainly to: Earn interest; Loss: Short-term capital. Engineer, Mainly to: Keep a job; Loss: Not deductible.
-table Who lent | Mainly to | Loss
-- Sole proprietor | Keep goods coming | __Ordinary__
-- Investor | Protect an investment | Short-term capital
-- Retiree | Earn interest | Short-term capital
-- Engineer | Keep a job | Not deductible
-[phone]
-table Who lent | Reason | Loss
-- Proprietor | Supplies | __Ordinary__
-- Investor | His stock | Capital
-- Retiree | Interest | Capital
-- Engineer | Her job | None
-```
 
 </MultipleChoice>
 
@@ -542,21 +514,6 @@ What amounts of her net gain are taxed at maximum rates of 25% and 28%, respecti
 
 Netting within each group gives a net short-term gain of \$8,000, a 28% group gain of \$20,000, a 25% group gain of \$15,000, and a 0/15/20% group loss of \$30,000. A net loss in the 0/15/20% group offsets the 28% group first, eliminating it, and the remaining \$10,000 offsets the 25% group, leaving \$5,000. The \$8,000 net short-term gain is not a loss, so it does not enter the long-term netting; it is taxed at ordinary rates. Priya has \$5,000 taxed at up to 25% and nothing at 28%.
 
-```drawing
-id: FIG-REG-00314
-# The loss wipes out the highest-taxed gain first
-text: A table. 28%, coins, Gain: $20,000; Canceled: $20,000; Taxed: $0. 25%, building, Gain: 15,000; Canceled: 10,000; Taxed: 5,000. Long-term, Gain: $35,000; Canceled: $30,000; Taxed: $5,000.
-table Top rate | Gain | Canceled | Taxed
-- 28%, coins | $20,000 | $20,000 | $0
-- 25%, building | 15,000 | 10,000 | __5,000__
-- (total) Long-term | $35,000 | $30,000 | $5,000
-[phone]
-table Top rate | Gain | Taxed
-- 28%, coins | $20,000 | $0
-- 25%, building | 15,000 | __5,000__
-- (total) After the loss | $35,000 | $5,000
-```
-
 </MultipleChoice>
 
 ### The \$3,000 Loss Limit and Carryforwards {/* #the-3000-loss-limit-and-carryforwards */}
@@ -650,16 +607,6 @@ What are Quinn's short-term and long-term capital loss carryforwards to next yea
   > This carries both net losses forward in full. The \$3,000 deducted against ordinary income this year reduces the carryforward.
 
 The short-term items net to a \$5,000 loss (\$2,000 - \$7,000) and the long-term items to a \$4,000 loss (\$1,000 - \$5,000), a net capital loss of \$9,000. Quinn deducts \$3,000 against ordinary income, and that deduction comes out of the short-term loss first, leaving \$5,000 - \$3,000 = \$2,000. None of the long-term loss is used. Quinn carries forward a \$2,000 short-term capital loss and a \$4,000 long-term capital loss, and neither expires.
-
-```drawing
-id: FIG-REG-00316
-# The $3,000 comes out of the short-term side
-text: A table. Net loss, Short-term: $5,000; Long-term: $4,000. Deducted, Short-term: (3,000); Long-term: 0. Carried, Short-term: $2,000; Long-term: $4,000.
-table | Short-term | Long-term
-- Net loss | $5,000 | $4,000
-- Deducted | (3,000) | 0
-- (total) Carried | $2,000 | $4,000
-```
 
 </MultipleChoice>
 
@@ -947,15 +894,6 @@ In 2021, Greta paid \$60,000 for newly issued stock of Sun Bear Co., which is Se
   > This treats the \$20,000 as Section 1244 stock because the total is under \$100,000. Money added without new shares raises basis, but that part of the basis does not qualify.
 
 Greta's basis is \$60,000 + \$20,000 = \$80,000, and all of it is lost. Section 1244 covers stock issued for money or property, and she received no stock for the \$20,000, so the loss on that part of her basis is a capital loss. The other \$60,000 is within the \$100,000 limit for a joint return, so it is an ordinary loss in full.
-
-```drawing
-id: FIG-REG-00324
-# Only the first $60,000 bought shares
-text: A bar. Greta's basis, all of it lost: $80,000: $60,000 (paid for new stock: ordinary) and $20,000 (no new shares: capital).
-stack max=80000 Greta's basis, all of it lost: $80,000
-- green 60000 $60,000 ;; Paid for new stock: ordinary
-- gray 20000 $20,000 ;; No new shares: capital
-```
 
 </MultipleChoice>
 
@@ -1264,15 +1202,6 @@ In 2026, Logan, who is single, sells the home he has owned and used as his princ
 
 Logan owned the home and used it as his principal residence for more than 2 of the 5 years before the sale, so he qualifies for the \$250,000 exclusion. Because the office was part of the house, the gain is not split between business and personal use. The only gain he cannot exclude is the \$20,000 equal to the depreciation he claimed after May 6, 1997, which is taxed as unrecaptured Section 1250 gain at up to 25%. He excludes the other \$130,000.
 
-```drawing
-id: FIG-REG-00330
-# The office gives back only its depreciation
-text: A bar. Logan's gain: $150,000: $130,000 (excluded, office and all) and $20,000 (taxed).
-stack max=150000 Logan's gain: $150,000
-- gray 130000 $130,000 ;; Excluded, office and all
-- green 20000 __$20,000__ ;; Taxed
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00303">
@@ -1474,17 +1403,6 @@ During the current year, Marcus sells shares of four different stocks at a loss,
 
 The related-party loss rule disallows losses on sales between related parties: family members (spouse, siblings, ancestors, and lineal descendants) and an individual and a corporation more than 50% owned by that individual, among others. In-laws are not on the list, so the sale to Marcus's brother-in-law produces a deductible loss. The wash sale rule separately disallows the loss on shares bought back within 30 days, deferring it through the basis of the new shares.
 
-```drawing
-id: FIG-REG-00333
-# A brother-in-law is no relative here
-text: Questions in order. Is the buyer a sibling, spouse, parent, or child? If yes: Disallowed. Is it a corporation he owns more than 50% of? If yes: Disallowed. Does he buy the shares back within 30 days? If yes: A wash sale. At the end: Deductible, as for his wife's brother.
-fork
-- Is the buyer a sibling, spouse, parent, or child? | Yes > Disallowed
-- Is it a corporation he owns more than 50% of? | Yes > Disallowed
-- Does he buy the shares back within 30 days? | Yes > A wash sale
-- (end) Deductible, as for his wife's brother
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00306">
@@ -1539,18 +1457,6 @@ During the current year, Taylor, who is single, sold three assets, each held for
 
 The car loss is nondeductible because the car is personal-use property, but the boat gain is a taxable capital gain. Netting the capital items gives \$4,000 - \$9,000 = a \$5,000 net long-term capital loss. Taylor deducts \$3,000 against ordinary income and carries the remaining \$2,000 forward as a long-term capital loss, with no expiration.
 
-```drawing
-id: FIG-REG-00335
-# The car's loss never enters the netting
-text: Bars to compare. The car: a $12,000 loss: Personal use: not deductible. The stock: a $9,000 loss: $4,000 (cancels the boat's gain), $3,000 (deducted) and $2,000 (carried).
-stack max=12000 The car: a $12,000 loss
-- (hatch) 12000 Personal use: not deductible
-stack max=12000 The stock: a $9,000 loss
-- gray 4000 $4,000 ;; Cancels the boat's gain
-- gray 3000 $3,000 ;; Deducted
-- green 2000 __$2,000__ ;; Carried
-```
-
 </MultipleChoice>
 
 ---
@@ -1590,19 +1496,6 @@ Drew bought a rental house for \$200,000 and later added a \$30,000 deck. He has
 
 The amount realized is the \$120,000 of cash plus the \$140,000 mortgage the buyer takes the house subject to, less the \$15,000 of selling expenses, or \$245,000. The adjusted basis is the \$200,000 cost, plus the \$30,000 deck, less the \$45,000 of depreciation, or \$185,000. Drew's realized gain is \$245,000 - \$185,000 = \$60,000.
 
-```drawing
-id: FIG-REG-00336
-# The mortgage is part of what the buyer pays
-text: Bars to compare. What Drew gets: $260,000: $120,000 (cash) and $140,000 (mortgage the buyer takes over). What it covers: $185,000 (adjusted basis), $60,000 (gain) and $15,000 (costs).
-stack max=260000 What Drew gets: $260,000
-- gray 120000 $120,000 ;; Cash
-- dark 140000 $140,000 ;; Mortgage the buyer takes over
-stack max=260000 What it covers
-- gray 185000 $185,000 ;; Adjusted basis
-- green 60000 __$60,000__ ;; Gain
-- gray 15000 $15,000 ;; Costs
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00309">
@@ -1619,16 +1512,6 @@ Jesse, who is single, bought bitcoin as an investment in July 2025. In March 202
   > This deducts the whole net capital loss. An individual may deduct only \$3,000 of a net capital loss against ordinary income each year.
 
 Bitcoin is a digital asset, not a security, so the wash sale rule does not disallow the loss even though Jesse bought it back 5 days later. He held the bitcoin about 8 months, so the \$14,000 loss is short-term. Netting it against the \$4,000 long-term gain leaves a \$10,000 net capital loss. Jesse deducts \$3,000 against ordinary income for 2026 and carries the other \$7,000 forward as a short-term capital loss.
-
-```drawing
-id: FIG-REG-00337
-# The bitcoin loss counts, even 5 days later
-text: A bar. The short-term loss on bitcoin: $14,000: $4,000 (cancels the stock gain), $3,000 (deducted) and $7,000 (carried forward).
-stack max=14000 The short-term loss on bitcoin: $14,000
-- gray 4000 $4,000 ;; Cancels the stock gain
-- green 3000 __$3,000__ ;; Deducted
-- (hatch) 7000 $7,000 ;; Carried forward
-```
 
 </MultipleChoice>
 
@@ -1707,22 +1590,6 @@ Chris bought a house for \$340,000 in 2019, added a \$60,000 kitchen in 2021, an
   > This allows only the \$250,000 exclusion because Kim does not own the house. For the \$500,000 joint exclusion, either spouse may meet the ownership test, but both must meet the use test.
 
 The amount realized is \$1,000,000 - \$40,000 = \$960,000, and the adjusted basis is \$340,000 + \$60,000 = \$400,000, so the realized gain is \$560,000. On a joint return, either spouse may meet the ownership test, and Chris has owned the house for more than 2 years. Both spouses must meet the use test, and both lived in the house as their principal residence for more than 2 of the 5 years before the sale. They exclude \$500,000 and recognize \$60,000 as a long-term capital gain.
-
-```drawing
-id: FIG-REG-00340
-# One owner is enough, but both must live there
-text: A table. Owned the house, Chris: Yes; Kim: No, and that is fine. Lived in the house, Chris: Yes; Kim: Yes. Together they exclude, Chris: $500,000. The other $60,000 of their $560,000 gain is taxed.
-table 2 of the last 5 years | Chris | Kim
-- Owned the house | Yes | No, and that is fine
-- Lived in the house | Yes | Yes
-- (total) Together they exclude | $500,000 |
-small The other $60,000 of their $560,000 gain is taxed.
-[phone]
-table 2 of 5 years | Chris | Kim
-- Owned it | Yes | Not needed
-- Lived in it | Yes | Yes
-small Together they exclude $500,000 of the $560,000 gain.
-```
 
 </MultipleChoice>
 

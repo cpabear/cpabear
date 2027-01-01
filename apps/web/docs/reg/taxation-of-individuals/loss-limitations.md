@@ -195,19 +195,6 @@ Eli has a 25% interest in Panda Partners, a general partnership, and works full 
 
 A partner's basis includes his share of all partnership liabilities, recourse and nonrecourse: \$10,000 + 25% × \$60,000 + 25% × \$20,000 = \$30,000. Eli may deduct \$30,000 of the loss as far as the basis limit goes, and the other \$20,000 is suspended until he has new basis. The next hurdle then trims the \$30,000: his share of the nonrecourse loan is not at risk, so only \$25,000 clears the at-risk rules.
 
-```drawing
-id: FIG-REG-00345
-# His share of both loans counts as basis
-text: Bars to compare. Eli's basis: $30,000: $10,000 (before loans), $15,000 (bank loan, 25%) and $5,000 (equipment loan, 25%). Eli's share of the loss: $50,000: $30,000 (within basis) and $20,000 (suspended).
-stack max=50000 Eli's basis: $30,000
-- gray 10000 $10,000 ;; Before loans
-- dark 15000 $15,000 ;; Bank loan, 25%
-- dark 5000 $5,000 ;; Equipment loan, 25%
-stack max=50000 Eli's share of the loss: $50,000
-- gray 30000 $30,000 ;; Within basis
-- green 20000 __$20,000__ ;; Suspended
-```
-
 </MultipleChoice>
 
 ### Hurdle 2: At Risk {/* #hurdle-2-at-risk-465 */}
@@ -800,23 +787,6 @@ Four taxpayers each have a net loss from an activity for 2026. Which of the foll
 
 An activity is presumed to be engaged in for profit if it shows a profit in 3 of the last 5 years, or 2 of the last 7 for breeding, training, showing, or racing horses. Only Ana meets a test. The others may still prove a profit motive under the nine factors, but they have to make that case without the presumption, and the IRS may rebut even a presumption with contrary facts.
 
-```drawing
-id: FIG-REG-00357
-# Only horses have the easier test
-text: A table. Ana, horses, Profit years: 2 of the last 7; Needs: 2 of 7. Ben, dogs, Profit years: 2 of the last 7; Needs: 3 of 5. Cal, photographs, Profit years: 2 of the last 5; Needs: 3 of 5. Dee, furniture, Profit years: None; Needs: 3 of 5.
-table Who | Profit years | Needs
-- Ana, horses | 2 of the last 7 | __2 of 7__
-- Ben, dogs | 2 of the last 7 | 3 of 5
-- Cal, photographs | 2 of the last 5 | 3 of 5
-- Dee, furniture | None | 3 of 5
-[phone]
-table Who | Profits | Needs
-- Ana, horses | 2 of 7 | __2 of 7__
-- Ben, dogs | 2 of 7 | 3 of 5
-- Cal, photos | 2 of 5 | 3 of 5
-- Dee, furniture | None | 3 of 5
-```
-
 </MultipleChoice>
 
 ### A Hobby's Income and Costs on the Return {/* #a-hobbys-income-and-costs-on-the-return */}
@@ -935,19 +905,6 @@ On December 20, 2026, Casey sells 100 shares of Grizzly Inc. stock for \$8,000. 
 
 Casey's \$3,000 loss (\$11,000 of basis less \$8,000 of proceeds) is a wash sale, because Casey bought substantially identical stock within 30 days after the sale. The window ignores the year-end, so the 2026 loss is disallowed even though the purchase is in 2027. The disallowed loss is added to the cost of the replacement shares, \$8,500 + \$3,000 = \$11,500, and their holding period includes the time Casey held the shares sold, so they are already long-term.
 
-```drawing
-id: FIG-REG-00360
-# The 30 days run on past December 31
-text: A timeline. December 20: Sold at a $3,000 loss. December 31. January 10: Bought for $8,500. January 19. A period: 30 days after the sale. New basis: $8,500 + $3,000 = $11,500.
-timeline -2..32 pad=40
-- 0 w=340 December 20 ;; Sold at a $3,000 loss
-- 11 w=340 December 31
-- 21 w=340 __January 10__ ;; Bought for $8,500
-- 30 w=340 January 19
-- span gray 0..30 30 days after the sale
-small New basis: $8,500 + $3,000 = $11,500
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00536">
@@ -964,23 +921,6 @@ Each of the following taxpayers, none of them a dealer, sold an asset at a loss 
   > The wash sale rule applies to stock or securities. Under current law it does not reach a digital asset such as bitcoin that is not a security.
 
 A loss on stock or securities is disallowed when the taxpayer acquires substantially identical stock or securities within 30 days before or after the sale, whatever the tax year of the purchase. Ann, Ben, and Cal all did so; their losses are added to the basis of the replacement shares or bond. No statute or guidance extends the rule to digital assets that are not securities, so Dee deducts the bitcoin loss even though she bought back right away.
-
-```drawing
-id: FIG-REG-00361
-# A wash sale needs a security
-text: A table. Ann, stock, Bought the same: 20 days before; Loss: Disallowed. Ben, stock, Bought the same: 8 days after, in January; Loss: Disallowed. Cal, a bond, Bought the same: 10 days after; Loss: Disallowed. Dee, bitcoin, Bought the same: The next day; Loss: Deductible.
-table Who sold | Bought the same | Loss
-- Ann, stock | 20 days before | Disallowed
-- Ben, stock | 8 days after, in January | Disallowed
-- Cal, a bond | 10 days after | Disallowed
-- Dee, __bitcoin__ | The next day | __Deductible__
-[phone]
-table Who sold | Bought again | Loss
-- Ann, stock | 20 days before | No
-- Ben, stock | 8 days after | No
-- Cal, a bond | 10 days after | No
-- Dee, bitcoin | The next day | __Yes__
-```
 
 </MultipleChoice>
 
@@ -1177,23 +1117,6 @@ In 2026, Hope rents her lake cabin at a fair rental for 90 days, receiving \$13,
 
 Hope's 30 days of personal use exceed the greater of 14 days or 9 days (10% of 90), so she used the cabin as a residence, and because she rented it for 15 days or more, the rent is included and the rental expenses are deductible only up to it. In order, she deducts the \$4,000 of interest and taxes and the \$6,500 of operating expenses, which leaves \$3,000 of rental income for depreciation. She deducts \$13,500 in all, and the other \$2,000 of depreciation carries forward to 2027, where it will again be limited by that year's rental income.
 
-```drawing
-id: FIG-REG-00366
-# The $13,500 of rent runs out at depreciation
-text: A table. Interest and taxes, Cost: $4,000; Deducted: $4,000; Carried: $0. Utilities and upkeep, Cost: 6,500; Deducted: 6,500; Carried: 0. Depreciation, Cost: 5,000; Deducted: 3,000; Carried: 2,000. Total, Cost: $15,500; Deducted: $13,500; Carried: $2,000.
-table In this order | Cost | Deducted | Carried
-- Interest and taxes | $4,000 | $4,000 | $0
-- Utilities and upkeep | 6,500 | 6,500 | 0
-- Depreciation | 5,000 | 3,000 | __2,000__
-- (total) Total | $15,500 | $13,500 | $2,000
-[phone]
-table In this order | Deducted | Carried
-- Interest, taxes | $4,000 | $0
-- Operating | 6,500 | 0
-- Depreciation | 3,000 | __2,000__
-- (total) Total | $13,500 | $2,000
-```
-
 </MultipleChoice>
 
 #### Counting the Days of Use {/* #counting-the-days-of-use */}
@@ -1378,19 +1301,6 @@ In 2026, Uma rents her beach condominium at a fair rental for 100 days, for \$15
   > This is the full rental share of the depreciation. Uma used the condominium as a residence, so her deductions stop at the rent.
 
 Uma's 25 days of personal use exceed the greater of 14 days or 10 days (10% of 100), so she used the condominium as a residence, and her rental deductions stop at the \$15,000 of rent. The rental share is rental days over the days used, 100 / (100 + 25) = 80%. In order: interest and taxes, 80% × \$10,000 = \$8,000; operating costs, 80% × \$6,000 = \$4,800; then depreciation, 80% × \$9,000 = \$7,200, of which only \$15,000 - \$8,000 - \$4,800 = \$2,200 fits. The other \$5,000 carries forward.
-
-```drawing
-id: FIG-REG-00370
-# Depreciation gets only the rent that is left
-text: Bars to compare. The rent: $15,000: $8,000 (interest and taxes, 80%), $4,800 (operating costs, 80%) and $2,200 (left). The rental share of depreciation: $7,200: $2,200 (deducted) and $5,000 (carried forward).
-stack max=15000 The rent: $15,000
-- gray 8000 $8,000 ;; Interest and taxes, 80%
-- gray 4800 $4,800 ;; Operating costs, 80%
-- green 2200 __$2,200__ ;; Left
-stack max=15000 The rental share of depreciation: $7,200
-- green 2200 $2,200 ;; Deducted
-- (hatch) 5000 $5,000 ;; Carried forward
-```
 
 </MultipleChoice>
 
@@ -1623,19 +1533,6 @@ In 2026, Tai, who files single, has a \$90,000 loss from his sole proprietorship
 
 Tai's taxable income is \$25,000 + \$4,000 + \$2,000 - \$90,000 - \$16,100, a negative \$75,100. Nonbusiness deductions are allowed only up to nonbusiness income: the \$16,100 standard deduction exceeds the \$6,000 of interest and dividends by \$10,100, which is added back. The NOL is \$75,100 - \$10,100 = \$65,000, the same as the business loss less the wages, which count as business income. It carries forward indefinitely, subject to the 80% limit.
 
-```drawing
-id: FIG-REG-00376
-# Only the business side can make an NOL
-text: Bars to compare. The standard deduction: $16,100: $6,000 (covers interest and dividends). The business loss: $90,000: $25,000 (used by wages) and $65,000 (NOL). Dotted: $10,100 of the standard deduction, left out of the NOL.
-stack max=90000 The standard deduction: $16,100
-- gray 6000 $6,000 ;; Covers interest and dividends
-- (hatch) 10100
-stack max=90000 The business loss: $90,000
-- gray 25000 $25,000 ;; Used by wages
-- green 65000 __$65,000__ ;; NOL
-small Dotted: $10,100 of the standard deduction, left out of the NOL.
-```
-
 </MultipleChoice>
 
 #### Business and Nonbusiness Items {/* #business-and-nonbusiness-items */}
@@ -1663,21 +1560,6 @@ In 2026, Yara has a profit from her sole proprietorship and a much larger loss f
   > A loss from a business, including a share of an S corporation's, is a business deduction. It is what creates the net operating loss.
 
 An individual's NOL is meant to hold business losses only, so nonbusiness deductions count only up to nonbusiness income, such as interest, dividends, and pensions. The standard deduction, most itemized deductions, and contributions to an IRA, an HSA, or one's own self-employed retirement plan are nonbusiness. Half of self-employment tax, self-employed health insurance, and losses from a business or a rental are business deductions, which count in full.
-
-```drawing
-id: FIG-REG-00377
-# What may add to an NOL, and what may not
-text: Counts in full: S corporation loss; Her health insurance; Half of self-employment tax. Only up to nonbusiness income: Her retirement plan; IRA and HSA contributions; The standard deduction.
-buckets
-- Counts in full
-  - S corporation loss
-  - Her health insurance
-  - Half of self-employment tax
-- Only up to nonbusiness income
-  - __Her retirement plan__
-  - IRA and HSA contributions
-  - The standard deduction
-```
 
 </MultipleChoice>
 
@@ -1771,25 +1653,6 @@ In 2026, Arlo, who files single, has \$70,000 of wages, a \$180,000 loss from a 
   > The \$3,000 deduction saved Arlo nothing, because his taxable income was already below zero, so the whole capital loss carries forward.
 
 A net capital loss reduces the carryover only to the extent that the annual deduction does some good. Without the \$3,000, Arlo's taxable income would still be a negative \$126,100, so none of the capital loss was used in 2026, and all \$9,000 carries forward as a long-term capital loss. For the same reason, the \$3,000 is added back in computing his NOL, so it is not counted twice. The NOL is \$180,000 - \$70,000 = \$110,000.
-
-```drawing
-id: FIG-REG-00379
-# The $3,000 did no good, so it is not used up
-text: A table. Wages, Without it: $70,000; With it: $70,000. Business loss, Without it: (180,000); With it: (180,000). Standard deduction, Without it: (16,100); With it: (16,100). Capital loss, Without it: 0; With it: (3,000). Taxable income, Without it: Below zero; With it: Below zero.
-table Arlo's 2026 | Without it | With it
-- Wages | $70,000 | $70,000
-- Business loss | (180,000) | (180,000)
-- Standard deduction | (16,100) | (16,100)
-- Capital loss | 0 | (3,000)
-- (total) Taxable income | Below zero | Below zero
-[phone]
-table Arlo's 2026 | Without | With
-- Wages | $70,000 | $70,000
-- Business | (180,000) | (180,000)
-- Standard | (16,100) | (16,100)
-- Capital loss | 0 | (3,000)
-- (total) Taxable | Under $0 | Under $0
-```
 
 </MultipleChoice>
 
@@ -1902,19 +1765,6 @@ In 2027, Lena, a self-employed architect with a profit for the year, deducts a n
 
 An NOL deduction reduces income tax only. It is a negative amount on Schedule 1, so it lowers adjusted gross income, then taxable income, and then the income tax. Self-employment tax is a separate tax on the year's net earnings from self-employment, and those are figured without any NOL carried from another year. So Lena may owe little income tax for 2027 and still owe self-employment tax on all of her profit.
 
-```drawing
-id: FIG-REG-00382
-# The NOL reaches income tax, and stops there
-text: Lower with the NOL: Adjusted gross income; Taxable income; Income tax. The same without it: Self-employment tax.
-buckets
-- Lower with the NOL
-  - Adjusted gross income
-  - Taxable income
-  - Income tax
-- The same without it
-  - __Self-employment tax__
-```
-
 </MultipleChoice>
 
 #### Proving an NOL {/* #proving-an-nol */}
@@ -1941,16 +1791,6 @@ Enzo reported a \$300,000 net operating loss on his 2022 return. He has carried 
   > The taxpayer must show in the year of the deduction that the loss happened and that earlier years have not used it up.
 
 The taxpayer has the burden of proving an NOL deduction in the year that uses it, however old the loss is. That takes proof of two things: that the 2022 loss happened, and that \$50,000 of it was still left after the years in between. A filed return only states the claim, and an earlier audit that changed nothing does not bind the IRS. So Enzo should keep the records of 2022 until 3 years after the last of the loss is used.
-
-```drawing
-id: FIG-REG-00383
-# Enzo has to prove the whole bar
-text: A bar. The 2022 loss: $300,000: $250,000 (used in the years between) and $50,000 (left for 2027). Books and receipts from 2022 prove its length, not the return he filed.
-stack max=300000 The 2022 loss: $300,000
-- gray 250000 $250,000 ;; Used in the years between
-- green 50000 __$50,000__ ;; Left for 2027
-small Books and receipts from 2022 prove its length, not the return he filed.
-```
 
 </MultipleChoice>
 
@@ -2057,18 +1897,6 @@ Theo owns a rental house and actively participates in renting it. At the start o
 
 Before the sale, Theo's losses could offset only passive income: the \$25,000 allowance is reduced by 50% × (\$160,000 - \$100,000) = \$30,000, to zero. Selling his entire interest to an unrelated buyer in a fully taxable transaction changes that. All of the losses from the activity, the \$22,000 suspended from earlier years and the \$6,000 for 2026, become deductible in 2026: \$28,000, against the \$10,000 gain on the sale and then his other income.
 
-```drawing
-id: FIG-REG-00386
-# The sale frees every loss from the house
-text: Bars to compare. Theo's losses: $28,000: $22,000 (suspended in earlier years) and $6,000 (from 2026). What they offset after the sale: $10,000 (the gain on the sale) and $18,000 (his other income).
-stack max=28000 Theo's losses: $28,000
-- gray 22000 $22,000 ;; Suspended in earlier years
-- gray 6000 $6,000 ;; From 2026
-stack max=28000 What they offset after the sale
-- dark 10000 $10,000 ;; The gain on the sale
-- green 18000 $18,000 ;; His other income
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00547">
@@ -2085,25 +1913,6 @@ Gus and Lia file a joint return for 2026. Gus has a \$600,000 loss from a sole p
   > This uses the \$256,000 threshold for other filers. A joint return uses the \$512,000 threshold.
 
 The hurdles apply in order. The \$50,000 limited partnership loss is passive, and with no passive income it is suspended at the third hurdle, so it is not part of the excess business loss computation. The fourth hurdle nets the couple's business income and losses: \$600,000 - \$20,000 = \$580,000. Wages and investment income do not count. The excess over the \$512,000 joint threshold, \$68,000, is disallowed for 2026 and carries forward as part of their NOL.
-
-```drawing
-id: FIG-REG-00387
-# What reaches the fourth hurdle
-text: A running total: Gus's loss, $600,000; Lia's income, minus $20,000; counts in 2026, minus $512,000; excess, $68,000. The $50,000 partnership loss stops at the passive hurdle.
-bridge h=380 $
-- (start) Gus's loss | 600000
-- Lia's // income | -20000
-- Counts // in 2026 | -512000
-- (total) Excess | 68000
-small The $50,000 partnership loss stops at the passive hurdle.
-[phone]
-table | Amount
-- Gus's loss | $600,000
-- Lia's income | (20,000)
-- Counts in 2026 | (512,000)
-- (total) Excess | $68,000
-small The $50,000 partnership loss stops at the passive hurdle.
-```
 
 </MultipleChoice>
 
@@ -2122,20 +1931,6 @@ Tess, a physician, breeds and shows dogs and has reported a loss from the activi
 
 Whether an activity is engaged in for profit depends on all the facts, weighed through the nine factors in the regulations. The manner in which the activity is carried on, including businesslike records and changes in operating methods to improve profitability, supports a profit motive. A history of losses, other income for the losses to shelter, and personal pleasure all point the other way. Tess has no presumption to rely on, because she has had no profitable years, so she must make her case from the factors.
 
-```drawing
-id: FIG-REG-00388
-# Which way each fact points
-text: Toward profit: Separate books; New methods to cut costs. Toward a hobby: Growing losses for 6 years; A large salary to shelter; Family fun at the shows.
-buckets
-- Toward profit
-  - __Separate books__
-  - __New methods to cut costs__
-- Toward a hobby
-  - Growing losses for 6 years
-  - A large salary to shelter
-  - Family fun at the shows
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00549">
@@ -2152,23 +1947,6 @@ In 2026, Ava, who files single, has \$90,000 of wages and sells three investment
   > This ignores both the wash sale rule and the \$3,000 annual limit on deducting a net capital loss.
 
 Ava bought substantially identical Polar shares 15 days after selling, so the \$4,000 loss is a wash sale: it is disallowed and added to the basis of the new shares. The remaining long-term items net to a \$1,500 loss (\$2,000 - \$500), which is within the \$3,000 annual limit, so Ava deducts all \$1,500 against her wages.
-
-```drawing
-id: FIG-REG-00389
-# Ava's wash sale drops out before the netting
-text: A table. Polar stock, bought again, Result: ($4,000); Counts: $0. Grizzly bonds, Result: (2,000); Counts: (2,000). Panda stock, Result: 500; Counts: 500. Net loss, Counts: ($1,500).
-table Sale | Result | Counts
-- Polar stock, bought again | ($4,000) | $0
-- Grizzly bonds | (2,000) | (2,000)
-- Panda stock | 500 | 500
-- (total) Net loss | | ($1,500)
-[phone]
-table Sale | Result | Counts
-- Polar | ($4,000) | $0
-- Grizzly | (2,000) | (2,000)
-- Panda | 500 | 500
-- (total) Net loss | | ($1,500)
-```
 
 </MultipleChoice>
 

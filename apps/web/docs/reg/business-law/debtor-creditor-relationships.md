@@ -88,23 +88,6 @@ Polar Bank has a perfected security interest in Kodiak Corp.'s truck to secure a
 
 A surety that pays the creditor has two rights against the debtor. Reimbursement lets it recover what it paid, as an unsecured claim. Subrogation lets it step into the creditor's shoes, so Grizzly takes over Polar Bank's perfected security interest in the truck and can enforce it against Kodiak, which matters because Kodiak has few other assets. Exoneration is used before paying, and contribution runs against co-sureties.
 
-```drawing
-id: FIG-REG-00545
-# Which right leads Grizzly to the truck
-text: A table. Exoneration, When: Before paying; What it gives: An order that Kodiak pay. Reimbursement, When: After paying; What it gives: An unsecured claim on Kodiak. Subrogation, When: After paying; What it gives: The bank's claim to the truck. Contribution, When: After paying; What it gives: A share from co-sureties.
-table The right | When | What it gives
-- Exoneration | Before paying | An order that Kodiak pay
-- Reimbursement | After paying | An unsecured claim on Kodiak
-- __Subrogation__ | After paying | __The bank's claim to the truck__
-- Contribution | After paying | A share from co-sureties
-[phone]
-table The right | What it gives
-- Exoneration | An order that Kodiak pay
-- Reimbursement | An unsecured claim
-- __Subrogation__ | __The claim to the truck__
-- Contribution | Co-sureties' shares
-```
-
 </MultipleChoice>
 
 ### The Surety's Defenses {/* #the-suretys-defenses */}
@@ -133,15 +116,6 @@ Kodiak Corp. borrows \$100,000 from Polar Bank. The loan is secured by Kodiak's 
   > This ignores the release. Had Grizzly paid, it could have stepped into the bank's shoes and taken the equipment, so the bank's release cost Grizzly \$30,000 of protection.
 
 A surety is primarily liable, so Polar Bank may demand payment as soon as Kodiak defaults, without suing Kodiak or notifying Grizzly first, and Kodiak's insolvency is no defense. But when a creditor releases or impairs collateral without the surety's consent, it destroys the surety's right of subrogation in that collateral, so the surety is released to the extent of the collateral's value. Grizzly owes \$100,000 - \$30,000 = \$70,000.
-
-```drawing
-id: FIG-REG-00546
-# The bank let $30,000 go, so Grizzly owes that much less
-text: A bar. Kodiak's loan: $100,000: $70,000 (Grizzly pays) and $30,000 (the equipment released).
-stack max=100000 Kodiak's loan: $100,000
-- green 70000 __$70,000__ ;; Grizzly pays
-- (hatch) 30000 $30,000 ;; The equipment released
-```
 
 </MultipleChoice>
 
@@ -182,23 +156,6 @@ Polar Co. borrows \$200,000 from a bank. Three co-sureties guarantee the loan: S
   > This is everything Surety A paid beyond its own 50% share, which it recovers from Surety B and Surety C together. Surety B owes only its own 25%.
 
 Each co-surety bears a share in proportion to the maximum it guaranteed. The maximums total \$200,000 + \$100,000 + \$100,000 = \$400,000, so the shares are 50%, 25%, and 25%. Of the \$120,000 paid, Surety A's own share is \$60,000. Through contribution it recovers the excess: \$30,000 from Surety B and \$30,000 from Surety C. It may also pursue Polar for reimbursement of the full \$120,000.
-
-```drawing
-id: FIG-REG-00547
-# The shares follow the limits, not the number of sureties
-text: A table. A, who paid it all, Limit: $200,000; Share: 50%; Bears: $60,000. B, Limit: 100,000; Share: 25%; Bears: 30,000. C, Limit: 100,000; Share: 25%; Bears: 30,000. Total, Limit: $400,000; Share: 100%; Bears: $120,000.
-table Surety | Limit | Share | Bears
-- A, who paid it all | $200,000 | 50% | $60,000
-- B | 100,000 | 25% | __30,000__
-- C | 100,000 | 25% | 30,000
-- (total) Total | $400,000 | 100% | $120,000
-[phone]
-table Surety | Limit | Bears
-- A, who paid | $200,000 | $60,000
-- B | 100,000 | __30,000__
-- C | 100,000 | 30,000
-- (total) Total | $400,000 | $120,000
-```
 
 </MultipleChoice>
 
@@ -334,23 +291,6 @@ Kodiak Inc. lends Bear Co. \$10,000. Bear orally agrees that a painting it owns 
 
 A security interest attaches when the secured party has given value, the debtor has rights in the collateral, and either the debtor has signed a security agreement or the secured party has possession or control of the collateral. Kodiak gave value by making the loan, Bear owns the painting, and Kodiak holds it, so the interest attached even though the agreement was oral. Possession is also a method of perfection for tangible collateral such as goods, so the interest is perfected without a filing for as long as Kodiak keeps the painting.
 
-```drawing
-id: FIG-REG-00550
-# Holding the painting does two jobs
-text: A table. To attach: value: Kodiak lent $10,000. To attach: the debtor's rights: Bear owns the painting. To attach: a signature or possession: Kodiak holds it. To perfect: a filing or possession: Kodiak holds it.
-table What it takes | What happened
-- To attach: value | Kodiak lent $10,000
-- To attach: the debtor's rights | Bear owns the painting
-- To attach: a signature or possession | __Kodiak holds it__
-- To perfect: a filing or possession | __Kodiak holds it__
-[phone]
-table It takes | What happened
-- Value | Kodiak lent $10,000
-- Rights | Bear owns it
-- To attach | __Kodiak holds it__
-- To perfect | __Kodiak holds it__
-```
-
 </MultipleChoice>
 
 #### After-Acquired Property and Proceeds {/* #after-acquired-property-and-proceeds */}
@@ -407,19 +347,6 @@ Grizzly Inc., a tractor dealer, gave Polar Bank a perfected security interest in
   > The sale ended Polar Bank's interest in the tractor itself, because Ben bought in the ordinary course, but the interest continues in what Grizzly received for it.
 
 Ben bought from a dealer in the ordinary course of business, so he takes the tractor free of the security interest Grizzly gave Polar Bank, even though that interest was perfected. But a security interest attaches automatically to identifiable proceeds of the collateral, whether or not the security agreement mentions them, and because Polar Bank's interest in the inventory was perfected, its interest in the proceeds is perfected too. The \$30,000 check, kept in a separate account, is identifiable cash proceeds, so Polar Bank's perfected interest continues in that deposit.
-
-```drawing
-id: FIG-REG-00552
-# The bank's claim leaves the tractor and follows the money
-text: A table. Where it went, The tractor: To Ben; The $30,000: To a separate account. The bank's interest, The tractor: Ends with the sale; The $30,000: Goes on, perfected.
-table | The tractor | The $30,000
-- Where it went | To Ben | To a separate account
-- The bank's interest | Ends with the sale | __Goes on, perfected__
-[phone]
-table | Tractor | $30,000
-- Went to | Ben | A bank account
-- The claim | Ends | __Goes on__
-```
 
 </MultipleChoice>
 
@@ -587,9 +514,9 @@ text: A timeline. February 1: Polar Bank files. May 1: Panda gets the machine. M
 timeline 0..10
 - 1 w=300 February 1 ;; Polar Bank files
 - 4 w=300 May 1 ;; Panda gets the machine
-- 6.8 w=300 May 15 ;; __Kodiak files__
-- 9 w=300 May 21 ;; Day 20
-- span green 4..8 Kodiak may still go first
+- 7.5 w=240 May 15 ;; __Kodiak files__
+- 9 w=240 May 21 ;; Day 20
+- span green 4..9 Kodiak may still go first
 ```
 
 </MultipleChoice>
@@ -729,19 +656,6 @@ Ava, an individual, files a voluntary Chapter 7 petition on March 1. Several mat
 
 Filing a petition creates an automatic stay that immediately halts most collection efforts against the debtor and its property, including lawsuits, foreclosures, repossessions, wage garnishments, and collection calls and letters. It applies to secured and unsecured creditors alike, and to creditors that already hold judgments. The stay does not stop criminal proceedings or the collection of domestic support obligations, so only the prosecution for writing bad checks may go on.
 
-```drawing
-id: FIG-REG-00557
-# The stay stops collection, not a prosecution
-text: Stops on March 1: The supplier's lawsuit; The car's repossession; The wage garnishment. Goes on: The criminal case over the bad checks.
-buckets
-- Stops on March 1
-  - The supplier's lawsuit
-  - The car's repossession
-  - The wage garnishment
-- __Goes on__
-  - The criminal case over // the bad checks
-```
-
 </MultipleChoice>
 
 ### The Three Main Chapters {/* #the-three-main-chapters */}
@@ -776,23 +690,6 @@ Each of the following debtors is behind on its debts and wants to keep its prope
   > Chapter 13 is only for individuals. A corporation that wants to keep operating while it restructures its debts files under Chapter 11, often under Subchapter V if it is small.
 
 Chapter 13, the adjustment of debts of an individual, is available only to individuals with regular income whose debts fall under limits that are adjusted every three years. The debtor keeps their property and pays creditors from future income under a 3- to 5-year plan. Ava meets every requirement. Ben is an individual but has no regular income, and a partnership and a corporation are not individuals, whatever their income; businesses restructure under Chapter 11 instead.
-
-```drawing
-id: FIG-REG-00558
-# Only Ava is a person with a regular income
-text: A table. Ava, An individual?: Yes; Regular income?: Yes; Chapter 13?: Yes. Ben, An individual?: Yes; Regular income?: No; Chapter 13?: No. Grizzly Partners, An individual?: No; Regular income?: Yes; Chapter 13?: No. Polar Co., An individual?: No; Regular income?: Yes; Chapter 13?: No.
-table Debtor | An individual? | Regular income? | Chapter 13?
-- Ava | Yes | Yes | __Yes__
-- Ben | Yes | No | No
-- Grizzly Partners | No | Yes | No
-- Polar Co. | No | Yes | No
-[phone]
-table Debtor | A person? | Income? | Open?
-- Ava | Yes | Yes | __Yes__
-- Ben | Yes | No | No
-- Grizzly | No | Yes | No
-- Polar | No | Yes | No
-```
 
 </MultipleChoice>
 
@@ -865,19 +762,6 @@ Ben, an individual with a steady salary, is behind on his debts and is choosing 
   > A Chapter 13 estate includes the debtor's earnings after filing, which fund the 3- to 5-year plan.
 
 The two chapters draw the estate differently. A Chapter 7 estate is the debtor's property as of filing, plus a few kinds of property acquired within 180 days, and an individual's earnings from services performed after filing stay with the debtor, giving a fresh start. A Chapter 13 estate also includes the debtor's earnings and other property acquired after filing, because the debtor keeps their property and pays creditors from future income under the plan. Ben's wages would be in the estate only in a Chapter 13 case.
-
-```drawing
-id: FIG-REG-00560
-# Where the wages of the year after filing go
-text: A table. Creditors are paid from, Chapter 7: What Ben has now; Chapter 13: What Ben will earn. $60,000 of later wages, Chapter 7: Ben's own; Chapter 13: In the estate.
-table | Chapter 7 | Chapter 13
-- Creditors are paid from | What Ben has now | What Ben will earn
-- $60,000 of later wages | Ben's own | __In the estate__
-[phone]
-table | Chapter 7 | Chapter 13
-- Paid from | Property | Earnings
-- Wages | Ben's own | __In the estate__
-```
 
 </MultipleChoice>
 
@@ -994,23 +878,6 @@ Ava, an individual, files a Chapter 7 petition and receives a discharge. Which o
   > The return was due within the 3 years before the petition, so the tax is a recent income tax that survives the discharge.
 
 A Chapter 7 discharge releases an individual from most debts that arose before the case, but several kinds survive, including domestic support obligations, debts for willful and malicious injury, and recent income taxes. An income tax is recent when its return was due within 3 years before the petition, so the tax due 18 months earlier survives. The tax whose return was due 4 years earlier and was filed on time is old enough to be discharged.
-
-```drawing
-id: FIG-REG-00562
-# A tax debt has to be old enough
-text: A table. Child support, Why: It always survives; Discharged?: No. Ramming a car on purpose, Why: Willful injury; Discharged?: No. Tax due 18 months before, Why: Within 3 years; Discharged?: No. Tax due 4 years before, Why: Older than 3 years; Discharged?: Yes.
-table Ava's debt | Why | Discharged?
-- Child support | It always survives | No
-- Ramming a car on purpose | Willful injury | No
-- Tax due 18 months before | Within 3 years | No
-- Tax due 4 years before | __Older than 3 years__ | Yes
-[phone]
-table Ava's debt | Why | Gone?
-- Child support | It survives | No
-- A rammed car | On purpose | No
-- Tax, 18 months | Recent | No
-- Tax, 4 years | __Over 3 years__ | Yes
-```
 
 </MultipleChoice>
 
@@ -1166,23 +1033,6 @@ Ben signs without pay as surety on Kodiak Corp.'s loan from Polar Bank. Without 
 
 A surety may raise a material modification of the debtor's obligation made without its consent. An unpaid surety is fully released by such a change; a paid surety is released if the change materially increases its risk. Extending the due date and raising the interest rate from 6% to 9% changed the obligation Ben agreed to guarantee, and he did not consent, so Ben, who signed without pay, is released. Polar Bank's claim is against Kodiak alone.
 
-```drawing
-id: FIG-REG-00565
-# Ben promised to stand behind a different loan
-text: A table. Due date, What Ben signed: The first date; What it became: One year later. Interest, What Ben signed: 6%; What it became: 9%. Ben's consent?, What Ben signed: Yes; What it became: No. Is Ben liable?, What it became: No.
-table | What Ben signed | What it became
-- Due date | The first date | One year later
-- Interest | 6% | 9%
-- Ben's consent? | Yes | __No__
-- (total) Is Ben liable? | | No
-[phone]
-table | Signed | Became
-- Due | First date | A year later
-- Interest | 6% | 9%
-- Consent? | Yes | __No__
-- (total) Liable? | | No
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00165">
@@ -1285,21 +1135,6 @@ Ben, an individual with a steady salary and 8 creditors, is generally not paying
   > Regular income lets Ben choose Chapter 13 himself, but it does not protect him from an involuntary Chapter 7 petition.
 
 An involuntary petition is available only under Chapters 7 and 11. When the debtor has fewer than 12 creditors, one or more creditors whose unsecured, undisputed claims total at least the minimum may file. Ben has 8 creditors, and Polar Bank's \$25,000 unsecured claim exceeds the \$21,050 minimum, so Polar Bank may file an involuntary Chapter 7 petition alone. Chapter 13 is open only to an individual with regular income who chooses it; creditors cannot force a debtor into a repayment plan.
-
-```drawing
-id: FIG-REG-00569
-# With so few creditors, one large claim is enough
-text: A table. Creditors, Ben's case: 8; The rule: Under 12, so 1 may file. Claim, Ben's case: $25,000; The rule: At least $21,050. Chapter, Ben's case: 7; The rule: 7 or 11, never 13.
-table | Ben's case | The rule
-- Creditors | 8 | Under 12, so 1 may file
-- Claim | $25,000 | At least $21,050
-- Chapter | 7 | 7 or 11, never 13
-[phone]
-table | Here | The rule
-- Creditors | 8 | Under 12: 1 files
-- Claim | $25,000 | $21,050 or more
-- Chapter | 7 | 7 or 11, not 13
-```
 
 </MultipleChoice>
 
