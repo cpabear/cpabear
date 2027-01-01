@@ -1,0 +1,107 @@
+/* The bear illustrations (/admin/bears), in the dashboard's look
+   (styles.module.css): each picture beside what it is and where it is used,
+   set apart by space alone. */
+
+.bears {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 27rem), 1fr));
+  gap: 3.5rem 4rem;
+}
+
+.bear {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+  align-items: start;
+  gap: 1.5rem;
+  margin: 0;
+}
+
+.picture {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* The outlines are black, for a page of any color. */
+[data-theme="dark"] .picture img[data-kind="outline"] {
+  filter: invert(1);
+}
+
+.about {
+  min-width: 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.name {
+  margin: 0 0 0.125rem;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.ids {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.125rem 1rem;
+}
+
+.model {
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* What was asked of the model, which may be long: the rest is under the
+   mouse. */
+.shows {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0.5rem 0 0;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.uses {
+  margin-top: 0.875rem;
+}
+
+.where {
+  margin: 0 0 0.125rem;
+  font-size: inherit;
+  font-weight: 600;
+  letter-spacing: inherit;
+  line-height: inherit;
+}
+
+.uses li {
+  margin: 0 0 0.25rem;
+}
+
+.more {
+  margin: 0.875rem 0 0;
+  color: var(--ifm-color-emphasis-700);
+  overflow-wrap: anywhere;
+}
+
+.all {
+  margin-top: 0.125rem;
+}
+
+@media (max-width: 760px) {
+  .bears {
+    gap: 2.5rem;
+  }
+
+  .bear {
+    grid-template-columns: 6rem minmax(0, 1fr);
+    gap: 1rem;
+  }
+}

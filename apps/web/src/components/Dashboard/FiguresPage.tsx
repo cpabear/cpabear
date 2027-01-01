@@ -14,7 +14,6 @@ import Link from "@docusaurus/Link";
 import { useHistory, useLocation } from "@docusaurus/router";
 import MDXContent from "@theme/MDXContent";
 import loaders from "@generated/cpabear-figures/default/loaders.js";
-import { Search } from "lucide-react";
 import SectionCode, { withCodes } from "@site/src/components/SectionCode";
 import { loader } from "@site/src/components/loader";
 import { EXAM_SECTIONS } from "@cpabear/core/sections";
@@ -24,8 +23,9 @@ import CopyId from "./CopyId";
 import { useKeptPlace } from "./keptPlace";
 import Pages from "./Pages";
 import Shell from "./Shell";
-import { Message, plural, styles } from "./shared";
-import { Bone, rowsOf, SearchBones, Skeleton, TabBones } from "./Skeletons";
+import { CountTabs, finder, ListBones, pageOf, SearchField, Select, Summary, useTyped } from "./bookLists";
+import { Message, styles } from "./shared";
+import { Bone, rowsOf, Skeleton } from "./Skeletons";
 import pageLinks from "./pages.module.css";
 import css from "./figures.module.css";
 
@@ -42,7 +42,6 @@ import css from "./figures.module.css";
 // chapters' own compiled pages, which are read for them and never shown.
 
 const FIGURES_ON_PAGE = 20;
-const TYPING_DELAY = 250;
 
 type Shown = { figure: Figure; chapter: FigureChapter };
 type Asked = { section: string | null; chapter: string | null; q: string };
@@ -56,17 +55,6 @@ const figuresUrl = ({ section, chapter, q }: Asked, page = 1): string => {
   const search = params.toString().replaceAll("%2C", ",");
   return `/admin/figures${search ? `?${search}` : ""}`;
 };
-
-/** Whether a figure has what was typed: one of the IDs, or every word. */
-function finder(q: string): (shown: Shown) => boolean {
-  const words = q.toLowerCase().split(/[\s,]+/).filter(Boolean);
-  const ids = words.filter((word) => word.startsWith("fig-"));
-  if (ids.length > 0) return ({ figure }) => ids.some((id) => figure.id.toLowerCase().startsWith(id));
-  return ({ figure, chapter }) => {
-    const text = [figure.id, figure.title, figure.heading, chapter.title].join(" ").toLowerCase();
-    return words.every((word) => text.includes(word));
-  };
-}
 
 export default function FiguresPage({ catalog }: { catalog: FigureChapter[] }): React.JSX.Element {
   return (
@@ -92,37 +80,16 @@ function Figures({ catalog }: { catalog: FigureChapter[] }): React.JSX.Element {
   const own = catalog.filter((c) => !section || c.section === section);
   const chapter = own.find((c) => c.uid === params.get("chapter"))?.uid ?? null;
 
-  // What is typed goes into the address after a short rest.
-  const [typed, setTyped] = useState(q);
-  const sent = useRef(q);
-  useEffect(() => {
-    if (q === sent.current) return;
-    sent.current = q;
-    setTyped(q);
-  }, [q]);
-  useEffect(() => {
-    const next = typed.trim();
-    if (next === sent.current) return undefined;
-    const timer = window.setTimeout(() => {
-      sent.current = next;
-      history.replace(figuresUrl({ section, chapter, q: next }));
-    }, TYPING_DELAY);
-    return () => window.clearTimeout(timer);
-  }, [typed, section, chapter, history]);
+  const [typed, setTyped] = useTyped(q, (next) => history.replace(figuresUrl({ section, chapter, q: next })));
 
-  const has = finder(q);
-  const shown = own
+  const has = finder(q, /^fig-/);
+  const found = own
     .filter((c) => !chapter || c.uid === chapter)
     .flatMap((c) => c.figures.map((figure) => ({ figure, chapter: c })))
-    .filter(has);
-  const pages = Math.max(1, Math.ceil(shown.length / FIGURES_ON_PAGE));
-  const page = Math.min(pages, Math.max(1, Math.floor(Number(params.get("page"))) || 1));
-  const first = (page - 1) * FIGURES_ON_PAGE;
-  const onPage = shown.slice(first, first + FIGURES_ON_PAGE);
-  const count =
-    pages > 1
-      ? `${(first + 1).toLocaleString()} to ${(first + onPage.length).toLocaleString()} of ${plural(shown.length, "figure")}`
-      : plural(shown.length, "figure");
+    .filter(({ figure, chapter: c }) =>
+      has({ id: figure.id, text: () => [figure.id, figure.title, figure.heading, c.title].join(" ") }),
+    );
+  const { page, pages, shown, count } = pageOf(found, params.get("page"), FIGURES_ON_PAGE, "figure");
 
   const countOf = (id: string | null) =>
     catalog.reduce((sum, c) => sum + (!id || c.section === id ? c.figures.length : 0), 0);
@@ -138,44 +105,30 @@ function Figures({ catalog }: { catalog: FigureChapter[] }): React.JSX.Element {
 
   return (
     <>
-      <div className={clsx(styles.tabs, css.sections)} role="tablist" aria-label="Exam section">
-        {[null, ...EXAM_SECTIONS].map((s) => {
-          const id = s?.id ?? null;
-          return (
-            <button
-              key={id ?? "all"}
-              type="button"
-              role="tab"
-              aria-selected={id === section}
-              aria-label={`${s?.name ?? "All sections"}, ${plural(countOf(id), "figure")}`}
-              className={clsx(styles.tab, id === section && styles.tabCurrent)}
-              onClick={() => history.push(figuresUrl({ section: id, chapter: null, q: typed.trim() }))}
-            >
-              {s ? <SectionCode>{s.code}</SectionCode> : "All"}{" "}
-              <span className={css.tabCount}>{countOf(id).toLocaleString()}</span>
-            </button>
-          );
-        })}
-      </div>
+      <CountTabs
+        label="Exam section"
+        one="figure"
+        options={[null, ...EXAM_SECTIONS].map((s) => ({
+          value: s?.id ?? null,
+          name: s?.name ?? "All sections",
+          label: s ? <SectionCode>{s.code}</SectionCode> : "All",
+          count: countOf(s?.id ?? null),
+        }))}
+        value={section}
+        onChange={(id) => history.push(figuresUrl({ section: id, chapter: null, q: typed.trim() }))}
+      />
       <div className={styles.toolbar}>
-        <label className={clsx(styles.search, css.search)}>
-          <Search size={15} aria-hidden />
-          <input
-            className={styles.input}
-            type="search"
-            placeholder="Search by ID, title, or heading"
-            aria-label="Search figures"
-            value={typed}
-            onChange={(event) => setTyped(event.target.value)}
-          />
-        </label>
-        <select
-          className={clsx(styles.input, css.chapters)}
-          aria-label="Chapter"
-          value={chapter ?? ""}
-          onChange={(event) =>
-            history.push(figuresUrl({ section, chapter: event.target.value || null, q: typed.trim() }))
-          }
+        <SearchField
+          label="Search figures"
+          placeholder="Search by ID, title, or heading"
+          value={typed}
+          onChange={setTyped}
+        />
+        <Select
+          label="Chapter"
+          wide
+          value={chapter}
+          onChange={(uid) => history.push(figuresUrl({ section, chapter: uid, q: typed.trim() }))}
         >
           <option value="">All chapters</option>
           {section
@@ -185,17 +138,12 @@ function Figures({ catalog }: { catalog: FigureChapter[] }): React.JSX.Element {
                   {options(own.filter((c) => c.section === s.id))}
                 </optgroup>
               ))}
-        </select>
+        </Select>
       </div>
-      <div className={css.summary}>
-        <span className={styles.count} role="status">
-          {count}
-        </span>
-        {pager("Pages, at the top")}
-      </div>
+      <Summary count={count}>{pager("Pages, at the top")}</Summary>
       {shown.length === 0 ? <p className={styles.empty}>No figures here.</p> : null}
       {/* A list of its own for each address, which starts afresh. */}
-      <FigureList key={search} shown={onPage} />
+      <FigureList key={search} shown={shown} />
       <div className={pageLinks.foot}>{pager("Pages, at the bottom")}</div>
     </>
   );
@@ -329,15 +277,7 @@ function RowBones(): React.JSX.Element {
 function FiguresBones(): React.JSX.Element {
   return (
     <Skeleton label="Loading the figures">
-      <div className={css.sections}>
-        <TabBones widths={["3.5rem", ...rowsOf(6).map(() => "3.75rem")]} />
-      </div>
-      <SearchBones />
-      <div className={css.summary}>
-        <span className={styles.count}>
-          <Bone width="9rem" />
-        </span>
-      </div>
+      <ListBones tabs={["3.5rem", ...rowsOf(6).map(() => "3.75rem")]} />
       <RowBones />
     </Skeleton>
   );

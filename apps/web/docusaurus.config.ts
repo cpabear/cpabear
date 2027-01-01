@@ -4,6 +4,7 @@ import type { Config, PluginConfig } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
+import bears from "./plugins/bears";
 import bookRefs from "./plugins/book-refs";
 import homeContent from "./plugins/home-content";
 import practicePages from "./plugins/practice-pages";
@@ -263,6 +264,8 @@ const config: Config = {
     drawings,
     // /admin/figures: every drawing and diagram in the chapters, for admins.
     figures,
+    // /admin/bears: every bear illustration, with where each is used, for admins.
+    bears,
     // The stylesheets of the exam view (src/components/Exam) and the privacy
     // banner (src/components/SiteData) load with their code. Docusaurus puts
     // every other stylesheet in one file, which each page loads, and the

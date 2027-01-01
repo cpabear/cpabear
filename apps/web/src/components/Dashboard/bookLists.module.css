@@ -1,0 +1,57 @@
+/* The tabs, the search, and the count over the lists of the book's pictures
+   (/admin/figures and /admin/bears), in the dashboard's look. */
+
+.tabs {
+  margin-bottom: 1rem;
+}
+
+.tabCount {
+  margin-left: 0.15rem;
+  font-weight: 400;
+}
+
+.search {
+  max-width: 28rem;
+}
+
+.select {
+  width: auto;
+  max-width: 100%;
+  cursor: pointer;
+}
+
+.wide {
+  width: 20rem;
+}
+
+/* The list that opens is the system's own, which takes these. */
+.select :is(option, optgroup) {
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  min-height: 2rem;
+  margin: 1rem 0 2rem;
+}
+
+@media (max-width: 760px) {
+  .search,
+  .select {
+    width: 100%;
+    max-width: none;
+  }
+
+  .tabCount {
+    display: none;
+  }
+
+  .summary > nav {
+    flex: 1 0 100%;
+  }
+}

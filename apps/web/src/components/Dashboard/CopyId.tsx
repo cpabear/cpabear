@@ -3,9 +3,9 @@ import clsx from "clsx";
 import { Check, Copy } from "lucide-react";
 import { styles } from "./shared";
 
-/** The ID of a slide or a figure, which copies itself, to name it in a request
+/** The ID of a slide, a figure, or a bear, which copies itself, to name it in a request
  *  for a change. */
-export default function CopyId({ id, of }: { id: string; of: "slide" | "figure" }): React.JSX.Element {
+export default function CopyId({ id, of }: { id: string; of: "slide" | "figure" | "bear" }): React.JSX.Element {
   const [state, setState] = useState<"ready" | "copied" | "failed">("ready");
   useEffect(() => {
     if (state === "ready") return;

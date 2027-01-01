@@ -2,41 +2,6 @@
    (styles.module.css). Each is a row: its ID and a link to it, then the figure
    in a column as wide as a chapter's, beside the same figure on a phone. */
 
-.sections {
-  margin-bottom: 1rem;
-}
-
-.tabCount {
-  margin-left: 0.15rem;
-  font-weight: 400;
-}
-
-.search {
-  max-width: 28rem;
-}
-
-.chapters {
-  width: 20rem;
-  max-width: 100%;
-  cursor: pointer;
-}
-
-/* The list that opens is the system's own, which takes these. */
-.chapters :is(option, optgroup) {
-  background: var(--ifm-background-color);
-  color: var(--ifm-font-color-base);
-}
-
-.summary {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  min-height: 2rem;
-  margin: 1rem 0 2rem;
-}
-
 .row {
   /* As a reader who has not changed the text size sees them, whatever size
      the admin reads at */
@@ -109,19 +74,5 @@
     padding: 0;
     border-radius: 0;
     box-shadow: none;
-  }
-
-  .search,
-  .chapters {
-    width: 100%;
-    max-width: none;
-  }
-
-  .tabCount {
-    display: none;
-  }
-
-  .summary > nav {
-    flex: 1 0 100%;
   }
 }
