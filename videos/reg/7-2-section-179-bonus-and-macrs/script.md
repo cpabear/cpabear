@@ -3,7 +3,7 @@ number: 7.2
 title: Section 179, // then bonus, then MACRS
 subtitle: Three rules that share one cost
 bear: rocket
-voice: Rob
+voice: Gillian
 spoken: shine
 ---
 
