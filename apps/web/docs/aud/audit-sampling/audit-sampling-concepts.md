@@ -391,23 +391,23 @@ The effectiveness risks are the dangerous ones. If the auditor relies on a contr
 # Where each kind of mistake can lead
 text: When the sample looks better than the truth, the auditor relies on the control or accepts the balance, tests less, misses a misstatement, and may give the wrong opinion. When it looks worse, the auditor tests more, usually finds that the population was fine, and has only lost time.
 slide: aud/9.1/cost
-svg h=210
+svg h=232
 <text x="0" y="34" font-weight="500">The sample looks better than the truth</text>
 <trail y="110" stops="190, 590, 990, 1390" />
-<text x="190" y="176" text-anchor="middle">Rely, or accept</text><text x="590" y="176" text-anchor="middle">Test less</text><text x="990" y="176" text-anchor="middle">Miss a misstatement</text><text x="1390" y="176" text-anchor="middle">Wrong opinion</text>
-svg h=190
+<text x="190" y="198" text-anchor="middle">Rely, or accept</text><text x="590" y="198" text-anchor="middle">Test less</text><text x="990" y="198" text-anchor="middle">Miss a misstatement</text><text x="1390" y="198" text-anchor="middle">Wrong opinion</text>
+svg h=212
 <text x="0" y="34" font-weight="500">The sample looks worse than the truth</text>
 <trail y="110" stops="190, 590, 990, 1390" />
-<text x="190" y="176" text-anchor="middle">Do not rely, or reject</text><text x="590" y="176" text-anchor="middle">Test more</text><text x="990" y="176" text-anchor="middle">It was fine</text><text x="1390" y="176" text-anchor="middle">Lost time</text>
+<text x="190" y="198" text-anchor="middle">Do not rely, or reject</text><text x="590" y="198" text-anchor="middle">Test more</text><text x="990" y="198" text-anchor="middle">It was fine</text><text x="1390" y="198" text-anchor="middle">Lost time</text>
 [phone]
-svg h=250
+svg h=310
 <text x="0" y="34" font-weight="500">The sample looks better than the truth</text>
-<trail y="156" stops="190, 360, 530, 690" />
-<text x="190" y="118" text-anchor="middle">Rely, or accept</text><text x="360" y="216" text-anchor="middle">Test less</text><text x="530" y="118" text-anchor="middle">Miss a misstatement</text><text x="690" y="216" text-anchor="middle">Wrong opinion</text>
-svg h=230
+<trail y="188" stops="190, 360, 530, 690" />
+<text x="190" y="118" text-anchor="middle">Rely, or accept</text><text x="360" y="276" text-anchor="middle">Test less</text><text x="530" y="118" text-anchor="middle">Miss a misstatement</text><text x="690" y="276" text-anchor="middle">Wrong opinion</text>
+svg h=290
 <text x="0" y="34" font-weight="500">The sample looks worse than the truth</text>
-<trail y="156" stops="190, 360, 530, 690" />
-<text x="190" y="118" text-anchor="middle">Do not rely, or reject</text><text x="360" y="216" text-anchor="middle">Test more</text><text x="530" y="118" text-anchor="middle">It was fine</text><text x="690" y="216" text-anchor="middle">Lost time</text>
+<trail y="188" stops="190, 360, 530, 690" />
+<text x="190" y="118" text-anchor="middle">Do not rely, or reject</text><text x="360" y="276" text-anchor="middle">Test more</text><text x="530" y="118" text-anchor="middle">It was fine</text><text x="690" y="276" text-anchor="middle">Lost time</text>
 ```
 
 :::tip[Memory Aid]

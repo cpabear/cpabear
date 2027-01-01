@@ -365,30 +365,30 @@ Two rules put each part of the difference in the right year. The **difference at
 # A year gets the change in the difference
 text: The difference between FIFO and LIFO inventory at three year-ends. It is $80,000 at the end of Year 1, $120,000 at the end of Year 2, and $100,000 at the end of Year 3. Year 2's part is the increase of $40,000, and Year 3's part is the decrease of $20,000.
 slide: far/13.2/split
-svg h=350
+svg h=366
 <trail y="250" stops="230, 790, 1350" />
 <g text-anchor="middle">
 <text x="230" y="170">$80,000</text>
 <text x="790" y="170">$120,000</text>
 <text x="1350" y="170">$100,000</text>
-<text x="230" y="318" class="sm">End of Year 1</text>
-<text x="790" y="318" class="sm">End of Year 2</text>
-<text x="1350" y="318" class="sm">End of Year 3</text>
+<text x="230" y="334" class="sm">End of Year 1</text>
+<text x="790" y="334" class="sm">End of Year 2</text>
+<text x="1350" y="334" class="sm">End of Year 3</text>
 <text x="510" y="60" class="sm">Year 2's part</text>
 <text x="1070" y="60" class="sm">Year 3's part</text>
 <text x="510" y="108">+$40,000</text>
 <text x="1070" y="108">-$20,000</text>
 </g>
 [phone]
-svg h=350
+svg h=366
 <trail y="250" stops="110, 410, 710" />
 <g text-anchor="middle">
 <text x="110" y="180">$80,000</text>
 <text x="410" y="180">$120,000</text>
 <text x="710" y="180">$100,000</text>
-<text x="110" y="318" class="sm">Year 1</text>
-<text x="410" y="318" class="sm">Year 2</text>
-<text x="710" y="318" class="sm">Year 3</text>
+<text x="110" y="334" class="sm">Year 1</text>
+<text x="410" y="334" class="sm">Year 2</text>
+<text x="710" y="334" class="sm">Year 3</text>
 <text x="260" y="40" class="sm">Year 2's part</text>
 <text x="560" y="40" class="sm">Year 3's part</text>
 <text x="260" y="92">+$40,000</text>

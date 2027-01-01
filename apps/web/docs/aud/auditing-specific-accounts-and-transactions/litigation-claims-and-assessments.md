@@ -217,12 +217,12 @@ The **letter of audit inquiry** (often called the attorney letter or legal lette
 # The client writes the letter, and the lawyer answers the auditor
 text: Four steps on a line. The client prepares the letter. Under AICPA auditing standards (GAAS) the auditor sends it, and under PCAOB standards the client does. The lawyer writes the reply, and it goes straight to the auditor.
 slide: aud/11.6/send
-svg h=370
-<trail y="190" stops="170, 600, 1060, 1490" />
-<picture name="pen-change" x="170" y="160" width="160" height="160" /><text x="170" y="256" text-anchor="middle" font-weight="500">Prepared</text><text x="170" y="304" text-anchor="middle">By the client</text>
-<picture name="postbox" x="600" y="160" width="160" height="160" /><text x="600" y="256" text-anchor="middle" font-weight="500">Sent</text><text x="600" y="304" text-anchor="middle">AICPA: by the auditor</text><text x="600" y="352" text-anchor="middle">PCAOB: by the client</text>
-<picture name="lawyer" x="1060" y="160" width="160" height="160" /><text x="1060" y="256" text-anchor="middle" font-weight="500">Answered</text><text x="1060" y="304" text-anchor="middle">By the lawyer</text>
-<picture name="letter" x="1490" y="160" width="160" height="160" /><text x="1490" y="256" text-anchor="middle" font-weight="500">Received</text><text x="1490" y="304" text-anchor="middle">By the auditor</text>
+svg h=422
+<trail y="220" stops="170, 600, 1060, 1490" />
+<picture name="pen-change" x="170" y="160" width="160" height="160" /><text x="170" y="308" text-anchor="middle" font-weight="500">Prepared</text><text x="170" y="356" text-anchor="middle">By the client</text>
+<picture name="postbox" x="600" y="160" width="160" height="160" /><text x="600" y="308" text-anchor="middle" font-weight="500">Sent</text><text x="600" y="356" text-anchor="middle">AICPA: by the auditor</text><text x="600" y="404" text-anchor="middle">PCAOB: by the client</text>
+<picture name="lawyer" x="1060" y="160" width="160" height="160" /><text x="1060" y="308" text-anchor="middle" font-weight="500">Answered</text><text x="1060" y="356" text-anchor="middle">By the lawyer</text>
+<picture name="letter" x="1490" y="160" width="160" height="160" /><text x="1490" y="308" text-anchor="middle" font-weight="500">Received</text><text x="1490" y="356" text-anchor="middle">By the auditor</text>
 [phone]
 list numbers
 - The client prepares it

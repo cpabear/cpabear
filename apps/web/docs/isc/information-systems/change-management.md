@@ -280,20 +280,20 @@ UAT is measured against **acceptance criteria**: the conditions a change must me
 # The people who asked for the change test it last
 text: The four levels of testing in order, with who runs each. Developers run unit tests on their own code. The quality assurance (QA) team runs integration and system testing. The users who asked for the change run acceptance testing, the last step, because only they can say whether it does what the business needs.
 slide: isc/3.1/strip
-svg h=332
-<trail y="202" stops="210, 630, 1050, 1470" />
+svg h=370
+<trail y="220" stops="210, 630, 1050, 1470" />
 <picture name="code-screen" x="210" y="160" width="160" height="160" />
-<text x="210" y="270" text-anchor="middle" font-weight="500">Unit testing</text>
-<text class="ax" x="210" y="318" text-anchor="middle">Developers</text>
+<text x="210" y="308" text-anchor="middle" font-weight="500">Unit testing</text>
+<text class="ax" x="210" y="356" text-anchor="middle">Developers</text>
 <picture name="puzzle-fit" x="630" y="160" width="160" height="160" />
-<text x="630" y="270" text-anchor="middle" font-weight="500">Integration testing</text>
-<text class="ax" x="630" y="318" text-anchor="middle">The QA team</text>
+<text x="630" y="308" text-anchor="middle" font-weight="500">Integration testing</text>
+<text class="ax" x="630" y="356" text-anchor="middle">The QA team</text>
 <picture name="robot-test" x="1050" y="160" width="160" height="160" />
-<text x="1050" y="270" text-anchor="middle" font-weight="500">System testing</text>
-<text class="ax" x="1050" y="318" text-anchor="middle">The QA team</text>
+<text x="1050" y="308" text-anchor="middle" font-weight="500">System testing</text>
+<text class="ax" x="1050" y="356" text-anchor="middle">The QA team</text>
 <picture name="client-visit" x="1470" y="160" width="160" height="160" />
-<text x="1470" y="270" text-anchor="middle" font-weight="500" fill="var(--green-text)">Acceptance testing</text>
-<text class="ax" x="1470" y="318" text-anchor="middle">The users who asked</text>
+<text x="1470" y="308" text-anchor="middle" font-weight="500" fill="var(--green-text)">Acceptance testing</text>
+<text class="ax" x="1470" y="356" text-anchor="middle">The users who asked</text>
 [phone]
 svg h=565 w=760
 <path d="M54 116V140" fill="none" stroke="var(--line)" stroke-width="4" />
@@ -783,20 +783,20 @@ The control objectives do not change, but the controls move into the pipeline:
 # Every test passed, but nobody else saw the code
 text: Illini Security's pipeline in four steps. A developer writes the code, then merges it into the main branch with no review by anyone else, which is the deficiency. Automated tests run on every commit, and the change is deployed to production automatically when they pass. So no independent person authorizes any change before it is live.
 slide: isc/3.4/gates
-svg h=378
-<trail y="202" stops="210, 630, 1050, 1470" />
+svg h=416
+<trail y="220" stops="210, 630, 1050, 1470" />
 <picture name="code-screen" x="210" y="160" width="160" height="160" />
-<text x="210" y="270" text-anchor="middle" font-weight="500">Written</text>
-<text class="ax" x="210" y="318" text-anchor="middle">By a developer</text>
+<text x="210" y="308" text-anchor="middle" font-weight="500">Written</text>
+<text class="ax" x="210" y="356" text-anchor="middle">By a developer</text>
 <picture name="open-door" x="630" y="160" width="160" height="160" />
-<text x="630" y="270" text-anchor="middle" font-weight="500" fill="var(--green-text)">Merged</text>
-<text class="ax" x="630" y="318" text-anchor="middle"><tspan x="630">With no review by</tspan><tspan x="630" dy="46">anyone else</tspan></text>
+<text x="630" y="308" text-anchor="middle" font-weight="500" fill="var(--green-text)">Merged</text>
+<text class="ax" x="630" y="356" text-anchor="middle"><tspan x="630">With no review by</tspan><tspan x="630" dy="46">anyone else</tspan></text>
 <picture name="robot-test" x="1050" y="160" width="160" height="160" />
-<text x="1050" y="270" text-anchor="middle" font-weight="500">Tested</text>
-<text class="ax" x="1050" y="318" text-anchor="middle"><tspan x="1050">Automatically, on</tspan><tspan x="1050" dy="46">every commit</tspan></text>
+<text x="1050" y="308" text-anchor="middle" font-weight="500">Tested</text>
+<text class="ax" x="1050" y="356" text-anchor="middle"><tspan x="1050">Automatically, on</tspan><tspan x="1050" dy="46">every commit</tspan></text>
 <picture name="rocket-ship" x="1470" y="160" width="160" height="160" />
-<text x="1470" y="270" text-anchor="middle" font-weight="500">Live</text>
-<text class="ax" x="1470" y="318" text-anchor="middle"><tspan x="1470">Deployed when the</tspan><tspan x="1470" dy="46">tests pass</tspan></text>
+<text x="1470" y="308" text-anchor="middle" font-weight="500">Live</text>
+<text class="ax" x="1470" y="356" text-anchor="middle"><tspan x="1470">Deployed when the</tspan><tspan x="1470" dy="46">tests pass</tspan></text>
 [phone]
 svg h=565 w=760
 <path d="M54 116V140" fill="none" stroke="var(--line)" stroke-width="4" />

@@ -378,13 +378,13 @@ If you studied consolidated financial statements for FAR, steps 1 and 2 will loo
 ```drawing
 # The limits come last, on the group's totals
 text: Four steps to the tax on a consolidated return. First, each member's income is computed by itself. Second, dealings inside the group come out. Third, the charitable, dividend, and loss limits are applied once, to the group's totals. Fourth, the result is taxed at 21%.
-svg h=342
+svg h=380
 <picture name="office" x="190" y="160" width="160" height="160" /><picture name="coin-swap" x="623" y="160" width="160" height="160" /><picture name="three-gates" x="1057" y="160" width="160" height="160" /><picture name="government" x="1490" y="160" width="160" height="160" />
-<trail y="202" stops="190, 623, 1057, 1490" />
-<text x="190" y="270" text-anchor="middle"><tspan x="190" font-weight="500">Each member</tspan><tspan class="ax" x="190" dy="46">By itself</tspan></text>
-<text x="623" y="270" text-anchor="middle"><tspan x="623" font-weight="500">Inside dealings</tspan><tspan class="ax" x="623" dy="46">Come out</tspan></text>
-<text x="1057" y="270" text-anchor="middle"><tspan x="1057" font-weight="500">Items with limits</tspan><tspan class="ax" x="1057" dy="46">Once, for the group</tspan></text>
-<text x="1490" y="270" text-anchor="middle"><tspan x="1490" font-weight="500">Tax</tspan><tspan class="ax" x="1490" dy="46">At 21%</tspan></text>
+<trail y="220" stops="190, 623, 1057, 1490" />
+<text x="190" y="308" text-anchor="middle"><tspan x="190" font-weight="500">Each member</tspan><tspan class="ax" x="190" dy="46">By itself</tspan></text>
+<text x="623" y="308" text-anchor="middle"><tspan x="623" font-weight="500">Inside dealings</tspan><tspan class="ax" x="623" dy="46">Come out</tspan></text>
+<text x="1057" y="308" text-anchor="middle"><tspan x="1057" font-weight="500">Items with limits</tspan><tspan class="ax" x="1057" dy="46">Once, for the group</tspan></text>
+<text x="1490" y="308" text-anchor="middle"><tspan x="1490" font-weight="500">Tax</tspan><tspan class="ax" x="1490" dy="46">At 21%</tspan></text>
 [phone]
 cards h=190
 - ![office] Each member ;; By itself

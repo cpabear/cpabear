@@ -202,7 +202,7 @@ text: The five components as the floors of a building, from the ground up, with 
 slide: aud/6.1/bank
 svg h=700
 <building x="0" y="0" width="520" height="700" />
-<rect x="0" y="194" width="520" height="126" fill="var(--tint)" />
+<rect x="0" y="194" width="520" height="126" fill="#ecffef" />
 <path d="M0 68H520M0 194H520M0 320H520M0 446H520M0 572H520" stroke="var(--page)" stroke-width="6" fill="none" />
 <picture name="boss" x="260" y="694" width="210" height="112" /><picture name="clear" x="260" y="568" width="210" height="112" /><picture name="stamp" x="260" y="442" width="210" height="112" /><picture name="megaphone" x="260" y="316" width="210" height="112" /><picture name="magnifier" x="260" y="190" width="210" height="112" />
 <text x="600" y="626">Control environment</text><text class="ax" x="600" y="674">The board "did not exercise sufficient oversight"</text>
@@ -213,7 +213,7 @@ svg h=700
 [phone]
 svg h=860
 <building x="0" y="0" width="270" height="860" />
-<rect x="0" y="212" width="270" height="162" fill="var(--tint)" />
+<rect x="0" y="212" width="270" height="162" fill="#ecffef" />
 <path d="M0 50H270M0 212H270M0 374H270M0 536H270M0 698H270" stroke="var(--page)" stroke-width="6" fill="none" />
 <picture name="boss" x="135" y="848" width="200" height="130" /><picture name="clear" x="135" y="686" width="200" height="130" /><picture name="stamp" x="135" y="524" width="200" height="130" /><picture name="megaphone" x="135" y="362" width="200" height="130" /><picture name="magnifier" x="135" y="200" width="200" height="130" />
 <text x="310" y="746">Control environment</text><text class="ax" x="310" y="794">The board "did not exercise</text><text class="ax" x="310" y="838">sufficient oversight"</text>
@@ -280,20 +280,20 @@ Change has a principle of its own because it can take a control away without any
 # The second person was part of the paper
 text: Two paths for the same bill. Paid by check, the bill comes in, one person writes the check, two people sign it, and the bank pays. Paid online, the bill comes in, one person types it in, nobody signs, and the bank pays.
 slide: aud/6.1/risk
-svg h=828 w=1620
+svg h=920 w=1620
 <text x="0" y="36" font-weight="500">A bill paid by check</text>
-<trail y="286" stops="170, 600, 1030, 1460" />
-<picture name="bills" x="170" y="248" width="160" height="160" /><text x="170" y="350" text-anchor="middle">Bill comes in</text>
-<picture name="check" x="600" y="248" width="160" height="160" /><text x="600" y="350" text-anchor="middle">One person writes it</text>
-<picture name="second-partner-review" x="1030" y="248" width="160" height="160" /><text x="1030" y="350" text-anchor="middle">Two people sign</text>
-<picture name="teller" x="1460" y="248" width="160" height="160" /><text x="1460" y="350" text-anchor="middle">Bank pays</text>
-<wave y="412" />
-<text x="0" y="500" font-weight="500">The same bill, paid online</text>
-<trail y="750" stops="170, 600, 1460" />
-<picture name="bills" x="170" y="712" width="160" height="160" /><text x="170" y="814" text-anchor="middle">Bill comes in</text>
-<picture name="keyboard" x="600" y="712" width="160" height="160" /><text x="600" y="814" text-anchor="middle">One person types it in</text>
-<picture name="no-review" x="1030" y="712" width="160" height="160" /><text x="1030" y="814" text-anchor="middle" font-weight="500">Nobody signs</text>
-<picture name="teller" x="1460" y="712" width="160" height="160" /><text x="1460" y="814" text-anchor="middle">Bank pays</text>
+<trail y="308" stops="170, 600, 1030, 1460" />
+<picture name="bills" x="170" y="248" width="160" height="160" /><text x="170" y="396" text-anchor="middle">Bill comes in</text>
+<picture name="check" x="600" y="248" width="160" height="160" /><text x="600" y="396" text-anchor="middle">One person writes it</text>
+<picture name="second-partner-review" x="1030" y="248" width="160" height="160" /><text x="1030" y="396" text-anchor="middle">Two people sign</text>
+<picture name="teller" x="1460" y="248" width="160" height="160" /><text x="1460" y="396" text-anchor="middle">Bank pays</text>
+<wave y="458" />
+<text x="0" y="546" font-weight="500">The same bill, paid online</text>
+<trail y="818" stops="170, 600, 1460" />
+<picture name="bills" x="170" y="758" width="160" height="160" /><text x="170" y="906" text-anchor="middle">Bill comes in</text>
+<picture name="keyboard" x="600" y="758" width="160" height="160" /><text x="600" y="906" text-anchor="middle">One person types it in</text>
+<picture name="no-review" x="1030" y="758" width="160" height="160" /><text x="1030" y="906" text-anchor="middle" font-weight="500">Nobody signs</text>
+<picture name="teller" x="1460" y="758" width="160" height="160" /><text x="1460" y="906" text-anchor="middle">Bank pays</text>
 [phone]
 table tight A bill | By check | Online
 - Comes in | Yes | Yes

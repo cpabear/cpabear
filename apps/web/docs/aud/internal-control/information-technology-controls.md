@@ -684,16 +684,16 @@ svg h=516
 <rect x="330" y="0" width="310" height="300" fill="var(--track)" /><picture name="price-tag" x="485" y="166" width="150" height="150" /><text x="485" y="218" text-anchor="middle">Discount</text><text x="485" y="266" text-anchor="middle">limit</text>
 <rect x="660" y="0" width="310" height="300" fill="var(--track)" /><picture name="bills" x="815" y="166" width="150" height="150" /><text x="815" y="218" text-anchor="middle">List of</text><text x="815" y="266" text-anchor="middle">unpaid bills</text>
 <rect x="0" y="316" width="970" height="200" fill="var(--track)" /><text x="485" y="400" text-anchor="middle" font-weight="500">The booking system</text><text x="485" y="466" text-anchor="middle">Nobody approves changes</text>
-<rect x="1150" y="0" width="530" height="300" fill="var(--tint)" /><picture name="overtime" x="1415" y="166" width="150" height="150" /><text x="1415" y="218" text-anchor="middle">Workers'</text><text x="1415" y="266" text-anchor="middle">overtime</text>
-<rect x="1150" y="316" width="530" height="200" fill="var(--tint)" /><text x="1415" y="400" text-anchor="middle" font-weight="500">The payroll system</text><text x="1415" y="466" text-anchor="middle">Every change is approved</text>
+<rect x="1150" y="0" width="530" height="300" fill="#ecffef" /><picture name="overtime" x="1415" y="166" width="150" height="150" /><text x="1415" y="218" text-anchor="middle">Workers'</text><text x="1415" y="266" text-anchor="middle">overtime</text>
+<rect x="1150" y="316" width="530" height="200" fill="#ecffef" /><text x="1415" y="400" text-anchor="middle" font-weight="500">The payroll system</text><text x="1415" y="466" text-anchor="middle">Every change is approved</text>
 [phone]
 svg w=760 h=894
 <rect x="0" y="0" width="244" height="240" fill="var(--track)" /><picture name="guest-check" x="122" y="125" width="110" height="110" /><text x="122" y="168" text-anchor="middle">Guests'</text><text x="122" y="212" text-anchor="middle">bills</text>
 <rect x="258" y="0" width="244" height="240" fill="var(--track)" /><picture name="price-tag" x="380" y="125" width="110" height="110" /><text x="380" y="168" text-anchor="middle">Discount</text><text x="380" y="212" text-anchor="middle">limit</text>
 <rect x="516" y="0" width="244" height="240" fill="var(--track)" /><picture name="bills" x="638" y="125" width="110" height="110" /><text x="638" y="168" text-anchor="middle">Unpaid</text><text x="638" y="212" text-anchor="middle">bills</text>
 <rect x="0" y="254" width="760" height="160" fill="var(--track)" /><text x="380" y="322" text-anchor="middle" font-weight="500">The booking system</text><text x="380" y="376" text-anchor="middle">Nobody approves changes</text>
-<rect x="0" y="494" width="760" height="226" fill="var(--tint)" /><picture name="overtime" x="380" y="625" width="110" height="110" /><text x="380" y="680" text-anchor="middle">Workers' overtime</text>
-<rect x="0" y="734" width="760" height="160" fill="var(--tint)" /><text x="380" y="802" text-anchor="middle" font-weight="500">The payroll system</text><text x="380" y="856" text-anchor="middle">Every change is approved</text>
+<rect x="0" y="494" width="760" height="226" fill="#ecffef" /><picture name="overtime" x="380" y="625" width="110" height="110" /><text x="380" y="680" text-anchor="middle">Workers' overtime</text>
+<rect x="0" y="734" width="760" height="160" fill="#ecffef" /><text x="380" y="802" text-anchor="middle" font-weight="500">The payroll system</text><text x="380" y="856" text-anchor="middle">Every change is approved</text>
 ```
 
 <MultipleChoice id="MCQ-AUD-01970">
@@ -847,11 +847,11 @@ An IT control often would not prevent or detect a misstatement by itself, so its
 # From a weak IT control to the financial statements
 text: The chain that decides how serious the weakness is. Nobody approves changes to the booking system, so any guest's bill could be wrong, and the bills add up to $9 million of room revenue. A material misstatement is reasonably possible, so it is a material weakness.
 slide: aud/6.5/serious/2
-svg h=360
-<trail y="216" stops="260, 840, 1420" />
-<picture name="no-review" x="260" y="180" width="180" height="180" /><text x="260" y="292" text-anchor="middle">Nobody approves</text><text x="260" y="344" text-anchor="middle">the changes</text>
-<picture name="guest-check" x="840" y="180" width="180" height="180" /><text x="840" y="292" text-anchor="middle">Any bill</text><text x="840" y="344" text-anchor="middle">could be wrong</text>
-<picture name="cash" x="1420" y="180" width="180" height="180" /><text x="1420" y="292" text-anchor="middle">$9 million</text><text x="1420" y="344" text-anchor="middle">of room revenue</text>
+svg h=396
+<trail y="240" stops="260, 840, 1420" />
+<picture name="no-review" x="260" y="180" width="180" height="180" /><text x="260" y="328" text-anchor="middle">Nobody approves</text><text x="260" y="380" text-anchor="middle">the changes</text>
+<picture name="guest-check" x="840" y="180" width="180" height="180" /><text x="840" y="328" text-anchor="middle">Any bill</text><text x="840" y="380" text-anchor="middle">could be wrong</text>
+<picture name="cash" x="1420" y="180" width="180" height="180" /><text x="1420" y="328" text-anchor="middle">$9 million</text><text x="1420" y="380" text-anchor="middle">of room revenue</text>
 text A material misstatement is reasonably possible: __=yellow a material weakness__
 [phone]
 list numbers

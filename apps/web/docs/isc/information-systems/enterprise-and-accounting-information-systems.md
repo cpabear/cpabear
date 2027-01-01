@@ -335,20 +335,20 @@ EDI speeds up the order-to-cash (selling and collecting) and purchase-to-pay (bu
 ```drawing
 # Checks stand in for the person who typed it
 text: What happens to a purchase order that Polar Inc. sends to Bear Co. by EDI. Bear Co.'s system checks it against its customer master file and approved price list, turns it into a sales order in the ERP system with no retyping, and sends Polar Inc. an acknowledgment.
-svg h=378
-<trail y="202" stops="210, 630, 1050, 1470" />
+svg h=416
+<trail y="220" stops="210, 630, 1050, 1470" />
 <picture name="form" x="210" y="160" width="160" height="160" />
-<text x="210" y="270" text-anchor="middle" font-weight="500">Purchase order</text>
-<text class="ax" x="210" y="318" text-anchor="middle">Polar Inc. sends it</text>
+<text x="210" y="308" text-anchor="middle" font-weight="500">Purchase order</text>
+<text class="ax" x="210" y="356" text-anchor="middle">Polar Inc. sends it</text>
 <picture name="checklist" x="630" y="160" width="160" height="160" />
-<text x="630" y="270" text-anchor="middle" font-weight="500" fill="var(--green-text)">Checks</text>
-<text class="ax" x="630" y="318" text-anchor="middle"><tspan x="630">Customer file and</tspan><tspan x="630" dy="46">price list</tspan></text>
+<text x="630" y="308" text-anchor="middle" font-weight="500" fill="var(--green-text)">Checks</text>
+<text class="ax" x="630" y="356" text-anchor="middle"><tspan x="630">Customer file and</tspan><tspan x="630" dy="46">price list</tspan></text>
 <picture name="invoice" x="1050" y="160" width="160" height="160" />
-<text x="1050" y="270" text-anchor="middle" font-weight="500">Sales order</text>
-<text class="ax" x="1050" y="318" text-anchor="middle"><tspan x="1050">In Bear Co.&apos;s ERP,</tspan><tspan x="1050" dy="46">with no retyping</tspan></text>
+<text x="1050" y="308" text-anchor="middle" font-weight="500">Sales order</text>
+<text class="ax" x="1050" y="356" text-anchor="middle"><tspan x="1050">In Bear Co.&apos;s ERP,</tspan><tspan x="1050" dy="46">with no retyping</tspan></text>
 <picture name="envelope" x="1470" y="160" width="160" height="160" />
-<text x="1470" y="270" text-anchor="middle" font-weight="500">Acknowledgment</text>
-<text class="ax" x="1470" y="318" text-anchor="middle"><tspan x="1470">Goes back to</tspan><tspan x="1470" dy="46">Polar Inc.</tspan></text>
+<text x="1470" y="308" text-anchor="middle" font-weight="500">Acknowledgment</text>
+<text class="ax" x="1470" y="356" text-anchor="middle"><tspan x="1470">Goes back to</tspan><tspan x="1470" dy="46">Polar Inc.</tspan></text>
 [phone]
 svg h=611 w=760
 <path d="M54 116V140" fill="none" stroke="var(--line)" stroke-width="4" />

@@ -612,12 +612,12 @@ This happened to many employers at once. In December 2021, a ransomware attack o
 # The first report covers nothing after June 2021
 text: Four dates at Harford County. June 2021, the auditor's tests stop. December 2021, the time system goes down. March 2022, the report comes out. May 2022, a second report looks at July 2021 through April 2022.
 slide: aud/8.2/hook/3
-svg h=352
-<trail y="208" stops="210, 630, 1050, 1470" />
-<picture name="plan" x="210" y="170" width="170" height="170" /><text x="210" y="284" text-anchor="middle">June 2021</text><text class="ax" x="210" y="336" text-anchor="middle">The tests stop here</text>
-<picture name="unplugged" x="630" y="170" width="170" height="170" /><text x="630" y="284" text-anchor="middle">December 2021</text><text class="ax" x="630" y="336" text-anchor="middle">The time system fails</text>
-<picture name="report" x="1050" y="170" width="170" height="170" /><text x="1050" y="284" text-anchor="middle">March 2022</text><text class="ax" x="1050" y="336" text-anchor="middle">The report</text>
-<picture name="marked-return" x="1470" y="170" width="170" height="170" /><text x="1470" y="284" text-anchor="middle">May 2022</text><text class="ax" x="1470" y="336" text-anchor="middle">A second report</text>
+svg h=386
+<trail y="230" stops="210, 630, 1050, 1470" />
+<picture name="plan" x="210" y="170" width="170" height="170" /><text x="210" y="318" text-anchor="middle">June 2021</text><text class="ax" x="210" y="370" text-anchor="middle">The tests stop here</text>
+<picture name="unplugged" x="630" y="170" width="170" height="170" /><text x="630" y="318" text-anchor="middle">December 2021</text><text class="ax" x="630" y="370" text-anchor="middle">The time system fails</text>
+<picture name="report" x="1050" y="170" width="170" height="170" /><text x="1050" y="318" text-anchor="middle">March 2022</text><text class="ax" x="1050" y="370" text-anchor="middle">The report</text>
+<picture name="marked-return" x="1470" y="170" width="170" height="170" /><text x="1470" y="318" text-anchor="middle">May 2022</text><text class="ax" x="1470" y="370" text-anchor="middle">A second report</text>
 [phone]
 timeline 0..11
 - 0 June 2021 ;; The tests stop here

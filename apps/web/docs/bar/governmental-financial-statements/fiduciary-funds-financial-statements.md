@@ -129,13 +129,13 @@ Fiduciary funds are **never** included in the government-wide financial statemen
 # The government-wide statements leave fiduciary funds out
 text: What the government-wide statements cover. Governmental activities and business-type activities are in them. Fiduciary funds stand outside, and appear only in the fiduciary fund statements.
 svg h=420
-<rect x="0" y="0" width="1090" height="330" fill="var(--tint)" />
+<rect x="0" y="0" width="1090" height="330" fill="#ecffef" />
 <picture name="government" x="290" y="240" width="300" height="210" /><picture name="well-pump" x="800" y="240" width="220" height="210" /><picture name="grandparent" x="1420" y="240" width="250" height="210" />
 <text x="290" y="296" text-anchor="middle">Governmental activities</text><text x="800" y="296" text-anchor="middle">Business-type activities</text><text x="1420" y="296" text-anchor="middle">Fiduciary funds</text>
 <text x="0" y="392" font-weight="500">In the government-wide statements</text><text x="1420" y="392" text-anchor="middle" class="ax">Only in their own statements</text>
 [phone]
 svg h=880 w=760
-<rect x="0" y="0" width="760" height="510" fill="var(--tint)" />
+<rect x="0" y="0" width="760" height="510" fill="#ecffef" />
 <picture name="government" x="150" y="220" width="250" height="190" /><picture name="well-pump" x="150" y="470" width="190" height="190" /><picture name="grandparent" x="150" y="860" width="210" height="200" />
 <text x="290" y="150">Governmental activities</text><text x="290" y="400">Business-type activities</text>
 <text x="0" y="566" font-weight="500">In the government-wide statements</text>

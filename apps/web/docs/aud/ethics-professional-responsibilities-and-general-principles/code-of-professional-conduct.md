@@ -505,12 +505,12 @@ Before performing the service, the firm should document in writing its understan
 # Under the AICPA's rule, Kodiak makes the decisions
 text: The audit firm proposes a journal entry, Kodiak's controller approves it, the firm posts it, and Kodiak accepts responsibility for the records. The approval and the responsibility have to stay with the client.
 slide: aud/2.3/books/2
-svg h=362
-<trail y="202" stops="180, 620, 1060, 1500" />
-<g><picture name="pen-change" x="180" y="160" width="160" height="160" /><text x="180" y="280" text-anchor="middle">Propose the entry</text><text class="ax" x="180" y="332" text-anchor="middle">The firm</text></g>
-<g><picture name="stamp" x="620" y="160" width="160" height="160" /><text x="620" y="280" text-anchor="middle">Approve it</text><text x="620" y="332" text-anchor="middle" style="fill:var(--green-text)">Kodiak's controller</text></g>
-<g><picture name="logbook" x="1060" y="160" width="160" height="160" /><text x="1060" y="280" text-anchor="middle">Post it</text><text class="ax" x="1060" y="332" text-anchor="middle">The firm</text></g>
-<g><picture name="signing" x="1500" y="160" width="160" height="160" /><text x="1500" y="280" text-anchor="middle">Take responsibility</text><text x="1500" y="332" text-anchor="middle" style="fill:var(--green-text)">Kodiak</text></g>
+svg h=390
+<trail y="220" stops="180, 620, 1060, 1500" />
+<g><picture name="pen-change" x="180" y="160" width="160" height="160" /><text x="180" y="308" text-anchor="middle">Propose the entry</text><text class="ax" x="180" y="360" text-anchor="middle">The firm</text></g>
+<g><picture name="stamp" x="620" y="160" width="160" height="160" /><text x="620" y="308" text-anchor="middle">Approve it</text><text x="620" y="360" text-anchor="middle" style="fill:var(--green-text)">Kodiak's controller</text></g>
+<g><picture name="logbook" x="1060" y="160" width="160" height="160" /><text x="1060" y="308" text-anchor="middle">Post it</text><text class="ax" x="1060" y="360" text-anchor="middle">The firm</text></g>
+<g><picture name="signing" x="1500" y="160" width="160" height="160" /><text x="1500" y="308" text-anchor="middle">Take responsibility</text><text x="1500" y="360" text-anchor="middle" style="fill:var(--green-text)">Kodiak</text></g>
 [phone]
 list numbers
 - Propose the entry ;; The firm
@@ -595,10 +595,10 @@ For the books, the payroll, and other payments, an interpretation shows where he
 # Help with the payroll, step by step
 text: Four steps in order. A manager at Sun Bear approves the hours, the audit firm computes the pay, the firm prints the checks, and Sun Bear's controller reviews and signs them. The first and last steps are the client's, and the firm has the two in the middle.
 slide: aud/2.8/pay
-svg h=376
+svg h=398
 <picture name="calendar" x="175" y="180" width="180" height="180" /><picture name="calculator-tape" x="618" y="180" width="180" height="180" /><picture name="pay-stubs" x="1062" y="180" width="180" height="180" /><picture name="check" x="1505" y="180" width="180" height="180" />
-<trail y="226" stops="a0 175, a1 618, a2 1062, a3 1505" />
-<text x="175" y="306" text-anchor="middle">Sun Bear approves<tspan x="175" dy="46">the hours</tspan></text><text x="618" y="306" text-anchor="middle">The firm computes<tspan x="618" dy="46">the pay</tspan></text><text x="1062" y="306" text-anchor="middle">The firm prints<tspan x="1062" dy="46">the checks</tspan></text><text x="1505" y="306" text-anchor="middle">Sun Bear reviews<tspan x="1505" dy="46">and signs</tspan></text>
+<trail y="240" stops="a0 175, a1 618, a2 1062, a3 1505" />
+<text x="175" y="328" text-anchor="middle">Sun Bear approves<tspan x="175" dy="46">the hours</tspan></text><text x="618" y="328" text-anchor="middle">The firm computes<tspan x="618" dy="46">the pay</tspan></text><text x="1062" y="328" text-anchor="middle">The firm prints<tspan x="1062" dy="46">the checks</tspan></text><text x="1505" y="328" text-anchor="middle">Sun Bear reviews<tspan x="1505" dy="46">and signs</tspan></text>
 [phone]
 svg w=820 h=580
 <picture name="calendar" x="64" y="108" width="112" height="112" /><text x="150" y="44">Sun Bear approves<tspan x="150" dy="46">the hours</tspan></text><path class="gr" d="M0 126H820" />
@@ -659,11 +659,11 @@ For a system that produces information significant to the financial statements, 
 # How far the auditor can go with a vendor's software
 text: Four steps in order. Installing a vendor's software and configuring it with the client's choices are allowed. Changing the vendor's code and running the system afterward impair independence.
 slide: aud/2.8/system
-svg h=466
+svg h=488
 <picture name="software-box" x="175" y="180" width="180" height="180" /><picture name="control-panel" x="618" y="180" width="180" height="180" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="1062" y="180" width="180" height="180" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="system-setup" x="1505" y="180" width="180" height="180" /></g>
-<trail y="226" stops="a0 175, a1 618, a2 1062, a3 1505" />
-<text x="175" y="306" text-anchor="middle">Install<tspan x="175" dy="46">the software</tspan></text><text x="618" y="306" text-anchor="middle">Configure, with<tspan x="618" dy="46">the client's choices</tspan></text><text x="1062" y="306" text-anchor="middle">Change<tspan x="1062" dy="46">the vendor's code</tspan></text><text x="1505" y="306" text-anchor="middle">Run it<tspan x="1505" dy="46">afterward</tspan></text>
-<text x="175" y="442" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="618" y="442" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="1062" y="442" text-anchor="middle" font-weight="500">Impairs</text><text x="1505" y="442" text-anchor="middle" font-weight="500">Impairs</text>
+<trail y="240" stops="a0 175, a1 618, a2 1062, a3 1505" />
+<text x="175" y="328" text-anchor="middle">Install<tspan x="175" dy="46">the software</tspan></text><text x="618" y="328" text-anchor="middle">Configure, with<tspan x="618" dy="46">the client's choices</tspan></text><text x="1062" y="328" text-anchor="middle">Change<tspan x="1062" dy="46">the vendor's code</tspan></text><text x="1505" y="328" text-anchor="middle">Run it<tspan x="1505" dy="46">afterward</tspan></text>
+<text x="175" y="464" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="618" y="464" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="1062" y="464" text-anchor="middle" font-weight="500">Impairs</text><text x="1505" y="464" text-anchor="middle" font-weight="500">Impairs</text>
 [phone]
 svg w=820 h=580
 <picture name="software-box" x="64" y="108" width="112" height="112" /><text x="150" y="44">Install<tspan x="150" dy="46">the software</tspan></text><text x="820" y="44" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Allowed</text><path class="gr" d="M0 126H820" />

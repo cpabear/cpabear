@@ -434,14 +434,14 @@ Two points about this reach are often tested. First, for an organization outside
 # Where people are counts, not their citizenship
 text: Customers of three U.S. organizations. Subscribers in Spain who pay Cub Entertainment in euros and people whom an app tracks while they are in Italy are in the EU, so the GDPR applies. French citizens living in Chicago, whom a U.S. bank serves, are outside the EU, so those customers do not bring the bank under it.
 svg h=390
-<rect x="0" y="0" width="1090" height="390" fill="var(--tint)" /><rect x="1120" y="0" width="560" height="390" fill="var(--track)" />
+<rect x="0" y="0" width="1090" height="390" fill="#ecffef" /><rect x="1120" y="0" width="560" height="390" fill="var(--track)" />
 <text x="36" y="56" font-weight="500" fill="var(--green-text)">In the EU, so the GDPR applies</text><text x="1156" y="56" font-weight="500">Outside the EU</text>
 <picture name="television" x="111" y="244" width="150" height="150" /><text x="36" y="298" font-weight="500">Viewers in Spain</text><text x="36" y="346">Pay in euros</text>
 <picture name="smartphone" x="641" y="244" width="150" height="150" /><text x="566" y="298" font-weight="500">App users in Italy</text><text x="566" y="346">Tracked by the app</text>
 <picture name="bank" x="1231" y="244" width="150" height="150" /><text x="1156" y="298" font-weight="500">French citizens in Chicago</text><text class="ax" x="1156" y="346">Served by a U.S. bank</text>
 [phone]
 svg h=644 w=760
-<rect x="0" y="0" width="760" height="394" fill="var(--tint)" /><rect x="0" y="412" width="760" height="232" fill="var(--track)" />
+<rect x="0" y="0" width="760" height="394" fill="#ecffef" /><rect x="0" y="412" width="760" height="232" fill="var(--track)" />
 <text x="30" y="56" font-weight="500" fill="var(--green-text)">In the EU, so the GDPR applies</text><text x="30" y="468" font-weight="500">Outside the EU</text>
 <picture name="television" x="88" y="214" width="122" height="122" /><text x="172" y="144" font-weight="500">Viewers in Spain</text><text x="172" y="190">Pay in euros</text>
 <picture name="smartphone" x="88" y="364" width="122" height="122" /><text x="172" y="294" font-weight="500">App users in Italy</text><text x="172" y="340">Tracked by the app</text>
@@ -815,12 +815,12 @@ text: Two networks, each with a card system and three other systems. On the flat
 svg h=318
 <text x="0" y="34" font-weight="500">Flat network</text>
 <text x="910" y="34" font-weight="500">With a firewall</text>
-<rect x="0" y="76" width="770" height="170" fill="var(--tint)" />
+<rect x="0" y="76" width="770" height="170" fill="#ecffef" />
 <picture name="register" x="100" y="228" width="134" height="134" />
 <picture name="monitor" x="293" y="228" width="134" height="134" />
 <picture name="monitor" x="477" y="228" width="134" height="134" />
 <picture name="monitor" x="670" y="228" width="134" height="134" />
-<rect x="910" y="76" width="200" height="170" fill="var(--tint)" />
+<rect x="910" y="76" width="200" height="170" fill="#ecffef" />
 <rect x="1172" y="76" width="508" height="170" fill="var(--track)" />
 <path d="M1141 64V258" fill="none" stroke="var(--text)" stroke-width="7" />
 <picture name="register" x="1010" y="228" width="134" height="134" />
@@ -832,14 +832,14 @@ svg h=318
 [phone]
 svg h=632 w=760
 <text x="0" y="34" font-weight="500">Flat network</text>
-<rect x="0" y="58" width="760" height="150" fill="var(--tint)" />
+<rect x="0" y="58" width="760" height="150" fill="#ecffef" />
 <picture name="register" x="99" y="193" width="120" height="120" />
 <picture name="monitor" x="289" y="193" width="120" height="120" />
 <picture name="monitor" x="471" y="193" width="120" height="120" />
 <picture name="monitor" x="661" y="193" width="120" height="120" />
 <text class="ax" x="0" y="258">Every system is in scope</text>
 <text x="0" y="372" font-weight="500">With a firewall</text>
-<rect x="0" y="406" width="198" height="150" fill="var(--tint)" />
+<rect x="0" y="406" width="198" height="150" fill="#ecffef" />
 <rect x="258" y="406" width="502" height="150" fill="var(--track)" />
 <path d="M228 394V568" fill="none" stroke="var(--text)" stroke-width="7" />
 <picture name="register" x="99" y="541" width="120" height="120" />

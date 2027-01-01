@@ -30,13 +30,13 @@ A **business process** is the set of activities that turns an economic event int
 # Every sale goes through five steps
 text: Five steps in a row. A sale is initiated when the customer places an order, authorized when credit is approved, recorded when an order and an invoice are entered, processed when the system prices and posts it, and reported when it reaches the financial statements.
 slide: aud/6.6/money/2
-svg h=412
-<trail y="236" stops="160, 500, 840, 1180, 1520" />
-<g><picture name="form" x="160" y="196" width="220" height="190" /><text x="160" y="306" text-anchor="middle" font-weight="500">Initiated</text><text x="160" y="354" text-anchor="middle" class="ax">The customer</text><text x="160" y="398" text-anchor="middle" class="ax">places an order</text></g>
-<g><picture name="contract" x="500" y="196" width="220" height="190" /><text x="500" y="306" text-anchor="middle" font-weight="500">Authorized</text><text x="500" y="354" text-anchor="middle" class="ax">Credit is</text><text x="500" y="398" text-anchor="middle" class="ax">approved</text></g>
-<g><picture name="typing" x="840" y="196" width="220" height="190" /><text x="840" y="306" text-anchor="middle" font-weight="500">Recorded</text><text x="840" y="354" text-anchor="middle" class="ax">An order and an</text><text x="840" y="398" text-anchor="middle" class="ax">invoice are entered</text></g>
-<g><picture name="servers" x="1180" y="196" width="220" height="190" /><text x="1180" y="306" text-anchor="middle" font-weight="500">Processed</text><text x="1180" y="354" text-anchor="middle" class="ax">The system prices</text><text x="1180" y="398" text-anchor="middle" class="ax">and posts it</text></g>
-<g><picture name="report" x="1520" y="196" width="220" height="190" /><text x="1520" y="306" text-anchor="middle" font-weight="500">Reported</text><text x="1520" y="354" text-anchor="middle" class="ax">It reaches the</text><text x="1520" y="398" text-anchor="middle" class="ax">statements</text></g>
+svg h=450
+<trail y="256" stops="160, 500, 840, 1180, 1520" />
+<g><picture name="form" x="160" y="196" width="220" height="190" /><text x="160" y="344" text-anchor="middle" font-weight="500">Initiated</text><text x="160" y="392" text-anchor="middle" class="ax">The customer</text><text x="160" y="436" text-anchor="middle" class="ax">places an order</text></g>
+<g><picture name="contract" x="500" y="196" width="220" height="190" /><text x="500" y="344" text-anchor="middle" font-weight="500">Authorized</text><text x="500" y="392" text-anchor="middle" class="ax">Credit is</text><text x="500" y="436" text-anchor="middle" class="ax">approved</text></g>
+<g><picture name="typing" x="840" y="196" width="220" height="190" /><text x="840" y="344" text-anchor="middle" font-weight="500">Recorded</text><text x="840" y="392" text-anchor="middle" class="ax">An order and an</text><text x="840" y="436" text-anchor="middle" class="ax">invoice are entered</text></g>
+<g><picture name="servers" x="1180" y="196" width="220" height="190" /><text x="1180" y="344" text-anchor="middle" font-weight="500">Processed</text><text x="1180" y="392" text-anchor="middle" class="ax">The system prices</text><text x="1180" y="436" text-anchor="middle" class="ax">and posts it</text></g>
+<g><picture name="report" x="1520" y="196" width="220" height="190" /><text x="1520" y="344" text-anchor="middle" font-weight="500">Reported</text><text x="1520" y="392" text-anchor="middle" class="ax">It reaches the</text><text x="1520" y="436" text-anchor="middle" class="ax">statements</text></g>
 [phone]
 svg h=876 w=760
 <g><picture name="form" x="110" y="150" width="190" height="146" /><text x="270" y="62" font-weight="500">Initiated</text><text x="270" y="106" class="ax">The customer</text><text x="270" y="150" class="ax">places an order</text></g>

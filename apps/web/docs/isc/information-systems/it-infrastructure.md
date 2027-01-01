@@ -703,23 +703,23 @@ COSO's guidance organizes questions like these by the five components of the ERM
 ```drawing
 # Five components keep a cloud decision in view
 text: The five components of COSO's enterprise risk management framework applied to the cloud. Governance and culture: the board oversees cloud use. Strategy and objective-setting: cloud adoption fits the strategy and the risk appetite. Performance: cloud risks are identified, assessed, and answered. Review and revision: changes are monitored. Information, communication, and reporting: decision makers are kept informed.
-svg h=378
-<trail y="202" stops="168, 504, 840, 1176, 1512" />
+svg h=416
+<trail y="220" stops="168, 504, 840, 1176, 1512" />
 <picture name="boss" x="168" y="160" width="160" height="160" />
-<text x="168" y="270" text-anchor="middle" font-weight="500"><tspan x="168">Governance</tspan><tspan x="168" dy="44">and culture</tspan></text>
-<text class="ax" x="168" y="364" text-anchor="middle">Board oversight</text>
+<text x="168" y="308" text-anchor="middle" font-weight="500"><tspan x="168">Governance</tspan><tspan x="168" dy="44">and culture</tspan></text>
+<text class="ax" x="168" y="402" text-anchor="middle">Board oversight</text>
 <picture name="target" x="504" y="160" width="160" height="160" />
-<text x="504" y="270" text-anchor="middle" font-weight="500"><tspan x="504">Strategy and</tspan><tspan x="504" dy="44">objective-setting</tspan></text>
-<text class="ax" x="504" y="364" text-anchor="middle">Fit with appetite</text>
+<text x="504" y="308" text-anchor="middle" font-weight="500"><tspan x="504">Strategy and</tspan><tspan x="504" dy="44">objective-setting</tspan></text>
+<text class="ax" x="504" y="402" text-anchor="middle">Fit with appetite</text>
 <picture name="gauge" x="840" y="160" width="160" height="160" />
-<text x="840" y="270" text-anchor="middle" font-weight="500">Performance</text>
-<text class="ax" x="840" y="364" text-anchor="middle">Risks assessed</text>
+<text x="840" y="308" text-anchor="middle" font-weight="500">Performance</text>
+<text class="ax" x="840" y="402" text-anchor="middle">Risks assessed</text>
 <picture name="cycle" x="1176" y="160" width="160" height="160" />
-<text x="1176" y="270" text-anchor="middle" font-weight="500"><tspan x="1176">Review and</tspan><tspan x="1176" dy="44">revision</tspan></text>
-<text class="ax" x="1176" y="364" text-anchor="middle">Changes watched</text>
+<text x="1176" y="308" text-anchor="middle" font-weight="500"><tspan x="1176">Review and</tspan><tspan x="1176" dy="44">revision</tspan></text>
+<text class="ax" x="1176" y="402" text-anchor="middle">Changes watched</text>
 <picture name="megaphone" x="1512" y="160" width="160" height="160" />
-<text x="1512" y="270" text-anchor="middle" font-weight="500"><tspan x="1512">Information and</tspan><tspan x="1512" dy="44">reporting</tspan></text>
-<text class="ax" x="1512" y="364" text-anchor="middle">Leaders informed</text>
+<text x="1512" y="308" text-anchor="middle" font-weight="500"><tspan x="1512">Information and</tspan><tspan x="1512" dy="44">reporting</tspan></text>
+<text class="ax" x="1512" y="402" text-anchor="middle">Leaders informed</text>
 [phone]
 svg h=713 w=760
 <path d="M54 116V140" fill="none" stroke="var(--line)" stroke-width="4" />

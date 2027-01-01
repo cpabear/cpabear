@@ -241,14 +241,14 @@ svg h=414
 <rect x="423" y="0" width="411" height="230" fill="var(--track)" /><picture name="calculator-tape" x="628.5" y="164" width="140" height="140" /><text x="628.5" y="204" text-anchor="middle">Processing integrity</text>
 <rect x="846" y="0" width="411" height="230" fill="var(--track)" /><picture name="padlock" x="1051.5" y="164" width="140" height="140" /><text x="1051.5" y="204" text-anchor="middle">Confidentiality</text>
 <rect x="1269" y="0" width="411" height="230" fill="var(--track)" /><picture name="id-badge" x="1474.5" y="164" width="140" height="140" /><text x="1474.5" y="204" text-anchor="middle">Privacy</text>
-<rect x="0" y="242" width="1680" height="170" fill="var(--tint)" /><picture name="shield" x="90" y="398" width="142" height="142" /><text x="190" y="318" font-weight="500">Security</text><text x="190" y="366">The common criteria, in every SOC 2 report</text>
+<rect x="0" y="242" width="1680" height="170" fill="#ecffef" /><picture name="shield" x="90" y="398" width="142" height="142" /><text x="190" y="318" font-weight="500">Security</text><text x="190" y="366">The common criteria, in every SOC 2 report</text>
 [phone]
 svg h=630 w=760
 <rect x="0" y="0" width="374" height="220" fill="var(--track)" /><picture name="power-button" x="187" y="154" width="130" height="130" /><text x="187" y="194" text-anchor="middle">Availability</text>
 <rect x="386" y="0" width="374" height="220" fill="var(--track)" /><picture name="calculator-tape" x="573" y="154" width="130" height="130" /><text x="573" y="194" text-anchor="middle">Processing integrity</text>
 <rect x="0" y="232" width="374" height="220" fill="var(--track)" /><picture name="padlock" x="187" y="386" width="130" height="130" /><text x="187" y="426" text-anchor="middle">Confidentiality</text>
 <rect x="386" y="232" width="374" height="220" fill="var(--track)" /><picture name="id-badge" x="573" y="386" width="130" height="130" /><text x="573" y="426" text-anchor="middle">Privacy</text>
-<rect x="0" y="464" width="760" height="164" fill="var(--tint)" /><picture name="shield" x="64" y="604" width="112" height="112" /><text x="128" y="538" font-weight="500">Security</text><text x="128" y="584">The common criteria, in every report</text>
+<rect x="0" y="464" width="760" height="164" fill="#ecffef" /><picture name="shield" x="64" y="604" width="112" height="112" /><text x="128" y="538" font-weight="500">Security</text><text x="128" y="584">The common criteria, in every report</text>
 ```
 
 The **common criteria** apply in every SOC 2® engagement. They are the complete criteria for the security category and the foundation for every other category. They have two parts.
@@ -868,12 +868,12 @@ Typical CUECs include managing the user entity's own user accounts in the servic
 text: Three parties whose controls together achieve the objectives. The vendor, for example, guards the data center. The service organization reviews the vendor each year. Each customer removes access for its people who leave. The service auditor tests only the service organization's controls. The other two are listed in the description as assumed, and not tested.
 svg h=406
 <rect x="0" y="0" width="552" height="326" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="servers" x="276" y="168" width="146" height="146" /></g><text x="276" y="236" text-anchor="middle" font-weight="500">The vendor</text><text class="ax" x="276" y="284" text-anchor="middle">Guards the data center</text><text x="276" y="384" text-anchor="middle">Listed, not tested</text>
-<rect x="564" y="0" width="552" height="326" fill="var(--tint)" /><picture name="office" x="840" y="168" width="146" height="146" /><text x="840" y="236" text-anchor="middle" font-weight="500">The service organization</text><text class="ax" x="840" y="284" text-anchor="middle">Reviews the vendor each year</text><text x="840" y="384" text-anchor="middle" fill="var(--green-text)">Tested</text>
+<rect x="564" y="0" width="552" height="326" fill="#ecffef" /><picture name="office" x="840" y="168" width="146" height="146" /><text x="840" y="236" text-anchor="middle" font-weight="500">The service organization</text><text class="ax" x="840" y="284" text-anchor="middle">Reviews the vendor each year</text><text x="840" y="384" text-anchor="middle" fill="var(--green-text)">Tested</text>
 <rect x="1128" y="0" width="552" height="326" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="client-visit" x="1404" y="168" width="146" height="146" /></g><text x="1404" y="236" text-anchor="middle" font-weight="500">Each customer</text><text class="ax" x="1404" y="284" text-anchor="middle">Removes people who leave</text><text x="1404" y="384" text-anchor="middle">Listed, not tested</text>
 [phone]
 svg h=580 w=760
 <rect x="0" y="0" width="760" height="180" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="servers" x="84" y="155" width="130" height="130" /></g><text x="172" y="58" font-weight="500">The vendor</text><text class="ax" x="172" y="104">Guards the data center</text><text x="172" y="150">Listed, not tested</text>
-<rect x="0" y="192" width="760" height="180" fill="var(--tint)" /><picture name="office" x="84" y="347" width="130" height="130" /><text x="172" y="250" font-weight="500">The service organization</text><text class="ax" x="172" y="296">Reviews the vendor each year</text><text x="172" y="342" fill="var(--green-text)">Tested</text>
+<rect x="0" y="192" width="760" height="180" fill="#ecffef" /><picture name="office" x="84" y="347" width="130" height="130" /><text x="172" y="250" font-weight="500">The service organization</text><text class="ax" x="172" y="296">Reviews the vendor each year</text><text x="172" y="342" fill="var(--green-text)">Tested</text>
 <rect x="0" y="384" width="760" height="180" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="client-visit" x="84" y="539" width="130" height="130" /></g><text x="172" y="442" font-weight="500">Each customer</text><text class="ax" x="172" y="488">Removes people who leave</text><text x="172" y="534">Listed, not tested</text>
 ```
 

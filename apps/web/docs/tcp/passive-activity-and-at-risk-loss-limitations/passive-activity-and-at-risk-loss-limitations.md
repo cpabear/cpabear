@@ -31,11 +31,11 @@ The basis rules for each entity type are covered in the [S Corporations](/textbo
 ```drawing
 # A loss must get past four limits, in order
 text: A loss passes four limits in order before it is deducted. First, basis: does the owner have enough basis in the entity? Second, at risk: could the owner actually lose this much? Third, passive activity: did the owner materially participate? Fourth, excess business loss: do total business losses exceed the annual threshold? What clears all four is deducted.
-svg h=390
+svg h=412
 <picture name="wallet" x="168" y="160" width="160" height="160" /><picture name="clear" x="504" y="160" width="160" height="160" /><picture name="retired" x="840" y="160" width="160" height="160" /><picture name="height-bar" x="1176" y="160" width="160" height="160" /><picture name="tax-return" x="1512" y="160" width="160" height="160" />
-<trail y="208" stops="168, 504, 840, 1176, 1512" />
-<text x="168" y="286" text-anchor="middle" font-weight="500">Basis</text><text x="504" y="286" text-anchor="middle" font-weight="500">At risk</text><text x="840" y="286" text-anchor="middle" font-weight="500">Passive activity</text><text x="1176" y="286" text-anchor="middle" font-weight="500">Excess loss</text><text x="1512" y="286" text-anchor="middle" font-weight="500">Deducted</text>
-<text x="168" y="332" text-anchor="middle" class="ax">Enough basis?</text><text x="504" y="332" text-anchor="middle" class="ax">Yours to lose?</text><text x="840" y="332" text-anchor="middle" class="ax">Did you take part?</text><text x="1176" y="332" text-anchor="middle" class="ax">Over the cap?</text>
+<trail y="220" stops="168, 504, 840, 1176, 1512" />
+<text x="168" y="308" text-anchor="middle" font-weight="500">Basis</text><text x="504" y="308" text-anchor="middle" font-weight="500">At risk</text><text x="840" y="308" text-anchor="middle" font-weight="500">Passive activity</text><text x="1176" y="308" text-anchor="middle" font-weight="500">Excess loss</text><text x="1512" y="308" text-anchor="middle" font-weight="500">Deducted</text>
+<text x="168" y="354" text-anchor="middle" class="ax">Enough basis?</text><text x="504" y="354" text-anchor="middle" class="ax">Yours to lose?</text><text x="840" y="354" text-anchor="middle" class="ax">Did you take part?</text><text x="1176" y="354" text-anchor="middle" class="ax">Over the cap?</text>
 [phone]
 cards h=190
 - ![wallet] Basis ;; Is there enough basis?

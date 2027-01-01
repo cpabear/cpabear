@@ -773,17 +773,17 @@ A single control can play more than one role. Anti-malware software **prevents**
 ```drawing
 # Spotted in minutes, so little data was lost
 text: Bear Co.'s ransomware attack in three steps. The preventive controls, email filtering and the firewall, miss the phishing email. The detective controls, EDR and SIEM, spot the mass encryption within minutes. The corrective controls isolate the machines and restore the backups, so less than an hour of transactions is lost.
-svg h=384
-<trail y="208" stops="280, 840, 1400" />
+svg h=426
+<trail y="230" stops="280, 840, 1400" />
 <picture name="phishing" x="280" y="170" width="170" height="170" />
-<text x="280" y="276" text-anchor="middle" font-weight="500">Preventive controls</text>
-<text class="ax" x="280" y="324" text-anchor="middle"><tspan x="280">The email filter and</tspan><tspan x="280" dy="46">the firewall miss it</tspan></text>
+<text x="280" y="318" text-anchor="middle" font-weight="500">Preventive controls</text>
+<text class="ax" x="280" y="366" text-anchor="middle"><tspan x="280">The email filter and</tspan><tspan x="280" dy="46">the firewall miss it</tspan></text>
 <picture name="radar" x="840" y="170" width="170" height="170" />
-<text x="840" y="276" text-anchor="middle" font-weight="500" fill="var(--green-text)">Detective controls</text>
-<text class="ax" x="840" y="324" text-anchor="middle"><tspan x="840">Monitoring spots it</tspan><tspan x="840" dy="46">within minutes</tspan></text>
+<text x="840" y="318" text-anchor="middle" font-weight="500" fill="var(--green-text)">Detective controls</text>
+<text class="ax" x="840" y="366" text-anchor="middle"><tspan x="840">Monitoring spots it</tspan><tspan x="840" dy="46">within minutes</tspan></text>
 <picture name="servers" x="1400" y="170" width="170" height="170" />
-<text x="1400" y="276" text-anchor="middle" font-weight="500">Corrective controls</text>
-<text class="ax" x="1400" y="324" text-anchor="middle"><tspan x="1400">Machines isolated,</tspan><tspan x="1400" dy="46">backups restored</tspan></text>
+<text x="1400" y="318" text-anchor="middle" font-weight="500">Corrective controls</text>
+<text class="ax" x="1400" y="366" text-anchor="middle"><tspan x="1400">Machines isolated,</tspan><tspan x="1400" dy="46">backups restored</tspan></text>
 small Less than an hour of transactions was lost.
 [phone]
 svg h=471 w=760

@@ -89,13 +89,13 @@ The pages follow the order of an actual engagement, which is also the order of t
 # The chapters follow one audit, from start to finish
 text: Five stops in order. Ethics asks whether the auditor may take the client. Risk asks where the statements could be wrong. Evidence finds out whether they are. The report tells the readers. Reviews, attestation, and government audits come last.
 slide: aud/0.1/order
-svg h=410
-<trail y="230" stops="p1 170, p2 505, p3 840, p4 1175, p5 1510" />
-<g><picture name="shield" x="170" y="190" width="200" height="190" /><text x="170" y="306" text-anchor="middle" font-weight="500">Ethics</text><text class="ax" x="170" y="356" text-anchor="middle">May we take</text><text class="ax" x="170" y="400" text-anchor="middle">this client?</text></g>
-<g><picture name="search" x="505" y="190" width="200" height="190" /><text x="505" y="306" text-anchor="middle" font-weight="500">Risk</text><text class="ax" x="505" y="356" text-anchor="middle">Where could the</text><text class="ax" x="505" y="400" text-anchor="middle">numbers be wrong?</text></g>
-<g><picture name="tent-count" x="840" y="190" width="210" height="190" /><text x="840" y="306" text-anchor="middle" font-weight="500">Evidence</text><text class="ax" x="840" y="356" text-anchor="middle">Are they</text><text class="ax" x="840" y="400" text-anchor="middle">wrong?</text></g>
-<g><picture name="report" x="1175" y="190" width="200" height="190" /><text x="1175" y="306" text-anchor="middle" font-weight="500">The report</text><text class="ax" x="1175" y="356" text-anchor="middle">What do we</text><text class="ax" x="1175" y="400" text-anchor="middle">tell the readers?</text></g>
-<g><picture name="three-folders" x="1510" y="190" width="200" height="190" /><text x="1510" y="306" text-anchor="middle" font-weight="500">Other engagements</text><text class="ax" x="1510" y="356" text-anchor="middle">Reviews, attestation,</text><text class="ax" x="1510" y="400" text-anchor="middle">government audits</text></g>
+svg h=442
+<trail y="250" stops="p1 170, p2 505, p3 840, p4 1175, p5 1510" />
+<g><picture name="shield" x="170" y="190" width="200" height="190" /><text x="170" y="338" text-anchor="middle" font-weight="500">Ethics</text><text class="ax" x="170" y="388" text-anchor="middle">May we take</text><text class="ax" x="170" y="432" text-anchor="middle">this client?</text></g>
+<g><picture name="search" x="505" y="190" width="200" height="190" /><text x="505" y="338" text-anchor="middle" font-weight="500">Risk</text><text class="ax" x="505" y="388" text-anchor="middle">Where could the</text><text class="ax" x="505" y="432" text-anchor="middle">numbers be wrong?</text></g>
+<g><picture name="tent-count" x="840" y="190" width="210" height="190" /><text x="840" y="338" text-anchor="middle" font-weight="500">Evidence</text><text class="ax" x="840" y="388" text-anchor="middle">Are they</text><text class="ax" x="840" y="432" text-anchor="middle">wrong?</text></g>
+<g><picture name="report" x="1175" y="190" width="200" height="190" /><text x="1175" y="338" text-anchor="middle" font-weight="500">The report</text><text class="ax" x="1175" y="388" text-anchor="middle">What do we</text><text class="ax" x="1175" y="432" text-anchor="middle">tell the readers?</text></g>
+<g><picture name="three-folders" x="1510" y="190" width="200" height="190" /><text x="1510" y="338" text-anchor="middle" font-weight="500">Other engagements</text><text class="ax" x="1510" y="388" text-anchor="middle">Reviews, attestation,</text><text class="ax" x="1510" y="432" text-anchor="middle">government audits</text></g>
 [phone]
 svg h=960
 <g><picture name="shield" x="100" y="170" width="180" height="165" /><text x="226" y="88" font-weight="500">Ethics</text><text class="ax" x="226" y="136">May we take this client?</text></g>

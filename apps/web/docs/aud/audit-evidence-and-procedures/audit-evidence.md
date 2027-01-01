@@ -450,12 +450,12 @@ Inquiry is used throughout the audit, but inquiry alone rarely provides sufficie
 # Accounting is the last to see a sale
 text: Four steps of one sale and who sees each. The deal, which the sales staff make. The contract, which the in-house lawyers read. The shipment, which the warehouse sends. The entry, which accounting makes, last of all.
 slide: aud/7.3/who/2
-svg h=340
-<trail y="210" stops="210, 630, 1050, 1470" />
-<picture name="handshake" x="210" y="170" width="170" height="170" /><text x="210" y="278" text-anchor="middle" font-weight="500">The deal</text><text x="210" y="328" text-anchor="middle">Sales staff</text>
-<picture name="lawyer" x="630" y="170" width="170" height="170" /><text x="630" y="278" text-anchor="middle" font-weight="500">The contract</text><text x="630" y="328" text-anchor="middle">In-house lawyers</text>
-<picture name="delivery-truck" x="1050" y="170" width="170" height="170" /><text x="1050" y="278" text-anchor="middle" font-weight="500">The shipment</text><text x="1050" y="328" text-anchor="middle">Warehouse supervisors</text>
-<picture name="typing" x="1470" y="170" width="170" height="170" /><text x="1470" y="278" text-anchor="middle" font-weight="500">The entry</text><text x="1470" y="328" text-anchor="middle">Accounting</text>
+svg h=380
+<trail y="230" stops="210, 630, 1050, 1470" />
+<picture name="handshake" x="210" y="170" width="170" height="170" /><text x="210" y="318" text-anchor="middle" font-weight="500">The deal</text><text x="210" y="368" text-anchor="middle">Sales staff</text>
+<picture name="lawyer" x="630" y="170" width="170" height="170" /><text x="630" y="318" text-anchor="middle" font-weight="500">The contract</text><text x="630" y="368" text-anchor="middle">In-house lawyers</text>
+<picture name="delivery-truck" x="1050" y="170" width="170" height="170" /><text x="1050" y="318" text-anchor="middle" font-weight="500">The shipment</text><text x="1050" y="368" text-anchor="middle">Warehouse supervisors</text>
+<picture name="typing" x="1470" y="170" width="170" height="170" /><text x="1470" y="318" text-anchor="middle" font-weight="500">The entry</text><text x="1470" y="368" text-anchor="middle">Accounting</text>
 [phone]
 list numbers
 - The deal ;; Sales staff
@@ -575,27 +575,27 @@ A sale leaves a trail from the customer's order to the general ledger. What matt
 # One trail, and two directions to test it
 text: The trail of one sale, from the source documents (the customer's order, the shipping document, and the sales invoice) to the books (the sales journal and the general ledger). Tracing goes forward from the documents to the books and tests completeness. Vouching goes back from the books to the documents and tests occurrence, or existence for a balance.
 slide: aud/7.2/hook
-svg h=674
+svg h=722
 <arrow x="112" y="0" width="1456" class="green" text="Tracing goes forward: was it recorded? ;; Completeness" />
-<trail y="318" stops="150, 495, 840, 1185, 1530" />
-<picture name="form" x="150" y="282" width="150" height="150" /><text x="150" y="382" text-anchor="middle">Customer's<tspan x="150" dy="44">order</tspan></text>
-<picture name="shipping-log" x="495" y="282" width="150" height="150" /><text x="495" y="382" text-anchor="middle">Shipping<tspan x="495" dy="44">document</tspan></text>
-<picture name="invoice" x="840" y="282" width="150" height="150" /><text x="840" y="382" text-anchor="middle">Sales<tspan x="840" dy="44">invoice</tspan></text>
-<picture name="logbook" x="1185" y="282" width="150" height="150" /><text x="1185" y="382" text-anchor="middle">Sales<tspan x="1185" dy="44">journal</tspan></text>
-<picture name="ledger" x="1530" y="282" width="150" height="150" /><text x="1530" y="382" text-anchor="middle">General<tspan x="1530" dy="44">ledger</tspan></text>
-<path d="M50 466H940" stroke="var(--line)" stroke-width="3" />
-<text x="495" y="520" text-anchor="middle" font-weight="500">Source documents</text>
-<path d="M1085 466H1630" stroke="var(--line)" stroke-width="3" />
-<text x="1358" y="520" text-anchor="middle" font-weight="500">The books</text>
-<arrow x="112" y="574" width="1456" class="gray" way="back" text="Vouching goes back: is it real? ;; Occurrence, or existence" />
+<trail y="342" stops="150, 495, 840, 1185, 1530" />
+<picture name="form" x="150" y="282" width="150" height="150" /><text x="150" y="430" text-anchor="middle">Customer's<tspan x="150" dy="44">order</tspan></text>
+<picture name="shipping-log" x="495" y="282" width="150" height="150" /><text x="495" y="430" text-anchor="middle">Shipping<tspan x="495" dy="44">document</tspan></text>
+<picture name="invoice" x="840" y="282" width="150" height="150" /><text x="840" y="430" text-anchor="middle">Sales<tspan x="840" dy="44">invoice</tspan></text>
+<picture name="logbook" x="1185" y="282" width="150" height="150" /><text x="1185" y="430" text-anchor="middle">Sales<tspan x="1185" dy="44">journal</tspan></text>
+<picture name="ledger" x="1530" y="282" width="150" height="150" /><text x="1530" y="430" text-anchor="middle">General<tspan x="1530" dy="44">ledger</tspan></text>
+<path d="M50 514H940" stroke="var(--line)" stroke-width="3" />
+<text x="495" y="568" text-anchor="middle" font-weight="500">Source documents</text>
+<path d="M1085 514H1630" stroke="var(--line)" stroke-width="3" />
+<text x="1358" y="568" text-anchor="middle" font-weight="500">The books</text>
+<arrow x="112" y="622" width="1456" class="gray" way="back" text="Vouching goes back: is it real? ;; Occurrence, or existence" />
 [phone]
-svg h=604
+svg h=652
 <arrow x="0" y="0" width="760" class="green" text="Tracing ;; Tests completeness" />
-<trail y="308" stops="110, 380, 650" />
-<picture name="shipping-log" x="110" y="272" width="140" height="140" /><text x="110" y="372" text-anchor="middle">Shipping<tspan x="110" dy="44">document</tspan></text>
-<picture name="invoice" x="380" y="272" width="140" height="140" /><text x="380" y="372" text-anchor="middle">Sales<tspan x="380" dy="44">invoice</tspan></text>
-<picture name="logbook" x="650" y="272" width="140" height="140" /><text x="650" y="372" text-anchor="middle">Sales<tspan x="650" dy="44">journal</tspan></text>
-<arrow x="0" y="484" width="760" class="gray" way="back" text="Vouching ;; Tests occurrence" />
+<trail y="332" stops="110, 380, 650" />
+<picture name="shipping-log" x="110" y="272" width="140" height="140" /><text x="110" y="420" text-anchor="middle">Shipping<tspan x="110" dy="44">document</tspan></text>
+<picture name="invoice" x="380" y="272" width="140" height="140" /><text x="380" y="420" text-anchor="middle">Sales<tspan x="380" dy="44">invoice</tspan></text>
+<picture name="logbook" x="650" y="272" width="140" height="140" /><text x="650" y="420" text-anchor="middle">Sales<tspan x="650" dy="44">journal</tspan></text>
+<arrow x="0" y="532" width="760" class="gray" way="back" text="Vouching ;; Tests occurrence" />
 ```
 
 **Vouching example:** The auditor selects 25 sales from Polar Inc.'s sales journal and examines the related shipping documents and customer orders. This tests whether recorded sales actually **occurred**.

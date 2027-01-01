@@ -498,17 +498,17 @@ For a manufacturer, the inventory process follows goods as they move: received i
 ```drawing
 # Every move leaves a record
 text: Goods pass through five places, and each move has its own record. From the vendor to the storeroom it is a receiving report, from the storeroom to production a materials requisition, from production to finished goods a move ticket, and from finished goods to the customer a shipping document.
-svg h=350
-<trail y="238" stops="100, 470, 840, 1210, 1580" />
+svg h=420
+<trail y="276" stops="100, 470, 840, 1210, 1580" />
 <g><picture name="truck" x="100" y="160" width="160" height="160" /><text x="100" y="206" text-anchor="middle" font-weight="500">Vendor</text></g>
 <g><picture name="warehouse" x="470" y="160" width="160" height="160" /><text x="470" y="206" text-anchor="middle" font-weight="500">Storeroom</text></g>
 <g><picture name="factory" x="840" y="160" width="160" height="160" /><text x="840" y="206" text-anchor="middle" font-weight="500">Production</text></g>
 <g><picture name="packages" x="1210" y="160" width="160" height="160" /><text x="1210" y="206" text-anchor="middle" font-weight="500">Finished goods</text></g>
 <g><picture name="store" x="1580" y="160" width="160" height="160" /><text x="1580" y="206" text-anchor="middle" font-weight="500">Customer</text></g>
-<text x="285" y="294" text-anchor="middle" class="ax">Receiving</text><text x="285" y="338" text-anchor="middle" class="ax">report</text>
-<text x="655" y="294" text-anchor="middle" class="ax">Materials</text><text x="655" y="338" text-anchor="middle" class="ax">requisition</text>
-<text x="1025" y="294" text-anchor="middle" class="ax">Move</text><text x="1025" y="338" text-anchor="middle" class="ax">ticket</text>
-<text x="1395" y="294" text-anchor="middle" class="ax">Shipping</text><text x="1395" y="338" text-anchor="middle" class="ax">document</text>
+<text x="285" y="364" text-anchor="middle" class="ax">Receiving</text><text x="285" y="408" text-anchor="middle" class="ax">report</text>
+<text x="655" y="364" text-anchor="middle" class="ax">Materials</text><text x="655" y="408" text-anchor="middle" class="ax">requisition</text>
+<text x="1025" y="364" text-anchor="middle" class="ax">Move</text><text x="1025" y="408" text-anchor="middle" class="ax">ticket</text>
+<text x="1395" y="364" text-anchor="middle" class="ax">Shipping</text><text x="1395" y="408" text-anchor="middle" class="ax">document</text>
 [phone]
 svg h=890 w=760
 <g><picture name="truck" x="156" y="122" width="120" height="120" /><text x="230" y="75" font-weight="500">Vendor</text></g>

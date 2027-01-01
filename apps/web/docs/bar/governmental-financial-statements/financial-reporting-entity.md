@@ -305,13 +305,13 @@ Discretely presented component units appear **only** in the government-wide stat
 # Discretely presented units get columns of their own
 text: The columns of the government-wide statements. Governmental activities and business-type activities make up the primary government, and blended component units are counted inside them. The Housing Authority, which is discretely presented, stands to the right in a column of its own.
 svg h=440
-<rect x="0" y="0" width="500" height="330" fill="var(--track)" /><rect x="512" y="0" width="500" height="330" fill="var(--track)" /><rect x="1180" y="0" width="500" height="330" fill="var(--tint)" />
+<rect x="0" y="0" width="500" height="330" fill="var(--track)" /><rect x="512" y="0" width="500" height="330" fill="var(--track)" /><rect x="1180" y="0" width="500" height="330" fill="#ecffef" />
 <picture name="government" x="250" y="220" width="290" height="190" /><picture name="well-pump" x="762" y="220" width="200" height="190" /><picture name="apartments" x="1430" y="220" width="220" height="200" />
 <text x="250" y="286" text-anchor="middle">Governmental activities</text><text x="762" y="286" text-anchor="middle">Business-type activities</text><text x="1430" y="286" text-anchor="middle" font-weight="500">Housing Authority</text>
 <text x="506" y="396" text-anchor="middle" class="ax">The primary government, with its blended units</text><text x="1430" y="396" text-anchor="middle" class="ax">Discretely presented</text>
 [phone]
 svg h=840 w=760
-<rect x="0" y="0" width="760" height="230" fill="var(--track)" /><rect x="0" y="242" width="760" height="230" fill="var(--track)" /><rect x="0" y="590" width="760" height="230" fill="var(--tint)" />
+<rect x="0" y="0" width="760" height="230" fill="var(--track)" /><rect x="0" y="242" width="760" height="230" fill="var(--track)" /><rect x="0" y="590" width="760" height="230" fill="#ecffef" />
 <picture name="government" x="150" y="205" width="230" height="170" /><picture name="well-pump" x="150" y="447" width="180" height="170" /><picture name="apartments" x="150" y="800" width="180" height="180" />
 <text x="300" y="130">Governmental activities</text><text x="300" y="372">Business-type activities</text>
 <text x="0" y="530" class="ax">Blended units are counted in here</text>

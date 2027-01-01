@@ -215,14 +215,14 @@ Management decides what to do. Its response to each finding (the action it will 
 ```drawing
 # Fix the cause, or the finding comes back
 text: Two ways to answer one finding, that Polar Inc.'s signatures are six months out of date. Updating the signatures fixes only the condition, and since the task still belongs to no one, the same finding turns up at the next test. Assigning the task to a role and automating the updates, with alerts on failure, fixes the cause, and the finding does not come back.
-svg h=652
+svg h=740
 <text class="ax" x="300" y="36" text-anchor="middle">The finding</text><text class="ax" x="840" y="36" text-anchor="middle">The fix</text><text class="ax" x="1380" y="36" text-anchor="middle">The next test</text>
 <picture name="unplugged" x="300" y="214" width="140" height="140" /><picture name="cycle" x="840" y="214" width="140" height="140" /><picture name="unplugged" x="1380" y="214" width="140" height="140" />
-<trail y="256" stops="300, 840, 1380" />
-<text x="300" y="318" text-anchor="middle">Signatures out of date</text><text x="840" y="318" text-anchor="middle">Update them once</text><text x="1380" y="318" text-anchor="middle">Out of date again</text>
-<picture name="unplugged" x="300" y="540" width="140" height="140" /><picture name="id-badge" x="840" y="540" width="140" height="140" /><picture name="shield" x="1380" y="540" width="140" height="140" />
-<trail y="582" stops="300, 840, 1380" />
-<text x="300" y="644" text-anchor="middle">Signatures out of date</text><text x="840" y="644" text-anchor="middle">Give the task to a role, with alerts</text><text x="1380" y="644" text-anchor="middle">Up to date</text>
+<trail y="274" stops="300, 840, 1380" />
+<text x="300" y="362" text-anchor="middle">Signatures out of date</text><text x="840" y="362" text-anchor="middle">Update them once</text><text x="1380" y="362" text-anchor="middle">Out of date again</text>
+<picture name="unplugged" x="300" y="584" width="140" height="140" /><picture name="id-badge" x="840" y="584" width="140" height="140" /><picture name="shield" x="1380" y="584" width="140" height="140" />
+<trail y="644" stops="300, 840, 1380" />
+<text x="300" y="732" text-anchor="middle">Signatures out of date</text><text x="840" y="732" text-anchor="middle">Give the task to a role, with alerts</text><text x="1380" y="732" text-anchor="middle">Up to date</text>
 [phone]
 buckets
 - Fix the condition

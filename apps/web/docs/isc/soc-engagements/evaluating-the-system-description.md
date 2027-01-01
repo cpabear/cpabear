@@ -229,14 +229,14 @@ Deviations in a Type 2 report work differently. The service auditor's descriptio
 ```drawing
 # A corrected draft leaves no trace, and a late review does
 text: Two problems that management fixed, in the example of Honeycomb & Hollow's client. The advertising claim in the draft was deleted, and the report says nothing about it. After two quarterly access reviews were performed late, management added a reminder to its ticketing system, and the report still lists both late reviews in the results of tests.
-svg h=660
+svg h=748
 <text class="ax" x="300" y="36" text-anchor="middle">The team finds</text><text class="ax" x="840" y="36" text-anchor="middle">Management fixes it</text><text class="ax" x="1380" y="36" text-anchor="middle">The report</text>
 <picture name="megaphone" x="300" y="218" width="144" height="144" /><picture name="eraser" x="840" y="218" width="144" height="144" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="empty-page" x="1380" y="218" width="144" height="144" /></g>
-<trail y="260" stops="300, 840, 1380" />
-<text x="300" y="322" text-anchor="middle">An advertising claim</text><text x="840" y="322" text-anchor="middle">Deletes it from the draft</text><text class="ax" x="1380" y="322" text-anchor="middle">Says nothing about it</text>
-<picture name="missed-date" x="300" y="548" width="144" height="144" /><picture name="bell" x="840" y="548" width="144" height="144" /><picture name="report" x="1380" y="548" width="144" height="144" />
-<trail y="590" stops="300, 840, 1380" />
-<text x="300" y="652" text-anchor="middle">Two late access reviews</text><text x="840" y="652" text-anchor="middle">Adds a reminder</text><text x="1380" y="652" text-anchor="middle" fill="var(--green-text)">Lists both in the results</text>
+<trail y="278" stops="300, 840, 1380" />
+<text x="300" y="366" text-anchor="middle">An advertising claim</text><text x="840" y="366" text-anchor="middle">Deletes it from the draft</text><text class="ax" x="1380" y="366" text-anchor="middle">Says nothing about it</text>
+<picture name="missed-date" x="300" y="592" width="144" height="144" /><picture name="bell" x="840" y="592" width="144" height="144" /><picture name="report" x="1380" y="592" width="144" height="144" />
+<trail y="652" stops="300, 840, 1380" />
+<text x="300" y="740" text-anchor="middle">Two late access reviews</text><text x="840" y="740" text-anchor="middle">Adds a reminder</text><text x="1380" y="740" text-anchor="middle" fill="var(--green-text)">Lists both in the results</text>
 [phone]
 buckets
 - An advertising claim

@@ -277,14 +277,14 @@ Discipline usually begins with a **complaint** from a client, another CPA, a gov
 # From a complaint to the board's decision
 text: The five steps of board discipline in order: a complaint, an investigation, notice to the licensee, the chance for a hearing, and the board's decision, which a court can review.
 slide: reg/1.6/trouble/3
-svg w=1800 h=458
-<trail y="268" stops="s1 150, s2 520, s3 890, s4 1260, s5 1630" />
-<g><picture name="letter" x="150" y="220" width="210" height="190" /><text x="150" y="350" text-anchor="middle">Complaint</text></g>
-<g><picture name="magnifier" x="520" y="220" width="210" height="190" /><text x="520" y="350" text-anchor="middle">Investigation</text></g>
-<g><picture name="envelope" x="890" y="220" width="210" height="190" /><text x="890" y="350" text-anchor="middle">Notice</text></g>
-<g><picture name="hearing" x="1260" y="220" width="250" height="200" /><text x="1260" y="350" text-anchor="middle">Hearing</text></g>
-<g><picture name="gavel" x="1630" y="220" width="210" height="190" /><text x="1630" y="350" text-anchor="middle">Decision</text></g>
-<g><text class="ax" x="1630" y="402" text-anchor="middle">A court can</text><text class="ax" x="1630" y="446" text-anchor="middle">review it</text></g>
+svg w=1800 h=476
+<trail y="280" stops="s1 150, s2 520, s3 890, s4 1260, s5 1630" />
+<g><picture name="letter" x="150" y="220" width="210" height="190" /><text x="150" y="368" text-anchor="middle">Complaint</text></g>
+<g><picture name="magnifier" x="520" y="220" width="210" height="190" /><text x="520" y="368" text-anchor="middle">Investigation</text></g>
+<g><picture name="envelope" x="890" y="220" width="210" height="190" /><text x="890" y="368" text-anchor="middle">Notice</text></g>
+<g><picture name="hearing" x="1260" y="220" width="250" height="200" /><text x="1260" y="368" text-anchor="middle">Hearing</text></g>
+<g><picture name="gavel" x="1630" y="220" width="210" height="190" /><text x="1630" y="368" text-anchor="middle">Decision</text></g>
+<g><text class="ax" x="1630" y="420" text-anchor="middle">A court can</text><text class="ax" x="1630" y="464" text-anchor="middle">review it</text></g>
 [phone]
 list numbers
 - Complaint

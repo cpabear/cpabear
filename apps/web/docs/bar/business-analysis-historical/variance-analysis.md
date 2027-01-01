@@ -347,12 +347,12 @@ The choice matters for two reasons. Measuring at purchase is the more common met
 ```drawing
 # The price variance depends on when it is measured
 text: Panda Industries' bamboo in pounds. It bought 6,500 pounds, on which the price variance is $1,300. It used 6,300, on which the price variance would be $1,260. The standard allowed 6,000, so the quantity variance is $1,500, for 300 pounds.
-svg h=444
+svg h=486
 <picture name="delivery-truck" x="250" y="180" width="180" height="180" /><picture name="factory" x="840" y="180" width="180" height="180" /><picture name="checklist" x="1430" y="180" width="180" height="180" />
-<trail y="210" stops="250, 840, 1430" />
-<text x="250" y="286" text-anchor="middle" font-weight="500">Bought: 6,500 pounds</text><text class="ax" text-anchor="middle"><tspan x="250" y="390">$1,300 price variance,</tspan><tspan x="250" dy="44">measured at purchase</tspan></text>
-<text x="840" y="286" text-anchor="middle" font-weight="500">Used: 6,300 pounds</text><text class="ax" text-anchor="middle"><tspan x="840" y="390">$1,260 price variance,</tspan><tspan x="840" dy="44">measured at use</tspan></text>
-<text x="1430" y="286" text-anchor="middle" font-weight="500">Allowed: 6,000 pounds</text><text class="ax" text-anchor="middle"><tspan x="1430" y="390">$1,500 quantity variance,</tspan><tspan x="1430" dy="44">either way</tspan></text>
+<trail y="240" stops="250, 840, 1430" />
+<text x="250" y="328" text-anchor="middle" font-weight="500">Bought: 6,500 pounds</text><text class="ax" text-anchor="middle"><tspan x="250" y="390">$1,300 price variance,</tspan><tspan x="250" dy="44">measured at purchase</tspan></text>
+<text x="840" y="328" text-anchor="middle" font-weight="500">Used: 6,300 pounds</text><text class="ax" text-anchor="middle"><tspan x="840" y="390">$1,260 price variance,</tspan><tspan x="840" dy="44">measured at use</tspan></text>
+<text x="1430" y="328" text-anchor="middle" font-weight="500">Allowed: 6,000 pounds</text><text class="ax" text-anchor="middle"><tspan x="1430" y="390">$1,500 quantity variance,</tspan><tspan x="1430" dy="44">either way</tspan></text>
 [phone]
 svg h=580 w=760
 <picture name="delivery-truck" x="70" y="130" width="130" height="130" /><text x="158" y="42" font-weight="500">Bought: 6,500 pounds</text><text class="ax" x="158" y="88">$1,300 price variance,</text><text class="ax" x="158" y="130">measured at purchase</text>

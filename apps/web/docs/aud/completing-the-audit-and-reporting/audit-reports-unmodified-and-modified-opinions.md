@@ -564,12 +564,12 @@ Scope limitations come from two sources. Some arise from **circumstances**: reco
 # When management limits the audit
 text: Four steps in order when management imposes a limitation. Ask management to remove it. Tell those charged with governance. Try alternative procedures. If the possible effects are material and pervasive, disclaim an opinion or, where practicable, withdraw.
 slide: aud/13.3/refuse/2
-svg h=444
-<trail y="204" stops="150, 600, 1050, 1470" />
-<picture name="review-talk" x="150" y="170" width="170" height="170" /><text x="150" y="280" text-anchor="middle" font-weight="500">Ask</text><text x="150" y="338" text-anchor="middle" class="ax">Management,<tspan x="150" dy="50">to remove the limit</tspan></text>
-<picture name="hearing" x="600" y="170" width="170" height="170" /><text x="600" y="280" text-anchor="middle" font-weight="500">Tell</text><text x="600" y="338" text-anchor="middle" class="ax">Those charged<tspan x="600" dy="50">with governance</tspan></text>
-<picture name="search" x="1050" y="170" width="170" height="170" /><text x="1050" y="280" text-anchor="middle" font-weight="500">Try</text><text x="1050" y="338" text-anchor="middle" class="ax">Alternative<tspan x="1050" dy="50">procedures</tspan></text>
-<picture name="torn-report" x="1470" y="170" width="170" height="170" /><text x="1470" y="280" text-anchor="middle" font-weight="500">Disclaim or withdraw</text><text x="1470" y="338" text-anchor="middle" class="ax">If it could be<tspan x="1470" dy="50">pervasive</tspan></text>
+svg h=482
+<trail y="230" stops="150, 600, 1050, 1470" />
+<picture name="review-talk" x="150" y="170" width="170" height="170" /><text x="150" y="318" text-anchor="middle" font-weight="500">Ask</text><text x="150" y="376" text-anchor="middle" class="ax">Management,<tspan x="150" dy="50">to remove the limit</tspan></text>
+<picture name="hearing" x="600" y="170" width="170" height="170" /><text x="600" y="318" text-anchor="middle" font-weight="500">Tell</text><text x="600" y="376" text-anchor="middle" class="ax">Those charged<tspan x="600" dy="50">with governance</tspan></text>
+<picture name="search" x="1050" y="170" width="170" height="170" /><text x="1050" y="318" text-anchor="middle" font-weight="500">Try</text><text x="1050" y="376" text-anchor="middle" class="ax">Alternative<tspan x="1050" dy="50">procedures</tspan></text>
+<picture name="torn-report" x="1470" y="170" width="170" height="170" /><text x="1470" y="318" text-anchor="middle" font-weight="500">Disclaim or withdraw</text><text x="1470" y="376" text-anchor="middle" class="ax">If it could be<tspan x="1470" dy="50">pervasive</tspan></text>
 [phone]
 list numbers
 - **Ask** management to remove the limit

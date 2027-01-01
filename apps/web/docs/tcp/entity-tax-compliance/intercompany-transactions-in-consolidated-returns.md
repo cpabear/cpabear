@@ -137,13 +137,13 @@ For land and other property that is not depreciated, S's entire gain is deferred
 ```drawing
 # Both gains count once the land leaves the group
 text: The land's way out of the group. Panda Retail's basis is $70,000. It sells it to Panda Industries for $100,000 in 2026, and that gain of $30,000 waits. Panda Industries sells it to an outsider for $110,000 in 2027. Its own gain is $10,000, and Panda Retail's $30,000 is now taxed too, so the group reports $40,000.
-svg h=388
+svg h=424
 <text class="ax" x="545" y="138" text-anchor="middle">$30,000 gain waits</text><text class="ax" x="1135" y="138" text-anchor="middle">$10,000 gain</text>
 <picture name="shop" x="250" y="160" width="160" height="160" /><picture name="factory" x="840" y="160" width="160" height="160" /><picture name="brown-portrait" x="1430" y="160" width="160" height="160" />
-<trail y="204" stops="250, 840, 1430" />
-<text x="250" y="272" text-anchor="middle"><tspan x="250" font-weight="500">Panda Retail</tspan><tspan class="ax" x="250" dy="46">Basis of $70,000</tspan></text>
-<text x="840" y="272" text-anchor="middle"><tspan x="840" font-weight="500">Panda Industries</tspan><tspan class="ax" x="840" dy="46">Pays $100,000 in 2026</tspan></text>
-<text x="1430" y="272" text-anchor="middle"><tspan x="1430" font-weight="500">An outsider</tspan><tspan class="ax" x="1430" dy="46">Pays $110,000 in 2027</tspan><tspan x="1430" dy="46" fill="var(--green-text)">$40,000 is taxed</tspan></text>
+<trail y="220" stops="250, 840, 1430" />
+<text x="250" y="308" text-anchor="middle"><tspan x="250" font-weight="500">Panda Retail</tspan><tspan class="ax" x="250" dy="46">Basis of $70,000</tspan></text>
+<text x="840" y="308" text-anchor="middle"><tspan x="840" font-weight="500">Panda Industries</tspan><tspan class="ax" x="840" dy="46">Pays $100,000 in 2026</tspan></text>
+<text x="1430" y="308" text-anchor="middle"><tspan x="1430" font-weight="500">An outsider</tspan><tspan class="ax" x="1430" dy="46">Pays $110,000 in 2027</tspan><tspan x="1430" dy="46" fill="var(--green-text)">$40,000 is taxed</tspan></text>
 [phone]
 cards h=190
 - ![shop] Panda Retail ;; Basis of $70,000

@@ -140,13 +140,13 @@ Before you compute anything, find an item's place on this path. The same \$1,000
 # The path through Form 1040
 text: Five stops in order. Income comes first. Adjustments take it down to adjusted gross income, or AGI. Deductions take that down to taxable income. The tax is computed on taxable income, and credits come off the tax.
 slide: reg/0.1/asks/3
-svg h=400
-<trail y="258" stops="g 150, a 470, d 790, x 1110, c 1430" />
-<g><picture name="cash" x="150" y="210" width="200" height="180" /><text x="150" y="340" text-anchor="middle">Income</text></g>
-<g><picture name="piggybank" x="470" y="210" width="200" height="180" /><text x="470" y="340" text-anchor="middle">Adjustments</text><text class="ax" x="470" y="390" text-anchor="middle">Down to AGI</text></g>
-<g><picture name="receipts" x="790" y="210" width="200" height="180" /><text x="790" y="340" text-anchor="middle">Deductions</text><text class="ax" x="790" y="390" text-anchor="middle">To taxable income</text></g>
-<g><picture name="tax-return" x="1110" y="210" width="200" height="180" /><text x="1110" y="340" text-anchor="middle">The tax</text></g>
-<g><picture name="coins" x="1430" y="210" width="200" height="180" /><text x="1430" y="340" text-anchor="middle">Credits</text><text class="ax" x="1430" y="390" text-anchor="middle">Off the tax</text></g>
+svg h=418
+<trail y="270" stops="g 150, a 470, d 790, x 1110, c 1430" />
+<g><picture name="cash" x="150" y="210" width="200" height="180" /><text x="150" y="358" text-anchor="middle">Income</text></g>
+<g><picture name="piggybank" x="470" y="210" width="200" height="180" /><text x="470" y="358" text-anchor="middle">Adjustments</text><text class="ax" x="470" y="408" text-anchor="middle">Down to AGI</text></g>
+<g><picture name="receipts" x="790" y="210" width="200" height="180" /><text x="790" y="358" text-anchor="middle">Deductions</text><text class="ax" x="790" y="408" text-anchor="middle">To taxable income</text></g>
+<g><picture name="tax-return" x="1110" y="210" width="200" height="180" /><text x="1110" y="358" text-anchor="middle">The tax</text></g>
+<g><picture name="coins" x="1430" y="210" width="200" height="180" /><text x="1430" y="358" text-anchor="middle">Credits</text><text class="ax" x="1430" y="408" text-anchor="middle">Off the tax</text></g>
 [phone]
 svg h=770
 <g><picture name="cash" x="75" y="140" width="150" height="130" /><text x="190" y="86">Income</text></g>
