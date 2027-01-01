@@ -62,7 +62,8 @@ function figuresOf(source: string): Figure[] {
     if (title) heading = plainText(title);
     if (found[0]?.line !== line) return;
     const { id, kind, title: own } = found.shift()!;
-    if (id) figures.push({ id, kind, title: own, heading });
+    // Code in a title is between backticks (see plugins/remark-drawings.ts).
+    if (id) figures.push({ id, kind, title: own?.replaceAll("`", "") ?? null, heading });
   });
   return figures;
 }

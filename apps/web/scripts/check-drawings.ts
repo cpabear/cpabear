@@ -79,7 +79,7 @@ for (const file of files) {
     count += 1;
     try {
       const { title, wide, middle, phone } = drawingOf(found[1].replace(/\n$/, ""), `drawing-${n}`);
-      const html = `<figure class="cpab-drawing"><figcaption>${title}</figcaption><div class="drawn wide">${wide}</div><div class="drawn phone middle">${middle}</div><div class="drawn phone">${phone}</div></figure>`;
+      const html = `<figure class="cpab-drawing"><figcaption>${title.replace(/`([^`]+)`/g, "<code>$1</code>")}</figcaption><div class="drawn wide">${wide}</div><div class="drawn phone middle">${middle}</div><div class="drawn phone">${phone}</div></figure>`;
       drawn.push({ line, n, id, html });
     } catch (error) {
       wrong += 1;

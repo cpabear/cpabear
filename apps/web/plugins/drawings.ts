@@ -39,6 +39,8 @@ export const bookStyles = {
       rule.selectors = rule.selectors.map((selector) => SCOPE + selector);
     });
     root.walkDecls((decl) => {
+      // The labels' own size, which the book makes smaller where there is room
+      if (decl.prop === "font-size") decl.value = decl.value.replace(/\b36px\b/, "var(--label-size)");
       decl.value = bookValue(decl.prop, decl.value);
     });
   },

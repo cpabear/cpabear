@@ -17,6 +17,10 @@ type Props = {
   phone: string;
 };
 
+/** A title, with what stands between backticks set as code. */
+const titled = (title: string): ReactNode[] =>
+  title.split("`").map((part, i) => (i % 2 ? <code key={i}>{part}</code> : part));
+
 /**
  * A chart, a diagram, or a row of pictures from a `drawing` fence in a
  * chapter. The stylesheet shows whichever of the three drawings fits. None
@@ -33,7 +37,7 @@ export default function Drawing({
 }: Props): ReactNode {
   return (
     <figure id={id} className="cpab-drawing">
-      <figcaption>{title}</figcaption>
+      <figcaption>{titled(title)}</figcaption>
       <p className="cpab-drawing-text">{text}</p>
       {[
         ["drawn wide", wide],

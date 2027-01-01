@@ -9,10 +9,12 @@
 
    A drawing is laid out in pixels of a slide, whose labels are 36 of them
    tall. --u is how large such a pixel is here: as large as the column allows,
-   up to where the labels are 16px (--largest) beside text of 18px, since
-   Inter's letters at that size are as tall as the text's. A wide drawing gets
-   there in a column of 747px, such as a small laptop's, and keeps that width
-   in a wider one. All of it grows and shrinks with the reader's text
+   up to where 36 of them are 16px (--largest) beside text of 18px. A wide
+   drawing gets there in a column of 747px, such as a small laptop's, and keeps
+   that width in a wider one. Its labels are 34 of them there (--label), which
+   comes to 15px: at 16px they stand out from the text, since there is so much
+   room around them. A phone's stay at 36, and so does a drawing that has to
+   shrink to its column. All of it grows and shrinks with the reader's text
    size. --u is made of rem and of the column's width, never em, so it is the
    same length in every part of a drawing. */
 
@@ -84,12 +86,14 @@
 }
 
 .cpab-drawing .drawn {
+  --label: 36;
+  --label-size: calc(var(--label) * var(--u));
   display: flex;
   flex-wrap: wrap;
   gap: calc(72 * var(--u)) calc(120 * var(--u));
   width: calc(var(--wide) * var(--u)); /* it starts where the text does */
   color: var(--text);
-  font-size: calc(36 * var(--u));
+  font-size: var(--label-size);
   line-height: 1.35;
 }
 
@@ -131,9 +135,26 @@
 
 .cpab-drawing figcaption {
   margin: 0 0 1.25em;
-  font-size: max(1em, 36 * var(--u)); /* no smaller than the labels under it */
+  font-size: 1em;
   font-weight: 600;
   line-height: 1.35;
+}
+
+/* The title and the labels of a drawing that has all the room it needs, or nearly */
+@container drawing (min-width: 28.5em) {
+  .cpab-drawing .drawn {
+    --label: 34;
+  }
+
+  .cpab-drawing figcaption {
+    font-size: 0.9444em; /* 17px beside text of 18px */
+  }
+}
+
+@container drawing (min-width: 38em) and (max-width: 40em) {
+  .cpab-drawing .drawn {
+    --label: 36;
+  }
 }
 
 .cpab-drawing-text {
@@ -163,8 +184,23 @@
   font-size: 36px; /* in the svg's own units, which grow with it */
 }
 
+/* --in is for an svg drawn narrower than its room, which grows to it. */
 .cpab-drawing .drawn svg.line {
-  font-size: 36px;
+  font-size: calc(var(--label) * var(--in, 1) * 1px);
+}
+
+/* Words between backticks: code, such as an SQL keyword. They are as tall as
+   the words around them, and take their weight and color. */
+.cpab-drawing :is(code, .code) {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: inherit;
+  font-variant-ligatures: none;
+  letter-spacing: 0;
+  vertical-align: baseline;
 }
 
 /* A tree has more room in the book than on a slide, over and under the words

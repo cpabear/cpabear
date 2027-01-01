@@ -186,10 +186,10 @@ Read it as a sentence, and it says what it does: show the name and the state, fr
 
 ```drawing
 id: FIG-ISC-00162
-# SELECT picks the columns, and WHERE the rows
+# `SELECT` picks the columns, and `WHERE` the rows
 text: The Customers table, with what the query returns in black and the rest in gray. SELECT CustomerName, State picks two of the four columns. WHERE State = 'IL' tests each row: Polar Inc. and Kodiak Partners are in Illinois and are kept, and the other three rows are left out.
 svg h=476 w=1500
-<text x="270" y="36">SELECT picks these</text>
+<text x="270" y="36">`SELECT` picks these</text>
 <path d="M270 62H760" fill="none" stroke="var(--green)" stroke-width="5" />
 <text class="ax" x="0" y="116">CustomerID</text>
 <text x="270" y="116">CustomerName</text>
@@ -221,11 +221,11 @@ svg h=476 w=1500
 <text class="ax" x="0" y="446">105</text>
 <text class="ax" x="270" y="446">Sun Bear Sporting</text>
 <text class="ax" x="670" y="446">TX</text>
-<text class="ax" x="1060" y="446" text-anchor="end">NULL</text>
+<text class="ax" x="1060" y="446" text-anchor="end">`NULL`</text>
 <text class="ax" x="1136" y="446">No</text>
 [phone]
 svg h=540 w=760
-<text x="240" y="36">SELECT picks these</text>
+<text x="240" y="36">`SELECT` picks these</text>
 <path d="M240 62H690" fill="none" stroke="var(--green)" stroke-width="5" />
 <text class="ax" x="0" y="116">CustomerID</text>
 <text x="240" y="116">CustomerName</text>
@@ -248,7 +248,7 @@ svg h=540 w=760
 <text class="ax" x="0" y="446">105</text>
 <text class="ax" x="240" y="446">Sun Bear Sporting</text>
 <text class="ax" x="600" y="446">TX</text>
-<text class="ax" x="0" y="524">WHERE keeps the marked rows</text>
+<text class="ax" x="0" y="524">`WHERE` keeps the marked rows</text>
 ```
 
 Look at the quotes around `'IL'`. **Text goes in single quotes, and so do dates. Numbers and the names of columns do not.** A word without quotes is taken for the name of a column.
@@ -348,7 +348,7 @@ GROUP BY Status
 
 ```drawing
 id: FIG-ISC-00163
-# GROUP BY makes a pile for each status
+# `GROUP BY` makes a pile for each status
 text: Bear Co.'s eight invoices, each joined by a line to the pile for its status. Six go to Open, one to Disputed, and one to Paid. Each pile becomes one row of the result: Open, 6 invoices, $110,000; Disputed, 1 invoice, $9,500; Paid, 1 invoice, $12,000.
 svg h=528 w=1400
 <text x="0" y="34">Invoices</text>
@@ -614,7 +614,7 @@ When you examine a query for completeness, the rows are lost in steps 1 to 4. Re
 
 ```drawing
 id: FIG-ISC-00049
-# SELECT is written first but runs fifth
+# `SELECT` is written first but runs fifth
 text: The clauses of a query in the order they are written, SELECT, DISTINCT, FROM and JOIN, WHERE, GROUP BY, HAVING, and ORDER BY, joined by lines to the order they run in: FROM and JOIN first, then WHERE, GROUP BY, HAVING, SELECT, DISTINCT, and ORDER BY. The first four steps are green, because rows are lost only there, so read them first when you check for completeness.
 svg h=500
 <text class="ax" x="0" y="36">As written</text>
@@ -626,27 +626,27 @@ svg h=500
 <path d="M260 348C530 348 530 224 800 224" fill="none" stroke="var(--green)" stroke-width="5" />
 <path d="M260 410C530 410 530 286 800 286" fill="none" stroke="var(--green)" stroke-width="5" />
 <path d="M260 472C530 472 530 472 800 472" fill="none" stroke="var(--line)" stroke-width="4" />
-<text x="0" y="112" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">SELECT</text>
-<text x="0" y="174" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">DISTINCT</text>
-<text x="0" y="236" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM, JOIN</text>
-<text x="0" y="298" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
-<text x="0" y="360" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
-<text x="0" y="422" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
-<text x="0" y="484" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">ORDER BY</text>
+<text x="0" y="112">`SELECT`</text>
+<text x="0" y="174">`DISTINCT`</text>
+<text x="0" y="236">`FROM, JOIN`</text>
+<text x="0" y="298">`WHERE`</text>
+<text x="0" y="360">`GROUP BY`</text>
+<text x="0" y="422">`HAVING`</text>
+<text x="0" y="484">`ORDER BY`</text>
 <text class="ax" x="830" y="112">1</text>
-<text x="874" y="112" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM, JOIN</text>
+<text x="874" y="112">`FROM, JOIN`</text>
 <text class="ax" x="830" y="174">2</text>
-<text x="874" y="174" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<text x="874" y="174">`WHERE`</text>
 <text class="ax" x="830" y="236">3</text>
-<text x="874" y="236" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<text x="874" y="236">`GROUP BY`</text>
 <text class="ax" x="830" y="298">4</text>
-<text x="874" y="298" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<text x="874" y="298">`HAVING`</text>
 <text class="ax" x="830" y="360">5</text>
-<text x="874" y="360" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">SELECT</text>
+<text x="874" y="360">`SELECT`</text>
 <text class="ax" x="830" y="422">6</text>
-<text x="874" y="422" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">DISTINCT</text>
+<text x="874" y="422">`DISTINCT`</text>
 <text class="ax" x="830" y="484">7</text>
-<text x="874" y="484" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">ORDER BY</text>
+<text x="874" y="484">`ORDER BY`</text>
 <path d="M1150 76V310" fill="none" stroke="var(--green)" stroke-width="4" />
 <text x="1186" y="184"><tspan x="1186">Rows are lost in these steps,</tspan><tspan x="1186" dy="50">so read them first when you</tspan><tspan x="1186" dy="50">check for completeness</tspan></text>
 [phone]
@@ -660,27 +660,27 @@ svg h=570 w=760
 <path d="M240 364C340 364 340 232 440 232" fill="none" stroke="var(--green)" stroke-width="5" />
 <path d="M240 430C340 430 340 298 440 298" fill="none" stroke="var(--green)" stroke-width="5" />
 <path d="M240 496C340 496 340 496 440 496" fill="none" stroke="var(--line)" stroke-width="4" />
-<text x="0" y="112" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">SELECT</text>
-<text x="0" y="178" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">DISTINCT</text>
-<text x="0" y="244" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM, JOIN</text>
-<text x="0" y="310" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
-<text x="0" y="376" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
-<text x="0" y="442" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
-<text x="0" y="508" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">ORDER BY</text>
+<text x="0" y="112">`SELECT`</text>
+<text x="0" y="178">`DISTINCT`</text>
+<text x="0" y="244">`FROM, JOIN`</text>
+<text x="0" y="310">`WHERE`</text>
+<text x="0" y="376">`GROUP BY`</text>
+<text x="0" y="442">`HAVING`</text>
+<text x="0" y="508">`ORDER BY`</text>
 <text class="ax" x="466" y="112">1</text>
-<text x="510" y="112" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM, JOIN</text>
+<text x="510" y="112">`FROM, JOIN`</text>
 <text class="ax" x="466" y="178">2</text>
-<text x="510" y="178" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<text x="510" y="178">`WHERE`</text>
 <text class="ax" x="466" y="244">3</text>
-<text x="510" y="244" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<text x="510" y="244">`GROUP BY`</text>
 <text class="ax" x="466" y="310">4</text>
-<text x="510" y="310" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<text x="510" y="310">`HAVING`</text>
 <text class="ax" x="466" y="376">5</text>
-<text x="510" y="376" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">SELECT</text>
+<text x="510" y="376">`SELECT`</text>
 <text class="ax" x="466" y="442">6</text>
-<text x="510" y="442" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">DISTINCT</text>
+<text x="510" y="442">`DISTINCT`</text>
 <text class="ax" x="466" y="508">7</text>
-<text x="510" y="508" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">ORDER BY</text>
+<text x="510" y="508">`ORDER BY`</text>
 small Rows are lost only in the green steps.
 ```
 
@@ -767,36 +767,36 @@ text: Two ways to group the same three tests. Without parentheses, SQL joins the
 svg h=384
 <text x="0" y="34" font-weight="500">Without parentheses</text>
 <rect x="0" y="62" width="392" height="96" fill="var(--track)" />
-<text x="32" y="123.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Status = 'Open'</text>
-<text class="ax" x="447" y="123" text-anchor="middle" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">OR</text>
+<text x="32" y="123.0">`Status = 'Open'`</text>
+<text class="ax" x="447" y="123" text-anchor="middle">`OR`</text>
 <rect x="502" y="62" width="888" height="96" fill="var(--track)" />
-<text x="534" y="123.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Status = 'Disputed' AND Amount &gt; 10000</text>
+<text x="534" y="123.0">`Status = 'Disputed' AND Amount &gt; 10000`</text>
 <text x="1680" y="102" text-anchor="end" font-weight="500">6 invoices</text>
 <text class="ax" x="1680" y="150" text-anchor="end">$110,000</text>
 <text x="0" y="254" font-weight="500">With parentheses</text>
 <rect x="0" y="282" width="888" height="96" fill="var(--tint)" />
-<text x="32" y="343.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Status = 'Open' OR Status = 'Disputed'</text>
-<text class="ax" x="956" y="343" text-anchor="middle" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">AND</text>
+<text x="32" y="343.0">`Status = 'Open' OR Status = 'Disputed'`</text>
+<text class="ax" x="956" y="343" text-anchor="middle">`AND`</text>
 <rect x="1024" y="282" width="366" height="96" fill="var(--tint)" />
-<text x="1056" y="343.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Amount &gt; 10000</text>
+<text x="1056" y="343.0">`Amount &gt; 10000`</text>
 <text x="1680" y="322" text-anchor="end" font-weight="500">3 invoices</text>
 <text class="ax" x="1680" y="370" text-anchor="end">$93,000</text>
 [phone]
 svg h=790 w=760
 <text x="0" y="34" font-weight="500">Without parentheses</text>
 <rect x="0" y="60" width="540" height="86" fill="var(--track)" />
-<text x="32" y="116.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Status = 'Open'</text>
-<text class="ax" x="270" y="196" text-anchor="middle" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">OR</text>
+<text x="32" y="116.0">`Status = 'Open'`</text>
+<text class="ax" x="270" y="196" text-anchor="middle">`OR`</text>
 <rect x="0" y="218" width="540" height="136" fill="var(--track)" />
-<text x="32" y="275.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none"><tspan x="32">Status = 'Disputed'</tspan><tspan x="32" dy="48">AND Amount &gt; 10000</tspan></text>
+<text x="32" y="275.0"><tspan x="32">`Status = 'Disputed'`</tspan><tspan x="32" dy="48">`AND Amount &gt; 10000`</tspan></text>
 <text x="760" y="196" text-anchor="end" font-weight="500">6 invoices</text>
 <text class="ax" x="760" y="244" text-anchor="end">$110,000</text>
 <text x="0" y="464" font-weight="500">With parentheses</text>
 <rect x="0" y="490" width="540" height="136" fill="var(--tint)" />
-<text x="32" y="547.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none"><tspan x="32">Status = 'Open'</tspan><tspan x="32" dy="48">OR Status = 'Disputed'</tspan></text>
-<text class="ax" x="270" y="676" text-anchor="middle" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">AND</text>
+<text x="32" y="547.0"><tspan x="32">`Status = 'Open'`</tspan><tspan x="32" dy="48">`OR Status = 'Disputed'`</tspan></text>
+<text class="ax" x="270" y="676" text-anchor="middle">`AND`</text>
 <rect x="0" y="698" width="540" height="86" fill="var(--tint)" />
-<text x="32" y="754.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Amount &gt; 10000</text>
+<text x="32" y="754.0">`Amount &gt; 10000`</text>
 <text x="760" y="626" text-anchor="end" font-weight="500">3 invoices</text>
 <text class="ax" x="760" y="674" text-anchor="end">$93,000</text>
 ```
@@ -904,12 +904,12 @@ WHERE InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'
 
 ```drawing
 id: FIG-ISC-00051
-# BETWEEN stops as December 31 begins
+# `BETWEEN` stops as December 31 begins
 text: The last days of December 2026, with invoice 5006 stamped December 31 at 2:30 p.m. BETWEEN '2026-12-01' AND '2026-12-31' stops at the first instant of December 31, so it leaves the invoice out. The test for dates on or after December 1 and before January 1 runs to the end of December 31, so it takes the invoice in.
 svg h=400
-<text x="0" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">BETWEEN '2026-12-01' AND '2026-12-31'</text>
+<text x="0" y="34">`BETWEEN '2026-12-01' AND '2026-12-31'`</text>
 <bar x="0" y="58" width="900" height="56" class="gray" />
-<text x="0" y="186" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">&gt;= '2026-12-01' AND &lt; '2027-01-01'</text>
+<text x="0" y="186">`&gt;= '2026-12-01' AND &lt; '2027-01-01'`</text>
 <bar x="0" y="210" width="1400" height="56" class="green" />
 <path d="M1202 40V330" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
 <text x="1226" y="46">Invoice 5006</text>
@@ -921,9 +921,9 @@ svg h=400
 <text class="ax" x="1540" y="388" text-anchor="middle">January 1</text>
 [phone]
 svg h=392 w=760
-<text x="0" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">BETWEEN ... AND '2026-12-31'</text>
+<text x="0" y="34">`BETWEEN ... AND '2026-12-31'`</text>
 <bar x="0" y="56" width="250" height="56" class="gray" />
-<text x="0" y="180" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">&lt; '2027-01-01'</text>
+<text x="0" y="180">`&lt; '2027-01-01'`</text>
 <bar x="0" y="202" width="650" height="56" class="green" />
 <path d="M492 62V320" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
 <text x="514" y="96">Invoice 5006</text>
@@ -1181,7 +1181,7 @@ FROM Customers
 
 ```drawing
 id: FIG-ISC-00052
-# AVG divides by the four limits it can see
+# `AVG` divides by the four limits it can see
 text: The credit limits of Bear Co.'s five customers: Polar $50,000, Grizzly $60,000, Panda $30,000, Kodiak $20,000, and Sun Bear NULL. AVG skips the NULL and divides the $160,000 total by 4, which gives $40,000. When COALESCE turns the NULL into 0, the average divides by 5 and falls to $32,000.
 svg h=476
 <column x="10" y="70" width="170" height="300" class="gray" />
@@ -1198,14 +1198,14 @@ svg h=476
 <text class="ax" x="710.0" y="466" text-anchor="middle">$20,000</text>
 <bar x="830" y="326" width="170" height="40" class="hatch" />
 <text x="915.0" y="420" text-anchor="middle">Sun Bear</text>
-<text x="915.0" y="466" text-anchor="middle" font-weight="500">NULL</text>
+<text x="915.0" y="466" text-anchor="middle" font-weight="500">`NULL`</text>
 <path d="M0 370H1030" fill="none" stroke="var(--text)" stroke-width="3" />
 <path d="M0 130H1030" fill="none" stroke="var(--green)" stroke-width="5" />
 <path d="M0 178H1030" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
 <text x="1060" y="136" font-weight="500" fill="var(--green-text)">$40,000</text>
-<text x="1216" y="136">AVG, over the 4 limits</text>
+<text x="1216" y="136">`AVG`, over the 4 limits</text>
 <text x="1060" y="196" font-weight="500">$32,000</text>
-<text x="1216" y="196">With NULL as 0, over 5</text>
+<text x="1216" y="196">With `NULL` as 0, over 5</text>
 [phone]
 svg h=626 w=760
 <column x="0" y="120" width="144" height="400" class="gray" />
@@ -1222,11 +1222,11 @@ svg h=626 w=760
 <text class="ax sm" x="534.0" y="616" text-anchor="middle">$20,000</text>
 <bar x="616" y="476" width="144" height="40" class="hatch" />
 <text x="688.0" y="570" text-anchor="middle">Sun Bear</text>
-<text x="688.0" y="616" text-anchor="middle" font-weight="500">NULL</text>
+<text x="688.0" y="616" text-anchor="middle" font-weight="500">`NULL`</text>
 <path d="M0 520H760" fill="none" stroke="var(--text)" stroke-width="3" />
 <path d="M0 200H760" fill="none" stroke="var(--green)" stroke-width="5" />
 <path d="M0 264H760" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
-<text x="760" y="182" text-anchor="end" font-weight="500" fill="var(--green-text)">AVG: $40,000</text>
+<text x="760" y="182" text-anchor="end" font-weight="500" fill="var(--green-text)">`AVG`: $40,000</text>
 <text x="760" y="310" text-anchor="end">As 0: $32,000</text>
 ```
 
@@ -1382,10 +1382,10 @@ HAVING SUM(Amount) > 20000
 
 ```drawing
 id: FIG-ISC-00053
-# WHERE drops invoices, then HAVING drops customers
+# `WHERE` drops invoices, then `HAVING` drops customers
 text: Bear Co.'s query one step at a time. FROM starts with 8 invoices that total $131,500. WHERE keeps the 6 that are open, $110,000. GROUP BY collects them into 5 customers, with one total for each. HAVING keeps the 1 customer whose total is over $20,000: customer 102, with $75,000.
 svg h=326
-<text x="0" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM</text>
+<text x="0" y="34">`FROM`</text>
 <icon name="file-text" x="28.0" y="70" size="56" />
 <icon name="file-text" x="100.0" y="70" size="56" />
 <icon name="file-text" x="172.0" y="70" size="56" />
@@ -1396,7 +1396,7 @@ svg h=326
 <icon name="file-text" x="244.0" y="142" size="56" />
 <text x="0" y="268" font-weight="500">8 invoices</text>
 <text class="ax" x="0" y="316">$131,500</text>
-<text x="414" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<text x="414" y="34">`WHERE`</text>
 <icon name="file-text" x="442.0" y="70" size="56" class="gray" />
 <icon name="file-text" x="514.0" y="70" size="56" />
 <icon name="file-text" x="586.0" y="70" size="56" />
@@ -1407,7 +1407,7 @@ svg h=326
 <icon name="file-text" x="658.0" y="142" size="56" />
 <text x="414" y="268" font-weight="500">6 are open</text>
 <text class="ax" x="414" y="316">$110,000</text>
-<text x="828" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<text x="828" y="34">`GROUP BY`</text>
 <icon name="user" x="856.0" y="70" size="56" />
 <icon name="user" x="928.0" y="70" size="56" />
 <icon name="user" x="1000.0" y="70" size="56" />
@@ -1415,7 +1415,7 @@ svg h=326
 <icon name="user" x="928.0" y="142" size="56" />
 <text x="828" y="268" font-weight="500">5 customers</text>
 <text class="ax" x="828" y="316">One total for each</text>
-<text x="1242" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<text x="1242" y="34">`HAVING`</text>
 <icon name="user" x="1270.0" y="70" size="56" class="gray" />
 <icon name="user" x="1342.0" y="70" size="56" class="green" />
 <icon name="user" x="1414.0" y="70" size="56" class="gray" />
@@ -1425,7 +1425,7 @@ svg h=326
 <text class="ax" x="1242" y="316">Customer 102: $75,000</text>
 [phone]
 svg h=880 w=760
-<text x="0" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM</text>
+<text x="0" y="34">`FROM`</text>
 <icon name="file-text" x="25.0" y="64" size="50" />
 <icon name="file-text" x="89.0" y="64" size="50" />
 <icon name="file-text" x="153.0" y="64" size="50" />
@@ -1436,7 +1436,7 @@ svg h=880 w=760
 <icon name="file-text" x="217.0" y="128" size="50" />
 <text x="330" y="100" font-weight="500">8 invoices</text>
 <text class="ax" x="330" y="148">$131,500</text>
-<text x="0" y="264" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<text x="0" y="264">`WHERE`</text>
 <icon name="file-text" x="25.0" y="294" size="50" class="gray" />
 <icon name="file-text" x="89.0" y="294" size="50" />
 <icon name="file-text" x="153.0" y="294" size="50" />
@@ -1447,7 +1447,7 @@ svg h=880 w=760
 <icon name="file-text" x="217.0" y="358" size="50" />
 <text x="330" y="330" font-weight="500">6 are open</text>
 <text class="ax" x="330" y="378">$110,000</text>
-<text x="0" y="494" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<text x="0" y="494">`GROUP BY`</text>
 <icon name="user" x="25.0" y="524" size="50" />
 <icon name="user" x="89.0" y="524" size="50" />
 <icon name="user" x="153.0" y="524" size="50" />
@@ -1455,7 +1455,7 @@ svg h=880 w=760
 <icon name="user" x="89.0" y="588" size="50" />
 <text x="330" y="560" font-weight="500">5 customers</text>
 <text class="ax" x="330" y="608">One total for each</text>
-<text x="0" y="724" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<text x="0" y="724">`HAVING`</text>
 <icon name="user" x="25.0" y="754" size="50" class="gray" />
 <icon name="user" x="89.0" y="754" size="50" class="green" />
 <icon name="user" x="153.0" y="754" size="50" class="gray" />
