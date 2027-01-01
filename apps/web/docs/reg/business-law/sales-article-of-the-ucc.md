@@ -524,7 +524,13 @@ An **express warranty** arises from an **affirmation of fact or promise** about 
 
 <Picture name="old-car" />
 
-A fact in print can bind the company that printed it, and an opinion does not. Ford once printed that its windshield was "so made that it will not fly or shatter under the hardest impact." In 1930, a pebble shattered one, and in 1932 the [Washington Supreme Court](https://static.case.law/wash/168/html/0456-01.html) said that the buyer could rely on Ford's printed words. Compare "Better Ingredients. Better Pizza." In 2000, a [federal appeals court](https://static.case.law/f3d/227/html/0489-01.html) called that slogan of Papa John's, on its own, puffery, because nobody can measure "better." That case was about false advertising rather than a warranty, but the line between a fact and an opinion is the same.
+A fact in print can bind the company that printed it, and an opinion does not.
+
+Ford once printed that its windshield was "so made that it will not fly or shatter under the hardest impact." In 1930, a pebble shattered one, and in 1932 the [Washington Supreme Court](https://static.case.law/wash/168/html/0456-01.html) said that the buyer could rely on Ford's printed words.
+
+Compare "Better Ingredients. Better Pizza." In 2000, a [federal appeals court](https://static.case.law/f3d/227/html/0489-01.html) called that slogan of Papa John's, on its own, puffery, because nobody can measure "better."
+
+That case was about false advertising rather than a warranty, but the line between a fact and an opinion is the same.
 
 </RealExample>
 

@@ -52,10 +52,10 @@ The second is an audit performed under two sets of standards at once. A nonissue
 ```drawing
 # Which standards an audit has to follow
 text: Two questions in order. If the company has securities registered with the SEC, as Grizzly Industries does, its audit follows PCAOB standards. If not, but it is a broker or dealer registered with the SEC, such as Sun Bear Securities, its audit follows PCAOB standards too. Otherwise the audit follows AICPA standards, as for Bear Co. and Kodiak Partners.
-flow
-- Does it have securities // registered with the SEC? | Yes > PCAOB standards ;; Grizzly Industries
-- Is it a broker or dealer // registered with the SEC? | Yes > PCAOB standards ;; Sun Bear Securities
-- (end) AICPA standards ;; Bear Co. and Kodiak Partners
+fork
+- Does it have securities registered with the SEC? | Yes > PCAOB standards ;; Grizzly Industries
+- Is it a broker or dealer registered with the SEC? | Yes > PCAOB standards ;; Sun Bear Securities
+- (end) AICPA standards, as for Bear Co.
 ```
 
 <MultipleChoice id="MCQ-AUD-00866">

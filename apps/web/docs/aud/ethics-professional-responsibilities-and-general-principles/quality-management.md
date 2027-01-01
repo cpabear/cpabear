@@ -161,7 +161,7 @@ Under AICPA quality management standards, a firm's policies must require an enga
 # When does an engagement need a quality review?
 text: The audit of an issuer, or a review of its interim financial information, always needs one under PCAOB standards. Any other engagement needs one under AICPA standards if law or regulation requires it, or if the firm's own policies call for it. Otherwise none is required.
 slide: aud/3.8/which/2
-flow
+fork
 - Is it an issuer's audit or interim review? | Yes > Always ;; PCAOB standards
 - Does law or regulation require one? | Yes > It needs one ;; AICPA standards
 - Do the firm's own policies call for one? | Yes > It needs one ;; AICPA standards
@@ -554,10 +554,15 @@ The three conclusions mirror the auditor's unmodified, qualified, and adverse op
 # The three conclusions of the annual evaluation
 text: If no severe deficiency is still open, the system provides reasonable assurance, like an unmodified opinion. If one is open but is not pervasive, the system provides it except for that matter, like a qualified opinion. If it is severe and pervasive, the system does not provide it, like an adverse opinion.
 slide: aud/3.8/yearly/2
-flow
+fork
 - Is a severe deficiency still open? | No > Reasonable assurance ;; Like an unmodified opinion
 - Is it pervasive too? | No > Reasonable assurance, except for it ;; Like a qualified opinion
-- (end) No reasonable assurance ;; Like an adverse opinion
+- (end) No reasonable assurance, like an adverse opinion
+[phone]
+fork
+- Is a severe deficiency still open? | No > Reasonable assurance ;; Like an unmodified opinion
+- Is it pervasive too? | No > Assurance, except for it ;; Like a qualified opinion
+- (end) No assurance, like an adverse opinion
 ```
 
 <Picture name="too-many" />

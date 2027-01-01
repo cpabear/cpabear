@@ -67,10 +67,15 @@ If the modification is not a separate contract, it is accounted for in one of tw
 # Two questions, in order, decide how a modification is recorded
 text: Two questions, in order. Are the added goods distinct, and sold at their standalone selling price? If yes, they are a separate contract. If no, is what is left to deliver distinct from what was already delivered? If yes, the change is accounted for prospectively, and the price of everything left is pooled. If no, there is a cumulative catch-up, and revenue to date is adjusted.
 slide: far/10.2/change/2
-flow
-- Are the added goods distinct, and // at their standalone selling price? | Yes > **Separate contract** ;; The old one does not change
-- Is what is left distinct // from what was delivered? | Yes > **Prospective** ;; The price of what is left is pooled
-- (end) **Cumulative catch-up** ;; Revenue to date is adjusted
+fork
+- Are the added goods distinct, and at their standalone selling price? | Yes > Separate contract ;; The old one does not change
+- Is what is left distinct from what was delivered? | Yes > Prospective ;; The price of what is left is pooled
+- (end) Cumulative catch-up: adjust revenue to date
+[phone]
+fork
+- Are the added goods distinct, and at their standalone selling price? | Yes > Separate contract ;; The old one is unchanged
+- Is what is left distinct from what was delivered? | Yes > Prospective ;; What is left is pooled
+- (end) Cumulative catch-up
 ```
 
 <MultipleChoice id="MCQ-FAR-00508">
@@ -1092,11 +1097,11 @@ Two questions sort any contract balance. Who has gone first, the company or the 
 
 ```drawing
 # Two questions sort any contract balance
-text: Two questions in order. Who has gone first? If it is the customer, there is a contract liability. If it is the company, is its money waiting for anything but time? If yes, there is a contract asset, and if no, a receivable.
+text: Two questions in order. Has the customer gone first, by paying before the company delivers? If yes, there is a contract liability. If no, the company has gone first: is its money waiting for anything but time? If yes, there is a contract asset, and if no, a receivable.
 slide: far/10.8/ask
-flow
-- Who has gone first? | Customer > Contract liability | Company
-- Is its money waiting for anything but time? | Yes > Contract asset | No
+fork
+- Has the customer gone first? | Yes > Contract liability
+- Is the company's money waiting for anything but time? | Yes > Contract asset
 - (end) Receivable
 ```
 

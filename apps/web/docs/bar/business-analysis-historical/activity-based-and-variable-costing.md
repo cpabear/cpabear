@@ -299,36 +299,57 @@ Under variable costing, product cost is direct materials, direct labor, and vari
 
 **Kodiak Partners** makes one product, which sells for \$100. Variable manufacturing cost is \$40 per unit, and fixed manufacturing overhead is \$200,000 a year. Variable selling and administrative cost is \$5 per unit sold, and fixed selling and administrative cost is \$150,000 a year. Kodiak produces 10,000 units each year, so fixed overhead is \$20 per unit and the absorption cost of a unit is \$60. It has no inventory at the start of Year 1, and it sells 8,000 units in Year 1 and 12,000 in Year 2, so inventory builds by 2,000 units in Year 1 and runs back down to zero in Year 2.
 
-**Absorption costing**
+```statement
+Kodiak Partners
+Income Statements (Absorption Costing)
 
-| Income statement | Year 1 | Year 2 |
-|---|---:|---:|
-| Sales | \$800,000 | \$1,200,000 |
-| Cost of goods sold at \$60 per unit | \$480,000 | \$720,000 |
-| **Gross profit** | **\$320,000** | **\$480,000** |
-| Selling and administrative (variable and fixed) | \$190,000 | \$210,000 |
-| **Operating income** | **\$130,000** | **\$270,000** |
+| Year 1 | Year 2
+Sales | $800,000 | $1,200,000
+Cost of goods sold at $60 per unit | 480,000 | 720,000
+---
+Gross profit | 320,000 | 480,000
+Selling and administrative (variable and fixed) | 190,000 | 210,000
+---
+Operating income | $130,000 | $270,000
+===
+```
 
-**Variable costing**
+```statement
+Kodiak Partners
+Income Statements (Variable Costing)
 
-| Income statement | Year 1 | Year 2 |
-|---|---:|---:|
-| Sales | \$800,000 | \$1,200,000 |
-| Variable cost of goods sold at \$40 per unit | \$320,000 | \$480,000 |
-| Variable selling and administrative at \$5 per unit | \$40,000 | \$60,000 |
-| **Contribution margin** | **\$440,000** | **\$660,000** |
-| Fixed manufacturing overhead | \$200,000 | \$200,000 |
-| Fixed selling and administrative | \$150,000 | \$150,000 |
-| **Operating income** | **\$90,000** | **\$310,000** |
+| Year 1 | Year 2
+Sales | $800,000 | $1,200,000
+Variable costs:
+  Cost of goods sold at $40 per unit | 320,000 | 480,000
+  Selling and administrative at $5 per unit | 40,000 | 60,000
+---
+    Total variable costs | 360,000 | 540,000
+---
+Contribution margin | 440,000 | 660,000
 
-**Reconciliation**
+Fixed costs:
+  Manufacturing overhead | 200,000 | 200,000
+  Selling and administrative | 150,000 | 150,000
+---
+    Total fixed costs | 350,000 | 350,000
+---
+Operating income | $90,000 | $310,000
+===
+```
 
-| Reconciliation | Year 1 | Year 2 |
-|---|---:|---:|
-| Variable costing income | \$90,000 | \$310,000 |
-| Add fixed overhead deferred in ending inventory (2,000 × \$20 in Year 1) | \$40,000 | \$0 |
-| Less fixed overhead released from beginning inventory (2,000 × \$20 in Year 2) | \$0 | (\$40,000) |
-| **Absorption costing income** | **\$130,000** | **\$270,000** |
+```statement
+Kodiak Partners
+Reconciliation of Operating Income
+
+| Year 1 | Year 2
+Variable costing income | $90,000 | $310,000
+Add fixed overhead deferred in ending inventory (2,000 × $20 in Year 1) | 40,000 | -
+Less fixed overhead released from beginning inventory (2,000 × $20 in Year 2) | - | (40,000)
+---
+Absorption costing income | $130,000 | $270,000
+===
+```
 
 In Year 1, absorption costing put \$40,000 of the year's fixed overhead into the 2,000 units of ending inventory, which it carries at \$120,000 against \$80,000 under variable costing, so its income is \$40,000 higher. In Year 2 those units were sold, and the \$40,000 deferred from Year 1 came out of inventory into cost of goods sold, so absorption income is \$40,000 lower. Over the two years production equals sales (20,000 units), and both methods report the same total income, \$400,000. The methods never change total profit over the life of the inventory. They change when fixed overhead is expensed.
 

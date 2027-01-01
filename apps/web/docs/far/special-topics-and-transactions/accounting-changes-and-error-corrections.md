@@ -644,14 +644,21 @@ Dr. Deferred tax liability[l]   8,400
 
 The statement of retained earnings shows the correction as an adjustment to the beginning balance:
 
-| Line | Amount |
-|---|--:|
-| Beginning retained earnings (as previously reported) | \$500,000 |
-| Prior period adjustment (net of tax) | (\$31,600) |
-| **Beginning retained earnings (as restated)** | **\$468,400** |
-| Net income | \$120,000 |
-| Dividends | (\$30,000) |
-| **Ending retained earnings** | **\$558,400** |
+```statement
+Grizzly Inc.
+Statement of Retained Earnings
+
+| Amount
+Retained earnings, January 1, as previously reported | $500,000
+Prior period adjustment, net of tax | (31,600)
+---
+Retained earnings, January 1, as restated | 468,400
+Net income | 120,000
+Dividends | (30,000)
+---
+Retained earnings, December 31 | $558,400
+===
+```
 
 <MultipleChoice id="MCQ-FAR-00605">
 

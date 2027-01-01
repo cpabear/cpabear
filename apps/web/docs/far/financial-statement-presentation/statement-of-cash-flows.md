@@ -82,10 +82,10 @@ Operating is also the default category: a cash flow that is not an investing or 
 # Two questions, and the rest is operating
 text: Two questions, in order. Is the cash for a long-term asset, a loan to someone else, or an investment that is not held for trading? If so, it is investing. Is it for the company's own stock, its dividends, or its own debt? If so, it is financing. If both answers are no, it is operating. Interest, paid or received, and dividends received are operating too.
 slide: far/2.9/buckets/2
-flow
-- Long-term assets, loans to others, // or investments not for trading? | Yes > Investing
-- Its own stock, its dividends, // or its own debt? | Yes > Financing
-- (end) __Operating__
+fork
+- Is it for long-term assets, loans to others, or investments not for trading? | Yes > Investing
+- Is it for the company's own stock, its dividends, or its own debt? | Yes > Financing
+- (end) Operating
 small Interest, paid or received, and dividends received are operating
 ```
 
@@ -524,20 +524,27 @@ Not every current account is an operating account, and not every operating accou
 
 Bear Co. reports net income of \$180,000 for the year, along with the following:
 
-| Bear Co.: Operating Activities | Amount |
-|---|---:|
-| Net income | \$180,000 |
-| **Adjustments:** | |
-| &emsp;Depreciation expense | 45,000 |
-| &emsp;Amortization of patent | 5,000 |
-| &emsp;Gain on sale of equipment | (12,000) |
-| &emsp;Loss on sale of investment | 8,000 |
-| &emsp;Increase in accounts receivable | (25,000) |
-| &emsp;Decrease in inventory | 15,000 |
-| &emsp;Increase in accounts payable | 10,000 |
-| &emsp;Decrease in wages payable | (3,000) |
-| &emsp;Increase in deferred tax liability | 7,000 |
-| **Net cash provided by operating activities** | **\$230,000** |
+```statement
+Bear Co.
+Statement of Cash Flows (Partial)
+Year Ended December 31
+
+| Amount
+Cash flows from operating activities:
+  Net income | $180,000
+  Adjustments to reconcile net income to net cash provided by operating activities:
+    Depreciation expense | 45,000
+    Amortization of patent | 5,000
+    Gain on sale of equipment | (12,000)
+    Loss on sale of investment | 8,000
+    Increase in accounts receivable | (25,000)
+    Decrease in inventory | 15,000
+    Increase in accounts payable | 10,000
+    Decrease in wages payable | (3,000)
+    Increase in deferred tax liability | 7,000
+---
+      Net cash provided by operating activities | $230,000
+```
 
 Depreciation is not a source of cash. It is added back only because it was subtracted to arrive at net income without using any cash.
 
@@ -674,14 +681,21 @@ The truck bought on credit is a noncash investing activity in Year 2, disclosed 
 
 The **direct method** reports the actual cash receipts and payments from operating activities. It is more informative but rarely used in practice:
 
-| Panda Industries: Operating Activities (Direct Method) | Amount |
-|---|---:|
-| Cash received from customers | \$975,000 |
-| Cash paid to suppliers | (580,000) |
-| Cash paid to employees | (210,000) |
-| Cash paid for interest | (25,000) |
-| Cash paid for income taxes | (55,000) |
-| **Net cash provided by operating activities** | **\$105,000** |
+```statement
+Panda Industries
+Statement of Cash Flows (Partial)
+Year Ended December 31
+
+| Amount
+Cash flows from operating activities:
+  Cash received from customers | $975,000
+  Cash paid to suppliers | (580,000)
+  Cash paid to employees | (210,000)
+  Cash paid for interest | (25,000)
+  Cash paid for income taxes | (55,000)
+---
+    Net cash provided by operating activities | $105,000
+```
 
 Each line is computed by converting an income statement amount to cash using the related balance sheet changes. In each formula below, Δ is the increase in the balance during the period (a decrease enters as a negative number):
 
@@ -786,36 +800,44 @@ Cash received from customers = revenue - increase in accounts receivable + incre
 
 ## A Complete Statement {/* #a-complete-statement */}
 
-**Polar Co.: Statement of Cash Flows (Year Ended December 31)**
+```statement
+Polar Co.
+Statement of Cash Flows
+Year Ended December 31
 
-| | Amount |
-|---|---:|
-| **Cash flows from operating activities:** | |
-| Net income | \$250,000 |
-| Depreciation expense | 60,000 |
-| Loss on sale of equipment | 5,000 |
-| Increase in accounts receivable | (30,000) |
-| Decrease in prepaid expenses | 4,000 |
-| Increase in accounts payable | 18,000 |
-| Decrease in income tax payable | (6,000) |
-| **Net cash from operating activities** | **\$301,000** |
-| | |
-| **Cash flows from investing activities:** | |
-| Purchase of equipment | (120,000) |
-| Proceeds from sale of equipment | 15,000 |
-| Purchase of available-for-sale (AFS) debt securities | (50,000) |
-| **Net cash used in investing activities** | **(\$155,000)** |
-| | |
-| **Cash flows from financing activities:** | |
-| Proceeds from issuance of common stock | 75,000 |
-| Repayment of long-term note payable | (40,000) |
-| Payment of cash dividends | (60,000) |
-| Purchase of treasury stock | (25,000) |
-| **Net cash used in financing activities** | **(\$50,000)** |
-| | |
-| **Net increase in cash and cash equivalents** | **\$96,000** |
-| Cash and cash equivalents, beginning of year | 84,000 |
-| **Cash and cash equivalents, end of year** | **\$180,000** |
+| Amount
+Cash flows from operating activities:
+  Net income | $250,000
+  Depreciation expense | 60,000
+  Loss on sale of equipment | 5,000
+  Increase in accounts receivable | (30,000)
+  Decrease in prepaid expenses | 4,000
+  Increase in accounts payable | 18,000
+  Decrease in income tax payable | (6,000)
+---
+    Net cash provided by operating activities | 301,000
+
+Cash flows from investing activities:
+  Purchase of equipment | (120,000)
+  Proceeds from sale of equipment | 15,000
+  Purchase of available-for-sale (AFS) debt securities | (50,000)
+---
+    Net cash used in investing activities | (155,000)
+
+Cash flows from financing activities:
+  Proceeds from issuance of common stock | 75,000
+  Repayment of long-term note payable | (40,000)
+  Payment of cash dividends | (60,000)
+  Purchase of treasury stock | (25,000)
+---
+    Net cash used in financing activities | (50,000)
+---
+Net increase in cash and cash equivalents | 96,000
+Cash and cash equivalents, beginning of year | 84,000
+---
+Cash and cash equivalents, end of year | $180,000
+===
+```
 
 Notice that the \$5,000 loss on the equipment is added back in operating activities while the \$15,000 of proceeds appears in investing. Cash flows are generally reported **gross**: the purchase and the sale of equipment are separate lines, not netted. When an entity holds cash denominated in foreign currencies, the **effect of exchange rate changes on cash, cash equivalents, and restricted cash** is reported as a separate line between the three sections and the net change in cash, so beginning and ending balances reconcile cleanly. For a complete statement with two years side by side and its supplemental disclosures, see Bear Co.'s [statements of cash flows](./sample-financial-statements.md#statements-of-cash-flows) in the Sample Financial Statements chapter.
 
@@ -1300,14 +1322,22 @@ In March 2020, Spirit Airlines reported that its 2019 statement of cash flows ha
 
 **Worked review.** Bear Co.'s unrestricted cash rose from \$65,000 to \$114,000 in Year 2 (a \$49,000 increase), and its restricted cash rose from \$15,000 to \$20,000 (a \$5,000 increase), so combined cash, cash equivalents, and restricted cash rose by \$54,000 (from \$80,000 to \$134,000). A staff accountant prepared a draft that ties to unrestricted cash alone:
 
-| Bear Co., Year 2 | Draft | Adjustments | Corrected |
-|---|---:|---:|---:|
-| Net cash provided by operating activities | \$194,000 | \$4,000 | \$198,000 |
-| Net cash used in investing activities | (155,000) | 90,000 | (65,000) |
-| Net cash provided by (used in) financing activities | 10,000 | (89,000) | (79,000) |
-| **Net increase in cash, cash equivalents, and restricted cash** | **\$49,000** | **\$5,000** | **\$54,000** |
-| Beginning cash, cash equivalents, and restricted cash | 65,000 | 15,000 | 80,000 |
-| **Ending cash, cash equivalents, and restricted cash** | **\$114,000** | **\$20,000** | **\$134,000** |
+```statement
+Bear Co.
+Condensed Statement of Cash Flows
+Year Ended December 31, Year 2
+
+| Draft | Adjustments | Corrected
+Net cash provided by operating activities | $194,000 | $4,000 | $198,000
+Net cash used in investing activities | (155,000) | 90,000 | (65,000)
+Net cash provided by (used in) financing activities | 10,000 | (89,000) | (79,000)
+---
+Net increase in cash, cash equivalents, and restricted cash | 49,000 | 5,000 | 54,000
+Beginning cash, cash equivalents, and restricted cash | 65,000 | 15,000 | 80,000
+---
+Ending cash, cash equivalents, and restricted cash | $114,000 | $20,000 | $134,000
+===
+```
 
 Comparing the draft against the supporting documents uncovers four errors:
 
@@ -1340,32 +1370,43 @@ Cub Entertainment provides the following data for the year:
 
 **Required:** Prepare the statement of cash flows using the indirect method.
 
-<details>
-<summary>Solution</summary>
+<Solution>
 
-| Cub Entertainment: Statement of Cash Flows | Amount |
-|---|---:|
-| **Operating activities:** | |
-| Net income | \$320,000 |
-| Depreciation | 75,000 |
-| Gain on sale of building | (40,000) |
-| Increase in accounts receivable | (35,000) |
-| Decrease in accounts payable | (20,000) |
-| **Net cash from operating** | **\$300,000** |
-| **Investing activities:** | |
-| Proceeds from sale of building | 190,000 |
-| Purchase of equipment | (250,000) |
-| **Net cash used in investing** | **(\$60,000)** |
-| **Financing activities:** | |
-| Issuance of common stock | 100,000 |
-| Repayment of bonds payable | (150,000) |
-| Dividends paid | (80,000) |
-| **Net cash used in financing** | **(\$130,000)** |
-| **Net increase in cash** | **\$110,000** |
+```statement
+Cub Entertainment
+Statement of Cash Flows
+Year Ended December 31
+
+| Amount
+Cash flows from operating activities:
+  Net income | $320,000
+  Depreciation | 75,000
+  Gain on sale of building | (40,000)
+  Increase in accounts receivable | (35,000)
+  Decrease in accounts payable | (20,000)
+---
+    Net cash provided by operating activities | 300,000
+
+Cash flows from investing activities:
+  Proceeds from sale of building | 190,000
+  Purchase of equipment | (250,000)
+---
+    Net cash used in investing activities | (60,000)
+
+Cash flows from financing activities:
+  Issuance of common stock | 100,000
+  Repayment of bonds payable | (150,000)
+  Dividends paid | (80,000)
+---
+    Net cash used in financing activities | (130,000)
+---
+Net increase in cash | $110,000
+===
+```
 
 **Noncash disclosure:** Conversion of \$50,000 of preferred stock to common stock.
 
-</details>
+</Solution>
 
 ---
 

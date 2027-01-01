@@ -282,14 +282,21 @@ Under the indirect method, an NFP reconciles the **change in total net assets** 
 
 Polar University reports a \$900,000 increase in total net assets. That change includes a \$400,000 cash contribution restricted by the donor for a new laboratory building and \$150,000 of depreciation. Accounts receivable increased by \$50,000, and accounts payable increased by \$20,000.
 
-| | Amount |
-|---|---:|
-| Change in net assets | \$900,000 |
-| Add: depreciation | 150,000 |
-| Less: increase in accounts receivable | (50,000) |
-| Add: increase in accounts payable | 20,000 |
-| Less: contributions restricted for long-term purposes | (400,000) |
-| **Net cash provided by operating activities** | **\$620,000** |
+```statement
+Polar University
+Statement of Cash Flows (Partial)
+
+| Amount
+Cash flows from operating activities:
+  Change in net assets | $900,000
+  Adjustments to reconcile change in net assets to net cash provided by operating activities:
+    Depreciation | 150,000
+    Increase in accounts receivable | (50,000)
+    Increase in accounts payable | 20,000
+    Contributions restricted for long-term purposes | (400,000)
+---
+      Net cash provided by operating activities | $620,000
+```
 
 The \$400,000 appears instead in financing activities as "proceeds from contributions restricted for the acquisition of long-lived assets."
 
@@ -488,7 +495,11 @@ A board that took out the whole return every year would leave a fund that buys l
 
 <RealExample logos="yale, moma" title="Two boards, and two spending rates">
 
-In their statements for the year ended June 30, 2026, [Yale University](https://your.yale.edu/media/4641/download?inline) sets a target spending rate of 5.25% over the long term, and the [Museum of Modern Art](https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf) limits its draw to a maximum of 5.75% of market value (basing 25% of each year's draw on 5% of market value and 75% on the prior year's draw adjusted for inflation).
+Two statements for the year ended June 30, 2026, give two policies.
+
+[Yale University](https://your.yale.edu/media/4641/download?inline) sets a target spending rate of 5.25% over the long term.
+
+The [Museum of Modern Art](https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf) limits its draw to a maximum of 5.75% of market value (basing 25% of each year's draw on 5% of market value and 75% on the prior year's draw adjusted for inflation).
 
 </RealExample>
 
@@ -642,7 +653,11 @@ So the policy is the NFP's own, and the notes have to state it, along with what 
 
 <Picture name="board-jar" />
 
-Yale University and the American Heart Association answer that question in opposite ways. Yale's policy is to go on spending from a fund as long as it is worth more than 70% of its historical dollar value ([financial statements for the year ended June 30, 2026](https://your.yale.edu/media/4641/download?inline)). The American Heart Association's policy "does not permit spending from underwater endowment funds unless otherwise required by donor intent or relevant laws and regulations" ([financial statements for the same year](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en)). It had no underwater funds on that date.
+Yale University and the American Heart Association answer that question in opposite ways.
+
+Yale's policy is to go on spending from a fund as long as it is worth more than 70% of its historical dollar value ([financial statements for the year ended June 30, 2026](https://your.yale.edu/media/4641/download?inline)).
+
+The American Heart Association's policy "does not permit spending from underwater endowment funds unless otherwise required by donor intent or relevant laws and regulations" ([financial statements for the same year](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en)). It had no underwater funds on that date.
 
 The American Museum of Natural History takes a third way. If a donor's fund fell below its required level, the museum would stop appropriating from it and appropriate from its board-designated endowment instead, as Bear Valley Library did for part of its cost. It had no such shortfall at June 30, 2026 ([audited statements](https://www.amnh.org/content/download/434105/6315256/file/consolidated-financial-statements-for-fiscal-years-ended-june-30-2026-and-2025.pdf)).
 
@@ -819,18 +834,28 @@ Bruin Community Foundation reports the following activity for the year ended Dec
 | Management and general expense | \$110,000 | Without donor restrictions |
 | Fundraising expense | \$55,000 | Without donor restrictions |
 
-**Bruin Community Foundation: Statement of Activities (simplified)**
+```statement
+Bruin Community Foundation
+Statement of Activities (Simplified)
 
-| | Without Donor Restrictions | With Donor Restrictions | Total |
-|---|--:|--:|--:|
-| Contributions | \$800,000 | \$200,000 | \$1,000,000 |
-| Investment return | 45,000 | (30,000) | 15,000 |
-| Net assets released from restrictions | 120,000 | (120,000) | 0 |
-| **Total revenues, gains, and other support** | **965,000** | **50,000** | **1,015,000** |
-| Program services | (600,000) | 0 | (600,000) |
-| Management and general | (110,000) | 0 | (110,000) |
-| Fundraising | (55,000) | 0 | (55,000) |
-| **Change in net assets** | **\$200,000** | **\$50,000** | **\$250,000** |
+| Without donor restrictions | With donor restrictions | Total
+Revenues, gains, and other support:
+  Contributions | $800,000 | $200,000 | $1,000,000
+  Investment return | 45,000 | (30,000) | 15,000
+  Net assets released from restrictions | 120,000 | (120,000) | -
+---
+    Total revenues, gains, and other support | 965,000 | 50,000 | 1,015,000
+
+Expenses:
+  Program services | 600,000 | - | 600,000
+  Management and general | 110,000 | - | 110,000
+  Fundraising | 55,000 | - | 55,000
+---
+    Total expenses | 765,000 | - | 765,000
+---
+Change in net assets | $200,000 | $50,000 | $250,000
+===
+```
 
 <Picture name="ledger" />
 
@@ -838,13 +863,19 @@ Notice the pattern that makes NFP statements balance: all expenses sit in the wi
 
 The statement of activities shows expenses by function only, so Bruin must also analyze the same \$765,000 by nature. It presents the analysis in its notes (it could instead use a separate statement of functional expenses or the face of the statement of activities):
 
-| Natural classification | Program services | Management and general | Fundraising | Total |
-|---|--:|--:|--:|--:|
-| Salaries and benefits | \$380,000 | \$70,000 | \$35,000 | \$485,000 |
-| Scholarships | 120,000 | 0 | 0 | 120,000 |
-| Occupancy | 60,000 | 25,000 | 10,000 | 95,000 |
-| Depreciation | 40,000 | 15,000 | 10,000 | 65,000 |
-| **Total expenses** | **\$600,000** | **\$110,000** | **\$55,000** | **\$765,000** |
+```statement
+Bruin Community Foundation
+Note: Expenses by nature and function
+
+| Program services | Management and general | Fundraising | Total
+Salaries and benefits | $380,000 | $70,000 | $35,000 | $485,000
+Scholarships | 120,000 | - | - | 120,000
+Occupancy | 60,000 | 25,000 | 10,000 | 95,000
+Depreciation | 40,000 | 15,000 | 10,000 | 65,000
+---
+Total expenses | $600,000 | $110,000 | $55,000 | $765,000
+===
+```
 
 The column totals must agree with the functional expenses on the statement of activities, which makes this table a quick check on both.
 

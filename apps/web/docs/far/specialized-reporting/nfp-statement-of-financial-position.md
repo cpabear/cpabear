@@ -20,7 +20,13 @@ The statement of financial position gives donors, grantors, creditors, and other
 
 <RealExample logos="wikipedia, american-heart-association" title="With and without donor restrictions">
 
-The mix depends on the donors. On June 30, 2026, the Wikimedia Foundation, the nonprofit behind Wikipedia, had [about \$329 million of net assets](https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf), nearly all of it without donor restrictions. The American Heart Association had [about \$1.59 billion](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en), and more than half of it came with donor restrictions. The percentages are our own arithmetic:
+The mix depends on the donors, as two statements dated June 30, 2026, show.
+
+The Wikimedia Foundation, the nonprofit behind Wikipedia, had [about \$329 million of net assets](https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf), nearly all of it without donor restrictions.
+
+The American Heart Association had [about \$1.59 billion](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en), and more than half of it came with donor restrictions.
+
+The percentages are our own arithmetic:
 
 ```drawing
 # Two nonprofits, and two different mixes
@@ -769,32 +775,45 @@ Work through each correction's effect on the class. Moving the endowment gift to
 
 Grizzly sequences assets by nearness to cash and liabilities by nearness to payment, as the FASB's illustrative NFP statements do. Property is shown net, and the pledge is shown net with its allowance and discount stated.
 
-**Grizzly Wildlife Fund: Statement of Financial Position, December 31, 2026**
+```statement
+Grizzly Wildlife Fund
+Statement of Financial Position
+December 31, 2026
 
-| | Amount |
-|---|---:|
-| **Assets** | |
-| Cash and cash equivalents | \$414,000 |
-| Accounts receivable | 30,000 |
-| Pledges receivable, net of allowance of \$15,000 and discount of \$26,296 | 258,704 |
-| Prepaid expenses | 15,000 |
-| Investments, at fair value | 960,000 |
-| Cash restricted for endowment | 200,000 |
-| Land, buildings, and equipment, net | 1,350,000 |
-| **Total assets** | **\$3,227,704** |
-| **Liabilities** | |
-| Accounts payable and accrued expenses | \$85,000 |
-| Dues received in advance | 36,000 |
-| Refundable advance | 60,000 |
-| Note payable | 400,000 |
-| **Total liabilities** | **581,000** |
-| **Net assets** | |
-| Without donor restrictions: undesignated | 1,978,000 |
-| Without donor restrictions: board-designated for land acquisition | 150,000 |
-| Total without donor restrictions | 2,128,000 |
-| With donor restrictions | 518,704 |
-| **Total net assets** | **2,646,704** |
-| **Total liabilities and net assets** | **\$3,227,704** |
+| Amount
+# Assets
+Cash and cash equivalents | $414,000
+Accounts receivable | 30,000
+Pledges receivable, net of allowance of $15,000 and discount of $26,296 | 258,704
+Prepaid expenses | 15,000
+Investments, at fair value | 960,000
+Cash restricted for endowment | 200,000
+Land, buildings, and equipment, net | 1,350,000
+---
+  Total assets | $3,227,704
+===
+
+# Liabilities and Net Assets
+Accounts payable and accrued expenses | $85,000
+Dues received in advance | 36,000
+Refundable advance | 60,000
+Note payable | 400,000
+---
+  Total liabilities | 581,000
+
+Net assets:
+  Without donor restrictions:
+    Undesignated | 1,978,000
+    Board-designated for land acquisition | 150,000
+---
+      Total without donor restrictions | 2,128,000
+  With donor restrictions | 518,704
+---
+    Total net assets | 2,646,704
+---
+  Total liabilities and net assets | $3,227,704
+===
+```
 
 <Picture name="forest-lot" />
 
@@ -802,13 +821,20 @@ Land, buildings, and equipment are \$430,000 of land (including the donated acre
 
 The notes describe the donor restrictions behind the \$518,704:
 
-| Net assets with donor restrictions | Amount |
-|---|---:|
-| Rescue program | \$20,000 |
-| Education programs | 40,000 |
-| New bear enclosure (Panda Industries pledge, also time-restricted) | 258,704 |
-| Perpetual endowment for animal care | 200,000 |
-| **Total** | **\$518,704** |
+```statement
+Grizzly Wildlife Fund
+Note: Net assets with donor restrictions
+December 31, 2026
+
+| Amount
+Rescue program | $20,000
+Education programs | 40,000
+New bear enclosure (Panda Industries pledge, also time-restricted) | 258,704
+Perpetual endowment for animal care | 200,000
+---
+Total | $518,704
+===
+```
 
 <MultipleChoice id="MCQ-FAR-00767">
 
@@ -835,19 +861,30 @@ The pledge is measured at the present value of the cash Bruin expects to collect
 
 The quantitative part of the note starts with **financial assets**, not total assets, so prepaid expenses and property never enter it. It then subtracts the financial assets that are not available for general expenditures within the next year: those that donors or the board have put out of reach, and those that will not turn into cash within the year, such as a pledge installment due in a later year, whatever class of net assets they belong to. A board designation is subtracted even though it leaves the net assets without donor restrictions, because it is an internal limit on spending.
 
-| Financial assets at December 31, 2026 | Amount |
-|---|---:|
-| Cash and cash equivalents | \$414,000 |
-| Cash restricted for endowment | 200,000 |
-| Accounts receivable | 30,000 |
-| Pledges receivable, net | 258,704 |
-| Investments | 960,000 |
-| **Total financial assets** | **1,862,704** |
-| Less: perpetual endowment | (200,000) |
-| Less: pledge restricted for the bear enclosure | (258,704) |
-| Less: cash restricted by donors for the rescue and education programs | (60,000) |
-| Less: board-designated land reserve | (150,000) |
-| **Financial assets available for general expenditures within one year** | **\$1,194,000** |
+```statement
+Grizzly Wildlife Fund
+Note: Liquidity and availability
+December 31, 2026
+
+| Amount
+Financial assets:
+  Cash and cash equivalents | $414,000
+  Cash restricted for endowment | 200,000
+  Accounts receivable | 30,000
+  Pledges receivable, net | 258,704
+  Investments | 960,000
+---
+    Total financial assets | 1,862,704
+
+Less amounts not available for general expenditures within one year:
+  Perpetual endowment | (200,000)
+  Pledge restricted for the bear enclosure | (258,704)
+  Cash restricted by donors for the rescue and education programs | (60,000)
+  Board-designated land reserve | (150,000)
+---
+Financial assets available for general expenditures within one year | $1,194,000
+===
+```
 
 Set against the \$3,227,704 of total assets on the statement, that is a little more than a third:
 

@@ -322,28 +322,40 @@ Debt whose proceeds have not been spent on capital assets is excluded from net i
 
 ### Example: Bear City Statement of Net Position {/* #example-bear-city-statement-of-net-position */}
 
-| | Governmental Activities | Business-Type Activities | Total |
-|---|---:|---:|---:|
-| **Assets** | | | |
-| Cash and investments | \$12,500,000 | \$4,200,000 | \$16,700,000 |
-| Receivables (net) | 3,800,000 | 1,600,000 | 5,400,000 |
-| Internal balances | 500,000 | (500,000) | 0 |
-| Capital assets (net of depreciation) | 85,000,000 | 32,000,000 | 117,000,000 |
-| **Total assets** | **101,800,000** | **37,300,000** | **139,100,000** |
-| **Deferred outflows of resources** | 2,200,000 | 400,000 | 2,600,000 |
-| **Liabilities** | | | |
-| Accounts payable | 2,100,000 | 900,000 | 3,000,000 |
-| Accrued liabilities | 1,400,000 | 300,000 | 1,700,000 |
-| Long-term liabilities: | | | |
-| &emsp;Due within one year | 4,500,000 | 1,200,000 | 5,700,000 |
-| &emsp;Due in more than one year | 38,000,000 | 14,000,000 | 52,000,000 |
-| **Total liabilities** | **46,000,000** | **16,400,000** | **62,400,000** |
-| **Deferred inflows of resources** | 3,000,000 | 200,000 | 3,200,000 |
-| **Net position** | | | |
-| Net investment in capital assets | 42,500,000 | 16,800,000 | 59,300,000 |
-| Restricted | 5,500,000 | 1,200,000 | 6,700,000 |
-| Unrestricted | 7,000,000 | 3,100,000 | 10,100,000 |
-| **Total net position** | **\$55,000,000** | **\$21,100,000** | **\$76,100,000** |
+```statement
+Bear City
+Statement of Net Position
+
+| Governmental activities | Business-type activities | Total
+Assets:
+  Cash and investments | $12,500,000 | $4,200,000 | $16,700,000
+  Receivables (net) | 3,800,000 | 1,600,000 | 5,400,000
+  Internal balances | 500,000 | (500,000) | -
+  Capital assets (net of depreciation) | 85,000,000 | 32,000,000 | 117,000,000
+---
+    Total assets | 101,800,000 | 37,300,000 | 139,100,000
+
+Deferred outflows of resources | 2,200,000 | 400,000 | 2,600,000
+
+Liabilities:
+  Accounts payable | 2,100,000 | 900,000 | 3,000,000
+  Accrued liabilities | 1,400,000 | 300,000 | 1,700,000
+  Long-term liabilities:
+    Due within one year | 4,500,000 | 1,200,000 | 5,700,000
+    Due in more than one year | 38,000,000 | 14,000,000 | 52,000,000
+---
+    Total liabilities | 46,000,000 | 16,400,000 | 62,400,000
+
+Deferred inflows of resources | 3,000,000 | 200,000 | 3,200,000
+
+Net position:
+  Net investment in capital assets | 42,500,000 | 16,800,000 | 59,300,000
+  Restricted | 5,500,000 | 1,200,000 | 6,700,000
+  Unrestricted | 7,000,000 | 3,100,000 | 10,100,000
+---
+    Total net position | $55,000,000 | $21,100,000 | $76,100,000
+===
+```
 
 Notice the **internal balances** line. Amounts owed between governmental and business-type activities appear as an asset in one column and a liability in the other, and they offset to zero in the total column. Only the net amount owed between the two activity types is reported, so amounts that business-type activities owe governmental activities are netted against amounts owed the other way. Balances between two funds of the same activity type (for example, two governmental funds) are eliminated entirely and do not appear at all.
 
@@ -567,33 +579,51 @@ Depreciation of general infrastructure is not allocated among the functions. It 
 
 ### Example: Bear City Statement of Activities {/* #example-bear-city-statement-of-activities */}
 
-| Functions/Programs | Expenses | Charges for Services | Operating Grants | Capital Grants | Net (Expense) Revenue |
-|---|---:|---:|---:|---:|---:|
-| **Governmental activities:** | | | | | |
-| General government | \$4,200,000 | \$800,000 | \$100,000 | 0 | (\$3,300,000) |
-| Public safety | 8,500,000 | 1,200,000 | 500,000 | 0 | (6,800,000) |
-| Public works | 6,000,000 | 400,000 | 1,000,000 | \$2,500,000 | (2,100,000) |
-| Culture and recreation | 2,800,000 | 600,000 | 200,000 | 0 | (2,000,000) |
-| Interest on long-term debt | 1,500,000 | 0 | 0 | 0 | (1,500,000) |
-| **Total governmental activities** | **23,000,000** | **3,000,000** | **1,800,000** | **2,500,000** | **(15,700,000)** |
-| **Business-type activities:** | | | | | |
-| Water utility | 3,800,000 | 4,500,000 | 0 | 1,000,000 | 1,700,000 |
-| Parking facilities | 1,200,000 | 1,400,000 | 0 | 0 | 200,000 |
-| **Total business-type activities** | **5,000,000** | **5,900,000** | **0** | **1,000,000** | **1,900,000** |
-| **Total primary government** | **\$28,000,000** | **\$8,900,000** | **\$1,800,000** | **\$3,500,000** | **(\$13,800,000)** |
+```statement
+Bear City
+Statement of Activities
 
-| | Governmental Activities | Business-Type Activities | Total |
-|---|---:|---:|---:|
-| **Net (expense) revenue** | (\$15,700,000) | \$1,900,000 | (\$13,800,000) |
-| **General revenues:** | | | |
-| Property taxes | 10,000,000 | 0 | 10,000,000 |
-| Sales taxes | 4,500,000 | 0 | 4,500,000 |
-| Unrestricted investment earnings | 800,000 | 200,000 | 1,000,000 |
-| Transfers | (500,000) | 500,000 | 0 |
-| **Total general revenues and transfers** | **14,800,000** | **700,000** | **15,500,000** |
-| **Change in net position** | **(900,000)** | **2,600,000** | **1,700,000** |
-| Net position, beginning | 55,900,000 | 18,500,000 | 74,400,000 |
-| **Net position, ending** | **\$55,000,000** | **\$21,100,000** | **\$76,100,000** |
+| Expenses | Charges for services | Operating grants | Capital grants | Net (expense) revenue
+Governmental activities:
+  General government | $4,200,000 | $800,000 | $100,000 | - | $(3,300,000)
+  Public safety | 8,500,000 | 1,200,000 | 500,000 | - | (6,800,000)
+  Public works | 6,000,000 | 400,000 | 1,000,000 | 2,500,000 | (2,100,000)
+  Culture and recreation | 2,800,000 | 600,000 | 200,000 | - | (2,000,000)
+  Interest on long-term debt | 1,500,000 | - | - | - | (1,500,000)
+---
+    Total governmental activities | 23,000,000 | 3,000,000 | 1,800,000 | 2,500,000 | (15,700,000)
+
+Business-type activities:
+  Water utility | 3,800,000 | 4,500,000 | - | 1,000,000 | 1,700,000
+  Parking facilities | 1,200,000 | 1,400,000 | - | - | 200,000
+---
+    Total business-type activities | 5,000,000 | 5,900,000 | - | 1,000,000 | 1,900,000
+---
+Total primary government | $28,000,000 | $8,900,000 | $1,800,000 | $3,500,000 | $(13,800,000)
+===
+```
+
+```statement
+Bear City
+Statement of Activities (Continued)
+
+| Governmental activities | Business-type activities | Total
+Net (expense) revenue | $(15,700,000) | $1,900,000 | $(13,800,000)
+
+General revenues:
+  Property taxes | 10,000,000 | - | 10,000,000
+  Sales taxes | 4,500,000 | - | 4,500,000
+  Unrestricted investment earnings | 800,000 | 200,000 | 1,000,000
+  Transfers | (500,000) | 500,000 | -
+---
+    Total general revenues and transfers | 14,800,000 | 700,000 | 15,500,000
+---
+Change in net position | (900,000) | 2,600,000 | 1,700,000
+Net position, beginning | 55,900,000 | 18,500,000 | 74,400,000
+---
+Net position, ending | $55,000,000 | $21,100,000 | $76,100,000
+===
+```
 
 <Picture name="tax-return" />
 
@@ -786,33 +816,54 @@ svg h=688 w=760
 <text x="0" y="624">Expenses</text><text x="760" y="624" text-anchor="end" font-weight="500">$12,750,000</text><bar x="0" y="642" width="499" height="40" class="gray" />
 ```
 
-| Function | Expenses | Charges for Services | Operating Grants | Capital Grants | Net (Expense) Revenue |
-|---|---:|---:|---:|---:|---:|
-| General government | \$4,700,000 | \$1,800,000 | 0 | 0 | (\$2,900,000) |
-| Public safety | 7,000,000 | 0 | \$1,200,000 | \$3,000,000 | (2,800,000) |
-| Interest on long-term debt | 1,050,000 | 0 | 0 | 0 | (1,050,000) |
-| **Total governmental activities** | **\$12,750,000** | **\$1,800,000** | **\$1,200,000** | **\$3,000,000** | **(\$6,750,000)** |
-| General revenues: property taxes | | | | | 14,000,000 |
-| **Change in net position** | | | | | **7,250,000** |
-| Net position, beginning | | | | | 22,800,000 |
-| **Net position, ending** | | | | | **\$30,050,000** |
+```statement
+Bear County
+Statement of Activities (Governmental Activities)
+
+| Expenses | Charges for services | Operating grants | Capital grants | Net (expense) revenue
+General government | $4,700,000 | $1,800,000 | - | - | $(2,900,000)
+Public safety | 7,000,000 | - | 1,200,000 | 3,000,000 | (2,800,000)
+Interest on long-term debt | 1,050,000 | - | - | - | (1,050,000)
+---
+Total governmental activities | 12,750,000 | 1,800,000 | 1,200,000 | 3,000,000 | (6,750,000)
+
+General revenues: property taxes | | | | | 14,000,000
+---
+Change in net position | | | | | 7,250,000
+Net position, beginning | | | | | 22,800,000
+---
+Net position, ending | | | | | $30,050,000
+===
+```
 
 Beginning net position is the beginning fund balance plus the full accrual items the funds leave out: \$2,800,000 + \$40,000,000 of capital assets - \$20,000,000 of bonds = \$22,800,000.
 
 ### Step 3: Statement of Net Position {/* #step-3-statement-of-net-position */}
 
-| Governmental Activities | Amount |
-|---|---:|
-| Cash | \$6,000,000 |
-| Taxes receivable (net) | 2,400,000 |
-| Capital assets, net (\$40,000,000 + \$8,000,000 - \$3,200,000) | 44,800,000 |
-| **Total assets** | **\$53,200,000** |
-| Accrued interest payable | \$150,000 |
-| Bonds payable (\$20,000,000 + \$5,000,000 - \$2,000,000) | 23,000,000 |
-| **Total liabilities** | **\$23,150,000** |
-| Net investment in capital assets (\$44,800,000 - \$23,000,000) | \$21,800,000 |
-| Unrestricted | 8,250,000 |
-| **Total net position** | **\$30,050,000** |
+```statement
+Bear County
+Statement of Net Position (Governmental Activities)
+
+| Amount
+Cash | $6,000,000
+Taxes receivable (net) | 2,400,000
+Capital assets, net ($40,000,000 + $8,000,000 - $3,200,000) | 44,800,000
+---
+Total assets | $53,200,000
+===
+
+
+Accrued interest payable | $150,000
+Bonds payable ($20,000,000 + $5,000,000 - $2,000,000) | 23,000,000
+---
+Total liabilities | 23,150,000
+
+Net investment in capital assets ($44,800,000 - $23,000,000) | 21,800,000
+Unrestricted | 8,250,000
+---
+Total net position | $30,050,000
+===
+```
 
 The two statements tie at \$30,050,000.
 

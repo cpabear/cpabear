@@ -225,12 +225,18 @@ svg h=490
 
 Companies track AOCI by component, and the notes show a rollforward like this one for Polar Co.:
 
-| Component | Beginning AOCI | Current OCI | Reclassification | Ending AOCI |
-|---|---:|---:|---:|---:|
-| AFS unrealized gains | \$12,000 | \$8,000 | (\$3,000) | \$17,000 |
-| Pension adjustments | (25,000) | (10,000) | 5,000 | (30,000) |
-| Translation adjustments | 18,000 | (6,000) | 0 | 12,000 |
-| **Total AOCI** | **\$5,000** | **(\$8,000)** | **\$2,000** | **(\$1,000)** |
+```statement
+Polar Co.
+Note: Changes in Accumulated Other Comprehensive Income
+
+| Beginning AOCI | Current OCI | Reclassification | Ending AOCI
+AFS unrealized gains | $12,000 | $8,000 | $(3,000) | $17,000
+Pension adjustments | (25,000) | (10,000) | 5,000 | (30,000)
+Translation adjustments | 18,000 | (6,000) | - | 12,000
+---
+Total AOCI | $5,000 | $(8,000) | $2,000 | $(1,000)
+===
+```
 
 <MultipleChoice id="MCQ-FAR-00072">
 
@@ -340,17 +346,27 @@ GAAP allows two formats. Under either one, OCI must appear in a **statement of c
 
 **A single continuous statement** shows net income and OCI together:
 
-| Cub Entertainment | Year Ended Dec. 31 |
-|---|---:|
-| Revenues | \$900,000 |
-| Expenses | (650,000) |
-| **Net income** | **\$250,000** |
-| **Other comprehensive income:** | |
-| &emsp;Unrealized gain on AFS debt securities (net of \$6,000 tax) | 18,000 |
-| &emsp;Foreign currency translation loss (net of \$3,000 tax benefit) | (9,000) |
-| &emsp;Pension adjustment (net of \$2,000 tax benefit) | (6,000) |
-| **Total other comprehensive income** | **3,000** |
-| **Comprehensive income** | **\$253,000** |
+```statement
+Cub Entertainment
+Statement of Comprehensive Income
+Year Ended December 31
+
+| Amount
+Revenues | $900,000
+Expenses | 650,000
+---
+Net income | 250,000
+
+Other comprehensive income:
+  Unrealized gain on AFS debt securities (net of $6,000 tax) | 18,000
+  Foreign currency translation loss (net of $3,000 tax benefit) | (9,000)
+  Pension adjustment (net of $2,000 tax benefit) | (6,000)
+---
+    Total other comprehensive income | 3,000
+---
+Comprehensive income | $253,000
+===
+```
 
 **Two separate but consecutive statements** consist of a traditional income statement that ends with net income, followed immediately by a statement of comprehensive income that begins with net income and adds the OCI items. For Cub, the second statement would start at net income of \$250,000 and end at the same \$253,000. Bear Co.'s [statements of comprehensive income](./sample-financial-statements.md#statements-of-comprehensive-income) in the Sample Financial Statements chapter use this format, with a reclassification adjustment, and so do Apple's.
 
@@ -362,14 +378,22 @@ lululemon uses the single statement. For fiscal 2025, it runs from net revenue t
 
 Either way, each OCI component can be shown **net of tax**, as above, or **before tax**, with a single line for the aggregate tax effect. The tax effect of each component must be shown on the face of the statement or disclosed in the notes. Cub's OCI presented before tax looks like this:
 
-| Item | Amount |
-|---|---:|
-| Unrealized gain on AFS debt securities | \$24,000 |
-| Foreign currency translation loss | (12,000) |
-| Pension adjustment | (8,000) |
-| Total OCI before tax | 4,000 |
-| Income tax effect | (1,000) |
-| **Total OCI, net of tax** | **\$3,000** |
+```statement
+Cub Entertainment
+Statement of Comprehensive Income (Partial)
+Year Ended December 31
+
+| Amount
+Other comprehensive income:
+  Unrealized gain on AFS debt securities | $24,000
+  Foreign currency translation loss | (12,000)
+  Pension adjustment | (8,000)
+---
+    Other comprehensive income, before tax | 4,000
+  Income tax effect | (1,000)
+---
+    Other comprehensive income, net of tax | $3,000
+```
 
 When a company has a noncontrolling interest, comprehensive income is also split between the amount attributable to the parent and the amount attributable to the noncontrolling interest.
 
@@ -909,8 +933,7 @@ Grizzly Inc. reports the following for the year ended December 31:
 
 **Required:** Calculate comprehensive income.
 
-<details>
-<summary>Solution</summary>
+<Solution>
 
 | Item | Pretax | Tax Effect | Net of Tax |
 |---|---:|---:|---:|
@@ -922,7 +945,7 @@ Grizzly Inc. reports the following for the year ended December 31:
 
 Other comprehensive income is a net loss of \$17,500, so comprehensive income is lower than net income.
 
-</details>
+</Solution>
 
 <MultipleChoice id="MCQ-FAR-00080">
 

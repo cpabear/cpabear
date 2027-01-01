@@ -311,7 +311,13 @@ buckets h=190
 
 <Picture name="chocolate-line" />
 
-Two chocolate makers give a reader the same work. For about 72% of its inventories at the end of 2025, Hershey assumed that the newest costs are sold first ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/R10.htm)). Mondelez, the maker of Oreo and Toblerone, uses the average cost ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/R10.htm)). GAAP allows both. When the price of cocoa jumps, though, the two methods give a different cost for the same bar, so a reader checks the notes before comparing the two companies.
+Two chocolate makers give a reader the same work.
+
+For about 72% of its inventories at the end of 2025, Hershey assumed that the newest costs are sold first ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/R10.htm)).
+
+Mondelez, the maker of Oreo and Toblerone, uses the average cost ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/R10.htm)).
+
+GAAP allows both. When the price of cocoa jumps, though, the two methods give a different cost for the same bar, so a reader checks the notes before comparing the two companies.
 
 </RealExample>
 

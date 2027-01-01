@@ -24,9 +24,10 @@
 //
 // The look and the pictures are the videos' own (see drawings.ts).
 //
-// Each drawing is drawn twice, once for a wide column and once for a narrow
-// one, and src/components/Drawing shows the one that fits. The build fails on
-// a drawing with no title or text, or one that cannot be drawn.
+// Each drawing is drawn three times: for a wide column, for a phone, and, in
+// the phone's layout with more room across, for a column between the two, as on
+// a small laptop. src/components/Drawing shows the one that fits. The build
+// fails on a drawing with no title or text, or one that cannot be drawn.
 
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
@@ -54,8 +55,9 @@ type VFile = { path?: string };
 
 /** How wide a drawing is, in pixels of a slide, whose labels are 36 of them
  *  tall. The narrower it is, the larger its labels come out in the chapter's
- *  column. drawing.css has the same two numbers. */
+ *  column. drawing.css has the same three numbers. */
 const WIDE = 1680;
+const MIDDLE = 1200;
 const PHONE = 760;
 /** How wide an svg for a phone is drawn, when it does not say: it shrinks to
  *  the room there is. */
@@ -102,6 +104,7 @@ export type DrawingParts = {
   /** What the drawing shows, in words. */
   text: string;
   wide: string;
+  middle: string;
   phone: string;
 };
 
@@ -161,7 +164,7 @@ const forPhone = (head: string): string =>
     .replace(/^timeline\b/, "timeline upright")
     .replace(/^(stairs|fork)\b/, "fork branch=190");
 
-/** Reads the lines of a `drawing` fence, and draws it for both widths. */
+/** Reads the lines of a `drawing` fence, and draws it for the three widths. */
 export function drawingOf(source: string, id: string): DrawingParts {
   const problems: string[] = [];
   let title = "";
@@ -190,10 +193,11 @@ export function drawingOf(source: string, id: string): DrawingParts {
   if (!title) problems.push('no title: start it with "# "');
   if (!text) problems.push('no "text:" line that says what it shows');
 
-  const draw = (width: number, phone: boolean): string => {
+  const draw = (name: "wide" | "middle" | "phone", width: number): string => {
+    const phone = name !== "wide"; // a middle one has the phone's layout
     const parts = (phone && own) || shared;
     const page: Page = {
-      id: `${id}-${phone ? "phone" : "wide"}`,
+      id: `${id}-${name}`,
       fail: (message) => void problems.push(message),
       note: (message) => void problems.push(message),
       icon: iconOf,
@@ -233,15 +237,18 @@ export function drawingOf(source: string, id: string): DrawingParts {
               // drawing's do.
               itemOf(page, phone ? line.replaceAll(" // ", " ") : line),
             );
-        return block(page, sized, items, 0, own, raw);
+        // An svg or a picture would grow with the room in a middle one, and an
+        // svg's words with it. So each is at most as wide there as it is drawn.
+        const most = name !== "middle" ? own : kind === "svg" ? widthOf(sized) : kind === "image" ? PHONE : own;
+        return block(page, sized, items, 0, Math.min(own, most), raw);
       });
       return `<div class="part" style="width:${own}px">${inside.join("")}</div>`;
     });
     return still(marked(drawn.join(""), page, problems));
   };
-  const [wide, phone] = [draw(WIDE, false), draw(PHONE, true)];
+  const [wide, middle, phone] = [draw("wide", WIDE), draw("middle", MIDDLE), draw("phone", PHONE)];
   if (problems.length) throw new Error([...new Set(problems)].join("; "));
-  return { title, text, wide, phone };
+  return { title, text, wide, middle, phone };
 }
 
 function element(name: string, attributes: Record<string, string>): Node {

@@ -293,22 +293,6 @@ kbd {
   color: var(--cpab-admonition-title);
 }
 
-/* Collapsible blocks (<details>, such as worked solutions): a quiet neutral
-   box instead of Infima's info blue, so they do not read as an admonition. */
-.markdown details.alert {
-  --ifm-alert-background-color: var(--ifm-color-emphasis-100);
-  --ifm-alert-border-color: var(--ifm-color-emphasis-300);
-  --ifm-alert-foreground-color: var(--ifm-font-color-base);
-  --ifm-alert-background-color-highlight: color-mix(
-    in srgb,
-    var(--ifm-font-color-base) 7%,
-    transparent
-  );
-  --ifm-alert-shadow: none;
-  --ifm-link-color: var(--cpab-link-on-fill);
-  --ifm-link-hover-color: var(--cpab-link-on-fill);
-}
-
 /* Links in chapter text, and on the pages written in Markdown (the license,
    changelog, terms, and privacy pages), are underlined, so they never depend on color
    alone (green is also the hue of a right answer). The
@@ -474,6 +458,20 @@ th {
 .markdown table th:last-child,
 .markdown table td:last-child {
   border-right: none;
+}
+
+/* A long table, of ten rows or more, such as a trial balance, is set closer,
+   so more of it is in view at once: smaller text, shorter lines, and less
+   room in its cells, about two thirds of the height. All in em, so it follows
+   the reader's text size. Statements, a simulation's tables, and tables in
+   drawings have sizes of their own, so they are left out. */
+.markdown table:where(:has(> tbody > tr:nth-child(10)):not([class], .cpab-drawing *)) {
+  font-size: 0.875em;
+  line-height: 1.4;
+}
+
+.markdown table:where(:has(> tbody > tr:nth-child(10)):not([class], .cpab-drawing *)) :is(th, td) {
+  padding: 0.3em 0.7em;
 }
 
 /* Phones: with no rules on the outer edges, the outer cells need no padding

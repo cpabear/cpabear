@@ -393,10 +393,11 @@ If the auditor agrees to a justified change, the auditor and management agree on
 # What happens after a client asks for less than an audit
 text: Two questions. Is there a reasonable justification for the change? If yes, both sides agree on new terms in writing. If not, will management let the audit go on? If yes, the auditor finishes the audit. If not, the auditor withdraws where the law permits, tells those charged with governance, and considers whether to report to others.
 slide: aud/3.2/deal/3
-flow
-- Is there a reasonable // justification? | Yes > New terms, in writing
-- Will management let // the audit go on? | Yes > Finish the audit
-- (end) Withdraw if the law permits, tell the board, and consider reporting it to others
+fork
+- Is there a reasonable justification? | Yes > New terms, in writing
+- Will management let the audit go on? | Yes > Finish the audit
+- (end) Withdraw if the law permits
+small Then tell the board, and consider reporting it to others
 ```
 
 <Picture name="edith-phone" />

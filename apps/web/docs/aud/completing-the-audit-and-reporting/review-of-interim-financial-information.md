@@ -26,9 +26,9 @@ For issuers, the SEC requires the interim financial statements in each Form 10-Q
 # Who the company is, and who reviews it, decide the standard
 text: Two questions. Is the company an issuer? If so, the review follows PCAOB interim review standards. Does the reviewer audit its annual statements? If not, the review follows the SSARSs of the AICPA. If so, it follows AICPA auditing standards (GAAS).
 slide: aud/1.2/rev/5
-flow
-- Is the company // an issuer? | Yes > PCAOB standards
-- Does the reviewer audit // its annual statements? | No > The SSARSs (AICPA)
+fork
+- Is the company an issuer? | Yes > PCAOB standards
+- Does the reviewer audit its annual statements? | No > The SSARSs (AICPA)
 - (end) AICPA auditing standards (GAAS)
 ```
 

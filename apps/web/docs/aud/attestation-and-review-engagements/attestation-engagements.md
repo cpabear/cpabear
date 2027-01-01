@@ -469,9 +469,9 @@ A compilation of prospective financial information is an SSARS engagement. Users
 # The weakest historical statements set the limit
 text: Two questions about the historical statements of every significant part of the combined company. Were all of them audited? If so, the CPA can examine or review the pro forma information. Were all of them at least reviewed? If so, the CPA can only review it. If not, the CPA can do neither.
 slide: aud/15.5/asif/3
-flow
-- Were they all // audited? | Yes > Examine or review
-- Were they all // at least reviewed? | Yes > __Review only__ ;; Cub's case
+fork
+- Were they all audited? | Yes > Examine or review
+- Were they all at least reviewed? | Yes > __Review only__, as in Cub's case
 - (end) Neither one
 ```
 

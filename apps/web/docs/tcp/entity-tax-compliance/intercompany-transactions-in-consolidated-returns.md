@@ -80,7 +80,7 @@ svg h=240
 <text x="0" y="172" font-weight="500">$30,000</text><text class="ax" x="0" y="218">Resold, so taxed in 2026</text>
 <text x="1090" y="172" font-weight="500">$20,000</text><text class="ax" x="1090" y="218">Unsold, so it waits</text>
 [phone]
-svg h=420 w=760
+svg h=430 w=760
 <many name="package" count="6" across="6" x="0" y="0" size="92" step="122" green="6" />
 <text x="0" y="146" font-weight="500">$30,000</text><text class="ax" x="0" y="188">Resold, so taxed in 2026</text>
 <many name="package" count="4" across="4" x="0" y="230" size="92" step="122" />

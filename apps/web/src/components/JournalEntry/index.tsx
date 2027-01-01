@@ -7,6 +7,12 @@ interface JournalEntryProps {
   code: string;
 }
 
+/** The longest date, in characters, that has a column of its own. A longer one
+ *  says what the entry is for, such as "Dec 31, Year 2 (1. Reclassify excess
+ *  on treasury stock reissuance)", and beside the accounts it would leave them
+ *  no room, so it goes over them, in the empty corner of the header. */
+const LONGEST_DATE = 24;
+
 export default function JournalEntry({
   code,
 }: JournalEntryProps): React.JSX.Element | null {
@@ -45,7 +51,8 @@ export default function JournalEntry({
     return null;
   }
 
-  const hasDate = Boolean(date);
+  const note = date && date.length > LONGEST_DATE ? date : null;
+  const hasDate = Boolean(date) && !note;
 
   const firstDebitIndex = entries.findIndex((entry) => !entry.isCreditRow);
   const firstCreditIndex = entries.findIndex((entry) => entry.isCreditRow);
@@ -61,7 +68,9 @@ export default function JournalEntry({
       >
         {/* Header Row */}
         {hasDate && <div className={styles.headerDate} />}
-        <div className={styles.headerAccount} />
+        <div className={styles.headerAccount}>
+          {note && <div className={styles.note}>{note}</div>}
+        </div>
         <div className={clsx(styles.headerAmount, styles.headerDebit)}>
           Debit
         </div>

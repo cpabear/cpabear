@@ -76,44 +76,69 @@ GAAP does not prescribe a format, and two are common.
 
 A **single-step** statement groups all revenues and gains together, then subtracts all expenses and losses in one step:
 
-|                                |        Amount |
-| ------------------------------ | ------------: |
-| **Revenues and Gains**         |               |
-| Sales revenue                  |     \$500,000 |
-| Interest revenue               |        10,000 |
-| Gain on sale of investments    |         5,000 |
-| **Total revenues and gains**   | **\$515,000** |
-| **Expenses and Losses**        |               |
-| Cost of goods sold             |     (300,000) |
-| Selling expenses               |      (50,000) |
-| Administrative expenses        |      (40,000) |
-| Interest expense               |      (15,000) |
-| Loss on lawsuit                |       (8,000) |
-| **Total expenses and losses**  | **(413,000)** |
-| **Income before income taxes** | **\$102,000** |
-| Income tax expense             |      (30,600) |
-| **Net income**                 |  **\$71,400** |
+```statement
+Bear Co.
+Income Statement (Single-Step)
+Year Ended December 31
+
+| Amount
+Revenues and gains:
+  Sales revenue | $500,000
+  Interest revenue | 10,000
+  Gain on sale of investments | 5,000
+---
+    Total revenues and gains | 515,000
+
+Expenses and losses:
+  Cost of goods sold | 300,000
+  Selling expenses | 50,000
+  Administrative expenses | 40,000
+  Interest expense | 15,000
+  Loss on lawsuit | 8,000
+---
+    Total expenses and losses | 413,000
+---
+Income before income taxes | 102,000
+Income tax expense | 30,600
+---
+Net income | $71,400
+===
+```
 
 A **multiple-step** statement separates operating from nonoperating activities and shows subtotals such as **gross profit** and **operating income**. The same numbers look like this:
 
-|                                       |        Amount |
-| ------------------------------------- | ------------: |
-| Sales revenue                         |     \$500,000 |
-| Less: Cost of goods sold              |     (300,000) |
-| **Gross profit**                      | **\$200,000** |
-| Operating expenses:                   |               |
-| &emsp;Selling expenses                |      (50,000) |
-| &emsp;Administrative expenses         |      (40,000) |
-| **Operating income**                  | **\$110,000** |
-| Other revenues and gains:             |               |
-| &emsp;Interest revenue                |        10,000 |
-| &emsp;Gain on sale of investments     |         5,000 |
-| Other expenses and losses:            |               |
-| &emsp;Interest expense                |      (15,000) |
-| &emsp;Loss on lawsuit                 |       (8,000) |
-| **Income before income taxes**        | **\$102,000** |
-| Income tax expense                    |      (30,600) |
-| **Income from continuing operations** |  **\$71,400** |
+```statement
+Bear Co.
+Income Statement (Multiple-Step)
+Year Ended December 31
+
+| Amount
+Sales revenue | $500,000
+Cost of goods sold | 300,000
+---
+Gross profit | 200,000
+
+Operating expenses:
+  Selling expenses | 50,000
+  Administrative expenses | 40,000
+---
+    Total operating expenses | 90,000
+---
+Operating income | 110,000
+
+Other revenues and gains:
+  Interest revenue | 10,000
+  Gain on sale of investments | 5,000
+Other expenses and losses:
+  Interest expense | (15,000)
+  Loss on lawsuit | (8,000)
+---
+Income before income taxes | 102,000
+Income tax expense | 30,600
+---
+Income from continuing operations | $71,400
+===
+```
 
 <Picture name="many-steps" />
 
@@ -150,7 +175,11 @@ Not every gain or loss is nonoperating, though. A gain or loss on the sale of pr
 
 <Picture name="refinery" />
 
-Real companies use both. ExxonMobil's statement has the single-step shape. For 2025, it added up \$332 billion of revenues and other income, subtracted \$291 billion of costs and other deductions at once, and reported \$41 billion of income before income taxes, with no line for gross profit or operating income ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/R3.htm)). The statement of lululemon stops along the way. For fiscal 2025, it went from \$11.1 billion of net revenue to \$6.3 billion of gross profit, \$2.2 billion of income from operations, and \$1.6 billion of net income ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/R5.htm)).
+Real companies use both.
+
+ExxonMobil's statement has the single-step shape. For 2025, it added up \$332 billion of revenues and other income, subtracted \$291 billion of costs and other deductions at once, and reported \$41 billion of income before income taxes, with no line for gross profit or operating income ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/R3.htm)).
+
+The statement of lululemon stops along the way. For fiscal 2025, it went from \$11.1 billion of net revenue to \$6.3 billion of gross profit, \$2.2 billion of income from operations, and \$1.6 billion of net income ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/R5.htm)).
 
 </RealExample>
 
@@ -293,19 +322,30 @@ cards h=170
 
 Panda Industries reports gross sales of \$900,000, sales returns and allowances of \$20,000, and sales discounts of \$10,000. Its inventory was \$80,000 at the start of the year and \$95,000 at the end, and it had purchases of \$500,000, freight-in of \$15,000, purchase returns of \$8,000, purchase discounts of \$7,000, and freight-out of \$12,000:
 
-| Panda Industries | Amount |
-|---|---:|
-| Gross sales | \$900,000 |
-| Less: Sales returns and allowances | (20,000) |
-| Less: Sales discounts | (10,000) |
-| **Net sales** | **870,000** |
-| Cost of goods sold: | |
-| &emsp;Beginning inventory | 80,000 |
-| &emsp;Net purchases (\$500,000 + \$15,000 - \$8,000 - \$7,000) | 500,000 |
-| &emsp;Cost of goods available for sale | 580,000 |
-| &emsp;Less: Ending inventory | (95,000) |
-| **Cost of goods sold** | **(485,000)** |
-| **Gross profit** | **\$385,000** |
+```statement
+Panda Industries
+Income Statement (Partial)
+Year Ended December 31
+
+| Detail | Amount
+Gross sales | | $900,000
+Less: Sales returns and allowances | $20,000
+Less: Sales discounts | 10,000 | 30,000
+| --- | ---
+Net sales | | 870,000
+
+Cost of goods sold:
+  Beginning inventory | 80,000
+  Net purchases ($500,000 + $15,000 - $8,000 - $7,000) | 500,000
+---
+    Cost of goods available for sale | 580,000
+  Less: Ending inventory | 95,000
+---
+    Cost of goods sold | | 485,000
+| | ---
+Gross profit | | $385,000
+| | ===
+```
 
 The \$12,000 of freight-out appears with selling expenses, below gross profit, and does not affect cost of goods sold.
 
@@ -521,13 +561,23 @@ Dr. Loss on impairment (discontinued operations)[lo]    150,000
 
 Polar's income statement shows, below income from continuing operations:
 
-|                                                                                              |        Amount |
-| -------------------------------------------------------------------------------------------- | ------------: |
-| Income from continuing operations                                                            |     \$500,000 |
-| **Discontinued operations (net of tax):**                                                    |               |
-| &emsp;Loss from operations of discontinued division (\$120,000 less tax benefit of \$30,000) |      (90,000) |
-| &emsp;Impairment loss on discontinued division (\$150,000 less tax benefit of \$37,500)      |     (112,500) |
-| **Net income**                                                                               | **\$297,500** |
+```statement
+Polar Co.
+Income Statement (Partial)
+Year Ended December 31
+
+| Amount
+Income from continuing operations | $500,000
+
+Discontinued operations, net of tax:
+  Loss from operations of discontinued division ($120,000 less tax benefit of $30,000) | (90,000)
+  Impairment loss on discontinued division ($150,000 less tax benefit of $37,500) | (112,500)
+---
+    Loss from discontinued operations | (202,500)
+---
+Net income | $297,500
+===
+```
 
 If fair value less costs to sell later **increases**, Polar recognizes a gain in discontinued operations, but only up to the \$150,000 of losses previously recognized. A \$60,000 increase is within that limit:
 
@@ -1265,29 +1315,46 @@ Panda Industries reports the following for the year ended December 31:
 
 **Required:** Prepare a multiple-step income statement.
 
-<details>
-<summary>Solution</summary>
+<Solution>
 
-| Panda Industries                            |        Amount |
-| ------------------------------------------- | ------------: |
-| Sales revenue                               |   \$1,200,000 |
-| Cost of goods sold                          |     (720,000) |
-| **Gross profit**                            | **\$480,000** |
-| Operating expenses                          |     (180,000) |
-| **Operating income**                        | **\$300,000** |
-| Interest expense                            |      (25,000) |
-| Gain on sale of investments                 |        15,000 |
-| **Income before income taxes**              | **\$290,000** |
-| Income tax expense (25%)                    |      (72,500) |
-| **Income from continuing operations**       | **\$217,500** |
-| **Discontinued operations (net of tax):**   |               |
-| &emsp;Loss from operations (\$60,000 × 75%) |      (45,000) |
-| &emsp;Gain on disposal (\$40,000 × 75%)     |        30,000 |
-| **Net income**                              | **\$202,500** |
+```statement
+Panda Industries
+Income Statement
+Year Ended December 31
+
+| Amount
+Sales revenue | $1,200,000
+Cost of goods sold | 720,000
+---
+Gross profit | 480,000
+Operating expenses | 180,000
+---
+Operating income | 300,000
+
+Other income (expense):
+  Gain on sale of investments | 15,000
+  Interest expense | (25,000)
+---
+    Total other income (expense) | (10,000)
+---
+Income before income taxes | 290,000
+Income tax expense (25%) | 72,500
+---
+Income from continuing operations | 217,500
+
+Discontinued operations, net of tax:
+  Loss from operations ($60,000 × 75%) | (45,000)
+  Gain on disposal ($40,000 × 75%) | 30,000
+---
+    Loss from discontinued operations | (15,000)
+---
+Net income | $202,500
+===
+```
 
 The two common errors are reporting the discontinued items before tax and netting the gain on sale of investments against operating expenses. The gain is a nonoperating item, reported net, below operating income.
 
-</details>
+</Solution>
 
 <MultipleChoice id="MCQ-FAR-00061">
 

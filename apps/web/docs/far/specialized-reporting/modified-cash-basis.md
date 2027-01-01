@@ -119,25 +119,41 @@ Kodiak Partners, a consulting firm, prepares modified cash basis statements. It 
 - On July 1, it borrowed \$50,000 on a long-term note, recorded as a liability. No interest has been paid, and the firm does not accrue interest.
 - The partners made no withdrawals.
 
-**Kodiak Partners: Statement of Revenues and Expenses (Modified Cash Basis)**
+```statement
+Kodiak Partners
+Statement of Revenues and Expenses (Modified Cash Basis)
+Year Ended December 31, Year 1
 
-| | Amount |
-|---|---:|
-| Revenues collected | \$240,000 |
-| Salaries and rent paid | (150,000) |
-| Depreciation | (6,000) |
-| **Excess of revenues over expenses** | **\$84,000** |
+| Amount
+Revenues collected | $240,000
+Expenses:
+  Salaries and rent paid | 150,000
+  Depreciation | 6,000
+---
+    Total expenses | 156,000
+---
+Excess of revenues over expenses | $84,000
+===
+```
 
-**Kodiak Partners: Statement of Assets, Liabilities, and Partners' Capital (Modified Cash Basis)**
+```statement
+Kodiak Partners
+Statement of Assets, Liabilities, and Partners' Capital (Modified Cash Basis)
+December 31, Year 1
 
-| | Amount |
-|---|---:|
-| Cash (\$20,000 + \$240,000 - \$150,000 - \$30,000 + \$50,000) | \$130,000 |
-| Equipment, net of \$6,000 accumulated depreciation | 24,000 |
-| **Total assets** | **\$154,000** |
-| Note payable | \$50,000 |
-| Partners' capital (\$20,000 + \$84,000) | 104,000 |
-| **Total liabilities and partners' capital** | **\$154,000** |
+| Amount
+Cash ($20,000 + $240,000 - $150,000 - $30,000 + $50,000) | $130,000
+Equipment, net of $6,000 accumulated depreciation | 24,000
+---
+Total assets | $154,000
+===
+
+Note payable | $50,000
+Partners' capital ($20,000 + $84,000) | 104,000
+---
+Total liabilities and partners' capital | $154,000
+===
+```
 
 Under the pure cash basis, the \$30,000 equipment purchase would be a disbursement and the \$50,000 bank note would be a receipt, with no equipment asset and no note payable on the balance sheet equivalent. Here is how Kodiak Partners' same activity looks as a prepared **pure cash basis** statement:
 

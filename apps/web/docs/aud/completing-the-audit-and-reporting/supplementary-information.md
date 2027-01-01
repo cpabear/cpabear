@@ -371,10 +371,10 @@ For a nonissuer, the two questions lead to three different duties:
 # Two questions sort the pages around the statements
 text: Two questions in order. Does a standard setter, such as the FASB or the GASB, require the information? If so, it is required supplementary information: limited procedures, and no assurance. Was the auditor engaged to report on it? If so, it is supplementary information: an opinion in relation to the financial statements as a whole. If neither, and it is in the annual report, it is other information: the auditor reads and considers it, and gives no assurance.
 slide: aud/14.2/sort
-flow
-- Does a standard setter, such as // the FASB or the GASB, require it? | Yes > Required supplementary information ;; Limited procedures, no assurance
-- Was the auditor engaged // to report on it? | Yes > Supplementary information ;; __An opinion__, "in relation to"
-- (end) Other information in the annual report ;; Read and consider it, no assurance
+fork
+- Does a standard setter, such as the FASB or the GASB, require it? | Yes > Required supplementary information ;; Limited procedures, no assurance
+- Was the auditor engaged to report on it? | Yes > Supplementary information ;; __An opinion__, "in relation to"
+- (end) Other information: read it, no assurance
 [phone]
 fork
 - Does a standard setter, such as the GASB, require it? | Yes > Required (RSI) ;; Limited work, no assurance

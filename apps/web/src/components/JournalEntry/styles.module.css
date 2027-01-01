@@ -81,13 +81,25 @@
   border-right-color: transparent;
 }
 
-/* Debit and Credit labels sit over the right edge of their amounts */
+/* Debit and Credit labels sit over the right edge of their amounts, on the
+   last line of a note beside them */
 .headerAmount {
-  text-align: right;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
 }
 
 .dateCell {
   white-space: nowrap;
+}
+
+/* A date too long for a column, over the accounts on every screen. It wraps
+   in the width that the entry has without it: with no width of its own, it
+   never makes the journal wider. */
+.note {
+  width: 0;
+  min-width: 100%;
+  font-weight: 400;
 }
 
 /* Long words break, with a hyphen where the browser can, only when an

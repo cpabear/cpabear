@@ -440,21 +440,35 @@ The contribution margin is \$45 - \$27 = \$18 a lantern. To earn the target, the
 
 A traditional income statement groups costs by function: cost of goods sold, then selling and administrative expenses, with gross margin as the key subtotal. Each line mixes fixed and variable costs, so the statement cannot show how income responds to volume. The **contribution format** groups costs by behavior instead: sales less all variable costs, manufacturing and nonmanufacturing, gives the contribution margin, and the contribution margin less all fixed costs gives operating income. Here are both formats for Polar Inc. at 10,000 units, with production equal to sales. Its \$30 of variable cost per unit is \$24 of manufacturing cost and a \$6 sales commission, and its \$160,000 of fixed costs is \$100,000 of manufacturing overhead and \$60,000 of selling and administrative cost.
 
-| Traditional format | Amount |
-|---|---:|
-| Sales | \$500,000 |
-| Cost of goods sold (\$240,000 variable, \$100,000 fixed) | 340,000 |
-| **Gross margin** | **\$160,000** |
-| Selling and administrative (\$60,000 variable, \$60,000 fixed) | 120,000 |
-| **Operating income** | **\$40,000** |
+```statement
+Polar Inc.
+Income Statement (Traditional Format)
 
-| Contribution format | Amount |
-|---|---:|
-| Sales | \$500,000 |
-| Variable costs (\$240,000 manufacturing, \$60,000 commissions) | 300,000 |
-| **Contribution margin** | **\$200,000** |
-| Fixed costs (\$100,000 manufacturing, \$60,000 selling and administrative) | 160,000 |
-| **Operating income** | **\$40,000** |
+| Amount
+Sales | $500,000
+Cost of goods sold ($240,000 variable, $100,000 fixed) | 340,000
+---
+Gross margin | 160,000
+Selling and administrative ($60,000 variable, $60,000 fixed) | 120,000
+---
+Operating income | $40,000
+===
+```
+
+```statement
+Polar Inc.
+Income Statement (Contribution Format)
+
+| Amount
+Sales | $500,000
+Variable costs ($240,000 manufacturing, $60,000 commissions) | 300,000
+---
+Contribution margin | 200,000
+Fixed costs ($100,000 manufacturing, $60,000 selling and administrative) | 160,000
+---
+Operating income | $40,000
+===
+```
 
 Within the relevant range, and with the price and fixed costs unchanged, the change in operating income is the CM ratio times the change in sales. If Polar's sales rise by \$50,000, its operating income rises by 40% × \$50,000 = \$20,000. The 32% gross margin ratio cannot be used that way, because cost of goods sold includes fixed overhead that does not grow with sales, and selling expenses include commissions that do.
 

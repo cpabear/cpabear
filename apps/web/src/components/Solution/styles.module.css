@@ -1,0 +1,66 @@
+/* An answer behind a "Show answer" text button, with its chevron on the
+   right. No card, border, or fill. Sizes are in em, so it follows the reader's
+   text size; each comment gives the size at the default 17px chapter text. */
+
+/* "Show answer" and "Hide answer": a text button in the link color, with
+   the chevron after the label. It points down while the answer is closed
+   and up while it is open. */
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  margin: 0.45em 0 0 -0.6em;
+  padding: 0.35em 0.6em;
+  border-radius: 6px;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.8235em; /* 14px */
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0;
+  color: var(--ifm-color-primary);
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.12s;
+}
+
+.toggle::-webkit-details-marker {
+  display: none;
+}
+
+.toggle:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.toggle:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+.chevron {
+  width: 1.0714em; /* 15px */
+  height: 1.0714em;
+  transition: transform 0.15s;
+}
+
+.hide,
+.answer[open] .show {
+  display: none;
+}
+
+.answer[open] .hide {
+  display: inline;
+}
+
+.answer[open] .chevron {
+  transform: rotate(180deg);
+}
+
+/* The answer: chapter text right under the button, with no box. */
+.answerText {
+  margin-top: 0.35em;
+}
+
+.answerText > :last-child {
+  margin-bottom: 0;
+}

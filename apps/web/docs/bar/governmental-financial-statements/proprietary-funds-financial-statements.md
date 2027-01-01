@@ -232,35 +232,48 @@ $$
 
 It is split into the same three components used government-wide: **net investment in capital assets**, **restricted**, and **unrestricted**. Those calculations, including the treatment of unspent bond proceeds, are explained in [Net Position and Components](../governmental-transactions-and-items/net-position-and-components.md). Designations by the governing board are not restrictions, so they stay in unrestricted.
 
-**Bear City Water Utility Fund: Statement of Net Position, December 31, 20X5**
+```statement
+Bear City Water Utility Fund
+Statement of Net Position
+December 31, 20X5
 
-| | Amount |
-|---|--:|
-| **Assets** | |
-| Current assets: | |
-| &emsp;Cash and cash equivalents | \$2,450,000 |
-| &emsp;Accounts receivable (net) | 1,380,000 |
-| &emsp;Inventories | 210,000 |
-| &emsp;**Total current assets** | **4,040,000** |
-| Noncurrent assets: | |
-| &emsp;Capital assets (net of accumulated depreciation) | 18,600,000 |
-| &emsp;**Total assets** | **22,640,000** |
-| **Deferred outflows of resources** | 320,000 |
-| **Liabilities** | |
-| Current liabilities: | |
-| &emsp;Accounts payable | 680,000 |
-| &emsp;Accrued salaries | 140,000 |
-| &emsp;Current portion of revenue bonds | 500,000 |
-| &emsp;**Total current liabilities** | **1,320,000** |
-| Noncurrent liabilities: | |
-| &emsp;Revenue bonds payable | 7,500,000 |
-| &emsp;**Total liabilities** | **8,820,000** |
-| **Deferred inflows of resources** | 180,000 |
-| **Net position** | |
-| &emsp;Net investment in capital assets | 10,600,000 |
-| &emsp;Restricted for debt service | 850,000 |
-| &emsp;Unrestricted | 2,510,000 |
-| &emsp;**Total net position** | **\$13,960,000** |
+| Amount
+Assets:
+  Current assets:
+    Cash and cash equivalents | $2,450,000
+    Accounts receivable (net) | 1,380,000
+    Inventories | 210,000
+---
+      Total current assets | 4,040,000
+  Noncurrent assets:
+    Capital assets (net of accumulated depreciation) | 18,600,000
+---
+    Total assets | 22,640,000
+
+Deferred outflows of resources | 320,000
+
+Liabilities:
+  Current liabilities:
+    Accounts payable | 680,000
+    Accrued salaries | 140,000
+    Current portion of revenue bonds | 500,000
+---
+      Total current liabilities | 1,320,000
+  Noncurrent liabilities:
+    Revenue bonds payable | 7,500,000
+---
+    Total liabilities | 8,820,000
+
+Deferred inflows of resources | 180,000
+
+Net position:
+  Net investment in capital assets | 10,600,000
+  Restricted for debt service | 850,000
+  Unrestricted | 2,510,000
+---
+    Total net position | $13,960,000
+===
+```
 
 Net investment in capital assets is the \$18,600,000 of net capital assets less the \$8,000,000 of revenue bonds (\$500,000 current plus \$7,500,000 noncurrent) that financed them.
 
@@ -479,37 +492,52 @@ The GASB 103 format starts with an operating loss of \$5,000,000 - \$5,600,000 =
 
 <Picture name="excavator" />
 
-During 20X5 the water utility transferred \$150,000 to the General Fund (a payment in lieu of taxes) and received \$600,000 of capital grants for a new main.
+During 20X5 the water utility transferred \$150,000 to the General Fund (a payment in lieu of taxes) and received \$600,000 of capital grants for a new main. It also earned \$85,000 on its investments and paid \$525,000 of interest on its revenue bonds.
 
-**Bear City Water Utility Fund: Statement of Revenues, Expenses, and Changes in Fund Net Position, Year Ended December 31, 20X5**
+```statement
+Bear City Water Utility Fund
+Statement of Revenues, Expenses, and Changes in Fund Net Position
+Year Ended December 31, 20X5
 
-| | Amount |
-|---|--:|
-| **Operating revenues:** | |
-| &emsp;Charges for services | \$8,200,000 |
-| &emsp;Connection fees | 340,000 |
-| &emsp;**Total operating revenues** | **8,540,000** |
-| **Operating expenses:** | |
-| &emsp;Personnel services | 2,800,000 |
-| &emsp;Purchased water | 1,950,000 |
-| &emsp;Utilities | 420,000 |
-| &emsp;Supplies and materials | 310,000 |
-| &emsp;Depreciation | 1,400,000 |
-| &emsp;Repairs and maintenance | 280,000 |
-| &emsp;**Total operating expenses** | **7,160,000** |
-| **Operating income** | **1,380,000** |
-| **Noncapital subsidies:** | |
-| &emsp;Transfer out to General Fund | (150,000) |
-| &emsp;**Total noncapital subsidies** | **(150,000)** |
-| **Operating income and noncapital subsidies** | **1,230,000** |
-| **Other nonoperating revenues (expenses):** | |
-| &emsp;Investment income | 85,000 |
-| &emsp;Interest expense | (525,000) |
-| &emsp;Capital contributions | 600,000 |
-| &emsp;**Total other nonoperating revenues (expenses)** | **160,000** |
-| **Increase in fund net position** | **1,390,000** |
-| Fund net position, beginning of year | 12,570,000 |
-| **Fund net position, end of year** | **\$13,960,000** |
+| Amount
+Operating revenues:
+  Charges for services | $8,200,000
+  Connection fees | 340,000
+---
+    Total operating revenues | 8,540,000
+
+Operating expenses:
+  Personnel services | 2,800,000
+  Purchased water | 1,950,000
+  Utilities | 420,000
+  Supplies and materials | 310,000
+  Depreciation | 1,400,000
+  Repairs and maintenance | 280,000
+---
+    Total operating expenses | 7,160,000
+---
+Operating income | 1,380,000
+
+Noncapital subsidies:
+  Transfer out to General Fund | (150,000)
+---
+    Total noncapital subsidies | (150,000)
+---
+Operating income and noncapital subsidies | 1,230,000
+
+Other nonoperating revenues (expenses):
+  Investment income | 85,000
+  Interest expense | (525,000)
+  Capital contributions | 600,000
+---
+    Total other nonoperating revenues (expenses) | 160,000
+---
+Increase in fund net position | 1,390,000
+Fund net position, beginning of year | 12,570,000
+---
+Fund net position, end of year | $13,960,000
+===
+```
 
 Two classifications are worth a second look. **Interest expense** on the revenue bonds is nonoperating because it is a financing expense, even though the bonds paid for the utility's core plant. **Connection fees** that only recover the cost of hooking up a new customer are operating revenue; fees that also help pay for system capacity (often called system development or capital recovery fees) are capital contributions.
 
@@ -653,31 +681,44 @@ Noncapital financing activities include operating grants received, transfers to 
 
 ### Example {/* #example-1 */}
 
-**Bear City Water Utility Fund: Statement of Cash Flows, Year Ended December 31, 20X5**
+```statement
+Bear City Water Utility Fund
+Statement of Cash Flows
+Year Ended December 31, 20X5
 
-| | Amount |
-|---|--:|
-| **Cash flows from operating activities:** | |
-| &emsp;Cash received from customers | \$8,320,000 |
-| &emsp;Cash paid to employees | (2,760,000) |
-| &emsp;Cash paid to suppliers | (2,890,000) |
-| &emsp;**Net cash provided by operating activities** | **2,670,000** |
-| **Cash flows from noncapital financing activities:** | |
-| &emsp;Transfer to General Fund | (150,000) |
-| &emsp;**Net cash used by noncapital financing activities** | **(150,000)** |
-| **Cash flows from capital and related financing activities:** | |
-| &emsp;Capital grants received | 600,000 |
-| &emsp;Acquisition of capital assets | (2,100,000) |
-| &emsp;Proceeds from revenue bonds | 1,000,000 |
-| &emsp;Principal paid on revenue bonds | (500,000) |
-| &emsp;Interest paid on revenue bonds | (525,000) |
-| &emsp;**Net cash used by capital and related financing activities** | **(1,525,000)** |
-| **Cash flows from investing activities:** | |
-| &emsp;Interest received | 85,000 |
-| &emsp;**Net cash provided by investing activities** | **85,000** |
-| **Net increase in cash and cash equivalents** | **1,080,000** |
-| Cash and cash equivalents, beginning of year | 1,370,000 |
-| **Cash and cash equivalents, end of year** | **\$2,450,000** |
+| Amount
+Cash flows from operating activities:
+  Cash received from customers | $8,320,000
+  Cash paid to employees | (2,760,000)
+  Cash paid to suppliers | (2,890,000)
+---
+    Net cash provided by operating activities | 2,670,000
+
+Cash flows from noncapital financing activities:
+  Transfer to General Fund | (150,000)
+---
+    Net cash used by noncapital financing activities | (150,000)
+
+Cash flows from capital and related financing activities:
+  Capital grants received | 600,000
+  Acquisition of capital assets | (2,100,000)
+  Proceeds from revenue bonds | 1,000,000
+  Principal paid on revenue bonds | (500,000)
+  Interest paid on revenue bonds | (525,000)
+---
+    Net cash used by capital and related financing activities | (1,525,000)
+
+Cash flows from investing activities:
+  Interest received | 85,000
+---
+    Net cash provided by investing activities | 85,000
+---
+Net increase in cash and cash equivalents | 1,080,000
+Cash and cash equivalents, beginning of year | 1,370,000
+---
+Cash and cash equivalents, end of year | $2,450,000
+===
+```
 
 The ending cash ties to the statement of net position. Significant noncash investing, capital, and financing activities, such as capital assets contributed by developers or acquired through a lease, are disclosed in a separate schedule rather than in the body of the statement.
 
@@ -755,16 +796,23 @@ The statement of cash flows reports only cash receipts and payments. A significa
 
 Even though the body uses the direct method, GASB also requires a reconciliation of **operating income** to net cash from operating activities. In effect you prepare both methods: direct in the statement, indirect in the schedule. Note that the reconciliation starts from operating income, not from the change in net position.
 
-| | Amount |
-|---|--:|
-| Operating income | \$1,380,000 |
-| Adjustments: | |
-| &emsp;Depreciation | 1,400,000 |
-| &emsp;Increase in accounts receivable | (220,000) |
-| &emsp;Decrease in inventories | 30,000 |
-| &emsp;Increase in accounts payable | 40,000 |
-| &emsp;Increase in accrued salaries | 40,000 |
-| **Net cash provided by operating activities** | **\$2,670,000** |
+```statement
+Bear City Water Utility Fund
+Reconciliation of Operating Income to Net Cash Provided by Operating Activities
+Year Ended December 31, 20X5
+
+| Amount
+Operating income | $1,380,000
+Adjustments:
+  Depreciation | 1,400,000
+  Increase in accounts receivable | (220,000)
+  Decrease in inventories | 30,000
+  Increase in accounts payable | 40,000
+  Increase in accrued salaries | 40,000
+---
+Net cash provided by operating activities | $2,670,000
+===
+```
 
 The direct-method lines come from the same changes. Customers paid \$8,540,000 of revenue less the \$220,000 increase in receivables, or \$8,320,000. Employees were paid \$2,800,000 of personnel cost less the \$40,000 increase in accrued salaries, or \$2,760,000. Suppliers were paid the \$2,960,000 of purchased water, utilities, supplies, and repairs, less the \$30,000 drawn from inventory and the \$40,000 increase in payables, or \$2,890,000.
 

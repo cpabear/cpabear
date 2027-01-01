@@ -316,10 +316,10 @@ These duties outlast the engagement: they apply even if the auditor resigns or i
 # The city gets two chances before the auditor goes to the agency
 text: Two questions, in order, about Bear City's fictitious grant costs. Does management take timely and appropriate steps? If so, the auditor makes no direct report to the agency. Does the city act once the auditor has told its council? If so, there is no direct report either. If both answers are no, the auditor reports the failure directly to the federal agency that funded the grant.
 slide: aud/15.8/outside/2
-flow
-- Does management take timely and appropriate steps? | Yes > No direct report | No
-- Does the city act once the auditor has told its council? | Yes > No direct report | No
-- (end) The auditor reports to the federal agency ;; Directly, to the one that funded the grant
+fork
+- Does management take timely and appropriate steps? | Yes > No direct report
+- Does the city act once the auditor has told its council? | Yes > No direct report
+- (end) Report directly to the federal agency
 ```
 
 <MultipleChoice id="MCQ-AUD-01205">

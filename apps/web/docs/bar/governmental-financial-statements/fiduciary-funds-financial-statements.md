@@ -228,21 +228,30 @@ To prepare the statements, sort the accounts: the asset and liability accounts g
 
 ### Statement of Fiduciary Net Position {/* #statement-of-fiduciary-net-position */}
 
-**Bear City Employees' Pension Trust Fund, Statement of Fiduciary Net Position, June 30, 20X7**
+```statement
+Bear City Employees' Pension Trust Fund
+Statement of Fiduciary Net Position
+June 30, 20X7
 
-| | Amount |
-|---|--:|
-| **Assets** | |
-| Cash | \$2,500,000 |
-| Investments, at fair value | 48,000,000 |
-| Accrued interest receivable | 350,000 |
-| Contributions receivable (employer) | 800,000 |
-| **Total assets** | **\$51,650,000** |
-| **Liabilities** | |
-| Accounts payable | \$120,000 |
-| Benefits payable | 430,000 |
-| **Total liabilities** | **\$550,000** |
-| **Net position restricted for pensions** | **\$51,100,000** |
+| Amount
+Assets:
+  Cash | $2,500,000
+  Investments, at fair value | 48,000,000
+  Accrued interest receivable | 350,000
+  Contributions receivable (employer) | 800,000
+---
+    Total assets | $51,650,000
+===
+
+Liabilities:
+  Accounts payable | $120,000
+  Benefits payable | 430,000
+---
+    Total liabilities | 550,000
+---
+Net position restricted for pensions | $51,100,000
+===
+```
 
 <MultipleChoice id="MCQ-BAR-00922">
 
@@ -273,23 +282,32 @@ Net position is assets less liabilities. Assets are \$450,000 + \$18,600,000 + \
 
 ### Statement of Changes in Fiduciary Net Position {/* #statement-of-changes-in-fiduciary-net-position */}
 
-**Bear City Employees' Pension Trust Fund, Statement of Changes in Fiduciary Net Position, Year Ended June 30, 20X7**
+```statement
+Bear City Employees' Pension Trust Fund
+Statement of Changes in Fiduciary Net Position
+Year Ended June 30, 20X7
 
-| | Amount |
-|---|--:|
-| **Additions:** | |
-| Employer contributions | \$3,600,000 |
-| Employee contributions | 1,800,000 |
-| Net investment income | 4,200,000 |
-| **Total additions** | **\$9,600,000** |
-| **Deductions:** | |
-| Benefit payments | \$2,900,000 |
-| Refunds to terminated employees | 200,000 |
-| Administrative expenses | 300,000 |
-| **Total deductions** | **\$3,400,000** |
-| **Net increase in fiduciary net position** | **\$6,200,000** |
-| Net position restricted for pensions, beginning | 44,900,000 |
-| **Net position restricted for pensions, ending** | **\$51,100,000** |
+| Amount
+Additions:
+  Employer contributions | $3,600,000
+  Employee contributions | 1,800,000
+  Net investment income | 4,200,000
+---
+    Total additions | 9,600,000
+
+Deductions:
+  Benefit payments | 2,900,000
+  Refunds to terminated employees | 200,000
+  Administrative expenses | 300,000
+---
+    Total deductions | 3,400,000
+---
+Net increase in fiduciary net position | 6,200,000
+Net position restricted for pensions, beginning | 44,900,000
+---
+Net position restricted for pensions, ending | $51,100,000
+===
+```
 
 The two statements tie: \$44,900,000 + \$6,200,000 = \$51,100,000, which equals total assets of \$51,650,000 less total liabilities of \$550,000. Checking that tie is the fastest way to catch an error on an exam simulation.
 

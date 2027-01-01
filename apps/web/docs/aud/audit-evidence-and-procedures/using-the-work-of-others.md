@@ -229,10 +229,11 @@ When the work arrives, the auditor evaluates whether it is adequate for the audi
 # When the appraiser's work falls short
 text: Two questions about a specialist's work that is not adequate, under AICPA auditing standards, in either order. If further work by the specialist can fix it, the auditor agrees on that work, as Honeycomb does with the appraiser. If not, but the auditor's own additional procedures can settle the matter, the auditor performs them. If neither does, the auditor faces a scope limitation, which may call for a modified opinion.
 slide: aud/8.9/check/6
-flow
-- Can further work by // the appraiser fix it? | Yes > Agree on further work ;; What Honeycomb does
-- Can the auditor's own // procedures settle it? | Yes > Perform them
-- (end) A scope limitation ;; It may call for a modified opinion
+fork
+- Can further work by the appraiser fix it? | Yes > Agree on further work ;; What Honeycomb does
+- Can the auditor's own procedures settle it? | Yes > Perform them
+- (end) A scope limitation
+small It may call for a modified opinion
 ```
 
 <MultipleChoice id="MCQ-AUD-00588">
@@ -475,9 +476,9 @@ For a nonissuer, there are two narrow exceptions to the general bar in an unmodi
 # May the report mention the auditor's specialist? (AICPA)
 text: Two questions under AICPA auditing standards. If the opinion is modified, the report may mention an external specialist to explain why. If the opinion is unmodified, a reference is allowed only if required by law or regulation, or in describing a key audit matter (internal or external). Otherwise, the report does not mention one.
 slide: aud/8.10/report/3
-flow
-- Is the opinion modified? | Yes > An external specialist, // to explain why
-- Required by law or regulation, // or in a key audit matter? | Yes > Allowed, without reducing // auditor responsibility
+fork
+- Is the opinion modified? | Yes > An external specialist, to explain why
+- Is it required by law or regulation, or in a key audit matter? | Yes > Allowed, without reducing auditor responsibility
 - (end) No mention
 ```
 

@@ -9,6 +9,13 @@ CPA Bear is updated often. Chapters are corrected and expanded, and new ones are
 
 This page lists the changes worth knowing about, newest first. Small corrections and wording fixes are not listed.
 
+## January 2027
+
+- **Statements that look like statements.** In FAR, BAR, and REG, 76 financial statements and parts of them that were plain tables are now set the way a company prints them, such as the [single-step and multiple-step income statements](/textbook/far/financial-statement-presentation/income-statement#single-step-and-multiple-step-formats) and the [statement of changes in stockholders' equity](/textbook/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity).
+- **Decisions drawn one way.** Every figure that asks yes-or-no questions in order now shows them on one line, with a circle for each question and its answer.
+- **Easier to read on a tablet or a small laptop.** Figures there have a layout of their own, with labels in step with the text around them. Long tables are more compact, a real-world example about several companies has a paragraph for each, and the bar of years in a timeline is taller.
+- **Solutions without the gray box.** The solution of a practice problem, such as the one in [Balance Sheet](/textbook/far/financial-statement-presentation/balance-sheet#practice-problem), now opens under the problem with Show answer, like the answers to the open-ended questions.
+
 ## December 2026
 
 - **Clearer figures in BAR, ISC, and TCP.** We drew the figures in every BAR, ISC, and TCP chapter again, more than 500 in all, such as [which costing method reports income first](/textbook/bar/business-analysis-historical/activity-based-and-variable-costing#worked-example-kodiak-partners-two-years), [which firewall reads an attack](/textbook/isc/security/mitigation#firewall-types), and [how a distribution comes out in layers](/textbook/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions). Each now shows one idea with few words, and has a layout that fits a phone. Where a small picture beside the text did not go with its paragraph, another took its place.

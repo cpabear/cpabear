@@ -212,31 +212,45 @@ The pension schedules cover ten years, but a government builds them prospectivel
 
 ### Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated) {/* #example-schedule-of-changes-in-net-pension-liability-three-years-accumulated */}
 
-| | Year 3 | Year 2 | Year 1 |
-|---|--:|--:|--:|
-| **Total pension liability** | | | |
-| Service cost | \$2,400,000 | \$2,300,000 | \$2,200,000 |
-| Interest | 3,600,000 | 3,400,000 | 3,200,000 |
-| Changes of benefit terms | 0 | 0 | 500,000 |
-| Differences between expected and actual experience | (150,000) | 200,000 | (100,000) |
-| Changes of assumptions | 0 | 800,000 | 0 |
-| Benefit payments | (2,800,000) | (2,600,000) | (2,400,000) |
-| **Net change in total pension liability** | **3,050,000** | **4,100,000** | **3,400,000** |
-| Total pension liability, beginning | 48,100,000 | 44,000,000 | 40,600,000 |
-| **Total pension liability, ending (a)** | **\$51,150,000** | **\$48,100,000** | **\$44,000,000** |
-| **Plan fiduciary net position** | | | |
-| Employer contributions | \$2,000,000 | \$1,900,000 | \$1,800,000 |
-| Employee contributions | 800,000 | 750,000 | 700,000 |
-| Net investment income | 2,500,000 | 2,100,000 | 1,900,000 |
-| Benefit payments | (2,800,000) | (2,600,000) | (2,400,000) |
-| Administrative expense | (50,000) | (45,000) | (40,000) |
-| **Net change in plan fiduciary net position** | **2,450,000** | **2,105,000** | **1,960,000** |
-| Plan fiduciary net position, beginning | 34,065,000 | 31,960,000 | 30,000,000 |
-| **Plan fiduciary net position, ending (b)** | **\$36,515,000** | **\$34,065,000** | **\$31,960,000** |
-| **Net pension liability (a) - (b)** | **\$14,635,000** | **\$14,035,000** | **\$12,040,000** |
-| Plan fiduciary net position as % of total pension liability | 71.4% | 70.8% | 72.6% |
-| Covered payroll | \$16,000,000 | \$15,200,000 | \$14,500,000 |
-| Net pension liability as % of covered payroll | 91.5% | 92.3% | 83.0% |
+```statement
+Bear City
+Schedule of Changes in Net Pension Liability
+
+| Year 3 | Year 2 | Year 1
+Total pension liability:
+  Service cost | $2,400,000 | $2,300,000 | $2,200,000
+  Interest | 3,600,000 | 3,400,000 | 3,200,000
+  Changes of benefit terms | - | - | 500,000
+  Differences between expected and actual experience | (150,000) | 200,000 | (100,000)
+  Changes of assumptions | - | 800,000 | -
+  Benefit payments | (2,800,000) | (2,600,000) | (2,400,000)
+---
+    Net change in total pension liability | 3,050,000 | 4,100,000 | 3,400,000
+Total pension liability, beginning | 48,100,000 | 44,000,000 | 40,600,000
+---
+Total pension liability, ending (a) | $51,150,000 | $48,100,000 | $44,000,000
+===
+
+Plan fiduciary net position:
+  Employer contributions | $2,000,000 | $1,900,000 | $1,800,000
+  Employee contributions | 800,000 | 750,000 | 700,000
+  Net investment income | 2,500,000 | 2,100,000 | 1,900,000
+  Benefit payments | (2,800,000) | (2,600,000) | (2,400,000)
+  Administrative expense | (50,000) | (45,000) | (40,000)
+---
+    Net change in plan fiduciary net position | 2,450,000 | 2,105,000 | 1,960,000
+Plan fiduciary net position, beginning | 34,065,000 | 31,960,000 | 30,000,000
+---
+Plan fiduciary net position, ending (b) | $36,515,000 | $34,065,000 | $31,960,000
+===
+
+Net pension liability (a) - (b) | $14,635,000 | $14,035,000 | $12,040,000
+===
+
+Plan fiduciary net position as % of total pension liability | 71.4% | 70.8% | 72.6%
+Covered payroll | $16,000,000 | $15,200,000 | $14,500,000
+Net pension liability as % of covered payroll | 91.5% | 92.3% | 83.0%
+```
 
 Benefit payments appear twice because they reduce both the liability and the plan's assets. The Year 2 assumption change added \$800,000 to the liability, which is largely why the funded ratio fell that year even though plan assets grew.
 

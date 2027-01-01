@@ -356,7 +356,13 @@ A corporation that receives dividends from a domestic corporation may deduct par
 
 <Picture name="stake" />
 
-One owner can be on both sides of the 20% line. At the end of 2025, Berkshire Hathaway owned 9.3% of Coca-Cola and 22.1% of American Express, according to its [2025 shareholder letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf). By the table, dividends from Coca-Cola are in the 50% row, and dividends from American Express are in the 65% row. What Berkshire itself deducts can differ, because it holds the shares through subsidiaries, many of them insurance companies, which have extra rules.
+One owner can be on both sides of the 20% line, as Berkshire Hathaway was at the end of 2025 ([2025 shareholder letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf)).
+
+It owned 9.3% of Coca-Cola. By the table, dividends from Coca-Cola are in the 50% row.
+
+It owned 22.1% of American Express, so dividends from American Express are in the 65% row.
+
+What Berkshire itself deducts can differ, because it holds the shares through subsidiaries, many of them insurance companies, which have extra rules.
 
 </RealExample>
 

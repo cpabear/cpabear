@@ -829,10 +829,17 @@ Concerns about competence depend on how serious they are. Serious concerns also 
 # Which component auditors can be used
 text: Two questions about a component auditor under AICPA auditing standards. If it is not independent, the group auditor cannot use its work or refer to its audit, as with the first local firm in Ecuador that holds shares of Moon Bear Chocolate. If it is independent but there are serious concerns about its competence, the group auditor cannot use its work either. Less serious concerns, such as those about the second firm, which has never audited a cocoa exporter, call for more involvement.
 slide: aud/8.11/check
-flow
-- Is it independent? | No > Cannot use its work // or refer to its audit ;; First local firm
-- Are there serious concerns // about its competence? | Yes > Cannot use its work
-- (end) Use its work, with more involvement if needed ;; Second local firm
+fork
+- Is it independent? | No > Cannot use or refer to its work ;; First local firm
+- Are there serious concerns about its competence? | Yes > Cannot use its work
+- (end) Use its work, as for the second local firm
+small With more involvement in its work if needed
+[phone]
+fork
+- Is it independent? | No > Cannot use its work ;; First local firm
+- Are there serious concerns about its competence? | Yes > Cannot use its work
+- (end) Use its work: second local firm
+small With more involvement in its work if needed
 ```
 
 <MultipleChoice id="MCQ-AUD-00594">

@@ -20,12 +20,13 @@ function amountWidth(value: string): string {
   return value.startsWith("$") ? `calc(${ch.toFixed(2)}ch + 0.25em)` : `${ch.toFixed(2)}ch`;
 }
 
-function widestAmount(rows: Row[]): string {
+/** The width of the widest amount, in the whole statement or in one column. */
+function widestAmount(rows: Row[], column?: number): string {
   let widest = "00000";
   let widestCh = 0;
   for (const row of rows) {
     if (row.kind !== "line") continue;
-    for (const amount of row.amounts) {
+    for (const amount of column === undefined ? row.amounts : [row.amounts[column] ?? ""]) {
       const ch = [...amount].reduce((sum, char) => sum + charWidth(char), 0);
       if (ch > widestCh) {
         widest = amount;
@@ -54,15 +55,24 @@ function Amount({ value, rule }: { value: string; rule: Rule }): React.JSX.Eleme
 export default function FinancialStatement({ code }: { code: string }): React.JSX.Element {
   const { heading, columns, rows } = parseStatement(code);
   const [company, title, ...rest] = heading;
+  const width = (size: string) => ({ "--statement-amount-width": size }) as React.CSSProperties;
+  // A statement with more than three amount columns (changes in equity) is
+  // "wide": narrower gaps, each column only as wide as its own amounts need,
+  // and on a phone it scrolls sideways. One with more than five is smaller too.
+  const own = columns.length > 3 ? columns.map((_, c) => width(widestAmount(rows, c))) : [];
 
   return (
-    // A statement with more than three amount columns (changes in equity)
-    // is "wide": narrower gaps, and on a phone it scrolls sideways.
-    <div className={clsx(styles.statement, columns.length > 3 && styles.wide)}>
+    <div
+      className={clsx(
+        styles.statement,
+        columns.length > 3 && styles.wide,
+        columns.length > 5 && styles.widest,
+      )}
+    >
       <table
         className={styles.table}
         data-statement=""
-        style={{ "--statement-amount-width": widestAmount(rows) } as React.CSSProperties}
+        style={width(widestAmount(rows))}
       >
         <caption className={styles.caption}>
           {company ? <span className={styles.company}>{company}</span> : null}
@@ -77,7 +87,7 @@ export default function FinancialStatement({ code }: { code: string }): React.JS
           <tr>
             <td className={styles.corner} />
             {columns.map((column, index) => (
-              <th key={index} scope="col" className={styles.columnHeading}>
+              <th key={index} scope="col" className={styles.columnHeading} style={own[index]}>
                 {column}
               </th>
             ))}
@@ -112,7 +122,7 @@ export default function FinancialStatement({ code }: { code: string }): React.JS
                   <span className={styles.labelText}>{row.label}</span>
                 </th>
                 {row.amounts.map((amount, c) => (
-                  <td key={c} className={styles.amountCell}>
+                  <td key={c} className={styles.amountCell} style={own[c]}>
                     {amount || row.rules[c] ? <Amount value={amount} rule={row.rules[c]} /> : null}
                   </td>
                 ))}
