@@ -169,23 +169,6 @@ The auditor of Polar Inc. imports Polar's customer master file into an analytics
 
 Nominal data are labels (account numbers), ordinal data are ordered categories (risk tiers, credit ratings), interval data have equal gaps but no true zero (calendar dates), and ratio data have a true zero (dollar amounts, quantities). The scale limits the analysis: the auditor can rank customers by risk tier or find the median tier, but averaging the tiers or the account numbers produces a meaningless number.
 
-```drawing
-id: FIG-AUD-00897
-# Each scale lets the auditor do a little more
-text: A table. Account number, Scale: Nominal; New here: Count and group. Credit risk tier, Scale: Ordinal; New here: Put in order. Date opened, Scale: Interval; New here: Measure the gap. Balance owed, Scale: Ratio; New here: Say how many times as much.
-table Field | Scale | New here
-- Account number | Nominal | Count and group
-- Credit risk tier | __Ordinal__ | Put in order
-- Date opened | Interval | Measure the gap
-- Balance owed | Ratio | Say how many times as much
-[phone]
-table Field | Scale | New here
-- Account number | Nominal | Count
-- Risk tier | __Ordinal__ | Put in order
-- Date opened | Interval | Measure gaps
-- Balance | Ratio | Compare sizes
-```
-
 </MultipleChoice>
 
 ### Requesting Data {/* #requesting-data */}
@@ -206,17 +189,6 @@ The auditor of Polar Inc. requests a file of the year's sales transactions from 
   > Control totals let the auditor compare the number of records and the dollar total in the file with what the system holds, revealing records dropped or added in the extraction.
 
 A specific data request identifies the source system and tables, the fields and their data types, the period, the file format, and the control totals that should accompany the file. The control totals (record counts and dollar totals) are what let the auditor check that the extraction is complete. After transforming the data, the auditor confirms that the prepared file still reconciles to those totals, because cleaning can silently drop records. Agreement with the source system shows that the file is complete relative to the system, though not that the system itself captured every sale.
-
-```drawing
-id: FIG-AUD-00898
-# Control totals show whether any sales are missing
-text: Bars to compare. ERP system: the count and total that Polar reports: All sales. The auditor's file: counted and added up again: Sales received and Missing.
-stack max=100 ERP system: the count and total that Polar reports
-- gray 100 All sales
-stack max=100 The auditor's file: counted and added up again
-- gray 86 Sales received
-- (hatch) 14 Missing
-```
 
 </MultipleChoice>
 
@@ -285,16 +257,6 @@ An auditor removes apparent duplicates from Bear Co.'s vendor payment file and s
 
 In ETL, the transform stage cleans the data: removing duplicates, standardizing dates and names, and converting data types. Every transformation should be documented, and the prepared data should still reconcile to the source totals. Here 250 payments and \$600,000 (\$62.5 million - \$61.9 million) dropped out. The auditor finds out why, for example whether the rows were duplicated in the extraction or were real duplicate payments that belong in the population, and documents the result before running the analysis.
 
-```drawing
-id: FIG-AUD-00899
-# Some of the rows removed may be real payments
-text: 250 payments removed: $600,000: Copied twice in the extraction: Right to remove; Really paid twice: Belong in the population.
-tree
-- 250 payments removed ;; $600,000
-  - Copied twice in the extraction ;; Right to remove
-  - __Really paid twice__ ;; Belong in the population
-```
-
 </MultipleChoice>
 
 ### Structured and Unstructured Data {/* #structured-and-unstructured-data */}
@@ -315,19 +277,6 @@ Kodiak Corp. has 300 equipment leases, kept as scanned contracts. The auditor us
   > AI output must be checked against the source documents, including whether every contract was captured and whether the extracted terms are accurate.
 
 Structured data fit predefined rows and fields. Unstructured data, such as scanned contracts, emails, and other documents, must be processed before analysis, which raises extra questions about completeness and extraction accuracy. AI tools that read contracts are one way to process them, but their output still has to be checked against the source documents. Before recalculating the lease liabilities, the auditor agrees extracted terms to the contracts and checks that the schedule includes all 300 leases.
-
-```drawing
-id: FIG-AUD-00900
-# Checking in both directions finds both kinds of error
-text: A table. A line of the schedule, Go to: Its contract; What it finds: Terms that the tool misread. Each of 300 contracts, Go to: The schedule; What it finds: Leases that it left out.
-table Start from | Go to | What it finds
-- A line of the schedule | Its contract | Terms that the tool misread
-- Each of 300 contracts | The schedule | __Leases that it left out__
-[phone]
-table From | To | Finds
-- Schedule | Contract | Misread terms
-- 300 contracts | Schedule | __Missing leases__
-```
 
 </MultipleChoice>
 
@@ -358,18 +307,6 @@ Grizzly Inc.'s gross margin fell from 38% to 32% this year. To find out why, the
   > Prescriptive analytics recommend what to do, such as where to concentrate testing. The team's work identified a cause, not a course of action.
 
 Descriptive analytics answer what happened, diagnostic analytics why it happened, predictive analytics what is likely to happen, and prescriptive analytics what to do about it. Here the team started from a known change and drilled into the data to explain it. The finding then shapes the audit: the team would test how the rebates were recorded and whether the liability for rebates owed at year-end is complete.
-
-```drawing
-id: FIG-AUD-00901
-# Breaking the decline down shows why it happened
-text: Margin fell from 38% to 32%: By product line; By region; One region: A customer's new rebates; By month.
-tree
-- Margin fell from 38% to 32%
-  - By product line
-  - By region
-    - __One region__ ;; A customer's new rebates
-  - By month
-```
 
 </MultipleChoice>
 
@@ -437,17 +374,6 @@ Polar Inc.'s expense reimbursements of \$5,000 or more need a vice president's a
   > This is far above the predicted 10%, and amounts from \$4,000 to \$4,999 sit just under the \$5,000 approval limit, which suggests claims kept under the limit to avoid review.
 
 Benford's Law predicts the frequency of leading digits in many naturally occurring sets of amounts: about 30% begin with 1, and the share falls steadily to about 5% for 9. Results that match the prediction raise no flag. A leading digit of 4 on 16% of the amounts, against a predicted 10%, departs sharply, and with a \$5,000 approval limit it points to reimbursements kept just under the limit. The auditor drills into those amounts and plans more work on reimbursements.
-
-```drawing
-id: FIG-AUD-00902
-# Too many amounts stay just under $5,000
-text: Bars to compare. Share that should begin with a 4: 10%. Share that does: 16%. Amounts from $4,000 to $4,999 need no vice president.
-stack max=16 Share that should begin with a 4
-- gray 10 10%
-stack max=16 Share that does
-- green 16 __16%__
-small Amounts from $4,000 to $4,999 need no vice president.
-```
 
 </MultipleChoice>
 
@@ -520,16 +446,6 @@ To test the occurrence of sales, the auditor of Kodiak Corp., an issuer, matches
   > A flagged item may be a misstatement, a legitimate transaction, or a data problem, so each is investigated first. Projection is for samples, and here the whole population was tested.
 
 ADAs can provide direct evidence about assertions, and a full-population match using reliable data may make a separate sample unnecessary. Under PCAOB standards, the auditor must investigate the items such an analysis flags, consider whether the items not flagged could still be materially misstated, and, if one analysis serves several purposes, achieve the objective of each. Each of the 30 flagged sales may prove to be a misstatement, a legitimate transaction, or a data problem, and what the investigation finds decides whether more procedures are needed.
-
-```drawing
-id: FIG-AUD-00904
-# Both groups need a second look
-text: 250,000 recorded sales: 30 with no match: Investigate each one; All the others: Could they still be misstated?.
-tree
-- 250,000 recorded sales
-  - 30 with no match ;; __Investigate each one__
-  - All the others ;; Could they still be misstated?
-```
 
 </MultipleChoice>
 
@@ -764,15 +680,6 @@ An auditor's regression model predicts March revenue of \$2,400,000 for Cub Ente
 
 Regression gives an expectation, here \$2,400,000, and the \$350,000 difference from recorded revenue exceeds the threshold, so the auditor investigates. The cause is memberships recorded in full when sold. With 12 months of access starting March 1, March earns \$300,000 / 12 = \$25,000, so March revenue is overstated by \$300,000 - \$25,000 = \$275,000, which belongs in a contract liability. After the correction, recorded revenue of \$2,475,000 is \$75,000 above the expectation, inside the threshold.
 
-```drawing
-id: FIG-AUD-00908
-# March earned one month of twelve
-text: One bar for the $300,000 of memberships sold in March. March earned $25,000 of it, and the other $275,000 belongs to the 11 months to come.
-stack max=300000 Memberships sold in March: $300,000
-- gray 25000
-- green 275000 __$275,000__ not yet earned ;; March earned only $25,000
-```
-
 </MultipleChoice>
 
 #### Judging a Regression Model {/* #judging-a-regression-model */}
@@ -931,13 +838,14 @@ An ADA that finds no exceptions does not prove the assertion is free of misstate
 ```drawing
 id: FIG-AUD-00911
 # A late shipment still matches by order number
-text: A timeline around the end of Year 2. An order is billed in December, Year 2, and shipped in January, Year 3. The order numbers match, so the analysis flags nothing, though the sale belongs to Year 3.
+text: A timeline. December: Billed. January: Shipped. A period: Same order number. The match is by order number, so nothing is flagged.
 timeline -1..1 pad=0
 - year gray -1..0 Year 2
 - year gray 0..1 Year 3
-- -0.6 w=300 December ;; Billed
-- 0.5 w=300 January ;; Shipped
-- span green -0.6..0.5 Same order number, so nothing is flagged
+- -0.2 w=300 December ;; Billed
+- 0.2 w=300 January ;; Shipped
+- span green -0.2..0.2 Same order number
+small The match is by order number, so nothing is flagged.
 ```
 
 </MultipleChoice>
@@ -987,19 +895,6 @@ In Panda Industries' ERP system, the customers table identifies each record by c
 
 A primary key uniquely identifies each record in its own table, and a foreign key is a field in one table that refers to another table's primary key. The customer number is the primary key of the customers table; on each invoice it is a foreign key, which is what lets the auditor join an invoice to its customer's record. As data, a customer number is a label, so it is nominal: useful for counting and grouping, such as invoices per customer, but not for arithmetic.
 
-```drawing
-id: FIG-AUD-00912
-# One customer number, with a different job in each table
-text: A table. Customer number, Customers table: Primary key; Invoices table: Foreign key. Invoice number, Customers table: Not there; Invoices table: Primary key.
-table Field | Customers table | Invoices table
-- Customer number | Primary key | __Foreign key__
-- Invoice number | Not there | Primary key
-[phone]
-table Field | Customers | Invoices
-- Customer number | Primary key | __Foreign key__
-- Invoice number | Not there | Primary key
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00558">
@@ -1033,18 +928,6 @@ Panda Industries gives customers 90 days to return goods. To evaluate Panda's re
   > Prescriptive analytics recommend what to do, such as where to concentrate testing. The auditor is estimating an outcome, not choosing a course of action.
 
 Descriptive analytics answer what happened, diagnostic analytics why it happened, predictive analytics what is likely to happen, and prescriptive analytics what to do about it. A model that uses historical sales and returns to estimate the returns still to come from recent sales is predictive, like one that models expected bad debts from historical collections. The auditor compares the model's estimate with Panda's recorded refund liability.
-
-```drawing
-id: FIG-AUD-00913
-# Past returns tell what is still to come back
-text: A timeline. 90 days before. December 31. 90 days after. A period: Units sold. A period: Returns to predict.
-timeline -90..90 pad=60
-- -90 w=400 90 days before
-- 0 w=300 December 31
-- 90 w=400 90 days after
-- span gray -90..0 Units sold
-- span green 0..90 Returns to predict
-```
 
 </MultipleChoice>
 
@@ -1092,16 +975,5 @@ The auditor plans to rely on Kodiak Corp.'s second approval of disbursements ove
   > The auditor first investigates the exceptions and then evaluates the severity of any deficiency. Six unapproved payments do not by themselves establish a material weakness.
 
 An ADA can test a control over the whole population, so the 6 flagged disbursements are every exception, not a sample. The auditor investigates the cause of each: a control deviation, an approval recorded somewhere the data did not capture, or a data problem. For confirmed deviations, the auditor makes specific inquiries to understand them and their potential consequences, then decides whether the tests still support the planned reliance, whether more tests of controls are needed, or whether the risk must be addressed with substantive procedures. Any deficiency is evaluated for severity before it is communicated.
-
-```drawing
-id: FIG-AUD-00915
-# What does a missing approval mean for the control?
-text: Questions in order. Was the approval recorded elsewhere? If yes: No deviation. Is it a problem in the data? If yes: No deviation. At the end: A deviation: can the auditor still rely? Asked of each of the 6 disbursements.
-fork
-- Was the approval recorded elsewhere? | Yes > No deviation
-- Is it a problem in the data? | Yes > No deviation
-- (end) A deviation: __can the auditor still rely?__
-small Asked of each of the 6 disbursements.
-```
 
 </MultipleChoice>

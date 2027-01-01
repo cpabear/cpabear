@@ -27,21 +27,6 @@ The audit staff agreed Kodiak Corp.'s general ledger file to the system's contro
 
 The AICPA's ADA process has five steps: plan the ADA; access and prepare the data; consider the relevance and reliability of the data; perform the ADA; and evaluate the results and conclude. Planning is where the auditor decides which risk or assertion the analysis addresses, which population and technique to use, and what will count as a notable item. Kodiak's staff skipped that step and ran every available test, so the 3,400 flagged entries cannot be linked to a risk or an assertion, and the team has no basis for deciding which to investigate. An analysis without a clear objective produces a list of oddities, not audit evidence. The fix is to go back to planning, not to work through all 3,400 items.
 
-```drawing
-id: FIG-AUD-01003
-# Why no one can say which flags matter
-text: With a plan: One risk or assertion; A technique that fits it; Each flag means something. Without one: Every test in the tool; 3,400 flagged entries; No way to choose among them.
-buckets
-- With a plan
-  - One risk or assertion
-  - A technique that fits it
-  - Each flag means something
-- Without one
-  - Every test in the tool
-  - 3,400 flagged entries
-  - No way to choose among them
-```
-
 </MultipleChoice>
 
 ## Relational Databases {/* #relational-databases */}
@@ -252,19 +237,6 @@ Grizzly Inc.'s Year 2 journal entry file shows credits to accounts payable of \$
 
 The roll-forward proves the journal entry file is complete before the auditor selects entries from it. For each account, the beginning balance plus the activity in the file should equal the ending balance in the trial balance. For an account with a credit balance, such as accounts payable, the credits add and the debits subtract: \$640,000 + \$7,300,000 - \$7,180,000 = \$760,000. The trial balance shows \$720,000, so the file holds \$40,000 more net credits than the ledger reflects, whether from credits in the file that never posted or debits missing from the file. The auditor resolves the difference before testing.
 
-```drawing
-id: FIG-AUD-01009
-# The file leaves more payables than the trial balance
-text: Bars to compare. From the file: $640,000 (beginning balance) and $120,000 (net credits). From the trial balance: $720,000 and $40,000. Net credits are $7,300,000 less $7,180,000.
-stack max=760000 From the file
-- gray 640000 $640,000 ;; Beginning balance
-- dark 120000 $120,000 ;; Net credits
-stack max=760000 From the trial balance
-- gray 720000 $720,000
-- (hatch) 40000 $40,000
-small Net credits are $7,300,000 less $7,180,000.
-```
-
 </MultipleChoice>
 
 ## Interpretation Techniques {/* #interpretation-techniques */}
@@ -367,17 +339,5 @@ The auditor of Kodiak Corp. matches all 41,000 Year 2 sales to reliable shipping
   > A sample adds nothing to a full-population match that used reliable data. The open questions are intent and controls, not coverage.
 
 A full-population match identified the sales recorded before they shipped, and the \$1.1 million error exceeds tolerable misstatement of \$450,000, so the correction was needed. But evaluating results goes beyond the amount. Because the errors cluster in the last days of the year, the auditor considers whether they were intentional, which bears on the assessment of fraud risk, and evaluates the weakness in cutoff controls as a possible deficiency. The workpapers then record the objective, the data source and the reliability testing, the technique, the results, and the conclusion.
-
-```drawing
-id: FIG-AUD-01012
-# All 96 errors fall in the last four days
-text: A timeline. December 1. Last four days: $1.1 million recorded early. January: Shipped. A period: No early sales. A period: 96.
-timeline 0..40 pad=40
-- 0 w=300 December 1
-- 29 w=420 Last four days ;; $1.1 million recorded early
-- 39 w=240 January ;; Shipped
-- span gray 0..27 No early sales
-- span green 27..31 96
-```
 
 </MultipleChoice>

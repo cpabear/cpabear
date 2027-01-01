@@ -275,17 +275,6 @@ The auditor of Polar Inc., a nonissuer, identifies a significant risk that Year 
 
 Analytical procedures suit large volumes of transactions with predictable relationships, which is why they often fit income statement accounts. But they are rarely enough for a significant risk. When the auditor responds to a significant risk with substantive procedures only, those procedures must include tests of details, and PCAOB standards require tests of details for every significant risk. For a cutoff risk, the auditor would compare shipping documents for shipments near year-end with the period in which the sales were recorded. A precise analytical procedure may supplement those tests but cannot replace them.
 
-```drawing
-id: FIG-AUD-00875
-# The cutoff risk leads to tests of details
-text: Questions in order. Is the risk significant? If no: Analytical procedures may be enough. Will substantive procedures be the only response? If no: Tests of controls are part of it. At the end: Tests of details are required. A precise analytical procedure may be added to them.
-fork
-- Is the risk significant? | No > Analytical procedures may be enough
-- Will substantive procedures be the only response? | No > Tests of controls are part of it
-- (end) __Tests of details are required__
-small A precise analytical procedure may be added to them.
-```
-
 </MultipleChoice>
 
 ### Step 2: Evaluate the Reliability of the Data {/* #step-2-evaluate-the-reliability-of-the-data */}
@@ -441,17 +430,6 @@ The auditor of Honey Entertainment, a nonissuer, planned to test utilities expen
   > Without a significant risk, a substantive analytical procedure may be the only substantive test, if it is precise enough and the account suits it.
 
 How precise an expectation must be depends on what else the auditor plans. AICPA standards accept a less precise expectation when tests of details also address the same risk and call for a more precise one when the analytical procedure stands alone. For utilities, that could mean expected cost by month and by location, from meter readings and the rates in effect, rather than last year's total. The threshold would stay the same or become smaller.
-
-```drawing
-id: FIG-AUD-00879
-# Without the invoices, one procedure does all the work
-text: Bars to compare. Evidence in the original plan: Invoices and Analytical procedure. Evidence without the sample: Analytical procedure: more precise.
-stack max=100 Evidence in the original plan
-- gray 50 Invoices
-- green 50 Analytical procedure
-stack max=100 Evidence without the sample
-- green 100 Analytical procedure: __more precise__
-```
 
 </MultipleChoice>
 
@@ -612,18 +590,6 @@ The auditor of Kodiak Corp., a nonissuer, plans a substantive analytical procedu
 
 Auditing standards require more persuasive evidence as the assessed risk of material misstatement rises. For a substantive analytical procedure, that means a smaller acceptable difference: as the assessed risk increases, the amount of difference the auditor accepts without further investigation decreases. Higher performance materiality would point the other way, a clean prior-year history tends to lower the risk, and adding tests of details reduces the assurance the analytical procedure itself must give. Payroll's size is background.
 
-```drawing
-id: FIG-AUD-00882
-# More risk, so less goes without a question
-text: Bars to compare. Differences in payroll at the risk assessed now: Up to $50,000: accept and Investigate. Differences in payroll if the risk goes up: Accept and Investigate.
-stack max=100 Differences in payroll at the risk assessed now
-- gray 50 Up to $50,000: accept
-- green 50 Investigate
-stack max=100 Differences in payroll if the risk goes up
-- gray 25 Accept
-- green 75 Investigate
-```
-
 </MultipleChoice>
 
 #### Setting the Threshold as an Amount {/* #setting-the-threshold-as-an-amount */}
@@ -693,16 +659,6 @@ Bear Co.'s recorded payroll expense is \$8,200,000, which is 2.5% above the audi
   > The difference is \$8,200,000 - \$8,000,000 = \$200,000, more than three times the \$60,000 that the auditor decided to accept.
 
 The threshold is an amount, set before the comparison from materiality and the assurance that the auditor wants. AICPA and PCAOB standards give no percentage for it, and a percentage of the account's own balance would be a poor guide: 2.5% sounds small, but of \$8,000,000 it is \$200,000. Since that is more than \$60,000, the auditor asks management for the reason, corroborates the answer, and performs other procedures if it cannot be corroborated.
-
-```drawing
-id: FIG-AUD-00883
-# The 2.5% sounds small, but it is $200,000
-text: Bars to compare. Threshold, set in advance: $60,000. Difference between $8,200,000 and $8,000,000: $200,000.
-stack max=200000 Threshold, set in advance
-- gray 60000 $60,000
-stack max=200000 Difference between $8,200,000 and $8,000,000
-- green 200000 $200,000
-```
 
 </MultipleChoice>
 
@@ -866,16 +822,6 @@ Recorded payroll expense at Panda Industries is higher than the auditor's expect
 
 An explanation is not evidence until the auditor corroborates it. Management's has the right form, because it names an amount and how it was built: 2,000 hours × \$45 = \$90,000. Each part then needs support from outside the explanation, such as a sample of the hours agreed to time sheets that supervisors approved, and the rates agreed to authorized pay rates. If the records support only 1,200 hours, the overtime explains \$54,000, and the rest of the difference is still open.
 
-```drawing
-id: FIG-AUD-00887
-# Each half of the explanation needs its own support
-text: $90,000 of overtime: 2,000 hours: Time sheets that supervisors approved; $45 an hour: Authorized pay rates.
-tree
-- $90,000 of overtime
-  - 2,000 hours ;; Time sheets that supervisors approved
-  - $45 an hour ;; Authorized pay rates
-```
-
 </MultipleChoice>
 
 ### Worked Example {/* #worked-example */}
@@ -988,18 +934,6 @@ The auditor's overall review of Grizzly Inc. shows that December revenue was 30%
 
 The overall review near the end of the audit asks whether the statements, read as a whole, are consistent with what the auditor learned. If it reveals a previously unrecognized risk of material misstatement, the auditor revises the risk assessment and performs additional procedures before issuing the report. Revenue that spikes in the last month while receivables pile up is a classic sign of improper revenue recognition, so the auditor also considers whether it points to a risk of fraud, for example by testing December sales for cutoff and occurrence.
 
-```drawing
-id: FIG-AUD-00889
-# December's share of the year's revenue tripled
-text: Bars to compare. Prior years: January to November and 10%. This year: January to November and 30%, and not tested.
-stack max=100 Prior years
-- gray 90 January to November
-- green 10 10%
-stack max=100 This year
-- gray 70 January to November
-- green 30 __30%__, and not tested
-```
-
 </MultipleChoice>
 
 ---
@@ -1041,19 +975,6 @@ To test Bear Co.'s rental revenue, the auditor multiplies the units leased each 
   > A regression uses a statistical model of the relationship between the account and its drivers. Multiplying units by rent is a direct estimate, not a statistical model.
 
 A reasonableness test builds an independent estimate of an amount from operating data, such as units times price, and typically gives moderate to high precision. Here the units leased each month come from tested lease records and the rents are fixed by the leases, so the relationship is plausible and predictable. That is why income statement accounts such as rental revenue often suit substantive analytical procedures better than balance sheet accounts, which are snapshots that a few unusual transactions can affect.
-
-```drawing
-id: FIG-AUD-00890
-# Why rent is easier to predict than a balance
-text: Rental revenue: Units leased times rent; Builds up month by month. A balance sheet account: A snapshot of one day; A few unusual items can move it.
-buckets
-- Rental revenue
-  - Units leased times rent
-  - Builds up month by month
-- A balance sheet account
-  - A snapshot of one day
-  - A few unusual items can move it
-```
 
 </MultipleChoice>
 
@@ -1137,20 +1058,6 @@ The auditor of Panda Industries, a nonissuer, tests interest expense with a subs
 
 For every substantive analytical procedure, AICPA auditing standards require the auditor to document the expectation and the factors considered in developing it, the results of the comparison of the expectation with the recorded amount, and any additional procedures performed in response to significant differences, with their results. Because Panda's difference fell within the threshold, there were no significant differences to follow up, but the expectation, its basis, and the comparison must still be documented. PCAOB standards have a similar requirement when the procedure is the principal procedure for a significant assertion.
 
-```drawing
-id: FIG-AUD-00893
-# What goes in the file, and what depends on the result
-text: Always: The expectation; The factors behind it; The comparison with the books. After a significant difference: Further procedures; Their results.
-buckets
-- Always
-  - The expectation
-  - The factors behind it
-  - The comparison with the books
-- After a significant difference
-  - Further procedures
-  - Their results
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00539">
@@ -1167,18 +1074,5 @@ The auditor of Sloth Security performed analytical procedures during planning an
   > The overall review often uses the same comparisons as planning, but with audited figures, to conclude whether the statements are consistent with the auditor's understanding of the entity.
 
 Analytical procedures are required twice: in risk assessment, where the auditor works with unaudited, high-level data to point toward risks, and near the end of the audit, where the auditor reads the financial statements as a whole. The final review often uses the same trends and ratios as planning, but now with audited figures, to judge whether the amounts and relationships make sense given everything the auditor has learned. If it reveals a previously unrecognized risk, including a risk of fraud, the auditor revises the risk assessment and performs additional procedures.
-
-```drawing
-id: FIG-AUD-00894
-# The same ratios answer a different question at the end
-text: A table. Figures, In planning: Not yet audited; Near the end: Audited. The question, In planning: Where are the risks?; Near the end: Do the statements make sense?
-table | In planning | Near the end
-- Figures | Not yet audited | __Audited__
-- The question | Where are the risks? | Do the statements make sense?
-[phone]
-table | Planning | The end
-- Figures | Unaudited | __Audited__
-- Question | Where are the risks? | Does it all make sense?
-```
 
 </MultipleChoice>

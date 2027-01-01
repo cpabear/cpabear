@@ -27,17 +27,6 @@ Bear Co.'s vendor invoices total \$36,000,000. In an attribute sample of 60 of t
 
 Each item in an attribute sample is evaluated on a yes/no basis: either the control was performed as prescribed, or it was not. The auditor cares about the rate of deviations, not the dollar amount of any misstatement that resulted, which is why attribute sampling is the method for tests of controls and variables sampling the method for tests of details. Both invoices are deviations, giving a sample deviation rate of 2 ÷ 60 = 3.3%, which leads to an upper deviation rate for comparison with the tolerable rate. Whether either payment was misstated is a question for substantive procedures.
 
-```drawing
-id: FIG-AUD-00588
-# A yes or no for each invoice, whatever its amount
-text: A table. $1,200, Approved?: No; Deviations: 1. $48,000, Approved?: No; Deviations: 1. The other 58, Approved?: Yes; Deviations: 0. Rate, Deviations: 2 of 60, or 3.3%.
-table Invoice | Approved? | Deviations
-- $1,200 | No | 1
-- $48,000 | No | 1
-- The other 58 | Yes | 0
-- (total) Rate | | 2 of 60, or 3.3%
-```
-
 </MultipleChoice>
 
 ## Testing Several Attributes With One Sample {/* #testing-several-attributes-with-one-sample */}
@@ -121,16 +110,6 @@ From January through August, Year 2, Panda Industries' system, with effective IT
 
 When an entity replaces a control with a substantially different one during the period, each version is its own population, covering the part of the period it operated, and the auditor needs evidence about each one for the part of the period it plans to rely on it. The automated match ran from January through August; it performs the same way every time, so with effective IT general controls for those months, the auditor usually tests one or a few instances. The clerk's manual match, from September through December, is tested with an attribute sample of the invoices it covered. Together the two tests cover all of Year 2.
 
-```drawing
-id: FIG-AUD-00590
-# Each version of the match gets a test that fits it
-text: A table. Operated, Automated match: January to August; Manual match: September to December. From one time to the next, Automated match: Always the same; Manual match: Can differ. Test, Automated match: One or a few matches; Manual match: An attribute sample.
-table | Automated match | Manual match
-- Operated | January to August | September to December
-- From one time to the next | Always the same | Can differ
-- (total) Test | One or a few matches | An attribute sample
-```
-
 </MultipleChoice>
 
 ## Factors That Drive Sample Size {/* #factors-that-drive-sample-size */}
@@ -152,16 +131,6 @@ In planning a sample of Honey Entertainment's sales returns, the auditor lowers 
 
 The confidence level is 1 minus the risk of assessing control risk too low, so lowering that risk from 10% to 5% raises confidence from 90% to 95%, and higher confidence requires a larger sample. Population size has little effect on sample size for any but very small populations, so 60,000 returns call for about the same sample as 40,000. A lower tolerable rate or a higher expected rate would also increase the sample.
 
-```drawing
-id: FIG-AUD-00591
-# The smaller risk matters, and the larger population hardly
-text: A table. Acceptable risk, From: 10%; To: 5%; Sample: Larger. Population, From: 40,000; To: 60,000; Sample: About the same. A 5% risk is the same as 95% confidence.
-table Change | From | To | Sample
-- Acceptable risk | 10% | 5% | __Larger__
-- Population | 40,000 | 60,000 | About the same
-small A 5% risk is the same as 95% confidence.
-```
-
 </MultipleChoice>
 
 ## Step 2: Determine the Upper Deviation Rate {/* #step-2-determine-the-upper-deviation-rate */}
@@ -182,16 +151,6 @@ In a statistical sample of 100 Sloth Security purchase orders, planned with a 1%
   > This subtracts the 1% expected deviation rate from the upper rate. The expected rate is a planning input; the allowance is the gap between the upper rate and the sample rate actually found.
 
 The sample deviation rate, 3 ÷ 100 = 3.0%, is the auditor's best estimate of the population rate, but the true rate could be higher. The table gives the upper deviation rate, the highest rate the population could have at 95% confidence: 7.6%. The difference between the two is the allowance for sampling risk: 7.6% - 3.0% = 4.6%. Because 7.6% does not exceed the 8% tolerable rate, the auditor can rely on the control as planned, after considering the nature of the three deviations.
-
-```drawing
-id: FIG-AUD-00592
-# The allowance fills the gap from 3.0% to 7.6%
-text: A bar. Upper rate: 7.6%: 3.0% (found: 3 of 100), 4.6% (allowance for sampling risk) and 8% tolerable.
-stack max=10 Upper rate: 7.6%
-- gray 3 3.0% ;; Found: 3 of 100
-- green 4.6 __4.6%__ ;; Allowance for sampling risk
-- (mark) 8 8% tolerable
-```
 
 </MultipleChoice>
 
@@ -244,16 +203,6 @@ In a nonstatistical sample of 80 Cub Entertainment vendor invoices, the auditor 
 
 A properly voided invoice was never subject to the matching control, so the auditor replaces it and does not count it as a deviation. The sample deviation rate is 1 ÷ 80 = 1.25%. A nonstatistical sample has no upper deviation rate, so the auditor compares the sample rate with the 2% expected rate used to plan the sample. Because 1.25% does not exceed 2%, the auditor can generally conclude that the risk that the true rate exceeds the 7% tolerable rate is acceptable. The deviation's nature, an isolated oversight with no sign of intent, does not change that, so the auditor relies on the control as planned.
 
-```drawing
-id: FIG-AUD-00594
-# The sample rate stays under the rate planned for
-text: A timeline. 1.25%: Found: 1 of 80. 2%: Expected. 7%: Tolerable.
-timeline 0..8 pad=60
-- 1.25 ^ w=330 __1.25%__ ;; Found: 1 of 80
-- 2 2% ;; Expected
-- 7 7% ;; Tolerable
-```
-
 </MultipleChoice>
 
 ## When the Control Fails {/* #when-the-control-fails */}
@@ -305,14 +254,5 @@ The auditor of Polar Inc. takes a discovery sample of 114 of its 6,000 manual jo
   > A sample cannot prove that no deviations exist among the entries not examined. It supports only a conclusion that the rate is below the critical rate.
 
 A discovery sample is sized so that, if deviations occurred at or above the critical rate, the sample would almost certainly contain at least one. If unapproved entries made up 2% or more of the 6,000, a random sample of 114 would contain at least one with 90% probability. The sample contains none, so the auditor concludes, with 90% confidence, that the rate of unapproved entries is below 2%. It cannot conclude that there are none, because the entries not examined could still include a few.
-
-```drawing
-id: FIG-AUD-00596
-# None found is not the same as none there
-text: A table. None lacks approval: Not shown: 5,886 were not examined. Under 2% lack approval: Shown, with 90% confidence.
-table Of all 6,000 entries | After 114 clean ones
-- None lacks approval | Not shown: 5,886 were not examined
-- Under 2% lack approval | __Shown, with 90% confidence__
-```
 
 </MultipleChoice>

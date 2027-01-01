@@ -51,16 +51,6 @@ In the group audit of Cub Entertainment, a nonissuer, group materiality is \$900
 
 Misstatements that are small in each component can add up to a material amount for the group. To address that aggregation risk, AICPA auditing standards require the group auditor to set component performance materiality lower than group performance materiality, here below \$675,000. Of the choices, only \$400,000 qualifies. The subsidiary's own pretax income would drive materiality in a separate audit of the subsidiary, but not in the group audit.
 
-```drawing
-id: FIG-AUD-00937
-# The amount for one component must be below the group's
-text: Two amounts for the group: materiality of $900,000 and performance materiality of $675,000. Component performance materiality has to be lower than $675,000, and $400,000 is.
-stack max=900000 For the group: performance materiality
-- gray 675000 $675,000
-stack max=900000 For the subsidiary
-- green 400000 $400,000 ;; __Lower, as it must be__
-```
-
 </MultipleChoice>
 
 ## Planning a Group Audit {/* #planning-a-group-audit */}
@@ -106,17 +96,6 @@ In planning the group audit of Bear Co., a nonissuer, the group auditor treats B
 
 Under AICPA auditing standards, a component is an entity, a business unit, a function, a business activity, or some combination of them, that the group auditor determines for the purpose of planning and performing the group audit. It need not be a legal entity, bring in revenue, or match a box on the client's organization chart. A payroll center that serves the whole group is a sensible choice, because an error there would run through every company that it pays for, and the work on it can be done in one place.
 
-```drawing
-id: FIG-AUD-00938
-# One error in the payroll center reaches every company
-text: Payroll center: No revenue, not a legal entity: Company; Company; Company.
-tree
-- __Payroll center__ ;; No revenue, not a legal entity
-  - Company
-  - Company
-  - Company
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02055">
@@ -133,16 +112,6 @@ Honeycomb & Hollow LLP audits the consolidated financial statements of Polar Inc
   > A separate report on the subsidiary is not part of the definition. The group audit covers the consolidated statements.
 
 Group financial statements include the financial information of more than one entity or business unit through a consolidation process, and an audit of them is a group audit. The number of audit firms has nothing to do with it. Honeycomb audits both companies itself and still follows AICPA group audit standards: it assesses risks for both entities, plans the work by those risks, and tests the consolidation. What it does not need here are the rules on component auditors from other firms and referred-to auditors.
-
-```drawing
-id: FIG-AUD-00939
-# Count the companies, not the audit firms
-text: Consolidated statements: Two entities: a group audit: Polar: Audited by Honeycomb; Its subsidiary: Audited by Honeycomb.
-tree
-- Consolidated statements ;; __Two entities: a group audit__
-  - Polar ;; Audited by Honeycomb
-  - Its subsidiary ;; Audited by Honeycomb
-```
 
 </MultipleChoice>
 
@@ -284,16 +253,6 @@ Honeycomb & Hollow LLP is scoping the group audit of Cub Entertainment, a noniss
 
 Under AICPA auditing standards, scoping starts from the risks of material misstatement of the group financial statements. Size is one factor among several. Others are events and conditions at the component, such as a recent acquisition, significant changes, transactions with related parties, or unusual transactions; the spread of the group's balances over the components; misstatements and deficiencies found earlier; and controls that several components share. A component with 4% of revenue can need more attention than one with 40%, if something there could go materially wrong.
 
-```drawing
-id: FIG-AUD-00942
-# Small, but something there could go wrong
-text: One bar for group revenue. The component earns 4% of it, and the rest of the group 96%. It still gets work of its own, because it was acquired this year and has unusual transactions.
-stack max=100 Group revenue
-- gray 96 96%
-- green 4 4%
-small The 4%: __new, with unusual transactions__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02059">
@@ -352,15 +311,6 @@ One subsidiary holds 90% of the land owned by Grizzly Inc., a nonissuer. The sub
   > The small balances do not make the land small. Without work here, the group auditor would have evidence on only 10% of the group's land.
 
 Further audit procedures at a component come in three sizes: its entire financial information; one or more classes of transactions, account balances, or disclosures; or specific procedures on one or two assertions. The group auditor chooses by asking where in the component the risks of the group are. When they sit in one balance, such as land that makes up most of what the group owns, the work covers that balance. A full audit would spend time on amounts that do not matter to the group.
-
-```drawing
-id: FIG-AUD-00944
-# The risk sits in one balance, so the work does too
-text: Two bars for what Grizzly's largest landowner holds. It has 90% of the group's land, and the group's other companies have 10%. The work at the subsidiary covers the land and the disclosures about it.
-stack max=100 The group's land
-- green 90 90% ;; This subsidiary: __test the land__
-- gray 10 10%
-```
 
 </MultipleChoice>
 
@@ -619,17 +569,6 @@ The group auditor of Cub Entertainment, a nonissuer, wants to make reference to 
 
 To make reference, the group auditor needs an audit that met the relevant requirements of GAAS or that followed PCAOB standards. An audit under international standards can still qualify if the firm performed the additional procedures that GAAS calls for. The group report then names the standards that were used and says that the additional procedures were performed. The other conditions concern the firm's independence and competence, the information for the consolidation, an unrestricted report, and the financial reporting framework.
 
-```drawing
-id: FIG-AUD-00949
-# An international audit can qualify, with some extra work
-text: Questions in order. Did the audit follow GAAS or PCAOB standards? (It followed international ones). If yes: May make reference. Did the firm do the extra work that GAAS requires? If no: No reference. At the end: May make reference. The report then says that the firm did the extra work.
-fork
-- Did the audit follow GAAS or PCAOB standards? ;; It followed international ones | Yes > May make reference
-- Did the firm do the extra work that GAAS requires? | No > No reference
-- (end) May make reference
-small The report then says that the firm did the extra work.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02064">
@@ -646,21 +585,6 @@ The group auditor of Grizzly Inc., a nonissuer, has decided to make reference to
   > The opinion on that part rests on the firm's report. AICPA auditing standards do not have the group auditor review a referred-to auditor's audit.
 
 Making reference takes less work than supervising a component auditor, but it takes some. The group auditor tells the referred-to auditor which ethical requirements apply and which related parties matter, asks it to confirm its cooperation and compliance, reads the component's financial statements and the firm's report, and checks that the information in that report is what went into the group statements. It does not direct, supervise, or review the audit, or set its materiality.
-
-```drawing
-id: FIG-AUD-00950
-# Less than supervising, but more than nothing
-text: With a reference: Tell the firm which ethics rules apply; Read the statements and its report; Match them to the consolidation. Only for a component auditor: Direct the work; Set its materiality; Review its papers.
-buckets
-- __With a reference__
-  - Tell the firm which ethics rules apply
-  - Read the statements and its report
-  - Match them to the consolidation
-- Only for a component auditor
-  - Direct the work
-  - Set its materiality
-  - Review its papers
-```
 
 </MultipleChoice>
 
@@ -697,17 +621,6 @@ Polar Inc., a nonissuer, carries its 40% investment in Sloth Security at \$3,650
 
 A group auditor that intends to use an investee's audited statements as evidence compares the carrying amount of the investment with the group's share of the investee's equity. Polar's share is \$8,000,000 × 40% = \$3,200,000, so the difference is \$3,650,000 - \$3,200,000 = \$450,000. If it is material, the auditor obtains evidence on what caused it and on whether the framework allows it. An investor may have paid more than book value, for example because the investee owned land worth more than its cost.
 
-```drawing
-id: FIG-AUD-00951
-# The carrying amount is more than Polar's share
-text: Two bars. Polar carries the investment at $3,650,000. Its 40% share of Sloth's $8,000,000 of equity is $3,200,000. The difference is $450,000.
-stack max=3650000 Carrying amount
-- gray 3650000 $3,650,000
-stack max=3650000 40% of Sloth's $8,000,000 of equity
-- gray 3200000 $3,200,000
-- green 450000 __$450,000__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02066">
@@ -724,16 +637,6 @@ Bear Co., a nonissuer with a December 31 year-end, owns 30% of an investee whose
   > When the periods differ and the effect could be material, the group auditor determines whether management has dealt with the lack of comparability, and what that means for the report.
 
 The group does not control an investee under the equity method, so it cannot choose the investee's year-end. If the group auditor uses the audited statements as evidence, it considers whether the difference in periods could be material. If so, it determines whether management has dealt with the lack of comparability, such as by adjusting for significant events in the six months. If management has not, the group auditor considers what that means for its report.
-
-```drawing
-id: FIG-AUD-00952
-# Six months that the investee's audit does not cover
-text: A timeline. June 30: Investee's audited statements. December 31: Bear's year-end. A period: What happened in these months?
-timeline 0..12 pad=60
-- 0 w=420 June 30 ;; Investee's audited statements
-- 12 w=420 December 31 ;; Bear's year-end
-- span green 0..12 What happened in these months?
-```
 
 </MultipleChoice>
 
@@ -796,20 +699,6 @@ The auditor of Panda Industries, an issuer, divides responsibility with Birch & 
   > Silence is right for another auditor that the lead auditor supervises. Dividing responsibility has to show in the report.
 
 When the lead auditor of an issuer divides responsibility, its report shows the division in both the Opinion on the Financial Statements section and the Basis for Opinion section. It names the referred-to auditor, refers to that firm's report, and gives the size of its part of the financial statements in dollars or percentages. A nonissuer's report also gives the size, but it names the firm only with the firm's permission and when the firm's report is presented too.
-
-```drawing
-id: FIG-AUD-00954
-# An issuer's report always names the other firm
-text: A table. The size of its part, Issuer: Yes; Nonissuer: Yes. The firm's name, Issuer: Yes; Nonissuer: Only with its permission and report.
-table The report gives | Issuer | Nonissuer
-- The size of its part | Yes | Yes
-- The firm's name | __Yes__ | Only with its permission and report
-[phone]
-table It gives | Issuer | Nonissuer
-- Size of its part | Yes | Yes
-- Its name | __Yes__ | Sometimes
-small A nonissuer's report needs the firm's permission, and the firm's report beside it.
-```
 
 </MultipleChoice>
 
@@ -1022,21 +911,6 @@ Which of the following facts would most likely lead the group auditor of Bear Co
 
 The group auditor determines whether, and how far, to review more of a component auditor's working papers. Three things drive the decision: the nature, timing, and extent of the work that the component auditor performed; its competence and capabilities; and the direction, supervision, and review that it has had so far. A firm that nobody on the team has worked with, on a matter that calls for significant judgment, scores high on two of the three.
 
-```drawing
-id: FIG-AUD-00959
-# Three things that call for a closer look
-text: A table. The work, Less review: A routine balance; More review: A significant estimate. The firm, Less review: Known for sound work; More review: New to the group. Supervision so far, Less review: Close; More review: Little.
-table What drives it | Less review | More review
-- The work | A routine balance | __A significant estimate__
-- The firm | Known for sound work | __New to the group__
-- Supervision so far | Close | Little
-[phone]
-table | Less | More
-- The work | Routine | __An estimate__
-- The firm | Known | __New__
-- Supervision | Close | Little
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02074">
@@ -1101,19 +975,6 @@ A component auditor took part in the group audit of Grizzly Inc., a nonissuer. W
 
 An experienced auditor with no connection to the audit should be able to understand the work, the evidence, and the conclusions from the file. In a group audit, that includes the basis for determining the components, component performance materiality, and the threshold for misstatements; the basis for concluding that each component auditor is competent; the direction, supervision, and review of its work; the communications with it; and any significant restrictions on access. The component auditor's own papers stay in its own file.
 
-```drawing
-id: FIG-AUD-00961
-# Two auditors, and a file for each
-text: The group auditor's file: Why these components; Each one's performance materiality; How the work was supervised. The component auditor's file: Its working papers.
-buckets
-- __The group auditor's file__
-  - Why these components
-  - Each one's performance materiality
-  - How the work was supervised
-- The component auditor's file
-  - Its working papers
-```
-
 </MultipleChoice>
 
 ## When a Component Auditor Falls Short {/* #when-a-component-auditor-falls-short */}
@@ -1160,16 +1021,6 @@ The group engagement partner for Panda Industries, a nonissuer, planned to use a
   > A lack of independence cannot be cured by direction, supervision, or review, so the group auditor obtains the evidence another way, with its own team or an independent component auditor.
 
 The group engagement partner determines whether each component auditor understands and will comply with the ethical requirements that apply to the group audit, including independence. A lack of independence cannot be overcome by directing, supervising, and reviewing the work, and it also rules out making reference. The group auditor therefore obtains evidence on the Mexican subsidiary another way, with its own team or a different component auditor that is independent.
-
-```drawing
-id: FIG-AUD-00962
-# A firm that is not independent is out both ways
-text: The Mexican firm owns part of Panda: Cannot use its work: As a component auditor; Cannot refer to it: As a referred-to auditor.
-tree
-- The Mexican firm owns part of Panda
-  - __=yellow Cannot use its work__ ;; As a component auditor
-  - __=yellow Cannot refer to it__ ;; As a referred-to auditor
-```
 
 </MultipleChoice>
 
@@ -1263,16 +1114,6 @@ The group auditor of Panda Industries, a nonissuer, concludes that a component a
   > The report does not mention component auditors, and a disclosure does not replace missing evidence.
 
 When a component auditor's work is not adequate for the group auditor's purposes, the evidence has to be completed. The group auditor determines what additional procedures are needed and whether the component auditor or the group auditor performs them. The group engagement partner takes full responsibility for the opinion, so the gap cannot be passed on to the component auditor or to the reader. If the evidence cannot be obtained at all, there is a scope limitation.
-
-```drawing
-id: FIG-AUD-00964
-# A good firm can still leave a gap
-text: Questions in order. Is the work adequate for the group audit? (The tests of receivables are not). If yes: Use it. Can more procedures fill the gap? If no: Scope limitation. At the end: Decide which, and who performs them.
-fork
-- Is the work adequate for the group audit? ;; The tests of receivables are not | Yes > Use it
-- Can more procedures fill the gap? | No > Scope limitation
-- (end) Decide which, and who performs them
-```
 
 </MultipleChoice>
 
@@ -1373,21 +1214,6 @@ Which of the following does the PCAOB require when the auditor of an issuer supe
 
 The two approaches are much the same, but the PCAOB is firmer about paper. Under PCAOB standards, the lead auditor gives another auditor its instructions in writing, gets a written description of the procedures it plans, and at the end gets a written affirmation that it did the work as instructed or, if not, a description of what was not done and why. Under AICPA auditing standards, the group auditor and component auditors communicate in both directions throughout the audit, but not everything has to be in writing.
 
-```drawing
-id: FIG-AUD-00967
-# The same steps, but the PCAOB wants them on paper
-text: A table. Instructions to the firm, PCAOB: Yes; AICPA: Not always. The firm's planned procedures, PCAOB: Yes; AICPA: Not always. Affirmation at the end, PCAOB: Yes; AICPA: No.
-table In writing | PCAOB | AICPA
-- Instructions to the firm | Yes | Not always
-- The firm's planned procedures | Yes | Not always
-- Affirmation at the end | __Yes__ | No
-[phone]
-table In writing | PCAOB | AICPA
-- Instructions | Yes | Not always
-- Planned tests | Yes | Not always
-- Affirmation | __Yes__ | No
-```
-
 </MultipleChoice>
 
 ---
@@ -1423,21 +1249,6 @@ Cub Entertainment's group engagement partner uses a component auditor, a member 
 
 AICPA auditing standards call for two-way communication in a group audit. The group auditor tells component auditors what work is required, including the component performance materiality it has set below group performance materiality, and shares matters relevant to their work, such as related parties and events or conditions that may raise substantial doubt about going concern. Component auditors report back their findings, such as misstatements, control deficiencies, and fraud. The group engagement partner alone is responsible for the opinion on the group statements.
 
-```drawing
-id: FIG-AUD-00968
-# What goes down to the component, and what comes back
-text: From the group auditor: The work required; Component performance materiality; Related parties. From the component auditor: Misstatements; Control deficiencies; Fraud.
-buckets
-- From the group auditor
-  - The work required
-  - Component performance materiality
-  - Related parties
-- __From the component auditor__
-  - Misstatements
-  - Control deficiencies
-  - Fraud
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02080">
@@ -1454,15 +1265,6 @@ Polar Inc., a nonissuer, accounts for its 25% investment in Sloth Security by th
   > Making reference is a choice, and only when the conditions are met. The group auditor can use Sloth's audited statements as evidence instead.
 
 Group financial statements include information that comes in through a consolidation process, and that covers the equity method as well as the consolidation of subsidiaries. So the group auditor needs evidence on Polar's investment and on its share of Sloth's income. Since Polar does not control Sloth, the group auditor may have no right to test Sloth's records. It can use Sloth's audited statements as evidence, if it reads them and the auditor's report and finds them satisfactory, or make reference to that audit when the conditions are met.
-
-```drawing
-id: FIG-AUD-00969
-# No control, but its income is in Polar's statements
-text: A bar. Sloth's income: 25% (in Polar's statements) and 75% (other owners).
-stack max=100 Sloth's income
-- green 25 25% ;; __In Polar's statements__
-- gray 75 75% ;; Other owners
-```
 
 </MultipleChoice>
 
@@ -1508,16 +1310,6 @@ Birch & Burrow CPAs audited Sloth Security under GAAS and issued an unrestricted
 
 The two sets of standards differ on which audit can support a reference. For a nonissuer, AICPA auditing standards accept one that met the relevant requirements of GAAS or that followed PCAOB standards. For an issuer, PCAOB standards let the lead auditor divide responsibility only if the referred-to auditor represents that it performed its audit and issued its report under PCAOB standards. If Sloth's parent is an issuer, its auditor has to perform the necessary procedures itself, qualify or disclaim an opinion, or withdraw, unless Sloth is audited under PCAOB standards.
 
-```drawing
-id: FIG-AUD-00971
-# A GAAS report works for one kind of parent
-text: Birch & Burrow's GAAS report: Nonissuer parent: Its auditor may refer to it; Issuer parent: Needs an audit under PCAOB standards.
-tree
-- Birch & Burrow's GAAS report
-  - __Nonissuer parent__ ;; Its auditor may refer to it
-  - Issuer parent ;; Needs an audit under PCAOB standards
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02082">
@@ -1534,15 +1326,6 @@ A component auditor reports that a subsidiary of Kodiak Partners, a nonissuer, o
   > This adds the full \$900,000 of goods. Only the 30% that is profit within the group has to be eliminated.
 
 The group auditor adds up all of the uncorrected misstatements, whoever found them, and evaluates the total against materiality for the group. The first is the \$240,000 overstatement of inventory, which overstates profit as well. The second comes from the consolidation: Kodiak has not sold the goods outside the group, so the profit in them, \$900,000 × 30% = \$270,000, has not been earned. Together, \$240,000 + \$270,000 = \$510,000.
-
-```drawing
-id: FIG-AUD-00972
-# One error below, and one in the consolidation
-text: A bar. Profit overstated by $510,000: $240,000 (the subsidiary's inventory) and $270,000 (30% of $900,000).
-stack max=510000 Profit overstated by $510,000
-- gray 240000 $240,000 ;; The subsidiary's inventory
-- green 270000 $270,000 ;; __30% of $900,000__
-```
 
 </MultipleChoice>
 
@@ -1561,21 +1344,6 @@ Component auditors in three countries work on the group audit of Sloth Security,
 
 The group auditor gives those charged with governance of the group an overview of the work at the components, how it plans to be involved in the component auditors' work, and the basis for any decision to make reference. Later, it tells them about any concern over the quality of a component auditor's work, any limit on the audit, such as blocked access, and fraud that involves group or component management. It gives them what they need to oversee the audit, not the details of the tests.
 
-```drawing
-id: FIG-AUD-00973
-# What the board needs, and what stays in the files
-text: Tell those in charge: Doubts about a firm's work; Limits on the audit; Fraud. Leave out: Sample sizes; Trivial misstatements; Working papers.
-buckets
-- __Tell those in charge__
-  - Doubts about a firm's work
-  - Limits on the audit
-  - Fraud
-- Leave out
-  - Sample sizes
-  - Trivial misstatements
-  - Working papers
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02084">
@@ -1592,15 +1360,5 @@ Birch & Burrow CPAs issued an unrestricted GAAS report on a subsidiary of Grizzl
   > Naming the firm depends on its permission and on presenting its report. It does not cure a firm that is not competent.
 
 Whichever way the group auditor works with another firm, the firm has to be independent and competent. Less serious concerns about a component auditor's competence can often be overcome by more involvement in its work, but serious ones cannot. They rule out making reference as well, even if the firm's report meets the conditions on standards and restrictions. The group auditor then obtains the evidence on the subsidiary another way, with its own team or with a different component auditor that is capable.
-
-```drawing
-id: FIG-AUD-00974
-# A serious doubt closes both ways of using the firm
-text: Questions in order. Is the firm independent? If no: Neither use nor refer. Is the doubt about its competence serious? (Here it is). If yes: Neither use nor refer. At the end: Use its work, or refer to its audit.
-fork
-- Is the firm independent? | No > Neither use nor refer
-- Is the doubt about its competence serious? ;; Here it is | Yes > __Neither use nor refer__
-- (end) Use its work, or refer to its audit
-```
 
 </MultipleChoice>

@@ -71,23 +71,6 @@ Under the current Uniform Guidance, which of the following entities must have a 
 
 A non-federal entity (a state, local government, Indian tribe, institution of higher education, or nonprofit) that expends \$1,000,000 or more of federal awards in its fiscal year must have a single audit, or in limited cases a program-specific audit. Federal awards include those received directly from a federal agency and those received through a pass-through entity, but not payments a vendor earns under someone else's award. The test is expenditures during the year, not the size of the award. Only the nonprofit with \$1,200,000 of pass-through awards expended meets it.
 
-```drawing
-id: FIG-AUD-00725
-# Only federal awards expended count toward $1,000,000
-text: A table. Nonprofit, through a state, Federal awards expended: $1,200,000; Single audit?: Yes. City with a $3,000,000 award, Federal awards expended: $900,000; Single audit?: No. Nonprofit that is also a vendor, Federal awards expended: $700,000; Single audit?: No. For-profit company, Federal awards expended: $5,000,000; Single audit?: No: not covered.
-table Entity | Federal awards expended | Single audit?
-- Nonprofit, through a state | $1,200,000 | __Yes__
-- City with a $3,000,000 award | $900,000 | No
-- Nonprofit that is also a vendor | $700,000 | No
-- For-profit company | $5,000,000 | No: not covered
-[phone]
-table Entity | Expended | Audit?
-- Nonprofit, through a state | $1,200,000 | __Yes__
-- City | $900,000 | No
-- Nonprofit and vendor | $700,000 | No
-- For-profit | $5,000,000 | No
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01212">
@@ -188,23 +171,6 @@ Grizzly County, a county, spends a federal housing grant partly through four out
   > Determining who is eligible and making programmatic decisions under the program's rules are characteristics of a subrecipient, which counts its share as federal awards expended.
 
 The Uniform Guidance distinguishes subrecipients from contractors by the substance of the relationship. A subrecipient carries out part of the program: it determines eligibility, has its performance measured against the program's objectives, makes programmatic decisions, and must follow the program's compliance requirements. A contractor provides goods or services in its normal business, to many purchasers, in a competitive market, and is not subject to the program's requirements. Only the nonprofit that decides which families qualify fits the first description.
-
-```drawing
-id: FIG-AUD-00727
-# Three sell a service, and one runs part of the program
-text: A table. Accounting firm, What it does: Processes the payroll; Role: Contractor. Builder, What it does: Repairs homes at its usual rates; Role: Contractor. Software company, What it does: Licenses its system; Role: Contractor. Nonprofit, What it does: Decides which families qualify; Role: Subrecipient.
-table Organization | What it does | Role
-- Accounting firm | Processes the payroll | Contractor
-- Builder | Repairs homes at its usual rates | Contractor
-- Software company | Licenses its system | Contractor
-- (hl) Nonprofit | Decides which families qualify | Subrecipient
-[phone]
-table What it does | Role
-- Processes payroll | Contractor
-- Repairs homes | Contractor
-- Licenses software | Contractor
-- (hl) Picks the families | Subrecipient
-```
 
 </MultipleChoice>
 
@@ -326,23 +292,6 @@ Honeycomb & Hollow LLP performs a single audit of Grizzly County, a county. Whic
 
 A single audit stacks three layers that apply at the same time. GAAS, including its compliance audit requirements, is the foundation and supplies the opinion on the financial statements. Government Auditing Standards add ethics, competence (including the CPE requirement), quality management, and the GAGAS report on internal control and compliance. The Uniform Guidance adds the federal program layer: the risk-based selection of major programs, compliance testing of each, the SEFA, and the schedule of findings and questioned costs.
 
-```drawing
-id: FIG-AUD-00730
-# Which set of rules each requirement comes from
-text: A table. Opinion on the statements: GAAS. Report on controls and compliance: Government Auditing Standards. 80 hours of CPE: Government Auditing Standards. Major programs chosen by risk: The Uniform Guidance.
-table Requirement | Comes from
-- Opinion on the statements | GAAS
-- Report on controls and compliance | Government Auditing Standards
-- 80 hours of CPE | Government Auditing Standards
-- Major programs chosen by risk | __The Uniform Guidance__
-[phone]
-table Requirement | Comes from
-- Opinion on the statements | GAAS
-- Report on controls and compliance | GAGAS
-- 80 hours of CPE | GAGAS
-- Programs chosen by risk | __Uniform Guidance__
-```
-
 </MultipleChoice>
 
 ---
@@ -378,19 +327,6 @@ Polar University, a state university, prepares a schedule of expenditures of fed
   > The SEFA is audited in relation to the financial statements as a whole, not as a separate subject with its own opinion.
 
 The auditee prepares the SEFA, which lists each federal program by agency with its Assistance Listing Number, the amount expended, amounts passed through to subrecipients, and loan balances. The auditor audits it and gives an in-relation-to opinion: whether the SEFA is fairly stated, in all material respects, in relation to the financial statements as a whole. That is the approach used for supplementary information, so the auditor does not express a stand-alone opinion on the schedule.
-
-```drawing
-id: FIG-AUD-00731
-# The university prepares both, and the opinions differ
-text: A table. Financial statements: An opinion of their own. The SEFA: In relation to the statements.
-table Prepared by the university | The auditor's opinion
-- Financial statements | An opinion of their own
-- The SEFA | __In relation to the statements__
-[phone]
-table It prepares | The auditor's opinion
-- The statements | On their own
-- The SEFA | __In relation to them__
-```
 
 </MultipleChoice>
 
@@ -510,24 +446,6 @@ How many Type A programs does Kodiak College have?
 
 Total federal awards expended of \$12,000,000 fall in the \$1,000,000 to \$34 million tier, so the Type A threshold is \$1,000,000. Each cluster counts as one program, so the auditor adds its programs together: the R&D cluster totals \$5,800,000 and the SFA cluster \$1,600,000. With the \$1,900,000 teacher training grant, Kodiak has three Type A programs. The library services grant and the twelve small programs are Type B.
 
-```drawing
-id: FIG-AUD-00733
-# Each cluster counts as one program
-text: Columns. Research cluster: $5,800,000. Teacher training: $1,900,000. Student aid cluster: $1,600,000. Library services: $900,000. Type A programs expend more than $1,000,000. None of the other twelve is over $300,000.
-columns h=360 $
-- green Research // cluster | 5800000
-- green Teacher // training | 1900000
-- green Student aid // cluster | 1600000
-- Library // services | 900000
-small Type A programs expend more than $1,000,000. None of the other twelve is over $300,000.
-[phone]
-table Program | Expended | Type
-- Research cluster | $5,800,000 | __A__
-- Teacher training | $1,900,000 | __A__
-- Student aid cluster | $1,600,000 | __A__
-- Library services | $900,000 | B
-```
-
 </MultipleChoice>
 
 ### Step 2: Identify Low-Risk Type A Programs {/* #step-2-identify-low-risk-type-a-programs */}
@@ -555,23 +473,6 @@ No Type A program of Polar University had a material weakness in internal contro
 
 A Type A program can be low risk only if it was audited as a major program in at least one of the two most recent audit periods and, in the most recent period, had no material weakness in internal control over compliance, no modified opinion, and no known or likely questioned costs above 5% of its expenditures. A significant deficiency is a less severe finding than a material weakness, so it does not by itself disqualify the program. Even a program that meets every test can be judged high risk if the auditor's judgment, based on findings, oversight, or changes in personnel or systems, points that way.
 
-```drawing
-id: FIG-AUD-00734
-# What keeps a Type A program from being low risk
-text: A table. A qualified opinion: No. Questioned costs of 7%: No: over 5%. Not major in two periods: No. A significant deficiency: Yes, at 3% questioned costs.
-table Its last audits | Can it be low risk?
-- A qualified opinion | No
-- Questioned costs of 7% | No: over 5%
-- Not major in two periods | No
-- A significant deficiency | __Yes, at 3% questioned costs__
-[phone]
-table Its last audits | Low risk?
-- A qualified opinion | No
-- Questioned costs of 7% | No: over 5%
-- Not major in two periods | No
-- A significant deficiency, and questioned costs of 3% | __It can be__
-```
-
 </MultipleChoice>
 
 ### Step 3: Identify High-Risk Type B Programs {/* #step-3-identify-high-risk-type-b-programs */}
@@ -592,16 +493,6 @@ Polar University, a state university, expends \$30 million of federal awards acr
   > This is the Type A threshold itself, and every Type B program is at or below it. The auditor risk-assesses the Type B programs that exceed 25% of the threshold.
 
 Step 1 sets the Type A threshold: total federal awards expended of \$30 million fall between \$1,000,000 and \$34 million, so the threshold is \$1,000,000. In Step 3, the auditor performs risk assessments only on Type B programs that exceed 25% of the Type A threshold: 25% × \$1,000,000 = \$250,000. Smaller Type B programs are not risk-assessed. Polar's status as a low-risk auditee lowers the coverage requirement in Step 4 to 20%, but it does not change either threshold, and neither does the size of the largest program.
-
-```drawing
-id: FIG-AUD-00735
-# The cutoff for Type B is one-fourth of the threshold
-text: Bars to compare. Type A threshold: $1,000,000. Risk assessment for Type B programs above: $250,000 (25% of it).
-stack max=1000000 Type A threshold
-- gray 1000000 $1,000,000
-stack max=1000000 Risk assessment for Type B programs above
-- green 250000 __$250,000__ ;; 25% of it
-```
 
 </MultipleChoice>
 
@@ -730,23 +621,6 @@ Four non-federal entities each had a single audit in each of the two preceding a
 
 An auditee is low risk, and needs only 20% coverage, if in each of the two preceding audit periods its single audits were performed annually and submitted on time; the opinions on the financial statements and the in-relation-to opinion on the SEFA were unmodified; no material weaknesses in internal control were reported under GAGAS; the auditor did not report substantial doubt about going concern; and no Type A program had a material weakness in internal control over compliance, a modified compliance opinion, or questioned costs above 5% of its expenditures. A significant deficiency falls short of a material weakness, so only that entity qualifies.
 
-```drawing
-id: FIG-AUD-00737
-# Three of the four matters break a condition
-text: A table. Qualified opinion on the SEFA: No. Going concern doubt: No. Package four months late: No. Significant deficiency: Yes: not a material weakness.
-table Matter in the last two periods | Low-risk auditee?
-- Qualified opinion on the SEFA | No
-- Going concern doubt | No
-- Package four months late | No
-- Significant deficiency | __Yes: not a material weakness__
-[phone]
-table Matter | Low risk?
-- Qualified SEFA opinion | No
-- Going concern doubt | No
-- Package four months late | No
-- Significant deficiency | __Yes__
-```
-
 </MultipleChoice>
 
 ---
@@ -789,16 +663,6 @@ The auditor of a major program at Polar University compares the dates on which P
 
 The OMB Compliance Supplement groups federal program requirements into 12 types, and each audit procedure is aimed at one of them. Comparing drawdown dates with disbursement dates tests cash management: an entity that draws federal cash weeks before it pays the related costs holds federal money longer than necessary, which is noncompliance to evaluate and, if material to the program, report. Allowable costs, period of performance, and reporting each call for different procedures.
 
-```drawing
-id: FIG-AUD-00738
-# The gap between the two dates is the test
-text: A timeline. Federal funds drawn: First date. Related costs paid: Second date. A period: Federal cash in Polar's hands: as short as possible.
-timeline 0..10 pad=60
-- 0 w=360 Federal funds drawn ;; First date
-- 10 w=360 Related costs paid ;; Second date
-- span green 0..10 __Federal cash in Polar's hands__: as short as possible
-```
-
 </MultipleChoice>
 
 ---
@@ -835,16 +699,6 @@ No one has checked applicants' eligibility for a major program of Grizzly Founda
 
 For each major program, the Uniform Guidance normally requires the auditor to plan and perform tests of internal control over compliance to support a low assessed level of control risk. The exception is a requirement whose controls are likely to be ineffective: testing them would only confirm what the auditor already knows. Instead, the auditor reports the matter as a significant deficiency or material weakness in internal control over compliance, assesses control risk at the maximum, and considers whether additional compliance tests are needed, such as examining more participant files for eligibility.
 
-```drawing
-id: FIG-AUD-00739
-# Controls that are known to fail are reported, not tested
-text: Questions in order. Are the controls likely to work? (No: no one has checked since March). If yes: Test them, to support a low control risk. At the end: Report it, at maximum control risk. The auditor then considers more tests of compliance, such as more participant files.
-fork
-- Are the controls likely to work? ;; No: no one has checked since March | Yes > Test them, to support a low control risk
-- (end) Report it, at __maximum control risk__
-small The auditor then considers more tests of compliance, such as more participant files.
-```
-
 </MultipleChoice>
 
 ---
@@ -878,17 +732,6 @@ Bear County, a county, has a single audit. The auditor issues an unmodified opin
   > A single audit includes an opinion on compliance for each major program, which may be unmodified, qualified, adverse, or a disclaimer.
 
 A single audit produces four auditor's reports. Two carry opinions: the opinion on the financial statements, with the in-relation-to opinion on the SEFA, and the report on compliance for each major program, which gives a separate opinion for each. The GAGAS report on internal control over financial reporting and on compliance, and the report on internal control over compliance, describe the scope of testing and report deficiencies but give no opinion. The schedule of findings and questioned costs presents the findings rather than an opinion.
-
-```drawing
-id: FIG-AUD-00740
-# Four reports, and two carry an opinion
-text: A table. Financial statements and SEFA: Yes. GAGAS report: No. Compliance, for each major program: Yes. Internal control over compliance: No.
-table Report | Opinion?
-- Financial statements and SEFA | Yes
-- GAGAS report | No
-- Compliance, for each major program | __Yes__
-- Internal control over compliance | No
-```
 
 </MultipleChoice>
 
@@ -1074,26 +917,6 @@ Grizzly County, a county, is assembling the reporting package for its single aud
 
 The single audit reporting package mixes the auditee's documents with the auditor's. Grizzly County prepares the financial statements, the SEFA, the summary schedule of prior audit findings, and a corrective action plan for each current-year finding. The auditor prepares its reports (the opinion on the financial statements with the in-relation-to opinion on the SEFA, the GAGAS report, and the report on compliance and internal control over compliance for major programs) and the schedule of findings and questioned costs. Both complete and sign their parts of the data collection form.
 
-```drawing
-id: FIG-AUD-00744
-# One package, with papers from two sides
-text: Grizzly County prepares: Financial statements and SEFA; Summary schedule of prior audit findings; Corrective action plan. The auditor prepares: Its reports; Schedule of findings and questioned costs.
-buckets
-- Grizzly County prepares
-  - Financial statements and SEFA
-  - Summary schedule of prior audit findings
-  - Corrective action plan
-- The auditor prepares
-  - Its reports
-  - __Schedule of findings and questioned costs__
-[phone]
-table Document | Prepared by
-- Statements and SEFA | The county
-- Prior audit findings | The county
-- Corrective action plan | The county
-- Findings and questioned costs | __The auditor__
-```
-
 </MultipleChoice>
 
 ### Submission Deadline {/* #submission-deadline */}
@@ -1134,19 +957,6 @@ Grizzly County, a county, has a fiscal year that ends June 30, Year 1. Its audit
 
 The reporting package is due by the earlier of 30 calendar days after the auditee receives the auditor's reports or nine months after the end of the audit period. Thirty days after March 15, Year 2, is April 14, Year 2; nine months after June 30, Year 1, is March 31, Year 2. The earlier date, March 31, Year 2, controls. The date of the auditor's reports does not affect the deadline. Submitting late would also keep the county from qualifying as a low-risk auditee.
 
-```drawing
-id: FIG-AUD-00745
-# Two clocks run, and the first to stop sets the date
-text: A table. June 30, Year 1: year-end, Runs for: Nine months; Ends: March 31, Year 2. March 15, Year 2: reports received, Runs for: 30 days; Ends: April 14, Year 2.
-table Clock starts | Runs for | Ends
-- June 30, Year 1: year-end | Nine months | __March 31, Year 2__
-- March 15, Year 2: reports received | 30 days | April 14, Year 2
-[phone]
-table Starts | Runs for | Ends
-- Year-end, June 30 | Nine months | __March 31__
-- Receipt, March 15 | 30 days | April 14
-```
-
 </MultipleChoice>
 
 ---
@@ -1184,21 +994,6 @@ Honeycomb & Hollow LLP is planning the single audit of Bear County, a county. Wh
   > The accounting and review standards (SSARSs) govern reviews of financial statements, which give limited assurance. A single audit tests compliance to support an opinion on each major program.
 
 A single audit stacks three layers. GAAS is the foundation, including its compliance audit standards; Government Auditing Standards add ethics, competence, quality management, and the GAGAS reports; and the Uniform Guidance adds major program determination, the SEFA, and the schedule of findings and questioned costs. The audit of compliance with each major program's requirements therefore follows the GAAS requirements for compliance audits, not the attestation standards (SSAEs) or the accounting and review standards (SSARSs).
-
-```drawing
-id: FIG-AUD-00746
-# Three sets of rules cover compliance, and one fits here
-text: A table. Each major program's compliance: GAAS for compliance audits. Covenants, with an audit: GAAS for reports on contracts. Other compliance examinations: SSAEs.
-table The CPA's work | Standards
-- Each major program's compliance | __GAAS for compliance audits__
-- Covenants, with an audit | GAAS for reports on contracts
-- Other compliance examinations | SSAEs
-[phone]
-table The CPA's work | Standards
-- Major programs | __GAAS, compliance audits__
-- Covenants, with an audit | GAAS, reports on contracts
-- Other compliance | SSAEs
-```
 
 </MultipleChoice>
 
@@ -1276,17 +1071,6 @@ The auditor of a major program of Kodiak Partners concludes that controls over t
 
 When controls over a compliance requirement are likely to be ineffective, the auditor need not test them but reports the problem as a significant deficiency or material weakness and assesses control risk at the maximum. The material weakness appears in the report on internal control over compliance, which gives no opinion, and in the schedule of findings and questioned costs, whose federal award findings include significant deficiencies and material weaknesses in internal control over major programs. Kodiak then prepares a corrective action plan.
 
-```drawing
-id: FIG-AUD-00749
-# One material weakness is reported in two places
-text: Weak controls over eligibility: Report on internal control over compliance: With no opinion; Schedule of findings and questioned costs: As a federal award finding. Kodiak then prepares a corrective action plan.
-tree
-- Weak controls over eligibility
-  - Report on internal control over compliance ;; With no opinion
-  - Schedule of findings and questioned costs ;; As a federal award finding
-small Kodiak then prepares a corrective action plan.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01236">
@@ -1303,21 +1087,6 @@ Grizzly County's summary schedule of prior audit findings reports that last year
   > A material misrepresentation of a prior finding's status must be reported as a current-year audit finding, not left to an informal communication.
 
 The auditee prepares the summary schedule of prior audit findings and the corrective action plan. The auditor follows up on prior findings, and when the summary schedule materially misrepresents the status of a prior finding, the auditor reports that as a current-year finding. The county's continued early drawdowns also bear on the cash management requirement in the current year's compliance testing.
-
-```drawing
-id: FIG-AUD-00750
-# The county's schedule and the auditor's follow-up disagree
-text: A table. The county's schedule says: Fully corrected. The auditor finds: Cash still drawn weeks early. The auditor reports: A current-year finding.
-table Last year's finding | Status
-- The county's schedule says | Fully corrected
-- The auditor finds | Cash still drawn weeks early
-- (total) The auditor reports | __A current-year finding__
-[phone]
-table Last year's finding | Status
-- County's schedule | Fully corrected
-- Auditor's work | Cash still drawn early
-- (total) Auditor reports | __A new finding__
-```
 
 </MultipleChoice>
 

@@ -35,18 +35,6 @@ After risk assessment procedures, Bear Co.'s auditor assesses the risk of materi
 
 Risk assessment procedures help the auditor understand the entity and identify where material misstatements could occur. They produce audit evidence, but not enough on their own to support the opinion. The auditor then performs further audit procedures designed in response to the assessed risks: tests of controls and substantive procedures. A low assessed risk reduces the extent of those procedures but does not remove them, and a significant class of transactions such as payroll still needs substantive procedures whatever the assessed risk.
 
-```drawing
-id: FIG-AUD-00828
-# A low risk means less work, but not none
-text: Bars to compare. If the risk were high: Risk assessment and Further procedures. Payroll, where the risk is low: Risk assessment and Further procedures.
-stack max=100 If the risk were high
-- gray 20 Risk assessment
-- green 80 Further procedures
-stack max=100 Payroll, where the risk is low
-- gray 20 Risk assessment
-- green 30 Further procedures
-```
-
 </MultipleChoice>
 
 ### Evidence From Earlier Audits {/* #evidence-from-earlier-audits */}
@@ -133,16 +121,6 @@ Grizzly Inc.'s ERP system produces an aged receivables listing that the auditor 
 
 Information produced by the entity is one of the most common sources of evidence. Before using an entity-prepared report, the auditor obtains evidence about its accuracy and completeness, for example by testing the report's logic or agreeing its total to the general ledger, and evaluates whether it is precise and detailed enough for the procedure, here whether the aging categories are fine enough to support the allowance. Only then can the auditor rely on the listing to select confirmations or to evaluate the allowance.
 
-```drawing
-id: FIG-AUD-00830
-# An error in the listing would spoil both procedures
-text: The aged listing: Selecting balances to confirm: A missing balance is never picked; Evaluating the allowance: A wrong age gives a wrong estimate.
-tree
-- The aged listing
-  - Selecting balances to confirm ;; A missing balance is never picked
-  - Evaluating the allowance ;; A wrong age gives a wrong estimate
-```
-
 </MultipleChoice>
 
 ### Information Generated Using Technology and AI {/* #information-generated-using-technology-and-ai */}
@@ -212,19 +190,6 @@ In planning the Year 2 audit of Panda Industries, the auditor considers several 
   > A higher performance materiality tolerates larger misstatements, so it reduces, rather than increases, the extent of testing.
 
 Sufficiency is the quantity of evidence, and two things drive it: the assessed risk of material misstatement (more risk, more evidence) and the quality of the evidence (lower quality, more evidence). Raising the assessed risk for inventory valuation therefore increases the evidence needed. Each of the other changes points the other way: better-quality external evidence, effective controls, and a higher performance materiality all reduce the amount of evidence needed. More evidence cannot make up for poor quality, though.
-
-```drawing
-id: FIG-AUD-00832
-# What pushes the amount of evidence up or down
-text: More is needed: Higher assessed risk. Less is needed: Better sources; Controls that work; Higher performance materiality.
-buckets
-- More is needed
-  - __Higher assessed risk__
-- Less is needed
-  - Better sources
-  - Controls that work
-  - Higher performance materiality
-```
 
 </MultipleChoice>
 
@@ -420,21 +385,6 @@ An auditor notices that one page of a warehouse lease provided by Polar Inc. is 
 
 The auditor is not expected to be an expert in authenticating documents and is not required to authenticate them. But if conditions suggest that a document may not be authentic, or that its terms were modified without disclosure, the auditor must investigate further. A page in a different font that conflicts with the payment records is such a condition. Confirming the lease terms directly with the lessor answers the question with evidence from an independent source that reaches the auditor directly.
 
-```drawing
-id: FIG-AUD-00835
-# Two of Polar's papers disagree, so ask outside Polar
-text: A table. The retyped page, The payment: Lower; Who controls it: Polar. Payment records, The payment: Higher; Who controls it: Polar. The lessor, The payment: Ask directly; Who controls it: No one at Polar.
-table Source | The payment | Who controls it
-- The retyped page | Lower | Polar
-- Payment records | Higher | Polar
-- The lessor | __Ask directly__ | No one at Polar
-[phone]
-table Source | Payment | Control
-- Retyped page | Lower | Polar
-- Payment records | Higher | Polar
-- The lessor | __Ask__ | Not Polar
-```
-
 </MultipleChoice>
 
 #### Evidence About One Assertion Cannot Replace Another {/* #evidence-about-one-assertion-cannot-replace-another */}
@@ -513,16 +463,6 @@ During the audit of Panda Industries, management's year-end count sheets support
   > When evidence from one source is inconsistent with evidence from another, the auditor determines what additional or modified procedures are needed to resolve the matter.
 
 The auditor evaluates evidence whether it corroborates or contradicts management's assertions. When evidence from different sources conflicts, the auditor determines what additional or modified procedures are needed to resolve the matter, such as recounting the product line or examining movements between the count date and year-end, and considers the effect on the rest of the audit. Only if sufficient appropriate evidence cannot be obtained does a scope limitation arise, leading to a qualified opinion or a disclaimer.
-
-```drawing
-id: FIG-AUD-00837
-# A conflict calls for more work before any conclusion
-text: Questions in order. Do the sources agree? (No: the test counts and January sales say less). If yes: Go on. Does more work settle it? (A recount, or the movements since). If yes: Conclude on the quantity. At the end: Only then a scope limitation.
-fork
-- Do the sources agree? ;; No: the test counts and January sales say less | Yes > Go on
-- Does more work settle it? ;; A recount, or the movements since | Yes > Conclude on the quantity
-- (end) Only then a scope limitation
-```
 
 </MultipleChoice>
 
@@ -617,19 +557,6 @@ During the audit of Kodiak Corp., the CFO tells the auditor that Kodiak's custom
   > Inquiry alone rarely provides sufficient appropriate evidence. The auditor corroborates the answer with other procedures.
 
 Inquiry is used throughout the audit, but inquiry alone rarely provides sufficient appropriate evidence, so the auditor corroborates the answers with other procedures. Some of the most useful answers come from people outside the accounting function, such as sales staff, who see the terms of transactions before they become accounting entries. Inspecting the customer contracts shows the terms directly. A representation letter or a second answer from the CFO's own staff repeats management's view without testing it.
-
-```drawing
-id: FIG-AUD-00839
-# Who can check what the CFO said?
-text: The CFO's own side: A representation letter; The controller. Other sources: The sales staff; Customer contracts.
-buckets
-- The CFO's own side
-  - A representation letter
-  - The controller
-- __Other sources__
-  - The sales staff
-  - Customer contracts
-```
 
 </MultipleChoice>
 
@@ -877,19 +804,6 @@ The auditor of Bear Co. compares monthly gross margins with the prior year to id
 
 Each type of procedure can serve as a risk assessment procedure, a test of controls, or a substantive procedure, depending on its purpose. Both procedures here are analytical procedures. The first is performed to identify where misstatements could occur, so it is a risk assessment procedure, which produces evidence but is not enough on its own to support the opinion. The second develops an expectation of a recorded amount and compares it with the amount recorded, so it is a substantive procedure, one of the further audit procedures that respond to the assessed risks.
 
-```drawing
-id: FIG-AUD-00843
-# The purpose decides what kind of procedure it is
-text: A table. Gross margins, With: Last year's; To: Find where errors may be; Kind: Risk assessment. Interest expense, With: An expectation; To: Test a recorded amount; Kind: Substantive.
-table Compares | With | To | Kind
-- Gross margins | Last year's | Find where errors may be | Risk assessment
-- Interest expense | An expectation | Test a recorded amount | __Substantive__
-[phone]
-table Compares | To | Kind
-- Gross margins | Find the risks | Risk assessment
-- Interest expense | Test an amount | __Substantive__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00461">
@@ -963,19 +877,6 @@ To test the extended cost of Panda Industries' year-end inventory, the auditor u
   > An analytical procedure compares a recorded amount with an expectation built from relationships among data. Multiplying quantity by cost for each line checks arithmetic.
 
 Recalculation checks the mathematical accuracy of documents or records, and automated tools make it practical for a whole population. Examining all items suits a calculation that a system performs repetitively and that a tool can recheck for every item at little extra cost, and it leaves no sampling risk. The procedure confirms the listing's arithmetic, not the quantities or unit costs themselves, which the auditor tests with other procedures, such as test counts and comparisons with vendor invoices.
-
-```drawing
-id: FIG-AUD-00846
-# The tool proves the arithmetic, and nothing more
-text: Checked for all 12,000 lines: Quantity times unit cost; The total, to the ledger. Still to test: The quantities; The unit costs.
-buckets
-- Checked for all 12,000 lines
-  - Quantity times unit cost
-  - The total, to the ledger
-- Still to test
-  - The quantities
-  - The unit costs
-```
 
 </MultipleChoice>
 

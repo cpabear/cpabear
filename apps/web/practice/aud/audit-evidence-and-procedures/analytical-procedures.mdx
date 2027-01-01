@@ -128,19 +128,6 @@ The auditor of Panda Industries, a nonissuer, is deciding which accounts to test
 
 Analytical procedures work best for large volumes of transactions whose relationships are plausible and predictable over time. That is why they often suit income statement accounts, such as payroll, interest expense, and rental revenue, better than balance sheet accounts, which are snapshots that a few unusual transactions can affect. Wages for a stable staff paid fixed hourly rates follow headcount, hours, and rates, so the auditor can build a precise expectation. Legal expense from two settlements, investments moved by three large purchases, and the gain on a one-time sale each turn on a few unusual transactions, where tests of details give better evidence. Performance materiality does not change which account suits the procedure.
 
-```drawing
-id: FIG-AUD-00998
-# What moves each account?
-text: Hours and rates, all year: Wages. A few unusual events: Legal expense: two settlements; Investments: three purchases; Gain: one warehouse sale.
-buckets
-- Hours and rates, all year
-  - __Wages__
-- A few unusual events
-  - Legal expense: two settlements
-  - Investments: three purchases
-  - Gain: one warehouse sale
-```
-
 </MultipleChoice>
 
 ## Step 3: Develop an Expectation {/* #step-3-develop-an-expectation */}
@@ -161,18 +148,6 @@ Bear Co.'s royalty on sales of licensed toys rose from 4% to 5% on July 1, Year 
   > This applies the new 5% rate to all \$7,000,000 of licensed sales, as if the new agreement had been in effect all year.
 
 A reasonableness test builds the expectation from tested data, and splitting the year at the rate change keeps it precise, just as disaggregating by month or product line does. Royalties are 4% × \$3,000,000 = \$120,000 for January through June and 5% × \$4,000,000 = \$200,000 for July through December, so the expectation is \$120,000 + \$200,000 = \$320,000. The auditor then compares recorded royalty expense with it and investigates a difference above the threshold set for the procedure.
-
-```drawing
-id: FIG-AUD-00999
-# Each half of the year has its own rate
-text: A timeline. $120,000: 4% of $3,000,000. $200,000: 5% of $4,000,000. Expected royalty for Year 2: $320,000.
-timeline 0..12 pad=0
-- year gray 0..6 January to June
-- year gray 6..12 July to December
-- 3 w=420 $120,000 ;; 4% of $3,000,000
-- 9 w=420 $200,000 ;; 5% of $4,000,000
-small Expected royalty for Year 2: $320,000
-```
 
 </MultipleChoice>
 
@@ -266,16 +241,5 @@ Near the end of Bear Co.'s audit, the overall review shows that sales rose 10% w
   > The rise matches headcount growth the auditor tested, so the relationship is plausible and raises no new risk.
 
 The overall review near the end of the audit asks whether the statements, read as a whole, are consistent with what the auditor has learned about the entity. The changes in gross margin, interest expense, and payroll each match something the audit already tested. Warranty expense should move with sales when products, warranty terms, and claim rates are unchanged, so a fall by half while sales rose 10% is an unexplained change that no audit work addressed. That points to a previously unrecognized risk of material misstatement, so the auditor revises the risk assessment and performs additional procedures before issuing the report, and considers whether the change points to a risk of fraud, such as an accrual understated to raise earnings.
-
-```drawing
-id: FIG-AUD-01002
-# Warranty expense should have risen with sales
-text: Bars to compare. Year 2 warranty expense, if it followed sales: 10% more than in Year 1. Year 2 warranty expense, as recorded: Half of Year 1 and Why?
-stack max=110 Year 2 warranty expense, if it followed sales
-- gray 110 10% more than in Year 1
-stack max=110 Year 2 warranty expense, as recorded
-- green 50 __Half of Year 1__
-- (hatch) 60 Why?
-```
 
 </MultipleChoice>
