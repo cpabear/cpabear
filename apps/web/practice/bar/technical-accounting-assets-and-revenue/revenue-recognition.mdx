@@ -27,6 +27,18 @@ Under a contract that meets the Step 1 criteria, Bear Co. sells Polar Inc. a mac
 
 Step 4 allocates the transaction price to the performance obligations in proportion to their standalone selling prices. The standalone selling prices total \$120,000, so the \$20,000 discount is spread over both obligations: the machine receives \$100,000 × (\$90,000 ÷ \$120,000) = \$75,000, and the maintenance receives \$100,000 × (\$30,000 ÷ \$120,000) = \$25,000. Bear's other conclusions are right, but by giving the machine its full standalone selling price, it overstated the machine's revenue by \$15,000 and understated the maintenance revenue, spread over the two years, by the same amount.
 
+```drawing
+id: FIG-BAR-01344
+# Bear let the maintenance bear the whole discount
+text: Bars to compare. Bear's split of the $100,000: $90,000 (machine, at its full price) and $10,000 (maintenance). The right split, 3 to 1: $75,000 (machine) and $25,000 (maintenance).
+stack max=100000 Bear's split of the $100,000
+- gray 90000 $90,000 ;; Machine, at its full price
+- dark 10000 $10,000 ;; Maintenance
+stack max=100000 The right split, 3 to 1
+- green 75000 $75,000 ;; Machine
+- dark 25000 $25,000 ;; Maintenance
+```
+
 </MultipleChoice>
 
 ## Arrangements That Fail Step 1 {/* #arrangements-that-fail-step-1 */}
@@ -162,6 +174,17 @@ Grizzly Inc. uses cost-to-cost on a contract to build a warehouse for Polar Inc.
 
 At the end of each period, Grizzly updates its estimate of variable consideration, including its assessment of the constraint. Once it is probable that a significant reversal will not occur, the \$200,000 bonus joins the transaction price, which becomes \$1,200,000. The part of the change that relates to work already done is recognized in the period of the change, as a cumulative catch-up, without restating Year 1. Year 1 revenue was \$1,000,000 × 40% = \$400,000, and cumulative revenue at December 31, Year 2, is \$1,200,000 × 70% = \$840,000, so Year 2 revenue is \$840,000 - \$400,000 = \$440,000. Billings do not affect the amount.
 
+```drawing
+id: FIG-BAR-01345
+# Year 2 also earns the bonus on Year 1's work
+text: Bars to compare. End of Year 1: 40% of $1,000,000: $400,000. End of Year 2: 70% of $1,200,000: $400,000 (recognized in Year 1) and $440,000 (Year 2).
+stack max=1200000 End of Year 1: 40% of $1,000,000
+- gray 400000 $400,000
+stack max=1200000 End of Year 2: 70% of $1,200,000
+- gray 400000 $400,000 ;; Recognized in Year 1
+- green 440000 $440,000 ;; Year 2
+```
+
 </MultipleChoice>
 
 ## Noncash Consideration and Consideration Payable to a Customer {/* #noncash-consideration-and-consideration-payable-to-a-customer */}
@@ -204,6 +227,17 @@ Grizzly Inc. agrees to build a press in its own plant for Kodiak Corp. for \$900
 
 A performance obligation is satisfied over time only if one of three criteria is met. Kodiak does not receive and consume benefits as Grizzly works, and it does not control the press while Grizzly builds it in its own plant. The press has no alternative use to Grizzly, but the third criterion also requires an enforceable right to payment for performance to date, and if Kodiak canceled at year-end, Grizzly would keep only the \$200,000 deposit, far less than its costs to date plus a reasonable margin. No criterion is met, so Grizzly recognizes the \$900,000 when control passes on delivery in Year 2. For Year 1 it reports no revenue, and the \$200,000 deposit is a contract liability.
 
+```drawing
+id: FIG-BAR-01346
+# The deposit would not pay for the work done so far
+text: Bars to compare. Price of the work done, 70% of $900,000: $630,000. What Grizzly keeps if Kodiak cancels: $200,000 (deposit) and No right to payment.
+stack max=630000 Price of the work done, 70% of $900,000
+- gray 630000 $630,000
+stack max=630000 What Grizzly keeps if Kodiak cancels
+- green 200000 $200,000 ;; Deposit
+- (hatch) 430000 No right to payment
+```
+
 </MultipleChoice>
 
 ## Measuring Progress {/* #measuring-progress */}
@@ -224,6 +258,18 @@ Panda Industries contracts to install 400 security cameras in Polar Inc.'s store
   > This measures progress with cost-to-cost (\$420,000 ÷ \$960,000 = 43.75%). Panda concluded that an output method, cameras installed, best depicts its progress, so it uses that measure.
 
 For an obligation satisfied over time, revenue follows the measure of progress that best depicts the transfer of control. Output methods measure the value transferred to the customer, such as units delivered or installed; input methods, such as cost-to-cost, measure the entity's efforts. Panda uses cameras installed: 150 ÷ 400 = 37.5%, so Year 1 revenue is 37.5% × \$1,200,000 = \$450,000. The cost data and the billings do not change the amount; the \$50,000 billed above revenue is a contract liability.
+
+```drawing
+id: FIG-BAR-01347
+# Two measures of progress give two answers
+text: Bars to compare. By cameras installed, Panda's measure: 37.5% (150 of 400). By costs incurred: 43.75% ($420,000 of $960,000).
+stack max=100 By cameras installed, Panda's measure
+- green 37.5 37.5% ;; 150 of 400
+- (hatch) 62.5
+stack max=100 By costs incurred
+- gray 43.75 43.75% ;; $420,000 of $960,000
+- (hatch) 56.25
+```
 
 </MultipleChoice>
 
@@ -246,6 +292,15 @@ In Year 1, Grizzly Inc. contracts to build a parking garage for \$3,000,000 and 
 
 Grizzly is 30% complete (\$960,000 ÷ \$3,200,000), so it recognizes revenue of 30% × \$3,000,000 = \$900,000 against \$960,000 of costs, a \$60,000 loss on the work done. The revised estimate shows that the contract as a whole will lose \$3,000,000 - \$3,200,000 = \$200,000. The entire expected loss is recognized as soon as it appears, so Grizzly also recognizes the \$140,000 that relates to the remaining work, and its Year 1 gross loss is \$200,000. The original \$2,700,000 estimate, the billings, and the collections do not affect the amount.
 
+```drawing
+id: FIG-BAR-01348
+# The loss on the work still ahead counts now too
+text: A bar. The whole contract will lose $200,000: $60,000 (on the 30% done) and $140,000 (on the work to come).
+stack max=200000 The whole contract will lose $200,000
+- gray 60000 $60,000 ;; On the 30% done
+- green 140000 $140,000 ;; On the work to come
+```
+
 </MultipleChoice>
 
 ## Customer Acceptance Clauses {/* #customer-acceptance-clauses */}
@@ -266,6 +321,20 @@ On December 1, Year 1, Bear Co. ships a scanner to Panda Industries for a 45-day
   > Payment is not the event that transfers control. Once Panda accepted the scanner, it controlled the scanner and Bear had a right to payment, whenever the cash arrived.
 
 Goods delivered for a trial or evaluation, when the customer is not committed to pay until it decides to keep them, are not sold on shipment. Control passes when the customer accepts the goods or when the trial period ends without a rejection. Panda accepted the scanner in writing on December 20, Year 1, before the trial ended, so Bear recognizes the \$80,000 of revenue on that date, in Year 1. The invoice date and the payment date do not decide when control passes.
+
+```drawing
+id: FIG-BAR-01349
+# Panda's yes ends the trial early
+text: A timeline. December 1: Shipped. December 20: Panda accepts. December 31: Invoiced. January 15: Trial ends. January 30: Paid.
+timeline 0..60
+- year gray 0..30 Year 1
+- year gray 30..60 Year 2
+- 0 w=300 December 1 ;; Shipped
+- 19 ^ w=360 December 20 ;; __Panda accepts__
+- 30 w=300 December 31 ;; Invoiced
+- 45 ^ w=300 January 15 ;; Trial ends
+- 60 w=300 January 30 ;; Paid
+```
 
 </MultipleChoice>
 
@@ -330,6 +399,23 @@ On January 1, Year 1, Grizzly Inc. contracts to clean Polar Inc.'s offices weekl
 
 A modification is a separate contract only if it adds distinct services at their standalone selling price. The extension is priced at \$60,000 a year, below the \$80,000 standalone selling price, so it is not. The remaining services are distinct from those already provided, so Grizzly treats the modification as ending the old contract and starting a new one, prospectively. The consideration not yet recognized, \$90,000 for Year 3 plus \$120,000 for Years 4 and 5, is spread over the three remaining years: \$210,000 ÷ 3 = \$70,000 a year. The \$180,000 recognized in Years 1 and 2 is not changed.
 
+```drawing
+id: FIG-BAR-01350
+# The three years left share what is left of the price
+text: A line chart of five years. The contract price is $90,000 a year through Year 3 and $60,000 in Years 4 and 5. Revenue is $90,000 a year in Years 1 and 2, then an even $70,000 in Years 3, 4, and 5.
+chart h=440 x=0..5 y=0..100000:50000 $ xt="0.5 Year 1, 1.5 Year 2, 2.5 Year 3, 3.5 Year 4, 4.5 Year 5"
+- line gray 0,90000 3,90000 3,60000 5,60000 at=4,38000 ;; Contract price
+- line green 0,90000 2,90000 2,70000 5,70000 at=3.5,88000 ;; Revenue: $70,000 a year
+[phone]
+table | Price | Revenue
+- Year 1 | $90,000 | $90,000
+- Year 2 | 90,000 | 90,000
+- Year 3 | 90,000 | __70,000__
+- Year 4 | 60,000 | 70,000
+- Year 5 | 60,000 | 70,000
+- (total) Total | $390,000 | $390,000
+```
+
 </MultipleChoice>
 
 ## Licenses of Intellectual Property {/* #licenses-of-intellectual-property */}
@@ -393,6 +479,16 @@ On October 1, Year 1, 100 new members join Polar Inc.'s fitness club. Each pays 
 
 A nonrefundable upfront fee for an activity that transfers nothing to the customer is an advance payment for the future services in the contract. The fee would also cover renewals only if members could renew without paying it again, making the renewal option a material right. Here they must pay it again, so the fee is recognized over the one-year membership, \$240 ÷ 12 = \$20 a month per member. For October through December, Year 1, revenue is 100 × 3 × (\$50 + \$20) = \$21,000. How often members renew does not change the period.
 
+```drawing
+id: FIG-BAR-01351
+# A fee that comes back with every renewal stays in its year
+text: Questions in order. Does processing give the member a service? If yes: Revenue at once. Can members renew without paying it again? If yes: Spread over the renewals too. At the end: Spread over the one-year membership.
+fork
+- Does processing give the member a service? | Yes > Revenue at once
+- Can members renew without paying it again? | Yes > Spread over the renewals too
+- (end) Spread over the one-year membership
+```
+
 </MultipleChoice>
 
 ## Using Data Analytics to Detect Revenue Errors {/* #using-data-analytics-to-detect-revenue-errors */}
@@ -413,6 +509,18 @@ Panda Industries' revenue dashboard shows fourth-quarter revenue of \$3,640,000,
   > This multiplies a quarter's ratio by 365 days: \$1,170,000 ÷ \$2,730,000 × 365. With a quarter's revenue, the ratio is multiplied by the days in the quarter, about 91.
 
 Under the side agreements, the distributors can return whatever they cannot sell, and Panda has no basis for estimating those returns, so the constraint excludes the revenue on these shipments. The distributors owe nothing until they resell the goods, so the receivables are reversed as well. Corrected revenue is \$3,640,000 - \$910,000 = \$2,730,000, and corrected receivables are \$2,080,000 - \$910,000 = \$1,170,000. Corrected DSO is \$1,170,000 ÷ \$2,730,000 × 91 = 39.0 days, in line with the first three quarters, so the side agreements explain the whole rise.
+
+```drawing
+id: FIG-BAR-01352
+# The same $910,000 weighs more on receivables
+text: Bars to compare. Fourth-quarter revenue: $2,730,000 and $910,000 (25%). Receivables at December 31: $1,170,000 and $910,000 (44%).
+stack max=3640000 Fourth-quarter revenue
+- gray 2730000 $2,730,000
+- green 910000 $910,000 ;; 25%
+stack max=3640000 Receivables at December 31
+- gray 1170000 $1,170,000
+- green 910000 $910,000 ;; 44%
+```
 
 </MultipleChoice>
 
@@ -443,5 +551,18 @@ By what amount is Grizzly's Year 1 revenue overstated?
   > This treats every January credit memo as a December error. The credit memo is only the signal; whether December revenue changes depends on the conditions at year-end.
 
 January credit memos against December invoices are evidence about December revenue, but the correction depends on what the documents show about conditions at year-end. The \$40,000 of goods shipped without an order never had a contract, so that revenue is reversed. The price reduction was promised when the order was placed, so the December sale should have been recorded \$50,000 lower. The damage arose in January, after delivery, so it does not change December revenue, and the standard returns were within the estimate Grizzly recorded at year-end. Revenue is overstated by \$40,000 + \$50,000 = \$90,000.
+
+```drawing
+id: FIG-BAR-01353
+# What was already true on December 31?
+text: True in December: fix Year 1: $40,000 of goods that nobody had ordered; $50,000 price cut, already promised. New, or already counted: leave it: $70,000 of damage in January; $30,000 of returns, as estimated.
+buckets
+- True in December: // fix Year 1
+  - $40,000 of goods that // nobody had ordered
+  - $50,000 price cut, // already promised
+- New, or already counted: // leave it
+  - $70,000 of damage // in January
+  - $30,000 of returns, // as estimated
+```
 
 </MultipleChoice>
