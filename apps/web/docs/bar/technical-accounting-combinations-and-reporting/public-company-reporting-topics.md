@@ -53,6 +53,17 @@ Bear Co., a large accelerated filer that is not a smaller reporting company, fil
 
 A company that is not a smaller reporting company includes in its annual filing balance sheets as of the end of Years 2 and 3 and statements of income, comprehensive income, cash flows, and changes in stockholders' equity for Years 1, 2, and 3. Its status as a large accelerated filer affects its filing deadline, not the periods presented.
 
+```drawing
+id: FIG-BAR-01423
+# Three years of income, but only two balance sheets
+text: A timeline. A period: Income, cash flows, and equity: all three years. Year 1 begins. December 31, Year 2: Balance sheet. December 31, Year 3: Balance sheet.
+timeline 0..3
+- span green 0..3 Income, cash flows, and equity: all three years
+- 0 w=300 Year 1 begins
+- 2 w=420 December 31, Year 2 ;; Balance sheet
+- 3 w=420 December 31, Year 3 ;; Balance sheet
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00773">
@@ -191,6 +202,18 @@ Panda Industries, an SEC registrant, determines that a cybersecurity incident it
   > A periodic report is too late. The SEC's rules require a current report on Form 8-K for a material cybersecurity incident.
 
 The SEC's cybersecurity rules have two parts. Regulation S-K Item 106 requires annual disclosures in Form 10-K about how the company assesses and manages cybersecurity risk, how the board oversees it, and management's role. Form 8-K Item 1.05 requires a current report of a material cybersecurity incident, filed within four business days after the company determines that the incident is material.
+
+```drawing
+id: FIG-BAR-01424
+# The four days start when Panda finds it material
+text: A timeline. A period: Finding out how bad it is. A period: Four business days. The incident. Found material. Form 8-K is due: Item 1.05.
+timeline 0..10
+- span gray 0..4 Finding out how bad it is
+- span green 4..9 Four business days
+- 0 The incident
+- 4 w=360 Found material
+- 9 w=420 Form 8-K is due ;; Item 1.05
+```
 
 </MultipleChoice>
 
@@ -367,6 +390,17 @@ Bear Co., a public entity, is identifying its operating segments. Its chief exec
 
 An operating segment engages in business activities from which it may earn revenues and incur expenses, has operating results that the CODM regularly reviews, and has discrete financial information. The start-up division meets all three, because it may earn revenue in the future. The headquarters fails the first characteristic, the product line the second, and the sales region the third.
 
+```drawing
+id: FIG-BAR-01425
+# No revenue yet is fine, but no review is not
+text: Questions in order. Is it a business that may earn revenue? If no: The headquarters. Does the CODM review its results? If no: The product line. Does it have its own financial information? If no: The sales region. At the end: An operating segment: the start-up.
+fork
+- Is it a business that may earn revenue? | No > The headquarters
+- Does the CODM review its results? | No > The product line
+- Does it have its own financial information? | No > The sales region
+- (end) An operating segment: the start-up
+```
+
 </MultipleChoice>
 
 ### Aggregation {/* #aggregation */}
@@ -453,6 +487,18 @@ Bear's consolidated revenue is \$7,000,000. What amount of additional external r
 
 The reportable segments' external revenue is \$2,600,000 + \$1,500,000 + \$900,000 = \$5,000,000. The 75% test requires 75% × \$7,000,000 = \$5,250,000. Bear falls \$250,000 short, so it must treat more operating segments as reportable, even though they fail every 10% test, until their added external revenue is at least \$250,000.
 
+```drawing
+id: FIG-BAR-01426
+# Bear's three segments stop $250,000 short of the line
+text: A bar. Revenue: $7,000,000: $2,600,000 (retail), $1,500,000 (wholesale), $900,000 (online), $2,000,000 (four others) and 75%.
+stack max=7000000 Revenue: $7,000,000
+- gray 2600000 $2,600,000 ;; Retail
+- gray 1500000 $1,500,000 ;; Wholesale
+- gray 900000 $900,000 ;; Online
+- (hatch) 2000000 $2,000,000 ;; Four others
+- (mark) 5250000 75%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00785">
@@ -469,6 +515,18 @@ Bear Co., a public entity, has six operating segments. For Year 2, they earned \
   > This adds the headquarters' rental revenue to the base. Headquarters is not an operating segment, so its revenue is not part of combined segment revenue.
 
 Under the revenue test, an operating segment is reportable if its revenue, including intersegment sales, is at least 10% of the combined revenue, external and intersegment, of all operating segments: 10% × (\$8,000,000 + \$1,500,000) = \$950,000. Intersegment sales count here but not in the 75% test, which compares the reportable segments' external revenue with consolidated revenue. The headquarters' incidental revenue is in neither segment total; it is a reconciling item between segment revenue and consolidated revenue.
+
+```drawing
+id: FIG-BAR-01427
+# Sales between segments count in one test, not the other
+text: Bars to compare. For the 10% test: $9,500,000: $8,000,000 (outside customers) and $1,500,000 (other segments). For the 75% test: $8,200,000: $8,000,000 (outside customers) and $200,000 (headquarters).
+stack max=9500000 For the 10% test: $9,500,000
+- gray 8000000 $8,000,000 ;; Outside customers
+- green 1500000 $1,500,000 ;; Other segments
+stack max=9500000 For the 75% test: $8,200,000
+- gray 8000000 $8,000,000 ;; Outside customers
+- dark 200000 $200,000 ;; Headquarters
+```
 
 </MultipleChoice>
 
@@ -568,6 +626,25 @@ Which of Kodiak's segments are reportable segments?
   > This sets the profit or loss threshold at 10% of the net result of \$1,030,000, or \$103,000, which West's \$110,000 profit meets. The base is the greater of combined profits (\$1,210,000) or combined losses (\$180,000), so the threshold is \$121,000.
 
 The thresholds are 10% of combined revenue of \$9,000,000, or \$900,000; 10% of the greater of combined profits (\$900,000 + \$200,000 + \$110,000 = \$1,210,000) or combined losses (\$150,000 + \$30,000 = \$180,000), or \$121,000; and 10% of combined assets of \$20,000,000, or \$2,000,000. North meets all three, South meets the revenue and profit tests (its assets fall just short), and East meets only the profit or loss test, which is enough. West's \$110,000 profit and Central's \$30,000 loss are below \$121,000, and neither meets another test. The three reportable segments have \$8,300,000 of the \$9,000,000 of revenue, more than 75%, so no others need to be added.
+
+```drawing
+id: FIG-BAR-01428
+# One Yes in a row is enough
+text: A table. North, Revenue: Yes; Profit or loss: Yes; Assets: Yes. South, Revenue: Yes; Profit or loss: Yes; Assets: No. East, Revenue: No; Profit or loss: Yes; Assets: No. West, Revenue: No; Profit or loss: No; Assets: No. Central, Revenue: No; Profit or loss: No; Assets: No.
+table Reaches 10% of | Revenue | Profit or loss | Assets
+- North | __Yes__ | __Yes__ | __Yes__
+- South | __Yes__ | __Yes__ | No
+- East | No | __Yes__ | No
+- West | No | No | No
+- Central | No | No | No
+[phone]
+table | Revenue | Profit | Assets
+- North | __Yes__ | __Yes__ | __Yes__
+- South | __Yes__ | __Yes__ | No
+- East | No | __Yes__ | No
+- West | No | No | No
+- Central | No | No | No
+```
 
 </MultipleChoice>
 
@@ -699,6 +776,17 @@ Under the expanded segment disclosure requirements, what amount should Polar dis
 
 Significant segment expenses are the categories regularly provided to the CODM and included in segment profit or loss: cost of revenue (\$1,200,000) and employee compensation (\$700,000). Other segment items are the difference between revenue less those expenses and segment operating income: \$3,000,000 - \$1,900,000 - \$800,000 = \$300,000, which is the rent, travel, and other operating costs, described qualitatively in the note. The corporate overhead allocation falls outside the segment measure, so it appears in the reconciliation to consolidated income, not in other segment items.
 
+```drawing
+id: FIG-BAR-01429
+# What the CODM's reports do not name is still a cost
+text: A bar. Cloud's revenue: $3,000,000: $1,200,000 (cost of revenue), $700,000 (compensation), $800,000 (segment income) and $300,000 (other).
+stack max=3000000 Cloud's revenue: $3,000,000
+- gray 1200000 $1,200,000 ;; Cost of revenue
+- gray 700000 $700,000 ;; Compensation
+- dark 800000 $800,000 ;; Segment income
+- green 300000 $300,000 ;; Other
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00792">
@@ -756,6 +844,21 @@ No other customer provided more than \$1,000,000. What total revenue must Polar 
   > This combines the state government with the federal agencies. Each level of government is a separate customer, and the state's \$4,500,000 is below 10% of revenue.
 
 A major customer is a single external customer that provides 10% or more of total revenue, here \$5,000,000. Entities under common control count as one customer, so Kodiak and Sloth Security together provide \$5,500,000. Each level of government (federal, state, local, or foreign) counts as one customer, so the three federal agencies together provide \$6,000,000, while the state government (\$4,500,000) and the retailer (\$4,000,000) fall short. Polar discloses the revenue from each major customer and the segments that report it, but it does not have to name the customers.
+
+```drawing
+id: FIG-BAR-01430
+# Add up the buyers that count as one customer
+text: Bars to compare. Kodiak group: $5,500,000: $3,000,000 (Kodiak), $2,500,000 (Sloth Security) and 10%. The federal government: $6,000,000: $2,000,000 (Defense), $2,000,000 (Energy) and $2,000,000 (Transportation).
+stack max=6000000 Kodiak group: $5,500,000
+- green 3000000 $3,000,000 ;; Kodiak
+- green 2500000 $2,500,000 ;; Sloth Security
+- (mark) 5000000 10%
+stack max=6000000 The federal government: $6,000,000
+- green 2000000 $2,000,000 ;; Defense
+- green 2000000 $2,000,000 ;; Energy
+- green 2000000 $2,000,000 ;; Transportation
+- (mark) 5000000
+```
 
 </MultipleChoice>
 
@@ -866,6 +969,17 @@ Panda Industries, a large accelerated filer whose fiscal year ends December 31, 
 
 Under Article 10 of Regulation S-X, a Form 10-Q presents an interim balance sheet at the end of the most recent fiscal quarter and a balance sheet at the end of the preceding fiscal year, here June 30, Year 3, and December 31, Year 2. A balance sheet at the same quarter-end a year earlier is added only when it is needed to understand seasonal fluctuations. The second year-end balance sheet in the 10-K is an annual requirement under Article 3 and does not carry into the quarterly report.
 
+```drawing
+id: FIG-BAR-01431
+# The quarter-end now, and the last year-end
+text: A timeline. December 31, Year 1: Only in the 10-K. June 30, Year 2: Only if seasonal. December 31, Year 2: In the 10-Q. June 30, Year 3: In the 10-Q.
+timeline 0..18
+- 0 w=420 December 31, Year 1 ;; Only in the 10-K
+- 6 w=420 June 30, Year 2 ;; Only if seasonal
+- 12 w=420 __December 31, Year 2__ ;; In the 10-Q
+- 18 w=420 __June 30, Year 3__ ;; In the 10-Q
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00797">
@@ -882,6 +996,17 @@ Grizzly Inc., an SEC registrant, is preparing the management's discussion and an
   > With no claims history, the warranty estimate involves a significant level of uncertainty, and it is material, so it meets both parts of the definition.
 
 Regulation S-K Item 303 requires MD&A to discuss critical accounting estimates: estimates that involve a significant level of estimation uncertainty and have had or are reasonably likely to have a material effect on financial condition or results of operations, with why they are uncertain and how sensitive they are. Warranty costs on a new product with no claims history meet both tests. The furniture estimate is immaterial, quoted market prices involve little uncertainty, and a policy choice such as FIFO is not an estimate at all.
+
+```drawing
+id: FIG-BAR-01432
+# Critical means uncertain and material
+text: Questions in order. Is it an estimate? If no: The choice of FIFO. Is it very uncertain? If no: Quoted market prices. Is it material? If no: The furniture's useful lives. At the end: Critical: the new warranty costs.
+fork
+- Is it an estimate? | No > The choice of FIFO
+- Is it very uncertain? | No > Quoted market prices
+- Is it material? | No > The furniture's useful lives
+- (end) Critical: the new warranty costs
+```
 
 </MultipleChoice>
 
@@ -928,6 +1053,16 @@ How many reportable segments does Grizzly have?
 
 Grizzly aggregates Camping East and Camping West before applying the tests, so it tests five segments. The thresholds are 10% of combined revenue of \$10,000,000, or \$1,000,000; 10% of the greater of combined profits (\$1,720,000) or combined losses (\$1,000,000), or \$172,000; and 10% of combined assets of \$20,000,000, or \$2,000,000. Apparel and Footwear meet all three tests, and Equipment's \$1,000,000 loss meets the profit or loss test. Camping, with revenue of \$1,100,000 and assets of \$2,600,000, meets two tests, though its \$120,000 profit falls short. Fishing meets none. The four reportable segments have \$9,600,000 of the \$10,000,000 of revenue, more than 75%, so no other segment must be added.
 
+```drawing
+id: FIG-BAR-01433
+# Neither camping segment passes alone, but together they do
+text: A bar. Camping East and West: $1,100,000 of revenue: $600,000 (Camping East), $500,000 (Camping West) and 10%.
+stack max=1100000 Camping East and West: $1,100,000 of revenue
+- gray 600000 $600,000 ;; Camping East
+- green 500000 $500,000 ;; Camping West
+- (mark) 1000000 10%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00800">
@@ -944,6 +1079,16 @@ Polar Inc., a public entity, included its Training segment in all other in Year 
   > This leaves the comparative year as originally reported. When a segment becomes reportable because of the quantitative tests, prior-period data are restated to show it separately unless that is impracticable.
 
 The revenue threshold is 10% of the combined revenue of all operating segments, including intersegment sales: 10% × \$12,000,000 = \$1,200,000. Training's revenue, also including intersegment sales, is \$1,300,000, so Training is a reportable segment in Year 2, though its profit and assets fall short; meeting one test is enough. Because it became reportable through the quantitative tests, Polar restates the Year 1 comparative data to show Training separately, which is practicable here.
+
+```drawing
+id: FIG-BAR-01434
+# Sales to other segments take Training over the line
+text: A bar. Training's revenue: $1,300,000: $1,000,000 (outside customers), $300,000 (other segments) and 10%.
+stack max=1300000 Training's revenue: $1,300,000
+- gray 1000000 $1,000,000 ;; Outside customers
+- green 300000 $300,000 ;; Other segments
+- (mark) 1200000 10%
+```
 
 </MultipleChoice>
 

@@ -1,6 +1,6 @@
 # Drawings in the explanations of questions
 
-After a reader answers a multiple-choice question, they see its explanation. It should have a drawing wherever one helps a reader to learn (see Drawings in explanations in `AGENTS.md`). This is how to write them for a whole chapter and its practice set at once. `TODO.md` lists the chapters that have theirs.
+After a reader answers a multiple-choice question, they see its explanation. It should have a drawing wherever one helps a reader to learn (see Drawings in explanations in `AGENTS.md`). This is how to write them for a whole chapter and its practice set at once. Every chapter has been gone through once, so this is for new chapters, and for questions that are added or changed.
 
 ## The steps
 

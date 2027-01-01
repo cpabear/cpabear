@@ -727,7 +727,7 @@ bridge h=360 $
 - **Only there.** The build fails on a drawing in a stem, a choice, or a choice's own explanation, where it would give the answer away or crowd the choices.
 - **The explanation stays whole without it,** in words, as with any component.
 - **On a phone,** a `bridge` of four columns or more needs a `[phone]` drawing, usually a `table` of the same amounts.
-- **A chapter at a time.** `scripts/question_drawings.py` prints a chapter's questions, draws a batch to look at, and puts it in. `content/research/question-drawings.md` has the steps, the blocks, and what makes a good one. [TODO.md](TODO.md) lists the chapters that have theirs.
+- **A chapter at a time.** `scripts/question_drawings.py` prints a chapter's questions, draws a batch to look at, and puts it in. `content/research/question-drawings.md` has the steps, the blocks, and what makes a good one. Every chapter and practice set has been gone through this way, so a question without a drawing was left without one on purpose. Draw for the questions you add or change.
 - **Ask AI and search** get the title and the `text:` line. The app drops the drawing (`withoutDrawings` in `plugins/remark-drawings.ts`; see [TODO.md](TODO.md)).
 
 ### Practice Sets

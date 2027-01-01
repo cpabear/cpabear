@@ -39,6 +39,21 @@ Each year, Polar Inc. contributes 5% of each employee's salary to an individual 
 
 A profit-sharing plan is a defined contribution plan under ASC 962: the sponsor promises a specified contribution into individual accounts, not a specified benefit. The participants bear the investment risk, so the 8% loss reduces their account balances, and because each participant is entitled only to the account balance, the plan reports no benefit obligation. A defined benefit plan is the opposite on both counts.
 
+```drawing
+id: FIG-BAR-01435
+# Without a promised benefit, the loss is the employee's
+text: A table. The sponsor promises, Profit-sharing plan: 5% of salary each year; Pension plan: A benefit in retirement. An 8% loss falls on, Profit-sharing plan: The participants; Pension plan: The sponsor. Obligation in the plan's statements, Profit-sharing plan: None; Pension plan: Yes.
+table | Profit-sharing plan | Pension plan
+- The sponsor promises | 5% of salary each year | A benefit in retirement
+- An 8% loss falls on | __The participants__ | The sponsor
+- Obligation in the plan's statements | __None__ | Yes
+[phone]
+table | Profit sharing | Pension
+- The promise | 5% of salary | A benefit later
+- A loss falls on | __Participants__ | The sponsor
+- Obligation | __None__ | Reported
+```
+
 </MultipleChoice>
 
 ---
@@ -101,6 +116,17 @@ The Kodiak Corp. Pension Plan, a defined benefit plan, presents its accumulated 
   > The sponsor's funded status under ASC 715 belongs in the sponsor's own financial statements. The plan's statements report on the plan as a separate entity.
 
 A defined benefit plan presents its accumulated plan benefit information as of either the beginning or the end of the plan year, and the end is preferred. If it uses the beginning, it must also present a statement of net assets as of that date and a statement of changes in net assets for the preceding year. Kodiak therefore adds net assets at January 1, Year 3 (the end of Year 2) and the changes in net assets for Year 2, so its net assets and its obligation can be compared at the same date.
+
+```drawing
+id: FIG-BAR-01436
+# Benefits at the start of the year need net assets to match
+text: A timeline. A period: Changes in Year 2: added. A period: Changes in Year 3. January 1, Year 3: Benefits, and net assets added. December 31, Year 3: Net assets.
+timeline 0..2
+- span green 0..1 Changes in Year 2: added
+- span gray 1..2 Changes in Year 3
+- 1 w=480 January 1, Year 3 ;; Benefits, and __net assets added__
+- 2 w=340 December 31, Year 3 ;; Net assets
+```
 
 </MultipleChoice>
 
@@ -173,6 +199,28 @@ What amount should the plan report as net assets available for benefits?
 
 Plan investments are generally reported at fair value, with two exceptions in a defined contribution plan: fully benefit-responsive investment contracts at contract value, and participant loans as notes receivable at unpaid principal plus accrued interest. Net assets available for benefits are \$8,000,000 + \$1,000,000 + \$305,000 + \$120,000 - \$40,000 = \$9,385,000.
 
+```drawing
+id: FIG-BAR-01437
+# Two items go in at something other than fair value
+text: A running total: Mutual funds, $8,000,000; contract, at contract value, plus $1,000,000; loans, unpaid plus interest, plus $305,000; employer owes, plus $120,000; expenses owed, minus $40,000; net assets, $9,385,000.
+bridge h=380 min=7500000 $
+- (start) Mutual funds | 8000000
+- green Contract, at // contract value | +1000000
+- green Loans, unpaid // plus interest | +305000
+- gray Employer // owes | +120000
+- Expenses // owed | -40000
+- (total) Net assets | 9385000
+small The columns start at $7,500,000.
+[phone]
+table | Amount
+- Mutual funds | $8,000,000
+- Contract, at contract value | 1,000,000
+- Loans, unpaid plus interest | 305,000
+- Employer owes | 120,000
+- Expenses owed | (40,000)
+- (total) Net assets | $9,385,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00808">
@@ -230,6 +278,17 @@ What amount should the plan report as contributions receivable in its December 3
   > This adds the contribution approved in January, Year 3, for Year 3. At December 31, Year 2, Panda had no legal requirement or formal commitment to make it.
 
 Contributions receivable are amounts due to the plan at the reporting date under legal or contractual requirements or formal commitments. The board's December resolution is a formal commitment, and the withheld participant contributions are owed to the plan: \$400,000 + \$60,000 = \$460,000. Accrued pension cost under ASC 715 does not by itself support a receivable, and the Year 3 contribution was neither required nor committed at year-end.
+
+```drawing
+id: FIG-BAR-01438
+# The commitment has to exist by December 31
+text: A timeline. December 10: Board approves $400,000. December 31: The plan is owed $460,000. January 5: $60,000 from December pay arrives. January 20: Board approves $300,000: too late.
+timeline 10..56
+- 10 w=340 December 10 ;; Board approves $400,000
+- 31 w=340 __December 31__ ;; The plan is owed $460,000
+- 36 ^ w=420 January 5 ;; $60,000 from December pay arrives
+- 51 w=340 January 20 ;; Board approves $300,000: too late
+```
 
 </MultipleChoice>
 
@@ -325,6 +384,23 @@ At December 31, Year 2, the Grizzly Inc. Pension Plan's custodian, which reports
 
 A plan records purchases and sales of investments on the trade date. Adjusting the custodian's settlement-date figure: \$9,800,000 - \$200,000 + \$150,000 = \$9,750,000. The plan also reports a \$200,000 receivable for securities sold and a \$150,000 liability due to the broker for securities purchased, so its net assets are the same as on the settlement-date basis, but its investments are not.
 
+```drawing
+id: FIG-BAR-01439
+# The trade date changes the lines, not the total
+text: A table. Investments, Settlement date: $9,800,000; Trade date: $9,750,000. Due from the sale of bonds, Settlement date: 0; Trade date: 200,000. Owed for the stocks, Settlement date: 0; Trade date: (150,000). Together, Settlement date: $9,800,000; Trade date: $9,800,000.
+table December 31, Year 2 | Settlement date | Trade date
+- Investments | $9,800,000 | __$9,750,000__
+- Due from the sale of bonds | 0 | 200,000
+- Owed for the stocks | 0 | (150,000)
+- (total) Together | $9,800,000 | $9,800,000
+[phone]
+table | Settlement | Trade
+- Investments | $9,800,000 | __$9,750,000__
+- Bonds sold | 0 | 200,000
+- Stocks bought | 0 | (150,000)
+- (total) Together | $9,800,000 | $9,800,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00812">
@@ -341,6 +417,16 @@ The Kodiak Corp. 401(k) Plan, a defined contribution plan, bought and sold mutua
   > The level in the fair value hierarchy does not matter. Even Level 1 investments are recorded on the trade date unless both conditions for the exception are met.
 
 Plans record purchases and sales of securities on the trade date. Settlement-date accounting for trades that settle after the reporting date is acceptable only if the fair value of the securities does not change significantly from the trade date to the reporting date and the trades do not significantly affect the composition of the plan's assets. Small trades in securities whose prices barely moved meet both conditions.
+
+```drawing
+id: FIG-BAR-01440
+# Settlement date is allowed only past two tests
+text: Questions in order. Have prices moved much since the trade date? If yes: Trade date. Do the trades change the mix of assets much? If yes: Trade date. At the end: Settlement date is acceptable.
+fork
+- Have prices moved much since the trade date? | Yes > Trade date
+- Do the trades change the mix of assets much? | Yes > Trade date
+- (end) Settlement date is acceptable
+```
 
 </MultipleChoice>
 
@@ -380,6 +466,25 @@ What amount should the plan report as net appreciation in fair value of investme
   > This adds the \$200,000 of interest and dividends. They are investment income, but they are reported on their own lines, apart from net appreciation.
 
 Net appreciation in fair value combines the realized gains and losses on investments sold during the year with the unrealized gains and losses on investments still held, and plans generally report it as one line: \$150,000 + \$400,000 - \$100,000 = \$450,000. Interest and dividends are separate additions, so total investment income is \$450,000 + \$200,000 = \$650,000.
+
+```drawing
+id: FIG-BAR-01441
+# Sold or still held, the change in value is one line
+text: Investment income: $650,000: Net appreciation: $450,000; Sold during the year: Up $150,000; Still held: Up $400,000, down $100,000; Interest and dividends: $200,000.
+tree
+- Investment income ;; $650,000
+  - __Net appreciation__ ;; $450,000
+    - Sold during the year ;; Up $150,000
+    - Still held ;; Up $400,000, down $100,000
+  - Interest and dividends ;; $200,000
+[phone]
+table Investments | Change in value
+- Sold in the year | $150,000
+- Held, and up | 400,000
+- Held, and down | (100,000)
+- (total) Net appreciation | __$450,000__
+small Interest and dividends of $200,000 are a line of their own.
+```
 
 </MultipleChoice>
 
@@ -519,6 +624,21 @@ Based on the plan's own financial statements, what is the plan's funded status a
 
 The actuarial present value of accumulated plan benefits is the total of the three categories: \$11,000,000 + \$9,500,000 + \$2,000,000 = \$22,500,000. Comparing it with net assets available for benefits at the same date, December 31, Year 3, gives the funded status: \$24,000,000 - \$22,500,000, an overfunding of \$1,500,000. The projected benefit obligation belongs to the sponsor's own pension accounting, not to the plan's statements.
 
+```drawing
+id: FIG-BAR-01442
+# The larger obligation belongs to Panda, not to the plan
+text: Bars to compare. The plan's net assets: $22,500,000 and $1,500,000 (overfunded). Accumulated plan benefits: $22,500,000: $11,000,000 (being paid), $9,500,000 (other vested) and $2,000,000 (nonvested). In Panda's own statements, with future raises: $26,000,000.
+stack max=26000000 The plan's net assets
+- gray 22500000 $22,500,000
+- green 1500000 $1,500,000 ;; Overfunded
+stack max=26000000 Accumulated plan benefits: $22,500,000
+- gray 11000000 $11,000,000 ;; Being paid
+- gray 9500000 $9,500,000 ;; Other vested
+- gray 2000000 $2,000,000 ;; Nonvested
+stack max=26000000 In Panda's own statements, with future raises
+- (hatch) 26000000 $26,000,000
+```
+
 </MultipleChoice>
 
 ### Example: Statement of Changes in Accumulated Plan Benefits {/* #example-statement-of-changes-in-accumulated-plan-benefits */}
@@ -592,6 +712,30 @@ During Year 3, the plan also raised its discount rate assumption, which changed 
   > This leaves out the benefits paid. Paying benefits settles part of the obligation, so it reduces accumulated plan benefits as well as net assets.
 
 The statement of changes in accumulated plan benefits reconciles the obligation from the beginning of the year to the end: \$40,000,000 + \$2,400,000 + \$2,800,000 + \$600,000 - \$1,200,000 - \$3,200,000 = \$41,400,000. Contributions and investment returns belong to the statement of changes in net assets available for benefits. Comparing the ending amounts of the two shows the plan's funded status.
+
+```drawing
+id: FIG-BAR-01443
+# A higher discount rate takes $1,200,000 off the promise
+text: A running total: January 1, $40,000,000; new benefits, plus $2,400,000; interest, plus $2,800,000; amendment, plus $600,000; higher rate, minus $1,200,000; benefits paid, minus $3,200,000; December 31, $41,400,000.
+bridge h=380 min=38000000 $
+- (start) January 1 | 40000000
+- gray New // benefits | +2400000
+- gray Interest | +2800000
+- gray Amendment | +600000
+- green Higher // rate | -1200000
+- Benefits // paid | -3200000
+- (total) December 31 | 41400000
+small The columns start at $38,000,000.
+[phone]
+table | Amount
+- January 1 | $40,000,000
+- New benefits | 2,400,000
+- Interest | 2,800,000
+- Amendment | 600,000
+- Higher rate | (1,200,000)
+- Benefits paid | (3,200,000)
+- (total) December 31 | $41,400,000
+```
 
 </MultipleChoice>
 
@@ -692,6 +836,29 @@ What amount should the plan report as net assets available for benefits at Decem
 
 Contributions of \$4,400,000, rollovers of \$250,000, and investment results of \$600,000 less \$1,100,000 of net depreciation give additions of \$4,150,000. Deductions are benefits of \$2,700,000 and administrative expenses of \$120,000, or \$2,820,000. Net assets are \$19,300,000 + \$4,150,000 - \$2,820,000 = \$20,630,000. The new loans and the repayments only change the mix of the plan's assets between investments and notes receivable from participants.
 
+```drawing
+id: FIG-BAR-01444
+# A poor year for investments, but the plan still grew
+text: A running total: January 1, $19,300,000; contributions and rollovers, plus $4,650,000; investments, a net loss, minus $500,000; benefits paid, minus $2,700,000; expenses, minus $120,000; December 31, $20,630,000. Loans and repayments stay inside the plan.
+bridge h=380 min=18000000 $
+- (start) January 1 | 19300000
+- Contributions // and rollovers | +4650000
+- Investments, // a net loss | -500000
+- Benefits // paid | -2700000
+- Expenses | -120000
+- (total) December 31 | 20630000
+small The columns start at $18,000,000. Loans and repayments stay inside the plan.
+[phone]
+table | Amount
+- January 1 | $19,300,000
+- Contributions and rollovers | 4,650,000
+- Investments, a net loss | (500,000)
+- Benefits paid | (2,700,000)
+- Expenses | (120,000)
+- (total) December 31 | $20,630,000
+small Loans and repayments stay inside the plan.
+```
+
 </MultipleChoice>
 
 ### Participant Loans in Default {/* #participant-loans-in-default */}
@@ -765,6 +932,16 @@ In Year 3, three participants leave Grizzly Inc. and close their accounts in its
 
 Participants are always fully vested in their own contributions, and these participants are also vested in \$110,000 of employer contributions, so the plan pays them \$360,000, a deduction for benefits paid. The \$40,000 nonvested balance is forfeited. Forfeited money does not leave the plan, so it is neither an addition nor a deduction: it stays in net assets until it is used to reduce Grizzly's contributions. Net assets fall by \$360,000.
 
+```drawing
+id: FIG-BAR-01445
+# The forfeited $40,000 never leaves the plan
+text: A bar. The three accounts: $400,000: $250,000 (their own money: paid out), $110,000 (vested: paid out) and $40,000 (stays).
+stack max=400000 The three accounts: $400,000
+- gray 250000 $250,000 ;; Their own money: paid out
+- gray 110000 $110,000 ;; Vested: paid out
+- green 40000 $40,000 ;; Stays
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00820">
@@ -781,6 +958,15 @@ Under its 401(k) plan's formula, Kodiak Corp.'s matching contribution for Year 3
   > This grosses up both sides: it reports the full match as an employer contribution and the forfeitures applied as a deduction. Only the \$1,410,000 Kodiak paid is an addition, and applying forfeitures is not a deduction.
 
 When forfeitures reduce the employer's contribution, the plan reports as employer contributions only the amount the employer pays in, \$1,410,000. The \$90,000 of forfeitures was already part of net assets, and applying it to the Year 3 match only moves it from unallocated forfeitures into participants' accounts, so it has no effect on net assets. The participants' \$3,200,000 of contributions is a separate addition and does not affect either answer.
+
+```drawing
+id: FIG-BAR-01446
+# Only the money that Kodiak sends is a contribution
+text: A bar. The $1,500,000 match for Year 3: $1,410,000 (new money from Kodiak) and $90,000 (already there).
+stack max=1500000 The $1,500,000 match for Year 3
+- green 1410000 $1,410,000 ;; New money from Kodiak
+- gray 90000 $90,000 ;; Already there
+```
 
 </MultipleChoice>
 
@@ -940,6 +1126,19 @@ The Grizzly Inc. Pension Plan had employer contributions receivable of \$150,000
 
 Plan statements are prepared on the accrual basis, so employer contributions for the year are the amounts that became due to the plan during the year, whether or not they were paid. The \$150,000 collected in Year 2 was a Year 1 addition, recognized as a receivable at December 31, Year 1, and the \$200,000 receivable at December 31, Year 2, is a Year 2 addition: \$1,000,000 - \$150,000 + \$200,000 = \$1,050,000.
 
+```drawing
+id: FIG-BAR-01447
+# Each year gets its own contributions, whenever they are paid
+text: Bars to compare. Received in Year 2: $1,000,000: $150,000 (Year 1's) and $850,000 (Year 2's). Contributions of Year 2: $1,050,000: $850,000 (received) and $200,000 (still owed).
+stack max=1200000 Received in Year 2: $1,000,000
+- dark 150000 $150,000 ;; Year 1's
+- green 850000 $850,000 ;; Year 2's
+stack max=1200000 Contributions of Year 2: $1,050,000
+- (hatch) 150000
+- green 850000 $850,000 ;; Received
+- green 200000 $200,000 ;; Still owed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00825">
@@ -967,6 +1166,29 @@ At December 31, Year 3, the plan's only assets other than investments are employ
   > This adds back the liabilities but does not subtract the other assets. Receivables and cash are part of total assets, but they are not investments.
 
 The statement of changes gives ending net assets: \$18,000,000 + (\$700,000 + \$1,300,000 + \$1,500,000) - (\$2,200,000 + \$100,000) = \$19,200,000. The statement of net assets must agree with it: total assets less liabilities of \$200,000 equal \$19,200,000, so total assets are \$19,400,000. Subtracting the \$400,000 of other assets leaves investments of \$19,000,000. Accumulated plan benefits are not a liability on this statement and do not enter the calculation.
+
+```drawing
+id: FIG-BAR-01448
+# From last January's net assets to December's investments
+text: A running total: Net assets, January 1, $18,000,000; additions, plus $3,500,000; deductions, minus $2,300,000; owed to others, plus $200,000; other assets, minus $400,000; investments, $19,000,000. Net assets on December 31 are $19,200,000.
+bridge h=380 min=17000000 $
+- (start) Net assets, // January 1 | 18000000
+- Additions | +3500000
+- Deductions | -2300000
+- Owed to // others | +200000
+- Other // assets | -400000
+- (total) Investments | 19000000
+small The columns start at $17,000,000. Net assets on December 31 are $19,200,000.
+[phone]
+table | Amount
+- Net assets, January 1 | $18,000,000
+- Additions | 3,500,000
+- Deductions | (2,300,000)
+- Owed to others | 200,000
+- Other assets | (400,000)
+- (total) Investments | $19,000,000
+small Net assets on December 31 are $19,200,000.
+```
 
 </MultipleChoice>
 
@@ -996,6 +1218,19 @@ What is the plan's funded status at December 31, Year 3?
   > This adds the increase in net assets but ignores the increase in accumulated plan benefits. The obligation also changed during the year.
 
 Net assets changed by \$2,000,000 + \$2,600,000 - \$2,400,000 - \$200,000 = \$2,000,000. Accumulated plan benefits changed by \$1,500,000 + \$1,700,000 + \$300,000 - \$2,400,000 = \$1,100,000. The funded status is \$1,000,000 + \$2,000,000 - \$1,100,000 = \$1,900,000 overfunded. Benefits paid reduce both amounts equally, so they do not change the funded status.
+
+```drawing
+id: FIG-BAR-01449
+# Benefits paid come off both sides
+text: A table. Added in the year, Net assets: $4,600,000; Benefits promised: $3,200,000. Amendment, Benefits promised: 300,000. Benefits paid, Net assets: (2,400,000); Benefits promised: (2,400,000). Expenses, Net assets: (200,000). Increase, Net assets: $2,000,000; Benefits promised: $1,100,000. The $1,000,000 lead grows by the $900,000 between them.
+table Year 3 | Net assets | Benefits promised
+- Added in the year | $4,600,000 | $3,200,000
+- Amendment | | 300,000
+- Benefits paid | __(2,400,000)__ | __(2,400,000)__
+- Expenses | (200,000) |
+- (total) Increase | $2,000,000 | $1,100,000
+small The $1,000,000 lead grows by the $900,000 between them.
+```
 
 </MultipleChoice>
 
@@ -1027,6 +1262,22 @@ What amount should the plan report as total additions for Year 3?
   > Contributions of \$4,300,000, rollovers of \$200,000, \$30,000 of interest on notes receivable from participants, and investment income of \$1,300,000 (dividends and net appreciation).
 
 Additions are \$3,000,000 + \$1,300,000 + \$200,000 + \$30,000 + \$400,000 + \$900,000 = \$5,830,000. New loans only move money from investments to notes receivable, and transfers between investment options only change how participants' accounts are invested, so neither is an addition. Benefits paid are a deduction.
+
+```drawing
+id: FIG-BAR-01450
+# Only what comes from outside is an addition
+text: Comes in: $5,830,000: Contributions, $4,300,000; Rollovers, $200,000; Interest, dividends, and gains, $1,330,000. Moves around inside: New loans, $250,000; Switches between funds, $600,000. Goes out: Benefits paid, $2,000,000.
+buckets
+- Comes in: $5,830,000
+  - Contributions, $4,300,000
+  - Rollovers, $200,000
+  - Interest, dividends, // and gains, $1,330,000
+- Moves around inside
+  - New loans, $250,000
+  - Switches between // funds, $600,000
+- Goes out
+  - Benefits paid, // $2,000,000
+```
 
 </MultipleChoice>
 
