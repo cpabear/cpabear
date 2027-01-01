@@ -255,7 +255,7 @@ text: A running total: Open invoices, $110,000; no contact on file, minus $11,00
 bridge h=360 $
 - (start) Open // invoices | 110000
 - No contact // on file | -11000
-- Grizzly's // counted twice | +75000
+- Customer 102's // counted twice | +75000
 - (total) The query's // total | 174000
 [phone]
 table | Amount
