@@ -153,6 +153,17 @@ Honeycomb & Hollow LLP audits Panda Industries, a nonissuer. The lead engagement
 
 Covered members are the attest engagement team; individuals in a position to influence the engagement; partners and managers who provide at least 10 hours of nonattest services to the client in a fiscal year; partners in the office where the lead attest engagement partner primarily practices; the firm itself, including its employee benefit plans; and entities any of them can control. The 401(k) plan is one of the firm's employee benefit plans, so it is covered. The Denver manager, the Chicago staff accountant, and the Chicago manager each fall just outside a category: the office rule reaches partners, the nonattest rule reaches partners and managers, and the 10-hour threshold was not met.
 
+```drawing
+id: FIG-AUD-01619
+# Each rule stops at a different rank
+text: A table. A place on the audit team, Partner: Yes; Manager: Yes; Staff: Yes. 10 hours of nonattest services, Partner: Yes; Manager: Yes; Staff: No. The lead partner's office, Partner: Yes; Manager: No; Staff: No. The firm and its benefit plans are always covered.
+table Covered because of | Partner | Manager | Staff
+- A place on the audit team | Yes | Yes | Yes
+- 10 hours of nonattest services | Yes | Yes | No
+- The lead partner's office | Yes | No | No
+small The firm and its benefit plans are always covered.
+```
+
 </MultipleChoice>
 
 ## The Period of the Professional Engagement {/* #the-period-of-the-professional-engagement */}
@@ -173,6 +184,20 @@ For its first audit of Grizzly Industries, a nonissuer, covering calendar Year 2
   > The report date is the earliest the period can end, not when it begins. Holding the shares at any time during the period impairs independence, however few there are.
 
 A direct financial interest of a covered member in an attest client impairs independence no matter how small, so the immateriality of the shares does not matter. For financial interests, the relevant time is the period of the professional engagement, which begins when the member signs an initial engagement letter or begins the attest work, whichever comes first. The firm began planning on August 20, Year 2, before the letter was signed on September 3, so the partner must have sold the shares before August 20. A holding sold before that date does not impair independence, even though Grizzly's Year 2 financial statements cover the months he held it.
+
+```drawing
+id: FIG-AUD-01620
+# The first work starts the period, not the letter
+text: A timeline. August 20: Planning begins. September 3: Letter signed. March 15: Report. A period: He may still own stock. A period: No stock at all.
+timeline 0..16.5 pad=0
+- year gray 0..12 Year 2
+- year gray 12..16.5 Year 3
+- 7.6 w=330 __August 20__ ;; Planning begins
+- 8.3 ^ w=330 September 3 ;; Letter signed
+- 14.5 w=300 March 15 ;; Report
+- span gray 0..7.6 He may still own stock
+- span green 7.6..16.5 No stock at all
+```
 
 </MultipleChoice>
 
@@ -258,6 +283,18 @@ Bear Co., a nonissuer, asks its auditor to value intangible assets from a busine
 
 Under the interpretation on appraisal, valuation, and actuarial services, independence is impaired when the results of the service, individually or in the aggregate, would be material to the financial statements and the service involves a significant degree of subjectivity. Valuations of intangible assets acquired in a business combination are subjective. None of the three is material alone, but together they come to \$300,000 + \$450,000 + \$250,000 = \$1,000,000, more than the \$600,000 materiality. Both tests are met, so performing the valuations would impair independence even with Bear's CFO overseeing them.
 
+```drawing
+id: FIG-AUD-01621
+# Three small values add up to a material one
+text: Bars to compare. The three valuations together: $1,000,000: $300,000, $450,000 and $250,000. Materiality: $600,000.
+stack max=1000000 The three valuations together: $1,000,000
+- green 300000 $300,000
+- green 450000 $450,000
+- green 250000 $250,000
+stack max=1000000 Materiality
+- gray 600000 $600,000
+```
+
 </MultipleChoice>
 
 ## Fees {/* #fees */}
@@ -320,6 +357,16 @@ The auditor of Panda Industries, a nonissuer, finds an apparent violation of env
   > Withdrawal is one possible further action, but it does not end the firm's duty of confidentiality, so it does not make the disclosure permissible.
 
 Under the NOCLAR interpretations, a member in public practice who becomes aware of actual or suspected noncompliance with laws and regulations obtains an understanding of the matter, discusses it with the appropriate level of management and communicates it, as appropriate, to those charged with governance, and then decides whether further action is needed, such as disclosure to an authority when law or regulation requires it, or withdrawal. The interpretations do not override the Confidential Client Information Rule. With no legal basis for the report, the firm may disclose the matter to the agency only with Panda's specific consent.
+
+```drawing
+id: FIG-AUD-01622
+# Only Panda can open this door
+text: Questions in order. Does a law require or permit it? If yes: Report it. Does Panda consent? If no: Keep it confidential. At the end: Report it.
+stairs
+- Does a law require // or permit it? | Yes > Report it
+- Does Panda // consent? | No > __Keep it confidential__
+- (end) Report it
+```
 
 </MultipleChoice>
 
