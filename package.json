@@ -27,10 +27,7 @@
     "keep-ask-ai-answers": "npm run keep-ask-ai-answers -w @cpabear/web --"
   },
   "devDependencies": {
-    "wrangler": "^4.169.1"
-  },
-  "overrides": {
-    "mermaid": "^11.17.2"
+    "wrangler": "^4.177.0"
   },
   "engines": {
     "node": ">=22.0"

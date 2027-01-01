@@ -21,8 +21,7 @@
  */
 import { readdirSync, readFileSync, rmSync } from "node:fs";
 import path from "node:path";
-import createJiti from "jiti";
-import type { CustomRecord, PagefindIndex } from "pagefind";
+import { close, createIndex, type CustomRecord, type PagefindIndex } from "pagefind";
 import {
   APP_CATALOG_FILE,
   APP_CONTENT_DIR,
@@ -49,12 +48,6 @@ const OUT = path.join(BUILD, SEARCH_DIR);
 /** The files an index may keep its records in. One for each question or card
  *  would be thousands, and Cloudflare counts every file of the site. */
 const MAX_FILES = 300;
-
-// Pagefind is an ES module alone, which jiti, which runs this script, finds
-// only when asked to.
-const { close, createIndex } = createJiti(__filename, { esmResolve: true })(
-  "pagefind",
-) as typeof import("pagefind");
 
 const read = <T>(...file: string[]): T =>
   JSON.parse(readFileSync(path.join(...file), "utf8")) as T;

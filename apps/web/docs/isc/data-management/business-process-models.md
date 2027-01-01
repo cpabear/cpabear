@@ -104,8 +104,6 @@ flowchart TB
     G --> H[\"Buyer<br/>resolves"/]
     H --> C
     F --> I(("A"))
-    classDef plain fill:transparent
-    class A,B,G plain
 ```
 
 <Picture name="invoice-keying-clerk" />
@@ -458,6 +456,7 @@ timeline 0..3
 
 ```mermaid
 %% FIG-ISC-00066
+%%{init: {"flowchart": {"rankSpacing": 20, "padding": 10}}}%%
 flowchart LR
     V["Vendor"]
     subgraph POLAR["Polar Inc."]
@@ -478,10 +477,6 @@ flowchart LR
     T4 --> T2
     classDef endEvent stroke-width:3px
     class E endEvent
-    style POLAR fill:transparent
-    style CLERK fill:transparent
-    style ERP fill:transparent
-    style BUYER fill:transparent
 ```
 
 <Picture name="swim-lanes" />

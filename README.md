@@ -100,7 +100,7 @@ AI coding agents should read [AGENTS.md](AGENTS.md) before making changes; most 
 
 ## Maintenance Notes
 
-- **Mermaid is pinned to version 11** through `overrides` in the root `package.json`. Mermaid 12 left many diagrams blank after a switch between light and dark mode. Before removing the pin, check that every diagram still renders in both modes.
+- **Mermaid's look is ours, not its default.** `docusaurus.config.ts` sets the font, the curve, and the sizes, and `custom.css` sets the colors through Mermaid's `--mermaid-*` variables. A new major version may rename these or lay diagrams out another way (13 did both), so after one, look at every diagram in both color modes, at a desktop's width and a phone's. `/admin/figures` lists them all.
 - **Moved pages** need no redirect while the book is in development. After launch, each will need a 301 rule in `static/_redirects` so old links keep working. Until then the file has only comments, and `retired-refs.json` is empty.
 - **The version is a date.** The footer shows the date of the commit the site was built from, which on `main` is the latest merge, and each chapter shows when it last changed. Notable changes go on the What's new page (`src/pages/whats-new.md`). See "Versioning" in [AGENTS.md](AGENTS.md).
 

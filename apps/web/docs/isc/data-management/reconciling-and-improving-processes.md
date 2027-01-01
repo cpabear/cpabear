@@ -593,11 +593,7 @@ flowchart TB
     A4 -->|Yes| M1
     M1 --> M2
     A4 -->|No| M2
-    classDef plain fill:transparent
-    class A1,A2,M3 plain
-    style PUR fill:transparent
-    style AP fill:transparent
-    style MGT fill:transparent
+    MGT@{ titlePosition: bottom-center }
 ```
 
 <MultipleChoice id="MCQ-ISC-00324">
@@ -775,18 +771,13 @@ flowchart TB
     end
     VM --> C1
     PR --> C2
-    G1 -->|No| X1
-    X1 --> C2
     G2 -->|Yes| M1
     M1 --> C3
     G2 -->|No| C3
     C3 --> M2
-    classDef plain fill:transparent
-    class I0 plain
-    style PUR fill:transparent
-    style ERP fill:transparent
-    style APC fill:transparent
-    style APR fill:transparent
+    G1 -->|No| X1
+    X1 --> C2
+    APC@{ titlePosition: bottom-center }
 ```
 
 <Picture name="straight-through-invoice" />

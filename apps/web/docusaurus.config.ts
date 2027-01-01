@@ -341,13 +341,24 @@ const config: Config = {
     // (backgroundColor "#fef925") and dark text (textColor "#1c1e21"), and
     // isCloseable; custom.css and src/theme/AnnouncementBar keep its styles.
     mermaid: {
-      theme: { light: "neutral", dark: "dark" },
+      // One theme for both color modes: every color is a CSS variable that
+      // src/css/custom.css sets, so a switch of modes recolors the diagrams
+      // without drawing them again.
+      theme: { light: "neutral", dark: "neutral" },
       options: {
         themeVariables: {
           // The body serif. Mermaid sizes nodes by measuring labels in this
-          // font, so it must match the CSS (src/css/custom.css).
+          // font, so it is set here rather than in the CSS.
           fontFamily:
             '"Source Serif 4", Georgia, Cambria, "Times New Roman", serif',
+        },
+        flowchart: {
+          // Curved lines, labels up to 220px wide before they wrap, and
+          // nodes as narrow as their labels (Mermaid 13's own defaults are
+          // right angles, 120px, and at least 120px).
+          curve: "basis",
+          wrappingWidth: 220,
+          minNodeWidth: 0,
         },
       },
     },

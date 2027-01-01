@@ -121,7 +121,7 @@ The clipboards on `/practice` (`src/components/Practice/Clipboard.tsx`) share th
 
 #### Diagram fills
 
-Mermaid diagrams use transparent nodes with 1px borders in the text color. To mark a node, fill it with one of these, the same in both modes, with dark label text:
+Mermaid diagrams use transparent nodes with 1px borders in the text color, lines in `#666` (`#d3d3d3` in dark mode, `--cpab-diagram-line`), and the borders of groups in `#707070` (white at 25% in dark mode, `--cpab-diagram-group`). To mark a node, fill it with one of these, the same in both modes, with dark label text:
 
 | Meaning | Fill |
 |---|---|
