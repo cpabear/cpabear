@@ -12,8 +12,10 @@ credits, is asked for it. A draft can be rendered too, as a video with no voice.
 Its times are guesses, so its captions go beside it in videos/build/ instead.
 
 ISC has a voice of Mistral's, Voxtral's Rob, and needs an API key in
-MISTRAL_API_KEY. The other sections have one of ElevenLabs's, and need one in
-ELEVENLABS_API_KEY. See videos/README.md for the script's format and for the setup.
+MISTRAL_API_KEY. MOSS-TTS-2.0-Pro-Preview voices (Brendon, Gillian) need one in
+MOSS_TTS_API_KEY (or MOSS_API_KEY). The other sections have one of ElevenLabs's,
+and need one in ELEVENLABS_API_KEY. See videos/README.md for the script's format
+and for the setup.
 """
 
 import base64
@@ -54,6 +56,19 @@ ROB_PACE = 0.062  # seconds a character, for a draft
 PRICE = 13  # dollars for a million characters, in December 2026
 ASK_AT = 900_000  # characters sent in all, a little under $12: ask the project's owner before going past it
 SENT = KEPT.parent / "voxtral-characters.txt"  # how many were in each request
+
+# MOSS-TTS-2.0-Pro-Preview voices, from MOSS AI
+MOSS_VOICES = {
+    "Brendon": "4bcd6ea2-e8b8-479b-ab2d-d982c83fdc74",  # "Brendon - Casual, Professional and Kind", American English
+    "Gillian": "f7f1fc2e-048b-40cc-8f01-e7d5e33658d2",  # "Gillian - Clear, Confident and Calm", American English
+}
+MOSS_MODEL = "moss-tts-2.0-pro-preview-2026-12-15"  # pinned snapshot
+MOSS_SETTINGS = {"language": "English", "text_normalization_mode": "basic"}
+MOSS_FORMAT = "mp3"
+MOSS_PACE = 0.06  # seconds a character, for a draft
+MOSS_PRICE = 3  # dollars for a million characters (~CNY 0.20 / 10K characters)
+MOSS_ASK_AT = 4_000_000  # characters sent in all, about $12: ask the project's owner before going past it
+MOSS_SENT = KEPT.parent / "moss-characters.txt"  # how many were in each request
 
 TITLE = 4.6  # how long the title card shows, with the opening music
 LEAD_IN = 5.85  # when the voice begins: the music fades out on the first slide before it
@@ -105,6 +120,17 @@ ROB_SOUNDS = {
     "AUD": ["ɔ", "d"], "REG": ["ɹ", "ɛ", "g"], "columnar": ["k", "ə", "l", "ʌ", "m", "n", "ɚ"], "Columnar": ["k", "ə", "l", "ʌ", "m", "n", "ɚ"],
     "waff": ["w", "æ", "f"],
     "ay": ["eɪ"],  # what is left of "birthday" in ISC 8.3
+}
+# Pronunciations sent to MOSS-TTS-2.0-Pro-Preview as strict Pro IPA (primary stress, syllable dots, ɹ/ɡ, no length marks).
+# Keyed on the ASCII spoken words produced by moss_says() so align.py still aligns plain English letters.
+MOSS_IPA = {
+    "gap": "/ˈɡæp/", "Cecil": "/ˈsi.səl/", "makers": "/ˈmeɪ.kəɹz/",
+    "fazbee": "/ˈfæz.bi/", "gazbee": "/ˈɡæz.bi/", "sars": "/ˈsɑɹz/",
+    "awed": "/ˈɔd/", "reg": "/ˈɹɛɡ/",
+    "oh-peb": "/ˈoʊ.pɛb/", "so-fer": "/ˈsoʊ.fəɹ/", "whack": "/ˈwæk/",
+    "sim": "/ˈsɪm/", "see-so": "/ˈsi.soʊ/", "co-bit": "/ˈkoʊ.bɪt/", "a-rissa": "/əˈɹɪs.ə/",
+    "columnar": "/kəˈlʌm.nəɹ/", "escheat": "/ɪsˈtʃit/", "pro rata": "/ˈpɹoʊ/ /ˈɹeɪ.tə/",
+    "router": "/ˈɹaʊ.təɹ/", "lien": "/ˈlin/",
 }
 # Short forms that start with A. In any other run of letters, such as "A D M Z" for "a DMZ", the A is a word.
 WITH_A = {"AI", "AP", "AR", "ACL", "AES", "API", "APT", "ATC", "AICPA"}
@@ -215,6 +241,11 @@ def rob_says(text: str, early: bool = False) -> str:
     for short, said in ROB_SPOKEN.items():
         text = re.sub(rf"(?<![\w.-]){re.escape(short)}(?![\w-])", said, text)
     return text.replace("..", ".")  # a sentence that ends with U.S.
+
+
+def moss_says(text: str, early: bool = False) -> str:
+    """The same, as MOSS should align it: plain ASCII words for align.py, preserving a sentence-ending period after Inc."""
+    return say(re.sub(r"\bInc\.(?=\s*$)", "Ink.", text), early)
 
 
 def unsure(text: str) -> list[str]:
@@ -458,11 +489,82 @@ class Rob(Voice):
         return np.frombuffer(subprocess.run(pipe, input=saved["audio"].tobytes(), capture_output=True, check=True).stdout, np.float32)
 
 
+class Moss(Voice):
+    """MOSS-TTS-2.0-Pro-Preview voices (Brendon, Gillian). MOSS sends no times with
+    the voice, so align.py finds them against the ASCII spoken text while MOSS gets
+    strict Pro IPA overrides with basic text normalization."""
+
+    pace, say = MOSS_PACE, staticmethod(moss_says)
+
+    def __init__(self, draft: bool, name: str):
+        super().__init__(draft)
+        self.name, self.voice_id = name, MOSS_VOICES[name]
+
+    def ipa(self, text: str) -> str:
+        for word in sorted(MOSS_IPA, key=len, reverse=True):
+            text = re.sub(rf"(?<![\w.-]){re.escape(word)}(?![\w-])", MOSS_IPA[word], text, flags=re.I)
+        return text
+
+    def file(self, text: str) -> Path:
+        key = hashlib.sha256(json.dumps([self.voice_id, MOSS_MODEL, MOSS_SETTINGS, MOSS_FORMAT, self.ipa(text)]).encode()).hexdigest()[:24]
+        return KEPT / f"{key}.npz"
+
+    def afford(self, missing: list[str]):
+        """Stops before the characters sent in all pass MOSS_ASK_AT."""
+        need = sum(len(self.ipa(t)) for t in missing)
+        sent = sum(map(int, MOSS_SENT.read_text().split())) if MOSS_SENT.exists() else 0
+        if need + sent > MOSS_ASK_AT:
+            raise SystemExit(f"nothing was voiced: {sent:,} characters were sent before, and {need:,} more would pass {MOSS_ASK_AT:,}; ask before raising MOSS_ASK_AT")
+        print(f"MOSS ({self.name}): {need:,} characters, about ${need * MOSS_PRICE / 1e6:.2f}, after {sent:,} before")
+
+    def ask(self, text: str):
+        import align
+
+        came = self.file(text).with_suffix(f".{MOSS_FORMAT}")  # kept as soon as it comes, in case the timing is cut short
+        if not came.exists():
+            self.fetch(text, came)
+        decode = ["ffmpeg", "-v", "error", "-i", str(came), "-ar", str(RATE), "-ac", "1", "-f", "f32le", "-"]
+        audio = np.frombuffer(subprocess.run(decode, capture_output=True, check=True).stdout, np.float32)
+        starts, ends, faint = align.times(audio, RATE, text)
+        if faint:
+            print(f"listen: these words are faint in {text[:40]!r}: {', '.join(f'{word} at {at}s' for word, at in faint)}")
+        part = self.file(text).with_suffix(f".{os.getpid()}.npz")
+        np.savez(part, audio=audio, starts=starts, ends=ends)
+        part.replace(self.file(text))
+        came.unlink()
+
+    def fetch(self, text: str, to: Path):
+        """Voices a passage via MOSS API, and counts its characters."""
+        spoken = self.ipa(text)
+        body = {"model": MOSS_MODEL, "input": spoken, "voice_id": self.voice_id, "response_format": MOSS_FORMAT, "delivery_method": "audio", **MOSS_SETTINGS}
+        api_key = os.environ.get("MOSS_TTS_API_KEY") or os.environ["MOSS_API_KEY"]
+        headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json", "User-Agent": "cpabear-videos"}
+        for tries in range(6):
+            try:
+                with urllib.request.urlopen(urllib.request.Request("https://api.moss.cn/v1/audio/speech", json.dumps(body).encode(), headers), timeout=180) as answer:
+                    audio = answer.read()
+                break
+            except urllib.error.HTTPError as error:
+                if error.code not in (429, 500, 502, 503, 504) or tries == 5:
+                    raise SystemExit(f"MOSS refused ({error.code}): {error.read().decode(errors='replace')[:300]}")
+            except (urllib.error.URLError, TimeoutError) as error:
+                if tries == 5:
+                    raise SystemExit(f"MOSS did not answer: {error}")
+            time.sleep(4 * 2**tries)
+        KEPT.mkdir(parents=True, exist_ok=True)
+        with MOSS_SENT.open("a") as ledger:
+            ledger.write(f"{len(spoken)}\n")
+        part = to.with_suffix(f".{os.getpid()}.part")
+        part.write_bytes(audio)
+        part.replace(to)
+
+
 def voice_of(folder: Path, draft: bool) -> Voice:
-    """The voice of a video: the one its script names (`voice: Rob` or `voice: Lauren`), or its section's."""
+    """The voice of a video: the one its script names (`voice: Rob`, `Lauren`, `Brendon`, or `Gillian`), or its section's."""
     top = (folder / "script.md").read_text(encoding="utf-8").split("\n---", 1)[0]
     named = re.search(r"^voice: *(\w+)", top, re.M)
-    voice = {"Rob": Rob, "Lauren": Voice}[named[1] if named else "Rob" if folder.resolve().parent.name == "isc" else "Lauren"](draft)
+    name = named[1] if named else "Rob" if folder.resolve().parent.name == "isc" else "Lauren"
+    voice = Moss(draft, name) if name in MOSS_VOICES else {"Rob": Rob, "Lauren": Voice}[name](draft)
     if re.search(r"^years: *as recorded$", top, re.M):  # it was voiced before year() took a year with a comma after it
         voice.say = partial(voice.say, early=True)
     return voice
