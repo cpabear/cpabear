@@ -292,50 +292,70 @@ This section orients the reader. It explains what the government-wide statements
 
 The financial summary presents **condensed information from the government-wide statements**, comparing the current year with the prior year for both governmental and business-type activities. GASB 103 lists the elements to include where applicable. From the statement of net position: total assets (separating capital assets from other assets), deferred outflows, total liabilities (separating long-term liabilities from other liabilities), deferred inflows, and net position by component. From the statement of activities: program revenues by major source, general revenues by major source, total revenues, program expenses at least by function, total expenses, contributions to endowments, transfers, unusual or infrequent items, and beginning net position, change in net position, and ending net position.
 
-**Condensed Statement of Net Position (Panda City)**
+```statement
+Panda City
+Condensed Statement of Net Position
 
-| | Governmental: Current Year | Governmental: Prior Year | Business-Type: Current Year | Business-Type: Prior Year |
-|---|---:|---:|---:|---:|
-| Current and other assets | \$17,800,000 | \$17,100,000 | \$6,300,000 | \$5,500,000 |
-| Capital assets (net) | 85,000,000 | 82,000,000 | 32,000,000 | 30,500,000 |
-| **Total assets** | **102,800,000** | **99,100,000** | **38,300,000** | **36,000,000** |
-| Deferred outflows of resources | 2,200,000 | 1,900,000 | 400,000 | 350,000 |
-| Long-term liabilities | 42,500,000 | 40,000,000 | 15,200,000 | 14,500,000 |
-| Other liabilities | 3,500,000 | 3,200,000 | 1,200,000 | 1,100,000 |
-| **Total liabilities** | **46,000,000** | **43,200,000** | **16,400,000** | **15,600,000** |
-| Deferred inflows of resources | 3,000,000 | 2,800,000 | 200,000 | 150,000 |
-| Net investment in capital assets | 42,500,000 | 41,000,000 | 16,800,000 | 16,000,000 |
-| Restricted | 5,500,000 | 5,200,000 | 1,200,000 | 1,100,000 |
-| Unrestricted | 8,000,000 | 8,800,000 | 4,100,000 | 3,500,000 |
-| **Total net position** | **\$56,000,000** | **\$55,000,000** | **\$22,100,000** | **\$20,600,000** |
+| Governmental, current year | Governmental, prior year | Business-type, current year | Business-type, prior year
+Current and other assets | $17,800,000 | $17,100,000 | $6,300,000 | $5,500,000
+Capital assets (net) | 85,000,000 | 82,000,000 | 32,000,000 | 30,500,000
+---
+Total assets | 102,800,000 | 99,100,000 | 38,300,000 | 36,000,000
 
-**Condensed Statement of Activities (Panda City)**
+Deferred outflows of resources | 2,200,000 | 1,900,000 | 400,000 | 350,000
 
-| | Governmental: Current Year | Governmental: Prior Year | Business-Type: Current Year | Business-Type: Prior Year |
-|---|---:|---:|---:|---:|
-| **Program revenues:** | | | | |
-| &emsp;Charges for services | \$3,200,000 | \$3,000,000 | \$5,900,000 | \$5,600,000 |
-| &emsp;Operating grants and contributions | 1,800,000 | 1,700,000 | 0 | 0 |
-| &emsp;Capital grants and contributions | 2,500,000 | 2,000,000 | 1,000,000 | 800,000 |
-| **General revenues:** | | | | |
-| &emsp;Property taxes | 10,500,000 | 10,000,000 | 0 | 0 |
-| &emsp;Sales taxes | 4,800,000 | 4,500,000 | 0 | 0 |
-| &emsp;Other | 900,000 | 850,000 | 200,000 | 180,000 |
-| **Total revenues** | **23,700,000** | **22,050,000** | **7,100,000** | **6,580,000** |
-| **Program expenses:** | | | | |
-| &emsp;General government | 4,400,000 | 4,300,000 | | |
-| &emsp;Public safety | 9,200,000 | 8,500,000 | | |
-| &emsp;Public works | 5,400,000 | 5,500,000 | | |
-| &emsp;Culture and recreation | 2,000,000 | 2,000,000 | | |
-| &emsp;Interest on long-term debt | 1,200,000 | 1,200,000 | | |
-| &emsp;Water utility | | | 4,600,000 | 4,400,000 |
-| &emsp;Parking facilities | | | 1,500,000 | 1,500,000 |
-| **Total expenses** | **22,200,000** | **21,500,000** | **6,100,000** | **5,900,000** |
-| Excess before transfers | 1,500,000 | 550,000 | 1,000,000 | 680,000 |
-| Transfers | (500,000) | (400,000) | 500,000 | 400,000 |
-| **Change in net position** | **1,000,000** | **150,000** | **1,500,000** | **1,080,000** |
-| Net position, beginning | 55,000,000 | 54,850,000 | 20,600,000 | 19,520,000 |
-| **Net position, ending** | **\$56,000,000** | **\$55,000,000** | **\$22,100,000** | **\$20,600,000** |
+Long-term liabilities | 42,500,000 | 40,000,000 | 15,200,000 | 14,500,000
+Other liabilities | 3,500,000 | 3,200,000 | 1,200,000 | 1,100,000
+---
+Total liabilities | 46,000,000 | 43,200,000 | 16,400,000 | 15,600,000
+
+Deferred inflows of resources | 3,000,000 | 2,800,000 | 200,000 | 150,000
+
+Net investment in capital assets | 42,500,000 | 41,000,000 | 16,800,000 | 16,000,000
+Restricted | 5,500,000 | 5,200,000 | 1,200,000 | 1,100,000
+Unrestricted | 8,000,000 | 8,800,000 | 4,100,000 | 3,500,000
+---
+Total net position | $56,000,000 | $55,000,000 | $22,100,000 | $20,600,000
+===
+```
+
+```statement
+Panda City
+Condensed Statement of Activities
+
+| Governmental, current year | Governmental, prior year | Business-type, current year | Business-type, prior year
+Program revenues:
+  Charges for services | $3,200,000 | $3,000,000 | $5,900,000 | $5,600,000
+  Operating grants and contributions | 1,800,000 | 1,700,000 | - | -
+  Capital grants and contributions | 2,500,000 | 2,000,000 | 1,000,000 | 800,000
+
+General revenues:
+  Property taxes | 10,500,000 | 10,000,000 | - | -
+  Sales taxes | 4,800,000 | 4,500,000 | - | -
+  Other | 900,000 | 850,000 | 200,000 | 180,000
+---
+    Total revenues | 23,700,000 | 22,050,000 | 7,100,000 | 6,580,000
+
+Program expenses:
+  General government | 4,400,000 | 4,300,000 | |
+  Public safety | 9,200,000 | 8,500,000 | |
+  Public works | 5,400,000 | 5,500,000 | |
+  Culture and recreation | 2,000,000 | 2,000,000 | |
+  Interest on long-term debt | 1,200,000 | 1,200,000 | |
+  Water utility | | | 4,600,000 | 4,400,000
+  Parking facilities | | | 1,500,000 | 1,500,000
+| --- | --- | --- | ---
+    Total expenses | 22,200,000 | 21,500,000 | 6,100,000 | 5,900,000
+
+Excess before transfers | 1,500,000 | 550,000 | 1,000,000 | 680,000
+Transfers | (500,000) | (400,000) | 500,000 | 400,000
+---
+Change in net position | 1,000,000 | 150,000 | 1,500,000 | 1,080,000
+Net position, beginning | 55,000,000 | 54,850,000 | 20,600,000 | 19,520,000
+---
+Net position, ending | $56,000,000 | $55,000,000 | $22,100,000 | $20,600,000
+===
+```
 
 ```drawing
 # Panda City's revenues pulled ahead of its expenses

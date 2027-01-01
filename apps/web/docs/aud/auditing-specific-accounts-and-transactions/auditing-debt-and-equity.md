@@ -83,10 +83,10 @@ A covenant violation can change the balance sheet. When a borrower violates a co
 ```drawing
 # After a covenant violation, is long-term debt current?
 text: Three questions after a covenant violation. Can the lender demand repayment? If not, the debt stays noncurrent. Has the lender waived that right for more than a year from the balance sheet date? If so, the debt stays noncurrent. Will the violation probably be cured within a grace period? If so, the debt stays noncurrent. Otherwise, the debt is current.
-flow
+fork
 - Can the lender demand repayment? | No > Noncurrent
 - Has it waived that right for more than a year from the balance sheet date? | Yes > Noncurrent
-- Will the violation probably be cured // within a grace period? | Yes > Noncurrent
+- Will the violation probably be cured within a grace period? | Yes > Noncurrent
 - (end) Current
 ```
 

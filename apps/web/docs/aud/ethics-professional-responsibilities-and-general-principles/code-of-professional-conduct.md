@@ -104,7 +104,7 @@ The order matters. If a specific rule or interpretation addresses the situation,
 # The AICPA's framework, one question at a time
 text: If a specific rule addresses the situation, follow it, and no safeguard changes that. If none does, go on if the threat is at an acceptable level, or if a safeguard can bring it down to one. If no safeguard can, decline or end the service.
 slide: aud/2.1/steps
-flow
+fork
 - Does a specific rule address it? | Yes > Follow the rule ;; No safeguard changes it
 - Is the threat at an acceptable level? | Yes > Go on
 - Can a safeguard bring it down? | Yes > Apply it, and go on
@@ -1172,7 +1172,7 @@ Contingent fees can hide behind hourly wording. EY audited Cintas, a uniform ren
 # When does the AICPA allow a contingent fee?
 text: Under the AICPA's Code, a contingent fee is never allowed if the firm audits or reviews the client, or does an examination of prospective financial information or a compilation for third parties with no independence disclosure. It is never allowed for a tax return or a refund claim either. For any other client and any other work, it is allowed.
 slide: aud/2.3/share/5
-flow
+fork
 - Does the firm audit or review the client? | Yes > Never
 - Is it for a tax return or a refund claim? | Yes > Never
 - (end) Allowed

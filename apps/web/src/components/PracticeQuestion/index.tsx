@@ -4,8 +4,8 @@ import React, {
   type ReactElement,
   type ReactNode,
 } from "react";
-import { ChevronDown } from "lucide-react";
 import AskAIButton from "@site/src/components/AskAI/AskAIButton";
+import Solution from "@site/src/components/Solution";
 import styles from "./styles.module.css";
 
 /**
@@ -14,10 +14,6 @@ import styles from "./styles.module.css";
  * questions as a numbered list and the answers in one :::tip[Answers] block,
  * and plugins/remark-practice-answers.ts pairs them at build time, passing
  * the answer as a child `div` marked `data-practice="answer"`.
- *
- * The toggle is a native <details>, so it works before the page's scripts
- * load, and the answer is in the page for search and for a reader's
- * browser to find.
  */
 
 type AnswerProps = { "data-practice"?: string; children?: ReactNode };
@@ -72,16 +68,7 @@ export default function PracticeQuestion({
         ) : null}
       </div>
       <div className={styles.text}>{question}</div>
-      {answer ? (
-        <details className={styles.answer}>
-          <summary className={styles.toggle}>
-            <span className={styles.show}>Show answer</span>
-            <span className={styles.hide}>Hide answer</span>
-            <ChevronDown className={styles.chevron} aria-hidden />
-          </summary>
-          <div className={styles.answerText}>{answer.props.children}</div>
-        </details>
-      ) : null}
+      {answer ? <Solution>{answer.props.children}</Solution> : null}
     </div>
   );
 }

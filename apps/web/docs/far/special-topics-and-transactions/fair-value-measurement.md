@@ -693,10 +693,10 @@ A measurement is classified **in its entirety** at the **lowest level input that
 ```drawing
 # Two questions find the level
 text: Two questions, in order. Is it an unadjusted price, quoted for the identical item in an active market? If so, it is Level 1. Can every significant input be observed? If so, it is Level 2. Otherwise, it is Level 3.
-flow
-- Is it an unadjusted price for the // identical item in an active market? | Yes > **Level 1**
-- Can every significant input // be observed in a market? | Yes > **Level 2**
-- (end) **Level 3**
+fork
+- Is it an unadjusted price for the identical item in an active market? | Yes > Level 1
+- Can every significant input be observed in a market? | Yes > Level 2
+- (end) Level 3
 ```
 
 | Scenario | Level |

@@ -166,13 +166,20 @@ The year's total income tax is not reported as one amount. **Intraperiod tax all
 
 Polar Co. has pretax income from continuing operations of \$800,000 and a pretax loss from discontinued operations of \$100,000. The tax rate is 21%, and there are no other differences. The year's total tax is \$700,000 × 21% = \$147,000. Continuing operations bear \$800,000 × 21% = \$168,000, and the discontinued operations carry a \$21,000 tax benefit:
 
-| Line | Amount |
-|---|--:|
-| Income from continuing operations before income taxes | \$800,000 |
-| Income tax expense | (168,000) |
-| Income from continuing operations | 632,000 |
-| Loss from discontinued operations, net of tax benefit of \$21,000 | (79,000) |
-| Net income | \$553,000 |
+```statement
+Polar Co.
+Income Statement (Partial)
+
+| Amount
+Income from continuing operations before income taxes | $800,000
+Income tax expense | 168,000
+---
+Income from continuing operations | 632,000
+Loss from discontinued operations, net of tax benefit of $21,000 | (79,000)
+---
+Net income | $553,000
+===
+```
 
 OCI works the same way. When Polar's available-for-sale debt securities rise \$40,000 in fair value, the gain is reported in OCI and will be taxed only when the securities are sold, so Polar records an \$8,400 deferred tax liability with the offset in OCI, not in income tax expense:
 
@@ -558,7 +565,11 @@ Dr. Deferred tax liability[l]  28,000
 
 <Picture name="government" />
 
-The federal rate really did fall from 35% to 21%, in a law enacted on December 22, 2017. The new rate started in 2018, but companies with calendar years recorded its effect in 2017, and the direction depended on what they had. Berkshire Hathaway had large deferred tax liabilities, and the lower rate gave it a tax benefit of about \$29.6 billion ([Form 10-K for 2017](https://www.sec.gov/Archives/edgar/data/1067983/000119312518057033/R24.htm)). Citigroup had large deferred tax assets, and remeasuring them under the new law cost it \$12.4 billion. That was the largest part of a \$22.6 billion charge. On top of the year's other taxes, the charge turned income of \$22.8 billion before taxes into a net loss of \$6.8 billion ([annual report for 2017](https://www.citigroup.com/rcs/citigpa/storage/public/ar17_en.pdf)).
+The federal rate really did fall from 35% to 21%, in a law enacted on December 22, 2017. The new rate started in 2018, but companies with calendar years recorded its effect in 2017, and the direction depended on what they had.
+
+Berkshire Hathaway had large deferred tax liabilities, and the lower rate gave it a tax benefit of about \$29.6 billion ([Form 10-K for 2017](https://www.sec.gov/Archives/edgar/data/1067983/000119312518057033/R24.htm)).
+
+Citigroup had large deferred tax assets, and remeasuring them under the new law cost it \$12.4 billion. That was the largest part of a \$22.6 billion charge. On top of the year's other taxes, the charge turned income of \$22.8 billion before taxes into a net loss of \$6.8 billion ([annual report for 2017](https://www.citigroup.com/rcs/citigpa/storage/public/ar17_en.pdf)).
 
 </RealExample>
 

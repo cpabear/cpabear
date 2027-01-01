@@ -219,11 +219,18 @@ Dr. Net assets with donor restrictions[e] 90,000
 
 So a year that brings in \$90,000 of cash has only \$19,483 of revenue. The usual mistake is to record the \$90,000 as a contribution again when it arrives:
 
-| Statement of activities, Year 2 | Without donor restrictions | With donor restrictions | Total |
-|---|---:|---:|---:|
-| Contributions (one year of the discount) | \$0 | \$19,483 | \$19,483 |
-| Net assets released from restrictions | 90,000 | (90,000) | 0 |
-| **Change in net assets, before expenses** | **\$90,000** | **(\$70,517)** | **\$19,483** |
+```statement
+Bear Haven
+Statement of Activities (Partial)
+Year Ended December 31, Year 2
+
+| Without donor restrictions | With donor restrictions | Total
+Contributions (one year of the discount) | - | $19,483 | $19,483
+Net assets released from restrictions | $90,000 | (90,000) | -
+---
+Change in net assets, before expenses | $90,000 | $(70,517) | $19,483
+===
+```
 
 The same three things happen every year until nothing is left. The balance of net assets with donor restrictions equals the net receivable on every December 31, and the revenue of the six years adds up to the cash:
 

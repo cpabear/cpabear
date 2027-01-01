@@ -85,14 +85,21 @@ Current assets are expected to be **converted to cash, sold, or consumed within 
 
 Bear Co.'s current assets section looks like this:
 
-| Bear Co. Current Assets | Dec. 31 |
-|---|---:|
-| Cash and cash equivalents | \$85,000 |
-| Short-term investments | 40,000 |
-| Accounts receivable, net of \$12,000 allowance | 188,000 |
-| Inventories | 220,000 |
-| Prepaid expenses | 15,000 |
-| **Total current assets** | **\$548,000** |
+```statement
+Bear Co.
+Balance Sheet (Partial)
+December 31
+
+| Amount
+Current assets:
+  Cash and cash equivalents | $85,000
+  Short-term investments | 40,000
+  Accounts receivable, net of $12,000 allowance | 188,000
+  Inventories | 220,000
+  Prepaid expenses | 15,000
+---
+    Total current assets | $548,000
+```
 
 Cash that is restricted for a long-term purpose is **not** a current asset. A **sinking fund** set aside to retire bonds in five years is a noncurrent investment, even though it holds cash.
 
@@ -206,12 +213,17 @@ Of the \$90,000 rent prepayment, \$30,000 expired in Year 2, \$30,000 covers Yea
 
 **Property, plant, and equipment (PP&E)** is reported at cost less accumulated depreciation. Land is not depreciated. Companies usually present PP&E by major class, with the accumulated depreciation shown on the face of the statement or in the notes:
 
-| Item           |            Cost |    Accum. Depr. |             Net |
-| -------------- | --------------: | --------------: | --------------: |
-| Land           |       \$200,000 |             N/A |       \$200,000 |
-| Buildings      |         800,000 |       (240,000) |         560,000 |
-| Equipment      |         350,000 |       (105,000) |         245,000 |
-| **Total PP&E** | **\$1,350,000** | **(\$345,000)** | **\$1,005,000** |
+```statement
+Property, plant, and equipment
+
+| Cost | Accumulated depreciation | Net
+Land | $200,000 | - | $200,000
+Buildings | 800,000 | $(240,000) | 560,000
+Equipment | 350,000 | (105,000) | 245,000
+---
+Total | $1,350,000 | $(345,000) | $1,005,000
+===
+```
 
 **Intangible assets** lack physical substance but provide future benefits. Finite-lived intangibles, such as patents, copyrights, and customer lists, are amortized and reported net of accumulated amortization. Indefinite-lived intangibles, such as a trademark the company expects to keep renewing, are not amortized but are tested for impairment at least annually. **Goodwill** is reported separately. Public business entities do not amortize it; private companies and not-for-profit entities may elect to amortize it over 10 years or less.
 
@@ -541,15 +553,22 @@ Stockholders' equity is the residual interest in assets after deducting liabilit
 | **Treasury stock** | Cost of shares reacquired by the entity, deducted from equity |
 | **Noncontrolling interest** | Equity in consolidated subsidiaries not owned by the parent, shown separately from the parent's equity |
 
-| Grizzly Inc. Stockholders' Equity | Dec. 31 |
-|---|---:|
-| Preferred stock, \$100 par, 1,000 shares issued | \$100,000 |
-| Common stock, \$1 par, 50,000 shares issued | 50,000 |
-| Additional paid-in capital | 600,000 |
-| Retained earnings | 425,000 |
-| Accumulated other comprehensive income | 18,000 |
-| Less: Treasury stock (2,000 shares at cost) | (30,000) |
-| **Total stockholders' equity** | **\$1,163,000** |
+```statement
+Grizzly Inc.
+Balance Sheet (Partial)
+December 31
+
+| Amount
+Stockholders' equity:
+  Preferred stock, $100 par, 1,000 shares issued | $100,000
+  Common stock, $1 par, 50,000 shares issued | 50,000
+  Additional paid-in capital | 600,000
+  Retained earnings | 425,000
+  Accumulated other comprehensive income | 18,000
+  Less: Treasury stock (2,000 shares at cost) | (30,000)
+---
+    Total stockholders' equity | $1,163,000
+```
 
 Treasury stock is subtracted, not added, and the number of shares authorized, issued, and outstanding is disclosed for each class of stock.
 
@@ -1114,8 +1133,7 @@ Sloth Security reports the following balances at December 31:
 
 **Required:** (a) Calculate total current assets. (b) Calculate working capital. (c) Calculate total stockholders' equity.
 
-<details>
-<summary>Solution</summary>
+<Solution>
 
 **(a) Total current assets:**
 
@@ -1138,7 +1156,7 @@ Working capital = \$414,000 - \$107,000 = **\$307,000**
 
 If the bonds were instead due in eight months, they would move to current liabilities, and working capital would become a deficit of \$93,000 (\$414,000 - \$507,000).
 
-</details>
+</Solution>
 
 ## Review Questions {/* #review-questions */}
 

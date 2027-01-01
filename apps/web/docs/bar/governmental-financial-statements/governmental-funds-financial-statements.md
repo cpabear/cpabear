@@ -446,29 +446,42 @@ GASB 54 has no separate classification for stabilization arrangements. A stabili
 
 ### Example: Bear City Governmental Funds Balance Sheet {/* #example-bear-city-governmental-funds-balance-sheet */}
 
-| | General Fund | Debt Service Fund | Capital Projects Fund | Nonmajor Funds | Total |
-|---|---:|---:|---:|---:|---:|
-| **Assets** | | | | | |
-| Cash and investments | \$4,800,000 | \$1,200,000 | \$3,500,000 | \$950,000 | \$10,450,000 |
-| Property taxes receivable | 1,600,000 | 400,000 | 0 | 200,000 | 2,200,000 |
-| Due from other funds | 300,000 | 0 | 0 | 0 | 300,000 |
-| Inventories | 150,000 | 0 | 0 | 0 | 150,000 |
-| **Total assets** | **\$6,850,000** | **\$1,600,000** | **\$3,500,000** | **\$1,150,000** | **\$13,100,000** |
-| **Liabilities** | | | | | |
-| Accounts payable | \$620,000 | 0 | \$800,000 | \$90,000 | \$1,510,000 |
-| Due to other funds | 0 | 0 | 0 | 300,000 | 300,000 |
-| Unearned revenue | 200,000 | 0 | 0 | 50,000 | 250,000 |
-| **Total liabilities** | **820,000** | **0** | **800,000** | **440,000** | **2,060,000** |
-| **Deferred inflows of resources** | | | | | |
-| Unavailable revenue (property taxes) | 400,000 | 100,000 | 0 | 50,000 | 550,000 |
-| **Fund balances** | | | | | |
-| Nonspendable | 150,000 | 0 | 0 | 0 | 150,000 |
-| Restricted | 0 | 1,500,000 | 2,700,000 | 500,000 | 4,700,000 |
-| Committed | 800,000 | 0 | 0 | 160,000 | 960,000 |
-| Assigned | 500,000 | 0 | 0 | 0 | 500,000 |
-| Unassigned | 4,180,000 | 0 | 0 | 0 | 4,180,000 |
-| **Total fund balances** | **5,630,000** | **1,500,000** | **2,700,000** | **660,000** | **10,490,000** |
-| **Total liabilities, deferred inflows, and fund balances** | **\$6,850,000** | **\$1,600,000** | **\$3,500,000** | **\$1,150,000** | **\$13,100,000** |
+```statement
+Bear City Governmental Funds
+Balance Sheet
+
+| General fund | Debt service fund | Capital projects fund | Nonmajor funds | Total
+Assets:
+  Cash and investments | $4,800,000 | $1,200,000 | $3,500,000 | $950,000 | $10,450,000
+  Property taxes receivable | 1,600,000 | 400,000 | - | 200,000 | 2,200,000
+  Due from other funds | 300,000 | - | - | - | 300,000
+  Inventories | 150,000 | - | - | - | 150,000
+---
+    Total assets | $6,850,000 | $1,600,000 | $3,500,000 | $1,150,000 | $13,100,000
+===
+
+Liabilities:
+  Accounts payable | $620,000 | - | $800,000 | $90,000 | $1,510,000
+  Due to other funds | - | - | - | 300,000 | 300,000
+  Unearned revenue | 200,000 | - | - | 50,000 | 250,000
+---
+    Total liabilities | 820,000 | - | 800,000 | 440,000 | 2,060,000
+
+Deferred inflows of resources:
+  Unavailable revenue (property taxes) | 400,000 | 100,000 | - | 50,000 | 550,000
+
+Fund balances:
+  Nonspendable | 150,000 | - | - | - | 150,000
+  Restricted | - | 1,500,000 | 2,700,000 | 500,000 | 4,700,000
+  Committed | 800,000 | - | - | 160,000 | 960,000
+  Assigned | 500,000 | - | - | - | 500,000
+  Unassigned | 4,180,000 | - | - | - | 4,180,000
+---
+    Total fund balances | 5,630,000 | 1,500,000 | 2,700,000 | 660,000 | 10,490,000
+---
+Total liabilities, deferred inflows, and fund balances | $6,850,000 | $1,600,000 | $3,500,000 | $1,150,000 | $13,100,000
+===
+```
 
 <MultipleChoice id="MCQ-BAR-00867">
 
@@ -575,36 +588,49 @@ The debt service fund's expenditures are the principal and interest it paid, \$1
 
 ### Example: Bear City Statement of Revenues, Expenditures, and Changes in Fund Balances {/* #example-bear-city-statement-of-revenues-expenditures-and-changes-in-fund-balances */}
 
-| | General Fund | Debt Service Fund | Capital Projects Fund | Nonmajor Funds | Total |
-|---|---:|---:|---:|---:|---:|
-| **Revenues:** | | | | | |
-| Property taxes | \$8,200,000 | \$2,100,000 | 0 | \$600,000 | \$10,900,000 |
-| Sales taxes | 3,400,000 | 0 | 0 | 0 | 3,400,000 |
-| Licenses and permits | 450,000 | 0 | 0 | 80,000 | 530,000 |
-| Intergovernmental | 1,800,000 | 0 | \$2,500,000 | 400,000 | 4,700,000 |
-| Charges for services | 900,000 | 0 | 0 | 150,000 | 1,050,000 |
-| Investment earnings | 180,000 | 50,000 | 120,000 | 30,000 | 380,000 |
-| **Total revenues** | **14,930,000** | **2,150,000** | **2,620,000** | **1,260,000** | **20,960,000** |
-| **Expenditures:** | | | | | |
-| Current: | | | | | |
-| &emsp;General government | 3,200,000 | 0 | 0 | 200,000 | 3,400,000 |
-| &emsp;Public safety | 5,800,000 | 0 | 0 | 300,000 | 6,100,000 |
-| &emsp;Public works | 2,400,000 | 0 | 0 | 500,000 | 2,900,000 |
-| &emsp;Culture and recreation | 1,100,000 | 0 | 0 | 180,000 | 1,280,000 |
-| Debt service: | | | | | |
-| &emsp;Principal | 0 | 1,800,000 | 0 | 0 | 1,800,000 |
-| &emsp;Interest | 0 | 950,000 | 0 | 0 | 950,000 |
-| Capital outlay | 600,000 | 0 | 4,200,000 | 0 | 4,800,000 |
-| **Total expenditures** | **13,100,000** | **2,750,000** | **4,200,000** | **1,180,000** | **21,230,000** |
-| **Excess (deficiency) of revenues over expenditures** | **1,830,000** | **(600,000)** | **(1,580,000)** | **80,000** | **(270,000)** |
-| **Other financing sources (uses):** | | | | | |
-| Transfers in | 0 | 700,000 | 500,000 | 0 | 1,200,000 |
-| Transfers out | (1,200,000) | 0 | 0 | 0 | (1,200,000) |
-| Bond proceeds | 0 | 0 | 3,000,000 | 0 | 3,000,000 |
-| **Total other financing sources (uses)** | **(1,200,000)** | **700,000** | **3,500,000** | **0** | **3,000,000** |
-| **Net change in fund balances** | **630,000** | **100,000** | **1,920,000** | **80,000** | **2,730,000** |
-| Fund balances, beginning | 5,000,000 | 1,400,000 | 780,000 | 580,000 | 7,760,000 |
-| **Fund balances, ending** | **\$5,630,000** | **\$1,500,000** | **\$2,700,000** | **\$660,000** | **\$10,490,000** |
+```statement
+Bear City Governmental Funds
+Statement of Revenues, Expenditures, and Changes in Fund Balances
+
+| General fund | Debt service fund | Capital projects fund | Nonmajor funds | Total
+Revenues:
+  Property taxes | $8,200,000 | $2,100,000 | - | $600,000 | $10,900,000
+  Sales taxes | 3,400,000 | - | - | - | 3,400,000
+  Licenses and permits | 450,000 | - | - | 80,000 | 530,000
+  Intergovernmental | 1,800,000 | - | 2,500,000 | 400,000 | 4,700,000
+  Charges for services | 900,000 | - | - | 150,000 | 1,050,000
+  Investment earnings | 180,000 | 50,000 | 120,000 | 30,000 | 380,000
+---
+    Total revenues | 14,930,000 | 2,150,000 | 2,620,000 | 1,260,000 | 20,960,000
+
+Expenditures:
+  Current:
+    General government | 3,200,000 | - | - | 200,000 | 3,400,000
+    Public safety | 5,800,000 | - | - | 300,000 | 6,100,000
+    Public works | 2,400,000 | - | - | 500,000 | 2,900,000
+    Culture and recreation | 1,100,000 | - | - | 180,000 | 1,280,000
+  Debt service:
+    Principal | - | 1,800,000 | - | - | 1,800,000
+    Interest | - | 950,000 | - | - | 950,000
+  Capital outlay | 600,000 | - | 4,200,000 | - | 4,800,000
+---
+    Total expenditures | 13,100,000 | 2,750,000 | 4,200,000 | 1,180,000 | 21,230,000
+---
+Excess (deficiency) of revenues over expenditures | 1,830,000 | (600,000) | (1,580,000) | 80,000 | (270,000)
+
+Other financing sources (uses):
+  Transfers in | - | 700,000 | 500,000 | - | 1,200,000
+  Transfers out | (1,200,000) | - | - | - | (1,200,000)
+  Bond proceeds | - | - | 3,000,000 | - | 3,000,000
+---
+    Total other financing sources (uses) | (1,200,000) | 700,000 | 3,500,000 | - | 3,000,000
+---
+Net change in fund balances | 630,000 | 100,000 | 1,920,000 | 80,000 | 2,730,000
+Fund balances, beginning | 5,000,000 | 1,400,000 | 780,000 | 580,000 | 7,760,000
+---
+Fund balances, ending | $5,630,000 | $1,500,000 | $2,700,000 | $660,000 | $10,490,000
+===
+```
 
 The ending fund balances tie to the balance sheet. Transfers in and out offset to zero in the total column, and the \$3,000,000 of bond proceeds is an other financing source, never revenue.
 
@@ -920,22 +946,26 @@ Because the two sets of statements measure different things, the governmental fu
 | Internal service fund net position | **Add** (included in governmental activities) |
 | Accrued interest on long-term debt | **Subtract** (not recorded in the funds until due) |
 
-**Example: Bear City**
+```statement
+Bear City
+Reconciliation of Fund Balances to Net Position
 
-| | Amount |
-|---|--:|
-| Total fund balances (governmental funds) | \$10,490,000 |
-| Capital assets used in governmental activities | 68,000,000 |
-| Accumulated depreciation | (22,000,000) |
-| Bonds payable | (28,000,000) |
-| Compensated absences | (1,200,000) |
-| Net pension liability | (5,500,000) |
-| Deferred outflows related to pensions | 2,200,000 |
-| Deferred inflows related to pensions | (1,800,000) |
-| Unavailable revenue recognized under full accrual | 550,000 |
-| Internal service fund net position | 1,260,000 |
-| Accrued interest payable | (450,000) |
-| **Net position of governmental activities** | **\$23,550,000** |
+| Amount
+Total fund balances (governmental funds) | $10,490,000
+Capital assets used in governmental activities | 68,000,000
+Accumulated depreciation | (22,000,000)
+Bonds payable | (28,000,000)
+Compensated absences | (1,200,000)
+Net pension liability | (5,500,000)
+Deferred outflows related to pensions | 2,200,000
+Deferred inflows related to pensions | (1,800,000)
+Unavailable revenue recognized under full accrual | 550,000
+Internal service fund net position | 1,260,000
+Accrued interest payable | (450,000)
+---
+Net position of governmental activities | $23,550,000
+===
+```
 
 ```drawing
 # The funds leave out both the buildings and the debt
@@ -1057,29 +1087,43 @@ Grizzly County's general fund reports the following adjusted trial balance at Se
 
 Start with the operating statement, because its result updates fund balance.
 
-| | Amount |
-|---|---:|
-| **Revenues:** | |
-| Property taxes | \$7,500,000 |
-| Sales taxes | 2,800,000 |
-| Charges for services | 620,000 |
-| **Total revenues** | **10,920,000** |
-| **Expenditures:** | |
-| Current: | |
-| &emsp;General government | 2,100,000 |
-| &emsp;Public safety | 4,200,000 |
-| &emsp;Public works | 1,500,000 |
-| &emsp;Culture and recreation | 700,000 |
-| Capital outlay | 350,000 |
-| **Total expenditures** | **8,850,000** |
-| **Excess of revenues over expenditures** | **2,070,000** |
-| **Other financing uses:** | |
-| Transfer out to debt service fund | (800,000) |
-| Transfer out to capital projects fund | (550,000) |
-| **Total other financing uses** | **(1,350,000)** |
-| **Net change in fund balance** | **720,000** |
-| Fund balance, beginning | 2,700,000 |
-| **Fund balance, ending** | **\$3,420,000** |
+```statement
+Grizzly County General Fund
+Statement of Revenues, Expenditures, and Changes in Fund Balance
+Year Ended September 30, 20X7
+
+| Amount
+Revenues:
+  Property taxes | $7,500,000
+  Sales taxes | 2,800,000
+  Charges for services | 620,000
+---
+    Total revenues | 10,920,000
+
+Expenditures:
+  Current:
+    General government | 2,100,000
+    Public safety | 4,200,000
+    Public works | 1,500,000
+    Culture and recreation | 700,000
+  Capital outlay | 350,000
+---
+    Total expenditures | 8,850,000
+---
+Excess of revenues over expenditures | 2,070,000
+
+Other financing uses:
+  Transfer out to debt service fund | (800,000)
+  Transfer out to capital projects fund | (550,000)
+---
+    Total other financing uses | (1,350,000)
+---
+Net change in fund balance | 720,000
+Fund balance, beginning | 2,700,000
+---
+Fund balance, ending | $3,420,000
+===
+```
 
 The closing entry moves the year's activity into fund balance:
 
@@ -1100,26 +1144,40 @@ Dr. Charges for Services[r] 620,000
 
 ### Step 2: Balance Sheet {/* #step-2-balance-sheet */}
 
-| Assets | Amount |
-|---|---:|
-| Cash | \$3,200,000 |
-| Property taxes receivable | 800,000 |
-| Due from special revenue fund | 150,000 |
-| Inventories | 60,000 |
-| **Total assets** | **\$4,210,000** |
+```statement
+Grizzly County General Fund
+Balance Sheet
+September 30, 20X7
 
-| Liabilities, Deferred Inflows, and Fund Balance | Amount |
-|---|---:|
-| Accounts payable | \$420,000 |
-| Due to capital projects fund | 100,000 |
-| Unearned revenue | 90,000 |
-| **Total liabilities** | **610,000** |
-| Deferred inflows: unavailable property taxes | 180,000 |
-| **Fund balance:** | |
-| &emsp;Nonspendable (inventories) | 60,000 |
-| &emsp;Unassigned | 3,360,000 |
-| **Total fund balance** | **3,420,000** |
-| **Total liabilities, deferred inflows, and fund balance** | **\$4,210,000** |
+| Amount
+Assets:
+  Cash | $3,200,000
+  Property taxes receivable | 800,000
+  Due from special revenue fund | 150,000
+  Inventories | 60,000
+---
+    Total assets | $4,210,000
+===
+
+Liabilities:
+  Accounts payable | $420,000
+  Due to capital projects fund | 100,000
+  Unearned revenue | 90,000
+---
+    Total liabilities | 610,000
+
+Deferred inflows of resources:
+  Unavailable property taxes | 180,000
+
+Fund balance:
+  Nonspendable (inventories) | 60,000
+  Unassigned | 3,360,000
+---
+    Total fund balance | 3,420,000
+---
+Total liabilities, deferred inflows, and fund balance | $4,210,000
+===
+```
 
 <Picture name="warehouse" />
 

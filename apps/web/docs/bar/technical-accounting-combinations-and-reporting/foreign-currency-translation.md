@@ -364,18 +364,32 @@ Revenues, expenses, gains, and losses are translated at the rates on the dates t
 
 The year's translation adjustment is a component of OCI, and the cumulative amount sits in AOCI within equity. For Grizzly, the Year 2 amounts that flow into Bear Co.'s consolidated statements are:
 
-| Grizzly's contribution to comprehensive income, Year 2 | Amount |
-| --- | --: |
-| Net income | \$97,600 |
-| Other comprehensive loss: foreign currency translation adjustment | (\$26,000) |
-| **Comprehensive income** | **\$71,600** |
+```statement
+Grizzly Ltd.
+Contribution to Consolidated Comprehensive Income
+Year 2
 
-| Equity attributable to Grizzly in consolidation | Amount |
-| --- | --: |
-| Common stock | \$300,000 |
-| Retained earnings | \$453,000 |
-| AOCI (translation adjustment) | (\$81,000) |
-| **Total** | **\$672,000** |
+| Amount
+Net income | $97,600
+Other comprehensive loss: foreign currency translation adjustment | (26,000)
+---
+Comprehensive income | $71,600
+===
+```
+
+```statement
+Grizzly Ltd.
+Equity in Consolidation
+December 31, Year 2
+
+| Amount
+Common stock | $300,000
+Retained earnings | 453,000
+AOCI (translation adjustment) | (81,000)
+---
+Total | $672,000
+===
+```
 
 The general OCI rules in the FAR [Statement of Comprehensive Income](../../far/financial-statement-presentation/comprehensive-income.md#presenting-comprehensive-income) chapter apply. The adjustment appears in a single continuous statement of comprehensive income or in a separate statement right after the income statement, never only in the statement of changes in equity, and it is shown net of tax or before tax with the tax effect on its own line. Often there is no tax effect, because a parent that intends to reinvest the subsidiary's earnings indefinitely records no deferred taxes on its investment. The notes roll the CTA forward from its beginning to its ending balance, showing the period's adjustment, the taxes allocated to it, and any amounts reclassified into net income. Gains and losses on a hedge of a net investment in a foreign operation join the CTA and are released with it (see [Derivatives and Hedge Accounting](./derivatives-and-hedge-accounting.md#three-kinds-of-hedges)).
 
@@ -429,15 +443,25 @@ When a noncontrolling interest (NCI) owns part of a foreign subsidiary, it bears
 
 Suppose Bear Co. owns 80% of Grizzly instead of 100%, its own operations earn \$500,000 (excluding anything from Grizzly), and there are no intercompany items, goodwill, or fair value adjustments. The NCI's share of Grizzly's net income is 20% × \$97,600 = \$19,520, and its share of the translation loss is 20% × \$26,000 = \$5,200.
 
-| Bear Co. consolidated, Year 2 | Amount |
-| --- | --: |
-| Net income | \$597,600 |
-| Other comprehensive loss: foreign currency translation adjustment | (26,000) |
-| **Comprehensive income** | **\$571,600** |
-| Net income attributable to Bear Co. | \$578,080 |
-| Net income attributable to the NCI | 19,520 |
-| Comprehensive income attributable to Bear Co. | \$557,280 |
-| Comprehensive income attributable to the NCI | 14,320 |
+```statement
+Bear Co. and Subsidiary
+Consolidated Statement of Comprehensive Income (Partial)
+Year 2
+
+| Amount
+Net income | $597,600
+Other comprehensive loss: foreign currency translation adjustment | (26,000)
+---
+Comprehensive income | $571,600
+===
+
+Net income attributable to:
+  Bear Co. | $578,080
+  The NCI | 19,520
+Comprehensive income attributable to:
+  Bear Co. | $557,280
+  The NCI | 14,320
+```
 
 The NCI's comprehensive income is \$19,520 - \$5,200 = \$14,320, which is 20% of Grizzly's \$71,600. Bear Co.'s is \$578,080 - \$20,800 = \$557,280. Note that the full \$26,000 appears in consolidated OCI; the split happens only in the attribution lines below comprehensive income.
 

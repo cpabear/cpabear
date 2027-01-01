@@ -44,10 +44,17 @@ Two questions usually settle which setting it is. The first is whether a governm
 # Two questions usually settle it
 text: Two questions, in order. Does a governmental audit requirement call for a compliance audit? If so, it is a governmental compliance audit under GAAS, GAGAS, and the Uniform Guidance, with an opinion on each major program. Is it only about accounting terms, for a CPA who audits the statements? If so, it is a compliance report in connection with the financial statement audit, with negative assurance. If both answers are no, it is a compliance attestation engagement under the SSAEs, either an examination or agreed-upon procedures.
 slide: aud/15.7/pick
-flow
-- Does a governmental audit requirement call for a compliance audit? | Yes > Compliance audit ;; An opinion on each major program | No
-- Is it only about accounting terms, and does the CPA audit the statements? | Yes > Report with the audit ;; Negative assurance | No
-- (end) Compliance attestation ;; An examination, or agreed-upon procedures
+fork
+- Does a governmental audit requirement call for a compliance audit? | Yes > Compliance audit ;; An opinion on each major program
+- Is it only about accounting terms, and does the CPA audit the statements? | Yes > Report with the audit ;; Negative assurance
+- (end) Compliance attestation
+small An examination, or agreed-upon procedures
+[phone]
+fork
+- Does a governmental audit requirement call for a compliance audit? | Yes > Compliance audit ;; Opinion on each program
+- Is it only about accounting terms, and does the CPA audit the statements? | Yes > Report with the audit ;; Negative assurance
+- (end) Compliance attestation
+small An examination, or agreed-upon procedures
 ```
 
 <MultipleChoice id="MCQ-AUD-01238">

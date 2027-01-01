@@ -5,6 +5,7 @@ import Picture from "@site/src/components/Picture";
 import PracticeQuestion from "@site/src/components/PracticeQuestion";
 import PracticeSet from "@site/src/components/Practice/PracticeSet";
 import RealExample from "@site/src/components/RealExample";
+import Solution from "@site/src/components/Solution";
 
 // Components every chapter can use without an import:
 // <MultipleChoice> (src/components/MultipleChoice) for multiple-choice
@@ -15,7 +16,9 @@ import RealExample from "@site/src/components/RealExample";
 // (src/components/Picture), a picture beside the text, whose file and size
 // come from plugins/remark-pictures.ts; <RealExample>
 // (src/components/RealExample), an example about a real company, whose logos'
-// files and sizes come from plugins/remark-real-examples.ts; and <PracticeSet>
+// files and sizes come from plugins/remark-real-examples.ts; <Solution>
+// (src/components/Solution), the solution of a practice problem, behind a
+// "Show answer" toggle; and <PracticeSet>
 // (src/components/Practice/PracticeSet.tsx), which
 // plugins/remark-practice-set.ts wraps around each practice set.
 export default {
@@ -26,4 +29,5 @@ export default {
   PracticeQuestion,
   PracticeSet,
   RealExample,
+  Solution,
 };

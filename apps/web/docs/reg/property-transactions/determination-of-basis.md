@@ -663,7 +663,11 @@ table | What Polar Co. paid
 
 <Picture name="envelope" />
 
-Goodwill can be most of the price. When Intuit bought Mailchimp in 2021 for \$12.0 billion, \$8.1 billion of that was goodwill, and Intuit's [2022 annual report](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-22-000028/0000896878-22-000028.pdf) says that substantially all of it is deductible for income tax. The same report says that the \$3.9 billion of goodwill from its 2020 purchase of Credit Karma is not deductible. Whether a buyer can amortize goodwill for tax depends on how the deal is set up: in a purchase of a business's assets, like Polar's, the goodwill gets a basis of its own.
+Goodwill can be most of the price. When Intuit bought Mailchimp in 2021 for \$12.0 billion, \$8.1 billion of that was goodwill, and Intuit's [2022 annual report](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-22-000028/0000896878-22-000028.pdf) says that substantially all of it is deductible for income tax.
+
+The same report says that the \$3.9 billion of goodwill from its 2020 purchase of Credit Karma is not deductible.
+
+Whether a buyer can amortize goodwill for tax depends on how the deal is set up: in a purchase of a business's assets, like Polar's, the goodwill gets a basis of its own.
 
 </RealExample>
 

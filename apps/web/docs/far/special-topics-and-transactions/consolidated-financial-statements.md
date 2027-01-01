@@ -647,11 +647,17 @@ Continue the Bear Co. and Polar Co. acquisition from the [Business Combinations]
 
 If consolidated net income is \$500,000, the consolidated income statement ends:
 
-| Line Item | Amount |
-|---|--:|
-| **Consolidated net income** | **\$500,000** |
-| Less: Net income attributable to the noncontrolling interest | (16,800) |
-| **Net income attributable to Bear Co.** | **\$483,200** |
+```statement
+Bear Co. and Subsidiary
+Consolidated Income Statement (Partial)
+
+| Amount
+Consolidated net income | $500,000
+Less: Net income attributable to the noncontrolling interest | 16,800
+---
+Net income attributable to Bear Co. | $483,200
+===
+```
 
 The NCI balance in equity grows by the NCI's share of income and shrinks by dividends paid to the noncontrolling shareholders. Starting from \$160,000 at acquisition, it would be \$176,800 at year-end if Polar paid no dividends. Losses are attributed the same way, even if they drive the NCI balance below zero.
 
@@ -852,30 +858,54 @@ The FAR exam does not stop at preparing consolidation entries from scratch; it a
 
 Suppose Grizzly Inc. acquired 80% of Cub Entertainment on January 1, Year 2, for \$640,000 when the 20% NCI had a fair value of \$160,000. Grizzly uses the cost method in its own books. The acquisition-date entry properly eliminated Cub's January 1 equity (\$620,000) and recorded a \$100,000 equipment fair value step-up (10-year remaining life, straight-line) and \$80,000 of goodwill. At December 31, Year 2, a staff accountant prepares the following **draft** consolidated statements (where Cub reported \$150,000 of separate net income and paid \$30,000 of dividends, and the draft already eliminated an \$80,000 intercompany sale and COGS):
 
-| Draft Consolidated Income Statement (Year 2) | Draft |
-|---|---:|
-| Sales | \$1,500,000 |
-| Cost of goods sold | (860,000) |
-| Operating expenses | (290,000) |
-| Dividend income | 24,000 |
-| **Consolidated net income** | **374,000** |
-| Less: Net income attributable to NCI (20% × \$150,000) | (30,000) |
-| **Net income attributable to Grizzly Inc.** | **\$344,000** |
+```statement
+Grizzly Inc. and Subsidiary
+Consolidated Income Statement (Draft)
+Year Ended December 31, Year 2
 
-| Draft Consolidated Balance Sheet (Dec 31, Year 2) | Draft |
-|---|---:|
-| Cash | \$240,000 |
-| Accounts receivable | 320,000 |
-| Inventory | 410,000 |
-| Equipment, net | 1,150,000 |
-| Goodwill | 80,000 |
-| **Total assets** | **\$2,200,000** |
-| Accounts payable | \$360,000 |
-| Long-term debt | 496,000 |
-| Common stock and APIC (Grizzly) | 500,000 |
-| Retained earnings (Grizzly) | 660,000 |
-| Noncontrolling interest | 184,000 |
-| **Total liabilities and equity** | **\$2,200,000** |
+| Draft
+Sales | $1,500,000
+Cost of goods sold | 860,000
+---
+Gross profit | 640,000
+Operating expenses | 290,000
+---
+Operating income | 350,000
+Dividend income | 24,000
+---
+Consolidated net income | 374,000
+Less: Net income attributable to NCI (20% × $150,000) | 30,000
+---
+Net income attributable to Grizzly Inc. | $344,000
+===
+```
+
+```statement
+Grizzly Inc. and Subsidiary
+Consolidated Balance Sheet (Draft)
+December 31, Year 2
+
+| Draft
+# Assets
+Cash | $240,000
+Accounts receivable | 320,000
+Inventory | 410,000
+Equipment, net | 1,150,000
+Goodwill | 80,000
+---
+Total assets | $2,200,000
+===
+
+# Liabilities and Equity
+Accounts payable | $360,000
+Long-term debt | 496,000
+Common stock and APIC (Grizzly) | 500,000
+Retained earnings (Grizzly) | 660,000
+Noncontrolling interest | 184,000
+---
+Total liabilities and equity | $2,200,000
+===
+```
 
 ### Supporting Schedules Reveal Four Classic Discrepancies {/* #supporting-schedules-reveal-four-classic-discrepancies */}
 
@@ -924,23 +954,54 @@ Dr. Noncontrolling interest[e]         4,000
 
 After posting the four missing eliminations and updating NCI attribution, Cub's adjusted Year 2 net income falls from \$150,000 to \$130,000 (\$150,000 - \$10,000 - \$10,000), so NCI net income drops from \$30,000 to **\$26,000** (20% × \$130,000) and ending NCI drops from \$184,000 to **\$180,000** (\$160,000 + \$26,000 - \$6,000):
 
-| Consolidated Line Item | Draft | Adjustments | Corrected |
-|---|---:|---:|---:|
-| Sales | \$1,500,000 | \$0 | \$1,500,000 |
-| Cost of goods sold | (860,000) | (10,000) | (870,000) |
-| Operating expenses | (290,000) | (10,000) | (300,000) |
-| Dividend income | 24,000 | (24,000) | 0 |
-| **Consolidated net income** | **374,000** | **(44,000)** | **330,000** |
-| Less: Net income attributable to NCI | (30,000) | 4,000 | (26,000) |
-| **Net income attributable to Grizzly Inc.** | **\$344,000** | **(\$40,000)** | **\$304,000** |
-| Accounts receivable | \$320,000 | (\$40,000) | \$280,000 |
-| Inventory | 410,000 | (10,000) | 400,000 |
-| Equipment, net | 1,150,000 | (10,000) | 1,140,000 |
-| **Total assets** | **\$2,200,000** | **(\$60,000)** | **\$2,140,000** |
-| Accounts payable | \$360,000 | (\$40,000) | \$320,000 |
-| Retained earnings (Grizzly) | 660,000 | (16,000) | 644,000 |
-| Noncontrolling interest | 184,000 | (4,000) | 180,000 |
-| **Total liabilities and equity** | **\$2,200,000** | **(\$60,000)** | **\$2,140,000** |
+```statement
+Grizzly Inc. and Subsidiary
+Consolidated Income Statement
+Year Ended December 31, Year 2
+
+| Draft | Adjustments | Corrected
+Sales | $1,500,000 | - | $1,500,000
+Cost of goods sold | 860,000 | $10,000 | 870,000
+---
+Gross profit | 640,000 | (10,000) | 630,000
+Operating expenses | 290,000 | 10,000 | 300,000
+---
+Operating income | 350,000 | (20,000) | 330,000
+Dividend income | 24,000 | (24,000) | -
+---
+Consolidated net income | 374,000 | (44,000) | 330,000
+Less: Net income attributable to NCI | 30,000 | (4,000) | 26,000
+---
+Net income attributable to Grizzly Inc. | $344,000 | $(40,000) | $304,000
+===
+```
+
+```statement
+Grizzly Inc. and Subsidiary
+Consolidated Balance Sheet
+December 31, Year 2
+
+| Draft | Adjustments | Corrected
+# Assets
+Cash | $240,000 | - | $240,000
+Accounts receivable | 320,000 | $(40,000) | 280,000
+Inventory | 410,000 | (10,000) | 400,000
+Equipment, net | 1,150,000 | (10,000) | 1,140,000
+Goodwill | 80,000 | - | 80,000
+---
+Total assets | $2,200,000 | $(60,000) | $2,140,000
+===
+
+# Liabilities and Equity
+Accounts payable | $360,000 | $(40,000) | $320,000
+Long-term debt | 496,000 | - | 496,000
+Common stock and APIC (Grizzly) | 500,000 | - | 500,000
+Retained earnings (Grizzly) | 660,000 | (16,000) | 644,000
+Noncontrolling interest | 184,000 | (4,000) | 180,000
+---
+Total liabilities and equity | $2,200,000 | $(60,000) | $2,140,000
+===
+```
 
 Notice how each discrepancy leaves a distinct diagnostic footprint: uneliminated AR/AP inflates both assets and liabilities with zero income effect; an uneliminated cost-method dividend inflates consolidated income and dividends declared equally with zero ending retained-earnings effect; and omitted upstream inventory profit and fair-value depreciation overstate assets, consolidated income, parent retained earnings (80%), and NCI (20%).
 

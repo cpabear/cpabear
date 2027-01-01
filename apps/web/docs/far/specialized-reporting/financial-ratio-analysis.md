@@ -313,7 +313,13 @@ Dividing by the rounded 4.06 gives 89.9 days, a rounding difference only.
 
 <RealExample logos="costco, kay-jewelers" title="Food in 26 days, diamonds in 172">
 
-What counts as a good number depends on what a company sells. Costco sells the goods on its shelves in about 26 days, while Signet Jewelers, which owns Kay, Zales, and Jared, takes about 172 days. We worked out both from the companies' Forms 10-K for fiscal 2026 ([Costco](https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/R3.htm), [Signet](https://www.sec.gov/Archives/edgar/data/832988/000083298826000055/R3.htm)). Food cannot wait, and diamonds can:
+What counts as a good number depends on what a company sells. The two numbers here are our own arithmetic, from the companies' Forms 10-K for fiscal 2026.
+
+Costco sells the goods on its shelves in about 26 days ([Form 10-K](https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/R3.htm)).
+
+Signet Jewelers, which owns Kay, Zales, and Jared, takes about 172 days ([Form 10-K](https://www.sec.gov/Archives/edgar/data/832988/000083298826000055/R3.htm)).
+
+Food cannot wait, and diamonds can:
 
 ```drawing
 # A good number of days depends on the business

@@ -217,26 +217,34 @@ The final budget is the original budget adjusted for all legally authorized chan
 
 ## Example Budgetary Comparison Schedule {/* #example-budgetary-comparison-schedule */}
 
-**Bear City, General Fund, Budgetary Comparison Schedule (RSI)**
-**For the Fiscal Year Ended June 30, 20X7**
+```statement
+Bear City General Fund
+Budgetary Comparison Schedule (RSI)
+Fiscal Year Ended June 30, 20X7
 
-| | Original Budget | Final Budget | Variance: Original to Final, Increase (Decrease) | Actual (Budgetary Basis) | Variance: Final to Actual, Favorable (Unfavorable) |
-|---|--:|--:|--:|--:|--:|
-| **Revenues:** | | | | | |
-| Property taxes | \$8,000,000 | \$8,000,000 | \$0 | \$8,150,000 | \$150,000 |
-| Sales taxes | 3,500,000 | 3,700,000 | 200,000 | 3,620,000 | (80,000) |
-| Intergovernmental | 1,200,000 | 1,200,000 | 0 | 1,250,000 | 50,000 |
-| Charges for services | 800,000 | 850,000 | 50,000 | 870,000 | 20,000 |
-| **Total revenues** | **13,500,000** | **13,750,000** | **250,000** | **13,890,000** | **140,000** |
-| **Expenditures:** | | | | | |
-| General government | 2,800,000 | 2,900,000 | 100,000 | 2,870,000 | 30,000 |
-| Public safety | 5,200,000 | 5,400,000 | 200,000 | 5,380,000 | 20,000 |
-| Public works | 2,500,000 | 2,500,000 | 0 | 2,550,000 | (50,000) |
-| Culture and recreation | 1,100,000 | 1,050,000 | (50,000) | 1,020,000 | 30,000 |
-| **Total expenditures** | **11,600,000** | **11,850,000** | **250,000** | **11,820,000** | **30,000** |
-| **Excess of revenues over expenditures** | **1,900,000** | **1,900,000** | **0** | **2,070,000** | **170,000** |
-| Other financing sources (uses) | (400,000) | (400,000) | 0 | (400,000) | 0 |
-| **Net change in fund balance** | **\$1,500,000** | **\$1,500,000** | **\$0** | **\$1,670,000** | **\$170,000** |
+| Original budget | Final budget | Original to final: increase (decrease) | Actual (budgetary basis) | Final to actual: favorable (unfavorable)
+Revenues:
+  Property taxes | $8,000,000 | $8,000,000 | - | $8,150,000 | $150,000
+  Sales taxes | 3,500,000 | 3,700,000 | 200,000 | 3,620,000 | (80,000)
+  Intergovernmental | 1,200,000 | 1,200,000 | - | 1,250,000 | 50,000
+  Charges for services | 800,000 | 850,000 | 50,000 | 870,000 | 20,000
+---
+    Total revenues | 13,500,000 | 13,750,000 | 250,000 | 13,890,000 | 140,000
+
+Expenditures:
+  General government | 2,800,000 | 2,900,000 | 100,000 | 2,870,000 | 30,000
+  Public safety | 5,200,000 | 5,400,000 | 200,000 | 5,380,000 | 20,000
+  Public works | 2,500,000 | 2,500,000 | - | 2,550,000 | (50,000)
+  Culture and recreation | 1,100,000 | 1,050,000 | (50,000) | 1,020,000 | 30,000
+---
+    Total expenditures | 11,600,000 | 11,850,000 | 250,000 | 11,820,000 | 30,000
+---
+Excess of revenues over expenditures | 1,900,000 | 1,900,000 | - | 2,070,000 | 170,000
+Other financing sources (uses) | (400,000) | (400,000) | - | (400,000) | -
+---
+Net change in fund balance | $1,500,000 | $1,500,000 | - | $1,670,000 | $170,000
+===
+```
 
 <Picture name="paving" />
 

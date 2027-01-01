@@ -8,12 +8,14 @@
    layout for a phone, and what a chapter's own rules would change.
 
    A drawing is laid out in pixels of a slide, whose labels are 36 of them
-   tall. --u is how large such a pixel is here. A drawing fills the column,
-   which makes its labels about as large as the text beside them: 15.8px in
-   the 748px of a small laptop's column, and 19px at most beside text of 18px,
-   which grows and shrinks with the reader's text size. It is made of rem and
-   of the column's width, never em, so it is the same length in every part of
-   a drawing. */
+   tall. --u is how large such a pixel is here. A wide drawing fills the
+   column, which makes its labels about as large as the text beside them: 16px
+   in the 748px of a small laptop's column, and 19px at most beside text of
+   18px. In a narrower column, where a drawing has less around its words, they
+   are at most 16px (--largest): Inter's letters at that size are as tall as
+   the text's at 18px. All of it grows and shrinks with the reader's text
+   size. --u is made of rem and of the column's width, never em, so it is the
+   same length in every part of a drawing. */
 
 .cpab-drawing {
   container: drawing / inline-size;
@@ -75,8 +77,9 @@
 
 .cpab-drawing :is(.drawn, figcaption) {
   --wide: 1680;
+  --largest: 0.0293; /* of the text beside it, for a pixel: labels of 19px */
   --u: min(
-    var(--cpab-text-base) * var(--cpab-text-scale) * 0.0293,
+    var(--cpab-text-base) * var(--cpab-text-scale) * var(--largest),
     100cqw / var(--wide)
   );
 }
@@ -93,12 +96,29 @@
 
 .cpab-drawing .drawn.phone {
   --wide: 760;
+  --largest: 0.0247; /* labels of 16px */
 }
 
-/* A column of 38em has room for the wide drawing with labels of 14.6px or
-   more (at the default text size). */
-.cpab-drawing .drawn.wide {
+/* The phone's layout in a column between a phone's and a wide one, such as a
+   small laptop's: longer bars and lines, and no larger words. */
+.cpab-drawing .drawn.middle {
+  --wide: 1200;
+}
+
+/* A column of 27em has room for the middle drawing, and one of 38em for the
+   wide one, with labels of 14.6px or more (at the default text size). */
+.cpab-drawing .drawn:is(.wide, .middle) {
   display: none;
+}
+
+@container drawing (min-width: 27em) {
+  .cpab-drawing .drawn.middle {
+    display: flex;
+  }
+
+  .cpab-drawing .drawn.phone:not(.middle) {
+    display: none;
+  }
 }
 
 @container drawing (min-width: 38em) {
@@ -106,7 +126,7 @@
     display: flex;
   }
 
-  .cpab-drawing .drawn.phone {
+  .cpab-drawing .drawn.phone.middle {
     display: none;
   }
 }
@@ -282,6 +302,39 @@
 /* A thin line comes out as thick as the next one. */
 .cpab-drawing .drawn .tl .tick {
   width: round(calc(4 * var(--u)), 1px);
+}
+
+/* The thin line between two columns stands beside their words alone, so that
+   nothing is between the pictures over them: it starts under a picture, which
+   is --tall, with the space under it and the gap to the name (0.35em and
+   0.8em). Columns without pictures have it from top to bottom. */
+.cpab-drawing .drawn .buckets.pictures > .bucket + .bucket::before {
+  top: calc(var(--tall) + 1.15em);
+}
+
+/* An arrow on a chart measures a distance or points at a line, so it never has
+   the color of the line it stands beside: a green one on a green line reads as
+   part of it. The color that a label's arrow takes from its line, for the
+   videos, is written in it, and so has to be overruled. */
+.cpab-drawing .drawn svg.line .ink.arrow {
+  stroke: var(--text) !important;
+}
+
+/* The years at the foot of a timeline are as tall as the periods over them (76
+   pixels of a slide, where a video's are 54). They grow down, and the words
+   under them move with their foot; the words over the line go by the
+   timeline's own height, which stays as it is. */
+.cpab-drawing .drawn .tl:has(> .year) {
+  --more: calc(22 * var(--u));
+  margin-bottom: var(--more);
+}
+
+.cpab-drawing .drawn .tl:has(> .year) > :is(.year, .tick) {
+  height: calc(76 * var(--u)) !important;
+}
+
+.cpab-drawing .drawn .tl:has(> .year) > .ev[style*="top:"] {
+  margin-top: var(--more);
 }
 
 /* With nothing to wait for, every number and every "yes" is on. */

@@ -206,19 +206,24 @@ Under the cost method, the treasury stock column carries shares at cost. Retirin
 
 Grizzly Inc. reports the following for the year:
 
-**Statement of Changes in Stockholders' Equity, Year Ended December 31**
+```statement
+Grizzly Inc.
+Statement of Changes in Stockholders' Equity
+Year Ended December 31
 
-| | Preferred Stock | Common Stock | APIC | Retained Earnings | AOCI | Treasury Stock | Total |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| **Jan. 1 balance** | \$100,000 | \$25,000 | \$275,000 | \$410,000 | \$8,000 | (\$15,000) | **\$803,000** |
-| Net income | | | | 195,000 | | | 195,000 |
-| OCI: AFS gain | | | | | 11,000 | | 11,000 |
-| OCI: Translation loss | | | | | (5,000) | | (5,000) |
-| Issuance of common stock | | 5,000 | 70,000 | | | | 75,000 |
-| Common dividends declared | | | | (40,000) | | | (40,000) |
-| Preferred dividends declared | | | | (8,000) | | | (8,000) |
-| Treasury stock purchased | | | | | | (25,000) | (25,000) |
-| **Dec. 31 balance** | **\$100,000** | **\$30,000** | **\$345,000** | **\$557,000** | **\$14,000** | **(\$40,000)** | **\$1,006,000** |
+| Preferred Stock | Common Stock | APIC | Retained Earnings | AOCI | Treasury Stock | Total
+Balance, Jan. 1 | $100,000 | $25,000 | $275,000 | $410,000 | $8,000 | $(15,000) | $803,000
+Net income | | | | 195,000 | | | 195,000
+OCI: AFS gain | | | | | 11,000 | | 11,000
+OCI: translation loss | | | | | (5,000) | | (5,000)
+Issuance of common stock | | 5,000 | 70,000 | | | | 75,000
+Common dividends declared | | | | (40,000) | | | (40,000)
+Preferred dividends declared | | | | (8,000) | | | (8,000)
+Treasury stock purchased | | | | | | (25,000) | (25,000)
+| --- | --- | --- | --- | --- | --- | ---
+Balance, Dec. 31 | $100,000 | $30,000 | $345,000 | $557,000 | $14,000 | $(40,000) | $1,006,000
+===
+```
 
 Each column foots to the ending balance on the balance sheet, and the Total column must equal both the sum of the ending balances across the bottom row and the beginning total plus every row. Checking both directions is the fastest way to catch a posting error.
 
@@ -298,15 +303,23 @@ $$
 
 When an error from a prior year is corrected, the beginning balance is shown as previously reported, then adjusted, then restated. Sloth Security discovers that it omitted \$30,000 of depreciation in the prior year; at a 25% tax rate the correction is \$22,500 net of tax. It also declares a stock dividend recorded at \$100,000:
 
-| Retained Earnings Reconciliation | Amount |
-|---|---:|
-| Beginning retained earnings (as previously reported) | \$500,000 |
-| Prior period adjustment for error correction (net of tax) | (22,500) |
-| **Beginning retained earnings (as restated)** | **\$477,500** |
-| Add: Net income | 200,000 |
-| Less: Cash dividends declared | (50,000) |
-| Less: Stock dividends declared | (100,000) |
-| **Ending retained earnings** | **\$527,500** |
+```statement
+Sloth Security
+Statement of Retained Earnings
+Year Ended December 31
+
+| Amount
+Retained earnings, January 1, as previously reported | $500,000
+Prior period adjustment for error correction, net of tax | (22,500)
+---
+Retained earnings, January 1, as restated | 477,500
+Net income | 200,000
+Cash dividends declared | (50,000)
+Stock dividends declared | (100,000)
+---
+Retained earnings, December 31 | $527,500
+===
+```
 
 <MultipleChoice id="MCQ-FAR-00137">
 
@@ -394,14 +407,19 @@ Only error corrections and changes in accounting principle reach back to opening
 
 The AOCI column summarizes the period's OCI by type and shows any reclassifications into net income:
 
-| AOCI Rollforward | Amount |
-|---|---:|
-| Beginning AOCI | \$15,000 |
-| Unrealized gain on AFS debt securities (net of tax) | 8,000 |
-| Foreign currency translation loss (net of tax) | (4,000) |
-| Pension adjustment (net of tax) | (3,000) |
-| Reclassification to net income (net of tax) | (2,000) |
-| **Ending AOCI** | **\$14,000** |
+```statement
+Changes in Accumulated Other Comprehensive Income
+
+| Amount
+Beginning AOCI | $15,000
+Unrealized gain on AFS debt securities (net of tax) | 8,000
+Foreign currency translation loss (net of tax) | (4,000)
+Pension adjustment (net of tax) | (3,000)
+Reclassification to net income (net of tax) | (2,000)
+---
+Ending AOCI | $14,000
+===
+```
 
 <MultipleChoice id="MCQ-FAR-00140">
 
@@ -579,23 +597,29 @@ Cub Entertainment provides the following information for the year ended December
 
 **Required:** Prepare the statement of changes in stockholders' equity and calculate ending total equity.
 
-<details>
-<summary>Solution</summary>
+<Solution>
 
-| | Common Stock | APIC | Retained Earnings | AOCI | Treasury Stock | Total |
-|---|---:|---:|---:|---:|---:|---:|
-| **Beginning** | \$40,000 | \$360,000 | \$280,000 | \$10,000 | (\$20,000) | **\$670,000** |
-| Net income | | | 150,000 | | | 150,000 |
-| OCI: AFS gain | | | | 7,000 | | 7,000 |
-| OCI: Translation loss | | | | (3,000) | | (3,000) |
-| Stock issuance | 5,000 | 105,000 | | | | 110,000 |
-| Cash dividends | | | (45,000) | | | (45,000) |
-| Treasury stock | | | | | (19,000) | (19,000) |
-| **Ending** | **\$45,000** | **\$465,000** | **\$385,000** | **\$14,000** | **(\$39,000)** | **\$870,000** |
+```statement
+Cub Entertainment
+Statement of Changes in Stockholders' Equity
+Year Ended December 31
+
+| Common Stock | APIC | Retained Earnings | AOCI | Treasury Stock | Total
+Balance, Jan. 1 | $40,000 | $360,000 | $280,000 | $10,000 | $(20,000) | $670,000
+Net income | | | 150,000 | | | 150,000
+OCI: AFS gain | | | | 7,000 | | 7,000
+OCI: translation loss | | | | (3,000) | | (3,000)
+Issuance of common stock | 5,000 | 105,000 | | | | 110,000
+Cash dividends declared | | | (45,000) | | | (45,000)
+Treasury stock purchased | | | | | (19,000) | (19,000)
+| --- | --- | --- | --- | --- | ---
+Balance, Dec. 31 | $45,000 | $465,000 | $385,000 | $14,000 | $(39,000) | $870,000
+===
+```
 
 The 5,000 new shares bring in \$110,000 (5,000 × \$22): \$5,000 to common stock at \$1 par and \$105,000 to APIC. The treasury stock purchase costs \$19,000 (1,000 × \$19).
 
-</details>
+</Solution>
 
 ---
 

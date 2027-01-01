@@ -138,7 +138,8 @@ The charts and diagrams of `drawing` fences have the colors of the videos' slide
 
 | Use | Light | Dark |
 |---|---|---|
-| Lines and arrows that count | `#00ab4f` | the right accent |
+| Lines that count | `#00ab4f` | the right accent |
+| Arrows on a chart, never the color of the line beside them | `#1c1e21` | the text color |
 | Areas and bars that count | `#d3ffd9` | `#17482a` |
 | Behind words to notice | `#ccfdd3` | `#17482a` |
 | Edge of a gray bar or step | `#8a919b` | `#8a919b` |

@@ -1071,7 +1071,11 @@ stairs
 
 <Picture name="phone-bills" />
 
-Two phone companies show the difference on a balance sheet. T-Mobile sells some of its customers' monthly bills and phone installments to outside companies that it does not control. At the end of 2025, about \$1.65 billion of those receivables were off its balance sheet, and its losses on these sales for the year were \$58 million ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/R15.htm)). Verizon moves receivables like these into separate companies that borrow against them. It still controls those companies, so everything stays on its own balance sheet: about \$30 billion of receivables and about \$27 billion of debt ([Form 10-K for 2025](https://www.verizon.com/about/sites/default/files/2025-Annual-Report-on-Form-10k.pdf)).
+Two phone companies show the difference on a balance sheet.
+
+T-Mobile sells some of its customers' monthly bills and phone installments to outside companies that it does not control. At the end of 2025, about \$1.65 billion of those receivables were off its balance sheet, and its losses on these sales for the year were \$58 million ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/R15.htm)).
+
+Verizon moves receivables like these into separate companies that borrow against them. It still controls those companies, so everything stays on its own balance sheet: about \$30 billion of receivables and about \$27 billion of debt ([Form 10-K for 2025](https://www.verizon.com/about/sites/default/files/2025-Annual-Report-on-Form-10k.pdf)).
 
 </RealExample>
 

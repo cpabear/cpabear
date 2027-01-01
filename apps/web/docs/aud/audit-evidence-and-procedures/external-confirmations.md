@@ -557,10 +557,11 @@ One exception matters. If the auditor has decided that a response to a positive 
 # When a positive request gets no reply
 text: Two questions after a positive request goes unanswered. If a second request brings a reply, the auditor evaluates it. If not, and the auditor had decided that a reply is necessary, nothing else will do, and the auditor considers the effect on the audit and the opinion. Otherwise, the auditor performs alternative procedures, of which cash received after year-end is the strongest.
 slide: aud/8.8/koala/2
-flow
-- Does a second request // bring a reply? | Yes > Evaluate the reply
-- Had the auditor decided that // a reply is necessary? | Yes > Consider the effect on the audit and the opinion
-- (end) Alternative procedures ;; Cash received after year-end is the strongest
+fork
+- Does a second request bring a reply? | Yes > Evaluate the reply
+- Had the auditor decided that a reply is necessary? | Yes > Consider the effect on the audit and the opinion
+- (end) Alternative procedures
+small Cash received after year-end is the strongest evidence
 ```
 
 <MultipleChoice id="MCQ-AUD-00576">

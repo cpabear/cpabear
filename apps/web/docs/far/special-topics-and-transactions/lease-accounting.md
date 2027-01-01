@@ -841,14 +841,22 @@ The maturity analysis shows when the lessee's lease payments come due. It lists 
 
 For Grizzly's finance lease above, the analysis at the end of Year 1 would read:
 
-| Finance lease payments due | Amount |
-|---|--:|
-| Year 2 | \$22,000 |
-| Year 3 | 22,000 |
-| Year 4 | 22,000 |
-| Total undiscounted payments | 66,000 |
-| Less imputed interest | (6,088) |
-| Lease liability | \$59,912 |
+```statement
+Grizzly Inc.
+Note: Maturities of the Finance Lease Liability
+December 31, Year 1
+
+| Amount
+Year 2 | $22,000
+Year 3 | 22,000
+Year 4 | 22,000
+---
+Total undiscounted payments | 66,000
+Less imputed interest | (6,088)
+---
+Lease liability | $59,912
+===
+```
 
 The \$6,088 is the interest the schedule will recognize in Years 2 through 4 (\$2,996 + \$2,045 + \$1,047).
 

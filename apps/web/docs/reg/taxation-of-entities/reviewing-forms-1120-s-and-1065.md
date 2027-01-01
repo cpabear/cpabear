@@ -1215,25 +1215,42 @@ Cub Supply Inc. is a calendar-year wholesale distributor of camping gear. It has
 
 ### Source data {/* #source-data */}
 
-| Income statement for 2026 (books) | Amount |
-|---|---:|
-| Net sales | \$1,800,000 |
-| Cost of goods sold | (\$1,050,000) |
-| Interest income (bank deposits and corporate bonds) | \$4,000 |
-| Gain on sale of stock investments | \$18,000 |
-| Officer salaries | (\$200,000) |
-| Other salaries and wages | (\$150,000) |
-| Payroll taxes | (\$30,000) |
-| Property taxes and licenses | (\$24,000) |
-| Repairs and maintenance | (\$16,000) |
-| Depreciation | (\$30,000) |
-| Advertising | (\$20,000) |
-| Insurance | (\$16,000) |
-| Utilities and office expense | (\$24,000) |
-| Meals | (\$14,000) |
-| Charitable contributions | (\$12,000) |
-| Penalties | (\$3,000) |
-| **Net income per books** | **\$233,000** |
+```statement
+Cub Supply Inc.
+Income Statement (Books)
+Year Ended December 31, 2026
+
+| Amount
+Net sales | $1,800,000
+Cost of goods sold | 1,050,000
+---
+Gross profit | 750,000
+
+Expenses:
+  Officer salaries | 200,000
+  Other salaries and wages | 150,000
+  Payroll taxes | 30,000
+  Property taxes and licenses | 24,000
+  Repairs and maintenance | 16,000
+  Depreciation | 30,000
+  Advertising | 20,000
+  Insurance | 16,000
+  Utilities and office expense | 24,000
+  Meals | 14,000
+  Charitable contributions | 12,000
+  Penalties | 3,000
+---
+    Total expenses | 539,000
+
+Other income:
+  Interest income (bank deposits and corporate bonds) | 4,000
+  Gain on sale of stock investments | 18,000
+---
+    Total other income | 22,000
+---
+Net income per books | $233,000
+===
+```
 
 <Picture name="client-visit" />
 
@@ -1418,22 +1435,37 @@ Grizzly Partners is a calendar-year general partnership that designs and install
 
 ### Source data {/* #source-data-1 */}
 
-| Income statement for 2026 (books) | Amount |
-|---|---:|
-| Fee revenue | \$900,000 |
-| Interest income, bank account | \$2,000 |
-| Interest income, municipal bonds | \$5,000 |
-| Gain on sale of land | \$30,000 |
-| Employee wages | (\$250,000) |
-| Guaranteed payment to Jamie | (\$60,000) |
-| Payroll taxes | (\$20,000) |
-| Rent | (\$48,000) |
-| Supplies and materials | (\$180,000) |
-| Depreciation | (\$25,000) |
-| Insurance | (\$12,000) |
-| Meals with clients | (\$4,000) |
-| Utilities and office expense | (\$21,000) |
-| **Net income per books** | **\$317,000** |
+```statement
+Grizzly Partners
+Income Statement (Books)
+Year Ended December 31, 2026
+
+| Amount
+Fee revenue | $900,000
+
+Expenses:
+  Employee wages | 250,000
+  Guaranteed payment to Jamie | 60,000
+  Payroll taxes | 20,000
+  Rent | 48,000
+  Supplies and materials | 180,000
+  Depreciation | 25,000
+  Insurance | 12,000
+  Meals with clients | 4,000
+  Utilities and office expense | 21,000
+---
+    Total expenses | 620,000
+
+Other income:
+  Interest income, bank account | 2,000
+  Interest income, municipal bonds | 5,000
+  Gain on sale of land | 30,000
+---
+    Total other income | 37,000
+---
+Net income per books | $317,000
+===
+```
 
 <Picture name="filing-cabinet" />
 

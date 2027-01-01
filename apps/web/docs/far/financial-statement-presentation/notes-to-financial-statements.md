@@ -843,8 +843,7 @@ Cub Entertainment has the following situations at its December 31 year-end (fina
 
 **Required:** For each item, state whether to accrue, disclose, or both.
 
-<details>
-<summary>Solution</summary>
+<Solution>
 
 1. **Accrue \$180,000 and disclose.** The loss is probable, and the best estimate within the range is \$180,000. If no amount in the range were a better estimate than any other, accrue the **minimum** of the range (\$100,000) and disclose the range.
 
@@ -862,7 +861,7 @@ Cub Entertainment has the following situations at its December 31 year-end (fina
        Cr. Allowance for credit losses[ca] 75,000
    ```
 
-</details>
+</Solution>
 
 <MultipleChoice id="MCQ-FAR-00167">
 

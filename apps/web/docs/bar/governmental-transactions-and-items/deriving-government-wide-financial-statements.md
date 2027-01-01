@@ -180,22 +180,27 @@ GASB 34 requires a reconciliation from **total governmental fund balances** to *
 
 ### Example: Balance Sheet Reconciliation {/* #example-balance-sheet-reconciliation */}
 
-**Grizzly County: Reconciliation of the Governmental Funds Balance Sheet to the Statement of Net Position, June 30, 20X5**
+```statement
+Grizzly County
+Reconciliation of the Governmental Funds Balance Sheet to the Statement of Net Position
+June 30, 20X5
 
-| Item | Amount |
-|---|--:|
-| **Total governmental fund balances** | **\$12,400,000** |
-| Capital assets used in governmental activities (cost \$85,000,000, less accumulated depreciation \$32,000,000) | 53,000,000 |
-| Deferred outflows of resources related to pensions | 2,100,000 |
-| Property taxes earned but not available (deferred inflows in the funds) | 860,000 |
-| Internal service fund net position | 1,230,000 |
-| Bonds payable | (28,000,000) |
-| Unamortized bond premium | (1,200,000) |
-| Accrued interest payable | (540,000) |
-| Compensated absences | (1,850,000) |
-| Net pension liability | (8,400,000) |
-| Deferred inflows of resources related to pensions | (3,600,000) |
-| **Net position of governmental activities** | **\$26,000,000** |
+| Amount
+Total governmental fund balances | $12,400,000
+Capital assets used in governmental activities (cost $85,000,000, less accumulated depreciation $32,000,000) | 53,000,000
+Deferred outflows of resources related to pensions | 2,100,000
+Property taxes earned but not available (deferred inflows in the funds) | 860,000
+Internal service fund net position | 1,230,000
+Bonds payable | (28,000,000)
+Unamortized bond premium | (1,200,000)
+Accrued interest payable | (540,000)
+Compensated absences | (1,850,000)
+Net pension liability | (8,400,000)
+Deferred inflows of resources related to pensions | (3,600,000)
+---
+Net position of governmental activities | $26,000,000
+===
+```
 
 The logic is simple: items that make fund balance **smaller** than net position (assets and deferred outflows the funds leave out) are **added**; items that make it **larger** (liabilities and deferred inflows the funds leave out) are **subtracted**. The property tax line is added because the funds reported that receivable with an offsetting deferred inflow, while the government-wide statements report the same amount as revenue already earned.
 
@@ -318,23 +323,28 @@ A parallel reconciliation converts the **net change in fund balances** for the y
 
 ### Example: Operating Statement Reconciliation {/* #example-operating-statement-reconciliation */}
 
-**Grizzly County: Reconciliation of the Statement of Revenues, Expenditures, and Changes in Fund Balances to the Statement of Activities, Year Ended June 30, 20X5**
+```statement
+Grizzly County
+Reconciliation of the Statement of Revenues, Expenditures, and Changes in Fund Balances to the Statement of Activities
+Year Ended June 30, 20X5
 
-| Item | Amount |
-|---|--:|
-| **Net change in fund balances, total governmental funds** | **\$1,800,000** |
-| Capital outlay reported as expenditures | 6,200,000 |
-| Depreciation expense | (3,400,000) |
-| Book value of capital assets retired (no proceeds) | (250,000) |
-| Bond proceeds reported as an other financing source | (4,000,000) |
-| Principal repayments reported as expenditures | 2,800,000 |
-| Amortization of bond premium (reduces interest expense) | 120,000 |
-| Increase in accrued interest payable | (45,000) |
-| Increase in compensated absences liability | (180,000) |
-| Increase in net pension liability and related deferrals | (620,000) |
-| Increase in revenues earned but not available | 315,000 |
-| Net revenue of internal service funds | 150,000 |
-| **Change in net position of governmental activities** | **\$2,890,000** |
+| Amount
+Net change in fund balances, total governmental funds | $1,800,000
+Capital outlay reported as expenditures | 6,200,000
+Depreciation expense | (3,400,000)
+Book value of capital assets retired (no proceeds) | (250,000)
+Bond proceeds reported as an other financing source | (4,000,000)
+Principal repayments reported as expenditures | 2,800,000
+Amortization of bond premium (reduces interest expense) | 120,000
+Increase in accrued interest payable | (45,000)
+Increase in compensated absences liability | (180,000)
+Increase in net pension liability and related deferrals | (620,000)
+Increase in revenues earned but not available | 315,000
+Net revenue of internal service funds | 150,000
+---
+Change in net position of governmental activities | $2,890,000
+===
+```
 
 Each line follows from the table at the top of the chapter. Capital outlay is added back because it is an expenditure but not an expense; depreciation is subtracted because it is an expense the funds never recorded. Bond proceeds are subtracted because they increase fund balance but are a liability, not revenue; principal payments are added back because they reduce a liability rather than being an expense. Premium amortization **increases** the change in net position because it reduces interest expense.
 

@@ -242,26 +242,35 @@ This statement lists the plan's assets (investments, receivables, and cash) and 
 
 ### Example: Bear Co. Pension Plan (Defined Benefit) {/* #example-bear-co-pension-plan-defined-benefit */}
 
-**Bear Co. Pension Plan: Statement of Net Assets Available for Benefits, December 31, Year 2**
+```statement
+Bear Co. Pension Plan
+Statement of Net Assets Available for Benefits
+December 31, Year 2
 
-| | Amount |
-| --- | ---: |
-| **Assets** | |
-| Investments at fair value: | |
-| U.S. government securities | \$4,200,000 |
-| Corporate bonds | 3,100,000 |
-| Common stocks | 8,500,000 |
-| Real estate fund | 1,800,000 |
-| *Total investments* | *17,600,000* |
-| Employer contributions receivable | 350,000 |
-| Accrued interest and dividends | 125,000 |
-| Cash | 75,000 |
-| **Total assets** | **18,150,000** |
-| **Liabilities** | |
-| Accrued administrative expenses | 90,000 |
-| Due to broker for securities purchased | 210,000 |
-| **Total liabilities** | **300,000** |
-| **Net assets available for benefits** | **\$17,850,000** |
+| Amount
+Assets:
+  Investments at fair value:
+    U.S. government securities | $4,200,000
+    Corporate bonds | 3,100,000
+    Common stocks | 8,500,000
+    Real estate fund | 1,800,000
+---
+      Total investments | 17,600,000
+  Employer contributions receivable | 350,000
+  Accrued interest and dividends | 125,000
+  Cash | 75,000
+---
+    Total assets | 18,150,000
+
+Liabilities:
+  Accrued administrative expenses | 90,000
+  Due to broker for securities purchased | 210,000
+---
+    Total liabilities | 300,000
+---
+Net assets available for benefits | $17,850,000
+===
+```
 
 <MultipleChoice id="MCQ-BAR-00810">
 
@@ -375,26 +384,36 @@ Net appreciation in fair value combines the realized gains and losses on investm
 
 ### Example: Bear Co. Pension Plan (Defined Benefit) {/* #example-bear-co-pension-plan-defined-benefit-1 */}
 
-**Bear Co. Pension Plan: Statement of Changes in Net Assets Available for Benefits, Year Ended December 31, Year 2**
+```statement
+Bear Co. Pension Plan
+Statement of Changes in Net Assets Available for Benefits
+Year Ended December 31, Year 2
 
-| | Amount |
-| --- | ---: |
-| **Additions** | |
-| Investment income: | |
-| Interest | \$620,000 |
-| Dividends | 310,000 |
-| Net appreciation in fair value of investments | 1,450,000 |
-| *Total investment income* | *2,380,000* |
-| Employer contributions | 1,200,000 |
-| Participant contributions | 480,000 |
-| **Total additions** | **4,060,000** |
-| **Deductions** | |
-| Benefits paid to participants | 2,850,000 |
-| Administrative expenses | 160,000 |
-| **Total deductions** | **3,010,000** |
-| **Net increase** | **1,050,000** |
-| Net assets available for benefits, beginning of year | 16,800,000 |
-| **Net assets available for benefits, end of year** | **\$17,850,000** |
+| Amount
+Additions:
+  Investment income:
+    Interest | $620,000
+    Dividends | 310,000
+    Net appreciation in fair value of investments | 1,450,000
+---
+      Total investment income | 2,380,000
+  Employer contributions | 1,200,000
+  Participant contributions | 480,000
+---
+    Total additions | 4,060,000
+
+Deductions:
+  Benefits paid to participants | 2,850,000
+  Administrative expenses | 160,000
+---
+    Total deductions | 3,010,000
+---
+Net increase | 1,050,000
+Net assets available for benefits, beginning of year | 16,800,000
+---
+Net assets available for benefits, end of year | $17,850,000
+===
+```
 
 The ending balance agrees with the statement of net assets: \$16,800,000 + \$4,060,000 - \$3,010,000 = \$17,850,000.
 
@@ -446,16 +465,22 @@ Additions are \$1,200,000 + \$2,000,000 + \$2,500,000 = \$5,700,000, and deducti
 
 ### Example: Statement of Accumulated Plan Benefits {/* #example-statement-of-accumulated-plan-benefits */}
 
-**Bear Co. Pension Plan: Statement of Accumulated Plan Benefits, December 31, Year 2**
+```statement
+Bear Co. Pension Plan
+Statement of Accumulated Plan Benefits
+December 31, Year 2
 
-| | Amount |
-| --- | ---: |
-| Vested benefits: | |
-| Participants currently receiving payments | \$8,400,000 |
-| Other participants | 6,900,000 |
-| *Total vested benefits* | *15,300,000* |
-| Nonvested benefits | 1,200,000 |
-| **Actuarial present value of accumulated plan benefits** | **\$16,500,000** |
+| Amount
+Vested benefits:
+  Participants currently receiving payments | $8,400,000
+  Other participants | 6,900,000
+---
+    Total vested benefits | 15,300,000
+  Nonvested benefits | 1,200,000
+---
+Actuarial present value of accumulated plan benefits | $16,500,000
+===
+```
 
 Comparing the two amounts at the same date shows the plan's funded status: net assets of \$17,850,000 exceed accumulated plan benefits of \$16,500,000, so the plan is **overfunded** by \$1,350,000. If the obligation were larger, the plan would be underfunded.
 
@@ -499,18 +524,25 @@ The actuarial present value of accumulated plan benefits is the total of the thr
 
 This statement reconciles the obligation from the beginning of the year to the end. At a minimum, the effects of plan amendments, changes in the nature of the plan (such as a merger), and changes in actuarial assumptions must be shown when significant. The benefits paid here are the same \$2,850,000 shown as a deduction from net assets.
 
-**Bear Co. Pension Plan: Statement of Changes in Accumulated Plan Benefits, Year Ended December 31, Year 2**
+```statement
+Bear Co. Pension Plan
+Statement of Changes in Accumulated Plan Benefits
+Year Ended December 31, Year 2
 
-| | Amount |
-| --- | ---: |
-| Actuarial present value of accumulated plan benefits, beginning of year | \$17,300,000 |
-| Increase (decrease) during the year attributable to: | |
-| Benefits accumulated | 1,100,000 |
-| Increase for interest due to the decrease in the discount period | 1,040,000 |
-| Changes in actuarial assumptions | (90,000) |
-| Benefits paid | (2,850,000) |
-| **Net decrease** | **(800,000)** |
-| **Actuarial present value of accumulated plan benefits, end of year** | **\$16,500,000** |
+| Amount
+Actuarial present value of accumulated plan benefits, beginning of year | $17,300,000
+
+Increase (decrease) during the year attributable to:
+  Benefits accumulated | 1,100,000
+  Increase for interest due to the decrease in the discount period | 1,040,000
+  Changes in actuarial assumptions | (90,000)
+  Benefits paid | (2,850,000)
+---
+Net decrease | (800,000)
+---
+Actuarial present value of accumulated plan benefits, end of year | $16,500,000
+===
+```
 
 ```drawing
 # In one year, the plan went from short to ahead
@@ -565,46 +597,64 @@ The statement of changes in accumulated plan benefits reconciles the obligation 
 
 A defined contribution plan presents only the two net asset statements. Its statements look much like a defined benefit plan's, with a few typical differences: participant contributions are often the largest addition, rollovers from other plans appear as an addition, and participant loans appear as notes receivable rather than investments.
 
-**Polar Inc. 401(k) Plan: Statement of Net Assets Available for Benefits, December 31, Year 2**
+```statement
+Polar Inc. 401(k) Plan
+Statement of Net Assets Available for Benefits
+December 31, Year 2
 
-| | Amount |
-| --- | ---: |
-| **Assets** | |
-| Investments at fair value: | |
-| Mutual funds, equity | \$12,400,000 |
-| Mutual funds, bond | 4,600,000 |
-| Polar Inc. common stock fund | 2,100,000 |
-| Money market fund | 3,200,000 |
-| *Total investments* | *22,300,000* |
-| Notes receivable from participants | 450,000 |
-| Employer contributions receivable | 180,000 |
-| Cash | 40,000 |
-| **Total assets** | **22,970,000** |
-| **Liabilities** | |
-| Accrued administrative expenses | 70,000 |
-| **Net assets available for benefits** | **\$22,900,000** |
+| Amount
+Assets:
+  Investments at fair value:
+    Mutual funds, equity | $12,400,000
+    Mutual funds, bond | 4,600,000
+    Polar Inc. common stock fund | 2,100,000
+    Money market fund | 3,200,000
+---
+      Total investments | 22,300,000
+  Notes receivable from participants | 450,000
+  Employer contributions receivable | 180,000
+  Cash | 40,000
+---
+    Total assets | 22,970,000
 
-**Polar Inc. 401(k) Plan: Statement of Changes in Net Assets Available for Benefits, Year Ended December 31, Year 2**
+Liabilities:
+  Accrued administrative expenses | 70,000
+---
+Net assets available for benefits | $22,900,000
+===
+```
 
-| | Amount |
-| --- | ---: |
-| **Additions** | |
-| Investment income: | |
-| Interest and dividends | \$655,000 |
-| Net appreciation in fair value of investments | 2,150,000 |
-| *Total investment income* | *2,805,000* |
-| Interest income on notes receivable from participants | 25,000 |
-| Employer contributions | 1,500,000 |
-| Participant contributions | 3,200,000 |
-| Rollovers from other plans | 320,000 |
-| **Total additions** | **7,850,000** |
-| **Deductions** | |
-| Benefits paid to participants | 4,100,000 |
-| Administrative expenses | 150,000 |
-| **Total deductions** | **4,250,000** |
-| **Net increase** | **3,600,000** |
-| Net assets available for benefits, beginning of year | 19,300,000 |
-| **Net assets available for benefits, end of year** | **\$22,900,000** |
+```statement
+Polar Inc. 401(k) Plan
+Statement of Changes in Net Assets Available for Benefits
+Year Ended December 31, Year 2
+
+| Amount
+Additions:
+  Investment income:
+    Interest and dividends | $655,000
+    Net appreciation in fair value of investments | 2,150,000
+---
+      Total investment income | 2,805,000
+  Interest income on notes receivable from participants | 25,000
+  Employer contributions | 1,500,000
+  Participant contributions | 3,200,000
+  Rollovers from other plans | 320,000
+---
+    Total additions | 7,850,000
+
+Deductions:
+  Benefits paid to participants | 4,100,000
+  Administrative expenses | 150,000
+---
+    Total deductions | 4,250,000
+---
+Net increase | 3,600,000
+Net assets available for benefits, beginning of year | 19,300,000
+---
+Net assets available for benefits, end of year | $22,900,000
+===
+```
 
 Participant loans move money within the plan without changing net assets. When a participant borrows from his or her account, the plan sells investments and records a note receivable; when the participant repays principal, the note shrinks and the cash is reinvested. Neither step is an addition or a deduction. Only the interest participants pay on their loans is an addition. Because the loans are notes receivable, not investments, plans usually report it on its own line, interest income on notes receivable from participants, apart from investment income.
 
@@ -792,23 +842,32 @@ The Grizzly Inc. Pension Plan, a defined benefit plan, reports the following for
 
 **Solution.** Additions total \$890,000 + \$1,620,000 + \$1,800,000 + \$600,000 = \$4,910,000. Deductions total \$3,400,000 + \$210,000 = \$3,610,000. The net increase is \$1,300,000.
 
-**Grizzly Inc. Pension Plan: Statement of Changes in Net Assets Available for Benefits, Year Ended December 31, Year 3**
+```statement
+Grizzly Inc. Pension Plan
+Statement of Changes in Net Assets Available for Benefits
+Year Ended December 31, Year 3
 
-| | Amount |
-| --- | ---: |
-| **Additions** | |
-| Interest and dividends | \$890,000 |
-| Net appreciation in fair value of investments | 1,620,000 |
-| Employer contributions | 1,800,000 |
-| Participant contributions | 600,000 |
-| **Total additions** | **4,910,000** |
-| **Deductions** | |
-| Benefits paid to participants | 3,400,000 |
-| Administrative expenses | 210,000 |
-| **Total deductions** | **3,610,000** |
-| **Net increase** | **1,300,000** |
-| Net assets available for benefits, beginning of year | 25,000,000 |
-| **Net assets available for benefits, end of year** | **\$26,300,000** |
+| Amount
+Additions:
+  Interest and dividends | $890,000
+  Net appreciation in fair value of investments | 1,620,000
+  Employer contributions | 1,800,000
+  Participant contributions | 600,000
+---
+    Total additions | 4,910,000
+
+Deductions:
+  Benefits paid to participants | 3,400,000
+  Administrative expenses | 210,000
+---
+    Total deductions | 3,610,000
+---
+Net increase | 1,300,000
+Net assets available for benefits, beginning of year | 25,000,000
+---
+Net assets available for benefits, end of year | $26,300,000
+===
+```
 
 ---
 

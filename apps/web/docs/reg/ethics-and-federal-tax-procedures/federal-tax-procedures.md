@@ -785,7 +785,11 @@ How courts treat Treasury regulations changed in 2024. In ***Loper Bright Enterp
 
 <RealExample logos="fedex, 3m" title="Regulations struck down when the Code says otherwise">
 
-After *Loper Bright*, federal appeals courts have invalidated Treasury regulations that conflict with the Internal Revenue Code. In *3M Co. v. Commissioner* (2025), the Eighth Circuit rejected a regulation that let the IRS tax 3M on about \$23.7 million of royalties that Brazilian law barred its subsidiary from paying, opening its opinion with three words: "Statutes trump regulations." In *FedEx Corp. v. United States* (December 2026), the Sixth Circuit invalidated a regulation denying FedEx a credit for certain foreign taxes, ordering a refund of more than \$84.5 million and emphasizing that "our job as judges is to apply the law, not make policy."
+After *Loper Bright*, federal appeals courts have invalidated Treasury regulations that conflict with the Internal Revenue Code.
+
+In *3M Co. v. Commissioner* (2025), the Eighth Circuit rejected a regulation that let the IRS tax 3M on about \$23.7 million of royalties that Brazilian law barred its subsidiary from paying, opening its opinion with three words: "Statutes trump regulations."
+
+In *FedEx Corp. v. United States* (December 2026), the Sixth Circuit invalidated a regulation denying FedEx a credit for certain foreign taxes, ordering a refund of more than \$84.5 million and emphasizing that "our job as judges is to apply the law, not make policy."
 
 </RealExample>
 

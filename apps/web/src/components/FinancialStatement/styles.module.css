@@ -179,8 +179,26 @@
   padding-bottom: 0.1em;
 }
 
+/* More than three columns: the labels keep room for a few words a line, and
+   the statement scrolls sideways where that does not fit. */
 .wide {
   --statement-gap: 0.9em;
+}
+
+.wide .labelText {
+  min-width: 10em;
+}
+
+/* More than five, such as changes in equity: smaller, so that it fits the
+   chapter's column on a desktop. */
+.widest {
+  --statement-gap: 0.75em;
+
+  font-size: 0.78em;
+}
+
+.widest .labelText {
+  min-width: 12em;
 }
 
 /* Phones: a little smaller, with narrower gaps between columns. A wide
@@ -194,6 +212,10 @@
 
   .wide .labelText {
     min-width: 8em;
+  }
+
+  .widest {
+    font-size: 0.75em;
   }
 
   .statement .table .label {

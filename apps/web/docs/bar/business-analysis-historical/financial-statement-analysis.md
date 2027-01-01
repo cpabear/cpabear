@@ -137,16 +137,23 @@ $$
 \text{Common-Size \%} = \frac{\text{Line Item}}{\text{Base Amount}} \times 100
 $$
 
-**Example: Bear Co. Common-Size Income Statement (20X3)**
+```statement
+Bear Co.
+Common-Size Income Statement
+20X3
 
-| Line Item | Amount | % of Revenue |
-|---|--:|---|
-| Net Revenue | \$1,012,000 | 100.0% |
-| Cost of Goods Sold | \$607,000 | 60.0% |
-| Gross Profit | \$405,000 | 40.0% |
-| Operating Expenses | \$243,000 | 24.0% |
-| Operating Income | \$162,000 | 16.0% |
-| Net Income | \$101,200 | 10.0% |
+| Amount | % of revenue
+Net revenue | $1,012,000 | 100.0%
+Cost of goods sold | 607,000 | 60.0%
+---
+Gross profit | 405,000 | 40.0%
+Operating expenses | 243,000 | 24.0%
+---
+Operating income | 162,000 | 16.0%
+
+Net income | $101,200 | 10.0%
+===
+```
 
 Because every line is a percentage, common-size statements let you compare companies of different sizes, or compare a company with its industry average. If a competitor spends 30% of revenue on operating expenses, Bear Co.'s 24% suggests tighter cost control, or perhaps underinvestment in selling and administration.
 

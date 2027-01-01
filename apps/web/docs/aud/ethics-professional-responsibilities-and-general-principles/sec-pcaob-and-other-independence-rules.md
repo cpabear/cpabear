@@ -759,7 +759,13 @@ Tax services are not banned for issuer audit clients, but PCAOB ethics and indep
 
 <RealExample logos="apple, ey" title="Tax services preapproved for a public client">
 
-Public companies take different approaches to buying permitted tax services from their auditor. EY audits both Apple and Walmart. According to their 2026 proxy statements, Apple paid EY \$4.5 million for tax services for fiscal 2025, whereas Walmart paid EY \$0 for tax work for fiscal 2026. Both arrangements comply with SEC and PCAOB rules, because tax compliance and planning are not among the nine banned services, provided the audit committee preapproves them after the required written disclosures and independence discussion.
+Public companies take different approaches to buying permitted tax services from their auditor. EY audits both Apple and Walmart.
+
+Apple paid EY \$4.5 million for tax services for fiscal 2025, according to its 2026 proxy statement.
+
+Walmart paid EY \$0 for tax work for fiscal 2026, according to its own.
+
+Both arrangements comply with SEC and PCAOB rules, because tax compliance and planning are not among the nine banned services, provided the audit committee preapproves them after the required written disclosures and independence discussion.
 
 </RealExample>
 

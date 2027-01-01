@@ -172,9 +172,14 @@ Two factors drive the classification: the **likelihood** that the deficiency cou
 # Two questions sort the three levels
 text: Two questions, in order. Is a material misstatement reasonably possible? If yes, it is a material weakness, such as Polar's financial close that nobody reviews. If not, is it important enough for those charged with governance? If yes, it is a significant deficiency, such as Bear's clerk who enters and pays invoices. If not, it is only a deficiency.
 slide: aud/12.7/levels
-flow
-- Is a material misstatement // reasonably possible? | Yes > Material weakness ;; Polar: nobody reviews the close
-- Is it important enough // for the board to know? | Yes > Significant deficiency ;; Bear: one clerk enters and pays bills
+fork
+- Is a material misstatement reasonably possible? | Yes > Material weakness ;; Polar: nobody reviews the close
+- Is it important enough for the board to know? | Yes > Significant deficiency ;; Bear: one clerk enters and pays bills
+- (end) A deficiency, and no more
+[phone]
+fork
+- Is a material misstatement reasonably possible? | Yes > Material weakness ;; Polar: no review of the close
+- Is it important enough for the board to know? | Yes > Significant deficiency ;; Bear: one clerk does it all
 - (end) A deficiency, and no more
 ```
 

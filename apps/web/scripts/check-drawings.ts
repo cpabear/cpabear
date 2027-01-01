@@ -1,6 +1,6 @@
 // Draws every `drawing` fence of the chapters it is given, without building
 // the site, says what is wrong with each, and takes pictures of them all at
-// both widths, to look at (npm run check-drawings -- docs/reg/index.md).
+// three widths, to look at (npm run check-drawings -- docs/reg/index.md).
 //
 //   npm run check-drawings -- <files or folders>   (none: every chapter)
 //     --dark        pictures of the dark page too
@@ -9,8 +9,8 @@
 //
 // 1. Reads each fence as the build does (plugins/remark-drawings.ts), so it
 //    says what would fail the build, for every fence and not only the first.
-// 2. Lays the drawings out in a browser, in a chapter's column on a desktop
-//    and on a phone, and says which words lie over other words, which break in
+// 2. Lays the drawings out in a browser, in a chapter's column on a desktop,
+//    on a small laptop, and on a phone, and says which words lie over other words, which break in
 //    the middle, and what sticks out of the column. Only a look at the
 //    pictures shows the rest.
 //
@@ -66,8 +66,8 @@ for (const file of files) {
     const line = source.slice(0, found.index).split("\n").length;
     count += 1;
     try {
-      const { title, wide, phone } = drawingOf(found[1].replace(/\n$/, ""), `drawing-${n}`);
-      const html = `<figure class="cpab-drawing"><figcaption>${title}</figcaption><div class="drawn wide">${wide}</div><div class="drawn phone">${phone}</div></figure>`;
+      const { title, wide, middle, phone } = drawingOf(found[1].replace(/\n$/, ""), `drawing-${n}`);
+      const html = `<figure class="cpab-drawing"><figcaption>${title}</figcaption><div class="drawn wide">${wide}</div><div class="drawn phone middle">${middle}</div><div class="drawn phone">${phone}</div></figure>`;
       drawn.push({ line, n, html });
     } catch (error) {
       wrong += 1;
@@ -159,7 +159,7 @@ async function main(): Promise<void> {
   const browser = await chromium.launch();
   const jobs = pages.flatMap(({ name, drawn }) =>
     (["light", ...(dark ? ["dark"] : [])] as const).flatMap((theme) =>
-      ([["wide", 868, Math.min(2, drawn.length)], ["phone", 358, Math.min(5, drawn.length)]] as const).map(
+      ([["wide", 868, Math.min(2, drawn.length)], ["middle", 570, Math.min(3, drawn.length)], ["phone", 358, Math.min(5, drawn.length)]] as const).map(
         ([kind, width, columns]) => ({ name, drawn, theme, kind, width, columns }),
       ),
     ),
