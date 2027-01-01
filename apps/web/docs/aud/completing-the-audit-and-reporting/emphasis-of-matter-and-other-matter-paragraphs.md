@@ -42,6 +42,16 @@ Grizzly Industries, a nonissuer, refuses to disclose material purchases from a s
 
 An emphasis-of-matter paragraph is used only for a matter that is appropriately presented or disclosed and does not require a modified opinion. Neither it nor an other-matter paragraph can make up for a disclosure that management should have made. GAAP requires disclosure of material related party relationships and transactions, so the omission is a misstatement of the financial statements. Because its effect is material but not pervasive, the auditor expresses a qualified opinion and describes the omitted information in the basis for qualified opinion.
 
+```drawing
+id: FIG-AUD-01333
+# A paragraph can point to a note, but not stand in for one
+text: A table. The statements are, In a note: Right; Left out: Misstated. A paragraph, In a note: May point to it; Left out: Cannot fill the gap. Opinion, In a note: Unmodified; Left out: Qualified.
+table Purchases from the supplier | In a note | Left out
+- The statements are | Right | Misstated
+- A paragraph | May point to it | Cannot fill the gap
+- (total) Opinion | Unmodified | __Qualified__
+```
+
 </MultipleChoice>
 
 ### When an Emphasis-of-Matter Paragraph Is Required {/* #when-an-emphasis-of-matter-paragraph-is-required */}
@@ -70,6 +80,20 @@ Honeycomb & Hollow LLP expresses an unmodified opinion on the financial statemen
   > AICPA auditing standards require an emphasis-of-matter paragraph for statements prepared under a special-purpose framework, such as the tax basis, that refers to the note describing the framework.
 
 AICPA auditing standards require an emphasis-of-matter paragraph for a material change in accounting principle, the correction of a material misstatement in previously issued statements, and statements prepared under a special-purpose framework, such as the cash or tax basis. Going concern is no longer on the list, because current standards give substantial doubt its own section. A reviewed prior period calls for an other-matter paragraph, and an uncertainty about litigation is a matter the auditor may emphasize at its discretion.
+
+```drawing
+id: FIG-AUD-01334
+# Only one of these four paragraphs is required
+text: Emphasis, required: Tax basis: Polar. Emphasis, the auditor's choice: Major lawsuit: Panda. Somewhere else: Going concern: its own section; Reviewed prior year: other matter.
+buckets
+- Emphasis, required
+  - Tax basis: __Polar__
+- Emphasis, the auditor's choice
+  - Major lawsuit: Panda
+- Somewhere else
+  - Going concern: its own section
+  - Reviewed prior year: // other matter
+```
 
 </MultipleChoice>
 
@@ -217,6 +241,16 @@ Honeycomb & Hollow LLP expresses an unmodified opinion on the financial statemen
 
 The test is where the matter lives. An emphasis-of-matter paragraph points to something presented or disclosed in the financial statements, such as a change in accounting principle or a special-purpose framework. An other-matter paragraph tells readers about something that is not in the statements but bears on the audit, the auditor's responsibilities, or the report, such as a comparative period that was reviewed rather than audited. Required supplementary information is not in the statements either, but current standards give it a section of its own, as they do supplementary information and other information in an annual report.
 
+```drawing
+id: FIG-AUD-01335
+# Where each client's matter lives decides its place
+text: Questions in order. Is the matter outside the statements? (Not the inventory method or the cash basis). If no: Emphasis of matter. Is it without a section of its own? (Not required supplementary information). If no: That section. At the end: Other matter: Grizzly's reviewed year.
+fork
+- Is the matter outside the statements? ;; Not the inventory method or the cash basis | No > Emphasis of matter
+- Is it without a section of its own? ;; Not required supplementary information | No > That section
+- (end) Other matter: Grizzly's reviewed year
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00975">
@@ -233,6 +267,16 @@ Kodiak Corp., a nonissuer, prepares its financial statements on a contractual ba
   > The alert does not limit or modify the opinion. Like any other-matter paragraph, it leaves the opinion as it is.
 
 A report on contractual basis statements carries two separate paragraphs. The emphasis-of-matter paragraph refers to the note that describes the contractual basis, a matter disclosed in the statements. The alert restricting use concerns the auditor's report itself, so it belongs in an other-matter paragraph, one of the situations in which such a paragraph is required. Neither paragraph modifies the opinion.
+
+```drawing
+id: FIG-AUD-01336
+# One paragraph on the statements, and one on the report
+text: The report on Kodiak: Emphasis of matter: The contractual basis, in a note; Other matter: Who may use this report.
+tree
+- The report on Kodiak
+  - Emphasis of matter ;; The contractual basis, in a note
+  - Other matter ;; Who may use this report
+```
 
 </MultipleChoice>
 
@@ -404,6 +448,15 @@ Honeycomb & Hollow LLP plans to add an emphasis-of-matter paragraph to its repor
 
 Under AICPA auditing standards, an emphasis-of-matter paragraph appears in a separate section of the report with a heading that includes "Emphasis of Matter," clearly refers to the matter and to the note where it is disclosed, and states that the auditor's opinion is not modified with respect to the matter. Significant related party transactions that are properly disclosed are among the matters the auditor may choose to emphasize.
 
+```drawing
+id: FIG-AUD-01337
+# It points to the note and leaves the opinion alone
+text: A sample paragraph under the heading Emphasis of Matter. It refers to Note 7, which describes Bear's significant transactions with entities controlled by its chief executive, and ends by saying that the opinion is not modified with respect to this matter.
+doc Emphasis of Matter
+- As discussed in __Note 7__, Bear has significant transactions with entities controlled by its chief executive. |
+- __Our opinion is not modified__ with respect to this matter. |
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01894">
@@ -438,6 +491,21 @@ Polar Inc., a nonissuer, prepares its financial statements on the income tax bas
 
 AICPA auditing standards require an emphasis-of-matter paragraph for statements prepared under a special-purpose framework such as the tax basis, referring to the note that describes the framework, because readers need to know the statements are not prepared under GAAP. An alert restricting use, which goes in an other-matter paragraph, is required for contractual-basis statements and for regulatory-basis statements not intended for general use. Polar's tax-basis statements are for general use, so they need the emphasis paragraph but no alert.
 
+```drawing
+id: FIG-AUD-01338
+# Every special basis needs the emphasis, and few the alert
+text: A table. Tax basis, like Polar's, Emphasis paragraph: Yes; Alert restricting use: No. Contractual basis, Emphasis paragraph: Yes; Alert restricting use: Yes. Regulatory, not for general use, Emphasis paragraph: Yes; Alert restricting use: Yes.
+table Basis of the statements | Emphasis paragraph | Alert restricting use
+- Tax basis, like Polar's | Yes | __No__
+- Contractual basis | Yes | Yes
+- Regulatory, not for general use | Yes | Yes
+[phone]
+table Basis | Emphasis | Alert
+- Tax, like Polar's | Yes | __No__
+- Contractual | Yes | Yes
+- Regulatory, not for general use | Yes | Yes
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00982">
@@ -471,5 +539,17 @@ Grizzly Industries, an issuer, changed auditors for Year 2. Its annual report on
   > A reaudit is possible, but nothing requires one. The usual approach is to include the predecessor's reissued report.
 
 For a nonissuer whose predecessor's report is not reissued, the successor describes the predecessor's audit in an other-matter paragraph. Issuer filings work differently: the predecessor's report on the prior period is generally reissued and included in the filing alongside the successor's report on the current period. PCAOB standards use explanatory and emphasis paragraphs, not other-matter paragraphs.
+
+```drawing
+id: FIG-AUD-01339
+# Two reports in the filing, or one that mentions the other
+text: Two bars, each with Year 1 and Year 2. In an issuer's filing, like Grizzly's, the predecessor's report on Year 1 is reissued beside the successor's report on Year 2. For a nonissuer whose predecessor does not reissue, the successor's report covers Year 2 and mentions Year 1 in an other-matter paragraph.
+stack max=2 An issuer, like Grizzly
+- dark 1 Year 1 ;; __The predecessor's report__
+- green 1 Year 2 ;; The successor's report
+stack max=2 A nonissuer, when it is not reissued
+- (hatch) 1 Year 1 ;; An other-matter paragraph
+- green 1 Year 2 ;; The successor's report
+```
 
 </MultipleChoice>

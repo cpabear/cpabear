@@ -175,6 +175,19 @@ Bear City follows GASB standards. The auditor's report on its June 30, Year 1, f
 
 AICPA auditing standards (GAAS) use the look-ahead period that the applicable financial reporting framework sets. For a nongovernmental entity under U.S. GAAP, that is one year after the date the financial statements are issued or available to be issued; for an issuer's auditor under PCAOB standards, it is a reasonable period not exceeding one year beyond the balance sheet date. GASB standards use twelve months beyond the financial statement date, plus information currently known about conditions shortly after that period, so Bear City's evaluation looks ahead to June 30, Year 2.
 
+```drawing
+id: FIG-AUD-01304
+# A government's year starts at the balance sheet date
+text: A timeline. Bear City's look-ahead period runs from June 30, Year 1, the date of the statements, to June 30, Year 2. A company under U.S. GAAP would instead look from the issue date, December 15, Year 1, to December 15, Year 2.
+timeline 0..19 pad=40
+- 0 w=300 June 30, Year 1 ;; The statements
+- 5.5 w=260 December 15 ;; Issued
+- 12 w=300 __June 30, Year 2__
+- 17.5 w=260 December 15
+- span green 0..12 Bear City
+- span gray row=2 5.5..17.5 A company under U.S. GAAP
+```
+
 </MultipleChoice>
 
 ### When Management's Evaluation Falls Short {/* #when-managements-evaluation-falls-short */}
@@ -201,6 +214,20 @@ Kodiak Partners, a nonissuer, will have its December 31, Year 1, financial state
   > The evaluation is management's responsibility. The auditor asks management to extend it rather than preparing it for management.
 
 AICPA auditing standards (GAAS) have the auditor's evaluation cover the same period as management's, the period the framework requires. Under ASC 205-40, that is one year after the date the financial statements are issued or available to be issued, here March 15, Year 3. Management's evaluation stops at December 31, Year 2, so the auditor requests that management extend it. Only if management is unwilling does the auditor consider the implications for the report.
+
+```drawing
+id: FIG-AUD-01305
+# Management stops two and a half months too soon
+text: A timeline. March 15: Available to be issued. December 31. March 15. A period: Management's evaluation. A period: Missing.
+timeline 0..17 pad=0
+- year gray 0..12 Year 2
+- year gray 12..17 Year 3
+- 2.5 w=300 March 15 ;; Available to be issued
+- 12 w=260 December 31
+- 14.5 w=260 March 15
+- span gray 2.5..12 Management's evaluation
+- span green 12..14.5 __=yellow Missing__
+```
 
 </MultipleChoice>
 
@@ -341,6 +368,17 @@ Recurring losses and a \$3,000,000 bank loan due in five months, which Cub Enter
 
 Management's plans alleviate substantial doubt only if it is probable that they will be effectively implemented and probable that, once implemented, they will mitigate the conditions within the look-ahead period (for a nonissuer under U.S. GAAP, one year after the date the financial statements are issued or available to be issued). The auditor looks for commitments rather than intentions: a signed lending commitment whose conditions the entity meets, a buyer under contract, committed investors. Plans that depend on parties not yet found, or on assets the entity cannot sell, do not meet the test. Even when the plans alleviate the doubt, the auditor still evaluates the disclosures GAAP requires about the conditions and the plans.
 
+```drawing
+id: FIG-AUD-01306
+# The signed commitment moves the loan out of the danger zone
+text: A timeline. Today. Old due date: $3,000,000. New due date: In about five years. A period: Look-ahead.
+timeline 0..64 pad=40
+- 0 w=200 Today
+- 5 ^ w=420 Old due date ;; $3,000,000
+- 60 w=300 New due date ;; In about five years
+- span green 0..14 Look-ahead
+```
+
 </MultipleChoice>
 
 ### Support from an Owner or Parent {/* #support-from-an-owner-or-parent */}
@@ -378,6 +416,17 @@ A \$2,000,000 loan due in seven months raises substantial doubt about Panda Indu
   > Support from a parent or an owner can alleviate doubt. The auditor evaluates it like any other plan, with evidence of both the supporter's intent and its ability.
 
 Management's plans alleviate substantial doubt only if it is probable that they will be effectively implemented and probable that they will mitigate the conditions within the look-ahead period. A plan that depends on support from a parent requires evidence of both the parent's intent and its ability to provide the support. Bear's signed letter establishes intent, but its negative working capital, its default on its own credit line, and its \$300,000 of cash do not support an ability to provide \$2,000,000 within seven months. The doubt is not alleviated.
+
+```drawing
+id: FIG-AUD-01307
+# A promise of $2,000,000 from a parent with $300,000
+text: Bars to compare. What Panda needs in seven months: $2,000,000. What Bear has: $300,000 (cash) and No source (its credit line is in default).
+stack max=2000000 What Panda needs in seven months
+- gray 2000000 $2,000,000
+stack max=2000000 What Bear has
+- green 300000 $300,000 ;; Cash
+- (hatch) 1700000 __=yellow No source__ ;; Its credit line is in default
+```
 
 </MultipleChoice>
 
@@ -469,6 +518,18 @@ The auditor concludes that substantial doubt about Kodiak Partners' ability to c
 
 When substantial doubt remains, the opinion depends on the disclosure. If the disclosure is adequate, the opinion is unmodified and the report adds a going concern section (nonissuer) or an explanatory paragraph (issuer). If it is inadequate, as here, the statements depart from GAAP, and the auditor expresses a qualified or adverse opinion depending on pervasiveness; an effect that is material but not pervasive calls for a qualified opinion. An adverse opinion for an inappropriate basis applies only when the going concern basis itself should not have been used, and a disclaimer answers a scope limitation.
 
+```drawing
+id: FIG-AUD-01308
+# Kodiak fails only the last question
+text: Questions in order. Is the going concern basis right? If no: Adverse opinion. Is there enough evidence? If no: Qualified opinion or disclaimer. Does the doubt remain? If no: No going concern section. Is it disclosed? (Management refuses). If no: Qualified, or adverse if pervasive. At the end: Unmodified, with the section.
+fork
+- Is the going concern basis right? | No > Adverse opinion
+- Is there enough evidence? | No > Qualified opinion or disclaimer
+- Does the doubt remain? | No > No going concern section
+- Is it disclosed? ;; Management refuses | No > __Qualified__, or adverse if pervasive
+- (end) Unmodified, with the section
+```
+
 </MultipleChoice>
 
 ---
@@ -507,6 +568,16 @@ The auditor of Bear Co. learns that its largest customer has ended its contract,
 
 Reading minutes and performing analytical procedures are among the procedures that bring going concern problems to light. The loss of a principal customer, a supplier's denial of usual trade credit, and negative operating cash flows are each conditions that may raise substantial doubt, and the auditor considers them in the aggregate rather than one at a time. If together they raise substantial doubt, the auditor evaluates management's plans before deciding whether the doubt is alleviated and how to report.
 
+```drawing
+id: FIG-AUD-01309
+# The three conditions are weighed together
+text: Questions in order. Do they raise substantial doubt together? (Customer, supplier, and cash flows). If no: No substantial doubt. Do management's plans fall short? If no: The doubt is alleviated. At the end: The doubt remains.
+fork
+- Do they raise substantial doubt together? ;; Customer, supplier, and cash flows | No > No substantial doubt
+- Do management's plans fall short? | No > The doubt is alleviated
+- (end) The doubt remains
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00845">
@@ -524,6 +595,17 @@ Sloth Security, a nonissuer, will have its December 31, Year 1, financial statem
 
 Management's plans alleviate substantial doubt only if it is probable that they will be effectively implemented and probable that, once implemented, they will mitigate the conditions within the look-ahead period. For a nonissuer under U.S. GAAP, that period runs one year after the date the statements are available to be issued: March 15, Year 3. The signed extension will be implemented, but it only moves the maturity to January 31, Year 3, still inside the period, and Sloth cannot repay the loan then. So the plan does not mitigate the conditions within the look-ahead period, and substantial doubt remains.
 
+```drawing
+id: FIG-AUD-01310
+# The extension is real, but not long enough
+text: A timeline. March 15, Year 2: Available to be issued. January 31, Year 3: New due date. March 15, Year 3: The period ends. A period: Look-ahead period.
+timeline 2.5..15 pad=60
+- 2.5 w=300 March 15, Year 2 ;; Available to be issued
+- 13 ^ w=360 __=yellow January 31, Year 3__ ;; New due date
+- 14.5 w=300 March 15, Year 3 ;; The period ends
+- span green 2.5..14.5 Look-ahead period
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00846">
@@ -540,6 +622,17 @@ Management's plan to alleviate substantial doubt about Cub Entertainment's abili
   > When management's plans depend on a forecast, the auditor evaluates the significant assumptions behind it, such as a 25% rise in sales in an industry growing about 3% a year.
 
 When management's plans depend on prospective financial information such as a cash flow forecast, the auditor evaluates the significant assumptions behind it. Here that means asking whether a 25% rise in ticket sales is supportable when the industry grows about 3% a year, and whether the two new theaters will open in time. The auditor also obtains written representations from management about its plans and their feasibility, but those supplement the evaluation rather than replace it, and the report on the statements gives no opinion on the forecast.
+
+```drawing
+id: FIG-AUD-01311
+# Two new theaters have to explain most of the growth
+text: Bars to compare. Growth in the industry's sales: 3%. Cub's forecast for ticket sales: 3% and 22 points more (can the two theaters bring this in?).
+stack max=25 Growth in the industry's sales
+- gray 3 3%
+stack max=25 Cub's forecast for ticket sales
+- gray 3 3%
+- green 22 __22 points more__ ;; Can the two theaters bring this in?
+```
 
 </MultipleChoice>
 
@@ -574,5 +667,20 @@ After Grizzly Industries, an issuer, defaulted on its senior notes, its auditor 
   > Communicating a critical audit matter never substitutes for required explanatory language. The going concern paragraph is required regardless.
 
 For an issuer, PCAOB standards require an explanatory paragraph, with an appropriate title, immediately following the opinion paragraph. It uses the terms "substantial doubt" and "going concern," avoids conditional language, and, unlike the AICPA version, has no closing sentence saying that the opinion is not modified. Adequately disclosed substantial doubt does not modify the opinion, and a critical audit matter never takes the place of required explanatory language.
+
+```drawing
+id: FIG-AUD-01312
+# The same doubt, in two kinds of report
+text: A table. Where, Issuer, like Grizzly: Right after the opinion paragraph; Nonissuer: A section of its own. Says "substantial doubt" and "going concern", Issuer, like Grizzly: Yes; Nonissuer: Yes. Says that the opinion is not modified, Issuer, like Grizzly: No; Nonissuer: Yes.
+table | Issuer, like Grizzly | Nonissuer
+- Where | __Right after the opinion paragraph__ | A section of its own
+- Says "substantial doubt" and "going concern" | Yes | Yes
+- Says that the opinion is not modified | No | Yes
+[phone]
+table | Issuer | Nonissuer
+- Where | Right after the opinion paragraph | A section of its own
+- Says "substantial doubt" | Yes | Yes
+- Says "not modified" | __No__ | Yes
+```
 
 </MultipleChoice>

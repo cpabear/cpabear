@@ -125,6 +125,24 @@ Bear City's annual comprehensive financial report (ACFR) includes each of the fo
 
 An ACFR has introductory, financial, and statistical sections. The basic financial statements and notes are audited. MD&A and other required supplementary information, such as budgetary comparison schedules presented as RSI, receive limited procedures as RSI. Combining and individual fund statements are supplementary information usually reported on in relation to the financial statements as a whole. The introductory and statistical sections are other information: the auditor reads and considers them under GAAS and identifies them in the Other Information section of its report.
 
+```drawing
+id: FIG-AUD-01358
+# Four parts of one report, and four kinds of work
+text: Bear City's report: Basic statements: Audited; MD&A, budget schedules: Limited procedures; Combining statements: In relation to the whole; Introduction, statistics: Read and consider.
+tree
+- Bear City's report
+  - Basic statements ;; Audited
+  - MD&A, budget schedules ;; Limited procedures
+  - Combining statements ;; In relation to the whole
+  - Introduction, statistics ;; __Read and consider__
+[phone]
+table Part | The auditor's work
+- Basic statements | Audited
+- MD&A, budget schedules | Limited procedures
+- Combining statements | In relation to the whole
+- Introduction, statistics | __Read and consider__
+```
+
 </MultipleChoice>
 
 ---
@@ -265,6 +283,20 @@ The MD&A of Polar Inc., a nonissuer, correctly reports revenue of \$48 million, 
 
 When the auditor finds an apparent material inconsistency, it discusses the matter with management and performs procedures to decide which document is wrong. If the other information is wrong, the auditor seeks its correction and, if it stays uncorrected, describes it in the Other Information section. If the financial statements are wrong, as here, the matter is a misstatement of the statements: the auditor evaluates it like any other, and because management will not correct a misstatement that is material but not pervasive, the auditor expresses a qualified opinion.
 
+```drawing
+id: FIG-AUD-01359
+# It matters which of the two is wrong
+text: A table. To be corrected, If the MD&A were wrong: The MD&A; The income statement is wrong: Revenue of $52 million. If management refuses, If the MD&A were wrong: Describe it in the report; The income statement is wrong: Modify the opinion. Opinion, If the MD&A were wrong: Unmodified; The income statement is wrong: Qualified.
+table | If the MD&A were wrong | The income statement is wrong
+- To be corrected | The MD&A | Revenue of $52 million
+- If management refuses | Describe it in the report | Modify the opinion
+- (total) Opinion | Unmodified | __Qualified__
+[phone]
+table Wrong one | MD&A | Income statement
+- If refused | Describe it in the report | Modify the opinion
+- (total) Opinion | Unmodified | __Qualified__
+```
+
 </MultipleChoice>
 
 ---
@@ -315,6 +347,16 @@ Honeycomb & Hollow LLP audits the financial statements of Bear Co., a nonissuer,
   > The section states that management is responsible for the other information, identifies the other information obtained, and describes the auditor's limited responsibility to read and consider it.
 
 When the auditor obtains some or all of the other information by the report date, a nonissuer's report includes an Other Information section. It states that management is responsible for the other information; identifies the other information obtained before the report date; states that the opinion does not cover it and that the auditor does not express an opinion or any form of assurance on it; describes the auditor's responsibility to read it and consider whether it is materially inconsistent with the statements or otherwise appears to be materially misstated; and says the auditor must describe any uncorrected material misstatement of it.
+
+```drawing
+id: FIG-AUD-01360
+# What the section says, and what it does not promise
+text: A sample Other Information section. Management is responsible for the letter to shareholders and the selected financial data. The opinion does not cover them, and the auditor gives no assurance on them. The auditor's responsibility is to read them, consider whether they are materially inconsistent with the statements, and describe any uncorrected material misstatement.
+doc Other Information
+- __Management is responsible__ for the letter to shareholders and the selected financial data. |
+- Our opinion does not cover them, and we express __no assurance__ on them. |
+- Our responsibility is to read them, consider whether they are materially inconsistent with the statements, and describe any uncorrected material misstatement. |
+```
 
 </MultipleChoice>
 

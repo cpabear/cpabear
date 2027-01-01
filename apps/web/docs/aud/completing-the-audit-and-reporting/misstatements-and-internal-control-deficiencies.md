@@ -123,6 +123,18 @@ What total amount of misstatements should the auditor accumulate?
 
 The auditor accumulates every misstatement identified during the audit except those that are clearly trivial, whether or not management later corrects it. The \$9,000 duplicate invoice falls below the \$12,000 threshold; the other three total \$30,000 + \$55,000 + \$70,000 = \$155,000. Corrected misstatements stay on the record because a pattern of them can reveal a control deficiency. Of the total, only the \$125,000 that remains uncorrected is then evaluated for its effect on the financial statements.
 
+```drawing
+id: FIG-AUD-01313
+# A correction leaves the total at the end, but not the record
+text: Bars to compare. On the auditor's record: $155,000: $30,000 (corrected) and $125,000 (not corrected). Evaluated at the end: $125,000: $125,000 (still in the statements). The $9,000 invoice is below the $12,000 threshold, so it is on neither.
+stack max=155000 On the auditor's record: $155,000
+- gray 30000 $30,000 ;; Corrected
+- green 125000 $125,000 ;; Not corrected
+stack max=155000 Evaluated at the end: $125,000
+- green 125000 $125,000 ;; Still in the statements
+small The $9,000 invoice is below the $12,000 threshold, so it is on neither.
+```
+
 </MultipleChoice>
 
 ### When Management Examines an Area or Declines to Correct {/* #when-management-examines-an-area-or-declines-to-correct */}
@@ -149,6 +161,16 @@ Errors found in a sample of Grizzly Industries' inventory price tests project to
   > The \$20,000 gap between the projection and management's corrections is not a measured misstatement. The projection was an estimate, and what remains is unknown until the auditor tests the repriced inventory.
 
 Asking management to examine a whole class of transactions or account balance is a common response when sampled errors suggest a wider problem. Management's work finds and corrects errors, but it is not evidence that none remain. AICPA auditing standards (GAAS) therefore require the auditor to perform additional audit procedures to determine whether misstatements remain, for example by testing a sample of the repriced items. Any misstatement still found is accumulated with the others and evaluated against the \$500,000 materiality at the end of the audit.
+
+```drawing
+id: FIG-AUD-01314
+# Management fixes, and then the auditor tests again
+text: A timeline. The auditor's sample: Projects $210,000 too much. Grizzly reprices everything: Corrects $190,000. The auditor tests again: Is anything left?
+timeline 0..10 pad=40
+- 1 w=420 The auditor's sample ;; Projects $210,000 too much
+- 5 w=420 Grizzly reprices everything ;; Corrects $190,000
+- 9 w=420 The auditor tests again ;; __Is anything left?__
+```
 
 </MultipleChoice>
 
@@ -218,6 +240,23 @@ Materiality for the audit of Bear Co., a nonissuer, is \$500,000 of pretax incom
   > A disclaimer answers a lack of evidence. Material misstatements that management will not correct lead to a qualified or adverse opinion.
 
 The auditor evaluates uncorrected misstatements individually and in the aggregate, in relation to particular accounts and disclosures as well as the financial statements as a whole. A misstatement that is material on its own is unlikely to be offset by others. Bear's revenue is overstated by \$620,000 against materiality of \$500,000, so the statements are materially misstated even though the duplicate expense accrual brings the net effect on pretax income down to \$40,000. If management will not correct the misstatements, the auditor modifies the opinion.
+
+```drawing
+id: FIG-AUD-01315
+# A small net effect hides two large misstatements
+text: Columns. Materiality: $500,000. Revenue too high: $620,000. Expenses too high: $580,000. Net effect on income: $40,000.
+columns h=360 $
+- gray Materiality | 500000
+- green Revenue // too high | 620000
+- gray Expenses // too high | 580000
+- gray Net effect // on income | 40000
+[phone]
+table | Amount
+- Materiality | $500,000
+- Revenue too high | __$620,000__
+- Expenses too high | 580,000
+- (total) Net effect on income | $40,000
+```
 
 </MultipleChoice>
 
@@ -361,6 +400,19 @@ Management of Panda Industries, a nonissuer, declines to correct misstatements o
 
 If uncorrected misstatements are material, individually or in the aggregate, and management will not correct them, the auditor modifies the opinion. The form depends on pervasiveness. Misstatements whose effect is confined to a few accounts lead to a qualified opinion; misstatements that reach most of the statements, as Panda's do, are pervasive and lead to an adverse opinion. Turning a loss into income shows how material the misstatements are, but it is their spread across the accounts that makes them pervasive: a misstatement of net income confined to one item can be material without being pervasive. A disclaimer is for a lack of evidence, which is not the problem here.
 
+```drawing
+id: FIG-AUD-01316
+# Panda's misstatements reach nearly every part
+text: Income statement: Revenue, too high; Net income, in place of a loss. Balance sheet: Receivables, inventory, and property, too high; Accrued liabilities, too low.
+buckets
+- Income statement
+  - Revenue, too high
+  - Net income, in place of a loss
+- Balance sheet
+  - Receivables, inventory, and // property, too high
+  - Accrued liabilities, too low
+```
+
 </MultipleChoice>
 
 ### Classification Misstatements {/* #classification-misstatements */}
@@ -405,6 +457,22 @@ Kodiak Partners, a nonissuer, will not correct two misclassifications: \$450,000
   > The first changes no covenant, subtotal, or ratio. The second takes the current ratio below the covenant minimum, so it is material even though it is below \$300,000.
 
 A classification misstatement is evaluated with qualitative considerations, such as its effect on covenants, line items and subtotals, and key ratios, not by size alone. The \$450,000 misclassification within current liabilities exceeds materiality but changes nothing users rely on, so the auditor can conclude it is immaterial. The \$180,000 misclassification is below materiality, but correcting it raises current liabilities to \$2,180,000 and lowers the current ratio from \$2,600,000 ÷ \$2,000,000 = 1.30 to \$2,600,000 ÷ \$2,180,000 = about 1.19, below the 1.25 the loan agreement requires. Because it hides a covenant violation, it is material, and if management will not correct it, the auditor modifies the opinion.
+
+```drawing
+id: FIG-AUD-01317
+# The smaller misstatement does the damage
+text: A table. Against $300,000 of materiality, $450,000 of wages: Larger; $180,000 of debt: Smaller. Current ratio, once corrected, $450,000 of wages: 1.30, no change; $180,000 of debt: Falls to 1.19. Covenant of 1.25, $450,000 of wages: Met; $180,000 of debt: Broken. Evaluation, $450,000 of wages: Immaterial; $180,000 of debt: Material.
+table | $450,000 of wages | $180,000 of debt
+- Against $300,000 of materiality | Larger | Smaller
+- Current ratio, once corrected | 1.30, no change | Falls to 1.19
+- Covenant of 1.25 | Met | __=yellow Broken__
+- (total) Evaluation | Immaterial | Material
+[phone]
+table | Wages, $450,000 | Debt, $180,000
+- Current ratio, corrected | 1.30 | 1.19
+- Covenant of 1.25 | Met | __=yellow Broken__
+- (total) Evaluation | Immaterial | Material
+```
 
 </MultipleChoice>
 
@@ -546,6 +614,19 @@ The only control over inventory prices at Bear Co., a nonissuer, was not perform
 
 Severity rests on two questions: how likely it is that the deficiency could result in a misstatement, and how large that misstatement could be. Here both answers point to a material weakness: a reasonable possibility of a material misstatement, with no compensating control. The substantive tests show that no misstatement actually occurred this year, which supports the opinion on the financial statements, but severity depends on what could have happened, not on what did. The auditor communicates the material weakness in writing to those charged with governance and to management.
 
+```drawing
+id: FIG-AUD-01318
+# For five months, nothing would have stopped an error
+text: A timeline. January 1. August 1. December 31. A period: Control performed. A period: No control at all. The tests found no error, but what counts is what could have happened.
+timeline 0..12 pad=40
+- 0 w=260 January 1
+- 7 w=300 August 1
+- 12 w=260 December 31
+- span green 0..7 Control performed
+- span gray 7..12 __=yellow No control at all__
+small The tests found no error, but what counts is what could have happened.
+```
+
 </MultipleChoice>
 
 #### Evaluating Deficiencies in Combination {/* #evaluating-deficiencies-in-combination */}
@@ -605,6 +686,16 @@ The auditor of Bear Co., a nonissuer, assessed control risk for sales cutoff as 
 
 Control deficiencies change the nature, timing, and extent of the remaining work. When tests show that a control the auditor planned to rely on did not operate effectively, the auditor assesses control risk higher for the related assertions and responds with more persuasive substantive evidence: larger samples, more testing at year-end rather than at an interim date, and more reliable types of evidence. The deficiency does not itself modify the opinion on the financial statements; the auditor also evaluates its severity and communicates it as required.
 
+```drawing
+id: FIG-AUD-01319
+# When the control fails, all three parts of the plan move
+text: A table. Control risk, The plan: Low; After the tests: Higher. Sample, The plan: Small; After the tests: Larger. When, The plan: Interim; After the tests: At year-end.
+table Sales cutoff | The plan | After the tests
+- Control risk | Low | __Higher__
+- Sample | Small | Larger
+- When | Interim | At year-end
+```
+
 </MultipleChoice>
 
 ---
@@ -631,6 +722,17 @@ The auditor of Polar Inc., a nonissuer, identifies a material weakness, dates it
   > The written communication is due no later than 60 days after the report release date of March 15, Year 2: 16 days to the end of March, 30 in April, and 14 in May.
 
 Under AICPA auditing standards (GAAS), the auditor communicates significant deficiencies and material weaknesses in writing to those charged with governance, and generally to management as well. The communication is best made by the report release date but must be made no later than 60 days after it. The report release date is the date the auditor grants the entity permission to use the report, here March 15, Year 2, so the deadline is May 14, Year 2. The auditor of an issuer has a stricter deadline: before the auditor's report is issued.
+
+```drawing
+id: FIG-AUD-01320
+# The 60 days start when Polar may use the report
+text: A timeline. March 1: Report date. March 15: Release date. May 14: Last day. A period: 60 days.
+timeline 0..80 pad=40
+- 0 w=300 March 1 ;; Report date
+- 14 w=300 __March 15__ ;; Release date
+- 74 w=300 May 14 ;; Last day
+- span green 14..74 60 days
+```
 
 </MultipleChoice>
 
@@ -712,6 +814,25 @@ What total overstatement of pretax income should the auditor include in the summ
 
 The summary includes all three types of misstatement. The duplicate invoice is a factual misstatement of \$45,000. The obsolescence reserve is below the auditor's range, so the judgmental misstatement is \$160,000 - \$100,000 = \$60,000; an understated reserve overstates inventory and pretax income. The warranty liability of \$300,000 is inside the range of \$280,000 to \$340,000, so it is not misstated. The projected misstatement is the \$35,000 estimate for the population. The total is \$45,000 + \$60,000 + \$35,000 = \$140,000, below the \$300,000 materiality, so the auditor turns to qualitative factors before concluding. Because the projection carries sampling risk, the true amount could be larger.
 
+```drawing
+id: FIG-AUD-01321
+# Three findings count, and the warranty does not
+text: A running total: Invoice recorded twice, $45,000; reserve, up to $160,000, plus $60,000; projected from sample, plus $35,000; too much income, $140,000. The warranty liability is inside the auditor's range, so it adds nothing.
+bridge h=360 $
+- (start) Invoice // recorded twice | 45000
+- Reserve, up // to $160,000 | +60000
+- Projected // from sample | +35000
+- (total) Too much // income | 140000
+small The warranty liability is inside the auditor's range, so it adds nothing.
+[phone]
+table | Amount
+- Invoice recorded twice | $45,000
+- Reserve, up to $160,000 | 60,000
+- Projected from sample | 35,000
+- (total) Too much income | $140,000
+small The warranty liability is inside the auditor's range, so it adds nothing.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01054">
@@ -729,6 +850,20 @@ The auditor of Bear Co., a nonissuer, finds a \$700,000 overstatement of revenue
 
 The auditor keeps a record of corrected misstatements as well as uncorrected ones, because corrected misstatements can reveal control deficiencies. Bear corrected the \$700,000 cutoff error, so it no longer affects the statements, and the remaining uncorrected misstatements are immaterial, so the opinion can be unmodified. But Bear's own controls did not catch a misstatement larger than the \$400,000 materiality, and a material misstatement found by the auditor that the entity's controls would not have detected is an indicator of a material weakness. The auditor evaluates the deficiency's severity and communicates a material weakness in writing to those charged with governance and to management.
 
+```drawing
+id: FIG-AUD-01322
+# One error, and two questions about it
+text: A table. The question, The statements: What is still wrong?; Internal control: What did the controls miss? The $700,000 error, The statements: Corrected; Internal control: Not caught. Result, The statements: Unmodified opinion; Internal control: Material weakness.
+table | The statements | Internal control
+- The question | What is still wrong? | What did the controls miss?
+- The $700,000 error | Corrected | __Not caught__
+- (total) Result | Unmodified opinion | Material weakness
+[phone]
+table | Statements | Controls
+- The $700,000 | Corrected | __Not caught__
+- (total) Result | Unmodified opinion | Material weakness
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01055">
@@ -745,6 +880,19 @@ An auditor sets materiality for Kodiak Partners at 5% of pretax income, estimate
   > This uses planning materiality. Before evaluating uncorrected misstatements, the auditor reassesses materiality in light of actual results, which are well below the estimate.
 
 Before evaluating uncorrected misstatements, the auditor reassesses materiality in light of the entity's actual results: 5% × \$6,000,000 = \$300,000. An overstatement of inventory and an understatement of accrued liabilities both overstate pretax income, so the aggregate is \$180,000 + \$150,000 = \$330,000. The misclassification leaves pretax income unchanged and is evaluated against the two expense lines. Because \$330,000 exceeds the revised materiality, the uncorrected misstatements are material in the aggregate, and if Kodiak will not correct them, the auditor modifies the opinion.
+
+```drawing
+id: FIG-AUD-01323
+# Actual income is lower, and so is the limit
+text: Bars to compare. Materiality in planning, 5% of $9,000,000: $450,000. Materiality now, 5% of $6,000,000: $300,000. Income overstated by $330,000: $180,000 (inventory) and $150,000 (accrued liabilities).
+stack max=450000 Materiality in planning, 5% of $9,000,000
+- gray 450000 $450,000
+stack max=450000 Materiality now, 5% of $6,000,000
+- gray 300000 $300,000
+stack max=450000 Income overstated by __$330,000__
+- green 180000 $180,000 ;; Inventory
+- green 150000 $150,000 ;; Accrued liabilities
+```
 
 </MultipleChoice>
 
@@ -779,5 +927,15 @@ In an audit of Panda Industries, a nonissuer, one employee maintains the vendor 
   > The classification is right, but significant deficiencies and material weaknesses must be communicated in writing. Oral communication is allowed only for other deficiencies communicated to management.
 
 Severity turns on how likely a misstatement is and how large it could be. The controller's weekly review compensates for the lack of segregation, so a material misstatement is not reasonably possible and the deficiency is not a material weakness. Because the auditor judges it important enough to merit the attention of those charged with governance, it is a significant deficiency. Under AICPA auditing standards (GAAS), significant deficiencies and material weaknesses are communicated in writing to those charged with governance, and generally to management, no later than 60 days after the report release date.
+
+```drawing
+id: FIG-AUD-01324
+# The weekly review lowers the severity by one step
+text: Questions in order. Is a material misstatement reasonably possible? (The controller's review makes it not). If yes: Material weakness, in writing. Does it merit the attention of those in charge? If no: A deficiency only. At the end: Significant deficiency, in writing.
+fork
+- Is a material misstatement reasonably possible? ;; The controller's review makes it not | Yes > Material weakness, in writing
+- Does it merit the attention of those in charge? | No > A deficiency only
+- (end) Significant deficiency, in writing
+```
 
 </MultipleChoice>
