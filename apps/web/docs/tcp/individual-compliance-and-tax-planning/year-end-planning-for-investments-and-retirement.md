@@ -19,11 +19,13 @@ A full case then follows one couple, Drew and Kelly Bruin, from a December proje
 
 ## Investments: Losses, Gains, and the NIIT {/* #investments-losses-gains-and-the-niit */}
 
+<Picture name="pruning-the-losers" />
+
 **Harvesting losses** means selling investments worth less than their basis to offset gains already realized. Losses offset gains first, then up to \$3,000 of ordinary income, and the rest carries forward (see [The \$3,000 Loss Limit and Carryforwards](../../reg/property-transactions/gains-and-losses.md#the-3000-loss-limit-and-carryforwards)). A harvested loss is worth the most against short-term gains and against long-term gains taxed at 15% or 20% plus the NIIT, and nothing against a gain that would have been taxed at 0%. It also lowers the basis of the replacement investment, so some of the saving can come back later. The **wash sale rule** disallows the loss if the client buys substantially identical securities within 30 days before or after the sale, including purchases in the client's IRA or by the client's spouse (see [Wash Sales](../../reg/property-transactions/gains-and-losses.md#wash-sales)). The usual fix is to buy a similar but not identical fund, or to wait 31 days.
 
 **Harvesting gains** is the mirror image for a low-income year. Long-term gains that fit within the 0% band (taxable income up to \$98,900 on a 2026 joint return) are tax-free, so the client can sell appreciated shares and buy them right back to raise the basis. Ordinary income fills the brackets first, and qualified dividends and long-term gains stack on top of it, so the room left in the band is \$98,900 minus taxable income from everything else, qualified dividends included. The band ends a little below the top of the 12% bracket (\$100,800 on a 2026 joint return), so "fill the 12% bracket" slightly overshoots it. The gain still raises AGI, which can cost phase-out items such as the senior deduction.
 
-<Picture name="coin-sprout" />
+<Picture name="surtax-sprinkles" />
 
 The **net investment income tax** is 3.8% of the lesser of net investment income or MAGI above \$250,000 for a joint return (\$200,000 single), thresholds that are not indexed. When investment income is the smaller amount, reduce it: harvest losses, hold municipal bonds, or spread a gain with an installment sale. When MAGI above the threshold is smaller, anything that lowers MAGI lowers the NIIT, including a deferred invoice or a pretax retirement contribution. And a client who buys a mutual fund in December, just before its annual capital gain distribution, is taxed on gains the fund earned before the purchase.
 
@@ -142,7 +144,7 @@ Losses net within their own group first, and only a net loss crosses over. Peyto
 
 ### Gifts of Appreciated Shares to Family {/* #gifts-of-appreciated-shares-to-family */}
 
-<Picture name="giving" />
+<Picture name="shares-to-grandmother" />
 
 A client who pays 15% or 20% on long-term gains, plus the NIIT, can sometimes have a gain taxed at 0% instead by giving appreciated shares to an adult child or a parent in a lower bracket, who then sells them. A gift is not a sale, so the donor recognizes nothing. The recipient takes the donor's basis (carryover basis) and adds the donor's holding period, so shares the donor held more than a year produce a long-term gain even if the recipient sells them the next week. If the recipient's taxable income, including the gain, stays within the 0% band (\$49,450 for a single filer in 2026), the gain is tax-free.
 
@@ -176,6 +178,8 @@ Income from a trade or business in which the client does not materially particip
 Material participation is tested for the whole year, so hours worked in December count. The test most clients meet is more than 500 hours in the activity during the year; the others are in [Material Participation Tests](../passive-activity-and-at-risk-loss-limitations/passive-activity-and-at-risk-loss-limitations.md#material-participation-tests). A client who has worked 450 hours by late November can cross the line with a few weeks of real work in the business's operations, recorded in a log, calendar, or other records made at the time. Work done as an investor, such as reviewing financial statements without taking part in day-to-day management, does not count. The planning can run the other way, too: a client with passive losses from other activities may want a profitable activity to stay passive, so that its income absorbs those losses.
 
 An S corporation shareholder's share of the corporation's income is not self-employment income, so for a shareholder, material participation removes the NIIT without adding self-employment tax.
+
+<Picture name="silent-or-working-owner" />
 
 > **Example:** Oakley owns 30% of Panda Industries, an S corporation, and expects a \$100,000 share of its income. Oakley files jointly, with MAGI of \$400,000 and \$20,000 of other investment income. If Oakley does not materially participate, net investment income is \$120,000 and the NIIT is 3.8% × \$120,000 = \$4,560. If Oakley does, the NIIT falls to 3.8% × \$20,000 = \$760.
 
@@ -297,7 +301,7 @@ The FSA salary reduction is excluded from Parker's income and FICA wages. Income
 
 ### Required Minimum Distributions {/* #required-minimum-distributions */}
 
-<Picture name="retired" />
+<Picture name="must-take-some-out" />
 
 A traditional IRA owner must take required minimum distributions (RMDs) starting at the applicable age: 73 for people born from 1951 through 1959, and 75 for people born in 1960 or later (see [Traditional IRA](../personal-financial-planning/personal-financial-planning.md#traditional-ira)). Each year's RMD is the account balance at the end of the prior year divided by a life expectancy factor from the IRS tables, and it must be taken by December 31. The first RMD alone may wait until April 1 of the next year. Waiting has a cost, though: the second RMD is still due by December 31 of that year, so two distributions land in one year, where they can push the client into a higher bracket, trim the senior deduction, or make more Social Security benefits taxable. The second RMD is also a little larger, because it is figured on the account balance at the end of the first year, and a first RMD not yet taken is still in that balance. As with any income, the choice is made by projecting both years.
 
@@ -377,7 +381,7 @@ timeline -1..31
 
 ### Converting Nondeductible IRA Contributions {/* #converting-nondeductible-ira-contributions */}
 
-<Picture name="coin-move" />
+<Picture name="back-door-to-garden" />
 
 A client whose income is too high for a Roth IRA contribution, or for a deductible traditional IRA contribution, can still make a nondeductible traditional IRA contribution and convert it to a Roth IRA, a move often called a backdoor Roth. The contribution creates basis, which is not taxed again when converted. The conversion is taxed under the IRA pro rata (aggregation) rule, though: all of the client's traditional, SEP, and SIMPLE IRAs are treated as one account, so every dollar converted carries the same share of basis. That share is the basis divided by the total of all those IRAs' balances at December 31 of the conversion year, plus the year's distributions and conversions. A client with a large pretax IRA balance pays tax on most of the conversion, and the unused basis carries forward on Form 8606.
 
@@ -500,7 +504,7 @@ Reese's 2026 tax for the estimated tax rules is \$36,000 + \$14,000 + \$1,000 = 
 
 ## Case: Planning for the Bruins {/* #case-planning-for-the-bruins */}
 
-<Picture name="client-visit" />
+<Picture name="couple-at-the-advisers" />
 
 On December 3, 2026, Honeycomb & Hollow LLP, the Bruins' CPA firm, reviews Drew and Kelly Bruin's 2026 projection. The case uses published 2026 inflation-adjusted amounts as changed by OBBBA, and published 2027 amounts, because some options move income into 2027. A script computed every amount.
 
@@ -896,7 +900,7 @@ The conversion is ordinary income, taxed at 22%: \$4,400. It is not net investme
 
 ### The Fourth-Quarter Estimate {/* #the-fourth-quarter-estimate */}
 
-<Picture name="check" />
+<Picture name="january-payment" />
 
 Under the baseline, the required annual payment is the lesser of 90% of the 2026 tax (\$42,971) or 110% of the 2025 tax (\$41,800), because 2025 AGI exceeded \$150,000. Each installment must be \$10,450. Drew's withholding counts as \$5,000 per quarter, so with Kelly's \$5,000 estimates the April, June, and September installments were each \$10,000, or \$450 short.
 

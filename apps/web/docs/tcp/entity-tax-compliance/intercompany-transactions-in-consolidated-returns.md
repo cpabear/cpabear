@@ -19,7 +19,7 @@ The chapter builds on [Consolidated Returns](./consolidated-returns.md), which c
 
 ### The Matching Rule {/* #the-matching-rule */}
 
-<Picture name="hourglass" />
+<Picture name="two-halves-of-a-sale" />
 
 An **intercompany transaction** is any transaction between two members of the group. The regulations call the member that sells or performs **S** and the member that buys or pays **B**. S's income, gain, deduction, or loss from the transaction is its **intercompany item**; B's later income, deduction, gain, or loss from what it bought is its **corresponding item**.
 
@@ -78,7 +78,7 @@ The matching rule changes when S reports its gain; it does not change B's basis.
 
 ### Inventory {/* #inventory */}
 
-<Picture name="warehouse" />
+<Picture name="goods-still-in-the-family" />
 
 When one member sells inventory to another, S's profit is deferred until B sells the goods to an outsider. B's cost of goods sold reflects the price it paid S, so the group is taxed on the right total once both members' items are counted.
 
@@ -206,7 +206,7 @@ Kodiak Realty's \$40,000 loss on the sale to Cub Supply is an intercompany item,
 
 ### Depreciable Property {/* #depreciable-property */}
 
-<Picture name="factory-machine" />
+<Picture name="gain-doled-out-yearly" />
 
 When B buys depreciable property from S, B depreciates its higher cost. S's gain is taken into account each year in an amount equal to B's extra depreciation, so the two offset and the group's net deduction is the depreciation a single corporation would have had. The gain taken in this way is ordinary income, because it offsets ordinary depreciation.
 
@@ -335,7 +335,7 @@ Bear Co.'s intercompany item is its \$50,000 fee less the \$30,000 it spent on t
 
 ### Intercompany Dividends {/* #intercompany-dividends */}
 
-<Picture name="check" />
+<Picture name="pocket-to-pocket" />
 
 A dividend from one member to another is **excluded** from the receiving member's gross income. No DRD is claimed on it, and it does not count in the DRD limit. Instead, the parent reduces its basis in the paying subsidiary's stock (see [Basis in Subsidiary Stock](#basis-in-subsidiary-stock)). Dividends from corporations **outside** the group, even ones the parent owns 79% of, are included in income and get the regular DRD.
 
@@ -475,7 +475,7 @@ small Bear Co. took the land at its $110,000 value.
 
 ### The Acceleration Rule {/* #the-acceleration-rule */}
 
-<Picture name="leaving" />
+<Picture name="clock-stops-early" />
 
 Sometimes the matching rule can no longer work, because S or B is leaving the group, or because the property leaves in a way that will never produce a matching item for B. In that case, the **acceleration rule** takes S's remaining deferred item into account immediately before the event. If Panda Industries sold all of Panda Retail's stock in the depreciation example above at the end of 2027, Panda Industries would take its remaining \$40,000 of deferred gain into account on the group's 2027 return.
 
@@ -754,7 +754,7 @@ table 2026 | Separate | Together
 
 ### 2027: The Land Leaves the Group {/* #2027-the-land-leaves-the-group */}
 
-<Picture name="land-deal" />
+<Picture name="land-leaves-the-fence" />
 
 In 2027, Cub Supply sells the rest of the goods it bought from Bear Co. to customers, and on October 1, 2027, Kodiak Realty sells the land to an unrelated buyer for \$280,000. The members' ordinary results, computed as if each filed alone, are Bear Co. \$650,000, Cub Supply \$180,000, and Kodiak Realty (\$60,000), and there are no other capital, §1231, dividend, or charitable items.
 

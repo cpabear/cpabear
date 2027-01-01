@@ -7,7 +7,7 @@ description: "Project a client's tax, find the marginal rate, and time income an
 
 ## Introduction {/* #introduction */}
 
-<Picture name="client-visit" />
+<Picture name="autumn-tax-visit" />
 
 Every fall, tax advisers project their individual clients' income and deductions for the year and look for moves that still have time to work: a December invoice sent in January, a gift made in stock instead of cash, a losing investment sold to offset a gain, an estimated payment sized to avoid a penalty. After December 31, most of the numbers are fixed, so this review is where planning pays.
 
@@ -19,7 +19,7 @@ This chapter applies rules taught mostly in [Health Accounts, Deductions, and Es
 
 ## Building the Projection {/* #building-the-projection */}
 
-<Picture name="pay-stubs" />
+<Picture name="draft-from-pay-stubs" />
 
 A year-end projection is a draft of the current year's return, prepared while there is still time to change it. It starts from **year-to-date data**: pay stubs, brokerage statements, and the business books through the latest month. Items that arrive evenly, such as a salary, can be annualized; lumpy items, such as a business that bills most of its work in December, need their actual pattern. Next come the **known events** through December 31: remaining paychecks, a scheduled bonus, a closing on a sale, a required minimum distribution. Last are the items that need **judgment**: bonuses not yet set, mutual fund capital gain distributions (funds publish estimates in November and December), and Schedules K-1 that will arrive after the year closes, which the projection estimates from last year's K-1 and what the client knows. Flag each one; a plan that works only if one estimate is right is fragile.
 
@@ -222,7 +222,7 @@ small Up $12,500 for a $10,000 bonus.
 
 ### Social Security Benefits and the Marginal Rate {/* #social-security-benefits-and-the-marginal-rate */}
 
-<Picture name="retired" />
+<Picture name="retiree-and-the-bump" />
 
 For a retiree who collects Social Security, the bracket rate can understate the cost of other income by almost half. Benefits become taxable as **provisional income** (AGI before the benefits, plus tax-exempt interest, plus half of the benefits) rises past two base amounts that are fixed by statute and not indexed: \$32,000 and \$44,000 on a joint return, and \$25,000 and \$34,000 for a single filer. Between the two base amounts, each extra dollar of other income makes 50 cents of benefits taxable. Above the second, it makes 85 cents taxable, until 85% of the benefits is taxable; the full computation is in REG's [Retirement Income and Social Security](../../reg/taxation-of-individuals/gross-income.md#retirement-income-and-social-security). In that 85% zone, a dollar of IRA income adds \$1.85 of taxable income, so the 12% bracket costs 22.2% and the 22% bracket costs 40.7%.
 
@@ -303,7 +303,7 @@ The basic principle is to recognize income in the year it will be taxed at the l
 | **Accelerate deductions** (prepay deductible expenses, bunch charitable gifts) | This year's rate is higher, or a deduction is scheduled to shrink |
 | **Defer deductions** | Next year's rate will be higher, or next year is the year the client will itemize |
 
-<Picture name="signpost" />
+<Picture name="promotion-next-year" />
 
 The reverse moves are right more often than people expect. A client who expects a **higher rate next year** (a promotion, a spouse returning to work, the end of start-up losses) should pull income into this year and push deductions into the next. So should a surviving spouse: the survivor files jointly for the year of death, then as single (or as a qualifying surviving spouse for two years only with a dependent child), with brackets about half as wide. A **phase-out** can point either way, and some benefits fall in steps: the car loan interest deduction falls by \$200 for each \$1,000 or part of \$1,000 of MAGI over the threshold, so the first dollar over a step costs the whole step.
 
@@ -523,7 +523,7 @@ Points are prepaid interest, so the general rule spreads them over the life of t
 
 ### Deferring a Gain with an Installment Sale {/* #deferring-a-gain-with-an-installment-sale */}
 
-<Picture name="seller-note" />
+<Picture name="farm-sold-in-december" />
 
 A client who sells property in December does not always report the whole gain this year. When at least one payment arrives after the year of sale, the installment method under §453 applies automatically, unless the seller elects out, and spreads the gain over the years the cash comes in. Each payment of principal is part gain, at the **gross profit percentage**: the gross profit (selling price less adjusted basis) divided by the contract price. A December closing with most of the price due in January moves most of the gain into next year, which helps when next year's rate is lower or when this year's MAGI is near a phase-out or the NIIT threshold. The mechanics are in [Installment Sales (IRC §453)](../property-transactions/gains-and-losses-on-asset-disposition.md#installment-sales-irc-453).
 
@@ -608,7 +608,7 @@ svg h=496 w=760
 <picture name="cash" x="160" y="460" width="104" height="100" /><picture name="cash" x="420" y="460" width="104" height="100" /><picture name="cash" x="670" y="460" width="104" height="100" />
 ```
 
-<Picture name="shares" />
+<Picture name="oldest-tree-to-charity" />
 
 The best property to give, to a DAF or directly, is usually **appreciated long-term stock**. The donor deducts its fair market value (up to 30% of AGI for gifts to public charities, with a five-year carryforward) and never pays tax on the appreciation. A donor who wants to keep the position can buy the shares back with the cash that would have been given, at a new, higher basis; the wash sale rule applies only to losses.
 
@@ -775,7 +775,7 @@ timeline 0..5 pad=0
 
 ### Qualified Charitable Distributions {/* #qualified-charitable-distributions */}
 
-<Picture name="donation-jar" />
+<Picture name="straight-from-the-ira" />
 
 For a client who is 70½ or older, the best way to give is often straight from a traditional IRA. A **qualified charitable distribution (QCD)** is a distribution that the IRA trustee pays directly to a public charity. It is excluded from gross income rather than deducted, up to a limit per IRA owner that started at \$100,000 a year and has been indexed for inflation since 2024, and it counts toward the owner's required minimum distribution. No charitable deduction is allowed for the same dollars. An exclusion beats a deduction in several ways: it helps a client who takes the standard deduction, it escapes the 0.5% floor and the percentage-of-AGI limits, and it lowers AGI, which can protect the senior deduction, keep Social Security benefits from becoming taxable, and keep MAGI under the NIIT threshold.
 

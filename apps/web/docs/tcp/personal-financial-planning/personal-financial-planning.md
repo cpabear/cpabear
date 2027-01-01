@@ -7,7 +7,7 @@ description: "Retirement plans, investment risk, education funding, insurance, a
 
 ## Introduction {/* #introduction */}
 
-<Picture name="client-visit" />
+<Picture name="whole-life-on-the-table" />
 
 Personal financial planning is where TCP looks past the current year's return. A CPA reviewing a client's Form 1040 sees the retirement contributions, the investment income, the tuition payments, and the insurance premiums, and is often the first adviser to notice that a different choice would leave the client better off. The blueprint tests that role. You need to know the advantages and disadvantages of retirement plans, investments, education funding tools, and insurance, and to understand how ownership and beneficiary designations decide who receives an asset at death. You also need to prepare comparison schedules and compute after-tax returns. This chapter takes those topics in that order.
 
@@ -28,7 +28,7 @@ Every retirement account answers the same three questions: are contributions mad
 | **Required minimum distributions (RMDs)** | Must begin by April 1 of the year after the owner reaches the applicable age (73, rising to 75 for people born in 1960 or later) |
 | **Early withdrawal** | 10% additional tax before age 59½, with exceptions such as disability, qualified higher education expenses, and up to \$10,000 for a first home |
 
-<Picture name="coin-jar" />
+<Picture name="early-door-with-exceptions" />
 
 An exception to the additional tax covers only the amount that meets it. The education exception, for example, applies up to the qualified higher education expenses the owner pays that year for the owner, a spouse, a child, or a grandchild; the rest of an early withdrawal still bears the 10%. None of the exceptions changes the income tax: a distribution of deductible contributions and earnings is ordinary income whatever it pays for.
 
@@ -97,7 +97,7 @@ The amount converted is ordinary income, except the part that returns nondeducti
 
 > **Example:** Sam, age 40, earns too much to contribute to a Roth IRA. In 2026 Sam makes a \$7,000 nondeductible contribution to a traditional IRA and converts it the same month. Sam also has a rollover IRA from a former employer's 401(k), all pretax, worth \$63,000 at year-end. Sam's \$7,000 of basis is 10% of the \$70,000 total (\$63,000 plus the \$7,000 converted), so only \$700 of the conversion is tax-free, and \$6,300 is ordinary income.
 
-<Picture name="hourglass" />
+<Picture name="five-rings-of-a-tree" />
 
 Converted money then comes out of the Roth IRA after regular contributions and before earnings. Because it was taxed when converted, it is not taxed again. But each conversion starts its own five-year period, beginning January 1 of the year of the conversion, and an owner under 59½ who withdraws converted money within that period owes the 10% additional tax on the part that was taxable at conversion. Without that rule, an owner could convert and withdraw at once to avoid the additional tax on a traditional IRA withdrawal.
 
@@ -440,7 +440,7 @@ timeline 0..34
 
 ### Preparing a Retirement Plan Comparison Schedule {/* #preparing-a-retirement-plan-comparison-schedule */}
 
-<Picture name="signpost" />
+<Picture name="tax-now-or-later-doors" />
 
 The blueprint asks you to prepare a schedule that helps a client choose among plans. The core of most schedules is an after-tax comparison of pretax and Roth contributions. The rule is simple: if the tax rate at withdrawal will be lower than the rate today, the pretax account wins; if it will be higher, the Roth wins; if the rates are the same, the two come out equal.
 
@@ -549,7 +549,7 @@ When a bond matures or pays interest, the cash has to be invested again, and if 
 | **Municipal bonds** | Interest rate risk; generally low credit risk for general obligation bonds | Interest generally **exempt from federal income tax** (and often from state tax in the issuing state); interest on private activity bonds is an AMT preference |
 | **U.S. Treasury securities** | Minimal credit risk; interest rate risk rises with maturity | Interest taxed federally but exempt from state and local tax |
 
-<Picture name="coin-sprout" />
+<Picture name="heirs-get-a-fresh-price" />
 
 For equities, the timing of the tax matters as much as the rate. Appreciation is not taxed until the stock is sold, and appreciation still held at death escapes income tax entirely because the heirs' basis steps up to fair market value.
 
@@ -1001,7 +1001,7 @@ small The $500,000 policy that Drew still owned is included too.
 
 #### Selling a Policy: The Transfer-for-Value Rule {/* #selling-a-policy-the-transfer-for-value-rule */}
 
-<Picture name="note-for-cash" />
+<Picture name="policy-changes-hands" />
 
 The income tax exclusion for death benefits has an important exception. When a policy, or an interest in one, is transferred for value, the buyer later excludes only what it paid for the policy plus the premiums it paid afterward, and the rest of the death benefit is ordinary income. This **transfer-for-value rule** keeps investors from buying policies on other people's lives and collecting the profit tax-free.
 
@@ -1128,7 +1128,7 @@ Disability benefits are tax-free only to the extent they come from premiums the 
 
 ## Legal Ownership of Assets and Beneficiary Designations {/* #legal-ownership-of-assets-and-beneficiary-designations */}
 
-<Picture name="deed" />
+<Picture name="two-names-on-the-door" />
 
 How an asset is titled decides three things at death: who receives it, whether it goes through probate, and how much of it is included in the gross estate (and therefore gets a new basis). For 2026, the basic exclusion amount is \$15,000,000 per person, fixed by OBBBA for 2026 and indexed after that (\$15,480,000 for 2027), and portability lets a surviving spouse use the deceased spouse's unused exclusion. With exclusions that large, most clients owe no estate tax, so ownership planning usually turns on income tax basis, probate, and making sure assets reach the intended people. The estate and gift tax system itself is covered in [Gift Taxation](/textbook/tcp/gift-taxation).
 
@@ -1195,7 +1195,7 @@ stack max=500000 Robin's half: basis of $200,000
 
 ### Beneficiary Designations {/* #beneficiary-designations */}
 
-<Picture name="form" />
+<Picture name="old-name-on-the-form" />
 
 Beneficiary designations on retirement accounts, life insurance, and payable-on-death or transfer-on-death accounts **override** the will. If a client's will leaves everything to the children but the 401(k) beneficiary form still names a former spouse, the former spouse receives the account. (Federal law governs employer plans, so the form controls. For IRAs and life insurance, many states revoke a former spouse's designation automatically at divorce, but no client should rely on that instead of updating the form.)
 
@@ -1270,7 +1270,7 @@ buckets
 
 #### Inherited IRAs {/* #inherited-iras */}
 
-<Picture name="estate" />
+<Picture name="ten-year-emptying-jar" />
 
 The beneficiary named on an IRA also decides how long the money can keep growing tax-deferred. Most individual beneficiaries must empty an inherited IRA by the end of the **tenth year** after the year of the owner's death, and if the owner had already reached the required beginning date, they must also take annual distributions in the meantime.
 

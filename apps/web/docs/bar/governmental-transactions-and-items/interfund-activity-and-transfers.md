@@ -132,7 +132,7 @@ fork
 
 #### Borrowing From Another Fund vs. Issuing Bonds {/* #borrowing-from-another-fund-vs-issuing-bonds */}
 
-<Picture name="city-bond" />
+<Picture name="borrow-next-door" />
 
 A governmental fund reports money it borrows from another fund very differently from money it borrows from investors. When a capital projects fund issues bonds, the proceeds are an **other financing source**, and the bonds themselves are not a liability of the fund: they are general long-term debt, reported only in the government-wide statements. When the same fund borrows from the General Fund instead, nothing is reported among other financing sources. Interfund loans are reported only as interfund receivables and payables, so the borrowing fund records a liability, due to the General Fund or, for a long-term loan, an **advance from** the General Fund, and keeps it on its own balance sheet until the loan is repaid, however many years that takes. Its fund balance does not change, because the cash it received is matched by the liability.
 
@@ -562,7 +562,7 @@ svg h=310
 <rect x="0" y="0" width="1040" height="310" fill="var(--track)" /><rect x="1054" y="0" width="626" height="310" fill="var(--track)" />
 <text x="30" y="56" font-weight="500">Governmental activities</text><text x="1084" y="56" font-weight="500">Business-type activities</text>
 <picture name="workshop" x="150" y="229" width="150" height="150" /><text x="150" y="268" text-anchor="middle">Motor pool</text>
-<picture name="shield" x="790" y="229" width="150" height="150" /><text x="790" y="268" text-anchor="middle">Police</text>
+<picture name="city-safety-hub" x="790" y="229" width="150" height="150" /><text x="790" y="268" text-anchor="middle">Police</text>
 <picture name="well-pump" x="1520" y="229" width="150" height="150" /><text x="1520" y="268" text-anchor="middle">Water utility</text>
 <arrow x="270" y="118" width="410" height="80" class="gray" text="Eliminated" />
 <arrow x="900" y="118" width="500" height="80" class="green" way="back" text="Stays" />

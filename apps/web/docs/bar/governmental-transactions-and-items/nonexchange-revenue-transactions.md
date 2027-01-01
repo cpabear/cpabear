@@ -233,7 +233,7 @@ timeline 0..8
 
 ## Derived Tax Revenue: Sales Tax {/* #derived-tax-revenue-sales-tax */}
 
-<Picture name="register" />
+<Picture name="sales-tax-at-till" />
 
 Bear City imposes a 2% sales tax. December 20X4 taxable sales are \$15,000,000, so retailers owe \$300,000, which they remit in January 20X5. Bear City's availability period for sales taxes is 60 days.
 
@@ -315,7 +315,7 @@ timeline -2..14
 
 ### Income Taxes {/* #income-taxes */}
 
-<Picture name="pay-stubs" />
+<Picture name="income-tax-withheld" />
 
 An income tax is also a derived tax revenue: it is imposed on exchanges between other parties, such as an employer paying wages or a business earning profits. The underlying exchange is the **earning of the income**, so on the accrual basis a government recognizes income tax revenue in the period in which taxpayers earn the income, net of the refunds it expects to pay on that income. When the cash arrives does not matter. Tax withheld from December wages and remitted in January is revenue of the year the wages were earned, and so is the balance taxpayers pay with their returns after year-end. Withholding that exceeds the tax due is not revenue, because the government expects to refund it. Cash received before the income is earned, such as an estimated payment toward next year's tax, is a liability.
 
@@ -411,7 +411,7 @@ small The last $100,000 is never collected, so it is not revenue.
 
 ### Example {/* #example */}
 
-<Picture name="tax-return" />
+<Picture name="property-tax-lineup" />
 
 Bear City levies \$10,000,000 of property taxes for fiscal year 20X5 (July 1, 20X4 to June 30, 20X5). It expects 2% (\$200,000) to be uncollectible. Collections are:
 
@@ -656,7 +656,7 @@ stack max=1200000 The $1,200,000 of allowable costs
 
 ### Example: A Time Requirement Only {/* #example-a-time-requirement-only */}
 
-<Picture name="hourglass" />
+<Picture name="wait-for-next-year" />
 
 In June 20X5, Bear City receives \$300,000 from the state that may be spent only in fiscal 20X6, with no other conditions. All requirements except time are met, so the city records a **deferred inflow** on both bases and recognizes the revenue in fiscal 20X6.
 
@@ -756,7 +756,7 @@ On-behalf payments for fringe benefits and salaries are reported by the employer
 
 ### Endowments and Donated Capital Assets {/* #endowments-and-donated-capital-assets */}
 
-<Picture name="painting-gift" />
+<Picture name="endowment-gift" />
 
 Two kinds of gifts from private donors need a closer look.
 

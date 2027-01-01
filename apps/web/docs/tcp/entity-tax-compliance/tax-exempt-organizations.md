@@ -52,7 +52,7 @@ fork
 
 ### Exempt Purposes {/* #exempt-purposes */}
 
-<Picture name="donation" />
+<Picture name="charity-soup-table" />
 
 Section 501(c)(3) lists the qualifying purposes: **religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals.** "Charitable" is broad. It includes relieving the poor, advancing education or religion, and lessening the burdens of government. One purpose earns the exemption but not the deduction: gifts to a group that tests for public safety are not deductible, because §170 leaves that purpose out of its own list.
 
@@ -131,7 +131,7 @@ Some organizations are public charities because of what they are: churches, scho
 
 Two rules decide most questions. First, gifts from any one donor count as public support only up to 2% of total support for the period, so a founder's large gift counts in full in total support but only in part as public support. Grants from governmental units and from other publicly supported charities are not limited. Second, total support includes gifts, grants, membership fees, and gross investment income such as interest and dividends, but not gains from selling capital assets.
 
-<Picture name="donation-jar" />
+<Picture name="many-small-givers" />
 
 An organization below one-third can still be a public charity if its public support is at least 10% and the facts and circumstances, such as a continuing effort to attract new public support, show that it is publicly supported. One funded mainly by fees from its exempt activities, such as admissions to a theater, can qualify instead under a similar one-third test in §509(a)(2) that counts those fees as public support. An organization that passes no test is a private foundation.
 
@@ -414,6 +414,8 @@ Revoking an exemption punishes the whole organization and the people it serves. 
 | **Additional tax if not corrected** within the taxable period | **200%** of the excess benefit |
 | **Tax on an organization manager** who knowingly approved it | **10%** of the excess benefit, up to \$20,000 per transaction |
 
+<Picture name="overpaid-director" />
+
 > **Example:** The executive director of an educational §501(c)(3) organization is paid \$500,000 when comparable positions pay \$300,000. The \$200,000 excess benefit triggers a 25% tax of **\$50,000** on the executive director. If the director does not correct it by repaying the excess, an additional 200% tax of **\$400,000** applies.
 
 ```drawing
@@ -492,7 +494,7 @@ For tax years beginning after 2025, §4968 applies only to private colleges and 
 
 #### Private Foundation Excise Taxes {/* #private-foundation-excise-taxes */}
 
-<Picture name="foundation-grant" />
+<Picture name="family-foundation-board" />
 
 A private foundation, usually funded by one family or company, owes a set of excise taxes that public charities do not. Two come up most often.
 
@@ -815,6 +817,8 @@ A qualified sponsorship payment is excluded because the sponsor receives no subs
 
 Two other limits apply. A payment for an acknowledgment in a periodical the organization publishes on a regular schedule, such as a monthly magazine, is never a qualified sponsorship payment, and neither is a payment that depends on attendance, broadcast ratings, or other measures of public exposure. When a sponsor does receive a substantial return benefit, such as advertising, only the part of its payment above the benefit's fair market value is a qualified sponsorship payment.
 
+<Picture name="museum-banner" />
+
 > **Example:** Polar Bank pays the Bear Museum \$50,000 to sponsor its annual exhibition. The museum's banners read "This exhibition is made possible by Polar Bank," with the bank's logo and web address. The payment is a qualified sponsorship payment, and none of it is unrelated business income. If the banners read "Polar Bank: the lowest mortgage rates in the city," they would be advertising.
 
 <MultipleChoice id="MCQ-TCP-00485">
@@ -895,7 +899,7 @@ small The tax is 21%, or $13,440. Fundraising and bank interest stay out.
 
 ### Debt-Financed Property {/* #debt-financed-property */}
 
-<Picture name="office" />
+<Picture name="mortgaged-office-of-charity" />
 
 When an exempt organization buys income-producing property with borrowed money, part of the income (and part of any gain on sale) becomes UBTI, even if it would otherwise be excluded as rent or a capital gain. The taxable share is the **debt-financed percentage**: average acquisition indebtedness for the year divided by the property's average adjusted basis. The same percentage of the property's deductions is allowed.
 

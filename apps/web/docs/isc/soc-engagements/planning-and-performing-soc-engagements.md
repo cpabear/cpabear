@@ -5,7 +5,7 @@ description: "SOC 1, SOC 2, and SOC 3: the parties, trust services criteria, ass
 
 # Planning and Performing SOC Engagements
 
-<Picture name="soc-trust-boundary" />
+<Picture name="many-clients-one-provider" />
 
 Companies hand more and more of their work to outside providers: payroll to a payroll processor, servers to a cloud host, claims to a third-party administrator. Each customer, and each customer's auditor, needs to know whether the provider's controls work, but hundreds of customers cannot all inspect the same provider. A **System and Organization Controls (SOC) report** solves the problem: one independent CPA examines the provider's system and controls, and the report serves all of its customers.
 
@@ -191,7 +191,7 @@ In a SOC for Cybersecurity examination, management selects the control criteria 
 
 ### Choosing Type 1 or Type 2 {/* #choosing-type-1-or-type-2 */}
 
-<Picture name="hourglass" />
+<Picture name="too-new-for-history" />
 
 A Type 2 report needs history. The service auditor can test whether controls operated effectively throughout a period only after they have operated for one, so a new service organization, or one that has just launched a system or rebuilt its controls, has nothing yet for a Type 2 report to cover. That is why a service organization's first report is often a Type 1. Speaking as of a date, it tells users whether the description presents the system as designed and implemented on that date and whether the controls are suitably designed, and it can be issued soon after the controls are in place.
 
@@ -277,16 +277,16 @@ id: FIG-ISC-00128
 text: A wide base with four blocks on it. The base is security, evaluated by the common criteria, which apply in every SOC 2 engagement. The four blocks are the categories management may add: availability, processing integrity, confidentiality, and privacy.
 svg h=414
 <rect x="0" y="0" width="411" height="230" fill="var(--track)" /><picture name="power-button" x="205.5" y="164" width="140" height="140" /><text x="205.5" y="204" text-anchor="middle">Availability</text>
-<rect x="423" y="0" width="411" height="230" fill="var(--track)" /><picture name="calculator-tape" x="628.5" y="164" width="140" height="140" /><text x="628.5" y="204" text-anchor="middle">Processing integrity</text>
-<rect x="846" y="0" width="411" height="230" fill="var(--track)" /><picture name="padlock" x="1051.5" y="164" width="140" height="140" /><text x="1051.5" y="204" text-anchor="middle">Confidentiality</text>
-<rect x="1269" y="0" width="411" height="230" fill="var(--track)" /><picture name="id-badge" x="1474.5" y="164" width="140" height="140" /><text x="1474.5" y="204" text-anchor="middle">Privacy</text>
+<rect x="423" y="0" width="411" height="230" fill="var(--track)" /><picture name="shape-sorter" x="628.5" y="164" width="140" height="140" /><text x="628.5" y="204" text-anchor="middle">Processing integrity</text>
+<rect x="846" y="0" width="411" height="230" fill="var(--track)" /><picture name="whispered-merger" x="1051.5" y="164" width="140" height="140" /><text x="1051.5" y="204" text-anchor="middle">Confidentiality</text>
+<rect x="1269" y="0" width="411" height="230" fill="var(--track)" /><picture name="blinds-on-windows" x="1474.5" y="164" width="140" height="140" /><text x="1474.5" y="204" text-anchor="middle">Privacy</text>
 <rect x="0" y="242" width="1680" height="170" fill="#ecffef" /><picture name="shield" x="90" y="398" width="142" height="142" /><text x="190" y="318" font-weight="500">Security</text><text x="190" y="366">The common criteria, in every SOC 2 report</text>
 [phone]
 svg h=630 w=760
 <rect x="0" y="0" width="374" height="220" fill="var(--track)" /><picture name="power-button" x="187" y="154" width="130" height="130" /><text x="187" y="194" text-anchor="middle">Availability</text>
-<rect x="386" y="0" width="374" height="220" fill="var(--track)" /><picture name="calculator-tape" x="573" y="154" width="130" height="130" /><text x="573" y="194" text-anchor="middle">Processing integrity</text>
-<rect x="0" y="232" width="374" height="220" fill="var(--track)" /><picture name="padlock" x="187" y="386" width="130" height="130" /><text x="187" y="426" text-anchor="middle">Confidentiality</text>
-<rect x="386" y="232" width="374" height="220" fill="var(--track)" /><picture name="id-badge" x="573" y="386" width="130" height="130" /><text x="573" y="426" text-anchor="middle">Privacy</text>
+<rect x="386" y="0" width="374" height="220" fill="var(--track)" /><picture name="shape-sorter" x="573" y="154" width="130" height="130" /><text x="573" y="194" text-anchor="middle">Processing integrity</text>
+<rect x="0" y="232" width="374" height="220" fill="var(--track)" /><picture name="whispered-merger" x="187" y="386" width="130" height="130" /><text x="187" y="426" text-anchor="middle">Confidentiality</text>
+<rect x="386" y="232" width="374" height="220" fill="var(--track)" /><picture name="blinds-on-windows" x="573" y="386" width="130" height="130" /><text x="573" y="426" text-anchor="middle">Privacy</text>
 <rect x="0" y="464" width="760" height="164" fill="#ecffef" /><picture name="shield" x="64" y="604" width="112" height="112" /><text x="128" y="538" font-weight="500">Security</text><text x="128" y="584">The common criteria, in every report</text>
 ```
 
@@ -382,7 +382,7 @@ buckets
 
 ### Matching Categories to Commitments {/* #matching-categories-to-commitments */}
 
-<Picture name="handshake" />
+<Picture name="promise-to-customers" />
 
 Security is always in a SOC 2® examination, but management decides which of the other four categories to add. The guide is the service organization's commitments: management usually adds a category when it has made commitments to users about it and users want assurance on them. Each category asks its own question:
 
@@ -419,7 +419,7 @@ Security is always covered, and management adds the other categories that match 
 
 ## Management's Assertions {/* #managements-assertions */}
 
-<Picture name="signs-report" />
+<Picture name="management-signs-assertion" />
 
 Service organization management prepares the system description and gives the service auditor a **written assertion** about it and about its controls. The assertion is a precondition of the engagement: if management refuses to provide one, the service auditor withdraws from the engagement where law or regulation permits. The service auditor's opinion addresses the same matters as the assertion. The assertions differ by report type:
 
@@ -531,7 +531,7 @@ Before accepting a SOC engagement, the service auditor confirms that it has the 
 
 ## Independence {/* #independence */}
 
-<Picture name="seesaw" />
+<Picture name="independence-fence" />
 
 The service auditor must be **independent of the service organization**, under the AICPA Code of Professional Conduct. The service auditor does not need to be independent of each user entity. For subservice organizations, the answer depends on the reporting method: under the **inclusive method**, the subservice organization's controls are part of what the service auditor reports on, so the service auditor should be independent of it as well; under the **carve-out method**, its controls are excluded and independence from it is not required.
 
@@ -744,7 +744,7 @@ The service auditor's risk assessment drives the nature, timing, and extent of i
 
 ## Subservice Organizations {/* #subservice-organizations */}
 
-<Picture name="data-center" />
+<Picture name="company-behind-company" />
 
 A **subservice organization** is a vendor used by the service organization whose controls are necessary, together with the service organization's own controls, to achieve the control objectives (SOC 1®) or the service commitments and system requirements (SOC 2®). Not every vendor qualifies. A vendor is a subservice organization when:
 
@@ -805,13 +805,13 @@ id: FIG-ISC-00129
 # Where the service auditor's tests stop
 text: Three parties: the service auditor, Bear Co., and a vendor that Bear Co. relies on. Under the inclusive method, the service auditor tests the controls of both Bear Co. and the vendor. Under the carve-out method, the service auditor tests only Bear Co., including how Bear Co. reviews the vendor's own SOC report.
 svg h=520
-<picture name="audit" x="480" y="200" width="250" height="200" /><picture name="office" x="960" y="200" width="250" height="200" /><picture name="servers" x="1440" y="200" width="250" height="200" />
+<picture name="it-auditor-at-rack" x="480" y="200" width="250" height="200" /><picture name="office" x="960" y="200" width="250" height="200" /><picture name="servers" x="1440" y="200" width="250" height="200" />
 <text x="480" y="254" text-anchor="middle" font-weight="500">Service auditor</text><text x="960" y="254" text-anchor="middle" font-weight="500">Bear Co.</text><text x="1440" y="254" text-anchor="middle" font-weight="500">Its vendor</text>
 <text x="0" y="353">Inclusive</text><arrow x="480" y="300" width="960" class="green" text="The auditor tests both" />
 <text x="0" y="473">Carve-out</text><arrow x="480" y="420" width="470" class="green" text="Tests Bear Co." /><arrow x="970" y="420" width="470" class="gray" text="Reviews its report" />
 [phone]
 svg h=690 w=760
-<picture name="audit" x="120" y="160" width="200" height="160" /><picture name="office" x="380" y="160" width="200" height="160" /><picture name="servers" x="640" y="160" width="200" height="160" />
+<picture name="it-auditor-at-rack" x="120" y="160" width="200" height="160" /><picture name="office" x="380" y="160" width="200" height="160" /><picture name="servers" x="640" y="160" width="200" height="160" />
 <text x="120" y="212" text-anchor="middle" font-weight="500">Auditor</text><text x="380" y="212" text-anchor="middle" font-weight="500">Bear Co.</text><text x="640" y="212" text-anchor="middle" font-weight="500">Its vendor</text>
 <text x="0" y="306">Inclusive: tests both</text><arrow x="120" y="332" width="520" class="green" />
 <text x="0" y="480">Carve-out: tests Bear Co., which</text><text x="0" y="526">reviews its vendor's own report</text><arrow x="120" y="552" width="252" class="green" /><arrow x="388" y="552" width="252" class="gray" />
@@ -859,7 +859,7 @@ Under the carve-out method, the subservice organization's controls are excluded 
 
 ### Choosing and Changing the Method {/* #choosing-and-changing-the-method */}
 
-<Picture name="pen-change" />
+<Picture name="include-or-leave-out" />
 
 Management chooses the method for each subservice organization separately, so one report can use both. A service organization might carve out a large cloud host that will not take part and present an affiliate that agrees to be tested by the inclusive method. The description then makes clear which subservice organizations are carved out, with their CSOCs, and which are included, with their controls, and the service auditor's report follows the same split.
 
@@ -971,7 +971,7 @@ The Trust Services Criteria refer throughout to the "entity's objectives." In a 
 
 ## The System Description {/* #the-system-description */}
 
-<Picture name="typing" />
+<Picture name="owner-writes-the-story" />
 
 The **system description** is management's account of the system: the services, the infrastructure, software, people, procedures, and data that provide them, and the controls over them. Management prepares it, and the service auditor evaluates whether it is fairly presented (SOC 1®, against criteria that must include the minimum elements in the SOC 1® attestation standards) or presented in accordance with the description criteria (SOC 2®, criteria DC1-DC9 in DC section 200). [The System Description](./the-system-description.md) covers its purpose and common sections, each criterion, and how the service auditor understands the system and its boundaries, and [Evaluating the System Description](./evaluating-the-system-description.md) works a comparison of a draft description with the criteria.
 
@@ -998,12 +998,12 @@ id: FIG-ISC-00130
 # The report tests only the part in the middle
 text: Three parties whose controls together achieve the objectives. The vendor, for example, guards the data center. The service organization reviews the vendor each year. Each customer removes access for its people who leave. The service auditor tests only the service organization's controls. The other two are listed in the description as assumed, and not tested.
 svg h=406
-<rect x="0" y="0" width="552" height="326" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="servers" x="276" y="168" width="146" height="146" /></g><text x="276" y="236" text-anchor="middle" font-weight="500">The vendor</text><text class="ax" x="276" y="284" text-anchor="middle">Guards the data center</text><text x="276" y="384" text-anchor="middle">Listed, not tested</text>
+<rect x="0" y="0" width="552" height="326" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="data-center" x="276" y="168" width="146" height="146" /></g><text x="276" y="236" text-anchor="middle" font-weight="500">The vendor</text><text class="ax" x="276" y="284" text-anchor="middle">Guards the data center</text><text x="276" y="384" text-anchor="middle">Listed, not tested</text>
 <rect x="564" y="0" width="552" height="326" fill="#ecffef" /><picture name="office" x="840" y="168" width="146" height="146" /><text x="840" y="236" text-anchor="middle" font-weight="500">The service organization</text><text class="ax" x="840" y="284" text-anchor="middle">Reviews the vendor each year</text><text x="840" y="384" text-anchor="middle" fill="var(--green-text)">Tested</text>
 <rect x="1128" y="0" width="552" height="326" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="client-visit" x="1404" y="168" width="146" height="146" /></g><text x="1404" y="236" text-anchor="middle" font-weight="500">Each customer</text><text class="ax" x="1404" y="284" text-anchor="middle">Removes people who leave</text><text x="1404" y="384" text-anchor="middle">Listed, not tested</text>
 [phone]
 svg h=580 w=760
-<rect x="0" y="0" width="760" height="180" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="servers" x="84" y="155" width="130" height="130" /></g><text x="172" y="58" font-weight="500">The vendor</text><text class="ax" x="172" y="104">Guards the data center</text><text x="172" y="150">Listed, not tested</text>
+<rect x="0" y="0" width="760" height="180" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="data-center" x="84" y="155" width="130" height="130" /></g><text x="172" y="58" font-weight="500">The vendor</text><text class="ax" x="172" y="104">Guards the data center</text><text x="172" y="150">Listed, not tested</text>
 <rect x="0" y="192" width="760" height="180" fill="#ecffef" /><picture name="office" x="84" y="347" width="130" height="130" /><text x="172" y="250" font-weight="500">The service organization</text><text class="ax" x="172" y="296">Reviews the vendor each year</text><text x="172" y="342" fill="var(--green-text)">Tested</text>
 <rect x="0" y="384" width="760" height="180" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="client-visit" x="84" y="539" width="130" height="130" /></g><text x="172" y="442" font-weight="500">Each customer</text><text class="ax" x="172" y="488">Removes people who leave</text><text x="172" y="534">Listed, not tested</text>
 ```
@@ -1119,7 +1119,7 @@ The common criteria on communication expect the service organization to tell its
 
 Ordinary channels can fail exactly when they matter most. An employee who sees a supervisor bypass a control may not report it to that supervisor, and a customer whose complaints to the help desk go nowhere may give up. So the points of focus for the communication criteria (CC2.2 for personnel and CC2.3 for external parties) include **separate communication lines**: channels such as whistleblower hotlines that serve as a fail-safe, letting people report anonymously or confidentially when the normal channels are inoperative or ineffective.
 
-<Picture name="phonecall" />
+<Picture name="anonymous-drop-box" />
 
 A separate line works only if it really is separate. Reports should reach someone outside the chain of command they may concern, such as the audit committee or the chief compliance officer, either directly or through an outside hotline provider; people inside and outside the organization must know the line exists; and they must trust that using it will not bring retaliation. To understand the mechanism, the service auditor inspects the policy and the places the line is communicated (the employee handbook, training, the website for external users), asks who receives reports and how they are escalated, and inspects the log of reports received through the line and what was done about each.
 
@@ -1146,13 +1146,13 @@ The points of focus for CC2.2 (internal communication) and CC2.3 (external commu
 
 ## Testing Operating Effectiveness {/* #testing-operating-effectiveness */}
 
-<Picture name="calendar" />
+<Picture name="samples-through-the-year" />
 
 In a Type 2 engagement the service auditor has to show that each control in the description operated as designed **throughout the period**, not just on the day of a walkthrough. The exam does not test how a service auditor tests controls over financial reporting in a SOC 1® engagement, but the same approach produces the SOC 2® test results you may be asked to prepare or evaluate.
 
 The attestation standards state the core requirements, and the SOC 2® guide applies the same approach. Inquiry alone is never enough: the service auditor combines it with inspection, observation, or reperformance to learn how the control was applied, how consistently, and by whom or by what means. Testing covers the whole period, and evidence from prior years' examinations does not reduce it, even when combined with current evidence. If a control was replaced during the period, the service auditor also tests the old (superseded) control where it matters to the objectives. How many items to test depends mainly on how often the control operates and on how many deviations the service auditor can tolerate; firms set sample sizes in their own methodologies, so a daily control calls for a much larger sample than a quarterly one. An automated control can often be tested with a single instance, provided the general IT controls over changes to it operated effectively all period.
 
-<Picture name="search" />
+<Picture name="stumble-in-the-line" />
 
 A **deviation** is an instance in which a control did not operate as designed. The service auditor investigates the nature and cause of every deviation and then decides whether the deviations are within the expected rate and acceptable, whether more testing of that control or of other controls is needed, or whether the control did not operate effectively. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks. Whatever the conclusion, every deviation is reported in the description of tests, with the number of items tested and the number and nature of the deviations. In a SOC 1® engagement, the attestation standards add a step when the service auditor learns of fraud, noncompliance with laws or regulations, or uncorrected errors at the service organization that may affect user entities: it determines whether management has told the affected user entities, and if management has not and will not, it takes appropriate action, such as obtaining legal advice, telling those charged with governance, or modifying its opinion.
 
@@ -1298,6 +1298,8 @@ Two time windows follow the end of the period (or the as-of date of a Type 1 rep
 | **Conditions arising after the period** | Something new happens after the period ends, such as a major system replacement | It does not affect the opinion on the period, but if it is significant enough that users would be misled without knowing it, it should be disclosed; if management does not disclose it in the description, the service auditor discloses it in the report |
 
 **Subsequently discovered facts** become known to the service auditor **after the report date**: facts that, had they been known at that date, might have caused the auditor to revise the report. The service auditor has no duty to look for them, but if they come to light, the auditor discusses them with management, determines whether the report would have been affected, and, if so, works with management to inform users who may rely on the report. If management will not cooperate, the service auditor takes action (often with legal advice) to keep users from continuing to rely on the report.
+
+<Picture name="old-breach-found-later" />
 
 **Example:** **Polar Inc.**'s SOC 2® Type 2 report covers calendar year 2025, and the report is dated February 27, 2026. On January 15, 2026, Polar Inc. discovers that a privileged account was compromised in November 2025. This **subsequent event provides evidence about a condition during the period**, so the service auditor evaluates its effect on the description (a system incident under DC4) and on the opinion on access controls. If Polar Inc. instead moved to a new data center on January 20, 2026, that would be a **condition arising after the period**: it does not affect the opinion on 2025, but it may need to be disclosed.
 

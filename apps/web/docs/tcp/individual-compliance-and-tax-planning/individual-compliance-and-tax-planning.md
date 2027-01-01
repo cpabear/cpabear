@@ -7,7 +7,7 @@ description: "Stock options and restricted stock, the AMT, the kiddie tax, imput
 
 ## Introduction {/* #introduction */}
 
-<Picture name="tax-return" />
+<Picture name="unusual-return-drawer" />
 
 REG teaches the everyday parts of an individual return: filing status, dependents, gross income, and deductions. This part of TCP picks up the items that make a return nonroutine, the ones TCP expects you to handle when you prepare or review a return and when a client asks what to do before year end. This chapter covers the income items: equity compensation, the alternative minimum tax, the kiddie tax, imputed interest, and income earned abroad. The planning tools (benefit accounts, deductions, estimated taxes, and gifts of property) follow in [Health Accounts, Deductions, and Estimated Tax](./health-accounts-deductions-and-estimated-tax.md). The year-end review that puts these tools to work, including the effect of changing tax law on timing, has two chapters of its own, starting with [Year-End Tax Planning](./year-end-tax-planning.md).
 
@@ -99,7 +99,7 @@ stack max=30000 Bargain element at exercise: $30,000
 
 #### ISO Qualification Requirements {/* #iso-qualification-requirements */}
 
-<Picture name="contract" />
+<Picture name="option-rules-at-grant" />
 
 An option gets the treatment above only if it meets every requirement of §422; an option that fails one is taxed as a nonqualified option, described next. Most of the requirements concern the plan and are settled at grant: shareholders must approve the plan, the exercise price must be at least the stock's value on the grant date, the option must expire within 10 years, and it can pass to someone else only at death. Two requirements depend on the employee's own facts, so they are the ones to check when you prepare a return.
 
@@ -237,7 +237,7 @@ timeline -26..14
 
 **Restricted stock** is stock the employee receives now but can forfeit until a vesting condition is met, such as staying with the company for three years. Under §83, the employee has ordinary income when the stock vests, equal to its FMV at vesting minus anything the employee paid. A **restricted stock unit (RSU)** is only a promise to deliver shares later, so the employee has ordinary income when the shares are delivered.
 
-<Picture name="shares" />
+<Picture name="thirty-day-election" />
 
 The **§83(b) election** lets a holder of restricted stock (not RSUs) recognize the income at grant instead. It must be filed within **30 days** after the stock is transferred. The election is a bet that the stock will rise: the ordinary income is locked in at the low grant-date value, later appreciation is capital gain, and the capital gain holding period starts at grant. The risk is forfeiture. If the employee leaves before vesting and forfeits the shares, no deduction is allowed for the income already reported. The only loss allowed is a capital loss for whatever the employee paid for the shares and did not get back.
 
@@ -404,7 +404,7 @@ small Prices are for one share, and the amounts for all 1,000.
 
 ## Alternative Minimum Tax (AMT) {/* #alternative-minimum-tax-amt */}
 
-<Picture name="calculator-tape" />
+<Picture name="two-scales-higher-wins" />
 
 The AMT is a second tax computation that runs alongside the regular one. It starts from regular taxable income, adds back certain deductions and exclusions, subtracts a large exemption, and applies a two-rate schedule. If the resulting **tentative minimum tax** is higher than the regular tax, the difference is owed as AMT. TCP expects you to recall which items enter **alternative minimum taxable income (AMTI)** and to follow the computation.
 
@@ -576,7 +576,7 @@ Most adjustments add to regular taxable income, and preference items always do. 
 
 ### The Minimum Tax Credit {/* #the-minimum-tax-credit */}
 
-<Picture name="coin-jar" />
+<Picture name="credit-thaws-later" />
 
 AMT is not always a permanent cost. The items that create it come in two kinds. **Deferral items**, such as the ISO bargain element and the depreciation adjustment, change only when income is taxed, so they reverse in later years. **Exclusion items**, such as the add-backs for the standard deduction and for state and local taxes, and the preference for private activity bond interest, never reverse. AMT caused by deferral items becomes a **minimum tax credit**; AMT caused by exclusion items is never recovered. To measure the credit, recompute the AMT counting only the exclusion items. The credit is the actual AMT minus that amount.
 
@@ -634,7 +634,7 @@ The minimum tax credit gives back AMT that only changes when income is taxed. De
 
 ## Tax on a Child's Unearned Income (Kiddie Tax) {/* #tax-on-a-childs-unearned-income-kiddie-tax */}
 
-<Picture name="parent-child" />
+<Picture name="toddler-with-stock" />
 
 Parents in high brackets have an obvious incentive to move investment assets to their children, whose income would otherwise be taxed at the lowest rates. The **kiddie tax** under §1(g) blocks most of that benefit by taxing a child's net unearned income at the parent's marginal rate.
 
@@ -764,7 +764,7 @@ The child qualifies for the election: under 19, interest as the only income, gro
 
 ## Imputed Interest on Below-Market Loans {/* #imputed-interest-on-below-market-loans */}
 
-<Picture name="friend-loan" />
+<Picture name="interest-made-visible" />
 
 When a lender charges less than market interest, the borrower receives something of value: the use of money at a discount. **Section 7872** makes that benefit visible. It treats the lender as charging interest at the **applicable federal rate (AFR)** and treats the forgone interest as transferred from the lender to the borrower and then paid back as interest. What the first transfer is called depends on the relationship:
 
@@ -835,7 +835,7 @@ This is a gift loan of more than \$100,000, so none of the exceptions applies. I
 
 ## Income Earned Outside the U.S. {/* #income-earned-outside-the-us */}
 
-<Picture name="foreign-tax-baskets" />
+<Picture name="working-abroad" />
 
 U.S. citizens and resident aliens are taxed on **worldwide income**, so wages earned in another country belong on the U.S. return. Two provisions prevent double taxation: the **foreign tax credit** and the **foreign earned income exclusion (FEIE)** under §911. A taxpayer cannot claim a credit for foreign taxes on income that has been excluded.
 
@@ -918,7 +918,7 @@ stack max=132900 Salary earned in Country Y: $80,000
 
 ### The Foreign Housing Exclusion {/* #the-foreign-housing-exclusion */}
 
-<Picture name="apartments" />
+<Picture name="tiny-flat-abroad" />
 
 Housing abroad often costs more than at home, so §911 adds a second benefit to the earned income exclusion. A taxpayer who qualifies for the FEIE can also exclude a **housing amount**: reasonable housing expenses for the taxpayer and family above a base amount. Housing expenses include rent, utilities other than telephone, insurance, and furniture rental, but not the cost of buying a home, mortgage principal, or domestic help. Two percentages of the maximum exclusion set the amount, and both are prorated by days for a partial qualifying year:
 

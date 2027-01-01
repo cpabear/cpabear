@@ -407,7 +407,7 @@ $$
 0 = \sum_{t=1}^{n} \frac{CF_t}{(1 + IRR)^t} - C_0
 $$
 
-<Picture name="calculator-tape" />
+<Picture name="rate-finder" />
 
 Accept the project if its IRR exceeds the required rate of return, and reject it if the IRR is lower. When the cash flows are an even annuity, you can find the IRR from the annuity factor. For Polar Inc.'s project, the factor is \$50,000 ÷ \$15,000 = 3.3333. The five-year annuity factors are 3.3522 at 15% and 3.2743 at 16%, so the IRR is a little over 15% (about 15.2%). That beats the 10% required return, which agrees with the positive NPV.
 
@@ -512,7 +512,7 @@ $$
 \text{Payback} = 2 + \frac{40{,}000 - 26{,}000}{16{,}000} = 2 + \frac{14{,}000}{16{,}000} = 2.875 \text{ years}
 $$
 
-<Picture name="calendar" />
+<Picture name="payback-hole" />
 
 Payback is simple and highlights how quickly cash comes back, which matters to a cash-constrained company and serves as a rough risk screen. Its weaknesses are just as clear: it ignores everything after the payback date, and the simple version ignores the time value of money. The **discounted payback period** fixes the second problem by using the present values of the cash flows, but it still ignores cash flows after payback.
 
@@ -726,7 +726,7 @@ EVA = NOPAT - (WACC × invested capital) = \$900,000 - \$660,000 = \$240,000. NO
 
 ### EVA Versus Return on Investment {/* #eva-versus-return-on-investment */}
 
-<Picture name="boss" />
+<Picture name="manager-says-no" />
 
 Many companies judge division managers by **return on investment** (ROI), a percentage such as NOPAT divided by invested capital. ROI is easy to compare across divisions of different sizes, but it can steer a manager away from investments the company wants. A manager whose division already earns a high ROI will turn down a project that earns more than the cost of capital but less than the division's current return, because taking it would pull the average down.
 
@@ -844,7 +844,7 @@ table Method | Time value | Uses
 
 ## Relevant Costs: Make, Buy, or Replace {/* #relevant-costs-make-buy-or-replace */}
 
-<Picture name="signpost" />
+<Picture name="make-or-buy" />
 
 Make-or-buy and system replacement decisions use the same principle: only **differential (incremental)** costs and revenues matter. Sunk costs, and fixed costs that will be incurred whichever option is chosen, are irrelevant.
 
@@ -989,6 +989,8 @@ A lease-or-buy analysis compares the cost of leasing an asset with the cost of b
 | Residual value | Returns to the lessor | Belongs to the buyer |
 | Maintenance | Often included in the lease | Buyer's responsibility |
 | Obsolescence risk | Borne by the lessor | Borne by the buyer |
+
+<Picture name="lease-or-buy-van" />
 
 **Decision approach:** Discount the after-tax cash flows of each alternative and choose the one with the **lower present value of cost**. Because leasing is a substitute for borrowing, the usual discount rate is the **after-tax cost of debt**.
 
@@ -1155,7 +1157,7 @@ Grizzly Industries is choosing between two mutually exclusive projects. Each cos
 | IRR | 13.6% | 17.7% | Beta |
 | Payback | 2.83 years | 3.56 years | Alpha |
 
-<Picture name="coins" />
+<Picture name="alpha-beta-plans" />
 
 Alpha pays back faster because its cash flows come early. Beta's larger later cash flows create far more value even after discounting. Because the projects are mutually exclusive, **Grizzly Industries should choose Project Beta**. This is the classic exam scenario showing why payback should not override NPV.
 

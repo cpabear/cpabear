@@ -5,7 +5,7 @@ description: "Data extraction, warehouses and lakes, star and snowflake schemas,
 
 # Data Management
 
-<Picture name="dashboard-inspector" />
+<Picture name="data-kitchen" />
 
 Almost every audit procedure and management decision now starts with a data set: a trial balance exported from the ledger, a list of journal entries pulled with a query, or sales figures combined from three regional systems. If the extraction misses records, or the query filters out the wrong ones, every conclusion built on that data inherits the error. That is why the ISC exam asks CPAs to understand how data is extracted, stored, structured, queried, and combined.
 
@@ -80,6 +80,8 @@ ETL is not the only order the three steps can come in. In **ELT (extract, load, 
 | Typical target | A traditional data warehouse | A cloud data warehouse or a data lake |
 
 ELT suits large, varied data and analysts who want to try new transformations without going back to the sources, and it is how a data lake works: store first, structure when the data is used. Its control risk is the mirror image of its flexibility. Raw data, with its duplicates and errors, sits in the target before anyone validates it, so the target needs a clear separation between raw tables and validated ones, restricted access to the raw data, and a rule that reports draw only on the validated tables. Record counts and control totals still apply, now to each transformation run inside the target.
+
+<Picture name="raw-data-lake" />
 
 **Example:** Polar Inc. loads raw ERP and CRM data into its cloud warehouse each night and transforms it there. When the controller asks for a new grouping of revenue, the analysts rerun the transformation on the raw data already loaded instead of extracting a year of data again.
 
@@ -251,7 +253,7 @@ Organizations choose storage by what they need to do with the data. A warehouse 
 
 ### Operational Databases and Data Warehouses {/* #operational-databases-and-data-warehouses */}
 
-<Picture name="typing" />
+<Picture name="orders-and-archive-halls" />
 
 The storage types above hold data for analysis. The data starts in **operational databases**, the databases behind the ERP, CRM, and other systems that run the business. They are built for **online transaction processing (OLTP)**: many users entering and updating small transactions at the same time, such as one sales order or one payment, quickly and reliably. Their tables are normalized so that each fact is updated in one place. A data warehouse is built for **online analytical processing (OLAP)**: fewer users running large queries that read and summarize millions of rows, often across years.
 
@@ -299,7 +301,7 @@ Operational databases are built for online transaction processing: many users ma
 
 ## Database Schemas {/* #database-schemas */}
 
-<Picture name="budget-blueprint-desk" />
+<Picture name="star-schema-model" />
 
 A **database schema** is the logical design of a database: which tables exist and how they relate. Data warehouses commonly use one of two designs, both built around a **fact table** that holds the measurements (sales amounts, quantities) and **dimension tables** that describe them (date, product, customer, store).
 
@@ -413,7 +415,7 @@ A star schema puts measurements in a fact table and descriptions in dimension ta
 
 Every fact table has a **grain**: the level of detail that one row represents. Polar Inc.'s sales fact table above has one row per sales line, the finest detail the sales system records. A fact table could instead hold one row per store per day, with each store's daily totals. The grain decides which questions the table can answer. A table can always be summed up to a coarser level (sales lines add up to daily store totals, and daily totals to monthly ones), but it can never be broken down below its grain. A row of daily store totals cannot say which customers bought or which products, because those details were summed away before loading, and the row has no customer or product key to join to a dimension.
 
-<Picture name="search" />
+<Picture name="coarse-and-fine-sieve" />
 
 So when a data set comes from a warehouse, check its grain against the question. An analysis of sales by customer needs a fact table whose grain includes the customer. A fact table at too coarse a grain cannot answer the question at all, while one at a finer grain than needed is simply summed with `GROUP BY`.
 
@@ -613,7 +615,7 @@ The blueprint asks whether a database applies three integrity rules, enforced by
 
 **Structured Query Language (SQL)** is the standard language for working with relational databases, and the usual way data is extracted from them. A query names the columns to return (`SELECT`), the tables to read (`FROM`, with `JOIN` to combine tables), the rows to keep (`WHERE`), how to group and total them (`GROUP BY` and `HAVING`, with aggregate functions such as `SUM` and `COUNT`), and how to sort the result (`ORDER BY`). String functions such as `UPPER` and `TRIM` clean text so values can be compared.
 
-<Picture name="audit" />
+<Picture name="wrong-net-for-fish" />
 
 The blueprint asks you to examine a standard query and decide whether the data it retrieves is **relevant and complete**. That task has enough traps (inner joins that silently drop unmatched rows, `WHERE` conditions that skip missing values, date ranges that lose the last day of the period) that it has two chapters of its own. [SQL Queries](./sql-queries.md) starts from the beginning, for readers who have never seen a query, and [SQL Joins and Query Review](./sql-joins-and-query-review.md) goes on to queries that read more than one table. Both work through a sample database, with queries you can run.
 

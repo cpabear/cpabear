@@ -435,7 +435,7 @@ id: FIG-BAR-00033
 # The price variance depends on when it is measured
 text: Panda Industries' bamboo in pounds. It bought 6,500 pounds, on which the price variance is $1,300. It used 6,300, on which the price variance would be $1,260. The standard allowed 6,000, so the quantity variance is $1,500, for 300 pounds.
 svg h=486
-<picture name="delivery-truck" x="250" y="180" width="180" height="180" /><picture name="factory" x="840" y="180" width="180" height="180" /><picture name="checklist" x="1430" y="180" width="180" height="180" />
+<picture name="delivery-truck" x="250" y="180" width="180" height="180" /><picture name="factory" x="840" y="180" width="180" height="180" /><picture name="target" x="1430" y="180" width="180" height="180" />
 <trail y="240" stops="250, 840, 1430" />
 <text x="250" y="328" text-anchor="middle" font-weight="500">Bought: 6,500 pounds</text><text class="ax" text-anchor="middle"><tspan x="250" y="390">$1,300 price variance,</tspan><tspan x="250" dy="44">measured at purchase</tspan></text>
 <text x="840" y="328" text-anchor="middle" font-weight="500">Used: 6,300 pounds</text><text class="ax" text-anchor="middle"><tspan x="840" y="390">$1,260 price variance,</tspan><tspan x="840" dy="44">measured at use</tspan></text>
@@ -444,7 +444,7 @@ svg h=486
 svg h=580 w=760
 <picture name="delivery-truck" x="70" y="130" width="130" height="130" /><text x="158" y="42" font-weight="500">Bought: 6,500 pounds</text><text class="ax" x="158" y="88">$1,300 price variance,</text><text class="ax" x="158" y="130">measured at purchase</text>
 <picture name="factory" x="70" y="340" width="130" height="130" /><text x="158" y="252" font-weight="500">Used: 6,300 pounds</text><text class="ax" x="158" y="298">$1,260 price variance,</text><text class="ax" x="158" y="340">measured at use</text>
-<picture name="checklist" x="70" y="550" width="130" height="130" /><text x="158" y="462" font-weight="500">Allowed: 6,000 pounds</text><text class="ax" x="158" y="508">$1,500 quantity variance,</text><text class="ax" x="158" y="550">either way</text>
+<picture name="target" x="70" y="550" width="130" height="130" /><text x="158" y="462" font-weight="500">Allowed: 6,000 pounds</text><text class="ax" x="158" y="508">$1,500 quantity variance,</text><text class="ax" x="158" y="550">either way</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00136">
@@ -715,7 +715,7 @@ stack max=192000 Applied, for 12,800 hours at $15
 
 #### The Denominator Level and Variable Costing {/* #the-denominator-level-and-variable-costing */}
 
-<Picture name="factory-machine" />
+<Picture name="half-used-plant" />
 
 The production volume variance depends on a choice made before the period begins: the **denominator level** used to set the fixed overhead rate. **Theoretical capacity** assumes the plant runs at full speed with no downtime, an ideal it never reaches. **Practical capacity** allows for unavoidable downtime such as maintenance, setups, and holidays. **Normal capacity utilization** is the average demand expected over several years, and **master-budget capacity utilization** is the demand expected for the current period, the level Panda uses. The same budgeted fixed overhead spread over a larger denominator gives a lower rate, so when output falls short of the denominator, the production volume variance is larger. That is the argument for practical capacity: it shows the cost of capacity the business has but does not use, which managers can act on, while a denominator set to expected demand buries that cost in a higher rate.
 

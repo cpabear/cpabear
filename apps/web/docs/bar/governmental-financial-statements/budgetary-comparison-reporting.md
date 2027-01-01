@@ -5,7 +5,7 @@ description: "Budgetary comparisons: which funds need one, GASB 103, and budget 
 
 # Budgetary Comparison Reporting
 
-<Picture name="gavel" />
+<Picture name="budget-becomes-law" />
 
 For a government, the budget is more than a plan. Once the legislative body adopts it, the budget is law: appropriations set the legal limit on what the government may spend. Readers of a government's annual report therefore want to know whether the government raised and spent money as the budget allowed. **Budgetary comparison reporting** answers that question by setting the original budget, the final budget, and actual results side by side for the government's main operating funds.
 
@@ -248,7 +248,7 @@ Net change in fund balance | $1,500,000 | $1,500,000 | - | $1,670,000 | $170,000
 ===
 ```
 
-<Picture name="paving" />
+<Picture name="over-budget-police-car" />
 
 Reading the schedule tells a story. During the year the council raised the sales tax estimate by \$200,000 and added \$250,000 of appropriations, mostly for public safety and general government. Actual sales taxes still fell \$80,000 short of the revised estimate. Public works spent \$2,550,000 against a final appropriation of \$2,500,000. If appropriations are legally controlled at the function level, that \$50,000 overspending is a violation of the budget, and it is exactly the kind of significant variance the notes to RSI must explain. The notes to RSI must also disclose any excess of expenditures over appropriations in the funds presented, and if the overspending is a significant violation of finance-related legal provisions, the notes to the basic financial statements disclose it as well, with the actions taken to address it.
 
@@ -336,7 +336,7 @@ The final-to-actual variance is actual less final budget, line by line: property
 
 ### Legal Level of Budgetary Control {/* #legal-level-of-budgetary-control */}
 
-<Picture name="height-bar" />
+<Picture name="spending-line-guard" />
 
 A budget document is detailed, but not every line in it is legally binding. The **legal level of budgetary control** is the level at which spending may not legally exceed appropriations, and so the level at which only the governing body can change the budget. A council may control appropriations at the fund total, by department or function, or by object class (salaries, supplies, and so on) within each department. Below that level, management can move money between lines without council action; at that level or above, a change needs a budget amendment.
 
@@ -397,7 +397,7 @@ table Department | Lines over | In total
 
 ## Budgetary Basis and GAAP Basis {/* #budgetary-basis-and-gaap-basis */}
 
-<Picture name="delivery-truck" />
+<Picture name="ordered-not-arrived" />
 
 Many governments budget on a basis that differs from GAAP. The most common difference involves **encumbrances**, the commitments a government records when it orders goods or services it has not yet received, such as an open purchase order ([Budgetary Accounting and Encumbrances](../governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md) covers the entries). Common differences include:
 

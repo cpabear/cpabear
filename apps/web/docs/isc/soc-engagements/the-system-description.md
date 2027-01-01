@@ -5,7 +5,7 @@ description: "What a SOC 1 or SOC 2 system description must contain, and how its
 
 # The System Description
 
-<Picture name="soc-trust-boundary" />
+<Picture name="tour-of-the-system" />
 
 Every SOC 1® and SOC 2® report contains a long section written by the service organization, not the service auditor: the **description of the system**. It is the part of the report most users read. It tells a customer what the service is, what the provider promises, who can reach the data, which vendors take part, and which controls the customer must perform itself. It also sets the scope of the engagement, because the opinion on controls covers the controls the description states. A description that leaves out a vendor or a component quietly shrinks what the report covers, so the description is itself a subject of the opinion, and the service auditor compares it with its criteria one criterion at a time.
 
@@ -20,7 +20,7 @@ This chapter covers what the description is and who relies on it, its common sec
 
 ## What the Description Is and Who Relies on It {/* #what-the-description-is-and-who-relies-on-it */}
 
-<Picture name="typewriter" />
+<Picture name="portrait-of-a-company" />
 
 The description is management's account of the system: the services, the infrastructure, software, people, procedures, and data that provide them, and the controls over them. **Service organization management** prepares it as the responsible party, and the **service auditor** evaluates it. The service auditor may answer management's questions, such as whether a vendor is a subservice organization, but should not draft the description: that would mean assuming a management responsibility and then evaluating its own work, which threatens independence.
 
@@ -40,8 +40,8 @@ id: FIG-ISC-00132
 # Management writes it, and the auditor judges it
 text: Who does what with the description. Management of the service organization writes it. The service auditor evaluates it, and should not draft it. Customers, their auditors, and other specified parties rely on it.
 cards h=220
-- ![typing] Management ;; Writes the description
-- ![audit] The service auditor ;; Evaluates it, and // __does not draft it__
+- ![typewriter] Management ;; Writes the description
+- ![criteria-measuring-stick] The service auditor ;; Evaluates it, and // __does not draft it__
 - ![laptops] Its readers ;; Customers, their auditors, // and other specified parties
 ```
 
@@ -226,7 +226,7 @@ The SOC 1® attestation standards require the description to include the minimum
 
 ### Transactions, Errors, and Other Events {/* #transactions-errors-and-other-events */}
 
-<Picture name="conveyor" />
+<Picture name="from-order-to-correction" />
 
 Two of those minimum SOC 1® elements are easy to read past, and drafts often fall short on them. Item 2 follows each class of transactions through its whole life: initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports prepared for user entities. "Corrected as necessary" means the description also explains what happens when something goes wrong: how the system rejects or suspends an input that fails an edit check, who investigates it, and how the corrected item is resubmitted. A description that traces only the clean path leaves out the procedures that matter most to user auditors, because errors are where misstatements begin.
 
@@ -356,7 +356,7 @@ Criteria must be suitable and also available to the intended users. In a SOC 2®
 
 ## The SOC 2® Description Criteria, One by One {/* #the-soc-2-description-criteria-one-by-one */}
 
-<Picture name="megaphone" />
+<Picture name="sales-brochure-trimmed" />
 
 Under DC section 200, a description is ordinarily presented in accordance with the description criteria when it (a) describes the system actually implemented, (b) includes information about each criterion, to the extent relevant, and (c) does not inadvertently or intentionally omit or distort information likely to be relevant to users' decisions. It is **not** in accordance if it states or implies that IT components exist when they do not, states or implies that processes and controls have been implemented when they are not being performed, or contains statements that cannot be objectively evaluated, such as advertising claims. The nine criteria follow, grouped where they work together.
 
@@ -365,11 +365,11 @@ id: FIG-ISC-00134
 # Nine criteria, in three groups
 text: The nine SOC 2 description criteria in three groups. The system: services (DC1), commitments (DC2), and components (DC3). Who controls what: the company's own controls (DC5), customers' controls (DC6), and vendors' controls (DC7). What readers should know: incidents (DC4), criteria that are not relevant (DC8), and, in Type 2 only, changes (DC9).
 buckets h=190
-- ![servers] The system
+- ![under-the-floor] The system
   - DC1, services
   - DC2, commitments
   - DC3, components
-- ![shield] Who controls what
+- ![landlord-and-tenant-locks] Who controls what
   - DC5, its own controls
   - DC6, customers' controls
   - DC7, vendors' controls
@@ -715,7 +715,7 @@ table | Inclusive | Carve-out
 
 #### Monitoring a Subservice Organization {/* #monitoring-a-subservice-organization */}
 
-<Picture name="watched-count" />
+<Picture name="watching-the-provider" />
 
 Under either method, DC7 asks the description to cover the service organization's own monitoring of each subservice organization. Monitoring is a set of controls like any other, so it is described the way DC5 asks: who performs it, what it covers, how it works, and when. Under the carve-out method it matters even more, because the monitoring controls are often the only controls over the vendor's work that the service auditor tests.
 
@@ -742,7 +742,7 @@ Under either method, DC7 asks the description to cover the service organization'
 
 #### Shared Responsibility With a Cloud Provider {/* #shared-responsibility-with-a-cloud-provider */}
 
-<Picture name="cloud-shared-layers" />
+<Picture name="rented-kitchen" />
 
 When a service organization runs its system on a public cloud, the cloud provider is usually a subservice organization, and the description has to draw the line between the provider's controls and the service organization's own. Cloud providers call that line the shared responsibility model, and it moves with the type of service. Under **infrastructure as a service (IaaS)**, the provider secures its data centers, hardware, network, and virtualization layer, while the customer is responsible for what it builds on top: operating systems and their patches, virtual networks and firewall rules, storage settings, encryption keys it manages, and who has access to all of it. Under **platform as a service (PaaS)**, the provider also runs and patches the operating system and the database or application platform, while the customer still controls its data, its code, and access to both.
 
@@ -853,7 +853,7 @@ DC9 asks for the relevant details of significant changes to the system and contr
 
 #### Not Relevant Versus Not Met {/* #not-relevant-versus-not-met */}
 
-<Picture name="lost-records" />
+<Picture name="not-relevant-or-not-done" />
 
 A third tempting reason for calling a criterion not relevant is that the service organization has no controls for it. That turns the test around. A criterion is **not relevant** when the activity or risk it addresses is not part of the system. It is **not met** when the activity is part of the system but the controls to address it are missing or do not work. A missing control is a finding about the controls: the service auditor evaluates it as a possible design deficiency, which can lead to modified opinions on the controls. Calling the criterion not relevant would hide that deficiency, so the DC8 statement is itself a description misstatement, and if management refuses to treat the criterion as relevant, an applicable criterion has been omitted, which leads to a disclaimer of opinion or withdrawal.
 
@@ -892,7 +892,7 @@ fork
 
 ## Understanding the System and Its Boundaries {/* #understanding-the-system-and-its-boundaries */}
 
-<Picture name="search" />
+<Picture name="pace-out-the-boundary" />
 
 Before judging a description, the service auditor builds its own understanding of the system: the services, the components that provide them, how the system connects to other systems, where its boundaries lie, and how management prepared the description. That understanding is the yardstick: if the vendor list shows a provider the system depends on, the service auditor expects DC7 disclosures; if the change log shows a new platform, it expects DC9 disclosures.
 
@@ -971,7 +971,7 @@ cards h=200
 | 9. Bear Co.'s human resources system | Outside, but the termination notice it sends to IT is inside |
 | 10. Office cleaning company | Outside |
 
-<Picture name="pay-stubs" />
+<Picture name="in-or-out-of-payroll" />
 
 One question decides each item: is it needed to provide the payroll service or to meet Bear Co.'s commitments? Items 1 and 2 are the software, data, and infrastructure of the service; Kingfisher's controls are not tested under the carve-out method, but its services are part of the system, so the description discloses them and lists the CSOCs. Items 3 and 4 mark the edges, where data arrives ready to process and leaves for the bank. Item 5 operates Bear Co.'s security controls, and item 6 is how clients report errors and security concerns, which criterion CC2.3 and the incident criteria depend on. Items 7 and 8 are legitimately out, but a reader could assume the examination covered them, so the description names them. Item 9 is split: the HR system is not part of the service, but its termination notice starts the procedure for removing a departing employee's access. Item 10 has nothing to do with the service.
 
@@ -983,25 +983,25 @@ svg h=540
 <text x="0" y="36" font-weight="500">Inside</text><text x="1130" y="36" font-weight="500">Outside</text>
 <rect x="0" y="60" width="1060" height="476" fill="var(--building)" />
 <picture name="laptops" x="80" y="176" width="104" height="104" /><text x="156" y="136">Portal, payroll application, databases</text>
-<picture name="servers" x="80" y="292" width="104" height="104" /><text x="156" y="252">Kingfisher's data center</text>
-<picture name="shield" x="80" y="408" width="104" height="104" /><text x="156" y="368">Security tools</text>
+<picture name="server-room-cooling" x="80" y="292" width="104" height="104" /><text x="156" y="252">Kingfisher's data center</text>
+<picture name="guard-dog-and-camera" x="80" y="408" width="104" height="104" /><text x="156" y="368">Security tools</text>
 <picture name="headphones" x="80" y="524" width="104" height="104" /><text x="156" y="484">Service line for clients</text>
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="bills" x="1180" y="176" width="100" height="100" /></g><text class="ax" x="1252" y="136">Billing system</text>
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="clock" x="1180" y="292" width="100" height="100" /></g><text class="ax" x="1252" y="252">Employers' time systems</text>
-<g style="filter:grayscale(1) opacity(0.5)"><picture name="id-badge" x="1180" y="408" width="100" height="100" /></g><text class="ax" x="1252" y="368">Bear Co.'s HR system</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="address-card-master" x="1180" y="408" width="100" height="100" /></g><text class="ax" x="1252" y="368">Bear Co.'s HR system</text>
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="mop-bucket" x="1180" y="524" width="100" height="100" /></g><text class="ax" x="1252" y="484">Office cleaning</text>
 <arrow x="560" y="314" width="552" class="green" way="back" text="Notice of who left" />
 [phone]
 svg h=1036 w=760
 <text x="0" y="36" font-weight="500">Inside</text><rect x="0" y="60" width="760" height="436" fill="var(--building)" />
 <picture name="laptops" x="68" y="166" width="96" height="96" /><text x="136" y="130">Portal, application, databases</text>
-<picture name="servers" x="68" y="272" width="96" height="96" /><text x="136" y="236">Kingfisher's data center</text>
-<picture name="shield" x="68" y="378" width="96" height="96" /><text x="136" y="342">Security tools</text>
+<picture name="server-room-cooling" x="68" y="272" width="96" height="96" /><text x="136" y="236">Kingfisher's data center</text>
+<picture name="guard-dog-and-camera" x="68" y="378" width="96" height="96" /><text x="136" y="342">Security tools</text>
 <picture name="headphones" x="68" y="484" width="96" height="96" /><text x="136" y="448">Service line for clients</text>
 <text x="0" y="566" font-weight="500">Outside</text>
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="bills" x="68" y="686" width="96" height="96" /></g><text class="ax" x="136" y="650">Billing system</text>
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="clock" x="68" y="792" width="96" height="96" /></g><text class="ax" x="136" y="756">Employers' time systems</text>
-<g style="filter:grayscale(1) opacity(0.5)"><picture name="id-badge" x="68" y="898" width="96" height="96" /></g><text class="ax" x="136" y="842">Bear Co.'s HR system</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="address-card-master" x="68" y="898" width="96" height="96" /></g><text class="ax" x="136" y="842">Bear Co.'s HR system</text>
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="mop-bucket" x="68" y="1028" width="96" height="96" /></g><text class="ax" x="136" y="992">Office cleaning</text>
 <text x="136" y="890" fill="var(--green-text)">Its notice of who left comes in</text>
 ```
@@ -1042,7 +1042,7 @@ One question decides each item: is it needed to provide the service or to meet t
 
 ### Management's Process for Preparing the Description {/* #managements-process-for-preparing-the-description */}
 
-<Picture name="board" />
+<Picture name="interview-the-teams" />
 
 The description is management's, and so is the work of getting it right. Management needs a process that gives it a reasonable basis for its assertion that the description meets the criteria, and the service auditor's understanding of the system includes how that process worked. A weak process makes misstatements more likely, so it calls for more corroboration.
 
@@ -1071,7 +1071,7 @@ Management needs a process that gives it a reasonable basis for its assertion, a
 
 ### Records That Reveal Incidents and Changes {/* #records-that-reveal-incidents-and-changes */}
 
-<Picture name="logbook" />
+<Picture name="diary-with-gaps" />
 
 The incident log and the change log are management's own records of what went wrong and what changed, so a description built from them inherits their gaps: an outage nobody logged as an incident, or a reorganization that no change ticket records. To test whether the DC4, DC7, and DC9 disclosures are complete, the service auditor also reads records kept for other purposes, which can reveal events the logs miss:
 

@@ -7,7 +7,7 @@ description: "Comparing a SOC 2 or SOC 1 system description to its criteria, wit
 
 [The System Description](./the-system-description.md) explains what management's description of a service organization's system must contain: the minimum elements the attestation standards set for a SOC 1® description, the nine SOC 2® description criteria in DC section 200, and how the service auditor builds its own understanding of the system and its boundaries. This chapter puts those pieces to work. The service auditor compares the draft description with its criteria, one criterion at a time, and decides whether each difference is a misstatement, whether it is material, and what happens to the report if management will not correct it. The stakes are real: a description that leaves out a vendor, an incident, or a change goes out in a report that customers and their auditors rely on, and it quietly narrows what the opinion covers.
 
-<Picture name="soc-trust-boundary" />
+<Picture name="photo-against-room" />
 
 The ISC blueprint tests this at the **Application** level: "Prepare a comparison of management's system description to suitable criteria in a SOC 1® engagement or to the description criteria in a SOC 2® engagement."
 
@@ -149,7 +149,7 @@ Materiality for the description is mostly qualitative: is there a substantial li
 
 #### Intentional Misstatements {/* #intentional-misstatements */}
 
-<Picture name="privacy-shredder-vault" />
+<Picture name="torn-out-page" />
 
 Whether a misstatement was intentional is one of the qualitative factors listed above, and it can outweigh size. A misstatement management made on purpose, such as deleting an incident from the draft to protect contract renewals, is more likely to be material than the same omission made by oversight, because the description was shaped to influence the users who rely on it.
 
@@ -193,7 +193,7 @@ A deliberate misstatement matters beyond the misstatement itself. Even after the
 
 #### Scope Limitations on the Description {/* #scope-limitations-on-the-description */}
 
-<Picture name="cabinet-guard" />
+<Picture name="key-not-handed-over" />
 
 Sometimes the problem is not a misstatement the service auditor has found but evidence it cannot get. If management will not let the service auditor see the help desk records, or a year's records were lost when a system was replaced, the service auditor cannot tell whether the description's disclosures are complete. That is a **scope limitation**. A misstatement is a known difference between the description and the criteria; a scope limitation leaves an unknown, and the opinion is worded to match.
 
@@ -352,6 +352,8 @@ svg h=700 w=760
 
 **DC3: components left outside the boundaries.** The support console is software that reaches customer data, the 24 agents are people with that access, and the help desk portal is how customers report outages and security problems. All are needed to provide the service and to meet the commitment to restrict access to authorized users, so they belong inside, with the controls over support access described; that the portal is another company's software does not move it outside. The billing system and website can stay out.
 
+<Picture name="failover-did-not-start" />
+
 **DC4: an incident is missing.** The outage qualifies on both grounds: a control failed (the failover configuration was not updated when the database changed), and a principal commitment was significantly missed. A 99.95% commitment allows about 22 minutes of downtime in a 31-day month; 9 hours is more than 24 times that, and March availability was 98.79%. That it was not a security incident is irrelevant, because DC4 covers availability failures. A suitable disclosure: "On March 10, 2026, a failed database update made Polar Ledger unavailable for nine hours because automatic failover did not occur. Availability for March was 98.79%, below the 99.95% commitment, and affected customers received service credits. Since April, Polar tests failover after every database change."
 
 ```drawing
@@ -367,6 +369,8 @@ stack max=540 The outage on March 10
 **DC5: three statements about controls are wrong.** The pipeline governed changes only from July 1, so the CAB approval that operated before then must be described too, and the team will test both. The firewall review does not exist, so it comes out, and the team then judges whether criterion CC6.6 (protection against threats from outside the system's boundaries) is met without it. And the monitoring controls under CC7.2 must say who performs them.
 
 **DC6: CUECs are missing.** Polar's access controls assume that customers using their own identity provider enforce strong authentication there, including multi-factor authentication, and that customers keep API keys to authorized integrations and revoke unneeded ones. Both are necessary, and they affect 22.7% and 33.0% of customers. Two CUECs must be added.
+
+<Picture name="unnamed-night-watch" />
 
 **DC7: an undisclosed subservice organization.** Sun Bear's triage and escalation are necessary, with Polar's controls, to meet the monitoring and incident criteria (CC7.2 and CC7.3) and the availability commitment; on March 10 it was Sun Bear that raised the alarm. Under the carve-out method the description gives Sun Bear's services, the criteria its controls are intended to meet, the CSOCs (such as escalating incidents within 30 minutes), and Polar's monitoring of Sun Bear. The Kingfisher disclosures already meet DC7.
 
@@ -421,7 +425,7 @@ DC2 asks only that the principal service commitments and system requirements be 
 
 ### Conclusions and Report Effect {/* #conclusions-and-report-effect */}
 
-<Picture name="signs-report" />
+<Picture name="one-change-refused" />
 
 Polar's management accepts every change but one. It adds Sun Bear with its CSOCs, corrects the monitoring description, adds the two CUECs, discloses the March incident, describes the CAB and the July 1 change, deletes the firewall review and the advertising claim, and replaces excerpt 10. It refuses to bring the support console and help desk portal inside the boundaries, saying support "is not part of the product."
 
@@ -495,7 +499,7 @@ Outsourcing an activity does not make its criterion irrelevant: Polar's descript
 | Item 7 and .25c: CUECs | Reconcile payroll registers | Agrees with the design | Met |
 | Changes (Type 2) | None | Agrees with the change log | Met |
 
-<Picture name="pay-stubs" />
+<Picture name="tax-tables-left-out" />
 
 The tax service is the serious finding: it produces amounts in most clients' financial statements, so leaving it out omits information user auditors need and leaves the control objectives incomplete. Bear Co. adds the service and an objective such as "Controls provide reasonable assurance that payroll taxes are calculated, deposited, and filed accurately and on time," with the related controls for the service auditor to evaluate and test, and it describes its monitoring of Kingfisher. Had it refused, the service auditor would have modified the opinion on fair presentation. Notice what the SOC 1® comparison did not need (incidents, commitments, criteria declared not relevant) and what it needed instead: a judgment on whether management's own control objectives fit the services.
 

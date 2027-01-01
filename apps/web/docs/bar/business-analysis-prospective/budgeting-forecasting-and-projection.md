@@ -5,7 +5,7 @@ description: "The master budget, budgeting approaches, forecasting techniques, a
 
 # Budgeting, Forecasting, and Projection
 
-<Picture name="telescope" />
+<Picture name="plan-on-the-table" />
 
 Historical analysis asks what happened. Planning asks what will happen, and what the entity should do about it. Three related tools turn strategy into numbers. A **budget** sets targets for a future period. A **forecast** estimates future outcomes from historical data and statistical methods. A **projection** models results under one or more hypothetical ("what-if") assumptions.
 
@@ -105,7 +105,7 @@ $$
 \text{Required Production} = \text{Budgeted Sales (units)} + \text{Desired Ending Inventory} - \text{Beginning Inventory}
 $$
 
-<Picture name="warehouse" />
+<Picture name="april-production" />
 
 For example, if Bear Co. expects to sell 10,000 units in April, wants 2,000 units on hand at the end of April, and starts the month with 1,500, it must produce 10,000 + 2,000 - 1,500 = 10,500 units.
 
@@ -245,7 +245,7 @@ stack max=362000 May's collections: $362,000
 
 ### Financing Section of the Cash Budget {/* #financing-section-of-the-cash-budget */}
 
-<Picture name="banker" />
+<Picture name="short-month-loan" />
 
 Bear Co.'s cash balance never fell below its \$20,000 minimum, so its cash budget needed no financing. When a month does fall short, the cash budget adds a **financing section** that shows how the gap will be filled and, later, repaid. The steps are mechanical. First compute the **cash balance before financing**: beginning cash plus collections less every cash payment, including capital spending. Compare it with the minimum balance the company wants to keep. If it falls short, borrow enough to restore the minimum, rounded up to the borrowing increment the bank requires (often a multiple such as \$5,000 or \$10,000). Borrowing is usually assumed to happen at the start of the month. When a later month shows cash above the minimum, the excess repays the loan.
 
@@ -394,7 +394,7 @@ Incremental budgeting is quick, but because it starts from last year's numbers, 
 
 ## Forecasting Techniques {/* #forecasting-techniques */}
 
-<Picture name="share-price" />
+<Picture name="dotted-trend" />
 
 Forecasting turns historical data into estimates of future revenue, cost, and profit. The techniques range from simple extrapolation to statistical models.
 
@@ -478,7 +478,7 @@ timeline 250..280 pad=40
 
 ### Seasonal Indexes {/* #seasonal-indexes */}
 
-<Picture name="sale-coat" />
+<Picture name="winter-and-summer-sales" />
 
 Many businesses sell more in some months or quarters than in others: a jacket maker in winter, a garden center in spring. A trend line or a moving average forecasts the level of sales, but it says nothing about how the year's sales will fall across the seasons. A **seasonal index** does. It compares each period with an average period: an index of 1.20 means the quarter typically runs 20% above an average quarter, and 0.80 means 20% below. The four quarterly indexes average 1.00, so they add up to 4.00.
 
@@ -551,7 +551,7 @@ columns h=380 $
 
 ### Learning Curves {/* #learning-curves */}
 
-<Picture name="trend" />
+<Picture name="learning-to-build" />
 
 When workers start a new product or process, each unit takes less time than the one before, as they learn the work and the process is refined. Budgeting labor at the time the first units took would overstate cost. A **learning curve** models the improvement. Under the **cumulative average-time model**, the version exam questions usually describe, each time cumulative output doubles, the average time per unit for all units made so far falls to a fixed percentage of the previous average. That percentage is the learning rate: on an 80% curve, the average falls by 20% with each doubling.
 
@@ -729,7 +729,7 @@ stack max=5475000 The cost of goods sold, in five turns
 
 ## Planning Techniques {/* #planning-techniques */}
 
-<Picture name="dashboard-inspector" />
+<Picture name="plan-stress-test" />
 
 Once a base plan exists, management tests it before committing to it. Cost-benefit analysis asks whether a proposal is worth what it costs, breakeven analysis asks how far sales can fall before the plan loses money, sensitivity and what-if analysis ask which assumptions matter and what happens when several change together, and predictive analytics uses statistical models to forecast the inputs and flag risks. [Planning Techniques](./planning-techniques.md) and [Sensitivity, Scenarios, and Predictive Analytics](./sensitivity-scenarios-and-predictive-analytics.md) prepare and interpret each of them, running one decision at Bear Co. through them all.
 

@@ -5,7 +5,7 @@ description: "Encryption, data loss prevention, data breaches, and controls over
 
 # Confidentiality and Privacy
 
-<Picture name="locked-files" />
+<Picture name="whispered-merger" />
 
 Every organization holds information it must not let out: merger plans, pricing, source code, and personal data about customers and employees. **Confidentiality** is about keeping sensitive information away from people who should not see it. **Privacy** is about respecting the rights of the people the information describes. The two overlap heavily, and both are Trust Services categories, which is why they sit together in the blueprint and in many SOC 2® reports.
 
@@ -27,7 +27,7 @@ This chapter begins with encryption, the main technical tool for keeping data co
 | **Common algorithms** | AES (current standard); DES and 3DES are obsolete | RSA, elliptic curve cryptography (ECC) |
 | **Typical uses** | Encrypting stored data and bulk transfers | Exchanging keys, digital signatures, encrypted email |
 
-<Picture name="two-key-encryption" />
+<Picture name="public-mail-slot" />
 
 With asymmetric encryption, the direction matters. To send someone a confidential message, encrypt it with the **recipient's public key**, so only the recipient's private key can open it. To sign a message, the sender uses the **sender's private key**, and anyone can verify the signature with the sender's public key.
 
@@ -131,7 +131,7 @@ A hash turns any input into a fixed-length output, and the input cannot be recov
 
 #### Storing Passwords as Salted Hashes {/* #storing-passwords-as-salted-hashes */}
 
-<Picture name="zero-trust-keycard" />
+<Picture name="salted-hash" />
 
 One everyday use of hashing is storing passwords. A system should not keep passwords in plaintext, and it should not keep them encrypted either, since anyone who obtained the key could decrypt every one. Instead it stores a hash of each password. When a user signs in, the system hashes the password entered and compares the result with the stored hash, so it can check the password without ever keeping it.
 
@@ -254,6 +254,8 @@ timeline 0..5
 Encryption turns the problem of protecting data into the problem of protecting keys: whoever holds a key can read the data, and whoever loses it loses the data. **Key management** covers a key's whole life. Keys are generated randomly, at the length the algorithm calls for, and distributed only through protected channels. They are stored apart from the data they protect, in a key management system or a **hardware security module (HSM)**, a tamper-resistant device that generates and stores keys and performs encryption inside itself, so the keys never leave it in readable form. They are **rotated**: replaced on a schedule, so that any one key protects a limited amount of data, and at once whenever a compromise is suspected, in which case the data is re-encrypted under the new key. They are backed up securely and separately, because data encrypted under a lost key cannot be recovered. And they are destroyed when they are no longer needed, along with every backup copy.
 
 Key management also depends on **separation of duties**. The administrators who run a database should not also control the keys that protect it, or one person could read everything and hide having done so. Sensitive key operations often require **split knowledge**, so that no one person knows a whole key, and **dual control**, so that two people must act together.
+
+<Picture name="two-person-vault" />
 
 **Example:** **Bear Co.** encrypts its customer database. Its database administrators manage the servers, but the keys sit in an HSM that only two members of the security team can administer, and only together. Bear rotates the keys every year and keeps a backup of each key in a second HSM at its recovery site.
 
@@ -428,7 +430,7 @@ The methods differ in where they act and whether they can be reversed. Dynamic m
 
 ### Tokenization and PCI DSS Scope {/* #tokenization-and-pci-dss-scope */}
 
-<Picture name="card" />
+<Picture name="arcade-token" />
 
 The table above says that tokenization reduces PCI DSS scope. The reason lies in what a token is. A token is generated at random, so it has no mathematical relationship to the card number it replaces: no key or calculation turns a stolen token back into a card number. The only way back is through the token vault, which the tokenization system controls.
 
@@ -492,14 +494,14 @@ id: FIG-ISC-00115
 # Three steps stop 500 numbers at the door
 text: How Illini Security's DLP tool stops an email. It inspects the content and finds 500 Social Security numbers in a spreadsheet. It considers the context: the email goes to a personal address. It enforces the policy by blocking the email and alerting the security team.
 svg h=470
-<picture name="magnifier" x="260" y="170" width="170" height="170" /><picture name="envelope" x="840" y="170" width="170" height="170" /><picture name="siren" x="1420" y="170" width="170" height="170" />
+<picture name="bread-line-quality-gate" x="260" y="170" width="170" height="170" /><picture name="envelope" x="840" y="170" width="170" height="170" /><picture name="siren" x="1420" y="170" width="170" height="170" />
 <trail y="230" stops="260, 840, 1420" />
 <text x="260" y="318" text-anchor="middle" font-weight="500">Inspect the content</text><text class="ax" x="260" y="366" text-anchor="middle"><tspan x="260">500 Social Security</tspan><tspan x="260" dy="46">numbers in a file</tspan></text>
 <text x="840" y="318" text-anchor="middle" font-weight="500">Consider the context</text><text class="ax" x="840" y="366" text-anchor="middle"><tspan x="840">On the way to a</tspan><tspan x="840" dy="46">personal address</tspan></text>
 <text x="1420" y="318" text-anchor="middle" font-weight="500">Enforce the policy</text><text class="ax" x="1420" y="366" text-anchor="middle"><tspan x="1420">Block the email and</tspan><tspan x="1420" dy="46">alert the security team</tspan></text>
 [phone]
 cards h=200
-- ![magnifier] Inspect the content ;; 500 Social Security numbers in a file
+- ![bread-line-quality-gate] Inspect the content ;; 500 Social Security numbers in a file
 - ![envelope] Consider the context ;; On the way to a personal address
 - ![siren] Enforce the policy ;; __Block the email__ and alert the security team
 ```
@@ -638,6 +640,8 @@ A control is worth its cost when it lowers the ALE by more than it costs each ye
 
 $$\text{Value of a control} = \text{ALE before} - \text{ALE after} - \text{Annual cost of the control}$$
 
+<Picture name="breach-odds" />
+
 **Example:** **Bear Co.** values its customer database at \$4,000,000 and estimates that a breach would cost 50% of that value, so the SLE is \$2,000,000. It expects a breach once every 10 years, an ARO of 0.1, so the ALE is \$200,000. Encrypting the database and adding endpoint DLP would cost \$50,000 a year and cut the expected rate to once every 25 years (an ARO of 0.04), for an ALE of \$80,000. The controls are worth \$200,000 - \$80,000 - \$50,000 = \$70,000 a year, so Bear should adopt them.
 
 The inputs are estimates, often rough ones, and a control can lower the SLE as well as the ARO, as encryption does when it removes notification costs. The method's value is that it states the cost of a control and the risk it removes in the same units.
@@ -744,7 +748,7 @@ Controls start with **data classification**, because the organization cannot pro
 | **Confidential** | Significant | Unreleased financial statements |
 | **Restricted** | Severe | Personal data, health information, trade secrets |
 
-<Picture name="privacy-shredder-vault" />
+<Picture name="retention-shelf-cleanout" />
 
 A **retention schedule** sets how long each class of data is kept: long enough to meet legal, regulatory, contractual, and business needs, and no longer. Data kept past its purpose adds cost and risk without adding value, since every extra record is one more that can be breached. Privacy rules make the point directly: the GDPR's storage limitation principle and privacy criterion P4 both require personal information to be kept only as long as needed, and the confidentiality criteria expect confidential information to be protected from erasure during its retention period (C1.1) and destroyed when that period ends (C1.2).
 
@@ -847,7 +851,7 @@ fork
 
 ## SOC 2® Confidentiality and Privacy Criteria {/* #soc-2-confidentiality-and-privacy-criteria */}
 
-<Picture name="checklist" />
+<Picture name="privacy-curtain" />
 
 In a SOC 2® engagement that includes these categories, the service auditor evaluates the service organization's controls against additional criteria, on top of the common criteria. The controls over classification, retention, and disposal described above are the ones the auditor maps to them.
 
@@ -911,7 +915,7 @@ The privacy criteria follow personal information through its life. P1 deals with
 
 ## Walkthroughs of Confidentiality and Privacy Procedures {/* #walkthroughs-of-confidentiality-and-privacy-procedures */}
 
-<Picture name="audit" />
+<Picture name="policy-and-practice-side-by-side" />
 
 The blueprint asks you to walk through an organization's procedures relevant to confidentiality and privacy and compare what you observe with the documented policy. The method is the same as for security walkthroughs (see [Security Testing](../security/security-testing.md)): select a procedure, read the policy, trace an instance through the process, ask the people involved, and compare. For confidentiality and privacy, good procedures to choose include how personal data is collected and consent recorded, how access to confidential data is granted and removed, how data is disposed of, and how breaches are escalated and reported.
 
@@ -944,7 +948,7 @@ A walkthrough compares the observed procedure with the documented requirement. K
 
 ### Walking Through a Data Subject Request {/* #walking-through-a-data-subject-request */}
 
-<Picture name="client-visit" />
+<Picture name="show-me-my-data" />
 
 Requests from people to see, correct, or erase their personal data make a good privacy procedure to walk through, because the requirements are specific and each step leaves a record. Privacy criterion P5 covers access and correction, and the GDPR sets out these rights, and how a controller must handle them, in Articles 12 to 22:
 
@@ -953,6 +957,8 @@ Requests from people to see, correct, or erase their personal data make a good p
 - **Recipients.** When it corrects or erases data, the controller tells each recipient to whom it disclosed the data, such as a vendor that mails its catalogs, unless that proves impossible or involves disproportionate effort (Article 19).
 
 A walkthrough traces one request from start to finish and compares each step with the policy and these rules: when the request arrived and was logged, how the requester's identity was confirmed, which systems and vendors were searched or updated, when the reply went out, and how the request was closed.
+
+<Picture name="erase-one-customer" />
 
 **Example:** **Kingfisher Industries**, which is subject to the GDPR, receives an erasure request on March 3. The walkthrough shows the request logged that day, the requester's identity confirmed through her account, her data deleted from the customer database and the email platform, the catalog vendor told to delete her address, and a reply sent on March 24, within the one-month limit.
 

@@ -179,7 +179,7 @@ fork
 
 ### Internal Service Funds for Self-Insurance {/* #internal-service-funds-for-self-insurance */}
 
-<Picture name="insurance" />
+<Picture name="premium-pool-departments" />
 
 Many governments insure themselves against workers' compensation, liability, and property losses, and some account for the program in an internal service fund that charges each department a premium. GASB 10 limits what those charges may be. The total charged to other funds must be based on an actuarial method or on historical cost information, adjusted over a reasonable period so that the fund's revenues and expenses are about equal. It may also include a reasonable provision for expected future catastrophe losses.
 
@@ -218,7 +218,7 @@ small $1,250,000 + $100,000 for catastrophes = $1,350,000
 
 ## Measurement Focus and the Three Statements {/* #measurement-focus-and-the-three-statements */}
 
-<Picture name="ledger" />
+<Picture name="pump-wears-out" />
 
 Because proprietary funds use the economic resources focus and accrual basis, they record **expenses**, not expenditures. A proprietary fund records depreciation, capitalizes the equipment it buys, and reports the bonds it issues as liabilities. If you see "expenditures" on a proprietary fund statement, something is wrong.
 
@@ -234,7 +234,7 @@ The rest of this chapter prepares all three for the **Bear City Water Utility Fu
 
 A municipal landfill run as an enterprise fund shows accrual accounting at work. Federal and state rules require the owner to cap the landfill when it is full and then monitor and maintain the site for years afterward, often 30. Those closure and postclosure care costs are paid long after the tipping fees that should cover them are collected, so GASB 18 has the fund recognize them while the landfill is being used, not when they are paid.
 
-<Picture name="garbage-truck" />
+<Picture name="landfill-closure" />
 
 Each year the fund estimates the **total current cost** of closure and postclosure care: what it would cost to buy all of the equipment, facilities, and services involved at today's prices. The estimate is not discounted, and it is updated each year for inflation and for changes in plans, technology, or regulations. The fund then recognizes an expense and a liability based on the share of the landfill's total capacity used so far:
 
@@ -760,7 +760,7 @@ Operating revenues are everything outside GASB 103's nonoperating categories. Th
 
 ## Statement of Cash Flows {/* #statement-of-cash-flows */}
 
-<Picture name="cash" />
+<Picture name="direct-cash-counting" />
 
 Proprietary funds are the only funds that present a statement of cash flows. It differs from a FASB statement of cash flows in two ways: the **direct method** is required, and cash flows are sorted into **four** categories instead of three.
 
@@ -789,7 +789,7 @@ cards h=200
 - ![well-pump] Operating ;; Customers' payments
 - ![moves-cash] Noncapital financing ;; Transfer to the General Fund
 - ![pipeline] Capital and related ;; Pipes, their bonds, and the interest
-- ![piggybank] Investing ;; Interest received
+- ![coin-jar] Investing ;; Interest received
 ```
 
 <MultipleChoice id="MCQ-BAR-00902">
@@ -1142,7 +1142,7 @@ timeline 0..12 pad=130
 
 ### Program Loans {/* #program-loans */}
 
-<Picture name="house" />
+<Picture name="home-loan-program" />
 
 In most proprietary funds, making and collecting loans is an investing activity, like buying a bond. GASB 9 makes an exception for **program loans**: loans that carry out the fund's purpose, such as low-interest home loans made by a housing loan fund or student loans made by a student loan fund. For a fund like that, lending is the business, so the cash it lends, the principal it collects, and the interest it receives on those loans are **operating** cash flows. Interest the same fund earns by investing idle cash in Treasury securities is still an investing inflow.
 

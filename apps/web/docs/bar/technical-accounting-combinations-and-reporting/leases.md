@@ -50,7 +50,7 @@ A lessor first applies the same five criteria a lessee uses: ownership transfer,
 
 ### Step 2: The Direct Financing Test {/* #step-2-the-direct-financing-test */}
 
-<Picture name="insurance" />
+<Picture name="guarantee-from-outside" />
 
 If none of the five is met, the lease is a **direct financing lease** if **both** of these are true:
 
@@ -256,7 +256,7 @@ table Sublease | Sales-type | Operating
 
 ## Sales-Type Leases {/* #sales-type-leases */}
 
-<Picture name="forklift" />
+<Picture name="sale-in-disguise" />
 
 A sales-type lease is treated much like a sale on credit. At commencement, the lessor **derecognizes** the asset, records a **net investment in the lease**, and recognizes any **selling profit or loss**.
 
@@ -420,7 +420,7 @@ small Interest at 6% on the net investment at the start of each year
 
 ### Variation: An Unguaranteed Residual {/* #variation-an-unguaranteed-residual */}
 
-<Picture name="hourglass" />
+<Picture name="machine-comes-back" />
 
 Now suppose the machine has a 7-year economic life and a fair value of \$94,425, and Bear Co. expects it to be worth \$10,000 when Polar returns it after the 5-year lease. No one guarantees that \$10,000. The payments and the 5% implicit rate are unchanged. The lease term is only 71% of the economic life, but the present value of the payments (\$86,590) is 92% of fair value, so the lease is still sales-type.
 
@@ -652,7 +652,7 @@ timeline 0..10
 
 ## Operating Leases {/* #operating-leases */}
 
-<Picture name="contract" />
+<Picture name="landlord-keeps-building" />
 
 In an operating lease, the lessor has not given up the asset in substance, so it **keeps the asset** on its balance sheet, keeps **depreciating** it, and recognizes **lease income on a straight-line basis** over the lease term (even if the payments are uneven). Initial direct costs are deferred and expensed over the lease term. If collection of the payments is not probable, lease income to date is limited to the lesser of the straight-line amount and the lease payments collected.
 
@@ -736,7 +736,7 @@ table | Amount
 
 ### Variable Lease Payments for a Lessor {/* #variable-lease-payments-for-a-lessor */}
 
-<Picture name="register" />
+<Picture name="rent-by-sales" />
 
 Lessors often take part of the rent as a share of the lessee's sales or a charge for each hour of use. A lessor splits these variable payments the same way a lessee does. Variable payments that depend on an **index or rate**, such as the consumer price index, are lease payments, measured at the index or rate at commencement. Variable payments that depend on the lessee's **performance or usage** are not lease payments: they stay out of the straight-line calculation in an operating lease and out of the net investment in a sales-type or direct financing lease, and the lessor recognizes them as income in the period when the sales or the use that triggers them occurs. (If leaving them out would produce a selling loss in a sales-type or direct financing lease, the lease is operating instead, as [Step 3](#step-3-otherwise-operating) explains.)
 
@@ -855,7 +855,7 @@ If the transfer is a sale at fair value, the seller-lessee:
 
 ### Example: Bear Co. Sells and Leases Back Its Building {/* #example-bear-co-sells-and-leases-back-its-building */}
 
-<Picture name="handshake" />
+<Picture name="sells-and-stays" />
 
 On January 1, Bear Co. sells a building with a carrying amount of \$400,000 to Kodiak Partners for \$600,000, its fair value, and leases it back for 10 years at \$72,000 a year, paid at year-end. The building's remaining useful life is 30 years, and Bear Co.'s incremental borrowing rate is 6%. Kodiak obtains title, and Bear Co. has no repurchase option.
 
@@ -998,9 +998,9 @@ id: FIG-BAR-00160
 text: When the transfer is not a sale, three things follow for the seller-lessee. The building stays on its books, and it goes on depreciating it. The cash it received, $600,000, is a liability. Each rent payment is part interest and part repayment.
 slide: bar/11.12/test
 cards
-- ![office] The building ;; Stays on Bear's books // and is depreciated
-- ![cash] The $600,000 ;; __A loan__, not // the price of a sale
-- ![calendar] The rent ;; Part interest, // part repayment
+- ![shop-flats] The building ;; Stays on Bear's books // and is depreciated
+- ![borrow-from-own-company] The $600,000 ;; __A loan__, not // the price of a sale
+- ![january-payment] The rent ;; Part interest, // part repayment
 ```
 
 <MultipleChoice id="MCQ-BAR-00752">
@@ -1121,7 +1121,7 @@ The transfer is a sale: Bear obtains title, Polar has no repurchase option, and 
 
 ## Interpreting a Lease Agreement (Lessee) {/* #interpreting-a-lease-agreement-lessee */}
 
-<Picture name="loan" />
+<Picture name="lease-agreement-clues" />
 
 The final BAR task is to read an agreement and decide how the lessee should account for it. Five questions organize the analysis:
 
@@ -1293,7 +1293,7 @@ The lease term is the six-year noncancelable period plus the two-year renewal Gr
 
 ### Judging Whether an Option Is Reasonably Certain {/* #judging-whether-an-option-is-reasonably-certain */}
 
-<Picture name="signpost" />
+<Picture name="will-they-stay" />
 
 Options to renew, terminate, or buy often decide the lease term, the lease payments, and even the classification, so the judgment of whether the lessee is **reasonably certain** to exercise one carries a lot of weight. Reasonably certain is a high threshold, and it rests on **economic incentives**, not on what management says it intends. The lessee weighs factors such as these:
 

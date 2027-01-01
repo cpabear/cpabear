@@ -5,7 +5,7 @@ description: "IT architecture and cloud computing: networks, servers, IaaS, PaaS
 
 # IT Infrastructure
 
-<Picture name="servers" />
+<Picture name="under-the-floor" />
 
 Every financial transaction a company records passes through hardware, software, and networks before it reaches the general ledger. That technology is the entity's **IT infrastructure**, and a CPA cannot judge a control without first knowing where it sits in that infrastructure. More and more of it now lives in the cloud, which changes who runs each layer and who is responsible for its controls.
 
@@ -19,7 +19,7 @@ This chapter starts with the basic building blocks of IT architecture, then turn
 
 ### Operating Systems {/* #operating-systems */}
 
-<Picture name="laptops" />
+<Picture name="conductor-of-the-computer" />
 
 An **operating system (OS)** is the software that manages a computer's hardware and provides services to the applications running on it. Windows, macOS, and Linux run most desktops and servers; iOS and Android run most mobile devices.
 
@@ -186,7 +186,7 @@ svg h=864 w=780
 - **Load balancers**, which spread traffic across several servers so that no single server is overwhelmed.
 - **Wireless access points**, which connect wireless devices to the network.
 
-<Picture name="firewall-shield-wall" />
+<Picture name="misconfigured-gate" />
 
 You will not be asked to configure any of these, but you should know what each one does for control purposes. A firewall, for example, is a key preventive control: if **Polar Inc.**'s firewall is misconfigured, outsiders may reach its financial systems directly.
 
@@ -388,7 +388,7 @@ Ask who manages what. Kodiak builds its own application on a ready-made platform
 
 #### Choosing a Service Model {/* #choosing-a-service-model */}
 
-<Picture name="seesaw" />
+<Picture name="cook-order-dine" />
 
 The models trade control for convenience. Each step from IaaS toward SaaS hands more of the stack to the provider: the customer has less to build, patch, and staff, but also less say over how the layers it no longer runs are set up. An organization chooses by asking which layers it must control itself.
 
@@ -487,6 +487,8 @@ The deployment model describes who shares the cloud. A public cloud is open to m
 
 A term often confused with hybrid cloud is **multi-cloud**: using cloud services from two or more providers. A company that runs its ERP system on one provider's infrastructure, its data warehouse on a second provider's platform, and its email on a third provider's SaaS product is multi-cloud, even if it has no private cloud at all. Hybrid describes a mix of deployment models (public and private), while multi-cloud describes a mix of providers, so an organization can be one, the other, or both.
 
+<Picture name="two-clouds-one-office" />
+
 Organizations go multi-cloud to use each provider's strongest services, to meet data location rules in different countries, or to limit their dependence on any one provider. That last benefit is real only if workloads are spread out or can actually move. An application built on one provider's proprietary services is still locked in to that provider, however many other providers the company also uses.
 
 Multi-cloud also multiplies the work of oversight. Each provider has its own shared responsibility split, its own security settings and identity system, its own contract and service level agreement, and its own SOC reports to obtain and review. Misconfigurations are easier to make when staff must master several providers' consoles, and the governance questions in the COSO section below must be asked of every provider.
@@ -542,7 +544,7 @@ Multi-cloud lets an organization use each provider's strongest services, but it 
 
 ### The Shared Responsibility Model {/* #the-shared-responsibility-model */}
 
-<Picture name="cloud-shared-layers" />
+<Picture name="landlord-and-tenant-locks" />
 
 When an organization moves to the cloud, responsibility for controls is divided between the provider and the customer. A common shorthand is that the CSP is responsible for **security of the cloud** (facilities, hardware, and the virtualization layer), while the customer is responsible for **security in the cloud** (its data, its users' access, and how it configures the services it uses). The dividing line moves with the service model:
 
@@ -683,7 +685,7 @@ buckets
 
 #### Reading a Provider's SOC Report {/* #reading-a-providers-soc-report */}
 
-<Picture name="report" />
+<Picture name="report-gap-months" />
 
 A provider's SOC report gives assurance only if it covers what the customer relies on, for the period the customer needs. Two gaps come up often in the cloud.
 
@@ -759,7 +761,7 @@ A Type 2 report covers a stated period, and Panda's report leaves the last six m
 
 ### Role and Responsibilities of the Cloud Service Provider {/* #role-and-responsibilities-of-the-cloud-service-provider */}
 
-<Picture name="contract" />
+<Picture name="cloud-hosts-duties" />
 
 The CSP's role is to deliver the service it sells, on the terms set out in its contract and service level agreement (SLA). Whatever the model, its responsibilities usually include:
 
@@ -790,7 +792,7 @@ Under SaaS the provider operates almost the whole stack: facilities, hardware, n
 
 ## COSO Guidance on Cloud Computing Governance {/* #coso-guidance-on-cloud-computing-governance */}
 
-<Picture name="notes" />
+<Picture name="board-looks-at-clouds" />
 
 The blueprint asks how the COSO frameworks address cloud computing governance, and the References limit that question to COSO's publication *Enterprise Risk Management for Cloud Computing* (2021). The guidance applies COSO's 2017 enterprise risk management (ERM) framework, *Enterprise Risk Management: Integrating with Strategy and Performance*, to the decision to use cloud services and to the ongoing oversight of those services, working through the framework's five components and 20 principles one by one. It also offers a roadmap for adopting cloud computing and describes the roles and responsibilities involved. Its central message is that outsourcing the technology does not outsource accountability: the board and management remain responsible for governing the entity's use of the cloud, even though the provider operates it.
 
@@ -813,7 +815,7 @@ id: FIG-ISC-00006
 text: The five components of COSO's enterprise risk management framework applied to the cloud. Governance and culture: the board oversees cloud use. Strategy and objective-setting: cloud adoption fits the strategy and the risk appetite. Performance: cloud risks are identified, assessed, and answered. Review and revision: changes are monitored. Information, communication, and reporting: decision makers are kept informed.
 svg h=416
 <trail y="220" stops="168, 504, 840, 1176, 1512" />
-<picture name="boss" x="168" y="160" width="160" height="160" />
+<picture name="captain-and-crew" x="168" y="160" width="160" height="160" />
 <text x="168" y="308" text-anchor="middle" font-weight="500"><tspan x="168">Governance</tspan><tspan x="168" dy="44">and culture</tspan></text>
 <text class="ax" x="168" y="402" text-anchor="middle">Board oversight</text>
 <picture name="target" x="504" y="160" width="160" height="160" />
@@ -834,7 +836,7 @@ svg h=713 w=760
 <path d="M54 264V288" fill="none" stroke="var(--line)" stroke-width="4" />
 <path d="M54 412V436" fill="none" stroke="var(--line)" stroke-width="4" />
 <path d="M54 560V584" fill="none" stroke="var(--line)" stroke-width="4" />
-<picture name="boss" x="54" y="108" width="108" height="108" />
+<picture name="captain-and-crew" x="54" y="108" width="108" height="108" />
 <text x="132" y="61" font-weight="500">Governance and culture</text>
 <text class="ax" x="132" y="107">Board oversight</text>
 <picture name="target" x="54" y="256" width="108" height="108" />

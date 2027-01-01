@@ -5,7 +5,7 @@ description: "Goodwill and other indefinite-lived intangibles: impairment tests 
 
 # Indefinite-Lived Intangible Assets and Goodwill
 
-<Picture name="projector" />
+<Picture name="broadcast-tower" />
 
 Most intangible assets wear out on a schedule: a patent expires, a customer contract ends. A few have no foreseeable end. A well-known trade name that can be renewed indefinitely, a broadcast license renewed routinely by regulators, and the goodwill bought in an acquisition can all keep producing cash flows for as long as anyone can predict. Because there is no useful life to spread their cost over, these assets are **not amortized**. Instead, they are carried at cost and tested for **impairment** at least once a year.
 
@@ -15,7 +15,7 @@ The BAR blueprint asks you to recall the impairment indicators for goodwill and 
 
 ## What Makes an Intangible Indefinite-Lived {/* #what-makes-an-intangible-indefinite-lived */}
 
-<Picture name="hourglass" />
+<Picture name="evergreen-brand" />
 
 An intangible asset has an **indefinite** useful life when no legal, regulatory, contractual, competitive, economic, or other factor limits the period over which it is expected to contribute to the entity's cash flows (ASC 350-30). "Indefinite" does not mean "infinite." It means management cannot see a limit.
 
@@ -76,7 +76,7 @@ buckets
 
 ### Defensive Intangible Assets {/* #defensive-intangible-assets */}
 
-<Picture name="shield" />
+<Picture name="shelved-brand" />
 
 An acquirer sometimes buys an intangible it has no plan to use. When Bear Co. buys a competitor, it may retire the competitor's trade name so that customers move to Bear's own brand, while keeping the rights so that no one else can revive the name. An intangible held this way, to keep others from using it rather than to use it actively, is a **defensive intangible asset**.
 
@@ -277,6 +277,8 @@ An entity must watch for events and circumstances that suggest an asset may be i
 | Entity-specific events | Loss of key personnel or a major customer, litigation, bankruptcy, a change in strategy |
 | Reporting unit events | A planned sale of all or part of the reporting unit, or a change in its composition |
 | Share price | A sustained decrease in share price |
+
+<Picture name="rival-new-product" />
 
 **For other indefinite-lived intangibles**, the same kinds of factors are assessed for the asset itself, along with asset-specific ones: an adverse legal or regulatory change (such as loss of legal protection), competitor actions that diminish the asset's value, obsolescence, a rise in the cost of renewal, or a decision to stop using the asset.
 
@@ -802,7 +804,7 @@ table Carrying amount |
 
 ## Disposal of Part of a Reporting Unit {/* #disposal-of-part-of-a-reporting-unit */}
 
-<Picture name="handover" />
+<Picture name="goodwill-goes-along" />
 
 When a business within a reporting unit is sold, part of the unit's goodwill goes with it. The amount is based on the **relative fair values** of the business sold and the part of the reporting unit that is kept.
 

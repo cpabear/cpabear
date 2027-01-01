@@ -5,7 +5,7 @@ description: "Regulations S-X and S-K, XBRL, and segment reporting under ASC 280
 
 # Public Company Reporting Topics
 
-<Picture name="report" />
+<Picture name="stock-exchange-bell" />
 
 A company whose securities trade publicly reports not only under GAAP but also under the rules of the Securities and Exchange Commission (SEC). Those rules decide what goes into an annual report, how the financial statements are formatted, how the data are tagged for computers to read, and how a company breaks its results into segments. The 2027 BAR blueprint (Area II, Group J) asks you to recall the requirements of **Regulation S-X** and **Regulation S-K**, the purpose and key characteristics of **XBRL**, the criteria for identifying **reportable segments**, and the required **segment disclosures**. All four are "recall" tasks, so this chapter focuses on the rules and the reasoning behind them, with one worked example of the segment tests.
 
@@ -167,7 +167,7 @@ id: FIG-BAR-00163
 # One rule for the numbers, one for the words
 text: Regulation S-X governs the financial statements and their notes. Regulation S-K governs what surrounds them, such as the description of the business, the risk factors, and management's discussion and analysis.
 cards
-- ![ledger] Regulation S-X ;; The financial statements // and their notes
+- ![trial-balance-sorter] Regulation S-X ;; The financial statements // and their notes
 - ![megaphone] Regulation S-K ;; The business, its risks, // and management's view
 ```
 
@@ -870,7 +870,7 @@ Segment amounts follow the management approach too. Each amount reported for a s
 
 The reconciliations close the gap. The company reconciles the reportable segments' totals to consolidated revenue, to consolidated income before income taxes and discontinued operations, to consolidated assets, and to the consolidated amount of every other significant item it discloses, identifying and describing each significant reconciling item. The "all other" category appears on its own line, separate from the other reconciling items.
 
-<Picture name="warehouse" />
+<Picture name="head-office-not-included" />
 
 For example, Bear Co.'s reportable segments earned \$900,000 of segment profit, and its other operating segments earned \$60,000. The CODM's measure leaves out corporate headquarters expenses and interest expense, and consolidation eliminates the profit on intersegment sales still in ending inventory:
 

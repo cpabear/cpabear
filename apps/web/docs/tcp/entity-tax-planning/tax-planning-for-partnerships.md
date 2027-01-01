@@ -5,7 +5,7 @@ description: "Partnership planning: built-in gain property, payments to partners
 
 # Tax Planning for Partnerships
 
-<Picture name="partners" />
+<Picture name="flexible-clay" />
 
 Partnerships are the most flexible entity in the Code. Partners can contribute property tax-free with no control test, divide income by agreement, and take most distributions without tax. That flexibility is also what makes planning necessary, because the same transaction can be taxed very differently depending on how it is structured. The TCP blueprint asks you to compute the tax result of contributing appreciated or depreciated property, of guaranteed payments and nonliquidating distributions, and of a proposed sale of a partnership interest. This chapter builds on the rules in [Partnerships](../entity-tax-compliance/partnerships.md) and takes those three areas in turn, then compares the alternatives side by side.
 
@@ -17,7 +17,7 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) left th
 
 ### Appreciated Property and §704(c) {/* #appreciated-property-and-704c */}
 
-<Picture name="empty-lot" />
+<Picture name="land-with-old-price" />
 
 A contribution of appreciated property is tax-free under §721, and the partnership takes the partner's basis. The gain is deferred, not forgiven. **Section 704(c)** requires the partnership to allocate the **built-in gain**, the excess of FMV over basis at contribution, back to the contributing partner when the property is sold. Only appreciation after the contribution is shared under the partnership agreement.
 
@@ -128,7 +128,7 @@ table Tax gain or loss | Should get | Gets
 
 ### Depreciated Property {/* #depreciated-property */}
 
-<Picture name="share-drop" />
+<Picture name="cracked-vase-contributed" />
 
 A contribution of property worth less than its basis is also tax-free, and the built-in loss is likewise reserved for the contributor. Under **§704(c)(1)(C)**, the built-in loss can be taken into account **only by the contributing partner**. For allocations to the other partners, the property's basis is treated as its FMV at contribution, so no one else can deduct a loss that arose before the contribution.
 
@@ -367,7 +367,7 @@ table Counts if | General | Limited
 
 #### Minimum Guaranteed Amounts {/* #minimum-guaranteed-amounts */}
 
-<Picture name="contract" />
+<Picture name="minimum-promise-bucket" />
 
 Partnership agreements often give a working partner a percentage of income but promise at least a minimum amount. Only the part of the minimum that the percentage share does not cover is a guaranteed payment (Reg. §1.707-1(c)). First compute the partner's share as if there were no guaranteed payment. If that share meets the minimum, all of it is distributive share and there is no guaranteed payment. If it falls short, the shortfall is a guaranteed payment, which the partnership deducts before dividing the rest of its income, and the partner's distributive share stays at the amount first computed.
 
@@ -467,7 +467,7 @@ timeline 2023..2030
 
 #### Receiving Other Property Within 7 Years (§737) {/* #receiving-other-property-within-7-years-737 */}
 
-<Picture name="hourglass" />
+<Picture name="swap-within-seven-years" />
 
 Section 737 is the other half of the 7-year rules. It applies when a partner who contributed appreciated property receives **other** property in a distribution within 7 years after the contribution, while the partnership still holds the property contributed. Without it, the partner would have swapped the appreciated property for the other property tax-free. The partner recognizes gain equal to the **lesser** of:
 
@@ -525,7 +525,7 @@ Section 737 applies when the contributor of appreciated property receives other 
 
 #### Character of Distributed Property (§735) {/* #character-of-distributed-property-735 */}
 
-<Picture name="warehouse" />
+<Picture name="goods-remember-the-shop" />
 
 Section 735 is the distribution counterpart of §724. When a partner sells property that a partnership distributed, the character of the gain or loss depends on what the property was to the partnership. Gain or loss on **unrealized receivables** is ordinary whenever the partner disposes of them. Gain or loss on **inventory items** is ordinary if the partner disposes of them within 5 years after the distribution; after that, character depends on how the partner holds them. The partner's holding period includes the partnership's, except that the 5 years for inventory run only from the distribution.
 
@@ -570,7 +570,7 @@ timeline 0..6
 | **Cash distribution** | Tax-free to the extent of basis; capital gain above it | No | Reduces it |
 | **Draw against the distributive share** | Treated as a distribution | No | Reduces it |
 
-<Picture name="pay-stubs" />
+<Picture name="salary-or-draw" />
 
 A working partner usually prefers a guaranteed payment for its certainty, and the other partners benefit from the partnership's deduction. A distribution costs the partnership nothing in deductions but is tax-free to the recipient only to the extent of basis.
 
@@ -650,10 +650,10 @@ id: FIG-TCP-00122
 # What is inside the partnership decides the character
 text: Morgan's 25% share of what Sun Bear Partners owns, and what each asset does to the $80,000 gain. The cash brings no gain. The receivables bring $40,000 and the equipment $10,000, both ordinary income. The land brings $30,000 of capital gain.
 cards h=200
-- ![cash] Cash ;; No gain
+- ![new-chest] Cash ;; No gain
 - ![invoice] Receivables ;; $40,000 of // __ordinary income__
-- ![factory-machine] Equipment ;; $10,000 of // __ordinary income__
-- ![farmland] Land ;; $30,000 of // capital gain
+- ![drum-machine] Equipment ;; $10,000 of // __ordinary income__
+- ![forest-lot] Land ;; $30,000 of // capital gain
 ```
 
 :::warning
@@ -700,7 +700,7 @@ stack max=30000 Morgan's $30,000 gain
 
 #### Ordinary Income on a Sale at a Loss {/* #ordinary-income-on-a-sale-at-a-loss */}
 
-<Picture name="stake" />
+<Picture name="profit-inside-a-loss" />
 
 Section 751 applies whether the sale produces a gain or a loss. The seller first measures the ordinary income or loss that the hot assets would produce if the partnership sold them at FMV. The capital gain or loss is whatever is left: the total gain or loss on the interest minus that ordinary amount (Reg. §1.751-1(a)(2)). A seller with an overall loss can therefore have ordinary income and an even larger capital loss in the same sale.
 
@@ -796,7 +796,7 @@ small Receivables bring $30,000 of the ordinary income, and recapture $15,000.
 
 #### The Partnership After a Sale {/* #the-partnership-after-a-sale */}
 
-<Picture name="books-close" />
+<Picture name="business-goes-on" />
 
 Older study materials describe a **technical termination**: a sale of 50% or more of the interests in partnership capital and profits within 12 months ended the partnership for tax purposes and started a new one, closing its tax year and restarting the depreciation of its assets. The Tax Cuts and Jobs Act repealed that rule for partnership tax years beginning after 2017. Today a partnership terminates only when no part of its business continues to be carried on by any of its partners in a partnership.
 
@@ -878,7 +878,7 @@ stack max=80000 Alex's outside basis: $80,000
 
 ### Disguised Sales (§707(a)(2)(B)) {/* #disguised-sales-707a2b */}
 
-<Picture name="weigh-dates" />
+<Picture name="gift-or-sale-in-disguise" />
 
 If a partner contributes property and receives a related distribution of money or other property, the transaction may be treated as a **sale** of the property to the partnership. A contribution and distribution within **2 years** of each other are presumed to be a sale; after 2 years, they are presumed not to be. Either presumption can be rebutted by the facts.
 
@@ -978,7 +978,7 @@ When the partnership itself buys out a retiring partner or a deceased partner's 
 | **§736(b) payments** | For the partner's share of partnership **property**, treated as a **distribution**: generally capital gain or loss to the retiring partner, although the hot asset rules (§751) can make part of it ordinary. No deduction for the partnership |
 | **§736(a) payments** | Everything else, treated as a **guaranteed payment** or distributive share: ordinary income to the retiring partner, which reduces the remaining partners' income |
 
-<Picture name="retired" />
+<Picture name="retiring-partner-farewell" />
 
 In a partnership where **capital is not a material income-producing factor** (typically a service partnership) and the retiring partner is a **general partner**, payments for unrealized receivables, and for goodwill unless the agreement provides for it, fall under §736(a). In all other partnerships, payments for those items are §736(b) payments.
 

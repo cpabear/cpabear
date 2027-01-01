@@ -5,7 +5,7 @@ description: "HIPAA, GDPR, and PCI DSS: whom each one covers, what it requires, 
 
 # HIPAA, GDPR, and PCI DSS
 
-<Picture name="hospital" />
+<Picture name="telehealth-visit" />
 
 A hospital system that takes credit card payments and offers telehealth visits to patients in Europe can be bound by HIPAA, the GDPR, and PCI DSS all at once. Two of these are laws and the third is an industry standard enforced by contract, and each one reaches a different kind of data: health information, the personal data of people in the EU, and payment card data. CPAs who advise on or test a security program need to know what each source requires and who it applies to. These sources also supply the vocabulary for the rest of Area II: when a later chapter talks about breach notification, a business associate, or data minimization, it is drawing on the material here.
 
@@ -98,7 +98,7 @@ timeline 0..2
 
 #### Who Is Not a Business Associate {/* #who-is-not-a-business-associate */}
 
-<Picture name="team" />
+<Picture name="hospital-janitor" />
 
 A business associate creates, receives, maintains, or transmits PHI on behalf of a covered entity, or provides it a service that involves PHI. Several parties that handle PHI still fall outside the definition:
 
@@ -160,7 +160,7 @@ A business associate creates, receives, maintains, or transmits PHI on behalf of
 
 ### Permitted Uses and Disclosures {/* #permitted-uses-and-disclosures */}
 
-<Picture name="locked-files" />
+<Picture name="authorization-signed" />
 
 The **Privacy Rule** starts from a simple position: a covered entity may not use or disclose PHI unless the rule permits or requires it, or the individual gives written **authorization**. Two disclosures are **required**: to the individual (when the individual asks for his or her own information) and to HHS (when it investigates compliance). The rule then **permits** use and disclosure without authorization in six situations:
 
@@ -288,7 +288,7 @@ The Security Rule is flexible and risk-based: each covered entity chooses safegu
 | **Physical** | Facility access controls, workstation use and security, device and media controls |
 | **Technical** | Access controls, audit controls, integrity controls, authentication, transmission security |
 
-<Picture name="filing-cabinet" />
+<Picture name="paper-spoken-electronic" />
 
 The two rules reach different information. The Security Rule's safeguards apply only to ePHI. The Privacy Rule covers PHI in every form, on paper and spoken as well as electronic, and it carries its own, more general requirement that a covered entity keep appropriate administrative, technical, and physical safeguards to protect the privacy of that information.
 
@@ -372,7 +372,7 @@ The Privacy Rule and the Security Rule reach different information. The Security
 
 #### The Right to an Accounting of Disclosures {/* #the-right-to-an-accounting-of-disclosures */}
 
-<Picture name="pass-file" />
+<Picture name="who-got-my-file" />
 
 Among the individual rights in the Privacy Rule, the right to an **accounting of disclosures** is often misunderstood. It is not a record of everyone who looked at a patient's file. It is a list, given on the individual's request, of certain disclosures of his or her PHI that the covered entity made in the six years before the request.
 
@@ -408,7 +408,7 @@ An individual may request an accounting of certain disclosures of her protected 
 
 #### What Counts as a Breach {/* #what-counts-as-a-breach */}
 
-<Picture name="laptop-thief" />
+<Picture name="snooping-in-the-records" />
 
 The Breach Notification Rule defines a **breach** as the acquisition, access, use, or disclosure of PHI in a manner the Privacy Rule does not permit, which compromises the security or privacy of the PHI. Two parts of the definition settle most questions.
 
@@ -683,7 +683,7 @@ id: FIG-ISC-00084
 # The controller has 72 hours to tell the authority
 text: Who tells whom about a breach under the GDPR. The processor tells the controller without undue delay. The controller tells the supervisory authority within 72 hours of becoming aware of the breach, unless it is unlikely to result in a risk, and tells the affected people without undue delay if the risk is high.
 svg h=400
-<picture name="servers" x="110" y="276" width="180" height="180" /><text x="110" y="330" text-anchor="middle" font-weight="500">Processor</text>
+<picture name="data-center" x="110" y="276" width="180" height="180" /><text x="110" y="330" text-anchor="middle" font-weight="500">Processor</text>
 <path d="M230 196H620" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M600 176L620 196L600 216" fill="none" stroke="var(--text)" stroke-width="4" /><text class="ax" x="425" y="164" text-anchor="middle">Without undue delay</text>
 <picture name="office" x="740" y="276" width="180" height="180" /><text x="740" y="330" text-anchor="middle" font-weight="500">Controller</text>
 <path d="M860 196C960 196 960 96 1040 96H1230" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1210 76L1230 96L1210 116" fill="none" stroke="var(--green)" stroke-width="5" /><text x="1120" y="66" text-anchor="middle" font-weight="500" fill="var(--green-text)">Within 72 hours</text>
@@ -692,7 +692,7 @@ svg h=400
 <picture name="waiting-line" x="1330" y="394" width="160" height="160" /><text x="1430" y="330" font-weight="500">The people</text>
 [phone]
 svg h=800 w=760
-<picture name="servers" x="380" y="150" width="150" height="150" /><text x="474" y="90" font-weight="500">Processor</text>
+<picture name="data-center" x="380" y="150" width="150" height="150" /><text x="474" y="90" font-weight="500">Processor</text>
 <path d="M380 166V254" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M360 234L380 254L400 234" fill="none" stroke="var(--text)" stroke-width="4" /><text class="ax" x="414" y="222">Without undue delay</text>
 <picture name="office" x="380" y="414" width="150" height="150" /><text x="474" y="354" font-weight="500">Controller</text>
 <path d="M380 430C380 490 170 460 170 540" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M150 520L170 540L190 520" fill="none" stroke="var(--green)" stroke-width="5" />
@@ -737,7 +737,7 @@ Among the GDPR's data subject rights is the right not to be subject to a decisio
 
 #### When a Processor Hires Another Processor {/* #when-a-processor-hires-another-processor */}
 
-<Picture name="contract" />
+<Picture name="processor-follows-orders" />
 
 Article 28 governs the relationship between a controller and its processors. The contract it requires binds the processor to act only on the controller's documented instructions, keep the data confidential and secure, help the controller respond to data subjects, and delete or return the data when the service ends. Two further rules apply when processing passes down a chain or strays from the controller's instructions.
 
@@ -1004,7 +1004,7 @@ PCI DSS sets the security requirements; it does not say how a particular entity 
 
 #### Defined and Customized Approaches {/* #defined-and-customized-approaches */}
 
-<Picture name="signpost" />
+<Picture name="two-ways-up-the-hill" />
 
 PCI DSS v4.0.1 offers two ways to meet a requirement. Under the **defined approach**, the traditional one, the entity puts in place the controls the requirement states, and the assessor follows the testing procedures the standard gives for it. Under the **customized approach**, the entity meets the requirement's stated **customized approach objective** with controls it designs itself, which need not follow the requirement's wording. This approach is meant for entities with mature, robust risk management. For each requirement it meets this way, the entity documents its controls and performs a **targeted risk analysis**, and the assessor develops testing procedures to fit the controls. An entity may use the defined approach for some requirements and the customized approach for others.
 
@@ -1059,7 +1059,7 @@ A compensating control is an option under the defined approach for an entity tha
 
 #### Managing Third-Party Service Providers {/* #managing-third-party-service-providers */}
 
-<Picture name="data-center" />
+<Picture name="outsourced-payment-page" />
 
 Many merchants hand card processing, hosting, or their payment pages to **third-party service providers (TPSPs)**. Outsourcing the work does not outsource the responsibility: PCI DSS states that using a compliant service provider does not make an entity compliant and does not remove its responsibility for its own compliance. Requirement 12.8 sets out how the entity manages every TPSP with which it shares account data or that could affect the security of that data. The entity must:
 
@@ -1105,7 +1105,7 @@ timeline 0..4
 
 ## One Organization Under All Three {/* #one-organization-under-all-three */}
 
-<Picture name="laptop" />
+<Picture name="one-hospital-three-hats" />
 
 The three sources come from different places (a U.S. statute, an EU regulation, and a contract with the card brands), but they often land on the same organization. **Grizzly Health** is a U.S. hospital system based in Illinois. It bills insurers electronically, so it is a covered health care provider under HIPAA. Its telehealth service offers second-opinion consultations to patients in Ireland, marketed there and priced in euros, so the GDPR applies to those patients' data even though Grizzly Health has no office in the EU. It accepts credit cards for copays and telehealth fees, so its acquiring bank requires PCI DSS compliance. Its patient portal and payment page are hosted by **Ursa Cloud**.
 

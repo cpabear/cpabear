@@ -192,7 +192,7 @@ Dr. Cash[a] 400,000
 Cr. Deferred Inflows: Property Taxes Levied for Year 3[di] 400,000
 ```
 
-<Picture name="weigh-dates" />
+<Picture name="early-taxpayer" />
 
 In Year 3, the year for which the taxes were levied, the \$400,000 becomes property tax revenue. So at December 31, Year 2, the general fund balance sheet can show two kinds of property tax deferred inflows: Year 2 taxes that are not yet available, and Year 3 taxes received early.
 
@@ -695,7 +695,7 @@ The operating statement for governmental funds follows a fixed order:
 | Proceeds from sales of capital assets | Usually an other financing source; small amounts are often reported as miscellaneous revenue |
 | Payment to a refunding bond escrow agent | Other financing use |
 
-<Picture name="law-books" />
+<Picture name="underwriter-keeps-slice" />
 
 Bond issuance costs, such as underwriting and legal fees, are debt service expenditures, even when the underwriter withholds them from the proceeds. The face amount and any premium are still reported in full as other financing sources.
 

@@ -5,7 +5,7 @@ description: "Security awareness training, vulnerability scans, penetration test
 
 # Security Testing
 
-<Picture name="soc-trust-boundary" />
+<Picture name="test-the-lock" />
 
 A security policy on paper proves little. The question for a CPA is whether the controls it describes are suitably designed and actually work. **Security testing**, in the blueprint's sense, is the work a CPA does to answer that question: understanding how an entity builds security awareness, walking through its security procedures, documenting what testing finds, and detecting deficiencies against the Trust Services Criteria in a SOC 2® engagement.
 
@@ -48,7 +48,7 @@ An effective program trains people at onboarding and then regularly, at least an
 
 ### Procedures to Understand and Evaluate the Program {/* #procedures-to-understand-and-evaluate-the-program */}
 
-<Picture name="staff-class" />
+<Picture name="security-training-room" />
 
 To understand how the entity communicates security knowledge, and whether the program works, the CPA can:
 
@@ -262,7 +262,7 @@ svg h=740
 <picture name="unplugged" x="300" y="214" width="140" height="140" /><picture name="cycle" x="840" y="214" width="140" height="140" /><picture name="unplugged" x="1380" y="214" width="140" height="140" />
 <trail y="274" stops="300, 840, 1380" />
 <text x="300" y="362" text-anchor="middle">Signatures out of date</text><text x="840" y="362" text-anchor="middle">Update them once</text><text x="1380" y="362" text-anchor="middle">Out of date again</text>
-<picture name="unplugged" x="300" y="584" width="140" height="140" /><picture name="id-badge" x="840" y="584" width="140" height="140" /><picture name="shield" x="1380" y="584" width="140" height="140" />
+<picture name="unplugged" x="300" y="584" width="140" height="140" /><picture name="role-uniforms" x="840" y="584" width="140" height="140" /><picture name="shield" x="1380" y="584" width="140" height="140" />
 <trail y="644" stops="300, 840, 1380" />
 <text x="300" y="732" text-anchor="middle">Signatures out of date</text><text x="840" y="732" text-anchor="middle">Give the task to a role, with alerts</text><text x="1380" y="732" text-anchor="middle">Up to date</text>
 [phone]
@@ -337,7 +337,7 @@ A recommendation is the CPA's advice, and management decides what to do with it.
 
 A risk rating combines two judgments: how likely the weakness is to be exploited or to cause harm, and how much harm would follow if it were. Many organizations score each on a scale of 1 to 5, multiply the two scores, and map the product to a rating band; others plot the two on a grid, often called a heat map. Either way, the rating follows the organization's own scale, which the report should state.
 
-<Picture name="servers" />
+<Picture name="weakness-on-the-street" />
 
 Likelihood depends on the facts around the weakness, including other controls. A weakness on a system that anyone on the internet can reach is more likely to be exploited than the same weakness on an isolated internal system, and a compensating control, such as monitoring that would catch misuse quickly, lowers likelihood too. Impact depends on what is at stake: the data, systems, and processes the weakness exposes. Because a rating measures risk, the same condition can carry different ratings in different places.
 
@@ -406,7 +406,7 @@ timeline 1..25 pad=40
 
 ### Following Up on Findings {/* #following-up-on-findings */}
 
-<Picture name="checklist" />
+<Picture name="reopened-finding" />
 
 A finding stays open until there is evidence that it has been fixed. Management's statement that the problem is solved, or a ticket marked closed, is where follow-up starts, not where it ends. Whoever tracks findings, often internal audit or the security team, obtains evidence that the fix works before closing the item, usually by retesting: rescanning a system, inspecting a changed configuration, or testing instances of a control.
 
@@ -448,7 +448,7 @@ timeline 8..12
 
 ## Walkthroughs of IT Security Procedures {/* #walkthroughs-of-it-security-procedures */}
 
-<Picture name="search" />
+<Picture name="follow-one-case" />
 
 A **walkthrough** follows a procedure from start to finish to see how the entity actually performs it, then compares what was observed with what the documented policy requires. The steps are:
 
@@ -606,13 +606,13 @@ id: FIG-ISC-00109
 text: Two directions between HR's records and the system's list of active accounts. Tracing forward, from HR's list of departures to the accounts, finds a person who left and still has access. Working back, from the active accounts to HR's records, finds an account that HR never knew about, such as the consultant's at Grizzly Inc.
 svg h=536
 <arrow x="180" y="0" width="1320" class="green" text="Forward: did everyone who left lose access?" />
-<picture name="notes" x="290" y="286" width="150" height="150" /><text x="290" y="348" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="290" y="394" text-anchor="middle">Who left</text>
+<picture name="left-but-still-has-keys" x="290" y="286" width="150" height="150" /><text x="290" y="348" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="290" y="394" text-anchor="middle">Who left</text>
 <picture name="customer-cards" x="1390" y="286" width="150" height="150" /><text x="1390" y="348" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="1390" y="394" text-anchor="middle">Active accounts</text>
 <arrow x="180" y="436" width="1320" class="gray" way="back" text="Back: does every account belong to someone HR knows?" />
 [phone]
 svg h=620
 <arrow x="0" y="0" width="760" class="green" text="Forward: who left with access?" />
-<picture name="notes" x="160" y="306" width="140" height="140" /><text x="160" y="366" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="160" y="414" text-anchor="middle">Who left</text>
+<picture name="left-but-still-has-keys" x="160" y="306" width="140" height="140" /><text x="160" y="366" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="160" y="414" text-anchor="middle">Who left</text>
 <picture name="customer-cards" x="600" y="306" width="140" height="140" /><text x="600" y="366" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="600" y="414" text-anchor="middle">Active accounts</text>
 <arrow x="0" y="480" width="760" class="gray" way="back" text="Back: whose account is this?" />
 ```
@@ -692,7 +692,7 @@ svg h=256 w=760
 
 ## Using Vulnerability Scans and Penetration Tests {/* #using-vulnerability-scans-and-penetration-tests */}
 
-<Picture name="firewall-shield-wall" />
+<Picture name="hired-burglar" />
 
 The entity's own technical testing is evidence too. As the [Mitigation](./mitigation.md) chapter explains, a **vulnerability scan** is an automated, frequent check for known weaknesses, and a **penetration test** is a periodic attempt by skilled testers to exploit weaknesses the way a real attacker would. Penetration tests are described by how much the testers know at the start:
 
@@ -896,7 +896,7 @@ timeline 0..49
 
 ## Evaluating Security Controls in a SOC 2® Engagement {/* #evaluating-security-controls-in-a-soc-2-engagement */}
 
-<Picture name="audit" />
+<Picture name="criteria-measuring-stick" />
 
 In a SOC 2® engagement, the service auditor evaluates whether the service organization's controls achieve its **service commitments and system requirements** related to security, using the **Trust Services Criteria**. The criteria for security are the **common criteria**, numbered CC1 through CC9, which apply in every SOC 2® engagement whatever other categories are included.
 
@@ -933,7 +933,7 @@ The common criteria apply in every SOC 2® engagement. CC1 through CC5 restate C
 
 ### Design Deficiencies and Operating Deviations {/* #design-deficiencies-and-operating-deviations */}
 
-<Picture name="keys" />
+<Picture name="weak-lock-or-left-open" />
 
 Each finding against these criteria is either a **design deficiency**, where a needed control is missing or would not meet the criterion even if performed perfectly (a password policy that allows 4-character passwords, or no test environment, so changes reach production untested under CC8.1), or an **operating deviation**, where a suitably designed control was not performed as designed during the period (a quarterly access review skipped during staff turnover, or a monitoring tool left offline for three weeks under CC7.2). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains how to tell them apart, how a deviation is investigated, and how the result reaches the report, and its [security case](../soc-engagements/soc-2-control-cases.md#case-3-security) follows late removals of access under CC6.2 from the sample to a qualified opinion.
 

@@ -5,7 +5,7 @@ description: "A government's bonds and other long-term liabilities, in the funds
 
 # General and Proprietary Long-Term Liabilities
 
-<Picture name="city-bond" />
+<Picture name="city-owes-list" />
 
 A government's long-term obligations go well beyond its bonds. It also owes its employees accumulated leave, its retirees pensions and health care, and claimants the settlements of lawsuits. Where each obligation is reported depends on which activities it belongs to. **General long-term liabilities** belong to governmental activities and appear only in the government-wide statements. **Proprietary long-term liabilities** belong to business-type activities and appear in both the proprietary fund statements and the government-wide statements.
 
@@ -1043,7 +1043,7 @@ small The assumption change went the other way: a deferred inflow.
 2. Trust assets are **dedicated** to providing OPEB under the plan's terms.
 3. Trust assets are **legally protected** from the creditors of the employers, any nonemployer contributing entities, the plan administrator, and the plan members.
 
-<Picture name="retired" />
+<Picture name="pay-as-you-go-health" />
 
 Many governments do not have such a trust. They pay retiree health premiums from the General Fund as the bills come due ("pay-as-you-go"). The 2027 blueprint covers both cases. Money a government has merely set aside for retiree health care, in its own reserve or in a trust that fails any of the three criteria, does not count as plan assets: it does not reduce the liability, and the plan is accounted for as one not administered through a trust.
 
@@ -1257,7 +1257,7 @@ Under GASB 101, unused leave is a liability when it is attributable to services 
 
 ### Measurement {/* #measurement-1 */}
 
-<Picture name="pay-stubs" />
+<Picture name="unused-vacation" />
 
 Unused leave is generally measured at each employee's **pay rate as of the statement date**. Leave that has been used but not paid is measured at the amount to be paid. Both include **salary-related payments** that are directly and incrementally tied to paying the leave, such as the employer's share of Social Security and Medicare taxes.
 

@@ -5,7 +5,7 @@ description: "The NIST CSF, NIST Privacy Framework, NIST SP 800-53, CIS Controls
 
 # NIST, CIS, and COBIT Frameworks
 
-<Picture name="law-books" />
+<Picture name="framework-scaffold" />
 
 Laws such as HIPAA and the GDPR say what an organization must protect, but they say little about how to organize the work. That is the job of frameworks: published structures that an organization adopts to decide what its security and privacy program should achieve, which controls to put in place, and how its board and management should govern technology. Most are voluntary, yet they are everywhere in practice. A CISO's report to the board, a company's security policies, and the control lists that auditors test all tend to speak their language, so a CPA who advises on or tests a security program needs to recognize them.
 
@@ -61,7 +61,7 @@ NIST CSF 2.0 has three parts. The CSF Core is a taxonomy of cybersecurity outcom
 | **Respond (RS)** | Actions regarding a detected incident are taken | Incident management, analysis, reporting and communication, mitigation |
 | **Recover (RC)** | Assets and operations affected by an incident are restored | Recovery plan execution, recovery communication |
 
-<Picture name="board" />
+<Picture name="wheel-with-hub" />
 
 The functions are meant to operate at the same time and continuously, not in sequence. Govern sits at the center, informing how the organization carries out the other five. Govern also took over activities that CSF 1.1 had placed under Identify, including risk management strategy and **cybersecurity supply chain risk management**: setting the cybersecurity requirements suppliers must meet, assessing suppliers before entering into a relationship, and monitoring them for as long as it lasts.
 
@@ -72,8 +72,8 @@ id: FIG-ISC-00087
 # Govern informs the other five Functions
 text: The six Functions of the NIST CSF 2.0 Core as a wheel. Govern is at the center, where it sets strategy, policy, and oversight, with a line to each of the other five: Identify, Protect, Detect, Respond, and Recover. Those five run at the same time, not in sequence.
 svg h=620
-<path d="M480 204L480 152.2" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="magnifier" x="480" y="143.2" width="130" height="130" /><text x="561" y="90.2" font-weight="500">Identify</text>
-<path d="M578.9 270.3L645.3 254.3" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="padlock" x="740.4" y="296.4" width="130" height="130" /><text x="821.4" y="243.4" font-weight="500">Protect</text>
+<path d="M480 204L480 152.2" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="catalog" x="480" y="143.2" width="130" height="130" /><text x="561" y="90.2" font-weight="500">Identify</text>
+<path d="M578.9 270.3L645.3 254.3" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="castle-layers" x="740.4" y="296.4" width="130" height="130" /><text x="821.4" y="243.4" font-weight="500">Protect</text>
 <path d="M568.2 411.6L582.2 419.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="radar" x="640.9" y="544.5" width="130" height="130" /><text x="640.9" y="586.5" text-anchor="middle" font-weight="500">Detect</text>
 <path d="M391.8 411.6L377.8 419.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="siren" x="319.1" y="544.5" width="130" height="130" /><text x="319.1" y="586.5" text-anchor="middle" font-weight="500">Respond</text>
 <path d="M381.1 270.3L314.7 254.3" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="cycle" x="219.6" y="296.4" width="130" height="130" /><text x="138.6" y="243.4" text-anchor="end" font-weight="500">Recover</text>
@@ -84,8 +84,8 @@ svg h=620
 <text class="ax" x="1080" y="442">At the same time, not in sequence</text>
 [phone]
 svg h=610 w=760
-<path d="M380 204L380 155.9" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="magnifier" x="380" y="141.9" width="120" height="120" /><text x="456" y="93.9" font-weight="500">Identify</text>
-<path d="M478.9 270.3L541.1 255.5" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="padlock" x="622.7" y="292.6" width="120" height="120" /><text x="622.7" y="334.6" text-anchor="middle" font-weight="500">Protect</text>
+<path d="M380 204L380 155.9" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="catalog" x="380" y="141.9" width="120" height="120" /><text x="456" y="93.9" font-weight="500">Identify</text>
+<path d="M478.9 270.3L541.1 255.5" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="castle-layers" x="622.7" y="292.6" width="120" height="120" /><text x="622.7" y="334.6" text-anchor="middle" font-weight="500">Protect</text>
 <path d="M468.2 411.6L479.6 416.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="radar" x="530" y="536.4" width="120" height="120" /><text x="530" y="578.4" text-anchor="middle" font-weight="500">Detect</text>
 <path d="M291.8 411.6L280.4 416.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="siren" x="230" y="536.4" width="120" height="120" /><text x="230" y="578.4" text-anchor="middle" font-weight="500">Respond</text>
 <path d="M281.1 270.3L218.9 255.5" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="cycle" x="137.3" y="292.6" width="120" height="120" /><text x="137.3" y="334.6" text-anchor="middle" font-weight="500">Recover</text>
@@ -296,7 +296,7 @@ buckets
 
 ### Organizational Profiles {/* #organizational-profiles */}
 
-<Picture name="checklist" />
+<Picture name="now-and-goal-profiles" />
 
 A **Current Profile** describes the Core outcomes an organization is achieving now. A **Target Profile** describes the outcomes it wants to achieve. The gap between them becomes the action plan. CSF 2.0 also describes **Community Profiles**, shared baselines that a sector or other group develops for organizations with similar needs.
 
@@ -327,7 +327,7 @@ CSF 2.0 sets out five steps for creating and using an Organizational Profile:
 4. **Analyze the gaps and create an action plan.** Compare the Current and Target Profiles and develop a prioritized plan for closing the differences, such as a risk register or a plan of action and milestones.
 5. **Implement the action plan and update the Profile.** Carry out the plan to move toward the Target Profile, and update the Profile as the work proceeds.
 
-<Picture name="bike-website" />
+<Picture name="online-store-profile" />
 
 Because cybersecurity risk management never ends, an organization repeats the steps as needed. For example, Bear Co. scopes a Profile to its online store, gathers the store's policies and business impact analysis, and documents its current and target outcomes. The comparison shows that customer data is backed up but restores have never been tested, so the action plan assigns quarterly restore tests to the IT manager, with a deadline. Once the tests are running, Bear updates its Current Profile, and the next gap analysis starts from there.
 
@@ -427,7 +427,7 @@ The CSF states outcomes, and NIST supplements it with online resources. Informat
 
 ## NIST Privacy Framework {/* #nist-privacy-framework */}
 
-<Picture name="locked-files" />
+<Picture name="blinds-on-windows" />
 
 The **NIST Privacy Framework** is a voluntary tool for managing privacy risk as part of enterprise risk management. Version 1.0 was issued in January 2020. NIST released version 1.1 in final form on December 8, 2026; it keeps the five Core Functions and calls the other two parts Organizational Profiles and Tiers, as the CSF does. The 2027 Blueprint uses version 1.0's names, so study those.
 
@@ -559,7 +559,7 @@ A privacy risk assessment finds the problematic data actions, estimates how like
 | **Avoid** | Decide that the risks outweigh the benefits, and forgo or end the processing |
 | **Accept** | Decide that problems for individuals are minimal or unlikely, so the benefits outweigh the risks and further mitigation is not needed |
 
-<Picture name="mailbox" />
+<Picture name="awkward-coupon" />
 
 For example, Grizzly Inc. plans to use purchase histories to infer which customers are expecting a baby and mail them coupons. Its assessment flags the inference as a problematic data action, since a coupon arriving at a shared home could reveal a pregnancy to others. Grizzly could mitigate the risk by showing the offers only inside each customer's password-protected account, share it by explaining the inference and asking customers to opt in, or avoid it by dropping the plan.
 
@@ -755,7 +755,7 @@ Many SP 800-53 controls contain organization-defined parameters, written in brac
 
 ## CIS Controls v8.1 {/* #cis-controls-v81 */}
 
-<Picture name="shield" />
+<Picture name="prioritized-armor" />
 
 The **CIS Controls**, published by the Center for Internet Security, are a prioritized set of security actions that defend against the most common attacks. Version 8.1, released in 2024, kept the 18 Controls of version 8 and added a **Govern** security function to align with NIST CSF 2.0. Each Control contains specific actions called safeguards. The References cover each Control's overview and its "Why is this Control critical?" explanation.
 
@@ -869,7 +869,7 @@ table | Monthly | Yearly
 
 ### Controls That Are Easy to Confuse {/* #controls-that-are-easy-to-confuse */}
 
-<Picture name="two-books" />
+<Picture name="two-lookalike-tools" />
 
 A few Controls sit side by side and sound alike. Their overviews and "Why is this Control critical?" sections draw the lines between them.
 
@@ -916,6 +916,8 @@ Controls 12 and 13 both concern the network but do different jobs. Control 12 ma
 ---
 
 ## COBIT 2019 {/* #cobit-2019 */}
+
+<Picture name="captain-and-crew" />
 
 **COBIT 2019** is ISACA's framework for the governance and management of enterprise information and technology (I&T). The References cover *COBIT 2019 Framework: Introduction and Methodology*, Chapters 1 through 5. COBIT's starting point is that **governance** and **management** are different activities. Governance, usually the board's job, **evaluates** stakeholder needs, **directs** the enterprise by setting priorities, and **monitors** performance. Management **plans, builds, runs, and monitors** activities in line with that direction. COBIT organizes its 40 governance and management objectives into five domains on that basis: Evaluate, Direct and Monitor (EDM) for governance, and Align, Plan and Organize (APO); Build, Acquire and Implement (BAI); Deliver, Service and Support (DSS); and Monitor, Evaluate and Assess (MEA) for management.
 
@@ -1130,6 +1132,8 @@ COBIT 2019 builds a governance system from seven components that must work toget
 </MultipleChoice>
 
 ### Design Factors and Focus Areas {/* #design-factors-and-focus-areas */}
+
+<Picture name="tailor-made-suit" />
 
 COBIT 2019 offers a core model of 40 governance and management objectives, but it does not expect every enterprise to give them equal weight. Two concepts adapt the model to the enterprise.
 

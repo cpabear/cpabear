@@ -5,7 +5,7 @@ description: "How to review a schedule of asset sales step by step, and where ea
 
 # How to Review Asset Disposition Schedules
 
-<Picture name="magnifier" />
+<Picture name="scrapped-sold-traded" />
 
 A schedule of asset dispositions lists everything a business sold, traded, scrapped, or lost during the year, with the gain or loss on each. Tax software turns it into Form 4797, Form 6252, Form 4684, and Schedule D, and it computes recapture and netting without arithmetic errors, but only for the dispositions it is told about, at the amounts and asset types it is given. The errors that survive are input errors, and finding them is a skill the TCP blueprint tests at the Analysis level, both in the schedule itself and in the messages the software raises about it.
 
@@ -22,20 +22,20 @@ id: FIG-TCP-00139
 # Three passes, and the order matters
 text: Three passes over the schedule, in order. First, completeness: is every sale on the list? Second, accuracy: is each amount right? Third, character: is each gain the right kind?
 svg h=400
-<picture name="plan" x="280" y="180" width="180" height="180" /><picture name="calculator-tape" x="840" y="180" width="180" height="180" /><picture name="price-tag" x="1400" y="180" width="180" height="180" />
+<picture name="blank-box-on-form" x="280" y="180" width="180" height="180" /><picture name="sum-of-employee-cards" x="840" y="180" width="180" height="180" /><picture name="price-tag" x="1400" y="180" width="180" height="180" />
 <trail y="240" stops="280, 840, 1400" />
 <text x="280" y="328" text-anchor="middle" font-weight="500">Completeness</text><text x="840" y="328" text-anchor="middle" font-weight="500">Accuracy</text><text x="1400" y="328" text-anchor="middle" font-weight="500">Character</text>
 <text x="280" y="374" text-anchor="middle" class="ax">Is every sale on the list?</text><text x="840" y="374" text-anchor="middle" class="ax">Is each amount right?</text><text x="1400" y="374" text-anchor="middle" class="ax">Is each gain the right kind?</text>
 [phone]
 cards h=190
-- ![plan] Completeness ;; Is every sale on the list?
-- ![calculator-tape] Accuracy ;; Is each amount right?
+- ![blank-box-on-form] Completeness ;; Is every sale on the list?
+- ![sum-of-employee-cards] Accuracy ;; Is each amount right?
 - ![price-tag] Character ;; Is each gain the right kind?
 ```
 
 ### Completeness: Find Every Disposition {/* #completeness-find-every-disposition */}
 
-<Picture name="filing-cabinet" />
+<Picture name="missing-machine-on-floor" />
 
 A disposition schedule is usually built from the book fixed-asset system's disposal report, and assets leave a business in ways that never reach that report. So test completeness from the other side: start with every document that could show a disposition and find each one on the schedule.
 
@@ -114,7 +114,7 @@ table | Amount
 
 #### Foreclosures and Repossessions {/* #foreclosures-and-repossessions */}
 
-<Picture name="closed-office" />
+<Picture name="keys-back-to-bank" />
 
 A foreclosure is a sale. When a lender forecloses on business property, accepts a deed in lieu of foreclosure, or repossesses equipment, the client has disposed of the property to the lender, even though no buyer paid anything and the client may think of it as simply losing the asset. The fixed-asset system may never record it, and the lender's Form 1099-A (or Form 1099-C, if the lender also cancels debt) is often the only document that shows it.
 
@@ -298,7 +298,7 @@ timeline 0..12
 
 #### Inherited and Gifted Property {/* #inherited-and-gifted-property */}
 
-<Picture name="estate" />
+<Picture name="old-receipt-in-the-attic" />
 
 Property that the client inherited or received as a gift arrives on the schedule with someone else's history, and the draft often keeps the wrong part of it.
 
@@ -513,7 +513,7 @@ stack max=90000 The draft's $90,000 loss
 
 #### Selling a Whole Business {/* #selling-a-whole-business */}
 
-<Picture name="handover" />
+<Picture name="business-in-parts" />
 
 When a sole proprietor sells the business, or any seller transfers a group of assets that make up a trade or business, the tax law sees a sale of each asset, not of one capital asset called "the business." The price must be allocated among the assets, and each asset's gain takes its own character. Section 1060 requires the residual method: the price goes to seven classes in order, each up to the FMV of its assets, and whatever is left is goodwill. The classes are cash (Class I); actively traded securities (II); receivables (III); inventory (IV); equipment, buildings, and land (V); identifiable intangibles such as customer lists, licenses, and a covenant not to compete (VI); and goodwill and going-concern value (VII). Buyer and seller each attach Form 8594 to their returns, and an allocation they agree to in writing generally binds both.
 
@@ -744,7 +744,7 @@ stack max=150000 2027: $150,000 of gain
 
 #### Selling or Giving Away the Note {/* #selling-or-giving-away-the-note */}
 
-<Picture name="note-for-cash" />
+<Picture name="note-given-to-daughter" />
 
 The installment method defers gain only while the client holds the note. If the client sells the note, gives it away, or cancels it, §453B triggers the deferred gain that year, and the disposition belongs on the schedule even though the property was sold years earlier. The note's basis is its unpaid balance less the gain not yet reported on it: with a 70% gross profit percentage, 30% of the balance. On a sale of the note, the gain or loss is the amount realized less that basis; on a gift or other disposition, it is the note's FMV less that basis, and canceling a note owed by a related person counts its FMV as at least its face. The gain or loss has the character of the property originally sold, so a note from a §1231 sale produces §1231 gain. Transferring the note at death is not a disposition: the heir reports the gain as the payments arrive.
 
@@ -852,7 +852,7 @@ timeline 0..180
 
 #### Personal Property in a Real Estate Exchange {/* #personal-property-in-a-real-estate-exchange */}
 
-<Picture name="apartments" />
+<Picture name="building-with-furniture" />
 
 Since 2018, only real property qualifies for §1031, and real estate is rarely exchanged bare. An apartment building comes with appliances and furniture, a hotel with its furnishings, a restaurant with its kitchen equipment. That personal property is not like-kind to anything in the exchange, so it is treated as if bought or sold for cash, whatever the contract calls it. Personal property the client receives is boot: it triggers gain up to its FMV, and it takes its FMV as its basis, as a new asset on the depreciation schedule. Personal property the client gives up is sold, with its own gain or loss and its own recapture. In a deferred exchange, incidental personal property worth no more than 15% of the real property can be disregarded when the replacement is identified, but it is still not like-kind property, and it is still boot.
 
@@ -864,7 +864,7 @@ id: FIG-TCP-00142
 text: A client gives up land worth $500,000 and receives a building worth $470,000 with $30,000 of furniture. The building is like-kind property. The furniture is not, so $30,000 of the realized gain is taxed now.
 cards h=230
 - ![empty-lot] Given up ;; Land worth $500,000
-- ![office] Received ;; A building worth $470,000, // like-kind
+- ![shop-flats] Received ;; A building worth $470,000, // like-kind
 - ![living-room] Also received ;; $30,000 of furniture, // __taxed now__
 ```
 
@@ -941,7 +941,7 @@ The forklift's basis was zero, so the \$35,000 of insurance is a \$35,000 realiz
 
 #### Condemnations Are Not Casualties {/* #condemnations-are-not-casualties */}
 
-<Picture name="government" />
+<Picture name="highway-through-the-lot" />
 
 A condemnation, or a sale under threat of condemnation, is an involuntary conversion, but it is not a casualty, and a draft that sends it through Form 4684 puts it in the wrong netting. Form 4684 is only for casualties and thefts. A condemnation of business or investment property held more than one year goes directly on Form 4797: Part III if it is depreciable property with a gain, so the recapture is computed, and otherwise Part I. It never enters the casualty netting: a condemnation gain cannot absorb a casualty loss, and a condemnation loss nets with the year's other §1231 gains and losses.
 
@@ -1020,7 +1020,7 @@ small The $20,000 land gain less $12,000 is an $8,000 net gain.
 
 #### Selling a Partnership Interest or S Corporation Stock {/* #selling-a-partnership-interest-or-s-corporation-stock */}
 
-<Picture name="stake" />
+<Picture name="seat-for-sale" />
 
 An owner who sells the whole interest in a pass-through entity has a disposition of the owner's own, and the two kinds of entity are treated differently. A partnership interest is a capital asset, but §751 carves out the part of the price attributable to the partnership's unrealized receivables and inventory, its hot assets, and makes it ordinary income. Unrealized receivables are more than a cash-method partnership's uncollected bills: they include the §1245 recapture the partnership would have if it sold its depreciable property at FMV. The selling partner's ordinary income is the partner's share of the ordinary income the partnership would recognize on those assets in a sale of everything at FMV, and the rest of the gain is capital gain. The partnership supplies the figures, the ordinary part goes on Form 4797, Part II, and only the capital part goes on Form 8949. The amount realized also includes the seller's share of partnership liabilities.
 

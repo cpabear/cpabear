@@ -5,7 +5,7 @@ description: "Converting fund statements to government-wide, and reconciling fun
 
 # Deriving Government-Wide Financial Statements and Reconciliation
 
-<Picture name="bridge" />
+<Picture name="convert-the-funds" />
 
 Most governments do not keep a second set of books for the government-wide statements. They keep their governmental funds on the modified accrual basis all year, then convert those fund balances to accrual-basis amounts at year-end. The conversion adds what the funds leave out (capital assets, long-term debt, accrued interest, long-term obligations to employees) and removes what the funds include but an accrual statement would not (capital outlay and debt principal recorded as expenditures, bond proceeds recorded as financing sources).
 
@@ -15,7 +15,7 @@ The BAR blueprint asks you to prepare the conversion worksheet and the two requi
 
 ## Why Conversion Is Needed {/* #why-conversion-is-needed */}
 
-<Picture name="two-books" />
+<Picture name="near-and-far-view" />
 
 The two sets of statements answer different questions. Governmental funds report the **current financial resources** available to spend in the near term, on the **modified accrual** basis. The government-wide statements report all **economic resources** and obligations, on the **accrual** basis. (FAR covers these measurement focuses and bases; see [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) for a refresher.)
 

@@ -19,7 +19,7 @@ This chapter covers who may file and what the election commits the group to, the
 
 ### The Affiliated Group {/* #the-affiliated-group */}
 
-<Picture name="parent-child" />
+<Picture name="eighty-percent-chain" />
 
 Only an **affiliated group** may file a consolidated return. Under §1504(a), an affiliated group is one or more chains of **includible corporations** connected through stock ownership with a **common parent** that is itself an includible corporation, where:
 
@@ -256,7 +256,7 @@ For its first two consolidated return years, 2026 and 2027, the Panda group may 
 
 A corporation becomes or stops being a member **at the end of the day** its ownership changes, and its tax year ends at that point. Its income for the part of the year before it joins goes on its own separate return (or another group's consolidated return), and its income from the next day on goes on the group's return. The same split happens in reverse when a member leaves. Unless the parties elect to allocate the year's items ratably by day, each part of the year uses the member's actual results. A new member whose tax year differs from the parent's files a separate return for the short year that ends on the day it joins, and from the next day it uses the common parent's tax year.
 
-<Picture name="leaving" />
+<Picture name="member-moves-out" />
 
 Leaving has three further consequences:
 
@@ -338,7 +338,7 @@ timeline 0..18
 
 #### Allocating the Year Ratably {/* #allocating-the-year-ratably */}
 
-<Picture name="weigh-dates" />
+<Picture name="split-year-by-days" />
 
 Splitting a member's year at the day it joins or leaves normally means closing its books on that day: its actual income through that day goes on one return and its actual income after it on the other. The regulations offer a simpler choice. The member and the common parent of each group involved may make an irrevocable election to allocate the member's items **ratably**. The items for the member's whole original tax year are spread evenly over its days, and each return gets the days that belong to it. The election is available only if the member is not required to change its tax year or its accounting method because it joined or left. Sloth Security in the question above, which had to give up its June 30 year, closes its books instead.
 
@@ -418,7 +418,7 @@ timeline 0..365
 
 ### Advantages and Disadvantages {/* #advantages-and-disadvantages */}
 
-<Picture name="scale" />
+<Picture name="loss-helps-profit" />
 
 Most groups that qualify do elect, because the main benefits are large and current:
 

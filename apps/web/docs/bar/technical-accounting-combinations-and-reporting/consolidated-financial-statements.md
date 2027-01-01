@@ -316,8 +316,8 @@ id: FIG-BAR-00136
 # Power and exposure count, not the 30%
 text: Kodiak Receivables and Bear Co. Bear decides which receivables Kodiak buys and how they are collected, and it guarantees 80% of Kodiak's debt. So Bear consolidates Kodiak although it owns only 30% of the equity.
 cards
-- ![boss] Power ;; Decides what Kodiak // buys and collects
-- ![loan] Exposure ;; Guarantees 80% // of Kodiak's debt
+- ![control-panel] Power ;; Decides what Kodiak // buys and collects
+- ![who-pays-if-it-fails] Exposure ;; Guarantees 80% // of Kodiak's debt
 - ![stake] Ownership ;; Only 30%, and Bear // __still consolidates__
 ```
 
@@ -577,6 +577,8 @@ $$
 \text{Gain or loss} = (\text{FV of consideration received} + \text{FV of any retained investment} + \text{Carrying amount of NCI}) - \text{Carrying amount of subsidiary's net assets}
 $$
 
+<Picture name="control-let-go" />
+
 The retained investment is remeasured to fair value, which becomes its starting carrying amount (for example, under the equity method). Amounts in AOCI that relate to the subsidiary, such as the cumulative translation adjustment of a foreign subsidiary (see [Releasing the Cumulative Translation Adjustment](./foreign-currency-translation.md#releasing-the-cumulative-translation-adjustment)), are reclassified into the gain or loss.
 
 Return to the original facts: Bear Co. owns 80% of Sloth Security, with net assets of \$1,000,000 and an NCI of \$200,000. Bear Co. sells 60% of Sloth for \$900,000 in cash and keeps 20%, which gives it significant influence. The retained 20% has a fair value of \$300,000. The gain is (\$900,000 + \$300,000 + \$200,000) - \$1,000,000 = \$400,000:
@@ -667,7 +669,7 @@ table | Amount
 
 ## Foreign Subsidiaries {/* #foreign-subsidiaries */}
 
-<Picture name="globe" />
+<Picture name="foreign-branch-globe" />
 
 A foreign subsidiary's statements must be expressed in the parent's reporting currency before they can be consolidated. How depends on the subsidiary's **functional currency**, the currency of the primary economic environment in which it operates: if that is its local currency, the statements are **translated** at current rates and the translation adjustment goes to other comprehensive income, while if it is the parent's currency, or the economy is highly inflationary, they are **remeasured** and the gain or loss goes to net income. Translation comes before the intercompany eliminations, and the noncontrolling interest shares in the translation adjustment. [Foreign Currency Translation](./foreign-currency-translation.md) covers the functional currency indicators, the current rate method, the presentation of the adjustment in comprehensive income, and its release into net income on a sale, and [Foreign Currency Remeasurement and Consolidation](./foreign-currency-remeasurement-and-consolidation.md) covers the temporal method and translation in consolidation.
 

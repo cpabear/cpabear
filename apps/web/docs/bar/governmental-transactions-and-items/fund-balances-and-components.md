@@ -33,7 +33,7 @@ The first classification is about form; the other four, together called **spenda
 
 ### Nonspendable {/* #nonspendable */}
 
-<Picture name="warehouse" />
+<Picture name="inventory-not-spendable" />
 
 Nonspendable fund balance includes amounts that are **not in spendable form**, such as inventory and prepaid items, and amounts that are **legally or contractually required to be maintained intact**, such as the principal of a permanent fund. Long-term receivables and property acquired for resale are also nonspendable, unless the proceeds when collected or sold are already restricted, committed, or assigned. In that case, they go in that classification instead.
 
@@ -268,7 +268,7 @@ Only the General Fund reports a positive unassigned fund balance. Another govern
 
 ## Spending Order {/* #spending-order */}
 
-<Picture name="signpost" />
+<Picture name="which-jar-first" />
 
 When an expenditure qualifies for more than one classification, which resources are used first? The answer comes in two steps.
 
@@ -350,7 +350,7 @@ small Left over: $20,000 assigned. Unassigned is never touched.
 
 ### Special Revenue Funds {/* #special-revenue-funds */}
 
-<Picture name="paving" />
+<Picture name="fuel-tax-for-roads" />
 
 The table's entry for special revenue funds carries a condition that decides whether the fund can exist at all. GASB 54 defines a special revenue fund by its revenue, not its purpose. One or more specific revenue sources that are **restricted or committed** to a purpose other than debt service or capital projects must be the fund's foundation, and they must be expected to continue to provide a **substantial portion** of its inflows. A state motor fuel tax that state law dedicates to road maintenance qualifies, and so does a hotel tax that the council commits to tourism by ordinance.
 
@@ -422,8 +422,8 @@ id: FIG-BAR-00226
 text: Three rainy day amounts. One required by a constitution, enabling legislation, or an outside party is restricted. One set by formal action for a declared emergency, which is not expected to be routine, is committed. One set aside informally, or for a routine revenue shortfall, stays unassigned.
 cards h=220
 - ![law-books] Required by law or // an outside party ;; Restricted
-- ![gavel] An ordinance, for a // declared emergency ;; Committed
-- ![piggybank] Informal, or for a // routine shortfall ;; Unassigned
+- ![lectern] An ordinance, for a // declared emergency ;; Committed
+- ![cookie-tin] Informal, or for a // routine shortfall ;; Unassigned
 ```
 
 <MultipleChoice id="MCQ-BAR-01090">
@@ -711,7 +711,7 @@ Fund balance (governmental funds) and net position (government-wide) are differe
 
 Committed and assigned fund balance have no counterpart in net position. Constraints imposed by the government's own governing body are not restrictions, so in the government-wide statements those amounts are part of **unrestricted** net position. See [Net Position and Components](net-position-and-components.md). The required reconciliation from total governmental fund balances to governmental activities net position is covered in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md).
 
-<Picture name="locked-fund" />
+<Picture name="permanent-principal" />
 
 Nonspendable fund balance splits between the two. Inventory and prepaid items are nonspendable only because of their form; no outside party restricts them, so they are part of unrestricted net position. The principal of a permanent fund must be kept intact under the terms of a donor or a law, so it is restricted net position, reported as **nonexpendable**.
 

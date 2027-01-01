@@ -8,6 +8,8 @@ description: "Study for the TCP CPA exam: a free textbook on every topic of the 
 
 # Tax Compliance and Planning (TCP)
 
+<Picture name="tax-adviser-maps-route" />
+
 Tax Compliance and Planning (TCP) is the Discipline section for candidates who want to go deeper into federal tax. REG teaches the core rules. TCP asks you to use them the way a tax adviser does: preparing and reviewing returns that contain nonroutine transactions, working out the tax effect of a deal before the client signs, and spotting personal financial planning opportunities while you review an individual's return. This page explains what the blueprint tests, which version of the tax law applies, and how the chapters are organized.
 
 TCP is one of three Discipline sections, along with BAR (Business Analysis and Reporting) and ISC (Information Systems and Controls). Every candidate passes the three Core sections (AUD, FAR, and REG) plus one Discipline section of their choice.
@@ -23,6 +25,8 @@ Discipline sections can be taken only during testing windows, normally the first
 ---
 
 ## What the 2027 Blueprint Covers {/* #what-the-2027-blueprint-covers */}
+
+<Picture name="same-plan-new-year" />
 
 The TCP material in this book follows the **2027 CPA Exam Blueprints**, which take effect on January 1, 2027. The AICPA made no revisions to TCP for 2027, so the structure, representative tasks, and weights are the same as in the 2026 blueprint. TCP is organized into four content areas:
 
@@ -54,6 +58,8 @@ For a section-by-section summary of what changed in the other sections, see the 
 
 ## Which Tax Law Is Tested {/* #which-tax-law-is-tested */}
 
+<Picture name="permanent-law-stone" />
+
 The **One Big Beautiful Bill Act** (OBBBA, P.L. 119-21), signed July 4, 2025, made most of the individual provisions of the 2017 Tax Cuts and Jobs Act (TCJA) permanent and added several new ones. The rates, the larger standard deduction, the \$750,000 mortgage debt limit, and the qualified business income deduction no longer expire after 2025. This book teaches that current law.
 
 The AICPA set a special testing rule for OBBBA. Provisions with effective dates in 2024 or 2025 (including "tax years beginning after December 31, 2025") became eligible for testing in REG and TCP on **July 1, 2026**. Every other provision becomes eligible in the calendar quarter that begins six months after its effective date, the same timing that applies to other changes in the Code. The old rules that were scheduled to expire after 2025 stopped being tested on June 30, 2026. Where a later-effective change matters, the chapter says when it becomes testable.
@@ -83,6 +89,8 @@ This is the largest area. It covers nonroutine individual compliance and the pla
 - **[Personal Financial Planning](/textbook/tcp/personal-financial-planning)**: retirement plans, investment risk and after-tax returns, education funding, insurance, and how ownership and beneficiary designations affect an estate.
 
 ### Area II: Entity Tax Compliance (30-40%) {/* #area-ii-entity-tax-compliance-30-40 */}
+
+<Picture name="owner-and-company-bridge" />
 
 Area II covers transactions between entities and their owners: contributions and distributions of noncash property, basis, and loans. It also covers C corporation NOLs, consolidated returns, and international sourcing; partnership elections and ownership changes; trust accounting income and distributable net income; and tax-exempt status and unrelated business income. Start with [C Corporations](/textbook/tcp/entity-tax-compliance/c-corporations). [Consolidated Returns](/textbook/tcp/entity-tax-compliance/consolidated-returns) covers who may file a consolidated Form 1120, how to compute consolidated taxable income, and consolidated NOLs, and [Intercompany Transactions in Consolidated Returns](/textbook/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns) covers eliminating intercompany transactions and basis in subsidiary stock, with a parent and two subsidiaries worked through 2026 and 2027. [How to Review Basis Schedules](/textbook/tcp/entity-tax-compliance/how-to-review-basis-schedules) sets out the review method and the basis and loss rules a reviewer checks, and [Review Exercise: Basis Schedules](/textbook/tcp/entity-tax-compliance/reviewing-basis-schedules) applies them to S corporation and partner basis schedules and a loss run through all four limits, each with a draft containing planted errors.
 
@@ -120,6 +128,8 @@ The blueprint lists the sources that questions are drawn from:
 ---
 
 ## How to Study TCP {/* #how-to-study-tcp */}
+
+<Picture name="study-order-stairs" />
 
 TCP blends compliance mechanics with planning judgment, and roughly 90% of the exam is at the Application and Analysis levels. A sensible order:
 

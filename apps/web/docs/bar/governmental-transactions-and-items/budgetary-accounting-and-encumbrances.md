@@ -193,7 +193,7 @@ small It is added to the opening $1,000,000.
 
 ### Example: Original Budget With a Deficit and Transfers {/* #example-original-budget-with-a-deficit-and-transfers */}
 
-<Picture name="plan" />
+<Picture name="township-deficit-plan" />
 
 Polar Township adopts a budget with estimated revenues of \$3,200,000, an expected transfer in from another fund of \$150,000, appropriations of \$3,500,000, and an authorized transfer out of \$100,000. Inflows of \$3,350,000 fall short of outflows of \$3,600,000 by \$250,000, so Budgetary Fund Balance is debited.
 
@@ -367,7 +367,7 @@ Cr. Appropriations (Fire)[bud] 60,000
 
 ## Encumbrances {/* #encumbrances */}
 
-<Picture name="contract" />
+<Picture name="purchase-order-reserve" />
 
 An **encumbrance** is a commitment, such as a purchase order or a signed contract, for goods or services not yet received. Recording it sets aside part of the appropriation so the same money cannot be committed twice. The available appropriation at any moment is:
 
@@ -476,7 +476,7 @@ stack max=2500000 The final appropriation: $2,500,000
 
 ### Partial Deliveries and Canceled Orders {/* #partial-deliveries-and-canceled-orders */}
 
-<Picture name="packages" />
+<Picture name="partial-delivery" />
 
 Purchase orders do not always arrive in one piece. When only part of an order is received, the government reverses the encumbrance for the **estimated cost of the part received** and leaves the rest open. The expenditure, as always, is the actual invoice for what arrived. When an order is **canceled**, the government reverses the remaining encumbrance, and that part of the appropriation becomes available again. No expenditure is recorded for goods that never arrive.
 
@@ -640,7 +640,7 @@ At year-end the budgetary accounts are closed by reversing the original budget a
 
 ### Outstanding Encumbrances {/* #outstanding-encumbrances */}
 
-<Picture name="hourglass" />
+<Picture name="lapsing-budget" />
 
 Some purchase orders are still open at year-end. What happens to them depends on whether the government's appropriations **lapse** at year-end.
 

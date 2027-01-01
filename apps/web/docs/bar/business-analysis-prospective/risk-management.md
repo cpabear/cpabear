@@ -15,7 +15,7 @@ The BAR section tests the COSO Enterprise Risk Management (ERM) framework, inclu
 
 ## Basic Risk Concepts {/* #basic-risk-concepts */}
 
-<Picture name="signpost" />
+<Picture name="storm-or-sail" />
 
 COSO defines **risk** as the possibility that events will occur and affect the achievement of strategy and business objectives. That effect can be negative or positive: the same uncertainty that creates a threat can also create an opportunity. Managing risk follows a continuous cycle:
 
@@ -184,7 +184,7 @@ Severity shows how large a risk is, but it does not settle which risk to deal wi
 | **Persistence** | How long the risk affects the entity |
 | **Recovery** | The entity's capacity to return to tolerance |
 
-<Picture name="hourglass" />
+<Picture name="slow-and-fast-fuse" />
 
 Velocity and persistence are both about time: how fast the effect arrives and how long it lasts. Recovery is different. It asks whether the entity can get back within tolerance at all, and COSO counts the time that takes as part of persistence, not recovery.
 
@@ -240,7 +240,7 @@ COSO's ERM framework names five risk responses: accept, avoid, pursue, reduce, a
 
 #### Weighing the Costs and Benefits of a Response {/* #weighing-the-costs-and-benefits-of-a-response */}
 
-<Picture name="insurance" />
+<Picture name="cost-of-fence" />
 
 Every response has a cost. COSO lists the factors management weighs when it selects a response, among them the risk's severity, the entity's risk appetite, and the response's costs and benefits, which should be in proportion to the severity of the risk. The aim is a residual risk within the entity's appetite, at a sensible cost. A first way to compare responses in numbers is the **expected loss**: likelihood × impact. Add each response's annual cost to the expected loss that remains after it, and compare the total with the expected loss of accepting the risk.
 
@@ -684,7 +684,7 @@ A natural hedge matches revenues and expenses, or assets and liabilities, in the
 
 ### Liquidity Risk {/* #liquidity-risk */}
 
-<Picture name="piggybank" />
+<Picture name="rainy-day-water-tank" />
 
 Liquidity risk is the risk that an entity cannot meet its obligations as they come due. The common defenses are a cash reserve, a **revolving credit facility** (pre-arranged borrowing capacity), careful cash flow forecasting, and holding assets that can be sold quickly without significant loss. When a question describes a company under liquidity pressure, look for whether it can draw on a credit line, speed up collections, or renegotiate payables.
 
@@ -721,7 +721,7 @@ svg h=470
 <rect x="280" y="268" width="680" height="190" fill="#ecffef" /><rect x="970" y="268" width="710" height="190" fill="var(--track)" />
 <picture name="medal" x="370" y="231" width="140" height="140" /><text x="476" y="150" font-weight="500">Strength</text><text x="476" y="198" class="ax">A strong brand</text>
 <picture name="forgotten-tool" x="1060" y="231" width="140" height="140" /><text x="1166" y="150" font-weight="500">Weakness</text><text x="1166" y="198" class="ax">Aging equipment</text>
-<picture name="share-price" x="370" y="433" width="140" height="140" /><text x="476" y="352" font-weight="500">Opportunity</text><text x="476" y="400" class="ax">A growing market</text>
+<picture name="seed-to-big-tree" x="370" y="433" width="140" height="140" /><text x="476" y="352" font-weight="500">Opportunity</text><text x="476" y="400" class="ax">A growing market</text>
 <picture name="openday" x="1060" y="433" width="140" height="140" /><text x="1166" y="352" font-weight="500">Threat</text><text x="1166" y="400" class="ax">A new competitor</text>
 [phone]
 svg h=664 w=760
@@ -731,7 +731,7 @@ svg h=664 w=760
 <picture name="forgotten-tool" x="462" y="186" width="120" height="112" /><text x="410" y="234" font-weight="500">Weakness</text><text x="410" y="280" class="ax">Aging equipment</text>
 <text x="0" y="372" class="ax">External</text>
 <rect x="0" y="396" width="374" height="244" fill="#ecffef" /><rect x="386" y="396" width="374" height="244" fill="var(--track)" />
-<picture name="share-price" x="76" y="522" width="120" height="112" /><text x="24" y="570" font-weight="500">Opportunity</text><text x="24" y="616" class="ax">A growing market</text>
+<picture name="seed-to-big-tree" x="76" y="522" width="120" height="112" /><text x="24" y="570" font-weight="500">Opportunity</text><text x="24" y="616" class="ax">A growing market</text>
 <picture name="openday" x="462" y="522" width="120" height="112" /><text x="410" y="570" font-weight="500">Threat</text><text x="410" y="616" class="ax">A new competitor</text>
 small Green is favorable, and gray is not.
 ```

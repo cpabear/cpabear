@@ -5,7 +5,7 @@ description: "Job order and process costing: product costs, cost flows, equivale
 
 # Job Order and Process Costing
 
-<Picture name="factory-machine" />
+<Picture name="chair-and-coins" />
 
 A company that makes things has to answer a deceptively simple question: what did each unit cost? The answer sets the value of inventory on the balance sheet and cost of goods sold on the income statement, and it is the starting point for pricing, bidding, and deciding which products to keep. No single method answers it for every business. A furniture shop that builds each order to a customer's design tracks costs job by job. An ice cream plant that runs the same product through the same tanks all month averages its costs over everything it made. Either one can refine how it spreads overhead, and either can choose whether fixed factory costs belong in inventory at all.
 
@@ -17,7 +17,7 @@ The chapter starts with the product costs that every method assigns and the acco
 
 ## Product Costs and the Flow of Costs {/* #product-costs-and-the-flow-of-costs */}
 
-<Picture name="factory" />
+<Picture name="materials-labor-overhead" />
 
 A manufacturer's costs fall into two groups. **Product costs** are the costs of making the goods: direct materials, direct labor, and **manufacturing overhead**, which is every other factory cost (indirect materials such as glue and screws, supervisors' wages, factory rent, utilities, and depreciation of equipment). Product costs are inventoried, so they become an expense only when the goods are sold, as cost of goods sold. **Period costs**, such as selling and administrative expenses, are expensed in the period they are incurred. Two groupings recur in questions: **prime cost** is direct materials plus direct labor, and **conversion cost** is direct labor plus manufacturing overhead, the cost of converting materials into a product.
 
@@ -299,7 +299,7 @@ Dr. Manufacturing Overhead[clr] 150,000
 Cr. Wages Payable[l] 970,000
 ```
 
-<Picture name="ledger" />
+<Picture name="cost-flow-bins" />
 
 Other actual overhead included \$240,000 of depreciation on factory equipment and \$215,000 of factory rent, utilities, and insurance. Actual overhead is debited to Manufacturing Overhead as it is incurred. Overhead is applied to jobs at \$15 for each of the 41,000 hours actually worked, or \$615,000, and credited to the same account.
 
@@ -575,7 +575,7 @@ The departmental rates are \$600,000 ÷ 20,000 = \$30 per machine hour in Cuttin
 
 ### Allocating Service Department Costs {/* #allocating-service-department-costs */}
 
-<Picture name="tool-cabinet" />
+<Picture name="maintenance-cart" />
 
 Departmental rates are computed for **production departments**, the ones that work on jobs. **Service departments**, such as maintenance and personnel, support production but never touch a job. Their costs are still product costs, so before computing departmental rates, a plant allocates each service department's costs to the production departments on a base that reflects the service used: maintenance hours for maintenance, number of employees for personnel.
 
@@ -770,6 +770,8 @@ Both methods follow the same five steps and differ only in beginning work in pro
 | Beginning WIP, from May | \$12,900 | \$10,200 | \$23,100 |
 | Added in June | \$90,000 | \$168,000 | \$258,000 |
 | **Costs to account for** | **\$102,900** | **\$178,200** | **\$281,100** |
+
+<Picture name="mixing-tank" />
 
 **Step 1, physical flow.** The department had 21,000 gallons to account for (3,000 on hand plus 18,000 started). It transferred out 17,000, made up of the 3,000 beginning gallons it finished and 14,000 gallons it both started and completed in June, and it holds 4,000 in ending WIP. That is 21,000 gallons accounted for.
 
@@ -1054,7 +1056,7 @@ The two methods account for the same physical units and the same total cost; the
 
 ### Spoiled Units in Process Costing {/* #spoiled-units-in-process-costing */}
 
-<Picture name="product-test" />
+<Picture name="spoiled-units" />
 
 Some units fail inspection and are scrapped. Process costing splits this **spoilage** into two kinds. **Normal spoilage** is what an efficient process produces anyway, such as the few gallons lost each time a line starts up. It is part of the cost of making good units, so its cost is added to the cost of the good units that pass inspection. **Abnormal spoilage** is spoilage beyond that level, from a machine breakdown or careless work. It is not part of what a good unit should cost, so U.S. GAAP charges it to expense in the period as a loss rather than carrying it in inventory.
 
@@ -1117,6 +1119,8 @@ Normal spoilage is 5% × 12,000 = 600 units, and the other 200 spoiled units are
 Some processes make several products from one input at once. A dairy separates raw milk into cream and skim milk; a refinery gets gasoline and diesel from the same crude. Products that come out of one process together, each with significant value, are **joint products**. They become separately identifiable at the **split-off point**. The costs incurred up to that point, the **joint costs**, benefit all the products and cannot be traced to any one of them, so for inventory costing they are allocated. Costs incurred after split-off to process one product further are **separable costs** and belong to that product alone.
 
 Joint costs are allocated in one of three ways: by **physical units** (pounds or gallons), by **relative sales value at split-off**, or, when a product has no market at split-off, by **net realizable value (NRV)**, its final sales value less its separable costs. Suppose Polar Inc. spends \$60,000 to separate milk into 2,000 gallons of cream and 8,000 gallons of skim milk. It spends \$10,000 to process the cream into a mix that sells for \$100,000, an NRV of \$90,000, and sells the skim milk at split-off for \$30,000. By NRV, cream receives \$60,000 × 90/120 = \$45,000 of joint cost and skim milk \$15,000. By physical units, cream would receive \$12,000 and skim milk \$48,000, more than it sells for, which is why value-based methods are preferred when the products' values differ.
+
+<Picture name="sawdust-by-product" />
 
 A **by-product** has a small sales value compared with the main products. Under the **production method**, its NRV is recorded as inventory when it is produced and deducted from the joint cost, and only the rest is allocated to the main products. Under the **sales method**, nothing is recorded until it is sold, and its net proceeds are reported as other income or a reduction of cost of goods sold.
 

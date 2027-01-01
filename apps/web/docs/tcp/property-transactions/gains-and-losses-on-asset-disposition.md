@@ -172,7 +172,7 @@ buckets
 
 ### The §1231 Netting Process {/* #the-1231-netting-process */}
 
-<Picture name="scale" />
+<Picture name="best-of-both-coat" />
 
 Section 1231 property is technically excluded from the definition of a capital asset, but it gets the better of both treatments. At year end, all §1231 gains and losses (after recapture) are netted:
 
@@ -376,7 +376,7 @@ Cub passes Dana's \$40,000 share of its §1231 gain through as a separate item, 
 
 ### The Rule {/* #the-rule */}
 
-<Picture name="factory-machine" />
+<Picture name="depreciation-comes-back" />
 
 Depreciation reduces ordinary income while the asset is used. If the asset is then sold at a gain, that gain exists largely because of the depreciation. **Section 1245** prevents the taxpayer from converting ordinary deductions into capital gain: gain is ordinary income to the extent of **all** depreciation and amortization taken.
 
@@ -506,7 +506,7 @@ stack max=50000 Machine B, sold for $35,000
 
 ### Gifts, Inheritances, and Recapture {/* #gifts-inheritances-and-recapture */}
 
-<Picture name="gift" />
+<Picture name="inherited-tractor" />
 
 Recapture is triggered by a sale, exchange, or other disposition, but two common transfers are excepted, with opposite results.
 
@@ -588,6 +588,8 @@ $$
 $$
 \text{Excess Depreciation} = \text{Depreciation Taken} - \text{Straight-Line Depreciation}
 $$
+
+<Picture name="straight-line-staircase" />
 
 Buildings placed in service after 1986 must be depreciated straight-line: residential rental property over 27.5 years and nonresidential real property over 39 years (31.5 years before May 13, 1993). With no accelerated depreciation, excess depreciation is zero, so **§1250 recapture is usually zero for buildings placed in service after 1986**. You will see it mainly for older buildings that used accelerated methods.
 
@@ -744,6 +746,8 @@ Unrecaptured §1250 gain is **still §1231 gain**. It enters the §1231 netting 
 | **2. Unrecaptured §1250 gain** (rest of the depreciation) | §1231 gain; long-term capital gain if the netting produces a net gain | 25% |
 | **3. Remaining gain** (appreciation above original cost) | §1231 gain; long-term capital gain if the netting produces a net gain | 0%, 15%, or 20% |
 
+<Picture name="commercial-building-sold" />
+
 > **Example:** Riley bought a commercial building in 2005 for \$800,000 (excluding land) and claimed \$250,000 of straight-line depreciation. Riley sells it for \$900,000.
 >
 > - Adjusted basis = \$800,000 - \$250,000 = **\$550,000**
@@ -835,7 +839,7 @@ The warehouse produces a \$90,000 net §1231 gain, all long-term capital gain be
 
 ## Putting It Together: The Order of Operations {/* #putting-it-together-the-order-of-operations */}
 
-<Picture name="checklist" />
+<Picture name="three-assets-on-the-lawn" />
 
 When a taxpayer sells business property during the year, characterize the results in this order:
 
@@ -928,7 +932,7 @@ table | Ordinary | Long-term
 
 ### The Rule {/* #the-rule-3 */}
 
-<Picture name="failed-store" />
+<Picture name="investor-in-closed-startup" />
 
 Investors in a small corporation that fails would normally have a capital loss, usable only against capital gains plus \$3,000 a year. **Section 1244** turns that loss into an **ordinary loss**, up to an annual limit, so it can offset salary and other ordinary income right away.
 
@@ -1076,7 +1080,7 @@ fork
 
 ## Section 1202 Qualified Small Business Stock {/* #section-1202-qualified-small-business-stock */}
 
-<Picture name="shares" />
+<Picture name="seed-to-big-tree" />
 
 Section 1244 helps when a small business fails. **Section 1202** helps when it succeeds. A noncorporate taxpayer who sells **qualified small business stock (QSBS)** can exclude some or all of the gain. QSBS is stock of a domestic C corporation acquired at original issuance for money, property, or services, where the corporation's gross assets did not exceed a limit when the stock was issued and at least 80% of its assets are used in an active qualified business. Most service businesses, such as health, law, accounting, and consulting, cannot qualify.
 
@@ -1149,7 +1153,7 @@ small The $5,000,000 of gain over the higher cap is taxed.
 
 ### Rolling Over QSBS Gain (§1045) {/* #rolling-over-qsbs-gain-1045 */}
 
-<Picture name="buy-back" />
+<Picture name="swap-startup-for-startup" />
 
 The §1202 exclusion rewards patience: stock acquired after July 4, 2025, earns nothing until it has been held 3 years, and older stock needs more than 5. An investor who sells QSBS sooner can still put off the gain under **§1045** by reinvesting in other QSBS. A noncorporate taxpayer who has held the stock more than 6 months may elect to recognize gain only to the extent the amount realized exceeds the cost of replacement QSBS bought within **60 days** of the sale. The gain not recognized reduces the basis of the replacement stock, so it is deferred rather than forgiven, and the replacement stock's holding period includes the old stock's, so the clock toward the §1202 exclusion keeps running.
 
@@ -1191,7 +1195,7 @@ stack max=1000000 The same $1,000,000
 
 ### The Rule {/* #the-rule-4 */}
 
-<Picture name="seller-note" />
+<Picture name="tractor-paid-in-parts" />
 
 An **installment sale** is a sale of property in which at least one payment is received after the year of sale. The installment method matches tax to cash: the seller recognizes gain **in proportion to the payments received**, rather than all in the year of sale. It applies automatically unless the seller elects out.
 
@@ -1350,7 +1354,7 @@ stack max=250000 Payments in 2027: $150,000, all of it gain
 
 ### Depreciation Recapture Is Never Deferred {/* #depreciation-recapture-is-never-deferred */}
 
-<Picture name="forklift" />
+<Picture name="building-and-four-payments" />
 
 All §1245 and §1250 recapture is recognized **in the year of sale**, even if no cash is received that year. Only the gain above the recapture can be spread over the payments. The recapture is added to basis when computing the gross profit percentage, so it is not taxed twice. Unrecaptured §1250 gain is different: it is not recapture, so it is spread over the payments like other §1231 gain, and the regulations treat it as received first, ahead of gain taxed at 0%, 15%, or 20%.
 
@@ -1437,7 +1441,7 @@ fork
 
 ### Related Party Installment Sales {/* #related-party-installment-sales */}
 
-<Picture name="land-deal" />
+<Picture name="quick-resale-in-the-family" />
 
 Installment sales between family members invite a simple abuse: the seller defers gain while the related buyer resells the property for cash right away. Under the **second disposition rule** of §453(e), if a related buyer (as defined by the §267 and §318 attribution rules) resells the property within **2 years** of the first sale, the original seller is treated as receiving, at the time of the resale, the lesser of the resale price or the original contract price, minus the payments already received.
 

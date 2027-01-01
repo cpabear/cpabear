@@ -87,7 +87,7 @@ fork
 
 ### Valuing Gifts of Stock {/* #valuing-gifts-of-stock */}
 
-<Picture name="share-price" />
+<Picture name="midday-price" />
 
 A gift is valued at its FMV on the date of the gift, and for stock traded on an exchange or over the counter the regulations say how: FMV is the **mean of the highest and lowest quoted selling prices** on the date of the gift (Reg. §25.2512-2(b)). The closing price, the donor's cost, and the price on the day the donor decided to make the gift do not matter. If the stock did not trade on the gift date, its value is a weighted average of the means on the nearest trading dates before and after, weighted inversely by the number of trading days between each of those dates and the gift date, so the closer date counts for more.
 
@@ -126,7 +126,7 @@ small 500 shares at $100 are $50,000. Less the $19,000 exclusion, $31,000 is tax
 
 ### Disclaimers and Divorce Settlements {/* #disclaimers-and-divorce-settlements */}
 
-<Picture name="estate" />
+<Picture name="no-thank-you-gift" />
 
 Two kinds of transfers that look like gifts are not.
 
@@ -189,7 +189,7 @@ small Casey is not yet a spouse, so $100,000 less the $19,000 exclusion is taxab
 
 ### The Annual Exclusion {/* #the-annual-exclusion */}
 
-<Picture name="four-envelopes" />
+<Picture name="one-gift-for-each" />
 
 The **annual exclusion** lets a donor give a set amount to **each** donee every year without using any of the lifetime exclusion or filing a return. It is **\$19,000 for 2026** (the same as 2025) and **\$20,000 for 2027**, and it is indexed for inflation. There is no limit on the number of donees.
 
@@ -225,7 +225,7 @@ stack max=50000 To the niece's trust, a future interest
 
 #### Gifts to Minors {/* #gifts-to-minors */}
 
-<Picture name="parent-child" />
+<Picture name="piggy-bank-with-guardian" />
 
 A gift to a young child raises a practical problem. The donor rarely wants the child to control the property yet, but the annual exclusion requires a present interest, and a trust that simply holds property until the child is older gives only a future interest. Three arrangements solve the problem.
 
@@ -473,7 +473,7 @@ Gift splitting treats each gift to a third party as made half by each spouse, an
 
 ### Gift Tax Owed {/* #gift-tax-owed */}
 
-<Picture name="tax-return" />
+<Picture name="gift-above-the-wall" />
 
 When cumulative taxable gifts exceed the basic exclusion amount, gift tax is due. The computation is:
 
@@ -605,7 +605,7 @@ stack max=500000 Left in the will, then sold for $500,000
 
 ### Giving Property With a Loss {/* #giving-property-with-a-loss */}
 
-<Picture name="share-drop" />
+<Picture name="dented-piano-gift" />
 
 If property is worth less than the donor's basis, the donee's basis depends on what happens later. For computing **gain**, the donee uses the donor's basis. For computing **loss**, the donee uses the **lower FMV at the date of the gift**. A sale at a price between the two produces neither gain nor loss.
 
@@ -718,7 +718,7 @@ table Worth $600,000 today | Growth
 
 ### Shifting Income to Lower-Bracket Family Members {/* #shifting-income-to-lower-bracket-family-members */}
 
-<Picture name="family" />
+<Picture name="shares-for-the-student" />
 
 Giving income-producing or appreciated property to a family member in a lower bracket shifts future income and gain to that person. The **kiddie tax** limits the benefit for children: a child under 18, or a child who is 18 or a full-time student under 24 whose earned income does not exceed half of the child's support, pays tax at the parent's rate on unearned income above an indexed threshold (see [the kiddie tax](../individual-compliance-and-tax-planning/individual-compliance-and-tax-planning.md#tax-on-a-childs-unearned-income-kiddie-tax)).
 

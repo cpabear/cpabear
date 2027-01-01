@@ -5,7 +5,7 @@ description: "Horizontal, vertical, and ratio analysis, DuPont, and comparing ac
 
 # Financial Statement Analysis
 
-<Picture name="dashboard-inspector" />
+<Picture name="statement-detective" />
 
 Preparing financial statements is only half the job. A CPA is also expected to read them: to see what changed, explain why, and judge what the change means for the entity's performance and risk. The BAR section tests exactly that skill in Area I, Group A, Topic 1 of the blueprint (financial statement analysis). You will compare current results with prior periods and budgets, compute and interpret ratios, trace a transaction through the statements and notes, and use the outputs of data analytics to explain results.
 
@@ -64,7 +64,7 @@ svg h=680 w=760
 | 20X2 | \$920,000 | \$120,000 | 15.0% |
 | 20X3 | \$1,012,000 | \$92,000 | 10.0% |
 
-<Picture name="coins" />
+<Picture name="slowing-runner" />
 
 Bear Co.'s revenue grew each year, but the rate of growth slowed from 15% to 10%. The numbers alone cannot say why. An analyst would look for a cause, such as market saturation, pricing pressure, or a deliberate change in strategy.
 
@@ -205,7 +205,7 @@ stack max=1000000 Year 2: revenue of $1,000,000
 
 ## Key Financial Ratios {/* #key-financial-ratios */}
 
-<Picture name="calculator-tape" />
+<Picture name="ratio-toolbox" />
 
 A ratio condenses two numbers into one that is easy to compare across periods and entities. The exam groups ratios into four families: **liquidity, profitability, solvency, and activity (efficiency)**.
 
@@ -500,7 +500,7 @@ small $1,460,000 of cost ÷ $200,000 of average inventory is 7.3.
 
 ### Comparing LIFO and FIFO Companies {/* #comparing-lifo-and-fifo-companies */}
 
-<Picture name="warehouse" />
+<Picture name="old-and-new-stock" />
 
 Ratios built on inventory depend on the cost flow method. When prices are rising, LIFO charges the newest, highest costs to cost of goods sold and leaves the oldest, lowest costs in inventory. Compared with an identical FIFO company, a LIFO company reports higher cost of goods sold, a lower gross margin, and lower inventory, so its inventory turnover looks faster and its current ratio weaker, though nothing about its operations differs.
 
@@ -728,6 +728,8 @@ $$
 $$
 
 ROI uses operating income, before interest and taxes, and operating assets, because a division manager controls operations but usually not how the company is financed or taxed. The split shows the two ways to raise ROI: earn more on each dollar of sales, or make more sales with the same assets, for example by holding less inventory or selling idle equipment.
+
+<Picture name="frozen-desserts" />
 
 Polar Inc.'s Frozen Desserts division earns operating income of \$600,000 on sales of \$4,000,000, with average operating assets of \$3,000,000. Its margin of 15% times its turnover of 1.33 gives an ROI of 20%. If the division cut its operating assets by \$500,000 without losing sales or income, its turnover would rise to 1.6 and its ROI to 24%.
 
@@ -1096,7 +1098,7 @@ An analysis is only as good as its data, so before working with an extract from 
 
 Completeness is tested against something outside the extract. The analyst agrees the extract's record count and dollar total to an independent control total, such as the general ledger account it should support, looks for gaps in document numbers, and searches for duplicates. Accuracy is tested record by record: by comparing a sample of records with source documents, recomputing amounts, and running format and range checks that flag, for example, dates outside the period or negative quantities. A test that starts from the records in the extract can show that they are right, but it cannot find records that are missing.
 
-<Picture name="ledger" />
+<Picture name="missing-invoice" />
 
 Bear Co.'s analyst extracts all of its 20X3 sales invoices from the billing system to analyze sales by customer. The extract totals \$9,850,000, but the sales account in the general ledger shows \$9,910,000. Before going further, the analyst traces the \$60,000 difference: a gap in the invoice numbers shows that the extract stopped a day early and missed the invoices of December 31. Analyzed as it was, the extract would have understated sales to every customer billed that day.
 

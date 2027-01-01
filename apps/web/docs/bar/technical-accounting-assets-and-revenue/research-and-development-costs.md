@@ -78,7 +78,7 @@ id: FIG-BAR-00122
 # Another use keeps the cost on the balance sheet
 text: Three things bought for research and development. Equipment built for one experiment has no alternative future use, so its whole cost is expense now. Equipment that can be used in other projects or in regular operations is an asset, and its depreciation is the expense. A license bought from others that has another use is an asset too, and its amortization is the expense.
 cards h=220
-- ![factory-machine] Equipment for // one experiment ;; All expense now
+- ![test-once-machine] Equipment for // one experiment ;; All expense now
 - ![tool-cabinet] Equipment with // other uses ;; An asset, depreciated
 - ![patent-seal-vault] A license with // other uses ;; An asset, amortized
 ```
@@ -158,7 +158,7 @@ R&D expense includes the salaries and benefits of the people doing the work, con
 
 ### Nonrefundable Advance Payments {/* #nonrefundable-advance-payments */}
 
-<Picture name="check" />
+<Picture name="lab-paid-up-front" />
 
 Contract research often starts with a check. A laboratory or contract research organization may require a nonrefundable payment up front before it begins work that will take months. Because the money cannot be returned, it is tempting to expense it when paid, but ASC 730-20 does not allow that. A nonrefundable advance payment for goods or services that will be used or rendered in future R&D activities is deferred and capitalized as an asset, then recognized as R&D expense as the goods are delivered or the services are performed.
 
@@ -570,6 +570,8 @@ timeline 0..12
 | In an **asset acquisition**, no alternative future use | Expense immediately as R&D |
 | In an **asset acquisition**, with an alternative future use | Capitalize and amortize |
 
+<Picture name="unfinished-invention" />
+
 While IPR&D from a business combination is indefinite-lived, it is not amortized and is tested for impairment at least annually. When the project is **completed**, the asset becomes finite-lived and is amortized over its useful life. When the project is **abandoned**, the carrying amount is written off.
 
 :::warning[Common Trap]
@@ -767,7 +769,7 @@ small The $200,000 spent to finish it is expense in Year 1.
 
 ### In-Process R&D Bought with Other Assets {/* #in-process-rd-bought-with-other-assets */}
 
-<Picture name="price-basket" />
+<Picture name="lab-bundle-price" />
 
 An asset acquisition rarely brings a single asset. A buyer may pay one price for a research project together with laboratory equipment and a patent on a finished process, and the deal is still an asset acquisition if the group is not a business. An asset acquisition is measured at cost: the consideration paid plus the transaction costs, such as legal and appraisal fees. That total cost is allocated to the assets acquired in proportion to their relative fair values, and no goodwill arises, even when the price exceeds the total fair value. The in-process R&D then follows the rule in the table above: the cost allocated to it is R&D expense at once if the project has no alternative future use.
 
@@ -827,7 +829,7 @@ An asset acquisition is measured at cost, including transaction costs: \$2,880,0
 
 ## Presentation and Summary {/* #presentation-and-summary */}
 
-<Picture name="report" />
+<Picture name="microscope-on-books" />
 
 Total R&D expense is shown on the face of the income statement or disclosed in the notes for each period. Equipment with an alternative future use is reported in property, plant, and equipment, and acquired IPR&D is a separate intangible asset until the project is completed or abandoned.
 

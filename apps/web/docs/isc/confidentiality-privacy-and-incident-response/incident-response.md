@@ -5,7 +5,7 @@ description: "Security events and incidents, the incident response plan and its 
 
 # Incident Response
 
-<Picture name="alarm-watch" />
+<Picture name="laptop-on-fire-drill" />
 
 Sooner or later, every organization has a security incident. What separates a contained problem from a disaster is usually the response: how quickly the incident is recognized, who takes charge, what is shut down, who is told, and how fast normal operations resume. **Incident response** is the organized approach to detecting, containing, and recovering from security incidents, and an **incident response plan** is the document that sets that approach out in advance.
 
@@ -22,13 +22,13 @@ Security tools record millions of occurrences, and nearly all of them are harmle
 | **Security event** | Any observable occurrence in a system or network that may be relevant to security | A user logging in, a firewall blocking a port scan, antivirus flagging a file, a single failed login |
 | **Security incident** | An event, or series of events, that actually or imminently jeopardizes the confidentiality, integrity, or availability of information or systems, or violates security policy | Ransomware encrypting servers, an outsider logged in to a financial system, customer data copied out of the network |
 
-<Picture name="firewall-shield-wall" />
+<Picture name="knock-or-break-in" />
 
 Every incident begins as one or more events, but few events become incidents. A firewall blocking a port scan is an event: the control worked and nothing was compromised. Malware that runs on a laptop and begins contacting an outside server is an incident.
 
 The AICPA's Trust Services Criteria, which a SOC 2® examination uses, word the distinction a little differently. Their **security event** is narrower: an occurrence, arising from actual or attempted unauthorized access or use, that impairs or could impair the availability, integrity, or confidentiality of information or systems. A **security incident** is "a security event that requires action on the part of an entity in order to protect information assets and resources." Four common criteria trace the path from anomaly to recovery: under **CC7.2** the entity monitors its systems for anomalies and analyzes them to find security events; under **CC7.3** it evaluates security events to find those that could cause, or have caused, it to miss its objectives (its security incidents); under **CC7.4** it responds to them through a defined incident response program that understands, contains, remediates, and communicates them; and under **CC7.5** it recovers from them. Under either vocabulary, the test is the same: an incident is an event that threatens the entity's information or objectives and calls for a response.
 
-<Picture name="siem-log-radar" />
+<Picture name="triage-sorting" />
 
 Organizations decide whether to escalate an event using defined criteria: its actual or likely **impact** on confidentiality, integrity, or availability; its **scope** (how many systems, users, or records); the **sensitivity** of the data involved; whether it could trigger **legal notification** duties; and its **business impact**. Incidents are then given a severity level that sets the speed of the response. A typical scheme:
 
@@ -94,7 +94,7 @@ Every data breach is a security incident, but not every incident is a breach. No
 
 The GDPR defines a **personal data breach** as "a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data transmitted, stored or otherwise processed." The definition reaches all three security properties: disclosure and access (confidentiality), alteration (integrity), and destruction and loss (availability). Ransomware that encrypts a customer database is a personal data breach even if no record leaves the network, because the controller has lost the use of the data. A denial-of-service attack that takes down a public website holding no personal data is an incident but not a personal data breach.
 
-<Picture name="hospital" />
+<Picture name="file-seen-by-mistake" />
 
 HIPAA defines a **breach** as the acquisition, access, use, or disclosure of protected health information in a manner its Privacy Rule does not permit, which compromises the information's security or privacy. It then excludes three narrow cases:
 
@@ -269,7 +269,7 @@ timeline 0..50
 
 ## The Incident Response Plan {/* #the-incident-response-plan */}
 
-<Picture name="plan" />
+<Picture name="tabletop-exercise" />
 
 An **incident response plan (IRP)** documents how the organization will detect, respond to, contain, and recover from incidents. Senior management should approve it, and it should be tested (for example, through tabletop exercises) and updated after every significant incident. The blueprint lists roles, responsibilities, methods, steps, and timelines as typical contents:
 
@@ -399,7 +399,7 @@ A communication protocol separates escalation from external notice. When an inci
 
 #### Out-of-Band Communication {/* #out-of-band-communication */}
 
-<Picture name="phonecall" />
+<Picture name="war-room-walkie-talkies" />
 
 A communication protocol assumes that the organization's channels work and are private, and during a serious incident neither may be true. An attacker inside the network may be reading email and chat, and watching the response team plan its moves would tell the attacker when to hide or strike again. Ransomware may take email and the phone system down altogether. The plan should therefore provide **out-of-band communication**: channels that do not depend on the affected systems, such as mobile phones, a messaging service hosted outside the organization's network, or an outside conference line.
 
@@ -516,7 +516,7 @@ timeline 0..133
 
 #### When the HIPAA Clock Starts {/* #when-the-hipaa-clock-starts */}
 
-<Picture name="calendar" />
+<Picture name="discovery-day" />
 
 HIPAA's 60 days run from the day a breach is **discovered**, and the rule defines that day broadly. A breach is treated as discovered on the first day it is known to the covered entity or, by exercising reasonable diligence, would have been known to it. And the entity is treated as knowing whatever any workforce member or agent knows, other than the person who committed the breach. So the clock can start when a help desk analyst notices the problem, not when the report reaches the privacy officer, and a breach that went unnoticed only because no one reviewed the access logs may be treated as discovered when a reasonable review would have found it.
 
@@ -602,7 +602,7 @@ Under Article 33, a controller notifies the supervisory authority without undue 
 
 ### Encrypted Data and the Duty to Notify {/* #encrypted-data-and-the-duty-to-notify */}
 
-<Picture name="laptop-thief" />
+<Picture name="stolen-but-scrambled" />
 
 Notification duties generally attach to data that an outsider can read, so encryption can decide whether a loss must be reported at all:
 
@@ -716,7 +716,7 @@ text: The four phases of incident response, with Illini Entertainment's incident
 svg h=532
 <text x="842" y="30" text-anchor="middle" fill="var(--green-text)">New findings</text>
 <pointer from="1040 84" to="650 84" class="green" bend="0.12" />
-<picture name="checklist" x="190" y="260" width="150" height="150" /><picture name="magnifier" x="625" y="260" width="150" height="150" /><picture name="firewall" x="1060" y="260" width="150" height="150" /><picture name="lightbulb" x="1495" y="260" width="150" height="150" />
+<picture name="checklist" x="190" y="260" width="150" height="150" /><picture name="log-lumber-reader" x="625" y="260" width="150" height="150" /><picture name="firewall" x="1060" y="260" width="150" height="150" /><picture name="lightbulb" x="1495" y="260" width="150" height="150" />
 <trail y="320" stops="190, 625, 1060, 1495" />
 <text x="190" y="408" text-anchor="middle" font-weight="500">Preparation</text><text class="ax" x="190" y="456" text-anchor="middle">The plan and practice</text>
 <text x="625" y="408" text-anchor="middle" font-weight="500"><tspan x="625">Detection</tspan><tspan x="625" dy="46">and analysis</tspan></text><text class="ax" x="625" y="506" text-anchor="middle">Unusual queries</text>
@@ -766,7 +766,7 @@ Revision 3 replaced Revision 2's four-phase cycle with the six CSF 2.0 functions
 
 ### Preserving Evidence {/* #preserving-evidence */}
 
-<Picture name="search" />
+<Picture name="evidence-bag" />
 
 Containment and evidence pull in opposite directions. The quickest ways to stop an attack, shutting a server down or wiping it, can destroy what the team needs to learn how the attacker got in and what was taken, and what the entity may later need for a lawsuit, a regulator, an insurance claim, or a prosecution. The plan's documentation and evidence component sets out how to do both.
 
@@ -846,7 +846,7 @@ Evidence that may go to court needs two kinds of support. Its integrity is shown
 
 ## Testing Whether the Entity Followed Its Plan {/* #testing-whether-the-entity-followed-its-plan */}
 
-<Picture name="audit" />
+<Picture name="plan-against-log" />
 
 The blueprint asks you to perform procedures to test whether an entity responded to cybersecurity incidents in accordance with its incident response plan. The approach is to select actual incidents from the period and compare the response with what the plan required.
 

@@ -108,7 +108,7 @@ Because MD&A is required supplementary information rather than part of the basic
 
 ### Component Units and Special-Purpose Governments {/* #component-units-and-special-purpose-governments */}
 
-<Picture name="government" />
+<Picture name="city-tells-its-story" />
 
 MD&A focuses on the **primary government**, and whenever it discusses component units, it must keep their information distinct from the primary government's. Whether to discuss a particular discretely presented component unit at all is a matter of professional judgment, based on two things: how significant it is compared with all of the government's discretely presented component units together, and how closely it is related to the primary government. When a component unit issues its own financial statements, MD&A can refer readers to them rather than analyze the component unit in detail.
 
@@ -304,7 +304,7 @@ buckets
 
 ### Section 1: Overview of the Financial Statements {/* #section-1-overview-of-the-financial-statements */}
 
-<Picture name="signpost" />
+<Picture name="reader-guide-map" />
 
 This section orients the reader. It explains what the government-wide statements, the fund statements, and the notes each show, and how they differ: for example, that the government-wide statements use full accrual accounting and report capital assets and long-term debt, while the governmental fund statements focus on current financial resources.
 
@@ -482,7 +482,7 @@ buckets
 
 ### Section 4: Significant Capital Asset and Long-Term Financing Activity {/* #section-4-significant-capital-asset-and-long-term-financing-activity */}
 
-<Picture name="new-bridge" />
+<Picture name="city-crane-project" />
 
 This section describes the year's significant **capital asset activity** (additions, disposals, and changes in commitments to acquire capital assets, including intangible right-to-use assets) and significant **long-term financing activity** (new debt, leases, PPPs, and SBITAs, changes in credit ratings, and changes in debt limits that could affect planned facilities or services). It may summarize the capital asset and long-term liability notes and refer readers to them for detail.
 
@@ -541,7 +541,7 @@ Under GASB 103, MD&A has five sections: an overview of the financial statements,
 
 ### Section 5: Currently Known Facts, Decisions, or Conditions {/* #section-5-currently-known-facts-decisions-or-conditions */}
 
-<Picture name="telescope" />
+<Picture name="known-factory-closing" />
 
 The final section looks ahead, but only on the basis of what management **currently knows** when the statements are issued. It is not a forecast. It describes facts, decisions, or conditions expected to significantly affect financial position or to make future results differ significantly from this year's. GASB 103's examples include:
 

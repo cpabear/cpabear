@@ -385,7 +385,7 @@ A foreign key holds the primary key of a record in another table. The table that
 
 ### Composite Keys {/* #composite-keys */}
 
-<Picture name="two-key-encryption" />
+<Picture name="two-halves-one-ticket" />
 
 A **composite key** is a primary key made of two or more fields that identify a record only together. No single field in InvoiceLines is unique (invoice 5001 has two lines, and product 201 appears on three invoices), but the pair (InvoiceID, ProductID) is, so it is the table's primary key.
 
@@ -653,7 +653,7 @@ In a one-to-many relationship, the foreign key goes in the table on the many sid
 
 ### Self-Referencing Relationships {/* #self-referencing-relationships */}
 
-<Picture name="staff-class" />
+<Picture name="org-chart-dolls" />
 
 A foreign key can refer to its own table. Bear Co.'s payroll database records each employee's manager in a ManagerID field of its Employees table, and a manager is an employee too, so ManagerID refers to Employees.EmployeeID. This is a **self-referencing** (or **recursive**) relationship. It is one-to-many inside a single table, one manager with many direct reports, and it is how databases store hierarchies: the reporting lines along which approvals are routed, or a chart of accounts in which each account rolls up to a parent account.
 
@@ -721,7 +721,7 @@ A `CHECK` tests each row on its own, and it can compare two fields of that row. 
 
 ### Entity Integrity {/* #entity-integrity */}
 
-<Picture name="bills" />
+<Picture name="twin-claim-tickets" />
 
 Every table has a primary key, and no primary key value is NULL or duplicated, so every record can be identified without ambiguity. Without it, two invoices could both be numbered 5003: a payment applied to "invoice 5003" could clear the wrong one, a sales total could count one of them twice, and an auditor selecting 5003 for testing would not know which document to ask for. With the key declared, the database rejects the second one. (This is SQLite's message; other products word it differently.)
 
@@ -968,7 +968,7 @@ timeline 0..12
 
 ### Domain Integrity {/* #domain-integrity */}
 
-<Picture name="form" />
+<Picture name="shape-sorter" />
 
 Every value must belong to its field's **domain**: the values that make sense for it, defined by data type, size, format, allowed values or range, and whether it may be empty. Beyond the data type, two constraints apply the rule. `NOT NULL` requires a value; an invoice with no date cannot be assigned to a period and escapes every cutoff test. `CHECK` tests each value against a condition, such as `CHECK (Amount > 0)` or `CHECK (Status IN ('Open', 'Paid', 'Disputed'))`. Without the status check, a clerk can type "Pd," and the invoice drops out of every report that filters on the recognized statuses.
 
@@ -1414,7 +1414,7 @@ table Orders from | Screen | Foreign key
 
 ## The Data Dictionary {/* #the-data-dictionary */}
 
-<Picture name="law-books" />
+<Picture name="dictionary-of-fields" />
 
 A **data dictionary** is a catalog of **metadata**, or data about the data: for every table and field, what it means, how it is stored, what values it may hold, and who is responsible for it. It lets someone who did not design the database read it correctly. For an examiner it is also the standard: it states what the database is *supposed* to enforce, so both the schema and the data are tested against it.
 
@@ -1538,14 +1538,14 @@ id: FIG-ISC-00042
 # Compare three sources two at a time
 text: The three comparisons an examiner makes, and the kind of problem each finds. The dictionary against the schema finds a rule nobody enforces. The dictionary against the data finds a value the rules forbid. The schema against the data finds a constraint that was switched off.
 svg h=240
-<picture name="catalog" x="66" y="118" width="118" height="118" /><path d="M138 62H188" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="code-screen" x="260" y="118" width="118" height="118" /><text x="0" y="186" font-weight="500">Dictionary and schema</text><text x="0" y="234" class="ax">A rule nobody enforces</text>
+<picture name="catalog" x="66" y="118" width="118" height="118" /><path d="M138 62H188" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="star-schema-model" x="260" y="118" width="118" height="118" /><text x="0" y="186" font-weight="500">Dictionary and schema</text><text x="0" y="234" class="ax">A rule nobody enforces</text>
 <picture name="catalog" x="656" y="118" width="118" height="118" /><path d="M728 62H778" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="850" y="118" width="118" height="118" /><text x="590" y="186" font-weight="500">Dictionary and data</text><text x="590" y="234" class="ax">A value the rules forbid</text>
-<picture name="code-screen" x="1246" y="118" width="118" height="118" /><path d="M1318 62H1368" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="1440" y="118" width="118" height="118" /><text x="1180" y="186" font-weight="500">Schema and data</text><text x="1180" y="234" class="ax">A constraint switched off</text>
+<picture name="star-schema-model" x="1246" y="118" width="118" height="118" /><path d="M1318 62H1368" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="1440" y="118" width="118" height="118" /><text x="1180" y="186" font-weight="500">Schema and data</text><text x="1180" y="234" class="ax">A constraint switched off</text>
 [phone]
 svg h=460 w=760
-<picture name="catalog" x="54" y="112" width="104" height="104" /><path d="M112 62H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="code-screen" x="200" y="112" width="104" height="104" /><text x="280" y="54" font-weight="500">Dictionary and schema</text><text x="280" y="102" class="ax">A rule nobody enforces</text>
+<picture name="catalog" x="54" y="112" width="104" height="104" /><path d="M112 62H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="star-schema-model" x="200" y="112" width="104" height="104" /><text x="280" y="54" font-weight="500">Dictionary and schema</text><text x="280" y="102" class="ax">A rule nobody enforces</text>
 <picture name="catalog" x="54" y="284" width="104" height="104" /><path d="M112 234H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="200" y="284" width="104" height="104" /><text x="280" y="226" font-weight="500">Dictionary and data</text><text x="280" y="274" class="ax">A value the rules forbid</text>
-<picture name="code-screen" x="54" y="456" width="104" height="104" /><path d="M112 406H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="200" y="456" width="104" height="104" /><text x="280" y="398" font-weight="500">Schema and data</text><text x="280" y="446" class="ax">A constraint switched off</text>
+<picture name="star-schema-model" x="54" y="456" width="104" height="104" /><path d="M112 406H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="200" y="456" width="104" height="104" /><text x="280" y="398" font-weight="500">Schema and data</text><text x="280" y="446" class="ax">A constraint switched off</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00184">

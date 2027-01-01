@@ -5,7 +5,7 @@ description: "Testing SOC 2 controls: design, operation, deviations, sample size
 
 # Evaluating SOC 2® Controls
 
-<Picture name="soc-trust-boundary" />
+<Picture name="good-plan-good-work" />
 
 A SOC 2® report is only as good as the service auditor's judgment about each control in it. For every control the service auditor asks two questions: would the control, working as described, meet the Trust Services criterion it addresses, and did it actually work that way all period? A wrong answer misleads every customer who reads the report. Calling a missing control a "deviation" understates the problem, and treating one late ticket as a failed control overstates it.
 
@@ -167,7 +167,7 @@ id: FIG-ISC-00144
 # Too weak by design, or a slip in use
 text: Three findings to sort. A monthly review of user lists could never remove access within 24 hours, even done perfectly, so it is a design deficiency. A system that disables accounts within 24 hours, and missed 3 of them, is an operating deviation. Data kept under an approved legal hold is neither, because the control provides for it.
 cards h=220
-- ![calendar] A monthly review ;; Can never remove access // in 24 hours, as promised: // __design deficiency__
+- ![access-list-review] A monthly review ;; Can never remove access // in 24 hours, as promised: // __design deficiency__
 - ![zero-trust-keycard] An automatic shutoff ;; Works in 24 hours, but // missed 3 accounts: // __operating deviation__
 - ![locked-files] A legal hold ;; Data kept as the control // provides: neither
 ```
@@ -283,7 +283,7 @@ fork
 
 ## Investigating Deviations {/* #investigating-deviations */}
 
-<Picture name="search" />
+<Picture name="why-did-it-fail" />
 
 The attestation standards for SOC engagements set out the steps, and the SOC 2® guide applies the same approach. The service auditor investigates the **nature and cause** of every deviation and then decides whether the deviations are within the expected rate and acceptable (the control **operated effectively**), whether **more testing** of the control or of other controls is needed, or whether the control **did not operate effectively**. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks that the description is misstated and that controls were not suitably designed or did not operate effectively. Four questions guide the investigation.
 
@@ -310,7 +310,7 @@ The service auditor investigates the nature and cause of every deviation. When t
 
 ### Isolated or Systematic {/* #isolated-or-systematic */}
 
-<Picture name="dominoes" />
+<Picture name="one-bad-apple" />
 
 An **isolated** deviation has a one-time cause, such as a ticket closed by mistake; extending the sample and finding nothing more helps confirm it. A **systematic** deviation has a cause that affects every item it touches, such as a broken interface. More sampling adds little, so the service auditor identifies every affected item instead. Deviations that cluster in one month, location, or employee point to a systematic cause.
 
@@ -597,7 +597,7 @@ small Chance of a clean sample if the review fails 10% of the time
 
 ### Testing Automated Controls {/* #testing-automated-controls */}
 
-<Picture name="factory-machine" />
+<Picture name="test-once-machine" />
 
 An automated control, such as a setting that rejects short passwords or a job that disables accounts when HR records a termination, does the same thing every time until someone changes it. So instead of drawing a sample, the service auditor tests it once for each condition it is meant to handle (a password one character too short is rejected; a recorded termination leads to a disabled account), often called a test of one. That single test speaks for the whole period only if the general IT controls around the automated control operated effectively all period: changes to its settings or code were authorized, tested, and approved (CC8.1), and only authorized people could make them (the logical access criteria in CC6).
 
@@ -656,7 +656,7 @@ An automated control is tested once for each condition it is meant to handle, of
 
 ### Is the Population Complete? {/* #is-the-population-complete */}
 
-<Picture name="lost-records" />
+<Picture name="missing-names-in-list" />
 
 A sample can speak only for the population it was drawn from. If the list of terminations, changes, or tickets leaves some out, the missing items never had a chance of being selected, and a clean sample says nothing about them. So before selecting anything, the service auditor evaluates whether the population is complete and accurate. The list is information produced by the service organization, and the service auditor obtains evidence about its reliability: it checks the period and filters of the query or report that produced the list, and compares the list with an independent source. Tracing items from the independent source into the list is what tests completeness. Case 3 in [SOC 2® Control Cases](./soc-2-control-cases.md#case-3-security) does this by agreeing the count of terminations in the HR system to payroll records.
 
@@ -872,7 +872,7 @@ Operating deviations that leave a criterion unmet modify only the opinion on ope
 
 ### Using Internal Audit's Work {/* #using-internal-audits-work */}
 
-<Picture name="team" />
+<Picture name="borrowed-helpers" />
 
 Many service organizations have an internal audit function that tests controls during the year. The service auditor may use that work as evidence about operating effectiveness, but only after evaluating three things: the function's objectivity (its place in the organization and the policies that keep it apart from the operations it tests, such as reporting to the audit committee rather than to the managers whose controls it tests), its competence, and whether it applies a systematic and disciplined approach, including quality control. The more judgment a test calls for, or the higher the risk, the less the service auditor uses internal audit's work and the more it does itself. Before using the work, the service auditor tests it, for example by reperforming some of the items internal audit tested.
 
@@ -985,7 +985,7 @@ A described control that was never put in place is not a deviation. The descript
 
 ### Deviations at an Included Subservice Organization {/* #deviations-at-an-included-subservice-organization */}
 
-<Picture name="data-center" />
+<Picture name="supplier-room-opened" />
 
 The carve-out trap has a mirror image. Under the inclusive method, the subservice organization's relevant controls are part of the description, its management provides its own written assertion, and the service auditor tests its controls along with the service organization's. A failure at the subservice organization is then a deviation within the examination, not something outside it. The service auditor investigates its nature and cause, decides whether it is isolated or systematic, evaluates it with all the other controls that address the criterion, wherever they are performed, and reports it in the results like any other deviation. If the criterion is not met because of it, the opinion is modified just as it would be for a failure at the service organization itself.
 

@@ -40,7 +40,7 @@ Credit policy has four parts: credit standards (who gets credit), credit terms (
 
 ### Analyzing a Change in Credit Policy {/* #analyzing-a-change-in-credit-policy */}
 
-<Picture name="scale" />
+<Picture name="easier-credit" />
 
 A credit policy change is worth making only if the profit it adds exceeds the costs it adds. The analysis has up to five lines:
 
@@ -354,7 +354,7 @@ stack max=60 At the year's average of $20,000 a day
 
 ## Managing Inventory {/* #managing-inventory */}
 
-<Picture name="warehouse" />
+<Picture name="slow-moving-stock" />
 
 Inventory is often the largest and slowest current asset, as it is for Panda. Holding more avoids stockouts and lets the company order in efficient quantities; holding less frees cash and cuts storage, insurance, and obsolescence costs. Three tools manage that balance.
 
@@ -590,7 +590,7 @@ timeline 0..8
 
 **Just-in-time (JIT)** inventory aims to receive goods only as they are needed, so very little is held. It needs reliable suppliers, predictable demand, short lead times, and close information sharing, and it trades lower holding costs for higher ordering costs and more exposure to supply disruptions.
 
-<Picture name="delivery-truck" />
+<Picture name="daily-small-deliveries" />
 
 Panda's main suppliers offer to move to frequent small deliveries. Average inventory would fall by \$2,100,000, cutting DIO from 90 days to 60. Suppliers would raise prices by 0.5%, deliveries and ordering would cost \$60,000 more a year, and Panda expects \$100,000 a year of added stockout costs.
 

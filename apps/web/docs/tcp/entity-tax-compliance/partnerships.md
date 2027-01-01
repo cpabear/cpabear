@@ -5,7 +5,7 @@ description: "A partner's basis, partnership elections, partner transactions, an
 
 # Partnerships
 
-<Picture name="partners" />
+<Picture name="bakery-partners-split" />
 
 A partnership pays no income tax. It files Form 1065 as an information return and passes its income, deductions, and credits through to the partners on Schedule K-1, and the partners pay the tax. REG covers that framework. TCP tests the record keeping that makes it work: each partner's basis and how contributions, debt, and distributions change it; the elections a partnership makes; transactions between a partner and the partnership; and what happens when an interest is sold. These are the calculations a preparer or reviewer of a partnership return makes, and this chapter takes them in that order.
 
@@ -78,6 +78,8 @@ Contributing property to a partnership in exchange for an interest is generally 
 | **Partner's outside basis** | Basis of property and cash contributed - liabilities the partnership assumes from the partner + the partner's share of all partnership liabilities |
 | **Partnership's inside basis** | **Carryover** basis from the partner |
 | **Holding period** | The partnership tacks the partner's holding period for capital and §1231 assets |
+
+<Picture name="mortgaged-land-into-partnership" />
 
 Contributing mortgaged property has two effects at once. The partner is relieved of the whole debt, which is treated as a cash distribution, and the partner picks up a share of the same debt as a partnership liability, which is treated as a cash contribution. Only the net relief reduces basis. If the net relief exceeds the partner's basis, the excess is gain.
 
@@ -164,7 +166,7 @@ stack max=80000 The gain: $40,000
 
 ### Partnership Liabilities and Partner Loans {/* #partnership-liabilities-and-partner-loans */}
 
-<Picture name="loan" />
+<Picture name="partners-share-the-load" />
 
 A partner's outside basis includes a share of the partnership's debts. This is the main reason partners can often deduct more loss than S corporation shareholders. How a debt is shared depends on who bears the risk of repaying it:
 
@@ -192,7 +194,7 @@ text: Which partner's outside basis each of Grizzly's three loans raises. The re
 cards h=220
 - ![bank] The bank's loan ;; All $100,000 // to Jamie
 - ![deed] The mortgage ;; $100,000 to each // of the partners
-- ![friend-loan] Sarah's own loan ;; __All $40,000__ // to Sarah
+- ![own-money-on-the-table] Sarah's own loan ;; __All $40,000__ // to Sarah
 ```
 
 <MultipleChoice id="MCQ-TCP-00358">
@@ -329,7 +331,7 @@ When a partnership interest changes hands, the buyer's outside basis reflects th
 
 Once made, the election applies to all later transfers and distributions until the IRS consents to revoke it. Even without an election, the adjustment is **mandatory** when the partnership has a **substantial built-in loss** at the time of a transfer or a **substantial basis reduction** on a distribution. The §743(b) calculation appears under Ownership Changes below.
 
-<Picture name="share-drop" />
+<Picture name="sunken-building" />
 
 A built-in loss is substantial if it meets either of two tests:
 
@@ -389,7 +391,7 @@ A partnership may elect out of the centralized audit regime, one year at a time 
 
 #### Organization and Syndication Costs {/* #organization-and-syndication-costs */}
 
-<Picture name="signing" />
+<Picture name="founding-lunch" />
 
 A new partnership spends money to come into existence and, often, to raise its capital, and §709 treats the two kinds of cost differently. **Organization costs** are the costs of creating the partnership: legal fees for drafting the partnership agreement, accounting fees for setting up its books, and state filing fees. The partnership may deduct up to \$5,000 of them in the year it begins business, reduced dollar for dollar by the amount by which the total exceeds \$50,000, and amortize the rest evenly over 180 months, starting with the month it begins business. It is treated as making this election unless it chooses on a timely return to capitalize the costs instead. **Syndication costs** are the costs of selling interests in the partnership, such as brokers' commissions, registration fees, and the cost of printing an offering memorandum. They are neither deducted nor amortized.
 
@@ -446,7 +448,7 @@ A partner who works for the partnership can be paid in two ways, and the differe
 
 > **Example:** Dana, a partner in Kodiak Partners, is a lawyer. If the partnership agreement pays her \$80,000 a year for managing the partnership's legal affairs, that is a guaranteed payment: ordinary income to Dana, deductible by Kodiak, and subject to self-employment tax. If she instead handles a separate lawsuit for Kodiak under an engagement letter, on the same terms she offers her other clients, the fee is a §707(a) payment. Dana reports it with the rest of her law practice's income (where self-employment tax applies, as it would for any client), and Kodiak deducts it when its accounting method allows.
 
-<Picture name="two-partners" />
+<Picture name="paid-first-then-split" />
 
 Because the partnership deducts a guaranteed payment, the partners' distributive shares are figured after it, and the payment can turn a profit into a loss that every partner shares. Suppose Dana is a 30% partner, her guaranteed payment is \$80,000, and Kodiak earns \$60,000 before deducting it. Kodiak has a \$20,000 ordinary loss, of which Dana's share is \$6,000, so her net ordinary income from Kodiak is \$80,000 - \$6,000 = **\$74,000**. The other partners deduct the remaining \$14,000 of the loss.
 
@@ -787,7 +789,7 @@ stack max=80000 Alex's outside basis: $80,000
 
 #### Allocating Basis Among Several Properties {/* #allocating-basis-among-several-properties */}
 
-<Picture name="farmland" />
+<Picture name="basis-poured-into-plots" />
 
 When a partner receives several properties other than cash, unrealized receivables, and inventory, the basis left for them may differ from the partnership's total basis in them. Section 732(c) spreads the difference. Each property first takes the partnership's basis in it, and then:
 
@@ -954,7 +956,7 @@ With no agreement to prorate, the interim closing method applies. Sam is allocat
 
 #### A New Partner's Share of the Year {/* #a-new-partners-share-of-the-year */}
 
-<Picture name="handshake" />
+<Picture name="newcomer-midyear" />
 
 The same allocation rules apply when the partnership admits a new partner during the year, whether the newcomer buys in by contributing cash or property or receives an interest for services. Under §706(d), each partner's share of the year's items must take into account the partner's varying interest during the year, using an interim closing of the books or, if the partners agree, proration by day. A new partner therefore shares only in income and loss after joining. An agreement that gives a newcomer a full year's share of a loss incurred mostly before the partner joined is a **retroactive allocation**, and it is not respected for tax purposes, even though the partners agree to it.
 

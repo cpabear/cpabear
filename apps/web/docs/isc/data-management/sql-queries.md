@@ -5,7 +5,7 @@ description: "SQL for the CPA exam, from the very basics: SELECT, WHERE, GROUP B
 
 # SQL Queries
 
-<Picture name="typing" />
+<Picture name="asking-the-shelf" />
 
 Most audit data sets start life as a query. A list of journal entries to test, an aged receivables report, a file of vendor payments to scan for duplicates: someone wrote a few lines of **Structured Query Language (SQL)** to pull each one from a database. If the query asks for the wrong rows, the data set is wrong, and every procedure performed on it inherits the error without anyone noticing. A query that silently drops 3% of the population looks exactly like one that does not.
 
@@ -1189,7 +1189,7 @@ table Test | Customers
 - `WHERE CreditLimit = NULL` returns **nothing**. A control test written this way to find customers without a credit limit would report no exceptions and look clean.
 - `WHERE CreditLimit IS NULL` is the correct test; it returns Sun Bear Sporting. Its opposite is `IS NOT NULL`.
 
-<Picture name="form" />
+<Picture name="blank-box-on-form" />
 
 The same logic catches `<>`. If some invoices had no Status recorded, `WHERE Status <> 'Paid'` would skip them, because NULL is not known to be different from 'Paid'. When a column can be empty, ask what the query does with the empty rows.
 

@@ -217,7 +217,7 @@ $$
 k_p = \frac{D_p}{P_p}
 $$
 
-<Picture name="shares" />
+<Picture name="preferred-first" />
 
 $D_p$ is the annual preferred dividend and $P_p$ is the net issuance price. Preferred dividends are **not** tax-deductible, so there is no tax adjustment. A preferred share that pays \$7 a year and nets the company \$100 costs \$7 ÷ \$100 = 7%.
 
@@ -641,7 +641,7 @@ Lenders protect themselves with **covenants**: contractual promises the borrower
 | Interest | \$240,000 + \$140,000 = \$380,000 | \$240,000 + \$70,000 = \$310,000 |
 | Times interest earned | \$1,300,000 ÷ \$380,000 = 3.4x | \$1,300,000 ÷ \$310,000 = 4.2x |
 
-<Picture name="banker" />
+<Picture name="covenant-tripwire" />
 
 All-debt financing leaves debt-to-equity right at the limit and pushes interest coverage below 4.0x, a covenant breach. The mixed plan keeps both ratios inside the limits, at the cost of some dilution. Kodiak could also ask the lender to amend the covenant before it borrows.
 
@@ -712,6 +712,8 @@ When a company needs capital, management compares the alternatives against its t
 | Risk | Increases financial risk | Decreases financial risk | No added risk |
 | Covenants | May add or tighten restrictions | Generally improves covenant ratios | No effect |
 | EPS | Increases EPS if earnings on the funds exceed the cost of debt | Lowers EPS through more shares | No new shares |
+
+<Picture name="convertible-pod" />
 
 **Convertible securities** sit between the two. Convertible bonds or convertible preferred stock carry a lower coupon than straight debt because investors accept less current income in exchange for the chance to convert into common stock. The company gets cheaper financing now, at the risk of dilution later. They appeal to management that expects the stock price to rise.
 
@@ -960,7 +962,7 @@ small For one more dollar of debt
 
 ### The Pecking Order Theory {/* #the-pecking-order-theory */}
 
-<Picture name="piggybank" />
+<Picture name="own-pocket-first" />
 
 The trade-off theory predicts that each company aims at a target mix of debt and equity. The **pecking order theory** offers a different account of how companies actually raise money, starting from the fact that managers know more about the company's prospects than outside investors do. Investors know this too, so they read a new stock issue as a sign that managers think the shares are overpriced, and the stock price tends to fall when an issue is announced. Borrowing sends a much weaker signal, and spending retained earnings sends none.
 

@@ -183,7 +183,7 @@ Two questions sort a finding: does it affect a control, and would the control as
 
 #### Compensating Controls {/* #compensating-controls */}
 
-<Picture name="alarm-watch" />
+<Picture name="safety-net-below" />
 
 Before deciding how much a control gap or deviation matters, look for a **compensating control**: another control that addresses the same risk, often a detective one later in the process. A compensating control does not erase the finding. The gap or deviation is still recorded and still fixed, but the risk it leaves is lower, because an error or fraud that gets past the weakness would probably be caught elsewhere.
 
@@ -269,7 +269,7 @@ A walkthrough shows how a process works and whether a control has been implement
 
 A walkthrough traces one transaction down each path; **process mining** looks at every transaction. Process mining software reads the **event log** that an ERP system writes as it works and rebuilds the process from it. Each event needs three fields: a **case ID** that ties the event to one transaction (an invoice number, say), the **activity** performed (invoice recorded, invoice matched, invoice approved, payment released), and a **timestamp**. Most logs also carry the user ID that performed the activity, which shows who did each step.
 
-<Picture name="dashboard-inspector" />
+<Picture name="process-mining-tunnels" />
 
 From those fields the software **discovers** the process as it actually ran: a map of every path the cases took, how many cases took each one, and how long they waited between steps. **Conformance checking** then compares each case with the documented process and lists every case that departed from it, such as invoices paid without a match, payments released before approval, or invoices approved by the user who entered them. Where a walkthrough of Polar Inc.'s accounts payable found one large invoice released by a clerk, conformance checking of a year's events would list every such invoice, with the user who released it.
 
@@ -313,7 +313,7 @@ A walkthrough traces one transaction down each path and shows how people work an
 
 ## Choosing Improvements {/* #choosing-improvements */}
 
-<Picture name="signpost" />
+<Picture name="remove-a-step" />
 
 Once the problems are known, the Application task asks what to change. Consider the options roughly in this order:
 
@@ -380,7 +380,7 @@ RPA bots perform repetitive, rule-based tasks through screens and files the way 
 
 ### Comparing Costs and Benefits {/* #comparing-costs-and-benefits */}
 
-<Picture name="calculator-tape" />
+<Picture name="keying-hours-cost" />
 
 Suppose Polar Inc. wants to cut the cost of entering and matching its 18,000 invoices a year. Done by hand as documented, entry takes 5 minutes an invoice and the match 6 more: 3,300 hours a year, or \$132,000 at \$40 an hour. Three options are on the table:
 
@@ -481,7 +481,7 @@ chart h=520 x=0..3 y=-100000..150000:50000 $ right=30 xt="0 Start, 3 Year 3"
 
 #### Benefits Beyond Clerk Time {/* #benefits-beyond-clerk-time */}
 
-<Picture name="calendar" />
+<Picture name="early-discount-saved" />
 
 The comparison above counts only clerk hours and fees, but a faster, better-controlled process often brings other benefits that can be measured. The largest is often **early-payment discounts**. Terms of 2/10, net 30 offer a 2% discount for paying within 10 days of the invoice date instead of 30, so an invoice that takes two weeks to approve loses the discount. Others are duplicate and erroneous payments avoided, late-payment fees no longer charged, and staff time freed for other work, though saved hours become a cash saving only if the work, or the cost of the staff, actually goes away.
 
@@ -515,7 +515,7 @@ Three years of \$107,000 is \$321,000; less the \$25,000 setup cost, the 3-year 
 
 ### Blocking and Warning Controls {/* #blocking-and-warning-controls */}
 
-<Picture name="cicd-release-gate" />
+<Picture name="barrier-or-bump" />
 
 Configuring a control in the ERP system raises a design choice: should the system **block** the transaction or only **warn** the user? A blocking control, often called a hard stop, will not let the transaction go on until the condition is met, such as refusing to release an invoice over \$10,000 until the manager's approval is recorded. A warning control, or soft stop, shows a message that the user can acknowledge before carrying on, such as a notice that an invoice's vendor, amount, and date match an invoice already recorded.
 
@@ -526,11 +526,11 @@ id: FIG-ISC-00075
 # A warning is only as strong as the review behind it
 text: Two designs for a control in the ERP system. A block, or hard stop, makes the release wait until the manager approves. A warning, or soft stop, lets the clerk go on anyway, so the override has to be logged, and someone else has to review the log.
 svg h=592
-<text x="0" y="136" font-weight="500">Block</text><text x="0" y="184" class="ax">A hard stop</text><picture name="clerk" x="600" y="154" width="140" height="140" /><text x="600" y="212" text-anchor="middle">Clerk</text><picture name="padlock" x="1040" y="154" width="140" height="140" /><text x="1040" y="212" text-anchor="middle">The release waits</text><picture name="boss" x="1480" y="154" width="140" height="140" /><text x="1480" y="212" text-anchor="middle">The manager approves</text><road y="122" from="710" to="930" /><road y="122" from="1150" to="1370" />
+<text x="0" y="136" font-weight="500">Block</text><text x="0" y="184" class="ax">A hard stop</text><picture name="clerk" x="600" y="154" width="140" height="140" /><text x="600" y="212" text-anchor="middle">Clerk</text><picture name="closed-door" x="1040" y="154" width="140" height="140" /><text x="1040" y="212" text-anchor="middle">The release waits</text><picture name="boss" x="1480" y="154" width="140" height="140" /><text x="1480" y="212" text-anchor="middle">The manager approves</text><road y="122" from="710" to="930" /><road y="122" from="1150" to="1370" />
 <text x="0" y="452" font-weight="500">Warning</text><text x="0" y="500" class="ax">A soft stop</text><picture name="clerk" x="600" y="470" width="140" height="140" /><text x="600" y="528" text-anchor="middle">Clerk goes on anyway</text><picture name="logbook" x="1040" y="470" width="140" height="140" /><text x="1040" y="528" text-anchor="middle">The override is logged</text><picture name="second-partner-review" x="1480" y="470" width="140" height="140" /><text x="1480" y="528" text-anchor="middle"><tspan x="1480">Someone else</tspan><tspan x="1480" dy="46">reviews the log</tspan></text><road y="438" from="710" to="930" /><road y="438" from="1150" to="1370" />
 [phone]
 svg h=660 w=760
-<text x="0" y="36" font-weight="500">Block, a hard stop</text><picture name="clerk" x="90" y="206" width="130" height="130" /><text x="90" y="254" text-anchor="middle" class="sm">Clerk</text><picture name="padlock" x="370" y="206" width="130" height="130" /><text x="370" y="254" text-anchor="middle" class="sm"><tspan x="370">The release</tspan><tspan x="370" dy="42">waits</tspan></text><picture name="boss" x="650" y="206" width="130" height="130" /><text x="650" y="254" text-anchor="middle" class="sm"><tspan x="650">The manager</tspan><tspan x="650" dy="42">approves</tspan></text><road y="176" from="172" to="288" /><road y="176" from="452" to="568" />
+<text x="0" y="36" font-weight="500">Block, a hard stop</text><picture name="clerk" x="90" y="206" width="130" height="130" /><text x="90" y="254" text-anchor="middle" class="sm">Clerk</text><picture name="closed-door" x="370" y="206" width="130" height="130" /><text x="370" y="254" text-anchor="middle" class="sm"><tspan x="370">The release</tspan><tspan x="370" dy="42">waits</tspan></text><picture name="boss" x="650" y="206" width="130" height="130" /><text x="650" y="254" text-anchor="middle" class="sm"><tspan x="650">The manager</tspan><tspan x="650" dy="42">approves</tspan></text><road y="176" from="172" to="288" /><road y="176" from="452" to="568" />
 <text x="0" y="386" font-weight="500">Warning, a soft stop</text><picture name="clerk" x="90" y="556" width="130" height="130" /><text x="90" y="604" text-anchor="middle" class="sm"><tspan x="90">Clerk goes</tspan><tspan x="90" dy="42">on anyway</tspan></text><picture name="logbook" x="370" y="556" width="130" height="130" /><text x="370" y="604" text-anchor="middle" class="sm"><tspan x="370">The override</tspan><tspan x="370" dy="42">is logged</tspan></text><picture name="second-partner-review" x="650" y="556" width="130" height="130" /><text x="650" y="604" text-anchor="middle" class="sm"><tspan x="650">Someone else</tspan><tspan x="650" dy="42">reviews it</tspan></text><road y="526" from="172" to="288" /><road y="526" from="452" to="568" />
 ```
 
@@ -636,7 +636,7 @@ A flowchart follows each transaction: its documents, inputs, processing, decisio
 
 ### The Walkthrough Notes {/* #the-walkthrough-notes */}
 
-<Picture name="audit" />
+<Picture name="clerk-private-list" />
 
 The team traced a \$14,600 invoice from Ursa Packaging LLC and a \$1,250 invoice from Kodiak Freight on November 17-19, 2026:
 
@@ -789,7 +789,7 @@ flowchart TB
     style APR fill:transparent
 ```
 
-<Picture name="conveyor" />
+<Picture name="straight-through-invoice" />
 
 Compare it with the documented flowchart. The manual input symbol is gone, because invoice data is captured once. The match has moved from the clerk's lane to the ERP lane and covers every invoice, leaving the clerk only the exceptions. Approvals stay in the system, and the check has become an ACH file approved by a second person at the bank. The vendor master stays in Purchasing, as designed; the ERP roles now enforce it.
 

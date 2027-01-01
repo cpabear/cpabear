@@ -372,7 +372,7 @@ stack max=220000 What the query returns: __$220,000__
 
 ### Left Joins and Finding Unmatched Records {/* #left-joins-and-finding-unmatched-records */}
 
-<Picture name="search" />
+<Picture name="odd-socks" />
 
 A **left join** (`LEFT JOIN`, also called a left outer join) returns **every** row from the first (left) table, matched where possible, with NULLs where the second table has no match. Changing the join type in the query above returns all six open invoices, with invoice 5007 showing a NULL customer name.
 
@@ -898,7 +898,7 @@ What does the query return?
 
 #### Subqueries That Return One Value {/* #subqueries-that-return-one-value */}
 
-<Picture name="calculator-tape" />
+<Picture name="above-the-average-line" />
 
 A subquery can also return a single value, which the outer query uses as if it had been typed into the condition. This is how a query compares each row with a total or an average, which `WHERE` cannot do on its own:
 
@@ -1181,7 +1181,7 @@ What does the query return?
 
 ## String Functions {/* #string-functions */}
 
-<Picture name="typing" />
+<Picture name="messy-to-clean-text" />
 
 Text fields are where data from different people and systems disagrees: extra spaces, inconsistent capitals, dashes in some ID numbers and not others. **String functions** clean or take apart text so that values that mean the same thing compare as equal.
 
@@ -1471,7 +1471,7 @@ UPDATE Customers SET CreditLimit = 75000 WHERE CustomerID = 102;  -- changes Gri
 UPDATE Customers SET CreditLimit = 75000;                         -- changes every customer
 ```
 
-<Picture name="zero-trust-keycard" />
+<Picture name="one-switch-all-lights" />
 
 The second statement differs only by a missing clause, and it raises every customer's credit limit. That is one reason only database administrators, working under change control, should be able to run data changes directly in production, and why the database log should record who did.
 

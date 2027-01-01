@@ -9,7 +9,7 @@ description: "FSAs, HSAs, itemized deductions after OBBBA, noncash gifts, and es
 
 [Equity Compensation, AMT, and Special Income Rules](./individual-compliance-and-tax-planning.md) covered the income items that make an individual return nonroutine. This chapter turns to the planning tools a client can still use before year end, which the blueprint asks you to apply in planning scenarios. The tools interact with those income items: an incentive stock option exercise can create AMT that the estimated payments must cover, and foreign earned income excluded from AGI still counts toward the phase-outs of the temporary deductions.
 
-<Picture name="tax-return" />
+<Picture name="pretax-pharmacy" />
 
 The chapter starts with flexible spending accounts (FSAs) and health savings accounts (HSAs), which pay medical and dependent care costs with pretax dollars. It then covers deductions under the **One Big Beautiful Bill Act** (OBBBA, P.L. 119-21), enacted July 4, 2025: the temporary deductions for 2025 through 2028, the itemized deductions, and the choice between itemizing and the standard deduction. Estimated tax payments, which keep a client clear of the underpayment penalty, and gifts of property to charity come next. A short closing section points to the two year-end planning chapters that put these tools to work.
 
@@ -23,7 +23,7 @@ Both accounts let a client pay medical costs with pretax dollars. When contribut
 
 ### Flexible Spending Accounts {/* #flexible-spending-accounts */}
 
-<Picture name="coin-jar" />
+<Picture name="use-it-or-lose-it" />
 
 A **health FSA** is funded by salary reduction up to an indexed limit (\$3,400 for 2026 and \$3,500 for 2027). The full annual election is available from the first day of the plan year. Unspent amounts are generally forfeited at year end, although a plan may allow a limited carryover or a grace period of up to two and a half months.
 
@@ -396,7 +396,7 @@ timeline 720..817
 
 ### Standard Deduction or Itemize: Bunching {/* #standard-deduction-or-itemize-bunching */}
 
-<Picture name="donation-jar" />
+<Picture name="two-gifts-in-one-year" />
 
 Most taxpayers take the standard deduction, so the planning question is whether shifting deductible payments can push one year over the line. **Bunching** concentrates two or more years of discretionary deductions, usually charitable gifts, into one year so the taxpayer itemizes that year and takes the standard deduction in the others. Two OBBBA changes affect the math. The 0.5% floor trims the charitable deduction in each itemizing year, and starting in 2026 non-itemizers can deduct up to **\$1,000 (\$2,000 MFJ)** of cash gifts to public charities (not donor-advised funds) on top of the standard deduction.
 
@@ -445,7 +445,7 @@ table | Give each year | Use the fund
 
 Wages come with withholding; investment income, self-employment income, and gains usually do not. An individual whose withholding falls short must make quarterly estimated payments or owe an **underpayment penalty** under §6654, which works like interest on each late installment.
 
-<Picture name="four-envelopes" />
+<Picture name="pay-as-you-earn-drip" />
 
 No penalty applies if the tax due after withholding is less than \$1,000. Otherwise, the taxpayer must pay, through withholding and estimates, the **required annual payment**, which is the **lesser of**:
 
@@ -563,7 +563,7 @@ The required annual payment is the lesser of 90% × \$100,000 = \$90,000 or 110%
 
 ## Charitable Contributions of Noncash Property {/* #charitable-contributions-of-noncash-property */}
 
-<Picture name="donation" />
+<Picture name="piano-to-the-museum" />
 
 When a client wants to give, the choice of what to give can matter as much as how much. The deduction depends on the type of property and the type of charity, and the AGI limit is lower when the deduction is measured at fair market value. For gifts to public charities:
 
@@ -576,6 +576,8 @@ When a client wants to give, the choice of what to give can matter as much as ho
 | **Tangible personal property** the charity does not use in its exempt purpose | Basis (or FMV if lower) | 50% |
 
 Gifts to private nonoperating foundations face lower limits. Deductions over a limit carry forward 5 years. Starting in 2026, the 0.5% floor applies to the year's total itemized gifts, and the 2/37 limit applies to donors whose taxable income plus itemized deductions reaches the 37% bracket. Gifts of property worth more than \$5,000 generally need a qualified appraisal.
+
+<Picture name="shares-instead-of-cash" />
 
 The blueprint asks you to pick the property that minimizes the current year's tax. Two rules drive the answer:
 
@@ -651,7 +653,7 @@ Long-term capital gain stock is deductible at FMV (\$15,000). Tangible personal 
 
 ### Bargain Sales to Charity {/* #bargain-sales-to-charity */}
 
-<Picture name="land-deal" />
+<Picture name="half-price-for-charity" />
 
 Sometimes a client wants to give appreciated property to a charity but needs some cash back, and the charity pays part of the value. A sale to a charity for less than fair market value is a **bargain sale**: part sale and part gift. The gift part is the FMV minus the amount the charity pays, and it is deductible under the rules in the table above. The sale part produces gain, but the donor cannot set the whole basis against the price. Under §1011(b), basis is split in proportion to the two parts: the basis allocated to the sale is the adjusted basis times the amount realized divided by the FMV.
 
@@ -726,7 +728,7 @@ Long-term capital gain property given to a private nonoperating foundation is de
 
 ## Year-End Tax Planning {/* #year-end-tax-planning */}
 
-<Picture name="books-close" />
+<Picture name="december-desk" />
 
 Year-end planning is where the pieces of this chapter come together: before December 31, you review a client's projected income and deductions and recommend moves such as deferring income, bunching charitable gifts, harvesting losses, and topping up retirement and health accounts. The principle is to recognize income in the year it is taxed at the lower effective rate, after phase-outs, and to take deductions in the year they save the most, while making sure the estimated tax safe harbors are met. [Year-End Tax Planning](./year-end-tax-planning.md) works through the projection and the timing rules, including scheduled changes in the law, and [Year-End Planning for Investments and Retirement](./year-end-planning-for-investments-and-retirement.md) covers investments, retirement and health accounts, estimated payments, and a full case.
 

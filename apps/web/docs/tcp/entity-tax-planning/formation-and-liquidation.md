@@ -5,7 +5,7 @@ description: "Choosing a business entity, and the tax on forming and liquidating
 
 # Formation and Liquidation of Business Entities
 
-<Picture name="signpost" />
+<Picture name="three-storefronts" />
 
 Choosing a business entity is one of the most consequential decisions a CPA helps a client make, because the choice decides how income is taxed every year and what it costs to get out. REG teaches each entity on its own. TCP asks you to put them side by side: identify the entity a set of legal characteristics describes, compute the tax cost of forming each type with noncash property, and compare the tax cost of liquidating each type. This chapter starts with the comparison framework, then works through formation and liquidation for C corporations, S corporations, and partnerships, and ends with conversions between them.
 
@@ -17,7 +17,7 @@ Two results of the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4
 
 ### Legal Characteristics {/* #legal-characteristics */}
 
-<Picture name="client-visit" />
+<Picture name="founder-interview" />
 
 The exam may describe an entity and ask what it is, or describe a client and ask which entity fits. Start with these tax differences. For the state-law side (how each entity is formed, who manages it, and who is personally liable), including limited liability partnerships, see the comparison table in [Business Structures](../../reg/business-law/business-structures.md#comparison-of-business-structures).
 
@@ -62,7 +62,7 @@ small The built-in gains tax is one of the few that it can owe.
 
 ### The Annual Tax Comparison {/* #the-annual-tax-comparison */}
 
-<Picture name="calculator-tape" />
+<Picture name="three-tax-jars" />
 
 The heart of the decision is a schedule that compares the total tax on the same income under each structure. With a 21% corporate rate and a 23.8% maximum rate on dividends (20% plus the 3.8% net investment income tax), a C corporation that distributes everything costs more than a pass-through whose owner gets the full QBI deduction:
 
@@ -161,7 +161,7 @@ small With no QBI deduction, Kim pays 37% of the whole $500,000.
 
 The comparisons above ignore payroll and self-employment taxes, but for owners who work in the business, those taxes often decide between an S corporation and a partnership or sole proprietorship. An owner who works in a partnership, or who runs the business alone through an LLC with no election, pays self-employment tax on net earnings from self-employment, which are 92.35% of the owner's share of the profit. The rate is 15.3% (12.4% for Social Security and 2.9% for Medicare) up to the Social Security wage base and 2.9% above it. An owner who works for an S corporation pays payroll tax only on salary: 7.65% withheld from the salary and another 7.65% paid by the corporation, also 15.3% up to the wage base. The profit left after the salary passes through to the owner free of both taxes.
 
-<Picture name="pay-stubs" />
+<Picture name="owner-works-the-oven" />
 
 The catch is that the salary must be reasonable for the work the owner does. If an S corporation pays its working owner little or nothing and distributes the profit instead, the IRS can treat the distributions as wages. In either form, part of these taxes is deductible for income tax purposes, and high earners also owe the 0.9% additional Medicare tax.
 
@@ -355,7 +355,7 @@ When a disregarded entity elects to be taxed as a corporation, its owner is trea
 
 ### C Corporation (§351) {/* #c-corporation-351 */}
 
-<Picture name="section-351-control" />
+<Picture name="four-of-five-blocks" />
 
 A transfer of property for stock is tax-free under **§351** if the transferors are in **control** immediately afterward: at least 80% of the voting power and at least 80% of the shares of each other class of stock.
 
@@ -409,7 +409,7 @@ Riley owns all of Polar's stock after the transfer, so §351 applies. Normally a
 
 #### Transfers to an Existing Corporation {/* #transfers-to-an-existing-corporation */}
 
-<Picture name="unequal-shares" />
+<Picture name="new-investor-alone" />
 
 Section 351 is not limited to new corporations. It applies whenever property is transferred to a corporation for its stock and the transferors as a group control the corporation immediately afterward. The trap is a new investor joining an existing corporation: the shares the old shareholders already own count toward control only if those shareholders are transferors in the same exchange. A newcomer who ends up with less than 80% of the stock, with no one else transferring property, is taxed as if the property had been sold.
 
@@ -777,7 +777,7 @@ stack max=350000 Land B, to the minority
 
 ### S Corporation {/* #s-corporation-1 */}
 
-<Picture name="shareholders" />
+<Picture name="selling-off-the-shop" />
 
 An S corporation also recognizes gain and loss on its assets as if it sold them, but the gain passes through to the shareholders and increases their stock basis before they compute their own gain or loss on the stock. The result is **one level of tax**. The character can still differ: the entity-level gain keeps its character (such as ordinary depreciation recapture), while the shareholder's gain or loss on the stock is capital. If the corporation converted from C status within the last 5 years, the built-in gains tax can also apply.
 
@@ -804,7 +804,7 @@ Bruin recognizes \$200,000 - \$80,000 = \$120,000 of gain on distributing the eq
 
 #### Built-In Gains Tax in a Liquidation {/* #built-in-gains-tax-in-a-liquidation */}
 
-<Picture name="hourglass" />
+<Picture name="five-year-gate" />
 
 A corporation that converts from C to S status brings its C corporation appreciation with it. If it sells or distributes an asset during the 5-year recognition period that begins on its first day as an S corporation, it pays the **built-in gains tax**, at the 21% corporate rate, on the part of the gain that existed at conversion. A liquidation is no exception: the gain the corporation recognizes on distributing its assets is recognized built-in gain to the extent of each asset's built-in gain at conversion. Appreciation after the conversion is not subject to the tax. The taxed amount for a year cannot exceed the corporation's taxable income figured as if it were a C corporation, and the total taxed over the period cannot exceed its net unrealized built-in gain at conversion.
 
@@ -1167,7 +1167,7 @@ stack max=100000 If the E&P came out first
 
 ### Selling the Business: Stock or Assets {/* #selling-the-business-stock-or-assets */}
 
-<Picture name="handover" />
+<Picture name="sell-the-bakery-whole" />
 
 Owners who want out often sell the business rather than simply liquidate it, and the entity decides how expensive a sale of assets is. A buyer usually prefers to buy assets, because it takes a cost basis in them and can depreciate or amortize the price. For a C corporation, that preference is costly to the sellers. An asset sale is taxed to the corporation at 21%, and distributing the proceeds in liquidation is taxed again to the shareholders, the two levels of tax described under Liquidation. A sale of the stock is taxed only once, to the shareholders, but the buyer inherits the corporation's old basis in its assets, so buyers often pay less for stock.
 

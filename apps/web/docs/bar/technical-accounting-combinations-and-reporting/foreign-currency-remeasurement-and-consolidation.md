@@ -5,7 +5,7 @@ description: "Remeasurement by the temporal method, highly inflationary economie
 
 # Foreign Currency Remeasurement and Consolidation
 
-<Picture name="globe" />
+<Picture name="parent-abroad" />
 
 [Foreign Currency Translation](./foreign-currency-translation.md) showed how a subsidiary whose functional currency is its local currency is translated into dollars, with the translation adjustment in other comprehensive income (OCI). Not every subsidiary fits that pattern. A Mexican subsidiary that sells mainly to U.S. customers and is financed in dollars by its parent keeps its books in pesos, but its business runs in dollars, so its functional currency is the dollar. Its statements are **remeasured** instead, to give the dollar amounts it would have reported had it kept its books in dollars from the start, and the exchange rate effect goes to net income. The same happens, whatever the indicators say, to a subsidiary in a highly inflationary economy. Because the two methods send exchange rate effects to different places, applying the wrong one misstates both net income and OCI.
 
@@ -55,8 +55,8 @@ id: FIG-BAR-00145
 # Money moves with the rate, and things do not
 text: What takes which rate in remeasurement. Cash, receivables, payables, and debt are fixed amounts of the local currency, so they take today's rate. Inventory, buildings, and equipment keep the rate of the day they were bought.
 cards
-- ![cash] Cash, receivables, and debt ;; __Today's rate__
-- ![factory] Inventory and fixed assets ;; The rate on the day // they were bought
+- ![new-chest] Cash, receivables, and debt ;; __Today's rate__
+- ![sawmill] Inventory and fixed assets ;; The rate on the day // they were bought
 ```
 
 <MultipleChoice id="MCQ-BAR-00681">
@@ -120,7 +120,7 @@ Under the temporal method, monetary items (cash and amounts to be received or pa
 
 ### Example: Bear Co. Remeasures Panda Industries {/* #example-bear-co-remeasures-panda-industries */}
 
-<Picture name="conveyor" />
+<Picture name="peso-factory-ships-north" />
 
 Bear Co. owns 100% of Panda Industries, a subsidiary in Mexico that keeps its books in pesos (MXN). Panda sells mainly to U.S. customers and is financed in dollars by Bear Co., so its functional currency is the U.S. dollar.
 
@@ -333,7 +333,7 @@ Under the temporal method, a nonmonetary item takes the rate on the date of the 
 
 ## Highly Inflationary Economies {/* #highly-inflationary-economies */}
 
-<Picture name="price-basket" />
+<Picture name="money-by-the-wheelbarrow" />
 
 Translation at current rates works only when the functional currency holds its value reasonably well. Suppose a subsidiary bought a building for 10,000,000 local currency units (LCU) when one LCU was worth \$0.10, so the building cost \$1,000,000. After three years of high inflation, the LCU is worth \$0.04. Translated at the current rate, the building would appear at \$400,000, eroded by the currency alone (the "disappearing plant" problem).
 
@@ -438,7 +438,7 @@ When a subsidiary keeps its books in a local currency that is neither its functi
 
 ### Example: Cub Entertainment {/* #example-cub-entertainment */}
 
-<Picture name="projector" />
+<Picture name="three-currency-studio" />
 
 Cub Entertainment operates in Hong Kong and keeps its books in Hong Kong dollars (HK\$), but its business is tied to the Japanese market, so its functional currency is the yen. Its parent, Bear Co., reports in U.S. dollars. Cub began operations on January 1, Year 1, when it issued common stock for HK\$1,000,000 and bought equipment for HK\$600,000 in cash. During the year it earned cash revenues of HK\$800,000, paid cash expenses of HK\$500,000, and recorded depreciation of HK\$60,000. At December 31 it has cash of HK\$700,000, equipment, net, of HK\$540,000, no liabilities, and retained earnings of HK\$240,000.
 
@@ -484,7 +484,7 @@ id: FIG-BAR-00149
 # Cub's year lands in two places
 text: Cub Entertainment's statements go from Hong Kong dollars, the currency of its books, to yen, its functional currency, and then to U.S. dollars, the currency of Bear Co.'s reports. Remeasurement into yen gives a gain of 1,100,000 yen in net income. Translation into U.S. dollars gives a loss of $18,620 in OCI.
 svg h=284
-<picture name="ledger" x="160" y="170" width="200" height="160" /><picture name="stage" x="840" y="170" width="200" height="164" /><picture name="report" x="1530" y="170" width="200" height="164" />
+<picture name="ledger" x="160" y="170" width="200" height="160" /><picture name="stage" x="840" y="170" width="200" height="164" /><picture name="report-anatomy" x="1530" y="170" width="200" height="164" />
 <road y="100" from="276" to="730" /><road y="100" from="950" to="1424" />
 <text x="500" y="60" text-anchor="middle">Remeasured</text><text x="1185" y="60" text-anchor="middle">Translated</text>
 <text x="160" y="226" text-anchor="middle">Hong Kong dollars</text><text class="ax" x="160" y="274" text-anchor="middle">Cub's books</text>
@@ -494,7 +494,7 @@ svg h=284
 <text class="ax" x="1185" y="158" text-anchor="middle"><tspan x="1185">$18,620 loss</tspan><tspan x="1185" dy="44">in OCI</tspan></text>
 [phone]
 svg h=920 w=760
-<picture name="ledger" x="70" y="116" width="140" height="116" /><picture name="stage" x="70" y="516" width="140" height="120" /><picture name="report" x="70" y="916" width="140" height="120" />
+<picture name="ledger" x="70" y="116" width="140" height="116" /><picture name="stage" x="70" y="516" width="140" height="120" /><picture name="report-anatomy" x="70" y="916" width="140" height="120" />
 <path d="M70 142V376M70 542V776" fill="none" stroke="var(--line)" stroke-width="3" />
 <text x="170" y="50">Hong Kong dollars</text><text class="ax" x="170" y="98">Cub's books</text>
 <text x="170" y="222">Remeasured</text><text class="ax" x="170" y="270">A gain of ¥1,100,000</text><text class="ax" x="170" y="318">in net income</text>
