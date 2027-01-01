@@ -263,6 +263,18 @@ Honeycomb & Hollow LLP selects customer balances for confirmation from Bear Co.'
 
 Confirmation evidence is reliable only if the auditor keeps control of the requests from the time they are prepared until the replies come back. The client may prepare and sign them, as Bear does, because the customer's relationship is with the client. But the auditor selects the items, sends the requests by mail or email, and receives the replies directly. A positive request, which asks for a reply in every case, is also stronger evidence than a negative one, which asks for a reply only when the customer disagrees.
 
+```drawing
+id: FIG-AUD-01411
+# Bear signs the request, but never carries it
+text: A timeline. Prepared: Bear signs it. Sent: The auditor mails it. Answered: The customer replies. Received: By the auditor. A period: Under the auditor's control all the way.
+timeline 0..3 pad=60
+- 0 w=300 Prepared ;; Bear signs it
+- 1 w=300 Sent ;; The auditor mails it
+- 2 w=300 Answered ;; The customer replies
+- 3 w=300 __Received__ ;; By the auditor
+- span green 0..3 Under the auditor's control all the way
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00941">
@@ -279,6 +291,18 @@ Honeycomb & Hollow LLP is planning its audit of the receivables of Bear Co., a n
   > Negative requests alone are allowed only when the auditor expects a very low exception rate. A 10% expected exception rate rules them out.
 
 Under AICPA auditing standards (GAAS), negative confirmation requests may be the sole substantive procedure for an assertion only when all four conditions hold: the risk of material misstatement is assessed as low and the auditor has evidence that the relevant controls operate effectively, the population is a large number of small, homogeneous balances, a very low exception rate is expected, and the auditor is not aware of circumstances suggesting that recipients will disregard the requests. An expected exception rate of 10% fails the third condition. For an issuer, PCAOB standards would not allow negative requests alone in any case.
+
+```drawing
+id: FIG-AUD-01412
+# One condition out of four is enough to rule it out
+text: Questions in order. Is the risk low, with working controls? If no: More procedures. Are there many small, similar balances? If no: More procedures. Are very few exceptions expected? (No: about 10% of customers). If no: More procedures. Will customers read the requests? If no: More procedures. At the end: Negative requests alone will do.
+fork
+- Is the risk low, with working controls? | No > More procedures
+- Are there many small, similar balances? | No > More procedures
+- Are very few exceptions expected? ;; No: about 10% of customers | No > __More procedures__
+- Will customers read the requests? | No > More procedures
+- (end) Negative requests alone will do
+```
 
 </MultipleChoice>
 
@@ -307,6 +331,19 @@ Sun Bear Sporting Goods confirms a \$39,750 balance, not the \$48,250 on Bear Co
 
 Each exception is investigated to see whether it is a misstatement. The \$6,000 check was mailed December 29 and deposited January 4, so at December 31 Bear had not received it and correctly reported the amount as owed; Sun Bear's lower balance reflects only timing. The \$2,500 of returned goods reached Bear on December 22, before year-end, and Bear should have credited Sun Bear's account. Bear's correct receivable is \$48,250 - \$2,500 = \$45,750, so the balance is overstated by \$2,500, and the auditor also considers the related overstatement of sales.
 
+```drawing
+id: FIG-AUD-01413
+# The returns came before year-end, and the check came after
+text: A timeline. Bear received the returned goods on December 22 and should have credited them before December 31. The check was mailed on December 29 but did not reach Bear until after year-end: it was deposited on January 4, so the $6,000 was still owed at December 31.
+timeline -10..5 pad=60
+- -9 w=300 December 22 ;; Returns arrive
+- -2 ^ w=300 December 29 ;; Check mailed
+- 0 w=300 December 31 ;; Year-end
+- 4 w=300 January 4 ;; Check deposited
+- span green -9..0 $2,500: __Bear should have credited it__
+- span gray row=2 -2..4 $6,000: only timing
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00943">
@@ -323,6 +360,17 @@ Asked to confirm its December 31, Year 1, balance with Bear Co., Polar Inc. repl
   > A payment that reached Bear in November but was credited in January suggests the clerk diverted it and later covered Polar's account with other customers' collections. With one person handling both cash and posting, the auditor investigates for lapping.
 
 An exception can be a timing difference, an error, or a sign of fraud. Polar's check cleared its bank on November 24, so it reached Bear weeks before year-end, yet Bear's records showed the \$12,000 owed at December 31 and credited Polar only on January 15. A payment received but credited much later, where one clerk opens the mail, deposits checks, and posts payments, is the pattern of lapping: the clerk takes one customer's payment and later covers it with collections from others. The auditor investigates, for example by comparing remittance advices and deposits with the postings to customer accounts, considers the implications for fraud risk, and evaluates the lack of segregation of duties as a control deficiency.
+
+```drawing
+id: FIG-AUD-01414
+# Where was Polar's $12,000 for seven weeks?
+text: A timeline. November 24: Check clears. December 31: Year-end. January 15: Bear credits Polar. A period: Paid, but still owed on Bear's books.
+timeline 0..52 pad=60
+- 0 w=300 November 24 ;; Check clears
+- 37 w=300 December 31 ;; Year-end
+- 52 w=300 January 15 ;; Bear credits Polar
+- span gray 0..52 __=yellow Paid, but still owed on Bear's books__
+```
 
 </MultipleChoice>
 
@@ -399,6 +447,19 @@ Bear Co.'s letter of audit inquiry to Thicket & Den LLP lists one pending lawsui
   > Under ASC 450, an unasserted claim that is probable of assertion and reasonably possible to end unfavorably may require disclosure, so the letter addresses them.
 
 The letter handles asserted and unasserted matters differently. For pending or threatened litigation, it gives management's evaluation and asks the lawyer to comment and to say whether the list is complete. For unasserted claims, management lists those it considers probable of assertion and reasonably possible to end unfavorably, and the lawyer comments only where the lawyer's views differ. Instead of asking the lawyer to identify other unasserted claims, the letter asks the lawyer to confirm management's understanding that the lawyer will advise the client when one may require disclosure. That confirmation is what gives the auditor comfort.
+
+```drawing
+id: FIG-AUD-01415
+# The letter asks for less about claims that no one has made
+text: A table. Management, Pending lawsuits: Describes each one; Unasserted claims: Lists those probable of assertion. The lawyer says, Pending lawsuits: Where its views differ, and if the list is complete; Unasserted claims: That it will advise Bear if one needs disclosure.
+table | Pending lawsuits | Unasserted claims
+- Management | Describes each one | Lists those probable // of assertion
+- The lawyer says | Where its views differ, // and if the list is complete | __That it will advise Bear__ // if one needs disclosure
+[phone]
+table Matter | The lawyer is asked to
+- Pending lawsuits | Explain other views, and say if the list is complete
+- Unasserted claims | __Confirm that it will advise Bear__
+```
 
 </MultipleChoice>
 
@@ -555,6 +616,17 @@ The auditor of Bear Co., a nonissuer, completes its other procedures on March 6,
 
 Written representations are audit evidence the auditor needs for the opinion, so the auditor's report cannot be dated before the date of the representations, and the representations in turn are made as of the report date. When Bear's officers sign on March 11, the report date moves to March 11: the auditor extends its procedures for subsequent events through that date and has the letter state the representations as of March 11. The release date, March 14, does not change the report date.
 
+```drawing
+id: FIG-AUD-01416
+# A late signature pulls the report date with it
+text: A timeline. March 6: Planned date. March 11: Letter signed, report dated. March 14: Release. A period: Search for later events goes on.
+timeline -2..9 pad=60
+- 0 w=300 March 6 ;; Planned date
+- 5 w=420 __March 11__ ;; Letter signed, report dated
+- 8 w=300 March 14 ;; Release
+- span green 0..5 Search for later events goes on
+```
+
 </MultipleChoice>
 
 ### Representations About Supplementary Information {/* #representations-about-supplementary-information */}
@@ -683,6 +755,17 @@ Honeycomb & Hollow LLP's integrated audit of Grizzly Industries, an issuer with 
 
 Both frameworks require significant deficiencies and material weaknesses to be communicated in writing to management and those charged with governance. They differ in timing. For a nonissuer, AICPA auditing standards (GAAS) require the letter no later than 60 days after the report release date, and it is best made by that date. For an issuer, PCAOB standards require it before the auditor's report is issued, so Grizzly's letter must go out before the late-February report.
 
+```drawing
+id: FIG-AUD-01417
+# An issuer's deficiency letter cannot wait for the report
+text: A timeline. Report: Issued or released. 60 days later. A period: Issuer: before it. A period: Nonissuer: no later than 60 days after it.
+timeline -30..60 pad=60
+- 0 w=300 Report ;; Issued or released
+- 60 w=300 60 days later
+- span green -30..0 __Issuer: before it__
+- span gray row=2 -30..60 Nonissuer: no later than 60 days after it
+```
+
 </MultipleChoice>
 
 ### Explaining Potential Effects {/* #explaining-potential-effects */}
@@ -759,6 +842,33 @@ Honeycomb & Hollow LLP's audit of Bear Co., a nonissuer, uses five kinds of lett
   > The communication of internal control deficiencies comes from the auditor and goes to management and those charged with governance, signed by the auditor.
 
 The auditor writes and signs two of the letters: the engagement letter, which the client acknowledges, and the communication of internal control deficiencies. The client writes and signs the other three. The confirmation request and the legal letter go from the client to the third party, under the auditor's control, with replies sent directly to the auditor; the representation letter goes from management to the auditor, signed by the CEO and CFO.
+
+```drawing
+id: FIG-AUD-01418
+# Three of the five letters come from Bear
+text: The auditor writes to Bear twice: the engagement letter and the internal control letter. Bear writes three letters: the representation letter to the auditor, the confirmation request to its customer, and the audit inquiry letter to its lawyer. Replies from the customer and the lawyer go to the auditor.
+svg h=530
+<picture name="audit" x="130" y="310" width="240" height="240" /><text x="130" y="365" text-anchor="middle" font-weight="500">The auditor</text>
+<picture name="boss" x="800" y="310" width="240" height="240" /><text x="800" y="365" text-anchor="middle" font-weight="500">Bear Co.</text>
+<picture name="shopkeeper" x="1540" y="180" width="200" height="180" /><text x="1540" y="228" text-anchor="middle" font-weight="500">A customer</text>
+<picture name="lawyer" x="1540" y="470" width="200" height="190" /><text x="1540" y="520" text-anchor="middle" font-weight="500">The lawyer</text>
+<text x="465" y="54" text-anchor="middle">Engagement letter,</text><text x="465" y="100" text-anchor="middle">internal control letter</text>
+<road y="140" from="290" to="640" />
+<road y="230" from="640" to="290" />
+<text x="465" y="290" text-anchor="middle">Representation letter</text>
+<text x="1180" y="80" text-anchor="middle" font-weight="500">Confirmation request</text>
+<road y="120" from="960" to="1400" class="green" />
+<road y="360" from="960" to="1400" />
+<text x="1180" y="420" text-anchor="middle">Audit inquiry letter</text>
+small The customer and the lawyer reply straight to the auditor.
+[phone]
+table Letter | From | To
+- Engagement | Auditor | Bear
+- __Confirmation request__ | __Bear__ | Customer
+- Audit inquiry | Bear | Lawyer
+- Representation | Bear | Auditor
+- Internal control | Auditor | Bear
+```
 
 </MultipleChoice>
 
@@ -866,6 +976,19 @@ In preparing its letter of audit inquiry, Bear Co.'s management considers severa
 
 The unasserted-claims section of the letter mirrors ASC 450's disclosure rule. An unasserted claim needs disclosure only when it is probable that the claim will be asserted and, if it is, an unfavorable outcome is at least reasonably possible, so those are the claims management lists. The lawyer is not asked to identify claims that management has not listed; instead, the lawyer confirms that it will advise management when disclosure of an unasserted claim may be required.
 
+```drawing
+id: FIG-AUD-01419
+# Only one corner of the table goes on the list
+text: A table. Assertion not probable, Remote: Not listed; Reasonably possible: Not listed. Assertion probable, Remote: Not listed; Reasonably possible: Listed.
+table If asserted, a loss is | Remote | Reasonably possible
+- Assertion not probable | Not listed | Not listed
+- Assertion probable | Not listed | __Listed__
+[phone]
+table | Loss remote | Loss reasonably possible
+- Assertion not probable | Not listed | Not listed
+- Assertion probable | Not listed | __Listed__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00961">
@@ -900,6 +1023,17 @@ Thicket & Den LLP's response to Bear Co.'s audit inquiry letter is effective Feb
 
 Both letters follow the report date. The representation letter is dated as of the date of the auditor's report, so when the report moves to March 27, the representations must be made as of March 27. The lawyer's response should be effective close to the report date, which is why the letter asked for an effective date about two weeks before March 6. With the report now dated March 27, a response effective February 20 leaves about five weeks uncovered, so the auditor obtains an update from Thicket & Den.
 
+```drawing
+id: FIG-AUD-01420
+# When the report moves, both letters have to follow
+text: A timeline. February 20: Lawyer's reply. March 6: Old report date. March 27: New report date. A period: Five weeks with no word from the lawyer.
+timeline 0..35 pad=60
+- 0 w=300 February 20 ;; Lawyer's reply
+- 14 w=300 March 6 ;; Old report date
+- 35 w=300 __March 27__ ;; New report date
+- span gray 0..35 __=yellow Five weeks with no word from the lawyer__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00963">
@@ -933,6 +1067,18 @@ Polar Inc., a nonissuer, presents comparative financial statements for Year 2 an
   > The representations are not limited to the new CFO's time in office. They cover every period presented in the auditor's report.
 
 The representation letter is addressed to the auditor and signed by the members of management with overall responsibility for financial and operating matters, normally the CEO and CFO. It covers all the financial statements and periods referred to in the auditor's report, here Year 2 and Year 1, even when current management was not in place during all of them. Polar's new CFO therefore signs representations that cover Year 1 as well as Year 2.
+
+```drawing
+id: FIG-AUD-01421
+# The new CFO signs for the years before July, too
+text: A timeline of Year 1 and Year 2. The new chief financial officer arrives in July, Year 2, but the representation letter covers all of both years, as the auditor's report does.
+timeline 0..24 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 18 w=300 July ;; New CFO
+- span green 0..24 The report and __the letter__
+- span gray row=2 18..24 CFO's time
+```
 
 </MultipleChoice>
 
@@ -1001,6 +1147,16 @@ During the audit of Bear Co., a nonissuer, Honeycomb & Hollow LLP finds that the
   > The auditor also communicates other deficiencies that merit management's attention, though not necessarily in writing.
 
 AICPA auditing standards (GAAS) require written communication of significant deficiencies and material weaknesses to management and those charged with governance. Other deficiencies identified during the audit that are important enough to merit management's attention are communicated to management, in writing or orally. The petty cash deficiency is in that second group, so the auditor tells management about it without reporting it as a significant deficiency in the written letter.
+
+```drawing
+id: FIG-AUD-01422
+# The less serious the deficiency, the less formal the message
+text: Questions in order. Is it at least a significant deficiency? If yes: In writing, also to those charged with governance. Is it worth management's attention? If no: No need to report it. At the end: Tell management, orally or in writing.
+fork
+- Is it at least a significant deficiency? | Yes > In writing, also to those // charged with governance
+- Is it worth management's attention? | No > No need to report it
+- (end) Tell management, orally or in writing
+```
 
 </MultipleChoice>
 

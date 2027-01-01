@@ -90,6 +90,16 @@ Polar Inc., a nonissuer, asks the auditor who expressed an unmodified opinion on
 
 Under AU-C 725, the auditor can report on supplementary information in relation to the financial statements as a whole only if the information is derived from, and relates directly to, the same records used to prepare the statements and covers the same period; the auditor audited the statements and did not issue an adverse opinion or a disclaimer on them; and the information accompanies the statements or the statements are readily available. Polar's opinion is unmodified and the schedule will accompany the statements, so the question turns on the first condition. Only the schedule of Year 1 selling expenses is drawn from the general ledger behind the statements for the same year. Website traffic, appraised values of buildings carried at cost, and next year's budget are not derived from those records.
 
+```drawing
+id: FIG-AUD-01464
+# Same year and same records: only one schedule is both
+text: Questions in order. Does it cover Year 1? If no: Out: the Year 2 budget. Does it come from the records behind the statements? If no: Out: website visits, appraised values. At the end: In: Year 1 selling expenses.
+fork
+- Does it cover Year 1? | No > Out: the Year 2 budget
+- Does it come from the records behind the statements? | No > Out: website visits, appraised values
+- (end) In: Year 1 selling expenses
+```
+
 </MultipleChoice>
 
 ## Procedures {/* #procedures */}
@@ -132,6 +142,17 @@ The auditor expressed an unmodified opinion on the financial statements of Bear 
 
 The rent left out of the schedule exceeds the materiality the firm uses for the "in relation to" opinion, so the schedule is materially misstated in relation to the financial statements as a whole. When management will not revise misstated supplementary information, AU-C 725 gives two responses. If the opinion on the information is in the report on the financial statements, the firm modifies that opinion and describes the misstatement. If a separate report on the information was planned, as here, the firm withholds it. The opinion on Bear's financial statements stays unmodified, because the income statement is correct.
 
+```drawing
+id: FIG-AUD-01465
+# A separate report can be held back
+text: Questions in order. Is the schedule materially misstated? (Yes: rent is left out). If no: Issue the report on it. Will management revise it? If yes: Issue the report on it. Is the opinion on it in the audit report? If yes: Modify that opinion. At the end: Withhold the separate report.
+fork
+- Is the schedule materially misstated? ;; Yes: rent is left out | No > Issue the report on it
+- Will management revise it? | Yes > Issue the report on it
+- Is the opinion on it in the audit report? | Yes > Modify that opinion
+- (end) Withhold the separate report
+```
+
 </MultipleChoice>
 
 ## Reporting Separately From the Financial Statements {/* #reporting-separately-from-the-financial-statements */}
@@ -153,6 +174,18 @@ An auditor's report expressing an unmodified opinion on Panda Industries' financ
 
 A separate report on supplementary information ties itself to the audit: it states that the firm audited the financial statements, refers to the report dated February 26, Year 2, and gives the nature of the opinion, here unmodified. Its own date reflects the work on the schedule, so it is dated no earlier than the date the firm completed its procedures on the schedule, May 12, Year 2. Posting the statements on the website on March 31 makes them readily available, as the opinion requires, and May 29 is the date Panda issues the schedule, by which management represents that the statements will be readily available. Neither date sets the report's date.
 
+```drawing
+id: FIG-AUD-01466
+# The report on the schedule gets a date of its own
+text: A timeline. February 26: Audit report. March 31: Statements posted. May 12: Work on schedule ends. May 29: Schedule issued. A period: Too early to date the report.
+timeline 0..92 pad=60
+- 0 w=300 February 26 ;; Audit report
+- 33 w=300 March 31 ;; Statements posted
+- 75 w=300 __May 12__ ;; Work on schedule ends
+- 92 w=200 May 29 ;; Schedule issued
+- span gray 0..75 Too early to date the report
+```
+
 </MultipleChoice>
 
 ## Issuers and Brokers and Dealers {/* #issuers-and-brokers-and-dealers */}
@@ -173,6 +206,19 @@ The auditor of Polar Securities LLC, a broker-dealer, expresses an adverse opini
   > Under AS 2701, when the opinion on the financial statements is adverse or a disclaimer, the auditor expresses an adverse opinion or a disclaimer on the supplemental information.
 
 AS 2701 applies when the auditor of an issuer or a broker-dealer is engaged to report on supplemental information, such as the Rule 17a-5 schedules. As under AU-C 725, the opinion is on whether the information is fairly stated, in all material respects, in relation to the financial statements as a whole, so it depends on the opinion on the statements. The two standards differ when that opinion is adverse or a disclaimer: AU-C 725 precludes any opinion on the supplementary information, while AS 2701 calls for an adverse opinion or a disclaimer on the supplemental information. Polar Securities' statements received an adverse opinion, so the firm expresses an adverse opinion or a disclaimer on the schedules, even though they agree with the records.
+
+```drawing
+id: FIG-AUD-01467
+# After an adverse opinion, the two standards part ways
+text: A table. Unmodified, Under AICPA standards: Opinion on the schedules; Under PCAOB standards: Opinion on the schedules. Adverse, Under AICPA standards: No opinion on them; Under PCAOB standards: Adverse, or a disclaimer.
+table Opinion on the statements | Under AICPA standards | Under PCAOB standards
+- Unmodified | Opinion on the schedules | Opinion on the schedules
+- Adverse | No opinion on them | __Adverse, or a disclaimer__
+[phone]
+table Standards | Report on the schedules
+- AICPA | No opinion at all
+- PCAOB | __Adverse opinion, // or a disclaimer__
+```
 
 </MultipleChoice>
 

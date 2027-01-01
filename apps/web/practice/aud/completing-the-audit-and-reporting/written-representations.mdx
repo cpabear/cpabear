@@ -27,6 +27,17 @@ Grizzly Inc.'s CEO and CFO will represent in writing that all recorded sales are
 
 Written representations confirm management's responsibilities for the financial statements and support other audit evidence. They are necessary but not sufficient: they never replace procedures the auditor would otherwise perform. A representation that there are no side agreements with customers is a sensible addition to the revenue testing, but it is the CEO's and CFO's own statement, not independent evidence that the recorded sales occurred on the stated terms. The planned sample of 60 items stays.
 
+```drawing
+id: FIG-AUD-01448
+# Cutting the sample leaves 45 sales on management's word
+text: Bars to compare. The plan: 60 sales: 60 (vouched to shipping documents). The senior's idea: 15 sales: 15 (vouched) and 45 (only the representation).
+stack max=60 The plan: 60 sales
+- green 60 60 ;; Vouched to shipping documents
+stack max=60 The senior's idea: 15 sales
+- green 15 15 ;; Vouched
+- (hatch) 45 45 ;; Only the representation
+```
+
 </MultipleChoice>
 
 ## Who Provides the Representations {/* #who-provides-the-representations */}
@@ -99,6 +110,25 @@ What amount of uncorrected misstatements should the auditor include when it eval
   > This adds the \$30,000 of depreciation management recorded. A corrected misstatement is no longer uncorrected, so it is not part of this evaluation.
 
 The summary attached to the representation letter lists the misstatements the auditor accumulated that management has not corrected, and management represents that their effects are immaterial. A disputed item stays on the summary, and in the auditor's evaluation, unless management's reasons show that it is not a misstatement after all, because the decision is the auditor's. The \$35,000 warranty item stays, since the auditor was not persuaded; the \$20,000 inventory item goes, since the supplier invoice proved the auditor's figure wrong; and the \$30,000 of depreciation was corrected. The auditor evaluates \$25,000 + \$15,000 + \$35,000 = \$75,000.
+
+```drawing
+id: FIG-AUD-01449
+# A dispute keeps an item in, and proof takes it out
+text: A running total: All five, $125,000; depreciation recorded, minus $30,000; inventory proved right, minus $20,000; uncorrected, $75,000. The disputed $35,000 warranty item is still in the total.
+bridge h=360 $
+- (start) All five | 125000
+- Depreciation // recorded | -30000
+- Inventory // proved right | -20000
+- (total) Uncorrected | 75000
+small The disputed $35,000 warranty item is still in the total.
+[phone]
+table | Amount
+- All five | $125,000
+- Depreciation recorded | (30,000)
+- Inventory proved right | (20,000)
+- (total) Uncorrected | $75,000
+small The disputed $35,000 warranty item is still in the total.
+```
 
 </MultipleChoice>
 
