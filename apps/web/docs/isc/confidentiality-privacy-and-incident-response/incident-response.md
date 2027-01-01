@@ -543,13 +543,13 @@ On March 2, a receptionist at Polar Clinic, a covered entity under HIPAA, looked
 - April 8
   > This counts 30 days, the deadline under rules such as the FTC Safeguards Rule. HIPAA allows up to 60 days from discovery.
 - May 1
-  > This counts 60 days from March 2, when the receptionist looked up the records. Her own knowledge does not count, because she committed the breach.
+  > This counts 60 days from March 2, when the receptionist looked up the records. The receptionist's own knowledge does not count, because the receptionist committed the breach.
 - [o] May 8
   > The breach was discovered on March 9, when the IT analyst, a workforce member other than the receptionist, knew of it. Sixty days later is May 8.
 - May 29
   > This counts from March 30, when the privacy officer learned of the breach. The entity is treated as knowing what any workforce member knows, so the clock started on March 9.
 
-A breach is treated as discovered on the first day it is known, or by reasonable diligence would have been known, to any workforce member or agent other than the person who committed it. The receptionist committed the breach, so her knowledge on March 2 does not start the clock; the IT analyst's knowledge on March 9 does. Sixty days after March 9 is May 8: 22 days remain in March, 30 days pass in April, and 8 more reach May 8. That is the outer limit. Polar should notify the patients without unreasonable delay, and the 21 days the report took to reach the privacy officer do not extend it.
+A breach is treated as discovered on the first day it is known, or by reasonable diligence would have been known, to any workforce member or agent other than the person who committed it. The receptionist committed the breach, so the receptionist's knowledge on March 2 does not start the clock; the IT analyst's knowledge on March 9 does. Sixty days after March 9 is May 8: 22 days remain in March, 30 days pass in April, and 8 more reach May 8. That is the outer limit. Polar should notify the patients without unreasonable delay, and the 21 days the report took to reach the privacy officer do not extend it.
 
 ```drawing
 id: FIG-ISC-00263

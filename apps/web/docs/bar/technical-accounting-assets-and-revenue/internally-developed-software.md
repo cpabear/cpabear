@@ -186,7 +186,7 @@ What amount should Grizzly capitalize as internal-use software?
 - \$457,000
   > This adds the employee time spent cleansing and converting data. Data conversion is expensed, except for software that lets the new system access or convert old data.
 
-During the application development stage, only external direct costs of materials and services, payroll costs of employees who work directly on the software, and capitalized interest are capitalized: \$150,000 + \$220,000 + \$30,000 + \$12,000 = \$412,000. The preliminary stage, the manual data conversion, the reengineering, and the training (\$150,000 in all) are expensed. The coming change described at the end of Part 1 removes the project stages but keeps this list of qualifying costs, so the answer would not change.
+During the application development stage, only external direct costs of materials and services, payroll costs of employees who work directly on the software, and capitalized interest are capitalized: \$150,000 + \$220,000 + \$30,000 + \$12,000 = \$412,000. The preliminary stage, the manual data conversion, the reengineering, and the training (\$150,000 in all) are expensed. A coming change to this guidance removes the project stages but keeps this list of qualifying costs, so the answer would not change.
 
 ```drawing
 id: FIG-BAR-01171
@@ -346,7 +346,7 @@ The system was ready for its intended use on July 1, Year 1, and Polar amortizes
 - \$507,500
   > This capitalizes the overhead, training, and data conversion because they were incurred during development (\$580,000, less \$72,500 of amortization). Those costs are expensed whenever they occur.
 
-Only three kinds of cost are capitalized for internal-use software: external direct costs of materials and services, payroll of employees who work directly on the project, and interest. Here that is \$300,000 + \$180,000 = \$480,000. The \$30,000 spent evaluating vendors and technologies comes before capitalization begins, and the \$100,000 of overhead, training, and data conversion is expensed even though it was incurred during development. Half a year of amortization (\$60,000) leaves a carrying amount of \$420,000. The coming change noted at the end of Part 1 removes the project stages, but it keeps this list of costs that qualify, so the answer would be the same.
+Only three kinds of cost are capitalized for internal-use software: external direct costs of materials and services, payroll of employees who work directly on the project, and interest. Here that is \$300,000 + \$180,000 = \$480,000. The \$30,000 spent evaluating vendors and technologies comes before capitalization begins, and the \$100,000 of overhead, training, and data conversion is expensed even though it was incurred during development. Half a year of amortization (\$60,000) leaves a carrying amount of \$420,000. A coming change to this guidance removes the project stages, but it keeps this list of costs that qualify, so the answer would be the same.
 
 </MultipleChoice>
 

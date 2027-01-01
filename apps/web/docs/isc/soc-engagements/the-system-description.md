@@ -212,7 +212,7 @@ The SOC 1® attestation standards point the service auditor to four matters in e
 Bear Co. prepares a custom labor-cost report for one payroll client, Grizzly Inc., whose auditor asks Bear Co. to explain it in detail in its SOC 1® Type 2 description. The description already covers the standard reports prepared for all clients. Must it include the custom report?
 
 - Yes, because the description must cover every report prepared for user entities
-  > The SOC 1® attestation standards ask for the process used to prepare reports for user entities, described for the common needs of users. It does not require every report prepared for a single client.
+  > The SOC 1® attestation standards ask for the process used to prepare reports for user entities, described for the common needs of users. They do not require every report prepared for a single client.
 - [o] No, because it serves the common needs of a broad range of users
   > A SOC 1® description is prepared for the common needs of a broad range of user entities and their auditors, so it need not include every aspect that one user entity or its auditor may consider important.
 - Yes, because Grizzly Inc.'s auditor is one of the report's intended users
@@ -220,7 +220,7 @@ Bear Co. prepares a custom labor-cost report for one payroll client, Grizzly Inc
 - No, because a SOC 1® description never describes reports for user entities
   > The process used to prepare reports and other information for user entities is one of the minimum SOC 1® description elements, so Bear Co.'s standard reports belong in the description.
 
-The SOC 1® attestation standards require the description to include the minimum elements they list, among them the process used to prepare reports for user entities, and not to omit or distort information relevant to the system. It also recognizes that the description is prepared to meet the common needs of a broad range of user entities and their auditors, and so may not include every aspect of the system that each user entity and its auditor may consider important in its own environment. Grizzly's auditor can learn more about the custom report in other ways, such as through Grizzly itself.
+The SOC 1® attestation standards require the description to include the minimum elements they list, among them the process used to prepare reports for user entities, and not to omit or distort information relevant to the system. They also recognize that the description is prepared to meet the common needs of a broad range of user entities and their auditors, and so may not include every aspect of the system that each user entity and its auditor may consider important in its own environment. Grizzly's auditor can learn more about the custom report in other ways, such as through Grizzly itself.
 
 </MultipleChoice>
 

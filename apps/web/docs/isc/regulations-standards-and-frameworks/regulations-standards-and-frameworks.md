@@ -998,7 +998,7 @@ Kodiak Outfitters processes about 400,000 card transactions a year. Its CFO asks
 - [o] The card brands and Kodiak's acquiring bank
   > Each card brand runs its own compliance program, which sets merchant levels and the validation each level needs, and the acquiring bank enforces it through its contract with Kodiak.
 
-PCI DSS sets the security requirements; it does not say how a particular entity proves it meets them. The card brands and the acquiring banks decide that, generally requiring the largest merchants and service providers to have an annual Report on Compliance by a Qualified Security Assessor and letting smaller merchants complete a Self-Assessment Questionnaire. The transaction count in the stem matters only under the brands' programs, whose thresholds are outside the exam References.
+PCI DSS sets the security requirements; it does not say how a particular entity proves it meets them. The card brands and the acquiring banks decide that, generally requiring the largest merchants and service providers to have an annual Report on Compliance by a Qualified Security Assessor and letting smaller merchants complete a Self-Assessment Questionnaire. Kodiak's transaction count matters only under the brands' programs, which set their own thresholds.
 
 </MultipleChoice>
 

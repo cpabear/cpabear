@@ -262,7 +262,7 @@ Ignore any deductions on Rene's own return that are attributable to the business
 - \$120,000
   > This adds the cash distributions. A distribution is a withdrawal that reduces basis; it is not income, let alone QBI.
 
-QBI is the net income from a qualified trade or business, which for a partner is the share of ordinary business income: \$80,000. Guaranteed payments are excluded by statute, and so are investment items such as interest not allocable to the business and capital gains. Distributions are not income. On a full return, Rene's own deductions attributable to the business, such as the deduction for half of self-employment tax, would also reduce QBI, as the next subsection explains; the question sets them aside. Because Grizzly is not an SSTB, the \$80,000 is QBI however high Rene's taxable income is, although the W-2 wage and property limit can still cap the deduction at higher incomes.
+QBI is the net income from a qualified trade or business, which for a partner is the share of ordinary business income: \$80,000. Guaranteed payments are excluded by statute, and so are investment items such as interest not allocable to the business and capital gains. Distributions are not income. On a full return, Rene's own deductions attributable to the business, such as the deduction for half of self-employment tax, would also reduce QBI; the question sets them aside. Because Grizzly is not an SSTB, the \$80,000 is QBI however high Rene's taxable income is, although the W-2 wage and property limit can still cap the deduction at higher incomes.
 
 </MultipleChoice>
 
@@ -791,7 +791,7 @@ Ned owns 20% of Bear Lofts LLC, which is taxed as a partnership and rents out an
 - Portfolio income, because it is reported on a K-1
   > Portfolio income is interest, dividends, and similar investment income. A share of a rental activity's loss keeps its character as a rental item when it passes through.
 
-Each K-1 item is classified as passive or nonpassive on the owner's return. Income or loss from a business is passive if the owner does not materially participate, but rental activities are passive whatever the owner's participation, with an exception for real estate professionals. Ned's 600 hours would show material participation in a business, but not here, so the \$15,000 is a passive loss. Whether any of it can be deducted in 2026 depends on the passive activity rules in Loss Limitations.
+Each K-1 item is classified as passive or nonpassive on the owner's return. Income or loss from a business is passive if the owner does not materially participate, but rental activities are passive whatever the owner's participation, with an exception for real estate professionals. Ned's 600 hours would show material participation in a business, but not here, so the \$15,000 is a passive loss. Whether any of it can be deducted in 2026 depends on the passive activity loss rules.
 
 ```drawing
 id: FIG-REG-01286

@@ -558,7 +558,7 @@ In 2026, Morgan gives her daughter stock with an FMV of \$1,000,000 and an adjus
 - \$792,400
   > This adds all of the gift tax to basis. Only the part attributable to the net appreciation increases it.
 
-The daughter takes Morgan's \$400,000 basis, increased by the gift tax on the appreciation. Net appreciation is \$1,000,000 - \$400,000 = \$600,000, and the amount of the gift is \$1,000,000 - \$19,000 = \$981,000, so the increase is \$392,400 × \$600,000 ÷ \$981,000 = \$240,000, for a basis of \$640,000. Even with the increase, the daughter has \$360,000 of built-in gain that a step-up at Morgan's death would have erased, the trade-off this section describes.
+The daughter takes Morgan's \$400,000 basis, increased by the gift tax on the appreciation. Net appreciation is \$1,000,000 - \$400,000 = \$600,000, and the amount of the gift is \$1,000,000 - \$19,000 = \$981,000, so the increase is \$392,400 × \$600,000 ÷ \$981,000 = \$240,000, for a basis of \$640,000. Even with the increase, the daughter has \$360,000 of built-in gain that a step-up at Morgan's death would have erased.
 
 ```drawing
 id: FIG-TCP-00197

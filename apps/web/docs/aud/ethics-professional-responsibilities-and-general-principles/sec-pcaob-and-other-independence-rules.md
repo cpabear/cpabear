@@ -999,30 +999,30 @@ An audit manager at a PCAOB-registered firm prepares a memorandum to an issuer's
 - Only intentional misstatements of fact made to investors
   > The standard reaches beyond intentional falsehoods to investors; it covers communications in connection with the firm's professional responsibilities and bars reckless misrepresentation as well.
 - [o] Knowing or reckless misrepresentations, including material omissions
-  > PCAOB EI 1000 explicitly prohibits knowingly or recklessly misrepresenting facts, including failing to disclose material facts, as well as subordinating judgment to others.
+  > The PCAOB's ethics standard explicitly prohibits knowingly or recklessly misrepresenting facts, including failing to disclose material facts, as well as subordinating judgment to others.
 - Honest differences in judgment on complex accounting estimates
   > Reasonable differences in professional judgment do not violate integrity and objectivity when the auditor acts honestly and bases conclusions on sufficient appropriate evidence.
 - Disagreements with client management over immaterial audit adjustments
   > Raising or discussing audit adjustments with management is part of an audit; integrity and objectivity prohibit misrepresenting facts or subordinating judgment, not having disagreements.
 
-PCAOB EI 1000, Integrity and Objectivity, requires registered firms and their associated persons to act with integrity and objectivity and remain free of conflicts of interest. It explicitly prohibits knowingly or recklessly misrepresenting facts, which includes failing to disclose material facts, and prohibits subordinating judgment to others.
+The PCAOB's ethics standard, *Integrity and Objectivity* (EI 1000), requires registered firms and their associated persons to act with integrity and objectivity and remain free of conflicts of interest. It explicitly prohibits knowingly or recklessly misrepresenting facts, which includes failing to disclose material facts, and prohibits subordinating judgment to others.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02174">
 
-A PCAOB-registered firm updates its system of quality control under QC 1000 to support compliance with PCAOB ethics standards on integrity and objectivity. To whom do the requirements of EI 1000 apply?
+A PCAOB-registered firm updates its system of quality control to support compliance with the PCAOB's ethics standard on integrity and objectivity. To whom does that ethics standard apply?
 
 - Only engagement partners who sign audit reports on issuers
   > Integrity and objectivity obligations are not limited to engagement partners; they apply across the firm and its personnel.
 - Only registered public accounting firms at the entity level
-  > EI 1000 binds individual associated persons as well as the registered firm itself.
+  > The standard binds individual associated persons as well as the registered firm itself.
 - [o] Registered firms and their associated persons on engagements
-  > EI 1000 applies to both registered public accounting firms and their associated persons, working alongside QC 1000's firm-level quality control requirements.
+  > The standard applies to both registered public accounting firms and their associated persons, working alongside the PCAOB's firm-level quality control requirements.
 - Only audit team members who are also individual AICPA members
   > PCAOB ethics standards apply to registered firms and their associated persons regardless of whether an individual belongs to the AICPA.
 
-PCAOB EI 1000 applies to both registered public accounting firms and their associated persons in connection with professional responsibilities on PCAOB engagements, regardless of AICPA membership. It operates alongside QC 1000, which requires registered firms to maintain quality control policies and procedures supporting ethics and independence compliance.
+The PCAOB's ethics standard, *Integrity and Objectivity* (EI 1000), applies to both registered public accounting firms and their associated persons in connection with professional responsibilities on PCAOB engagements, regardless of AICPA membership. It operates alongside the PCAOB's quality control standard, which requires registered firms to maintain quality control policies and procedures supporting ethics and independence compliance.
 
 </MultipleChoice>
 

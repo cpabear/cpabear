@@ -508,16 +508,16 @@ The CPA exam tests QC 1000 in two stages during 2027. The provisions of QC 1000 
 
 <MultipleChoice id="MCQ-AUD-00167">
 
-Honeycomb & Hollow LLP performs audits of nonissuers under GAAS and is registered with the PCAOB because it also audits several issuers. Which of the following does the PCAOB's quality control standard (QC 1000) require of the firm that the AICPA's quality management standards do not?
+Honeycomb & Hollow LLP performs audits of nonissuers under GAAS and is registered with the PCAOB because it also audits several issuers. Which of the following does the PCAOB's quality control standard require of the firm that the AICPA's quality management standards do not?
 
 - Setting quality objectives and assessing quality risks
-  > QC 1000 follows the same risk-based design as AICPA quality management standards. Both require quality objectives, an assessment of quality risks, and responses to those risks.
+  > The PCAOB's standard follows the same risk-based design as AICPA quality management standards. Both require quality objectives, an assessment of quality risks, and responses to those risks.
 - A system with eight components, including monitoring
-  > QC 1000 has the same eight components as AICPA quality management standards, including the monitoring and remediation process.
+  > The PCAOB's standard has the same eight components as AICPA quality management standards, including the monitoring and remediation process.
 - An annual evaluation of whether the system is working
   > AICPA quality management standards also require an evaluation, at least annually, of whether the system provides reasonable assurance that its objectives are being achieved.
 - [o] Reporting its evaluation to the PCAOB on Form QC
-  > QC 1000 requires the firm to evaluate its system annually and report the results to the PCAOB on Form QC. AICPA quality management standards require the evaluation but no report to a regulator.
+  > The PCAOB's standard requires the firm to evaluate its system annually and report the results to the PCAOB on Form QC. AICPA quality management standards require the evaluation but no report to a regulator.
 
 QC 1000, the PCAOB's quality control standard for registered firms, follows the same risk-based design as AICPA quality management standards and has the same eight components, two of which are processes: the firm's risk assessment process and monitoring and remediation. Both standards require the system to be evaluated annually. QC 1000 adds that the firm report the results of that evaluation to the PCAOB on Form QC.
 
