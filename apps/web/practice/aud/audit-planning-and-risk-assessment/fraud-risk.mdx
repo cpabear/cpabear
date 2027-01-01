@@ -111,6 +111,21 @@ One Grizzly Inc. employee opens the mail, records customer payments, and issues 
 
 Responses to a misappropriation risk aim at the assets at risk and at the records used to hide their loss. Here the assets are customer payments and the cover is false credit memos, so the fitting response is one of AU-C 240's examples: confirming account activity, including credit memos and sales returns, directly with customers. A customer that paid and returned nothing will report that it was never given a credit. A balance confirmation would not help, because the stolen payment and the false credit leave Grizzly's records and the customer's in agreement. Vouching sales and recomputing the aging address other assertions and would not reveal the scheme.
 
+```drawing
+id: FIG-AUD-01078
+# The balances agree, so only the activity shows the theft
+text: A table. The sale, Grizzly's records: Owed; Customer's records: Owed. What cleared it, Grizzly's records: A credit memo; Customer's records: A payment. Balance, Grizzly's records: Zero; Customer's records: Zero.
+table | Grizzly's records | Customer's records
+- The sale | Owed | Owed
+- What cleared it | __=yellow A credit memo__ | __A payment__
+- (total) Balance | Zero | Zero
+[phone]
+table | Grizzly | Customer
+- The sale | Owed | Owed
+- Cleared by | __=yellow Credit memo__ | __Payment__
+- (total) Balance | Zero | Zero
+```
+
 </MultipleChoice>
 
 ## 7. Communicate {/* #7-communicate */}
@@ -215,5 +230,22 @@ Just before year-end, Bear Co., a retailer, sold a warehouse for 40% more than i
   > Management override is a fraud risk in every audit and cannot be rebutted, least of all for a transaction with these features.
 
 Management override is a fraud risk in every audit and cannot be rebutted, so the auditor always performs three procedures: testing the appropriateness of journal entries and other adjustments, reviewing accounting estimates for bias, and evaluating the business rationale for significant transactions that are outside the normal course of business or otherwise unusual. A retailer's year-end sale of a warehouse to a new company owned by the CEO's friend, at 40% above appraisal, financed entirely by Bear, and producing the gain Bear needed for its target, is such a transaction. The auditor evaluates whether its business rationale, or the lack of one, suggests that it was entered into to engage in fraudulent financial reporting. Confirming its terms with a friendly buyer would not answer that question.
+
+```drawing
+id: FIG-AUD-01079
+# Bear's own money paid for the warehouse
+text: Two arrows between Bear and the new company owned by the CEO's friend. Bear lends the company the entire price, and the company pays the price back to Bear for the warehouse. Bear ends up with a gain, a loan to collect, and no new cash.
+svg h=300
+<text x="0" y="110" font-weight="500">Bear</text><text x="0" y="162" class="ax">Needs a gain</text>
+<arrow x="330" y="20" width="960" class="gray" text="Lends the entire price" />
+<arrow x="330" y="150" width="960" class="green" way="back" text="Pays the price for the warehouse" />
+<text x="1340" y="110" font-weight="500">New company</text><text x="1340" y="162" class="ax">CEO's friend</text>
+small Bear books a gain, and no new cash comes in.
+[phone]
+table Cash | Moves to
+- The loan, for the entire price | The new company
+- The price of the warehouse | Back to Bear
+- (total) New cash for Bear | __=yellow None__
+```
 
 </MultipleChoice>

@@ -48,6 +48,17 @@ Kodiak Partners keeps machines rented from a related partnership at its job site
 
 Tests of details give direct evidence about specific assertions, so start with the assertion at risk. A concern that rented machines are recorded as Kodiak's own is a concern about rights and obligations: Kodiak may report assets it does not own. Examining title documents for machines selected from the register shows whether Kodiak holds title to them, and loan agreements would show any that are pledged. Inspection tests existence, and a rented machine exists; tracing from the job sites to the register tests completeness; and recomputing depreciation tests the valuation of machines assumed to be Kodiak's.
 
+```drawing
+id: FIG-AUD-01088
+# A rented machine passes every test but one
+text: A table. Inspect it at the site: Yes, it is there. Trace it to the register: Yes, it is listed. Recompute its depreciation: Yes, the arithmetic works. Examine the title: No, someone else owns it.
+table Test of the machine | Does a rented one pass?
+- Inspect it at the site | Yes, it is there
+- Trace it to the register | Yes, it is listed
+- Recompute its depreciation | Yes, the arithmetic works
+- Examine the title | __No, someone else owns it__
+```
+
 </MultipleChoice>
 
 ## Evaluating Exceptions in Tests of Details {/* #evaluating-exceptions-in-tests-of-details */}
@@ -68,6 +79,17 @@ The auditor confirms \$300,000 of Grizzly Inc.'s \$2,400,000 of December 31 rece
   > This projects both differences: \$5,500 ÷ \$300,000 × \$2,400,000. The customer's recording of goods in transit when they arrived does not misstate Grizzly's receivable.
 
 Each exception is evaluated before it is projected: the auditor determines its cause, whether it is truly a misstatement, and its amount. Under FOB shipping point, the customer owned the goods shipped on December 30 once they left Grizzly, so Grizzly correctly recorded the sale and the receivable; the customer simply recorded its purchase on arrival, a timing difference that reverses on its own. The sale recorded on December 31 for goods shipped on January 4 is a cutoff error that overstates receivables. The projected misstatement is \$3,000 ÷ \$300,000 = 1%, times \$2,400,000 = \$24,000, which includes the \$3,000 already found. The auditor also asks why the cutoff failed, since a systematic cause may call for examining every sale recorded near year-end.
+
+```drawing
+id: FIG-AUD-01089
+# The day the goods leave decides which sale is wrong
+text: A timeline. December 30: $2,500 ships. December 31: Year-end. January 2: $2,500 arrives. January 4: $3,000 ships: a Year 2 sale.
+timeline -1.6..4.6 pad=40
+- -1 w=300 December 30 ;; $2,500 ships
+- 0 ^ w=300 December 31 ;; Year-end
+- 2 w=300 January 2 ;; $2,500 arrives
+- 4 w=340 January 4 ;; $3,000 ships: __a Year 2 sale__
+```
 
 </MultipleChoice>
 
@@ -132,6 +154,19 @@ Panda Industries depreciates machinery straight-line over 10 years with no salva
 
 A substantive analytical procedure develops an independent expectation from plausible, predictable relationships and reliable data, compares it with the recorded amount, and investigates a difference larger than the auditor can accept. Depreciation follows from the asset base and useful lives: \$12,000,000 ÷ 10 = \$1,200,000 for the machinery held all year, and \$2,400,000 ÷ 10 × 6/12 = \$120,000 for the July 1 purchase, for an expectation of \$1,320,000. Recorded depreciation of \$1,450,000 exceeds the expectation by \$130,000, more than the \$75,000 the auditor set as acceptable, so the auditor investigates the difference. Performance materiality is not the threshold for investigation.
 
+```drawing
+id: FIG-AUD-01090
+# What the auditor expected, and what is left to explain
+text: Bars to compare. Expected: $1,320,000: $1,200,000 (held all year) and $120,000 (July 1 purchase). Recorded: $1,450,000. The gap of $130,000 is more than the $75,000 limit, so the auditor investigates.
+stack max=1450000 Expected: $1,320,000
+- gray 1200000 $1,200,000 ;; Held all year
+- green 120000 $120,000 ;; July 1 purchase
+- (hatch) 130000
+stack max=1450000 Recorded
+- gray 1450000 $1,450,000
+small The gap of $130,000 is more than the $75,000 limit, so the auditor investigates.
+```
+
 </MultipleChoice>
 
 ## Nature, Timing, and Extent {/* #nature-timing-and-extent */}
@@ -173,5 +208,15 @@ Bear Co.'s December 31, Year 2, bank reconciliation shows a bank balance of \$1,
   > Testing the year-end bank reconciliation means testing its reconciling items. A real deposit made at year-end clears the bank in the first days of January; one that never clears points to a fictitious item.
 
 Start with the assertion at risk. A fictitious deposit in transit overstates the cash Bear reports, so the concern is existence. The overstatement sits in a reconciling item on Bear's reconciliation, so the procedure must test that item: testing the year-end bank reconciliation includes tracing deposits in transit to the bank statement for the following period, where a genuine deposit made on December 31 appears within a few days. A bank confirmation supports only the \$1,180,000 the bank holds, an interest analysis is too broad to find one item, and footing the receipts journal would not reveal a receipt that was recorded but never deposited.
+
+```drawing
+id: FIG-AUD-01091
+# The bank can vouch for only part of this cash
+text: A bar. Bank balance plus the deposit in transit: $1,180,000 (held by the bank) and $240,000 (is it real?). A real deposit shows on the January bank statement within days.
+stack max=1420000 Bank balance plus the deposit in transit
+- gray 1180000 $1,180,000 ;; Held by the bank
+- green 240000 $240,000 ;; __Is it real?__
+small A real deposit shows on the January bank statement within days.
+```
 
 </MultipleChoice>
