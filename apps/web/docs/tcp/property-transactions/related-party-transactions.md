@@ -7,7 +7,7 @@ description: "Related party sales: constructive ownership, disallowed losses, an
 
 ## Introduction {/* #introduction */}
 
-<Picture name="family" />
+<Picture name="price-at-the-kitchen-table" />
 
 Two people who share a household or a business can set prices between themselves at whatever level suits their tax returns. The Code responds with related party rules that look through the deal. A loss on a sale to a relative or a controlled company is disallowed. Gain on depreciable property sold to a controlled company becomes ordinary income. An interest-free loan is treated as if it carried interest. And an installment sale or like-kind exchange can be unwound if the related buyer resells too soon.
 
@@ -70,7 +70,7 @@ Under the §267 matching rule, an accrual-method payer cannot deduct an amount o
 
 #### The Matching Rule for S Corporations {/* #the-matching-rule-for-s-corporations */}
 
-<Picture name="pay-stubs" />
+<Picture name="bonus-not-yet-paid" />
 
 The more-than-50% test does not limit the matching rule when the payer is an S corporation. For the matching rule alone, §267(e) treats an S corporation and **every** shareholder as related, whatever the size of the stake, counting shares owned directly or constructively. Anyone related to a shareholder under §267(b), such as a shareholder's child, is related to the corporation too. A personal service corporation is treated the same way with each employee who owns any of its stock.
 
@@ -106,7 +106,7 @@ Under §267(e), an S corporation and every shareholder are related for the match
 
 ### IRC §707(b): Partnerships {/* #irc-707b-partnerships */}
 
-<Picture name="partners" />
+<Picture name="partner-sells-to-own-firm" />
 
 Section 707(b) applies the same idea to partnerships. A loss on a sale between a partnership and a partner who owns **more than 50%** of its capital or profits (directly or constructively) is disallowed, and so is a loss between two partnerships in which the same persons own more than 50%. Gain on a sale between those parties is ordinary income if the property is not a capital asset in the buyer's hands.
 
@@ -138,7 +138,7 @@ The more-than-50% tests count shares a taxpayer owns **directly** and shares the
 | **Partner** | An individual who owns stock in a corporation (other than through family attribution) is also treated as owning the stock owned by his or her partners |
 | **No double family attribution** | Stock attributed to someone under the family or partner rule cannot be attributed again under those rules. Stock attributed from an entity is treated as actually owned, so it can be attributed again. |
 
-<Picture name="buy-back" />
+<Picture name="family-tree-two-rules" />
 
 The stock redemption rules use a different set of attribution rules, §318, covered in [Tax Planning for C Corporations](/textbook/tcp/entity-tax-planning/tax-planning-for-c-corporations). Its family group (spouse, children, grandchildren, and parents) leaves out siblings and grandparents, and it adds attribution from owners to entities. Use §267(c) for related party sales and §318 for redemptions.
 
@@ -172,6 +172,8 @@ Casey owns 200 shares directly. Family attribution adds his grandfather's 100 sh
 ---
 
 ## Direct and Indirect Ownership Calculations {/* #direct-and-indirect-ownership-calculations */}
+
+<Picture name="ownership-through-a-company" />
 
 **Direct ownership** is simply the shares held in the taxpayer's own name. If Kai owns 300 of the 1,000 outstanding shares of Panda Industries, Kai's direct ownership is 30%. To test whether a taxpayer is related to a corporation, add constructive ownership to that figure and compare the total with 50%.
 
@@ -321,7 +323,7 @@ Alex owns 20% directly. Family attribution adds all of his brother's 15%, and en
 
 ### The Basic Rule {/* #the-basic-rule */}
 
-<Picture name="parent-child" />
+<Picture name="loss-stays-in-the-family" />
 
 When a taxpayer sells or exchanges property **at a loss** to a related party, the loss is **disallowed**. The seller cannot deduct it now, later, or as a carryforward. The rule applies even when the sale is at fair market value and has a good business reason. One exception: a loss on a sale between two corporations in the same controlled group is deferred rather than disallowed, and the seller deducts it when the property leaves the group (§267(f)).
 
@@ -464,7 +466,7 @@ Riley owns 45% directly and 10% through family attribution from an ancestor, 55%
 
 ### The Buyer's Holding Period and Later Gifts {/* #the-buyers-holding-period-and-later-gifts */}
 
-<Picture name="calendar" />
+<Picture name="no-tacking-new-stopwatch" />
 
 The buyer's benefit has two more limits. First, the buyer's holding period starts on the day it buys the property. Its basis is its own cost, not the seller's basis, so the seller's holding period does not carry over. A related buyer who resells within a year has a short-term gain, even if the seller owned the property for decades. A wash sale works differently: there the disallowed loss is added to the basis of the new shares, and the holding period of the old shares tacks on.
 
@@ -654,7 +656,7 @@ For §267, an individual who owns stock directly is treated as owning the stock 
 
 ### Overview {/* #overview */}
 
-<Picture name="friend-loan" />
+<Picture name="interest-free-for-daughter" />
 
 When related parties make a loan or a seller-financed sale at a **below-market** interest rate, or with no interest at all, the Code **imputes** interest at the **applicable federal rate (AFR)**. Without this rule, a parent could make a large interest-free loan instead of a taxable gift, and a seller could raise the price and drop the interest, converting ordinary interest into capital gain.
 
@@ -783,7 +785,7 @@ The forgone interest on a demand loan is computed at the short-term AFR: \$150,0
 
 #### Term Loans to Shareholders {/* #term-loans-to-shareholders */}
 
-<Picture name="loan" />
+<Picture name="shareholder-term-loan" />
 
 A term loan that is not a gift loan is taxed differently from a demand loan: the whole benefit of the low rate is counted on the day the loan is made, and the interest is spread over the term. On the loan date, the lender is treated as transferring to the borrower the excess of the amount loaned over the present value of the required payments, discounted at the AFR for the loan's term. On a loan to a shareholder, that excess is a dividend (to the extent of E&P) in the year the loan is made. The same excess is original issue discount, which the lender reports as interest income as it accrues over the term at a constant yield: each year's interest is the AFR times the loan's balance at the start of the year, a balance that grows as interest accrues.
 
@@ -900,7 +902,7 @@ The \$10,000 de minimis exception for gift loans between individuals does not ap
 
 ### Seller-Financed Sales and Original Issue Discount (IRC §1274) {/* #seller-financed-sales-and-original-issue-discount-irc-1274 */}
 
-<Picture name="seller-note" />
+<Picture name="price-hides-interest" />
 
 When a seller finances a sale with a note that carries too little interest, §1274 recasts part of the stated price as interest, called **original issue discount (OID)**.
 
@@ -979,7 +981,7 @@ A seller-financed sale with too little interest is recast whatever the price. Wh
 
 ### Other Related Party Rules on Dispositions {/* #other-related-party-rules-on-dispositions */}
 
-<Picture name="hourglass" />
+<Picture name="two-years-of-watching" />
 
 Two more related party rules appear in the property transactions chapters:
 
@@ -1013,7 +1015,7 @@ Section 267 disallows a loss on a sale to a related party: family members (sibli
 
 ### Bargain Sales to Family Members {/* #bargain-sales-to-family-members */}
 
-<Picture name="gift" />
+<Picture name="cheap-cabin-for-nephew" />
 
 When a client sells property to a family member for less than it is worth, the transaction is part sale and part gift: the gift is the excess of the property's value over the price. The seller does not split its basis between the two parts. It compares the price with its **entire** basis, so it has a gain only if the price exceeds that basis, and it never has a loss, even when the price is below basis. A bargain sale to a charity is different: there the basis is divided between the sale and the gift in proportion to the amount paid and the property's value. The excess value given to a family member is a gift for gift tax purposes, which the annual exclusion may cover in part.
 

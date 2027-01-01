@@ -9,7 +9,7 @@ description: "Simple, complex, and grantor trusts, distributable net income, and
 
 A trust is an arrangement in which a **grantor** transfers property to a **trustee**, who holds and manages it for one or more **beneficiaries**. For income tax purposes, most trusts are partial pass-through entities: income the trust distributes is taxed to the beneficiaries, and income it keeps is taxed to the trust. The tool that splits the income between them is **distributable net income (DNI)**. TCP tests the vocabulary (simple, complex, grantor, and revocable trusts, and the roles of the parties) and the computations: trust accounting income, DNI, the income distribution deduction, and the trust's taxable income. This chapter covers the types of trusts first, then works through one set of numbers from accounting income to taxable income, and ends with the filing rules for Form 1041.
 
-<Picture name="tax-return" />
+<Picture name="rewritten-rate-table" />
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) made the current rate structure permanent and did not amend the rules for DNI or the income distribution deduction. It did rewrite §68, which starting in 2026 reduces the itemized deductions of a taxpayer whose income reaches the 37% bracket: by 2/37 of those deductions or, if it is less, 2/37 of the amount by which taxable income before them exceeds the start of that bracket. An earlier version of the limit exempted estates and trusts, and the new one does not. Which of a trust's deductions it reaches is still being debated, so the computations in this chapter leave it out.
 
@@ -215,7 +215,7 @@ flowchart TD
     C --> E["Trust Claims Income Distribution Deduction"]
 ```
 
-<Picture name="safe" />
+<Picture name="tax-bracket-steep-stairs" />
 
 Keeping income in the trust is expensive. The trust brackets use four of the individual rates, 10%, 24%, 35%, and 37%, but they are compressed: for 2026 the 37% rate applies to taxable income over \$16,000 (\$16,500 for 2027; the bracket amounts are indexed). Undistributed net investment income above that same point is also subject to the 3.8% net investment income tax. Distributing income to beneficiaries in lower brackets therefore saves tax. A complex trust can even elect to treat distributions made within the first **65 days** of the next year as made on the last day of the current year, which lets the trustee fine-tune the deduction after year-end. The election can cover no more than the trust's accounting income or its DNI for the year, whichever is greater, less the amounts already paid or required to be paid for that year.
 
@@ -251,6 +251,8 @@ The 65-day election lets a complex trust treat distributions made within the fir
 | Stock dividends and stock splits | Corpus | They are part of the principal investment |
 | Trustee fees | Split between income and corpus | Often half each under state law, unless the instrument says otherwise |
 | Depreciation | Set by the instrument or state law | A trustee may reserve income to cover it |
+
+<Picture name="rent-and-orchard-income" />
 
 > **Example:** The Bear Family Trust receives \$60,000 of taxable interest, \$20,000 of dividends, and a \$35,000 long-term capital gain. The trust instrument allocates capital gains to corpus and requires all income to be paid currently to the beneficiary, Dana, so it is a simple trust. Its accounting income is \$60,000 + \$20,000 = **\$80,000**. The \$35,000 gain stays in corpus.
 
@@ -470,7 +472,7 @@ Taxable income before the distribution deduction is \$40,000 + \$15,000 - \$4,00
 
 #### Distributions of Property in Kind {/* #distributions-of-property-in-kind */}
 
-<Picture name="shares" />
+<Picture name="trustee-gives-painting" />
 
 A trustee can make a distribution in property instead of cash, such as shares of stock. Under §643(e), the beneficiary takes the trust's **basis** in the property, the trust recognizes **no gain or loss**, and the amount that counts as distributed, both for the trust's distribution deduction and for what the beneficiary reports, is the **lesser of** the property's basis or its fair market value. A trust that distributes appreciated property therefore deducts only its basis, and the beneficiary inherits the built-in gain.
 

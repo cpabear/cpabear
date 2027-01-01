@@ -81,6 +81,8 @@ Message 4 points to an error without naming it, and one error raised no message 
 
 ### Solution {/* #solution */}
 
+<Picture name="kayak-worth-more" />
+
 **Message 1: the property distribution at Sun Bear's basis.** A distribution of appreciated property reduces stock basis by its **FMV**. Sun Bear's \$18,000 gain under §311(b) is already in box 8a and has already increased Dana's basis; reducing basis by only \$12,000 would leave her \$18,000 of basis for value she has already taken out. The draft took the corporation's basis from the attached statement instead of the K-1 amount. Distributions are **\$55,000**, and Dana's basis in the stock she received is \$30,000.
 
 **Message 2: nondeductible expenses omitted.** The penalty and the disallowed meals cannot be deducted, but they still reduce stock basis, at step 3, after distributions and before losses. Enter **\$3,000** on line 8a.
@@ -195,7 +197,7 @@ Jordan's \$20,000 of basis (\$12,000 of stock and \$8,000 of debt) must absorb \
 
 #### Dana's Basis and Holding Period in the Distributed Stock {/* #danas-basis-and-holding-period-in-the-distributed-stock */}
 
-<Picture name="shares" />
+<Picture name="holding-clock-restarts" />
 
 The corrected schedule settles one more figure that Dana's file needs: her basis in what she received. A shareholder who receives property from a corporation, S or C, takes it at its FMV (§301(d)), so Dana's basis in the publicly traded stock is \$30,000, the same amount that reduced her stock basis in Sun Bear. Her holding period starts the day after the distribution. Sun Bear's holding period since 2021 does not carry over, because her basis is not determined by reference to Sun Bear's, so if she sells the stock within a year of receiving it, her gain or loss is short-term.
 
@@ -224,7 +226,7 @@ Polar recognizes a \$25,000 gain under §311(b) when it distributes the stock, a
 
 {/* #EX-TCP-00002 */}
 
-<Picture name="equal-shares" />
+<Picture name="indoor-climbing-gym" />
 
 Grizzly Partners LP is a calendar-year limited partnership that owns and runs an indoor climbing gym. Jamie, the only general partner, manages it; Sarah is the limited partner. They share profits and losses 50/50, and the agreement shares excess nonrecourse liabilities the same way.
 
@@ -297,6 +299,8 @@ The preparer made no entry for the refinancing because Grizzly's total debt did 
 - **The refinancing.** Total debt did not change, but Jamie's share did. He bore all of the recourse line; he bears half of the nonrecourse loan that replaced it. The \$40,000 decrease is a deemed cash distribution.
 - **Sarah's loan.** A loan from a partner on which no other partner is liable belongs entirely to the lender. None of it is Jamie's.
 - **The land mortgage.** The draft subtracted the whole \$20,000 of relief but never added back Jamie's \$10,000 share of the same debt as a partnership liability. The mortgage is less than the land's basis and the land has no built-in gain, so the regulations' special tiers for contributed property give him nothing extra, and the 50% profit share applies. Net relief is **\$10,000**.
+
+<Picture name="rope-ends-here" />
 
 **Not flagged: gain on distributions in excess of basis.** With the liabilities right, Jamie's basis before distributions is \$75,000 (\$44,000 + \$30,000 + \$1,000), and he received \$85,000 of money: \$35,000 of cash and \$50,000 of deemed cash. The \$10,000 excess is **gain under §731(a)**, treated as gain from the sale of his partnership interest and generally capital, on Form 8949.
 

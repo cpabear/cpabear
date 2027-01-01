@@ -5,7 +5,7 @@ description: "Security awareness training, vulnerability scans, penetration test
 
 # Security Testing
 
-<Picture name="soc-trust-boundary" />
+<Picture name="test-the-lock" />
 
 A security policy on paper proves little. The question for a CPA is whether the controls it describes are suitably designed and actually work. **Security testing**, in the blueprint's sense, is the work a CPA does to answer that question: understanding how an entity builds security awareness, walking through its security procedures, documenting what testing finds, and detecting deficiencies against the Trust Services Criteria in a SOC 2® engagement.
 
@@ -48,7 +48,7 @@ An effective program trains people at onboarding and then regularly, at least an
 
 ### Procedures to Understand and Evaluate the Program {/* #procedures-to-understand-and-evaluate-the-program */}
 
-<Picture name="staff-class" />
+<Picture name="security-training-room" />
 
 To understand how the entity communicates security knowledge, and whether the program works, the CPA can:
 
@@ -273,7 +273,7 @@ A recommendation is the CPA's advice, and management decides what to do with it.
 
 A risk rating combines two judgments: how likely the weakness is to be exploited or to cause harm, and how much harm would follow if it were. Many organizations score each on a scale of 1 to 5, multiply the two scores, and map the product to a rating band; others plot the two on a grid, often called a heat map. Either way, the rating follows the organization's own scale, which the report should state.
 
-<Picture name="servers" />
+<Picture name="weakness-on-the-street" />
 
 Likelihood depends on the facts around the weakness, including other controls. A weakness on a system that anyone on the internet can reach is more likely to be exploited than the same weakness on an isolated internal system, and a compensating control, such as monitoring that would catch misuse quickly, lowers likelihood too. Impact depends on what is at stake: the data, systems, and processes the weakness exposes. Because a rating measures risk, the same condition can carry different ratings in different places.
 
@@ -325,7 +325,7 @@ A risk rating combines likelihood and impact on the organization's own scale. Gr
 
 ### Following Up on Findings {/* #following-up-on-findings */}
 
-<Picture name="checklist" />
+<Picture name="reopened-finding" />
 
 A finding stays open until there is evidence that it has been fixed. Management's statement that the problem is solved, or a ticket marked closed, is where follow-up starts, not where it ends. Whoever tracks findings, often internal audit or the security team, obtains evidence that the fix works before closing the item, usually by retesting: rescanning a system, inspecting a changed configuration, or testing instances of a control.
 
@@ -356,7 +356,7 @@ A finding is closed on evidence, not on management's word. The finding's cause w
 
 ## Walkthroughs of IT Security Procedures {/* #walkthroughs-of-it-security-procedures */}
 
-<Picture name="search" />
+<Picture name="follow-one-case" />
 
 A **walkthrough** follows a procedure from start to finish to see how the entity actually performs it, then compares what was observed with what the documented policy requires. The steps are:
 
@@ -530,7 +530,7 @@ The direction of a trace decides what it can find. Following independent records
 
 ## Using Vulnerability Scans and Penetration Tests {/* #using-vulnerability-scans-and-penetration-tests */}
 
-<Picture name="firewall-shield-wall" />
+<Picture name="hired-burglar" />
 
 The entity's own technical testing is evidence too. As the [Mitigation](./mitigation.md) chapter explains, a **vulnerability scan** is an automated, frequent check for known weaknesses, and a **penetration test** is a periodic attempt by skilled testers to exploit weaknesses the way a real attacker would. Penetration tests are described by how much the testers know at the start:
 
@@ -685,7 +685,7 @@ Grizzly's control is that each high-risk finding is fixed, or its risk formally 
 
 ## Evaluating Security Controls in a SOC 2® Engagement {/* #evaluating-security-controls-in-a-soc-2-engagement */}
 
-<Picture name="audit" />
+<Picture name="criteria-measuring-stick" />
 
 In a SOC 2® engagement, the service auditor evaluates whether the service organization's controls achieve its **service commitments and system requirements** related to security, using the **Trust Services Criteria**. The criteria for security are the **common criteria**, numbered CC1 through CC9, which apply in every SOC 2® engagement whatever other categories are included.
 
@@ -722,7 +722,7 @@ The common criteria apply in every SOC 2® engagement. CC1 through CC5 restate C
 
 ### Design Deficiencies and Operating Deviations {/* #design-deficiencies-and-operating-deviations */}
 
-<Picture name="keys" />
+<Picture name="weak-lock-or-left-open" />
 
 Each finding against these criteria is either a **design deficiency**, where a needed control is missing or would not meet the criterion even if performed perfectly (a password policy that allows 4-character passwords, or no test environment, so changes reach production untested under CC8.1), or an **operating deviation**, where a suitably designed control was not performed as designed during the period (a quarterly access review skipped during staff turnover, or a monitoring tool left offline for three weeks under CC7.2). [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md) explains how to tell them apart, how a deviation is investigated, and how the result reaches the report, and its [security case](../soc-engagements/soc-2-control-cases.md#case-3-security) follows late removals of access under CC6.2 from the sample to a qualified opinion.
 

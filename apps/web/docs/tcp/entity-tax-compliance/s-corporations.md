@@ -15,7 +15,7 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) made no
 
 ## Eligibility in Brief {/* #eligibility-in-brief */}
 
-<Picture name="shareholders" />
+<Picture name="one-hundred-seats" />
 
 REG covers the requirements in depth; TCP assumes you know them. A corporation can elect and keep S status only if it is a **domestic** corporation with no more than **100 shareholders** (family members can count as one), only **eligible shareholders** (individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations, but not partnerships, corporations, or nonresident aliens), and **one class of stock** (differences in voting rights alone are allowed). An S corporation generally must use a calendar year unless it has a business purpose for a fiscal year or makes a §444 election.
 
@@ -40,7 +40,7 @@ An S election terminates when the corporation stops meeting the eligibility rule
 
 When an election terminates partway through a year, the corporation's year splits in two (§1362(e)). The **S short year** runs from the first day of the year through the day before the termination date and is reported on Form 1120-S; the **C short year** begins on the termination date and is reported on Form 1120. Both returns are due on the due date of the C short-year return, including extensions, and the C short year's income is annualized to figure its tax.
 
-<Picture name="weigh-dates" />
+<Picture name="year-cut-in-two" />
 
 The year's items are split between the two short years pro rata by days, unless the corporation elects to close its books on the termination date and assign each item to the period in which it actually arose. That election needs the consent of everyone who was a shareholder at any time during the S short year and everyone who is a shareholder on the first day of the C short year. In one case, closing the books is not a choice: if 50% or more of the corporation's stock is sold or exchanged during the year, the daily method is unavailable, and actual results decide the split. Either way, the S short year's income is then allocated among its shareholders per share, per day, as in any S year.
 
@@ -162,7 +162,7 @@ Stock basis is adjusted in a fixed order: increases first, then distributions, t
 
 ### Contributions of Noncash Property {/* #contributions-of-noncash-property */}
 
-<Picture name="section-351-control" />
+<Picture name="kitchen-into-the-company" />
 
 A shareholder who contributes property to an S corporation follows the same **§351** rules as for a C corporation. If the contributing shareholders have at least 80% control immediately afterward, no gain or loss is recognized, except to the extent of boot.
 
@@ -224,6 +224,8 @@ Jordan controls Bear Co., so §351 applies, but under §357(c) he recognizes gai
 
 ## Debt Basis {/* #debt-basis */}
 
+<Picture name="signature-is-not-a-loan" />
+
 Here S corporations differ sharply from partnerships. A partner's basis includes a share of the partnership's debts. An S corporation shareholder gets **no** basis from the corporation's debts, even debts the shareholder guarantees. The only debt that counts is **debt basis** from loans the shareholder makes **directly** to the corporation.
 
 | Source of debt | Effect on the shareholder's basis |
@@ -265,7 +267,7 @@ The loss reduces stock basis first and then debt basis. Kim's direct loan gives 
 
 ### Restoring Debt Basis and Repayments {/* #restoring-debt-basis-and-repayments */}
 
-<Picture name="basis-two-way-tanks" />
+<Picture name="refill-the-first-bucket" />
 
 In a later year, the **net increase** (income less losses and distributions) restores **debt basis first**, up to its original amount, before increasing stock basis. If the loan is repaid during a year, that year's net increase restores debt basis effective immediately before the repayment. If the corporation repays the loan in full while debt basis is still reduced, the shareholder recognizes gain equal to the repayment minus the reduced debt basis. A partial repayment is gain in proportion: each dollar repaid carries the same fraction of gain as the loan as a whole (see REG's [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) chapter). The gain is capital if the loan is evidenced by a note, and ordinary if it is an open account advance: an advance with no separate written instrument, which the regulations treat, together with the shareholder's other such advances and repayments, as a single debt while the total owed at year-end is \$25,000 or less.
 
@@ -410,7 +412,7 @@ AAA starts at \$10,000 and rises by the \$20,000 of income to \$30,000; Jordan's
 
 ### Distributions of Noncash Property {/* #distributions-of-noncash-property */}
 
-<Picture name="factory-machine" />
+<Picture name="tractor-to-the-owner" />
 
 An S corporation that distributes appreciated property recognizes **gain** as if it sold the property at FMV, just as a C corporation would. The difference is that the gain passes through to the shareholders and increases their stock basis before the distribution reduces it. Loss on depreciated property is **not** recognized. The shareholder's basis in the property is its **FMV**.
 

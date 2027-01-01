@@ -59,6 +59,8 @@ Before reading the solution, work each message against the source data, then rea
 
 ### Solution {/* #solution */}
 
+<Picture name="net-check-is-not-price" />
+
 **Message 1: the sales price.** The draft used cash to seller, the price after commissions and after the mortgage payoff. Paying off Logan's own mortgage out of the proceeds does not reduce what he realized, and commissions belong in basis as an expense of sale. The gross sales price is the \$1,000,000 on Form 1099-S, split by the appraisal: \$800,000 for the building and \$200,000 for the land, with the \$50,000 of costs split the same way (\$40,000 and \$10,000). The building goes in Part III. The land goes in Part I, line 2, with a gain of \$200,000 - \$165,000 - \$10,000 = **\$25,000**.
 
 **No message: depreciation allowable.** A building listed for rent is in service even while vacant, so \$15,000 of depreciation was allowable in each of 2021 and 2022. Basis falls by that \$30,000 although it was never deducted, so the depreciation on line 24 is **\$187,500**, not \$157,500. Because it was missed on two consecutive returns, Logan can generally recover the \$30,000 by filing Form 3115 with his 2026 return, deducting it on Schedule E as a §481(a) adjustment. Without the method change, the deduction is lost but the basis reduction stands.
@@ -70,6 +72,8 @@ In Part III the building shows a gross sales price of \$800,000, cost plus expen
 **Message 4: unrecaptured §1250 gain.** The building's gain is §1231 gain, but the part that reflects depreciation is taxed at up to 25%. The worksheet starts with the lesser of the depreciation (\$187,500) or the gain (\$362,500), which is \$187,500. That is less than the net §1231 gain on line 8, but the lookback below reduces it.
 
 **Message 2: the trade-in.** Section 1031 has applied only to real property since 2018, so the trade-in is a sale of the old truck to the dealer for the \$34,000 allowance. The gain is \$34,000 - \$2,949 = **\$31,051**, less than the \$61,051 of depreciation, so all of it is §1245 ordinary income. The new truck's basis is its full \$75,000 cost (\$41,000 of cash plus the \$34,000 allowance), and because Logan acquired it after January 19, 2025, it gets 100% bonus depreciation: Schedule C depreciation rises by \$31,051. Taxable income does not change, but self-employment income falls by \$31,051: the extra depreciation reduces Schedule C, while gain reported on Form 4797 is not self-employment income.
+
+<Picture name="skid-steer-loader" />
 
 **Message 3: recapture on the installment sale.** All recapture is recognized in the year of sale. The skid steer's \$45,000 gain is less than its \$80,000 of depreciation, so all of it is §1245 recapture, reported in Part III for 2026. On Form 6252, line 12 becomes \$45,000, which makes line 13 \$45,000 and line 14 zero, so nothing is left for the installment method. The payments in 2027 and 2028 bring only interest income. The draft's \$15,000 on line 4 comes out, and the gain moves from §1231 to ordinary.
 
@@ -212,11 +216,15 @@ Basis includes the expense of sale, as Form 4797 does. Line 8 is a \$550,000 net
 
 **Message 1: book basis.** Panda acquired the router after January 19, 2025, so it claimed 100% bonus depreciation in 2025, and its tax basis is zero. The gain is **\$330,000**, less than the \$400,000 of depreciation, so all of it is §1245 ordinary income in Part III. The draft's \$10,000 §1231 loss was a book number. Had Panda bought the router under a binding contract signed before January 20, 2025, its 2025 bonus rate would have been 40%, and its basis would be higher; either way the tax ledger, not the reviewer's assumption, supplies the figure.
 
+<Picture name="mortgage-taken-over" />
+
 **Message 4: the mortgage.** Right as reported. The buyer's assumption of Panda's \$500,000 mortgage is part of the amount realized, and the \$60,000 of costs is already in basis as an expense of sale. Clear the message with a note citing the closing statement. A mortgage assumed by the buyer and a mortgage paid off from the proceeds, as in Logan's sale, are in the price either way.
 
 **Message 2: §291.** A corporation's building sold at a gain goes in Part III. For the warehouse, the gross sales price is \$900,000, cost plus expense of sale \$825,000, depreciation \$360,000, adjusted basis \$465,000, and gain \$435,000. There is no §1250 recapture, because the depreciation was straight-line, but §291 makes 20% of the lesser of the gain or the depreciation ordinary: 20% × \$360,000 = **\$72,000** on line 28f. The other \$363,000 goes through line 34 to line 6. The warehouse land stays in Part I, line 2, at \$85,000. The same computation for the headquarters building would give \$22,000, but that sale has a larger problem.
 
 **Message 3: the forklift.** Insurance proceeds of \$28,000 against a zero basis are a \$28,000 casualty gain, and since Panda will not replace the forklift, there is no §1033 deferral to elect. The gain is less than the \$40,000 of depreciation, so all of it is §1245 recapture. It is reported on Form 4684, Section B, and runs through Form 4797, Part III, to line 14; nothing above recapture returns to Form 4684 for the casualty netting.
+
+<Picture name="owner-buys-headquarters" />
 
 **No message: the buyer of the headquarters.** The purchase agreement names Kai, who owns 80% of Panda. Two related party rules apply, and the draft's single line netted them away. Each asset is computed separately. The building's gain is \$420,000 - (\$500,000 - \$190,000) = \$110,000. Kai will depreciate it as rental property, and Panda is his controlled entity, so §1239 makes all **\$110,000** ordinary income (Part II, line 11), not §1231 gain with a §291 slice. The land's \$70,000 loss (\$180,000 - \$250,000) is not covered by §1239, because land is not depreciable, but Panda and Kai are related under §267, so the loss is **disallowed**. It cannot offset the building's gain. Kai's basis in the land is his \$180,000 cost, and if he later sells it at a gain, the \$70,000 reduces that gain.
 
@@ -253,7 +261,7 @@ stack max=988000 The corrected schedule: $988,000
 | **Form 1120, line 8, capital gain net income** | **\$50,000** | **\$0** |
 | Capital loss carryover to 2027 | \$0 | \$52,000 |
 
-<Picture name="factory-machine" />
+<Picture name="wood-router-machine" />
 
 The recapture on line 14 is the router's \$330,000, the §291 amount of \$72,000, and the forklift's \$28,000. Panda's gains in taxable income rise from \$50,000 to \$540,000, an increase of \$490,000, or \$102,900 of tax at 21%. Only \$438,000 of that is new gain: \$340,000 on the router, \$28,000 on the forklift, and \$70,000 from the land loss that can no longer offset the building's gain. The other \$52,000 comes from character. A corporation pays one rate on all its income, but only capital gains, including a net §1231 gain, can absorb a capital loss carryover. The net §1231 gain fell from \$550,000 to \$448,000, so \$52,000 of the carryover goes unused and carries to 2027 (it expires after 2029).
 

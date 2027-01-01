@@ -22,7 +22,7 @@ This chapter covers how organizations plan for disruptions (business resiliency,
 | **Business continuity plan (BCP)** | The whole organization | Keeping critical business functions running during and after a disruption: people, processes, facilities | How does **Bear Co.** keep paying employees if its main office floods? |
 | **Disaster recovery plan (DRP)** | IT systems and data | Restoring technology (servers, networks, databases, applications) after a disruption | How does **Bear Co.** restore its ERP system and database after a server failure? |
 
-<Picture name="servers" />
+<Picture name="backup-generator-truck" />
 
 The DRP is usually a component of the BCP: the continuity plan says which business functions must keep going, and the recovery plan says how the technology behind them comes back.
 
@@ -140,7 +140,7 @@ The recovery site must meet the recovery time objective first, and the cheapest 
 
 ### Protecting the Primary Site {/* #protecting-the-primary-site */}
 
-<Picture name="data-center" />
+<Picture name="server-room-cooling" />
 
 A recovery site is the answer to losing the primary site. **Environmental protections** make that loss less likely, and the SOC 2® availability criteria list them beside backups and recovery infrastructure. Power failures are among the most common causes of outages, so the core protections are layered:
 
@@ -184,6 +184,8 @@ A UPS and a generator solve different halves of the problem. The UPS has no gap 
 | **Asynchronous replication** | Copies changes to a secondary system shortly after they occur, often to a distant site | Fast and suits long distances, but the most recent changes can be lost if the primary fails |
 
 The objectives are to minimize downtime through quick failover, to protect against data loss by keeping copies in a separate location, and to support systems that must be highly available. Copies can also share the load of read requests.
+
+<Picture name="twin-data-centers" />
 
 **Example:** **Kingfisher Industries** replicates its financial database to a second data center 200 miles away. When the primary data center loses power during month-end close, the secondary site takes over within minutes and the close continues.
 
@@ -277,7 +279,7 @@ A RAID 5 array runs on after one disk fails, working out the missing data from p
 
 ## Business Impact Analysis (BIA) {/* #business-impact-analysis-bia */}
 
-<Picture name="hourglass" />
+<Picture name="domino-of-downtime" />
 
 A **business impact analysis (BIA)** identifies an organization's critical business functions and estimates what a disruption to each would cost. The BIA drives the rest of availability planning: what to protect, how fast it must come back, and how much to spend.
 
@@ -674,7 +676,7 @@ A differential backup copies everything changed since the last full backup, so i
 
 ### Recovery Considerations {/* #recovery-considerations */}
 
-<Picture name="checklist" />
+<Picture name="restore-test" />
 
 Choosing a backup type is only part of the design. When evaluating a backup strategy, ask:
 
@@ -705,7 +707,7 @@ Evaluate a backup strategy against each recovery objective in turn. The recovery
 
 ### Backup Retention and the 3-2-1 Rule {/* #backup-retention-and-the-3-2-1-rule */}
 
-<Picture name="filing-cabinet" />
+<Picture name="three-copies-two-media" />
 
 Two more questions shape a backup design: how many copies exist, and how far back they reach.
 

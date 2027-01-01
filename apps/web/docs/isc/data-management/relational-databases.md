@@ -340,7 +340,7 @@ A foreign key holds the primary key of a record in another table. The table that
 
 ### Composite Keys {/* #composite-keys */}
 
-<Picture name="two-key-encryption" />
+<Picture name="two-halves-one-ticket" />
 
 A **composite key** is a primary key made of two or more fields that identify a record only together. No single field in InvoiceLines is unique (invoice 5001 has two lines, and product 201 appears on three invoices), but the pair (InvoiceID, ProductID) is, so it is the table's primary key.
 
@@ -536,7 +536,7 @@ In a one-to-many relationship, the foreign key goes in the table on the many sid
 
 ### Self-Referencing Relationships {/* #self-referencing-relationships */}
 
-<Picture name="staff-class" />
+<Picture name="org-chart-dolls" />
 
 A foreign key can refer to its own table. Bear Co.'s payroll database records each employee's manager in a ManagerID field of its Employees table, and a manager is an employee too, so ManagerID refers to Employees.EmployeeID. This is a **self-referencing** (or **recursive**) relationship. It is one-to-many inside a single table, one manager with many direct reports, and it is how databases store hierarchies: the reporting lines along which approvals are routed, or a chart of accounts in which each account rolls up to a parent account.
 
@@ -593,7 +593,7 @@ A `CHECK` tests each row on its own, and it can compare two fields of that row. 
 
 ### Entity Integrity {/* #entity-integrity */}
 
-<Picture name="bills" />
+<Picture name="twin-claim-tickets" />
 
 Every table has a primary key, and no primary key value is NULL or duplicated, so every record can be identified without ambiguity. Without it, two invoices could both be numbered 5003: a payment applied to "invoice 5003" could clear the wrong one, a sales total could count one of them twice, and an auditor selecting 5003 for testing would not know which document to ask for. With the key declared, the database rejects the second one. (This is SQLite's message; other products word it differently.)
 
@@ -797,7 +797,7 @@ The query joins each payment to its vendor and keeps the rows in which PaymentDa
 
 ### Domain Integrity {/* #domain-integrity */}
 
-<Picture name="form" />
+<Picture name="shape-sorter" />
 
 Every value must belong to its field's **domain**: the values that make sense for it, defined by data type, size, format, allowed values or range, and whether it may be empty. Beyond the data type, two constraints apply the rule. `NOT NULL` requires a value; an invoice with no date cannot be assigned to a period and escapes every cutoff test. `CHECK` tests each value against a condition, such as `CHECK (Amount > 0)` or `CHECK (Status IN ('Open', 'Paid', 'Disputed'))`. Without the status check, a clerk can type "Pd," and the invoice drops out of every report that filters on the recognized statuses.
 
@@ -1160,7 +1160,7 @@ A rule enforced only in an application protects only the data that passes throug
 
 ## The Data Dictionary {/* #the-data-dictionary */}
 
-<Picture name="law-books" />
+<Picture name="dictionary-of-fields" />
 
 A **data dictionary** is a catalog of **metadata**, or data about the data: for every table and field, what it means, how it is stored, what values it may hold, and who is responsible for it. It lets someone who did not design the database read it correctly. For an examiner it is also the standard: it states what the database is *supposed* to enforce, so both the schema and the data are tested against it.
 

@@ -5,7 +5,7 @@ description: "ERP and accounting information systems, transaction cycles, and pr
 
 # Enterprise and Accounting Information Systems
 
-<Picture name="dominoes" />
+<Picture name="one-sale-many-ripples" />
 
 A sale at a modern company does not get typed into a journal. Someone enters an order, and the system takes it from there: it checks credit, reserves inventory, triggers shipping, creates an invoice, and posts revenue, receivables, and cost of goods sold to the general ledger. The systems that do this work are **enterprise resource planning (ERP) systems** and **accounting information systems (AIS)**. Because so much of the accounting happens inside them, a CPA has to understand how they are built, what other systems feed them, and which controls keep their processing complete and accurate.
 
@@ -15,7 +15,7 @@ This chapter describes ERP systems and the business processes an AIS supports, t
 
 ## Enterprise Resource Planning (ERP) Systems {/* #enterprise-resource-planning-erp-systems */}
 
-<Picture name="team" />
+<Picture name="shared-big-table" />
 
 An **ERP system** is an integrated software platform that runs an organization's core business processes from one shared database. Instead of separate programs for finance, purchasing, sales, and human resources, each with its own copy of the data, the ERP system's modules all read from and write to the same records.
 
@@ -87,7 +87,7 @@ Integration is the strength of an ERP system: one entry updates every module it 
 
 ### Master Data Controls {/* #master-data-controls */}
 
-<Picture name="customer-cards" />
+<Picture name="address-card-master" />
 
 Every module of an ERP system draws on the same **master data**: the relatively permanent records about customers, vendors, employees, products, prices, and the chart of accounts. Transactions come and go, but each one picks up its details from the master records. A vendor's bank account is entered once and used for every payment to that vendor, and a customer's credit limit is set once and checked against every order. That makes a single change to master data as powerful as thousands of transactions: change one vendor's bank account, and every later payment to that vendor goes to the new account.
 
@@ -133,7 +133,7 @@ A change to a vendor's bank account redirects every later payment to that vendor
 
 ## Accounting Information Systems (AIS) {/* #accounting-information-systems-ais */}
 
-<Picture name="ledger" />
+<Picture name="transactions-funnel-to-books" />
 
 An **accounting information system (AIS)** is the part of an organization's information system that collects, records, stores, and processes financial data to produce information for decision makers. An AIS may be a set of modules within an ERP system or a standalone application. The blueprint lists the key business processes an AIS supports:
 
@@ -185,7 +185,7 @@ Each AIS business process has its own activities and documents. A material requi
 
 ### Batch and Real-Time Processing {/* #batch-and-real-time-processing */}
 
-<Picture name="filing-pile" />
+<Picture name="payroll-batch-oven" />
 
 An AIS records transactions in one of two ways. In **batch processing**, transactions are collected over a period and processed together in a single run: a week of time cards becomes a payroll run, and a day's customer checks become a cash receipts run. Batch processing is efficient for large volumes of similar transactions that do not need an immediate response, and it suits batch totals, because each batch has a clear beginning and end. Its drawback is timing. Between runs the master files are out of date, so a customer's balance does not reflect payments received since the last run.
 
@@ -302,7 +302,7 @@ The audit trail links each reported amount to its transactions and each transact
 
 ## Systems That Interact with ERP and AIS {/* #systems-that-interact-with-erp-and-ais */}
 
-<Picture name="bike-website" />
+<Picture name="connected-shop-plugs" />
 
 An ERP system rarely works alone. It receives orders from e-commerce sites, sends payment files to banks, exchanges documents with customers and suppliers, sends data to payroll providers and data warehouses, and in some industries reads from or writes to a blockchain. The blueprint asks you to **recognize** these other systems, and it names two: electronic data interchange and blockchain.
 
@@ -511,6 +511,8 @@ An integrated suite keeps its modules on one shared database, with few interface
 
 ## Controls Over Processing Integrity {/* #controls-over-processing-integrity */}
 
+<Picture name="clean-water-pipeline" />
+
 **Processing integrity** means that system processing is complete, valid, accurate, timely, and authorized to meet the entity's objectives. It is one of the five Trust Services categories, so it can be the subject of a SOC 2® engagement as well as an everyday control concern.
 
 Processing controls are usually grouped by where they act:
@@ -532,7 +534,7 @@ Input validation deserves special attention because errors are cheapest to stop 
 | **Batch totals** | Compares control totals (record counts, dollar totals, hash totals) before and after processing | The total of invoices entered must equal the batch control total |
 | **Duplicate check** | Rejects a transaction already entered | The system refuses a second payment of the same invoice number |
 
-<Picture name="calculator-tape" />
+<Picture name="sum-of-employee-cards" />
 
 A **hash total** is the sum of a field that has no meaning as a total, such as vendor or employee numbers. Nobody uses the figure itself; it exists only so that a record added, dropped, or altered between two points changes the total and shows up.
 
@@ -693,7 +695,7 @@ The processing integrity criteria follow the flow of data. PI1.1 comes first: th
 
 ### Run-to-Run Totals and Sequence Checks {/* #run-to-run-totals-and-sequence-checks */}
 
-<Picture name="three-gates" />
+<Picture name="baton-relay-count" />
 
 Input controls stop errors at entry. Two of the processing controls in the first table catch what happens afterward, as data moves through the system.
 
@@ -749,7 +751,7 @@ Prenumbered documents are a control only if someone accounts for the numbers. A 
 
 ### Output Controls {/* #output-controls */}
 
-<Picture name="pay-stubs" />
+<Picture name="payslips-sealed" />
 
 Output is where processing reaches people: reports, payroll registers, checks, invoices, and files sent to banks and customers. Output controls make sure it is complete and accurate and that it reaches only the people entitled to it.
 
@@ -780,7 +782,7 @@ Output controls cover two things: whether output is complete and accurate, and w
 
 ## Reconciling Actual Processes to Documented Procedures {/* #reconciling-actual-processes-to-documented-procedures */}
 
-<Picture name="watched-count" />
+<Picture name="desk-differs-from-chart" />
 
 Organizations document their processes as **flowcharts**, **business process diagrams** (often in the standard Business Process Model and Notation, BPMN), and **narratives** that describe the steps, controls, and people in words, and the blueprint asks you to reconcile what actually happens in a key process to what that documentation says. The tool is a **walkthrough**: trace a transaction from initiation through processing, recording, and reporting, and compare each observed step, document, person, and tool with the documentation. Each difference is then sorted as out-of-date documentation, an inefficient step, a control missing from the design, or a documented control that was not performed (a deviation), and a walkthrough shows only that a control is implemented, not that it operated throughout a period. The [Reconciling and Improving Processes](../data-management/reconciling-and-improving-processes.md#reconciling-the-observed-process-to-the-documented-process) chapter explains the method and works a full purchase-to-pay case.
 
@@ -825,6 +827,8 @@ A walkthrough sorts each finding by what it means. When the process and its docu
 The blueprint also asks you to determine changes that would improve how an AIS performs. Three are named.
 
 **Robotic process automation (RPA)** uses software "bots" to perform repetitive, rule-based tasks that people used to do by hand: matching invoices to purchase orders and receiving reports, comparing bank transactions to the ledger, posting recurring journal entries, or compiling standard reports. Bots work quickly, around the clock, and consistently, and they log what they do. The catch is that a bot automates whatever process it is given, flaws included. Bots also break when the systems they read from change, and each bot needs its own credentials, which should carry only the access the task requires. So RPA needs controls of its own: change management over the bot's logic, monitoring of its output, and least-privilege access.
+
+<Picture name="robot-matches-invoices" />
 
 **Example:** **Grizzly Inc.**'s accounts payable clerks match 2,000 vendor invoices a month to purchase orders and receiving reports by hand, at about 6 minutes each, or 200 hours a month. The work follows fixed rules and draws on stable systems, so it suits RPA. A bot matches the invoices that agree and routes the rest to a clerk. If 90% match automatically, the clerks review only 200 exceptions a month, about 20 hours of work. Grizzly Inc. should also add the bot's own controls: approval and testing of its matching rules, a clerk who works the exception queue every day, and a bot account that can match invoices but cannot approve payments.
 

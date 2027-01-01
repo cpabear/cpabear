@@ -5,7 +5,7 @@ description: "The NIST CSF, NIST Privacy Framework, NIST SP 800-53, CIS Controls
 
 # NIST, CIS, and COBIT Frameworks
 
-<Picture name="law-books" />
+<Picture name="framework-scaffold" />
 
 Laws such as HIPAA and the GDPR say what an organization must protect, but they say little about how to organize the work. That is the job of frameworks: published structures that an organization adopts to decide what its security and privacy program should achieve, which controls to put in place, and how its board and management should govern technology. Most are voluntary, yet they are everywhere in practice. A CISO's report to the board, a company's security policies, and the control lists that auditors test all tend to speak their language, so a CPA who advises on or tests a security program needs to recognize them.
 
@@ -61,7 +61,7 @@ NIST CSF 2.0 has three parts. The CSF Core is a taxonomy of cybersecurity outcom
 | **Respond (RS)** | Actions regarding a detected incident are taken | Incident management, analysis, reporting and communication, mitigation |
 | **Recover (RC)** | Assets and operations affected by an incident are restored | Recovery plan execution, recovery communication |
 
-<Picture name="board" />
+<Picture name="wheel-with-hub" />
 
 The functions are meant to operate at the same time and continuously, not in sequence. Govern sits at the center, informing how the organization carries out the other five. Govern also took over activities that CSF 1.1 had placed under Identify, including risk management strategy and **cybersecurity supply chain risk management**: setting the cybersecurity requirements suppliers must meet, assessing suppliers before entering into a relationship, and monitoring them for as long as it lasts.
 
@@ -247,7 +247,7 @@ CSF 2.0 describes each Tier's risk management practices, including how the organ
 
 ### Organizational Profiles {/* #organizational-profiles */}
 
-<Picture name="checklist" />
+<Picture name="now-and-goal-profiles" />
 
 A **Current Profile** describes the Core outcomes an organization is achieving now. A **Target Profile** describes the outcomes it wants to achieve. The gap between them becomes the action plan. CSF 2.0 also describes **Community Profiles**, shared baselines that a sector or other group develops for organizations with similar needs.
 
@@ -278,7 +278,7 @@ CSF 2.0 sets out five steps for creating and using an Organizational Profile:
 4. **Analyze the gaps and create an action plan.** Compare the Current and Target Profiles and develop a prioritized plan for closing the differences, such as a risk register or a plan of action and milestones.
 5. **Implement the action plan and update the Profile.** Carry out the plan to move toward the Target Profile, and update the Profile as the work proceeds.
 
-<Picture name="bike-website" />
+<Picture name="online-store-profile" />
 
 Because cybersecurity risk management never ends, an organization repeats the steps as needed. For example, Bear Co. scopes a Profile to its online store, gathers the store's policies and business impact analysis, and documents its current and target outcomes. The comparison shows that customer data is backed up but restores have never been tested, so the action plan assigns quarterly restore tests to the IT manager, with a deadline. Once the tests are running, Bear updates its Current Profile, and the next gap analysis starts from there.
 
@@ -365,7 +365,7 @@ The CSF states outcomes, and NIST supplements it with online resources. Informat
 
 ## NIST Privacy Framework {/* #nist-privacy-framework */}
 
-<Picture name="locked-files" />
+<Picture name="blinds-on-windows" />
 
 The **NIST Privacy Framework** is a voluntary tool for managing privacy risk as part of enterprise risk management. Version 1.0 was issued in January 2020. NIST released version 1.1 in final form on December 8, 2026; it keeps the five Core Functions and calls the other two parts Organizational Profiles and Tiers, as the CSF does. The 2027 Blueprint uses version 1.0's names, so study those.
 
@@ -465,7 +465,7 @@ A privacy risk assessment finds the problematic data actions, estimates how like
 | **Avoid** | Decide that the risks outweigh the benefits, and forgo or end the processing |
 | **Accept** | Decide that problems for individuals are minimal or unlikely, so the benefits outweigh the risks and further mitigation is not needed |
 
-<Picture name="mailbox" />
+<Picture name="awkward-coupon" />
 
 For example, Grizzly Inc. plans to use purchase histories to infer which customers are expecting a baby and mail them coupons. Its assessment flags the inference as a problematic data action, since a coupon arriving at a shared home could reveal a pregnancy to others. Grizzly could mitigate the risk by showing the offers only inside each customer's password-protected account, share it by explaining the inference and asking customers to opt in, or avoid it by dropping the plan.
 
@@ -635,7 +635,7 @@ Many SP 800-53 controls contain organization-defined parameters, written in brac
 
 ## CIS Controls v8.1 {/* #cis-controls-v81 */}
 
-<Picture name="shield" />
+<Picture name="prioritized-armor" />
 
 The **CIS Controls**, published by the Center for Internet Security, are a prioritized set of security actions that defend against the most common attacks. Version 8.1, released in 2024, kept the 18 Controls of version 8 and added a **Govern** security function to align with NIST CSF 2.0. Each Control contains specific actions called safeguards. The References cover each Control's overview and its "Why is this Control critical?" explanation.
 
@@ -733,7 +733,7 @@ The CIS Controls separate finding known weaknesses from testing defenses the way
 
 ### Controls That Are Easy to Confuse {/* #controls-that-are-easy-to-confuse */}
 
-<Picture name="two-books" />
+<Picture name="two-lookalike-tools" />
 
 A few Controls sit side by side and sound alike. Their overviews and "Why is this Control critical?" sections draw the lines between them.
 
@@ -780,6 +780,8 @@ Controls 12 and 13 both concern the network but do different jobs. Control 12 ma
 ---
 
 ## COBIT 2019 {/* #cobit-2019 */}
+
+<Picture name="captain-and-crew" />
 
 **COBIT 2019** is ISACA's framework for the governance and management of enterprise information and technology (I&T). The References cover *COBIT 2019 Framework: Introduction and Methodology*, Chapters 1 through 5. COBIT's starting point is that **governance** and **management** are different activities. Governance, usually the board's job, **evaluates** stakeholder needs, **directs** the enterprise by setting priorities, and **monitors** performance. Management **plans, builds, runs, and monitors** activities in line with that direction. COBIT organizes its 40 governance and management objectives into five domains on that basis: Evaluate, Direct and Monitor (EDM) for governance, and Align, Plan and Organize (APO); Build, Acquire and Implement (BAI); Deliver, Service and Support (DSS); and Monitor, Evaluate and Assess (MEA) for management.
 
@@ -944,6 +946,8 @@ COBIT 2019 builds a governance system from seven components that must work toget
 </MultipleChoice>
 
 ### Design Factors and Focus Areas {/* #design-factors-and-focus-areas */}
+
+<Picture name="tailor-made-suit" />
 
 COBIT 2019 offers a core model of 40 governance and management objectives, but it does not expect every enterprise to give them equal weight. Two concepts adapt the model to the enterprise.
 

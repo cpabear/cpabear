@@ -5,7 +5,7 @@ description: "SOC reports: opinions, carve-out and inclusive methods, CUECs, and
 
 # Reporting on SOC Engagements
 
-<Picture name="report" />
+<Picture name="user-auditor-reads-report" />
 
 All the planning and testing in a SOC engagement ends in a report, and the report is what users actually read. A user auditor deciding how much to rely on a payroll processor, or a customer deciding whether to trust a cloud provider with its data, will look first at the opinion, then at the system description, and then at the exceptions in the test results. The service auditor has to put each of those pieces together correctly.
 
@@ -21,7 +21,7 @@ This chapter covers how complementary user entity controls and subservice organi
 - **The service auditor's report** explains that the description includes CUECs, that the service auditor did not evaluate them, and that the control objectives or criteria can be achieved only if user entities perform them.
 - **The opinion itself is conditioned on them.** It says, in effect, that the controls were suitably designed (and, in a Type 2 report, operated effectively) to achieve the objectives **if** user entities applied the complementary controls assumed in the design.
 
-<Picture name="review-talk" />
+<Picture name="your-half-of-the-lock" />
 
 The existence of CUECs does not cause a modified opinion; nearly every SOC report has them. Their effect falls on the users. A user auditor relying on a SOC 1® report must consider whether the client actually performs the CUECs relevant to its audit, and a SOC 2® user should check the same for its own operations.
 
@@ -135,7 +135,7 @@ Under the carve-out method, Kingfisher's controls are excluded from the examinat
 
 ## Types of Opinions and Report Modifications {/* #types-of-opinions-and-report-modifications */}
 
-<Picture name="audit" />
+<Picture name="three-opinions-on-trial" />
 
 In a SOC 1® or SOC 2® report, the service auditor's opinion addresses the same matters as management's assertion: (1) the description (fairly presented in SOC 1®, or presented in accordance with the description criteria in SOC 2®), (2) the suitability of design of the controls, and, in a Type 2 report, (3) their operating effectiveness throughout the period.
 
@@ -165,7 +165,7 @@ The causes of modification and their usual results:
 | Deviations show that controls did not operate effectively enough to achieve an objective or meet a criterion (Type 2 only) | Qualified or adverse |
 | A scope limitation prevents the service auditor from obtaining sufficient evidence | Qualified or disclaimer, depending on pervasiveness |
 
-<Picture name="lost-records" />
+<Picture name="wrong-or-unknown" />
 
 Keep the two pervasive outcomes apart. An **adverse** opinion means the service auditor obtained the evidence, and it shows that the description or the controls fail to meet the criteria with pervasive effects; a **disclaimer** means the service auditor could not obtain enough evidence to form an opinion at all. Pervasive control failures that the evidence documents call for an adverse opinion, not a disclaimer.
 
@@ -346,7 +346,7 @@ The four tests of controls are inquiry (asking), observation (watching the contr
 | CC7.2 | Security events are monitored with a SIEM tool that alerts on anomalies | Inspected the SIEM alert rules and, for a sample of 25 days, evidence that alerts were reviewed | No exceptions noted |
 | CC6.2 | Access is removed within 24 hours of an employee's termination | Inspected access removal records for a sample of 30 employees terminated during the period | **Exception noted:** For 3 of the 30 terminations sampled, access was removed 2 to 5 days after termination |
 
-<Picture name="leaving" />
+<Picture name="twenty-four-of-twenty-five" />
 
 When an exception is found, the results should state **how many items were tested** and the **number and nature of the deviations**, factually and without minimizing them. The service auditor also investigates the cause of each deviation and considers its effect on whether the criterion was met; that evaluation shapes the opinion. [Evaluating SOC 2® Controls](./evaluating-soc-2-controls.md#writing-the-test-result) works through that evaluation and writes results for exceptions that do and do not change the opinion.
 
@@ -401,7 +401,7 @@ SOC reports are commonly organized in the sections below. The numbering is conve
 | **IV** | Control Objectives, Controls, and Tests | The control objectives and related controls; in a Type 2 report, the tests of controls and results |
 | **V** | Other Information (optional) | Information from management not covered by the opinion, such as responses to exceptions |
 
-<Picture name="locked-files" />
+<Picture name="readers-by-name" />
 
 The service auditor's report in Section I ends by restricting its use to the specified parties: management of the service organization, user entities of the system (as of the date, in a Type 1 report, or during some or all of the period, in a Type 2 report), and the auditors who audit those user entities' financial statements. These parties are expected to understand the system well enough to consider the report, together with information about the user entities' own controls, in assessing the risks of material misstatement. Prospective customers are not among them, unlike in a SOC 2® report, whose specified parties may include prospective user entities.
 
@@ -514,7 +514,7 @@ The service auditor reads the other information for material inconsistencies wit
 
 #### Additional Subject Matter and Criteria {/* #additional-subject-matter-and-criteria */}
 
-<Picture name="hospital" />
+<Picture name="extra-topic-attached" />
 
 Some users want assurance on more than the Trust Services Criteria cover. A health insurer may want to know how a claims processor's controls address the requirements of the HIPAA Security Rule; a cloud customer may ask about the Cloud Security Alliance's Cloud Controls Matrix. Rather than arrange a separate engagement, a service organization can expand its SOC 2® examination to address **additional subject matter** or **additional criteria**, a report often called **SOC 2+**.
 
@@ -541,7 +541,7 @@ A service organization can expand its SOC 2® examination to address additional 
 
 ### The Service Auditor's Report {/* #the-service-auditors-report */}
 
-<Picture name="checklist" />
+<Picture name="report-anatomy" />
 
 Deciding the appropriate form and content of the report comes down to including the right elements. A SOC 2® Type 2 report from the service auditor typically contains:
 
@@ -689,6 +689,8 @@ A Type 1 report addresses the description and the suitability of design of contr
 | **Primary users** | User auditors and user entity management | User entities and other specified parties: customers, business partners, regulators |
 | **Use** | Restricted (Type 1 and Type 2) | Restricted (Type 1 and Type 2); SOC 3® is the general-use alternative |
 | **Supports a financial statement audit?** | Yes, directly | Not designed to; it addresses operational and compliance concerns |
+
+<Picture name="two-reports-two-readers" />
 
 **Example:** **Kingfisher Industries** runs its accounting on a cloud ERP application and receives two reports from the provider. Its external auditor uses the **SOC 1®** report to evaluate controls relevant to financial reporting, such as controls over automated calculations, interfaces, and changes to the application. Kingfisher's IT governance team uses the **SOC 2®** report to evaluate the provider's security, availability, and confidentiality controls.
 

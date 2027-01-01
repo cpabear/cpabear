@@ -5,7 +5,7 @@ description: "Firewalls, access controls, zero trust, least privilege, and vulne
 
 # Security Mitigation
 
-<Picture name="shield" />
+<Picture name="castle-layers" />
 
 The previous chapter described who attacks and how. This one describes the defenses. No single control stops every attack, so organizations combine people, processes, and technology in layers, each designed to **prevent, detect, or correct** a security event. A CPA evaluating a security program needs to know what each control does, which threat it answers, and whether it fits the situation.
 
@@ -76,7 +76,7 @@ A DMZ (demilitarized zone) is a separate network segment for services the public
 
 ### Virtual Private Networks (VPNs) {/* #virtual-private-networks-vpns */}
 
-<Picture name="laptop" />
+<Picture name="tunnel-through-crowd" />
 
 A **virtual private network (VPN)** creates an encrypted tunnel across a public network, usually the internet. A **remote access VPN** connects an individual user, such as an employee working from home, to the organization's network. A **site-to-site VPN** connects two whole networks, such as headquarters and a branch office. VPN security depends on strong encryption protocols (such as IPsec or TLS), multi-factor authentication for every VPN login, prompt removal of departed users, and attention to **split tunneling**, a setting that lets a connected device reach the internet directly instead of through the corporate network, bypassing corporate defenses.
 
@@ -154,6 +154,8 @@ Endpoint security protects each device on its own, which matters most when the d
 
 ### System Hardening {/* #system-hardening */}
 
+<Picture name="boarded-extra-doors" />
+
 **System hardening** shrinks a system's attack surface by removing everything it does not need: disabling unused services and ports, removing default accounts and changing default passwords, uninstalling unneeded software, restricting administrator rights, turning on logging, and applying a secure configuration baseline such as the CIS Benchmarks.
 
 **Example:** **Polar Inc.** builds every new server from a hardened image that disables non-essential services, removes default accounts, and applies current patches before the server is connected to the production network.
@@ -184,7 +186,7 @@ System hardening removes everything a system does not need: unused services and 
 | **Response** | Alerts people to investigate | Drops or blocks the traffic automatically |
 | **Main risk** | Alerts that no one acts on in time | Blocking legitimate traffic (false positives) |
 
-<Picture name="alarm-watch" />
+<Picture name="guard-dog-and-camera" />
 
 Both can use **signature-based detection**, which compares traffic with known attack patterns and works well against known threats, and **anomaly-based detection**, which learns normal behavior and flags departures from it, catching some new (zero-day) attacks at the cost of more false positives.
 
@@ -266,7 +268,7 @@ A **firewall** allows or blocks traffic between networks according to rules, and
 | **Next-generation (NGFW)** | Stateful inspection plus awareness of applications and users, usually with intrusion prevention built in | Combines several layers in one device |
 | **Web application firewall (WAF)** | The web requests sent to a particular application | Blocks attacks such as SQL injection and cross-site scripting that a network firewall lets through |
 
-<Picture name="firewall-shield-wall" />
+<Picture name="guest-list-rope" />
 
 Whatever the type, a sound rule set ends by denying anything not explicitly allowed, the same default-deny idea as allowlisting, described later in this chapter.
 
@@ -396,7 +398,7 @@ Vulnerability management runs as a cycle: discover assets, scan them, assess and
 
 ### Credentialed and Uncredentialed Scans {/* #credentialed-and-uncredentialed-scans */}
 
-<Picture name="magnifier" />
+<Picture name="outside-and-inside-check" />
 
 A vulnerability scanner can look at a system from outside or from inside. An **uncredentialed** (unauthenticated) scan probes the system over the network without signing in, so it sees roughly what an outside attacker would see: open ports, the services listening on them, and whatever those services reveal about their versions. A **credentialed** (authenticated) scan signs in with an account set up for the scanner, so it can read the installed software, patch levels, and configuration settings directly. Credentialed scans find far more vulnerabilities, such as an outdated browser or PDF reader that never listens on the network, and they report fewer false positives, because the scanner reads versions instead of guessing them from outside.
 
@@ -560,7 +562,7 @@ Least privilege and need to know are close cousins, and the difference is what t
 
 ### Zero Trust {/* #zero-trust */}
 
-<Picture name="zero-trust-keycard" />
+<Picture name="badge-at-every-door" />
 
 Traditional security drew a hard perimeter and trusted everyone inside it, sometimes called the "castle and moat" approach. Once an attacker crossed the moat, they could move freely. **Zero trust** drops the idea of a trusted inside. It rests on three ideas:
 
@@ -825,7 +827,7 @@ Preventive controls act before an event (hardening, firewalls, IPS), detective c
 
 ### Log Analysis and SIEM {/* #log-analysis-and-siem */}
 
-<Picture name="siem-log-radar" />
+<Picture name="log-lumber-reader" />
 
 Logs record what happens on a system: sign-ins and failed sign-in attempts, changes to accounts and permissions, administrators' actions, and traffic allowed or blocked. **Log analysis** is a detective control only if someone, or something, reviews the logs and acts on what they show. A log no one reads detects nothing.
 
@@ -946,7 +948,7 @@ Adjusting a biometric reader's sensitivity trades one error for the other: a str
 
 ### Unique User IDs and Accountability {/* #unique-user-ids-and-accountability */}
 
-<Picture name="search" />
+<Picture name="shared-password-note" />
 
 Identification does its job only if each user ID belongs to one person. Access control is often described as a chain: identification (who are you?), authentication (prove it), authorization (what may you do?), and **accountability**, which ties each action recorded in the logs to the person who took it. Accountability is what lets an organization investigate an incident, discipline misuse, and show an auditor who entered or approved a transaction.
 
@@ -975,7 +977,7 @@ Access control runs from identification through authentication and authorization
 
 ### Phishing-Resistant MFA {/* #phishing-resistant-mfa */}
 
-<Picture name="keys" />
+<Picture name="security-key-touch" />
 
 Multi-factor authentication defeats a stolen password, but not every second factor stands up to phishing. Codes sent by text message can be stolen by SIM swapping, as the [Threats and Attacks](./threats-and-attacks.md) chapter explains. Codes from an authenticator app avoid that, but a user can still type one into a fake sign-in page, and phishing kits now relay the password and the code to the real site within seconds and sign the attacker in. Push notifications have a weakness of their own: an attacker who has the password sends approval requests over and over until a tired or confused user taps Approve, a tactic called **MFA fatigue**. Requiring the user to type a number shown on the sign-in screen into the app (number matching) blunts it.
 
@@ -1043,7 +1045,7 @@ The models are put into effect through specific controls:
 | **Account restrictions** | Limits on accounts to reduce risk | Login hours, session limits, lockout after failed attempts |
 | **Physical barriers** | Physical controls on sensitive areas | Badge readers, mantraps, locked server rooms |
 
-<Picture name="cabinet-guard" />
+<Picture name="role-uniforms" />
 
 DAC is the most flexible but the least controlled, because each owner can grant access without oversight. MAC is the most restrictive and is impractical for most businesses. RBAC sits between them and is the most common model in business systems, so it is the one exam scenarios most often point to.
 

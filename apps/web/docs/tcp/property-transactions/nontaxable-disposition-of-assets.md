@@ -19,7 +19,7 @@ Four terms run through the whole chapter. **Realized gain** is the economic gain
 
 ### Qualifying Property {/* #qualifying-property */}
 
-<Picture name="office" />
+<Picture name="warehouse-for-apartments" />
 
 A **like-kind exchange** lets a taxpayer exchange real property held for productive use in a trade or business or for investment for other such real property and defer the gain (or loss). Since the Tax Cuts and Jobs Act of 2017, §1031 applies **only to real property**. Exchanges of equipment, vehicles, artwork, and other personal property are taxable.
 
@@ -69,7 +69,7 @@ A like-kind exchange is rarely an even swap. When values differ, one party adds 
 
 Giving boot never triggers gain on the like-kind property. (If the taxpayer gives appreciated non-like-kind property as boot, though, the transfer of that property is a taxable sale of it, and the new property's basis includes both that property's basis and the gain recognized on it.)
 
-<Picture name="loan" />
+<Picture name="mortgages-weighed-out" />
 
 When liabilities move in both directions, they are **netted**. Liabilities the taxpayer is relieved of are offset by liabilities the taxpayer assumes and by cash the taxpayer pays, and only net liability relief counts as boot received. Cash the taxpayer *receives* is never offset by liabilities the taxpayer assumes.
 
@@ -112,7 +112,7 @@ $$
 
 A quick check: the basis of the new like-kind property should equal its FMV minus the deferred gain (or plus a deferred loss). Non-like-kind property received takes a basis equal to its FMV.
 
-<Picture name="calendar" />
+<Picture name="old-years-come-along" />
 
 The holding period of the relinquished property **tacks onto** the replacement property. If the taxpayer held the old property for 3 years, the new property is treated as already held for 3 years. Boot property received starts a new holding period.
 
@@ -214,6 +214,8 @@ Polar's amount realized is the \$590,000 distribution center plus the \$150,000 
 
 ### Example 4: Liabilities on Both Sides {/* #example-4-liabilities-on-both-sides */}
 
+<Picture name="two-owners-trade-buildings" />
+
 > **Example:** Sam owns a rental property (adjusted basis \$250,000, FMV \$600,000) subject to a \$200,000 mortgage. Sam exchanges it for Priya's office building (FMV \$500,000), which is subject to a \$100,000 mortgage, and each party assumes the other's mortgage. Sam is relieved of \$200,000 and assumes \$100,000, so Sam has **\$100,000 of net boot received**.
 
 | Step | Calculation | Amount |
@@ -258,7 +260,7 @@ Polar's amount realized is \$650,000 + \$30,000 + \$100,000 - \$180,000 = \$600,
 
 ### Related Party Exchanges {/* #related-party-exchanges */}
 
-<Picture name="land-deal" />
+<Picture name="two-year-wait-for-family" />
 
 If the parties to a like-kind exchange are **related** (under the §267(b) or §707(b)(1) definitions: family members, controlled entities, and so on), both must keep the property they received for at least **2 years**. If either one disposes of it sooner, the exchange is disqualified, and the gain that was deferred becomes taxable in the year of the later disposition. The rule stops related parties from swapping a high-basis property and a low-basis property so that the one with high basis can sell for cash with little gain. Exceptions apply for dispositions after the death of either party, for involuntary conversions, and when tax avoidance was not a principal purpose.
 
@@ -285,7 +287,7 @@ A brother and a sister are related parties, so each must hold the property recei
 
 ### Deferred (Starker) Exchanges {/* #deferred-starker-exchanges */}
 
-<Picture name="safe" />
+<Picture name="intermediary-holds-cash" />
 
 Most exchanges are not simultaneous. In a **deferred exchange** (also called a Starker exchange), the taxpayer transfers the relinquished property first and receives the replacement property later. A **qualified intermediary (QI)** holds the sale proceeds in between, so the taxpayer never touches the cash.
 
@@ -486,7 +488,7 @@ Kodiak's amount realized is the \$400,000 building less \$14,000 of exchange exp
 
 ### Allocating Basis Among Properties Received {/* #allocating-basis-among-properties-received */}
 
-<Picture name="apartments" />
+<Picture name="one-price-two-houses" />
 
 An exchange often brings in more than one like-kind property: a building and the land under it, or two rental houses for one apartment building. The basis formula above gives the total basis of the like-kind property received. When there is more than one such property, that total is divided among them in proportion to their fair market values. Non-like-kind property received stays out of the split, because it takes a basis equal to its FMV.
 
@@ -655,7 +657,7 @@ Polar's realized gain is \$200,000 - \$80,000 = \$120,000. It recognizes gain on
 
 #### Mortgages and Borrowed Money {/* #mortgages-and-borrowed-money */}
 
-<Picture name="check" />
+<Picture name="insurer-pays-lender-first" />
 
 Converted property is often subject to a mortgage, and the insurer or condemning authority usually pays the lender first. That payment is still part of the proceeds: it satisfies the owner's debt just as if the owner had received the cash and paid off the loan. The amount realized is everything paid for the property, including the part that went to the lender.
 
@@ -836,7 +838,7 @@ Grizzly's realized gain is \$500,000 - \$200,000 = \$300,000, all realized in 20
 
 ### Replacement Property from a Related Party {/* #replacement-property-from-a-related-party */}
 
-<Picture name="family" />
+<Picture name="tempted-to-buy-from-cousin" />
 
 An owner with a large deferred gain might be tempted to buy its replacement from a related company or relative. The family as a whole would then have converted the related party's property into cash while the owner kept its gain deferred. Section 1033(i) shuts this off for the taxpayers most able to arrange it. Deferral is denied when the replacement property is bought from a related person (as defined in §267(b) or §707(b)(1)) by:
 

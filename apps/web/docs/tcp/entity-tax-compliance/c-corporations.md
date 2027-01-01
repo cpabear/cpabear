@@ -5,7 +5,7 @@ description: "C corporation NOLs, capital losses, shareholder transactions, cons
 
 # C Corporations
 
-<Picture name="equal-shares" />
+<Picture name="twice-sliced-pie" />
 
 A C corporation is a separate taxpayer. It pays its own tax at a flat 21% rate, and its shareholders pay a second tax when earnings come out as dividends. REG introduces this double taxation; TCP asks what happens in the harder cases: a loss year, a capital loss the corporation cannot use, a shareholder who contributes or receives property instead of cash, a group of corporations filing one return, and income that crosses a border. Most questions here are calculations, so most rules below come with a worked example. The chapter moves from loss carryovers to shareholder transactions, then to a short introduction to consolidated returns (covered in full in [Consolidated Returns](./consolidated-returns.md)) and to international issues.
 
@@ -78,7 +78,7 @@ The 2017 NOL arose in a tax year beginning before 2018, so it has a 20-year carr
 
 ### Section 382: NOLs After an Ownership Change {/* #section-382-nols-after-an-ownership-change */}
 
-<Picture name="buy-back" />
+<Picture name="buying-the-empty-shell" />
 
 Losses are valuable, so the Code stops a profitable buyer from acquiring a loss corporation just to use its NOLs. Under **§382**, an **ownership change** occurs when the stock ownership of one or more 5% shareholders increases by **more than 50 percentage points** over a **3-year testing period**. After the change, the corporation can use pre-change NOLs each year only up to the **§382 limitation**:
 
@@ -191,7 +191,7 @@ A corporation's net capital loss carries back 3 years and then forward 5, as a s
 
 ### Contributions of Property (§351) {/* #contributions-of-property-351 */}
 
-<Picture name="section-351-control" />
+<Picture name="tools-into-the-company" />
 
 Forming or adding to a corporation is not supposed to be a taxable event when the owners are simply changing the form of their investment. **Section 351** provides that no gain or loss is recognized when one or more persons transfer property to a corporation solely for its stock and the transferors are in **control** immediately afterward. Control means owning at least 80% of the total voting power and at least 80% of the shares of each other class of stock.
 
@@ -204,6 +204,8 @@ If the shareholder also receives **boot** (cash or other property), gain is reco
 | **Loss property** | If the corporation's total basis in the transferred property (the shareholder's basis plus any gain recognized) would exceed the property's total FMV, the corporation's basis is generally limited to FMV (§362(e)(2)), unless the shareholder and the corporation both elect to reduce the stock basis instead |
 
 > **Example:** Jordan transfers equipment (FMV \$100,000, adjusted basis \$60,000) to Grizzly Inc. for all of its stock (worth \$85,000) plus \$15,000 cash. Jordan's realized gain is \$100,000 - \$60,000 = \$40,000. Jordan recognizes gain equal to the \$15,000 of boot. Jordan's stock basis is \$60,000 - \$15,000 + \$15,000 = **\$60,000**, and Grizzly's basis in the equipment is \$60,000 + \$15,000 = **\$75,000**.
+
+<Picture name="mortgage-comes-along" />
 
 **Liabilities.** A corporation's assumption of the shareholder's debt is not boot, with two exceptions. Under **§357(c)**, if the total liabilities assumed exceed the total basis of the property transferred, the excess is gain. Under **§357(b)**, if the assumption has no business purpose or is aimed at avoiding tax, the **entire** liability is treated as boot. Either way, the liabilities reduce the shareholder's stock basis.
 
@@ -408,6 +410,8 @@ table Bear Co. in 2026 | Amount
 
 > **Example:** Polar Inc. starts the year with a \$100,000 accumulated deficit, has \$30,000 of current E&P, and distributes \$50,000 to its sole shareholder. The first \$30,000 is a dividend even though Polar's E&P since formation is still negative, and the other \$20,000 reduces stock basis. If Polar had instead started with \$40,000 of accumulated E&P and had a \$60,000 current deficit that arose evenly, a midyear distribution would be a dividend only to the extent of \$40,000 - \$30,000 = **\$10,000**.
 
+<Picture name="truck-given-to-owner" />
+
 **Distributions of property.** When a corporation distributes property instead of cash, it is treated as if it sold the property at fair market value (FMV). It recognizes **gain** on appreciated property (§311(b)) but **no loss** on property that has declined in value. If the property is subject to a liability, its FMV is treated as no less than the liability. Three other results follow:
 
 - The shareholder's **amount distributed** is the property's FMV minus any liability the shareholder assumes.
@@ -564,7 +568,7 @@ Bear Co. owns at least 80% of Cub's voting power and value, so the liquidation i
 
 #### Liabilities in a Liquidation {/* #liabilities-in-a-liquidation */}
 
-<Picture name="loan" />
+<Picture name="building-with-its-debt" />
 
 A liquidating corporation often distributes property subject to a mortgage, or its shareholders assume its debts. The liability counts on both sides of the transaction.
 
@@ -612,7 +616,7 @@ Under §331, Sam treats the distribution as payment for his stock. His amount re
 
 ### Loans Between a Corporation and Its Shareholders {/* #loans-between-a-corporation-and-its-shareholders */}
 
-<Picture name="friend-loan" />
+<Picture name="loan-or-investment" />
 
 A loan between a corporation and its shareholder is respected only if it looks like real debt. The two issues on the exam are below-market interest and debt that is really equity.
 
@@ -689,7 +693,7 @@ The loan has the features of real debt (a written agreement, a fixed maturity da
 
 ## Consolidated Tax Returns {/* #consolidated-tax-returns */}
 
-<Picture name="tax-return" />
+<Picture name="one-return-many-companies" />
 
 An **affiliated group** (a common parent corporation and the subsidiaries in which it and the other members own at least 80% of the vote and value) may elect to file one consolidated Form 1120 in place of separate returns. One member's losses then offset another member's income, and gains on sales between members are deferred until the group deals with an outsider. Who may file, the election, the computation of consolidated taxable income, and consolidated NOLs are covered in [Consolidated Returns](./consolidated-returns.md), and the elimination of intercompany transactions, with a full worked case, in [Intercompany Transactions in Consolidated Returns](./intercompany-transactions-in-consolidated-returns.md).
 
@@ -794,7 +798,7 @@ Kodiak AG pays three taxes. Its effectively connected income is taxed on a net b
 
 #### What the 30% Tax Does Not Reach {/* #what-the-30-tax-does-not-reach */}
 
-<Picture name="apartments" />
+<Picture name="foreign-investor-bond" />
 
 The 30% tax on FDAP income is broad, but it has gaps that matter to a foreign corporation without a U.S. business, and real estate is taxed under a separate regime.
 
@@ -861,6 +865,8 @@ A U.S. corporation can operate abroad through a **branch** (an unincorporated of
 | **Losses** | Reduce U.S. taxable income currently | Stay in the subsidiary |
 | **Foreign tax credit** | Direct credit for foreign taxes the branch pays | Deemed-paid credit only for taxes tied to Subpart F and net CFC tested income inclusions |
 | **Actual dividends to the U.S. parent** | Not applicable | Foreign-source portion generally eligible for a **100% DRD** (§245A) if the parent owns at least 10% |
+
+<Picture name="branch-abroad" />
 
 > **Example:** Cub Entertainment operates in Country X through a branch that earns \$1,000,000 and pays \$150,000 of Country X tax. Cub includes the \$1,000,000 on its U.S. return and claims a foreign tax credit for the \$150,000, subject to the limitation below. If Cub had used a subsidiary instead, the \$1,000,000 would not appear on Cub's return as earned. Cub would include only its share of any Subpart F income and net CFC tested income, and a later dividend would generally qualify for the 100% DRD.
 
@@ -1027,7 +1033,7 @@ Worldwide taxable income is \$3,000,000 - \$1,600,000 - \$400,000 = \$1,000,000,
 
 #### Credit or Deduction for Foreign Taxes {/* #credit-or-deduction-for-foreign-taxes */}
 
-<Picture name="receipts" />
+<Picture name="border-tax-receipts" />
 
 Only foreign **income** taxes can be credited, along with taxes imposed in place of an income tax, such as a withholding tax on dividends or interest. A foreign value-added tax, sales tax, or property tax that a business bears is not creditable. The corporation deducts it as a business expense instead, the way it deducts a state property tax.
 

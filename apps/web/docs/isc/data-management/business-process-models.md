@@ -5,7 +5,7 @@ description: "Flowcharts, data flow diagrams, and BPMN: reading a business proce
 
 # Business Process Models
 
-<Picture name="plan" />
+<Picture name="map-and-footprints" />
 
 Every accounting process exists in two versions: the one in the documentation and the one people actually run. The flowchart says the accounts payable clerk matches every invoice to a purchase order and a receiving report; the clerk, short on time, matches only the large ones. A **business process model** is a picture of how a process is supposed to work: its steps, decisions, documents, data, and the people or systems that perform each step. Process owners read models to find waste, internal auditors and IT auditors to find missing controls, and external auditors to confirm their understanding of the processes that feed the financial statements.
 
@@ -94,7 +94,7 @@ flowchart TB
     class A,B,G plain
 ```
 
-<Picture name="typing" />
+<Picture name="invoice-keying-clerk" />
 
 The clerk keys each invoice (manual input), and the ERP system compares it with the PO and receipt data in its database (a process). Matched invoices go to the open payables file; mismatches print on an exception report, which the buyer resolves by hand before the invoice is matched again. Connector A continues on the cash disbursements flowchart. Every manual step is a chance for error and delay, and every arrow pointing back up the page is rework.
 
@@ -143,7 +143,7 @@ A **data flow diagram (DFD)** shows how data moves, not the order in which thing
 | **Data store** | Data at rest: a file, table, or database | Two parallel lines |
 | **Data flow** | Data moving between the other elements | Arrow labeled with what moves |
 
-<Picture name="soc-trust-boundary" />
+<Picture name="context-diagram-hub" />
 
 Drawing styles differ only in shapes (Gane and Sarson draw processes as rounded rectangles, Yourdon and DeMarco as circles). A **context diagram** shows the whole process as one process, numbered 0, with the external entities around it. It marks the system's boundary: what comes in and what goes out.
 
@@ -311,7 +311,7 @@ flowchart LR
     style BUYER fill:transparent
 ```
 
-<Picture name="client-visit" />
+<Picture name="swim-lanes" />
 
 The vendor is its own pool, so its invoice arrives by a message flow that triggers the start event, and sequence flows carry the work between lanes to the end event. Lanes are what make BPMN useful to an auditor: each activity sits in the lane of the role that performs it, so who does what, and whether one role does too much, is visible at a glance. Because Mermaid has no BPMN, this diagram is an approximation: the pool and lanes are boxes Mermaid arranges as it likes rather than parallel bands, the message flow is dotted without its starting circle, and the gateway's question sits inside the diamond instead of beside an X.
 
@@ -410,7 +410,7 @@ A parallel gateway starts every outgoing path at once, and the matching parallel
 
 #### Intermediate and Boundary Events {/* #intermediate-and-boundary-events */}
 
-<Picture name="hourglass" />
+<Picture name="kitchen-timer-event" />
 
 Events can also happen in the middle of a process. An **intermediate event** is a circle with a double thin border, drawn on the sequence flow between two activities, and the symbol inside says what kind it is: a clock for a **timer** event, which waits for a period or until a date, and an envelope for a **message** event, which waits for, or sends, a message to or from another pool. A timer reading "30 days" between "Send payment reminder" and "Refer to collections" shows a wait built into the process.
 
@@ -508,7 +508,7 @@ A document flowchart is built for this job. It traces each document, and each co
 
 ## Reading a Model for Improvements {/* #reading-a-model-for-improvements */}
 
-<Picture name="audit" />
+<Picture name="cheaper-faster-safer" />
 
 To investigate a model, ask of each step whether it adds value, whether it is controlled, and whether it could be done faster, cheaper, or with less risk. The middle column of this checklist says how each problem shows on the page, because on the exam the diagram may be all you have.
 

@@ -178,7 +178,7 @@ Income comes first: \$30,000 + \$10,000 = \$40,000. The \$15,000 distribution re
 
 #### Basis by Share When Part of the Stock Is Sold {/* #basis-by-share-when-part-of-the-stock-is-sold */}
 
-<Picture name="equal-shares" />
+<Picture name="shares-in-two-boxes" />
 
 Form 7203 shows one stock basis, but the regulations keep basis share by share, and the difference shows up when a shareholder who bought shares at different times and prices sells some of them. Each item of income, loss, deduction, and distribution is spread over the shares equally, so every share gets the same adjustment. If a decrease is larger than a share's basis, the excess neither disappears nor waits: it reduces the basis of the shareholder's other shares, in proportion to their remaining basis (Reg. §1.1367-1(c)(3)). When a shareholder sells shares during the year, the year's adjustments for those shares take effect immediately before the sale (Reg. §1.1367-1(d)(1)), so the gain reflects the income and losses allocated to the shares sold. A reviewer who sees a partial sale therefore asks for the basis of each block, not just the total.
 
@@ -259,6 +259,8 @@ Debt basis starts where 2025 ended, at \$18,000. The 2026 net increase is \$30,0
 #### The Lender on the Note {/* #the-lender-on-the-note */}
 
 The first thing a reviewer reads on a loan document is the lender's name. Debt basis comes only from bona fide indebtedness of the S corporation that runs directly to the shareholder (Reg. §1.1366-2(a)(2)). Whether a debt is bona fide is decided under general tax principles, from the facts: a written note, stated interest, a repayment schedule, and actual payments all support it. Whether it runs directly to the shareholder is decided by the documents: the corporation must owe the money to the shareholder personally.
+
+<Picture name="whose-name-on-the-note" />
 
 Because the rule looks at who is owed, two arrangements that put the same money in the same place can come out differently. When a related party, such as another company the shareholder owns or a family member, lends to the S corporation, the corporation owes the related party, and the shareholder gets no debt basis, even if he controls the lender. When the shareholder borrows the money from that same related party on his own note and then lends it to the S corporation, a back-to-back loan, the S corporation owes the shareholder, and he has debt basis. A guarantee, as the section above explains, gives none until the shareholder pays.
 
@@ -341,7 +343,7 @@ Under §707(a)(2)(B), a contribution followed within two years by a distribution
 
 #### Allocating Basis Among Distributed Properties {/* #allocating-basis-among-distributed-properties */}
 
-<Picture name="farmland" />
+<Picture name="shrinking-basis-over-parcels" />
 
 When a partner receives several properties at once and her outside basis cannot cover all of them, §732(c) decides which property absorbs the shortfall. Money comes out first, as always. Then unrealized receivables and inventory take the partnership's basis in them, so the ordinary income built into them is preserved; they take less only if the basis left is too small even for them. Whatever basis remains goes to the other properties, each first up to the partnership's basis in it, with any shortfall spread over them under the basis allocation rules. Problems with receivables or inventory usually state that §751(b), which governs distributions that shift the partners' shares of those assets, does not apply.
 
@@ -385,7 +387,7 @@ When Pat's interest is liquidated, she is relieved of her \$20,000 share of Kodi
 
 #### An Inherited Partnership Interest {/* #an-inherited-partnership-interest */}
 
-<Picture name="partnership-basis-stepup" />
+<Picture name="inherited-partner-seat" />
 
 A partnership interest acquired from a decedent gets a new basis, like other inherited property, but the starting figure needs two adjustments that a schedule built from the estate's valuation often misses. The value on the estate tax return is the value of the decedent's equity in the partnership, after its debts. Outside basis includes a share of those debts, so the successor adds the share of partnership liabilities that comes with the interest. And part of the value may be income in respect of a decedent, such as the decedent's share of a cash-method partnership's uncollected receivables. Income in respect of a decedent never gets a step-up, so that part of the value is subtracted (Reg. §1.742-1).
 
@@ -411,6 +413,8 @@ Alex's basis starts at the interest's \$100,000 value at his mother's death. Tha
 </MultipleChoice>
 
 ### Partnership Liabilities (§752) {/* #partnership-liabilities-752 */}
+
+<Picture name="who-pays-if-it-fails" />
 
 **Recourse** debt goes to the partner who bears the economic risk of loss, which in a limited partnership is usually the general partner. **Nonrecourse** debt is shared under a three-tier rule (Reg. §1.752-3) whose last tier is usually profit shares; exam problems give you the shares. A **loan from a partner** on which no other partner is personally liable is allocated entirely to the lender (Reg. §1.752-2(c)(1)). When a partner contributes mortgaged property, the partnership's assumption of the debt is a deemed cash distribution of the whole debt, and the partner's share of it as a partnership liability is a deemed contribution; only the net relief reduces basis (see [Partnerships](./partnerships.md#partnership-liabilities-and-partner-loans)). Shares also move when the kind of debt changes: refinancing recourse debt with nonrecourse debt shifts shares among partners even though the total debt stays the same. In an LLC, no member is personally liable for its debts under state law, so its debts are nonrecourse unless a member takes on the risk. A member who personally guarantees an LLC loan, with no right to be repaid by the other members, bears its economic risk of loss, and the loan is allocated to that member alone. That is the reverse of the S corporation rule, under which a guarantee adds nothing to basis until the shareholder pays.
 
@@ -475,7 +479,7 @@ In a constructive liquidation, every asset becomes worthless except the building
 
 #### Repaying a Partner's Loan {/* #repaying-a-partners-loan */}
 
-<Picture name="note-for-cash" />
+<Picture name="two-hats-partner" />
 
 A partner who lends money to her partnership wears two hats. As a lender, she gets her money back tax-free when the partnership repays the loan, and the interest is ordinary income to her (§707(a)). As a partner, she carried the whole loan in her outside basis, because it was allocated entirely to her. Repayment changes the second hat: the loan stops being a partnership liability, her share of liabilities falls by the amount repaid, and that decrease is a deemed distribution of money under §752(b). It reduces her outside basis, and any excess over basis is gain under §731(a). The repayment cash itself is not a distribution, so it is not counted a second time.
 
@@ -654,7 +658,7 @@ A loss suspended under §704(d) is treated as a loss of the next year, so it goe
 
 #### Gifts and Deaths {/* #gifts-and-deaths */}
 
-<Picture name="estate" />
+<Picture name="loss-cannot-be-gifted" />
 
 A gift or a death also ends an owner's interest, and each carryforward again follows its own limit. A loss suspended under §1366(d) is personal to the shareholder (Reg. §1.1366-2(a)(6)). It cannot follow the stock to a donee or an heir, so it is lost when the shareholder gives the stock away or dies holding it. The one exception is a lifetime transfer: a spouse, or a former spouse who receives the stock incident to a divorce, takes the loss over with it.
 

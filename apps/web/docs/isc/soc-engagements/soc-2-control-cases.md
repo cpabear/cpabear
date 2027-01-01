@@ -11,7 +11,7 @@ The ISC blueprint asks you to detect deficiencies in the suitability of the desi
 
 Each case opens with a table of the evidence the service auditor gathered: the control as described, the test performed, the population and sample, the exceptions, and what inquiry turned up. It then classifies the finding as a design deficiency, an operating deviation, or neither, decides whether the criterion is still met, and shows the effect on the report, often with the results entry written out. A short section after each case extends it to a related control in the same category.
 
-<Picture name="soc-trust-boundary" />
+<Picture name="small-shops-online-books" />
 
 All four cases are set in the engagement that [Evaluating SOC 2® Controls](./evaluating-soc-2-controls.md#the-engagement-polar-inc) describes. **Polar Inc.** sells Polar Ledger, a cloud accounting platform that 1,850 small and midsize businesses use to keep their books, import bank activity, run payroll, and produce financial reports, so it holds confidential business data and personal information about its customers' employees. **Honeycomb & Hollow LLP** performed its SOC 2® Type 2 examination for calendar year 2025, covering all five categories. The platform runs in two data centers operated by **Kingfisher Industries**, which Polar Inc. presents under the carve-out method. Each case tests one of Polar Inc.'s service commitments or system requirements:
 
@@ -54,6 +54,8 @@ The bank feed import control addresses PI1.2, which covers the completeness and 
 | **Population and sample** | One configuration; 120 rejected files, of which 25 were selected at random. |
 | **Exceptions** | None. |
 | **Inquiry follow-up** | Polar Inc.'s incident log shows that one bank's file never arrived on February 18, 2025 (an outage at the bank), and another's never arrived on July 8, 2025 (the bank changed its transfer address). Both times the import job ran without error, and customers' ledgers were missing a day of transactions until customers complained 4 and 6 days later; 455 customers were affected. Inquiry of the data operations manager confirmed that nothing checks whether every expected file arrives. Management pointed to a CUEC: customers reconcile their ledgers to their bank statements monthly. Polar Inc. added a missing-file alert on October 1, 2025. |
+
+<Picture name="file-that-never-came" />
 
 **Classification: design deficiency.** If the import check worked perfectly every night, a file that never arrived would still go unnoticed, because the check runs only on files that do arrive. A control needed for complete inputs is missing. Nothing designed failed to operate: the sample of 25 came back clean, as it should have. Nor does the CUEC rescue the design, because a monthly reconciliation by the customer cannot achieve a commitment that transactions appear the next morning.
 
@@ -110,7 +112,7 @@ A control is suitably designed if, operating as described and assuming the CUECs
 
 ### Sequence Checks for Missing and Duplicate Files {/* #sequence-checks-for-missing-and-duplicate-files */}
 
-<Picture name="mailbox" />
+<Picture name="numbered-parcels-gap" />
 
 A trailer comparison checks each file against itself, so it cannot notice a file that never arrives or one that arrives twice. A common control for both is a sequence check. Each sender numbers its files consecutively, and the import job compares each file's number with the last one received from that sender. A gap (file 142 arrives after file 140) means a file is missing, and the job holds the later file until the missing one is found; a number already received means a duplicate, which the job rejects.
 
@@ -207,7 +209,7 @@ Samples for controls that operate monthly, quarterly, or annually are small, so 
 
 ### Testing Capacity Monitoring {/* #testing-capacity-monitoring */}
 
-<Picture name="servers" />
+<Picture name="tank-almost-full" />
 
 Case 2 tests recovery under A1.3. The first availability criterion, A1.1, asks the entity to monitor and manage its processing capacity so it can meet demand, adding capacity when needed. A typical control sets a threshold, such as 80% of storage or processing capacity, and sends an alert when usage crosses it, so that the operations team can add capacity before it runs out.
 
@@ -263,7 +265,7 @@ The requirement that departing users lose access within 24 hours is tested again
 | **Exceptions** | 4 of the 25 (16%) were disabled 4, 9, 14, and 17 days after termination, all for people who left between February 11 and February 24, 2025. |
 | **Inquiry follow-up** | A February 10, 2025, HR system upgrade changed the format of the termination date, and the connector rejected every termination until IT fixed it on February 28. The daily failure alerts went to a distribution list deleted in a January email migration. |
 
-<Picture name="leaving" />
+<Picture name="left-but-still-has-keys" />
 
 Because the cause was known and bounded in time, Honeycomb & Hollow obtained all 18 terminations recorded from February 10 through February 26 rather than extend the sample. Every one was disabled on February 28, 2 to 18 days after termination, and 3 of the 18 had privileged access to production. Sign-in logs showed that none of the accounts was used after termination.
 
@@ -320,7 +322,7 @@ Investigating a deviation's cause can reveal problems under other criteria. Here
 
 ### Following Up an Access Review {/* #following-up-an-access-review */}
 
-<Picture name="checklist" />
+<Picture name="access-list-review" />
 
 In Case 3 the quarterly access review came too late to stand in for automatic removal, but it is a control in its own right, and testing it takes two steps. A periodic access review is detective: a manager reads a list of who has access and marks accounts that should not have it. Marking an account removes nothing. The control as usually described also requires every marked account to be removed or changed within a set time, and until that happens, the risk the review found is still open.
 
@@ -419,11 +421,13 @@ When one control addresses two criteria, a failure of the control is still one d
 
 ### Deletion and Backup Copies {/* #deletion-and-backup-copies */}
 
-<Picture name="data-center" />
+<Picture name="copies-everywhere" />
 
 A deletion commitment is tested against its own words. If a service organization promises to delete a customer's data "from all systems," the production databases are only part of what must be covered: backups, replicas, and exported files hold copies too. Backups are the hard part, because a backup is usually kept whole until it expires and cannot easily be edited to remove one customer.
 
 A service organization can design around this in several ways. It can state the commitment to match what it does, for example that data is deleted from production within 90 days and from backups when they expire, within 13 months, and describe that in its system description. It can encrypt each customer's data with that customer's own key and destroy the key at deletion, which leaves the backup copies unreadable (often called crypto-shredding). Or it can keep backups for a short enough time that they expire within the deadline. If none of these is in place and the commitment says every copy is deleted by the deadline, the control cannot meet the commitment even if every deletion script runs perfectly: a design deficiency for C1.2 and P4.3. A script that skipped one customer, as in Case 4, is a deviation; a script that was never meant to reach the backups is a gap in design.
+
+<Picture name="backup-ages-out" />
 
 **Example:** **Panda Industries** promises to delete a customer's data from all systems, backups included, within 90 days after the contract ends, and it keeps nightly backups for 35 days. The last backup holding the data expires 35 days after the production data is deleted, so Panda's deletion script must run by day 55. A script scheduled for day 90 would leave copies until day 125: a design deficiency, however reliably the script runs.
 

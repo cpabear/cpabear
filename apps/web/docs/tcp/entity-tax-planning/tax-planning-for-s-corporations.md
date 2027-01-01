@@ -5,7 +5,7 @@ description: "S corporation planning: the built-in gains tax, ending the electio
 
 # Tax Planning for S Corporations
 
-<Picture name="shareholders" />
+<Picture name="old-shell-new-coat" />
 
 S corporation planning is about keeping the benefits of pass-through treatment while working inside the rules that come with it. Most of the traps come from a corporation's C corporation past: the built-in gains tax on appreciation from before the election, and accumulated earnings and profits that can turn distributions into dividends or even end the election. The TCP blueprint asks you to project the built-in gains tax on a proposed sale, identify what happens when an election terminates, work out the tax result of contributions, distributions, and loans between the corporation and its shareholders, and evaluate the election to distribute accumulated earnings and profits before the accumulated adjustments account. This chapter builds on [S Corporations](../entity-tax-compliance/s-corporations.md) and takes those topics in turn, adding the one planning question every owner-employee faces: how much salary to take.
 
@@ -136,7 +136,7 @@ The land's gain is \$400,000 - \$100,000 = \$300,000, all of it built-in gain at
 
 The tax falls on **net** recognized built-in gain, so built-in losses work in the corporation's favor. A **recognized built-in loss** is a loss recognized during the recognition period on an asset the corporation held on the first day of its first S year, but only up to the amount by which the asset's basis exceeded its FMV on that day. The corporation must be able to prove both facts, one more reason to have an appraisal at conversion. Recognized built-in losses offset recognized built-in gains of the same year, so selling a built-in loss asset in the same year as a built-in gain asset lowers the tax. A loss on an asset bought after conversion, or the part of a loss that arose after conversion, offsets nothing.
 
-<Picture name="invoice" />
+<Picture name="invoice-from-last-year" />
 
 The same rule reaches income and deductions that belong to C years but are reported in S years (§1374(d)(5)). The common case is a corporation that used the cash method. Its receivables on the conversion date have a zero basis, so collecting them during the recognition period produces recognized built-in gain, and paying expenses it had already incurred produces recognized built-in loss. Both items also count in figuring NUBIG.
 
@@ -226,7 +226,7 @@ A voluntary revocation needs the consent of shareholders holding more than 50% o
 
 When an election ends partway through a year, the year splits into an **S short year** and a **C short year**. Income is allocated between them per day, unless the corporation elects to close its books on the termination date. That election needs the consent of everyone who was a shareholder at any time during the S short year and everyone who is a shareholder on the first day of the C short year. If 50% or more of the stock is sold or exchanged during the year, the books must be closed and the per-day allocation is not allowed. The corporation files Form 1120-S for the S period and Form 1120 for the C period. It generally **cannot re-elect S status for 5 years** without IRS consent.
 
-<Picture name="family-papers" />
+<Picture name="wrong-heir-forgiven" />
 
 An **inadvertent termination**, such as stock passing to an ineligible trust without anyone noticing, can be forgiven under §1362(f) if the corporation and its shareholders fix the problem promptly once it is discovered and the IRS agrees the termination was inadvertent.
 
@@ -279,7 +279,7 @@ Twenty-five percent of gross receipts is \$100,000, so passive investment income
 
 ### What Counts in the Passive Income Test {/* #what-counts-in-the-passive-income-test */}
 
-<Picture name="landlord" />
+<Picture name="hands-on-landlord" />
 
 A corporation that still has AE&P can manage the 25% test from both sides, and two definitions decide how much room it has.
 
@@ -398,7 +398,7 @@ Dana and Sam together own all of Cub's stock after the transfers, so §351 appli
 
 #### Contributions After Formation {/* #contributions-after-formation */}
 
-<Picture name="section-351-control" />
+<Picture name="joins-with-the-others" />
 
 Section 351 is not limited to forming a corporation. It protects a later contribution too, but only if the shareholders who transfer property in the exchange, counted together, own at least 80% of the voting stock and 80% of each other class immediately afterward. A shareholder who already owns 80% or more meets the test alone, and so do shareholders who contribute property together and hold 80% between them. A minority shareholder who contributes property alone does not, even though the corporation already exists and the shareholder already owns stock. The exchange is then taxable: the shareholder recognizes gain or loss equal to the FMV of the stock received less the basis of the property, the new shares take an FMV basis, and the corporation takes an FMV basis in the property. A loss is disallowed under §267 if the shareholder owns more than 50% of the stock.
 
@@ -661,6 +661,8 @@ Net income restores debt basis before stock basis, and income for the year of a 
 
 A shareholder who works in the business must be paid a **reasonable salary** before taking distributions (see [S Corporation](../../reg/taxation-of-entities/s-corporation.md#compensation-issues) in REG). The salary is wages: the corporation deducts it, and the corporation and the shareholder each pay FICA, 15.3% in total below the Social Security wage base. Distributions and the rest of the pass-through income bear no payroll or self-employment tax. That gap is the S corporation's main payroll tax advantage over a partnership or sole proprietorship, and it is why the IRS treats distributions as wages when an owner-employee takes too little salary.
 
+<Picture name="wages-and-deduction-seesaw" />
+
 The QBI deduction pulls the other way, but only partly. Wages paid to a shareholder are not qualified business income, so a higher salary shrinks the deduction. Above the income threshold, though, the deduction is limited by the W-2 wages the business pays, including the owner's own salary, so a salary set too low can also cut it.
 
 > **Example:** Jordan owns all of Polar Inc., an S corporation, and works in it full time. Polar earns \$200,000 before paying him, and comparable businesses would pay \$80,000 for his work. If Polar pays him an \$80,000 salary, the salary bears \$12,240 of FICA (15.3% × \$80,000, half paid by Polar, which deducts its share), and the rest of the income passes through free of payroll and self-employment tax. If Polar pays no salary and distributes everything, the IRS can treat \$80,000 of the distributions as wages and assess the payroll taxes, plus penalties and interest. As a sole proprietor, Jordan would owe self-employment tax on the business's net earnings, not just on a salary.
@@ -713,7 +715,7 @@ QBI is Grizzly's income after the salary and the employer's FICA: \$250,000 - \$
 
 ### Loans From the Corporation to a Shareholder {/* #loans-from-the-corporation-to-a-shareholder */}
 
-<Picture name="loan" />
+<Picture name="borrow-from-own-company" />
 
 Loans also run the other way. A shareholder who borrows from the corporation has no income and receives no distribution if the loan is **bona fide**: a real debt that both sides intend to be repaid. The IRS and the courts look for the features of real debt: a written note, a fixed due date or repayment schedule, stated interest, security, actual repayments, and treatment as a loan in the corporation's records. Interest the shareholder pays is income to the corporation that passes through to all shareholders by ownership. If the note charges less than the applicable federal rate, §7872 treats the interest not charged as if the corporation had distributed it to the shareholder and the shareholder had paid it back as interest.
 

@@ -137,7 +137,7 @@ Two questions sort a finding: does it affect a control, and would the control as
 
 #### Compensating Controls {/* #compensating-controls */}
 
-<Picture name="alarm-watch" />
+<Picture name="safety-net-below" />
 
 Before deciding how much a control gap or deviation matters, look for a **compensating control**: another control that addresses the same risk, often a detective one later in the process. A compensating control does not erase the finding. The gap or deviation is still recorded and still fixed, but the risk it leaves is lower, because an error or fraud that gets past the weakness would probably be caught elsewhere.
 
@@ -223,7 +223,7 @@ A walkthrough shows how a process works and whether a control has been implement
 
 A walkthrough traces one transaction down each path; **process mining** looks at every transaction. Process mining software reads the **event log** that an ERP system writes as it works and rebuilds the process from it. Each event needs three fields: a **case ID** that ties the event to one transaction (an invoice number, say), the **activity** performed (invoice recorded, invoice matched, invoice approved, payment released), and a **timestamp**. Most logs also carry the user ID that performed the activity, which shows who did each step.
 
-<Picture name="dashboard-inspector" />
+<Picture name="process-mining-tunnels" />
 
 From those fields the software **discovers** the process as it actually ran: a map of every path the cases took, how many cases took each one, and how long they waited between steps. **Conformance checking** then compares each case with the documented process and lists every case that departed from it, such as invoices paid without a match, payments released before approval, or invoices approved by the user who entered them. Where a walkthrough of Polar Inc.'s accounts payable found one large invoice released by a clerk, conformance checking of a year's events would list every such invoice, with the user who released it.
 
@@ -267,7 +267,7 @@ A walkthrough traces one transaction down each path and shows how people work an
 
 ## Choosing Improvements {/* #choosing-improvements */}
 
-<Picture name="signpost" />
+<Picture name="remove-a-step" />
 
 Once the problems are known, the Application task asks what to change. Consider the options roughly in this order:
 
@@ -334,7 +334,7 @@ RPA bots perform repetitive, rule-based tasks through screens and files the way 
 
 ### Comparing Costs and Benefits {/* #comparing-costs-and-benefits */}
 
-<Picture name="calculator-tape" />
+<Picture name="keying-hours-cost" />
 
 Suppose Polar Inc. wants to cut the cost of entering and matching its 18,000 invoices a year. Done by hand as documented, entry takes 5 minutes an invoice and the match 6 more: 3,300 hours a year, or \$132,000 at \$40 an hour. Three options are on the table:
 
@@ -422,7 +422,7 @@ Each annual saving is \$120,000 less the option's annual cost. Payback is the on
 
 #### Benefits Beyond Clerk Time {/* #benefits-beyond-clerk-time */}
 
-<Picture name="calendar" />
+<Picture name="early-discount-saved" />
 
 The comparison above counts only clerk hours and fees, but a faster, better-controlled process often brings other benefits that can be measured. The largest is often **early-payment discounts**. Terms of 2/10, net 30 offer a 2% discount for paying within 10 days of the invoice date instead of 30, so an invoice that takes two weeks to approve loses the discount. Others are duplicate and erroneous payments avoided, late-payment fees no longer charged, and staff time freed for other work, though saved hours become a cash saving only if the work, or the cost of the staff, actually goes away.
 
@@ -456,7 +456,7 @@ Three years of \$107,000 is \$321,000; less the \$25,000 setup cost, the 3-year 
 
 ### Blocking and Warning Controls {/* #blocking-and-warning-controls */}
 
-<Picture name="cicd-release-gate" />
+<Picture name="barrier-or-bump" />
 
 Configuring a control in the ERP system raises a design choice: should the system **block** the transaction or only **warn** the user? A blocking control, often called a hard stop, will not let the transaction go on until the condition is met, such as refusing to release an invoice over \$10,000 until the manager's approval is recorded. A warning control, or soft stop, shows a message that the user can acknowledge before carrying on, such as a notice that an invoice's vendor, amount, and date match an invoice already recorded.
 
@@ -577,7 +577,7 @@ A flowchart follows each transaction: its documents, inputs, processing, decisio
 
 ### The Walkthrough Notes {/* #the-walkthrough-notes */}
 
-<Picture name="audit" />
+<Picture name="clerk-private-list" />
 
 The team traced a \$14,600 invoice from Ursa Packaging LLC and a \$1,250 invoice from Kodiak Freight on November 17-19, 2026:
 
@@ -730,7 +730,7 @@ flowchart TB
     style APR fill:transparent
 ```
 
-<Picture name="conveyor" />
+<Picture name="straight-through-invoice" />
 
 Compare it with the documented flowchart. The manual input symbol is gone, because invoice data is captured once. The match has moved from the clerk's lane to the ERP lane and covers every invoice, leaving the clerk only the exceptions. Approvals stay in the system, and the check has become an ACH file approved by a second person at the bank. The vendor master stays in Purchasing, as designed; the ERP roles now enforce it.
 

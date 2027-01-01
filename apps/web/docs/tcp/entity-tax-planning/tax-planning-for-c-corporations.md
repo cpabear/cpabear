@@ -5,7 +5,7 @@ description: "C corporation planning: loss carryovers, state tax, timing, estima
 
 # Tax Planning for C Corporations
 
-<Picture name="shareholders" />
+<Picture name="company-and-owner-table" />
 
 Planning for a C corporation means thinking about two taxpayers at once: the corporation, which pays 21% on its income, and its shareholders, who pay again when earnings come out. Good planning lowers the combined bill and gets the timing right. The TCP blueprint asks you to put dollar amounts on that planning: the tax saved by using loss carryovers, the state tax effect of where a business locates, the effect of rate and law changes on when to report income and expenses, the estimated payments needed to avoid a penalty, and the tax result of contributions and distributions after formation. This chapter builds on the compliance rules in [C Corporations](../entity-tax-compliance/c-corporations.md) and takes those topics in that order.
 
@@ -52,6 +52,8 @@ After an ownership change, §382 limits the annual use of pre-change NOLs to the
 | **Value the NOLs realistically** | The annual limitation, times 21%, is the most tax the NOLs can save each year |
 | **Use built-in gains** | If the loss corporation has a net unrealized built-in gain, gains it recognizes within 5 years after the change increase the limitation |
 | **Watch built-in losses** | If it has a net unrealized built-in loss, losses it recognizes within 5 years (including depreciation on those assets) are limited like NOLs |
+
+<Picture name="narrow-loss-pipe" />
 
 > **Example:** Polar Inc. has \$2,000,000 of NOLs and is about to be acquired in a transaction that will be an ownership change. Its stock is worth \$5,000,000, and the long-term tax-exempt rate is 4%.
 >
@@ -151,7 +153,7 @@ The \$60,000 gain on the land is Panda's net §1231 gain for 2026. It is recaptu
 
 #### Harvesting Gains Without Giving Up the Investment {/* #harvesting-gains-without-giving-up-the-investment */}
 
-<Picture name="share-price" />
+<Picture name="sell-and-buy-back-gain" />
 
 A corporation with an expiring capital loss carryforward often holds appreciated stock it does not want to part with. It can use the carryforward anyway: sell the stock, recognize the gain, and buy the same stock back right away. The wash sale rule (§1091) disallows only losses, so nothing defers the gain, and the repurchased shares take a cost basis equal to the price paid. The carryforward absorbs gain that would otherwise be taxed on a later sale, and the higher basis means less gain when that sale comes.
 
@@ -310,7 +312,7 @@ Under cost of performance, every service receipt is assigned to State M, where K
 
 ### Pass-Through Entity Taxes {/* #pass-through-entity-taxes */}
 
-<Picture name="tax-return" />
+<Picture name="entity-pays-state-tax" />
 
 A C corporation deducts its state income taxes in full. Individual owners of pass-through entities are limited by the **SALT cap** on itemized deductions for state and local taxes. Under OBBBA, the cap is \$40,400 for 2026 and rises 1% a year through 2029, but it is reduced by 30% of modified AGI above \$505,000 for 2026 (a threshold that also rises 1% a year), to no less than \$10,000, and it returns to \$10,000 in 2030. Many states let partnerships and S corporations elect a **pass-through entity tax (PTET)**: the entity pays the state tax and deducts it federally, so the owners' share of the tax never runs into the cap. OBBBA did not restrict these elections, so they remain valuable, especially for owners whose income phases them down to the \$10,000 floor.
 
@@ -346,7 +348,7 @@ When rates are expected to change, shift income into the lower-rate year and ded
 
 > **Example:** Suppose Congress enacts an increase in the corporate rate from 21% to 28%, effective next year. Bear Co. has \$400,000 of discretionary expenses it can pay this year or next. Deferring them to next year makes them worth 7 points more, saving \$400,000 × 7% = **\$28,000**. Accelerating \$500,000 of income into this year saves \$500,000 × 7% = **\$35,000**.
 
-<Picture name="calendar" />
+<Picture name="order-before-year-end" />
 
 Timing must stay within the corporation's accounting method. An accrual-method corporation includes income when all events have occurred that fix the right to it and the amount can be determined with reasonable accuracy, whether or not it has been collected.
 
@@ -641,7 +643,7 @@ For the third installment, the first 6 months' income is annualized: \$250,000 �
 
 #### Returning to the Regular Installment {/* #returning-to-the-regular-installment */}
 
-<Picture name="calculator-tape" />
+<Picture name="catch-up-payment" />
 
 The annualized method lowers early installments, but the savings are borrowed, not forgiven. Once the annualized amount for an installment is larger than the regular installment, the corporation must pay the regular installment **plus** every reduction it took on earlier installments. Put another way, the total paid by each due date only has to reach the smaller of the cumulative annualized amount or the cumulative regular amount. A corporation whose income arrives late can therefore pay little early in the year, but it catches up to the regular schedule as soon as its annualized income passes it.
 
@@ -802,7 +804,7 @@ If Polar distributes the equipment, it recognizes no loss, Dana has a \$40,000 d
 
 ### Stock Redemptions {/* #stock-redemptions */}
 
-<Picture name="buy-back" />
+<Picture name="company-buys-its-shares" />
 
 When a corporation buys back its own stock, the shareholder gets **exchange** treatment (capital gain or loss) only if the redemption meets one of the §302(b) tests. Otherwise the whole amount is a §301 distribution: a **dividend** to the extent of E&P, then a tax-free return of basis, then capital gain. The basis of the redeemed shares is not lost; whatever the distribution does not use generally moves to the shares the shareholder still owns.
 
@@ -868,7 +870,7 @@ Siblings are not related under §318, so Alex owns only his own shares: 60 of 10
 
 #### Partial Liquidations {/* #partial-liquidations */}
 
-<Picture name="handover" />
+<Picture name="one-division-closed" />
 
 A pro rata redemption normally fails every §302(b) test, because no shareholder's interest shrinks. One more test looks at the corporation instead of the shareholder. A redemption of stock held by a shareholder that is **not a corporation** is an exchange if the distribution is in **partial liquidation** of the corporation (§302(b)(4)): it is not essentially equivalent to a dividend, judged at the corporate level by whether the business genuinely contracts, and it is made under a plan within the year the plan is adopted or the next year. The clearest case is the safe harbor of §302(e)(2): the corporation stops conducting a business it has actively conducted for at least 5 years (and did not acquire in a taxable transaction during that time), distributes that business's assets or the proceeds of selling them, and still actively conducts another such business afterward. Whether the distribution is pro rata does not matter. A corporate shareholder cannot use this test, so its redemption is tested under the others, and a pro rata redemption is a dividend.
 

@@ -5,7 +5,7 @@ description: "First, second, and third normal form, and how to review the struct
 
 # Normalization and Database Review
 
-<Picture name="sql-table-join" />
+<Picture name="two-address-books" />
 
 A database can declare every integrity rule and document every field in its dictionary and still store the same fact in several places. When it does, the copies drift apart: a customer's credit limit is raised on one row but not on another, and the database gives two answers to one question. **Normalization** is the discipline of table design that prevents this. It is the third of the three tests in the ISC blueprint task, at the **Application** skill level: "Examine a relational database's structure to determine whether it applies data integrity rules, uses a data dictionary, and normalizes the data." The AUD blueprint also lists normalization among the components of a relational database that a candidate should be able to explain, at the **Remembering and Understanding** level.
 
@@ -25,6 +25,8 @@ InvoiceLines records each product on each invoice, with the quantity sold and th
 ---
 
 ## Normalization {/* #normalization */}
+
+<Picture name="each-thing-one-drawer" />
 
 **Normalization** organizes fields into tables so that each fact is stored in exactly one place. It works by finding fields that describe something other than the record they sit in and moving them to a table of their own. Each **normal form** removes one kind of misplaced field, and the test to remember is the old one: every non-key field must depend on *the key, the whole key, and nothing but the key*.
 
@@ -96,7 +98,7 @@ Storing facts about two kinds of things in one table invites update, insert, and
 
 ### First Normal Form {/* #first-normal-form */}
 
-<Picture name="sorting" />
+<Picture name="one-cell-one-item" />
 
 A table is in **first normal form (1NF)** when every field holds a single, atomic value, there are no repeating groups, and each row is identified by a key. The Items column holds several products in one cell. Numbered columns such as Product1, Qty1, Product2, Qty2 are the same problem in another shape: the third product has nowhere to go. The fix is one row per invoice line, identified by the composite key (InvoiceID, ProductID):
 
@@ -149,7 +151,7 @@ Work up the forms. First normal form requires every field to hold one atomic val
 
 ### Second Normal Form {/* #second-normal-form */}
 
-<Picture name="two-key-encryption" />
+<Picture name="half-a-key" />
 
 A table is in **second normal form (2NF)** when it is in 1NF and every non-key field depends on the *whole* primary key. A field that depends on only part of a composite key is a **partial dependency**. A table with a single-field key cannot have one, so it is in 2NF as soon as it is in 1NF, unless some other combination of fields also identifies each row: strictly, the test applies to every [candidate key](./relational-databases.md#primary-and-candidate-keys), not only the one declared primary. That is why replacing a composite key with a system-assigned number cures nothing. The old fields still identify each row, and a field that depends on part of them still repeats. To test each field, ask what you need to know to determine it:
 
@@ -431,7 +433,7 @@ Denormalization stores data redundantly on purpose, usually to make reading fast
 
 The normal forms are tests of **dependencies**. One field determines another when each value of the first goes with exactly one value of the second: CustomerID determines CustomerName, and InvoiceID determines CustomerID. On the exam, as in practice, dependencies often have to be judged from a table layout and a few sample rows, and sample rows can do only half the job.
 
-<Picture name="dashboard-inspector" />
+<Picture name="broken-pattern" />
 
 Rows can **disprove** a dependency. If two rows have the same value in one field and different values in another, the first does not determine the second. Bear Co.'s 1NF table shows the Trail Tent at \$400 on every line, but a single line billing it at \$380 would prove that ProductID does not determine UnitPrice.
 
@@ -467,7 +469,7 @@ Sample rows can disprove a dependency but never prove one: two rows with the sam
 
 ## Examining a Database's Structure {/* #examining-a-databases-structure */}
 
-<Picture name="checklist" />
+<Picture name="schema-inspection" />
 
 The blueprint task combines the three tests. Work through them in this order:
 
@@ -498,7 +500,7 @@ The last step of an examination is to conclude on each finding: the rule it brea
 
 ### Rules That Span Rows or Tables {/* #rules-that-span-rows-or-tables */}
 
-<Picture name="cicd-release-gate" />
+<Picture name="min-max-gate" />
 
 Each kind of constraint tests one thing. A `CHECK` tests a condition on the fields of the row being saved, so it can do arithmetic with them and compare them, as in `CHECK (Quantity * UnitCost <= 100000)`, but in most databases it cannot look at other rows or other tables. `UNIQUE` and the primary key compare one value across rows, and a foreign key looks up one row in another table, but neither adds anything up. Many business rules need more than that:
 
@@ -548,6 +550,8 @@ Rules that span rows or tables are applied by triggers or by the application, an
 ---
 
 ## Example: Examining Polar Inc.'s Purchasing Database {/* #example-examining-polar-incs-purchasing-database */}
+
+<Picture name="new-purchasing-system" />
 
 **Polar Inc.** moved its purchasing system to a new database during the year, and its internal auditor examines the structure before relying on the system's reports. Polar's policy requires the purchasing manager's approval for any purchase order (PO) of \$15,000 or more; below that, the buyer's own approval is enough. The auditor receives the schema, an excerpt from the data dictionary, and sample rows. Six problems are planted in them. Try to find them before reading the solution.
 
@@ -696,7 +700,7 @@ GROUP BY BuyerID
 HAVING COUNT(DISTINCT BuyerName) > 1;
 ```
 
-<Picture name="review-talk" />
+<Picture name="same-buyer-two-names" />
 
 The query returns buyer 31, who is "Dana Cole" on POs 7001 and 7003 but "D. Cole" on PO 7004, the \$12,000 order to the unknown vendor. A review of purchasing by buyer name splits Dana Cole's activity in two. **Fix:** a Buyers table keyed by BuyerID, holding the name and approval limit, with BuyerID in PurchaseOrders declared a foreign key to it and BuyerName removed.
 

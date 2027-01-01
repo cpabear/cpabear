@@ -77,7 +77,7 @@ Hackers are sorted by intent and by permission. A black hat breaks in for gain o
 
 ### Stolen Credentials and Recruited Insiders {/* #stolen-credentials-and-recruited-insiders */}
 
-<Picture name="zero-trust-keycard" />
+<Picture name="stolen-badge" />
 
 The internal or external label follows the person behind the activity, not the account the activity runs under. Many attacks look like insider activity because the attacker signs in with a real employee's username and password, stolen by phishing or bought after a breach elsewhere. That attacker never had an authorized relationship with the organization, so the threat agent is **external**. The employee whose password was taken did not attack anyone. If carelessness let the password go, as when an employee types it into a phishing page, the employee is also an unintentional internal threat, but the person using the password is still an outsider. The classification points to the controls: multi-factor authentication and alerts on sign-ins from unfamiliar devices or places answer stolen credentials, while background checks, least privilege, and segregation of duties answer people who hold access legitimately.
 
@@ -205,7 +205,7 @@ Malware types differ in how they spread. A virus needs a user to run the infecte
 
 #### Logic Bombs and Fileless Malware {/* #logic-bombs-and-fileless-malware */}
 
-<Picture name="calendar" />
+<Picture name="logic-bomb" />
 
 Two more kinds of malware are built to avoid notice. A **logic bomb** is malicious code hidden inside a legitimate program that does nothing until a condition is met. The condition may be a date (a variant called a time bomb) or an event, such as the programmer's own name disappearing from the payroll file. When it fires, it deletes files, corrupts data, or stops systems. Logic bombs are usually planted by insiders who can change production code, such as programmers and administrators. The code has never been seen before, so antivirus software has no signature for it. The controls are therefore the ones over program changes: every change to production code is reviewed and approved by someone other than its author, developers cannot move their own changes into production, and access is removed promptly when someone leaves.
 
@@ -330,7 +330,7 @@ Social engineering attacks are told apart by their medium. Baiting is the physic
 
 #### Pharming and Watering Hole Attacks {/* #pharming-and-watering-hole-attacks */}
 
-<Picture name="signpost" />
+<Picture name="switched-road-sign" />
 
 Two attacks reach their victims without sending them anything to fall for. In **pharming**, the attacker corrupts the lookup that turns a web address into the numeric address of a server. The attacker may change the records on a domain name system (DNS) server, plant false answers in a DNS server's cache, or alter the hosts file on the victim's own computer, which the computer checks before it asks DNS. The victim types the correct address of the bank and lands on a fake site that collects the password. The victim did nothing wrong, so training people to spot suspicious links does not help. The defenses protect the lookup itself: DNS Security Extensions (DNSSEC), which let a DNS server check that the answers it receives are genuine; tight control over who can change DNS records and hosts files; and teaching users to stop when the browser warns that a site's security certificate is not valid.
 
@@ -407,7 +407,7 @@ Many attacks aim at the password itself. In a **brute force attack**, the attack
 
 **Password spraying** is built to get around lockout. Instead of trying many passwords against one account, the attacker tries one common password, such as "Welcome1!", against hundreds or thousands of accounts, then waits before trying the next one. Each account sees only one or two failures, below the lockout threshold, and in a large organization a few users will have chosen the password being tried. **Credential stuffing**, covered later in this chapter, is different again: the attacker tries username and password pairs stolen from another site, betting that people reuse their passwords.
 
-<Picture name="keys" />
+<Picture name="one-key-many-doors" />
 
 Because spraying stays under the limit for any one account, its defenses work across accounts: multi-factor authentication, so a guessed password is not enough on its own; screening new passwords against lists of common and breached passwords, so the passwords attackers try are never accepted in the first place; and monitoring for failed sign-ins spread across many accounts from the same source.
 
@@ -632,7 +632,7 @@ The Cyber Kill Chain's seven steps are reconnaissance, weaponization, delivery, 
 
 ### Covering Tracks and Protecting Logs {/* #covering-tracks-and-protecting-logs */}
 
-<Picture name="privacy-shredder-vault" />
+<Picture name="wiped-footprints" />
 
 The last stage, covering tracks, is aimed at the defender's memory. An attacker with administrator rights can delete or alter the logs on the systems the attacker controls, turn logging off, or change file timestamps, so that investigators cannot tell what was taken or how the attacker got in. Logs kept only on the system they describe are therefore weak evidence: whoever controls the system controls its logs.
 
@@ -708,7 +708,7 @@ The **Internet of Things (IoT)** is the network of physical devices, such as sen
 | **Insecure communication** | Devices may send data unencrypted |
 | **Physical exposure** | Devices installed in public places can be tampered with |
 
-<Picture name="alarm-watch" />
+<Picture name="army-of-cameras" />
 
 The 2016 Mirai botnet showed the danger: it took over large numbers of cameras and routers that still used default passwords and used them to launch some of the largest DDoS attacks seen up to that time.
 
@@ -811,6 +811,8 @@ The **threat landscape** is the full set of threats facing an organization at a 
 
 Artificial intelligence is the clearest recent change. Attackers use generative AI to write fluent, personalized phishing messages at scale, to clone voices and fake video for business email compromise and vishing, and to speed up reconnaissance and malware development. Organizations that adopt AI tools also add new targets, such as **prompt injection** (hiding instructions in the input an AI tool reads, so that it leaks data or takes an action it should not) and **data poisoning** (corrupting the data a model learns from). The defenses are mostly the familiar ones, applied with less trust in what looks authentic.
 
+<Picture name="deepfake-call" />
+
 **Example:** A treasury clerk at **Panda Industries** joins a video call with what appear to be the CFO and two colleagues and is told to wire \$2,000,000 to a new supplier that day. All three were AI-generated deepfakes. Training alone may not catch a convincing fake, so the control that works is procedural: any new payee or urgent wire needs a second approver and a call-back to a phone number already on file.
 
 <MultipleChoice id="MCQ-ISC-00452">
@@ -861,6 +863,8 @@ At the Application level, the blueprint asks you to determine the specific threa
 | **Customer portals** | Web application attacks, credential stuffing (trying stolen passwords in bulk), DDoS | Web application firewalls, rate limiting, multi-factor authentication |
 | **Partner integrations** | Insecure APIs, or a compromised partner system sending bad data or commands | API security testing, strong authentication between systems, sharing only needed data |
 | **Software and hardware supply chain** | Malicious code inserted into a trusted product or update | Vendor due diligence, verifying software integrity, tracking third-party components |
+
+<Picture name="side-door-supplier" />
 
 **Example:** **Illini Entertainment** connects its ticketing system to a third-party payment processor through an API. If the processor is compromised, attackers could use that trusted connection to reach Illini Entertainment's customer database. The response is a vendor risk assessment of the processor and segmentation that limits what the API connection can reach.
 

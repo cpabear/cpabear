@@ -5,7 +5,7 @@ description: "Change management: environments, testing, conversion approaches, p
 
 # Change Management
 
-<Picture name="dominoes" />
+<Picture name="jenga-system" />
 
 Information systems change constantly. Vendors release patches, developers fix bugs and add features, and administrators adjust configurations as the business grows. Each change is a chance to introduce an error, open a security hole, or knock a critical system offline. **Change management** is the set of processes and controls that govern how changes to systems are requested, approved, tested, put into production, and monitored afterward.
 
@@ -177,6 +177,8 @@ graph LR
 
 Keeping these environments separate is a control in its own right. Developers should not be able to change production directly; changes should move from development to staging to production through a controlled promotion step performed by someone other than the developer. Production data should not be copied into development or test environments unless it has been masked or anonymized.
 
+<Picture name="test-kitchen-first" />
+
 **Example:** At **Polar Inc.**, a developer fixes a billing calculation error in the development environment. The fix is promoted to staging, where the QA team runs it against a set of test cases. Only after the tests pass and the change is approved does the release manager promote it to production. The developer never touches the production system.
 
 :::tip[Exam Tip]
@@ -270,7 +272,7 @@ Testing widens in scope as a change moves toward production: unit testing checks
 
 ### Acceptance Criteria and User Sign-Off {/* #acceptance-criteria-and-user-sign-off */}
 
-<Picture name="three-gates" />
+<Picture name="owner-signs-off" />
 
 Each level of testing has a natural owner. Developers run unit tests on their own code, a quality assurance (QA) or test team runs integration and system testing, and the users or the business owner of the system run acceptance testing, usually called **user acceptance testing (UAT)**. The owner matters most at the last step. Acceptance testing asks whether the change does what the business needs, and only the people who asked for the change can answer that. An IT employee who signs off on acceptance is grading IT's own work.
 
@@ -429,7 +431,7 @@ Whatever the approach, converting to a new system means moving data into it: mas
 
 Before the move, the old data is cleaned: duplicate and obsolete records are removed and known errors fixed, so problems are not carried over. During the move, the team compares control totals from the old system with the same totals computed in the new one, as with batch controls over any input. A **record count** that differs means records were dropped or duplicated. If the count agrees but the **dollar total** differs, amounts were altered. If both agree but a **hash total** differs (the sum of a field with no meaning as a total, such as customer numbers), identifying fields were changed. Before go-live, the business owners reconcile key balances, such as the old system's closing trial balance and subledger totals, to the new system's opening balances and sign off on the conversion. The old data is kept, read-only, so converted records can be checked later.
 
-<Picture name="review-talk" />
+<Picture name="after-the-move-in" />
 
 The work does not end at go-live. A **post-implementation review**, held a few months later, asks whether the new system meets the objectives in its business case, whether its controls work as designed, and what the project can teach the next one.
 
@@ -541,7 +543,7 @@ When the normal patch process cannot finish, the risk still has to be managed. P
 
 ## Emergency Changes {/* #emergency-changes */}
 
-<Picture name="fire-station" />
+<Picture name="night-repair-crew" />
 
 Some changes cannot wait for the normal cycle: a production failure in the middle of month-end close, or a flaw that attackers are actively exploiting. A sound policy allows for these without letting "emergency" become a back door around the controls. It defines what qualifies as an emergency and who may authorize one, often a designated manager who can approve by phone. It grants any access needed to fix production through a temporary, logged emergency account (sometimes called a firefighter or break-glass account) rather than standing developer access. And it requires every emergency change to be documented, tested, and formally approved after the fact within a set period, such as the next business day, with a review of whether it was a genuine emergency.
 
@@ -772,7 +774,7 @@ The authorization policy asks whether each change was approved by an appropriate
 
 ### Continuous Integration and Continuous Deployment (CI/CD) {/* #continuous-integration-and-continuous-deployment-cicd */}
 
-<Picture name="cicd-release-gate" />
+<Picture name="bread-line-quality-gate" />
 
 Many organizations now use **continuous integration (CI)**, in which developers merge code into a shared repository frequently and each merge triggers automated builds and tests, and **continuous deployment (CD)**, in which code that passes the automated tests is released to production automatically. Changes may go live many times a day with no person pressing a button.
 
@@ -878,7 +880,7 @@ A walkthrough traces one transaction, here one change, through the process and c
 
 ### Compensating Controls in Small IT Departments {/* #compensating-controls-in-small-it-departments */}
 
-<Picture name="software-code-sprint" />
+<Picture name="one-bear-it-shop" />
 
 Segregation of duties assumes there are enough people to split the work. A company with a one- or two-person IT department often cannot keep the person who writes or installs a change from also moving it into production. When duties cannot be separated, the answer is a **compensating control**: usually a detective control, performed by someone independent of IT, that would catch an unauthorized change after the fact.
 
