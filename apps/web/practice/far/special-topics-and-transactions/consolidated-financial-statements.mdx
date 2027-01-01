@@ -69,6 +69,18 @@ Bear Co. owns 70% of Polar Co. and uses the equity method in its own books. For 
 
 Bear's equity in Polar's earnings is 70% × (\$300,000 - \$40,000) = \$182,000, so Bear's own operations earned \$750,000 - \$182,000 = \$568,000. The worksheet eliminates the equity in earnings and adds Polar's revenues and expenses and the depreciation of the fair value adjustments, so consolidated net income is \$568,000 + \$300,000 - \$40,000 = \$828,000. The noncontrolling interest's share is 30% × \$260,000 = \$78,000, which leaves \$750,000 attributable to Bear, the same as Bear's separate net income.
 
+```drawing
+id: FIG-FAR-01467
+# Bear's own books already show its share
+text: Bars to compare. Who earned the $828,000: $568,000 (Bear's own operations) and $260,000 (Polar, adjusted). Who it belongs to: $750,000 (Bear, as in its own books) and $78,000 (the other 30%).
+stack max=828000 Who earned the $828,000
+- gray 568000 $568,000 ;; Bear's own operations
+- dark 260000 $260,000 ;; Polar, adjusted
+stack max=828000 Who it belongs to
+- green 750000 $750,000 ;; Bear, as in its own books
+- gray 78000 $78,000 ;; The other 30%
+```
+
 </MultipleChoice>
 
 ## Downstream Sale (Parent to Subsidiary) {/* #downstream-sale-parent-to-subsidiary */}
@@ -89,6 +101,19 @@ Bear Co. owns 80% of Polar Co. During Year 2, Bear sold goods that cost it \$120
   > This adds Bear's \$40,000 and Polar's \$30,000 of profit. The \$10,000 of Bear's profit on the 25% of the goods Polar still holds is unrealized and is deferred.
 
 From the group's point of view, the goods cost \$120,000, and the only sale that counts is Polar's sale to outsiders. Consolidated sales of these goods are \$150,000, and consolidated cost of goods sold is the group's cost of the 75% sold, \$90,000, so the gross profit is \$60,000. In the worksheet, the \$160,000 intercompany sale and its cost of goods sold are eliminated, and the \$10,000 of unrealized profit in Polar's ending inventory (25% × \$40,000) is added to cost of goods sold: the companies' combined \$70,000 of gross profit less \$10,000 is \$60,000. The sale is downstream, so the whole \$10,000 reduces Bear's share of income, and the 80% ownership does not enter the calculation.
+
+```drawing
+id: FIG-FAR-01468
+# Two profits are earned, and a part of Bear's waits
+text: Bars to compare. What the customers paid: $150,000: $90,000 (cost to the group), $30,000 (Bear's profit) and $30,000 (Polar's profit). The 25% still at Polar: $30,000 (cost) and $10,000 (Bear's profit, waiting).
+stack max=150000 What the customers paid: $150,000
+- gray 90000 $90,000 ;; Cost to the group
+- dark 30000 $30,000 ;; Bear's profit
+- green 30000 $30,000 ;; Polar's profit
+stack max=150000 The 25% still at Polar
+- gray 30000 $30,000 ;; Cost
+- (hatch) 10000 $10,000 ;; Bear's profit, waiting
+```
 
 </MultipleChoice>
 
@@ -153,6 +178,17 @@ On January 1, Year 1, Bear Co. sold equipment to Polar Co., its 80%-owned subsid
 
 Consolidation eliminates Bear's \$30,000 gain (\$140,000 less the \$110,000 book value) and restores the equipment and its accumulated depreciation to their original amounts: cost of \$200,000 and accumulated depreciation of \$90,000. The group depreciates its \$110,000 book value over the remaining 5 years, \$22,000 a year, while Polar depreciates its \$140,000 cost at \$28,000 a year, so \$6,000 of excess depreciation is eliminated each year. Consolidated accumulated depreciation at December 31, Year 2, is \$90,000 + 2 × \$22,000 = \$134,000, and the consolidated carrying amount is \$200,000 - \$134,000 = \$66,000. Polar's own carrying amount is \$140,000 - \$56,000 = \$84,000; the \$18,000 difference is the part of the gain not yet realized (\$30,000 - 2 × \$6,000).
 
+```drawing
+id: FIG-FAR-01469
+# The group's books go on as if nothing had been sold
+text: A table. Cost, Polar's books: $140,000; The group: $200,000. Depreciation before the sale, Polar's books: 0; The group: (90,000). Two years since, Polar's books: (56,000); The group: (44,000). Carrying amount, Polar's books: $84,000; The group: $66,000.
+table December 31, Year 2 | Polar's books | The group
+- Cost | $140,000 | $200,000
+- Depreciation before the sale | 0 | (90,000)
+- Two years since | (56,000) | (44,000)
+- (total) Carrying amount | $84,000 | $66,000
+```
+
 </MultipleChoice>
 
 ## Upstream Sales of Depreciable Assets {/* #upstream-sales-of-depreciable-assets */}
@@ -173,6 +209,17 @@ On January 1, Year 1, Polar Co., 75% owned by Bear Co., sold equipment to Bear a
   > This gives Bear all of the \$5,000 of gain realized in Year 3, as if the sale were downstream. Polar was the seller, so the realized gain is added to Polar's income and shared with the noncontrolling interest.
 
 Bear depreciates a cost that includes Polar's \$40,000 gain, so each year's worksheet eliminates \$5,000 of excess depreciation (\$40,000 ÷ 8), and that much of the gain is realized as the group uses the asset. Consolidated net income for Year 3 is \$600,000 + \$200,000 + \$5,000 = \$805,000. Because Polar was the seller, the realized gain is part of Polar's adjusted net income, \$200,000 + \$5,000 = \$205,000, and the noncontrolling interest's 25% share is \$51,250. Net income attributable to Bear is \$805,000 - \$51,250 = \$753,750.
+
+```drawing
+id: FIG-FAR-01470
+# Polar's $205,000 is shared, and Bear's income is not
+text: A bar. Consolidated net income: $805,000: $600,000 (Bear's own operations), $153,750 (Bear's 75%) and $51,250 (others' 25%). Polar's $205,000 is $200,000 and $5,000 of the old gain.
+stack max=805000 Consolidated net income: $805,000
+- gray 600000 $600,000 ;; Bear's own operations
+- green 153750 $153,750 ;; Bear's 75%
+- dark 51250 $51,250 ;; Others' 25%
+small Polar's $205,000 is $200,000 and $5,000 of the old gain.
+```
 
 </MultipleChoice>
 

@@ -69,17 +69,6 @@ In 2025, Alex transferred bonds to the Polar Trust, an irrevocable trust for his
 
 A trust is a grantor trust when the grantor keeps one of the powers or interests in §§673-677. Among the administrative powers of §675 is the power to borrow trust income or corpus without adequate interest or security, and the power is enough: it does not matter that Alex has not used it. The Code ignores the trust for income tax purposes, so Alex reports all \$20,000 of interest as if he held the bonds himself. The \$12,000 paid to Pat is treated as Alex's own transfer to her, so she reports nothing, and the trust pays no income tax. It reports the items to Alex through a Form 1041 that serves as an information return or through an optional reporting method.
 
-```drawing
-id: FIG-TCP-00726
-# A power to borrow counts even if it is never used
-text: Bars to compare. Alex may borrow without interest or security: $20,000 (all taxed to Alex). If Alex had no such power: $12,000 (taxed to Pat) and $8,000 (taxed to the trust).
-stack max=20000 Alex may borrow without interest or security
-- green 20000 $20,000 ;; All taxed to Alex
-stack max=20000 If Alex had no such power
-- gray 12000 $12,000 ;; Taxed to Pat
-- gray 8000 $8,000 ;; Taxed to the trust
-```
-
 </MultipleChoice>
 
 ## Revocable Trusts {/* #revocable-trusts */}
@@ -100,17 +89,6 @@ In 2021, Sam transferred his brokerage account to a revocable trust, naming hims
   > Because the assets are included in Sam's gross estate, their basis becomes their fair market value at his death.
 
 A revocable trust is the most common grantor trust. Because Sam can amend or revoke it, the Code treats him as owning its assets, and he reports its dividends on his own return while he is alive. At his death the trust becomes irrevocable and a separate taxpayer, simple or complex under its terms. The trust avoids probate, but it does not remove the account from his gross estate, and because the assets are included there, they take a basis equal to their fair market value at his death.
-
-```drawing
-id: FIG-TCP-00727
-# The trust becomes a taxpayer only when Sam dies
-text: A timeline. 2021: Sam sets up the trust. Sam dies: The assets are in the estate, and basis becomes FMV. A period: Income taxed to Sam. A period: A separate taxpayer.
-timeline 0..10 pad=60
-- 0 w=420 2021 ;; Sam sets up // the trust
-- 6 w=520 __Sam dies__ ;; The assets are in the estate, // and basis becomes FMV
-- span green 0..6 Income taxed to Sam
-- span gray 6..10 A separate taxpayer
-```
 
 </MultipleChoice>
 
@@ -198,21 +176,6 @@ The Bear Family Trust must distribute all of its accounting income to Dana, and 
   > A stock split only divides the trust's principal investment into more shares, so the new shares belong to corpus.
 
 Trust accounting income is the amount available to the income beneficiaries. It is set by the trust instrument first and by state law, usually a version of the Uniform Principal and Income Act, where the instrument is silent, and it is not the same as taxable income. Interest, dividends, and rents go to income, including tax-exempt interest, so the municipal bond interest is paid to Dana. Capital gains, stock dividends, and stock splits go to corpus, because they are part of the principal investment, and they pass to Pat when the trust ends.
-
-```drawing
-id: FIG-TCP-00730
-# What is Dana's now, and what waits for Pat
-text: Income: paid to Dana: Interest, tax-exempt too; Cash dividends; Rents. Corpus: kept for Pat: Gains on sales; Stock dividends; Stock splits.
-buckets
-- Income: paid to Dana
-  - __Interest__, tax-exempt too
-  - Cash dividends
-  - Rents
-- Corpus: kept for Pat
-  - Gains on sales
-  - Stock dividends
-  - Stock splits
-```
 
 </MultipleChoice>
 
@@ -406,25 +369,6 @@ Four trusts have no expenses and no capital gains for 2026. None of them is a gr
   > Its gross income is \$600 or more, so it must file even though its distribution deduction leaves it with no taxable income.
 
 A trust must file Form 1041 if it has any taxable income, gross income of \$600 or more, or a beneficiary who is a nonresident alien. The simple trust with \$650 of taxable interest has no taxable income after its distribution deduction, but its gross income is over \$600, so it must file and give its beneficiary a Schedule K-1. The trust with only tax-exempt interest has no gross income at all. The two complex trusts have gross income under \$600 and no taxable income: one deducts everything it earns, and the other's \$80 is covered by its \$100 exemption.
-
-```drawing
-id: FIG-TCP-00736
-# Gross income alone can call for a return
-text: A table. Simple, $2,000 tax-exempt, Gross income: $0; Taxable income: $0. Complex, pays out $550, Gross income: 550; Taxable income: 0. Complex, keeps $80, Gross income: 580; Taxable income: 0. Simple, pays out $650, Gross income: 650; Taxable income: 0. Filing starts at $600 of gross income, or any taxable income.
-table Trust | Gross income | Taxable income
-- Simple, $2,000 tax-exempt | $0 | $0
-- Complex, pays out $550 | 550 | 0
-- Complex, keeps $80 | 580 | 0
-- Simple, pays out $650 | __650__ | 0
-small Filing starts at $600 of gross income, or any taxable income.
-[phone]
-table Trust | Gross | Taxable
-- $2,000 tax-exempt | $0 | $0
-- Pays out $550 | 550 | 0
-- Keeps $80 | 580 | 0
-- Pays out $650 | __650__ | 0
-small Filing starts at $600 of gross income, or any taxable income.
-```
 
 </MultipleChoice>
 

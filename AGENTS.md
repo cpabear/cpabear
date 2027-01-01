@@ -721,7 +721,8 @@ bridge h=360 $
 </MultipleChoice>
 ````
 
-- **What to draw.** What a good teacher would sketch while explaining this answer, with the question's own facts, names, and figures: amounts against each other, dates on a line, tests in order, a before and after. The best ones make the mistake behind a wrong choice visible. Most questions with amounts or dates have one worth drawing, and about half of those in words, where it is usually a `fork` for a rule with tests, a `table` that sets two or three things apart, or a `timeline`. Leave a question without one when it would only say a sentence again.
+- **What to draw.** What a good teacher would sketch while explaining this answer, with the question's own facts, names, and figures: amounts against each other, dates on a line, tests in order, a before and after. The best ones make the mistake behind a wrong choice visible. Questions with amounts or dates often have one worth drawing, and some of those in words, where it is usually a `fork` for a rule with tests, a `table` that sets two or three things apart, or a `timeline`.
+- **Not for every question.** A drawing has to show something that the words did not make plain. Leave it out where it is unnecessary (one sentence or one subtraction says it, or the point is a definition, a name, or a list) or redundant (the explanation has a table of the same amounts, or a question near it has a drawing of the same idea).
 - **Small.** One idea in one block, or in two or three bars that compare, with 15 to 40 words. The title says the point ("Only the late payments lose a discount"), not the subject.
 - **Only there.** The build fails on a drawing in a stem, a choice, or a choice's own explanation, where it would give the answer away or crowd the choices.
 - **The explanation stays whole without it,** in words, as with any component.

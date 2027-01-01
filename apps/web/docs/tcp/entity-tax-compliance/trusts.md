@@ -90,21 +90,6 @@ The Sloth Family Trust must distribute all of its accounting income currently to
 
 A trust is simple for a year only if it must distribute all of its accounting income currently, makes no charitable contributions, and distributes no corpus that year. The \$6,000 paid from corpus makes the trust complex for 2026. The exemption has a test of its own: a trust whose instrument requires it to distribute all of its income currently deducts \$300, even in a year when it also distributes corpus. Taxable income before the distribution deduction is \$24,000 + \$10,000 - \$300 = \$33,700, and DNI is \$33,700 + \$300 - \$10,000 = \$24,000. The deduction is the lesser of the \$30,000 distributed or DNI, so it is \$24,000, and taxable income is \$33,700 - \$24,000 = \$9,700.
 
-```drawing
-id: FIG-TCP-00610
-# Paying out corpus changes the type, not the exemption
-text: A table. Did it pay out corpus?, For 2026: Yes, $6,000; Result: Complex. Must it always pay out its income?, For 2026: Yes; Result: $300 exemption. What is left is the $10,000 gain, less $300: $9,700.
-table Question | For 2026 | Result
-- Did it pay out corpus? | Yes, $6,000 | Complex
-- Must it always pay out its income? | Yes | __$300 exemption__
-small What is left is the $10,000 gain, less $300: $9,700.
-[phone]
-table Question | Result
-- Paid out corpus? Yes | Complex
-- Must pay out income? Yes | __$300 exemption__
-small What is left is the $10,000 gain, less $300: $9,700.
-```
-
 </MultipleChoice>
 
 ### Grantor Trusts {/* #grantor-trusts */}
@@ -145,18 +130,6 @@ Alex transferred securities to the irrevocable Cub Trust, keeping the power to d
   > Alex reports the interest, dividends, and capital gain as if he held the securities himself, and he excludes the tax-exempt interest just as he would on his own investments.
 
 Because Alex can decide who enjoys the trust's income and corpus, the trust is a grantor trust under §674, and Alex is treated as owning its assets. He reports \$12,000 + \$8,000 + \$5,000 = \$25,000 of gross income, each item keeping its character (the dividends are qualified and the gain is long-term), and he excludes the \$3,000 of tax-exempt interest. The \$15,000 paid to Dana does not change his income, Dana reports nothing, and the trust itself pays no income tax.
-
-```drawing
-id: FIG-TCP-00611
-# Everything that is taxed is taxed to Alex
-text: A bar. The trust's income: $28,000: $12,000 (interest), $8,000 (dividends), $5,000 (gain) and $3,000 (tax-exempt). Dana reports none of the $15,000 that she receives.
-stack max=28000 The trust's income: $28,000
-- green 12000 $12,000 ;; Interest
-- green 8000 $8,000 ;; Dividends
-- green 5000 $5,000 ;; Gain
-- (hatch) 3000 $3,000 ;; Tax-exempt
-small Dana reports none of the $15,000 that she receives.
-```
 
 </MultipleChoice>
 
@@ -258,19 +231,6 @@ Sam died on March 1, 2026, and the revocable trust he had created and funded bec
   > Sam's final return reports income only up to his death. After that, the trust's income is reported on a Form 1041.
 
 The §645 election treats a trust that was a grantor trust because the decedent could revoke it as part of the decedent's estate for income tax purposes. The main benefits are the estate's rules: a fiscal year, which a trust cannot use, and the \$600 exemption. Because Sam's estate needs no estate tax return, the election period ends on February 29, 2028, the day before the second anniversary of his death. The basis step-up and the inclusion of the trust's assets in Sam's gross estate do not depend on the election.
-
-```drawing
-id: FIG-TCP-00614
-# What the election changes, and what death does by itself
-text: Only with the election: A fiscal year; An estate's $600 exemption. With or without it: Basis at the value on the date of death; The assets are in Sam's gross estate.
-buckets
-- Only with the election
-  - A __fiscal year__
-  - An estate's $600 exemption
-- With or without it
-  - Basis at the value on // the date of death
-  - The assets are in // Sam's gross estate
-```
 
 </MultipleChoice>
 
@@ -645,15 +605,6 @@ The Cub Family Trust, a complex trust, has DNI of \$60,000 for 2026, all of it t
 
 Under §643(e), a distribution in kind counts at the lesser of the property's basis or its fair market value, and the beneficiary takes the trust's basis. The stock counts as an \$18,000 distribution, which carries out \$18,000 of DNI, so Pat reports \$18,000 of interest, the trust deducts \$18,000, and Pat's basis in the stock is \$18,000. The \$12,000 of appreciation is not taxed to the trust; Pat will be taxed on it when she sells the stock.
 
-```drawing
-id: FIG-TCP-00621
-# Without the election, the stock counts at its basis
-text: A bar. The stock's value: $30,000: $18,000 (counts: the trust's basis) and $12,000 (taxed when Pat sells).
-stack max=30000 The stock's value: $30,000
-- green 18000 $18,000 ;; Counts: the trust's basis
-- (hatch) 12000 $12,000 ;; Taxed when Pat sells
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00454">
@@ -818,18 +769,6 @@ The Polar Rental Trust, a complex trust, owns a rental building. The trust instr
 
 Under §167(d), when the instrument does not require a depreciation reserve, the depreciation deduction is divided between the trust and its beneficiaries in proportion to the accounting income allocated to each. Sam is allocated \$16,000 × \$60,000 / \$80,000 = \$12,000, which he deducts on his own return, and the trust deducts the other \$4,000. If the instrument required the trustee to set aside income as a reserve for depreciation, the deduction would go first to the trust, up to the amount of the reserve.
 
-```drawing
-id: FIG-TCP-00625
-# Three-quarters of the income brings as much depreciation
-text: Bars to compare. Accounting income: $80,000: $60,000 (sam: 75%) and $20,000 (the trust: 25%). Depreciation: $16,000: $12,000 (sam: 75%) and $4,000 (the trust).
-stack max=80000 Accounting income: $80,000
-- green 60000 $60,000 ;; Sam: 75%
-- gray 20000 $20,000 ;; The trust: 25%
-stack max=80000 Depreciation: $16,000
-- green 12000 $12,000 ;; Sam: 75%
-- gray 4000 $4,000 ;; The trust
-```
-
 </MultipleChoice>
 
 #### Charitable Contributions From Gross Income {/* #charitable-contributions-from-gross-income */}
@@ -945,21 +884,6 @@ The Sun Bear Family Trust terminates in 2026 and distributes all of its property
 
 When a trust terminates, an unused capital loss carryover and the excess of its final-year deductions over its gross income pass to the beneficiaries who receive its property, in proportion to their shares, and the exemption is not counted (§642(h)). Sam takes half of each: \$8,000 of long-term capital loss carryover, which he can use on his 2026 return and carry forward, and \$3,000 of excess deductions, which he can use only on his 2026 return. In total, \$11,000 passes to Sam.
 
-```drawing
-id: FIG-TCP-00628
-# Sam gets half of each, but only the loss can be carried on
-text: A table. Capital loss carryover, Sam's half: $8,000; Can be used: In 2026 and later. Excess deductions, Sam's half: 3,000; Can be used: Only in 2026. Passes to Sam, Sam's half: $11,000.
-table | Sam's half | Can be used
-- Capital loss carryover | $8,000 | In 2026 and later
-- Excess deductions | 3,000 | Only in 2026
-- (total) Passes to Sam | $11,000 |
-[phone]
-table | Sam's half | Used
-- Capital loss | $8,000 | 2026 and on
-- Excess deductions | 3,000 | 2026 only
-- (total) Total | $11,000 |
-```
-
 </MultipleChoice>
 
 ---
@@ -1054,17 +978,6 @@ The Polar Family Trust, a complex trust with 2026 DNI of \$40,000, all taxable i
   > This uses the extended due date of an individual's Form 1040. A trust's automatic extension is 5½ months, to September 30.
 
 A trust's Form 1041 is due on the 15th day of the 4th month after its year ends, April 15, 2027, for 2026, and the automatic 5½-month extension moves the due date to September 30, 2027. The \$15,000 paid on February 10 falls within the first 65 days of 2027, so the election treats it as paid on December 31, 2026. Distributions for 2026 are then \$35,000, less than the \$40,000 of DNI, so the payment carries out 2026 DNI, and Pat reports it as 2026 income along with the \$20,000 paid during the year.
-
-```drawing
-id: FIG-TCP-00631
-# The payment in February 2027 still belongs to 2026
-text: A timeline. February 10: Pays Pat $15,000. April 15: Form 1041 is due. September 30: Due with the extension. A period: First 65 days.
-timeline 0..9.5 pad=60
-- 1.3 w=380 February 10 ;; Pays Pat $15,000
-- 3.5 ^ w=420 April 15 ;; Form 1041 is due
-- 9 w=420 __September 30__ ;; Due with the extension
-- span green 0..2.2 First 65 days
-```
 
 </MultipleChoice>
 
@@ -1203,24 +1116,5 @@ The Cub Charitable Trust, a complex trust, has \$60,000 of taxable interest, \$2
   > This leaves the capital gain in DNI. A gain allocated to corpus and not distributed is excluded from DNI and taxed to the trust.
 
 Taxable income before the distribution deduction is \$60,000 + \$20,000 + \$15,000 - \$5,000 - \$10,000 - \$100 = \$79,900. DNI adds back the \$100 exemption and removes the \$15,000 gain allocated to corpus: \$79,900 + \$100 - \$15,000 = \$65,000. The charitable deduction reduces DNI, and the payment to Polar University carries out none of it, because a charity is not a beneficiary for this purpose.
-
-```drawing
-id: FIG-TCP-00635
-# The gift lowers DNI, and the gain never enters it
-text: A running total: Interest and dividends, $80,000; trustee fees, minus $5,000; gift to the university, minus $10,000; DNI, $65,000. The $15,000 gain belongs to corpus.
-bridge h=360 $
-- (start) Interest and // dividends | 80000
-- Trustee // fees | -5000
-- Gift to the // university | -10000
-- (total) DNI | 65000
-small The $15,000 gain belongs to corpus.
-[phone]
-table | Amount
-- Interest and dividends | $80,000
-- Trustee fees | (5,000)
-- Gift to the university | (10,000)
-- (total) DNI | $65,000
-small The $15,000 gain belongs to corpus.
-```
 
 </MultipleChoice>

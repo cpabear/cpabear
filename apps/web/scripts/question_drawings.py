@@ -3,6 +3,8 @@
     python scripts/question_drawings.py show docs/far/assets/inventory.md MCQ-FAR-01118
     python scripts/question_drawings.py try batch.txt
     python scripts/question_drawings.py put batch.txt
+    python scripts/question_drawings.py drawn docs/far/assets/inventory.md
+    python scripts/question_drawings.py drop MCQ-FAR-01118 MCQ-FAR-01119
 
 Run from apps/web. `show` prints questions in few words, to write drawings from.
 `try` draws a batch without touching the book: it lists what is wrong, and the
@@ -10,6 +12,8 @@ figures in a drawing that its question does not give, and takes pictures. `put`
 puts the batch into the questions, at the end of each overall explanation. A
 question that has a drawing gets the new one in its place, with the same ID, so
 a batch can be put in again after a change. Then `npm run write-figure-ids`.
+`drawn` prints the questions that have a drawing, each with its drawing, to find
+the ones that add nothing, and `drop` takes those out.
 
 A batch is a text file of drawings, each after the ID of its question, written
 as in a `drawing` fence but for the ID:
@@ -50,8 +54,10 @@ def book():
 # Showing questions
 
 
-def show(question, body):
+def show(question, body, drawings=False):
     drawn = "```drawing" in body
+    if drawings and not drawn:
+        return
     lines = FENCE.sub("", body).strip().split("\n")
     first = next(k for k, line in enumerate(lines) if line.startswith("- "))
     end, answer = first, ""
@@ -67,7 +73,11 @@ def show(question, body):
     print(f"@{question}{' (HAS ONE)' if drawn else ''}")
     print(short("\n".join(lines[:first])))
     print("=", short(answer))
-    print(">", short("\n".join(lines[end:])), end="\n\n")
+    print(">", short("\n".join(lines[end:])))
+    if drawings:
+        fence = FENCE.search(body)[0].split("\n[phone]")[0]
+        print(re.sub(r"^(?:```.*|id: .*|text: .*)\n?", "", fence, flags=re.M).rstrip())
+    print()
 
 
 # The words for a screen reader, from a drawing's blocks
@@ -376,19 +386,36 @@ def put(paths):
     return True
 
 
+def drop(questions):
+    left = set(questions)
+    for file in book():
+        text = open(file, encoding="utf-8").read()
+        new = QUESTION.sub(lambda m: re.sub(r"\n```drawing\n.*?\n```\n(?=\n)", "", m[0], flags=re.S) if m[1] in left else m[0], text)
+        left -= {m[1] for m in QUESTION.finditer(text)}
+        if new != text:
+            with open(f"{file}.new", "w", encoding="utf-8") as out:
+                out.write(new)
+            os.replace(f"{file}.new", file)
+    if left:
+        print("no such question:", *sorted(left))
+    return not left
+
+
 def main():
     command, *args = sys.argv[1:] or [""]
-    if command == "show" and args:
+    if command in ("show", "drawn") and args:
         asked = set(args)
         for file in [os.path.join(SITE, a) for a in args if "/" in a] + (book() if any("/" not in a for a in args) else []):
             whole = os.path.relpath(file, SITE) in asked
             for m in QUESTION.finditer(open(file, encoding="utf-8").read()):
                 if whole or m[1] in asked:
-                    show(m[1], m[2])
+                    show(m[1], m[2], command == "drawn")
     elif command == "try" and len(args) == 1:
         sys.exit(not attempt(args[0]))
     elif command == "put" and args:
         sys.exit(not put(args))
+    elif command == "drop" and args:
+        sys.exit(not drop(args))
     else:
         sys.exit(__doc__)
 

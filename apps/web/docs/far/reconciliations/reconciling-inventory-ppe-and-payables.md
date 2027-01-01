@@ -234,6 +234,20 @@ Dr. Cost of goods sold[x] 1,800
     Cr. Inventory[a] 1,800
 ```
 
+```drawing
+id: FIG-FAR-01357
+# Fix both sides first, and what is left is shrinkage
+text: A table. Before, Count: $180,000; Records: $191,300. A supplier's goods, Count: (6,000). At the retailer, Count: 9,000. In transit, Count: 4,000. Return to a vendor, Records: (2,500). After, Count: $187,000; Records: $188,800. $188,800 - $187,000 = $1,800 of shrinkage.
+table | Count | Records
+- Before | $180,000 | $191,300
+- A supplier's goods | (6,000) |
+- At the retailer | 9,000 |
+- In transit | 4,000 |
+- Return to a vendor | | (2,500)
+- (total) After | $187,000 | $188,800
+small $188,800 - $187,000 = $1,800 of shrinkage.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00938">
@@ -258,6 +272,17 @@ What amount should Panda report as cost of goods sold for Year 2?
   > This leaves the FOB destination goods in purchases. Panda did not own them until they arrived in January, so they are a Year 3 purchase.
 
 In a periodic system, cost of goods sold is beginning inventory plus purchases less ending inventory, so a cutoff error in either purchases or the count flows straight into it. Corrected purchases are \$855,000, corrected ending inventory is \$174,000, and cost of goods sold is \$140,000 + \$855,000 - \$174,000 = \$821,000.
+
+```drawing
+id: FIG-FAR-01358
+# Cutoff errors made cost of goods sold $9,000 too high
+text: A table. Beginning inventory, As recorded: $140,000; Corrected: $140,000. Purchases, As recorded: 860,000; Corrected: 855,000. Ending inventory, As recorded: (170,000); Corrected: (174,000). Cost of goods sold, As recorded: $830,000; Corrected: $821,000.
+table | As recorded | Corrected
+- Beginning inventory | $140,000 | $140,000
+- Purchases | 860,000 | __855,000__
+- Ending inventory | (170,000) | __(174,000)__
+- (total) Cost of goods sold | $830,000 | $821,000
+```
 
 </MultipleChoice>
 
@@ -308,6 +333,29 @@ Net sales were \$800,000. What amount should Bear report as cost of goods sold f
 
 In a periodic system, cost of goods sold is the residual of the identity. Net purchases are purchases plus freight-in less returns and discounts: \$520,000 + \$12,000 - \$14,000 - \$7,000 = \$511,000. Cost of goods sold is \$80,000 + \$511,000 - \$95,000 = \$496,000. Freight-out is a selling expense, and net sales are not needed.
 
+```drawing
+id: FIG-FAR-01359
+# What came in and is not there at the end was sold
+text: A running total: January 1, $80,000; purchases, plus $520,000; freight-in, plus $12,000; returns and discounts, minus $21,000; December 31, minus $95,000; cost of goods sold, $496,000. Freight-out of $9,000 is a selling expense.
+bridge h=360 $
+- (start) January 1 | 80000
+- Purchases | +520000
+- Freight-in | +12000
+- Returns and // discounts | -21000
+- December 31 | -95000
+- (total) Cost of // goods sold | 496000
+small Freight-out of $9,000 is a selling expense.
+[phone]
+table | Amount
+- January 1 | $80,000
+- Purchases | 520,000
+- Freight-in | 12,000
+- Returns and discounts | (21,000)
+- December 31 | (95,000)
+- (total) Cost of goods sold | $496,000
+small Freight-out of $9,000 is a selling expense.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00940">
@@ -324,6 +372,15 @@ Grizzly Inc., which uses a periodic inventory system, had Year 2 beginning inven
   > This adds the shrinkage on top of cost of goods sold. Because the count sets ending inventory, the \$7,000 is already in the \$682,000.
 
 Goods available for sale are \$800,000 (\$120,000 + \$680,000). With the count setting ending inventory, cost of goods sold is \$800,000 - \$118,000 = \$682,000. The gross profit method estimates cost of goods sold at \$675,000 (75% of \$900,000) and ending inventory at \$125,000, so about \$7,000 of goods are unaccounted for. That \$7,000 is already inside the \$682,000; Grizzly investigates it but records no separate entry.
+
+```drawing
+id: FIG-FAR-01360
+# The missing goods are already in cost of goods sold
+text: A bar. Cost of goods sold: $682,000: $675,000 (sold, by the estimate: 75% of net sales) and $7,000 (missing).
+stack max=682000 Cost of goods sold: $682,000
+- gray 675000 $675,000 ;; Sold, by the estimate: 75% of net sales
+- green 7000 $7,000 ;; Missing
+```
 
 </MultipleChoice>
 
@@ -368,6 +425,26 @@ Dr. Cost of goods sold[x] 3,500
 Dec 31, Year 2
 Dr. Loss on inventory write-down[lo] 2,000
     Cr. Inventory[a] 2,000
+```
+
+```drawing
+id: FIG-FAR-01361
+# First the goods that are gone, then the damaged ones
+text: A running total: Records, $300,000; shrinkage, minus $3,500; counted, at cost, $296,500; lanterns written down, minus $2,000; inventory, $294,500.
+bridge h=360 min=290000 $
+- (start) Records | 300000
+- Shrinkage | -3500
+- (total) Counted, // at cost | 296500
+- Lanterns // written down | -2000
+- (total) Inventory | 294500
+small The columns start at $290,000.
+[phone]
+table | Amount
+- Records | $300,000
+- Shrinkage | (3,500)
+- (total) Counted, at cost | $296,500
+- Lanterns written down | (2,000)
+- (total) Inventory | $294,500
 ```
 
 </MultipleChoice>
@@ -445,6 +522,23 @@ Reconcile cost and accumulated depreciation separately, because a net comparison
 Dec 31, Year 2
 Dr. Accumulated depreciation[ca] 18,000
     Cr. Equipment[a] 18,000
+```
+
+```drawing
+id: FIG-FAR-01471
+# Only a retired asset raises both by the same amount
+text: A table. Machine only in the ledger, Ledger's cost: $18,000 higher; Ledger's depreciation: The same. Impairment only in the ledger, Ledger's cost: The same; Ledger's depreciation: $18,000 higher. Depreciation posted twice, Ledger's cost: The same; Ledger's depreciation: $18,000 higher. Truck still in the ledger, Ledger's cost: $18,000 higher; Ledger's depreciation: $18,000 higher.
+table Error | Ledger's cost | Ledger's depreciation
+- Machine only in the ledger | $18,000 higher | The same
+- Impairment only in the ledger | The same | $18,000 higher
+- Depreciation posted twice | The same | $18,000 higher
+- (total) Truck still in the ledger | __$18,000 higher__ | __$18,000 higher__
+[phone]
+table Too high in the ledger | Cost | Depreciation
+- New machine | $18,000 |
+- Impairment | | $18,000
+- Posted twice | | $18,000
+- (total) Retired truck | __$18,000__ | __$18,000__
 ```
 
 </MultipleChoice>
@@ -540,6 +634,20 @@ At December 31, Year 2, after that year's depreciation, Grizzly Inc.'s machine h
 
 The \$64,000 carrying amount exceeds the \$50,000 of undiscounted cash flows, so the machine is impaired, and the loss is \$24,000 (\$64,000 - \$40,000). The \$40,000 is the new basis, depreciated over the remaining 4 years at \$10,000 a year. Because Grizzly posts depreciation from the register, the register must record the impairment too, or the ledger will take \$16,000 a year from it.
 
+```drawing
+id: FIG-FAR-01362
+# Year 3 starts from the new and lower basis
+text: Bars to compare. Carrying amount: $64,000. Undiscounted cash flows: too low, so it is impaired: $50,000. Fair value: the new basis, over 4 years: $10,000 (Year 3), $30,000 (later) and $24,000 (loss).
+stack max=64000 Carrying amount
+- gray 64000 $64,000
+stack max=64000 Undiscounted cash flows: too low, so it is impaired
+- gray 50000 $50,000
+stack max=64000 Fair value: the new basis, over 4 years
+- green 10000 $10,000 ;; Year 3
+- gray 30000 $30,000 ;; Later
+- (hatch) 24000 $24,000 ;; Loss
+```
+
 </MultipleChoice>
 
 ### Corrected Rollforward and Entries {/* #corrected-rollforward-and-entries */}
@@ -624,6 +732,18 @@ Dr. Accumulated depreciation[ca] 2,000
     Cr. Loss on sale of equipment[lo] 2,000
 ```
 
+```drawing
+id: FIG-FAR-01363
+# Four more months of depreciation shrink the loss
+text: A table. Cost, In the entry: $48,000; At the sale date: $48,000. Accumulated depreciation, In the entry: (36,000); At the sale date: (38,000). Book value, In the entry: $12,000; At the sale date: $10,000. Cash received, In the entry: (9,000); At the sale date: (9,000). Loss, In the entry: $3,000; At the sale date: $1,000.
+table | In the entry | At the sale date
+- Cost | $48,000 | $48,000
+- Accumulated depreciation | (36,000) | __(38,000)__
+- Book value | $12,000 | $10,000
+- Cash received | (9,000) | (9,000)
+- (total) Loss | $3,000 | $1,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00947">
@@ -647,6 +767,26 @@ During Year 2, Grizzly bought equipment for \$90,000, transferred a \$30,000 com
   > This compares the proceeds with the machine's cost and ignores its accumulated depreciation. A gain or loss is measured against book value.
 
 Solve each rollforward for its disposal line. Cost: \$480,000 + \$90,000 + \$30,000 - disposals = \$530,000, so the machine cost \$70,000. Accumulated depreciation: \$210,000 + \$48,000 - disposals = \$236,000, so \$22,000 was removed. The book value is \$48,000, and the sale for \$41,000 produces a \$7,000 loss.
+
+```drawing
+id: FIG-FAR-01364
+# The sale is the line missing from each account
+text: Two T accounts for Year 2. Equipment starts at $480,000, gains $90,000 bought and $30,000 transferred in, and ends at $530,000, so $70,000 was sold. Accumulated depreciation starts at $210,000, gains $48,000 of expense, and ends at $236,000, so $22,000 came off with the sale. The book value of $48,000, less $41,000 of cash, is a $7,000 loss.
+[left 50]
+tacct Equipment
+- left Jan. 1 | 480,000
+- left Bought | 90,000
+- left Transferred in | 30,000
+- right Sold | __70,000__
+- left (total) Dec. 31 | 530,000
+[right]
+tacct Accumulated depreciation
+- right Jan. 1 | 210,000
+- right Expense | 48,000
+- left Sold | __22,000__
+- right (total) Dec. 31 | 236,000
+small Book value: $70,000 - $22,000 = $48,000.
+```
 
 </MultipleChoice>
 
@@ -718,6 +858,18 @@ Dr. Machinery[a] 12,000
 Dr. Depreciation expense[x] 1,000
     Cr. Repairs and maintenance expense[x] 12,000
     Cr. Accumulated depreciation[ca] 1,000
+```
+
+```drawing
+id: FIG-FAR-01365
+# Installation leaves repairs, and servicing stays
+text: A table. Installing and testing, As recorded: $12,000; Corrected: $0. Servicing other machines, As recorded: 1,500; Corrected: 1,500. Depreciation, ten months, As recorded: 9,000; Corrected: 10,000. Total, As recorded: $22,500; Corrected: $11,500. Expense falls, and income rises, by $11,000.
+table Year 2 expense | As recorded | Corrected
+- Installing and testing | $12,000 | $0
+- Servicing other machines | 1,500 | 1,500
+- Depreciation, ten months | 9,000 | 10,000
+- (total) Total | $22,500 | $11,500
+small Expense falls, and income rises, by $11,000.
 ```
 
 </MultipleChoice>
@@ -843,6 +995,17 @@ Bear Co.'s fixed asset rollforward shows \$540,000 of additions for Year 2, all 
 
 Cash paid is the additions adjusted for the change in what Bear owes for them: \$540,000 + \$45,000 - \$70,000 = \$515,000. Depreciation uses no cash and does not enter the computation.
 
+```drawing
+id: FIG-FAR-01366
+# The payments are the line missing from the account
+text: A T account of Owed to equipment dealers: credit side, Jan. 1, $45,000; credit side, Bought, $540,000; debit side, Paid, $515,000; credit side, Dec. 31, $70,000.
+tacct Owed to equipment dealers
+- right Jan. 1 | 45,000
+- right Bought | 540,000
+- left Paid | __515,000__
+- right (total) Dec. 31 | 70,000
+```
+
 </MultipleChoice>
 
 ---
@@ -937,6 +1100,17 @@ Dr. Legal fees expense[x] 9,500
     Cr. Accrued liabilities[l] 9,500
 ```
 
+```drawing
+id: FIG-FAR-01367
+# Why a review of January's payments missed the invoice
+text: Questions in order. Was the invoice paid in January? If no: Missed: Ursa Legal's $9,500. Was the payment over $5,000? If no: Missed. At the end: Found. A review of unpaid invoices would have found it.
+fork
+- Was the invoice paid in January? | No > __Missed: Ursa Legal's $9,500__
+- Was the payment over $5,000? | No > Missed
+- (end) Found
+small A review of unpaid invoices would have found it.
+```
+
 </MultipleChoice>
 
 ### Review Findings {/* #review-findings-4 */}
@@ -993,6 +1167,24 @@ At year-end, Grizzly Inc. accrues goods received but not invoiced (GRNI) from a 
 
 A GRNI list must be run at the same cutoff as the payables balance it supplements. As of December 31, goods received and not invoiced are \$13,700 - \$3,200 + \$2,100 = \$12,600.
 
+```drawing
+id: FIG-FAR-01368
+# A list that is one day old needs two changes
+text: A running total: List of December 30, $13,700; invoice entered, minus $3,200; goods received December 31, plus $2,100; GRNI at December 31, $12,600.
+bridge h=340 min=8000 $
+- (start) List of // December 30 | 13700
+- Invoice // entered | -3200
+- Goods received // December 31 | +2100
+- (total) GRNI at // December 31 | 12600
+small The columns start at $8,000.
+[phone]
+table | Amount
+- List of December 30 | $13,700
+- Invoice entered | (3,200)
+- Goods received December 31 | 2,100
+- (total) GRNI at December 31 | $12,600
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00956">
@@ -1014,6 +1206,18 @@ Voiding a check reverses its entry. Without the void, the ledger shows two payme
 Dec 31, Year 2
 Dr. Cash[a] 5,500
     Cr. Accounts payable[l] 5,500
+```
+
+```drawing
+id: FIG-FAR-01369
+# The ledger shows one invoice paid twice
+text: Bars to compare. In the ledger: $11,000 paid: $5,500 (replacement check) and $5,500 (lost check, never reversed). In fact: $5,500 paid: $5,500 (replacement check). Cash and accounts payable are each $5,500 too low.
+stack max=11000 In the ledger: $11,000 paid
+- gray 5500 $5,500 ;; Replacement check
+- green 5500 $5,500 ;; Lost check, never reversed
+stack max=11000 In fact: $5,500 paid
+- gray 5500 $5,500 ;; Replacement check
+small Cash and accounts payable are each $5,500 too low.
 ```
 
 </MultipleChoice>
@@ -1101,6 +1305,16 @@ Dr. Inventory[a] 5,500
     Cr. Accrued liabilities[l] 7,300
 ```
 
+```drawing
+id: FIG-FAR-01370
+# Two tests for each item on the list
+text: Questions in order. Was it received by December 31? If no: Year 2: FOB destination goods, consulting. Is it already recorded? If yes: Nothing to add: supplies. At the end: Add electricity and inventory: $7,300.
+fork
+- Was it received by December 31? | No > Year 2: FOB destination goods, consulting
+- Is it already recorded? | Yes > Nothing to add: supplies
+- (end) Add electricity and inventory: $7,300
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00958">
@@ -1126,6 +1340,27 @@ What amount should Grizzly's corrected subledger show as owed to Panda at Decemb
   > This also records the invoice for goods shipped FOB destination. Grizzly did not own those goods, or owe for them, until they arrived in January.
 
 Correct only the record that is wrong. The check in the mail and the debit memo are timing differences on Panda's side, and the FOB destination invoice is a Year 3 purchase. Only the FOB shipping point invoice is a liability Grizzly has not recorded: \$20,500 + \$4,500 = \$25,000. Panda's side reaches the same figure: \$34,800 - \$6,000 - \$2,700 - \$1,100 = \$25,000.
+
+```drawing
+id: FIG-FAR-01371
+# Fix both sides, and they meet at $25,000
+text: A table. Before, Grizzly's subledger: $20,500; Panda's statement: $34,800. Check in the mail, Panda's statement: (6,000). Shipped FOB shipping point, Grizzly's subledger: 4,500. Shipped FOB destination, Panda's statement: (2,700). Goods returned, Panda's statement: (1,100). After, Grizzly's subledger: $25,000; Panda's statement: $25,000.
+table | Grizzly's subledger | Panda's statement
+- Before | $20,500 | $34,800
+- Check in the mail | | (6,000)
+- Shipped FOB shipping point | __4,500__ |
+- Shipped FOB destination | | (2,700)
+- Goods returned | | (1,100)
+- (total) After | $25,000 | $25,000
+[phone]
+table | Grizzly | Panda
+- Before | $20,500 | $34,800
+- Check in the mail | | (6,000)
+- FOB shipping point | __4,500__ |
+- FOB destination | | (2,700)
+- Goods returned | | (1,100)
+- (total) After | $25,000 | $25,000
+```
 
 </MultipleChoice>
 
@@ -1183,6 +1418,17 @@ Kodiak Partners' vacation liability was \$40,000 at January 1, Year 2. During Ye
 
 Roll the liability forward with the schedule setting the ending balance: \$40,000 + expense - \$85,000 = \$52,000, so the expense is \$97,000. The 4% raise is already reflected in the schedule's \$52,000.
 
+```drawing
+id: FIG-FAR-01372
+# The expense is the line missing from the liability
+text: A T account of Vacation liability: debit side, Vacation taken, $85,000; credit side, Jan. 1, $40,000; credit side, Expense, $97,000; credit side, Dec. 31, $52,000.
+tacct Vacation liability
+- left Vacation taken | 85,000
+- right Jan. 1 | 40,000
+- right Expense | __97,000__
+- right (total) Dec. 31 | 52,000
+```
+
 </MultipleChoice>
 
 ### Truing Up Accruals {/* #truing-up-accruals */}
@@ -1232,6 +1478,18 @@ Dr. Legal fees expense[x] 6,000
     Cr. Accrued liabilities[l] 6,000
 ```
 
+```drawing
+id: FIG-FAR-01373
+# Only December's work belongs to Year 2
+text: Bars to compare. The invoice of February 10: $35,000: $31,000 (december: a Year 2 liability) and $4,000 (january: Year 3). Accrued at first: $25,000 and $6,000 (to add).
+stack max=35000 The invoice of February 10: $35,000
+- green 31000 $31,000 ;; December: a Year 2 liability
+- gray 4000 $4,000 ;; January: Year 3
+stack max=35000 Accrued at first
+- gray 25000 $25,000
+- (hatch) 6000 $6,000 ;; To add
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00962">
@@ -1248,6 +1506,18 @@ At December 31, Year 2, Panda Industries accrued \$40,000 for December freight, 
   > The accrual was a reasonable estimate, and the new information arrived after the statements were issued, so the difference is a change in estimate, recognized in the period it becomes known.
 
 Before issuance, a later invoice adjusts the year-end accrual. After issuance, a reasonable estimate that turns out to differ is a change in accounting estimate, accounted for prospectively: Panda charges the \$3,500 to freight expense in Year 3, with no restatement.
+
+```drawing
+id: FIG-FAR-01374
+# The invoice came after the statements went out
+text: A timeline. December 31: Accrues $40,000. February 20: Statements are issued. April: Invoice: $43,500. A period: Would change Year 2. A period: Changes Year 3.
+timeline 0..5
+- 0 w=380 December 31 ;; Accrues $40,000
+- 2 w=380 February 20 ;; Statements are issued
+- 4 w=380 April ;; Invoice: $43,500
+- span gray 0..2 Would change Year 2
+- span green 2..5 Changes Year 3
+```
 
 </MultipleChoice>
 
@@ -1278,6 +1548,17 @@ After counting its warehouse on December 31, Year 2, Grizzly Inc. finds an unrec
   > The film was Grizzly's at year-end but was not in the warehouse to be counted. Unless it is added, comparing the count with the corrected records would show \$7,800 of false shrinkage.
 
 A correction found in one reconciliation can change another. Under FOB shipping point terms, Grizzly owned the film from December 29, so the liability and the inventory both belong in Year 2. The inventory records now include the film, so the count must include it too, as goods in transit, before the two are compared.
+
+```drawing
+id: FIG-FAR-01375
+# Grizzly owned the film before it could count it
+text: A timeline. December 29: Shipped: title passes. December 31: The warehouse is counted. January 4: The film arrives. A period: In transit, and Grizzly's.
+timeline 0..6
+- 0 December 29 ;; Shipped: title passes
+- 2 December 31 ;; The warehouse is counted
+- 6 January 4 ;; The film arrives
+- span green 0..6 In transit, and Grizzly's
+```
 
 </MultipleChoice>
 
@@ -1316,6 +1597,24 @@ Grizzly Inc.'s draft December 31, Year 2, balance sheet reports current assets o
 
 A check is a payment only when it leaves the company's control. Reversing the entry for the held checks adds \$60,000 to both current assets and current liabilities: \$420,000 ÷ \$300,000 = 1.40. Recording the checks early raised the ratio from 1.40 to 1.50, because equal reductions to both sides raise a ratio that is above 1.
 
+```drawing
+id: FIG-FAR-01376
+# The held checks go back on both sides
+text: Columns. Draft: 1.50: $360,000 (Current assets), $240,000 (Current liabilities). Corrected: 1.40: $420,000 (Current assets), $300,000 (Current liabilities). Each side grows by the same $60,000, so the ratio falls.
+columns h=360 $
+- (legend) green Current assets
+- (legend) gray Current liabilities
+- Draft: 1.50 | 360000 | 240000
+- Corrected: 1.40 | 420000 | 300000
+small Each side grows by the same $60,000, so the ratio falls.
+[phone]
+table Current | Draft | Corrected
+- Assets | $360,000 | $420,000
+- Liabilities | 240,000 | 300,000
+- (total) Ratio | 1.50 | __1.40__
+small Each side grows by the same $60,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00965">
@@ -1337,6 +1636,18 @@ A check is a payment when it leaves the company's control, here when it was mail
 Dec 31, Year 2
 Dr. Accounts payable[l] 12,000
     Cr. Cash[a] 12,000
+```
+
+```drawing
+id: FIG-FAR-01377
+# It was a payment on the day it was mailed
+text: A timeline. December 30: Mailed. December 31: Year ends. January 4: Recorded. January 6: Clears the bank. A period: Cash and payables are $12,000 too high.
+timeline 0..7
+- 0 w=300 December 30 ;; __Mailed__
+- 1 ^ w=300 December 31 ;; Year ends
+- 5 w=260 January 4 ;; Recorded
+- 7 w=260 January 6 ;; Clears the bank
+- span green 0..5 Cash and payables are $12,000 too high
 ```
 
 </MultipleChoice>
@@ -1431,6 +1742,27 @@ Dr. Cost of goods sold[x] 5,500
     Cr. Inventory[a] 5,500
 ```
 
+```drawing
+id: FIG-FAR-01378
+# The goods sold that day were never missing
+text: A running total: Records, $250,000; sold on December 31, minus $6,000; corrected records, $244,000; shrinkage, minus $5,500; owned goods counted, $238,500. The count leaves out the supplier's $3,000.
+bridge h=360 min=230000 $
+- (start) Records | 250000
+- Sold on // December 31 | -6000
+- (total) Corrected // records | 244000
+- Shrinkage | -5500
+- (total) Owned goods // counted | 238500
+small The columns start at $230,000. The count leaves out the supplier's $3,000.
+[phone]
+table | Amount
+- Records | $250,000
+- Sold on December 31 | (6,000)
+- (total) Corrected records | $244,000
+- Shrinkage | (5,500)
+- (total) Owned goods counted | $238,500
+small The count leaves out the supplier's $3,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00968">
@@ -1492,6 +1824,29 @@ Grizzly also sold a machine with a cost of \$40,000 and accumulated depreciation
 
 With construction in progress included, the total grows by what was spent, not by what was transferred: \$500,000 + \$90,000 + \$60,000 - \$48,000 - \$12,000 = \$590,000. The transfer moves \$75,000 between classes, and the sale removes the machine's \$12,000 book value. Grizzly reports a \$3,000 gain and a \$15,000 investing inflow.
 
+```drawing
+id: FIG-FAR-01379
+# Only what was spent makes the total grow
+text: A running total: January 1, $500,000; equipment, plus $90,000; construction, plus $60,000; depreciation, minus $48,000; machine sold, minus $12,000; December 31, $590,000. The $75,000 transfer changes nothing in total.
+bridge h=360 min=400000 $
+- (start) January 1 | 500000
+- Equipment | +90000
+- Construction | +60000
+- Depreciation | -48000
+- Machine sold | -12000
+- (total) December 31 | 590000
+small The columns start at $400,000. The $75,000 transfer changes nothing in total.
+[phone]
+table | Amount
+- January 1 | $500,000
+- Equipment | 90,000
+- Construction | 60,000
+- Depreciation | (48,000)
+- Machine sold | (12,000)
+- (total) December 31 | $590,000
+small The $75,000 transfer changes nothing in total.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00971">
@@ -1508,6 +1863,25 @@ Polar Co.'s Year 2 equipment rollforward shows additions of \$300,000, including
   > This treats the note-financed machine as a cash purchase. It is a noncash investing and financing activity, disclosed rather than reported in the statement.
 
 Investing activities report the cash actually paid and received. Purchases: \$300,000 - \$80,000 = \$220,000 paid. Proceeds: the \$15,000 book value (\$60,000 - \$45,000) plus the \$5,000 gain, or \$20,000. Net cash used is \$200,000, with purchases and proceeds shown on separate lines, and the \$80,000 machine is disclosed as a noncash activity.
+
+```drawing
+id: FIG-FAR-01380
+# From additions to the cash that really left
+text: A running total: Additions, $300,000; bought with a note, minus $80,000; cash paid, $220,000; cash from the sale, minus $20,000; net cash used, $200,000.
+bridge h=360 $
+- (start) Additions | 300000
+- Bought with // a note | -80000
+- (total) Cash paid | 220000
+- Cash from // the sale | -20000
+- (total) Net cash used | 200000
+[phone]
+table | Amount
+- Additions | $300,000
+- Bought with a note | (80,000)
+- (total) Cash paid | $220,000
+- Cash from the sale | (20,000)
+- (total) Net cash used | $200,000
+```
 
 </MultipleChoice>
 
@@ -1532,6 +1906,19 @@ Dr. Equipment[a] 48,000
     Cr. Accrued liabilities[l] 48,000
 ```
 
+```drawing
+id: FIG-FAR-01381
+# Owning it and using it are two different dates
+text: A timeline. December 28: Grizzly has title. December 31: Year ends. January 6: Invoice arrives. January 15: In service. A period: Equipment, not yet depreciated. A period: Depreciated.
+timeline 0..26
+- 0 w=330 December 28 ;; Grizzly has title
+- 3 ^ w=300 December 31 ;; Year ends
+- 9 w=300 January 6 ;; Invoice arrives
+- 18 w=300 January 15 ;; In service
+- span gray 0..18 Equipment, not yet depreciated
+- span green 18..26 Depreciated
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00973">
@@ -1548,6 +1935,19 @@ On December 30, Year 2, Grizzly Inc. mailed and recorded an \$8,000 check to its
   > This treats recording the check in December as a mistake. A check is a payment when it leaves Grizzly's control, here on December 30, so the books are right.
 
 The same payment can be a timing difference in two reconciliations at once. Grizzly's books are right: the check paid the invoice when it was mailed. The bank and the vendor have not caught up, so it is an outstanding check in the bank reconciliation and a payment in transit in the vendor statement reconciliation, and both clear in January without an entry.
+
+```drawing
+id: FIG-FAR-01382
+# One check, and two records that are behind
+text: A timeline. December 30: Mailed and recorded. December 31: Year ends. January 3: Panda receives it. January 6: The bank pays it. A period: Panda: payment in transit. A period: Bank: outstanding check.
+timeline 0..8
+- 0 w=300 December 30 ;; Mailed and recorded
+- 1 ^ w=300 December 31 ;; Year ends
+- 4 w=300 January 3 ;; Panda receives it
+- 7 w=300 January 6 ;; The bank pays it
+- span green row=2 0..4 Panda: payment in transit
+- span gray 0..7 Bank: outstanding check
+```
 
 </MultipleChoice>
 
@@ -1605,5 +2005,22 @@ Grizzly Inc.'s draft December 31, Year 2, balance sheet reports current assets o
   > This is the ratio as drafted, before the unrecorded liabilities are added.
 
 Each unrecorded liability has its own other side. The inventory adds \$50,000 to both current assets and current liabilities, and the legal fees add \$25,000 to current liabilities and to expense. Corrected, the ratio is \$550,000 ÷ \$325,000 = 1.69, down from 2.00: equal additions to both sides lower a ratio above 1, and the fees add only to liabilities.
+
+```drawing
+id: FIG-FAR-01383
+# The inventory touches both sides, and the fees only one
+text: A table. Draft: 2.00, Current assets: $500,000; Current liabilities: $250,000. Inventory received, Current assets: 50,000; Current liabilities: 50,000. Legal fees, Current liabilities: 25,000. Corrected: 1.69, Current assets: $550,000; Current liabilities: $325,000.
+table | Current assets | Current liabilities
+- Draft: 2.00 | $500,000 | $250,000
+- Inventory received | 50,000 | 50,000
+- Legal fees | | __25,000__
+- (total) Corrected: 1.69 | $550,000 | $325,000
+[phone]
+table Current | Assets | Liabilities
+- Draft: 2.00 | $500,000 | $250,000
+- Inventory | 50,000 | 50,000
+- Legal fees | | __25,000__
+- (total) Corrected: 1.69 | $550,000 | $325,000
+```
 
 </MultipleChoice>
