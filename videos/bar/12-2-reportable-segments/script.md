@@ -173,30 +173,6 @@ recap
 
 Let's put it in order. [k1] Revenue is 10% of the total, [k1b] and the inside sales count. [k2] Profit or loss is 10% of the larger side, [k2b] and never of the net. [k3] Assets [k3b] is 10% of the total. Any one of those is enough. [k4] Then check [k4b] that you've covered 75% of the sales to customers. [k5] And whatever's left [k5b] goes in all other.
 
-## One from the book (question)
-
-Here's one from the book. Bear has six segments, and it only wants the line for the revenue test. You'll see four different revenue numbers, and you need exactly two of them. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The segments' own revenue, and nothing else
-[left 52]
-table The revenue test
-- @a To customers | $8,000,000
-- @b Between segments | 1,500,000
-- (total) @c Segment revenue | $9,500,000
-- (hl@d+0.6) @d 10% | $950,000
-[right]
-answers
-- @x1 $800,000 ;; Leaves out the inside sales
-- @x2 $820,000 ;; Uses consolidated revenue
-- @ok $950,000
-- @x3 $970,000 ;; Adds headquarters' rent
-```
-
-[a] The segments sold $8,000,000 to customers, [b] and $1,500,000 to each other. For this test, both of them count. [c] That's $9,500,000, [d] and 10% of it is $950,000. [ok] [x1] $800,000 leaves out what they sold to each other. [x2] $820,000 starts from consolidated revenue, where those sales have been eliminated. [x3] And $970,000 adds the rent that headquarters collected. But headquarters isn't a segment, so its rent isn't segment revenue.
-
 ## Where to go next (outro)
 
 [links] So Grizzly has to show you its bikes. It lost too much money to hide them. [next] In the next video, two people retire on the same day, and the market falls 20%. Only one of them notices. [date] Join us for that one.

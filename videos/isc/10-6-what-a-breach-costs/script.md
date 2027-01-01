@@ -3,7 +3,6 @@ number: 10.6
 title: What a breach costs, // and who pays
 subtitle: A price before it happens, and the bills after
 bear: piggy
-question: MCQ-ISC-01102
 ---
 
 ## Paying for nothing to happen (hook)
@@ -153,28 +152,6 @@ image insurance 1:1 w=360
 ```
 
 So let's put that together. [s1] For one breach, take what the thing is worth, and the share that you'd lose. [s2] For one year, multiply that by how often it happens. [s3] A control's worth it if it takes more off that number than it costs. [s4] Then in the policy, first-party is your own bills, [s5] and third-party is what somebody else wants from you.
-
-## One from the book (question)
-
-Here's one from the practice set. Kodiak lost the records of 8,000 customers, and it's got four bills. For each one, ask who's making the demand. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Three are Kodiak's own, and one is a claim
-[left 34]
-note @w1 Kodiak decided to pay it ;; First-party
-note @w2 Somebody came after Kodiak ;; ==@w3 Third-party==
-image siem-log-radar 1:1 w=260
-[right]
-answers
-- @x1 Credit monitoring that Kodiak offers to the affected customers ;; It helps them, but they didn't demand it
-- @x2 Outside counsel's advice on which notice laws apply ;; Kodiak asked for the advice
-- @x3 Fees of the forensic firm that investigates the attack ;; Kodiak hired the firm
-- @ok Legal costs of defending a state regulator's investigation
-```
-
-[w1] Three of these are things that Kodiak decided to pay for, [w2] and one is somebody coming after it. [x1] Credit monitoring is the one that gets people. It's for the customers, so it sounds like theirs. But they didn't demand it. Kodiak offered it. [x2] The lawyers are giving Kodiak advice, because it asked, [x3] and Kodiak hired the firm that's looking into it. [ok] Then there's the regulator. It opened a case against Kodiak, and Kodiak has to defend itself. [w3] That's a claim from outside, so it's third-party.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 9.7
 title: Who decides who gets in? // DAC, RBAC, and MAC
 subtitle: Five people, five files, and three ways to decide
 bear: graduate
-question: MCQ-ISC-00505
 links: Security Mitigation: the chapter, its practice questions, and simulations
 ---
 
@@ -320,28 +319,6 @@ image keys 1:1 w=360
 ```
 
 So when you get one of these, find out who's deciding. [r1] If it's the person who owns the file, it's discretionary. [r2] If it comes with the job, it's role-based. [r3] If it's a label and a clearance, and nobody can change it, it's mandatory. [r4] Then, which information you can see is need to know. [r5] And how much you can do with it is least privilege.
-
-## One from the book (question)
-
-Here's one from the chapter. It's an architecture firm with a shared drive, and it wants two answers: how access works now, and which idea got ignored. Take them one at a time. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Who decides, and what went wrong?
-[left 32]
-note @a1 Who decides ;; The architect who made the file
-note @a2 What went wrong ;; People can open contracts that they don't need
-image cabinet-guard 1:1 w=260
-[right]
-answers
-- @ok Discretionary access control; need to know
-- @x1 Discretionary access control; allowlisting ;; That is a list of approved programs or senders
-- @x2 Role-based access control; need to know ;; Nobody gets access from a job here
-- @x3 Mandatory access control; need to know ;; There are no labels, and no central policy
-```
-
-[a1] Each architect decides about their own files, so the owner's deciding. That's discretionary. [a2] And everybody can open contracts that only the project teams need. That's about which information, so it's need to know. [ok] Discretionary, and need to know. [x1] This one has the first half right, but allowlisting is a list of approved things, like programs. It doesn't say which person sees which file. [x2] With role-based access, it would come with the job. [x3] And for mandatory access, you'd need labels and clearances, and nobody could give their files away.
 
 ## Where to go next (outro)
 

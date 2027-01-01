@@ -3,7 +3,6 @@ number: 5.1
 title: Read a query // in the order it runs
 subtitle: Eight invoices go in, and one customer comes out
 bear: books
-question: MCQ-ISC-00228
 ---
 
 ## The customer who isn't there (hook)
@@ -255,30 +254,6 @@ image sql-table-join 1:1 w=340
 ```
 
 Here's the order to know for the exam. [r1] {FROM|From}, with any join, reads the tables. [r2] {WHERE|Where} drops rows. [r3] {GROUP BY|Group by} gathers what's left, [r4] and {HAVING|having} drops whole groups. [r5] Then {SELECT|select} works out the columns. [r6] {DISTINCT|Distinct}, which we didn't use, takes out repeats, [r7] and {ORDER BY|order by} sorts. If you only keep one thing, keep this. [rule] {WHERE|Where} filters rows, [rule2] and {HAVING|having} filters totals.
-
-## One from the book (question)
-
-This one is about a single {WHERE|where} line. An auditor wants the journal entries that came from neither of two systems, and all four choices look a lot alike. Test each one the way we just did, with one entry of each kind. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Try one entry of each kind
-[left 28]
-table Source | <Wanted?
-- @ap AP | <No
-- @ap AR | <No
-- @pm Payroll | <Yes
-- @pm Manual | <Yes
-[right]
-answers
-- @x1 `WHERE Source <> 'AP' OR Source <> 'AR'` ;; Every entry passes one of the two
-- @x2 `WHERE NOT (Source = 'AP' AND Source = 'AR')` ;; No entry is both, so every entry stays
-- @x3 `WHERE NOT Source = 'AP' OR Source = 'AR'` ;; Lets the AR entries back in
-- @ok `WHERE NOT (Source = 'AP' OR Source = 'AR')` ;; Neither one
-```
-
-[ap] An {AP|A P} entry should go, and so should an {AR|A R} entry. [pm] Payroll and manual should stay. [ok] {NOT|Not}, with parentheses around {AP or AR|A P or A R}, does exactly that. An entry stays only if it's neither one. [x1] The two not-equals joined by {OR|or} let everything through. An {AP|A P} entry isn't {AR|A R}, so it passes. [x2] {NOT|Not}, around {AP and AR|A P and A R}, sounds strict. But no entry ever comes from both, so there's nothing for it to leave out. [x3] And without the parentheses, {NOT|not} covers only {AP|A P}, and the {AR|A R} entries come right back in.
 
 ## Where to go next (outro)
 

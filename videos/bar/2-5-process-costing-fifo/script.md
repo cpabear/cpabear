@@ -3,7 +3,6 @@ number: 2.5
 title: Process costing 2: FIFO, // and why the two answers differ
 subtitle: March's work stays in March
 bear: hourglass
-question: MCQ-BAR-00096
 ---
 
 ## Thirteen or fourteen? (hook)
@@ -153,28 +152,6 @@ table  | Weighted average | FIFO
 ```
 
 Let's put them side by side. Both methods follow the same five steps, and they treat only one thing differently, and that's the beginning inventory. [r1] The weighted average counts all of the work, and FIFO counts only this month's. [r2] It's the same for the cost. Both months, or only this one. [r3] With the weighted average, every finished gallon leaves at one blended cost. With FIFO, the old ones leave with their old cost, plus what it took to finish them. [r4] The weighted average is simpler. But if you want to judge the month, FIFO is the one to use.
-
-## One from the book (question)
-
-Here's one from the book. It asks when the two methods would really give you different answers. You've seen that it takes two things, and every choice here has two parts, so check both of them. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# It takes both to pull them apart
-[left 50]
-table Beginning inventory | Small | Large
-- @g1 Costs stable | @g1a Close | @g1b Close
-- @g2 Costs rising | @g2a Close | @g2b ==@ok Apart==
-[right]
-answers
-- @x1 Input costs change little and beginning work in process is large ;; Old costs match the new
-- @x2 Input costs are stable and beginning work in process is small ;; Neither one
-- @x3 Input costs are rising and beginning work in process is small ;; Too little to blend
-- @ok Input costs are rising and beginning work in process is large
-```
-
-The two methods split only over the beginning inventory. So you need a lot of it, and it has to carry costs that aren't like this month's. [g1] If costs are stable, [g1a] [x2] it doesn't matter with a small inventory, [g1b] [x1] and it doesn't matter with a large one, either. The old costs look just like the new ones. [g2] If costs are rising, [g2a] [x3] but there's hardly anything in process, there isn't enough old cost to move the average. [g2b] [ok] But put rising costs together with a large beginning inventory, and the answers come apart. That was Kodiak in April.
 
 ## Where to go next (outro)
 

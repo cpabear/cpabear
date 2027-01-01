@@ -3,7 +3,6 @@ number: 7.2
 title: GDPR on a sign-up form
 subtitle: Who it reaches, and six principles, one line at a time
 bear: journal
-question: MCQ-ISC-00352
 ---
 
 ## Cub says it's not their law (hook)
@@ -151,29 +150,6 @@ image law-scale 1:1 w=340
 ```
 
 Here they are in order. [r1] Did she agree, or is there some other lawful basis, and does she know what's going on? [r2] Is it used for what you said? [r3] Did you need it in the first place? [r4] Is it right? [r5] Do you still need it? [r6] And is it safe?
-
-## One from the book (question)
-
-Here's one from the chapter, about where the line goes. Sun Bear Analytics is in Dublin. Its customers aren't, and neither are its servers. Put each piece on its side of the line, and see what's left inside. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# One thing is inside the line, and it's enough
-[left 38]
-table Sun Bear's | Where
-- @t1 (hl@t1+0.6) Office | Dublin
-- @t2 Customers | United States
-- @t3 Servers | Virginia
-[right]
-answers
-- @x1 No, because the people whose data it processes are in the United States ;; That's for companies outside the EU
-- @x2 No, because the processing takes place outside the EU ;; Servers don't decide it
-- @ok Yes, because Sun Bear is established in the EU
-- @x3 Yes, but only for the data of people who are EU citizens ;; Citizenship doesn't decide it
-```
-
-[t1] The office is in Dublin. That's inside the line. [t2] The customers are in the United States, [t3] and so are the servers. So only one thing's inside. Is that enough? [ok] Yes. The company is established in the EU, so its processing is covered, wherever it happens. It's like the toy maker in Munich. [x1] Where the people are only matters for a company that's outside the EU, and Sun Bear isn't. [x2] Moving the servers to Virginia doesn't move the company. [x3] And nobody asks for a passport. Citizenship wouldn't bring it in, and it wouldn't keep it out.
 
 ## Where to go next (outro)
 

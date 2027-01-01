@@ -3,7 +3,6 @@ number: 8.1
 title: The email from // the chief financial officer
 subtitle: How to check a message that looks right
 bear: fishing
-question: MCQ-ISC-00459
 ---
 
 ## Friday, 4:40 p.m. (hook)
@@ -154,28 +153,6 @@ image staff-class 1:1 w=340
 ```
 
 So when you get one of these, sort it out in this order. Who does it go to? [r1] Everybody is phishing. [r2] One person, with real details, is spear phishing. [r3] And if that person's at the top, it's whaling. [r4] Then, who does it pretend to be, and what does it want? A boss or a supplier who wants money moved is business email compromise. [r5] Then look at how it came, because a call, a text, and a fake video each have a name of their own. [r6] And for all of them, somebody calls a number that you already had.
-
-## One from the book (question)
-
-Here's one from the chapter. It's a different company, and this time the email's from a supplier. Before you pick anything, work out who's sitting in that mailbox. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The mailbox is real, and the wrong person is in it
-[left 30]
-note @k1 What it wants ;; Payments to // a new account
-note @k2 Who reads a reply ;; The attacker
-image cicd-release-gate 1:1 w=260
-[right]
-answers
-- @ok Business email compromise; calling the supplier at a number on file
-- @x1 Business email compromise; replying to the email to confirm the change ;; That asks the attacker
-- @x2 Whaling; calling the supplier at a number on file ;; It went to a clerk, not to an executive
-- @x3 Pharming; checking the browser for certificate warnings ;; That's a fake website
-```
-
-[k1] Somebody's pretending to be a supplier, and wants the payments to go to a new account. So the first half is business email compromise. [k2] And it's the supplier's real mailbox, but the attacker's the one who reads it. [ok] So you call, at a number that was already on file. [x1] If you reply, you're asking the attacker whether it's okay. [x2] The call's right in this one, but whaling is aimed at an executive, and this went to a clerk. [x3] And pharming sends you to a fake website, even though you typed the right address. Nobody went to a website here.
 
 ## Where to go next (outro)
 

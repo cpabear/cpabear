@@ -213,30 +213,6 @@ image four-envelopes 1:1 w=360
 
 So here's how to sort a list of gifts. [r1] If it went straight to the school or the hospital, for tuition or for care, [r1b] take it off the list. [r2] If somebody can use it now, [r2b] the exclusion comes off. [r3] If they have to wait for it, [r3b] nothing comes off, and there's always a return. [r4] For a husband, a wife, or a charity, [r4b] there's a deduction for the rest. [r5] And a married couple can split, [r5b] and use two exclusions.
 
-## One from the book (question)
-
-Try this one from the chapter. Four people each make one transfer in 2026, and only one of them has to file. Look at the kind of gift before you look at the size. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The smallest one needs the return
-[left 50]
-table | Is a return due?
-- @p Pat's trust | Yes, it's a future interest
-- @a Alex's stock | No, the exclusion covers it
-- @d Dana's tuition | No, it isn't a gift
-- @s Sam's wife | No, the deduction covers it
-[right]
-answers
-- @ok Pat, who puts $5,000...
-- @xa Alex, who gives... ;; Under $19,000
-- @xd Dana, who pays... ;; Paid to the college
-- @xs Sam, who gives... ;; She's a U.S. citizen
-```
-
-[p] Pat's trust won't pay the niece for 10 years. That's a future interest, so there's no exclusion, [ok] and Pat has to file for $5,000. It's the smallest amount on the list. Now look at the others. [a] [xa] Alex's nephew owns that stock right away, and $18,000 is under the line. [d] [xd] Dana paid the college directly, so it's not a gift, even at $60,000. [s] [xs] And Sam's $300,000 went to a wife who's a citizen. That's the biggest number here, and it doesn't need a return.
-
 ## Where to go next (outro)
 
 [links] So don't start with the amount. Ask who got the money, and when they can use it. [next] Rosa's taxable gifts didn't cost her any tax. In the next video, somebody gives away millions, and we'll find the point where the tax finally starts.

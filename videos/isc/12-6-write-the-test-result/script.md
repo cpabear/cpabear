@@ -3,7 +3,6 @@ number: 12.6
 title: Write the result, // not the excuse
 subtitle: One bad row in a SOC 2 report, fixed a column at a time
 bear: chapters
-question: MCQ-ISC-00794
 links: Reporting on SOC Engagements: the chapter, a simulation on writing test results, and practice questions
 ---
 
@@ -167,28 +166,6 @@ note @e5 Facts here ;; @e6 Conclusions in the opinion, and explanations in Secti
 ```
 
 So here's the whole row again. [e1] It has the criterion, by number. [e2] It has the control, word for word. [e3] It has what you did, and to how many. [e4] And it has what you found, with how many, how bad, and why. It's the same two nights in April, and now the dentist can decide. [e5] So facts go here. [e6] Your conclusions go in the opinion, and management's explanations go in the section at the back.
-
-## One from the book (question)
-
-Here's one from the chapters. This time nothing went wrong, and the result says, "No exceptions noted." But which test gives you the right to say that? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one looked at whether it happened?
-[left 38]
-note @a1 A review, every week, all year ;; @a2 You need proof that it was done
-note @a3 Asking alone is never enough ;; @a4 Asking and looking can be
-image two-key-encryption 1:1 w=260
-[right]
-answers
-- @x1 Inquired of the security manager about how the weekly review is performed ;; Only a talk
-- @x2 Inspected the security policy that requires a weekly review and sign-off ;; Only the plan
-- @ok Inquired of the manager and inspected sign-offs for 10 of the 52 weeks
-- @x4 Obtained management's written representation that every review was done ;; Not a test
-```
-
-[a1] Somebody's supposed to review a report and sign it, every week of the year. [a2] So you need something that shows it was done. [x1] Asking the manager how it's done? [a3] That's only inquiry. [x2] Reading the policy? A policy tells you what's supposed to happen. It's the plan, and not the proof. [x4] A signed letter from management? That's their word again, and it isn't a test at all. [a4] [ok] And here, you asked, and then you looked at the signatures for 10 of the 52 weeks. It says what you did, and to how many. That's the one.
 
 ## Where to go next (outro)
 

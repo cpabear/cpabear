@@ -148,33 +148,6 @@ image loss-inside 1:1 w=380
 
 Here's the whole thing. [r1] Start with taxable income. [r2] Add the money that the return left out. [r3] Add back deductions that nobody paid this year, like the one for dividends, and the extra depreciation. [r4] Then subtract what the company paid and couldn't deduct, and don't forget the income tax. [r5] And when you roll it from year to year, payments can bring it down to zero, but never below that.
 
-## One from the book (question)
-
-Now one from the chapter. Bear Co. has a page full of adjustments, and you've seen all of them. Two of them come with a pair of numbers, so work out how much to use. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Bear's E&P comes out at $407,000
-[left 56]
-table Bear Co., 2026 | Amount
-- @a Taxable income | $400,000
-- @b Deduction for dividends | 26,000
-- @c Extra depreciation | 60,000
-- @d Tax-exempt interest | 12,000
-- @e The fine, and half of the meals | (7,000)
-- @g Income tax | (84,000)
-- (total) @h Current E&P | $407,000
-[right]
-answers
-- @x1 $347,000 ;; No extra depreciation
-- @x2 $381,000 ;; Skips the $26,000
-- @x3 $403,000 ;; Takes off all the meals
-- @ok $407,000
-```
-
-[a] Start with $400,000. [b] The deduction for dividends comes back, $26,000. [c] Bonus depreciation was $90,000, and {ADS|A D S} allows $30,000, so $60,000 comes back. [d] Add the $12,000 of tax-exempt interest. Then what went out. [e] The $3,000 fine, and the half of the meals that wasn't deducted, $4,000. That's $7,000. [g] And there's $84,000 of income tax. [h] That leaves [ok] $407,000. Now the wrong answers. [x1] $347,000 leaves out the extra depreciation. [x2] $381,000 doesn't add back the deduction for dividends. [x3] And $403,000 takes off all $8,000 of the meals, but half of that was already deducted.
-
 ## Where to go next (outro)
 
 [links] So taxable income is what a company is taxed on, and E&P is what it could pay out. [next] In the next video, Grizzly sends Morgan a check for $100,000. It has only $60,000 of E&P, counting the years before, so we'll find out what happens to the rest.

@@ -110,7 +110,7 @@ def fingerprint(chapter, blobs, asked):
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith(folder + "/")]
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith("videos/logos/") and Path(p).stem in shown]
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith("videos/pictures/") and Path(p).stem in pictured(script)]  # the shared pictures on them
-        parts += [asked.get(id) for id in re.split(r",\s*", meta.get("question") or v.get("question") or "")]
+        if re.search(r"^## .*\(question\d*\)$", script, re.M): parts += [asked.get(id) for id in re.split(r",\s*", meta.get("question") or v.get("question") or "")]  # the list has one for videos that don't show it, too
         parts += [blobs[p] for p in sorted(blobs) if p.endswith(f"/bear-{meta.get('bear')}.webp")]
         parts.append([file.stem for file, _ in voices.spoken(REPO / folder)])
     return hashlib.sha256(json.dumps(parts, sort_keys=True).encode()).hexdigest()[:24]

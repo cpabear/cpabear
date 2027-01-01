@@ -3,7 +3,6 @@ number: 10.4
 title: One customer record, // from sign-up to shredder
 subtitle: What each stage of its life needs
 bear: bicycle
-question: MCQ-ISC-00882
 years: as recorded
 ---
 
@@ -147,28 +146,6 @@ image keys 1:1 w=360
 ```
 
 So here's one record's life. [r1] When you collect it, take less, check it, and label it. [r2] While you store it and use it, limit who can open it, and encrypt it. [r3] When you're done with it, archive it for as long as the schedule says. [r4] A legal hold beats the schedule, but only for what that case needs. [r5] And at the end, destroy every copy, and keep the proof.
-
-## One from the book (question)
-
-Here's one from the practice set. Polar's payday file is going to another company. The answer has two parts, so do the first one before you look at the second. Which stage is it in? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Sending it is still using it
-[left 38]
-note @w1 What's happening to it? ;; It's being sent out, to be used
-note @w2 What could go wrong? ;; Somebody reads it on the way
-image disaster-hot-site 1:1 w=260
-[right]
-answers
-- @ok Active use; encryption in transit
-- @x1 Storage; backup and recovery ;; That's the copy that stays at Polar
-- @x2 Archival; retrieval procedures ;; That's for data nobody uses now
-- @x3 Creation or collection; input validation ;; Polar already has it
-```
-
-[w1] The file's going to the payroll company, so that people get paid this week. It's being shared, and that's active use. It's like the shop sending Nora's name to the ski school. [w2] It's on the internet, and there are bank account numbers in it. So what you need is encryption in transit. [ok] That's the first choice. [x1] There's another copy that stays in Polar's own system, and that one does need backups. But a backup doesn't protect the one that's moving. [x2] Archival is for when nobody needs it day to day, and payday's coming. [x3] And input validation was for when the data first came in.
 
 ## Where to go next (outro)
 

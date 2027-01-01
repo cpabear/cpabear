@@ -4,12 +4,12 @@ You've finished a SOC 2 report on
 Kodiak, which handles insurance claims.
 
 2
-00:00:10,356 --> 00:00:14,863
+00:00:10,356 --> 00:00:14,862
 It covers January to June, it's dated
 September 4, and in your tests,
 
 3
-00:00:14,863 --> 00:00:18,336
+00:00:14,862 --> 00:00:18,336
 there was a signature on every
 weekly review of who has access.
 
@@ -117,71 +117,71 @@ In the third, you've stopped looking, too.
 But if somebody calls, you can't hang up.
 
 28
-00:01:16,341 --> 00:01:19,772
+00:01:16,341 --> 00:01:19,771
 What you hear then, about something
 that was already true when you
 
 29
-00:01:19,772 --> 00:01:22,681
+00:01:19,771 --> 00:01:22,681
 signed, is called a
 subsequently discovered fact.
 
 30
-00:01:24,238 --> 00:01:25,178
+00:01:24,237 --> 00:01:25,177
 So how do you look?
 
 31
-00:01:25,178 --> 00:01:26,018
+00:01:25,177 --> 00:01:26,017
 You read.
 
 32
-00:01:26,138 --> 00:01:29,918
+00:01:26,137 --> 00:01:29,917
 Here's a report from Kodiak's own
 internal auditors, from July.
 
 33
-00:01:30,138 --> 00:01:32,087
+00:01:30,137 --> 00:01:32,087
 They found that somebody else had used an
 
 34
-00:01:32,087 --> 00:01:34,298
+00:01:32,087 --> 00:01:34,297
 administrator's account, back in March.
 
 35
-00:01:34,458 --> 00:01:36,598
+00:01:34,457 --> 00:01:36,597
 And here are the minutes
 of a meeting in August.
 
 36
-00:01:36,598 --> 00:01:39,358
+00:01:36,597 --> 00:01:39,357
 The claims system has moved
 to a new data center.
 
 37
-00:01:39,558 --> 00:01:41,698
+00:01:39,557 --> 00:01:41,697
 You read what the regulators wrote, too.
 
 38
-00:01:41,878 --> 00:01:43,551
+00:01:41,877 --> 00:01:43,550
 And you ask management straight out:
 
 39
-00:01:43,551 --> 00:01:47,298
+00:01:43,550 --> 00:01:47,297
 has anything happened since June that
 could change what you're telling us?
 
 40
-00:01:47,578 --> 00:01:50,658
+00:01:47,577 --> 00:01:50,657
 You keep this up until the day
 that you date your report.
 
 41
-00:01:50,658 --> 00:01:54,778
+00:01:50,657 --> 00:01:54,777
 What you don't do is test how the
 controls worked in July and August.
 
 42
-00:01:54,778 --> 00:01:56,058
+00:01:54,777 --> 00:01:56,057
 That isn't your period.
 
 43
@@ -222,12 +222,12 @@ your opinion on who gets in.
 The move is different.
 
 51
-00:02:18,153 --> 00:02:21,307
+00:02:18,153 --> 00:02:21,306
 On June 30, those servers were
 still in the old building,
 
 52
-00:02:21,307 --> 00:02:23,793
+00:02:21,306 --> 00:02:23,793
 and that's the system that you tested.
 
 53
@@ -492,112 +492,49 @@ What does each one do to your report?
 Stop the video here, and work it out.
 
 111
-00:05:08,641 --> 00:05:12,021
+00:05:08,642 --> 00:05:12,022
 The backups stopped in October,
 and that's inside the period.
 
 112
-00:05:12,021 --> 00:05:14,661
+00:05:12,022 --> 00:05:14,662
 So it can change the
 description, and your opinion.
 
 113
-00:05:14,661 --> 00:05:17,701
+00:05:14,662 --> 00:05:17,702
 Panda bought the rival in
 January, after the period.
 
 114
-00:05:17,701 --> 00:05:21,161
+00:05:17,702 --> 00:05:21,162
 Your opinion stays the same,
 but readers may need to know.
 
 115
-00:05:21,161 --> 00:05:25,421
+00:05:21,162 --> 00:05:25,422
 And the list was fake all along, but
 you heard about it after your report.
 
 116
-00:05:25,421 --> 00:05:28,201
+00:05:25,422 --> 00:05:28,202
 So you go to Panda, and
 you find out if it's true.
 
 117
-00:05:29,797 --> 00:05:34,517
-Here's Bear, with its year ended
-December 31, and a report dated March 6.
-
-118
-00:05:34,517 --> 00:05:36,417
-You're picking a procedure this time.
-
-119
-00:05:36,577 --> 00:05:38,457
-Ask which stretch each one looks at.
-
-120
-00:05:38,457 --> 00:05:40,397
-Stop the video here, and work it out.
-
-121
-00:05:49,306 --> 00:05:54,286
-The stretch we want starts after
-December 31, and it ends on March 6.
-
-122
-00:05:54,286 --> 00:05:56,526
-And the job there is to look for news.
-
-123
-00:05:56,526 --> 00:05:59,200
-Reading internal audit's
-reports is a good idea,
-
-124
-00:05:59,200 --> 00:06:02,846
-but these stop on December 31,
-just when you should start.
-
-125
-00:06:02,846 --> 00:06:06,826
-Testing January and February has the
-right months, and the wrong job.
-
-126
-00:06:07,006 --> 00:06:08,726
-The opinion's about Year 1.
-
-127
-00:06:08,726 --> 00:06:12,666
-Searching for a year after March 6
-is more than anybody asks of you.
-
-128
-00:06:12,666 --> 00:06:14,406
-You listen, but you don't look.
-
-129
-00:06:14,666 --> 00:06:17,450
-So it's reading the regulators'
-reports and the minutes,
-
-130
-00:06:17,450 --> 00:06:19,706
-all the way to the date of the report.
-
-131
-00:06:21,295 --> 00:06:24,615
+00:05:29,790 --> 00:05:33,110
 So when news comes late, don't
 start with when you heard it.
 
-132
-00:06:24,615 --> 00:06:26,235
+118
+00:05:33,110 --> 00:05:34,730
 Ask when it was already true.
 
-133
-00:06:26,235 --> 00:06:29,619
+119
+00:05:34,730 --> 00:05:38,114
 In the next video, we'll draw a
 line round Bear's payroll system,
 
-134
-00:06:29,619 --> 00:06:31,455
+120
+00:05:38,114 --> 00:05:39,950
 and decide what goes inside.

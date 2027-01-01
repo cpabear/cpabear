@@ -3,7 +3,6 @@ number: 9.4
 title: Equifax, 2017: one missed patch, and every layer behind it
 subtitle: A real case of defense in depth
 bear: lantern
-question: MCQ-ISC-00477
 years: as recorded
 ---
 
@@ -163,28 +162,6 @@ image cicd-release-gate 1:1 w=360
 ```
 
 Let's go through it once more. [r1] The notice went to an old list, so give every system an owner. [r2] The scan missed a site, so check each system for the patch. [r3] A certificate expired, so make sure that something tells you when a control stops. [r4] One website led to 48 more databases, and segmentation limits that. [r5] And passwords were stored where they could be read, so encrypt them, and give access only to people who need it. That's least privilege.
-
-## One from the book (question)
-
-Here's one from the chapter, about a company with a single layer. Panda Industries has a firewall, and money for one more thing. Read each choice, and ask yourself what's left if the firewall fails. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one still works when the firewall fails?
-[left 40]
-note @a1 The firewall ;; It guards the edge
-note @a2 Behind it ;; Nothing, for now
-image sql-table-join 1:1 w=260
-[right]
-answers
-- @ok Encryption of the customer data in the database
-- @x1 A second firewall from the same vendor, with the same rules ;; Fails in the same way
-- @x2 Stricter rules on the existing perimeter firewall ;; Still one layer
-- @x3 A standby firewall that takes over if the first one fails ;; The same layer, kept running
-```
-
-[a1] Panda's firewall guards the edge of its network. [a2] And there's nothing behind it. So you want something different, that works when the firewall doesn't. [ok] That's encryption. If somebody gets past the firewall, they find data that they can't read without the keys. [x1] A second firewall with the same rules lets the same things through. [x2] Stricter rules make the first layer better, but it's still only one layer. [x3] And a standby firewall helps if the first one breaks down. It keeps the network running, but it doesn't put anything new between the attacker and the data.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 10.8
 title: The night // the plan was tested
 subtitle: What a bakery's plan said, and what really happened
 bear: rocket
-question: MCQ-ISC-00579
 years: as recorded
 ---
 
@@ -138,28 +137,6 @@ image siem-log-radar 1:1 w=360
 ```
 
 So here's what to keep. [r1] An event is anything that happens, [r2] and an incident puts something at risk. [r3] How bad it is decides how fast you move. [r4] To test it, take the plan's hours, and put the real ones beside them. [r5] And when something's late, ask why. It might be the person, and it might be the plan.
-
-## One from the book (question)
-
-Here's one from the chapter. Kodiak has a plan. It's been approved, everybody's read it, and nothing's ever happened. So what don't they know yet? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# They've read it, and nobody's tried it
-[left 34]
-note @w1 What they know ;; What the plan says
-note @w2 What they don't know ;; ==@w3 If they can do it==
-image alarm-install 1:1 w=260
-[right]
-answers
-- @ok Run a tabletop exercise that walks the team through a scenario
-- @x1 Have senior management approve the plan again at its next meeting ;; Approving isn't trying
-- @x2 Wait to update the plan until after the next significant incident ;; Then the test is a real one
-- @x3 Email the plan to every employee and record who opens it ;; Opened, and maybe read
-```
-
-[w1] They know what it says. [w2] What they don't know is [w3] if they can do it. And the question wants to find that out before something real happens. [ok] So you walk the team through a made-up attack, and you see where they get stuck. [x1] Management's approved it once already. Doing that again tells you that they still like it. [x2] If you wait for a real incident, you'll find out, but it's the expensive way. [x3] And if everybody opens the email, you know that they've got the plan. Honey Loaf's operator had it, too.
 
 ## Where to go next (outro)
 

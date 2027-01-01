@@ -130,26 +130,6 @@ image like-kind-bridge 1:1 w=360
 
 Here it is on one screen. The clock starts on the day the old building goes. [r1] [r1b] By day 45, name the new one, in writing. [r2] By day 180, get it, [r2b] or by the day your return is due, if that's sooner. [r3] [r3b] You can name three, or more than three if they stay under 200%. [r4] [r4b] You don't touch the money. [r5] [r5b] And if it's a relative, both of you keep what you got for two years.
 
-## One from the book (question)
-
-Now one from the chapter. A company sells its building through an intermediary, and there are four lists of what it might buy. Only one of them is good. Check each one for three things: the day, the way it was done, and then the count or the total. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The limit is 200% × $900,000 = $1,800,000
-[left 64]
-answers
-- @ok Five properties worth $1,600,000 in total, identified in writing on day 40
-- @x1 Four properties worth $2,000,000 in total, identified in writing on day 30 ;; More than three, and over the limit
-- @x2 Three properties of any total value, identified in writing on day 50 ;; Five days late
-- @x3 Two properties worth $1,000,000 in total, identified by phone on day 20 ;; Not in writing
-[right]
-image exchange 1:1 w=380
-```
-
-Ursa's building was worth $900,000, so twice that is $1.8 million. Now go down the list. [ok] Five properties is more than three, so check the total. It's $1.6 million, and that's under the limit. It's in writing, and it's day 40. So that's the one. [x1] Four properties on day 30 is also more than three, but they come to $2 million, and that's over. [x2] Three properties would be fine at any value, but not on day 50. [x3] And the last one has the right number, at the right time, but it was a phone call.
-
 ## Where to go next (outro)
 
 [links] T. J. Starker waited almost two years for the last of his land. Today, he'd get 180 days at most. [next] So far, everybody wanted to let go of their building. In the next video, somebody's machine burns up, and the insurance company sends a check. The clock on that one is a lot longer. [date] See you then.

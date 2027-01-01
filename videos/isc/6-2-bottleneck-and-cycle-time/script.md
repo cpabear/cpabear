@@ -3,7 +3,6 @@ number: 6.2
 title: Find the step that // holds up the rest
 subtitle: Where the time goes, and where help would count
 bear: hourglass
-question: MCQ-ISC-00299
 ---
 
 ## Two new people, three jobs (hook)
@@ -172,30 +171,6 @@ image data-center 1:1 w=360
 ```
 
 So before Grizzly hires anybody, here's what to ask. [r1] How much gets through? Only what the slowest step can handle. [r2] Where does help count? At the bottleneck. [r3] And after you fix it, find the next one. [r4] Why does it take so long? It's nearly always the waiting. [r5] And what can you cut? The waste. Never a control, just because it looks slow.
-
-## One from the book (question)
-
-This one's from the chapter. Panda Industries pays its employees back for what they spend, and you get four steps from that process. For each one, ask who it's for. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Who is each step for?
-[left 42]
-table The step | <Who it's for
-- @k1 Wait in a tray | <Nobody
-- @k2 Copy receipts | <Nobody
-- @k3 Pay the employee | <The employee
-- @k4 Approve the report | <Panda
-[right]
-answers
-- @x1 Reports wait in a tray... ;; Non-value-adding
-- @x2 An assistant photocopies every receipt... ;; Non-value-adding
-- @x3 The employee receives the reimbursement... ;; Value-adding
-- @ok The manager approves each report against the travel policy
-```
-
-[k1] Reports sit in a tray for the weekly batch. Who's that for? Nobody. [x1] It's non-value-adding, so it should go. [k2] Somebody copies every receipt, and then files the original too. Nobody needs the copy, [x2] so that's waste as well. [k3] The employee gets the money. That's what the whole process is for, [x3] so it's value-adding, not business value-adding. That's the choice that catches people. [k4] And the manager checks the report against the travel policy. The employee wouldn't miss that at all, but Panda needs it. [ok] So the approval is business value-adding, and you keep it.
 
 ## Where to go next (outro)
 

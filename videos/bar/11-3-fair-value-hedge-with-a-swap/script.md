@@ -163,30 +163,6 @@ recap
 
 Let's put it together. [k1] With a fixed-rate note, what moves is the value, [k1b] not the payments. [k2] So the swap goes the other way: [k2b] receive fixed, and pay variable. [k3] Its gain or loss [k3b] goes to earnings. [k4] And the note's carrying amount [k4b] gets adjusted, on the same line, in the same period. [k5] If the hedge ends, [k5b] the adjustment that's already there comes out over the rest of the note's life.
 
-## One from the book (question)
-
-Here's one from the book. This time it's Grizzly, and its note went up instead of down. Then it ends the swap, with three years left to go. What happens to the adjustment? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Three years left, so three years to amortize
-[left 50]
-table December 31 | Still in the note
-- @y0 Year 2 | $30,000
-- @y1 Year 3 | 20,000
-- @y2 Year 4 | 10,000
-- (total) @y3 Year 5, note is due | $0
-[right]
-answers
-- @x1 Recognize it in earnings at once, as a gain or loss ;; Ending the hedge does not release it
-- @x2 Move it to AOCI ... ;; That is for a cash flow hedge
-- @x3 Keep it in the carrying amount ... ;; It cannot sit there unchanged
-- @ok Amortize it to earnings ...
-```
-
-[y0] Grizzly's note is $30,000 above what it'll have to pay back. That's just like a premium on a bond. [ok] So it's amortized to earnings over the note's remaining life, [y1] [y2] [y3] and by the time that the note is due, it's gone. [x1] It doesn't all go to earnings at once. Ending the hedge stops new adjustments, but the old ones are part of the note. [x2] AOCI is where gains wait in a cash flow hedge, not in this one. [x3] And if you just left it there, the note would come due at $2,030,000, and Grizzly only owes $2,000,000.
-
 ## Where to go next (outro)
 
 [links] So did Bear get rid of $18,000 of debt? Not really. It just moved the note to match the swap. [next] In the next video, we'll turn it around. The loan has a variable rate, so the payments move, and the gain on the swap has to wait. [date] Talk to you soon.

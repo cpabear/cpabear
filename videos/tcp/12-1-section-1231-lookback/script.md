@@ -169,30 +169,6 @@ image moving 1:1 w=360
 
 So here's the order. [r1] First, is it Section 1231 property? [r1b] It's used in a business, and it's been held for more than a year. [r2] Take out any recapture, [r2b] because that's ordinary no matter what. [r3] Then net the whole year. [r3b] If it's a loss, it's ordinary, and you're done. [r4] If it's a gain, look back five years, [r4b] and pay back any old losses first. [r5] Whatever's left [r5b] is a long-term capital gain.
 
-## One from the book (question)
-
-Here's one from the chapter, and it's about the very first step. There are four things here, with four different owners. Each one's been held for three years, so ask what the owner does with it, and where it came from. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one does a business use?
-[left 42]
-table What it is | To its owner
-- @a Lumber | Goods for sale
-- @b Shares | An investment
-- @c Copyright | Their own work
-- @d Cattle | Used to breed
-[right]
-answers
-- @ok Cattle held for breeding by a rancher
-- @x1 A copyright held by the author... ;; Ordinary, for the one who wrote it
-- @x2 Lumber held for sale by... ;; Inventory
-- @x3 Shares of a supplier held by... ;; A capital asset
-```
-
-[a] The lumber is there to be sold, [x2] so it's inventory. [b] The shares belong to a business, but it isn't using them. [x3] They're an investment, so they're capital. [c] The copyright is the tricky one. [x1] But the author wrote that book, so it's their own work, just like the painting. [d] That leaves the cattle. The rancher doesn't keep these to sell them. They're for breeding, so they work for the business. [ok] So that's another of the special cases. Animals held for breeding, dairy, or work can be Section 1231 property. Cattle have to be held for 24 months, and three years is plenty. Chickens never count.
-
 ## Where to go next (outro)
 
 [links] So before you call a gain long-term, look back five years. [next] In the next video, we'll go back to the step that comes first, and that's recapture. One oven has two possible prices, and the price decides what kind of gain it is. [date] Work the numbers along with us.

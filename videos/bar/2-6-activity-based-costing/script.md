@@ -3,7 +3,6 @@ number: 2.6
 title: Activity-based costing: // the product that was // losing money
 subtitle: One rate for everything can hide a loss
 bear: bicycle
-question: MCQ-BAR-00107
 ---
 
 ## The star of the lineup (hook)
@@ -166,26 +165,6 @@ recap
 ```
 
 Here's the whole method. [r1] Sort the overhead [r1b] into a pool for each activity. [r2] Pick a driver, [r2b] which is whatever makes that cost go up. [r3] Divide, [r3b] to get a rate for each pool. [r4] And charge each product [r4b] for what it really used. [r5] When you're done, the products in small batches [r5b] will usually cost more than anybody thought.
-
-## One from the book (question)
-
-Here's one from the book. Grizzly Industries wants a pool for costs that depend on the number of batches, and not on how many units are in them. So try each choice, and ask what you'd need one more of to make it go up. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one happens once for each batch?
-[left 64]
-answers
-- @x1 Running the machines that shape each unit ;; Unit-level: one more unit, more machine time
-- @ok Setting up the machines before each run
-- @x2 Maintaining the design of each product line ;; Product-sustaining: one more line
-- @x3 Insuring and heating the factory building ;; Facility-level: there for the whole plant
-[right]
-image factory-machine 1:1 w=400
-```
-
-[ok] It's setting up the machines. You do it once before each run, and it costs the same if 50 units come after it, or 5,000. [x1] Running the machines is different. Every unit needs its own time on them, so that's unit-level. [x2] The design belongs to the product line. You'd have to keep it up even if you ran only one batch all year. That's product-sustaining. [x3] And the insurance and the heat are for the whole building, no matter what's made in it. That's facility-level.
 
 ## Where to go next (outro)
 

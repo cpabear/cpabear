@@ -3,7 +3,6 @@ number: 10.2
 title: One card number, // five disguises
 subtitle: Who can turn it back into the number?
 bear: member
-question: MCQ-ISC-00539
 ---
 
 ## The peanuts (hook)
@@ -153,28 +152,6 @@ tree
 ```
 
 So [r0] start with one question. Does anybody need the number back? [r1] If nobody does, mask it, or scramble it, or hash it, and then there's no key or vault for a thief to find. [r2] If somebody does, [r3] then there's a way back, and your next question is who holds it. [r4] For a token, it's the vault. [r5] For encryption, it's the key. That's the thing to check, because that's what the thief needs.
-
-## One from the book (question)
-
-Here's one from the chapter. Polar keeps bank account numbers, and it uses them to send refunds. So read it twice, once for the thief and once for the refund. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# It has to be safe, and it has to come back
-[left 32]
-note @w1 The thief ;; Can't read it
-note @w2 The refund ;; @w3 ==Needs the whole number==
-image two-key-encryption 1:1 w=260
-[right]
-answers
-- @ok Encrypt them with AES and store the keys separately
-- @x1 Hash them with MD5... ;; One way, and MD5 is broken, too
-- @x2 Hash them with SHA-256... ;; A good hash, and still one way
-- @x3 Mask all but the last four digits... ;; You can't send a refund to 4 digits
-```
-
-[w1] All four of these would hide the numbers from a thief. [w2] But Polar has to send money to that account, [w3] so it needs the whole number back. [x1] A hash only goes one way, so that's out. MD5 has been broken, too, [x2] but don't let that send you to {SHA-256|shah two fifty-six}. It's a better hash, and it still doesn't come back. [x3] Masking what's stored throws the other digits away. [ok] So it's encryption, and look at the second half of that choice. The keys are stored separately. The hotel didn't do that.
 
 ## Where to go next (outro)
 

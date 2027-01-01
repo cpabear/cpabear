@@ -3,7 +3,6 @@ number: 4.6
 title: How wrong can the plan be? // Tornado, scenarios, // and expected value
 subtitle: Every number in a plan is a guess
 bear: biplane
-question: MCQ-BAR-00242
 ---
 
 ## Five guesses (hook)
@@ -135,30 +134,6 @@ image budget-blueprint-desk 1:1 w=360
 ```
 
 You try one. Grizzly could also open a gift shop. [t1] There's a 20% chance that it loses $40,000, [t2] a 50% chance that it makes $30,000, [t3] and a 30% chance that it makes $80,000. What's the expected value? And what doesn't that number tell you? [stop] Stop the video here, and work it out. [pause 8] [go] [g1] The worst case is minus $8,000. Don't lose that minus sign. [g2] The base case is $15,000, [g3] and the best case is $24,000. [g4] Together, $31,000. What it doesn't tell you is that there's a 20% chance of losing $40,000. You always have to say both.
-
-## What can you conclude? (question)
-
-Here's one from the book. It's nice, because it does the math for you. It even gives you the expected value. So you only have to say what it means, and that's where people go wrong. [stop] Stop the video here, and think about it. [pause 8]
-
-## The answer (answer)
-
-```screen
-# An average, and the risk behind it
-[left 40]
-table Sun Bear | Odds | Value
-- @a Worst | 30% | -$120,000
-- @b Base | 50% | $60,000
-- @c Best | 20% | $230,000
-- (total) @d Expected | | $40,000
-[right]
-answers
-- @x1 It will create $40,000... ;; No case gives you that
-- @x2 It should be rejected... ;; One bad case isn't enough
-- @ok It creates value on average...
-- @x3 Its base-case NPV... ;; Leaves out the other two
-```
-
-[d] The expected value is $40,000, so on average, it creates value. [a] But there's a 30% chance that it loses $120,000. [ok] The answer is the one that says both. [x1] It won't create $40,000. [b] It'll be something like $60,000, [c] or $230,000, or a big loss. [x2] Should they reject it, because one of the cases is bad? Then nobody would ever do anything. It's a risk that somebody has to decide on. [x3] And the base case isn't the best estimate, either. It leaves out the other two, and here, the worst one is more likely than the best.
 
 ## Where to go next (outro)
 

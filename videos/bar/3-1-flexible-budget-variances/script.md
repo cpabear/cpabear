@@ -3,7 +3,6 @@ number: 3.1
 title: The flexible budget: // too few sold, // or too much spent?
 subtitle: The column that is missing from the report
 bear: lantern
-question: MCQ-BAR-00128
 ---
 
 ## Under budget, and proud of it (hook)
@@ -158,30 +157,6 @@ recap
 ```
 
 Here's the whole thing on one screen. [r1] The static budget [r1b] has the planned units, at planned prices. [r2] The flexible budget [r2b] has the actual units, still at planned prices. [r3] Fixed costs [r3b] are the same in both. [r4] The gap between the two budgets [r4b] is the sales volume variance. [r5] And the gap from the flexible budget to what really happened [r5b] is the flexible budget variance.
-
-## Sun Bear's year (question)
-
-Here's one from the book. Sun Bear sold more than it planned, but at a lower price, and it spent more. All four answers are numbers that you can get from these facts, so decide which two columns you need before you start. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Two columns, and neither one is the original plan
-[left 58]
-table Sun Bear | Flexible | Actual
-- @a Margin, each | $10 | @a2 $8.50
-- @b Margin, 22,000 | $220,000 | @b2 $187,000
-- @c Fixed costs | 120,000 | @c2 125,000
-- (total) @d Income | $100,000 | @d2 $62,000
-[right]
-answers
-- @x1 $18,000 unfavorable ;; Uses the static budget
-- @x2 $20,000 favorable ;; The sales volume variance
-- @x3 $33,000 unfavorable ;; Leaves out the fixed costs
-- @ok $38,000 unfavorable
-```
-
-It's the flexible budget variance, so we need the flexible budget and the actual results, both for 22,000 units. [a] In the plan, each unit earns $25 less $15, or $10. [b] So 22,000 units should give a contribution margin of $220,000. [c] Take off the planned fixed costs, $120,000, [d] and you get $100,000. [a2] In real life, each unit earned $24 less $15.50, or $8.50. [b2] That's $187,000. [c2] Less $125,000, [d2] and it's $62,000. [ok] So the variance is $38,000, unfavorable. [x1] $18,000 compares with the static budget, so it mixes in the extra sales. [x2] $20,000 is those extra sales, 2,000 units at $10. That's the other gap. [x3] And $33,000 has the price and the variable costs, but it forgets that fixed costs went over, too.
 
 ## Where to go next (outro)
 

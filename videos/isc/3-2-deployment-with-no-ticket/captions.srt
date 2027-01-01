@@ -180,7 +180,7 @@ You could test every ticket for
 ten years, and never see it.
 
 42
-00:01:44,289 --> 00:01:45,630
+00:01:44,290 --> 00:01:45,630
 So turn it around.
 
 43
@@ -189,23 +189,23 @@ Get the log out of the system, and for
 every change that really happened,
 
 44
-00:01:49,308 --> 00:01:51,069
+00:01:49,308 --> 00:01:51,070
 go and look for its ticket.
 
 45
-00:01:51,069 --> 00:01:53,410
+00:01:51,070 --> 00:01:53,410
 October 3, a cost center report.
 
 46
-00:01:53,410 --> 00:01:54,729
+00:01:53,410 --> 00:01:54,730
 There's a ticket for that.
 
 47
-00:01:54,729 --> 00:01:57,349
+00:01:54,730 --> 00:01:57,350
 October 7, the sales tax rates.
 
 48
-00:01:57,349 --> 00:01:58,010
+00:01:57,350 --> 00:01:58,010
 Yes.
 
 49
@@ -218,489 +218,426 @@ the interest accrual.
 And there isn't a ticket.
 
 51
-00:02:03,822 --> 00:02:04,622
+00:02:03,817 --> 00:02:04,617
 Keep going.
 
 52
-00:02:04,622 --> 00:02:06,002
+00:02:04,617 --> 00:02:05,997
 The bank file, yes.
 
 53
-00:02:06,002 --> 00:02:07,662
+00:02:05,997 --> 00:02:07,657
 Faster posting, yes.
 
 54
-00:02:07,662 --> 00:02:09,462
+00:02:07,657 --> 00:02:09,457
 The asset screen, yes.
 
 55
-00:02:09,462 --> 00:02:12,002
+00:02:09,457 --> 00:02:11,997
 And October 31, the month-end job.
 
 56
-00:02:12,002 --> 00:02:12,702
+00:02:11,997 --> 00:02:12,697
 Nothing.
 
 57
-00:02:12,882 --> 00:02:13,942
+00:02:12,877 --> 00:02:13,937
 So there they are.
 
 58
-00:02:14,062 --> 00:02:17,922
+00:02:14,057 --> 00:02:17,917
 Seven changes went into production,
 and only five of them have a ticket.
 
 59
-00:02:17,922 --> 00:02:20,382
+00:02:17,917 --> 00:02:20,377
 It's the same idea as
 vouching and tracing.
 
 60
-00:02:20,382 --> 00:02:23,062
+00:02:20,377 --> 00:02:23,057
 The place where you start
 decides what you can find.
 
 61
-00:02:24,688 --> 00:02:26,708
+00:02:24,683 --> 00:02:26,703
 Now we have to find out what they are.
 
 62
-00:02:26,708 --> 00:02:28,268
+00:02:26,703 --> 00:02:28,263
 Start with October 12.
 
 63
-00:02:28,268 --> 00:02:31,486
+00:02:28,263 --> 00:02:31,480
 The log says that a developer
 did it, from their own account,
 
 64
-00:02:31,486 --> 00:02:32,768
+00:02:31,480 --> 00:02:32,763
 at 9:40 at night.
 
 65
-00:02:32,908 --> 00:02:35,623
+00:02:32,903 --> 00:02:35,618
 There's no ticket, so
 there's no record of a test,
 
 66
-00:02:35,623 --> 00:02:37,348
+00:02:35,618 --> 00:02:37,343
 or of anybody saying yes.
 
 67
-00:02:37,448 --> 00:02:38,628
+00:02:37,443 --> 00:02:38,623
 But what did they do?
 
 68
-00:02:38,768 --> 00:02:40,868
+00:02:38,763 --> 00:02:40,863
 For that, there's version control.
 
 69
-00:02:40,868 --> 00:02:42,700
+00:02:40,863 --> 00:02:42,695
 It keeps every version of the program,
 
 70
-00:02:42,700 --> 00:02:45,308
+00:02:42,695 --> 00:02:45,303
 so you can put the old
 one next to the new one.
 
 71
-00:02:45,468 --> 00:02:48,688
+00:02:45,463 --> 00:02:48,683
 A year used to have 365 days in it.
 
 72
-00:02:48,688 --> 00:02:50,808
+00:02:48,683 --> 00:02:50,803
 Now it has 360.
 
 73
-00:02:50,808 --> 00:02:53,296
+00:02:50,803 --> 00:02:53,290
 So on a $2 million loan at 6%,
 
 74
-00:02:53,296 --> 00:02:57,668
+00:02:53,290 --> 00:02:57,663
 that's more than $4 of
 extra interest, every day.
 
 75
-00:02:57,668 --> 00:02:58,608
+00:02:57,663 --> 00:02:58,603
 Is it wrong?
 
 76
-00:02:59,394 --> 00:03:00,134
+00:02:59,389 --> 00:03:00,129
 Maybe not.
 
 77
-00:03:00,134 --> 00:03:02,114
+00:03:00,129 --> 00:03:02,109
 Some loans really do count that way.
 
 78
-00:03:02,274 --> 00:03:05,314
+00:03:02,269 --> 00:03:05,309
 But nobody at Panda ever
 approved it for these.
 
 79
-00:03:05,314 --> 00:03:07,414
+00:03:05,309 --> 00:03:07,409
 One person decided, late one night.
 
 80
-00:03:07,414 --> 00:03:09,034
+00:03:07,409 --> 00:03:09,029
 And look at what else this tells you.
 
 81
-00:03:09,034 --> 00:03:11,714
+00:03:09,029 --> 00:03:11,709
 A developer could put code
 straight into production.
 
 82
-00:03:11,714 --> 00:03:14,614
+00:03:11,709 --> 00:03:14,609
 That's a separate problem, and
 it'll still be there next month.
 
 83
-00:03:16,164 --> 00:03:17,557
+00:03:16,159 --> 00:03:17,552
 The other one's different.
 
 84
-00:03:17,557 --> 00:03:21,657
+00:03:17,552 --> 00:03:21,652
 On October 31, at 8 at night,
 the month-end job crashed.
 
 85
-00:03:21,657 --> 00:03:25,277
+00:03:21,652 --> 00:03:25,272
 That's a real emergency, and nobody
 expects you to wait for a meeting.
 
 86
-00:03:25,457 --> 00:03:28,037
+00:03:25,452 --> 00:03:28,032
 So Panda's policy has a faster way in.
 
 87
-00:03:28,037 --> 00:03:30,777
+00:03:28,032 --> 00:03:30,772
 The on-call manager can
 say yes on the phone.
 
 88
-00:03:30,917 --> 00:03:32,721
+00:03:30,912 --> 00:03:32,716
 Somebody gets a temporary account,
 
 89
-00:03:32,721 --> 00:03:35,557
+00:03:32,716 --> 00:03:35,552
 and the system records
 everything that they do with it.
 
 90
-00:03:35,557 --> 00:03:36,857
+00:03:35,552 --> 00:03:36,852
 That's fine so far.
 
 91
-00:03:37,057 --> 00:03:40,844
+00:03:37,052 --> 00:03:40,838
 But by the next business day, the
 change has to be written up, tested,
 
 92
-00:03:40,844 --> 00:03:42,417
+00:03:40,838 --> 00:03:42,412
 and properly approved.
 
 93
-00:03:42,597 --> 00:03:45,437
+00:03:42,592 --> 00:03:45,432
 And here, everybody went home, and forgot.
 
 94
-00:03:45,617 --> 00:03:47,997
+00:03:45,612 --> 00:03:47,992
 So this one isn't
 somebody sneaking around.
 
 95
-00:03:47,997 --> 00:03:49,457
+00:03:47,992 --> 00:03:49,452
 It's still an exception.
 
 96
-00:03:49,577 --> 00:03:51,917
+00:03:49,572 --> 00:03:51,912
 The policy lets you do the paperwork late.
 
 97
-00:03:51,917 --> 00:03:53,457
+00:03:51,912 --> 00:03:53,452
 It doesn't let you skip it.
 
 98
-00:03:55,064 --> 00:03:56,604
+00:03:55,059 --> 00:03:56,599
 Don't throw out the other five yet.
 
 99
-00:03:56,604 --> 00:03:58,784
+00:03:56,599 --> 00:03:58,779
 They have tickets, but look at the dates.
 
 100
-00:03:58,784 --> 00:04:00,944
+00:03:58,779 --> 00:04:00,939
 Approved on the 2nd, live on the 3rd.
 
 101
-00:04:00,944 --> 00:04:01,484
+00:04:00,939 --> 00:04:01,479
 Fine.
 
 102
-00:04:01,484 --> 00:04:02,344
+00:04:01,479 --> 00:04:02,339
 Now the bank file.
 
 103
-00:04:02,344 --> 00:04:03,325
+00:04:02,339 --> 00:04:03,319
 Can you see it?
 
 104
-00:04:04,490 --> 00:04:08,090
+00:04:04,483 --> 00:04:08,083
 It went live on the 14th, and
 it was approved on the 16th.
 
 105
-00:04:08,090 --> 00:04:10,877
+00:04:08,083 --> 00:04:10,871
 So for two days, Panda sent
 files to the bank in a
 
 106
-00:04:10,877 --> 00:04:13,210
+00:04:10,871 --> 00:04:13,203
 format that nobody had said yes to.
 
 107
-00:04:13,210 --> 00:04:16,250
+00:04:13,203 --> 00:04:16,243
 By the time it was approved,
 there was nothing left to decide.
 
 108
-00:04:16,250 --> 00:04:17,290
+00:04:16,243 --> 00:04:17,283
 The other two are fine.
 
 109
-00:04:17,290 --> 00:04:19,130
+00:04:17,283 --> 00:04:19,123
 You could've caught that
 one from either side.
 
 110
-00:04:19,330 --> 00:04:22,270
+00:04:19,323 --> 00:04:22,263
 The two with no ticket, you
 can only see from the log.
 
 111
-00:04:22,470 --> 00:04:25,870
+00:04:22,463 --> 00:04:25,863
 So that's three exceptions,
 out of seven changes.
 
 112
-00:04:27,624 --> 00:04:30,144
+00:04:27,618 --> 00:04:30,138
 So does October look like
 the rest of the year?
 
 113
-00:04:30,344 --> 00:04:32,804
+00:04:30,338 --> 00:04:32,798
 Panda made 120 changes.
 
 114
-00:04:32,804 --> 00:04:35,204
+00:04:32,798 --> 00:04:35,198
 And 30 of those were
 marked as emergencies.
 
 115
-00:04:35,204 --> 00:04:36,404
+00:04:35,198 --> 00:04:36,398
 That's one in four.
 
 116
-00:04:36,404 --> 00:04:37,544
+00:04:36,398 --> 00:04:37,538
 Would you believe that?
 
 117
-00:04:37,684 --> 00:04:39,728
+00:04:37,678 --> 00:04:39,722
 If every fourth change is an emergency,
 
 118
-00:04:39,728 --> 00:04:43,144
+00:04:39,722 --> 00:04:43,138
 it looks as if "emergency" has
 turned into the easy way in.
 
 119
-00:04:43,304 --> 00:04:46,624
+00:04:43,298 --> 00:04:46,618
 And for 8 of those 30, nobody
 ever went back and approved it.
 
 120
-00:04:46,744 --> 00:04:47,924
+00:04:46,738 --> 00:04:47,918
 The policy is fine.
 
 121
-00:04:47,924 --> 00:04:49,504
+00:04:47,918 --> 00:04:49,498
 People just don't follow it.
 
 122
-00:04:49,504 --> 00:04:52,864
+00:04:49,498 --> 00:04:52,858
 So take your sample from the whole
 year, and take it from the log.
 
 123
-00:04:54,618 --> 00:04:55,598
+00:04:54,612 --> 00:04:55,592
 One more thing.
 
 124
-00:04:55,598 --> 00:04:57,538
+00:04:55,592 --> 00:04:57,532
 All of this depends on the log.
 
 125
-00:04:57,538 --> 00:05:00,258
+00:04:57,532 --> 00:05:00,252
 So before you use it,
 ask where it came from.
 
 126
-00:05:00,258 --> 00:05:02,273
+00:05:00,252 --> 00:05:02,266
 You want it straight out of the system,
 
 127
-00:05:02,273 --> 00:05:04,438
+00:05:02,266 --> 00:05:04,432
 and it's best if you
 watch somebody run it.
 
 128
-00:05:04,438 --> 00:05:05,918
+00:05:04,432 --> 00:05:05,912
 It should cover the whole period.
 
 129
-00:05:05,918 --> 00:05:09,098
+00:05:05,912 --> 00:05:09,092
 And the people who make the changes
 shouldn't be able to edit it.
 
 130
-00:05:09,358 --> 00:05:13,258
+00:05:09,352 --> 00:05:13,252
 So what if the IT administrator hands
 you a nice spreadsheet instead?
 
 131
-00:05:13,358 --> 00:05:14,578
+00:05:13,352 --> 00:05:14,572
 A person typed that.
 
 132
-00:05:14,578 --> 00:05:16,527
+00:05:14,572 --> 00:05:16,521
 If they left something
 out, you'd never know,
 
 133
-00:05:16,527 --> 00:05:19,258
+00:05:16,521 --> 00:05:19,252
 and you're right back where
 you started, with a folder.
 
 134
-00:05:20,874 --> 00:05:22,234
+00:05:20,867 --> 00:05:22,227
 So let's put it together.
 
 135
-00:05:22,234 --> 00:05:23,558
+00:05:22,227 --> 00:05:23,552
 If you start with the tickets,
 
 136
-00:05:23,558 --> 00:05:26,694
+00:05:23,552 --> 00:05:26,687
 you find out what happened to the
 changes that people asked for.
 
 137
-00:05:26,814 --> 00:05:28,117
+00:05:26,807 --> 00:05:28,111
 If you start with the log,
 
 138
-00:05:28,117 --> 00:05:31,474
+00:05:28,111 --> 00:05:31,467
 you find out if anybody asked
 for the changes that happened.
 
 139
-00:05:31,474 --> 00:05:33,774
+00:05:31,467 --> 00:05:33,767
 When you do get a match,
 compare the dates.
 
 140
-00:05:33,774 --> 00:05:36,708
+00:05:33,767 --> 00:05:36,701
 And an emergency can go first
 and get its approval later,
 
 141
-00:05:36,708 --> 00:05:38,474
+00:05:36,701 --> 00:05:38,467
 but it still has to get it.
 
 142
-00:05:40,030 --> 00:05:41,310
-Here's one from the chapter.
-
-143
-00:05:41,310 --> 00:05:44,770
-It's a different company, and the
-auditor suspects the same thing.
-
-144
-00:05:44,770 --> 00:05:46,590
-Watch where each procedure starts.
-
-145
-00:05:46,590 --> 00:05:48,670
-Stop the video here, and work it out.
-
-146
-00:05:57,551 --> 00:06:00,131
-We're looking for a change
-that never had a ticket.
-
-147
-00:06:00,131 --> 00:06:01,791
-So where did it leave a mark?
-
-148
-00:06:01,931 --> 00:06:04,311
-In production, where the server logged it.
-
-149
-00:06:04,311 --> 00:06:06,757
-That means you start
-with the production log,
-
-150
-00:06:06,757 --> 00:06:09,231
-and trace each change back to a ticket.
-
-151
-00:06:09,411 --> 00:06:12,511
-If you went forward from the
-tickets, that's the folder again.
-
-152
-00:06:12,511 --> 00:06:14,911
-It only has the changes
-that somebody wrote down.
-
-153
-00:06:15,111 --> 00:06:18,271
-The rollback procedures belong
-to ticketed changes, too.
-
-154
-00:06:18,271 --> 00:06:20,246
-And asking the developers is worth doing,
-
-155
-00:06:20,246 --> 00:06:23,891
-but the ones who skipped the ticket
-would have to tell on themselves.
-
-156
-00:06:25,473 --> 00:06:28,073
+00:05:40,055 --> 00:05:42,655
 So when you're looking for something
 that's missing from a list,
 
-157
-00:06:28,073 --> 00:06:29,473
+143
+00:05:42,655 --> 00:05:44,055
 don't start with the list.
 
-158
-00:06:29,473 --> 00:06:32,833
+144
+00:05:44,055 --> 00:05:47,415
 In the next video, it isn't one
 change, it's the whole system.
 
-159
-00:06:32,833 --> 00:06:35,098
+145
+00:05:47,415 --> 00:05:49,681
 We'll look at four ways
 to switch to a new one,
 
-160
-00:06:35,098 --> 00:06:37,953
+146
+00:05:49,681 --> 00:05:52,535
 and at how you know that
 all of the data came along.

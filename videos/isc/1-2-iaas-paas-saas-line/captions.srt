@@ -319,70 +319,70 @@ You ask what they bought, and
 which layer the problem is on.
 
 72
-00:03:11,266 --> 00:03:14,866
+00:03:11,267 --> 00:03:14,867
 Take the email, where the
 provider does nearly everything.
 
 73
-00:03:14,866 --> 00:03:18,486
+00:03:14,867 --> 00:03:18,487
 It's August, and this is the list of
 people who can read Polar's mail.
 
 74
-00:03:18,786 --> 00:03:21,686
+00:03:18,787 --> 00:03:21,687
 Birch left in May, and
 the account still works.
 
 75
-00:03:21,786 --> 00:03:23,406
+00:03:21,787 --> 00:03:23,407
 Is that the provider's fault?
 
 76
-00:03:23,406 --> 00:03:25,486
+00:03:23,407 --> 00:03:25,487
 It doesn't even know that somebody left.
 
 77
-00:03:25,966 --> 00:03:29,506
+00:03:25,967 --> 00:03:29,507
 So there are three things that stay
 on your side, whatever you buy.
 
 78
-00:03:29,726 --> 00:03:32,906
+00:03:29,727 --> 00:03:32,907
 The first is your data, and
 knowing which of it is sensitive.
 
 79
-00:03:33,146 --> 00:03:34,946
+00:03:33,147 --> 00:03:34,947
 The second is who gets in.
 
 80
-00:03:35,266 --> 00:03:37,186
+00:03:35,267 --> 00:03:37,187
 And the third is the settings.
 
 81
-00:03:37,426 --> 00:03:40,886
+00:03:37,427 --> 00:03:40,887
 If somebody shares a folder of payroll
 files with the whole internet,
 
 82
-00:03:40,886 --> 00:03:42,966
+00:03:40,887 --> 00:03:42,967
 the software did what it was told.
 
 83
-00:03:43,066 --> 00:03:44,526
+00:03:43,067 --> 00:03:44,527
 You can hand over the work.
 
 84
-00:03:44,526 --> 00:03:47,159
+00:03:44,527 --> 00:03:47,160
 You can't hand over being
 responsible for it.
 
 85
-00:03:48,745 --> 00:03:50,512
+00:03:48,745 --> 00:03:50,513
 The provider's side has a list too,
 
 86
-00:03:50,512 --> 00:03:52,925
+00:03:50,513 --> 00:03:52,925
 and it's about the same whatever you buy.
 
 87
@@ -414,11 +414,11 @@ When you leave, it gives your
 data back, or deletes it.
 
 93
-00:04:10,605 --> 00:04:12,571
+00:04:10,605 --> 00:04:12,572
 And it proves that its controls work,
 
 94
-00:04:12,571 --> 00:04:15,845
+00:04:12,572 --> 00:04:15,845
 usually with a SOC report
 from an independent auditor.
 
@@ -441,150 +441,61 @@ contract before they sign it,
 and keeps checking afterward.
 
 99
-00:04:27,446 --> 00:04:29,886
+00:04:27,447 --> 00:04:29,887
 So here's how to read
 one of these questions.
 
 100
-00:04:29,886 --> 00:04:31,626
+00:04:29,887 --> 00:04:31,627
 First, what did they buy?
 
 101
-00:04:31,626 --> 00:04:34,706
+00:04:31,627 --> 00:04:34,707
 With infrastructure, you still
 patch the operating system.
 
 102
-00:04:34,826 --> 00:04:36,846
+00:04:34,827 --> 00:04:36,847
 With a platform, you bring the code.
 
 103
-00:04:36,846 --> 00:04:39,146
+00:04:36,847 --> 00:04:39,147
 With software, you sign in and use it.
 
 104
-00:04:39,146 --> 00:04:42,946
+00:04:39,147 --> 00:04:42,947
 Whatever you buy, the data, the
 access, and the settings are yours.
 
 105
-00:04:42,946 --> 00:04:46,426
+00:04:42,947 --> 00:04:46,427
 And in any cloud, the building
 and the hardware are theirs.
 
 106
-00:04:46,526 --> 00:04:49,126
+00:04:46,527 --> 00:04:49,127
 Then find the layer that the
 question's asking about,
 
 107
-00:04:49,126 --> 00:04:50,826
+00:04:49,127 --> 00:04:50,827
 and see which side it's on.
 
 108
-00:04:52,402 --> 00:04:53,762
-Here's one from the chapter.
-
-109
-00:04:53,762 --> 00:04:56,298
-Bear Co. uses accounting
-software as a service,
-
-110
-00:04:56,298 --> 00:04:59,102
-and its controller is
-listing who does what.
-
-111
-00:04:59,102 --> 00:05:00,362
-Three of these are Bear's.
-
-112
-00:05:00,362 --> 00:05:01,942
-You're looking for the provider's.
-
-113
-00:05:01,942 --> 00:05:03,962
-Stop the video here, and work it out.
-
-114
-00:05:12,801 --> 00:05:16,221
-It's software as a service, so
-the line is nearly at the top.
-
-115
-00:05:16,321 --> 00:05:17,841
-What's left on Bear's side?
-
-116
-00:05:17,841 --> 00:05:20,561
-Who gets administrator
-rights is about access.
-
-117
-00:05:20,561 --> 00:05:21,601
-That's Bear's.
-
-118
-00:05:21,601 --> 00:05:23,121
-It would be under any model.
-
-119
-00:05:23,401 --> 00:05:26,161
-How sensitive the data
-is, only Bear knows.
-
-120
-00:05:26,161 --> 00:05:27,481
-So that's Bear's too.
-
-121
-00:05:27,961 --> 00:05:29,701
-The next one has a long name.
-
-122
-00:05:29,701 --> 00:05:33,127
-Complementary user entity controls
-are the ones that the provider's
-
-123
-00:05:33,127 --> 00:05:35,341
-report expects the customer to have.
-
-124
-00:05:35,461 --> 00:05:37,081
-The user entity is Bear.
-
-125
-00:05:37,421 --> 00:05:39,701
-And that leaves telling
-Bear about an incident.
-
-126
-00:05:39,801 --> 00:05:44,061
-It happens inside the provider's
-systems, so the provider sees it first.
-
-127
-00:05:44,401 --> 00:05:48,181
-Bear should make sure that the
-contract says how fast it has to hear.
-
-128
-00:05:49,760 --> 00:05:53,320
+00:04:52,406 --> 00:04:55,966
 So the next time somebody says that
 it's in the cloud, ask which layers.
 
-129
-00:05:53,320 --> 00:05:55,642
+109
+00:04:55,966 --> 00:04:58,288
 The line's in a different place each time.
 
-130
-00:05:55,642 --> 00:05:58,907
+110
+00:04:58,288 --> 00:05:01,552
 In the next video, we'll see whose
 cloud it is, who else is in it,
 
-131
-00:05:58,907 --> 00:06:01,742
+111
+00:05:01,552 --> 00:05:04,388
 and what a board should
 ask before anything moves.

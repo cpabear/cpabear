@@ -173,33 +173,6 @@ image empty-lot 1:1 w=360
 
 So when a client asks, start with what the partner needs. [r1] If it's money that she can count on, [r1b] it's a guaranteed payment. [r2] If her own business does the work, [r2b] it's a fee. [r3] If she'll take the bad years with the good ones, [r3b] it's a bigger share. [r4] If she wants some of both, [r4b] put a minimum under it. [r5] And if she just wants her profit sooner, [r5b] it's a distribution.
 
-## One from the book (question)
-
-Here's one from the book. It's a fixed payment, and it isn't a great year. Start with what the partnership has left after it pays her. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The payment turns a profit into a loss
-[left 54]
-table Sun Bear in 2026 | Amount
-- @a Before the payment | $50,000
-- @b Guaranteed payment | (90,000)
-- (total) @c Ordinary loss | ($40,000)
-table @tb Pat | Amount
-- @d Guaranteed payment | $90,000
-- @e 40% of the loss | (16,000)
-- (total) @f What Pat reports | $74,000
-[right]
-answers
-- @ok $74,000
-- @x1 $90,000 ;; Forgets the loss
-- @x2 $106,000 ;; Adds the loss
-- @x3 $110,000 ;; Never deducts the pay
-```
-
-[a] Sun Bear has $50,000, [b] and it owes Pat $90,000, no matter what. [c] So it ends up with a $40,000 loss. [tb] [d] Pat reports the whole $90,000, [e] and she gets 40% of the loss, $16,000, to set against it. [f] [ok] That's $74,000. [x1] $90,000 forgets that she's a partner, too, so she shares the loss. [x2] $106,000 adds her share of the loss, when it should come off. [x3] And $110,000 gives her 40% of the $50,000, as if Sun Bear had never paid her.
-
 ## Where to go next (outro)
 
 [links] So the next time that somebody says "just write her a check," ask which kind. [next] In the next video, Ravi trades one building for another. He gets $50,000 of cash, and he's taxed on a gain of $200,000. The rest of it is hiding in the mortgages.

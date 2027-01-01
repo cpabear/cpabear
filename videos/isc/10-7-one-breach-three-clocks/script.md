@@ -3,7 +3,6 @@ number: 10.7
 title: One breach, // three clocks
 subtitle: Who you have to tell, and how long you've got
 bear: hourglass
-question: MCQ-ISC-00584
 ---
 
 ## Ten o'clock on Monday (hook)
@@ -144,28 +143,6 @@ table  | <It starts when | <The authority | <The people
 ```
 
 So here are all three. [r1] For the GDPR, it's 72 hours from when you're aware, and it's the authority that you tell. People hear without undue delay, if the risk to them is high. [r2] For HIPAA, it's 60 days at the most, from when anybody there knew or should have known. HHS hears at the same time, if it's 500 or more. [r3] And for PCI DSS, it's whatever your plan says. There are others, like state laws, and your insurer. But the two that the exam's references cover are the GDPR and HIPAA, so learn those dates.
-
-## One from the book (question)
-
-Here's one from the chapter. It's a health plan, and the date's in March. Look at how many people there are, and at who the question's asking about. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# 300 people, and it asks about HHS
-[left 38]
-note @w1 How many? ;; 300, so fewer than 500
-note @w2 Who's being told? ;; ==@w3 HHS, and not the patients==
-image policy-office 1:1 w=260
-[right]
-answers
-- @x1 Within 72 hours after discovering the breach ;; That's the GDPR
-- @x2 Within 30 days after discovering the breach ;; That's from other U.S. rules
-- @x3 Within 60 days after discovering the breach ;; That's for the 300 people
-- @ok Within 60 days after the calendar year ends
-```
-
-[w1] There are 300 people, so it's a small one. [w2] And the question's about HHS, [w3] and not about the patients. [ok] So it goes on the list, and the list goes in within 60 days after the year ends. [x3] The one to be careful with is 60 days after discovering it. That's a real deadline, and it's for the 300 people. It'd be HHS's deadline, too, if there were 500 of them. [x1] The 72 hours is the GDPR's. [x2] And 30 days comes from rules for certain financial companies, and not from HIPAA.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 5.8
 title: What moves an option's price: // Black-Scholes without // the formula
 subtitle: Six inputs, moved one at a time
 bear: crystal-ball
-question: MCQ-BAR-00318
 ---
 
 ## The stock didn't move (hook)
@@ -166,30 +165,6 @@ recap
 ```
 
 You don't need the formula. You need to ask what the holder would want. [k1] The most you can lose [k1b] is what you paid. [k2] What you'd get right now [k2b] is intrinsic value. [k3] The rest [k3b] is time value, and it runs out. [k4] A call wants [k4b] the stock to be high, and the cost of buying it to be low. [k5] And every option wants [k5b] bigger swings.
-
-## One from the book (question)
-
-Here's one from the book. Polar has a call and a put on the same stock, and one change makes both of them worth more. You won't need any numbers. Just ask what each one wants. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only volatility helps both
-[left 44]
-table left If this goes up | Call | Put
-- @a Volatility | Up | Up
-- @b Interest rate | Up | Down
-- @c Stock price | Up | Down
-- @d Dividends | Down | Up
-[right]
-answers
-- @ok Higher volatility of the stock price
-- @x1 A higher risk-free interest rate ;; Helps only the call
-- @x2 A higher current stock price ;; Helps only the call
-- @x3 Higher expected dividends on the stock ;; Helps only the put
-```
-
-[a] Volatility makes both of them go up, because neither one can lose more than it cost. [ok] So that's the answer. [b] [x1] A higher interest rate helps the call, because the price that you'll pay later costs less today. For the put, that same price is what you'll receive, so it hurts. [c] [x2] A higher stock price is just what a call wants, and just what a put doesn't. [d] [x3] And higher dividends help only the put, because they pull the stock price down.
 
 ## Where to go next (outro)
 

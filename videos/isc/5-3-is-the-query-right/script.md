@@ -3,7 +3,6 @@ number: 5.3
 title: The query ran. // Is the answer right?
 subtitle: Three quick answers, and all three are wrong
 bear: camera
-question: MCQ-ISC-00267
 ---
 
 ## Three quick answers (hook)
@@ -264,30 +263,6 @@ image tracker 1:1 w=340
 ```
 
 So when somebody shows you a query, don't ask whether it runs. Go through these, in order. [r1] Say what you want, in plain words. [r2] Then look at the tables. [r3] Look at the joins, for rows they could drop or repeat. [r4] Look at the {WHERE|where} line, for a sign, a pattern, or a blank that throws out something you wanted. [r5] Check what the groups are adding up. [r6] And then take the count and the total, and compare them with something that didn't come from the query.
-
-## One from the book (question)
-
-Here's one from the chapter, and this time it's about revenue. The debits and credits are stored the same way. But read what this auditor wants, because it isn't everything in those accounts. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Two things to get right: the 4, and the sign
-[left 25]
-table Code | Amount
-- (hl@w1) 4000 | -$8,000
-- (hl@w1) 4000 | -21,000
-- 4100 | 2,000
-- 1104 | -5,000
-[right]
-answers
-- @x1 `WHERE AccountCode LIKE '%4' AND Amount < 0` ;; Ends with 4, such as 1104
-- @ok `WHERE AccountCode LIKE '4%' AND Amount < 0` ;; Starts with 4, and it's a credit
-- @x2 `WHERE AccountCode LIKE '4%' AND Amount > 0` ;; The debits, such as returns
-- @x3 `WHERE AccountCode LIKE '4_' AND Amount < 0` ;; Codes with only two characters
-```
-
-Try each one on a few lines like these. The auditor wants only the credits to revenue. [w1] So the code has to start with a 4, and the amount has to be below zero. [ok] That's a 4 and then a percent sign, with an amount less than zero. [x1] Put the percent sign first, and you get the last line instead, because {1104|eleven oh four} ends with a 4. [x2] An amount above zero gives you the debits, such as a return, and that's the opposite of what the auditor wants. [x3] And with an underscore, the code can have only two characters. Every code at Bear has four, so nothing would come back.
 
 ## Where to go next (outro)
 

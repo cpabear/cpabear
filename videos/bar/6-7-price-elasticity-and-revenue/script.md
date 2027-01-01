@@ -3,7 +3,6 @@ number: 6.7
 title: Will a higher price // raise revenue?
 subtitle: The same 20%, on two different tickets
 bear: chart
-question: MCQ-BAR-00423
 links: Economic and Market Influences on Business: the chapter, its practice questions, and a simulation
 ---
 
@@ -164,37 +163,6 @@ recap
 ```
 
 Let's put it together. [r1] Divide the change in quantity by the change in price, [r1b] and compare it to 1. [r2] Under 1, raise the price, [r2b] and you take in more. [r3] Over 1, [r3b] you take in less. [r4] If a question changes the price, [r4b] you're moving along the curve. [r5] If it changes anything else, [r5b] draw the two lines, move one, and see where they cross.
-
-## One from the book (question)
-
-This one from the book is about jackets, and there aren't any numbers in it. So do it with a pencil. Draw the two lines, decide which one moves, and look at the crossing. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# More sellers move the supply line to the right
-[left 52]
-svg h=460 w=760
-<path d="M0 60V390H560" fill="none" stroke="var(--text)" stroke-width="4" />
-<text x="0" y="40" text-anchor="start" class="ax">Price</text>
-<text x="560" y="438" text-anchor="end" class="ax">Quantity</text>
-<path d="M56 93L504 357" fill="none" stroke="var(--quiet)" stroke-width="6" stroke-linecap="round" pathLength="1000" stroke-dasharray="1000" data-at="a" data-fx="draw" data-d="0.8" />
-<path d="M56 357L504 93" fill="none" stroke="var(--quiet)" stroke-width="6" stroke-linecap="round" pathLength="1000" stroke-dasharray="1000" data-at="a" data-fx="draw" data-d="0.8" />
-<text x="518" y="369" text-anchor="start" font-weight="500" data-at="a" data-fx="fade">Demand</text>
-<text x="518" y="105" text-anchor="start" font-weight="500" data-at="a" data-fx="fade">Supply</text>
-<circle cx="280" cy="225" r="13" fill="var(--text)" data-at="a" data-fx="fade" />
-<path d="M202 370L538 172" fill="none" stroke="var(--green)" stroke-width="6" stroke-linecap="round" pathLength="1000" stroke-dasharray="1000" data-at="b!" data-fx="draw" data-d="0.8" />
-<text x="551.6" y="184.2" text-anchor="start" font-weight="500" data-at="b!" data-fx="fade">New</text>
-<circle cx="364" cy="274" r="13" fill="var(--green)" data-at="c!" data-fx="fade" />
-[right]
-answers
-- @x1 Falls; falls ;; Demand decreases
-- @ok Falls; rises
-- @x2 Rises; falls ;; Supply decreases
-- @x3 Rises; rises ;; Demand increases
-```
-
-[a] New companies start making jackets. Buyers don't want any more or any fewer than they did before, so the demand line stays put. [b] But there are more sellers, so there are more jackets at every price. Supply moves to the right. [c] Now the lines cross lower down, and farther to the right. [ok] The price falls, and the quantity rises. That's the fuel story in reverse. [x1] Falls and falls is what happens when people stop wanting jackets. [x2] Rises and falls is what fuel did to the ferries. [x3] And rises and rises is the bridge. If you picked that one, you probably saw the word new, and moved demand.
 
 ## Where to go next (outro)
 

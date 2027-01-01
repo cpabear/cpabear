@@ -151,31 +151,6 @@ image two-partners 1:1 w=360
 
 Here's the whole thing. [r1] Find what the buyer paid, [r1b] with his share of the debt. [r2] Find his share of the inside basis, [r2b] which the sale didn't change. [r3] The adjustment is [r3b] the first one minus the second, up or down. [r4] He gets it [r4b] when there's an election, or when there's a built-in loss of more than $250,000. [r5] And it's [r5b] only his.
 
-## One from the book (question)
-
-Now one from the book. Read the first sentence twice, and then look at the two totals before you decide that it doesn't matter. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# A big loss makes the adjustment required
-[left 54]
-text @a1 $1,500,000 - $1,100,000 = $400,000
-text @a3 Over $250,000, so it has to be made
-table Pat, at 25% | Amount
-- @a4 What he paid | $275,000
-- @a5 25% of $1,500,000 | (375,000)
-- (total) @a6 Adjustment | ($100,000)
-[right]
-answers
-- @ok ($100,000)
-- @x1 ($400,000) ;; The whole partnership's loss
-- @x2 $0 ;; No election, but a big loss
-- @x3 $100,000 ;; The wrong direction
-```
-
-There's no election. So first, ask if there has to be an adjustment anyway. [a1] The basis is $1,500,000, and the value's $1,100,000, so that's a loss of $400,000. [a3] It's over $250,000, so yes. [a4] Pat paid $275,000, and there's no debt. [a5] A quarter of the inside basis is $375,000. [a6] [ok] So it's negative $100,000. [x1] $400,000 is everybody's loss, and Pat only gets a share. [x2] Zero is the trap in that first sentence. [x3] And positive $100,000 would give Pat more basis for property that's gone down.
-
 ## Where to go next (outro)
 
 [links] If you ever buy into a partnership, ask about this before you sign. [next] In the next video, you're the reviewer again. You'll have a partner's K-1 in one hand, and a draft of the basis schedule in the other, and they don't agree. [date] Before you go, say today's main idea out loud.

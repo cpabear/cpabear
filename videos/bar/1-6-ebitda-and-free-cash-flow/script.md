@@ -3,7 +3,6 @@ number: 1.6
 title: From net income // to EBITDA to free cash flow
 subtitle: One year, three numbers, and a very small one at the end
 bear: coins
-question: MCQ-BAR-00029
 ---
 
 ## Which one did it make? (hook)
@@ -116,30 +115,6 @@ recap
 ```
 
 Here's the trip on one screen. [r1] EBITDA is net income, before [r1b] the four costs in its name. [r2] Adjusted EBITDA [r2b] also leaves out whatever management picks. [r3] Cash from operations [r3b] only counts what was really collected and paid. [r4] Free cash flow [r4b] takes off the new equipment, too. [r5] And for a loan, [r5b] use the definition in the agreement.
-
-## One from the book (question)
-
-Now try one from the book. A lender treats Bear's EBITDA as if it were the cash from Bear's operations. You're looking for the one thing that brings down operating cash flow, and doesn't bring down EBITDA. So give each choice two checks. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Check each choice twice
-[left 54]
-table tight | EBITDA | Operating cash
-- (hl@ok) @c1 Receivables | @c1b Same | @c1c Down
-- @c2 Equipment | @c2b Same | @c2c Same
-- @c3 Ads | @c3b Down | @c3c Down
-- @c4 Loan | @c4b Same | @c4c Same
-[right]
-answers
-- @ok An increase in accounts receivable
-- @x1 A cash purchase of factory... ;; Investing
-- @x2 A cash payment for advertising ;; An expense, so both fall
-- @x3 A repayment of bank loan... ;; Financing
-```
-
-Take them one at a time. [c1] If receivables go up, the sale is already in revenue, [c1b] so EBITDA doesn't notice. [c1c] But the cash hasn't come in, so operating cash flow is lower. [c2] Buying equipment isn't an expense, [c2b] so EBITDA is the same. [c2c] And it's an investing activity, so it isn't in operating cash flow, either. [c3] Advertising is an expense that's paid in cash, [c3b] [c3c] so both go down. [c4] And paying back a loan [c4b] isn't an expense, [c4c] and it's a financing activity. [ok] So it's the receivables. [x1] The equipment would bring down free cash flow, [x2] the ads bring down both, [x3] and the loan brings down neither one.
 
 ## Where to go next (outro)
 

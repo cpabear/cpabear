@@ -214,31 +214,6 @@ image buy-back 1:1 w=360
 
 So here's what you do. [r1] Count his shares, [r1b] and then add his family's. [r2] For the after number, [r2b] divide by what's left, and not by what there was. [r3] Then see if he's [r3b] under half, and under 80% of where he started. [r4] If he misses, [r4b] see if a bigger buyback would fix it, or if he's ready to leave. [r5] And if nothing works, the check goes through the layers. [r5b] It's a dividend as far as the company's earnings go, then basis, and then gain.
 
-## One from the book (question)
-
-Here's one from the book, with another father and another daughter. First, decide whose shares count. Then use only the numbers that you need. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Sam still has more than half
-[left 56]
-table With his daughter's | Before | After
-- @a Sam's shares | 50 | @a2 20
-- @b Pat's shares | 20 | @b2 20
-- @c Out of | 100 | @c2 70
-- (total) @d Counts as Sam's | 70% | @d2 57.1%
-text @e E&P is only ==@e+0.8 $120,000==
-[right]
-answers
-- @x1 $0 ;; Leaves out Pat's shares
-- @x2 $105,000 ;; Takes off his basis
-- @ok $120,000
-- @x3 $150,000 ;; More than the E&P
-```
-
-Pat is Sam's daughter, so her shares count as his. [a] [b] [c] Before, that's 70 out of 100, [d] or 70%. [a2] [b2] [c2] After, it's 40 out of 70, [d2] and that's 57.1%. That's still more than half, so it isn't a sale. The $150,000 goes through the layers. [e] Grizzly has $120,000 of earnings and profits, [ok] so that's the dividend. The other $30,000 comes out of his basis. Now the others. [x1] Zero counts only Sam's own shares, and then it looks like a sale. [x2] $105,000 takes off his basis first, and you only do that in a sale. [x3] And $150,000 is the whole check, but a dividend can't be bigger than the {E&P|E and P}.
-
 ## Where to go next (outro)
 
 [links] So when a family company buys back stock, draw the family tree first. [next] In the next video, Koala becomes an S corporation. It owns some land that went up in value before the change, and the old corporate tax is still waiting for it.

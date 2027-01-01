@@ -169,30 +169,6 @@ image deed 1:1 w=360
 
 Here it is on one screen. [r1] Boot is taxed, [r1b] up to the gain. [r2] A debt is taxed [r2b] only when it's more than her basis, [r3] unless there's no business purpose for it. [r3b] Then it's all boot. [r4] For her stock, take the old basis, [r4b] subtract what she's already gotten, and add the gain that's taxed. [r5] For the company, [r5b] take the old basis and add the gain. That's all.
 
-## One from the book (question)
-
-Now one from the chapter. Casey puts land into Grizzly Inc., and there's cash and a mortgage in this one, too. It asks about Grizzly's side. Compare the mortgage with Casey's basis before you do anything else. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Both parts of the gain go into Grizzly's basis
-[left 54]
-table Grizzly's land | Amount
-- @a1 Casey's basis | $50,000
-- @a2 Taxed on the cash | 10,000
-- @a3 Debt above the basis | 20,000
-- (total) @a4 Grizzly's basis | $80,000
-[right]
-answers
-- @x5 $50,000 ;; Adds no gain
-- @x6 $60,000 ;; Leaves out the mortgage
-- @x7 $70,000 ;; Leaves out the cash
-- @ok $80,000
-```
-
-[a1] Casey's basis is $50,000. Is there boot? [a2] Yes, $10,000 of cash. The gain is much bigger than that, so all $10,000 is taxed. Then the mortgage. It's $70,000, for a good business purpose, [a3] and that's $20,000 more than the basis. So that's taxed, too. Casey is taxed on $30,000, [a4] and Grizzly's basis is [ok] $80,000. Now the wrong answers. [x5] $50,000 is Casey's old basis, with no gain added. [x6] $60,000 adds the cash, but it forgets that the mortgage is over the basis. [x7] And $70,000 catches the mortgage, and forgets the cash.
-
 ## Where to go next (outro)
 
 [links] So when somebody trades property for stock, look for the cash, look at the debt, and ask why they borrowed. [next] In the next video, Marisol won't be the only owner. We'll see how somebody else's shares can make her whole gain taxable.

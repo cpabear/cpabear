@@ -164,30 +164,6 @@ text @part A partner has a gain only when ==@part+1.2 cash is more than basis==
 
 Here it is in three rows. [x1] First, the company. A C corporation pays. An S corporation passes its gain through. A partnership has none. [x2] Then, the owner. In both corporations, she compares what she gets with her stock basis, and the S corporation raises that basis first. [part] In a partnership, she has a gain only when the cash is more than her basis. [x3] And last, the property. From a corporation, it comes at today's value. From a partnership, it takes what's left of her own basis, so the tax comes later.
 
-## One from the book (question)
-
-Now one from the chapter. It's a partnership, and there's no land in this one. The partner's name is Taylor. Follow her basis, and watch what each asset can take. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Taylor has basis with nowhere to go
-[left 52]
-table What takes Taylor's basis | Amount
-- @a1 Her basis | $90,000
-- @a2 Cash | (20,000)
-- @a3 Inventory, at Cub's basis | (15,000)
-- (total) @a4 Capital loss | $55,000
-[right]
-answers
-- @ok $55,000
-- @x0 $0 ;; Puts it all on the inventory
-- @x4 $45,000 ;; Uses the $25,000 value
-- @x7 $70,000 ;; Leaves out the inventory
-```
-
-First, can she have a loss at all? She gets only cash and inventory, so yes. [a1] Taylor starts with $90,000 of basis. [a2] The cash takes $20,000 of it. [a3] The inventory takes $15,000, because that was the partnership's basis, and it can't take any more. [a4] That leaves $55,000, [ok] and that's her capital loss. Now the wrong answers. [x0] Zero would be right if she'd been given land, because land takes whatever's left. [x4] $45,000 takes off what the inventory is worth, and you need its basis. [x7] And $70,000 stops after the cash, and forgets the inventory.
-
 ## Where to go next (outro)
 
 [links] So when a company holds land that has gone up, a partnership is the easiest one to leave. [next] In the next video, somebody wants to buy the company instead of closing it. We'll work through a full simulation: sell the stock, or sell the assets?

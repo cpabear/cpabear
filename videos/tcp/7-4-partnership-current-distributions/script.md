@@ -167,30 +167,6 @@ image mailbox 1:1 w=360
 
 So here's the order. [r1] Cash goes first, with public stock and any debt that she's rid of. [r1b] There's a gain only when that's more than her basis. [r2] Then receivables and inventory, [r2b] and [r3] then everything else. [r3b] Each time, she takes the partnership's basis, or what's left of her own, whichever is smaller. [r4] And there's never a loss [r4b] while she's still a partner.
 
-## One from the book (question)
-
-Now one from the book, with some cash and one piece of land. They give you the partnership's basis in the land, and they give you its value. You won't need both. Do it in order. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Take off the cash, then compare
-[left 54]
-table Alex's outside basis | Amount
-- @a1 Before the distribution | $40,000
-- @a2 Cash | (15,000)
-- (total) @a3 Left for the land | $25,000
-text @a4 The partnership's basis is $45,000, so he takes ==@a4+2 $25,000==
-[right]
-answers
-- @ok $25,000
-- @x1 $40,000 ;; Skips the cash
-- @x2 $45,000 ;; Skips the limit
-- @x3 $55,000 ;; The value, as from a corporation
-```
-
-[a1] Alex starts with $40,000. [a2] The cash comes off first, [a3] and that leaves $25,000. [a4] The partnership's basis in the land is $45,000. He takes the smaller one, [ok] so it's $25,000. [x1] $40,000 forgets to take off the cash. [x2] $45,000 just copies the partnership's basis, and he doesn't have that much. [x3] And $55,000 is what the land's worth. You'd use that if this came from a corporation.
-
 ## Where to go next (outro)
 
 [links] Nadia went home with $150,000, and she's still a partner. [next] In the next video, somebody leaves for good. Then all of the basis has to go somewhere, and it can even turn into a loss. [date] See you then.

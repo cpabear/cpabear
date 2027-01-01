@@ -3,7 +3,6 @@ number: 12.3
 title: The bank file nobody counted, and the restore nobody ran
 subtitle: Two controls at Polar, from the test to the opinion
 bear: coins
-question: MCQ-ISC-00859
 links: SOC 2 Control Cases: the chapter, a simulation on availability controls, and practice questions
 ---
 
@@ -162,28 +161,6 @@ image servers 1:1 w=350
 ```
 
 Put the two side by side. [z1] The import check had a clean test. The restore had one missing. [z2] One's bad design, and the other's a bad day. [z3] Then the question that decides it. Did anything else do the job, in time? For the bank files, no. For the restore, yes. [z4] So the clean test ended in a qualified opinion, [z5] and the failed test ended in a clean one. You don't get the opinion from the test results. You get it by asking whether the criterion was met.
-
-## One from the book (question)
-
-Here's one from the chapters. This time it's Bear, and it keeps an eye on how full its servers are. You only have to say which criterion that's about. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Is it about room, or about recovery?
-[left 38]
-note @k1 They compare use with a forecast ;; @k2 And add more when it passes 75%
-note @k3 Nothing has failed ;; @k4 They want room before they need it
-image alarm-watch 1:1 w=260
-[right]
-answers
-- @ok A1.1, monitoring and managing processing capacity
-- @x1 A1.2, backup processes and recovery infrastructure ;; For when something has failed
-- @x3 A1.3, testing of recovery plan procedures ;; Nobody is trying out a recovery
-- @x4 Processing integrity, complete and timely processing ;; Another category
-```
-
-What are they doing? [k1] Every month, they compare how much they're using with the forecast, [k2] and when it passes 75 percent, they add more. [x4] Processing integrity is tempting, because a full server makes everything late. But that's another category, and it asks if the work came out complete, right, and on time. [x1] {A1.2|A one point two} is about backups, and somewhere to recover, [k3] and nothing's failed here. [x3] {A1.3|A one point three} is trying out the recovery, and nobody's doing that. [k4] They want to have the room before they need it. [ok] So it's {A1.1|A one point one}, managing capacity.
 
 ## Where to go next (outro)
 

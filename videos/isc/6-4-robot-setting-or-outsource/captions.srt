@@ -322,11 +322,11 @@ Now, the controls.
 The robot logs in, just like a person.
 
 72
-00:03:46,173 --> 00:03:47,967
+00:03:46,173 --> 00:03:47,966
 So it needs a login of its own,
 
 73
-00:03:47,967 --> 00:03:51,693
+00:03:47,966 --> 00:03:51,693
 and it should only be able to
 match invoices, not pay them.
 
@@ -359,12 +359,12 @@ With the setting, the match
 itself is now part of the system.
 
 80
-00:04:09,353 --> 00:04:12,539
+00:04:09,353 --> 00:04:12,538
 So what if somebody changes
 how far off a price can be,
 
 81
-00:04:12,539 --> 00:04:14,073
+00:04:12,538 --> 00:04:14,073
 from 2 percent to 20?
 
 82
@@ -428,228 +428,149 @@ how fast, and how well.
 So the setting wins on the money.
 
 95
-00:04:46,173 --> 00:04:49,722
+00:04:46,173 --> 00:04:49,721
 And it's the only one that both gets
 rid of the typing and keeps the
 
 96
-00:04:49,722 --> 00:04:52,693
+00:04:49,721 --> 00:04:52,693
 match in Polar's own system,
 where you can see it.
 
 97
-00:04:54,302 --> 00:04:56,682
+00:04:54,297 --> 00:04:56,677
 So is the robot ever the right answer?
 
 98
-00:04:56,682 --> 00:04:57,322
+00:04:56,677 --> 00:04:57,317
 Sure.
 
 99
-00:04:57,322 --> 00:04:58,842
+00:04:57,317 --> 00:04:58,837
 It's good when there's a lot of work,
 
 100
-00:04:58,842 --> 00:05:02,329
+00:04:58,837 --> 00:05:02,325
 when it's done the same way every
 time, and when it follows rules,
 
 101
-00:05:02,329 --> 00:05:04,222
+00:05:02,325 --> 00:05:04,217
 so nobody has to use judgment.
 
 102
-00:05:04,222 --> 00:05:06,042
+00:05:04,217 --> 00:05:06,037
 And the screens have to stay put.
 
 103
-00:05:06,162 --> 00:05:08,145
+00:05:06,157 --> 00:05:08,140
 It's at its best between two systems that
 
 104
-00:05:08,145 --> 00:05:10,162
+00:05:08,140 --> 00:05:10,157
 can't be connected any other way.
 
 105
-00:05:10,162 --> 00:05:13,300
+00:05:10,157 --> 00:05:13,295
 Polar's match didn't need one,
 because the order, the receipt,
 
 106
-00:05:13,300 --> 00:05:15,642
+00:05:13,295 --> 00:05:15,637
 and the invoice were all in one system.
 
 107
-00:05:17,199 --> 00:05:18,159
+00:05:17,194 --> 00:05:18,154
 Here's one for you.
 
 108
-00:05:18,159 --> 00:05:21,339
+00:05:18,154 --> 00:05:21,334
 Koala Inc. checks its
 expense reports by hand,
 
 109
-00:05:21,339 --> 00:05:24,059
+00:05:21,334 --> 00:05:24,054
 and that costs $48,000 a year.
 
 110
-00:05:24,059 --> 00:05:26,699
+00:05:24,054 --> 00:05:26,694
 A robot could do all
 but 20 percent of them.
 
 111
-00:05:26,699 --> 00:05:30,879
+00:05:26,694 --> 00:05:30,874
 It costs $8,400 a year,
 and $20,000 to build.
 
 112
-00:05:31,059 --> 00:05:33,779
+00:05:31,054 --> 00:05:33,774
 How far ahead is Koala after three years?
 
 113
-00:05:33,779 --> 00:05:35,839
+00:05:33,774 --> 00:05:35,834
 Stop the video here, and work it out.
 
 114
-00:05:43,610 --> 00:05:45,070
+00:05:43,606 --> 00:05:45,066
 Start with what it costs today.
 
 115
-00:05:45,070 --> 00:05:49,170
+00:05:45,066 --> 00:05:49,166
 People still check 20
 percent, so that's $9,600.
 
 116
-00:05:49,170 --> 00:05:53,090
+00:05:49,166 --> 00:05:53,086
 Add the robot's fee, and
 Koala saves $30,000 a year.
 
 117
-00:05:53,270 --> 00:05:55,750
+00:05:53,266 --> 00:05:55,746
 Three years of that is $90,000.
 
 118
-00:05:55,750 --> 00:05:59,510
+00:05:55,746 --> 00:05:59,506
 Take off the $20,000,
 and it's $70,000 ahead.
 
 119
-00:06:01,112 --> 00:06:05,132
+00:06:01,107 --> 00:06:05,127
 So before you buy a robot, throw
 out the steps that nobody needs.
 
 120
-00:06:05,132 --> 00:06:07,672
+00:06:05,127 --> 00:06:07,667
 Then see what your own
 system can already do.
 
 121
-00:06:07,672 --> 00:06:11,072
+00:06:07,667 --> 00:06:11,067
 Compare three years of savings,
 less what it costs to start.
 
 122
-00:06:11,072 --> 00:06:14,952
+00:06:11,067 --> 00:06:14,947
 And ask what new control each one
 needs, because there's always one.
 
 123
-00:06:16,502 --> 00:06:17,822
-This one's from the chapter.
-
-124
-00:06:17,942 --> 00:06:21,782
-Bear Co. wants a robot too,
-and it has four jobs in mind.
-
-125
-00:06:21,902 --> 00:06:23,502
-Only one of them is a good fit.
-
-126
-00:06:23,502 --> 00:06:25,562
-Stop the video here, and work it out.
-
-127
-00:06:34,417 --> 00:06:37,517
-How much of what customers
-owe will never come in?
-
-128
-00:06:37,517 --> 00:06:40,117
-That takes judgment, so
-it's not for a robot.
-
-129
-00:06:40,417 --> 00:06:42,737
-Negotiating is different
-with every supplier,
-
-130
-00:06:42,737 --> 00:06:44,717
-so there aren't any rules to follow.
-
-131
-00:06:44,937 --> 00:06:48,377
-The old billing system has
-rules, but it's gone next month.
-
-132
-00:06:48,377 --> 00:06:50,837
-The robot would break as
-soon as it was built.
-
-133
-00:06:50,977 --> 00:06:53,157
-And matching 3,000 invoices?
-
-134
-00:06:53,157 --> 00:06:56,128
-It's the same thing over
-and over, with fixed rules,
-
-135
-00:06:56,128 --> 00:06:58,697
-in a system that isn't going anywhere.
-
-136
-00:06:58,697 --> 00:06:59,637
-That's the one.
-
-137
-00:07:00,237 --> 00:07:02,028
-Polar didn't need a robot for this,
-
-138
-00:07:02,028 --> 00:07:04,517
-because its own system could do the match.
-
-139
-00:07:04,617 --> 00:07:06,512
-But nobody's offering Bear that here,
-
-140
-00:07:06,512 --> 00:07:08,757
-and the other three don't fit at all.
-
-141
-00:07:10,331 --> 00:07:13,344
+00:06:16,525 --> 00:06:19,538
 So Polar changes the setting,
 and the robot goes home.
 
-142
-00:07:13,344 --> 00:07:14,664
+124
+00:06:19,538 --> 00:06:20,858
 That's the end of this unit.
 
-143
-00:07:14,764 --> 00:07:16,364
+125
+00:06:20,958 --> 00:06:22,558
 The next one's about the law.
 
-144
-00:07:16,364 --> 00:07:17,875
+126
+00:06:22,558 --> 00:06:24,069
 We'll start at a doctor's office,
 
-145
-00:07:17,875 --> 00:07:21,164
+127
+00:06:24,069 --> 00:06:27,358
 and find out where a patient's
 record can go, and where it can't.

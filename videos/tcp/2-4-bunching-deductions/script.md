@@ -142,31 +142,6 @@ image ira-shares 1:1 w=380
 
 So when do you use this? [a] First, find the line. For gifts, it's the standard deduction. For medical bills, it's 7.5% of AGI. [b] It works for people who stop just short of it. If somebody's way over every year, their gifts already count. [c] Then move the things that they can choose, like gifts and elective care. [d] And always add up both years, because the second one will look worse.
 
-## One from the book (question)
-
-This question's about a couple who don't itemize. They gave three gifts, and they didn't all go to the same kind of place. Go through them one at a time. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# One gift out of three counts
-[left 56]
-table Morgan and Pat, on a joint return | Amount
-- @s Standard deduction | $32,200
-- @f $3,000 to a donor-advised fund | 0
-- @c $1,500 of cash to their church | 1,500
-- @g $400 of clothing | 0
-- (total) @t Total | $33,700
-[right]
-answers
-- @x0 $32,200 ;; The rule before 2026
-- @ok $33,700
-- @x4 $34,100 ;; Counts the clothing
-- @x2 $34,200 ;; Counts the fund
-```
-
-[s] They start with the standard deduction, $32,200. Now the gifts. [f] $3,000 went to a donor-advised fund, and that doesn't count for people who don't itemize. [c] The $1,500 went to their church, in cash, so it does. [g] And the clothing isn't cash. [t] [ok] So it's $33,700. [x0] If you left it at $32,200, that was the rule before 2026. [x4] $34,100 counts the clothes. [x2] And $34,200 counts the fund. That would get them to the most that they could have, which is $2,000. They put their money in the fund in the wrong year. It should go in when they itemize.
-
 ## Where to go next (outro)
 
 [links] [next] So now you know when to give. In the next video, we'll look at what to give. Arlo wrote a check, and if he owns any stock, that might have been a mistake.

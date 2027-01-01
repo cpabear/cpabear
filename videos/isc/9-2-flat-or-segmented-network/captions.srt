@@ -185,69 +185,69 @@ and it didn't stop the infection.
 It decided how big the problem could get.
 
 42
-00:02:05,995 --> 00:02:07,955
+00:02:05,996 --> 00:02:07,956
 Of course, people still have to work.
 
 43
-00:02:07,955 --> 00:02:10,815
+00:02:07,956 --> 00:02:10,816
 Nora needs the order system,
 and that's in another zone.
 
 44
-00:02:10,815 --> 00:02:12,475
+00:02:10,816 --> 00:02:12,476
 So there has to be a door.
 
 45
-00:02:12,575 --> 00:02:16,595
+00:02:12,576 --> 00:02:16,596
 Between two zones, there's a firewall,
 and each door is a rule on it.
 
 46
-00:02:16,775 --> 00:02:19,244
+00:02:16,776 --> 00:02:19,244
 This one says that sales
 can reach the order system,
 
 47
-00:02:19,244 --> 00:02:20,855
+00:02:19,244 --> 00:02:20,856
 and nothing else in there.
 
 48
-00:02:20,855 --> 00:02:22,715
+00:02:20,856 --> 00:02:22,716
 Finance gets a door to the files.
 
 49
-00:02:22,715 --> 00:02:24,295
+00:02:22,716 --> 00:02:24,296
 Does sales need the factory?
 
 50
-00:02:24,295 --> 00:02:24,795
+00:02:24,296 --> 00:02:24,796
 No.
 
 51
-00:02:24,795 --> 00:02:25,835
+00:02:24,796 --> 00:02:25,836
 So there's no door.
 
 52
-00:02:25,835 --> 00:02:28,815
+00:02:25,836 --> 00:02:28,816
 And the guests can reach the
 internet, and nothing inside.
 
 53
-00:02:28,815 --> 00:02:29,995
+00:02:28,816 --> 00:02:29,996
 So let's count again.
 
 54
-00:02:29,995 --> 00:02:34,155
+00:02:29,996 --> 00:02:34,156
 Nora's infected laptop can reach
 five laptops, and one server.
 
 55
-00:02:34,155 --> 00:02:37,375
+00:02:34,156 --> 00:02:37,376
 Every door you open gives back
 some of what the wall took away.
 
 56
-00:02:37,375 --> 00:02:40,435
+00:02:37,376 --> 00:02:40,436
 So you want few of them, and
 you want a reason for each.
 
@@ -293,11 +293,11 @@ It sits between the
 internet and the inside.
 
 66
-00:03:04,818 --> 00:03:06,739
+00:03:04,818 --> 00:03:06,740
 If somebody breaks into the web server,
 
 67
-00:03:06,739 --> 00:03:09,158
+00:03:06,740 --> 00:03:09,158
 the database is still behind another wall.
 
 68
@@ -316,12 +316,12 @@ And microsegmentation makes the
 zones as small as they can get.
 
 71
-00:03:19,338 --> 00:03:23,686
+00:03:19,338 --> 00:03:23,687
 Every workload, which means one
 machine or one program doing one job,
 
 72
-00:03:23,686 --> 00:03:25,578
+00:03:23,687 --> 00:03:25,578
 has a policy of its own.
 
 73
@@ -544,92 +544,24 @@ wherever it comes from.
 And for evidence, try the doors.
 
 123
-00:05:17,104 --> 00:05:18,422
-Here's one from the chapter.
-
-124
-00:05:18,422 --> 00:05:21,962
-Panda has 40 virtual machines
-and containers in the cloud,
-
-125
-00:05:21,962 --> 00:05:24,662
-and it wants a wall
-around every one of them.
-
-126
-00:05:24,662 --> 00:05:26,642
-Watch the last few words of what it wants.
-
-127
-00:05:26,642 --> 00:05:28,642
-Stop the video here, and work it out.
-
-128
-00:05:37,536 --> 00:05:40,318
-Most walls go around a
-group, and inside the group,
-
-129
-00:05:40,318 --> 00:05:42,056
-everybody can still talk.
-
-130
-00:05:42,216 --> 00:05:46,516
-Panda wants each one on its own, even
-next to another on the same network.
-
-131
-00:05:46,516 --> 00:05:48,496
-So it's microsegmentation.
-
-132
-00:05:48,636 --> 00:05:50,172
-VLANs make the groups smaller,
-
-133
-00:05:50,172 --> 00:05:53,436
-but two workloads in the same
-one can still reach each other.
-
-134
-00:05:53,436 --> 00:05:54,836
-That's the one people pick.
-
-135
-00:05:54,976 --> 00:05:57,976
-A DMZ is for the servers that
-the public has to reach.
-
-136
-00:05:58,236 --> 00:06:00,546
-And an air gap cuts
-something off completely,
-
-137
-00:06:00,546 --> 00:06:03,156
-and these containers
-live in a public cloud.
-
-138
-00:06:04,749 --> 00:06:06,649
+00:05:17,147 --> 00:05:19,047
 So the attachment still got opened.
 
-139
-00:06:06,649 --> 00:06:08,884
+124
+00:05:19,047 --> 00:05:21,282
 What changed is how far it went.
 
-140
-00:06:08,884 --> 00:06:11,624
+125
+00:05:21,282 --> 00:05:24,022
 In the next video, we'll
 check the doors themselves.
 
-141
-00:06:11,624 --> 00:06:14,014
+126
+00:05:24,022 --> 00:05:26,412
 It's a simulation with ten
 rules on one firewall,
 
-142
-00:06:14,014 --> 00:06:16,709
+127
+00:05:26,412 --> 00:05:29,107
 and you'll decide which
 ones shouldn't be there.

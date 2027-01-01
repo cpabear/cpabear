@@ -203,30 +203,6 @@ recap
 
 So here's what to do with each clause. [k1] If it's a service, [k1b] take it out, unless the company chose to combine. [k2] If it's an option, [k2b] look for a reason that costs money. [k3] If it follows an index, [k3b] put it in at today's level. [k4] If it depends on usage, [k4b] leave it out. [k5] And with a guarantee, [k5b] the lessee counts only what it'll probably owe.
 
-## One from the book (question)
-
-Here's one from the book. Panda leases a store, and it can renew for 5 more years. Four facts all sound like reasons to stay. Which one would really cost Panda something if it left? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Ask what Panda would lose by leaving
-[left 45]
-table If Panda left, it would lose
-- (hl@t1+0.8) @t1 Fixtures | 10 years
-- @t2 Market rent | Nothing
-- @t3 A plan to stay | Nothing
-- @t4 Past renewals | Nothing
-[right]
-answers
-- @x1 The renewal rent will be the market rent ... ;; It could get that anywhere
-- @x2 Panda's managers have said they intend ... ;; An intention is not an incentive
-- @x3 Panda has renewed about half ... ;; Half says nothing either way
-- @ok Panda installed costly fixtures ...
-```
-
-[t1] The fixtures last for 15 years, and they can't be moved. After the first 5 years, they'd have 10 good years left, and Panda would have to leave them behind. [ok] That's a real reason to renew. [t2] [x1] Market rent isn't one, because Panda could find the same deal down the street. [t3] [x2] What the managers say they'll do isn't one, either. You need an economic reason, not a plan. [t4] [x3] And if Panda renews half the time, then you could just as well flip a coin.
-
 ## Where to go next (outro)
 
 [links] So the math was two multiplications. The reading was the hard part, and that's what this topic is about. [next] In the next video, we'll follow a single number through a public company's annual report, and you'll see which rules it runs into on the way.

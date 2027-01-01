@@ -128,30 +128,6 @@ image roth-trad-buckets 1:1 w=360
 
 So here's the whole thing. [a] If it's gone up, and he's had it for over a year, give it. [b] If it's gone down, sell it, and give the cash. [c] If he can't stand to lose it, he gives it, and buys it back. [d] And if he hasn't had it for a year, he waits, or he gives something else.
 
-## One from the book (question)
-
-In this question, somebody already picked, and they didn't pick well. You only need the deduction. But while you're at it, think about what you'd have told them to do. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The value, less the floor
-[left 54]
-table Taylor's gift of Kodiak stock | Amount
-- @v What it's worth | $30,000
-- @f 0.5% of $200,000 of AGI | (1,000)
-- (total) @d Deduction | $29,000
-text @l And the $15,000 loss ==@l+0.8 is gone==
-[right]
-answers
-- @ok $29,000
-- @x1 $29,850 ;; 0.5% of the gift, not AGI
-- @x2 $30,000 ;; No floor
-- @x3 $44,000 ;; Starts from basis
-```
-
-[v] The stock's worth $30,000, so start there. [f] This is the only gift, so the floor comes off: half of 1% of AGI, and that's $1,000. [d] [ok] So it's $29,000. [x1] $29,850 takes half of 1% of the gift, and it has to be AGI. [x2] $30,000 leaves out the floor. [x3] And $44,000 starts with what Taylor paid. You can't deduct more than it's worth. [l] So what should Taylor have done? Sell it. Then there's a $15,000 loss to use against other gains, and the cash gives the same $29,000 deduction.
-
 ## Where to go next (outro)
 
 [links] [next] In this video, we only had one loser to sell. In the next one, we'll do a full simulation. There are four of them, and a couple of traps.

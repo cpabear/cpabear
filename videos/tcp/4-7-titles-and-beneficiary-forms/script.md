@@ -177,29 +177,6 @@ image will 1:1 w=360
 
 So keep two questions apart. [r1] Who gets it? [r1b] Look at the form and the title first, and the will last. [r2] Then, is it in the estate? [r2b] Skipping probate doesn't matter there. [r3] For joint owners who aren't married, [r3b] look at who paid. [r4] For a married couple, [r4b] it's half.
 
-## One from the book (question)
-
-Try this one from the chapter. Kai and a brother own some land together, and Kai dies. You know how the title works, so look at who they are, and who paid. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Kai paid for all of it
-[left 52]
-table Kai's estate | The land
-- @a Value at death | $800,000
-- @b Kai's part of the price | × 100%
-- (total) @c In the estate | $800,000
-[right]
-answers
-- @x0 $0 ;; Mixes up probate and the estate
-- @x2 $200,000 ;; Uses the cost
-- @x4 $400,000 ;; Uses the rule for spouses
-- @ok $800,000
-```
-
-Kai and the brother aren't married, so it goes by who paid. [a] The land is worth $800,000, [b] and Kai paid the whole price, [c] [ok] so all $800,000 is in the estate. [x0] If you said $0, you were thinking of probate. It skips that, but not the estate tax. [x2] $200,000 is what Kai paid, and an estate uses the value at death. [x4] And $400,000 is the rule for a married couple.
-
 ## Where to go next (outro)
 
 [links] So before you read the will, read the forms. That's the end of this unit. [next] In the next video, somebody puts land into a new corporation, and gets back stock, some cash, and a company that takes over the mortgage. One of those isn't taxed, and one of them is. [date] Keep at it.

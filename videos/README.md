@@ -1,6 +1,6 @@
 # Videos
 
-The video series that teaches the textbook, section by section: FAR first, then AUD and REG, then the disciplines. A section's `list.json` ([FAR's](far/list.json), [AUD's](aud/list.json), and [REG's](reg/list.json), say) lists its series in order: each video's number, title, folder, type, length, chapter, the practice question it stops for, and what its pictures should show.
+The video series that teaches the textbook, section by section: FAR first, then AUD and REG, then the disciplines. A section's `list.json` ([FAR's](far/list.json), [AUD's](aud/list.json), and [REG's](reg/list.json), say) lists its series in order: each video's number, title, folder, type, length, chapter, and what its pictures should show. Most have a practice question too. It is for a video of questions to come, and no lesson shows it.
 
 | File | What it is |
 |---|---|
@@ -114,7 +114,7 @@ Admins of the site watch the videos at [cpabear.com/admin/videos](https://cpabea
 - **When one is made.** On a push to `main` that changes something it is made from: a script, its captions, a picture, the kit, the drawings in `packages/core/src/drawing`, or `build.mjs` or `render.mjs`. The rest stay as they are. A change to the kit, the drawings, or either of those two files makes them all again.
 - **Only what is voiced.** A chapter waits until every word in it has a recording in `cpabear/narration`. After you voice, push the recordings there first, then the captions here. Pushed the other way around, the chapter waits for the next run.
 - **A new release is a draft,** which only people who can push here see. Look it over, then press Publish on its page, once. After that, a chapter that changes is replaced there without asking, and the old file stays up until the new one has arrived. A run's summary says which chapters still have pictures to come: those show a marked box in each one's place.
-- **By hand.** Actions, Video releases (1080p), Run workflow. `only` takes sections, chapters, or videos (`isc`, `ISC-22`, `isc/12.1`), and `force` makes them even if nothing has changed. Run it after a change outside `videos/` and the drawings, since that alone does not start a run: it notices a question's or a choice's new wording or a new bear by itself, and needs `force` for new icons. A question's explanations are not in the videos, so a change to those makes none again.
+- **By hand.** Actions, Video releases (1080p), Run workflow. `only` takes sections, chapters, or videos (`isc`, `ISC-22`, `isc/12.1`), and `force` makes them even if nothing has changed. Run it after a change outside `videos/` and the drawings, since that alone does not start a run: it notices a new bear by itself, or the new wording of a question that a video shows, and needs `force` for new icons.
 - **Here.** `python videos/tools/chapters.py make ISC-22` makes the same file in `videos/build/chapters`, and `list` lists the chapters.
 
 ## What makes a good one
@@ -127,7 +127,7 @@ Admins of the site watch the videos at [cpabear.com/admin/videos](https://cpabea
 - **Never leave the screen mostly blank while the voice talks.** What is coming can be read from the start, in one plain gray, and turns black as the voice reaches it, so nobody waits to see it. Semibold (600) is for titles, column headings, and totals alone. Labels, row names, and `<b>` are medium (500), since black already draws the eye. Highlights, marks, and answers the viewer should work out first stay hidden until then.
 - **Something changes every 10 seconds or so,** at the word it belongs to.
 - **Black, gray, and one green.** Green marks the one thing the screen is about: a part of a bar, a line, a highlighted word, the right answer. Everything else is neutral, told apart by its label and its place. Most screens need green once, and some not at all.
-- **In the format before December 2026,** stop for one of the book's own questions, word for word, at the end (the present one has none: see [WRITING.md](WRITING.md)). Pick one with a short stem, 60 words or fewer, since a lot of text is hard to read in a video. 75 is the most, and only when no shorter question tests the point. It may come from the chapter or from its practice set. Then work it out, and say in a few words what each wrong answer missed.
+- **No practice question** in a lesson: see [WRITING.md](WRITING.md). In a video of questions, show each of the book's own word for word. Pick ones with a short stem, 60 words or fewer, since a lot of text is hard to read in a video. 75 is the most, and only when no shorter question tests the point. They may come from the chapter or from its practice set. Then work each one out, and say in a few words what each wrong answer missed.
 - **The rules must match the chapter,** and so do its names for things. Work out every number yourself, and check it adds up. When a chapter changes, check its video.
 - **Point out what the exam likes to do** with the topic: the trap, the fact that does not matter, the word that changes the answer.
 
@@ -136,8 +136,7 @@ Admins of the site watch the videos at [cpabear.com/admin/videos](https://cpabea
 1. `hook`: the question, then `[title]` and a sentence that says what is in the video
 2. Four to seven teaching scenes, 30 to 75 seconds each
 3. `recap`: the whole thing on one screen
-4. `question`, then `answer`
-5. `outro`
+4. `outro`
 
 ## The script
 
@@ -165,7 +164,7 @@ Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit
 ````
 
 - **Details.** `number` is the video's number in `list.json`. It never shows in a video, so the series can grow without confusing anyone: it is for us, in folder names, slide IDs, and the review page. `bear` is the picture on the title card (`bear-<name>.webp` in `apps/web/static/img`; use one that fits the topic). `strip: Contract | Obligations | Price` names steps that stay along the top. ` // ` in `title` says where the title card breaks it. `voice: Rob`, `voice: Lauren`, `voice: Brendon`, or `voice: Gillian` gives a video another voice than its section's. `years: as recorded` keeps the recordings made before December 28, 2026, when a year with a comma after it was read as a number ("In 2023," as "in two thousand twenty-three"): leave it out of a new script, and take it out of one whose every passage is recorded again. `question:` and `links:` (the line under cpabear.com at the end) replace what the list and the chapter give.
-- **How a video opens.** The title card comes first, from the first frame, for four and a half seconds, with music. So that nobody takes it for a paused video, the bear makes a small jump, a pale circle grows and fades behind it, and the light passes over the title and the subtitle (`kit.js`). Then the hook. At its `[title]`, the title card comes back at the left, with a numbered list of the video's parts beside it, while the voice says what is in the video. `build.mjs` makes both screens. The parts are the scenes' headings, without the hook, the answer, the recap, and the end screen, and the practice question is the last of them. No heading is read aloud, so changing one needs no new recording.
+- **How a video opens.** The title card comes first, from the first frame, for four and a half seconds, with music. So that nobody takes it for a paused video, the bear makes a small jump, a pale circle grows and fades behind it, and the light passes over the title and the subtitle (`kit.js`). Then the hook. At its `[title]`, the title card comes back at the left, with a numbered list of the video's parts beside it, while the voice says what is in the video. `build.mjs` makes both screens. The parts are the scenes' headings, without the hook, the recap, and the end screen. In a video of questions, those are one part, and their answers are none. No heading is read aloud, so changing one needs no new recording.
 - **The opening music.** `narrate.py` puts `kit/opening.mp3` under the title card, from its very start: the soft sound that rises before the first note belongs to it. It fades out over the first slide's first second, and the voice begins just after it is gone. The first slide comes on the first beat of a bar, 4.6 seconds in, so when you change the music, set `TITLE`, `LEAD_IN`, and `MUSIC` at the top of `narrate.py` to fit it. The file is the first ten seconds of `music/music-4.mp3`. It is for the videos alone.
 - **Headings.** Since viewers read them in that list, a scene's heading names its part in up to about 40 characters, in plain words and sentence case, without giving away an answer they are to work out. The build fails on one that is too long.
 - **How that list comes in.** Its wave draws itself downward, each part comes as the wave passes it, and then the wave goes on flowing slowly for as long as the list shows.
@@ -183,7 +182,7 @@ Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit
 | ID | What it needs |
 |---|---|
 | `hook` | The question, then `[title]`, where the list of the video's parts takes over for the last sentence of the scene, "In this video..." After `[title]`, a cue is the ID of the scene that the next words are about: its number in the list turns green, and the light passes over its heading. `[plans lift kodak]` lights three at once. A part that no cue names lights briefly on the way to the next one, or after the last words |
-| `question` | No `screen` block: the question comes from the chapter. Say what it is about in a sentence or two, without reading it aloud, then `[stop]` with "Stop the video here, and work it out." and `[pause 8]` |
+| `question` | For a video of questions: no lesson has one. No `screen` block: the question comes from the chapter. Say what it is about in a sentence or two, without reading it aloud, then `[stop]` with "Stop the video here, and work it out." and `[pause 8]` |
 | `answer` | The working on the left, and `answers` on the right |
 | `question2`, `answer2`, ... | More questions, in a video of worked problems. The list names them in order: `"question": ["MCQ-FAR-00548", "MCQ-FAR-00551"]`. An answer may take several boards, with `answers` on the last |
 | `outro` | No `screen` block. `[links]` at the start of the narration, `[next]` where the next video is, and `[date]` at the goodbye, where there is one. The screen names the chapter, its questions, and cpabear.com, and the voice does not. The screen has the `links:` line of the front matter ("Inventory: the chapter and its practice questions" puts the chapter in black and the rest under it in gray), the next video in a green arrow, which stays gray until `[next]`, and cpabear.com at the bottom right |

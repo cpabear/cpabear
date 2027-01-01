@@ -3,7 +3,6 @@ number: 11.1
 title: Four readers, four reports
 subtitle: SOC 1, SOC 2, SOC 3, and SOC for Cybersecurity
 bear: guest
-question: MCQ-ISC-00608
 links: Planning and Performing SOC Engagements: the chapter, its practice questions, and a simulation
 ---
 
@@ -212,28 +211,6 @@ image sql-table-join 1:1 w=340
 ```
 
 And on Tuesday, there are three more. [p1] A regulator that oversees payroll companies asks how Bear keeps strangers out of its system. [p2] An investment fund that might buy Bear's shares asks the same thing. [p3] And the auditor of another client writes, about that client's payroll. [stop] Stop the video here, and work it out. [pause 8] [ans] [a1] The regulator can have the {SOC 2|sock two}, because it knows this business well enough to understand it. [a2] The fund asked the same question, but it isn't one of the parties that report is meant for, so it gets the {SOC 3|sock three}. [a3] And the auditor gets the {SOC 1|sock one}. So the subject matters, and so does the reader.
-
-## Your turn (question)
-
-This one's from the book. It's about Polar, a company with accounting software in the cloud, and its sales team wants a report. Ask who's going to read it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Two questions leave only one report
-[left 40]
-note @w1 About customers' financial statements? ;; No, about security and uptime
-note @w2 Who will read it? ;; Anybody who opens the website
-image exhibits 1:1 w=260
-[right]
-answers
-- @x1 A SOC 1® Type 2 report ;; The wrong subject, and restricted
-- @ok A SOC 3® report
-- @x2 A SOC 2® Type 1 report ;; Restricted
-- @x3 A SOC 2® Type 2 report ;; Still restricted, after all that testing
-```
-
-Go down the tree. Polar runs a service for customers. [w1] Is this about their financial statements? No. It's about security and availability, [x1] so it isn't a {SOC 1|sock one}. [w2] Who's going to read it? Anybody who opens the website. [x2] So it can't be a {SOC 2|sock two}, Type 1, because that's restricted. [x3] What about a Type 2? It has a lot more testing in it, and that's why people pick it. But testing doesn't change who's allowed to read it. [ok] It's the {SOC 3|sock three}. That's the one for the public.
 
 ## Where to go next (outro)
 

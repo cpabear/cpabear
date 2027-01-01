@@ -3,7 +3,6 @@ number: 11.3
 title: Vendor or subservice organization?
 subtitle: Which companies belong in the report, and how to show them
 bear: chapters
-question: MCQ-ISC-00627
 links: Planning and Performing SOC Engagements: the chapter, its practice questions, and a simulation
 ---
 
@@ -167,28 +166,6 @@ table  | <Part of the service? | <Controls needed? |
 ```
 
 You try it with a different company. Kodiak handles insurance claims for its clients. [v1] One company prints the checks, and mails them, and nobody at Kodiak sees them again. [v2] Bear runs the payroll for Kodiak's own people. [v3] And a doctor looks at the hard claims, and then Kodiak's staff go over every one again. Which of them are subservice organizations? [stop] Stop the video here, and work it out. [pause 8] [ans] [a1] The checks are part of what clients pay for, [a1b] and nobody at Kodiak would catch a wrong one, [a1c] so that's a subservice organization. [a2] Bear is a service organization, and a big one. But it isn't part of the claims service. [a2c] For this report, it's a vendor. [a3] The doctor's work is part of the service, [a3b] but Kodiak goes over all of it, [a3c] so that's a vendor, too.
-
-## One from the book (question)
-
-Now it's Bear's turn. It runs payroll, it has four vendors, and three of them have something to do with its clients. Put both questions to each one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one vendor gets two yeses
-[left 30]
-note @w1 Part of the service? ;; Two of them are
-note @w2 Are its controls needed? ;; One vendor's are
-image four-envelopes 1:1 w=260
-[right]
-answers
-- @x1 A cleaning company that services Bear Co.'s offices each night ;; Not part of the service
-- @x2 A law firm that drafts the service agreements Bear Co. signs with clients ;; Not part of it, either
-- @ok A data center operator that hosts and secures the payroll servers
-- @x3 A data entry firm whose every batch Bear Co. reconciles to client control totals ;; Bear's own check is enough
-```
-
-[w1] First, whose work is part of the payroll service? [x1] The cleaners' isn't. [x2] The law firm's isn't, even though its work goes to clients. A contract about the service isn't the service. That leaves two. [w2] Whose controls does Bear need? [x3] The data entry firm types in the hours, and that's certainly part of payroll. But Bear checks every batch against the client's own totals. If the firm makes a mistake, Bear finds it without any help. [ok] So it's the data center. Bear can't lock those doors by itself.
 
 ## Where to go next (outro)
 

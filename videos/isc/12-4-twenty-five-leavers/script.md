@@ -3,7 +3,6 @@ number: 12.4
 title: Twenty-five leavers and one bad month
 subtitle: Four late removals, and the day they have in common
 bear: birthday-cake
-question: MCQ-ISC-01184
 links: SOC 2 Control Cases: the chapter, a simulation on access tests, and practice questions
 ---
 
@@ -127,28 +126,6 @@ image cicd-release-gate 1:1 w=360
 ```
 
 So let's go back over it. [c1] Four late ones in 25, and on a calendar, they sit together. That's your hint that it's systematic, and it won't always be a month. [c2] Then find the cause. [c3] Get every item that it touched, [c4] and ask if any other control did the job in time. Here, nothing did. [c5] And whether anybody got hurt isn't the test.
-
-## One from the book (question)
-
-Here's one from the chapters. It's Bear's help desk, and three tickets out of 25 have something missing. Which fact would tell you that they have the same cause? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# What do the three have in common?
-[left 38]
-note @k1 One cause that hits many items ;; @k2 Look for the same month, person, or place
-note @k3 Separate slips ;; @k4 Nothing in common
-image soc-trust-boundary 1:1 w=260
-[right]
-answers
-- @ok All 3 tickets were handled in the same office
-- @x2 The 3 tickets were handled by different technicians in different months ;; Nothing in common
-- @x3 The technicians said they forgot to record the verification ;; Forgetting is a one-time slip
-- @x4 Bear has since made the verification field required in tickets ;; A fix, and not a cause
-```
-
-You're looking for a systematic cause, [k1] so you want something that the three have in common. [k2] The same month, the same person, or the same place. [x2] Different technicians, in different months? That's the opposite. [k3] [k4] They have nothing in common. [x3] They said that they forgot? Forgetting is a one-time slip, and you only have their word for it. [x4] And Bear has fixed the form since then. That's nice, but it doesn't tell you what went wrong. [ok] All three from the same office? That's a place, and maybe nobody there was ever trained. That's the answer. And what would you do next? Get every reset that office did.
 
 ## Where to go next (outro)
 

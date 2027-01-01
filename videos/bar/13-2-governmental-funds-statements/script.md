@@ -3,7 +3,6 @@ number: 13.2
 title: The governmental funds' // two statements
 subtitle: One town, one year, and four funds
 bear: books
-question: MCQ-BAR-00856
 ---
 
 ## Up by $2 million? (hook)
@@ -198,29 +197,6 @@ recap
 ```
 
 Here's what to keep. [k1] When a fund buys or builds something, [k1b] it's an expenditure, all of it. [k2] When it borrows for the long term, [k2b] that's an other financing source. [k3] When it borrows for a few months, [k3b] that's a liability. [k4] Principal and interest [k4b] are expenditures when they're due. [k5] And a major fund [k5b] has to pass 10% and 5% with the same number.
-
-## Police cars on a bank note (question)
-
-Here's one from the book. The general fund borrows from a bank, and spends the cash on police cars. It wants two amounts, the expenditures and the other financing sources. Before you compute anything, look at how long the loan is, and at when the first payment is due. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Both amounts are $300,000
-[left 54]
-table General fund, Year 2 | Amount
-- @c Police cars: expenditure | $300,000
-- @n Note: other financing source | 300,000
-- @p Principal due in Year 3 | 0
-[right]
-answers
-- @ok $300,000; $300,000
-- @x1 $0; $0 ;; That is government-wide
-- @x2 $30,000; $300,000 ;; Half a year of depreciation
-- @x3 $300,000; $0 ;; Shows the note as a liability
-```
-
-[c] The fund bought cars, so there's an expenditure for the whole price, $300,000. [n] The note is for three years, so it's long-term, and it's an other financing source of $300,000. [p] No principal is due until Year 3, so there's nothing else this year. [ok] It's $300,000 and $300,000. [x1] The answer with two zeros is what the government-wide statements would show. They'd have an asset and a liability. [x2] $30,000 is half a year of depreciation, and a fund doesn't depreciate anything. [x3] And zero for the second amount treats the note as a liability. That's only right for a short-term loan, like the one that waits for taxes.
 
 ## Next (outro)
 

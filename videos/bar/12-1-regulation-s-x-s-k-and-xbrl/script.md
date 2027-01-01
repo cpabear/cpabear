@@ -185,30 +185,6 @@ recap
 
 So here's the whole trip. [k1] The statements, the notes, and the schedules [k1b] are under S-X. [k2] You show balance sheets [k2b] at two year-ends, [k3] and the other statements [k3b] for three years. [k4] Everything around the statements, like MD&A, pay, and risk, [k4b] is under S-K. [k5] And the tags [k5b] are XBRL, from a dictionary that the FASB keeps.
 
-## One from the book (question)
-
-Here's one from the book. Bear is putting its 10-K together. Three of these parts belong to the financial statements, and one of them doesn't. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one is outside the statements?
-[left 42]
-table Part of the filing | Rules
-- @t1 Balance sheets | S-X
-- @t2 Notes | S-X
-- @t3 Schedules | S-X
-- (hl@t4+0.8) @t4 Market risk | S-K
-[right]
-answers
-- @x1 The balance sheets at the two ... ;; A financial statement
-- @ok The quantitative disclosures about ...
-- @x2 The notes to the consolidated ... ;; Part of the statements
-- @x3 The schedule of valuation ... ;; S-X has the schedules, too
-```
-
-[t1] [x1] The balance sheets are financial statements, so that's S-X. [t2] [x2] The notes go with them. [t3] [x3] And so do the schedules. That's the one that people miss, because it sounds like an extra. [t4] That leaves the disclosures about market risk. They're quantitative, so it's tempting to call them S-X. But they describe what could happen to Bear if interest rates or prices change, and they aren't part of the statements. [ok] So they're under S-K.
-
 ## Where to go next (outro)
 
 [links] So the next time you open a 10-K, find the revenue. Then find it again in MD&A, and see if they tell you why it changed. [next] In the next video, we'll break a company's revenue into pieces, and we'll decide which pieces the public gets to see.

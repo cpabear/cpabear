@@ -3,7 +3,6 @@ number: 10.3
 title: What a data loss tool // can and cannot see
 subtitle: One customer file, and every way out of the office
 bear: camera
-question: MCQ-ISC-00549
 ---
 
 ## Hugo's last day (hook)
@@ -141,28 +140,6 @@ buckets h=180
 ```
 
 So here's the whole idea. [b1] A data loss tool can see [b2] what passes by it, [b3] if it can open it, [b4] and if it's got a rule for it. [c1] It can't see [c2] a way out that nobody's watching, [c3] or a file that's locked, [c4] or a kind of data that nobody told it about. So when something gets out, start with one question. Where was the file when it left?
-
-## One from the book (question)
-
-Here's one from the chapter. Kingfisher has a guard on its network, and files are still leaving. Find out where the file is when it goes. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The file never crosses the network
-[left 38]
-note @w1 Where they copy it ;; On a laptop, at home
-note @w2 Where the guard is ;; At the office network
-image servers 1:1 w=260
-[right]
-answers
-- @x1 Network DLP rules that cover more kinds of sensitive customer data ;; More rules at a door they don't use
-- @ok Endpoint DLP on the laptops, with rules for removable media
-- @x2 Cloud DLP inside the company's file-sharing service ;; The file never goes to the cloud
-- @x3 Full-disk encryption on each laptop's internal drive ;; For a lost laptop, not for its user
-```
-
-[w1] They copy the list to a USB drive, from a laptop, at home. [w2] And the guard's on the office network, so it isn't even in the same building. [x1] More rules for that guard won't help. It's still at the wrong door. [ok] You need one on the laptop, and that's endpoint DLP, with a rule for USB drives. [x2] A guard in the cloud doesn't help either, because the file doesn't go there. [x3] And encrypting the laptop's drive is a good idea, if the laptop gets stolen. But the salesperson has signed in, so to them, nothing's locked.
 
 ## Where to go next (outro)
 

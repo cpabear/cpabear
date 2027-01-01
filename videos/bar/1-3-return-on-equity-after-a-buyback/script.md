@@ -3,7 +3,6 @@ number: 1.3
 title: Return on equity went up. // Is that good news?
 subtitle: Five numbers multiply into one, so find the one that moved
 bear: trophy
-question: MCQ-BAR-00025
 ---
 
 ## The best year yet (hook)
@@ -154,32 +153,6 @@ recap
 ```
 
 So, was Cub's record good news? Ask four things. [r1] Which piece moved? [r1b] Margin and turnover are about the business. [r2] Was it leverage? [r2b] Then the owners earn more on what they have left, and they carry more risk. [r3] Why did it work? [r3b] The assets earned more than the debt cost. That can change. [r4] And how much equity is left? [r4b] Close to zero, the ratio doesn't mean much. So Cub had a good year for its loan, not for its theaters.
-
-## One from the book (question)
-
-Now try one from the book. Bear buys back stock, but it doesn't borrow for it. It uses its own cash. Income, revenue, and total liabilities all stay the same. You need the direction of two ratios, in order: return on average equity, and then debt-to-equity. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Both ratios divide by equity
-[left 50]
-table tight | Change
-- @t1 Cash | -$200,000
-- @t2 Equity | @t2b -$200,000
-- @t3 Net income | No change
-- @t3 Liabilities | No change
-eq @t4 Income ÷ equity | @t4b **increases**
-eq @t5 Liabilities ÷ equity | @t5b **increases**
-[right]
-answers
-- @ok Increase; increase
-- @x1 Increase; no effect ;; Forgot what debt is compared to
-- @x2 No effect; increase ;; Average equity fell, too
-- @x3 Decrease; no effect ;; A buyback is not an expense
-```
-
-Start with the entry. [t1] Cash goes down by $200,000, [t2] and treasury stock takes equity [t2b] down by the same amount. [t3] Income and liabilities don't move. [t4] Now, return on equity has equity on the bottom. The bottom gets smaller, [t4b] so the ratio goes up. [t5] Debt-to-equity has it on the bottom, too. [t5b] So that goes up as well, [ok] and Bear never borrowed a dollar. [x1] If you said that debt-to-equity doesn't change, you looked at the debt, and forgot the equity. [x2] If you said that the return doesn't change, remember that average equity fell. [x3] And paying cash to shareholders isn't an expense, so the return can't go down for that reason.
 
 ## Where to go next (outro)
 

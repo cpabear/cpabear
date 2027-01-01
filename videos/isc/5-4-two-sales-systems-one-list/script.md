@@ -3,7 +3,6 @@ number: 5.4
 title: Two sales systems, // one customer list
 subtitle: Put two systems together, and prove that nothing fell out
 bear: knitting
-question: MCQ-ISC-00133
 ---
 
 ## The customer cut in half (hook)
@@ -216,29 +215,6 @@ image cicd-release-gate 1:1 w=340
 ```
 
 So before anybody uses the combined data, [r1] get the formats to match. [r2] Make sure that every customer has a row in the mapping table. [r3] And check that the total still agrees with the general ledger. [r4] If it's too low, something was dropped. [r5] If it's too high, something was counted twice, or the two systems mean different things. [r6] And remember that valid only means that it follows the rules.
-
-## One from the book (question)
-
-Here's one about a single number that somebody typed into a system. The system checked it, and let it through. Ask yourself what the check was looking at, and what it couldn't know. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# It passed the check, and it's still wrong
-[left 46]
-table  | Limit
-- @ap The manager approved | $8,000
-- @ky The clerk keyed | 80,000
-- @rg The most allowed | 100,000
-[right]
-answers
-- @ok Accuracy ;; It isn't what the manager approved
-- @x1 Completeness ;; Nothing is missing
-- @x2 Uniqueness ;; It was recorded once
-- @x3 Validity ;; It's in the allowed range
-```
-
-[ap] The credit manager approved $8,000. [ky] The clerk typed in $80,000. [ok] So the number in the system isn't the real one, and that's accuracy. [x3] Validity is the tempting one. [rg] But the system takes anything from $1,000 to $100,000, and $80,000 is in that range. It's valid. That's exactly why the check let it through. [x1] Nothing's missing, so it isn't completeness. [x2] And the limit was only recorded once, so it isn't uniqueness. To catch this one, somebody has to compare what's in the system with what the manager approved.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 14.6
 title: Money between funds: // loaned, charged, // given, or repaid
 subtitle: What the funds record, and what the whole city leaves out
 bear: high-five
-question: MCQ-BAR-01170
 links: Interfund Activity and Transfers: the chapter, practice questions, and a simulation
 ---
 
@@ -138,28 +137,6 @@ flow
 ```
 
 On the exam, you can get through almost all of these with two questions. [f1] First, is it a real sale between departments, at the price that an outsider would pay? If it is, leave it in. Just watch out for internal service funds, because their bills come out. [f2] If it's not a sale, does it cross from one column to the other? Then show it, as an internal balance or a transfer, and it'll net to zero in the total. [f3] And if it doesn't cross, take it out.
-
-## Which one is still there? (question)
-
-Here's a question from the book, with four payments inside one city. You're looking for the one that shows up as revenue, and as an expense, in the statement for the whole city. Go through them one at a time. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one of the four is a sale that stays
-[left 42]
-list numbers
-- @w1 Is it a real sale? ;; @w1b Water, and the motor pool
-- @w2 An internal service fund? ;; @w2b Then its bills come out
-[right]
-answers
-- @ok The water utility's bill to the police department for water
-- @x1 The motor pool's bill to the police department ... ;; It comes out
-- @x2 The General Fund's transfer to the debt service ... ;; Same column
-- @x3 The General Fund's operating subsidy to the ... ;; On the transfers line
-```
-
-Start with the first question. [w1] Which of these is a real sale? [w1b] There are two bills here, one for water, and one from the motor pool. [w2] But the motor pool is an internal service fund, [w2b] so its bills come out. [ok] That leaves the water. The utility has revenue, the police have an expense, and both of them stay. [x1] With the motor pool, the costs are already in there once. [x2] The transfer to the debt service fund isn't a sale, and both funds are governmental, so it's gone. [x3] The subsidy to the utility isn't a sale either. It does cross over, so you'll find it on the transfers line, and it's zero in the total.
 
 ## Where to go next (outro)
 

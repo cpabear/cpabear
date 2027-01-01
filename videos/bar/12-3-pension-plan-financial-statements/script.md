@@ -193,30 +193,6 @@ recap
 
 So ask who has the risk. [k1] In a defined benefit plan, [k1b] it's the company. [k2] In a defined contribution plan, [k2b] it's the employee. [k3] Both plans present [k3b] net assets, and the changes. [k4] Only the defined benefit plan has a promise to measure, [k4b] so only it reports the accumulated benefits, and why they changed. [k5] And nobody has to [k5b] present cash flows.
 
-## One from the book (question)
-
-Here's one from the book. Bear has a pension, and Polar has a 401(k). You're looking for the one thing that only Bear's plan has to report. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only Bear's plan made a promise
-[left 40]
-table Who reports it?
-- @t1 Net assets | Both plans
-- @t2 Pension cost | Bear Co.
-- @t3 Each account | Neither plan
-- (hl@t4+0.8) @t4 Benefits | Bear's plan
-[right]
-answers
-- @x1 A statement of net assets ... ;; Every plan has one
-- @x2 The sponsor's net periodic ... ;; The company's, not the plan's
-- @x3 A schedule of each participant's ... ;; Not in either one
-- @ok The actuarial present value ...
-```
-
-[t1] [x1] Every plan has a statement of net assets, so that doesn't set Bear's apart. [t2] [x2] The pension cost is the tempting one, because only a company with a pension has it. But look at who reports it. That's Bear, in its own statements. The plan doesn't. [t3] [x3] Nobody publishes each person's balance, not even the 401(k). [t4] That leaves the benefits that people have earned. [ok] Bear's plan promised them, so Bear's plan has to say what they're worth.
-
 ## Where to go next (outro)
 
 [links] So when you see a retirement plan, find out who'd be hurt if the market fell. That tells you what to expect in its report. [next] In the next video, we'll go inside Koala's 401(k), and follow everything that goes in and out of it for a year.

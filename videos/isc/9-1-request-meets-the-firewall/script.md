@@ -3,7 +3,6 @@ number: 9.1
 title: One request meets the firewall
 subtitle: Three envelopes, four rules, and one that got through
 bear: star
-question: MCQ-ISC-00473
 links: Security Mitigation: the chapter, its practice questions, and simulations
 ---
 
@@ -185,28 +184,6 @@ image tracker 1:1 w=360
 ```
 
 So here's what to keep. [r1] The header is the outside of the envelope. [r2] The rules go from the top, and the last one says no to everything else. [r3] A stateful firewall also asks if anybody wanted this reply. [r4] And if the attack is in the words of the request, you need the one that reads them. [r5] The program should still check what people type.
-
-## One from the book (question)
-
-Here's one from the chapter. Polar has a customer portal behind a stateful firewall, and a security test gets other customers' records out of it. Before you pick, ask what each control would have to read. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Who reads what was typed?
-[left 32]
-note @a1 The outside ;; Web traffic, on the port that has to stay open
-note @a2 The inside ;; A database command, in a search box
-image data-center 1:1 w=260
-[right]
-answers
-- @ok A web application firewall in front of the portal
-- @x1 A packet-filtering firewall in front of the existing firewall ;; It only reads headers
-- @x2 Stricter port rules on the existing stateful firewall ;; The web port has to stay open
-- @x3 A host-based firewall on the portal's server ;; It goes by rules, and web requests are allowed
-```
-
-[a1] From the outside, this is ordinary web traffic. [a2] The attack's in what somebody typed. [ok] So it's the web application firewall, because it's the only one here that reads the request. [x1] Another packet-filtering firewall would look at the same headers, and see nothing. [x2] Stricter port rules can't help, because the portal needs that port. [x3] And a host-based firewall protects one computer, but it goes by rules, too. It has to let web requests in, and it doesn't read them.
 
 ## Where to go next (outro)
 

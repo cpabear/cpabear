@@ -3,7 +3,6 @@ number: 10.5
 title: Delete my data: // one request, three weeks
 subtitle: What she can ask for, and how you check that it was done
 bear: journal
-question: MCQ-ISC-01096
 ---
 
 ## One kettle, 40 catalogs (hook)
@@ -202,28 +201,6 @@ image filing-cabinet 1:1 w=360
 ```
 
 So here's what to look for. [r1] Confidentiality is about who can see it, [r2] and privacy is about what you may do with it. [r3] The clock is one month, and it starts on the day that the request arrives. [r4] Don't forget the copies that you gave to somebody else. [r5] And if there's a legal claim, keep what it needs, and nothing more.
-
-## One from the book (question)
-
-Here's one from the practice set. A former client asks Bear to delete everything, and she's also suing Bear. So sort her data into two piles before you look at the choices. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Two piles, and two answers
-[left 36]
-note @w1 The engagement's files ;; The lawsuit needs them
-note @w2 The mailing list ;; The lawsuit doesn't
-image policy-office 1:1 w=260
-[right]
-answers
-- @x1 Erase all of her data, since the right to erasure overrides the hold ;; It doesn't reach what a claim needs
-- @ok Keep the files under the hold, and erase her other data
-- @x2 Keep all of her data until the lawsuit ends, then erase it ;; The hold isn't for the mailing list
-- @x3 Anonymize the held files, and erase all her other data ;; That spoils the evidence
-```
-
-[w1] The files from the engagement are what the lawsuit's about, so they're under the hold. [w2] The mailing list isn't. [ok] So Bear keeps the first pile, and it erases the second one now. [x1] If it erased all of it, it'd be destroying evidence, and her right doesn't reach that far. [x2] If it kept all of it, it'd be using the lawsuit as an excuse to keep sending her mail. [x3] And if you take the names out of the evidence, it isn't much use as evidence.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 2.4
 title: What 99.9 percent allows
 subtitle: How long a system can be down before a promise is broken
 bear: pie
-question: MCQ-ISC-00070
 links: Availability: the chapter, its practice questions, and a simulation
 ---
 
@@ -155,31 +154,6 @@ image data-center 1:1 w=360
 ```
 
 Whenever somebody gives you a percentage, turn it back into time. [r1] Find what the promise allows, from the hours that were agreed. [r2] Test the month with the same hours, and count only the downtime that falls inside them. [r3] And if it's not good enough, split it into how often the system fails and how long the repair takes, and see which one's cheaper to change.
-
-## One from the book (question)
-
-Here's one from the chapter. Kodiak's warehouse system is available 98% of the time, and you've got four ways to improve it. There's a fast way through this one, if you remember what halving the repair is worth. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Halving the repair is worth doubling the MTBF
-[left 45]
-table MTBF | MTTR | Available
-- @c0 490 | 10 | 98.0%
-- @c1 990 | 10 | 99.0%
-- @c2 490 | 4 | **99.2%**
-- @c3 740 | 10 | 98.7%
-- @c4 490 | 7 | 98.6%
-[right]
-answers
-- @x1 Raise the MTBF from 490 to 990 hours
-- @ok Cut the MTTR from 10 to 4 hours
-- @x2 Raise the MTBF from 490 to 740 hours
-- @x3 Cut the MTTR from 10 to 7 hours
-```
-
-[c0] Today, it runs for 490 hours, and it takes 10 to repair. Cutting the repair to five would be the same as doubling the 490, to 980. [c1] So the biggest number on the page, 990, is about as good as a repair of five hours. It gets you to 99.0%. [c2] And one of these gets the repair down to four. That's 490 divided by 494, or 99.2%. [ok] So that's the one. [x1] If you picked 990, you went for the biggest change in hours, and it comes in second. [c3] [x2] Going to 740 is only half again as long, so it gets you to 98.7. [c4] [x3] And a repair of seven hours is about the same, at 98.6.
 
 ## Where to go next (outro)
 

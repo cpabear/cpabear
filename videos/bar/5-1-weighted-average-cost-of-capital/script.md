@@ -3,7 +3,6 @@ number: 5.1
 title: What capital costs: // the weighted average
 subtitle: The bank is not the only one waiting to be paid
 bear: pie
-question: MCQ-BAR-00272
 ---
 
 ## Borrow at 8%, earn 8.5% (hook)
@@ -194,32 +193,6 @@ recap
 ```
 
 Here's the whole thing. [r1] For bonds, [r1b] take the yield today, and take off the tax. [r2] For preferred stock, [r2b] take the dividend over the price, with no tax. [r3] For common stock, if you're given a beta, [r3b] it's the risk-free rate, plus beta times the premium. [r4] If you're given a dividend and a growth rate, [r4b] it's next year's dividend over the price, plus the growth. [r5] Then weight them [r5b] by market value.
-
-## One from the book (question)
-
-Now try one from the book. It's about Polar's common stock, and it asks for one of the pieces that we just priced. It gives you more numbers than you need, so decide first which ones belong. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Subtract first, then multiply
-[left 52]
-table Polar's common stock | Rate
-- @a Expected market return | 9%
-- @b Risk-free rate | (4%)
-- (total) @c Market risk premium | 5%
-- @d 1.4 × 5% | 7%
-- @e Risk-free rate | 4%
-- (total) @f Cost of equity | 11%
-[right]
-answers
-- @x1 8.25% ;; Takes tax off a dividend
-- @x2 9.00% ;; The market's return
-- @ok 11.00%
-- @x3 16.60% ;; Beta × the full 9%
-```
-
-There's a beta, so it's {CAPM|cap-em}. [a] The question gives you the market return, 9%, [b] so take off the risk-free 4%. [c] The premium is 5%. [d] Multiply by the beta, 1.4, and you get 7%. [e] Add back the 4%, [f] and [ok] it's 11%. The bond yield and the tax rate were there to distract you. They belong to the cost of debt. [x1] 8.25% takes 25% off the answer, but dividends aren't deductible. [x2] 9% is the market's return. Polar's stock is riskier than the market, so it has to be more than that. [x3] And 16.6% multiplies beta by the whole 9%, so it counts the risk-free rate too many times.
 
 ## Where to go next (outro)
 

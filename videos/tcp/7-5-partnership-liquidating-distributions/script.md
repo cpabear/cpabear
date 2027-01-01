@@ -170,30 +170,6 @@ image one-van 1:1 w=360
 
 So here's the order. [r1] Cash first, [r1b] and it's a gain if it's more than his basis. [r2] Receivables and inventory next, [r2b] but never above the partnership's basis. [r3] Then everything else [r3b] takes all of what's left. [r4] And if there isn't anything else, [r4b] what's left is a capital loss.
 
-## One from the book (question)
-
-Here's one from the book, with the same three boxes. They want the basis in the land. You'll have more basis than the partnership did, so don't let that scare you. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The land takes all that is left
-[left 54]
-table Alex's outside basis | Amount
-- @a1 Before the distribution | $90,000
-- @a2 Cash | (20,000)
-- @a3 Inventory, at Grizzly's basis | (30,000)
-- (total) @a4 Into the land | $40,000
-[right]
-answers
-- @ok $40,000
-- @x1 $50,000 ;; What the land is worth
-- @x2 $60,000 ;; Skips the cash
-- @x3 $70,000 ;; Skips the inventory
-```
-
-[a1] Alex has $90,000 of basis. [a2] The cash takes $20,000. [a3] The inventory takes $30,000, and that's the partnership's basis, not the $32,000 it's worth. [a4] So the land gets [ok] $40,000. The partnership only had $25,000 in it, and that's fine. [x1] $50,000 is what the land's worth, and you don't need it. [x2] $60,000 never took off the cash. [x3] And $70,000 skipped a box. It went from the cash to the land, and left the inventory with nothing.
-
 ## Where to go next (outro)
 
 [links] Ivan's basis is all in boxes now, and he's a happy man with a truck full of trees. [next] In the next video, a partner leaves in a different way. She sells her interest to somebody else, and part of her gain turns out to be ordinary income.

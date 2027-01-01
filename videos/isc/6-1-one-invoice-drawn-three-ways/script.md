@@ -3,7 +3,6 @@ number: 6.1
 title: One invoice, // drawn three ways
 subtitle: A flowchart, a data flow diagram, and BPMN
 bear: camera
-question: MCQ-ISC-00295
 ---
 
 ## Three people, one invoice (hook)
@@ -210,30 +209,6 @@ table  | Flowchart | Data flow | BPMN
 ```
 
 So let's go back to our three people. [r1] What happens next, and what if it doesn't match? [r1a] A flowchart tells you, [r1c] and so does BPMN. [r1b] A data flow diagram doesn't. [r2] What data does each process use, and where is it kept? [r2b] That's the data flow diagram. [r2a] Our flowchart showed some of the files, [r2c] and BPMN didn't show any. [r3] And who does each step? [r3c] That's what the lanes are for. [r3a] A flowchart can do it too, if you give each department a column. [r3b] And a data flow diagram can't.
-
-## One from the book (question)
-
-Here's one from the chapter. It's Polar again, but this time it's payroll, and an IT auditor is about to plan some tests. Read the three things that this auditor needs the drawing to show. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Processes, stores, and who's outside
-[left 40]
-list
-- (v@k1) @k1 Each process
-- (v@k2) @k2 The stores it reads and writes
-- (v@k3) @k3 The entities outside
-image conveyor 1:1 w=260
-[right]
-answers
-- @x1 A context diagram of payroll ;; One box, and no stores
-- @ok A level 0 data flow diagram of payroll
-- @x2 A document flowchart of payroll ;; Follows the paper
-- @x3 A BPMN diagram with a lane for each payroll role ;; Who, and in what order
-```
-
-The auditor wants to know who can read and change the data. So the drawing has to show [k1] each process, [k2] the data stores that it reads and writes, [k3] and who's outside. [ok] That's a data flow diagram, at level 0. [x1] A context diagram is the same kind of drawing, but payroll is one box, and there aren't any stores in it. [x2] A document flowchart follows the paper between departments. It doesn't match each process to its data. [x3] And BPMN shows who does what, and when. This auditor will want that later, to see where the controls are.
 
 ## Where to go next (outro)
 

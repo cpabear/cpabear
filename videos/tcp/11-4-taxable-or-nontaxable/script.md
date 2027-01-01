@@ -162,26 +162,6 @@ svg h=470
 
 So here are all four, and none of them came out the way the draft did. [r1] Ravi had the cash in his hands, [g1] so it's all taxed. [r2] Panda had to sell, [g2] so it's taxed on what it kept. [r3] Elsa traded land for land, [g3] so her loss waits, and she can't choose. [r4] And Boyd still owns his building through the stock, [g4] so only the cash is taxed.
 
-## One from the book (question)
-
-Now one from the chapter. This time, nobody's made the mistake yet. The company has land that's gone down in value, and it wants to take the loss. There are four ways to do the deal. For each one, ask what the company gets, and who it gets it from. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# To take the loss, it has to be a real sale
-[left 64]
-answers
-- @ok Sell the land for cash to an unrelated buyer, then buy the other land
-- @x1 Exchange the land directly with the owner of the other parcel ;; Land for land, so the loss waits
-- @x2 Transfer the land to a qualified intermediary, which buys the other land ;; Still an exchange
-- @x3 Sell the land for cash to Bear's sole shareholder, then buy the other land ;; A loss on a sale to a related party
-[right]
-image family 1:1 w=380
-```
-
-Bear's land is worth $380,000, and its basis is $500,000. So there's a $120,000 loss, and it wants to use it. [ok] It has to sell the land for cash, to somebody who isn't related, and then go and buy the other piece. That's what Ravi did, and it cost him. But with a loss, it's just what you want. [x1] If it trades with the other owner, that's land for land, and the loss waits. [x2] An intermediary doesn't change that. It's still an exchange. [x3] And the last one is a sale for cash, but the buyer owns all of Bear. You can't deduct a loss on a sale to somebody who owns more than half of the company.
-
 ## Where to go next (outro)
 
 [links] So don't start with what the draft says. Start with the questions. [next] That's four videos on gains that wait. Next, you'll sell some business property. The gain is often taxed like a long-term gain. But a loss from the last five years can change that. [date] Jot down whatever surprised you today.

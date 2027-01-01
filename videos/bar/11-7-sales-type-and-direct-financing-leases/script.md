@@ -184,29 +184,6 @@ recap
 
 Let's put them together. [k1] The asset goes [k1b] off the books in both. [k2] In a sales-type lease, [k2b] the profit is there on day one, and you earn interest after that. [k3] In a direct financing lease, [k3b] the profit makes the net investment smaller, so the rate is higher. [k4] Every year, [k4b] take the interest first, and the rest of the payment brings the balance down. [k5] And when the lease is over, [k5b] what's left is the residual.
 
-## One from the book (question)
-
-Here's one from the book. Bear leases out equipment that's worth $15,000 more than its carrying amount, and an outsider guarantees the residual. The question tells you what kind of lease that makes it. So what happens to the $15,000? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The profit waits in the net investment
-[left 44]
-table Bear's equipment
-- @f Fair value | $200,000
-- @c Carrying amount | 185,000
-- (total) @d Deferred profit | $15,000
-[right]
-answers
-- @x1 Recognize it as selling profit ... ;; That is sales-type
-- @x2 Recognize it as lease income evenly ... ;; That is operating
-- @x3 Never recognize it, since the equipment ... ;; The equipment is off Bear's books
-- @ok Defer it in the net investment ...
-```
-
-[f] The equipment's worth $200,000, [c] and it's on the books for $185,000. [d] So there's a profit of $15,000. In a direct financing lease, that profit is deferred. Bear's net investment starts at $185,000, and the $15,000 comes in over the term, as part of the interest. [ok] It's deferred, not lost. [x1] Taking it all at commencement is what you'd do for a sales-type lease. [x2] Taking it evenly, as lease income, is how an operating lease looks. [x3] And in an operating lease, the equipment would stay on Bear's books. Here, it's gone.
-
 ## Where to go next (outro)
 
 [links] So Grizzly didn't make a bad deal with Koala. It made the same deal, and it waits for its money. [next] In the next video, a company sells its own building on Monday, and on Tuesday, everybody's back at the same desk. [date] Until then, take care.

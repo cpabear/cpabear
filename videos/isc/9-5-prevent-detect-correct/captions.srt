@@ -195,74 +195,74 @@ fail at stopping the attack,
 and still make it smaller.
 
 44
-00:02:01,161 --> 00:02:02,701
+00:02:01,162 --> 00:02:02,702
 Now it's 11:38.
 
 45
-00:02:02,701 --> 00:02:04,961
+00:02:02,702 --> 00:02:04,962
 This is from the log on the file server.
 
 46
-00:02:04,961 --> 00:02:06,581
+00:02:04,962 --> 00:02:06,582
 One of these lines should worry you.
 
 47
-00:02:06,581 --> 00:02:07,561
+00:02:06,582 --> 00:02:07,562
 Can you see it?
 
 48
-00:02:10,195 --> 00:02:14,735
+00:02:10,196 --> 00:02:14,736
 An account in purchasing changed
 412 files, in one minute.
 
 49
-00:02:14,735 --> 00:02:17,575
+00:02:14,736 --> 00:02:17,576
 The person who owns that
 account is at home, asleep.
 
 50
-00:02:17,575 --> 00:02:22,115
+00:02:17,576 --> 00:02:22,116
 And nobody can change 412 files
 in a minute, even wide awake.
 
 51
-00:02:22,315 --> 00:02:25,013
+00:02:22,316 --> 00:02:25,014
 Bear has a system that collects
 the logs from everywhere,
 
 52
-00:02:25,013 --> 00:02:26,795
+00:02:25,014 --> 00:02:26,796
 and looks for things like this.
 
 53
-00:02:26,795 --> 00:02:30,495
+00:02:26,796 --> 00:02:30,496
 It's called a SIEM, for security
 information and event management.
 
 54
-00:02:30,495 --> 00:02:34,655
+00:02:30,496 --> 00:02:34,656
 The filter knew about the email, and
 the file server knew about the files.
 
 55
-00:02:34,655 --> 00:02:39,615
+00:02:34,656 --> 00:02:39,616
 The SIEM puts the two side by side,
 and at 11:41, it wakes somebody up.
 
 56
-00:02:39,855 --> 00:02:42,055
+00:02:39,856 --> 00:02:42,056
 Notice that it didn't stop anything.
 
 57
-00:02:42,055 --> 00:02:43,335
+00:02:42,056 --> 00:02:43,336
 It told somebody.
 
 58
-00:02:43,435 --> 00:02:44,795
+00:02:43,436 --> 00:02:44,795
 That's what detective means,
 
 59
-00:02:44,795 --> 00:02:47,726
+00:02:44,795 --> 00:02:47,727
 and it's only worth something
 if somebody's listening.
 
@@ -276,11 +276,11 @@ everything from here on is corrective.
 First, stop it from spreading.
 
 62
-00:02:55,023 --> 00:02:56,731
+00:02:55,023 --> 00:02:56,732
 The laptop comes off the network,
 
 63
-00:02:56,731 --> 00:02:59,243
+00:02:56,732 --> 00:02:59,243
 so the program can't reach any more files.
 
 64
@@ -333,261 +333,193 @@ you know is broken.
 It also stops the next attack.
 
 75
-00:03:27,494 --> 00:03:29,094
+00:03:27,495 --> 00:03:29,095
 So which one saved Bear?
 
 76
-00:03:29,094 --> 00:03:30,594
+00:03:29,095 --> 00:03:30,595
 Take one away, and see.
 
 77
-00:03:30,714 --> 00:03:33,274
+00:03:30,715 --> 00:03:33,275
 That night, the program
 ran for six minutes.
 
 78
-00:03:33,274 --> 00:03:34,854
+00:03:33,275 --> 00:03:34,855
 Now take away the alert.
 
 79
-00:03:35,014 --> 00:03:38,621
+00:03:35,015 --> 00:03:38,622
 Nobody knows anything until the first
 person comes in at 8, and by then,
 
 80
-00:03:38,621 --> 00:03:41,214
+00:03:38,622 --> 00:03:41,215
 it's been running for
 more than eight hours.
 
 81
-00:03:41,214 --> 00:03:43,654
+00:03:41,215 --> 00:03:43,655
 It's the same attack, and the same backup.
 
 82
-00:03:43,654 --> 00:03:46,254
+00:03:43,655 --> 00:03:46,255
 But now, it's a whole
 night of locked files.
 
 83
-00:03:46,254 --> 00:03:48,754
+00:03:46,255 --> 00:03:48,755
 Or keep the alert, and
 take away the backup.
 
 84
-00:03:48,754 --> 00:03:52,534
+00:03:48,755 --> 00:03:52,535
 At 11:41, you know all about it,
 and there's nothing to restore.
 
 85
-00:03:52,534 --> 00:03:56,694
+00:03:52,535 --> 00:03:56,695
 You need all three kinds, because each
 one covers for the one before it.
 
 86
-00:03:56,694 --> 00:04:00,293
+00:03:56,695 --> 00:04:00,294
 So if a company shows you 20 controls,
 and all of them are preventive,
 
 87
-00:04:00,293 --> 00:04:02,974
+00:04:00,294 --> 00:04:02,975
 ask what happens on the
 night that they fail.
 
 88
-00:04:04,526 --> 00:04:05,106
+00:04:04,527 --> 00:04:05,107
 Your turn.
 
 89
-00:04:05,106 --> 00:04:06,146
+00:04:05,107 --> 00:04:06,147
 Here are six more.
 
 90
-00:04:06,386 --> 00:04:08,006
+00:04:06,387 --> 00:04:08,007
 Somebody reviews the audit trail.
 
 91
-00:04:08,006 --> 00:04:09,786
+00:04:08,007 --> 00:04:09,787
 The customer file's encrypted.
 
 92
-00:04:09,946 --> 00:04:13,526
+00:04:09,947 --> 00:04:13,527
 Something's gone wrong, and people
 follow the incident response plan.
 
 93
-00:04:13,726 --> 00:04:15,686
+00:04:13,727 --> 00:04:15,687
 There's an intrusion detection system.
 
 94
-00:04:15,686 --> 00:04:19,126
+00:04:15,687 --> 00:04:19,127
 IT removes software that nobody
 uses, which is called hardening.
 
 95
-00:04:19,126 --> 00:04:21,106
+00:04:19,127 --> 00:04:21,107
 And somebody restores from a backup.
 
 96
-00:04:21,206 --> 00:04:22,986
+00:04:21,207 --> 00:04:22,987
 Stop the video, and sort them.
 
 97
-00:04:30,723 --> 00:04:32,835
+00:04:30,724 --> 00:04:32,837
 For each one, ask when it acts.
 
 98
-00:04:32,835 --> 00:04:36,275
+00:04:32,837 --> 00:04:36,277
 Encryption and hardening are
 there before anything happens.
 
 99
-00:04:36,275 --> 00:04:39,055
+00:04:36,277 --> 00:04:39,057
 An audit trail and an
 IDS tell you about it.
 
 100
-00:04:39,055 --> 00:04:42,895
+00:04:39,057 --> 00:04:42,897
 The response plan and the restore
 come after, and limit the damage.
 
 101
-00:04:42,895 --> 00:04:44,735
+00:04:42,897 --> 00:04:44,737
 There's one that fits everywhere.
 
 102
-00:04:44,735 --> 00:04:48,444
+00:04:44,737 --> 00:04:48,445
 Anti-malware software blocks a bad
 file, it finds one that's already in,
 
 103
-00:04:48,444 --> 00:04:50,115
+00:04:48,445 --> 00:04:50,117
 and it cleans up afterward.
 
 104
-00:04:50,115 --> 00:04:52,695
+00:04:50,117 --> 00:04:52,697
 That's prevent, detect, and correct.
 
 105
-00:04:52,795 --> 00:04:54,635
+00:04:52,797 --> 00:04:54,637
 So don't classify the tool.
 
 106
-00:04:54,635 --> 00:04:56,915
+00:04:54,637 --> 00:04:56,917
 Classify what it's doing in the question.
 
 107
-00:04:58,480 --> 00:05:01,920
+00:04:58,481 --> 00:05:01,921
 Here's the short version, with
 something for the auditor in each one.
 
 108
-00:05:01,920 --> 00:05:04,080
+00:05:01,921 --> 00:05:04,081
 A preventive control
 keeps it from happening.
 
 109
-00:05:04,080 --> 00:05:07,800
+00:05:04,081 --> 00:05:07,801
 So look at the settings, and look
 at every machine, not only one.
 
 110
-00:05:07,900 --> 00:05:09,820
+00:05:07,901 --> 00:05:09,821
 A detective control finds out.
 
 111
-00:05:10,000 --> 00:05:12,920
+00:05:10,001 --> 00:05:12,921
 Ask who got the alert, when,
 and what they did about it.
 
 112
-00:05:12,920 --> 00:05:16,080
+00:05:12,921 --> 00:05:16,081
 And a corrective control limits
 the damage, and repairs it.
 
 113
-00:05:16,280 --> 00:05:19,640
+00:05:16,281 --> 00:05:19,641
 Ask to see the last restore
 that somebody really tested.
 
 114
-00:05:21,190 --> 00:05:22,501
-Here's one from the chapter.
-
-115
-00:05:22,501 --> 00:05:25,861
-It's Bear again, on another
-day, with other computers.
-
-116
-00:05:25,861 --> 00:05:28,042
-It asks for the control,
-and what kind it is,
-
-117
-00:05:28,042 --> 00:05:30,981
-so watch the moment that the
-question is asking about.
-
-118
-00:05:30,981 --> 00:05:33,041
-Stop the video here, and work it out.
-
-119
-00:05:41,892 --> 00:05:44,532
-They want to keep the files
-from running and spreading,
-
-120
-00:05:44,532 --> 00:05:46,012
-and the files are already there.
-
-121
-00:05:46,012 --> 00:05:47,292
-So you quarantine them.
-
-122
-00:05:47,412 --> 00:05:51,212
-That means they're set apart, where
-they can't run, and it's corrective.
-
-123
-00:05:51,212 --> 00:05:54,692
-The one that catches people has the
-right action, and the wrong kind.
-
-124
-00:05:54,812 --> 00:05:58,032
-Anti-malware did find the
-files, and that was detective.
-
-125
-00:05:58,032 --> 00:05:59,292
-But that part's over.
-
-126
-00:05:59,292 --> 00:06:01,172
-Locking them away is the next step.
-
-127
-00:06:01,172 --> 00:06:03,112
-Hardening is something you do before.
-
-128
-00:06:03,112 --> 00:06:06,672
-And the logs will tell you how it got
-in, but they won't stop anything.
-
-129
-00:06:08,278 --> 00:06:12,138
+00:05:21,246 --> 00:05:25,106
 So nothing stopped the attack, and
 Bear was still open on Wednesday.
 
-130
-00:06:12,243 --> 00:06:16,283
+115
+00:05:25,211 --> 00:05:29,251
 In the next video, somebody takes over
 an account that belongs to the SEC.
 
-131
-00:06:16,443 --> 00:06:19,263
+116
+00:05:29,411 --> 00:05:32,231
 We'll see how passwords fail,
 and what you can add to one.

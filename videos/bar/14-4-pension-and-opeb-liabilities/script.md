@@ -3,7 +3,6 @@ number: 14.4
 title: What the city owes its retirees, // with a trust and without one
 subtitle: Why the smaller promise can be the bigger liability
 bear: birthday-cake
-question: MCQ-BAR-01013
 ---
 
 ## The smaller promise is the bigger debt (hook)
@@ -152,30 +151,6 @@ table | With a trust | Without one
 ```
 
 So the first thing to ask is whether there's a trust that counts. [r1] If there is, you report the net liability. If there isn't, you report the total. [r2] With a trust, the rate starts with what the investments should earn. Without one, it's the municipal bond rate. [r3] Paying retirees doesn't change the net, but it does bring down the total. [r4] And only a trust can have a schedule of contributions.
-
-## A health plan with a trust (question)
-
-This one is from the book, and it's about retiree health care. Read what it says about the trust slowly, one condition at a time. Then there are two things to decide. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The trust counts, and the amount is set
-[left 50]
-list ticks
-- @k1 The city can't take it back
-- @k2 It can only pay benefits
-- @k3 Creditors can't reach it
-- @k4 An actuary sets the amount
-[right]
-answers
-- @x1 Net OPEB liability; no ;; Forgets the schedule
-- @x2 Total OPEB liability; no ;; Acts as if there's no trust
-- @x3 Total OPEB liability; yes ;; Forgets to subtract
-- @ok Net OPEB liability; yes
-```
-
-Go through the three tests. [k1] The contributions are irrevocable, so the city can't take them back. [k2] The assets are only for the benefits. [k3] And creditors can't reach them. So the trust counts, and its assets come off. That's a net OPEB liability. [k4] Then, the contributions are actuarially determined. That means there's an amount to compare with, so the city shows a schedule of contributions. [ok] The answer is net, and yes. [x1] Net and no forgets about the schedule. [x2] Total and no is right for a city with no trust at all. [x3] And total and yes can't really happen. If you have contributions to a trust, you have something to subtract.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 9.2
 title: How far does one infected laptop get?
 subtitle: The same network, drawn two ways
 bear: jumping-for-joy
-question: MCQ-ISC-00496
 links: Security Mitigation: the chapter, its practice questions, and simulations
 ---
 
@@ -152,28 +151,6 @@ image shield 1:1 w=340
 ```
 
 So for any network, ask how far you can get from here. [r1] If it's flat, everywhere. [r2] With segments, you get your own zone, and whatever doors are open. [r3] Know the three walls, and what each one's for. [r4] Microsegmentation goes down to a single workload. [r5] Zero trust checks every request, wherever it comes from. [r6] And for evidence, try the doors.
-
-## One from the book (question)
-
-Here's one from the chapter. Panda has 40 virtual machines and containers in the cloud, and it wants a wall around every one of them. Watch the last few words of what it wants. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# How small does the zone have to be?
-[left 32]
-note @a1 A group ;; Everything in it can still talk
-note @a2 One workload ;; Nothing next to it can reach in
-image cloud-shared-layers 1:1 w=260
-[right]
-answers
-- @ok Microsegmentation
-- @x1 VLANs ;; Two in the same VLAN can still reach each other
-- @x2 DMZ (demilitarized zone) ;; It is for the services that outsiders reach
-- @x3 Air gap ;; It is a full physical separation, and these run in a public cloud
-```
-
-[a1] Most walls go around a group, and inside the group, everybody can still talk. [a2] Panda wants each one on its own, even next to another on the same network. [ok] So it's microsegmentation. [x1] VLANs make the groups smaller, but two workloads in the same one can still reach each other. That's the one people pick. [x2] A {DMZ|D M Z} is for the servers that the public has to reach. [x3] And an air gap cuts something off completely, and these containers live in a public cloud.
 
 ## Where to go next (outro)
 

@@ -3,7 +3,6 @@ number: 12.8
 title: Read the whole report: // SOC 1 beside SOC 2
 subtitle: Five sections, and where to look for what
 bear: graduate
-question: MCQ-ISC-00817
 links: Reporting on SOC Engagements: the chapter, a simulation on reading a vendor's report, and practice questions
 ---
 
@@ -135,28 +134,6 @@ image sql-table-join 1:1 w=340
 ```
 
 So here's how to read either one. [r1] In the auditor's report, look for the period, what's left out, and the words "except for." [r2] Management signs for the same points. [r3] In the description, find what you have to do. [r4] Read every exception, even if the opinion's clean. [r5] And take the last section for what it is, which is management talking.
-
-## One from the book (question)
-
-Here's one from the chapters. This time it's Kingfisher, and it has two reports on the software that it uses for its accounting. Three of the four choices are in both of them, so find the one that isn't. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Cross off what's in both of them
-[left 38]
-note @k1 In both ;; @k2 The controls, and who has to do each one
-note @k3 Only in one ;; @k4 The target that a SOC 2 is built around
-image audit 1:1 w=260
-[right]
-answers
-- @ok The principal service commitments and system requirements
-- @x2 The complementary user entity controls ;; There's a list in each one
-- @x3 The controls designed to meet the objectives or criteria ;; Both describe the controls
-- @x4 The subservice organizations used and the CSOCs assumed there ;; Both name them
-```
-
-[k1] Cross off what's in both. [x2] The controls that the customer has to do? You just saw one in each report. [x3] The provider's own controls? Those are in both, too. A {SOC 1|sock one} lines them up with its objectives, and a {SOC 2|sock two} with the criteria. [x4] And the other companies that it uses? [k2] Both descriptions name them, and say what they're counted on to do. [k3] So what's left? A {SOC 1|sock one} is built around control objectives. [k4] A {SOC 2|sock two} is built around what the company promises, and what its system needs to keep those promises. [ok] Those are the service commitments and system requirements, and only the {SOC 2|sock two} has them.
 
 ## Where to go next (outro)
 

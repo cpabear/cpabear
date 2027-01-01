@@ -186,31 +186,6 @@ image loss-inside 1:1 w=360
 
 So when you review one of these, go limit by limit, and look for the number that doesn't belong. [q1] At basis, [q1b] it's a guarantee. [q2] At risk, [q2b] it's a note to the seller. [q3] At passive, [q3b] it's interest and dividends. [q4] And at size, [q4b] it's wages.
 
-## One from the book (question)
-
-Here's one from the book. Riley's $44,000 is already an NOL, so all four limits are behind you. There's one step left. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# 80% of his income, not of his loss
-[left 54]
-table Riley in 2027 | Amount
-- @a1 Taxable income before the NOL | $50,000
-- @a2 80% of it | $40,000
-- @a3 The NOL from 2026 | $44,000
-- (hl@a4) @a4 He deducts | $40,000
-- @a5 Carried to 2028 | $4,000
-[right]
-answers
-- @ok $40,000
-- @x0 $0 ;; Treats it as lost
-- @x1 $35,200 ;; Takes 80% of the loss
-- @x2 $44,000 ;; Skips the 80%
-```
-
-[a1] His taxable income is $50,000, [a2] and 80% of that is $40,000. [a3] He has $44,000 of NOL, and that's more than he can use. [a4] So he deducts [ok] $40,000, [a5] and carries $4,000 to 2028. Now the wrong answers. [x0] Zero says that the loss was gone for good, but it was only put off. [x1] $35,200 takes 80% of the wrong number, the loss. [x2] And $44,000 uses all of it, as if there were no limit.
-
 ## Where to go next (outro)
 
 [links] So a schedule can add up perfectly, and still be wrong at every line. [next] Lyle has a lot of losses waiting now. In the next video, we'll see what sets a loss like that free, and why a sale, a gift, and a death all give you different answers.

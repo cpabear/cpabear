@@ -3,7 +3,6 @@ number: 6.4
 title: What one day of // the cash cycle is worth
 subtitle: The $8,000,000 that Panda cannot touch
 bear: hourglass
-question: MCQ-BAR-00364
 links: Working Capital Management: the chapter, its practice questions, and a simulation
 ---
 
@@ -176,30 +175,6 @@ recap
 ```
 
 So, let's put it together. [r1] A day of receivables [r1b] is worth a day of sales. [r2] A day of inventory [r2b] is worth a day of cost. [r3] So is a day of payables, [r3b] but that one works in your favor, so you subtract it. [r4] And if a company borrows more of it short term, [r4b] it usually earns more, and it has more to worry about.
-
-## One from the book (question)
-
-Now one from the book. Kodiak Partners has sales, cost of goods sold, and three balances. Before you divide anything, work out what one day is worth. You'll need two of those. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Two kinds of days, and then one cycle
-[left 56]
-table Balance ÷ one day | Days
-- @a Receivables ;; $3,200,000 ÷ $80,000 | @a2 40
-- @b Inventory ;; $4,800,000 ÷ $60,000 | @b2 80
-- @c Payables ;; $2,100,000 ÷ $60,000 | @c2 (35)
-- (total) @d Cash conversion cycle | 85
-[right]
-answers
-- @x1 74 days ;; All three at a day of sales
-- @ok 85 days
-- @x2 98 days ;; Receivables at a day of cost
-- @x3 120 days ;; Forgets the payables
-```
-
-[a] Kodiak's sales are $80,000 a day, and receivables go with sales. [a2] That's 40 days. [b] Cost of goods sold is $60,000 a day, so inventory is [b2] 80 days. [c] Payables go with cost, too, [c2] and that's 35. [d] 40 plus 80, minus 35, [ok] is 85 days. [x1] If you got 74, you used sales for everything. [x2] 98 is what you get if you divide the receivables by cost. [x3] And 120 is the operating cycle. That's the whole trip, before you take out the days that the supplier paid for.
 
 ## Where to go next (outro)
 

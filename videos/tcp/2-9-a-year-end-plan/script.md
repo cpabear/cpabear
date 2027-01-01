@@ -191,30 +191,6 @@ image bank 1:1 w=360
 
 Here's how you do it. [r1] Project both years, [r1b] and mark the guesses. [r2] Find out what the next dollar costs [r2b] in each one. [r3] Try one idea at a time, [r3b] and fill in every line, for both years. [r4] Then run them together, [r4b] and don't just add up the savings. [r5] And ask what could go wrong, [r5b] before anybody signs anything.
 
-## One from the book (question)
-
-This question goes back to the first step. Riley's CPA has four numbers to put in a projection. Which one's the guess? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Three are already set, and one is a guess
-[left 42]
-table Riley's item | Known now?
-- @b The bonus | Yes
-- @r The RMD | Yes
-- @g The land sale | Yes
-- @k The K-1 | ==@k+1 No==
-[right]
-answers
-- @ok Riley's partnership income...
-- @x1 A $10,000 bonus... ;; Set by contract
-- @x2 The required... ;; Set by last year's balance
-- @x3 The gain on a land sale... ;; Price and date are set
-```
-
-Ask the same thing about each one: do we already know the number? [b] [x1] The bonus is in Riley's contract, and there's a date. [r] [x2] The required withdrawal comes from last year's balance in the IRA, so you can work it out today. [g] [x3] The land has a price, and a closing date. [k] But the partnership won't send its K-1 until March. [ok] So that's the guess. You'd start with last year's K-1, ask Riley how this year went, and put a mark next to it.
-
 ## Where to go next (outro)
 
 [links] [next] That's year-end planning. Next, say you own part of a business. You put in some money, it borrowed more, and now there's a big loss. How much could you really lose? We'll see in the next video. [date] Enjoy the rest of your day.

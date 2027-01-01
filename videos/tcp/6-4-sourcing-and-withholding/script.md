@@ -178,30 +178,6 @@ image ledger 1:1 w=360
 
 So find the source first. [r1] [r1b] For work, rent, and royalties, it's where the work is done, or where the thing is used. [r2] [r2b] For interest and dividends, look at who pays. [r3] [r3b] For goods, it's where you made them, or where title passes if you only bought them. Then the tax. [r4] [r4b] With no business here, it's 30% of the whole amount. [r5] [r5b] With one, it's 21% after costs, and then 30% of what isn't put back.
 
-## One from the book (question)
-
-Here's one from the book. Bear Co. is a U.S. company, and it has four kinds of income. Every choice mentions another country somewhere, and only one of them is really foreign. So don't go by the country. Go by the one fact that counts. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only the patent is really abroad
-[left 42]
-table tight Look at | Place
-- @a1 Where it's used | ==@a1+1 Canada==
-- @a2 Who pays interest | The U.S.
-- @a3 Where they work | Ohio
-- @a4 Who pays dividends | The U.S.
-[right]
-answers
-- @ok Royalties from a Canadian company for a patent used only in Canada
-- @x1 Interest on a U.S. corporation's bonds held by Bear Co.'s London office
-- @x2 Fees for engineering work done in Ohio for a customer in Germany
-- @x3 Dividends from a U.S. company that earns all of its income in Mexico
-```
-
-[a1] The royalties are for a patent, so ask where it's used. It's used only in Canada. [ok] So that's the foreign one. [a2] The interest is paid by a U.S. company. [x1] Bear Co. keeps the bonds in London, but that doesn't change who pays. [a3] The engineers did the work in Ohio. [x2] The customer in Germany just gets the bill. [a4] And the dividends come from a U.S. company. [x3] It makes all of its money in Mexico, and that's the tempting part. But for dividends, you only ask where the payer was formed.
-
 ## Where to go next (outro)
 
 [links] So with any payment that crosses a border, find the one fact that counts, and don't let the other country in the story distract you. [next] In the next video, we go the other way. Koala wants to open some shops in Japan, and it has to choose between a branch and a separate company.

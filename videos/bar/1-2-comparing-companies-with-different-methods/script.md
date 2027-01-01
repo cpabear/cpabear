@@ -3,7 +3,6 @@ number: 1.2
 title: A fair comparison: // LIFO and FIFO, // leased and owned
 subtitle: Two companies that only look different
 bear: high-five
-question: MCQ-BAR-00010
 ---
 
 ## Two lumber yards (hook)
@@ -134,31 +133,6 @@ recap
 ```
 
 Here's the part to remember. When prices are rising, a LIFO company has [r1] a gross margin that looks [r1b] lower, [r2] a turnover that looks [r2b] higher, [r3] and a current ratio that looks [r3b] lower. To fix it, [r4] on the balance sheet, [r4b] add the whole reserve. [r5] In cost of goods sold, [r5b] take off only this year's increase. And if one rents and one owns, add the rent back.
-
-## One from the book (question)
-
-Now try one from the book. It has two companies that are identical, except that Polar uses LIFO and its competitor uses FIFO. There are no numbers. You need the direction of two ratios, in the right order. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Ask what LIFO does to each half
-[left 50]
-table tight Under LIFO, with rising prices
-- @t1 Cost of goods sold | @t1b Higher
-- @t2 Inventory | @t2b Lower
-- (total) @t3 Turnover: cost ÷ inventory | @t3b Higher
-- @t4 Current assets | @t4b Lower
-- (total) @t5 Current ratio | @t5b Lower
-[right]
-answers
-- @x1 Higher; higher ;; Less inventory means fewer current assets
-- @ok Higher; lower
-- @x3 Lower; higher ;; Both are backward
-- @x4 Lower; lower ;; Turnover gets a big top and a small bottom
-```
-
-Take each ratio apart. Turnover is cost of goods sold, divided by inventory. [t1] Under LIFO, the newest costs go to cost of goods sold, [t1b] so the top is higher. [t2] The oldest costs stay in inventory, [t2b] so the bottom is lower. [t3] Both of those push turnover [t3b] up. [t4] Now, inventory is a current asset, so current assets [t4b] are lower, and the bills are the same. [t5] So the current ratio [t5b] is lower. [ok] Higher, then lower. [x1] If you said higher for both, you forgot that the smaller inventory also makes current assets smaller. [x3] Lower and then higher has both of them backward. [x4] And if you said lower for both, you had the current ratio, but not the turnover.
 
 ## Where to go next (outro)
 

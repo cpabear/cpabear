@@ -130,30 +130,6 @@ image tax-return 1:1 w=360
 
 So when a child has investment income, take it in this order. [r1] [r1b] Check the age on December 31. [r2] [r2b] Set the wages aside, because they get the child's own rates. [r3] [r3b] Then the first $1,350 is free, [r4] [r4b] the next $1,350 is at the child's rate, [r5] [r5b] and the rest is at the parent's. Those are the 2026 amounts. For 2027, each layer is $1,400, so the cutoff is $2,800. A question will give you the amount, so what you need to remember is the order.
 
-## One from the book (question)
-
-Try this one from the chapter. It's another parent and child, for 2026, and the interest is a lot smaller. Before you reach for a rate, count how many layers it fills. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The $2,500 never reaches the third layer
-[left 50]
-table $2,500 of interest | Tax
-- @a First $1,350 | $0
-- (hl@b) @b Next $1,150, at 10% | 115
-- @c Above $2,700 | None
-- (total) @d The child's tax | $115
-[right]
-answers
-- @x0 $0 ;; Uses the full $16,100 deduction
-- @ok $115
-- @x250 $250 ;; Leaves out the $1,350
-- @x368 $368 ;; Uses the parent's rate
-```
-
-[a] The first $1,350 is covered. [b] That leaves $1,150, and it all fits in the second layer. So it's taxed at the child's own rate, 10%. [c] Nothing gets past $2,700, so the parent's rate never comes up. [d] [ok] The tax is $115. Now look at the traps. [x0] Zero comes from giving the child the whole standard deduction of a single adult. A dependent with only interest gets just $1,350. [x250] $250 forgets that deduction, and taxes all $2,500. [x368] And $368 is the one that catches people who've just learned about the kiddie tax. It uses the parent's 32%, but there's nothing in the third layer to use it on.
-
 ## Where to go next (outro)
 
 [links] So Nora's gift saves her $810, not $2,000. [next] In the next video, somebody moves overseas for work, and a big part of the salary isn't taxed here at all. But the rest of it gets a surprise.

@@ -3,7 +3,6 @@ number: 13.1
 title: What each service // costs the taxpayer
 subtitle: The statement of activities, from left to right
 bear: coins
-question: MCQ-BAR-01660
 ---
 
 ## Parks or the library? (hook)
@@ -182,31 +181,6 @@ recap
 ```
 
 Let's put it in order. [r1] Expenses come first, [r1b] at their full cost, with depreciation in them. [r2] Charges for services [r2b] go to the service that earned them. [r3] Grants [r3b] go to the service they're restricted to. [r4] What's left is the net expense, [r4b] and general revenues have to cover it. [r5] And taxes, even dedicated ones, [r5b] stay at the foot of the page.
-
-## What does the number mean? (question)
-
-Here's one from the book. The math is already done, so there's nothing to compute. You just have to say what the number means. Look at each choice and ask what would have to be in the number to make it true. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# It is what general revenues must cover
-[left 50]
-table Public safety | Amount
-- @e Expenses | $8,500,000
-- @c Charges for services | (1,200,000)
-- @g Operating grants | (500,000)
-- (total) @n Net expense | $(6,800,000)
-note @tax Sales tax for public safety ;; @tax2 $2,000,000 of general revenue
-[right]
-answers
-- @ok The cost of public safety that general revenues must cover
-- @x1 Public safety's expenses less every revenue dedicated to it ;; A dedicated tax is still a general revenue
-- @x2 The cash public safety spent in excess of its fees and grants ;; Expenses include depreciation and accruals
-- @x3 The amount by which public safety's spending exceeded budget ;; Nothing here is compared with the budget
-```
-
-[e] The expenses were $8.5 million. [c] The charges came off, [g] and so did the grants, [n] and that left $6.8 million. [ok] So it's the cost of public safety that general revenues must cover. [x1] The first choice sounds close, but it says every dedicated revenue. [tax] This city has a sales tax that's dedicated to public safety, [tax2] and that $2 million is a general revenue. It isn't in the number. [x2] It isn't cash, either. On full accrual, some of those expenses are depreciation and costs that haven't been paid. [x3] And it isn't about the budget. Nothing here compares what the city spent with what it planned to spend.
 
 ## Next (outro)
 

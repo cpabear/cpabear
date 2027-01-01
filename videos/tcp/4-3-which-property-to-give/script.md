@@ -132,30 +132,6 @@ image roth-trad-buckets 1:1 w=360
 
 So here's how to choose. [r1] If there's no estate tax to save, [r1b] keep what's gone up. [r2] If there is, look for something that'll grow a lot, and hasn't gained much yet. [r2b] That's the one to give. [r3] If most of the gain has already happened, [r3b] it's better to hold on to it. [r4] And if it's worth less than its basis, [r4b] sell it first.
 
-## One from the book (question)
-
-Try this one from the chapter. Jordan has a big estate, and four things to choose from. They're all worth the same today. So for each one, work out how much it'll grow, and look at the basis. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The Polar stock takes out $600,000 of growth
-[left 48]
-table Asset | Growth | Gain in it
-- @b Treasury bonds | $0 | $0
-- @k Kodiak stock | 60,000 | (100,000)
-- @f Farmland | 240,000 | 500,000
-- (hl@p) @p Polar stock | 600,000 | 50,000
-[right]
-answers
-- @xb Treasury bonds with... ;; No growth to move
-- @xk Kodiak Corp. stock with... ;; Sell it, and deduct the loss
-- @xf Farmland with... ;; Less growth, and a big gain
-- @ok Polar Inc. stock with...
-```
-
-[b] [xb] The bonds won't grow, so a gift takes out nothing but today's value. [k] [xk] The Kodiak stock is worth less than its basis. Jordan should sell it, and take the loss. [f] The farmland will grow by $240,000, and that's something. [xf] But there's a $500,000 gain in it already, and a gift would keep it alive. [p] The Polar stock should double, so that's $600,000 of growth, and there's only $50,000 of gain so far. [ok] It wins both ways. At 40%, that growth could save $240,000 of estate tax.
-
 ## Where to go next (outro)
 
 [links] So don't ask only what it's worth. Ask where it's going, and what it cost. [next] In the next video, we'll leave the estate alone, and look at Ada's own retirement. She can pay the tax now, or pay it later, and we'll see which one leaves her with more. [date] Before then, close your eyes and list today's main points.

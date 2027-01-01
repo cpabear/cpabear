@@ -3,7 +3,6 @@ number: 9.3
 title: Buying 80 percent, // and buying in steps
 subtitle: The buyer, the other owners, and a stake from years ago
 bear: high-five
-question: MCQ-BAR-00616
 ---
 
 ## A bargain, or not? (hook)
@@ -156,30 +155,7 @@ recap
 - @r5 Goodwill | @r5b All of the owners, less the net assets
 ```
 
-Before the question, here's the short version. [r1] The net assets go in [r1b] at 100%. [r2] The other owners go in [r2b] at what their own shares are worth. [r3] If you already had some, [r3b] those go in at today's value, [r4] and the change [r4b] goes to income. [r5] Then goodwill [r5b] is all of the owners together, less the net assets.
-
-## One from the book (question)
-
-In this question, Polar buys 75% of Kodiak. But read the end carefully, because it doesn't ask for all of the goodwill. It only wants the part that belongs to the other owners. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Do the other owners by themselves
-[left 54]
-table The other 25% | Amount
-- @w1 25,000 shares at $14 | $350,000
-- @w2 25% of $1,240,000 | (310,000)
-- (total) @w3 Their goodwill | $40,000
-[right]
-answers
-- @x1 $0 ;; Leaves out their goodwill
-- @ok $40,000
-- @x2 $77,500 ;; 25% of all the goodwill
-- @x3 $90,000 ;; Uses Polar's $16
-```
-
-Look only at the other owners. [w1] They have 25,000 shares, and those trade at $14, so they're worth $350,000. [w2] Their share of the net assets is 25% of $1,240,000. That's $310,000. [w3] So their goodwill is $40,000, [ok] and that's the answer. [x1] If you said zero, that's what you'd get if you valued them at just their share of the net assets. International rules allow that. U.S. GAAP doesn't. [x2] $77,500 is 25% of all the goodwill, but it doesn't split that way. [x3] And $90,000 uses the $16 that Polar paid. That's a price for control, and these owners don't have it.
+Here's the short version. [r1] The net assets go in [r1b] at 100%. [r2] The other owners go in [r2b] at what their own shares are worth. [r3] If you already had some, [r3b] those go in at today's value, [r4] and the change [r4b] goes to income. [r5] Then goodwill [r5b] is all of the owners together, less the net assets.
 
 ## Where to go next (outro)
 

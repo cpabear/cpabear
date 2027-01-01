@@ -3,7 +3,6 @@ number: 1.3
 title: Before you move: // deployment models and // who governs the cloud
 subtitle: Whose building it is, and five questions to ask before you're in it
 bear: globe
-question: MCQ-ISC-00011
 years: as recorded
 ---
 
@@ -153,29 +152,6 @@ image cloud-desk 1:1 w=360
 ```
 
 So here are the words again. [r1] Public means that anybody can rent there. [r2] Private means one company. [r3] Community means a group with the same rules. [r4] Hybrid is a mix of public and private. [r5] And multi-cloud is two or more providers. And whichever it is, somebody asked the five questions first.
-
-## One from the book (question)
-
-Here's one from the chapter. Kodiak Corp. has three systems, and each one's with a different provider. The question tells you what Kodiak has, and it also tells you what it doesn't have. Use both. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Count the kinds, then count the providers
-[left 48]
-table tight Kodiak's system | <Provider | <Kind
-- @t1 General ledger | <First | <Public
-- @t2 Document archive | <Second | <Public
-- @t3 Payroll | <Third | <Public
-[right]
-answers
-- @ok Multi-cloud
-- @x1 Hybrid cloud ;; Nothing is private
-- @x2 Community cloud ;; The neighbors are unrelated
-- @x3 Private cloud ;; Nobody has a building to themselves
-```
-
-Let's put Kodiak on the map. [t1] The ledger's with one public provider. [t2] The archive is with a second. [t3] And payroll is software from a third. So how many kinds of cloud are there? Just one. They're all public. [x1] That's why it isn't hybrid. The question even says that there's no private cloud. How many providers? Three. [ok] So it's multi-cloud. [x2] It isn't a community cloud, because Kodiak's neighbors in those buildings have nothing to do with it. [x3] And it isn't private, because it does have neighbors. If Kodiak added a private cloud tomorrow, and connected it, it'd be both.
 
 ## Where to go next (outro)
 

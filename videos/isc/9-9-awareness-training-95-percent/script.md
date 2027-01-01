@@ -3,7 +3,6 @@ number: 9.9
 title: Is 95 percent of the staff trained?
 subtitle: The report is right, and the answer is still no
 bear: calculator
-question: MCQ-ISC-00507
 links: Security Testing: the chapter, its practice questions, and simulations
 ---
 
@@ -162,28 +161,6 @@ image cicd-release-gate 1:1 w=360
 ```
 
 So you have four tests, and each one tells you something different. [r1] If you want to know whether the course is any good, read it. Is this year's kind of fake email in there? [r2] If you want to know who took it, compare it with a list from HR, and one from procurement. [r3] To see where the process breaks, walk one person through it. [r4] And to see if it changed what people do, follow the clicks and the reports over time.
-
-## One from the book (question)
-
-Here's one from the chapter. Illini Entertainment has a yearly course, and a fake phishing email every quarter. Four tests are on the list, and all of them are worth doing. Look for what management wants to know. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one shows what people do?
-[left 32]
-note @a1 The question ;; Is it changing how people respond?
-note @a2 The evidence ;; What they did, quarter after quarter
-image test-center 1:1 w=260
-[right]
-answers
-- @ok Analyzing the trend in simulation click rates and reporting rates
-- @x1 Inspecting completion records for the most recent annual training cycle ;; Who took it
-- @x2 Inspecting the training materials for coverage of current phishing tactics ;; What it says
-- @x3 Reading the security awareness policy and the annual training schedule ;; What is planned
-```
-
-[a1] Management wants to know if people respond differently. [a2] So you need to see what they did, and see it more than once. [ok] That's the trend in the clicks and the reports. [x1] The completion records tell you who took the course. Somebody can finish it, and click the next day. [x2] The materials tell you what the course says. [x3] And the policy and the schedule tell you what was planned.
 
 ## Where to go next (outro)
 

@@ -327,11 +327,11 @@ that's what insurance is.
 Some companies call that transferring it.
 
 76
-00:03:35,880 --> 00:03:37,038
+00:03:35,880 --> 00:03:37,037
 It can accept what's left,
 
 77
-00:03:37,038 --> 00:03:39,880
+00:03:37,037 --> 00:03:39,880
 if that's no more than the
 board is willing to live with.
 
@@ -419,213 +419,145 @@ Don't ask who it helps.
 Ask who's making the demand.
 
 97
-00:04:21,972 --> 00:04:24,039
+00:04:21,972 --> 00:04:24,037
 Here's what Polar sent to its insurer.
 
 98
-00:04:24,039 --> 00:04:30,019
+00:04:24,037 --> 00:04:30,017
 $250,000 for the investigation, and
 $150,000 for the letters to customers.
 
 99
-00:04:30,019 --> 00:04:33,119
+00:04:30,017 --> 00:04:33,117
 And $800,000 for the
 business that it lost.
 
 100
-00:04:33,119 --> 00:04:35,119
+00:04:33,117 --> 00:04:35,117
 The insurer paid all three.
 
 101
-00:04:35,119 --> 00:04:37,179
+00:04:35,117 --> 00:04:37,177
 Then there's what it cost
 to get the data back.
 
 102
-00:04:37,179 --> 00:04:39,759
+00:04:37,177 --> 00:04:39,757
 Say that's another $400,000.
 
 103
-00:04:39,759 --> 00:04:42,139
+00:04:39,757 --> 00:04:42,137
 The insurer sent that one back.
 
 104
-00:04:42,139 --> 00:04:42,659
+00:04:42,137 --> 00:04:42,657
 Why?
 
 105
-00:04:43,810 --> 00:04:46,939
+00:04:43,808 --> 00:04:46,937
 Because the policy said that Polar
 had to keep offline backups,
 
 106
-00:04:46,939 --> 00:04:48,150
+00:04:46,937 --> 00:04:48,148
 and Polar hadn't.
 
 107
-00:04:48,150 --> 00:04:50,990
+00:04:48,148 --> 00:04:50,988
 So it paid for a policy,
 and it didn't do its half.
 
 108
-00:04:51,190 --> 00:04:53,654
+00:04:51,188 --> 00:04:53,652
 If you're checking a company
 that has one of these,
 
 109
-00:04:53,654 --> 00:04:55,570
+00:04:53,652 --> 00:04:55,568
 read it like a list of controls.
 
 110
-00:04:55,710 --> 00:04:57,070
+00:04:55,708 --> 00:04:57,068
 Does it ask for backups?
 
 111
-00:04:57,070 --> 00:04:58,070
+00:04:57,068 --> 00:04:58,068
 Go and see them.
 
 112
-00:04:58,070 --> 00:04:59,670
+00:04:58,068 --> 00:04:59,668
 Does it want to be told right away?
 
 113
-00:04:59,670 --> 00:05:01,430
+00:04:59,668 --> 00:05:01,428
 See if that's in the response plan.
 
 114
-00:05:01,590 --> 00:05:04,930
+00:05:01,588 --> 00:05:04,928
 And remember that insurance shares
 the bill, and not the blame.
 
 115
-00:05:05,070 --> 00:05:08,030
+00:05:05,068 --> 00:05:08,028
 It's still Polar that has
 to answer to its customers.
 
 116
-00:05:09,611 --> 00:05:10,991
+00:05:09,609 --> 00:05:10,989
 So let's put that together.
 
 117
-00:05:10,991 --> 00:05:13,037
+00:05:10,989 --> 00:05:13,035
 For one breach, take
 what the thing is worth,
 
 118
-00:05:13,037 --> 00:05:14,791
+00:05:13,035 --> 00:05:14,789
 and the share that you'd lose.
 
 119
-00:05:14,791 --> 00:05:17,811
+00:05:14,789 --> 00:05:17,809
 For one year, multiply that
 by how often it happens.
 
 120
-00:05:17,911 --> 00:05:21,511
+00:05:17,909 --> 00:05:21,509
 A control's worth it if it takes
 more off that number than it costs.
 
 121
-00:05:21,511 --> 00:05:24,611
+00:05:21,509 --> 00:05:24,609
 Then in the policy,
 first-party is your own bills,
 
 122
-00:05:24,611 --> 00:05:27,139
+00:05:24,609 --> 00:05:27,137
 and third-party is what
 somebody else wants from you.
 
 123
-00:05:28,689 --> 00:05:30,205
-Here's one from the practice set.
-
-124
-00:05:30,205 --> 00:05:34,625
-Kodiak lost the records of 8,000
-customers, and it's got four bills.
-
-125
-00:05:34,625 --> 00:05:37,065
-For each one, ask who's making the demand.
-
-126
-00:05:37,065 --> 00:05:39,085
-Stop the video here, and work it out.
-
-127
-00:05:47,986 --> 00:05:50,946
-Three of these are things that
-Kodiak decided to pay for,
-
-128
-00:05:50,946 --> 00:05:53,006
-and one is somebody coming after it.
-
-129
-00:05:53,106 --> 00:05:55,706
-Credit monitoring is the
-one that gets people.
-
-130
-00:05:55,706 --> 00:05:58,066
-It's for the customers,
-so it sounds like theirs.
-
-131
-00:05:58,066 --> 00:05:59,426
-But they didn't demand it.
-
-132
-00:05:59,426 --> 00:06:00,686
-Kodiak offered it.
-
-133
-00:06:00,686 --> 00:06:03,466
-The lawyers are giving Kodiak
-advice, because it asked,
-
-134
-00:06:03,466 --> 00:06:05,926
-and Kodiak hired the firm
-that's looking into it.
-
-135
-00:06:06,086 --> 00:06:07,386
-Then there's the regulator.
-
-136
-00:06:07,386 --> 00:06:11,026
-It opened a case against Kodiak,
-and Kodiak has to defend itself.
-
-137
-00:06:11,026 --> 00:06:13,746
-That's a claim from outside,
-so it's third-party.
-
-138
-00:06:15,328 --> 00:06:18,573
+00:05:28,721 --> 00:05:31,966
 So the next time somebody asks for
 money so that nothing happens,
 
-139
-00:06:18,573 --> 00:06:20,448
+124
+00:05:31,966 --> 00:05:33,841
 ask what the nothing is worth.
 
-140
-00:06:20,731 --> 00:06:23,297
+125
+00:05:34,123 --> 00:05:36,689
 In the next video, it's 10
 o'clock on a Monday morning,
 
-141
-00:06:23,297 --> 00:06:25,911
+126
+00:05:36,689 --> 00:05:39,303
 and a hospital finds out
 that it's been robbed.
 
-142
-00:06:25,911 --> 00:06:27,668
+127
+00:05:39,303 --> 00:05:41,061
 From that minute, three clocks start,
 
-143
-00:06:27,668 --> 00:06:29,871
+128
+00:05:41,061 --> 00:05:43,264
 and they don't run out on the same day.

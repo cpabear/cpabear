@@ -168,29 +168,6 @@ image buy-back 1:1 w=360
 
 Here it is on one screen. [r1] A C corporation that pays its profit out is taxed at 21%, [r1b] and then the owner's taxed on what's left. [r2] If it keeps the profit, [r2b] the second tax waits. [r3] A pass-through is taxed once, [r3b] on 80% of the profit, [r4] unless it's a service business and the owner's income is high. [r4b] Then it's all of it. [r5] And when the owner works there, [r5b] an S corporation can cut the payroll tax.
 
-## One from the book (question)
-
-Here's one from the chapter. This owner is Pat, and her rates aren't Tara's. It's a little long, so start at the end, and see which kind of company it is, and what it does with its profit. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Pat's profit is taxed twice
-[left 54]
-table Pat's C corporation | Tax
-- @a1 21% of $300,000 | $63,000
-- @a2 23.8% of $237,000 | 56,406
-- (total) @a3 Total | $119,406
-[right]
-answers
-- @x5 $56,406 ;; Only Pat's tax
-- @x6 $63,000 ;; Only the corporation's tax
-- @x8 $88,800 ;; A pass-through's tax
-- @ok $119,406
-```
-
-It's a C corporation, and it pays everything out. So you need both layers. [a1] The corporation pays 21% of $300,000, and that's $63,000. $237,000 is left, and it all goes to Pat. [a2] She pays 23.8% on that, which is $56,406. [a3] [ok] Add them up, and it's $119,406. Now the wrong answers. [x5] $56,406 is the second tax without the first. [x6] $63,000 is the first without the second, and that's right only if the corporation keeps its profit. [x8] And $88,800 is what Pat would pay with a pass-through. The question gives you the 20% deduction, but a C corporation doesn't get one.
-
 ## Where to go next (outro)
 
 [links] So the next time somebody asks which company pays the least, ask them if the money's coming out. [next] In the next video, Tara puts some land into the boatyard, and there's a mortgage on it. We'll do it twice, as a corporation and as a partnership, and only one of them taxes her. [date] Rest your eyes for a minute first.

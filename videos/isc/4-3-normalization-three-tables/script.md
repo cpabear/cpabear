@@ -3,7 +3,6 @@ number: 4.3
 title: One spreadsheet becomes // three tables: normalization
 subtitle: And then a fourth, so every fact is written down once
 bear: pie
-question: MCQ-ISC-00204
 ---
 
 ## How much can Polar owe? (hook)
@@ -157,31 +156,6 @@ image tracker 1:1 w=360
 ```
 
 There's an old way to remember this, and it sounds like what you'd say in court. Every fact depends on the key, the whole key, and nothing but the key. [n1] For first normal form, there's one value in each box, and a key for each row. [n2] For second, a field needs the whole key, and not just part of it. [n3] And for third, it needs nothing but the key. So go in order, and stop at the first one that fails.
-
-## One from the book (question)
-
-Here's one from the chapter, with a table of employees at Kodiak Corp. Take the steps in order, and see where it breaks. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The department's name goes through its number
-svg h=520
-<g data-at="k1" data-fx="fade"><text x="0" y="50" font-weight="500">First</text><text x="180" y="50">One value in each box</text><text x="760" y="50">Yes</text></g><g data-at="k2" data-fx="fade"><text x="0" y="120" font-weight="500">Second</text><text x="180" y="120">The whole key</text><text x="760" y="120">Yes</text></g><g data-at="k3" data-fx="fade"><text x="0" y="190" font-weight="500">Third</text><text x="180" y="190">Nothing but the key</text></g><g data-at="k5+1" data-fx="fade" data-hide="1"><text x="760" y="190" font-weight="500">No</text></g>
-<g data-at="k3" data-fx="fade"><text x="100" y="400" text-anchor="middle" font-weight="500">EmployeeID</text></g><g data-at="k4" data-fx="fade"><text x="791" y="400" text-anchor="middle" font-weight="500">DepartmentID</text></g><road y="388" from="240" to="634" data-at="k4" /><g data-at="k5" data-fx="fade"><text x="1531" y="400" text-anchor="middle" font-weight="500">DepartmentName</text></g><road y="388" from="948" to="1342" class="green" data-at="k5" />
---- @choices
-# It breaks at the third step
-[left 64]
-answers
-- @x1 None, because DepartmentName is a foreign key and may repeat ;; DepartmentID is the foreign key
-- @x2 First normal form, because DepartmentName repeats on many rows ;; Each box has one value
-- @x3 Second normal form, because DepartmentName depends on part of the key ;; The key has only one part
-- @ok Third normal form, because DepartmentName depends on DepartmentID
-[right]
-image sql-table-join 1:1 w=390
-```
-
-Take them in order. [k1] Does every box have one value? Yes, it says so. That's first. [k2] Does anything depend on part of the key? It can't. The key's one field, so it doesn't have parts. That's second. [k3] Does anything go through a field that isn't the key? [k4] The employee tells you the department's number, [k5] and the number tells you its name. So yes, and that breaks the third one. [choices] [ok] Third normal form is your answer. [x1] The foreign key is the department's number, and not its name. The name just came along with it. [x2] The name is on a lot of rows, but first normal form doesn't look down the rows. It looks inside each box. [x3] And there's no part of a key to depend on, when the key is one field.
 
 ## Where to go next (outro)
 

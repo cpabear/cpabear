@@ -197,30 +197,6 @@ recap
 
 So here's how to check any contract. [k1] Is there a price times a quantity? [k1b] That's the underlying and the notional amount. [k2] Did somebody pay the full price on the first day? [k2b] Then it's not a derivative, however much it moves. [k3] Can it settle net, [k3b] in cash, or in something that's easy to turn into cash? [k4] Will the company use the goods in its own business? [k4b] Then it's excluded. [k5] And look inside ordinary loans, too. [k5b] There are three questions, and then you take it out.
 
-## One from the book (question)
-
-Here's one from the book. Bear has four contracts, and only one of them has to be accounted for as a derivative. Take them one at a time, and look for the test that each one fails. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Three of them fail a test
-[left 46]
-table Contract | It fails on
-- @t1 Note receivable | Paid in full
-- @t2 Shares | Paid in full
-- @t3 Office building | Net settlement
-- (hl@t4+0.8) @t4 Euro forward | Nothing
-[right]
-answers
-- @ok A 90-day forward contract to sell euros ...
-- @x1 A note receivable whose interest resets ... ;; Bear lent the whole amount
-- @x2 A purchase of 10,000 shares ... ;; Their value moves, but Bear paid in full
-- @x3 A contract to buy an office building ... ;; Hard to turn into cash
-```
-
-[t1] With the note receivable, Bear lent the whole amount on the first day. [x1] And interest that follows the market is closely related to a loan, so there's nothing hidden inside, either. [t2] [x2] The shares were paid for in full, too. [t3] The building is the tempting one, since nothing's been paid yet. [x3] But nobody settles a building in cash, and you can't turn one into cash quickly. [t4] That leaves the euros. There's an exchange rate, times a number of euros. Nothing's been paid, and euros are easy to sell. [ok] So it's the forward, and Bear carries it at fair value.
-
 ## Where to go next (outro)
 
 [links] So the next time you see a contract, don't ask if its value moves. Everything's value moves. Ask what was paid, and how it ends. [next] In the next video, we'll take one derivative and one gain, and you'll see that it can end up in four different places.

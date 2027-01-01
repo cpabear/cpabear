@@ -3,7 +3,6 @@ number: 6.1
 title: One risk, from SWOT // to a response
 subtitle: Five answers, and what each one costs
 bear: crystal-ball
-question: MCQ-BAR-00332
 links: Risk Management: the chapter, its practice questions, and a simulation
 ---
 
@@ -217,46 +216,6 @@ recap
 ```
 
 Here's the whole trip. [r1] Find the risk, [r1b] where something inside the company meets something outside. [r2] Rate it [r2b] both ways. [r3] If two of them tie, [r3b] ask how fast each one moves. [r4] Then pick a response. [r4b] Reducing changes how likely it is or how much it hurts, and sharing gives part of the loss to somebody else. [r5] And before you're done, [r5b] check two numbers. What does it cost in all? And what's the most that you could still lose?
-
-## One from the book (question)
-
-Here's one from the book. Grizzly Industries has four risks, and each of them has already been rated both ways. All you have to do is put them on the map, and see which one ends up closest to the top right corner. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The recall is the closest to the corner
-[left 45]
-svg h=540
-<rect x="164" y="56" width="180" height="116" fill="var(--building)" fill-opacity="1" />
-<rect x="350" y="56" width="180" height="116" fill="var(--line)" fill-opacity="1" />
-<rect x="536" y="56" width="180" height="116" fill="var(--ahead)" fill-opacity="1" />
-<rect x="164" y="178" width="180" height="116" fill="var(--track)" fill-opacity="0.6" />
-<rect x="350" y="178" width="180" height="116" fill="var(--building)" fill-opacity="1" />
-<rect x="536" y="178" width="180" height="116" fill="var(--line)" fill-opacity="1" />
-<rect x="164" y="300" width="180" height="116" fill="var(--track)" fill-opacity="0.6" />
-<rect x="350" y="300" width="180" height="116" fill="var(--track)" fill-opacity="0.6" />
-<rect x="536" y="300" width="180" height="116" fill="var(--building)" fill-opacity="1" />
-<text class="ax" x="138" y="127" text-anchor="end">High</text>
-<text class="ax" x="138" y="249" text-anchor="end">Medium</text>
-<text class="ax" x="138" y="371" text-anchor="end">Low</text>
-<text class="ax" x="254" y="466" text-anchor="middle">Low</text>
-<text class="ax" x="440" y="466" text-anchor="middle">Medium</text>
-<text class="ax" x="626" y="466" text-anchor="middle">High</text>
-<text x="0" y="36" font-weight="500">Likelihood</text><text x="440" y="518" text-anchor="middle" font-weight="500">Impact</text>
-<g data-at="a1" data-fx="fade"><circle cx="254" cy="98" r="15" fill="var(--text)" /><text x="254" y="158" text-anchor="middle" class="sm">Strike</text></g>
-<g data-at="a2" data-fx="fade"><circle cx="626" cy="342" r="15" fill="var(--text)" /><text x="626" y="402" text-anchor="middle" class="sm">Flood</text></g>
-<g data-at="a3" data-fx="fade"><circle cx="440" cy="220" r="15" fill="var(--text)" /><text x="440" y="280" text-anchor="middle" class="sm">Key staff</text></g>
-<g data-at="a4" data-fx="fade"><circle cx="626" cy="220" r="15" fill="var(--green)" /><text x="626" y="280" text-anchor="middle" class="sm">Recall</text></g>
-[right]
-answers
-- @x1 A strike at a supplier... ;; Likely, but it hardly matters
-- @x2 A flood at the main plant... ;; Serious, but not likely
-- @ok A product recall...
-- @x3 A departure of key staff... ;; Medium on both
-```
-
-[a1] The strike is very likely, but it wouldn't matter much. It goes in the top left. [a2] The flood is the opposite. It would be terrible, and it probably won't happen, so it's in the bottom right. [a3] Losing key staff is medium and medium, right in the middle. All three of those are risks to monitor. [a4] The recall is medium and high, [ok] and that's the only one here in the significant band. [x1] If you picked the strike, you only looked at how likely it was. [x2] If you picked the flood, you only looked at the impact. [x3] And the key staff would matter less than the recall, with the same odds.
 
 ## Where to go next (outro)
 

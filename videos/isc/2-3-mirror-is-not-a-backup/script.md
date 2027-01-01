@@ -3,7 +3,6 @@ number: 2.3
 title: A mirror // is not a backup
 subtitle: What a live copy can save you from, and what it can't
 bear: painting
-question: MCQ-ISC-00850
 years: as recorded
 ---
 
@@ -163,30 +162,6 @@ image servers 1:1 w=360
 ```
 
 So when something goes wrong, ask what it was. [r1] If you lost the equipment, a live copy gets you running again. [r2] If the data's wrong, a live copy is wrong, too, so you go back to a backup from before. [r3] Keep three copies, on two types of storage, with one somewhere else. [r4] And keep them for longer than it takes to notice.
-
-## One from the book (question)
-
-Here's one from the practice set. Kodiak has both, a mirror 30 miles away and a full backup every night. There are four bad days to choose from, and on one of them, the mirror's all it needs. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Did the bad thing reach the mirror?
-[left 40]
-table What happened | <On the mirror?
-- @n1 Deletion | <Yes
-- @n2 Ransomware | <Yes
-- @n3 Wrong entries | <Yes
-- @n4 Fire | <==@n5 No==
-[right]
-answers
-- @x1 A clerk deletes last month's vendor invoices by mistake
-- @ok A fire destroys the servers in the primary data center
-- @x2 Ransomware encrypts the database files on the primary server
-- @x3 A faulty program change misposts entries for a week
-```
-
-Take them one at a time, and ask if the bad thing got to the mirror. [n1] A clerk deletes the invoices. [x1] That's a change, so it's copied. [n2] Ransomware scrambles the files. [x2] That's copied, too. [n3] A program posts the wrong entries for a week. [x3] The mirror has every one of them. For all three, Kodiak has to go back to a backup from before the trouble started. [n4] Now the fire. It burns the servers in one building, [n5] and the mirror's 30 miles away, with everything up to the last second. [ok] So that's the one. If you picked any of the others, you were trusting the mirror to know which changes were good.
 
 ## Where to go next (outro)
 

@@ -153,29 +153,6 @@ image two-books 1:1 w=360
 
 So the question is always the same: when does the seller's gain count? [r1] [r1b] For land, it's when the land goes outside. [r2] [r2b] For inventory, it's as the goods get to customers. [r3] [r3b] For something you depreciate, it's a little each year. [r4] [r4b] If the buyer or the seller leaves the group, it's right before they go. [r5] [r5b] And the buyer's basis is always just what it paid.
 
-## One from the book (question)
-
-Here's one from the practice set. It's land again, with two other members, and it's still in the group at the end of the year. The question isn't how much. It asks you what the matching rule really changes. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# It only moves the year
-[left 46]
-table Cub Supply's gain | 
-- @a1 How much | $100,000
-- @a2 Is it taxed? | Yes
-- @a3 When | ==@a3+0.8 Not in 2026==
-[right]
-answers
-- @ok The year Cub Supply takes its gain into account
-- @x1 Kodiak Realty's basis in the land ;; It stays at the $250,000 cost
-- @x2 The total gain the group reports on the land over time ;; The same as for one company
-- @x3 Whether Cub Supply's gain is ever taxed ;; It waits, but it doesn't go away
-```
-
-Cub Supply sold land for $250,000, and its basis was $150,000. [a1] So it has a $100,000 gain, and the rule doesn't change that. [a2] It will be taxed. [a3] The only thing that moves is when. [ok] So it's the year that Cub Supply takes its gain into account. [x1] Kodiak Realty's basis is what it paid, $250,000. That choice is thinking of the financial statements. [x2] The total gain over the years is the same as it'd be for one company. [x3] And the gain will be taxed someday. It's only waiting for the land to leave the group, or for somebody to leave it.
-
 ## Where to go next (outro)
 
 [links] So when you see a sale between two members, don't ask how big the gain is. Ask what has gone outside. [next] In the next video, we'll use this rule in a simulation, and take a whole group down to one number, its consolidated taxable income. [date] Get some paper for that one.

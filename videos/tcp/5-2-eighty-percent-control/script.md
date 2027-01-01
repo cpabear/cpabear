@@ -133,35 +133,6 @@ flow
 
 So here's how to work one of these. Go through the owners, one at a time. [a] Did they put in property, in this deal? [a1] If all they put in is work, or nothing at all, leave out their shares. [b] If they had stock before, is it more than a favor? Go by the 10%. [b1] If it's too small, leave out their shares again. [c] Then add up what's left, old and new. Is it at least 80%? [c1] If it isn't, the whole gain is taxed. [d] If it is, it waits. And if somebody was paid in stock, they have ordinary income, whatever the answer is.
 
-## One from the book (question)
-
-Here's one from the chapter. Alex and Blake are starting Grizzly Inc. Alex brings land. Blake brings something else. There are two amounts to find, one for each of them. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Alex is the only one who put in property
-[left 54]
-svg h=250
-<text x="0" y="34" style="font-size:1.22em">Grizzly's shares</text>
-<bar x="0" y="66" width="568" lines="32" class="green" data-at="a" />
-<g data-at="a+0.35"><text x="0" y="192" font-weight="500">Alex: 70%</text><text class="ax" x="0" y="236">For land</text></g>
-<bar x="598" y="66" width="242" lines="14" class="gray" data-at="b" />
-<g data-at="b+0.35"><text x="840" y="192" font-weight="500" text-anchor="end">Blake: 30%</text><text class="ax" x="840" y="236" text-anchor="end">For his work</text></g>
-<g data-at="l"><path d="M671 50V142" stroke="var(--text)" stroke-width="5" stroke-dasharray="12 8" /><text x="671" y="32" text-anchor="middle">80%</text></g>
-table | Taxed on
-- @a1 Alex: $140,000 - $60,000 | $80,000
-- @b1 Blake: the value of his stock | $60,000
-[right]
-answers
-- @x0 $0; $0 ;; Treats all of it as tax-free
-- @x6 $0; $60,000 ;; Counts Blake's shares
-- @x8 $80,000; $0 ;; Forgets that Blake was paid
-- @ok $80,000; $60,000
-```
-
-[a] Alex put in land, so his 70 shares count. [b] Blake got his 30 shares for services, so his don't. [l] That leaves 70%, and it's under the line. [a1] So Alex is taxed on his whole gain, $140,000 less $60,000. That's $80,000. [b1] And Blake was paid in stock, so he has $60,000 of ordinary income. [ok] That's the last one. Now the others. [x0] Two zeros would mean that none of this is taxed, and stock for services always is. [x6] Zero and $60,000 gets Blake right, but it counts his shares toward the 80%. [x8] And $80,000 and zero gets Alex right, and forgets that Blake got paid.
-
 ## Where to go next (outro)
 
 [links] So before Otis gets that extra share, somebody should count. [next] In the next video, a company has made some money, and we'll find out how much of it the tax law thinks it could pay out. It isn't its taxable income. [date] Make a guess before then.

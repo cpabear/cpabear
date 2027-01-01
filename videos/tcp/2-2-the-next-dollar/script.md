@@ -150,31 +150,6 @@ image foreign-tax-baskets 1:1 w=380
 
 So when a client asks what one more dollar will cost, don't just look up the bracket. [a] Do the return twice, once with the extra income, and once without it. [b] Look for the lines that moved. It might be their benefits, a deduction, a credit, or a gain that got pushed up. [c] Then divide the extra tax by the extra income. That's the rate you plan with.
 
-## One from the book (question)
-
-This one's about somebody a lot like Joan. The base amounts are in the question, and so is some bond interest, so be careful with that. How much does the money from the IRA add to the tax? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The money, and the benefits it pulls in
-[left 56]
-text @a $42,000 is already past $34,000
-table Terry, with $5,000 from an IRA | Amount
-- @b The $5,000 itself | $5,000
-- @c 85% of $5,000, in benefits | 4,250
-- (total) @d Added to taxable income | $9,250
-- @e Tax, at 12% | $1,110
-[right]
-answers
-- @x5 $510 ;; Only the benefits
-- @x6 $600 ;; Only the bracket
-- @x9 $900 ;; Uses 50¢, not 85¢
-- @ok $1,110
-```
-
-[a] First, see where Terry is. $28,000 of pension, plus $2,000 of bond interest, plus half of the benefits, is $42,000. That's already past $34,000. So it's 85 cents on the dollar. [b] The $5,000 is taxable, [c] and it pulls in another $4,250 of benefits. [d] That's $9,250, [e] and at 12%, it's [ok] $1,110. [x6] If you got $600, you used the bracket, and stopped there. [x5] $510 is the tax on the benefits, without the money that pulled them in. [x9] And $900 uses 50 cents. That's for somebody between the two lines, and Terry's past them both.
-
 ## Where to go next (outro)
 
 [links] [next] Now you can find what a dollar costs this year. But what would it cost next year? In the next video, we'll draw a line at New Year's Day, and pick a side for each dollar.

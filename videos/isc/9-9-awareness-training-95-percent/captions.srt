@@ -438,12 +438,12 @@ Is this year's kind of
 fake email in there?
 
 99
-00:04:28,354 --> 00:04:31,316
+00:04:28,354 --> 00:04:31,315
 If you want to know who took it,
 compare it with a list from HR,
 
 100
-00:04:31,316 --> 00:04:32,854
+00:04:31,315 --> 00:04:32,854
 and one from procurement.
 
 101
@@ -461,83 +461,23 @@ follow the clicks and
 the reports over time.
 
 104
-00:04:42,664 --> 00:04:43,983
-Here's one from the chapter.
-
-105
-00:04:43,983 --> 00:04:46,175
-Illini Entertainment has a yearly course,
-
-106
-00:04:46,175 --> 00:04:48,663
-and a fake phishing email every quarter.
-
-107
-00:04:48,763 --> 00:04:52,403
-Four tests are on the list, and
-all of them are worth doing.
-
-108
-00:04:52,403 --> 00:04:54,383
-Look for what management wants to know.
-
-109
-00:04:54,383 --> 00:04:56,423
-Stop the video here, and work it out.
-
-110
-00:05:05,312 --> 00:05:08,312
-Management wants to know if
-people respond differently.
-
-111
-00:05:08,312 --> 00:05:11,612
-So you need to see what they
-did, and see it more than once.
-
-112
-00:05:11,772 --> 00:05:14,332
-That's the trend in the
-clicks and the reports.
-
-113
-00:05:14,472 --> 00:05:17,032
-The completion records tell
-you who took the course.
-
-114
-00:05:17,032 --> 00:05:19,512
-Somebody can finish it,
-and click the next day.
-
-115
-00:05:19,512 --> 00:05:21,812
-The materials tell you
-what the course says.
-
-116
-00:05:21,912 --> 00:05:24,972
-And the policy and the schedule
-tell you what was planned.
-
-117
-00:05:26,619 --> 00:05:30,000
+00:04:42,762 --> 00:04:46,143
 So when somebody gives you a
 percentage, ask what's on the bottom,
 
-118
-00:05:30,000 --> 00:05:31,366
+105
+00:04:46,143 --> 00:04:47,510
 and who counted it.
 
-119
-00:05:31,366 --> 00:05:33,126
+106
+00:04:47,510 --> 00:04:49,270
 Now somebody has to tell Polar.
 
-120
-00:05:33,126 --> 00:05:36,888
+107
+00:04:49,270 --> 00:04:53,031
 In the next video, we'll write this
 up as one finding, in five parts,
 
-121
-00:05:36,888 --> 00:05:38,846
+108
+00:04:53,031 --> 00:04:54,990
 and decide how serious it is.

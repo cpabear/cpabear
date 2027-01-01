@@ -145,31 +145,6 @@ image passport 1:1 w=360
 
 So here's how to keep them straight. [r1] The 401(k) [r1b] skips income tax, and that's all. [r2] An HSA that she pays into herself [r2b] is the same. [r3] But run it through her pay, [r3b] and it skips both. [r4] So does a health {FSA|F S A}, [r4b] as long as she spends it. [r5] And so does the one for day care, [r5b] but it uses up the credit. When a question says cafeteria plan, think both taxes.
 
-## One from the book (question)
-
-Try one from the chapter. Sasha puts money in three accounts. There's a health {FSA|F S A} next to an HSA, so it'd have to be the limited kind, but that doesn't change the math. Look carefully at which wages the question asks for. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Medicare wages keep the 401(k) in
-[left 50]
-table Sasha in 2026 | Medicare wages
-- @a Salary | $120,000
-- @b HSA | (4,000)
-- @c Health FSA | (2,000)
-- (hl@d) @d 401(k) | 0
-- (total) @e Medicare wages | $114,000
-[right]
-answers
-- @x94 $94,000 ;; Takes off the 401(k), too
-- @x100 $100,000 ;; Takes off only the 401(k)
-- @ok $114,000
-- @x120 $120,000 ;; Takes off nothing
-```
-
-[a] Start with the $120,000 salary. The question asks for Medicare wages, so take off only what skips payroll tax. [b] That's the $4,000 for the HSA, [c] and the $2,000 for the {FSA|F S A}. Both went through the cafeteria plan. [d] The 401(k) stays in. [e] [ok] So it's $114,000. Now the others. [x94] $94,000 takes off all three. That's a real number, but it's Sasha's wages for income tax. [x100] $100,000 has it backward. It takes off the 401(k), and leaves the other two in. [x120] And $120,000 would be right if none of these plans saved any payroll tax at all.
-
 ## Where to go next (outro)
 
 [links] So the form said pretax three times, and it meant two different things. [next] In the next video, we'll start on year-end planning, with four deductions that only last through 2028. They're for tips, overtime, seniors, and car loans. [date] Sleep on this one first, if it's late.

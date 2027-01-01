@@ -200,29 +200,6 @@ recap
 
 So let's put it together. [r1] [r1b] The parent is a corporation, not a person. [r2] [r2b] Everyone else needs 80% of the votes and 80% of the value, held inside the group. [r3] [r3b] Foreign corporations and S corporations are never in. [r4] [r4b] Form 851 goes in every year, and Form 1122 only once. [r5] [r5b] Each member owes the whole tax. [r6] [r6b] And unless {Section 382|Section three eighty-two} takes over, an old loss only comes off its own company's income.
 
-## One from the book (question)
-
-Here's one from the chapter. It's a parent with two subsidiaries, and it's their first year together. You just have to pick the forms. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The first year needs both
-[left 46]
-table Form | Who it's for
-- @a1 851 | The whole group
-- @a2 1122 | Cub Supply
-- @a3 1122 | Kodiak Realty
-[right]
-answers
-- @ok Form 851, plus Form 1122 for each subsidiary
-- @x1 Form 851 only ;; Leaves out the consents
-- @x2 Form 1122 for each subsidiary only ;; Leaves out the list of members
-- @x3 Form 851, plus Form 1122 for each of the three corporations ;; The parent never signs one
-```
-
-[a1] Form 851 goes with every consolidated return, so it's here. [a2] And it's the first year, so each subsidiary has to consent. That's one Form 1122 for Cub Supply, [a3] and one for Kodiak Realty. [ok] So it's Form 851, plus Form 1122 for each subsidiary. [x1] Form 851 by itself would be right next year, but not this year. [x2] The two consents by themselves leave out the list of members. [x3] And three consents is one too many, because Bear Co. is the parent. It consents when it files the return.
-
 ## Where to go next (outro)
 
 [links] So before you add up anybody's income, draw the chart, and count the shares. [next] In the next video, Koala sells some land to one of its own subsidiaries. There's a gain, and nobody pays tax on it, at least for a while. [date] Take a break first, if you need one.

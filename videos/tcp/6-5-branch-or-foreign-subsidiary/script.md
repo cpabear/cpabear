@@ -161,30 +161,6 @@ image globe 1:1 w=360
 
 So when does it get to the U.S. return? [r1] [r1b] For a branch, it's every year, profit or loss. [r2] [r2b] A subsidiary's loss never does. [r3] [r3b] If the subsidiary is a CFC, most of its profit comes over every year, as Subpart F income or tested income. [r4] [r4b] To see if it's a CFC, count the owners with 10%, and then look for more than half. [r5] [r5b] And a dividend has either been taxed already, or it may get a 100% deduction.
 
-## One from the book (question)
-
-Here's one from the book. There are four foreign companies, and you have to find the one that's a CFC. Take the two steps in order, and be careful with the first one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Throw out the small owners first
-[left 44]
-table tight Owners | Counted
-- @a1 30% and 25% | ==@a1+3 55%==
-- @a2 50% | 50%
-- @a3 44%, 8%, 8% | 44%
-- @a4 Six with 9% each | 0%
-[right]
-answers
-- @ok Bear Co. owns 30%, and a U.S. citizen owns 25%
-- @x1 Bear Co. owns 50%, and foreign persons own the rest ;; It takes more than half
-- @x2 Bear Co. owns 44%, and two U.S. citizens own 8% each ;; The 8% owners don't count
-- @x3 Six U.S. citizens own 9% each ;; Nobody has 10%
-```
-
-[a1] Take 30% and 25% first. Both are over 10%, so both count, and together that's 55%. [ok] It's more than half, so that's the CFC. [a2] With 50%, Bear Co. counts, [x1] but it has exactly half, and you need more than that. [a3] Next, 44% and two people with 8%. It adds up to 60%, and that's the trap. [x2] The two people don't count, so it's only 44%. [a4] And six citizens with 9% each have 54% together. [x3] But nobody has 10%, so there's nobody to count.
-
 ## Where to go next (outro)
 
 [links] So before you ask how much tax there is on a profit made overseas, ask whose profit it is, and when it gets here. [next] In the next video, we'll put the other country's tax back in. When two countries tax the same income, you get a credit, but there's a lid on it. [date] You'll want a calculator for that one.

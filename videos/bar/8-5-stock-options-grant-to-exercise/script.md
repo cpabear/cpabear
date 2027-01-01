@@ -137,30 +137,6 @@ recap
 
 So here's the whole life of an option. [k1] On the grant date, [k1b] measure the fair value, one time. [k2] Over the service period, [k2b] spread that cost. [k3] If somebody leaves early, [k3b] take back what you recorded for them, and stop there. [k4] And when they use the options, [k4b] the cash and the options go into the price of the shares.
 
-## One from the book (question)
-
-Now you try one. Panda has 20,000 options worth $6 each, over four years, and some people leave in Year 2. Watch for one number that you don't need. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Find the total so far, then take off Year 1
-[left 58]
-eq @w0 20,000 - 2,000 **= 18,000 options**
-table Panda's options | Cost
-- @w1 18,000 × $6 × 2/4 | $54,000
-- @w2 Recorded in Year 1 | (30,000)
-- (total) @w3 Year 2 | $24,000
-[right]
-answers
-- @x1 $18,000 ;; Takes back all $12,000
-- @ok $24,000
-- @x2 $27,000 ;; Keeps $3,000 from Year 1
-- @x3 $30,000 ;; Forgets that anyone left
-```
-
-[w0] There are 18,000 options left. [w1] At $6 each, with two years out of four done, the cost so far should be $54,000. [w2] Panda recorded $30,000 in Year 1. [w3] So Year 2 is $24,000. [ok] The number that you didn't need was the 10% that usually leave. Panda counts people as they go, so a guess doesn't matter. [x1] $18,000 takes back the full $12,000 for the people who left, but only $3,000 of that was ever recorded. [x2] $27,000 is right for the people who stayed, and it forgets to take back the $3,000. [x3] And $30,000 acts as if nobody left at all.
-
 ## Where to go next (outro)
 
 [links] So the next time that somebody gives you options, remember that a chance has a price, even on the first day. [next] In the next video, two managers both miss their targets. One of them costs the company nothing, and the other one costs it $27,000.
