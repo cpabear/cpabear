@@ -333,9 +333,8 @@ kbd {
 }
 
 /* Links in chapter text, and on the pages written in Markdown (the license,
-   changelog, terms, and privacy pages), are underlined, so they never depend on color
-   alone (green is also the hue of a right answer). The
-   underline rests in the link accent (half the link color in dark mode)
+   terms, and privacy pages), are underlined, so they never depend on color
+   alone (green is also the hue of a right answer). The underline rests in the link accent (half the link color in dark mode)
    and takes the link's own color on hover. Heading anchors (#) are left
    alone. */
 .markdown a:not(.hash-link),

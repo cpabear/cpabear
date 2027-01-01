@@ -87,10 +87,10 @@ export default function About(): React.JSX.Element {
             commit to a prep package, or beside the one you already have.
           </p>
           <p>
-            The <Link to="/changelog">changelog</Link> lists what is new and which rules have been
-            corrected. If you find a mistake, please{" "}
-            <Link href={`${REPOSITORY}/issues`}>report it on GitHub</Link>. For a
-            question, please include its ID, such as MCQ-FAR-00001.
+            Every change to the site and the book is in the{" "}
+            <Link href={`${REPOSITORY}/commits/main`}>project&apos;s history on GitHub</Link>. If
+            you find a mistake, please <Link href={`${REPOSITORY}/issues`}>report it there</Link>.
+            For a question, please include its ID, such as MCQ-FAR-00001.
           </p>
         </Section>
 

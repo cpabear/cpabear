@@ -1,7 +1,8 @@
-/* The books on /textbook (src/components/SectionIndex lays out the page),
-   bound in the page's own color (--cpab-cover*, in custom.css), so what draws
-   them is the line around the cover, the groove along its spine, and the
-   shadow. Sizes are in em, a twelfth of a book's width. */
+/* The books on /textbook and the other pages with a shelf
+   (src/components/SectionIndex/ShelfItem.tsx), bound in the page's own color
+   (--cpab-cover*, in custom.css), so what draws them is the line around the
+   cover, the groove along its spine, and the shadow. Sizes are in em, a twelfth
+   of a book's width. */
 
 /* The back cover, with the shadow the book casts. */
 .book {
@@ -186,7 +187,8 @@ a:active .leaf:nth-of-type(2) {
   }
 }
 
-@media (max-width: 640px) {
+/* Too small for the name, which goes under the book. */
+@container (max-width: 11rem) {
   .name {
     display: none;
   }

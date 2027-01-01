@@ -11,6 +11,7 @@ import { AnimatedShinyText } from "@site/src/components/magicui/animated-shiny-t
 import HeroMarquee from "@site/src/components/Home/HeroMarquee";
 import HeroInteractive from "@site/src/components/Home/HeroInteractive";
 import SectionsBeam from "@site/src/components/Home/SectionsBeam";
+import Shelves from "@site/src/components/Home/Shelves";
 import StatsBento from "@site/src/components/Home/StatsBento";
 import SimulationPreview from "@site/src/components/Home/SimulationPreview";
 import SqlPreview from "@site/src/components/Home/SqlPreview";
@@ -26,10 +27,11 @@ import {
 import styles from "@site/src/components/Home/styles.module.css";
 
 // The home page, after Dataslope's: two scrolling rows and a question to try
-// from the book, the six exam sections joined to the logo, CPA Bear at a
-// glance, a task-based simulation and a few SQL queries to try, pricing, and
-// questions readers ask. The parts are in src/components/Home, and the Magic UI
-// components they use in src/components/magicui.
+// from the book, the six exam sections joined to the logo, quick links to each
+// one's textbook and practice, CPA Bear at a glance, a task-based simulation
+// and a SQL query to try, pricing, and questions readers ask. The parts are in
+// src/components/Home, and the Magic UI components they use in
+// src/components/magicui.
 
 /** Words underlined in the link color as they come into view, kept on one
  *  line with the punctuation after them. The underline is drawn under the
@@ -127,6 +129,13 @@ export default function Home(): React.JSX.Element {
       <main className={clsx("landing", styles.page)}>
         <Hero />
         <Sections />
+        <section className={styles.section}>
+          <SectionHeading id="shelves" title="Go straight to a section">
+            Open a book to read its chapters, or a clipboard to answer its
+            questions and simulations.
+          </SectionHeading>
+          <Shelves />
+        </section>
         <section className={styles.section}>
           <AnimationPauseGate>
             <BlurFade inView>

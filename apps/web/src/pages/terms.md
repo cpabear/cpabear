@@ -6,7 +6,7 @@ wrapperClassName: mdx-wrapper legal-page
 
 # Terms of Service
 
-Last updated: December 24, 2026
+Last updated: January 1, 2027
 
 These terms are an agreement between you and CPA Bear, the project that runs cpabear.com ("we"). They cover the site, its accounts, and Ask AI. By using CPA Bear, you agree to them. If you do not agree, please do not use it. The [Privacy Policy](/privacy) says what we do with your data.
 
@@ -81,7 +81,7 @@ Some places do not allow some of these limits. Where that is so, they apply only
 
 ## Changes to these terms
 
-We may change these terms. We will change the date at the top and note the change in the [changelog](/changelog), and we will tell account holders about an important change before it takes effect. If you keep using CPA Bear after that, you accept the new terms.
+We may change these terms. We will change the date at the top, and we will tell account holders about an important change before it takes effect. If you keep using CPA Bear after that, you accept the new terms. You can read [every past version](https://github.com/cpabear/cpabear/commits/main/apps/web/src/pages/terms.md) of this page on GitHub.
 
 If a part of these terms cannot be enforced, the rest still applies.
 

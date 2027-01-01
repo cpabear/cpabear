@@ -1,19 +1,20 @@
 import React, { forwardRef, useEffect, useRef, useState } from "react";
 import Link from "@docusaurus/Link";
 import { AnimatedBeam } from "@site/src/components/magicui/animated-beam";
+import { examSection } from "@cpabear/core/sections";
 import { type Section, SECTIONS, useHomeContent, usePalette } from "./shared";
 import styles from "./styles.module.css";
 
-// The six exam sections, each a bear with the section's name, joined to the
-// logo bear by moving beams: the three core sections on the left, the three
-// disciplines on the right. After Dataslope's "Everything runs in your
-// browser" diagram, where the nodes are languages. The bears are 3D renders
-// (static/img/home/sections), each in a pose for its section, and the hub is
-// the logo bear on its broomstick, which bobs gently as it flies. They stand
-// bare, so each beam starts at a small anchor beside its bear and ends beside
-// the hub rather than under them, and a line behind the hub joins the two
-// sides. On phones the six stack in one column, names on the left, with the
-// hub on the right.
+// The six exam sections, each a bear with the section's name that leads to the
+// section's own page (src/components/SectionHome), joined to the logo bear by
+// moving beams: the three core sections on the left, the three disciplines on
+// the right. After Dataslope's "Everything runs in your browser" diagram, where
+// the nodes are languages. The bears are 3D renders (static/img/home/sections),
+// each in a pose for its section, and the hub is the logo bear on its
+// broomstick, which bobs gently as it flies. They stand bare, so each beam
+// starts at a small anchor beside its bear and ends beside the hub rather than
+// under them, and a line behind the hub joins the two sides. On phones the six
+// stack in one column, names on the left, with the hub on the right.
 
 // What each section's bear is doing: FAR writes in a ledger, AUD looks
 // through a magnifying glass, REG holds a gavel, BAR points at a rising bar
@@ -40,7 +41,7 @@ const Node = forwardRef<
   { section: Section; chapters?: number; side: "left" | "right" }
 >(({ section, chapters, side }, ref) => {
   return (
-    <Link to={`/textbook/${section.id}`} className={styles.beamNode} data-side={side}>
+    <Link to={examSection(section.id).home} className={styles.beamNode} data-side={side}>
       <span className={styles.beamBearWrap}>
         <img
           className={styles.beamBear}

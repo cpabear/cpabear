@@ -138,7 +138,7 @@ CPA Bear is written for adults preparing for a professional exam. It is not for 
 
 ## Changes to this policy
 
-When this policy changes, we will change the date at the top and note the change in the [changelog](/changelog). If a change affects what we do with your data in an important way, we will tell account holders before it takes effect. The site's code is public, so you can also read [every past version](https://github.com/cpabear/cpabear/commits/main/src/pages/privacy.md) of this page.
+When this policy changes, we will change the date at the top. If a change affects what we do with your data in an important way, we will tell account holders before it takes effect. The site's code is public, so you can also read [every past version](https://github.com/cpabear/cpabear/commits/main/apps/web/src/pages/privacy.md) of this page.
 
 ## Contact
 

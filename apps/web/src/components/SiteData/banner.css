@@ -199,8 +199,26 @@ body:has([data-auth-page]) .privacy-choices #cc-main .cm-wrapper {
   font-weight: 600;
 }
 
+/* A switch, a little smaller than the library's: 44 by 24 with the ring around
+   it, and a knob of 20 with 2px of the track on every side. */
+.privacy-choices #cc-main :is(.section__toggle-wrapper, .section__toggle, .toggle__icon, .toggle__label) {
+  width: 42px;
+  height: 22px;
+}
+
 .privacy-choices #cc-main .section__toggle-wrapper {
-  right: 0;
+  right: 1px;
+}
+
+.privacy-choices #cc-main .toggle__icon-circle {
+  top: 1px;
+  left: 1px;
+  width: 20px;
+  height: 20px;
+}
+
+.privacy-choices #cc-main .section__toggle:checked ~ .toggle__icon .toggle__icon-circle {
+  transform: translateX(20px);
 }
 
 .privacy-choices #cc-main .pm__section-desc-wrapper {
@@ -226,8 +244,31 @@ body:has([data-auth-page]) .privacy-choices #cc-main .cm-wrapper {
   margin: 0 !important;
 }
 
+/* The dialog's buttons fit on one row, icons and all. */
 .privacy-choices #cc-main .pm__btn {
+  display: inline-flex;
+  gap: 0.375rem;
+  align-items: center;
+  justify-content: center;
   margin: 0 !important;
+  padding-inline: 0.75rem;
+}
+
+/* Allow and Decline are equally wide. */
+.privacy-choices #cc-main .pm__btn-group:first-child {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+}
+
+.privacy-choices #cc-main .pm__btn svg {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 /* Saving the switches is the dialog's main button. Allowing or declining both
@@ -272,9 +313,5 @@ body:has([data-auth-page]) .privacy-choices #cc-main .cm-wrapper {
   .privacy-choices #cc-main .pm__btn-group,
   .privacy-choices #cc-main .pm__btn {
     flex: 1 1 100% !important;
-  }
-
-  .privacy-choices #cc-main .pm__btn-group:first-child .pm__btn {
-    flex: 1 1 0 !important;
   }
 }

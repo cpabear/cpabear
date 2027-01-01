@@ -7,8 +7,9 @@ import { ExamLookContext } from "@site/src/components/Practice/settings";
 import { SectionPicker } from "./HeroInteractive";
 import SectionCode from "@site/src/components/SectionCode";
 import { SESSION_PATH } from "@cpabear/core/practice/session";
+import { EXAM_SECTIONS, type ExamSectionId } from "@cpabear/core/sections";
 import { SectionHeading, sectionById, useHomeContent } from "./shared";
-import { SIMULATIONS, type SampleSection } from "./simulations";
+import { SIMULATIONS } from "./simulations";
 import styles from "./styles.module.css";
 
 // A short task-based simulation to try, in place of Dataslope's "Try the
@@ -24,7 +25,7 @@ const ExamShell = lazy(() => import("@site/src/components/Exam/ExamShell"));
 const NEAR = "600px";
 
 /** The sample, as a test of one simulation. */
-function Sample({ section, inView }: { section: SampleSection; inView: boolean }) {
+function Sample({ section, inView }: { section: ExamSectionId; inView: boolean }) {
   const sample = SIMULATIONS[section];
   const exam = useMemo(
     () => ({
@@ -46,7 +47,7 @@ function Sample({ section, inView }: { section: SampleSection; inView: boolean }
 }
 
 /** The window's contents: the exam's screen, or its bands until it has loaded. */
-function Screen({ section }: { section: SampleSection }) {
+function Screen({ section }: { section: ExamSectionId }) {
   const box = useRef<HTMLDivElement>(null);
   const [near, setNear] = useState(false);
   const [inView, setInView] = useState(false);
@@ -83,8 +84,7 @@ function Screen({ section }: { section: SampleSection }) {
 }
 
 export default function SimulationPreview() {
-  const [section, setSection] = useState<SampleSection>("far");
-  const [linkHover, setLinkHover] = useState(false);
+  const [section, setSection] = useState<ExamSectionId>("far");
   const { name } = sectionById(section);
   const { simulations } = useHomeContent().counts;
   const total = Object.values(simulations).reduce((sum, count) => sum + count, 0);
@@ -94,15 +94,15 @@ export default function SimulationPreview() {
       <SectionHeading id="simulations" title="Try a simulation">
         On the exam, a task-based simulation gives you a case with exhibits and
         asks for a response to each part of it. Try a short one for any of the
-        core sections, on a screen laid out like the exam's, then practice with{" "}
-        {total} longer ones across all six.
+        six sections, on a screen laid out like the exam's, then practice with{" "}
+        {total} longer ones.
       </SectionHeading>
 
       <div className={styles.simulationPicker}>
         <SectionPicker
           value={section}
-          onValueChange={(picked) => setSection(picked as SampleSection)}
-          options={["far", "aud", "reg"]}
+          onValueChange={(picked) => setSection(picked as ExamSectionId)}
+          options={EXAM_SECTIONS.map(({ id }) => id)}
         />
       </div>
 
@@ -124,24 +124,13 @@ export default function SimulationPreview() {
         <ShimmerBorder shimmerColor="var(--cpab-link-accent)" shimmerDuration="8s" />
       </div>
 
-      {/* A line from the window down to a dot over the link, which follows
-          the link's color and grows while it is hovered. */}
-      <div className={styles.connector}>
-        <div className={styles.connectorTrack} aria-hidden="true">
-          <span className={styles.connectorLine} data-hover={linkHover || undefined} />
-          <span className={styles.connectorDot} data-hover={linkHover || undefined} />
-        </div>
-        <Link
-          to={`${SESSION_PATH}?from=${section}&type=tbs`}
-          className={styles.connectorLink}
-          onMouseEnter={() => setLinkHover(true)}
-          onMouseLeave={() => setLinkHover(false)}
-        >
+      <div className={styles.more}>
+        <Link to={`${SESSION_PATH}?from=${section}&type=tbs`} className={styles.moreLink}>
           <ClipboardList size={18} aria-hidden="true" />
           <span>
             Practice {simulations[section]} <SectionCode>{section.toUpperCase()}</SectionCode> simulations
           </span>
-          <ArrowRight size={18} className={styles.connectorArrow} aria-hidden="true" />
+          <ArrowRight size={18} className={styles.moreArrow} aria-hidden="true" />
         </Link>
       </div>
 

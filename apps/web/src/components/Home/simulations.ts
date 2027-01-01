@@ -1,24 +1,26 @@
 // Sample task-based simulations for the home page's preview
-// (SimulationPreview.tsx), one for each core section. They are written like the
+// (SimulationPreview.tsx), one for each exam section. They are written like the
 // ones to practice with (simulations/, and its README), whose checks they pass
 // too (simulations.test.ts beside this file), and shorter, so that one fits the
 // preview without scrolling.
 
 import { cell, exhibit, grid, head, ol, p, picker, table } from "@site/simulations/build";
+import type { ExamSectionId } from "@cpabear/core/sections";
 import type { TbsQuestion } from "@cpabear/core/simulation/types";
-
-export type SampleSection = "far" | "aud" | "reg";
 
 type Sample = TbsQuestion & { title: string };
 
 const lease = picker(["Finance lease", "Operating lease"]);
 const opinion = picker(["Unmodified opinion", "Qualified opinion", "Adverse opinion", "Disclaimer of opinion"]);
 const income = picker(["Included", "Excluded"]);
+const behavior = picker(["Fixed", "Variable", "Mixed"]);
+const control = picker(["Preventive", "Detective", "Corrective"]);
+const gift = picker(["Not taxable", "Partly taxable", "Fully taxable"]);
 
 /** The widths of a sample's two columns, which fit the preview's column. */
 const WIDTHS = [290, 220];
 
-export const SIMULATIONS: Record<SampleSection, Sample> = {
+export const SIMULATIONS: Record<ExamSectionId, Sample> = {
   far: {
     kind: "tbs",
     id: "sample-far",
@@ -223,6 +225,196 @@ export const SIMULATIONS: Record<SampleSection, Sample> = {
         [
           cell("6. Lottery winnings"),
           income("Included", "Gambling and lottery winnings are included in gross income."),
+        ],
+      ]),
+    ],
+  },
+  bar: {
+    kind: "tbs",
+    id: "sample-bar",
+    title: "Cost Behavior",
+    exhibits: [
+      exhibit(
+        "costs",
+        "Monthly Costs",
+        p("Grizzly makes one product, a camp stove. These are its total costs in two months, in dollars."),
+        table(
+          ["Cost", "Description", "March (4,000 stoves)", "April (6,000 stoves)"],
+          [
+            ["1", "Sheet steel", "48,000", "72,000"],
+            ["2", "Factory rent", "20,000", "20,000"],
+            ["3", "Electricity", "9,000", "11,000"],
+            ["4", "Sales commissions", "16,000", "24,000"],
+            ["5", "Equipment maintenance", "7,000", "8,000"],
+            ["6", "Plant manager's salary", "8,500", "8,500"],
+          ],
+          { align: ["center", "left", "right", "right"] },
+        ),
+      ),
+      exhibit(
+        "assumptions",
+        "Assumptions",
+        p(
+          "Both months are within Grizzly's relevant range, where each cost has one pattern and no cost moves in steps.",
+        ),
+        p("Prices, wages, and rates were the same in both months, and Grizzly sold every stove in the month it was made."),
+      ),
+    ],
+    body: [
+      p(
+        "Grizzly Inc. is budgeting from the costs in the exhibits. In column B, select how each total cost behaves as volume changes.",
+      ),
+      grid("costs", WIDTHS, [
+        [head("Cost"), head("Behavior")],
+        [
+          cell("1. Sheet steel"),
+          behavior("Variable", "The cost is $12 a stove in both months, so the total moves in proportion to volume."),
+        ],
+        [cell("2. Factory rent"), behavior("Fixed", "The total is $20,000 at either volume.")],
+        [
+          cell("3. Electricity"),
+          behavior(
+            "Mixed",
+            "The total rises by $2,000 for 2,000 more stoves, or $1 a stove. At 4,000 stoves that explains $4,000 of the $9,000, and the other $5,000 is fixed.",
+          ),
+        ],
+        [
+          cell("4. Sales commissions"),
+          behavior("Variable", "The cost is $4 a stove in both months, so the total moves in proportion to volume."),
+        ],
+        [
+          cell("5. Equipment maintenance"),
+          behavior(
+            "Mixed",
+            "The total rises by $1,000 for 2,000 more stoves, or $0.50 a stove. At 4,000 stoves that explains $2,000 of the $7,000, and the other $5,000 is fixed.",
+          ),
+        ],
+        [cell("6. Plant manager's salary"), behavior("Fixed", "The total is $8,500 at either volume.")],
+      ]),
+    ],
+  },
+  isc: {
+    kind: "tbs",
+    id: "sample-isc",
+    title: "Types of Controls",
+    exhibits: [
+      exhibit(
+        "controls",
+        "Security Controls",
+        ol(
+          "An employee who signs in from outside the office enters a password and a code from a phone app.",
+          "A system compares network traffic with the patterns of known attacks and alerts the security team to a match. It blocks nothing.",
+          "After ransomware encrypts a server, the IT team wipes the server and restores its files from the last clean backup.",
+          "The firewall drops any incoming traffic that is not on a list of approved connections.",
+          "Each month, an analyst compares the active user accounts with the list of current employees and reports any account with no employee.",
+          "When malware reaches a laptop, the security team takes the laptop off the network and removes the malware.",
+        ),
+      ),
+      exhibit(
+        "basis",
+        "Basis for Classification",
+        p(
+          "Panda classifies each control by what the control itself does to a security event, and not by what someone may do later because of it.",
+        ),
+      ),
+    ],
+    body: [
+      p(
+        "Panda Industries is documenting the security controls in the exhibits. In column B, select the type of each control.",
+      ),
+      grid("controls", WIDTHS, [
+        [head("Control"), head("Type")],
+        [
+          cell("1. Password and phone code"),
+          control("Preventive", "A second factor stops someone with a stolen password before they get in."),
+        ],
+        [
+          cell("2. Alerts on attack patterns"),
+          control("Detective", "An intrusion detection system finds a likely attack and alerts people to it, and does not stop it."),
+        ],
+        [
+          cell("3. Restore from backup"),
+          control("Corrective", "Restoring the files brings operations back to normal after the damage is done."),
+        ],
+        [
+          cell("4. Firewall rules"),
+          control("Preventive", "The firewall keeps unapproved traffic from reaching the network at all."),
+        ],
+        [
+          cell("5. Monthly account review"),
+          control("Detective", "The comparison finds accounts that should have been closed already, and removing them is a later step."),
+        ],
+        [
+          cell("6. Infected laptop isolated"),
+          control("Corrective", "Isolating and cleaning the laptop limits the damage of an event that has already happened."),
+        ],
+      ]),
+    ],
+  },
+  tcp: {
+    kind: "tbs",
+    id: "sample-tcp",
+    title: "Taxable Gifts",
+    exhibits: [
+      exhibit(
+        "transfers",
+        "Transfers in 2026",
+        table(
+          ["Item", "Description", "Amount ($)"],
+          [
+            ["1", "Cash to a nephew", "19,000"],
+            ["2", "Tuition for a niece, paid directly to her university", "30,000"],
+            ["3", "Cash to a friend", "25,000"],
+            ["4", "A neighbor's surgery, paid directly to the hospital", "22,000"],
+            ["5", "Cash to a cousin, to pay him back for tuition that he had already paid", "24,000"],
+            [
+              "6",
+              "Cash to an irrevocable trust for a sister, age 40, who has no right to any of it until 2036",
+              "15,000",
+            ],
+          ],
+          { widths: [60, null, 110], align: ["center", "left", "right"] },
+        ),
+      ),
+      exhibit(
+        "background",
+        "Background",
+        p("Rowan is an unmarried U.S. citizen and made no other transfers to these people in 2026."),
+        p("The annual exclusion for 2026 is $19,000 for each donee."),
+      ),
+    ],
+    body: [
+      p(
+        "Rowan made each transfer in the exhibits during 2026. In column B, select how much of it is a taxable gift, before any unified credit.",
+      ),
+      grid("gifts", WIDTHS, [
+        [head("Transfer"), head("Taxable gift")],
+        [cell("1. Cash to a nephew"), gift("Not taxable", "The gift is no more than the $19,000 annual exclusion.")],
+        [
+          cell("2. Niece's tuition"),
+          gift("Not taxable", "Tuition paid directly to a school is not a gift, whatever the amount."),
+        ],
+        [
+          cell("3. Cash to a friend"),
+          gift("Partly taxable", "The gift is $6,000 more than the $19,000 annual exclusion, and the $6,000 is taxable."),
+        ],
+        [
+          cell("4. Neighbor's surgery"),
+          gift("Not taxable", "Medical care paid directly to the provider is not a gift, and the patient need not be a relative."),
+        ],
+        [
+          cell("5. Cousin paid back for tuition"),
+          gift(
+            "Partly taxable",
+            "The money went to the cousin and not to the school, so it is a gift of $24,000. After the $19,000 annual exclusion, $5,000 is taxable.",
+          ),
+        ],
+        [
+          cell("6. Trust for a sister"),
+          gift(
+            "Fully taxable",
+            "The sister has a future interest, which gets no annual exclusion, so all $15,000 is taxable.",
+          ),
         ],
       ]),
     ],

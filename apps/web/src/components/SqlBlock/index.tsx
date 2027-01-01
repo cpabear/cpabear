@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type ReactNode } from "react";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import clsx from "clsx";
 import { Copy, CornerDownLeft, Database as DatabaseIcon, List, LoaderCircle, Play, RotateCcw, Table2, WandSparkles, X } from "lucide-react";
@@ -24,6 +24,10 @@ type Props = {
  *  shows too. Both in milliseconds. */
 const FIRST_WAIT = 600;
 const LATER_WAIT = 200;
+
+/** How many of a result's rows come in one after another. The rest follow
+ *  together, so that a long result does not keep the reader waiting. */
+const ROWS_IN_TURN = 5;
 
 const RESULT = "";
 
@@ -90,6 +94,9 @@ export default function SqlBlock({ db, code, html }: Props): ReactNode {
   const [Editor, setEditor] = useState<typeof EditorType>();
   const [tab, setTab] = useState(before[0]?.name ?? RESULT);
   const [outcome, setOutcome] = useState<Outcome>();
+  /** Whether the run has just finished, until the reader picks a tab, so that
+   *  its rows come in once and not again each time they go back to them. */
+  const [arriving, setArriving] = useState(false);
   const [busy, setBusy] = useState<"starting" | "running">();
   /** The height that the pane keeps, in em, so that nothing under it moves up
    *  when a run brings fewer rows. */
@@ -185,6 +192,7 @@ export default function SqlBlock({ db, code, html }: Props): ReactNode {
     if (mine !== turn.current) return;
     setBusy(undefined);
     setOutcome(next);
+    setArriving(true);
     const touchedFirst = next.tables.find(
       ({ name, rows: now, total }) =>
         !names.has(name) ||
@@ -230,6 +238,7 @@ export default function SqlBlock({ db, code, html }: Props): ReactNode {
 
   const choose = (name: string): void => {
     keepHeight();
+    setArriving(false);
     setTab(name);
   };
   const tabs = [...(hasResult ? [RESULT] : []), ...tables.map(({ name }) => name)];
@@ -330,7 +339,13 @@ export default function SqlBlock({ db, code, html }: Props): ReactNode {
               )}
             </div>
           ) : outcome?.result ? (
-            <ResultGrid key={turn.current} grid={outcome.result} label="Result" foot={foot(outcome.result)} flash />
+            <ResultGrid
+              key={turn.current}
+              grid={outcome.result}
+              label="Result"
+              foot={foot(outcome.result)}
+              arriving={arriving}
+            />
           ) : outcome ? (
             <p className={styles.note}>{didOf(outcome, made, gone)}</p>
           ) : (
@@ -404,22 +419,23 @@ function ResultGrid({
   label,
   foot,
   fresh,
-  flash = false,
+  arriving = false,
 }: {
   grid: Grid;
   label: string;
   foot: string;
   /** Which rows the run added or changed. */
   fresh?: boolean[];
-  /** Whether it came in just now, and says so with a wash of color. */
-  flash?: boolean;
+  /** Whether it came in just now, and shows it by its rows coming in from the
+   *  top down. */
+  arriving?: boolean;
 }): ReactNode {
   const amounts = grid.columns.map((_, i) => {
     const values = grid.rows.map((row) => row[i]).filter((value) => value !== null);
     return values.length > 0 && values.every(isNumber);
   });
   return (
-    <div className={clsx(flash && styles.flash)}>
+    <div>
       <div className={styles.scroll} tabIndex={0} role="region" aria-label={label}>
         <table className={styles.grid}>
           <thead>
@@ -432,9 +448,13 @@ function ResultGrid({
               <th aria-hidden />
             </tr>
           </thead>
-          <tbody>
+          <tbody className={clsx(arriving && styles.arriving)}>
             {grid.rows.map((row, n) => (
-              <tr key={n} data-fresh={fresh?.[n] || undefined}>
+              <tr
+                key={n}
+                data-fresh={fresh?.[n] || undefined}
+                style={arriving ? ({ "--turn": Math.min(n, ROWS_IN_TURN) } as CSSProperties) : undefined}
+              >
                 {row.map((value, i) => (
                   <td key={i} data-amount={amounts[i] || undefined}>
                     {value === null ? <i>NULL</i> : value}

@@ -4,7 +4,7 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 import type { ExamSection, ExamSectionId } from "@cpabear/core/sections";
 import styles from "./clipboard.module.css";
 
-// An exam section on /practice: an answer sheet on a clipboard, with the
+// An exam section's practice: an answer sheet on a clipboard, with the
 // section's bear in front of it. The sheet has bubbles for multiple-choice
 // questions, some of them filled in, and two boxes for a simulation's
 // responses. Under the mouse, or while it has the keyboard's focus or a finger

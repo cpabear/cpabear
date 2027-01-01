@@ -948,6 +948,51 @@
   right: -0.5rem;
 }
 
+/* Quick links: the books, and the clipboards on a shelf under them, six to a
+   shelf, or three to a row on a narrower screen (Shelves.tsx) */
+
+.shelves {
+  display: grid;
+  gap: 3rem;
+  max-width: 72rem;
+  margin: 3.5rem auto 0;
+  padding-inline: 1rem;
+}
+
+.shelfLabel {
+  margin: 0 0 1.25rem;
+  color: var(--land-ink);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem 0.9rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 640px) {
+  .shelves {
+    padding-inline: 1.5rem;
+  }
+
+  .shelf {
+    gap: 2.5rem 2rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .shelf {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 2rem;
+  }
+}
+
 /* The book at a glance, in a bento grid (StatsBento.tsx) */
 
 .bentoWrap {
@@ -1340,7 +1385,8 @@
   margin-inline: auto;
 }
 
-/* 16 by 10, or tall enough on a small screen for the exam's layout there. */
+/* 16 by 10, or tall enough on a small screen for the exam's layout there. Its
+   fill, a step off the page's, shows behind its title bar. */
 .window {
   position: relative;
   display: flex;
@@ -1365,7 +1411,6 @@
   gap: 0.5rem;
   padding: 0.75rem 1rem;
   border-bottom: 1px solid var(--home-hairline);
-  background: var(--cpab-page-background);
 }
 
 .windowDots {
@@ -1441,60 +1486,25 @@
 }
 
 .affiliation {
-  margin: 1.5rem 0 0;
-  color: var(--land-ink-3);
+  margin: 0.875rem 0 0;
+  color: var(--land-ink-4);
   font-size: 0.8125rem;
   text-align: center;
 }
 
-/* A line from the window down to a dot over the link. */
+/* A link under something to try, which leads to more of it. */
 
-.connector {
+.more {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin-top: 0.5rem;
+  justify-content: center;
+  margin-top: 1.75rem;
 }
 
-.connectorTrack {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  height: 6rem;
-}
-
-.connectorLine {
-  width: 1px;
-  height: 3rem;
-  background: var(--land-ink);
-  transition:
-    height 0.2s,
-    background-color 0.2s;
-}
-
-.connectorLine[data-hover] {
-  height: 4rem;
-  background: var(--cpab-link-accent);
-}
-
-.connectorDot {
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 9999px;
-  background: var(--land-ink);
-  transition: background-color 0.2s;
-}
-
-.connectorDot[data-hover] {
-  background: var(--cpab-link-accent);
-}
-
-.connectorLink,
-.connectorLink:hover {
+.moreLink,
+.moreLink:hover {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  margin-top: 0.5rem;
   padding: 0.5rem 1rem;
   border-radius: 0.5rem;
   color: var(--land-ink);
@@ -1505,19 +1515,19 @@
   transition: color 0.2s;
 }
 
-.connectorLink:hover {
+.moreLink:hover {
   color: var(--ifm-color-primary);
 }
 
-.connectorArrow {
+.moreArrow {
   transition: transform 0.2s;
 }
 
-.connectorLink:hover .connectorArrow {
+.moreLink:hover .moreArrow {
   transform: translateX(0.25rem);
 }
 
-/* SQL to run (SqlPreview.tsx): questions at the left, the block at the right,
+/* SQL to run (SqlPreview.tsx): the bear at the left and the block at the right,
    and on a narrow screen one over the other */
 
 .sql {
@@ -1530,61 +1540,13 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 1.5rem;
-}
-
-.sqlSide {
-  display: flex;
-  flex-direction: column;
   align-items: center;
 }
 
 .sqlBear {
   width: 11rem;
   height: auto;
-  margin-bottom: 1.25rem;
-}
-
-.sqlQuestions {
-  width: 100%;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.sqlQuestions li {
-  margin: 0;
-}
-
-.sqlQuestion {
-  width: 100%;
-  padding: 0.5rem 0;
-  border: 0;
-  background: none;
-  color: var(--land-ink-3);
-  font: inherit;
-  font-size: 1.0625rem;
-  font-weight: 500;
-  line-height: 1.5;
-  letter-spacing: -0.01em;
-  text-align: left;
-  cursor: pointer;
-  transition: color 0.2s;
-}
-
-.sqlQuestion:hover {
-  color: var(--land-ink);
-}
-
-.sqlQuestion[aria-pressed="true"] {
-  color: var(--ifm-color-primary);
-  cursor: default;
-}
-
-.sqlNext {
-  margin: 0 0 0.75rem;
-  color: var(--land-ink-2);
-  font-size: 0.9375rem;
-  line-height: 1.6;
+  margin-inline: auto;
 }
 
 /* The block's sizes go by the chapters' text. */
@@ -1597,12 +1559,6 @@
   margin-block: 0;
 }
 
-.sqlMore {
-  display: flex;
-  justify-content: center;
-  margin-top: 2.5rem;
-}
-
 @media (min-width: 640px) {
   .sql {
     padding-inline: 1.5rem;
@@ -1611,28 +1567,12 @@
 
 @media (min-width: 900px) {
   .sqlGrid {
-    grid-template-columns: 19rem minmax(0, 1fr);
+    grid-template-columns: 17rem minmax(0, 1fr);
     gap: 3.5rem;
   }
 
-  .sqlSide {
-    align-items: flex-start;
-  }
-
   .sqlBear {
-    width: 15rem;
-  }
-
-  /* As tall as the longest query makes it, so that nothing under it moves when
-     the reader picks another. */
-  .sqlBlock {
-    min-height: 33.25rem;
-  }
-}
-
-@media (pointer: coarse) {
-  .sqlQuestion {
-    min-height: 2.75rem;
+    width: 100%;
   }
 }
 
@@ -2045,8 +1985,7 @@
   .selectItem,
   .faqPanel,
   .faqChevron,
-  .connectorLine,
-  .connectorArrow {
+  .moreArrow {
     transition: none;
   }
 }

@@ -1,6 +1,6 @@
-/* The clipboards on /practice (src/components/SectionIndex lays out the page),
-   in the neutral colors of the textbook's books. Sizes are in em, a twelfth of
-   a clipboard's width. */
+/* The clipboards on /practice and the other pages with a shelf
+   (src/components/SectionIndex/ShelfItem.tsx), in the neutral colors of the
+   textbook's books. Sizes are in em, a twelfth of a clipboard's width. */
 
 .board {
   --sheet-board: color-mix(in srgb, var(--cpab-cover-shade) 65%, var(--cpab-cover));
@@ -200,8 +200,8 @@ a:active .tick {
   object-fit: contain;
 }
 
-/* The name goes under the clipboard. */
-@media (max-width: 640px) {
+/* Too small for the name, which goes under the clipboard. */
+@container (max-width: 11rem) {
   .name {
     display: none;
   }

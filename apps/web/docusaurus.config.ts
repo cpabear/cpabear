@@ -8,6 +8,7 @@ import bears from "./plugins/bears";
 import bookRefs from "./plugins/book-refs";
 import homeContent from "./plugins/home-content";
 import practicePages from "./plugins/practice-pages";
+import sectionPages from "./plugins/section-pages";
 import flashcards from "./plugins/flashcards";
 import drawings from "./plugins/drawings";
 import figures from "./plugins/figures";
@@ -259,6 +260,8 @@ const config: Config = {
     bookRefs,
     // Real questions and counts from the chapters, for the home page.
     homeContent,
+    // /far to /tcp, each exam section's own page.
+    sectionPages,
     // /practice and /practice/<section>, which the Practice menu opens.
     practicePages,
     // /flashcards, /flashcards/<section>, and /flashcards/study (see
@@ -430,8 +433,9 @@ const config: Config = {
       ],
       hideOnScroll: true,
     },
-    // Three columns (src/theme/Footer/Layout): the 3D logo bear and the
-    // wordmark, then these two link columns.
+    // Three columns (src/theme/Footer/Layout): the 3D logo bear, the wordmark,
+    // and icons for the project's pages elsewhere, such as GitHub, which are
+    // listed there, then these two link columns.
     footer: {
       style: "light",
       logo: {
@@ -456,7 +460,6 @@ const config: Config = {
           title: "Project",
           items: [
             { label: "About", to: "/about" },
-            { label: "Changelog", to: "/changelog" },
             { label: "License", to: "/license" },
             { label: "Terms of Service", to: "/terms" },
             { label: "Privacy Policy", to: "/privacy" },
@@ -465,7 +468,6 @@ const config: Config = {
               html: '<button type="button" class="footer__link-item" data-privacy-choices>Privacy choices</button>',
             },
             { label: "Brand guidelines", to: "/brand" },
-            { label: "GitHub", href: repository },
           ],
         },
       ],

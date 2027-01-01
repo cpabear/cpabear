@@ -1,15 +1,18 @@
 import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
-import { QUERIES, type HomeQuery } from "../src/components/Home/queries";
+import { EXAM_SECTIONS } from "@cpabear/core/sections";
+import { QUERY, type HomeQuery } from "../src/components/Home/query";
 import { linesOf } from "../src/components/SqlBlock/language";
 import { findQuestions, sectionOf } from "./question-ids";
 import { DRAWINGS } from "./remark-drawings";
 
 // What the home page shows of the book, read from the chapters at build time
 // so it never drifts from them: a few real practice questions for the hero's
-// tabs, how many questions, chapters, and journal entries the book has, and
-// the chapters' titles. With them go the SQL queries to try, colored. The home page reads it with usePluginData("home-content").
+// tabs, how many questions, chapters, flashcards, and journal entries the book
+// has, and the chapters' titles. With them goes the SQL query to try, colored.
+// The home page reads it with usePluginData("home-content"), and so do the
+// sections' own pages and /textbook, for the counts.
 
 /** The questions the hero shows. Multiple choice: five per exam section,
  *  easiest first, picked to be approachable for a visitor who has not
@@ -58,6 +61,11 @@ export type HomeContent = {
   counts: {
     chapters: Record<string, number>;
     multipleChoice: number;
+    /** Multiple-choice questions, by exam section: the chapters' own and the
+     *  practice sets'. */
+    questions: Record<string, number>;
+    /** Flashcards, by exam section. */
+    flashcards: Record<string, number>;
     /** Task-based simulations, by exam section. */
     simulations: Record<string, number>;
     problems: number;
@@ -71,22 +79,21 @@ export type HomeContent = {
   /** Every chapter's title, exam section, and URL. */
   chapters: { section: string; title: string; url: string }[];
   /** The SQL to try, with its lines colored, as plugins/remark-sql.ts does for a chapter. */
-  queries: (HomeQuery & { html: string })[];
+  query: HomeQuery & { html: string };
 };
 
-/** How many simulations each folder of simulations/ holds. */
-function countSimulations(dir: string): Record<string, number> {
-  const count = (file: string) => (readFileSync(file, "utf8").match(/^\s*id: "TBS-/gm) ?? []).length;
+/** How often a pattern matches in the files of each exam section's folder. */
+function countIn(dir: string, pattern: RegExp): Record<string, number> {
   return Object.fromEntries(
-    readdirSync(dir, { withFileTypes: true })
-      .filter((entry) => entry.isDirectory())
-      .map(({ name }) => [
-        name,
-        readdirSync(path.join(dir, name)).reduce(
-          (sum, file) => sum + count(path.join(dir, name, file)),
-          0,
-        ),
-      ]),
+    EXAM_SECTIONS.map(({ id }) => [
+      id,
+      readdirSync(path.join(dir, id), { recursive: true, withFileTypes: true })
+        .filter((entry) => entry.isFile())
+        .reduce((sum, { parentPath, name }) => {
+          const text = readFileSync(path.join(parentPath, name), "utf8");
+          return sum + (text.match(pattern) ?? []).length;
+        }, 0),
+    ]),
   );
 }
 
@@ -193,7 +200,10 @@ export default function homeContent(context: LoadContext): Plugin {
         counts: {
           chapters: {},
           multipleChoice: 0,
-          simulations: countSimulations(path.join(context.siteDir, "simulations")),
+          questions: {},
+          // A card of a deck starts with a heading that names it.
+          flashcards: countIn(path.join(context.siteDir, "flashcards"), /^## /gm),
+          simulations: countIn(path.join(context.siteDir, "simulations"), /^\s*id: "TBS-/gm),
           problems: 0,
           exercises: 0,
           journals: 0,
@@ -202,7 +212,12 @@ export default function homeContent(context: LoadContext): Plugin {
         multipleChoice: {},
         problems: {},
         chapters: [],
-        queries: QUERIES.map((query) => ({ ...query, html: linesOf(query.code).join("\n") })),
+        query: { ...QUERY, html: linesOf(QUERY.code).join("\n") },
+      };
+
+      const countQuestion = (section: string) => {
+        result.counts.multipleChoice++;
+        result.counts.questions[section] = (result.counts.questions[section] ?? 0) + 1;
       };
 
       for (const doc of docs) {
@@ -220,7 +235,7 @@ export default function homeContent(context: LoadContext): Plugin {
         result.counts.journals += (text.match(/^```journal\s*$/gm) ?? []).length;
         result.counts.statements += (text.match(/^```statement\s*$/gm) ?? []).length;
         for (const found of findQuestions(lines)) {
-          if (found.kind === "multiple-choice") result.counts.multipleChoice++;
+          if (found.kind === "multiple-choice") countQuestion(section);
           if (found.kind === "problem") result.counts.problems++;
           if (found.kind === "exercise") result.counts.exercises++;
           const want = found.id ? wanted.get(found.id) : undefined;
@@ -250,9 +265,11 @@ export default function homeContent(context: LoadContext): Plugin {
         ?.loadedVersions[0]?.docs;
       for (const doc of sets ?? []) {
         const file = path.join(context.siteDir, doc.source.replace(/^@site\//, ""));
+        const section = sectionOf(path.relative(path.join(context.siteDir, "practice"), file))?.toLowerCase();
+        if (!section) continue;
         const lines = readFileSync(file, "utf8").split("\n");
         for (const found of findQuestions(lines)) {
-          if (found.kind === "multiple-choice") result.counts.multipleChoice++;
+          if (found.kind === "multiple-choice") countQuestion(section);
         }
       }
 

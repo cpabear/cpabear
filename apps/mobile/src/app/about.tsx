@@ -10,7 +10,6 @@ import { GUTTER, TAP, useTheme } from "@/theme";
 
 const LINKS = [
   ["About CPA Bear", "/about"],
-  ["What changed in the book", "/changelog"],
   ["License", "/license"],
   ["Terms of Service", "/terms"],
   ["Privacy Policy", "/privacy"],

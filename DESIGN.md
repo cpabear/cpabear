@@ -108,7 +108,7 @@ The six exam sections have no colors of their own. A section goes by its code, i
 
 #### Book covers
 
-The six books on `/textbook` (`src/components/Bookshelf`) are bound in the page's own color, white in light mode and near-black in dark mode, so a book is drawn by a 1px line around its cover, the groove along its spine, and its shadow. The bear moves down when a name takes three lines, so it always has room above it. Each cover has a pattern of its own (`CoverPattern.tsx`), quiet geometric tiles like the pattern bands', in the ink color: quarter discs for FAR, rings for AUD, half discs for REG, triangles for BAR, arcs for ISC, and leaves for TCP. The pattern also tells the core sections from the disciplines: a core section's shapes are filled, at 5.5% opacity, and a discipline's are 1px outlines, at 13%.
+The six books on `/textbook`, the home page, and the sections' own pages (`src/components/Bookshelf`) are bound in the page's own color, white in light mode and near-black in dark mode, so a book is drawn by a 1px line around its cover, the groove along its spine, and its shadow. The bear moves down when a name takes three lines, so it always has room above it. Each cover has a pattern of its own (`CoverPattern.tsx`), quiet geometric tiles like the pattern bands', in the ink color: quarter discs for FAR, rings for AUD, half discs for REG, triangles for BAR, arcs for ISC, and leaves for TCP. The pattern also tells the core sections from the disciplines: a core section's shapes are filled, at 5.5% opacity, and a discipline's are 1px outlines, at 13%.
 
 | | Light | Dark | Variable |
 |---|---|---|---|
@@ -117,7 +117,7 @@ The six books on `/textbook` (`src/components/Bookshelf`) are bound in the page'
 | Shade (the back cover) | `#e9ebee` | `#2b2c2f` | `--cpab-cover-shade` |
 | Ink | `#1c1e21` | `#f7f7f5` | `--cpab-cover-ink` |
 
-The clipboards on `/practice` (`src/components/Practice/Clipboard.tsx`) share these colors: the sheet takes the cover color inside its edge line, and the lettering the ink. The rest is quieter, so that the lettering and the bear stand out: the board is the shade at 65% over the cover color, the clip a gray of its own (`#d3d7dc`, or `#4b4e53` in dark mode), empty bubbles the ink at 15% (20% in dark mode), filled ones the ink at 20% (28%), and the row numbers the ink at 38% (45%). Marked answers take the right accent with a white check.
+The clipboards on `/practice` and in the same other places (`src/components/Practice/Clipboard.tsx`) share these colors: the sheet takes the cover color inside its edge line, and the lettering the ink. The rest is quieter, so that the lettering and the bear stand out: the board is the shade at 65% over the cover color, the clip a gray of its own (`#d3d7dc`, or `#4b4e53` in dark mode), empty bubbles the ink at 15% (20% in dark mode), filled ones the ink at 20% (28%), and the row numbers the ink at 38% (45%). Marked answers take the right accent with a white check.
 
 #### Diagram fills
 
