@@ -2,6 +2,77 @@
 chapter: isc-sql-queries
 ---
 
+## what-select-does-to-the-table
+title: Reading and changing
+section: what-a-query-is
+
+`SELECT` query: effect on the table it reads
+
+???
+
+**None.** It only reads. The filtering and sorting apply to the result, which is a separate table to look at.
+
+So an auditor can be given `SELECT` access with no risk to the records.
+
+## query-as-evidence
+title: A saved query vs. manual filtering
+section: what-a-query-is
+
+Saved query vs. filtering a spreadsheet by hand: advantage for an auditor
+
+???
+
+The query is a **record of how the list was made**. It can be read, reviewed, and run again with the same logic. Clicks leave no trail.
+
+## select-star
+title: The star in SELECT
+section: choosing-columns
+
+`SELECT *` vs. `SELECT Name, City`
+
+???
+
+- **`SELECT *`:** every column.
+- **`SELECT Name, City`:** those two columns, in that order.
+
+Both return **every row**, unless a `WHERE` leaves some out.
+
+## quotes-in-sql
+title: Single quotes
+section: keeping-some-of-the-rows
+
+`WHERE`: what goes in single quotes?
+
+???
+
+**Text and dates:** `State = 'TX'`, `DueDate >= '2026-12-01'`.
+
+**No quotes** for numbers or the names of columns: `Amount > 10000`. A word without quotes is taken for the name of a column.
+
+## group-by-rows-returned
+title: Size of a grouped result
+section: counting-and-adding-up
+
+`GROUP BY Branch`: how many rows come back?
+
+???
+
+**One for each different branch in the table.** The totals of those rows should add up to the total of the whole table.
+
+A branch with no rows in the table does not appear, not even with a zero.
+
+## error-vs-wrong-answer
+title: What a database checks
+section: errors-and-wrong-answers
+
+Query runs without an error: what does that show?
+
+???
+
+Only that it is **well formed**: the table and the columns exist, and the clauses are in order.
+
+It does not show that the query asks the **right question**. A wrong filter gives a wrong result with no warning.
+
 ## select-query-clauses
 title: Clauses of a query
 section: the-basic-shape

@@ -2,6 +2,288 @@
   "chapter": "isc-sql-queries",
   "cards": [
     {
+      "question": "isc-sql-queries.what-select-does-to-the-table",
+      "hash": "3952a6eb9251",
+      "answers": [
+        {
+          "id": "isc-sql-queries.what-select-does-to-the-table.card-detail.v1",
+          "preset": "card-detail",
+          "text": "It helps to picture two tables. One is the **source**, stored in the database. The other is the **result**, which the query builds from it and shows you. Every clause of a `SELECT` query shapes the result.\n\n- **`WHERE`** leaves rows out of the result. They are still in the source.\n- **`ORDER BY`** arranges the result. The source has no order that a query could disturb.\n- **`SUM` and `GROUP BY`** put totals into the result. They are worked out for the moment and stored nowhere.\n\n**What does change data.** `INSERT` adds rows, `UPDATE` changes them, and `DELETE` removes them. `CREATE`, `ALTER`, and `DROP` change the tables themselves. Each can be allowed or refused to a user separately, so a login may be able to read and nothing more.\n\n**What it is confused with.** People sometimes take a filter for a deletion, because a spreadsheet can blur the two: there, someone may filter a sheet and then delete what is hidden. In a database, those are two different commands.\n\n**What read-only access does not do.** It does not freeze the table. Others can go on adding and changing rows, so the same query may return something else an hour later. And it does not hide anything: a person who can read a payroll table can see every salary in it. Access to read is safe for the records and still needs a reason.",
+          "followups": [
+            "Which command removes rows from a table?",
+            "How do I keep a result for later?",
+            "Why might read-only access still be a risk?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-queries.what-select-does-to-the-table.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s Vendors table has 300 rows. An auditor wants the 12 vendors with no tax ID.\n\n1. **The auditor runs a `SELECT` query** that keeps only rows where the tax ID is missing, sorted by name.\n2. **The result has 12 rows,** in order from A to Z.\n3. **The table still has 300 rows,** in no particular order, and the 12 are among them.\n4. **The auditor closes the window.** The result is gone, and the table has not changed.\n\nNobody at Koala Co. has to restore anything, and the auditor can run the query again at any time.\n\n**Change one fact.** Suppose the person had typed `DELETE FROM Vendors WHERE TaxID IS NULL`. The test is the same, and the command in front of it is not. The 12 vendors would be removed, and the table would have 288 rows. With a login that allows only `SELECT`, the database would refuse, and the table would still have 300.",
+          "followups": [
+            "How would I save the list of 12 vendors?",
+            "Could a deleted row be brought back?",
+            "What does TaxID IS NULL mean?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-queries.what-select-does-to-the-table.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Auditors and analysts need to look at live records without putting them at risk. Because reading and changing are separate commands, a company can allow one and refuse the other.\n\nSuppose Grizzly Inc. gives its outside auditor the same login as its payables manager, because setting up a new one takes a form. The auditor means to list the payments on hold and, in a tool that builds commands from menus, picks the wrong one. The status of 340 payments changes to released.\n\nThat night the system pays them. Among them is $86,000 to a vendor whose invoices were in dispute. The company has lost its hold on the money, and the log says that the auditor released it. The auditor now has to explain a change to the very records under audit.\n\nWith a login that allows `SELECT` and nothing else, the same slip would have ended with a refusal on the screen.\n\nSo two things are worth asking about any request for data: what the person needs to see, and whether the access lets them do more than see it.",
+          "followups": [
+            "What is least privilege?",
+            "How would a log show who changed a record?",
+            "Should developers have read-only access to live data?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        }
+      ],
+      "versions": {
+        "isc-sql-queries.what-select-does-to-the-table.card-detail": 1,
+        "isc-sql-queries.what-select-does-to-the-table.card-example": 1,
+        "isc-sql-queries.what-select-does-to-the-table.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-queries.query-as-evidence",
+      "hash": "66d91e580322",
+      "answers": [
+        {
+          "id": "isc-sql-queries.query-as-evidence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An auditor who relies on a list has to know how it came to be. Two things decide whether it is right: the data underneath, and the steps taken on the data.\n\n**By hand, the steps are lost.** Someone opens an export, hides the small amounts, deletes a few odd rows, and sorts. The finished sheet looks the same whether that was done well or badly. Nobody can repeat it exactly, including the person who did it.\n\n**In a query, the steps are the text.** It says which table was read, which rows were kept, and how any total was worked out. So a second person can:\n\n- **review** it against the purpose;\n- **run** it again on the same data and get the same rows;\n- **reuse** it next period, which makes two periods comparable.\n\n**What a query does not prove.** It does not show that the table is right, since wrong data goes in and comes out unchanged. It does not show that the logic is right either, only what the logic was. And the same query on a different day reads different data, so the date and time belong in the workpapers with it.\n\n**What it is confused with.** A saved result is not a saved query. The list alone, in a file, is no better than the sheet. It is the query beside it that lets someone check.",
+          "followups": [
+            "What should be kept in the workpapers with a query?",
+            "How is the data behind a query tested?",
+            "Can a spreadsheet keep a record of its steps?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-queries.query-as-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s controller needs a list of invoices over $5,000 that are past due.\n\n1. **By hand, in March.** A clerk filters a sheet and sends 48 invoices. In April the clerk is away, and someone else sends 61. Nobody can say whether more invoices are late or the filter was different.\n2. **With a query, in March and April.** The same saved query runs in both months: open invoices, due before the last day of the month, over $5,000. It returns 48 and then 57.\n3. **Compare.** Nine more invoices are late in April, and that is a fact about the customers, since the logic did not change.\n4. **Review.** The controller reads the query once, and the reading covers both months.\n\n**Change one fact.** Suppose that the query said `Amount > 50000` by mistake. It would run every month, return 3 or 4 invoices, and be wrong each time. But anyone who read it would see the extra zero. In the clerk's sheet, the same slip would leave no trace.",
+          "followups": [
+            "How would I find a mistake in a saved query?",
+            "Who should be allowed to change a saved query?",
+            "What if the data changed between two runs?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-queries.query-as-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A list nobody can trace is a list nobody can defend. The question usually comes months later, when the person who made it has forgotten the details or has left.\n\nSuppose Kodiak Co.'s auditor selects payments for testing from a spreadsheet that the payables supervisor filtered. It holds 2,100 payments. The supervisor left out the payments to one vendor, \"because those are handled separately,\" and said so to no one.\n\nThe auditor tests 40 payments and finds nothing wrong. The vendor left out was owned by the supervisor's brother, and $310,000 had gone to it during the year. The auditor's sample could never have reached it, and the workpapers say that it was drawn from all payments.\n\nHad the list come with its query, a line such as `AND VendorID <> 417` would have been there to read. The first question would have been who vendor 417 is.\n\nThat is why reviewers ask for the query, and not only for the file. An exclusion may have a good reason, and the reason can be checked once the exclusion can be seen.",
+          "followups": [
+            "How could the auditor have noticed without the query?",
+            "What does <> mean in a query?",
+            "Should auditors extract the data themselves?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        }
+      ],
+      "versions": {
+        "isc-sql-queries.query-as-evidence.card-detail": 1,
+        "isc-sql-queries.query-as-evidence.card-example": 1,
+        "isc-sql-queries.query-as-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-queries.select-star",
+      "hash": "0b92151d301f",
+      "answers": [
+        {
+          "id": "isc-sql-queries.select-star.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The list after `SELECT` decides the **width** of the result: which facts you see about each row. It has nothing to do with the **length**, which is how many rows there are.\n\n**The star** means every column the table has now. It is handy for a first look at a table you do not know. It also brings columns that nobody asked for, and if someone adds a column next year, the same query will return it too.\n\n**A list of names** returns those columns, in the order written. That may differ from the table's order, so check the headings before you copy the result under an older one.\n\n**Why the rows stay.** Choosing columns is like hiding columns in a spreadsheet. Every row is still there, with fewer facts showing. Two rows may now look the same, because the column that told them apart is hidden. Both are kept, unless the query says `SELECT DISTINCT`.\n\n**What it is confused with.** `COUNT(*)` also has a star, with a different meaning: count the rows. It returns one number and no columns of the table.\n\nFor a review, the columns answer a question of their own: can the person who gets this data do the job with it? A list for testing payments needs the payment's number, or nobody can trace a line back to its record.",
+          "followups": [
+            "When is SELECT * a bad idea?",
+            "What does SELECT DISTINCT change?",
+            "Which clause decides the number of rows?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-queries.select-star.card-example.v1",
+          "preset": "card-example",
+          "text": "Sun Bear Sporting has a Staff table with 80 employees and these columns: StaffID, Name, City, Salary, and BankAccount.\n\n1. **`SELECT * FROM Staff`** returns 80 rows and 5 columns, with everyone's pay and bank account.\n2. **`SELECT Name, City FROM Staff`** returns 80 rows and 2 columns. The names come first, because they are named first.\n3. **Compare.** Both have 80 rows. Only the facts about each person differ.\n\nFor a list of who works where, the second is better. It answers the question and does not hand out salaries.\n\n**Change one fact.** Add a test to the second query: `WHERE City = 'Dallas'`, and suppose that 25 people work there. The result has 25 rows and 2 columns. The list after `SELECT` has not changed, so the columns are the same, and the rows are fewer because of `WHERE`. If two people named Lee Park both work in Dallas, both lines appear and look the same, since StaffID is not shown.",
+          "followups": [
+            "How would I add StaffID to the list?",
+            "What would SELECT City, Name return?",
+            "How do I list each city only once?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-queries.select-star.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taking every column because it is easy can put data where it should not be, and leaving one out can make a list useless.\n\nSuppose an analyst at Panda Industries is asked for a list of employees by city, to plan a move. The analyst runs `SELECT * FROM Staff` and sends the file to an outside mover. Along with 600 names and cities went salaries, home addresses, and Social Security numbers. Nobody had asked for them. The company now has to find out whose information got out, tell them, and answer for it.\n\nThe query had no error, and the rows were the right ones. The star did the harm.\n\nThe opposite slip costs less and happens as easily. An auditor gets 5,000 payments with vendor names and amounts, and no payment numbers. To test one, somebody has to search for it by name and amount, and may pull the wrong one.\n\nA reviewer can ask two questions of the list after `SELECT`. Is there anything here that the reader should not have? And is there enough to trace each line back to its record?",
+          "followups": [
+            "What is data minimization?",
+            "How can a database hide a sensitive column?",
+            "Which column makes a row traceable?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        }
+      ],
+      "versions": {
+        "isc-sql-queries.select-star.card-detail": 1,
+        "isc-sql-queries.select-star.card-example": 1,
+        "isc-sql-queries.select-star.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-queries.quotes-in-sql",
+      "hash": "af471bd8a93e",
+      "answers": [
+        {
+          "id": "isc-sql-queries.quotes-in-sql.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Quotes tell the database whether a word is a **value** or a **name**. It cannot guess, because a word such as Texas could be either.\n\n- **In single quotes, it is a value,** to be compared letter by letter. `'TX'` is the two letters T and X.\n- **With no quotes, it is a name.** The database looks for a column called that, and stops with an error when there is none.\n- **Numbers** have a form of their own, so they need no quotes. Write them plain: `10000`, with no comma and no dollar sign.\n- **Dates** go in quotes, usually as year, month, and day. In that order, the earlier date also comes first when the text is sorted.\n\n**Two mistakes, two results.** Leaving the quotes off a value causes an error, which you will notice. Putting quotes around a column's name, as in `'State' = 'TX'`, compares two words that are never the same. The query runs and returns nothing.\n\n**The value has to match what is stored.** `'Texas'` does not find TX. In many databases, `'tx'` does not either.\n\n**What it is confused with.** Double quotes are not the same. In standard SQL they mark a name, such as a column with a space in it: `\"Due Date\"`.",
+          "followups": [
+            "How do I write text that has an apostrophe in it?",
+            "Why does the order year, month, day matter?",
+            "What happens if a number is put in quotes?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-queries.quotes-in-sql.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners has a Bills table with Vendor, DueDate, and Amount. An analyst wants the bills from Honey Supply due from December 1 on, for more than $5,000.\n\n1. **The vendor is text:** `Vendor = 'Honey Supply'`.\n2. **The date goes in quotes too:** `DueDate >= '2026-12-01'`.\n3. **The amount is a number:** `Amount > 5000`.\n4. **The names Vendor, DueDate, and Amount have no quotes,** since they are columns.\n\nJoined with `AND`, the three tests keep a $6,200 bill due on December 15 and leave out one for $4,000.\n\n**Change one fact.** Suppose the analyst leaves out the quotes around Honey Supply. The database takes Honey for the name of a column, does not know what to make of it, and stops with an error. Now suppose that the quotes are there and the name is typed as 'Honey Supplies'. There is no error and no rows, and it looks as if the vendor had no bills.",
+          "followups": [
+            "How can I search for part of a name?",
+            "What would DueDate > '2026-12-01' leave out?",
+            "How do I check how a vendor's name is stored?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-queries.quotes-in-sql.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A missing quote is a nuisance, because the database refuses the query. A misplaced one is a danger, because the database accepts it and returns nothing.\n\nSuppose Koala Co.'s auditor asks whether any payments went to a vendor called Trail Freight, which is under investigation. An analyst writes `WHERE 'Vendor' = 'Trail Freight'`. The test compares two words, which never match. The result is empty, and the answer goes back: no payments to this vendor.\n\nThere were 14, for $212,000. The auditor closes the matter on the strength of that reply. The payments go on into the next year, and when they come to light, the file shows that someone asked the right question and got a wrong answer.\n\nAn empty result is an answer that needs checking, most of all when it is the answer everyone hoped for. Try the same query on a vendor known to have payments. If that comes back empty too, the trouble is in the query, and not in the facts.",
+          "followups": [
+            "How else can I test a query that returns nothing?",
+            "Would a count of all payments have helped?",
+            "Who should review a query used in an investigation?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        }
+      ],
+      "versions": {
+        "isc-sql-queries.quotes-in-sql.card-detail": 1,
+        "isc-sql-queries.quotes-in-sql.card-example": 1,
+        "isc-sql-queries.quotes-in-sql.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-queries.group-by-rows-returned",
+      "hash": "a9eed45af360",
+      "answers": [
+        {
+          "id": "isc-sql-queries.group-by-rows-returned.card-detail.v1",
+          "preset": "card-detail",
+          "text": "`GROUP BY` turns rows into groups. Each row goes into the group for its value, and the query returns one line for each group. So the number of lines is the number of **different values that were read**, not the number of rows in the table.\n\n**Why the totals must agree.** Every row goes into exactly one group. So the groups, added together, give back the whole. If they come to less than a total taken straight from the table, rows were lost on the way. If they come to more, rows were repeated.\n\n**Why a branch can be missing.** The query builds groups from the rows it finds. A branch with no sales has no rows, so there is nothing to build a group from. A filter has the same effect: if `WHERE` leaves out all of a branch's rows, the branch disappears.\n\n**Rows with no branch.** When the column is empty (NULL), those rows are not dropped. They form a group of their own, with a blank for a name.\n\n**What it is confused with.** `SELECT DISTINCT Branch` also gives one line for each branch, and nothing else. `GROUP BY` is for when you want a count or a sum with it. `ORDER BY Branch` puts the rows in order and keeps every one of them.",
+          "followups": [
+            "How do I show branches with no sales?",
+            "What does HAVING do to the groups?",
+            "How many rows come back when I group by two columns?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-queries.group-by-rows-returned.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has five branches. Its Sales table for one day has these rows:\n\n| Branch | Amount |\n|---|---:|\n| East | 300 |\n| West | 500 |\n| East | 200 |\n| North | 400 |\n\n1. **Find the different branches in the table:** East, West, and North.\n2. **Add up each:** East 300 + 200 = $500, West $500, North $400.\n3. **Count the rows of the result:** **3**, though the company has five branches.\n4. **Check the total:** $500 + $500 + $400 = $1,400, the same as the four sales.\n\nThe two branches with no sales are not shown.\n\n**Change one fact.** Suppose the query adds `WHERE Amount > 400`. Only West's $500 sale passes. East's two sales are 300 and 200, and each is tested alone, before any adding up. The result has **1** row, West with $500, and East is gone, although its total is as high as West's.",
+          "followups": [
+            "How would I keep branches with totals over $400?",
+            "How would I list all five branches?",
+            "What would COUNT(*) show for each branch?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-queries.group-by-rows-returned.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A summary by branch, vendor, or account is often the only page that a manager reads. What is not on it is easy to overlook, because nothing marks the gap.\n\nSuppose Polar Inc.'s controller gets cash receipts by store each week, from a query that groups by store. One week the report has 19 lines. There are 20 stores. The twentieth sent no data, because its register had stopped sending, so the query had no rows for it and made no group.\n\nNobody counts the lines. Five weeks pass, and $140,000 of receipts go unrecorded. In the same weeks the store's manager kept some of the cash, and since no receipts were expected from the report, no one asked.\n\nThe total at the foot of the report agreed with the table every time. That check compares the groups with the table, and the table was what had the hole.\n\nSo a grouped report takes two checks: does it add up to the source, and does it have a line for everything that should be there? The second needs a list of the stores from somewhere else.",
+          "followups": [
+            "Which join would show a store with no receipts?",
+            "What control would catch a register that stops sending?",
+            "How do I count the lines of a grouped result?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        }
+      ],
+      "versions": {
+        "isc-sql-queries.group-by-rows-returned.card-detail": 1,
+        "isc-sql-queries.group-by-rows-returned.card-example": 1,
+        "isc-sql-queries.group-by-rows-returned.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-queries.error-vs-wrong-answer",
+      "hash": "e3c534936618",
+      "answers": [
+        {
+          "id": "isc-sql-queries.error-vs-wrong-answer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A database reads a query the way a clerk follows an order form. It checks that the form is filled in properly, and then delivers what it says.\n\n**What it checks.** The clauses are in the right order, the commas and quotes are in place, and every table and column named exists. If one of these fails, it stops. You get a message and no rows.\n\n**What it cannot check.** It does not know why you are asking. A test for November where you meant December, `>` in place of `>=`, or an old copy of the table are all properly filled in. The query runs, and the result looks like any other.\n\n**So there are two kinds of mistake.** One is loud and harmless, since nobody can use a result that is not there. The other is silent, and it is the one that reaches the report.\n\n**An empty result is not an error.** It may be the truth, or it may mean that the test does not match how the data is stored, such as `'il'` for a column that holds IL.\n\n**What fills the gap** is a person. Read each clause against the purpose, and compare the number of rows and the total with a figure from somewhere else. A result that agrees with an independent figure is worth far more than one that merely appeared.",
+          "followups": [
+            "What kinds of mistakes cause an error?",
+            "Which figure should I compare a result with?",
+            "Does a wrong column name always cause an error?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-queries.error-vs-wrong-answer.card-example.v1",
+          "preset": "card-example",
+          "text": "Sun Bear Sporting wants its December sales. The sales are in a table called Sales, dated December 1 to December 31, and come to $90,000.\n\n1. **First try: `FROM Sale`.** There is no such table, so the database stops with an error. The analyst fixes the name.\n2. **Second try:** `WHERE SaleDate > '2026-12-01' AND SaleDate <= '2026-12-31'`. It runs and returns $86,500.\n3. **Compare.** The ledger shows $90,000 for December. The gap is $3,500.\n4. **Find it.** The sign `>` leaves out December 1, a day with $3,500 of sales. With `>=`, the result is **$90,000**.\n\nThe first mistake took a minute to fix, because the database pointed to it. The second would have gone into the report if nobody had looked at the ledger.\n\n**Change one fact.** Suppose that December 1 had been a Sunday with the store closed, and no sales. The query with `>` would have returned the full $90,000. The mistake would still be there, waiting for a month that starts on a busy day.",
+          "followups": [
+            "Would BETWEEN have included December 1?",
+            "What if sales are stored with a time of day?",
+            "How do I check a query when there is no ledger?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-queries.error-vs-wrong-answer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People trust a result that a computer returned, and more so when it came back quickly and without complaint. That trust is where the harm starts.\n\nSuppose Kodiak Co.'s accountant pulls unpaid invoices at year-end to record the company's debts to vendors. The query tests `Status = 'Open'`. The system also has a status called Held, for invoices awaiting a signature. They are owed all the same. The query runs, returns 312 invoices for $1,900,000, and leaves out 41 for $270,000.\n\nLiabilities and expenses are both too low by $270,000. The bank lends on those statements. When the held invoices are paid in January, the lender asks why they were not there in December.\n\nNothing was broken. The accountant had even said, when asked, that the query \"ran fine.\" It had.\n\nThe better question is what the result was compared with. A list of the different values in Status would have shown Held in a few seconds, and the total would have differed from the vendors' own statements.",
+          "followups": [
+            "How do I list the different values in a column?",
+            "Why are unrecorded liabilities hard to find?",
+            "Should held invoices be recorded at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        }
+      ],
+      "versions": {
+        "isc-sql-queries.error-vs-wrong-answer.card-detail": 1,
+        "isc-sql-queries.error-vs-wrong-answer.card-example": 1,
+        "isc-sql-queries.error-vs-wrong-answer.card-matters": 1
+      }
+    },
+    {
       "question": "isc-sql-queries.select-query-clauses",
       "hash": "4f27f835d743",
       "answers": [

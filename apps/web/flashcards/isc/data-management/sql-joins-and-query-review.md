@@ -2,6 +2,24 @@
 chapter: isc-sql-joins-and-query-review
 ---
 
+## what-on-does
+title: The ON condition
+section: your-first-join
+
+```sql
+FROM Invoices JOIN Vendors
+  ON Invoices.VendorID
+     = Vendors.VendorID
+```
+
+What does `ON` say?
+
+???
+
+**Which rows belong together:** an invoice and the vendor with the same VendorID. It is usually a foreign key matched to the primary key that it points to.
+
+A name such as `Vendors.VendorID` is the table, a period, and the column.
+
 ## inner-join
 title: Inner join
 section: inner-joins

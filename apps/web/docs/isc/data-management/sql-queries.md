@@ -1,6 +1,6 @@
 ---
 uid: isc-sql-queries
-description: "SQL for the CPA exam: SELECT, WHERE, GROUP BY, HAVING, and aggregate functions, with examples. Free ISC chapter with practice questions."
+description: "SQL for the CPA exam, from the very basics: SELECT, WHERE, GROUP BY, and HAVING, with queries you can run. Free ISC chapter with practice questions."
 ---
 
 # SQL Queries
@@ -13,13 +13,17 @@ That is why the ISC blueprint includes this task at the **Application** skill le
 
 <Picture name="sql-table-join" />
 
-This chapter teaches you to read a query the way a reviewer does, starting with queries that read one table. It begins with a small sample database that every example uses, so you can check each result yourself. It then works through the parts of a query in the order they matter: selecting and sorting, filtering with `WHERE`, and summarizing with aggregate functions, and it closes with practice questions. [SQL Joins and Query Review](./sql-joins-and-query-review.md) continues with queries that combine tables, string functions that clean text, and the commands that change data or structure, then brings everything together in a checklist for relevance and completeness with three audit-style worked examples, and ends with the differences between SQL dialects. The database concepts behind both chapters are taught elsewhere: tables, keys, and integrity rules in [Relational Databases](./relational-databases.md), which builds this same sample database and explains its structure, and normalization in [Normalization and Database Review](./normalization-and-database-review.md). Read Relational Databases first if primary and foreign keys are new to you.
+This chapter teaches you to read a query the way a reviewer does, and it assumes that you have never seen one. It begins with a small sample database that every example uses. [SQL from the Beginning](#sql-from-the-beginning) then builds a query one line at a time, and if you already write SQL, you can skip to [Reading a SELECT Query](#reading-a-select-query). From there the chapter works through the parts of a query in the order they matter, each with its traps: selecting and sorting, filtering with `WHERE`, and summarizing with aggregate functions, and it closes with practice questions.
+
+[SQL Joins and Query Review](./sql-joins-and-query-review.md) continues with queries that combine tables, string functions that clean text, and the commands that change data or structure, then brings everything together in a checklist for relevance and completeness with three audit-style worked examples, and ends with the differences between SQL dialects. The database concepts behind both chapters are taught elsewhere: tables, keys, and integrity rules in [Relational Databases](./relational-databases.md), which builds this same sample database and explains its structure, and normalization in [Normalization and Database Review](./normalization-and-database-review.md). You do not need either one first, since the little you have to know about keys is explained here.
+
+The best way to learn SQL is to use it, so the queries with a Run button work. Run one, change something, and run it again. You cannot break anything, because every run starts from a fresh copy of the tables.
 
 ---
 
 ## The Sample Database {/* #the-sample-database */}
 
-**Bear Co.** keeps its customers and sales invoices in two related tables. Every example in this chapter runs against these rows, and every result shown is what the query returns.
+A **database** keeps its data in **tables**, which look like the sheets of a spreadsheet. Each **row** is one thing, such as one customer, and each **column** holds one fact about it, such as the customer's state. **Bear Co.** keeps its customers and its sales invoices in two tables. Nearly every example in this chapter runs against these rows, and every result shown is what the query returns.
 
 **Customers**
 
@@ -46,7 +50,7 @@ This chapter teaches you to read a query the way a reviewer does, starting with 
 
 <Picture name="customer-cards" />
 
-CustomerID is the **primary key** of Customers: it identifies each customer. In Invoices, CustomerID is a **foreign key**: it points to the customer who was billed. Two rows are planted to show how queries go wrong, as real data often does:
+Each customer has a number of its own, which no other customer shares. That makes CustomerID the **primary key** of Customers, the column that tells its rows apart. An invoice does not repeat the customer's name and state. It carries the customer's number, and the number leads to the rest: invoice 5002 is for customer 102, which is Grizzly Inc. In Invoices, CustomerID is a **foreign key**, a column that points to the key of another table. Two rows are planted to show how queries go wrong, as real data often does:
 
 - **Invoice 5007** points to customer 199, who does not exist. The database is not enforcing referential integrity.
 - **Sun Bear Sporting** has no credit limit on file. Its CreditLimit is **NULL**, which means unknown or missing, not zero.
@@ -70,13 +74,436 @@ CustomerID is the primary key of Customers and a foreign key in Invoices, linkin
 
 ---
 
+## SQL from the Beginning {/* #sql-from-the-beginning */}
+
+### What a Query Is {/* #what-a-query-is */}
+
+A **query** is a question, written so that a database can answer it, and **SQL** is the language it is written in. Some people say the letters, S-Q-L, and others say "sequel".
+
+You have probably asked the same kinds of questions of a spreadsheet, with clicks in place of words:
+
+| In a spreadsheet | In SQL |
+|---|---|
+| Open the right sheet | `FROM` |
+| Hide the columns you do not need | `SELECT` |
+| Filter the rows | `WHERE` |
+| Sort | `ORDER BY` |
+| Summarize with a pivot table | `GROUP BY`, with `COUNT` or `SUM` |
+| Look up a value on another sheet | `JOIN`, in [the next chapter](./sql-joins-and-query-review.md) |
+
+Two things are different. First, a query says what you want, not how to get it. There are no steps to program: you describe the result, and the database works out how to find it. Second, a query is text, so it can be saved, reviewed, and run again next month with exactly the same logic. For an auditor, that makes it evidence. Clicks in a spreadsheet leave no record of how a list was made, and a query is that record.
+
+A `SELECT` query also only reads. Its result is a new table for you to look at, and the tables in the database stay as they were. Other commands do change data, and [the next chapter](./sql-joins-and-query-review.md#commands-that-change-data-or-structure) covers them.
+
+<MultipleChoice id="MCQ-ISC-01224">
+
+Grizzly Inc.'s Payments table holds 900 payments. An internal auditor whose access allows only `SELECT` queries runs one that returns the 40 payments over \$25,000, the largest first. What does the Payments table hold after the query runs?
+
+- The 40 payments that the query returned
+  > This treats the filter as a deletion. A filter decides which rows go into the result, and the rows it leaves out are still in the table.
+- The 860 payments that the query left out
+  > This treats the result as rows moved out of the table. The result is a copy of them, and the 40 payments are still in Payments.
+- The same 900, now with the largest first
+  > The sort applies to the result alone. A query that sorts does not rearrange the table it reads.
+- [o] The same 900 payments as before
+  > A `SELECT` query only reads. It builds a result to look at and changes nothing in the tables.
+
+A `SELECT` query reads the table and builds a separate result: here, 40 rows, sorted by amount. Nothing is removed, moved, or reordered in Payments. That is why an auditor is usually given access that allows `SELECT` and nothing else: the auditor can extract any data the audit needs, with no way to change the client's records, by accident or otherwise.
+
+</MultipleChoice>
+
+### Your First Query {/* #your-first-query */}
+
+<Picture name="keyboard" />
+
+The shortest useful query has two parts, and it reads almost like English: show me everything from the Customers table. `SELECT` says which columns you want, and the star means all of them. `FROM` says which table to read. Press Run to see the answer, which is the whole table.
+
+```sql db=bear-sales
+SELECT * FROM Customers
+```
+
+Now change `Customers` to `Invoices` and run it again. Eight invoices come back, with all five of their columns. That is how everyone works with SQL, beginner or expert: write a little, run it, look at what came back, and change it. If you get lost, Reset brings the first version back.
+
+### Choosing Columns {/* #choosing-columns */}
+
+Most questions need only a few of the columns. Name the ones you want, with a comma between them:
+
+```sql db=bear-sales
+SELECT CustomerName, State
+FROM Customers
+```
+
+| CustomerName | State |
+|---|---|
+| Polar Inc. | IL |
+| Grizzly Inc. | NY |
+| Panda Industries | CA |
+| Kodiak Partners | IL |
+| Sun Bear Sporting | TX |
+
+The columns come back in the order you name them. All five customers are still there, because choosing columns never drops a row. The query is on two lines now, which makes no difference to the database: a new line for each part only makes it easier to read.
+
+<MultipleChoice id="MCQ-ISC-01225">
+
+Kodiak Corp.'s Vendors table has 200 vendors and six columns: VendorID, VendorName, City, State, TaxID, and Terms. An analyst runs this query:
+
+```sql
+SELECT VendorName, State
+FROM Vendors
+```
+
+How many rows and how many columns does the result have, respectively?
+
+- 2; 6
+  > This takes the two names after `SELECT` for rows. They are columns, and the query has nothing that would leave out a row.
+- 2; 200
+  > The two numbers are right and the wrong way around. Each vendor is a row, and each name after `SELECT` is a column.
+- [o] 200; 2
+  > `SELECT` names two columns, and with no `WHERE` every vendor's row comes back.
+- 200; 6
+  > This is the whole table, which `SELECT *` would return. Naming two columns leaves the other four out.
+
+`SELECT` decides the columns of a result, and `WHERE` decides its rows. This query names two columns and has no `WHERE`, so it returns two columns for each of the 200 vendors. If two vendors share a name and a state, both rows come back: a query keeps repeated rows unless it is told to drop them.
+
+</MultipleChoice>
+
+### Keeping Some of the Rows {/* #keeping-some-of-the-rows */}
+
+`WHERE` adds a test. The database puts the test to each row, one at a time, and keeps only the rows that pass:
+
+```sql db=bear-sales
+SELECT CustomerName, State
+FROM Customers
+WHERE State = 'IL'
+```
+
+| CustomerName | State |
+|---|---|
+| Polar Inc. | IL |
+| Kodiak Partners | IL |
+
+Read it as a sentence, and it says what it does: show the name and the state, from Customers, where the state is IL.
+
+```drawing
+id: FIG-ISC-00162
+# SELECT picks the columns, and WHERE the rows
+text: The Customers table, with what the query returns in black and the rest in gray. SELECT CustomerName, State picks two of the four columns. WHERE State = 'IL' tests each row: Polar Inc. and Kodiak Partners are in Illinois and are kept, and the other three rows are left out.
+svg h=476 w=1500
+<text x="270" y="36">SELECT picks these</text>
+<path d="M270 62H760" fill="none" stroke="var(--green)" stroke-width="5" />
+<text class="ax" x="0" y="116">CustomerID</text>
+<text x="270" y="116">CustomerName</text>
+<text x="670" y="116">State</text>
+<text class="ax" x="1060" y="116" text-anchor="end">CreditLimit</text>
+<path class="gr" d="M0 138H1060" />
+<text class="ax" x="0" y="190">101</text>
+<text x="270" y="190">Polar Inc.</text>
+<text x="670" y="190">IL</text>
+<text class="ax" x="1060" y="190" text-anchor="end">50000</text>
+<path d="M1110 156V202" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="1136" y="190">Is it IL? Yes, keep it</text>
+<text class="ax" x="0" y="254">102</text>
+<text class="ax" x="270" y="254">Grizzly Inc.</text>
+<text class="ax" x="670" y="254">NY</text>
+<text class="ax" x="1060" y="254" text-anchor="end">60000</text>
+<text class="ax" x="1136" y="254">No</text>
+<text class="ax" x="0" y="318">103</text>
+<text class="ax" x="270" y="318">Panda Industries</text>
+<text class="ax" x="670" y="318">CA</text>
+<text class="ax" x="1060" y="318" text-anchor="end">30000</text>
+<text class="ax" x="1136" y="318">No</text>
+<text class="ax" x="0" y="382">104</text>
+<text x="270" y="382">Kodiak Partners</text>
+<text x="670" y="382">IL</text>
+<text class="ax" x="1060" y="382" text-anchor="end">20000</text>
+<path d="M1110 348V394" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="1136" y="382">Is it IL? Yes, keep it</text>
+<text class="ax" x="0" y="446">105</text>
+<text class="ax" x="270" y="446">Sun Bear Sporting</text>
+<text class="ax" x="670" y="446">TX</text>
+<text class="ax" x="1060" y="446" text-anchor="end">NULL</text>
+<text class="ax" x="1136" y="446">No</text>
+[phone]
+svg h=540 w=760
+<text x="240" y="36">SELECT picks these</text>
+<path d="M240 62H690" fill="none" stroke="var(--green)" stroke-width="5" />
+<text class="ax" x="0" y="116">CustomerID</text>
+<text x="240" y="116">CustomerName</text>
+<text x="600" y="116">State</text>
+<path class="gr" d="M0 138H690" />
+<text class="ax" x="0" y="190">101</text>
+<text x="240" y="190">Polar Inc.</text>
+<text x="600" y="190">IL</text>
+<path d="M716 156V202" fill="none" stroke="var(--green)" stroke-width="5" />
+<text class="ax" x="0" y="254">102</text>
+<text class="ax" x="240" y="254">Grizzly Inc.</text>
+<text class="ax" x="600" y="254">NY</text>
+<text class="ax" x="0" y="318">103</text>
+<text class="ax" x="240" y="318">Panda Industries</text>
+<text class="ax" x="600" y="318">CA</text>
+<text class="ax" x="0" y="382">104</text>
+<text x="240" y="382">Kodiak Partners</text>
+<text x="600" y="382">IL</text>
+<path d="M716 348V394" fill="none" stroke="var(--green)" stroke-width="5" />
+<text class="ax" x="0" y="446">105</text>
+<text class="ax" x="240" y="446">Sun Bear Sporting</text>
+<text class="ax" x="600" y="446">TX</text>
+<text class="ax" x="0" y="524">WHERE keeps the marked rows</text>
+```
+
+Look at the quotes around `'IL'`. **Text goes in single quotes, and so do dates. Numbers and the names of columns do not.** A word without quotes is taken for the name of a column.
+
+| Kind | A test | Quotes |
+|---|---|---|
+| Text | `State = 'IL'` | Yes |
+| Date | `InvoiceDate >= '2026-12-01'` | Yes: year, month, day |
+| Number | `Amount > 10000` | No, and no comma |
+
+To ask for two things at once, join the tests with `AND`. A row has to pass both. This query finds the open invoices over \$10,000:
+
+```sql db=bear-sales
+SELECT InvoiceID, InvoiceDate, Amount
+FROM Invoices
+WHERE Status = 'Open' AND Amount > 10000
+```
+
+| InvoiceID | InvoiceDate | Amount |
+|---:|---|---:|
+| 5002 | 2026-11-15 | 45000 |
+| 5003 | 2026-12-02 | 18000 |
+| 5005 | 2026-12-18 | 30000 |
+
+Notice that Status is tested and not shown. `WHERE` can test any column of the table, whether or not `SELECT` names it. So you cannot tell from a result alone how it was filtered, and a reviewer asks for the query, not only for the list.
+
+<MultipleChoice id="MCQ-ISC-01226">
+
+Kodiak Corp.'s Vendors table stores each vendor's state as a two-letter code in the State column. An analyst wants the vendors in Texas. Which of the following `WHERE` clauses returns them?
+
+- `WHERE State = TX`
+  > Without quotes, the database takes TX for the name of a column. There is no such column, so the query stops with an error.
+- [o] `WHERE State = 'TX'`
+  > State is a column, so it has no quotes, and TX is text, so it does. The test matches what the column holds.
+- `WHERE 'State' = 'TX'`
+  > In quotes, 'State' is the word itself and not the column. The word never equals 'TX', so no row passes.
+- `WHERE State = 'Texas'`
+  > The clause is well formed, but the column holds two-letter codes. No row holds the word Texas, so nothing comes back.
+
+Text goes in single quotes, and the names of columns do not. The text also has to match what the column really holds, here a two-letter code. The wrong clauses fail in different ways. Leaving out the quotes stops the query with an error, which nobody can miss. Quoting the column's name or testing for the full name of the state gives an empty result with no error, which looks the same as having no vendors in Texas.
+
+</MultipleChoice>
+
+### Putting the Rows in Order {/* #putting-the-rows-in-order */}
+
+A table has no order of its own. Unless a query asks for one, the rows may come back in any order. `ORDER BY` goes last and sorts the result:
+
+```sql db=bear-sales
+SELECT InvoiceID, Amount
+FROM Invoices
+WHERE Status = 'Open'
+ORDER BY Amount DESC
+```
+
+| InvoiceID | Amount |
+|---:|---:|
+| 5002 | 45000 |
+| 5005 | 30000 |
+| 5003 | 18000 |
+| 5006 | 7000 |
+| 5008 | 6000 |
+| 5007 | 4000 |
+
+`DESC` is short for descending, the largest first. Take it out and run the query again, and the smallest comes first.
+
+### Counting and Adding Up {/* #counting-and-adding-up */}
+
+So far, each row of a result has been a row of the table. A query can also turn many rows into one answer. `COUNT(*)` counts the rows, and `SUM(Amount)` adds up a column:
+
+```sql db=bear-sales
+SELECT COUNT(*) AS InvoiceCount, SUM(Amount) AS Total
+FROM Invoices
+WHERE Status = 'Open'
+```
+
+| InvoiceCount | Total |
+|---:|---:|
+| 6 | 110000 |
+
+Bear Co. has six open invoices for \$110,000. `AS` gives a column of the result a name. `WHERE` does its work first, so only the open invoices are counted. Delete that line, and the same query covers the whole table: 8 invoices for \$131,500.
+
+What if you want the count and the total for each status? `GROUP BY` sorts the rows into piles, one for each different value, and gives back one row for each pile:
+
+```sql db=bear-sales
+SELECT Status, COUNT(*) AS InvoiceCount, SUM(Amount) AS Total
+FROM Invoices
+GROUP BY Status
+```
+
+| Status | InvoiceCount | Total |
+|---|---:|---:|
+| Disputed | 1 | 9500 |
+| Open | 6 | 110000 |
+| Paid | 1 | 12000 |
+
+```drawing
+id: FIG-ISC-00163
+# GROUP BY makes a pile for each status
+text: Bear Co.'s eight invoices, each joined by a line to the pile for its status. Six go to Open, one to Disputed, and one to Paid. Each pile becomes one row of the result: Open, 6 invoices, $110,000; Disputed, 1 invoice, $9,500; Paid, 1 invoice, $12,000.
+svg h=528 w=1400
+<text x="0" y="34">Invoices</text>
+<text x="830" y="34">Result</text>
+<path d="M300 84C550.0 84 550.0 442.4 800 442.4" fill="none" stroke="var(--line)" stroke-width="4" />
+<text x="0" y="96">5001</text>
+<text class="ax" x="120" y="96">Paid</text>
+<path d="M300 140C550.0 140 550.0 280.0 800 280.0" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="152">5002</text>
+<text class="ax" x="120" y="152">Open</text>
+<path d="M300 196C550.0 196 550.0 280.0 800 280.0" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="208">5003</text>
+<text class="ax" x="120" y="208">Open</text>
+<path d="M300 252C550.0 252 550.0 117.6 800 117.6" fill="none" stroke="var(--line)" stroke-width="4" />
+<text x="0" y="264">5004</text>
+<text class="ax" x="120" y="264">Disputed</text>
+<path d="M300 308C550.0 308 550.0 280.0 800 280.0" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="320">5005</text>
+<text class="ax" x="120" y="320">Open</text>
+<path d="M300 364C550.0 364 550.0 280.0 800 280.0" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="376">5006</text>
+<text class="ax" x="120" y="376">Open</text>
+<path d="M300 420C550.0 420 550.0 280.0 800 280.0" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="432">5007</text>
+<text class="ax" x="120" y="432">Open</text>
+<path d="M300 476C550.0 476 550.0 280.0 800 280.0" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="488">5008</text>
+<text class="ax" x="120" y="488">Open</text>
+<text x="830" y="129.6">Disputed</text>
+<text class="ax" x="1030" y="129.6">1 invoice, $9,500</text>
+<text x="830" y="292.0">Open</text>
+<text class="ax" x="1030" y="292.0">6 invoices, $110,000</text>
+<text x="830" y="454.4">Paid</text>
+<text class="ax" x="1030" y="454.4">1 invoice, $12,000</text>
+[phone]
+svg h=528 w=760
+<text x="0" y="34">Invoices</text>
+<text x="520" y="34">Result</text>
+<path d="M290 84C390.0 84 390.0 442.4 490 442.4" fill="none" stroke="var(--line)" stroke-width="4" />
+<text x="0" y="96">5001</text>
+<text class="ax" x="120" y="96">Paid</text>
+<path d="M290 140C390.0 140 390.0 280.0 490 280.0" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="152">5002</text>
+<text class="ax" x="120" y="152">Open</text>
+<path d="M290 196C390.0 196 390.0 280.0 490 280.0" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="208">5003</text>
+<text class="ax" x="120" y="208">Open</text>
+<path d="M290 252C390.0 252 390.0 117.6 490 117.6" fill="none" stroke="var(--line)" stroke-width="4" />
+<text x="0" y="264">5004</text>
+<text class="ax" x="120" y="264">Disputed</text>
+<path d="M290 308C390.0 308 390.0 280.0 490 280.0" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="320">5005</text>
+<text class="ax" x="120" y="320">Open</text>
+<path d="M290 364C390.0 364 390.0 280.0 490 280.0" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="376">5006</text>
+<text class="ax" x="120" y="376">Open</text>
+<path d="M290 420C390.0 420 390.0 280.0 490 280.0" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="432">5007</text>
+<text class="ax" x="120" y="432">Open</text>
+<path d="M290 476C390.0 476 390.0 280.0 490 280.0" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="0" y="488">5008</text>
+<text class="ax" x="120" y="488">Open</text>
+<text x="520" y="121.6">Disputed</text>
+<text class="ax" x="520" y="167.6">$9,500</text>
+<text x="520" y="284.0">Open</text>
+<text class="ax" x="520" y="330.0">$110,000</text>
+<text x="520" y="446.4">Paid</text>
+<text class="ax" x="520" y="492.4">$12,000</text>
+```
+
+Now add up the piles. The counts come to 8 and the totals to \$131,500, the same as the whole table, so no invoice was lost on the way. Reviewers make that check all the time, and you will see it again and again in this chapter and the next.
+
+<MultipleChoice id="MCQ-ISC-01227">
+
+Kodiak Corp. has four vendors, numbered 301 to 304. Its Payments table holds these rows:
+
+| PaymentID | VendorID | Amount |
+|---:|---:|---:|
+| 1 | 301 | 2400 |
+| 2 | 302 | 5000 |
+| 3 | 301 | 1500 |
+| 4 | 303 | 800 |
+| 5 | 302 | 5000 |
+| 6 | 301 | 900 |
+
+How many rows does this query return?
+
+```sql
+SELECT VendorID, SUM(Amount) AS Paid
+FROM Payments
+GROUP BY VendorID
+```
+
+- 1
+  > A single row, with the total of all the payments, is what `SUM(Amount)` gives with no `GROUP BY`. Grouping gives a total for each vendor.
+- [o] 3
+  > `GROUP BY VendorID` makes one pile for each vendor number in the table, 301, 302, and 303, and returns one row for each.
+- 4
+  > This counts vendor 304, who has no payments. The query reads only Payments, where 304 never appears, so there is no pile for it.
+- 6
+  > This is one row for each payment. Grouping turns the payments of one vendor into a single row with their total.
+
+`GROUP BY` makes one pile for each different value it finds and returns one row for each pile. Payments holds three vendor numbers: 301 (\$2,400 + \$1,500 + \$900 = \$4,800), 302 (\$5,000 + \$5,000 = \$10,000), and 303 (\$800). Vendor 304 is missing, not listed with a zero, because a query can only group the rows it reads. To see vendors with no payments, a query has to read the list of vendors too.
+
+</MultipleChoice>
+
+### Errors and Wrong Answers {/* #errors-and-wrong-answers */}
+
+Mistakes in a query come in two kinds. The first kind stops it. Here the quotes around IL are missing:
+
+```sql db=bear-sales error
+SELECT CustomerName, State
+FROM Customers
+WHERE State = IL
+-- Error: no such column: IL
+```
+
+The database found a word with no quotes, went looking for a column by that name, and gave up. A misspelled name stops a query in the same way, and so do lines in the wrong order, such as `WHERE` above `FROM`. An error is a nuisance, but it is safe: there is no result, so nobody can rely on it.
+
+The second kind of mistake runs:
+
+```sql db=bear-sales
+SELECT CustomerName, State
+FROM Customers
+WHERE State = 'il'
+```
+
+There is no error, and there are no rows. The table holds its codes in capitals, and SQLite, like many databases, does not treat `'il'` and `'IL'` as the same text. (Some databases do, depending on their settings.) The database answered exactly the question it was asked. Someone in a hurry would report that Bear Co. has no customers in Illinois, and it has two.
+
+So **the database checks that a query is well formed, and never that it asks the right question.** That second check is the reviewer's job, and it is the one the exam tests. The rest of this chapter and the next are about queries that run without an error and still give the wrong answer.
+
+<MultipleChoice id="MCQ-ISC-01228">
+
+An analyst at Panda Industries writes a query to list the sales invoices still unpaid at December 31, Year 2. The query is meant to read the Invoices table, whose Status column holds Open, Disputed, or Paid. Which of the following mistakes would the database report as an error?
+
+- [o] The table's name is typed as Invoicess, and no table has that name
+  > The database cannot read a table that does not exist, so it stops with an error and returns nothing.
+- The date test keeps invoices from Year 1 and leaves out those from Year 2
+  > The test is well formed, so the query runs and returns the wrong year. Only someone who knows the purpose can see the mistake.
+- The status test keeps Open and leaves out Disputed, which is also unpaid
+  > The query runs and returns the open invoices. Nothing tells the analyst that the disputed ones belong in the list too.
+- The query sorts by customer, though the analyst meant to sort by amount
+  > Sorting by either column is valid SQL. The rows come back in an order the analyst did not want, with no error.
+
+A database reports what it cannot carry out: a table or a column that does not exist, missing quotes, or clauses in the wrong order. It has no way to know what the analyst meant. A test for the wrong year, a status left out, and the wrong sort are all valid SQL, so they run and return a result that looks as good as the right one. That is why a query that ran without an error still has to be reviewed against the purpose of the data set.
+
+</MultipleChoice>
+
+---
+
 ## Reading a SELECT Query {/* #reading-a-select-query */}
 
 ### The Basic Shape {/* #the-basic-shape */}
 
-`SELECT` retrieves data. Almost every query you will see on the exam is a `SELECT`, built from the same clauses in the same order:
+Each part of a query that starts with a keyword, such as `WHERE State = 'IL'`, is a **clause**. Almost every query you will see on the exam is a `SELECT`, built from the same clauses in the same order:
 
-```sql
+```sql db=bear-sales
 SELECT CustomerName, CreditLimit   -- which columns to return
 FROM Customers                     -- which table to read
 WHERE State = 'IL'                 -- which rows to keep
@@ -88,14 +515,13 @@ ORDER BY CreditLimit DESC          -- how to sort the result
 | Polar Inc. | 50000 |
 | Kodiak Partners | 20000 |
 
-A few conventions help you read any query:
+A few more conventions help you read any query:
 
-- `SELECT *` returns every column. Listing columns returns only those.
-- Text values go in single quotes (`'IL'`); numbers do not. Text after two hyphens (`--`) is a comment that the database ignores.
+- Text after two hyphens (`--`) is a comment that the database ignores.
 - `AS` gives a column or table a short **alias**: `SUM(Amount) AS Total` names a computed column, and `FROM Invoices AS i` lets the query write `i.Amount` instead of `Invoices.Amount`.
 - `ORDER BY` sorts ascending (`ASC`) unless `DESC` is stated. Sorting never adds or removes rows, so on its own it never affects completeness. (Keeping only the first rows of a result is the exception, covered under Dialect Differences in [SQL Joins and Query Review](./sql-joins-and-query-review.md#dialect-differences).)
 - `SELECT DISTINCT Status FROM Invoices` returns each value once: Paid, Open, and Disputed. `DISTINCT` is useful for seeing what values a column actually holds before you filter on it.
-- SQL keywords are not case-sensitive, and line breaks do not matter. Writing keywords in capitals is only a convention.
+- SQL keywords are not case-sensitive, and line breaks do not matter. Writing keywords in capitals is only a convention. A semicolon may mark the end of a query.
 
 <MultipleChoice id="MCQ-ISC-00224">
 
@@ -311,7 +737,7 @@ The `WHERE` clause defines the population. It is where relevance and completenes
 
 The trap is the order in which SQL evaluates them: **`AND` is applied before `OR`**, just as multiplication comes before addition. Suppose an analyst wants open or disputed invoices over \$10,000 and writes:
 
-```sql
+```sql db=bear-sales
 SELECT InvoiceID, Status, Amount
 FROM Invoices
 WHERE Status = 'Open' OR Status = 'Disputed' AND Amount > 10000
@@ -452,7 +878,7 @@ The auditor wants entries that are not AP and not AR. By De Morgan's law, `NOT (
 
 Date ranges deserve special care. This query asks for December 2026 invoices:
 
-```sql
+```sql db=bear-sales
 SELECT InvoiceID, InvoiceDate, Amount
 FROM Invoices
 WHERE InvoiceDate BETWEEN '2026-12-01' AND '2026-12-31'
@@ -733,7 +1159,7 @@ WHERE State <> 'NY'
 
 An **aggregate function** turns many rows into one value. Every function except `COUNT(*)` **ignores NULLs**, which is usually what you want and occasionally a trap.
 
-```sql
+```sql db=bear-sales
 SELECT COUNT(*)           AS AllRows,
        COUNT(CreditLimit) AS WithLimit,
        SUM(CreditLimit)   AS Total,
@@ -875,7 +1301,7 @@ WHERE Amount < 10000
 
 When `WHERE` keeps no rows at all, a query with aggregate functions and no `GROUP BY` still returns one row, and the functions disagree about what to put in it. `COUNT` returns 0, because it counted and found nothing. `SUM`, `AVG`, `MIN`, and `MAX` return NULL, because there is nothing to add up, average, or compare. Bear Co. has no void invoices:
 
-```sql
+```sql db=bear-sales
 SELECT COUNT(*) AS VoidCount, SUM(Amount) AS VoidTotal
 FROM Invoices
 WHERE Status = 'Void'
@@ -918,7 +1344,7 @@ The largest invoice is \$45,000, so `WHERE Amount > 50000` keeps nothing. A quer
 
 `GROUP BY` produces one result row per group instead of one for the whole table. Every column in the `SELECT` list must either be in the `GROUP BY` or sit inside an aggregate function. Standard SQL rejects a query that breaks this rule. A few products accept it, such as SQLite, and MySQL when its `ONLY_FULL_GROUP_BY` setting, on by default, is turned off, and show a value from any one row of each group, which can mislead a reviewer, because the result looks valid.
 
-```sql
+```sql db=bear-sales
 SELECT CustomerID, COUNT(*) AS InvoiceCount, SUM(Amount) AS Total
 FROM Invoices
 GROUP BY CustomerID
@@ -936,7 +1362,7 @@ GROUP BY CustomerID
 
 The two filters are often used together, and the difference between them changes the answer:
 
-```sql
+```sql db=bear-sales
 SELECT CustomerID, COUNT(*) AS InvoiceCount, SUM(Amount) AS Total
 FROM Invoices
 WHERE Status = 'Open'
@@ -1079,7 +1505,7 @@ The clauses run in order: `WHERE` filters rows, `GROUP BY` forms groups from the
 
 Suppose Kodiak Corp.'s Orders table holds six orders, two of them saved with no status, and an analyst summarizes it:
 
-```sql
+```sql db=kodiak-orders
 SELECT Status, COUNT(*) AS Orders, COUNT(Status) AS WithStatus, SUM(Amount) AS Total
 FROM Orders
 GROUP BY Status
@@ -1134,7 +1560,7 @@ What does the result show for the claims with no approver?
 
 Many audit summaries sort rows into categories that no column holds: invoices by size, receivables by age. The **`CASE`** expression builds the category row by row. It tests its `WHEN` conditions in the order written, returns the result of the **first** one that is true, and ignores the rest. If none is true, it returns the `ELSE` value, or NULL when there is no `ELSE`.
 
-```sql
+```sql db=bear-sales
 SELECT CASE WHEN Amount >= 20000 THEN 'Large'
             WHEN Amount >= 10000 THEN 'Medium'
             ELSE 'Small'
@@ -1263,6 +1689,7 @@ With no `ELSE`, `CASE` returns NULL for any row that meets none of its condition
 
 | Topic | Key Point |
 |---|---|
+| The basics | `SELECT` picks the columns, `FROM` the table, and `WHERE` the rows; text and dates go in single quotes; a database reports a query it cannot run, never one that asks the wrong question |
 | The task | Read a query and decide whether the data it returns is relevant (the right population) and complete (nothing missing) |
 | Processing order | `FROM` and `JOIN`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `DISTINCT`, `ORDER BY`; rows are lost in the first four |
 | `AND` and `OR` | `AND` is evaluated first; check for missing parentheses |
