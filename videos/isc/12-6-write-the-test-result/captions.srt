@@ -694,10 +694,6 @@ results come together in the opinion.
 There are three of them in one report,
 
 160
-00:06:32,944 --> 00:06:35,585
+00:06:32,944 --> 00:06:35,625
 and we'll work out which
 one each problem changes.
-
-161
-00:06:35,585 --> 00:06:36,465
-See you there.

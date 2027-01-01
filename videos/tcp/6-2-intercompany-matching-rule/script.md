@@ -178,4 +178,4 @@ Cub Supply sold land for $250,000, and its basis was $150,000. [a1] So it has a 
 
 ## Where to go next (outro)
 
-[links] So when you see a sale between two members, don't ask how big the gain is. Ask what has gone outside. [next] In the next video, we'll use this rule in a simulation, and take a whole group down to one number, its consolidated taxable income. [date] See you there.
+[links] So when you see a sale between two members, don't ask how big the gain is. Ask what has gone outside. [next] In the next video, we'll use this rule in a simulation, and take a whole group down to one number, its consolidated taxable income. [date] Get some paper for that one.

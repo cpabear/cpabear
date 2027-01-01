@@ -219,4 +219,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] [next] So Walt just added $6,160 to his tax, and three of this year's four payment dates are gone. Is it too late to avoid a penalty? In the next video, we'll find out. [date] See you there.
+[links] [next] So Walt just added $6,160 to his tax, and three of this year's four payment dates are gone. Is it too late to avoid a penalty? In the next video, we'll find out. [date] Catch your breath first.

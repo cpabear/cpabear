@@ -172,4 +172,4 @@ The last one works. [ok] Grizzly elects S status, and that costs nothing today. 
 
 ## Where to go next (outro)
 
-[links] So when a C corporation elects, write down that date, and what everything was worth. [next] In the next video, Opal takes cash out of Koala, and there are old C corporation earnings in there, too. She gets to choose what comes out first, and the tax isn't the same. [date] See you there.
+[links] So when a C corporation elects, write down that date, and what everything was worth. [next] In the next video, Opal takes cash out of Koala, and there are old C corporation earnings in there, too. She gets to choose what comes out first, and the tax isn't the same.

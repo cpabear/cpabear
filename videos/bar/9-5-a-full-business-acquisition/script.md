@@ -171,4 +171,4 @@ Here's the complete acquisition map. [r1] Measure consideration at closing-day f
 
 ## Where to go next (outro)
 
-[links] Every piece of an ASC 805 simulation snaps together once you track what belongs in purchase price, what belongs in net assets, and what changes after closing day. [next] Next, we jump to Unit 11 on derivatives and leases, starting with hedging a forecasted purchase that has not happened yet. [date] See you there.
+[links] Every piece of an ASC 805 simulation snaps together once you track what belongs in purchase price, what belongs in net assets, and what changes after closing day. [next] Next, we jump to Unit 11 on derivatives and leases, starting with hedging a forecasted purchase that has not happened yet. [date] Sleep on this one first, if it's late.

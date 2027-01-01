@@ -354,4 +354,4 @@ Here's the whole build on one screen. [z1] Sort current assets by liquidity, spl
 
 ## Where to go next (outro)
 
-[links] That's turning a trial balance into a classified balance sheet. [next] In the next video, we'll take a trial balance and build a multiple-step income statement from net sales all the way down to discontinued operations. [date] See you there.
+[links] That's turning a trial balance into a classified balance sheet. [next] In the next video, we'll take a trial balance and build a multiple-step income statement from net sales all the way down to discontinued operations. [date] Work the numbers along with us.

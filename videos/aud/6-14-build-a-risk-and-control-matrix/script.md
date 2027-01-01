@@ -328,4 +328,4 @@ So that's how you build one, [ti1] a row at a time. [rr1] For what could go wron
 
 ## Send-off (outro)
 
-[links] So the next time that you see a control, ask which row it goes in. [next] In the next video, a client tells us how it takes orders and gets paid, and we decide which of its seven controls we can count on. [date] See you there.
+[links] So the next time that you see a control, ask which row it goes in. [next] In the next video, a client tells us how it takes orders and gets paid, and we decide which of its seven controls we can count on.

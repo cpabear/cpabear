@@ -706,10 +706,6 @@ it checks each one
 against a list of rules,
 
 159
-00:07:04,663 --> 00:07:07,258
+00:07:04,663 --> 00:07:07,198
 and one of them gets
 through that shouldn't.
-
-160
-00:07:07,258 --> 00:07:08,118
-See you there.

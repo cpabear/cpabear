@@ -348,4 +348,4 @@ So here it is. [r1] Vouching goes from [z1] the books back to the papers. [r2] I
 
 ## Where to go next (outro)
 
-[links] So before you pick a single item, decide which mistake you're looking for, and you'll know where to start. [next] In the next video, we'll interview a sales manager, who says one sentence that doesn't fit. [date] See you there.
+[links] So before you pick a single item, decide which mistake you're looking for, and you'll know where to start. [next] In the next video, we'll interview a sales manager, who says one sentence that doesn't fit. [date] Bye for now.

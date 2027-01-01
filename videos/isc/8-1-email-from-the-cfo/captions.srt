@@ -639,9 +639,5 @@ We'll see how it got in,
 four different ways,
 
 146
-00:06:20,374 --> 00:06:22,231
+00:06:20,374 --> 00:06:22,211
 and how far it went each time.
-
-147
-00:06:22,231 --> 00:06:23,051
-See you there.

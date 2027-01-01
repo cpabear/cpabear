@@ -575,10 +575,6 @@ In the next video, we'll read all
 of Polar's draft description,
 
 128
-00:05:50,190 --> 00:05:53,045
+00:05:50,190 --> 00:05:53,065
 one line at a time, and
 mark up what has to change.
-
-129
-00:05:53,045 --> 00:05:53,885
-See you there.

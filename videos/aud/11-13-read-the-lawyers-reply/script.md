@@ -348,4 +348,4 @@ Here is the whole playbook on one screen. [r1] Map clear replies to ASC 450, acc
 
 ## Where to go next (outro)
 
-[links] Read the lawyer's reply like an auditor, not an optimist: separate clear conclusions from polite hedges, and normal limits from real refusals. [next] In the next video, we move past December 31 to subsequent events and decide which developments adjust the numbers, which go only in the notes, and which stay out. [date] See you there.
+[links] Read the lawyer's reply like an auditor, not an optimist: separate clear conclusions from polite hedges, and normal limits from real refusals. [next] In the next video, we move past December 31 to subsequent events and decide which developments adjust the numbers, which go only in the notes, and which stay out. [date] See you soon.

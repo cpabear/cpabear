@@ -320,4 +320,4 @@ Here are all three reports on one screen. [r1] Every SSAE job shares a subject, 
 
 ## Where to go next (outro)
 
-[links] Read the assurance sentence first, and you will spot which report is on your screen right away. [next] In the next video, we stay with sample reports and see what missing notes, no independence, and going concern doubt do to a compilation report and to a review report. [date] See you there.
+[links] Read the assurance sentence first, and you will spot which report is on your screen right away. [next] In the next video, we stay with sample reports and see what missing notes, no independence, and going concern doubt do to a compilation report and to a review report. [date] Try explaining today's idea to somebody before then.

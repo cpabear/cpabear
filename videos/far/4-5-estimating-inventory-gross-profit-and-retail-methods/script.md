@@ -337,4 +337,4 @@ Here it is on one screen. [z1] Goods available, less the goods that were sold, i
 
 ## Where to go next (outro)
 
-[links] So when a question gives you a percentage, find its base before you do anything else. [next] In the next video, we'll count everything, and see what to do when the count and the records disagree. [date] See you there.
+[links] So when a question gives you a percentage, find its base before you do anything else. [next] In the next video, we'll count everything, and see what to do when the count and the records disagree. [date] Have something to write on.

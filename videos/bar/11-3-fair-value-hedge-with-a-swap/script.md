@@ -189,4 +189,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So did Bear get rid of $18,000 of debt? Not really. It just moved the note to match the swap. [next] In the next video, we'll turn it around. The loan has a variable rate, so the payments move, and the gain on the swap has to wait. [date] See you there.
+[links] So did Bear get rid of $18,000 of debt? Not really. It just moved the note to match the swap. [next] In the next video, we'll turn it around. The loan has a variable rate, so the payments move, and the gain on the swap has to wait. [date] Talk to you soon.

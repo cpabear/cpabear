@@ -661,10 +661,6 @@ In the next video, we'll work
 through a whole simulation together.
 
 147
-00:07:26,803 --> 00:07:30,063
+00:07:26,803 --> 00:07:30,103
 You'll get eight questions and
 eleven queries, and match them up.
-
-148
-00:07:30,063 --> 00:07:30,923
-See you there.

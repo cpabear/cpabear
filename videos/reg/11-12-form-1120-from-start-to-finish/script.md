@@ -382,4 +382,4 @@ Here is Form 1120 [ti1] in strict order. [r1] Build gross profit plus dividends,
 
 ## Where to go next (outro)
 
-[links] Work Form 1120 straight down the waterfall, and every limit lands on the right base. [next] In the next video, we leave C corporations for partnerships, and see what happens when a partner contributes property to a partnership. [date] See you there.
+[links] Work Form 1120 straight down the waterfall, and every limit lands on the right base. [next] In the next video, we leave C corporations for partnerships, and see what happens when a partner contributes property to a partnership.

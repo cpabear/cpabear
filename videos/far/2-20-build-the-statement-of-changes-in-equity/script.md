@@ -361,4 +361,4 @@ Here's the whole workflow to build equity [ti1] column by column from the source
 
 ## Where to go next (outro)
 
-[links] When every column foots down, every row foots across, and every ending share count matches its dollar balance, your equity statement is solid on exam day. [next] In the next video, we'll put the notes right next to the financial statements and the ledger to see if they agree, and settle every gap. [date] See you there.
+[links] When every column foots down, every row foots across, and every ending share count matches its dollar balance, your equity statement is solid on exam day. [next] In the next video, we'll put the notes right next to the financial statements and the ledger to see if they agree, and settle every gap.

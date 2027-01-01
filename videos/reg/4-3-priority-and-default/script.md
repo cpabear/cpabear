@@ -309,4 +309,4 @@ Here's the whole thing. [c1] If only one lender is perfected, [c1b] that one is 
 
 ## Where to go next (outro)
 
-[links] So it isn't about who lent first. It's about who filed first. [next] In the next video, a borrower can't pay anybody, and files for bankruptcy. We'll see what the borrower keeps, and which debts go away. [date] See you there.
+[links] So it isn't about who lent first. It's about who filed first. [next] In the next video, a borrower can't pay anybody, and files for bankruptcy. We'll see what the borrower keeps, and which debts go away. [date] Before you go, put today's rule in your own words.

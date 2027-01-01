@@ -203,4 +203,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the next time you see a small drop in sales, look for the lines that won't move. [next] In the next video, somebody turns down a good machine because of $15,000 that they'd already spent. We'll do the math again, the right way. [date] See you there.
+[links] So the next time you see a small drop in sales, look for the lines that won't move. [next] In the next video, somebody turns down a good machine because of $15,000 that they'd already spent. We'll do the math again, the right way.

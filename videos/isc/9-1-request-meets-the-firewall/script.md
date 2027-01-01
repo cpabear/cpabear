@@ -210,4 +210,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when a firewall's on and something still gets through, ask what it was able to read. [next] In the next video, somebody opens the wrong attachment, and we'll see how far one infected laptop can get in an office where everything's connected, and in one where it isn't. [date] See you there.
+[links] So when a firewall's on and something still gets through, ask what it was able to read. [next] In the next video, somebody opens the wrong attachment, and we'll see how far one infected laptop can get in an office where everything's connected, and in one where it isn't.

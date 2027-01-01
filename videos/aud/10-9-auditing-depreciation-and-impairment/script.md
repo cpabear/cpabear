@@ -336,4 +336,4 @@ So put depreciation and [ti1] impairment together. [r1] Build class expectations
 
 ## Where to go next (outro)
 
-[links] Check the math, challenge the estimates behind the numbers, and make sure the notes tell the full story. [next] In the next video, we audit cost of sales and inventory prices, from vendor invoices and idle factories to write-downs. [date] See you there.
+[links] Check the math, challenge the estimates behind the numbers, and make sure the notes tell the full story. [next] In the next video, we audit cost of sales and inventory prices, from vendor invoices and idle factories to write-downs. [date] Thanks for listening.

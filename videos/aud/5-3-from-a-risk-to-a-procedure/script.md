@@ -312,4 +312,4 @@ So before you pick a test, go in this order. [r1] Say what could be wrong, and [
 
 ## Where to go next (outro)
 
-[links] A good test only helps if it can find the thing you're worried about. [next] So far, most of the mistakes that we looked for were honest ones. In the next video, we meet a clerk who made up a supplier, and paid it. [date] See you there.
+[links] A good test only helps if it can find the thing you're worried about. [next] So far, most of the mistakes that we looked for were honest ones. In the next video, we meet a clerk who made up a supplier, and paid it. [date] Hope to see you there.

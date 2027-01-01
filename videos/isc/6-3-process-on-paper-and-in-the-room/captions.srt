@@ -707,9 +707,5 @@ buy a robot, change a setting,
 or pay somebody else to do it.
 
 158
-00:07:28,591 --> 00:07:30,251
+00:07:28,591 --> 00:07:30,351
 We'll work out what each one costs.
-
-159
-00:07:30,251 --> 00:07:31,111
-See you there.

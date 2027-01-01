@@ -339,4 +339,4 @@ Here's the whole thing. [r1] On the bank's side, [r1b] [y1] add deposits in tran
 
 ## Where to go next (outro)
 
-[links] So don't worry when two records disagree. Every difference has a story, and your job is to find it. [next] In the next video, we'll reconcile a whole month of cash, the money coming in and the money going out, and not just the balance at the end. [date] See you there.
+[links] So don't worry when two records disagree. Every difference has a story, and your job is to find it. [next] In the next video, we'll reconcile a whole month of cash, the money coming in and the money going out, and not just the balance at the end.

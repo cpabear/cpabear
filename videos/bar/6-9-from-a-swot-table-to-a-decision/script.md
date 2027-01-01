@@ -198,4 +198,4 @@ Here's the whole thing on one screen. [r1] Sort every SWOT fact along two axes: 
 
 ## Where to go next (outro)
 
-[links] Whenever a case hands you a company's profile, sort the facts into SWOT first, then pair one inside factor with one outside factor to see which move actually fits. [next] In the next video, we'll walk through the five components of the COSO ERM framework and see how ESG and climate risks fit right inside it. [date] See you there.
+[links] Whenever a case hands you a company's profile, sort the facts into SWOT first, then pair one inside factor with one outside factor to see which move actually fits. [next] In the next video, we'll walk through the five components of the COSO ERM framework and see how ESG and climate risks fit right inside it. [date] Go get a snack first.

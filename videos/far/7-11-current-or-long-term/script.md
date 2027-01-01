@@ -338,4 +338,4 @@ Here are all six rules on one screen. [r1] Report principal due in the next [z1]
 
 ## Where to go next (outro)
 
-[links] That's current versus long-term debt classification. [next] In the next video, we open Long-Term Liabilities with Present value for FAR, in one lesson. [date] See you there.
+[links] That's current versus long-term debt classification. [next] In the next video, we open Long-Term Liabilities with Present value for FAR, in one lesson.

@@ -354,4 +354,4 @@ Follow these six checks so you build the right list and [ti1] pick without bias.
 
 ## Where to go next (outro)
 
-[links] Great audit sampling starts long before the first confirmation goes out. [next] Next, we look at discovery sampling and what happens when one failure is too many. [date] See you there.
+[links] Great audit sampling starts long before the first confirmation goes out. [next] Next, we look at discovery sampling and what happens when one failure is too many. [date] See you then.

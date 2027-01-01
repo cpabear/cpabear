@@ -330,4 +330,4 @@ Here are all three side rules [ti1] on one screen. [r1] A short-term lease is [r
 
 ## Where to go next (outro)
 
-[links] Check day-one terms, check who owns the landlord, and tie your footnote to the balance sheet, and lease accounting is complete. [next] In the next video, we start income taxes, and sort permanent differences from temporary ones. [date] See you there.
+[links] Check day-one terms, check who owns the landlord, and tie your footnote to the balance sheet, and lease accounting is complete. [next] In the next video, we start income taxes, and sort permanent differences from temporary ones.

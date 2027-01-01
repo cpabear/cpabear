@@ -311,4 +311,4 @@ Here are all six steps on one screen. [r1] On an installment note, multiply open
 
 ## Where to go next (outro)
 
-[links] That's installment notes and partial bond retirements. [next] In the next video, we follow Two troubled borrowers through asset transfers, modified terms, and the 10% test. [date] See you there.
+[links] That's installment notes and partial bond retirements. [next] In the next video, we follow Two troubled borrowers through asset transfers, modified terms, and the 10% test. [date] If you have time for one more, make it that one.

@@ -336,4 +336,4 @@ So [ti1] the name decides the tax. [r11] If the owner works there, [r11b] a reas
 
 ## Where to go next (outro)
 
-[links] So before you ask how much an owner can take out, ask what their work is worth. [next] In the next video, somebody has drafted an S corporation's return, and the software has a list of messages about it. We'll clear them, one at a time. [date] See you there.
+[links] So before you ask how much an owner can take out, ask what their work is worth. [next] In the next video, somebody has drafted an S corporation's return, and the software has a list of messages about it. We'll clear them, one at a time. [date] That's one more video behind you.

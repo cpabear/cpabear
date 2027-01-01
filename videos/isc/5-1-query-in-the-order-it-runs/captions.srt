@@ -649,7 +649,3 @@ put two tables together,
 00:07:07,883 --> 00:07:11,199
 and a list that looks perfect
 will come up $4,000 short.
-
-148
-00:07:11,199 --> 00:07:12,059
-See you there.

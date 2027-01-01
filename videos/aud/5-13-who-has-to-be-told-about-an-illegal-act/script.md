@@ -329,4 +329,4 @@ Let's review [ti1] every path on one screen. [r1] Inside, tell [z1] {TCWG|T C W 
 
 ## Where to go next (outro)
 
-[links] Knowing where the escalation ladder stops protects both investors and your client's confidentiality. [next] That wraps up risk assessment, fraud, and compliance. In the next video, we open internal control by walking through the five parts of COSO inside one small company. [date] See you there.
+[links] Knowing where the escalation ladder stops protects both investors and your client's confidentiality. [next] That wraps up risk assessment, fraud, and compliance. In the next video, we open internal control by walking through the five parts of COSO inside one small company.

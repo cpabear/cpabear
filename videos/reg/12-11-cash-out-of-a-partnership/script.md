@@ -332,4 +332,4 @@ Keep the order straight, and [ti1] watch the zero line. [r1] [r1b] Add income an
 
 ## Where to go next (outro)
 
-[links] Follow the four steps in order, and you will know every gain, basis, and suspended loss without guessing. [next] In the next video, we follow an LLC that changes how it is taxed, from single-member conversions to check-the-box elections. [date] See you there.
+[links] Follow the four steps in order, and you will know every gain, basis, and suspended loss without guessing. [next] In the next video, we follow an LLC that changes how it is taxed, from single-member conversions to check-the-box elections. [date] One video at a time.

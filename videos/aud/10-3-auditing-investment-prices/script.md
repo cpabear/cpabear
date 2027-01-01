@@ -308,4 +308,4 @@ So [ti1] the harder a price is to look up, the more you test it. [j1] First, con
 
 ## Where to go next (outro)
 
-[links] When nobody quotes a price, you don't have to guess, and you don't have to take somebody's word for it. You can open the model. [next] In the next video, we'll audit revenue, and there, you start by assuming that there's a risk of fraud. [date] See you there.
+[links] When nobody quotes a price, you don't have to guess, and you don't have to take somebody's word for it. You can open the model. [next] In the next video, we'll audit revenue, and there, you start by assuming that there's a risk of fraud. [date] Thanks for watching.

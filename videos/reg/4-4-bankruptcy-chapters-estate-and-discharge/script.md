@@ -318,4 +318,4 @@ So in every case, ask what she keeps, and [ti1] what she still owes. [r1] A case
 
 ## Where to go next (outro)
 
-[links] So Kay starts again with her tents, her car, and a lot less to pay. [next] In the next video, a whole company goes under. We'll hand out its last $126,850, one creditor at a time. [date] See you there.
+[links] So Kay starts again with her tents, her car, and a lot less to pay. [next] In the next video, a whole company goes under. We'll hand out its last $126,850, one creditor at a time.

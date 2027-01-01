@@ -305,4 +305,4 @@ Here's the whole order. [r1] If it's the Code or a regulation, [k1] the Code win
 
 ## Where to go next (outro)
 
-[links] So when you find something that agrees with your client, check where it comes from before you use it. [next] In the next video, a client sues their CPA. We'll see what the client has to prove, and how much the CPA can end up paying. [date] See you there.
+[links] So when you find something that agrees with your client, check where it comes from before you use it. [next] In the next video, a client sues their CPA. We'll see what the client has to prove, and how much the CPA can end up paying.

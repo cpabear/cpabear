@@ -353,4 +353,4 @@ So first you find [ti1] the promise, and then you work out [ti2] the money. [r1]
 
 ## Where to go next (outro)
 
-[links] So a contract that says nothing about a warranty can still have four of them in it: express, merchantability, fitness, and title. [next] In the next video, an order goes wrong before anybody has paid, and we'll see what a seller can do about it, and what a buyer can do. [date] See you there.
+[links] So a contract that says nothing about a warranty can still have four of them in it: express, merchantability, fitness, and title. [next] In the next video, an order goes wrong before anybody has paid, and we'll see what a seller can do about it, and what a buyer can do.

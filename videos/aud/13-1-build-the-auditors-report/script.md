@@ -461,4 +461,4 @@ So here's the whole report, from the top. [r1] The opinion says [z1] what you co
 
 ## Where to go next (outro)
 
-[links] If you ever lose the order, think of the banker, and what they'd ask you next. [next] In the next video, we'll build the same report for a public company, and that one has to say what the hardest part of the audit was. [date] See you there.
+[links] If you ever lose the order, think of the banker, and what they'd ask you next. [next] In the next video, we'll build the same report for a public company, and that one has to say what the hardest part of the audit was. [date] Try explaining today's idea to somebody before then.

@@ -571,9 +571,5 @@ In the next video, a company tells
 you that 95% of its staff has been
 
 127
-00:05:51,544 --> 00:05:53,982
+00:05:51,544 --> 00:05:54,042
 trained, and we'll check who got counted.
-
-128
-00:05:53,982 --> 00:05:54,843
-See you there.

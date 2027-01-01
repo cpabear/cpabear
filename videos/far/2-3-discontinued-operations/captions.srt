@@ -963,10 +963,6 @@ In the next video, we'll look at
 gains and losses that skip the income
 
 214
-00:11:48,699 --> 00:11:50,945
+00:11:48,699 --> 00:11:50,985
 statement altogether,
 at least for a while.
-
-215
-00:11:50,945 --> 00:11:51,745
-See you there.

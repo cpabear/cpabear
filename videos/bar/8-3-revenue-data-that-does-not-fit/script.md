@@ -202,4 +202,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the next time that somebody shows you a great quarter, ask to see the line below it. [next] The next video is a simulation. You'll get a list of five sales that the data flagged, and you'll decide what to do with each one. [date] See you there.
+[links] So the next time that somebody shows you a great quarter, ask to see the line below it. [next] The next video is a simulation. You'll get a list of five sales that the data flagged, and you'll decide what to do with each one. [date] Work along with us.

@@ -270,4 +270,4 @@ Keep all six rules [ti1] on one screen. [r1] Section 267 disallows related losse
 
 ## Where to go next (outro)
 
-[links] Draw the two basis boundaries for every related-party loss, and check whether the buyer is a controlled entity before calling a building's gain capital. [date] Good luck on the exam.
+[links] Draw the two basis boundaries for every related-party loss, and check whether the buyer is a controlled entity before calling a building's gain capital. [date] Thank you for studying with us, and good luck on TCP.

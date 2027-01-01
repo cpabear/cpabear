@@ -313,4 +313,4 @@ So when somebody sells a home, ask about [ti1] each part of the gain. [r1] Did t
 
 ## Where to go next (outro)
 
-[links] So the next time that you see a home sale, don't start with the $250,000. Start with what it can't cover. [next] And if you sell your home at a loss? You can't deduct any of it. In the next video, we'll look at the losses that never count. [date] See you there.
+[links] So the next time that you see a home sale, don't start with the $250,000. Start with what it can't cover. [next] And if you sell your home at a loss? You can't deduct any of it. In the next video, we'll look at the losses that never count. [date] Happy studying.

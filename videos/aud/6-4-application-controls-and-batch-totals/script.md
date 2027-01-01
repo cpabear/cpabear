@@ -388,4 +388,4 @@ So, here's all of it. [r1] As you type, the program asks if it's on the list, if
 
 ## Where to go next (outro)
 
-[links] So a total that means nothing can find the bill that went to the wrong shop. [next] In the next video, the computer's checks are good, but the controls under them are not. We'll see what that does to the audit. [date] See you there.
+[links] So a total that means nothing can find the bill that went to the wrong shop. [next] In the next video, the computer's checks are good, but the controls under them are not. We'll see what that does to the audit. [date] Until then, take care.

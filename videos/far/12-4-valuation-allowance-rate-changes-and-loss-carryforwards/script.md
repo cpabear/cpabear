@@ -297,4 +297,4 @@ Let's put it on one screen. [y1] A loss, times the enacted rate, [y1b] gives you
 
 ## Where to go next (outro)
 
-[links] So whenever you see a deferred tax asset, ask how much of it the company will really use, and at what rate. [next] In the next video, we'll look at a deduction that the IRS might not agree with. [date] See you there.
+[links] So whenever you see a deferred tax asset, ask how much of it the company will really use, and at what rate. [next] In the next video, we'll look at a deduction that the IRS might not agree with. [date] Take your time.

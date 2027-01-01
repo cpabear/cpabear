@@ -314,4 +314,4 @@ So that's a sample without statistics, [ti1] from start to finish. [r1] Take the
 
 ## Where to go next (outro)
 
-[links] So you don't need statistics to take a sample, but you do need a reason for every step. [next] In the next video, we'll take everything that makes a sample bigger or smaller, and put it side by side. [date] See you there.
+[links] So you don't need statistics to take a sample, but you do need a reason for every step. [next] In the next video, we'll take everything that makes a sample bigger or smaller, and put it side by side.

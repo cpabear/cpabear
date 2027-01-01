@@ -327,4 +327,4 @@ Keep the map clear: keep it shut unless [ti1] a rule opens it. [r1] Sharing or r
 
 ## Where to go next (outro)
 
-[links] Before you hand over any sheet from a client's folder, ask two questions: who owns this paper, and which rule lets you show it? [next] Next, we move into business law, starting with how an agency begins and what an agent owes the principal. [date] See you there.
+[links] Before you hand over any sheet from a client's folder, ask two questions: who owns this paper, and which rule lets you show it? [next] Next, we move into business law, starting with how an agency begins and what an agent owes the principal. [date] Rest your eyes for a minute first.

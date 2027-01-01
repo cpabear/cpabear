@@ -203,4 +203,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] [next] In the next video, Panda goes the other way. It gives its customers more time to pay, so that it can sell more. We'll find out if that's worth it. [date] See you there.
+[links] [next] In the next video, Panda goes the other way. It gives its customers more time to pay, so that it can sell more. We'll find out if that's worth it. [date] Nice work getting through this one.

@@ -205,4 +205,4 @@ It wants the lowest cost that still meets the objective. So check the time first
 
 ## Where to go next (outro)
 
-[links] So the next time something goes down, look both ways. How far back is the last good copy, and how far ahead is the moment it works again? [next] In the next video, we'll go back to those copies. A database is gone, there are four backups, and you have to work out which ones to restore. [date] See you there.
+[links] So the next time something goes down, look both ways. How far back is the last good copy, and how far ahead is the moment it works again? [next] In the next video, we'll go back to those copies. A database is gone, there are four backups, and you have to work out which ones to restore.

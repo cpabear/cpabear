@@ -179,4 +179,4 @@ Let's put Kodiak on the map. [t1] The ledger's with one public provider. [t2] Th
 
 ## Where to go next (outro)
 
-[links] So before anything moves, ask whose building it is, who else is in it, and how you'd get out. [next] In the next video, we'll go inside the one system that sales, inventory, and accounting all share. One wrong price goes in, and we'll see how far it gets. [date] See you there.
+[links] So before anything moves, ask whose building it is, who else is in it, and how you'd get out. [next] In the next video, we'll go inside the one system that sales, inventory, and accounting all share. One wrong price goes in, and we'll see how far it gets.

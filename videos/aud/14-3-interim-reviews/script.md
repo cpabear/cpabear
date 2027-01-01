@@ -335,4 +335,4 @@ So here's how you review a quarter. [r1] It's done by [a1] the company's own aud
 
 ## Where to go next (outro)
 
-[links] So when you read a review report, remember what it says. We saw nothing wrong, and that's all it promises. [next] In the next video, we'll go back to audits, but for companies that don't follow GAAP. They do that on purpose, and it's allowed. [date] See you there.
+[links] So when you read a review report, remember what it says. We saw nothing wrong, and that's all it promises. [next] In the next video, we'll go back to audits, but for companies that don't follow GAAP. They do that on purpose, and it's allowed.

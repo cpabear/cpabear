@@ -336,4 +336,4 @@ Here is the whole roadmap for one account. [r1] Open last year's file as a start
 
 ## Where to go next (outro)
 
-[links] A sharp audit plan is never copied from last year and never locked once fieldwork starts. [next] In the next video, we'll see why what a company watches tells you what it might fake, from covenants and bonuses to accounting choices. [date] See you there.
+[links] A sharp audit plan is never copied from last year and never locked once fieldwork starts. [next] In the next video, we'll see why what a company watches tells you what it might fake, from covenants and bonuses to accounting choices.

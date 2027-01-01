@@ -234,4 +234,4 @@ Start with the land that goes in. [a1] For both kinds of company, it goes in at 
 
 ## Where to go next (outro)
 
-[links] That's the end of unit 7. [next] In the next video, we'll start on trusts. We'll meet everybody who's in one, and find out which of them gets the tax bill. [date] See you there.
+[links] That's the end of unit 7. [next] In the next video, we'll start on trusts. We'll meet everybody who's in one, and find out which of them gets the tax bill. [date] See if you can guess the answer first.

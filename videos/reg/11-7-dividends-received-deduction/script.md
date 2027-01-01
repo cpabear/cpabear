@@ -319,4 +319,4 @@ So take these [ti1] in order. [w1] Who paid the dividend? [w1b] It should be [w1
 
 ## Where to go next (outro)
 
-[links] The deduction is there so that one profit isn't taxed again at every step. Keep that in mind, and the rows make sense. [next] In the next video, a corporation has an old loss, a gift, and a dividend, all in one year, and we'll see why the order of the limits matters. [date] See you there.
+[links] The deduction is there so that one profit isn't taxed again at every step. Keep that in mind, and the rows make sense. [next] In the next video, a corporation has an old loss, a gift, and a dividend, all in one year, and we'll see why the order of the limits matters. [date] You'll want a calculator for that one.

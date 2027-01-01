@@ -316,4 +316,4 @@ So, [ti1] who's liable? For a contract, say that the agent had authority, and as
 
 ## Where to go next (outro)
 
-[links] So before you decide who pays, ask what the other side knew, and whose work was being done. [next] In the next video, we'll go through six cases, and in each one, we'll decide who has to pay: the principal, the agent, both, or nobody. [date] See you there.
+[links] So before you decide who pays, ask what the other side knew, and whose work was being done. [next] In the next video, we'll go through six cases, and in each one, we'll decide who has to pay: the principal, the agent, both, or nobody.

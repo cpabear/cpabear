@@ -343,4 +343,4 @@ So here's the order. [i1] Start with the income [i1b] [i1c] before the gift, the
 
 ## Where to go next (outro)
 
-[links] Each limit is a percentage of some income. So before you multiply, ask which income it is. [next] In the next video, we'll look at three expenses that the tax law cuts: pay, bad debts, and interest. [date] See you there.
+[links] Each limit is a percentage of some income. So before you multiply, ask which income it is. [next] In the next video, we'll look at three expenses that the tax law cuts: pay, bad debts, and interest. [date] Before you go, write down the one thing you want to remember.

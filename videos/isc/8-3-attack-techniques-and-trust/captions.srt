@@ -706,15 +706,11 @@ shop, and look at a real store.
 It's Target, in 2013.
 
 159
-00:07:17,727 --> 00:07:20,103
+00:07:17,727 --> 00:07:19,901
 We'll follow one attack
 through six stages,
 
 160
-00:07:20,103 --> 00:07:23,127
+00:07:19,901 --> 00:07:23,068
 and mark every place where
 somebody could've stopped it.
-
-161
-00:07:23,127 --> 00:07:23,927
-See you there.

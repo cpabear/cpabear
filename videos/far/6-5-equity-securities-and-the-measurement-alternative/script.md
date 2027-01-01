@@ -300,4 +300,4 @@ Here's all of it on one screen. [r1] If there's a price to look up, [r1b] it's [
 
 ## Where to go next (outro)
 
-[links] So when a company like Berkshire reports a huge gain or a huge loss, look at how much of it is just the price of its stocks. [next] In the next video, the stake gets bigger, and the price stops mattering. We'll use the equity method. [date] See you there.
+[links] So when a company like Berkshire reports a huge gain or a huge loss, look at how much of it is just the price of its stocks. [next] In the next video, the stake gets bigger, and the price stops mattering. We'll use the equity method.

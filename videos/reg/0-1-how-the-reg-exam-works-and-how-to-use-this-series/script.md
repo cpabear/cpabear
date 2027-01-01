@@ -323,4 +323,4 @@ Here's the whole thing. [r1] The three tax areas are [z1] about two thirds of RE
 
 ## Where to go next (outro)
 
-[links] So that's the exam, and that's the plan. [next] In the next video, we'll go to a small tax office. A CPA there has never seen a client's return, and she can speak to the IRS about anything on it. The man who prepared it can only go part of the way. We'll find out why. [date] See you there.
+[links] So that's the exam, and that's the plan. [next] In the next video, we'll go to a small tax office. A CPA there has never seen a client's return, and she can speak to the IRS about anything on it. The man who prepared it can only go part of the way. We'll find out why. [date] Stretch your legs first.

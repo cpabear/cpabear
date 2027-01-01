@@ -335,4 +335,4 @@ So how far does [ti1] one test go? [z1] It covers the months that you tested, [z
 
 ## Where to go next (outro)
 
-[links] One test speaks only for the months that it looked at. The rest of the year still needs your work. [next] Next time, a manager reads a report and signs it, and we have to find out if anybody really looked. [date] See you there.
+[links] One test speaks only for the months that it looked at. The rest of the year still needs your work. [next] Next time, a manager reads a report and signs it, and we have to find out if anybody really looked.

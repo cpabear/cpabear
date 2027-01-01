@@ -310,4 +310,4 @@ So here's what happens when [ti1] a partner gets paid. [r1] A guaranteed payment
 
 ## Where to go next (outro)
 
-[links] So when a partner gets a check, ask what it's for, before you ask how much. [next] In the next video, we'll follow one partner's basis for four years, with a loss that's too big for it, and later, too much cash. [date] See you there.
+[links] So when a partner gets a check, ask what it's for, before you ask how much. [next] In the next video, we'll follow one partner's basis for four years, with a loss that's too big for it, and later, too much cash. [date] If you have time for one more, make it that one.

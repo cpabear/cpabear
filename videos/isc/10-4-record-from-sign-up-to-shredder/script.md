@@ -172,4 +172,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the next time somebody says that the old disks were shredded, ask how many. [next] In the next video, the customer doesn't wait for the schedule. She writes in, and says, delete my data. We'll follow that one request, day by day, for three weeks. [date] See you there.
+[links] So the next time somebody says that the old disks were shredded, ask how many. [next] In the next video, the customer doesn't wait for the schedule. She writes in, and says, delete my data. We'll follow that one request, day by day, for three weeks.

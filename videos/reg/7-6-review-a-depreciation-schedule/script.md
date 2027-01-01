@@ -376,4 +376,4 @@ Here are [ti1] six habits to take with you. [r1] Read the notes first, [r1b] and
 
 ## Where to go next (outro)
 
-[links] The math on a schedule is almost never the problem, so go and check the facts. [next] In the next video, the software has a list of messages about a schedule, and we'll clear them, one invoice at a time. [date] See you there.
+[links] The math on a schedule is almost never the problem, so go and check the facts. [next] In the next video, the software has a list of messages about a schedule, and we'll clear them, one invoice at a time.

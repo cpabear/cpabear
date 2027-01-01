@@ -306,4 +306,4 @@ So with a client, ask whose secret it is, and [ti1] whose paper. [r1] You need h
 
 ## Send-off (outro)
 
-[links] Now you know what to hand over, and what to keep to yourself. [next] Next time, a client is a public company, and the {SEC|S E C} and the PCAOB add rules of their own. [date] See you there.
+[links] Now you know what to hand over, and what to keep to yourself. [next] Next time, a client is a public company, and the {SEC|S E C} and the PCAOB add rules of their own.

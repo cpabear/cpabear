@@ -174,4 +174,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So for any budget like this, draw the two bars. What do you need, and where does it come from? [next] In the next video, we'll turn these plans into cash, month by month. We'll look at a company whose sales are growing fast, and it needs a loan because of it. [date] See you there.
+[links] So for any budget like this, draw the two bars. What do you need, and where does it come from? [next] In the next video, we'll turn these plans into cash, month by month. We'll look at a company whose sales are growing fast, and it needs a loan because of it.

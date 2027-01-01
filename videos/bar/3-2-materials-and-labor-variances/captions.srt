@@ -632,15 +632,11 @@ shows you a variance of zero,
 draw the rectangle before you go home.
 
 143
-00:08:56,954 --> 00:09:00,064
+00:08:56,954 --> 00:08:59,904
 In the next video, we'll
 do the same for overhead,
 
 144
-00:09:00,064 --> 00:09:04,594
+00:08:59,904 --> 00:09:04,527
 and we'll meet a variance that has
 nothing to do with what anybody spent.
-
-145
-00:09:04,594 --> 00:09:05,588
-See you there.

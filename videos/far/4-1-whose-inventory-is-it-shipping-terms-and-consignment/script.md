@@ -334,4 +334,4 @@ Here's the whole thing. [r1] On the road, FOB shipping point, it's [r1b] the buy
 
 ## Where to go next (outro)
 
-[links] So the next time you pass a truck on the highway in December, remember that somebody has to count what's in it. [next] In the next video, the same goods come in at three different prices, and we'll see which one goes out with the sale. [date] See you there.
+[links] So the next time you pass a truck on the highway in December, remember that somebody has to count what's in it. [next] In the next video, the same goods come in at three different prices, and we'll see which one goes out with the sale. [date] Before then, close your eyes and list today's main points.

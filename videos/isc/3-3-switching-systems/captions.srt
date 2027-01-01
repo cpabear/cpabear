@@ -659,9 +659,5 @@ and nobody presses a
 button to send them out.
 
 149
-00:06:49,573 --> 00:06:51,113
+00:06:49,573 --> 00:06:51,093
 So where did the approval go?
-
-150
-00:06:51,113 --> 00:06:51,973
-See you there.

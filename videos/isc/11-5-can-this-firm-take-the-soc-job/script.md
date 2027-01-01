@@ -211,4 +211,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So before you say yes, find out who's inside the report, and look in your own files. [next] In the next video, the year is over, and the testing's done, and then somebody tells you something new. We'll see what you have to do about it. [date] See you there.
+[links] So before you say yes, find out who's inside the report, and look in your own files. [next] In the next video, the year is over, and the testing's done, and then somebody tells you something new. We'll see what you have to do about it.

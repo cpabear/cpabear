@@ -627,9 +627,5 @@ that it's been robbed.
 From that minute, three clocks start,
 
 143
-00:06:27,668 --> 00:06:29,811
+00:06:27,668 --> 00:06:29,871
 and they don't run out on the same day.
-
-144
-00:06:29,811 --> 00:06:30,711
-See you there.

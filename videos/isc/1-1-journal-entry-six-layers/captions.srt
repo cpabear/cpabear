@@ -619,10 +619,6 @@ In the next video, Polar moves
 some of its systems to the cloud,
 
 139
-00:06:24,059 --> 00:06:27,511
+00:06:24,059 --> 00:06:27,531
 and we'll see which of these
 layers it still has to look after.
-
-140
-00:06:27,511 --> 00:06:28,331
-See you there.

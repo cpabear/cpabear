@@ -335,4 +335,4 @@ So look for what connects the contract to [ti1] the principal. [r1] If it [r1w] 
 
 ## Where to go next (outro)
 
-[links] So don't ask if the agent was allowed to sign. Ask what the principal said, who heard it, and when. [next] In the next video, an agent buys something in her own name, and doesn't say who it's really for. Then nobody pays the seller. [date] See you there.
+[links] So don't ask if the agent was allowed to sign. Ask what the principal said, who heard it, and when. [next] In the next video, an agent buys something in her own name, and doesn't say who it's really for. Then nobody pays the seller.

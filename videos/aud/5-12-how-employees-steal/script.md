@@ -346,4 +346,4 @@ Let's tie [ti1] every scheme to its test. [r1] Misappropriation thrives on [z1] 
 
 ## Where to go next (outro)
 
-[links] Knowing how thieves hide their tracks lets you pick the one test that breaks the cover-up open. [next] In the next video, a company breaks the law, and we trace who has to be told, from management to the board to the SEC, and what that does to the auditor's report. [date] See you there.
+[links] Knowing how thieves hide their tracks lets you pick the one test that breaks the cover-up open. [next] In the next video, a company breaks the law, and we trace who has to be told, from management to the board to the SEC, and what that does to the auditor's report.

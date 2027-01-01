@@ -617,10 +617,6 @@ In the next video, we'll open the
 database that Polar buys things with,
 
 139
-00:06:20,281 --> 00:06:23,714
+00:06:20,281 --> 00:06:23,654
 hold it up against its own rules,
 and find six things wrong.
-
-140
-00:06:23,714 --> 00:06:24,534
-See you there.

@@ -591,19 +591,15 @@ don't think of it as extra income.
 Think of it as early.
 
 134
-00:08:13,137 --> 00:08:17,068
+00:08:13,137 --> 00:08:16,952
 In the next video, we'll work
 through a full simulation on this,
 
 135
-00:08:17,068 --> 00:08:21,302
+00:08:16,952 --> 00:08:21,061
 with a three-year loan, a swap that
 goes up and then comes back down,
 
 136
-00:08:21,302 --> 00:08:23,257
+00:08:21,061 --> 00:08:23,281
 and the entries for both years.
-
-137
-00:08:23,257 --> 00:08:24,283
-See you there.

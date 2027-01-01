@@ -184,4 +184,4 @@ It's the endorsement. [ok] That's taking part in a campaign, and one statement i
 
 ## Where to go next (outro)
 
-[links] So if somebody asks what an organization can get away with, start with how much is allowed. For a couple of things, it's none. [next] In the next video, the museum starts to make money in other ways, like a gift shop, and a parking lot. When does a charity pay tax like a business? [date] See you there.
+[links] So if somebody asks what an organization can get away with, start with how much is allowed. For a couple of things, it's none. [next] In the next video, the museum starts to make money in other ways, like a gift shop, and a parking lot. When does a charity pay tax like a business? [date] Think it over until then.

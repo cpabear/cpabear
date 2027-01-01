@@ -342,4 +342,4 @@ Here's the whole thing. [r1] The current, quick, and cash ratios: [r1b] each one
 
 ## Where to go next (outro)
 
-[links] So a company can make money on every sale, and still run out of cash while it waits. [next] In the next video, we'll use ratios to ask who paid for a company's assets, and what its owners earn on their part. [date] See you there.
+[links] So a company can make money on every sale, and still run out of cash while it waits. [next] In the next video, we'll use ratios to ask who paid for a company's assets, and what its owners earn on their part.

@@ -328,4 +328,4 @@ Here's all of it on one screen. [r1] You consolidate when you have [r1b] [z1] co
 
 ## Where to go next (outro)
 
-[links] So when you read a big company's statements, remember that you're looking at many sets of books, added up as if they were one. [next] In the next video, the parent sells toys to its own subsidiary, and records a profit. Is it real? [date] See you there.
+[links] So when you read a big company's statements, remember that you're looking at many sets of books, added up as if they were one. [next] In the next video, the parent sells toys to its own subsidiary, and records a profit. Is it real? [date] See if you can guess the answer first.

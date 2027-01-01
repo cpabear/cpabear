@@ -325,4 +325,4 @@ So here's the whole thing. [ti1] [r1] Use the value [r1b] at death, [r2] even wh
 
 ## Where to go next (outro)
 
-[links] So what somebody sells while they're alive, and what they keep, can change their family's tax by a lot. [next] In the next video, somebody sells her shares at a loss, buys them right back, and finds out that the loss has to wait. [date] See you there.
+[links] So what somebody sells while they're alive, and what they keep, can change their family's tax by a lot. [next] In the next video, somebody sells her shares at a loss, buys them right back, and finds out that the loss has to wait. [date] If you have time for one more, make it that one.

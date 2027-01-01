@@ -327,4 +327,4 @@ Here is everything after the report is out [ti1] in six lines. [r1] Under GAAS, 
 
 ## Where to go next (outro)
 
-[links] After the report leaves your desk, your duty restarts only when a gap surfaces in your own work or when your report enters a public offering. [next] In the next video, we start the reporting unit and build an auditor's report from scratch, section by section. [date] See you there.
+[links] After the report leaves your desk, your duty restarts only when a gap surfaces in your own work or when your report enters a public offering. [next] In the next video, we start the reporting unit and build an auditor's report from scratch, section by section. [date] We'll see you there.

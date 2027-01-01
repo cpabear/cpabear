@@ -394,4 +394,4 @@ So, [r1] there are two kinds of fraud, [z1] false reporting, and [z1b] stealing.
 
 ## Where to go next (outro)
 
-[links] So when you hear something odd about a company, ask if it's a reason, a chance, or an excuse. [next] Dale needed a gap in the controls. The boss can walk right around them. In the next video, somebody makes a journal entry late at night, after the books are closed, and we find out why. [date] See you there.
+[links] So when you hear something odd about a company, ask if it's a reason, a chance, or an excuse. [next] Dale needed a gap in the controls. The boss can walk right around them. In the next video, somebody makes a journal entry late at night, after the books are closed, and we find out why.

@@ -349,4 +349,4 @@ Here are the rules behind all five calls, in [ti1] six lines. [r1] Substantial a
 
 ## Where to go next (outro)
 
-[links] Every uncertain return item comes down to three steps: weigh the primary law, check for records or shelter traps, and pick the right form before anyone signs. [next] In the next video, we turn from return positions to client secrets in What a CPA may tell, and to whom: confidentiality exceptions, subpoenas, and working papers. [date] See you there.
+[links] Every uncertain return item comes down to three steps: weigh the primary law, check for records or shelter traps, and pick the right form before anyone signs. [next] In the next video, we turn from return positions to client secrets in What a CPA may tell, and to whom: confidentiality exceptions, subpoenas, and working papers. [date] Take your time.

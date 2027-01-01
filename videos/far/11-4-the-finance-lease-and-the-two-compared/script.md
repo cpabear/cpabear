@@ -339,4 +339,4 @@ Here's the whole thing. [y1] A finance lease has [y1b] two costs, [z1] interest 
 
 ## Where to go next (outro)
 
-[links] So two trucks can cost exactly the same, and still look different in every statement. When you compare two companies, find out how they lease. [next] In the next video, we'll work through four lease liabilities, each with a catch of its own. [date] See you there.
+[links] So two trucks can cost exactly the same, and still look different in every statement. When you compare two companies, find out how they lease. [next] In the next video, we'll work through four lease liabilities, each with a catch of its own.

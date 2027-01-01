@@ -363,4 +363,4 @@ recap
 
 ## Where to go next (outro)
 
-[links] So 2% against 6% was never the right comparison. It was 6.2 against 6. [next] In the next video, we go from counting mistakes to counting dollars, and every dollar gets a number. [date] See you there.
+[links] So 2% against 6% was never the right comparison. It was 6.2 against 6. [next] In the next video, we go from counting mistakes to counting dollars, and every dollar gets a number.

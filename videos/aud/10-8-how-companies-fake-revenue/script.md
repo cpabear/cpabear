@@ -339,4 +339,4 @@ So watch for how revenue fraud [ti1] shows up. [r1] Revenue fraud is [r1b] presu
 
 ## Where to go next (outro)
 
-[links] Documents inside the accounting file can look spotless while the numbers outside tell a very different story. [next] In the next video, we turn to property and equipment to audit depreciation and test management's impairment cash flows. [date] See you there.
+[links] Documents inside the accounting file can look spotless while the numbers outside tell a very different story. [next] In the next video, we turn to property and equipment to audit depreciation and test management's impairment cash flows.

@@ -644,9 +644,5 @@ Somebody has drafted a SOC 2
 report, and it's full of mistakes,
 
 145
-00:06:46,123 --> 00:06:47,547
+00:06:46,123 --> 00:06:47,587
 and you get to fix it.
-
-146
-00:06:47,547 --> 00:06:48,407
-See you there.

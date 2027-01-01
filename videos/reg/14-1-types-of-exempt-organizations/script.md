@@ -341,4 +341,4 @@ First, ask [ti1] who it serves. [ra] A public charity gives [rab] the higher lim
 
 ## Where to go next (outro)
 
-[links] So when a group says that it's tax-exempt, that's about its own tax, and you still have to ask about yours. [next] In the next video, a company sells to customers across the state line. When can that other state tax it? [date] See you there.
+[links] So when a group says that it's tax-exempt, that's about its own tax, and you still have to ask about yours. [next] In the next video, a company sells to customers across the state line. When can that other state tax it? [date] See if you can guess the answer first.

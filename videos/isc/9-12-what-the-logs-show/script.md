@@ -206,4 +206,4 @@ Here is what the logs show, on one screen. [r1] Tell the sensors apart: [r1b] an
 
 ## Where to go next (outro)
 
-[links] Logs and sensors show what happens while systems run. [next] In the next video, we test defenses ahead of time with vulnerability scans, penetration tests, and remediation deadlines. [date] See you there.
+[links] Logs and sensors show what happens while systems run. [next] In the next video, we test defenses ahead of time with vulnerability scans, penetration tests, and remediation deadlines. [date] Get a glass of water first.

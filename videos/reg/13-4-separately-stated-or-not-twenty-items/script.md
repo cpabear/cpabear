@@ -377,4 +377,4 @@ So before you pick a line, [ti1] ask why. [ra] The everyday business goes into [
 
 ## Where to go next (outro)
 
-[links] If an item has you stuck, ask what it would do on the owner's own return. [next] In the next video, we'll take one owner's K-1, and see what each line does to the basis of their stock, because the order matters. [date] See you there.
+[links] If an item has you stuck, ask what it would do on the owner's own return. [next] In the next video, we'll take one owner's K-1, and see what each line does to the basis of their stock, because the order matters.

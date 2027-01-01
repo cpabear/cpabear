@@ -200,4 +200,4 @@ Start with the deal. [w1] The tax falls on a room, [w1b] and that's between a ho
 
 ## Where to go next (outro)
 
-[links] Cash in the bank doesn't make it revenue. For every check, ask what it's for, and what still has to happen. [next] In the next video, a small city sells bonds, puts up a building, and lets its workers save their vacation. We'll follow all three through two sets of books. [date] See you there.
+[links] Cash in the bank doesn't make it revenue. For every check, ask what it's for, and what still has to happen. [next] In the next video, a small city sells bonds, puts up a building, and lets its workers save their vacation. We'll follow all three through two sets of books. [date] Go get a snack first.

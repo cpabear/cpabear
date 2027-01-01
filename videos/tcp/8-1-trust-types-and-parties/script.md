@@ -187,4 +187,4 @@ It's the one about his wife. [ok] She hasn't been paid anything yet, and maybe s
 
 ## Where to go next (outro)
 
-[links] So before you tax a trust, read the agreement, and look for strings. [next] In the next video, Ruth has let go, and the bank has its receipts for the year. We'll work out how much of Clara's check is taxable income. [date] See you there.
+[links] So before you tax a trust, read the agreement, and look for strings. [next] In the next video, Ruth has let go, and the bank has its receipts for the year. We'll work out how much of Clara's check is taxable income. [date] Thanks for listening.

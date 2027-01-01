@@ -209,4 +209,4 @@ Here are the six rules [ti1] on one screen. [r1] Gift splitting requires married
 
 ## Where to go next (outro)
 
-[links] Check who splits the gift, whether the recipient holds a present interest, and how each business slice is valued before filing Form 709. [next] In the next video, we put five retirement plans side by side to see which one shelters the most income. [date] See you there.
+[links] Check who splits the gift, whether the recipient holds a present interest, and how each business slice is valued before filing Form 709. [next] In the next video, we put five retirement plans side by side to see which one shelters the most income.

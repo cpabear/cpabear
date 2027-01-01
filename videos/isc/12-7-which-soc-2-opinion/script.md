@@ -160,4 +160,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So if somebody asks you for a yes or a no, give them three answers. [next] In the next video, we'll open two whole reports side by side, a {SOC 1|sock one} and a {SOC 2|sock two}, and read them from front to back. [date] See you there.
+[links] So if somebody asks you for a yes or a no, give them three answers. [next] In the next video, we'll open two whole reports side by side, a {SOC 1|sock one} and a {SOC 2|sock two}, and read them from front to back.

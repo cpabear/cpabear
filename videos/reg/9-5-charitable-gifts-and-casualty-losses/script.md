@@ -323,4 +323,4 @@ So, how much of it counts? [r1] Shares that you've had for over a year count at 
 
 ## Where to go next (outro)
 
-[links] With a gift or with a loss, what you paid for something can matter as much as what it's worth. [next] In the next video, it's a deduction for people with a business of their own, and it can be 20% of their profit. [date] See you there.
+[links] With a gift or with a loss, what you paid for something can matter as much as what it's worth. [next] In the next video, it's a deduction for people with a business of their own, and it can be 20% of their profit.

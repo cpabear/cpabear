@@ -375,4 +375,4 @@ Here are [ti1] six checks to take with you. [r1] Take a gain out of operating, [
 
 ## Where to go next (outro)
 
-[links] The total can't show you which line is wrong, so check them all. [next] In the next video, we'll review a note to the financial statements, one sentence at a time. [date] See you there.
+[links] The total can't show you which line is wrong, so check them all. [next] In the next video, we'll review a note to the financial statements, one sentence at a time. [date] Good work today.

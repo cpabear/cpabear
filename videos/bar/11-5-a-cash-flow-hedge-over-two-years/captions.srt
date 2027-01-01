@@ -623,7 +623,3 @@ back to leases, but this time,
 140
 00:09:08,845 --> 00:09:11,434
 you're the one who owns the building.
-
-141
-00:09:11,434 --> 00:09:12,509
-See you there.

@@ -362,4 +362,4 @@ Here's the whole thing: the loss first, then [ti1] the recovery. [h1] With a cla
 
 ## Where to go next (outro)
 
-[links] So write down the whole loss first. Then ask, as a separate question, who will probably pay you back. [next] In the next video, we'll look at promises: contracts to buy things, guarantees, warranties, and free gifts. [date] See you there.
+[links] So write down the whole loss first. Then ask, as a separate question, who will probably pay you back. [next] In the next video, we'll look at promises: contracts to buy things, guarantees, warranties, and free gifts.

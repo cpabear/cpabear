@@ -304,4 +304,4 @@ Put control results and [ti1] dual-purpose tests together in six rules. [r1] Ass
 
 ## Where to go next (outro)
 
-[links] A control test only earns its keep when its results shape the rest of your audit plan. [next] In the next video, we'll look at an exception in a substantive test and decide whether it's a one-time mistake or a pattern across the account. [date] See you there.
+[links] A control test only earns its keep when its results shape the rest of your audit plan. [next] In the next video, we'll look at an exception in a substantive test and decide whether it's a one-time mistake or a pattern across the account. [date] Look over the recap once more before you go.

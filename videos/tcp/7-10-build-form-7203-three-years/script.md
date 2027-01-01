@@ -325,4 +325,4 @@ Here it is on one screen. [r1] Adjust stock basis in order: [r1b] [z1] income, d
 
 ## Where to go next (outro)
 
-[links] That is Form 7203 across three years. [next] In the next video, we turn to partnerships and see how contributing property and debt sets both inside and outside basis. [date] See you there.
+[links] That is Form 7203 across three years. [next] In the next video, we turn to partnerships and see how contributing property and debt sets both inside and outside basis. [date] Hope to see you there.

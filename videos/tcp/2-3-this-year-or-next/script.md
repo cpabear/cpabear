@@ -148,4 +148,4 @@ Ask the same thing about each one. Could Quinn have the money in December? [a] H
 
 ## Where to go next (outro)
 
-[links] [next] In the next video, Arlo gives $8,000 to charity every year, and it hardly changes his tax. So we'll move two years of gifts to the same side of the line, and see what happens. [date] See you there.
+[links] [next] In the next video, Arlo gives $8,000 to charity every year, and it hardly changes his tax. So we'll move two years of gifts to the same side of the line, and see what happens. [date] Let this one sink in first.

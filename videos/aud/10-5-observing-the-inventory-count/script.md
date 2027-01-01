@@ -385,4 +385,4 @@ So let's put it together: watch it, [ti1] test it, and tie it out. [r1] The comp
 
 ## Send-off (outro)
 
-[links] Two tests agreed, and 60 backpacks were still missing. So at every count, turn around. [next] In the next video, we'll look for the inventory that you can't see: in a warehouse, in somebody else's shop, and on the road. [date] See you there.
+[links] Two tests agreed, and 60 backpacks were still missing. So at every count, turn around. [next] In the next video, we'll look for the inventory that you can't see: in a warehouse, in somebody else's shop, and on the road. [date] Keep a calculator nearby.

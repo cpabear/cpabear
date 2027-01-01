@@ -212,4 +212,4 @@ Here is the whole network closed on one screen. [r1] On office Wi-Fi, [r1b] pair
 
 ## Where to go next (outro)
 
-[links] Every control we covered tries to stop intruders at the door. [next] In the next video, we watch what happens when someone gets past those doors: intrusion detection, intrusion prevention, SIEM correlation, and reading a real attack from the logs. [date] See you there.
+[links] Every control we covered tries to stop intruders at the door. [next] In the next video, we watch what happens when someone gets past those doors: intrusion detection, intrusion prevention, SIEM correlation, and reading a real attack from the logs. [date] Good work today.

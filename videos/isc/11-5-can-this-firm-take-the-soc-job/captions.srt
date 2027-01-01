@@ -642,9 +642,5 @@ over, and the testing's done,
 and then somebody tells you something new.
 
 146
-00:06:24,586 --> 00:06:26,026
+00:06:24,586 --> 00:06:26,136
 We'll see what you have to do about it.
-
-147
-00:06:26,026 --> 00:06:26,846
-See you there.

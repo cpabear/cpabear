@@ -357,4 +357,4 @@ So here's the pair. [r1] You test with a smaller number, because [z1] small mist
 
 ## Where to go next (outro)
 
-[links] Grizzly's $200,000 lasted until February, and that's normal. [next] In the next video, we'll look at the risk that we sign the wrong opinion, and we'll put numbers on that, too. [date] See you there.
+[links] Grizzly's $200,000 lasted until February, and that's normal. [next] In the next video, we'll look at the risk that we sign the wrong opinion, and we'll put numbers on that, too.

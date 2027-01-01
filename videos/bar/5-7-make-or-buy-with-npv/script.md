@@ -234,4 +234,4 @@ Here's what to take to your next one. [k1] Ask what changes, [k1b] and don't let
 
 ## Where to go next (outro)
 
-[links] That's one whole simulation, and it started with 90 cents. [next] In the next video, a stock doesn't move at all, and an option on it gets more expensive. We'll find out why, and we won't need the formula. [date] See you there.
+[links] That's one whole simulation, and it started with 90 cents. [next] In the next video, a stock doesn't move at all, and an option on it gets more expensive. We'll find out why, and we won't need the formula. [date] Before then, close your eyes and list today's main points.

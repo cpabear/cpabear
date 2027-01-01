@@ -359,4 +359,4 @@ So for every gift, ask [ti1] who restricted it, and [ti2] for what. [r1] With no
 
 ## Where to go next (outro)
 
-[links] With a gift of cash, look for the donor's words, not the board's. [next] Next, we'll go across Bear City to its government, where the same fire truck costs $200,000 in one statement, and $20,000 in another. [date] See you there.
+[links] With a gift of cash, look for the donor's words, not the board's. [next] Next, we'll go across Bear City to its government, where the same fire truck costs $200,000 in one statement, and $20,000 in another.

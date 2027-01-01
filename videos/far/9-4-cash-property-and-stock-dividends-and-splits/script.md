@@ -348,4 +348,4 @@ Here's all of it on one screen. [za] A cash dividend is a liability on [ya] the 
 
 ## Where to go next (outro)
 
-[links] When a question gives you a dividend, ask what left the company. [next] In the next video, the owners aren't stockholders, they're partners, and we'll see how they share the income. [date] See you there.
+[links] When a question gives you a dividend, ask what left the company. [next] In the next video, the owners aren't stockholders, they're partners, and we'll see how they share the income.

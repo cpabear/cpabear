@@ -684,9 +684,5 @@ In the next video, we'll
 sit down beside a clerk,
 
 156
-00:07:07,829 --> 00:07:09,526
+00:07:07,829 --> 00:07:09,586
 and see what really happens.
-
-157
-00:07:09,526 --> 00:07:10,366
-See you there.

@@ -717,7 +717,3 @@ most important number in
 159
 00:07:22,383 --> 00:07:24,366
 one of them has been left blank.
-
-160
-00:07:24,546 --> 00:07:25,466
-See you there.

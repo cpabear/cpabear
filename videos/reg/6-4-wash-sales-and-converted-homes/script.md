@@ -332,4 +332,4 @@ Here's the whole thing. [r1] It's a wash sale if she buys within [k1] 30 days, b
 
 ## Where to go next (outro)
 
-[links] So when a loss isn't allowed, ask where it went. It may be waiting in a basis, or it may be gone. [next] In the next video, somebody starts a business, and somebody else buys one, and we'll see what they can deduct. [date] See you there.
+[links] So when a loss isn't allowed, ask where it went. It may be waiting in a basis, or it may be gone. [next] In the next video, somebody starts a business, and somebody else buys one, and we'll see what they can deduct. [date] Enjoy the rest of your day.

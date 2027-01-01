@@ -420,4 +420,4 @@ So here's how to find the opinion. [r1] First, ask what the problem is. [z1] It'
 
 ## Where to go next (outro)
 
-[links] So the next time that a report isn't clean, look for what went wrong first, and then for how far it goes. [next] In the next video, we'll write a qualified report ourselves, from the first line to the last. [date] See you there.
+[links] So the next time that a report isn't clean, look for what went wrong first, and then for how far it goes. [next] In the next video, we'll write a qualified report ourselves, from the first line to the last.

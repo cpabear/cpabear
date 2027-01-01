@@ -188,4 +188,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So before you call somebody an investor, ask what counts as one business, and look at the years behind them. [next] In the next video, we'll take somebody with three passive activities, net them against each other, and see why renting a building to your own business doesn't help. [date] See you there.
+[links] So before you call somebody an investor, ask what counts as one business, and look at the years behind them. [next] In the next video, we'll take somebody with three passive activities, net them against each other, and see why renting a building to your own business doesn't help. [date] Stretch your legs first.

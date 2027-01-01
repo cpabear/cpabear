@@ -172,4 +172,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] The next time you see a cheaper price, ask which costs would really go away. [next] In the next video, we'll open a full simulation. A company has been buying its tent poles, and it wants to know if it should make them. There are two machines that could do it, and each one wins on something. [date] See you there.
+[links] The next time you see a cheaper price, ask which costs would really go away. [next] In the next video, we'll open a full simulation. A company has been buying its tent poles, and it wants to know if it should make them. There are two machines that could do it, and each one wins on something.

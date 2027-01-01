@@ -591,7 +591,3 @@ an account that belongs to the SEC.
 00:06:16,443 --> 00:06:19,263
 We'll see how passwords fail,
 and what you can add to one.
-
-132
-00:06:19,263 --> 00:06:20,083
-See you there.

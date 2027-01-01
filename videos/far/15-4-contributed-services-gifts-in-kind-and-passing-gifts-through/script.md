@@ -299,4 +299,4 @@ Let's go over it. [z1] Ordinary volunteers? [z1b] [z1c] No entry. [z2] Skilled w
 
 ## Where to go next (outro)
 
-[links] So before you record a gift, ask what it is, and whose it is. [next] In the next video, we'll build a whole statement of activities, and see how one mailing can change how much a charity says it spends on its mission. [date] See you there.
+[links] So before you record a gift, ask what it is, and whose it is. [next] In the next video, we'll build a whole statement of activities, and see how one mailing can change how much a charity says it spends on its mission. [date] See you soon.

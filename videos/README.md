@@ -184,7 +184,7 @@ Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit
 | `question` | No `screen` block: the question comes from the chapter. Say what it is about in a sentence or two, without reading it aloud, then `[stop]` with "Stop the video here, and work it out." and `[pause 8]` |
 | `answer` | The working on the left, and `answers` on the right |
 | `question2`, `answer2`, ... | More questions, in a video of worked problems. The list names them in order: `"question": ["MCQ-FAR-00548", "MCQ-FAR-00551"]`. An answer may take several boards, with `answers` on the last |
-| `outro` | No `screen` block. `[links]` at the start of the narration, `[next]` where the next video is, `[date]` at the last words. The screen names the chapter, its questions, and cpabear.com, and the voice does not. The screen has the `links:` line of the front matter ("Inventory: the chapter and its practice questions" puts the chapter in black and the rest under it in gray), the next video in a green arrow, which stays gray until `[next]`, and cpabear.com at the bottom right |
+| `outro` | No `screen` block. `[links]` at the start of the narration, `[next]` where the next video is, and `[date]` at the goodbye, where there is one. The screen names the chapter, its questions, and cpabear.com, and the voice does not. The screen has the `links:` line of the front matter ("Inventory: the chapter and its practice questions" puts the chapter in black and the rest under it in gray), the next video in a green arrow, which stays gray until `[next]`, and cpabear.com at the bottom right |
 
 ### The screen
 

@@ -592,7 +592,3 @@ Four things have gone wrong,
 00:05:52,877 --> 00:05:55,671
 and we'll sort the bad
 design from the bad days.
-
-134
-00:05:55,671 --> 00:05:56,551
-See you there.

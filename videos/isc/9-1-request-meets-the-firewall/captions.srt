@@ -655,7 +655,3 @@ laptop can get in an office where
 00:06:39,979 --> 00:06:42,859
 everything's connected,
 and in one where it isn't.
-
-147
-00:06:43,039 --> 00:06:43,899
-See you there.

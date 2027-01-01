@@ -341,4 +341,4 @@ Here is the whole playbook for [ti1] audit bias. [r1] For anchoring, rebuild est
 
 ## Where to go next (outro)
 
-[links] Good auditors do not assume they are immune to bias; they build teams and habits that catch it early. [next] Next time, we see who sets the auditing rulebooks, AICPA, PCAOB, and GAO, and what every audit under GAAS must do. [date] See you there.
+[links] Good auditors do not assume they are immune to bias; they build teams and habits that catch it early. [next] Next time, we see who sets the auditing rulebooks, AICPA, PCAOB, and GAO, and what every audit under GAAS must do. [date] Watch this one again first, if any of it was shaky.

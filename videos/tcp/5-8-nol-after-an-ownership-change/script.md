@@ -192,4 +192,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when somebody tries to sell you a loss, ask how fast you can use it. [next] In the next video, one company has a loss this year, and its parent has a profit. We'll see when they can put both on one tax return. [date] See you there.
+[links] So when somebody tries to sell you a loss, ask how fast you can use it. [next] In the next video, one company has a loss this year, and its parent has a profit. We'll see when they can put both on one tax return.

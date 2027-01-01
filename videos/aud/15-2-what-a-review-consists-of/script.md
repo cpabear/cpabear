@@ -350,4 +350,4 @@ So here's a review, in six steps. [r1] Learn [z1] the industry and the company. 
 
 ## Where to go next (outro)
 
-[links] Koala's books are right now, and they're ready for the bank. [next] In the next video, we write the report, and its odd last line: we're not aware of any changes. [date] See you there.
+[links] Koala's books are right now, and they're ready for the bank. [next] In the next video, we write the report, and its odd last line: we're not aware of any changes.

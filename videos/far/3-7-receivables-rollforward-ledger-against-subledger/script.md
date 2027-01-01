@@ -332,4 +332,4 @@ Here it is on one screen. [ti1] Find the difference, explain it, and then fix it
 
 ## Where to go next (outro)
 
-[links] So when two records are only $1,000 apart, don't assume that it's a small problem. [next] In the next video, we'll start on inventory, with goods that are still on the truck. [date] See you there.
+[links] So when two records are only $1,000 apart, don't assume that it's a small problem. [next] In the next video, we'll start on inventory, with goods that are still on the truck. [date] Bring a calculator.

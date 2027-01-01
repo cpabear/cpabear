@@ -378,4 +378,4 @@ Here it is on one screen, for accounts that went up. [r1] For customers, [r1b] s
 
 ## Where to go next (outro)
 
-[links] So for any line, ask what sits between it and the cash. That account has your answer. [next] In the next video, we'll turn to the notes: what they have to say, and how to check them against the statements. [date] See you there.
+[links] So for any line, ask what sits between it and the cash. That account has your answer. [next] In the next video, we'll turn to the notes: what they have to say, and how to check them against the statements.

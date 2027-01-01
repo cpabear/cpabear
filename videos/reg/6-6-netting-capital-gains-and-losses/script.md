@@ -321,4 +321,4 @@ So work it [ti1] in this order. [r1] Sort the sales by time. [r1b] More than one
 
 ## Where to go next (outro)
 
-[links] So never add up a year of sales in one long line. Make two columns first, and keep them apart until the end. [next] In the next video, we'll follow one person's losses for three years, with bad stock, a bad loan, and what's left over at the end of each year. [date] See you there.
+[links] So never add up a year of sales in one long line. Make two columns first, and keep them apart until the end. [next] In the next video, we'll follow one person's losses for three years, with bad stock, a bad loan, and what's left over at the end of each year. [date] That one's next.

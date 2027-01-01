@@ -363,4 +363,4 @@ Let's put [ti1] it together. [r1] When the mail is opened, [r1b] list each check
 
 ## Send-off (outro)
 
-[links] So for any control over cash, ask two things: what could go missing here, and who would notice? [next] Next, controls over inventory and production, where what can go missing is a lot bigger than a check. [date] See you there.
+[links] So for any control over cash, ask two things: what could go missing here, and who would notice? [next] Next, controls over inventory and production, where what can go missing is a lot bigger than a check.

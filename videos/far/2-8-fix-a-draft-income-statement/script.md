@@ -349,4 +349,4 @@ Here it is on one screen. [r1] Shipping goods to customers [r1b] is a selling ex
 
 ## Where to go next (outro)
 
-[links] That's how to check a draft income statement. [next] In the next video, we'll start on cash flows, and sort them into operating, investing, and financing. [date] See you there.
+[links] That's how to check a draft income statement. [next] In the next video, we'll start on cash flows, and sort them into operating, investing, and financing. [date] Go get a snack first.

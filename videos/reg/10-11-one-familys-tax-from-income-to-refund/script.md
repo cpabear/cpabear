@@ -355,4 +355,4 @@ Follow one clear sequence on Form 1040, [ti1] from income to refund. [r1] Start 
 
 ## Where to go next (outro)
 
-[links] Put every piece of Form 1040 in order, and even a full family return reduces to five clean steps. [next] In the next video, we leave individual returns and turn to corporations, starting with permanent or temporary book-tax differences. [date] See you there.
+[links] Put every piece of Form 1040 in order, and even a full family return reduces to five clean steps. [next] In the next video, we leave individual returns and turn to corporations, starting with permanent or temporary book-tax differences. [date] Catch your breath first.

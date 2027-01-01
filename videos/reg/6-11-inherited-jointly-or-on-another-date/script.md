@@ -345,4 +345,4 @@ Keep these four rules beside [ti1] value at death. [r1] For spouses holding join
 
 ## Where to go next (outro)
 
-[links] Check how title was held, whether the alternate date applied, and whether any asset is untaxed income, and every inherited-basis question becomes clear. [next] In the next video, we decide when business spending must be capitalized into basis and when you can deduct it right away under the repair and safe harbor rules. [date] See you there.
+[links] Check how title was held, whether the alternate date applied, and whether any asset is untaxed income, and every inherited-basis question becomes clear. [next] In the next video, we decide when business spending must be capitalized into basis and when you can deduct it right away under the repair and safe harbor rules. [date] Let's keep going.

@@ -623,9 +623,5 @@ and their data is
 supposed to go with them.
 
 142
-00:06:09,127 --> 00:06:10,287
+00:06:09,127 --> 00:06:10,438
 We'll look for it anyway.
-
-143
-00:06:10,287 --> 00:06:11,087
-See you there.

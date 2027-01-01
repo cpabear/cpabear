@@ -355,4 +355,4 @@ So here are the questions, in order. [r1] Who may put money in? An IRA needs [k1
 
 ## Where to go next (outro)
 
-[links] So before you deduct it, ask who else put money in, and how much room was left. [next] In the next video, we'll go below the line, and see if one family's medical bills and state taxes can beat the standard deduction. [date] See you there.
+[links] So before you deduct it, ask who else put money in, and how much room was left. [next] In the next video, we'll go below the line, and see if one family's medical bills and state taxes can beat the standard deduction.

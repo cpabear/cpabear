@@ -333,4 +333,4 @@ Here's the whole thing. [rr1] Net margin is [rr1b] [rr1c] what's left of each sa
 
 ## Where to go next (outro)
 
-[links] So Polar earns twice as much for its owners, but on their assets, both companies earn the same 10%. [next] The next video is the last one. We'll compare a budget with what really happened, and then use these ratios on one company. [date] See you there.
+[links] So Polar earns twice as much for its owners, but on their assets, both companies earn the same 10%. [next] The next video is the last one. We'll compare a budget with what really happened, and then use these ratios on one company.

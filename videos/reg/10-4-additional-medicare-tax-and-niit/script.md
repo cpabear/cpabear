@@ -347,4 +347,4 @@ So here are [ti1] the two taxes. [r3] The 0.9% is on pay: [r3b] wages, and incom
 
 ## Where to go next (outro)
 
-[links] So when a problem gives you a high salary and some dividends, keep them apart, and ask what each tax is on. [next] Now, nobody took these taxes out of Lola's or Oliver's pay, and that can mean a penalty. In the next video, we'll see how much to pay during the year, and by when. [date] See you there.
+[links] So when a problem gives you a high salary and some dividends, keep them apart, and ask what each tax is on. [next] Now, nobody took these taxes out of Lola's or Oliver's pay, and that can mean a penalty. In the next video, we'll see how much to pay during the year, and by when. [date] Get a glass of water first.

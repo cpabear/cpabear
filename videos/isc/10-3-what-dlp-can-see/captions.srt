@@ -593,10 +593,6 @@ company that got rid of
 its old servers and hard drives.
 
 134
-00:06:04,426 --> 00:06:07,746
+00:06:04,426 --> 00:06:07,806
 The SEC said that some of them
 turned up on an auction site.
-
-135
-00:06:07,746 --> 00:06:08,626
-See you there.

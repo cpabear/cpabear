@@ -333,4 +333,4 @@ Here's the whole thing. [r1] Cash is money that [r1b] you can [y1] spend today, 
 
 ## Where to go next (outro)
 
-[links] So the next time you hear how much cash a company has, ask what's in the number. [next] In the next video, we'll check the cash on a company's books against the bank's own records. [date] See you there.
+[links] So the next time you hear how much cash a company has, ask what's in the number. [next] In the next video, we'll check the cash on a company's books against the bank's own records. [date] See you then.

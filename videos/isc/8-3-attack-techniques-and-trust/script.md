@@ -274,4 +274,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the next time that a system says yes, ask it how it knows. [next] In the next video, we'll leave the shop, and look at a real store. It's Target, in 2013. We'll follow one attack through six stages, and mark every place where somebody could've stopped it. [date] See you there.
+[links] So the next time that a system says yes, ask it how it knows. [next] In the next video, we'll leave the shop, and look at a real store. It's Target, in 2013. We'll follow one attack through six stages, and mark every place where somebody could've stopped it.

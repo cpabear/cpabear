@@ -152,4 +152,4 @@ You're looking for a systematic cause, [k1] so you want something that the three
 
 ## Where to go next (outro)
 
-[links] So before you count failures, look at when they happened. [next] In the next video, 25 customers leave Polar, and their data is supposed to go with them. We'll look for it anyway. [date] See you there.
+[links] So before you count failures, look at when they happened. [next] In the next video, 25 customers leave Polar, and their data is supposed to go with them. We'll look for it anyway.

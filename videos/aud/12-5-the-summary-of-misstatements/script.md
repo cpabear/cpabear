@@ -340,4 +340,4 @@ So, from the top. [r1] The list has every error that's [z1] more than clearly tr
 
 ## Where to go next (outro)
 
-[links] The next time somebody tells you that an error is too small to matter, ask what it changes. [next] In the next video, we'll work a whole simulation, where a few small errors are hiding a broken loan promise. [date] See you there.
+[links] The next time somebody tells you that an error is too small to matter, ask what it changes. [next] In the next video, we'll work a whole simulation, where a few small errors are hiding a broken loan promise.

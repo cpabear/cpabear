@@ -337,4 +337,4 @@ So take it [ti1] one year at a time. [r1] A bad loan has to be a real one, with 
 
 ## Where to go next (outro)
 
-[links] So when you carry a loss to next year, always write down two things: how much it is, and which kind it is. [next] In the next video, somebody sells a home at a big gain, and most of it is never taxed. [date] See you there.
+[links] So when you carry a loss to next year, always write down two things: how much it is, and which kind it is. [next] In the next video, somebody sells a home at a big gain, and most of it is never taxed.

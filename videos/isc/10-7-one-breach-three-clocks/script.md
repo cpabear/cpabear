@@ -169,4 +169,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when somebody says, we've got 60 days, ask who for, and since when. [next] In the next video, there's an attack in the middle of the night, and a plan that says what to do about it. We'll put the plan's hours next to the real ones. [date] See you there.
+[links] So when somebody says, we've got 60 days, ask who for, and since when. [next] In the next video, there's an attack in the middle of the night, and a plan that says what to do about it. We'll put the plan's hours next to the real ones.

@@ -365,4 +365,4 @@ So here's how to test [ti1] a bank reconciliation. [y5] Use a statement that cam
 
 ## Where to go next (outro)
 
-[links] A reconciliation that adds up only tells you that somebody can add. [next] In the next video, we'll test an investment that nobody quotes a price for. [date] See you there.
+[links] A reconciliation that adds up only tells you that somebody can add. [next] In the next video, we'll test an investment that nobody quotes a price for.

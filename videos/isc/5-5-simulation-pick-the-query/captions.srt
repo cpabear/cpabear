@@ -768,10 +768,6 @@ In the next video, we'll
 leave the database,
 
 172
-00:08:07,211 --> 00:08:10,937
+00:08:07,211 --> 00:08:10,977
 and draw how one invoice moves through
 a company, three different ways.
-
-173
-00:08:10,937 --> 00:08:11,757
-See you there.

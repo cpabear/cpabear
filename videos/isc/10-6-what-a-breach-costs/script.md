@@ -178,4 +178,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the next time somebody asks for money so that nothing happens, ask what the nothing is worth. [next] In the next video, it's 10 o'clock on a Monday morning, and a hospital finds out that it's been robbed. From that minute, three clocks start, and they don't run out on the same day. [date] See you there.
+[links] So the next time somebody asks for money so that nothing happens, ask what the nothing is worth. [next] In the next video, it's 10 o'clock on a Monday morning, and a hospital finds out that it's been robbed. From that minute, three clocks start, and they don't run out on the same day.

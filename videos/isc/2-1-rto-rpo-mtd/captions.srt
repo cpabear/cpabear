@@ -671,7 +671,3 @@ there are four backups,
 00:06:59,260 --> 00:07:01,902
 and you have to work out
 which ones to restore.
-
-148
-00:07:02,002 --> 00:07:02,862
-See you there.

@@ -338,4 +338,4 @@ Here's the whole thing on one screen: why balances drift, and [ti1] what impairm
 
 ## Where to go next (outro)
 
-[links] Whenever rent isn't level or a leased asset loses value, track the liability like a loan first and let the rules tell you what happens to the asset. [next] In the next video, we'll cover short-term leases, leases under common control, and how the five-year maturity note ties straight back to the balance sheet. [date] See you there.
+[links] Whenever rent isn't level or a leased asset loses value, track the liability like a loan first and let the rules tell you what happens to the asset. [next] In the next video, we'll cover short-term leases, leases under common control, and how the five-year maturity note ties straight back to the balance sheet. [date] Bye for now.

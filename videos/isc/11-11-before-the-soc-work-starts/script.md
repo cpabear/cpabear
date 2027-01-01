@@ -240,4 +240,4 @@ Here are all six gates on one screen. [r1] Confirm all five preconditions first,
 
 ## Where to go next (outro)
 
-[links] Getting those six gates right protects both your independence and every user who relies on the report. [next] Next, we move into evaluating SOC 2 controls during fieldwork, starting with how to separate a design deficiency from an operating deviation. [date] See you there.
+[links] Getting those six gates right protects both your independence and every user who relies on the report. [next] Next, we move into evaluating SOC 2 controls during fieldwork, starting with how to separate a design deficiency from an operating deviation.

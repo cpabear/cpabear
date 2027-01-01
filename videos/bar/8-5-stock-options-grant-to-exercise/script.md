@@ -163,4 +163,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the next time that somebody gives you options, remember that a chance has a price, even on the first day. [next] In the next video, two managers both miss their targets. One of them costs the company nothing, and the other one costs it $27,000. [date] See you there.
+[links] So the next time that somebody gives you options, remember that a chance has a price, even on the first day. [next] In the next video, two managers both miss their targets. One of them costs the company nothing, and the other one costs it $27,000.

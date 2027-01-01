@@ -174,4 +174,4 @@ What would you need to pay a vendor that doesn't exist? [n1] First, it has to be
 
 ## Where to go next (outro)
 
-[links] So when a number's wrong in one of these systems, ask where it came in, and then follow it all the way down. [next] In the next video, the order doesn't come from a clerk at all. It comes straight from the customer's computer, and we'll see what has to be checked when there's no paper. [date] See you there.
+[links] So when a number's wrong in one of these systems, ask where it came in, and then follow it all the way down. [next] In the next video, the order doesn't come from a clerk at all. It comes straight from the customer's computer, and we'll see what has to be checked when there's no paper.

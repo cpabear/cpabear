@@ -193,4 +193,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] You'll see these six inputs again in unit 8, because they're how a company puts a value on the stock options that it gives its employees. [next] In the next video, we'll take a single risk, and follow it from the first time that somebody notices it to the day that the company does something about it. [date] See you there.
+[links] You'll see these six inputs again in unit 8, because they're how a company puts a value on the stock options that it gives its employees. [next] In the next video, we'll take a single risk, and follow it from the first time that somebody notices it to the day that the company does something about it. [date] Bring a calculator.

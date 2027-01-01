@@ -334,4 +334,4 @@ So before you [ti1] change a word, remember six habits. [i1] Read the exhibits [
 
 ## Where to go next (outro)
 
-[links] A good letter promises only what you can really do. [next] In the next video, the audit has started, and we'll see how to write down your work so that a stranger could follow it. [date] See you there.
+[links] A good letter promises only what you can really do. [next] In the next video, the audit has started, and we'll see how to write down your work so that a stranger could follow it. [date] Before then, close your eyes and list today's main points.

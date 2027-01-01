@@ -341,4 +341,4 @@ So whose income is it? [r1] If he had it by that day, or could have had it, it's
 
 ## Where to go next (outro)
 
-[links] So find the day, and for each amount, ask what they already had. [next] Carol is a widow now, so her filing status changes the year after. In the next video, we'll see the five filing statuses, and the questions that lead to each one. [date] See you there.
+[links] So find the day, and for each amount, ask what they already had. [next] Carol is a widow now, so her filing status changes the year after. In the next video, we'll see the five filing statuses, and the questions that lead to each one. [date] That's one more video behind you.

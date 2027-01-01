@@ -334,4 +334,4 @@ So here's what to take into the exam. [s1] Read the end first, so you know [z1] 
 
 ## Where to go next (outro)
 
-[links] So how big does an error have to be? Big enough to change what a reader would do. [next] In the next video, we'll stop looking at the errors, and look at the controls that let them through. [date] See you there.
+[links] So how big does an error have to be? Big enough to change what a reader would do. [next] In the next video, we'll stop looking at the errors, and look at the controls that let them through.

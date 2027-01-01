@@ -232,4 +232,4 @@ Here is the infrastructure checklist, [ti1] every failure, and its fix. [r1] Ope
 
 ## Where to go next (outro)
 
-[links] Knowing what each infrastructure piece does lets you trace a misconfiguration straight to its audit risk. [next] In the next video, we enter a SOC 2 engagement and test whether processing controls keep data complete, accurate, timely, and authorized. [date] See you there.
+[links] Knowing what each infrastructure piece does lets you trace a misconfiguration straight to its audit risk. [next] In the next video, we enter a SOC 2 engagement and test whether processing controls keep data complete, accurate, timely, and authorized. [date] Have a good day.

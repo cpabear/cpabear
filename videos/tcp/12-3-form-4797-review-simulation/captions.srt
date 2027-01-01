@@ -661,15 +661,11 @@ but don't stop there.
 That's one whole simulation.
 
 149
-00:09:12,604 --> 00:09:16,223
+00:09:12,604 --> 00:09:16,137
 In the next video, the buyer
 pays over several years,
 
 150
-00:09:16,223 --> 00:09:20,284
+00:09:16,137 --> 00:09:20,267
 so we'll work out how much of
 the gain goes in each year.
-
-151
-00:09:20,284 --> 00:09:21,342
-See you there.

@@ -617,10 +617,6 @@ and ask its database a question in
 the language that databases use.
 
 139
-00:06:41,439 --> 00:06:45,299
+00:06:41,439 --> 00:06:45,239
 And you'll see why the first line you
 read is nearly the last one to run.
-
-140
-00:06:45,299 --> 00:06:46,199
-See you there.

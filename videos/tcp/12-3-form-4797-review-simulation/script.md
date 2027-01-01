@@ -233,4 +233,4 @@ So here's what to take to the next one. [r1] Get the gains first, [r1b] from the
 
 ## Where to go next (outro)
 
-[links] That's one whole simulation. [next] In the next video, the buyer pays over several years, so we'll work out how much of the gain goes in each year. [date] See you there.
+[links] That's one whole simulation. [next] In the next video, the buyer pays over several years, so we'll work out how much of the gain goes in each year.

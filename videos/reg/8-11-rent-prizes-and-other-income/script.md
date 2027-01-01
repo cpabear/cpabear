@@ -319,4 +319,4 @@ Keep these [ti1] six rules ready. [r1] Advance rent is [k1] taxed when received,
 
 ## Where to go next (outro)
 
-[links] Report gross income in full first, then let each schedule handle its own deductions. [next] In the next video, we'll look at adjustments, from gross income to AGI, to see which deductions come off first even without itemizing. [date] See you there.
+[links] Report gross income in full first, then let each schedule handle its own deductions. [next] In the next video, we'll look at adjustments, from gross income to AGI, to see which deductions come off first even without itemizing. [date] Work the numbers along with us.

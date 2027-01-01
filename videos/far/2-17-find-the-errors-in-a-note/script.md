@@ -386,4 +386,4 @@ Here are [ti1] six habits to take with you. [r1] Read the exhibits first, [r1b] 
 
 ## Where to go next (outro)
 
-[links] A note can sound right and still be wrong, so go back to the exhibits for every word. [next] In the next video, we'll look at what counts as cash. [date] See you there.
+[links] A note can sound right and still be wrong, so go back to the exhibits for every word. [next] In the next video, we'll look at what counts as cash.

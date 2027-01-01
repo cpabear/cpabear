@@ -195,4 +195,4 @@ Put the dates in order. Riley exercised on January 15, 2026, [d1] so the 1-year 
 
 ## Where to go next (outro)
 
-[links] So for Dana, the {ISO|I S O} is the better path, as long as she can wait. [next] In the next video, Kodiak skips the options and just gives her the stock, and she has 30 days to make a bet on it. [date] See you there.
+[links] So for Dana, the {ISO|I S O} is the better path, as long as she can wait. [next] In the next video, Kodiak skips the options and just gives her the stock, and she has 30 days to make a bet on it.

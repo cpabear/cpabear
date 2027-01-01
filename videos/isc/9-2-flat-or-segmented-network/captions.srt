@@ -625,15 +625,11 @@ In the next video, we'll
 check the doors themselves.
 
 141
-00:06:11,624 --> 00:06:14,195
+00:06:11,624 --> 00:06:14,014
 It's a simulation with ten
 rules on one firewall,
 
 142
-00:06:14,195 --> 00:06:16,664
+00:06:14,014 --> 00:06:16,709
 and you'll decide which
 ones shouldn't be there.
-
-143
-00:06:16,664 --> 00:06:17,424
-See you there.

@@ -156,4 +156,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So Nora's gift saves her $810, not $2,000. [next] In the next video, somebody moves overseas for work, and a big part of the salary isn't taxed here at all. But the rest of it gets a surprise. [date] See you there.
+[links] So Nora's gift saves her $810, not $2,000. [next] In the next video, somebody moves overseas for work, and a big part of the salary isn't taxed here at all. But the rest of it gets a surprise.

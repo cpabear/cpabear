@@ -650,10 +650,6 @@ In the next video, we'll
 start on change management,
 
 144
-00:07:04,199 --> 00:07:07,606
+00:07:04,199 --> 00:07:07,646
 with four kinds of tests, and
 the bug that each one catches.
-
-145
-00:07:07,606 --> 00:07:08,426
-See you there.

@@ -448,4 +448,4 @@ Here it is on one screen. [r1] To qualify, [r1b] it has to be [z1] a component, 
 
 ## Where to go next (outro)
 
-[links] That's discontinued operations. [next] In the next video, we'll look at gains and losses that skip the income statement altogether, at least for a while. [date] See you there.
+[links] That's discontinued operations. [next] In the next video, we'll look at gains and losses that skip the income statement altogether, at least for a while.

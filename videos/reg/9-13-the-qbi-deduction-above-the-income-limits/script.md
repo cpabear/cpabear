@@ -337,4 +337,4 @@ Here are six rules [ti1] above the QBI limits. [r1] Turn Schedule C profit into 
 
 ## Where to go next (outro)
 
-[links] Once you know which zone taxable income sits in, every QBI limit falls into place in order. [next] In the next video, we move from taxable income to the tax itself, and see how the tax is stacked through the brackets and long-term capital gains. [date] See you there.
+[links] Once you know which zone taxable income sits in, every QBI limit falls into place in order. [next] In the next video, we move from taxable income to the tax itself, and see how the tax is stacked through the brackets and long-term capital gains. [date] Nice work getting through this one.

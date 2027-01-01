@@ -208,4 +208,4 @@ It's the equipment, [ok] when it goes to Alex. The land went in during 2022, and
 
 ## Where to go next (outro)
 
-[links] So before a client signs over a deed, tell them about the next seven years. [next] In the next video, Mira runs the campground, and Cedar wants to pay her for it. There are four ways to do that, and each one lands differently on her return. [date] See you there.
+[links] So before a client signs over a deed, tell them about the next seven years. [next] In the next video, Mira runs the campground, and Cedar wants to pay her for it. There are four ways to do that, and each one lands differently on her return. [date] Try the numbers yourself as we go.

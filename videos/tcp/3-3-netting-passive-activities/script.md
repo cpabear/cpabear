@@ -184,4 +184,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the next time a rental looks like an easy way out, ask who the tenant is. [next] In the next video, somebody has already done all of this for you, and they've done some of it wrong. We'll check a return through all four limits, and see what's left at the end. [date] See you there.
+[links] So the next time a rental looks like an easy way out, ask who the tenant is. [next] In the next video, somebody has already done all of this for you, and they've done some of it wrong. We'll check a return through all four limits, and see what's left at the end.

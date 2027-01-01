@@ -326,4 +326,4 @@ Here's the whole search. [r1] With payables, you worry about [z1] what's missing
 
 ## Where to go next (outro)
 
-[links] So don't only ask if the bills on the list are real. Ask which ones should be there, and aren't. [next] In the next video, we'll read a loan agreement, and find the one line in it that can change a balance sheet. [date] See you there.
+[links] So don't only ask if the bills on the list are real. Ask which ones should be there, and aren't. [next] In the next video, we'll read a loan agreement, and find the one line in it that can change a balance sheet. [date] Before then, close your eyes and list today's main points.

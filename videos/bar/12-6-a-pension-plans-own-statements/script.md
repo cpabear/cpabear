@@ -178,4 +178,4 @@ Here's the whole ASC 960 map. [r1] Employee benefit plan statements report the [
 
 ## Where to go next (outro)
 
-[links] Separate the employer from the trust and the asset statements from the benefit statements, and ASC 960 becomes one of the cleanest wins on BAR. [next] Next, we enter Area Three on state and local government accounting, starting with building a general fund directly from its trial balance. [date] See you there.
+[links] Separate the employer from the trust and the asset statements from the benefit statements, and ASC 960 becomes one of the cleanest wins on BAR. [next] Next, we enter Area Three on state and local government accounting, starting with building a general fund directly from its trial balance.

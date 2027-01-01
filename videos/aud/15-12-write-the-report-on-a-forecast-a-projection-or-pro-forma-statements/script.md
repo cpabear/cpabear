@@ -330,4 +330,4 @@ Here it is on one screen. [r1] A forecast reflects expected conditions for [z1] 
 
 ## Where to go next (outro)
 
-[links] Check whether the numbers point forward or backward, check who may read them, and never promise a future no CPA can control. [next] In the next video, we put an examination, a review, and an agreed-upon procedures report side by side on the exact same claim, sentence by sentence. [date] See you there.
+[links] Check whether the numbers point forward or backward, check who may read them, and never promise a future no CPA can control. [next] In the next video, we put an examination, a review, and an agreed-upon procedures report side by side on the exact same claim, sentence by sentence. [date] Until then, take care.

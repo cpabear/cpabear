@@ -342,4 +342,4 @@ recap
 
 ## Where to go next (outro)
 
-[links] So start with one day, and take the best status that fits. [next] We kept saying "dependent". In the next video, we'll see who is one: a child, a student, a parent, or a friend. [date] See you there.
+[links] So start with one day, and take the best status that fits. [next] We kept saying "dependent". In the next video, we'll see who is one: a child, a student, a parent, or a friend. [date] Join us for that one.

@@ -613,10 +613,6 @@ A bad record's about to go in, and
 we'll see which check stops it,
 
 137
-00:06:24,130 --> 00:06:27,785
+00:06:24,130 --> 00:06:27,825
 and then how to notice when one
 goes missing between two steps.
-
-138
-00:06:27,785 --> 00:06:28,665
-See you there.

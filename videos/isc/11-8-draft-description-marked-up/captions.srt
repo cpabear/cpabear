@@ -712,9 +712,5 @@ In the next video, we'll
 follow three complaints,
 
 160
-00:07:32,315 --> 00:07:34,150
+00:07:32,315 --> 00:07:34,170
 and see where each one should go.
-
-161
-00:07:34,150 --> 00:07:34,950
-See you there.

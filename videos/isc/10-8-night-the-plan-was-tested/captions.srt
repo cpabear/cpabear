@@ -647,10 +647,6 @@ It's a full simulation, with a
 plan, the times from a real ticket,
 
 146
-00:06:40,084 --> 00:06:42,646
+00:06:40,084 --> 00:06:42,766
 and a manager who says
 that it all went well.
-
-147
-00:06:42,646 --> 00:06:43,506
-See you there.

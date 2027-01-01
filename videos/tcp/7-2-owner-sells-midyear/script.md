@@ -195,4 +195,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the form that Faye got was right. She just didn't ask in time. [next] In the next video, we'll sit on the reviewer's side of the desk. Somebody hands you a shareholder's basis form, and it's your job to find what's wrong with it. [date] See you there.
+[links] So the form that Faye got was right. She just didn't ask in time. [next] In the next video, we'll sit on the reviewer's side of the desk. Somebody hands you a shareholder's basis form, and it's your job to find what's wrong with it. [date] See you soon.

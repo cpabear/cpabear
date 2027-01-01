@@ -197,4 +197,4 @@ Here's the whole COSO ERM framework on one screen. [r1] ERM links risk directly 
 
 ## Where to go next (outro)
 
-[links] Whether the threat is a cyber attack, a plant fire, or water scarcity at a bottling plant, COSO gives you one clear sequence from board oversight to stakeholder reporting. [next] In the next video, we turn to working capital strategies and cash management: how much liquidity is enough, and how to put idle cash to work. [date] See you there.
+[links] Whether the threat is a cyber attack, a plant fire, or water scarcity at a bottling plant, COSO gives you one clear sequence from board oversight to stakeholder reporting. [next] In the next video, we turn to working capital strategies and cash management: how much liquidity is enough, and how to put idle cash to work.

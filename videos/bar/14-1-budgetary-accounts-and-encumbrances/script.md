@@ -198,4 +198,4 @@ The county ordered 200 laptops, and expected them to cost $1,100 each. [a1] So $
 
 ## Where to go next (outro)
 
-[links] So the finance office wasn't being difficult. It could see an order that the director had forgotten. [next] In the next video, four checks arrive at city hall in the same week, and we'll find out which one is really revenue. [date] See you there.
+[links] So the finance office wasn't being difficult. It could see an order that the director had forgotten. [next] In the next video, four checks arrive at city hall in the same week, and we'll find out which one is really revenue.

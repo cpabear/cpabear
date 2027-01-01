@@ -359,4 +359,4 @@ Let's put it together. Before you [ti1] rely on a control, [r1] and do less of y
 
 ## Send-off (outro)
 
-[links] A signature is a good start. Now you know how to find out what's behind it. [next] Next time, a control was tested in October, or maybe last year, and we'll see how far that test can take us. [date] See you there.
+[links] A signature is a good start. Now you know how to find out what's behind it. [next] Next time, a control was tested in October, or maybe last year, and we'll see how far that test can take us. [date] Catch your breath first.

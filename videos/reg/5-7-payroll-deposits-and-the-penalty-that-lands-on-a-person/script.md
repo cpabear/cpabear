@@ -345,4 +345,4 @@ Here's the whole path, from paycheck to [ti1] deposit. [r1] For FICA wages, [r1b
 
 ## Where to go next (outro)
 
-[links] Every payroll problem comes down to three questions: which wages count, which clock sets the deposit date, and whose money was held in trust. [next] In the next video, we put every business structure side by side, from day one filings to who gets paid first at the end. [date] See you there.
+[links] Every payroll problem comes down to three questions: which wages count, which clock sets the deposit date, and whose money was held in trust. [next] In the next video, we put every business structure side by side, from day one filings to who gets paid first at the end. [date] We'll see you there.

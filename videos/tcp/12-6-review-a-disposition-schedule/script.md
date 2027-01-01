@@ -223,4 +223,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when you review a list, start with what isn't on it. [next] In the next video, we'll come back to the buyer's name. Sometimes the buyer is a company, and you have to work out who really owns it. [date] See you there.
+[links] So when you review a list, start with what isn't on it. [next] In the next video, we'll come back to the buyer's name. Sometimes the buyer is a company, and you have to work out who really owns it. [date] Thanks for watching.

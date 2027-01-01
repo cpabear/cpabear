@@ -643,9 +643,5 @@ The whole system's down, and we'll
 work out how long a company can wait,
 
 144
-00:06:49,606 --> 00:06:51,507
+00:06:49,606 --> 00:06:51,907
 and how much data it can stand to lose.
-
-145
-00:06:51,507 --> 00:06:52,707
-See you there.

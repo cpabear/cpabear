@@ -337,4 +337,4 @@ Here's the whole thing. [z1] The board's vote [z1b] [z1c] never puts a liability
 
 ## Where to go next (outro)
 
-[links] So don't look for the day of the vote. Look for the day that each cost was incurred. [next] In the next video, a company has to take something apart years from now, and it puts the cost on its books today. [date] See you there.
+[links] So don't look for the day of the vote. Look for the day that each cost was incurred. [next] In the next video, a company has to take something apart years from now, and it puts the cost on its books today.

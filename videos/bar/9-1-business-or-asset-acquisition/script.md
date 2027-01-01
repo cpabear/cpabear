@@ -185,4 +185,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So before you look for goodwill, ask if there's a business. [next] In the next video, it's a business for sure. We'll line up the price against what the buyer really got, and once in a while, the buyer comes out ahead. [date] See you there.
+[links] So before you look for goodwill, ask if there's a business. [next] In the next video, it's a business for sure. We'll line up the price against what the buyer really got, and once in a while, the buyer comes out ahead. [date] Thanks for your time.

@@ -320,4 +320,4 @@ So here's the whole annual report. [r1] We [z1] read other information, and give
 
 ## Where to go next (outro)
 
-[links] So now you know what to do on page 3. [next] In the next video, we'll review a quarter. It takes a lot less work than an audit, and it can still find something. [date] See you there.
+[links] So now you know what to do on page 3. [next] In the next video, we'll review a quarter. It takes a lot less work than an audit, and it can still find something. [date] Take your time.

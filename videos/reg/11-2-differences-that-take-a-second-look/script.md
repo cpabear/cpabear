@@ -370,4 +370,4 @@ So [ti1] follow each one to the end. [k1] Shares at fair value come to [k1b] zer
 
 ## Where to go next (outro)
 
-[links] When an account makes you stop, ask what closes the gap, and whether that will ever happen. [next] In the next video, we take one company from its book income to its taxable income, on Schedule M-1, a line at a time. [date] See you there.
+[links] When an account makes you stop, ask what closes the gap, and whether that will ever happen. [next] In the next video, we take one company from its book income to its taxable income, on Schedule M-1, a line at a time. [date] Thanks for your time.

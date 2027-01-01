@@ -631,10 +631,6 @@ In the next video, we'll take
 five people and five files,
 
 141
-00:06:30,729 --> 00:06:33,665
+00:06:30,729 --> 00:06:33,685
 and decide who gets what,
 in three different ways.
-
-142
-00:06:33,665 --> 00:06:34,545
-See you there.

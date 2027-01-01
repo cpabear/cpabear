@@ -350,4 +350,4 @@ So for goods that you can't see, ask who owns them, and [ti1] is it there? [r1] 
 
 ## Send-off (outro)
 
-[links] So $385,000 was missing, and none of it was lost. It just wasn't here. [next] Next time, we'll audit property and equipment, where most of the balance was already there last year. [date] See you there.
+[links] So $385,000 was missing, and none of it was lost. It just wasn't here. [next] Next time, we'll audit property and equipment, where most of the balance was already there last year. [date] That one's next.

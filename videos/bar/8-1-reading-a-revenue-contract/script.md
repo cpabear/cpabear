@@ -198,4 +198,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when somebody hands you a contract, don't stop at the price. The line that matters most may be the one at the bottom. [next] In the next video, we'll look at three clauses that change how much revenue you record, or when. [date] See you there.
+[links] So when somebody hands you a contract, don't stop at the price. The line that matters most may be the one at the bottom. [next] In the next video, we'll look at three clauses that change how much revenue you record, or when.

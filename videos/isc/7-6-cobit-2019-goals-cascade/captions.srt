@@ -679,10 +679,6 @@ It wants a payment sent this
 afternoon, and please don't call.
 
 153
-00:07:01,685 --> 00:07:03,885
+00:07:01,685 --> 00:07:03,877
 The chief financial
 officer didn't write it.
-
-154
-00:07:03,885 --> 00:07:04,705
-See you there.

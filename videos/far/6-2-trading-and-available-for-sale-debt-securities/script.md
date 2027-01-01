@@ -326,4 +326,4 @@ Here's all of it on one screen. [r1] For trading, [r1b] every change goes in [z1
 
 ## Where to go next (outro)
 
-[links] So when you read that a company's bonds lost value, look for the label first, and you'll know where the loss is. [next] In the next video, we'll keep a bond to the end, and leave its price out of the books. [date] See you there.
+[links] So when you read that a company's bonds lost value, look for the label first, and you'll know where the loss is. [next] In the next video, we'll keep a bond to the end, and leave its price out of the books.

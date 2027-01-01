@@ -322,4 +322,4 @@ So that's how you [ti1] keep the balance. [i1] It goes up with money in, [i1b] i
 
 ## Where to go next (outro)
 
-[links] So keep the balance every year. It's how you know what loss you can use, and what cash you can take. [next] In the next video, we'll look at limited partners, and see why some debt counts for their basis, and still doesn't let them deduct a loss. [date] See you there.
+[links] So keep the balance every year. It's how you know what loss you can use, and what cash you can take. [next] In the next video, we'll look at limited partners, and see why some debt counts for their basis, and still doesn't let them deduct a loss.

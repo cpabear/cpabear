@@ -328,4 +328,4 @@ Here are [ti1] six rules for year-end partnership reviews. [r1] Item L tax capit
 
 ## Where to go next (outro)
 
-[links] Check debt before worrying about negative capital, and check the owner list before deducting year-end accruals. [next] In the next video, we follow cash coming out of a partnership, see when a distribution creates gain, and lock in the order of a year's basis changes. [date] See you there.
+[links] Check debt before worrying about negative capital, and check the owner list before deducting year-end accruals. [next] In the next video, we follow cash coming out of a partnership, see when a distribution creates gain, and lock in the order of a year's basis changes. [date] Have a good day.

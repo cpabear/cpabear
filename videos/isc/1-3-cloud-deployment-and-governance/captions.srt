@@ -653,10 +653,6 @@ the one system that sales, inventory,
 and accounting all share.
 
 149
-00:06:32,485 --> 00:06:35,225
+00:06:32,485 --> 00:06:35,165
 One wrong price goes in, and
 we'll see how far it gets.
-
-150
-00:06:35,225 --> 00:06:36,105
-See you there.

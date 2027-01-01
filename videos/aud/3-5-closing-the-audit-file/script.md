@@ -323,4 +323,4 @@ So, one more time. [r1] The clock starts on [z1] the release date, not the date 
 
 ## Where to go next (outro)
 
-[links] A closed file tells the truth about the work, mistakes included, and that's what makes it worth something. [next] In the next video, we'll sit down with an audit committee, and see what we have to tell it, and when. [date] See you there.
+[links] A closed file tells the truth about the work, mistakes included, and that's what makes it worth something. [next] In the next video, we'll sit down with an audit committee, and see what we have to tell it, and when.

@@ -218,4 +218,4 @@ Start with the rate. [a] The real rate doesn't change, [b] and expected inflatio
 
 ## Where to go next (outro)
 
-[links] So the next time that you hear an inflation number, ask who's owed money, and who owes it. [next] In the next video, we'll be the ones who owe the money, at a rate that can go up, and we'll look at three ways to protect ourselves. [date] See you there.
+[links] So the next time that you hear an inflation number, ask who's owed money, and who owes it. [next] In the next video, we'll be the ones who owe the money, at a rate that can go up, and we'll look at three ways to protect ourselves. [date] Keep at it.

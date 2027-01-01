@@ -337,4 +337,4 @@ Here it is on one screen. [r1] Note 1 [r1b] gives [z1] methods, not amounts. [r2
 
 ## Where to go next (outro)
 
-[links] So read each note with the statements beside it. When the two disagree, one of them is wrong. [next] In the next video, we'll go back to cash flows, and work a whole simulation: a draft statement with somebody else's mistakes in it. [date] See you there.
+[links] So read each note with the statements beside it. When the two disagree, one of them is wrong. [next] In the next video, we'll go back to cash flows, and work a whole simulation: a draft statement with somebody else's mistakes in it. [date] Keep a calculator nearby.

@@ -377,4 +377,4 @@ So here are both jobs, side by side. [r1] The assurance is [z1] none, and none. 
 
 ## Where to go next (outro)
 
-[links] So before you trust a page of numbers, look for the sentence that says what the CPA did. [next] In the next video, we take the next step up, to a review, and see what the CPA does in one. [date] See you there.
+[links] So before you trust a page of numbers, look for the sentence that says what the CPA did. [next] In the next video, we take the next step up, to a review, and see what the CPA does in one.

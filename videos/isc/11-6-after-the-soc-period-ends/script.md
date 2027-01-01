@@ -187,4 +187,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when news comes late, don't start with when you heard it. Ask when it was already true. [next] In the next video, we'll draw a line round Bear's payroll system, and decide what goes inside. [date] See you there.
+[links] So when news comes late, don't start with when you heard it. Ask when it was already true. [next] In the next video, we'll draw a line round Bear's payroll system, and decide what goes inside.

@@ -313,4 +313,4 @@ Here are [ti1] six questions to ask. [y1] Did it come with a business? [y1b] The
 
 ## Where to go next (outro)
 
-[links] It doesn't matter how long something will really last. What matters is what it is, and how you got it. [next] In the next video, somebody else has filled in a whole depreciation schedule, and it's your job to find what's wrong with it. [date] See you there.
+[links] It doesn't matter how long something will really last. What matters is what it is, and how you got it. [next] In the next video, somebody else has filled in a whole depreciation schedule, and it's your job to find what's wrong with it. [date] Get some paper for that one.

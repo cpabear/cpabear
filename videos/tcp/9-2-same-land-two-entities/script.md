@@ -175,4 +175,4 @@ It's a partnership, so use the right-hand column. [a1] Start with Pat's basis in
 
 ## Where to go next (outro)
 
-[links] So when there's a big mortgage on the land, ask what the company is before you sign the deed. [next] In the next video, an owner closes her company and takes everything home. We'll do it three times, as a C corporation, an S corporation, and a partnership. [date] See you there.
+[links] So when there's a big mortgage on the land, ask what the company is before you sign the deed. [next] In the next video, an owner closes her company and takes everything home. We'll do it three times, as a C corporation, an S corporation, and a partnership. [date] One video at a time.

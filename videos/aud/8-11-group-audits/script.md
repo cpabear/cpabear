@@ -303,4 +303,4 @@ So let's put it together. [r1] In a group audit, you decide where to work by [z1
 
 ## Where to go next (outro)
 
-[links] So whenever another firm does part of the work, ask who takes responsibility for it. [next] In the next video, we'll plan one group audit from start to finish, and decide how much work each part of the group gets. [date] See you there.
+[links] So whenever another firm does part of the work, ask who takes responsibility for it. [next] In the next video, we'll plan one group audit from start to finish, and decide how much work each part of the group gets.

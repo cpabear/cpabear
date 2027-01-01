@@ -339,4 +339,4 @@ Here's the whole thing. [r1] The company went first, and only time is left: [r1b
 
 ## Where to go next (outro)
 
-[links] So the next time someone says, "They owe us for that," ask one more question: what is the money waiting for? [next] In the next video, we'll see what it costs to win a contract, and which of those costs a company can put on its balance sheet. [date] See you there.
+[links] So the next time someone says, "They owe us for that," ask one more question: what is the money waiting for? [next] In the next video, we'll see what it costs to win a contract, and which of those costs a company can put on its balance sheet.

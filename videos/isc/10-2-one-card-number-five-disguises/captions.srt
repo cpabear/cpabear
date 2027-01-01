@@ -638,7 +638,3 @@ There are five ways out of the office.
 00:06:16,533 --> 00:06:19,173
 We'll see which ones a
 data loss tool can watch.
-
-144
-00:06:19,173 --> 00:06:20,073
-See you there.

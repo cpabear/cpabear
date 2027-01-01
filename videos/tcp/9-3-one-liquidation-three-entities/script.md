@@ -190,4 +190,4 @@ First, can she have a loss at all? She gets only cash and inventory, so yes. [a1
 
 ## Where to go next (outro)
 
-[links] So when a company holds land that has gone up, a partnership is the easiest one to leave. [next] In the next video, somebody wants to buy the company instead of closing it. We'll work through a full simulation: sell the stock, or sell the assets? [date] See you there.
+[links] So when a company holds land that has gone up, a partnership is the easiest one to leave. [next] In the next video, somebody wants to buy the company instead of closing it. We'll work through a full simulation: sell the stock, or sell the assets?

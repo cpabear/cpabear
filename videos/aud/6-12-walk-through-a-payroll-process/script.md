@@ -352,4 +352,4 @@ Let's put it together. For [ti1] every control, [u1] read it in both exhibits: w
 
 ## Send-off (outro)
 
-[links] HR did everything that it was told, and somebody still got paid for almost three weeks of nothing. [next] Next time, another company does the work. So how do you check the controls of a company that isn't your client? [date] See you there.
+[links] HR did everything that it was told, and somebody still got paid for almost three weeks of nothing. [next] Next time, another company does the work. So how do you check the controls of a company that isn't your client? [date] Until then, see what you'd say.

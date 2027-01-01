@@ -324,4 +324,4 @@ Here is the whole playbook for [ti1] threats and safeguards. [r1] The Code has t
 
 ## Where to go next (outro)
 
-[links] When a tricky ethics question has no neat rule, name the threat, test it through an outsider's eyes, and check whether the shield actually holds. [next] Next time, we unpack the exact rules when a relative works for the client, or when a team member gets a job offer there. [date] See you there.
+[links] When a tricky ethics question has no neat rule, name the threat, test it through an outsider's eyes, and check whether the shield actually holds. [next] Next time, we unpack the exact rules when a relative works for the client, or when a team member gets a job offer there.

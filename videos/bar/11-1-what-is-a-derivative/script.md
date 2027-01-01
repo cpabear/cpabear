@@ -223,4 +223,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the next time you see a contract, don't ask if its value moves. Everything's value moves. Ask what was paid, and how it ends. [next] In the next video, we'll take one derivative and one gain, and you'll see that it can end up in four different places. [date] See you there.
+[links] So the next time you see a contract, don't ask if its value moves. Everything's value moves. Ask what was paid, and how it ends. [next] In the next video, we'll take one derivative and one gain, and you'll see that it can end up in four different places.

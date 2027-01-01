@@ -725,7 +725,3 @@ form one line at a time,
 162
 00:07:27,865 --> 00:07:29,612
 and see what has to change.
-
-163
-00:07:29,612 --> 00:07:30,532
-See you there.

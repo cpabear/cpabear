@@ -290,4 +290,4 @@ Here is the full sequence [ti1] in order. [r1] Check excess Section 1250 first: 
 
 ## Where to go next (outro)
 
-[links] Check who owns the building, split the gain at original cost, and run the layers in order. [next] Next, we step into the reviewer's seat and clear every diagnostic message on a C corporation's draft disposition schedule. [date] See you there.
+[links] Check who owns the building, split the gain at original cost, and run the layers in order. [next] Next, we step into the reviewer's seat and clear every diagnostic message on a C corporation's draft disposition schedule. [date] We'll meet you there.

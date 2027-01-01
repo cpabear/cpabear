@@ -303,4 +303,4 @@ Let's sum it up [ti1] in six lines. [r1] Agree to downgrade an audit only with [
 
 ## Where to go next (outro)
 
-[links] Clear engagement terms protect both the auditor and every user of the report. [next] Next time, four audit workpapers land on a manager's desk, and we'll see which ones pass review and which ones get sent back. [date] See you there.
+[links] Clear engagement terms protect both the auditor and every user of the report. [next] Next time, four audit workpapers land on a manager's desk, and we'll see which ones pass review and which ones get sent back. [date] That's one more video behind you.

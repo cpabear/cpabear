@@ -184,4 +184,4 @@ Does Bear still have control? It goes from 90% to 75%, so yes. Everything stays 
 
 ## Where to go next (outro)
 
-[links] So when a parent sells shares at a great price, don't reach for a gain yet. Look at what it has left. [next] In the next video, we start on foreign subsidiaries. Say that one of them keeps its books in one currency, does business in another, and has a parent that reports in a third. Which one do you measure it in? [date] See you there.
+[links] So when a parent sells shares at a great price, don't reach for a gain yet. Look at what it has left. [next] In the next video, we start on foreign subsidiaries. Say that one of them keeps its books in one currency, does business in another, and has a parent that reports in a third. Which one do you measure it in?

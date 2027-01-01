@@ -237,4 +237,4 @@ Go down the tree. Polar runs a service for customers. [w1] Is this about their f
 
 ## Where to go next (outro)
 
-[links] So before you pick a report, ask who's going to open it. [next] In the next video, we'll take three promises that Polar makes to its customers, and see which criteria each one brings into its {SOC 2|sock two}. [date] See you there.
+[links] So before you pick a report, ask who's going to open it. [next] In the next video, we'll take three promises that Polar makes to its customers, and see which criteria each one brings into its {SOC 2|sock two}.

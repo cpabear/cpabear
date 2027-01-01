@@ -691,10 +691,6 @@ Ask if it could ever have worked.
 In the next video, we'll test 25 days,
 
 158
-00:06:52,892 --> 00:06:57,483
+00:06:52,892 --> 00:06:57,463
 find one where nobody did the review,
 and decide whether one is too many.
-
-159
-00:06:57,483 --> 00:06:58,303
-See you there.

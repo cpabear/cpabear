@@ -334,4 +334,4 @@ Here are the direction rules, [ti1] on one screen. [rc1] Paying a bill leaves wo
 
 ## Where to go next (outro)
 
-[links] Write the entry, check top and bottom, and test with round numbers, and no ratio direction question can trip you up. [next] Next, in the final video of the series, we'll compare a budget with actual results and test four management explanations against the numbers. [date] See you there.
+[links] Write the entry, check top and bottom, and test with round numbers, and no ratio direction question can trip you up. [next] Next, in the final video of the series, we'll compare a budget with actual results and test four management explanations against the numbers. [date] See you in the next one.

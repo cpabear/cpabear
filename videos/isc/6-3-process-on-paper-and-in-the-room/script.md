@@ -272,4 +272,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So sit down beside somebody, and watch. [next] And how should Polar fix the typing and the matching? In the next video, it could buy a robot, change a setting, or pay somebody else to do it. We'll work out what each one costs. [date] See you there.
+[links] So sit down beside somebody, and watch. [next] And how should Polar fix the typing and the matching? In the next video, it could buy a robot, change a setting, or pay somebody else to do it. We'll work out what each one costs.

@@ -317,4 +317,4 @@ Here it is on one screen, and it all starts with [ti1] which number they want. [
 
 ## Where to go next (outro)
 
-[links] So read the last line of the question first, and you'll know which of these to work out. [next] In the next video, we'll answer four more questions, about what happens when plans change. [date] See you there.
+[links] So read the last line of the question first, and you'll know which of these to work out. [next] In the next video, we'll answer four more questions, about what happens when plans change.

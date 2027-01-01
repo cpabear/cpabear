@@ -227,4 +227,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when somebody says, delete my data, ask who else has a copy. [next] In the next video, somebody does steal the data. We'll put a price on that before it happens, and after it does, we'll see which bills the insurance company won't pay. [date] See you there.
+[links] So when somebody says, delete my data, ask who else has a copy. [next] In the next video, somebody does steal the data. We'll put a price on that before it happens, and after it does, we'll see which bills the insurance company won't pay.

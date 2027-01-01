@@ -335,4 +335,4 @@ Here's the whole thing. [r1] With FIFO, [r1b] the oldest costs go first, and the
 
 ## Where to go next (outro)
 
-[links] So the next time you buy something off a shelf, think about the one behind it. They look the same, and the store may have paid two different prices for them. [next] In the next video, we'll see what happens to LIFO after years of this, when there are thousands of products, and old costs at the bottom of the pile. [date] See you there.
+[links] So the next time you buy something off a shelf, think about the one behind it. They look the same, and the store may have paid two different prices for them. [next] In the next video, we'll see what happens to LIFO after years of this, when there are thousands of products, and old costs at the bottom of the pile. [date] One video at a time.

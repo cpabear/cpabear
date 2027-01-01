@@ -343,4 +343,4 @@ Here is the whole consolidation workflow on one screen. [r1] Eliminations live o
 
 ## Where to go next (outro)
 
-[links] Follow this clear sequence and every consolidation worksheet balances with built-in self-checks. [next] In the next video, we see what changes when the parent uses the equity method, plus consolidated cash flows and earnings per share. [date] See you there.
+[links] Follow this clear sequence and every consolidation worksheet balances with built-in self-checks. [next] In the next video, we see what changes when the parent uses the equity method, plus consolidated cash flows and earnings per share.

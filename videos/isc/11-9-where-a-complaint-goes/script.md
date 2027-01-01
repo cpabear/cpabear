@@ -200,4 +200,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So for every complaint, ask who hears it, who fixes it, who writes it down, and which way it goes if the boss is the problem. [next] That's the planning. In the next video, we'll start testing Polar's controls. Four things have gone wrong, and we'll sort the bad design from the bad days. [date] See you there.
+[links] So for every complaint, ask who hears it, who fixes it, who writes it down, and which way it goes if the boss is the problem. [next] That's the planning. In the next video, we'll start testing Polar's controls. Four things have gone wrong, and we'll sort the bad design from the bad days.

@@ -325,4 +325,4 @@ Here it is on one screen. [y1] If it was never a C corporation, only [y1b] stock
 
 ## Where to go next (outro)
 
-[links] So when a question mentions an S corporation, look for its past first. If it says accumulated earnings and profits, start counting layers. [next] In the next video, an owner works for the S corporation, and would like to skip the salary and take only distributions. We'll see why that doesn't work. [date] See you there.
+[links] So when a question mentions an S corporation, look for its past first. If it says accumulated earnings and profits, start counting layers. [next] In the next video, an owner works for the S corporation, and would like to skip the salary and take only distributions. We'll see why that doesn't work. [date] Until next time.

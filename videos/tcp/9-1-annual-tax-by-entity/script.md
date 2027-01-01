@@ -193,4 +193,4 @@ It's a C corporation, and it pays everything out. So you need both layers. [a1] 
 
 ## Where to go next (outro)
 
-[links] So the next time somebody asks which company pays the least, ask them if the money's coming out. [next] In the next video, Tara puts some land into the boatyard, and there's a mortgage on it. We'll do it twice, as a corporation and as a partnership, and only one of them taxes her. [date] See you there.
+[links] So the next time somebody asks which company pays the least, ask them if the money's coming out. [next] In the next video, Tara puts some land into the boatyard, and there's a mortgage on it. We'll do it twice, as a corporation and as a partnership, and only one of them taxes her. [date] Rest your eyes for a minute first.

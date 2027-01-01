@@ -333,4 +333,4 @@ Here's the whole thing. [ti1] [r1] Split the price of a business [r1b] in order,
 
 ## Where to go next (outro)
 
-[links] So before you deduct anything, ask what the money bought, and when it was spent. [next] In the next video, we take a whole year of gains and losses, and net them until there's one number left. [date] See you there.
+[links] So before you deduct anything, ask what the money bought, and when it was spent. [next] In the next video, we take a whole year of gains and losses, and net them until there's one number left.

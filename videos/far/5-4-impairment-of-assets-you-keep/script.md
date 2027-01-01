@@ -332,4 +332,4 @@ Here it is on one screen. [r1] Wait for something to go wrong, [r1b] then test t
 
 ## Where to go next (outro)
 
-[links] So when an asset gets into trouble, ask two questions, and give each one its own number. [next] In the next video, the company decides to sell the asset instead, and this time, the books can go back up. [date] See you there.
+[links] So when an asset gets into trouble, ask two questions, and give each one its own number. [next] In the next video, the company decides to sell the asset instead, and this time, the books can go back up.

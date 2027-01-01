@@ -711,10 +711,6 @@ In the next video, we'll look at those
 little numbers that tie one table
 
 160
-00:07:12,617 --> 00:07:17,129
+00:07:12,617 --> 00:07:17,089
 to another, and at an invoice for
 $4,000 whose number points to nobody.
-
-161
-00:07:17,129 --> 00:07:17,969
-See you there.

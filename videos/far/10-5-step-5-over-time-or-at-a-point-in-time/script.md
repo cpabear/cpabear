@@ -331,4 +331,4 @@ Here's the whole thing. [r1] Pass any one of the three tests, [r1b] and revenue 
 
 ## Where to go next (outro)
 
-[links] So the next time you watch a building go up, remember that somebody's revenue may be going up with it, one wall at a time. [next] In the next video, the price changes after the deal is signed, and we'll decide which year gets the change. [date] See you there.
+[links] So the next time you watch a building go up, remember that somebody's revenue may be going up with it, one wall at a time. [next] In the next video, the price changes after the deal is signed, and we'll decide which year gets the change. [date] Before you go, say today's main idea out loud.

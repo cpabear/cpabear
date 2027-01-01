@@ -346,4 +346,4 @@ Let's put it together. Before you [ti1] say yes, [r1] check that the framework [
 
 ## Send-off (outro)
 
-[links] Now you know how an auditor picks a client, and when to say no. [next] Next time, we say yes to a client, and we read the letter that both sides sign, clause by clause. [date] See you there.
+[links] Now you know how an auditor picks a client, and when to say no. [next] Next time, we say yes to a client, and we read the letter that both sides sign, clause by clause.

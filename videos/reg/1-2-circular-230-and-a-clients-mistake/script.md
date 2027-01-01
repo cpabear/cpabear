@@ -327,4 +327,4 @@ Here's the whole thing. [r1] If something looks wrong, [z1] ask before you use i
 
 ## Where to go next (outro)
 
-[links] So if a question hands you a client's mistake, and one of the answers is to call the IRS, you can cross that one out. [next] In the next video, we'll look at the other duties you meet in a tax office, with two clients who want different things, a fee, and a box of records. [date] See you there.
+[links] So if a question hands you a client's mistake, and one of the answers is to call the IRS, you can cross that one out. [next] In the next video, we'll look at the other duties you meet in a tax office, with two clients who want different things, a fee, and a box of records. [date] Go get a snack first.

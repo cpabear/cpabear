@@ -599,9 +599,5 @@ In the next video, we'll draw a
 line round Bear's payroll system,
 
 134
-00:06:29,619 --> 00:06:31,475
+00:06:29,619 --> 00:06:31,455
 and decide what goes inside.
-
-135
-00:06:31,475 --> 00:06:32,355
-See you there.

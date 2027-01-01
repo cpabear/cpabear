@@ -673,7 +673,3 @@ It takes one key to keep it secret,
 154
 00:06:24,348 --> 00:06:26,761
 and a different one to prove who sent it.
-
-155
-00:06:26,761 --> 00:06:27,681
-See you there.

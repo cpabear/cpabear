@@ -183,4 +183,4 @@ You didn't need the revenue. The multiple goes with EBITDA. [a] 7 times $2,500,0
 
 ## Where to go next (outro)
 
-[links] That's the end of unit 6. [next] In the next video, we'll jump ahead a few years. Polar bought a business, and now it isn't worth what it paid. We'll see what happens to the trade name, and to the goodwill, and why it matters which one goes first. [date] See you there.
+[links] That's the end of unit 6. [next] In the next video, we'll jump ahead a few years. Polar bought a business, and now it isn't worth what it paid. We'll see what happens to the trade name, and to the goodwill, and why it matters which one goes first.

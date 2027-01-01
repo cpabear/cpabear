@@ -316,4 +316,4 @@ Here it is on one screen. [r1] Missing all notes in a compilation is [z1] allowe
 
 ## Where to go next (outro)
 
-[links] Check whether you are compiling or reviewing before you edit a single line, because the same problem often flips the answer. [next] In our final AUD video, we open the Yellow Book to build a government audit finding piece by piece, handle officials' views, and check continuing education and peer review rules. [date] See you there.
+[links] Check whether you are compiling or reviewing before you edit a single line, because the same problem often flips the answer. [next] In our final AUD video, we open the Yellow Book to build a government audit finding piece by piece, handle officials' views, and check continuing education and peer review rules.

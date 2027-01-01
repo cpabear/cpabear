@@ -168,4 +168,4 @@ Here's the full ASC 606 toolkit on one screen. [r1] Include probable variable bo
 
 ## Where to go next (outro)
 
-[links] When a BAR simulation hands you a loaded contract, solve it one layer at a time: price and constraint, allocation, modification path, and timing. [next] Next, we stay in Unit 8 to tackle graded vesting, option repricings, tax effects, and profits interests in stock compensation. [date] See you there.
+[links] When a BAR simulation hands you a loaded contract, solve it one layer at a time: price and constraint, allocation, modification path, and timing. [next] Next, we stay in Unit 8 to tackle graded vesting, option repricings, tax effects, and profits interests in stock compensation.

@@ -362,4 +362,4 @@ Here it is on one screen. [r1] If a difference is only waiting for the mail, or 
 
 ## Where to go next (outro)
 
-[links] So when two records disagree, don't ask which one looks better. Ask what the document says. [next] In the next video, we'll work through a simulation, with a draft note on lawsuits that has mistakes in it. [date] See you there.
+[links] So when two records disagree, don't ask which one looks better. Ask what the document says. [next] In the next video, we'll work through a simulation, with a draft note on lawsuits that has mistakes in it.

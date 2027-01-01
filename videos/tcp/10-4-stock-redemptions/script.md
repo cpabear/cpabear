@@ -241,4 +241,4 @@ Pat is Sam's daughter, so her shares count as his. [a] [b] [c] Before, that's 70
 
 ## Where to go next (outro)
 
-[links] So when a family company buys back stock, draw the family tree first. [next] In the next video, Koala becomes an S corporation. It owns some land that went up in value before the change, and the old corporate tax is still waiting for it. [date] See you there.
+[links] So when a family company buys back stock, draw the family tree first. [next] In the next video, Koala becomes an S corporation. It owns some land that went up in value before the change, and the old corporate tax is still waiting for it.

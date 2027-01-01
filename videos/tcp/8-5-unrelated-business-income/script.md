@@ -176,4 +176,4 @@ It's the weekly car wash with paid staff. [ok] It's a business, it's there every
 
 ## Where to go next (outro)
 
-[links] So the next time that a charity makes some money, don't ask where it goes. Ask where it came from. [next] In the next video, we'll go back to businesses that want a profit. How much does the tax change if it's a C corporation, or a pass-through? [date] See you there.
+[links] So the next time that a charity makes some money, don't ask where it goes. Ask where it came from. [next] In the next video, we'll go back to businesses that want a profit. How much does the tax change if it's a C corporation, or a pass-through?

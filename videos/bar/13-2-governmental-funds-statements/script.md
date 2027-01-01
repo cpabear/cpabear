@@ -224,4 +224,4 @@ answers
 
 ## Next (outro)
 
-[links] [next] In the next video, we'll look at a fund that works more like a business: a water utility, with four kinds of cash flow. [date] See you there.
+[links] [next] In the next video, we'll look at a fund that works more like a business: a water utility, with four kinds of cash flow. [date] Jot down whatever surprised you today.

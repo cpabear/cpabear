@@ -319,4 +319,4 @@ So when two answers [ti1] look right, [r1] ask the five questions in order, and 
 
 ## Where to go next (outro)
 
-[links] So the next time that two answers look right, don't guess. Ask what's really wrong with that number. [next] In the next video, we'll turn it around. You'll hear what an auditor did, and you'll say which claim it proves. [date] See you there.
+[links] So the next time that two answers look right, don't guess. Ask what's really wrong with that number. [next] In the next video, we'll turn it around. You'll hear what an auditor did, and you'll say which claim it proves. [date] That one's next.

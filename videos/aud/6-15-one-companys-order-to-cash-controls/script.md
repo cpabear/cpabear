@@ -365,4 +365,4 @@ So that's [ti1] seven controls, with two answers for each. [rr1] The client's st
 
 ## Send-off (outro)
 
-[links] So when a client tells you its story, follow one sale, and see. [next] In the next video, we'll get six pieces of evidence for one balance, and put them in order, from the one you'd trust most to the one you'd trust least. [date] See you there.
+[links] So when a client tells you its story, follow one sale, and see. [next] In the next video, we'll get six pieces of evidence for one balance, and put them in order, from the one you'd trust most to the one you'd trust least. [date] That's plenty for one sitting.

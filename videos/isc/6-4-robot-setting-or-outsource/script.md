@@ -194,4 +194,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So Polar changes the setting, and the robot goes home. [next] That's the end of this unit. The next one's about the law. We'll start at a doctor's office, and find out where a patient's record can go, and where it can't. [date] See you there.
+[links] So Polar changes the setting, and the robot goes home. [next] That's the end of this unit. The next one's about the law. We'll start at a doctor's office, and find out where a patient's record can go, and where it can't.

@@ -198,4 +198,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when a translated trial balance doesn't balance, don't look for the mistake. Look at what's missing. [next] In the next video, we'll do the other method. The inventory and the equipment keep their old rates, and this time, the gain goes in net income. [date] See you there.
+[links] So when a translated trial balance doesn't balance, don't look for the mistake. Look at what's missing. [next] In the next video, we'll do the other method. The inventory and the equipment keep their old rates, and this time, the gain goes in net income. [date] Hope to see you there.

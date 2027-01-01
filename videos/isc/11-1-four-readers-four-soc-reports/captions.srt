@@ -646,10 +646,6 @@ In the next video, we'll take three
 promises that Polar makes to its
 
 145
-00:06:45,471 --> 00:06:49,383
+00:06:45,471 --> 00:06:49,403
 customers, and see which criteria
 each one brings into its SOC 2.
-
-146
-00:06:49,383 --> 00:06:50,203
-See you there.

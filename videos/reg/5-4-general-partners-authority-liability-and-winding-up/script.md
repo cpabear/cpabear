@@ -340,4 +340,4 @@ Here's the whole thing. [r1] A partnership can start with an agreement, or just 
 
 ## Where to go next (outro)
 
-[links] So before you shake hands on a business, agree on who can sign, and tell the sellers about it. [next] In the next video, we'll look at how owners keep a business's debts away from their own house. [date] See you there.
+[links] So before you shake hands on a business, agree on who can sign, and tell the sellers about it. [next] In the next video, we'll look at how owners keep a business's debts away from their own house. [date] See you in a minute, or see you tomorrow.

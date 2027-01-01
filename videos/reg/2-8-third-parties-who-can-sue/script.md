@@ -290,4 +290,4 @@ Here's the whole thing. [r11] Ultramares is the smallest circle: [z1] a reader t
 
 ## Where to go next (outro)
 
-[links] So when somebody new sues the accountant, start with what the accountant knew. [next] In the next video, somebody wants to look in the client's file. It might be an insurance agent, the IRS, or a court. We'll see who gets to look, and who doesn't. [date] See you there.
+[links] So when somebody new sues the accountant, start with what the accountant knew. [next] In the next video, somebody wants to look in the client's file. It might be an insurance agent, the IRS, or a court. We'll see who gets to look, and who doesn't. [date] Sleep on this one first, if it's late.

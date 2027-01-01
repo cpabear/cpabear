@@ -353,4 +353,4 @@ So before you rely on a piece of evidence, ask a few questions. [r1] What does i
 
 ## Where to go next (outro)
 
-[links] So when everything agrees, don't count the papers. Ask where each one came from. [next] In the next video, we'll take a list of sales and a pile of shipping papers, and see that where a test starts decides what it can find. [date] See you there.
+[links] So when everything agrees, don't count the papers. Ask where each one came from. [next] In the next video, we'll take a list of sales and a pile of shipping papers, and see that where a test starts decides what it can find. [date] If you have time for one more, make it that one.

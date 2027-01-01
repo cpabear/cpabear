@@ -193,4 +193,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] Nadia went home with $150,000, and she's still a partner. [next] In the next video, somebody leaves for good. Then all of the basis has to go somewhere, and it can even turn into a loss. [date] See you there.
+[links] Nadia went home with $150,000, and she's still a partner. [next] In the next video, somebody leaves for good. Then all of the basis has to go somewhere, and it can even turn into a loss. [date] See you then.

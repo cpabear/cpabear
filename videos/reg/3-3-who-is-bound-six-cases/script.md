@@ -323,4 +323,4 @@ So here's [ti1] the whole table. [t6] [t6a] The paint was only the painters, [t6
 
 ## Where to go next (outro)
 
-[links] When you're not sure who has to pay, ask which fact would change your answer. [next] In the next video, we go back to the start of a contract. Two letters pass each other in the mail, and one of them counts sooner than the other. [date] See you there.
+[links] When you're not sure who has to pay, ask which fact would change your answer. [next] In the next video, we go back to the start of a contract. Two letters pass each other in the mail, and one of them counts sooner than the other. [date] Ready when you are.

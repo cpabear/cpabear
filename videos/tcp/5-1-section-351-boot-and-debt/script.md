@@ -195,4 +195,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when somebody trades property for stock, look for the cash, look at the debt, and ask why they borrowed. [next] In the next video, Marisol won't be the only owner. We'll see how somebody else's shares can make her whole gain taxable. [date] See you there.
+[links] So when somebody trades property for stock, look for the cash, look at the debt, and ask why they borrowed. [next] In the next video, Marisol won't be the only owner. We'll see how somebody else's shares can make her whole gain taxable.

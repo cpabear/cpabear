@@ -656,10 +656,6 @@ attack in the middle of the night,
 and a plan that says what to do about it.
 
 148
-00:06:51,912 --> 00:06:53,892
+00:06:51,912 --> 00:06:54,292
 We'll put the plan's hours
 next to the real ones.
-
-149
-00:06:53,892 --> 00:06:55,052
-See you there.

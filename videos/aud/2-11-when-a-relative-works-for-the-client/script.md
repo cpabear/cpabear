@@ -344,4 +344,4 @@ Here is the quick check for [ti1] relatives and job moves. [r1] Identify covered
 
 ## Where to go next (outro)
 
-[links] Check who is covered, which circle the relative sits in, and whether every tie is cleanly cut, and these questions fall right into place. [next] Next time, we face a tougher ethics test: what to do when your client, or your own boss, is breaking the law. [date] See you there.
+[links] Check who is covered, which circle the relative sits in, and whether every tie is cleanly cut, and these questions fall right into place. [next] Next time, we face a tougher ethics test: what to do when your client, or your own boss, is breaking the law. [date] Jot down whatever surprised you today.

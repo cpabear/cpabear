@@ -184,4 +184,4 @@ Bear's land is worth $380,000, and its basis is $500,000. So there's a $120,000 
 
 ## Where to go next (outro)
 
-[links] So don't start with what the draft says. Start with the questions. [next] That's four videos on gains that wait. Next, you'll sell some business property. The gain is often taxed like a long-term gain. But a loss from the last five years can change that. [date] See you there.
+[links] So don't start with what the draft says. Start with the questions. [next] That's four videos on gains that wait. Next, you'll sell some business property. The gain is often taxed like a long-term gain. But a loss from the last five years can change that. [date] Jot down whatever surprised you today.

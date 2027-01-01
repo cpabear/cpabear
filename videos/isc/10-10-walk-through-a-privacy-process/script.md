@@ -248,4 +248,4 @@ Here is the privacy walkthrough on one screen. [r1] For P1 and P2, read the noti
 
 ## Where to go next (outro)
 
-[links] Encryption locks the vault, and a privacy walkthrough proves the company kept its word on every record inside it. [next] Next, we move into SOC engagements, starting with how to match each reader to the right SOC report. [date] See you there.
+[links] Encryption locks the vault, and a privacy walkthrough proves the company kept its word on every record inside it. [next] Next, we move into SOC engagements, starting with how to match each reader to the right SOC report. [date] See you in the next one.

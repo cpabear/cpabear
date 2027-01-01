@@ -241,4 +241,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when somebody tells you that a change was tested, ask which test, and ask who ran it. [next] In the next video, an auditor gets a pile of change tickets, and every one of them looks perfect. We'll find the two changes that aren't in the pile. [date] See you there.
+[links] So when somebody tells you that a change was tested, ask which test, and ask who ran it. [next] In the next video, an auditor gets a pile of change tickets, and every one of them looks perfect. We'll find the two changes that aren't in the pile.

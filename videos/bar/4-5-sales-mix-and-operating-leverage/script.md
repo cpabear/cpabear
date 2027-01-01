@@ -187,4 +187,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when two plans make the same profit, ask which one you'd want in a bad year. [next] We've been saying, what if sales drop by 10%? In the next video, we'll do that to every number in a plan, one at a time, and find the one that could sink it. [date] See you there.
+[links] So when two plans make the same profit, ask which one you'd want in a bad year. [next] We've been saying, what if sales drop by 10%? In the next video, we'll do that to every number in a plan, one at a time, and find the one that could sink it. [date] That one's next.

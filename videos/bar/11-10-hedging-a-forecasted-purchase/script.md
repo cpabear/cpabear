@@ -151,4 +151,4 @@ Here's the whole sequence. [r1] A cash flow hedge parks derivative gains and los
 
 ## Where to go next (outro)
 
-[links] Whenever a BAR question gives you a cash flow hedge of a future purchase, ask one question before touching net income: has the hedged item hit the income statement yet? [next] Next, we stay in Unit 11 for the lessor's operating lease, variable lease payments, and subleases under ASC 842. [date] See you there.
+[links] Whenever a BAR question gives you a cash flow hedge of a future purchase, ask one question before touching net income: has the hedged item hit the income statement yet? [next] Next, we stay in Unit 11 for the lessor's operating lease, variable lease payments, and subleases under ASC 842. [date] Grab a pencil.

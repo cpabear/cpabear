@@ -322,4 +322,4 @@ So look for [ti1] what each side gives. [r1] You need [z1] something from both, 
 
 ## Where to go next (outro)
 
-[links] So the next time that you read "paid in full," ask what somebody gave for those words. [next] In the next video, we'll take one contract, change one fact at a time, and see if it's void, or voidable, or good, but no use in court. [date] See you there.
+[links] So the next time that you read "paid in full," ask what somebody gave for those words. [next] In the next video, we'll take one contract, change one fact at a time, and see if it's void, or voidable, or good, but no use in court.

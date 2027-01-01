@@ -311,4 +311,4 @@ Here it is on one screen. [z1] If you can take and run it, it's [z1b] software; 
 
 ## Where to go next (outro)
 
-[links] So that's how you can have an asset for something that you rent. You don't own the software, but you've paid for years of being able to use it. [next] In the next video, we'll cross to the other side of the balance sheet, and look at what a company owes before any bill arrives: wages, bonuses, vacation, and more. [date] See you there.
+[links] So that's how you can have an asset for something that you rent. You don't own the software, but you've paid for years of being able to use it. [next] In the next video, we'll cross to the other side of the balance sheet, and look at what a company owes before any bill arrives: wages, bonuses, vacation, and more. [date] Happy studying.

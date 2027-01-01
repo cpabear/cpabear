@@ -164,4 +164,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So before Otis gets that extra share, somebody should count. [next] In the next video, a company has made some money, and we'll find out how much of it the tax law thinks it could pay out. It isn't its taxable income. [date] See you there.
+[links] So before Otis gets that extra share, somebody should count. [next] In the next video, a company has made some money, and we'll find out how much of it the tax law thinks it could pay out. It isn't its taxable income. [date] Make a guess before then.

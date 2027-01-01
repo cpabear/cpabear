@@ -209,4 +209,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So Grizzly didn't make a bad deal with Koala. It made the same deal, and it waits for its money. [next] In the next video, a company sells its own building on Monday, and on Tuesday, everybody's back at the same desk. [date] See you there.
+[links] So Grizzly didn't make a bad deal with Koala. It made the same deal, and it waits for its money. [next] In the next video, a company sells its own building on Monday, and on Tuesday, everybody's back at the same desk. [date] Until then, take care.

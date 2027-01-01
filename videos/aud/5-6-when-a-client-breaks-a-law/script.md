@@ -317,4 +317,4 @@ So, [r1] ask what kind of law it is. Does it [z1] set a number? [r2] If a fine i
 
 ## Where to go next (outro)
 
-[links] So you don't have to be the police. But once you've read that letter, you can't put it back in the folder. [next] That's the end of this unit. Next, we'll look at what's supposed to stop all of this, which is internal control. We'll take it apart, piece by piece, in one small company. [date] See you there.
+[links] So you don't have to be the police. But once you've read that letter, you can't put it back in the folder. [next] That's the end of this unit. Next, we'll look at what's supposed to stop all of this, which is internal control. We'll take it apart, piece by piece, in one small company. [date] Take a break first, if you need one.

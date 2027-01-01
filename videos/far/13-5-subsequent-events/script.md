@@ -323,4 +323,4 @@ Here it is on one screen. [r1] An SEC filer looks for events until its statement
 
 ## Where to go next (outro)
 
-[links] So for almost anything that happens after year-end, ask one question. Was the cause already there on December 31? [next] In the next video, we'll go through ten things that happen after year-end, and decide what to do about each one. [date] See you there.
+[links] So for almost anything that happens after year-end, ask one question. Was the cause already there on December 31? [next] In the next video, we'll go through ten things that happen after year-end, and decide what to do about each one.

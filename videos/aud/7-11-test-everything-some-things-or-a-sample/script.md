@@ -313,4 +313,4 @@ Let's tie together item selection and [ti1] prior-year evidence. [r1] Use 100% e
 
 ## Where to go next (outro)
 
-[links] Knowing what your selection can prove keeps you from overclaiming your results or leaving a material gap behind. [next] In the next video, we'll move into tests of controls and see how, when, and how often an auditor tests whether a control actually worked. [date] See you there.
+[links] Knowing what your selection can prove keeps you from overclaiming your results or leaving a material gap behind. [next] In the next video, we'll move into tests of controls and see how, when, and how often an auditor tests whether a control actually worked.

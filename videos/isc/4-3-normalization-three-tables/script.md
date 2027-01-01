@@ -185,4 +185,4 @@ Take them in order. [k1] Does every box have one value? Yes, it says so. That's 
 
 ## Where to go next (outro)
 
-[links] So you ask what each fact is really about, and you put it there, once. [next] In the next video, we'll open the database that Polar buys things with, hold it up against its own rules, and find six things wrong. [date] See you there.
+[links] So you ask what each fact is really about, and you put it there, once. [next] In the next video, we'll open the database that Polar buys things with, hold it up against its own rules, and find six things wrong.

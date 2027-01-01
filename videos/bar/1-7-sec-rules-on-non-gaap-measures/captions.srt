@@ -762,19 +762,15 @@ It wants you to see the real one first,
 and to be able to check the other one.
 
 172
-00:09:30,538 --> 00:09:35,009
+00:09:30,538 --> 00:09:34,807
 In the next video, we'll look at
 measures with no dollar signs in them,
 
 173
-00:09:35,009 --> 00:09:36,686
+00:09:34,807 --> 00:09:36,408
 such as hours of training,
 
 174
-00:09:36,686 --> 00:09:40,058
+00:09:36,408 --> 00:09:39,950
 and see how a balanced
 scorecard ties them to profit.
-
-175
-00:09:40,058 --> 00:09:41,100
-See you there.

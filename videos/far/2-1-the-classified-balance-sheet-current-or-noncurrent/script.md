@@ -337,4 +337,4 @@ Here's the whole thing. [r1] The line is one year, or one operating cycle if tha
 
 ## Where to go next (outro)
 
-[links] So when you see a debt, don't stop at the due date. Ask who can call it, and what will pay it. [next] In the next video, we'll move to the income statement, and build it two ways from the same numbers. [date] See you there.
+[links] So when you see a debt, don't stop at the due date. Ask who can call it, and what will pay it. [next] In the next video, we'll move to the income statement, and build it two ways from the same numbers. [date] Try explaining today's idea to somebody before then.

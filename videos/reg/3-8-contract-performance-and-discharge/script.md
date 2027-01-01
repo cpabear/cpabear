@@ -314,4 +314,4 @@ So [ti1] is it over? [r1] If the work is [r1w] nearly right, and the mistake was
 
 ## Where to go next (outro)
 
-[links] So "I can't" doesn't end a contract, but "nobody can" does. [next] In the next video, a builder just walks away, with no good reason at all, and we'll work out what that costs. [date] See you there.
+[links] So "I can't" doesn't end a contract, but "nobody can" does. [next] In the next video, a builder just walks away, with no good reason at all, and we'll work out what that costs.

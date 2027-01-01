@@ -233,4 +233,4 @@ Follow each number, and see if there's somebody at the end of it. [ok] An order 
 
 ## Where to go next (outro)
 
-[links] So the primary key names the row, the foreign key points to it, and somebody has to check that it got there. [next] In the next video, we'll go back to the spreadsheet that Bear used before it had tables, where one customer has two different credit limits. [date] See you there.
+[links] So the primary key names the row, the foreign key points to it, and somebody has to check that it got there. [next] In the next video, we'll go back to the spreadsheet that Bear used before it had tables, where one customer has two different credit limits.

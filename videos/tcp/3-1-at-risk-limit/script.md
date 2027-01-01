@@ -197,4 +197,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So whenever you see a debt, ask who would really lose the money. [next] Hugo runs the boats himself, so the next limit didn't touch him. In the next video, we'll count some hours, and find out who else can say that. [date] See you there.
+[links] So whenever you see a debt, ask who would really lose the money. [next] Hugo runs the boats himself, so the next limit didn't touch him. In the next video, we'll count some hours, and find out who else can say that.

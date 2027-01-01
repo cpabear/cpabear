@@ -629,10 +629,6 @@ you've done the testing,
 and now you have to write it down.
 
 144
-00:06:31,727 --> 00:06:35,627
+00:06:31,727 --> 00:06:35,547
 We'll take one bad line from a
 report, and fix it word by word.
-
-145
-00:06:35,627 --> 00:06:36,507
-See you there.

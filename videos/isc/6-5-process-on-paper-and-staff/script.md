@@ -236,4 +236,4 @@ Here it is on one screen. [r1] Trace real transactions down [r1b] [z1] every sig
 
 ## Where to go next (outro)
 
-[links] Good process work closes control gaps and cuts wasted effort together. [next] That wraps up business processes. Next, we start laws and frameworks with HIPAA and who can see a patient's record. [date] See you there.
+[links] Good process work closes control gaps and cuts wasted effort together. [next] That wraps up business processes. Next, we start laws and frameworks with HIPAA and who can see a patient's record. [date] Watch this one again first, if any of it was shaky.

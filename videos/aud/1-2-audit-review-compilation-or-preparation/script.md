@@ -335,4 +335,4 @@ So when somebody needs statements, ask who will read them, and [ti1] how sure th
 
 ## Where to go next (outro)
 
-[links] So the next time you see a CPA's name on some financial statements, look for what that CPA was hired to do. [next] In the next video, we'll open up one single number, the money that customers owe a company, and find out how many ways it can be wrong. [date] See you there.
+[links] So the next time you see a CPA's name on some financial statements, look for what that CPA was hired to do. [next] In the next video, we'll open up one single number, the money that customers owe a company, and find out how many ways it can be wrong. [date] See how many you can think of first.

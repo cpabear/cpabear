@@ -334,4 +334,4 @@ Here's [ti1] a checklist for the next draft. [r1] Before you start, [r1b] divide
 
 ## Where to go next (outro)
 
-[links] That's a whole review, from the first test to the last line. Try this one yourself, now that you know what to look for. [next] In the next video, we'll look at what happens when a corporation gives money away. There's a limit at the top, and now there's one at the bottom, too. [date] See you there.
+[links] That's a whole review, from the first test to the last line. Try this one yourself, now that you know what to look for. [next] In the next video, we'll look at what happens when a corporation gives money away. There's a limit at the top, and now there's one at the bottom, too. [date] Ready when you are.

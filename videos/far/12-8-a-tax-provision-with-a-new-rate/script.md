@@ -336,4 +336,4 @@ Here are five steps [ti1] for any tax provision. [aa1] Look at the rates first, 
 
 ## Where to go next (outro)
 
-[links] So before you calculate anything, match each rate to its year, and the rest is arithmetic. [next] In the next video, we'll look at accounting changes, and which years a company has to change. [date] See you there.
+[links] So before you calculate anything, match each rate to its year, and the rest is arithmetic. [next] In the next video, we'll look at accounting changes, and which years a company has to change. [date] See you then.

@@ -345,4 +345,4 @@ Here's the whole thing. [r1] A claim attaches when there's value, rights in the 
 
 ## Where to go next (outro)
 
-[links] So the signature makes the claim good against the borrower, and the filing makes it good against everybody else. [next] In the next video, two lenders have a claim on the same machine, and there isn't enough money for both. We'll see who comes first. [date] See you there.
+[links] So the signature makes the claim good against the borrower, and the filing makes it good against everybody else. [next] In the next video, two lenders have a claim on the same machine, and there isn't enough money for both. We'll see who comes first.

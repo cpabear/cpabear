@@ -337,4 +337,4 @@ Here's all of it on one screen. [r1] To use HTM, a company [r1b] has to [z1] int
 
 ## Where to go next (outro)
 
-[links] So when you see bonds at amortized cost, read the parentheses, and see what they're worth today. [next] In the next video, we'll follow one bond that is available for sale, from the day we buy it to the day we sell it. [date] See you there.
+[links] So when you see bonds at amortized cost, read the parentheses, and see what they're worth today. [next] In the next video, we'll follow one bond that is available for sale, from the day we buy it to the day we sell it. [date] Have a good day.

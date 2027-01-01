@@ -344,4 +344,4 @@ Here's {Schedule 1-A|Schedule one A} [ti1] at a glance. [r1] All four run 2025 t
 
 ## Where to go next (outro)
 
-[links] Check what qualifies, apply the exact MAGI phase-out, and keep all four below AGI on {Schedule 1-A|Schedule one A}. [next] In the next video, we'll look at the QBI deduction above the income limits, working through the W-2 wage and property guardrails and SSTB phase-ins. [date] See you there.
+[links] Check what qualifies, apply the exact MAGI phase-out, and keep all four below AGI on {Schedule 1-A|Schedule one A}. [next] In the next video, we'll look at the QBI deduction above the income limits, working through the W-2 wage and property guardrails and SSTB phase-ins.

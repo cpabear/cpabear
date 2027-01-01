@@ -326,4 +326,4 @@ Keep these six close rules sharp for exam day. [r1] Every account and disclosure
 
 ## Where to go next (outro)
 
-[links] Strong daily controls cannot protect financial statements that break during the final week of closing. [next] In the next video, we step back and see how an auditor finds the risks in the first place, from inquiry and analytics to observation and the team brainstorm. [date] See you there.
+[links] Strong daily controls cannot protect financial statements that break during the final week of closing. [next] In the next video, we step back and see how an auditor finds the risks in the first place, from inquiry and analytics to observation and the team brainstorm. [date] Join us for that one.

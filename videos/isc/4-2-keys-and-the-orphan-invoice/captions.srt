@@ -657,7 +657,3 @@ the spreadsheet that Bear used before
 00:07:01,632 --> 00:07:05,125
 it had tables, where one customer
 has two different credit limits.
-
-148
-00:07:05,125 --> 00:07:05,925
-See you there.

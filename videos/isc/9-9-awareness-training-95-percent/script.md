@@ -187,4 +187,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when somebody gives you a percentage, ask what's on the bottom, and who counted it. [next] Now somebody has to tell Polar. In the next video, we'll write this up as one finding, in five parts, and decide how serious it is. [date] See you there.
+[links] So when somebody gives you a percentage, ask what's on the bottom, and who counted it. [next] Now somebody has to tell Polar. In the next video, we'll write this up as one finding, in five parts, and decide how serious it is.

@@ -350,4 +350,4 @@ Keep these six rules sharp. [r1] Escalate needed modifications to management, th
 
 ## Where to go next (outro)
 
-[links] Knowing when to add an exception, when to issue no report at all, and what Form 10-Q demands keeps every interim review question clean. [next] In the next video, we leave audits and interim reviews behind for preparation and compilation engagements, where you give no assurance and may not even issue a report. [date] See you there.
+[links] Knowing when to add an exception, when to issue no report at all, and what Form 10-Q demands keeps every interim review question clean. [next] In the next video, we leave audits and interim reviews behind for preparation and compilation engagements, where you give no assurance and may not even issue a report. [date] Jot down whatever surprised you today.

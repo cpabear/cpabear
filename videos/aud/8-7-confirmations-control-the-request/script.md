@@ -301,4 +301,4 @@ So the client may give permission, [ti1] but it never sends the request. [r1] Yo
 
 ## Send-off (outro)
 
-[links] So if somebody at your client offers to mail your letter, say thank you, and mail it yourself. [next] Next time, the replies come in. Three disagree, one customer never answers, and one letter comes back unopened. [date] See you there.
+[links] So if somebody at your client offers to mail your letter, say thank you, and mail it yourself. [next] Next time, the replies come in. Three disagree, one customer never answers, and one letter comes back unopened.

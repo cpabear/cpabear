@@ -219,4 +219,4 @@ answers
 
 ## Next (outro)
 
-[links] [next] In the next video, we'll draw a line around the city itself, and decide which outside boards belong in its report. [date] See you there.
+[links] [next] In the next video, we'll draw a line around the city itself, and decide which outside boards belong in its report.

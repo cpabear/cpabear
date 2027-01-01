@@ -354,4 +354,4 @@ So ask, and then [ti1] look for yourself. [r1] When a deal is strange, ask if [z
 
 ## Where to go next (outro)
 
-[links] So when a deal doesn't make sense, find out who's on the other side. [next] In the next video, the year is over, and things keep happening. We'll sort out which ones change the financial statements. [date] See you there.
+[links] So when a deal doesn't make sense, find out who's on the other side. [next] In the next video, the year is over, and things keep happening. We'll sort out which ones change the financial statements.

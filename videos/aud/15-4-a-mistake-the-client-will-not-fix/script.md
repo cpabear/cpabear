@@ -309,4 +309,4 @@ So, one broken machine. [r1] First, we [z1] ask for the correction. [r2] If the 
 
 ## Where to go next (outro)
 
-[links] The owner of Moon Bear Candles can say no to us. But the bank still finds out. [next] In the next video, we look at something that isn't a financial statement at all. [date] See you there.
+[links] The owner of Moon Bear Candles can say no to us. But the bank still finds out. [next] In the next video, we look at something that isn't a financial statement at all.

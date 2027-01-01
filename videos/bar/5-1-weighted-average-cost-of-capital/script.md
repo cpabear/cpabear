@@ -223,4 +223,4 @@ There's a beta, so it's {CAPM|cap-em}. [a] The question gives you the market ret
 
 ## Where to go next (outro)
 
-[links] So the next time somebody says, "We can borrow at 8," ask who else is waiting to be paid. [next] In the next video, Bear Co. needs a million dollars, and it has to choose between borrowing it and selling stock. We'll see which one earns more per share, and when the answer flips. [date] See you there.
+[links] So the next time somebody says, "We can borrow at 8," ask who else is waiting to be paid. [next] In the next video, Bear Co. needs a million dollars, and it has to choose between borrowing it and selling stock. We'll see which one earns more per share, and when the answer flips.

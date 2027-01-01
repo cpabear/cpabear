@@ -328,4 +328,4 @@ Here's the whole thing. [ra] Basis is what you put in, and for a partner, [rab] 
 
 ## Where to go next (outro)
 
-[links] So when you see a loss, don't only ask how much is allowed. Ask which hurdle stopped the rest, because that tells you what it's waiting for. [next] In the next video, we'll stay at the third hurdle, with rental houses, and an allowance of up to $25,000. [date] See you there.
+[links] So when you see a loss, don't only ask how much is allowed. Ask which hurdle stopped the rest, because that tells you what it's waiting for. [next] In the next video, we'll stay at the third hurdle, with rental houses, and an allowance of up to $25,000.

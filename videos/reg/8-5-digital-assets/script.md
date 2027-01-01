@@ -322,4 +322,4 @@ So whenever a coin moves, think of it as property. [r1] If you're paid in coins,
 
 ## Where to go next (outro)
 
-[links] With digital assets, don't wait for the dollars. Ask what was given up, what came back, and what the basis was. [next] In the next video, we'll ask two questions about any kind of income. Whose is it, and which year does it belong to? [date] See you there.
+[links] With digital assets, don't wait for the dollars. Ask what was given up, what came back, and what the basis was. [next] In the next video, we'll ask two questions about any kind of income. Whose is it, and which year does it belong to? [date] Think it over until then.

@@ -180,4 +180,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the next time a sales team throws a party, ask how big the market got. [next] That's the end of variances. In the next video, we go back to where the plan comes from. We'll start with a sales forecast, and end with a purchase order. [date] See you there.
+[links] So the next time a sales team throws a party, ask how big the market got. [next] That's the end of variances. In the next video, we go back to where the plan comes from. We'll start with a sales forecast, and end with a purchase order.

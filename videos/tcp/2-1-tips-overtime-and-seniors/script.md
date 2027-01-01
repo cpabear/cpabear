@@ -171,4 +171,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So everybody in that booth was partly right. [next] In the next video, we'll take just one more dollar of income, and see how much of it is really left. Because of slides like these, it's often less than you'd think. [date] See you there.
+[links] So everybody in that booth was partly right. [next] In the next video, we'll take just one more dollar of income, and see how much of it is really left. Because of slides like these, it's often less than you'd think.

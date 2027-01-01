@@ -367,4 +367,4 @@ Here's the whole thing. [r1] If a director had a stake in the deal, it's about [
 
 ## Where to go next (outro)
 
-[links] So before anybody sues, ask who was hurt. That tells you whose suit it is, and who gets the money. [next] In the next video, we leave business law, and start on property, with what something cost you. [date] See you there.
+[links] So before anybody sues, ask who was hurt. That tells you whose suit it is, and who gets the money. [next] In the next video, we leave business law, and start on property, with what something cost you.

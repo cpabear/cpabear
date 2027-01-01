@@ -341,4 +341,4 @@ Here is the whole three-year map on one screen. [rc1] Match each future reversal
 
 ## Where to go next (outro)
 
-[links] Schedule each reversal by year and enacted rate, and multi-year tax provisions become clean, reliable arithmetic. [next] In the next video, we will check a draft tax provision and its footnote, covering the rate reconciliation, taxes paid, and balance sheet netting. [date] See you there.
+[links] Schedule each reversal by year and enacted rate, and multi-year tax provisions become clean, reliable arithmetic. [next] In the next video, we will check a draft tax provision and its footnote, covering the rate reconciliation, taxes paid, and balance sheet netting.

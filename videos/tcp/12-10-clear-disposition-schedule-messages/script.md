@@ -262,4 +262,4 @@ Review every schedule [ti1] in six steps. [r1] Check completeness first: [r1b] c
 
 ## Where to go next (outro)
 
-[links] Never trust a clean diagnostic screen until you have read the closing statements, the tax ledger, and every buyer's name. [next] Next, we follow what happens after a related-party loss is disallowed under Section 267, and see how three resale prices decide whether that loss survives or disappears forever. [date] See you there.
+[links] Never trust a clean diagnostic screen until you have read the closing statements, the tax ledger, and every buyer's name. [next] Next, we follow what happens after a related-party loss is disallowed under Section 267, and see how three resale prices decide whether that loss survives or disappears forever.

@@ -164,4 +164,4 @@ Start at the end. [a1] Everything has to be gone by day 75, and that includes th
 
 ## Where to go next (outro)
 
-[links] So when somebody tells you that it's been deleted, ask where the copies are. [next] In the next video, you've done the testing, and now you have to write it down. We'll take one bad line from a report, and fix it word by word. [date] See you there.
+[links] So when somebody tells you that it's been deleted, ask where the copies are. [next] In the next video, you've done the testing, and now you have to write it down. We'll take one bad line from a report, and fix it word by word.

@@ -178,4 +178,4 @@ There's no election. So first, ask if there has to be an adjustment anyway. [a1]
 
 ## Where to go next (outro)
 
-[links] If you ever buy into a partnership, ask about this before you sign. [next] In the next video, you're the reviewer again. You'll have a partner's K-1 in one hand, and a draft of the basis schedule in the other, and they don't agree. [date] See you there.
+[links] If you ever buy into a partnership, ask about this before you sign. [next] In the next video, you're the reviewer again. You'll have a partner's K-1 in one hand, and a draft of the basis schedule in the other, and they don't agree. [date] Before you go, say today's main idea out loud.

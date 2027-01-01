@@ -164,4 +164,4 @@ Here's the whole screen. [r1] Graded vesting front-loads expense tranche by tran
 
 ## Where to go next (outro)
 
-[links] Master those four post-grant twists and almost nothing in ASC 718 can catch you off guard. [next] Next, we move into Unit 9 on business combinations for a complete acquisition worked from purchase price to deferred taxes and goodwill. [date] See you there.
+[links] Master those four post-grant twists and almost nothing in ASC 718 can catch you off guard. [next] Next, we move into Unit 9 on business combinations for a complete acquisition worked from purchase price to deferred taxes and goodwill. [date] Rest your eyes for a minute first.

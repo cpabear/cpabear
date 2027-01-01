@@ -635,10 +635,6 @@ In the next video, we'll do
 the other reconciliation,
 
 142
-00:08:31,509 --> 00:08:34,881
+00:08:31,509 --> 00:08:34,801
 the one for the whole year,
 in a full simulation.
-
-143
-00:08:34,881 --> 00:08:35,891
-See you there.

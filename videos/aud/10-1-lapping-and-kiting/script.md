@@ -362,4 +362,4 @@ So [ti1] follow the names and the dates. [x1] In lapping, the next payment [y1] 
 
 ## Where to go next (outro)
 
-[links] The same dollar can't be in two places, so somebody's date is wrong. [next] In the next video, we'll work a simulation, with a bank reconciliation and four transfers. [date] See you there.
+[links] The same dollar can't be in two places, so somebody's date is wrong. [next] In the next video, we'll work a simulation, with a bank reconciliation and four transfers.

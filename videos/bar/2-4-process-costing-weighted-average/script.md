@@ -173,4 +173,4 @@ Follow the units. [a1] There were 2,500 at the beginning, [a2] and Grizzly start
 
 ## Where to go next (outro)
 
-[links] So when a question gives you units that are half done, count the work, and the cost takes care of itself. [next] In the next video, we'll take the same tanks and the same $12,200, and get a different cost per gallon. That's FIFO, and we'll see where the difference comes from. [date] See you there.
+[links] So when a question gives you units that are half done, count the work, and the cost takes care of itself. [next] In the next video, we'll take the same tanks and the same $12,200, and get a different cost per gallon. That's FIFO, and we'll see where the difference comes from. [date] Tell a friend what you learned today.

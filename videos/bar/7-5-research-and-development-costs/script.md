@@ -204,4 +204,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So if you're not sure, ask if they're still finding out, or already making it. [next] In the next video, we go from what a company spends to what it earns. We'll take one contract with a customer, and read it line by line. [date] See you there.
+[links] So if you're not sure, ask if they're still finding out, or already making it. [next] In the next video, we go from what a company spends to what it earns. We'll take one contract with a customer, and read it line by line. [date] Have a pencil and some paper ready.

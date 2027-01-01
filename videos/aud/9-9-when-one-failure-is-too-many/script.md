@@ -327,4 +327,4 @@ So remember when one failure is [ti1] too many. [r1] Use discovery sampling when
 
 ## Where to go next (outro)
 
-[links] A passing sample rate can hide sampling risk, and even a passing upper rate can hide fraud, so always look behind the numbers. [next] In the next video, we follow cash fraud schemes where money seems to be in two places at once, called lapping and kiting. [date] See you there.
+[links] A passing sample rate can hide sampling risk, and even a passing upper rate can hide fraud, so always look behind the numbers. [next] In the next video, we follow cash fraud schemes where money seems to be in two places at once, called lapping and kiting. [date] Let's keep going.

@@ -209,4 +209,4 @@ Here are all six takeaways [ti1] on one screen. [r1] Traditional and Roth IRAs s
 
 ## Where to go next (outro)
 
-[links] Match the plan to the owner's age, profit, and staff count, and the right choice stands out immediately. [next] Next up, we look at getting money back out of these accounts through annuities, rollovers, and early withdrawal rules. [date] See you there.
+[links] Match the plan to the owner's age, profit, and staff count, and the right choice stands out immediately. [next] Next up, we look at getting money back out of these accounts through annuities, rollovers, and early withdrawal rules.

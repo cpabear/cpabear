@@ -242,4 +242,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when somebody puts two systems together for you, ask one thing first. Does it still add up to what the ledger says? [next] In the next video, we'll work through a whole simulation together. You'll get eight questions and eleven queries, and match them up. [date] See you there.
+[links] So when somebody puts two systems together for you, ask one thing first. Does it still add up to what the ledger says? [next] In the next video, we'll work through a whole simulation together. You'll get eight questions and eleven queries, and match them up.

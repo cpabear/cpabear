@@ -164,4 +164,4 @@ Here's the whole thing on one screen. [r1] At idle capacity, a special order's f
 
 ## Where to go next (outro)
 
-[links] Whether you're pricing a one-time order or choosing a supplier strategy, the right call always counts what changes and what you give up. [next] That wraps up Area One. Next, we start Area Two on technical accounting and reporting, beginning with indefinite-lived intangible assets and goodwill impairment. [date] See you there.
+[links] Whether you're pricing a one-time order or choosing a supplier strategy, the right call always counts what changes and what you give up. [next] That wraps up Area One. Next, we start Area Two on technical accounting and reporting, beginning with indefinite-lived intangible assets and goodwill impairment.

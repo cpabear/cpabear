@@ -690,10 +690,6 @@ In the next video, we'll put
 numbers on a process like this one,
 
 155
-00:07:27,556 --> 00:07:30,422
+00:07:27,556 --> 00:07:30,462
 and find the one step that's
 holding up all the rest.
-
-156
-00:07:30,422 --> 00:07:31,282
-See you there.

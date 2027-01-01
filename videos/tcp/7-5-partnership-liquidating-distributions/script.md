@@ -196,4 +196,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] Ivan's basis is all in boxes now, and he's a happy man with a truck full of trees. [next] In the next video, a partner leaves in a different way. She sells her interest to somebody else, and part of her gain turns out to be ordinary income. [date] See you there.
+[links] Ivan's basis is all in boxes now, and he's a happy man with a truck full of trees. [next] In the next video, a partner leaves in a different way. She sells her interest to somebody else, and part of her gain turns out to be ordinary income.

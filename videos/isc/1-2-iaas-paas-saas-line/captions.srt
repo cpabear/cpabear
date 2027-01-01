@@ -585,10 +585,6 @@ In the next video, we'll see whose
 cloud it is, who else is in it,
 
 131
-00:05:58,907 --> 00:06:01,682
+00:05:58,907 --> 00:06:01,742
 and what a board should
 ask before anything moves.
-
-132
-00:06:01,682 --> 00:06:02,522
-See you there.

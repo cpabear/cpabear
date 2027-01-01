@@ -175,4 +175,4 @@ Go through them by who said so. [w1] The fuel tax has a state law behind it. The
 
 ## Where to go next (outro)
 
-[links] The paper had the right total. But only $2.4 million of it was free, and $500,000 of that was for a rainy day. [next] In the next video, we'll do the same kind of sorting for the whole city, with its buildings and its debt. It's the last one in the series. [date] See you there.
+[links] The paper had the right total. But only $2.4 million of it was free, and $500,000 of that was for a rainy day. [next] In the next video, we'll do the same kind of sorting for the whole city, with its buildings and its debt. It's the last one in the series.

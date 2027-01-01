@@ -230,4 +230,4 @@ Here it is on one screen. [r1] Patching isn't done at deployment: [r1b] [z1] val
 
 ## Where to go next (outro)
 
-[links] When the normal change process cannot run, controls move rather than disappear. [next] In the next video, we follow one production change from its first ticket to live monitoring, plus the control totals that guard a data conversion. [date] See you there.
+[links] When the normal change process cannot run, controls move rather than disappear. [next] In the next video, we follow one production change from its first ticket to live monitoring, plus the control totals that guard a data conversion.

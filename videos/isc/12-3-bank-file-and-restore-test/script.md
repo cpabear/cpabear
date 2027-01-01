@@ -187,4 +187,4 @@ What are they doing? [k1] Every month, they compare how much they're using with 
 
 ## Where to go next (outro)
 
-[links] So a clean test can hide a hole, and a failed one can still end well. Always ask what the control never looks at. [next] In the next video, 25 people leave Polar, and one month goes very wrong. [date] See you there.
+[links] So a clean test can hide a hole, and a failed one can still end well. Always ask what the control never looks at. [next] In the next video, 25 people leave Polar, and one month goes very wrong.

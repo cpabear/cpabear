@@ -656,10 +656,6 @@ doesn't wait for the schedule.
 She writes in, and says, delete my data.
 
 148
-00:06:52,714 --> 00:06:56,274
+00:06:52,714 --> 00:06:56,314
 We'll follow that one request,
 day by day, for three weeks.
-
-149
-00:06:56,274 --> 00:06:57,134
-See you there.

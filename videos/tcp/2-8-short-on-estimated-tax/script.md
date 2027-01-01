@@ -181,4 +181,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] [next] So now you've got a lot of moves. What happens when a couple wants to do several of them at once? The savings don't just add up. In the next video, we'll build a whole year-end plan. [date] See you there.
+[links] [next] So now you've got a lot of moves. What happens when a couple wants to do several of them at once? The savings don't just add up. In the next video, we'll build a whole year-end plan.

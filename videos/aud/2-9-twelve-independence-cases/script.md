@@ -313,4 +313,4 @@ Let's go over the questions. [r1] For shares, funds, and trusts, ask who makes t
 
 ## See you there (outro)
 
-[links] When a case looks hard, find the one fact that changes the answer. [next] Next, we'll go back to the start of an audit, before we say yes to a client at all, with three questions in a row. [date] See you there.
+[links] When a case looks hard, find the one fact that changes the answer. [next] Next, we'll go back to the start of an audit, before we say yes to a client at all, with three questions in a row.

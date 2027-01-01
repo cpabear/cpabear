@@ -464,4 +464,4 @@ Here it is on one screen. [r1] For equipment that was bought, [r1b] [z1] solve t
 
 ## Where to go next (outro)
 
-[links] So before you copy a change from the balance sheet, ask what happened inside the account. [next] In the next video, one number is missing from the records, and we'll work it out from the balances around it. [date] See you there.
+[links] So before you copy a change from the balance sheet, ask what happened inside the account. [next] In the next video, one number is missing from the records, and we'll work it out from the balances around it.

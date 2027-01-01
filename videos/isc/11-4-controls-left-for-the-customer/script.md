@@ -205,4 +205,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the next time that somebody hands you a {SOC|sock} report, find the list that's meant for you. [next] In the next video, a company wants to hire us for one of these reports, and we'll find out if we're allowed to say yes. [date] See you there.
+[links] So the next time that somebody hands you a {SOC|sock} report, find the list that's meant for you. [next] In the next video, a company wants to hire us for one of these reports, and we'll find out if we're allowed to say yes.

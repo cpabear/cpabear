@@ -215,4 +215,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when you see a gain on a derivative, don't start with the entry. Start with the memo. [next] In the next video, we'll follow the first of these hedges through real entries, and you'll see a company's debt go down before it pays back a dollar. [date] See you there.
+[links] So when you see a gain on a derivative, don't start with the entry. Start with the memo. [next] In the next video, we'll follow the first of these hedges through real entries, and you'll see a company's debt go down before it pays back a dollar.

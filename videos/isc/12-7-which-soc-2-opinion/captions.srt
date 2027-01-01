@@ -650,10 +650,6 @@ In the next video, we'll open
 two whole reports side by side,
 
 147
-00:06:33,049 --> 00:06:36,539
+00:06:33,049 --> 00:06:36,559
 a SOC 1 and a SOC 2, and read
 them from front to back.
-
-148
-00:06:36,539 --> 00:06:37,399
-See you there.

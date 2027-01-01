@@ -345,4 +345,4 @@ Here it is on one screen: liquidity, reserves, and [ti1] two special industries.
 
 ## Where to go next (outro)
 
-[links] Always read the liquidity note before judging what a not-for-profit can spend this year, and match every college and hospital adjustment to its right line. [next] In the next video, we sort twelve state and local government transactions into the right fund and basis of accounting. [date] See you there.
+[links] Always read the liquidity note before judging what a not-for-profit can spend this year, and match every college and hospital adjustment to its right line. [next] In the next video, we sort twelve state and local government transactions into the right fund and basis of accounting. [date] Sleep on this one first, if it's late.

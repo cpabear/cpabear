@@ -321,4 +321,4 @@ So let's put it together. [r1] If the deal is [r1w] mostly goods, [z1] use Artic
 
 ## Where to go next (outro)
 
-[links] So when the forms don't match, don't look for a perfect yes. Look for a clear one. [next] In the next video, the contract is fine, and the goods are on their way. Then the truck catches fire. [date] See you there.
+[links] So when the forms don't match, don't look for a perfect yes. Look for a clear one. [next] In the next video, the contract is fine, and the goods are on their way. Then the truck catches fire. [date] Until then, take care.

@@ -321,4 +321,4 @@ So here's who does what. [z1] The bank [h1] agrees to the steps, and to a limit,
 
 ## Where to go next (outro)
 
-[links] So write down what you found, and leave out what you think. [next] In the next video, somebody wants to know if a company followed the rules, and there are three ways to answer. [date] See you there.
+[links] So write down what you found, and leave out what you think. [next] In the next video, somebody wants to know if a company followed the rules, and there are three ways to answer. [date] Thanks for your time.

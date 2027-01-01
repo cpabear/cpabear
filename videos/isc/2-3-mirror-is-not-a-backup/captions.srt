@@ -642,9 +642,5 @@ the time, and we'll work
 out how long it can be
 
 143
-00:07:00,995 --> 00:07:03,484
+00:07:00,995 --> 00:07:03,424
 down before it breaks that promise.
-
-144
-00:07:03,484 --> 00:07:04,364
-See you there.

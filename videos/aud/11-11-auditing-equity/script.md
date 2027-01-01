@@ -342,4 +342,4 @@ Here is auditing equity on one screen. [r1] Vouch 100% of equity deals to [z1] b
 
 ## Where to go next (outro)
 
-[links] Every dollar of equity traces back to a formal resolution, a charter, or an independent agent's record. [next] In the next video, we turn from the numbers on the statements to testing what the notes say, account by account. [date] See you there.
+[links] Every dollar of equity traces back to a formal resolution, a charter, or an independent agent's record. [next] In the next video, we turn from the numbers on the statements to testing what the notes say, account by account. [date] Nice work getting through this one.

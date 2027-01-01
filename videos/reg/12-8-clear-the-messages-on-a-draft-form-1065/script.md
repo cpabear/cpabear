@@ -387,4 +387,4 @@ Here's [ti1] what each paper told us. [ra] The agreement: pay that's owed withou
 
 ## Where to go next (outro)
 
-[links] So when the software asks you a question, don't answer it from the screen. Go and find the paper. [next] In the next video, we'll look at the LLC. It's a business that the states create, and tax law sorts it into something else. [date] See you there.
+[links] So when the software asks you a question, don't answer it from the screen. Go and find the paper. [next] In the next video, we'll look at the LLC. It's a business that the states create, and tax law sorts it into something else. [date] Before you go, put today's rule in your own words.

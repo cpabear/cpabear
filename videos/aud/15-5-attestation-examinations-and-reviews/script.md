@@ -329,4 +329,4 @@ So here's how to choose. [z1] Before we start, there have to be [y9] suitable cr
 
 ## Where to go next (outro)
 
-[links] So a CPA can report on almost anything, as long as there's something to measure it against. [next] In the next video, we'll do agreed-upon procedures, where the report has nothing in it but facts. [date] See you there.
+[links] So a CPA can report on almost anything, as long as there's something to measure it against. [next] In the next video, we'll do agreed-upon procedures, where the report has nothing in it but facts.

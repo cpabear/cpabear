@@ -341,4 +341,4 @@ Here they are on one screen, [ti1] the ways to spread one cost. [r1] Straight-li
 
 ## Where to go next (outro)
 
-[links] Whichever method you use, ask two things: what base does it start from, and where does it have to stop? [next] In the next video, an asset loses its value faster than its depreciation, and we'll see when a company has to write it down. [date] See you there.
+[links] Whichever method you use, ask two things: what base does it start from, and where does it have to stop? [next] In the next video, an asset loses its value faster than its depreciation, and we'll see when a company has to write it down. [date] That's one more video behind you.

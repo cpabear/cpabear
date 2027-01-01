@@ -315,4 +315,4 @@ Let's review all six PCAOB rules. [r1] Contingent fees are [z1] always banned fo
 
 ## Where to go next (outro)
 
-[links] For public companies, getting audit committee approval is only half the test; the service and the people behind it still have to clear the PCAOB's rules. [next] Next, we leave public companies behind and check independence in government audits under the Yellow Book and benefit plan audits under ERISA. [date] See you there.
+[links] For public companies, getting audit committee approval is only half the test; the service and the people behind it still have to clear the PCAOB's rules. [next] Next, we leave public companies behind and check independence in government audits under the Yellow Book and benefit plan audits under ERISA.

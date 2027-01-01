@@ -304,4 +304,4 @@ Here's everything on one screen. [r1] Land stays at [r1b] [z1] the group's old c
 
 ## Where to go next (outro)
 
-[links] So whenever a company sells something to itself, go back to the day that the group bought it from an outsider, and use that number. [next] Now, when a subsidiary has other owners, how much of the group's income is theirs? That's what the next video is about. [date] See you there.
+[links] So whenever a company sells something to itself, go back to the day that the group bought it from an outsider, and use that number. [next] Now, when a subsidiary has other owners, how much of the group's income is theirs? That's what the next video is about. [date] Catch your breath first.

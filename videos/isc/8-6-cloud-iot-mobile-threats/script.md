@@ -214,4 +214,4 @@ Here is the whole picture on one screen. [r1] In the cloud, [r1b] the customer o
 
 ## Where to go next (outro)
 
-[links] That is how you model threats across cloud, {IoT|I oh T}, and mobile environments. [next] In the next video, we turn from threats to defenses and watch three requests meet a firewall's rules. [date] See you there.
+[links] That is how you model threats across cloud, {IoT|I oh T}, and mobile environments. [next] In the next video, we turn from threats to defenses and watch three requests meet a firewall's rules. [date] That's plenty for one sitting.

@@ -326,4 +326,4 @@ Here's the framework on one screen. [r1] It's for the people who provide the mon
 
 ## Where to go next (outro)
 
-[links] So when somebody says, let's put more, just to be safe, you'll know what's wrong with that. [next] In the next video, we'll open two real income statements, from Apple and from Costco, and read them side by side. [date] See you there.
+[links] So when somebody says, let's put more, just to be safe, you'll know what's wrong with that. [next] In the next video, we'll open two real income statements, from Apple and from Costco, and read them side by side.

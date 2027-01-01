@@ -617,7 +617,3 @@ four companies that work for Polar,
 00:06:35,559 --> 00:06:38,522
 and decide which of them
 belong in that SOC 2 report.
-
-137
-00:06:38,842 --> 00:06:39,722
-See you there.

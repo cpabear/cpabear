@@ -358,4 +358,4 @@ Here's the whole method. [r1] A benefit is income, [k1] unless a rule keeps it o
 
 ## Where to go next (outro)
 
-[links] So start with yes, and make every benefit show you its rule. [next] In the next video, somebody opens a pile of tax forms, for interest and dividends, and one of the names is wrong. [date] See you there.
+[links] So start with yes, and make every benefit show you its rule. [next] In the next video, somebody opens a pile of tax forms, for interest and dividends, and one of the names is wrong. [date] See you in the next one.

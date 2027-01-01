@@ -335,4 +335,4 @@ So test what moved, and then [ti1] look for what didn't. [r1] In a rollforward, 
 
 ## Send-off (outro)
 
-[links] Sloth's schedule added up, and it was still wrong twice. So check the math, and then go for a walk. [next] In the next video, we'll look for bills that nobody recorded, and we'll start with what the company paid in January. [date] See you there.
+[links] Sloth's schedule added up, and it was still wrong twice. So check the math, and then go for a walk. [next] In the next video, we'll look for bills that nobody recorded, and we'll start with what the company paid in January.

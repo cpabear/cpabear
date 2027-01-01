@@ -320,4 +320,4 @@ So before you choose, check the list. [r1] You take [l1] the larger one. [r2] If
 
 ## Where to go next (outro)
 
-[links] So don't ask how big the stack of bills is. Ask how much of it is left after the floor and the cap. [next] In the next video, we'll look at the interest on that mortgage, and see when it stops being deductible. [date] See you there.
+[links] So don't ask how big the stack of bills is. Ask how much of it is left after the floor and the cap. [next] In the next video, we'll look at the interest on that mortgage, and see when it stops being deductible. [date] See you soon.

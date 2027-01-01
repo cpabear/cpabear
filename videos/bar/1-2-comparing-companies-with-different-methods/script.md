@@ -162,4 +162,4 @@ Take each ratio apart. Turnover is cost of goods sold, divided by inventory. [t1
 
 ## Where to go next (outro)
 
-[links] So before you praise a company, or worry about it, check how it counts. [next] In the next video, a company's return on equity jumps in one year, and it didn't get any better at anything. We'll take the ratio apart, and see what moved. [date] See you there.
+[links] So before you praise a company, or worry about it, check how it counts. [next] In the next video, a company's return on equity jumps in one year, and it didn't get any better at anything. We'll take the ratio apart, and see what moved.

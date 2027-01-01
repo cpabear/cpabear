@@ -564,10 +564,6 @@ There's an online grocer,
 with three backup schedules,
 
 126
-00:06:38,442 --> 00:06:42,078
+00:06:38,442 --> 00:06:42,018
 and you have to say which recovery
 objectives each one meets.
-
-127
-00:06:42,078 --> 00:06:42,938
-See you there.

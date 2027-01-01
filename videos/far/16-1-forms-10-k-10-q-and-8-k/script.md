@@ -348,4 +348,4 @@ recap
 
 ## Where to go next (outro)
 
-[links] So when a question gives you a date, ask two things: which form is it, and how big is the company? [next] In the next video, we'll take a number that every public company has to put on its income statement: earnings per share. [date] See you there.
+[links] So when a question gives you a date, ask two things: which form is it, and how big is the company? [next] In the next video, we'll take a number that every public company has to put on its income statement: earnings per share. [date] That's plenty for one sitting.

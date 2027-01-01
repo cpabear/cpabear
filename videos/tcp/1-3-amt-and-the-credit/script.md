@@ -181,4 +181,4 @@ Think about the equipment. [e] In the early years, the AMT allows less depreciat
 
 ## Where to go next (outro)
 
-[links] So Dana's $1,200 wasn't lost. It was only early. [next] In the next video, a mother gives her bonds to her son, so that his low rate applies to the interest. We'll see how much of that really works. [date] See you there.
+[links] So Dana's $1,200 wasn't lost. It was only early. [next] In the next video, a mother gives her bonds to her son, so that his low rate applies to the interest. We'll see how much of that really works. [date] Thanks for your time.

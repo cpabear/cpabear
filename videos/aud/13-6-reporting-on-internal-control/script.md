@@ -294,4 +294,4 @@ So an integrated audit asks [ti1] two questions. [r1] Are the statements fair, f
 
 ## Where to go next (outro)
 
-[links] So Panda's sales are in the right year, and it still has a control to fix. [next] In the next video, there are two years of statements on the same page. What do we say about last year, and what if another firm audited it? [date] See you there.
+[links] So Panda's sales are in the right year, and it still has a control to fix. [next] In the next video, there are two years of statements on the same page. What do we say about last year, and what if another firm audited it?

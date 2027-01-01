@@ -313,4 +313,4 @@ Here's the whole morning. [r1] Who's asking [z1] decides the report. [r2] The ba
 
 ## Where to go next (outro)
 
-[links] So when somebody asks if the rules were followed, find out who's asking first. [next] In the next video, the money belongs to the public, and the auditor has to open one more rule book, the one with the yellow cover. [date] See you there.
+[links] So when somebody asks if the rules were followed, find out who's asking first. [next] In the next video, the money belongs to the public, and the auditor has to open one more rule book, the one with the yellow cover.

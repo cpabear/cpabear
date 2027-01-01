@@ -335,4 +335,4 @@ Here's the whole thing. [r1] With substantial authority, take the position, and 
 
 ## Where to go next (outro)
 
-[links] So before anybody signs a return, find the rung, and then ask if the IRS has to hear about it. [next] In the next video, we'll look at proof. We'll see what records a deduction needs, and who has to know about a bank account in another country. [date] See you there.
+[links] So before anybody signs a return, find the rung, and then ask if the IRS has to hear about it. [next] In the next video, we'll look at proof. We'll see what records a deduction needs, and who has to know about a bank account in another country.

@@ -160,4 +160,4 @@ Take the facts one at a time. [a1] Kodiak has had many contracts like this one, 
 
 ## Where to go next (outro)
 
-[links] So the next time that revenue doesn't move the way the sales did, read the contract before you look for a mistake. [next] In the next video, we'll start from the other end. All we'll have is the data, and there's a mistake in it. [date] See you there.
+[links] So the next time that revenue doesn't move the way the sales did, read the contract before you look for a mistake. [next] In the next video, we'll start from the other end. All we'll have is the data, and there's a mistake in it.

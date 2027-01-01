@@ -161,4 +161,4 @@ Here's the whole map on one screen. [r1] Lab work performed strictly for a custo
 
 ## Where to go next (outro)
 
-[links] Whenever a BAR question hands you a research project, ask two questions before touching the journal: who bears the risk of failure, and did the company buy a whole business or a standalone asset? [next] Next, we move into Unit 8 on revenue recognition and stock compensation, starting with multi-element revenue contracts. [date] See you there.
+[links] Whenever a BAR question hands you a research project, ask two questions before touching the journal: who bears the risk of failure, and did the company buy a whole business or a standalone asset? [next] Next, we move into Unit 8 on revenue recognition and stock compensation, starting with multi-element revenue contracts. [date] Keep a calculator nearby.

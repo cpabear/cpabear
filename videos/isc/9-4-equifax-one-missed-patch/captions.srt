@@ -632,19 +632,15 @@ What made it so large was everything
 behind it that wasn't working.
 
 138
-00:06:46,313 --> 00:06:49,128
+00:06:46,313 --> 00:06:48,979
 In the next video, we'll go
 through one night at Bear,
 
 139
-00:06:49,128 --> 00:06:52,403
+00:06:48,979 --> 00:06:52,081
 and see which controls prevent
 an attack, which ones detect it,
 
 140
-00:06:52,403 --> 00:06:54,093
+00:06:52,081 --> 00:06:54,081
 and which ones clean up after it.
-
-141
-00:06:54,093 --> 00:06:54,913
-See you there.

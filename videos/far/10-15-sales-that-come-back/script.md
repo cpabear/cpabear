@@ -313,4 +313,4 @@ Here is the whole playbook [ti1] on one screen. [r1] A forward or call below the
 
 ## Where to go next (outro)
 
-[links] Whenever goods or customers can come back after cash changes hands, track who holds control and what obligation remains. [next] In the next video, One hard contract, all five steps, we'll run a complete multi-element deal from day one through year-end. [date] See you there.
+[links] Whenever goods or customers can come back after cash changes hands, track who holds control and what obligation remains. [next] In the next video, One hard contract, all five steps, we'll run a complete multi-element deal from day one through year-end. [date] That's plenty for one sitting.

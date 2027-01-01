@@ -179,4 +179,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when somebody wants money moved, don't study the message. Pick up the phone. [next] In the next video, nobody asks for anything. There's one office with six computers, and something on them that shouldn't be there. We'll see how it got in, four different ways, and how far it went each time. [date] See you there.
+[links] So when somebody wants money moved, don't study the message. Pick up the phone. [next] In the next video, nobody asks for anything. There's one office with six computers, and something on them that shouldn't be there. We'll see how it got in, four different ways, and how far it went each time.

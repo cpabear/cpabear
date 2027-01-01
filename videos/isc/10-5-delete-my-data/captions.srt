@@ -598,10 +598,6 @@ We'll put a price on that before
 it happens, and after it does,
 
 134
-00:06:05,879 --> 00:06:08,690
+00:06:05,879 --> 00:06:08,750
 we'll see which bills the
 insurance company won't pay.
-
-135
-00:06:08,690 --> 00:06:09,490
-See you there.

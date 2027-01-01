@@ -306,4 +306,4 @@ Let's put the letter [ti1] in six lines. [i1] You agree on it in writing, [i1b] 
 
 ## Send-off (outro)
 
-[links] So the next time somebody says "we paid you to catch that", you'll know which page to open. [next] Next time, somebody on our team has drafted one of these letters, and we have to find what's wrong with it. [date] See you there.
+[links] So the next time somebody says "we paid you to catch that", you'll know which page to open. [next] Next time, somebody on our team has drafted one of these letters, and we have to find what's wrong with it. [date] Have a pencil ready.

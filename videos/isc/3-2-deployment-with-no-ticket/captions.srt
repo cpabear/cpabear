@@ -701,10 +701,6 @@ We'll look at four ways
 to switch to a new one,
 
 160
-00:06:35,098 --> 00:06:37,853
+00:06:35,098 --> 00:06:37,953
 and at how you know that
 all of the data came along.
-
-161
-00:06:37,853 --> 00:06:38,713
-See you there.

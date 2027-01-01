@@ -192,4 +192,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the next time you want to write "minor," write the number. [next] In the next video, all of these results come together in the opinion. There are three of them in one report, and we'll work out which one each problem changes. [date] See you there.
+[links] So the next time you want to write "minor," write the number. [next] In the next video, all of these results come together in the opinion. There are three of them in one report, and we'll work out which one each problem changes.

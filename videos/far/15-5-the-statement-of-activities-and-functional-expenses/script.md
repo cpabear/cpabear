@@ -298,4 +298,4 @@ So, from top to bottom. [r1] There are two columns, [r1b] one for [r1c] each jar
 
 ## Where to go next (outro)
 
-[links] Sort the money by jar, and sort the costs by what they're for. [next] In the next video, we'll get a nature center's trial balance. It balances perfectly, and there are eight things wrong with it. [date] See you there.
+[links] Sort the money by jar, and sort the costs by what they're for. [next] In the next video, we'll get a nature center's trial balance. It balances perfectly, and there are eight things wrong with it. [date] Work the numbers along with us.

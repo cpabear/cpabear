@@ -197,4 +197,4 @@ The buyer is Skyler's brother, so nothing's released. [a1] There's $40,000 waiti
 
 ## Where to go next (outro)
 
-[links] So before you use a suspended loss, ask how the owner let go. [next] We gave those storage units away without asking about one thing, the gift tax. In the next video, we'll find out which gifts count for it, and which ones never do. [date] See you there.
+[links] So before you use a suspended loss, ask how the owner let go. [next] We gave those storage units away without asking about one thing, the gift tax. In the next video, we'll find out which gifts count for it, and which ones never do. [date] What's your guess?

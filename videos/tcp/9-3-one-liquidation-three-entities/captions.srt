@@ -697,10 +697,6 @@ somebody wants to buy the
 company instead of closing it.
 
 158
-00:09:41,661 --> 00:09:47,048
+00:09:41,661 --> 00:09:47,005
 We'll work through a full simulation:
 sell the stock, or sell the assets?
-
-159
-00:09:47,048 --> 00:09:48,094
-See you there.

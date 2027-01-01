@@ -303,4 +303,4 @@ So ask [ti1] what it is, and then when it counts. [r1] An ad or [r1w] a price li
 
 ## Where to go next (outro)
 
-[links] So write the dates down, and find the day of the yes. [next] In the next video, there's an offer and a yes, and the promise still doesn't count, because one side gave nothing for it. [date] See you there.
+[links] So write the dates down, and find the day of the yes. [next] In the next video, there's an offer and a yes, and the promise still doesn't count, because one side gave nothing for it. [date] Have something to write on.

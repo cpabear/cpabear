@@ -320,4 +320,4 @@ Here it is on one screen, and [ti1] the market rate decides the price. [r1] If t
 
 ## Where to go next (outro)
 
-[links] So the next time you hear that rates went up, you'll know what happened to the price of bonds. [next] In the next video, we'll follow these same bonds for five years, and see how each payment of $20,000 becomes a larger interest expense. [date] See you there.
+[links] So the next time you hear that rates went up, you'll know what happened to the price of bonds. [next] In the next video, we'll follow these same bonds for five years, and see how each payment of $20,000 becomes a larger interest expense. [date] Bring a calculator.

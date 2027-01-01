@@ -325,4 +325,4 @@ So here it is, [ti1] step by step. [z1] When property goes in for a share, there
 
 ## Where to go next (outro)
 
-[links] So the tax can wait, as long as somebody keeps the basis. [next] In the next video, the partnership is open for business, and we'll see which items go on page 1 of its return, and which go on Schedule K. [date] See you there.
+[links] So the tax can wait, as long as somebody keeps the basis. [next] In the next video, the partnership is open for business, and we'll see which items go on page 1 of its return, and which go on Schedule K.

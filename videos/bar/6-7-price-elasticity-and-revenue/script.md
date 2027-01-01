@@ -198,4 +198,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] [next] In the next video, somebody has a company for sale. Polar has to decide if it should buy a competitor, or sell a part of itself, and what the right price is for each one. [date] See you there.
+[links] [next] In the next video, somebody has a company for sale. Polar has to decide if it should buy a competitor, or sell a part of itself, and what the right price is for each one. [date] Enjoy the rest of your day.

@@ -326,4 +326,4 @@ Here's who can punish a CPA, [ti1] and how. [r1] IRS Code penalties [k1] stack w
 
 ## Where to go next (outro)
 
-[links] When one bad return hits four desks, match each punishment to the body that controls that door. [next] Next up is From the first notice to Appeals: math errors, exam letters, the 30-day and 90-day clocks, and when interest starts. [date] See you there.
+[links] When one bad return hits four desks, match each punishment to the body that controls that door. [next] Next up is From the first notice to Appeals: math errors, exam letters, the 30-day and 90-day clocks, and when interest starts. [date] Have a good day.

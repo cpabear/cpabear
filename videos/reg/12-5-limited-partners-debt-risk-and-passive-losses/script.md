@@ -325,4 +325,4 @@ Here's [ti1] the whole thing. [r1] A limited partner can usually lose [r1b] only
 
 ## Where to go next (outro)
 
-[links] So when you see a limited partner, look at each loan first, and ask who'd have to pay it. [next] In the next video, the debt itself changes, with a new loan, a repayment, and a new partner, and we'll see what that does to everybody's basis. [date] See you there.
+[links] So when you see a limited partner, look at each loan first, and ask who'd have to pay it. [next] In the next video, the debt itself changes, with a new loan, a repayment, and a new partner, and we'll see what that does to everybody's basis. [date] Good work today.

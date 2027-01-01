@@ -204,4 +204,4 @@ answers
 
 ## Next (outro)
 
-[links] [next] In the next video, we'll look at money that the city holds but doesn't own. [date] See you there.
+[links] [next] In the next video, we'll look at money that the city holds but doesn't own. [date] That one's next.

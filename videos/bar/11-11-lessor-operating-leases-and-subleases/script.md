@@ -156,4 +156,4 @@ Here's the entire lessor and sublease sheet. [r1] In a lessor operating lease, k
 
 ## Where to go next (outro)
 
-[links] Knowing how operating leases and subleases fit beside sales-type leases closes one of the easiest point leaks in BAR leases. [next] Next, we stay in Unit 11 for sale and leaseback transactions that fail, plus off-market pricing adjustments. [date] See you there.
+[links] Knowing how operating leases and subleases fit beside sales-type leases closes one of the easiest point leaks in BAR leases. [next] Next, we stay in Unit 11 for sale and leaseback transactions that fail, plus off-market pricing adjustments. [date] Work the numbers along with us.

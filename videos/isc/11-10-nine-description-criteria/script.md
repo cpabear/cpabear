@@ -240,4 +240,4 @@ Here are all nine criteria on one screen. [r1] DC1 names services, and DC2 state
 
 ## Where to go next (outro)
 
-[links] Knowing DC1 through DC9 turns a vague draft into a testable boundary for the entire SOC 2 report. [next] In the next video, we cover everything required before fieldwork starts and before signing: preconditions, assertions, readiness assessments, materiality, and written representations. [date] See you there.
+[links] Knowing DC1 through DC9 turns a vague draft into a testable boundary for the entire SOC 2 report. [next] In the next video, we cover everything required before fieldwork starts and before signing: preconditions, assertions, readiness assessments, materiality, and written representations. [date] Let's keep going.

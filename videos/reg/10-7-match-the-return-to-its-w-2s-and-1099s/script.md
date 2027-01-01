@@ -332,4 +332,4 @@ Here's the whole thing. [u1] Find every form on the return, because [u1b] the IR
 
 ## Where to go next (outro)
 
-[links] The best return is one that answers the question before the IRS asks it. [next] In the next video, a draft return has a loss on almost every page, and most of them don't belong there. [date] See you there.
+[links] The best return is one that answers the question before the IRS asks it. [next] In the next video, a draft return has a loss on almost every page, and most of them don't belong there. [date] Before then, close your eyes and list today's main points.

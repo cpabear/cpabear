@@ -332,4 +332,4 @@ Here it is on one screen. [r1] In a grant letter, look for a barrier and a right
 
 ## Where to go next (outro)
 
-[links] When a simulation gives you a draft that adds up, don't trust it yet. Take one paper at a time, and find its line. [next] In the next video, a college gets two checks for the same library, and they go in different parts of the statement of cash flows. [date] See you there.
+[links] When a simulation gives you a draft that adds up, don't trust it yet. Take one paper at a time, and find its line. [next] In the next video, a college gets two checks for the same library, and they go in different parts of the statement of cash flows.

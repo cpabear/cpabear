@@ -332,4 +332,4 @@ Here it is on one screen, and the order matters. [r1] Fix the count, so that it 
 
 ## Where to go next (outro)
 
-[links] So when a count comes up short, don't ask how much to write off. Ask what happened to each dollar. [next] In the next video, we'll move on to the things that a company buys to keep, and what goes into their cost. [date] See you there.
+[links] So when a count comes up short, don't ask how much to write off. Ask what happened to each dollar. [next] In the next video, we'll move on to the things that a company buys to keep, and what goes into their cost.

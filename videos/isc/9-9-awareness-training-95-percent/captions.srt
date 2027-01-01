@@ -539,9 +539,5 @@ In the next video, we'll write this
 up as one finding, in five parts,
 
 121
-00:05:36,888 --> 00:05:38,786
+00:05:36,888 --> 00:05:38,846
 and decide how serious it is.
-
-122
-00:05:38,786 --> 00:05:39,606
-See you there.

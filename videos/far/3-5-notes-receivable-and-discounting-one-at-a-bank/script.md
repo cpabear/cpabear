@@ -341,4 +341,4 @@ Here it is on one screen, from [ti1] the first day to [ti2] the bank. [r1] At a 
 
 ## Where to go next (outro)
 
-[links] So the next time somebody offers you a note with no interest, look for the interest in the price. [next] In the next video, we'll turn to whole groups of receivables, and the promise that turns a sale into a loan. [date] See you there.
+[links] So the next time somebody offers you a note with no interest, look for the interest in the price. [next] In the next video, we'll turn to whole groups of receivables, and the promise that turns a sale into a loan. [date] Thanks for watching.

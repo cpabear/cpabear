@@ -217,4 +217,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when you're looking for something that's missing from a list, don't start with the list. [next] In the next video, it isn't one change, it's the whole system. We'll look at four ways to switch to a new one, and at how you know that all of the data came along. [date] See you there.
+[links] So when you're looking for something that's missing from a list, don't start with the list. [next] In the next video, it isn't one change, it's the whole system. We'll look at four ways to switch to a new one, and at how you know that all of the data came along.

@@ -191,4 +191,4 @@ image eoq-order-cycle 1:1 w=400
 
 ## Where to go next (outro)
 
-[links] So the next time that you see a gain from a falling currency, look for the debt. [next] In the next video, we go back to the other adjustment, the one that waits in equity. We'll watch it build up for three years, and then sell the company, and see where it goes. [date] See you there.
+[links] So the next time that you see a gain from a falling currency, look for the debt. [next] In the next video, we go back to the other adjustment, the one that waits in equity. We'll watch it build up for three years, and then sell the company, and see where it goes.

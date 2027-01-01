@@ -724,10 +724,6 @@ Always ask what the
 control never looks at.
 
 164
-00:07:25,892 --> 00:07:30,712
+00:07:25,892 --> 00:07:30,672
 In the next video, 25 people leave
 Polar, and one month goes very wrong.
-
-165
-00:07:30,712 --> 00:07:31,592
-See you there.

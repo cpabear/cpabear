@@ -656,7 +656,3 @@ one company, and every way into it.
 00:07:01,716 --> 00:07:04,456
 Then we'll put a different
 kind of attacker at each door.
-
-145
-00:07:04,456 --> 00:07:05,296
-See you there.

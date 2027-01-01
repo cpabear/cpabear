@@ -575,10 +575,6 @@ It comes straight from
 the customer's computer,
 
 128
-00:06:08,652 --> 00:06:11,389
+00:06:08,652 --> 00:06:11,489
 and we'll see what has to be
 checked when there's no paper.
-
-129
-00:06:11,389 --> 00:06:12,249
-See you there.

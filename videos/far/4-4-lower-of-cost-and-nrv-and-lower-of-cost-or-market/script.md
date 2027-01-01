@@ -332,4 +332,4 @@ Here it is on one screen. [r1] For FIFO, average cost, and most other methods, u
 
 ## Where to go next (outro)
 
-[links] So whenever a price falls, ask how the company measures cost, and then what the goods can still bring in. [next] In the next video, we'll figure out how much inventory a company has when nobody can count it. [date] See you there.
+[links] So whenever a price falls, ask how the company measures cost, and then what the goods can still bring in. [next] In the next video, we'll figure out how much inventory a company has when nobody can count it. [date] Thanks for studying with us.

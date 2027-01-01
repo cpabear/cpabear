@@ -336,4 +336,4 @@ Here's the whole map. [r1] Default classification switches [r1b] automatically w
 
 ## Where to go next (outro)
 
-[links] Whenever a question changes an LLC's members or files an election, trace the deemed transactions first, and the tax answer drops right out. [next] In the next video, we dive straight into S corporations: who can own the stock, what trusts qualify, and how to file Form 2553 on time. [date] See you there.
+[links] Whenever a question changes an LLC's members or files an election, trace the deemed transactions first, and the tax answer drops right out. [next] In the next video, we dive straight into S corporations: who can own the stock, what trusts qualify, and how to file Form 2553 on time.

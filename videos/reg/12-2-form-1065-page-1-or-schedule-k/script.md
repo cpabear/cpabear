@@ -350,4 +350,4 @@ So [ti1] here's the whole thing. [r1] Page 1 nets what's [r1b] the same for ever
 
 ## Where to go next (outro)
 
-[links] So before you put a number on page 1, ask if it could matter to one partner and not to another. [next] In the next video, a partner gets paid before anybody looks at the profit, and we'll see what that does to two partners, and to their self-employment tax. [date] See you there.
+[links] So before you put a number on page 1, ask if it could matter to one partner and not to another. [next] In the next video, a partner gets paid before anybody looks at the profit, and we'll see what that does to two partners, and to their self-employment tax. [date] Let this one sink in first.

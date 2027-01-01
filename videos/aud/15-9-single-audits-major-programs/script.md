@@ -356,4 +356,4 @@ So here's the whole thing. [z0] You need a single audit once you've [z0c] spent 
 
 ## Where to go next (outro)
 
-[links] So you don't test everything. You follow four steps, and they tell you where to look. [next] In the next video, we'll open up one of Bruin's three programs, and we'll find a party that the government paid for. [date] See you there.
+[links] So you don't test everything. You follow four steps, and they tell you where to look. [next] In the next video, we'll open up one of Bruin's three programs, and we'll find a party that the government paid for. [date] Join us for that one.

@@ -333,4 +333,4 @@ So here's what to do when [ti1] something doesn't fit. [r1] Before you start, do
 
 ## Where to go next (outro)
 
-[links] So the next time that two out of three agree, go and look at the third one. [next] In the next video, we'll look at what can pull an auditor to the client's side. There are seven threats to independence, and we'll see what to do about each one. [date] See you there.
+[links] So the next time that two out of three agree, go and look at the third one. [next] In the next video, we'll look at what can pull an auditor to the client's side. There are seven threats to independence, and we'll see what to do about each one.

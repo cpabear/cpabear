@@ -741,10 +741,6 @@ In the next video, a payroll company gets
 four messages on a Monday morning.
 
 170
-00:07:12,330 --> 00:07:15,870
+00:07:12,330 --> 00:07:15,880
 All of them ask for a SOC report, and
 each of them needs a different one.
-
-171
-00:07:15,870 --> 00:07:16,690
-See you there.

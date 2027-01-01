@@ -334,4 +334,4 @@ So here's what to remember. [r1] You look at the weeks from year-end [z1] to the
 
 ## Where to go next (outro)
 
-[links] So don't sort by the date of the news. Sort by its cause. [next] In the next video, our report is signed, the client has it, and then the phone rings. [date] See you there.
+[links] So don't sort by the date of the news. Sort by its cause. [next] In the next video, our report is signed, the client has it, and then the phone rings. [date] Talk to you soon.

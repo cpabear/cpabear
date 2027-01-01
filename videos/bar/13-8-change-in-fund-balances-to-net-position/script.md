@@ -228,4 +228,4 @@ So here's what to take to the next one. [r1] Start with what the funds already d
 
 ## Where to go next (outro)
 
-[links] [next] In the next video, we'll put a city's budget right in its ledger, and see how that stops a purchase before it happens. [date] See you there.
+[links] [next] In the next video, we'll put a city's budget right in its ledger, and see how that stops a purchase before it happens.

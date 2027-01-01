@@ -148,4 +148,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when a control has a blank in it, don't look for the right number. Look for theirs. [next] By now, Bear's IT department has a framework, a catalog, and a list of 18. It has more to do than it can ever finish. So what comes first, and who gets to say? In the next video, we'll start at the very top, with the board, and follow one goal all the way down to one person's desk. [date] See you there.
+[links] So when a control has a blank in it, don't look for the right number. Look for theirs. [next] By now, Bear's IT department has a framework, a catalog, and a list of 18. It has more to do than it can ever finish. So what comes first, and who gets to say? In the next video, we'll start at the very top, with the board, and follow one goal all the way down to one person's desk.

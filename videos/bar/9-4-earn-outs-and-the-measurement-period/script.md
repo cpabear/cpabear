@@ -183,4 +183,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when there's news after the closing, don't look at when you heard it. Look at when it became true. [next] In all of these deals, the buyer paid for control. In the next video, a company controls another one that it hardly owns, and you have to read the contracts to see it. [date] See you there.
+[links] So when there's news after the closing, don't look at when you heard it. Look at when it became true. [next] In all of these deals, the buyer paid for control. In the next video, a company controls another one that it hardly owns, and you have to read the contracts to see it.

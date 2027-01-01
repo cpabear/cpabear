@@ -177,4 +177,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So before you sign the next one, see if it says anything about your phone. [next] A policy only helps if people know what it says. In the next video, a company tells you that 95% of its staff has been trained, and we'll check who got counted. [date] See you there.
+[links] So before you sign the next one, see if it says anything about your phone. [next] A policy only helps if people know what it says. In the next video, a company tells you that 95% of its staff has been trained, and we'll check who got counted.

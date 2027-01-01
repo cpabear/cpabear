@@ -184,4 +184,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when you find an old loss in the file, write two things next to it: what it's worth, and the last day that you can use it. [next] In the next video, a company wants to send a team of technicians to another state, and we'll find out what that does to its taxes there. It's a full simulation. [date] See you there.
+[links] So when you find an old loss in the file, write two things next to it: what it's worth, and the last day that you can use it. [next] In the next video, a company wants to send a team of technicians to another state, and we'll find out what that does to its taxes there. It's a full simulation.

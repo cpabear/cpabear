@@ -177,4 +177,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] [next] Now you can find what a dollar costs this year. But what would it cost next year? In the next video, we'll draw a line at New Year's Day, and pick a side for each dollar. [date] See you there.
+[links] [next] Now you can find what a dollar costs this year. But what would it cost next year? In the next video, we'll draw a line at New Year's Day, and pick a side for each dollar.

@@ -688,10 +688,6 @@ gets a pile of change tickets,
 and every one of them looks perfect.
 
 154
-00:07:04,573 --> 00:07:06,933
+00:07:04,573 --> 00:07:06,973
 We'll find the two changes
 that aren't in the pile.
-
-155
-00:07:06,933 --> 00:07:07,753
-See you there.

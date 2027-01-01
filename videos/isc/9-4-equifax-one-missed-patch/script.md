@@ -188,4 +188,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So the missed patch let them in. What made it so large was everything behind it that wasn't working. [next] In the next video, we'll go through one night at Bear, and see which controls prevent an attack, which ones detect it, and which ones clean up after it. [date] See you there.
+[links] So the missed patch let them in. What made it so large was everything behind it that wasn't working. [next] In the next video, we'll go through one night at Bear, and see which controls prevent an attack, which ones detect it, and which ones clean up after it.

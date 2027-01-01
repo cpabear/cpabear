@@ -202,4 +202,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when a plan says that sales will grow, ask who's going to pay for it. [next] In the next video, we'll test the plan's profit. We'll see how a company can sell every bike it planned to and make nothing at all, and when it pays to replace people with a machine. [date] See you there.
+[links] So when a plan says that sales will grow, ask who's going to pay for it. [next] In the next video, we'll test the plan's profit. We'll see how a company can sell every bike it planned to and make nothing at all, and when it pays to replace people with a machine.

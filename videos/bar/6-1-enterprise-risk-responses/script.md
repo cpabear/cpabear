@@ -260,4 +260,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So when you're worried about something, ask how likely it is, how much it would hurt, and what's the most that you could lose. [next] In the next video, we'll look at a risk that nobody can avoid. We'll find out what one point of inflation does to a company. [date] See you there.
+[links] So when you're worried about something, ask how likely it is, how much it would hurt, and what's the most that you could lose. [next] In the next video, we'll look at a risk that nobody can avoid. We'll find out what one point of inflation does to a company.

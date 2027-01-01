@@ -311,4 +311,4 @@ So for each of these, how much is income? [r1] For a pension or a 401(k), it's a
 
 ## Where to go next (outro)
 
-[links] When somebody retires, don't ask how much they get. Ask what's already been taxed. [next] In the next video, it's money that nobody plans for: damages from a lawsuit, gifts, and debts that are forgiven. [date] See you there.
+[links] When somebody retires, don't ask how much they get. Ask what's already been taxed. [next] In the next video, it's money that nobody plans for: damages from a lawsuit, gifts, and debts that are forgiven.

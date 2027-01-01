@@ -368,4 +368,4 @@ Here's the whole thing. [r1] You count [z1] the year before. [r2] Full-time mean
 
 ## Where to go next (outro)
 
-[links] So when a small company tells you that it has 42 employees, ask about the hours of everybody else. [next] In the next video, a company wants to sell to a foreign government, and we'll see which payments are a crime. [date] See you there.
+[links] So when a small company tells you that it has 42 employees, ask about the hours of everybody else. [next] In the next video, a company wants to sell to a foreign government, and we'll see which payments are a crime.

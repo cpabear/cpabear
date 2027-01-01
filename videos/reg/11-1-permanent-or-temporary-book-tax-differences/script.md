@@ -316,4 +316,4 @@ Here's all of it. The question is whether [ti1] the gap ever closes. [r1] If one
 
 ## Where to go next (outro)
 
-[links] So that's the whole idea: some gaps close, and some never do. [next] In the next video, we'll take four differences that are harder to call: stock options, goodwill, investments at fair value, and a share of another company's profit. [date] See you there.
+[links] So that's the whole idea: some gaps close, and some never do. [next] In the next video, we'll take four differences that are harder to call: stock options, goodwill, investments at fair value, and a share of another company's profit.

@@ -170,4 +170,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So before a client spends the insurance money, make sure they know what they have to buy, and by when. [next] Now you know two ways for a gain to wait. In the next video, there are four files on your desk. Each one says how much is taxed, and you'll check whether it's right. [date] See you there.
+[links] So before a client spends the insurance money, make sure they know what they have to buy, and by when. [next] Now you know two ways for a gain to wait. In the next video, there are four files on your desk. Each one says how much is taxed, and you'll check whether it's right.

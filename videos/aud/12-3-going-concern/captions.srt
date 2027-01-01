@@ -857,9 +857,5 @@ In the next video, it's management's
 turn to put something in writing,
 
 191
-00:09:43,521 --> 00:09:45,656
+00:09:43,521 --> 00:09:45,736
 and our letter comes back with changes.
-
-192
-00:09:45,656 --> 00:09:46,456
-See you there.

@@ -327,4 +327,4 @@ Here's all of it on one screen. [r1] The gain in net income [r1b] is the price l
 
 ## Where to go next (outro)
 
-[links] So when a bond is sold, ask what OCI already said about it, and take that part back. [next] In the next video, we'll build the statement of changes in equity, where AOCI gets a column of its own. [date] See you there.
+[links] So when a bond is sold, ask what OCI already said about it, and take that part back. [next] In the next video, we'll build the statement of changes in equity, where AOCI gets a column of its own. [date] Have a pencil and some paper ready.

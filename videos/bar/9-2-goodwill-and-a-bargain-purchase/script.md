@@ -201,4 +201,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So measure what you paid, measure what you got, and let the gap tell you what it is. [next] But Grizzly bought all of Moon Bear. In the next video, the buyer only takes 80%, and somebody else keeps the rest. [date] See you there.
+[links] So measure what you paid, measure what you got, and let the gap tell you what it is. [next] But Grizzly bought all of Moon Bear. In the next video, the buyer only takes 80%, and somebody else keeps the rest.

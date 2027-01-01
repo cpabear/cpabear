@@ -186,4 +186,4 @@ Overapplied means that the applied side is bigger. So what makes it grow? Hours 
 
 ## Where to go next (outro)
 
-[links] So a cost that you know in March beats a perfect one in December, as long as you clean up the difference. [next] In the next video, there's no single boat to follow. It's paint, by the gallon, and some of it is only half finished. [date] See you there.
+[links] So a cost that you know in March beats a perfect one in December, as long as you clean up the difference. [next] In the next video, there's no single boat to follow. It's paint, by the gallon, and some of it is only half finished.

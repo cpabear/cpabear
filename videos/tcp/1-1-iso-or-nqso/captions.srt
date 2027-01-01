@@ -730,9 +730,5 @@ In the next video, Kodiak skips the
 options and just gives her the stock,
 
 164
-00:10:19,583 --> 00:10:22,505
+00:10:19,583 --> 00:10:22,425
 and she has 30 days to make a bet on it.
-
-165
-00:10:22,505 --> 00:10:23,557
-See you there.

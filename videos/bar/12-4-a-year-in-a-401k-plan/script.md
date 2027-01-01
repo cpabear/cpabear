@@ -229,4 +229,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] So if somebody at Koala borrows from their 401(k), the plan is fine. If they never pay it back, that's when it shrinks. [next] In the next video, we'll leave companies behind, and find out what each service of a city really costs its taxpayers. [date] See you there.
+[links] So if somebody at Koala borrows from their 401(k), the plan is fine. If they never pay it back, that's when it shrinks. [next] In the next video, we'll leave companies behind, and find out what each service of a city really costs its taxpayers. [date] Until next time.

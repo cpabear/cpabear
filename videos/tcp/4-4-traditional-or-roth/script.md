@@ -165,4 +165,4 @@ It's the traditional one, so there's no tax now, and the whole $10,000 goes in. 
 
 ## Where to go next (outro)
 
-[links] So a Roth isn't magic. It's a guess about your tax rate. [next] In the next video, Milo has some cash to put in bonds. One pays more interest than the other, and it leaves him with less. [date] See you there.
+[links] So a Roth isn't magic. It's a guess about your tax rate. [next] In the next video, Milo has some cash to put in bonds. One pays more interest than the other, and it leaves him with less. [date] If you have time for one more, make it that one.

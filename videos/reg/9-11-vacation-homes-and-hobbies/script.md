@@ -343,4 +343,4 @@ Here's the whole thing. [ra] If it's your home, too, and you rent it for 14 days
 
 ## Where to go next (outro)
 
-[links] So before you do any arithmetic, count the days, and ask who was there and what they paid. [next] In the next video, we'll put a whole year of income together, and see how the tax is stacked. [date] See you there.
+[links] So before you do any arithmetic, count the days, and ask who was there and what they paid. [next] In the next video, we'll put a whole year of income together, and see how the tax is stacked. [date] Before you go, say today's main idea out loud.

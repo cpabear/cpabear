@@ -341,4 +341,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] And before you send your next finding, read only the recommendation, and ask yourself if you'd be back in a year. [next] In the next video, somebody's buying an old ferry, and the bid has to go by email. It takes one key to keep it secret, and a different one to prove who sent it. [date] See you there.
+[links] And before you send your next finding, read only the recommendation, and ask yourself if you'd be back in a year. [next] In the next video, somebody's buying an old ferry, and the bid has to go by email. It takes one key to keep it secret, and a different one to prove who sent it.

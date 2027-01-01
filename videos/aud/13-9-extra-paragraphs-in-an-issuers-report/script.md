@@ -316,4 +316,4 @@ Put [ti1] extra paragraphs and KAMs on one screen. [r1] Extra paragraphs never m
 
 ## Where to go next (outro)
 
-[links] Separating PCAOB's explanatory and emphasis labels from GAAS's optional key audit matters keeps every extra-paragraph question straight. [next] Next, we'll look at what happens when a public company gets an adverse opinion on internal control while its financial statements stay clean. [date] See you there.
+[links] Separating PCAOB's explanatory and emphasis labels from GAAS's optional key audit matters keeps every extra-paragraph question straight. [next] Next, we'll look at what happens when a public company gets an adverse opinion on internal control while its financial statements stay clean. [date] Talk to you soon.

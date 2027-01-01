@@ -297,4 +297,4 @@ Here is the plan on one screen. [r1] Life death benefits are [r1b] [z1] tax-free
 
 ## Where to go next (outro)
 
-[links] Good insurance planning protects both the family and the tax return, because one wrong owner or pretax box can undo the coverage. [next] Next, we move into entity tax compliance, starting with how property transfers into a C corporation work under Section 351. [date] See you there.
+[links] Good insurance planning protects both the family and the tax return, because one wrong owner or pretax box can undo the coverage. [next] Next, we move into entity tax compliance, starting with how property transfers into a C corporation work under Section 351. [date] Keep a calculator nearby.

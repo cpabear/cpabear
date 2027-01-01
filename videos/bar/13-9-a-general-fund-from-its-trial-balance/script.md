@@ -155,4 +155,4 @@ Here's the whole workflow. [r1] Always build the [r1a] operating statement first
 
 ## Where to go next (outro)
 
-[links] Build the operating statement first, close into fund balance, and sort the five layers, and any governmental fund trial balance ties out on the first pass. [next] Next, we convert those same governmental fund trial balances all the way into full-accrual government-wide financial statements. [date] See you there.
+[links] Build the operating statement first, close into fund balance, and sort the five layers, and any governmental fund trial balance ties out on the first pass. [next] Next, we convert those same governmental fund trial balances all the way into full-accrual government-wide financial statements. [date] Thanks for studying with us.

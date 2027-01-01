@@ -650,10 +650,6 @@ The next one's about the law.
 We'll start at a doctor's office,
 
 145
-00:07:17,875 --> 00:07:21,224
+00:07:17,875 --> 00:07:21,164
 and find out where a patient's
 record can go, and where it can't.
-
-146
-00:07:21,224 --> 00:07:22,124
-See you there.

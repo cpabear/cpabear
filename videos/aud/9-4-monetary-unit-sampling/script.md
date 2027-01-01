@@ -373,4 +373,4 @@ So, that's how you get from [ti1] one long line of dollars to a decision. [r1] F
 
 ## Where to go next (outro)
 
-[links] So a $400 mistake can say a lot about $1,000,000, if you know how the dollars were picked. [next] In the next video, we'll estimate a whole account from one sample, in three different ways. [date] See you there.
+[links] So a $400 mistake can say a lot about $1,000,000, if you know how the dollars were picked. [next] In the next video, we'll estimate a whole account from one sample, in three different ways. [date] Thanks for studying with us.

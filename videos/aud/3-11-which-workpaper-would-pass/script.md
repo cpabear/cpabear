@@ -317,4 +317,4 @@ Here is what makes a workpaper pass, [ti1] in six lines. [r1] Write for an [r1b]
 
 ## Where to go next (outro)
 
-[links] Clear workpapers do not just survive review; they defend your audit opinion years after fieldwork ends. [next] In the next video, we place five essential audit letters side by side to see who signs, who reads, and what date belongs on each one. [date] See you there.
+[links] Clear workpapers do not just survive review; they defend your audit opinion years after fieldwork ends. [next] In the next video, we place five essential audit letters side by side to see who signs, who reads, and what date belongs on each one.

@@ -320,4 +320,4 @@ Let's go over it. [r1] A public company has three sets of rules, and you follow 
 
 ## See you there (outro)
 
-[links] When a question gives you a service, ask two things: is the client public, and did the committee say yes before the work began? [next] Next, we'll look at how long an audit partner can stay on a public company, and what happens when a client hires one of us. [date] See you there.
+[links] When a question gives you a service, ask two things: is the client public, and did the committee say yes before the work began? [next] Next, we'll look at how long an audit partner can stay on a public company, and what happens when a client hires one of us. [date] We'll see you there.

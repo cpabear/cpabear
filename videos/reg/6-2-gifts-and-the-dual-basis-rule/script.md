@@ -337,4 +337,4 @@ Here's the whole thing. [r1] If a gift is worth at least the giver's basis, use 
 
 ## Where to go next (outro)
 
-[links] So when somebody gives you something, say thank you, and then ask about their basis. [next] In the next video, the property comes from somebody who died, and all of these rules change. [date] See you there.
+[links] So when somebody gives you something, say thank you, and then ask about their basis. [next] In the next video, the property comes from somebody who died, and all of these rules change.

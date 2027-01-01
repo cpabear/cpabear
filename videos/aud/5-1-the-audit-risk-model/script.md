@@ -352,4 +352,4 @@ So here's the whole model. [r1] Inherent risk and control risk belong to the com
 
 ## Where to go next (outro)
 
-[links] So you can't choose how risky a company is. You can choose how hard you look. [next] In the next video, we take just one of these risks, inherent risk, and put the accounts of one company in order, from low to high. [date] See you there.
+[links] So you can't choose how risky a company is. You can choose how hard you look. [next] In the next video, we take just one of these risks, inherent risk, and put the accounts of one company in order, from low to high.

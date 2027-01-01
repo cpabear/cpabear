@@ -197,4 +197,4 @@ answers
 
 ## Next (outro)
 
-[links] [next] In the next video, we'll go through the rest of the annual report, and see which parts the auditor gives an opinion on. [date] See you there.
+[links] [next] In the next video, we'll go through the rest of the annual report, and see which parts the auditor gives an opinion on.
