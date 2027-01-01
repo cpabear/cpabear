@@ -106,6 +106,29 @@ Bear Co. prepares consolidated financial statements that include its wholly owne
 
 ASC 850 requires disclosure of material related party transactions, with two exceptions: transactions eliminated in preparing consolidated or combined statements, and compensation arrangements, expense allowances, and similar items in the ordinary course of business. Bear's sales to Cub are eliminated, so its consolidated statements need not disclose them, whatever the prices. Transactions with an equity method investee are not eliminated, and a loan to an officer and rent paid to the CEO are not ordinary compensation, so all three are disclosed.
 
+```drawing
+id: FIG-AUD-01253
+# Sales to Cub disappear when the two are combined
+text: A dashed frame stands for Bear's consolidated statements. Bear and Cub are both inside it, so the sales between them are eliminated. Polar, the CEO, and the chief operating officer are outside it, so Bear's transactions with each of them are disclosed.
+svg h=560
+<rect x="4" y="4" width="860" height="470" rx="8" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="14 10" />
+<picture name="office" x="190" y="330" width="230" height="230" /><text x="190" y="400" text-anchor="middle" font-weight="500">Bear Co.</text>
+<picture name="theater" x="680" y="330" width="230" height="230" /><text x="680" y="400" text-anchor="middle" font-weight="500">Cub</text>
+<path d="M310 250H560" stroke="var(--quiet)" stroke-width="5" /><text x="435" y="222" text-anchor="middle">Eliminated</text>
+<text class="ax" x="434" y="536" text-anchor="middle">Consolidated statements</text>
+<path d="M1000 70V406" stroke="var(--green)" stroke-width="5" /><path d="M868 238H1000" stroke="var(--green)" stroke-width="5" />
+<text x="1036" y="84">Materials bought from Polar</text><text x="1036" y="252">Rent paid to the CEO</text><text x="1036" y="420">Loan to an officer</text>
+<text class="ax" x="1036" y="536">Left in, so disclosed</text>
+[phone]
+buckets
+- Inside the consolidated group
+  - Sales to Cub: eliminated
+- Outside the group: __disclosed__
+  - Materials bought from Polar
+  - Rent paid to the CEO
+  - Loan to an officer
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00795">
@@ -333,6 +356,17 @@ Bear Co., a nonissuer, states in Note 11 that purchases from its CEO's company w
 
 Related party transactions often are not negotiated at arm's length, so ASC 850 lets a disclosure say they were made on terms equivalent to arm's-length transactions only when management can substantiate the claim. The auditor asks for that support. If management has none and will not remove or revise the statement, the disclosure departs from GAAP, and the auditor modifies the opinion for a misstatement: qualified when the effect is material but not pervasive, as here, and adverse when it is pervasive.
 
+```drawing
+id: FIG-AUD-01254
+# One unsupported sentence can change the opinion
+text: Questions in order. Can management support the claim? If yes: It may stay in the note. Will management take it out? If yes: Unmodified opinion. Is the effect pervasive? If yes: Adverse opinion. At the end: Qualified opinion.
+fork
+- Can management support the claim? | Yes > It may stay in the note
+- Will management take it out? | Yes > Unmodified opinion
+- Is the effect pervasive? | Yes > Adverse opinion
+- (end) Qualified opinion
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00800">
@@ -448,6 +482,17 @@ During the Year 1 audit of Polar Inc., the auditor reads Polar's stockholder rec
 
 ASC 850 treats principal owners, those owning more than 10% of the voting interests, and their immediate families as related parties, along with management and its families, affiliates, equity method investees, and other parties that can significantly influence the entity. The 12% investor is a principal owner, so the investor's spouse is a related party. The family of a 6% holder, a large distributor dealing on standard terms, and a supplier connected only to a clerk are not, however important they are to Polar.
 
+```drawing
+id: FIG-AUD-01255
+# Only one of the two investors is over the line
+text: Columns. Brother's investor: 6%. The line: more than: 10%. Spouse's investor: 12%. Share of the voting stock. Family counts only with an investor over the line.
+columns h=340 %
+- gray Brother's // investor | 6%
+- dark The line: // more than | 10%
+- green Spouse's // investor | 12%
+small Share of the voting stock. Family counts only with an investor over the line.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00804">
@@ -464,6 +509,15 @@ During Year 1, Bear Co., a nonissuer, sold \$500,000 of goods to Kodiak Partners
   > The ordinary-course exception covers compensation arrangements, expense allowances, and similar items. Sales to a company the CFO owns are related party transactions, and material ones are disclosed.
 
 Kodiak is owned by a member of Bear's management, so it is a related party, and material transactions with it are disclosed: the nature of the relationship, a description of the transactions, the dollar amounts (\$500,000 of sales), and the amount owed at year-end (\$200,000). Because management cannot substantiate arm's-length terms, the note may not claim them; if it did and management refused to remove the claim, the auditor would modify the opinion for a departure from GAAP.
+
+```drawing
+id: FIG-AUD-01256
+# The note gives the year's sales and what is still owed
+text: A bar. Sales to the CFO's company in Year 1: $500,000: $200,000 (still owed at December 31) and $300,000 (not owed at year-end).
+stack max=500000 Sales to the CFO's company in Year 1: $500,000
+- green 200000 $200,000 ;; Still owed at December 31
+- gray 300000 $300,000 ;; Not owed at year-end
+```
 
 </MultipleChoice>
 
@@ -482,6 +536,16 @@ In the last week of Year 1, Grizzly Industries sold land to a newly formed compa
 
 A significant unusual transaction, here a year-end sale to a newly formed company at a large gain with no payments for five years, calls for the auditor to evaluate its business purpose, because a transaction with no sensible rationale may involve an undisclosed related party or be designed to misstate the statements. Terms far from market and a counterparty of little substance are warning signs. The auditor finds out who owns the buyer, for example from ownership records, and asks management about any relationship. If the buyer proves to be a related party, the auditor follows up as for any related party that management did not disclose.
 
+```drawing
+id: FIG-AUD-01257
+# The gain comes now, and the cash five years later
+text: A timeline. Last week of Year 1: $3,000,000 gain. End of Year 6: First payment due. A period: No payments from a buyer whose owners are unknown.
+timeline 0..5.6 pad=40
+- 0.3 w=420 Last week of Year 1 ;; $3,000,000 gain
+- 5.3 w=420 End of Year 6 ;; First payment due
+- span green 0.3..5.3 No payments from a buyer whose owners are unknown
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00806">
@@ -498,5 +562,20 @@ Polar Inc. is an issuer. Its auditor has completed the related party procedures,
   > PCAOB standards require the auditor to communicate its evaluation of the company's identification of, accounting for, and disclosure of related party relationships and transactions.
 
 For issuers, PCAOB standards require the auditor to communicate to the audit committee its evaluation of the company's identification of, accounting for, and disclosure of its related party relationships and transactions, along with other significant matters such as related parties that management did not disclose and significant unusual transactions. Management's representation that it disclosed all related parties runs from management to the auditor, not from the auditor to the committee, and the auditor neither lists every transaction nor gives an opinion on arm's-length terms.
+
+```drawing
+id: FIG-AUD-01258
+# Two different statements go to two different readers
+text: Two arrows. Management gives the auditor a representation that it disclosed every related party it knows of. The auditor gives the audit committee its evaluation of how Polar identified, accounted for, and disclosed related parties.
+svg h=250
+<text x="0" y="34" font-weight="500">Management</text><text x="840" y="34" text-anchor="middle" font-weight="500">Auditor</text><text x="1680" y="34" text-anchor="end" font-weight="500">Audit committee</text>
+<arrow x="0" y="66" width="800" class="gray" text="A representation" />
+<arrow x="880" y="66" width="800" class="green" text="An evaluation" />
+<text class="ax" x="0" y="190">Every related party it knows of</text><text class="ax" x="880" y="190">How Polar handled related parties</text>
+[phone]
+list
+- Management to the auditor ;; A representation that it disclosed every related party it knows of
+- __Auditor to the audit committee__ ;; An evaluation of how Polar handled its related parties
+```
 
 </MultipleChoice>

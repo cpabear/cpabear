@@ -75,6 +75,23 @@ What ending balance should the auditor expect in the equipment account, at cost,
 
 The rollforward is beginning balance plus additions minus disposals equals ending balance, all at cost for the asset account: \$3,000,000 + \$500,000 - \$250,000 = \$3,250,000. Accumulated depreciation has its own rollforward, with depreciation expense as the addition and the \$180,000 on the equipment sold as the reduction. The proceeds of \$90,000, compared with the \$70,000 carrying amount, give a \$20,000 gain, which the auditor recalculates separately.
 
+```drawing
+id: FIG-AUD-01219
+# Each line of the schedule has one place to go
+text: Equipment, at cost: $3,000,000 at January 1; Add $500,000; Take off $250,000. Accumulated depreciation: Add $400,000; Take off $180,000. Gain on the sale: $90,000 received; Less $70,000 carrying amount.
+buckets
+- Equipment, at cost
+  - $3,000,000 at January 1
+  - Add $500,000
+  - __Take off $250,000__
+- Accumulated depreciation
+  - Add $400,000
+  - Take off $180,000
+- Gain on the sale
+  - $90,000 received
+  - Less $70,000 // carrying amount
+```
+
 </MultipleChoice>
 
 ---
@@ -137,6 +154,25 @@ Polar Inc. bought a machine listed at \$425,000 for \$400,000. It also paid \$12
   > This starts from the \$425,000 list price. Cost is the price Polar actually paid after the negotiated discount.
 
 When vouching a significant addition, the auditor agrees the cost to vendor invoices, contracts, and payment records, and checks that it includes the costs needed to get the asset ready for its intended use, such as freight and installation, and nothing else: \$400,000 + \$12,000 + \$18,000 = \$430,000. The maintenance contract is expensed over the three years it covers. The auditor also checks the authorization, inspects the machine, and reviews its asset class, useful life, and depreciation method.
+
+```drawing
+id: FIG-AUD-01220
+# What it took to get the machine running
+text: A running total: Price paid, $400,000; freight, plus $12,000; installation and testing, plus $18,000; cost of the machine, $430,000. The $9,000 of maintenance is for later years.
+bridge h=360 min=380000 $
+- (start) Price paid | 400000
+- Freight | +12000
+- Installation // and testing | +18000
+- (total) Cost of // the machine | 430000
+small The columns start at $380,000. The $9,000 of maintenance is for later years.
+[phone]
+table | Amount
+- Price paid | $400,000
+- Freight | 12,000
+- Installation and testing | 18,000
+- (total) Cost of the machine | $430,000
+small The $9,000 of maintenance is for later years.
+```
 
 </MultipleChoice>
 
@@ -212,6 +248,16 @@ During the audit of Grizzly Industries for Year 1, the auditor learns that the c
 
 An unrecorded disposal overstates PP&E, which is an existence problem. Because the disposal was never recorded, the auditor looks for traces of it outside the PP&E accounts: proceeds from scrap sales in miscellaneous income, inquiries of plant personnel about retirements, and new assets that clearly replaced old ones still listed. Selecting items from the asset register and looking for them on the premises would also work, because that test starts with the recorded assets.
 
+```drawing
+id: FIG-AUD-01221
+# The machine is gone, but its scrap money is not
+text: The asset register: Still lists it. The plant floor: Nothing to see. Miscellaneous income: Shows the scrap sale.
+cards h=200
+- ![ledger] The asset register ;; Still lists it
+- ![factory] The plant floor ;; Nothing to see
+- ![coins] Miscellaneous income ;; __Shows the scrap sale__
+```
+
 </MultipleChoice>
 
 ---
@@ -247,6 +293,17 @@ There were no disposals. What amount should the auditor expect Polar's Year 2 de
   > This takes a full year of depreciation on the July 1 purchase (\$120,000) instead of six months.
 
 The expectation starts from the depreciable base: the January 1 cost less the fully depreciated equipment still on the books, \$5,400,000 - \$400,000 = \$5,000,000, which gives \$500,000 for the year. The July 1 purchase adds six months, \$60,000, for an expectation of \$560,000. Polar's recorded \$610,000 is not part of the expectation; it is what the expectation is compared with. The \$50,000 difference goes to the auditor's threshold, and if it is larger, the auditor investigates, starting with whether Polar depreciated fully depreciated equipment or took a full year on the additions.
+
+```drawing
+id: FIG-AUD-01222
+# Old equipment adds nothing, and new equipment half a year
+text: Bars to compare. Cost on January 1: $5,400,000: $5,000,000 (12 months: $500,000) and $400,000 (used up: $0). Bought on July 1: $1,200,000 (6 months: $60,000).
+stack max=5400000 Cost on January 1: $5,400,000
+- gray 5000000 $5,000,000 ;; 12 months: $500,000
+- (hatch) 400000 $400,000 ;; Used up: $0
+stack max=5400000 Bought on July 1
+- green 1200000 $1,200,000 ;; 6 months: $60,000
+```
 
 </MultipleChoice>
 
@@ -292,6 +349,25 @@ Kodiak Partners depreciates its trucks over four years with no salvage value. It
 
 The gain or loss on a sale compares the proceeds with the carrying amount. When nearly every sale produces a gain, the carrying amounts have been running below the assets' value, which means depreciation has been too fast: the useful lives are too short, the salvage values too low, or both. Kodiak keeps its trucks five or six years and recovers about 20% of their cost, yet depreciates them to zero over four years. The auditor discusses the estimates with management; a revision is a change in accounting estimate, applied prospectively.
 
+```drawing
+id: FIG-AUD-01223
+# The books reach zero while the trucks still have value
+text: A line of a truck's carrying amount, as a share of its cost. It falls from 100% to zero at the end of year 4 and stays there. A dot after five or six years, at about 20%, shows what the trucks sell for. The whole price is a gain.
+chart h=460 x=0..6 y=0..100:50 % xt="0 Bought, 4 Year 4, 5.5 Sold" left=130 right=130
+- line gray 0,100 4,0 6,0
+- dot green 5.5,20
+- note 0.95,28 ;; Carrying amount
+- note 5.2,40 ;; Sells for about 20%
+small Share of a truck's cost
+[phone]
+chart h=460 x=0..6 y=0..100:50 % xt="0 Bought, 4 Year 4, 5.5 Sold" left=130 right=110
+- line gray 0,100 4,0 6,0
+- dot green 5.5,20
+- note 3.4,70 ;; Carrying amount
+- note 4.95,40 ;; About 20%
+small Share of a truck's cost
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00722">
@@ -308,6 +384,16 @@ On January 1, Year 1, Kodiak Partners bought a truck for \$60,000 and depreciate
   > This applies the new estimates from the date of purchase: (\$60,000 - \$12,000) ÷ 6. A change in estimate does not reach back to the purchase date; it starts from the carrying amount at the date of the change.
 
 After two years at \$15,000 a year, the truck's carrying amount at January 1, Year 3, is \$60,000 - \$30,000 = \$30,000. With a six-year total life, four years remain. A change in useful life or salvage value is a change in accounting estimate, applied prospectively: (\$30,000 - \$12,000) ÷ 4 = \$4,500 a year for Years 3 through 6. Years 1 and 2 are not restated.
+
+```drawing
+id: FIG-AUD-01224
+# The new estimates touch only what is left in Year 3
+text: A bar. The truck's cost: $60,000: $30,000 (years 1 and 2, as before), $18,000 (years 3 to 6, $4,500 a year) and $12,000 (salvage).
+stack max=60000 The truck's cost: $60,000
+- gray 30000 $30,000 ;; Years 1 and 2, as before
+- green 18000 $18,000 ;; Years 3 to 6, __$4,500 a year__
+- (hatch) 12000 $12,000 ;; Salvage
+```
 
 </MultipleChoice>
 
@@ -440,6 +526,18 @@ What impairment loss should the auditor expect Grizzly to recognize for Year 2?
 
 The impairment test for assets held and used has two steps. Recoverability: the \$2,100,000 of undiscounted cash flows is less than the \$2,400,000 carrying amount, so the carrying amount is not recoverable. Measurement: the loss is the excess of the carrying amount over fair value, \$2,400,000 - \$1,800,000 = \$600,000. The present value of Grizzly's forecasts and the costs to sell are not used. The auditor would also test the forecasts against approved budgets and recent results, and evaluate the support for the appraisal.
 
+```drawing
+id: FIG-AUD-01225
+# One amount starts the test, and another measures the loss
+text: Bars to compare. Step 1: undiscounted cash flows: $2,100,000 (less than the $2,400,000, so test further). Step 2: fair value: $1,800,000 and $600,000 (the loss).
+stack max=2400000 Step 1: undiscounted cash flows
+- gray 2100000 $2,100,000 ;; Less than the $2,400,000, so test further
+- (hatch) 300000
+stack max=2400000 Step 2: fair value
+- gray 1800000 $1,800,000
+- green 600000 $600,000 ;; The loss
+```
+
 </MultipleChoice>
 
 ---
@@ -463,6 +561,17 @@ Kodiak Partners' accumulated depreciation was \$1,200,000 at January 1, Year 2, 
 
 The accumulated depreciation rollforward adds the year's depreciation expense and removes the accumulated depreciation on assets disposed of, measured through the disposal date: \$60,000 at the start of the year plus \$5,000 for the first half of Year 2, or \$65,000. So \$1,200,000 + \$300,000 - \$65,000 = \$1,435,000. The sale proceeds are used to recalculate the gain or loss on the sale, not the rollforward.
 
+```drawing
+id: FIG-AUD-01226
+# Only the machine's own depreciation comes off
+text: A T account of Accumulated depreciation: credit side, January 1, $1,200,000; credit side, Year 2 expense, $300,000; debit side, Machine sold, to July 1, $65,000; credit side, December 31, $1,435,000.
+tacct Accumulated depreciation
+- right January 1 | 1,200,000
+- right Year 2 expense | 300,000
+- left Machine sold, to July 1 | 65,000
+- right (total) December 31 | 1,435,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00727">
@@ -479,6 +588,15 @@ On January 1, Year 1, Bear Co. replaced a warehouse roof for \$80,000, extending
   > This leaves out the depreciation Bear would have recorded had it capitalized the roof. Capitalizing it adds \$8,000 of depreciation expense for Year 1.
 
 A cost that extends an asset's useful life is a capital expenditure, and scanning repairs and maintenance expense is how the auditor finds one left in expense. Had Bear capitalized the roof, Year 1 would carry depreciation of \$80,000 ÷ 10 = \$8,000. Instead it carries \$80,000 of repairs expense, so expense is overstated and pretax income understated by \$80,000 - \$8,000 = \$72,000. The proposed adjustment capitalizes the roof and records the year's depreciation.
+
+```drawing
+id: FIG-AUD-01227
+# Year 1 took ten years of the roof at once
+text: A bar. The $80,000 in Year 1 repairs expense: $72,000 (belongs to Years 2 to 10) and $8,000 (Year 1).
+stack max=80000 The $80,000 in Year 1 repairs expense
+- green 72000 $72,000 ;; Belongs to Years 2 to 10
+- gray 8000 $8,000 ;; Year 1
+```
 
 </MultipleChoice>
 
