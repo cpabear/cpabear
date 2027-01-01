@@ -45,6 +45,23 @@ Honeycomb & Hollow LLP audits Grizzly County's basic financial statements. The c
 
 GASB requires MD&A, but it is required supplementary information, not part of the basic financial statements. The auditor applies limited procedures to it: inquiring of management about the methods used to prepare it; comparing it for consistency with management's answers, the basic financial statements, and other knowledge obtained in the audit; and obtaining written representations. The auditor's report describes these procedures in a separate section and expresses no opinion on MD&A. Combining statements, by contrast, are supplementary information that may receive an "in relation to" opinion, and the letter of transmittal is other information that the auditor reads.
 
+```drawing
+id: FIG-BAR-00989
+# How much the auditor does to each part of the report
+text: A table. Basic financial statements, What the auditor does: Audits them; Opinion: Yes. Combining statements, What the auditor does: Ties them to the basic ones; Opinion: "In relation to" them. MD&A, What the auditor does: Limited procedures; Opinion: None. Letter of transmittal, What the auditor does: Only reads it; Opinion: None.
+table Part of the report | What the auditor does | Opinion
+- Basic financial statements | Audits them | Yes
+- Combining statements | Ties them to the basic ones | "In relation to" them
+- MD&A | __Limited procedures__ | __None__
+- Letter of transmittal | Only reads it | None
+[phone]
+table Part | The work | Opinion
+- Statements | Audit | Yes
+- Combining | Less | "In relation to"
+- MD&A | __Limited__ | __None__
+- Letter | Only read | None
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00962">
@@ -446,6 +463,21 @@ Panda City has a general fund, a major capital projects fund, six nonmajor speci
 
 The detailed analyses in MD&A include an analysis of each major fund: here the general fund (always major), the major capital projects fund, and the major water utility. For each one, management explains the significant changes in fund balance or net position and results, including restrictions, commitments, and assignments that affect the availability of resources. Nonmajor funds, internal service funds, and fiduciary funds are not analyzed individually.
 
+```drawing
+id: FIG-BAR-00990
+# A big change in a nonmajor fund gets no analysis of its own
+text: Major: analyzed one by one: General fund; Capital projects fund; Water utility. Not analyzed one by one: Six special revenue funds, even the one that fell by half; Two internal service funds; Pension trust fund.
+buckets
+- Major: analyzed one by one
+  - General fund
+  - Capital projects fund
+  - __Water utility__
+- Not analyzed one by one
+  - Six special revenue funds, // even the one that fell by half
+  - Two internal service funds
+  - Pension trust fund
+```
+
 </MultipleChoice>
 
 ### Section 4: Significant Capital Asset and Long-Term Financing Activity {/* #section-4-significant-capital-asset-and-long-term-financing-activity */}
@@ -555,6 +587,19 @@ In February, Year 3, before Panda City issued its Year 2 financial statements, t
 
 The final section of MD&A describes facts, decisions, or conditions that management knows when the statements are issued and that are expected to significantly affect financial position or results. A major taxpayer's announced closing is such a fact, even though it was announced after year-end. Management describes it objectively, from what is known, such as the share of Year 2 property taxes the plant paid, rather than with a forecast of future revenues. The same event may also be a subsequent event for the notes, but that does not change where it belongs in MD&A.
 
+```drawing
+id: FIG-BAR-00991
+# Known in time, so it goes in, though Year 2 is over
+text: A timeline. December 31. February: The employer announces. Statements issued: With the MD&A. Later in Year 3: The plant closes.
+timeline 10..18
+- year gray 10..12 Year 2
+- year gray 12..18 Year 3
+- 12 w=300 December 31
+- 13.5 ^ w=420 February ;; __The employer announces__
+- 15 w=420 Statements issued ;; With the MD&A
+- 17 ^ w=420 Later in Year 3 ;; The plant closes
+```
+
 </MultipleChoice>
 
 ---
@@ -661,6 +706,21 @@ Grizzly County's annual comprehensive financial report includes MD&A and a budge
 
 Both items are required supplementary information: GASB requires them, but they sit outside the basic financial statements, and the auditor applies limited procedures without expressing an opinion. They differ in placement, because MD&A comes before the basic financial statements and the budgetary comparison schedule after the notes, and in content, because variance explanations now accompany the budgetary schedule in the notes to RSI rather than appearing in MD&A.
 
+```drawing
+id: FIG-BAR-00992
+# The same kind of information, in two places
+text: A table. In the report, MD&A: Before the statements; Budgetary schedule: After the notes. Says why amounts changed, MD&A: In MD&A itself; Budgetary schedule: In the notes to RSI. Auditor, MD&A: Limited procedures; Budgetary schedule: Limited procedures.
+table | MD&A | Budgetary schedule
+- In the report | Before the statements | After the notes
+- Says why amounts changed | In MD&A itself | In the notes to RSI
+- Auditor | __Limited procedures__ | __Limited procedures__
+[phone]
+table | MD&A | Budget
+- Place | Before the statements | After the notes
+- Reasons | In MD&A | In notes to RSI
+- Auditor | __Limited work__ | __Limited work__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00979">
@@ -728,6 +788,15 @@ Panda City's general fund balance increased \$2,000,000 during the current year.
   > The requirement covers commitments and assignments as well as restrictions. A commitment by the city's own council can limit available resources just as much.
 
 GASB 103's detailed analyses include an analysis of each major fund, explaining the significant changes in its fund balance and results, including restrictions, commitments, and assignments that significantly affect the availability of fund resources for future use. The general fund is always a major fund, so Panda City explains that most of the \$2,000,000 increase is committed and not available for other purposes.
+
+```drawing
+id: FIG-BAR-00993
+# Most of the year's increase is already spoken for
+text: A bar. The increase in the general fund's balance: $2,000,000: $1,800,000 (committed to youth employment) and $200,000 (other uses).
+stack max=2000000 The increase in the general fund's balance: $2,000,000
+- dark 1800000 $1,800,000 ;; Committed to youth employment
+- green 200000 $200,000 ;; Other uses
+```
 
 </MultipleChoice>
 

@@ -132,6 +132,17 @@ On January 1, Year 2, Grizzly County's water fund, an enterprise fund, placed \$
 
 The net carrying amount of the old bonds is the face amount less the unamortized discount: \$5,000,000 - \$120,000 = \$4,880,000. The reacquisition price exceeds it by \$5,240,000 - \$4,880,000 = \$360,000, which the fund reports as a deferred outflow of resources. It is recognized as a component of interest expense over the shorter of the old bonds' remaining life (15 years) or the new bonds' life (12 years): \$360,000 ÷ 12 = \$30,000 added to interest expense in Year 2. At December 31, Year 2, the deferred outflow is \$360,000 - \$30,000 = \$330,000. The 3% rate affects the interest on the new bonds, not the amortization.
 
+```drawing
+id: FIG-BAR-01013
+# The difference is spread over the shorter life
+text: Bars to compare. Old bonds: 15 years left. New bonds: 12 years ($30,000 of interest expense a year). $360,000 ÷ 12 = $30,000.
+stack max=15 Old bonds
+- gray 15 15 years left
+stack max=15 New bonds
+- green 12 12 years ;; $30,000 of interest expense a year
+small $360,000 ÷ 12 = $30,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01690">
@@ -190,6 +201,17 @@ Under current GASB standards, what amount should the transit fund report as tota
 
 Under GASB 103, a subsidy is a resource received from a party that gets no goods or services in return and that keeps the fund's fees lower, a resource provided to a party that gives nothing in return and that the fund recovers through its pricing, or any other transfer. Subsidies for operations are noncapital subsidies, reported right after operating income (loss). The state grant and the operating transfer in are received, and the payment in lieu of taxes is a transfer out: \$800,000 + \$300,000 - \$100,000 = \$1,000,000. The transfer restricted for buses goes with the other nonoperating revenues, and the school district's bus pass fees are operating revenue.
 
+```drawing
+id: FIG-BAR-01014
+# Two questions sort out the noncapital subsidies
+text: Questions in order. Did the payer get a service in return? If yes: Bus passes: operating revenue. Is it restricted to capital? If yes: New buses: other nonoperating. At the end: Noncapital: $1,000,000. $800,000 + $300,000 received, less $100,000 paid out.
+fork
+- Did the payer get a service in return? | Yes > Bus passes: operating revenue
+- Is it restricted to capital? | Yes > New buses: other nonoperating
+- (end) Noncapital: $1,000,000
+small $800,000 + $300,000 received, less $100,000 paid out
+```
+
 </MultipleChoice>
 
 ## The Required Format {/* #the-required-format */}
@@ -243,6 +265,22 @@ Under current GASB standards, what amount should the utility report as total oth
 
 In the GASB 103 format, other nonoperating revenues and expenses follow the subtotal operating income (loss) and noncapital subsidies. They include investment income, financing expenses such as interest, capital contributions, and transfers restricted for capital. System development fees help pay for plant capacity, so they are capital contributions. The total is \$120,000 - \$480,000 + \$700,000 + \$300,000 = \$640,000. The connection fees are operating revenue, and the payment in lieu of taxes is a noncapital subsidy.
 
+```drawing
+id: FIG-BAR-01015
+# Six items, in three places on the statement
+text: Operating: Connection fees: $150,000. Noncapital subsidy: Payment in lieu of taxes: -$200,000. Other: $640,000: Investment income: $120,000; Interest expense: -$480,000; Development fees: $700,000; For water mains: $300,000.
+buckets
+- Operating
+  - Connection fees: $150,000
+- Noncapital subsidy
+  - Payment in lieu // of taxes: -$200,000
+- Other: __$640,000__
+  - Investment income: $120,000
+  - Interest expense: -$480,000
+  - Development fees: $700,000
+  - For water mains: $300,000
+```
+
 </MultipleChoice>
 
 ## Statement of Cash Flows {/* #statement-of-cash-flows */}
@@ -263,6 +301,21 @@ Grizzly County's airport fund, an enterprise fund, paid interest of \$90,000 on 
   > This is the FASB classification, which puts all interest paid in operating activities. GASB's four categories sort interest paid by the debt it is paid on.
 
 A proprietary fund's statement of cash flows sorts interest paid by the borrowing it relates to. Interest on debt issued to acquire capital assets, such as the fire truck note, goes with the debt and the assets in capital and related financing activities. Interest on borrowing not related to capital assets, such as a bank loan for payroll, is a noncapital financing outflow, along with the borrowing and its repayment. Under FASB, both would be operating.
+
+```drawing
+id: FIG-BAR-01016
+# Interest follows the borrowing it belongs to
+text: A table. On the fire truck note, A government's fund: Capital and related; A business: Operating. On the payroll loan, A government's fund: Noncapital financing; A business: Operating. Received on investments, A government's fund: Investing; A business: Operating.
+table Interest | A government's fund | A business
+- On the fire truck note | __Capital and related__ | Operating
+- On the payroll loan | __Noncapital financing__ | Operating
+- Received on investments | Investing | Operating
+[phone]
+table Interest | Government | Business
+- Truck note | __Capital__ | Operating
+- Payroll loan | __Noncapital__ | Operating
+- Received | Investing | Operating
+```
 
 </MultipleChoice>
 
@@ -324,6 +377,19 @@ Neither investment had matured by December 31, Year 2. What amount should the ut
   > This treats the deposit into the debt service reserve as an investing outflow. The statement includes restricted cash in cash and cash equivalents, so moving cash between accounts is not a cash flow.
 
 The statement of cash flows explains the change in cash and cash equivalents, whether or not their use is restricted. A certificate of deposit with a six-month original maturity is an investment, so buying it is an investing outflow. The Treasury bill had a 60-day maturity when bought, so it is a cash equivalent, and the deposit into the debt service reserve leaves the money in cash. Interest received is an investing inflow. Net cash used by investing activities is \$500,000 - \$20,000 = \$480,000.
+
+```drawing
+id: FIG-BAR-01017
+# Cash that only changes its place is not a cash flow
+text: Still cash or a cash equivalent: Treasury bill, 60 days: $300,000; Debt service reserve: $400,000. Investing cash flows: Certificate, six months: -$500,000; Interest received: $20,000.
+buckets
+- Still cash or a cash equivalent
+  - Treasury bill, 60 days: $300,000
+  - Debt service reserve: $400,000
+- Investing cash flows
+  - Certificate, six months: -$500,000
+  - Interest received: $20,000
+```
 
 </MultipleChoice>
 

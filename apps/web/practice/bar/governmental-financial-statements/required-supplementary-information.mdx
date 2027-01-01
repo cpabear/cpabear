@@ -86,6 +86,26 @@ Bear City's general fund budget originally appropriated \$7,200,000 for Year 3. 
 
 The final budget is the original budget adjusted for all legally authorized amendments and transfers during the year. The supplemental appropriation raises total general fund appropriations to \$7,200,000 + \$300,000 = \$7,500,000. The transfer moves \$150,000 from parks to police, so those departments' lines change but the fund's total does not. The original-to-final variance for total appropriations is \$7,500,000 - \$7,200,000 = \$300,000. In the other required column, budgetary-basis expenditures of \$7,420,000 were \$80,000 under the final budget. The GAAP amount appears only in the reconciliation.
 
+```drawing
+id: FIG-BAR-01034
+# A move between departments leaves the total where it was
+text: A running total: Original budget, $7,200,000; out of parks, minus $150,000; into police, plus $150,000; snow removal, plus $300,000; final budget, $7,500,000.
+bridge h=400 min=6800000 $
+- (start) Original // budget | 7200000
+- Out of // parks | -150000
+- Into // police | +150000
+- Snow // removal | +300000
+- (total) Final // budget | 7500000
+small The columns start at $6,800,000.
+[phone]
+table | Amount
+- Original budget | $7,200,000
+- Out of parks | (150,000)
+- Into police | 150,000
+- Snow removal | 300,000
+- (total) Final budget | $7,500,000
+```
+
 </MultipleChoice>
 
 ## Pension Schedules (GASB 67 and 68) {/* #pension-schedules-gasb-67-and-68 */}
@@ -106,6 +126,22 @@ Polar Township participates in an agent multiple-employer pension plan, which po
   > This is the form for a plan with no assets in a qualifying trust, such as a pay-as-you-go OPEB plan. The assets in Polar's account are plan fiduciary net position, which is subtracted.
 
 A single or agent employer presents two 10-year pension schedules as RSI: a schedule of changes in the net pension liability and related ratios, and a schedule of employer contributions. In an agent plan, assets are pooled for investment, but each employer's account and total pension liability are tracked separately, so Polar's position is like a single employer's: it rolls forward its own total pension liability and plan fiduciary net position. Only an employer in a cost-sharing plan, which reports a proportionate share of a collective liability, presents a schedule of its proportionate share instead.
+
+```drawing
+id: FIG-BAR-01035
+# An agent plan pools the money, not the liabilities
+text: A table. Single employer, Investments: Its own; Liability: Its own; Schedule: Changes in its net liability. Agent, Investments: Pooled; Liability: Its own; Schedule: Changes in its net liability. Cost-sharing, Investments: Pooled; Liability: Shared; Schedule: Its share of the net liability.
+table Kind of plan | Investments | Liability | Schedule
+- Single employer | Its own | Its own | Changes in its net liability
+- Agent | Pooled | __Its own__ | Changes in its net liability
+- Cost-sharing | Pooled | Shared | Its share of the net liability
+[phone]
+table Plan | Liability | Schedule
+- Single | Its own | Changes
+- Agent | __Its own__ | Changes
+- Cost-sharing | Shared | Its share
+small Agent and cost-sharing plans both pool their investments.
+```
 
 </MultipleChoice>
 
@@ -170,6 +206,18 @@ In the schedule of employer contributions in its RSI for the year ended June 30,
 
 The schedule of employer contributions compares the actuarially determined contribution (ADC) with what the employer actually contributed, measured as of the employer's most recent fiscal year-end. The deficiency (excess) column is the ADC less actual contributions: \$4,600,000 - \$4,250,000 = \$350,000, a deficiency. Employee contributions are not part of the schedule. The plan's earlier measurement date governs the schedule of changes in the net pension liability, not this one. Covered payroll is used for the ratio in the same row: \$4,250,000 ÷ \$28,000,000, about 15.2%.
 
+```drawing
+id: FIG-BAR-01036
+# In Year 5, the county paid in less than the actuary's amount
+text: Columns. Year 4: $4,300 (Actuarially determined), $4,450 (Contributed by the county). Year 5: $4,600 (Actuarially determined), $4,250 (Contributed by the county). In thousands. Year 5 is short by $350,000.
+columns h=380 $
+- (legend) gray Actuarially determined
+- (legend) green Contributed by the county
+- Year 4 | 4300 | 4450
+- Year 5 | 4600 | 4250
+small In thousands. Year 5 is short by $350,000.
+```
+
 </MultipleChoice>
 
 ## Schedules for Cost-Sharing Employers {/* #schedules-for-cost-sharing-employers */}
@@ -190,6 +238,16 @@ Panda County participates in a cost-sharing multiple-employer pension plan with 
   > This applies Panda's proportion to the collective total pension liability. The proportion applies to the collective net pension liability, after the plan's fiduciary net position is subtracted.
 
 The collective net pension liability is \$1,200,000,000 - \$840,000,000 = \$360,000,000, and Panda's 0.5% proportion gives a proportionate share of \$1,800,000. The schedule's last column is the funded ratio of the plan as a whole, \$840,000,000 ÷ \$1,200,000,000 = 70.0%, the same for every employer in the plan. The ratio to covered payroll is Panda's own: \$1,800,000 ÷ \$2,400,000 = 75.0%.
+
+```drawing
+id: FIG-BAR-01037
+# One figure is the county's own, and the other is the plan's
+text: A bar. The whole plan's liability: $1,200,000,000: $840,000,000 (plan assets, 70.0% for every employer) and $360,000,000 (net liability). Panda's share is 0.5% of $360,000,000, or $1,800,000.
+stack max=1200000000 The whole plan's liability: $1,200,000,000
+- gray 840000000 $840,000,000 ;; Plan assets, 70.0% for every employer
+- green 360000000 $360,000,000 ;; Net liability
+small Panda's share is 0.5% of $360,000,000, or $1,800,000.
+```
 
 </MultipleChoice>
 
@@ -239,6 +297,27 @@ What should Polar report as the total OPEB liability as a percentage of covered-
   > This leaves out the benefit payments. Paying benefits settles part of the liability, so the payments reduce the total OPEB liability even though no trust pays them.
 
 With no trust, Polar reports a total OPEB liability, and its RSI is a 10-year schedule of changes in that liability. The ending liability is \$12,000,000 + \$750,000 + \$550,000 + \$100,000 - \$800,000 = \$12,600,000, and the related ratio is \$12,600,000 ÷ \$18,000,000 = 70.0% of covered-employee payroll. The discount rate is used to measure the liability; the liability recalculated at rates 1 percentage point higher and lower belongs in the notes, not in this schedule. A note to the schedule states that no assets are accumulated in a trust that meets GASB 75's criteria.
+
+```drawing
+id: FIG-BAR-01038
+# The liability rolls forward, then is compared with payroll
+text: A running total: Beginning, $12,000,000; service cost and interest, plus $1,300,000; experience difference, plus $100,000; benefits paid, minus $800,000; ending, $12,600,000. $12,600,000 ÷ $18,000,000 of payroll = 70.0%.
+bridge h=400 min=11000000 $
+- (start) Beginning | 12000000
+- Service cost // and interest | +1300000
+- Experience // difference | +100000
+- Benefits // paid | -800000
+- (total) Ending | 12600000
+small The columns start at $11,000,000. $12,600,000 ÷ $18,000,000 of payroll = 70.0%
+[phone]
+table | Amount
+- Beginning | $12,000,000
+- Service cost and interest | 1,300,000
+- Experience difference | 100,000
+- Benefits paid | (800,000)
+- (total) Ending | $12,600,000
+small $12,600,000 ÷ $18,000,000 of payroll = 70.0%
+```
 
 </MultipleChoice>
 
