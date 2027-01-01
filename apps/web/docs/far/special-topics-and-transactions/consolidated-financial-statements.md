@@ -287,10 +287,10 @@ slide: far/14.2/group/2
 svg h=440 w=1680
 <building x="0" y="20" width="420" height="230" /><building x="630" y="20" width="420" height="230" />
 <text x="210" y="184" text-anchor="middle">Cost: $60,000</text>
-<road y="194" from="445" to="605" /><text x="525" y="150" text-anchor="middle">$80,000</text>
-<many picture="box" count="1" across="1" x="804" y="160" size="72" step="92" />
-<road y="194" from="1075" to="1255" /><text x="1165" y="150" text-anchor="middle">75% sold</text>
-<many picture="box" count="3" across="3" x="1342" y="160" size="72" step="92" green="3" />
+<road y="170" from="445" to="605" /><text x="525" y="126" text-anchor="middle">$80,000</text>
+<many picture="box" count="1" across="1" x="804" y="134" size="72" step="92" />
+<road y="170" from="1075" to="1255" /><text x="1165" y="126" text-anchor="middle">75% sold</text>
+<many picture="box" count="3" across="3" x="1342" y="134" size="72" step="92" green="3" />
 <text x="210" y="316" text-anchor="middle" font-weight="500">Bear Co.</text>
 <text x="840" y="316" text-anchor="middle" font-weight="500">Polar Co.</text><text x="840" y="372" text-anchor="middle">25% left: $5,000 of profit</text><text x="840" y="420" text-anchor="middle">has to wait</text>
 <text x="1470" y="316" text-anchor="middle" font-weight="500">Customers</text><text x="1470" y="372" text-anchor="middle">$15,000 of Bear's</text><text x="1470" y="420" text-anchor="middle">profit is earned</text>
