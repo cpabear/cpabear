@@ -58,17 +58,6 @@ On January 1, Year 1, Polar Inc. borrows \$6,000,000 at SOFR plus 1% and enters 
 
 An interest rate swap exchanges fixed-rate and variable-rate interest payments on a notional principal, and only the difference changes hands. For Year 1, Polar owes 4.5% × \$6,000,000 = \$270,000 and is owed 3.75% × \$6,000,000 = \$225,000, so it pays the net \$45,000. The 1% spread on Polar's loan affects the loan's interest, not the swap: with the swap, Polar's total interest cost is fixed at the 4.5% swap rate plus the 1% spread.
 
-```drawing
-id: FIG-BAR-00432
-# Only the difference changes hands
-text: Bars to compare. Polar owes 4.5%: $270,000. Polar is owed SOFR, 3.75%: $225,000 and $45,000 (Polar pays).
-stack max=270000 Polar owes 4.5%
-- gray 270000 $270,000
-stack max=270000 Polar is owed SOFR, 3.75%
-- gray 225000 $225,000
-- green 45000 $45,000 ;; Polar pays
-```
-
 </MultipleChoice>
 
 ## Freestanding and Embedded Derivatives {/* #freestanding-and-embedded-derivatives */}
@@ -129,17 +118,6 @@ Cr. Gain on Embedded Derivative[g] 90,000
 ```
 
 The host is carried at amortized cost. Its Year 1 interest expense, the \$240,000 paid plus \$55,000 of discount amortization, is \$295,000, an item separate from the derivative's gain.
-
-```drawing
-id: FIG-BAR-00434
-# When a liability shrinks, the difference is a gain
-text: Bars to compare. January 1: the derivative liability: $300,000. December 31: $210,000 and $90,000 (gain).
-stack max=300000 January 1: the derivative liability
-- gray 300000 $300,000
-stack max=300000 December 31
-- gray 210000 $210,000
-- green 90000 $90,000 ;; Gain
-```
 
 </MultipleChoice>
 
@@ -237,18 +215,6 @@ Bear Co. issues quarterly financial statements. At inception, a regression analy
 
 The entity assesses effectiveness when the hedge begins and again whenever it reports financial statements or earnings, at least every three months. The first assessment is usually quantitative, such as Bear's regression analysis. After that, if the facts support an expectation that the hedge will stay highly effective, the entity may assess it qualitatively, by confirming that nothing important has changed. Bear reports quarterly and nothing has changed, so it makes a qualitative assessment each quarter.
 
-```drawing
-id: FIG-BAR-00437
-# One full test, then a short check every quarter
-text: A timeline. Inception: Regression. Quarter 1: Any changes? Quarter 2: Any changes? Quarter 3: Any changes? Quarter 4: Any changes?
-timeline 0..12
-- 0 Inception ;; Regression
-- 3 Quarter 1 ;; Any changes?
-- 6 Quarter 2 ;; Any changes?
-- 9 Quarter 3 ;; Any changes?
-- 12 Quarter 4 ;; Any changes?
-```
-
 </MultipleChoice>
 
 ## Three Kinds of Hedges {/* #three-kinds-of-hedges */}
@@ -320,23 +286,6 @@ Cr. Gain on Hedged Note Payable[g] 79,000
 
 Interest expense is \$180,000 + \$78,000 - \$79,000 = \$179,000, and the note's carrying amount falls to \$2,921,000.
 
-```drawing
-id: FIG-BAR-00439
-# The note's gain and the swap's loss nearly cancel
-text: A running total: Interest paid at 6%, $180,000; loss on the swap, plus $78,000; gain on the note, minus $79,000; interest expense, $179,000.
-bridge h=360 $
-- (start) Interest // paid at 6% | 180000
-- Loss on // the swap | +78000
-- Gain on // the note | -79000
-- (total) Interest // expense | 179000
-[phone]
-table | Amount
-- Interest paid at 6% | $180,000
-- Loss on the swap | 78,000
-- Gain on the note | (79,000)
-- (total) Interest expense | $179,000
-```
-
 </MultipleChoice>
 
 ## Hedging an Available-for-Sale Debt Security {/* #hedging-an-available-for-sale-debt-security */}
@@ -371,17 +320,6 @@ Dr. Loss on Interest Rate Swap[lo] 73,000
 Cr. Interest Rate Swap[l] 73,000
 ```
 
-```drawing
-id: FIG-BAR-00440
-# Two amounts meet in earnings, and one stays outside
-text: A table. Bonds, from the benchmark rate, Earnings: $75,000. Bonds, from the credit spread, OCI: $15,000. Swap, Earnings: (73,000). Total, Earnings: $2,000; OCI: $15,000.
-table Year 1 changes | Earnings | OCI
-- Bonds, from the benchmark rate | $75,000 |
-- Bonds, from the credit spread | | $15,000
-- Swap | (73,000) |
-- (total) Total | $2,000 | $15,000
-```
-
 </MultipleChoice>
 
 ## Cash Flow Hedges {/* #cash-flow-hedges */}
@@ -402,21 +340,6 @@ A forward contract that Panda Industries designated as a cash flow hedge of the 
   > Amounts in AOCI from a cash flow hedge are reclassified into earnings when the hedged transaction affects earnings. They do not go directly to retained earnings.
 
 In a cash flow hedge, the derivative's change in fair value goes to OCI and accumulates in AOCI. When the hedged transaction affects earnings, the amount is reclassified and presented in the same line as the hedged item. Panda hedged its sale of corn, so when the corn is sold, the \$30,000 loss is reclassified as a reduction of revenue. The higher price Panda's customers pay is offset by the loss on the forward, which leaves Panda with the price it locked in.
-
-```drawing
-id: FIG-BAR-00441
-# A deferred gain or loss goes to the line that it hedged
-text: A table. Sale of the corn: Revenue. Purchase of inventory: Cost of goods sold. Interest on a loan: Interest expense.
-table What the hedge covers | Line in the income statement
-- Sale of the corn | __Revenue__
-- Purchase of inventory | Cost of goods sold
-- Interest on a loan | Interest expense
-[phone]
-table Hedge of | Income statement line
-- Sale of the corn | __Revenue__
-- Buying inventory | Cost of goods sold
-- Loan interest | Interest expense
-```
 
 </MultipleChoice>
 
@@ -446,15 +369,6 @@ Cr. Other Comprehensive Income[oci] 21,000
 ```
 
 Cost of goods sold for the aluminum is \$231,000 + \$21,000 = \$252,000, or \$1.20 a pound for the 210,000 pounds sold: the price Kodiak locked in. The other \$9,000 stays in AOCI until the rest of the products are sold.
-
-```drawing
-id: FIG-BAR-00442
-# The loss brings the cost back to the locked-in $1.20
-text: A bar. Cost of goods sold for 210,000 pounds: $231,000 (paid: $1.10 a pound) and $21,000 (from AOCI: $0.10 a pound).
-stack max=252000 Cost of goods sold for 210,000 pounds
-- gray 231000 $231,000 ;; Paid: $1.10 a pound
-- green 21000 $21,000 ;; From AOCI: $0.10 a pound
-```
 
 </MultipleChoice>
 

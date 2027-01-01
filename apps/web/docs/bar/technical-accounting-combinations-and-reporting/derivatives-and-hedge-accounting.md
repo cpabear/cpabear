@@ -86,23 +86,6 @@ Which of the following must Bear Co. account for as a derivative, measured at fa
 
 A contract is a derivative only if it has an underlying and a notional amount (or a payment provision), requires no or little initial net investment, and can be settled net. The forward has all three. The note and the shares require a full initial investment, and the building contract cannot be settled net. Unless Bear designates the forward as a hedge, every change in its fair value goes to earnings.
 
-```drawing
-id: FIG-BAR-00356
-# Only the forward passes all three tests
-text: A table. Euro forward: None. Note receivable at SOFR: Little paid at the start. Polar Co. shares: Little paid at the start. Office building: Can be settled net.
-table Contract | The test that it fails
-- Euro forward | __None__
-- Note receivable at SOFR | Little paid at the start
-- Polar Co. shares | Little paid at the start
-- Office building | Can be settled net
-[phone]
-table Contract | Fails the test of
-- Euro forward | __None__
-- Note receivable | Little paid at the start
-- Polar Co. shares | Little paid at the start
-- Office building | Net settlement
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00705">
@@ -184,23 +167,6 @@ Which of the following contains an embedded derivative that Bear Co. must bifurc
 
 An embedded derivative is bifurcated only if it is not clearly and closely related to the host, the hybrid is not remeasured at fair value through earnings, and a separate instrument with the same terms would be a derivative. Only the gold-indexed note meets all three. The SOFR note fails the first condition, the S&P 500 bond fails the second, and the sales-based note fails the third.
 
-```drawing
-id: FIG-BAR-00358
-# Only the gold feature meets all three conditions
-text: A table. Interest tied to Bear's sales: It would be a derivative alone. Interest at SOFR plus 2%: It is not closely related to debt. Bond tied to the S&P 500: It is not at fair value already. Interest tied to gold: None: separate it.
-table Note or bond | The condition that it fails
-- Interest tied to Bear's sales | It would be a derivative alone
-- Interest at SOFR plus 2% | It is not closely related to debt
-- Bond tied to the S&P 500 | It is not at fair value already
-- Interest tied to gold | __None: separate it__
-[phone]
-table Tied to | Condition it fails
-- Bear's sales | A derivative alone
-- SOFR plus 2% | Not closely related
-- S&P 500 | Not at fair value already
-- Gold | __None: separate it__
-```
-
 </MultipleChoice>
 
 ### Measuring a Bifurcated Embedded Derivative {/* #measuring-a-bifurcated-embedded-derivative */}
@@ -263,21 +229,6 @@ On January 1, Year 1, Panda Industries issued a \$2,000,000 note at par and bifu
 
 After bifurcation, each part follows its own rules. The host is carried at amortized cost: \$1,880,000 + \$25,000 = \$1,905,000. The embedded derivative is remeasured at fair value, \$150,000, and because it is not designated as a hedge, its \$30,000 increase is a loss in Year 1 earnings.
 
-```drawing
-id: FIG-BAR-00360
-# Two parts of one note, each by its own rule
-text: A table. Host note, January 1: $1,880,000; Year 1 change: $25,000 discount amortized; December 31: $1,905,000. Derivative, January 1: 120,000; Year 1 change: $30,000 rise in fair value; December 31: 150,000.
-table | January 1 | Year 1 change | December 31
-- Host note | $1,880,000 | $25,000 discount amortized | __$1,905,000__
-- Derivative | 120,000 | $30,000 rise in fair value | __150,000__
-[phone]
-table Year 1 | Host note | Derivative
-- January 1 | $1,880,000 | $120,000
-- Amortized | 25,000 |
-- Fair value | | 30,000
-- (total) December 31 | $1,905,000 | $150,000
-```
-
 </MultipleChoice>
 
 ---
@@ -304,16 +255,6 @@ On January 1, Year 1, Grizzly Inc. takes out a 3-year, \$1,000,000 loan at SOFR 
   > This measures the swap at the \$20,000 of net payments Grizzly expects to make in Years 2 and 3 (1% × \$1,000,000 each year), without discounting. The swap is carried at fair value, the present value of those payments.
 
 A derivative that is not designated as a hedge is carried at fair value, and every change in its fair value goes to earnings when it occurs. Year 1 interest on the loan is \$1,000,000 × 5% = \$50,000, and the swap's two legs cancel, so there is no Year 1 settlement. The swap's fair value falls from zero to a \$19,000 liability, a \$19,000 loss, so Year 1 earnings bear \$69,000. The lower interest on the loan that offsets the swap's loss comes only in Years 2 and 3, which is the mismatch hedge accounting fixes.
-
-```drawing
-id: FIG-BAR-00361
-# Undesignated, the swap's whole loss lands in Year 1
-text: A bar. What Year 1 earnings bear: $69,000: $50,000 (interest on the loan at 5%) and $19,000 (fall in the swap's value). The lower interest that makes up for the loss comes in Years 2 and 3.
-stack max=69000 What Year 1 earnings bear: $69,000
-- gray 50000 $50,000 ;; Interest on the loan at 5%
-- green 19000 $19,000 ;; Fall in the swap's value
-small The lower interest that makes up for the loss comes in Years 2 and 3.
-```
 
 </MultipleChoice>
 
@@ -427,17 +368,6 @@ Kodiak Corp. designates and documents a receive-fixed, pay-SOFR swap as a fair v
 
 The shortcut method lets an entity assume that a hedge of a recognized interest-bearing asset or liability with an interest rate swap is perfectly effective when the swap's terms mirror the hedged item. Among the conditions, the notional amount must match the principal, the swap's fair value must be zero at the inception of the hedge, every net settlement must use the same formula, and, in a fair value hedge, the swap must expire when the hedged item matures. Only the \$15,000 fair value at designation breaks a condition, so Kodiak must assess effectiveness without the shortcut.
 
-```drawing
-id: FIG-BAR-00364
-# One broken condition is enough to lose the shortcut
-text: A table. Match the note's principal: Yes. End when the note matures: Yes. Settle by one formula each time: Yes. Be worth zero at the start: No: $15,000.
-table The swap must | Kodiak's swap
-- Match the note's principal | Yes
-- End when the note matures | Yes
-- Settle by one formula each time | Yes
-- Be worth zero at the start | __=yellow No: $15,000__
-```
-
 </MultipleChoice>
 
 ---
@@ -466,21 +396,6 @@ Grizzly Inc. designates three hedges. The first is a receive-fixed, pay-variable
   > A hedge of the foreign currency exposure of a net investment in a foreign operation is a kind of its own. Its gains and losses go to the cumulative translation adjustment.
 
 A fair value hedge covers changes in the fair value of a recognized asset or liability or a firm commitment, such as fixed-rate debt. A cash flow hedge covers variability in future cash flows, such as those of a forecasted purchase. A net investment hedge covers the foreign currency exposure of a net investment in a foreign operation. The swap, the fuel forward, and the euro forward fit those three, in that order.
-
-```drawing
-id: FIG-BAR-00365
-# What can change decides the kind of hedge
-text: A table. Fixed-rate bonds payable, What can change: Their fair value; Hedge: Fair value. Forecasted fuel purchase, What can change: The cash it will take; Hedge: Cash flow. German subsidiary, What can change: Its value in dollars; Hedge: Net investment.
-table Hedged item | What can change | Hedge
-- Fixed-rate bonds payable | Their fair value | Fair value
-- Forecasted fuel purchase | The cash it will take | Cash flow
-- German subsidiary | Its value in dollars | Net investment
-[phone]
-table What can change | Hedge
-- Fair value of the bonds | Fair value
-- Cash to be paid for fuel | Cash flow
-- Subsidiary's value in dollars | Net investment
-```
 
 </MultipleChoice>
 
@@ -989,21 +904,6 @@ On November 1, Year 1, Bear Co. pays \$8,000 for a call option to buy €500,000
 
 Intrinsic value rose from \$0 to (\$1.13 - \$1.10) × €500,000 = \$15,000, which goes to OCI in a cash flow hedge. The excluded time value fell from \$8,000 to \$4,000. Under the amortization approach, Bear recognizes \$8,000 × 2/4 = \$4,000 in earnings for November and December, and because that equals the actual decline in time value, no difference goes to OCI. Together, OCI and earnings account for the option's \$11,000 increase in fair value: \$15,000 - \$4,000.
 
-```drawing
-id: FIG-BAR-00373
-# The option's two parts go to two places
-text: A table. Intrinsic value, November 1: $0; December 31: $15,000; Change: $15,000; Goes to: OCI. Time value, November 1: 8,000; December 31: 4,000; Change: (4,000); Goes to: Earnings. Fair value, November 1: $8,000; December 31: $19,000; Change: $11,000.
-table The option | November 1 | December 31 | Change | Goes to
-- Intrinsic value | $0 | $15,000 | $15,000 | OCI
-- Time value | 8,000 | 4,000 | (4,000) | Earnings
-- (total) Fair value | $8,000 | $19,000 | $11,000 |
-[phone]
-table Value | Start | End | Goes to
-- Intrinsic | $0 | $15,000 | OCI
-- Time | 8,000 | 4,000 | Earnings
-- (total) Total | $8,000 | $19,000 |
-```
-
 </MultipleChoice>
 
 ---
@@ -1041,21 +941,6 @@ None of the forecasted transactions has affected earnings yet. What amount shoul
   > This reclassifies every hedge whose accounting has stopped. Ending hedge accounting leaves the AOCI amount in place; only a forecasted transaction that is probable not to occur releases it immediately.
 
 When a cash flow hedge is discontinued, the amount in AOCI generally stays there and is reclassified when the hedged transaction affects earnings. The exception is a forecasted transaction that is probable not to occur by the end of the originally specified period or within two months after it: its AOCI amount is reclassified into earnings immediately. Only the canceled equipment sale fits. The \$12,000 and \$18,000 stay in AOCI until the gas and copper purchases affect earnings, for example when the inventory made with them is sold.
-
-```drawing
-id: FIG-BAR-00374
-# Only the sale that will not happen leaves AOCI at once
-text: A table. Natural gas, Still expected?: Yes, a month later; Gain in AOCI: Stays: $12,000. Copper, Still expected?: Yes, no longer hedged; Gain in AOCI: Stays: $18,000. Equipment sale, Still expected?: No, canceled; Gain in AOCI: To earnings: $30,000.
-table Hedged transaction | Still expected? | Gain in AOCI
-- Natural gas | Yes, a month later | Stays: $12,000
-- Copper | Yes, no longer hedged | Stays: $18,000
-- Equipment sale | No, canceled | __To earnings: $30,000__
-[phone]
-table Hedged item | Expected? | The gain
-- Natural gas | A month late | Stays
-- Copper | Yes | Stays
-- Equipment | No | __Earnings__
-```
 
 </MultipleChoice>
 
@@ -1119,23 +1004,6 @@ Polar Inc. enters into four contracts, none of them traded on an exchange. Each 
 
 A contract that meets the definition of a derivative can still be excluded from ASC 815. The scope exception for underlyings specific to one of the parties covers contracts that are not exchange-traded and whose underlying is based on the operations or activities of one of the parties, such as its EBITDA or net income, or an event such as reaching a product milestone. It does not cover underlyings based on a market rate, price, or index (SOFR, copper), or on the price or performance of a party's financial asset or liability (the bond), so those three contracts are derivatives measured at fair value.
 
-```drawing
-id: FIG-BAR-00376
-# Only one payment depends on Polar's own operations
-text: A table. SOFR, Set by: The market; Derivative?: Yes. Price of copper, Set by: The market; Derivative?: Yes. Price of a bond, Set by: The market; Derivative?: Yes. Polar's EBITDA, Set by: Polar's operations; Derivative?: No.
-table Payment tied to | Set by | Derivative?
-- SOFR | The market | Yes
-- Price of copper | The market | Yes
-- Price of a bond | The market | Yes
-- Polar's EBITDA | __Polar's operations__ | __No__
-[phone]
-table Tied to | Set by | Derivative?
-- SOFR | The market | Yes
-- Copper | The market | Yes
-- A bond | The market | Yes
-- EBITDA | __Polar__ | __No__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00725">
@@ -1180,19 +1048,6 @@ Grizzly Inc. holds a \$3,000,000 note receivable at SOFR and designates, as a hi
   > The swap fixes the interest Grizzly will receive on a variable-rate asset, a hedge of future cash flows. Its fair value changes go to OCI until the hedged interest is earned.
 
 Whether a swap hedges fair value or cash flows depends on the hedged item, not on which leg is fixed. A variable-rate asset has variable cash flows, and a receive-fixed swap turns them into fixed interest income, so this is a cash flow hedge. The swap's changes in fair value go to OCI and are reclassified into interest income as the hedged interest affects earnings. A receive-fixed swap is a fair value hedge when it protects fixed-rate debt, whose fair value is what changes.
-
-```drawing
-id: FIG-BAR-00378
-# Look at the hedged item, not at the swap's fixed leg
-text: A table. Fixed-rate debt, What varies: Its fair value; Hedge: Fair value. Grizzly's note at SOFR, What varies: Its cash flows; Hedge: Cash flow.
-table Receive-fixed swap with | What varies | Hedge
-- Fixed-rate debt | Its fair value | Fair value
-- Grizzly's note at SOFR | Its cash flows | __Cash flow__
-[phone]
-table Hedged item | What varies | Hedge
-- Fixed debt | Fair value | Fair value
-- SOFR note | Cash flows | __Cash flow__
-```
 
 </MultipleChoice>
 
@@ -1264,16 +1119,6 @@ Bear Co. has \$45,000 of net gains in accumulated other comprehensive income fro
   > Amortization over a remaining life applies to fair value hedge adjustments to a hedged item. Net investment hedge gains wait in AOCI for the sale or liquidation of the foreign operation.
 
 A hedge of a net investment in a foreign operation reports the hedging instrument's gains and losses in OCI, as part of the cumulative translation adjustment, where they offset the translation losses and gains on the investment. They remain there until the foreign operation is sold or liquidated. When Bear sells Sun Bear, the \$45,000, together with the rest of Sun Bear's cumulative translation adjustment, is reclassified into earnings as part of the gain or loss on the sale.
-
-```drawing
-id: FIG-BAR-00381
-# The gains wait as long as Bear owns the subsidiary
-text: A timeline. The hedges settle. Year 4: Sun Bear is sold: $45,000 into earnings. A period: $45,000 waits in OCI.
-timeline 0..4
-- 0 The hedges settle
-- 3 w=420 Year 4: Sun Bear is sold ;; __$45,000 into earnings__
-- span gray 0..3 $45,000 waits in OCI
-```
 
 </MultipleChoice>
 

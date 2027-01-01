@@ -152,16 +152,6 @@ What is the net present value of the system?
 
 The relevant cash flows are the \$240,000 outlay now and, for four years, after-tax savings of \$100,000 × (1 - 25%) = \$75,000 plus the depreciation tax shield of \$60,000 × 25% = \$15,000. Discounting \$90,000 a year with the ordinary annuity factor gives \$298,091, so NPV = \$298,091 - \$240,000 = \$58,091 and the benefit-cost ratio is about 1.24. The annuity due factor does not apply, because the savings come at the end of each year; using it would overstate the NPV at \$81,939.
 
-```drawing
-id: FIG-BAR-00697
-# Depreciation is no cash cost, but it saves $15,000 of tax
-text: A bar. Cash the system brings in each year: $90,000: $75,000 (cost savings, after tax) and $15,000 (tax saved by depreciation). $90,000 × 3.312127 is $298,091 today, $58,091 more than the cost.
-stack max=90000 Cash the system brings in each year: $90,000
-- gray 75000 $75,000 ;; Cost savings, after tax
-- green 15000 $15,000 ;; Tax saved by depreciation
-small $90,000 × 3.312127 is $298,091 today, $58,091 more than the cost.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00211">
@@ -283,16 +273,6 @@ A four-year ticketing system has a net present value of -\$47,548 at Cub Enterta
 
 To reverse a negative NPV, the unpriced benefits need a present value of at least \$47,548. Over four years at 10%, that is \$47,548 ÷ 3.169865 = \$15,000 a year after tax, or \$15,000 ÷ (1 - 25%) = \$20,000 a year before tax. Management cannot price the benefits exactly, but it can judge whether happier customers and less fraud are plausibly worth \$20,000 a year.
 
-```drawing
-id: FIG-BAR-00701
-# A quarter of what the benefits bring goes to tax
-text: A bar. Needed each year, before tax: $20,000: $15,000 (left after tax) and $5,000 (income tax). Four years of $15,000 are worth $47,548 today, which closes the gap.
-stack max=20000 Needed each year, before tax: $20,000
-- green 15000 $15,000 ;; Left after tax
-- gray 5000 $5,000 ;; Income tax
-small Four years of $15,000 are worth $47,548 today, which closes the gap.
-```
-
 </MultipleChoice>
 
 ### Reading the Result {/* #reading-the-result */}
@@ -401,21 +381,6 @@ Kodiak Partners sells two Day packs for every three Expedition packs. The Day pa
 
 The contribution margins are \$12 for the Day pack and \$20 for the Expedition pack. A bundle of two Day packs and three Expedition packs has contribution margin of 2 × \$12 + 3 × \$20 = \$84, so breakeven is \$336,000 ÷ \$84 = 4,000 bundles: 8,000 Day packs and 12,000 Expedition packs. To check, 8,000 × \$12 + 12,000 × \$20 = \$336,000, exactly the fixed costs.
 
-```drawing
-id: FIG-BAR-00704
-# 4,000 bundles of five packs cover the fixed costs
-text: A table. Day pack, In a bundle: 2; Margin each: $12; At breakeven: 8,000. Expedition pack, In a bundle: 3; Margin each: $20; At breakeven: 12,000. Bundle, In a bundle: 5; Margin each: $84 in all; At breakeven: 20,000.
-table | In a bundle | Margin each | At breakeven
-- Day pack | 2 | $12 | 8,000
-- Expedition pack | 3 | $20 | __12,000__
-- (total) Bundle | 5 | $84 in all | 20,000
-[phone]
-table Pack | In a bundle | At breakeven
-- Day, $12 | 2 | 8,000
-- Expedition, $20 | 3 | __12,000__
-small Each bundle leaves $84 for the $336,000 of fixed costs.
-```
-
 </MultipleChoice>
 
 ### When the Mix Shifts {/* #when-the-mix-shifts */}
@@ -489,16 +454,6 @@ Moon Bear Outdoors sells two tents, the Scout, with a budgeted contribution marg
 
 When a company sells as many units as planned, at planned prices and costs, and still misses its profit target, the mix has shifted. The sales volume variance splits into a quantity variance, which is zero here, and a mix variance, which carries the whole \$84,000. A shift of 15 percentage points of the mix toward the Scout, 1,200 tents, would do it: each tent switched from the Summit to the Scout gives up \$70 of contribution margin, and 1,200 × \$70 = \$84,000.
 
-```drawing
-id: FIG-BAR-00706
-# With price, cost, and volume on budget, only mix is left
-text: Questions in order. Did prices or costs differ from the budget? If yes: Price or cost variance. Did it sell more or fewer tents? If yes: Sales quantity variance. At the end: Sales mix variance: too many Scouts.
-fork
-- Did prices or costs differ from the budget? | Yes > Price or cost variance
-- Did it sell more or fewer tents? | Yes > Sales quantity variance
-- (end) Sales mix variance: too many Scouts
-```
-
 </MultipleChoice>
 
 ### Target Profit After Tax {/* #target-profit-after-tax */}
@@ -568,17 +523,6 @@ Sun Bear Co. sells a camp lamp for \$50. Variable costs are \$30 a lamp, fixed c
 
 The contribution margin is \$50 - \$30 = \$20 a lamp. Net income of 8% of sales requires pretax income of 8% ÷ 0.80 = 10% of sales, or \$5 a lamp, so the volume needed is \$300,000 ÷ (\$20 - \$5) = 20,000 lamps. To check: sales of \$1,000,000 produce contribution margin of \$400,000 and pretax income of \$100,000; tax of \$20,000 leaves net income of \$80,000, which is 8% of sales.
 
-```drawing
-id: FIG-BAR-00708
-# The profit goal leaves $15 a lamp for fixed costs
-text: A bar. Each $50 lamp: $30 (variable cost), $5 (the goal) and $15 (for fixed costs). The goal is 8% of sales after tax, or 10% before it.
-stack max=50 Each $50 lamp
-- gray 30 $30 ;; Variable cost
-- dark 5 $5 ;; The goal
-- green 15 $15 ;; For fixed costs
-small The goal is 8% of sales after tax, or 10% before it.
-```
-
 </MultipleChoice>
 
 ### Margin of Safety and Operating Leverage {/* #margin-of-safety-and-operating-leverage */}
@@ -637,15 +581,6 @@ Cub Entertainment's Year 2 budget shows sales of \$1,500,000, contribution margi
   > This is breakeven sales as a percentage of budgeted sales (\$1,125,000 ÷ \$1,500,000). The margin of safety is the remaining 25%.
 
 The contribution margin ratio is \$600,000 ÷ \$1,500,000 = 40%, so breakeven sales are \$450,000 ÷ 40% = \$1,125,000. The margin of safety is \$1,500,000 - \$1,125,000 = \$375,000, or 25% of budgeted sales. The shortcut gives the same answer: operating income is \$150,000, so DOL is \$600,000 ÷ \$150,000 = 4.0, and the margin of safety percentage is 1 ÷ 4.0 = 25%.
-
-```drawing
-id: FIG-BAR-00709
-# Sales can fall by a quarter before Cub loses money
-text: A bar. Budgeted sales: $1,500,000: $1,125,000 (needed to break even) and $375,000 (margin of safety, 25%).
-stack max=1500000 Budgeted sales: $1,500,000
-- gray 1125000 $1,125,000 ;; Needed to break even
-- green 375000 $375,000 ;; Margin of safety, 25%
-```
 
 </MultipleChoice>
 
@@ -735,17 +670,6 @@ Polar Inc. sells a product for \$35 a unit and can process it in one of two ways
   > This divides leasing's full \$180,000 of fixed costs by the \$6 difference, forgetting that outsourcing has fixed costs of its own. Only the difference in fixed costs must be made up.
 
 The contribution margin is \$35 - \$14 = \$21 a unit with leasing and \$35 - \$20 = \$15 with outsourcing. Setting \$21Q - \$180,000 = \$15Q - \$60,000 gives Q = 20,000 units. Above that volume, leasing's higher margin wins; below it, outsourcing's lower fixed costs win. At 18,000 units, leasing earns 18,000 × \$21 - \$180,000 = \$198,000 and outsourcing 18,000 × \$15 - \$60,000 = \$210,000. Outsourcing also has the lower breakeven (4,000 units against 8,571) and lower operating leverage.
-
-```drawing
-id: FIG-BAR-00711
-# At 18,000 units, Polar is still on outsourcing's side
-text: A timeline. 18,000 units: $210,000 against $198,000. 20,000 units: The two earn the same. A period: Outsourcing earns more. A period: Leasing earns more.
-timeline 0..30
-- 18 ^ w=340 __18,000 units__ ;; $210,000 against $198,000
-- 20 w=340 20,000 units ;; The two earn the same
-- span green 0..20 Outsourcing earns more
-- span gray 20..30 Leasing earns more
-```
 
 </MultipleChoice>
 
@@ -1104,16 +1028,6 @@ Sun Bear Co. sells two backpacks in a constant mix of three Trail packs for ever
 
 Budgeted sales are 15,000 × \$100 + 5,000 × \$200 = \$2,500,000, and contribution margin is 15,000 × \$30 + 5,000 × \$120 = \$1,050,000, a weighted ratio of 42%. Breakeven sales are \$840,000 ÷ 42% = \$2,000,000 (4,000 bundles of three Trail packs and one Summit). The margin of safety is \$2,500,000 - \$2,000,000 = \$500,000, or 20% of budgeted sales.
 
-```drawing
-id: FIG-BAR-00719
-# The last 1,000 bundles are the margin of safety
-text: A bar. Budgeted: 5,000 bundles at $500 each: 4,000 (to break even) and 1,000 ($500,000 of safety). A bundle is three Trail packs and one Summit, with $210 of margin.
-stack max=5000 Budgeted: 5,000 bundles at $500 each
-- gray 4000 4,000 ;; To break even
-- green 1000 1,000 ;; $500,000 of safety
-small A bundle is three Trail packs and one Summit, with $210 of margin.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00233">
@@ -1158,21 +1072,6 @@ Grizzly Inc. can make a product that sells for \$60 on a manual line, with fixed
 
 The lines earn the same operating income at (\$330,000 - \$150,000) ÷ (\$36 - \$24) = 15,000 units. Below that volume the manual line, with lower fixed costs, earns more: \$138,000 against \$102,000 at 12,000 units. The automated line still has the higher operating leverage, \$432,000 ÷ \$102,000 = 4.24 against \$288,000 ÷ \$138,000 = 2.09, so its income would swing harder if volume moved.
 
-```drawing
-id: FIG-BAR-00721
-# The manual line earns more, and the automated swings more
-text: A table. Manual line, Operating income: $138,000; Leverage: 2.09. Automated line, Operating income: $102,000; Leverage: 4.24. The two earn the same at 15,000 units.
-table At 12,000 units | Operating income | Leverage
-- Manual line | __$138,000__ | 2.09
-- Automated line | $102,000 | __4.24__
-small The two earn the same at 15,000 units.
-[phone]
-table Line | Income | Leverage
-- Manual | __$138,000__ | 2.09
-- Automated | $102,000 | __4.24__
-small At 12,000 units. The two earn the same at 15,000.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00235">
@@ -1189,15 +1088,5 @@ Moon Bear Outdoors computed the breakeven point for its tents with the standard 
   > Setup and inspection costs that follow batches and styles are driven by something other than units, so a formula that treats every cost as fixed or variable with volume misstates them.
 
 Cost-volume-profit analysis assumes that costs split cleanly into fixed and variable and that volume is the only cost driver. Moon Bear's setup and inspection costs depend on how many batches and styles it runs, so a change in the number of tents does not move them as the formula assumes. When a fact pattern breaks an assumption, recompute rather than adjust the old answer.
-
-```drawing
-id: FIG-BAR-00722
-# Setup costs are neither fixed nor tied to tents
-text: Questions in order. Does the cost rise with each tent made? If yes: Variable, as the formula assumes. Does it stay the same whatever is made? If yes: Fixed, as the formula assumes. At the end: Driven by batches and styles.
-fork
-- Does the cost rise with each tent made? | Yes > Variable, as the formula assumes
-- Does it stay the same whatever is made? | Yes > Fixed, as the formula assumes
-- (end) Driven by batches and styles
-```
 
 </MultipleChoice>

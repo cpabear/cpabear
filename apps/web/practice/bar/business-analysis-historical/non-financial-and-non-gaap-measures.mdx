@@ -39,18 +39,6 @@ What is Polar's EBITDA for Year 2?
 
 EBITDA starts from net income and adds back interest, income taxes, depreciation, and amortization: \$390,000 + \$80,000 + \$130,000 + \$100,000 + \$40,000 = \$740,000. The same total is operating income of \$600,000 plus the \$140,000 of depreciation and amortization. Depreciation and amortization often sit inside other expense lines, such as cost of goods sold and selling and administrative expenses, so read the captions for them. Dividends are a distribution to owners, not an expense, so they play no part.
 
-```drawing
-id: FIG-BAR-00610
-# Depreciation hides inside other expense lines
-text: Bars to compare. Cost of goods sold: $1,400,000: $1,300,000 (everything else) and $100,000 (depreciation). Selling and administrative expenses: $500,000: $460,000 (everything else) and $40,000 (amortization).
-stack max=1400000 Cost of goods sold: $1,400,000
-- gray 1300000 $1,300,000 ;; Everything else
-- green 100000 $100,000 ;; Depreciation
-stack max=1400000 Selling and administrative expenses: $500,000
-- gray 460000 $460,000 ;; Everything else
-- green 40000 $40,000 ;; Amortization
-```
-
 </MultipleChoice>
 
 ## Adjusted EBITDA {/* #adjusted-ebitda */}
@@ -180,27 +168,6 @@ What free cash flow should Panda report for Year 2?
 
 Free cash flow starts from cash flow from operations. Under the indirect method, begin with net income of \$400,000, add back \$120,000 of depreciation, subtract the \$50,000 increase in receivables, and add the \$30,000 increase in payables: \$500,000. Subtracting \$220,000 of capital expenditures gives free cash flow of \$280,000. The stock proceeds are a financing inflow, and the \$80,000 of dividends is a use of free cash flow, not part of its calculation.
 
-```drawing
-id: FIG-BAR-00613
-# The stock issue and the dividends never come into it
-text: A running total: Net income, $400,000; depreciation, plus $120,000; receivables, minus $50,000; payables, plus $30,000; equipment, minus $220,000; free cash flow, $280,000.
-bridge h=360 $
-- (start) Net income | 400000
-- Depreciation | +120000
-- Receivables | -50000
-- Payables | +30000
-- Equipment | -220000
-- (total) Free // cash flow | 280000
-[phone]
-table | Amount
-- Net income | $400,000
-- Depreciation | 120,000
-- Receivables | (50,000)
-- Payables | 30,000
-- Equipment | (220,000)
-- (total) Free cash flow | $280,000
-```
-
 </MultipleChoice>
 
 ## Core Earnings and Adjusted Net Income {/* #core-earnings-and-adjusted-net-income */}
@@ -221,17 +188,6 @@ Polar Inc. reported Year 2 net income of \$900,000, after income tax at 25%, on 
   > This adds back the after-tax loss of \$150,000 but keeps the \$60,000 after-tax gain. Excluding nonrecurring items means removing gains as well as losses.
 
 Adjusted net income removes the nonrecurring items at their after-tax amounts. The lawsuit loss reduced net income by \$200,000 × (1 - 25%) = \$150,000, so it is added back, and the warehouse gain raised net income by \$80,000 × 75% = \$60,000, so it is subtracted. Adjusted net income is \$900,000 + \$150,000 - \$60,000 = \$990,000, or \$3.30 per share on 300,000 shares.
-
-```drawing
-id: FIG-BAR-00614
-# The loss goes back and the gain comes out, after tax
-text: A table. Net income, After tax: $900,000; Per share: $3.00. Lawsuit loss, After tax: 150,000; Per share: 0.50. Warehouse gain, After tax: (60,000); Per share: (0.20). Adjusted, After tax: $990,000; Per share: $3.30.
-table | After tax | Per share
-- Net income | $900,000 | $3.00
-- Lawsuit loss | 150,000 | 0.50
-- Warehouse gain | (60,000) | (0.20)
-- (total) Adjusted | $990,000 | $3.30
-```
 
 </MultipleChoice>
 
@@ -287,23 +243,6 @@ Bear Co., a public company, plans to present four non-GAAP measures in the MD&A 
 
 Item 10(e) sets conditions on non-GAAP measures in filings and prohibits some presentations outright. One prohibition is aimed at liquidity measures: they may not exclude charges or liabilities that required, or will require, cash settlement, except for the measures EBIT and EBITDA. Cash severance is a charge settled in cash, so a liquidity measure that excludes it is prohibited. The other three are permitted: the per-share ban reaches only liquidity measures, EBITDA has its own exception, and free cash flow subtracts capital spending rather than excluding a charge.
 
-```drawing
-id: FIG-BAR-00616
-# Only one leaves out a charge that takes cash
-text: A table. Adjusted net income per share: Measures performance, not liquidity. EBITDA: Has an exception of its own. Free cash flow: Leaves out no charge. Without severance: Leaves out a cash charge.
-table Measure | Why it is or is not allowed
-- Adjusted net income per share | Measures performance, not liquidity
-- EBITDA | Has an exception of its own
-- Free cash flow | Leaves out no charge
-- Without severance | __Leaves out a cash charge__
-[phone]
-table Measure | Reason
-- Per share | Not liquidity
-- EBITDA | An exception
-- Free cash flow | No charge left out
-- No severance | __Cash charge out__
-```
-
 </MultipleChoice>
 
 ## Adjustments That Can Make a Measure Misleading {/* #adjustments-that-can-make-a-measure-misleading */}
@@ -325,18 +264,6 @@ Grizzly Industries, a public company, had acquisition-related costs in Years 1 a
 
 The SEC staff's C&DIs describe adjustments that can make a measure misleading even when every adjustment is reconciled. One is inconsistency between periods: excluding a kind of charge this year that was not excluded in earlier periods. Grizzly may change its definition, but it should disclose the change and explain why, and because the change raises the measure by 6%, it should consider recasting Years 1 and 2 so that the periods compare on the same basis. It may not call the costs non-recurring, since similar costs occurred within the prior two years.
 
-```drawing
-id: FIG-BAR-00617
-# The measure changed between Year 2 and Year 3
-text: A timeline of three years. In Years 1 and 2, acquisition-related costs stay in adjusted EBITDA. In Year 3, $3 million of them are taken out, which raises the measure by 6%.
-timeline 0..3 pad=0
-- year gray 0..1 Year 1
-- year gray 1..2 Year 2
-- year green 2..3 Year 3
-- span gray 0..2 The costs are left in
-- span green 2..3 Taken out: 6% higher
-```
-
 </MultipleChoice>
 
 ## Common Non-Financial Measures {/* #common-non-financial-measures */}
@@ -357,19 +284,6 @@ Moon Bear Outdoors' tent plant produced 60,000 tents in Year 2 using 24,000 dire
   > This divides the defective tents by the 55,000 sold. The defect rate compares defective units with total units produced, 60,000.
 
 Labor productivity is output divided by labor hours: 60,000 ÷ 24,000 = 2.5 tents per labor hour. The defect rate is defective units divided by total units produced, times 100: 900 ÷ 60,000 = 1.5%. Units sold measure demand, not the plant's output, and the turnover rate is a separate employee measure.
-
-```drawing
-id: FIG-BAR-00618
-# Both use the 60,000 tents made, not the 55,000 sold
-text: A table. Labor productivity, Divide: 60,000 tents; By: 24,000 hours; Result: 2.5 an hour. Defect rate, Divide: 900 defective; By: 60,000 tents; Result: 1.5%.
-table Measure | Divide | By | Result
-- Labor productivity | __60,000 tents__ | 24,000 hours | 2.5 an hour
-- Defect rate | 900 defective | __60,000 tents__ | 1.5%
-[phone]
-table | Divide | By
-- Labor | __60,000 tents__ | 24,000 hours
-- Defects | 900 tents | __60,000 tents__
-```
 
 </MultipleChoice>
 
@@ -434,19 +348,6 @@ Panda Industries' balanced scorecard links its measures in a cause-and-effect ch
 
 The balanced scorecard's perspectives form a chain: learning and growth drives internal processes, which drive customer results, which drive financial results. Measures earlier in the chain are leading indicators, because problems show up in them first. Financial measures such as return on equity sit at the end and lag: they report the outcome of everything before them. That is why the scorecard pairs financial measures with the non-financial measures that predict them.
 
-```drawing
-id: FIG-BAR-00620
-# Trouble reaches return on equity last
-text: The four measures in the order of cause and effect: training hours, the defect rate, customer retention, and then return on equity. The first three are leading indicators, and return on equity is the lagging one.
-timeline 0..12 pad=0
-- 1.5 ^ w=380 Training hours
-- 4.5 ^ w=380 Defect rate
-- 7.5 ^ w=380 Retention
-- 10.5 ^ w=380 Return on equity
-- span gray 0.4..8.9 Leading
-- span green 8.9..11.9 Lagging
-```
-
 </MultipleChoice>
 
 ## Benchmarking {/* #benchmarking */}
@@ -467,21 +368,6 @@ Polar Inc. is benchmarking its gross margin and EBITDA margin against three comp
   > Benchmarking compares the entity with its real competitors. Differences in accounting are handled by normalizing the data, not by dropping the peers that matter.
 
 A competitor analysis runs in sequence: select the KPIs, gather peer data, normalize the data for comparability, identify the gaps, develop action plans, and monitor progress. Polar has done the first two steps. Its peers' accounting differs in ways that move both measures: LIFO changes cost of goods sold and so gross margin, and the competitor's operating lease cost reduces its EBITDA, while the depreciation on Polar's owned warehouses is added back. Polar should normalize, for example by comparing EBITDAR, before it computes any gaps.
-
-```drawing
-id: FIG-BAR-00621
-# The gaps mean little until the data match
-text: The six steps of a competitor analysis. Polar has done the first two, selecting the measures and gathering the data. The third, adjusting the data for accounting differences, is next. Finding the gaps, planning, and monitoring follow.
-timeline 0..12 pad=0
-- 1 ^ w=270 Select
-- 3 ^ w=270 Gather
-- 5 ^ w=270 __Adjust__
-- 7 ^ w=270 Find gaps
-- 9 ^ w=270 Plan
-- 11 ^ w=270 Monitor
-- span gray 0.2..4 Done
-- span green 4..6 Next
-```
 
 </MultipleChoice>
 
@@ -539,20 +425,5 @@ Bear Co. reported adjusted EBITDA of \$5.0 million, which excludes \$0.6 million
   > This puts both companies on Bear's basis by adding Polar's \$0.3 million back. The analyst's basis treats stock-based compensation as an expense, so Bear's figure comes down instead.
 
 Non-GAAP measures have no standard definition, so the same name can cover different adjustments. As reported, Bear's adjusted EBITDA looks \$0.2 million higher than Polar's, but only because Bear excludes stock-based compensation, a real and recurring cost of paying employees. Treating it as an expense for both, Bear's figure is \$5.0 million - \$0.6 million = \$4.4 million, and Polar's stays at \$4.8 million. On a common basis Polar's is \$0.4 million higher, the reverse of the reported comparison. Revenue is not needed.
-
-```drawing
-id: FIG-BAR-00623
-# On one definition, Polar comes out ahead
-text: A table. As reported, Bear: $5.0; Polar: $4.8. Stock-based compensation, Bear: (0.6); Polar: 0.0. On one definition, Bear: $4.4; Polar: $4.8.
-table Adjusted EBITDA, in millions | Bear | Polar
-- As reported | $5.0 | $4.8
-- Stock-based compensation | (0.6) | 0.0
-- (total) On one definition | $4.4 | $4.8
-[phone]
-table In millions | Bear | Polar
-- As reported | $5.0 | $4.8
-- Stock compensation | (0.6) | 0.0
-- (total) On one definition | $4.4 | $4.8
-```
 
 </MultipleChoice>

@@ -46,23 +46,6 @@ Grizzly Industries makes several products in batches of different sizes. It is d
 
 ABC sorts activities by the level at which they consume resources: unit-level (each unit), batch-level (each batch), product-sustaining (each product line), and facility-level (the plant). Setups are the standard batch-level example, and they are where a volume-based rate goes most wrong: a small batch needs as many setups as a large one, so a rate per labor or machine hour undercharges products made in small batches.
 
-```drawing
-id: FIG-BAR-00551
-# One setup costs the same for a big batch and a small one
-text: A table. Unit, What makes its cost grow: Each unit made; Example: Running the machines. Batch, What makes its cost grow: Each batch, whatever its size; Example: Setting up the machines. Product line, What makes its cost grow: Supporting the line; Example: Maintaining its design. Facility, What makes its cost grow: Supporting the plant; Example: Insuring and heating it.
-table Level | What makes its cost grow | Example
-- Unit | Each unit made | Running the machines
-- Batch | __Each batch, whatever its size__ | Setting up the machines
-- Product line | Supporting the line | Maintaining its design
-- Facility | Supporting the plant | Insuring and heating it
-[phone]
-table Level | Cost grows with | Example
-- Unit | Each unit | Machining
-- Batch | __Each batch__ | Setups
-- Product line | Each line | Design
-- Facility | The plant | Insurance
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00108">
@@ -87,23 +70,6 @@ Product Z, one of the three lines, required 50 setups and 30 engineering change 
   > This also gives Product Z a third of plant management (\$30,000). Facility-level costs support the plant as a whole, and Grizzly does not allocate them.
 
 Each activity pool gets its own rate: \$120,000 ÷ 400 = \$300 per setup, a batch-level activity, and \$60,000 ÷ 150 = \$400 per engineering change order, a product-sustaining activity. Product Z is assigned (50 × \$300) + (30 × \$400) = \$27,000. Plant management is a facility-level cost: it supports the plant as a whole, has no driver that ties it to a product, and stays unallocated under Grizzly's policy.
-
-```drawing
-id: FIG-BAR-00552
-# Each pool has its own rate, and one pool stays out
-text: A table. Machine setups, Rate: $300; Product Z uses: 50 setups; Overhead: $15,000. Product engineering, Rate: 400; Product Z uses: 30 change orders; Overhead: 12,000. Plant management, Rate: None; Product Z uses: No driver; Overhead: Not assigned. Product Z, Overhead: $27,000.
-table Pool | Rate | Product Z uses | Overhead
-- Machine setups | $300 | 50 setups | $15,000
-- Product engineering | 400 | 30 change orders | 12,000
-- Plant management | None | No driver | __Not assigned__
-- (total) Product Z | | | $27,000
-[phone]
-table Pool | Product Z uses | Cost
-- Setups | 50 at $300 | $15,000
-- Engineering | 30 at $400 | 12,000
-- Management | No driver | __None__
-- (total) Product Z | | $27,000
-```
 
 </MultipleChoice>
 
@@ -588,16 +554,6 @@ What amount should Sun Bear report as operating income for Year 1 under absorpti
 
 Under absorption costing, fixed manufacturing overhead is a product cost: \$300,000 ÷ 25,000 units = \$12 per unit, for a unit cost of \$24 + \$12 = \$36. Cost of goods sold is 20,000 × \$36 = \$720,000, so gross profit is \$480,000. Selling and administrative costs are period costs under both methods: (20,000 × \$3) + \$150,000 = \$210,000, which leaves operating income of \$270,000. Variable costing income is \$210,000, and the \$60,000 difference is the fixed overhead in the 5,000 units of ending inventory (5,000 × \$12).
 
-```drawing
-id: FIG-BAR-00560
-# One fifth of the fixed overhead waits in inventory
-text: A bar. Fixed manufacturing overhead: 25,000 units at $12: $240,000 (20,000 units sold: cost of goods sold) and $60,000 (5,000 units left). So income is $270,000, not the $210,000 of variable costing.
-stack max=300000 Fixed manufacturing overhead: 25,000 units at $12
-- gray 240000 $240,000 ;; 20,000 units sold: cost of goods sold
-- green 60000 $60,000 ;; 5,000 units left
-small So income is $270,000, not the $210,000 of variable costing.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00117">
@@ -614,23 +570,6 @@ Grizzly Industries evaluates each plant manager on the plant's operating income 
   > Selling units carried over from earlier years releases the fixed overhead deferred in them into cost of goods sold, which lowers absorption income. Variable costing income does not change.
 
 Absorption income rises with production even when sales do not, because each unit produced but not sold carries part of the year's fixed overhead onto the balance sheet. Variable costing income moves only with sales. That gap is why a manager rewarded on absorption income can raise reported profit by building inventory, and why many companies evaluate managers on variable costing income instead.
-
-```drawing
-id: FIG-BAR-00561
-# Only absorption costing rewards a fuller warehouse
-text: A table. Makes more than it sells, Absorption income: Rises; Variable income: No change. Uses up old inventory, Absorption income: Falls; Variable income: No change. Cuts maintenance, Absorption income: Rises; Variable income: Rises. Lowers commissions, Absorption income: Rises; Variable income: Rises.
-table What the manager does | Absorption income | Variable income
-- Makes more than it sells | __Rises__ | No change
-- Uses up old inventory | Falls | No change
-- Cuts maintenance | Rises | Rises
-- Lowers commissions | Rises | Rises
-[phone]
-table What changes | Absorption | Variable
-- Extra production | __Rises__ | No change
-- Old stock used up | Falls | No change
-- Less maintenance | Rises | Rises
-- Lower commissions | Rises | Rises
-```
 
 </MultipleChoice>
 
@@ -666,17 +605,6 @@ Panda Industries' plant has a normal capacity of 50,000 units a year, and its fi
 
 The rate per unit is based on normal capacity: \$400,000 ÷ 50,000 = \$8. The 40,000 units produced absorb \$320,000, and the remaining \$80,000 is unallocated overhead, expensed in Year 2. Of the absorbed amount, the 36,000 units sold carry \$288,000 into cost of goods sold, and the 4,000 units in ending inventory carry \$32,000. The year's expense is \$288,000 + \$80,000 = \$368,000. The variable cost of \$12 a unit does not affect fixed overhead.
 
-```drawing
-id: FIG-BAR-00562
-# Of the $400,000, only $32,000 stays in inventory
-text: A bar. Fixed overhead, at the normal $8 a unit: $288,000 (36,000 units sold), $80,000 (10,000 never made) and $32,000. The $32,000 is for the 4,000 units still on hand. The rest is expense.
-stack max=400000 Fixed overhead, at the normal $8 a unit
-- green 288000 $288,000 ;; 36,000 units sold
-- green 80000 $80,000 ;; 10,000 never made
-- gray 32000 $32,000
-small The $32,000 is for the 4,000 units still on hand. The rest is expense.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00119">
@@ -693,17 +621,6 @@ Grizzly Industries reports under U.S. GAAP. Which of the following costs should 
   > Normal freight on materials is a cost of bringing them to the plant, so it is part of the cost of the materials and of the products made from them.
 
 Inventory includes the costs normally incurred to bring goods to their present condition and location, such as the materials themselves and the usual freight to receive them. Under ASC 330, abnormal amounts of freight, handling costs, spoilage, and idle facility expense are charged to expense in the current period, and fixed overhead per unit is not increased because production is abnormally low. Rush freight after an error, materials ruined in an unusual breakdown, and depreciation on a plant idled by a strike are all abnormal costs.
-
-```drawing
-id: FIG-BAR-00563
-# Only the normal costs of getting goods ready go into them
-text: A table. Freight from the usual supplier, Normal?: Yes; Where it goes: Inventory. Rush freight after an error, Normal?: No; Where it goes: Expense. Materials ruined in a breakdown, Normal?: No; Where it goes: Expense. Depreciation during a strike, Normal?: No; Where it goes: Expense.
-table Cost | Normal? | Where it goes
-- Freight from the usual supplier | __Yes__ | Inventory
-- Rush freight after an error | No | Expense
-- Materials ruined in a breakdown | No | Expense
-- Depreciation during a strike | No | Expense
-```
 
 </MultipleChoice>
 
@@ -737,21 +654,6 @@ Panda Industries issues financial statements under U.S. GAAP to its lenders. Int
   > GAAP requires absorption costing in external statements, and variable costing, which expenses fixed overhead as incurred, gives an income that moves only with sales.
 
 What to inventory is a separate choice from how costs are accumulated and how overhead is assigned, and a company can make it differently for different purposes. External statements under GAAP must use absorption costing, which inventories fixed manufacturing overhead. Internal reports often use variable costing, whose income depends on sales rather than production, so a plant manager cannot raise reported income by overproducing.
-
-```drawing
-id: FIG-BAR-00564
-# One plant, with a method for each reader
-text: A table. Method, For the lenders: Absorption costing; For the managers: Variable costing. Fixed overhead goes to, For the lenders: Inventory first; For the managers: Expense at once. Income follows, For the lenders: Sales and production; For the managers: Sales alone.
-table | For the lenders | For the managers
-- Method | Absorption costing | Variable costing
-- Fixed overhead goes to | Inventory first | Expense at once
-- Income follows | Sales and production | __Sales alone__
-[phone]
-table | Lenders | Managers
-- Method | Absorption | Variable
-- Fixed overhead | In inventory | Expensed
-- Income follows | Sales and production | __Sales alone__
-```
 
 </MultipleChoice>
 

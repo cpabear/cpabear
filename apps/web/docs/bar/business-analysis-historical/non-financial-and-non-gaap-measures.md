@@ -97,23 +97,6 @@ Bear Co. reported net income of \$240,000 and EBITDA of \$390,000 for Year 2. A 
 
 EBITDA is built from the income statement, so it moves only with revenues and with expenses other than interest, taxes, depreciation, and amortization. Operating cash flow also moves with working capital. When receivables rise, Bear has recognized revenue, and so EBITDA, that it has not yet collected, so operating cash flow falls short of what earnings suggest. That is one reason EBITDA is not a substitute for operating cash flow. Equipment purchases and loan repayments reduce cash too, but in investing and financing activities, not in operating activities.
 
-```drawing
-id: FIG-BAR-00473
-# Only the receivables lower one and leave the other alone
-text: A table. Receivables increase, Operating cash flow: Lower; EBITDA: No change. Equipment is bought, Operating cash flow: No change; EBITDA: No change. Advertising is paid, Operating cash flow: Lower; EBITDA: Lower. Loan principal is repaid, Operating cash flow: No change; EBITDA: No change.
-table | Operating cash flow | EBITDA
-- Receivables increase | __Lower__ | __No change__
-- Equipment is bought | No change | No change
-- Advertising is paid | Lower | Lower
-- Loan principal is repaid | No change | No change
-[phone]
-table | Operating cash | EBITDA
-- Receivables | __Lower__ | __Same__
-- Equipment | Same | Same
-- Advertising | Lower | Lower
-- Loan repaid | Same | Same
-```
-
 </MultipleChoice>
 
 ### Adjusted EBITDA {/* #adjusted-ebitda */}
@@ -160,21 +143,6 @@ What is Grizzly's ratio of total debt to EBITDA under the loan agreement?
   > This divides debt by net income of \$500,000. EBITDA adds interest, taxes, depreciation, and amortization back to net income.
 
 EBITDA starts from net income and adds back interest, income taxes, depreciation, and amortization, which gives \$900,000. Debt of \$2,700,000 is 3.00 times that, so Grizzly meets the covenant with a little room. Management might also present Adjusted EBITDA of \$1,000,000, which excludes the restructuring charges and stock-based compensation, but a covenant is measured on the loan agreement's definition. On the adjusted figure the ratio would look like 2.70x and overstate how much room Grizzly has.
-
-```drawing
-id: FIG-BAR-00474
-# The loan agreement's definition counts, not management's
-text: A table. Total debt, Loan agreement: $2,700,000; Management's adjusted: $2,700,000. EBITDA, Loan agreement: 900,000; Management's adjusted: 1,000,000. Ratio, with a limit of 3.25, Loan agreement: 3.00; Management's adjusted: 2.70.
-table | Loan agreement | Management's adjusted
-- Total debt | $2,700,000 | $2,700,000
-- EBITDA | 900,000 | 1,000,000
-- (total) Ratio, with a limit of 3.25 | __3.00__ | 2.70
-[phone]
-table In thousands | Agreement | Adjusted
-- Total debt | $2,700 | $2,700
-- EBITDA | 900 | 1,000
-- (total) Ratio | __3.00__ | 2.70
-```
 
 </MultipleChoice>
 
@@ -243,16 +211,6 @@ What is Polar's ratio of net debt to EBITDA under the credit agreement?
   > This divides total debt of \$2,700,000 by EBITDA without subtracting cash. That is gross leverage; the covenant is written on net debt.
 
 EBITDA is \$420,000 + \$90,000 + \$140,000 + \$250,000 = \$900,000. Net debt is all borrowings, \$300,000 + \$2,400,000 = \$2,700,000, less the \$450,000 of unrestricted cash, or \$2,250,000. The ratio is \$2,250,000 ÷ \$900,000 = 2.50x, inside the 3.0 limit. The restricted cash stays out because the agreement subtracts only unrestricted cash. On total debt, Polar's leverage would be 3.00x, right at the limit, which is why the definition in the agreement matters.
-
-```drawing
-id: FIG-BAR-00475
-# Only unrestricted cash comes off the debt
-text: A bar. All borrowings: $2,700,000: $2,250,000 (net debt: 2.50 times EBITDA) and $450,000 (unrestricted cash). The $90,000 of restricted cash is left out.
-stack max=2700000 All borrowings: $2,700,000
-- green 2250000 $2,250,000 ;; Net debt: 2.50 times EBITDA
-- (hatch) 450000 $450,000 ;; Unrestricted cash
-small The $90,000 of restricted cash is left out.
-```
 
 </MultipleChoice>
 
@@ -414,21 +372,6 @@ What was Polar's same-store sales growth for Year 2?
 
 Same-store sales compare the same set of stores in both periods. Under Polar's definition, the store opened in March of Year 2 and the store closed in June of Year 2 are both excluded, leaving the 40 stores open throughout: \$20.0 million in Year 1 and \$21.0 million in Year 2, growth of 5.0%. Total sales grew 7.6%, so part of the headline growth came from the new store rather than from selling more at existing ones.
 
-```drawing
-id: FIG-BAR-00478
-# Opened and closed stores are left out of both years
-text: A table. 40 stores open throughout, Year 1: $20.0; Year 2: $21.0; Growth: 5.0%. Opened or closed: left out, Year 1: 1.0; Year 2: 1.6. Total, Year 1: $21.0; Year 2: $22.6; Growth: 7.6%.
-table Sales in millions | Year 1 | Year 2 | Growth
-- 40 stores open throughout | $20.0 | $21.0 | __5.0%__
-- Opened or closed: left out | 1.0 | 1.6 |
-- (total) Total | $21.0 | $22.6 | 7.6%
-[phone]
-table In millions | Year 1 | Year 2 | Growth
-- 40 stores | $20.0 | $21.0 | __5.0%__
-- Left out | 1.0 | 1.6 |
-- (total) Total | $21.0 | $22.6 | 7.6%
-```
-
 </MultipleChoice>
 
 ### SEC Rules on Non-GAAP Measures {/* #sec-rules-on-non-gaap-measures */}
@@ -463,23 +406,6 @@ Grizzly Industries, a public company, plans to present non-GAAP measures in the 
   > Non-GAAP measures may not appear on the face of the financial statements or in the notes. They belong in MD&A, earnings releases, and similar disclosures outside the statements.
 
 Item 10(e) of Regulation S-K does not ban non-GAAP measures in filings; it sets conditions. Each measure needs the comparable GAAP measure with equal or greater prominence, a reconciliation, and a statement of purpose, and some presentations are prohibited outright: non-GAAP measures in the financial statements or notes, liquidity measures per share, and measures called EBIT or EBITDA that are calculated any other way. Adjusted EBITDA, clearly titled and shown after net income, fits within those rules.
-
-```drawing
-id: FIG-BAR-00479
-# Three of the four break a rule
-text: A table. Free cash flow per share: A liquidity measure, per share. EBITDA without restructuring: The name no longer fits. Adjusted net income in the notes: The notes are for GAAP. Adjusted EBITDA after net income: Nothing.
-table Presentation | What is wrong with it
-- Free cash flow per share | A liquidity measure, per share
-- EBITDA without restructuring | The name no longer fits
-- Adjusted net income in the notes | The notes are for GAAP
-- Adjusted EBITDA after net income | __Nothing__
-[phone]
-table Presentation | Problem
-- Free cash flow per share | Per share
-- EBITDA, changed | Its name
-- In the notes | Its place
-- Adjusted EBITDA | __None__
-```
 
 </MultipleChoice>
 
@@ -605,21 +531,6 @@ Sloth Security reports its number of monitored homes in MD&A in its Form 10-K. I
   > A company that changes how it calculates a metric should consider disclosing what changed, why, and the effect on current and prior amounts, and recasting prior periods if the change is significant.
 
 The count of monitored homes is an operating metric, not a non-GAAP financial measure, so the reconciliation and prominence requirements of Item 10(e) do not apply. The SEC's MD&A guidance expects a metric to come with a clear definition, a statement of why it is useful, and how management uses it, and it asks a company that changes the calculation to consider explaining what changed, why, and how the change affected the amounts reported now and before. Because counting trial homes raised the count by 4%, Sloth should also consider recasting Years 1 and 2 on the new basis so that the growth it reports compares like with like.
-
-```drawing
-id: FIG-BAR-00483
-# A count of homes has lighter rules of its own
-text: A table. Reconcile it to GAAP, Non-GAAP measure: Yes; Count of homes: No. Give GAAP prominence, Non-GAAP measure: Yes; Count of homes: No. Explain a change in it, Non-GAAP measure: Yes; Count of homes: Yes.
-table | Non-GAAP measure | Count of homes
-- Reconcile it to GAAP | Yes | No
-- Give GAAP prominence | Yes | No
-- Explain a change in it | Yes | __Yes__
-[phone]
-table | Non-GAAP | Count
-- Reconcile to GAAP | Yes | No
-- GAAP prominence | Yes | No
-- Explain a change | Yes | __Yes__
-```
 
 </MultipleChoice>
 
@@ -749,25 +660,6 @@ Polar Inc.'s distribution center had 180 employees on January 1, Year 2, and 220
 
 The employee turnover rate is separations ÷ average headcount. Average headcount is (180 + 220) ÷ 2 = 200, so turnover is 30 ÷ 200 = 15.0%. The 70 hires do not enter the formula, though they explain the change in headcount: 180 + 70 - 30 = 220. A growing workforce can hide high turnover, which is why the rate counts separations rather than the net change.
 
-```drawing
-id: FIG-BAR-00486
-# The hires hide how many people left
-text: A running total: January 1, 180; hired, plus 70; left, minus 30; December 31, 220. 30 ÷ the average headcount of 200 is 15.0%.
-bridge h=340 min=140
-- (start) January 1 | 180
-- Hired | +70
-- Left | -30
-- (total) December 31 | 220
-small 30 ÷ the average headcount of 200 is 15.0%. The columns start at 140.
-[phone]
-table | Amount
-- January 1 | 180
-- Hired | 70
-- Left | (30)
-- (total) December 31 | 220
-small 30 ÷ the average headcount of 200 is 15.0%. 
-```
-
 </MultipleChoice>
 
 ### Partial and Total Factor Productivity {/* #partial-and-total-factor-productivity */}
@@ -818,17 +710,6 @@ Panda Industries' assembly plant made 24,000 cabinets in each of Year 1 and Year
 
 Labor productivity is 24,000 ÷ 12,000 = 2.0 cabinets per hour in Year 1 and 24,000 ÷ 9,600 = 2.5 in Year 2, a 25% increase. But it is a partial measure: it ignores the doors Panda now buys, which took the place of the hours its employees used to spend building them. To judge whether the plant became more efficient overall, Panda needs total factor productivity, which compares output with the cost of all inputs, including the purchased doors, at the same prices in both years. The unchanged defect rate is not needed.
 
-```drawing
-id: FIG-BAR-00487
-# Fewer hours, but now a supplier builds the doors
-text: Bars to compare. Year 1, with doors built in the plant: 12,000 hours (2.0 cabinets an hour). Year 2, with finished doors bought: 9,600 hours (2.5 cabinets an hour) and 2,400 fewer.
-stack max=12000 Year 1, with doors built in the plant
-- gray 12000 12,000 hours ;; 2.0 cabinets an hour
-stack max=12000 Year 2, with finished doors bought
-- green 9600 9,600 hours ;; 2.5 cabinets an hour
-- (hatch) 2400 2,400 fewer
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00044">
@@ -855,19 +736,6 @@ Measuring both years' inputs at Year 2 prices, by what percentage did Moon Bear'
   > This is the change in labor productivity, from 2.0 to 2.5 stoves per hour, a partial measure. Moon Bear used more steel per stove, which gave back part of the labor gain.
 
 Pricing both years' inputs at Year 2 prices leaves only the quantities to differ. Year 1's inputs cost 5,000 hours × \$30 + 40,000 pounds × \$5.00 = \$350,000, so TFP is 10,000 ÷ \$350,000, or 28.57 stoves per \$1,000 of input. Year 2's cost 4,400 × \$30 + 46,000 × \$5.00 = \$362,000, so TFP is 11,000 ÷ \$362,000, or 30.39 stoves per \$1,000. TFP rose 30.39 ÷ 28.57 - 1 = 6.4%. Labor productivity rose 25%, but steel per stove rose from 4.0 to about 4.2 pounds, which offset much of the labor gain.
-
-```drawing
-id: FIG-BAR-00488
-# 10% more stoves from 3.4% more input
-text: Bars to compare. Year 1: 10,000 stoves from $350,000 of input: $150,000 (labor) and $200,000 (steel). Year 2: 11,000 stoves from $362,000 of input: $132,000 (labor) and $230,000 (steel). Both years at Year 2 prices.
-stack max=362000 Year 1: 10,000 stoves from $350,000 of input
-- gray 150000 $150,000 ;; Labor
-- green 200000 $200,000 ;; Steel
-stack max=362000 Year 2: 11,000 stoves from $362,000 of input
-- gray 132000 $132,000 ;; Labor
-- green 230000 $230,000 ;; Steel
-small Both years at Year 2 prices
-```
 
 </MultipleChoice>
 
@@ -993,23 +861,6 @@ Polar Inc.'s strategy is to win more grocery chain customers by filling their or
 
 The four perspectives form a chain. Training (learning and growth) should shorten order fulfillment (internal process), which should improve on-time delivery and win customers (customer), which should raise revenue (financial). Cycle time is the measure of the process itself. On-time delivery is close to it, but it measures the outcome from the customer's side, which is why the balanced scorecard places it in the customer perspective.
 
-```drawing
-id: FIG-BAR-00490
-# Each measure drives the one below it
-text: A table. Learning and growth: Training hours. Internal process: Order fulfillment cycle time. Customer: On-time delivery. Financial: Revenue from grocery chains.
-table Perspective | Polar's measure
-- Learning and growth | Training hours
-- Internal process | __Order fulfillment cycle time__
-- Customer | On-time delivery
-- Financial | Revenue from grocery chains
-[phone]
-table Perspective | Measure
-- Learning | Training hours
-- Internal process | __Cycle time__
-- Customer | On-time delivery
-- Financial | Revenue
-```
-
 </MultipleChoice>
 
 ---
@@ -1063,21 +914,6 @@ Bear Co. is starting a benchmarking program. Which of the following is an exampl
 
 The types of benchmarking differ in their reference point. Internal benchmarking compares divisions, locations, or periods within the same entity. External, or competitive, benchmarking compares the entity with direct competitors or industry averages. Functional benchmarking compares one function or process with the best performers anywhere, so studying a hotel chain's call center is functional benchmarking.
 
-```drawing
-id: FIG-BAR-00491
-# The other side of the comparison names the kind
-text: A table. Its own plants, or last year: Internal. Its main rival: External. A hotel chain's call center: Functional.
-table Bear compares itself with | Kind of benchmarking
-- Its own plants, or last year | Internal
-- Its main rival | External
-- A hotel chain's call center | __Functional__
-[phone]
-table Compared with | Kind
-- Its own plants | Internal
-- Its main rival | External
-- A hotel chain | __Functional__
-```
-
 </MultipleChoice>
 
 ### Normalizing for Lease Accounting {/* #normalizing-for-lease-accounting */}
@@ -1128,15 +964,6 @@ What is Sun Bear's EBITDAR margin for Year 2?
   > This adds the finance lease interest and amortization a second time. They are already in interest expense and in depreciation and amortization, which EBITDA adds back.
 
 EBITDA is \$200,000 + \$60,000 + \$80,000 + \$160,000 = \$500,000. Because the finance lease interest and amortization sit in interest expense and in depreciation and amortization, EBITDA already excludes the cost of the finance leases. The operating lease cost is still inside operating expenses, so EBITDAR adds it back: \$500,000 + \$300,000 = \$800,000, a margin of 20.0%. That margin can be compared with that of a restaurant chain that owns its locations, whose EBITDA carries no rent.
-
-```drawing
-id: FIG-BAR-00492
-# Add back the one lease cost that EBITDA still carries
-text: A bar. EBITDAR: $800,000, or 20.0% of revenue: $500,000 (EBITDA, without finance lease costs) and $300,000 (operating lease cost).
-stack max=800000 EBITDAR: $800,000, or 20.0% of revenue
-- gray 500000 $500,000 ;; EBITDA, without finance lease costs
-- green 300000 $300,000 ;; Operating lease cost
-```
 
 </MultipleChoice>
 
@@ -1258,23 +1085,6 @@ Grizzly Industries, a public company, plans to present adjusted EBITDA, with a r
 
 Regulation G applies whenever a public company discloses a non-GAAP measure publicly: the company must present the most directly comparable GAAP measure and a reconciliation to it, and the measure may not be misleading. The equal-or-greater-prominence requirement comes from Item 10(e) of Regulation S-K, which applies to filings such as Forms 10-K and 10-Q, and whose reconciliation, prominence, and purpose requirements also reach earnings releases furnished on Form 8-K. Slides posted only on Grizzly's website are covered by Regulation G alone.
 
-```drawing
-id: FIG-BAR-00495
-# Only the website slides escape the prominence rule
-text: A table. Form 10-K, Reconcile it?: Yes; GAAP prominence?: Yes. Form 10-Q, Reconcile it?: Yes; GAAP prominence?: Yes. Earnings release on Form 8-K, Reconcile it?: Yes; GAAP prominence?: Yes. Slides on the website, Reconcile it?: Yes; GAAP prominence?: No.
-table Where it appears | Reconcile it? | GAAP prominence?
-- Form 10-K | Yes | Yes
-- Form 10-Q | Yes | Yes
-- Earnings release on Form 8-K | Yes | Yes
-- Slides on the website | Yes | __No__
-[phone]
-table Where | Reconcile? | Prominence?
-- Form 10-K | Yes | Yes
-- Form 10-Q | Yes | Yes
-- Form 8-K | Yes | Yes
-- Website | Yes | __No__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00052">
@@ -1354,17 +1164,6 @@ Bear Co. reported net income of \$500,000 and cash flow from operations of \$900
   > Free cash flow is \$900,000 - \$650,000 = \$250,000, \$50,000 less than the dividend, so Bear must borrow or draw down cash to keep paying it.
 
 Dividend sustainability is judged by comparing free cash flow with the dividend. Bear's free cash flow is \$900,000 - \$650,000 = \$250,000, and it paid \$300,000 of dividends, so each year the dividend exceeds the cash its operations generate after capital spending by \$50,000. A shortfall that repeats year after year has to be funded by borrowing or by running down cash, so the dividend cannot be kept at this level unless free cash flow rises.
-
-```drawing
-id: FIG-BAR-00498
-# Every year the dividend is $50,000 too large
-text: Bars to compare. Free cash flow: $250,000. Dividends: $250,000 (covered) and $50,000 (not covered).
-stack max=300000 Free cash flow
-- green 250000 $250,000
-stack max=300000 Dividends
-- gray 250000 $250,000 ;; Covered
-- dark 50000 $50,000 ;; Not covered
-```
 
 </MultipleChoice>
 

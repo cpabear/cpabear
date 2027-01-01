@@ -167,17 +167,6 @@ Grizzly Inc. applies fixed manufacturing overhead at a standard rate based on 10
 
 Because actual fixed overhead equaled the budget, the whole underapplied balance comes from volume. The rate is \$12 a unit (\$12,000 ÷ 1,000 units), so the budget is \$120,000 for 10,000 units, and the 9,000 units made absorbed only \$108,000. The \$12,000 production volume variance is the cost of capacity left unused. It exists only because standard costing applies fixed overhead per unit; the flexible budget, which holds fixed costs constant, has no equivalent.
 
-```drawing
-id: FIG-BAR-00258
-# The 1,000 units not made leave $12,000 unabsorbed
-text: Bars to compare. Fixed overhead, budgeted and actual: $120,000 (10,000 units at $12). Applied to April's output: $108,000 (9,000 units at $12) and $12,000 (volume).
-stack max=120000 Fixed overhead, budgeted and actual
-- gray 120000 $120,000 ;; 10,000 units at $12
-stack max=120000 Applied to April's output
-- green 108000 $108,000 ;; 9,000 units at $12
-- (hatch) 12000 $12,000 ;; Volume
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00130">
@@ -253,21 +242,6 @@ Polar Inc.'s warehouse budgets variable costs of \$3 per order shipped. It lease
 
 A flexible budget restates the budget for the volume actually achieved, and for a step cost that means the step the actual volume requires. At 9,000 orders, variable costs are 9,000 × \$3 = \$27,000 and the forklift lease is \$26,000, a flexible budget of \$53,000. Actual costs of \$54,500 exceed it by \$1,500. The other \$10,500 of the \$12,000 static budget variance is the cost of the extra 1,500 orders, \$4,500 of variable cost and \$6,000 for the added forklifts, which the warehouse's spending did not cause.
 
-```drawing
-id: FIG-BAR-00260
-# Past 8,000 orders, the budget needs the larger lease
-text: Bars to compare. Static budget, 7,500 orders: $22,500 (orders at $3) and $20,000 (forklifts). Flexible budget, 9,000 orders: $27,000 (orders at $3) and $26,000 (forklifts). Actual costs: $53,000 (as the flexible budget allows) and $1,500 (over).
-stack max=54500 Static budget, 7,500 orders
-- gray 22500 $22,500 ;; Orders at $3
-- dark 20000 $20,000 ;; Forklifts
-stack max=54500 Flexible budget, 9,000 orders
-- gray 27000 $27,000 ;; Orders at $3
-- dark 26000 $26,000 ;; Forklifts
-stack max=54500 Actual costs
-- gray 53000 $53,000 ;; As the flexible budget allows
-- green 1500 $1,500 ;; Over
-```
-
 </MultipleChoice>
 
 ---
@@ -294,21 +268,6 @@ Grizzly Inc. sets its direct labor standards at ideal levels, which assume no br
   > Only perfect conditions could meet an ideal standard, so variances are unfavorable every period, and managers soon learn to ignore them.
 
 Attainable (practical) standards allow for normal waste, breaks, and machine downtime, so a variance signals something out of the ordinary. Ideal standards assume perfect conditions, so normal operations produce unfavorable variances every month. Because the variances are always there, managers stop treating them as signals, which defeats their purpose. That is why most companies set standards at attainable levels.
-
-```drawing
-id: FIG-BAR-00261
-# A variance that is always there says nothing
-text: A table. Allows for normal waste, Ideal standard: No; Attainable standard: Yes. A normal month shows, Ideal standard: An unfavorable variance; Attainable standard: Little or none. So a variance means, Ideal standard: Nothing new; Attainable standard: Something is wrong.
-table | Ideal standard | Attainable standard
-- Allows for normal waste | No | Yes
-- A normal month shows | An unfavorable variance | Little or none
-- So a variance means | __Nothing new__ | Something is wrong
-[phone]
-table Standard | Ideal | Attainable
-- Normal waste | Not allowed | Allowed
-- Normal month | Unfavorable | Little or none
-- A variance means | __Nothing new__ | Trouble
-```
 
 </MultipleChoice>
 
@@ -350,16 +309,6 @@ Cub Co.'s standard cost card allows 2 pounds of material at \$6.00 a pound and 1
   > This is the standard cost of the 4,000 units planned, a static budget figure. Variances compare actual cost with the standard allowed for the 3,600 units actually made.
 
 The standard cost allowed is the standard quantity for the actual output at standard prices: each unit allows \$12.00 of materials and \$30.00 of labor, so 3,600 units allow 3,600 × \$42.00 = \$151,200. Actual cost was \$164,100, so the materials and labor variances total \$12,900 unfavorable: a price variance of \$1,500 U and a quantity variance of \$1,800 U for materials, and a rate variance of \$5,600 U and an efficiency variance of \$4,000 U for labor.
-
-```drawing
-id: FIG-BAR-00262
-# The standard cost follows the 3,600 units made
-text: A table. Materials, 2 pounds at $6.00, One unit: $12.00; 3,600 units: $43,200. Labor, 1.5 hours at $20.00, One unit: 30.00; 3,600 units: 108,000. Cost allowed, One unit: $42.00; 3,600 units: $151,200.
-table Standard | One unit | 3,600 units
-- Materials, 2 pounds at $6.00 | $12.00 | $43,200
-- Labor, 1.5 hours at $20.00 | 30.00 | 108,000
-- (total) Cost allowed | $42.00 | $151,200
-```
 
 </MultipleChoice>
 
@@ -550,15 +499,6 @@ Cr. Accounts Payable[l] 56,700
 
 When the resin is used, Work in Process is debited for the 16,000 pounds allowed at standard, \$48,000, and the 500 extra pounds go to a materials quantity variance of \$1,500 unfavorable. The 1,500 pounds still on hand stay in Raw Materials at \$4,500.
 
-```drawing
-id: FIG-BAR-00266
-# The resin goes on the books at its standard price
-text: A bar. The $56,700 invoice for 18,000 pounds: $54,000 ($3.00 a pound: Raw Materials) and $2,700 ($0.15 a pound: price variance).
-stack max=56700 The $56,700 invoice for 18,000 pounds
-- green 54000 $54,000 ;; $3.00 a pound: Raw Materials
-- gray 2700 $2,700 ;; $0.15 a pound: price variance
-```
-
 </MultipleChoice>
 
 ### Direct Labor Variances {/* #direct-labor-variances */}
@@ -628,24 +568,6 @@ Kodiak Inc.'s standard allows 1.5 direct labor hours per unit at \$22.00 an hour
 
 Work backward through the formulas. The 4,000 units allow 6,000 hours. The efficiency variance is (AH - 6,000) × \$22 = -\$4,400, so AH = 5,800. The rate variance is 5,800 × (AR - \$22) = \$2,900, so AR = \$22.50, and payroll is 5,800 × \$22.50 = \$130,500. As a check, the standard cost allowed of \$132,000, less the \$4,400 favorable efficiency variance, plus the \$2,900 unfavorable rate variance, is \$130,500.
 
-```drawing
-id: FIG-BAR-00268
-# From the standard cost to the payroll, one step at a time
-text: A running total: 6,000 hours at $22, $132,000; 200 hours saved, minus $4,400; $0.50 more an hour, plus $2,900; payroll, $130,500.
-bridge h=360 min=120000 $
-- (start) 6,000 hours // at $22 | 132000
-- 200 hours // saved | -4400
-- $0.50 more // an hour | +2900
-- (total) Payroll | 130500
-small The columns start at $120,000.
-[phone]
-table | Amount
-- 6,000 hours at $22 | $132,000
-- 200 hours saved | (4,400)
-- $0.50 more an hour | 2,900
-- (total) Payroll | $130,500
-```
-
 </MultipleChoice>
 
 #### Recording Labor Variances {/* #recording-labor-variances */}
@@ -689,17 +611,6 @@ Cr. Wages Payable[l] 101,200
 
 Both variances are favorable because Bear paid less than standard per hour and needed fewer hours than its output allowed.
 
-```drawing
-id: FIG-BAR-00269
-# Work in Process takes what was allowed, not what was paid
-text: A table. Allowed for the output, Hours: 4,500; Rate: $24; Amount: $108,000. Worked, at standard, Hours: 4,400; Rate: 24; Amount: 105,600. Paid, Hours: 4,400; Rate: 23; Amount: 101,200. The $2,400 and $4,400 between the rows are the two favorable variances.
-table Labor | Hours | Rate | Amount
-- Allowed for the output | 4,500 | $24 | __$108,000__
-- Worked, at standard | 4,400 | 24 | 105,600
-- Paid | 4,400 | 23 | 101,200
-small The $2,400 and $4,400 between the rows are the two favorable variances.
-```
-
 </MultipleChoice>
 
 ### Variable Overhead Variances {/* #variable-overhead-variances */}
@@ -733,24 +644,6 @@ Kodiak Inc. applies variable overhead on machine hours at a standard rate of \$1
 
 The variable overhead variances use whatever base the overhead is applied on, here machine hours. The spending variance is \$121,680 - (10,400 × \$12) = \$3,120 favorable: Kodiak spent \$11.70 per machine hour against a standard of \$12. The efficiency variance is (10,400 - 10,000) × \$12 = \$4,800 unfavorable. Together they make up the \$1,680 unfavorable total. The labor hours are not used: when overhead is applied on machine hours, the overhead efficiency variance follows machine time, not the labor efficiency variance.
 
-```drawing
-id: FIG-BAR-00270
-# Machine hours set the variances, not labor hours
-text: A running total: 10,000 hours at $12, $120,000; 400 more hours, plus $4,800; $0.30 less an hour, minus $3,120; actual, $121,680.
-bridge h=360 min=110000 $
-- (start) 10,000 hours // at $12 | 120000
-- 400 more // hours | +4800
-- $0.30 less // an hour | -3120
-- (total) Actual | 121680
-small The columns start at $110,000.
-[phone]
-table | Amount
-- 10,000 hours at $12 | $120,000
-- 400 more hours | 4,800
-- $0.30 less an hour | (3,120)
-- (total) Actual | $121,680
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00142">
@@ -767,19 +660,6 @@ Polar Inc. applies variable overhead at \$8 per direct labor hour. In September 
   > Unabsorbed fixed overhead is the production volume variance. The variable overhead efficiency variance concerns variable overhead only.
 
 Despite its name, the variable overhead efficiency variance says nothing about using overhead efficiently. Because variable overhead is applied on labor hours, the standard assumes that each extra labor hour drives \$8 of overhead, so 200 extra hours × \$8 = \$1,600. The variance moves with the labor efficiency variance. Paying more for supplies and power, or using more of them per hour, falls in the spending variance instead.
-
-```drawing
-id: FIG-BAR-00271
-# The efficiency variance counts labor hours, not overhead
-text: Efficiency variance: More labor hours than allowed; 200 hours × $8 = $1,600. Spending variance: Higher prices for supplies and power; More of them used in each hour.
-buckets
-- Efficiency variance
-  - More labor hours // than allowed
-  - 200 hours × $8 // = $1,600
-- Spending variance
-  - Higher prices for // supplies and power
-  - More of them used // in each hour
-```
 
 </MultipleChoice>
 
@@ -861,12 +741,12 @@ The rate is \$480,000 ÷ 40,000 practical capacity hours = \$12 per machine hour
 ```drawing
 id: FIG-BAR-00273
 # Practical capacity brings all the idle hours to light
-text: Bars to compare. Practical capacity: 40,000 hours at $12: 30,000 hours used and 10,000 idle ($120,000 U). Normal utilization: 32,000 hours at $15: 30,000 hours used and 2,000 idle ($30,000 U).
+text: Bars to compare. Practical capacity: 40,000 hours at $12: 30,000 hours allowed and 10,000 idle ($120,000 U). Normal utilization: 32,000 hours at $15: 30,000 hours allowed and 2,000 idle ($30,000 U).
 stack max=40000 Practical capacity: 40,000 hours at $12
-- gray 30000 30,000 hours used
+- gray 30000 30,000 hours allowed
 - green 10000 10,000 idle ;; $120,000 U
 stack max=40000 Normal utilization: 32,000 hours at $15
-- gray 30000 30,000 hours used
+- gray 30000 30,000 hours allowed
 - green 2000 2,000 idle ;; $30,000 U
 ```
 
@@ -886,21 +766,6 @@ Sun Bear Co. budgets fixed manufacturing overhead of \$120,000 a month. For its 
   > This is the total underapplied fixed overhead under absorption costing, \$122,500 less \$111,000 applied. Variable costing applies no fixed overhead, so nothing is underapplied.
 
 Variable costing treats fixed manufacturing overhead as a period cost: the full \$122,500 is expensed in July, and none is applied to units. With nothing applied, there is no production volume variance. The variable costing report compares actual fixed overhead with the \$120,000 budget and shows a spending variance of \$2,500 unfavorable. Sun Bear's absorption costing reports, which apply \$15 per standard machine hour, show the same spending variance plus a \$9,000 unfavorable production volume variance.
-
-```drawing
-id: FIG-BAR-00274
-# With nothing applied to units, no volume variance is left
-text: A table. Spending variance, Variable costing: $2,500 U; Absorption costing: $2,500 U. Volume variance, Variable costing: None; Absorption costing: 9,000 U. Total, Variable costing: $2,500 U; Absorption costing: $11,500 U.
-table July | Variable costing | Absorption costing
-- Spending variance | $2,500 U | $2,500 U
-- Volume variance | __None__ | 9,000 U
-- (total) Total | $2,500 U | $11,500 U
-[phone]
-table Variance | Variable | Absorption
-- Spending | $2,500 U | $2,500 U
-- Volume | __None__ | 9,000 U
-- (total) Total | $2,500 U | $11,500 U
-```
 
 </MultipleChoice>
 
@@ -993,26 +858,6 @@ Sun Bear Co. applies overhead on machine hours. Its monthly budget is \$120,000 
   > This is the total underapplied overhead, \$161,000 less \$144,000 applied (7,200 × \$20). It also includes the efficiency and volume variances.
 
 The fixed overhead rate is \$120,000 ÷ 8,000 = \$15 per machine hour, so overhead is applied at \$20 per standard hour: 7,200 × \$20 = \$144,000, leaving \$17,000 underapplied. Three-way analysis splits that into a spending variance of \$161,000 - \$158,000 = \$3,000 U, an efficiency variance of (7,600 - 7,200) × \$5 = \$2,000 U, and a volume variance of \$120,000 - (7,200 × \$15) = \$12,000 U. The two-way budget variance, \$5,000 U, is the spending and efficiency variances combined.
-
-```drawing
-id: FIG-BAR-00276
-# Three steps from overhead applied to overhead spent
-text: A running total: applied, $144,000; the volume variance, plus $12,000; the efficiency variance, plus $2,000; the spending variance, plus $3,000; actual, $161,000.
-bridge h=360 min=135000 $
-- (start) Applied | 144000
-- gray Volume | +12000
-- gray Efficiency | +2000
-- Spending | +3000
-- (total) Actual | 161000
-small The columns start at $135,000.
-[phone]
-table | Amount
-- Applied | $144,000
-- Volume | 12,000
-- Efficiency | 2,000
-- Spending | 3,000
-- (total) Actual | $161,000
-```
 
 </MultipleChoice>
 
@@ -1163,23 +1008,6 @@ Cr. Variable Overhead Spending Variance[var] 3,000
 
 Cost of goods sold rises by \$5,000, so Polar's Year 2 operating income falls by the same amount.
 
-```drawing
-id: FIG-BAR-00279
-# Two debits and a credit leave $5,000 of extra cost
-text: A running total: Materials price, U, $6,000; overhead spending, U, plus $3,000; labor efficiency, F, minus $4,000; added to cost of goods sold, $5,000.
-bridge h=340 $
-- (start) Materials // price, U | 6000
-- Overhead // spending, U | +3000
-- Labor // efficiency, F | -4000
-- (total) Added to cost // of goods sold | 5000
-[phone]
-table | Amount
-- Materials price, U | $6,000
-- Overhead spending, U | 3,000
-- Labor efficiency, F | (4,000)
-- (total) Added to cost of goods sold | $5,000
-```
-
 </MultipleChoice>
 
 ### Variances for Batch-Level Costs {/* #variances-for-batch-level-costs */}
@@ -1290,24 +1118,6 @@ Sun Bear Co. budgeted to make and sell 20,000 units, with variable costs of \$15
 
 To judge cost control, compare actual costs with what the actual volume should have cost. At the budgeted \$15 a unit, 22,000 units should have cost \$330,000. Actual variable costs were \$341,000, a flexible budget variance of \$11,000 unfavorable. The other \$30,000 of the \$41,000 gap from the static budget is the variable cost of the 2,000 extra units, which came with the extra sales rather than from the plant manager's spending.
 
-```drawing
-id: FIG-BAR-00281
-# Only the last $11,000 is the plant manager's
-text: A running total: the budget for 20,000 units, $300,000; 2,000 more units, plus $30,000; spent above $15 a unit, plus $11,000; actual, $341,000.
-bridge h=360 min=280000 $
-- (start) Budget for // 20,000 units | 300000
-- gray 2,000 // more units | +30000
-- Spent above // $15 a unit | +11000
-- (total) Actual | 341000
-small The columns start at $280,000.
-[phone]
-table | Amount
-- Budget for 20,000 units | $300,000
-- 2,000 more units | 30,000
-- Spent above $15 a unit | 11,000
-- (total) Actual | $341,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00153">
@@ -1324,17 +1134,6 @@ Moon Bear Outdoors budgeted to sell 8,000 lanterns at \$40 each, with a variable
   > This is the sales volume variance measured in revenue, 500 extra lanterns × \$40. It compares the flexible budget with the static budget.
 
 The flexible budget restates budgeted revenue for the 8,500 lanterns actually sold: 8,500 × \$40 = \$340,000. Actual revenue was \$323,000, so the flexible budget variance for revenue is \$17,000 unfavorable. That equals the sales price variance, (\$38 - \$40) × 8,500, because at the volume actually sold, only the price can move revenue. The \$3,000 favorable static budget variance combines it with the \$20,000 favorable volume effect.
-
-```drawing
-id: FIG-BAR-00282
-# At the volume sold, only the price can move revenue
-text: Bars to compare. 8,500 lanterns at the budgeted $40: $340,000. The same 8,500 lanterns at $38: $323,000 and $17,000 U.
-stack max=340000 8,500 lanterns at the budgeted $40
-- gray 340000 $340,000
-stack max=340000 The same 8,500 lanterns at $38
-- green 323000 $323,000
-- (hatch) 17000 $17,000 U
-```
 
 </MultipleChoice>
 
@@ -1353,24 +1152,6 @@ Sun Bear Co.'s standard price for material is \$4.00 a pound, and in July it bou
 
 Work backward from the quantity variance: (AQ - 12,000) × \$4.00 = -\$2,000, so AQ = 11,500 pounds. At the standard price they would cost \$46,000. Sun Bear paid \$47,150, or \$4.10 a pound, so the price variance is \$47,150 - \$46,000 = \$1,150 unfavorable. As a check, the two variances net to \$850 favorable, the difference between actual cost and the \$48,000 standard cost allowed (12,000 × \$4.00).
 
-```drawing
-id: FIG-BAR-00283
-# 500 pounds saved, but ten cents too much for the rest
-text: A running total: 12,000 pounds at $4.00, $48,000; 500 pounds saved, minus $2,000; $0.10 more a pound, plus $1,150; actual, $47,150.
-bridge h=360 min=42000 $
-- (start) 12,000 pounds // at $4.00 | 48000
-- 500 pounds // saved | -2000
-- $0.10 more // a pound | +1150
-- (total) Actual | 47150
-small The columns start at $42,000.
-[phone]
-table | Amount
-- 12,000 pounds at $4.00 | $48,000
-- 500 pounds saved | (2,000)
-- $0.10 more a pound | 1,150
-- (total) Actual | $47,150
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00155">
@@ -1388,19 +1169,6 @@ Cub Co. assembles bunk beds with a standard of 2 labor hours per bed at \$24 an 
 
 Because Cub applies variable overhead on labor hours, both efficiency variances count the same extra hours. A labor efficiency variance of \$3,600 at \$24 an hour means the crews worked 150 hours more than standard. Those hours drive variable overhead at \$10 each, a variable overhead efficiency variance of 150 × \$10 = \$1,500 unfavorable. The favorable rate variance reflects the wage per hour and does not change the number of hours.
 
-```drawing
-id: FIG-BAR-00284
-# The same 150 hours, charged at two rates
-text: A table. Labor, Hours: 150; Rate: $24; Efficiency variance: $3,600 U. Variable overhead, Hours: 150; Rate: 10; Efficiency variance: $1,500 U.
-table Extra hours | Hours | Rate | Efficiency variance
-- Labor | 150 | $24 | $3,600 U
-- Variable overhead | 150 | 10 | __$1,500 U__
-[phone]
-table 150 extra hours | Rate | Variance
-- Labor | $24 | $3,600 U
-- Variable overhead | 10 | __$1,500 U__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00156">
@@ -1417,25 +1185,6 @@ Kodiak Inc.'s four-way overhead analysis for May showed a variable overhead spen
   > This is the total underapplied overhead, which also includes the \$6,000 production volume variance. Two-way analysis reports that separately.
 
 Every version of overhead analysis ends with the same production volume variance; the versions differ only in how they split the rest. Two-way analysis combines the variable spending, variable efficiency, and fixed spending variances into one budget variance: -\$1,200 + \$2,000 + \$3,000 = \$3,800 unfavorable. Three-way analysis would show a spending variance of \$1,800 unfavorable and an efficiency variance of \$2,000 unfavorable. With the \$6,000 volume variance, every version adds up to \$9,800 of underapplied overhead.
-
-```drawing
-id: FIG-BAR-00285
-# Two-way analysis rolls three variances into one
-text: A running total: Fixed spending, U, $3,000; variable efficiency, U, plus $2,000; variable spending, F, minus $1,200; budget variance, U, $3,800. The $6,000 volume variance stays on its own.
-bridge h=340 $
-- (start) Fixed // spending, U | 3000
-- Variable // efficiency, U | +2000
-- Variable // spending, F | -1200
-- (total) Budget // variance, U | 3800
-small The $6,000 volume variance stays on its own.
-[phone]
-table | Amount
-- Fixed spending, U | $3,000
-- Variable efficiency, U | 2,000
-- Variable spending, F | (1,200)
-- (total) Budget variance, U | $3,800
-small The $6,000 volume variance stays on its own.
-```
 
 </MultipleChoice>
 

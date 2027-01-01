@@ -148,21 +148,6 @@ Polar Inc. makes ice cream in two departments, Mixing and Freezing, and each dep
 
 Direct and indirect describe a cost's relationship to a cost object, so the same cost can be both. The Mixing supervisor's salary traces entirely to the Mixing Department, which makes it direct to the department, but it supports all the flavors at once, which makes it indirect to each flavor. Cream is direct to both cost objects, factory rent is indirect to both, and the Freezing Department's depreciation belongs to a different department.
 
-```drawing
-id: FIG-BAR-00503
-# Direct or indirect depends on what you are costing
-text: A table. Cream, To the Mixing Department: Direct; To a flavor: Direct. Mixing supervisor's salary, To the Mixing Department: Direct; To a flavor: Indirect. Factory rent, To the Mixing Department: Indirect; To a flavor: Indirect.
-table Cost | To the Mixing Department | To a flavor
-- Cream | Direct | Direct
-- Mixing supervisor's salary | __Direct__ | __Indirect__
-- Factory rent | Indirect | Indirect
-[phone]
-table Cost | To Mixing | To a flavor
-- Cream | Direct | Direct
-- Mixing supervisor | __Direct__ | __Indirect__
-- Factory rent | Indirect | Indirect
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00060">
@@ -179,25 +164,6 @@ Kodiak Partners can buy 5,000 brackets or make them for \$8 a unit of direct mat
   > This adds the machine's \$36,000 carrying amount. The machine was paid for two years ago and has no other use or resale value, so its cost is sunk.
 
 A cost is relevant only if it differs between the alternatives. Making the brackets adds \$40,000 of direct materials and direct labor and the \$5,000 fixture, a total of \$45,000, which Kodiak would compare with the supplier's price. The machine's original cost, carrying amount, and depreciation are sunk: they were incurred, or will be recorded, whatever Kodiak decides. The allocated plant overhead does not change in total, so it is not relevant either.
-
-```drawing
-id: FIG-BAR-00504
-# Only the money that making the brackets would add
-text: A table. Materials and labor, 5,000 at $8, Amount: $40,000; Changes?: Yes. The fixture, Amount: 5,000; Changes?: Yes. The machine, already bought, Amount: 36,000; Changes?: No. Allocated overhead, Amount: 10,000; Changes?: No. Relevant, Amount: $45,000.
-table Cost | Amount | Changes?
-- Materials and labor, 5,000 at $8 | $40,000 | __Yes__
-- The fixture | 5,000 | __Yes__
-- The machine, already bought | 36,000 | No
-- Allocated overhead | 10,000 | No
-- (total) Relevant | $45,000 |
-[phone]
-table Cost | Amount | Changes?
-- Materials and labor | $40,000 | __Yes__
-- The fixture | 5,000 | __Yes__
-- The old machine | 36,000 | No
-- Overhead | 10,000 | No
-- (total) Relevant | $45,000 |
-```
 
 </MultipleChoice>
 
@@ -510,17 +476,6 @@ Grizzly Inc. sells a camp stove for \$50 a unit. Variable manufacturing cost is 
 
 The commission is 10% × \$50 = \$5 a unit, so total variable cost is \$15 + \$5 = \$20 and the contribution margin is \$30 a unit. The CM ratio is \$30 ÷ \$50 = 60%, and breakeven sales are \$420,000 ÷ 0.60 = \$700,000. As a check, breakeven in units is \$420,000 ÷ \$30 = 14,000 stoves, and 14,000 × \$50 = \$700,000. The target operating income is not used: breakeven is the point at which operating income is zero.
 
-```drawing
-id: FIG-BAR-00509
-# Each $50 stove leaves $30 for fixed costs
-text: A bar. One stove: $15 (manufacturing), $30, or 60% (contribution margin) and $5 (commission). At 60 cents a sales dollar, $420,000 of fixed costs takes $700,000 of sales.
-stack max=50 One stove
-- gray 15 $15 ;; Manufacturing
-- green 30 $30, or 60% ;; Contribution margin
-- dark 5 $5 ;; Commission
-small At 60 cents a sales dollar, $420,000 of fixed costs takes $700,000 of sales.
-```
-
 </MultipleChoice>
 
 ### Worked Example: Polar Inc. {/* #worked-example-polar-inc */}
@@ -723,23 +678,6 @@ Moon Bear Outdoors sells a paddleboard for \$40, and its variable cost is \$25 a
 
 The contribution margin is \$40 - \$25 = \$15 a board. On one shift, the target would need (\$120,000 + \$60,000) ÷ \$15 = 12,000 boards, more than the 10,000 one shift can make; at 10,000 boards, operating income is only \$150,000 - \$120,000 = \$30,000. With two shifts, the target needs (\$165,000 + \$60,000) ÷ \$15 = 15,000 boards, which lies above 10,000, inside the range where fixed costs are \$165,000. Check: 15,000 × \$15 = \$225,000, less \$165,000, leaves \$60,000.
 
-```drawing
-id: FIG-BAR-00513
-# One shift cannot make the boards it would need
-text: A table. Fixed costs, One shift: $120,000; Two shifts: $165,000. Target income, One shift: 60,000; Two shifts: 60,000. Boards needed, at $15 each, One shift: 12,000; Two shifts: 15,000. Most boards it can make, One shift: 10,000; Two shifts: More.
-table | One shift | Two shifts
-- Fixed costs | $120,000 | $165,000
-- Target income | 60,000 | 60,000
-- Boards needed, at $15 each | 12,000 | __15,000__
-- Most boards it can make | __=yellow 10,000__ | More
-[phone]
-table Shifts | One | Two
-- Fixed costs | $120,000 | $165,000
-- Target income | 60,000 | 60,000
-- Boards needed | 12,000 | __15,000__
-- Most it makes | __=yellow 10,000__ | More
-```
-
 </MultipleChoice>
 
 ---
@@ -853,15 +791,6 @@ Kodiak Partners sells paddles, among other products. Paddles sell for \$30 each 
   > This also covers the \$40,000 of allocated common costs. Those costs would remain if the line were dropped, so segment margin does not include them.
 
 Segment margin is the contribution margin less the fixed costs traceable to the segment, so it is zero when the contribution margin equals the traceable fixed costs. Each paddle contributes \$30 - \$18 = \$12, and \$96,000 ÷ \$12 = 8,000 paddles. Above 8,000 paddles, the line helps pay the common costs; below it, the line does not even cover the costs it causes.
-
-```drawing
-id: FIG-BAR-00516
-# The paddles first have to cover their own fixed costs
-text: A bar. Fixed costs charged to the paddle line: $96,000 (its own: 8,000 paddles at $12) and $40,000 (common: not counted).
-stack max=136000 Fixed costs charged to the paddle line
-- green 96000 $96,000 ;; Its own: 8,000 paddles at $12
-- (hatch) 40000 $40,000 ;; Common: not counted
-```
 
 </MultipleChoice>
 
