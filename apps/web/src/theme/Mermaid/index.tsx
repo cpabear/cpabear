@@ -5,104 +5,35 @@ import { ErrorBoundaryErrorMessageFallback } from "@docusaurus/theme-common";
 import type { Props } from "@theme/Mermaid";
 import {
   MermaidContainerClassName,
-  useMermaidConfig,
+  useMermaidRenderResult,
 } from "@docusaurus/theme-mermaid/client";
-import { loadMermaid } from "@docusaurus/theme-mermaid/lib/client/loadMermaid.js";
 import { diagramId } from "@site/plugins/figure-ids";
 import { Maximize2, RotateCcw, X, ZoomIn, ZoomOut } from "lucide-react";
 import styles from "./styles.module.css";
-
-type MermaidApi = Awaited<ReturnType<typeof loadMermaid>>;
-type RenderResult = Awaited<ReturnType<MermaidApi["render"]>>;
-type MermaidConfig = ReturnType<typeof useMermaidConfig>;
 
 const MIN_ZOOM = 0.25;
 const MAX_ZOOM = 4;
 const ZOOM_STEP = 1.25;
 
-// Mermaid is a global singleton: each render calls initialize() with the
-// current theme, so concurrent renders (every diagram re-renders when the
-// color mode switches) can clobber each other and come back empty. Run them
-// one at a time instead.
-let renderQueue: Promise<unknown> = Promise.resolve();
-
-// Flowcharts fade their node tooltips in and out with d3's
-// selection.transition(), which d3-transition adds to d3-selection when it
-// loads. Mermaid imports only select() from d3, which is marked free of side
-// effects, so the bundler leaves d3-transition out, and leaving any node
-// then threw "transition is not a function". Loading it here, beside Mermaid,
-// adds the method back to the one copy of d3-selection they share.
-let transitions: Promise<unknown> | null = null;
-
-function loadTransitions(): Promise<unknown> {
-  transitions ??= import("d3-transition");
-  return transitions;
-}
-
-function renderSerially(
-  id: string,
-  text: string,
-  config: MermaidConfig,
-): Promise<RenderResult> {
-  const run = renderQueue.then(async () => {
-    const [mermaid] = await Promise.all([loadMermaid(), loadTransitions()]);
-    // Mermaid measures label text to size each node, so load the label font
-    // (the body serif) first; otherwise it measures a fallback font.
-    await document.fonts?.load('16px "Source Serif 4"').catch(() => undefined);
-    mermaid.initialize(config);
-    try {
-      return await mermaid.render(id, text);
-    } catch (e) {
-      // Mermaid leaves an error SVG in the DOM when rendering fails.
-      document.querySelector(`#d${id}`)?.remove();
-      throw e;
-    }
-  });
-  renderQueue = run.catch(() => undefined);
-  return run;
-}
-
-function useSerialMermaidRender(text: string): RenderResult | null {
-  // Mermaid needs a valid CSS id, which React's useId() does not provide.
-  const [id] = useState(
-    () => `mermaid-svg-${Math.round(Math.random() * 10000000)}`,
-  );
-  const config = useMermaidConfig();
-  const [result, setResult] = useState<RenderResult | null>(null);
-
-  useEffect(() => {
-    let current = true;
-    renderSerially(id, text, config)
-      .then((r) => current && setResult(r))
-      .catch((e) => {
-        // Rethrow inside a state update so the error boundary catches it.
-        if (current)
-          setResult(() => {
-            throw e;
-          });
-      });
-    return () => {
-      current = false;
-    };
-  }, [id, text, config]);
-
-  return result;
-}
-
+// Mermaid loads the label font, measures the labels, and draws the diagram
+// once. Its colors are CSS variables (src/css/custom.css), so it follows the
+// color mode without being drawn again.
 function MermaidDiagram({ value }: Props): React.JSX.Element | null {
-  const result = useSerialMermaidRender(value);
-  const ref = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    if (result && ref.current) result.bindFunctions?.(ref.current);
-  }, [result]);
-
+  const result = useMermaidRenderResult({ text: value });
   if (!result) return null;
+  // Mermaid calls the drawing an image, whose text a screen reader skips. As
+  // a document, its labels are read out, with a space of no size between the
+  // lines of each, which would otherwise run together ("Vendorinvoice").
+  const svg = result.svg
+    .replace('role="img"', 'role="graphics-document document"')
+    .replaceAll(
+      "</tspan><tspan x=",
+      '</tspan><tspan font-size="0"> </tspan><tspan x=',
+    );
   return (
     <div
-      ref={ref}
       className={`${MermaidContainerClassName} ${styles.container}`}
-      dangerouslySetInnerHTML={{ __html: result.svg }}
+      dangerouslySetInnerHTML={{ __html: svg }}
     />
   );
 }
@@ -205,9 +136,9 @@ function ZoomOverlay({
     const viewport = viewportRef.current;
     if (!viewport) return;
     const clone = source.cloneNode(true) as SVGSVGElement;
-    clone.removeAttribute("style");
-    clone.removeAttribute("width");
-    clone.removeAttribute("height");
+    // Its colors are in the style attribute, so only the width cap goes.
+    clone.style.maxWidth = "none";
+    clone.removeAttribute("id");
     viewport.replaceChildren(clone);
     svgRef.current = clone;
 

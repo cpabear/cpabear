@@ -550,54 +550,51 @@ th {
     0 0 / 0.75rem 4px repeat-x;
 }
 
-/* Mermaid diagrams. Labels use the body serif (docusaurus.config.ts passes
-   the same font to Mermaid, which sizes nodes with it). Nodes have no fill
-   and a 1px border in the text color, in both themes and in the enlarged
-   view. A node an author colors with `style X fill:...` keeps its fill,
-   which Mermaid writes inline with !important, and gets dark label text,
-   since those fills are light. Edge labels sit on the background color, with
-   a small halo, so the lines behind them stay hidden. */
+/* Mermaid diagrams. Mermaid draws every color as one of its --mermaid-*
+   variables, so the diagrams follow the color mode through these alone.
+   Nodes and groups have no fill and a 1px border, in the text color for a
+   node and in a quieter gray for a group. Edge labels sit on the page's
+   color, so the line behind them stays hidden. The font is set in
+   docusaurus.config.ts, since Mermaid measures labels in it. */
 /* Infima's --ifm-background-color is transparent in light mode, so the
    label background is set explicitly for each mode. The enlarged view
    overrides it with its own surface color. */
 :root {
   --cpab-diagram-background: #fff;
+  --cpab-diagram-line: #666;
+  --cpab-diagram-group: #707070;
 }
 
 [data-theme="dark"] {
   --cpab-diagram-background: var(--ifm-background-color);
+  --cpab-diagram-line: #d3d3d3;
+  --cpab-diagram-group: rgba(255, 255, 255, 0.25);
 }
 
-svg[id^="mermaid-svg"] .node .label-container:not([style*="fill"]) {
-  fill: transparent !important;
-  stroke: var(--ifm-font-color-base) !important;
-  stroke-width: 1px !important;
+svg.mermaid {
+  --mermaid-mainBkg: transparent;
+  --mermaid-nodeBorder: var(--ifm-font-color-base);
+  --mermaid-nodeTextColor: var(--ifm-font-color-base);
+  --mermaid-lineColor: var(--cpab-diagram-line);
+  --mermaid-clusterBkg: transparent;
+  --mermaid-clusterBorder: var(--cpab-diagram-group);
+  --mermaid-titleColor: var(--ifm-font-color-base);
+  --mermaid-edgeLabelBackground: var(--cpab-diagram-background);
+  --mermaid-flowchartEdgeLabelColor: var(--ifm-font-color-base);
 }
 
-svg[id^="mermaid-svg"] :is(.nodeLabel, .edgeLabel, .node .label) {
-  color: var(--ifm-font-color-base) !important;
+/* Mermaid draws an edge label as a tag with a border. Here it is the words
+   alone, with a small halo in the page's color, so a line passing close to
+   a label stops short of the letters. */
+svg.mermaid .edgeLabel rect {
+  stroke: var(--cpab-diagram-background);
+  stroke-width: 4px;
 }
 
-svg[id^="mermaid-svg"] .node:has(.label-container[style*="fill"]) .nodeLabel {
-  color: #1c1e21 !important;
-}
-
-svg[id^="mermaid-svg"] :is(.edgeLabel, .edgeLabel p, .labelBkg) {
-  background-color: var(--cpab-diagram-background) !important;
-}
-
-svg[id^="mermaid-svg"] .edgeLabel rect {
-  fill: var(--cpab-diagram-background) !important;
-}
-
-/* A small halo in the background color, so a line passing close to a label
-   stops short of the letters. The label's foreignObject must not clip it. */
-svg[id^="mermaid-svg"] .labelBkg {
-  box-shadow: 0 0 0 4px var(--cpab-diagram-background);
-}
-
-svg[id^="mermaid-svg"] .edgeLabel foreignObject {
-  overflow: visible;
+/* A node that an author colors with `style X fill:#...` gets dark label text
+   in both modes, since those fills are light. */
+svg.mermaid .node:has(> [fill^="#"]) {
+  fill: #1c1e21;
 }
 
 /* Long display formulas scroll sideways instead of being cut off at the edge
