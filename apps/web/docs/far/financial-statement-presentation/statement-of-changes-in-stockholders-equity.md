@@ -32,6 +32,20 @@ Bear Co. presents comparative balance sheets, statements of income and comprehen
 
 GAAP requires disclosure of the changes in each separate component of stockholders' equity, and in the number of shares outstanding, whenever both a balance sheet and an income statement are presented. Bear's statement of retained earnings covers one component, so Bear must add the changes in common stock, APIC, treasury stock, and AOCI, either in a statement of changes in stockholders' equity or in the notes.
 
+```drawing
+id: FIG-FAR-01039
+# A statement of retained earnings covers only one column
+text: Already covered: Retained earnings. Still to disclose: Common stock and APIC; Treasury stock; AOCI; The number of shares.
+buckets
+- Already covered
+  - Retained earnings
+- Still to disclose
+  - Common stock and APIC
+  - Treasury stock
+  - AOCI
+  - The number of shares
+```
+
 </MultipleChoice>
 
 ### Reconciling Shares Outstanding {/* #reconciling-shares-outstanding */}
@@ -97,6 +111,29 @@ How many shares of common stock should Kodiak report as outstanding at December 
 
 Shares outstanding are the shares issued less the shares in treasury, 104,000 - 6,000 = 98,000. The stock dividend is computed on the 90,000 shares outstanding on June 30, after the March issuance, and the treasury shares held then receive none.
 
+```drawing
+id: FIG-FAR-01040
+# The stock dividend goes only to the shares outstanding
+text: A running total: January 1, 75,000; issued for cash, plus 15,000; 10% of 90,000, plus 9,000; bought back, minus 3,000; reissued, plus 2,000; December 31, 98,000. Shares.
+bridge h=360 min=60000
+- (start) January 1 | 75000
+- Issued // for cash | +15000
+- 10% of // 90,000 | +9000
+- Bought // back | -3000
+- Reissued | +2000
+- (total) December 31 | 98000
+small Shares. The columns start at 60,000.
+[phone]
+table | Amount
+- January 1 | 75,000
+- Issued for cash | 15,000
+- 10% of 90,000 | 9,000
+- Bought back | (3,000)
+- Reissued | 2,000
+- (total) December 31 | 98,000
+small Shares. 
+```
+
 </MultipleChoice>
 
 ## What Changes Each Column {/* #what-changes-each-column */}
@@ -149,6 +186,17 @@ On June 1, Year 2, when its \$1 par common stock had a market price of \$25 per 
 
 A 5% stock dividend is a small stock dividend, recorded at fair value: 5,000 new shares × \$25 = \$125,000 moves out of retained earnings, with \$5,000 to common stock at par and \$120,000 to additional paid-in capital. The entry only reclassifies amounts within equity, so total stockholders' equity does not change.
 
+```drawing
+id: FIG-FAR-01041
+# What leaves retained earnings stays within equity
+text: A table. Retained earnings: -$125,000. Common stock, at par: +5,000. Additional paid-in capital: +120,000. Total stockholders' equity: No change.
+table | Change
+- Retained earnings | -$125,000
+- Common stock, at par | +5,000
+- Additional paid-in capital | +120,000
+- (total) Total stockholders' equity | __No change__
+```
+
 </MultipleChoice>
 
 ### Conversions and Retirements {/* #conversions-and-retirements */}
@@ -184,6 +232,19 @@ Bear Co. converted bonds payable with a face amount of \$500,000 and an unamorti
 
 The bond conversion credits common stock for \$20,000 (20,000 shares × \$1 par) and APIC for \$460,000, the rest of the bonds' \$480,000 carrying amount (\$500,000 - \$20,000), and removes the bonds from liabilities, so total equity rises by \$480,000. The preferred conversion debits preferred stock for \$100,000 and APIC from preferred stock for \$10,000, and credits common stock for \$5,000 and APIC for \$105,000, leaving the total unchanged.
 
+```drawing
+id: FIG-FAR-01042
+# Only debt that becomes equity adds to the total
+text: A table. Bonds: $480,000, It was: A liability; Total equity: Up $480,000. Preferred: $110,000, It was: Equity; Total equity: No change.
+table Converted | It was | Total equity
+- Bonds: $480,000 | A liability | __Up $480,000__
+- Preferred: $110,000 | Equity | No change
+[phone]
+table Converted | It was | In total
+- Bonds: $480,000 | A liability | __+$480,000__
+- Preferred: $110,000 | Equity | No change
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00135">
@@ -200,6 +261,16 @@ At January 1, Year 2, Polar Co.'s treasury stock column showed a balance of (\$6
   > The 500 shares still in treasury (3,000 - 2,000 - 500), at their \$20 cost per share: \$60,000 - \$40,000 - \$10,000.
 
 Under the cost method, the treasury stock column carries shares at cost. Retiring 2,000 shares removes \$40,000 (2,000 × \$20), with offsetting reductions in common stock at par and in APIC or retained earnings, so total equity does not change. Reissuing 500 shares removes \$10,000 (500 × \$20), and the \$2,500 by which the \$12,500 of proceeds exceeds that cost goes to APIC. The 500 shares left in treasury cost \$10,000.
+
+```drawing
+id: FIG-FAR-01043
+# Each share leaves the column at the $20 it cost
+text: A bar. January 1: 3,000 shares at $20, or $60,000: $40,000 (2,000 retired), $10,000 (500 reissued) and $10,000 (500 left).
+stack max=60000 January 1: 3,000 shares at $20, or $60,000
+- (hatch) 40000 $40,000 ;; 2,000 retired
+- (hatch) 10000 $10,000 ;; 500 // reissued
+- green 10000 $10,000 ;; 500 left
+```
 
 </MultipleChoice>
 
@@ -296,6 +367,28 @@ What amount should Kodiak report as total stockholders' equity at December 31, Y
 
 The Total column equals the beginning total plus every row: \$1,200,000 + \$250,000 - \$15,000 + \$90,000 - \$70,000 - \$35,000 = \$1,420,000. The stock dividend has its own row, but its entries in retained earnings and contributed capital offset, so it adds nothing to the total. Footing each column to the balance sheet and cross-footing the bottom row to this total is the check on the work.
 
+```drawing
+id: FIG-FAR-01044
+# The stock dividend is not one of the steps
+text: A running total: January 1, $1,200,000; net income less OCI loss, plus $235,000; stock issued, plus $90,000; dividends declared, minus $70,000; treasury stock, minus $35,000; December 31, $1,420,000.
+bridge h=360 min=1000000 $
+- (start) January 1 | 1200000
+- Net income // less OCI loss | +235000
+- Stock // issued | +90000
+- Dividends // declared | -70000
+- Treasury // stock | -35000
+- (total) December 31 | 1420000
+small The columns start at $1,000,000.
+[phone]
+table | Amount
+- January 1 | $1,200,000
+- Net income less OCI loss | 235,000
+- Stock issued | 90,000
+- Dividends declared | (70,000)
+- Treasury stock | (35,000)
+- (total) December 31 | $1,420,000
+```
+
 </MultipleChoice>
 
 ### The Retained Earnings Column {/* #the-retained-earnings-column */}
@@ -351,6 +444,28 @@ Panda Industries reported retained earnings of \$900,000 at December 31, Year 1.
 
 The stock split changes only the par value and the number of shares, so it has no effect on retained earnings.
 
+```drawing
+id: FIG-FAR-01045
+# Fix the opening balance, then add the year
+text: A running total: As first reported, $900,000; error, net of tax, minus $30,000; net income, plus $300,000; cash dividend, minus $60,000; stock dividend, minus $80,000; December 31, Year 2, $1,030,000.
+bridge h=360 min=800000 $
+- (start) As first // reported | 900000
+- Error, // net of tax | -30000
+- Net // income | +300000
+- Cash // dividend | -60000
+- Stock // dividend | -80000
+- (total) December 31, // Year 2 | 1030000
+small The columns start at $800,000.
+[phone]
+table | Amount
+- As first reported | $900,000
+- Error, net of tax | (30,000)
+- Net income | 300,000
+- Cash dividend | (60,000)
+- Stock dividend | (80,000)
+- (total) December 31, Year 2 | $1,030,000
+```
+
 </MultipleChoice>
 
 #### Opening Balance Adjustments in Comparative Statements {/* #opening-balance-adjustments-in-comparative-statements */}
@@ -390,6 +505,19 @@ In Year 3, Grizzly Inc. discovered material errors: it had understated depreciat
 
 In comparative statements, the cumulative effect of an error on the periods before those presented adjusts the opening balance of the earliest period presented, net of tax: \$80,000 × (1 - 25%) = \$60,000 at January 1, Year 2. Year 2 net income is restated down by \$30,000 (\$40,000 × 75%), so the January 1, Year 3, balance reflects both corrections, \$90,000 in all. The \$16,000 from the shorter useful life is simply more depreciation in Year 3.
 
+```drawing
+id: FIG-FAR-01046
+# Year 1 is not shown, so its error hits the opening balance
+text: A timeline. January 1, Year 2: Opening balance: down $60,000. Year 2 net income: Down $30,000. Year 3 depreciation: $16,000 more, and no restatement.
+timeline 0..36 pad=0
+- year gray 0..12 Year 1: not shown
+- year green 12..24 Year 2
+- year green 24..36 Year 3
+- 12 w=560 January 1, Year 2 ;; Opening balance: __down $60,000__
+- 18 ^ w=460 Year 2 net income ;; Down $30,000
+- 30 w=460 Year 3 depreciation ;; $16,000 more, and no restatement
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00139">
@@ -406,6 +534,17 @@ During Year 3, Bear Co. made each of the following changes, all of them material
   > A settlement that differs from an earlier good-faith accrual reflects new information, a change in estimate, so the difference goes in current-year net income.
 
 Only error corrections and changes in accounting principle reach back to opening retained earnings. Changing from weighted-average cost to FIFO is a change in principle, applied retrospectively: the prior years presented are restated, and the cumulative effect on the years before them adjusts the opening balance of the earliest period presented. The other three changes are changes in estimate, or a change in method treated as one, so they affect current and future net income only.
+
+```drawing
+id: FIG-FAR-01047
+# Of these four, only a new principle reaches back
+text: A table. Useful lives, What it is: New estimate; Opening balance: No change. Depreciation method, What it is: Treated as an estimate; Opening balance: No change. Lawsuit settled for more, What it is: New information; Opening balance: No change. Average cost to FIFO, What it is: New principle; Opening balance: Adjusted.
+table Change | What it is | Opening balance
+- Useful lives | New estimate | No change
+- Depreciation method | Treated as an estimate | No change
+- Lawsuit settled for more | New information | No change
+- Average cost to FIFO | New principle | __Adjusted__
+```
 
 </MultipleChoice>
 
@@ -458,6 +597,26 @@ Polar's income tax rate is 25%. What amount should Polar report as AOCI in its D
 
 The reclassification adjustment removes a gain from AOCI in the year it is realized and counted in net income, so it is not counted twice in comprehensive income. Net income of \$210,000 goes to retained earnings, not to AOCI.
 
+```drawing
+id: FIG-FAR-01048
+# A gain that is realized leaves AOCI for net income
+text: A running total: January 1, $50,000; new gain, after tax, plus $30,000; realized gain moved, minus $9,000; translation loss, minus $9,000; December 31, $62,000.
+bridge h=360 min=30000 $
+- (start) January 1 | 50000
+- New gain, // after tax | +30000
+- Realized // gain moved | -9000
+- Translation // loss | -9000
+- (total) December 31 | 62000
+small The columns start at $30,000.
+[phone]
+table | Amount
+- January 1 | $50,000
+- New gain, after tax | 30,000
+- Realized gain moved | (9,000)
+- Translation loss | (9,000)
+- (total) December 31 | $62,000
+```
+
 </MultipleChoice>
 
 ### Noncontrolling Interest {/* #noncontrolling-interest */}
@@ -480,6 +639,26 @@ Polar Co. owns 80% of Cub Entertainment. The noncontrolling interest was \$60,00
   > This leaves out the dividends: \$60,000 + \$20,000 + \$2,000. Dividends paid to the noncontrolling shareholders return part of their interest to them and reduce NCI.
 
 The NCI column works like a small statement of its own: \$60,000 + \$20,000 + \$2,000 - \$6,000 = \$76,000. Polar's own \$400,000 of net income belongs entirely to the parent's retained earnings and does not affect NCI.
+
+```drawing
+id: FIG-FAR-01049
+# Cub's other owners share its income, OCI, and dividends
+text: A running total: January 1, $60,000; of Cub's net income, plus $20,000; of Cub's OCI, plus $2,000; of Cub's dividends, minus $6,000; December 31, $76,000.
+bridge h=360 min=40000 $
+- (start) January 1 | 60000
+- Of Cub's // net income | +20000
+- Of Cub's // OCI | +2000
+- Of Cub's // dividends | -6000
+- (total) December 31 | 76000
+small The columns start at $40,000.
+[phone]
+table | Amount
+- January 1 | $60,000
+- Of Cub's net income | 20,000
+- Of Cub's OCI | 2,000
+- Of Cub's dividends | (6,000)
+- (total) December 31 | $76,000
+```
 
 </MultipleChoice>
 
@@ -656,6 +835,21 @@ What amount should Panda report as APIC in its December 31, Year 2, balance shee
 
 The issuance adds 10,000 × (\$15 - \$1) = \$140,000 to APIC. The stock dividend is 30% of the 110,000 shares outstanding on July 1, or 33,000 shares; as a large stock dividend it moves \$33,000 (33,000 × \$1 par) from retained earnings to common stock. The reissuance adds 2,000 × (\$18 - \$12) = \$12,000 to APIC. APIC is \$300,000 + \$140,000 + \$12,000 = \$452,000.
 
+```drawing
+id: FIG-FAR-01050
+# A large stock dividend adds nothing to APIC
+text: A table. 10,000 shares issued at $15, Common stock: +$10,000; APIC: +$140,000. 30% stock dividend, Common stock: +33,000; APIC: None. Treasury shares reissued, Common stock: None; APIC: +12,000.
+table | Common stock | APIC
+- 10,000 shares issued at $15 | +$10,000 | +$140,000
+- 30% stock dividend | +33,000 | __None__
+- Treasury shares reissued | None | +12,000
+[phone]
+table | Common | APIC
+- Issued at $15 | +$10,000 | +$140,000
+- Stock dividend | +33,000 | __None__
+- Reissued | None | +12,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00143">
@@ -684,6 +878,19 @@ What amount should Kodiak report as retained earnings in its December 31, Year 2
 
 Two rows of the draft do not belong in retained earnings. The \$20,000 by which the reissue proceeds exceeded the treasury shares' cost is paid-in capital, so it goes in the APIC column. The split doubled the shares while halving par, so common stock stays at \$50,000 (50,000 × \$1) and no amount is transferred. Corrected, retained earnings is \$400,000 + \$150,000 - \$30,000 = \$520,000. The \$12,000 of unpaid dividends changes nothing, because retained earnings is reduced when a dividend is declared.
 
+```drawing
+id: FIG-FAR-01051
+# Two rows do not belong in retained earnings
+text: A table. January 1, Draft: $400,000; Corrected: $400,000. Net income, Draft: 150,000; Corrected: 150,000. Treasury stock reissued, Draft: 20,000; Corrected: APIC. Dividends declared, Draft: (30,000); Corrected: (30,000). Stock split, Draft: (50,000); Corrected: No amount. December 31, Draft: $490,000; Corrected: $520,000.
+table | Draft | Corrected
+- January 1 | $400,000 | $400,000
+- Net income | 150,000 | 150,000
+- Treasury stock reissued | 20,000 | __APIC__
+- Dividends declared | (30,000) | (30,000)
+- Stock split | (50,000) | __No amount__
+- (total) December 31 | $490,000 | $520,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00144">
@@ -701,6 +908,19 @@ Bear Co., a U.S. company, owns a subsidiary in Germany whose functional currency
 
 The AOCI column collects only items of other comprehensive income, such as unrealized gains and losses on available-for-sale debt securities, translation adjustments, and pension adjustments. A translation gain arises from consolidating a subsidiary whose functional currency is the euro, so it is OCI. A transaction gain on a euro payable, and unrealized gains on equity securities and trading debt securities, are all recognized in net income and reach equity through retained earnings.
 
+```drawing
+id: FIG-FAR-01052
+# Two ways for a gain to reach equity
+text: Through OCI, into AOCI: Translating the German subsidiary. Through net income, into retained earnings: The euro payable; Equity securities; Trading debt securities.
+buckets
+- Through OCI, into AOCI
+  - __Translating the German subsidiary__
+- Through net income, into retained earnings
+  - The euro payable
+  - Equity securities
+  - Trading debt securities
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00145">
@@ -717,6 +937,26 @@ Grizzly Inc. owns 75% of Cub Entertainment, with no fair value adjustments and n
   > This adds all \$600,000 of consolidated net income: \$1,000,000 + \$600,000 - \$100,000. The \$40,000 attributable to the noncontrolling interest (25% × \$160,000) goes to the NCI column, not to retained earnings.
 
 In consolidated statements, the retained earnings column receives only the net income attributable to the parent: \$600,000 - (25% × \$160,000) = \$560,000. The parent's own dividends reduce it, but the subsidiary's do not: the 75% paid to Grizzly is eliminated, and the 25% paid to the noncontrolling shareholders reduces NCI. Retained earnings is \$1,000,000 + \$560,000 - \$100,000 = \$1,460,000.
+
+```drawing
+id: FIG-FAR-01053
+# Cub's dividends never touch Grizzly's retained earnings
+text: A running total: January 1, $1,000,000; consolidated net income, plus $600,000; the other owners' 25%, minus $40,000; Grizzly's dividends, minus $100,000; December 31, $1,460,000.
+bridge h=360 min=800000 $
+- (start) January 1 | 1000000
+- Consolidated // net income | +600000
+- The other // owners' 25% | -40000
+- Grizzly's // dividends | -100000
+- (total) December 31 | 1460000
+small The columns start at $800,000.
+[phone]
+table | Amount
+- January 1 | $1,000,000
+- Consolidated net income | 600,000
+- The other owners' 25% | (40,000)
+- Grizzly's dividends | (100,000)
+- (total) December 31 | $1,460,000
+```
 
 </MultipleChoice>
 
@@ -744,5 +984,24 @@ Dividends payable increased from \$10,000 at January 1, Year 2, to \$22,000 at D
   > This adds the \$60,000 of stock issued for land: \$17,000 + \$60,000. No cash changed hands, so the exchange is disclosed as a noncash investing and financing activity rather than reported as a cash flow.
 
 Dividends paid are the \$50,000 declared less the \$12,000 increase in dividends payable, or \$38,000. Net cash provided by financing activities is \$80,000 - \$38,000 - \$25,000 = \$17,000. Net income belongs in operating activities, and the land acquired for stock appears in the equity statement but not among the cash flows.
+
+```drawing
+id: FIG-FAR-01054
+# Of the five rows, three moved financing cash
+text: A running total: Stock sold for cash, $80,000; dividends paid, minus $38,000; treasury stock, minus $25,000; financing cash, $17,000. Dividends paid are the $50,000 declared, less $12,000 more still owed.
+bridge h=360 $
+- (start) Stock sold // for cash | 80000
+- Dividends // paid | -38000
+- Treasury // stock | -25000
+- (total) Financing // cash | 17000
+small Dividends paid are the $50,000 declared, less $12,000 more still owed.
+[phone]
+table | Amount
+- Stock sold for cash | $80,000
+- Dividends paid | (38,000)
+- Treasury stock | (25,000)
+- (total) Financing cash | $17,000
+small Dividends paid are the $50,000 declared, less $12,000 more still owed.
+```
 
 </MultipleChoice>

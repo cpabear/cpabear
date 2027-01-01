@@ -159,7 +159,7 @@ def words_of(kind, args, items, raw):
     if kind == "timeline":
         told = []
         for item in items:
-            period = re.match(r"(span|year)\s+(?:(?:gray|green|dark|red)\s+)?[-\d.]+\.\.[-\d.]+\s*(.*)", item)
+            period = re.match(r"(span|year)\s+(?:(?:gray|green|dark|red|row=\d+)\s+)*[-\d.]+\.\.[-\d.]+\s*(.*)", item)
             if period:
                 if period[1] == "span":
                     told.append(sentence("A period: " + clean(period[2]).replace(" ;; ", ", ")))
@@ -264,9 +264,9 @@ def strange(body, question):
     """The figures in a drawing that its question does not give, to check by hand."""
     lines = [line for line in body.split("\n") if not line.startswith("text:")]
     if "timeline" in body:
-        lines = [re.sub(r"^- (?:(?:span|year) (?:[a-z]+ )?)?[-\d.]+(?= )", "- ", line) for line in lines]
+        lines = [re.sub(r"^- (?:(?:span|year) (?:[a-z]+ |row=\d+ )*)?[-\d.]+(?= )", "- ", line) for line in lines]
     text = "\n".join(lines)
-    text = re.sub(r"\b(?:w|h|min|max|pad|branch|step|size|across|gone|closed|count)=\S+", "", text)
+    text = re.sub(r"\b(?:w|h|row|min|max|pad|branch|step|size|across|gone|closed|count)=\S+", "", text)
     text = re.sub(r"timeline [-\d.]+|!\[[^\]]*\]|columns start at \S+|\[left \d+\]", "", text)
     return sorted(numbers(text) - numbers(question) - set(map(float, range(13))))
 

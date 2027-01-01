@@ -93,6 +93,16 @@ Grizzly Inc.'s accounts payable were \$60,000 at January 1, Year 2. For Year 2, 
 
 Each rollforward line comes from its own source, and a journal total is split into the parts that touch the account: \$60,000 + \$400,000 - \$380,000 - \$5,000 = \$75,000. Grizzly then compares the \$75,000 with the ledger. If the two differ, the difference is where the investigation starts, not a figure to plug.
 
+```drawing
+id: FIG-FAR-01201
+# Not all of the $450,000 went to suppliers
+text: A bar. Cash disbursements journal: $450,000: $380,000 (paid on account: comes off payables) and $70,000 (payroll, equipment). After $5,000 of returns too, payables end at $75,000.
+stack max=450000 Cash disbursements journal: $450,000
+- green 380000 $380,000 ;; Paid on account: comes off payables
+- gray 70000 $70,000 ;; Payroll, equipment
+small After $5,000 of returns too, payables end at $75,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00903">
@@ -116,6 +126,17 @@ Cost of goods sold per the perpetual records was \$600,000, and sales were \$850
   > This adds the \$6,000 increase in payables to purchases. Payables grew because Kodiak paid less than it bought, so payments are \$6,000 less than purchases.
 
 Two rollforwards share a line. The inventory rollforward solves for purchases: \$84,000 + purchases - \$600,000 = \$96,000, so purchases are \$612,000. Purchases are the increase line in the payables rollforward: \$40,000 + \$612,000 - payments = \$46,000, so payments are \$606,000. Sales are not needed.
+
+```drawing
+id: FIG-FAR-01202
+# Purchases are the line that the two accounts share
+text: A table. January 1, Inventory: $84,000; Payables: $40,000. Purchases, Inventory: 612,000; Payables: 612,000. Sold, or paid, Inventory: (600,000); Payables: (606,000). December 31, Inventory: $96,000; Payables: $46,000.
+table | Inventory | Payables
+- January 1 | $84,000 | $40,000
+- Purchases | __612,000__ | __612,000__
+- Sold, or paid | (600,000) | (606,000)
+- (total) December 31 | $96,000 | $46,000
+```
 
 </MultipleChoice>
 
@@ -172,6 +193,28 @@ What amount should Panda report as accounts receivable, before the allowance for
 
 Correct each half for its own errors. The ledger is wrong on the payment and the credit memo, so it needs entries: debit sales revenue \$2,100 and sales returns and allowances \$1,500, and credit accounts receivable \$3,600, which brings it to \$84,000. The subledger is wrong on the duplicate, which is deleted there, bringing it to \$84,000 too.
 
+```drawing
+id: FIG-FAR-01203
+# Both records are too high, by different amounts
+text: A running total: Ledger, $87,600; customer payment, minus $2,100; credit memo, minus $1,500; correct balance, $84,000; invoice entered twice, plus $900; subledger, $84,900.
+bridge h=360 min=83000 $
+- (start) Ledger | 87600
+- Customer // payment | -2100
+- Credit // memo | -1500
+- (total) Correct // balance | 84000
+- Invoice // entered twice | +900
+- (total) Subledger | 84900
+small The columns start at $83,000.
+[phone]
+table | Amount
+- Ledger | $87,600
+- Customer payment | (2,100)
+- Credit memo | (1,500)
+- (total) Correct balance | $84,000
+- Invoice entered twice | 900
+- (total) Subledger | $84,900
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00905">
@@ -188,6 +231,17 @@ Cub Co. reconciles its receivables subledger to the general ledger control accou
   > The same transaction is in both records, in the same wrong period, so they agree. Only a cutoff test against shipping records would show that the sale belongs in January.
 
 A reconciliation finds differences between the two records it compares. An error made the same way in both, such as a transaction recorded in the wrong period or left out of both, leaves them in agreement. That is why agreement is not proof, and why each reconciliation is paired with evidence from outside the books.
+
+```drawing
+id: FIG-FAR-01204
+# Both records are wrong together, so they agree
+text: A timeline. The sale is recorded: In the ledger and the subledger. The goods ship: Only now is it a sale.
+timeline 0..8 pad=0
+- year gray 0..4 December
+- year gray 4..8 January
+- 2 w=640 The sale is recorded ;; In the ledger and the subledger
+- 6 w=560 The goods ship ;; __=yellow Only now is it a sale__
+```
 
 </MultipleChoice>
 
@@ -241,6 +295,16 @@ During its December 31, Year 2, reconciliations, Polar Co. traces four differenc
 
 Classify each difference before deciding on a response. Errors in the general ledger, and timing differences where the ledger's cutoff is wrong, need ledger entries. Errors in the subledger or in an outside record, and timing differences where both records are right, do not.
 
+```drawing
+id: FIG-FAR-01205
+# Only a mistake in the ledger needs a ledger entry
+text: Questions in order. Is one of Polar's own records wrong? If no: Deposit in transit, customer's late memo. Is it the ledger that is wrong? If no: Invoice keyed twice in the subledger. At the end: December 31 sale: make an entry.
+fork
+- Is one of Polar's own records wrong? | No > Deposit in transit, customer's late memo
+- Is it the ledger that is wrong? | No > Invoice keyed twice in the subledger
+- (end) December 31 sale: make an entry
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00907">
@@ -262,6 +326,15 @@ The register is corrected first, by adding the \$30,000 of installation cost. Th
 Dec 31, Year 2
 Dr. Depreciation expense[x] 1,500
     Cr. Accumulated depreciation[ca] 1,500
+```
+
+```drawing
+id: FIG-FAR-01206
+# The cost is in the ledger, but not all its depreciation
+text: A bar. The machine in the ledger: $120,000: $90,000 (in the register: $4,500 taken) and $30,000 (left out: $1,500 to add).
+stack max=120000 The machine in the ledger: $120,000
+- gray 90000 $90,000 ;; In the register: $4,500 taken
+- green 30000 $30,000 ;; Left out: $1,500 to add
 ```
 
 </MultipleChoice>
@@ -311,6 +384,23 @@ Bear Co.'s December 31, Year 2, bank reconciliation leaves the adjusted balance 
 
 Work out what each error does to each side. Only the transposed check makes the book side \$360 too high: \$4,840 - \$4,480 = \$360, which is 9 × \$40. The reversed transposition and the omitted check run in the opposite direction, and the sign error on the deposit in transit produces a difference of twice the item.
 
+```drawing
+id: FIG-FAR-01207
+# Only one error puts the books $360 too high
+text: A table. Check recorded as $4,480, Higher side: Books; By: $360. Check recorded as $4,840, Higher side: Bank; By: 360. Deposit subtracted, Higher side: Books; By: 720. Check left off the list, Higher side: Bank; By: 360.
+table The error | Higher side | By
+- Check recorded as $4,480 | __Books__ | $360
+- Check recorded as $4,840 | Bank | 360
+- Deposit subtracted | Books | 720
+- Check left off the list | Bank | 360
+[phone]
+table The error | Higher | By
+- Check, as $4,480 | __Books__ | $360
+- Check, as $4,840 | Bank | 360
+- Deposit subtracted | Books | 720
+- Check left off | Bank | 360
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00909">
@@ -327,6 +417,17 @@ After investigation, Polar Co. still cannot explain the following differences in
   > A small net figure can hide large errors running in both directions. Each item-level difference needs to be explained, not netted and written off.
 
 Size is not the only test. Before writing off a residual, Polar considers whether it involves cash, whether it recurs or grows, and whether it hides larger offsetting errors. Only the payables difference passes all three tests, so it is the one a supervisor could approve writing off.
+
+```drawing
+id: FIG-FAR-01208
+# A small difference has three tests to pass
+text: Questions in order. Could it be missing cash? If yes: $450 cash shortage. Does it keep coming back or growing? If yes: $300 in receivables. Does it hide larger errors? If yes: $90 in inventory. At the end: $120 in payables: may be written off.
+fork
+- Could it be missing cash? | Yes > $450 cash shortage
+- Does it keep coming back or growing? | Yes > $300 in receivables
+- Does it hide larger errors? | Yes > $90 in inventory
+- (end) $120 in payables: may be written off
+```
 
 </MultipleChoice>
 
@@ -380,6 +481,18 @@ Panda Industries' November 30, Year 2, bank reconciliation listed deposits in tr
 
 Roll the list forward: beginning deposits in transit, plus receipts per books, less Panda's own deposits credited by the bank, \$5,000 + \$90,000 - \$86,800 = \$8,200. The service charge and the NSF check are charges to the account, not deposits, so they belong in the disbursements column.
 
+```drawing
+id: FIG-FAR-01209
+# The list of deposits in transit rolls like an account
+text: A T account of Deposits in transit: debit side, November 30, $5,000; debit side, December receipts, $90,000; credit side, Credited by the bank, $86,800; debit side, December 31, $8,200. The bank's $88,000 of deposits includes $1,200 that is not Panda's.
+tacct Deposits in transit
+- left November 30 | 5,000
+- left December receipts | 90,000
+- right Credited by the bank | 86,800
+- left (total) December 31 | 8,200
+small The bank's $88,000 of deposits includes $1,200 that is not Panda's.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00911">
@@ -396,6 +509,23 @@ In Polar Co.'s proof of cash for December, Year 2, the beginning balance and rec
   > This would throw off the receipts column and the ending balance column. The disbursements column would reconcile.
 
 Each column of a proof of cash reconciles on its own, so the columns that fail show where the error arose. An error in December's disbursements misstates the disbursements column and, because the ending balance is the beginning balance plus receipts less disbursements, the ending balance column by the same \$450. The beginning balance and receipts columns are unaffected.
+
+```drawing
+id: FIG-FAR-01210
+# Each error puts off two columns of the proof
+text: A table. December check: Disbursements and ending. December receipt: Receipts and ending. November receipt: Beginning and ending. November check left off the list: Beginning and disbursements.
+table The error | The two columns that fail
+- December check | __Disbursements and ending__
+- December receipt | Receipts and ending
+- November receipt | Beginning and ending
+- November check left off the list | Beginning and disbursements
+[phone]
+table The error | Columns that fail
+- December check | __Disbursements, ending__
+- December receipt | Receipts, ending
+- November receipt | Beginning, ending
+- November check left off | Beginning, // disbursements
+```
 
 </MultipleChoice>
 
@@ -497,6 +627,17 @@ Kodiak Partners is preparing a proof of cash for December, Year 2, that starts f
 
 A new item of the month changes one of the month's flows and the ending balance. December's outstanding checks are payments that the books have and the bank's total does not, so Kodiak adds \$6,400 to disbursements. The ending balance is the beginning balance plus receipts less disbursements, so the same \$6,400 comes off the ending balance.
 
+```drawing
+id: FIG-FAR-01211
+# When more is paid out, less is left
+text: A table. Beginning balance: None. Receipts: None. Disbursements: Add $6,400. Ending balance: Subtract $6,400.
+table The bank's amount | Change
+- Beginning balance | None
+- Receipts | None
+- Disbursements | __Add $6,400__
+- Ending balance | __Subtract $6,400__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01583">
@@ -513,6 +654,18 @@ In October, Year 2, Bear Co. mailed a \$900 check that its bank has still not pa
   > The check is subtracted from both balances. Its two effects on disbursements, \$900 less as one of November's checks and \$900 more as one of December's, cancel.
 
 An item from an earlier month that is still open changes the beginning and ending balances and neither of the month's flows. The bank did not pay the check in December, and Bear did not write it in December, so December's disbursements are right without it. Both balances per bank are \$900 too high, because the bank still holds money that Bear has already paid out in its books.
+
+```drawing
+id: FIG-FAR-01212
+# The check is open at both ends of December
+text: A timeline. October: Bear mails $900. November 30: Bank $900 too high. December 31: Bank $900 too high. A period: Not paid. A period: Still not paid.
+timeline 0..3 pad=60
+- 0.35 w=360 October ;; Bear mails $900
+- 2 w=440 November 30 ;; Bank $900 too high
+- 3 w=440 December 31 ;; Bank $900 too high
+- span gray 0.35..2 Not paid
+- span green 2..3 Still not paid
+```
 
 </MultipleChoice>
 
@@ -605,6 +758,26 @@ Polar Co.'s bank statement for December, Year 2, shows total disbursements of \$
 
 Start with what the bank paid and make it December's payments. Take out the \$9,000 of checks that belong to November, add the \$12,000 of December checks that the bank has not paid, and take out the \$1,500 that was never Polar's: \$89,500. Polar's books reach the same amount once the \$200 service charge is added to their disbursements.
 
+```drawing
+id: FIG-FAR-01213
+# From what the bank paid to what December's payments were
+text: A running total: Bank statement, $88,000; November's checks, minus $9,000; December's checks, plus $12,000; another company's, minus $1,500; corrected, $89,500.
+bridge h=360 min=70000 $
+- (start) Bank // statement | 88000
+- November's // checks | -9000
+- December's // checks | +12000
+- Another // company's | -1500
+- (total) Corrected | 89500
+small The columns start at $70,000.
+[phone]
+table | Amount
+- Bank statement | $88,000
+- November's checks | (9,000)
+- December's checks | 12,000
+- Another company's | (1,500)
+- (total) Corrected | $89,500
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01585">
@@ -626,6 +799,16 @@ In the operating account's proof of cash, the transfer is added to the books' di
 Dec 31, Year 2
 Dr. Cash, payroll account[a] 20,000
     Cr. Cash, operating account[a] 20,000
+```
+
+```drawing
+id: FIG-FAR-01214
+# The cash moved, and none of it left Grizzly
+text: Bars to compare. Operating account: paid out: - $20,000 (disbursements go up). Payroll account: taken in: + $20,000 (receipts go up).
+stack max=20000 Operating account: paid out
+- (hatch) 20000 - $20,000 ;; Disbursements go up
+stack max=20000 Payroll account: taken in
+- green 20000 + $20,000 ;; Receipts go up
 ```
 
 </MultipleChoice>
@@ -665,6 +848,18 @@ Panda Industries' bank reconciliation at December 31, Year 2, has no unexplained
 
 A bank reconciliation compares two balances on one date, so it cannot see money that left and came back between dates. A proof of cash also compares the month's receipts and disbursements, and both would be off by the same amount. Like any reconciliation, it cannot find what is in neither record.
 
+```drawing
+id: FIG-FAR-01215
+# The balance at each end never shows the gap
+text: A timeline. December 1: Balances agree. Cash taken. Cash put back. December 31: Balances agree. A period: Missing, with no record.
+timeline 0..10 pad=60
+- 0 w=380 December 1 ;; Balances agree
+- 3 w=340 Cash taken
+- 7 w=340 Cash put back
+- 10 w=380 December 31 ;; Balances agree
+- span green 3..7 Missing, with no record
+```
+
 </MultipleChoice>
 
 ### Reconciling Intercompany Balances {/* #reconciling-intercompany-balances */}
@@ -691,6 +886,26 @@ At December 31, Year 2, Grizzly Inc. shows a \$120,000 receivable from its 80%-o
   > This takes Grizzly's receivable as recorded. The \$15,000 Cub sent on December 30 is cash in transit; it belongs in consolidated cash, not in a receivable from Cub.
 
 Bring both records to the same cutoff before eliminating. Grizzly records the cash in transit: \$120,000 - \$15,000 = \$105,000. Cub records the goods it owned at year-end and the payable for them: \$96,000 + \$9,000 = \$105,000. The agreed \$105,000 is eliminated in full; the noncontrolling interest does not change how much of an intercompany balance is eliminated.
+
+```drawing
+id: FIG-FAR-01216
+# The right balance lies between the two records
+text: A running total: Grizzly shows, $120,000; cash in the mail, minus $15,000; eliminated, $105,000; goods on the way, minus $9,000; Cub Co. shows, $96,000.
+bridge h=360 min=85000 $
+- (start) Grizzly // shows | 120000
+- Cash in // the mail | -15000
+- (total) Eliminated | 105000
+- Goods on // the way | -9000
+- (total) Cub Co. // shows | 96000
+small The columns start at $85,000.
+[phone]
+table | Amount
+- Grizzly shows | $120,000
+- Cash in the mail | (15,000)
+- (total) Eliminated | $105,000
+- Goods on the way | (9,000)
+- (total) Cub Co. shows | $96,000
+```
 
 </MultipleChoice>
 
@@ -781,6 +996,25 @@ Bear Co.'s November 30, Year 2, list of outstanding checks totaled \$9,600 but i
 
 Roll the list forward: outstanding checks at the start of the month, plus checks written, less Bear's own checks paid by the bank. Correcting November's list to \$8,400 and removing the bank's error gives \$8,400 + \$64,000 - \$60,800 = \$11,600. Each check on the list is compared with the checks paid on the statements; otherwise a check that cleared long ago stays on the list and hides a difference.
 
+```drawing
+id: FIG-FAR-01217
+# The list of outstanding checks rolls like an account
+text: A running total: November list, $9,600; cleared in November, minus $1,200; written in December, plus $64,000; Bear's checks paid, minus $60,800; December list, $11,600.
+bridge h=380 $
+- (start) November // list | 9600
+- Cleared in // November | -1200
+- Written in // December | +64000
+- Bear's checks // paid | -60800
+- (total) December // list | 11600
+[phone]
+table | Amount
+- November list | $9,600
+- Cleared in November | (1,200)
+- Written in December | 64,000
+- Bear's checks paid | (60,800)
+- (total) December list | $11,600
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00914">
@@ -802,6 +1036,15 @@ The check cleared at its correct amount, so the bank is right and the error is i
 Nov 30, Year 2
 Dr. Accounts payable[l] 90
     Cr. Cash[a] 90
+```
+
+```drawing
+id: FIG-FAR-01218
+# The last $90 of the payment is not in the books
+text: A bar. Check 3112, as the bank paid it: $1,870: $1,780 (recorded) and $90 (still to record).
+stack max=1870 Check 3112, as the bank paid it: $1,870
+- gray 1780 $1,780 ;; Recorded
+- green 90 $90 ;; Still to record
 ```
 
 </MultipleChoice>
@@ -865,6 +1108,27 @@ Dr. Bank service charge expense[x] 35
     Cr. Note receivable[a] 2,000
 ```
 
+```drawing
+id: FIG-FAR-01219
+# Only three items change the bank's side
+text: A running total: Balance per bank, $41,200; deposit in transit, plus $3,600; outstanding checks, minus $5,300; bank error, plus $400; cash, $39,900. Check 501 has cleared, so it is not outstanding.
+bridge h=360 min=35000 $
+- (start) Balance // per bank | 41200
+- Deposit in // transit | +3600
+- Outstanding // checks | -5300
+- Bank // error | +400
+- (total) Cash | 39900
+small The columns start at $35,000. Check 501 has cleared, so it is not outstanding.
+[phone]
+table | Amount
+- Balance per bank | $41,200
+- Deposit in transit | 3,600
+- Outstanding checks | (5,300)
+- Bank error | 400
+- (total) Cash | $39,900
+small Check 501 has cleared, so it is not outstanding.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00916">
@@ -904,6 +1168,27 @@ Dr. Bank service charge expense[x] 60
     Cr. Accounts receivable[a] 180
 ```
 
+```drawing
+id: FIG-FAR-01220
+# Only five items reach Grizzly's ledger
+text: A running total: Note and interest, $3,090; account interest, plus $150; receipt error, plus $180; service charge, minus $60; returned check, minus $2,300; net increase, $1,060.
+bridge h=360 $
+- (start) Note and // interest | 3090
+- Account // interest | +150
+- Receipt // error | +180
+- Service // charge | -60
+- Returned // check | -2300
+- (total) Net // increase | 1060
+[phone]
+table | Amount
+- Note and interest | $3,090
+- Account interest | 150
+- Receipt error | 180
+- Service charge | (60)
+- Returned check | (2,300)
+- (total) Net increase | $1,060
+```
+
 </MultipleChoice>
 
 ### Certified and Stale Checks {/* #certified-and-stale-checks */}
@@ -939,6 +1224,15 @@ Polar Co.'s bank statement shows a balance of \$84,600 at December 31, Year 2. P
 
 As far as the bank balance is concerned, a certified check is paid on the day it is certified. Only the other \$8,300 of checks are outstanding, so the adjusted balance per bank is \$84,600 + \$5,200 - \$8,300 = \$81,500. The \$40 service charge is a book-side item: Polar records it, and its adjusted balance per books should then reach the same \$81,500.
 
+```drawing
+id: FIG-FAR-01221
+# The certified check is no longer outstanding
+text: A bar. Checks not yet paid: $12,300: $8,300 (outstanding: comes off the $84,600) and $4,000 (certified: already off it).
+stack max=12300 Checks not yet paid: $12,300
+- green 8300 $8,300 ;; Outstanding: comes off the $84,600
+- (hatch) 4000 $4,000 ;; Certified: already off it
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00918">
@@ -955,6 +1249,18 @@ In February, Year 1, Bear Co. wrote a \$2,600 check to pay a recorded account pa
   > Voiding reverses the payment: the cash returns to the books, and Bear again owes the \$2,600, to the supplier's owners or, if they are never found, to the state.
 
 A stale check comes off the outstanding list when it is voided, and the book balance rises by the same \$2,600, so both sides of the reconciliation move together. The obligation remains. Bear carries the liability until it pays the supplier's owners or remits the amount to the state under its unclaimed property law, and either payment settles it.
+
+```drawing
+id: FIG-FAR-01222
+# Voiding the check brings the debt back
+text: A timeline. February, Year 1: Bear writes the check. December 31, Year 2: Check voided. After three years: The state is paid. A period: No debt in the books. A period: Bear owes $2,600.
+timeline 0..40 pad=60
+- 2 w=460 February, Year 1 ;; Bear writes the check
+- 24 w=460 December 31, Year 2 ;; Check voided
+- 38 w=440 After three years ;; The state is paid
+- span gray 2..24 No debt in the books
+- span green 24..38 Bear owes $2,600
+```
 
 </MultipleChoice>
 
@@ -1013,6 +1319,16 @@ On December 30, Year 2, Grizzly Inc. recorded a \$25,000 check drawn on First Be
   > This treats the transfer as a deposit in transit in the account it came from. It is a deposit only in the receiving account; in the paying account it is an outstanding check.
 
 Each side of a transfer appears in the reconciliation of its own account. Grizzly recorded the disbursement from First Bear on December 30, and the bank paid it in January, so it is an outstanding check: \$140,000 + \$6,000 - \$18,000 - \$25,000 = \$103,000. At Cub Savings, which credited the deposit on December 31, the transfer is not a reconciling item at all. Grizzly's total cash counts the \$25,000 once, in Cub Savings.
+
+```drawing
+id: FIG-FAR-01223
+# First Bear still holds $25,000 that Grizzly has moved
+text: A bar. First Bear's balance and the deposit in transit: $146,000: $103,000 (Grizzly's cash in First Bear), $25,000 (the transfer) and $18,000 (other checks).
+stack max=146000 First Bear's balance and the deposit in transit: $146,000
+- green 103000 $103,000 ;; Grizzly's cash in First Bear
+- dark 25000 $25,000 ;; The transfer
+- gray 18000 $18,000 ;; Other checks
+```
 
 </MultipleChoice>
 
@@ -1081,6 +1397,23 @@ By what net amount is the total cash in Bear's books overstated at December 31, 
   > This also counts the \$15,000 transfer because the banks processed it in January. Bear recorded both sides on December 31, so its total cash is right.
 
 Compare the two dates in the books. Both sides of the \$15,000 transfer are in December, so total cash is right, and the banks' January dates only make it a reconciling item in each account. The \$10,000 came in before year-end and went out after it, so it is counted twice. The \$7,000 went out before year-end and came in after it, so it is not counted at all. Bear corrects the late side of each: the payment of the \$10,000 and the receipt of the \$7,000.
+
+```drawing
+id: FIG-FAR-01224
+# Once, twice, or not at all
+text: A table. $15,000, In December's books: In and out: once; Cash is off by: $0. 10,000, In December's books: In only: twice; Cash is off by: 10,000. 7,000, In December's books: Out only: not at all; Cash is off by: (7,000). Overstated, Cash is off by: $3,000.
+table The transfer | In December's books | Cash is off by
+- $15,000 | In and out: once | $0
+- 10,000 | In only: twice | 10,000
+- 7,000 | Out only: not at all | (7,000)
+- (total) Overstated | | __$3,000__
+[phone]
+table Transfer | Counted | Off by
+- $15,000 | Once | $0
+- 10,000 | Twice | 10,000
+- 7,000 | Not at all | (7,000)
+- (total) Too high | | __$3,000__
+```
 
 </MultipleChoice>
 
@@ -1154,6 +1487,18 @@ At December 31, Year 2, Polar Co.'s receivables control account shows \$318,000.
   > Both records are right as of their own dates, so neither needs an entry. The aging is rerun as of December 31 to complete the reconciliation and because the allowance is computed on it.
 
 This is a report-date difference: the ledger is as of December 31, and the aging as of January 4. Rerun as of December 31, the aging should total \$318,000 and agree with the ledger, and the \$7,000 of balances that were open at year-end return to their aging buckets, where the allowance for credit losses is computed on them.
+
+```drawing
+id: FIG-FAR-01225
+# The aging was run four days too late
+text: A timeline. December 31: The ledger: $318,000. January 4: The aging: $311,000. A period: Customers pay $7,000.
+timeline 0..8 pad=0
+- year gray 0..3 Year 2
+- year gray 3..8 Year 3
+- 2.4 w=480 December 31 ;; The ledger: $318,000
+- 6.4 w=480 January 4 ;; The aging: $311,000
+- span green 2.4..6.4 Customers pay $7,000
+```
 
 </MultipleChoice>
 
@@ -1249,6 +1594,18 @@ Polar Co.'s allowance for credit losses had a credit balance of \$14,000 at Janu
 
 The allowance rolls forward like any account: beginning balance + credit loss expense + recoveries reinstated - write-offs = ending balance. \$14,000 + \$21,000 + \$1,500 - write-offs = \$18,000, so write-offs are \$18,500. The change in gross receivables is not needed.
 
+```drawing
+id: FIG-FAR-01226
+# Write-offs are the one line left to find
+text: A T account of Allowance for credit losses: debit side, Write-offs, $18,500; credit side, January 1, $14,000; credit side, Expense, $21,000; credit side, Recoveries, $1,500; credit side, December 31, $18,000.
+tacct Allowance for credit losses
+- left __Write-offs__ | __18,500__
+- right January 1 | 14,000
+- right Expense | 21,000
+- right Recoveries | 1,500
+- right (total) December 31 | 18,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00923">
@@ -1265,6 +1622,15 @@ Polar Co. relieves its perpetual inventory when it records an invoice. On Decemb
   > Gross profit is understated by \$4,000 (\$10,000 of revenue less \$6,000 of cost), and inventory is overstated by the \$6,000 of goods that belonged to the customer at year-end.
 
 Under FOB shipping point terms, control passes when the goods ship, so the sale belongs in Year 2. Leaving it out understates revenue by \$10,000, cost of goods sold by \$6,000, and gross profit by \$4,000. Because Polar relieves inventory only when it records the invoice, its December 31 inventory still includes \$6,000 of goods it no longer owns, and receivables are understated by \$10,000.
+
+```drawing
+id: FIG-FAR-01227
+# One missed sale, in two parts
+text: A bar. The $10,000 sale left out of Year 2: $6,000 (cost: still counted in inventory) and $4,000 (gross profit: missing).
+stack max=10000 The $10,000 sale left out of Year 2
+- gray 6000 $6,000 ;; Cost: still counted in inventory
+- green 4000 $4,000 ;; Gross profit: missing
+```
 
 </MultipleChoice>
 
@@ -1348,6 +1714,16 @@ Dr. Credit loss expense[x] 12,000
     Cr. Allowance for credit losses[ca] 12,000
 ```
 
+```drawing
+id: FIG-FAR-01228
+# The expense has a $1,000 hole to fill as well
+text: A bar. Credit loss expense: $12,000: $11,000 (the allowance that the corrected aging needs) and $1,000 (debit balance). Write-offs of $12,000 were more than the $9,000 and the $2,000.
+stack max=12000 Credit loss expense: $12,000
+- green 11000 $11,000 ;; The allowance that the corrected aging needs
+- dark 1000 $1,000 ;; Debit balance
+small Write-offs of $12,000 were more than the $9,000 and the $2,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00925">
@@ -1372,6 +1748,30 @@ Panda's expected credit loss rate is 2% of gross receivables. What amount should
   > This leaves the unsupported \$8,000 entry in receivables. An entry with no invoice behind it is reversed; it is not a receivable.
 
 Correct the gross balance first, then compute the allowance on it. Receivables fall by the unposted credit memo and the unsupported entry and rise by the December 30 sale: \$412,000 - \$5,000 - \$8,000 + \$21,000 = \$420,000. The required allowance is \$8,400, so net receivables are \$411,600.
+
+```drawing
+id: FIG-FAR-01229
+# Correct the receivables, and then take the 2%
+text: A running total: Ledger, $412,000; credit memo, minus $5,000; manual entry, minus $8,000; December sale, plus $21,000; gross, $420,000; allowance at 2%, minus $8,400; net, $411,600.
+bridge h=380 min=390000 $
+- (start) Ledger | 412000
+- Credit // memo | -5000
+- Manual // entry | -8000
+- December // sale | +21000
+- (total) Gross | 420000
+- Allowance // at 2% | -8400
+- (total) Net | 411600
+small The columns start at $390,000.
+[phone]
+table | Amount
+- Ledger | $412,000
+- Credit memo | (5,000)
+- Manual entry | (8,000)
+- December sale | 21,000
+- (total) Gross | $420,000
+- Allowance at 2% | (8,400)
+- (total) Net | $411,600
+```
 
 </MultipleChoice>
 
@@ -1420,6 +1820,17 @@ Dr. Notes receivable[a] 30,000
     Cr. Accounts receivable[a] 30,000
 ```
 
+```drawing
+id: FIG-FAR-01230
+# Not everything that left receivables was collected
+text: A bar. January 1 balance and credit sales: $1,540,000: $1,218,000 (collected), $265,000 (still owed) and $57,000 (no cash). No cash came from the $30,000 note, the $18,000 of credit memos, or the $9,000 written off.
+stack max=1540000 January 1 balance and credit sales: $1,540,000
+- green 1218000 $1,218,000 ;; Collected
+- gray 265000 $265,000 ;; Still owed
+- dark 57000 $57,000 ;; No cash
+small No cash came from the $30,000 note, the $18,000 of credit memos, or the $9,000 written off.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00927">
@@ -1443,6 +1854,16 @@ Dr. Cash[a] 52,200
 Dr. Due from factor[a] 6,000
 Dr. Loss on sale of receivables[lo] 1,800
     Cr. Accounts receivable[a] 60,000
+```
+
+```drawing
+id: FIG-FAR-01231
+# Sold receivables leave, and pledged ones stay
+text: A bar. Before the two deals: $340,000: $200,000 (in neither deal), $80,000 (pledged: still counted) and $60,000 (sold: gone).
+stack max=340000 Before the two deals: $340,000
+- gray 200000 $200,000 ;; In neither deal
+- green 80000 $80,000 ;; Pledged: still counted
+- (hatch) 60000 $60,000 ;; Sold: gone
 ```
 
 </MultipleChoice>
@@ -1474,6 +1895,18 @@ Polar Co. shipped goods to a customer FOB shipping point on December 31, Year 2,
   > The allowance is computed on the receivables that were recorded. Recomputing it does not test whether every sale was recorded.
 
 A reconciliation cannot find what is in neither record. Cutoff errors like this one are found by comparing records from outside the books, such as shipping logs, with the sales recorded around year-end.
+
+```drawing
+id: FIG-FAR-01232
+# In December, only the shipping log has the sale
+text: A timeline. December 31: The shipping log. January 5: The subledger and the ledger. A period: Missing from both records.
+timeline 0..8 pad=0
+- year gray 0..3 Year 2
+- year gray 3..8 Year 3
+- 2.2 w=480 December 31 ;; __The shipping log__
+- 6.6 w=560 January 5 ;; The subledger and the ledger
+- span gray 2.2..6.6 Missing from both records
+```
 
 </MultipleChoice>
 
@@ -1516,6 +1949,21 @@ In Polar Co.'s Year 2 rollforward of trade receivables, every line comes from it
   > Total cash receipts include cash sales and other receipts that never touched receivables, so being smaller than the total does not show that a solved figure is right.
 
 Each rollforward line comes from its own source. Polar should take collections on account from the cash receipts journal, separated from cash sales and other receipts, and include any recoveries reinstated. The rollforward then produces an ending balance that can be compared with the ledger, and a difference is where the investigation starts.
+
+```drawing
+id: FIG-FAR-01233
+# A solved line agrees with any ledger balance
+text: A table. Right, The solved collections are: Right; The two agree: Always. Too high, The solved collections are: Too low; The two agree: Always. Too low, The solved collections are: Too high; The two agree: Always.
+table If the ledger is | The solved collections are | The two agree
+- Right | Right | __Always__
+- Too high | Too low | __Always__
+- Too low | Too high | __Always__
+[phone]
+table Ledger | Collections | Agree
+- Right | Right | __Always__
+- Too high | Too low | __Always__
+- Too low | Too high | __Always__
+```
 
 </MultipleChoice>
 
@@ -1562,6 +2010,15 @@ At December 31, Year 2, Polar Co.'s receivables control account exceeds its cust
 
 Work out what each error does to each record. Posting an \$850 credit memo as a debit raises the ledger by \$850 when it should have lowered it by \$850, a difference of \$1,700. A difference of twice an item points to a sign error; the other errors run the other way or produce a difference of \$850.
 
+```drawing
+id: FIG-FAR-01234
+# The memo went up when it should have come down
+text: A bar. The ledger's extra $1,700: $850 (should have come off) and $850 (was added instead).
+stack max=1700 The ledger's extra $1,700
+- gray 850 $850 ;; Should have come off
+- green 850 $850 ;; Was added instead
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00931">
@@ -1578,6 +2035,17 @@ At December 31, Year 2, Bear Co. shows a \$50,000 receivable from its wholly own
   > Polar received the services in December. Recording the fee in January puts its expense and payable in the wrong year, and the balances still disagree at December 31.
 
 Intercompany balances must agree before they are eliminated, and the company that has not caught up records the item in the right period. Polar records the December fee (debit management fee expense, credit payable to Bear), both balances become \$50,000, and the consolidation eliminates the receivable and payable in full, along with Bear's fee revenue and Polar's fee expense.
+
+```drawing
+id: FIG-FAR-01235
+# Polar has one more December bill to record
+text: Bars to compare. Bear's receivable: $50,000 (the fee is in it). Polar's payable: $44,000 (recorded) and $6,000 (the fee).
+stack max=50000 Bear's receivable
+- gray 50000 $50,000 ;; The fee is in it
+stack max=50000 Polar's payable
+- gray 44000 $44,000 ;; Recorded
+- green 6000 $6,000 ;; The fee
+```
 
 </MultipleChoice>
 
@@ -1610,6 +2078,18 @@ A check on which payment was stopped will never clear, so it comes off the outst
 Dec 31, Year 2
 Dr. Cash[a] 5,500
     Cr. Accounts payable[l] 5,500
+```
+
+```drawing
+id: FIG-FAR-01236
+# The two sides agreed because both had the same error
+text: Bars to compare. Cash per bank: $90,000: $84,500 (in the draft) and $5,500 (lost check, still on the list). Cash per books: $90,000: $84,500 (in the draft) and $5,500 (its void, never recorded).
+stack max=90000 Cash per bank: $90,000
+- gray 84500 $84,500 ;; In the draft
+- green 5500 $5,500 ;; Lost check, still on the list
+stack max=90000 Cash per books: $90,000
+- gray 84500 $84,500 ;; In the draft
+- green 5500 $5,500 ;; Its void, never recorded
 ```
 
 </MultipleChoice>
@@ -1650,6 +2130,23 @@ A recovery takes two entries: reinstate the account (debit receivables, credit t
 Dec 31, Year 2
 Dr. Accounts receivable[a] 1,400
     Cr. Allowance for credit losses[ca] 1,400
+```
+
+```drawing
+id: FIG-FAR-01237
+# The skipped step leaves receivables $1,400 short
+text: A table. Reinstate the account, Both steps: $1,400; Polar's one step: $0. Record the collection, Both steps: (1,400); Polar's one step: (1,400). Effect, Both steps: $0; Polar's one step: ($1,400). The allowance is $1,400 short too, and extra expense fills it.
+table Receivables | Both steps | Polar's one step
+- Reinstate the account | $1,400 | $0
+- Record the collection | (1,400) | (1,400)
+- (total) Effect | $0 | __=yellow ($1,400)__
+small The allowance is $1,400 short too, and extra expense fills it.
+[phone]
+table Receivables | Both steps | Polar
+- Reinstate | $1,400 | $0
+- Collect | (1,400) | (1,400)
+- (total) Effect | $0 | __=yellow ($1,400)__
+small The allowance is $1,400 short too, and extra expense fills it.
 ```
 
 </MultipleChoice>

@@ -27,6 +27,18 @@ Polar Co. has a noncancelable \$5,000,000 contract with a builder for a distribu
 
 A construction contract is recorded only as the builder performs. Polar has recorded \$1,800,000 of construction in progress for the work done, paid \$1,500,000 of it, and owes the other \$300,000, which is a liability. The rest of the contract, \$5,000,000 - \$1,800,000 = \$3,200,000, is unexecuted: neither party has performed it, so it is not recorded, and as a significant commitment to acquire plant it is disclosed. The note gives what remains under the contract, not the original \$5,000,000, because what has been performed is already on the books. The useful life does not affect either amount.
 
+```drawing
+id: FIG-FAR-01328
+# What the builder has not built stays off the books
+text: Bars to compare. The contract: $5,000,000: $1,800,000 (work done) and $3,200,000 (still to be done: in the notes). The work done: $1,500,000 (paid) and $300,000 (a liability).
+stack max=5000000 The contract: $5,000,000
+- gray 1800000 $1,800,000 ;; Work done
+- (hatch) 3200000 $3,200,000 ;; Still to be done: in the notes
+stack max=5000000 The work done
+- gray 1500000 $1,500,000 ;; Paid
+- green 300000 $300,000 ;; A liability
+```
+
 </MultipleChoice>
 
 ## Unconditional Purchase Obligations {/* #unconditional-purchase-obligations */}
@@ -55,6 +67,26 @@ The contract is noncancelable, was negotiated as part of Sun Bear's financing, a
 | **Total** | | **\$504,000** |
 
 The note gives the amount for each year as well as the total, and it discloses the amounts purchased under the obligation in each year presented: 5,000 × \$30 = \$150,000 for Year 1. No loss arises, because the \$34 market price is above every contract price.
+
+```drawing
+id: FIG-FAR-01329
+# Each year's minimum, at the price fixed for that year
+text: Columns. Year 1, bought: $150,000. Year 2: $120,000. Year 3: $128,000. Year 4: $128,000. Year 5: $128,000.
+columns h=320 $
+- gray Year 1, // bought | 150000
+- green Year 2 | 120000
+- green Year 3 | 128000
+- green Year 4 | 128000
+- green Year 5 | 128000
+[phone]
+table | Bought | Minimum
+- Year 1 | $150,000 |
+- Year 2 | | $120,000
+- Year 3 | | 128,000
+- Year 4 | | 128,000
+- Year 5 | | 128,000
+- (total) Fixed | | $504,000
+```
 
 </MultipleChoice>
 
@@ -94,6 +126,15 @@ Dr. Liability on purchase commitment[l] 30,000
 
 The gross margin on finished goods plays no part in measuring the loss.
 
+```drawing
+id: FIG-FAR-01330
+# Part of the price was already a loss in Year 1
+text: A bar. Cash paid at delivery: $200,000: $170,000 (inventory, at the market price) and $30,000 (Year 1 loss).
+stack max=200000 Cash paid at delivery: $200,000
+- green 170000 $170,000 ;; Inventory, at the market price
+- gray 30000 $30,000 ;; Year 1 loss
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01206">
@@ -110,6 +151,23 @@ At December 31, Year 1, Kodiak Corp. has four open commitments to buy raw materi
   > The commitment is firm and noncancelable, the market price has fallen below the contract price, and no sales contract protects it, so the loss is recognized now.
 
 Unexecuted commitments are normally not recorded. The exception is a firm, noncancelable purchase commitment whose market price has fallen below the contract price, when firm sales contracts do not protect the amounts to be realized: the buyer recognizes the expected loss and a liability in the current period. Only the noncancelable contract priced above the current market price meets every condition. A cancelable order is not firm, a contract priced below market produces no gain, and a decline that has not happened by December 31, Year 1, is not a Year 1 loss.
+
+```drawing
+id: FIG-FAR-01331
+# A loss needs both a firm order and a lower market
+text: A table. Cancelable, priced above market, Firm?: No; Market below it?: Yes; Loss: No. Priced below market, Firm?: Yes; Market below it?: No; Loss: No. Priced at market, Firm?: Yes; Market below it?: Not yet; Loss: No. Noncancelable, above market, Firm?: Yes; Market below it?: Yes; Loss: Yes.
+table Commitment | Firm? | Market below it? | Loss
+- Cancelable, priced above market | No | Yes | No
+- Priced below market | Yes | No | No
+- Priced at market | Yes | Not yet | No
+- Noncancelable, above market | Yes | Yes | __Yes__
+[phone]
+table Priced | Firm? | Market lower?
+- Above, cancelable | No | Yes
+- Below market | Yes | No
+- At market | Yes | Not yet
+- Above, firm | __Yes__ | __Yes__
+```
 
 </MultipleChoice>
 
@@ -139,6 +197,21 @@ What amounts should Panda report as its lease liability at December 31, Year 1, 
 
 Signing is not commencement. Until the lessor makes the warehouse available on March 1, Year 2, the lease is an unrecorded commitment, which Panda discloses if it creates significant rights and obligations. Everything is then measured as of the commencement date. With the implicit rate not readily determinable, Panda uses its incremental borrowing rate on March 1, Year 2, 7%, and because each payment comes at the end of a lease year, the ordinary annuity factor: \$60,000 × 3.387211 = \$203,233. The 6% rate at signing and the annuity due factors play no part.
 
+```drawing
+id: FIG-FAR-01332
+# The rate and the liability wait for the warehouse
+text: A table. November 1: signed, Panda's rate: 6%; Lease liability: None. December 31: year-end, Lease liability: None, disclosed. March 1: available, Panda's rate: 7%; Lease liability: $203,233.
+table Date | Panda's rate | Lease liability
+- November 1: signed | 6% | None
+- December 31: year-end | | None, disclosed
+- March 1: available | __7%__ | __$203,233__
+[phone]
+table Date | Rate | Liability
+- Signed | 6% | None
+- Year-end | | None
+- Available | __7%__ | __$203,233__
+```
+
 </MultipleChoice>
 
 ## Warranties {/* #warranties */}
@@ -159,6 +232,15 @@ In Year 1, Polar Co. sold 4,000 dishwashers for \$800 each with a one-year assur
   > This adds the \$70,000 of assurance-type repairs to the accrual. Those repairs are charged against the warranty liability set up at the sale, so expensing them too counts the cost twice.
 
 The assurance-type warranty is accrued when the dishwashers are sold: 4,000 × \$30 = \$120,000 of warranty expense, and the \$70,000 of repairs reduces the liability to \$50,000. The extended warranties are service-type warranties, sold separately: the \$200,000 received is unearned warranty revenue, recognized as revenue over each two-year coverage period, and the costs of serving them are expensed as incurred, \$18,000 in Year 1. Warranty expense is \$120,000 + \$18,000 = \$138,000. The \$800 selling price does not enter the computation.
+
+```drawing
+id: FIG-FAR-01333
+# One is expensed at the sale, and the other as repaired
+text: A bar. Warranty expense: $138,000: $120,000 (assurance: all expected repairs) and $18,000 (extended: as spent).
+stack max=138000 Warranty expense: $138,000
+- green 120000 $120,000 ;; Assurance: all expected repairs
+- gray 18000 $18,000 ;; Extended: // as spent
+```
 
 </MultipleChoice>
 
@@ -191,6 +273,17 @@ The accrual for Year 2 sales is 8,000 × 5% × \$150 = \$60,000. After \$30,000 
 
 The ending balance is the \$6,000 still expected on Year 1 sales plus the \$40,000 still expected on Year 2 sales (\$60,000 - \$20,000). The \$900 selling price is not used.
 
+```drawing
+id: FIG-FAR-01334
+# Fewer claims on Year 1's sales lower Year 2's expense
+text: Bars to compare. Year 2 sales: $60,000 (accrued). Left for Year 1 sales: $15,000: $6,000 (needed) and $9,000 (not needed: lowers the expense).
+stack max=60000 Year 2 sales
+- green 60000 $60,000 ;; Accrued
+stack max=60000 Left for Year 1 sales: $15,000
+- gray 6000 $6,000 ;; Needed
+- (hatch) 9000 $9,000 ;; Not needed: lowers the expense
+```
+
 </MultipleChoice>
 
 ## Service-Type Coverage Included in the Price {/* #service-type-coverage-included-in-the-price */}
@@ -211,6 +304,18 @@ On July 1, Year 1, Polar Co. sold 100 commercial ovens for \$4,800 each. The pri
   > This defers the plans' whole share of the price. Six of the 24 months of maintenance passed in Year 1, so a quarter of that share is earned.
 
 The maintenance goes beyond assuring that the oven works, so it is a separate performance obligation even though it is not priced separately. The standalone selling prices total \$5,000, so the \$4,800 price is allocated \$4,800 × 4,500/5,000 = \$4,320 to the oven, revenue at the sale, and \$4,800 × 500/5,000 = \$480 to the plan. For 100 ovens, the plans' share is \$48,000, earned over 24 months: \$12,000 in Year 1 and \$36,000 unearned at December 31, Year 1. The \$60 expected cost of the assurance warranty, \$6,000 in all, is accrued as warranty expense and a warranty liability, separate from the unearned service revenue.
+
+```drawing
+id: FIG-FAR-01335
+# The oven and the plan share the discount
+text: Bars to compare. Sold separately: $5,000: $4,500 (oven) and $500 (plan). Sold together: $4,800: $4,320 (oven, at the sale) and $480 (plan, over two years).
+stack max=5000 Sold separately: $5,000
+- gray 4500 $4,500 ;; Oven
+- green 500 $500 ;; Plan
+stack max=5000 Sold together: $4,800
+- gray 4320 $4,320 ;; Oven, at the sale
+- green 480 $480 ;; Plan, over two years
+```
 
 </MultipleChoice>
 
@@ -242,6 +347,17 @@ Premium expense belongs to the year of the sales that earn the premiums. Year 2 
 
 The balance is the 2,000 bowls still expected on Year 2 sales (12,000 - 10,000), at \$2 each. The \$4.50 price of a box is not used.
 
+```drawing
+id: FIG-FAR-01336
+# Bowls for Year 1 box tops are not Year 2's expense
+text: Bars to compare. For Year 2 sales: 12,000 bowls: 10,000 (sent) and 2,000 (still owed). For Year 1 sales: 4,000 (sent, and expensed in Year 1).
+stack max=12000 For Year 2 sales: 12,000 bowls
+- green 10000 10,000 ;; Sent
+- green 2000 2,000 ;; Still owed
+stack max=12000 For Year 1 sales
+- gray 4000 4,000 ;; Sent, and expensed in Year 1
+```
+
 </MultipleChoice>
 
 ## Cash Rebates {/* #cash-rebates */}
@@ -263,6 +379,24 @@ Polar Co. sells \$80 space heaters, each with a \$10 mail-in cash rebate that it
 
 A cash rebate is variable consideration. Polar expects 30,000 × 20% = 6,000 rebates on Year 2 sales, \$60,000, so their revenue is \$2,400,000 - \$60,000 = \$2,340,000. Polar also updates its estimate for Year 1 sales from 5,000 rebates (25,000 × 20%) to 5,800, and the \$8,000 increase reduces revenue in Year 2, the period of the change: \$2,340,000 - \$8,000 = \$2,332,000. The refund liability at December 31, Year 2, covers the rebates still expected: (5,800 + 6,000 - 3,000 - 5,000) × \$10 = \$38,000.
 
+```drawing
+id: FIG-FAR-01337
+# More rebates on Year 1's sales cut Year 2's revenue
+text: A running total: Gross sales, $2,400,000; rebates on Year 2 sales, minus $60,000; more rebates on Year 1 sales, minus $8,000; net sales, $2,332,000.
+bridge h=340 min=2200000 $
+- (start) Gross sales | 2400000
+- Rebates on // Year 2 sales | -60000
+- More rebates on // Year 1 sales | -8000
+- (total) Net sales | 2332000
+small The columns start at $2,200,000.
+[phone]
+table | Amount
+- Gross sales | $2,400,000
+- Rebates on Year 2 sales | (60,000)
+- More rebates on Year 1 sales | (8,000)
+- (total) Net sales | $2,332,000
+```
+
 </MultipleChoice>
 
 ## Reviewing Supporting Documentation {/* #reviewing-supporting-documentation */}
@@ -283,6 +417,20 @@ Bear Co.'s December 31, Year 1, financial statements will be issued on March 10,
   > The discharges happened before year-end, so the fine relates to a condition that existed at the balance sheet date, though the assessment came later.
 
 The first step in reviewing a document is to find the condition and its date. A condition that existed at the balance sheet date can be accrued even when the evidence arrives after year-end, as long as it arrives before the statements are issued, and a condition that arose after year-end cannot. The discharges took place in November, Year 1, so the fine assessed in February is a Year 1 loss. The injury, the fire, and the flood all happened after December 31, Year 1, so Bear leaves them out of the Year 1 amounts and discloses any that are material.
+
+```drawing
+id: FIG-FAR-01338
+# What counts is when it happened, not when Bear was told
+text: A timeline. November: The discharges. December 31: Year 1 ends. January: The injury, the flood. February: The fire. March 10: Statements are issued. A period: Losses of Year 1. A period: Only disclosed.
+timeline -2..3 pad=0
+- -1.5 w=400 November ;; The discharges
+- 0 w=400 December 31 ;; Year 1 ends
+- 0.5 ^ w=400 January ;; The injury, the flood
+- 1.5 w=400 February ;; The fire
+- 2.35 ^ w=400 March 10 ;; Statements are issued
+- span green -2..0 __Losses of Year 1__
+- span gray 0..2.35 Only disclosed
+```
 
 </MultipleChoice>
 
@@ -313,6 +461,15 @@ Dr. Environmental remediation expense[x] 650,000
 
 The note discloses a reasonably possible additional cost of up to \$150,000 (\$800,000 - \$650,000). The pollution exclusion rules out an insurance recovery.
 
+```drawing
+id: FIG-FAR-01339
+# Accrue the most likely cost, and disclose the rest
+text: A bar. The highest estimate: $800,000: $650,000 (most likely: accrued) and $150,000 (in the notes).
+stack max=800000 The highest estimate: $800,000
+- green 650000 $650,000 ;; Most likely: accrued
+- (hatch) 150000 $150,000 ;; In the notes
+```
+
 </MultipleChoice>
 
 ## Corrected Accruals and Note {/* #corrected-accruals-and-note */}
@@ -333,5 +490,22 @@ Kodiak Corp. is drafting the commitments and contingencies note for its December
   > An award under appeal is a gain contingency. The note describes it without implying that it will be collected.
 
 The commitments and contingencies note describes the matters that exist at year-end and gives what a reader needs to judge them: the range and reasonably possible excess for an accrued loss, the undiscounted remediation accrual, the remaining amount of capital commitments, the fixed portion of purchase obligations by year, and for a guarantee, its terms, the maximum potential future payments, any recourse, and the carrying amount of the liability, even when default is remote. A general business risk, such as next year's tariffs, is left out, and a gain contingency is described without implying it will be realized.
+
+```drawing
+id: FIG-FAR-01340
+# What the note says about each matter
+text: A table. Guarantee, default remote: The most Kodiak could pay. Cleanup, timing not fixed: The amount before discounting. Jury award under appeal: No promise that it will be collected. Possible tariffs: Nothing.
+table Matter | In the note
+- Guarantee, default remote | __The most Kodiak could pay__
+- Cleanup, timing not fixed | The amount before discounting
+- Jury award under appeal | No promise that it will be collected
+- Possible tariffs | Nothing
+[phone]
+table Matter | In the note
+- Guarantee | __The most Kodiak could pay__
+- Cleanup | Not discounted
+- Jury award | No promise of cash
+- Tariffs | Nothing
+```
 
 </MultipleChoice>

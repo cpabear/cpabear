@@ -36,6 +36,27 @@ What amount of the loss is allowed under the basis limitation for 2026?
 
 Stock basis is adjusted in a fixed order: increases, then distributions, then nondeductible expenses, then losses and deductions. Jordan's \$30,000 beginning basis rises to \$35,000 with the tax-exempt interest. The \$20,000 distribution does not exceed it, so it is tax-free and reduces basis to \$15,000, and the nondeductible expenses reduce it to \$11,000. The \$40,000 loss meets \$11,000 of basis, so \$11,000 is allowed and \$29,000 is suspended under §1366(d), with no debt basis to absorb it. The wages are compensation to Jordan and do not affect his basis.
 
+```drawing
+id: FIG-TCP-00717
+# The loss comes last, when $11,000 of basis is left
+text: A running total: Start of 2026, $30,000; tax-exempt interest, plus $5,000; distributions, minus $20,000; fines and penalties, minus $4,000; left for the loss, $11,000. Wages never touch basis.
+bridge h=360 $
+- (start) Start of 2026 | 30000
+- Tax-exempt // interest | +5000
+- Distributions | -20000
+- Fines and // penalties | -4000
+- (total) Left for // the loss | 11000
+small Wages never touch basis.
+[phone]
+table | Amount
+- Start of 2026 | $30,000
+- Tax-exempt interest | 5,000
+- Distributions | (20,000)
+- Fines and penalties | (4,000)
+- (total) Left for the loss | $11,000
+small Wages never touch basis.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-01031">
@@ -52,6 +73,17 @@ Grizzly Inc., an S corporation, owes its sole shareholder, Sarah, \$40,000 on a 
   > This stops at stock basis. Losses in excess of stock basis reduce debt basis, so the \$15,000 of basis in Sarah's note absorbs part of the loss.
 
 The loss first uses Sarah's \$6,000 of stock basis and then her debt basis. Debt basis starts 2026 where the 2025 Form 7203 left it, \$15,000, because a reduction is restored only by a net increase and 2026 has none. The bank loan adds nothing, because only a loan Sarah makes directly to Grizzly creates debt basis, and a guarantee counts only once she pays. Sarah deducts \$21,000, subject to the at-risk and passive limits, and \$29,000 is suspended under §1366(d) and carried to 2027. Her stock basis and her debt basis both end at zero.
+
+```drawing
+id: FIG-TCP-00718
+# The reduced debt basis is all that is there to use
+text: A bar. Grizzly's loss: $50,000: $6,000 (stock basis), $15,000 (debt basis left) and $29,000 (suspended). Sarah has paid nothing on the guarantee, so it adds no basis.
+stack max=50000 Grizzly's loss: $50,000
+- gray 6000 $6,000 ;; Stock // basis
+- gray 15000 $15,000 ;; Debt basis left
+- green 29000 $29,000 ;; Suspended
+small Sarah has paid nothing on the guarantee, so it adds no basis.
+```
 
 </MultipleChoice>
 
@@ -74,6 +106,21 @@ Alex owns all of Polar Inc., which has always been an S corporation. On December
 
 Polar recognizes a \$25,000 gain under §311(b) (\$35,000 - \$10,000), a long-term capital gain that passes through on Alex's K-1. Increases come before distributions, so his stock basis rises to \$75,000, and the distribution, which is tax-free because it does not exceed that basis, reduces it by the land's \$35,000 FMV to \$40,000. Alex takes the land at its \$35,000 FMV (§301(d)), and his holding period begins on December 2, 2026. Had a partnership distributed the land, the owner's basis would also have ended at \$40,000, but the land would have carried the partnership's \$10,000 basis, with the \$25,000 of gain still in it.
 
+```drawing
+id: FIG-TCP-00719
+# Same stock basis either way, but not the same land
+text: A table. Gain in 2026, Polar, an S corporation: $25,000; If it were a partnership: $0. Alex's basis in Polar after, Polar, an S corporation: $40,000; If it were a partnership: $40,000. Alex's basis in the land, Polar, an S corporation: $35,000; If it were a partnership: $10,000.
+table | Polar, an S corporation | If it were a partnership
+- Gain in 2026 | $25,000 | $0
+- Alex's basis in Polar after | __$40,000__ | $40,000
+- (total) Alex's basis in the land | __$35,000__ | $10,000
+[phone]
+table | S corp. | Partnership
+- Gain in 2026 | $25,000 | $0
+- Basis in Polar | __$40,000__ | $40,000
+- (total) Basis in land | __$35,000__ | $10,000
+```
+
 </MultipleChoice>
 
 ## Solution {/* #solution-1 */}
@@ -95,6 +142,23 @@ On July 1, 2026, Kim contributes a lot (adjusted basis \$40,000, FMV \$40,000) t
 
 Kim's basis starts with the lot's \$40,000 adjusted basis; its FMV does not matter. When Kodiak takes the lot subject to the mortgage, Kim is relieved of \$24,000 of debt, which is treated as a distribution of money, and her 25% share of the same debt as a partnership liability, \$6,000, is treated as a contribution of money. Only the net relief of \$18,000 reduces her basis: \$40,000 - \$24,000 + \$6,000 = \$22,000. The net relief is less than her basis, so she recognizes no gain. Because the mortgage is less than the lot's basis and the lot has no built-in gain, the special tiers for contributed property give her nothing extra, and the 25% profit share applies. The other partners' cash does not affect her basis.
 
+```drawing
+id: FIG-TCP-00720
+# Kim hands over the mortgage and keeps a quarter of it
+text: A running total: Basis of the lot, $40,000; mortgage handed over, minus $24,000; Kim's 25% of it, plus $6,000; outside basis, $22,000.
+bridge h=360 $
+- (start) Basis of // the lot | 40000
+- Mortgage // handed over | -24000
+- Kim's 25% // of it | +6000
+- (total) Outside // basis | 22000
+[phone]
+table | Amount
+- Basis of the lot | $40,000
+- Mortgage handed over | (24,000)
+- Kim's 25% of it | 6,000
+- (total) Outside basis | $22,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-01034">
@@ -111,6 +175,17 @@ Dana's outside basis in Kodiak Partners at the start of 2026 is \$40,000, which 
   > This takes the loss before the distributions. Distributions reduce outside basis before losses do, so the excess cash is taxed and the loss waits.
 
 Increases come first: \$40,000 + \$2,000 of tax-exempt interest = \$42,000. The guaranteed payment is ordinary and self-employment income to Dana, but Kodiak deducted it in computing the loss the partners share, so it is not a basis item. The \$46,000 of cash exceeds her basis by \$4,000, which is gain under §731(a), generally capital gain, and her basis falls to zero. The \$30,000 loss then finds no basis and is suspended under §704(d) until Dana has basis again. She reports a gain in the same year that she cannot deduct a loss.
+
+```drawing
+id: FIG-TCP-00721
+# The cash takes all the basis before the loss has a turn
+text: Bars to compare. Cash distributions: $46,000: $42,000 (covered by basis) and $4,000 (gain). Ordinary loss: $30,000: $30,000 (no basis left: suspended).
+stack max=46000 Cash distributions: $46,000
+- gray 42000 $42,000 ;; Covered by basis
+- green 4000 $4,000 ;; Gain
+stack max=46000 Ordinary loss: $30,000
+- (hatch) 30000 $30,000 ;; No basis left: suspended
+```
 
 </MultipleChoice>
 
@@ -133,6 +208,19 @@ Grizzly Partners LP, which owns a gym building, has a Section 754 election in ef
 
 With a §754 election, a partnership adjusts the basis of its remaining property after a distribution. Jamie's §731 gain increases it, and so does the \$12,000 by which Grizzly's basis in the stock exceeds his zero basis. Under §755, an increase from the distributee's gain, or from basis lost on a capital asset, goes to the partnership's remaining capital assets and §1231 property, here the gym building. The adjustment belongs to the partnership, so it benefits every partner, unlike a §743(b) adjustment, which belongs only to the partner who bought or inherited an interest. Without the election, Grizzly would make no increase at all.
 
+```drawing
+id: FIG-TCP-00722
+# Two reasons for the increase, and one place for it
+text: Why Grizzly's basis goes up: Jamie's gain on the cash; The $12,000 of basis that the stock lost. Where the increase goes: The gym building; For both partners, not Jamie alone.
+buckets
+- Why Grizzly's basis goes up
+  - Jamie's gain on the cash
+  - The $12,000 of basis // that the stock lost
+- Where the increase goes
+  - The __gym building__
+  - For both partners, // not Jamie alone
+```
+
 </MultipleChoice>
 
 ## Solution {/* #solution-2 */}
@@ -154,6 +242,25 @@ Morgan, who is single, owns all of Panda Industries, an S corporation, and works
 
 The excess business loss limit applies last, to the losses that cleared the basis, at-risk, and passive limits. Morgan's business deductions are the \$600,000 S corporation loss, which is nonpassive because Morgan materially participates; the \$50,000 partnership loss is suspended under §469 and does not count. Business income is the \$30,000 from the consulting business; the wages and the investment gain are left out. The net business loss is \$570,000, and the \$314,000 excess over the \$256,000 threshold is added back on Form 461 and becomes part of Morgan's net operating loss carryforward to 2027.
 
+```drawing
+id: FIG-TCP-00723
+# What is left of the loss after income and the threshold
+text: A running total: Panda's loss, $600,000; consulting income, minus $30,000; threshold, minus $256,000; excess loss, $314,000. The wages, the stock gain, and the suspended loss do not count.
+bridge h=360 $
+- (start) Panda's // loss | 600000
+- Consulting // income | -30000
+- Threshold | -256000
+- (total) Excess // loss | 314000
+small The wages, the stock gain, and the suspended loss do not count.
+[phone]
+table | Amount
+- Panda's loss | $600,000
+- Consulting income | (30,000)
+- Threshold | (256,000)
+- (total) Excess loss | $314,000
+small The wages, the stock gain, and the suspended loss do not count.
+```
+
 </MultipleChoice>
 
 ## Review Checklist {/* #review-checklist */}
@@ -174,5 +281,15 @@ Riley owns and runs Black Bear Builders Inc., an S corporation, and has guarante
   > Wages come from the trade or business of being an employee, which §461(l) leaves out, even when they are paid by Riley's own S corporation.
 
 Each of the wrong entries is one of the errors reviewers most often find: a guaranteed loan counted as debt basis, passive losses netted against portfolio income, and wages counted as business income for the excess business loss limit. The right one follows the at-risk rule for real estate: nonrecourse debt is generally not at risk, but qualified nonrecourse financing (borrowed from a commercial lender, not the seller, secured by the real property, and with no one personally liable) is. Riley's share of the bank mortgage is therefore at risk, unlike a note to the seller of a warehouse, which would not be.
+
+```drawing
+id: FIG-TCP-00724
+# The bank's mortgage passes, and a seller's note would not
+text: Questions in order. Does real property secure the loan? If no: Not at risk. Did a bank lend it, rather than the seller? If no: Not at risk. At the end: At risk: Riley's share counts.
+fork
+- Does real property secure the loan? | No > Not at risk
+- Did a bank lend it, rather than the seller? | No > Not at risk
+- (end) At risk: Riley's share counts
+```
 
 </MultipleChoice>

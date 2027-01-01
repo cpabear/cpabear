@@ -47,6 +47,19 @@ How many shares of common stock should Polar report as issued and as outstanding
 
 Shares outstanding are the shares issued less the shares in treasury: 83,000 - 1,000 = 82,000. The split doubles both counts and changes no dollar amounts. Buying treasury stock and reissuing it move shares out of and back into the outstanding count without changing the shares issued, while retiring treasury shares reduces the shares issued without changing the shares outstanding.
 
+```drawing
+id: FIG-FAR-01269
+# Some transactions change only one of the two counts
+text: A table. Two-for-one split, Issued: Doubled; Outstanding: Doubled. Bought back, Issued: Same; Outstanding: -5,000. Retired, Issued: -3,000; Outstanding: Same. Issued for cash, Issued: +6,000; Outstanding: +6,000. Reissued from treasury, Issued: Same; Outstanding: +1,000. December 31, Issued: 83,000; Outstanding: 82,000.
+table | Issued | Outstanding
+- Two-for-one split | Doubled | Doubled
+- Bought back | Same | -5,000
+- Retired | -3,000 | Same
+- Issued for cash | +6,000 | +6,000
+- Reissued from treasury | Same | +1,000
+- (total) December 31 | 83,000 | 82,000
+```
+
 </MultipleChoice>
 
 ## What Changes Each Column {/* #what-changes-each-column */}
@@ -67,6 +80,16 @@ Bear Co. holds land as an investment and has 200,000 shares of common stock outs
   > A property dividend sends an asset to the owners. Bear remeasures the land to fair value, with any gain in net income, then reduces retained earnings by that fair value and records a liability to distribute the land, so total equity falls by the land's carrying amount.
 
 Total stockholders' equity changes only when net assets change: through net income, other comprehensive income, or a transaction that brings assets in from owners or sends them out. A dividend reduces equity when it is declared, not when it is paid, so the Year 1 dividend reduced Year 1 equity, and its payment in Year 2 is only a cash and liability entry. Stock dividends and splits distribute no assets: a stock dividend moves an amount from retained earnings to contributed capital, and a split changes no dollar amounts. Of the four actions, only the property dividend declared in Year 2 commits assets to the owners, so it is the one that reduces total equity in Year 2.
+
+```drawing
+id: FIG-FAR-01270
+# Equity falls when assets are promised to the owners
+text: Questions in order. Does Bear give up assets, or owe them, to its owners? If no: Stock dividend, split: no change. Was the dividend declared in Year 2? If no: Year 1 dividend: equity fell then. At the end: Land dividend: equity falls in Year 2.
+fork
+- Does Bear give up assets, or owe them, to its owners? | No > Stock dividend, split: no change
+- Was the dividend declared in Year 2? | No > Year 1 dividend: equity fell then
+- (end) Land dividend: equity falls in Year 2
+```
 
 </MultipleChoice>
 
@@ -98,6 +121,18 @@ Dr. Premium on bonds payable[l] 12,000
 ```
 
 In the statement of changes in stockholders' equity, the common stock column rises by \$50,000 and the APIC column by \$262,000, so total equity rises by \$312,000, the carrying amount of the liability given up. No cash changes hands, so the conversion is disclosed as a noncash financing activity rather than reported in the statement of cash flows.
+
+```drawing
+id: FIG-FAR-01271
+# The premium goes into equity along with the bonds
+text: Bars to compare. What the bonds were carried at: $312,000: $300,000 (face amount) and $12,000 (premium). What it becomes: $50,000 (common stock, at par) and $262,000 (APIC).
+stack max=312000 What the bonds were carried at: $312,000
+- gray 300000 $300,000 ;; Face amount
+- dark 12000 $12,000 ;; Premium
+stack max=312000 What it becomes
+- gray 50000 $50,000 ;; Common stock, // at par
+- green 262000 $262,000 ;; APIC
+```
 
 </MultipleChoice>
 
@@ -142,6 +177,30 @@ The Total column must agree with the bottom row. Across the bottom row, ending e
 
 Net income is \$1,050,000 - \$900,000 - \$10,000 - \$90,000 + \$40,000 + \$20,000 = \$110,000. The \$10,000 of unpaid dividends changes nothing, because equity was reduced when all \$40,000 was declared.
 
+```drawing
+id: FIG-FAR-01272
+# Net income is the gap that the other rows leave
+text: A running total: January 1, $900,000; stock issued, plus $90,000; OCI, plus $10,000; dividends declared, minus $40,000; treasury stock, minus $20,000; net income, plus $110,000; end of Year 2, $1,050,000.
+bridge h=360 min=800000 $
+- (start) January 1 | 900000
+- Stock // issued | +90000
+- OCI | +10000
+- Dividends // declared | -40000
+- Treasury // stock | -20000
+- __Net // income__ | +110000
+- (total) End of // Year 2 | 1050000
+small The columns start at $800,000.
+[phone]
+table | Amount
+- January 1 | $900,000
+- Stock issued | 90,000
+- OCI | 10,000
+- Dividends declared | (40,000)
+- Treasury stock | (20,000)
+- __Net income__ | 110,000
+- (total) End of Year 2 | $1,050,000
+```
+
 </MultipleChoice>
 
 ## The Retained Earnings Column {/* #the-retained-earnings-column */}
@@ -172,6 +231,16 @@ Polar Co. reported retained earnings of \$640,000 at December 31, Year 1, after 
 | **Ending retained earnings** | **\$786,000** |
 
 Expensing the machine overstated Year 1 expenses by \$60,000, but Year 1 should still have carried \$12,000 of depreciation, so Year 1 income before tax was understated by \$48,000. Net of the 25% tax, the correction adds \$36,000 to the beginning balance. The \$15,000 of OCI goes to the AOCI column, not to retained earnings.
+
+```drawing
+id: FIG-FAR-01273
+# Only part of the $60,000 goes back into retained earnings
+text: A bar. What Year 1 expensed: $60,000: $12,000 (depreciation for Year 1), $12,000 (tax, 25% of the rest) and $36,000 (added to the opening balance).
+stack max=60000 What Year 1 expensed: $60,000
+- gray 12000 $12,000 ;; Depreciation // for Year 1
+- dark 12000 $12,000 ;; Tax, 25% // of the rest
+- green 36000 $36,000 ;; Added to the // opening balance
+```
 
 </MultipleChoice>
 
@@ -212,6 +281,27 @@ Grizzly's income tax rate is 25%. What amount should Grizzly report as accumulat
 
 A reclassification adjustment takes an item out of AOCI in the period it enters net income, so it is not counted twice in comprehensive income. Removing a loss reduces the accumulated loss. Net income of \$180,000 goes to the retained earnings column, not to AOCI.
 
+```drawing
+id: FIG-FAR-01274
+# A loss moved to net income makes the one in AOCI smaller
+text: A running total: Loss, January 1, $6,000; new AFS loss, plus $15,000; loss moved to net income, minus $6,000; pension loss, plus $3,000; translation gain, minus $5,000; loss, December 31, $13,000.
+bridge h=360 $
+- (start) Loss, // January 1 | 6000
+- New AFS // loss | +15000
+- Loss moved to // net income | -6000
+- Pension // loss | +3000
+- Translation // gain | -5000
+- (total) Loss, // December 31 | 13000
+[phone]
+table | Amount
+- Loss, January 1 | $6,000
+- New AFS loss | 15,000
+- Loss moved to net income | (6,000)
+- Pension loss | 3,000
+- Translation gain | (5,000)
+- (total) Loss, December 31 | $13,000
+```
+
 </MultipleChoice>
 
 ## Noncontrolling Interest {/* #noncontrolling-interest */}
@@ -240,6 +330,18 @@ Bear Co. owns 70% of Cub Entertainment. At January 1, Year 2, consolidated equit
 | **December 31, Year 2** | **\$1,040,000** | **\$168,000** | **\$1,208,000** |
 
 The noncontrolling shareholders own 30% of Cub, so they are allocated \$30,000 of its \$100,000 net income and receive \$12,000 of its \$40,000 of dividends. The other \$230,000 of consolidated net income is attributable to Bear, and only Bear's own dividends reduce Bear's column. Total equity in the consolidated balance sheet includes both columns.
+
+```drawing
+id: FIG-FAR-01275
+# Total equity belongs to two groups of owners
+text: Bars to compare. January 1: $1,050,000: $900,000 (Bear) and $150,000 (other owners of Cub). December 31: $1,208,000: $1,040,000 (bear: $230,000 of income, less $90,000) and $168,000 (others: $30,000, less $12,000).
+stack max=1208000 January 1: $1,050,000
+- gray 900000 $900,000 ;; Bear
+- green 150000 $150,000 ;; Other owners of Cub
+stack max=1208000 December 31: $1,208,000
+- gray 1040000 $1,040,000 ;; Bear: $230,000 of income, less $90,000
+- green 168000 $168,000 ;; Others: $30,000, // less $12,000
+```
 
 </MultipleChoice>
 
@@ -273,5 +375,21 @@ What amount should Kodiak report as total comprehensive income in its Year 2 sta
   > Net income of \$240,000 plus OCI of \$6,000: the \$18,000 holding gain, less the \$7,000 translation loss and the \$5,000 reclassification.
 
 The statement of changes in stockholders' equity ties to the statement of comprehensive income in two places: net income in the retained earnings column equals net income on the income statement, and the OCI rows in the AOCI column equal total OCI. Comprehensive income is their sum: \$240,000 + \$18,000 - \$7,000 - \$5,000 = \$246,000. The other rows are transactions with owners (the stock issued and the dividends) or a restatement of the opening balance, which change equity without being income of the period.
+
+```drawing
+id: FIG-FAR-01276
+# Comprehensive income leaves out the owners' rows
+text: In comprehensive income: Net income: $240,000; Holding gain: $18,000; Translation loss: -$7,000; Gain moved out: -$5,000. Only in the equity statement: Error correction: -$12,000; Stock issued: $60,000; Dividends: -$50,000.
+buckets
+- In comprehensive income
+  - Net income: $240,000
+  - Holding gain: $18,000
+  - Translation loss: -$7,000
+  - Gain moved out: -$5,000
+- Only in the equity statement
+  - Error correction: -$12,000
+  - Stock issued: $60,000
+  - Dividends: -$50,000
+```
 
 </MultipleChoice>

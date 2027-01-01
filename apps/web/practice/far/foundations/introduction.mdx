@@ -27,6 +27,19 @@ Bear Co. issues general-purpose financial statements each year. They are read by
 
 General-purpose financial reporting helps existing and potential investors, lenders, and other creditors decide whether to provide resources to an entity: to buy or hold its stock, or to lend to it. Bear's stockholders and its bank belong to that group, and most such users cannot require Bear to give them information directly, so they depend on general-purpose reports. Bear's managers can get the information they need internally, and regulators and tax authorities may find the reports useful, but the reports are not directed primarily at any of them.
 
+```drawing
+id: FIG-FAR-01238
+# The reports are for those who decide to put money in
+text: Provide resources to Bear: Stockholders; The bank. May read the reports too: Bear's own managers; The state agency.
+buckets
+- Provide resources to Bear
+  - __Stockholders__
+  - __The bank__
+- May read the reports too
+  - Bear's own managers
+  - The state agency
+```
+
 </MultipleChoice>
 
 ## A Complete Set of Financial Statements {/* #a-complete-set-of-financial-statements */}
@@ -47,6 +60,20 @@ Grizzly Inc.'s annual report to stockholders includes its balance sheet, income 
   > The notes are part of a complete set of financial statements. They explain the amounts on the face of the statements, and some information appears only there.
 
 A complete set of GAAP financial statements is the balance sheet, the income statement, the statement of comprehensive income (which may be combined with the income statement in one continuous statement), the statement of cash flows, and the statement of changes in stockholders' equity, plus the notes. The notes are an integral part of the statements: a reader learns from them, for example, which inventory method Grizzly uses or whether it depends heavily on one customer. MD&A, the auditor's report, and the chief executive's letter appear in the same annual report, but none of them is part of the financial statements.
+
+```drawing
+id: FIG-FAR-01239
+# The notes are in the statements, and the letter is not
+text: The financial statements: The five statements; The notes. Only in the annual report: Management's discussion and analysis; The auditor's report; The chief executive's letter.
+buckets
+- The financial statements
+  - The five statements
+  - __The notes__
+- Only in the annual report
+  - Management's discussion and analysis
+  - The auditor's report
+  - The chief executive's letter
+```
 
 </MultipleChoice>
 
@@ -77,6 +104,18 @@ Dr. Insurance expense[x] 3,000
 
 Insurance expense for Year 1 is \$3,000, and prepaid insurance is \$12,000 - \$3,000 = \$9,000. The deductible affects neither amount.
 
+```drawing
+id: FIG-FAR-01240
+# Three months are used by year-end, and nine are prepaid
+text: A timeline. October 1: Pays $12,000. December 31: Year-end. September 30: Coverage ends. A period: $3,000 expense. A period: $9,000 prepaid.
+timeline 0..12 pad=40
+- 0 w=320 October 1 ;; Pays $12,000
+- 3 w=320 December 31 ;; Year-end
+- 12 w=320 September 30 ;; Coverage ends
+- span green 0..3 $3,000 expense
+- span gray 3..12 $9,000 prepaid
+```
+
 </MultipleChoice>
 
 ## How the Statements Articulate {/* #how-the-statements-articulate */}
@@ -105,6 +144,19 @@ Bear's net income for Year 2 was \$85,000. What net increase for Year 2 should B
   > This is net income, which is measured on the accrual basis. The statement of cash flows explains the change in cash, which differs from net income.
 
 The statement of cash flows explains the change in cash, cash equivalents, and restricted cash between the beginning and ending balance sheets. At January 1, Year 2, they total \$120,000 + \$40,000 = \$160,000, and at December 31, Year 2, \$150,000 + \$30,000 = \$180,000, a net increase of \$20,000. The equity securities are investments, not cash equivalents, and net income measures earnings, not the change in cash.
+
+```drawing
+id: FIG-FAR-01241
+# The statement explains the two cash balances together
+text: Bars to compare. January 1: $160,000: $120,000 (cash and equivalents), $40,000 (restricted) and $20,000 (increase). December 31: $180,000: $150,000 (cash and equivalents) and $30,000 (restricted).
+stack max=180000 January 1: $160,000
+- gray 120000 $120,000 ;; Cash and equivalents
+- dark 40000 $40,000 ;; Restricted
+- (hatch) 20000 __$20,000__ ;; Increase
+stack max=180000 December 31: $180,000
+- gray 150000 $150,000 ;; Cash and equivalents
+- dark 30000 $30,000 ;; Restricted
+```
 
 </MultipleChoice>
 
@@ -135,6 +187,18 @@ The note is repaid in four annual installments of \$100,000 beginning July 1, Ye
 
 Two presentation ideas combine here. Under accrual accounting, Polar recognizes the interest it owes for July through December, Year 2, although it pays the interest only on July 1, Year 3: \$400,000 × 6% × 6/12 = \$12,000. And a liability is current or noncurrent depending on when it will be settled, so only the \$100,000 installment due in Year 3 is current. Current liabilities are \$60,000 + \$100,000 + \$12,000 = \$172,000. The rest of the note and the bonds, due in Year 8, are noncurrent.
 
+```drawing
+id: FIG-FAR-01242
+# Only what Polar must pay within a year is current
+text: A table. Accounts payable, Current: $60,000. Note, $100,000 a year, Current: 100,000; Noncurrent: $300,000. Interest, July to December, Current: 12,000. Bonds, due in Year 8, Noncurrent: 500,000. Total, Current: $172,000; Noncurrent: $800,000.
+table | Current | Noncurrent
+- Accounts payable | $60,000 |
+- Note, $100,000 a year | 100,000 | $300,000
+- Interest, July to December | __12,000__ |
+- Bonds, due in Year 8 | | 500,000
+- (total) Total | $172,000 | $800,000
+```
+
 </MultipleChoice>
 
 ## A Short Illustration {/* #a-short-illustration */}
@@ -164,5 +228,24 @@ What amounts should Panda report as retained earnings and AOCI in its December 3
   > This adds the \$80,000 stock issuance to retained earnings. Issuing stock is a transaction with owners that increases contributed capital, not retained earnings.
 
 Each item changes equity in its own way. Net income increases retained earnings, and the dividends, a distribution to owners, reduce it when declared, whether or not paid: \$400,000 + \$160,000 - \$50,000 = \$510,000. The unrealized loss is other comprehensive income, so it reduces AOCI rather than retained earnings: \$25,000 - \$10,000 = \$15,000. The stock issuance increases contributed capital, and the \$35,000 paid appears in the statement of cash flows; neither changes retained earnings.
+
+```drawing
+id: FIG-FAR-01243
+# Each item changes its own part of equity
+text: A table. January 1, Retained earnings: $400,000; AOCI: $25,000. Net income, Retained earnings: 160,000. Dividends declared, Retained earnings: (50,000). Unrealized loss, AOCI: (10,000). December 31, Retained earnings: $510,000; AOCI: $15,000.
+table | Retained earnings | AOCI
+- January 1 | $400,000 | $25,000
+- Net income | 160,000 |
+- Dividends declared | (50,000) |
+- Unrealized loss | | (10,000)
+- (total) December 31 | $510,000 | $15,000
+[phone]
+table | Retained | AOCI
+- January 1 | $400,000 | $25,000
+- Net income | 160,000 |
+- Dividends | (50,000) |
+- Unrealized loss | | (10,000)
+- (total) December 31 | $510,000 | $15,000
+```
 
 </MultipleChoice>

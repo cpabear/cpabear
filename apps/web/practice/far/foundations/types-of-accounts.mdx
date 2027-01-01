@@ -33,6 +33,15 @@ Dr. Cash[a] 360,000
     Cr. Additional Paid-in Capital[e] 320,000
 ```
 
+```drawing
+id: FIG-FAR-01244
+# Par is a small part of what Bear received
+text: A bar. Cash received: $18 a share, or $360,000: $40,000 ($2 par) and $320,000 ($16 a share: additional paid-in capital).
+stack max=360000 Cash received: $18 a share, or $360,000
+- gray 40000 $40,000 ;; $2 par
+- green 320000 $320,000 ;; $16 a share: additional paid-in capital
+```
+
 </MultipleChoice>
 
 ## The Accounting Equation {/* #the-accounting-equation */}
@@ -54,6 +63,26 @@ Grizzly Partners reported total assets of \$400,000 and total liabilities of \$1
 
 By the accounting equation, equity is assets less liabilities: \$400,000 - \$150,000 = \$250,000 at the start of the year and \$460,000 - \$170,000 = \$290,000 at the end, an increase of \$40,000. Equity changes only through transactions with owners and through income, so \$250,000 + \$25,000 contributed + \$70,000 of net income - withdrawals = \$290,000, and withdrawals were \$55,000. As a check, net income of \$70,000 = \$40,000 change in equity - \$25,000 contributed + \$55,000 withdrawn. The rise in cash is already inside the change in total assets, so it does not enter the computation.
 
+```drawing
+id: FIG-FAR-01245
+# Withdrawals are the gap in the partners' equity
+text: A running total: January 1, $250,000; paid in, plus $25,000; net income, plus $70,000; withdrawn, minus $55,000; December 31, $290,000.
+bridge h=360 min=200000 $
+- (start) January 1 | 250000
+- Paid in | +25000
+- Net // income | +70000
+- __Withdrawn__ | -55000
+- (total) December 31 | 290000
+small The columns start at $200,000.
+[phone]
+table | Amount
+- January 1 | $250,000
+- Paid in | 25,000
+- Net income | 70,000
+- __Withdrawn__ | (55,000)
+- (total) December 31 | $290,000
+```
+
 </MultipleChoice>
 
 ## Contra-Revenue Accounts {/* #contra-revenue-accounts */}
@@ -74,6 +103,20 @@ Polar Co. sells camping gear to retailers on account. Which of the following sho
   > Sales commissions are a selling expense. They are a cost of making sales and do not change what customers pay.
 
 A contra-revenue account records reductions of the price customers pay, so the records keep both the gross amount billed and the reductions from it. Sales returns and allowances and sales discounts are the usual examples, and net sales is gross sales less both. Costs of making sales, such as freight-out and sales commissions, are expenses, and expected credit losses reduce receivables through a contra-asset, the allowance for credit losses.
+
+```drawing
+id: FIG-FAR-01246
+# Does it cut the price, or is it a cost of selling?
+text: A table. Early payment discount, What it does: Cuts the price; Account: Contra-revenue. Freight-out, commissions, What it does: Cost of making the sale; Account: Expense. Expected credit losses, What it does: Cuts what will be collected; Account: Contra-asset.
+table Item | What it does | Account
+- Early payment discount | Cuts the price | __Contra-revenue__
+- Freight-out, commissions | Cost of making the sale | Expense
+- Expected credit losses | Cuts what will be collected | Contra-asset
+[phone]
+table Item | It is | Account
+- Discount for early payment | A price cut | __Contra-revenue__
+- Freight, commissions | A selling cost | Expense
+```
 
 </MultipleChoice>
 
@@ -103,6 +146,15 @@ Dr. Loss on Sale of Truck[lo] 3,000
     Cr. Delivery Trucks[a] 60,000
 ```
 
+```drawing
+id: FIG-FAR-01247
+# The sale brought in less than the truck's book value
+text: A bar. Book value: $60,000 less $42,000, or $18,000: $15,000 (cash received) and $3,000 (loss).
+stack max=18000 Book value: $60,000 less $42,000, or $18,000
+- green 15000 $15,000 ;; Cash received
+- (hatch) 3000 $3,000 ;; Loss
+```
+
 </MultipleChoice>
 
 ## Other Comprehensive Income {/* #other-comprehensive-income */}
@@ -123,6 +175,24 @@ Bear Co.'s Year 2 net income of \$80,000 includes a \$1,000 increase in the fair
   > This adds the \$2,500 unrealized gain but leaves out the reclassification adjustment. The \$4,000 gain was in Year 1 other comprehensive income and is in Year 2 net income, so without the adjustment it would be counted twice.
 
 Comprehensive income is net income plus other comprehensive income. Bear's Year 2 OCI has two parts: the \$2,500 unrealized holding gain on the available-for-sale debt securities it still holds, and a \$4,000 reclassification adjustment that moves the gain on the securities it sold out of accumulated other comprehensive income and into net income, so the gain is counted once. Comprehensive income is \$80,000 + \$2,500 - \$4,000 = \$78,500. The \$1,000 gain on the listed equity securities is already in net income and does not go in OCI.
+
+```drawing
+id: FIG-FAR-01248
+# A gain that counted in Year 1 must not count again
+text: A running total: Net income, $80,000; new gain in OCI, plus $2,500; old gain, moved out, minus $4,000; comprehensive income, $78,500.
+bridge h=340 min=72000 $
+- (start) Net // income | 80000
+- New gain // in OCI | +2500
+- Old gain, // moved out | -4000
+- (total) Comprehensive // income | 78500
+small The columns start at $72,000.
+[phone]
+table | Amount
+- Net income | $80,000
+- New gain in OCI | 2,500
+- Old gain, moved out | (4,000)
+- (total) Comprehensive income | $78,500
+```
 
 </MultipleChoice>
 
@@ -157,5 +227,19 @@ What is the balance of income summary just before Grizzly closes it to retained 
   > This leaves out sales discounts. A contra-revenue account is temporary too: it is credited in closing, which puts a \$5,000 debit in income summary and reduces its balance.
 
 Closing entries debit each revenue and gain account and credit each expense, loss, and contra-revenue account, with the other side to income summary, whose balance then equals net income: \$400,000 + \$3,000 - \$5,000 - \$240,000 - \$70,000 - \$8,000 = \$80,000, a credit balance. Grizzly then closes income summary to retained earnings. Dividends are closed directly to retained earnings, never through income summary, and accumulated depreciation is a permanent balance sheet account that is not closed.
+
+```drawing
+id: FIG-FAR-01249
+# Income summary gathers the year, without the dividends
+text: A T account of Income summary: credit side, Sales, $400,000; credit side, Interest income, $3,000; debit side, Cost of goods sold, $240,000; debit side, Operating expenses, $70,000; debit side, Loss on sale, $8,000; debit side, Sales discounts, $5,000; credit side, Net income, $80,000.
+tacct Income summary
+- right Sales | 400,000
+- right Interest income | 3,000
+- left Cost of goods sold | 240,000
+- left Operating expenses | 70,000
+- left Loss on sale | 8,000
+- left Sales discounts | 5,000
+- right (total) Net income | 80,000
+```
 
 </MultipleChoice>

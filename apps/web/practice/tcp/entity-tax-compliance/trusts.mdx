@@ -27,6 +27,27 @@ The Bruin Family Trust's instrument requires it to pay \$5,000 of its income eac
 
 A trust is simple for a year only if its instrument requires all accounting income to be distributed currently, it makes no charitable contributions, and it distributes no corpus. The Bruin Family Trust pays out all of its income, but \$5,000 of it goes to charity, so the trust is complex. The exemption has a test of its own: a trust that must distribute all of its income currently deducts \$300, even when some of that income goes to charity. The charitable deduction is taken before the distribution deduction: taxable income before the distribution deduction is \$45,000 + \$12,000 - \$5,000 - \$300 = \$51,700, and DNI is \$51,700 + \$300 - \$12,000 = \$40,000. The deduction for the \$40,000 paid to Dana is \$40,000, so taxable income is \$51,700 - \$40,000 = \$11,700: the capital gain kept in corpus, less the exemption.
 
+```drawing
+id: FIG-TCP-00725
+# The trust keeps the gain and is taxed on it
+text: A running total: Interest, $45,000; capital gain, plus $12,000; charity, minus $5,000; Dana, minus $40,000; exemption, minus $300; taxable income, $11,700.
+bridge h=360 $
+- (start) Interest | 45000
+- Capital // gain | +12000
+- Charity | -5000
+- Dana | -40000
+- Exemption | -300
+- (total) Taxable // income | 11700
+[phone]
+table | Amount
+- Interest | $45,000
+- Capital gain | 12,000
+- Charity | (5,000)
+- Dana | (40,000)
+- Exemption | (300)
+- (total) Taxable income | $11,700
+```
+
 </MultipleChoice>
 
 ## Grantor Trusts {/* #grantor-trusts */}
@@ -47,6 +68,17 @@ In 2025, Alex transferred bonds to the Polar Trust, an irrevocable trust for his
   > A grantor trust pays no income tax of its own. Its income is taxed to the grantor, not to the trust or its beneficiaries.
 
 A trust is a grantor trust when the grantor keeps one of the powers or interests in §§673-677. Among the administrative powers of §675 is the power to borrow trust income or corpus without adequate interest or security, and the power is enough: it does not matter that Alex has not used it. The Code ignores the trust for income tax purposes, so Alex reports all \$20,000 of interest as if he held the bonds himself. The \$12,000 paid to Pat is treated as Alex's own transfer to her, so she reports nothing, and the trust pays no income tax. It reports the items to Alex through a Form 1041 that serves as an information return or through an optional reporting method.
+
+```drawing
+id: FIG-TCP-00726
+# A power to borrow counts even if it is never used
+text: Bars to compare. Alex may borrow without interest or security: $20,000 (all taxed to Alex). If Alex had no such power: $12,000 (taxed to Pat) and $8,000 (taxed to the trust).
+stack max=20000 Alex may borrow without interest or security
+- green 20000 $20,000 ;; All taxed to Alex
+stack max=20000 If Alex had no such power
+- gray 12000 $12,000 ;; Taxed to Pat
+- gray 8000 $8,000 ;; Taxed to the trust
+```
 
 </MultipleChoice>
 
@@ -69,6 +101,17 @@ In 2021, Sam transferred his brokerage account to a revocable trust, naming hims
 
 A revocable trust is the most common grantor trust. Because Sam can amend or revoke it, the Code treats him as owning its assets, and he reports its dividends on his own return while he is alive. At his death the trust becomes irrevocable and a separate taxpayer, simple or complex under its terms. The trust avoids probate, but it does not remove the account from his gross estate, and because the assets are included there, they take a basis equal to their fair market value at his death.
 
+```drawing
+id: FIG-TCP-00727
+# The trust becomes a taxpayer only when Sam dies
+text: A timeline. 2021: Sam sets up the trust. Sam dies: The assets are in the estate, and basis becomes FMV. A period: Income taxed to Sam. A period: A separate taxpayer.
+timeline 0..10 pad=60
+- 0 w=420 2021 ;; Sam sets up // the trust
+- 6 w=520 __Sam dies__ ;; The assets are in the estate, // and basis becomes FMV
+- span green 0..6 Income taxed to Sam
+- span gray 6..10 A separate taxpayer
+```
+
 </MultipleChoice>
 
 ## The §645 Election {/* #the-645-election */}
@@ -89,6 +132,19 @@ Sam's revocable trust, which holds bonds and may accumulate income, became irrev
   > This uses the estate's fiscal year but a complex trust's \$100 exemption. Under the election, the trust's income is reported under the estate's rules, with the estate's \$600 exemption.
 
 Section 645 lets the executor and the trustee elect to treat a qualified revocable trust, one that was a grantor trust because the decedent could revoke it, as part of the decedent's estate for income tax purposes. The trust's income is then reported on the estate's Form 1041 under the estate's rules: a fiscal year, which a trust cannot use, and the \$600 exemption. The estate's fiscal year runs from Sam's death through February 28, 2027, so it includes all \$40,000 of interest, and nothing was distributed: \$40,000 - \$600 = \$39,400. Without the election, the trust would report only the \$30,000 paid in 2026, less a \$100 exemption, and the other \$10,000 would fall in its 2027 calendar year.
+
+```drawing
+id: FIG-TCP-00728
+# The estate's year takes in January and February 2027
+text: A timeline. March 1, 2026. December 31, 2026. February 28, 2027. A period: $30,000. A period: $10,000. All $40,000, less the estate's $600 exemption, is $39,400.
+timeline 0..12 pad=60
+- 0 w=420 March 1, 2026
+- 10 ^ w=420 December 31, 2026
+- 12 w=420 __February 28, 2027__
+- span green 0..10 $30,000
+- span green 10..12 $10,000
+small All $40,000, less the estate's $600 exemption, is $39,400.
+```
 
 </MultipleChoice>
 
@@ -111,6 +167,17 @@ The Grizzly Family Trust, a complex trust with 2026 DNI of \$90,000, all taxable
 
 A trust that is not a grantor trust is taxed only on the income it keeps: it deducts what it distributes, and the beneficiary reports that income. The trust's brackets are compressed, so for 2026 the 37% rate applies to taxable income over \$16,000, and undistributed net investment income above that same point also bears the 3.8% net investment income tax. Distributing another \$10,000 of interest moves it from the trust, where it would be taxed at 37% + 3.8% = 40.8%, to Sam, who pays 12%. The trust saves \$10,000 × 40.8% = \$4,080, Sam pays \$10,000 × 12% = \$1,200, and the total tax falls by \$4,080 - \$1,200 = \$2,880. The \$30,000 distributed is still less than DNI, so the trust deducts all of it.
 
+```drawing
+id: FIG-TCP-00729
+# The same $10,000 bears far less tax in Sam's hands
+text: Bars to compare. Kept in the trust: 40.8%: $4,080. Paid to Sam: 12%: $1,200 and $2,880 (saved).
+stack max=4080 Kept in the trust: 40.8%
+- gray 4080 $4,080
+stack max=4080 Paid to Sam: 12%
+- gray 1200 $1,200
+- green 2880 $2,880 ;; Saved
+```
+
 </MultipleChoice>
 
 ## Trust Accounting Income {/* #trust-accounting-income */}
@@ -131,6 +198,21 @@ The Bear Family Trust must distribute all of its accounting income to Dana, and 
   > A stock split only divides the trust's principal investment into more shares, so the new shares belong to corpus.
 
 Trust accounting income is the amount available to the income beneficiaries. It is set by the trust instrument first and by state law, usually a version of the Uniform Principal and Income Act, where the instrument is silent, and it is not the same as taxable income. Interest, dividends, and rents go to income, including tax-exempt interest, so the municipal bond interest is paid to Dana. Capital gains, stock dividends, and stock splits go to corpus, because they are part of the principal investment, and they pass to Pat when the trust ends.
+
+```drawing
+id: FIG-TCP-00730
+# What is Dana's now, and what waits for Pat
+text: Income: paid to Dana: Interest, tax-exempt too; Cash dividends; Rents. Corpus: kept for Pat: Gains on sales; Stock dividends; Stock splits.
+buckets
+- Income: paid to Dana
+  - __Interest__, tax-exempt too
+  - Cash dividends
+  - Rents
+- Corpus: kept for Pat
+  - Gains on sales
+  - Stock dividends
+  - Stock splits
+```
 
 </MultipleChoice>
 
@@ -153,6 +235,27 @@ The Kodiak Family Trust, a complex trust, has \$40,000 of taxable interest and \
 
 Taxable income before the distribution deduction is \$40,000 - \$4,000 of fees - \$3,000 of capital loss - \$100 exemption = \$32,900. DNI adds back the \$100 exemption and the \$3,000 net capital loss deducted, because losses allocated to corpus stay out of DNI: \$32,900 + \$100 + \$3,000 = \$36,000. The fees still reduce DNI, since deductible expenses reduce it whether they are charged to income or to corpus. The \$20,000 distribution is less than DNI, so the trust deducts \$20,000, and its taxable income is \$32,900 - \$20,000 = \$12,900.
 
+```drawing
+id: FIG-TCP-00731
+# The capital loss lowers taxable income, but not DNI
+text: A table. Interest, Taxable income: $40,000; DNI: $40,000. Trustee fees, Taxable income: (4,000); DNI: (4,000). Capital loss, Taxable income: (3,000); DNI: 0. Exemption, Taxable income: (100); DNI: 0. Total, Taxable income: $32,900; DNI: $36,000. Taxable income is before the distribution deduction.
+table | Taxable income | DNI
+- Interest | $40,000 | $40,000
+- Trustee fees | (4,000) | (4,000)
+- Capital loss | (3,000) | __0__
+- Exemption | (100) | 0
+- (total) Total | $32,900 | $36,000
+small Taxable income is before the distribution deduction.
+[phone]
+table | Taxable | DNI
+- Interest | $40,000 | $40,000
+- Trustee fees | (4,000) | (4,000)
+- Capital loss | (3,000) | __0__
+- Exemption | (100) | 0
+- (total) Total | $32,900 | $36,000
+small Taxable income is before the distribution deduction.
+```
+
 </MultipleChoice>
 
 ## When Capital Gains Are Part of DNI {/* #when-capital-gains-are-part-of-dni */}
@@ -173,6 +276,17 @@ The Honey Family Trust's instrument allocates capital gains to corpus and lets t
   > The distributed gain stays in DNI, so DNI includes all three kinds of income: \$24,000 + \$6,000 + \$20,000.
 
 Capital gains allocated to corpus normally stay out of DNI, because the beneficiaries never receive them. Here the trustee, using the discretion the instrument gives it, actually distributes the gain to Pat and consistently treats it as part of the distribution, so the gain belongs in DNI. Because the trustee may accumulate income, the trust is complex, with a \$100 exemption. Taxable income before the distribution deduction is \$24,000 + \$20,000 - \$100 = \$43,900, and DNI is \$43,900 + \$100 + \$6,000 = \$50,000, with nothing subtracted for the gain. Pat's \$50,000 carries out all of it: \$24,000 of interest, a \$20,000 long-term capital gain, and \$6,000 of tax-exempt interest that she excludes. The trust deducts \$50,000 - \$6,000 = \$44,000 and has no taxable income.
+
+```drawing
+id: FIG-TCP-00732
+# Three ways for a gain to get into DNI
+text: Questions in order. Does the instrument give gains to income? If yes: In DNI. Is it the trust's final year? If yes: In DNI. Does the trustee always pay gains out? If yes: In DNI: Honey's gain. At the end: Left out of DNI.
+fork
+- Does the instrument give gains to income? | Yes > In DNI
+- Is it the trust's final year? | Yes > In DNI
+- Does the trustee always pay gains out? | Yes > __In DNI: Honey's gain__
+- (end) Left out of DNI
+```
 
 </MultipleChoice>
 
@@ -195,6 +309,17 @@ The Sloth Income Trust's instrument requires it to distribute all of its account
 
 A simple trust deducts the accounting income it is required to distribute for the year, but not more than DNI, minus any tax-exempt income in it, whether or not the trustee has paid it by year-end. Accounting income is \$36,000 + \$14,000 = \$50,000; the gain stays in corpus. The trust must distribute all of its income, makes no charitable contributions, and distributes no corpus, so it is simple, with a \$300 exemption. Taxable income before the distribution deduction is \$60,000 - \$300 = \$59,700, and DNI is \$59,700 + \$300 - \$10,000 = \$50,000. The deduction is the \$50,000 required distribution, so taxable income is \$59,700 - \$50,000 = \$9,700. Sam reports all \$50,000 for 2026, including the \$8,000 he receives in January 2027.
 
+```drawing
+id: FIG-TCP-00733
+# Income due to Sam counts for 2026 even when paid late
+text: A bar. The trust's income for 2026: $60,000: $42,000 (paid in 2026), $8,000 (paid in January) and $10,000 (the trust's gain). Only the gain, less the $300 exemption, is taxed to the trust: $9,700.
+stack max=60000 The trust's income for 2026: $60,000
+- gray 42000 $42,000 ;; Paid in 2026
+- green 8000 $8,000 ;; Paid in // January
+- dark 10000 $10,000 ;; The trust's // gain
+small Only the gain, less the $300 exemption, is taxed to the trust: $9,700.
+```
+
 </MultipleChoice>
 
 ## Distributions of Property in Kind {/* #distributions-of-property-in-kind */}
@@ -215,6 +340,17 @@ The Polar Family Trust, a complex trust, has DNI of \$60,000 for 2026, all of it
   > This counts the distribution at the trust's basis. It counts at the lesser of basis or fair market value, and the stock is worth only \$25,000.
 
 Under §643(e), a distribution in kind counts at the lesser of the property's basis or its fair market value, both for the trust's distribution deduction and for what the beneficiary reports, and the beneficiary takes the trust's basis. The stock's \$25,000 value is below its \$40,000 basis, so the distribution counts as \$25,000: it carries out \$25,000 of DNI, Dana reports \$25,000 of interest, and the trust deducts \$25,000. The trust recognizes no loss on the distribution, and Dana's basis in the stock is the trust's \$40,000.
+
+```drawing
+id: FIG-TCP-00734
+# The stock counts at its value but keeps the trust's basis
+text: Bars to compare. What counts as distributed: the stock's value: $25,000. Dana's basis: the same as the trust's: $25,000 and $15,000 (a loss the trust cannot take).
+stack max=40000 What counts as distributed: the stock's value
+- green 25000 $25,000
+stack max=40000 Dana's basis: the same as the trust's
+- green 25000 $25,000
+- (hatch) 15000 $15,000 ;; A loss the trust cannot take
+```
 
 </MultipleChoice>
 
@@ -237,6 +373,19 @@ The Kodiak Family Trust has DNI of \$60,000 for 2026: \$45,000 of taxable intere
 
 The distributions of \$80,000 exceed DNI of \$60,000, so the tier rules decide who is taxed, and each share of DNI carries a proportionate part of each class of income. Dana's required \$30,000 is first tier and carries out \$30,000 of DNI. The \$30,000 of DNI left goes to Sam, the only second-tier beneficiary. Tax-exempt interest is \$15,000 / \$60,000 = 25% of DNI, so Sam's \$30,000 of DNI is \$22,500 of taxable interest and \$7,500 of tax-exempt interest, which he excludes. The other \$20,000 he receives is a tax-free distribution of corpus. Dana, too, reports \$22,500 of taxable interest and excludes \$7,500.
 
+```drawing
+id: FIG-TCP-00735
+# Sam's taxable part is 75% of the DNI that Dana leaves
+text: Bars to compare. DNI: $60,000: $30,000 (Dana, first tier) and $30,000 (left for Sam). Sam's payment: $50,000: $22,500 (taxable interest), $7,500 (tax-exempt) and $20,000 (corpus: tax-free).
+stack max=60000 DNI: $60,000
+- gray 30000 $30,000 ;; Dana, first tier
+- gray 30000 $30,000 ;; Left for Sam
+stack max=60000 Sam's payment: $50,000
+- green 22500 $22,500 ;; Taxable interest
+- dark 7500 $7,500 ;; Tax-exempt
+- (hatch) 20000 $20,000 ;; Corpus: tax-free
+```
+
 </MultipleChoice>
 
 ## Filing Form 1041 {/* #filing-form-1041 */}
@@ -258,6 +407,25 @@ Four trusts have no expenses and no capital gains for 2026. None of them is a gr
 
 A trust must file Form 1041 if it has any taxable income, gross income of \$600 or more, or a beneficiary who is a nonresident alien. The simple trust with \$650 of taxable interest has no taxable income after its distribution deduction, but its gross income is over \$600, so it must file and give its beneficiary a Schedule K-1. The trust with only tax-exempt interest has no gross income at all. The two complex trusts have gross income under \$600 and no taxable income: one deducts everything it earns, and the other's \$80 is covered by its \$100 exemption.
 
+```drawing
+id: FIG-TCP-00736
+# Gross income alone can call for a return
+text: A table. Simple, $2,000 tax-exempt, Gross income: $0; Taxable income: $0. Complex, pays out $550, Gross income: 550; Taxable income: 0. Complex, keeps $80, Gross income: 580; Taxable income: 0. Simple, pays out $650, Gross income: 650; Taxable income: 0. Filing starts at $600 of gross income, or any taxable income.
+table Trust | Gross income | Taxable income
+- Simple, $2,000 tax-exempt | $0 | $0
+- Complex, pays out $550 | 550 | 0
+- Complex, keeps $80 | 580 | 0
+- Simple, pays out $650 | __650__ | 0
+small Filing starts at $600 of gross income, or any taxable income.
+[phone]
+table Trust | Gross | Taxable
+- $2,000 tax-exempt | $0 | $0
+- Pays out $550 | 550 | 0
+- Keeps $80 | 580 | 0
+- Pays out $650 | __650__ | 0
+small Filing starts at $600 of gross income, or any taxable income.
+```
+
 </MultipleChoice>
 
 ## Terminating a Trust {/* #terminating-a-trust */}
@@ -278,5 +446,15 @@ The Bruin Family Trust terminates in 2026 and distributes all of its property to
   > This counts all \$25,000 of fees. The \$5,000 allocable to the tax-exempt interest is not deductible, so it cannot pass to Pat.
 
 When a trust terminates, the excess of its deductions in its final year over its gross income passes to the beneficiaries who receive its property (§642(h)), and neither the exemption nor a charitable deduction counts toward the excess. Of the \$25,000 of fees, \$5,000 is allocable to tax-exempt interest and is not deductible, which leaves \$20,000. Gross income is the \$14,000 of taxable interest; the tax-exempt interest is not gross income. The excess is \$20,000 - \$14,000 = \$6,000, and Pat, who receives all of the property, can deduct it only on her 2026 return. Because the fees are of a kind incurred only because the property was held in trust, they keep that character and are deducted in arriving at her adjusted gross income.
+
+```drawing
+id: FIG-TCP-00737
+# Where the $25,000 of fees goes
+text: A bar. Fees in the final year: $25,000: $5,000 (for tax-exempt interest), $14,000 (used against taxable interest) and $6,000 (excess: to Pat).
+stack max=25000 Fees in the final year: $25,000
+- (hatch) 5000 $5,000 ;; For tax-exempt // interest
+- gray 14000 $14,000 ;; Used against taxable interest
+- green 6000 $6,000 ;; Excess: to Pat
+```
 
 </MultipleChoice>

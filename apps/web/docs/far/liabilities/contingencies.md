@@ -55,6 +55,16 @@ Bear Co. is preparing its financial statements for the year ended December 31, Y
 
 A contingency is an existing condition involving uncertainty about a possible gain or loss that will be resolved when a future event occurs or fails to occur. The expropriation threat fits: the threat exists now, and only the outcome is uncertain. Estimates used in ordinary accounting, such as useful lives and accruals for services received, are not contingencies, and neither are general business risks.
 
+```drawing
+id: FIG-FAR-01127
+# It has to exist now, with its end still open
+text: Questions in order. Does the condition exist at year-end? If no: Higher tariffs: a business risk. Is the outcome still uncertain? If no: Trucks, utilities: ordinary estimates. At the end: The threat to the plant: a contingency.
+fork
+- Does the condition exist at year-end? | No > Higher tariffs: a business risk
+- Is the outcome still uncertain? | No > Trucks, utilities: ordinary estimates
+- (end) The threat to the plant: a contingency
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00354">
@@ -103,6 +113,16 @@ At December 31, Year 1, Polar Co.'s counsel considers a \$400,000 judgment for P
 
 The treatment of gains and losses is deliberately asymmetric. A loss is accrued when it is both probable and reasonably estimable, and disclosed when it is reasonably possible. A gain is never accrued before it is realized, whatever its likelihood, though a probable or reasonably possible gain may be disclosed with care. Here neither suit is recorded, and both are described in the notes.
 
+```drawing
+id: FIG-FAR-01128
+# A loss can be recorded early, but a gain cannot
+text: A table. Probable, A loss: Record it; A gain: Disclose only. Reasonably possible, A loss: Disclose only; A gain: Disclose only. Polar's two suits are highlighted.
+table If it is | A loss | A gain
+- Probable | Record it | __Disclose only__
+- Reasonably possible | __Disclose only__ | Disclose only
+small Polar's two suits are highlighted.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00356">
@@ -119,6 +139,16 @@ In accounting for contingencies, which of the following describes a future event
   > This describes a measurement problem, not a likelihood. A loss that has occurred is probable; because it cannot be estimated, it is disclosed rather than accrued.
 
 Contingency accounting rules sort future events into three categories: probable (likely to occur), reasonably possible (more than remote but less than likely), and remote (the chance is slight). For losses, probable and estimable means accrual, reasonably possible means disclosure, and remote generally means neither. Whether an amount can be estimated is a separate question that matters once a loss is probable.
+
+```drawing
+id: FIG-FAR-01129
+# Reasonably possible is the wide middle
+text: A bar. From almost no chance to almost certain: Remote (a slight chance), Reasonably possible (more than remote, less than likely) and Probable (likely).
+stack max=10 From almost no chance to almost certain
+- gray 2 Remote ;; A slight chance
+- green 5 Reasonably possible ;; More than remote, // less than likely
+- dark 3 Probable ;; Likely
+```
 
 </MultipleChoice>
 
@@ -150,6 +180,17 @@ Bear Co. applies several likelihood thresholds in preparing its December 31, Yea
   > Income tax accounting rules require a valuation allowance when it is more likely than not, a likelihood of more than 50%, that some or all of a deferred tax asset will not be realized.
 
 Probable means likely to occur. Contingency accounting rules use it for accruing loss contingencies and for recognizing recoveries, and the held-for-sale criteria use it for the expected sale. Income tax accounting rules use the lower more-likely-than-not threshold, a likelihood of more than 50%, for valuation allowances and uncertain tax positions, and lessees use reasonably certain for options. Of the four items, only the valuation allowance turns on more likely than not.
+
+```drawing
+id: FIG-FAR-01130
+# Tax uses a lower bar than lawsuits do
+text: A timeline. No chance. More likely than not: The valuation allowance. Probable: Lawsuits, recoveries, and held for sale. Certain.
+timeline 0..100 pad=60
+- 0 w=300 No chance
+- 50 ^ w=440 __More likely than not__ ;; The valuation allowance
+- 75 w=520 Probable ;; Lawsuits, recoveries, // and held for sale
+- 100 w=240 Certain
+```
 
 </MultipleChoice>
 
@@ -187,6 +228,16 @@ Kodiak Corp. is the defendant in a suit filed in Year 1 that seeks \$3,000,000 i
 
 Accrual needs both conditions: the loss is probable, and its amount can be reasonably estimated. Kodiak meets the first but not the second, so it records nothing and discloses the nature of the suit with a statement that an estimate of the loss cannot be made. It may mention the \$3,000,000 claimed, but that figure is not an accrual. Once a reasonable estimate becomes possible, Kodiak accrues the loss in that period.
 
+```drawing
+id: FIG-FAR-01131
+# Without an estimate, the suit goes in the notes
+text: Questions in order. Is the loss probable? If no: Disclose it, unless it is remote. Can the amount be estimated? If no: Disclose it, and say so. At the end: Accrue the estimate.
+fork
+- Is the loss probable? | No > Disclose it, unless it is remote
+- Can the amount be estimated? | No > __Disclose it, and say so__
+- (end) Accrue the estimate
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00359">
@@ -203,6 +254,17 @@ At December 31, Year 1, a loss of \$200,000 to \$600,000 on a suit against Bear 
   > This reaches back to Year 1 with information from September, Year 2. The Year 1 statements were issued before the loss became probable, and their treatment was not an error.
 
 A loss contingency is accrued in the period in which it becomes both probable and reasonably estimable. At December 31, Year 1, the loss was reasonably possible, so Bear disclosed the suit and its \$200,000 to \$600,000 range and recorded nothing. In Year 2 the loss became probable with a best estimate of \$400,000, so Bear recorded a \$400,000 litigation loss and liability. The \$50,000 by which the Year 3 settlement exceeds the accrual is a change in estimate, reported in Year 3.
+
+```drawing
+id: FIG-FAR-01132
+# Each amount belongs to the year of its news
+text: A timeline. December 31, Year 1: Reasonably possible: $0. March 1, Year 2: Year 1 statements issued. September, Year 2: Probable: $400,000. April, Year 3: Settled: $50,000 more.
+timeline 0..18 pad=120
+- 0 w=440 December 31, Year 1 ;; Reasonably possible: $0
+- 2 ^ w=440 March 1, Year 2 ;; Year 1 statements issued
+- 9 w=420 September, Year 2 ;; Probable: __$400,000__
+- 16 w=440 April, Year 3 ;; Settled: $50,000 more
+```
 
 </MultipleChoice>
 
@@ -262,6 +324,17 @@ Dr. Litigation loss[lo] 300,000
     Cr. Litigation liability[l] 300,000
 ```
 
+```drawing
+id: FIG-FAR-01133
+# Only the probable loss puts an amount on the books
+text: Bars to compare. First suit: a loss is probable: $300,000 (accrued: the minimum) and $600,000 (disclosed: up to this much more). Second suit: a loss is only reasonably possible: $250,000 (disclosed: up to this much).
+stack max=900000 First suit: a loss is probable
+- green 300000 $300,000 ;; Accrued: the minimum
+- (hatch) 600000 $600,000 ;; Disclosed: up to this much more
+stack max=900000 Second suit: a loss is only reasonably possible
+- (hatch) 250000 $250,000 ;; Disclosed: up to this much
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00361">
@@ -278,6 +351,17 @@ Grizzly Inc. is being sued for \$1,200,000 over a Year 2 accident. Counsel consi
   > This is the midpoint of the range. A midpoint is never accrued just because it is in the middle; Grizzly accrues the best estimate.
 
 When one amount in a range is a better estimate than any other, it is accrued; Grizzly records a \$400,000 litigation loss and liability and discloses a reasonably possible additional loss of up to \$300,000 (\$700,000 - \$400,000). The present value factor is a trap: with the timing of payment uncertain, the accrual is not discounted. The \$1,200,000 demanded by the plaintiff is not an estimate of the loss.
+
+```drawing
+id: FIG-FAR-01134
+# Counsel's best estimate counts, and the demand does not
+text: Bars to compare. What the plaintiff demands: $1,200,000 (not an estimate of the loss). What counsel expects, up to $700,000: $400,000 (accrued: the most likely) and $300,000 (disclosed).
+stack max=1200000 What the plaintiff demands
+- gray 1200000 $1,200,000 ;; Not an estimate of the loss
+stack max=1200000 What counsel expects, up to $700,000
+- green 400000 $400,000 ;; Accrued: the most likely
+- (hatch) 300000 $300,000 ;; Disclosed
+```
 
 </MultipleChoice>
 
@@ -308,6 +392,23 @@ Bear Co.'s board is concerned that a recession next year could cut sales, and it
 
 General or unspecified business risks are not contingencies, so U.S. GAAP permits no accrual and requires no disclosure for them. A board that wants the risk visible may appropriate retained earnings: debit retained earnings and credit retained earnings appropriated, both within equity. When losses do occur, they are charged to income, and the appropriation is later returned to unappropriated retained earnings.
 
+```drawing
+id: FIG-FAR-01135
+# An appropriation moves equity and changes no total
+text: A table. Allowed?, If it accrued a loss: No; If it appropriates: Yes. Liabilities, If it accrued a loss: Up $1,000,000; If it appropriates: No change. Income, If it accrued a loss: Down $1,000,000; If it appropriates: No change. Total equity, If it accrued a loss: Down $1,000,000; If it appropriates: No change.
+table | If it accrued a loss | If it appropriates
+- Allowed? | No | Yes
+- Liabilities | Up $1,000,000 | No change
+- Income | Down $1,000,000 | No change
+- (total) Total equity | Down $1,000,000 | __No change__
+[phone]
+table | Accrue | Appropriate
+- Allowed? | No | Yes
+- Liabilities | Up | No change
+- Income | Down | No change
+- (total) Total equity | Down | __No change__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00363">
@@ -324,6 +425,15 @@ At December 31, Year 1, Kodiak Corp. is the defendant in a suit seeking \$900,00
   > This measures from the \$900,000 the plaintiff seeks. A plaintiff's demand is not an estimate of the loss; the disclosure uses counsel's range.
 
 For an accrued loss, the note describes the nature of the accrual and, if it is reasonably possible that the loss will exceed the amount accrued, gives an estimate of the additional loss or range. Kodiak accrues counsel's best estimate of \$250,000 and discloses a reasonably possible additional loss of up to \$600,000 - \$250,000 = \$350,000. The accrual carries a descriptive name such as "estimated litigation liability," not "reserve."
+
+```drawing
+id: FIG-FAR-01136
+# What is accrued comes off the top of the range
+text: A bar. The highest loss that counsel expects: $600,000: $250,000 (accrued: the most likely) and $350,000 (disclosed: up to this much more).
+stack max=600000 The highest loss that counsel expects: $600,000
+- gray 250000 $250,000 ;; Accrued: the most likely
+- green 350000 $350,000 ;; Disclosed: up to this much more
+```
 
 </MultipleChoice>
 
@@ -361,6 +471,19 @@ In December, Year 1, Polar Co. discovers that a defect in kettles it sold that y
 
 An unasserted claim is evaluated in two steps. First, is it probable that a claim will be asserted? If not, Polar neither accrues nor discloses it. Here assertion is probable, so the second step applies the usual likelihood test to the outcome. The loss is reasonably possible but not probable, so Polar discloses the nature of the matter and the \$40,000 to \$120,000 range and records no entry.
 
+```drawing
+id: FIG-FAR-01137
+# A likely claim is not yet a likely loss
+text: A table. Counsel's view, Will customers claim?: Probable; Will Polar lose?: Reasonably possible. So, Will customers claim?: Go on to the loss; Will Polar lose?: Disclose the range.
+table | Will customers claim? | Will Polar lose?
+- Counsel's view | Probable | Reasonably possible
+- (total) So | Go on to the loss | __Disclose the range__
+[phone]
+table | The claim | The loss
+- Counsel's view | Probable | Reasonably // possible
+- (total) So | Go on | __Disclose__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00365">
@@ -382,6 +505,15 @@ An unasserted claim is evaluated in two steps. First, is it probable that a clai
 Dec 31, Year 1
 Dr. Loss from product defects[lo] 75,000
     Cr. Estimated liability for product defects[l] 75,000
+```
+
+```drawing
+id: FIG-FAR-01138
+# The bikes already fixed are already paid for
+text: A bar. The 600 e-bikes: 100 (fixed) and 500 (still to fix at $150 each: $75,000).
+stack max=600 The 600 e-bikes
+- gray 100 100 ;; Fixed
+- green 500 500 ;; Still to fix at $150 each: __$75,000__
 ```
 
 </MultipleChoice>
@@ -429,6 +561,16 @@ One event can lead to several claims, and each is judged on its own likelihood, 
 
 So Grizzly accrues \$90,000, for a claim that nobody has made, and nothing for the one that is in court.
 
+```drawing
+id: FIG-FAR-01139
+# Three neighbors, two questions
+text: Questions in order. Is there a claim, or will there probably be one? If no: Store: nothing. Is a loss probable? If no: Farm: disclose $70,000. At the end: School: accrue $90,000.
+fork
+- Is there a claim, or will there probably be one? | No > Store: nothing
+- Is a loss probable? | No > Farm: disclose $70,000
+- (end) School: accrue $90,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01576">
@@ -445,6 +587,16 @@ In December, Year 1, Panda Industries found that drums it had buried at its plan
   > A claim need not have been made. It is enough that one is probable, and the drums were already leaking at year-end.
 
 For a polluted site, the loss is presumed to be probable when two things are true: a claim has been made or is probable, and the company is linked to the site. Panda buried the drums at its own plant, and the state will probably act once it is told. Panda therefore accrues the \$400,000 minimum in Year 1 and discloses a reasonably possible additional loss of up to \$300,000. It cannot wait for the state's letter.
+
+```drawing
+id: FIG-FAR-01140
+# Two facts make the cleanup a probable loss
+text: Questions in order. Will the state probably make a claim? If no: No loss presumed. Is Panda linked to the site? If no: No loss presumed. At the end: Accrue $400,000, the minimum.
+fork
+- Will the state probably make a claim? | No > No loss presumed
+- Is Panda linked to the site? | No > No loss presumed
+- (end) Accrue $400,000, the minimum
+```
 
 </MultipleChoice>
 
@@ -503,6 +655,17 @@ Dr. Insurance receivable[a] 350,000
     Cr. Litigation liability[l] 500,000
 ```
 
+```drawing
+id: FIG-FAR-01141
+# The insurer pays part, but Kodiak owes all of it
+text: Bars to compare. Litigation liability: $500,000 (owed to the plaintiff). Who bears the loss: $350,000 (the insurer: a receivable) and $150,000 (kodiak: the deductible).
+stack max=500000 Litigation liability
+- dark 500000 $500,000 ;; Owed to the plaintiff
+stack max=500000 Who bears the loss
+- green 350000 $350,000 ;; The insurer: a receivable
+- gray 150000 $150,000 ;; Kodiak: the deductible
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00367">
@@ -519,6 +682,17 @@ At December 31, Year 1, counsel considers a loss on a product liability suit aga
   > This is what the insurer would pay if the loss reached the top of the range. A recovery expected above the \$400,000 loss recognized is a gain contingency, not an asset.
 
 With no best estimate, Grizzly accrues the \$400,000 minimum and discloses a reasonably possible additional loss of up to \$600,000. A probable recovery is recognized as a separate asset, but only up to the loss recognized, so the receivable is \$400,000; any larger recovery if the loss grows is a gain contingency. The liability and the receivable are reported gross, and the net loss in the income statement is \$0.
+
+```drawing
+id: FIG-FAR-01142
+# The receivable can be no larger than the recorded loss
+text: Bars to compare. The loss: $400,000 (accrued) and $600,000 (only disclosed). The receivable from the insurer: $400,000 (stops at the accrued loss).
+stack max=1000000 The loss
+- gray 400000 $400,000 ;; Accrued
+- (hatch) 600000 $600,000 ;; Only disclosed
+stack max=1000000 The receivable from the insurer
+- green 400000 $400,000 ;; Stops at the accrued loss
+```
 
 </MultipleChoice>
 
@@ -561,6 +735,17 @@ Dr. Receivable from earlier owner[a] 350,000
 
 The cash in Year 3 only settles the receivable.
 
+```drawing
+id: FIG-FAR-01143
+# The agreement, not the cash, brings the money back
+text: A timeline. During Year 1: Expenses of $520,000. Statements issued: Year 1 is closed. September, Year 2: Agreement: $350,000 back. January, Year 3: Only cash moves.
+timeline 0..26 pad=100
+- 1 w=440 During Year 1 ;; Expenses of $520,000
+- 9 ^ w=460 Statements issued ;; Year 1 is closed
+- 17 w=460 September, Year 2 ;; Agreement: __$350,000 back__
+- 24 w=380 January, Year 3 ;; Only cash moves
+```
+
 </MultipleChoice>
 
 ### Events After the Balance Sheet Date {/* #events-after-the-balance-sheet-date */}
@@ -586,6 +771,16 @@ Cub Entertainment's financial statements for the year ended December 31, Year 1,
 
 Information that arrives after year-end but before the statements are issued is used to measure conditions that existed at the balance sheet date. The settlement of a suit over a Year 1 accident shows the loss that existed at December 31, Year 1, so Cub accrues the settlement amount. A suit over an accident after year-end is a nonrecognized subsequent event, a reasonably possible loss is disclosed only, and an unexecuted purchase commitment is disclosed rather than recorded.
 
+```drawing
+id: FIG-FAR-01144
+# The accident came before year-end, and so did the loss
+text: Questions in order. Did the accident happen by December 31? If no: January accident: a Year 2 event. Is the loss probable? If no: Reasonably possible suit: disclose. At the end: Settled suit: accrue it.
+fork
+- Did the accident happen by December 31? | No > January accident: a Year 2 event
+- Is the loss probable? | No > Reasonably possible suit: disclose
+- (end) Settled suit: accrue it
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00369">
@@ -602,6 +797,17 @@ On February 10, Year 2, Panda Industries settled for \$240,000 a suit over a Yea
   > This adds the fire loss. The fire occurred after December 31, Year 1, so Panda discloses it if leaving it out would mislead, but it does not recognize it in Year 1.
 
 The likelihood test is applied at the balance sheet date, but information received before the statements are issued about a condition that existed at year-end is used to measure it. The injury existed at December 31, Year 1, and the \$240,000 settlement is the best evidence of the loss, so Panda accrues \$240,000 rather than the \$100,000 minimum. The fire is an event after year-end, so its loss belongs to Year 2.
+
+```drawing
+id: FIG-FAR-01145
+# One piece of news reaches back, and one does not
+text: A timeline. December 31, Year 1: The injury exists. January 25: Fire: a Year 2 loss. February 10: Settled: $240,000 in Year 1. March 15: Statements issued.
+timeline 0..10 pad=120
+- 0 w=420 December 31, Year 1 ;; The injury exists
+- 3.4 ^ w=460 January 25 ;; Fire: a Year 2 loss
+- 5.6 w=460 February 10 ;; Settled: __$240,000 in Year 1__
+- 10 ^ w=420 March 15 ;; Statements issued
+```
 
 </MultipleChoice>
 
@@ -651,6 +857,15 @@ At December 31, Year 1, counsel considered a loss on a suit against Polar Co. pr
 
 At December 31, Year 1, the loss was probable and the range gave no best estimate, so Polar accrued the \$300,000 minimum. Because the July settlement came after the statements were issued, it is not used to adjust Year 1. Polar records the payment against the \$300,000 liability and reports the \$150,000 difference as a Year 2 loss. Had the suit settled before March 1, Year 2, the settlement would have been evidence of the year-end condition, and Polar would have accrued \$450,000 in Year 1.
 
+```drawing
+id: FIG-FAR-01146
+# The settlement uses up the accrual first
+text: A bar. The $450,000 settlement: $300,000 (accrued in Year 1) and $150,000 (a Year 2 loss).
+stack max=450000 The $450,000 settlement
+- gray 300000 $300,000 ;; Accrued in Year 1
+- green 150000 $150,000 ;; A Year 2 loss
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00371">
@@ -667,6 +882,21 @@ Polar Co. issued its Year 1 financial statements on March 1, Year 2, with a \$30
   > A witness's new testimony in Year 2 is new information. The difference is recognized in Year 2, the period of the settlement.
 
 When a matter settles after the statements are issued for an amount different from the accrual, the difference is normally a change in accounting estimate, recognized in income in the period of the settlement, because the accrual was the best estimate the information then allowed. Restatement is reserved for an error, such as an accrual that ignored information available when the statements were prepared. Only the ignored estimate from counsel makes Polar's \$300,000 accrual an error.
+
+```drawing
+id: FIG-FAR-01147
+# Was it new information, or information ignored?
+text: A table. At year-end, Change in estimate: The best estimate then; Error: Counsel's estimate ignored. Later, Change in estimate: New facts come in; Error: Nothing new. The $200,000, Change in estimate: A Year 2 loss; Error: Restate Year 1.
+table | Change in estimate | Error
+- At year-end | The best estimate then | Counsel's estimate ignored
+- Later | New facts come in | Nothing new
+- (total) The $200,000 | A Year 2 loss | __Restate Year 1__
+[phone]
+table | Estimate | Error
+- At year-end | The best // one then | Counsel // ignored
+- Later | New facts | Nothing new
+- (total) The $200,000 | Year 2 loss | __Restate // Year 1__
+```
 
 </MultipleChoice>
 
@@ -732,6 +962,15 @@ Four companies, including Grizzly Inc., have been named responsible for cleaning
   > This accrues the whole cleanup because the parties are jointly and severally liable. Each party accrues its allocable share, plus its share of what others will not pay.
 
 Grizzly's allocable share is 25% × \$1,200,000 = \$300,000. The insolvent party's share is 20% × \$1,200,000 = \$240,000, and the paying parties, holding 80% of the shares, absorb it in proportion: 25/80 × \$240,000 = \$75,000. The liability is \$300,000 + \$75,000 = \$375,000. The required monitoring is part of the estimate, and the accrual is not discounted because the payment schedule is not fixed.
+
+```drawing
+id: FIG-FAR-01148
+# Grizzly pays its own share and part of another
+text: A bar. Grizzly's $375,000 liability: $300,000 (its own 25%) and $75,000 (25/80 of the insolvent $240,000).
+stack max=375000 Grizzly's $375,000 liability
+- gray 300000 $300,000 ;; Its own 25%
+- green 75000 $75,000 ;; 25/80 of the // insolvent $240,000
+```
 
 </MultipleChoice>
 
@@ -805,6 +1044,21 @@ The state has named Polar Co. and two other companies responsible for cleaning u
 
 The liability holds what the cleanup itself will cost, including the work of deciding what has to be done and who pays for it. That takes in the study of the site, the contractors, the government's oversight, required tests afterward, and legal work on the scope of the cleanup or on the companies' shares. The costs of recovering money, defending other claims, and running a business stay out. So the same law firm may send Polar one bill that is in the liability and another that is not.
 
+```drawing
+id: FIG-FAR-01149
+# Some legal fees are part of the cleanup, and some are not
+text: In the liability: Studying the site; Doing the work; Settling who pays what. Left out: Suing the insurer; Defending a neighbor's suit; Running Polar's own plant.
+buckets
+- In the liability
+  - Studying the site
+  - Doing the work
+  - __Settling who pays what__
+- Left out
+  - Suing the insurer
+  - Defending a neighbor's suit
+  - Running Polar's own plant
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01579">
@@ -821,6 +1075,16 @@ In Year 1, the state named Grizzly Inc. and two other companies, all able to pay
   > This accrues everything still to be paid for the study. All three companies can pay, so Grizzly accrues only its own 30%.
 
 A company does not wait for a full estimate when part of the cost can be estimated. At the start, that part is often only the study of the site. Grizzly's share of the study is 30% × \$400,000 = \$120,000, and it has paid 30% × \$100,000 = \$30,000, so it still owes \$90,000. Once the study is substantially complete, Grizzly should accrue at least a minimum for the whole cleanup.
+
+```drawing
+id: FIG-FAR-01150
+# The liability starts with the study
+text: A bar. Grizzly's 30% of the $400,000 study: $30,000 (paid) and $90,000 (still owed). The cleanup itself is added once it can be estimated.
+stack max=120000 Grizzly's 30% of the $400,000 study
+- gray 30000 $30,000 ;; Paid
+- green 90000 $90,000 ;; Still owed
+small The cleanup itself is added once it can be estimated.
+```
 
 </MultipleChoice>
 
@@ -934,6 +1198,19 @@ The three paying companies hold 100% - 25% = 75% of the shares, so Bear's part o
 | Minimum: accrue | \$1,600,000 | \$640,000 |
 | Rest of the range: disclose | 600,000 | 240,000 |
 
+```drawing
+id: FIG-FAR-01151
+# With one company gone, Bear's 30% becomes 40%
+text: Bars to compare. Shares of the cost: 30% (Bear), 45% (two others) and 25% (insolvent). Who pays: 40% (Bear) and 60% (two others).
+stack max=100 Shares of the cost
+- green 30 30% ;; Bear
+- gray 45 45% ;; Two others
+- (hatch) 25 25% ;; Insolvent
+stack max=100 Who pays
+- green 40 __40%__ ;; Bear
+- gray 60 60% ;; Two others
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01581">
@@ -960,6 +1237,17 @@ Work out what the liability would be without the new estimate, then compare:
 | **December 31, Year 2** | **\$840,000** |
 
 The new tests are new information, so the increase is a change in accounting estimate. It is an expense of Year 2, and Year 1 is not restated.
+
+```drawing
+id: FIG-FAR-01152
+# New tests raise what is left to pay
+text: Bars to compare. After the Year 2 payments, by the old estimate: $600,000. By the new estimate: $600,000 and $240,000 (expense of Year 2).
+stack max=840000 After the Year 2 payments, by the old estimate
+- gray 600000 $600,000
+stack max=840000 By the new estimate
+- gray 600000 $600,000
+- green 240000 $240,000 ;; Expense of Year 2
+```
 
 </MultipleChoice>
 
@@ -1020,6 +1308,16 @@ On January 1, Year 1, Panda Industries issued four guarantees. In every case, th
 
 A guarantor recognizes a liability at inception for the fair value of its obligation to stand ready to perform, even when payment is remote. An arm's-length fee from an unrelated party is used as that fair value, and the liability is reduced as Panda is released from risk. Guarantees between a parent and its subsidiaries, or between companies under common control, are excepted from recognition but not from disclosure. Product warranties are guarantees too, but they follow their own rules.
 
+```drawing
+id: FIG-FAR-01153
+# Which guarantees get a liability on day one
+text: Questions in order. Does it guarantee somebody's debt? If no: Warranty: under its own rules. Is that somebody outside the group? If no: Parent, subsidiary: disclose only. At the end: Dealer's loan: record the fee.
+fork
+- Does it guarantee somebody's debt? | No > Warranty: under its own rules
+- Is that somebody outside the group? | No > Parent, subsidiary: disclose only
+- (end) Dealer's loan: record the fee
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00375">
@@ -1036,6 +1334,16 @@ On April 1, Year 1, Bear Co. received an arm's-length fee of \$48,000 to guarant
   > The \$48,000 fee less 9/48 of it (\$9,000) leaves \$39,000, and the maximum potential payment is the full \$1,200,000 of principal Bear might have to pay.
 
 Bear records the \$48,000 fee as a guarantee liability at inception and reduces it as it is released from risk: \$48,000 × 9/48 = \$9,000 is recognized as guarantee fee income in Year 1, leaving \$39,000. The note discloses the nature and term of the guarantee, the \$1,200,000 maximum potential amount of future payments, the \$39,000 carrying amount, and the \$300,000 of collateral Bear could use to recover what it pays.
+
+```drawing
+id: FIG-FAR-01154
+# The fee is earned month by month
+text: A bar. The $48,000 fee, for 48 months: $9,000 (9 months: income) and $39,000 (39 months to go: the liability). The $1,200,000 that Bear might have to pay goes in the notes.
+stack max=48000 The $48,000 fee, for 48 months
+- gray 9000 $9,000 ;; 9 months: income
+- green 39000 $39,000 ;; 39 months to go: the liability
+small The $1,200,000 that Bear might have to pay goes in the notes.
+```
 
 </MultipleChoice>
 
@@ -1080,6 +1388,27 @@ On July 1, Year 1, Polar Co. sold a product line with a carrying amount of \$520
 
 Because the guarantee was part of the sale, \$25,000 of the \$600,000 of proceeds belongs to the guarantee. The gain is \$600,000 - \$25,000 - \$520,000 = \$55,000. The liability is reduced by \$25,000 × 6/60 = \$2,500 by December 31, leaving \$22,500, and Polar discloses the \$1,500,000 maximum potential amount of future payments.
 
+```drawing
+id: FIG-FAR-01155
+# Part of the price was for the guarantee
+text: A running total: Cash from the buyer, $600,000; for the guarantee, minus $25,000; price of the product line, $575,000; gain, minus $55,000; carrying amount, $520,000. Six of the guarantee's 60 months are over by year-end.
+bridge h=360 min=480000 $
+- (start) Cash from // the buyer | 600000
+- For the // guarantee | -25000
+- (total) Price of the // product line | 575000
+- Gain | -55000
+- (total) Carrying // amount | 520000
+small The columns start at $480,000. Six of the guarantee's 60 months are over by year-end.
+[phone]
+table | Amount
+- Cash from the buyer | $600,000
+- For the guarantee | (25,000)
+- (total) Price of the product line | $575,000
+- Gain | (55,000)
+- (total) Carrying amount | $520,000
+small Six of the guarantee's 60 months are over by year-end.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00377">
@@ -1096,6 +1425,16 @@ In Year 1, Grizzly Inc. guaranteed a \$500,000 bank loan of Polar Co., an unrela
   > A guarantee issued on its own to an unrelated party for no consideration is recorded at its estimated fair value, with the debit to expense.
 
 With no fee, Grizzly estimates the fair value of its obligation to stand ready, here the \$12,000 premium it would charge in a standalone, arm's-length transaction. Because the guarantee was issued on its own to an unrelated party for nothing in return, the offsetting debit is to expense. Grizzly then reduces the liability as it is released from risk and discloses the guarantee, including the \$500,000 maximum potential amount of future payments.
+
+```drawing
+id: FIG-FAR-01156
+# The entry is small, and the note is large
+text: Bars to compare. Recorded: what standing ready is worth: $12,000. Disclosed: the most that Grizzly might pay: $500,000.
+stack max=500000 Recorded: what standing ready is worth
+- green 12000 $12,000
+stack max=500000 Disclosed: the most that Grizzly might pay
+- (hatch) 500000 $500,000
+```
 
 </MultipleChoice>
 
@@ -1146,6 +1485,16 @@ What amount should Polar report as gain from litigation in its Year 1 income sta
 
 Gain contingencies are not recognized until realized. Of the three suits, only the supplier settlement was realized in Year 1, so Polar reports a \$120,000 gain. The competitor verdict is disclosed, with care not to overstate the likelihood of collection, and the distributor settlement is disclosed as a subsequent event and recognized as a gain in Year 2. Unlike evidence about a loss, a settlement after year-end does not reach back to the year-end statements.
 
+```drawing
+id: FIG-FAR-01157
+# A gain counts on the day that it becomes certain
+text: A timeline. November, Year 1: Supplier settles: $120,000. December, Year 1: Verdict, then an appeal: not yet a gain. February 10, Year 2: Distributor settles: a Year 2 gain.
+timeline 0..10 pad=120
+- 0.5 w=440 November, Year 1 ;; Supplier settles: __$120,000__
+- 4 ^ w=480 December, Year 1 ;; Verdict, then an appeal: // not yet a gain
+- 8 w=460 February 10, Year 2 ;; Distributor settles: // a Year 2 gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00379">
@@ -1162,6 +1511,16 @@ Bear Co. was the plaintiff in two lawsuits during Year 1. On December 18, Year 1
   > This adds the probable judgment to the settlement. Gains are not recognized before they are realized, so the supplier suit can at most be disclosed.
 
 A gain is recognized when it is realized, typically when a court judgment is final or a settlement is reached, not when the cash arrives. Bear's settlement was final in December, Year 1, so Bear records a \$150,000 receivable and gain. The supplier suit is a gain contingency: however probable the judgment, Bear may only disclose it, with care not to mislead readers about the likelihood of collecting.
+
+```drawing
+id: FIG-FAR-01158
+# A signed settlement counts before the cash arrives
+text: A table. The suit, Competitor: Settled; Supplier: Waiting for trial. Cash, Competitor: Due in January; Supplier: None. Year 1 gain, Competitor: $150,000; Supplier: $0.
+table On December 31 | Competitor | Supplier
+- The suit | Settled | Waiting for trial
+- Cash | Due in January | None
+- (total) Year 1 gain | __$150,000__ | $0
+```
 
 </MultipleChoice>
 
@@ -1209,6 +1568,17 @@ On December 5, Year 1, a flood destroyed equipment that Grizzly Inc. carried at 
 
 Grizzly writes off the equipment's \$180,000 carrying amount when the flood destroys it. The insurer's acceptance makes a recovery probable, so Grizzly recognizes a receivable, limited to the loss recognized: \$180,000. The expected recovery above that amount, \$240,000 - \$180,000 = \$60,000, is a gain contingency. It is realized when the claim settles, so Grizzly reports a \$60,000 gain on the involuntary conversion in Year 2.
 
+```drawing
+id: FIG-FAR-01159
+# The recovery counts only as far as the loss
+text: Bars to compare. What the flood took: $180,000 (the equipment's carrying amount). What the insurer will pay: $260,000 less $20,000: $180,000 (a receivable in Year 1) and $60,000 (a gain in Year 2).
+stack max=240000 What the flood took
+- gray 180000 $180,000 ;; The equipment's carrying amount
+stack max=240000 What the insurer will pay: $260,000 less $20,000
+- green 180000 $180,000 ;; A receivable in Year 1
+- (hatch) 60000 $60,000 ;; A gain in Year 2
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00381">
@@ -1225,6 +1595,16 @@ A fire shut down Kodiak Corp.'s plant in Year 1, and Kodiak claimed \$300,000 of
   > The amount claimed is not even the amount settled, and the claim was unresolved at year-end. A gain is not recognized before it is realized.
 
 Business interruption insurance for lost profits does not recover a loss that Kodiak has recorded, so there is nothing for a probable recovery to offset. The whole recovery is a gain contingency: Kodiak may disclose the pending claim, with care not to overstate it, but recognizes the \$280,000 only when the claim settles in February, Year 2.
+
+```drawing
+id: FIG-FAR-01160
+# With no recorded loss, all of the recovery is a gain
+text: A timeline. The fire, Year 1: Lost profits: no entry. December 31, Year 1: $250,000 is probable: still no entry. February 10, Year 2: Settled: $280,000 of income.
+timeline 0..10 pad=130
+- 0.5 w=440 The fire, Year 1 ;; Lost profits: no entry
+- 5 w=460 December 31, Year 1 ;; $250,000 is probable: // still no entry
+- 9 w=440 February 10, Year 2 ;; Settled: __$280,000 of income__
+```
 
 </MultipleChoice>
 
@@ -1260,6 +1640,16 @@ At December 31, Year 1, Bear Co.'s counsel and management judge the chance of lo
   > Guarantees of the debts of others are the exception: they are disclosed even when the chance of paying is remote.
 
 The decision framework ends in "no entry or disclosure" for a remote loss, with one exception: guarantees of the indebtedness of others are disclosed even when the chance of paying is remote. Bear discloses the guarantee's nature and term, the \$2,000,000 maximum potential amount of future payments, and the carrying amount of its guarantee liability. The remote suit, inquiry, and claim need neither accrual nor disclosure.
+
+```drawing
+id: FIG-FAR-01161
+# Even a remote guarantee is disclosed
+text: A remote chance of loss: Suit, inquiry, late delivery: No note; Guarantee of another's debt: Disclose it.
+tree
+- A remote chance of loss
+  - Suit, inquiry, late delivery ;; No note
+  - Guarantee of another's debt ;; __Disclose it__
+```
 
 </MultipleChoice>
 
@@ -1335,6 +1725,21 @@ At December 31, Year 1, counsel considers a loss of \$300,000 to \$600,000 on a 
 
 The loss and the counterclaim are judged separately, and the asymmetry between losses and gains applies to each. The loss is probable with a best estimate, so Bear accrues \$400,000 and discloses a reasonably possible additional loss of up to \$200,000. The counterclaim is a probable gain contingency: Bear may disclose it, with care not to mislead, but recognizes nothing until it is realized.
 
+```drawing
+id: FIG-FAR-01162
+# Both are probable, but only the loss is recorded
+text: A table. If it goes as expected, The suit: Bear pays $400,000; Bear's counterclaim: Bear gets $150,000. Likelihood, The suit: Probable; Bear's counterclaim: Probable. Recorded, The suit: $400,000; Bear's counterclaim: $0.
+table | The suit | Bear's counterclaim
+- If it goes as expected | Bear pays $400,000 | Bear gets $150,000
+- Likelihood | Probable | Probable
+- (total) Recorded | $400,000 | __$0__
+[phone]
+table | The suit | Counterclaim
+- Expected | Bear pays // $400,000 | Bear gets // $150,000
+- Likelihood | Probable | Probable
+- (total) Recorded | $400,000 | __$0__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00384">
@@ -1351,6 +1756,21 @@ Kodiak Corp. issued its Year 1 statements on March 5, Year 2. At December 31, Ye
   > This accrues the top of the range. Kodiak accrues the \$80,000 minimum and discloses a reasonably possible additional loss of up to \$120,000.
 
 A loss is accrued in the year-end statements when it was probable at the balance sheet date and can be reasonably estimated using information available before the statements are issued. The November injury was a probable loss at year-end, and counsel's February estimate supplies the amount: the \$80,000 minimum, since no amount in the range is better. The January injury is a loss event after year-end, so it belongs to Year 2.
+
+```drawing
+id: FIG-FAR-01163
+# The date of the injury decides the year
+text: A table. On December 31, November: A probable loss; January: Nothing had happened. Estimated at, November: $80,000 to $200,000; January: About $50,000. Accrued in Year 1, November: $80,000; January: $0.
+table Injured in | November | January
+- On December 31 | A probable loss | Nothing had happened
+- Estimated at | $80,000 to $200,000 | About $50,000
+- (total) Accrued in Year 1 | __$80,000__ | $0
+[phone]
+table Injured in | November | January
+- By year-end | Yes | No
+- Estimate | $80,000 // to $200,000 | About // $50,000
+- (total) In Year 1 | __$80,000__ | $0
+```
 
 </MultipleChoice>
 
@@ -1369,6 +1789,15 @@ In December, Year 1, Polar Co. discovers a wiring defect in space heaters it sol
 
 An unasserted claim is first tested for whether assertion is probable. Here it is, so the usual test applies to the outcome: the loss is probable, and the range gives no best estimate, so Polar accrues the \$60,000 minimum. The note describes the defect and the reasonably possible additional loss of up to \$150,000 - \$60,000 = \$90,000.
 
+```drawing
+id: FIG-FAR-01164
+# No claim has been made, and the loss counts already
+text: A bar. Counsel's range, up to $150,000: $60,000 (accrued: the minimum) and $90,000 (disclosed: up to this much more).
+stack max=150000 Counsel's range, up to $150,000
+- green 60000 $60,000 ;; Accrued: the minimum
+- (hatch) 90000 $90,000 ;; Disclosed: up to this much more
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00386">
@@ -1385,6 +1814,16 @@ At December 31, Year 1, counsel considers a loss on a product liability suit aga
   > This ignores the policy limit. The insurer pays the loss above the deductible only up to \$2,000,000.
 
 Grizzly accrues the probable loss at its \$2,500,000 best estimate. The insurer's acceptance makes a recovery probable: the loss above the deductible is \$2,400,000, but the policy limit caps the payment at \$2,000,000. The liability and the receivable are reported gross, and the net loss in the income statement is \$500,000: the \$100,000 deductible plus the \$400,000 above the limit.
+
+```drawing
+id: FIG-FAR-01165
+# The policy's limit caps the receivable
+text: A bar. The $2,500,000 loss: $2,000,000 (the insurer's limit: a receivable) and $500,000 (left to Grizzly). Grizzly bears the $100,000 deductible and the $400,000 above the limit.
+stack max=2500000 The $2,500,000 loss
+- green 2000000 $2,000,000 ;; The insurer's limit: a receivable
+- gray 500000 $500,000 ;; Left to Grizzly
+small Grizzly bears the $100,000 deductible and the $400,000 above the limit.
+```
 
 </MultipleChoice>
 
@@ -1403,6 +1842,17 @@ Grizzly Inc.'s Year 1 financial statements, issued March 1, Year 2, included a \
 
 The Year 1 accrual was the best estimate available when the statements were issued, so they stand. When the suit settles for less, Grizzly debits the \$500,000 liability, credits cash for \$420,000, and credits the \$80,000 difference to income, usually by reducing litigation loss, in Year 2. Restatement would be required only if the accrual had ignored information available when the Year 1 statements were prepared.
 
+```drawing
+id: FIG-FAR-01166
+# What the settlement does not use goes to income
+text: A T account of Litigation liability: credit side, Accrued in Year 1, $500,000; debit side, Paid in Year 2, $420,000; debit side, To Year 2 income, $80,000; credit side, Left, $0.
+tacct Litigation liability
+- right Accrued in Year 1 | 500,000
+- left Paid in Year 2 | 420,000
+- left To Year 2 income | 80,000
+- right (total) Left | 0
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00388">
@@ -1419,6 +1869,17 @@ Grizzly Inc. is a potentially responsible party for contamination at a site it b
   > The liability is Grizzly's best estimate, undiscounted because the timing is not fixed, and the probable recovery of 40% is a separate receivable.
 
 Being named a responsible party for a site it owns makes Grizzly's loss probable, and its \$600,000 best estimate is accrued without discounting because the payment schedule is not fixed. Polar's indemnity is a recovery, recognized because Polar's confirmation makes it probable and reported gross: a \$240,000 receivable (40% of \$600,000). The net expense is \$360,000.
+
+```drawing
+id: FIG-FAR-01167
+# Grizzly owes it all, and Polar owes Grizzly a part
+text: Bars to compare. Remediation liability: $600,000 (Grizzly's share of the cleanup). Who bears it: $240,000 (Polar's 40%: a receivable) and $360,000 (Grizzly's net expense).
+stack max=600000 Remediation liability
+- dark 600000 $600,000 ;; Grizzly's share of the cleanup
+stack max=600000 Who bears it
+- green 240000 $240,000 ;; Polar's 40%: a receivable
+- gray 360000 $360,000 ;; Grizzly's net expense
+```
 
 </MultipleChoice>
 
@@ -1437,6 +1898,17 @@ On July 1, Year 1, Bear Co. guaranteed its wholly owned subsidiary's \$2,000,000
 
 The dealer guarantee is in the scope of the recognition rule: Bear records the \$24,000 fee as a liability and reduces it by \$24,000 × 6/36 = \$4,000 by December 31, leaving \$20,000. The guarantee of the subsidiary's loan is excepted from recognition. Bear discloses both guarantees, including maximum potential future payments of \$2,000,000 and \$900,000, even though default is remote.
 
+```drawing
+id: FIG-FAR-01168
+# The same promise, inside and outside the group
+text: A table. Loan, Subsidiary: $2,000,000; Dealer: $900,000. Recorded on July 1, Subsidiary: $0; Dealer: $24,000. Six of 36 months, Dealer: (4,000). Liability, Subsidiary: $0; Dealer: $20,000.
+table Guarantee for | Subsidiary | Dealer
+- Loan | $2,000,000 | $900,000
+- Recorded on July 1 | $0 | $24,000
+- Six of 36 months | | (4,000)
+- (total) Liability | $0 | __$20,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00390">
@@ -1453,5 +1925,15 @@ Panda Industries is suing a competitor for breach of contract. In December, Year
   > This accrues the probable judgment. Gain contingencies are never accrued, whatever their likelihood.
 
 Gain contingencies are recognized only when realized, typically when a settlement is reached or a judgment is final. Panda rejected the offer, and the trial has not happened, so it reports no receivable or gain. It may disclose the suit, with care not to mislead readers about the likelihood of collecting. The \$40,000 of legal fees is an expense of Year 1 whatever the outcome.
+
+```drawing
+id: FIG-FAR-01169
+# On December 31, nothing has been won yet
+text: A timeline. December, Year 1: Turns down $200,000. December 31, Year 1: No receivable. June, Year 2: Trial: about $500,000.
+timeline 0..10 pad=130
+- 0.5 w=460 December, Year 1 ;; Turns down $200,000
+- 3.2 ^ w=440 December 31, Year 1 ;; __No receivable__
+- 9 w=440 June, Year 2 ;; Trial: about $500,000
+```
 
 </MultipleChoice>
