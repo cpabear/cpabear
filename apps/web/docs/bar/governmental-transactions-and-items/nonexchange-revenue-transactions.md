@@ -37,6 +37,17 @@ Bear City is sorting its Year 2 nonexchange revenues into the four classes of no
 
 GASB 33 classifies a nonexchange revenue by what gives rise to it. Derived tax revenues are taxes on exchanges between other parties (sales, income, and motor fuel taxes). Imposed nonexchange revenues are assessments on people or property that are not tied to an exchange: property taxes, fines, penalties, and forfeitures. Government-mandated transactions are programs that one government requires another to carry out and funds, and voluntary transactions are resources given by agreement, such as most grants and private donations. Of the four, only the traffic fines are imposed.
 
+```drawing
+id: FIG-BAR-01217
+# What gives rise to the revenue decides its class
+text: Questions in order. Does it tax other people's sales or income? If yes: Derived tax revenue. Does a higher government require and fund it? If yes: Government-mandated. Is it given by agreement, as most grants are? If yes: Voluntary. At the end: Imposed: the traffic fines.
+fork
+- Does it tax other people's sales or income? | Yes > Derived tax revenue
+- Does a higher government require and fund it? | Yes > Government-mandated
+- Is it given by agreement, as most grants are? | Yes > Voluntary
+- (end) Imposed: the traffic fines
+```
+
 </MultipleChoice>
 
 ---
@@ -91,6 +102,15 @@ During fiscal Year 2, a private foundation promised Bear City \$1,000,000 toward
 
 A private donation is a voluntary nonexchange transaction, recognized when all eligibility requirements are met. A contingency, an action the recipient must take before the provider gives the resources, is one of those requirements. Bear City has not met it and has received no cash, so it reports nothing for the promise. Once the city has raised \$500,000, it will recognize a receivable and \$1,000,000 of revenue, and the library purpose will then show up as restricted net position.
 
+```drawing
+id: FIG-BAR-01218
+# The $1,000,000 waits until this bar is full
+text: A bar. What the city has to raise: $500,000: $300,000 (raised) and $200,000 (still to raise).
+stack max=500000 What the city has to raise: $500,000
+- green 300000 $300,000 ;; Raised
+- (hatch) 200000 $200,000 ;; Still to raise
+```
+
 </MultipleChoice>
 
 ### What to Record When Cash Arrives Early {/* #what-to-record-when-cash-arrives-early */}
@@ -142,6 +162,16 @@ What amount should the state report as grant expense in its fiscal Year 2 govern
 
 Providers of government-mandated and voluntary nonexchange transactions recognize expense when all eligibility requirements are met, the same point at which the recipient recognizes revenue. A payment made before a time requirement is met is a deferred outflow of resources, and a payment made before another requirement is met, such as incurring allowable costs, is an asset (an advance). Grant expense is \$1,000,000.
 
+```drawing
+id: FIG-BAR-01219
+# The state's entries mirror the city's
+text: A table. Unrestricted aid, The state: Expense; Bear City: Revenue. For Year 3 only, The state: Deferred outflow; Bear City: Deferred inflow. Before any costs, The state: Asset; Bear City: Liability.
+table Payment | The state | Bear City
+- Unrestricted aid | __Expense__ | Revenue
+- For Year 3 only | Deferred outflow | Deferred inflow
+- Before any costs | Asset | Liability
+```
+
 </MultipleChoice>
 
 ---
@@ -183,6 +213,19 @@ The county expects to collect all of the levy. What total amount of property tax
   > Property taxes collected during the year or within 60 days after it (\$4,150,000), plus the grant, whose costs were incurred in Year 2 and whose payment came within the one-year grant period (\$300,000).
 
 Modified accrual applies the accrual rule first and then the availability test, using the period the government has set for each kind of revenue. Property taxes of \$4,000,000 + \$150,000 are available; the \$100,000 collected in April is a deferred inflow of resources (unavailable revenue) at year-end. The grant's eligibility requirement was met when the county incurred the allowable costs, and the May payment falls within the one-year availability period for grants. Revenue is \$4,150,000 + \$300,000 = \$4,450,000.
+
+```drawing
+id: FIG-BAR-01220
+# The grant has a year to arrive, and the tax has 60 days
+text: A timeline. December 31, Year 2. A period: Taxes count. A period: Grants still count. February 15: Tax: $150,000. April 15: Tax: $100,000. May: Grant: $300,000.
+timeline 0..8
+- 0 w=300 December 31, Year 2
+- span green 0..2 Taxes count
+- span gray 2..8 Grants still count
+- 1.5 ^ w=300 February 15 ;; Tax: $150,000
+- 3.5 w=300 April 15 ;; __=yellow Tax: $100,000__
+- 5 ^ w=300 May ;; Grant: $300,000
+```
 
 </MultipleChoice>
 
@@ -255,6 +298,19 @@ Panda City receives a share of its state's sales tax. During Year 2, the state r
 
 To Panda City, a share of a state sales tax is a government-mandated or voluntary nonexchange transaction, but GASB 36 makes its timing match the state's: the city recognizes its share in the period the underlying sales occur, estimating it when the state has not yet reported it. In the general fund, the share must also be available. The \$340,000 arrived within 60 days after year-end, so Year 2 revenue is \$1,600,000 + \$340,000 = \$1,940,000.
 
+```drawing
+id: FIG-BAR-01221
+# The month of the sale decides, not the month of the check
+text: A timeline. A period: $300,000. A period: $1,600,000 of tax on Year 2 sales. A period: $340,000. November and December, Year 1. November and December, Year 2. February 25: The last check.
+timeline -2..14
+- span gray -2..0 $300,000
+- span green 0..10 $1,600,000 of tax on Year 2 sales
+- span green 10..12 $340,000
+- -1 w=300 November and // December, Year 1
+- 11 w=300 November and // December, Year 2
+- 13.8 ^ w=300 February 25 ;; The last check
+```
+
 </MultipleChoice>
 
 ### Income Taxes {/* #income-taxes */}
@@ -290,6 +346,25 @@ What amount should Panda City report as income tax revenue in its Year 2 governm
 
 An income tax is a derived tax revenue, recognized on the accrual basis in the period the underlying income is earned, net of estimated refunds: \$6,000,000 + \$500,000 + \$700,000 - \$400,000 = \$6,800,000. The \$450,000 remitted in January, Year 2, was tax on Year 1 wages, so it was Year 1 revenue. In the general fund, the \$700,000 paid in April falls outside the 60-day availability period, so fund revenue would be \$6,100,000.
 
+```drawing
+id: FIG-BAR-01222
+# April's payments count, because the income was Year 2's
+text: A running total: Remitted in Year 2, $6,000,000; in January, for December, plus $500,000; with returns in April, plus $700,000; expected refunds, minus $400,000; Year 2, $6,800,000.
+bridge h=360 $
+- (start) Remitted // in Year 2 | 6000000
+- In January, // for December | +500000
+- With returns // in April | +700000
+- Expected // refunds | -400000
+- (total) Year 2 | 6800000
+[phone]
+table | Amount
+- Remitted in Year 2 | $6,000,000
+- In January, for December | 500,000
+- With returns in April | 700,000
+- Expected refunds | (400,000)
+- (total) Year 2 | $6,800,000
+```
+
 </MultipleChoice>
 
 ---
@@ -319,6 +394,18 @@ On November 1, Year 1, Bear City levied \$5,000,000 of property taxes to finance
   > The Year 2 levy net of the 2% estimated to be uncollectible (\$100,000), all of it revenue of the year for which it was levied.
 
 On the accrual basis, property taxes are revenue of the period for which they are levied, net of estimated uncollectible amounts, whenever the levy is adopted or the cash is collected. The \$600,000 paid in Year 1 was a deferred inflow of resources at December 31, Year 1, and becomes revenue in Year 2. Year 2 revenue is \$5,000,000 - \$100,000 = \$4,900,000. In the general fund, the \$200,000 expected after the 60-day availability period would be a deferred inflow, so fund revenue would be \$4,700,000.
+
+```drawing
+id: FIG-BAR-01223
+# All that will ever be collected is Year 2 revenue
+text: A bar. The $5,000,000 levied for Year 2, by when it is paid: $600,000 (in Year 1), $3,900,000 (in Year 2) and $400,000 (in Year 3). The last $100,000 is never collected, so it is not revenue.
+stack max=5000000 The $5,000,000 levied for Year 2, by when it is paid
+- green 600000 $600,000 ;; In Year 1
+- green 3900000 $3,900,000 ;; In Year 2
+- green 400000 $400,000 ;; In Year 3
+- (hatch) 100000
+small The last $100,000 is never collected, so it is not revenue.
+```
 
 </MultipleChoice>
 
@@ -430,6 +517,19 @@ Bear City's municipal court imposed \$800,000 of fines during Year 2, of which t
 
 Fines are imposed nonexchange revenues, recognized when the government has an enforceable legal claim, here when the court imposes the fine, net of estimated uncollectible amounts. Year 2 revenue on the accrual basis is \$800,000 × 75% = \$600,000, however much of it was collected by year-end. In the general fund, the \$60,000 expected after the availability period would be a deferred inflow of resources, so fund revenue would be \$540,000.
 
+```drawing
+id: FIG-BAR-01224
+# Only the general fund asks when the fines will be paid
+text: Bars to compare. Government-wide: $600,000 (revenue) and $200,000 never. General fund: $540,000 (revenue) and $60,000 (too late).
+stack max=800000 Government-wide
+- green 600000 $600,000 ;; Revenue
+- (hatch) 200000 $200,000 never
+stack max=800000 General fund
+- green 540000 $540,000 ;; Revenue
+- dark 60000 $60,000 ;; Too late
+- (hatch) 200000
+```
+
 </MultipleChoice>
 
 ### The Lien Date and Next Year's Levy {/* #the-lien-date-and-next-years-levy */}
@@ -463,6 +563,18 @@ On October 1, Year 1, Grizzly County levied \$6,000,000 of property taxes to fin
   > This defers the gross levy. The receivable is recorded net of the \$120,000 allowance, and the deferred inflow equals the net amount.
 
 The county's enforceable legal claim arose on December 1, Year 1, so it records the receivable then, but the revenue belongs to Year 2, the year for which the taxes were levied. Until then, the net levy of \$6,000,000 - \$120,000 = \$5,880,000 is a deferred inflow of resources. At December 31, Year 1, that amount is matched by \$900,000 of cash and a net receivable of \$4,980,000.
+
+```drawing
+id: FIG-BAR-01225
+# The lien starts the receivable, the year starts the revenue
+text: A timeline. October 1, Year 1: Levy adopted. December 1, Year 1: Lien: the county can claim. January 1, Year 2. A period: Deferred inflow. A period: Revenue.
+timeline 0..4
+- 0 w=380 October 1, Year 1 ;; Levy adopted
+- 2 w=380 December 1, Year 1 ;; Lien: the county can claim
+- 3 w=380 January 1, Year 2
+- span gray 2..3 Deferred inflow
+- span green 3..4 Revenue
+```
 
 </MultipleChoice>
 
@@ -530,6 +642,16 @@ Kodiak County's \$2,000,000 federal grant reimburses allowable costs of a housin
 
 A reimbursement requirement is an eligibility requirement, so the advance was a liability (unearned revenue) in fiscal Year 1. Incurring \$1,200,000 of allowable costs in fiscal Year 2 meets the requirement for that amount, so on the accrual basis the advance and the \$700,000 billing become revenue. The fund also applies the availability test: the advance is already in hand and \$450,000 of the billing arrived within 90 days, but the \$250,000 due five months after year-end is a deferred inflow of resources (unavailable revenue). Fund revenue is \$500,000 + \$450,000 = \$950,000.
 
+```drawing
+id: FIG-BAR-01226
+# Costs of $1,200,000, less the payment that comes too late
+text: A bar. The $1,200,000 of allowable costs: $500,000 (already in hand), $450,000 (within 90 days) and $250,000 (five months after).
+stack max=1200000 The $1,200,000 of allowable costs
+- green 500000 $500,000 ;; Already in hand
+- green 450000 $450,000 ;; Within 90 days
+- (hatch) 250000 $250,000 ;; Five months after
+```
+
 </MultipleChoice>
 
 ### Example: A Time Requirement Only {/* #example-a-time-requirement-only */}
@@ -566,6 +688,19 @@ What amount should Kodiak report as grant revenue in its government-wide stateme
   > This recognizes the full federal award. On a cost-reimbursement grant, the eligibility requirements are met only as allowable costs are incurred.
 
 Grants are government-mandated or voluntary nonexchange transactions, recognized as revenue when all eligibility requirements are met. A purpose restriction is not an eligibility requirement, so the road grant is revenue now (and restricted net position). The reimbursement requirement limits the federal grant's revenue to the \$150,000 of costs incurred, and the unused \$250,000 of the advance is a liability. The fiscal Year 3 grant does not yet meet its time requirement, so it is a deferred inflow. Revenue is \$300,000 + \$150,000 = \$450,000.
+
+```drawing
+id: FIG-BAR-01227
+# How much of each grant's cash is revenue
+text: Bars to compare. For road repairs: $300,000. The federal advance: $150,000 (costs incurred) and $250,000 (a liability). For use in Year 3: $350,000 (deferred inflow).
+stack max=400000 For road repairs
+- green 300000 $300,000
+stack max=400000 The federal advance
+- green 150000 $150,000 ;; Costs incurred
+- (hatch) 250000 $250,000 ;; A liability
+stack max=400000 For use in Year 3
+- (hatch) 350000 $350,000 ;; Deferred inflow
+```
 
 </MultipleChoice>
 
@@ -653,6 +788,19 @@ What amount should Bear City report as revenue from these gifts in its fiscal Ye
 
 Gifts are voluntary nonexchange transactions, recognized when all eligibility requirements are met. A gift that may be used only in a future period is a deferred inflow until then, but gifts that must be held permanently or for a number of years are revenue when received, with the resulting net position restricted. Revenue is \$2,000,000 + \$500,000 + \$150,000 = \$2,650,000, and the youth sports gift becomes revenue in fiscal Year 3.
 
+```drawing
+id: FIG-BAR-01228
+# A gift to hold for 10 years is still revenue now
+text: Revenue now: $2,000,000 to hold for good; $500,000 to hold for 10 years; $150,000 for any time. Deferred inflow: $300,000 to use only in Year 3.
+buckets
+- Revenue now
+  - $2,000,000 to hold for good
+  - $500,000 to __hold for // 10 years__
+  - $150,000 for any time
+- Deferred inflow
+  - $300,000 to __use only // in Year 3__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01195">
@@ -669,6 +817,16 @@ During Year 2, a developer donated land for a park to Grizzly County. The develo
   > Government-wide, the gift is revenue at its \$1,100,000 acquisition value. The land is not a current financial resource, so the general fund reports no revenue.
 
 The government-wide statements record the donated land at its acquisition value, the price the county would pay to acquire equivalent land on the date of the gift, and recognize the same amount as revenue: \$1,100,000. The general fund uses the current financial resources measurement focus, so it reports neither the land nor any revenue from it; its only entry is the \$20,000 of recording fees, an expenditure.
+
+```drawing
+id: FIG-BAR-01229
+# What it would cost to buy, not what it would sell for
+text: Columns. The developer paid: $700,000. Could be sold for: $1,050,000. Would cost to buy: $1,100,000.
+columns h=340 $
+- gray The developer // paid | 700000
+- gray Could be // sold for | 1050000
+- green Would cost // to buy | 1100000
+```
 
 </MultipleChoice>
 
@@ -759,6 +917,21 @@ What amount should Bear City report as deferred inflows of resources in its Dece
   > This treats every early receipt as a deferred inflow. A deferred inflow arises only when time is all that is missing; the grant advance and the sales tax paid before the sale are liabilities.
 
 What cash received early becomes depends on why the revenue cannot yet be recognized. Property taxes received before the period for which they are levied, and grant money received when only a time requirement is unmet, are deferred inflows of resources: \$150,000 + \$100,000 = \$250,000. An advance on a cost-reimbursement grant before allowable costs are incurred (\$200,000) and derived taxes received before the underlying sale (\$30,000) are liabilities.
+
+```drawing
+id: FIG-BAR-01230
+# Two receipts are waiting only for the new year
+text: Only time is missing: Property taxes, $150,000; Aid for Year 3, $100,000; Deferred inflows. Something else is missing: Allowable costs: $200,000; The taxed sales: $30,000; Liabilities.
+buckets
+- Only time is missing
+  - Property taxes, $150,000
+  - Aid for Year 3, $100,000
+  - __Deferred inflows__
+- Something else is missing
+  - Allowable costs: $200,000
+  - The taxed sales: $30,000
+  - Liabilities
+```
 
 </MultipleChoice>
 

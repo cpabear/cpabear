@@ -48,6 +48,16 @@ On January 1, Year 1, Bear Co. paid \$4,200,000 for 100% of Sun Bear Co., whose 
 
 A defensive intangible asset, held to keep others from using it, is recognized at fair value measured on the basis of how market participants would use it, not at zero or at the acquirer's own lower value. Goodwill is \$4,200,000 - (\$3,100,000 + \$600,000) = \$500,000. Because Bear holds the name to keep competitors from using it, its useful life is the period over which its fair value is expected to diminish, 4 years, so Year 1 amortization is \$600,000 ÷ 4 = \$150,000.
 
+```drawing
+id: FIG-BAR-01231
+# Bear pays for the name, whether it uses it or not
+text: A bar. The $4,200,000 that Bear paid: $3,100,000 (everything else), $600,000 (trade name) and $500,000 (goodwill).
+stack max=4200000 The $4,200,000 that Bear paid
+- gray 3100000 $3,100,000 ;; Everything else
+- green 600000 $600,000 ;; Trade name
+- dark 500000 $500,000 ;; Goodwill
+```
+
 </MultipleChoice>
 
 ## Goodwill and Its Initial Measurement {/* #goodwill-and-its-initial-measurement */}
@@ -117,6 +127,17 @@ Polar plans to keep renewing the license. What total amount should Polar report,
 
 The identifiable net assets are \$1,500,000 + \$2,800,000 + \$700,000 + \$900,000 - \$2,200,000 = \$3,700,000, so goodwill is \$6,000,000 - \$3,700,000 = \$2,300,000. Goodwill and the broadcast license are indefinite-lived: neither is amortized, and both are tested for impairment at least annually. The customer relationships are finite-lived and amortized over 5 years. The total not amortized is \$2,300,000 + \$900,000 = \$3,200,000.
 
+```drawing
+id: FIG-BAR-01232
+# More than half of the price is never amortized
+text: A bar. The $6,000,000 that Polar paid: $2,100,000 (other net assets), $700,000 (customers), $900,000 (license) and $2,300,000 (goodwill).
+stack max=6000000 The $6,000,000 that Polar paid
+- gray 2100000 $2,100,000 ;; Other net assets
+- gray 700000 $700,000 ;; Customers
+- green 900000 $900,000 ;; License
+- green 2300000 $2,300,000 ;; Goodwill
+```
+
 </MultipleChoice>
 
 ## Impairment Indicators {/* #impairment-indicators */}
@@ -166,6 +187,22 @@ Kodiak bought the Brook trademark for \$500,000 and wrote it down to \$450,000 i
   > This measures Brook's loss from its \$500,000 cost. The Year 1 write-down made \$450,000 the new basis, and the earlier loss is never reversed.
 
 An indefinite-lived intangible other than goodwill is tested at the individual asset level by comparing its carrying amount with its fair value, with no recoverability step. Alpine's \$680,000 fair value exceeds its \$600,000 carrying amount, so it has no loss. Brook's loss is \$450,000 - \$320,000 = \$130,000, measured from the \$450,000 basis set by the Year 1 write-down, and \$320,000 becomes Brook's new carrying amount.
+
+```drawing
+id: FIG-BAR-01233
+# Alpine's extra value does nothing for Brook
+text: Columns. Alpine: $600,000 (Carrying amount), $680,000 (Fair value). Brook: $450,000 (Carrying amount), $320,000 (Fair value).
+columns h=360 $
+- (legend) gray Carrying amount
+- (legend) green Fair value
+- Alpine | 600000 | 680000
+- Brook | 450000 | 320000
+[phone]
+table | Alpine | Brook
+- Carrying amount | $600,000 | $450,000
+- Fair value | 680,000 | 320,000
+- (total) Loss | $0 | $130,000
+```
 
 </MultipleChoice>
 
@@ -230,6 +267,23 @@ Grizzly Inc., a private company, elected the accounting alternative for goodwill
 
 The goodwill from each business combination is amortized as a separate unit, and a revised life is a change in estimate, applied prospectively. The Cub Freight goodwill is \$600,000 - (4 × \$60,000) = \$360,000 on January 1, Year 5, and is amortized over 2 years at \$180,000 a year, leaving \$180,000; its cumulative period of 6 years is within the 10-year limit. The Cub Logistics goodwill is \$400,000 - (3 × \$50,000) = \$250,000 at December 31, Year 5. Total goodwill is \$180,000 + \$250,000 = \$430,000.
 
+```drawing
+id: FIG-BAR-01234
+# Each acquisition's goodwill has a clock of its own
+text: A table. Bought, Cub Freight: Year 1; Cub Logistics: Year 3. January 1, Year 5, Cub Freight: $360,000; Cub Logistics: $300,000. Year 5, Cub Freight: (180,000); Cub Logistics: (50,000). December 31, Year 5, Cub Freight: $180,000; Cub Logistics: $250,000.
+table | Cub Freight | Cub Logistics
+- Bought | Year 1 | Year 3
+- January 1, Year 5 | $360,000 | $300,000
+- Year 5 | (180,000) | (50,000)
+- (total) December 31, Year 5 | $180,000 | $250,000
+[phone]
+table | Freight | Logistics
+- Bought | Year 1 | Year 3
+- Start of Year 5 | $360,000 | $300,000
+- Year 5 | (180,000) | (50,000)
+- (total) End of Year 5 | $180,000 | $250,000
+```
+
 </MultipleChoice>
 
 ## Reclassification From Indefinite to Finite Life {/* #reclassification-from-indefinite-to-finite-life */}
@@ -271,6 +325,16 @@ On September 30, Year 4, Polar Inc., a public business entity, sold Cub Couriers
   > This leaves goodwill out of the carrying amount disposed of. When a business is sold from a reporting unit, a share of the unit's goodwill is included in its carrying amount.
 
 When a business within a reporting unit is sold, the goodwill included in its carrying amount is based on the relative fair values of the business sold and the part of the unit kept: \$1,500,000 × 30% = \$450,000. Because Cub Couriers was integrated, the whole unit benefits from the goodwill bought with it, so its own \$400,000 does not follow it. The carrying amount disposed of is \$900,000 + \$450,000 = \$1,350,000, and the loss is \$1,200,000 - \$1,350,000 = (\$150,000). The \$1,050,000 of goodwill left in the unit is then tested for impairment.
+
+```drawing
+id: FIG-BAR-01235
+# Which goodwill goes with what Polar sold
+text: Questions in order. Is it a business? If no: No goodwill goes. Was it integrated into the unit? If no: Its own: $400,000. At the end: 30% of the unit's: $450,000.
+fork
+- Is it a business? | No > No goodwill goes
+- Was it integrated into the unit? | No > Its own: $400,000
+- (end) 30% of the unit's: $450,000
+```
 
 </MultipleChoice>
 

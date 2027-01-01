@@ -59,6 +59,25 @@ What amount should Kodiak report as net investment in capital assets in its Dece
 
 Net investment in capital assets is capital assets net of accumulated depreciation and amortization, less the outstanding capital-related debt, including unamortized premiums and discounts. Net capital assets are \$48,000,000 - \$15,000,000 = \$33,000,000. The discount reduces the bonds' carrying amount to \$21,000,000 - \$600,000 = \$20,400,000. Net investment in capital assets is \$33,000,000 - \$20,400,000 - \$1,400,000 = \$11,200,000. The compensated absences liability has no related capital asset, so it reduces unrestricted net position.
 
+```drawing
+id: FIG-BAR-01250
+# The discount makes the debt that comes off smaller
+text: A running total: Assets, at cost, $48,000,000; depreciation, minus $15,000,000; bonds, less the discount, minus $20,400,000; vehicle leases, minus $1,400,000; net investment, $11,200,000.
+bridge h=360 $
+- (start) Assets, // at cost | 48000000
+- Depreciation | -15000000
+- Bonds, less // the discount | -20400000
+- Vehicle // leases | -1400000
+- (total) Net // investment | 11200000
+[phone]
+table | Amount
+- Assets, at cost | $48,000,000
+- Depreciation | (15,000,000)
+- Bonds, less the discount | (20,400,000)
+- Vehicle leases | (1,400,000)
+- (total) Net investment | $11,200,000
+```
+
 </MultipleChoice>
 
 ## Mixed-Purpose Debt and Refunding Bonds {/* #mixed-purpose-debt-and-refunding-bonds */}
@@ -87,6 +106,17 @@ What amount should Polar report as net investment in capital assets at December 
   > \$50,000,000 less the \$14,000,000 of bonds that built the fire station and the \$1,000,000 of lease liabilities.
 
 Debt is capital-related because of what the money paid for. Of the \$20,000,000 issue, \$14,000,000 built the fire station, \$4,000,000 covered a deficit, and \$2,000,000 is still unspent. Only the \$14,000,000 spent on the station reduces net investment in capital assets, along with the lease liabilities: \$50,000,000 - \$14,000,000 - \$1,000,000 = \$35,000,000. The \$4,000,000 deficit portion reduces unrestricted net position, the \$2,000,000 attributable to unspent proceeds offsets the restricted cash in restricted net position, and the net pension liability is not capital-related.
+
+```drawing
+id: FIG-BAR-01251
+# One bond issue, split by what the money paid for
+text: A bar. The $20,000,000 of bonds: Unspent, $14,000,000 (the station: comes off capital assets) and $4,000,000 (the deficit). The $2,000,000 not yet spent offsets the restricted cash.
+stack max=20000000 The $20,000,000 of bonds
+- dark 2000000 Unspent
+- green 14000000 $14,000,000 ;; The station: comes off capital assets
+- gray 4000000 $4,000,000 ;; The deficit
+small The $2,000,000 not yet spent offsets the restricted cash.
+```
 
 </MultipleChoice>
 
@@ -161,6 +191,16 @@ Bear City ordinances legally require hotel taxes to be spent on tourism and 911 
 
 Enabling legislation restricts net position when it authorizes the government to raise resources and includes a legally enforceable requirement that they be used only for the purposes it names. Spending part of the 911 fee on streets required Bear City to reevaluate that restriction, and the city concluded it is no longer enforceable, so the 911 fee resources are now unrestricted. That conclusion may prompt a review of the city's other enabling legislation, but it does not decide it. The hotel tax has been spent as its ordinance requires, and nothing suggests its restriction cannot be enforced, so the \$400,000 remains restricted net position, and it is part of the amount the notes disclose as restricted by enabling legislation.
 
+```drawing
+id: FIG-BAR-01252
+# Each ordinance is judged on its own
+text: A table. Spent on, 911 fee: Streets; Hotel tax: Tourism. Still enforceable?, 911 fee: No; Hotel tax: Yes. Net position, 911 fee: Unrestricted; Hotel tax: Restricted.
+table | 911 fee | Hotel tax
+- Spent on | Streets | Tourism
+- Still enforceable? | No | Yes
+- (total) Net position | Unrestricted | __Restricted__
+```
+
 </MultipleChoice>
 
 ## Unrestricted Net Position {/* #unrestricted-net-position */}
@@ -193,6 +233,19 @@ The county's general fund reports unassigned fund balance of \$3,000,000. What a
 
 Total net position is \$30,000,000 + \$8,000,000 - \$12,000,000 - \$9,000,000 - \$4,000,000 - \$2,000,000 = \$11,000,000. Only the road bonds are capital-related, so net investment in capital assets is \$30,000,000 - \$12,000,000 = \$18,000,000. With nothing restricted, unrestricted net position is the residual: \$11,000,000 - \$18,000,000 = (\$7,000,000). The school bonds, which financed assets the county does not own, and the landfill liability have no related capital asset, so they drive unrestricted net position below zero. The general fund's unassigned fund balance is measured on a different basis and is not used.
 
+```drawing
+id: FIG-BAR-01253
+# Outside capital assets, debts are larger than assets
+text: Bars to compare. Other assets: $8,000,000 and $7,000,000 short. Debts with no capital asset behind them: $9,000,000 (school bonds), $4,000,000 (landfill) and $2,000,000 (other).
+stack max=15000000 Other assets
+- gray 8000000 $8,000,000
+- (hatch) 7000000 __$7,000,000 short__
+stack max=15000000 Debts with no capital asset behind them
+- gray 9000000 $9,000,000 ;; School bonds
+- gray 4000000 $4,000,000 ;; Landfill
+- gray 2000000 $2,000,000 ;; Other
+```
+
 </MultipleChoice>
 
 ## Paying Down Capital Debt {/* #paying-down-capital-debt */}
@@ -213,6 +266,15 @@ During Year 2, Kodiak County paid \$600,000 of principal and \$200,000 of intere
   > This treats the interest as a reduction of the debt. Only principal reduces the bonds; interest is an expense with no effect on net investment in capital assets.
 
 Paying principal on capital-related debt reduces the debt against the capital assets, so net investment in capital assets rises by \$600,000, and unrestricted net position falls by the same amount as the cash leaves. Paying interest is an expense: it reduces cash and total net position by \$200,000, all in unrestricted net position. Unrestricted net position falls by \$600,000 + \$200,000 = \$800,000, and total net position falls only by the \$200,000 of interest. The bonds' original amount is not used.
+
+```drawing
+id: FIG-BAR-01254
+# Principal moves net position, and interest uses it up
+text: A bar. The $800,000 that leaves unrestricted net position: $600,000 of principal (moves to net investment in capital assets) and $200,000 of interest (an expense).
+stack max=800000 The $800,000 that leaves unrestricted net position
+- green 600000 $600,000 of principal ;; Moves to net investment in capital assets
+- (hatch) 200000 $200,000 of interest ;; An expense
+```
 
 </MultipleChoice>
 
@@ -243,6 +305,17 @@ Cr. Equipment[a] 500,000
 ```
 
 Net investment in capital assets falls by the full \$120,000 carrying amount, and the \$70,000 of unrestricted cash raises unrestricted net position. Total net position falls by the net of the two, the \$50,000 loss.
+
+```drawing
+id: FIG-BAR-01255
+# The full $120,000 leaves, and only $70,000 comes back
+text: Bars to compare. Before, in net investment in capital assets: $120,000 (equipment). After, in unrestricted net position: $70,000 (cash) and $50,000 loss.
+stack max=120000 Before, in net investment in capital assets
+- dark 120000 $120,000 ;; Equipment
+stack max=120000 After, in unrestricted net position
+- green 70000 $70,000 ;; Cash
+- (hatch) 50000 $50,000 loss
+```
 
 </MultipleChoice>
 

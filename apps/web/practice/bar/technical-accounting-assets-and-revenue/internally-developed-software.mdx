@@ -36,6 +36,21 @@ What amount should Panda capitalize as software development costs in Year 1?
 
 Software in a hosting arrangement falls under ASC 985-20 only if the customer has a contractual right to take possession of it at any time during the hosting period without significant penalty and it is feasible for the customer to run it on its own hardware or have an unrelated party host it. Both conditions hold, so Panda follows ASC 985-20. Without a detailed program design, technological feasibility comes with the working model on June 30, and capitalization runs until general release on October 1: \$160,000. The \$40,000 of evaluation and the \$250,000 of coding and testing before the working model are research and development expense, and the \$30,000 of hosting and support after release is expensed. Had either condition failed, the software would be internal-use software, and Panda would capitalize \$410,000 from the funding commitment.
 
+```drawing
+id: FIG-BAR-01236
+# The customer's right to take it moves the starting date
+text: A table. To be sold, Start: June 30, working model; Stop: October 1; Capitalized: $160,000. For internal use, Start: February 1, funding; Stop: October 1; Capitalized: $410,000.
+table Rules for software | Start | Stop | Capitalized
+- To be sold | June 30, working model | October 1 | __$160,000__
+- For internal use | February 1, funding | October 1 | $410,000
+[phone]
+table Software | To be sold | Internal use
+- Start | June 30 | February 1
+- Because of | Working model | Funding
+- Stop | October 1 | October 1
+- (total) Capitalized | __$160,000__ | $410,000
+```
+
 </MultipleChoice>
 
 ## The Three Stages {/* #the-three-stages */}
@@ -66,6 +81,19 @@ Over what period should Grizzly capitalize the qualifying costs of the system?
   > This waits for a working model, the milestone that establishes technological feasibility for software to be sold under ASC 985-20. Internal-use software does not wait for technological feasibility.
 
 Under ASC 350-40, capitalization begins when two things are true: the preliminary project stage is complete, and management with the relevant authority commits to funding the project and believes it is probable that the project will be completed and the software used as intended. Grizzly met the first condition on February 28 and the second on May 1, so capitalization begins on May 1. It stops when the software is substantially complete and ready for its intended use, which means all substantial testing is done: November 1. Neither the working model nor the date the system is placed in service matters for internal-use software.
+
+```drawing
+id: FIG-BAR-01237
+# Two of the five dates matter
+text: A timeline. A period: Capitalize. February 28: Vendor chosen. May 1: Funding. August 31: Working model. November 1: Ready for use. December 1: In service.
+timeline 0..12
+- span green 4..10 Capitalize
+- 1.9 ^ w=300 February 28 ;; Vendor chosen
+- 4 w=300 May 1 ;; __Funding__
+- 8 ^ w=300 August 31 ;; Working model
+- 10 w=300 November 1 ;; __Ready for use__
+- 11 ^ w=300 December 1 ;; In service
+```
 
 </MultipleChoice>
 
@@ -120,6 +148,17 @@ What total amount should Kodiak report as expense for the system in Year 1?
 
 The consultant's coding and configuration, the programmers' salaries, and the testing are application development costs, capitalized: \$280,000 + \$120,000 + \$80,000 = \$480,000. The feasibility study is preliminary project work, training is always expensed, and maintenance after go-live is post-implementation work, so \$60,000 + \$40,000 + \$20,000 = \$120,000 is expensed as incurred. Amortization begins on July 1: \$480,000 ÷ 4 × 6/12 = \$60,000. Year 1 expense for the system is \$120,000 + \$60,000 = \$180,000.
 
+```drawing
+id: FIG-BAR-01238
+# A third of the expense is amortization
+text: A bar. Year 1 expense of $180,000: $60,000 (study and evaluation), $40,000 (training), $20,000 (bug fixes) and $60,000 (half a year of $120,000).
+stack max=180000 Year 1 expense of $180,000
+- gray 60000 $60,000 ;; Study and evaluation
+- gray 40000 $40,000 ;; Training
+- gray 20000 $20,000 ;; Bug fixes
+- green 60000 $60,000 ;; Half a year of $120,000
+```
+
 </MultipleChoice>
 
 ## Software Completed in Modules {/* #software-completed-in-modules */}
@@ -149,6 +188,22 @@ What total amortization should Bear report for the system for Year 1?
 
 ASC 350-40 applies the amortization rule module by module. A module that works on its own is amortized from the date it is ready for its intended use, even if the whole system goes into service later. A module that depends entirely on another is amortized once both are ready. Payroll: \$300,000 ÷ 5 × 11/12 = \$55,000. Time tracking: \$240,000 ÷ 5 × 3/12 = \$12,000. Benefits, from October 1: \$180,000 ÷ 5 × 3/12 = \$9,000. Total Year 1 amortization is \$55,000 + \$12,000 + \$9,000 = \$76,000.
 
+```drawing
+id: FIG-BAR-01239
+# A module that depends on another has to wait for it
+text: Bars to compare. Payroll, ready on February 1: 11 months ($55,000). Time tracking, ready on October 1: 3 months ($12,000). Benefits, ready on May 1: Waits for time tracking and 3 months ($9,000).
+stack max=12 Payroll, ready on February 1
+- (hatch) 1
+- green 11 11 months ;; $55,000
+stack max=12 Time tracking, ready on October 1
+- (hatch) 9
+- green 3 3 months ;; $12,000
+stack max=12 Benefits, ready on May 1
+- (hatch) 4
+- dark 5 Waits for time tracking
+- green 3 3 months ;; $9,000
+```
+
 </MultipleChoice>
 
 ## Impairment and Abandonment {/* #impairment-and-abandonment */}
@@ -170,6 +225,25 @@ Polar Inc. capitalized \$800,000 of costs for a system for its own use, amortize
 
 Annual amortization is \$800,000 ÷ 8 = \$100,000, so the carrying amount at December 31, Year 3, is \$500,000. That exceeds the \$420,000 of undiscounted cash flows, so the system fails the recoverability test, and Polar recognizes a loss of \$500,000 - \$320,000 = \$180,000. The \$320,000 becomes the new cost basis, amortized over the 5 remaining years at \$64,000 a year. The loss is never reversed, so the higher fair value at the end of Year 4 changes nothing: \$320,000 - \$64,000 = \$256,000.
 
+```drawing
+id: FIG-BAR-01240
+# The loss stays, even after fair value recovers
+text: A running total: End of Year 3, $500,000; impairment, minus $180,000; Year 4 amortization, minus $64,000; end of Year 4, $256,000. The fair value of $450,000 at the end of Year 4 changes nothing.
+bridge h=360 $
+- (start) End of // Year 3 | 500000
+- Impairment | -180000
+- Year 4 // amortization | -64000
+- (total) End of // Year 4 | 256000
+small The fair value of $450,000 at the end of Year 4 changes nothing.
+[phone]
+table | Amount
+- End of Year 3 | $500,000
+- Impairment | (180,000)
+- Year 4 amortization | (64,000)
+- (total) End of Year 4 | $256,000
+small The fair value of $450,000 at the end of Year 4 changes nothing.
+```
+
 </MultipleChoice>
 
 ## Marketing Software Built for Internal Use {/* #marketing-software-built-for-internal-use */}
@@ -190,6 +264,15 @@ Grizzly Inc. developed an inventory system for its own use, with no plan to mark
   > This reports the gross license fee as revenue and the commission and installation as expenses. When the decision to market comes after development, proceeds are applied against the carrying amount instead.
 
 When a company decides to market internal-use software only after development is complete, ASC 350-40 applies the proceeds, net of direct incremental costs of marketing such as commissions and installation, against the software's carrying amount, and recognizes no profit until the carrying amount reaches zero. Grizzly's net proceeds are \$150,000 - \$12,000 - \$18,000 = \$120,000, which reduce the carrying amount from \$360,000 to \$240,000. License revenue is \$0, and Grizzly amortizes the remaining \$240,000 over the 4 remaining years: \$60,000 for Year 4.
+
+```drawing
+id: FIG-BAR-01241
+# The license money pays back cost before any revenue
+text: A bar. The system's carrying amount of $360,000: $120,000 (covered by the license) and $240,000 (amortized over 4 years).
+stack max=360000 The system's carrying amount of $360,000
+- (hatch) 120000 $120,000 ;; Covered by the license
+- green 240000 $240,000 ;; Amortized over 4 years
+```
 
 </MultipleChoice>
 
@@ -221,6 +304,18 @@ What amount should Bear report as research and development expense for Year 1?
   > This also expenses the payroll product's coding after the working model, as if capitalization waited for general release. Costs between technological feasibility and general release are capitalized.
 
 Under ASC 985-20, all costs incurred to establish technological feasibility are research and development. Without a detailed program design, feasibility comes with a working model that has been tested and confirmed to be consistent with the product design. The payroll product reached it on March 31, so its \$180,000 of earlier costs is research and development, and its \$240,000 from then until general release is capitalized. The budgeting product has not reached feasibility, so all \$330,000 of its costs is research and development, whatever management has committed. Research and development expense is \$180,000 + \$70,000 + \$260,000 = \$510,000. The \$50,000 of customer support after release is expensed, but it is not research and development.
+
+```drawing
+id: FIG-BAR-01242
+# Only a working model ends research and development
+text: Bars to compare. Payroll product: $180,000 (before the model), $240,000 (capitalized) and $50,000 (support). Budgeting product, with no model yet: $330,000 (all of it).
+stack max=470000 Payroll product
+- green 180000 $180,000 ;; Before the model
+- gray 240000 $240,000 ;; Capitalized
+- dark 50000 $50,000 ;; Support
+stack max=470000 Budgeting product, with no model yet
+- green 330000 $330,000 ;; All of it
+```
 
 </MultipleChoice>
 
@@ -303,6 +398,25 @@ Grizzly Inc. capitalized \$600,000 of costs for a software product that it sells
   > This amortizes on a straight-line basis in both years, the method for internal-use software. In Year 2 the revenue-based amount, \$240,000, is greater.
 
 Each year, amortization is the greater of the revenue-based amount and the straight-line amount, both applied to the unamortized cost at the start of the year. In Year 1, the revenue-based amount is \$600,000 × (\$300,000 ÷ \$2,000,000) = \$90,000, and the straight-line amount is \$600,000 ÷ 5 = \$120,000, so amortization is \$120,000, leaving \$480,000. In Year 2, the revenue-based amount is \$480,000 × (\$850,000 ÷ \$1,700,000) = \$240,000, and the straight-line amount is \$480,000 ÷ 4 = \$120,000, so amortization is \$240,000, leaving \$240,000.
+
+```drawing
+id: FIG-BAR-01243
+# A different method wins each year
+text: A running total: Cost, $600,000; Year 1: straight-line, minus $120,000; Year 2: by revenue, minus $240,000; end of Year 2, $240,000. The other amounts were $90,000 in Year 1 and $120,000 in Year 2.
+bridge h=360 $
+- (start) Cost | 600000
+- Year 1: // straight-line | -120000
+- Year 2: // by revenue | -240000
+- (total) End of // Year 2 | 240000
+small The other amounts were $90,000 in Year 1 and $120,000 in Year 2.
+[phone]
+table | Amount
+- Cost | $600,000
+- Year 1: straight-line | (120,000)
+- Year 2: by revenue | (240,000)
+- (total) End of Year 2 | $240,000
+small The other amounts were $90,000 in Year 1 and $120,000 in Year 2.
+```
 
 </MultipleChoice>
 

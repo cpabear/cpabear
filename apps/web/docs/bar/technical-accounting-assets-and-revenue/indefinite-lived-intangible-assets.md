@@ -58,6 +58,20 @@ Panda amortizes finite-lived intangible assets on a straight-line basis with no 
 
 An intangible asset is indefinite-lived when no legal, regulatory, contractual, competitive, economic, or other factor limits the period over which it is expected to contribute to cash flows. Renewals that the entity expects to make at little cost and without material changes count toward the useful life, so the trademark and the broadcast license are not amortized. The franchise has a fixed 10-year term and the customer list a 4-year life, so amortization is \$40,000 + \$50,000 = \$90,000.
 
+```drawing
+id: FIG-BAR-01152
+# A license that ends soon can still last for good
+text: Renewed at little cost: Trademark, 8 years left; License, 5 years left; No amortization. A life that ends: Franchise: $40,000 for each of 10 years; Customer list: $50,000 for each of 4 years.
+buckets
+- Renewed at little cost
+  - Trademark, 8 years left
+  - License, 5 years left
+  - __No amortization__
+- A life that ends
+  - Franchise: $40,000 // for each of 10 years
+  - Customer list: $50,000 // for each of 4 years
+```
+
 </MultipleChoice>
 
 ### Defensive Intangible Assets {/* #defensive-intangible-assets */}
@@ -86,6 +100,18 @@ On January 1, Year 1, Grizzly Inc. acquired Sun Bear Co., whose trade name has a
   > This treats the trade name as indefinite-lived because market participants would use it indefinitely. Grizzly holds it defensively, and its fair value will decline as it leaves the market, so it has a finite life.
 
 A defensive intangible asset, one the acquirer holds to keep others from using it rather than to use itself, is recognized at its fair value, measured as market participants would use it: \$800,000. Its useful life is the period over which its fair value is expected to diminish, which makes an indefinite life rare. Year 1 amortization is \$800,000 ÷ 4 = \$200,000, leaving a carrying amount of \$600,000.
+
+```drawing
+id: FIG-BAR-01153
+# The name lasts only as long as it keeps rivals away
+text: A timeline. January 1, Year 1: $800,000. December 31: $600,000. Its value is gone. Registration ends: Can be renewed. A period: Useful life: $200,000 a year.
+timeline 0..6
+- 0 w=320 January 1, Year 1 ;; $800,000
+- 1 ^ w=320 December 31 ;; __$600,000__
+- 4 w=320 Its value is gone
+- 5 ^ w=320 Registration ends ;; Can be renewed
+- span green 0..4 Useful life: $200,000 a year
+```
 
 </MultipleChoice>
 
@@ -118,6 +144,17 @@ On July 1, Year 2, Grizzly Inc., a public business entity, paid \$4,000,000 for 
 
 When an acquirer buys 100% of a business in a single transaction, goodwill is the consideration transferred less the fair value of the identifiable net assets acquired: \$4,000,000 - \$3,100,000 = \$900,000. Identifiable assets include intangibles the acquiree never recorded, such as Panda's customer list, and goodwill is only what is left over. Grizzly's own internally generated goodwill is not recognized at all.
 
+```drawing
+id: FIG-BAR-01154
+# The step up to fair value comes before goodwill
+text: A bar. The $4,000,000 that Grizzly paid: $2,600,000 (on Panda's books), $500,000 (step up) and $900,000 (goodwill). The step up includes $250,000 for the customer list.
+stack max=4000000 The $4,000,000 that Grizzly paid
+- gray 2600000 $2,600,000 ;; On Panda's books
+- dark 500000 $500,000 ;; Step up
+- green 900000 $900,000 ;; Goodwill
+small The step up includes $250,000 for the customer list.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00453">
@@ -134,6 +171,19 @@ Bear Co. holds 25% of Kodiak Corp., an equity method investment with a carrying 
   > \$2,700,000 paid, plus \$600,000 for the noncontrolling interest and \$1,000,000 for the previously held interest, less the \$3,600,000 of identifiable net assets.
 
 Goodwill is the consideration transferred, plus the fair value of the noncontrolling interest, plus the fair value of any previously held interest, less the fair value of the identifiable net assets: \$2,700,000 + \$600,000 + \$1,000,000 - \$3,600,000 = \$700,000. Remeasuring the original interest from \$800,000 to \$1,000,000 also gives Bear a \$200,000 gain in earnings.
+
+```drawing
+id: FIG-BAR-01155
+# The old 25% counts as part of the price, at fair value
+text: Bars to compare. Paid now, owned before, and owned by others: $2,700,000 (cash for 60%), $1,000,000 (the old 25%) and $600,000 (others' 15%). What it bought: $3,600,000 (identifiable net assets) and $700,000 (goodwill).
+stack max=4300000 Paid now, owned before, and owned by others
+- gray 2700000 $2,700,000 ;; Cash for 60%
+- dark 1000000 $1,000,000 ;; The old 25%
+- gray 600000 $600,000 ;; Others' 15%
+stack max=4300000 What it bought
+- gray 3600000 $3,600,000 ;; Identifiable net assets
+- green 700000 $700,000 ;; Goodwill
+```
 
 </MultipleChoice>
 
@@ -311,6 +361,20 @@ Kodiak Corp. carries a trademark at its \$1,000,000 cost and expects to use it i
 
 The impairment test for an indefinite-lived intangible other than goodwill compares the asset's carrying amount with its fair value, with no recoverability step. Year 1's loss is \$1,000,000 - \$820,000 = \$180,000. The \$820,000 is the new basis: the trademark is not amortized, because renewal at negligible cost keeps its life indefinite, and the Year 2 recovery is not recognized.
 
+```drawing
+id: FIG-BAR-01156
+# The write-down sets a new and lower basis
+text: Bars to compare. Cost: $1,000,000. End of Year 1, written down to fair value: $820,000: the new basis and $180,000 loss. End of Year 2, when fair value is $950,000: $820,000: no write-up and Ignored.
+stack max=1000000 Cost
+- gray 1000000 $1,000,000
+stack max=1000000 End of Year 1, written down to fair value
+- green 820000 $820,000: the new basis
+- (hatch) 180000 $180,000 loss
+stack max=1000000 End of Year 2, when fair value is $950,000
+- green 820000 $820,000: __no write-up__
+- (hatch) 130000 Ignored
+```
+
 </MultipleChoice>
 
 ---
@@ -457,6 +521,24 @@ Cr. Trade Name[a] 200,000
 Cr. Goodwill[a] 350,000
 ```
 
+```drawing
+id: FIG-BAR-01157
+# The trade name's loss comes first, then goodwill's
+text: A running total: Carrying amount, $5,100,000; trade name, minus $200,000; goodwill, minus $350,000; unit's fair value, $4,550,000.
+bridge h=360 min=4000000 $
+- (start) Carrying // amount | 5100000
+- Trade name | -200000
+- Goodwill | -350000
+- (total) Unit's // fair value | 4550000
+small The columns start at $4,000,000.
+[phone]
+table | Amount
+- Carrying amount | $5,100,000
+- Trade name | (200,000)
+- Goodwill | (350,000)
+- (total) Unit's fair value | $4,550,000
+```
+
 </MultipleChoice>
 
 ### Example 3: No Impairment {/* #example-3-no-impairment */}
@@ -501,6 +583,20 @@ Panda Industries, a public business entity, is a single reporting unit. At its a
 
 A reporting unit's market capitalization (here 1,000,000 × \$40 = \$40,000,000) need not be its fair value, because a buyer of the whole unit would pay a control premium for the benefits of control. Using the \$44,000,000 fair value, the shortfall is \$46,000,000 - \$44,000,000 = \$2,000,000, below the \$8,000,000 cap, so goodwill falls to \$6,000,000.
 
+```drawing
+id: FIG-BAR-01158
+# The control premium closes most of the gap
+text: Bars to compare. Carrying amount of the unit: $38,000,000 (other net assets) and $8,000,000 (goodwill). Its fair value: $40,000,000 (shares at $40) and $2,000,000 (loss). Before the loss comes the $4,000,000 control premium.
+stack max=46000000 Carrying amount of the unit
+- gray 38000000 $38,000,000 ;; Other net assets
+- dark 8000000 $8,000,000 ;; Goodwill
+stack max=46000000 Its fair value
+- gray 40000000 $40,000,000 ;; Shares at $40
+- green 4000000
+- (hatch) 2000000 $2,000,000 ;; Loss
+small Before the loss comes the $4,000,000 control premium.
+```
+
 </MultipleChoice>
 
 ---
@@ -540,6 +636,23 @@ Grizzly Inc., a private company, elected the accounting alternative for goodwill
 
 Under the private company alternative, goodwill is amortized and is tested for impairment only when a triggering event occurs, here at the entity level. After amortization, goodwill is \$1,200,000 - (3 × \$120,000) = \$840,000, so the entity's carrying amount is \$5,840,000. The loss is \$5,840,000 - \$5,600,000 = \$240,000, leaving goodwill of \$600,000 to amortize over the remaining seven years.
 
+```drawing
+id: FIG-BAR-01159
+# Amortization comes first, and the loss is only the rest
+text: A running total: Goodwill, January 1, Year 1, $1,200,000; three years of amortization, minus $360,000; impairment, minus $240,000; goodwill, end of Year 3, $600,000.
+bridge h=360 $
+- (start) Goodwill, // January 1, Year 1 | 1200000
+- Three years of // amortization | -360000
+- Impairment | -240000
+- (total) Goodwill, // end of Year 3 | 600000
+[phone]
+table | Amount
+- Goodwill, January 1, Year 1 | $1,200,000
+- Three years of amortization | (360,000)
+- Impairment | (240,000)
+- (total) Goodwill, end of Year 3 | $600,000
+```
+
 </MultipleChoice>
 
 ### Revising the Amortization Period {/* #revising-the-amortization-period */}
@@ -564,6 +677,18 @@ Polar Inc., a private company, elected the accounting alternative for goodwill. 
   > This keeps the original 8-year life (\$750,000 over the 6 years left). Polar may revise the remaining life when events warrant, up to the 10-year limit.
 
 After two years at \$125,000, goodwill is \$1,000,000 - \$250,000 = \$750,000. Polar may lengthen the remaining life, but the cumulative amortization period cannot exceed 10 years, so the revised remaining life is at most 10 - 2 = 8 years. Year 3 amortization is \$750,000 ÷ 8 = \$93,750.
+
+```drawing
+id: FIG-BAR-01160
+# Ten years is the limit, and two are already used
+text: A timeline. A period: $125,000. A period: 8 years left: $93,750 a year. January 1, Year 3: $750,000 left. Ten-year limit. 10 more years: Not allowed.
+timeline 0..12
+- span gray 0..2 $125,000
+- span green 2..10 8 years left: $93,750 a year
+- 2 w=300 January 1, Year 3 ;; $750,000 left
+- 10 ^ w=300 __Ten-year limit__
+- 12 w=300 10 more years ;; Not allowed
+```
 
 </MultipleChoice>
 
@@ -609,6 +734,24 @@ Polar Inc. carries a broadcast license at \$1,200,000 as an indefinite-lived int
 
 When an indefinite-lived intangible turns out to have a finite life, the entity first tests it for impairment as an indefinite-lived asset (fair value against carrying amount), then amortizes the new carrying amount prospectively over the remaining life. The test gives a loss of \$1,200,000 - \$1,040,000 = \$160,000. Amortization for Year 4 is \$1,040,000 ÷ 8 = \$130,000, leaving a carrying amount of \$910,000. Polar's Year 4 income statement shows both charges, \$290,000 in all.
 
+```drawing
+id: FIG-BAR-01161
+# Two charges in the year that the life becomes finite
+text: A running total: January 1, $1,200,000; impairment: down to fair value, minus $160,000; amortization: one of 8 years, minus $130,000; December 31, Year 4, $910,000.
+bridge h=360 min=700000 $
+- (start) January 1 | 1200000
+- Impairment: down // to fair value | -160000
+- Amortization: // one of 8 years | -130000
+- (total) December 31, // Year 4 | 910000
+small The columns start at $700,000.
+[phone]
+table | Amount
+- January 1 | $1,200,000
+- Impairment: down to fair value | (160,000)
+- Amortization: one of 8 years | (130,000)
+- (total) December 31, Year 4 | $910,000
+```
+
 </MultipleChoice>
 
 ### From Finite to Indefinite Life {/* #from-finite-to-indefinite-life */}
@@ -633,6 +776,25 @@ Panda Industries paid \$1,000,000 for a broadcast license on January 1, Year 1, 
   > This remeasures the license to its \$1,100,000 fair value when its life becomes indefinite and then records a loss when that falls to \$850,000. The license keeps its carrying amount; it is not written up.
 
 On January 1, Year 3, the license's carrying amount is \$1,000,000 - (2 × \$200,000) = \$600,000. When an amortized intangible is found to have an indefinite life, amortization stops and the asset is tested for impairment as an indefinite-lived asset. Its \$1,100,000 fair value exceeds \$600,000, so there is no loss, and at the December 31 test the \$850,000 fair value still exceeds it. Year 3 expense is \$0, and the license stays at \$600,000.
+
+```drawing
+id: FIG-BAR-01162
+# Amortization stops once the life has no end
+text: Columns. January 1, Year 1: $1,000,000. January 1, Year 2: $800,000. January 1, Year 3: $600,000. December 31, Year 3: $600,000. Fair value was $1,100,000 on January 1, Year 3, and $850,000 at year-end.
+columns h=360 $
+- January 1, // Year 1 | 1000000
+- January 1, // Year 2 | 800000
+- January 1, // Year 3 | 600000
+- green December 31, // Year 3 | 600000
+small Fair value was $1,100,000 on January 1, Year 3, and $850,000 at year-end.
+[phone]
+table Carrying amount |
+- Bought | $1,000,000
+- Two years at $200,000 | (400,000)
+- (total) January 1, Year 3 | $600,000
+- Year 3 | __0__
+- (total) December 31, Year 3 | $600,000
+```
 
 </MultipleChoice>
 
@@ -692,6 +854,18 @@ Polar Inc. has a reporting unit with \$900,000 of goodwill. Polar sells a busine
 
 Goodwill is allocated to the business sold based on relative fair values: \$900,000 × \$1,800,000 ÷ (\$1,800,000 + \$4,200,000) = \$270,000. The carrying amount disposed of is \$1,300,000 + \$270,000 = \$1,570,000, so the gain is \$1,800,000 - \$1,570,000 = \$230,000. The \$630,000 of goodwill left with the reporting unit is then tested for impairment.
 
+```drawing
+id: FIG-BAR-01163
+# 30% of the fair value takes 30% of the goodwill
+text: Bars to compare. Fair value of the whole unit: $1,800,000 (sold) and $4,200,000 (kept). Its goodwill: $270,000 (sold) and $630,000 (kept).
+stack max=6000000 Fair value of the whole unit
+- green 1800000 $1,800,000 ;; Sold
+- gray 4200000 $4,200,000 ;; Kept
+stack max=900000 Its goodwill
+- green 270000 $270,000 ;; Sold
+- gray 630000 $630,000 ;; Kept
+```
+
 </MultipleChoice>
 
 ### When Goodwill Does Not Follow Relative Fair Values {/* #when-goodwill-does-not-follow-relative-fair-values */}
@@ -737,6 +911,16 @@ On December 1, Year 2, Panda Industries, a public business entity, sold Cub Outf
   > This leaves goodwill out of the carrying amount disposed of. When a business is sold from a reporting unit, goodwill is included in its carrying amount.
 
 When a business that was never integrated into its reporting unit is sold, the current carrying amount of the goodwill acquired with it goes with it, rather than a share based on relative fair values. The carrying amount disposed of is \$2,500,000 + \$600,000 = \$3,100,000, so the gain is \$3,200,000 - \$3,100,000 = \$100,000. The unit keeps \$1,400,000 of goodwill.
+
+```drawing
+id: FIG-BAR-01164
+# A business kept apart takes its own goodwill with it
+text: A bar. The unit's $2,000,000 of goodwill: $600,000 (came with Cub Outfitters: sold) and $1,400,000 (stays with the unit). A share by fair value would be 40%, or $800,000.
+stack max=2000000 The unit's $2,000,000 of goodwill
+- green 600000 $600,000 ;; Came with Cub Outfitters: sold
+- gray 1400000 $1,400,000 ;; Stays with the unit
+small A share by fair value would be 40%, or $800,000.
+```
 
 </MultipleChoice>
 
@@ -801,6 +985,18 @@ On April 1, Year 2, Kodiak Corp. paid \$2,000,000 in cash for 80% of the voting 
 
 Goodwill is the consideration transferred, plus the fair value of the noncontrolling interest and of any previously held interest, less the fair value of the identifiable net assets. Here that amount is negative: \$2,000,000 + \$500,000 - \$2,800,000 = (\$300,000). Once Kodiak has rechecked that every asset and liability was identified and measured correctly, the \$300,000 is a bargain purchase gain in earnings, and no goodwill is recognized.
 
+```drawing
+id: FIG-BAR-01165
+# The net assets are worth more than both stakes
+text: Bars to compare. Identifiable net assets: $2,800,000. Paid, and owned by others: $2,000,000 (cash for 80%), $500,000 (others' 20%) and $300,000 (gain).
+stack max=2800000 Identifiable net assets
+- gray 2800000 $2,800,000
+stack max=2800000 Paid, and owned by others
+- gray 2000000 $2,000,000 ;; Cash for 80%
+- dark 500000 $500,000 ;; Others' 20%
+- (hatch) 300000 $300,000 ;; Gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00470">
@@ -843,6 +1039,23 @@ What total goodwill impairment loss should Bear recognize?
 
 A public business entity tests goodwill at the reporting unit level, and each unit stands alone. Retail: \$5,000,000 - \$4,600,000 = \$400,000, less than its \$800,000 of goodwill. Wholesale: \$3,000,000 - \$2,500,000 = \$500,000, capped at its \$300,000 of goodwill. Online: no impairment. The total loss is \$400,000 + \$300,000 = \$700,000.
 
+```drawing
+id: FIG-BAR-01166
+# Each unit's loss is the smaller of two amounts
+text: A table. Retail, Shortfall: $400,000; Goodwill: $800,000; Loss: $400,000. Wholesale, Shortfall: 500,000; Goodwill: 300,000; Loss: 300,000. Online, Shortfall: None; Goodwill: 400,000; Loss: 0. Total, Loss: $700,000.
+table Unit | Shortfall | Goodwill | Loss
+- Retail | $400,000 | $800,000 | $400,000
+- Wholesale | 500,000 | 300,000 | __300,000__
+- Online | None | 400,000 | 0
+- (total) Total | | | $700,000
+[phone]
+table In thousands | Shortfall | Goodwill | Loss
+- Retail | $400 | $800 | $400
+- Wholesale | 500 | 300 | __300__
+- Online | None | 400 | 0
+- (total) Total | | | $700
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00472">
@@ -859,6 +1072,16 @@ Grizzly Inc., a private company, elected the accounting alternative for goodwill
   > The alternative removes the annual test for goodwill, which is tested only on a triggering event. The trade name, an indefinite-lived intangible, is still tested at least annually.
 
 The private company alternative replaces the annual goodwill test with amortization and testing only when a triggering event occurs. It does not change the accounting for other indefinite-lived intangibles, which are not amortized and are tested for impairment at least annually, at the individual asset level. With no triggering event in Year 3, Grizzly tests the trade name but not the goodwill.
+
+```drawing
+id: FIG-BAR-01167
+# The election changes goodwill and nothing else
+text: A table. Amortized?, Goodwill: Yes; Trade name: No. Tested after a trigger?, Goodwill: Yes; Trade name: Yes. Tested every year?, Goodwill: No; Trade name: Yes.
+table Year 3 | Goodwill | Trade name
+- Amortized? | Yes | No
+- Tested after a trigger? | Yes | Yes
+- Tested every year? | No | __Yes__
+```
 
 </MultipleChoice>
 
@@ -886,6 +1109,25 @@ What amount should Polar report as goodwill amortization for Year 1?
 
 Without the intangibles election, goodwill would be \$3,000,000 - \$2,200,000 = \$800,000. The election subsumes into goodwill the customer-related intangibles that cannot be sold or licensed apart from the business and noncompetition agreements: \$300,000 + \$100,000 = \$400,000. Goodwill is \$1,200,000, and Year 1 amortization is \$1,200,000 ÷ 10 = \$120,000.
 
+```drawing
+id: FIG-BAR-01168
+# Two intangibles disappear into goodwill
+text: A running total: Before the election, $800,000; customer relationships, plus $300,000; noncompetition agreement, plus $100,000; goodwill, $1,200,000. The customer list can be sold on its own, so it stays out.
+bridge h=360 $
+- (start) Before the // election | 800000
+- Customer // relationships | +300000
+- Noncompetition // agreement | +100000
+- (total) Goodwill | 1200000
+small The customer list can be sold on its own, so it stays out.
+[phone]
+table | Amount
+- Before the election | $800,000
+- Customer relationships | 300,000
+- Noncompetition agreement | 100,000
+- (total) Goodwill | $1,200,000
+small The customer list can be sold on its own, so it stays out.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00474">
@@ -902,6 +1144,16 @@ On June 30, Year 2, Bear Co. sold a business for its \$2,000,000 fair value. The
   > This leaves goodwill out of the sale, so all \$1,000,000 stays with the unit and the shortfall grows to \$700,000. A business sold from a reporting unit takes a share of its goodwill.
 
 Goodwill is allocated to the business sold by relative fair values: \$1,000,000 × \$2,000,000 ÷ (\$2,000,000 + \$3,000,000) = \$400,000. The gain is \$2,000,000 - \$1,500,000 - \$400,000 = \$100,000. The remaining \$600,000 of goodwill is then tested: the retained unit's carrying amount is \$2,700,000 + \$600,000 = \$3,300,000, which exceeds its \$3,000,000 fair value by \$300,000, less than the goodwill. The impairment loss is \$300,000, leaving goodwill of \$300,000.
+
+```drawing
+id: FIG-BAR-01169
+# Part of the goodwill is sold, and part is lost
+text: A bar. The unit's $1,000,000 of goodwill: $400,000 (went with the business), $300,000 (impairment loss) and $300,000 (left).
+stack max=1000000 The unit's $1,000,000 of goodwill
+- dark 400000 $400,000 ;; Went with the business
+- green 300000 $300,000 ;; Impairment loss
+- gray 300000 $300,000 ;; Left
+```
 
 </MultipleChoice>
 
