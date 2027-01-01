@@ -107,16 +107,6 @@ Kingfisher Industries sets its remote access VPN, which uses TLS and requires mu
 
 The setting described is split tunneling: a connected device reaches the internet directly instead of through the corporate network. It saves bandwidth, but the traffic that leaves the tunnel never passes through the organization's web filters, intrusion prevention, or monitoring, even though the same device is connected to the corporate network at the same time. Organizations that allow it usually compensate with endpoint protections that travel with the device; otherwise, they send all traffic through the tunnel.
 
-```drawing
-id: FIG-ISC-00556
-# Some of the laptop's traffic passes no filter
-text: Employee's laptop: Corporate systems: Through the encrypted tunnel; Other websites: Past Kingfisher's filters.
-tree
-- Employee's laptop
-  - Corporate systems ;; Through the encrypted tunnel
-  - Other websites ;; __=yellow Past Kingfisher's filters__
-```
-
 </MultipleChoice>
 
 ### Wireless Network Security {/* #wireless-network-security */}
@@ -733,16 +723,6 @@ Many Bear Co. employees refuse to enroll their personal phones in mobile device 
   > A minimum operating system version addresses outdated, insecure devices. It does not let Bear erase its data or reassure employees about their privacy.
 
 BYOD policies must protect the organization's data on devices it does not own while respecting the owner's privacy. Containerization keeps work email, files, and approved apps in a separate, managed space. The organization controls only that space: it can require a passcode for it, encrypt it, and wipe it remotely, while the employee's personal data stays out of reach. The policy should also say plainly what the organization can and cannot see or erase.
-
-```drawing
-id: FIG-ISC-00562
-# Bear can empty one room without touching the rest
-text: An employee's own phone: Work container: Bear can erase it; Photos and messages: Out of Bear's reach.
-tree
-- An employee's own phone
-  - Work container ;; __Bear can erase it__
-  - Photos and messages ;; Out of Bear's reach
-```
 
 </MultipleChoice>
 
