@@ -72,6 +72,16 @@ What total amount must Sarah include in gross income for 2026 from these items?
 
 Sarah's gross income from these items is \$60,000 + \$30,000 of fees, \$4,000 for the furniture received in barter, and the \$1,000 recovery of premiums she deducted in 2025, a total of \$95,000. Fees are income whether or not a client issued a Form 1099, and the higher reporting threshold for 2026 does not change that. The \$10,000 of loan proceeds is not income, because it comes with an obligation to repay.
 
+```drawing
+id: FIG-REG-01172
+# Everything that came in is income, except the loan
+text: A bar. What Polar Co. received: $105,000: $65,000 (fees on a form, furniture, refund), $30,000 (fees with no form) and $10,000 (loan).
+stack max=105000 What Polar Co. received: $105,000
+- gray 65000 $65,000 ;; Fees on a form, furniture, refund
+- green 30000 __$30,000__ ;; Fees with no form
+- (hatch) 10000 $10,000 ;; Loan
+```
+
 </MultipleChoice>
 
 ### Deductible business expenses {/* #deductible-business-expenses */}
@@ -112,6 +122,21 @@ What amount may Jamie deduct on Schedule C for these items?
   > This adds the owner's health insurance. A self-employed owner deducts her own health insurance as an adjustment to income, not on Schedule C.
 
 Jamie deducts \$3,000 + \$2,000 + (50% × \$400) + \$1,500 = \$6,700 on Schedule C. Her \$6,000 of health insurance premiums is deductible too, but as an adjustment to income on Schedule 1, so it reduces her AGI without reducing Schedule C net profit or her self-employment tax.
+
+```drawing
+id: FIG-REG-01173
+# The return has two places for these costs
+text: Schedule C: $6,700: Supplies; Airfare and hotel; Half of her meals; Home office. Schedule 1: $6,000: Her own health insurance; Not in net profit, so it does not lower SE tax.
+buckets
+- Schedule C: $6,700
+  - Supplies
+  - Airfare and hotel
+  - Half of her meals
+  - Home office
+- Schedule 1: $6,000
+  - Her own health insurance
+  - __Not in net profit__, so it does not lower SE tax
+```
 
 </MultipleChoice>
 
@@ -160,6 +185,15 @@ Sarah operates Polar Co. as a sole proprietorship. She uses 400 square feet of h
 
 The simplified method allows \$5 per square foot of office space, counting no more than 300 square feet: \$5 × 300 = \$1,500. It takes the place of the actual home expenses, including depreciation, so Sarah deducts none of the interest, taxes, utilities, or insurance on Schedule C. If she itemizes, she deducts all of the mortgage interest and real estate taxes on Schedule A.
 
+```drawing
+id: FIG-REG-01174
+# The flat rate stops at 300 square feet
+text: A bar. Sarah's office: 400 square feet: 300 (at $5: a $1,500 deduction) and 100 (not counted).
+stack max=400 Sarah's office: 400 square feet
+- green 300 300 ;; At $5: a $1,500 deduction
+- (hatch) 100 100 ;; Not counted
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00675">
@@ -184,6 +218,20 @@ What home office deduction may Ana take for 2026, and what amount carries forwar
   > This ignores the income limit. Operating expenses and depreciation cannot create or increase a loss from the business.
 
 The limit for operating expenses and depreciation is the business's gross income less its other expenses and the business share of interest and taxes: \$6,000 - \$3,500 - \$2,000 = \$500. Ana deducts the \$2,000 of interest and taxes, then \$500 of the \$1,000 of operating expenses, and no depreciation, for a deduction of \$2,500 that brings the business to zero. The remaining \$500 of operating expenses and \$1,500 of depreciation, \$2,000 in all, carry forward to 2027.
+
+```drawing
+id: FIG-REG-01175
+# Home office costs take only the income that is left
+text: Bars to compare. Gross income: $6,000: $3,500 (other expenses), $2,000 (interest, taxes) and $500 (left). Home office costs: $4,500: $2,000 (interest, taxes), $500 (utilities) and $2,000 (carried to 2027).
+stack max=6000 Gross income: $6,000
+- gray 3500 $3,500 ;; Other expenses
+- dark 2000 $2,000 ;; Interest, taxes
+- green 500 $500 ;; Left
+stack max=6000 Home office costs: $4,500
+- dark 2000 $2,000 ;; Interest, taxes
+- green 500 $500 ;; Utilities
+- (hatch) 2000 __$2,000__ ;; Carried to 2027
+```
 
 </MultipleChoice>
 
@@ -228,6 +276,21 @@ What total amount may Jamie deduct for these items on Schedule C?
   > This deducts every meal in full and excludes only the tickets. Client and travel meals are 50% deductible, and the on-premises lunches are not deductible at all.
 
 Client meals and meals while traveling are 50% deductible: \$1,500 + \$600 = \$2,100. A holiday party for all employees is fully deductible: \$2,500. Entertainment, such as sports tickets for clients, is never deductible, and from 2026 meals provided on the premises for the employer's convenience are not deductible either. The deduction is \$2,100 + \$2,500 = \$4,600.
+
+```drawing
+id: FIG-REG-01176
+# Half, all, or nothing
+text: Half: Meals with clients: $1,500 of $3,000; Meals on trips: $600 of $1,200. All: Party for all employees: $2,500. Nothing: Basketball tickets; Lunches on the premises, from 2026.
+buckets
+- Half
+  - Meals with clients: $1,500 of $3,000
+  - Meals on trips: $600 of $1,200
+- All
+  - Party for all employees: $2,500
+- Nothing
+  - Basketball tickets
+  - Lunches on the premises, from 2026
+```
 
 </MultipleChoice>
 
@@ -284,6 +347,17 @@ Sarah operates Polar Co. as a sole proprietorship. Each log entry described belo
 
 Travel, gifts, and car expenses need adequate records, made at or near the time, of the amount, the time and place, and the business purpose. A receipt is also required for all lodging and for any other expense of \$75 or more. The \$60 cab fare, logged when it was paid, meets every requirement. The hotel bill lacks a receipt, the mileage lacks records made at the time, and the airfare lacks a business purpose, so none of them is deductible.
 
+```drawing
+id: FIG-REG-01177
+# Each record but one fails a test
+text: Questions in order. Was it recorded at or near the time? If no: Miles estimated at year end. Does the record show a business purpose? If no: The $120 airline ticket. Is there a receipt, if it needs one? If no: The $180 hotel: lodging needs one. At the end: The $60 cab fare.
+fork
+- Was it recorded at or near the time? | No > Miles estimated at year end
+- Does the record show a business purpose? | No > The $120 airline ticket
+- Is there a receipt, if it needs one? | No > The $180 hotel: lodging needs one
+- (end) The $60 cab fare
+```
+
 </MultipleChoice>
 
 ---
@@ -326,6 +400,16 @@ What amount may Sarah deduct as a business bad debt on Schedule C for 2026?
 
 A bad debt deduction requires basis. The \$8,000 fee was never reported as income under the cash method, so it has none. The \$5,000 lent to the supplier came out of Sarah's pocket for a business purpose, so it is a business bad debt, deducted as an ordinary loss on Schedule C. The \$1,000 loan to her cousin is a nonbusiness bad debt: because it is wholly worthless, Sarah reports a \$1,000 short-term capital loss on Schedule D, not a Schedule C deduction.
 
+```drawing
+id: FIG-REG-01178
+# First a basis, then a business reason
+text: Questions in order. Does Sarah have a basis in the debt? If no: The $8,000 fee: never in income. Was the loan made for the business? If no: Her cousin: a $1,000 capital loss. At the end: The supplier: $5,000 on Schedule C.
+fork
+- Does Sarah have a basis in the debt? | No > The $8,000 fee: never in income
+- Was the loan made for the business? | No > Her cousin: a $1,000 capital loss
+- (end) The supplier: $5,000 on Schedule C
+```
+
 </MultipleChoice>
 
 ---
@@ -356,6 +440,18 @@ Derek operates Grizzly Freight, a trucking business, as a sole proprietorship. I
   > This deducts all of the interest, as if the small business exemption applied. Grizzly Freight's average gross receipts exceed the threshold, so §163(j) applies.
 
 ATI starts with taxable income before business interest expense, removes business interest income, and, for tax years beginning after 2024, adds back depreciation: \$300,000 - \$20,000 + \$200,000 = \$480,000. The deduction is limited to business interest income plus 30% of ATI: \$20,000 + \$144,000 = \$164,000. The other \$86,000 of interest expense carries forward indefinitely.
+
+```drawing
+id: FIG-REG-01179
+# What sets the ceiling on Derek's interest deduction
+text: Bars to compare. The limit: $164,000: $144,000 (30% of the $480,000 of ATI) and $20,000 (interest income). Interest expense: $250,000: $164,000 (deducted) and $86,000 (carried forward).
+stack max=250000 The limit: $164,000
+- dark 144000 $144,000 ;; 30% of the $480,000 of ATI
+- gray 20000 $20,000 ;; Interest income
+stack max=250000 Interest expense: $250,000
+- green 164000 __$164,000__ ;; Deducted
+- (hatch) 86000 $86,000 ;; Carried forward
+```
 
 </MultipleChoice>
 
@@ -484,6 +580,27 @@ Lee's sole proprietorship, Cub Landscaping, has a 2026 Schedule C net profit of 
 
 Lee's QBI starts with \$80,000 of net profit and is reduced by the deductions attributable to the business that he takes as adjustments to income: half of his SE tax, his self-employed health insurance, and his SEP contribution. That leaves \$60,000. The savings account interest and his spouse's wages are not QBI. The deduction is the lesser of 20% × \$60,000 = \$12,000 or 20% × \$75,000 = \$15,000, so \$12,000.
 
+```drawing
+id: FIG-REG-01180
+# Three adjustments come off before the 20%
+text: A running total: Net profit, $80,000; half of SE tax, minus $5,652; health insurance, minus $6,348; SEP, minus $8,000; QBI, $60,000. The deduction is 20% of $60,000, or $12,000.
+bridge h=360 min=40000 $
+- (start) Net profit | 80000
+- Half of // SE tax | -5652
+- Health // insurance | -6348
+- SEP | -8000
+- (total) QBI | 60000
+small The columns start at $40,000. The deduction is 20% of $60,000, or $12,000.
+[phone]
+table | Amount
+- Net profit | $80,000
+- Half of SE tax | (5,652)
+- Health insurance | (6,348)
+- SEP | (8,000)
+- (total) QBI | $60,000
+small The deduction is 20% of $60,000, or $12,000.
+```
+
 </MultipleChoice>
 
 ---
@@ -540,6 +657,17 @@ What amount of Marcus's gain on the sale is ordinary income?
 
 The sale is treated as a sale of each asset. Inventory produces \$60,000 - \$45,000 = \$15,000 of ordinary income. The equipment's \$40,000 gain is less than the \$70,000 of depreciation taken (\$120,000 - \$50,000), so all of it is recaptured as ordinary income under §1245. Self-created goodwill held for years is a capital asset with no basis, so its \$150,000 gain is long-term capital gain. Ordinary income is \$15,000 + \$40,000 = \$55,000.
 
+```drawing
+id: FIG-REG-01181
+# One sale, three gains, two kinds of income
+text: A bar. Marcus's gain: $205,000: $150,000 (goodwill: capital gain), $40,000 (equipment) and $15,000 (inventory). Equipment and inventory bring ordinary income: $55,000.
+stack max=205000 Marcus's gain: $205,000
+- gray 150000 $150,000 ;; Goodwill: capital gain
+- green 40000 $40,000 ;; Equipment
+- green 15000 $15,000 ;; Inventory
+small Equipment and inventory bring ordinary income: $55,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00686">
@@ -565,6 +693,19 @@ What amount of Nora's gain on the sale is Section 1231 gain?
   > This adds the \$50,000 goodwill gain. Goodwill Nora built up herself is a capital asset, so its gain is long-term capital gain, not §1231 gain.
 
 The sale is treated as a sale of each asset. The inventory's \$10,000 gain is ordinary income. The equipment's \$35,000 gain is ordinary §1245 recapture up to the \$60,000 - \$35,000 = \$25,000 of depreciation taken, and the remaining \$10,000 is §1231 gain. The land is business property held more than a year and was never depreciated, so its \$30,000 gain is all §1231 gain. The self-created goodwill produces \$50,000 of long-term capital gain. Section 1231 gain is \$10,000 + \$30,000 = \$40,000.
+
+```drawing
+id: FIG-REG-01182
+# The equipment sold for more than it ever cost
+text: Bars to compare. Equipment: sold for $70,000, cost $60,000: $35,000 (basis), $25,000 (recapture, up to cost) and $10,000 (over cost). Land: sold for $80,000: $50,000 (basis) and $30,000 (all of the gain).
+stack max=80000 Equipment: sold for $70,000, cost $60,000
+- gray 35000 $35,000 ;; Basis
+- dark 25000 $25,000 ;; Recapture, up to cost
+- green 10000 __$10,000__ ;; Over cost
+stack max=80000 Land: sold for $80,000
+- gray 50000 $50,000 ;; Basis
+- green 30000 __$30,000__ ;; All of the gain
+```
 
 </MultipleChoice>
 
@@ -628,6 +769,18 @@ Jamie operates Bear Co., a design studio, as a sole proprietorship and has no wa
 
 Jamie's gross income includes every fee, whether or not a Form 1099 was issued, and the \$5,000 fair market value of the car received for her services, but not the loan proceeds: \$90,000. Less \$20,000 of expenses, net profit is \$70,000. Net earnings from self-employment are \$70,000 × 92.35% = \$64,645, below the wage base, so SE tax is \$64,645 × 15.3% = \$9,891. She deducts half, \$4,946, as an adjustment to income.
 
+```drawing
+id: FIG-REG-01183
+# Two trims before the 15.3% applies
+text: Bars to compare. Income: $85,000 of fees and a $5,000 car: $70,000 (net profit) and $20,000 (expenses). Net profit: $70,000: $64,645 (92.35%: taxed at 15.3%) and $5,355 (left out).
+stack max=90000 Income: $85,000 of fees and a $5,000 car
+- gray 70000 $70,000 ;; Net profit
+- (hatch) 20000 $20,000 ;; Expenses
+stack max=90000 Net profit: $70,000
+- green 64645 __$64,645__ ;; 92.35%: taxed at 15.3%
+- (hatch) 5355 $5,355 ;; Left out
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00688">
@@ -678,6 +831,17 @@ What amounts may Sarah deduct for 2026 as business bad debts on Schedule C and a
 
 Because Sarah uses the accrual method, the \$10,000 receivable was included in income and has basis, so the \$3,000 she charged off when it became partly worthless is a business bad debt. The supplier loan was made for a business reason, so its \$5,000 is a business bad debt as well, for \$8,000 on Schedule C. The \$2,000 personal loan is a nonbusiness bad debt; because it is wholly worthless, it is a \$2,000 short-term capital loss on Schedule D. Had it been only partly worthless, it would not be deductible yet.
 
+```drawing
+id: FIG-REG-01184
+# A business debt does not have to be a total loss
+text: A table. In part, Business debt: Deducted; Personal loan: Not yet. Wholly, Business debt: Deducted; Personal loan: Deducted. Where, Business debt: Schedule C; Personal loan: Schedule D. Sarah's, Business debt: $3,000 + $5,000; Personal loan: $2,000.
+table Worthless | Business debt | Personal loan
+- In part | __Deducted__ | Not yet
+- Wholly | Deducted | Deducted
+- Where | Schedule C | Schedule D
+- (total) Sarah's | $3,000 + $5,000 | $2,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00690">
@@ -695,6 +859,17 @@ Ana operates Panda Cleaning, a cleaning service, as a sole proprietorship. For 2
 
 Ana's QBI is her net profit reduced by the deductible half of her SE tax: \$100,000 - \$7,065 = \$92,935, and 20% of that is \$18,587. The deduction cannot exceed 20% of taxable income before the deduction, minus net capital gain: 20% × (\$80,000 - \$30,000) = \$10,000. Her deduction is the lesser amount, \$10,000. The capital gain is taxed at its own rates and is never part of QBI.
 
+```drawing
+id: FIG-REG-01185
+# Taxable income, without the stock gain, sets the cap
+text: Bars to compare. Qualified business income: $92,935: 20% is $18,587. Taxable income: $80,000: 20% is $10,000 and $30,000 (capital gain).
+stack max=92935 Qualified business income: $92,935
+- gray 92935 20% is $18,587
+stack max=92935 Taxable income: $80,000
+- green 50000 __20% is $10,000__
+- (hatch) 30000 $30,000 ;; Capital gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00691">
@@ -711,5 +886,17 @@ Nora breeds and sells show dogs as a sole proprietorship and materially particip
   > The activity is presumed to be a business, so all of its expenses are deducted on Schedule C, and the \$3,000 net loss offsets Nora's other income.
 
 The activity showed a profit in 3 of the 5 years ending with 2026, so it is presumed to be engaged in for profit, and nothing rebuts the presumption. It is therefore a business reported on Schedule C, not a hobby. Nora reports the \$9,000 of income and deducts all \$12,000 of expenses, and the \$3,000 net loss offsets her other income because she materially participates and neither the at-risk nor the excess business loss limit applies. Had the activity been a hobby, she would have reported the \$9,000 of income and deducted nothing.
+
+```drawing
+id: FIG-REG-01186
+# A profit in three of five years is enough
+text: A timeline. 
+timeline 0..5
+- year green 0..1 2022: profit
+- year gray 1..2 2023: loss
+- year green 2..3 2024: profit
+- year green 3..4 2025: profit
+- year gray 4..5 2026: loss
+```
 
 </MultipleChoice>

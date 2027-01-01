@@ -76,6 +76,17 @@ Gwen teaches high school chemistry. Her husband, Tom, coaches the school's footb
 
 Gwen is an eligible educator, so she deducts \$350 as an adjustment to income, and starting in 2026 the remaining \$800 - \$350 = \$450 is an itemized deduction with no cap and no 2%-of-AGI floor. Tom is a coach who does not teach, so he gets no adjustment, but the itemized layer covers interscholastic sports coaches, and all \$300 of his expenses is itemized. The couple deducts \$350 as an adjustment and \$450 + \$300 = \$750 as an itemized deduction.
 
+```drawing
+id: FIG-REG-01135
+# Only a teacher gets the $350 above the line
+text: Bars to compare. Gwen, who teaches: $800: $350 (adjustment) and $450 (itemized). Tom, who only coaches: $300: $300 (itemized).
+stack max=800 Gwen, who teaches: $800
+- green 350 $350 ;; Adjustment
+- gray 450 $450 ;; Itemized
+stack max=800 Tom, who only coaches: $300
+- gray 300 $300 ;; Itemized
+```
+
 </MultipleChoice>
 
 ---
@@ -140,6 +151,16 @@ In 2026, Jamie, age 56, is covered all year by a family high-deductible health p
 
 Jamie's total HSA limit is the \$8,750 family limit plus the \$1,000 catch-up for age 55 or older, \$9,750. His employer's \$1,500 is excluded from his income and uses up part of that limit, so he may deduct \$9,750 - \$1,500 = \$8,250. The other \$750 he contributed is an excess contribution, subject to a 6% excise tax unless he withdraws it, with its earnings, by the due date of his return.
 
+```drawing
+id: FIG-REG-01136
+# The employer's money uses the limit first
+text: A bar. Paid into Jamie's HSA: $10,500: $1,500 (employer), $8,250 (jamie: up to the limit of $9,750) and $750 (excess).
+stack max=10500 Paid into Jamie's HSA: $10,500
+- gray 1500 $1,500 ;; Employer
+- green 8250 __$8,250__ ;; Jamie: up to the limit of $9,750
+- (hatch) 750 $750 ;; Excess
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00452">
@@ -198,6 +219,19 @@ Nadia, age 57, has self-only coverage under her employer's high-deductible healt
 
 Nadia was eligible on the first day of each month from January through September, 9 months, and was not eligible on December 1, so the last-month rule does not apply. Her limit is 9/12 of the \$4,400 self-only limit plus the \$1,000 catch-up: 9/12 × \$5,400 = \$4,050. Her employer's \$1,050 is excluded from her income and counts against the limit, so she may deduct \$4,050 - \$1,050 = \$3,000. The other \$1,500 she contributed is an excess contribution.
 
+```drawing
+id: FIG-REG-01137
+# Nine months of coverage make nine twelfths of a limit
+text: A timeline. January 1. October 1: Changes plans. December 1: Not eligible. A period: HDHP: 9/12 of $5,400. A period: Other plan. $4,050, less the employer's $1,050, is $3,000.
+timeline 0..12 pad=0
+- 0 w=300 January 1
+- 9 w=300 October 1 ;; Changes plans
+- 11 ^ w=340 December 1 ;; Not eligible
+- span green 0..9 HDHP: 9/12 of $5,400
+- span gray 9..12 Other plan
+small $4,050, less the employer's $1,050, is $3,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00454">
@@ -214,6 +248,15 @@ Kendra, age 40, begins self-only coverage under a high-deductible health plan (H
   > Without the last-month rule, Kendra's limit was 3/12 × \$4,400 = \$1,100. The other \$3,300 is included in her 2027 gross income, with a 10% additional tax of \$330.
 
 Kendra was eligible on December 1, 2026, so the last-month rule let her contribute the full \$4,400 for 2026. In exchange, she had to remain eligible through December 31, 2027. She left the HDHP in July 2027 for a reason other than death or disability, so she fails the testing period. The amount that only the last-month rule allowed, \$4,400 - (3/12 × \$4,400) = \$3,300, is included in her gross income for 2027, the year of the failure, and carries a 10% additional tax of \$330.
+
+```drawing
+id: FIG-REG-01138
+# What Kendra earned, and what she only borrowed
+text: A bar. Her 2026 contribution: $4,400: $1,100 (three months) and $3,300 (only the last-month rule: taxed in 2027, plus 10%).
+stack max=4400 Her 2026 contribution: $4,400
+- gray 1100 $1,100 ;; Three months
+- green 3300 __$3,300__ ;; Only the last-month rule: taxed in 2027, plus 10%
+```
 
 </MultipleChoice>
 
@@ -280,6 +323,17 @@ Under a divorce decree entered in 2017, Sam pays his former spouse \$3,000 a mon
 
 Under a divorce or separation instrument executed before 2019, alimony is deductible by the payor and taxable to the payee. Child support is never deductible, and the amount by which payments will drop when a child reaches a certain age is treated as child support even if the decree does not call it that. Of Sam's \$3,000 monthly payment, \$1,000 is child support and \$2,000 is alimony: \$2,000 × 12 = \$24,000 is deductible, and his former spouse includes the same \$24,000 in income.
 
+```drawing
+id: FIG-REG-01139
+# The part that stops at age 18 is child support
+text: Bars to compare. Each month until their daughter is 18: $3,000: $2,000 (alimony) and $1,000 (child support). Each month after that: $2,000: $2,000 (alimony).
+stack max=3000 Each month until their daughter is 18: $3,000
+- green 2000 $2,000 ;; Alimony
+- (hatch) 1000 __=yellow $1,000__ ;; Child support
+stack max=3000 Each month after that: $2,000
+- green 2000 $2,000 ;; Alimony
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00457">
@@ -296,6 +350,17 @@ Four payments are made in cash under written divorce decrees. The decrees do not
   > A pre-2019 decree keeps the old treatment after a later modification unless the modification expressly adopts the new rules, and this one only changes the amount.
 
 Whether alimony is deductible depends on when the instrument was executed. A decree executed before 2019 keeps the old treatment, deductible by the payor and taxable to the payee, even after a later modification, unless the modification expressly adopts the new rules. The payment must also meet the other requirements, including that the former spouses not live in the same household. Only the payment under the 2016 decree that was modified just to raise the amount meets every test.
+
+```drawing
+id: FIG-REG-01140
+# A raise keeps the old rules, and adopting new ones does not
+text: Questions in order. Was the decree executed before 2019? If no: The 2020 decree. Does it still follow the old rules? If no: Changed in 2022 to adopt the new rules. Do the two live apart? If no: They share a home. At the end: Changed in 2022 only to raise the amount.
+fork
+- Was the decree executed before 2019? | No > The 2020 decree
+- Does it still follow the old rules? | No > Changed in 2022 to adopt the new rules
+- Do the two live apart? | No > They share a home
+- (end) Changed in 2022 only to raise the amount
+```
 
 </MultipleChoice>
 
@@ -333,6 +398,18 @@ Ken and Lia, both age 40, file a joint return for 2026. Ken earns \$11,000 of wa
   > This allows the full \$7,500 for each spouse. Their combined contributions are limited to their combined earned income of \$11,000.
 
 Each spouse may contribute up to the annual limit, and a spouse with no earnings may use the other's compensation, but the couple's combined contributions cannot exceed their combined compensation. Ken's \$11,000 of wages supports \$7,500 for Ken and \$11,000 - \$7,500 = \$3,500 for Lia, all deductible because neither is an active participant. Interest is not compensation, so the other \$4,000 Lia contributed is an excess contribution.
+
+```drawing
+id: FIG-REG-01141
+# Ken's wages have to cover both contributions
+text: Bars to compare. What they put in: $15,000: $7,500 (Ken), $3,500 (Lia) and $4,000 (lia: excess). Ken's wages: $11,000.
+stack max=15000 What they put in: $15,000
+- green 7500 $7,500 ;; Ken
+- green 3500 $3,500 ;; Lia
+- (hatch) 4000 $4,000 ;; Lia: excess
+stack max=15000 Ken's wages
+- gray 11000 $11,000
+```
 
 </MultipleChoice>
 
@@ -407,6 +484,17 @@ Rosa operates a consulting business as a sole proprietorship and has \$60,000 of
 
 A self-employed individual may deduct health insurance premiums for herself, her spouse, and her dependents, up to the net self-employment income of the business, but not for any month in which she or her spouse is eligible to participate in a subsidized plan of any employer. Rosa's husband was eligible from October, so only the January-through-September premiums count: 9 × \$900 = \$8,100, well within the limit based on her \$60,000 of profit.
 
+```drawing
+id: FIG-REG-01142
+# Being able to join ends the deduction
+text: A timeline. January 1. October 1: Her husband could join his employer's plan. A period: Deducted: 9 x $900. A period: Not deducted.
+timeline 0..12 pad=0
+- 0 w=300 January 1
+- 9 w=420 October 1 ;; Her husband could join his employer's plan
+- span green 0..9 Deducted: 9 x $900
+- span gray 9..12 Not deducted
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00461">
@@ -423,6 +511,16 @@ Felix is a self-employed designer with \$80,000 of net profit from his sole prop
   > This takes 25% of net profit, the rate that applies to an employee's compensation. A self-employed owner uses 20% of net earnings after the deduction for half of SE tax.
 
 A SEP allows contributions of up to 25% of compensation, but a self-employed owner's compensation is net earnings reduced by the deduction for half of SE tax and by the contribution itself, which works out to 20% of net earnings after the SE tax deduction. Felix's limit is 20% × (\$80,000 - \$5,652) = 20% × \$74,348 = \$14,870. The interest income is not earned income from the business, so it does not raise the limit.
+
+```drawing
+id: FIG-REG-01143
+# A fifth of what is left after half of the SE tax
+text: A bar. Felix's net profit: $80,000: $14,870 (20% for the SEP), $59,478 (the other 80% of $74,348) and $5,652 (half of SE tax).
+stack max=80000 Felix's net profit: $80,000
+- green 14870 __$14,870__ ;; 20% for the SEP
+- gray 59478 $59,478 ;; The other 80% of $74,348
+- (hatch) 5652 $5,652 ;; Half of SE tax
+```
 
 </MultipleChoice>
 
@@ -455,6 +553,18 @@ Mia, age 17, is claimed as a dependent on her parents' 2026 return. During 2026 
 
 A taxpayer who can be claimed as someone else's dependent gets a standard deduction equal to the greater of \$1,350 or earned income plus \$450 (for 2026), but no more than the regular basic standard deduction. Mia's wages give \$5,000 + \$450 = \$5,450. Her interest is unearned income and does not raise the limit, so her taxable income is \$6,500 - \$5,450 = \$1,050.
 
+```drawing
+id: FIG-REG-01144
+# Mia's wages shelter themselves, and only $450 more
+text: Bars to compare. Her income: $6,500: $5,000 (wages) and $1,500 (interest). Her return: $5,450 (standard deduction) and $1,050 (taxed).
+stack max=6500 Her income: $6,500
+- gray 5000 $5,000 ;; Wages
+- dark 1500 $1,500 ;; Interest
+stack max=6500 Her return
+- green 5450 __$5,450__ ;; Standard deduction
+- (hatch) 1050 $1,050 ;; Taxed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00463">
@@ -471,6 +581,17 @@ Ken and Lia file a joint return for 2026 and take the standard deduction. At the
   > Ken adds one \$1,650 amount for age, and Lia adds two, for age and blindness: \$32,200 + (3 × \$1,650) = \$37,150.
 
 The additional standard deduction is allowed per condition per person. Ken is 65 or older (one condition), and Lia is both 65 or older and blind (two conditions), so the couple adds three amounts at the married rate: 3 × \$1,650 = \$4,950. Their standard deduction is \$32,200 + \$4,950 = \$37,150. The senior deduction, if their MAGI allows it, is a separate deduction from AGI and is not part of the standard deduction.
+
+```drawing
+id: FIG-REG-01145
+# Count the conditions, not the people
+text: A table. 65 or older, Ken: Yes; Lia: Yes. Blind, Ken: No; Lia: Yes. Additions, Ken: 1; Lia: 2. 3 x $1,650 = $4,950, on top of $32,200.
+table | Ken | Lia
+- 65 or older | Yes | Yes
+- Blind | No | Yes
+- (total) Additions | 1 | 2
+small 3 x $1,650 = $4,950, on top of $32,200.
+```
 
 </MultipleChoice>
 
@@ -516,6 +637,27 @@ His insurance company reimbursed \$2,000 of the doctor and hospital bills. What 
 
 Deductible medical expenses are those paid and not reimbursed: \$7,000 - \$2,000 = \$5,000 of doctor and hospital bills, \$2,400 of health insurance premiums paid with after-tax dollars, and \$800 of prescription drugs, for \$8,200. Over-the-counter items other than insulin do not count. Only the amount above 7.5% of AGI (\$60,000 × 7.5% = \$4,500) is deductible: \$8,200 - \$4,500 = \$3,700.
 
+```drawing
+id: FIG-REG-01146
+# Felix's medical costs, down to what he deducts
+text: A running total: Doctor, hospital, $7,000; insurance paid back, minus $2,000; premiums, plus $2,400; drugs, plus $800; 7.5% of AGI, minus $4,500; deducted, $3,700.
+bridge h=380 $
+- (start) Doctor, // hospital | 7000
+- Insurance // paid back | -2000
+- Premiums | +2400
+- Drugs | +800
+- 7.5% of AGI | -4500
+- (total) Deducted | 3700
+[phone]
+table | Amount
+- Doctor, hospital | $7,000
+- Insurance paid back | (2,000)
+- Premiums | 2,400
+- Drugs | 800
+- 7.5% of AGI | (4,500)
+- (total) Deducted | $3,700
+```
+
 </MultipleChoice>
 
 ### Home Improvements and Travel for Medical Care {/* #home-improvements-and-travel-for-medical-care */}
@@ -543,6 +685,15 @@ In 2026, Hugo has AGI of \$100,000 and itemizes his deductions. On his doctor's 
 
 The elevator's cost is a medical expense only to the extent it exceeds the increase in the home's value: \$30,000 - \$10,000 = \$20,000. Its operating and maintenance costs (\$400) and Hugo's other expenses (\$3,000) bring the total to \$23,400. The floor is 7.5% × \$100,000 = \$7,500, so Hugo deducts \$23,400 - \$7,500 = \$15,900.
 
+```drawing
+id: FIG-REG-01147
+# Hugo got $10,000 of the elevator back in his home
+text: A bar. Cost of the elevator: $30,000: $10,000 (added to the home's value) and $20,000 (medical expense).
+stack max=30000 Cost of the elevator: $30,000
+- (hatch) 10000 $10,000 ;; Added to the home's value
+- green 20000 __$20,000__ ;; Medical expense
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00466">
@@ -559,6 +710,17 @@ Maya's son, Eli, age 10, needs outpatient treatment at a hospital in another cit
   > Both airfares (\$600) count, and lodging counts at \$50 a night for each of them, \$400 for the 4 nights. Meals do not count.
 
 Transportation for medical care counts, including the airfare of a parent who must go with a child: 2 × \$300 = \$600. Lodging away from home for care at a hospital counts up to \$50 a night for each person, including the parent, so the \$150 room counts at \$100 a night, or \$400 for 4 nights. Meals on the trip are not medical expenses. The total is \$600 + \$400 = \$1,000.
+
+```drawing
+id: FIG-REG-01148
+# The room counts at $50 a night for each of them
+text: A bar. One night in the hotel: $150: $50 (Maya), $50 (Eli) and $50 (not counted). Four nights at $100, and $600 of airfare, make $1,000.
+stack max=150 One night in the hotel: $150
+- green 50 $50 ;; Maya
+- green 50 $50 ;; Eli
+- (hatch) 50 $50 ;; Not counted
+small Four nights at $100, and $600 of airfare, make $1,000.
+```
 
 </MultipleChoice>
 
@@ -670,6 +832,17 @@ Paula, who files single, has MAGI of \$200,000 in 2026 and itemizes her deductio
 
 The SALT cap applies only to taxes claimed as personal itemized deductions. Paula's state income tax and home property tax total \$43,000, and her MAGI is below the \$505,000 phase-down threshold, so Schedule A allows \$40,400. The \$6,000 of property tax on the rental house is an expense of the rental activity, deducted on Schedule E with no cap. Her total deduction is \$40,400 + \$6,000 = \$46,400.
 
+```drawing
+id: FIG-REG-01149
+# Only the taxes on Schedule A have a cap
+text: Bars to compare. Schedule A: $43,000 on income and home: $40,400 (deducted) and $2,600 (over). Schedule E: $6,000 on the rental house: $6,000 (all of it).
+stack max=43000 Schedule A: $43,000 on income and home
+- green 40400 $40,400 ;; Deducted
+- (hatch) 2600 $2,600 ;; Over
+stack max=43000 Schedule E: $6,000 on the rental house
+- green 6000 __$6,000__ ;; All of it
+```
+
 </MultipleChoice>
 
 ### When Taxes Are Deductible {/* #when-taxes-are-deductible */}
@@ -697,6 +870,18 @@ Gina, who files single, has MAGI of \$120,000 and itemizes. During 2026, her emp
 
 Gina uses the cash method, so she deducts state income tax in the year she pays it, whatever year it is for. During 2026 she paid \$5,000 through withholding, \$800 in January for the fourth quarter of 2025, and \$600 with her 2025 return, a total of \$6,400, well under the \$40,400 SALT cap. The \$900 she pays in January 2027 will be part of her 2027 deduction.
 
+```drawing
+id: FIG-REG-01150
+# The day she pays decides the year
+text: A timeline. January 15, 2026: $800 for 2025. April 15, 2026: $600 for 2025. January 15, 2027: $900 for 2026. A period: Paid in 2026, with the $5,000 withheld. A period: .
+timeline 0..13 pad=0
+- 0.5 w=330 January 15, 2026 ;; $800 for 2025
+- 3.5 w=330 April 15, 2026 ;; $600 for 2025
+- 12.5 w=330 January 15, 2027 ;; $900 for 2026
+- span green 0..12 Paid in 2026, with the $5,000 withheld
+- span gray 12..13
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00471">
@@ -713,6 +898,17 @@ On April 1, 2026, Sarah sells her home to Derek. The real property tax on it for
   > This also lets Derek deduct the \$1,800 he paid for Sarah's share. He adds that amount to his basis in the home instead.
 
 Real property tax for the year of a sale is split between the seller and the buyer: the seller is treated as paying the tax for the days before the date of sale, and the buyer the tax for the rest of the year, beginning on that date. Sarah's share is 90 × \$20 = \$1,800, and Derek's is 275 × \$20 = \$5,500. Because Derek paid Sarah's share and she did not repay him, Sarah still deducts \$1,800 and adds it to her amount realized on the sale, while Derek deducts \$5,500 and adds \$1,800 to his basis in the home.
+
+```drawing
+id: FIG-REG-01151
+# The sale splits the tax, whoever pays the bill
+text: A timeline. April 1: The sale. December: Derek pays $7,300. A period: Sarah: $1,800. A period: Derek: 275 days, $5,500.
+timeline 0..365 pad=0
+- 90 w=330 April 1 ;; The sale
+- 335 w=400 December ;; Derek pays $7,300
+- span green 0..90 Sarah: $1,800
+- span gray 90..365 Derek: 275 days, $5,500
+```
 
 </MultipleChoice>
 
@@ -769,6 +965,16 @@ In 2026, Vera has AGI of \$120,000 and itemizes her deductions. She gives \$8,00
 
 Cash to a public charity is deductible in full, up to 60% of AGI. Stock held one year or less is ordinary income property, deductible at the lesser of its basis (\$14,000) or fair market value (\$20,000), up to 50% of AGI. Neither limit binds at \$120,000 of AGI. The \$22,000 total is then reduced by the 0.5% floor, \$120,000 × 0.5% = \$600, for a deduction of \$21,400. Had Vera held the stock for more than a year, it would have counted at its \$20,000 fair market value.
 
+```drawing
+id: FIG-REG-01152
+# Eight months is too short for full value
+text: A bar. Stock worth $20,000, held for 8 months: $14,000 (her basis counts) and $6,000 (the gain does not). With $8,000 of cash and less the $600 floor: $21,400.
+stack max=20000 Stock worth $20,000, held for 8 months
+- green 14000 __$14,000__ ;; Her basis counts
+- (hatch) 6000 $6,000 ;; The gain does not
+small With $8,000 of cash and less the $600 floor: $21,400.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00473">
@@ -785,6 +991,16 @@ Hal and Ines file a joint return for 2026 and take the standard deduction. Durin
   > This adds the gift to the donor-advised fund, which brings the total to \$2,300, capped at \$2,000. Gifts to donor-advised funds do not qualify.
 
 Starting in 2026, a taxpayer who takes the standard deduction may deduct up to \$1,000 (\$2,000 on a joint return) of cash gifts to public charities. Gifts to donor-advised funds and supporting organizations do not qualify, and neither do gifts of property, such as the clothing. Only the \$1,500 given to the church counts, and it is under the \$2,000 limit.
+
+```drawing
+id: FIG-REG-01153
+# Without itemizing, only one of the gifts counts
+text: Questions in order. Is the gift cash? If no: The clothing: $300. Does it go straight to a charity? If no: The donor-advised fund: $800. At the end: The church: $1,500, under the $2,000 limit.
+fork
+- Is the gift cash? | No > The clothing: $300
+- Does it go straight to a charity? | No > The donor-advised fund: $800
+- (end) The church: $1,500, under the $2,000 limit
+```
 
 </MultipleChoice>
 
@@ -812,6 +1028,16 @@ Lucia, a lawyer who normally bills \$100 an hour, has 2026 AGI of \$100,000 and 
   > This adds the value of Lucia's 40 hours at \$100 an hour. The value of services donated to a charity is never deductible.
 
 A payment for which the donor receives a benefit is a contribution only to the extent it exceeds the benefit's value, so the gala tickets give a \$400 contribution. Volunteer time is not deductible at any value. Lucia's contributions total \$4,000 + \$400 = \$4,400, well under the AGI limits, and the 0.5% floor of \$100,000 × 0.5% = \$500 leaves a deduction of \$3,900.
+
+```drawing
+id: FIG-REG-01154
+# Lucia bought a dinner and gave the rest
+text: A bar. Two tickets to the gala: $600: $200 (dinner and entertainment) and $400 (gift). With $4,000 to the church and less the $500 floor: $3,900.
+stack max=600 Two tickets to the gala: $600
+- (hatch) 200 $200 ;; Dinner and entertainment
+- green 400 __$400__ ;; Gift
+small With $4,000 to the church and less the $500 floor: $3,900.
+```
 
 </MultipleChoice>
 
@@ -928,6 +1154,17 @@ On March 1, 2026, Joy pays \$4,500 of points to obtain a 15-year mortgage to buy
 
 Points paid on a loan to buy the main home, secured by it, are deductible in full in the year paid, so Joy deducts the \$4,500. Points paid to refinance are deducted ratably over the new loan's term: \$3,600 ÷ 360 months = \$10 a month, and the loan was outstanding for October through December, so she deducts \$30 for 2026. Her deduction for points is \$4,500 + \$30 = \$4,530, and the remaining \$3,570 of refinancing points will be deducted over the rest of the loan.
 
+```drawing
+id: FIG-REG-01155
+# Points to buy come off now, and points to refinance slowly
+text: Bars to compare. To buy her main home: $4,500: $4,500 (all in 2026). To refinance the vacation home: $3,600: $3,570 (later, at $10 a month) and $30 (2026).
+stack max=4500 To buy her main home: $4,500
+- green 4500 __$4,500__ ;; All in 2026
+stack max=4500 To refinance the vacation home: $3,600
+- (hatch) 3570 $3,570 ;; Later, at $10 a month
+- green 30 __$30__ ;; 2026
+```
+
 </MultipleChoice>
 
 ### Investment Interest {/* #investment-interest */}
@@ -960,6 +1197,18 @@ In 2026, Theo pays \$12,000 of interest on a margin loan he used to buy taxable 
   > This counts the qualified dividends as investment income. Like net long-term capital gain, they count only if Theo elects to tax them at ordinary rates.
 
 Investment interest is deductible only up to net investment income, and any excess carries forward indefinitely. Qualified dividends and net long-term capital gain are left out of investment income unless the taxpayer elects to give up their preferential rates. Without the election, Theo's net investment income is the \$5,000 of interest, so he deducts \$5,000 and carries \$7,000 forward. Electing to treat \$7,000 of his dividends and gains as ordinary income would let him deduct all \$12,000 now, at the cost of the lower rate on that \$7,000.
+
+```drawing
+id: FIG-REG-01156
+# Dividends and gains do not count unless Theo elects it
+text: Bars to compare. His investment income: $16,000: $5,000 (interest: counts) and $11,000 (qualified dividends and gain: left out). The interest he paid: $12,000: $5,000 (deducted) and $7,000 (carried to 2027).
+stack max=16000 His investment income: $16,000
+- green 5000 $5,000 ;; Interest: counts
+- (hatch) 11000 $11,000 ;; Qualified dividends and gain: left out
+stack max=16000 The interest he paid: $12,000
+- green 5000 __$5,000__ ;; Deducted
+- (hatch) 7000 $7,000 ;; Carried to 2027
+```
 
 </MultipleChoice>
 
@@ -1010,6 +1259,27 @@ In 2027, a hurricane in a federally declared disaster area damages Victor's pers
   > This measures the loss by the car's \$30,000 basis: \$30,000 - \$4,000 - \$100 - \$6,000. The loss is the lesser of the decline in value (\$15,000) or the adjusted basis.
 
 Only the hurricane loss qualifies, because it occurred in a federally declared disaster area; the burglary is a personal theft with no casualty gains to offset. The car's loss is the lesser of its \$15,000 decline in value or its \$30,000 basis. Subtracting the \$4,000 reimbursement and the \$100 floor leaves \$10,900, and subtracting 10% of AGI (\$6,000) leaves a \$4,900 itemized deduction.
+
+```drawing
+id: FIG-REG-01157
+# What the hurricane leaves to deduct
+text: A running total: Loss in value, $15,000; insurance, minus $4,000; floor for the event, minus $100; 10% of AGI, minus $6,000; deducted, $4,900. The burglary was not a disaster, so the jewelry is left out.
+bridge h=380 $
+- (start) Loss in // value | 15000
+- Insurance | -4000
+- Floor for // the event | -100
+- 10% of AGI | -6000
+- (total) Deducted | 4900
+small The burglary was not a disaster, so the jewelry is left out.
+[phone]
+table | Amount
+- Loss in value | $15,000
+- Insurance | (4,000)
+- Floor for the event | (100)
+- 10% of AGI | (6,000)
+- (total) Deducted | $4,900
+small The burglary was not a disaster, so the jewelry is left out.
+```
 
 </MultipleChoice>
 
@@ -1104,6 +1374,15 @@ In 2026, Hal and Ines file jointly. Before the overall limit on itemized deducti
   > This applies 2/37 to all \$80,000 of itemized deductions. The base is the lesser of the deductions or the \$51,300 by which income plus deductions exceeds the bracket start.
 
 The reduction is 2/37 of the lesser of the itemized deductions or the amount by which taxable income (before the limit) plus itemized deductions exceeds the start of the 37% bracket. Here \$740,000 + \$80,000 - \$768,700 = \$51,300, which is less than \$80,000, so the reduction is 2/37 × \$51,300 = \$2,773. Only the deductions that offset income that would otherwise be taxed at 37% lose part of their value.
+
+```drawing
+id: FIG-REG-01158
+# Only the deductions at the top rate lose value
+text: A bar. Their itemized deductions: $80,000: $28,700 (below the 37% bracket) and $51,300 (in the 37% bracket: loses 2/37, or $2,773).
+stack max=80000 Their itemized deductions: $80,000
+- gray 28700 $28,700 ;; Below the 37% bracket
+- green 51300 __$51,300__ ;; In the 37% bracket: loses 2/37, or $2,773
+```
 
 </MultipleChoice>
 
@@ -1211,6 +1490,17 @@ In 2026, Grant, who files single, owns Cub Bakery, a sole proprietorship that is
 
 Grant's taxable income is below the threshold, so the SSTB and W-2 wage limits do not apply, and the bakery's W-2 wages do not matter. The deduction is the lesser of 20% × \$100,000 = \$20,000 or 20% × (\$110,000 - \$20,000) = \$18,000. Net capital gain is subtracted in the taxable income limit because it is already taxed at preferential rates.
 
+```drawing
+id: FIG-REG-01159
+# The stock gain is not in the income that counts
+text: Bars to compare. Income from the bakery: $100,000: 20% is $20,000. Taxable income: $110,000: 20% is $18,000 and $20,000 (gain).
+stack max=110000 Income from the bakery: $100,000
+- gray 100000 20% is $20,000
+stack max=110000 Taxable income: $110,000
+- green 90000 __20% is $18,000__
+- (hatch) 20000 $20,000 ;; Gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00484">
@@ -1227,6 +1517,16 @@ In 2026, Paige, who files single, has taxable income of \$400,000 before the QBI
   > This is 20% of QBI without the W-2 wage and property limit. Above the phase-in range, that limit applies in full.
 
 Twenty percent of QBI is \$60,000. Because Paige's taxable income is above the phase-in range, the W-2 wage and property limit applies in full. UBIA, the unadjusted basis immediately after acquisition, is generally the original cost of the business's depreciable property. The limit is the greater of 50% × \$80,000 = \$40,000 or (25% × \$80,000) + (2.5% × \$400,000) = \$20,000 + \$10,000 = \$30,000, so \$40,000. Engineering is not an SSTB, so the business still qualifies. The deduction is \$40,000, well under 20% of taxable income (\$80,000).
+
+```drawing
+id: FIG-REG-01160
+# The larger of two limits still cuts the deduction
+text: Columns. 20% of income: $60,000. Half of wages: $40,000. Wages and property: $30,000.
+columns h=360 $
+- gray 20% of // income | 60000
+- green Half of // wages | 40000
+- gray Wages and // property | 30000
+```
 
 </MultipleChoice>
 
@@ -1279,6 +1579,27 @@ Ruth, age 67, files single for 2026 and takes the standard deduction. Her AGI an
   > This leaves out the senior deduction: \$110,000 - \$18,150. For 2025 through 2028 it is allowed in addition to the standard deduction, whether or not the taxpayer itemizes.
 
 Ruth's standard deduction is the \$16,100 basic amount plus \$2,050 for being 65 or older. The senior deduction is a separate deduction from AGI: \$6,000 reduced by 6% of her MAGI above \$75,000, or \$6,000 - \$2,100 = \$3,900. Her taxable income is \$110,000 - \$16,100 - \$2,050 - \$3,900 = \$87,950.
+
+```drawing
+id: FIG-REG-01161
+# Ruth's age brings two deductions, not one
+text: A running total: AGI, $110,000; standard deduction, minus $16,100; extra for age 65, minus $2,050; senior deduction, minus $3,900; taxable income, $87,950. The senior deduction is $6,000, less 6% of $35,000.
+bridge h=380 min=80000 $
+- (start) AGI | 110000
+- Standard // deduction | -16100
+- Extra for // age 65 | -2050
+- Senior // deduction | -3900
+- (total) Taxable // income | 87950
+small The columns start at $80,000. The senior deduction is $6,000, less 6% of $35,000.
+[phone]
+table | Amount
+- AGI | $110,000
+- Standard deduction | (16,100)
+- Extra for age 65 | (2,050)
+- Senior deduction | (3,900)
+- (total) Taxable income | $87,950
+small The senior deduction is $6,000, less 6% of $35,000.
+```
 
 </MultipleChoice>
 
@@ -1344,6 +1665,16 @@ In 2026, Kai, who files single, works as a bartender at a hotel. He receives \$1
 
 Qualified tips are voluntary, so only the \$17,000 counts; the mandatory service charges are wages. The deduction, up to \$25,000, is reduced by \$100 for each \$1,000 of MAGI over \$150,000: (\$165,000 - \$150,000) ÷ \$1,000 × \$100 = \$1,500. Kai deducts \$17,000 - \$1,500 = \$15,500. All \$20,000 remains gross income and subject to Social Security and Medicare taxes.
 
+```drawing
+id: FIG-REG-01162
+# Only the tips that customers chose to leave
+text: A bar. Kai's tips and service charges: $20,000: $3,000 (not a tip), $15,500 (deducted) and $1,500 (phase-down).
+stack max=20000 Kai's tips and service charges: $20,000
+- (hatch) 3000 $3,000 ;; Not a tip
+- green 15500 __$15,500__ ;; Deducted
+- (hatch) 1500 $1,500 ;; Phase-down
+```
+
 </MultipleChoice>
 
 ### Car Loan Interest (2025-2028) {/* #car-loan-interest-2025-2028 */}
@@ -1374,6 +1705,17 @@ In 2026, Omar, who files single, has MAGI of \$106,000. He pays \$3,000 of inter
   > This skips the phase-out. Omar's MAGI exceeds the \$100,000 threshold for a single filer, so the deduction is reduced.
 
 For 2025 through 2028, interest on a loan to buy a new vehicle for personal use is deductible up to \$10,000 if the loan is secured by a first lien on the vehicle and the vehicle's final assembly occurred in the United States. Used vehicles do not qualify, so the \$700 is nondeductible personal interest. Omar's MAGI is \$6,000 over the \$100,000 threshold, so the \$3,000 is reduced by 6 × \$200 = \$1,200, to \$1,800. He may take the deduction whether or not he itemizes.
+
+```drawing
+id: FIG-REG-01163
+# The new car passes, and Omar's income trims it
+text: Bars to compare. Interest on the new SUV: $3,000: $1,800 (deducted) and $1,200 (6 x $200 of phase-out). Interest on the used pickup: $700: $700 (none).
+stack max=3000 Interest on the new SUV: $3,000
+- green 1800 __$1,800__ ;; Deducted
+- (hatch) 1200 $1,200 ;; 6 x $200 of phase-out
+stack max=3000 Interest on the used pickup: $700
+- (hatch) 700 $700 ;; None
+```
 
 </MultipleChoice>
 
@@ -1421,6 +1763,27 @@ Ava, a high school teacher who files single, works more than 900 hours during th
 
 Ava's gross income is \$80,000 + \$3,000 = \$83,000. Her adjustments are the \$150 early withdrawal penalty, \$350 of educator expenses (the cap; the other \$150 is an itemized deduction), and \$2,500 of student loan interest (the maximum), so her AGI is \$83,000 - \$3,000 = \$80,000. The medical floor is 7.5% × \$80,000 = \$6,000, and she deducts \$9,000 - \$6,000 = \$3,000.
 
+```drawing
+id: FIG-REG-01164
+# Adjustments come first, because they set the floor
+text: A running total: Gross income, $83,000; CD penalty, minus $150; supplies, up to the cap, minus $350; student loan interest, minus $2,500; AGI, $80,000. The medical floor is 7.5% of $80,000, or $6,000.
+bridge h=380 min=75000 $
+- (start) Gross // income | 83000
+- CD penalty | -150
+- Supplies, // up to the cap | -350
+- Student loan // interest | -2500
+- (total) AGI | 80000
+small The columns start at $75,000. The medical floor is 7.5% of $80,000, or $6,000.
+[phone]
+table | Amount
+- Gross income | $83,000
+- CD penalty | (150)
+- Supplies, up to the cap | (350)
+- Student loan interest | (2,500)
+- (total) AGI | $80,000
+small The medical floor is 7.5% of $80,000, or $6,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00491">
@@ -1454,6 +1817,17 @@ Nina, age 35, files single and earns \$60,000 of wages in 2026. She participates
   > This treats the Roth contribution as deductible up to the limit. Roth contributions are never deductible, so only the \$5,000 traditional contribution is.
 
 The annual limit applies per person, not per account, and traditional contributions count against it first. Nina's \$5,000 traditional contribution is within the \$7,500 limit, and because her MAGI is below the phase-out range, all \$5,000 is deductible even though she is an active participant. The most she may contribute to a Roth IRA is what is left of the limit, \$7,500 - \$5,000 = \$2,500, so \$3,000 - \$2,500 = \$500 of her Roth contribution is an excess contribution. It is subject to the 6% excise tax unless she withdraws it, with its earnings, by the due date of her return.
+
+```drawing
+id: FIG-REG-01165
+# One limit for both of Nina's IRAs
+text: A bar. What she put in: $8,000: $5,000 (traditional: uses the limit first), $2,500 (roth: the rest) and $500 (excess). The limit for the two together is $7,500.
+stack max=8000 What she put in: $8,000
+- gray 5000 $5,000 ;; Traditional: uses the limit first
+- green 2500 $2,500 ;; Roth: the rest
+- (hatch) 500 $500 ;; Excess
+small The limit for the two together is $7,500.
+```
 
 </MultipleChoice>
 
@@ -1489,6 +1863,19 @@ Tess, who files single, has 2026 AGI of \$40,000 and itemizes. In February 2026,
 
 Medical expenses are deducted in the year paid, so the \$5,000 hospital bill paid in 2026 counts even though the surgery was in 2025. The \$2,000 dental bill was paid with tax-free HSA money, and premiums paid before taxes through a cafeteria plan are excluded from income, so neither is deductible. Tess deducts \$5,000 - (7.5% × \$40,000) = \$5,000 - \$3,000 = \$2,000.
 
+```drawing
+id: FIG-REG-01166
+# Money that was never taxed brings no deduction
+text: Already free of tax: $2,000 for the dentist, from her HSA; $1,200 of premiums, before taxes. Paid with taxed money: $5,000 for the hospital, paid in 2026; Less the $3,000 floor: $2,000.
+buckets
+- Already free of tax
+  - $2,000 for the dentist, from her HSA
+  - $1,200 of premiums, before taxes
+- Paid with taxed money
+  - __$5,000 for the hospital__, paid in 2026
+  - Less the $3,000 floor: $2,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00495">
@@ -1505,6 +1892,17 @@ Dan is married and files a separate return for 2026. His MAGI is \$300,000, and 
   > This deducts the taxes in full. The SALT cap limits the deduction, and for an MFS filer it is half the regular amount.
 
 Each dollar amount in the SALT cap is halved for a married taxpayer filing separately. Dan's cap starts at \$40,400 ÷ 2 = \$20,200 and is reduced by 30% of his MAGI above \$505,000 ÷ 2 = \$252,500: 30% × (\$300,000 - \$252,500) = \$14,250. The reduced cap of \$20,200 - \$14,250 = \$5,950 is above the \$5,000 MFS floor, so Dan deducts \$5,950 of his \$27,000 of taxes.
+
+```drawing
+id: FIG-REG-01167
+# A separate return cuts every number in half
+text: A table. Starts at, Most filers: $40,400; Dan: $20,200. Shrinks from MAGI of, Most filers: 505,000; Dan: 252,500. Never goes below, Most filers: 10,000; Dan: 5,000. Dan is $47,500 over: $20,200 - $14,250 = $5,950.
+table The SALT cap | Most filers | Dan
+- Starts at | $40,400 | $20,200
+- Shrinks from MAGI of | 505,000 | 252,500
+- Never goes below | 10,000 | 5,000
+small Dan is $47,500 over: $20,200 - $14,250 = $5,950.
+```
 
 </MultipleChoice>
 
@@ -1523,6 +1921,18 @@ Wes, who files single, has AGI of \$400,000 in 2026 and itemizes his deductions.
 
 Long-term capital gain property given to a private nonoperating foundation generally counts at basis, but publicly traded stock counts at fair market value. Wes's gifts count at \$30,000 for the stock and \$15,000 for the land, \$45,000 in all, which is under the 20%-of-AGI limit of \$80,000. The 0.5% floor, \$400,000 × 0.5% = \$2,000, leaves a deduction of \$43,000.
 
+```drawing
+id: FIG-REG-01168
+# Full value for public stock, and only basis for land
+text: Bars to compare. The stock: $30,000: $30,000 (all of it counts). The land: $40,000: $15,000 (his basis) and $25,000 (gain: does not count). $45,000, less the $2,000 floor, is $43,000.
+stack max=40000 The stock: $30,000
+- green 30000 __$30,000__ ;; All of it counts
+stack max=40000 The land: $40,000
+- green 15000 __$15,000__ ;; His basis
+- (hatch) 25000 $25,000 ;; Gain: does not count
+small $45,000, less the $2,000 floor, is $43,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00497">
@@ -1539,6 +1949,16 @@ David and Elena file a joint return for 2026, with AGI of \$104,000, and itemize
   > This adds the \$1,500 of credit card interest. Credit card interest is personal interest, which is not deductible.
 
 Interest on acquisition debt for the main home is deductible, so the \$15,000 counts. Starting in 2026, mortgage insurance premiums are again treated as qualified residence interest, but they are reduced by 10% for each \$1,000 of AGI over \$100,000. AGI is \$4,000 over, so the premiums are reduced by 40%, from \$2,000 to \$1,200. Credit card interest is nondeductible personal interest. The total is \$15,000 + \$1,200 = \$16,200.
+
+```drawing
+id: FIG-REG-01169
+# Each $1,000 over the line takes a tenth
+text: A bar. Mortgage insurance premiums: $2,000: $1,200 (counts as interest) and $800 (40%: AGI is $4,000 over). With the $15,000 of mortgage interest: $16,200.
+stack max=2000 Mortgage insurance premiums: $2,000
+- green 1200 __$1,200__ ;; Counts as interest
+- (hatch) 800 $800 ;; 40%: AGI is $4,000 over
+small With the $15,000 of mortgage interest: $16,200.
+```
 
 </MultipleChoice>
 
@@ -1574,6 +1994,17 @@ In 2026, Bear Builders Inc., an S corporation that builds homes, pays its sole s
 
 Sam's AGI is \$40,000 + \$60,000 = \$100,000, and his taxable income before the QBI deduction is \$100,000 - \$16,100 = \$83,900. His QBI is the \$60,000 of ordinary income allocated to him; the reasonable compensation paid to him as a shareholder-employee is not QBI, and the distribution does not matter. The deduction is the lesser of 20% × \$60,000 = \$12,000 or 20% × \$83,900 = \$16,780, so \$12,000.
 
+```drawing
+id: FIG-REG-01170
+# One company, three payments, one that counts
+text: What Sam gets from Bear Builders: Wages: $40,000: Not QBI; Profit: $60,000: 20% is $12,000; Cash: $25,000: Not QBI.
+tree
+- What Sam gets from Bear Builders
+  - Wages: $40,000 ;; Not QBI
+  - Profit: $60,000 ;; __20% is $12,000__
+  - Cash: $25,000 ;; Not QBI
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00500">
@@ -1590,5 +2021,26 @@ In 2026, Tom, a server who files single, earns \$40,000 of wages plus \$12,000 o
   > Tom's AGI includes his \$40,000 of wages and \$12,000 of tips. Neither the tips deduction nor the car loan interest deduction reduces AGI.
 
 Tips are gross income, so Tom's gross income and AGI are \$40,000 + \$12,000 = \$52,000. The deductions for qualified tips (\$12,000) and car loan interest (\$2,500) are taken after AGI, in addition to the standard deduction, so they reduce his taxable income but not his AGI.
+
+```drawing
+id: FIG-REG-01171
+# These two deductions come after AGI
+text: A running total: Wages, $40,000; tips, plus $12,000; AGI, $52,000; deduction for tips, minus $12,000; car loan interest, minus $2,500. The standard deduction comes off after AGI too.
+bridge h=380 min=30000 $
+- (start) Wages | 40000
+- Tips | +12000
+- (total) AGI | 52000
+- Deduction // for tips | -12000
+- Car loan // interest | -2500
+small The columns start at $30,000. The standard deduction comes off after AGI too.
+[phone]
+table | Amount
+- Wages | $40,000
+- Tips | 12,000
+- (total) AGI | $52,000
+- Deduction for tips | (12,000)
+- Car loan interest | (2,500)
+small The standard deduction comes off after AGI too.
+```
 
 </MultipleChoice>

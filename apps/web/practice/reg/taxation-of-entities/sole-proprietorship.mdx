@@ -57,6 +57,16 @@ Jamie operates Bear Co. as a sole proprietorship from a downtown office she rent
 
 A sole proprietor deducts vehicle expenses using either actual costs or the standard mileage rate. Under the standard mileage rate, the deduction is business miles times the rate, and the rate stands in for the car's operating costs, such as gas, insurance, repairs, and depreciation. Jamie's business miles are the 9,000 she drove between the office and client sites; the 4,000 commuting miles and the 2,000 personal miles do not count. Her deduction is 9,000 × \$0.725 = \$6,525, and the \$3,900 of gas and insurance adds nothing to it.
 
+```drawing
+id: FIG-REG-01237
+# Only the miles between the office and clients count
+text: A bar. Miles that Jamie drove: 15,000: 9,000 (to clients: $6,525), 4,000 (commuting) and 2,000 (errands).
+stack max=15000 Miles that Jamie drove: 15,000
+- green 9000 9,000 ;; To clients: $6,525
+- (hatch) 4000 4,000 ;; Commuting
+- (hatch) 2000 2,000 ;; Errands
+```
+
 </MultipleChoice>
 
 ## Home office deduction {/* #home-office-deduction */}
@@ -78,6 +88,17 @@ Sarah operates Polar Co. as a sole proprietorship, using 250 square feet of her 
 
 Under the regular method, Sarah deducts the business percentage of the home's actual expenses: 250 ÷ 2,500 = 10%. The business share of mortgage interest and real estate taxes is 10% × \$20,000 = \$2,000; of utilities and insurance, 10% × \$4,200 = \$420; and depreciation on the office portion is \$900. Because Polar Co.'s gross income is far above its expenses, the income limit cuts none of it: \$2,000 + \$420 + \$900 = \$3,320. The other 90% of the interest and taxes may go on Schedule A if Sarah itemizes.
 
+```drawing
+id: FIG-REG-01238
+# The office takes a tenth of each cost of the home
+text: A table. Interest and taxes, Home: $20,000; Office, 10%: $2,000. Utilities and insurance, Home: 4,200; Office, 10%: 420. Depreciation, office only, Office, 10%: 900. Deduction, Office, 10%: $3,320.
+table Cost | Home | Office, 10%
+- Interest and taxes | $20,000 | $2,000
+- Utilities and insurance | 4,200 | 420
+- Depreciation, office only | | 900
+- (total) Deduction | | $3,320
+```
+
 </MultipleChoice>
 
 ## Business meals and entertainment {/* #business-meals-and-entertainment */}
@@ -98,6 +119,15 @@ In 2026, Jamie's sole proprietorship, Bear Co., pays \$6,000 for free lunches it
   > Starting in 2026, meals provided on the premises for the employer's convenience are not deductible, while employees may still exclude them from income.
 
 Through 2025, meals an employer provided on its premises for its own convenience were 50% deductible. Starting in 2026, they are not deductible at all, so Jamie deducts none of the \$6,000. The change affects only the employer: the employees may still exclude the meals from income. The lunches are therefore tax free to the employees and produce no deduction for Bear Co.
+
+```drawing
+id: FIG-REG-01239
+# The 2026 change reached only the employer's side
+text: A table. Jamie deducts, Through 2025: Half; From 2026: Nothing. Employees' income, Through 2025: None; From 2026: None.
+table A lunch on the premises | Through 2025 | From 2026
+- Jamie deducts | Half | __Nothing__
+- Employees' income | None | None
+```
 
 </MultipleChoice>
 
@@ -148,6 +178,18 @@ Derek operates Grizzly Freight as a sole proprietorship. Its gross receipts were
   > This tests only 2025's gross receipts, which are below \$32 million. The exemption looks at average annual gross receipts for the three prior years, which are \$33 million here.
 
 The small business exemption turns on average annual gross receipts for the three prior years: (\$36 million + \$34 million + \$29 million) ÷ 3 = \$33 million, which exceeds the \$32 million threshold, so §163(j) applies. ATI starts with taxable income figured without the business interest expense and, for tax years beginning after 2024, before depreciation: \$100,000 + \$400,000 + \$300,000 = \$800,000. With no business interest income, the deduction is limited to 30% × \$800,000 = \$240,000. The other \$160,000 carries forward indefinitely.
+
+```drawing
+id: FIG-REG-01240
+# One smaller year does not pass the test
+text: Columns. 2023: $36. 2024: $34. 2025: $29. Average: $33. Gross receipts in millions. The average is over $32 million, so the limit applies.
+columns h=360 $
+- gray 2023 | 36
+- gray 2024 | 34
+- gray 2025 | 29
+- green Average | 33
+small Gross receipts in millions. The average is over $32 million, so the limit applies.
+```
 
 </MultipleChoice>
 
@@ -201,6 +243,17 @@ In 2026, Theo's sole proprietorship, Kodiak Repair, has gross receipts of \$210,
 
 SE tax starts with Schedule C net profit: \$210,000 - \$120,000 = \$90,000. The \$30,000 Theo withdrew is not deductible: a sole proprietor is not his own employee, and taking cash out of the business does not reduce its profit. Net earnings from self-employment are \$90,000 × 92.35% = \$83,115, below the \$184,500 wage base, so the full 15.3% applies: \$83,115 × 15.3% = \$12,717. The interest from his personal savings is not business income. Theo deducts half of the tax, \$6,358, as an adjustment to income.
 
+```drawing
+id: FIG-REG-01241
+# The money Theo took home is still profit
+text: A bar. Gross receipts: $210,000: $120,000 (expenses), $30,000 (withdrawn) and $60,000 (left in). SE tax starts with both: $90,000.
+stack max=210000 Gross receipts: $210,000
+- (hatch) 120000 $120,000 ;; Expenses
+- green 30000 $30,000 ;; Withdrawn
+- green 60000 $60,000 ;; Left in
+small SE tax starts with both: $90,000.
+```
+
 </MultipleChoice>
 
 ## Figuring QBI from Schedule C {/* #figuring-qbi-from-schedule-c */}
@@ -242,5 +295,17 @@ Owen, who files single, earns \$400,000 of wages from Polar Inc. and materially 
   > This deducts the whole loss. The excess business loss limit caps a noncorporate taxpayer's net business loss, and wages do not count as business income in applying it.
 
 A Schedule C loss can offset the owner's other income, subject to the at-risk limit, the passive activity rules, and the excess business loss limit. Owen's loss clears the at-risk limit, and he materially participates, so the passive rules do not apply. His net business loss is \$290,000; wages are not business income, so they do not reduce it. The loss above the \$256,000 threshold, \$290,000 - \$256,000 = \$34,000, is an excess business loss that becomes an NOL carryforward, and Owen deducts the other \$256,000 against his wages for 2026.
+
+```drawing
+id: FIG-REG-01242
+# The loss can absorb only so much of his wages
+text: Bars to compare. Owen's wages: $400,000: $256,000 (offset by the loss) and $144,000 (not offset). His business loss: $290,000: $256,000 (deducted) and $34,000 (an NOL).
+stack max=400000 Owen's wages: $400,000
+- green 256000 $256,000 ;; Offset by the loss
+- gray 144000 $144,000 ;; Not offset
+stack max=400000 His business loss: $290,000
+- green 256000 __$256,000__ ;; Deducted
+- (hatch) 34000 $34,000 ;; An NOL
+```
 
 </MultipleChoice>

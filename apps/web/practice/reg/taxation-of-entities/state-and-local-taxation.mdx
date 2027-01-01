@@ -69,6 +69,16 @@ Kodiak Inc. is incorporated in State D but has no operations there. Its officers
 
 UDITPA splits income into two kinds. Business income arises from transactions in the regular course of the business and is apportioned among the states by formula. Nonbusiness income is allocated entirely to one state. Interest on bonds held as an investment unrelated to Kodiak's business is nonbusiness income, and nonbusiness interest and dividends are allocated to the state of commercial domicile, the principal place from which the business is directed or managed. That is State A, where Kodiak's officers run it, not State D, where it is incorporated, or State B, where its factory and most of its employees are.
 
+```drawing
+id: FIG-REG-01249
+# The interest follows the people in charge
+text: State A: Headquarters: gets the interest. State B: Factory and most employees. State D: Only the papers of incorporation.
+cards h=210
+- ![office] State A ;; Headquarters: __gets the interest__
+- ![factory] State B ;; Factory and most employees
+- ![form] State D ;; Only the papers of incorporation
+```
+
 </MultipleChoice>
 
 ## Gains on business property {/* #gains-on-business-property */}
@@ -89,6 +99,17 @@ Bear Co. is commercially domiciled in State A and also does business in State C,
   > This treats the warehouse gain as nonbusiness income allocated to State C, where the warehouse sits: \$600,000 + \$600,000 + \$200,000. A building used in the business is integral to it, so its gain is apportioned.
 
 What decides the treatment of a gain is how the property was used, not where it is or how unusual the sale was. The warehouse stored Bear's inventory for eight years, so under the functional test its gain is business income: it joins the operating income and is apportioned, 20% × (\$3,000,000 + \$600,000) = \$720,000. The apartment building was held only as an investment, so its gain is nonbusiness income, allocated entirely to State C, where the building is located. Bear's State C taxable income is \$720,000 + \$200,000 = \$920,000.
+
+```drawing
+id: FIG-REG-01250
+# Two buildings in State C, and two rules
+text: Bars to compare. Operations and the warehouse: apportioned: $720,000 (20% to State C) and $2,880,000 (other states). The rental apartments: allocated: $200,000 (all to State C).
+stack max=3600000 Operations and the warehouse: apportioned
+- green 720000 $720,000 ;; 20% to State C
+- gray 2880000 $2,880,000 ;; Other states
+stack max=3600000 The rental apartments: allocated
+- green 200000 __$200,000__ ;; All to State C
+```
 
 </MultipleChoice>
 
@@ -118,6 +139,17 @@ Polar has \$3,000,000 of apportionable business income and \$150,000 of nonbusin
   > This apportions the nonbusiness interest along with the business income: 30% × \$3,150,000. Nonbusiness interest is allocated to the commercial domicile, State B.
 
 The payroll factor compares compensation paid to employees working in the state with total compensation everywhere. Where the employees live and where the payroll is processed do not matter. The \$600,000 and \$400,000 paid to employees at the State A plant are both State A payroll: \$1,000,000 ÷ \$2,000,000 = 50%. With equal weights, the apportionment percentage is (20% + 50% + 20%) ÷ 3 = 30%, and State A's share of business income is 30% × \$3,000,000 = \$900,000. The nonbusiness interest is allocated to State B, Polar's commercial domicile, so Polar's State A taxable income is \$900,000.
+
+```drawing
+id: FIG-REG-01251
+# Payroll counts where people work, not where they live
+text: A bar. Polar's payroll: $2,000,000: $600,000 (plant, lives in A), $400,000 (plant, lives in B) and $1,000,000 (headquarters, State B). State A's payroll factor is 50%.
+stack max=2000000 Polar's payroll: $2,000,000
+- green 600000 $600,000 ;; Plant, lives in A
+- green 400000 $400,000 ;; Plant, lives in B
+- gray 1000000 $1,000,000 ;; Headquarters, State B
+small State A's payroll factor is 50%.
+```
 
 </MultipleChoice>
 
@@ -149,6 +181,18 @@ What is Grizzly's State A sales factor?
 
 Sales of goods are assigned to the state of delivery, so State A's numerator starts with the \$1,500,000 delivered to customers there. Under the throwback rule, sales shipped from State A to a state where Grizzly is not taxable are added: P.L. 86-272 protects Grizzly in State C, where it only solicits orders, so the \$1,000,000 of State C sales count for State A. Sales shipped from the state to the U.S. government are thrown back too, adding \$500,000. The State B sales to customers stay out, because Grizzly is taxable in State B. The denominator is total sales everywhere, \$6,000,000, so the sales factor is \$3,000,000 ÷ \$6,000,000 = 50.0%.
 
+```drawing
+id: FIG-REG-01252
+# Two kinds of sales come back to State A
+text: A bar. Grizzly's sales: $6,000,000: $3,000,000 (state B customers), $1,500,000 (state A customers), $1,000,000 (state C) and $500,000 (U.S.). Sales to State C and to U.S. agencies are thrown back, for half in all.
+stack max=6000000 Grizzly's sales: $6,000,000
+- gray 3000000 $3,000,000 ;; State B customers
+- green 1500000 $1,500,000 ;; State A customers
+- green 1000000 $1,000,000 ;; State C
+- green 500000 $500,000 ;; U.S.
+small Sales to State C and to U.S. agencies are thrown back, for half in all.
+```
+
 </MultipleChoice>
 
 ## Sales of services {/* #sales-of-services */}
@@ -169,6 +213,16 @@ Panda Industries provides engineering services from offices in States A, B, and 
   > This assigns receipts by customer location under both rules. Cost of performance looks to where the costs of the work are incurred, not to where the customer is.
 
 Under cost of performance, receipts from work performed in more than one state all go to the state where the largest share of the costs of performance is incurred. State A's 45% is less than half, but it is larger than State B's 35% or State C's 20%, so State A gets all \$3,000,000, and State B's numerator gets none. Under market-based sourcing, each receipt goes to the state where the customer receives the benefit of the service, so State B's numerator includes the \$1,500,000 from its own customers.
+
+```drawing
+id: FIG-REG-01253
+# The largest share takes every dollar, even at 45%
+text: A table. A, Costs: 45%; By cost: $3,000,000; By market: $500,000. B, Costs: 35%; By cost: 0; By market: 1,500,000. C, Costs: 20%; By cost: 0; By market: 1,000,000.
+table State | Costs | By cost | By market
+- A | __45%__ | $3,000,000 | $500,000
+- B | 35% | 0 | 1,500,000
+- C | 20% | 0 | 1,000,000
+```
 
 </MultipleChoice>
 
@@ -222,6 +276,17 @@ What amount of the group's income is apportioned to State M?
 
 Combined reporting treats the unitary group as one business. The members' income is combined, with intercompany sales eliminated, for \$2,400,000, and the total is apportioned with factors that include every member. Treated as one business, the group's only sales are Bear Retail's sales to customers: \$3,000,000 in State M and \$9,000,000 elsewhere, so the sales factor is \$3,000,000 ÷ \$12,000,000 = 25%, and 25% × \$2,400,000 = \$600,000 is apportioned to State M. Under separate entity reporting, State M would tax only Bear Manufacturing's \$400,000, which is the income shifting combined reporting prevents.
 
+```drawing
+id: FIG-REG-01254
+# The sales between the two companies drop out
+text: A bar. All of the sales: $20,000,000: $8,000,000 (to each other), $3,000,000 (State M) and $9,000,000 (other states). $3,000,000 of $12,000,000 is State M's 25%.
+stack max=20000000 All of the sales: $20,000,000
+- (hatch) 8000000 $8,000,000 ;; To each other
+- green 3000000 $3,000,000 ;; State M
+- gray 9000000 $9,000,000 ;; Other states
+small $3,000,000 of $12,000,000 is State M's 25%.
+```
+
 </MultipleChoice>
 
 ## Pass-Through Entity Taxes {/* #pass-through-entity-taxes */}
@@ -242,5 +307,18 @@ Ana owns 40% of Grizzly Inc., an S corporation with 2026 ordinary business incom
   > This charges all of the entity-level tax to Ana. Grizzly deducts the \$50,000, but Ana bears only her 40% share of the deduction, \$20,000.
 
 Ana's share of the state tax is 40% × 5% × \$1,000,000 = \$20,000. With the election, Grizzly pays \$50,000 and deducts it in computing ordinary business income, so Ana's share of that income falls from \$400,000 to 40% × \$950,000 = \$380,000: the tax reduces her federal taxable income by \$20,000, and the limit on her state and local tax deduction never applies. Without the election, she pays the \$20,000 herself, and it is an itemized deduction for state and local taxes. Her \$25,000 of property tax already exceeds her \$10,000 limit, so the payment adds nothing, and the reduction is \$0. That difference is why the election is valuable for high-income owners.
+
+```drawing
+id: FIG-REG-01255
+# The same $20,000 tax, deducted in two places
+text: Bars to compare. With the election: Ana's share of $400,000: $380,000 (taxed) and $20,000 (deducted). Without it: her own state and local taxes, $45,000: $10,000 (the limit), $15,000 (property tax) and $20,000 (state tax: no deduction).
+stack max=400000 With the election: Ana's share of $400,000
+- gray 380000 $380,000 ;; Taxed
+- (hatch) 20000 __$20,000__ ;; Deducted
+stack max=45000 Without it: her own state and local taxes, $45,000
+- green 10000 $10,000 ;; The limit
+- (hatch) 15000 $15,000 ;; Property tax
+- (hatch) 20000 $20,000 ;; State tax: __no deduction__
+```
 
 </MultipleChoice>

@@ -101,6 +101,7 @@ In March, Year 2, an auditor is engaged to audit the December 31, Year 1, financ
 An auditor engaged after year-end cannot attend the year-end count, so attendance is impracticable. AICPA auditing standards (GAAS) then require alternative procedures that provide evidence about the existence and condition of the inventory, such as observing a current count and reconciling it back to the year-end quantities through the intervening transactions, or examining documentation of later sales of specific items that were on hand at year-end. Kodiak's perpetual records make the rollback practical. Only if no alternative procedure provides sufficient appropriate evidence does the auditor have a scope limitation, which leads to a qualified opinion or a disclaimer.
 
 ```drawing
+id: FIG-AUD-01094
 # A count in March can still reach back to December
 text: A timeline. December 31: Kodiak counts, with no auditor. March: The auditor observes a count. A period: Receipts and shipments since then, tested back to year-end.
 timeline 0..3 pad=60
@@ -127,6 +128,7 @@ During Grizzly Industries' year-end inventory count, the auditor selects bins of
 Test counts run in two directions. Starting from the goods on the floor and tracing them to the count records tests completeness: is every item on hand recorded? Starting from the count records and finding the goods tests existence: does every recorded item actually exist? The prenumbered tags and perpetual records are part of Grizzly's count controls, but they do not change which assertion this direction tests.
 
 ```drawing
+id: FIG-AUD-01095
 # Where the test starts decides what it can find
 text: A table. The floor, Look in: The tags; What can turn up: Goods that no tag lists. The tags, Look in: The floor; What can turn up: Tags with no goods behind them.
 table Start from | Look in | What can turn up
@@ -184,6 +186,7 @@ The auditor observed Panda Industries' inventory count of \$800,000, at cost, on
 When inventory is counted before year-end, the auditor obtains evidence that the changes between the count date and year-end were properly recorded. The rollforward starts with the count, adds purchases received in the gap, and subtracts the cost of goods shipped. With a 40% gross margin, the cost of December sales is 60% of \$300,000, or \$180,000, so year-end inventory should be \$800,000 + \$150,000 - \$180,000 = \$770,000.
 
 ```drawing
+id: FIG-AUD-01096
 # What December added and took away, all at cost
 text: A running total: Count, November 30, $800,000; purchases, plus $150,000; cost of goods sold, minus $180,000; expected, December 31, $770,000. Cost is 60% of the $300,000 of sales.
 bridge h=360 min=600000 $
@@ -249,6 +252,7 @@ Panda Industries, a nonissuer, stores finished goods equal to 35% of its total a
 When material inventory is held by a third party, the auditor obtains evidence about its existence and condition by confirmation, by inspection or other procedures, or both. Confirmation is most reliable when the custodian is independent and reputable. Here the custodian is controlled by Panda's CEO and the goods are 35% of total assets, so the auditor adds procedures such as observing a count at the warehouse or examining evidence of the goods' later sale. If the auditor could not obtain sufficient appropriate evidence, it would then face a scope limitation.
 
 ```drawing
+id: FIG-AUD-01097
 # The warehouse's reply does not come from an outsider
 text: Panda's CEO: Panda Industries: Owns the goods; The warehouse: Confirms the goods.
 tree
@@ -275,6 +279,7 @@ Bear Co.'s year-end warehouse count totals \$500,000 at cost, including \$40,000
 Ownership, not location, decides what belongs in inventory. Goods the entity has shipped out on consignment still belong to it, and goods it holds for a consignor do not: \$500,000 - \$40,000 + \$60,000 = \$520,000. Because the goods at the retailers are inventory held by others, the auditor would obtain evidence of their existence and condition, for example by confirming them with the retailers.
 
 ```drawing
+id: FIG-AUD-01098
 # Take out the supplier's goods, and add what the stores hold
 text: A running total: Counted, $500,000; held for a supplier, minus $40,000; at the retailers, plus $60,000; Bear's inventory, $520,000.
 bridge h=360 min=400000 $
@@ -363,6 +368,7 @@ Grizzly Industries spread \$2,000,000 of fixed production overhead over the 160,
 Fixed production overhead is allocated on the basis of normal capacity: \$2,000,000 ÷ 200,000 = \$10 a unit. Abnormally low production does not raise the rate, so the \$400,000 of overhead for the 40,000 units of idle capacity should have been expensed. By using \$12.50 a unit, Grizzly put \$2.50 too much into each unit produced; for the 40,000 units in ending inventory, that is \$100,000, which the auditor proposes to remove from inventory.
 
 ```drawing
+id: FIG-AUD-01099
 # Each unit carries $2.50 of idle capacity
 text: A bar. Overhead that Grizzly put in each unit: $12.50: $10.00 (allowed, at normal capacity) and $2.50 (should be an expense). For the 40,000 units on hand, $2.50 each is $100,000.
 stack max=12.5 Overhead that Grizzly put in each unit: $12.50
@@ -451,6 +457,7 @@ Which receiving report indicates a cutoff error?
 Cutoff testing uses the last receiving report recorded at the count to check that purchases near year-end are recorded in the right period, and that inventory and the related payable are recorded together. Goods received by year-end, or shipped to Bear FOB shipping point by year-end, belong in inventory with a December payable. Goods still in transit under FOB destination at year-end belong to the seller, so neither the goods nor the payable belongs in Bear's December 31 balance sheet. Report 3122 records the payable without the goods, a cutoff error that overstates payables.
 
 ```drawing
+id: FIG-AUD-01100
 # Two shipments on the road at year-end, with two owners
 text: A timeline. December 29. December 30. January 2. January 3. A period: Report 3121: Bear owns it from shipment. A period: Report 3122: the seller's until it arrives.
 timeline -4..3.6 pad=0
@@ -629,6 +636,7 @@ At December 31, Year 1, Grizzly Industries, which uses FIFO, holds 2,000 units t
 Grizzly uses FIFO, so its inventory is measured at the lower of cost and net realizable value. The January sales, made before the report date, are direct evidence of net realizable value at year-end: \$48 less \$3 of selling costs, or \$45 a unit. The write-down is (\$50 - \$45) × 2,000 = \$10,000. Replacement cost and the normal profit margin matter only under the lower of cost or market rule, which applies to entities using LIFO or the retail method.
 
 ```drawing
+id: FIG-AUD-01101
 # The January sale brings in less than the units cost
 text: Bars to compare. Cost of a unit: $50. The January price: $48: $45 (net realizable value) and $3 commission. The $5 shortfall on 2,000 units is $10,000.
 stack max=50 Cost of a unit
@@ -657,6 +665,7 @@ On December 30, Year 1, Bear Co. shipped goods costing \$30,000 FOB destination,
 Under FOB destination terms, goods remain the seller's inventory until they are delivered. Bear's goods were in transit at year-end, so Bear still owned them: the auditor proposes adding their \$30,000 cost to inventory and reversing the \$45,000 sale and the \$30,000 cost of sales, which belong in Year 2. Until corrected, the error understates inventory by \$30,000 and overstates Year 1 gross profit by \$15,000. Cutoff tests find this kind of error: the auditor examines the shipping documents near the last one recorded at the count and checks each shipment's terms against the period in which the sale was recorded.
 
 ```drawing
+id: FIG-AUD-01102
 # One early sale changes four amounts
 text: A table. Sales, Recorded: $45,000; Correct: $0. Cost of sales, Recorded: 30,000; Correct: 0. Gross profit, Recorded: 15,000; Correct: 0. Inventory, Recorded: $0; Correct: $30,000.
 table This shipment in Year 1 | Recorded | Correct

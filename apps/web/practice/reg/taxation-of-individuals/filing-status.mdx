@@ -27,6 +27,16 @@ Kate and Leo married in June 2024 and filed joint returns for 2024 and 2025. In 
 
 Marital status is determined on the last day of the tax year, and a decree of annulment holds that the marriage never existed. A divorce makes the taxpayer unmarried only for the year it becomes final and later years, so joint returns filed before it stand. An annulment makes the taxpayer unmarried from the start, so the joint returns Kate and Leo filed for 2024 and 2025 must be amended. Kate is unmarried on December 31, 2026, and has no qualifying person, so she files as single.
 
+```drawing
+id: FIG-REG-01210
+# An annulment reaches back, and a divorce does not
+text: A table. 2024, After a divorce: Joint; After an annulment: Amended. 2025, After a divorce: Joint; After an annulment: Amended. 2026, After a divorce: Single; After an annulment: Single.
+table Kate's year | After a divorce | After an annulment
+- 2024 | Joint | __Amended__
+- 2025 | Joint | __Amended__
+- 2026 | Single | Single
+```
+
 </MultipleChoice>
 
 ## 1. Married Filing Jointly (MFJ) {/* #1-married-filing-jointly-mfj */}
@@ -47,6 +57,16 @@ Mia, a U.S. citizen, is married to Raul, a nonresident alien for all of 2026, an
   > A nonresident alien spouse is disregarded for head of household purposes. Mia pays all the costs of a home where her dependent daughter lives all year, so she qualifies.
 
 Spouses may file jointly only if neither was a nonresident alien at any time during the year, unless they elect to treat the nonresident spouse as a U.S. resident. Without the election, a U.S. citizen married to a nonresident alien files as married filing separately, or as head of household if he or she has a qualifying person, because a nonresident alien spouse is disregarded for head of household purposes. Mia pays all the costs of a home where her dependent daughter lives all year, so she files as head of household, which gives her wider brackets and a larger standard deduction than married filing separately.
+
+```drawing
+id: FIG-REG-01211
+# Raul does not stand in Mia's way
+text: Questions in order. Do they elect to treat Raul as a resident? If yes: They may file jointly. Does a qualifying person live with Mia? If no: Married filing separately. At the end: Her daughter does: head of household.
+fork
+- Do they elect to treat Raul as a resident? | Yes > They may file jointly
+- Does a qualifying person live with Mia? | No > Married filing separately
+- (end) Her daughter does: head of household
+```
 
 </MultipleChoice>
 
@@ -69,6 +89,17 @@ Nell's husband, Abe, died on June 30, 2026, after earning \$30,000 of wages that
 
 A survivor who has not remarried by the end of the year may file a joint return with a spouse who died during the year, with the full joint brackets and standard deduction. The return reports the decedent's income and deductions from January 1 through the date of death and the survivor's for the whole year. The decedent's executor or other personal representative decides whether the decedent joins in the return, but if none has been appointed by the return's due date, the survivor may file it alone. Nell's joint return reports \$30,000 + \$50,000 = \$80,000 of wages. Qualifying surviving spouse status begins only in the year after the death.
 
+```drawing
+id: FIG-REG-01212
+# Half of a year for Abe, and a whole one for Nell
+text: Bars to compare. Abe, until June 30: $30,000. Nell, from January to December: $50,000. Their joint return reports $80,000.
+stack max=12 Abe, until June 30
+- gray 6 $30,000
+stack max=12 Nell, from January to December
+- green 12 $50,000
+small Their joint return reports $80,000.
+```
+
 </MultipleChoice>
 
 ## 2. Qualifying Surviving Spouse (QSS) {/* #2-qualifying-surviving-spouse-qss */}
@@ -89,6 +120,17 @@ For all of 2026, each taxpayer below paid all the costs of a home that was the m
   > The status lasts only for the two years after the year of death, 2024 and 2025. For 2026, Di files as head of household.
 
 A qualifying surviving spouse keeps the joint brackets and standard deduction for the two years after the year of the spouse's death. The spouse must have died in one of the two preceding years, the taxpayer must not have remarried by the end of the current year, the home must be the main home of a dependent child or stepchild for the entire year, the taxpayer must pay more than half the cost of keeping it up, and the taxpayer must have been able to file jointly for the year of death. Only Ada meets every test. Bo's dependent is his mother, Cy has remarried, and Di's two years ended with 2025.
+
+```drawing
+id: FIG-REG-01213
+# Who still has the joint brackets in 2026?
+text: Questions in order. Did the spouse die in 2024 or 2025? If no: Di: her two years are over. Is the survivor still unmarried? If no: Cy, who remarried. Is a dependent child in the home? If no: Bo, with his mother. At the end: Ada, with her stepson.
+fork
+- Did the spouse die in 2024 or 2025? | No > Di: her two years are over
+- Is the survivor still unmarried? | No > Cy, who remarried
+- Is a dependent child in the home? | No > Bo, with his mother
+- (end) Ada, with her stepson
+```
 
 </MultipleChoice>
 
@@ -111,6 +153,18 @@ Gwen's husband, Hal, moved out in February 2026 and has not returned, and he wil
 
 Gwen is married on December 31, so she may file jointly, which requires Hal to agree and sign, or separately, unless she is considered unmarried. A married taxpayer is considered unmarried for head of household only if she files a separate return, pays more than half the cost of the home, her spouse did not live there during the last six months of the year, and the home was the main home of her child, stepchild, or foster child for more than half the year. Hal's absence meets the six-month test, but Gwen's mother is not her child, so Gwen is not considered unmarried. Had Gwen been unmarried, her dependent mother would have made her a head of household. She files as married filing separately.
 
+```drawing
+id: FIG-REG-01214
+# Gwen fails only the last test
+text: Questions in order. Was Hal gone for the last six months? If no: Still married. Did Gwen pay more than half for the home? If no: Still married. Is it her child's home too? If no: Her mother's home. At the end: Considered unmarried. So Gwen is still married, and files separately.
+fork
+- Was Hal gone for the last six months? | No > Still married
+- Did Gwen pay more than half for the home? | No > Still married
+- Is it her child's home too? | No > __Her mother's home__
+- (end) Considered unmarried
+small So Gwen is still married, and files separately.
+```
+
 </MultipleChoice>
 
 ## 5. Married Filing Separately (MFS) {/* #5-married-filing-separately-mfs */}
@@ -131,6 +185,22 @@ Kay and Lou, who are married and lived together all of 2026, file separate retur
   > Filing separately does not bar the child tax credit. Kay's \$80,000 of modified AGI is far below the \$200,000 threshold at which the credit begins to phase out for a separate filer.
 
 Filing separately gives up a long list of benefits. Education credits and the student loan interest deduction are not available. The child and dependent care credit, the earned income credit, and the adoption credit are available only to a spouse who is legally separated or lived apart from the other spouse for the last six months of the year. The senior, tips, and overtime deductions require a joint return. The child tax credit is not on the list: a separate filer may claim it, and its phase-out begins at \$200,000 of modified AGI, the threshold for every filer but a joint return. Kay may claim the credit for her son.
+
+```drawing
+id: FIG-REG-01215
+# What Kay gives up by filing on her own
+text: Lost on a separate return: Student loan interest; Education credits; Deduction for tips. Lost unless they lived apart: Dependent care credit; Earned income credit. Kept: Child tax credit.
+buckets
+- Lost on a separate return
+  - Student loan interest
+  - Education credits
+  - Deduction for tips
+- Lost unless they lived apart
+  - Dependent care credit
+  - Earned income credit
+- Kept
+  - __Child tax credit__
+```
 
 </MultipleChoice>
 
@@ -153,6 +223,19 @@ Tom died on May 2, 2025. His widow, Uma, filed a 2025 joint return on extension 
 
 Once spouses file a joint return, they generally cannot change to separate returns after the return's due date. The one exception belongs to a decedent's personal representative, who may replace a joint return filed by the surviving spouse with a separate return for the decedent within one year after the due date, including extensions. Uma's extended due date for the 2025 return was October 15, 2026, so Vic has until October 15, 2027. The 3-year period runs only the other way, from separate returns to a joint return, and it is measured without regard to extensions.
 
+```drawing
+id: FIG-REG-01216
+# The executor's year starts at the extended due date
+text: A timeline. August 1: Uma files jointly. October 15, 2026: Due, with the extension. October 15, 2027: Last day for Vic. A period: One year to replace it.
+timeline 2026..2028 pad=0
+- 2026.58 ^ w=340 August 1 ;; Uma files jointly
+- 2026.79 w=420 October 15, 2026 ;; Due, with the extension
+- 2027.79 w=420 October 15, 2027 ;; Last day for Vic
+- span green 2026.79..2027.79 One year to replace it
+- year gray 2026..2027 2026
+- year gray 2027..2028 2027
+```
+
 </MultipleChoice>
 
 ## Qualifying Child: The CARES Test {/* #qualifying-child-the-cares-test */}
@@ -173,6 +256,17 @@ Lori, age 35, is unmarried. Four relatives lived with her all of 2026, and unles
   > A child who is 19 or older at year-end meets the age test only as a full-time student under 24 or if permanently and totally disabled. A part-time student does not qualify.
 
 A qualifying child must pass the CARES tests: a close relative (child, stepchild, eligible foster child, sibling, step-sibling, half-sibling, or a descendant of any of them), the age test (under 19 at year-end, under 24 and a full-time student, or permanently and totally disabled at any age, and younger than the taxpayer unless disabled), residency for more than half the year, and not providing more than half of his or her own support; there is no gross income test. Lori's disabled brother passes every test, even though he is older than she is. The niece fails the support test, the cousin is not a close relative, and the son fails the age test. The cousin could still be Lori's qualifying relative, because he lives with her all year as a member of her household.
+
+```drawing
+id: FIG-REG-01217
+# Three relatives each fail a different test
+text: Questions in order. Is the person a close relative? If no: The cousin. Young enough, or disabled? If no: The son: 21, and a part-time student. Does someone else pay half or more? If no: The niece, who supports herself. At the end: Her brother, who is disabled.
+fork
+- Is the person a close relative? | No > The cousin
+- Young enough, or disabled? | No > The son: 21, and a part-time student
+- Does someone else pay half or more? | No > The niece, who supports herself
+- (end) Her brother, who is disabled
+```
 
 </MultipleChoice>
 
@@ -195,6 +289,16 @@ Ed is unmarried. He provides more than half of the 2026 support of four people. 
 
 A qualifying relative must not be anyone's qualifying child, must pass the relationship or household test, must have gross income under the exemption amount (\$5,300 for 2026), and must receive more than half of his or her support from the taxpayer. The relationship or household test is met either by a relative listed in §152(d)(2), who need not live with the taxpayer, or by any person who lives with the taxpayer all year as a member of the household. Ed's aunt is a listed relative. His cousin is not, and she lives elsewhere; his girlfriend lived with him for only part of the year; and his girlfriend's mother is not related to him and does not live with him.
 
+```drawing
+id: FIG-REG-01218
+# An aunt may live anywhere
+text: Questions in order. Is she on the list of relatives? If yes: The aunt: no need to live with Ed. Did she live with Ed all year? If no: The cousin, his girlfriend, and her mother. At the end: Anyone who did would pass too.
+fork
+- Is she on the list of relatives? | Yes > The aunt: no need to live with Ed
+- Did she live with Ed all year? | No > The cousin, his girlfriend, and her mother
+- (end) Anyone who did would pass too
+```
+
 </MultipleChoice>
 
 ## The Gross Income Test {/* #the-gross-income-test */}
@@ -215,6 +319,25 @@ Rae provides more than half of the support of her uncle, Gus. In 2026, he receiv
   > This includes the \$800 of municipal bond interest. Tax-exempt interest is not gross income, so it does not count toward the limit.
 
 Gross income for the qualifying relative test is income that is not exempt from tax. Business income counts at gross sales less the cost of goods sold, before other expenses: \$6,000 - \$2,500 = \$3,500. Taxable unemployment compensation counts in full. The municipal bond interest and the nontaxable Social Security benefits do not count. Gus's gross income is \$3,500 + \$1,000 = \$4,500, less than \$5,300, so he passes the test, and Rae may claim him if the other tests are met. Had the municipal bond interest counted, his \$5,300 would not have been less than the limit.
+
+```drawing
+id: FIG-REG-01219
+# Gus's sales count after the goods, and before the rest
+text: A running total: Sales, $6,000; cost of goods sold, minus $2,500; unemployment pay, plus $1,000; gross income, $4,500. Under the $5,300 limit. The other $1,200 of expenses does not come off.
+bridge h=360 $
+- (start) Sales | 6000
+- Cost of // goods sold | -2500
+- Unemployment // pay | +1000
+- (total) Gross // income | 4500
+small Under the $5,300 limit. The other $1,200 of expenses does not come off.
+[phone]
+table | Amount
+- Sales | $6,000
+- Cost of goods sold | (2,500)
+- Unemployment pay | 1,000
+- (total) Gross income | $4,500
+small Under the $5,300 limit. The other $1,200 of expenses does not come off.
+```
 
 </MultipleChoice>
 
@@ -237,6 +360,17 @@ Rex's nephew, Sid, age 21 and not a student, lives all of 2026 in Rex's home, in
 
 Total support is what is actually spent on the person during the year for food, lodging, clothing, education, medical care, recreation, and transportation, with lodging at its fair rental value. Sid's is \$6,000 + \$3,000 + \$1,000 + \$3,600 = \$13,600. The \$400 of taxes withheld is not support, and the \$1,000 Sid saves is not spent on his support. Rex provides \$6,000 + \$3,000 + \$1,000 = \$10,000, more than half of \$13,600, so Sid passes the support test for Rex.
 
+```drawing
+id: FIG-REG-01220
+# Only what Sid spends on himself is support
+text: A bar. Sid's wages: $5,000: $3,600 (clothing, recreation, medical care), $1,000 (saved) and $400 (taxes). With $10,000 from Rex, his support is $13,600.
+stack max=5000 Sid's wages: $5,000
+- green 3600 __$3,600__ ;; Clothing, recreation, medical care
+- (hatch) 1000 $1,000 ;; Saved
+- (hatch) 400 $400 ;; Taxes
+small With $10,000 from Rex, his support is $13,600.
+```
+
 </MultipleChoice>
 
 ## How Filing Status Affects the Rest of the Return {/* #how-filing-status-affects-the-rest-of-the-return */}
@@ -257,5 +391,17 @@ Opal files as head of household for 2026 and claims her two children, ages 6 and
   > This uses the \$400,000 threshold for a joint return. A head of household uses \$200,000, like every filer other than a joint return.
 
 The child tax credit begins to phase out at \$400,000 of modified AGI on a joint return and at \$200,000 for everyone else, including a head of household. Opal's credit before the phase-out is 2 × \$2,200 = \$4,400. Her modified AGI exceeds \$200,000 by \$14,400, and the \$400 fraction counts as a full \$1,000, so the reduction is 15 × \$50 = \$750. Her credit is \$4,400 - \$750 = \$3,650.
+
+```drawing
+id: FIG-REG-01221
+# A part of $1,000 costs as much as a whole one
+text: Bars to compare. Opal's income over $200,000: $14,400: $14,000 (14 x $50) and $400 (also $50). Her credit for two children: $4,400: $3,650 (left) and $750 (15 x $50).
+stack max=15 Opal's income over $200,000: $14,400
+- gray 14 $14,000 ;; 14 x $50
+- green 1 __$400__ ;; Also $50
+stack max=4400 Her credit for two children: $4,400
+- green 3650 $3,650 ;; Left
+- (hatch) 750 $750 ;; 15 x $50
+```
 
 </MultipleChoice>
