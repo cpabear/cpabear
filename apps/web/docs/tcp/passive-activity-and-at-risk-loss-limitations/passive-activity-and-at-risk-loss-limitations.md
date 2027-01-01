@@ -29,6 +29,7 @@ A loss that fails a hurdle stops there and is tracked separately. Only the amoun
 The basis rules for each entity type are covered in the [S Corporations](/textbook/tcp/entity-tax-compliance/s-corporations) and [Partnerships](/textbook/tcp/entity-tax-compliance/partnerships) chapters. This chapter starts with the second hurdle.
 
 ```drawing
+id: FIG-TCP-00025
 # A loss must get past four limits, in order
 text: A loss passes four limits in order before it is deducted. First, basis: does the owner have enough basis in the entity? Second, at risk: could the owner actually lose this much? Third, passive activity: did the owner materially participate? Fourth, excess business loss: do total business losses exceed the annual threshold? What clears all four is deducted.
 svg h=412
@@ -75,6 +76,7 @@ The loss allowed is the lesser of the loss that cleared the basis limit or the a
 > The remaining \$15,000 is suspended until Jordan's amount at risk increases, for example through more contributions or future income allocations. The \$40,000 that cleared moves on to the passive activity rules, and because Jordan is a limited partner, it is almost certainly passive.
 
 ```drawing
+id: FIG-TCP-00026
 # Jordan has the basis, but not enough at risk
 text: Jordan's basis is $60,000: $40,000 of cash and $20,000 of nonrecourse debt. Only the $40,000 of cash is at risk. Of Jordan's $55,000 loss, $40,000 clears the at-risk limit and $15,000 is suspended.
 stack max=60000 Jordan's basis: $60,000
@@ -90,6 +92,7 @@ For rental real estate, the source of the mortgage decides the amount at risk.
 > **Example:** Morgan buys a rental duplex for \$400,000, paying \$40,000 in cash and borrowing \$360,000 from a bank on a nonrecourse mortgage secured by the duplex. Morgan actively participates in managing it. The bank loan is qualified nonrecourse financing, so Morgan's amount at risk is the full \$400,000, and a \$20,000 rental loss easily clears the at-risk limit. The loss then moves to the passive activity rules, where the \$25,000 allowance for active participation (explained below) may let Morgan deduct it. Had the seller financed the \$360,000 with a nonrecourse note instead, the loan would not be qualified nonrecourse financing, because a loan from the person who sold the property never is. Morgan would have only \$40,000 at risk, and losses beyond that amount would be suspended under §465.
 
 ```drawing
+id: FIG-TCP-00027
 # Who lends decides what Morgan has at risk
 text: Two ways to finance Morgan's $400,000 duplex with $40,000 of cash and a $360,000 nonrecourse loan. If a bank lends the $360,000, the loan is qualified nonrecourse financing and the full $400,000 is at risk. If the seller lends it, the loan is not at risk, and Morgan has only the $40,000 of cash at risk.
 stack max=400000 A bank lends: $400,000 at risk
@@ -365,6 +368,7 @@ These amounts are fixed in the statute and not indexed. A married taxpayer filin
 > **Example:** Alex owns a rental house and actively participates in its management. Alex's rental loss for the year is \$30,000, and MAGI is \$120,000. The \$25,000 allowance is reduced by 50% × (\$120,000 - \$100,000) = \$10,000, leaving \$15,000. Alex deducts \$15,000 of the rental loss against nonpassive income, and the remaining \$15,000 is suspended.
 
 ```drawing
+id: FIG-TCP-00028
 # The allowance is gone at $150,000 of income
 text: A line chart of the rental loss allowance by modified AGI. The allowance is $25,000 up to $100,000 of MAGI, falls by 50 cents for each dollar above it, and is gone at $150,000. Alex, at $120,000, has an allowance of $15,000.
 chart h=440 x=70..170 y=0..30000:10000 $ xt="100 $100, 120 $120, 150 $150" right=30
@@ -430,6 +434,7 @@ Qualifying is only the first step: each rental is nonpassive only if the taxpaye
 > **Example:** Kai owns a real estate brokerage and works in it 1,600 hours a year. Kai also spends 550 hours managing three rental buildings and has elected to treat them as one activity. Kai qualifies as a real estate professional (more than 750 hours, and all of Kai's personal services are in real property businesses, which include brokerage) and materially participates in the combined rental activity (more than 500 hours). A \$60,000 rental loss is therefore nonpassive and can offset Kai's brokerage income, subject to the excess business loss limit. Kai's spouse, a full-time teacher who also works on the rentals, cannot qualify, because most of the spouse's working hours are spent teaching.
 
 ```drawing
+id: FIG-TCP-00029
 # Kai passes all three tests
 text: Three tests for Kai. Hours in real property businesses must be more than 750, and Kai has 2,150: 1,600 in the brokerage and 550 on the rentals. More than half of all work must be in real property, and all of Kai's is. Hours on the rentals must be more than 500 to materially participate, and Kai has 550.
 table Test | Needed | Kai
@@ -466,6 +471,7 @@ Second, some owners can never actively participate. A limited partner is treated
 > **Example:** Rory has MAGI of \$120,000, so the allowance is \$25,000 - \$10,000 = \$15,000. Rory's rental house, which Rory actively manages, produces a \$30,000 loss, and a limited partnership interest produces \$10,000 of passive income. The passive income absorbs \$10,000 of the rental loss, leaving a \$20,000 net passive loss. The allowance covers \$15,000 of it, and \$5,000 is suspended. In all, Rory uses \$25,000 of the rental loss: \$10,000 against passive income and \$15,000 against nonpassive income.
 
 ```drawing
+id: FIG-TCP-00030
 # Passive income goes first, then the allowance
 text: A bar of Rory's $30,000 rental loss. Passive income from a limited partnership absorbs $10,000. The allowance, $15,000 at Rory's MAGI, covers $15,000 more. The last $5,000 is suspended.
 stack max=30000 Rory's rental loss: $30,000
@@ -627,6 +633,7 @@ Suspended passive losses are not lost. When a taxpayer makes a **fully taxable d
 > **Example:** Casey has \$80,000 of suspended passive losses from a limited partnership interest in Panda Industries LP. Casey sells the entire interest to an unrelated buyer at a \$30,000 gain. The \$80,000 of losses is released: \$30,000 offsets the gain, and the remaining \$50,000 is a nonpassive loss Casey can deduct against wages, interest, or any other income.
 
 ```drawing
+id: FIG-TCP-00031
 # Three yeses set the suspended losses free
 text: Three questions about a sale of a passive activity. Is the entire interest sold? Is the sale fully taxable? Is the buyer unrelated? If any answer is no, suspended losses stay suspended. If all are yes, all of them are released, as Casey's $80,000 was.
 stairs

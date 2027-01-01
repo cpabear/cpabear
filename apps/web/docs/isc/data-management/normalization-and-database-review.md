@@ -46,6 +46,7 @@ Storing everything in one table invites three kinds of **anomaly**:
 - **Delete anomaly.** Deleting one fact destroys another. Delete invoice 5006, Kodiak Partners' only invoice, because it was voided, and the file no longer knows that Kodiak exists.
 
 ```drawing
+id: FIG-ISC-00043
 # One table for two kinds of facts fails in three ways
 text: Rows of Bear Co.'s spreadsheet, each with an invoice number and a customer. Update: invoices 5001 and 5003 are both Polar Inc.'s, with credit limits of $40,000 and $50,000, so one customer has two limits. Insert: Sun Bear Sporting has no invoice yet, so there is no row for it. Delete: voiding invoice 5006, Kodiak Partners' only one, removes the customer too.
 svg h=296
@@ -170,6 +171,7 @@ Each partial dependency moves to a table keyed by the part it depends on, so the
 Products now stores each name once, and it can hold a product before the product sells. UnitPrice stays in InvoiceLines, even though it looks like a copy of the product's price, because it is a different fact: the price charged on this invoice. If the tent's list price rises to \$420 next year, invoices 5001 to 5003 must still show the \$400 that was billed.
 
 ```drawing
+id: FIG-ISC-00044
 # Only Quantity and UnitPrice need the whole key
 text: What each field in Bear Co.'s table depends on. Quantity and UnitPrice need both parts of the key, InvoiceID and ProductID, so they stay in InvoiceLines. ProductName needs ProductID alone, so it moves to Products. CustomerID, CustomerName, and CreditLimit need InvoiceID alone, so they move to Invoices.
 svg h=430
@@ -242,6 +244,7 @@ The fix moves the customer fields to a Customers table keyed by CustomerID and l
 These are the sample database's tables; the live versions also carry the fields left out above (state, date, status, and list price). Polar Inc.'s credit limit is now stored once instead of four times, customers and products can exist before they have sales, and voiding Kodiak's invoice leaves Kodiak in Customers. Nothing was lost: joining the four tables on their keys rebuilds all eight rows of the 1NF table, which makes the split **lossless**. Higher normal forms exist (Boyce-Codd, fourth, and fifth normal form deal with rarer dependencies), but 3NF is the usual target for a transaction system and for exam questions.
 
 ```drawing
+id: FIG-ISC-00045
 # Polar's credit limit goes from four cells to one
 text: Bear Co.'s sales data in three normal forms, drawn as grids of cells with Polar Inc.'s credit limit in green. In first normal form it is 1 table of 8 rows, and the limit is stored 4 times. In second normal form it is 3 tables, and the limit is stored twice. In third normal form it is 4 tables, and the limit is stored once.
 svg h=370
@@ -354,6 +357,7 @@ HAVING i.Amount <> SUM(l.Quantity * l.UnitPrice);
 For the four invoices with lines, it returns no rows. (It uses an inner join, so a complete test also looks for invoices with no lines at all.) When you find redundancy, the question is not "is this normalized?" but "is it deliberate, documented in the dictionary, and reconciled?" The same repetition that is sound in a read-only warehouse table is an anomaly waiting to happen in a table that clerks edit.
 
 ```drawing
+id: FIG-ISC-00046
 # A stored total is safe while it equals its lines
 text: Invoice 5001 twice. Its lines are $8,000 of Trail Tents and $4,000 of Camp Stoves. The Amount stored in the Invoices table is $12,000, which has to stay equal to the two lines.
 stack max=12000 The lines of invoice 5001
@@ -652,6 +656,7 @@ WHERE v.VendorID IS NULL;
 An orphan behind a declared foreign key means enforcement was off when the row was saved; the database administrator confirms that it was switched off for the migration and never switched back on. PO 7004 is a \$12,000 consulting order (40 hours at \$300) to a vendor that never went through vendor approval or a TIN check, which is the profile of a fictitious vendor, and any report that joins orders to vendors leaves it out. A reconciliation catches the first two findings together: a report of orders by vendor built with inner joins totals \$22,400, while POLines totals \$34,000. The \$11,600 gap is PO 7004's \$12,000, which the report omits, less the \$400 of labels it counts twice. **Fix:** investigate PO 7004 before paying anything on it, turn enforcement on, and run the orphan check on every relationship.
 
 ```drawing
+id: FIG-ISC-00047
 # Two errors leave the report $11,600 short
 text: From the $34,000 in Polar Inc.'s POLines table to the $22,400 in its report by vendor. The report leaves out the $12,000 of PO 7004, whose vendor does not exist, and counts PO 7003's $400 of labels twice. The net gap is $11,600.
 bridge
@@ -670,6 +675,7 @@ table
 **3. A quantity violates its dictionary definition (domain integrity).** The dictionary requires a whole number greater than 0, the schema has no `CHECK`, and `SELECT * FROM POLines WHERE Quantity <= 0` returns line 2 of PO 7005: -300 boxes at \$4.00. PO 7005 orders 4,000 boxes for \$16,000, and the negative line nets \$1,200 off, leaving a total of \$14,800, just under the \$15,000 threshold. Whether it was a return keyed in the wrong place or a deliberate way around the threshold, the line let a \$16,000 order go out on the buyer's approval alone. **Fix:** add `CHECK (Quantity > 0)`, record returns through debit memos, and have the purchasing manager review PO 7005.
 
 ```drawing
+id: FIG-ISC-00048
 # A line of -300 boxes slips the order under the limit
 text: Polar Inc.'s PO 7005, twice, against the $15,000 approval limit. What was ordered, 4,000 boxes for $16,000, is over the limit. With a second line of -300 boxes, or -$1,200, the total is $14,800, just under it, so the buyer's approval was enough.
 svg h=440

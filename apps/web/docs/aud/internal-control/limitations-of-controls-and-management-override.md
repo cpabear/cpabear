@@ -156,6 +156,7 @@ What separates the two is the purpose, and the way the departure is handled usua
 **Example:** A court orders Bear Co. to pay a \$250,000 settlement within two days, but the normal disbursement cycle takes a week. The CFO approves a manual wire transfer outside the usual process, documents the court order and the reason for the exception, and reports it to the audit committee. That is intervention. Had the CFO instead told the accounting staff to leave the settlement out of the year's records and to tell no one, it would be override.
 
 ```drawing
+id: FIG-AUD-00109
 # The same court order, handled in two ways
 text: Two ways for Bear Co.'s CFO to handle a court order to pay $250,000 in two days. Intervention: pay by a manual wire, write down the reason, and tell the audit committee. Override: leave the settlement out of the year's records, and tell the staff to say nothing.
 slide: aud/5.5/line/2
@@ -193,6 +194,7 @@ COSO distinguishes management override, the overruling of prescribed policies or
 The standards identify three common methods, and each corresponds to one of the required procedures described in the next section.
 
 ```drawing
+id: FIG-AUD-00110
 # Each method has its own required test
 text: Three methods of override and the test for each, the same for a nonissuer and an issuer. For inappropriate journal entries, test journal entries and other adjustments. For biased estimates, review estimates for bias. For significant unusual transactions, evaluate the business rationale.
 slide: aud/5.5/every/2
@@ -256,6 +258,7 @@ Bias often shows up as a pattern rather than in a single estimate. Each estimate
 **Example:** For three years, Polar Inc.'s controller has chosen useful lives at the top of the acceptable range for every new asset class. Each choice is defensible on its own, but the consistent direction, always toward lower expense, suggests possible management bias.
 
 ```drawing
+id: FIG-AUD-00111
 # Every choice is reasonable, and all of them lean one way
 text: Three rows, one for each year. Each shows the acceptable range of useful lives for that year's new assets, from short to long, with Polar's choice at the long end every time. A longer life means less depreciation each year.
 svg h=454 w=1600
@@ -383,6 +386,7 @@ The auditor looks for characteristics associated with fraudulent entries: entrie
 One entry can trip every filter at once. Suppose that on Sunday, December 28, Year 2, Bear's CFO posts an entry for \$250,000 that debits accounts receivable and credits revenue, and leaves the explanation blank. An entry like that is the first one to ask about.
 
 ```drawing
+id: FIG-AUD-00112
 # This entry trips all four of the auditor's filters
 text: One of Bear Co.'s journal entries, a debit to accounts receivable and a credit to revenue. It was posted on Sunday, December 28, so on a weekend and in the last week of December. The CFO posted it. The amount is $250,000, a round number over $100,000. The explanation is blank.
 slide: aud/5.5/clues
@@ -442,6 +446,7 @@ The population is also wider than the general ledger. Auditing standards require
 **Example:** Polar Inc.'s auditor rolls the year's journal entry listing forward from the opening trial balance and finds that the activity in the revenue account falls \$410,000 short of the change in its balance. The IT department explains that one batch of manual entries was left out of the export. The auditor obtains the missing batch and adds it to the population before running its selection criteria.
 
 ```drawing
+id: FIG-AUD-00113
 # The listing does not explain the whole change
 text: Two bars for Polar's revenue account. The first is how much the balance changed during the year. The second is what the entries on the list add up to, which is $410,000 less, because one batch of manual entries was left out.
 slide: aud/5.5/all/2
@@ -551,6 +556,7 @@ Evaluating the business rationale takes more than asking management for it. PCAO
 **Example:** In December, Panda Industries sells a warehouse with a carrying amount of \$2.5 million for \$4 million, receiving \$200,000 in cash and a \$3.8 million note. The buyer was formed in November and has no other assets. Panda's auditor reads the sale agreement and the board minutes and finds that the board never approved the sale, although Panda's policy requires board approval for any sale of property over \$1 million. The buyer's financial information shows that it could pay the note only by reselling the warehouse. The auditor questions whether the sale, and its \$1.5 million gain, has substance, and raises the matter with those charged with governance.
 
 ```drawing
+id: FIG-AUD-00114
 # Panda's gain rests on a note that the buyer may not pay
 text: Two bars of the $4 million price. Panda gets $200,000 in cash and a $3.8 million note from a buyer with no other assets. In its books, the price covers the carrying amount of $2.5 million and leaves a gain of $1.5 million.
 slide: aud/5.5/deal/2

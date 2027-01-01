@@ -67,6 +67,7 @@ For the last two classes, the key is the **eligibility requirements**:
 The **provider** of a government-mandated or voluntary transaction, such as a state that gives grants to its cities, applies the same eligibility requirements from the other side. It recognizes an expense (and a liability, if it has not yet paid) when all eligibility requirements are met, which is the same point at which the recipient recognizes revenue.
 
 ```drawing
+id: FIG-BAR-00243
 # Each kind of revenue waits for its own event
 text: What starts the revenue in each class of nonexchange transaction. Sales and income taxes wait for the exchange that is taxed. Property taxes wait for the year they are levied for. Grants and gifts, whether government-mandated or voluntary, wait until all eligibility requirements are met.
 cards h=220
@@ -109,6 +110,7 @@ An advance on a cost-reimbursement grant is a **liability**, not a deferred infl
 :::
 
 ```drawing
+id: FIG-BAR-00244
 # Early cash is a liability unless only time is missing
 text: How to record cash that arrives before the revenue. A derived tax received before the taxed exchange has happened is a liability. So is a grant with any requirement other than time still unmet, such as costs to be reimbursed. When time is the only thing missing, the cash is a deferred inflow of resources.
 stairs
@@ -380,6 +382,7 @@ Cr. Property Tax Revenue[r] 100,000
 A shortcut for the modified accrual amount: levy, less estimated uncollectible, less the amount collected after the availability period. Here, \$10,000,000 - \$200,000 - \$100,000 = \$9,700,000.
 
 ```drawing
+id: FIG-BAR-00245
 # The General Fund stops counting after 60 days
 text: When Bear City collects its property taxes for fiscal 20X5. It collects $9,200,000 during the year and $500,000 in the 60 days after it, by August 29, 20X5, and both are General Fund revenue of 20X5. The last $100,000 comes later, so it is a deferred inflow at year-end.
 timeline 0..12
@@ -501,6 +504,7 @@ Cr. Intergovernmental Receivable[a] 700,000
 ```
 
 ```drawing
+id: FIG-BAR-00246
 # The advance is not revenue until the county spends
 text: Kodiak County's $2,000,000 housing grant. At the end of fiscal 20X5, it has a $500,000 advance, which is a liability, and none of the grant is revenue. In fiscal 20X6 it incurs $1,200,000 of eligible costs, so $1,200,000 is revenue, and the other $800,000 is not yet earned.
 stack max=2000000 End of fiscal 20X5

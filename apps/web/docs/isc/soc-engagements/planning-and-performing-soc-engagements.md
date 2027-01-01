@@ -58,6 +58,7 @@ The blueprint asks you to recall the purpose and intended users of four kinds of
 SOC 1® engagements are performed under the AICPA attestation standards for reporting on controls at a service organization and the SOC 1® guide. SOC 2®, SOC 3®, and SOC for Cybersecurity engagements are attestation examinations under the general examination standards, with AICPA guides for each. The AICPA also offers SOC for Supply Chain, an examination of an entity's controls over a system that produces, manufactures, or distributes products, using the Trust Services Criteria. The blueprint does not list it.
 
 ```drawing
+id: FIG-ISC-00126
 # Three questions lead to the right report
 text: Three questions sort the four reports. If the subject is a company's whole cybersecurity program rather than one service's system, it is SOC for Cybersecurity. If the controls matter to user entities' financial reporting, it is SOC 1. If readers do not need the detailed description and tests, it is SOC 3. Otherwise it is SOC 2.
 stairs
@@ -176,6 +177,7 @@ A Type 1 report is a starting point, not a substitute. User auditors who plan to
 **Example:** **Kodiak Corp.** starts processing insurance claims for clients on a new system on September 1, Year 2. Its clients want a report before their year-end audits. Honeycomb & Hollow LLP can issue a SOC 1® Type 1 report as of November 30, Year 2. Kodiak then plans a Type 2 report for the six months ending June 30, Year 3, followed by a Type 2 report every year.
 
 ```drawing
+id: FIG-ISC-00127
 # Type 1 is one day, and Type 2 is a period
 text: Kodiak Corp.'s first reports. Its new system starts on September 1, Year 2. A Type 1 report speaks as of one day, November 30, Year 2. A Type 2 report then covers the six months that end June 30, Year 3, and another follows for every year after that.
 timeline 0..16
@@ -234,6 +236,7 @@ The Trust Services Criteria are not tied to SOC 2® reports. A practitioner can 
 ### How the Criteria Are Organized {/* #how-the-criteria-are-organized */}
 
 ```drawing
+id: FIG-ISC-00128
 # Security is the base for all the others
 text: A wide base with four blocks on it. The base is security, evaluated by the common criteria, which apply in every SOC 2 engagement. The four blocks are the categories management may add: availability, processing integrity, confidentiality, and privacy.
 svg h=414
@@ -689,6 +692,7 @@ The inclusive method gives users one report that covers the whole chain, but it 
 **Example:** If **Bear Co.** carves out **Kingfisher Industries**, Bear Co.'s description identifies Kingfisher, describes the hosting services it provides, and lists the CSOCs it assumes Kingfisher performs, such as restricting physical access to the data center and protecting servers against fire and power loss. The service auditor does not test those controls. It does test Bear Co.'s own controls over Kingfisher, such as Bear Co.'s annual review of Kingfisher's SOC 2® report.
 
 ```drawing
+id: FIG-ISC-00129
 # Where the service auditor's tests stop
 text: Three parties: the service auditor, Bear Co., and a vendor that Bear Co. relies on. Under the inclusive method, the service auditor tests the controls of both Bear Co. and the vendor. Under the carve-out method, the service auditor tests only Bear Co., including how Bear Co. reviews the vendor's own SOC report.
 svg h=520
@@ -864,6 +868,7 @@ Typical CUECs include managing the user entity's own user accounts in the servic
 **Example:** **Illini Entertainment** uses **Polar Inc.**'s cloud accounting platform. Polar Inc.'s SOC 2® report lists a CUEC: user entities are responsible for removing access for their own employees who leave. If Illini Entertainment never removes departed employees' accounts, the resulting gap is Illini Entertainment's, not Polar Inc.'s, and Polar Inc.'s report does not cover it. The [Reporting on SOC Engagements](./reporting-on-soc-engagements.md) chapter describes how CUECs appear in the report.
 
 ```drawing
+id: FIG-ISC-00130
 # The report tests only the part in the middle
 text: Three parties whose controls together achieve the objectives. The vendor, for example, guards the data center. The service organization reviews the vendor each year. Each customer removes access for its people who leave. The service auditor tests only the service organization's controls. The other two are listed in the description as assumed, and not tested.
 svg h=406
@@ -1112,6 +1117,7 @@ Two time windows follow the end of the period (or the as-of date of a Type 1 rep
 **Example:** **Polar Inc.**'s SOC 2® Type 2 report covers calendar year 2025, and the report is dated February 27, 2026. On January 15, 2026, Polar Inc. discovers that a privileged account was compromised in November 2025. This **subsequent event provides evidence about a condition during the period**, so the service auditor evaluates its effect on the description (a system incident under DC4) and on the opinion on access controls. If Polar Inc. instead moved to a new data center on January 20, 2026, that would be a **condition arising after the period**: it does not affect the opinion on 2025, but it may need to be disclosed.
 
 ```drawing
+id: FIG-ISC-00131
 # When did it happen, and when did it come to light?
 text: Polar Inc.'s report covers 2025 and is dated February 27, 2026. Between the two dates the service auditor asks about events, and after the report date it has no duty to look for facts. An account compromised in November and discovered on January 15 is evidence about the period, so it can change the opinion. A move to a new data center on January 20 came after the period, so it does not change the opinion but may need to be disclosed.
 svg h=424

@@ -18,6 +18,7 @@ This chapter covers them in that order: **self-employment tax**, the **additiona
 **Self-employment (SE) tax** is the self-employed person's version of the Social Security and Medicare (FICA) taxes that an employer and employee split. Because there is no employer, the self-employed person pays both halves.
 
 ```drawing
+id: FIG-REG-00181
 # With no employer, one person pays both halves
 text: Two columns. In a job, the worker pays 7.65% of the wages and the employer pays another 7.65%. A self-employed person pays the whole 15.3%.
 slide: reg/10.3/se
@@ -52,6 +53,7 @@ The taxpayer then deducts **half of the SE tax** as an adjustment to income on S
 Suppose that Jamie also has a job that pays \$130,000 of wages in 2026. The wages use up that much of the \$184,500 wage base, which leaves room for only \$54,500 of the SE earnings. The 12.4% portion falls to \$54,500 × 12.4% = \$6,758, while the 2.9% portion still applies to all \$110,820, or \$3,214. The SE tax is \$9,972.
 
 ```drawing
+id: FIG-REG-00182
 # Wages use up only the Social Security base
 text: Two bars. The Social Security wage base of $184,500 holds $130,000 of wages first, which leaves $54,500 of room for SE earnings, taxed at 12.4%. The Medicare portion has no limit, so all $110,820 of SE earnings is taxed at 2.9%.
 slide: reg/10.3/job/2
@@ -104,6 +106,7 @@ Spouses are different. SE tax pays for each worker's own Social Security and Med
 > For income tax, though, all three results go on the joint return, so Ruth's loss still reduces the couple's AGI.
 
 ```drawing
+id: FIG-REG-00183
 # The same three businesses, added up in two ways
 text: Three results: a profit of $70,000 from catering, a loss of $10,000 from the food truck, and a loss of $8,000 from photography. For SE tax, each person stands alone: Theo has $60,000 of net profit, and Ruth has none. For income tax, the joint return adds up all three, for $52,000.
 slide: reg/10.3/job/4
@@ -179,6 +182,7 @@ An employer must withhold the extra 0.9% on an employee's wages above \$200,000,
 A joint return is where the withholding and the tax come apart. Lola earns \$170,000 and Oliver earns \$130,000. Neither employer withholds the extra 0.9%, because neither pays more than \$200,000. But the couple's \$300,000 of wages is \$50,000 over the joint threshold, so they owe \$50,000 × 0.9% = \$450 with their return.
 
 ```drawing
+id: FIG-REG-00184
 # Two salaries under $200,000 can still go over the line
 text: Two bars of the same $300,000 of wages. In the first, $170,000 is Lola's and $130,000 is Oliver's. In the second, $250,000 is below the joint threshold and $50,000 is above it, where the 0.9% tax applies.
 slide: reg/10.4/couple/2
@@ -270,6 +274,7 @@ $$
 > **Example:** Marcus and Priya file jointly with MAGI of \$310,000, including \$45,000 of dividends, capital gains, and passive rental income. Their MAGI exceeds the threshold by \$60,000. The tax applies to the lesser amount, \$45,000: 3.8% × \$45,000 = **\$1,710**, reported on Form 8960.
 
 ```drawing
+id: FIG-REG-00185
 # The 3.8% applies to the shorter column
 text: Two columns for Marcus and Priya: $45,000 of net investment income and $60,000 of MAGI above the threshold. The tax applies to the smaller amount, the $45,000.
 slide: reg/10.4/smaller/3
@@ -360,6 +365,7 @@ A dependent child's standard deduction is the greater of the base amount or earn
 > **Example:** Derek, age 16, is claimed as a dependent by his parents. In 2026 he has no earned income and \$5,700 of interest and dividends. The first \$1,350 is tax free, the next \$1,350 is taxed at Derek's 10% rate, and the remaining \$3,000 is taxed at his parents' rate. If his parents are in the 32% bracket, that \$3,000 is taxed at 32% instead of 10%.
 
 ```drawing
+id: FIG-REG-00186
 # Derek's $5,700 has three layers
 text: A bar of Derek's $5,700 of interest and dividends in three parts. The first $1,350 is tax free, the next $1,350 is taxed at his own rate of 10%, and the last $3,000, above $2,700, is taxed at his parents' rate of 32%.
 stack max=5700 Derek's interest and dividends: $5,700
@@ -449,6 +455,7 @@ No penalty applies if the tax owed after withholding and refundable credits is *
 The prior-year safe harbor requires that a prior-year return was filed for a full 12-month year. A taxpayer who had **no** tax liability for a full prior year (and was a U.S. citizen or resident) owes no penalty at all.
 
 ```drawing
+id: FIG-REG-00187
 # Two ways out before any safe harbor
 text: Three questions, in order. Is $1,000 or more still owed after withholding and refundable credits? Was there any tax for a full prior year? A no to either one means no penalty. After two yeses, did the payments meet a safe harbor? If so, there is no penalty. If not, there is one.
 slide: reg/10.5/out
@@ -464,6 +471,7 @@ The penalty works like interest. It is figured separately for each installment, 
 Suppose that in December a taxpayer turns out to be \$2,000 short for the year, \$500 for each installment. A \$2,000 estimated payment on January 15 comes too late for the first three. The same \$2,000 withheld from the December paychecks counts as \$500 on each date, and no installment is short.
 
 ```drawing
+id: FIG-REG-00188
 # When the same $2,000 counts
 text: Two ways to pay $2,000, by installment date. An estimate paid on January 15 counts as $0 on April 15, June 15, and September 15, and $2,000 on January 15. The same amount withheld in December counts as $500 on each of the four dates.
 slide: reg/10.5/job/3

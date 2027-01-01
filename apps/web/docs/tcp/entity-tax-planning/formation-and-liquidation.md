@@ -66,6 +66,7 @@ The heart of the decision is a schedule that compares the total tax on the same 
 > The pass-through wins if profits come out each year. The C corporation can come out ahead only if the business reinvests its profits for a long time, deferring the second tax. (Earnings kept beyond the reasonable needs of the business can draw the 20% accumulated earnings tax, so the retained profits need a business purpose.)
 
 ```drawing
+id: FIG-TCP-00101
 # Paying profits out adds a second tax
 text: Federal income tax on Jordan's $100,000 profit under three structures. A C corporation that pays all its profits as dividends costs $39,802: $21,000 for the corporation and $18,802 on the dividend. An S corporation or a partnership costs $29,600, all paid by Jordan. A C corporation that keeps its profits costs $21,000 now, and the second tax waits.
 svg h=510
@@ -137,6 +138,7 @@ The catch is that the salary must be reasonable for the work the owner does. If 
 > - **S corporation:** payroll tax on the salary alone, 15.3% × \$60,000 = **\$9,180**. The rest of the profit passes through free of it
 
 ```drawing
+id: FIG-TCP-00102
 # In an S corporation, only the salary bears payroll tax
 text: Taylor's $150,000 of profit under two structures. In an LLC with no election, the whole $150,000 counts, and self-employment tax is $21,194. In an S corporation, only the $60,000 salary counts, and payroll tax is $9,180. The other $90,000 passes through free of it.
 stack max=150000 An LLC with no election: $21,194 of tax
@@ -447,6 +449,7 @@ Liabilities are the second big difference, and a schedule that runs the same con
 > Pat's cash makes the two of them a control group, so the §351 result for Sam is the same as when he formed Bear Co. alone. Only the partnership lets Sam keep part of the debt in his basis, which is why mortgaged property is usually easier to contribute to a partnership.
 
 ```drawing
+id: FIG-TCP-00103
 # A partner's own share of the debt does not count
 text: Sam's $130,000 mortgage, set against the $100,000 basis of the land. When a corporation takes over the mortgage, all $130,000 counts against Sam. The basis covers $100,000, and $30,000 is taxed. When a partnership takes it over, Sam's half, $65,000, stays with Sam. The other $65,000 is less than the basis, so nothing is taxed.
 stack max=130000 In a corporation, the whole mortgage counts
@@ -706,6 +709,7 @@ Bruin recognizes no gain or loss on the distribution. Riley recognizes no gain, 
 > The S corporation taxes the same \$413,000 of total appreciation once instead of twice. The partnership taxes none of it now; the \$413,000 is deferred in the land's \$87,000 basis until the owner sells it.
 
 ```drawing
+id: FIG-TCP-00104
 # In a partnership, the whole gain waits in the land
 text: What the owner of Panda Industries has after each liquidation. As a C corporation, $146,300 of tax is due now, and the owner's basis in the land is its full $500,000 value. As an S corporation, $98,294 is due, with the same $500,000 basis. As a partnership, no tax is due now, but the owner's basis in the land is only $87,000, and $413,000 of gain is still to be taxed.
 stack max=500000 C corporation: $146,300 of tax now
@@ -828,6 +832,7 @@ The owners are active, the business is profitable, and the profit will be paid o
 Two of these rules have their own mechanics. The extra tax that LIFO recapture adds to a corporation's last C year is paid in four equal installments, without interest: the first by the original due date of the last C corporation return, and the other three by the due dates of the next three returns, filed as an S corporation (§1363(d)). And when an S election ends, the post-termination transition period generally runs until the later of one year after the last S day or the due date, with extensions, of the last S return. During that period, cash distributions come out of AAA first and are tax-free to the extent of stock basis (§1371(e)); any excess is a C corporation distribution, a dividend to the extent of E&P.
 
 ```drawing
+id: FIG-TCP-00105
 # Three conversions cost no tax now, and one costs two
 text: Moves between three kinds of entities. From a partnership to a C corporation is tax-free if the owners have 80% control. From a C corporation to an S corporation, and from an S corporation back to a C corporation, no tax is due at once, apart from a LIFO reserve. From a C corporation to a partnership is taxed as a liquidation, once to the corporation and once to the shareholders.
 svg h=330
@@ -902,6 +907,7 @@ For an S corporation or a partnership, the choice matters much less. An S corpor
 > After an asset sale, Black Bear distributes the \$874,000 left after its tax, so the shareholder's gain is \$874,000 - \$300,000 = \$574,000.
 
 ```drawing
+id: FIG-TCP-00106
 # Selling the assets leaves the seller $96,012 less
 text: Black Bear Inc.'s $1,000,000, sold two ways. If the owner sells the stock, $166,600 goes to the shareholder's tax, and $833,400 is left. If Black Bear sells its assets and pays out the cash, $126,000 goes to its own tax and $136,612 to the shareholder's, and $737,388 is left, $96,012 less.
 stack max=1000000 The stock is sold

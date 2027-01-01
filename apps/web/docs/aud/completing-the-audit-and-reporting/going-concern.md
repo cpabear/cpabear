@@ -18,6 +18,7 @@ Under U.S. GAAP (ASC 205-40), **management** must evaluate whether conditions an
 **Example.** Koala Inc.'s statements are available to be issued on March 15. On that day it has \$900,000 of cash. It pays out \$70,000 a month more than it takes in, and it owes \$400,000 on a loan due November 15. By then \$560,000 of the cash is gone, so \$340,000 is left, \$60,000 less than it owes. Another four months bring the shortfall to \$340,000 by the next March 15. Unless something changes, Koala will probably be unable to pay what it owes within the year, which is substantial doubt.
 
 ```drawing
+id: FIG-AUD-00326
 # Koala's cash runs out when the loan comes due
 text: A line of Koala Inc.'s cash over the year from March 15. It falls by $70,000 a month from $900,000 to $340,000 on November 15, drops to $60,000 below zero when the $400,000 loan comes due that day, and ends $340,000 below zero the next March 15.
 slide: aud/12.3/cash
@@ -80,6 +81,7 @@ When the plans **alleviate** the doubt, the notes describe the plans that allevi
 **Example.** Panda Industries, a nonissuer, lost its largest customer and has a \$5,000,000 loan due in eight months. Before the statements are issued, a bank signs a commitment to refinance the loan over five years, and management concludes that the refinancing alleviates substantial doubt. Panda's notes describe the lost customer and the maturing loan, management's evaluation of their significance, and the refinancing. They do not state that substantial doubt exists. Had there been no commitment and no other workable plan, the notes would also have had to state that there is substantial doubt about Panda's ability to continue as a going concern within one year after the date the statements are issued.
 
 ```drawing
+id: FIG-AUD-00327
 # What Panda's notes say, with the bank's commitment and without it
 text: A table under U.S. GAAP. With the refinancing or without it, Panda's notes describe the lost customer and the maturing loan, how significant they are, and management's plans. Only without a commitment, when the doubt remains, do they state that there is substantial doubt.
 slide: aud/12.3/notes/2
@@ -124,6 +126,7 @@ AICPA auditing standards (GAAS) look to the period the financial reporting frame
 **Example.** For a December 31, Year 1 year-end with financial statements issued on March 15, Year 2, a nonissuer's evaluation under U.S. GAAP runs through **March 15, Year 3**. An issuer's evaluation under PCAOB standards runs through **December 31, Year 2**. (Management of an issuer still applies the GAAP period in its own evaluation and disclosures, and the auditor evaluates whether those disclosures are adequate.)
 
 ```drawing
+id: FIG-AUD-00328
 # One year, but from which day?
 text: A timeline from late Year 1 to early Year 3. A nonissuer's evaluation under AICPA standards and U.S. GAAP runs one year from the issue date, March 15, Year 2, to March 15, Year 3. An issuer's auditor under PCAOB standards looks no further than one year from the balance sheet date, December 31, Year 2. Under the GASB, a government also looks to December 31, Year 2, plus what is already known about shortly after.
 slide: aud/12.3/window
@@ -307,6 +310,7 @@ When the plans depend on forecasts, the auditor evaluates the significant assump
 **Example.** Grizzly Industries faces negative cash flows and a line of credit that matures in four months. Management's plan is to "explore strategic alternatives." No buyer, lender, or investor has been identified and no agreements exist, so it is not probable that the plan will be effectively implemented. The plan does not alleviate substantial doubt.
 
 ```drawing
+id: FIG-AUD-00329
 # Grizzly's plan fails the first test
 text: Two questions about management's plan. Is it probable that the plan will be carried out? Grizzly has no buyer, lender, or investor, so the answer is no, and the doubt remains. If the answer were yes, the second question is whether the plan probably fixes the problem within the period. Only two yes answers alleviate the doubt.
 slide: aud/12.3/plans
@@ -350,6 +354,7 @@ Many plans rest on a promise from someone else: a parent company that will cover
 **Example.** Cub Entertainment's owner-manager signs a letter promising to fund Cub's operating shortfalls, which management projects at about \$600,000 over the look-ahead period. Her personal financial statement shows \$2,000,000 of marketable securities that are not pledged for any other debt. The letter shows intent and the securities show ability, so the support can count toward alleviating the doubt. If her assets were illiquid real estate already pledged against other loans, the letter alone would not be enough.
 
 ```drawing
+id: FIG-AUD-00330
 # The owner's promise has to pass two tests
 text: Two questions about the owner's support for Cub Entertainment. Does the owner intend to pay? The signed letter shows it. Is the owner able to pay? The owner has $2,000,000 of securities that are not pledged, against shortfalls of $600,000. A no to either question means that the support does not count.
 slide: aud/12.3/lift/2

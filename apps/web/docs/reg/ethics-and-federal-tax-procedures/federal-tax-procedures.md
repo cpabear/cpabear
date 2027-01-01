@@ -108,6 +108,7 @@ For a mathematical or clerical error, the IRS may assess the corrected tax direc
 A taxpayer who disagrees with an examiner's proposed changes can contest them within the IRS before going to court.
 
 ```mermaid
+%% FIG-REG-00017
 flowchart TD
     A["Audit Completed, IRS Proposes Adjustments"] --> B[30-Day Letter Issued]
     B --> C{Taxpayer Responds Within 30 Days?}
@@ -196,6 +197,7 @@ Of the three trial courts, only the U.S. District Court offers a jury trial. Lik
 Appeals from the Tax Court and the district courts go to the **U.S. Court of Appeals** for the taxpayer's circuit. Appeals from the Court of Federal Claims go to the Court of Appeals for the **Federal Circuit**. The **U.S. Supreme Court** hears tax cases only when it grants a **writ of certiorari**, which it does for very few tax cases each term.
 
 ```drawing
+id: FIG-REG-00018
 # Where an appeal goes
 text: Appeals from the Tax Court and the district courts go to the Court of Appeals for the taxpayer's circuit. Appeals from the Court of Federal Claims go to the Federal Circuit. Above both is the Supreme Court, which takes very few tax cases.
 slide: reg/1.7/courts/4
@@ -247,6 +249,7 @@ A **refund claim** must be filed within **3 years** of the date the return was f
 > **Example:** Bear Co. files its calendar-year 2025 return on March 1, 2026, before its April 15, 2026 due date. The return is treated as filed on April 15, 2026, so the IRS generally has until April 15, 2029 to assess more tax. If Bear Co. left out more than 25% of its gross income, the period runs to April 15, 2032.
 
 ```drawing
+id: FIG-REG-00019
 # How long the IRS has for Bear Co.'s return
 text: Bear Co. files on March 1, 2026, but the clock starts on the due date, April 15, 2026. The 3 years end on April 15, 2029. If more than 25% of the gross income was left out, 6 years end on April 15, 2032.
 slide: reg/1.8/clock/3
@@ -317,6 +320,7 @@ Second, an amount the return leaves out of gross income does not count as omitte
 > **Example:** Panda Industries reports sales of \$2,000,000, cost of goods sold of \$1,400,000, and interest income of \$40,000. For this test, its gross income stated in the return is \$2,000,000 + \$40,000 = \$2,040,000, and 25% of that is \$510,000. Panda left out \$300,000 of sales, so the general 3-year period applies. Measured against gross profit plus interest, \$640,000, the same omission would be about 47%, but that is the wrong base.
 
 ```drawing
+id: FIG-REG-00020
 # Panda's omission is under the 25% line
 text: Panda left out $300,000. The 6-year period would apply only above $510,000, which is 25% of the $2,040,000 of gross income stated in its return.
 slide: reg/1.8/base/2
@@ -385,6 +389,7 @@ Substantial authority is an **objective** test. It asks whether the weight of th
 A taxpayer discloses an uncertain position on **Form 8275**, or on **Form 8275-R** if the position is contrary to a Treasury regulation. Disclosure lowers the standard the position must meet from substantial authority to reasonable basis. It does **not** protect a position with no reasonable basis, a tax shelter position, or an item the taxpayer failed to substantiate or keep records for.
 
 ```drawing
+id: FIG-REG-00021
 # When does a position need disclosure?
 text: Two questions about an uncertain position. Does it have a reasonable basis, about a 20% chance? If not, disclosure does not help. Does it have substantial authority, about a 40% chance? If not, it has to be disclosed on Form 8275. If so, there is no need to disclose it.
 slide: reg/2.1/line/2
@@ -523,6 +528,7 @@ When both the regular failure-to-file and failure-to-pay penalties apply in the 
 > **Example:** Bear Co. files its return 3 months late without paying the \$100,000 tax due. The failure-to-pay penalty is 0.5% × 3 × \$100,000 = \$1,500. The failure-to-file penalty is (5% - 0.5%) × 3 × \$100,000 = \$13,500. The total is **\$15,000**, not \$16,500.
 
 ```drawing
+id: FIG-REG-00022
 # Each month costs $5,000, not $5,500
 text: Bear Co.'s two penalties for each of the 3 months are $500 for paying late and $4,500 for filing late, or $5,000 a month and $15,000 in all.
 slide: reg/2.3/file/3
@@ -575,6 +581,7 @@ A corporation with an automatic extension gets a similar presumption if the tax 
 > **Example:** Ava's return shows \$40,000 of tax. She had \$37,000 withheld, extends her return, and files it with the \$3,000 balance on August 1. She paid 92.5% by April 15, so no failure-to-pay penalty applies, but she owes interest on \$3,000 from April 15 to August 1.
 
 ```drawing
+id: FIG-REG-00023
 # Ava paid more than 90% in time
 text: Of Ava's $40,000 of tax, $37,000 was paid by April 15, which is past the 90% line at $36,000. The last $3,000 came with the return on August 1.
 slide: reg/2.3/extend/3
@@ -619,6 +626,7 @@ Once an understatement is substantial, the 20% penalty applies to the whole unde
 Say that Hal, a house painter who does not claim the QBI deduction, owes \$80,000 of tax for the year and reports \$60,000. The threshold is \$8,000, 10% of the correct tax, and the understatement of \$20,000 is well over it. The penalty is 20% of the whole \$20,000, or \$4,000.
 
 ```drawing
+id: FIG-REG-00024
 # The 20% is on all of it, not on the part over the line
 text: The right penalty is 20% of Hal's whole $20,000 understatement, which is $4,000. Taking 20% of only the $12,000 above the $8,000 threshold gives $2,400, which is wrong.
 slide: reg/2.4/large/2
@@ -769,6 +777,7 @@ Not every source of tax law carries the same weight. **Primary authority** comes
 The last row matters most when two courts of appeals disagree. Here is a made-up example, rulings and all. Two hotel companies, Sun Bear Inc. in Miami and Black Bear Inc. in Denver, each move a kitchen. The court of appeals for Miami has ruled that a company can deduct such a cost in one year, and the one for Denver that it has to be spread over many years. Under the *Golsen* rule, from a [1970 Tax Court case](https://static.case.law/tc/54/html/0742-01.html), the Tax Court gives each hotel the answer of its own circuit, so it decides the same question in two ways.
 
 ```drawing
+id: FIG-REG-00025
 # The Tax Court follows each hotel's circuit
 text: A made-up example. Sun Bear Inc. is in Miami, where the court of appeals allows the deduction in one year, so the Tax Court does too. Black Bear Inc. is in Denver, where the court of appeals spreads the cost over many years, so the Tax Court spreads it.
 slide: reg/2.6/split/2

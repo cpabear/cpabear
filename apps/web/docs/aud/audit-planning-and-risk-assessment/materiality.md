@@ -56,6 +56,7 @@ A small misstatement can be material because of what it does. Examples include a
 **Example:** Bear Co. reports income before taxes of \$30,000 on revenue of \$50 million, and the auditor's overall materiality is \$250,000. An uncorrected \$50,000 overstatement of revenue is far below that amount. But correcting it would turn the reported profit into a \$20,000 pretax loss, so the misstatement is **qualitatively material**.
 
 ```drawing
+id: FIG-AUD-00076
 # A $50,000 error hides Bear's loss
 text: Bear Co. reported income before taxes of $30,000. Take away the $50,000 of revenue that was overstated, and it is a loss of $20,000.
 slide: aud/4.5/small
@@ -113,6 +114,7 @@ The auditor chooses the benchmark and percentage with the **primary users** in m
 Auditors' reports in the United States usually do not say what materiality was, but those on Britain's listed companies do. For the year ended February 28, 2026, the auditor of Tesco, a British supermarket chain, set it at £125 million. The benchmark was Tesco's adjusted profit before tax of £2,638 million, which leaves out unusual items, and the percentage was 4.74% ([annual report for 2026](https://reports.ticker.app/2138002P5RNKC5W2JZ46/2026-05-14/2138002P5RNKC5W2JZ46-2026-02-28-T01_html.md)). That audit followed International Standards on Auditing (UK), not the AICPA's or the PCAOB's, but the arithmetic is the same.
 
 ```drawing
+id: FIG-AUD-00077
 # At Tesco, materiality was a thin slice of the year's profit
 text: A bar of Tesco's adjusted profit before tax for the year ended February 2026, £2,638 million. Materiality is £125 million of it, or 4.74%.
 slide: aud/4.5/hook/3
@@ -161,6 +163,7 @@ Sometimes users care about certain amounts or disclosures at a level **below** o
 **Example:** Grizzly Inc.'s overall materiality is \$500,000. Its shareholders pay close attention to dealings with officers, so the auditor sets a materiality level of \$40,000 for related party transactions and their disclosure. An undisclosed \$60,000 purchase of supplies from a company owned by the CFO is only 12% of overall materiality, but it is material to that disclosure.
 
 ```drawing
+id: FIG-AUD-00078
 # The $60,000 purchase is over one materiality level and far under the other
 text: The undisclosed purchase of $60,000 against two levels of materiality. It is over the $40,000 that the auditor set for related party transactions, and far under the $500,000 for the statements as a whole.
 slide: aud/4.5/item/2
@@ -207,6 +210,7 @@ Two adjustments come up often. When results are available for only part of the y
 **Example:** Planning the audit of Kodiak Corp. in October, the auditor has pretax income of \$2,700,000 for the nine months ended September 30. Kodiak's business is not seasonal, so annualized pretax income is \$2,700,000 ÷ 9 × 12 = \$3,600,000, and 5% gives planning materiality of \$180,000. Kodiak's pretax income in each of the past three years was between \$3,400,000 and \$3,800,000, so the annualized figure fits its history. Had a one-time loss wiped out most of this year's earnings, the auditor might instead have used a normalized figure, such as average pretax income for recent years.
 
 ```drawing
+id: FIG-AUD-00079
 # Nine months of Kodiak's income, made into a full year
 text: Twelve blocks, one for each month. The nine months to September brought in $2,700,000. Divided by 9 and multiplied by 12, that is $3,600,000 for the year, and 5% of it is $180,000.
 slide: aud/4.5/pick/3
@@ -262,6 +266,7 @@ If every procedure were designed only to catch misstatements as large as overall
 Suppose that overall materiality is \$500,000 and that every test is designed to find misstatements of that size. Three misstatements of \$200,000 each could then go unnoticed. None of them is material by itself, but together they overstate income by \$600,000:
 
 ```drawing
+id: FIG-AUD-00080
 # Three small misstatements add up to a material one
 text: A bar of three misstatements of $200,000 each. The first two make $400,000, and the third takes the total to $600,000, past the $500,000 of overall materiality.
 slide: aud/4.6/cush/3
@@ -281,6 +286,7 @@ Performance materiality is a matter of judgment, often set at roughly 50% to 75%
 **Example:** Grizzly Inc.'s overall materiality is \$500,000. Several misstatements were found in last year's audit, so the auditor sets performance materiality at \$350,000 (70%). Procedures are designed around \$350,000, which leaves a \$150,000 cushion for misstatements the audit does not detect.
 
 ```drawing
+id: FIG-AUD-00081
 # Grizzly's auditor tests with $350,000 and keeps a cushion
 text: A bar of Grizzly Inc.'s overall materiality of $500,000. Performance materiality is $350,000, or 70% of it. The other $150,000 is a cushion for misstatements that the audit does not detect.
 slide: aud/4.6/cush/4
@@ -402,6 +408,7 @@ When materiality is lowered, the auditor also reconsiders performance materialit
 Think of the audit as a net and of materiality as the size of its holes. To catch smaller misstatements, it needs smaller holes:
 
 ```drawing
+id: FIG-AUD-00082
 # When materiality goes down, the work goes up
 text: Two nets. In planning, materiality for Sloth Security is $250,000, or 5% of $5 million, and the net has large holes. After the revision, it is $100,000, or 5% of $2 million, and the net has small holes, so the audit needs more testing.
 slide: aud/4.6/enough/2

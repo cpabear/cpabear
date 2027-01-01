@@ -99,6 +99,7 @@ The conduit idea is narrow, and storage does not fit it. A company that **mainta
 For example, Grizzly Health's billing clerks, the cardiologist it refers patients to, and the internet provider that carries its claims to insurers need no business associate agreements. The firm that stores its encrypted backup tapes offsite needs one.
 
 ```drawing
+id: FIG-ISC-00080
 # Only the storage firm needs an agreement
 text: Four parties that handle Grizzly Health's records. Three need no business associate agreement: its billing clerks, who are its own workforce, the cardiologist, who treats the patient, and the internet provider, which only carries the data. The firm that stores its encrypted backup tapes keeps the records, so it needs one.
 svg h=362
@@ -167,6 +168,7 @@ Remember **TPO**: treatment, payment, and health care operations. These are the 
 :::
 
 ```drawing
+id: FIG-ISC-00081
 # Three noes, and the records stay private
 text: Three questions under the Privacy Rule. If the patient asks for his or her own information, or HHS asks for it in an investigation, the hospital must disclose it. If the use is one of the six permitted ones, such as treatment, payment, or operations, it may disclose. If the patient signed an authorization, it may disclose. If every answer is no, the information stays private.
 stairs
@@ -262,6 +264,7 @@ The Security Rule is flexible and risk-based: each covered entity chooses safegu
 The two rules reach different information. The Security Rule's safeguards apply only to ePHI. The Privacy Rule covers PHI in every form, on paper and spoken as well as electronic, and it carries its own, more general requirement that a covered entity keep appropriate administrative, technical, and physical safeguards to protect the privacy of that information.
 
 ```drawing
+id: FIG-ISC-00082
 # The Security Rule stops at electronic records
 text: Three forms of health information: electronic, on paper, and spoken. The bar of the Privacy Rule runs under all three. The bar of the Security Rule runs under the electronic form alone.
 svg h=410
@@ -431,6 +434,7 @@ The GDPR applies to processing of personal data by:
 Two points about this reach are often tested. First, for an organization outside the EU, what matters is where the people are when the organization offers them goods or services or monitors them, not their citizenship. A U.S. bank that serves French citizens living in Chicago is not brought under the GDPR by those customers, while a U.S. app that tracks users while they are in Italy is. Second, a website that people in the EU can visit does not by itself mean the organization offers goods or services to them. Signs that it does include prices in euros, a site in German or French with the option to order in that language, and delivery to EU addresses. **Monitoring** includes tracking people's behavior online, such as profiling them to target ads or predict their preferences.
 
 ```drawing
+id: FIG-ISC-00083
 # Where people are counts, not their citizenship
 text: Customers of three U.S. organizations. Subscribers in Spain who pay Cub Entertainment in euros and people whom an app tracks while they are in Italy are in the EU, so the GDPR applies. French citizens living in Chicago, whom a U.S. bank serves, are outside the EU, so those customers do not bring the bank under it.
 svg h=390
@@ -588,6 +592,7 @@ Article 6 lists six lawful bases: consent, performance of a contract, legal obli
 In November 2025 the European Commission proposed amendments to the GDPR as part of its "Digital Omnibus" package, including a longer, 96-hour deadline for notifying the supervisory authority of a breach. As of late 2026 they are still working through the EU legislative process and are not law, so the exam tests the GDPR as currently in force, with the 72-hour deadline.
 
 ```drawing
+id: FIG-ISC-00084
 # The controller has 72 hours to tell the authority
 text: Who tells whom about a breach under the GDPR. The processor tells the controller without undue delay. The controller tells the supervisory authority within 72 hours of becoming aware of the breach, unless it is unlikely to result in a risk, and tells the affected people without undue delay if the risk is high.
 svg h=400
@@ -810,6 +815,7 @@ PCI DSS applies to the cardholder data environment, the systems that store, proc
 How an entity proves compliance is set by the card brands and acquiring banks, not by PCI DSS. In general, the largest merchants and service providers need an annual Report on Compliance prepared by a Qualified Security Assessor (QSA), while smaller merchants complete a Self-Assessment Questionnaire (SAQ). The transaction thresholds for these "merchant levels" are card-brand programs outside the exam References.
 
 ```drawing
+id: FIG-ISC-00085
 # A firewall shrinks what PCI DSS covers
 text: Two networks, each with a card system and three other systems. On the flat network all four are in scope. On the other, a firewall isolates the card system from the rest, so only the card system is in scope.
 svg h=318
@@ -990,6 +996,7 @@ One vendor carries three labels, each with its own required contract. An exam qu
 Each source sets its own scope and its own clock, but one good control can count under more than one. Had the records been encrypted, with the key out of the attacker's reach, they would not have been "unsecured" PHI, so HIPAA's breach notices would not apply. Article 34 of the GDPR would not require notice to the patients either, though Grizzly Health would still document the breach and judge whether the authority must be told. PCI DSS takes the same view of stored card numbers, which Requirement 3 says must be rendered unreadable.
 
 ```drawing
+id: FIG-ISC-00086
 # One breach on March 1 starts three clocks
 text: Three clocks that start when Grizzly Health learns of its breach on March 1, 2027, drawn to scale. Under the GDPR, it has 72 hours, until March 4, to notify Ireland's Data Protection Commission. Under HIPAA, it has 60 days at the latest, until April 30, to notify the patients and HHS. Under PCI DSS, its response plan starts, with notice to its bank and the card brands and no deadline for telling cardholders.
 svg h=450

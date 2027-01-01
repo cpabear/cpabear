@@ -36,6 +36,7 @@ A disregarded entity is ignored only for federal income tax. When the single mem
 In 2013, the carmaker Chrysler was an example of both defaults. Chrysler Group LLC had two members at the end of that year: Fiat, with 58.5%, and a trust for retired workers' health care, with 41.5%. So it was taxed as a partnership. Nearly all of the U.S. subsidiaries that it owned alone were LLCs too, and for federal tax they were disregarded, according to its 2013 Form 10-K (the notes on [ownership](https://www.sec.gov/Archives/edgar/data/1513153/000119312514086806/R9.htm) and on [income taxes](https://www.sec.gov/Archives/edgar/data/1513153/000119312514086806/R21.htm)).
 
 ```drawing
+id: FIG-REG-00236
 # Both default rules in one company, in 2013
 text: Three stages, from owners to subsidiaries, at the end of 2013. Fiat, with 58.5%, and a health care trust, with 41.5%, owned Chrysler Group LLC. It had two members, so it was taxed as a partnership. It owned LLCs of its own, each with one member, so they were disregarded.
 slide: reg/12.9/hook/3
@@ -82,6 +83,7 @@ Because the default classification turns on the number of members, it changes by
 How the new member comes in decides whether anyone is taxed on the change. If the new member contributes cash or property to the LLC, the original owner is treated as contributing all of the LLC's assets to a new partnership, and the new member as contributing the cash or property, so neither generally recognizes gain or loss. If the new member instead buys part of the owner's interest, the owner is treated as selling that share of each LLC asset, a taxable sale, before both contribute their shares to the partnership.
 
 ```drawing
+id: FIG-REG-00237
 # Who gets the new member's money?
 text: Two ways to join an LLC that had one owner. If the money goes into the LLC, both are treated as contributing to a new partnership, with no gain or loss. If it goes to the original owner, the owner is treated as selling a share of each asset, which is taxable.
 slide: reg/12.9/two/5
@@ -99,6 +101,7 @@ Elected classification works differently. An LLC that has elected to be taxed as
 > **Example:** Cub Logistics LLC, owned by Bear Co. alone, is disregarded. On July 1, 2026, Polar Inc. contributes \$300,000 of cash to Cub for a 40% interest. From July 1, Cub is a partnership and files Form 1065 for the rest of 2026, while its results before July 1 stay on Bear's Form 1120. Neither Bear nor Polar recognizes gain on the change.
 
 ```drawing
+id: FIG-REG-00238
 # Cub changes in the middle of its year
 text: A timeline of 2026. Through June 30, Cub's results go on Bear's Form 1120. Polar joins on July 1, and from then on Cub files its own Form 1065.
 slide: reg/12.9/two/2
@@ -155,6 +158,7 @@ An LLC that wants a different result can elect it:
 Together with the defaults, that gives a domestic LLC four ways to be taxed.
 
 ```drawing
+id: FIG-REG-00239
 # What an LLC files decides how it is taxed
 text: A tree for a domestic LLC. With no election, one member makes it disregarded, on the owner's return, and two or more make it a partnership, with Form 1065. Form 8832 makes it a C corporation, with Form 1120. Form 2553 makes it an S corporation, with Form 1120-S.
 slide: reg/12.9/elect
@@ -294,6 +298,7 @@ Always identify how the LLC is taxed before analyzing basis, distributions, or o
 > **Example:** Two members each contribute \$30,000 to an LLC, which borrows \$80,000 from a bank that neither member guarantees. Taxed as a partnership, the LLC's debt is nonrecourse to the members and is shared between them, so each member's outside basis is \$30,000 + \$40,000 = \$70,000. Taxed as an S corporation, the same LLC gives each member a stock basis of only \$30,000, because entity-level debt never adds to a shareholder's basis.
 
 ```drawing
+id: FIG-REG-00240
 # The loan adds to basis only in a partnership
 text: Two columns for one member's basis. Taxed as a partnership, it is $70,000: $30,000 of cash and $40,000, half of the LLC's loan. Taxed as an S corporation, it is only the $30,000 of cash.
 slide: reg/12.9/owners/4

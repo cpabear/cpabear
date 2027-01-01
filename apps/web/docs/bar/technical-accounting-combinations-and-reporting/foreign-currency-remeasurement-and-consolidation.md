@@ -51,6 +51,7 @@ The balancing figure is a **remeasurement gain or loss**, and it is reported in 
 :::
 
 ```drawing
+id: FIG-BAR-00145
 # Money moves with the rate, and things do not
 text: What takes which rate in remeasurement. Cash, receivables, payables, and debt are fixed amounts of the local currency, so they take today's rate. Inventory, buildings, and equipment keep the rate of the day they were bought.
 cards
@@ -144,6 +145,7 @@ $$
 Ending retained earnings are \$297,500 + \$105,000 = \$402,500, and total equity is \$350,000 + \$402,500 = \$752,500. The gain makes sense: Panda owes more pesos (MXN 7,500,000 of monetary liabilities) than it holds (MXN 5,000,000 of monetary assets), and the peso weakened (the year-end rate of \$0.055 is below the average of \$0.058), so its net peso debt now costs fewer dollars.
 
 ```drawing
+id: FIG-BAR-00146
 # Panda owes pesos, so a weaker peso is a gain
 text: Panda Industries owes MXN 7,500,000. The cash and receivables it holds in pesos cover MXN 5,000,000 of that. The other MXN 2,500,000 is a net debt in pesos, which costs fewer dollars as the peso weakens.
 stack max=7500000 Pesos that Panda owes: 7,500,000
@@ -237,6 +239,7 @@ The temporal method takes its name from timing: each nonmonetary item is remeasu
 The same idea makes lower of cost and net realizable value tricky. The test is applied in the functional currency, the dollar: cost at historical rates is compared with net realizable value at the current rate. A write-down can therefore be needed in dollars when none is needed in pesos, and a write-down in the peso books may have to be reversed in dollars if dollar NRV still exceeds dollar cost. Suppose the inventory in the Panda example, which cost MXN 4,000,000 at \$0.060 (\$240,000), had an NRV of MXN 4,200,000. In pesos there is no write-down. In dollars, NRV is MXN 4,200,000 × \$0.055 = \$231,000, so the inventory is written down by \$9,000 to \$231,000, and the loss goes to remeasured net income.
 
 ```drawing
+id: FIG-BAR-00147
 # No loss in pesos, a $9,000 loss in dollars
 text: The same inventory, tested twice. In pesos, it cost MXN 4,000,000, and its net realizable value is MXN 4,200,000, so there is no loss. In dollars, it cost $240,000 at the old rate, and its net realizable value is $231,000 at today's rate, so it is written down by $9,000.
 stack max=4200000 In pesos, worth 4,200,000
@@ -296,6 +299,7 @@ So ASC 830 overrides the indicators. The statements of a foreign entity in a **h
 An economy's status can change, and the change is applied prospectively. When an economy becomes highly inflationary, the translated dollar amounts of nonmonetary assets and liabilities at the end of the prior period become their historical basis going forward, and the CTA already in AOCI stays there until a sale or liquidation; the change of method does not release it. When an economy stops being highly inflationary, the dollar amounts of nonmonetary items are converted back into the local currency at the current rate on the date of the change, and those amounts become the new local currency basis for translation.
 
 ```drawing
+id: FIG-BAR-00148
 # Three years of inflation compound to 119%
 text: What something that cost 100 at the start costs after each year of inflation. After 30% in Year 1, it costs 130. After 25% in Year 2, it costs 162.5. After 35% in Year 3, it costs 219, so prices have risen by 119%, not by the 90% that the three rates add up to.
 columns h=420
@@ -421,6 +425,7 @@ Common stock and net income total \$167,300, which is \$18,620 more than net ass
 Cub therefore adds \$39,300 to consolidated net income, including the remeasurement gain of ¥1,100,000 × \$0.0075 = \$8,250, and an \$18,620 loss to OCI, for comprehensive income of \$20,680. The same year's rate movements land in two places: the Hong Kong dollar's rise against the functional currency in net income, and the functional currency's fall against the dollar in OCI.
 
 ```drawing
+id: FIG-BAR-00149
 # Cub's year lands in two places
 text: Cub Entertainment's statements go from Hong Kong dollars, the currency of its books, to yen, its functional currency, and then to U.S. dollars, the currency of Bear Co.'s reports. Remeasurement into yen gives a gain of 1,100,000 yen in net income. Translation into U.S. dollars gives a loss of $18,620 in OCI.
 svg h=284

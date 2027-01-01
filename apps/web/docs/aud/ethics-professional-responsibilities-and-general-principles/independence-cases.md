@@ -99,6 +99,7 @@ An audit manager on the Panda Industries audit has \$60,000 in a retirement acco
 **What would change it:** Suppose that the \$60,000 is in a small fund that is not diversified and has 25% of its assets in Panda. The manager's share of Panda is now \$15,000. Under the AICPA Code, that is still an indirect interest, so the manager compares \$15,000 with their net worth, and independence is impaired if it is material. The SEC goes further. If a fund is not diversified and has 20% or more of its investments in the client, the SEC treats the holding as a **direct** investment, and any amount impairs independence.
 
 ```drawing
+id: FIG-AUD-00022
 # The same $60,000 in two funds
 text: At the left, a diversified fund of 100 companies, of which one is Panda Industries. It is 1% of the fund, so the manager's part is $600, and the firm is independent under both sets of rules. At the right, a fund of four companies, of which one is Panda. It is 25% of the fund, so the manager's part is $15,000. The AICPA asks if that is material to the manager, and under the SEC's rule any amount impairs independence.
 slide: aud/2.9/invest/3
@@ -239,6 +240,7 @@ An audit senior on the Bear Bank audit has \$290,000 in a savings account there,
 - **Issuer (SEC):** Not independent. The balance of a covered person's account may not exceed the insured amount, whatever the person is worth.
 
 ```drawing
+id: FIG-AUD-00023
 # How much of the savings is over the limit
 text: A bar of $290,000 in one account. The first $250,000 is insured, and the last $40,000 is over the limit. For a private client, the $40,000 is compared with the senior's net worth. For an issuer, nothing may be over the limit.
 slide: aud/2.9/bank/3
@@ -372,6 +374,7 @@ In January, Year 4, during the audit of Polar Inc.'s Year 3 statements, Polar of
 - **Issuer (SEC):** Not independent for the Year 4 audit. The SEC adds a **one-year cooling-off period**. Audit procedures for Year 4 are treated as beginning on March 2, Year 4, the day after the filing. She was on the audit team in the year before that date, and controller is a financial reporting oversight role.
 
 ```drawing
+id: FIG-AUD-00024
 # The manager's move, and the start of the next audit
 text: A timeline from the end of Year 3 into Year 4. The manager gets the offer and stops work in January, Year 4. The audit of Year 4 begins on March 2, the day after the annual report is filed. The manager becomes Polar's controller in May. The work in January falls inside the year before March 2, so the issuer's auditor is not independent for the Year 4 audit.
 slide: aud/2.9/jobs/2
@@ -472,6 +475,7 @@ Panda Industries still owes the firm \$60,000 for tax work done in June, Year 2.
 - **Issuer (SEC):** The test comes at the **start of the audit**. The [SEC's staff says](https://www.sec.gov/about/divisions-offices/office-chief-accountant/office-chief-accountant-application-commissions) that unpaid fees for earlier work should generally be paid before the current audit begins. It usually accepts two alternatives: the client commits to pay before the report is issued, or it agrees to pay in installments, with reasonable assurance that the current audit's fee will be paid before the next audit starts.
 
 ```drawing
+id: FIG-AUD-00025
 # One unpaid bill, and two dates to test it
 text: A timeline from Year 2 into Year 3. The tax work is done in June, Year 2, the audit starts in October, Year 2, which is when the SEC's staff looks at the bill, and the report is dated February 15, Year 3, which is when the AICPA's test comes.
 slide: aud/2.9/gifts

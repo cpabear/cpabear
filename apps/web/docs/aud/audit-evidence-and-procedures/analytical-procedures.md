@@ -23,6 +23,7 @@ description: "Analytical procedures in planning, as substantive tests, and in th
 Precision is how close the expectation is likely to be to the correct amount. A more precise expectation can detect smaller misstatements, so it provides more assurance.
 
 ```drawing
+id: FIG-AUD-00189
 # How close is each expectation likely to be?
 text: Four bars around the right amount. A trend, such as last year's amount, has the widest bar and is the least precise. Then come a ratio, a reasonableness test such as units times price, and a regression, whose narrow bar makes it the most precise.
 slide: aud/8.4/number/3
@@ -67,6 +68,7 @@ Customers are taking half again as long to pay, or some of the receivables are n
 Sunbeam, which made blenders, toasters, and grills, reported net earnings of \$109 million for 1997, after a loss the year before. Anyone who read its [annual report](https://www.sec.gov/Archives/edgar/data/3662/0000950170-98-000413.txt) could have worked out these growth rates, which are our arithmetic:
 
 ```drawing
+id: FIG-AUD-00190
 # What grew faster than Sunbeam's sales in 1997?
 text: Growth at Sunbeam in 1997, worked out from its annual report. Sales grew 19%, receivables grew 38%, and inventories grew 58%.
 slide: aud/8.6/hook/2
@@ -166,6 +168,7 @@ Because the auditor presumes a risk of fraud in revenue recognition, AICPA audit
 **Example:** Panda Industries' plant can make 100,000 units a year. Panda buys no finished goods, and its inventory was about the same at both year-ends, yet recorded revenue at Panda's average selling price implies 115,000 units sold. The auditor treats the occurrence of revenue as a fraud risk and plans procedures that respond to it, such as examining shipping records for sales near year-end.
 
 ```drawing
+id: FIG-AUD-00191
 # Panda recorded more sales than its plant could make
 text: Units at Panda Industries. The plant can make 100,000 units a year. The recorded revenue implies 115,000 units sold, which is 15,000 more than the plant could have made.
 slide: aud/8.6/months/3
@@ -343,6 +346,7 @@ Detail helps because in a large total an error can be hidden by something that o
 **Interest.** Cub owed \$4,000,000 at 5% all year and borrowed \$1,000,000 more at 8% on July 1.
 
 ```drawing
+id: FIG-AUD-00192
 # Each of Cub's loans gets its own line
 text: Cub's first loan, $4,000,000 at 5%, runs all year, so its interest is $200,000. Its second loan, $1,000,000 at 8%, starts on July 1 and runs for half the year, so its interest is $40,000.
 slide: aud/8.5/loans
@@ -434,6 +438,7 @@ Because higher assessed risk demands more persuasive evidence, **as the assessed
 **Example:** The auditor of Polar Inc. sets performance materiality at \$100,000 and plans substantive analytical procedures for two expenses. Rent expense comes from a few long-term leases and has a low assessed risk, so the auditor accepts differences up to \$60,000. Sales commissions changed this year under a new bonus plan, and the auditor found deficiencies in the controls over them, so their assessed risk is higher and the auditor sets a threshold of \$20,000. A \$35,000 difference between the expectation and the recorded amount needs no further work for rent, but the auditor investigates it for commissions.
 
 ```drawing
+id: FIG-AUD-00193
 # One difference at Polar, between two thresholds
 text: Three amounts at Polar Inc. The difference is $35,000. It is below the $60,000 threshold for rent, which has a low risk, so the auditor accepts it there. It is above the $20,000 threshold for commissions, which have a higher risk, so the auditor investigates it there.
 slide: aud/8.4/limit/2
@@ -483,6 +488,7 @@ AICPA and PCAOB standards give no fixed formula or percentage for the threshold.
 The payroll difference is only 3.6% of the expectation, which sounds small. It is also almost four times the threshold, so the auditor investigates it. That is why the threshold is an amount: a small percentage of a large balance can be material.
 
 ```drawing
+id: FIG-AUD-00194
 # The same $30,000 around two of Cub's expectations
 text: Interest is recorded at $246,000, which is $6,000 from the expectation of $240,000 and inside the threshold of $30,000 either way. Payroll is recorded at $3,190,000, which is $112,000 from the expectation of $3,078,000, almost four times the threshold.
 slide: aud/8.5/limit/3
@@ -606,6 +612,7 @@ If management's explanation gives only a direction without a corroborated dollar
 Netflix reported \$777 million of interest expense in its [annual report for 2025](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm). Its notes have fixed rates that average about 4.75%, and it owed \$15,653 million on them at the start of the year and \$14,519 million at the end. The average balance of \$15,086 million times 4.75% is an expectation of about \$717 million (ours, not its auditor's), so the books are about \$60 million higher. "We borrowed more" cannot be the reason, because the notes went down. The report gives a reason with an amount: in December 2025, Netflix arranged a \$59 billion bridge loan for a planned purchase of Warner Bros., and although it had borrowed nothing under it by the end of the year, about \$60 million of interest expense came from arranging the financing. An auditor would look at the loan agreement and the fees.
 
 ```drawing
+id: FIG-AUD-00195
 # Netflix's reason covers the rest of its interest expense
 text: Netflix reported $777 million of interest expense for 2025. The expectation from its notes explains about $717 million, and arranging the bridge loan explains about $60 million.
 slide: aud/8.5/back/2
@@ -669,6 +676,7 @@ Sloth Security sells alarm monitoring under monthly contracts. The auditor plans
 Notice that management's explanation did not end the work. The auditor corroborated it and then refined the expectation.
 
 ```drawing
+id: FIG-AUD-00196
 # Is Sloth's revenue within $40,000 of the expectation?
 text: Sloth's recorded revenue of $1,265,000 against two expectations, each with a threshold of $40,000 either way. The first expectation is $1,200,000, and recorded revenue is $65,000 away, outside the threshold. After the price rise is confirmed and included, the expectation is $1,230,000, and recorded revenue is $35,000 away, inside the threshold.
 slide: aud/8.4/limit

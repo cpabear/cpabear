@@ -99,6 +99,7 @@ ITGCs are the foundation for ITACs. An automated control can be trusted only if 
 The match is not the only thing at stake. Suppose that the same system also refuses vendors that are not on the approved list, stops an invoice number that has been paid before, and prints the report of unpaid invoices. All four rest on the same general IT controls.
 
 ```drawing
+id: FIG-AUD-00115
 # Everything in the system stands on general IT controls
 text: Four boxes stand on one wide base. The boxes are what Polar Inc.'s ERP system does: it matches three documents, refuses unknown vendors, stops a second payment, and prints the report of unpaid invoices. The base is general IT controls: who can get in, who can change the programs, and how the system runs.
 slide: aud/6.3/base/2
@@ -231,6 +232,7 @@ A well-controlled emergency process keeps the shortcut temporary and visible. A 
 **Example:** On a Saturday night, Panda Records' payment program fails. The on-call programmer receives a temporary production account, fixes the code, and records the change, and the account is disabled when the fix is done. On Monday, the change is tested, and the IT manager and the controller approve it.
 
 ```drawing
+id: FIG-AUD-00116
 # The access closes quickly, and the approval comes after
 text: A line from Saturday night to Monday. The payment program fails, the programmer gets a temporary account for production, the fix goes in and is recorded, and the account is disabled, all on Saturday night. On Monday, the change is tested and approved.
 slide: aud/6.3/log/3
@@ -269,6 +271,7 @@ For the auditor, a conversion during the year is a significant change that affec
 **Example:** Polar Inc. moves its receivables to a new ERP system on July 1. Before go-live, the accounting team agrees the 4,812 open invoices and their total of \$9,630,000 (\$9.63 million) in the new system to the old system's closing report, and the controller signs off.
 
 ```drawing
+id: FIG-AUD-00117
 # To rely on controls all year, the auditor needs three things
 text: Polar's year, split at July 1. From January to June, evidence about the old system's controls. On July 1, evidence that the 4,812 invoices and their total of $9,630,000 were moved completely. From July to December, evidence about the new system's controls.
 timeline 0..12
@@ -361,6 +364,7 @@ The checks complement each other. A validity check accepts any value on the appr
 Batch totals complement each other, too. Suppose that a clerk at Panda Records enters a batch of five invoices and types customer 246 in place of customer 264. The number of invoices still agrees, and so do the dollars. Only the **hash total**, a sum that means nothing in itself, such as the sum of the customer numbers, comes out wrong. U.S. banks use the idea every day: each batch of direct deposits carries an "[Entry Hash](https://achdevguide.nacha.org/ach-file-details)," made by adding up the banks' routing numbers.
 
 ```drawing
+id: FIG-AUD-00118
 # Only the hash total notices the wrong customer
 text: The batch as it was typed, five invoices for customers 218, 305, 142, 391, and 246, with amounts of $640, $1,250, $480, $910, and $720. The last customer should be 264. The record count is 5 on paper and 5 typed. The dollar total is $4,000 both times. The hash total, the sum of the customer numbers, is 1,320 on paper and 1,302 as typed.
 slide: aud/6.4/three/4
@@ -449,6 +453,7 @@ Batch totals compare record counts, dollar or quantity totals, and hash totals o
 Because an automated control performs consistently, an auditor who tests it once can rely on it for the whole period, but only if ITGCs show that the program was not changed and the control was not bypassed. If ITGCs are weak, the auditor cannot simply rely on the automated control and must either test it more extensively or obtain the evidence some other way.
 
 ```drawing
+id: FIG-AUD-00119
 # One test can stand for a year, if the program stays the same
 text: A year from January to December. The auditor tests an automated control once, in March, and it works. A band over the whole year shows the general IT controls, which give evidence that nobody changed the program or bypassed the control. Without that band, one test is not enough.
 slide: aud/6.4/person/2
@@ -493,6 +498,7 @@ Automated controls perform the same way every time, handle large volumes efficie
 One wrong formula is enough. Suppose that Honey's accountant adds a customer in row 5, but the total still adds up only rows 2 to 4. Someone who reads only the total would not know.
 
 ```drawing
+id: FIG-AUD-00120
 # This total leaves out the last customer
 text: Honey Entertainment's spreadsheet for its allowance for credit losses. Four customers have expected losses of $3,000, $1,000, $2,000, and $2,500. The formula in the total adds up only rows 2 to 4, so it shows $6,000 and is $2,500 too low. The right total is $8,500.
 slide: aud/6.4/sheet
@@ -592,6 +598,7 @@ Cyber incidents can affect the financial statements directly: data can be lost o
 When IT controls are effective, the auditor can use a **combined approach**: tests of controls plus reduced substantive procedures. When they are not, the auditor generally moves toward a **substantive approach**. There is one important limit to that fallback. When an entity processes large volumes of transactions electronically with little or no paper trail, substantive procedures alone may not provide sufficient appropriate evidence, and the auditor must test the controls over that processing.
 
 ```drawing
+id: FIG-AUD-00121
 # Weak IT controls do not always leave a way around
 text: Two questions in order. Are the general IT controls effective? If yes, use a combined approach: test controls and reduce substantive work. If no, are substantive procedures enough on their own? If yes, use a substantive approach. If no, as when there is little or no paper trail, the auditor must test the controls over the processing.
 slide: aud/6.3/audit/3
@@ -676,6 +683,7 @@ Start with the application. The weakness reaches every automated control and eve
 | The payroll system works out overtime | No. It is a separate system, and its changes are controlled |
 
 ```drawing
+id: FIG-AUD-00122
 # The booking system is in doubt, and payroll is not
 text: Two systems at Cave Bear Hotels, each with what stands on it. On the booking system, where nobody approves changes, stand the guests' bills, the discount limit, and the list of unpaid bills, so all three are in doubt. On the payroll system, where every change is approved, stands the workers' overtime, which is not affected.
 slide: aud/6.5/reach
@@ -727,6 +735,7 @@ An automated control works the same way until its program changes, so the year n
 - **July through December:** In August, a guest who also slept three nights and left at 1 p.m. was billed 4 × \$120 = \$480. Nat's change charges the extra night from noon on. **The control has not worked since July 1.**
 
 ```drawing
+id: FIG-AUD-00123
 # One change divides the year in two
 text: A timeline of the year under audit at Cave Bear Hotels. Nat's change to the calculation of the bills, on July 1, divides it. From January through June, no change touched the calculation, so one test is enough. From July through December, the control did not work.
 slide: aud/6.5/halves/4
@@ -844,6 +853,7 @@ An IT control often would not prevent or detect a misstatement by itself, so its
 **Example (continued):** Materiality for Cave Bear is \$200,000, and the error was \$48,000. That does not make the weakness small. The program works out every bill behind \$9 million of room revenue, one person could change it unseen, and no other control checks what a bill should be. A material misstatement is reasonably possible, so this is a **material weakness**.
 
 ```drawing
+id: FIG-AUD-00124
 # From a weak IT control to the financial statements
 text: The chain that decides how serious the weakness is. Nobody approves changes to the booking system, so any guest's bill could be wrong, and the bills add up to $9 million of room revenue. A material misstatement is reasonably possible, so it is a material weakness.
 slide: aud/6.5/serious/2

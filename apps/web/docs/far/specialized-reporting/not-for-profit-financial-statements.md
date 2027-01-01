@@ -56,6 +56,7 @@ Every NFP reports expenses by function and presents an analysis of expenses by b
 The statement of financial position reports assets, liabilities, and net assets. Its purpose is to give donors, creditors, and others information about the NFP's **liquidity**, its **financial flexibility**, and the relationship between its assets and liabilities. Assets are presented in order of liquidity or classified as current and noncurrent. Net assets are divided into two classes. Think of two jars of money, one of them with a donor's tag on it:
 
 ```drawing
+id: FIG-FAR-00304
 # Net assets come in two classes
 text: Two jars of money, one for each class of net assets. The jar with no tag is net assets without donor restrictions, which are undesignated or board-designated. The jar with a donor's tag is net assets with donor restrictions, which are for a purpose, for a time, or perpetual, as in an endowment.
 slide: far/15.1/classes
@@ -105,6 +106,7 @@ Dr. Net assets with donor restrictions[e] 50,000
 This reclassification appears in the statement of activities as **net assets released from restrictions**: a decrease in the with-restrictions column and an increase in the without-restrictions column, where the related expense is reported. A time restriction is released the same way when the time passes.
 
 ```drawing
+id: FIG-FAR-00305
 # The release moves $50,000 over to meet its expense
 text: Three steps. Net assets with donor restrictions go down by the $50,000 released. Net assets without donor restrictions go up by the same $50,000. The $50,000 expense is then taken from net assets without donor restrictions.
 slide: far/15.5/year/4
@@ -198,6 +200,7 @@ Some activities serve both program and fundraising functions, such as a mailing 
 Bruin Community Foundation mails 100,000 brochures about childhood literacy (a program purpose) that also include a donation envelope. Total cost is \$200,000. The foundation meets all three criteria and determines that 60% of the cost relates to the educational content, so it reports \$120,000 as program expense and \$80,000 as fundraising expense. Had the mailing failed even one criterion, all \$200,000 would be fundraising expense.
 
 ```drawing
+id: FIG-FAR-00306
 # One failed criterion makes the whole cost fundraising
 text: Two bars of the $200,000 cost of the mailing. When it meets all three criteria, $120,000 is program expense and $80,000 is fundraising expense. When it fails any one of them, all $200,000 is fundraising expense.
 slide: far/15.5/wrong/2
@@ -250,6 +253,7 @@ Polar University receives a \$500,000 unrestricted donation, and the board votes
 For any gift of cash, then, ask who restricted it, and for what:
 
 ```drawing
+id: FIG-FAR-00307
 # Two questions sort a gift of cash
 text: Two questions, in order. Did the donor restrict the gift? If not, it is an operating inflow, even if the board has plans for it. Is it for a long-term purpose, such as long-lived assets or an endowment? If not, it is an operating inflow. With two yes answers, it is a financing inflow.
 slide: far/15.9/rule
@@ -338,6 +342,7 @@ Donated securities have one more rule. If the NFP had no limitations of its own 
 Polar University's total net assets increased by \$700,000 in Year 1. The change includes \$60,000 of unrealized gains on investments, a \$20,000 gain on investments sold for \$220,000, and laboratory equipment donated at a fair value of \$90,000; depreciation was \$100,000. Net cash provided by operating activities is \$700,000 + \$100,000 - \$60,000 - \$20,000 - \$90,000 = \$630,000. The \$220,000 from the sale is an investing inflow, and the equipment gift is disclosed as a noncash investing and financing activity.
 
 ```drawing
+id: FIG-FAR-00308
 # From the change in net assets to operating cash
 text: A running total. The change in total net assets is $700,000. Adding back $100,000 of depreciation, and taking out $60,000 of unrealized gains, a $20,000 gain on a sale, and $90,000 of donated equipment, leaves $630,000 of net cash provided by operating activities.
 slide: far/15.9/take/3
@@ -478,6 +483,7 @@ A gift to be kept forever does its work through its return. On a donor-restricte
 Only then is the amount released to net assets without donor restrictions. If the donor named no purpose, the appropriation alone releases it. This holds even when the gift agreement says nothing about gains. Most U.S. endowments are subject to a state's version of the **Uniform Prudent Management of Institutional Funds Act (UPMIFA)**, which extends the donor's restriction to the return until the board appropriates it, unless the gift agreement says otherwise.
 
 ```drawing
+id: FIG-FAR-00309
 # The return has two steps to go
 text: Two questions, in order. Has the board appropriated the return? If not, it stays with donor restrictions. Has it met the donor's purpose, if there is one? If not, it stays. With two yes answers, it is released.
 slide: far/15.7/spend
@@ -588,6 +594,7 @@ At the end of Year 2, the donor's fund is worth less than the gift:
 - **Underwater by:** \$1,000,000 - \$910,000 = **\$90,000**.
 
 ```drawing
+id: FIG-FAR-00310
 # The donor's fund against the gift
 text: A line chart of the donor's fund from the start of Year 1 to the end of Year 3, with a flat line at the $1,000,000 gift. The fund rises to $1,080,000 with the Year 1 return and drops to $1,040,000 when $40,000 is spent. In Year 2, it falls to $936,000, and to $910,000 after $26,000 is spent, $90,000 under the gift. In Year 3, a 10 percent return brings it to $1,001,000, just over the gift.
 slide: far/15.7/under/5

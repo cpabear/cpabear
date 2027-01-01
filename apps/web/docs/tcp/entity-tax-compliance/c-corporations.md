@@ -89,6 +89,7 @@ The IRS publishes the long-term tax-exempt rate monthly, and an exam question wi
 > **Example:** Polar Inc. has a \$3,000,000 NOL. At the end of 2026, an investor buys 60% of its stock, an ownership change. Polar's stock is worth \$4,000,000 immediately before the change, and the long-term tax-exempt rate is 3.5%. The annual §382 limitation is \$4,000,000 × 3.5% = **\$140,000**. In 2027, Polar earns \$500,000 before the NOL deduction. The 80% limit would allow \$400,000, but §382 caps the pre-change NOL at **\$140,000**, so Polar's taxable income is \$360,000.
 
 ```drawing
+id: FIG-TCP-00045
 # After the buyout, Polar can use only $140,000 of its loss
 text: Polar's 2027 income is $500,000. Under the 80% limit alone, it could deduct $400,000 of its old losses and pay tax on $100,000. After the ownership change, Section 382 caps the deduction at $140,000, so $360,000 is taxed.
 stack max=500000 Under the 80% limit alone
@@ -207,6 +208,7 @@ If the shareholder also receives **boot** (cash or other property), gain is reco
 **Liabilities.** A corporation's assumption of the shareholder's debt is not boot, with two exceptions. Under **§357(c)**, if the total liabilities assumed exceed the total basis of the property transferred, the excess is gain. Under **§357(b)**, if the assumption has no business purpose or is aimed at avoiding tax, the **entire** liability is treated as boot. Either way, the liabilities reduce the shareholder's stock basis.
 
 ```drawing
+id: FIG-TCP-00046
 # The gain that Jordan puts off waits in both bases
 text: Three bars on one scale. Jordan's equipment is worth $100,000: $60,000 of basis, $15,000 of gain taxed now because of the cash, and $25,000 of gain put off. Jordan's stock, worth $85,000, has a basis of $60,000, so $25,000 is still untaxed. Grizzly's basis in the equipment is $75,000, also $25,000 below its value.
 stack max=100000 The equipment Jordan gives up: $100,000
@@ -351,6 +353,7 @@ Current E&P is allocated pro rata to all distributions during the year. Accumula
 > **Example:** Bear Co. distributes \$150,000 to its sole shareholder, Dana. Bear Co. has \$90,000 of current and accumulated E&P, and Dana's stock basis is \$40,000. The first \$90,000 is a dividend. The next \$40,000 reduces Dana's basis to zero. The remaining **\$20,000** is capital gain.
 
 ```drawing
+id: FIG-TCP-00047
 # Dana's $150,000 comes out in three layers
 text: Bear Co.'s $150,000 distribution to Dana in the order it is taxed. The first $90,000 is a dividend, because it comes from earnings and profits. The next $40,000 is a tax-free return of Dana's basis. The last $20,000 is a capital gain.
 stack max=150000
@@ -373,6 +376,7 @@ Because OBBBA made 100% bonus depreciation permanent for property acquired after
 > **Example:** Bear Co.'s 2026 taxable income is \$500,000, after a \$40,000 DRD and \$100,000 of bonus depreciation on equipment whose ADS depreciation would be \$10,000. Bear Co. also earned \$10,000 of tax-exempt interest, paid a \$5,000 fine, and owes \$105,000 of federal income tax (21% × \$500,000). Current E&P is \$500,000 + \$40,000 + \$90,000 + \$10,000 - \$5,000 - \$105,000 = **\$530,000**.
 
 ```drawing
+id: FIG-TCP-00048
 # From taxable income to what Bear can pay out
 text: Bear Co.'s 2026 taxable income of $500,000 becomes current E&P of $530,000. Add back the $40,000 dividends-received deduction, $90,000 of extra depreciation, and $10,000 of tax-exempt interest. Subtract a $5,000 fine and $105,000 of federal income tax, $110,000 together.
 bridge h=400 max=660000 min=400000 $
@@ -578,6 +582,7 @@ For the shareholder, a liability assumed or taken subject to is part of the pric
 > If the mortgage had been \$450,000, more than the building's value, Polar's gain would have been \$450,000 - \$150,000 = \$300,000.
 
 ```drawing
+id: FIG-TCP-00049
 # One building, taxed twice
 text: Polar is taxed as if it sold the building for its $400,000 value: $150,000 is its basis and $250,000 is its gain. Casey is taxed on the exchange of stock for $350,000, which is the building and $50,000 of cash, less the $100,000 mortgage: $120,000 is Casey's stock basis and $230,000 is Casey's gain.
 stack max=400000 Polar, as if it sold the building for $400,000
@@ -907,6 +912,7 @@ A **controlled foreign corporation (CFC)** is a foreign corporation in which **U
 > **Example:** Bear Co. owns 100% of Bear GmbH, a CFC that earns \$1,000,000 of tested income and, to keep things simple, pays no foreign tax. Bear Co. includes \$1,000,000 of NCTI, deducts 40% (\$400,000), and pays 21% × \$600,000 = **\$126,000**, an effective rate of 12.6%. When Bear GmbH later distributes those earnings, they are previously taxed and are not taxed again. If Bear GmbH had paid foreign tax, Bear Co. would also include the tax as a §78 gross-up and claim a credit for 90% of it.
 
 ```drawing
+id: FIG-TCP-00050
 # Bear Co. pays tax on 60% of what Bear GmbH earns
 text: Of Bear GmbH's $1,000,000 of tested income, Bear Co. deducts 40%, or $400,000, and pays the 21% tax on the other $600,000, which is $126,000.
 stack max=1000000
@@ -970,6 +976,7 @@ The limitation is computed separately for each category (basket) of income, such
 > Bear Co. paid \$120,000 of foreign tax, so it credits \$94,500 and carries the other \$25,500 back 1 year or forward 10. Its net U.S. tax of \$115,500 equals 21% of its U.S.-source income, which is the limitation working as intended.
 
 ```drawing
+id: FIG-TCP-00051
 # The credit stops at the U.S. tax on foreign income
 text: Bear Co. paid $120,000 of foreign tax. The limit is $94,500, the U.S. tax on its foreign-source income, so it credits that much this year. The other $25,500 is carried back 1 year or forward 10.
 stack max=120000 Foreign tax paid: $120,000

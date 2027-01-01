@@ -213,6 +213,7 @@ If a question asks for the entry to "record the final budget," check whether it 
 :::
 
 ```drawing
+id: FIG-BAR-00252
 # The amendment takes $50,000 off the surplus
 text: Bear City's budget after its October 1, 20X5, amendment. The original budget planned a surplus of $200,000. Estimated revenues go up by $150,000 and appropriations by $200,000, so the final budget plans a surplus of $150,000.
 bridge h=380 max=400000 $
@@ -375,6 +376,7 @@ Cr. Vouchers Payable[l] 42,500
 No other entry is needed for the \$2,500 difference. It simply uses \$2,500 more of the available appropriation than was set aside.
 
 ```drawing
+id: FIG-BAR-00253
 # The order set aside $40,000, and the bill was $42,500
 text: Bear City's order for office furniture. The purchase order's estimate, $40,000, is what the city encumbers and what it reverses when the furniture arrives. The invoice, $42,500, is the expenditure.
 [left 48]
@@ -440,6 +442,7 @@ Cr. Encumbrances[bud] 16,000
 In the end the order has used \$24,600 of the appropriation, the actual cost of what arrived, and the other \$15,400 of the \$40,000 first set aside is free to spend.
 
 ```drawing
+id: FIG-BAR-00254
 # The canceled radios free $15,400
 text: A $40,000 order for 50 radios in three steps. When the order is placed, all $40,000 is encumbered. When 30 radios arrive with an invoice for $24,600, that amount is spent and $16,000 stays encumbered for the other 20. When the city cancels the 20, nothing is encumbered, and $15,400 of the $40,000 is free again.
 stack max=40600 50 radios are ordered
@@ -732,6 +735,7 @@ Cr. Fund Balance (Unassigned)[e] 45,000
 ```
 
 ```drawing
+id: FIG-BAR-00255
 # An open order of $45,000 crosses the year-end
 text: Grizzly County's $45,000 order for computer equipment, still unfilled when fiscal year 20X5 ends. During 20X5 it is encumbered. At year-end the encumbrance is closed and $45,000 of fund balance is assigned instead. When the 20X6 budget includes the order, it is encumbered again and the assignment is reversed.
 timeline 0..6 pad=0

@@ -50,6 +50,7 @@ Evidence from prior-year **substantive procedures** rarely helps with this year'
 **Example:** In the Year 1 audit of Grizzly Inc., the auditor confirmed a \$900,000 receivable from a major customer and obtained an attorney's opinion on the legal structure of Grizzly's receivables financing arrangement. By the end of Year 2 the customer has paid that balance and owes \$1,100,000 for new sales, so last year's confirmation says nothing about the Year 2 balance. The attorney's opinion may still be relevant if the arrangement has not changed, which the auditor checks by reading the current agreement.
 
 ```drawing
+id: FIG-AUD-00157
 # Only one piece of last year's evidence can still help
 text: Two pieces of evidence from Grizzly's Year 1 audit. A customer confirmed that it owed $900,000, but it has paid that and owes $1,100,000 for new sales, so the confirmation says nothing about Year 2. An attorney's opinion on the financing arrangement may still help if the agreement has not changed.
 slide: aud/7.1/old
@@ -215,6 +216,7 @@ Evidence is **reliable** when it can be trusted. AICPA auditing standards direct
 The factors work together. Suppose Bear Co.'s books say that Panda Industries owes it \$240,000. The auditor could collect six pieces of evidence for that one balance, and each is generally more reliable than the one before it:
 
 ```drawing
+id: FIG-AUD-00158
 # Six pieces of evidence, from the least to the most reliable
 text: Six pieces of evidence for Panda's $240,000 balance, from the least to the most reliable. The controller's word, which is oral. The controller's spreadsheet, which is written. Bear Co.'s ledger, kept under good controls. A scan of a letter that Panda signed, which comes from outside. The signed original of the letter. A reply that Panda sends directly to the auditor.
 slide: aud/7.1/order/2
@@ -273,6 +275,7 @@ svg h=720
 Satyam, a large technology company in India, shows why the route matters. It reported more than \$1 billion in cash at six banks, and in January 2009 its chairman admitted that it had about \$70 million. Its auditor had asked the banks, but it gave the requests to Satyam to mail and took the replies back from Satyam, the PCAOB said in a [2011 order](https://pcaobus.org/Enforcement/Decisions/Documents/PW_India.pdf) that was settled without admitting or denying the findings. Some branches also wrote to the auditor directly. Those replies showed far less, and the team did not find out why. In 2008, two branches of the same bank seemed to disagree completely:
 
 ```drawing
+id: FIG-AUD-00159
 # Two replies about Satyam's deposits at one bank in 2008
 text: Two replies about Satyam's deposits at one bank in 2008. The reply that came to the auditor through the company showed about $176 million. The reply that came straight from the bank showed none.
 slide: aud/7.1/hook/3
@@ -351,6 +354,7 @@ So the auditor plans its evidence assertion by assertion. For each relevant asse
 **Example:** Bear Co.'s auditor confirms 40 customer balances, and every customer agrees with Bear's records. That is strong evidence that the receivables **exist**. But a customer can confirm a balance it has no means of paying, so the confirmations say little about **valuation**. Because several of the confirmed balances are more than 120 days past due, the auditor still examines cash received after year-end and evaluates Bear's allowance for credit losses.
 
 ```drawing
+id: FIG-AUD-00160
 # What do 40 confirmed balances tell Bear's auditor?
 text: Three questions about Bear's receivables. Do they exist? Yes, because all 40 customers agreed. Will the customers pay? The confirmations can't tell, so look at cash received after year-end and at the allowance. Is a balance missing? The confirmations can't tell, because a receivable that was never recorded is never confirmed.
 slide: aud/7.1/relevant/2
@@ -447,6 +451,7 @@ The seven types of audit procedures are inspection, observation, external confir
 Inquiry is used throughout the audit, but inquiry alone rarely provides sufficient appropriate evidence; the auditor corroborates the answers with other procedures. Good inquiry is a skill. The auditor asks open questions, listens for answers that are vague, inconsistent, or rehearsed, and asks follow-up questions to understand the person's perspective and motives. Some of the most useful answers come from people **outside the accounting function**, such as sales staff, warehouse supervisors, or in-house lawyers, because they see the transactions before they become accounting entries.
 
 ```drawing
+id: FIG-AUD-00161
 # Accounting is the last to see a sale
 text: Four steps of one sale and who sees each. The deal, which the sales staff make. The contract, which the in-house lawyers read. The shipment, which the warehouse sends. The entry, which accounting makes, last of all.
 slide: aud/7.3/who/2
@@ -502,6 +507,7 @@ The distinction that matters most is between specific items and sampling. Confir
 Suppose that a company has 40 receivables, and 4 of them are over \$100,000:
 
 ```drawing
+id: FIG-AUD-00162
 # Three ways to choose from 40 receivables
 text: Three grids of the same 40 receivables. When the auditor selects all 40, the results describe all 40. When it selects the 4 over $100,000, the results describe only those 4. When it draws a sample of 8 and projects the results, they describe all 40.
 slide: aud/7.2/pick
@@ -572,6 +578,7 @@ The direction in which the auditor tests determines which assertion the test add
 A sale leaves a trail from the customer's order to the general ledger. What matters is the end that the auditor starts from:
 
 ```drawing
+id: FIG-AUD-00163
 # One trail, and two directions to test it
 text: The trail of one sale, from the source documents (the customer's order, the shipping document, and the sales invoice) to the books (the sales journal and the general ledger). Tracing goes forward from the documents to the books and tests completeness. Vouching goes back from the books to the documents and tests occurrence, or existence for a balance.
 slide: aud/7.2/hook
@@ -617,6 +624,7 @@ The books cannot show what was taken out of them. Livent put on Broadway musical
 So each direction finds one kind of mistake and misses the other. Suppose these are the last sales of Polar Inc.'s year:
 
 ```drawing
+id: FIG-AUD-00164
 # Vouching finds the extra sale, and tracing the missing one
 text: Polar's shipping documents beside its sales journal. Sales to Cub Entertainment, Grizzly Inc., and Sloth Security are in both. A $9,600 sale to Kodiak Partners is in the journal with no shipping document, and vouching finds it. A shipment to Panda Industries on December 30 is not in the journal, and tracing finds it.
 slide: aud/7.2/trace/2

@@ -70,6 +70,7 @@ Dr. Cash[a]                     250,000
 ```
 
 ```drawing
+id: FIG-FAR-00198
 # Par is a small part of what the buyers pay
 text: A bar of the $25 that buyers pay for each of Bear's shares. The $2 of par goes to Common Stock, $20,000 for all 10,000 shares. The $23 above par goes to APIC, $230,000 for all of them.
 slide: far/9.1/split/2
@@ -166,6 +167,7 @@ Dr. Building[a]                 150,000
 ```
 
 ```drawing
+id: FIG-FAR-00199
 # Only one value goes on the books
 text: What is Polar's building worth? An appraiser says $140,000, which is one person's opinion. The 5,000 shares that Polar gives for it are worth $30 each in the market, or $150,000, and that is the amount Polar records.
 slide: far/9.1/swap
@@ -266,6 +268,7 @@ The three counts drive different amounts. The Common Stock account carries the p
 Bear Co. is authorized to issue 500,000 shares, has issued 120,000, and holds 15,000 in treasury, so 105,000 shares are outstanding. A 10% stock dividend distributes 10,500 shares, computed on the shares outstanding, which leaves 130,500 shares issued and 115,500 outstanding. If Bear then retires its 15,000 treasury shares, 115,500 shares are both issued and outstanding.
 
 ```drawing
+id: FIG-FAR-00200
 # Three counts of one company's shares
 text: Before the stock dividend, the charter authorizes 500,000 shares, and Bear has issued 120,000 of them. Stockholders hold 105,000, the shares outstanding, and the other 15,000 are in treasury.
 slide: far/9.1/counts
@@ -420,6 +423,7 @@ Polar Co. has 10,000 shares of \$100 par, 6% cumulative preferred stock and 200,
 The dividend works like water that fills one bucket before it reaches the next. Common stockholders get only what is left after both of the preferred stock's:
 
 ```drawing
+id: FIG-FAR-00201
 # $200,000 fills three buckets in order
 text: The $200,000 dividend fills three buckets in order. The first is $120,000 of arrears for Years 1 and 2, and the second is $60,000 for preferred stock in Year 3. The last $20,000 reaches common stock.
 slide: far/9.2/skip/2
@@ -497,6 +501,7 @@ Each class ends up with 10% of its par value. If the preferred stock were nonpar
 The two classes divide the remaining \$200,000 the way they divide the total par value, not the way they divide the number of shares:
 
 ```drawing
+id: FIG-FAR-00202
 # What is left follows the par
 text: Two bars. Of the $4,000,000 of total par value, 25%, or $1,000,000, is preferred and 75%, or $3,000,000, is common. The remaining $200,000 splits the same way: $50,000 to preferred and $150,000 to common.
 slide: far/9.2/share/2
@@ -611,6 +616,7 @@ Dr. Retained Earnings[e]         1,000
 ```
 
 ```drawing
+id: FIG-FAR-00203
 # What the first sale adds to APIC, the second one uses up
 text: Two bars. The first 400 shares sell for $2,000 more than their cost, which goes into APIC (Treasury Stock). The other 600 sell for $3,000 less than theirs, so $2,000 comes out of APIC (Treasury Stock), which is then empty, and $1,000 out of retained earnings.
 slide: far/9.3/below/2
@@ -799,6 +805,7 @@ Dr. Dividends Payable[l]        100,000
 Nothing is recorded on March 20. That date only settles who will be paid: someone who buys shares after it does not receive this dividend, although the cash has not left yet.
 
 ```drawing
+id: FIG-FAR-00204
 # Bear owes the dividend from the declaration date
 text: A timeline from March 1, when the board declares the dividend and the entry records a $100,000 liability, to March 20, the record date, which has no entry, to April 15, when the cash is paid. Bear owes $100,000 for the whole time between the first date and the last.
 slide: far/9.4/dates/2
@@ -948,6 +955,7 @@ Tootsie Roll, the candy maker, pays a small stock dividend every year: 3 new sha
 A **large stock dividend** (more than 20% to 25%) is likely to reduce the market price per share, much like a split, so it is recorded at **par value** only. If Cub instead declares a 50% stock dividend of 50,000 shares, it debits Retained Earnings and credits Common Stock Dividend Distributable for \$50,000 (50,000 × \$1).
 
 ```drawing
+id: FIG-FAR-00205
 # Five times the shares for a sixth of the amount
 text: What each of Cub's two dividends takes out of retained earnings. The 10% dividend, 10,000 shares at their $30 fair value, takes $300,000. The 50% dividend, 50,000 shares at their $1 par value, takes $50,000.
 slide: far/9.4/large/3

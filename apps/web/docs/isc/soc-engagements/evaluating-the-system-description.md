@@ -27,6 +27,7 @@ The comparison is a worksheet with one row for each criterion: DC1 to DC9 for SO
 6. **Conclude** on each row, ask management to correct each misstatement, and accumulate those not corrected, other than clearly trivial ones, to evaluate together.
 
 ```drawing
+id: FIG-ISC-00138
 # Compare both ways, for what is missing and what is not so
 text: What the service auditor found beside what the draft description says. Both show a vendor, so they agree. An outage that the auditor found is not in the draft: an omission. A firewall review that the draft describes was never performed: an overstatement.
 svg h=370
@@ -102,6 +103,7 @@ Most misstatements end with an amended description. If management refuses to ame
 The opinion on the description is separate from the opinions on design and operating effectiveness, so one can be qualified while the others are not, but the SOC 2® guide says that if any of the three is adverse, the others should be adverse too. A SOC 1® report works the same way, with "fairly presented" in place of "in accordance with the description criteria." The SOC 1® attestation standards also require the service auditor to describe in its report any significant changes the description leaves out. The wording is in [Types of Opinions and Report Modifications](./reporting-on-soc-engagements.md#types-of-opinions-and-report-modifications).
 
 ```drawing
+id: FIG-ISC-00139
 # What an error in the description does to the opinion
 text: Three questions about a misstatement in the description. If management corrects it, the report does not mention it. If it is not corrected but is not material, the opinion is not modified. If it is material and pervasive, the opinion on the description is adverse. If it is material but confined to a part of the description, the opinion is qualified, "except for" that part.
 fork
@@ -227,6 +229,7 @@ Deviations in a Type 2 report work differently. The service auditor's descriptio
 **Example:** Honeycomb & Hollow LLP's comparison of a client's draft found an advertising claim and an omitted CUEC, and management corrected both. Testing found two quarterly access reviews performed late, after which management added a reminder in its ticketing system. The report says nothing about the advertising claim or the CUEC, and it lists the two late reviews in the results of tests.
 
 ```drawing
+id: FIG-ISC-00140
 # A corrected draft leaves no trace, and a late review does
 text: Two problems that management fixed, in the example of Honeycomb & Hollow's client. The advertising claim in the draft was deleted, and the report says nothing about it. After two quarterly access reviews were performed late, management added a reminder to its ticketing system, and the report still lists both late reviews in the results of tests.
 svg h=748
@@ -311,6 +314,7 @@ The opinion on the description addresses the description as finally presented, s
 | **Overall** | "Industry-leading, bank-grade" (3) | Cannot be evaluated | Misstatement |
 
 ```drawing
+id: FIG-ISC-00141
 # An unnamed vendor watches the system most of the week
 text: The 168 hours of a week of monitoring at Polar Inc. Polar's own team covers 50 of them, on weekdays from 8 a.m. to 6 p.m. Sun Bear Security, which the draft never mentions, covers the other 118, or 70.2%.
 svg h=250
@@ -338,6 +342,7 @@ svg h=700 w=760
 **DC4: an incident is missing.** The outage qualifies on both grounds: a control failed (the failover configuration was not updated when the database changed), and a principal commitment was significantly missed. A 99.95% commitment allows about 22 minutes of downtime in a 31-day month; 9 hours is more than 24 times that, and March availability was 98.79%. That it was not a security incident is irrelevant, because DC4 covers availability failures. A suitable disclosure: "On March 10, 2026, a failed database update made Polar Ledger unavailable for nine hours because automatic failover did not occur. Availability for March was 98.79%, below the 99.95% commitment, and affected customers received service credits. Since April, Polar tests failover after every database change."
 
 ```drawing
+id: FIG-ISC-00142
 # The outage was too long to leave out
 text: Two bars on one scale of minutes. A commitment to be available 99.95% of the time allows about 22 minutes of downtime in a 31-day month. The outage on March 10 lasted 9 hours, more than 24 times that.
 stack max=540 What 99.95% allows in March
@@ -466,6 +471,7 @@ The tax service is the serious finding: it produces amounts in most clients' fin
 The same judgment works in the other direction. A SOC 1® examination addresses controls likely to be relevant to user entities' internal control over financial reporting, so the description must cover the services that feed clients' financial statements and the records behind them, but it need not cover a service that produces nothing for them. The tax service had to come in because it creates liabilities and expense that clients record; an advisory service with no effect on clients' accounting could stay out without making the description unfair or the control objectives incomplete.
 
 ```drawing
+id: FIG-ISC-00143
 # The draft leaves out a service that most clients use
 text: Of Bear Co.'s 640 payroll clients, 544, or 85.0%, also have Bear Co. calculate, deposit, and file their payroll taxes. The draft description says nothing of that service, though it feeds those clients' financial statements. The other 96 clients use payroll processing alone.
 stack max=640 Bear Co.'s 640 payroll clients

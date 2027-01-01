@@ -16,6 +16,7 @@ Companies pay employees with stock because it ties pay to the company's success 
 ASC 718 applies whenever an entity acquires goods or services by issuing, or offering to issue, its own shares, options, or other equity instruments, or by incurring liabilities that are based on the price of its shares or that may be settled in its shares. It covers awards to **employees and nonemployees** alike, and it can also cover the profits interests that partnerships and LLCs grant (see [Profits Interests](#profits-interests) below).
 
 ```mermaid
+%% FIG-BAR-00113
 graph LR
     A["Grant date<br/>Measure fair value"] --> B["Vesting period<br/>Recognize cost"]
     B --> C["Settlement<br/>Exercise or expiration"]
@@ -67,6 +68,7 @@ How an award vests changes how its cost is measured and recognized.
 The contrast between the last two rows is a favorite exam point. If a performance target turns out to be unreachable, previously recognized cost is reversed. If a market target is missed, nothing is reversed, because the chance of missing it was already priced into the fair value.
 
 ```drawing
+id: FIG-BAR-00114
 # A missed share price reverses nothing
 text: Three ways to miss a condition. An employee who leaves early misses the service condition, and the cost is reversed. When revenue will not reach its target, the performance condition is missed, and the cost is reversed. When the share price does not reach its target, the market condition is missed, and the cost stays, because the chance of missing it was already in the grant-date fair value.
 cards h=220
@@ -308,6 +310,7 @@ Suppose instead the RSUs vested one-third each year (**graded vesting**), so eac
 Both methods recognize \$180,000 in total; graded attribution simply front-loads it. The election is only for awards with service conditions alone: graded-vesting awards with performance or market conditions must use graded attribution.
 
 ```drawing
+id: FIG-BAR-00115
 # Graded vesting puts most of the cost up front
 text: A column chart of the yearly cost of $180,000 of RSUs that vest one-third each year. Straight-line recognizes $60,000 in each of the three years. Graded attribution recognizes $110,000 in Year 1, $50,000 in Year 2, and $20,000 in Year 3.
 slide: bar/8.9/graded
@@ -363,6 +366,7 @@ Cr. Income Tax Benefit[cx] 5,000
 By the end of Year 4, the deferred tax asset is \$20,000. If employees exercise when the share price is \$45, Bear Co. deducts the \$200,000 intrinsic value, (\$45 - \$25) × 10,000, for a tax benefit of \$50,000. That benefit uses up the \$20,000 deferred tax asset, and the \$30,000 excess tax benefit reduces income tax expense in the year of exercise.
 
 ```drawing
+id: FIG-BAR-00116
 # The exercise brings $30,000 more than Bear recorded
 text: Bear Co.'s tax benefit when employees exercise is $50,000. The first $20,000 uses up the deferred tax asset recorded over four years. The other $30,000 is an excess tax benefit, which lowers income tax expense in the year of exercise.
 stack max=50000 Tax benefit at exercise: $50,000
@@ -413,6 +417,7 @@ Total cost was 3,000 × \$40 = \$120,000, and Grizzly recognized a deferred tax 
 An award is **liability-classified** when the entity must, or can be required to, settle it in **cash** or other assets. Cash-settled **stock appreciation rights (SARs)** and phantom stock plans are the common examples. Shares the employee can put back to the company for cash within six months after the shares are issued are also liabilities, because the employee never bears the risks and rewards of owning them for a reasonable period.
 
 ```mermaid
+%% FIG-BAR-00117
 graph TD
     A["Will the award be settled<br/>in the entity's own shares?"] -->|Yes| E["Equity-classified"]
     A -->|"No, cash settlement"| L["Liability-classified"]
@@ -488,6 +493,7 @@ Cr. Cash[a] 60,000
 Total cost for a liability award is not known until settlement. If the fair value falls, the cumulative cost falls with it, and the entity records a credit to compensation expense. If the SARs had stayed outstanding after vesting, Polar Inc. would keep remeasuring the full liability each period, with every change going to expense.
 
 ```drawing
+id: FIG-BAR-00118
 # Each year's expense brings the liability up to date
 text: Polar Inc.'s SAR liability as a running total. Year 1, at $9 a SAR, records $18,000. Year 2, at $11, adds $26,000, for a liability of $44,000. Year 3, at $10, adds $16,000, for the $60,000 that Polar pays in cash.
 bridge h=400 $
@@ -590,6 +596,7 @@ Options are usually valued with the **Black-Scholes-Merton** model. You will not
 The intuition is that an option holder gains from upside but has limited downside. More time and more volatility both widen the range of outcomes and so add value. A higher exercise price and higher dividends (which the option holder does not receive) both reduce it.
 
 ```drawing
+id: FIG-BAR-00119
 # The holder gains in a rise and has little to lose in a fall
 text: A line chart of what one of Bear Co.'s options pays at each share price. Up to the $25 exercise price, it pays nothing, however far the price falls. Above $25, it pays a dollar for each dollar of the share price, so it pays $20 at $45.
 chart h=420 x=5..50 y=0..20:10 $ xt="5 $5, 15 $15, 25 $25, 35 $35, 45 $45"
@@ -775,6 +782,7 @@ Cr. Additional Paid-In Capital (Stock Options)[e] 35,000
 Total cost over the four years is \$110,000: the original \$80,000 plus the \$30,000 of value the repricing added. If Bear Co. had instead **canceled** the options without granting anything in their place, it would have recognized the \$40,000 of unrecognized cost immediately.
 
 ```drawing
+id: FIG-BAR-00120
 # Repricing adds $15,000 to each year that is left
 text: Bear Co.'s cost of its options by year. The original grant costs $20,000 in each of Years 1 to 4. The repricing at the start of Year 3 adds $30,000, which is $15,000 more in each of Years 3 and 4, for $35,000 a year.
 columns h=400 $ stacked

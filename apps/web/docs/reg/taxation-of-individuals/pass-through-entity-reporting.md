@@ -50,6 +50,7 @@ The K-1 is the bridge between the entity's return and the owner's Form 1040. It 
 > **Example:** Grizzly Partners earns \$200,000 of ordinary business income and \$30,000 of long-term capital gain. The capital gain is separately stated, because each partner taxes it at preferential rates and nets it against his or her own capital losses.
 
 ```drawing
+id: FIG-REG-00153
 # What is netted, and what is not
 text: Two columns. Sales, cost of goods sold, salaries, rent, and regular depreciation are netted into ordinary business income. A capital gain, a charitable contribution, and a Section 179 deduction each get a line of their own.
 slide: reg/9.7/why
@@ -102,6 +103,7 @@ The netting also brings in the owner's own history. A net §1231 gain is ordinar
 > **Example:** Sven's K-1 from Grizzly Partners reports a net §1231 gain of \$12,000, and his own sole proprietorship sold equipment at a §1231 loss of \$20,000. On Form 4797 he nets them to an \$8,000 net §1231 loss, which he deducts in full as an ordinary loss. Had the K-1 shown a \$20,000 gain and his own loss been \$12,000, he would have an \$8,000 net §1231 gain, taxed as long-term capital gain unless he had unrecaptured §1231 losses from the past five years.
 
 ```drawing
+id: FIG-REG-00154
 # Sven's own loss uses up the gain on his K-1
 text: Two bars. The $12,000 Section 1231 gain on Sven's K-1 is canceled by $12,000 of the $20,000 loss from his own business. The other $8,000 of his loss is an ordinary loss.
 slide: reg/9.7/why/4
@@ -152,6 +154,7 @@ The K-1 states the \$15,000 net §1231 gain separately so that Opal can net it w
 > **Example:** Salmon Entertainment, an S corporation, sends shareholder Dana a K-1 showing \$80,000 of ordinary business income, \$5,000 of qualified dividends, \$12,000 of cash charitable contributions, and a \$3,000 short-term capital loss. Dana reports the \$80,000 on Schedule E, the dividends on Schedule B, and the capital loss on Schedule D. She reports the \$12,000 of contributions on Schedule A if she itemizes (subject to the 0.5%-of-AGI floor starting in 2026); if she takes the standard deduction in 2026 or later, up to \$1,000 (\$2,000 MFJ) of qualifying cash contributions flowing through on a K-1 still qualifies for the non-itemizer charitable deduction, whereas noncash property contributions require itemizing on Schedule A.
 
 ```drawing
+id: FIG-REG-00155
 # Where each line of Dana's K-1 goes
 text: Dana's Schedule K-1 with a pointer from each line to where it goes. The $80,000 of ordinary business income goes to Schedule E, the $5,000 of qualified dividends to Schedule B, the $12,000 of contributions to Schedule A if she itemizes (or up to $1,000 as a non-itemizer cash deduction starting in 2026), and the $3,000 short-term loss to Schedule D.
 slide: reg/9.7/send/3
@@ -243,6 +246,7 @@ The QBI shown on a K-1 or a Schedule C is not always the amount the owner uses. 
 > **Example:** Bo makes furniture through a single-member LLC and reports \$100,000 of net profit on Schedule C. His SE tax is \$14,130, so he deducts half of it, \$7,065. He also deducts \$6,000 of self-employed health insurance and a \$15,000 contribution to his SEP. His QBI is \$100,000 - \$7,065 - \$6,000 - \$15,000 = **\$71,935**, and if his taxable income is below the threshold, his QBI deduction is the lesser of 20% of that, \$14,387, or 20% of taxable income before the deduction.
 
 ```drawing
+id: FIG-REG-00156
 # Three deductions come off Bo's QBI
 text: A running total. Bo's net profit of $100,000, less $7,065 for half of his SE tax, $6,000 of health insurance, and $15,000 for his SEP, leaves $71,935 of QBI.
 bridge h=440 $
@@ -299,6 +303,7 @@ Because the partnership deducts a guaranteed payment before it figures ordinary 
 Say that Heidi is one of two equal partners and gets a \$60,000 guaranteed payment for her work. In a poor year, the partnership earns only \$40,000 before it pays her, so it ends with a \$20,000 ordinary loss. Heidi reports her \$60,000 of pay and a \$10,000 share of the loss, or \$50,000 in all. The other partner reports a \$10,000 loss.
 
 ```drawing
+id: FIG-REG-00157
 # Heidi's pay turns the year's profit into a loss
 text: Two bars. Of Heidi's $60,000 payment, the year's profit covers $40,000, and the other $20,000 is the partnership's loss. Of the $60,000 on her own return, her $10,000 half of that loss comes off, which leaves $50,000.
 slide: reg/12.3/poor/2
@@ -479,6 +484,7 @@ The year does not close for a partner who sells or gives away only part of an in
 > **Example:** Grizzly Partners uses a fiscal year ending September 30. Nell, a calendar-year partner, sells her entire interest on December 31, 2026. Her 2026 return includes her share for Grizzly's year ended September 30, 2026, and her share for October 1 through December 31, 2026, because the partnership's year closed for her on the sale: 15 months of income on one return. Had she sold only half of her interest, the year would not have closed for her, and her share for October through December would go on her 2027 return, with the rest of Grizzly's year ending September 30, 2027.
 
 ```drawing
+id: FIG-REG-00158
 # Nell's 2026 return gets 15 months of income
 text: A timeline from October 1, 2025 to December 31, 2026. Grizzly's full year ends on September 30, 2026, and Nell's short period runs from October 1 to December 31, 2026, when she sells her interest. Both end in 2026, so both go on her 2026 return.
 timeline pad=0 0..15

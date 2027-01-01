@@ -34,6 +34,7 @@ The logic for expensing internally developed intangibles is that their costs are
 Suppose Bear Co. pays an inventor \$120,000 for a patent and \$5,000 in legal fees to register it. Cub Co. spends \$120,000 in its own lab on a similar invention and \$5,000 in legal fees to patent it. Each has spent \$125,000 and owns a patent, but Bear reports an asset of \$125,000 and Cub one of \$5,000:
 
 ```drawing
+id: FIG-FAR-00133
 # The same $125,000, but not the same asset
 text: Two bars of $125,000. All of what Bear Co. paid, $120,000 to the inventor and $5,000 of legal fees, is an asset. Of what Cub Co. spent, the $120,000 of lab work is an expense, and only the $5,000 of legal fees is an asset.
 slide: far/6.8/source/2
@@ -219,6 +220,7 @@ Dr. Impairment loss[lo]               35,000
 ```
 
 ```drawing
+id: FIG-FAR-00134
 # Cash flows decide if there is a loss, and fair value decides how much
 text: Three columns for Grizzly's patent. The carrying amount is $80,000, the undiscounted cash flows are $60,000, and the fair value is $45,000. The cash flows are below the carrying amount, so there is a loss, and it is $80,000 less $45,000, or $35,000.
 slide: far/6.8/fail
@@ -288,6 +290,7 @@ Disney reports both kinds. At October 3, 2026, it had about \$9.7 billion of cha
 An indefinite-lived intangible skips the recoverability test, so the same numbers can lead to a different answer. Suppose that a patent and a trademark with an indefinite life each have a carrying amount of \$80,000, expected undiscounted cash flows of \$90,000, and a fair value of \$70,000:
 
 ```drawing
+id: FIG-FAR-00135
 # The same numbers, with and without a loss
 text: Two assets, each with a carrying amount of $80,000, undiscounted cash flows of $90,000, and a fair value of $70,000. The patent has a finite life, so its cash flows are compared first, and because they cover the carrying amount, there is no loss. The trademark has an indefinite life, so its carrying amount is compared with fair value at once, and the loss is $10,000.
 slide: far/6.8/test/3
@@ -399,6 +402,7 @@ Many companies no longer install software at all. They pay a vendor a subscripti
 - Otherwise, the arrangement is a **service contract**. The subscription fees are expensed as the service is received.
 
 ```drawing
+id: FIG-FAR-00136
 # Is it a software license or a service?
 text: Two questions, in order. Can the customer take possession of the software at any time without significant penalty? If not, it is a service contract. Is it feasible to run the software on its own or a third party's hardware? If not, it is a service contract. With two yes answers, the arrangement includes a software license.
 slide: far/6.9/own/2
@@ -423,6 +427,7 @@ Capitalized implementation costs are **not** an intangible asset. They are prese
 Kodiak Partners signs a three-year hosting arrangement that is a service contract. It spends \$6,000 evaluating vendors, \$36,000 configuring and testing the hosted software, and \$4,000 training staff:
 
 ```drawing
+id: FIG-FAR-00137
 # Only the middle stage creates an asset
 text: The three stages of Kodiak's project. Evaluating vendors, $6,000, is an expense. Configuring and testing the software, $36,000, is an asset. Training the staff, $4,000, is an expense.
 slide: far/6.9/stages/2
@@ -449,6 +454,7 @@ Dr. Hosting service expense[x]          12,000
 The \$12,000 assumes that the software is ready on the first day and that the term is three years. Suppose instead that the arrangement begins on January 1, Year 1, that the software is ready on September 1, and that Kodiak is reasonably certain to renew for a fourth year. The \$36,000 is then spread over the 40 months from September 1, Year 1, to the end of Year 4. That is \$900 a month, or \$3,600 for Year 1:
 
 ```drawing
+id: FIG-FAR-00138
 # From the day it is ready to the end of the renewal
 text: A timeline of four years. The arrangement begins on January 1, Year 1. The software is ready on September 1, Year 1. The three-year contract ends after Year 3, and the renewal ends after Year 4. The costs are amortized over the 40 months from September 1, Year 1, to the end of Year 4.
 slide: far/6.9/term
@@ -622,6 +628,7 @@ Dr. Discount on note payable[cl]       6,879
 Over a 20-year franchise term, annual amortization is \$2,156 (\$43,121 ÷ 20). The \$6,879 discount is recognized as interest expense over the four years of the note.
 
 ```drawing
+id: FIG-FAR-00139
 # The $50,000 fee is part franchise and part interest
 text: A bar of the $50,000 initial fee in three parts. The $10,000 paid at signing and the $33,121 present value of the next four payments are the cost of the franchise, $43,121, which is amortized over 20 years. The other $6,879 is interest expense over four years.
 slide: far/6.8/pay/2
@@ -699,6 +706,7 @@ The costs of **producing** advertising, such as filming a television commercial 
 Polar Co. expenses production costs the first time the advertising takes place. In November, Year 1, it pays \$45,000 to produce a commercial and \$60,000 for airtime: \$20,000 for December, Year 1, and \$40,000 for January and February, Year 2. The commercial first airs in December. Polar's Year 1 advertising expense is \$65,000: the \$45,000 of production costs, because the commercial first ran in December, and the \$20,000 of airtime used. The \$40,000 of airtime for January and February is prepaid advertising at December 31, Year 1.
 
 ```drawing
+id: FIG-FAR-00140
 # Airtime after December 31 belongs to Year 2
 text: A timeline from November of Year 1 to February of Year 2. The commercial first airs in December, when its $45,000 of production costs is expensed. The $20,000 of airtime for December is also a Year 1 expense. The $40,000 of airtime for January and February is prepaid at December 31 and becomes an expense of Year 2.
 slide: far/6.8/sort/4

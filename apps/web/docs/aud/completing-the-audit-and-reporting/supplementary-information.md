@@ -89,6 +89,7 @@ Older study materials put RSI, and the supplementary information covered later i
 **Example:** Bear County presents a schedule of changes in its net pension liability as RSI. The auditor's inquiries reveal that the schedule uses a discount rate different from the one disclosed in the pension note, and management does not correct it. The auditor's opinion on the basic financial statements is unaffected, but the RSI section of the report states that the schedule departs materially from the GASB's guidelines and describes the departure.
 
 ```drawing
+id: FIG-AUD-00392
 # Bear County's wrong schedule changes one part of the report
 text: Two parts of the auditor's report on Bear County. The opinion on the basic financial statements does not change, because the pension schedule is not part of them. The section on required supplementary information says that the schedule departs from the GASB's guidelines, and still gives no assurance.
 slide: aud/14.2/rsi/3
@@ -237,6 +238,7 @@ The auditor reports either in a **separate section** of the auditor's report on 
 Those rules come down to three questions. For a nonissuer, under AICPA auditing standards:
 
 ```drawing
+id: FIG-AUD-00393
 # What can the auditor say about the supplementary information?
 text: Three questions under AICPA standards. Is the opinion on the statements unmodified or qualified? If not, there is no opinion on the supplementary information. Is that information free of material misstatement? If not, and management will not revise it, the auditor modifies the opinion on it, or withholds a separate report. Is it unaffected by any qualified matter? If not, the opinion on it says so. With three yes answers, it is fairly stated in relation to the statements as a whole.
 slide: aud/14.2/supp/3
@@ -368,6 +370,7 @@ Ask two questions in order. Is the information **required** by the standard sett
 For a nonissuer, the two questions lead to three different duties:
 
 ```drawing
+id: FIG-AUD-00394
 # Two questions sort the pages around the statements
 text: Two questions in order. Does a standard setter, such as the FASB or the GASB, require the information? If so, it is required supplementary information: limited procedures, and no assurance. Was the auditor engaged to report on it? If so, it is supplementary information: an opinion in relation to the financial statements as a whole. If neither, and it is in the annual report, it is other information: the auditor reads and considers it, and gives no assurance.
 slide: aud/14.2/sort

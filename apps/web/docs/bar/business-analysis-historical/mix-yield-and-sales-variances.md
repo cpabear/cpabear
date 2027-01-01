@@ -42,6 +42,7 @@ The yield variance is (10,500 - 10,000) × \$4.00 = **\$2,000 U**. Together they
 Sun Bear saved \$2,625 by using less honey than the recipe calls for, but it took 500 more pounds of input to make the same granola, which cost \$2,000. The net saving is \$625, before asking whether customers notice the difference. The same split works for labor: a labor mix variance for staffing a job with more senior workers than planned, and a labor yield variance for the total hours.
 
 ```drawing
+id: FIG-BAR-00036
 # More pounds, but less of the costly honey
 text: Two recipes for 8,000 pounds of Sun Bear's granola. The standard is 10,000 pounds of input: 6,000 of oats at $2 and 4,000 of honey at $7. In April it took 10,500 pounds: 6,825 of oats and 3,675 of honey. The extra 500 pounds cost $2,000, and the cheaper mix saved $2,625.
 stack max=10500 The standard recipe: 10,000 pounds
@@ -100,6 +101,7 @@ Kodiak Partners, a tax practice, staffs its returns 40% with senior staff at a s
 Together they equal the \$13,500 unfavorable labor efficiency variance: senior staff (1,550 - 1,200) × \$60 = \$21,000 U and junior staff (1,550 - 1,800) × \$30 = \$7,500 F. Leaning on senior staff cost \$9,300, and it did not save time: the returns still took 100 hours more than standard. Paying more or less than the standard rate per hour is a separate matter, measured by the labor rate variance.
 
 ```drawing
+id: FIG-BAR-00037
 # Senior staff worked 5 of every 10 hours, not 4
 text: Out of every 10 hours that Kodiak Partners works on tax returns, the standard gives 4 to senior staff at $60 and 6 to junior staff at $30. In March, senior staff worked 5 of every 10. The richer mix cost $9,300, and the 100 hours over the 3,000 allowed cost $4,200.
 svg h=300
@@ -209,6 +211,7 @@ To check the result, budgeted CM was (6,000 × \$16) + (4,000 × \$30) = \$216,0
 The story is now clear. The price changes canceled out. Bear Co. sold 1,000 more units than planned, worth \$21,600, and it shifted its sales toward Beta, the product with the higher margin, worth another \$15,400.
 
 ```drawing
+id: FIG-BAR-00038
 # Bear sold more, and more of the better product
 text: Bear Co.'s contribution margin, from the budget of $216,000 to the actual $253,000. Selling 1,000 more units adds $21,600, and selling a larger share of Beta, the product with the higher margin, adds $15,400. The price changes cancel out.
 bridge h=400 min=180000 $
@@ -299,6 +302,7 @@ The budgeted average CM per unit is the one used for the quantity variance, weig
 Suppose Bear Co.'s budget of 10,000 units assumed a 10% share of a 100,000-unit market. The market actually grew to 120,000 units, and Bear's 11,000 units were a share of about 9.2%. At Bear's budgeted average CM of \$21.60, the market size variance is (120,000 - 100,000) × 10% × \$21.60 = **\$43,200 F**, and the market share variance is (11,000 - 12,000) × \$21.60 = **\$21,600 U**, since a 10% share of the actual market would have been 12,000 units. Together they equal the \$21,600 favorable quantity variance. The story changes: Bear's extra sales came from a growing market, and it actually lost ground to its competitors.
 
 ```drawing
+id: FIG-BAR-00039
 # Bear sold more units and still lost ground
 text: Bear Co.'s units. The budget was 10,000, a 10% share of the market. The market grew, so a 10% share would have been 12,000. Bear sold 11,000: more than the budget, and 1,000 fewer than its old share.
 columns h=380
@@ -360,6 +364,7 @@ The question is whether the volume the cut won was worth the margin it gave up, 
 Contribution margin rose from \$240,000 to 13,000 × \$19 = \$247,000, so the cut paid off, but by \$7,000, nothing like the \$115,000 increase in revenue. Revenue overstates the gain because each extra bag carries its \$36 variable cost, and every bag, including the 10,000 Moon Bear expected to sell anyway, now earns \$5 less. Selling about 370 fewer bags, or taking on more than \$7,000 of new fixed costs to serve the customer, such as added warehouse space, would have turned the result unfavorable. The price variance alone would have condemned the decision, and revenue alone would have overpraised it; only the two variances together answer the question.
 
 ```drawing
+id: FIG-BAR-00040
 # $115,000 more revenue, $7,000 more margin
 text: Moon Bear Outdoors' contribution margin after its price cut. It starts at the budget of $240,000. The 3,000 extra bags add $72,000, and earning $5 less on each of 13,000 bags takes off $65,000. It ends at $247,000, only $7,000 higher, though revenue rose $115,000.
 bridge h=400 min=200000 $

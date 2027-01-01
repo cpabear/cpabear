@@ -41,6 +41,7 @@ The REG material in this book follows the **2027 CPA Exam Blueprints**, which ta
 Take the middle of each range, and the three tax areas come to about two thirds of the exam. Individuals and entities alone are more than half:
 
 ```drawing
+id: FIG-REG-00001
 # Where the points are
 text: A bar of the exam by the middle of each area's range. Area I, ethics and tax procedures, is 15%. Area II, business law, is 20%. Area III, property, is 10%. Area IV, individuals, is 27%. Area V, entities, is 28%.
 slide: reg/0.1/areas/3
@@ -137,6 +138,7 @@ Individual taxation follows Form 1040 from gross income to the final tax:
 Before you compute anything, find an item's place on this path. The same \$1,000 is worth more as a credit, which comes off the tax, than as a deduction, which comes off the income that is taxed.
 
 ```drawing
+id: FIG-REG-00002
 # The path through Form 1040
 text: Five stops in order. Income comes first. Adjustments take it down to adjusted gross income, or AGI. Deductions take that down to taxable income. The tax is computed on taxable income, and credits come off the tax.
 slide: reg/0.1/asks/3

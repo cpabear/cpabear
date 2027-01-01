@@ -20,6 +20,7 @@ Under ASC 850, related parties include the entity's affiliates and equity method
 Importance alone does not make a party related. A customer that buys much of the entity's output, a bank that lends to it on ordinary terms, and a shareholder that owns 10% or less of the voting interests and has no other means of influence are not related parties unless they can significantly influence the entity's policies. Heavy dependence on one customer is a concentration that may call for disclosure under other guidance, not a related party relationship. A company that a member of management controls is different: that person's influence over both companies could keep them from dealing at arm's length, so the company is a related party.
 
 ```drawing
+id: FIG-AUD-00310
 # Being important does not make a party related
 text: Four pictures. A customer that buys much of the output is not related, and neither is a bank that lends on ordinary terms. An owner with 12% of the votes is related, and so is the pension plan that management runs.
 slide: aud/11.7/who
@@ -35,6 +36,7 @@ The financial statements must disclose material related party transactions: the 
 Suppose that Bear Co. buys \$2,000,000 of parts during the year from a supplier that its CEO owns, and still owes \$300,000 of it at year-end:
 
 ```drawing
+id: FIG-AUD-00311
 # Bear's note gives four facts
 text: A page from Bear Co.'s notes, with four lines. The relationship: a supplier that Bear's CEO owns. The transactions: purchases of parts. The amount: $2,000,000. The balance owed at year-end: $300,000.
 slide: aud/11.7/note
@@ -152,6 +154,7 @@ Other warning signs include prices or terms far from market (a loan to an office
 Suppose that Cub Entertainment, which runs movie theaters, sells 40 old projectors to a company called Juniper LLC for \$600,000. They were on its books at \$150,000, so the sale adds a gain of \$450,000. The auditor reads the agreement line by line and asks whether a stranger would have signed it:
 
 ```drawing
+id: FIG-AUD-00312
 # Every line of Cub's sale raises a question
 text: A sale agreement with five lines and a remark beside each. The date is December 29, two days before year-end. The price is $600,000, when a dealer would pay about $200,000. Payment is due in 18 months with no interest, so nobody has paid yet. The buyer is Juniper LLC, which was formed in November. Rosa Vega, the CEO, signed, and nobody else approved it.
 slide: aud/11.7/strange
@@ -182,6 +185,7 @@ list
 Juniper is not on management's list of related parties, and Rosa Vega describes it as just a buyer. But Juniper's address in the state's records (14 Alder Lane) is also the address that Rosa gave for her brother, Leo Vega, on last year's conflict-of-interest questionnaire. Leo owns all of Juniper, while Rosa runs Cub and owns 60% of it, so Cub has sold to a related party that nobody told the auditor about:
 
 ```drawing
+id: FIG-AUD-00313
 # The buyer looks like a stranger until you ask who owns it
 text: Cub Entertainment sold 40 projectors to Juniper LLC for $600,000. Above the two companies are two people. Rosa Vega runs Cub and owns 60% of it, and her brother Leo Vega owns all of Juniper. The two are siblings, so the companies are related.
 slide: aud/11.7/behind
@@ -290,6 +294,7 @@ For each significant related party transaction identified, the auditor:
 A related party that management never disclosed is a serious finding. The auditor shares the information with the engagement team promptly, asks management to identify every transaction with that party, asks why the entity's controls failed to identify it, and performs substantive procedures on the transactions. The auditor also reconsiders whether other undisclosed related parties may exist. If the nondisclosure appears intentional, the auditor evaluates the implications for fraud and for the reliability of management's other representations.
 
 ```drawing
+id: FIG-AUD-00314
 # What the auditor does about a related party that nobody disclosed
 text: Four steps on a line. Tell the engagement team promptly. Ask management for every transaction with that party. Ask why the controls did not identify it. Test the transactions with substantive procedures.
 slide: aud/11.7/hidden
@@ -366,6 +371,7 @@ Finding the related party is not enough if the note stays wrong. The founding fa
 If the auditor cannot obtain sufficient appropriate evidence, the problem is a scope limitation. That happens, for example, when management will not provide the records of transactions with a company the CEO owns and the auditor cannot get the evidence another way. The opinion is qualified or disclaimed, depending on whether the possible effects are pervasive. Because the limitation is imposed by management, the auditor also tells those charged with governance and considers what the refusal says about management's integrity and its other representations; when the possible effects are pervasive, withdrawing from the engagement may be appropriate where practicable.
 
 ```drawing
+id: FIG-AUD-00315
 # Two questions decide the opinion
 text: Two questions in order. Does the auditor have enough evidence about the related party transactions? If not, the opinion is qualified or a disclaimer. Are the accounting and the notes right? If not, the opinion is qualified or adverse. After two yes answers, it is unmodified.
 slide: aud/11.7/report

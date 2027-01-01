@@ -34,6 +34,7 @@ Each rate applies only to the income that falls within its bracket. The **margin
 Now suppose that the same taxpayer gets a \$10,000 raise, which brings taxable income to \$55,000 and into the 22% bracket. The tax on the first \$45,000 does not change. The first \$5,400 of the raise fills the rest of the 12% bracket, and only the last \$4,600 is taxed at 22%. The raise adds \$648 + \$1,012 = \$1,660 of income tax, not the \$2,200 that 22% of the whole raise would be.
 
 ```drawing
+id: FIG-REG-00173
 # Only the top of the raise is taxed at 22%
 text: A column of $55,000 of taxable income in four layers. Before the raise, there are $12,400 at 10% and $32,600 at 12%. The raise adds $5,400 at 12%, up to $50,400, and $4,600 at 22% above that line.
 slide: reg/10.1/layers/3
@@ -93,6 +94,7 @@ The 0%, 15%, and 20% rates are statutory, but the breakpoints are indexed. For 2
 > **Example:** In 2026, Rosa, who files single, has \$40,000 of ordinary taxable income and \$20,000 of qualified dividends, for taxable income of \$60,000. The ordinary income is taxed first: \$1,240 + 12% × (\$40,000 - \$12,400) = \$4,552. The dividends sit on top. The first \$9,450 of them fills the rest of the 0% range (up to \$49,450) and is taxed at 0%; the remaining \$10,550 is taxed at 15%, or \$1,582.50. Total tax is **\$6,134.50**.
 
 ```drawing
+id: FIG-REG-00174
 # The end of the 0% range runs through Rosa's dividends
 text: A column of $60,000 of taxable income. Rosa's $40,000 of ordinary income is at the bottom, taxed at 10% and then 12%. Her $20,000 of dividends is on top of it. The first $9,450, up to the line at $49,450, is taxed at 0%, and the $10,550 above the line at 15%.
 slide: reg/10.1/top/3
@@ -161,6 +163,7 @@ Not everything changes. Home mortgage interest on debt used to buy, build, or im
 > **Example:** Taylor, who files single, has 2026 AMTI of \$600,000. The exemption is \$90,100 - 50% × (\$600,000 - \$500,000) = \$40,100, leaving \$559,900 subject to AMT. The TMT is 26% × \$244,500 + 28% × (\$559,900 - \$244,500) = \$63,570 + \$88,312 = \$151,882. If Taylor's regular tax is \$145,000, the AMT is **\$6,882**.
 
 ```drawing
+id: FIG-REG-00175
 # The AMT is only the part above the regular tax
 text: Two bars, each with its own scale. Of Taylor's AMTI of $600,000, $244,500 is taxed at 26%, $315,400 is taxed at 28%, and $40,100 is exempt. That gives a tentative minimum tax of $151,882, of which $145,000 is owed anyway as regular tax, and the last $6,882 is the AMT.
 stack max=600000 AMTI: $600,000
@@ -267,6 +270,7 @@ For example, leaving the child tax credit aside, a couple's tax before credits i
 3. **Refundable part and withholding:** \$1,000 + \$2,400 = **\$3,400** comes back as a refund.
 
 ```drawing
+id: FIG-REG-00176
 # Nonrefundable credits stop at zero, and refundable ones go past it
 text: Five columns along a line at zero. The tax is $3,000. The care credit takes off $2,100, and the nonrefundable part of the AOTC the last $900, while $600 of it is lost. Below the line, the refundable $1,000 of the AOTC and the $2,400 withheld come back, $3,400 in all.
 slide: reg/10.2/zero/2
@@ -323,6 +327,7 @@ The AOTC is 100% of the first \$2,000 of expenses plus 25% of the next \$2,000, 
 The words "or part" decide many answers. If Jordan and Alex's MAGI were \$403,200, the \$3,200 over the line would count as four steps, not three, and the reduction would be 4 × \$50 = \$200.
 
 ```drawing
+id: FIG-REG-00177
 # The last $200 costs as much as a whole step
 text: Four equal blocks for the $3,200 over the line: three of $1,000 each, and one for the last $200. Each takes $50 off the credit, or $200 in all.
 slide: reg/10.2/shrink/2
@@ -384,6 +389,7 @@ This nonrefundable credit covers care for a child under 13, or a disabled spouse
 Starting in 2026, OBBBA raised the credit rate. The rate is **50%** for AGI of \$15,000 or less. It drops 1 percentage point for each \$2,000 (or part) of AGI above \$15,000 until it reaches **35%**, and stays at 35% until AGI reaches \$75,000 (\$150,000 MFJ). Above that, it drops 1 point for each \$2,000 (\$4,000 MFJ) of additional AGI, but never below **20%**. These amounts are statutory. The maximum credit is therefore \$1,500 for one qualifying individual and \$3,000 for two or more.
 
 ```drawing
+id: FIG-REG-00178
 # The rate falls, rests at 35%, and falls again to 20%
 text: A chart of the credit rate by AGI. It is 50% up to $15,000 and falls to 35% just past $43,000. On a joint return it stays there until $150,000 and reaches 20% just past $206,000. On any other return it stays until $75,000 and reaches 20% just past $103,000.
 slide: reg/10.2/care/3
@@ -520,6 +526,7 @@ The phase-out ranges are fixed by statute. Books and supplies count for the AOTC
 Inside the phase-out range, the credit shrinks in proportion. A couple filing jointly with MAGI of \$165,000 is \$5,000 into a \$20,000 range, so they lose a quarter of the credit, and a \$2,500 AOTC becomes \$1,875.
 
 ```drawing
+id: FIG-REG-00179
 # A quarter of the way in, three quarters of the credit is left
 text: A chart of how much of the credit is left on a joint return. All of it is left up to MAGI of $160,000, 75% at $165,000, half at $170,000, and nothing from $180,000 on.
 slide: reg/10.2/college/6
@@ -629,6 +636,7 @@ For a child who is a U.S. citizen or resident, expenses paid before the year the
 > **Example:** Kara and Dean pay \$5,000 of qualified adoption expenses in 2025 and \$7,000 in 2026 to adopt a U.S. child, and the adoption becomes final in 2027. They take the \$5,000 into account in 2026 and the \$7,000 in 2027. Had the child come from another country, all \$12,000 would wait until 2027.
 
 ```drawing
+id: FIG-REG-00180
 # The same expenses, counted in different years
 text: Three rows across 2025, 2026, and 2027, the year the adoption becomes final. Kara and Dean pay $5,000 in 2025 and $7,000 in 2026. For a U.S. child, the $5,000 counts in 2026 and the $7,000 in 2027. For a foreign child, all $12,000 counts in 2027.
 svg w=1800 h=430

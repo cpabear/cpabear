@@ -59,6 +59,7 @@ A **server** is a computer, or a program, that provides data or services to othe
 Virtualization saves hardware and makes new servers quick to create, but it concentrates risk. A failure or compromise of the physical host or the hypervisor reaches every virtual machine on it, so the host and the hypervisor need tight access control and patching of their own. Each virtual machine still runs its own operating system, which must be patched, hardened, and logged like the operating system of a physical server.
 
 ```drawing
+id: FIG-ISC-00001
 # Three servers stand on one hypervisor
 text: Three virtual servers, for the application, the web, and the database, each with an operating system of its own that must be patched on its own. All three run on one hypervisor and one physical host, so a failure or a compromise of either one reaches all three servers.
 slide: isc/1.1/below
@@ -222,6 +223,7 @@ Each layer has its own controls. A database administrator who can change data di
 **Example:** Kodiak Corp.'s general ledger application stores its data in a DBMS on a Linux server. In reviewing access, the auditor lists who holds administrator rights at each layer (the application, the DBMS, and the operating system), because a person with those rights at any of the three can change the ledger.
 
 ```drawing
+id: FIG-ISC-00002
 # Three kinds of administrator can change the ledger
 text: Lines from three administrators to Kodiak Corp.'s general ledger: those of the application, of the database management system, and of the operating system. A person with administrator rights at any of the three can change the ledger.
 slide: isc/1.1/stack
@@ -374,6 +376,7 @@ The **deployment model** describes who shares the cloud environment:
 **Example:** **Bear Co.** runs its CRM system in the public cloud but keeps its core financial reporting database in a private cloud because the database is subject to stricter regulatory requirements. This hybrid approach balances cost against control.
 
 ```drawing
+id: FIG-ISC-00003
 # Cloud models differ in who shares the servers
 text: Who shares four kinds of cloud, with Bear Co. in green. A public cloud is shared by many unrelated customers. A community cloud is shared by organizations with common needs, such as government agencies. A private cloud serves one organization alone. A hybrid cloud combines the public and the private, as Bear Co. does with its CRM system in one and its core database in the other.
 slide: isc/1.3/map
@@ -477,6 +480,7 @@ When an organization moves to the cloud, responsibility for controls is divided 
 Two lessons follow. First, moving to the cloud never transfers all of the responsibility: even under SaaS, the customer decides who gets access and how its data is classified. Second, the customer still needs assurance over the controls the provider runs. It usually gets that assurance from the provider's **SOC reports**: a SOC 1® report for controls relevant to financial reporting, or a SOC 2® report for security, availability, and the other Trust Services categories. Those reports list **complementary user entity controls (CUECs)**, which are controls the provider assumes the customer will perform. When evaluating **Kingfisher Industries**' cloud environment, you would read the provider's SOC report and confirm that Kingfisher actually performs the CUECs and every other control that remains its responsibility.
 
 ```drawing
+id: FIG-ISC-00004
 # The provider's part grows from IaaS to SaaS
 text: Six layers of a system under four service models. On premises, the customer runs all six. Under IaaS, the provider runs the data center and the network and virtualization. Under PaaS, it also runs the operating system, and under SaaS the application too. The data and the users' access stay with the customer in every model.
 slide: isc/1.2/stairs
@@ -603,6 +607,7 @@ The second is **timing**. A Type 2 report covers a stated period, often 12 month
 **Example:** Bear Co.'s year ends December 31. Its SaaS payroll provider's SOC 1® Type 2 report covers October 1, Year 1, through September 30, Year 2, and carves out the IaaS provider that hosts the application. For Year 2, Bear obtains the IaaS provider's SOC report and a bridge letter from the payroll provider covering October 1 through December 31, Year 2, and confirms that it performs the complementary user entity controls both reports list.
 
 ```drawing
+id: FIG-ISC-00005
 # A bridge letter covers the last three months
 text: A time line from October 1, Year 1, to December 31, Year 2, Bear Co.'s year-end. The payroll provider's SOC 1 Type 2 report covers October 1, Year 1, through September 30, Year 2. A bridge letter from the provider's management covers the gap from October 1 through December 31, Year 2.
 timeline 0..15 pad=130 down=92
@@ -701,6 +706,7 @@ In practice, cloud governance asks a handful of questions:
 COSO's guidance organizes questions like these by the five components of the ERM framework: governance and culture (board oversight of cloud use), strategy and objective-setting (aligning cloud adoption with strategy and appetite), performance (identifying, assessing, and responding to cloud risks), review and revision (monitoring changes), and information, communication, and reporting (keeping decision makers informed). The [Mitigation](../security/mitigation.md) chapter applies the same framework to cyber risk.
 
 ```drawing
+id: FIG-ISC-00006
 # Five components keep a cloud decision in view
 text: The five components of COSO's enterprise risk management framework applied to the cloud. Governance and culture: the board oversees cloud use. Strategy and objective-setting: cloud adoption fits the strategy and the risk appetite. Performance: cloud risks are identified, assessed, and answered. Review and revision: changes are monitored. Information, communication, and reporting: decision makers are kept informed.
 svg h=416

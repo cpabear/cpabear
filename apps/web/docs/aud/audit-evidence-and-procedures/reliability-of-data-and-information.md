@@ -29,6 +29,7 @@ Management bias is often the hardest attribute to evaluate because it can be sub
 A list can pass one of these tests and fail another. In 2021 JPMorgan Chase was about to buy Frank, a startup that helped students with financial aid forms and said that it had more than 4 million customers. An outside firm did what it was asked to do: it counted the rows of the customer list and checked that the fields were filled in, according to the [prosecutors' filing](https://business.cch.com/srd/20250915_US-v-Javice_sentencing_memo_US.pdf). The bank paid \$175 million. The real number of customers, [the SEC said](https://www.sec.gov/newsroom/press-releases/2023-74), was less than 300,000. The rest had been made up. In March 2025 a jury convicted the founder and another executive of fraud. Both appealed.
 
 ```drawing
+id: FIG-AUD-00165
 # Frank's list in 2021: complete, but not authentic
 text: Frank's customers, in millions. The list that it handed over in 2021 had about 4.3 million names. The SEC said that fewer than 0.3 million were real.
 slide: aud/7.4/hook/4
@@ -78,6 +79,7 @@ The source of data strongly affects how much testing it needs.
 External information that **reaches the auditor through the company** is a middle case. A price file or bank data that the company downloads and hands over could have been altered along the way. PCAOB standards specify the auditor's responsibilities here: the auditor understands where the information came from and how the company received, maintained, and processed it, and then either tests the company's controls over that information or tests the information to determine whether the company modified it, for example by comparing it with the same information obtained directly from the source.
 
 ```drawing
+id: FIG-AUD-00166
 # PCAOB: two ways to test what came through the company
 text: Under the PCAOB's rule for issuers, bank data goes from the bank to Bear Co. and then to the auditor. The auditor either tests Bear's controls over the data or tests the data itself, for example by comparing it with a copy that comes straight from the bank.
 slide: aud/7.4/out/2
@@ -205,6 +207,7 @@ When data comes from a query, report, or filter, the auditor must make sure the 
 **Example:** For journal entry testing, the Bear Co. audit team requests all journal entries over \$50,000 posted during the year. Reviewing the query, the auditor finds it pulled entries only from the "Operating" ledger and skipped the "Adjusting" and "Closing" ledgers. The revised extract adds 23 entries totaling \$1.8 million. Those entries, made at period end and outside routine processing, are exactly the kind most at risk of management override.
 
 ```drawing
+id: FIG-AUD-00167
 # Which entries did Bear's query leave out?
 text: Bear Co.'s journal entries over $50,000 are in three ledgers. The query read the Operating ledger. It skipped the Adjusting and Closing ledgers, which held 23 entries for $1.8 million, made at period end.
 slide: aud/7.4/query/2
@@ -265,6 +268,7 @@ Dollar totals and record counts can both agree while individual records have bee
 Three payments are enough to show it. Someone changes the vendor number on the first one from 218 to 281:
 
 ```drawing
+id: FIG-AUD-00168
 # Only the hash total sees the changed vendor number
 text: Three payments in the payables system and in the extract. In the system they go to vendors 218, 305, and 142, for $640, $1,250, and $480. In the extract, vendor 218 has become 281. Both have 3 records and a dollar total of $2,370, but the hash total of the vendor numbers is 665 in the system and 728 in the extract.
 slide: aud/6.4/file
@@ -353,6 +357,7 @@ So the auditor does not rely on a spreadsheet's output just because its total ag
 **Example:** Kodiak Corp.'s bonus accrual spreadsheet shows a total of \$840,000, the amount recorded. The auditor finds that the total cell holds a typed-in number rather than a formula. Summing the individual bonuses gives \$910,000, so the accrual is understated by \$70,000.
 
 ```drawing
+id: FIG-AUD-00169
 # The total does not add up its own column
 text: Kodiak's bonus spreadsheet lists $500,000 for managers, $260,000 for plant staff, and $150,000 for office staff, which add up to $910,000. The total cell says $840,000, because somebody typed the number in.
 slide: aud/7.4/query/3
@@ -500,6 +505,7 @@ Information produced with technology is only as reliable as its inputs, its logi
 The same risks can be placed along the route that the schedule takes from the signed contracts to the auditor:
 
 ```drawing
+id: FIG-AUD-00170
 # Where can Polar's lease schedule go wrong?
 text: The route of the lease schedule. From the 240 signed contracts, some may never reach the tool, a completeness risk. The AI tool may misread or invent a term, an accuracy risk. Management may edit the output or steer it, a risk of authenticity and bias. The auditor gets the schedule at the end of the route.
 slide: aud/7.4/auth

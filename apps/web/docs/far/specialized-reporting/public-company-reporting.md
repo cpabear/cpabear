@@ -113,6 +113,7 @@ A 10-K is due 60 days after year-end for a large accelerated filer, 75 days for 
 The **Form 10-Q** is the quarterly report, filed for each of the **first three fiscal quarters**. The 10-K covers the fourth quarter, so there is no fourth-quarter 10-Q. The 10-Q keeps investors informed between annual reports. Its financial statements are **unaudited** but are **reviewed** by the independent auditor.
 
 ```drawing
+id: FIG-FAR-00343
 # A year has three 10-Qs, and the 10-K covers the fourth quarter
 text: A timeline of a large accelerated filer's fiscal year and the months after it. The 10-Q for each of the first three quarters is due 40 days after the quarter ends. After the fourth quarter comes the 10-K for the whole year, due 60 days after year-end.
 slide: far/16.1/forms/3
@@ -207,6 +208,7 @@ A balance sheet at the end of the same quarter of the preceding year is added on
 Polar Co.'s 10-Q for the quarter ended September 30, Year 2, therefore includes balance sheets at September 30, Year 2, and December 31, Year 1; income statements and statements of changes in stockholders' equity (or note analyses) for the three and nine months ended September 30, Year 2 and Year 1; and statements of cash flows for the nine months ended September 30, Year 2 and Year 1. In the first-quarter 10-Q, the quarter and the year to date are the same period.
 
 ```drawing
+id: FIG-FAR-00344
 # The periods in Polar's third-quarter 10-Q
 text: A timeline of Year 1 and Year 2. The income statements cover the third quarter and the nine months to September 30 of each year, and the cash flow statements cover the nine months. The balance sheets are at December 31, Year 1, and September 30, Year 2.
 slide: far/16.1/quarterly/3
@@ -312,6 +314,7 @@ Because the 8-K is event-driven, it does not contain a regular set of financial 
 Berkshire Hathaway used the whole window in 2025. On Sunday, May 4, its board voted for a new chief executive, effective January 1, 2026. That is an event under Item 5.02, and Berkshire filed its [Form 8-K](https://www.sec.gov/Archives/edgar/data/1067983/000119312525115695/d28310d8k.htm) on Thursday, May 8. When an event falls on a weekend, the count starts on the next business day, so by our count that was the fourth day.
 
 ```drawing
+id: FIG-FAR-00345
 # Berkshire's four business days
 text: A timeline of five days in May 2025. The board votes on Sunday, May 4, which is not a business day. Monday is day 1, Tuesday is day 2, Wednesday is day 3, and Thursday, May 8, is day 4, when the 8-K is filed.
 slide: far/16.1/hook/2
@@ -484,6 +487,7 @@ $$
 $$
 
 ```drawing
+id: FIG-FAR-00346
 # Each share counts for the months it was there
 text: Three bars over the months of a year. The first 100,000 shares are there for all 12 months and count as 100,000. The 20,000 issued on April 1 are there for 9 months and count as 15,000. The 10,000 bought back on October 1 are gone for 3 months, which takes off 2,500. The weighted average is 112,500.
 slide: far/16.2/bottom/3
@@ -550,6 +554,7 @@ The treasury shares were bought after the dividend, so they need no restatement.
 Diluted EPS assumes that all **dilutive** potential common shares were converted or exercised. It shows the maximum potential dilution of earnings.
 
 ```drawing
+id: FIG-FAR-00347
 # Who else could own common stock?
 text: Three pictures of potential common shares. Holders of options can buy shares at a set price. Holders of convertible bonds can trade them for shares. So can holders of convertible preferred stock.
 slide: far/16.3/who/2
@@ -662,6 +667,7 @@ $$
 The numerator does not change (options have no income effect), and the denominator increases by 6,000 shares. Options and warrants are dilutive **only when the exercise price is below the average market price** (in the money). If the exercise price is above the average market price, they are antidilutive and excluded.
 
 ```drawing
+id: FIG-FAR-00348
 # The option holders' money buys back 4,000 of the 10,000 shares
 text: One bar of 10,000 shares that go out when the options are exercised. The $200,000 that comes in buys back 4,000 of them at $50 each. The other 6,000 are net new shares.
 slide: far/16.3/options/2
@@ -759,6 +765,7 @@ Rank by incremental EPS: options (\$0.00), bonds (\$3.00), preferred (\$5.33).
 **Diluted EPS = \$3.74**. The convertible preferred is excluded.
 
 ```drawing
+id: FIG-FAR-00349
 # Stop at the lowest EPS
 text: A line chart of Sloth's EPS at each step. Basic EPS is $4.00. With the options it is $3.81, and with the bonds $3.74. With the preferred stock it would go back up to $3.92, so diluted EPS stops at $3.74.
 slide: far/16.3/order/2
@@ -812,6 +819,7 @@ As always, a security is included only if it is dilutive.
 On October 1, Year 2, holders converted all of Grizzly Inc.'s \$1,000,000 of 6% bonds, issued at face, into 40,000 shares. Grizzly's tax rate is 25%. Basic EPS weights the new shares for three months, 10,000 weighted shares, and Grizzly's net income already reflects nine months of interest expense, \$45,000. Diluted EPS adds 40,000 × 9/12 = 30,000 shares and \$45,000 × (1 - 0.25) = \$33,750 to the numerator, so the conversion shares count as 40,000 for the full year.
 
 ```drawing
+id: FIG-FAR-00350
 # The conversion shares count for the full year, in two parts
 text: Two bars over the months of Year 2 for the 40,000 conversion shares. From October 1, for 3 months, they are real shares, and basic EPS counts 10,000. For the 9 months before that, they are still bonds, and diluted EPS adds 30,000. Together that is 40,000.
 slide: far/16.3/year/2

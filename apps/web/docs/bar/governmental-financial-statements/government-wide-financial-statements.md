@@ -31,6 +31,7 @@ There are two government-wide statements:
 | **Statement of Activities** | Reports expenses and program revenues by function, to show the net cost of each, and then the general revenues that cover those costs |
 
 ```mermaid
+%% FIG-BAR-00173
 flowchart TD
     A["Government-wide<br/>financial statements"] --> B["Statement of<br/>Net Position"]
     A --> C["Statement of<br/>Activities"]
@@ -58,6 +59,7 @@ A total column for the entire reporting entity (primary government plus componen
 **Fiduciary activities** (pension trust, investment trust, private-purpose trust, and custodial funds, plus any fiduciary component units) are **never** included. Those resources belong to others and cannot be used for the government's own programs.
 
 ```drawing
+id: FIG-BAR-00174
 # Internal service funds land with governmental activities
 text: Which funds go into which column of the government-wide statements. Governmental funds and most internal service funds go into governmental activities. Enterprise funds go into business-type activities. Fiduciary funds are left out.
 svg h=430
@@ -360,6 +362,7 @@ Net position:
 Notice the **internal balances** line. Amounts owed between governmental and business-type activities appear as an asset in one column and a liability in the other, and they offset to zero in the total column. Only the net amount owed between the two activity types is reported, so amounts that business-type activities owe governmental activities are netted against amounts owed the other way. Balances between two funds of the same activity type (for example, two governmental funds) are eliminated entirely and do not appear at all.
 
 ```drawing
+id: FIG-BAR-00175
 # Little of Bear City's net position is free to spend
 text: Bear City's total net position of $76,100,000 in three parts. $59,300,000 is its net investment in capital assets, $6,700,000 is restricted, and only $10,100,000 is unrestricted.
 svg h=250
@@ -630,6 +633,7 @@ Net position, ending | $55,000,000 | $21,100,000 | $76,100,000
 The ending net position ties to the statement of net position. Read the net (expense) revenue column as the burden each function places on general revenues. Negative amounts are functions supported by taxes, which is typical of governmental activities. Positive amounts are self-supporting, which is typical of business-type activities. Bear City had no unusual or infrequent items this year; if it had, they would appear after transfers.
 
 ```drawing
+id: FIG-BAR-00176
 # Taxes fell $900,000 short of what the services needed
 text: Two bars on one scale for Bear City's governmental activities. The services cost $23,000,000. Charges cover $3,000,000 of that and grants cover $4,300,000, which leaves $15,700,000 for general revenues. General revenues, after transfers, came to $14,800,000, which is $900,000 short.
 stack max=23000000 The services cost $23,000,000
@@ -796,6 +800,7 @@ Converting fund expenditures to full accrual expenses follows a checklist: capit
 The \$8,000,000 of capital outlay and the \$2,000,000 of principal are gone entirely: one became a capital asset and the other a reduction of debt.
 
 ```drawing
+id: FIG-BAR-00177
 # Capital outlay and principal are not expenses
 text: A running total from Bear County's fund expenditures to its expenses. Expenditures are $19,400,000. Taking out $8,000,000 of capital outlay and $2,000,000 of bond principal, then adding $3,200,000 of depreciation and $150,000 of accrued interest, gives expenses of $12,750,000.
 slide: bar/13.10/five/2

@@ -109,6 +109,7 @@ Dr. Equipment[a] 120,000
 ```
 
 ```drawing
+id: FIG-FAR-00206
 # Polar gets credit for what is left after the mortgage
 text: A bar of the equipment's $120,000 fair value. The $20,000 mortgage, which the partnership now owes, comes off first. The other $100,000 is Polar's capital.
 slide: far/9.5/formation/2
@@ -158,6 +159,7 @@ Dr. Equipment[a] 30,000
 ```
 
 ```drawing
+id: FIG-FAR-00207
 # Equal shares of the same $120,000
 text: Two bars of $120,000. In the first, Bear puts in $90,000 and Polar $30,000. In the second, the total is split equally: Bear has $60,000, and Polar has the $30,000 it put in and a $30,000 bonus from Bear.
 slide: far/9.5/bonus/2
@@ -314,6 +316,7 @@ $$
 At 10%, Polar's interest allowance is \$18,000.
 
 ```drawing
+id: FIG-FAR-00208
 # Each balance counts for four months
 text: A timeline of Polar's capital in the year. It is $150,000 from January 1 to May 1, $210,000 from May 1, when Polar puts in $60,000, to September 1, and $180,000 from September 1, when Polar takes out $30,000, to December 31.
 slide: far/9.5/twists
@@ -372,6 +375,7 @@ A bonus of 25% of net income after the bonus satisfies B = 25% × (\$150,000 - B
 A new partner can join in one of two ways, and the accounting is completely different.
 
 ```drawing
+id: FIG-FAR-00209
 # Who gets the new partner's money?
 text: The new partner can pay one of the partners, which is a sale between two people, or the partnership, which has new money to use in the business.
 slide: far/9.6/buy/2
@@ -429,6 +433,7 @@ Dr. Cash[a] 160,000
 ```
 
 ```drawing
+id: FIG-FAR-00210
 # Grizzly's share comes first, and the rest is a bonus
 text: Two bars. The new total is $360,000: 75%, or $270,000, is Bear's and Polar's, and 25%, or $90,000, is Grizzly's. Of the $160,000 that Grizzly paid, $90,000 is its own capital and $70,000 is a bonus to Bear and Polar.
 slide: far/9.6/more
@@ -493,6 +498,7 @@ Dr. Cash[a] 160,000
 After these entries, capital is Bear \$260,000 + Polar \$220,000 + Grizzly \$160,000 = \$640,000, and Grizzly's share is 25%, as agreed.
 
 ```drawing
+id: FIG-FAR-00211
 # Goodwill is what the books are missing
 text: A bar of the $640,000 that the whole partnership is worth at Grizzly's price. The books have $360,000 of it, Grizzly's cash included. The other $280,000 is goodwill for Bear and Polar.
 slide: far/9.6/goodwill
@@ -751,6 +757,7 @@ Change the facts: capital balances are Bear \$130,000, Polar \$80,000, and Panda
 | **Total** | **\$240,000** | **(\$210,000)** | **\$30,000** |
 
 ```drawing
+id: FIG-FAR-00212
 # Panda's loss is larger than its capital
 text: Bear has $130,000, loses $105,000, and has $25,000 left. Polar has $80,000, loses $63,000, and has $17,000 left. Panda has only $30,000, loses $42,000, and owes the partnership $12,000.
 slide: far/9.6/below
@@ -807,6 +814,7 @@ Dr. Polar, Capital[e] 12,500
 Either way, the cash distributed equals the remaining capital balances.
 
 ```mermaid
+%% FIG-FAR-00213
 flowchart TD
     A[Sell noncash assets] --> B["Allocate gain or loss<br/>in profit-and-loss ratio"]
     B --> C[Pay liabilities]

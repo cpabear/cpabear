@@ -169,6 +169,7 @@ $$
 The NPV is positive, so Polar Inc. should accept the project.
 
 ```drawing
+id: FIG-BAR-00063
 # Each later $15,000 is worth less today
 text: What each of Polar Inc.'s five receipts of $15,000 is worth today at 10%: $13,636 for Year 1, $12,397 for Year 2, $11,270 for Year 3, $10,245 for Year 4, and $9,314 for Year 5. Together they are worth $56,862, which is $6,862 more than the $50,000 cost.
 columns h=400 $
@@ -261,6 +262,7 @@ $$
 Both schedules save \$60,000 of tax in total, but the accelerated one is worth \$1,578 more today, and the machine's NPV rises by the same amount.
 
 ```drawing
+id: FIG-BAR-00064
 # The same tax saved, only sooner
 text: The tax that depreciation saves Polar Inc. each year. Straight-line saves $20,000 in each of Years 1 to 3. Accelerated depreciation saves $30,000, $20,000, and $10,000. Both save $60,000, but the accelerated savings are worth $1,578 more today.
 columns h=400 $
@@ -415,6 +417,7 @@ Payback is simple and highlights how quickly cash comes back, which matters to a
 At a 10% discount rate, the present values of Kodiak's four cash flows are \$10,909, \$11,570, \$12,021, and \$6,830. After three years they total \$34,500, so the discounted payback period is 3 + (\$40,000 - \$34,500) ÷ \$6,830 = **3.81 years**, nearly a year longer than simple payback. A project that never pays back in present value terms has a negative NPV.
 
 ```drawing
+id: FIG-BAR-00065
 # Counted at today's value, payback takes a year longer
 text: How Kodiak Partners recovers its $40,000. The cash received adds up to $12,000, $26,000, $42,000, and $52,000 over four years, and passes $40,000 after 2.875 years. Counted at its present value, it adds up to $10,909, $22,479, $34,500, and $41,330, and passes $40,000 after 3.81 years.
 chart h=520 x=0..4 y=0..60000:20000 $ xt="0 0, 1 1, 2 2, 3 3, 4 4"
@@ -614,6 +617,7 @@ EVA does not have this problem. A project adds to EVA whenever its NOPAT exceeds
 The project lowers ROI but raises EVA by \$30,000 (\$150,000 - 12% × \$1,000,000). It earns more than the capital it uses costs, so Polar is better off with it. A manager judged on ROI would reject it; a manager judged on EVA would accept it.
 
 ```drawing
+id: FIG-BAR-00066
 # The project beats the cost of capital, not the division
 text: The returns that Polar Inc.'s Southern division compares. The cost of capital is 12%, the project returns 15%, and the division already earns 20%. A manager judged on return on investment rejects the project. One judged on EVA accepts it.
 columns h=380 %
@@ -957,6 +961,7 @@ Alpha pays back faster because its cash flows come early. Beta's larger later ca
 The answer also depends on the assumptions. If Grizzly's required return rose to 14%, Alpha's NPV would turn negative (about -\$1,400) while Beta's would fall to about \$22,500. A higher discount rate shrinks distant cash flows the most, so projects whose cash arrives late, like Beta, are the most sensitive to the rate.
 
 ```drawing
+id: FIG-BAR-00067
 # Beta is worth more, but it is more sensitive to the rate
 text: The net present value of Grizzly Industries' two projects at discount rates from 0% to 20%. At the required 12%, Beta is worth $36,082 and Alpha $6,712. As the rate rises, Beta's value falls faster. It reaches zero at 17.7%, and Alpha's at 13.6%.
 chart h=520 x=0..20 y=-50000..150000:50000 $ xt="0 0%, 5 5%, 12 12%, 17.7 17.7%"

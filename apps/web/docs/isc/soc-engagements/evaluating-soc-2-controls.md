@@ -151,6 +151,7 @@ Ask: "If this control worked perfectly every time, would it meet the criterion?"
 The cause of a finding can move it from one row to another. When several deviations share a cause built into the process, such as contractor terminations that never reach the HR system and so never trigger access removal, the real problem is design: the control would miss every contractor even if it worked perfectly. That is why every deviation is investigated before it is classified.
 
 ```drawing
+id: FIG-ISC-00144
 # Too weak by design, or a slip in use
 text: Three findings to sort. A monthly review of user lists could never remove access within 24 hours, even done perfectly, so it is a design deficiency. A system that disables accounts within 24 hours, and missed 3 of them, is an operating deviation. Data kept under an approved legal hold is neither, because the control provides for it.
 cards h=220
@@ -273,6 +274,7 @@ The service auditor investigates the nature and cause of every deviation. When t
 An **isolated** deviation has a one-time cause, such as a ticket closed by mistake; extending the sample and finding nothing more helps confirm it. A **systematic** deviation has a cause that affects every item it touches, such as a broken interface. More sampling adds little, so the service auditor identifies every affected item instead. Deviations that cluster in one month, location, or employee point to a systematic cause.
 
 ```drawing
+id: FIG-ISC-00145
 # A cluster points to a systematic cause
 text: Two pictures of the items one control handled over 12 months. In the first, a single item fails, such as a ticket closed by mistake. The cause is isolated, and extending the sample helps confirm it. In the second, every item in one month fails. The cause is systematic, so the service auditor finds every item it touched.
 svg h=350
@@ -327,6 +329,7 @@ Samples are planned on the expectation of no deviations, so one deviation in 25 
 A **redundant** control independently addresses the same risk; a **compensating** control makes up for a weakness in another. Either counts only if it is in the description, was tested and operated effectively, and addresses the risk **in time to meet the commitment**. A quarterly access review does not make up for a failure to remove access within 24 hours.
 
 ```drawing
+id: FIG-ISC-00146
 # Can another control fill the gap?
 text: Three questions about a redundant or compensating control. Is it in the description? Was it tested, and did it operate effectively? Does it address the risk in time to meet the commitment? If any answer is no, it does not count. If all are yes, it counts toward the criterion.
 stairs
@@ -456,6 +459,7 @@ Samples are planned on the expectation of no deviations. If a sample of 25 finds
 In plain terms, these sizes are built around tolerating about 1 failure in 10. If a control really failed 10% of the time, a random sample of 25 would come back clean only about 7% of the time. At 90% confidence, a clean sample of 25 shows that the population deviation rate is no more than 8.8%, and 1 deviation in 40 shows no more than 9.4%. Two deviations in 40 leave open a rate as high as 12.8%, more than the samples are built to tolerate. [Sampling for Tests of Controls](../../aud/audit-sampling/sampling-for-tests-of-controls.md#tolerable-deviation-rate) in AUD explains tolerable rates and the [upper deviation rate](../../aud/audit-sampling/sampling-for-tests-of-controls.md#step-2-determine-the-upper-deviation-rate). The exam tests the logic, not any firm's table.
 
 ```drawing
+id: FIG-ISC-00147
 # Two deviations in 40 could mean a rate above 10%
 text: Three sample results at 90% confidence, against samples built to tolerate about 1 failure in 10. No deviations in 25 items show a rate of no more than 8.8%. One deviation in 40 shows no more than 9.4%. Two deviations in 40 leave open a rate as high as 12.8%, more than the samples tolerate.
 svg h=390
@@ -517,6 +521,7 @@ An automated control, such as a setting that rejects short passwords or a job th
 When those general controls did not operate effectively, a test of one shows only that the control worked on the day it was tested. The service auditor then needs direct evidence about the rest of the period, such as the system's record of changes to the setting, or tests of the control at points spread across the period. Deviations in the general controls are reported under those controls and their criteria, not as deviations in the automated control.
 
 ```drawing
+id: FIG-ISC-00148
 # One test covers the period only if changes are controlled
 text: Two rows of 12 months with one test of an automated control in each. Where the general IT controls over changes operated effectively all period, the one test speaks for all 12 months. Where they did not, it shows only that the control worked on the day it was tested, and the rest of the period needs evidence of its own.
 svg h=420
@@ -870,6 +875,7 @@ So the first question about any failure at a vendor is how the vendor is present
 **Example:** **Bear Co.** presents Kingfisher Industries, which operates its data center, by the inclusive method. Kingfisher's quarterly review of who holds server room badges (CC6.4) is in Bear's description. Honeycomb & Hollow selects 2 of the 4 quarters and finds that one review was not performed. For a quarterly control, one miss means the control did not operate effectively, so the service auditor reports the exception and considers whether another tested control, at Bear or at Kingfisher, addressed physical access in time.
 
 ```drawing
+id: FIG-ISC-00149
 # Is the vendor inside the examination?
 text: Two ways to present a vendor whose control failed. Under the carve-out method, only the company is inside the examination, and the service auditor tests how the company monitors the vendor. Under the inclusive method, the company and the vendor are both inside, so the vendor's failure is a deviation in the examination.
 svg h=420

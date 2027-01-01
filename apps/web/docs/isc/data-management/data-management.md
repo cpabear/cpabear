@@ -84,6 +84,7 @@ ELT suits large, varied data and analysts who want to try new transformations wi
 **Example:** Polar Inc. loads raw ERP and CRM data into its cloud warehouse each night and transforms it there. When the controller asks for a new grouping of revenue, the analysts rerun the transformation on the raw data already loaded instead of extracting a year of data again.
 
 ```drawing
+id: FIG-ISC-00028
 # ELT cleans the data after it is loaded
 text: Two pipelines from the same ERP and CRM data. In ETL, the data is cleaned in a separate staging area and then loaded, so the warehouse holds clean tables only. In ELT, it is loaded into the cloud warehouse as raw tables and cleaned there, so raw and clean tables sit in the same place.
 svg h=600
@@ -125,6 +126,7 @@ Organizations store data differently depending on what they need to do with it:
 | **Data mart** | A subset of a warehouse focused on one function or department | Faster, simpler reporting for finance, sales, or HR |
 
 ```mermaid
+%% FIG-ISC-00029
 graph TD
     A["Source Systems<br/>(ERP, CRM, external data)"] -->|"ETL"| B["Data Warehouse<br/>(Structured, integrated)"]
     B --> C["Data Mart: Finance"]
@@ -190,6 +192,7 @@ That is why analysis is moved off the operational database. A query that scans f
 **Example:** Kodiak Corp.'s analysts ran a monthly margin analysis directly against the ERP database, and order entry slowed sharply each time it ran. Loading the data into the warehouse each night lets them run the analysis there without touching the ERP database.
 
 ```drawing
+id: FIG-ISC-00030
 # A nightly copy keeps the analysis away from the orders
 text: Two places for Kodiak Corp.'s data. The ERP database takes in small orders all day. Each night its data is copied to the data warehouse, where the big monthly margin analysis runs without slowing order entry.
 svg h=380
@@ -227,6 +230,7 @@ A **database schema** is the logical design of a database: which tables exist an
 In a **star schema**, each dimension is a single table joined directly to the fact table, so the diagram looks like a star. This one holds Polar Inc.'s sales:
 
 ```mermaid
+%% FIG-ISC-00031
 graph LR
     D["Date<br/>date_id, year,<br/>quarter, month"] --- F["Sales fact table<br/>date_id, product_id,<br/>customer_id, store_id,<br/>amount, quantity"]
     P["Product<br/>product_id,<br/>name, category"] --- F
@@ -244,6 +248,7 @@ In a **snowflake schema**, the dimension tables are themselves normalized into s
 | Storage and redundancy | More redundancy | Less redundancy, more efficient storage |
 
 ```drawing
+id: FIG-ISC-00032
 # In a snowflake, the category is one more join away
 text: The path from Polar Inc.'s sales to a product's category. In the star schema, the category is a column of the Product table, so it takes 1 join. In the snowflake schema, it has a Category table of its own, so it takes 2.
 svg h=430
@@ -300,6 +305,7 @@ So when a data set comes from a warehouse, check its grain against the question.
 **Example:** Kodiak Corp.'s sales data mart keeps one row per product per month, with the quantity and the sales amount. It can report sales by product or by product category, for any month, quarter, or year, but it cannot report sales by customer or by day. Those need the warehouse's sales line table, or a mart built at a finer grain.
 
 ```drawing
+id: FIG-ISC-00033
 # Months add up to a year but never split into days
 text: One year at four levels of detail. Kodiak Corp.'s data mart keeps one row per product per month, so its 12 months add up to 4 quarters and to 1 year. Days are out of reach, because the daily detail was added up before loading.
 svg h=470
@@ -345,6 +351,7 @@ Someone has to decide what these controls are and see that they run. That is the
 Disposition is the stage most often neglected. Deleting a file usually removes only the pointer to it, so the data can often be recovered until it is overwritten or the media is destroyed. The [Confidentiality and Privacy](../confidentiality-privacy-and-incident-response/confidentiality-and-privacy.md) chapter covers secure destruction methods.
 
 ```drawing
+id: FIG-ISC-00034
 # Deleting a file leaves its data on the disk
 text: A disk drawn three times as a row of blocks. When a file is saved, a pointer leads to the three blocks that hold its data. When it is deleted, only the pointer is gone, and the data can often be recovered. Once the blocks are overwritten, the data is gone too.
 svg h=430
@@ -526,6 +533,7 @@ Integration can be done by **ETL** into a central repository (the most common ap
 **Example:** **Panda Industries** wants 2025 gross margin by customer. Its online store system holds \$3,000,000 of 2025 sales and its ERP system holds \$7,000,000 of wholesale sales, for \$10,000,000 in total, which agrees with revenue in the general ledger. The two systems use different customer IDs and date formats, and 40 customers buy through both. The analyst converts the store's dates to the ERP format, builds a mapping table that links each store customer ID to its ERP customer number so that each of the 40 shared customers appears once, and then combines the data with product costs from the ERP system. Before anyone uses the margins, the analyst checks that the combined data set still totals \$10,000,000. If it showed \$9,800,000, the missing \$200,000 (perhaps sales to customers left out of the mapping table and dropped by an inner join) would have to be found first.
 
 ```drawing
+id: FIG-ISC-00035
 # Find the missing $200,000 before using the margins
 text: Panda Industries' 2025 sales, twice. In the general ledger they are $10,000,000: $3,000,000 from the online store and $7,000,000 from wholesale. A combined data set of $9,800,000 is $200,000 short, perhaps because an inner join dropped customers left out of the mapping table.
 stack max=10000000 General ledger: $10,000,000

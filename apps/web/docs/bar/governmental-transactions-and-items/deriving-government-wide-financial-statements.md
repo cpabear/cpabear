@@ -62,6 +62,7 @@ Every adjustment falls into one of four groups.
 The worksheet also eliminates amounts due between governmental funds and transfers between them, because both sides sit inside governmental activities (see [Interfund Activity and Transfers](interfund-activity-and-transfers.md)). Each elimination removes equal amounts on both sides, so it changes the line items but not total net position, and it never appears as a line in the reconciliations below.
 
 ```drawing
+id: FIG-BAR-00216
 # Every adjustment is one of four kinds
 text: The four groups of conversion adjustments. Capital assets are added, net of depreciation. Long-term debt is taken off. For other accruals, revenue earned is added and costs owed are taken off. The net position of internal service funds is added.
 cards h=210
@@ -207,6 +208,7 @@ The logic is simple: items that make fund balance **smaller** than net position 
 Check the math: fund balances of \$12,400,000, plus \$57,190,000 of additions, less \$43,590,000 of subtractions, equals \$26,000,000.
 
 ```drawing
+id: FIG-BAR-00217
 # Net position is about twice the fund balances
 text: Grizzly County's reconciliation at June 30, 20X5, in thousands of dollars. Fund balances of 12,400 become net position of 26,000. Capital assets add 53,000. Bonds take off 29,200. Pensions take off 9,900, which is a net pension liability of 8,400 and deferred inflows of 3,600 less deferred outflows of 2,100. The other items take off a net 300.
 bridge h=400 max=70000
@@ -349,6 +351,7 @@ Change in net position of governmental activities | $2,890,000
 Each line follows from the table at the top of the chapter. Capital outlay is added back because it is an expenditure but not an expense; depreciation is subtracted because it is an expense the funds never recorded. Bond proceeds are subtracted because they increase fund balance but are a liability, not revenue; principal payments are added back because they reduce a liability rather than being an expense. Premium amortization **increases** the change in net position because it reduces interest expense.
 
 ```drawing
+id: FIG-BAR-00218
 # Capital outlay drives the change for the year
 text: Grizzly County's year ended June 30, 20X5, in thousands of dollars. Fund balances rose by 1,800, and net position by 2,890. Capital outlay adds 6,200, and depreciation takes off 3,400. Bonds take off a net 1,200, since 4,000 was borrowed and 2,800 of principal paid. The other items take off a net 510.
 bridge h=400 max=9200
@@ -560,6 +563,7 @@ Internal service funds are proprietary funds, but because they mainly serve gove
 After these steps, the expenses in the statement of activities reflect what the services actually cost: the internal service fund's own salaries, depreciation, and supplies, charged to the functions that used them.
 
 ```drawing
+id: FIG-BAR-00219
 # An internal service fund's profit goes back
 text: The departments pay an internal service fund for its services. Those bills are eliminated government-wide. If the fund made a profit, the departments were overcharged, so the profit goes back to them as lower expenses, in proportion to what each was billed. A loss raises their expenses in the same way.
 svg h=296

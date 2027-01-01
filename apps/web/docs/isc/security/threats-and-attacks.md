@@ -86,6 +86,7 @@ The reverse case is the **recruited insider**. Criminal groups, competitors, and
 **Example:** An attacker phishes the password of a **Grizzly Inc.** accounts payable clerk, signs in to the vendor master file as the clerk, and changes a vendor's bank account number. The change log shows the clerk's user ID, but the threat agent is external. Multi-factor authentication would have kept the stolen password from opening the account on its own.
 
 ```drawing
+id: FIG-ISC-00093
 # The label follows the person, not the login
 text: Three people behind changes to Grizzly's vendor file. A careless clerk, who has authorized access, is an internal threat. A clerk paid by a gang is an internal threat too, and the gang is an external one. An outsider who signs in with the clerk's stolen password is an external threat, even though the log shows the clerk's user ID.
 cards h=230
@@ -211,6 +212,7 @@ Two more kinds of malware are built to avoid notice. A **logic bomb** is malicio
 **Fileless malware** writes no program file to disk. It runs in memory and works through tools already built into the operating system, such as PowerShell and other scripting tools that administrators use every day, so antivirus software that scans files for known signatures finds nothing to flag. Restarting the computer clears it from memory, which is why attackers often add a scheduled task or a registry setting that starts it again. The defenses watch behavior rather than files: endpoint detection and response (EDR) tools that flag unusual use of scripting tools, limits on who may run those tools, and logging of the commands they run.
 
 ```drawing
+id: FIG-ISC-00094
 # A file scan finds only what it has seen before
 text: Antivirus software compares the files on a disk with the signatures of known malware, so it catches a known virus. A logic bomb is new code inside a legitimate program, so it has no signature, and the control is a review of every program change. Fileless malware runs in memory and leaves no file to scan, so the control is software that watches for unusual behavior.
 cards h=200
@@ -272,6 +274,7 @@ Fileless malware runs in memory and uses tools already on the system, such as Po
 Social engineering is one of the most common ways attackers get in, and technical controls cannot fully stop it because it targets people. **Security awareness training**, together with procedures such as calling a vendor back at a known number before changing its bank details, is the key control.
 
 ```drawing
+id: FIG-ISC-00095
 # The fewer the targets, the more personal the message
 text: Twenty people at a company, three times over. Phishing sends one message to all twenty. Spear phishing picks a few and uses details about them. Whaling picks one senior executive.
 svg h=400
@@ -466,6 +469,7 @@ The blueprint lists specific **techniques** used to carry out cyber-attacks:
 Buffer overflows, SQL injection, and cross-site scripting all exploit software that trusts its input. **Input validation** and secure coding practices (such as parameterized database queries) prevent them. Other techniques need different defenses: timestamps and one-time tokens defeat replay attacks, and careful design of check-then-act logic prevents race conditions.
 
 ```drawing
+id: FIG-ISC-00096
 # Each attack strikes at its own place on the way
 text: A web request goes from the customer's browser over the network to the application and then to the database. Cross-site scripting runs a script in the browser. A replay attack captures a login on the network and sends it again. A buffer overflow writes past the application's memory. SQL injection turns what is typed into part of the database's query.
 svg h=460
@@ -567,6 +571,7 @@ You may also see the **Lockheed Martin Cyber Kill Chain**, an older model that d
 Both models carry the same lesson: the earlier in the chain the defender detects and breaks the attack, the less damage it does. Reconnaissance is hard to detect, but an alert at the gaining-access or privilege-escalation stage can stop an attacker before any data leaves the building.
 
 ```drawing
+id: FIG-ISC-00097
 # Stop the attack while it is still getting in
 text: Six stages of a cyber-attack in order: reconnaissance, gaining access, escalation of privileges, maintaining access, network exploitation, and covering tracks. Reconnaissance is hard to detect. An alert while the attacker gains access or escalates privileges stops the attack before any data leaves. By network exploitation, the attacker is taking the data.
 svg h=514
@@ -872,6 +877,7 @@ At the Application level, the blueprint asks you to determine the specific threa
 Always fit the analysis to the organization. A hospital's top threats (ransomware that halts patient care, theft of health records) differ from a bank's (wire fraud, account takeover) and from a manufacturer's (theft of designs, sabotage of production systems).
 
 ```drawing
+id: FIG-ISC-00098
 # Each asset outside the office has its own weak spot
 text: Four kinds of assets and the threat to look for first. In the cloud, a setting that leaves storage open. On a phone, loss or theft. On a connected device, the factory password. At a vendor, more access than it needs.
 cards h=200

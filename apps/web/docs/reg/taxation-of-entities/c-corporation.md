@@ -130,6 +130,7 @@ The bad debt deduction covers loans and receivables. When the asset that becomes
 Corporations have one important exception. Stock or securities of an **affiliated** corporation, one in which the taxpayer owns at least 80% of the voting power and value and that earns more than 90% of its gross receipts from sources other than passive income such as interest, dividends, rents, and royalties, produce an **ordinary** loss when they become worthless. A parent that writes off a failed operating subsidiary therefore deducts the loss in full, while a corporation that holds a small stake as an investment has a capital loss.
 
 ```drawing
+id: FIG-REG-00241
 # When a worthless subsidiary is an ordinary loss
 text: Two questions, in order. Does the parent own at least 80% of the votes and the value? If not, the loss is a capital loss. Are over 90% of the subsidiary's receipts other than passive income? If not, it is a capital loss. If both answers are yes, the loss is ordinary.
 slide: reg/11.9/stock/3
@@ -215,6 +216,7 @@ A corporation may deduct charitable contributions up to **10%** of its taxable i
 What happens to the first \$8,000 depends on how large the gift is. If Kodiak gave only \$5,000, the whole gift would be under the floor, and lost for good. If it gave \$100,000, it would deduct the \$72,000 between the floor and the cap and carry forward the other \$28,000. That is the \$20,000 over the cap and the \$8,000 under the floor, which is not lost this time, because the gift went over the cap.
 
 ```drawing
+id: FIG-REG-00242
 # Three gifts, one floor, and one cap
 text: Three gifts by Kodiak against a floor of $8,000 and a cap of $80,000. A gift of $5,000 is all under the floor and is lost. A gift of $50,000 gives a deduction of $42,000, and $8,000 is lost. A gift of $100,000 gives a deduction of $72,000, and $28,000 carries forward: $8,000 under the floor and $20,000 over the cap.
 slide: reg/11.6/over/3
@@ -255,6 +257,7 @@ Count only the contributions deductible in 2026: the \$35,000 paid during the ye
 When a corporation gives property rather than cash, the first step is to measure the contribution, before the floor and the cap apply. The measure depends on what a sale of the property would have produced. **Ordinary income property**, such as inventory or a capital asset held one year or less, counts at its **basis** (or its fair market value, if lower), because a sale would have produced ordinary income or short-term gain. **Long-term capital gain property**, such as stock held more than a year, counts at its full **fair market value**, so the appreciation is deducted without ever being taxed. Two kinds of gifts of such property count only at basis: tangible personal property, such as a painting, that the charity puts to a use unrelated to its exempt purpose, and property other than publicly traded stock given to a private nonoperating foundation.
 
 ```drawing
+id: FIG-REG-00243
 # What a gift of property counts for
 text: Four gifts of property. Inventory counts at its basis, or its value if that is lower. Stock held for over a year counts at its full value. A painting that the charity puts to an unrelated use counts at its basis. So does property for a private nonoperating foundation, unless it is publicly traded stock.
 slide: reg/11.6/property/2
@@ -383,6 +386,7 @@ What Berkshire itself deducts can differ, because it holds the shares through su
 Polar's three cases are three points on one line. Below \$65,000 of income, the full deduction creates a loss, so nothing limits it. At \$65,000 it no longer does, and the deduction drops to 65% of income. From \$100,000 on, the limit is at least as large as the full deduction, so it no longer matters.
 
 ```drawing
+id: FIG-REG-00244
 # The deduction drops where the loss ends
 text: A line of Polar's deduction by its income before the DRD. It is $65,000 while income is under $65,000, drops to $42,250 at $65,000, rises to $65,000 at $100,000 of income, and stays there. Polar's three cases are on it: a $65,000 deduction at $60,000 of income, $52,000 at $80,000, and $65,000 at $140,000.
 slide: reg/11.7/picture/2
@@ -431,6 +435,7 @@ The **holding period** test stops a corporation from buying stock just before a 
 > **Example:** Grizzly Inc. receives \$30,000 of dividends from a REIT and \$20,000 from a domestic manufacturer in which it has owned 3% of the stock for years. Only the manufacturer's dividend qualifies, so the DRD is 50% × \$20,000 = \$10,000. Had Grizzly bought the manufacturer's shares a week before the ex-dividend date and sold them a week after, that dividend would not qualify either.
 
 ```drawing
+id: FIG-REG-00245
 # Two weeks around the date is not enough
 text: A timeline of 91 days, from 45 days before the ex-dividend date to 45 days after it. If Grizzly buys a week before the date and sells a week after, it holds the shares for 2 weeks of the 91 days, and it needs more than 45 days.
 slide: reg/11.7/hold/2
@@ -574,6 +579,7 @@ At the end of 2025, Uber had both kinds: \$43 million of federal NOLs that begin
 > **Example:** Bear Co. has \$60,000 left from a 2015 NOL and a \$300,000 NOL from 2022. Its 2026 taxable income before the NOL deduction is \$260,000. It deducts the \$60,000 first, then 80% × (\$260,000 - \$60,000) = \$160,000 of the 2022 NOL, for a total of \$220,000. Taxable income is \$40,000, and \$140,000 of the 2022 NOL carries forward. Applying 80% to the whole \$260,000 would allow only \$208,000.
 
 ```drawing
+id: FIG-REG-00246
 # The 80% applies to what the older loss leaves
 text: Bear's income of $260,000 in three parts. The 2015 NOL takes off $60,000, in full. The 2022 NOL takes off $160,000, which is 80% of the other $200,000. The last $40,000 is taxed.
 slide: reg/11.8/piles/6
@@ -762,6 +768,7 @@ The limit is figured separately for each category of income, such as passive inc
 > **Example:** Panda Industries has worldwide taxable income of \$2,000,000, including \$500,000 of foreign-source general category income, on which it paid \$140,000 of foreign income tax. Its U.S. tax before credits is \$420,000. The limit is \$420,000 × \$500,000 ÷ \$2,000,000 = \$105,000, so Panda's credit is \$105,000, and the other \$35,000 carries back 1 year and forward 10.
 
 ```drawing
+id: FIG-REG-00247
 # The credit stops at the U.S. tax on the same income
 text: Two bars on one scale. Of Panda's U.S. tax of $420,000, $105,000 is on its foreign income, which is 25% of the total. Of the $140,000 of foreign tax that it paid, $105,000 is the credit, and $35,000 goes to other years.
 slide: reg/11.10/foreign/3
@@ -806,6 +813,7 @@ A **large corporation**, one with taxable income of \$1 million or more in any o
 For example, Grizzly Inc. had taxable income of \$1.3 million in 2024, so it is a large corporation for 2026. Its tax was \$200,000 for 2025 and will be \$280,000 for 2026. In April, it may pay a quarter of the lower amount, \$50,000. A quarter of the 2026 tax is \$70,000, so it has saved \$20,000, which it adds to the June payment.
 
 ```drawing
+id: FIG-REG-00248
 # What Grizzly saves in April, it pays in June
 text: Grizzly's four payments for 2026. April, $50,000. June, $90,000, which is $70,000 and the $20,000 it saved in April. September, $70,000. December, $70,000. Together they are $280,000.
 slide: reg/11.10/large/3

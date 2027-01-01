@@ -10,6 +10,7 @@ description: "Subsequent events: recognized (Type I) and nonrecognized (Type II)
 Financial statements describe the company at the balance sheet date, but they are not finished until weeks or months later. Things happen in that gap: a lawsuit settles, a customer goes bankrupt, a warehouse burns down. Some of these events tell us more about conditions that already existed at year-end, and some are entirely new. U.S. GAAP subsequent events rules (**ASC 855**) sort them into two types. The first type changes the numbers in the statements; the second is at most disclosed. FAR asks you to identify a subsequent event, classify it, and compute any adjustment or disclosure. This chapter covers the evaluation period, the two types with examples, and what happens when statements are reissued.
 
 ```drawing
+id: FIG-FAR-00261
 # Two questions about anything that happens after year-end
 text: Two questions, in order. Did it happen before the statements were issued, or available to be issued? If not, it is not a subsequent event. Did its cause exist at the balance sheet date? If not, it is Type II, nonrecognized, and at most disclosed. If so, it is Type I, recognized, and it changes the numbers.
 fork
@@ -36,6 +37,7 @@ Financial statements are **available to be issued** when they are complete in a 
 The two end dates can be weeks apart. Say that a company's statements for the year ended December 31 are complete and approved on February 20 and are issued on March 1. A fire on February 25 is a subsequent event if the company files with the SEC. For most other companies, the evaluation ended on February 20, and the fire is not one.
 
 ```drawing
+id: FIG-FAR-00262
 # The same fire is inside one window and outside the other
 text: A timeline from December 31 to March 1. An SEC filer evaluates events until its statements are issued on March 1, so a fire on February 25 is a subsequent event. Most other entities stop on February 20, when the statements are available to be issued, so for them the fire is not one.
 slide: far/13.5/window
@@ -227,6 +229,7 @@ Two customer bankruptcies after year-end can be treated differently. Ask **why**
 Take two ski shops that each owe Kodiak Corp. \$50,000 at December 31 and go bankrupt on January 20. One had lost money since the summer, so Kodiak adjusts its allowance at year-end. The other was doing well until a pipe burst in January and ruined its inventory, so Kodiak records nothing at year-end:
 
 ```drawing
+id: FIG-FAR-00263
 # Two bankruptcies on the same day, two different answers
 text: Two customers that go bankrupt on January 20. The first had lost money since the summer, so its problem existed at year-end, and Kodiak adjusts the allowance. At the second, a pipe burst in January, so nothing was wrong at year-end, and Kodiak only discloses it.
 slide: far/13.5/test/2
@@ -294,6 +297,7 @@ Pro forma data give effect to the event **as if it had occurred on the balance s
 On February 1, Year 2, Bear Co. issues \$5,000,000 of bonds for cash. At December 31, Year 1, Bear reported total liabilities of \$6,000,000 and cash of \$1,000,000. Bear's balance sheet still shows those amounts, because the bonds did not exist at year-end. If Bear judges the issue significant enough for pro forma data, it shows what the December 31, Year 1, balance sheet would have looked like had the bonds been issued that day: total liabilities of \$11,000,000 and cash of \$6,000,000.
 
 ```drawing
+id: FIG-FAR-00264
 # The bonds would almost double Bear's liabilities
 text: Two pairs of columns for December 31, Year 1, in millions of dollars. Cash is $1 million as reported and $6 million pro forma. Total liabilities are $6 million as reported and $11 million pro forma.
 slide: far/13.5/disclose/4
@@ -381,6 +385,7 @@ The asymmetry comes from the contingency rules themselves: reflecting a gain con
 Grizzly Inc. sued a competitor in Year 1 for infringing its patent. On February 10, Year 2, before Grizzly's Year 1 statements are issued, the competitor agrees to pay Grizzly \$300,000 to settle. Grizzly records no receivable and no gain at December 31, Year 1. It discloses the settlement in its Year 1 statements and recognizes the \$300,000 gain in Year 2. Had Grizzly been the defendant and agreed to pay \$300,000, it would have adjusted its Year 1 accrual.
 
 ```drawing
+id: FIG-FAR-00265
 # A loss goes back to Year 1, and a gain waits for Year 2
 text: A timeline of two years. The parties settle for $300,000 on February 10, Year 2. If Grizzly pays, the loss is in Year 1. If Grizzly is paid, Year 1 has only a note, and the gain is in Year 2.
 slide: far/13.5/trap/2
@@ -421,6 +426,7 @@ A dividend declared on or before the balance sheet date is a liability at that d
 Bear Co. has 200,000 shares outstanding. On December 12, Year 1, its board declares a dividend of \$0.40 a share, payable January 10, Year 2, so Bear reports \$80,000 of dividends payable at December 31, Year 1. On January 25, Year 2, before the statements are issued, the board declares another \$0.40 dividend. That \$80,000 is not a liability at December 31, Year 1; Bear discloses it.
 
 ```drawing
+id: FIG-FAR-00266
 # At year-end, Bear owes one of the two dividends
 text: A timeline from December of Year 1 to February of Year 2. The first dividend is declared on December 12 and paid on January 10, so it is an $80,000 liability at December 31. The second is declared on January 25, after year-end, so it is a liability only from that day.
 slide: far/13.5/dividends
@@ -494,6 +500,7 @@ In a **sale of shares**, the buyers bring in cash. That is new financing, a nonr
 The size of a sale does not change that. AMC Entertainment closed its books for 2020 on December 31. In January 2021, it sold 187 million new Class A shares for about \$597 million before fees. It had 173 million Class A shares outstanding at year-end, so it sold more than there had been. None of it is in the balance sheet for 2020. It is in a note called Subsequent Events ([Form 10-K for 2020](https://investor.amctheatres.com/sec-filings/all-sec-filings/content/0001411579-21-000006/0001411579-21-000006.pdf), Note 17).
 
 ```drawing
+id: FIG-FAR-00267
 # AMC sold more shares in a month than it had
 text: Two columns of AMC's Class A shares, in millions. It had 173 million outstanding at December 31, 2020, and it sold 187 million in January 2021.
 slide: far/13.6/shares/5
@@ -572,6 +579,7 @@ A short-term note is noncurrent at year-end if the company intends to refinance 
 Panda Industries makes bicycles and files with the SEC. Its year ends on December 31, and it issues its Year 1 statements on March 12, Year 2. The draft shows net income of \$990,000, current assets of \$1,665,000, and current liabilities of \$1,425,000. Panda had 225,000 shares outstanding all year and no preferred stock. Ignore income taxes.
 
 ```drawing
+id: FIG-FAR-00268
 # Ten events, and the day the statements are issued
 text: A timeline from December 31 to March 31. A bike shop fails on January 8, a store burns down on January 15, old bikes are sold on January 22, and a lawsuit is settled on January 30. A bill for repairs comes on February 3, the stock is split on February 10, new shares are sold on February 17, and a new loan replaces a note on February 24. The bank gives up a right on March 5, and the statements are issued on March 12. Another lawsuit is settled on March 31, after that.
 slide: far/13.6/plan/2
@@ -644,6 +652,7 @@ The notes about debt say what happened there too: the terms of the new loan, and
 The last lawsuit is the same kind of event as the first one. Only the date is different. It was settled after the statements were issued, so the extra \$15,000 is a change in estimate, a loss of Year 2. It is not an error, because \$20,000 was the best estimate that Panda could make with what it knew.
 
 ```drawing
+id: FIG-FAR-00269
 # The same kind of lawsuit, on two sides of one date
 text: A timeline from Year 1 to March 31, Year 2. The first rider is hurt in October and the lawsuit is settled on January 30, before the statements are issued on March 12, so the rest of the loss goes in Year 1. The second rider is hurt in November and the lawsuit is settled on March 31, after that date, so the rest of the loss goes in Year 2.
 timeline 0..10 pad=130
@@ -671,6 +680,7 @@ Here is what the events did to the draft:
 - **Current liabilities:** \$1,425,000 - \$250,000 of the note - \$400,000 of the loan + \$30,000 for the lawsuit - \$5,000 for the roof = \$800,000.
 
 ```drawing
+id: FIG-FAR-00270
 # Most of the fall in current liabilities is the two debts
 text: A bridge of current liabilities at December 31, Year 1. The draft has $1,425,000. The part of the note that was refinanced takes off $250,000, and the bank's loan takes off $400,000. The lawsuit adds $30,000, and the repairs take off $5,000. The final amount is $800,000.
 slide: far/13.6/result/3
@@ -718,6 +728,7 @@ Financial statements are sometimes **reissued** after they were first issued, fo
 Say that a company's statements for the year ended December 31 are issued on March 1 and reissued on September 1. The reissued statements still reflect the events through March 1, and they do not recognize what happened after it.
 
 ```drawing
+id: FIG-FAR-00271
 # Reissuing the statements does not open the window again
 text: A timeline. The year ends on December 31, the statements are issued on March 1, and they are issued again on September 1. Type I events from December 31 to March 1 are recognized. Events from March 1 to September 1 are not.
 slide: far/13.5/again

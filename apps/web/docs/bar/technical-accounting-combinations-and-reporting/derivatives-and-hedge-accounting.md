@@ -108,6 +108,7 @@ An **embedded derivative** is a feature inside a larger **host contract** that m
 3. A separate instrument with the same terms **would be a derivative**.
 
 ```mermaid
+%% FIG-BAR-00150
 graph TD
     A["Embedded feature<br/>in a host contract"] --> B{"Clearly and closely<br/>related to the host?"}
     B -->|Yes| NB["Do not bifurcate"]
@@ -389,6 +390,7 @@ The note's carrying amount is now \$982,000. In Year 2, Bear Co. will pay \$50,0
 The giveaway for a fair value hedge on the exam is that the **carrying amount of the hedged item is adjusted**, and both sides go to earnings in the same period.
 
 ```drawing
+id: FIG-BAR-00151
 # With the swap, a fixed 5% follows SOFR
 text: What Bear Co.'s hedged note costs. In Year 1, SOFR is 5%, and Bear pays $50,000 of interest on the note and nothing on the swap. In Year 2, SOFR is 6%, and Bear pays the same $50,000 and $10,000 on the swap, for $60,000, or 6%.
 columns h=400 $ stacked
@@ -567,6 +569,7 @@ Cr. Interest Expense[x] 20,000
 Polar Inc.'s interest cost is \$80,000, or 4%, in both years: it has locked in the fixed rate. Many textbooks shorten Year 2 by crediting the \$20,000 cash receipt directly to interest expense; the result is the same.
 
 ```drawing
+id: FIG-BAR-00152
 # With the swap, a variable rate stays at 4%
 text: What Polar Inc.'s hedged loan costs. In Year 1, SOFR is 4%, and interest is $80,000. In Year 2, SOFR is 5%, and interest is $100,000, but the swap brings in $20,000, so Polar's cost is $80,000 again.
 stack max=100000 Year 1, SOFR at 4%
@@ -637,6 +640,7 @@ Cr. Cost of Goods Sold[x] 60,000
 The copper in cost of goods sold, \$1,260,000 less the \$60,000 reclassified, comes to \$1,200,000, or \$4.00 a pound: the price Panda locked in. The other \$40,000 stays in AOCI until the rest of the products are sold.
 
 ```drawing
+id: FIG-BAR-00153
 # The gain waits until the copper is sold
 text: Panda Industries has a $100,000 gain on its forward contract. By the end of Year 2, it has sold the products that used 60% of the copper, so $60,000 lowers cost of goods sold. The other $40,000 waits in accumulated other comprehensive income.
 slide: bar/11.10/copper/3
@@ -711,6 +715,7 @@ When an option is designated as a hedge, the entity often excludes its time valu
 For example, on October 1, Year 1, Grizzly Inc. pays \$9,000 for a call option to buy 100,000 bushels of wheat at \$6.00 a bushel in March, Year 2, when wheat sells for \$6.00. With no intrinsic value yet, the whole \$9,000 is time value. At December 31, wheat sells for \$6.10, and the option is worth \$14,000: \$10,000 of intrinsic value (\$0.10 × 100,000) and \$4,000 of time value. If the option is not a hedge, Grizzly reports the \$5,000 increase as a gain in earnings.
 
 ```drawing
+id: FIG-BAR-00154
 # Wheat's rise added more than time took away
 text: The fair value of Grizzly Inc.'s call option. On October 1, wheat sells for $6.00, and the whole $9,000 is time value. On December 31, wheat sells for $6.10. Time value has fallen to $4,000, and intrinsic value has risen to $10,000, for $14,000.
 columns h=400 $ stacked

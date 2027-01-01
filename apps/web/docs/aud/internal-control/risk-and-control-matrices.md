@@ -174,6 +174,7 @@ The team walks through one purchase, one repair, and one sale, and fills in the 
 One control can answer several rows. The count goes in two directions. From the register to the machines, it finds one that is recorded and not there (rows 1 and 2, existence). From the machines to the register, it finds one that is there and not recorded (row 3, completeness).
 
 ```drawing
+id: FIG-AUD-00139
 # The count goes both ways
 text: The fixed asset register on the left and the machines on the right. From the register to the machines, the count asks whether each machine is there, which answers rows 1 and 2, for existence. From the machines to the register, it asks whether each one is on the register, which answers row 3, for completeness.
 slide: aud/6.14/count/2
@@ -282,6 +283,7 @@ Kodiak's controller points out one more control. **P6:** each month, an accounta
 It needs a row of its own: **row 7, the register and the ledger disagree** (completeness and accuracy). And that row matters more than it seems to. The count ties the machines to the register, but the balance sheet comes from the ledger. Without the reconciliation, a perfect count proves nothing about the number in the financial statements.
 
 ```drawing
+id: FIG-AUD-00140
 # From the machines to the balance sheet takes two controls
 text: The machines, the register, and the ledger in a row. The count ties the machines to the register, and the reconciliation ties the register to the ledger, where the balance sheet gets its number.
 slide: aud/6.14/seven/3
@@ -383,6 +385,7 @@ As covered in [Business Processes and Walkthroughs](./business-processes-and-wal
 Design and implementation come first. Under AICPA auditing standards (GAAS), there is little point in assessing the implementation of a control that is not designed effectively, and no benefit in testing a control that is not designed or implemented effectively.
 
 ```drawing
+id: FIG-AUD-00141
 # Ask about the design first
 text: Two questions in order. Would the control work if everybody followed it? If not, it is a design deficiency. Is somebody really using it? If not, it is not implemented. A yes to both means that it is effectively designed and implemented, and only then can a test of its operation help.
 slide: aud/6.8/first
@@ -585,6 +588,7 @@ AICPA auditing standards (GAAS) require the auditor to identify controls over si
 A design gap is a **deficiency in design**. A **deficiency in operation** is a properly designed control that does not operate as designed, or one performed by someone who lacks the authority or competence to perform it effectively.
 
 ```drawing
+id: FIG-AUD-00142
 # One gate is badly designed, and the other is not used
 text: Two gates. The first is locked, and there is a hole in the wall beside it: a deficiency in design, which stays however well people use the gate. The second is a good gate that nobody closes: a deficiency in operation.
 slide: aud/6.8/hook/2
@@ -660,6 +664,7 @@ Bear Co.'s process documentation says, in summary:
 7. **Month-end close.** A staff accountant reconciles the receivables subledger to the general ledger, and the controller reviews and signs it. Manual journal entries to revenue need the controller's approval in the ERP. The revenue disaggregation note comes from the ERP's sales-by-product-line report.
 
 ```mermaid
+%% FIG-AUD-00143
 flowchart TD
     A[/Customer<br/>purchase order/] --> B[Clerk enters<br/>sales order]
     M[(Price and<br/>customer master)] --> B
@@ -715,6 +720,7 @@ Segregation of duties separates authorization, recordkeeping, and custody of ass
 On November 12, Year 2, a senior on the engagement team walked one October sale through the process with the people who perform each step: an order from **Sun Bear Sporting**, a customer for seven years, in the "Established" credit class.
 
 ```drawing
+id: FIG-AUD-00144
 # Sun Bear ordered 200 bags, and was billed for the 190 that shipped
 text: Four papers for one order. The order of October 5 is for 120 tents and 200 sleeping bags, $35,000. The shipment of October 8 has 120 tents and 190 bags. The invoice of October 8 bills those for $34,360, and the payment of November 6 is for $34,360.
 slide: aud/6.7/cash/3
@@ -868,6 +874,7 @@ A subledger-to-ledger reconciliation compares two records of the same balance, s
 **C2: credit check, a design gap.** The check works as configured, so it is implemented, but implementing a deficient design does not help. It covers only New-class customers, 6.4% of sales; even operating perfectly, it leaves 93.6% of sales unchecked, as the walkthrough order showed by going \$13,400 over its limit without a hold. The monthly look at the aging is no substitute: it comes after the goods ship and does not compare balances with limits. Sales to customers who cannot pay affect the **valuation** of receivables and the allowance (and, since GAAP revenue recognition rules require collection to be probable for a contract to exist, can raise occurrence questions). For the data, the credit limits in the master file go unused for most customers, so no one knows who is over the limit. Response: control risk at the maximum for valuation; at year-end, compare every customer's balance with its limit using data analytics (after agreeing the limits to the credit manager's approvals, because of C3), examine cash received after year-end from over-limit and past-due customers, and expand the work on the [allowance](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#the-allowance-for-credit-losses).
 
 ```drawing
+id: FIG-AUD-00145
 # The credit check sees 6.4% of sales
 text: Sales for January through October were $66,000,000. Only the $4,250,000 to new customers went through the credit check. The other $61,750,000, to established customers, did not.
 slide: aud/6.7/credit/2
@@ -882,6 +889,7 @@ stack max=66 Established customers
 **C3: customer records and credit memos, a design gap.** The clerks' role combines recording transactions (orders and credits) with control over the data that authorizes them (credit limits) and over where each customer's statement goes (billing addresses), and no one reviews the change log. That breaks the separation of authorization and recordkeeping ([Segregation of Duties](./coso-framework.md#segregation-of-duties)). Small credits are approved by no one: 92.3% of credit memos by count and 68.1% by amount, \$842,300 so far, more than twice materiality. A clerk could raise a limit to push through an order the credit manager would refuse, or give a cooperating customer a stream of small credits and change its billing address so its statements never show them. The role works as designed, so it is implemented; the design is the problem. It affects the occurrence and accuracy of credit memos (and so of net revenue) and the valuation of receivables, with a fraud risk on top, and it makes the customer master file (which feeds the credit check, customer statements, and the auditor's own confirmations) unreliable as a record of what was authorized. Response: control risk at the maximum; analyze all credit memos by clerk, customer, and amount, looking for clusters just under \$2,500 and credits after year-end; vouch a sample to return receipts and dispute files; review the change log for address or limit changes followed by credits; and verify [confirmation](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#confirming-receivables) addresses independently of the master file.
 
 ```drawing
+id: FIG-AUD-00146
 # The credits that nobody approved are more than twice materiality
 text: Credit memos from January through October came to $1,236,000. The sales manager approved 88 of them, for $393,700. Nobody approved the other 1,052, for $842,300. Overall materiality is $400,000.
 slide: aud/6.8/bad/2
@@ -897,6 +905,7 @@ stack max=1236000 Overall materiality
 **C5: unbilled shipments review, an implementation failure.** The design is sound: a daily comparison of every WMS shipment with the ERP's invoices, reviewed by someone outside the warehouse, with every item cleared, would catch shipments lost in the interface (provided the report itself is complete and accurate, which the team would test before relying on it). But it has not been placed in operation since August 21, and 46 shipments totaling \$212,450, 53.1% of materiality, are unbilled, 31 of them (\$148,900) for more than 30 days. This deficiency in operation affects the **completeness** and **cutoff** of revenue and receivables, and the monthly reconciliation (C6) cannot catch it, because an unbilled sale is in neither the subledger nor the ledger. The potential misstatement is larger than what was found: Bear Co. ships about \$304,000 on an average weekday (76% of materiality), so an interface failure in late December could understate revenue materially. Response: ask management to bill the 46 shipments and assign the review; at year-end, match the full year's WMS shipments to ERP invoices with data analytics (after testing the completeness of the WMS data), expand [cutoff](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#cutoff) testing, and accumulate any shipments still unbilled as misstatements. Even if the review resumes in November, it cannot be relied on for the year.
 
 ```drawing
+id: FIG-AUD-00147
 # Nobody has read the report since August 21
 text: A timeline of the report on shipments with no invoice. It was last initialed on August 21, the day the old billing supervisor left, and it still goes to an address that nobody reads. The new supervisor, who started on September 14, did not know about it. By the walkthrough on November 12, 46 shipments for $212,450 were not billed.
 slide: aud/6.7/report/3
@@ -1002,6 +1011,7 @@ The response to C3 is to analyze the credit memos, and the team starts with the 
 Small returns are common and large ones are rare, so the team would expect each group to be smaller than the one before. The first four are. The last is not: 120 credit memos sit just under the \$2,500 limit. They average \$2,400 and total \$288,000, which is 72% of materiality.
 
 ```drawing
+id: FIG-AUD-00148
 # 120 credits sit just under the limit
 text: The number of credit memos that nobody approved, January through October, by size. There are 480 of $500 or less, 300 from there to $1,000, 110 from there to $1,500, 42 from there to $2,000, and then 120 from there to $2,500, the limit for a credit with no approval.
 slide: aud/6.15/credits/2
@@ -1067,6 +1077,7 @@ Small refunds are common and large ones are rare, so each group should be smalle
 Severity depends on what could get past a control, not only on what did ([Evaluating Severity](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#evaluating-severity)). C5 is the clearest example. The 46 unbilled shipments come to \$212,450, or 53.1% of materiality, and it would be easy to call that immaterial and stop. But Bear Co. ships about \$304,000 on an average weekday. If the nightly interface failed on just two nights late in December, \$608,000 of sales would be missing, 152% of materiality, and nobody would be reading the report that shows it.
 
 ```drawing
+id: FIG-AUD-00149
 # Judge what could get past a control, not only what did
 text: Three amounts. The 46 shipments that were found unbilled came to $212,450. Overall materiality is $400,000. If the interface failed on two nights late in December, $608,000 of sales would be missing.
 slide: aud/6.15/report/3

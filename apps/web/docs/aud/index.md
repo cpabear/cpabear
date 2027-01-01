@@ -38,6 +38,7 @@ The AICPA blueprint divides AUD's content into four areas:
 Taken at the middle of each range, assessing risk and gathering evidence are about two thirds of the exam:
 
 ```drawing
+id: FIG-AUD-00001
 # Risk and evidence are about two thirds of AUD
 text: A bar of the four areas of AUD, each at the middle of its range in the 2027 blueprint. Ethics is 20%, risk 30%, evidence 35%, and reporting 15%, so risk and evidence together are 65%.
 slide: aud/0.1/areas/3
@@ -86,6 +87,7 @@ For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027
 The pages follow the order of an actual engagement, which is also the order of the blueprint.
 
 ```drawing
+id: FIG-AUD-00002
 # The chapters follow one audit, from start to finish
 text: Five stops in order. Ethics asks whether the auditor may take the client. Risk asks where the statements could be wrong. Evidence finds out whether they are. The report tells the readers. Reviews, attestation, and government audits come last.
 slide: aud/0.1/order

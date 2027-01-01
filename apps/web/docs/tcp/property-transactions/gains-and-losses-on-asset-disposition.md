@@ -226,6 +226,7 @@ Without a limit, a taxpayer could sell loss assets in one year for ordinary loss
 > Nonrecaptured losses from Years 1 through 5: \$30,000 + \$10,000 - \$15,000 = **\$25,000**. Of the \$50,000 net §1231 gain in Year 6, **\$25,000** is ordinary income and **\$25,000** is long-term capital gain.
 
 ```drawing
+id: FIG-TCP-00132
 # Old losses turn half of the gain ordinary
 text: Bear Co.'s net Section 1231 losses in Years 1 and 2 come to $40,000. Year 4's $15,000 gain already recaptured $15,000 of them, and $25,000 is left. Of the $50,000 gain in Year 6, $25,000 is therefore ordinary income and $25,000 is long-term capital gain.
 stack max=50000 Losses of Years 1 and 2: $40,000
@@ -344,6 +345,7 @@ Any gain **above** total depreciation is §1231 gain and joins the §1231 nettin
 > | \$140,000 | \$65,000 | \$45,000 (limited to depreciation) | \$20,000 |
 
 ```drawing
+id: FIG-TCP-00133
 # Only the gain above cost keeps its good rate
 text: Two sales of Polar Inc.'s equipment, which cost $120,000 and has a basis of $75,000. Sold for $100,000, the $25,000 gain is all ordinary income. Sold for $140,000, the $65,000 gain is $45,000 of ordinary income, equal to the depreciation, and $20,000 of Section 1231 gain, the part of the price above cost.
 columns h=520 $ stacked
@@ -624,6 +626,7 @@ Unrecaptured §1250 gain is **still §1231 gain**. It enters the §1231 netting 
 > All \$350,000 is §1231 gain. If Riley has no other §1231 transactions and no prior §1231 losses, \$250,000 is taxed at up to 25% and \$100,000 at the regular capital gain rates. If Grizzly Inc., a C corporation, had sold the same building, §291 would make 20% × \$250,000 = \$50,000 ordinary income, and the other \$300,000 would be §1231 gain.
 
 ```drawing
+id: FIG-TCP-00134
 # Who sells the building decides the tax
 text: The same $350,000 gain on a building with $250,000 of straight-line depreciation. If Riley, an individual, sells it, $250,000 is taxed at up to 25% and $100,000 at 0%, 15%, or 20%. If Grizzly Inc., a C corporation, sells it, $50,000 is ordinary income and $300,000 is Section 1231 gain.
 stack max=350000 Riley sells it
@@ -731,6 +734,7 @@ When a taxpayer sells business property during the year, characterize the result
 > The prior \$20,000 of §1231 losses is now fully recaptured, so none carries into future lookback years.
 
 ```drawing
+id: FIG-TCP-00135
 # Two steps shrink Dana's capital gain
 text: Dana's net Section 1231 gain, step by step. The building's gain is $225,000. The land's loss takes away $30,000, and the lookback for old losses turns $20,000 into ordinary income. That leaves $175,000 of long-term capital gain.
 bridge h=420 $
@@ -801,6 +805,7 @@ These amounts are fixed in the statute. Any loss above the annual limit is a cap
 If Sam and Priya, who file jointly, had invested \$40,000 each in §1244 stock that became worthless, their entire \$80,000 loss would be ordinary, because it is within the \$100,000 joint limit.
 
 ```drawing
+id: FIG-TCP-00136
 # The limit cuts off Alex's loss, not Sam and Priya's
 text: Two losses on Section 1244 stock. Alex, who is single, loses $65,000: $50,000 is an ordinary loss, and $15,000 is a capital loss. Sam and Priya, who file jointly, lose $80,000, and all of it is ordinary, because their limit is $100,000.
 stack max=80000 Alex, single, loses $65,000
@@ -898,6 +903,7 @@ The excluded gain on the newer stock is not an AMT preference. When a partial ex
 > **Example:** Casey buys newly issued QSBS from Grizzly Inc., a manufacturer, in September 2025 for \$1,000,000 and sells it in October 2029, more than 4 years but less than 5 years later, for \$5,000,000. The \$4,000,000 gain is well under the per-issuer cap. Of the gain, 75% (\$3,000,000) is excluded, and the remaining \$1,000,000 is taxed at a maximum 28%. Had Casey held the stock for at least 5 years, the entire gain would have been excluded.
 
 ```drawing
+id: FIG-TCP-00137
 # Each year past the third frees more of the gain
 text: The share of gain excluded on small business stock acquired after July 4, 2025. Held at least 3 years, 50%. Held at least 4 years, 75%, as Casey did, so $3,000,000 of the $4,000,000 gain is excluded. Held 5 years or more, 100%.
 columns h=420 max=100 lines=2
@@ -1103,6 +1109,7 @@ All §1245 and §1250 recapture is recognized **in the year of sale**, even if n
 > | **Total** | **\$300,000** | **\$80,000** (after rounding) | **\$120,000** | **\$200,000** |
 
 ```drawing
+id: FIG-TCP-00138
 # All of the recapture is taxed in Year 1
 text: Quinn's gain by year on an installment sale with three payments of $100,000. The $120,000 of depreciation recapture is all taxed in Year 1. The other $80,000 is spread evenly, about $26,667 in each of Years 1, 2, and 3.
 columns h=460 $ stacked

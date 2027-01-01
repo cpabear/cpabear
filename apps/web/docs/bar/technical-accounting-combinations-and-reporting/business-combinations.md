@@ -33,6 +33,7 @@ ASC 805 applies only when the acquired set of assets and activities is a **busin
 The analysis starts with a required **screen test**. If **substantially all** of the fair value of the gross assets acquired is concentrated in a **single identifiable asset or a group of similar identifiable assets** (one building, or a portfolio of similar leases), the set is not a business. If the screen is not met, the set is a business only if it includes, at a minimum, an **input and a substantive process** that together significantly contribute to the ability to create outputs.
 
 ```mermaid
+%% FIG-BAR-00127
 graph TD
     A["Apply the<br/>screen test"] -->|"Substantially all FV<br/>in one asset or group"| B["Asset acquisition<br/>not ASC 805"]
     A -->|"FV not<br/>concentrated"| C["Evaluate whether a<br/>business was acquired"]
@@ -375,6 +376,7 @@ Cr. Cash[a] 45,000
 ```
 
 ```drawing
+id: FIG-BAR-00128
 # The investment bank's fee is not part of the price
 text: What Bear Co. pays for Cub Entertainment comes to $1,180,000: $500,000 of cash, $600,000 of shares, and an earn-out worth $80,000. The investment bank's $45,000 fee is not part of it and is expensed.
 stack max=1180000 What Bear pays for Cub: $1,180,000
@@ -557,6 +559,7 @@ Cr. Gain on Bargain Purchase[g] 60,000
 ```
 
 ```drawing
+id: FIG-BAR-00129
 # The seller's hurry is Bear's $60,000 gain
 text: Sloth Security's identifiable net assets are worth $460,000. Bear Co. pays $400,000 for them, so the other $60,000 is a bargain purchase gain.
 stack max=460000 Sloth's net assets: $460,000
@@ -685,6 +688,7 @@ Cr. Noncontrolling Interest[e] 220,000
 The trap is to plug the old interest in at its \$260,000 carrying amount. That would understate goodwill by \$70,000 and leave out the gain.
 
 ```drawing
+id: FIG-BAR-00130
 # The old 30% counts at today's $330,000
 text: Two bars of $1,110,000. The first is all of Sun Bear Sporting at fair value: $560,000 for the new 50%, $330,000 for the old 30%, which was carried at $260,000, and $220,000 for the 20% that others own. The second is what that buys: $950,000 of identifiable net assets and $160,000 of goodwill.
 stack max=1110000 All of Sun Bear: $1,110,000
@@ -767,6 +771,7 @@ Cr. Cash[a] 75,000
 ```
 
 ```drawing
+id: FIG-BAR-00131
 # The earn-out grows, and goodwill stays at $40,000
 text: Bear Co.'s earn-out liability as a running total. It starts at $50,000 at the acquisition. A loss of $15,000 in Year 1 and a loss of $10,000 in Year 2 bring it to the $75,000 that Bear pays. Goodwill stays at $40,000 throughout.
 bridge h=400 $
@@ -965,6 +970,7 @@ Cr. Contingent Consideration Liability[l] 12,000
 ```
 
 ```drawing
+id: FIG-BAR-00132
 # Only news about April 1 changes goodwill
 text: Bear Co.'s goodwill in Polar Inc. over the measurement period, which lasts at most a year. At the acquisition on April 1, it is $290,000. On August 15, a new appraisal of what the property was worth on April 1 lowers it to $250,000. On December 31, the earn-out rises by $12,000 because of what happened later, so that is a loss, and goodwill stays at $250,000.
 timeline 0..12

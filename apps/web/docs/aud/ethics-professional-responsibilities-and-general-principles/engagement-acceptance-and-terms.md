@@ -30,6 +30,7 @@ Second, **management must acknowledge and understand its responsibilities**:
 Management also agrees to provide written representations at the end of the audit confirming these responsibilities. If a precondition is missing, the auditor should not accept the engagement unless law or regulation requires it. Likewise, if management imposes a limitation on the scope of the work so severe that the auditor expects to disclaim an opinion, the auditor should decline, unless law or regulation requires the audit.
 
 ```drawing
+id: FIG-AUD-00037
 # One no is enough to decline, unless the law requires the audit
 text: Three questions before accepting an audit, in order. Is the framework acceptable? Does management accept all of its responsibilities? Will management allow enough work for an opinion? A no to any of them means that the firm declines, unless law or regulation requires the audit. With three yes answers, the firm goes on to judge the client.
 slide: aud/3.1/koala/2
@@ -85,6 +86,7 @@ AICPA auditing standards point the auditor to several factors: the **nature of t
 For general purpose financial statements, the frameworks established by recognized standard setters, the FASB, the GASB, the FASAB, and the IASB, are presumed acceptable for the kinds of entities they were written for. The GASB's standards fit a county, not a privately held manufacturer. A **special purpose framework**, such as the cash basis, the tax basis, a regulatory basis, or a contractual basis, can also be acceptable when it suits the purpose of the statements and the needs of their intended users. When the statements use one, GAAS adds specific requirements for special purpose frameworks, starting with an understanding of the purpose of the statements, their intended users, and the steps management took to decide that the framework is acceptable.
 
 ```drawing
+id: FIG-AUD-00038
 # Each recognized framework has its own kind of entity
 text: Three kinds of entities and the frameworks presumed acceptable for their general purpose statements. For a business, U.S. GAAP from the FASB or IFRS from the IASB. For a state or a county, the GASB's standards. For a federal agency, the FASAB's standards.
 slide: aud/3.1/fit/2
@@ -149,6 +151,7 @@ AICPA auditing standards explicitly require inquiries about fraud and noncomplia
 The predecessor should respond promptly and fully unless unusual circumstances, such as pending litigation, prevent it; if the response is limited, the predecessor should say so. If management refuses to let the predecessor respond, or limits the response, the successor should ask why and weigh that refusal heavily in deciding whether to accept the engagement. Issuer audits follow the same sequence under PCAOB standards, which also require the successor to make these inquiries before accepting the engagement.
 
 ```drawing
+id: FIG-AUD-00039
 # The call comes before acceptance, and the workpapers after
 text: Four steps in order. First, the client allows the predecessor to answer. Second, the successor asks the predecessor. Third, the firm accepts or declines. Those three are required before acceptance. Fourth, after acceptance, the successor may review the predecessor's workpapers, which is optional.
 slide: aud/3.1/papers
@@ -319,6 +322,7 @@ For a continuing client, the auditor does not have to issue a new engagement let
 Issuer audits work differently. Under PCAOB standards, the auditor establishes the terms of the engagement with the **audit committee**, records them in an engagement letter, and provides the letter to the audit committee **every year**. If someone other than the audit committee (such as an officer in management) signs the engagement letter on the company's behalf, the auditor must determine that the audit committee has **acknowledged and agreed to** the terms.
 
 ```drawing
+id: FIG-AUD-00040
 # A private client's letter lasts until something changes
 text: Two rows for six years. Under the AICPA's standards, Grizzly Industries, a private company, gets an engagement letter in Year 1, a reminder of the terms in Years 2 to 5, and a revised letter in Year 6, when it doubles in size. Under the PCAOB's, an issuer's audit committee gets a letter in each of the six years.
 slide: aud/3.2/again
@@ -390,6 +394,7 @@ A change is not justified when it is an attempt to avoid an unfavorable result, 
 If the auditor agrees to a justified change, the auditor and management agree on the new terms in writing. The report for the new engagement should **not mention** the original engagement, any procedures performed under it, or any scope limitation that led to the change. If the auditor does not agree and management will not let the original engagement continue, the auditor should withdraw where law or regulation permits, communicate the circumstances to those charged with governance, and consider whether there is any obligation to report them to others.
 
 ```drawing
+id: FIG-AUD-00041
 # What happens after a client asks for less than an audit
 text: Two questions. Is there a reasonable justification for the change? If yes, both sides agree on new terms in writing. If not, will management let the audit go on? If yes, the auditor finishes the audit. If not, the auditor withdraws where the law permits, tells those charged with governance, and considers whether to report to others.
 slide: aud/3.2/deal/3
@@ -443,6 +448,7 @@ An auditor may change an audit to a lower level of service when there is reasona
 The rule that the new report does not mention procedures performed under the original engagement has one exception. When an audit is changed to an **agreed-upon procedures** engagement, the report lists the procedures performed and the findings, because that is what an agreed-upon procedures report is. So if work the auditor did before the change, such as confirming receivables, is among the procedures the engaging party agrees to, the report describes that procedure and its findings like any other. The report still does not refer to the original audit engagement or describe the work as audit procedures, and it expresses no opinion.
 
 ```drawing
+id: FIG-AUD-00042
 # Only one of the two new reports lists the work already done
 text: Two reports after a change from an audit. A review report does not mention the audit, the procedures performed, or a scope limitation. An agreed-upon procedures report lists each agreed procedure and its findings, even one performed before the change, but it does not mention the audit and gives no opinion.
 slide: aud/3.2/deal/2

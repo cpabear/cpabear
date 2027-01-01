@@ -12,6 +12,7 @@ GAAP statements give a standardized view of an entity's results, but they do not
 Two kinds of measures fill those gaps. **Non-GAAP financial measures** adjust GAAP numbers to show recurring operating performance or cash generation. **Non-financial measures** track customers, employees, and operations directly. The BAR section (Area I, Group A, Topic 2 of the blueprint) expects you to identify and interpret both, assemble them into a balanced scorecard, use them for benchmarking, and know their limits. This chapter covers non-GAAP measures and the SEC rules that govern them first, then non-financial measures, the balanced scorecard, benchmarking, and finally the limitations of non-GAAP measures.
 
 ```mermaid
+%% FIG-BAR-00007
 graph LR
     A["Entity Performance"] --> B["GAAP Measures"]
     A --> C["Non-GAAP Measures"]
@@ -57,6 +58,7 @@ $$
 | **EBITDA** | **\$390,000** |
 
 ```drawing
+id: FIG-BAR-00008
 # EBITDA is net income with the add-backs on top
 text: Bear Co.'s EBITDA of $390,000 in its parts: $240,000 of net income, $30,000 of interest, $60,000 of income tax, and $60,000 of depreciation and amortization.
 slide: bar/1.6/up
@@ -157,6 +159,7 @@ $$
 If Bear Co. holds \$195,000 of cash against its \$1,170,000 of debt, its net debt is \$975,000 and its net leverage is \$975,000 ÷ \$390,000 = 2.5x, compared with 3.0x on total debt. The more cash a company holds, the further apart the two ratios are, so when comparing companies, check which one each reports. Net leverage also moves with cash: paying a dividend raises net debt even though nothing new was borrowed.
 
 ```drawing
+id: FIG-BAR-00009
 # Counting its cash, Bear owes 2.5 times EBITDA
 text: Bear Co.'s debt measured in blocks of $390,000, its EBITDA for a year. The total debt of $1,170,000 is 3.0 of them. After $195,000 of cash, the net debt of $975,000 is 2.5 of them.
 stack max=1170000 Total debt: $1,170,000, or 3.0 times EBITDA
@@ -303,6 +306,7 @@ Each company defines which stores are comparable, and the definition matters as 
 Strictly, same-store sales is not a non-GAAP financial measure under the SEC's definition when the underlying sales are measured under GAAP. That definition leaves out measures calculated only from GAAP amounts and operating data, such as same-store sales and sales per square foot, so the SEC treats them as operating metrics or key performance indicators. Analysts use them alongside the non-GAAP measures above.
 
 ```drawing
+id: FIG-BAR-00010
 # Most of Polar's growth came from new stores
 text: Polar Inc.'s sales rose from $10.0 million last year to $12.0 million this year. The stores open in both years sold $10.5 million, only 5% more. The other $1.5 million came from new stores.
 stack max=12 Last year
@@ -583,6 +587,7 @@ $$
 Grizzly Industries made 50,000 units in Q1 with 25,000 labor hours and 100,000 pounds of material. In Q2 a new cutting machine let it make another 50,000 units with only 20,000 hours, but the machine wastes more material, so it used 110,000 pounds. At Q2 prices of \$20 an hour and \$4 a pound, Q1's inputs cost \$500,000 + \$400,000 = \$900,000 and Q2's cost \$400,000 + \$440,000 = \$840,000. Labor productivity rose 25%, from 2.0 to 2.5 units per hour, but TFP rose only about 7%, from 55.6 to 59.5 units per \$1,000 of input. For simplicity, the example counts only labor and material; a full measure would also count the cost of the machine itself.
 
 ```drawing
+id: FIG-BAR-00011
 # The machine saved labor but used more material
 text: What Grizzly Industries used to make 50,000 units, at the same prices. In the first quarter, $500,000 of labor and $400,000 of material. In the second, with the new machine, $400,000 of labor and $440,000 of material, so the total fell only from $900,000 to $840,000.
 columns h=400 $
@@ -713,6 +718,7 @@ Panda beat its financial target but missed every other one: retention fell short
 The scorecard is most useful when the measures are linked in a cause-and-effect chain, running from learning and growth, through internal processes and customers, to financial results. For a security monitoring company such as Sloth Security, the chain might look like this:
 
 ```mermaid
+%% FIG-BAR-00012
 flowchart TD
     L["Increase training hours per technician"] --> I["Reduce average ticket response time"]
     I --> C["Improve customer retention rate"]
@@ -815,6 +821,7 @@ $$
 Suppose Bear Co. owns its stores and reports EBITDA of \$500,000 on revenue of \$2,000,000, a 25% margin. Polar Inc. has the same revenue but rents its stores under operating leases costing \$120,000 a year, and reports EBITDA of \$380,000, a 19% margin. Bear seems to outperform by 6 percentage points. On an EBITDAR basis the two match: Polar's EBITDAR is \$500,000, a 25% margin, and Bear's equals its EBITDA because it pays no rent. The gap was lease accounting, not performance.
 
 ```drawing
+id: FIG-BAR-00013
 # Rent explains the whole gap
 text: EBITDA of two retailers with $2,000,000 of revenue each. Bear Co., which owns its stores, reports $500,000. Polar Inc., which rents them, reports $380,000 after $120,000 of rent. With the rent added back, Polar has $500,000 too.
 columns h=400 $ stacked

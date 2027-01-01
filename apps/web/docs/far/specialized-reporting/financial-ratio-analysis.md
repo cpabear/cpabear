@@ -44,6 +44,7 @@ Bear Co. has \$1.60 of current assets for every \$1.00 of current liabilities.
 A transaction that changes current assets and current liabilities by the same amount leaves **working capital** (current assets minus current liabilities) unchanged, but it does move the ratio. Paying a current liability with cash raises a current ratio that is above 1.0 and lowers one that is below 1.0; borrowing short-term cash does the reverse. If Bear Co. pays \$60,000 of its accounts payable, its current ratio rises to \$420,000 ÷ \$240,000 = 1.75, while its working capital stays at \$180,000.
 
 ```drawing
+id: FIG-FAR-00351
 # The same $60,000 is a bigger part of the smaller bar
 text: Two bars for Bear Co. Paying $60,000 takes current assets from $480,000 to $420,000 and current liabilities from $300,000 to $240,000. Liabilities shrink by a larger share, so the current ratio goes from 1.60 to 1.75.
 slide: far/16.6/push/2
@@ -186,6 +187,7 @@ $$
 Polar Co. could pay 35% of its current liabilities from cash and securities on hand, compared with 75% once receivables are counted. The gap shows how much Polar's liquidity depends on collecting from its customers.
 
 ```drawing
+id: FIG-FAR-00352
 # More than half of Polar's quick assets are still owed by customers
 text: A bar of Polar's $200,000 of current liabilities. Cash and securities of $70,000 cover 35% of it, which is the cash ratio. Receivables of $80,000 bring the cover to 75%, which is the quick ratio. The other $50,000 is not covered.
 slide: far/16.6/liquid/4
@@ -322,6 +324,7 @@ Signet Jewelers, which owns Kay, Zales, and Jared, takes about 172 days ([Form 1
 Food cannot wait, and diamonds can:
 
 ```drawing
+id: FIG-FAR-00353
 # A good number of days depends on the business
 text: Two pictures. Costco, with its shelves of food, holds its goods for about 26 days. Signet, with its cases of jewelry, holds its goods for about 172 days.
 slide: far/16.6/hook/3
@@ -365,6 +368,7 @@ $$
 $$
 
 ```drawing
+id: FIG-FAR-00354
 # Kodiak's cash is gone for 72.5 days
 text: A timeline. Kodiak buys goods on day 0, pays its supplier on day 47.5, sells the goods on day 90, and collects from the customer on day 120. Its cash is gone from day 47.5 to day 120, which is 72.5 days.
 slide: far/16.6/cycle/2
@@ -622,6 +626,7 @@ $$
 An equity multiplier of 2.50 means the company holds \$2.50 of assets for every \$1.00 of equity. Debt finances the other \$1.50. Because total assets equal total liabilities plus total equity, the equity multiplier is 1 plus the debt-to-equity ratio whenever both are computed from the same balances, whether averages or year-end amounts: 1 + 1.50 = 2.50 for Cub Entertainment.
 
 ```drawing
+id: FIG-FAR-00355
 # Three ratios describe the same split of Cub's assets
 text: A bar of Cub Entertainment's $1,000,000 of assets, with $600,000 financed by liabilities and $400,000 by equity. Debt-to-assets is 0.60, debt-to-equity is 1.50, and the equity multiplier is 2.50.
 slide: far/16.7/owe/3
@@ -742,6 +747,7 @@ $$
 The two margins stop at different places on the way down the income statement:
 
 ```drawing
+id: FIG-FAR-00356
 # Where each dollar of Bear's sales goes
 text: A bar of one dollar of Bear Co.'s sales. The goods cost 60 cents, other expenses take 30 cents, and 10 cents is net income. The gross margin is the last two parts, 40%, and the net margin is the last part, 10%.
 slide: far/16.7/margin/4
@@ -898,6 +904,7 @@ The result matches the direct ROE calculation above (\$90,000 ÷ \$300,000 = 30%
 Say that the purchase adds \$100,000 to average debt and takes \$100,000 from average equity, still ignoring the added interest. The multiplier becomes \$600,000 ÷ \$200,000 = 3.00, and ROE becomes 10.0% × 1.50 × 3.00 = 45.0%:
 
 ```drawing
+id: FIG-FAR-00357
 # Polar earns the same $90,000 on less equity
 text: Two bars of Polar's $600,000 of average assets. Before the purchase, debt finances $300,000 and equity $300,000, and return on equity is 30%. After it, debt finances $400,000 and equity $200,000, and return on equity is 45%, ignoring the interest on the new debt.
 slide: far/16.7/dupont/4
@@ -1114,6 +1121,7 @@ $$
 This agrees with the other two ratios: a 30% payout ratio divided by a P/E of 15.0 is 2.0%.
 
 ```drawing
+id: FIG-FAR-00358
 # Payout compares the dividend with earnings, and yield with the price
 text: A bar of Grizzly's $4.00 of earnings per share, split into $1.20 of dividends and $2.80 that it kept. The payout ratio is $1.20 divided by $4.00, or 30%. The dividend yield is $1.20 divided by the price of $60, or 2.0%.
 slide: far/16.7/market/2
@@ -1153,6 +1161,7 @@ The classification still matters for the income statement, and so for EBITDA. A 
 **Example (Panda Industries):** Panda has total assets of \$1,000,000 and total liabilities of \$600,000, a debt-to-assets ratio of 0.60. It leases offices for five years at \$50,000 a year, and the right-of-use asset and lease liability are each \$200,000. After the lease, the ratio is \$800,000 ÷ \$1,200,000 = 0.67. If the lease is an operating lease, its \$50,000 annual lease cost reduces Panda's EBITDA by \$50,000; if it is a finance lease, its amortization of \$40,000 a year and its interest leave EBITDA unchanged.
 
 ```drawing
+id: FIG-FAR-00359
 # The lease adds assets and debt, but no equity
 text: Two bars of Panda's total assets. Before the lease, liabilities finance $600,000 of $1,000,000, a debt-to-assets ratio of 0.60. After it, liabilities and the lease finance $800,000 of $1,200,000, a ratio of 0.67. Equity stays at $400,000.
 slide: far/16.7/leases/2
@@ -1362,6 +1371,7 @@ Panda Industries compared its quarterly budget with actual results:
 COGS came in \$20,000 below plan, a favorable variance. The \$25,000 revenue shortfall and the \$10,000 operating expense overrun more than offset it, producing a \$15,000 unfavorable variance in operating income.
 
 ```drawing
+id: FIG-FAR-00360
 # From Panda's budget to its actual income
 text: A running total of Panda's operating income. The budget is $80,000. Sales take away $25,000, cost of goods sold gives back $20,000, and operating expenses take away $10,000. The actual result is $65,000.
 slide: far/16.8/bridge

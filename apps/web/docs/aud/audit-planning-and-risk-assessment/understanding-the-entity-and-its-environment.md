@@ -89,6 +89,7 @@ The blueprint expects candidates to understand a few basic economic ideas and to
 Suppose that campers buy 10,000 tents a year at \$200 each, and then fewer people go camping:
 
 ```drawing
+id: FIG-AUD-00071
 # Demand falls, and so do the price and the quantity
 text: A supply line rises and a demand line falls, and they cross at $200 and 10,000 tents. When demand falls, the demand line shifts left, and the new crossing is at $190 and 9,000 tents.
 slide: aud/4.2/shift
@@ -119,6 +120,7 @@ Demand is **elastic** when the absolute value is greater than 1 (buyers respond 
 Suppose that demand for tents has an elasticity of 2, and that Bear Co. sold 10,000 of them at \$200 last year. Its management forecasts the same number at \$220:
 
 ```drawing
+id: FIG-AUD-00072
 # The forecast assumes that no buyer leaves
 text: Three columns of tent sales. Last year, 10,000 tents at $200 brought in $2,000,000. Management forecasts 10,000 tents at $220, or $2,200,000. With an elasticity of 2, the auditor expects 8,000 tents at $220, or $1,760,000, which is 12% less than last year.
 slide: aud/4.2/forecast/2
@@ -202,6 +204,7 @@ It is positive for **normal goods**, which people buy more of as their income ri
 The recession of 2008 and 2009 shows how far apart two companies can be. Winnebago makes motor homes, which people buy when they have money to spare. Its revenue fell 76% from fiscal 2007 to fiscal 2009 ([Form 10-K for fiscal 2009](https://www.sec.gov/Archives/edgar/data/0000107687/000089710109002143/wgo094796_10k.htm)):
 
 ```drawing
+id: FIG-AUD-00073
 # Winnebago's revenue fell 76% in two years
 text: Three columns of Winnebago's revenue by fiscal year: $870 million in 2007, $604 million in 2008, and $212 million in 2009.
 slide: aud/4.2/hook/3
@@ -374,6 +377,7 @@ An entity's objectives and strategies bring **business risks**: conditions, even
 Some have an immediate effect on the statements. A shrinking customer base, for example, raises the risk that receivables will not be collected, so the allowance for credit losses may be understated. Others have a longer-term effect: the same shrinking customer base, combined with a weak economy, may eventually raise substantial doubt about the entity's ability to continue as a going concern. Still others, such as the chance that a key engineer will retire in a few years, may matter a great deal to the business without creating any risk of misstatement in this year's statements.
 
 ```drawing
+id: FIG-AUD-00074
 # Only some business risks reach the statements
 text: A large circle of business risks with a smaller circle inside it, the risks of material misstatement. A shrinking customer base is in the smaller circle, because it affects the allowance for credit losses. A key engineer who will retire in a few years is in the large circle only.
 slide: aud/4.3/kinds/2
@@ -438,6 +442,7 @@ The purpose is not to judge how well management runs the business but to see the
 Suppose that Polar owes \$5,800,000 and reports EBITDA of \$2,000,000. One unrecorded expense of \$100,000 is all that keeps it within the limit:
 
 ```drawing
+id: FIG-AUD-00075
 # One missing expense keeps Polar under the limit
 text: Polar's ratio of debt to EBITDA has to stay below 3.0. With a $100,000 expense left out, $5,800,000 of debt divided by $2,000,000 of EBITDA is 2.9. With the expense recorded, $5,800,000 divided by $1,900,000 is 3.05, which breaks the agreement.
 slide: aud/4.3/loan/2

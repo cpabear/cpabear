@@ -76,6 +76,7 @@ A DRP also says **where** processing will resume if the primary site is lost. Th
 The site must match the recovery objectives set in the business impact analysis, covered below: a system that must be back within 4 hours cannot rely on a cold site.
 
 ```drawing
+id: FIG-ISC-00015
 # A cold site is too slow when hours count
 text: How long four recovery sites take to resume, on a scale of minutes, hours, days, and weeks, beside an objective of 4 hours. A hot site and cloud-based recovery take minutes to hours, so they can meet it. A warm site takes hours to days, and a cold site takes days to weeks, long after the 4 hours have passed.
 slide: isc/2.1/sites
@@ -299,6 +300,7 @@ Three metrics come out of the BIA:
 The RTO can be no longer than the MTD, and is usually set shorter, since recovery has to finish before the damage becomes intolerable.
 
 ```drawing
+id: FIG-ISC-00016
 # RPO looks back from the failure, RTO looks ahead
 text: A time line around a system failure. The recovery point objective (RPO) reaches back from the failure to the last backup: the most data the function may lose. The recovery time objective (RTO) reaches ahead to the time the system is back up: the longest it may take to restore. The maximum tolerable downtime (MTD) reaches further ahead, to the limit when the damage becomes severe, so the RTO can be no longer than the MTD.
 slide: isc/2.1/clocks
@@ -413,6 +415,7 @@ $$
 Only time inside the agreed service time counts. If an SLA covers business hours only, an outage at 2 a.m. or maintenance scheduled for a Sunday is not downtime under it, and the denominator is the business hours, not every hour of the month.
 
 ```drawing
+id: FIG-ISC-00017
 # Two hours down breaks a 99.9% promise
 text: Bear Co.'s 30-day month of 720 hours. At 99.9% availability, the provider may be down for about 43 minutes. The system was down for 2 hours, which leaves actual availability at 99.72%, so the provider missed its commitment.
 slide: isc/2.4/nines
@@ -456,6 +459,7 @@ $$
 The formula shows the two ways to raise availability. Fewer failures raise the MTBF: more reliable hardware, redundant components, and disciplined change management. Faster repairs lower the MTTR: monitoring that detects a failure at once, spare parts on hand, documented recovery procedures, and automatic failover. Halving Kodiak's repair time to 2 hours raises availability to 396 ÷ 398, about 99.50%, exactly what doubling the MTBF to 792 hours would achieve (792 ÷ 796). Cutting repair time is often the cheaper route.
 
 ```drawing
+id: FIG-ISC-00018
 # Halving the repairs helps as much as doubling the runs
 text: Kodiak Corp.'s order system alternates between running and being repaired. Today it runs an average of 396 hours and takes 4 hours to repair, so it is available 99% of the time. Repairs of 2 hours raise that to about 99.50%, and so would runs of 792 hours with repairs of 4.
 slide: isc/2.4/runs
@@ -582,6 +586,7 @@ The difference is easiest to see over a week. Suppose **Polar Inc.** takes a ful
 If the system fails on Thursday morning, the incremental approach requires restoring Sunday's full backup and then Monday's, Tuesday's, and Wednesday's incrementals, in order. The differential approach requires only Sunday's full backup and Wednesday's differential.
 
 ```drawing
+id: FIG-ISC-00019
 # Four backups to restore, or only two
 text: Polar Inc.'s backups from Sunday to Wednesday, before a failure on Thursday morning. Each starts with a full backup on Sunday night. Each incremental backup holds one day of changes, so all four must be restored in order: Sunday's full backup, then Monday's, Tuesday's, and Wednesday's. Each differential backup holds every change since Sunday and grows, so only two are needed: Sunday's full backup and Wednesday's.
 svg h=392
@@ -711,6 +716,7 @@ A widely used rule of thumb, the **3-2-1 rule**, calls for at least **three** co
 **Example:** **Polar Inc.** keeps 14 daily backups, 5 weekly backups, and 12 monthly backups. Data that was corrupted 20 days ago and is noticed today cannot come from any daily backup, since all 14 were taken after the corruption began, but a weekly backup taken before it can restore the data. The work entered since that backup must then be entered again.
 
 ```drawing
+id: FIG-ISC-00020
 # Fourteen daily backups, and not one is clean
 text: Polar Inc.'s backups on a time line that ends today, when it notices that data was corrupted 20 days ago. All 14 daily backups were taken after the corruption began, and so were the latest of the 5 weekly ones. Only a weekly backup from before the corruption is clean and can restore the data.
 slide: isc/2.3/days/2

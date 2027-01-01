@@ -170,6 +170,7 @@ The **last-month rule** is the exception. A taxpayer who is eligible on December
 > **Example:** Bianca (age 40) starts self-only HDHP coverage on July 1, 2026. Without the last-month rule, her limit would be 6/12 × \$4,400 = \$2,200. Because she is eligible on December 1, she may contribute the full \$4,400 for 2026. If she then drops HDHP coverage in 2027, she includes the extra \$2,200 in her 2027 gross income and pays a \$220 additional tax.
 
 ```drawing
+id: FIG-REG-00145
 # Bianca has to keep the plan through 2027
 text: A timeline of 2026 and 2027. Bianca's coverage starts on July 1, 2026, and she is eligible on December 1, 2026. The testing period runs from then to December 31, 2027.
 slide: reg/9.2/months/2
@@ -346,6 +347,7 @@ A contribution above the taxpayer's limit (more than the annual limit, or more t
 > **Example:** Carlos (age 30) earns \$50,000, is not an active participant in an employer plan, and contributes \$8,500 to a traditional IRA for 2026. He deducts \$7,500. If he leaves the \$1,000 excess in the account, he owes a 6% excise tax of \$60 for 2026, and again for each later year the excess remains.
 
 ```drawing
+id: FIG-REG-00146
 # Two deadlines for a 2026 IRA contribution
 text: A timeline of 2026 and 2027. Contributions for 2026 can be made from January 1, 2026 to April 15, 2027. An excess can come out without the 6% tax until October 15, 2027, if the return is extended.
 slide: reg/9.2/spill/3
@@ -616,6 +618,7 @@ The higher cap phases down for high-income taxpayers. It is reduced by **30% of 
 > **Example:** In 2026, Carmen and Ben file jointly with MAGI of \$300,000. They pay \$30,000 of state income tax and \$15,000 of real property tax, a total of \$45,000. Their SALT deduction is limited to **\$40,400**. If their MAGI were \$555,000 instead, the cap would drop by 30% × (\$555,000 - \$505,000) = \$15,000, to \$25,400.
 
 ```drawing
+id: FIG-REG-00147
 # The 2026 cap never falls below $10,000
 text: A line chart of the 2026 SALT cap against modified AGI. The cap is $40,400 up to $505,000 of MAGI, falls by 30 cents for each extra dollar, and stays at $10,000 from about $606,000. At $555,000 it is $25,400.
 slide: reg/9.3/shrink/3
@@ -856,6 +859,7 @@ Interest on debt secured by a **qualified residence** (the main home and one oth
 The use of the money decides, not the name of the loan. When a new law tightened these rules, many homeowners thought that it had ended the deduction for home equity loans. In February 2018, the IRS [explained that it had not](https://www.irs.gov/newsroom/interest-on-home-equity-loans-often-still-deductible-under-new-law): interest on such a loan "used to build an addition to an existing home is typically deductible, while interest on the same loan used to pay personal living expenses, such as credit card debts, is not."
 
 ```drawing
+id: FIG-REG-00148
 # One home equity loan, used three ways
 text: Three uses of the money from one home equity loan. Interest on the part that builds a sunroom on the home is home interest. Interest on the parts that pay off credit cards and buy a car is personal interest.
 slide: reg/9.4/home/4
@@ -870,6 +874,7 @@ When acquisition debt exceeds the limit, only a proportionate share of the inter
 Say that a couple files jointly and owes an average of \$900,000 during the year on the loan that bought their home in 2022. They pay \$54,000 of interest. They may deduct \$54,000 × (\$750,000 ÷ \$900,000) = \$45,000.
 
 ```drawing
+id: FIG-REG-00149
 # The interest is cut where the debt is
 text: Two bars, each cut at five sixths. Of the $900,000 of debt, $750,000 counts and $150,000 is over the limit. Of the $54,000 of interest, $45,000 is deducted and $9,000 is not.
 slide: reg/9.4/over/2
@@ -1021,6 +1026,7 @@ The election also changes the arithmetic. The loss is figured as if it occurred 
 > **Example:** A federally declared flood in 2027 causes Mason a \$20,100 loss after insurance. His AGI is \$80,000 for 2026 and \$140,000 for 2027. Deducted for 2027, the loss is \$20,100 - \$100 - \$14,000 = \$6,000. If he elects to deduct it on his 2026 return, it is \$20,100 - \$100 - \$8,000 = \$12,000.
 
 ```drawing
+id: FIG-REG-00150
 # Mason's floor is smaller on the 2026 return
 text: Two bars of Mason's $20,000 loss after insurance and the $100. On the 2027 return, 10% of AGI takes $14,000 and leaves $6,000 to deduct. On the 2026 return, it takes $8,000 and leaves $12,000.
 slide: reg/9.5/early/2
@@ -1153,6 +1159,7 @@ Section 199A lets owners of sole proprietorships, partnerships, S corporations, 
 > If the business were an SSTB, only the remaining 60% of its QBI and wages would count (\$90,000 and \$24,000). The same steps would give \$18,000 - 40% × (\$18,000 - \$12,000) = **\$15,600**.
 
 ```drawing
+id: FIG-REG-00151
 # Ursa's deduction at other incomes
 text: A line chart of the deduction on $150,000 of QBI against taxable income. Up to $201,750, it is $30,000. For Ursa's business, it falls to $20,000 at $276,750 and stays there. For an SSTB, it falls to zero. At Ursa's $231,750, the two are $26,000 and $15,600.
 slide: reg/9.6/mid/5
@@ -1296,6 +1303,7 @@ These two deductions take part of a worker's pay out of taxable income. The pay 
 > **Example (overtime):** Mia, a single warehouse employee with a regular rate of \$30 an hour, works 200 overtime hours at \$45 an hour, for \$9,000 of overtime pay. Her qualified overtime is only the premium: 200 × \$15 = **\$3,000** (one third of the \$9,000). If her MAGI were \$170,000, the deduction would be reduced by 20 × \$100 = \$2,000, to \$1,000.
 
 ```drawing
+id: FIG-REG-00152
 # Only the "half" in time and a half counts
 text: A bar of Mia's $9,000 of overtime pay. The regular rate for the 200 hours is $6,000, which is not deducted. The premium is $3,000, which is.
 slide: reg/9.1/below/3

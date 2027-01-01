@@ -35,6 +35,7 @@ Every partner's outside basis includes a share of partnership liabilities, but t
 Suppose that Walter, a general partner, and Rachel, a limited partner, buy an old fire station and rent it out as artists' studios. Walter puts in \$40,000 for a 40% interest, and Rachel puts in \$60,000 for a 60% interest. Their partnership owes \$50,000 on a recourse loan for the roof and \$300,000 on a nonrecourse mortgage. The roof loan is all Walter's, because only he would have to repay it. They share the mortgage 40% and 60%. Walter's outside basis is \$40,000 + \$50,000 + \$120,000 = \$210,000, and Rachel's is \$60,000 + \$180,000 = \$240,000.
 
 ```drawing
+id: FIG-REG-00228
 # Only one of the two loans is shared
 text: Two loans on the left and two partners on the right. The $50,000 recourse roof loan goes only to Walter, the general partner. The $300,000 nonrecourse mortgage goes to both: 40%, or $120,000, to Walter, and 60%, or $180,000, to Rachel, the limited partner.
 slide: reg/12.5/loans/3
@@ -86,6 +87,7 @@ The exception matters for limited partnerships, because so many of them hold rea
 > **Example:** Pat contributed \$50,000 of cash to Kodiak Partners LP and has a \$180,000 share of its nonrecourse mortgage, so Pat's basis is \$230,000. If the mortgage is a bank loan secured by Kodiak's building, it is qualified nonrecourse financing, and Pat's amount at risk is also \$230,000. If it were a note to the seller of the building, Pat would have only \$50,000 at risk, and losses beyond that would be suspended until Pat's amount at risk grew.
 
 ```drawing
+id: FIG-REG-00229
 # The same basis, and two amounts at risk
 text: Two bars of Pat's $230,000 basis. With a bank's mortgage, the $50,000 of cash and the $180,000 share of the loan are both at risk. With a note to the seller, only the $50,000 of cash is at risk.
 slide: reg/12.5/risk/4
@@ -172,6 +174,7 @@ The recourse loan was all Lee's, because only he would have had to repay it. No 
 A loan is recourse to a partner to the extent that the partner bears the economic risk of loss, whatever the bank calls it. So a partner who guarantees a nonrecourse loan turns the guaranteed part into recourse debt, and that part moves to the guarantor. The other partners lose their shares of it, although they signed nothing and may not know.
 
 ```drawing
+id: FIG-REG-00230
 # Selma signs, and the mortgage is all hers
 text: Two bars of the $80,000 mortgage. Before Selma signs a guarantee, it is nonrecourse, and Floyd has $20,000 of it and Selma has $60,000. After she signs, it is recourse to her, and she has all $80,000.
 slide: reg/12.6/sign/2
@@ -236,6 +239,7 @@ A new partner takes over part of the debt that all the partners share, so the sh
 Say that Pippa now joins Moon Bear as a limited partner, for \$40,000 of cash and a 20% interest. Floyd goes from 25% to 20%, and Selma from 75% to 60%. The \$80,000 mortgage is still all Selma's, because she guaranteed it. Only the barn's \$100,000 loan is divided again.
 
 ```drawing
+id: FIG-REG-00231
 # The barn's loan gets a third slice
 text: Two bars of the barn's $100,000 nonrecourse loan. Before Pippa joins, Floyd has 25%, or $25,000, and Selma has 75%, or $75,000. After she joins, Floyd has 20%, or $20,000, Selma has 60%, or $60,000, and Pippa has 20%, or $20,000.
 slide: reg/12.6/join/3
@@ -288,6 +292,7 @@ A deemed distribution is taxed like a real one: tax free up to the partner's bas
 > **Example:** Suppose instead that losses and distributions had already brought Floyd's basis down to \$2,000 when Pippa joined. His share of the barn's loan still falls by \$5,000. The first \$2,000 is tax free and takes his basis to zero, and the other \$3,000 is gain, although he received no cash.
 
 ```drawing
+id: FIG-REG-00232
 # The drop is more than Floyd's basis
 text: One bar of $5,000, the drop in Floyd's share of the debt. The first $2,000 is tax free, because it is covered by his basis, and the other $3,000 is gain.
 slide: reg/12.6/gain/3
@@ -328,6 +333,7 @@ A limited partner's share of losses is generally **passive**, because a limited 
 Suppose that Kodiak then breaks even. The next year, Pat has \$6,000 of passive income from another partnership, so \$6,000 of the loss comes off, and \$14,000 keeps waiting. The year after that, Pat sells the whole interest in Kodiak to an unrelated buyer in a taxable sale. The last \$14,000 is then deductible in full, even against wages.
 
 ```drawing
+id: FIG-REG-00233
 # Pat's loss waits until it can be used
 text: Three columns for the part of Pat's loss that is still suspended at the end of each year. In the year of the loss, $20,000. In the next year, after $6,000 of passive income, $14,000. In the year when Pat sells the interest, $0.
 slide: reg/12.5/later
@@ -370,6 +376,7 @@ A limited partner's K-1 often shows more than an ordinary loss. Interest, divide
 > **Example:** Kodiak Partners LP allocates Pat a \$20,000 ordinary loss and \$6,000 of interest income from the bonds it holds. Pat has no other passive income. Pat reports the \$6,000 of interest as income and may deduct none of the loss, so the whole \$20,000 is suspended. Netting the two would have let Pat deduct \$6,000 of passive loss against portfolio income.
 
 ```drawing
+id: FIG-REG-00234
 # What can absorb a passive loss?
 text: Three kinds of income. Wages cannot absorb a passive loss, and interest and dividends cannot. A share of income from a business that the partner does not work in can.
 slide: reg/9.8/passive/2
@@ -405,6 +412,7 @@ Rental activities are generally passive however much the owner works in them, th
 A limited partner cannot use the allowance. The tax law treats no interest as a limited partner as one in which the partner actively participates, whatever the partner's income or involvement, so a limited partner's share of a rental real estate loss offsets only passive income. A general partner who owns at least 10% and takes part in management decisions can qualify.
 
 ```drawing
+id: FIG-REG-00235
 # Can a partner use the $25,000 allowance?
 text: Three questions, in order, about a partner's share of a rental real estate loss. Is it a general partner's interest? Does the partner own at least 10% and help make the decisions? Is modified AGI under $150,000? A no to any of them means no allowance. With three yes answers, up to $25,000 is deductible against nonpassive income.
 slide: reg/12.5/allow/2

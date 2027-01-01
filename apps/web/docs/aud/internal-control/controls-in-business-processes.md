@@ -74,6 +74,7 @@ Each step answers a what-could-go-wrong. Listing and endorsing checks on arrival
 **Example:** At Honey Entertainment, the receptionist opens the mail, lists and endorses each check, and sends the checks to the cashier and the remittance advices to the receivables clerk. Each afternoon the assistant controller compares the list with the bank's deposit record and the day's postings. No one person could take a check and hide it.
 
 ```drawing
+id: FIG-AUD-00133
 # The checks and the paper go different ways
 text: Three things leave the receptionist, who opens Honey Entertainment's mail. The checks go to the cashier, who deposits them. The remittance advices go to the receivables clerk, who posts from them. The list goes to the assistant controller, who compares it with the bank's deposit record and the day's postings.
 svg h=540
@@ -218,6 +219,7 @@ The daily comparison gives more than a yes or a no. Which total is short says wh
 - **Wednesday:** The postings are **\$750 short**. The money is in the bank, and a customer who paid still shows as owing. Hugo asks receivables.
 
 ```drawing
+id: FIG-AUD-00134
 # The total that's short says where to look
 text: On Tuesday, the list and the postings are $7,500 and the deposit is $6,300, so $1,200 went missing between the list and the bank. On Wednesday, the list and the deposit are $8,100 and the postings are $7,350, so $750 is in the bank and not in the customers' accounts.
 slide: aud/6.10/days/2
@@ -362,6 +364,7 @@ Payroll divides into four functions, and a sound design keeps them apart:
 The **payroll bank account** is reconciled by someone outside all of this, such as an accountant in the controller's office. Whoever releases the pay should not also be the one who checks that the bank paid the right amounts.
 
 ```drawing
+id: FIG-AUD-00135
 # Payroll works out the pay, and decides none of it
 text: Human resources gives payroll the names and the pay rates, and supervisors give it the approved hours. Payroll works out the pay, and treasury sends it. An accountant outside all of this reconciles the payroll bank account.
 slide: aud/6.12/plan
@@ -496,6 +499,7 @@ A count of names tests a whole pay run at once. Start with the number paid last 
 For a manufacturer, the inventory process follows goods as they move: received into the storeroom, issued to production, completed as finished goods, and shipped. Each move should leave a record, and each record is only as good as the authority behind the move.
 
 ```drawing
+id: FIG-AUD-00136
 # Every move leaves a record
 text: Goods pass through five places, and each move has its own record. From the vendor to the storeroom it is a receiving report, from the storeroom to production a materials requisition, from production to finished goods a move ticket, and from finished goods to the customer a shipping document.
 svg h=420
@@ -596,6 +600,7 @@ Each move in a plant has its own risk, and the record of that move is what shows
 - **Shipped:** Shipping documents show 60 bookcases sent to customers, so 34 should be in the warehouse.
 
 ```drawing
+id: FIG-AUD-00137
 # Wood for 100 bookcases, and records for 98
 text: The storeroom issued 500 boards, enough for 100 bookcases. 94 bookcases are finished and on move tickets, 4 bookcases' worth of boards is on scrap tickets, and the wood for 2 bookcases, 10 boards, has no record.
 slide: aud/6.11/make
@@ -703,6 +708,7 @@ A manufacturer that uses standard costs prices everything that it makes from one
 - **At year-end:** 700 bookcases are carried at 700 × \$50 = \$35,000, and they cost 700 × \$60 = \$42,000. Inventory is **\$7,000 too low**, if the whole variance has gone to cost of goods sold.
 
 ```drawing
+id: FIG-AUD-00138
 # A bookcase that costs $60, carried at $50
 text: The standard cost file still says $30 of boards, $14 of labor, and $6 of overhead, or $50. The boards now cost $40, so a bookcase costs $60.
 slide: aud/6.11/stale

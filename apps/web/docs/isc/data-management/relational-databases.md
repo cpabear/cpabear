@@ -294,6 +294,7 @@ A primary key is the field, or set of fields, whose value identifies exactly one
 A **foreign key** is a field that holds the primary key of a record in another table, and it is how tables are linked. Invoices.CustomerID is a foreign key to Customers; InvoiceLines has two, InvoiceID and ProductID. The table that holds the primary key is the **parent**, and the table that holds the foreign key is the **child**. A foreign key need not be unique: Polar Inc.'s ID, 101, appears on two invoices.
 
 ```drawing
+id: FIG-ISC-00036
 # Invoice 5007 points to a customer who is not there
 text: The CustomerID on each of Bear Co.'s 8 invoices, drawn as a line to the customer it names. Invoices 5001 and 5003 go to 101 Polar, 5002 and 5005 to 102 Grizzly, 5004 and 5008 to 103 Panda, and 5006 to 104 Kodiak. No invoice goes to 105 Sun Bear. Invoice 5007 names customer 199, who does not exist.
 svg h=500
@@ -394,6 +395,7 @@ Surrogate keys have one weakness an auditor should know: they do not stop duplic
 | Surrogate key | A system-assigned number with no other meaning | CustomerID 101 |
 
 ```drawing
+id: FIG-ISC-00037
 # Two valid IDs can be one customer
 text: Polar Inc. set up twice in a customer table. The records have two CustomerIDs, 101 and the next number the system assigns, and both are valid. The TIN is the same on both, so a UNIQUE constraint on the TIN would refuse the second record.
 svg h=350
@@ -477,6 +479,7 @@ A **relationship** links two tables through a foreign key, and its **cardinality
 **One-to-one.** Each record on one side matches at most one record on the other. Bear Co. keeps each customer's sales tax resale certificate in a CustomerTax table whose primary key, CustomerID, is also a foreign key to Customers, so a customer can have only one row there. One-to-one tables usually exist to give some data its own access rights; here, only the tax department can change the certificates.
 
 ```mermaid
+%% FIG-ISC-00038
 flowchart TB
     T["CustomerTax<br/>PK and FK: CustomerID"] ---|"1 to 1"| C["Customers<br/>PK: CustomerID"]
     C ---|"1 to many"| I["Invoices<br/>PK: InvoiceID<br/>FK: CustomerID"]
@@ -487,6 +490,7 @@ flowchart TB
 Entity-relationship (ER) diagrams draw the same links with symbols at the ends of each line. In the common crow's foot notation, the "many" end splits into three prongs, and a bar or a circle beside each end shows whether the link is required or optional. That minimum is a business rule too: every invoice must have a customer, so Invoices.CustomerID is `NOT NULL`, but a customer need not have invoices, as Sun Bear Sporting shows.
 
 ```drawing
+id: FIG-ISC-00039
 # The symbols at each end say how many
 text: The line between Customers and Invoices in crow's foot notation. At the Customers end stand two bars, for exactly one, because every invoice needs a customer. At the Invoices end stand a circle and three prongs, for none, one, or many, because a customer may have no invoices yet.
 svg h=300
@@ -682,6 +686,7 @@ Referential integrity can also be broken from the parent's side. The foreign key
 For financial records, `RESTRICT` is the safe rule: customers, vendors, and accounts that have transactions should be deactivated, never deleted. `CASCADE` from Customers to Invoices would let one delete erase \$30,000 of sales, including the \$18,000 still owed on invoice 5003, and the audit trail with them. `SET NULL` leaves receivables with no customer, and it fails anyway when CustomerID is `NOT NULL`. Cascading has its proper place between a document and its own parts: deleting a draft invoice should delete its lines. Updates offer the same choices, and `ON UPDATE CASCADE` is the usual one: if customer 104 were renumbered 404, invoice 5006 would follow it automatically.
 
 ```drawing
+id: FIG-ISC-00040
 # One delete could erase $30,000 of sales
 text: What happens to Polar Inc.'s two invoices, for $12,000 and $18,000, when someone deletes Polar Inc. Under RESTRICT, the delete is refused, so all three records stay. Under CASCADE, the invoices are deleted too. Under SET NULL, the invoices stay, with no customer to bill.
 svg h=280
@@ -996,6 +1001,7 @@ CREATE TABLE CustomerTax (
 With foreign key enforcement on, this design refuses invoice 5007, a duplicate invoice number, a missing date, a negative amount, a status of "Pd," a second product named Trail Tent, and a line with a quantity of zero. It accepts Sun Bear Sporting's NULL credit limit, for the reason just given.
 
 ```drawing
+id: FIG-ISC-00041
 # Each rule stops a different bad invoice
 text: Three questions the database asks before it saves an invoice. Is the number new? If not, it refuses a second invoice 5003. Does the customer exist? If not, it refuses invoice 5007 for customer 199. Do the values fit? If not, it refuses a status of Pd. If all three answers are yes, the invoice is saved.
 stairs
@@ -1263,6 +1269,7 @@ The examiner reads the dictionary against the schema and against the data, and e
 The dictionary is also the auditor's guide before any query: which date drives cutoff, whether amounts are signed, what each code means, and whom to ask. Reading it is the second step of the checklist in [SQL Joins and Query Review](./sql-joins-and-query-review.md#examining-a-query-for-relevance-and-completeness).
 
 ```drawing
+id: FIG-ISC-00042
 # Compare three sources two at a time
 text: The three comparisons an examiner makes, and the kind of problem each finds. The dictionary against the schema finds a rule nobody enforces. The dictionary against the data finds a value the rules forbid. The schema against the data finds a constraint that was switched off.
 svg h=240

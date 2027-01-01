@@ -83,6 +83,7 @@ Under PCAOB standards, the report is titled **"Report of Independent Registered 
 4. **The firm's signature**, a statement of **auditor tenure** (the year the firm began serving consecutively as the company's auditor), the city and state of the office issuing the report, and the date.
 
 ```drawing
+id: FIG-AUD-00360
 # The same parts, in two reports
 text: Two unmodified reports side by side. The nonissuer's, under AICPA standards, has the opinion, the basis for opinion, other sections if they apply, a section for management's responsibilities, a section for the auditor's responsibilities, more sections if they apply, and the signature, city and state, and date. The issuer's, under PCAOB standards, puts both responsibilities inside the basis for opinion, and adds critical audit matters and the year since which the firm has been the auditor.
 slide: aud/13.2/sides/4
@@ -168,6 +169,7 @@ The report is dated **no earlier than the date on which the auditor has obtained
 **Example.** Bear Co.'s auditor obtains sufficient appropriate evidence on March 5, Year 2, for the December 31, Year 1 financial statements. The report is dated March 5, Year 2, even though it is delivered to the board on March 15.
 
 ```drawing
+id: FIG-AUD-00361
 # Bear Co.'s report has the date of the last evidence
 text: A timeline for Bear Co.'s Year 1 audit. The year ends on December 31, Year 1. The auditor has sufficient appropriate evidence on March 5, Year 2, which is the date of the report. The report is delivered to the board on March 15.
 slide: aud/13.1/date/2
@@ -308,6 +310,7 @@ In the audit file, every matter that was communicated or required to be communic
 **Example.** Polar Inc.'s auditor communicates six matters to the audit committee. Four relate to material accounts: revenue on long-term contracts, goodwill impairment, inventory existence, and the classification of debt. The auditor decides that the first two are CAMs and the last two are not, and it documents the reasons for all four decisions. The other two matters relate to immaterial accounts and need no CAM documentation.
 
 ```drawing
+id: FIG-AUD-00362
 # Six matters, and two critical audit matters
 text: Three tests for a critical audit matter in Polar Inc.'s audit, in order. Six matters were communicated to the audit committee. Four of them relate to material accounts or disclosures: long-term contracts, goodwill, inventory, and debt. Two of the four, the contracts and goodwill, took especially challenging, subjective, or complex judgment, so they are critical audit matters.
 slide: aud/13.2/tests/4
@@ -398,6 +401,7 @@ When the auditor cannot issue a clean opinion, the type of modification depends 
 An effect is **pervasive** if it is not confined to specific elements, accounts, or items; if it is confined but represents a substantial portion of the financial statements; or, for a disclosure, if it is fundamental to users' understanding of the statements.
 
 ```drawing
+id: FIG-AUD-00363
 # Three ways for a problem to be pervasive
 text: Three sets of financial statements with the problem marked. In the first, it is spread out over many accounts. In the second, it is in one place, but that place is a substantial portion of the statements. In the third, it is one disclosure that is fundamental to users' understanding.
 slide: aud/13.3/pervasive
@@ -561,6 +565,7 @@ The opinion turns on two questions. The problem is a misstatement, not a lack of
 Scope limitations come from two sources. Some arise from **circumstances**: records destroyed in a fire, or an auditor engaged after year-end who could not observe the inventory count. Others are **imposed by management**, such as refusing to let the auditor confirm receivables. When management imposes a limitation, the auditor asks management to remove it; if management refuses, the auditor tells those charged with governance and tries alternative procedures. If the possible effects are material and pervasive, the auditor disclaims an opinion or, where practicable, withdraws from the engagement.
 
 ```drawing
+id: FIG-AUD-00364
 # When management limits the audit
 text: Four steps in order when management imposes a limitation. Ask management to remove it. Tell those charged with governance. Try alternative procedures. If the possible effects are material and pervasive, disclaim an opinion or, where practicable, withdraw.
 slide: aud/13.3/refuse/2
@@ -589,6 +594,7 @@ The U.S. Department of Defense, which its reports now call the Department of War
 The four companies of this section and the last one fill the four cells of the table:
 
 ```drawing
+id: FIG-AUD-00365
 # Four problems, and the opinion for each
 text: The opinion on four sets of statements. Misstated: Kodiak Partners' leases are material but not pervasive, so qualified; Cub Entertainment's many errors are pervasive, so adverse. Not enough evidence: Grizzly Industries' inventory is material but not pervasive, so qualified; Panda Industries keeps back most of its records, which is pervasive, so a disclaimer.
 slide: aud/13.3/refuse/3
@@ -703,6 +709,7 @@ Even when the auditor expresses an adverse opinion or disclaims an opinion, the 
 **Example.** Grizzly Industries carries inventory at cost, although its net realizable value is \$500,000 lower, and management will not write it down. The Basis for Qualified Opinion section states that inventory is overstated by \$500,000 and shows the effects: cost of sales would increase by \$500,000, and with a 25% tax rate, income tax expense would decrease by \$125,000 and net income and equity by \$375,000.
 
 ```drawing
+id: FIG-AUD-00366
 # Where the $500,000 goes
 text: A bar for the $500,000 by which Grizzly Industries' inventory is too high, in two parts: $125,000 of income tax, at 25%, and $375,000 of net income and equity.
 slide: aud/13.4/asset/2

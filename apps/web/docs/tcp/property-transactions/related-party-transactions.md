@@ -264,6 +264,7 @@ Kodiak's 400 shares are attributed proportionately to its partners, so Priya is 
 The same tests apply to partnerships, using the greater of the capital interest or the profits interest.
 
 ```drawing
+id: FIG-TCP-00149
 # Sam has no Sloth shares and still owns 66%
 text: Ownership of Sloth Security. Sam holds none of its shares but owns 80% of Cub Entertainment, which owns 70% of Sloth Security, so 56% counts as Sam's. Robin, Sam's spouse, owns 10% of Sloth Security, and all of it counts as Sam's. Together, Sam owns 66%.
 svg h=500
@@ -395,6 +396,7 @@ Section 267 disallows a loss on a sale to a related party, such as a brother, wh
 > **Example:** Same facts, but Bear Co. sells the land for \$60,000. Bear Co. recognizes its own \$10,000 loss (\$60,000 - \$70,000). Derek's \$30,000 disallowed loss provides no benefit, because it can only reduce a gain, never create or increase a loss.
 
 ```drawing
+id: FIG-TCP-00150
 # From $70,000 to $100,000, Bear Co. reports nothing
 text: A line of what Bear Co. reports at each later sale price of the land, which cost it $70,000. Sold for $60,000, it reports its own $10,000 loss. Sold for $90,000, it reports nothing. Above $100,000, the gain is more than Derek's $30,000 disallowed loss, so sold for $120,000, it reports a $20,000 gain.
 small Price of the later sale, in thousands
@@ -603,6 +605,7 @@ Control is measured with the §267(c) attribution rules (other than the partner 
 > **Example:** Ellis sells a business computer (cost \$6,000, adjusted basis \$2,000) to Ellis's sibling, Lee, for \$5,000, and Lee uses it in a sole proprietorship. Siblings are related under §267 but **not** under §1239, because no entity is involved. The \$3,000 gain keeps its normal character, which here is ordinary income anyway under §1245, because it is less than the \$4,000 of depreciation taken.
 
 ```drawing
+id: FIG-TCP-00151
 # Quinn's whole gain turns ordinary
 text: Two questions in order about Quinn's sale of a building to Salmon Entertainment. Can the buyer depreciate it? If not, the gain keeps its character. Is the buyer a controlled entity? If not, the gain keeps its character. Both answers are yes, so all $150,000 of the gain is ordinary income.
 stairs
@@ -700,6 +703,7 @@ For a **term loan** (with a fixed repayment date) that is not a gift loan, the l
 > - Pat reports **\$10,000 of interest income**: the \$2,000 actually received plus the \$8,000 imputed.
 
 ```drawing
+id: FIG-TCP-00152
 # An $8,000 gift that comes back as interest
 text: Pat's $200,000 loan to Jamie at 1%, when the federal rate is 5%. Pat is treated as making a gift of $8,000 to Jamie, and Jamie as paying $8,000 of interest back to Pat. With the $2,000 of interest actually received, Pat reports $10,000 of interest income.
 svg h=320
@@ -845,6 +849,7 @@ The payment's present value is \$400,000 × 0.863838 = \$345,535, so the loan ca
 > **Example:** Harper lends \$60,000 interest-free to her daughter Reese, whose net investment income for the year is \$750. The loan exceeds \$10,000 but not \$100,000, so imputed interest is capped at Reese's net investment income. Because that income is \$1,000 or less, it is treated as \$0, and no interest is imputed for income tax this year.
 
 ```drawing
+id: FIG-TCP-00153
 # The size of the loan decides the interest
 text: Three family loans at low or no interest. Morgan lends Casey $8,000, which is $10,000 or less, so no interest is imputed. Harper lends Reese $60,000, which is $100,000 or less, so the interest is capped at Reese's investment income of $750, which counts as $0. Pat lends Jamie $200,000, which is over $100,000, so the full $8,000 is imputed.
 small The loan, and the interest that is imputed

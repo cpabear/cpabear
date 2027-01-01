@@ -111,6 +111,7 @@ COSO often draws the framework as a cube. One face shows the three objective cat
 Auditors also distinguish controls by the level at which they operate. **Entity-level controls (ELCs)** are pervasive controls that operate across the whole company, such as board oversight, tone at the top, risk assessment, monitoring, and controls over period-end financial reporting, whereas **transaction-level (activity-level) controls** operate inside specific business processes, such as approving purchase orders or matching invoices to receiving reports. Because pervasive entity-level controls shape the reliability of transaction-level controls throughout the company, auditors evaluate entity-level controls first in an audit of internal control over financial reporting (ICFR) to determine how much testing process-level controls will need.
 
 ```drawing
+id: FIG-AUD-00102
 # Every component meets every objective at every level
 text: A cube. On top are the three kinds of objectives: operations, reporting, and compliance. In front are the five components: control environment, risk assessment, control activities, information and communication, and monitoring activities. On the side are the levels of the organization: entity, division, operating unit, and function. Reporting is in green, because it is the objective that matters most to an auditor of financial statements.
 svg h=690
@@ -197,6 +198,7 @@ The **control environment** is the set of standards, processes, and structures t
 New York Community Bancorp, a large regional bank, shows what a weak foundation does to the rest. In its [Form 10-K for 2023](https://s203.q4cdn.com/110803960/files/doc_financials/2023/q4/12-31-2023-10-K.pdf), it reported material weaknesses in four of the five components. The bank said that its board "did not exercise sufficient oversight responsibilities," and that this led to weak risk assessment and monitoring. The review of its loans, a control activity, was the last link in the chain. The bank said that its financial statements were still fairly presented. Its auditor gave them a clean opinion, with an adverse opinion on the controls. The bank is now called Flagstar.
 
 ```drawing
+id: FIG-AUD-00103
 # For 2023, one bank reported weaknesses on four of the five floors
 text: The five components as the floors of a building, from the ground up, with what New York Community Bancorp reported in its Form 10-K for 2023. Control environment: the board's oversight was not sufficient. Risk assessment: it lacked effective periodic risk assessment. Control activities: its internal loan review was weak. Information and communication: no weakness reported. Monitoring activities: they were not operating effectively.
 slide: aud/6.1/bank
@@ -277,6 +279,7 @@ The control environment has five principles: commitment to integrity and ethical
 Change has a principle of its own because it can take a control away without anyone deciding to. Suppose that Koala Inc. requires two signatures on every check, and then begins to pay its bills online. The signatures were part of the paper, so nobody signs the online payments, and one person can now send money alone.
 
 ```drawing
+id: FIG-AUD-00104
 # The second person was part of the paper
 text: Two paths for the same bill. Paid by check, the bill comes in, one person writes the check, two people sign it, and the bank pays. Paid online, the bill comes in, one person types it in, nobody signs, and the bank pays.
 slide: aud/6.1/risk
@@ -341,6 +344,7 @@ The choice links risk assessment to the next component. When management decides 
 On a map of likelihood against impact, Polar's two risks sit far apart. The fire is unlikely but severe. Petty theft is likelier, but the harm is minor.
 
 ```drawing
+id: FIG-AUD-00105
 # Likelihood and impact decide how much to do
 text: A map with four fields. Unlikely and minor risks may need no action. Theft of office supplies is likelier but minor, so Polar accepts it. A fire at Polar's only warehouse is unlikely but severe, so Polar reduces it and shares the rest. A risk that is both likely and severe calls for a strong response.
 svg h=620
@@ -431,6 +435,7 @@ Physical controls protect tangible assets and locations: locks, badge readers, c
 **Example:** At Grizzly Industries, the purchasing manager approves purchase orders (authorization), the accounts payable clerk records vendor invoices (recordkeeping), and the warehouse supervisor receives and holds the goods (custody). No single person can order goods, record the purchase, and take the inventory, so a fictitious purchase or a theft would require collusion.
 
 ```drawing
+id: FIG-AUD-00106
 # Three jobs, held by three people
 text: The three functions at Grizzly Industries. Authorization: the purchasing manager approves the order. Recordkeeping: the accounts payable clerk records the invoice. Custody: the warehouse supervisor holds the goods.
 slide: aud/6.2/arc
@@ -491,6 +496,7 @@ Neither kind is enough alone. Preventive controls keep many errors out of the re
 **Example:** Bear Co.'s system will not release a payment to a vendor that is not in the approved vendor master file, a preventive control. Each month, the controller also reviews a report of every change made to the vendor master file and follows up on any change she did not expect, a detective control.
 
 ```drawing
+id: FIG-AUD-00107
 # One control acts before the payment, and one after
 text: A line with a payment in the middle. Before it, the system refuses a vendor that is not on Bear's approved list, a preventive control. After it, the controller reviews each month's changes to the vendor file, a detective control.
 slide: aud/6.2/timing
@@ -544,6 +550,7 @@ What places an activity in this component is that it produces or moves informati
 **Example:** Honey Entertainment's ERP system captures every ticket sale and produces an accurate daily revenue report for each manager who needs it (Principle 13). Accounting policies are posted on the company intranet and new staff are trained on them, and employees can report concerns through an anonymous hotline (Principle 14). The company also has procedures for responding to inquiries from regulators and for communicating with its external auditors (Principle 15).
 
 ```drawing
+id: FIG-AUD-00108
 # What someone does with a report decides the component
 text: Three things done with one daily revenue report. Producing it and sending it to managers is information and communication. Using it to find and correct errors is a control activity. Using it to judge whether controls are working is monitoring.
 slide: aud/6.1/mon/3

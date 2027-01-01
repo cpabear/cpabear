@@ -36,6 +36,7 @@ Preparing a tax return is not, by itself, practice before the IRS. In *Loving v.
 Any other paid preparer may prepare returns but may not represent clients before the IRS.
 
 ```drawing
+id: FIG-REG-00003
 # When can an AFSP participant step in?
 text: Two questions about an Annual Filing Season Program participant. Did the participant prepare and sign the return? Is the matter still in the examination, and not in Appeals or collection? If either answer is no, the participant cannot represent the client. If both are yes, the participant can.
 slide: reg/1.1/part/2
@@ -180,6 +181,7 @@ A **conflict of interest** exists when representing one client is directly adver
 The two returns contradict each other, so whatever the firm argues for one client can hurt the other:
 
 ```drawing
+id: FIG-REG-00004
 # The same payments, on two returns
 text: Two returns side by side. Polar Co.'s return deducts its payments to Kodiak Inc. Kodiak Inc.'s return reports no income from Polar Co.
 slide: reg/1.2/conflict
@@ -223,6 +225,7 @@ Conflicts reach beyond two current clients. A conflict also arises when work for
 > What if Milo and Anya each say that the other one hid the income? To defend one, Tessa would have to attack the other. She cannot reasonably believe that she can do both jobs well, so she cannot represent both, even if both sign. Keeping only one of them does not end the problem either: the other is then a former client, and Tessa still owes that person duties.
 
 ```drawing
+id: FIG-REG-00005
 # When does each spouse have to confirm it?
 text: A timeline of Tessa's conflict. Milo and Anya both agree on March 1, 2027. They have 30 days, until March 31, 2027, to confirm it in writing. Tessa's work ends on June 30, 2027, and she keeps the consents for 36 months, until June 30, 2030.
 slide: reg/1.3/opposite/4
@@ -358,6 +361,7 @@ A court has limited how far the ban reaches. In *Ridgely v. Lew* (2014), a feder
 **Client records.** At the client's request, a practitioner must promptly return the client's records needed to comply with federal tax obligations, even during a fee dispute, and may keep copies. What the practitioner may hold back while unpaid is its own work product, such as a return it prepared but has not yet delivered. Where state law lets a practitioner retain client records during a fee dispute, Circular 230 requires returning only the records the client must attach to its return, with reasonable access to review and copy the rest.
 
 ```drawing
+id: FIG-REG-00006
 # The client's records go back, paid or not
 text: What a practitioner gives back during a fee dispute, and what the practitioner can keep. The client's own records go back. The practitioner's own work, such as a return that is not delivered yet, can wait until the client pays.
 slide: reg/1.2/papers/2
@@ -422,6 +426,7 @@ In practice, contingent fees reach further than a percentage of a refund. Any fe
 For an amended return or a refund claim, count the 120 days from the day the client **receives** the written notice of the examination (or written challenge to the original return), not the date printed on the letter. If Grizzly Inc. receives the notice on May 3, 2027, a claim filed by August 31, 2027, is in time for a contingent fee.
 
 ```drawing
+id: FIG-REG-00007
 # With an amended return, count 120 days
 text: A timeline. The notice of the audit arrives on May 3. A contingent fee is allowed for a claim filed in the next 120 days, through August 31. A claim filed on October 15 is too late.
 slide: reg/1.3/fee/4
@@ -480,6 +485,7 @@ A fee of 20% of the refund is contingent, and Circular 230 generally bans it. On
 Sorting a client's folder during a fee dispute turns on two questions: where each document came from, and whether its own fee has been paid. Client records include everything that **existed before the engagement**, anything the client or a third party prepared and supplied, and any return or document the practitioner **already delivered in an earlier engagement** that the client needs for current tax obligations. Only a document the practitioner prepared and is holding pending payment of the fee **for that specific document** may wait.
 
 ```drawing
+id: FIG-REG-00008
 # Does this paper go back to the client?
 text: Two questions about each paper during a fee dispute. Did the practitioner prepare it? If not, it goes back. Is the fee for that paper still unpaid? If not, it goes back. If both are true, it can wait until the client pays.
 slide: reg/1.3/box/2
@@ -531,6 +537,7 @@ Solicitation is likewise permitted within specific limits. A practitioner may no
 > **Example:** Kodiak Tax Group advertised a \$300 fixed fee for preparing a simple Form 1040 in a newspaper that last ran the advertisement on January 31, and it has not published that fee anywhere since. On March 15, more than 30 days later, it may quote a new client \$350 for the same service.
 
 ```drawing
+id: FIG-REG-00009
 # The last advertisement starts the 30 days
 text: A timeline. The last advertisement runs on January 31. For the 30 days after it, Kodiak has to charge $300. On March 15, it can quote $350.
 slide: reg/1.2/fees/4
@@ -655,6 +662,7 @@ Under the Internal Revenue Code, a **tax return preparer** is any person who pre
 The safe harbor for a nonsigning preparer asks two questions, and the 20% matters only below \$400,000:
 
 ```drawing
+id: FIG-REG-00010
 # When is a portion too small to count?
 text: Two questions about the item that a nonsigning preparer worked on. Is it less than $10,000? If so, it is not substantial. Is it less than $400,000, and also less than 20% of gross income? If so, it is not substantial. If neither is true, look at how much of the tax depends on it.
 slide: reg/1.1/size/2
@@ -690,6 +698,7 @@ Advice makes someone a nonsigning preparer only when it is about events that **h
 An adviser who planned a deal often gets a question about it later, so a little follow-up is ignored: time spent after the event does not count if it is **less than 5%** of all the time that the person spent on the position. The rule also works against anyone who tries to use it. The earlier hours do count if the position comes mainly from that advice, the advice was given early mainly to avoid becoming a preparer, and the adviser confirmed it afterward for the return.
 
 ```drawing
+id: FIG-REG-00011
 # Advice counts once the deal is done
 text: A timeline of one deal. Before the client signs, advice about it is tax planning, which does not count toward being a preparer. After the client signs, advice about the return counts.
 slide: reg/1.5/deal/2
@@ -1027,6 +1036,7 @@ The **willful or reckless understatement penalty** applies when an understatemen
 In both penalties, the flat amount is a floor. It decides the penalty while the fee is small, and the percentage takes over once the fee is large enough: above \$2,000 for an unreasonable position, and above about \$6,667 for willful or reckless conduct.
 
 ```drawing
+id: FIG-REG-00012
 # A small fee still costs the flat amount
 text: Two lines that show the penalty for fees from $0 to $10,000. The unreasonable position penalty is $1,000 up to a fee of $2,000, and half of the fee above that. Marcus's $3,000 fee costs him $1,500. The willful or reckless understatement penalty is $5,000 up to a fee of about $6,667, and 75% of the fee above that. Sarah's $10,000 fee costs her $7,500.
 slide: reg/1.4/flat/2

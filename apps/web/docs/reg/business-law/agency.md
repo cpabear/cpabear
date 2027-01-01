@@ -66,6 +66,7 @@ A principal is bound by an agent's contract only if the agent acted with authori
 > **Example:** Kodiak Inc. has always let its sales manager sign contracts with vendors. It secretly revokes that authority but does not tell the vendors. When the sales manager signs a new contract, Kodiak Inc. is bound, because the vendor reasonably relied on the authority Kodiak Inc. appeared to give.
 
 ```drawing
+id: FIG-REG-00032
 # The vendor never heard that the authority was gone
 text: Kodiak Inc. told its sales manager that the authority to sign was revoked, so the manager has no actual authority. To the vendor, Kodiak showed nothing new, so the manager still has apparent authority, and the new contract binds Kodiak.
 slide: reg/3.1/people/2
@@ -185,6 +186,7 @@ Once ratification takes effect, it binds both sides: the principal is bound to t
 > **Example:** Without authority, Bear Co.'s agent signs a contract in Bear's name to buy 500 tents from Kodiak Inc. for \$40,000. On May 3, before Bear has decided anything, Kodiak tells Bear it is withdrawing because it has found a better buyer. Bear's attempt to ratify on May 5 comes too late, and there is no contract. If Bear had ratified on May 2, Kodiak would have been bound, and the agent would have owed nothing to either party.
 
 ```drawing
+id: FIG-REG-00033
 # Kodiak withdraws before Bear Co. ratifies
 text: A timeline. The agent signs without authority, and until Bear Co. ratifies, nobody is bound. Kodiak withdraws on May 3, so when Bear tries to ratify on May 5, there is nothing left to ratify.
 slide: reg/3.1/timing
@@ -284,6 +286,7 @@ Neither duty covers losses the agent brings on itself. The principal owes nothin
 > **Example:** Honey Security authorizes an agent to lease office space for it without revealing its identity. When Honey Security falls behind on the rent, the landlord collects \$9,000 from the agent. The agent also spent \$400 on authorized travel to find the space and paid a \$150 fine for parking illegally on one visit. Honey Security owes the agent \$9,400: \$9,000 to indemnify her and \$400 to reimburse her. The fine was for her own violation, so she bears it.
 
 ```drawing
+id: FIG-REG-00034
 # The rent ends up with Honey Security
 text: The agent pays the landlord $9,000 of rent, because she is personally liable on the lease. Honey Security pays the agent $9,400, which is the $9,000 and her $400 of travel. She pays the $150 fine herself.
 slide: reg/3.2/pay/3
@@ -346,6 +349,7 @@ An agent who signs a contract without any authority, actual or apparent, is pers
 What the agent writes on the lease can tell the landlord more, or nothing at all:
 
 ```drawing
+id: FIG-REG-00035
 # Three ways to sign the same lease
 text: Three signed leases. Signed for Honey Security, the lease names a disclosed principal. Signed for "a client", it has a partially disclosed principal. Signed by the agent alone, it has an undisclosed principal. The agent is personally liable on the second and the third.
 slide: reg/3.2/names/2
@@ -418,6 +422,7 @@ An agent who signs without authority is usually liable for breaching the implied
 So when the agent of a disclosed principal had no actual authority, and the principal does not ratify, two more questions settle who is bound:
 
 ```drawing
+id: FIG-REG-00036
 # The agent had no actual authority. Who is bound?
 text: Two questions in order. If the third party knew that there was no authority, nobody is bound. If it did not know, and the principal made it look as if the agent had authority, the principal is bound. Otherwise, only the agent is liable.
 fork
@@ -452,6 +457,7 @@ A principal is liable for the **torts** of an **employee** committed within the 
 > **Example:** A Bear Co. delivery driver stops for coffee on the route and rear-ends another car. The stop is a detour, so Bear Co. is liable. If the driver instead takes the van on a weekend trip to visit family and causes the same accident, the trip is a frolic, and only the driver is liable.
 
 ```drawing
+id: FIG-REG-00037
 # A detour is still the job, and a frolic is not
 text: A map of two trips by a Bear Co. driver. On the way to a customer, a short stop for coffee is a detour, so Bear Co. and the driver are both liable for an accident. A weekend trip to visit family is a frolic, so only the driver is liable.
 slide: reg/3.2/route/2
@@ -507,6 +513,7 @@ A frolic does not last forever. Once the employee **goes back to the employer's 
 > **Example:** Nora drives a flower van for Bear Co. With one delivery left, she drives 40 miles the other way to see her brother's new boat, and she backs into a fence at the lake. That is a frolic, and only Nora is liable. Two hours later, she is back in town with the flowers, and she hits a mailbox near her last customer's house. She is at work again, so Bear Co. and Nora are both liable.
 
 ```drawing
+id: FIG-REG-00038
 # At 5:00, the frolic is over
 text: A timeline of Nora's afternoon. At 3:00 she breaks the fence at the lake, on her own trip. At 5:00 she is back in town with the flowers, and from then on she is doing Bear Co.'s work. At 5:20 she hits a mailbox near her customer, so both are liable for it.
 slide: reg/3.3/van/3
@@ -639,6 +646,7 @@ In a question about who is liable, one fact usually decides, so it helps to ask 
 - **A bucket of paint.** Panda Industries hires a painting company to paint its office by Friday. The painters bring their own ladders and decide how to work, and one of their buckets falls on a parked car. They are independent contractors, so **only the painting company** is liable. If a manager from Panda had stood there all day and told them where to put the ladder, when to hurry, and where to hang the bucket, Panda would have kept control over how the work was done, and **both** could be liable.
 
 ```drawing
+id: FIG-REG-00039
 # One fact changes, and so does the answer
 text: A table of the six cases, who pays in each, and who pays once one fact changes. The hotel chairs: Grizzly Inc., then nobody. The painting for a client: the client and Leo, then only the client. The blocks for a secret buyer: the company and the man, then only the man. The pitcher and the fan: he could, and the team too, then only the pitcher. The flower van: only the driver, then the driver and Bear Co. The bucket of paint: only the painters, then the painters and Panda Industries.
 slide: reg/3.3/recap
@@ -738,6 +746,7 @@ When an agency is ended by act of the parties, the agent's **apparent authority*
 Suppose Bear Co. fires its buyer on August 1, but a supplier that has dealt with the buyer for years gets no notice until August 20. An order that the buyer signs with that supplier on August 10 still binds Bear Co.:
 
 ```drawing
+id: FIG-REG-00040
 # Firing the buyer ends only the actual authority
 text: A timeline of August. Bear Co. fires its buyer on August 1, which ends the actual authority. The apparent authority lasts until August 20, when the supplier gets actual notice, so the order that the buyer signs on August 10 binds Bear Co.
 slide: reg/3.1/notice

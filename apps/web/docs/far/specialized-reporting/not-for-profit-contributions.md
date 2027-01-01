@@ -12,6 +12,7 @@ The [Not-for-Profit Financial Statements](./not-for-profit-financial-statements.
 NFP revenue falls into two broad groups: **exchange transactions** and **contributions**.
 
 ```mermaid
+%% FIG-FAR-00311
 graph TD
     A[NFP Revenue] --> B[Exchange Transactions]
     A --> C[Contributions]
@@ -46,6 +47,7 @@ A **contribution** is an unconditional, voluntary, nonreciprocal transfer of ass
 A promise is **conditional** only if it contains both a **barrier** (something the NFP must achieve, or that must happen, before it is entitled to the assets) and a **right of return** of assets transferred or a **right of release** from the promise if the barrier is not overcome. A restriction on how the money may be used is **not** a condition. A gift "for scholarships" is unconditional and restricted; a gift "if you raise a matching \$500,000" is conditional.
 
 ```drawing
+id: FIG-FAR-00312
 # "If" decides when, and "for" decides which class
 text: Two gifts. "If you raise a matching $500,000" is a condition, so there is no revenue until the money is raised. "For scholarships" is a restriction, so the gift is revenue now, with donor restrictions.
 slide: far/15.2/condition/4
@@ -129,6 +131,7 @@ Dr. Bequest receivable[a] 100,000
 ```
 
 ```drawing
+id: FIG-FAR-00313
 # The court's decision makes it revenue, not the will or the cash
 text: A timeline of four years. In Year 1, the donor tells Bruin about her will, and until the court acts, Bruin has only an intention to give and records nothing. In December, Year 3, the court declares the will valid, and Bruin has $100,000 of revenue. In Year 4, the estate pays, which is only cash.
 slide: far/15.2/wills
@@ -247,6 +250,7 @@ The same three things happen every year until nothing is left. The balance of ne
 Each year's revenue after Year 1 is 5% of the balance before it, and Year 6 takes up \$1 of rounding.
 
 ```drawing
+id: FIG-FAR-00314
 # What is left of the pledge, year by year
 text: Five stacked columns, one for each December 31 from Year 1 to Year 5. Each column is the amount promised and not yet collected. In Year 1, $389,653 of the $500,000 is the net receivable, and the other $110,347 is the discount and the allowance together. In Year 2, $319,136 is left with $80,864 over it, in Year 3, $245,093 with $54,907, in Year 4, $167,348 with $32,652, and in Year 5, $85,715 with $14,285. The last payment, in Year 6, brings all of it to zero.
 slide: far/15.3/years/2
@@ -324,6 +328,7 @@ A pledge can also have a purpose. A donor who promises money in later years for 
 A pledge to buy or build a long-lived asset is an exception. The donor's own words count for more than an implied date, so the pledge is generally released when the asset is placed in service, even if some payments are not due yet.
 
 ```drawing
+id: FIG-FAR-00315
 # The release waits for the last restriction
 text: A timeline of Year 2 and Year 3 for a $60,000 pledge made on December 31, Year 1, for vaccinations. The $80,000 spent during Year 2 is too early, so it releases nothing. The pledge is due on December 31, Year 2, which meets the time restriction. The $60,000 spent during Year 3 meets the purpose, and the pledge is released.
 slide: far/15.3/change/4
@@ -588,6 +593,7 @@ Contributed nonfinancial assets (gifts in kind) are presented as a **separate li
 Fair value has to come from the right **market**, one where the goods can be sold. In the FASB's illustrative example for contributed nonfinancial assets, an NFP values donated food, clothing, and household goods at wholesale prices for similar products in the United States. It also receives medicines that cannot legally be sold in the United States, and it values those at wholesale prices in the countries where they can be sold, not at U.S. prices.
 
 ```drawing
+id: FIG-FAR-00316
 # The price comes from a market where the goods can be sold
 text: Two gifts and their markets. Canned food is valued at wholesale prices in the United States. Medicine that cannot be sold in the United States is valued at wholesale prices where it can be sold.
 slide: far/15.8/food/3
@@ -754,6 +760,7 @@ Dr. Costs of direct benefits to donors[x] 80
 ```
 
 ```drawing
+id: FIG-FAR-00317
 # Only what the guest pays above the dinner's value is a gift
 text: Two bars on the same scale. The $500 ticket is $120 of special event revenue, the fair value of the dinner, and $380 of contribution revenue. The $80 that the dinner costs Grizzly is an expense, costs of direct benefits to donors.
 slide: far/15.5/gala
@@ -797,6 +804,7 @@ Dr. Cash[a] 100,000
 Sometimes a donor gives assets to one organization (the **recipient**, such as a community foundation) for the benefit of another (the **specified beneficiary**). Whether the recipient has received a contribution or is simply acting as an agent depends on two factors:
 
 ```mermaid
+%% FIG-FAR-00318
 graph TD
     A[Donor transfers assets to Recipient Entity] --> B{Does the recipient have variance power?}
     B -->|Yes| C[Recipient records contribution revenue]
@@ -824,6 +832,7 @@ In the last case the foundation is only an agent or intermediary, so the transfe
 The specified beneficiary, Bear Valley Hospital, recognizes its **right to the assets** held by the recipient **unless** the donor explicitly granted the recipient variance power. If the two entities are financially interrelated, the hospital reports an **interest in the net assets** of the foundation. Otherwise, it reports a receivable (or a beneficial interest) and contribution revenue.
 
 ```drawing
+id: FIG-FAR-00319
 # When the foundation is only an agent, the revenue is the hospital's
 text: Money on its way from Panda Industries through Bruin Community Foundation to Bear Valley Hospital. Panda gives $300,000. The foundation has the cash and an equal liability to the hospital. The hospital has a $300,000 receivable and $300,000 of contribution revenue.
 slide: far/15.4/pass

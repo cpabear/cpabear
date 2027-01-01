@@ -85,6 +85,7 @@ Management prepares the financial statements, so its answers to the auditor's qu
 **Example:** Polar Inc.'s CFO tells the auditor that Polar's sales terms did not change during the year. Polar's sales director mentions that, to reach a year-end target, the sales team gave several large distributors the right to return unsold goods through March. Rights of return affect how much revenue Polar can recognize, so the auditor now has a revenue risk that management's answers did not reveal.
 
 ```drawing
+id: FIG-AUD-00083
 # Two people at Polar give two answers
 text: Polar's CFO says that the sales terms did not change. Its sales director says that large distributors may return unsold goods through March, which gives the auditor a revenue risk to look into.
 slide: aud/5.2/stand/2
@@ -132,6 +133,7 @@ $$\text{RMM} = \text{Inherent Risk} \times \text{Control Risk}$$
 Picture a hundred audits with the same risks: inherent risk of 80%, control risk of 25%, and detection risk of 25%. A material misstatement gets into 80 of the 100 sets of statements. The controls miss 25% of those, or 20, and the auditor's procedures miss 25% of what is left, or 5. RMM is 20%, and audit risk is 5%. It is only a picture: in a real audit, each risk is a judgment about one set of statements, not a count of audits.
 
 ```drawing
+id: FIG-AUD-00084
 # Out of 100, five get past everyone
 text: Three bars out of 100. Inherent risk of 80% means that 80 sets of statements have a material misstatement. Control risk of 25% means that the controls stop 60 of those and miss 20. Detection risk of 25% means that the auditor finds 15 of the 20 and misses 5, so audit risk is 5%.
 slide: aud/5.1/hundred
@@ -188,6 +190,7 @@ Inherent risk is assessed on a **spectrum**, from lower to higher, by considerin
 Compare the film costs with three other items at Cub. The premium for a year of insurance is one bill, spread evenly over twelve months. The merchandise in Cub's warehouse is easy to count and to price, but also easy to steal. And one license fee, six times as large as materiality, was recorded two days before year-end. A mistake about its date is not very likely, but it would be very large.
 
 ```drawing
+id: FIG-AUD-00085
 # Four of Cub's numbers on the AICPA's spectrum
 text: A scale of inherent risk from lower to higher, with its upper end in green. The insurance premium is at the low end, the merchandise is in the middle, and the large license fee and the film costs are close to the upper end.
 slide: aud/5.2/sig
@@ -261,6 +264,7 @@ In most engagements, testing controls is optional when the auditor prefers a sub
 **Example:** Sloth Security separates its cash disbursement duties: one person prepares payments, another approves them, and a third reconciles the bank account. The auditor tests these controls, finds them operating effectively, and assesses control risk for the disbursement assertions as low.
 
 ```drawing
+id: FIG-AUD-00086
 # When can control risk be below the maximum?
 text: Two questions in order. Does the auditor test the control? If not, control risk is at the maximum, and the risk of material misstatement equals inherent risk. Did it operate effectively? If not, control risk is often at the maximum. If both answers are yes, control risk is below the maximum.
 slide: aud/5.1/untested/3
@@ -373,6 +377,7 @@ Some financial statement level risks raise doubts about whether the statements c
 A **significant risk** is an identified risk of material misstatement for which the assessed inherent risk is **close to the upper end of the spectrum**, or one that another standard says must be treated as significant. The risks that must always be treated as significant include the **fraud risks** (the presumed risk in revenue recognition and the risk of management override, covered in [Fraud Risk](./fraud-risk.md)) and significant related party transactions outside the normal course of business (covered in [Auditing Related Parties](../auditing-specific-accounts-and-transactions/auditing-related-parties.md)). PCAOB standards define a significant risk more briefly, as a risk of material misstatement that requires special audit consideration, and also treat every fraud risk as significant.
 
 ```drawing
+id: FIG-AUD-00087
 # Always significant under the AICPA's standards
 text: Three risks that the AICPA's standards always treat as significant, wherever they sit on the spectrum. Management override, the presumed fraud risk in revenue, and significant related party transactions outside the normal course of business.
 slide: aud/5.2/sig/3
@@ -433,6 +438,7 @@ After identifying the significant classes of transactions, account balances, and
 **Worked example:** During planning for Koala Inc. (overall materiality \$1,000,000), two material balances were left off the initial list of significant accounts because inherent risk appeared low: **prepaid insurance** (\$1,200,000, covering a single annual policy) and **customer deposits** (\$1,300,000, historically routine). Applying the AICPA stand-back requirement, the auditor evaluates both material items again. Prepaid insurance has no new risk factors and stays off the significant list. However, inquiries of IT staff reveal that customer deposits moved to a new billing system in October (the **change** inherent risk factor), creating a reasonable possibility of a material completeness or cutoff misstatement. The auditor adds customer deposits to the significant list and plans substantive procedures for its relevant assertions.
 
 ```drawing
+id: FIG-AUD-00088
 # Which items get a second look under the AICPA's standards?
 text: Two questions in order, under the AICPA's standards. Is the item material? If not, it needs no second look. Was it left off the list of significant items? If not, it already gets substantive procedures. If both answers are yes, the auditor stands back and asks whether it belongs off the list.
 slide: aud/5.2/stand/3
@@ -517,6 +523,7 @@ Two findings most often force a revision. Tests of controls may show that a cont
 **Example:** The auditor of Bear Co. sets audit risk at 5% and assesses inherent risk for the existence of receivables at 80%. It plans to rely on the billing control that matches each invoice to a signed shipping document and assesses control risk at 25%, so planned detection risk is 5% ÷ (80% × 25%) = 25%. Tests of controls then show that the billing clerks stopped matching invoices in the third quarter. The auditor cannot rely on the control, raises control risk to 100%, and revises detection risk to 5% ÷ (80% × 100%) = 6.25%. It confirms more balances, moves the confirmations to year-end, and adds tests of cash received after year-end.
 
 ```drawing
+id: FIG-AUD-00089
 # When the control fails, the auditor can miss far less
 text: Bear Co.'s risks as planned and after the tests of controls. Control risk goes from 25% to 100%, so the risk of material misstatement goes from 20% to 80%, and detection risk has to come down from 25% to 6.25%. Audit risk stays at 5%.
 slide: aud/5.1/moves

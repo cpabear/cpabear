@@ -29,6 +29,7 @@ The chapter starts with protecting networks and remote access, then vulnerabilit
 **Example:** **Kingfisher Industries** separates its finance systems from the network on its manufacturing floor. When malware infects a machine on the factory network, segmentation keeps it from spreading to the systems that hold financial data.
 
 ```drawing
+id: FIG-ISC-00099
 # The malware stays on the factory floor
 text: Kingfisher Industries' two networks with a wall between them. On the factory floor, malware has infected a machine and can spread to others there. It cannot cross to the finance systems on the other side.
 svg h=356
@@ -188,6 +189,7 @@ System hardening removes everything a system does not need: unused services and 
 Both can use **signature-based detection**, which compares traffic with known attack patterns and works well against known threats, and **anomaly-based detection**, which learns normal behavior and flags departures from it, catching some new (zero-day) attacks at the cost of more false positives.
 
 ```drawing
+id: FIG-ISC-00100
 # One watches a copy, the other stands in the way
 text: Traffic from the internet to a server, twice. An intrusion detection system watches a copy of the traffic from the side and raises an alert. An intrusion prevention system sits in the path itself and blocks the attack before it reaches the server.
 svg h=384
@@ -271,6 +273,7 @@ Whatever the type, a sound rule set ends by denying anything not explicitly allo
 **Example:** **Bear Co.**'s ordering website must accept web traffic from anyone, so its network firewall leaves the web server's port open. An attacker who types database commands into the order form sends ordinary-looking web traffic through that open port, and the network firewall passes it. A WAF, which reads the content of each request, can recognize the attack and block it.
 
 ```drawing
+id: FIG-ISC-00101
 # Only the web firewall reads the attack
 text: An attacker types database commands into the order form on Bear Co.'s website. The network firewall sees ordinary web traffic for an open port and lets it pass. The web application firewall reads the content of the request and blocks it, so the attack never reaches the website.
 svg h=340
@@ -433,6 +436,7 @@ An uncredentialed scan probes each system over the network, so it sees only the 
 The layers are often pictured from the outside in, with policies wrapped around everything and the data at the center:
 
 ```drawing
+id: FIG-ISC-00102
 # The data sits behind six other layers
 text: Seven layers, one inside the other, each with an example. From the outside in: policies such as training, physical security such as locks, the perimeter with its firewalls, the network with its separate zones, each host with its hardening, the application with its web application firewall, and at the center the data itself, protected by encryption.
 svg h=400
@@ -771,6 +775,7 @@ A single control can play more than one role. Anti-malware software **prevents**
 **Example:** **Bear Co.** suffers a ransomware attack. Its preventive controls (email filtering and the firewall) fail to stop the phishing email. Its detective controls (EDR and a security information and event management, or SIEM, system) spot the mass encryption within minutes, and its corrective controls (isolating the affected machines and restoring from backups) limit the data loss to less than an hour of transactions.
 
 ```drawing
+id: FIG-ISC-00103
 # Spotted in minutes, so little data was lost
 text: Bear Co.'s ransomware attack in three steps. The preventive controls, email filtering and the firewall, miss the phishing email. The detective controls, EDR and SIEM, spot the mass encryption within minutes. The corrective controls isolate the machines and restore the backups, so less than an hour of transactions is lost.
 svg h=426
@@ -979,6 +984,7 @@ Multi-factor authentication defeats a stolen password, but not every second fact
 **Example:** **Panda Industries** gives its finance staff FIDO2 security keys. When an employee follows a link to a fake sign-in page and enters her password, her key will not respond to the fake site, so the attacker holds a password and nothing more.
 
 ```drawing
+id: FIG-ISC-00104
 # The security key ignores a fake page
 text: What a fake sign-in page gets from three sign-in methods. A password is typed in and stolen. A code from an authenticator app is typed in too, and relayed to the real site within seconds. A FIDO2 security key answers only the genuine site, so it gives the fake page no answer.
 svg h=500
@@ -1090,6 +1096,7 @@ The blueprint's three models are not the only ones; two more often appear in sce
 **Example:** **Panda Industries** lets regional sales managers see customer records only for their own region, and only from company-managed laptops. When a manager moves from the East region to the West, she sees the West's records as soon as HR updates her region attribute, with no new role to create.
 
 ```drawing
+id: FIG-ISC-00105
 # One changed attribute moves her access
 text: A regional sales manager at Panda Industries moves from East to West. As soon as HR changes her region attribute, she sees the West's customer records instead of the East's, with no new role to create.
 svg h=360

@@ -28,6 +28,7 @@ ADP, which runs payroll for other companies, shows the size of the problem. In t
 **Example:** Bear Co. outsources payroll to a payroll processor that maintains employee data, calculates pay and withholdings, issues payments, and files payroll tax returns. Payroll is a significant class of transactions for Bear Co., so its auditor needs to understand the processor's controls. The auditor obtains the processor's SOC 1 report.
 
 ```drawing
+id: FIG-AUD-00150
 # Two companies, each with an auditor of its own
 text: Four parties. On the left, Bear Co. is the user entity, and below it is its auditor, the user auditor, who audits Bear's financial statements. On the right, the payroll processor is the service organization, and below it is the CPA it hires, the service auditor, who examines the processor's controls. Bear outsources its payroll to the processor. The service auditor's SOC 1 report goes, by way of the processor, to the user auditor.
 slide: aud/6.13/who/2
@@ -81,6 +82,7 @@ At the far end of high interaction, the auditing requirements for service organi
 **Example:** Bear Co. holds a portfolio of bonds managed by an investment manager with full discretion to buy and sell, and the manager's monthly statements are Bear's only record of the trades. Bear's operating cash is in a checking account at its bank, and Bear records and reconciles every transaction itself. The investment manager's controls are central to the audit of the investments, so the auditor obtains its SOC 1 report. The bank's processing of Bear's checks falls outside the service organization requirements.
 
 ```drawing
+id: FIG-AUD-00151
 # The less Bear can check, the more the provider's controls matter
 text: Three services in order. The bank only processes what Bear authorizes, and Bear keeps its own records, so service organization rules do not apply. The payroll processor has a high degree of interaction: Bear approves the changes and reviews the payroll register. The investment manager has a low degree of interaction: it decides on the trades, and its statements are the only record.
 cards h=200
@@ -287,6 +289,7 @@ Amazon Web Services, which runs other companies' systems, shows how the pieces f
 **Example:** Panda Industries' payroll processor issues a SOC 1 Type 2 report for October 1, Year 1, through September 30, Year 2, and a bridge letter for October through December, Year 2. Panda's auditor, relying on the processor's controls for Year 2, also tests Panda's monthly review of the payroll register for October through December.
 
 ```drawing
+id: FIG-AUD-00152
 # The report ends three months before Panda's year does
 text: Two bars. Panda's year runs from January 1 to December 31, Year 2. The processor's SOC 1 Type 2 report covers October 1, Year 1, to September 30, Year 2. The last three months of Panda's year are the gap, with a bridge letter and the auditor's own test of Panda's monthly review.
 slide: aud/6.13/gap
@@ -350,6 +353,7 @@ The user auditor cannot stop at the opinion. Its question is narrower than the s
 **Example:** Kodiak Partners' investment custodian receives an unmodified opinion. The report shows that, in a sample of 40 trades, the review of trade confirmations was not performed for 3, all in the same month, when the reviewer was on leave. Kodiak's auditor, who planned to rely on that review, considers the cause and extends its testing of Kodiak's own reconciliations of its holdings to cover that month.
 
 ```drawing
+id: FIG-AUD-00153
 # The opinion is clean, and one month is still a problem
 text: The custodian's SOC 1 Type 2 report has an unmodified opinion. Of 40 trades sampled, 3 had no review of the trade confirmation, all in the same month. The service auditor asks whether the control objective was achieved, and the answer is yes. Kodiak's auditor asks whether it can rely on this review, and the answer is not for that month.
 slide: aud/6.13/tests
@@ -401,6 +405,7 @@ Service organizations design their systems assuming that each customer will perf
 If Kodiak Partners does not perform these controls, the control objectives in the report may not be achieved for Kodiak Partners, whatever the custodian does. The auditor cannot rely on those controls without more testing.
 
 ```drawing
+id: FIG-AUD-00154
 # The objective rests on both sides
 text: One control objective stands on two supports. On the left are the custodian's controls, which the service auditor tests. On the right are Kodiak's own controls, the CUECs, which are not tested in the report. Kodiak's auditor tests them if it plans to rely on them.
 slide: aud/6.13/half
@@ -450,6 +455,7 @@ Under the carve-out method, the description also identifies **complementary subs
 **Example:** Honey Entertainment uses a benefits administrator that relies on a subservice organization to process health claims. The administrator's SOC 1 report uses the carve-out method. If the claims processing is significant to Honey Entertainment's financial statements, its auditor obtains the subservice organization's SOC 1 report or performs other procedures to address those controls.
 
 ```drawing
+id: FIG-AUD-00155
 # What the administrator's report covers
 text: The same two companies twice, with a dashed line around what the benefits administrator's SOC 1 report covers. The administrator is the service organization, and the claims processor is the subservice organization. Under the inclusive method, the line goes around both. Under the carve-out method, which Honey's administrator uses, it goes around the administrator alone, so Honey's auditor may need evidence about the claims processor from somewhere else.
 slide: aud/6.13/half/3
@@ -530,6 +536,7 @@ The user auditor should **not refer** to the work of the service auditor in a re
 **Example:** Panda Industries, a private company, uses a service organization to process most of its sales. The service organization refuses to provide a SOC 1 report or allow the auditor to perform procedures, and Panda Industries' own records are not detailed enough to test sales substantively. The auditor concludes that the possible effects are material but not pervasive and issues a qualified opinion because of the scope limitation.
 
 ```drawing
+id: FIG-AUD-00156
 # Three answers lead Panda's auditor to a qualified opinion
 text: Three questions in order. Is there a suitable SOC 1 report? If yes, use it. For Panda, no. Is there enough evidence from another source? If yes, use that. For Panda, no, which is a scope limitation. Are the possible effects pervasive as well as material? For Panda, no, so the opinion is qualified. If they were pervasive, it would be a disclaimer of opinion.
 slide: aud/6.13/none/2

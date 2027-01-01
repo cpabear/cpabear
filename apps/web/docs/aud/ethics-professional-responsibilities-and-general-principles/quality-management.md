@@ -29,6 +29,7 @@ When a firm has no working system, the damage is not one bad audit. In May 2024,
 The system has eight components. Two are **processes** that run through everything else: the firm's risk assessment process and its monitoring and remediation process. The other six cover the areas in which the firm sets quality objectives.
 
 ```drawing
+id: FIG-AUD-00058
 # Two processes run through the other six AICPA components
 text: Two of the system's eight components are processes that run the whole length of the system: risk assessment, and monitoring and remediation. Between them are the other six: governance and leadership, ethical requirements, accepting and keeping clients, engagement performance, resources, and information and communication.
 slide: aud/3.8/parts
@@ -102,6 +103,7 @@ Responsibility is assigned to people. The firm's managing partner (or equivalent
 Behind that risk is a quality objective: the people assigned to each engagement have the competence to perform it well.
 
 ```drawing
+id: FIG-AUD-00059
 # From an objective to a response, under AICPA standards
 text: The objective is that every team has the competence its engagement needs. The risk is that teams on clients with complex Level 3 fair values may lack valuation expertise. The response is to put a member with valuation training on each such team and to consult the firm's specialists.
 slide: aud/3.8/risk
@@ -158,6 +160,7 @@ An **engagement quality review** is an objective evaluation of the significant j
 Under AICPA quality management standards, a firm's policies must require an engagement quality review when law or regulation requires one, and for any other engagement for which the firm decides a review is an appropriate response to its quality risks. Common triggers include significant public interest (for example, an entity with many outside lenders or investors), unusual circumstances or new industries, significant going concern doubt, and complex estimates. Under PCAOB standards, every **audit of an issuer**, and every review of an issuer's interim financial information, requires an engagement quality review.
 
 ```drawing
+id: FIG-AUD-00060
 # When does an engagement need a quality review?
 text: The audit of an issuer, or a review of its interim financial information, always needs one under PCAOB standards. Any other engagement needs one under AICPA standards if law or regulation requires it, or if the firm's own policies call for it. Otherwise none is required.
 slide: aud/3.8/which/2
@@ -194,6 +197,7 @@ The reviewer must have the competence, capability, time, and authority to perfor
 Suppose that a partner led the audits of Grizzly Industries, an issuer, for Years 1 and 2. For the Year 3 audit, the two audits before it are Years 1 and 2, and for the Year 4 audit, they are Years 2 and 3. The partner led at least one of each pair, so the partner can review neither. The two audits before Year 5 are Years 3 and 4, so the partner may review that one.
 
 ```drawing
+id: FIG-AUD-00061
 # The PCAOB's two years before a former lead can review
 text: Five audit years of an issuer. The partner leads the audits of Years 1 and 2, sits out Years 3 and 4 under PCAOB standards, and can be the quality reviewer from Year 5. For a nonissuer, AICPA standards set no number of years.
 slide: aud/3.8/can/2
@@ -551,6 +555,7 @@ Monitoring and remediation feed the evaluation that AICPA quality management sta
 The three conclusions mirror the auditor's unmodified, qualified, and adverse opinions. A deficiency is pervasive when, for example, it affects several components of the system, several offices, or a substantial share of a type of engagement, or when the part of the firm it affects is fundamental to the firm as a whole. A severe deficiency that has been remediated, with its effects corrected by the time of the evaluation, need not stand in the way of the first conclusion. After either of the other two, the firm must take prompt and appropriate action and communicate the conclusion to engagement teams and others whose responsibilities it affects, and to outside parties as its policies require.
 
 ```drawing
+id: FIG-AUD-00062
 # The three conclusions of the annual evaluation
 text: If no severe deficiency is still open, the system provides reasonable assurance, like an unmodified opinion. If one is open but is not pervasive, the system provides it except for that matter, like a qualified opinion. If it is severe and pervasive, the system does not provide it, like an adverse opinion.
 slide: aud/3.8/yearly/2

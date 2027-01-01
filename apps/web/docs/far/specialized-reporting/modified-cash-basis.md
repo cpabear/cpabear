@@ -70,6 +70,7 @@ Entities do not all choose the same modifications. The framework is more flexibl
 Capitalizing the \$50,000 truck, for example, and depreciating it straight-line over five years would spread its cost over the years of use:
 
 ```drawing
+id: FIG-FAR-00337
 # The modified cash basis spreads the cost of the truck
 text: Two bars of $50,000. On the cash basis, the whole cost of the truck is an expense of Year 1. On the modified cash basis, it is an expense of $10,000 in each of Years 1 to 5.
 slide: far/16.5/modified
@@ -251,6 +252,7 @@ $$
 The first formula is easier to see as two bars, with this year's collections for this year's work in green:
 
 ```drawing
+id: FIG-FAR-00338
 # Of the $240,000 collected, $220,000 is for this year's work
 text: Two bars. Kodiak collected $240,000: $15,000 for last year's work, $220,000 for this year's, and $5,000 for next year's. Its revenue is $253,000: the $220,000, $25,000 that clients still owe for this year's work, and $8,000 that they paid in advance last year.
 slide: far/16.4/receivable/2
@@ -330,6 +332,7 @@ $$
 Panda Industries paid suppliers \$100,000 during a year in which its accounts payable to suppliers rose from \$10,000 to \$14,000 and its inventory fell from \$30,000 to \$25,000. Its purchases were \$100,000 + \$14,000 - \$10,000 = \$104,000, and its cost of goods sold was \$30,000 + \$104,000 - \$25,000 = \$109,000. Both changes push cost of goods sold above the cash paid: Panda bought goods it has not yet paid for, and it sold goods it had bought in an earlier year.
 
 ```drawing
+id: FIG-FAR-00339
 # Panda's two steps, in two accounts
 text: Two T accounts. Accounts payable begins at $10,000, goes down by the $100,000 of cash paid, and ends at $14,000, so purchases were $104,000. Inventory begins at $30,000, goes up by the $104,000 of purchases, and ends at $25,000, so $109,000 was sold.
 slide: far/16.4/goods/2
@@ -425,6 +428,7 @@ Inventory and payables to suppliers belong in the table only when the starting f
 Kodiak Partners shows how it works. Its modified cash basis statement reported an excess of revenues over expenses of \$84,000, after depreciation. Receivables rose \$10,000 (add), unearned fees fell \$3,000 (add), salaries payable rose \$2,000 (subtract), prepaid rent fell \$1,000 (subtract), and, if the note carries 6%, \$1,500 of interest payable accrued (subtract): \$84,000 + \$10,000 + \$3,000 - \$2,000 - \$1,000 - \$1,500 = \$92,500. That matches the line-by-line route: \$253,000 of revenue less \$153,000 of salaries and rent, \$6,000 of depreciation, and \$1,500 of interest.
 
 ```drawing
+id: FIG-FAR-00340
 # From the modified cash basis to accrual, one change at a time
 text: A running total of Kodiak's income. It starts at $84,000 on the modified cash basis. Add $10,000 for receivables and $3,000 for unearned fees. Subtract $2,000 for salaries payable, $1,000 for prepaid rent, and $1,500 for interest. Accrual income is $92,500.
 slide: far/16.4/shortcut/3
@@ -454,6 +458,7 @@ The U.S. government publishes a walk like this one too. For fiscal 2025, it repo
 Equity converts with ending balances, not changes, because accrual equity carries every past adjustment forward. Add the year-end receivables and prepaids to modified cash basis equity, and subtract the year-end accrued liabilities and unearned revenue. Kodiak's accrual-basis partners' capital is \$104,000 + \$25,000 + \$2,000 - \$5,000 - \$6,000 - \$1,500 = \$118,500. As a check, its beginning accrual capital was \$20,000 + \$15,000 + \$3,000 - \$8,000 - \$4,000 = \$26,000, and \$26,000 + \$92,500 = \$118,500.
 
 ```drawing
+id: FIG-FAR-00341
 # Net income is about the year, and equity is about its last day
 text: A timeline of one year, from January 1 to December 31. To convert net income, use the changes in the balances over the year. To convert equity, use the balances on December 31.
 slide: far/16.4/equity
@@ -598,6 +603,7 @@ Two more differences come from the tax rules on timing, and they run in opposite
 Suppose Polar Co., which files on the accrual method, collects \$36,000 in December, Year 2, from a tenant for rent covering January through June, Year 3, and at year-end GAAP would accrue a \$50,000 probable loss on a lawsuit that Polar settles and pays for that amount in Year 3. Starting from GAAP pretax income of \$400,000, Polar's income tax basis amount for Year 2 is \$400,000 + \$36,000 + \$50,000 = \$486,000. In Year 3 the differences reverse: income tax basis income will be \$86,000 lower than GAAP income, because GAAP earns the rent and the tax basis deducts the settlement.
 
 ```drawing
+id: FIG-FAR-00342
 # Both differences raise Polar's Year 2 income on the tax basis
 text: A running total. Polar's GAAP pretax income for Year 2 is $400,000. The advance rent, counted early, adds $36,000. The lawsuit, counted late, adds $50,000. On the income tax basis, Year 2 is $486,000.
 slide: far/16.5/timing/3

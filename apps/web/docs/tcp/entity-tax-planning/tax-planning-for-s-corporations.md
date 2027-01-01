@@ -42,6 +42,7 @@ A C corporation that elects S status could otherwise sell its appreciated assets
 > On June 15, 2026, within the recognition period (2023 through 2027), Bear Co. sells the land for \$450,000, a \$200,000 gain with no change in basis since conversion. The recognized built-in gain is the lesser of the \$200,000 gain or the land's \$150,000 built-in gain: **\$150,000**. Assuming taxable income does not limit it, the BIG tax is 21% × \$150,000 = **\$31,500**. The other \$50,000 is post-conversion appreciation and is not subject to the tax. The shareholders report the full \$200,000 gain and a \$31,500 loss for the BIG tax.
 
 ```drawing
+id: FIG-TCP-00113
 # Bear's extra tax stops at the gain from its C years
 text: The $450,000 that Bear Co. gets for its land in 2026. The first $250,000 is basis. The next $150,000 is gain that was there when Bear became an S corporation, and it bears $31,500 of built-in gains tax. The last $50,000 came afterward and bears none.
 stack max=450000 Bear sells its land for $450,000
@@ -291,6 +292,7 @@ Second, selling capital assets does little to raise gross receipts. Gross receip
 > **Example:** Kodiak Corp., an S corporation with AE&P, has \$300,000 of rents from an equipment rental business run by its own staff, \$90,000 of interest, and a \$40,000 gain on investment land it sold for \$500,000. Gross receipts are \$300,000 + \$90,000 + \$40,000 = \$430,000, and 25% of that is \$107,500. Passive investment income is the \$90,000 of interest, so Kodiak passes the test. If the rents were passive, passive investment income would be \$390,000, far above the limit.
 
 ```drawing
+id: FIG-TCP-00114
 # Kodiak's passive income has to stay under $107,500
 text: Kodiak Corp.'s $430,000 of gross receipts, against the limit of 25%, or $107,500. Because its own staff runs the rental business, only the $90,000 of interest is passive, which is below the limit. If the $300,000 of rents were passive too, passive income would be $390,000, far above it.
 stack max=430000 Its own staff runs the rentals
@@ -486,6 +488,7 @@ Under **§1368(e)(3)**, the corporation can elect, with the consent of every sha
 > The election adds \$30,000 of dividend income this year (\$7,140 at a 23.8% rate). In exchange, Cub has no AE&P left, so its passive income can no longer trigger the §1375 tax or end its election.
 
 ```drawing
+id: FIG-TCP-00115
 # The election clears out Cub's old earnings
 text: Cub Entertainment's $250,000 distribution, in two orders. In the usual order, $200,000 comes out tax-free and $50,000 is a dividend, and $30,000 of old earnings is left. With the election, the $80,000 of old earnings comes out first as a dividend, then $170,000 tax-free, and no old earnings are left.
 stack max=250000 The usual order leaves $30,000 behind
@@ -594,6 +597,7 @@ A shareholder can deduct S corporation losses only up to stock basis plus **debt
 A back-to-back loan must have substance: the shareholder must be personally liable to the bank, and the corporation must owe the shareholder. Having the bank lend to the corporation with the shareholder's guarantee does not create debt basis, however the paperwork describes it.
 
 ```drawing
+id: FIG-TCP-00116
 # The loan has to pass through Jordan
 text: Two ways for a bank's $70,000 to reach Polar Inc. When the bank lends straight to Polar and Jordan only guarantees the loan, Jordan gets no debt basis. When the bank lends to Jordan and Jordan lends to Polar, Jordan gets $70,000 of debt basis.
 svg h=450
@@ -662,6 +666,7 @@ The QBI deduction pulls the other way, but only partly. Wages paid to a sharehol
 > **Example:** Jordan owns all of Polar Inc., an S corporation, and works in it full time. Polar earns \$200,000 before paying him, and comparable businesses would pay \$80,000 for his work. If Polar pays him an \$80,000 salary, the salary bears \$12,240 of FICA (15.3% × \$80,000, half paid by Polar, which deducts its share), and the rest of the income passes through free of payroll and self-employment tax. If Polar pays no salary and distributes everything, the IRS can treat \$80,000 of the distributions as wages and assess the payroll taxes, plus penalties and interest. As a sole proprietor, Jordan would owe self-employment tax on the business's net earnings, not just on a salary.
 
 ```drawing
+id: FIG-TCP-00117
 # Skipping the salary does not skip the tax
 text: Polar Inc.'s $200,000 before it pays Jordan. With an $80,000 salary, the salary bears $12,240 of payroll tax, and the other $120,000 is free of it. With no salary, the IRS can treat $80,000 of the distributions as wages, with the same payroll tax, plus penalties and interest.
 stack max=200000 Polar pays Jordan a salary
@@ -750,6 +755,7 @@ After an S election ends, the former shareholders get a limited window, the **po
 Because the window is short, plan the AAA distributions and any contributions needed to free suspended losses as soon as the election ends.
 
 ```drawing
+id: FIG-TCP-00118
 # Shareholders get about a year to finish up
 text: A line from the end of an S election. For about a year, the transition period, cash comes out of the accumulated adjustments account first, tax-free up to stock basis. On its last day, suspended losses can still be deducted, up to stock basis. After it, cash is a dividend as far as earnings and profits go.
 timeline 0..10 pad=0

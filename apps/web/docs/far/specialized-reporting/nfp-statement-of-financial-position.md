@@ -29,6 +29,7 @@ The American Heart Association had [about \$1.59 billion](https://www.heart.org/
 The percentages are our own arithmetic:
 
 ```drawing
+id: FIG-FAR-00320
 # Two nonprofits, and two different mixes
 text: Two bars of net assets on June 30, 2026. At the Wikimedia Foundation, 99% is without donor restrictions and 1% is with them. At the American Heart Association, 43% is without donor restrictions and 57% is with them.
 slide: far/15.1/classes/5
@@ -121,6 +122,7 @@ Before reading on, try the adjustments yourself: for each document, decide what 
 The entries follow the statement's own order: assets first, then liabilities, then the split of net assets between the two classes.
 
 ```drawing
+id: FIG-FAR-00321
 # Eight documents, and three questions
 text: The eight documents, sorted by the question that each one raises. Is it the right amount? The pledge agreement, the broker statement, and the deed and appraisal. Is it revenue yet? The grant letter and the membership records. Is it in the right class? The gift agreement, the equipment invoice, and the board minutes.
 slide: far/15.6/trial/4
@@ -143,6 +145,7 @@ buckets h=190
 An unconditional promise to give is recognized when it is made. One that will be collected over several years is measured at the present value of the cash the NFP expects to receive. Grizzly expects to collect 95% of each installment, or \$95,000 a year, so the pledge is worth \$258,704 today (\$95,000 × 2.7232). The receivable stays at its \$300,000 face amount, reduced by a \$15,000 allowance for uncollectible pledges (5% of \$300,000) and a \$26,296 discount (\$285,000 of expected collections less their \$258,704 present value). The bookkeeper chose the right class: the cash arrives in later years and is restricted to the enclosure, so the revenue is with donor restrictions. Only the amount was wrong.
 
 ```drawing
+id: FIG-FAR-00322
 # The later the installment, the less it is worth today
 text: Three stacked columns, one for each $100,000 installment. The first is worth $90,478 today, after $4,522 of discount and $5,000 that Grizzly does not expect to collect. The second is worth $86,165, after $8,835 and $5,000. The third is worth $82,061, after $12,939 and $5,000. Together they are worth $258,704.
 slide: far/15.6/pledge/2
@@ -351,6 +354,7 @@ Dr. Grants receivable[a] 60,000
 ```
 
 ```drawing
+id: FIG-FAR-00323
 # At year-end, Kodiak's $60,000 is still a liability
 text: A timeline from November 2026 to June 2027. Kodiak advances $60,000 in November 2026, and it is a refundable advance, a liability, at December 31, 2026, and until May 2027. In May 2027, Grizzly is accredited and has $120,000 of revenue. In June 2027, Kodiak pays the other $60,000.
 slide: far/15.2/advance
@@ -579,6 +583,7 @@ The placed-in-service rule applies only when the donor is silent about how long 
 Suppose the donor of the X-ray gift had required Grizzly to use the unit in its rescue program for its whole ten-year useful life. Grizzly would release \$5,000 a year, a tenth of the \$50,000 gift, starting with the few months the unit was in service in 2026. Entry 7 would release only those months' share instead of all \$50,000, and most of the gift would still be in net assets with donor restrictions at December 31, 2026.
 
 ```drawing
+id: FIG-FAR-00324
 # How long the $50,000 stays restricted
 text: A line chart of the part of the $50,000 gift that is still in net assets with donor restrictions. If the donor is silent, all $50,000 is released in September 2026, when the unit is placed in service. If the donor requires ten years of use, $5,000 a year is released, and the last of it in September 2036.
 chart h=500 x=2026..2037 y=0..60000:20000 $ xt="2026.7 In service, 2031.7 5 years later, 2036.7 10 years later" right=60
@@ -617,6 +622,7 @@ The invoice in entry 7 was easy to match with its gift. Often there is no such m
 - **The gift is for a later time.** Money with a time restriction is not available until that time comes. An expense in Year 1 does not release a gift that the donor gave for Year 2.
 
 ```drawing
+id: FIG-FAR-00325
 # The bill is paid. Is the gift released?
 text: Three questions in order. Was the expense for the purpose that the donor named? Has the time that the donor named come? Did the NFP itself bear the cost, rather than another outside source, such as a state grant? If the answer to any of them is no, the gift is still restricted. If all are yes, the gift is released, up to the amount of the expense.
 stairs
@@ -889,6 +895,7 @@ Financial assets available for general expenditures within one year | $1,194,000
 Set against the \$3,227,704 of total assets on the statement, that is a little more than a third:
 
 ```drawing
+id: FIG-FAR-00326
 # A little more than a third of the assets is available
 text: A bar of Grizzly's $3,227,704 of total assets, in three parts. $1,194,000 is available for general expenditures within one year. $668,704 is limited by donors or by the board. $1,365,000 is not financial assets: property and prepaid expenses.
 slide: far/15.6/finished/4
@@ -1110,6 +1117,7 @@ The corrections change the two classes like this:
 | **Corrected** | **\$870,000** | **\$220,000** | **\$1,090,000** |
 
 ```drawing
+id: FIG-FAR-00327
 # Six corrections, and what each one changes
 text: The six corrections in three groups. Two change total net assets: the grant takes off $90,000, and the food adds $60,000. Three change only the class: the pledge, the board's reserve, and the school lunches. One changes only the line: the warehouse cash.
 buckets h=200
@@ -1129,6 +1137,7 @@ Only the grant and the food change total net assets, because only they change to
 Then prove the restricted class from the papers, as you would support any balance. Every dollar in it should belong to a donor's limit that is still in force:
 
 ```drawing
+id: FIG-FAR-00328
 # Every restricted dollar has a paper
 text: The $220,000 of net assets with donor restrictions, in three parts. $180,000 is for the warehouse, supported by the bank letter. $30,000 is due in June, supported by the pledge card. $10,000 is left for school lunches, supported by the receipts.
 slide: far/15.8/proof/3

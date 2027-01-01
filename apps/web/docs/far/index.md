@@ -17,6 +17,7 @@ FAR is one of three Core sections of the Uniform CPA Examination, along with AUD
 FAR is hard for everyone, so plan for it. In 2025, about 42% of the FAR exams taken were passed, the lowest rate of the three Core sections. In the first three quarters of 2026, it was about 43.5% ([AICPA pass rates](https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates)). All of those exams were given before the 2027 blueprints took effect.
 
 ```drawing
+id: FIG-FAR-00001
 # In 2025, 42% of the FAR exams taken were passed
 text: The share of exams passed in 2025 in each Core section: 42% for FAR, 48% for AUD, and 63% for REG.
 slide: far/0.1/hook/2
@@ -124,6 +125,7 @@ Dr. Cash[a]                   150,000
 A good pace to practice at is 90 seconds for a multiple-choice question and 18 minutes for a simulation. At that pace, four hours are enough, with some time left to check your work:
 
 ```drawing
+id: FIG-FAR-00002
 # At that pace, 39 minutes are left to check your work
 text: The exam's 240 minutes, as a bar. The 50 multiple-choice questions take 75 minutes at 90 seconds each. The 7 simulations take 126 minutes at 18 minutes each. That leaves 39 minutes to check your work.
 slide: far/0.1/hours/3

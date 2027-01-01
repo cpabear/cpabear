@@ -28,6 +28,7 @@ Three additional parts of the framework address the **reporting entity**, **pres
 Concepts Statements are **not** authoritative GAAP (generally accepted accounting principles). The FASB has also removed references to them from the Codification itself, which underlines that they guide standard setting rather than govern individual transactions. When no Codification topic addresses a transaction, an entity first looks for guidance on similar transactions within authoritative GAAP, and only then considers nonauthoritative sources such as the Concepts Statements, widely followed industry practice, and textbooks. Even then, a Concepts Statement helps the entity reason; it does not become GAAP. The Concepts Statements are still testable: the FAR blueprint lists the FASB Concepts Statements among its references.
 
 ```drawing
+id: FIG-FAR-00022
 # Where to look for an answer, in order
 text: Three places to look, in order. If authoritative GAAP has a rule on the transaction, follow it. If not, and it has a rule on similar transactions, apply that one. If it has neither, consider nonauthoritative sources, such as the Concepts Statements, industry practice, and textbooks.
 slide: far/1.4/what/2
@@ -100,6 +101,7 @@ Third, the reports rest to a large extent on **estimates, judgments, and models*
 For example, Panda Industries reports total stockholders' equity of \$4,000,000 at a date when the market value of its shares is \$10,000,000. Panda's statements can be entirely correct. The \$6,000,000 difference reflects investors' own estimates of Panda's value, which the statements help them make but were never meant to report.
 
 ```drawing
+id: FIG-FAR-00023
 # Panda's equity on the books is not its market value
 text: Two bars on one scale. Panda's stockholders' equity on the balance sheet is $4,000,000. The market value of its shares is $10,000,000, which is $6,000,000 more.
 slide: far/1.4/who/3
@@ -134,6 +136,7 @@ The framework says that general purpose financial reports are not designed to sh
 The Conceptual Framework describes the qualities that make financial information useful. They come in two tiers. The **fundamental** characteristics, relevance and faithful representation, are required: information without both is not useful. The **enhancing** characteristics make information that is already relevant and faithfully represented more useful.
 
 ```mermaid
+%% FIG-FAR-00024
 graph LR
     A["Useful<br/>information"] --> B["Fundamental"]
     A --> C["Enhancing"]
@@ -222,6 +225,7 @@ For example, suppose Grizzly Inc.'s best estimate of its warranty obligation at 
 Say that Grizzly's income would be \$200,000 in each of the two years with the best estimate. With the extra \$50,000, it reports \$150,000 and then \$250,000. Income seems to grow by two thirds, though nothing about the business changed:
 
 ```drawing
+id: FIG-FAR-00025
 # Playing it safe only moves income to a later year
 text: Grizzly's income in two years. With the best estimate, it is $200,000 in both years. With $50,000 too much warranty expense in the first year, it is $150,000 and then $250,000. The two years add up to $400,000 either way.
 slide: far/1.4/padding/3
@@ -295,6 +299,7 @@ Because consistency serves comparability, GAAP does not let an entity switch met
 For example, Polar Co. has costed its inventory under first-in, first-out (FIFO) every year since it began operations, so its own statements are consistent from year to year. Grizzly Inc., a competitor, uses the weighted-average method for similar inventory. A reader comparing the two companies' cost of goods sold has to allow for that difference, which is why each discloses its inventory method in its accounting policies note.
 
 ```drawing
+id: FIG-FAR-00026
 # Consistent is not the same as comparable
 text: Two comparisons. Within one company, Polar uses FIFO every year, so it is consistent. Between two companies, Polar uses FIFO and Grizzly uses weighted average, which makes them harder to compare, so each names its method in its notes.
 slide: far/1.4/better/3
@@ -349,6 +354,7 @@ The benefits of reporting financial information should justify the costs of prov
 The framework defines **ten elements**, the building blocks of every financial statement, updated by the FASB in 2021.
 
 ```drawing
+id: FIG-FAR-00027
 # Ten elements, in three groups
 text: The ten elements. Three are on the balance sheet: assets, liabilities, and equity. Four are on the income statement: revenues, expenses, gains, and losses. The other three are comprehensive income, investments by owners, and distributions to owners.
 slide: far/1.4/elements
@@ -507,6 +513,7 @@ The current Conceptual Framework (updated in 2023) sets out **three recognition 
 All three criteria are subject to the cost constraint and to materiality.
 
 ```drawing
+id: FIG-FAR-00028
 # It takes three yeses to be recognized
 text: Three questions in order. Is it an element? Can it be measured, with a relevant attribute? Can it be shown faithfully? If the answer to any of them is no, the item is not recognized. If all three are yes, it is.
 slide: far/1.4/record
@@ -561,6 +568,7 @@ From these prices come two measurement systems. Both record entry prices when an
 Say that Bear Co. pays \$50,000 for a machine that it will use for five years, with no salvage value, and \$50,000 for shares of a listed company. The machine's cost is spread over its years of use, whatever such machines sell for. The shares are remeasured to their price at each year-end, up or down:
 
 ```drawing
+id: FIG-FAR-00029
 # The same $50,000 cost, measured in two ways
 text: The carrying amounts of a machine and of listed shares that each cost $50,000. The machine goes down by $10,000 a year, to $40,000, $30,000, and $20,000. The shares follow their price, to $56,000, $47,000, and $61,000.
 columns h=300
@@ -683,6 +691,7 @@ GAAP gives the going concern evaluation a defined threshold and a defined horizo
 The horizon runs from the issuance date, not from the balance sheet date. Suppose Bear Co.'s December 31, Year 1, statements are issued on March 15, Year 2. Management looks ahead through March 15, Year 3, so a \$2,000,000 loan that matures on February 28, Year 3, falls inside the period even though it is due more than a year after the balance sheet date.
 
 ```drawing
+id: FIG-FAR-00030
 # The year starts when the statements are issued
 text: A line from Year 1 to Year 3. The balance sheet date is December 31, Year 1. The statements are issued on March 15, Year 2, and the year that management looks at runs from there to March 15, Year 3. The $2,000,000 loan is due on February 28, Year 3, inside that year.
 slide: far/1.4/assume/2

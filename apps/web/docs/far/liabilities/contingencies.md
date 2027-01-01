@@ -24,6 +24,7 @@ A **contingency** is an existing condition, situation, or set of circumstances i
 Typical loss contingencies are pending or threatened litigation, actual or possible claims and assessments, obligations for product warranties and defects, guarantees of the debts of others, and the threat that a foreign government will expropriate the entity's assets. Not every estimate is a contingency, though. Depreciation uses an estimated useful life, but there is nothing uncertain about the asset wearing out; the estimate only allocates a known cost. Amounts owed for services already received, such as utilities or advertising billed after year-end, are present obligations even when their amounts are estimated, so they are ordinary accrued liabilities. And a general business risk, such as a possible recession, is not a contingency at all, because no condition exists yet (see [What the Notes Disclose](#what-the-notes-disclose)).
 
 ```drawing
+id: FIG-FAR-00150
 # Only one of these is a contingency
 text: Three costs that a company may face. A customer's lawsuit over a product already sold is a contingency, because the condition exists and only the outcome is open. December's electric bill is an accrued liability, already owed even if the amount is an estimate. A possible recession is neither, because nothing has happened yet.
 slide: far/7.4/what/3
@@ -220,6 +221,7 @@ Dr. Litigation loss[lo] 200,000
 Kodiak Partners also **discloses** the nature of the lawsuit and the reasonably possible additional loss of up to \$300,000 above the accrued amount. If counsel had instead named \$350,000 as the most likely outcome, Kodiak would accrue \$350,000 and disclose a reasonably possible additional loss of up to \$150,000.
 
 ```drawing
+id: FIG-FAR-00151
 # How much Kodiak accrues, and how much it discloses
 text: Two bars of the range up to $500,000. When no amount in the range is a better estimate, Kodiak accrues the $200,000 minimum and discloses up to $300,000 more. When counsel names $350,000 as the most likely outcome, Kodiak accrues $350,000 and discloses up to $150,000 more.
 slide: far/7.4/range/4
@@ -332,6 +334,7 @@ An **unasserted claim** is one that no one has made yet, although the event behi
 In December, Polar Co. discovers that 400 space heaters it sold in the fall have a faulty thermostat. No customer has complained yet. Counsel expects claims once the defect is noticed and expects Polar to lose them, and Polar plans to replace every thermostat at \$125 each. Polar accrues \$50,000 (400 × \$125). Had counsel concluded that a claim was unlikely ever to be asserted, Polar would record and disclose nothing.
 
 ```drawing
+id: FIG-FAR-00152
 # An unasserted claim gets one more question
 text: Two questions, in order. Will somebody probably make the claim? If not, there is no entry and no note. Is the loss probable, and can it be estimated? If not, it is disclosed, unless the loss is remote. With two yes answers, the loss is accrued.
 slide: far/7.4/claims/2
@@ -454,6 +457,7 @@ An insurance policy, an indemnity from a supplier, or another party's share of a
 Suppose Kodiak's policy covers the lawsuit above a \$75,000 deductible and the insurer has accepted the claim. Kodiak reports the \$200,000 liability and a \$125,000 insurance receivable separately, and its net expense is \$75,000. Netting them into a \$75,000 liability would understate both assets and liabilities by \$125,000.
 
 ```drawing
+id: FIG-FAR-00153
 # The two amounts are owed by, and to, different parties
 text: The insurer owes Kodiak $125,000, which is an asset. Kodiak owes the plaintiff $200,000, which is a liability. The insurer and the plaintiff are different parties, so the two amounts are not netted.
 slide: far/7.4/insurance/2
@@ -617,6 +621,7 @@ Dr. Litigation loss[lo] 60,000
 ```
 
 ```drawing
+id: FIG-FAR-00154
 # The day the statements are issued divides the two years
 text: A timeline. Kodiak's year ends on December 31, and it issues its Year 1 statements on March 1, Year 2. If it settles for $260,000 on February 10, before they are issued, the whole $260,000 is a Year 1 loss. If it settles in August, the $200,000 in the Year 1 statements stands, and the other $60,000 is a Year 2 loss.
 slide: far/7.4/after
@@ -684,6 +689,7 @@ Dr. Environmental remediation expense[x] 750,000
 ```
 
 ```drawing
+id: FIG-FAR-00155
 # Three parties pay for the one that cannot
 text: Two bars of the $2,000,000 cleanup. By shares, Bear has $600,000 (30%), the two other paying parties have $1,000,000 (50%), and the insolvent party has $400,000 (20%). In the end, Bear pays $750,000 and the two others pay $1,250,000.
 slide: far/7.4/cleanup/3
@@ -699,6 +705,7 @@ stack max=2000000 Who pays
 A remediation liability is not an [asset retirement obligation](./current-liabilities.md#asset-retirement-obligations-asc-410-20). An ARO comes from the normal operation of a long-lived asset, such as a legal duty to cap a landfill or remove a platform at the end of its life, and its fair value is added to the asset's cost. A remediation liability comes from improper operation, such as a leak or a spill, so its cost is expensed.
 
 ```drawing
+id: FIG-FAR-00156
 # Did it come from normal use, or did something go wrong?
 text: Two obligations. Taking out a well at the end of its life comes from normal use, so it is an asset retirement obligation, and its cost is added to the asset. A leak or a spill means something went wrong, so it is a remediation liability, and its cost is an expense.
 slide: far/7.3/why/4
@@ -772,6 +779,7 @@ Three more points decide the amount:
 - **Discounting is a choice, with a condition.** When the amount and the timing of the payments are fixed or reliably determinable, the company may report the present value. The SEC staff adds that the rate should be no higher than the rate on risk-free investments of about the same length. Suppose a company has signed to pay \$500,000 at the end of each of the next three years. At 4%, it could report \$500,000 × 2.775091 = \$1,387,546 in place of \$1,500,000. An estimate that is still a range fails the condition, and is not discounted.
 
 ```drawing
+id: FIG-FAR-00157
 # What can be recorded grows as the work goes on
 text: A timeline of a cleanup in four steps. When the study begins, the company records its part of the cost of the study. When the study is almost done, it records at least a minimum for the whole cleanup. The work and the water tests come after that.
 slide: far/7.5/amount/3
@@ -1104,6 +1112,7 @@ Gain contingencies are never accrued. A probable or reasonably possible gain may
 The gain is recognized only when **realized**, typically when a court judgment is final or a settlement is reached. A jury verdict that the defendant has appealed is still a gain contingency.
 
 ```drawing
+id: FIG-FAR-00158
 # Polar's gain waits for the end of the case
 text: A timeline of Polar Co.'s patent case. While counsel thinks that Polar will probably win, and even after a jury agrees and the competitor appeals, the notes may disclose the gain, and nothing is recorded. The gain is recorded when the judgment is final.
 slide: far/7.4/gains/2
@@ -1177,6 +1186,7 @@ Dr. Insurance receivable[a] 400,000
 The claim settles for \$650,000 in February, Year 2, before Panda issues its Year 1 statements. The settlement resolves a gain contingency, so it does not reach back to Year 1: Panda debits the receivable and credits a gain on involuntary conversion for \$250,000 in Year 2.
 
 ```drawing
+id: FIG-FAR-00159
 # The insurer's $650,000 is split between two years
 text: A bar of the $650,000 that the insurer pays. The first $400,000 only makes up for the loss, so it is a receivable in Year 1. The other $250,000 is a gain, recorded in Year 2, when the claim settles.
 stack max=650000
@@ -1223,6 +1233,7 @@ Business interruption insurance for lost profits does not recover a loss that Ko
 ## Decision Framework for Loss Contingencies {/* #decision-framework-for-loss-contingencies */}
 
 ```mermaid
+%% FIG-FAR-00160
 graph TD
     A[Loss Contingency Identified] --> B{Is a loss probable?}
     B -- Yes --> C{Can the amount be<br/>reasonably estimated?}

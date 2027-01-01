@@ -32,6 +32,7 @@ An **ERP system** is an integrated software platform that runs an organization's
 The value of an ERP system is **integration**: one entry updates every module it touches.
 
 ```mermaid
+%% FIG-ISC-00007
 graph LR
     A["Sales Order<br/>(Sales Module)"] --> B["Invoice<br/>(AR Module)"]
     B --> C["Revenue Entry<br/>(GL Module)"]
@@ -44,6 +45,7 @@ graph LR
 Integration cuts both ways, though. If the sales module lets a clerk override prices without approval, the wrong price flows automatically into revenue, receivables, and margin reports. When you evaluate an ERP system, follow a control weakness downstream to every module it feeds.
 
 ```drawing
+id: FIG-ISC-00008
 # One wrong price reaches every module it feeds
 text: A clerk overrides a price in the sales module, and nobody approves it. Because the modules of an ERP system share their data, the wrong price flows by itself into revenue, receivables, and margin reports.
 slide: isc/1.4/hub
@@ -194,6 +196,7 @@ Many systems mix the two: orders are entered and edited online, while posting to
 **Example:** Polar Inc.'s web store checks inventory in real time, so a customer cannot order an item that is out of stock. Its payroll, by contrast, runs every two weeks as a batch of approved time records.
 
 ```drawing
+id: FIG-ISC-00009
 # A batch waits for its run
 text: The same transactions processed in two ways. In a batch, the master files stay as they were while transactions come in, then change all at once at the run, so they are out of date in between. In online real-time processing, the files change with every entry, so they are always current.
 svg h=410
@@ -333,6 +336,7 @@ EDI speeds up the order-to-cash (selling and collecting) and purchase-to-pay (bu
 **Example:** **Polar Inc.** sends purchase orders to **Bear Co.** by EDI, and each order automatically becomes a sales order in Bear Co.'s ERP system. Bear Co.'s system checks every incoming order against its customer master file and approved price list, sends Polar Inc. an acknowledgment, and compares the day's count of orders received with the count Polar Inc. reports sending.
 
 ```drawing
+id: FIG-ISC-00010
 # Checks stand in for the person who typed it
 text: What happens to a purchase order that Polar Inc. sends to Bear Co. by EDI. Bear Co.'s system checks it against its customer master file and approved price list, turns it into a sales order in the ERP system with no retyping, and sends Polar Inc. an acknowledgment.
 svg h=416
@@ -411,6 +415,7 @@ A **blockchain** is a ledger that is shared across a network of participants (ca
 For the exam, see blockchain as one more system that exchanges data with the ERP and accounting systems. A company might track inventory across its supply chain on a shared blockchain, settle payments on one, or hold digital assets recorded on one. The ERP system receives data from the blockchain, or sends data to it, through an interface. The blockchain does not replace the company's own books. The entity still records its transactions in its general ledger, and the same interface questions apply: is the data coming from the blockchain complete and accurate, does it reconcile to the ledger, and who controls the private keys that authorize transactions?
 
 ```drawing
+id: FIG-ISC-00011
 # Alter one old block, and the next one shows it
 text: Four blocks of a blockchain in a row. Each block carries the hash, a digital fingerprint, of the block before it. A record in block 2 is altered, so the hash that block 3 carries no longer matches block 2, and everyone can see the break.
 svg h=222
@@ -532,6 +537,7 @@ Input validation deserves special attention because errors are cheapest to stop 
 A **hash total** is the sum of a field that has no meaning as a total, such as vendor or employee numbers. Nobody uses the figure itself; it exists only so that a record added, dropped, or altered between two points changes the total and shows up.
 
 ```drawing
+id: FIG-ISC-00012
 # One invoice, stopped by three different checks
 text: An entry screen for a vendor invoice with three fields, each stopped by its own check. The purchase order number is empty, so the completeness check stops it. The last digit of the bank routing number does not fit the formula, so the check digit stops it. The invoice number was entered before, so the duplicate check stops it.
 slide: isc/1.6/screen
@@ -698,6 +704,7 @@ A **sequence check** confirms that records are in order and that a series of pre
 **Example:** Bear Co.'s time entry run for one week closes with 310 time cards and 12,480 hours. The pay calculation run opens with 309 cards and 12,440 hours. The run-to-run comparison shows that one card with 40 hours was lost between the runs, and payroll stops until the card is found and processed.
 
 ```drawing
+id: FIG-ISC-00013
 # One time card was lost between two runs
 text: The run-to-run comparison for one week of Bear Co.'s payroll. Time entry closed with 310 cards and 12,480 hours, and the pay calculation opened with 309 cards and 12,440 hours. One card with 40 hours was lost between the runs, so payroll stops until it is found.
 doc Run-to-run comparison ;; Hours in one week of Bear Co.'s payroll
@@ -822,6 +829,7 @@ The blueprint also asks you to determine changes that would improve how an AIS p
 **Example:** **Grizzly Inc.**'s accounts payable clerks match 2,000 vendor invoices a month to purchase orders and receiving reports by hand, at about 6 minutes each, or 200 hours a month. The work follows fixed rules and draws on stable systems, so it suits RPA. A bot matches the invoices that agree and routes the rest to a clerk. If 90% match automatically, the clerks review only 200 exceptions a month, about 20 hours of work. Grizzly Inc. should also add the bot's own controls: approval and testing of its matching rules, a clerk who works the exception queue every day, and a bot account that can match invoices but cannot approve payments.
 
 ```drawing
+id: FIG-ISC-00014
 # The bot leaves only the exceptions to the clerks
 text: Hours that Grizzly Inc.'s clerks spend each month matching 2,000 vendor invoices. By hand, they need 200 hours. When a bot matches the 90% that agree, the clerks work only the 200 exceptions, which takes about 20 hours.
 stack max=200 Matched by hand

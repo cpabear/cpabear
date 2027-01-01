@@ -76,6 +76,7 @@ Think of the strategy as the "what and why" and the plan as the "how." The strat
 **Example:** For Bear Co., the engagement partner sets the strategy: all five operating segments are in scope, interim fieldwork begins October 15 and year-end work finishes in February, and two staff members with industry experience are assigned because the revenue arrangements are complex. The audit plan then lists the specific procedures for each segment, such as revenue cutoff testing, receivable confirmations, and inventory observations.
 
 ```drawing
+id: FIG-AUD-00063
 # Bear Co.'s strategy sets the direction, and the plan lists the steps
 text: Two papers side by side. Bear Co.'s audit strategy says that all five segments are in scope, that interim work begins October 15 and year-end work ends in February, that revenue is complex, and that two staff members know the industry. Its audit plan lists procedures: revenue cutoff tests, receivable confirmations, and inventory observations.
 slide: aud/4.1/two
@@ -167,6 +168,7 @@ AICPA auditing standards require the auditor to plan the nature, timing, and ext
 Most audits are recurring engagements, so the starting point is usually the **prior-year audit plan** or the firm's template. The danger is simply rolling last year's work forward. The auditor updates the plan for what has changed: new accounting standards, new systems, acquisitions or disposals, changes in key personnel, and the misstatements and control deficiencies found last year.
 
 ```drawing
+id: FIG-AUD-00064
 # What has changed since last year's audit?
 text: Five things to ask about before using last year's audit plan again. New accounting standards, new systems, businesses bought or sold, new people in key jobs, and the misstatements and control deficiencies that the auditor found last year.
 slide: aud/4.1/changed/2
@@ -367,6 +369,7 @@ Locations that, alone or combined with others, present no reasonable possibility
 **Example:** Grizzly Industries, an issuer, has 30 sales branches. Each records less than 2% of revenue, all of them use one centralized billing system, and Grizzly's internal auditors visit each branch every year. The auditor tests the central system and does not visit the branches. One branch, however, recorded an unusually large sale in the last week of the year, so the auditor performs procedures on that sale despite the branch's size.
 
 ```drawing
+id: FIG-AUD-00065
 # One of Grizzly's 30 branches gets its own test
 text: Thirty small branches of Grizzly Industries, an issuer, each with less than 2% of revenue. One is green: it recorded an unusually large sale in the last week of the year, so the auditor tests that sale. For all 30, the auditor tests the central billing system.
 slide: aud/4.1/other/2

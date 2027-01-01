@@ -50,6 +50,7 @@ The second is an audit performed under two sets of standards at once. A nonissue
 **Example.** Kodiak Partners, a nonissuer, borrows from a lender in Germany that asks for an audit under both GAAS and the ISAs. Honeycomb & Hollow LLP plans the audit to meet every requirement of both sets, so its report can say that the audit was conducted in accordance with both. Sun Bear Securities, a broker-dealer registered with the SEC whose shares are owned by its founders, is not an issuer, but its audit follows PCAOB standards.
 
 ```drawing
+id: FIG-AUD-00355
 # Which standards an audit has to follow
 text: Two questions in order. If the company has securities registered with the SEC, as Grizzly Industries does, its audit follows PCAOB standards. If not, but it is a broker or dealer registered with the SEC, such as Sun Bear Securities, its audit follows PCAOB standards too. Otherwise the audit follows AICPA standards, as for Bear Co. and Kodiak Partners.
 fork
@@ -217,6 +218,7 @@ The overall analytical review near the end of the audit asks whether the financi
 The auditor's report covers each statement presented, and the opinion need not be the same for all of them. The most common case arises in a first-year audit. If the auditor cannot obtain sufficient evidence about **opening inventory**, the ending balance sheet may still be fully supported, but cost of sales, net income, and cash flows from operations depend on the unverified opening amount. The auditor may then issue an unmodified opinion on the balance sheet and a qualified opinion or disclaimer on the statements of income, retained earnings, and cash flows.
 
 ```drawing
+id: FIG-AUD-00356
 # With opening inventory unverified, only the balance sheet is supported
 text: A line for the first year audited, from January 1 to December 31. There is not enough evidence for opening inventory on January 1. The statements of income, retained earnings, and cash flows cover the whole year and depend on it, so they get a qualified opinion or a disclaimer. The balance sheet is as of December 31, when ending inventory is supported, so it can get an unmodified opinion.
 svg h=370
@@ -282,6 +284,7 @@ The harder case is an element of statements that received an adverse opinion or 
 **Example.** Honeycomb & Hollow LLP disclaims an opinion on the complete financial statements of Bear Co., a nonissuer. Bear's licensor asks for an audited schedule of the royalties Bear owes it, a small item in Bear's statements. The firm may audit the schedule and express an unmodified opinion on it in a separate report that is not published with the disclaimer. It may not issue a separate unmodified opinion on Bear's income statement.
 
 ```drawing
+id: FIG-AUD-00357
 # After a disclaimer, can a separate report on one part be unmodified? (AICPA)
 text: Three questions under AICPA auditing standards (GAAS) about a separate report on one part of Bear's statements. If a law or regulation prohibits the opinion, if it is published together with the disclaimer, or if the part is a major portion of the statements, as a single statement always is, an unmodified opinion is not allowed. If the three answers are no, as for the royalty schedule, it is allowed.
 fork
@@ -358,6 +361,7 @@ The group auditor then decides how to treat the work of another firm's auditors.
 Say that Sloth is 10% of consolidated total assets and 12% of consolidated revenues. The two reports would differ like this:
 
 ```drawing
+id: FIG-AUD-00358
 # What Bear's report says about Sloth's auditors (AICPA)
 text: Bear's group report in two versions, under the revised AICPA group audit standard. When the group auditor is involved in the work of Sloth's auditors, the report covers Bear and its subsidiaries and says nothing about them, and the group engagement partner takes responsibility for all of the work. When it makes reference, the report says that the group auditor did not audit Sloth, which is 10 percent of consolidated total assets and 12 percent of consolidated revenues, and that as far as the opinion relates to Sloth, it is based solely on the report of the other auditors. The opinion is not modified in either one.
 slide: aud/8.11/reports/2
@@ -427,6 +431,7 @@ Before relying on other firms, the engagement partner on an issuer audit has to 
 **Example.** Panda Industries, an issuer, has a small U.S. headquarters and three large foreign subsidiaries that hold 85% of its assets and carry its significant risks. If Honeycomb & Hollow LLP planned to audit only the headquarters and the consolidation, leaving the subsidiaries to three other firms, the engagement partner would have to question whether the firm's participation is sufficient. Performing the audit procedures at the largest subsidiary itself could give the firm a share that supports serving as lead auditor.
 
 ```drawing
+id: FIG-AUD-00359
 # Is Honeycomb's share of Panda large enough to lead? (PCAOB)
 text: A bar for Panda Industries' assets under the first plan. Honeycomb & Hollow would audit the headquarters, 15% of the assets. Three other firms would audit the foreign subsidiaries, which hold 85% of the assets and carry the significant risks. Under PCAOB audit planning standards, the engagement partner has to decide whether the firm's participation is sufficient to serve as lead auditor.
 slide: aud/8.11/public/4

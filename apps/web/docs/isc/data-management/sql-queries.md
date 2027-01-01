@@ -183,6 +183,7 @@ A query is written in one order but processed in another. Knowing the processing
 When you examine a query for completeness, the rows are lost in steps 1 to 4. Read those clauses most carefully.
 
 ```drawing
+id: FIG-ISC-00049
 # SELECT is written first but runs fifth
 text: The clauses of a query in the order they are written, SELECT, DISTINCT, FROM and JOIN, WHERE, GROUP BY, HAVING, and ORDER BY, joined by lines to the order they run in: FROM and JOIN first, then WHERE, GROUP BY, HAVING, SELECT, DISTINCT, and ORDER BY. The first four steps are green, because rows are lost only there, so read them first when you check for completeness.
 svg h=500
@@ -330,6 +331,7 @@ SQL reads the condition as `Status = 'Open' OR (Status = 'Disputed' AND Amount >
 Parentheses fix it. `WHERE (Status = 'Open' OR Status = 'Disputed') AND Amount > 10000` returns only invoices 5002, 5003, and 5005. Whenever a `WHERE` clause mixes `AND` and `OR` without parentheses, work out what it really says before you trust the result.
 
 ```drawing
+id: FIG-ISC-00050
 # Parentheses decide what the $10,000 test applies to
 text: Two ways to group the same three tests. Without parentheses, SQL joins the amount test to the disputed status alone: open invoices of any amount, or disputed invoices over $10,000. It returns 6 invoices that total $110,000. With parentheses around the two statuses, the amount test applies to both, and the query returns 3 invoices that total $93,000.
 svg h=384
@@ -471,6 +473,7 @@ WHERE InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'
 ```
 
 ```drawing
+id: FIG-ISC-00051
 # BETWEEN stops as December 31 begins
 text: The last days of December 2026, with invoice 5006 stamped December 31 at 2:30 p.m. BETWEEN '2026-12-01' AND '2026-12-31' stops at the first instant of December 31, so it leaves the invoice out. The test for dates on or after December 1 and before January 1 runs to the end of December 31, so it takes the invoice in.
 svg h=400
@@ -747,6 +750,7 @@ FROM Customers
 `COUNT(*)` counts rows, so it finds all 5 customers. `COUNT(CreditLimit)` counts only rows where that column has a value, so it finds 4. The gap between the two is a quick way to measure missing data. `AVG` divides the \$160,000 total by the 4 customers that have a limit, giving \$40,000, not by all 5 (which would give \$32,000). `COUNT(DISTINCT CustomerID)` counts different values: run against Invoices it returns 5, because customer 199 counts too.
 
 ```drawing
+id: FIG-ISC-00052
 # AVG divides by the four limits it can see
 text: The credit limits of Bear Co.'s five customers: Polar $50,000, Grizzly $60,000, Panda $30,000, Kodiak $20,000, and Sun Bear NULL. AVG skips the NULL and divides the $160,000 total by 4, which gives $40,000. When COALESCE turns the NULL into 0, the average divides by 5 and falls to $32,000.
 svg h=476
@@ -947,6 +951,7 @@ HAVING SUM(Amount) > 20000
 `WHERE` first removes the paid and disputed invoices, so customer 101's total drops to the \$18,000 still open, and `HAVING` then drops customer 101. The rule of thumb: **`WHERE` filters rows, `HAVING` filters totals.**
 
 ```drawing
+id: FIG-ISC-00053
 # WHERE drops invoices, then HAVING drops customers
 text: Bear Co.'s query one step at a time. FROM starts with 8 invoices that total $131,500. WHERE keeps the 6 that are open, $110,000. GROUP BY collects them into 5 customers, with one total for each. HAVING keeps the 1 customer whose total is over $20,000: customer 102, with $75,000.
 svg h=326
@@ -1155,6 +1160,7 @@ Invoice 5002 (\$45,000) also meets the Medium test, but `CASE` stops at the firs
 Two checks catch most `CASE` errors. Read the bands for overlaps and gaps the objective does not intend, and reconcile the band totals to the source table, here 8 invoices and \$131,500. A row that fits no band, in a `CASE` with no `ELSE`, lands in a NULL group, which the reconciliation shows. `CASE` can also total by condition in one pass: `SUM(CASE WHEN Status = 'Open' THEN Amount ELSE 0 END)` adds only the open amounts, so one query can show open and paid totals side by side.
 
 ```drawing
+id: FIG-ISC-00054
 # Test for Medium first, and nothing is Large
 text: The same 8 invoices, $131,500 in all, sorted by two versions of the CASE. With the Large test first, 2 invoices of $75,000 are Large, 2 of $30,000 are Medium, and 4 of $26,500 are Small. With the Medium test first, CASE stops there for every invoice of $10,000 or more, so 4 invoices of $105,000 are Medium, 4 of $26,500 are Small, and none is Large.
 stack max=131500 The Large test first

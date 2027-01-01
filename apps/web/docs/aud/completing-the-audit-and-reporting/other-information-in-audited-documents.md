@@ -30,6 +30,7 @@ Under AICPA auditing standards, **other information** is financial or nonfinanci
 Suppose the report runs to 60 pages, and the statements, the notes, and the auditor's report take up 18 of them. The auditor's opinion covers the statements and notes. The other 42 pages are other information, and the auditor reads all of them:
 
 ```drawing
+id: FIG-AUD-00387
 # Grizzly's auditor has to read the other 42 pages, too
 text: A bar of the 60 pages in Grizzly Industries' annual report. The CEO's letter and MD&A take 30 pages, the statements, the notes, and the auditor's report take 18, and the selected data and the corporate responsibility summary take 12. The 30 and the 12 pages are other information.
 slide: aud/14.2/pages
@@ -77,6 +78,7 @@ A government's annual report shows how the categories fit together. A state or l
 Note the contrast with a business. A company's MD&A is other information, but GASB requires a government's MD&A, so it is RSI, and the auditor applies limited procedures for RSI to it instead of merely reading it as other information.
 
 ```drawing
+id: FIG-AUD-00388
 # The same title, MD&A, and a different duty
 text: Two kinds of MD&A. A company's MD&A is other information, and the auditor reads and considers it. A government's MD&A is required by the GASB, so it is required supplementary information, and the auditor applies limited procedures. Neither one gets any assurance.
 slide: aud/14.2/city/3
@@ -172,6 +174,7 @@ Items with no counterpart in the statements, such as headcount, store count, or 
 **Example.** Polar Inc.'s annual report states that revenue was \$52 million, shows a table splitting that revenue among three product lines, reports a gross margin of 38%, and says Polar has the leading share of its regional market. The auditor compares the \$52 million with the income statement, checks that the product lines add to the same total and agree with the revenue disclosures in the notes, and recomputes the 38% from the income statement. The market share claim has no counterpart in the statements, so the auditor considers it in light of what it learned in the audit, without seeking evidence to verify it.
 
 ```drawing
+id: FIG-AUD-00389
 # Polar's report has two kinds of claims
 text: Two columns. Three items in Polar's annual report have a counterpart in the statements, so the auditor compares them with the statements: revenue of $52 million, the revenue of three product lines, and a gross margin of 38%. The leading market share has none, so the auditor considers it against what it learned in the audit, without looking for outside evidence.
 slide: aud/14.2/read/2
@@ -216,6 +219,7 @@ When the auditor identifies an apparent material inconsistency, or other informa
 Both cases come from the same two questions. For a nonissuer, under AICPA auditing standards:
 
 ```drawing
+id: FIG-AUD-00390
 # First, find out which one is wrong
 text: Two questions for a nonissuer, under AICPA standards. Are the financial statements right? If not, management corrects them, or the auditor modifies the opinion. Does management, or governance, correct the other information? If not, the auditor describes the misstatement in the report, or withholds the report or withdraws. With two yes answers, there is no misstatement to describe.
 slide: aud/14.2/wrong
@@ -286,6 +290,7 @@ When the auditor has obtained some or all of the other information by the report
 If the auditor has obtained none of the other information by the report date, the section is not included.
 
 ```drawing
+id: FIG-AUD-00391
 # The report date decides what the section covers
 text: A timeline for a nonissuer. Other information that arrives between year-end and the report date is named in the Other Information section. Other information that arrives after the report date is still read, but the section does not cover it.
 slide: aud/14.2/wrong/4

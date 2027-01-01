@@ -23,6 +23,7 @@ Every entity operates under laws: tax codes, pension rules, environmental and wo
 A practical test: if a law tells you **how much** to record or **what** to disclose, it has a direct effect. If it governs **how the business operates**, it belongs to the other category.
 
 ```drawing
+id: FIG-AUD-00096
 # Bear Co. is under both kinds of law
 text: Two kinds of law at Bear Co. The federal cost accounting rules in its contracts decide how it allocates costs and recognizes revenue, so they have a direct effect. The OSHA workplace safety rules decide how it runs its business, so they are other laws.
 slide: aud/5.6/kinds
@@ -67,6 +68,7 @@ Even a well-run audit may not detect material noncompliance, for reasons the sta
 **Example:** A plant manager at Kodiak Corp. dumps used solvent illegally to save disposal costs, and Kodiak's purchasing director is fined for evading income tax on his own rental properties. The dumping is noncompliance carried out on Kodiak's behalf, and it could bring fines against Kodiak. The director's tax evasion is personal misconduct unrelated to Kodiak's business, so it is not noncompliance by Kodiak.
 
 ```drawing
+id: FIG-AUD-00097
 # Who was it for?
 text: Two acts by people at Kodiak Corp. The plant manager dumps used solvent to save the company money, which is noncompliance by Kodiak. The purchasing director evades tax on their own rental properties, which is personal misconduct.
 slide: aud/5.6/signs/3
@@ -169,6 +171,7 @@ An indicator is not proof. It is a reason to apply the steps in the next section
 **Example:** Testing Panda Industries' selling expenses, the auditor finds that Panda paid a consultant in a foreign country a "success fee" of 15% of a government contract, three times the 5% Panda usually pays its sales agents, and that the invoice does not describe any services. The size of the fee compared with Panda's normal rate and the missing description are indicators of possible bribery, so the auditor follows up.
 
 ```drawing
+id: FIG-AUD-00098
 # This fee could be a bribe
 text: Two columns of what Panda Industries pays its sales agents, as a share of the contract. The usual rate is 5%. The foreign consultant received 15%, and the invoice does not describe any services.
 slide: aud/5.6/signs
@@ -247,6 +250,7 @@ NOCLAR also affects new engagements. Under AICPA auditing standards, before acce
 The auditor communicates to **those charged with governance** all matters involving identified or suspected noncompliance that come to the auditor's attention, other than matters that are clearly inconsequential. Noncompliance that the auditor believes is **intentional and material** is communicated as soon as practicable. If the auditor suspects that management or those charged with governance are involved, the auditor goes to the **next higher level of authority**, such as the audit committee; if there is none, the auditor considers obtaining legal advice.
 
 ```drawing
+id: FIG-AUD-00099
 # Whom does the auditor tell inside the company?
 text: Two questions in order. Is the matter more than clearly inconsequential? If not, the auditor does not have to report it. Are managers and the board clear of it? If not, the auditor goes to the next higher level, such as the audit committee. If both answers are yes, the auditor tells those charged with governance.
 slide: aud/5.6/inside
@@ -315,6 +319,7 @@ Section 10A of the Securities Exchange Act of 1934 sets out a sequence for illeg
 Suppose that the auditor gives its report to Grizzly's board on a Monday:
 
 ```drawing
+id: FIG-AUD-00100
 # Section 10A gives an issuer's board one business day
 text: Three days in the audit of Grizzly Inc., an issuer. On Monday, the auditor reports to the board. By the end of Tuesday, the board has to notify the SEC and give the auditor a copy. By Wednesday, with no copy, the auditor sends its own report to the SEC.
 slide: aud/5.6/clock/2
@@ -407,6 +412,7 @@ The difference between what management recorded or disclosed and what U.S. GAAP 
 **Example:** A state environmental agency has cited Bear Co. for discharges from its plant. Bear's lawyers say a fine is probable and will fall between \$300,000 and \$900,000, with no amount in the range more likely than another. Bear has recorded nothing. U.S. GAAP requires an accrual of the minimum, \$300,000, and disclosure that the fine could be up to \$600,000 more, so Bear's liability is understated by \$300,000.
 
 ```drawing
+id: FIG-AUD-00101
 # Bear records the low end and discloses the rest
 text: A bar of Bear Co.'s possible fine, up to $900,000. The first $300,000 is the minimum of the range, which Bear records as a liability. The other $600,000 is a possible further loss, which Bear discloses in the notes.
 slide: aud/5.6/fine/2

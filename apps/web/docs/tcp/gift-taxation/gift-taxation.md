@@ -287,6 +287,7 @@ Gift tax and estate tax use the same rate schedule, which rises from 18% to a to
 The gift tax is **cumulative**. Each year's tax is figured on all taxable gifts made during the donor's life, so credit used against earlier gifts is not available again. At death, the estate tax is computed on the taxable estate **plus** the donor's lifetime taxable gifts (**adjusted taxable gifts**), and credit is allowed for gift tax already paid.
 
 ```mermaid
+%% FIG-TCP-00032
 flowchart TD
     A[Lifetime Taxable Gifts] --> B[Apply Unified Credit Against Gift Tax]
     B --> C[Remaining Unified Credit at Death]
@@ -353,6 +354,7 @@ Tuition and medical expenses paid directly are left out from the start, because 
 > Morgan files Form 709 because the gifts to Alex and Pat exceed the annual exclusion. The \$37,000 of taxable gifts uses part of Morgan's unified credit; no gift tax is due.
 
 ```drawing
+id: FIG-TCP-00033
 # Only $37,000 of Morgan's $375,000 counts
 text: Morgan's gifts in 2026, from $375,000 down to taxable gifts of $37,000. The annual exclusions take off $76,000, the marital deduction $181,000, and the charitable deduction $81,000.
 bridge h=400 $
@@ -410,6 +412,7 @@ When cumulative taxable gifts exceed the basic exclusion amount, gift tax is due
 > The shortcut gives the same answer: the \$1,000,000 by which cumulative gifts exceed the \$15,000,000 exclusion, taxed at 40%.
 
 ```drawing
+id: FIG-TCP-00034
 # Only the last $1,000,000 of Morgan's gifts is taxed
 text: Morgan's $16,000,000 of taxable gifts over her life, against the $15,000,000 exclusion. The $10,000,000 of earlier years used most of it, and the first $5,000,000 of 2026 used the rest. The last $1,000,000 is over the exclusion, and at 40% the tax is $400,000.
 stack max=16000000 Morgan's $16,000,000 of taxable gifts
@@ -495,6 +498,7 @@ Giving away loss property usually wastes the loss: neither the donor nor, in mos
 :::
 
 ```drawing
+id: FIG-TCP-00035
 # The sale price decides what the donee reports
 text: A line of possible sale prices for property that was worth less than the donor's basis on the day of the gift. Below its value on that day, the donee has a loss, measured from that value. Between that value and the donor's basis, there is no gain and no loss. Above the donor's basis, the donee has a gain, measured from the donor's basis.
 svg h=250
@@ -536,6 +540,7 @@ To reduce a donor's future estate, give the property with the **highest expected
 > **Example:** Lee, the founder of Polar Inc., expects an estate well above the exclusion. He owns two assets, each worth \$500,000 today: Property X, expected to grow to \$2,000,000 over 10 years, and Property Y, expected to stay level. Giving Property X uses the same \$500,000 of exclusion (less the annual exclusion) as giving Property Y, but it keeps \$1,500,000 of growth out of Lee's estate and can save up to 40% × \$1,500,000 = **\$600,000** of estate tax. Before recommending it, compare that saving with the income tax the donee will owe on the built-in gain that a step-up at death would have erased.
 
 ```drawing
+id: FIG-TCP-00036
 # Give the property that will grow
 text: Lee's two properties over 10 years. Both are worth $500,000 today. Property X is expected to grow to $2,000,000, and Property Y to stay at $500,000. Giving Property X keeps $1,500,000 of growth out of Lee's estate, which can save up to $600,000 of estate tax.
 chart h=440 x=0..10 y=0..2000000:500000 $ xt="0 Today, 10 In 10 years" right=280
@@ -580,6 +585,7 @@ That makes gifts of business interests an efficient way to shrink an estate. The
 > **Example:** Lee owns all of Polar Holdings LLC, worth \$5,000,000. In 2026, he gives a 10% interest to each of his two children, and a qualified appraiser values each interest at its \$500,000 pro rata share less a combined 30% discount, or \$350,000. Each gift is \$350,000 - \$19,000 = \$331,000 taxable, \$662,000 in all, compared with \$962,000 without the discount, and Lee keeps control with 80%.
 
 ```drawing
+id: FIG-TCP-00037
 # A 10% interest counts for less than 10% of Polar
 text: One of the two 10% interests in Polar Inc. that Lee gives away, a tenth of the company's $5,000,000 value, or $500,000. The $150,000 discount for a small stake that is hard to sell comes off first, then the $19,000 annual exclusion. The taxable gift is $331,000.
 stack max=500000 A tenth of Polar's value: $500,000
@@ -626,6 +632,7 @@ There is a backstop. Gift tax paid on a gift made within **3 years** of the dono
 > - **Less than 3 years:** the \$400,000 of gift tax is added to her estate and taxed at 40%, and the saving is gone
 
 ```drawing
+id: FIG-TCP-00038
 # Giving early leaves Morgan's son $160,000 more
 text: Morgan's $1,400,000, passed on in two ways. If she keeps it until death, the estate tax at 40% takes $560,000, and her son gets $840,000. If she gives him $1,000,000 now, the gift tax on it is $400,000, and he gets the whole $1,000,000. She has to live at least 3 more years for that.
 stack max=1400000 Kept until death

@@ -32,6 +32,7 @@ $$
 Not every big percentage move deserves investigation. Focus on lines that are material in **both** dollars and percent:
 
 ```drawing
+id: FIG-BAR-00001
 # Pick the lines that are big both ways
 text: Changes in four lines, placed by how big they are in dollars and in percent. Wages rose $12,000, or 6%, which is big in dollars only. Office supplies rose $2,000, or 100%, which is big in percent only. Shipping, up $24,000 or 60%, is big both ways, and so are sales, up $200,000, and their cost, up $150,000.
 slide: bar/1.1/which
@@ -211,6 +212,7 @@ $$
 $$
 
 ```drawing
+id: FIG-BAR-00002
 # Each ratio counts fewer of Polar's assets
 text: What each liquidity ratio sets against Polar Inc.'s $150,000 of current liabilities. The current ratio of 1.60 counts $60,000 of cash, $80,000 of receivables, and $100,000 of inventory and prepaids. The quick ratio of 0.93 counts only the cash and the receivables, which fall short of $150,000. The cash ratio of 0.40 counts only the cash.
 stack max=240000 Current ratio: 1.60
@@ -446,6 +448,7 @@ Grizzly Inc. uses LIFO. Its inventory was \$460,000 at the start of 20X3 and \$5
 On a FIFO basis Grizzly turns its inventory 4.0 times, not 5.0. Comparing its reported 5.0 with a FIFO competitor's turnover would credit Grizzly with an efficiency that comes only from its accounting method.
 
 ```drawing
+id: FIG-BAR-00003
 # The LIFO reserve is inventory that LIFO leaves out
 text: Grizzly Inc.'s inventory in 20X3. At the start of the year it is $460,000 under LIFO, and the $60,000 reserve brings it to $520,000 under FIFO. At the end it is $500,000 under LIFO, and the $140,000 reserve brings it to $640,000. With the larger inventory, turnover is 4.0, not 5.0.
 stack max=640000 At the start of 20X3
@@ -503,6 +506,7 @@ $$
 $$
 
 ```mermaid
+%% FIG-BAR-00004
 graph LR
     ROE["ROE"] --> NPM["Net Profit Margin"]
     ROE --> AT["Asset Turnover"]
@@ -570,6 +574,7 @@ $$
 Kodiak Partners' ROE rose from 19.2% to 22.0%. The improvement came from higher profitability (margin up from 8% to 10%), which more than offset a small decline in asset efficiency (turnover down from 1.20x to 1.10x). Leverage did not change, so the higher ROE does not reflect added financial risk.
 
 ```drawing
+id: FIG-BAR-00005
 # A wider margin did all the work
 text: The three parts of Kodiak Partners' return on equity in 20X2 and 20X3. The net profit margin rose from 8.0% to 10.0%. Asset turnover slipped from 1.20 to 1.10. The equity multiplier stayed at 2.00.
 svg h=380
@@ -708,6 +713,7 @@ Sloth Security beat its operating income budget by \$12,000. Revenue came in \$2
 A good variance explanation always gives both the direction of the change and a plausible cause. "Revenue went up" is not an explanation; "revenue went up because of a new client" is. Focus on variances that are **material** in both dollar and percentage terms. A \$500 variance on a \$2,000,000 line item rarely deserves a paragraph.
 
 ```drawing
+id: FIG-BAR-00006
 # The new client explains $10,000 of the $12,000
 text: Sloth Security's operating income, from the budget of $122,000 to the actual $134,000. Revenue from the new client adds $25,000, the overtime to serve it takes off $15,000, and lower supplies add $2,000.
 bridge h=400 min=100000 $

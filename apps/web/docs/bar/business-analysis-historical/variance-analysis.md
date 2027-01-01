@@ -58,6 +58,7 @@ The flexible budget restates the budget for the 12,000 units actually made: vari
 Polar missed its static budget by \$16,000, and the flexible budget shows why. Selling 1,000 fewer units than planned cost \$20,000 of contribution margin (1,000 × \$20). Given the units it did sell, Polar did \$4,000 better than the flexible budget: the \$2 higher price added \$18,000, which more than covered \$9,000 of extra variable cost and \$5,000 of extra fixed cost. Compared with the static budget, variable costs look \$21,000 favorable, but only because Polar made fewer units. Against the flexible budget they ran \$9,000 over, and the materials, labor, and variable overhead variances described below would show where.
 
 ```drawing
+id: FIG-BAR-00030
 # Lower volume cost Polar more than anything else
 text: Polar Inc.'s operating income, from the static budget of $40,000 to the actual $24,000. Lower volume takes off $20,000. The higher price adds $18,000. Variable costs take off $9,000 and fixed costs $5,000.
 slide: bar/3.1/walk
@@ -102,6 +103,7 @@ The flexible budget restates the plan for the 22,000 units actually sold: contri
 Every variance in this chapter and in [Mix, Yield, and Sales Variances](./mix-yield-and-sales-variances.md) is a branch of the static budget variance. Read the map from left to right as a series of questions. Did operating income miss the plan because of volume, or because of performance at the volume achieved? If volume, was it the total number of units or the mix? If performance, was it the prices charged, the prices paid for inputs, or the quantity of inputs used?
 
 ```mermaid
+%% FIG-BAR-00031
 flowchart LR
   S[Static budget<br/>variance] --> V[Sales volume<br/>variance]
   S --> FB[Flexible budget<br/>variance]
@@ -157,6 +159,7 @@ A flexible budget is only as good as its cost formula, and a formula of a fixed 
 Suppose Sun Bear Co.'s packing department budgets variable costs of \$4 a carton and supervision of \$12,000 a month for up to 10,000 cartons, rising to \$18,000 for 10,001 to 15,000 cartons because a second supervisor is needed. The static budget was 9,000 cartons: 9,000 × \$4 + \$12,000 = \$48,000. The department packed 11,000 cartons at a cost of \$63,000. Flexing only the variable costs gives 11,000 × \$4 + \$12,000 = \$56,000 and an apparent overrun of \$7,000. The correct flexible budget includes the second supervisor, 11,000 × \$4 + \$18,000 = \$62,000, so the flexible budget variance is only \$1,000 unfavorable. The extra \$6,000 of supervision is a result of the higher volume, so it belongs in the difference between the flexible and static budgets, not in the flexible budget variance.
 
 ```drawing
+id: FIG-BAR-00032
 # At 11,000 cartons, the budget has a second supervisor
 text: Sun Bear Co.'s flexible budget for its packing department. It rises $4 a carton, and jumps by $6,000 past 10,000 cartons, where a second supervisor is needed. At 11,000 cartons it allows $62,000. The actual cost of $63,000 is only $1,000 over.
 chart h=500 x=8000..12000 y=40000..70000:10000 $ xt="8000 8, 9000 9, 10000 10, 11000 11, 12000 12"
@@ -345,6 +348,7 @@ Cr. Raw Materials[a] 31,500
 The choice matters for two reasons. Measuring at purchase is the more common method and the better control, because it reports the variance when the purchasing manager acts, not weeks later when production happens to draw the materials, and it lets all raw materials be carried at standard. Measuring at use matches the variance to production, so the materials variances add up exactly to the difference between the actual cost of materials used and their standard cost. The \$40 difference between the two is the price variance on the 200 lbs still in the storeroom (200 × \$0.20). When purchases equal usage, the two methods give the same answer. Exam questions often give both quantities, so read whether the price variance is to be measured at purchase or at use.
 
 ```drawing
+id: FIG-BAR-00033
 # The price variance depends on when it is measured
 text: Panda Industries' bamboo in pounds. It bought 6,500 pounds, on which the price variance is $1,300. It used 6,300, on which the price variance would be $1,260. The standard allowed 6,000, so the quantity variance is $1,500, for 300 pounds.
 svg h=486
@@ -642,6 +646,7 @@ Panda's actual overhead was \$42,820 (\$8,820 + \$34,000), and it applied 1,000 
 The three-way **spending variance** is actual overhead minus the flexible budget for actual hours: \$42,820 - (\$33,000 + 1,050 × \$8) = **\$1,420 U**. The two-way **budget (controllable) variance** is actual overhead minus the flexible budget for standard hours allowed: \$42,820 - (\$33,000 + 1,000 × \$8) = **\$1,820 U**. Every version ends with the same volume variance, and every version adds up to the \$4,820 underapplied.
 
 ```drawing
+id: FIG-BAR-00034
 # Every analysis ends with the same volume variance
 text: Panda Industries' $4,820 of underapplied overhead, split three ways. Four-way: $420 of variable spending, $1,000 of fixed spending, $400 of efficiency, and $3,000 of volume. Three-way: $1,420 of spending, $400 of efficiency, and $3,000 of volume. Two-way: a budget variance of $1,820 and $3,000 of volume.
 stack max=4820 Four-way
@@ -736,6 +741,7 @@ Measured at purchase, the materials price variance would be \$1,300 and the vari
 Read the list as a manager would. The largest item, the \$3,000 volume variance, is not a cost overrun: it reflects making 200 fewer crates than planned. Materials cost \$2,760 more than standard, \$1,260 for price and \$1,500 for 300 extra pounds. Labor and variable overhead together ran \$1,195 over standard: \$775 traces to the crew's lower rate and longer hours, which is taken up in [Mix, Yield, and Sales Variances](./mix-yield-and-sales-variances.md#interrelated-variances), and \$420 to overhead spending.
 
 ```drawing
+id: FIG-BAR-00035
 # The largest variance is not a cost overrun
 text: Panda Industries' month, from a standard cost of $86,000 to the actual $93,955. Materials add $2,760, labor and variable overhead $1,195, and fixed overhead spending $1,000. The largest step, $3,000, is the volume variance, from making 200 fewer crates than planned.
 bridge h=420 min=84000 $

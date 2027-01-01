@@ -45,6 +45,7 @@ The share and dollar columns can move independently. A stock split changes the n
 Bear Co. begins the year with 50,000 shares issued and outstanding. It splits its stock two for one in March (100,000 shares), issues 10,000 shares for cash in June (110,000 shares), and buys 4,000 shares of treasury stock in October. At year-end, 110,000 shares are issued and 106,000 are outstanding, and the share column shows each change on the same row as its dollar amounts.
 
 ```drawing
+id: FIG-FAR-00063
 # Bear's shares outstanding, from January to December
 text: A running total of shares. Bear starts with 50,000. The two-for-one split in March adds 50,000, which makes 100,000. The issuance in June adds 10,000, which makes 110,000. The treasury stock bought in October takes away 4,000, so 106,000 are outstanding at December 31.
 slide: far/2.6/shares
@@ -120,6 +121,7 @@ Two timing points cause many errors. Retained earnings is reduced when a dividen
 Suppose that Grizzly Inc. declares a \$60,000 cash dividend on December 10, Year 2, and pays it on January 15, Year 3. The Year 2 statement shows the whole \$60,000, although no cash has left yet:
 
 ```drawing
+id: FIG-FAR-00064
 # The declaration counts, not the payment
 text: A timeline. On December 10, Year 2, Grizzly declares the dividend, and retained earnings falls. Year-end is December 31. On January 15, Year 3, it pays, and cash falls. The Year 2 statement of changes in equity shows a $60,000 decrease. The Year 2 statement of cash flows shows nothing yet.
 slide: far/2.6/dividends
@@ -158,6 +160,7 @@ Several transactions move amounts between columns without changing total equity,
 Grizzly Inc. converts bonds with a face amount of \$200,000 and an unamortized discount of \$6,000 into 8,000 shares of \$1 par common stock. Its common stock column rises by \$8,000 and its APIC column by \$186,000, so total equity increases by \$194,000. If Grizzly instead converted preferred stock carried at \$194,000 into the same shares, the same \$194,000 would move into common stock and APIC, but the preferred stock column would fall by the same amount, leaving total equity unchanged.
 
 ```drawing
+id: FIG-FAR-00065
 # Only one of these conversions adds to total equity
 text: Two pictures. When preferred stock becomes common stock, $194,000 moves within equity, and the total stays the same. When bonds become common stock, a debt of $194,000 becomes equity, and the total goes up.
 slide: far/2.6/swaps
@@ -230,6 +233,7 @@ Each column foots to the ending balance on the balance sheet, and the Total colu
 The Total column also tells the story of the year. Grizzly's equity rose by \$203,000, almost all of it from what the company earned, because the \$73,000 of dividends and treasury stock nearly equaled the \$75,000 that the new shares brought in:
 
 ```drawing
+id: FIG-FAR-00066
 # What raised Grizzly's equity
 text: A running total of Grizzly's total equity. It starts at $803,000. Net income and OCI add $201,000, and new common stock adds $75,000. Dividends of $48,000 and treasury stock of $25,000 take away $73,000. It ends at $1,006,000.
 slide: far/2.6/foot
@@ -254,6 +258,7 @@ stack max=1006000 December 31
 A real company can earn a great deal and add little to its equity. In fiscal 2026, Ralph Lauren earned \$941 million, but its equity rose by only about \$253 million, to \$2.84 billion. It added \$627 million to treasury stock, including shares withheld for its employees' taxes, and it declared \$221 million of dividends, while stock-based compensation and OCI added about \$160 million ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1037038/000162828026037074/R8.htm)). By our arithmetic, the shares and the dividends together took about 90 cents of every dollar that it earned:
 
 ```drawing
+id: FIG-FAR-00067
 # What Ralph Lauren did with its net income, fiscal 2026
 text: A bar of net income of $941 million in three parts. $627 million went to buying back shares, $221 million to dividends, and the last $93 million stayed in the company.
 slide: far/2.6/real/2
@@ -357,6 +362,7 @@ Two kinds of change usually explain an adjusted opening balance of retained earn
 When the statements are comparative, the adjustment is made to the opening balance of the **earliest period presented**, for the effect on all the periods before it. The effect on each period presented is corrected within that period, by restating its net income, so no second adjustment appears at the start of the later year. Suppose Kodiak Corp. presents Year 2 and Year 3 statements and discovers in Year 3 that it understated depreciation by \$40,000 in Year 1 and by \$20,000 in Year 2; its tax rate is 25%. Its retained earnings column shows a \$30,000 reduction (\$40,000 × 75%) of the January 1, Year 2, balance, and Year 2 net income is restated down by \$15,000. The January 1, Year 3, balance is simply the restated December 31, Year 2, balance. Had Kodiak presented Year 3 alone, its opening adjustment would have been \$45,000, the cumulative effect of both years.
 
 ```drawing
+id: FIG-FAR-00068
 # When Year 2 and Year 3 are shown, only one opening balance is adjusted
 text: A timeline of three years. Year 1, with its $40,000 error, is not shown in the statements, so the January 1, Year 2, balance falls by $30,000. Year 2 is shown, so its net income falls by $15,000. The January 1, Year 3, balance needs no adjustment of its own.
 slide: far/2.6/fix/3

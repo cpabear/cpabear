@@ -24,6 +24,7 @@ Litigation creates a **loss contingency** under ASC 450-20, and the accounting d
 When a probable loss is estimated as a range and no amount in the range is a better estimate than any other, the entity accrues the **minimum** of the range and discloses the possible additional loss. If Bear Co.'s lawyers and management conclude that a class-action product liability suit will probably result in a loss of \$3,000,000 to \$8,000,000, with no amount more likely than another, Bear Co. accrues \$3,000,000 and discloses the range. The accounting rules are in FAR's [Contingencies](../../far/liabilities/contingencies.md#loss-contingencies) chapter, and an exercise that works from a lawyer's letter and other year-end documents is in [Commitments and Warranties](../../far/liabilities/commitments-and-warranties.md#exercise-grizzly-inc).
 
 ```drawing
+id: FIG-AUD-00304
 # Bear accrues the low end and discloses the rest
 text: A bar of $8,000,000, the high end of Bear Co.'s range. The first $3,000,000 is accrued. The other $5,000,000 is a possible additional loss, which goes in the notes.
 slide: aud/11.6/back/2
@@ -73,6 +74,7 @@ So an unasserted claim is disclosed only when assertion is probable and an unfav
 **Example.** Polar Inc. learns in December that a batch of its heaters has a wiring defect. No customer has complained yet, but Polar has started a recall and expects buyers who suffered damage to come forward, so assertion is probable. Its lawyers consider a loss reasonably possible and estimate it at \$200,000 to \$500,000. Polar discloses the matter and the range but accrues nothing. Had Polar no reason to expect anyone to come forward, it would disclose nothing.
 
 ```drawing
+id: FIG-AUD-00305
 # Polar's defect goes in the notes after two yes answers
 text: Two questions in order. Will buyers probably make a claim? If not, say nothing. Is a loss at least reasonably possible? If not, say nothing. Polar Inc. answers yes to both, so it discloses the range of $200,000 to $500,000.
 slide: aud/11.6/claims/2
@@ -116,6 +118,7 @@ Legal matters often move between the balance sheet date and the date the stateme
 When a lawsuit that was pending at year-end **settles** before the statements are issued, the settlement is evidence about a condition that existed at year-end: the lawsuit. It is a recognized subsequent event, so the entity adjusts its year-end accrual to the settlement amount. Bear Co., for example, accrued \$300,000 at December 31 for a suit it expected to lose. In February, before its statements are issued, it settles for \$420,000, so it reports a \$420,000 liability at December 31.
 
 ```drawing
+id: FIG-AUD-00306
 # February's settlement changes December's liability
 text: A timeline. Bear Co. accrued $300,000 at December 31 for a suit that was pending. It settled for $420,000 in February, before the statements were issued, so the balance sheet at December 31 shows $420,000.
 slide: aud/11.6/moves
@@ -179,6 +182,7 @@ Because management may not volunteer unfavorable legal matters, the auditor comb
 - **Read contracts, loan agreements, and correspondence** with regulators and taxing authorities for guarantees, penalties, indemnifications, and disputed assessments. Bank confirmations may also report guarantees and other contingent liabilities.
 
 ```drawing
+id: FIG-AUD-00307
 # Three places where a matter that nobody mentioned can turn up
 text: Three pictures. Minutes of the board and its committees: reports from counsel and settlements. Contracts and letters from regulators: guarantees, penalties, and disputes. Legal bills: a law firm that nobody named.
 slide: aud/11.6/find/2
@@ -214,6 +218,7 @@ Management may leave out unfavorable legal matters, so the auditor does not rely
 The **letter of audit inquiry** (often called the attorney letter or legal letter) is the auditor's primary means of corroborating management's information. Unless the other procedures show that no actual or potential legal matters exist, the auditor seeks direct communication with each external lawyer the entity consulted about litigation, claims, or assessments. **Management prepares** the letter, on its own letterhead, because the attorney-client relationship belongs to the client. Under AICPA auditing standards (GAAS) the auditor then sends it; under PCAOB standards the auditor asks management to send it. Either way, the letter asks the lawyer to reply **directly to the auditor**, so the response does not pass through management's hands.
 
 ```drawing
+id: FIG-AUD-00308
 # The client writes the letter, and the lawyer answers the auditor
 text: Four steps on a line. The client prepares the letter. Under AICPA auditing standards (GAAS) the auditor sends it, and under PCAOB standards the client does. The lawyer writes the reply, and it goes straight to the auditor.
 slide: aud/11.6/send
@@ -340,6 +345,7 @@ Lawyers choose their words carefully, and not every comment in a response is an 
 Other common phrases sound reassuring but say much less. A statement that the company "will be able to assert meritorious defenses" means only that its defenses are substantial enough not to be dismissed out of hand, not that it will win. "A substantial chance of prevailing" or "a reasonable opportunity to succeed" admits more uncertainty than an opinion that the company will prevail. "The action can be settled for less than the damages claimed" says nothing about whether a loss is likely. None of these supports treating a matter as remote.
 
 ```drawing
+id: FIG-AUD-00309
 # Only one of these supports a remote loss
 text: Four phrases from lawyers' letters. That the plaintiff's case is without merit supports a remote loss. Meritorious defenses, a substantial chance of prevailing, and that the action can be settled for less than the damages claimed do not.
 slide: aud/11.6/careful/3

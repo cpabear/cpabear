@@ -113,6 +113,7 @@ Per unit, the difference is larger still. Suppose Grizzly sells 30,000 units of 
 A company that prices at cost plus a markup would, under the traditional system, overprice Product A and lose volume to competitors, while underpricing Product B and perhaps selling it at a loss without knowing. Expect questions that compare ABC with a traditional allocation and ask you to explain the difference.
 
 ```drawing
+id: FIG-BAR-00025
 # Activity-based costing moves $102,000 to Product B
 text: Grizzly Industries' $270,000 of overhead, split two ways. By labor hours, high-volume Product A gets $216,000 and Product B gets $54,000. By setups and inspections, Product A gets $114,000 and Product B gets $156,000, so $102,000 moves from A to B.
 stack max=270000 By labor hours
@@ -211,6 +212,7 @@ Polar Inc. sells ice cream to two grocery chains, Northway and Southway. Each bu
 Spreading the \$86,000 of customer costs in proportion to sales would charge each chain \$43,000 and make them look equally profitable. Activity-based costing shows that Southway's frequent small orders cost Polar \$64,000 more a year than Northway's. Polar might respond with a minimum order size, a delivery fee, or a discount for larger orders. Dropping Southway is another matter: it still earns \$75,000 after its activity costs, and some of those costs would not go away without it.
 
 ```drawing
+id: FIG-BAR-00026
 # The same margin, and very different customers
 text: Northway and Southway each bring Polar a gross margin of $150,000. Northway's orders, deliveries, and calls cost $11,000, which leaves a profit of $139,000. Southway's cost $75,000, which leaves $75,000.
 stack max=150000 Northway
@@ -356,6 +358,7 @@ In Year 1, absorption costing put \$40,000 of the year's fixed overhead into the
 If the fixed overhead per unit differs between years, because production volume or the fixed overhead budget changed, compute the amount deferred in ending inventory at the current year's rate and the amount released from beginning inventory at the prior year's rate. The shortcut formula above assumes the two rates are equal.
 
 ```drawing
+id: FIG-BAR-00027
 # The same $400,000, in different years
 text: Kodiak Partners' operating income under two methods. In Year 1, when it makes more than it sells, variable costing reports $90,000 and absorption costing $130,000. In Year 2, when it sells more than it makes, variable costing reports $310,000 and absorption costing $270,000. Both add up to $400,000.
 columns h=360 $
@@ -482,6 +485,7 @@ If fixed overhead were simply divided by the units made, a bad year would load e
 Kodiak Partners' normal capacity is 10,000 units a year, and its fixed overhead is \$200,000, so it inventories \$20 of fixed overhead per unit. Suppose a strike cuts Year 3 production to 6,000 units. The 6,000 units still carry \$20 each, \$120,000 in all, and the other \$80,000 is expensed in Year 3 as unallocated overhead, however many of the units are sold. Spreading the \$200,000 over 6,000 units, about \$33.33 each, would carry the cost of the strike forward in inventory. In an abnormally strong year of 12,500 units, the rate would instead fall to \$16 a unit, so that the units absorb no more than the \$200,000 actually incurred.
 
 ```drawing
+id: FIG-BAR-00028
 # A strike does not make each unit cost more
 text: Kodiak Partners' $200,000 of fixed overhead in two years. In a normal year, it makes 10,000 units, and all $200,000 goes into inventory at $20 a unit. In the strike year, it makes 6,000 units, so $120,000 goes into inventory, still at $20 a unit, and $80,000 is expensed at once.
 stack max=200000 A normal year: 10,000 units
@@ -569,6 +573,7 @@ Panda Industries makes jackets in batches. Its conversion cost per jacket is \$6
 Process costing would average the two batches at \$47.50 a jacket, hiding the differences in materials and operations. Job order costing would track the labor and overhead on each batch separately, more record keeping than identical operations need.
 
 ```drawing
+id: FIG-BAR-00029
 # Both jackets pay the same for the same operation
 text: What one jacket costs Panda Industries. A rain jacket costs $55: $30 of materials, $6 of cutting, $14 of sewing, and $5 of waterproofing. A fleece jacket costs $40: $20 of materials, and the same $6 of cutting and $14 of sewing, with no waterproofing.
 stack max=55 A rain jacket: $55

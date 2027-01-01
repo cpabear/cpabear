@@ -28,6 +28,7 @@ Three features of the definition drive almost every exam question.
 Take a barrel of maple syrup that Bear Co. owns. Sold today in a rush, it would bring \$60. Sold in the usual way, in the market where syrup trades, it would bring \$100. Another barrel like it would cost Bear \$118, and in Bear's own candy it is worth \$125. Its fair value is \$100, the only one of the four that is a selling price, in an orderly sale, to market participants.
 
 ```drawing
+id: FIG-FAR-00272
 # One barrel of syrup and four values
 text: Four columns for the same barrel of maple syrup. Sold today in a rush, $60. Sold in an orderly sale in the market, $100, which is its fair value. The price of buying another one, $118. Its worth in Bear's own candy, $125.
 slide: far/13.7/means
@@ -156,6 +157,7 @@ $$
 So Market B gives two numbers, one for each question:
 
 ```drawing
+id: FIG-FAR-00273
 # Two questions, two numbers for Market B
 text: A table for Market B. To choose the market, both costs come off the price of $103, the $1 of transport and the $1 of transaction costs, which leaves $101. To measure fair value, only the transport comes off, which leaves $102.
 slide: far/13.7/market
@@ -325,6 +327,7 @@ For a **nonfinancial asset**, such as land, a building, or equipment, fair value
 Grizzly Inc. owns land that it uses as a parking lot. As a parking lot, the land would sell for \$2,000,000. Zoning permits residential development, and market participants would pay \$3,000,000 for the land as a development site, after the cost of preparing it. The land's fair value is **\$3,000,000**, even though Grizzly plans to keep running the parking lot. For the same reason, an asset acquired in a business combination that the acquirer does not plan to use is still measured at the value market participants would get from it.
 
 ```drawing
+id: FIG-FAR-00274
 # The same land, worth more to others
 text: Two uses of Grizzly's land. As a parking lot, which is what Grizzly plans, it would sell for $2,000,000. As a development site for homes, market participants would pay $3,000,000, and that is its fair value.
 slide: far/13.7/plans
@@ -372,6 +375,7 @@ The coffee company that Kodiak Corp. bought also owns a warehouse across town, o
 Kodiak records the property at **\$1,100,000**. The other use has to pass three tests before it can set the price. The last one, **financially feasible**, means that the use would earn enough, after the cost of converting the property to it, to give buyers the return that they would require:
 
 ```drawing
+id: FIG-FAR-00275
 # When does another use set the price?
 text: Three questions about another use, in order. Is it physically possible? Is it legally permissible? Is it financially feasible? If the answer to any of them is no, keep the present use. If all three are yes, use the other use if it is worth more.
 slide: far/13.8/change
@@ -527,6 +531,7 @@ Fair value is measured for the unit of account, here the individual share, using
 U.S. GAAP describes three approaches for measuring fair value. The entity uses whichever technique is appropriate and for which sufficient data are available, and it maximizes the use of observable inputs.
 
 ```drawing
+id: FIG-FAR-00276
 # Three approaches, three questions
 text: Three approaches. The market approach asks what similar items sell for. The cost approach asks what it would cost to replace the asset. The income approach asks what future cash is worth today.
 slide: far/13.7/ways
@@ -618,6 +623,7 @@ The patent example used one set of cash flows, the most likely amounts, discount
 Panda Industries expects a contract to pay it \$100,000, \$200,000, or \$400,000 in one year, with probabilities of 20%, 50%, and 30%. The expected cash flow is \$20,000 + \$100,000 + \$120,000 = \$240,000. If market participants would discount expected cash flows like these at 5%, the risk-free rate plus a risk premium, fair value is \$240,000 × 0.952381 = \$228,571. The most likely amount, \$200,000, plays no part in this technique.
 
 ```drawing
+id: FIG-FAR-00277
 # Every outcome adds its share to the expected cash flow
 text: A bar of the expected cash flow of $240,000, in three parts. 30% of $400,000 is $120,000, 50% of $200,000 is $100,000, and 20% of $100,000 is $20,000.
 stack max=240000 Expected cash flow: $240,000
@@ -691,6 +697,7 @@ Not all fair values are equally reliable. A quoted price for the identical asset
 A measurement is classified **in its entirety** at the **lowest level input that is significant** to it. If a measurement uses mostly Level 2 inputs but a significant Level 3 input, the whole measurement is Level 3.
 
 ```drawing
+id: FIG-FAR-00278
 # Two questions find the level
 text: Two questions, in order. Is it an unadjusted price, quoted for the identical item in an active market? If so, it is Level 1. Can every significant input be observed? If so, it is Level 2. Otherwise, it is Level 3.
 fork
@@ -845,6 +852,7 @@ The note also says what a level would not: what the fund invests in, when invest
 At June 30, 2026, Yale University had about \$59.3 billion of investments. Only about \$9.0 billion of it was in Levels 1, 2, and 3. The other \$50.3 billion, about 85%, was measured at net asset value, including about \$15.3 billion of venture capital and \$11.5 billion of leveraged buyouts. Yale shows it on a line of its own, "not part of a leveling category" ([audited financial statements for the year](https://your.yale.edu/media/4641/download?inline)).
 
 ```drawing
+id: FIG-FAR-00279
 # Yale's investments, in the levels and outside them
 text: A bar of Yale's $59.3 billion of investments at June 30, 2026, in two parts. $9.0 billion is in Levels 1, 2, and 3. $50.3 billion is measured at net asset value, outside the levels.
 slide: far/13.9/fund/5
@@ -913,6 +921,7 @@ The fair value of a liability reflects **nonperformance risk**, the risk that th
 Suppose instead that \$5,000 of the \$20,000 decline came from Cub's own weaker credit. Cub would report \$15,000 of the gain in net income and \$5,000 in OCI:
 
 ```drawing
+id: FIG-FAR-00280
 # The cause of the decline decides where the gain goes
 text: A bar of the $20,000 decline in the note's fair value, in two parts. $15,000 comes from market interest rates and goes to net income. $5,000 comes from Cub's own credit and goes to OCI.
 slide: far/13.7/debt/5
@@ -966,6 +975,7 @@ The option cannot be elected whenever the entity likes. It is chosen at specific
 Polar Co. buys 25% of Kodiak Corp. and gains significant influence. On that date it may elect the fair value option for the investment instead of the equity method. If it does not, it cannot switch to fair value a year later because Kodiak's shares have risen.
 
 ```drawing
+id: FIG-FAR-00281
 # When the option is open, and when it is closed
 text: A timeline of two years. On January 1, Year 1, a company makes an investment, and it can choose the option. On January 1, Year 2, the price has gone up, and it is too late to choose. On July 1, Year 2, the accounting for the investment changes, and the company has one more chance to choose.
 slide: far/13.9/when
@@ -1085,6 +1095,7 @@ Dr. Bonds payable[l] 40,000
 The gain does not last. Grizzly still has to pay \$1,000,000 at the end of Year 5, so if it keeps the bonds until then, their fair value climbs back to face value. Leaving the issue costs out again, suppose they are worth \$975,000 at the end of Year 2, \$990,000 at the end of Year 3, and \$995,000 at the end of Year 4. Each increase is a loss. Over the five years the gains and losses add up to zero.
 
 ```drawing
+id: FIG-FAR-00282
 # Grizzly's bonds on the balance sheet over five years
 text: A line chart of the bonds' amount on the balance sheet, in thousands of dollars. Without the option, it stays at $1,000 for all five years. With the option, it falls to $960 at the end of Year 1, and then climbs to $975, $990, $995, and back to $1,000 at the end of Year 5.
 slide: far/13.9/later/2

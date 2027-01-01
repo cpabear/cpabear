@@ -84,6 +84,7 @@ Budgets fall into three types. The operating budget plans revenue, production, a
 The master budget is the organization's complete financial plan. Its parts are linked in sequence: everything starts with the sales forecast and ends with pro forma (projected) financial statements.
 
 ```mermaid
+%% FIG-BAR-00041
 graph TD
     A["Sales<br/>budget"] --> B["Production<br/>budget"]
     B --> C["Direct<br/>materials"]
@@ -177,6 +178,7 @@ Bear Co. is preparing a cash budget for the second quarter (April through June) 
 Bear Co. stays above its \$20,000 minimum every month, so it does not need to borrow. The growing balance suggests it will have excess cash by June to invest short term or use to repay debt. Notice two details that exam questions like to test: the 5% of sales that is never collected never appears as a receipt, and depreciation is excluded because it is not a cash payment.
 
 ```drawing
+id: FIG-BAR-00042
 # Only $120,000 of April's sales arrives in April
 text: Where Bear Co.'s $200,000 of April sales goes. It collects $120,000 in April and $70,000 in May. The last $10,000 is never collected, so it never appears as a receipt.
 stack max=200000 April's sales: $200,000
@@ -230,6 +232,7 @@ Interest follows the loan agreement. A common arrangement is that interest accru
 **Example (Cub Co.):** Cub Co. starts October with \$22,000, expects to collect \$150,000, and plans to pay out \$181,000. Its cash balance before financing is \$22,000 + \$150,000 - \$181,000 = -\$9,000. Cub wants at least \$20,000 on hand and borrows in multiples of \$5,000, so it needs \$29,000 and borrows \$30,000, ending October with \$21,000. If the loan, taken on October 1 at 12% a year, is repaid with its interest on December 31, December's financing section shows a repayment of \$30,000 and interest of \$30,000 × 12% × 3/12 = \$900.
 
 ```drawing
+id: FIG-BAR-00043
 # A $9,000 shortfall takes a $30,000 loan
 text: Cub Co.'s $30,000 loan in October. The first $9,000 covers the shortfall before financing. The next $20,000 restores the minimum balance. Another $1,000 rounds the loan up to a multiple of $5,000.
 stack max=30000 The loan: $30,000
@@ -425,6 +428,7 @@ The index works in two directions. To **seasonalize** an annual forecast, divide
 **Example (Polar Inc.):** Polar Inc. forecasts Year 2 sales of \$8,000,000, an average of \$2,000,000 a quarter. Its seasonal indexes are 1.30 for the first quarter, 0.70 for the second, 0.60 for the third, and 1.40 for the fourth. The fourth-quarter forecast is \$2,000,000 × 1.40 = \$2,800,000. If first-quarter sales come in at \$2,470,000, well above the average quarter, deseasonalized sales are \$2,470,000 ÷ 1.30 = \$1,900,000, an annual rate of \$7,600,000. Sales are running 5% behind the forecast even though the quarter looks strong.
 
 ```drawing
+id: FIG-BAR-00044
 # Above the average quarter, yet behind the forecast
 text: Polar Inc.'s first quarter. An average quarter is $2,000,000. The first quarter's index of 1.30 makes its forecast $2,600,000. Actual sales were $2,470,000, which is 5% behind.
 columns h=400 $
@@ -496,6 +500,7 @@ The learning effect applies to costs driven by labor time, such as direct labor 
 The table gives cumulative totals, so the hours for any added batches are a difference. After 2 batches, the next 2 take 2,560 - 1,600 = 960 hours, not 2 × 640 = 1,280. At \$40 an hour, the labor budget for those 2 batches is \$38,400.
 
 ```drawing
+id: FIG-BAR-00045
 # Each doubling cuts the average by 20%
 text: Cub Co.'s learning curve. The average time for a batch is 1,000 hours for the first batch, 800 hours once there are 2, 640 once there are 4, and 512 once there are 8.
 chart h=500 x=1..8 y=0..1200:400 xt="1 1 batch, 2 2, 4 4, 8 8 batches"
@@ -554,6 +559,7 @@ $$
 **Example (Bear Co.):** Bear Co. had sales of \$4,000,000 this year and projects \$5,000,000 next year. It is at full capacity, its assets have run at 60% of sales, and its accounts payable and accruals at 15%. It expects a 5% net profit margin and pays out 40% of net income as dividends. Assets must grow by 60% × \$1,000,000 = \$600,000. Payables and accruals supply 15% × \$1,000,000 = \$150,000, and retained earnings supply \$5,000,000 × 5% × 60% = \$150,000. Bear Co. must raise the remaining \$300,000 by borrowing or issuing stock, and the projected balance sheet and cash flows should show which. A company with spare capacity does not need to grow its fixed assets, so its financing need is smaller.
 
 ```drawing
+id: FIG-BAR-00046
 # Half of Bear's growth pays for itself
 text: How Bear Co. pays for $600,000 of new assets. Payables and accruals grow by $150,000, retained earnings grow by $150,000, and the last $300,000 has to be borrowed or raised from stockholders.
 stack max=600000 New assets: $600,000

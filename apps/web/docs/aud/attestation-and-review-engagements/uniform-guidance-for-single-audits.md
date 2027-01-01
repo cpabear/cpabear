@@ -35,6 +35,7 @@ Federal awards include awards received directly from a federal agency and awards
 **Example:** Panda Community Clinic, a nonprofit, is awarded a \$2 million federal grant but spends only \$820,000 of it during its fiscal year. Because expenditures are below \$1,000,000, no single audit is required, even though the award is larger. The next year the clinic spends \$1.1 million of federal awards, and a single audit is required for that year.
 
 ```drawing
+id: FIG-AUD-00428
 # Only what the clinic spends counts
 text: Two bars for Panda Community Clinic, with a line at the $1,000,000 threshold. This year, it spends $820,000 of its $2,000,000 grant, which is below the line, so no single audit is required. Next year, it spends $1,100,000 of federal awards, which is over the line, so a single audit is required.
 slide: aud/15.9/trigger/2
@@ -119,6 +120,7 @@ The classification matters on both sides. A subrecipient counts what it spends f
 **Example:** Bear County, a county, spends a federal job training grant. It pays \$400,000 to Bruin Community Foundation, which selects the trainees, designs the courses, and must follow the program's rules, and \$90,000 to Polar Inc., which sells the same scheduling software to many governments. Bruin is a subrecipient and counts the \$400,000 toward its own threshold; Polar is a contractor and counts nothing. Bear County counts both payments, along with what it spends directly.
 
 ```drawing
+id: FIG-AUD-00429
 # The same grant pays a subrecipient and a contractor
 text: Bear County makes two payments from its job training grant. Bruin Community Foundation gets $400,000 to select the trainees and design the courses, so it is a subrecipient, and it counts the money toward its own $1,000,000 threshold. Polar Inc. gets $90,000 for software that it sells to many governments, so it is a contractor and has no federal award to count. Bear County counts both payments.
 slide: aud/15.9/trigger/4
@@ -214,6 +216,7 @@ A single audit stacks three sets of requirements:
 All three apply at the same time. GAAS is the foundation, the Yellow Book sits on top of it, and the Uniform Guidance adds the federal program layer.
 
 ```drawing
+id: FIG-AUD-00430
 # A single audit rests on three layers of rules
 text: Three layers, one on top of the other. At the bottom is GAAS, from the AICPA: the opinion on the statements and the compliance audit rules. On it sits the Yellow Book, from the GAO: ethics, competence, quality management, and the GAGAS reports. On top is the Uniform Guidance, from the OMB: major programs, the SEFA, and the schedule of findings and questioned costs.
 slide: aud/15.8/layers/3
@@ -305,6 +308,7 @@ The 2024 revision raised the first tier. Before it, the minimum Type A threshold
 Over the first three tiers, the threshold stays flat, climbs with the total, and goes flat again. An auditee that expends \$80 million, for example, is on the way up, and its threshold is 3% × \$80,000,000 = \$2,400,000.
 
 ```drawing
+id: FIG-AUD-00431
 # The Type A threshold in the first three tiers
 text: A line chart. Across is the total of federal awards expended, and up is the Type A threshold. The threshold is $1 million up to a total of $34 million, then 3% of the total up to $100 million, and then $3 million. At a total of $80 million, it is $2.4 million.
 slide: aud/15.9/line/2
@@ -453,6 +457,7 @@ Grizzly Foundation expends \$20 million of federal awards across 10 programs, an
 The auditor therefore audits four major programs.
 
 ```drawing
+id: FIG-AUD-00432
 # From ten programs to four major programs
 text: Grizzly Foundation's 10 programs, $20 million in all, split in two. Of the 6 Type A programs, $18 million, 2 are not low risk, so both are tested, and 4 are low risk, of which 1 is added for coverage. Of the 4 Type B programs, $2 million, 1 is high risk, so it is tested, and the other 3 are not.
 slide: aud/15.9/cover/3
@@ -478,6 +483,7 @@ tree
 The fourth one is there for its size alone. A low-risk program would not have to be tested, but the first three stop short of 40%.
 
 ```drawing
+id: FIG-AUD-00433
 # One more program gets the coverage past 40%
 text: Two bars of the $20 million of federal awards, with a line at 40%, or $8 million. The three major programs from Steps 2 and 3 cover $6.5 million, or 32.5%, short of the line. With a low-risk Type A program of $2 million, the four cover $8.5 million, or 42.5%, past the line.
 slide: aud/15.9/cover
@@ -674,6 +680,7 @@ When the opinion on a program is modified, the type follows the same logic as an
 **Example:** Grizzly County expends \$30,000,000 of federal awards, and materiality for its financial statements is \$2,500,000. In a \$600,000 major program, the auditor finds \$75,000 of costs charged after the period of performance ended, noncompliance that is material to that program but not pervasive. That program receives a qualified opinion, the county's other major programs keep their unmodified opinions, and the opinion on the financial statements is unaffected. The noncompliance is also reported as a federal award finding, with the \$75,000 as questioned costs.
 
 ```drawing
+id: FIG-AUD-00434
 # $75,000 is small for the county and large for the program
 text: The same $75,000 of questioned costs against two amounts. Next to the $2,500,000 of materiality for Grizzly County's financial statements, it is 3%. Next to the $600,000 that the major program expended, it is 12.5%, and the auditor judges it material to that program.
 slide: aud/15.10/material
@@ -743,6 +750,7 @@ The auditor also prepares the **schedule of findings and questioned costs**, whi
 The \$25,000 test looks at likely questioned costs as well as known ones. Suppose that Bruin Community Foundation's after-school program expends \$600,000 and is a major program. The auditor tests \$150,000 of that, one-fourth, and finds \$9,000 of costs that break the allowable costs requirement. If the rest is like the part tested, the likely questioned costs for the whole program are \$9,000 × 4 = \$36,000. That is over \$25,000, so the auditor reports a finding with the known questioned costs, \$9,000.
 
 ```drawing
+id: FIG-AUD-00435
 # The likely amount is what gets past $25,000
 text: Two bars. The auditor tested $150,000 of the after-school program's $600,000, or one-fourth. That fourth had $9,000 of known questioned costs. The other three-fourths would have $27,000 at the same rate, for likely questioned costs of $36,000, which is over the $25,000 line.
 slide: aud/15.10/likely/2
@@ -817,6 +825,7 @@ The submission is due by the **earlier of**:
 **Example:** Sloth County's fiscal year ends June 30, and it receives the auditor's reports on October 15. The package is due November 14 (30 days after receipt), which is earlier than the nine-month deadline of March 31.
 
 ```drawing
+id: FIG-AUD-00436
 # Sloth County's package is due on the earlier date
 text: A timeline. Sloth County's fiscal year ends on June 30, and it receives the auditor's reports on October 15. Thirty days later is November 14, and nine months after year-end is March 31. The earlier date counts, so the package is due on November 14.
 slide: aud/15.10/filing/2

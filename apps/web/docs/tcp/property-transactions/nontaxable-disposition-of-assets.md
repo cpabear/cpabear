@@ -228,6 +228,7 @@ Polar's amount realized is the \$590,000 distribution center plus the \$150,000 
 Check: \$500,000 FMV - \$250,000 deferred gain = \$250,000. Priya, who has net liabilities assumed, gave boot and recognizes no gain.
 
 ```drawing
+id: FIG-TCP-00125
 # Only Sam's net debt relief is taxed
 text: Two bars. Sam is relieved of a $200,000 mortgage and takes on a $100,000 mortgage, which offsets half of it, so net relief is $100,000. Of Sam's realized gain of $350,000, that $100,000 is taxed now and $250,000 is deferred.
 stack max=350000 Mortgage relief: $200,000
@@ -289,6 +290,7 @@ A brother and a sister are related parties, so each must hold the property recei
 Most exchanges are not simultaneous. In a **deferred exchange** (also called a Starker exchange), the taxpayer transfers the relinquished property first and receives the replacement property later. A **qualified intermediary (QI)** holds the sale proceeds in between, so the taxpayer never touches the cash.
 
 ```mermaid
+%% FIG-TCP-00126
 flowchart TD
     A["Day 0: transfer relinquished property;<br/>QI holds the proceeds"] --> B{"Replacement identified<br/>in writing by day 45?"}
     B -->|Yes| C{"Replacement received<br/>by day 180, or the return<br/>due date if earlier?"}
@@ -324,6 +326,7 @@ If the taxpayer has **actual or constructive receipt** of the proceeds, for exam
 Check: \$950,000 FMV - \$400,000 deferred gain = \$550,000. Because Ursa Security reinvested all of the proceeds and more, it received no boot and defers the entire gain.
 
 ```drawing
+id: FIG-TCP-00127
 # Both clocks start on the day of the transfer
 text: Ursa Security's deferred exchange by day. It transfers its building on March 1, day 0. It identifies the office complex on April 10, day 40, within the 45 days allowed. It receives the complex on July 15, day 136, within the 180 days allowed.
 timeline pad=0 0..180
@@ -739,6 +742,7 @@ The deferred gain lives on in the lower basis of the new warehouse.
 Recognized gain can **never exceed** realized gain. Here the unreinvested proceeds are larger than the gain, so all of the gain is recognized, and the replacement property's basis is simply its cost.
 
 ```drawing
+id: FIG-TCP-00128
 # The tax stops at the gain itself
 text: Two payments for lost property. Kodiak Partners receives a $400,000 award and reinvests $350,000, so the other $50,000 is taxed. Morgan receives $280,000 of insurance and reinvests $170,000. Of the $110,000 kept, only $100,000 is taxed, because that is Morgan's whole gain, and $10,000 is not taxed.
 stack max=400000 Kodiak Partners receives $400,000
@@ -782,6 +786,7 @@ The election to defer is made on the return for the year the gain is realized, o
 > **Example:** Kodiak Partners realizes a \$90,000 gain in 2026 when its building is condemned for \$400,000, and it elects §1033 on its 2026 return. In 2027, it buys replacement property for \$370,000. It amends its 2026 return to report \$30,000 of gain.
 
 ```drawing
+id: FIG-TCP-00129
 # The two years follow the payment, not the fire
 text: Polar Inc.'s replacement period. A fire destroys the factory in December 2026. The insurer pays in March 2027, and the gain is realized then. The two years run from the end of 2027, so the period ends on December 31, 2029.
 timeline pad=0 0..4
@@ -877,6 +882,7 @@ One more deferral provision works differently from the two above. A taxpayer who
 For example, if Morgan invests a \$100,000 gain in a QOF in 2027 and holds the investment for five years, Morgan reports the deferred gain in 2032, reduced by the 10% basis increase, so \$90,000 is taxed. Under the AICPA's six-month rule, the new deferral rules for gains invested after December 31, 2026 should not be eligible for testing before July 1, 2027.
 
 ```drawing
+id: FIG-TCP-00130
 # Morgan's gain is taxed five years later
 text: Morgan's $100,000 gain in a qualified opportunity fund. In 2027, Morgan invests the gain. In 2032, five years later, $90,000 of it is taxed, after a 10% increase in basis. After 10 years, the growth of the investment is tax-free.
 cards h=230
@@ -917,6 +923,7 @@ When you review a disposition, ask three questions in order:
 3. **If neither applies**, the disposition is a taxable sale, unless the client reinvested a capital gain in a qualified opportunity fund.
 
 ```drawing
+id: FIG-TCP-00131
 # When both answers are no, the gain is taxed
 text: Two questions in order. Was the property involuntarily converted? If yes, Section 1033 can defer the gain on what is reinvested. If no, was it real property exchanged for like-kind real property? If yes, Section 1031 defers all of the gain but the net boot. If no, it is a taxable sale.
 fork

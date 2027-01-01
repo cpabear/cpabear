@@ -10,6 +10,7 @@ description: "U.S. GAAP revenue recognition: the five-step model, variable consi
 Revenue is usually the largest number on the income statement, and for decades the rules for recognizing it differed by industry. The GAAP revenue recognition standard (**ASC 606**) replaced them with one model for all industries. Its **core principle**: recognize revenue when (or as) the entity transfers promised goods or services to a customer, in the amount of consideration the entity expects to be entitled to in exchange. FAR asks you to recall the five-step model, determine the amount and timing of revenue and prepare the journal entries, and account for the costs of obtaining and fulfilling contracts. This chapter takes the five steps in order, then covers contract assets and liabilities, contract costs, and the special arrangements that appear most often on the exam. Contributions received by not-for-profit entities follow different rules and are covered in [Not-for-Profit Accounting](../specialized-reporting/not-for-profit-financial-statements.md).
 
 ```mermaid
+%% FIG-FAR-00214
 graph TD
     S1[Step 1: Identify Contract] --> S2[Step 2: Identify Performance Obligations]
     S2 --> S3[Step 3: Determine Transaction Price]
@@ -64,6 +65,7 @@ A modification is treated as a **separate contract** when both conditions are me
 If the modification is not a separate contract, it is accounted for in one of two ways. If the remaining goods or services are distinct from those already transferred, the entity accounts for it **prospectively**, as if it had terminated the old contract and created a new one. If they are not distinct, the entity records a **cumulative catch-up adjustment** to revenue on the existing contract. Under the prospective method, the consideration not yet recognized under the original contract and the consideration added by the modification are pooled and allocated to the goods or services still to be delivered; revenue already recognized is not adjusted.
 
 ```drawing
+id: FIG-FAR-00215
 # Two questions, in order, decide how a modification is recorded
 text: Two questions, in order. Are the added goods distinct, and sold at their standalone selling price? If yes, they are a separate contract. If no, is what is left to deliver distinct from what was already delivered? If yes, the change is accounted for prospectively, and the price of everything left is pooled. If no, there is a cumulative catch-up, and revenue to date is adjusted.
 slide: far/10.2/change/2
@@ -180,6 +182,7 @@ The adjustment works in both directions. When the entity delivers first and the 
 Suppose Polar Co. sells a machine with a cash price of \$200,000, and the rate is 5%. A customer that pays two years after delivery owes \$220,500, and a customer that pays \$200,000 two years before delivery has lent Polar that amount for two years:
 
 ```drawing
+id: FIG-FAR-00216
 # The $20,500 of interest is income one way and expense the other
 text: Two bars of $220,500. When the customer pays $220,500 two years after delivery, Polar has $200,000 of revenue and $20,500 of interest income. When the customer pays $200,000 two years before delivery, Polar adds $20,500 of interest expense to the contract liability, and its revenue at delivery is all $220,500.
 slide: far/10.3/time/2
@@ -291,6 +294,7 @@ A price concession is different from a credit loss, and the difference decides w
 Panda Industries sells equipment to a distributor in a new region for a stated price of \$500,000. To build the relationship, Panda expects to accept \$400,000, and it expects the distributor to pay that amount. The transaction price is \$400,000, and Panda recognizes \$400,000 of revenue when the distributor obtains control of the equipment. If the distributor later runs into financial trouble and Panda expects to collect only \$300,000, the \$100,000 shortfall is credit loss expense, and revenue stays at \$400,000.
 
 ```drawing
+id: FIG-FAR-00217
 # Only one shortfall comes off revenue
 text: A bar of the $500,000 stated price. The last $100,000 is the price concession that Panda expected from the start, so revenue is $400,000. The $100,000 before that is what the distributor turns out to be unable to pay, a credit loss expense. Panda now expects to collect the first $300,000.
 slide: far/10.3/less
@@ -416,6 +420,7 @@ Variable consideration is allocated entirely to one performance obligation only 
 The same two tests can give a variable amount to one part of a **series** of distinct services, such as one month of a maintenance contract. Suppose Sun Bear Bikes looks after a town's bikes for \$1,000 a month, and the contract takes \$500 off for any month in which more than a tenth of the bikes are out of order. The credit relates to that month's service alone, and it leaves the month with a price that fits what the town got. So after a bad March, March's revenue is \$500 lower, and no other month changes.
 
 ```drawing
+id: FIG-FAR-00218
 # March alone takes the $500
 text: Three columns of monthly upkeep revenue: $1,000 in February, $500 in March, and $1,000 in April.
 slide: far/10.6/month/3
@@ -456,6 +461,7 @@ The part of the change allocated to a performance obligation that is already sat
 Bear Co. sells a machine and a training program for \$90,000, plus a \$10,000 bonus if the customer's production line meets an output target within a year. The bonus depends on both the machine and the training, and Bear excludes it from the transaction price because a significant reversal is possible. The standalone selling prices are \$80,000 for the machine and \$20,000 for the training, so the \$90,000 is allocated \$72,000 and \$18,000. Bear delivers the machine in Year 1. Early in Year 2, before the training begins, the line meets the target. The \$10,000 is allocated 80% and 20%: Bear recognizes \$8,000 of machine revenue in Year 2 at once, and the \$2,000 for training is recognized as the training is delivered.
 
 ```drawing
+id: FIG-FAR-00219
 # The delivered part of the bonus is revenue at once
 text: A timeline and a bar. The bonus is left out of the price when the contract begins. The machine is delivered in Year 1. Early in Year 2, the target is met and the price goes up by $10,000, before the training. Of the $10,000, $8,000 belongs to the machine, already delivered, and is revenue at once. The other $2,000 belongs to the training and is revenue later.
 slide: far/10.4/later/2
@@ -508,6 +514,7 @@ The upkeep comes to \$1,000 a month, so Year 1's revenue is \$58,000: \$50,000 f
 At the end of February, Year 2, the rides are far ahead of plan, and a significant reversal is no longer likely. The \$10,000 goes into the price, split on the same shares as at the start. Sun Bear now sells docks like these for \$60,000 on their own, but that changes nothing here.
 
 ```drawing
+id: FIG-FAR-00220
 # The bonus becomes likely when half of the upkeep is done
 text: A timeline from May of Year 1 to the end of Year 2. The bikes are delivered in May. At the end of February, Year 2, the price goes up by $10,000, with ten months of upkeep done and ten to come. The docks are installed in September of Year 2.
 slide: far/10.6/bonus
@@ -526,6 +533,7 @@ timeline 0..20 pad=0
 - **Docks, 30%:** \$3,000. They are not installed yet, so all of it waits.
 
 ```drawing
+id: FIG-FAR-00221
 # $6,000 of the bonus is for work already done
 text: A bar of the $10,000 bonus in two parts. Revenue now is $6,000: $5,000 for the bikes and $1,000 for ten months of upkeep. Revenue later is $4,000: $3,000 for the docks and $1,000 for ten more months of upkeep.
 slide: far/10.6/bonus/2
@@ -758,6 +766,7 @@ Year 1 gross profit is \$200,000 (\$800,000 - \$600,000).
 In later years, progress is measured **cumulatively**, using the latest estimate of total costs. Revenue for the year is cumulative revenue to date less the revenue recognized in earlier years. A revised cost estimate is a change in estimate, so its whole effect falls in the current year (a **cumulative catch-up**), and earlier years are not restated. Suppose that by the end of Year 2 Kodiak has incurred \$1,170,000 in total and now expects total costs of \$1,800,000. Progress is 65% (\$1,170,000 ÷ \$1,800,000), cumulative revenue is \$1,300,000, and Year 2 revenue is \$500,000 (\$1,300,000 - \$800,000). Against Year 2 costs of \$570,000, Year 2 shows a gross loss of \$70,000, even though the contract is still profitable: cumulative gross profit is \$130,000, which is 65% of the \$200,000 now expected.
 
 ```drawing
+id: FIG-FAR-00222
 # In Year 2, Kodiak has earned less than it already recorded
 text: Two bars of the profit expected on the whole contract. In Year 1, the contract was expected to make $500,000, and Kodiak recorded 40% of it, $200,000. In Year 2, it is expected to make only $200,000, and 65% of that is $130,000. The difference of $70,000 is Year 2's gross loss.
 slide: far/10.5/second/5
@@ -779,6 +788,7 @@ Suppose instead that in Year 2 Kodiak Partners revises total estimated costs not
 :::
 
 ```drawing
+id: FIG-FAR-00223
 # Year 2's $400,000 loss has two halves
 text: A running total of the contract's gross profit. Year 1 recorded a profit of $200,000. Year 2 takes the $200,000 back and then records the whole expected loss of $200,000, a loss of $400,000 for the year. The two years together show a loss of $200,000.
 slide: far/10.5/loss/3
@@ -959,6 +969,7 @@ If none of the over-time criteria are met, revenue is recognized at the **point 
 Boeing has both kinds of revenue, as its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/R148.htm) shows. An airline gets control of a plane on the day it accepts it, however long the plane took to build. In its defense business, Boeing transfers control to the customer continuously, as it does the work:
 
 ```drawing
+id: FIG-FAR-00224
 # What counts is when control passes, not how long the work takes
 text: Boeing's revenue for 2025. Its commercial airplanes business had $41.5 billion, 100% of it recognized at a point in time, when the customer accepted the plane. Its defense business had $27.2 billion, 99% of it recognized over time, as the work was done.
 slide: far/10.5/hook
@@ -1096,6 +1107,7 @@ Dr. Contract asset[a] 4,000
 Two questions sort any contract balance. Who has gone first, the company or the customer? And if it is the company, what does its money still wait for? The answers come from the payment terms, so the same sale can leave a different balance under different terms.
 
 ```drawing
+id: FIG-FAR-00225
 # Two questions sort any contract balance
 text: Two questions in order. Has the customer gone first, by paying before the company delivers? If yes, there is a contract liability. If no, the company has gone first: is its money waiting for anything but time? If yes, there is a contract asset, and if no, a receivable.
 slide: far/10.8/ask
@@ -1115,6 +1127,7 @@ Panda Industries sells a bakery an oven for \$6,000 and a mixer for \$3,000, \$9
 | **4.** The \$9,000 is due on December 15, before delivery, and the bakery cannot cancel | Nothing is paid, and nothing has arrived | Receivable, \$9,000, and contract liability, \$9,000 |
 
 ```drawing
+id: FIG-FAR-00226
 # What has moved by December 31 decides the balance
 text: Four rows, one for each set of terms, with Panda Industries on the left and the bakery on the right. Under terms 1 and 2, the oven has gone to the bakery: a contract asset of $6,000 when the money waits for the mixer, and a receivable of $6,000 when it waits only for time. Under terms 3, $2,000 has come from the bakery: a contract liability of $2,000. Under terms 4, nothing has moved, but $9,000 is due: a receivable and a contract liability of $9,000 each.
 slide: far/10.8/both
@@ -1254,6 +1267,7 @@ Polar Co. has two contracts at December 31, Year 1:
 Contract A has \$300,000 of unbilled work, a contract asset, and \$150,000 of billings not yet collected, a receivable. Contract B has billed \$150,000 more than it has earned, a contract liability. Polar reports a \$300,000 contract asset, a \$150,000 receivable, and a \$150,000 contract liability, not a net contract asset of \$150,000.
 
 ```drawing
+id: FIG-FAR-00227
 # Contract A is ahead of its bills, and Contract B is behind them
 text: Two bars. Contract A has $1,200,000 of work done: $750,000 billed and collected, $150,000 billed and not collected, which is a receivable, and $300,000 not billed, which is a contract asset. Contract B has billed $650,000: $500,000 for work done, and $150,000 for work still to do, which is a contract liability.
 slide: far/10.12/balances/2
@@ -1328,6 +1342,7 @@ Two checks prove the finished schedule. The revenue of the three years adds up t
 **The catch-up in Year 2.** Grizzly did half of the job in Year 2 (\$5,000,000 of \$10,000,000), and half of the price is \$6,000,000, but Year 2's revenue is only \$5,400,000. The new total also changes what Year 1's work was worth. Year 1's \$2,000,000 is 20% of a \$10,000,000 job, not 25%, so it earned \$2,400,000 rather than \$3,000,000. The \$600,000 difference comes out of Year 2's revenue: \$6,000,000 - \$600,000 = \$5,400,000. Year 1's statements stay as they were.
 
 ```drawing
+id: FIG-FAR-00228
 # Year 1's work is worth less than it seemed
 text: Two bars of the revenue from Year 1's $2,000,000 of work. When the job was expected to cost $8,000,000, the work was 25% of it, and Grizzly recorded $3,000,000. At a total of $10,000,000, the same work is only 20%, worth $2,400,000, so $600,000 was too much.
 slide: far/10.7/catch/2
@@ -1365,6 +1380,7 @@ Dr. Cash[a]                   2,200,000
 ```
 
 ```drawing
+id: FIG-FAR-00229
 # Where Year 1's $3,000,000 of revenue is on December 31
 text: One bar of Year 1's revenue, $3,000,000. The city has paid $2,200,000 of it. Another $300,000 is billed and not paid, a receivable, and $500,000 is not billed yet, a contract asset.
 slide: far/10.7/one/4

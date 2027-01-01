@@ -24,6 +24,7 @@ The AICPA Code sets the baseline, but it is not the only independence rulebook. 
 The rules stack rather than replace each other. An AICPA member auditing an issuer must comply with the Code and with the SEC and PCAOB rules, so in practice the stricter requirement governs. For a nonissuer audit, the Code applies, plus any state board rules and, where relevant, GAO or DOL requirements.
 
 ```drawing
+id: FIG-AUD-00013
 # The rulebooks stack on the AICPA Code
 text: The AICPA Code is the bottom layer for every client, and for an ordinary audit of a private company it is the only one of these. On top of it go the SEC and PCAOB rules for a public company, the GAO's for an audit under Government Auditing Standards, and the DOL's for a 401(k) plan under ERISA.
 slide: aud/2.7/clients/2
@@ -141,6 +142,7 @@ A covered person, or a covered person's **immediate family** (spouse, spousal eq
 **Example:** The lead partner on the Polar Inc. audit practices from the firm's Chicago office. A Chicago tax partner who has never served Polar may not own Polar stock, because she is a partner in the lead partner's office. A Chicago audit senior with no Polar work may own a small number of shares, because the office category covers only partners, principals, and shareholders, though owning more than 5% of Polar's equity would still impair independence.
 
 ```drawing
+id: FIG-AUD-00014
 # The SEC's covered persons on the Polar audit
 text: In the lead partner's office, in Chicago, the audit team and every other partner are covered, such as a tax partner with no Polar work, but an audit senior with no Polar work is not. In the firm's other offices, the chain of command is covered up to the chief executive, and so is a partner or manager with ten hours or more of nonaudit services for Polar. A partner with no part in any of it is not.
 slide: aud/2.5/circle
@@ -381,6 +383,7 @@ The SEC's and the PCAOB's rules both answer with a **look-back** of one fiscal y
 - **In Year 3,** it does, and no approval or safeguard cures it. Another firm would have to audit Year 3.
 
 ```drawing
+id: FIG-AUD-00015
 # Which year's services count when Sun Bear Foods files
 text: A timeline of three years. Sun Bear Foods files with the SEC in March, Year 4, with statements for Year 2 and Year 3. For services in Year 2, meeting the AICPA's rules is enough. The SEC's and the PCAOB's rules cover services from the first day of Year 3 on.
 slide: aud/2.8/public
@@ -444,6 +447,7 @@ A prohibited service impairs independence even when another office provides it t
 **Example:** The Toronto member of the auditor's network runs the payroll for Grizzly's Canadian subsidiary. The audit team in Chicago has never heard of it. The firm is not independent of Grizzly, because a member of its network performed a prohibited service for an affiliate of its audit client.
 
 ```drawing
+id: FIG-AUD-00016
 # Two offices and two companies, but one firm and one client
 text: At the left is the accounting firm's network, and at the right is the client's group. The firm in Chicago audits Grizzly Inc. The network's firm in Toronto runs the payroll of Grizzly's Canadian subsidiary. For the SEC, the two at the left are one firm and the two at the right are one audit client, so the payroll impairs independence.
 slide: aud/2.8/far
@@ -587,6 +591,7 @@ To limit familiarity threats, the SEC's rules require audit partners on an issue
 The first year of service counts as year one. Take two partners who both join the audit of Grizzly Industries, an issuer, in Year 3. The lead partner may serve in Years 3 through 7, sits out Years 8 through 12, and may return in Year 13. The other audit partner may serve in Years 3 through 9, sits out Years 10 and 11, and may return in Year 12.
 
 ```drawing
+id: FIG-AUD-00017
 # The SEC's rotation for two partners who start in Year 3
 text: The lead partner, or the quality reviewer, is on for five years, Years 3 to 7, off for five years, Years 8 to 12, and back in Year 13. Another audit partner is on for seven years, Years 3 to 9, off for two years, Years 10 and 11, and back in Year 12.
 slide: aud/2.6/years/3
@@ -704,6 +709,7 @@ A second condition reaches anyone who leaves the firm for an **accounting role**
 The year is counted back from a filing, not from her first day at Polar. Suppose that her last work on the audit was in February, Year 2, and that Polar filed its Year 1 annual report on March 1, Year 2. If she starts in July, Year 2, the year that counts ends with that filing, and her work falls inside it. If she starts in July, Year 3, the year that counts ends when Polar files its Year 2 report, on March 1, Year 3. She did nothing on the audit in that year, so the firm passes this test.
 
 ```drawing
+id: FIG-AUD-00018
 # The SEC's cooling-off year, for two starting dates
 text: The senior manager works on Polar's audit until February, Year 2. If she starts at Polar in July, Year 2, the one year is counted back from March 1, Year 2, and her work falls inside it, so the firm is not independent. If she starts in July, Year 3, it is counted back from March 1, Year 3, and has none of her work in it, so the firm passes.
 slide: aud/2.6/wait/2
@@ -821,6 +827,7 @@ The prohibition has one more exception besides the one for directors: a person w
 **Example:** Honeycomb & Hollow LLP signed an engagement letter in January to prepare the personal return of Polar Inc.'s plant manager and began the work in February. On March 1, Polar promotes her to CFO. The firm may finish that return if it does so by August 28, 180 days after the promotion. It may not prepare her next year's return while she remains CFO.
 
 ```drawing
+id: FIG-AUD-00019
 # The PCAOB's 180 days to finish a tax return
 text: The engagement letter is signed in January and the work begins in February, so the engagement is in process. On March 1, Polar promotes the plant manager to CFO. The firm has 180 days to finish, so the last day is August 28.
 slide: aud/2.5/people/2
@@ -1037,6 +1044,7 @@ For partners, this is wider than the SEC's rule. A partner of an issuer's audito
 **Example:** Honeycomb & Hollow LLP's Chicago office audits the Panda Industries 401(k) plan. A tax partner in the firm's Miami office owns Panda shares. She has never worked on Panda, but as a partner she is a member of the firm, so her holding impairs the firm's independence of the plan. A Miami staff accountant with the same shares is not a member, because neither he nor his office takes part in the audit.
 
 ```drawing
+id: FIG-AUD-00020
 # The DOL's members of the firm on the Panda plan's audit
 text: In Chicago, the office that audits the plan, every partner is a member of the firm, and so are the staff on the audit and the rest of the professional staff in the office. In Miami, every partner is a member too, but a staff member with no part in the audit is not.
 slide: aud/2.7/carl/3
@@ -1096,6 +1104,7 @@ Publicly traded securities are those listed on a registered stock exchange with 
 **Example:** Polar Inc., a listed company, engages Honeycomb & Hollow LLP for the first time to audit its 401(k) plan's Year 4 financial statements; another firm audited Year 3. A Honeycomb & Hollow partner owned Polar shares throughout Year 4. If she sells them before the firm signs the engagement letter or starts planning, whichever comes first, her Year 4 holding does not impair the firm's independence.
 
 ```drawing
+id: FIG-AUD-00021
 # The DOL's exception for a new auditor: sell first
 text: The partner owns Polar shares throughout Year 4, the year in the financial statements. She sells them, and only then does the firm sign the engagement letter or start planning, whichever comes first. In that order, her Year 4 holding does not impair independence.
 slide: aud/2.7/back

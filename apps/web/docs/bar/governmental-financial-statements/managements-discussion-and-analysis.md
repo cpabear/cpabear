@@ -142,6 +142,7 @@ A special-purpose government engaged only in business-type activities presents o
 The ACFR has three sections. MD&A sits at the front of the financial section and is the only RSI that comes **before** the basic financial statements.
 
 ```mermaid
+%% FIG-BAR-00196
 flowchart TD
     A["ACFR"] --> B["Introductory<br/>section"]
     A --> C["Financial<br/>section"]
@@ -163,6 +164,7 @@ flowchart TD
 | Combining statements for nonmajor funds | After the RSI | Supplementary information |
 
 ```drawing
+id: FIG-BAR-00197
 # MD&A comes before the statements it explains
 text: The order of a government's financial section. The auditor's report comes first, then MD&A, then the financial statements and their notes. The rest of the required supplementary information comes after the notes.
 svg h=330
@@ -268,6 +270,7 @@ Under GASB 103, MD&A is limited to the topics in five sections:
 Two topics that GASB 34 placed in MD&A were moved out. The analysis of **budget variances** now appears in the notes to RSI, next to the budgetary comparison schedules. The discussion of infrastructure reported under the **modified approach** also moved to the notes to RSI. Older study materials that list eight MD&A topics, including those two, describe the superseded GASB 34 rules.
 
 ```drawing
+id: FIG-BAR-00198
 # Two topics have moved out of MD&A
 text: What MD&A covers under GASB 103, and what it no longer covers. Five topics are in it: an overview of the statements, the financial summary, the detailed analyses, capital assets and long-term financing, and currently known facts. Two topics moved to the notes to RSI: budget variances and infrastructure under the modified approach.
 buckets
@@ -358,6 +361,7 @@ Net position, ending | $56,000,000 | $55,000,000 | $22,100,000 | $20,600,000
 ```
 
 ```drawing
+id: FIG-BAR-00199
 # Panda City's revenues pulled ahead of its expenses
 text: Panda City's governmental activities over two years. Revenues rose from $22,050,000 to $23,700,000, and expenses rose from $21,500,000 to $22,200,000, so the gap between them grew.
 chart h=460 x=1..2 y=21000000..24000000:1000000 $ xt="1 Prior year, 2 Current year"
@@ -468,6 +472,7 @@ This section describes the year's significant **capital asset activity** (additi
 A short narrative would then explain the main items, for example that the \$5,000,000 of new governmental debt was a bond issue for the Main Street bridge, and whether the city's credit rating changed.
 
 ```drawing
+id: FIG-BAR-00200
 # One bond issue explains the rise in the city's debt
 text: A running total of Panda City's governmental long-term liabilities. They begin at $40,000,000. The bonds for the Main Street bridge add $5,000,000, and repayments take off $2,500,000. They end at $42,500,000.
 bridge h=420 lines=2 min=30000000 $

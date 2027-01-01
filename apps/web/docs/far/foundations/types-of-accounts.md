@@ -29,6 +29,7 @@ Dr. Cash[a] 1,000
 The words mean only left and right. A **debit** (Dr.) is an amount on the left side of an account, and a **credit** (Cr.) is an amount on the right side. An asset goes up on the left. Suppose Grizzly Inc. opens a coffee truck. Its owners pay \$10,000 for stock, a bank lends it \$6,000, and it pays \$8,000 for the truck. Drawn as a T, its Cash account has the money that came in on the left and the money that went out on the right:
 
 ```drawing
+id: FIG-FAR-00009
 # Grizzly Inc. has $8,000 of cash left
 text: Grizzly Inc.'s Cash account, drawn as a T. The debits, on the left, are $10,000 from the stock and $6,000 from the loan. The credit, on the right, is the $8,000 paid for the truck. The balance is $8,000, on the left.
 slide: far/1.1/entries/3
@@ -129,6 +130,7 @@ Each total is measured net of its contra accounts: assets after accumulated depr
 Go back to Grizzly Inc.'s coffee truck. Its cash and its truck are \$16,000 of assets, and the other side of the equation says where they came from:
 
 ```drawing
+id: FIG-FAR-00010
 # What Grizzly Inc. has equals where it came from
 text: Two bars of the same length, $16,000. The first is Grizzly Inc.'s assets: $8,000 of cash and the $8,000 truck. The second is where they came from: $6,000 from the bank, a liability, and $10,000 from the owners, which is equity.
 slide: far/1.1/money/2
@@ -149,6 +151,7 @@ $$
 During the year, Kodiak Partners' assets rose \$90,000 and its liabilities rose \$30,000, so its equity rose \$60,000. The partners contributed \$20,000 and withdrew \$35,000. Net income was \$60,000 - \$20,000 + \$35,000 = \$75,000: the income had to cover the withdrawals as well as the growth in equity that the contributions did not supply.
 
 ```drawing
+id: FIG-FAR-00011
 # Net income is the piece that fills the gap
 text: The change in Kodiak Partners' equity, a step at a time. Contributions add $20,000, net income adds $75,000, and withdrawals take out $35,000, which leaves equity up by $60,000.
 slide: far/1.1/back/3
@@ -275,6 +278,7 @@ Dr. Available-for-Sale Debt Securities[a] 4,000
 Both gains end up in equity, but they get there by two routes:
 
 ```drawing
+id: FIG-FAR-00012
 # Two unrealized gains, two routes into equity
 text: Two routes into equity. The $3,000 gain on listed shares goes to net income, and then to retained earnings. The $4,000 gain on available-for-sale debt securities goes to other comprehensive income, and then to accumulated other comprehensive income.
 buckets h=180
@@ -325,6 +329,7 @@ Balance sheet accounts, including contra accounts such as accumulated depreciati
 Polar Co. ends the year with revenues of \$300,000, expenses of \$240,000, a \$10,000 loss, and dividends of \$25,000. Closing moves \$50,000 of net income into retained earnings and \$25,000 of dividends out of it, so retained earnings that began the year at \$120,000 end it at \$145,000.
 
 ```drawing
+id: FIG-FAR-00013
 # Income goes in on the right, and dividends come out on the left
 text: Polar Co.'s Retained Earnings account, drawn as a T. The credits, on the right, are the $120,000 beginning balance and $50,000 of net income. The debit, on the left, is $25,000 of dividends. The ending balance is $145,000, on the right.
 slide: far/1.1/close/3
@@ -376,6 +381,7 @@ Each account type has a **normal balance**: the side (debit or credit) that incr
 You do not have to memorize the table, because the accounting equation explains it. Assets are on the left of the equals sign, so they go up on the left, with a debit. Liabilities and equity are on the right of it, so they go up on the right, with a credit. Revenues and gains make equity larger, so they go up on the same side as equity. Expenses and losses make it smaller, so they go up on the other side. And a contra account goes up on the opposite side from the account it reduces.
 
 ```drawing
+id: FIG-FAR-00014
 # Which side makes each account go up
 text: Five accounts drawn as T's, laid out as the accounting equation. Assets go up with a debit and down with a credit. Liabilities and equity go up with a credit and down with a debit. Under equity, revenues and gains go up with a credit, and expenses and losses go up with a debit.
 slide: far/1.1/income/2
@@ -408,6 +414,7 @@ svg w=760 h=690
 The sides also explain your own bank statement. When you deposit \$100, the cash in your account goes up, so your books debit it. Yet the bank says that it *credited* your account. Both are right, because the statement comes from the bank's books, where your \$100 is money that it owes you:
 
 ```drawing
+id: FIG-FAR-00015
 # The same $100, on two sets of books
 text: Two sets of books for one deposit of $100. In yours, it is cash you have, an asset, which goes up with a debit. In the bank's, it is money it owes you, a liability, which goes up with a credit.
 slide: far/1.1/bank

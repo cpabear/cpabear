@@ -110,6 +110,7 @@ The rules behind these lines are in [Deductions After OBBBA](./health-accounts-d
 > The conversion also takes away \$3,000 of SALT deduction (30% of \$10,000), so taxable income rises by \$13,000 and tax by \$4,550: an effective rate of **45.5%** in the 35% bracket (35% × 1.3). The zone runs from \$505,000 of MAGI to about \$606,333, where the cap bottoms out at \$10,000. Lee should convert in a year when MAGI is outside it.
 
 ```drawing
+id: FIG-TCP-00013
 # Lee's conversion is really taxed at 45.5%
 text: The tax on Lee's $10,000 Roth conversion is $4,550, or 45.5% of it, though the bracket is 35%. Of that, $3,500 is 35% of the $10,000 converted, and $1,050 is 35% of the $3,000 of SALT deduction that the conversion takes away.
 stack max=4550 Tax on the $10,000 conversion: $4,550
@@ -171,6 +172,7 @@ For a retiree who collects Social Security, the bracket rate can understate the 
 > 4. **Cost in the 12% bracket:** 12% × \$1,850 = **\$222**
 
 ```drawing
+id: FIG-TCP-00014
 # In the 12% bracket, a dollar can cost 22.2%
 text: A step chart of what one more dollar of other income costs a single retiree in the 12% bracket, by provisional income. Up to $25,000, the cost is 12%. From $25,000 to $34,000, where each dollar makes 50 cents of benefits taxable, it is 18%. Above $34,000, where each dollar makes 85 cents taxable, it is 22.2%, until 85% of the benefits is taxable and the cost falls back to 12%. Jules, at $45,000, is in the 22.2% zone.
 chart h=440 left=100 x=15..75 y=0..30:10 % xt="25 $25, 34 $34, 45 $45" right=30
@@ -233,6 +235,7 @@ The **AMT** reverses the usual logic too. State and local taxes and the standard
 Timing must also follow the cash method. Income is taxed when actually or [constructively received](../../reg/taxation-of-individuals/gross-income.md#constructive-receipt), so a sole proprietor may wait until January to send an invoice but cannot refuse a check offered in December. A deduction counts when paid, including a check mailed or a credit card charge made by December 31. Property tax is deductible only once assessed, and a December payment of the fourth-quarter state estimate is deductible this year if the client reasonably expects to owe the tax.
 
 ```drawing
+id: FIG-TCP-00015
 # A higher rate next year turns both moves around
 text: Four arrows between this year, at the left, and next year, at the right. If next year's rate is the same or lower, income waits for next year and deductions move up to this year. If next year's rate is higher, income moves up to this year and deductions wait for next year.
 svg h=510
@@ -299,6 +302,7 @@ The biggest recent change removed a deadline. Before OBBBA, the individual provi
 - **Clean energy credits.** The §25C and §25D credits ended after 2025, and the clean vehicle credits ended for vehicles acquired after September 30, 2025 (see [Energy Credits That Have Ended](../../reg/taxation-of-individuals/tax-computation-and-credits.md#energy-credits-that-have-ended)).
 
 ```drawing
+id: FIG-TCP-00016
 # Two breaks run out, and two limits stay
 text: The years 2025 to 2030. The tips, overtime, car loan interest, and senior deductions run from 2025 through 2028. The higher SALT cap runs from 2025 through 2029 and falls back to $10,000 in 2030. The floor under charitable gifts and the 2/37 limit begin in 2026 and have no end date.
 timeline 0..6 pad=0
@@ -456,6 +460,7 @@ Each year a taxpayer deducts the larger of itemized deductions or the standard d
 A **donor-advised fund (DAF)** makes bunching practical. Its sponsor is a public charity, so the client deducts the whole contribution when it is made, and the fund makes grants to the client's chosen charities over later years. The grants are not deductible, cannot pay a personal pledge or buy event tickets, and a DAF contribution does not count toward the non-itemizer deduction. In the off years, then, the client gets the extra \$2,000 (joint) only for cash given directly to public charities.
 
 ```drawing
+id: FIG-TCP-00017
 # One deduction now, grants over the years
 text: A client pays three years of gifts into a donor-advised fund in Year 1. The client deducts all three in Year 1 and nothing in Years 2 and 3. The fund makes one grant to charity in each of the three years.
 svg h=400
@@ -484,6 +489,7 @@ The best property to give, to a DAF or directly, is usually **appreciated long-t
 The reverse holds for **loss property**: sell it, deduct the loss, and give the cash, because a gift is deductible only at the property's lower value and the loss disappears. Property held one year or less is deductible only at basis (or value, if lower). The rules for choosing which property to give are in [Charitable Contributions of Noncash Property](./health-accounts-deductions-and-estimated-tax.md#charitable-contributions-of-noncash-property).
 
 ```drawing
+id: FIG-TCP-00018
 # Give the winners, and sell the losers
 text: Two kinds of stock and the better way to give each. Give stock that went up: its whole value is deductible, and the gain is never taxed. Sell stock that went down: the loss is deductible, and then the cash can be given.
 cards h=240

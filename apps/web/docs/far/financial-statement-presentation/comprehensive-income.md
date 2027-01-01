@@ -53,6 +53,7 @@ Translation can swing a long way in both directions. Coca-Cola does business aro
 Just as important is what is **not** in OCI. Equity securities with readily determinable fair values are measured at fair value through **net income**, so their fair value changes never touch OCI. Unrealized gains and losses on trading debt securities also go to net income.
 
 ```drawing
+id: FIG-FAR-00054
 # Of these four changes, two go to OCI
 text: Four pictures. A rise in the price of stock that a company holds goes to net income. A rise in the price of an AFS bond goes to OCI. A change in the dollar cost of a bill to pay in yen goes to net income. The translation of a French subsidiary's books goes to OCI.
 slide: far/2.4/fool/2
@@ -123,6 +124,7 @@ Dr. OCI (tax effect)[oci]          3,750
 ```
 
 ```drawing
+id: FIG-FAR-00055
 # A quarter of the gain is deferred tax
 text: A bar of the $15,000 unrealized gain in two parts. $11,250 is added to equity, and $3,750 is a deferred tax liability.
 slide: far/2.4/bond/2
@@ -199,6 +201,7 @@ Grizzly records equity in earnings of 25% × \$400,000 = \$100,000 in net income
 Each period's OCI flows into **accumulated other comprehensive income (AOCI)**, a separate component of stockholders' equity, in the same way that net income flows into retained earnings. When an item is reclassified into net income, it leaves AOCI: reclassifying a gain lowers AOCI, and reclassifying a loss raises it.
 
 ```drawing
+id: FIG-FAR-00056
 # There are two paths into equity
 text: Two paths side by side. This year's net income goes into retained earnings, which holds every year so far. This year's OCI goes into accumulated OCI, or AOCI, which does the same.
 slide: far/2.4/paths
@@ -292,6 +295,7 @@ The definition gives a quick way to find comprehensive income, or to check it: s
 The same amounts take equity from its opening balance to its closing one, and comprehensive income is the step that the owners had no part in:
 
 ```drawing
+id: FIG-FAR-00057
 # What moved Polar's equity in Year 2
 text: A running total of Polar's equity in Year 2. It starts at $900,000. Stock issued adds $100,000, and treasury stock and dividends take away $80,000. Comprehensive income adds the other $230,000, and equity ends at $1,150,000.
 slide: far/2.4/statement/3
@@ -505,6 +509,7 @@ Dr. OCI (reclassification adjustment)[oci]     10,000
 For the year, net income includes the \$10,000 gain and OCI includes a \$10,000 reduction, so comprehensive income is unaffected by the sale: the gain was already in comprehensive income in the year the value rose. AOCI for these securities returns to zero. Companies disclose the amounts reclassified out of AOCI, by component and by the income statement line affected, either on the face of the statement or in the notes.
 
 ```drawing
+id: FIG-FAR-00058
 # The adjustment keeps the gain from counting twice
 text: A running total of Kodiak's comprehensive income over the two years. In the year the value rose, OCI adds $10,000. In the year of the sale, net income adds $10,000, and the reclassification adjustment in OCI takes away $10,000. Both years together come to $10,000.
 slide: far/2.4/back/5
@@ -602,6 +607,7 @@ Dr. OCI (reclassification adjustment)[oci]      12,000
 ```
 
 ```drawing
+id: FIG-FAR-00059
 # The gain is counted from the cost
 text: The value of Bear's bonds. They cost $200,000, were worth $220,000 at the end of Year 1, and were sold in Year 2 for $212,000, which is $8,000 less than at the end of Year 1 and $12,000 more than the cost.
 slide: far/2.5/sale
@@ -670,6 +676,7 @@ Comprehensive income | $69,000 | $90,000
 Over the two years, net income is \$84,000 + \$75,000 = \$159,000, and comprehensive income is \$69,000 + \$90,000 = \$159,000. Once a gain has been reclassified, the two totals agree. OCI changed only the year in which each part of the gain was first reported.
 
 ```drawing
+id: FIG-FAR-00060
 # Over both years, the totals agree
 text: Two bars of the same length. Net income is $75,000 in Year 1 and $84,000 in Year 2. Comprehensive income is $90,000 in Year 1 and $69,000 in Year 2. Each adds up to $159,000.
 slide: far/2.5/statement/3
@@ -734,6 +741,7 @@ When only part of a holding is sold, only the gain or loss on that part is recla
 Truist, a large bank, shows both points. When interest rates rose in 2022, its AFS bonds lost value, and the losses went to OCI. By the end of 2023, AOCI held a loss of \$8.8 billion on AFS securities, net of tax. In 2024, the bank sold \$27.7 billion of its lower-yielding bonds. For the year as a whole, \$6.2 billion of losses moved from AOCI to net income, or \$4.7 billion after tax ([Form 10-K for 2024](https://filecache.investorroom.com/mr5ir_truist/997/download/TFC%20Form%2010-K%20-%202024%20-%20Final.pdf), Note 13). Its bonds lost another \$0.5 billion after tax during the year, and it kept many of them, so AOCI still held a \$4.6 billion loss at year-end:
 
 ```drawing
+id: FIG-FAR-00061
 # Truist still had a loss in AOCI
 text: Truist's AOCI for available-for-sale securities in 2024, in billions, after tax. A loss of $8.8 billion at the end of 2023, new losses of $0.5 billion, and $4.7 billion moved to net income leave a loss of $4.6 billion at the end of 2024.
 slide: far/2.5/loss/2
@@ -784,6 +792,7 @@ Polar's Year 2 pension OCI is a loss of \$8,000: the \$20,000 actuarial loss, le
 If Polar goes on amortizing \$12,000 a year, the last of the prior service cost leaves AOCI in Year 6:
 
 ```drawing
+id: FIG-FAR-00062
 # The prior service cost leaves AOCI a part at a time
 text: Six columns, one for the balance at the end of each year, before tax. The prior service cost in AOCI is $60,000 at the end of Year 1, then $48,000, $36,000, $24,000, and $12,000, and nothing at the end of Year 6.
 slide: far/2.4/pension/2

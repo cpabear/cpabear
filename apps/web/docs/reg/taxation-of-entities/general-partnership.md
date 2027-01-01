@@ -37,6 +37,7 @@ The property can be a whole business. Verizon Wireless, the phone company, was l
 The rule covers contributions of **property**, not services. A partner who receives a capital interest in exchange for services, rather than for cash or property, recognizes **ordinary income** equal to the fair market value of the interest when it is fully vested, as if the partnership had paid the partner in cash. (A profits interest, a share only of future profits, is generally not taxed when received.)
 
 ```drawing
+id: FIG-REG-00219
 # Of three ways in, only one is taxed today
 text: Three ways to get a partnership interest. For property, there is generally no gain or loss. For services, a capital interest is ordinary income at its value, and a profits interest is generally not taxed when received.
 slide: reg/12.1/work/5
@@ -77,6 +78,7 @@ A partner's **outside basis** (tax basis in the partnership interest) starts wit
 > **Example:** Jordan contributes equipment with an adjusted basis of \$60,000 and a fair market value of \$90,000 to Grizzly Partners for a one-third interest. The equipment is subject to a \$30,000 loan that the partnership assumes, and the partnership has no other debt. Jordan's basis starts at the \$60,000 basis of the equipment, falls by the \$30,000 of debt he is relieved of, and rises by his one-third share of the partnership's new \$30,000 liability, \$10,000: \$60,000 - \$30,000 + \$10,000 = **\$40,000**. The net decrease in his debt, \$20,000, is a deemed cash distribution. Because it does not exceed his basis, he recognizes no gain; if it did, the excess would be gain.
 
 ```drawing
+id: FIG-REG-00220
 # Debt moves Jordan's basis like cash
 text: From the equipment's basis of $60,000, less $30,000 for the loan that the partnership takes over, plus $10,000 for Jordan's third of that loan, to an outside basis of $40,000.
 slide: reg/12.1/hand
@@ -113,6 +115,7 @@ The partnership's **inside basis** in contributed property is the partner's **ca
 Suppose that Julia and Howard form Koala Partners to open a tree house hotel, and each owns half. Julia contributes forest land that is worth \$150,000 and has an adjusted basis of \$60,000. Howard contributes \$150,000 of cash. Julia's outside basis is \$60,000, and so is the partnership's inside basis in the land. Her \$90,000 of gain is not taxed now, but it has not disappeared. If Koala Partners sells the land for \$150,000, it has a \$90,000 gain, and all of it is taxed to Julia, because the land gained that value before she put it in.
 
 ```drawing
+id: FIG-REG-00221
 # One basis is outside, and one is inside
 text: On the left, each partner's outside basis: $60,000 for Julia's interest and $150,000 for Howard's. On the right, the partnership's inside basis: $60,000 in the land and $150,000 in the cash. Each side adds up to $210,000.
 slide: reg/12.1/two/2
@@ -223,6 +226,7 @@ A partnership may use a different tax year only if it establishes a valid **busi
 > **Example:** Grizzly Partners, a general partnership with two equal partners, Jamie and Sarah, has \$600,000 of sales, \$250,000 of cost of goods sold, \$70,000 of employee wages, a \$60,000 guaranteed payment to Jamie for managing the business, \$20,000 of depreciation, \$30,000 of long-term capital gain, and \$10,000 of charitable contributions. Ordinary business income is \$600,000 - \$250,000 - \$70,000 - \$60,000 - \$20,000 = **\$200,000**. Each partner's K-1 shows \$100,000 of ordinary income, \$15,000 of long-term capital gain, and \$5,000 of charitable contributions, and Jamie's also shows the \$60,000 guaranteed payment. The contributions are separately stated because each partner's deduction depends on his or her own AGI.
 
 ```drawing
+id: FIG-REG-00222
 # Where Grizzly's amounts go on Form 1065
 text: Two parts of Grizzly Partners' Form 1065. Page 1: sales of $600,000, less cost of goods sold of $250,000, wages of $70,000, the guaranteed payment of $60,000, and depreciation of $20,000, is ordinary business income of $200,000. Schedule K: ordinary business income of $200,000, the guaranteed payment of $60,000, long-term capital gain of $30,000, and charitable contributions of $10,000.
 slide: reg/12.2/deal/2
@@ -245,6 +249,7 @@ doc Schedule K ;; Each on its own line
 When you review a draft Form 1065, check that nothing with its own partner-level limit or rate (capital gains and losses, charitable contributions, portfolio income, §179 expense) has been netted into ordinary business income, that nondeductible items have not been deducted, and that guaranteed payments are both deducted on page 1 and reported on the receiving partner's K-1. Distributions to partners are never deducted. To practice finding these errors in a draft return and its diagnostic messages, see the [Review Exercise: Forms 1120-S and 1065](./reviewing-forms-1120-s-and-1065.md).
 
 ```drawing
+id: FIG-REG-00223
 # Where does an amount on the draft belong?
 text: Three questions, in order. Is it income or an expense? If not, it is not deducted, like a distribution. Does it count for tax? If not, it is listed on Schedule K, for the partners' bases. Does every partner treat it the same way? If not, it is separately stated. With three yes answers, it goes on page 1.
 slide: reg/12.2/ask
@@ -341,6 +346,7 @@ When a partnership sells equipment it has used in its business for more than a y
 > **Example:** Grizzly Partners sells equipment for \$56,000. It cost \$50,000, and Grizzly has deducted \$30,000 of depreciation, so its adjusted basis is \$20,000 and the gain is \$36,000. The first \$30,000 of gain, equal to the depreciation, is §1245 recapture and is included in ordinary business income. The other \$6,000, the excess of the price over the original cost, is §1231 gain, separately stated on Schedule K and split between Jamie and Sarah on their K-1s.
 
 ```drawing
+id: FIG-REG-00224
 # The gain splits at what the equipment cost
 text: A bar in two parts. Of the $36,000 of gain, the $30,000 up to the $50,000 cost is Section 1245 recapture, which goes on page 1, and the $6,000 above the cost is Section 1231 gain, which goes on Schedule K.
 slide: reg/12.2/pairs/3
@@ -386,6 +392,7 @@ Schedule K separates guaranteed payments for **services** (line 4a) from guarant
 The payment comes out before the partners split anything. Without it, Grizzly's ordinary business income would have been \$260,000, and Jamie and Sarah would each have reported \$130,000. With it, they split \$200,000, and \$30,000 of the income has moved from Sarah to Jamie.
 
 ```drawing
+id: FIG-REG-00225
 # Jamie's payment comes out first
 text: Two bars on one scale. Jamie's ordinary income is $160,000: the $60,000 guaranteed payment and $100,000, half of the $200,000 that is left. Sarah's is $100,000, the other half.
 slide: reg/12.3/good/2
@@ -635,6 +642,7 @@ Order matters within the year. Outside basis is first increased by the year's in
 In the example, suppose that Jamie had also taken a \$5,000 cash distribution during the year. It would have used up \$5,000 of her \$15,000 of basis first. She could then have deducted only \$10,000 of the loss, and \$12,000 would have been suspended.
 
 ```drawing
+id: FIG-REG-00226
 # A distribution crowds out part of the loss
 text: Two bars for Jamie's $22,000 share of the loss. With no distribution, she deducts $15,000 and $7,000 is suspended. With a $5,000 distribution, she deducts $10,000 and $12,000 is suspended.
 slide: reg/12.4/two/5
@@ -769,6 +777,7 @@ A current distribution is generally tax free. The partner recognizes gain only i
 A deemed distribution is easy to miss. Say that Pat's outside basis, after the year's income, is \$15,000, which includes a \$10,000 share of a partnership loan. The partnership pays off the loan, and Pat also receives \$13,000 of cash. The \$10,000 decrease in Pat's share of liabilities counts as cash too, so Pat's distributions are \$23,000. The first \$15,000 uses up Pat's basis and is not taxed. The other \$8,000 is gain.
 
 ```drawing
+id: FIG-REG-00227
 # More comes out than Pat's basis can cover
 text: Two bars of the same $23,000. The first shows what counts as cash: $10,000 of debt that is gone and $13,000 of cash. The second shows how it is taxed: $15,000 is covered by basis and not taxed, and $8,000 is gain.
 slide: reg/12.4/four/2

@@ -27,6 +27,7 @@ All four cases are set in the engagement that [Evaluating SOC 2® Controls](./ev
 Honeycomb & Hollow's sample sizes are the ones in [Tolerable Deviations and Sample Sizes](./evaluating-soc-2-controls.md#tolerable-deviations-and-sample-sizes): 25 items for a control that operates daily or more often, which may be extended by 15 when a single deviation has an isolated cause, 2 for a quarterly control, and a single test of each condition for an automated control. The [Summary Decision Table](./evaluating-soc-2-controls.md#summary-decision-table) shows where each case lands.
 
 ```drawing
+id: FIG-ISC-00150
 # How many items the service auditor tests
 text: Honeycomb & Hollow's sample sizes. For a control that operates daily or more often, 25 items, and 15 more when a single deviation has an isolated cause. For a quarterly control, 2 of the 4 quarters. For an automated control, a single test of each condition.
 svg h=350
@@ -61,6 +62,7 @@ The bank feed import control addresses PI1.2, which covers the completeness and 
 **Report effect.** The import control's result reads "No exceptions noted," since the control did what it was designed to do. The two missing-file incidents are system incidents that DC4 requires the description to disclose, and the new alert is a change the description must also cover. The opinion is qualified, with a paragraph explaining that Polar Inc. had no control to detect bank files that were not received, so controls were not suitably designed to provide reasonable assurance that its commitments were achieved based on PI1.2. In this Type 2 report the "except for" reaches operating effectiveness too. The problem is confined to one criterion, so the opinion is not adverse.
 
 ```drawing
+id: FIG-ISC-00151
 # The check cannot see a file that never arrives
 text: Files from Polar Inc.'s 40 partner banks on a night when one is missing. The import check compares each of the 39 files that arrive with its control totals. Nothing checks for the one that never came, so customers were the ones to notice, 4 and 6 days later.
 svg h=290
@@ -167,6 +169,7 @@ Two of Polar Inc.'s controls address A1.3, which requires the entity to test its
 The result gives the number tested (all 4 quarters), the number and nature of the deviation, when it happened, and its cause as learned through inquiry. It does not call the exception minor, say that the annual exercise made up for it, or say the process has been fixed; the conclusion that A1.3 was met appears only in the opinion. Management's response goes in the other information section: "The April to June 2025 restore test was replaced by the May 17, 2025, disaster recovery exercise, which restored all production databases. Quarterly tests are now scheduled as recurring tickets." Honeycomb & Hollow finds it consistent with the results.
 
 ```drawing
+id: FIG-ISC-00152
 # One skipped test, but recovery was still tested
 text: The four quarters of 2025. Polar Inc. performed its quarterly restore test in January to March, July to September, and October to December, and skipped it in April to June. In that quarter, on May 17, the annual recovery exercise restored all 6 production databases in 3 hours 10 minutes, with 4 hours allowed.
 svg h=236
@@ -277,6 +280,7 @@ The opinion on operating effectiveness is qualified for CC6.2; the design opinio
 > **Basis for Qualified Opinion.** Polar Inc. states in its description that user access is disabled within 24 hours of termination. However, as noted in section IV, access for the 18 users whose employment ended from February 10 through February 26, 2025, including 3 users with privileged access, was not disabled until 2 to 18 days after termination. As a result, controls were not operating effectively throughout the period to provide reasonable assurance that Polar Inc.'s service commitments and system requirements were achieved based on the applicable trust services criterion CC6.2.
 
 ```drawing
+id: FIG-ISC-00153
 # Every late account waited for the same fix
 text: The four late removals in the sample. The connector broke on February 10 and was fixed on February 28. People who left on February 11, 14, 19, and 24 lost access 17, 14, 9, and 4 days later, all on February 28.
 svg h=350
@@ -370,6 +374,7 @@ To learn whether the third item was isolated, Honeycomb & Hollow tested 15 more 
 The legal holds are not exceptions, and the test description already says hold notices were inspected. If Polar Inc. deleted the data after the service auditor raised it, that belongs in management's response.
 
 ```drawing
+id: FIG-ISC-00154
 # Data left for three customers, but one deviation
 text: Sorting the 25 contracts in the sample. For 22, the data was deleted. For 2 of the other 3, the data was on legal hold, which the control provides for, so there is no exception. For the last, nobody ran the deletion script, which is an operating deviation.
 stairs
@@ -423,6 +428,7 @@ A service organization can design around this in several ways. It can state the 
 **Example:** **Panda Industries** promises to delete a customer's data from all systems, backups included, within 90 days after the contract ends, and it keeps nightly backups for 35 days. The last backup holding the data expires 35 days after the production data is deleted, so Panda's deletion script must run by day 55. A script scheduled for day 90 would leave copies until day 125: a design deficiency, however reliably the script runs.
 
 ```drawing
+id: FIG-ISC-00155
 # To be gone by day 90, delete by day 55
 text: Two dates for Panda Industries' deletion script, with backups that last 35 days and a promise that all copies are gone in 90 days. If the script runs on day 90, copies stay in the backups until day 125, past the deadline. If it runs on day 55, the last backup expires on day 90.
 svg h=406

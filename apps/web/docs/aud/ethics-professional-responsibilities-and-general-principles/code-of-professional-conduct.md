@@ -101,6 +101,7 @@ No list of rules can anticipate every situation. The Code therefore includes **c
 The order matters. If a specific rule or interpretation addresses the situation, the member follows it, and safeguards cannot rescue a relationship that a rule prohibits. The framework fills the gaps between the rules. Note also that **safeguards implemented by the client alone cannot eliminate or reduce a significant threat to an acceptable level**; client safeguards (such as governance oversight or internal controls) are effective only alongside safeguards created by the profession, law, or the firm, and they cannot on their own cure self-review or management-participation threats.
 
 ```drawing
+id: FIG-AUD-00003
 # The AICPA's framework, one question at a time
 text: If a specific rule addresses the situation, follow it, and no safeguard changes that. If none does, go on if the threat is at an acceptable level, or if a safeguard can bring it down to one. If no safeguard can, decline or end the service.
 slide: aud/2.1/steps
@@ -227,6 +228,7 @@ Independence rules apply to **covered members**. A covered member is:
 - an entity whose policies any of the above can control.
 
 ```drawing
+id: FIG-AUD-00004
 # Who is covered under the AICPA's Code?
 text: In the lead partner's office, the team and every partner are covered, but staff who work only on other clients are not. In another office, a person who supervises the lead partner is covered, and so is a manager with 10 hours or more of nonattest services for the client, but a partner with no part in any of it is not. The firm itself is covered, with its employee benefit plans.
 slide: aud/2.2/who/5
@@ -264,6 +266,7 @@ A covered member's **immediate family** (spouse, spousal equivalent, and depende
 In addition, one financial interest rule reaches **every partner and professional employee of the firm** (even those who are not covered members, such as a partner in another office or a staff accountant with no role on the audit), together with their immediate families: independence is impaired if any such individual or immediate family member owns **more than 5%** of an attest client's outstanding equity securities or other ownership interests.
 
 ```drawing
+id: FIG-AUD-00005
 # Two circles of family in the AICPA's Code
 text: Immediate family is a spouse, a spousal equivalent, and dependents, and generally the same rules apply to them as to the covered member. Close relatives are parents, siblings, and children who are not dependents, and the rules for them are more lenient.
 slide: aud/2.2/family
@@ -329,6 +332,7 @@ The point candidates miss is what this means for a recurring client. The period 
 **Example:** Honeycomb & Hollow LLP has audited Polar Inc. for years. After issuing its report on Polar's Year 1 statements in March, Year 2, the firm signs the Year 2 engagement letter in October. The engagement partner's wife buys Polar stock in June and sells it in September. The relationship never ended, so she held the stock during the period of the professional engagement, and the firm's independence is impaired.
 
 ```drawing
+id: FIG-AUD-00006
 # The AICPA's period does not stop between audits
 text: In Year 2, the firm issues its report on Year 1 in March and signs the Year 2 letter in October, and the partner's wife holds Polar stock from June to September, between the two. Polar is the firm's client all year, so under the AICPA's Code she held the stock during the period of the professional engagement.
 slide: aud/2.2/period
@@ -378,6 +382,7 @@ An accident is no excuse. The SEC found that in May 2000, KPMG put \$25 million 
 The 30 days need both halves: knowing about the shares and being able to sell them. Suppose the partner hears about the inheritance on March 12, but the estate cannot hand over the shares until April 1. The 30 days run from April 1, so May 1 is the last day, and a partner who can reasonably sell sooner must do so. If the shares were material to the partner, the partner would also have to stay off the engagement team until April 1.
 
 ```drawing
+id: FIG-AUD-00007
 # When do the AICPA's 30 days start?
 text: The partner hears about the shares on March 12 and can sell them from April 1. The 30 days start on April 1, when both are true, and end on May 1.
 slide: aud/2.2/inherit/2
@@ -502,6 +507,7 @@ Before performing the service, the firm should document in writing its understan
 **Example:** Kodiak Partners engages its audit firm to help with bookkeeping. Independence is maintained if Kodiak Partners' controller, who has the needed accounting knowledge, reviews and approves every proposed journal entry and accepts responsibility for the records. If the firm starts approving transactions on its own, it has taken over a management responsibility and independence is impaired.
 
 ```drawing
+id: FIG-AUD-00008
 # Under the AICPA's rule, Kodiak makes the decisions
 text: The audit firm proposes a journal entry, Kodiak's controller approves it, the firm posts it, and Kodiak accepts responsibility for the records. The approval and the responsibility have to stay with the client.
 slide: aud/2.3/books/2
@@ -592,6 +598,7 @@ For the books, the payroll, and other payments, an interpretation shows where he
 **Example:** Sun Bear Foods, a private company that makes jam, asks its auditor to run its payroll. Every two weeks, a manager at Sun Bear approves the time records. The firm computes the pay and prints the checks, and Sun Bear's controller reviews them and signs. The firm stays independent. If the controller went on vacation and the firm signed the checks instead, it would not, whatever the reason.
 
 ```drawing
+id: FIG-AUD-00009
 # Help with the payroll, step by step
 text: Four steps in order. A manager at Sun Bear approves the hours, the audit firm computes the pay, the firm prints the checks, and Sun Bear's controller reviews and signs them. The first and last steps are the client's, and the firm has the two in the middle.
 slide: aud/2.8/pay
@@ -656,6 +663,7 @@ For a system that produces information significant to the financial statements, 
 - **Running** it afterward, such as by operating the client's network, its help desk, or its security, impairs independence. A separate, one-time project, such as training the staff or assessing the network's security, does not.
 
 ```drawing
+id: FIG-AUD-00010
 # How far the auditor can go with a vendor's software
 text: Four steps in order. Installing a vendor's software and configuring it with the client's choices are allowed. Changing the vendor's code and running the system afterward impair independence.
 slide: aud/2.8/system
@@ -906,6 +914,7 @@ Fees can create self-interest threats, and several rules address them.
 **Example:** Panda Records' auditor plans to issue its report on the Year 1 financial statements on March 15, Year 2. Panda Records still owes \$85,000 for tax work the firm performed in January, Year 1, more than one year before the report date. The amount is significant to the firm, so unless Panda Records pays before the report is issued, or the firm applies other safeguards that bring the threat down to an acceptable level, independence is impaired. For a side-by-side comparison of unpaid fee timing under AICPA and SEC rules, see [Last Year's Bill](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#last-years-bill).
 
 ```drawing
+id: FIG-AUD-00011
 # Is Panda's unpaid bill too old for the AICPA?
 text: The report on Year 1 is dated March 15, Year 2, so the AICPA's one-year line falls on March 15, Year 1. The $85,000 of tax work was done in January, Year 1, before that line, so it is more than one year old.
 slide: aud/2.3/bill/2
@@ -1169,6 +1178,7 @@ Contingent fees can hide behind hourly wording. EY audited Cintas, a uniform ren
 </RealExample>
 
 ```drawing
+id: FIG-AUD-00012
 # When does the AICPA allow a contingent fee?
 text: Under the AICPA's Code, a contingent fee is never allowed if the firm audits or reviews the client, or does an examination of prospective financial information or a compilation for third parties with no independence disclosure. It is never allowed for a tax return or a refund claim either. For any other client and any other work, it is allowed.
 slide: aud/2.3/share/5

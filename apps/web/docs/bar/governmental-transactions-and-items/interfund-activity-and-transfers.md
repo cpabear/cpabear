@@ -29,6 +29,7 @@ GASB 34 sorts interfund activity into two groups. **Reciprocal** activity is the
 Two classifications trip candidates up. A loan that will not be repaid within a reasonable time is not really a loan: the part not expected to be repaid is reported as a **transfer**. And a **reimbursement** is about correcting which fund bears a cost that one fund paid on another's behalf, while a **transfer** is a deliberate shift of resources, usually authorized in the budget, such as the General Fund's annual subsidy to a transit system or its payment to the debt service fund.
 
 ```drawing
+id: FIG-BAR-00239
 # Loans and services go both ways
 text: The four kinds of interfund activity. In a loan, cash goes out now and comes back later. In a sale of services, one fund provides the service and the other pays for it. In a transfer, cash goes out and nothing comes back. In a reimbursement, a fund pays back a cost of its own that another fund had paid.
 svg h=250
@@ -136,6 +137,7 @@ Cr. Advance From General Fund[l] 600,000
 The bond proceeds raise the fund's fund balance by \$2,000,000. The advance raises it by nothing.
 
 ```drawing
+id: FIG-BAR-00240
 # Only the bonds raise fund balance
 text: The $2,600,000 of cash that a capital projects fund receives. The $2,000,000 from its bonds is an other financing source, so it raises fund balance. The $600,000 advance from the General Fund is a liability of the fund, so it raises fund balance by nothing.
 stack max=2600000 $2,600,000 of cash
@@ -475,6 +477,7 @@ Ask two questions. First: is it an interfund service at external prices between 
 :::
 
 ```drawing
+id: FIG-BAR-00241
 # The motor pool's bill goes, and the water bill stays
 text: Two bills to the police department in the government-wide statements. The motor pool is an internal service fund inside governmental activities, as the police are, so its bill is eliminated. The water utility is in business-type activities and bills at its standard rates, so its bill stays, as revenue in one column and an expense in the other.
 svg h=310
@@ -680,6 +683,7 @@ The due to and due from amounts from transactions 1 and 2 become internal balanc
 Both internal balances and transfers net to zero in the total column, so neither changes the net position of the primary government as a whole. They only move resources between the two columns.
 
 ```drawing
+id: FIG-BAR-00242
 # Three amounts cross between the columns
 text: Bear City's transactions between governmental and business-type activities. The General Fund lends the water utility $100,000 and owes it $75,000 for water, so the internal balance is $25,000. The General Fund also gives the transit fund $300,000, which is reported on the transfers line. The $400,000 for the debt service fund never leaves governmental activities, so it is eliminated.
 svg h=300

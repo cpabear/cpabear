@@ -61,6 +61,7 @@ The cutoff bank statement also supports a test in the other direction. The audit
 Say that a client's list of outstanding checks has only checks 5098 and 5105 on it. Both cleared in January, so the test from the list to the bank finds nothing wrong. Check 5102, for \$9,640, is dated December 27 and also cleared in January. Only the test from the bank to the list finds it.
 
 ```drawing
+id: FIG-AUD-00255
 # Only the test that starts at the bank finds check 5102
 text: Two papers side by side. The client's list of outstanding checks has check 5098 for $6,830 and check 5105 for $11,920, and both are on the cutoff bank statement too. The bank statement also shows check 5102 for $9,640, a December check that is not on the client's list.
 slide: aud/10.2/checks/2
@@ -150,6 +151,7 @@ In a proof of cash, checks paid per bank, less outstanding checks at the beginni
 **Lapping** hides the theft of customer payments by applying later payments to the accounts of earlier customers. An employee at Panda Industries pockets a \$1,000 check from Customer A. When Customer B pays \$1,200, the employee credits \$1,000 of it to Customer A's account. When Customer C pays, part of that payment goes to Customer B, and so on. The shortage never disappears; it just moves from account to account, usually growing over time.
 
 ```drawing
+id: FIG-AUD-00256
 # The $1,000 shortage moves, and never goes away
 text: Three rows, one for each customer. Customer A's account is $1,000 short from the day its check is stolen until Customer B pays. Customer B's account is then short until Customer C pays, and Customer C's account until the next payment comes.
 slide: aud/10.1/hole/3
@@ -171,6 +173,7 @@ svg h=560 w=760
 Lapping requires an employee who handles cash receipts and can also post to customer accounts, so the best prevention is segregating those duties. To detect it, the auditor compares the names, dates, and amounts on the **detailed deposit slips** (or the remittance list prepared when mail is opened) with the postings to individual customer accounts. Lapping shows up as payments posted to the wrong customers or posted days after the cash arrived. **Confirming receivables** can also expose it, because customers whose payments were diverted report balances lower than the client's records show.
 
 ```drawing
+id: FIG-AUD-00257
 # The totals agree, and the names do not
 text: Two papers for the day Customer B's check is deposited. The deposit slip lists $1,200 from Customer B. The postings to customer accounts give $1,000 to Customer A and $200 to Customer B, also $1,200 in all.
 slide: aud/10.1/find
@@ -246,6 +249,7 @@ Transfer #2 is the warning sign. Bear Co. recorded the deposit in Bank B on Dece
 The opposite pattern, a disbursement recorded in December and the matching receipt in January, leaves the transferred cash out of both accounts at year-end and understates cash. That is a cutoff error the auditor would ask the client to correct, but it is not the double counting that kiting relies on.
 
 ```drawing
+id: FIG-AUD-00258
 # Where is the money on December 31, by the books?
 text: Two timelines across year-end, by the dates in the books. In transfer 2, the receipt in Bank B is recorded on December 31 and the disbursement from Bank A on January 3, so at year-end the money is in both accounts and cash is overstated. In the opposite pattern, the disbursement is recorded on December 31 and the receipt on January 3, so the money is in neither account and cash is understated.
 slide: aud/10.1/kite
@@ -302,6 +306,7 @@ Not every year-end cash scheme involves theft. A company that wants a better cur
 The cutoff bank statement exposes the scheme. Checks mailed promptly usually clear within a week or so, but held checks clear late, often after the cutoff period ends, so a large amount of late-December checks still unpaid at the end of the cutoff period deserves a question. The auditor finds when those checks cleared on the January bank statement and, when the delay is unusual, can ask the vendors when the payments arrived. If the cutoff period ends on January 10, none of Grizzly's checks can have cleared by then, because they are still in the drawer.
 
 ```drawing
+id: FIG-AUD-00259
 # Grizzly's checks are still unpaid when the cutoff period ends
 text: A timeline. Grizzly records the checks as paid on December 30, in Year 1. The cutoff bank statement ends on January 10, and none of the checks has cleared. They are mailed on January 12, so they clear after that.
 slide: aud/10.1/held/4
@@ -417,6 +422,7 @@ Fair value is an accounting estimate, so AICPA auditing standards (GAAS) for non
 Say that a stake in a private company is expected to pay \$200,000 a year for good, and that management values it at \$200,000 ÷ 10% = \$2,000,000. At a discount rate of 12.5%, the same cash flows are worth only \$1,600,000. When one assumption moves the value that much, it gets most of the auditor's attention.
 
 ```drawing
+id: FIG-AUD-00260
 # The cash stays the same, and the rate moves the value
 text: A curve of the value of $200,000 a year at discount rates from 7% to 14%. The value is $2,500,000 at 8%, $2,000,000 at 10%, and $1,600,000 at 12.5%.
 slide: aud/10.3/rate
@@ -564,6 +570,7 @@ Because those judgments directly affect valuation, classification, and earnings,
 **Example.** Panda Industries holds an available-for-sale bond with an amortized cost of \$1,000,000 and a fair value of \$880,000. Management asserts it does not plan to sell the bond and estimates expected cash flows with a present value of \$940,000, recording a \$60,000 credit loss in earnings and \$60,000 in other comprehensive income. In auditing the valuation, the auditor verifies the \$880,000 fair value against independent pricing sources, evaluates the \$940,000 cash flow estimate against the issuer's credit profile, and inspects minutes and debt covenants for evidence of intent or liquidity pressure. If the minutes reveal that the investment committee voted in December to sell the bond, management's assertion fails and the entire \$120,000 decline belongs in earnings.
 
 ```drawing
+id: FIG-AUD-00261
 # Where the $120,000 decline goes
 text: Two bars of the $120,000 by which the bond's amortized cost exceeds its fair value. If Panda does not intend to sell and will not have to, $60,000 is a credit loss in earnings and $60,000 goes to other comprehensive income. If it intends to sell, all $120,000 goes to earnings.
 stack max=120000 Panda is not selling

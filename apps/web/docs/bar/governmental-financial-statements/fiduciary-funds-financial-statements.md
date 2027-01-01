@@ -25,6 +25,7 @@ GASB Statement No. 84, *Fiduciary Activities*, sets the test for when an activit
 If the government uses the assets for its own programs, or is deeply involved in deciding how they are used, the activity is not fiduciary. It belongs in a governmental or proprietary fund instead.
 
 ```drawing
+id: FIG-BAR-00188
 # Two questions decide whether an activity is fiduciary
 text: Two questions, one after the other. Does the government control the assets? If not, the activity is not fiduciary. Are the assets held for someone else? If not, they belong in the government's own funds. An activity that passes both goes in a fiduciary fund.
 stairs
@@ -68,6 +69,7 @@ Older materials often give a scholarship fund as the classic private-purpose tru
 Custodial funds replaced the old **agency funds** when GASB 84 took effect (fiscal years beginning after December 15, 2019). The change in name came with a change in reporting. Agency funds reported only assets and offsetting liabilities, with no net position and no operating statement. Custodial funds report net position and a statement of changes in fiduciary net position, like the trust funds.
 
 ```drawing
+id: FIG-BAR-00189
 # Each fund holds money for someone else
 text: The four types of fiduciary fund, with whose money each holds. A pension trust fund holds money for retired employees. An investment trust fund holds the cash that school districts put in the county's pool. A private-purpose trust fund holds unclaimed property for its owners. A custodial fund holds taxes collected for other governments.
 cards h=200
@@ -126,6 +128,7 @@ Fiduciary funds are **never** included in the government-wide financial statemen
 :::
 
 ```drawing
+id: FIG-BAR-00190
 # The government-wide statements leave fiduciary funds out
 text: What the government-wide statements cover. Governmental activities and business-type activities are in them. Fiduciary funds stand outside, and appear only in the fiduciary fund statements.
 svg h=420
@@ -312,6 +315,7 @@ Net position restricted for pensions, ending | $51,100,000
 The two statements tie: \$44,900,000 + \$6,200,000 = \$51,100,000, which equals total assets of \$51,650,000 less total liabilities of \$550,000. Checking that tie is the fastest way to catch an error on an exam simulation.
 
 ```drawing
+id: FIG-BAR-00191
 # The pension fund took in far more than it paid out
 text: Bear City's pension trust fund for the year, as two bars on one scale. It took in $9,600,000: $3,600,000 from the employer, $1,800,000 from employees, and $4,200,000 of net investment income. It paid out $3,400,000: $2,900,000 of benefits and $500,000 of refunds and administrative expenses. Net position went up by $6,200,000.
 stack max=9600000 Came in: $9,600,000

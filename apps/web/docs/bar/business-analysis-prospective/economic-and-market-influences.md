@@ -98,6 +98,7 @@ The table above shifts one curve at a time. In practice both often move together
 **Example (Polar Inc.):** A forecast of a cold winter increases demand for Polar Inc.'s insulated jackets, and at the same time the price of insulation rises, which decreases supply. Both shifts push the price up, so the equilibrium price rises. The higher demand pushes quantity up while the lower supply pushes it down, so whether more or fewer jackets sell depends on which shift is larger. A question that gives no sizes is testing whether you recognize that quantity cannot be predicted.
 
 ```drawing
+id: FIG-BAR-00086
 # The price must rise, but sales could go either way
 text: Two graphs of the market for Polar Inc.'s jackets, when demand rises and supply falls. In both, the new balance is at a higher price. When demand moves more than supply, more jackets sell. When supply moves more, fewer sell.
 svg h=490
@@ -167,6 +168,7 @@ The absolute value, 1.5, is greater than 1, so demand is **elastic**. Total reve
 Some questions use the **midpoint (arc) method**, which divides each change by the average of the starting and ending values, so the answer is the same whether the price rises or falls. For Bear Co., the quantity change is -3,000 ÷ 8,500 = -35.3% and the price change is \$4 ÷ \$22 = 18.2%, so PED is about -1.94. Demand is still elastic. Use whichever method the question specifies.
 
 ```drawing
+id: FIG-BAR-00087
 # The higher price gained $28,000 and lost $60,000
 text: Bear Co.'s notebook revenue when it raises the price from $20 to $24 and sales fall from 10,000 to 7,000. The notebooks still sold bring in the same $140,000 at $20, and $28,000 more from the extra $4. The 3,000 no longer sold lose $60,000. Revenue falls from $200,000 to $168,000.
 svg h=400
@@ -441,6 +443,7 @@ A **zero-coupon bond** pays nothing until maturity, so its Macaulay duration equ
 **Example (Kodiak Partners):** Kodiak Partners' treasurer compares two 10-year bonds that both yield 5%. A zero-coupon bond has a Macaulay duration of 10 years, and a bond paying an 8% annual coupon has a duration of about 7.5 years. If rates rise by 1 percentage point, the zero's price falls by about 10 ÷ 1.05 = 9.5%, and the coupon bond's by about 7%. To reduce interest rate risk, the treasurer would favor shorter maturities and higher coupons.
 
 ```drawing
+id: FIG-BAR-00088
 # The later the cash arrives, the further the price falls
 text: The payments of two 10-year bonds. The zero-coupon bond pays everything in Year 10, so its duration is 10 years. The 8% bond also pays a coupon every year, so its duration is only about 7.5 years. If rates rise by 1 percentage point, the zero's price falls by about 9.5% and the coupon bond's by about 7%.
 svg h=380
@@ -518,6 +521,7 @@ A **forward contract** fixes an exchange rate today for an exchange on a future 
 The forward protects \$20,000 in this scenario. The trade-off is that if the euro had strengthened, Grizzly would have given up the gain. A hedge buys certainty, not profit.
 
 ```drawing
+id: FIG-BAR-00089
 # The forward pays $540,000 whatever the euro does
 text: What Grizzly Industries receives for its 500,000 euros at each exchange rate in 90 days. With the forward at $1.08, it is $540,000 at any rate. Without it, the amount rises and falls with the euro, and at $1.04 it is $520,000.
 chart h=480 x=1.04..1.12 y=500000..560000:20000 $ xt="1.04 $1.04, 1.06 $1.06, 1.08 $1.08, 1.1 $1.10, 1.12 $1.12"
@@ -774,6 +778,7 @@ $$
 $$
 
 ```drawing
+id: FIG-BAR-00090
 # The owners get what is left after the debt
 text: From the value of Sloth Security's target to the value of its equity. The business is worth $32,000,000, which is 8 times its EBITDA. Taking off $5,000,000 of debt and adding $1,000,000 of cash leaves $28,000,000 for the owners.
 bridge h=400 min=20000000 $

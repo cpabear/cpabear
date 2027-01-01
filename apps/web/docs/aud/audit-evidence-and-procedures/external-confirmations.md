@@ -84,6 +84,7 @@ A **positive confirmation** asks the confirming party to respond **in every case
 Say that Koala Stores owes Bear Co. \$42,000 according to Bear's records. The two forms put the question to Koala in different ways:
 
 ```drawing
+id: FIG-AUD-00205
 # The same balance, asked in two ways
 text: Two confirmation requests from Bear Co. to its customer, Koala Stores. The blank form leaves the amount empty for Koala to fill in, so Koala has to look it up. The formatted form states the $42,000 in Bear's records and asks whether Koala agrees, which it could sign without checking.
 slide: aud/8.7/forms
@@ -199,6 +200,7 @@ Letters to the entity's lawyers about litigation are a related form of external 
 **Example:** Bear Co., a nonissuer, has three banks and 365 customers. The auditor sends positive confirmations to all three banks, positive confirmations to the 25 largest customers (78% of receivables), and negative confirmations to the other 340 customers, whose balances are all under \$5,000. The negative requests are acceptable as the only substantive procedure for those small balances because all four conditions are met: the auditor assessed the risk as low and tested controls over billing and cash receipts, the balances are small and similar, few exceptions are expected, and nothing suggests customers would ignore the requests. If Bear Co. were an issuer, the negative requests would have to be combined with other substantive procedures.
 
 ```drawing
+id: FIG-AUD-00206
 # 25 of Bear's 365 customers owe most of its receivables
 text: Two bars. The first splits Bear Co.'s 365 customers into 25 that get positive requests and 340 that get negative ones. The second splits its receivables: the 25 customers owe 78% of them, and the 340 owe the other 22%. Under the AICPA's rules, the negative requests may stand alone for the 340, because all four conditions are met. Under the PCAOB's, they never may.
 stack max=365 365 customers
@@ -285,6 +287,7 @@ The value of a confirmation depends on management having no opportunity to inter
 A client who insists on mailing the requests, or a response that arrives at the client's office, undermines the evidence.
 
 ```drawing
+id: FIG-AUD-00207
 # The request and the reply never pass through the client
 text: The auditor picks the balances, checks the addresses, and sends the request straight to the bank or customer, which answers from its own records and sends the reply straight back to the auditor. The client may authorize the request, which banks often require, but never sends it.
 slide: aud/8.7/direct
@@ -368,6 +371,7 @@ If the refusal is **unreasonable**, or alternative procedures cannot provide suf
 **Example:** Grizzly Inc.'s management refuses to let the auditor confirm balances with its five largest customers, saying the customers would take their business elsewhere if they received audit confirmations. The auditor finds the explanation unreasonable, because confirmations are routine business practice, and tells the audit committee. Alternative procedures (subsequent cash receipts, shipping documents, contracts) do not provide enough evidence for these material balances, so the auditor issues a qualified opinion because of the scope limitation.
 
 ```drawing
+id: FIG-AUD-00208
 # After a refusal, the other evidence decides
 text: Two outcomes after management refuses to allow a confirmation. If alternative procedures give enough evidence, the refusal does not by itself limit the scope of the audit, but an unreasonable one still goes to those charged with governance. If they do not, as at Grizzly, the auditor tells those charged with governance, and the usual result is a scope limitation, with a qualified opinion or a disclaimer.
 slide: aud/8.7/refuse/2
@@ -445,6 +449,7 @@ When restrictive language raises doubt, the auditor may ask the respondent to cl
 **Example:** Polar Inc.'s bank confirms a \$2,000,000 loan balance and adds, "This information is provided as a courtesy and without liability." The auditor can rely on the reply. A second bank confirms a deposit balance but adds, "This response may not include all accounts or obligations." That wording undercuts the completeness of the reply, so the auditor asks the bank to clarify and reads Polar's loan agreements and board minutes for borrowings that might be missing.
 
 ```drawing
+id: FIG-AUD-00209
 # One bank protects itself, and the other doubts its answer
 text: Two bank replies about Polar. The first confirms a $2,000,000 loan and says that the information is provided as a courtesy and without liability, which only protects the bank, so the auditor can rely on it. The second confirms a deposit and says that the response may not include all accounts or obligations, which casts doubt on the answer, so the auditor asks the bank to clarify.
 slide: aud/8.8/bank
@@ -493,6 +498,7 @@ An **exception** is a response that differs from the entity's records. Not every
 **Example:** Bear Co.'s auditor sends positive confirmations to 30 customers. Twenty-five agree without exception. Three report payments mailed before year-end that arrived in January, which the auditor verifies in the January cash receipts records. One customer disputes a \$12,000 invoice for goods it returned as defective in November; receiving records show the return arrived but was never recorded, so the auditor proposes a \$12,000 reduction of receivables. The last customer reports owing nothing on a recorded \$45,000 balance, and investigation shows that a sales manager recorded a fictitious sale. That finding triggers expanded fraud procedures.
 
 ```drawing
+id: FIG-AUD-00210
 # Five replies do not match, and two of them are misstatements
 text: The replies of Bear's 30 customers, one dot for each. 25 agree. 3 paid before year-end and the money came in January, a timing difference that the auditor checks in the January cash receipts. 1 returned $12,000 of goods in November, which nobody recorded, so receivables are reduced by $12,000. 1 owes nothing on a $45,000 balance, a fictitious sale, so the auditor expands the fraud procedures.
 slide: aud/8.8/five/4
@@ -554,6 +560,7 @@ When a positive confirmation is not returned, the auditor sends a second request
 One exception matters. If the auditor has decided that a response to a positive confirmation is **necessary** to obtain sufficient evidence (for example, to confirm the terms of a large, unusual sale), alternative procedures will not provide that evidence. Without the response, the auditor must consider the effect on the audit and the opinion.
 
 ```drawing
+id: FIG-AUD-00211
 # When a positive request gets no reply
 text: Two questions after a positive request goes unanswered. If a second request brings a reply, the auditor evaluates it. If not, and the auditor had decided that a reply is necessary, nothing else will do, and the auditor considers the effect on the audit and the opinion. Otherwise, the auditor performs alternative procedures, of which cash received after year-end is the strongest.
 slide: aud/8.8/koala/2

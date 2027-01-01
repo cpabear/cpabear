@@ -22,6 +22,7 @@ Financial statements are useful for comparison only if a company applies the sam
 The pattern is worth remembering. Changes in estimate are a normal part of accounting, so they affect only the current and future periods. Changes in principle and reporting entity are applied retrospectively so that all periods presented are comparable. Errors are corrected by restatement because the earlier statements were wrong. Note the GAAP terminology distinction: **restatement** (columns labeled "As restated") applies strictly to **error corrections**, whereas changes in accounting principle and reporting entity use **retrospective application** (columns labeled "As adjusted").
 
 ```drawing
+id: FIG-FAR-00249
 # A change goes forward, or it goes back
 text: A timeline of five years, with a change on January 1, Year 3. A prospective change affects Year 3 and the years after it. A retrospective change reaches back to Years 1 and 2 as well.
 slide: far/13.1/ways/2
@@ -58,6 +59,7 @@ Dr. Depreciation expense[x]    18,000
 From Year 5 on, the book value falls faster. Nothing before Year 5 moves:
 
 ```drawing
+id: FIG-FAR-00250
 # The line gets steeper, and the first four years stay as they were
 text: A line chart of the equipment's book value. It falls from $120,000 to $72,000 over the first four years, $12,000 a year. Under the old plan, it would have reached zero after 10 years. Under the new plan, it falls by $18,000 a year and reaches zero after 8 years.
 slide: far/13.1/estimate/2
@@ -88,6 +90,7 @@ A **change in depreciation method** (for example, from double-declining balance 
 Panda Industries bought a machine for \$100,000 (5-year life, no salvage value) and depreciated it by double-declining balance, at 40% a year. After 2 years, depreciation of \$40,000 and \$24,000 leaves a book value of \$36,000. Panda then switches to straight-line. Prior periods are not adjusted; the \$36,000 is spread over the 3 remaining years, so depreciation is \$12,000 a year from Year 3 on.
 
 ```drawing
+id: FIG-FAR-00251
 # The $36,000 that is left is spread evenly
 text: Columns of Panda's depreciation in each of five years. Under double-declining balance, $40,000 in Year 1 and $24,000 in Year 2. After the switch to straight-line, $12,000 in each of Years 3, 4, and 5.
 slide: far/13.1/method/2
@@ -222,6 +225,7 @@ If Year 1 and Year 2 financial statements are presented for comparison, they are
 The part of the \$25,000 that built up before Year 1 goes to retained earnings at January 1, Year 1, the beginning of the earliest period presented. The rest is in the adjusted income of Years 1 and 2.
 
 ```drawing
+id: FIG-FAR-00252
 # The change in Year 3 reaches back to the first year presented
 text: A timeline. Polar changes its method on January 1, Year 3. Years 1 and 2, which it presents for comparison, are retrospectively adjusted. The effect on all the years before them is one adjustment to retained earnings at January 1, Year 1.
 slide: far/13.1/principle/4
@@ -303,6 +307,7 @@ Retrospective application is required unless it is **impracticable**, and U.S. G
 When retrospective application is impracticable, the change goes back as far as it can. If the cumulative effect on all prior periods can be determined, but not the effects on each prior period presented, the new principle is applied to the carrying amounts of assets and liabilities at the beginning of the earliest period for which that is practicable, which may be the current year, with the offset to retained earnings at that date. The periods before it are not retrospectively adjusted. If even the cumulative effect cannot be determined, the new principle is applied prospectively from the earliest date practicable. The change to LIFO in the warning above is the standard example of this second case. Either way, the entity discloses why retrospective application is impracticable and how it applied the change instead.
 
 ```drawing
+id: FIG-FAR-00253
 # What is known about the past decides how far back to go
 text: Two questions, in order. Is the cumulative effect on all prior periods known? If not, the new principle is applied prospectively. Is the effect on each period presented known, too? If not, the opening balances are adjusted, as far back as practicable. If both are known, every period presented is retrospectively adjusted.
 slide: far/13.1/limits/2
@@ -362,6 +367,7 @@ Two rules put each part of the difference in the right year. The **difference at
 - **Year 3:** coffee got cheaper, and the difference shrank by \$20,000, so cost of goods sold is higher, and net income is lower by \$20,000 × 75% = **\$15,000**.
 
 ```drawing
+id: FIG-FAR-00254
 # A year gets the change in the difference
 text: The difference between FIFO and LIFO inventory at three year-ends. It is $80,000 at the end of Year 1, $120,000 at the end of Year 2, and $100,000 at the end of Year 3. Year 2's part is the increase of $40,000, and Year 3's part is the decrease of $20,000.
 slide: far/13.2/split
@@ -473,6 +479,7 @@ Net income | $150,000 | $135,000
 On LIFO, net income rose from Year 2 to Year 3. On FIFO, it fell. That is why both years have to change: a report with one year on each method would show a trend that is not there. It also shows that FIFO does not always give the higher income. It does while the difference between the methods grows, as it usually does when prices rise. In a year when the difference shrinks, FIFO income is the lower of the two.
 
 ```drawing
+id: FIG-FAR-00255
 # Was Year 3 better than Year 2?
 text: Kodiak Corp.'s net income under both methods. On LIFO, it rises from $120,000 in Year 2 to $150,000 in Year 3. On FIFO, it falls from $150,000 to $135,000.
 slide: far/13.2/again/3
@@ -530,6 +537,7 @@ MillerKnoll, which makes the Herman Miller chairs, moved the part of its invento
 The changes tie to one another. In the year, \$1.9 million less cost and \$0.4 million more tax make \$1.5 million more net earnings. At its end, \$15.0 million more inventory less \$4.1 million of tax is \$10.9 million more retained earnings. And that \$10.9 million is the \$9.0 million that equity gained from the years before fiscal 2020, the \$0.4 million of fiscal 2020, and the \$1.5 million of fiscal 2021. In fiscal 2022, a year of fast-rising prices, the change was worth \$8.4 million more. The net loss for its own shareholders was \$27.1 million, and the note shows that on LIFO it would have been \$35.5 million.
 
 ```drawing
+id: FIG-FAR-00256
 # MillerKnoll's $10.9 million, year by year
 text: The increase in MillerKnoll's equity from the change to FIFO, in millions. $9.0 million from the years before fiscal 2020, $0.4 million from fiscal 2020, and $1.5 million from fiscal 2021 make $10.9 million at May 29, 2021.
 slide: far/13.2/mk/5
@@ -613,6 +621,7 @@ A change in reporting entity produces statements that are, in effect, those of a
 An **error** in previously issued financial statements can come from a mathematical mistake, a mistake in applying generally accepted accounting principles (GAAP), or oversight or misuse of facts that existed when the statements were prepared. A change from a non-GAAP method (such as the cash basis) to a GAAP method (such as the accrual basis) is also an **error correction**, not a change in principle.
 
 ```drawing
+id: FIG-FAR-00257
 # Three ways for issued statements to be wrong
 text: Three sources of an error in issued statements. A mathematical mistake, a mistake in applying GAAP, and a fact that existed and was overlooked or misused.
 slide: far/13.3/counts
@@ -708,6 +717,7 @@ Dr. Inventory[a] 10,000
 If Polar discovers the error after the Year 2 books are closed, no entry is needed, because retained earnings has already corrected itself. The Year 1 and Year 2 statements are still restated if they are presented for comparison. Other common counterbalancing errors are failures to record accrued expenses, accrued revenue, and prepaid items. Errors such as unrecorded depreciation are **non-counterbalancing**: they do not reverse until the asset is disposed of, so they always require a correcting entry.
 
 ```drawing
+id: FIG-FAR-00258
 # Retained earnings is off for a year, and then it is right again
 text: A timeline of Polar's understated inventory. Retained earnings is $10,000 too low from the end of Year 1 until the Year 2 books are closed. An error found in that time needs an entry. From Year 3 on, retained earnings is right again, and an error found then needs no entry.
 slide: far/13.3/turn/3
@@ -823,6 +833,7 @@ Dr. Machine[a] 60,000
 Bear then records \$12,000 of depreciation for Year 3. If Bear also presented Year 2, it would restate Year 2 depreciation upward by \$12,000 and increase retained earnings at January 1, Year 2, by \$48,000 (\$60,000 - \$12,000).
 
 ```drawing
+id: FIG-FAR-00259
 # Left alone, the error would take five years to reverse
 text: Pairs of columns for five years, the expense that Bear's books would show without a correction beside the depreciation they should show. Year 1 has $60,000 where it should have $12,000. Years 2 to 5 have nothing where each should have $12,000. Both add up to $60,000.
 slide: far/13.3/asset/2
@@ -1061,6 +1072,7 @@ A method that is applied wrongly makes a new error every year while the last one
 Stein Mart, a discount clothing chain, shows the pattern quarter by quarter. When it cut a price for good, it should have lowered the inventory at once, but for some markdowns it waited until the item sold, so its inventory was too high in between. For the four quarters of fiscal 2011, the SEC found that this error made its pretax income too high by \$3,051,000, too low by \$1,904,000, too high by \$975,000, and too low by \$2,817,000. The whole year was too low by only \$696,000. Stein Mart restated in 2013, and settled with the SEC in 2015 without admitting or denying the findings ([SEC order](https://www.sec.gov/litigation/admin/2015/34-75958.pdf)).
 
 ```drawing
+id: FIG-FAR-00260
 # Stein Mart's pretax income, off in every quarter
 text: What the SEC found for the quarters of Stein Mart's fiscal 2011. Pretax income was $3,051,000 too high in the first quarter, $1,904,000 too low in the second, $975,000 too high in the third, and $2,817,000 too low in the fourth. For the whole year, it was $696,000 too low.
 slide: far/13.4/mart/3

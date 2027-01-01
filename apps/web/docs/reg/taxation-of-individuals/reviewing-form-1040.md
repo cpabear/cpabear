@@ -158,6 +158,7 @@ The corrections pull in opposite directions:
 Look at how little the totals moved. The draft included \$206,000 of excluded items (the municipal interest and the life insurance) and left out \$180,000 of taxable items (the punitive damages and the guaranteed payments), so total income was off by only \$26,000. A reviewer who compared total income with last year's would have seen nothing wrong; only tracing each line to its source found the errors. And AGI fell by \$24,142 while taxable income rose by \$6,137, because the SALT phase-down took back more than the AGI corrections gave.
 
 ```drawing
+id: FIG-REG-00197
 # Large errors nearly cancel out in total income
 text: A running total from the draft to the corrected total income. It starts at $684,500, falls by $6,000 of municipal interest and $200,000 of life insurance, rises by $20,000 of punitive damages and $160,000 of guaranteed payments, and ends at $658,500.
 slide: reg/10.6/agi/2
@@ -467,6 +468,7 @@ Some limits depend on AGI, or on a loss that another limit has already cut. Then
 The deduction is \$3,000 either way, so nobody would find these mistakes by looking at Form 1040. They would show up in later years, when \$22,000 of losses that Clement does not have offset his gains.
 
 ```drawing
+id: FIG-REG-00198
 # The deduction is the same, but not what goes on to 2027
 text: Two columns with the capital loss that Clement carries to 2027. The draft carries $25,000, and the corrected return carries $3,000. Line 7a is a $3,000 loss on both.
 slide: reg/10.8/carry/4
@@ -480,6 +482,7 @@ text Line 7a is ($3,000) on both
 **2. The orchard.** Basis comes first and stops \$14,000 - \$8,000 = **\$6,000** of the loss. The other \$8,000 is at risk, because it is his own cash, but he does not participate and has no passive income, so all **\$8,000** waits as a passive loss. He deducts **\$0**. Keep the two amounts apart. The \$6,000 is not on Form 8582 at all, because a loss that basis stops is not yet a passive activity deduction, and it needs new basis before the passive rules even look at it.
 
 ```drawing
+id: FIG-REG-00199
 # Two limits stop the orchard's loss, one after the other
 text: One bar for Clement's $14,000 share of the orchard's loss, in two parts. $6,000 is over his basis, and $8,000 is within it but passive. His deduction for 2026 is $0.
 slide: reg/10.8/orchard/2
@@ -496,6 +499,7 @@ big His deduction for 2026 is $0
 The draft had treated the orchard's loss as nonpassive and subtracted it first. That gave modified AGI of \$106,000 and an allowance of \$22,000, which let in the whole \$18,000. One wrong loss had let in part of another, and nobody would find that by checking the cottage's own papers. Leaving out the \$3,000 capital loss is a mistake too, in the other direction: at \$123,000, the allowance would be only \$13,500.
 
 ```drawing
+id: FIG-REG-00200
 # Three ways to figure Clement's allowance
 text: Three columns with the rental allowance. The draft subtracted the orchard's loss first and got $22,000. From wages alone, it would be $13,500. The right amount is $15,000, from wages less the $3,000 capital loss.
 slide: reg/10.8/cottage/4

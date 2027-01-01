@@ -68,6 +68,7 @@ WHERE i.Status = 'Open'
 There are six open invoices, but only five come back. Invoice 5007 points to customer 199, who has no row in Customers, so the inner join drops it without any warning. The result totals \$106,000. The Invoices table alone shows \$110,000 open. A reviewer who **reconciles the record count and control total** of the result to the source table finds the \$4,000 gap at once; a reviewer who only reads the result never will. And the missing invoice is exactly the one most worth investigating: a receivable from a customer the system does not know.
 
 ```drawing
+id: FIG-ISC-00055
 # The inner join drops invoice 5007 without a word
 text: Bear Co.'s open invoices before and after an inner join to Customers. The Invoices table holds 6 open invoices for $110,000. The join returns 5 of them, for $106,000. Invoice 5007, for $4,000, is dropped because customer 199 does not exist.
 stack max=6 In the Invoices table: 6 open invoices
@@ -162,6 +163,7 @@ This is an inner join written another way, and it returns the same seven rows; i
 A Cartesian product is easy to spot once you look for it: the row count is the product of the two tables' counts, and every total is a multiple of the true one. Reconciling the record count and control total to the source table catches it at once. The same thing happens when a query joins three tables and connects only two of them: every row of the result is repeated once for each row of the unconnected table.
 
 ```drawing
+id: FIG-ISC-00056
 # Without a condition, every invoice meets every customer
 text: A grid of Bear Co.'s 8 invoices, 5001 to 5008, against its 5 customers, Polar, Grizzly, Panda, Kodiak, and Sun Bear. With no matching condition, the database returns all 40 rows, for $657,500 in all, where the table holds $131,500. Only 7 of the 40 are real matches: Polar with 5001 and 5003, Grizzly with 5002 and 5005, Panda with 5004 and 5008, and Kodiak with 5006.
 svg h=520
@@ -240,6 +242,7 @@ WHERE c.CustomerID IS NULL
 This returns invoice 5007 (customer 199, \$4,000). Reversing the tables finds customers with no invoices: `FROM Customers AS c LEFT JOIN Invoices AS i ON c.CustomerID = i.CustomerID WHERE i.InvoiceID IS NULL` returns Sun Bear Sporting. The same pattern finds payments to vendors not on the approved vendor list, payroll checks for people not in the employee master file, and shipments with no invoice.
 
 ```drawing
+id: FIG-ISC-00057
 # The row with no customer is the one to find
 text: The 8 rows of a left join from Invoices to Customers, with the customer number that each invoice finds. Invoices 5001 and 5003 find 101, 5002 and 5005 find 102, 5004 and 5008 find 103, and 5006 finds 104. Invoice 5007 finds no customer, so its customer is NULL, and the test IS NULL returns this row alone.
 svg h=330
@@ -369,6 +372,7 @@ A **right join** keeps every row of the second table instead of the first; any r
 | `FULL OUTER JOIN` | All rows from both tables | Two-way reconciliations |
 
 ```drawing
+id: FIG-ISC-00058
 # LEFT and RIGHT each keep one stray row, FULL keeps both
 text: What four joins from Invoices to Customers return. The two tables have 7 matches, plus invoice 5007, which has no customer, and Sun Bear Sporting, which has no invoice. INNER returns the 7 matches. LEFT adds invoice 5007, for 8 rows. RIGHT adds Sun Bear instead, also for 8 rows. FULL OUTER adds both, for 9 rows.
 svg h=440
@@ -675,6 +679,7 @@ The two queries must return the same number of columns, with compatible data typ
 The completeness trap is the difference between the two forms. **`UNION ALL`** keeps every row from both queries. Plain **`UNION`** removes duplicate rows from the combined result, as `DISTINCT` does, comparing every selected column. That is harmless when each row carries a unique identifier, but it drops real transactions when the selected columns do not identify them. Suppose Bear Co.'s two divisions each paid Den Builders \$15,000 in the same month, and an analyst stacks the two payment files selecting only VendorID and Amount: `UNION` returns one row for the two payments, and a total built on it is \$15,000 short. For a population, use `UNION ALL`, and reconcile the combined record count to the sum of the two sources' counts.
 
 ```drawing
+id: FIG-ISC-00059
 # UNION turns two payments into one
 text: Bear Co.'s two divisions each paid Den Builders $15,000 in the same month. UNION ALL returns both rows. UNION returns one row for $15,000, because it takes the second payment for a duplicate, so the second payment is gone.
 svg h=250
@@ -806,6 +811,7 @@ INNER JOIN Employees AS e
 Both matches need follow-up. Even the cleaned query would miss "12 Oak Street" written out in full, which is why real tests also standardize abbreviations or use fuzzy matching. The lesson for the exam: an exact text comparison on data entered by people is a completeness risk.
 
 ```drawing
+id: FIG-ISC-00060
 # Cleaned the same way, both addresses match
 text: Two vendor addresses against two employee addresses. As typed, 12 Oak St and a space is not equal to 12 OAK ST, and 9 Pine Ave is not equal to 9 pine ave, so there are no matches. After UPPER(TRIM()) on both sides, both are 12 OAK ST and both are 9 PINE AVE, so there are two matches.
 svg h=320
@@ -1160,6 +1166,7 @@ WHERE AccountCode LIKE '4%'
 Bear Co.'s system stores debits as positive amounts and credits as negative amounts. Revenue is recorded with credits, so `Amount > 0` keeps only the **debits** to revenue (returns, reversals, and corrections) and drops the entries that record revenue itself. The data set is badly incomplete, and that condition should be removed. Two more checks are worth making. `LIKE '4%'` is relevant only if every revenue account, and nothing but revenue accounts, begins with 4, which the chart of accounts will confirm. And if PostDate stores a time, `BETWEEN ... '2026-12-31'` misses the postings made on December 31 after midnight, which are the ones a cutoff test most needs; `PostDate < '2027-01-01'` avoids the problem. Finally, the total of the corrected result should agree with the activity in the revenue accounts in the general ledger.
 
 ```drawing
+id: FIG-ISC-00061
 # The condition keeps the wrong side of zero
 text: The amounts in Bear Co.'s revenue accounts, on both sides of 0. Credits, the revenue itself, are negative, so the query drops them. Debits, such as returns, are positive, and they are all that the condition Amount > 0 keeps.
 svg h=240

@@ -26,6 +26,7 @@ The basic control design separates the people who authorize purchases, receive t
 The central control is the **three-way match**. Before an invoice is approved for payment, accounts payable compares the **purchase order** (what was authorized, at what price), the **receiving report** (what actually arrived), and the **vendor invoice** (what the vendor is billing). All three must agree on items and quantities, the invoice must charge the price on the purchase order, and any difference is resolved before payment.
 
 ```drawing
+id: FIG-AUD-00285
 # Three papers, from three places, meet in accounts payable
 text: Purchasing sends accounts payable the purchase order, receiving sends the receiving report, and the vendor sends its invoice. Accounts payable matches all three and prepares a voucher. The treasurer pays it and cancels the papers.
 slide: aud/6.9/people/2
@@ -57,6 +58,7 @@ svg h=524 w=760
 **Example.** Bear Co. orders 500 units at \$10 each. The receiving report shows 480 units, but the vendor bills for 500. The accounts payable clerk catches the 20-unit difference, contacts the vendor, and approves payment of \$4,800 for the units actually received.
 
 ```drawing
+id: FIG-AUD-00286
 # Bear pays for the 480 units that came
 text: Three papers side by side. The purchase order is for 500 units at $10 each, the receiving report shows 480 units, and the vendor invoice bills 500. Bear Co. pays for 480 units at $10, which is $4,800.
 slide: aud/6.9/three/2
@@ -149,6 +151,7 @@ Cr. Accounts Payable[l] 150,000
 ```
 
 ```drawing
+id: FIG-AUD-00287
 # The money left in January, and the work was done in December
 text: A timeline. Sloth Security did its consulting work in December. At December 31, Kodiak Partners had recorded no payable for it. It paid $150,000 in January. The auditor searches the payments from year-end to near the report date.
 slide: aud/11.1/date
@@ -222,6 +225,7 @@ For payables, the main risk is understatement, so confirmations address complete
 When the auditor does not confirm payables, the vendors' own monthly statements are the usual outside evidence. A vendor statement lists what the vendor believes it is owed, so reconciling it to the client's balance for that vendor can bring an unrecorded invoice to light. It is weaker evidence than a confirmation, though. The statement is mailed to the client, which could alter it or hold back one that shows an unwelcome balance, while a confirmation goes from the auditor to the vendor and back without passing through the client's hands.
 
 ```drawing
+id: FIG-AUD-00288
 # The statement passes through the client, and the confirmation does not
 text: Two routes. A vendor statement goes from the vendor to the client, which could change it, and from the client to the auditor. A confirmation goes from the auditor to the vendor and straight back.
 slide: aud/11.1/statement/3
@@ -258,6 +262,7 @@ Most differences between a vendor statement and the client's records are timing 
 **Example.** Panda Industries' records show \$48,000 owed to a supplier at December 31. The supplier's statement shows \$70,000. The difference consists of a \$12,000 check that Panda mailed on December 30 and the supplier recorded on January 4, and a \$10,000 invoice for goods shipped FOB shipping point on December 28 that Panda had not recorded. The payment is a timing difference. The invoice is a liability Panda should have recorded, because it owned the goods once they shipped, so the correct balance is \$58,000.
 
 ```drawing
+id: FIG-AUD-00289
 # Panda owes $58,000 of the $70,000
 text: The supplier's statement of $70,000 in three parts. $48,000 is in Panda's records too. $10,000 is an invoice that Panda never recorded, and owes. $12,000 is already paid, by a check that was in the mail at year-end. The first two parts make $58,000.
 slide: aud/11.1/statement/2
@@ -386,6 +391,7 @@ Since the accounting records will not show them, the auditor looks for commitmen
 **Example.** On November 1, Bear Co. signed a noncancelable contract to buy 10,000 units of a raw material in March at \$20 a unit. By December 31 the market price had fallen to \$17. Bear recognizes a loss of 10,000 × \$3 = \$30,000 and a liability for the same amount, and it discloses the commitment.
 
 ```drawing
+id: FIG-AUD-00290
 # Only a fall in the price is recorded
 text: Three cards for a contract to buy 10,000 units at $20 each. If the market price falls to $17, Bear Co. records a loss of $30,000 and a liability. If the price rises, it records nothing. Either way, it discloses a significant commitment.
 slide: aud/11.1/promise/3

@@ -16,6 +16,7 @@ Consolidated statements present a parent and the entities it controls as if they
 ASC 810 requires a reporting entity to consolidate any entity in which it has a **controlling financial interest**. There are two routes to that conclusion. Most companies are controlled through votes, so the **voting interest model** asks who holds a majority of the voting shares. Some entities are designed so that votes do not tell you who is really in charge or who bears the risks, and for them the **variable interest entity (VIE) model** looks past the votes to power and economic exposure. The VIE analysis comes first: if the other entity is a VIE, the voting interest model does not apply to it.
 
 ```mermaid
+%% FIG-BAR-00133
 graph TD
     A["Does the entity have a<br/>variable interest in<br/>another entity?"] -->|Yes| B{"Is the other entity<br/>a VIE?"}
     A -->|No| C["Apply voting<br/>interest model"]
@@ -173,6 +174,7 @@ Equity at risk of less than 10% of the entity's total assets is presumed insuffi
 Suppose Den Holdings LLC has total assets of \$10,000,000 and equity of \$1,200,000, but Den lent \$400,000 of that amount to one of its investors to buy the equity. Its equity at risk is \$800,000, or 8% of its total assets, so its equity is presumed insufficient, and Den is a VIE unless it can show otherwise.
 
 ```drawing
+id: FIG-BAR-00134
 # A loan to its own investor leaves Den short
 text: Den Holdings has $1,200,000 of equity, but Den lent $400,000 of it to the investor. That leaves $800,000 at risk. Equity at risk is presumed too small when it is less than 10% of the $10,000,000 of assets, which is $1,000,000.
 stack max=1200000 Equity on Den's books: $1,200,000
@@ -209,6 +211,7 @@ A VIE is consolidated by its **primary beneficiary**, the party that has **both*
 2. **Economics**: the obligation to absorb losses of, or the right to receive benefits from, the VIE that could potentially be significant to it.
 
 ```mermaid
+%% FIG-BAR-00135
 graph LR
     P["Power to direct the<br/>most significant activities"] --- PB["Primary<br/>beneficiary"]
     E["Exposure to significant<br/>losses or benefits"] --- PB
@@ -286,6 +289,7 @@ Kodiak Receivables LLC was formed to buy and collect a portfolio of receivables.
 Bear Co. consolidates Kodiak even though it owns only 30% of the equity. On the exam, a VIE fact pattern usually features thin equity plus one party that supplies guarantees or management. Find the party that has both power and exposure.
 
 ```drawing
+id: FIG-BAR-00136
 # Power and exposure count, not the 30%
 text: Kodiak Receivables and Bear Co. Bear decides which receivables Kodiak buys and how they are collected, and it guarantees 80% of Kodiak's debt. So Bear consolidates Kodiak although it owns only 30% of the equity.
 cards
@@ -384,6 +388,7 @@ Bear Co. owns 80% of Sloth Security. This year, Bear Co.'s own operations earn \
 | **Net income attributable to Bear Co.** | **\$660,000** |
 
 ```drawing
+id: FIG-BAR-00137
 # Outsiders share Sloth's profit, not Bear's
 text: Two bars. Bear Co.'s own operations earn $500,000, and all of it belongs to Bear's owners. Sloth Security earns $200,000, of which $160,000 belongs to Bear and $40,000, or 20%, to the noncontrolling interest. Bear's part comes to $660,000.
 stack max=500000 Bear's own profit
@@ -529,6 +534,7 @@ Cr. Gain on Deconsolidation[g] 400,000
 The gain has two parts: \$300,000 on the shares sold (\$900,000 - 60% × \$1,000,000) and \$100,000 from remeasuring the retained 20% (\$300,000 - 20% × \$1,000,000). The contrast with the first example is the exam point: selling shares while keeping control never produces a gain or loss in net income, but losing control is treated as a sale, with the gain or loss in net income.
 
 ```drawing
+id: FIG-BAR-00138
 # The gain comes from the part sold and the part kept
 text: Bear Co. sells 60% of Sloth Security for $900,000, and that part's carrying amount is $600,000, for a gain of $300,000. It keeps 20%, which is worth $300,000 and has a carrying amount of $200,000, for a gain of $100,000. The whole gain is $400,000.
 stack max=900000 The 60% that Bear sells for $900,000

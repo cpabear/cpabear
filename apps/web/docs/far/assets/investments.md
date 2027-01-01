@@ -18,6 +18,7 @@ A **financial instrument** is cash, an ownership interest in an entity, or a con
 A **debt security** represents a creditor relationship, such as a government bond, a corporate bond, or commercial paper. Under U.S. GAAP (**ASC 320**), a debt security is classified when it is acquired into one of three categories, based on management's intent and ability:
 
 ```drawing
+id: FIG-FAR-00119
 # The plan on the day of purchase decides the category
 text: Three plans for a debt security, and the category that each one leads to. To buy and sell for a short-term profit is trading. To hold it, but maybe sell it, is available-for-sale. With the positive intent and ability to hold it until it matures, it is held-to-maturity.
 slide: far/6.1/debt
@@ -115,6 +116,7 @@ The investment is now reported at its \$92,000 fair value: \$100,000 of amortize
 One case skips the allowance. If Polar **intends to sell** the security, or **more likely than not will be required to sell** it before its amortized cost is recovered, the entire \$8,000 excess of amortized cost over fair value is recognized in net income, and the amortized cost basis is written down to \$92,000.
 
 ```drawing
+id: FIG-FAR-00120
 # The same $8,000 decline, under two plans
 text: Two bars of the $8,000 by which the bonds fell. If Polar can wait for them to recover, the $5,000 credit loss goes to net income and the other $3,000 goes to OCI. If Polar intends to sell them, all $8,000 goes to net income.
 slide: far/6.2/limits/3
@@ -134,6 +136,7 @@ When an AFS security is sold, the realized gain or loss (proceeds minus amortize
 Silicon Valley Bank shows how much can wait in OCI. At the end of 2022, its parent, SVB Financial Group, had AFS securities that had cost about \$28.6 billion and had a fair value of about \$26.1 billion. The balance sheet showed the fair value, but because the bank had not sold the securities, the drop went to OCI. The company's [Form 10-K for 2022](https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/R6.htm) reported a profit and, beside it, a comprehensive loss:
 
 ```drawing
+id: FIG-FAR-00121
 # Net income did not show the loss
 text: SVB Financial Group's 2022, in billions, rounded. Net income of $1.6 billion, less an other comprehensive loss of $1.9 billion, is a comprehensive loss of $0.3 billion.
 slide: far/6.2/hook/3
@@ -242,6 +245,7 @@ After the first year, the carrying amount is \$96,613 (\$95,900 + \$713), and it
 A premium works the other way. Had the market rate been 5%, Grizzly would have paid \$104,329 for the same bond. It would have received more cash each year than it earned, and amortizing the premium would have brought the carrying amount down to \$100,000:
 
 ```drawing
+id: FIG-FAR-00122
 # At either price, the bond ends at $100,000
 text: A line chart of amortized cost over five years. Bought at a discount for $95,900, the bond goes up to $96,613 after one year and to $100,000 at the end of Year 5. Bought at a premium for $104,329, it comes down to $100,000 over the same five years.
 slide: far/6.3/premium/3
@@ -340,6 +344,7 @@ Dr. Investment in AFS securities[a]        1,387
 ```
 
 ```drawing
+id: FIG-FAR-00123
 # Only part of the $2,100 rise is an OCI gain
 text: A bar of the $2,100 by which the bond's fair value of $98,000 is above its $95,900 purchase price. The first $713 is discount amortization, already in interest income. The other $1,387 is the unrealized gain in OCI.
 slide: far/6.2/discount/2
@@ -444,6 +449,7 @@ Interest income is the bonds' effective rate times their amortized cost, whateve
 In Year 3, interest income is \$94,200 × 10% = \$9,420, and amortized cost rises by \$2,420 to \$96,620. Then the power company loses its largest customer, and at December 31, the bond's fair value is \$84,620.
 
 ```drawing
+id: FIG-FAR-00124
 # Two lines, and the gap between them
 text: Amortized cost and fair value over three years. Both start at $90,000. Amortized cost rises steadily to $92,000, $94,200, and $96,620. Fair value is $95,000, then $93,200, then $84,620, so it is $12,000 below amortized cost at the end of Year 3.
 slide: far/6.4/bad/2
@@ -634,6 +640,7 @@ A three-year Treasury note issued in January 2021 shows it. Its coupon was only 
 | 2023 | 99,996 | 99,875 | (121) | 4,453 |
 
 ```drawing
+id: FIG-FAR-00125
 # The gap closes by itself
 text: Amortized cost and fair value of the Treasury note. Amortized cost rises slowly from $99,674 to $99,996. Fair value falls to $95,313 at the end of 2022, $4,574 below amortized cost, and is back at $99,875 at the end of 2023.
 slide: far/6.4/real/3
@@ -812,6 +819,7 @@ Dr. Cash[a]                           37,000
 Over the two years, net income includes the whole \$7,000 rise from \$30,000 to \$37,000, each part of it once:
 
 ```drawing
+id: FIG-FAR-00126
 # The gain on the sale counts from $34,000, not from cost
 text: A bar of the $7,000 by which the securities went up. The first $4,000, from $30,000 to $34,000, was in the first year's net income. The other $3,000, from $34,000 to $37,000, is the gain on the sale.
 slide: far/6.5/listed/4
@@ -871,6 +879,7 @@ Suppose Koala Co. pays \$20,000 for 1,000 shares of Burrow Labs, a private compa
 - **Year 3:** Burrow loses its biggest customer, and the fair value of Koala's shares is \$14,000. Koala writes them down to **\$14,000** and recognizes an \$18,000 impairment loss in net income.
 
 ```drawing
+id: FIG-FAR-00127
 # The carrying amount moves only when something happens
 text: A line chart of Koala's investment in Burrow Labs over three years. It stays at its $20,000 cost until new shares sell in Year 2, when it goes up to $32,000. It stays there until the impairment in Year 3, when it drops to $14,000.
 slide: far/6.5/impair/4
@@ -915,6 +924,7 @@ Ownership of **20% to 50%** of the voting stock creates a **rebuttable presumpti
 An investor with control, usually through more than 50% of the voting stock, goes a step further and consolidates the investee, as the [Consolidated Financial Statements](../special-topics-and-transactions/consolidated-financial-statements.md) chapter explains:
 
 ```drawing
+id: FIG-FAR-00128
 # The percentage is where you start
 text: A scale of the voting stock owned, from 0% to 100%. Below 20%, an investor usually uses fair value. From 20% to 50%, it is presumed to have significant influence and uses the equity method. Above 50%, it usually has control and consolidates.
 slide: far/6.6/say/2
@@ -968,6 +978,7 @@ Dr. Cash[a]                           15,000
 The ending carrying amount is \$645,000 (\$600,000 + \$60,000 - \$15,000).
 
 ```drawing
+id: FIG-FAR-00129
 # Profits go in, and dividends come out
 text: A T account of Panda's investment in Sloth Security. On the left, the cost of $600,000 and 30% of net income, $60,000. On the right, 30% of dividends, $15,000. The balance at year-end is $645,000.
 slide: far/6.6/core/5
@@ -1422,6 +1433,7 @@ Year 1 is not restated, and the account does not start at \$380,000, the total o
 In Year 2, Otter earns \$100,000 and pays \$25,000 of dividends. Then a bridge opens across the bay, and Otter loses \$500,000 in Year 3 and \$600,000 in Year 4. At the start of Year 4, Otter's owners lend it \$75,000 in proportion to their shares, so Grizzly lends \$30,000 (40%), but it promises nothing more. Otter turns to sightseeing trips and earns \$200,000 in Year 5 and \$250,000 in Year 6, when it repays the loan. Assume that no lasting drop in value has to be written down along the way.
 
 ```drawing
+id: FIG-FAR-00130
 # The account, down to zero and back
 text: Five columns with Grizzly's investment in Otter Ferries at each year-end: $420,000 in Year 2, $210,000 in Year 3, zero in Year 4, $30,000 in Year 5, and $120,000 in Year 6, just before the sale.
 slide: far/6.7/zero/2
@@ -1443,6 +1455,7 @@ columns h=360 max=440 $
 The entries for Year 4 and Year 5 show the order, down and then up. In Year 4, the stock goes first:
 
 ```drawing
+id: FIG-FAR-00131
 # Year 4's loss uses up the stock, and then the loan
 text: Four columns for Year 4. Of the $250,000 to take off, $210,000 takes the stock to zero and $30,000 takes the loan to zero. The last $10,000 is left over, and is not recorded.
 slide: far/6.7/loan/2
@@ -1463,6 +1476,7 @@ Dr. Equity in losses of investee[lo]                 240,000
 In Year 5, the stock comes last:
 
 ```drawing
+id: FIG-FAR-00132
 # In Year 5, the profit goes back in the opposite order
 text: Four columns for Year 5. Of the $70,000 to put back, $10,000 covers the loss that was never recorded and $30,000 restores the loan. The last $30,000 goes into the stock.
 slide: far/6.7/back/2

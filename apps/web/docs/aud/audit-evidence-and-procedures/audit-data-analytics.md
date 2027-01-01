@@ -77,6 +77,7 @@ Most accounting data lives in **relational databases**, which organize data into
 Say that order 4102 shipped in December, and nobody billed the customer. The order number links the two tables, so the query finds it:
 
 ```drawing
+id: FIG-AUD-00197
 # Order 4102 was shipped, and never billed
 text: Extracts of two of Grizzly's tables. In the shipments table, shipments 871, 872, and 873 are for orders 4101, 4102, and 4103. In the invoices table, invoices 5220 and 5221 are for orders 4101 and 4103. The shipment number and the invoice number are primary keys, and the order number is the foreign key that links the tables. Order 4102 has no invoice.
 slide: aud/7.5/keys/2
@@ -181,6 +182,7 @@ Every transformation should be documented, and the auditor should confirm that t
 **Example:** Koala Inc.'s payroll system reports 7 checks for the December 5 payday, totaling \$20,400. The file that the auditor receives holds 8 rows and \$23,000. The \$2,600 difference is check 704, which is in the file twice and in the system once, so the auditor removes the copy. The other two problems are fixed, not deleted: the auditor corrects the date of check 703, which an office abroad typed with the day first, and looks up the missing employee number in the payroll system. Dropping check 706 because its row is hard to use would leave the file \$2,700 short.
 
 ```drawing
+id: FIG-AUD-00198
 # One payday in the file, before the cleaning
 text: The 8 rows in Koala's file for the December 5 payday. Check 704, for $2,600, is in the file twice. Check 703 has its day and month swapped, and check 706 has no employee number. The file's rows total $23,000, and the payroll system reports 7 checks and $20,400.
 slide: aud/7.5/totals
@@ -296,6 +298,7 @@ ADAs help identify where misstatements are most likely: unusual growth by produc
 Say that an 8 begins 10% of the payments. Benford's Law predicts about 5%, so the eights stand far above the line while every other digit stays close to it:
 
 ```drawing
+id: FIG-AUD-00199
 # Too many of Grizzly's payments begin with an 8
 text: Nine columns, one for each first digit, against what Benford's Law predicts, from about 30% for the digit 1 down to about 5% for the digit 9. Grizzly's payments stay close to the prediction for every digit but the 8, which begins 10% of them, about twice the predicted 5%.
 slide: aud/7.6/ben
@@ -423,6 +426,7 @@ In every audit, AICPA auditing standards (GAAS) and PCAOB standards require the 
 **Example:** Bear Co.'s cash account began the year at \$400,000. The journal entry file shows debits to cash of \$2,150,000 and credits of \$2,300,000, which roll forward to \$400,000 + \$2,150,000 - \$2,300,000 = \$250,000. The trial balance shows \$310,000, so the file does not account for \$60,000 of net debits to cash, and the auditor asks why before testing.
 
 ```drawing
+id: FIG-AUD-00200
 # The file does not explain Bear's cash balance
 text: A T account of Bear Co.'s cash, from the journal entry file. The beginning balance of $400,000 plus debits of $2,150,000, less credits of $2,300,000, leaves $250,000. The trial balance shows $310,000, so the file leaves $60,000 unexplained.
 slide: aud/7.7/sales/3
@@ -444,6 +448,7 @@ table Cash |
 Say that a company closes its Year 2 books on January 14, Year 3. Of the three entries below, only the sale was posted after the close and dated back into Year 2:
 
 ```drawing
+id: FIG-AUD-00201
 # Only one entry changes Year 2 after the close
 text: Three entries, with the books closed on January 14, Year 3. A sale dated December 31 was posted on January 22, after the close, so it changes Year 2, and the auditor selects it. January's rent, dated January 6 and posted on January 20, belongs to Year 3. Depreciation dated December 31 was posted that same day, before the close. The filter leaves both of them out.
 slide: aud/7.7/dates/3
@@ -533,6 +538,7 @@ Each journal entry has an effective date, the period it affects, and a posting d
 A scatter plot is the natural choice for spotting outliers, and a line chart for trends over time.
 
 ```drawing
+id: FIG-AUD-00202
 # Each chart is good at one thing
 text: Five small charts. A bar chart compares categories. A line chart shows a trend over time. A scatter plot shows a relationship and the dot that does not fit it. A histogram shows how many amounts are small and how many are large. A heat map shows where activity piles up.
 slide: aud/7.6/pick
@@ -610,6 +616,7 @@ A regression's prediction is only as good as the model behind it, so before rely
 To use the model, the auditor applies its intercept and coefficient to the period's actual drivers. **Example:** The auditor models Cub Entertainment's monthly ticket revenue on attendance, using three years of data from a turnstile system whose controls the auditor tested. The model is revenue = \$150,000 + (\$40 × attendance), with an $R^2$ of 0.94. For a month with 50,000 visitors, the expectation is \$150,000 + (\$40 × 50,000) = \$2,150,000, which the auditor compares with recorded ticket revenue.
 
 ```drawing
+id: FIG-AUD-00203
 # The model turns visitors into expected revenue
 text: A scatter plot of Cub Entertainment's 36 months, with visitors along the bottom and ticket revenue up the side. The model's line starts at $150,000 and rises by $40 for each visitor, and the dots stay close to it. At 50,000 visitors, the line is at $2,150,000, which is the expectation.
 slide: aud/7.6/model/2
@@ -683,6 +690,7 @@ When an ADA flags items, the auditor:
 Every flagged item turns out to be one of three things, and only one of them is a misstatement:
 
 ```drawing
+id: FIG-AUD-00204
 # What stands out is one of three things
 text: Three kinds of flagged items. A misstatement, such as a December sale that shipped in January. An unusual but legitimate transaction, such as a clearance sale at half the usual price. A data problem, such as a ship date left blank in the file.
 slide: aud/7.6/weigh

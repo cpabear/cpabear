@@ -64,6 +64,7 @@ GASB does not require other supplementary information to accompany the basic fin
 In Bear City's annual report, then, the combining statements for its nonmajor governmental funds can carry an in-relation-to opinion, the schedule of changes in its net pension liability cannot, and the statistical tables are only read.
 
 ```drawing
+id: FIG-BAR-00206
 # Only the statements get a full opinion
 text: The parts of a city's annual report in order, with what the auditor does about each. The introductory section is read. MD&A gets limited procedures. The basic financial statements and their notes get a full opinion. The other required supplementary information gets limited procedures. The combining statements can get an opinion in relation to the statements as a whole. The statistical section is read.
 svg h=240
@@ -255,6 +256,7 @@ Net pension liability as % of covered payroll | 91.5% | 92.3% | 83.0%
 Benefit payments appear twice because they reduce both the liability and the plan's assets. The Year 2 assumption change added \$800,000 to the liability, which is largely why the funded ratio fell that year even though plan assets grew.
 
 ```drawing
+id: FIG-BAR-00207
 # Why the liability grew by $600,000 in Year 3
 text: Bear City's net pension liability in Year 3, in thousands of dollars. It starts at 14,035. Service cost of 2,400 and interest of 3,600 add 6,000. Contributions of 2,000 from the city and 800 from employees take off 2,800, and investment income takes off 2,500. An experience gain of 150 less administrative expense of 50 takes off another 100. It ends at 14,635. Benefit payments of 2,800 lower the total liability and the plan's assets alike, so they do not change the net liability.
 bridge h=380 max=22000
@@ -455,6 +457,7 @@ Many governments pay retiree health benefits from the General Fund as the bills 
 Note disclosures, not RSI, carry the sensitivity analysis: the OPEB liability recalculated with a discount rate 1 percentage point higher and lower, and with a health care cost trend rate 1 percentage point higher and lower.
 
 ```drawing
+id: FIG-BAR-00208
 # Three tests before plan assets count
 text: Three questions about a retiree health plan's trust. Are contributions irrevocable? Are the assets only for benefits? Are they out of creditors' reach? If any answer is no, the government reports the total OPEB liability. If all three are yes, it takes off the plan's assets and reports the net OPEB liability.
 stairs
@@ -520,6 +523,7 @@ The numbers to remember are **three** and **five**: the three most recent condit
 :::
 
 ```drawing
+id: FIG-BAR-00209
 # Three assessments, but five years of spending
 text: The two schedules of the modified approach at the end of Year 7. The first shows the three most recent condition assessments, here from Years 1, 4, and 7, since they must be done at least every three years. The second compares estimated and actual preservation costs for the past five years, Years 3 to 7.
 svg h=250

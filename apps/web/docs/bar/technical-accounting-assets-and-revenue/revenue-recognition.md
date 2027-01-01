@@ -59,6 +59,7 @@ The test also works in the other direction. Once a contract meets the criteria, 
 Suppose Bear Co. agrees to provide monthly maintenance to a struggling customer for \$10,000 a month, and collection is not probable from the start. Bear performs for three months and collects \$12,000, which is nonrefundable. Bear is still obligated to keep servicing the customer and has received only part of the consideration, so none of the three events has occurred, and Bear reports the \$12,000 as a liability.
 
 ```drawing
+id: FIG-BAR-00104
 # Cash in hand is not revenue yet
 text: Bear Co. has performed three months of maintenance at $10,000 a month, $30,000 in all, for a customer that will probably not pay. It has collected $12,000, which is a liability and not revenue. The other $18,000 has not been collected.
 stack max=30000 Three months of service: $30,000
@@ -112,6 +113,7 @@ Reading a contract and deciding **how many performance obligations** it contains
 2. It is **distinct within the context of the contract** (separately identifiable): the promise to transfer it is separable from the other promises.
 
 ```mermaid
+%% FIG-BAR-00105
 graph TD
     A["Is the good or service<br/>capable of being distinct?"] -->|Yes| B["Is it separately identifiable<br/>within the contract?"]
     A -->|No| D["Combine with other<br/>promises into a single<br/>performance obligation"]
@@ -297,6 +299,7 @@ Bear Co. agrees to a consulting engagement with Polar Inc. for a base fee of \$2
 The expected value would be \$50,000 × 90% = \$45,000, but that amount cannot actually occur: Bear Co. will receive either \$50,000 or nothing. Because the outcome is binary, the **most likely amount** (\$50,000) is the better estimate. Given its track record, Bear Co. concludes that it is probable a significant reversal will **not** occur, so the constraint does not limit the estimate. Note which way the test runs: the entity must judge that a reversal probably will not happen, a higher bar than judging that a reversal is merely not probable. The transaction price is \$200,000 + \$50,000 = \$250,000.
 
 ```drawing
+id: FIG-BAR-00106
 # Bear gets the whole bonus or none of it
 text: Two possible outcomes of Bear Co.'s contract with Polar Inc. If Bear finishes on time, a 90% chance, it receives the $200,000 fee and the $50,000 bonus, $250,000 in all. If it finishes late, a 10% chance, it receives only the $200,000 fee. The expected value of $245,000 is an amount that Bear can never receive, so the most likely amount, $250,000, is the better estimate.
 stack max=250000 On time, a 90% chance: $250,000
@@ -384,6 +387,7 @@ When revenue is recognized depends on when the customer obtains **control** of t
 | The asset has **no alternative use** to the entity, and the entity has an **enforceable right to payment** for performance to date | Could the entity redirect the partly finished asset to another customer, and would it be paid if the customer canceled? | Custom equipment built to the customer's specifications |
 
 ```mermaid
+%% FIG-BAR-00107
 graph TD
     A["Does the customer simultaneously<br/>receive and consume benefits?"] -->|Yes| OT["Recognize over time"]
     A -->|No| B["Does performance create or enhance<br/>an asset the customer controls?"]
@@ -521,6 +525,7 @@ Cr. Cash, Materials, and Payables[Cash=a, Materials=a, Payables=l] 720,000
 If revised estimates show that a construction-type or production-type contract will lose money overall, the **entire expected loss** is recognized immediately (ASC 605-35), not spread over the remaining work. In the year the loss first appears, the gross loss recognized is the total expected loss plus any gross profit recognized on the contract in earlier years, which must be reversed.
 
 ```drawing
+id: FIG-BAR-00108
 # Revenue climbs in step with the costs
 text: A line chart of Polar Inc.'s warehouse contract. Cumulative costs are $720,000 after Year 1, $1,800,000 after Year 2, and $2,400,000 after Year 3. Cumulative revenue follows them to $900,000, $2,250,000, and $3,000,000, because 30%, 75%, and then 100% of the costs have been incurred.
 chart h=480 x=0..3 y=0..3000000:1000000 $ xt="0 Start, 1 Year 1, 2 Year 2, 3 Year 3"
@@ -634,6 +639,7 @@ Bear Co. sells three products together for \$180,000. Their standalone selling p
 The discount may be allocated to only some of the obligations if observable evidence shows it belongs to them, for example because Bear Co. regularly sells those items as a discounted bundle on their own.
 
 ```drawing
+id: FIG-BAR-00109
 # Every product takes its share of the discount
 text: Three columns for the products in Bear Co.'s bundle, each as tall as its standalone selling price. Product A's $80,000 is $72,000 of the bundle's price and $8,000 of discount. Products B and C are $60,000 each: $54,000 of the price and $6,000 of discount.
 columns h=400 $ stacked
@@ -695,6 +701,7 @@ Bear Co. agrees to deliver 100 units to Polar Inc. at \$50 each. After 60 units 
 - **If the remaining goods or services are not distinct** from those already transferred (for example, part of one construction project), the modification is treated as part of the existing contract, with a **cumulative catch-up** adjustment to revenue on the modification date.
 
 ```drawing
+id: FIG-BAR-00110
 # Two questions sort every contract change
 text: Bear Co. adds 40 units at $42 to a contract for units at $50. First, are the remaining goods distinct from those already delivered? If not, Bear catches up revenue on the existing contract. If they are, is the new price the standalone selling price? If not, the 80 units that are left are all sold at a blended $46. If it is, the 40 new units are a separate contract at $42, and the 40 old ones stay at $50.
 stairs
@@ -817,6 +824,7 @@ Polar Inc. runs an online store. In one product line, Polar Inc. buys goods from
 Brief physical possession, such as goods passing through a warehouse for a day, does not by itself establish control. Look for who bears the responsibility, the risk, and the pricing decision.
 
 ```drawing
+id: FIG-BAR-00111
 # Polar controls the goods, or only passes on the order
 text: Two $100 sales in Polar Inc.'s online store. In the first, the goods go from the supplier to Polar's warehouse and then to the customer, so Polar is the principal and reports $100 of revenue. In the second, the supplier ships straight to the customer, so Polar is an agent and reports its $20 fee.
 svg h=504
@@ -950,6 +958,7 @@ Three things stand out. First, Q4 revenue is 60% higher than Q3, yet new contrac
 The approach is the same for any data question: identify the anomaly, form a hypothesis about which revenue error would explain it, then trace it to source documents and correct it using the five-step model.
 
 ```mermaid
+%% FIG-BAR-00112
 graph TD
     A["Run analytical<br/>procedures"] --> B["Identify anomalies<br/>such as outliers, trends, ratios"]
     B --> C["Trace to source documents<br/>such as contracts, shipping logs"]

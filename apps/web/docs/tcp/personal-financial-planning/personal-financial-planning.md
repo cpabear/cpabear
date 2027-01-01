@@ -290,6 +290,7 @@ A **SIMPLE IRA** is for employers with 100 or fewer employees. Employees defer s
 > **Example:** Grizzly Inc.'s SIMPLE IRA plan uses the 3% match. Lee earns \$50,000 and defers \$4,000, so Grizzly matches \$1,500, 3% of Lee's pay. Had Lee deferred \$1,000, the match would be \$1,000. Under the 2% nonelective option, Grizzly would contribute \$1,000 for Lee however much Lee deferred.
 
 ```drawing
+id: FIG-TCP-00039
 # The match stops at 3% of Lee's pay
 text: Lee earns $50,000, and Grizzly Inc. matches deferrals dollar for dollar up to 3% of pay, or $1,500. If Lee defers $1,000, Grizzly adds $1,000. If Lee defers $4,000, Grizzly adds only $1,500.
 stack max=5500 Lee defers $1,000
@@ -356,6 +357,7 @@ The blueprint asks you to prepare a schedule that helps a client choose among pl
 A complete schedule adds the other rows a client cares about: each plan's contribution limit, the employer match and vesting schedule, RMD rules, access to money before retirement (loans and early withdrawal exceptions), and investment choices and fees. Non-tax factors often tip the decision. A Roth account has no lifetime RMDs, gives tax diversification when future rates are uncertain, and shelters more money when the client already contributes the maximum, because the limit applies to after-tax dollars.
 
 ```drawing
+id: FIG-TCP-00040
 # The Roth wins if Drew's tax rate goes up
 text: What Drew keeps from $10,000 of salary in each account, by the tax rate at withdrawal. Drew's rate today is 32%. The Roth 401(k) leaves $13,600 whatever the later rate is. The traditional 401(k) leaves $15,600 if the later rate is 22%, the same $13,600 if it is 32%, and less than the Roth above that.
 chart h=460 x=18..42 y=10000..18000:4000 $ xt="22 22%, 32 32%"
@@ -479,6 +481,7 @@ $$\text{Tax-Equivalent Yield} = \frac{\text{Tax-Exempt Yield}}{1 - \text{Margina
 High-income investors may also owe the 3.8% net investment income tax on taxable interest, dividends, and gains (MAGI above \$200,000, or \$250,000 for joint filers). It does not apply to tax-exempt interest, so it widens the municipal bond's advantage. If Jordan owes it, the corporate bond's after-tax return falls to 5% × (1 - 0.408) = 2.96%.
 
 ```drawing
+id: FIG-TCP-00041
 # After tax, the 3.5% bond beats the 5% bond
 text: Jordan's two bonds in the 37% bracket. The corporate bond yields 5%, of which 1.85% goes to tax and 3.15% is kept. The municipal bond yields 3.5%, all of it tax-exempt and kept.
 columns h=440 stacked lines=2
@@ -611,6 +614,7 @@ A missing SSN or EIN is treated as a math error, so the IRS can deny the credit 
 Put precisely, the expenses that support a tax-free 529 distribution are the student's qualified expenses (including room and board for a student enrolled at least half-time) less tax-free scholarships and less the expenses used to figure an education credit. Room and board never counts for the AOTC, so it is usually the first thing to pay from the 529.
 
 ```drawing
+id: FIG-TCP-00042
 # Each college cost gets one tax break
 text: How to pay for each college cost. Pay the first $4,000 of tuition from other funds, which earns the full $2,500 credit. Pay the rest of the tuition from the 529 plan. Pay room and board from the 529 plan too, because it never counts for the credit.
 cards h=230
@@ -858,6 +862,7 @@ That gives employees a planning choice. Paying the premiums with after-tax dolla
 > **Example:** Panda Industries pays 60% of the premiums on its group disability plan, and employees pay 40% with after-tax dollars. Sam becomes disabled and receives \$40,000 of benefits in 2026. Sam includes 60%, or \$24,000, in income, and the other \$16,000 is tax-free.
 
 ```drawing
+id: FIG-TCP-00043
 # The benefits follow the premiums
 text: Two bars split in the same proportion. Panda Industries pays 60% of the premiums, and Sam pays 40% with after-tax dollars. So of Sam's $40,000 of benefits, 60%, or $24,000, is taxable, and 40%, or $16,000, is tax-free.
 stack max=100 Who pays the premiums
@@ -966,6 +971,7 @@ A common planning mistake is failing to update beneficiary designations after ma
 :::
 
 ```drawing
+id: FIG-TCP-00044
 # The form wins, whatever the will says
 text: Two papers side by side. The will leaves everything to the children. The 401(k) beneficiary form still names a former spouse, so the former spouse receives the account.
 [left 48]

@@ -22,6 +22,7 @@ Lenders, regulators, and grantors often care less about whether the financial st
 The key distinction is whether compliance is **incidental** or **principal**. In a compliance report issued in connection with a financial statement audit, compliance is incidental: the auditor relies on the evidence already gathered in the financial statement audit and plans no separate compliance procedures. In a compliance attestation engagement or a governmental compliance audit, compliance is a principal objective, and the CPA plans and performs procedures aimed directly at it.
 
 ```drawing
+id: FIG-AUD-00437
 # A by-product of the audit, or the purpose of the work
 text: Two kinds of work and what comes of them. For a compliance report in connection with a financial statement audit, compliance is incidental: the audit of the financial statements leads to the opinion on the statements, which is its purpose, and, as a by-product, to negative assurance on compliance. In a compliance attestation engagement or a governmental compliance audit, compliance is a principal objective: procedures aimed directly at compliance lead to a report on compliance, which is an opinion, or findings in agreed-upon procedures.
 slide: aud/15.7/callers/2
@@ -41,6 +42,7 @@ tree
 Two questions usually settle which setting it is. The first is whether a governmental audit requirement calls for a compliance audit. The second is whether the CPA audits the entity's financial statements and is asked only about terms that relate to accounting matters.
 
 ```drawing
+id: FIG-AUD-00438
 # Two questions usually settle it
 text: Two questions, in order. Does a governmental audit requirement call for a compliance audit? If so, it is a governmental compliance audit under GAAS, GAGAS, and the Uniform Guidance, with an opinion on each major program. Is it only about accounting terms, for a CPA who audits the statements? If so, it is a compliance report in connection with the financial statement audit, with negative assurance. If both answers are no, it is a compliance attestation engagement under the SSAEs, either an examination or agreed-upon procedures.
 slide: aud/15.7/pick
@@ -121,6 +123,7 @@ The violation also matters to the audit itself, because it can change what the f
 **Example:** Kodiak Corp.'s \$3,000,000 term loan requires net worth of at least \$5 million, and \$300,000 of principal is due within the next year. At December 31, Year 2, Kodiak's net worth is \$4.6 million, which makes the whole loan callable. If the bank has not waived the violation, Kodiak reports all \$3,000,000 as current. If, before the statements are issued, the bank waives its right to call the loan through March 31, Year 4, more than a year after the balance sheet date, only the \$300,000 due within the year is current. Either way, the compliance report describes the net worth violation.
 
 ```drawing
+id: FIG-AUD-00439
 # The waiver decides how much of Kodiak's loan is current
 text: Two bars of Kodiak Corp.'s $3,000,000 loan at December 31, Year 2, after it broke the net worth covenant. With no waiver, all $3,000,000 is current. With a waiver through March 31, Year 4, 15 months after the balance sheet date, only the $300,000 due within the year is current, and the other $2,700,000 is noncurrent.
 slide: aud/15.7/broken/2
@@ -155,6 +158,7 @@ A covenant violation affects both the financial statements and the compliance re
 When compliance is the principal objective, the engagement falls under the AICPA's **attestation standards (SSAEs)**. The practitioner may **examine** compliance with specified requirements (expressing an opinion), or perform **agreed-upon procedures** on compliance or on internal control over compliance (reporting factual findings with no opinion). A **review** of compliance or of internal control over compliance is **not permitted** under the SSAEs. A practitioner may also be engaged under the SSAEs to examine the effectiveness of internal control over compliance and express an opinion on those controls.
 
 ```drawing
+id: FIG-AUD-00440
 # Two ways to report on compliance, and one that is not allowed
 text: Three kinds of engagement on compliance with specified requirements under the AICPA's attestation standards. An examination ends in an opinion. Agreed-upon procedures end in a list of findings, with no opinion. A review is not permitted.
 slide: aud/15.7/agency/2
@@ -268,6 +272,7 @@ GAGAS adds much less to an agreed-upon procedures engagement on compliance. The 
 **Example:** Sloth Security's contract requires a GAGAS examination of its compliance with data security requirements. Sloth complied in all material respects, but the auditor finds a significant deficiency in how Sloth controls access to contract data, and two instances in which employees emailed unencrypted contract files, which are not material but warrant the board's attention. The examination report includes the significant deficiency; the two emails go to Sloth's officials in a separate written communication.
 
 ```drawing
+id: FIG-AUD-00441
 # Where Sloth Security's two problems go
 text: Two places for what the auditor found at Sloth Security. The significant deficiency in how it controls access to contract data goes in the examination report. The two unencrypted emails, which are not material but warrant the board's attention, go to Sloth's officials in a separate written communication.
 slide: aud/15.8/extra/3
@@ -334,6 +339,7 @@ Do not confuse this with the GAGAS report on compliance that accompanies every Y
 **Example:** Grizzly Foundation, a nonprofit, spends \$3 million of federal awards and has a single audit with two major programs. For a workforce training grant, the auditor issues an unmodified compliance opinion. For a research grant, Grizzly did not meet the cost-sharing (matching) requirement, producing \$180,000 of questioned costs that are material to that program. The auditor issues a **qualified opinion** on compliance for the research grant only. Each major program is evaluated on its own.
 
 ```drawing
+id: FIG-AUD-00442
 # Each major program gets its own opinion
 text: Grizzly Foundation's single audit has two major programs. The workforce training grant has no material noncompliance and gets an unmodified opinion on compliance. The research grant has $180,000 of questioned costs, which are material to it, and gets a qualified opinion.
 slide: aud/15.7/grants/4

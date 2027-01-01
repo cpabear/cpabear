@@ -16,6 +16,7 @@ Three features make adjusting entries easy to spot. They are recorded at period-
 Every adjustment is either an accrual or a deferral. **Accruals** record revenue or expense before cash changes hands. **Deferrals** adjust amounts for which cash changed hands first.
 
 ```drawing
+id: FIG-FAR-00016
 # Ask which came first, the work or the cash
 text: Two kinds of adjustment. When the work came first, as with wages not paid yet or a job not billed yet, it is an accrual. When the cash came first, as with insurance paid a year ahead or a subscription collected a year ahead, it is a deferral.
 slide: far/1.2/map/2
@@ -69,6 +70,7 @@ Dr. Interest expense[x]            900
 The rate on a note is an annual rate even when the note runs for less than a year, so always multiply by the fraction of the year. Count the months from the date the note was signed, or from the last interest payment, to the balance sheet date. The interest for the months after year-end belongs to the next period, even though it will be paid in the same check.
 
 ```drawing
+id: FIG-FAR-00017
 # Only two of the six months are in Year 1
 text: Panda's note runs from November 1 of Year 1 to April 30 of Year 2. The two months up to December 31 are Year 1's, with $900 of interest. The four months after it are Year 2's, with $1,800. All $2,700 is paid on April 30.
 slide: far/1.2/accrue/4
@@ -124,6 +126,7 @@ Dr. Unearned revenue[l]          9,000
 ```
 
 ```drawing
+id: FIG-FAR-00018
 # Three of the 12 months are earned
 text: The $36,000 that Cub Entertainment collected on October 1, as a bar. By December 31, $9,000 is earned, which is revenue, and $27,000 is still owed to the subscriber, which is a liability.
 slide: far/1.2/unearned/2
@@ -173,6 +176,7 @@ Dr. Depreciation expense[x]      6,750
 The van's carrying amount at December 31 is \$43,250 (\$50,000 - \$6,750). Like the other adjustments, the entry pairs one income statement account with one balance sheet account and involves no cash.
 
 ```drawing
+id: FIG-FAR-00019
 # Year 1 uses up $6,750 of the van's cost
 text: The van's $50,000 cost, as a bar. The first $6,750 is used up in Year 1 and is depreciation expense. The next $38,250 is used up in later years. The last $5,000 is the salvage value, which is never depreciated. The last two parts together are the carrying amount, $43,250.
 slide: far/1.2/equip/2
@@ -250,6 +254,7 @@ When you work an adjustment problem, start by asking whether cash or performance
 The direction of a deferral adjustment also depends on how the cash was first recorded. Some companies post a prepayment straight to expense, or a customer's advance straight to revenue, and adjust at year-end. The adjustment then runs the other way: it moves the part not yet used or earned back to the balance sheet. Had Bear Co. debited the \$24,000 to insurance expense on July 1, its December 31 entry would debit prepaid insurance and credit insurance expense for \$12,000. The adjusted balances are the same either way, but a missed adjustment now has the opposite effect: prepaid insurance is understated by \$12,000, and pretax income is understated by \$12,000.
 
 ```drawing
+id: FIG-FAR-00020
 # Either way, Year 1's insurance expense is $12,000
 text: Bear Co.'s Insurance Expense account, two ways. When the $24,000 went to prepaid insurance on July 1, the December 31 entry debits expense for $12,000. When the $24,000 went to expense on July 1, the December 31 entry credits expense for $12,000. Both accounts end with a debit balance of $12,000.
 slide: far/1.2/flip
@@ -308,6 +313,7 @@ Suppose Panda Industries forgets to accrue the \$12,000 of wages its employees e
 Say that Panda's net income should have been \$80,000 in Year 1 and \$90,000 in Year 2. The error reports \$92,000 and then \$78,000, and both pairs add up to \$170,000:
 
 ```drawing
+id: FIG-FAR-00021
 # One year is too high, and the next is too low
 text: Panda's net income, as it should be and with the missed accrual. Year 1 should be $80,000 and is reported as $92,000. Year 2 should be $90,000 and is reported as $78,000. The two years add up to $170,000 either way.
 slide: far/1.2/skip/4

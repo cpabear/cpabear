@@ -25,6 +25,7 @@ This chapter covers the key ideas in group audits, how a group audit is planned,
 **Example:** Throughout this chapter, we follow **Moon Bear Chocolate Inc.**, a nonissuer with group materiality of \$800,000 and group performance materiality of \$600,000. Suppose three of its operating units (its factory, its retail shops, and its Ecuador subsidiary) each overstate income by \$300,000. None of the three misstatements is material to the group on its own, yet together they come to \$900,000, which is material. Setting component performance materiality below \$600,000 for each tested component ensures the work is planned closely enough to catch misstatements before they add up across the group.
 
 ```drawing
+id: FIG-AUD-00217
 # Three small misstatements add up to a material one
 text: A bar in three equal parts, for a $300,000 misstatement at each of three units of Moon Bear Chocolate: the factory, the 40 shops, and Moon Bear Ecuador. Each part alone is far below group materiality of $800,000. Together they reach $900,000, past it. That is the aggregation risk that component performance materiality addresses.
 slide: aud/8.11/small
@@ -196,6 +197,7 @@ The shops bring in five times the revenue of Moon Bear Ecuador and get less atte
 [KPMG's report on Unilever for 2025](https://www.unilever.com/files/unilever-annual-report-and-accounts-2025.pdf), dated March 4, 2026, prints its scoping. KPMG divided the maker of Dove soap and Hellmann's mayonnaise into 584 components and did audit work at 42: 2 because of their size, 10 because of a particular risk, such as customer rebates or indirect tax in Brazil, and 30 more because of other risks. Component auditors worked on all 42. Materiality for the group was 500 million euros, and each component got a lower amount, from 5 million to 340 million euros. The group auditor visited component teams in countries such as India, the United States, and China and inspected their work papers. The audit followed the international standards used in the United Kingdom, not the AICPA's, though the international group audit standard takes the same risk-based approach as U.S. standards.
 
 ```drawing
+id: FIG-AUD-00218
 # Unilever's 584 components, and the 42 that got audit work
 text: 584 small squares, one for each component in KPMG's 2025 audit of Unilever, with 42 of them in green for the components where it did audit work. Of the 42, 2 were chosen for their size, 10 for a particular risk, and 30 for other risks.
 slide: aud/8.12/hook
@@ -304,6 +306,7 @@ The more the numbers are split across components, the lower the amount goes. A c
 The percentages are the firm's judgment, not a formula in the standards. The two component amounts total \$700,000, more than the \$600,000 for the group, and that is allowed. The shops' sales are tested as one population, so nothing is split up, and Honeycomb uses the group's \$600,000 for them.
 
 ```drawing
+id: FIG-AUD-00219
 # Component amounts are not slices of the group's
 text: A bar in two parts: component performance materiality of $450,000 for the factory and $250,000 for Moon Bear Ecuador, $700,000 in all. A mark at $600,000 shows group performance materiality. Each part is lower than $600,000, as AICPA auditing standards require, and together they go past it, which the standards allow.
 slide: aud/8.12/limit/2
@@ -363,6 +366,7 @@ Either way, the other firm must be independent and competent. Using a component 
 **Example:** In Moon Bear Chocolate's group audit, Honeycomb & Hollow uses a local firm in Ecuador as a **component auditor** to test Moon Bear Ecuador's inventory. That firm joins the engagement team: Honeycomb evaluates its competence and independence, sets component performance materiality (\$250,000), sends instructions, and reviews its working papers, and the group report does not mention the firm. Acorn Cartons, Moon Bear's 30% equity-method investee, is audited by a separate firm that issues its own unrestricted audit report. If all conditions are met and Honeycomb chooses to divide responsibility for Acorn Cartons, that firm is a **referred-to auditor**: it is not on the engagement team, and the group report refers to its audit and states the size of that portion.
 
 ```drawing
+id: FIG-AUD-00220
 # Two auditors in one group, Moon Bear Chocolate
 text: Moon Bear Chocolate's group audit under AICPA auditing standards. Moon Bear Ecuador is audited by a component auditor, which is on the engagement team, and the group report does not mention it. Acorn Cartons, the box maker, has its own auditor: if the group auditor chooses to make reference, that firm is a referred-to auditor, not on the team, and the group report refers to its audit.
 slide: aud/8.12/parts
@@ -673,6 +677,7 @@ Every component can be right and the group still wrong, because the consolidatio
 **Example:** Since May, Moon Bear Ecuador has sold beans to the factory at a price that includes a gross profit of 20%. On December 31, the factory still holds \$600,000 of them, unused. To the group, those beans have only moved from one of its warehouses to another, so the profit on them has not been earned: \$600,000 × 20% = \$120,000. Moon Bear's spreadsheet eliminates the sales between the two companies but not this profit, so the group's inventory and profit are both overstated by **\$120,000**. Each company's own books are right, so only a test of the consolidation finds it.
 
 ```drawing
+id: FIG-AUD-00221
 # To the group, the beans only moved
 text: Moon Bear Ecuador sold cocoa beans to the factory at a gross profit of 20%, and on December 31 the factory still holds $600,000 of them. The group has not sold them to anyone outside, so $120,000 of profit has not been earned and has to be eliminated.
 slide: aud/8.12/add
@@ -826,6 +831,7 @@ Concerns about competence depend on how serious they are. Serious concerns also 
 **Example:** When selecting a component auditor in Ecuador for Moon Bear Chocolate's newly acquired subsidiary, Honeycomb & Hollow evaluates two local firms. The first firm holds shares of Moon Bear Chocolate, which impairs its independence for the group audit, so Honeycomb cannot use its work or refer to its audit. The second firm is independent and capable but has never audited a cocoa-exporting business, a less serious concern that Honeycomb addresses by sending more detailed instructions and reviewing more of its working papers.
 
 ```drawing
+id: FIG-AUD-00222
 # Which component auditors can be used
 text: Two questions about a component auditor under AICPA auditing standards. If it is not independent, the group auditor cannot use its work or refer to its audit, as with the first local firm in Ecuador that holds shares of Moon Bear Chocolate. If it is independent but there are serious concerns about its competence, the group auditor cannot use its work either. Less serious concerns, such as those about the second firm, which has never audited a cocoa exporter, call for more involvement.
 slide: aud/8.11/check
@@ -900,6 +906,7 @@ That is more than twice the component's performance materiality, and it changes 
 | Group materiality | \$800,000 | \$800,000 |
 
 ```drawing
+id: FIG-AUD-00223
 # The same group, with the first count and with the new one
 text: Two bars on one scale, with a mark at group materiality of $800,000. With the first count, the misstatements are $160,000 at the factory and $120,000 in the consolidation, $280,000 in all, far below the mark. With the new count, $540,000 of missing beans is added, and the total of $820,000 passes it.
 slide: aud/8.12/add/4

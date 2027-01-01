@@ -28,6 +28,7 @@ The distinction matters in the evaluation. A factual misstatement is certain. A 
 For a judgmental misstatement in an estimate, the auditor often develops a **range** of reasonable amounts rather than a single figure. If management's estimate falls inside the range, the auditor does not treat it as misstated, although it still watches for a pattern of possible bias across estimates. If the estimate falls outside the range, the misstatement is the difference between management's estimate and the **nearest end** of the range, since any amount within the range would be reasonable. In the warranty example, if the evidence supported a range of \$350,000 to \$420,000, the judgmental misstatement would be \$350,000 - \$200,000 = \$150,000.
 
 ```drawing
+id: FIG-AUD-00338
 # Bear's warranty is $150,000 below the nearest end of the range
 text: A line of amounts. Bear Co. recorded a warranty liability of $200,000. The auditor's range of reasonable amounts goes from $350,000 to $420,000. The misstatement is the distance from $200,000 to the nearest end, $350,000, which is $150,000.
 slide: aud/12.5/kinds/3
@@ -76,6 +77,7 @@ When the auditor's evidence supports a range of reasonable amounts and managemen
 The auditor accumulates every misstatement identified during the audit except those that are **clearly trivial**: amounts so small that they would be inconsequential individually or in the aggregate, judged by size, nature, or circumstances. Firms commonly set the clearly trivial threshold at a small percentage of materiality, often 5% or less. "Clearly trivial" is a much lower bar than "not material." A misstatement that is not clearly trivial must be accumulated and evaluated even if it looks immaterial on its own.
 
 ```drawing
+id: FIG-AUD-00339
 # "Clearly trivial" is a much lower bar than "not material"
 text: Two bars on one scale. Materiality is $500,000. A clearly trivial threshold of 5% of it is $25,000. The auditor leaves out only what is smaller than that.
 slide: aud/12.5/keep/2
@@ -189,6 +191,7 @@ That prior-period carryover can be measured in two ways:
 Suppose that Panda Industries' warranty liability is \$60,000 too low at the end of the year, and that \$45,000 of it was already missing a year ago. Under the **rollover** method, only \$15,000 went wrong in this year's income; under the **iron curtain** method, the year-end balance sheet is wrong by all \$60,000. In Staff Accounting Bulletin 108, the SEC's staff requires public companies to apply a **dual approach** (looking at both methods): if a misstatement is material under **either** the rollover method or the iron curtain method, it is material, so that a small error cannot build up year after year into a large balance sheet misstatement that nobody corrects. Many audit firms apply the same dual approach to nonissuers.
 
 ```drawing
+id: FIG-AUD-00340
 # One prior-period error, measured two ways
 text: Two bars for Panda's warranty liability. Under the rollover method, this year's income is wrong by the $15,000 that is new. Under the iron curtain method, the year-end balance sheet is wrong by $60,000, which is $45,000 from last year and $15,000 from this year.
 slide: aud/12.5/last/2
@@ -285,6 +288,7 @@ A misstatement below materiality can still be material because of its nature or 
 Fannie Mae shows the second factor in the table. According to an [SEC complaint](https://www.sec.gov/files/litigation/complaints/2006/comp19710.pdf), its own systems said at the end of 1998 that it needed \$439 million more of expense. It recorded \$240 million and left out \$199 million, or 4.3% of its earnings before taxes. With that left out, the SEC said, earnings per share were just high enough for the top bonus. Fannie Mae [settled in 2006](https://www.sec.gov/news/press/2006/2006-80.htm) without admitting or denying the allegations.
 
 ```drawing
+id: FIG-AUD-00341
 # Fannie Mae's earnings just reached the top bonus
 text: A line of earnings per share for 1998. Any bonus needed $3.13, and the top bonus needed $3.23. Fannie Mae reported $3.2309. With the whole expense, the SEC said, it would have been $3.10, too low for any bonus.
 slide: aud/12.5/hook/4
@@ -370,6 +374,7 @@ That judgment can go either way. A classification misstatement may be immaterial
 **Example.** Materiality for Grizzly Industries is \$400,000. Grizzly reported a \$600,000 long-term note receivable in other noncurrent assets rather than in long-term investments, two lines of \$8 million and \$12 million. The amount exceeds materiality, but it is small relative to both lines and changes no subtotal, income, or key ratio, so the auditor can conclude it is immaterial. Grizzly also reported \$250,000 of debt due within a year as long-term. That amount is below materiality, but Grizzly's loan agreement requires a current ratio of at least 1.5. With current assets of \$3,800,000 and reported current liabilities of \$2,500,000, Grizzly shows a ratio of 1.52; with the debt classified correctly, current liabilities are \$2,750,000 and the ratio falls to 1.38, a covenant violation. That misstatement is material.
 
 ```drawing
+id: FIG-AUD-00342
 # One debt on the wrong line hides a broken covenant
 text: A line of current ratios. Grizzly's loan agreement requires at least 1.5. The ratio as reported is 1.52. With the $250,000 of debt moved to current liabilities, it is 1.38, below the limit.
 slide: aud/12.6/ratio/2
@@ -474,6 +479,7 @@ Certain findings are **indicators of a material weakness**: fraud of any size by
 The size that counts is what could get through, not what the auditor found. Suppose that the employee pays \$2,500,000 of bills in a year, that materiality is \$250,000, and that the auditor's sample turns up one error of \$2,000. The error is small, but every payment goes through the same person, so the amount exposed is ten times materiality:
 
 ```drawing
+id: FIG-AUD-00343
 # The error is small, and what could get through is not
 text: A bar for the $2,500,000 of bills that one employee at Sloth Security pays in a year, all of it exposed. Materiality, $250,000, is a tenth of the way along the bar. Above it, the $2,000 error that the auditor found is almost too small to see.
 slide: aud/12.7/could
@@ -493,6 +499,7 @@ svg h=410
 **Example.** Polar Inc. occasionally fails to get a second signature on purchase orders over \$10,000, but a supervisor reviews every purchase on a monthly report and would catch an unauthorized order. The compensating review makes a material misstatement unlikely, so this is a **deficiency**, and at most a significant deficiency.
 
 ```drawing
+id: FIG-AUD-00344
 # A material weakness needs both: likely enough, and large enough
 text: A grid with how likely a misstatement is from left to right, and how large it could be from bottom to top. The upper right corner, more than remote and material, is a material weakness, and Sloth Security's one-person payments are in it. Polar's missing signatures are on the remote side, because a supervisor reviews every purchase.
 slide: aud/12.7/two/3
@@ -550,6 +557,7 @@ The definitions of a significant deficiency and a material weakness both speak o
 **Example.** In the audit of Panda Industries, the auditor finds two deficiencies over the allowance for credit losses, a material estimate. The aging report used to estimate the allowance is not reconciled to the receivables ledger, and the controller's review of the estimate does not compare the loss rates with Panda's recent write-offs. Each alone leaves only part of the estimate unchecked, and the auditor judges each to be a deficiency. Together they leave both the data and the assumptions behind the allowance unchecked, with nothing to catch an error in either. The auditor concludes that the combination creates a reasonable possibility of a material misstatement of the allowance, so it is a material weakness, communicated in writing to those charged with governance and to management.
 
 ```drawing
+id: FIG-AUD-00345
 # Two deficiencies at Panda add up to a material weakness
 text: Two deficiencies over Panda's allowance for credit losses. The aging report is not reconciled to the ledger, and nobody compares the loss rates with recent write-offs. Each is a deficiency by itself. Together they are a material weakness, because nothing would catch an error in the data or in the assumptions.
 slide: aud/12.7/combine/2

@@ -176,6 +176,7 @@ Only the **General Fund** reports a **positive** unassigned fund balance. Anothe
 :::
 
 ```drawing
+id: FIG-BAR-00224
 # Only the General Fund has money unassigned
 text: The five classifications of fund balance in two kinds of funds. The General Fund can report a positive amount in all five: nonspendable, restricted, committed, assigned, and unassigned. Other governmental funds can report a positive amount in the first four, and unassigned only as a deficit.
 svg h=250
@@ -241,6 +242,7 @@ When an expenditure qualifies for more than one classification, which resources 
 A government may adopt a different policy, for example spending unassigned before assigned. If an exam question states a policy, follow it; if it does not, assume restricted first and then the GASB 54 default. Either way, the policy is disclosed in the notes.
 
 ```drawing
+id: FIG-BAR-00225
 # The most constrained money is spent first
 text: The usual order of spending. Restricted money goes first, by most governments' own policy. Then come committed, assigned, and unassigned money, which is the default order when a government has no policy.
 svg h=368
@@ -357,6 +359,7 @@ Many governments keep a "rainy day" amount for emergencies or revenue shortfalls
 The last row is the one candidates miss. A stabilization amount that is only informally earmarked, or whose conditions for use are routine, is **not** assigned. It stays in unassigned fund balance. GASB 54 gives an example of a routine condition: an arrangement that lets the government use the money to offset an anticipated revenue shortfall does not qualify as committed, even if the governing body created it by ordinance, because budget shortfalls can be expected to occur routinely. By contrast, a specific condition that is not expected to recur routinely, such as a declared emergency, can support a commitment.
 
 ```drawing
+id: FIG-BAR-00226
 # A rainy day fund is never assigned
 text: Three rainy day amounts. One required by a constitution, enabling legislation, or an outside party is restricted. One set by formal action for a declared emergency, which is not expected to be routine, is committed. One set aside informally, or for a routine revenue shortfall, stays unassigned.
 cards h=220
@@ -519,6 +522,7 @@ Cr. Fund Balance (Unassigned)[e] 135,000
 If supplies had risen instead, the entry would debit unassigned and credit nonspendable for the increase. Like every reclassification, these entries leave total fund balance unchanged.
 
 ```drawing
+id: FIG-BAR-00227
 # The money already spent goes back to unassigned
 text: Panda Township's General Fund at the end of Year 2. Before the entry, it holds $75,000 as nonspendable for supplies and $300,000 as committed to a playground. Supplies have fallen to $60,000, and $120,000 of the playground money is spent, which leaves $180,000. The entry moves the other $135,000 to unassigned. Total fund balance does not change.
 stack max=375000 Before the entry
@@ -581,6 +585,7 @@ The rainy day amount does not meet the GASB 54 criteria for restricted or commit
 A good method for any fund balance question: start with the total, pull out the nonspendable amounts first, classify the spendable amounts by the source and strength of each constraint, and let unassigned be the residual.
 
 ```drawing
+id: FIG-BAR-00228
 # Unassigned is what the other four leave
 text: Panda Township's General Fund balance of $4,200,000 at June 30, 20X5. Nonspendable is $125,000, restricted $880,000, committed $1,000,000, and assigned $350,000. The rest, $1,845,000, is unassigned, and it includes the $400,000 that the board calls a rainy day amount.
 slide: bar/14.7/layers

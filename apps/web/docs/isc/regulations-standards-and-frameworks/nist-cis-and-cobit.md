@@ -68,6 +68,7 @@ The functions are meant to operate at the same time and continuously, not in seq
 CSF 2.0 also gathered improvement into one place. Identify now includes an **Improvement** Category: improvements to the organization's cybersecurity risk management processes, procedures, and activities are identified across all six Functions, from evaluations, from security tests and exercises, and from lessons learned after incidents. CSF 1.1 had listed improvements separately under Respond and under Recover.
 
 ```drawing
+id: FIG-ISC-00087
 # Govern informs the other five Functions
 text: The six Functions of the NIST CSF 2.0 Core as a wheel. Govern is at the center, where it sets strategy, policy, and oversight, with a line to each of the other five: Identify, Protect, Detect, Respond, and Recover. Those five run at the same time, not in sequence.
 svg h=620
@@ -193,6 +194,7 @@ The Tier table above sums up each Tier in a phrase. CSF 2.0 describes each one m
 For example, Polar Inc.'s IT staff pass threat news to other departments in occasional emails, and Polar knows its cloud host could expose it to attack, but no contract says what the host must do. On these two lines Polar is at Tier 2. Once it writes security requirements into its supplier contracts, has a risk council review its key suppliers, and sends threat reports to every department on a regular schedule, it reaches Tier 3.
 
 ```drawing
+id: FIG-ISC-00088
 # Written requirements take Polar to Tier 3
 text: The four Tiers of the NIST CSF as rising columns: Partial, Risk Informed, Repeatable, and Adaptive. Polar Inc. is at Tier 2, where threat news is shared informally and no contract says what its cloud host must do. Written security requirements for suppliers, a risk council, and regular reports would take it to Tier 3. Tier 4 uses real-time information.
 svg h=434
@@ -281,6 +283,7 @@ CSF 2.0 sets out five steps for creating and using an Organizational Profile:
 Because cybersecurity risk management never ends, an organization repeats the steps as needed. For example, Bear Co. scopes a Profile to its online store, gathers the store's policies and business impact analysis, and documents its current and target outcomes. The comparison shows that customer data is backed up but restores have never been tested, so the action plan assigns quarterly restore tests to the IT manager, with a deadline. Once the tests are running, Bear updates its Current Profile, and the next gap analysis starts from there.
 
 ```drawing
+id: FIG-ISC-00089
 # The gap between two Profiles is the action plan
 text: Two outcomes in the Profiles of Bear Co.'s online store. Customer data is backed up in both the Current Profile and the Target Profile. Restores are tested in the Target Profile but not in the Current one, so the action plan closes that gap with quarterly restore tests.
 svg h=300
@@ -389,6 +392,7 @@ The Core has five functions:
 Protect-P covers the security safeguards that protect privacy. For detecting, responding to, and recovering from cybersecurity-related privacy events, the Privacy Framework points organizations to the CSF's Detect, Respond, and Recover functions, which is one reason the two frameworks are designed to be used together.
 
 ```drawing
+id: FIG-ISC-00090
 # A breach of personal data is both kinds of risk
 text: Two overlapping shapes. On one side is privacy risk: data used exactly as designed can still harm people. On the other is cybersecurity risk: threats to systems and data. Where they overlap is a breach of personal data, a cybersecurity-related privacy event.
 svg h=380
@@ -667,6 +671,7 @@ The safeguards are grouped into three **Implementation Groups (IGs)** so an orga
 Each group builds on the one before it, so think of IG1 as essential hygiene, IG2 as intermediate, and IG3 as advanced.
 
 ```drawing
+id: FIG-ISC-00091
 # Each Implementation Group contains the one before
 text: The three Implementation Groups of the CIS Controls, one inside the other. IG1 is essential cyber hygiene, the minimum that every organization should do. IG2 holds IG1 and adds safeguards for organizations with more sensitive data. IG3 holds both and adds advanced safeguards for organizations whose data is subject to regulatory oversight.
 svg h=300
@@ -1001,6 +1006,7 @@ Stakeholder needs, such as "grow without breaking the law," are too broad to tel
 Enterprise goals are also one of the 11 design factors, so the cascade is one way an enterprise tailors its governance system. For example, Bear Co.'s shareholders and regulators need it to comply with a growing body of privacy and financial reporting rules, so its board makes compliance with external laws and regulations a top enterprise goal. That goal cascades to the alignment goal of I&T compliance and support for business compliance with external laws and regulations, which leads Bear to emphasize objectives such as MEA03, Managed Compliance With External Requirements.
 
 ```drawing
+id: FIG-ISC-00092
 # One need cascades down to one objective
 text: COBIT's goals cascade for Bear Co. in four steps. The stakeholders need the company to follow privacy and financial reporting rules. That becomes an enterprise goal, compliance with external laws and regulations, then an alignment goal, technology that supports that compliance, and last an objective to emphasize, MEA03, Managed Compliance With External Requirements.
 svg h=500

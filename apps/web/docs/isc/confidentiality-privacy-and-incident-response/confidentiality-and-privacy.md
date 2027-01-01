@@ -32,6 +32,7 @@ This chapter begins with encryption, the main technical tool for keeping data co
 With asymmetric encryption, the direction matters. To send someone a confidential message, encrypt it with the **recipient's public key**, so only the recipient's private key can open it. To sign a message, the sender uses the **sender's private key**, and anyone can verify the signature with the sender's public key.
 
 ```drawing
+id: FIG-ISC-00112
 # Lock with their public key, sign with your private one
 text: Two uses of a key pair. To keep a message secret, the sender locks it with the recipient's public key, and only the recipient's private key opens it. To sign a message, the sender uses the sender's own private key, and anyone can check the signature with the sender's public key.
 svg h=562
@@ -254,6 +255,7 @@ Keys are rotated on a schedule so that each key protects a limited amount of dat
 Privacy depends on confidentiality, since personal data that leaks has obviously been mishandled. But privacy goes further. It also covers notice, consent, limits on use, and individuals' rights to see and correct their data, none of which encryption addresses. And much confidential information, such as a proprietary formula, has nothing to do with privacy at all.
 
 ```drawing
+id: FIG-ISC-00113
 # Confidentiality and privacy overlap on personal data
 text: Two overlapping circles. Confidentiality protects anything sensitive, such as merger plans. Privacy covers how information about people is used, with notice and consent. Personal data is in both circles: it must not leak, and it may be used only as promised.
 svg h=500
@@ -319,6 +321,7 @@ Each stage of the development life cycle has its own job:
 **Example:** **Polar Inc.** is building a new payroll application. Developers and testers never see real employee Social Security numbers: the security team supplies test data in which every number has been replaced with a token, so the application's logic can be tested without exposing actual values.
 
 ```drawing
+id: FIG-ISC-00114
 # Polar's testers never see a real number
 text: How Polar Inc. tests its new payroll application. The payroll data holds employees' real Social Security numbers. The security team replaces each number with a random token, and the real value stays in a secured vault. Developers and testers get test data that holds only the tokens.
 cards h=220
@@ -409,6 +412,7 @@ DLP tools work in three steps. They **inspect content** for patterns such as car
 DLP is only as good as its rules. It can protect only the kinds of data it has been configured to recognize, so its rules must track the organization's data classification scheme and be updated as new kinds of sensitive data appear.
 
 ```drawing
+id: FIG-ISC-00115
 # Three steps stop 500 numbers at the door
 text: How Illini Security's DLP tool stops an email. It inspects the content and finds 500 Social Security numbers in a spreadsheet. It considers the context: the email goes to a personal address. It enforces the policy by blocking the email and alerting the security team.
 svg h=470
@@ -543,6 +547,7 @@ $$\text{Value of a control} = \text{ALE before} - \text{ALE after} - \text{Annua
 The inputs are estimates, often rough ones, and a control can lower the SLE as well as the ARO, as encryption does when it removes notification costs. The method's value is that it states the cost of a control and the risk it removes in the same units.
 
 ```drawing
+id: FIG-ISC-00116
 # Bear's controls are worth $70,000 a year
 text: The loss Bear Co. expects each year from a breach of its customer database. Without the controls, it is $200,000. With them, Bear still expects to lose $80,000 and pays $50,000 for the controls, so $70,000 a year is saved.
 stack max=200000 Without the controls
@@ -661,6 +666,7 @@ Legal counsel issues the hold, describing the matter, the records it covers, and
 **Example:** **Bear Co.**'s schedule calls for deleting client files 90 days after an engagement ends. When a former client sues Bear, its general counsel places a hold on that client's files. The deletion job skips them, and every other client's files are deleted on schedule.
 
 ```drawing
+id: FIG-ISC-00117
 # A legal hold keeps one client's files, not all
 text: What happens to Bear Co.'s client files after an engagement ends. Every other client's files are kept for 90 days and then deleted. The files of the client who sued pass the 90 days and stay under a legal hold until counsel releases it.
 stack max=100 Every other client's files

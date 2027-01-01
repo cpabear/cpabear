@@ -75,6 +75,7 @@ It also names the documentation that keeps the process accountable:
 These records are also the auditor's evidence, and the direction of a test matters. Ticketing records show the changes someone asked for; version control history and the production system's own change logs show the changes that were actually made. Selecting tickets and tracing each one to production shows whether ticketed changes were approved and tested, but it can never find a change that skipped the ticketing system. To find those, start from the system's record of changes and trace each one back to an approved ticket.
 
 ```drawing
+id: FIG-ISC-00021
 # Only the system's own log shows the missing ticket
 text: Five changes in the system's own log, which lists every change that was made, each traced to an approved ticket. Four lead to a ticket, and one leads to none. A test that starts from the tickets, which list the changes that were asked for, could never find that one.
 slide: isc/3.2/back
@@ -168,6 +169,7 @@ A controlled process keeps changes in **separate environments** until they are r
 | **Production** | The live system the business uses | End users and authorized operations staff; developers should have **no direct access** |
 
 ```mermaid
+%% FIG-ISC-00022
 graph LR
     A["Development"] -->|"Code complete"| B["Staging"]
     B -->|"Tested and<br/>approved"| C["Production"]
@@ -277,6 +279,7 @@ UAT is measured against **acceptance criteria**: the conditions a change must me
 **Example:** Grizzly Inc. asks for a change so that its billing system gives a 2% discount only on invoices paid within 10 days. When the request is approved, the billing manager writes the acceptance criteria in the ticket: an invoice paid on day 10 gets the discount, an invoice paid on day 11 does not, and the discount posts to the sales discounts account. After the QA team's system tests pass, the billing staff run those cases in staging, and the billing manager records the acceptance in the ticket.
 
 ```drawing
+id: FIG-ISC-00023
 # The people who asked for the change test it last
 text: The four levels of testing in order, with who runs each. Developers run unit tests on their own code. The quality assurance (QA) team runs integration and system testing. The users who asked for the change run acceptance testing, the last step, because only they can say whether it does what the business needs.
 slide: isc/3.1/strip
@@ -346,6 +349,7 @@ When an organization replaces a system, it must decide how to move from the old 
 **Example:** **Kingfisher Industries** is replacing its legacy accounting system with a new ERP platform. Because the financial statements depend on it, management runs the two systems in **parallel** for three months, comparing outputs, before retiring the old system.
 
 ```drawing
+id: FIG-ISC-00024
 # Four ways to move from the old system to the new
 text: The old system in gray and the new one in green, over time. Direct: the old system stops and the new one starts at once. Parallel: the new system starts while the old one still runs, and the old one stops later. Pilot: one location changes over first, and the others later. Phased: the modules change over one at a time.
 svg h=556
@@ -590,6 +594,7 @@ A **standard change** is a low-risk change that is made often, follows a documen
 Pre-authorization changes the auditor's question. A standard change with no individual approval is not an exception if its type is in the approved catalog and its documented procedure was followed. It is an exception if the change did not qualify, such as a change to the three-way match tolerance logged as "standard" to avoid review. When testing, the auditor inspects the approval of the catalog itself, then checks each sampled standard change against it.
 
 ```drawing
+id: FIG-ISC-00025
 # Approval comes once, each time, or afterward
 text: When three kinds of change are approved, with a badge for an approval and a rocket for a change that goes live. A standard change needs one approval of its type, in advance, and then each instance goes live without its own. A normal change is approved each time before it goes live. An emergency change goes live first, and its formal approval follows within a set period, such as the next business day.
 svg h=510
@@ -663,6 +668,7 @@ The blueprint asks you to test controls over how these parameters are **selected
 **Example:** **Bear Co.**'s ERP system is supposed to block payment of any invoice that differs from its purchase order by more than 2%. The auditor finds the tolerance set at 20%, changed six months ago by an administrator with no change ticket. The control over configuration parameters failed, and every payment since then went through a much weaker match than management intended.
 
 ```drawing
+id: FIG-ISC-00026
 # One setting went from 2% to 20% with no ticket
 text: The difference from the purchase order that Bear Co.'s ERP system lets through before it blocks a payment. The approved limit is 2%. Six months ago an administrator changed the setting to 20% with no change ticket, and it has stayed there until today.
 slide: isc/3.5/dots
@@ -780,6 +786,7 @@ The control objectives do not change, but the controls move into the pipeline:
 **Example:** **Illini Security** runs automated unit and integration tests on every commit and deploys automatically when they pass. That design can be acceptable. The deficiency the auditor finds is that developers can merge their own code into the main branch without anyone else's review, so no independent person authorizes any change before it reaches production.
 
 ```drawing
+id: FIG-ISC-00027
 # Every test passed, but nobody else saw the code
 text: Illini Security's pipeline in four steps. A developer writes the code, then merges it into the main branch with no review by anyone else, which is the deficiency. Automated tests run on every commit, and the change is deployed to production automatically when they pass. So no independent person authorizes any change before it is live.
 slide: isc/3.4/gates

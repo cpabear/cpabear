@@ -23,6 +23,7 @@ AICPA interim review standards (under the SASs) apply only when the reviewer is 
 For issuers, the SEC requires the interim financial statements in each Form 10-Q to be reviewed by an independent accountant under PCAOB standards before they are filed.
 
 ```drawing
+id: FIG-AUD-00395
 # Who the company is, and who reviews it, decide the standard
 text: Two questions. Is the company an issuer? If so, the review follows PCAOB interim review standards. Does the reviewer audit its annual statements? If not, the review follows the SSARSs of the AICPA. If so, it follows AICPA auditing standards (GAAS).
 slide: aud/1.2/rev/5
@@ -134,6 +135,7 @@ The core procedures are:
 Delta Air Lines gives a real quarter to compare. From July through September 2026, its revenue rose 21% over the same quarter of 2025, but its operating income fell 14% (we worked them out from its [Form 10-Q](https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm)). The biggest jump in its costs was fuel, from \$2.6 billion to \$4.4 billion, and a reviewer would ask about that. The filing includes the auditor's review report, dated nine days after the quarter ended. Its conclusion has the usual words: "we are not aware of any material modifications that should be made."
 
 ```drawing
+id: FIG-AUD-00396
 # Delta sold more, and kept less of it
 text: Stacked columns of Delta's revenue for July through September, in billions of dollars. In 2025, revenue of 16.7 was 15.0 of operating expense and 1.7 of operating income. In 2026, revenue of 20.2 was 18.7 of operating expense and 1.5 of operating income.
 slide: aud/14.3/public
@@ -192,6 +194,7 @@ When the auditor becomes aware of information that leads it to believe the inter
 **Example.** Panda Industries' accounts receivable grew 60% in the second quarter while sales rose 5%. The controller explains that customers are paying more slowly because of a regional slowdown. But the auditor knows from the annual audit that Panda's largest customers are national retailers who pay on time, and the aging shows that most of the growth is in balances less than 30 days old. The explanation does not fit, so the auditor makes further inquiries and reads the sales contracts signed in June. They contain bill-and-hold terms under which the goods remain in Panda's warehouse, and the auditor evaluates whether the related revenue was recognized too early.
 
 ```drawing
+id: FIG-AUD-00397
 # The controller's answer does not fit
 text: Panda's sales rose 5% in the second quarter, and its receivables grew 60%. The controller says that customers are paying more slowly. But the auditor knows that the largest customers pay on time, and most of the growth is in balances less than 30 days old.
 slide: aud/1.2/rev/2
@@ -341,6 +344,7 @@ The second point matters because a misstatement from an earlier quarter does not
 **Example.** In reviewing Bear Co.'s second quarter, the auditor finds that \$70,000 of June utilities were not accrued. It also learns that a \$90,000 invoice for legal work done in the first quarter was never recorded. Together they understate liabilities at June 30, and expenses for the six months, by \$160,000. Neither amount is material to the interim information alone, but together they are. If Bear will not record them, the auditor modifies the review report, as for any other material departure from the framework.
 
 ```drawing
+id: FIG-AUD-00398
 # Two small errors add up to a material one
 text: A bar of the liabilities that Bear Co. left out at June 30, $160,000 in all. It is $70,000 of June utilities and a $90,000 legal invoice from the first quarter. Neither is material alone, but together they are.
 slide: aud/14.3/change/2
@@ -375,6 +379,7 @@ A review is not modified for a scope limitation the way an audit opinion is. If 
 With the rule for a departure from the framework, that makes two questions about the report:
 
 ```drawing
+id: FIG-AUD-00399
 # Two questions decide the review report
 text: Two questions. Can the auditor complete the review? If not, there is no review report. Is the interim information free of a material departure? If not, the conclusion has an exception for it. If both answers are yes, the conclusion is unmodified: the auditor is not aware of any material modifications.
 slide: aud/14.3/change/3
@@ -413,6 +418,7 @@ For a nonissuer, AICPA auditing standards require a **separate section** with th
 The section states the doubt plainly, without conditional wording such as "if the company cannot refinance." When management's plans have alleviated the doubt, so the notes disclose the conditions but need not state that substantial doubt exists, the auditor may include a separate section but does not have to.
 
 ```drawing
+id: FIG-AUD-00400
 # When does a nonissuer's review report need a going concern section?
 text: Three questions under AICPA auditing standards, when there is doubt about a going concern. Do the notes disclose it adequately? If not, the conclusion has an exception. Did last year's report have the section, and does the doubt remain? If so, the section is required. Must the notes state the doubt, and do they? If so, the section is required. Otherwise, it is optional.
 slide: aud/14.3/doubt/2
@@ -440,6 +446,7 @@ The review and the annual audit feed each other. The auditor's knowledge from th
 **Example:** During the second-quarter review of Honey Entertainment, the auditor learns that the company changed how it recognizes revenue on season-ticket packages and did not disclose the change. After discussing it with management, the auditor plans additional year-end procedures for revenue, including testing the new policy and evaluating whether it is an acceptable change in accounting principle.
 
 ```drawing
+id: FIG-AUD-00401
 # What Honey's second quarter does to the audit
 text: A timeline of Honey Entertainment's year. The auditor reviews the first, second, and third quarters after each one ends, and audits the whole year after it ends. The second review finds a new revenue policy, so the audit has more procedures for revenue.
 slide: aud/14.3/year

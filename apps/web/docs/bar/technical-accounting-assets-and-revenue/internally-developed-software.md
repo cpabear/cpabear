@@ -45,6 +45,7 @@ The dividing line comes from the scope of ASC 985-20. Software in a hosting arra
 The difference matters because the two models start capitalizing at different points. Suppose Polar Inc. builds an online payroll service that its customers cannot download. Once the preliminary project stage is complete and management commits to funding a project it judges probable of completion, Polar capitalizes its coding and testing costs, including those incurred before the software would have reached technological feasibility. Under ASC 985-20, those early costs would have been research and development expense.
 
 ```drawing
+id: FIG-BAR-00097
 # A hosted service usually counts as internal use
 text: Whether software that a customer uses over the internet counts as software to be sold. The customer must have the right to take the software at any time without a significant penalty, and must be able to run it on its own hardware or have an unrelated party host it. If either answer is no, the internal-use rules apply, as for Polar Inc.'s online payroll service.
 stairs
@@ -86,6 +87,7 @@ Software used to provide a service that the customer cannot take possession of i
 An internal-use project moves through three stages, and the stage in which a cost is incurred decides whether it is expensed or capitalized. The logic is simple: until management has chosen a path and committed money to it, the project is still an idea, so its costs are expensed. Once the company is actually building the software, the costs create an asset. Once the software is running, the remaining costs keep it running and are expensed.
 
 ```mermaid
+%% FIG-BAR-00098
 graph LR
     A["Preliminary project<br/>Expense"] --> B["Application development<br/>Capitalize"]
     B --> C["Post-implementation<br/>Expense"]
@@ -230,6 +232,7 @@ Cr. Cash[a] 820,000
 ```
 
 ```drawing
+id: FIG-BAR-00099
 # Only the middle stage builds the asset
 text: The $820,000 that Bear Co. spends on its ERP system, by stage. The $50,000 of the preliminary project stage is expense. The $680,000 of the application development stage is capitalized. The $90,000 after the system is in use, for training and maintenance, is expense.
 timeline 0..12
@@ -476,6 +479,7 @@ Technological feasibility is established when the company has completed either:
 Capitalization then continues until the product is **available for general release** to customers. Costs after general release are expensed, and amortization of the capitalized amount begins.
 
 ```mermaid
+%% FIG-BAR-00100
 graph LR
     A["Before technological<br/>feasibility<br/>Expense as R&D"] --> B["Feasibility to<br/>general release<br/>Capitalize"]
     B --> C["After general<br/>release<br/>Amortize"]
@@ -613,6 +617,7 @@ Cr. Cash[a] 715,000
 ```
 
 ```drawing
+id: FIG-BAR-00101
 # A third of the cost of Bear's tax software is an asset
 text: The $715,000 that Bear Co. spends on its tax software. The $400,000 before the working model is research and development expense. The $240,000 between the working model and general release is capitalized. After release, $25,000 of copies goes to inventory, and $50,000 of customer support is expense.
 stack max=715000 Bear Co.'s tax software: $715,000
@@ -656,6 +661,7 @@ Cr. Accumulated Amortization (Software)[ca] 96,000
 ```
 
 ```drawing
+id: FIG-BAR-00102
 # The revenue-based amount wins in both years
 text: Two ways to amortize Bear Co.'s tax software. In Year 1 the revenue-based amount is $96,000 and the straight-line amount $60,000. In Year 2 they are $72,000 and $48,000. Bear records the greater one each year, so $96,000 and then $72,000.
 columns h=340 $
@@ -726,6 +732,7 @@ Cr. Capitalized Software Costs[a] 70,000
 ```
 
 ```drawing
+id: FIG-BAR-00103
 # The software is carried at what it can still earn
 text: Polar Inc.'s software product. The revenue still expected is $200,000, which is $90,000 of remaining costs and $110,000 of net realizable value. The unamortized cost is $180,000, so $110,000 stays on the balance sheet and $70,000 is written off.
 stack max=200000 Revenue still expected: $200,000

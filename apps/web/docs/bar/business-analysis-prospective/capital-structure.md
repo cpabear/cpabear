@@ -214,6 +214,7 @@ $$
 Grizzly must earn at least **8.7%** on new investments of similar risk to create value for its shareholders. WACC is the discount rate used in the net present value analysis covered in [Investment Alternatives](investment-alternatives.md).
 
 ```drawing
+id: FIG-BAR-00057
 # Half of Grizzly's capital is its costliest kind
 text: Grizzly Industries' $10,000,000 of capital at market value. Debt is $4,000,000 and costs 5.0% after tax. Preferred stock is $1,000,000 and costs 7.0%. Common equity is $5,000,000 and costs 12.0%. Weighted together, they cost 8.7%.
 slide: bar/5.1/stack
@@ -255,6 +256,7 @@ The schedule of WACC at each level of new financing is the **marginal cost of ca
 **Example (Polar Inc.):** Polar Inc. targets 40% debt and 60% common equity. Its after-tax cost of debt is 4.5%, and its cost of retained earnings is 9.0% and of new common stock 9.26%, as computed above. It expects \$1,800,000 of retained earnings this year. Up to the break point of \$1,800,000 ÷ 0.60 = \$3,000,000, WACC is 0.40 × 4.5% + 0.60 × 9.0% = 7.20%. Beyond it, WACC is 0.40 × 4.5% + 0.60 × 9.26% = 7.36%. If Polar plans to raise \$5,000,000, the last \$2,000,000 costs 7.36%.
 
 ```drawing
+id: FIG-BAR-00058
 # Past $3,000,000, new capital costs more
 text: Polar Inc.'s cost of capital as it raises more. Up to $3,000,000, while retained earnings last, it is 7.20%. Beyond that, new shares take their place, and it is 7.36%.
 chart h=440 left=130 x=0..5 y=7..7.4:0.2 % xt="0 $0, 1 $1, 2 $2, 3 $3, 4 $4, 5 $5"
@@ -315,6 +317,7 @@ A common way to set a project's rate is the **pure-play method**. Find companies
 **Example (Bear Co.):** Bear Co.'s beta of 1.2 gives it a cost of equity of 11.4%, as computed above. With an after-tax cost of debt of 4.5% and 30% debt, its WACC is 0.30 × 4.5% + 0.70 × 11.4% = 9.33%. Bear is considering a project in a new line of business whose pure-play companies have betas of 1.6 and capital structures like Bear's. With a 3% risk-free rate and a 7% market risk premium, the new line's cost of equity is 3% + 1.6 × 7% = 14.2%, and the project's rate is 0.30 × 4.5% + 0.70 × 14.2% = 11.29%. A project in the new line expected to return 10.5% clears Bear's 9.33% WACC but not its own 11.29% hurdle, so Bear should reject it.
 
 ```drawing
+id: FIG-BAR-00059
 # The project beats Bear's rate, but not its own
 text: Bear Co.'s project in a riskier line of business. It is expected to return 10.5%. That is more than Bear's own cost of capital of 9.33%, but less than the 11.29% that the project's risk calls for, so Bear should reject it.
 columns h=380 %
@@ -381,6 +384,7 @@ $$
 A DTL of 4.0x means a 1% increase in sales produces roughly a 4% increase in EPS. Leverage works in both directions, so a 10% drop in sales would cut EPS by roughly 40%.
 
 ```drawing
+id: FIG-BAR-00060
 # A 10% change in sales moves EPS by 40%
 text: Leverage at Cub Entertainment. A 10% change in sales changes EBIT by 30%, which is operating leverage of 3.0 times. That changes EPS by 40%, which is financial leverage of 1.33 times. The two together are 4.0 times, and they work in both directions.
 columns h=380 %
@@ -633,6 +637,7 @@ Above \$720,000 of EBIT, debt gives higher EPS. Below it, equity does. Managemen
 If the company already has debt, subtract its interest on both sides of the equation, because it is paid under either plan. Only the new debt's interest belongs to the debt plan alone.
 
 ```drawing
+id: FIG-BAR-00061
 # Above $720,000 of EBIT, borrowing gives higher EPS
 text: Sloth Security's earnings per share under two ways to raise $2,000,000. With 100,000 new shares, EPS rises slowly from zero. With debt, it starts only once EBIT covers the $120,000 of interest, but it rises faster. The two are equal at $720,000 of EBIT. At the expected $800,000, debt gives $1.02 and stock gives $1.00.
 chart h=520 left=120 x=0..1000 y=0..1.5:0.5 $ xt="0 $0, 120 $120, 720 $720"
@@ -737,6 +742,7 @@ The Modigliani-Miller (M&M) propositions are the theoretical starting point for 
 Real companies do not borrow without limit, and the **trade-off theory** explains why. The tax benefit of debt must be weighed against the rising expected costs of **financial distress**: bankruptcy costs, conflicts between lenders and owners, and lost flexibility. The optimal structure is where the marginal benefit of the tax shield equals the marginal cost of distress. The exam tests this intuition, not M&M calculations.
 
 ```drawing
+id: FIG-BAR-00062
 # Some debt lowers the cost of capital, too much raises it
 text: The cost of capital as a company borrows more. At first it falls, because interest saves tax. Past a certain point the costs of financial distress outweigh the savings, and it rises. The best capital structure is at the lowest point of the curve.
 svg h=440

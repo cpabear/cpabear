@@ -60,6 +60,7 @@ ASC 730 expenses R&D as incurred, and only a few related costs reach the balance
 The **alternative future use** test is the most heavily tested idea in ASC 730. An item bought for R&D has an alternative future use if the entity can use it in other R&D projects or in its regular operations. If it can, the item is capitalized, and only the depreciation or amortization for the period is R&D expense. If it cannot (for example, equipment built for one experiment), its **full cost** is R&D expense when acquired, even if the equipment will physically last for years.
 
 ```mermaid
+%% FIG-BAR-00121
 graph TD
     A["Item acquired for R&D"] --> B{"Alternative<br/>future use?"}
     B -->|Yes| C["Capitalize the asset"]
@@ -73,6 +74,7 @@ graph TD
 The same test applies to materials and supplies (consumed materials are expensed) and to intangibles purchased from others, such as a patent or license bought for use in R&D.
 
 ```drawing
+id: FIG-BAR-00122
 # Another use keeps the cost on the balance sheet
 text: Three things bought for research and development. Equipment built for one experiment has no alternative future use, so its whole cost is expense now. Equipment that can be used in other projects or in regular operations is an asset, and its depreciation is the expense. A license bought from others that has another use is an asset too, and its amortization is the expense.
 cards h=220
@@ -308,6 +310,7 @@ Cr. Accumulated Depreciation (Equipment)[ca] 60,000
 The two pieces of equipment show why the alternative future use test matters: the single-use equipment adds \$250,000 to R&D expense this year, while the multi-use equipment adds only \$60,000.
 
 ```drawing
+id: FIG-BAR-00123
 # The costlier machine adds less expense this year
 text: Two pieces of equipment that Bear Co. buys in Year 1. The $250,000 of equipment for one project is all research and development expense. Of the $300,000 of equipment with other uses, $60,000 is expense for the year, as depreciation, and $240,000 is still an asset at year-end.
 stack max=300000 For one project: $250,000
@@ -457,6 +460,7 @@ Cr. Obligation Under R&D Funding Arrangement[l] 500,000
 ```
 
 ```drawing
+id: FIG-BAR-00124
 # A related funder turns the money into a loan
 text: Bear Co. receives $500,000 for a new adhesive from a partnership that its chief executive controls. The agreement asks for repayment only if the adhesive succeeds, but because of the relationship Bear is presumed to repay in any case, so it records a liability.
 svg h=330
@@ -569,6 +573,7 @@ Cr. Cash[a] 1,200,000
 ```
 
 ```drawing
+id: FIG-BAR-00125
 # The same drug project, an asset or an expense
 text: Polar Inc. acquires a $1,200,000 drug project in two ways. When it buys the whole company for $8,000,000, the project is an asset, beside $5,300,000 of other net assets and $1,500,000 of goodwill. When it buys the drug rights alone for $1,200,000, the whole cost is research and development expense at once.
 stack max=8000000 The whole company: $8,000,000
@@ -664,6 +669,7 @@ Cr. Cash[a] 3,000,000
 ```
 
 ```drawing
+id: FIG-BAR-00126
 # Each asset costs 120% of its fair value
 text: The assets that Polar Inc. buys together for $3,000,000, at their fair values and at the cost each receives. The equipment has a fair value of $750,000 and receives $900,000. The patent, at $500,000, receives $600,000. The research project, at $1,250,000, receives $1,500,000, which is expense at once. The fair values come to $2,500,000.
 columns h=360 $

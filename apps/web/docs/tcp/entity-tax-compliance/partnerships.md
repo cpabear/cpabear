@@ -141,6 +141,7 @@ When a partner lends money to the partnership, the partnership has a liability t
 > | **Increase in outside basis** | **\$200,000** | **\$140,000** |
 
 ```drawing
+id: FIG-TCP-00071
 # Each loan counts for whoever bears its risk
 text: Which partner's outside basis each of Grizzly's three loans raises. The recourse bank loan adds all $100,000 to Jamie, the general partner. The nonrecourse mortgage of $200,000 adds $100,000 to each partner. The loan from Sarah adds all $40,000 to Sarah.
 cards h=220
@@ -208,6 +209,7 @@ A partnership cannot simply pick its tax year. It must use the first of these th
 A partnership can use a different year only if it shows a business purpose (such as a natural business year, where at least 25% of gross receipts fall in the last 2 months) or makes a **§444 election**. A §444 election allows a year with no more than 3 months of deferral, and the partnership must make a required payment that roughly offsets the deferral benefit.
 
 ```drawing
+id: FIG-TCP-00072
 # The first year that fits is the partnership's tax year
 text: Three steps to a partnership's required tax year, in order. If partners who own more than 50% share a tax year, it uses that year. If not, and all partners who own 5% or more share a tax year, it uses that one. If neither fits, it uses the year with the least total deferral of income.
 stairs
@@ -460,6 +462,7 @@ The partnership recognizes no gain or loss. If the partner's remaining outside b
 > **Example:** Sarah's outside basis in Grizzly Partners LP is \$50,000. The partnership distributes \$20,000 cash and equipment with an inside basis of \$40,000 (FMV \$55,000). The cash reduces her basis to \$30,000. Her basis in the equipment is the lesser of \$40,000 or \$30,000, so it is **\$30,000**, and her outside basis falls to **zero**. She recognizes no gain.
 
 ```drawing
+id: FIG-TCP-00073
 # Cash uses up basis first, and the equipment takes the rest
 text: Sarah's $50,000 of outside basis and the equipment, on one scale. The $20,000 of cash uses basis first, which leaves $30,000 for the equipment. Grizzly's own basis in the equipment is $40,000, so $30,000 of it carries over to Sarah and $10,000 is lost.
 stack max=50000 Sarah's outside basis: $50,000
@@ -547,6 +550,7 @@ A liquidating distribution ends the partner's entire interest, so the partner's 
 > **Example:** Alex's outside basis in Kodiak Partners is \$100,000. In liquidation of his interest, he receives \$30,000 cash and land with an inside basis of \$60,000 (FMV \$90,000). The cash leaves \$70,000 of basis, all of which goes to the land, so Alex's basis in the land is **\$70,000** and he recognizes no gain or loss. If Alex had instead received \$30,000 cash and inventory with an inside basis of \$40,000, he could not step the inventory up. He would take a \$40,000 basis in the inventory and recognize a **\$30,000 capital loss** (\$100,000 - \$30,000 - \$40,000).
 
 ```drawing
+id: FIG-TCP-00074
 # Land can take all the basis left, but inventory cannot
 text: Where Alex's $100,000 of outside basis goes when his interest is liquidated. With $30,000 of cash and land, the land takes the other $70,000, and there is no gain or loss. With $30,000 of cash and inventory, the inventory takes only its old basis of $40,000, and the last $30,000 is a capital loss.
 stack max=100000 He receives cash and land
@@ -757,6 +761,7 @@ $$\text{Gain or loss} = \text{Amount realized} - \text{Outside basis}$$
 The amount realized includes cash, the FMV of any property received, and the seller's share of partnership liabilities, because the seller is relieved of them. The gain is capital, except that **§751** treats the part attributable to the partnership's "hot assets" (unrealized receivables, including depreciation recapture, and inventory) as **ordinary income**.
 
 ```drawing
+id: FIG-TCP-00075
 # Hot assets turn part of the gain into ordinary income
 text: Two bars of the same length for a partner who sells an interest. What the seller receives is the price and relief from a share of the partnership's debts. Of that, the part up to the outside basis is not taxed. The gain above it has two parts: the seller's share of the gain in hot assets is ordinary income, and the rest is capital gain.
 stack max=100 What the seller receives
@@ -802,6 +807,7 @@ With a §754 election in effect (or when the adjustment is mandatory), the buyer
 > Pat pays Sam \$90,000 (25% × \$360,000). Sam's outside basis is \$70,000, so Sam has \$20,000 of gain: **\$5,000 ordinary** under §751 (his share of the inventory gain) and **\$15,000 capital**. Kodiak has a §754 election, so Pat's §743(b) adjustment is \$90,000 - \$70,000 (25% of inside basis) = **\$20,000**, allocated \$5,000 to the inventory and \$15,000 to the land. When Kodiak later sells the inventory for \$100,000, Pat's \$5,000 share of the gain is offset by the \$5,000 adjustment, so Pat is not taxed on appreciation he paid for. A negative adjustment works the same way in reverse.
 
 ```drawing
+id: FIG-TCP-00076
 # The election raises Pat's share to the price he paid
 text: Pat's share of the basis of Kodiak's assets. A quarter of the partnership's inside basis is $70,000. The Section 743(b) adjustment adds $5,000 for inventory and $15,000 for land, which brings his share to $90,000, the price that he paid Sam.
 bridge h=380 $

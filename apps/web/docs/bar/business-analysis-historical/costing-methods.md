@@ -24,6 +24,7 @@ A manufacturer's costs fall into two groups. **Product costs** are the costs of 
 Product costs move through three inventory accounts on their way to cost of goods sold:
 
 ```mermaid
+%% FIG-BAR-00019
 flowchart TB
   RM[Raw Materials] -->|direct<br/>materials| WIP[Work in Process]
   LAB[Factory labor] -->|direct<br/>labor| WIP
@@ -105,6 +106,7 @@ Not every dollar paid to the people who build the products is direct labor. When
 Suppose a Bear Co. furniture maker paid \$20 an hour works 50 hours in a week, 10 of them overtime at time and a half, and spends 2 of the 50 hours waiting for a late delivery of walnut. Her pay is (50 × \$20) + (10 × \$10) = \$1,100. Direct labor is the 48 hours spent on jobs at the regular rate, \$960. Manufacturing overhead gets the other \$140: the \$100 premium and \$40 for the 2 idle hours. Had the overtime been worked to finish one customer's rush order, the \$100 premium would have gone to that order's job instead.
 
 ```drawing
+id: FIG-BAR-00020
 # $140 of a week's pay belongs to every job
 text: A Bear Co. furniture maker's pay for the week is $1,100. The 48 hours worked on jobs, at $20 an hour, are $960 of direct labor. The other $140 is manufacturing overhead, shared by all the jobs: the $100 overtime premium and $40 for 2 idle hours.
 stack max=1100 A furniture maker's week: $1,100
@@ -380,6 +382,7 @@ Cr. Manufacturing Overhead[clr] 20,000
 Closing the whole balance to cost of goods sold raises it to \$1,335,000. Prorating raises it to \$1,330,000 and leaves \$5,000 in inventory, to be expensed when those jobs are sold. The \$20,000 is about 3% of applied overhead, which most companies would treat as immaterial and close to cost of goods sold.
 
 ```drawing
+id: FIG-BAR-00021
 # Prorating leaves $5,000 of the cost in inventory
 text: Two ways to close Bear Co.'s $20,000 of underapplied overhead. If it is immaterial, all $20,000 goes to cost of goods sold. If it is material, it is prorated: $15,000 goes to cost of goods sold and $5,000 to inventory, which is $2,000 to work in process and $3,000 to finished goods.
 stack max=20000 Immaterial
@@ -514,6 +517,7 @@ Kodiak Corp.'s plant has two service departments. Maintenance costs \$100,000 an
 Under the step-down method, Maintenance sends \$20,000 (1,000 of its 5,000 hours) to Personnel, \$60,000 to Machining, and \$20,000 to Assembly. Personnel then allocates \$80,000, its own \$60,000 plus the \$20,000 it received, to Machining and Assembly alone, 20/50 and 30/50, or \$32,000 and \$48,000. Either way, all \$160,000 reaches the two production departments; the methods differ only in how it is split.
 
 ```drawing
+id: FIG-BAR-00022
 # Under step-down, Maintenance serves Personnel first
 text: Kodiak Corp.'s step-down allocation. Maintenance's $100,000 goes out first: $20,000 to Personnel, $60,000 to Machining, and $20,000 to Assembly. Personnel then has $80,000, its own $60,000 and the $20,000, and sends $32,000 to Machining and $48,000 to Assembly. Machining ends with $92,000 and Assembly with $68,000.
 svg h=440
@@ -829,6 +833,7 @@ The cost per equivalent unit follows. Weighted average's \$14.80 blends May's lo
 Finally, the assignment. FIFO values ending WIP entirely at June's costs, \$30,000, and sends the cheaper May costs out with the beginning gallons, so transferred-out cost is \$251,100. Weighted average uses the blended rate for both, so ending WIP is \$500 lower (\$29,500) and transferred-out cost \$500 higher (\$251,600). Total cost is \$281,100 either way. When input prices are stable or beginning WIP is small, the two methods give nearly the same answer. They diverge when costs change from period to period and beginning inventory is large.
 
 ```drawing
+id: FIG-BAR-00023
 # FIFO counts only the work done in June
 text: The conversion work on three groups of gallons in Polar Inc.'s Mixing Department. The 3,000 gallons on hand at the start had 1,200 equivalent units done in May and 1,800 in June. The 14,000 gallons started and finished had all their work done in June. The 4,000 gallons still in process had 1,000 equivalent units done in June and the rest left to do. FIFO counts June's 16,800. Weighted average adds May's 1,200, for 18,000.
 stack max=100 On hand at the start: 3,000 gallons
@@ -952,6 +957,7 @@ A **by-product** has a small sales value compared with the main products. Under 
 Joint costs are sunk by the time the products split off, so they play no part in deciding whether to sell a product at split-off or process it further. Process it further only if the added revenue exceeds the separable costs.
 
 ```drawing
+id: FIG-BAR-00024
 # By gallons, skim milk costs more than it sells for
 text: Polar Inc.'s skim milk sells for $30,000. Allocated by net realizable value, its share of the joint cost is $15,000. Allocated by gallons, it is $48,000, more than the milk sells for.
 columns h=380 $

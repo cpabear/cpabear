@@ -251,6 +251,7 @@ Read across a row to see what one event did to each component: the stock issue a
 The Year 2 rows of the retained earnings column, read down, have net income going in and dividends coming out:
 
 ```drawing
+id: FIG-FAR-00084
 # Retained earnings, from one year-end to the next
 text: Bear Co.'s retained earnings of $1,621,000 at the end of Year 1, plus net income of $591,000, less dividends of $246,000, comes to $1,966,000 at the end of Year 2.
 slide: far/1.3/income/2
@@ -500,6 +501,7 @@ The statements are built from one set of accounts, so they have to agree with ea
 **Flows from one statement to the next.** Net income from the income statement is the first line of the statement of comprehensive income, the net income row of the retained earnings column, and the first line of operating activities. OCI goes to the AOCI column. The ending balances in the statement of changes in equity are the equity lines on the balance sheet, and the ending cash on the statement of cash flows is the cash on the balance sheet.
 
 ```drawing
+id: FIG-FAR-00085
 # Bear's numbers show up on more than one statement
 text: Five statements for Bear Co. in Year 2, with arrows from one to the next. Net income of $591,000 goes from the income statement to the statement of comprehensive income and the statement of cash flows. Net income and other comprehensive income of $1,500 go on to the statement of changes in equity. Its ending equity of $3,157,500 goes to the balance sheet, where it includes retained earnings of $1,966,000 and accumulated other comprehensive income of $16,500. Ending cash of $636,000 goes from the statement of cash flows to the balance sheet.
 slide: far/1.3/income
@@ -584,6 +586,7 @@ The AFS securities sold had a carrying amount of \$110,000, their fair value at 
 **Working capital in the indirect method.** Each change in a current operating asset or liability on the balance sheet appears in operating activities: accounts receivable, net, rose \$74,000 (from \$575,000 to \$649,000), so \$74,000 of sales were not yet collected and are subtracted; accounts payable rose \$60,000, so \$60,000 of purchases had not been paid and the increase is added. The same changes, run the other way, give the direct method's figures. For example, Bear collected \$5,890,000 from customers: the \$600,000 of gross receivables at the start of the year, plus sales of \$6,000,000, less \$30,000 written off, less the \$680,000 still owed at year-end.
 
 ```drawing
+id: FIG-FAR-00086
 # The account shows what Bear collected
 text: A T account of Bear Co.'s accounts receivable before the allowance. It starts at $600,000, goes up by sales of $6,000,000, and goes down by $30,000 written off and $5,890,000 collected, to end at $680,000.
 slide: far/2.11/accounts/2

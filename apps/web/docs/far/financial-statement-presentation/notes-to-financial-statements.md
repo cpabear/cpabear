@@ -51,6 +51,7 @@ A typical excerpt:
 The amounts behind these policies go in later notes, such as the inventory and property notes in the next section:
 
 ```drawing
+id: FIG-FAR-00077
 # Note 1 says how, and a later note says how much
 text: Two groups. Note 1 gives the methods: inventory by FIFO, at the lower of cost and net realizable value, and property by the straight-line method over 5 to 30 years. Notes 3 and 4 give the amounts: finished goods of $195,000 and depreciation expense of $155,000.
 slide: far/2.17/inventory/3
@@ -186,6 +187,7 @@ The debt note describes each significant borrowing (its interest rate, maturity,
 Suppose that Polar's truck lease calls for \$100,000 of payments over the next five years, and that its lease liability is \$87,000:
 
 ```drawing
+id: FIG-FAR-00078
 # The lease payments add up to more than the liability
 text: A bar of Polar Co.'s $100,000 of undiscounted lease payments. The lease liability on the balance sheet is $87,000 of it, and the other $13,000 is interest still to be recognized.
 slide: far/2.15/accts/4
@@ -378,6 +380,7 @@ The income tax note explains the gap between the statutory rate and the company'
 CVS Health adopted these rules for 2025. Its [Form 10-K](https://s206.q4cdn.com/752775519/files/doc_financials/2025/q4/2025-Form-10-K.pdf) shows \$2,166 million of income taxes paid as one line in the statement of cash flows. The income tax note splits the same \$2,166 million by who received it:
 
 ```drawing
+id: FIG-FAR-00079
 # Where CVS Health's income taxes went in 2025
 text: A bar of the $2,166 million of income taxes that CVS Health paid in 2025, net of refunds: $1,583 million federal, $457 million state, and $126 million foreign.
 slide: far/2.15/tax/2
@@ -536,6 +539,7 @@ Besides disaggregating revenue into categories, which the [revenue recognition](
 On January 1, Year 1, Bear Co. signs a four-year contract to service a customer's equipment for \$400,000, a single performance obligation satisfied evenly over time, and collects \$150,000 at signing. At December 31, Year 1, Bear has recognized \$100,000 of revenue and reports a \$50,000 contract liability. Its remaining performance obligation is \$300,000 (\$400,000 - \$100,000), of which \$100,000 is expected to be recognized within one year. The \$300,000 includes the \$50,000 already collected.
 
 ```drawing
+id: FIG-FAR-00080
 # What is still to be earned, and what is already paid
 text: Two bars of the $400,000 contract at the end of Year 1. By what is earned, $100,000 is Year 1's revenue and $300,000 is the remaining performance obligation. By what is paid, $100,000 is paid and earned, $50,000 is paid but not earned, which is the contract liability, and $250,000 is not paid yet.
 stack max=400000 The contract, by what is earned
@@ -635,6 +639,7 @@ GAAP also settles the likelihood test for two common situations. It is always co
 Panda Industries has 2,000 employees. Union contracts cover 1,200 of them, and the contract covering 500 of those expires eight months after year-end. Panda discloses that 60% of its labor force (1,200 ÷ 2,000) is covered by collective bargaining agreements and that 25% (500 ÷ 2,000) is covered by an agreement expiring within one year.
 
 ```drawing
+id: FIG-FAR-00081
 # The 25% is part of the 60%
 text: A bar of Panda Industries' 2,000 employees. For 500 of them, or 25%, a union contract ends within a year. For 700, or 35%, a union contract runs longer. The two together are the 60% covered by union contracts. The other 800, or 40%, have no union contract.
 slide: far/2.15/risk/4
@@ -670,6 +675,7 @@ The most serious uncertainty is whether the entity can keep operating at all. Un
 Say that a company issues its Year 1 statements on March 15, Year 2. It looks ahead to March 15, Year 3, not only to December 31, Year 2:
 
 ```drawing
+id: FIG-FAR-00082
 # The year starts on the day of issue
 text: A timeline. The balance sheet date is December 31, Year 1. The statements are issued on March 15, Year 2, and the year that management evaluates runs from then to March 15, Year 3.
 timeline pad=0 6..30
@@ -784,6 +790,7 @@ Bear Co.'s [selected notes](./sample-financial-statements.md#selected-notes), in
 A gap between a note and a statement usually has a reason, and the reason says which one to correct. Suppose that Bruin Co.'s balance sheet shows inventories of \$400,000, but its inventory note adds up to \$380,000. The note shows why: finished goods were written down by \$20,000 to net realizable value, and nobody recorded the write-down.
 
 ```drawing
+id: FIG-FAR-00083
 # The note has a write-down that the balance sheet missed
 text: Two documents side by side. The balance sheet shows inventories of $400,000. The note lists raw materials of $90,000, work in process of $110,000, and finished goods at cost of $200,000, less a write-down of $20,000, for a total of $380,000.
 slide: far/2.15/check/3

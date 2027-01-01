@@ -35,6 +35,7 @@ Ownership can be combined. If Bear Co. owns 60% of Den Builders Inc. and Cub Sup
 An **includible corporation** is any corporation except those listed in §1504(b): tax-exempt organizations, life insurance companies (unless the group elects to include them), **foreign corporations**, RICs and REITs, DISCs, and **S corporations**. A wholly owned foreign subsidiary therefore stays outside the group, although its earnings may still reach the parent through the CFC rules in [C Corporations](./c-corporations.md#controlled-foreign-corporations).
 
 ```drawing
+id: FIG-TCP-00052
 # Den Builders is in, because the members' shares add up
 text: Who owns Den Builders Inc. Bear Co. owns 60% and Cub Supply, another member of the group, owns 25%. Together the members own 85%, which passes the 80% mark. Outsiders own the other 15%.
 stack max=100 Who owns Den Builders
@@ -221,6 +222,7 @@ Leaving has three further consequences:
 A corporation that joins brings its own NOLs with it, but the group's use of those losses is limited (see [Losses Brought Into the Group](#losses-brought-into-the-group-srly-and-382) below).
 
 ```drawing
+id: FIG-TCP-00053
 # The day a member leaves splits its year in two
 text: A member's year when it leaves the group. From January 1 through the end of the day it leaves, its income goes on the group's return, and deferred intercompany items come due. From the next day on, it files its own return. It cannot rejoin the group's return until the 61st month after that tax year, unless the IRS waives the rule.
 timeline 0..12 pad=100
@@ -276,6 +278,7 @@ Splitting a member's year at the day it joins or leaves normally means closing i
 > **Example:** Cub Supply leaves the Bear Co. group at the end of the day on June 30, 2026, and keeps the calendar year, and the parties make the ratable election. Cub Supply's ordinary income for 2026 is \$365,000, or \$1,000 a day. The group's return includes its first 181 days, \$181,000, and Cub Supply's separate return the other 184 days, \$184,000, whatever its actual results were in each part of the year. Cub Supply also sold equipment at a \$50,000 §1231 gain on March 1. That gain is an extraordinary item, so all of it goes on the group's return.
 
 ```drawing
+id: FIG-TCP-00054
 # Income is spread over the days, but the gain is not
 text: Cub Supply leaves the Bear Co. group at the end of June 30, 2026. Its $365,000 of ordinary income is spread over the year at $1,000 a day, so $181,000, for 181 days, goes on the group's return and $184,000, for 184 days, goes on its own. Its $50,000 gain of March 1 is never spread: all of it goes on the group's return.
 stack max=365000 Ordinary income, at $1,000 a day
@@ -376,6 +379,7 @@ The regulations build **consolidated taxable income (CTI)** in layers. Think of 
 If you studied consolidated financial statements for FAR, steps 1 and 2 will look familiar: the intercompany profit in ending inventory and on land is eliminated in much the same way (see [Consolidated Financial Statements](../../far/special-topics-and-transactions/consolidated-financial-statements.md#intercompany-land-and-depreciable-assets)). The tax rules differ in three ways. The threshold is 80% of vote and value rather than control. There is no noncontrolling interest: a subsidiary that is 85% owned is included in full. And the tax rules defer an intercompany gain by changing when the selling member reports it, not by restating the buyer's basis.
 
 ```drawing
+id: FIG-TCP-00055
 # The limits come last, on the group's totals
 text: Four steps to the tax on a consolidated return. First, each member's income is computed by itself. Second, dealings inside the group come out. Third, the charitable, dividend, and loss limits are applied once, to the group's totals. Fourth, the result is taxed at 21%.
 svg h=380
@@ -517,6 +521,7 @@ The CNOL belongs to the group, but it is also **attributed to the members** that
 > **Example:** In 2025, Panda Industries has \$100,000 of income and its subsidiary Panda Retail has a \$500,000 loss, so the Panda group has a **\$400,000** CNOL. Panda Retail is the only member with a loss, so the whole CNOL is attributed to it. In 2026, the group's CTI before the NOL deduction is \$300,000. The deduction is limited to 80% × \$300,000 = **\$240,000**, so CTI is \$60,000 and the tax is \$12,600. The remaining **\$160,000** carries forward to 2027. If Panda Industries sold Panda Retail's stock, Panda Retail would take whatever part of the \$160,000 the group had not used in the year of the sale.
 
 ```drawing
+id: FIG-TCP-00056
 # A $400,000 loss still leaves $60,000 to tax
 text: The Panda group's $400,000 loss of 2025 and its $300,000 of income in 2026, on one scale. The loss may cover 80% of the income, or $240,000, so $60,000 is taxed. The other $160,000 of the loss carries forward to 2027.
 stack max=400000 The loss of 2025: $400,000
@@ -580,6 +585,7 @@ When a group buys 80% or more of a loss corporation at once, the purchase is bot
 > In 2026, the Grizzly group's CTI before the NOL deduction is \$900,000, of which Sun Bear Sporting's items contribute \$100,000. The SRLY limit is 80% × \$100,000 = **\$80,000**. The group's own 80% limit (\$720,000) is not the constraint. The group deducts \$80,000 of Sun Bear Sporting's NOL, so CTI is \$820,000 and the tax is \$172,200. The other **\$220,000** carries forward, still usable only against future income from Sun Bear Sporting.
 
 ```drawing
+id: FIG-TCP-00057
 # Only its own income can use the loss it brought
 text: Sun Bear Sporting's $100,000 of income in the Grizzly group in 2026 and its $300,000 loss of 2024, on one scale. The group may deduct the old loss only up to 80% of Sun Bear Sporting's own income, or $80,000. The other $20,000 of its income is taxed, and $220,000 of the loss carries forward.
 stack max=300000 What it earns in the group: $100,000

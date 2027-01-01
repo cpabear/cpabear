@@ -31,6 +31,7 @@ Under ASC 250, most changes in principle are applied **retrospectively**: the pr
 Trex, which makes decking out of recycled wood and plastic, made a voluntary change like that. In the fourth quarter of 2025, it switched its inventory from LIFO to FIFO and [applied the new method to the earlier years](https://www.sec.gov/Archives/edgar/data/1069878/000119312526066985/trex-ex99_1.htm) that it presents, so its net income for 2024 went from \$226.4 million to \$238.4 million. [Its auditor wrote a letter](https://www.sec.gov/Archives/edgar/data/1069878/000119312526068732/trex-ex18_1.htm) that calls FIFO preferable in the company's circumstances. It also says: "There are no authoritative criteria for determining a 'preferable' inventory method based on the particular circumstances." The auditor's report has a paragraph about the change.
 
 ```drawing
+id: FIG-AUD-00381
 # Trex's net income for 2024 has two answers
 text: Two columns for Trex's net income for 2024, in millions. As first reported, with LIFO, it was $226.4 million. With FIFO, it is $238.4 million.
 slide: aud/14.1/hook/3
@@ -107,6 +108,7 @@ ASC 250 treats a change from an accounting principle that is not generally accep
 A reclassification, such as moving a line item from operating expenses to cost of sales in both years, generally is not a consistency matter, because both periods are presented on the same basis after the change. The auditor evaluates whether the reclassification and its disclosure are appropriate. If the "reclassification" is really the correction of a misstatement or a change in principle, it is treated as such.
 
 ```drawing
+id: FIG-AUD-00382
 # Which changes does the report have to mention?
 text: Two groups of changes. If the effect is material, the auditor's report has a paragraph about a change in principle, a corrected misstatement, and a change in depreciation method. It usually has none about a new estimate, such as a longer useful life, or about a line that moves in both years.
 slide: aud/14.1/kinds
@@ -137,6 +139,7 @@ How long the paragraph stays depends on how the change was applied. For a change
 Suppose that Grizzly presents three years of statements and makes its change in Year 3:
 
 ```drawing
+id: FIG-AUD-00383
 # How long the paragraph about new depreciation stays
 text: Three reports, each with three years of Grizzly Industries' statements. The report for Year 3 presents two years with the old method and one with the new, so it has the paragraph. The report for Year 4 presents one year with the old method and two with the new, so it still has it. The report for Year 5 presents three years with the new method, so it has none.
 slide: aud/14.1/para/3
@@ -236,6 +239,7 @@ When the prior year was audited by a different firm, the predecessor's report ma
 T-Mobile's annual report for 2023 is an example. The company had changed auditors in 2022, and [the filing](https://www.sec.gov/Archives/edgar/data/1283699/000128369924000008/tmus-20231231.htm) presents three years of income, so it has two auditors' reports. Its new auditor's covers 2022 and 2023. The one from the auditor before it covers 2021 only and keeps its original date. Each firm answers only for the years that it audited. T-Mobile is an issuer, so it had to file its predecessor's report.
 
 ```drawing
+id: FIG-AUD-00384
 # Two auditors in one annual report
 text: A timeline of the three years in T-Mobile's 2023 annual report, with who audited each. The predecessor audited 2021, and its report is dated February 11, 2022. The successor audited 2022 and 2023, and its report is dated February 2, 2024.
 slide: aud/14.1/other
@@ -304,6 +308,7 @@ When a predecessor audited the prior period and its report is not reissued, the 
 Sometimes the successor's work turns up evidence that the statements the predecessor reported on are wrong. Under AICPA auditing standards, if the successor becomes aware of information that leads it to believe the prior-period statements may require revision, it asks management to inform the predecessor and to arrange for the three parties to discuss the information and try to resolve the matter. The successor also gives the predecessor any information the predecessor may need to decide whether its report can still be relied on. If management refuses to inform the predecessor, or the successor is not satisfied with how the matter is resolved, the successor evaluates the implications for the current audit and whether to withdraw from the engagement, and it may consult legal counsel.
 
 ```drawing
+id: FIG-AUD-00385
 # When the successor thinks the prior period is wrong
 text: Two questions, in order. Will management tell the predecessor? If not, the successor evaluates the effect on its audit and whether to withdraw. Is the matter resolved, after management, the predecessor, and the successor talk? If not, the same. If both are yes, the prior period is revised if it needs to be.
 slide: aud/14.1/before/2
@@ -387,6 +392,7 @@ In the first year a firm audits an entity, the auditor must obtain sufficient ap
 Inventory shows why the results can be in doubt while the ending balance sheet is not. In a new firm's first audit of Polar Inc., which makes winter coats, the auditor observes the count of closing inventory, \$450,000. Nobody can support the opening inventory of \$300,000. If that amount is wrong, cost of sales is wrong by the same amount, and so is income before taxes. The closing inventory on the balance sheet is not affected.
 
 ```drawing
+id: FIG-AUD-00386
 # Opening inventory goes into cost of sales
 text: A running total for Polar Inc., in its first audit by a new firm. Opening inventory of $300,000, plus $1,050,000 of coats made, less closing inventory of $450,000, is cost of sales of $900,000.
 slide: aud/14.1/begins

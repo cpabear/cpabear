@@ -70,6 +70,7 @@ A building is **residential rental property**, depreciated over 27.5 years, only
 > **Example:** Grizzly Inc. owns a building with three floors of apartments above a ground-floor restaurant. For 2026, the apartments bring in \$170,000 of rent and the restaurant \$30,000. Rent from dwelling units is \$170,000 ÷ \$200,000 = 85% of the total, so the entire building, restaurant space included, is 27.5-year residential rental property. Had the restaurant paid \$50,000, the apartments' share would have been \$170,000 ÷ \$220,000, about 77%, and the whole building would be 39-year property.
 
 ```drawing
+id: FIG-REG-00109
 # A little more rent downstairs changes the whole building
 text: Two bars of a year's rent. When the restaurant pays $30,000, the apartments' $170,000 passes the 80% mark, at 85%, so the building is 27.5-year property. When it pays $50,000, the apartments' $170,000 falls short of the mark, at about 77%, so the building is 39-year property.
 slide: reg/7.1/mixed/2
@@ -285,6 +286,7 @@ Ursa Pies Inc. sells pies from its own shops. In 2026 it buys two identical sets
 | **Total** | **\$90,000** | **\$90,000** |
 
 ```drawing
+id: FIG-REG-00110
 # Both reach $90,000, four years apart
 text: A line for each set of ovens, showing its total depreciation by the end of each year. The Ohio ovens reach $18,000 in 2026, $64,080 in 2028, and the full $90,000 in 2031. The Canadian ovens reach $5,000 in 2026, $25,000 in 2028, $55,000 in 2031, and the full $90,000 in 2035.
 slide: reg/7.3/ads/2
@@ -335,6 +337,7 @@ The default for every asset except 27.5- and 39-year real property, which uses t
 The mid-quarter convention replaces the half-year convention for **all** property placed in service during the year, other than 27.5- and 39-year real property, if **more than 40%** of the year's depreciable basis in that property was placed in service in the **last quarter**. Each asset is then treated as placed in service at the midpoint of its quarter, so an asset placed in service in the first quarter gets 10.5 months of depreciation, and one placed in service in the fourth quarter gets only 1.5 months. Cost expensed under Section 179 comes off before the 40% test, but cost deducted as bonus depreciation stays in it.
 
 ```drawing
+id: FIG-REG-00111
 # Each asset starts in the middle of its quarter
 text: Two bars across the four quarters of a year. An asset placed in service in the first quarter is depreciated from the middle of February, for 10.5 months. One placed in service in the last quarter is depreciated from the middle of November, for 1.5 months.
 slide: reg/7.1/quarter
@@ -431,6 +434,7 @@ Ursa Pies Inc., a calendar-year company, makes six purchases in 2026. All but th
 The property in the test cost \$240,000, and \$120,000 ÷ \$240,000 = **50%** of it was placed in service in the last quarter. That is more than 40%, so the mid-quarter convention applies to all four purchases. Counting the food truck by mistake would give \$120,000 ÷ \$320,000 = 37.5% and the wrong convention. Land, software, and purchased goodwill stay out of the test too, because MACRS does not cover them.
 
 ```drawing
+id: FIG-REG-00112
 # Counting the food truck changes the answer
 text: Two bars of the property placed in service in 2026, each with a mark at 40%. Of the four purchases that count, $240,000, November holds $120,000, or 50%, which passes the mark. If the $80,000 food truck is counted by mistake, November holds $120,000 of $320,000, or 37.5%, which falls short of it.
 slide: reg/7.3/test/5
@@ -527,6 +531,7 @@ The last quarter is the last three months of the tax year, not of the calendar y
 A taxpayer chooses which assets to expense under Section 179, and how much of the cost of each. Because that cost comes off before the 40% test, the choice can decide the convention for the whole year. Suppose that Ursa decides to expense \$40,000:
 
 ```drawing
+id: FIG-REG-00113
 # The same $40,000, in two places
 text: Two bars of the $200,000 left for the year after $40,000 of Section 179, each with a mark at 40%. When the election goes on the February ovens, November still holds $120,000, or 60%. When it goes on the November equipment, November holds $80,000, exactly 40%.
 slide: reg/7.3/choice/2
@@ -670,6 +675,7 @@ Real property (27.5-year and 39-year) uses the **mid-month** convention: the pro
 > **Example:** Panda Industries places a commercial building in service on March 8. Under the mid-month convention, depreciation begins in mid-March, so the first year includes 9.5 months (half of March plus April through December). If the building cost \$390,000 (not counting the land), a full year's depreciation is \$390,000 ÷ 39 = \$10,000, and the first year's is \$10,000 × 9.5/12 = **\$7,917**.
 
 ```drawing
+id: FIG-REG-00114
 # March 8 counts as the middle of March
 text: A timeline of the building's first year. The building is placed in service on March 8 and counts as placed in service in the middle of March, so the first year has 9.5 months of depreciation.
 slide: reg/7.1/month/2
@@ -711,6 +717,7 @@ Property acquired **before** January 20, 2025 stays on the old phase-down schedu
 Say that Grizzly Inc. signed a binding contract for a harvester in December 2024, and the harvester arrived and went to work in June 2026. It counts as acquired in December 2024, so its rate is 20%, the old schedule's rate for 2026, and not 100%.
 
 ```drawing
+id: FIG-REG-00115
 # The contract sets the schedule, and the first use sets the rate
 text: A timeline from July 2024 to December 2026. Contracts signed before January 20, 2025, stay on the old schedule, and later ones get 100%. Grizzly Inc. signs in December 2024, on the old schedule. The harvester goes to work in June 2026, when the old schedule's rate is 20%.
 slide: reg/7.2/date/2
@@ -836,6 +843,7 @@ Eligible property includes:
 Because Section 179 covers these building improvements, which bonus depreciation does not (except for QIP), it remains useful even with 100% bonus depreciation.
 
 ```drawing
+id: FIG-REG-00116
 # What a store can deduct at once, and under which rule
 text: Four parts of a store. The parking lot, 15-year property, qualifies for bonus depreciation only. A new roof on the existing building qualifies for Section 179 only. Interior improvements qualify for both. The building itself qualifies for neither.
 slide: reg/7.2/covers/2
@@ -880,6 +888,7 @@ Section 179 property includes tangible personal property used more than 50% in a
 > **Example:** In 2026, Grizzly Partners places \$4,290,000 of equipment in service. The cost exceeds the \$4,090,000 threshold by \$200,000, so the maximum Section 179 deduction is \$2,560,000 - \$200,000 = **\$2,360,000**. If the partnership's business income is only \$2,000,000, the deduction is limited to \$2,000,000, and \$360,000 carries forward.
 
 ```drawing
+id: FIG-REG-00117
 # The cap falls as purchases pass $4.09 million
 text: A line of the 2026 dollar limit, by the cost of Section 179 property placed in service. It is $2.56 million for costs up to $4.09 million, then falls dollar for dollar to zero at $6.65 million. Grizzly Partners, at $4.29 million, has a limit of $2.36 million.
 slide: reg/7.2/dollar/2
@@ -960,6 +969,7 @@ Each step reduces the depreciable basis passed to the next step, so no dollar of
 > - **If Salmon elects out of bonus depreciation** for 5-year property, the remaining \$150,000 is depreciated under MACRS at the first-year rate of 20%, or \$30,000. The first-year deduction is \$50,000 + \$30,000 = **\$80,000**.
 
 ```drawing
+id: FIG-REG-00118
 # MACRS works on what Section 179 leaves
 text: A bar of the $200,000 cost when Salmon elects out of bonus depreciation. Section 179 takes $50,000. MACRS takes 20% of the $150,000 left, or $30,000. The other $120,000 is deducted in later years.
 slide: reg/7.2/order/2
@@ -1040,6 +1050,7 @@ Second, when business use falls to **50% or less** in a later year, the taxpayer
 > - **Recapture:** \$30,000 - \$3,000 = **\$27,000** of ordinary income for 2026
 
 ```drawing
+id: FIG-REG-00119
 # When use falls, the excess comes back
 text: A line of Taylor's business use by year, against a line at 50%. It is 75% in 2025, when she deducts $30,000. It falls to 45% in 2026, so $27,000 goes back into her income, and she uses ADS from then on.
 slide: reg/7.4/years
@@ -1155,6 +1166,7 @@ On September 14, 2026, Kodiak Media Inc. buys a local radio station for \$3,000,
 - **Each full year:** \$12,500 × 12 = \$150,000, through August 2041.
 
 ```drawing
+id: FIG-REG-00120
 # September counts as a whole month
 text: A timeline of 2026. Kodiak Media Inc. buys the station on September 14. Amortization starts at the beginning of September and runs for four months of 2026, $50,000 in all.
 slide: reg/7.5/month/2
@@ -1255,6 +1267,7 @@ In September 2029, after 36 months, Kodiak Media stops using the station's custo
 - **From September on:** \$72,000 over the 144 months that are left is \$500 a month, the same as the software alone was giving. The total stays at **\$12,500** a month.
 
 ```drawing
+id: FIG-REG-00121
 # The software's cost moves, and nothing is lost
 text: A bar of the custom software's $90,000 cost. $18,000 was deducted in the first 36 months. The other $72,000 is not a loss. It moves to the basis of the other six intangibles and is deducted with them over the 144 months that are left.
 slide: reg/7.5/drop

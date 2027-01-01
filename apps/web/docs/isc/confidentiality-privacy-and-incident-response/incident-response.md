@@ -92,6 +92,7 @@ HIPAA defines a **breach** as the acquisition, access, use, or disclosure of pro
 **Example:** A nurse at **Polar Clinic** hands a patient the discharge papers of another patient, notices at once, and takes them back before the patient reads them. Polar documents why the patient could not reasonably have retained the information. Under the third exception, this is not a breach, and no notices are due.
 
 ```drawing
+id: FIG-ISC-00118
 # Few events are incidents, and fewer are breaches
 text: Three circles, one inside another. The largest is security events, such as a port scan that the firewall blocks. Inside it are security incidents, such as malware that runs on a laptop and contacts an outside server. Inside those are data breaches, such as ransomware that encrypts a customer database.
 svg h=560
@@ -211,6 +212,7 @@ The insurer pays the covered loss above the retention, or after the waiting peri
 **Example:** **Polar Inc.**'s policy has a \$1 million limit, a \$50,000 retention on costs, and a 12-hour waiting period, instead of a retention, for lost income. After a ransomware attack, Polar spends \$230,000 on forensic and legal work, and its online store is down for 40 hours, losing \$4,000 of income an hour. The insurer pays \$180,000 of the costs (\$230,000 less the \$50,000 retention) and \$112,000 of the lost income (28 hours × \$4,000), a total of \$292,000. Polar bears the \$50,000 retention and the \$48,000 of income lost in the first 12 hours.
 
 ```drawing
+id: FIG-ISC-00119
 # Polar pays the first $50,000 and the first 12 hours
 text: How Polar Inc. and its insurer share the loss from a ransomware attack. Of the $230,000 of forensic and legal costs, Polar pays the $50,000 retention and the insurer pays $180,000. Of the $160,000 of income lost over 40 hours, Polar bears $48,000 for the first 12 hours and the insurer pays $112,000 for the other 28.
 stack max=230000 Forensic and legal costs: $230,000
@@ -344,6 +346,7 @@ A plan assigns roles in advance so that the right people join at the right time.
 The communication protocol sets who is told what, and when. A simple version:
 
 ```mermaid
+%% FIG-ISC-00120
 graph TD
     A["Incident detected"] --> B["Response team lead notified;<br/>incident classified"]
     B --> C{"Severity?"}
@@ -413,6 +416,7 @@ Many incidents trigger legal duties to notify regulators or affected people with
 Of these regimes, only the GDPR and the HIPAA Breach Notification Rule fall within the ISC References. Know their deadlines; treat the rest of the table as background for how a real plan is built.
 
 ```drawing
+id: FIG-ISC-00121
 # HIPAA gives 60 days, and the GDPR only 72 hours
 text: Two deadlines on one scale. Under the GDPR, the entity notifies the supervisory authority within 72 hours, or 3 days, of becoming aware of the breach. Under HIPAA, it notifies the affected individuals without unreasonable delay and within 60 days of discovery.
 stack max=60 GDPR
@@ -472,6 +476,7 @@ The 60 days are an outer limit, not a grace period. Notice must go out without u
 **Example:** On June 2, a nurse at **Polar Clinic** faxes a patient's records to the wrong number, and Polar's risk assessment cannot show a low probability that the information was compromised. A coworker sees the error on June 4 and tells the nurse's supervisor, who reports it to the privacy officer on June 20. The breach was discovered on June 4, when a workforce member other than the nurse knew of it, so Polar must notify the patient by August 3 at the latest.
 
 ```drawing
+id: FIG-ISC-00122
 # The 60 days start when a coworker sees the error
 text: Polar Clinic's misdirected fax on a time line. On June 2, a nurse faxes a patient's records to the wrong number. On June 4, a coworker sees the error, which counts as discovery. On June 20, the report reaches the privacy officer. The 60 days run from June 4, so the notice to the patient is due by August 3.
 timeline 2..64 pad=130
@@ -544,6 +549,7 @@ Notification duties generally attach to data that an outsider can read, so encry
 So a lost laptop with full-disk encryption and its key kept elsewhere may need no notices, while the same laptop with its password taped to the lid is treated as unencrypted. The plan should have the team establish early whether the data was encrypted and whether the key was safe, because the answer can start, or stop, every clock in the table above.
 
 ```drawing
+id: FIG-ISC-00123
 # A lost laptop may need no notice if its key is safe
 text: Two questions about a lost laptop. Was the drive encrypted? If not, notify. Was the key kept elsewhere? If not, the laptop is treated as unencrypted, so notify. If both answers are yes, there may be no notices to send, though the loss is still documented.
 stairs
@@ -623,6 +629,7 @@ The four-phase model remains the standard way textbooks describe the work, so ex
 **Example:** **Illini Entertainment** notices unusual queries against its customer data table (detection and analysis). The team isolates the database server from the network (containment), finds that an attacker exploited an unpatched SQL injection flaw and patches it (eradication), and restores verified clean data from backups (recovery). The lessons-learned review leads to automated patching for all database servers (post-incident activity).
 
 ```drawing
+id: FIG-ISC-00124
 # New findings send the team back to analysis
 text: The four phases of incident response, with Illini Entertainment's incident in them. Preparation comes before anything happens: the plan, the roles, and practice. In detection and analysis, the team sees unusual queries. In containment, eradication, and recovery, it isolates the server, patches the flaw, and restores clean data, and new findings can send it back to analysis. In post-incident activity, the lessons learned lead to automated patching.
 svg h=532
@@ -689,6 +696,7 @@ Each item of evidence also needs a **chain of custody**: a record of who collect
 **Example:** **Illini Security** finds malware on a file server. Rather than pulling the plug, the responder disconnects the server from the network, captures its memory to an external drive, and only then shuts it down. A forensic firm images the disk and records the image's SHA-256 hash, and each transfer of the drive and the image is logged on a chain-of-custody form.
 
 ```drawing
+id: FIG-ISC-00125
 # Save the memory before you shut the server down
 text: The order in which Illini Security keeps evidence from a file server with malware on it. First it disconnects the server from the network, with the power still on. Next it captures the memory, which would vanish without power. Only then does it shut the server down. Last, a forensic firm images the disk and records the image's hash. Every transfer from the capture on is logged on a chain-of-custody form.
 svg h=526

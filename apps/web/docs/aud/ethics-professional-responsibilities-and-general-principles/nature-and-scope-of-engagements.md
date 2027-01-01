@@ -30,6 +30,7 @@ An **issuer** is, broadly, an entity whose securities are registered with the SE
 **Example:** Grizzly Industries is publicly traded, so its audit follows PCAOB standards. Bear Co. is privately held, so its audit follows GAAS. If Bear Co. decides it needs only a review or a compilation, the engagement follows the SSARSs instead.
 
 ```drawing
+id: FIG-AUD-00030
 # Whose standards cover the financial statements?
 text: Two questions in order. Is the client a nonissuer? If not, like Grizzly Industries, the audit follows PCAOB standards. Does it want an audit? If not, its engagement, such as a review, follows the SSARSs. With two yes answers, as for Bear Co.'s audit, the audit follows GAAS.
 slide: aud/1.1/rules/2
@@ -134,6 +135,7 @@ The opinion rests on **reasonable assurance**: a high, but not absolute, level o
 **Example:** Polar Inc.'s auditor assesses risks, tests controls over revenue and cash, performs substantive procedures on significant accounts, and concludes that the financial statements are presented fairly. The opinion gives Polar Inc.'s lenders good reason to rely on the statements. It does not certify that every number is exactly right.
 
 ```drawing
+id: FIG-AUD-00031
 # The auditor is the outsider between management and the readers
 text: Three parties in a row. Polar Inc.'s management prepares the financial statements. The auditor, who is independent of Polar, gathers evidence and gives an opinion. Polar's lenders have good reason to rely on the statements.
 slide: aud/1.1/who/2
@@ -172,6 +174,7 @@ The purpose of an audit is to enhance the degree of confidence that intended use
 Several **inherent limitations** keep an audit from providing absolute assurance. Financial reporting involves judgment, and many amounts are estimates that cannot be known precisely. Audit procedures have limits: the auditor tests samples rather than every transaction, management may withhold information, and fraud can be concealed through collusion, forgery, or management override of controls. Finally, an audit must be completed in a reasonable time and at a reasonable cost. That last point is not an excuse to skip a necessary procedure, but it explains why the auditor focuses on the areas where misstatement is most likely.
 
 ```drawing
+id: FIG-AUD-00032
 # Four reasons why an audit can't be a guarantee
 text: Four inherent limitations of an audit. Many amounts are estimates that nobody can know exactly. The auditor tests samples, not every transaction. People can hide a fraud together. The audit has to end in a reasonable time, at a reasonable cost.
 slide: aud/1.1/sure/2
@@ -274,6 +277,7 @@ How far the modification goes depends on how much the shortfall matters. When th
 **Example:** A flood destroys Bear Co.'s detailed customer records, and the auditor cannot obtain sufficient appropriate evidence about receivables, which are 15% of total assets, in any other way. The possible effects are material but confined to receivables, so a qualified opinion is enough, and the failure is documented as a significant finding. Had the flood destroyed the records behind most of the accounts, a qualified opinion would not be enough, and the auditor would disclaim an opinion or withdraw.
 
 ```drawing
+id: FIG-AUD-00033
 # How far the flood reaches decides the opinion
 text: Two cases. If the flood destroys only Bear Co.'s receivable records, 15% of total assets, the possible effects are material but confined, and a qualified opinion is enough. If it destroys the records behind most of the accounts, the auditor disclaims an opinion or withdraws.
 slide: aud/1.1/stuck/2
@@ -392,6 +396,7 @@ Not every engagement is an audit. The table below compares the main alternatives
 The eight engagements come down to three levels of assurance:
 
 ```drawing
+id: FIG-AUD-00034
 # How sure can the reader be?
 text: Three levels of assurance. Preparations, compilations, and agreed-upon procedures give none. Reviews give limited assurance, stated as a conclusion. Audits and examinations give reasonable assurance, which is high, stated as an opinion. No engagement gives absolute assurance.
 slide: aud/1.2/hook/2
@@ -442,6 +447,7 @@ A **review** of financial statements consists mainly of **inquiry** and **analyt
 One company can receive both kinds of report within months. On July 29, 2026, Deloitte signed its [audit report on Microsoft's fiscal 2026](https://www.microsoft.com/investor/reports/ar26/index.html), which gives an opinion. On October 28, it signed a [review report on the next quarter](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm), which gives none and says that a review "is substantially less in scope than an audit". Both followed PCAOB standards, since Microsoft is an issuer, but the review's main sentence is the one that the SSARSs use too:
 
 ```drawing
+id: FIG-AUD-00035
 # The year gets an opinion, and the quarter a conclusion
 text: The key words of two reports on Microsoft in 2026. The audit report of July 29, on the full year, says that in the auditor's opinion, the financial statements present fairly. The review report of October 28, on one quarter, says that the auditor is not aware of any material modifications that should be made.
 slide: aud/1.2/hook/3
@@ -468,6 +474,7 @@ A **preparation** engagement is the most basic service. The accountant prepares 
 Which service a client needs usually depends on who will read the statements, and sometimes a law decides. In New York, a charity that has to register before it asks for gifts files a yearly report with the attorney general. Under [section 172-b of the Executive Law](https://www.nysenate.gov/legislation/laws/EXC/172-B), as of December 2026, what goes with that report depends on the charity's revenue and support:
 
 ```drawing
+id: FIG-AUD-00036
 # The larger the charity, the more assurance New York asks for
 text: A bar of a charity's yearly revenue and support in New York. Up to $250,000, its own unaudited report is enough. From there to $1 million, it needs a CPA's review report. Over $1 million, it needs an audit.
 slide: aud/1.2/ny/2
