@@ -1394,7 +1394,7 @@ Drew owns 30% of Polar directly and 60% × 40% = 24% through Kodiak Partners, or
 ```drawing
 id: FIG-TCP-01108
 # Polar deducts interest only as Drew receives it
-text: A timeline. A period: Owed: $20,000. A period: Deducted: $12,000. A period: Deducted: $8,000. January 10: Pays $12,000. January 10: Pays $8,000.
+text: A timeline. A period: Owed: $20,000. A period: Deducted: $12,000. A period: Deducted: $8,000. January 10, 2027: Pays $12,000. January 10, 2028: Pays $8,000.
 timeline pad=0 0..3
 - year gray 0..1 2026
 - year gray 1..2 2027
@@ -1402,8 +1402,8 @@ timeline pad=0 0..3
 - span gray 0..1 Owed: $20,000
 - span green 1..2 Deducted: $12,000
 - span green 2..3 Deducted: $8,000
-- 1.05 w=300 January 10 ;; Pays $12,000
-- 2.05 w=300 January 10 ;; Pays $8,000
+- 1 w=340 January 10, 2027 ;; Pays $12,000
+- 2 w=340 January 10, 2028 ;; Pays $8,000
 ```
 
 </MultipleChoice>
