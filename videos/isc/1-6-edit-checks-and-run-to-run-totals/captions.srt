@@ -628,33 +628,20 @@ look for the choice where
 two things get compared.
 
 141
-00:06:39,605 --> 00:06:43,145
+00:06:39,599 --> 00:06:43,167
 So check each record on its way in,
 and count them on the way through.
 
 142
-00:06:43,145 --> 00:06:45,454
-The full chapter is free on cpabear.com,
-
-143
-00:06:45,454 --> 00:06:49,385
-along with practice questions
-and a simulation on all of this.
-
-144
-00:06:49,385 --> 00:06:52,265
+00:06:43,167 --> 00:06:46,047
 In the next video, it isn't
 one record that's missing.
 
-145
-00:06:52,265 --> 00:06:55,824
+143
+00:06:46,047 --> 00:06:49,606
 The whole system's down, and we'll
 work out how long a company can wait,
 
-146
-00:06:55,824 --> 00:06:57,725
+144
+00:06:49,606 --> 00:06:51,907
 and how much data it can stand to lose.
-
-147
-00:06:57,725 --> 00:06:58,925
-See you there.

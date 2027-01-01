@@ -341,4 +341,4 @@ So when a general {IT|I T} control fails, ask [ti1] six questions. [r1] How far 
 
 ## Where to go next (outro)
 
-One weak control doesn't end the audit. It tells you where to look next. [links] For practice questions and simulations on this, go to cpabear.com. [next] Next time, a company tells us how it sells its bikes, and we draw it, one shape at a time, until the problems show. [date] See you there.
+[links] One weak control doesn't end the audit. It tells you where to look next. [next] Next time, a company tells us how it sells its bikes, and we draw it, one shape at a time, until the problems show. [date] Watch this one again first, if any of it was shaky.

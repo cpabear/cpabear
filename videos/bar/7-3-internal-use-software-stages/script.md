@@ -200,4 +200,4 @@ answers
 
 ## Where to go next (outro)
 
-So when an invoice says "software project," don't stop there. Ask when, and ask what for. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, the company isn't going to use the software. It's going to sell it. And then the asset starts a lot later than you'd think. [date] See you there.
+[links] So when an invoice says "software project," don't stop there. Ask when, and ask what for. [next] In the next video, the company isn't going to use the software. It's going to sell it. And then the asset starts a lot later than you'd think.

@@ -226,4 +226,4 @@ You're looking for something that lowers fund balance and leaves net position al
 
 ## Where to go next (outro)
 
-So the next time you see two numbers that far apart, don't ask which one is right. Ask what the first one left out. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on a city's net position. [next] In the next video, we'll do the other reconciliation, the one for the whole year, in a full simulation. [date] See you there.
+[links] So the next time you see two numbers that far apart, don't ask which one is right. Ask what the first one left out. [next] In the next video, we'll do the other reconciliation, the one for the whole year, in a full simulation.

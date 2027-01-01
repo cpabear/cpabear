@@ -356,4 +356,4 @@ So, [r1] before you plan, check [z1] the client, your ethics, and the terms. [r2
 
 ## Where to go next (outro)
 
-A good plan isn't one that never changes. It's one that changes as soon as the client does. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we look outside the client, at prices, incomes, and recessions, and at what they do to the numbers. [date] See you there.
+[links] A good plan isn't one that never changes. It's one that changes as soon as the client does. [next] In the next video, we look outside the client, at prices, incomes, and recessions, and at what they do to the numbers.

@@ -306,4 +306,4 @@ Here's all of it. [z1] A donor's gift to keep is [z1b] [z1c] with donor restrict
 
 ## Where to go next (outro)
 
-So when you see a return on an endowment, ask who said to keep the money. That gives you the class. [links] The full chapter is free on cpabear.com, with this library's numbers and practice questions. [next] In the next video, a food bank has a draft of its statements, there are mistakes in it, and we find them. [date] See you there.
+[links] So when you see a return on an endowment, ask who said to keep the money. That gives you the class. [next] In the next video, a food bank has a draft of its statements, there are mistakes in it, and we find them. [date] Before you go, say today's main idea out loud.

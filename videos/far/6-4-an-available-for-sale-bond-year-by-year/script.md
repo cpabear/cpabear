@@ -388,4 +388,4 @@ Here's all of it on one screen. [r1] Do the interest first, [r1b] at the market 
 
 ## Where to go next (outro)
 
-So each year, ask what the gap should be now, and record only what's missing. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll look at stock, which never pays you back on a set date and sometimes has no price to look up. [date] See you there.
+[links] So each year, ask what the gap should be now, and record only what's missing. [next] In the next video, we'll look at stock, which never pays you back on a set date and sometimes has no price to look up. [date] Ready when you are.

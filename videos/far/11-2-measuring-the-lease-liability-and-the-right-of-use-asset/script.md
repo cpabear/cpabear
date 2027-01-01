@@ -313,4 +313,4 @@ Here's the whole thing. [r1] Count the years [r1b] that you have to pay for, [z1
 
 ## Where to go next (outro)
 
-So when you see a lease liability, remember that it isn't the rent. It's the rent with the interest taken out. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll take an operating lease through all five years, and see why its cost stays flat. [date] See you there.
+[links] So when you see a lease liability, remember that it isn't the rent. It's the rent with the interest taken out. [next] In the next video, we'll take an operating lease through all five years, and see why its cost stays flat. [date] Stretch your legs first.

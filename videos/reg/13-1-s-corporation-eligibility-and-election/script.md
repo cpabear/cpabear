@@ -318,4 +318,4 @@ Here's the whole thing. [z1] The corporation has to be [z1b] domestic, and the r
 
 ## Where to go next (outro)
 
-So check the owners first, name by name, and then the calendar. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on S corporations. [next] In the next video, we'll see the three ways that an S election ends, and how a famous pizza company lost its own in a single day. [date] See you there.
+[links] So check the owners first, name by name, and then the calendar. [next] In the next video, we'll see the three ways that an S election ends, and how a famous pizza company lost its own in a single day. [date] Look over the recap once more before you go.

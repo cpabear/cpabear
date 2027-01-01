@@ -600,32 +600,20 @@ covers security, too,
 whether management asked for it or not.
 
 133
-00:06:27,487 --> 00:06:29,687
+00:06:27,477 --> 00:06:29,677
 So when you get a
 promise, find its branch,
 
 134
-00:06:29,687 --> 00:06:32,267
+00:06:29,677 --> 00:06:32,222
 and remember that the trunk comes with it.
 
 135
-00:06:32,267 --> 00:06:34,737
-The full chapter is free on cpabear.com,
-
-136
-00:06:34,737 --> 00:06:37,607
-with practice questions and a simulation.
-
-137
-00:06:37,607 --> 00:06:40,944
+00:06:32,222 --> 00:06:35,559
 In the next video, we'll look at
 four companies that work for Polar,
 
-138
-00:06:40,944 --> 00:06:43,907
+136
+00:06:35,559 --> 00:06:38,522
 and decide which of them
 belong in that SOC 2 report.
-
-139
-00:06:44,227 --> 00:06:45,107
-See you there.

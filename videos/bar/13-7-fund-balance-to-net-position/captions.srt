@@ -617,37 +617,24 @@ so it lowers net position and
 leaves fund balance alone.
 
 138
-00:08:19,826 --> 00:08:23,186
+00:08:19,811 --> 00:08:23,171
 So the next time you see
 two numbers that far apart,
 
 139
-00:08:23,186 --> 00:08:25,424
+00:08:23,171 --> 00:08:25,409
 don't ask which one is right.
 
 140
-00:08:25,424 --> 00:08:28,304
+00:08:25,409 --> 00:08:28,321
 Ask what the first one left out.
 
 141
-00:08:28,304 --> 00:08:31,032
-The full chapter is free on cpabear.com,
-
-142
-00:08:31,032 --> 00:08:36,304
-along with practice questions and a
-simulation on a city's net position.
-
-143
-00:08:36,304 --> 00:08:39,491
+00:08:28,321 --> 00:08:31,509
 In the next video, we'll do
 the other reconciliation,
 
-144
-00:08:39,491 --> 00:08:42,864
+142
+00:08:31,509 --> 00:08:34,801
 the one for the whole year,
 in a full simulation.
-
-145
-00:08:42,864 --> 00:08:43,873
-See you there.

@@ -316,4 +316,4 @@ Here's all of it on one screen. [r1] What goes in OCI [r1b] spells [z1] {PUFI|pu
 
 ## Where to go next (outro)
 
-That's other comprehensive income. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this topic. [next] In the next video, we'll track multi-year OCI in detail, walking through reclassification adjustments for both gains and losses, side-by-side statements, and an investee's OCI. [date] See you there.
+[links] That's other comprehensive income. [next] In the next video, we'll track multi-year OCI in detail, walking through reclassification adjustments for both gains and losses, side-by-side statements, and an investee's OCI. [date] Catch your breath first.

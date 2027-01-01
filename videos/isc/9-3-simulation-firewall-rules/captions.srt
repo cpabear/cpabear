@@ -802,33 +802,24 @@ It's evidence that nobody
 had to write for you.
 
 180
-00:08:22,695 --> 00:08:25,357
+00:08:22,697 --> 00:08:25,360
 That's one whole simulation,
 and at Harlow Brook,
 
 181
-00:08:25,357 --> 00:08:27,915
+00:08:25,360 --> 00:08:27,837
 somebody does this review twice a year.
 
 182
-00:08:27,915 --> 00:08:31,335
-It's free on cpabear.com,
-along with others on security,
-
-183
-00:08:31,335 --> 00:08:32,995
-and the full chapter.
-
-184
-00:08:33,215 --> 00:08:35,746
+00:08:27,984 --> 00:08:30,516
 In the next video, we'll
 look at a real breach,
 
-185
-00:08:35,746 --> 00:08:39,175
+183
+00:08:30,516 --> 00:08:33,944
 where one patch was missed, and
 the layers behind it didn't work.
 
-186
-00:08:39,175 --> 00:08:39,995
+184
+00:08:33,944 --> 00:08:34,764
 See you there.

@@ -208,4 +208,4 @@ The last full backup was on Saturday, [n1] so you start there. The rest are incr
 
 ## Where to go next (outro)
 
-So when you see a backup question, look for one word. If it's incremental, you need the whole chain. If it's differential, you need the full one and the latest one. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll look at a copy that's up to date every second, and why it still isn't a backup. [date] See you there.
+[links] So when you see a backup question, look for one word. If it's incremental, you need the whole chain. If it's differential, you need the full one and the latest one. [next] In the next video, we'll look at a copy that's up to date every second, and why it still isn't a backup. [date] See you there.

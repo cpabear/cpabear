@@ -338,4 +338,4 @@ Here are [ti1] six rules for comparative reports and predecessors on one screen.
 
 ## Where to go next (outro)
 
-Knowing who answers for which year keeps every predecessor and comparative-statement question clear on exam day. [links] Read the full chapter free on cpabear.com, along with practice questions and a simulation. [next] Next, we'll look at reporting on a single financial statement or a single account. [date] See you there.
+[links] Knowing who answers for which year keeps every predecessor and comparative-statement question clear on exam day. [next] Next, we'll look at reporting on a single financial statement or a single account. [date] Go get a snack first.

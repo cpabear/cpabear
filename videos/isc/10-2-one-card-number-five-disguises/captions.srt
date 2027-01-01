@@ -611,43 +611,30 @@ The keys are stored separately.
 The hotel didn't do that.
 
 138
-00:06:04,452 --> 00:06:06,879
+00:06:04,453 --> 00:06:06,880
 So the next time a hotel
 charges you for peanuts,
 
 139
-00:06:06,879 --> 00:06:09,512
+00:06:06,880 --> 00:06:09,513
 that's probably a ticket,
 and not your number.
 
 140
-00:06:09,512 --> 00:06:11,916
-The full chapter is free on cpabear.com,
-
-141
-00:06:11,916 --> 00:06:16,012
-along with practice questions
-and a simulation on all of this.
-
-142
-00:06:16,012 --> 00:06:18,374
+00:06:09,513 --> 00:06:11,875
 In the next video, somebody's
 leaving for a new job,
 
-143
-00:06:18,374 --> 00:06:20,992
+141
+00:06:11,875 --> 00:06:14,493
 and they'd like to take the
 customer list with them.
 
-144
-00:06:20,992 --> 00:06:23,032
+142
+00:06:14,493 --> 00:06:16,533
 There are five ways out of the office.
 
-145
-00:06:23,032 --> 00:06:25,672
+143
+00:06:16,533 --> 00:06:19,173
 We'll see which ones a
 data loss tool can watch.
-
-146
-00:06:25,672 --> 00:06:26,572
-See you there.

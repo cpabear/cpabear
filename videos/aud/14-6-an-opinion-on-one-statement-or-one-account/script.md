@@ -354,4 +354,4 @@ Lock in these six rules. [r1] Auditing one statement or one element is a narrowe
 
 ## Where to go next (outro)
 
-A narrower audit can still earn a clean opinion, while an adverse opinion on the whole blocks cherry-picking the clean parts. [links] The full chapter on Forming an Opinion and Reporting is free on cpabear.com, along with practice questions on single statements and piecemeal opinions. [next] In the next video, we sort the pages around the financial statements into required, supplementary, or other information, and match each one to its work and its paragraph. [date] See you there.
+[links] A narrower audit can still earn a clean opinion, while an adverse opinion on the whole blocks cherry-picking the clean parts. [next] In the next video, we sort the pages around the financial statements into required, supplementary, or other information, and match each one to its work and its paragraph. [date] Have a good day.

@@ -321,4 +321,4 @@ Here it is on one screen. [r1] Crypto passing all six tests sits at [r1b] fair v
 
 ## Where to go next (outro)
 
-Whenever a cost promises future benefits, check whether GAAP actually lets you capitalize it before putting it on the balance sheet. [links] The full chapter is free on cpabear.com, along with practice questions and an intangibles simulation. [next] Next, we cross over to the liability side of the balance sheet and look at accrued liabilities: wages, vacation, bonuses, and self-insurance. [date] See you there.
+[links] Whenever a cost promises future benefits, check whether GAAP actually lets you capitalize it before putting it on the balance sheet. [next] Next, we cross over to the liability side of the balance sheet and look at accrued liabilities: wages, vacation, bonuses, and self-insurance. [date] Thanks for your time.

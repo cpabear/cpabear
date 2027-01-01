@@ -315,4 +315,4 @@ So here's the way from one payment to an opinion. [z1] Test the rules that matte
 
 ## The end of the series (outro)
 
-And that's the last video in the AUD series. We started with one audit, from start to finish, and we've ended with one that follows public money. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation. If there's a topic that you're still not sure about, go back to its video in the list, and then do the questions and simulations for its chapter. When you're ready for your next section, it has its own videos, too. [date] Thank you for studying with us, and good luck on the exam.
+[links] And that's the last video in the AUD series. We started with one audit, from start to finish, and we've ended with one that follows public money. If there's a topic that you're still not sure about, go back to its video in the list, and then do the questions and simulations for its chapter. When you're ready for your next section, it has its own videos, too. [date] Thank you for studying with us, and good luck on the exam.

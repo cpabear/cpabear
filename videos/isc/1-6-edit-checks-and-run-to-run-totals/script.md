@@ -150,4 +150,4 @@ Complete means that nothing's missing, and accurate means that nothing's changed
 
 ## Where to go next (outro)
 
-So check each record on its way in, and count them on the way through. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, it isn't one record that's missing. The whole system's down, and we'll work out how long a company can wait, and how much data it can stand to lose. [date] See you there.
+[links] So check each record on its way in, and count them on the way through. [next] In the next video, it isn't one record that's missing. The whole system's down, and we'll work out how long a company can wait, and how much data it can stand to lose.

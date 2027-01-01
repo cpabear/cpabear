@@ -353,4 +353,4 @@ Here's the whole thing. [r1] A lease needs [r1b] one identified asset, and it ha
 
 ## Where to go next (outro)
 
-So the next time you sign for an office, a car, or a copier, ask who really controls it. That's where every lease question starts. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll measure the lease liability and the asset beside it, one payment at a time. [date] See you there.
+[links] So the next time you sign for an office, a car, or a copier, ask who really controls it. That's where every lease question starts. [next] In the next video, we'll measure the lease liability and the asset beside it, one payment at a time.

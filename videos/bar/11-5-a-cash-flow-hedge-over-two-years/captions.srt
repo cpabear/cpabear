@@ -607,28 +607,19 @@ And at the end, compare AOCI with
 the swap, because they should match.
 
 137
-00:08:59,536 --> 00:09:01,453
+00:08:59,537 --> 00:09:01,454
 So both quotes were right.
 
 138
-00:09:01,453 --> 00:09:05,293
+00:09:01,454 --> 00:09:05,354
 You just had to ask,
 before the cash, or after?
 
 139
-00:09:05,533 --> 00:09:10,573
-The simulation is free on cpabear.com,
-along with the full chapter.
-
-140
-00:09:10,573 --> 00:09:14,064
+00:09:05,354 --> 00:09:08,845
 In the next video, we'll go
 back to leases, but this time,
 
-141
-00:09:14,064 --> 00:09:16,653
+140
+00:09:08,845 --> 00:09:11,434
 you're the one who owns the building.
-
-142
-00:09:16,653 --> 00:09:17,705
-See you there.

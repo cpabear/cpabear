@@ -651,47 +651,34 @@ They matter, but you don't
 know which ones you need yet.
 
 147
-00:06:45,102 --> 00:06:48,532
+00:06:45,130 --> 00:06:48,561
 So when everything on your desk says
 urgent, follow it back up the page,
 
 148
-00:06:48,532 --> 00:06:50,342
+00:06:48,561 --> 00:06:50,370
 and see if it gets to the top.
 
 149
-00:06:50,522 --> 00:06:52,896
-The full chapter is free on cpabear.com,
-
-150
-00:06:52,896 --> 00:06:55,982
-along with practice
-questions on all of this.
-
-151
-00:06:55,982 --> 00:06:57,862
+00:06:50,525 --> 00:06:52,405
 That's the last of the frameworks.
 
-152
-00:06:57,862 --> 00:07:00,702
+150
+00:06:52,405 --> 00:06:55,245
 In the next video, we'll meet the
 people they're meant to keep out.
 
-153
-00:07:01,262 --> 00:07:03,882
+151
+00:06:55,805 --> 00:06:58,425
 An email comes in from the
 chief financial officer.
 
-154
-00:07:03,882 --> 00:07:07,142
+152
+00:06:58,425 --> 00:07:01,685
 It wants a payment sent this
 afternoon, and please don't call.
 
-155
-00:07:07,142 --> 00:07:09,342
+153
+00:07:01,685 --> 00:07:03,877
 The chief financial
 officer didn't write it.
-
-156
-00:07:09,342 --> 00:07:10,162
-See you there.

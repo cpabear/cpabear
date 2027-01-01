@@ -594,38 +594,29 @@ And Saturday's alone would
 lose three days of work.
 
 131
-00:06:39,099 --> 00:06:41,939
+00:06:39,098 --> 00:06:41,938
 So when you see a backup
 question, look for one word.
 
 132
-00:06:41,939 --> 00:06:44,059
+00:06:41,938 --> 00:06:44,058
 If it's incremental, you
 need the whole chain.
 
 133
-00:06:44,059 --> 00:06:47,459
+00:06:44,058 --> 00:06:47,336
 If it's differential, you need
 the full one and the latest one.
 
 134
-00:06:47,459 --> 00:06:49,633
-The full chapter is free on cpabear.com,
-
-135
-00:06:49,633 --> 00:06:52,379
-along with practice
-questions on all of this.
-
-136
-00:06:52,379 --> 00:06:55,827
+00:06:47,336 --> 00:06:50,783
 In the next video, we'll look at a
 copy that's up to date every second,
 
-137
-00:06:55,827 --> 00:06:57,679
+135
+00:06:50,783 --> 00:06:52,636
 and why it still isn't a backup.
 
-138
-00:06:57,679 --> 00:06:58,559
+136
+00:06:52,636 --> 00:06:53,516
 See you there.

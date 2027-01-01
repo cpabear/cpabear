@@ -624,35 +624,23 @@ the fee in the question?
 You don't need either of them.
 
 142
-00:06:14,378 --> 00:06:17,255
+00:06:14,371 --> 00:06:17,248
 So before you say yes, find
 out who's inside the report,
 
 143
-00:06:17,255 --> 00:06:19,018
+00:06:17,248 --> 00:06:19,011
 and look in your own files.
 
 144
-00:06:19,138 --> 00:06:21,528
-The full chapter is free on cpabear.com,
-
-145
-00:06:21,528 --> 00:06:24,318
-with practice questions and a simulation.
-
-146
-00:06:24,438 --> 00:06:27,375
+00:06:19,186 --> 00:06:22,123
 In the next video, the year is
 over, and the testing's done,
 
-147
-00:06:27,375 --> 00:06:29,838
+145
+00:06:22,123 --> 00:06:24,586
 and then somebody tells you something new.
 
-148
-00:06:29,838 --> 00:06:31,278
+146
+00:06:24,586 --> 00:06:26,136
 We'll see what you have to do about it.
-
-149
-00:06:31,278 --> 00:06:32,098
-See you there.

@@ -361,4 +361,4 @@ Here's how to remember the five. Their letters spell [ti1] crime. [r1] C is for 
 
 ## Where to go next (outro)
 
-So at Koala, the rule was good, and the floors around it were dark. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll stay with control activities, and look for the one person in an office who has too much power. [date] See you there.
+[links] So at Koala, the rule was good, and the floors around it were dark. [next] In the next video, we'll stay with control activities, and look for the one person in an office who has too much power. [date] Go get a snack first.

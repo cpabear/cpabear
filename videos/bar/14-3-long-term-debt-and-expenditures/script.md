@@ -201,4 +201,4 @@ You need the source and the expenditure. [a1] The source is the face value, all 
 
 ## Where to go next (outro)
 
-So the fund wasn't hiding anything, and the city wasn't either. They were asking different questions. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you check a memo about a city's bonds. [next] In the next video, we'll look at the biggest thing that many cities owe, and it isn't bonds. It's what they've promised their retirees. [date] See you there.
+[links] So the fund wasn't hiding anything, and the city wasn't either. They were asking different questions. [next] In the next video, we'll look at the biggest thing that many cities owe, and it isn't bonds. It's what they've promised their retirees. [date] Before you go, write down the one thing you want to remember.

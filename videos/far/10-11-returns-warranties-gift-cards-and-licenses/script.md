@@ -319,4 +319,4 @@ So [ti1] what's revenue today? [y5] When goods can come back, it's [y5b] what yo
 
 ## Where to go next (outro)
 
-Whenever a customer pays, ask what you still owe, and the revenue is what's left. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll work through a simulation with two long-term contracts, and one of them will lose money. [date] See you there.
+[links] Whenever a customer pays, ask what you still owe, and the revenue is what's left. [next] In the next video, we'll work through a simulation with two long-term contracts, and one of them will lose money.

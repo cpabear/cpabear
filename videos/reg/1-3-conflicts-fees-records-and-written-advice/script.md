@@ -333,4 +333,4 @@ Here's the whole week. [r1] With two clients and one conflict, [z1] both agree, 
 
 ## Where to go next (outro)
 
-So before you say yes to a client, ask who else you work for, what your fee depends on, and which facts you've really checked. [links] The full chapter is free on cpabear.com, with practice questions on all four. [next] In the next video, a return goes wrong, the preparer has to pay, and we work out how much. [date] See you there.
+[links] So before you say yes to a client, ask who else you work for, what your fee depends on, and which facts you've really checked. [next] In the next video, a return goes wrong, the preparer has to pay, and we work out how much.

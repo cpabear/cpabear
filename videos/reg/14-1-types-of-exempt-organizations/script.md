@@ -341,4 +341,4 @@ First, ask [ti1] who it serves. [ra] A public charity gives [rab] the higher lim
 
 ## Where to go next (outro)
 
-So when a group says that it's tax-exempt, that's about its own tax, and you still have to ask about yours. [links] The full chapter is free on cpabear.com, with practice questions, and a simulation where you sort a whole list of organizations. [next] In the next video, a company sells to customers across the state line. When can that other state tax it? [date] See you there.
+[links] So when a group says that it's tax-exempt, that's about its own tax, and you still have to ask about yours. [next] In the next video, a company sells to customers across the state line. When can that other state tax it? [date] See if you can guess the answer first.

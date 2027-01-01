@@ -326,4 +326,4 @@ Here is the playbook. [r1] Look past management's list into [z1] minutes, contra
 
 ## Where to go next (outro)
 
-Never trust a related party list from only one desk. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we audit payroll, from the hiring file to the year-end accrual, and hunt for ghosts on the payroll register. [date] See you there.
+[links] Never trust a related party list from only one desk. [next] In the next video, we audit payroll, from the hiring file to the year-end accrual, and hunt for ghosts on the payroll register.

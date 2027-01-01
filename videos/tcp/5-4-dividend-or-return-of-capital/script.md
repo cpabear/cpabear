@@ -176,4 +176,4 @@ Current is negative, and accumulated is positive. So you net them on the date of
 
 ## Where to go next (outro)
 
-So when a check says "dividend" on the memo line, ask what's behind it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation that sorts out a whole year of distributions. [next] In the next video, Grizzly hands Morgan a piece of land instead of a check. And we'll find some dividends that nobody ever declared. [date] See you there.
+[links] So when a check says "dividend" on the memo line, ask what's behind it. [next] In the next video, Grizzly hands Morgan a piece of land instead of a check. And we'll find some dividends that nobody ever declared.

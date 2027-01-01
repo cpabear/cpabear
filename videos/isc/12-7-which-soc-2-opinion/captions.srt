@@ -640,30 +640,16 @@ So it's qualified, and
 directly on the controls.
 
 145
-00:06:25,302 --> 00:06:29,422
+00:06:25,299 --> 00:06:29,479
 So if somebody asks you for a yes
 or a no, give them three answers.
 
 146
-00:06:29,422 --> 00:06:33,410
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-147
-00:06:33,410 --> 00:06:36,862
-and a simulation where you
-pick the opinions yourself.
-
-148
-00:06:36,862 --> 00:06:40,432
+00:06:29,479 --> 00:06:33,049
 In the next video, we'll open
 two whole reports side by side,
 
-149
-00:06:40,432 --> 00:06:43,922
+147
+00:06:33,049 --> 00:06:36,559
 a SOC 1 and a SOC 2, and read
 them from front to back.
-
-150
-00:06:43,922 --> 00:06:44,782
-See you there.

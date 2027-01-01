@@ -346,4 +346,4 @@ Here is the whole review map on one screen. [r1] Public rate tables show [r1a] d
 
 ## Where to go next (outro)
 
-Check those rules against the exhibits, and draft tax provision tasks become reliable points. [links] The full Accounting for Income Taxes chapter is free on cpabear.com, with practice questions and simulations. [next] In the next video, we open a new chapter on accounting changes: which changes go forward prospectively, and which reach back retrospectively. [date] See you there.
+[links] Check those rules against the exhibits, and draft tax provision tasks become reliable points. [next] In the next video, we open a new chapter on accounting changes: which changes go forward prospectively, and which reach back retrospectively.

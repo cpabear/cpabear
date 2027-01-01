@@ -324,4 +324,4 @@ Here's all of it. [r1] Start with [k1] the missing tax. [r2] If somebody was car
 
 ## Where to go next (outro)
 
-So first, find the missing tax. Then ask why it's missing. [links] The full chapter is free on cpabear.com, along with practice questions on every one of these. [next] In the next video, we'll put these penalties and the late ones into one exam simulation, with three clients, and seven amounts to work out. [date] See you there.
+[links] So first, find the missing tax. Then ask why it's missing. [next] In the next video, we'll put these penalties and the late ones into one exam simulation, with three clients, and seven amounts to work out.

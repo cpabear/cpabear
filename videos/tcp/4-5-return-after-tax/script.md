@@ -181,4 +181,4 @@ answers
 
 ## Where to go next (outro)
 
-So don't ask what it pays. Ask what you keep. [links] The full chapter is free on cpabear.com, along with more practice questions. [next] In the next video, there's a college bill to pay, and three different places to pay it from. Which dollar pays for what can be worth $2,500. [date] See you there.
+[links] So don't ask what it pays. Ask what you keep. [next] In the next video, there's a college bill to pay, and three different places to pay it from. Which dollar pays for what can be worth $2,500.

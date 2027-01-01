@@ -322,4 +322,4 @@ Let's lock in all six rules. [r1] The successor initiates predecessor inquiries 
 
 ## Where to go next (outro)
 
-Taking over an audit starts with asking hard questions before you sign and ends with owning every opening balance once you do. [links] The full chapter is free on cpabear.com, with practice questions and a simulation. [next] Next up, what happens when a client signs up for an audit and later asks to downgrade it to a review or a compilation? [date] See you there.
+[links] Taking over an audit starts with asking hard questions before you sign and ends with owning every opening balance once you do. [next] Next up, what happens when a client signs up for an audit and later asks to downgrade it to a review or a compilation? [date] Think it over until then.

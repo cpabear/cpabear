@@ -177,4 +177,4 @@ answers
 
 ## Where to go next (outro)
 
-So the attachment still got opened. What changed is how far it went. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll check the doors themselves. It's a simulation with ten rules on one firewall, and you'll decide which ones shouldn't be there. [date] See you there.
+[links] So the attachment still got opened. What changed is how far it went. [next] In the next video, we'll check the doors themselves. It's a simulation with ten rules on one firewall, and you'll decide which ones shouldn't be there.

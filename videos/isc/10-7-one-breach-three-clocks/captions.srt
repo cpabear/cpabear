@@ -642,33 +642,20 @@ certain financial companies,
 and not from HIPAA.
 
 145
-00:06:42,289 --> 00:06:46,909
+00:06:42,287 --> 00:06:46,827
 So when somebody says, we've got 60
 days, ask who for, and since when.
 
 146
-00:06:46,909 --> 00:06:49,091
-The full chapter is free on cpabear.com,
-
-147
-00:06:49,091 --> 00:06:52,789
-along with practice questions
-and a simulation on all of this.
-
-148
-00:06:52,889 --> 00:06:55,790
+00:06:46,932 --> 00:06:49,833
 In the next video, there's an
 attack in the middle of the night,
 
-149
-00:06:55,790 --> 00:06:57,869
+147
+00:06:49,833 --> 00:06:51,912
 and a plan that says what to do about it.
 
-150
-00:06:57,869 --> 00:06:59,849
+148
+00:06:51,912 --> 00:06:54,292
 We'll put the plan's hours
 next to the real ones.
-
-151
-00:06:59,849 --> 00:07:01,009
-See you there.

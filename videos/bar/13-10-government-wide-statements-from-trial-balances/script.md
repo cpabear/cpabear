@@ -165,4 +165,4 @@ Here's the conversion worksheet on one screen. [r1] Capitalize [r1a] capital out
 
 ## Where to go next (outro)
 
-Run those same worksheet entries in order every time, and any government-wide trial balance conversion locks right together. [links] The full Government-Wide Financial Statements and Conversion chapters are free on cpabear.com, with practice questions and conversion worksheets. [next] Next, we finish Area Three by comparing the exact same lease, cloud software subscription, and bond refunding on both fund and government-wide books. [date] See you there.
+[links] Run those same worksheet entries in order every time, and any government-wide trial balance conversion locks right together. [next] Next, we finish Area Three by comparing the exact same lease, cloud software subscription, and bond refunding on both fund and government-wide books.

@@ -338,4 +338,4 @@ Here's the whole thing. [l4] The cash basis is [l4b] only cash in and cash out. 
 
 ## Where to go next (outro)
 
-So a small business can keep its statements simple, as long as it tells the reader what they are. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll use ratios to ask two questions about a company: can it pay its bills, and how fast does its cash come back? [date] See you there.
+[links] So a small business can keep its statements simple, as long as it tells the reader what they are. [next] In the next video, we'll use ratios to ask two questions about a company: can it pay its bills, and how fast does its cash come back? [date] Have a pencil and some paper ready.

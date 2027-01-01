@@ -189,4 +189,4 @@ image factory-machine 1:1 w=400
 
 ## Where to go next (outro)
 
-So before you call a product your best one, ask who's been paying for its setups. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, a company sells the same number of sleds as last year, at the same price, and its profit goes up by $40,000. We'll find out where it came from. [date] See you there.
+[links] So before you call a product your best one, ask who's been paying for its setups. [next] In the next video, a company sells the same number of sleds as last year, at the same price, and its profit goes up by $40,000. We'll find out where it came from.

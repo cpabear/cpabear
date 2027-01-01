@@ -571,33 +571,20 @@ Bear should make sure that the
 contract says how fast it has to hear.
 
 128
-00:05:49,759 --> 00:05:53,319
+00:05:49,760 --> 00:05:53,320
 So the next time somebody says that
 it's in the cloud, ask which layers.
 
 129
-00:05:53,319 --> 00:05:55,639
+00:05:53,320 --> 00:05:55,642
 The line's in a different place each time.
 
 130
-00:05:55,639 --> 00:05:57,709
-The full chapter is free on cpabear.com,
-
-131
-00:05:57,709 --> 00:06:01,259
-along with practice questions
-and a simulation on all of this.
-
-132
-00:06:01,259 --> 00:06:04,523
+00:05:55,642 --> 00:05:58,907
 In the next video, we'll see whose
 cloud it is, who else is in it,
 
-133
-00:06:04,523 --> 00:06:07,299
+131
+00:05:58,907 --> 00:06:01,742
 and what a board should
 ask before anything moves.
-
-134
-00:06:07,299 --> 00:06:08,139
-See you there.

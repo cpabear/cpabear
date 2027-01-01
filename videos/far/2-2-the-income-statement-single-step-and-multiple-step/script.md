@@ -329,4 +329,4 @@ Here it is on one screen. [r1] Revenues and expenses are [r1b] gross, on separat
 
 ## Where to go next (outro)
 
-So the next time you see a truck in a question about bicycles, you'll know where it goes. [links] The full chapter is free on cpabear.com, along with its practice questions. [next] In the next video, a company lets go of a whole business, and its income statement splits in two. [date] See you there.
+[links] So the next time you see a truck in a question about bicycles, you'll know where it goes. [next] In the next video, a company lets go of a whole business, and its income statement splits in two.

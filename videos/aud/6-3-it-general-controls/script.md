@@ -328,4 +328,4 @@ Here's what to look for. [z1] Who can get in? [z1b] People should have only what
 
 ## Where to go next (outro)
 
-So the trouble was never the zero. It was that one person could type it, and nobody else had to look. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll go inside the program, and see which control catches a batch of invoices with a mistake in it. [date] See you there.
+[links] So the trouble was never the zero. It was that one person could type it, and nobody else had to look. [next] In the next video, we'll go inside the program, and see which control catches a batch of invoices with a mistake in it.

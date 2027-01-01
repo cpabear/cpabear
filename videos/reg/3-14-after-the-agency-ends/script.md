@@ -322,4 +322,4 @@ Whenever an agency ends, check how it ended, then ask [ti1] who was told. [r1] E
 
 ## Where to go next (outro)
 
-Firing an agent stops actual authority in one sentence, while apparent authority lasts until the right notice reaches the outside world. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we take the very same business deal for services and for goods, and test it rule by rule under common law and the UCC. [date] See you there.
+[links] Firing an agent stops actual authority in one sentence, while apparent authority lasts until the right notice reaches the outside world. [next] In the next video, we take the very same business deal for services and for goods, and test it rule by rule under common law and the UCC. [date] Hope to see you there.

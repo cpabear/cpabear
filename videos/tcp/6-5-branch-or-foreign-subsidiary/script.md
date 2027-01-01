@@ -187,4 +187,4 @@ answers
 
 ## Where to go next (outro)
 
-So before you ask how much tax there is on a profit made overseas, ask whose profit it is, and when it gets here. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll put the other country's tax back in. When two countries tax the same income, you get a credit, but there's a lid on it. [date] See you there.
+[links] So before you ask how much tax there is on a profit made overseas, ask whose profit it is, and when it gets here. [next] In the next video, we'll put the other country's tax back in. When two countries tax the same income, you get a credit, but there's a lid on it. [date] You'll want a calculator for that one.

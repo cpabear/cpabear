@@ -336,4 +336,4 @@ So let's put it together. [r1] You decide [k1] what the components are. [r2] You
 
 ## Where to go next (outro)
 
-So the next time a report says that nothing's wrong, ask who picked the sample. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll look at sampling, and at four ways a sample can mislead you. [date] See you there.
+[links] So the next time a report says that nothing's wrong, ask who picked the sample. [next] In the next video, we'll look at sampling, and at four ways a sample can mislead you. [date] Before you go, say today's main idea out loud.

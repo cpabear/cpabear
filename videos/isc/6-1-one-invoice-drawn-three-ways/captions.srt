@@ -681,28 +681,15 @@ to see where the controls are.
 So it was the same invoice every time.
 
 153
-00:07:22,477 --> 00:07:24,477
+00:07:22,477 --> 00:07:24,482
 What changed was the question.
 
 154
-00:07:24,477 --> 00:07:26,684
-The full chapter is free on cpabear.com,
-
-155
-00:07:26,684 --> 00:07:29,397
-along with practice
-questions on all three.
-
-156
-00:07:29,537 --> 00:07:32,611
+00:07:24,482 --> 00:07:27,556
 In the next video, we'll put
 numbers on a process like this one,
 
-157
-00:07:32,611 --> 00:07:35,477
+155
+00:07:27,556 --> 00:07:30,462
 and find the one step that's
 holding up all the rest.
-
-158
-00:07:35,477 --> 00:07:36,337
-See you there.

@@ -343,4 +343,4 @@ Here's the whole thing. [g1] Risk and evidence are [gg1] about two thirds of AUD
 
 ## Where to go next (outro)
 
-So that's the exam, and that's the plan. [links] The textbook, the practice questions, the simulations, and the flashcards are free on cpabear.com. [next] In the next video, Bear Co. wants a loan, and its bank wants an audit. We'll go along, from the first phone call to the signed report, and see how you check a whole year in a few weeks. [date] See you there.
+[links] So that's the exam, and that's the plan. [next] In the next video, Bear Co. wants a loan, and its bank wants an audit. We'll go along, from the first phone call to the signed report, and see how you check a whole year in a few weeks.

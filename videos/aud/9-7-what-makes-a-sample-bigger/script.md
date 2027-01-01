@@ -304,4 +304,4 @@ So, what [ti1] makes a sample bigger? [r1] You can accept [y1] less. [r2] You ex
 
 ## Where to go next (outro)
 
-And that's the end of our unit on sampling. When you see a fact, find what it changes, and the size follows. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll turn to cash, and look for money that seems to be in two places at once. [date] See you there.
+[links] And that's the end of our unit on sampling. When you see a fact, find what it changes, and the size follows. [next] In the next video, we'll turn to cash, and look for money that seems to be in two places at once.

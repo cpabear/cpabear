@@ -336,4 +336,4 @@ Here's the whole thing. [g1] If you sell something alone, [g1b] [g1c] use that p
 
 ## Where to go next (outro)
 
-So when one price covers several promises, ask what each would sell for alone, on the day the contract is signed. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll get to step five, with a building that takes three years to finish, and a year in which a good contract shows no profit at all. [date] See you there.
+[links] So when one price covers several promises, ask what each would sell for alone, on the day the contract is signed. [next] In the next video, we'll get to step five, with a building that takes three years to finish, and a year in which a good contract shows no profit at all.

@@ -372,4 +372,4 @@ So for each message, ask which paper [ti1] answers it. [r1] For a date, it's the
 
 ## Where to go next (outro)
 
-Software can check the adding. Only a person can read the papers. [links] The full chapter is free on cpabear.com, along with practice questions, and a whole schedule for you to review on your own. [next] In the next video, we'll look at wages, and at the things an employer gives that aren't on the paycheck. [date] See you there.
+[links] Software can check the adding. Only a person can read the papers. [next] In the next video, we'll look at wages, and at the things an employer gives that aren't on the paycheck. [date] Until next time.

@@ -308,4 +308,4 @@ So here's how to handle an interview. [r1] Inquiry by itself is [z1] rarely enou
 
 ## Where to go next (outro)
 
-So the next time that somebody gives you a good answer, ask yourself what you could look at to check it. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, a client gives us a report that a computer made, and we'll run four checks to see if we can rely on it. [date] See you there.
+[links] So the next time that somebody gives you a good answer, ask yourself what you could look at to check it. [next] In the next video, a client gives us a report that a computer made, and we'll run four checks to see if we can rely on it.

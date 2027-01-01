@@ -302,4 +302,4 @@ Here's the whole thing. [r21] Confidential means that you don't pass it on [u1] 
 
 ## Where to go next (outro)
 
-So before you promise a client that something stays secret, ask who might want to see it. [links] The full chapter is free on cpabear.com, with practice questions, and a simulation. [next] In the next video, somebody signs a contract for a company, and nobody at the company said that they could. We'll see when the company has to pay anyway. [date] See you there.
+[links] So before you promise a client that something stays secret, ask who might want to see it. [next] In the next video, somebody signs a contract for a company, and nobody at the company said that they could. We'll see when the company has to pay anyway.

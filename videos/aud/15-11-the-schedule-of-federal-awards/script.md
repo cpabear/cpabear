@@ -339,4 +339,4 @@ Lock in these six rules. [r1] The $1,000,000 trigger counts [r1b] expended grant
 
 ## Where to go next (outro)
 
-Getting the federal awards schedule total, subrecipients, and clusters right sets up every single audit calculation that follows. [links] The full chapter on Uniform Guidance for Single Audits is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we move to attestation reports and write the exact report on a forecast, a projection, or pro forma financial statements. [date] See you there.
+[links] Getting the federal awards schedule total, subrecipients, and clusters right sets up every single audit calculation that follows. [next] In the next video, we move to attestation reports and write the exact report on a forecast, a projection, or pro forma financial statements.

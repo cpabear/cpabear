@@ -339,4 +339,4 @@ So, [ti1] here's what each date covers. [r1] The report's date says that [r1b] w
 
 ## The end (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll build an auditor's report, one part at a time. [date] See you there.
+[links] [next] In the next video, we'll build an auditor's report, one part at a time.

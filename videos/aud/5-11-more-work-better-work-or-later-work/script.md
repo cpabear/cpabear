@@ -319,4 +319,4 @@ So pull all three levers in the right order. [r1] Detection risk moves opposite 
 
 ## Where to go next (outro)
 
-When risk rises, better work, later work, and more work keep audit risk right where it belongs. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] Next, we shift from honest errors to theft inside the company: skimming, ghost employees, and false vendors, and the exact audit test that catches each one. [date] See you there.
+[links] When risk rises, better work, later work, and more work keep audit risk right where it belongs. [next] Next, we shift from honest errors to theft inside the company: skimming, ghost employees, and false vendors, and the exact audit test that catches each one. [date] Thanks for your time.

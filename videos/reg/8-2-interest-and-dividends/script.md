@@ -310,4 +310,4 @@ So here's what to check before you use the amount in a letter. [r1] Who borrowed
 
 ## Where to go next (outro)
 
-The name on the letter doesn't decide the tax. Who paid it, and why, does. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about what goes into gross income. [next] In the next video, somebody retires, and tax-free interest from a city turns out to cost them something after all. [date] See you there.
+[links] The name on the letter doesn't decide the tax. Who paid it, and why, does. [next] In the next video, somebody retires, and tax-free interest from a city turns out to cost them something after all.

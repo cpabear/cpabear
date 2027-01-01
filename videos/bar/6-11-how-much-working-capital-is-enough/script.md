@@ -209,4 +209,4 @@ Here's the whole picture. [r1] Working capital policies follow one clean ranking
 
 ## Where to go next (outro)
 
-Managing working capital isn't about hoarding cash or starving operations; it's picking the policy your balance sheet can safely carry and keeping idle dollars moving. [links] The full working capital chapter is free on cpabear.com, with practice questions on strategies, lockboxes, and float. [next] In the final video of Unit 6, we'll look at opportunity cost on special orders and how market forces shape sourcing and strategy. [date] See you there.
+[links] Managing working capital isn't about hoarding cash or starving operations; it's picking the policy your balance sheet can safely carry and keeping idle dollars moving. [next] In the final video of Unit 6, we'll look at opportunity cost on special orders and how market forces shape sourcing and strategy. [date] Catch your breath first.

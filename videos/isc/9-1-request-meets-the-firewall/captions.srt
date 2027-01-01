@@ -633,38 +633,25 @@ It has to let web requests
 in, and it doesn't read them.
 
 142
-00:06:29,002 --> 00:06:31,815
+00:06:28,996 --> 00:06:31,809
 So when a firewall's on and
 something still gets through,
 
 143
-00:06:31,815 --> 00:06:33,702
+00:06:31,809 --> 00:06:33,616
 ask what it was able to read.
 
 144
-00:06:33,702 --> 00:06:36,038
-The full chapter is free on cpabear.com,
-
-145
-00:06:36,038 --> 00:06:39,002
-along with practice
-questions on all of this.
-
-146
-00:06:39,182 --> 00:06:41,960
+00:06:33,779 --> 00:06:36,556
 In the next video, somebody
 opens the wrong attachment,
 
-147
-00:06:41,960 --> 00:06:45,382
+145
+00:06:36,556 --> 00:06:39,979
 and we'll see how far one infected
 laptop can get in an office where
 
-148
-00:06:45,382 --> 00:06:48,262
+146
+00:06:39,979 --> 00:06:42,859
 everything's connected,
 and in one where it isn't.
-
-149
-00:06:48,442 --> 00:06:49,302
-See you there.

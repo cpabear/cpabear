@@ -217,4 +217,4 @@ Here is the whole workflow for testing processing integrity in [ti1] a SOC 2 eng
 
 ## Where to go next (outro)
 
-Follow every transaction from client specifications to the reconciled bank file, and never confuse zero exceptions with a sound design. [links] The full Enterprise and Accounting Information Systems chapter is free on cpabear.com, with practice questions and a simulation. [next] Next, we shift from accurate processing to keeping systems up and running: availability, recovery objectives, and proving a restore actually works. [date] See you there.
+[links] Follow every transaction from client specifications to the reconciled bank file, and never confuse zero exceptions with a sound design. [next] Next, we shift from accurate processing to keeping systems up and running: availability, recovery objectives, and proving a restore actually works.

@@ -358,4 +358,4 @@ Here's the whole method. [r1] A benefit is income, [k1] unless a rule keeps it o
 
 ## Where to go next (outro)
 
-So start with yes, and make every benefit show you its rule. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about three W-2s at a hotel company. [next] In the next video, somebody opens a pile of tax forms, for interest and dividends, and one of the names is wrong. [date] See you there.
+[links] So start with yes, and make every benefit show you its rule. [next] In the next video, somebody opens a pile of tax forms, for interest and dividends, and one of the names is wrong. [date] See you in the next one.

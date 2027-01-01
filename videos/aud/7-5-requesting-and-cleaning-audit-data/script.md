@@ -358,4 +358,4 @@ So here's how you get to [ti1] a clean file. [s1] Ask for [z1] all of it, with i
 
 ## Where to go next (outro)
 
-So clean the mistakes in the data, and then look hard at what's left. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll put a year of sales on one chart, and four of the dots won't be where they belong. [date] See you there.
+[links] So clean the mistakes in the data, and then look hard at what's left. [next] In the next video, we'll put a year of sales on one chart, and four of the dots won't be where they belong. [date] Take a break first, if you need one.

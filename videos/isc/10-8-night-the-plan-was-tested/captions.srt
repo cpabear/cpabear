@@ -633,33 +633,20 @@ you know that they've got the plan.
 Honey Loaf's operator had it, too.
 
 143
-00:06:31,509 --> 00:06:34,849
+00:06:31,506 --> 00:06:34,766
 So the next time somebody shows you
 a plan, look for the blank line.
 
 144
-00:06:34,849 --> 00:06:37,229
-The full chapter is free on cpabear.com,
-
-145
-00:06:37,229 --> 00:06:41,229
-along with practice questions
-and a simulation on all of this.
-
-146
-00:06:41,389 --> 00:06:43,189
+00:06:34,886 --> 00:06:36,686
 In the next video, you do the comparing.
 
-147
-00:06:43,189 --> 00:06:46,587
+145
+00:06:36,686 --> 00:06:40,084
 It's a full simulation, with a
 plan, the times from a real ticket,
 
-148
-00:06:46,587 --> 00:06:49,149
+146
+00:06:40,084 --> 00:06:42,766
 and a manager who says
 that it all went well.
-
-149
-00:06:49,149 --> 00:06:50,009
-See you there.

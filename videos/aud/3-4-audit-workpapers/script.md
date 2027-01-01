@@ -306,4 +306,4 @@ So before you close a page, ask if [ti1] a stranger could follow it. [v1] Your r
 
 ## Send-off (outro)
 
-Write for the stranger, and you'll thank yourself next year. [links] For practice questions and a simulation on this, go to cpabear.com. [next] Next time, the report is out, and a clock starts. We'll see how many days you have to close the file, and what you can still change after that. [date] See you there.
+[links] Write for the stranger, and you'll thank yourself next year. [next] Next time, the report is out, and a clock starts. We'll see how many days you have to close the file, and what you can still change after that.

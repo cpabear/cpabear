@@ -378,4 +378,4 @@ Let's review [ti1] the entire revenue {ADA|A D A} on one screen. [z1] First, pla
 
 ## Where to go next (outro)
 
-When you plan the question, validate the data, and inspect both the flags and what was not flagged, a revenue analytic turns raw tables into persuasive audit evidence. [links] The full Audit Data Analytics chapter, practice questions, and simulations are free on cpabear.com. [next] In the next video, we ask a question every modern auditor has to answer: can an auditor rely on what AI wrote? [date] See you there.
+[links] When you plan the question, validate the data, and inspect both the flags and what was not flagged, a revenue analytic turns raw tables into persuasive audit evidence. [next] In the next video, we ask a question every modern auditor has to answer: can an auditor rely on what AI wrote? [date] Make a guess before then.

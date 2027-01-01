@@ -158,4 +158,4 @@ answers
 
 ## Where to go next (outro)
 
-So don't ask only what it's worth. Ask where it's going, and what it cost. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you pick the asset to give. [next] In the next video, we'll leave the estate alone, and look at Ada's own retirement. She can pay the tax now, or pay it later, and we'll see which one leaves her with more. [date] See you there.
+[links] So don't ask only what it's worth. Ask where it's going, and what it cost. [next] In the next video, we'll leave the estate alone, and look at Ada's own retirement. She can pay the tax now, or pay it later, and we'll see which one leaves her with more. [date] Before then, close your eyes and list today's main points.

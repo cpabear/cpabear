@@ -321,4 +321,4 @@ Here's the whole thing on one screen. [r1] The other owners get their percentage
 
 ## Where to go next (outro)
 
-So when you see "attributable to" in an income statement, it's just telling you which owners get which part. [links] There's a free chapter on cpabear.com about everything in these four videos, with practice questions, and simulations. [next] In the next video, we'll buy a machine in euros, and watch the bill change while it sits on the desk. [date] See you there.
+[links] So when you see "attributable to" in an income statement, it's just telling you which owners get which part. [next] In the next video, we'll buy a machine in euros, and watch the bill change while it sits on the desk.

@@ -331,4 +331,4 @@ Keep six rules ready whenever you decide whether to capitalize or [ti1] deduct i
 
 ## Where to go next (outro)
 
-Ask what each dollar did: kept an asset running, made it better, or paid for a loan. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation. [next] In the next video, we'll look at MACRS and its conventions, to see how capitalized basis turns into depreciation year by year. [date] See you there.
+[links] Ask what each dollar did: kept an asset running, made it better, or paid for a loan. [next] In the next video, we'll look at MACRS and its conventions, to see how capitalized basis turns into depreciation year by year.

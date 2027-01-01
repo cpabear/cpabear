@@ -363,4 +363,4 @@ So here's what changes for a public company. [r1] The title says that the firm i
 
 ## Where to go next (outro)
 
-So the next time you open a public company's report, go and find out what its auditor thought was the hardest part. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, something really is wrong, and we'll work out which opinion it gets. [date] See you there.
+[links] So the next time you open a public company's report, go and find out what its auditor thought was the hardest part. [next] In the next video, something really is wrong, and we'll work out which opinion it gets.

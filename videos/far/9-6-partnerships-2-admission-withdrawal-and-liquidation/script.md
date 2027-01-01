@@ -342,4 +342,4 @@ So follow the capital accounts. [r1] If somebody buys in from a partner, move th
 
 ## Where to go next (outro)
 
-Whatever the partners do, somebody gains and somebody gives, and the capital accounts tell you who. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where one partner leaves and another one joins. [next] In the next video, we'll start on revenue, with the five steps that work for every contract. [date] See you there.
+[links] Whatever the partners do, somebody gains and somebody gives, and the capital accounts tell you who. [next] In the next video, we'll start on revenue, with the five steps that work for every contract. [date] Rest your eyes for a minute first.

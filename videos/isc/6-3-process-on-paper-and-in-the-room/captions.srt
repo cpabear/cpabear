@@ -689,37 +689,23 @@ it before it went out?
 That's what tracing it shows you.
 
 154
-00:07:18,910 --> 00:07:21,430
+00:07:18,913 --> 00:07:21,491
 So sit down beside somebody, and watch.
 
 155
-00:07:21,430 --> 00:07:25,475
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-156
-00:07:25,475 --> 00:07:28,350
-and a simulation on a
-process like Polar's.
-
-157
-00:07:28,350 --> 00:07:30,990
+00:07:21,491 --> 00:07:24,131
 And how should Polar fix the
 typing and the matching?
 
-158
-00:07:30,990 --> 00:07:33,695
+156
+00:07:24,131 --> 00:07:26,835
 In the next video, it could
 buy a robot, change a setting,
 
-159
-00:07:33,695 --> 00:07:35,450
+157
+00:07:26,835 --> 00:07:28,591
 or pay somebody else to do it.
 
-160
-00:07:35,450 --> 00:07:37,110
+158
+00:07:28,591 --> 00:07:30,351
 We'll work out what each one costs.
-
-161
-00:07:37,110 --> 00:07:37,970
-See you there.

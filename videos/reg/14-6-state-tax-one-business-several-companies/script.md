@@ -344,4 +344,4 @@ Here's the toolkit. [r1] A unitary group needs [r1b] common ownership and [r1c] 
 
 ## The end of the REG series (outro)
 
-That wraps up our entire REG video series, from ethics and business law all the way through individuals, business entities, exempt groups, and multistate tax. [links] Every single REG chapter, with hundreds of free practice questions and full task-based simulations, is ready for you on cpabear.com. Revisit any topic that feels shaky, practice the rules until they feel automatic, and trust your preparation. [date] Thank you for studying with us, and best of luck on exam day.
+[links] That wraps up our entire REG video series, from ethics and business law all the way through individuals, business entities, exempt groups, and multistate tax. Revisit any topic that feels shaky, practice the rules until they feel automatic, and trust your preparation. [date] Thank you for studying with us, and best of luck on exam day.

@@ -211,4 +211,4 @@ Panda has made more than $1 million a year, so it's a large corporation. [a] In 
 
 ## Where to go next (outro)
 
-So when a client's money comes in late, ask what the income really was on each date. [links] The full chapter is free on cpabear.com, along with its practice questions. [next] In the next video, a father sells some of his shares back to the company. He thinks it's a sale. But his daughter owns shares, too, and that could turn the whole thing into a dividend. [date] See you there.
+[links] So when a client's money comes in late, ask what the income really was on each date. [next] In the next video, a father sells some of his shares back to the company. He thinks it's a sale. But his daughter owns shares, too, and that could turn the whole thing into a dividend. [date] See you in a minute, or see you tomorrow.

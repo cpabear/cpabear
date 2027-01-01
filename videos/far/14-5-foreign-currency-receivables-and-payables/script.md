@@ -314,4 +314,4 @@ Here's the whole thing on one screen. [r1] A deal counts if it'll be [r1b] [z1] 
 
 ## Where to go next (outro)
 
-So the bill never changes. What changes is how many dollars it takes to pay it. [links] There's a free chapter on cpabear.com about everything in this video, with practice questions, and a simulation. [next] In the next video, we'll look at statements for a place that nobody owns. [date] See you there.
+[links] So the bill never changes. What changes is how many dollars it takes to pay it. [next] In the next video, we'll look at statements for a place that nobody owns. [date] Enjoy the rest of your day.

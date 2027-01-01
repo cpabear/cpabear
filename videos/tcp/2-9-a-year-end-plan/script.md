@@ -217,4 +217,4 @@ Ask the same thing about each one: do we already know the number? [b] [x1] The b
 
 ## Where to go next (outro)
 
-[links] The full chapter is free on cpabear.com, and it works through a bigger case, along with practice questions. [next] That's year-end planning. Next, say you own part of a business. You put in some money, it borrowed more, and now there's a big loss. How much could you really lose? We'll see in the next video. [date] See you there.
+[links] [next] That's year-end planning. Next, say you own part of a business. You put in some money, it borrowed more, and now there's a big loss. How much could you really lose? We'll see in the next video. [date] Enjoy the rest of your day.

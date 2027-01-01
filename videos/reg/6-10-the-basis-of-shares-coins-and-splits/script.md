@@ -330,4 +330,4 @@ Track [ti1] every lot and its clock. [r1] Stock and digital sales default to [r1
 
 ## Where to go next (outro)
 
-Whenever shares split or coins sit across accounts, keep each lot's cost and start date together, and every gain falls into place. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we tackle the hardest inherited-basis traps: jointly owned property, community property, the six-month alternate valuation date, and income that gets no step-up. [date] See you there.
+[links] Whenever shares split or coins sit across accounts, keep each lot's cost and start date together, and every gain falls into place. [next] In the next video, we tackle the hardest inherited-basis traps: jointly owned property, community property, the six-month alternate valuation date, and income that gets no step-up. [date] Have a pencil and some paper ready.

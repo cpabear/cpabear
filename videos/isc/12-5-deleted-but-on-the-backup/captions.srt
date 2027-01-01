@@ -611,38 +611,24 @@ for all 1,400 customers,
 and the other 1,399 still need it.
 
 140
-00:06:24,402 --> 00:06:26,656
+00:06:24,364 --> 00:06:26,619
 So when somebody tells you
 that it's been deleted,
 
 141
-00:06:26,656 --> 00:06:28,222
+00:06:26,619 --> 00:06:28,207
 ask where the copies are.
 
 142
-00:06:28,222 --> 00:06:32,158
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-143
-00:06:32,158 --> 00:06:35,182
-and a simulation on keeping
-information private.
-
-144
-00:06:35,342 --> 00:06:37,068
+00:06:28,207 --> 00:06:29,933
 In the next video,
 you've done the testing,
 
-145
-00:06:37,068 --> 00:06:38,862
+143
+00:06:29,933 --> 00:06:31,727
 and now you have to write it down.
 
-146
-00:06:38,862 --> 00:06:42,762
+144
+00:06:31,727 --> 00:06:35,547
 We'll take one bad line from a
 report, and fix it word by word.
-
-147
-00:06:42,762 --> 00:06:43,642
-See you there.

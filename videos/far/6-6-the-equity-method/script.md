@@ -329,4 +329,4 @@ Here's all of it on one screen. [r1] You use the equity method when you have [r1
 
 ## Where to go next (outro)
 
-So when a company reports income from somebody else's business, ask how much of it was really paid in cash. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you find the mistakes in a drafted account. [next] In the next video, we'll buy a second block of stock, pay more than book value, and see what happens when the losses use up the whole investment. [date] See you there.
+[links] So when a company reports income from somebody else's business, ask how much of it was really paid in cash. [next] In the next video, we'll buy a second block of stock, pay more than book value, and see what happens when the losses use up the whole investment.

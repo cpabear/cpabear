@@ -334,4 +334,4 @@ So here's how you place a number. [r1] Leave the controls [z1] out of it. [r2] A
 
 ## Where to go next (outro)
 
-So the risky number isn't always the biggest one. Often, it's the one that somebody had to guess. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] Now you know where the risks are. In the next video, we choose a test that fits each one. [date] See you there.
+[links] So the risky number isn't always the biggest one. Often, it's the one that somebody had to guess. [next] Now you know where the risks are. In the next video, we choose a test that fits each one.

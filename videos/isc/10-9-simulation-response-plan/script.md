@@ -225,4 +225,4 @@ Here's what to keep for the next one. [r1] Settle the level first, [r1b] because
 
 ## Where to go next (outro)
 
-So a report can have every time right, and still be wrong about what they mean. [links] This simulation's free on cpabear.com, along with others on protecting data, and the full chapter. [next] In the next video, a payroll company gets four messages on a Monday morning. All of them ask for a {SOC|sock} report, and each of them needs a different one. [date] See you there.
+[links] So a report can have every time right, and still be wrong about what they mean. [next] In the next video, a payroll company gets four messages on a Monday morning. All of them ask for a {SOC|sock} report, and each of them needs a different one.

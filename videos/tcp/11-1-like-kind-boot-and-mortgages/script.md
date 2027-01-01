@@ -198,4 +198,4 @@ Start with the boot. Bear gets rid of $300,000 of debt and takes on $200,000, so
 
 ## Where to go next (outro)
 
-So the next time somebody says that no cash changed hands, ask about the loans. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this. [next] Ravi and Elsa traded on the same day, and most exchanges don't work that way. In the next video, we'll sell one building first and find the other one later, and there'll be a clock running. [date] See you there.
+[links] So the next time somebody says that no cash changed hands, ask about the loans. [next] Ravi and Elsa traded on the same day, and most exchanges don't work that way. In the next video, we'll sell one building first and find the other one later, and there'll be a clock running. [date] Have a good day.

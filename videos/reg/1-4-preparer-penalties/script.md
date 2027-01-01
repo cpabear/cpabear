@@ -328,4 +328,4 @@ Here's the whole thing. [r1] If a preparer should have known, it's [z1] half the
 
 ## Where to go next (outro)
 
-So when you see a preparer with a bad return, look for two things: what they charged, and what they knew. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on these penalties. [next] In the next video, we'll take one return that a lot of people worked on, and see who counts as a preparer, and which step each one missed. [date] See you there.
+[links] So when you see a preparer with a bad return, look for two things: what they charged, and what they knew. [next] In the next video, we'll take one return that a lot of people worked on, and see who counts as a preparer, and which step each one missed.

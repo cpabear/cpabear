@@ -328,4 +328,4 @@ Here are discounts, commitments, [ti1] and pledged goods on one screen. [r1] Und
 
 ## Where to go next (outro)
 
-Look past the invoice and the contract title to who holds control and what the goods truly cost, and every inventory trap disappears. [links] The full Inventory chapter is free on cpabear.com, with practice questions and simulations. [next] In the next video, we open property, plant, and equipment with the one test that decides what goes into the cost of an asset. [date] See you there.
+[links] Look past the invoice and the contract title to who holds control and what the goods truly cost, and every inventory trap disappears. [next] In the next video, we open property, plant, and equipment with the one test that decides what goes into the cost of an asset.

@@ -550,30 +550,25 @@ And $300,000 is right for a person,
 but Grizzly is a corporation.
 
 123
-00:07:51,091 --> 00:07:56,531
+00:07:51,080 --> 00:07:56,455
 So the next time you see a price, ask
 if it's above the cost or below it.
 
 124
-00:07:56,531 --> 00:08:01,811
-The full chapter is free on cpabear.com,
-along with practice questions.
-
-125
-00:08:01,811 --> 00:08:05,513
+00:07:56,455 --> 00:08:00,157
 In the next video, somebody else
 has already filled in the form,
 
-126
-00:08:05,513 --> 00:08:08,771
+125
+00:08:00,157 --> 00:08:03,415
 and the software has a couple
 of complaints about it.
 
-127
-00:08:08,771 --> 00:08:14,051
+126
+00:08:03,415 --> 00:08:08,695
 We'll work through a full simulation,
 and review a draft Form 4797.
 
-128
-00:08:14,051 --> 00:08:15,083
+127
+00:08:08,695 --> 00:08:09,727
 See you there.

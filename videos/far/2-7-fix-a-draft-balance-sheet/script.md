@@ -386,4 +386,4 @@ Here it is on one screen. [r1] In the bank's letter, look for cash that's locked
 
 ## Where to go next (outro)
 
-That's how to check a draft balance sheet. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this topic. [next] In the next video, we'll do the same with a draft income statement, where moving a line can change the profit people look at. [date] See you there.
+[links] That's how to check a draft balance sheet. [next] In the next video, we'll do the same with a draft income statement, where moving a line can change the profit people look at.

@@ -322,4 +322,4 @@ So here's how an auditor finds the risks before testing a single balance. [r1] S
 
 ## Where to go next (outro)
 
-Finding the clues is half the battle; turning each clue into the right risk comes next. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we open a company's memos, board minutes, and trial balance numbers, and turn every clue into the right level, account, and assertion. [date] See you there.
+[links] Finding the clues is half the battle; turning each clue into the right risk comes next. [next] In the next video, we open a company's memos, board minutes, and trial balance numbers, and turn every clue into the right level, account, and assertion.

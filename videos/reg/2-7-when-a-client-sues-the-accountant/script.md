@@ -306,4 +306,4 @@ Here's the whole thing. [r1] For a broken promise, show [z1] the contract, the b
 
 ## Where to go next (outro)
 
-So before you decide who pays, ask what the mistake really cost. [links] The full chapter is free on cpabear.com, with practice questions, and a simulation on who can sue an accountant, and for what. [next] In the next video, the people who sue never hired the CPA. They only read the work, and trusted it. We'll see who can win. [date] See you there.
+[links] So before you decide who pays, ask what the mistake really cost. [next] In the next video, the people who sue never hired the CPA. They only read the work, and trusted it. We'll see who can win.

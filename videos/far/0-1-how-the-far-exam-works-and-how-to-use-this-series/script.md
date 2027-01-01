@@ -345,4 +345,4 @@ Here's the whole thing. [z1] FAR has three areas, and they're [zz1] nearly the s
 
 ## Where to go next (outro)
 
-So that's the exam, and that's the plan. [links] The textbook, the practice questions, the simulations, and the flashcards are free on cpabear.com. [next] In the next video, we'll start from nothing at all. We'll put accounts, debits, and credits in one picture, so you can work out which side goes up, and not have to memorize it. [date] See you there.
+[links] So that's the exam, and that's the plan. [next] In the next video, we'll start from nothing at all. We'll put accounts, debits, and credits in one picture, so you can work out which side goes up, and not have to memorize it. [date] See you there.
