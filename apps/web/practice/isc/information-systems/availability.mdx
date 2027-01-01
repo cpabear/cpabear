@@ -27,6 +27,17 @@ After a storm closed its main office for two days last year, Bear Co.'s board as
 
 Business resiliency is an organization's ability to anticipate, absorb, respond to, and recover from disruptions, whether the cause is a cyberattack, a storm, an equipment failure, or a pandemic. It is the broad goal, and two plans put it into practice: the business continuity plan keeps critical business functions running during and after a disruption, and the disaster recovery plan, usually a component of the BCP, restores the IT systems and data behind them. The business impact analysis decides what those plans protect first and how fast. Strengthening Bear's resiliency could mean improving any of them, but the term names the ability, not a particular plan or analysis.
 
+```drawing
+id: FIG-ISC-00279
+# An ability, and the plans that put it into practice
+text: Business resiliency: The ability to get through a disruption: Business continuity plan: Keeps critical functions running; Disaster recovery plan: Restores the IT systems and data; Business impact analysis: Decides what comes first.
+tree
+- __Business resiliency__ ;; The ability to get through a disruption
+  - Business continuity plan ;; Keeps critical functions running
+  - Disaster recovery plan ;; Restores the IT systems and data
+  - Business impact analysis ;; Decides what comes first
+```
+
 </MultipleChoice>
 
 ## Alternate Processing Sites {/* #alternate-processing-sites */}
@@ -47,6 +58,17 @@ Panda Industries' business impact analysis sets a recovery time objective of 30 
   > Equipment must be delivered and installed, which takes days to weeks, so a cold site can meet a 30-day objective, and it is the lowest-cost site.
 
 The recovery site must meet the recovery time objective first, and among the sites that do, the cheapest is the best fit. A hot site resumes in minutes to hours at the highest cost, a warm site in hours to days at moderate cost, and a cold site in days to weeks at the lowest cost. With 30 days allowed, a cold site, where equipment is delivered and installed after the disaster, is fast enough, and anything faster spends money on speed the fixed asset system does not need. The 45-day maximum tolerable downtime is the outer limit; the site is chosen to meet the shorter recovery time objective.
+
+```drawing
+id: FIG-ISC-00280
+# Anything faster pays for speed Panda does not need
+text: A timeline. Disaster. 30 days: The objective. 45 days: The outer limit. A period: Cold site: days to weeks.
+timeline 0..45
+- 0 w=300 Disaster
+- 30 w=340 30 days ;; The objective
+- 45 w=340 45 days ;; The outer limit
+- span green 0..21 Cold site: days to weeks
+```
 
 </MultipleChoice>
 
@@ -69,6 +91,21 @@ The single power supply inside Grizzly Inc.'s ERP server failed, and the server 
 
 Power protections are layered, and each covers a different failure. The UPS carries the first minutes of a utility outage, the generator carries the load for hours or days once it starts, and redundant power paths, such as two utility feeds or two power supplies in each server on separate circuits, keep one failed component from stopping the equipment. Grizzly's outage was not a utility failure, so the UPS and the generator never had anything to do: the single power supply inside the server failed. Only a second power supply in the server would have kept it running. The monthly tests of the UPS and generator are sound practice, but they protect against a different failure.
 
+```drawing
+id: FIG-ISC-00281
+# The power never went off, so two layers sat idle
+text: A table. UPS, What it covers: The first minutes without utility power; Helps here?: No. Generator, What it covers: Hours or days without utility power; Helps here?: No. Second power supply, What it covers: A failed part inside the server; Helps here?: Yes.
+table Protection | What it covers | Helps here?
+- UPS | The first minutes without utility power | No
+- Generator | Hours or days without utility power | No
+- __Second power supply__ | A failed part inside the server | Yes
+[phone]
+table Protection | Covers | Helps?
+- UPS | Power cut: first minutes | No
+- Generator | Power cut: hours or days | No
+- __Second supply__ | A failed part | Yes
+```
+
 </MultipleChoice>
 
 ## Mirroring and Replication {/* #mirroring-and-replication */}
@@ -89,6 +126,19 @@ Kodiak Corp. mirrors its accounting database in real time to a second data cente
   > A week of wrong postings is copied to the mirror as faithfully as correct ones. Going back to the data as it stood before the change takes a backup from before it.
 
 Mirroring keeps an exact, real-time copy on a separate disk or system, so it protects against the loss of whatever holds the primary copy: a disk, a server, or a whole site. A fire at the primary data center leaves the mirror 30 miles away intact and current, and Kodiak fails over with essentially no data loss. A mirror copies everything, though, including mistakes: a deletion, encrypted files, and a week of wrong postings all reach it as faithfully as good transactions. For those events, Kodiak must restore a backup taken before the damage began, which is why mirroring supplements backups and never replaces them.
+
+```drawing
+id: FIG-ISC-00282
+# A mirror survives a fire but repeats every mistake
+text: Fail over to the mirror: A fire at the primary site. Go back to an older backup: A mistaken deletion; Files encrypted by ransomware; A week of wrong postings.
+buckets
+- Fail over to the mirror
+  - __A fire at the primary site__
+- Go back to an older backup
+  - A mistaken deletion
+  - Files encrypted by ransomware
+  - A week of wrong postings
+```
 
 </MultipleChoice>
 
@@ -111,6 +161,21 @@ Bear Co. needs a storage array for its ERP database with at least 12 TB of usabl
 
 Surviving any two disk failures points to RAID 6, which stripes data with two sets of parity and gives up two disks' worth of space. Usable space is (number of disks - 2) × 3 TB, so 12 TB takes 12 ÷ 3 + 2 = 6 disks. RAID 5 would reach 12 TB with 5 disks but survives only one failure, and RAID 10 would need 8 disks and could still lose data if both disks of one mirrored pair failed. The price of each disk does not enter the count. Whatever the level, the array still needs backups, because RAID copies a deletion or an encrypted file to every disk.
 
+```drawing
+id: FIG-ISC-00283
+# Three ways to get 12 TB from 3 TB disks
+text: Bars to compare. RAID 5, 5 disks: survives one failure: 12 TB (usable) and 3 TB (parity). RAID 6, 6 disks: survives any two: 12 TB and 6 TB (parity). RAID 10, 8 disks: not always two: 12 TB and 12 TB (mirror copies).
+stack max=24 RAID 5, 5 disks: survives one failure
+- gray 12 12 TB ;; Usable
+- dark 3 3 TB ;; Parity
+stack max=24 RAID 6, 6 disks: __survives any two__
+- green 12 12 TB
+- dark 6 6 TB ;; Parity
+stack max=24 RAID 10, 8 disks: not always two
+- gray 12 12 TB
+- dark 12 12 TB ;; Mirror copies
+```
+
 </MultipleChoice>
 
 ## Business Impact Analysis (BIA) {/* #business-impact-analysis-bia */}
@@ -132,6 +197,23 @@ Polar Inc. could re-enter up to 6 hours of lost orders from paper forms. Custome
 
 A business impact analysis sets objectives from what a disruption would do to the business. The recovery point objective is the largest acceptable data loss, measured in time: Polar can re-enter 6 hours of orders from paper, so the RPO is 6 hours, and the order system must be backed up or replicated at least that often. The recovery time objective is the longest acceptable time to restore the function: customers tolerate 12 hours. The maximum tolerable downtime is 4 days, or 96 hours, the point at which customers leave for good, and the RTO sits well inside it. IT's current 8-hour restore meets the 12-hour RTO, but it is a fact to test against the objective, not the objective itself.
 
+```drawing
+id: FIG-ISC-00284
+# Each fact about the business sets its own measure
+text: A table. It can enter 6 hours of orders again: Recovery point: 6 hours. Customers accept a 12-hour delay: Recovery time: 12 hours. Customers leave after 4 days: Maximum downtime: 96 hours. IT can restore in 8 hours: Nothing: it meets the 12 hours.
+table What Polar knows | Sets
+- It can enter 6 hours of orders again | __Recovery point: 6 hours__
+- Customers accept a 12-hour delay | __Recovery time: 12 hours__
+- Customers leave after 4 days | Maximum downtime: 96 hours
+- IT can restore in 8 hours | Nothing: it meets the 12 hours
+[phone]
+table Polar knows | Sets
+- 6 hours can be entered again | __Recovery point__
+- 12-hour delay is accepted | __Recovery time__
+- Customers leave after 4 days | Maximum downtime
+- IT restores in 8 hours | Nothing
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00853">
@@ -148,6 +230,17 @@ An outage of Grizzly Inc.'s online store would lose about \$8,000 of sales an ho
   > Harm that cannot be undone marks the maximum tolerable downtime, but for payroll that point is days away. The store's harm starts at once, so it needs the shorter objective.
 
 A business impact analysis assesses the impact of a disruption on each function, financial, operational, legal, and reputational, and how that impact grows over time, and then sets recovery objectives from it. The recovery time objective is the longest acceptable time to restore a function. Grizzly's store starts losing about \$8,000 of sales in the first hour, so its RTO must be measured in hours. Payroll causes no harm for five days, so it can wait much longer, though it must be back before payday, when the penalties would start. Severe harm far off calls for a later deadline, not an earlier one: the timing of the harm, not its kind, decides which function must come back first.
+
+```drawing
+id: FIG-ISC-00285
+# When the harm starts decides who comes back first
+text: A timeline of five days from an outage to payday. The online store loses $8,000 an hour from the start. Payroll does no harm until payday, when its harm begins.
+timeline 0..5
+- 0 Outage
+- 5 Payday ;; Payroll's harm begins
+- span green 0..5 Online store: loses $8,000 an hour
+- span row=2 gray 0..5 Payroll: no harm yet
+```
 
 </MultipleChoice>
 
@@ -170,6 +263,17 @@ Kingfisher Industries' cloud ERP provider promises 99.5% availability during an 
 
 Availability is (agreed service time - downtime) ÷ agreed service time, so the most downtime allowed is the agreed service time times the share that may be lost. Kingfisher's agreed service time is 12 hours a day for 22 business days, or 264 hours. At 99.5% availability, the provider may lose 0.5% of that: 264 × 0.005 = 1.32 hours, about 79 minutes. The Saturday maintenance falls outside the agreed service time, so it is not downtime under the agreement and uses none of the allowance.
 
+```drawing
+id: FIG-ISC-00286
+# Only the agreed hours earn an allowance for downtime
+text: A table. Agreed in a day, 7 a.m. to 7 p.m.: 12. Times 22 business days: 264. Times the 0.5% that may be lost: 1.32. Saturday maintenance is outside the 264 hours.
+table | Hours
+- Agreed in a day, 7 a.m. to 7 p.m. | 12
+- Times 22 business days | 264
+- (total) Times the 0.5% that may be lost | __1.32__
+small Saturday maintenance is outside the 264 hours.
+```
+
 </MultipleChoice>
 
 ## Availability from MTBF and MTTR {/* #availability-from-mtbf-and-mttr */}
@@ -190,6 +294,21 @@ Panda Industries' warehouse system runs an average of 594 hours between failures
   > A failure noticed at once is repaired sooner, because no time passes before anyone knows of it. That lowers the MTTR.
 
 Availability is MTBF ÷ (MTBF + MTTR), so there are two ways to raise it. Fewer failures raise the MTBF: more reliable hardware, redundant components, and disciplined change management. Faster repairs lower the MTTR: monitoring that detects a failure at once, spare parts on hand, documented recovery procedures, and automatic failover. Panda's system is now at 594 ÷ (594 + 6) = 99%. Monitoring works on the repair side: if it cut the average repair to 4 hours, availability would rise to 594 ÷ 598, about 99.33%. Cutting repair time is often the cheaper route.
+
+```drawing
+id: FIG-ISC-00287
+# Fail less often, or get back up sooner
+text: Fewer failures: Raise the MTBF: More reliable servers; Redundant disks and fans; Every change tested. Faster repairs: Lower the MTTR: An alert at once; Spare parts on hand; Automatic failover.
+buckets
+- Fewer failures ;; Raise the MTBF
+  - More reliable servers
+  - Redundant disks and fans
+  - Every change tested
+- Faster repairs ;; Lower the MTTR
+  - __An alert at once__
+  - Spare parts on hand
+  - Automatic failover
+```
 
 </MultipleChoice>
 
@@ -212,6 +331,19 @@ Panda Industries takes a full backup of a database every Saturday night and a pa
 
 A differential backup copies everything changed since the last full backup, so a restore needs the full backup and the latest differential: Saturday's full backup and Wednesday night's differential, 2 sets. An incremental backup copies only what changed since the last backup of any type, so a restore needs the full backup and every incremental since, in order: Saturday's full backup and the Sunday, Monday, Tuesday, and Wednesday incrementals, 5 sets. That is the trade-off: incrementals are the quickest to take and use the least storage, but they are the slowest to restore.
 
+```drawing
+id: FIG-ISC-00288
+# Which nights' backups Panda has to restore
+text: A table. Saturday, full, Differential: Restore; Incremental: Restore. Sunday, Incremental: Restore. Monday, Incremental: Restore. Tuesday, Incremental: Restore. Wednesday, Differential: Restore; Incremental: Restore. Sets, Differential: 2; Incremental: 5.
+table Night | Differential | Incremental
+- Saturday, full | Restore | Restore
+- Sunday | | Restore
+- Monday | | Restore
+- Tuesday | | Restore
+- Wednesday | Restore | Restore
+- (total) Sets | 2 | 5
+```
+
 </MultipleChoice>
 
 ## Recovery Considerations {/* #recovery-considerations */}
@@ -233,6 +365,18 @@ Polar Inc.'s billing system has a recovery point objective of 4 hours and a reco
 
 Evaluate a backup strategy one question at a time. Frequency: backups every 3 hours meet the 4-hour RPO. Restore time: the tested restore of 20 hours meets the 24-hour RTO, and the procedure is documented. Protection: the backups are encrypted. Location: the backups sit on a disk inside the production server, so anything that destroys or locks up the server, from a hardware failure to a fire to ransomware, takes the backups with it. Polar should copy them to a separate location, off site, and keep at least one copy offline or unchangeable.
 
+```drawing
+id: FIG-ISC-00289
+# Three good answers and one weakness
+text: Questions in order. Do backups run at least every 4 hours? If no: A weakness. Does a restore fit within 24 hours? If no: A weakness. Are the backups encrypted? If no: A weakness. Are they kept away from production? If no: Lost with the server. At the end: A sound strategy.
+fork
+- Do backups run at least every 4 hours? | No > A weakness
+- Does a restore fit within 24 hours? | No > A weakness
+- Are the backups encrypted? | No > A weakness
+- Are they kept away from production? | No > __Lost with the server__
+- (end) A sound strategy
+```
+
 </MultipleChoice>
 
 ## Backup Retention and the 3-2-1 Rule {/* #backup-retention-and-the-3-2-1-rule */}
@@ -253,6 +397,19 @@ Kodiak Corp. keeps its accounting data in a production database, a replica at a 
   > Removing the ransomware stops further damage, but the files it already encrypted stay encrypted. Production is the copy that was attacked.
 
 Each copy guards against a different failure. Replication gives a fast failover after an outage, but it copies an attack as faithfully as good data. A backup that can be reached over the network can be found and encrypted, because ransomware looks for backups. That is why many organizations, beyond the 3-2-1 rule's three copies on two types of storage with one off site, keep one copy offline or immutable. Kodiak's tape in the vault is that copy: it restores clean data as of the day it was taken, and the work entered since then must be entered again.
+
+```drawing
+id: FIG-ISC-00290
+# Ransomware cannot encrypt what it cannot reach
+text: On the network: Encrypted: Production database; Replica; Backup on the appliance. Offline: Clean: Weekly tape in the vault.
+buckets
+- On the network ;; Encrypted
+  - Production database
+  - Replica
+  - Backup on the appliance
+- Offline ;; Clean
+  - __Weekly tape in the vault__
+```
 
 </MultipleChoice>
 

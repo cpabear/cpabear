@@ -59,7 +59,7 @@ The fixed overhead rate is \$200,000 ÷ 10,000 = \$20 a unit, so \$160,000 is al
 ```drawing
 id: FIG-FAR-00361
 # The strike's idle capacity never reaches inventory
-text: A running total: Direct materials, $30; direct labor, plus $20; variable overhead, plus $10; fixed overhead, plus $20; Cost of a unit, $80. Costs for each of 8,000 units. Fixed overhead is $200,000 over the normal 10,000.
+text: A running total: Direct materials, $30; direct labor, plus $20; variable overhead, plus $10; fixed overhead, plus $20; cost of a unit, $80. Costs for each of 8,000 units. Fixed overhead is $200,000 over the normal 10,000.
 bridge h=340 $
 - (start) Direct materials | 30
 - Direct labor | +20
@@ -97,7 +97,7 @@ Inventory cost is the purchase price, net of purchase discounts, plus the costs 
 ```drawing
 id: FIG-FAR-00362
 # What it takes to get the goods to the shelf
-text: A running total: Price, net of the discount, $78,400; freight-in, plus $3,000; insurance, plus $1,200; Cost of the goods, $82,600.
+text: A running total: Price, net of the discount, $78,400; freight-in, plus $3,000; insurance, plus $1,200; cost of the goods, $82,600.
 bridge h=340 min=70000 $
 - (start) Price, net of // the discount | 78400
 - Freight-in | +3000
@@ -1047,7 +1047,7 @@ Goods available for sale are \$80,000 + \$320,000 - \$6,000 + \$10,000 = \$404,0
 ```drawing
 id: FIG-FAR-00376
 # What should have been there, less what was saved
-text: A running total: Goods available, $404,000; estimated cost of sales, minus $360,000; salvaged, minus $8,000; Destroyed, $36,000.
+text: A running total: Goods available, $404,000; estimated cost of sales, minus $360,000; salvaged, minus $8,000; destroyed, $36,000.
 bridge h=360 $
 - (start) Goods // available | 404000
 - Estimated // cost of sales | -360000
@@ -1122,7 +1122,7 @@ Goods available at cost are \$192,000, including freight-in. At retail, before m
 ```drawing
 id: FIG-FAR-00377
 # Markdowns come off only after the ratio
-text: A running total: Available at retail, $320,000; net markdowns, minus $12,000; net sales, minus $248,000; On hand at retail, $60,000. At the 60% ratio, what is on hand is $36,000 at cost.
+text: A running total: Available at retail, $320,000; net markdowns, minus $12,000; net sales, minus $248,000; on hand at retail, $60,000. At the 60% ratio, what is on hand is $36,000 at cost.
 bridge h=360 $
 - (start) Available // at retail | 320000
 - Net // markdowns | -12000
@@ -1235,7 +1235,7 @@ The conventional ratio is \$195,000 ÷ \$300,000 = 65%. Net sales are \$240,000 
 ```drawing
 id: FIG-FAR-00379
 # From goods available to goods on hand, at retail
-text: A running total: Available, $300,000; net markdowns, minus $12,000; net sales, minus $232,000; employee discounts, minus $4,000; shrinkage, minus $2,000; On hand, $50,000. At the 65% ratio, what is on hand is $32,500 at cost.
+text: A running total: Available, $300,000; net markdowns, minus $12,000; net sales, minus $232,000; employee discounts, minus $4,000; shrinkage, minus $2,000; on hand, $50,000. At the 65% ratio, what is on hand is $32,500 at cost.
 bridge h=360 $
 - (start) Available | 300000
 - Net // markdowns | -12000
@@ -1519,7 +1519,7 @@ Goods available for sale are \$50,000 + \$210,000 = \$260,000. With a 25% gross 
 ```drawing
 id: FIG-FAR-00385
 # Goods on the road did not burn
-text: A running total: Goods available, $260,000; estimated cost of sales, minus $195,000; still in transit, minus $12,000; Destroyed, $53,000.
+text: A running total: Goods available, $260,000; estimated cost of sales, minus $195,000; still in transit, minus $12,000; destroyed, $53,000.
 bridge h=360 $
 - (start) Goods // available | 260000
 - Estimated // cost of sales | -195000
@@ -1565,7 +1565,7 @@ Dr. Cost of goods sold[x] 5,000
 ```drawing
 id: FIG-FAR-00386
 # Record the receipt before you call it shrinkage
-text: A running total: Perpetual records, $84,000; goods received, plus $1,500; shrinkage, minus $5,000; The count, $80,500.
+text: A running total: Perpetual records, $84,000; goods received, plus $1,500; shrinkage, minus $5,000; the count, $80,500.
 bridge h=340 min=75000 $
 - (start) Perpetual // records | 84000
 - Goods received | +1500

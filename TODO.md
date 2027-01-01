@@ -32,6 +32,19 @@ The code is in place (`worker/apple.ts`), but the Apple button shows only once p
 
 `apps/mobile` has the textbook, practice questions, and flashcards, and is in neither store. "What it does not do yet" and "Before the first release" in [its README](apps/mobile/README.md) list what is left, in an order that works: the license and the price first, since they decide the rest; then the store accounts, updates over the air, and the privacy policy. Saved progress and sign-in come after that, and need changes to the Worker too.
 
+## Draw the rest of the explanations
+
+The project's owner wants a drawing in as many explanations of multiple-choice questions as it helps (see Drawings in explanations in `AGENTS.md`). 1,210 of the 9,570 questions have one: nearly all of those in these 27 chapters and their practice sets, out of 231.
+
+- **FAR:** Cash and Receivables; Inventory; Property, Plant, and Equipment (PP&E); Long-Term Liabilities and Bonds Payable; Lease Accounting; Revenue Recognition: The Five-Step Model.
+- **AUD:** Sampling for Substantive Tests; Sampling for Tests of Controls; Audit Reports: Unmodified and Modified Opinions; Subsequent Events; SEC, PCAOB, and Other Independence Rules.
+- **REG:** Determination of Basis; Gains and Losses; S Corporation; Loss Limitations.
+- **BAR:** Variance Analysis; Investment Alternatives and Financial Valuation Decision Models; Managing Receivables, Inventory, and Payables; Derivatives and Hedge Accounting.
+- **ISC:** Incident Response; SQL Joins and Query Review; SQL Queries; Availability.
+- **TCP:** Partnerships; Gift Taxation Compliance and Planning; Passive Activity and At-Risk Loss Limitations; Nontaxable Disposition of Assets.
+
+Work a chapter at a time with its practice set, as `apps/web/content/research/question-drawings.md` says, and add the chapter here once it is done. `/admin/figures?in=questions` shows what there is. A chapter takes an agent about three minutes and 75,000 tokens, and several can work on different sections at once, as long as only one of them runs `npm run write-figure-ids`, at the end.
+
 ## Show the drawings of explanations in the mobile app
 
 On the site, many questions' explanations end with a drawing (see Drawings in explanations in `AGENTS.md`). The app shows the explanation without it, because it draws everything with native views and a drawing is HTML and SVG.

@@ -45,6 +45,27 @@ At the start of 2026, Jamie's outside basis in Grizzly Partners LP is \$40,000. 
 
 Start with the increases: \$40,000 + \$5,000 of tax-exempt interest = \$45,000. Then subtract the distributions, the \$10,000 of cash and the \$10,000 decrease in Jamie's share of liabilities, which is treated as cash: \$25,000. The loss comes last and is limited to that basis, so Jamie deducts \$25,000, Jamie's basis falls to zero, and \$35,000 of the loss is suspended.
 
+```drawing
+id: FIG-TCP-00211
+# The loss comes last, when $25,000 of basis is left
+text: A running total: Start of 2026, $40,000; tax-exempt interest, plus $5,000; cash, minus $10,000; smaller share of debts, minus $10,000; left for the loss, $25,000. $25,000 of the $60,000 loss is deducted, and $35,000 waits.
+bridge h=360 $
+- (start) Start of 2026 | 40000
+- Tax-exempt // interest | +5000
+- Cash | -10000
+- Smaller share // of debts | -10000
+- (total) Left for // the loss | 25000
+small $25,000 of the $60,000 loss is deducted, and $35,000 waits.
+[phone]
+table | Amount
+- Start of 2026 | $40,000
+- Tax-exempt interest | 5,000
+- Cash | (10,000)
+- Smaller share of debts | (10,000)
+- (total) Left for the loss | $25,000
+small $25,000 of the $60,000 loss is deducted, and $35,000 waits.
+```
+
 </MultipleChoice>
 
 ### Contributions of Property (§721) {/* #contributions-of-property-721 */}
@@ -88,6 +109,18 @@ Alex and Blake form Kodiak Partners as equal partners. Alex contributes land wit
 
 Alex is relieved of the \$150,000 mortgage but takes on a \$75,000 share of it as a partnership liability, a net deemed distribution of \$75,000. That exceeds his \$50,000 basis in the land, so he recognizes \$25,000 of gain and his outside basis is zero. Blake's share of the mortgage, \$75,000, is a deemed cash contribution, so his outside basis is \$100,000 + \$75,000 = \$175,000.
 
+```drawing
+id: FIG-TCP-00212
+# Alex hands over $150,000 of debt and takes back half
+text: A table. Contributed, at basis, Alex: $50,000; Blake: $100,000. Mortgage handed over, Alex: (150,000); Blake: 0. Half of the mortgage, Alex: 75,000; Blake: 75,000. Result, Alex: ($25,000); Blake: $175,000. A basis stops at $0, so Alex's $25,000 below zero is gain.
+table | Alex | Blake
+- Contributed, at basis | $50,000 | $100,000
+- Mortgage handed over | (150,000) | 0
+- Half of the mortgage | 75,000 | 75,000
+- (total) Result | ($25,000) | $175,000
+small A basis stops at $0, so Alex's $25,000 below zero is gain.
+```
+
 </MultipleChoice>
 
 #### The Partner's Holding Period {/* #the-partners-holding-period */}
@@ -114,6 +147,18 @@ On April 1, 2026, Blake contributes \$20,000 of cash and a lot he has held as an
   > This lets the lot's holding period cover the whole interest. The quarter received for cash has a holding period that began on April 2, 2026.
 
 Blake's outside basis is the \$20,000 of cash plus his \$30,000 basis in the lot, \$50,000, so his gain is \$90,000 - \$50,000 = \$40,000, all capital because Kodiak has no hot assets. He received \$60,000 / \$80,000 = 3/4 of the interest for the lot, a capital asset held since 2019, and that part includes the lot's holding period. The other 1/4, received for cash, was held for only seven months. The gain is split the same way: \$30,000 long-term and \$10,000 short-term.
+
+```drawing
+id: FIG-TCP-00213
+# Three-fourths of the interest was paid for with the lot
+text: Bars to compare. The interest: $80,000: $60,000 (for the lot, held since 2019) and $20,000 (for cash). The gain: $40,000: $30,000 (long-term) and $10,000 (short-term).
+stack max=80000 The interest: $80,000
+- green 60000 $60,000 ;; For the lot, held since 2019
+- gray 20000 $20,000 ;; For cash
+stack max=80000 The gain: $40,000
+- green 30000 $30,000 ;; Long-term
+- gray 10000 $10,000 ;; Short-term
+```
 
 </MultipleChoice>
 
@@ -165,6 +210,23 @@ Grizzly Partners LP, in which Sarah is a limited partner with a 40% share of pro
 
 The recourse loan is allocated entirely to Jamie, who bears its risk of loss. The two nonrecourse liabilities are shared by profit ratios, so Sarah's outside basis increases by 40% × (\$50,000 + \$200,000) = \$100,000. For the at-risk rules, nonrecourse debt counts only if it is qualified nonrecourse financing, so her amount at risk increases by 40% × \$200,000 = \$80,000.
 
+```drawing
+id: FIG-TCP-00214
+# The seller's note adds to basis, but not at risk
+text: A table. Recourse bank loan: all Jamie's, Sarah's basis: $0; Sarah at risk: $0. Seller's note: 40% of $50,000, Sarah's basis: 20,000; Sarah at risk: 0. Mortgage: 40% of $200,000, Sarah's basis: 80,000; Sarah at risk: 80,000. Total, Sarah's basis: $100,000; Sarah at risk: $80,000.
+table Loan | Sarah's basis | Sarah at risk
+- Recourse bank loan: all Jamie's | $0 | $0
+- Seller's note: 40% of $50,000 | 20,000 | 0
+- Mortgage: 40% of $200,000 | 80,000 | 80,000
+- (total) Total | $100,000 | $80,000
+[phone]
+table Loan | Basis | At risk
+- Bank loan: Jamie's | $0 | $0
+- Seller's note | 20,000 | 0
+- Mortgage | 80,000 | 80,000
+- (total) Sarah's | $100,000 | $80,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00359">
@@ -181,6 +243,16 @@ Sarah, a limited partner, has a 40% share of the profits and losses of Grizzly P
   > This also gives Sarah 40% of the recourse bank loan. A recourse liability goes to the partner who bears its economic risk of loss, here Jamie.
 
 When a partner lends money to the partnership and no other partner is liable on the loan, the lender bears the risk of loss, so it is a recourse liability allocated entirely to that partner: all \$60,000 goes to Sarah. The bank's recourse loan goes to Jamie, who bears its risk of loss. The nonrecourse note is shared by profit ratios, 40% × \$100,000 = \$40,000 to Sarah. Her outside basis increases by \$60,000 + \$40,000 = \$100,000. The 7% interest Grizzly pays her is income to her and does not change her basis.
+
+```drawing
+id: FIG-TCP-00215
+# Sarah's own loan counts in full, not at 40%
+text: A bar. Added to Sarah's outside basis: $100,000: $60,000 (Sarah's own loan, all of it) and $40,000 (40% of the nonrecourse note). The bank's recourse loan is all Jamie's.
+stack max=100000 Added to Sarah's outside basis: $100,000
+- green 60000 $60,000 ;; Sarah's own loan, all of it
+- gray 40000 $40,000 ;; 40% of the nonrecourse note
+small The bank's recourse loan is all Jamie's.
+```
 
 </MultipleChoice>
 
@@ -242,6 +314,16 @@ Kodiak has no business purpose for a different year and makes no election to use
 
 The tests apply in order. Majority interest: no group of partners with the same tax year owns more than 50% of profits and capital (June 30 partners own 50%, calendar-year partners 46%). Principal partners: the partners owning 5% or more are Polar and Panda, and both use June 30, so Kodiak must use a June 30 year. Least aggregate deferral is never reached.
 
+```drawing
+id: FIG-TCP-00216
+# Exactly half is not a majority, so the second test decides
+text: Questions in order. Do over 50% share a tax year? (June 30 has exactly 50%). If yes: Use that year. Do all partners with 5% or more share one? (Polar and Panda do). If yes: Use June 30. At the end: Use the year with the least deferral.
+fork
+- Do over 50% share a tax year? ;; June 30 has exactly 50% | Yes > Use that year
+- Do all partners with 5% or more share one? ;; Polar and Panda do | Yes > __Use June 30__
+- (end) Use the year with the least deferral
+```
+
 </MultipleChoice>
 
 ### Optional Basis Adjustment (§754) {/* #optional-basis-adjustment-754 */}
@@ -279,6 +361,16 @@ Kodiak Partners has no Section 754 election in effect and no liabilities. Its as
 
 Without a §754 election, a §743(b) adjustment is still required when the partnership has a substantial built-in loss at the time of the transfer. One test is whether its inside basis exceeds the FMV of its property by more than \$250,000, and Kodiak's does, by \$400,000. Pat's adjustment is his \$275,000 outside basis minus his 25% share of inside basis, \$375,000, or a \$100,000 decrease. The rule keeps Pat from deducting a loss that arose before he bought in.
 
+```drawing
+id: FIG-TCP-00217
+# A built-in loss over $250,000 forces the adjustment
+text: A bar. Kodiak's inside basis: $1,500,000: $1,100,000 (what the assets are worth) and $400,000 (built-in loss). Pat's 25% of the loss is the $100,000 decrease.
+stack max=1500000 Kodiak's inside basis: $1,500,000
+- gray 1100000 $1,100,000 ;; What the assets are worth
+- green 400000 $400,000 ;; Built-in loss
+small Pat's 25% of the loss is the $100,000 decrease.
+```
+
 </MultipleChoice>
 
 ### Other Elections {/* #other-elections */}
@@ -302,6 +394,23 @@ Four partnerships want to elect out of the centralized partnership audit regime 
   > A partnership is not an eligible partner, so a partnership with another partnership among its partners cannot elect out.
 
 A partnership may elect out of the centralized audit regime, one year at a time on a timely filed return, if it has 100 or fewer partners and every partner is an eligible type: an individual, a C corporation (or a foreign entity that would be one if it were domestic), an S corporation, or the estate of a deceased partner. Kodiak's 42 partners are all individuals and C corporations, so it qualifies. Bear has too many partners, and Grizzly and Polar each have a partner of an ineligible type, a trust and a partnership. The size of a partnership's gross receipts does not matter.
+
+```drawing
+id: FIG-TCP-00218
+# One partner of the wrong type keeps everyone in
+text: A table. Kodiak, Partners: 40 individuals and 2 C corporations; Can elect out?: Yes. Bear, Partners: 120 individuals; Can elect out?: No: over 100. Grizzly, Partners: 30 individuals and a trust; Can elect out?: No: the trust. Polar, Partners: 20 individuals and a partnership; Can elect out?: No: the partnership.
+table Partnership | Partners | Can elect out?
+- Kodiak | 40 individuals and 2 C corporations | __Yes__
+- Bear | 120 individuals | No: over 100
+- Grizzly | 30 individuals and a trust | No: the trust
+- Polar | 20 individuals and a partnership | No: the partnership
+[phone]
+table Partnership | Has | Elect out?
+- Kodiak | 2 C corporations | __Yes__
+- Bear | 120 partners | No
+- Grizzly | A trust | No
+- Polar | A partnership | No
+```
 
 </MultipleChoice>
 
@@ -334,6 +443,18 @@ Grizzly Partners LP, a calendar-year partnership, begins business on October 1, 
   > This amortizes the \$36,000 for a full year. Amortization starts with the month Grizzly begins business, so 2026 has only 3 months of it.
 
 Grizzly's organization costs are the legal, accounting, and filing fees, \$41,000. The broker's commissions are syndication costs, which are never deducted or amortized. Because the organization costs do not exceed \$50,000, the full \$5,000 is deductible in 2026, and the remaining \$36,000 is amortized over 180 months starting in October: \$36,000 × 3 / 180 = \$600. The 2026 deduction is \$5,600.
+
+```drawing
+id: FIG-TCP-00219
+# Drafting costs are written off, and selling costs never are
+text: Bars to compare. Organization costs: $41,000: $5,000 (deducted in 2026) and $36,000 (over 180 months: $600 in 2026). The broker's commissions: $25,000 (never deducted). The 2026 deduction is $5,600 in all.
+stack max=41000 Organization costs: $41,000
+- green 5000 $5,000 ;; Deducted // in 2026
+- gray 36000 $36,000 ;; Over 180 months: $600 in 2026
+stack max=41000 The broker's commissions
+- (hatch) 25000 $25,000 ;; Never deducted
+small The 2026 deduction is $5,600 in all.
+```
 
 </MultipleChoice>
 
@@ -375,6 +496,17 @@ Dana is a 40% partner in Kodiak Partners. The partnership agreement pays her a g
 
 Kodiak deducts the \$50,000 guaranteed payment, which turns its \$35,000 of income into a \$15,000 ordinary loss. Dana's 40% share of the loss is \$6,000, and the guaranteed payment is ordinary income to her (and self-employment income), so her net ordinary income from Kodiak is \$50,000 - \$6,000 = \$44,000. The \$10,000 cash distribution is not income: it reduces her outside basis.
 
+```drawing
+id: FIG-TCP-00220
+# The payment is Kodiak's deduction and Dana's income
+text: A table. Income before the payment, Kodiak: $35,000. Guaranteed payment, Kodiak: (50,000); Dana: $50,000. Dana's 40% of the loss, Dana: (6,000). Ordinary income, Kodiak: ($15,000); Dana: $44,000.
+table | Kodiak | Dana
+- Income before the payment | $35,000 |
+- Guaranteed payment | (50,000) | $50,000
+- Dana's 40% of the loss | | (6,000)
+- (total) Ordinary income | ($15,000) | $44,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00365">
@@ -391,6 +523,16 @@ On July 1, 2026, Pat receives a fully vested 20% interest in the capital and pro
   > Pat received a share of existing capital for services, so she has ordinary income equal to its FMV, 20% × \$500,000.
 
 A capital interest gives Pat a share of the capital Kodiak already has: if Kodiak liquidated right after she joined, she would receive 20% of its \$500,000 of assets. Received for services, it is compensation, so Pat reports ordinary income of 20% × \$500,000 = \$100,000, and her outside basis starts at that amount. A profits interest, a share only of future profits and appreciation, is generally not taxed when it is received. Kodiak's expected income is allocated to the partners as it is earned and does not change the value Pat received on July 1.
+
+```drawing
+id: FIG-TCP-00221
+# What Pat would get if Kodiak closed on July 1
+text: A bar. A capital interest: 20% of $500,000: $100,000 (income for Pat now) and $400,000 (the other partners). A profits interest would get nothing that day, and so is not taxed when received.
+stack max=500000 A capital interest: 20% of $500,000
+- green 100000 $100,000 ;; Income for Pat now
+- gray 400000 $400,000 ;; The other partners
+small A profits interest would get nothing that day, and so is not taxed when received.
+```
 
 </MultipleChoice>
 
@@ -416,6 +558,16 @@ Jamie, the general partner of Grizzly Partners LP, is entitled under the partner
   > This ignores the guaranteed payment and gives Sarah 75% of \$160,000. Jamie's share falls short of his minimum, and Grizzly deducts the shortfall.
 
 Jamie's 25% share of the \$160,000 is \$40,000, which falls \$10,000 short of his \$50,000 minimum, so \$10,000 is a guaranteed payment. Grizzly deducts it, leaving \$150,000 of ordinary income, of which Jamie's distributive share is \$40,000 and Sarah's the remaining \$110,000. The \$50,000 of cash paid to Jamie does not change the allocation.
+
+```drawing
+id: FIG-TCP-00222
+# Sarah bears the $10,000 that brings Jamie up to $50,000
+text: A bar. Income before any payment: $160,000: $110,000 (Sarah's share), $40,000 (Jamie's 25%) and $10,000 (guaranteed).
+stack max=160000 Income before any payment: $160,000
+- green 110000 $110,000 ;; Sarah's share
+- gray 40000 $40,000 ;; Jamie's 25%
+- dark 10000 $10,000 ;; Guaranteed
+```
 
 </MultipleChoice>
 
@@ -445,6 +597,17 @@ Alex, a real estate dealer, and Blake form Kodiak Partners as equal partners. Al
   > This gives Alex the entire gain. Only the built-in gain at contribution must go to him; the \$20,000 of appreciation while Kodiak held the lots is shared equally.
 
 Kodiak's gain is \$120,000 - \$40,000 = \$80,000. Section 704(c) allocates the \$60,000 of built-in gain at contribution (\$100,000 - \$40,000) to Alex, and the remaining \$20,000 is split equally, so Alex is allocated \$70,000 and Blake \$10,000. Because the lots were inventory in Alex's hands and Kodiak sold them within 5 years of the contribution, §724 makes all of the gain ordinary income, Blake's share included.
+
+```drawing
+id: FIG-TCP-00223
+# The gain from before the partnership stays with Alex
+text: A bar. Kodiak's gain on the lots: $80,000: $60,000 (built in before: all Alex's), $10,000 (Alex) and $10,000 (Blake). Alex held the lots for sale, and 5 years have not passed: all ordinary income.
+stack max=80000 Kodiak's gain on the lots: $80,000
+- green 60000 $60,000 ;; Built in before: all Alex's
+- green 10000 $10,000 ;; Alex
+- gray 10000 $10,000 ;; Blake
+small Alex held the lots for sale, and 5 years have not passed: all ordinary income.
+```
 
 </MultipleChoice>
 
@@ -488,6 +651,25 @@ Sarah's outside basis in Grizzly Partners LP is \$40,000. In a nonliquidating di
 
 The decrease in Sarah's share of Grizzly's liabilities is treated as a distribution of \$20,000 of cash, so she receives \$45,000 of cash in all against a \$40,000 basis. The \$5,000 excess is gain. Cash comes out of basis before property, so her outside basis is zero when the land is distributed, and the land takes the lesser of Grizzly's \$30,000 basis or her remaining \$0. Her basis in the land is \$0.
 
+```drawing
+id: FIG-TCP-00224
+# Debt relief is cash too, and it goes past the basis
+text: A running total: Outside basis, $40,000; cash, minus $25,000; debt relief, minus $20,000; below zero: the gain, $5,000. No basis is left for the land, so its basis is $0.
+bridge h=360 $
+- (start) Outside // basis | 40000
+- Cash | -25000
+- Debt // relief | -20000
+- (total) Below zero: // the gain | -5000
+small No basis is left for the land, so its basis is $0.
+[phone]
+table | Amount
+- Outside basis | $40,000
+- Cash | (25,000)
+- Debt relief | (20,000)
+- (total) Below zero: the gain | ($5,000)
+small No basis is left for the land, so its basis is $0.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00369">
@@ -504,6 +686,15 @@ Sarah's outside basis in Grizzly Partners LP is \$60,000, and her share of its p
   > This assigns all of Sarah's outside basis to the land, which happens only in a liquidating distribution. In a nonliquidating distribution she keeps the basis the land does not take.
 
 With no cash in the distribution, Sarah recognizes no gain. Her basis in the land is the lesser of Grizzly's \$30,000 inside basis or her \$60,000 outside basis, so it is \$30,000, and her outside basis falls by that amount to \$60,000 - \$30,000 = \$30,000. The land's \$20,000 of appreciation stays in its basis, to be taxed when Sarah sells it, and Grizzly recognizes no gain on the distribution.
+
+```drawing
+id: FIG-TCP-00225
+# Sarah's basis splits between the land and the interest
+text: A bar. Outside basis before: $60,000: $30,000 (goes to the land, as Grizzly had it) and $30,000 (stays in the interest).
+stack max=60000 Outside basis before: $60,000
+- green 30000 $30,000 ;; Goes to the land, as Grizzly had it
+- gray 30000 $30,000 ;; Stays in the interest
+```
 
 </MultipleChoice>
 
@@ -534,6 +725,21 @@ Sam's outside basis in Kodiak Partners is \$30,000, and his share of its profits
   > Kodiak adds Sam's \$5,000 gain and the \$20,000 by which its basis in the land exceeds the \$0 basis Sam takes in it.
 
 The \$35,000 of cash exceeds Sam's \$30,000 outside basis, so he recognizes \$5,000 of gain, his outside basis falls to zero, and he takes the land at a \$0 basis. Under §734(b), Kodiak increases the basis of its remaining property by Sam's \$5,000 gain plus the \$20,000 by which its basis in the land exceeded Sam's: \$25,000. The land's FMV does not enter the computation.
+
+```drawing
+id: FIG-TCP-00226
+# Two amounts raise the basis of what Kodiak keeps
+text: A table. Cash above the $30,000 basis, Sam: $5,000 gain; Kodiak's increase: $5,000. Land with a $20,000 basis, Sam: $0 basis; Kodiak's increase: 20,000. Total, Kodiak's increase: $25,000.
+table | Sam | Kodiak's increase
+- Cash above the $30,000 basis | $5,000 gain | $5,000
+- Land with a $20,000 basis | $0 basis | 20,000
+- (total) Total | | $25,000
+[phone]
+table | Sam | Kodiak
+- Extra cash | $5,000 gain | $5,000
+- Land | $0 basis | 20,000
+- (total) Increase | | $25,000
+```
 
 </MultipleChoice>
 
@@ -577,6 +783,25 @@ Alex's outside basis in Grizzly Partners LP is \$90,000, and Grizzly has no liab
 
 In a liquidating distribution, Alex's whole outside basis must be assigned. Cash reduces it first, from \$90,000 to \$70,000. Inventory then takes Grizzly's \$30,000 basis (never more), and the remaining \$40,000 becomes the basis of the land, even though that exceeds Grizzly's \$25,000 basis. Alex recognizes no gain, because the cash is less than his basis, and no loss, because he received property other than cash, unrealized receivables, and inventory.
 
+```drawing
+id: FIG-TCP-00227
+# The land takes whatever basis is left
+text: A running total: Alex's basis, $90,000; cash, minus $20,000; inventory, minus $30,000; the land, $40,000. Inventory never takes more than Grizzly's basis in it.
+bridge h=360 $
+- (start) Alex's // basis | 90000
+- Cash | -20000
+- Inventory | -30000
+- (total) The land | 40000
+small Inventory never takes more than Grizzly's basis in it.
+[phone]
+table | Amount
+- Alex's basis | $90,000
+- Cash | (20,000)
+- Inventory | (30,000)
+- (total) The land | $40,000
+small Inventory never takes more than Grizzly's basis in it.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00372">
@@ -593,6 +818,16 @@ Alex has been a partner in Kodiak Partners for six years, and his outside basis 
   > This skips the cash. The \$20,000 of cash reduces outside basis first, before any basis is assigned to the inventory.
 
 The cash reduces Alex's \$80,000 outside basis to \$60,000. The inventory takes Kodiak's \$35,000 basis and can take no more. Because Alex received nothing but cash and inventory, the \$25,000 of basis left over has no other property to go to and is recognized as a loss: \$80,000 - \$20,000 - \$35,000 = \$25,000. The loss is treated as a loss on the sale of his partnership interest, so it is a capital loss. Had Kodiak also distributed land, the \$25,000 would have become part of the land's basis, and Alex would have recognized no loss.
+
+```drawing
+id: FIG-TCP-00228
+# With no land to take the rest, Alex has a loss
+text: A bar. Alex's outside basis: $80,000: $20,000 (cash), $35,000 (inventory, at the old basis) and $25,000 (capital loss).
+stack max=80000 Alex's outside basis: $80,000
+- gray 20000 $20,000 ;; Cash
+- gray 35000 $35,000 ;; Inventory, at the old basis
+- (hatch) 25000 $25,000 ;; __Capital loss__
+```
 
 </MultipleChoice>
 
@@ -626,6 +861,17 @@ Sarah's outside basis in Grizzly Partners LP is \$60,000, and Grizzly has no lia
 
 The parcels take Grizzly's bases first, \$100,000 in all, but Sarah has only \$60,000 of outside basis, so they must be reduced by \$40,000. The first \$20,000 goes to Parcel 1, the only parcel with unrealized depreciation (\$60,000 - \$40,000), leaving it at \$40,000. The remaining \$20,000 is spread by the parcels' bases as reduced, \$40,000 each, so each parcel ends at \$30,000, and Sarah's outside basis falls to zero.
 
+```drawing
+id: FIG-TCP-00229
+# The parcel that fell in value is cut first
+text: A table. Grizzly's basis, Parcel 1: $60,000; Parcel 2: $40,000. First: loss in value, Parcel 1: (20,000); Parcel 2: 0. Then: the rest, by basis, Parcel 1: (10,000); Parcel 2: (10,000). Sarah's basis, Parcel 1: $30,000; Parcel 2: $30,000.
+table | Parcel 1 | Parcel 2
+- Grizzly's basis | $60,000 | $40,000
+- First: loss in value | (20,000) | 0
+- Then: the rest, by basis | (10,000) | (10,000)
+- (total) Sarah's basis | $30,000 | $30,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00374">
@@ -642,6 +888,17 @@ Alex's outside basis in Kodiak Partners is \$75,000, and Kodiak has no liabiliti
   > This splits the \$60,000 left after the cash in proportion to Kodiak's bases, 3 to 1. An increase goes to unrealized appreciation, not by basis.
 
 The cash reduces Alex's outside basis to \$60,000, which must all go to the two parcels in a liquidation. They start with Kodiak's bases, \$40,000 in all, so they need a \$20,000 increase. The increase goes first to the parcels with unrealized appreciation, in proportion to it: Parcel X and Parcel Y each have \$20,000, so each gets \$10,000. Parcel X ends at \$20,000 and Parcel Y at \$40,000, and Alex recognizes no gain or loss.
+
+```drawing
+id: FIG-TCP-00230
+# Equal gains in value, so equal shares of the increase
+text: Columns. Parcel X: $20,000: $10,000 (Kodiak's basis), $10,000 (Alex's increase). Parcel Y: $40,000: $30,000 (Kodiak's basis), $10,000 (Alex's increase).
+columns h=360 $ stacked
+- (legend) gray Kodiak's basis
+- (legend) green Alex's increase
+- Parcel X: $20,000 | 10000 | 10000
+- Parcel Y: $40,000 | 30000 | 10000
+```
 
 </MultipleChoice>
 
@@ -668,6 +925,18 @@ In 2026, in a distribution that does not end his interest, Kodiak Partners distr
 
 Jordan's outside basis is large enough, so he takes Kodiak's bases: \$12,000 for the inventory and \$40,000 for the land. Because he sells the inventory within 5 years of the distribution, his \$22,000 - \$12,000 = \$10,000 gain is ordinary income, even though he holds it as an investment. His \$35,000 gain on the land is long-term capital gain, because his holding period includes Kodiak's six years.
 
+```drawing
+id: FIG-TCP-00231
+# For 5 years, the inventory still brings ordinary income
+text: A timeline. 2026: Jordan gets it. 2028: Sold at a $10,000 gain. 2031: 5 years are up. A period: Ordinary income, even for an investor. The land's $35,000 gain is long-term capital gain.
+timeline 0..6
+- 0 w=420 2026 ;; Jordan gets it
+- 2 w=420 __2028__ ;; Sold at a $10,000 gain
+- 5 w=420 2031 ;; 5 years are up
+- span green 0..5 Ordinary income, even for an investor
+small The land's $35,000 gain is long-term capital gain.
+```
+
 </MultipleChoice>
 
 ### Disguised Sales (§707(a)(2)(B)) {/* #disguised-sales-707a2b */}
@@ -688,6 +957,17 @@ On March 1, 2025, Jordan contributes land (adjusted basis \$60,000, FMV \$150,00
   > This reverses the presumption. Only transfers more than 2 years apart are presumed not to be a sale unless the facts clearly show one.
 
 Under §707(a)(2)(B), a contribution of property and a related distribution to the contributing partner can be a disguised sale. Transfers within 2 years of each other are presumed to be a sale unless the facts clearly show otherwise; after 2 years, they are presumed not to be a sale. Jordan received the cash 20 months after contributing the land, and nothing rebuts the presumption, so he is treated as selling part of the land to Kodiak for \$90,000 and contributing the rest. He recognizes gain on the part sold, instead of receiving the cash tax-free as a reduction of his outside basis. His 30% share of Kodiak does not change the result.
+
+```drawing
+id: FIG-TCP-00232
+# Cash within 2 years makes the contribution look like a sale
+text: A timeline. March 1, 2025: Contributes land. November 1, 2026: Gets $90,000. March 1, 2027: 2 years are up. A period: Presumed a sale.
+timeline 0..24
+- 0 w=420 March 1, 2025 ;; Contributes land
+- 20 ^ w=420 __November 1, 2026__ ;; Gets $90,000
+- 24 w=420 March 1, 2027 ;; 2 years are up
+- span green 0..24 Presumed a sale
+```
 
 </MultipleChoice>
 
@@ -727,6 +1007,16 @@ On June 30, 2026, Sam sells his 25% interest in Kodiak Partners to Pat for \$80,
 
 With no agreement to prorate, the interim closing method applies. Sam is allocated 25% × \$60,000 = \$15,000 of ordinary income for January through June, and that income raises his outside basis from \$50,000 to \$65,000. His capital gain on the sale is \$80,000 - \$65,000 = \$15,000; with no hot assets, none of it is ordinary under §751. Pat is allocated 25% × \$40,000 = \$10,000 for the rest of the year.
 
+```drawing
+id: FIG-TCP-00233
+# Six months of income raise the basis before the sale
+text: A bar. Sam's price: $80,000: $50,000 (basis on January 1), $15,000 (income to June 30) and $15,000 (capital gain).
+stack max=80000 Sam's price: $80,000
+- gray 50000 $50,000 ;; Basis on January 1
+- dark 15000 $15,000 ;; Income // to June 30
+- green 15000 $15,000 ;; Capital gain
+```
+
 </MultipleChoice>
 
 #### A New Partner's Share of the Year {/* #a-new-partners-share-of-the-year */}
@@ -751,6 +1041,18 @@ On July 1, 2026, Blake contributes \$100,000 of cash for a 25% interest in Grizz
   > This follows the agreement's allocation of 25% of the whole year's loss. Under §706(d), a new partner cannot be allocated a loss incurred before joining.
 
 Under §706(d), Blake's share must reflect his varying interest during the year. With an interim closing, Grizzly's results are split at July 1: Blake had no interest in the \$180,000 lost before he joined, and his 25% share of the \$60,000 lost afterward is \$15,000. The agreement's allocation of 25% of the full year's loss would be a retroactive allocation, which is not respected for tax purposes.
+
+```drawing
+id: FIG-TCP-00234
+# Blake shares only the loss after July 1
+text: A timeline. January 1. July 1: Blake joins. December 31. A period: $180,000 loss: none is Blake's. A period: $60,000 loss: 25% is Blake's.
+timeline 0..12
+- 0 w=420 January 1
+- 6 w=420 __July 1__ ;; Blake joins
+- 12 w=420 December 31
+- span gray 0..6 $180,000 loss: none is Blake's
+- span green 6..12 $60,000 loss: 25% is Blake's
+```
 
 </MultipleChoice>
 
@@ -787,6 +1089,27 @@ Sam sells his 25% interest in Kodiak Partners to Pat for \$90,000 of cash. Sam's
   > This uses Sam's share of the inventory's value (25% × \$100,000) as the ordinary part. §751 reaches only his share of the inventory's built-in gain, 25% × \$60,000.
 
 Sam's amount realized is the \$90,000 of cash plus the \$20,000 of liabilities he is relieved of, or \$110,000, so his gain is \$110,000 - \$60,000 = \$50,000. Under §751, the part attributable to his 25% share of the inventory's \$60,000 of appreciation, \$15,000, is ordinary income, and the remaining \$35,000 is capital gain. The §754 election affects only Pat's basis in Kodiak's assets, not Sam's gain.
+
+```drawing
+id: FIG-TCP-00235
+# The inventory's gain comes out before the capital gain
+text: A running total: Cash, $90,000; debt relief, plus $20,000; basis, minus $60,000; ordinary income, minus $15,000; capital gain, $35,000. Ordinary income is 25% of the inventory's $60,000 gain.
+bridge h=360 $
+- (start) Cash | 90000
+- Debt relief | +20000
+- Basis | -60000
+- Ordinary // income | -15000
+- (total) Capital // gain | 35000
+small Ordinary income is 25% of the inventory's $60,000 gain.
+[phone]
+table | Amount
+- Cash | $90,000
+- Debt relief | 20,000
+- Basis | (60,000)
+- Ordinary income | (15,000)
+- (total) Capital gain | $35,000
+small Ordinary income is 25% of the inventory's $60,000 gain.
+```
 
 </MultipleChoice>
 
@@ -847,6 +1170,17 @@ Pat buys a 20% interest in Grizzly from an existing partner for \$80,000 of cash
 
 Pat's outside basis is the \$80,000 he paid, and his share of Grizzly's inside basis is 20% × \$300,000 = \$60,000, so his §743(b) adjustment is \$20,000. Section 755 allocates it by Pat's share of the gain each asset would produce on a sale at FMV: 20% × \$40,000 = \$8,000 to the inventory and 20% × \$60,000 = \$12,000 to the land. Cash has no built-in gain, so it gets none. The adjustment belongs to Pat alone; the other partners' bases in the assets do not change.
 
+```drawing
+id: FIG-TCP-00236
+# The adjustment goes where the gain is
+text: A table. Cash, Gain at FMV: $0; Pat's 20%: $0. Inventory, Gain at FMV: 40,000; Pat's 20%: 8,000. Land, Gain at FMV: 60,000; Pat's 20%: 12,000. Adjustment, Pat's 20%: $20,000.
+table Asset | Gain at FMV | Pat's 20%
+- Cash | $0 | $0
+- Inventory | 40,000 | __8,000__
+- Land | 60,000 | 12,000
+- (total) Adjustment | | $20,000
+```
+
 </MultipleChoice>
 
 ### When a Partnership Terminates {/* #when-a-partnership-terminates */}
@@ -873,6 +1207,19 @@ Kodiak Partners, a calendar-year partnership with four partners, has a Section 7
   > Kodiak terminates only if no part of its business continues in a partnership. Its tax year and elections carry on, and Pat gets a §743(b) adjustment under the existing election.
 
 Selling 60% of the interests within 12 months once caused a technical termination, but that rule no longer applies. Kodiak terminates only if no part of its business continues to be carried on by any of its partners in a partnership, and here the business continues with three partners. Its tax year closes only for Alex and Blake, whose whole interests ended. Kodiak's §754 election stays in effect, so Pat's purchase gives him a §743(b) adjustment.
+
+```drawing
+id: FIG-TCP-00237
+# What the sale of 60% ends, and what goes on
+text: Ends on March 1: Alex's tax year with Kodiak; Blake's tax year with Kodiak. Goes on: Kodiak and its business; The Section 754 election.
+buckets
+- Ends on March 1
+  - Alex's tax year with Kodiak
+  - Blake's tax year with Kodiak
+- Goes on
+  - Kodiak and its business
+  - The __Section 754 election__
+```
 
 </MultipleChoice>
 
@@ -915,6 +1262,18 @@ On January 1, 2026, Sarah, a limited partner with a 40% share of the profits and
 
 The new recourse loan is allocated entirely to Jamie, so it does not change Sarah's basis. The repaid nonrecourse note had been shared by profit ratios, so repaying it reduces Sarah's share of liabilities by 40% × \$50,000 = \$20,000, a deemed cash distribution. Distributions come before losses: \$50,000 - \$5,000 - \$20,000 = \$25,000. Sarah deducts \$25,000 of the loss, and the other \$35,000 is suspended until she has basis again.
 
+```drawing
+id: FIG-TCP-00238
+# The new loan is Jamie's, and the old one was partly Sarah's
+text: A table. January 1: $50,000. New recourse loan: all Jamie's: 0. Nonrecourse note repaid: 40% of $50,000: (20,000). Cash: (5,000). Left for the loss: $25,000.
+table | Sarah's basis
+- January 1 | $50,000
+- New recourse loan: all Jamie's | 0
+- Nonrecourse note repaid: 40% of $50,000 | (20,000)
+- Cash | (5,000)
+- (total) Left for the loss | $25,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00383">
@@ -940,6 +1299,22 @@ Kodiak has no business purpose for a different year and makes no election to use
 
 The tests apply in order. Majority interest: no group of partners with the same tax year owns more than 50% (June 30, 40%; September 30, 25%; December 31, 35%). Principal partners: the 5% partners, Polar and Panda, use different years, so this test fails too. Least aggregate deferral: for each partner's year end, weight each partner's months of deferral by its share and add them up. June 30: Panda 25% × 3 + individuals 35% × 6 = 2.85. September 30: Polar 40% × 9 + individuals 35% × 3 = 4.65. December 31: Polar 40% × 6 + Panda 25% × 9 = 4.65. June 30 produces the least, so Kodiak must use it.
 
+```drawing
+id: FIG-TCP-00239
+# A June 30 year defers the least income
+text: A table. Polar, 40%, June 30: 0; September 30: 3.60; December 31: 2.40. Panda, 25%, June 30: 0.75; September 30: 0; December 31: 2.25. Individuals, 35%, June 30: 2.10; September 30: 1.05; December 31: 0. Total deferral, June 30: 2.85; September 30: 4.65; December 31: 4.65.
+table Months × share, if the year ends | June 30 | September 30 | December 31
+- Polar, 40% | 0 | 3.60 | 2.40
+- Panda, 25% | 0.75 | 0 | 2.25
+- Individuals, 35% | 2.10 | 1.05 | 0
+- (total) Total deferral | __2.85__ | 4.65 | 4.65
+[phone]
+table Year ends | Months × share
+- June 30 | __2.85__
+- September 30 | 4.65
+- December 31 | 4.65
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00384">
@@ -956,6 +1331,19 @@ Dana, a calendar-year individual, is a partner in Kodiak Partners, which uses a 
   > This adds the \$18,000 paid for October through December 2026. Those payments belong to Kodiak's year ending September 30, 2027, so Dana includes them in 2027.
 
 A guaranteed payment is included in the partner's income for the partner's tax year in which the partnership's tax year ends. Kodiak's year ending September 30, 2026, ends within Dana's 2026, so she includes all 12 payments for that year, including those paid in October through December 2025: 12 × \$4,000 = \$48,000. The \$18,000 paid for October through December 2026 belongs to Kodiak's next year and goes in her 2027 income.
+
+```drawing
+id: FIG-TCP-00240
+# The end of Kodiak's year decides Dana's year
+text: A timeline. October 1, 2025. September 30, 2026: Kodiak's year ends. December 31, 2026: Dana's year ends. A period: $48,000: in Dana's 2026 income. A period: $18,000. The $18,000 goes in Dana's 2027 income.
+timeline 0..15
+- 0 w=420 October 1, 2025
+- 12 w=420 __September 30, 2026__ ;; Kodiak's year ends
+- 15 ^ w=420 December 31, 2026 ;; Dana's year ends
+- span green 0..12 $48,000: in Dana's 2026 income
+- span gray 12..15 $18,000
+small The $18,000 goes in Dana's 2027 income.
+```
 
 </MultipleChoice>
 
@@ -974,6 +1362,18 @@ Dana is a 40% partner in Kodiak Partners. Her outside basis at the start of 2026
 
 A guaranteed payment is treated like a payment to someone who is not a partner: Dana reports the \$30,000 as ordinary income, Kodiak deducts it, and neither the income nor the cash changes her outside basis. Her basis rises by her distributive share, 40% × \$20,000 = \$8,000, and falls by the \$10,000 distribution: \$50,000 + \$8,000 - \$10,000 = \$48,000.
 
+```drawing
+id: FIG-TCP-00241
+# The guaranteed payment never touches the basis
+text: A table. Start of 2026: $50,000. Guaranteed payment: No change. 40% of $20,000: 8,000. Cash distribution: (10,000). End of 2026: $48,000.
+table | Dana's outside basis
+- Start of 2026 | $50,000
+- Guaranteed payment | __No change__
+- 40% of $20,000 | 8,000
+- Cash distribution | (10,000)
+- (total) End of 2026 | $48,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00386">
@@ -990,6 +1390,19 @@ Sarah's outside basis in Grizzly Partners LP is \$60,000, and Grizzly has no lia
   > This carries over Grizzly's basis in both. In a nonliquidating distribution, the properties together cannot take more than the outside basis left after cash.
 
 The cash reduces Sarah's outside basis to \$45,000, and she recognizes no gain. That is less than Grizzly's \$60,000 total basis in the two properties, so the inventory takes Grizzly's \$30,000 basis first, and the land gets the remaining \$15,000. Her outside basis falls to zero. If she sells the inventory within 5 years, her gain will be ordinary income.
+
+```drawing
+id: FIG-TCP-00242
+# The inventory goes ahead of the land
+text: Bars to compare. Sarah's outside basis: $60,000: $15,000 (cash), $30,000 (inventory) and $15,000 (land). Grizzly's basis in the land: $30,000: $15,000 (carries over) and $15,000 (lost).
+stack max=60000 Sarah's outside basis: $60,000
+- gray 15000 $15,000 ;; Cash
+- gray 30000 $30,000 ;; Inventory
+- green 15000 $15,000 ;; Land
+stack max=60000 Grizzly's basis in the land: $30,000
+- green 15000 $15,000 ;; Carries over
+- (hatch) 15000 $15,000 ;; Lost
+```
 
 </MultipleChoice>
 
@@ -1008,6 +1421,16 @@ Alex's outside basis in Kodiak Partners is \$100,000, which includes his \$30,00
 
 Being relieved of his \$30,000 share of Kodiak's liabilities is a deemed cash distribution, so Alex receives \$50,000 of cash in all against his \$100,000 basis and recognizes no gain. The remaining \$50,000 of basis is assigned to the land, more than Kodiak's \$40,000 basis in it, because in a liquidation the partner's whole basis must go somewhere. He recognizes no loss, because he received property other than cash, unrealized receivables, and inventory.
 
+```drawing
+id: FIG-TCP-00243
+# Debt relief uses up basis just as cash does
+text: A bar. Alex's outside basis: $100,000: $20,000 (cash), $30,000 (debt relief) and $50,000 (the land takes the rest).
+stack max=100000 Alex's outside basis: $100,000
+- gray 20000 $20,000 ;; Cash
+- dark 30000 $30,000 ;; Debt relief
+- green 50000 $50,000 ;; The land takes the rest
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00388">
@@ -1024,6 +1447,25 @@ On April 30, 2026, Sam sells his 25% interest in Kodiak Partners to Pat, who tak
   > This uses Sam's January 1 basis. His share of the income for the part of the year before the sale increases his basis first.
 
 Under proration, Kodiak's \$365,000 is spread at \$1,000 a day, and Sam held his interest for the 120 days from January 1 through April 30, so his share is 25% × \$120,000 = \$30,000. That raises his outside basis to \$100,000. His amount realized is the \$110,000 of cash plus the \$20,000 of liabilities he is relieved of, \$130,000, so his gain is \$30,000, all capital because Kodiak has no hot assets.
+
+```drawing
+id: FIG-TCP-00244
+# Sam's 120 days of income come off the gain
+text: A running total: Cash, $110,000; debt relief, plus $20,000; basis on January 1, minus $70,000; income for 120 days, minus $30,000; gain, $30,000.
+bridge h=360 $
+- (start) Cash | 110000
+- Debt relief | +20000
+- Basis on // January 1 | -70000
+- Income for // 120 days | -30000
+- (total) Gain | 30000
+[phone]
+table | Amount
+- Cash | $110,000
+- Debt relief | 20,000
+- Basis on January 1 | (70,000)
+- Income for 120 days | (30,000)
+- (total) Gain | $30,000
+```
 
 </MultipleChoice>
 
@@ -1042,6 +1484,18 @@ Kodiak Partners has no liabilities. Its assets are equipment, which cost \$250,0
 
 Sam's gain is \$80,000 - \$60,000 = \$20,000. Under §751, unrealized receivables include depreciation recapture. If Kodiak sold the equipment for its \$180,000 FMV, its \$80,000 gain would all be §1245 recapture, because it is less than the \$150,000 of depreciation taken. Sam's 20% share, \$16,000, is ordinary income, and the remaining \$4,000 is capital gain. The land is not a hot asset.
 
+```drawing
+id: FIG-TCP-00245
+# The equipment's whole gain is recapture
+text: A timeline. $100,000: Basis. $180,000: FMV. $250,000: Cost. A period: $80,000: ordinary income. Sam's 20% is $16,000. The other $4,000 of the $20,000 gain is capital.
+timeline 80..270
+- 100 w=420 $100,000 ;; Basis
+- 180 w=420 $180,000 ;; FMV
+- 250 w=420 $250,000 ;; Cost
+- span green 100..180 $80,000: ordinary income
+small Sam's 20% is $16,000. The other $4,000 of the $20,000 gain is capital.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00390">
@@ -1058,5 +1512,17 @@ Kodiak Partners has a Section 754 election in effect. Its assets have a total in
   > This is the partnership's whole built-in gain. Pat's adjustment reflects only his 25% share of it.
 
 Pat's outside basis is the \$90,000 he paid plus the \$30,000 share of Kodiak's liabilities he takes on, \$120,000. His share of Kodiak's inside basis is 25% × \$400,000 = \$100,000. The §743(b) adjustment is the difference, \$20,000, which equals his 25% share of the \$80,000 by which the assets' FMV exceeds their basis. Under §755 it is allocated among the assets, and it benefits Pat alone.
+
+```drawing
+id: FIG-TCP-00246
+# Pat paid for $20,000 more than a share of the old basis
+text: Bars to compare. Pat's outside basis: $120,000: $90,000 (cash) and $30,000 (share of debts). Pat's share of the assets' basis, with the adjustment: $100,000 (25% of $400,000) and $20,000 (added).
+stack max=120000 Pat's outside basis: $120,000
+- gray 90000 $90,000 ;; Cash
+- dark 30000 $30,000 ;; Share of debts
+stack max=120000 Pat's share of the assets' basis, with the adjustment
+- gray 100000 $100,000 ;; 25% of $400,000
+- green 20000 $20,000 ;; Added
+```
 
 </MultipleChoice>

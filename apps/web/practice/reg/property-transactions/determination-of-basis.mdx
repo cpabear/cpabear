@@ -27,6 +27,16 @@ In March 2026, Panda Industries buys a packaging machine for a price of \$50,000
 
 Basis of purchased property is its cost: the purchase price, including any debt the buyer assumes, plus the amounts paid to acquire the asset and get it ready for use. Panda's price is \$20,000 + \$30,000 = \$50,000, and the sales tax, freight, and installation add \$4,000 + \$1,500 + \$2,500 = \$8,000, for a cost basis of \$58,000. The \$1,200 of routine maintenance after the machine is in service only keeps it in its ordinary operating condition, so it is deducted, and the seller's adjusted basis does not affect the buyer's cost.
 
+```drawing
+id: FIG-REG-00429
+# The loan and the setup are part of the cost
+text: A bar. Panda's basis: $58,000: $20,000 (cash), $30,000 (loan assumed) and $8,000 (tax, freight, setup).
+stack max=58000 Panda's basis: $58,000
+- gray 20000 $20,000 ;; Cash
+- dark 30000 $30,000 ;; Loan assumed
+- green 8000 $8,000 ;; Tax, freight, setup
+```
+
 </MultipleChoice>
 
 ## Digital Assets {/* #digital-assets */}
@@ -48,6 +58,17 @@ In one exchange account, Priya bought 1 unit of a cryptocurrency in January 2025
 
 A taxpayer tracks digital asset basis wallet by wallet or account by account and may identify the units sold by specific identification; only without it are the units held longest in the account treated as sold first. Priya identified the staking reward. A digital asset received as income takes a basis equal to the fair market value included in income, \$52,000, so her gain is \$55,000 - \$52,000 = \$3,000, a short-term gain because she held the unit only from March to November. The other two units keep their own bases of \$40,400 and \$60,000.
 
+```drawing
+id: FIG-REG-00430
+# Priya picks which unit she sells
+text: Columns. January 2025: $40,400. March 2026, the reward: $52,000. May 2026: $60,000. Basis of each unit. Selling the reward for $55,000 makes a $3,000 gain.
+columns h=360 $
+- January 2025 | 40400
+- green March 2026, // the reward | 52000
+- May 2026 | 60000
+small Basis of each unit. Selling the reward for $55,000 makes a $3,000 gain.
+```
+
 </MultipleChoice>
 
 ## Stock Dividends and Stock Splits {/* #stock-dividends-and-stock-splits */}
@@ -68,6 +89,17 @@ In 2021, Morgan bought 400 shares of Kodiak Corp. common stock for \$30,000. In 
   > This gives the new shares no basis because Morgan paid nothing for them. The basis of the old shares is spread over the old and new shares together.
 
 A stock split gives a shareholder more shares but no new investment, so it is not income and brings no new basis. Because the new shares are the same class as the old, Morgan divides the \$30,000 total basis by the 600 shares he now owns: \$50 a share. The 100 shares he sells have a basis of \$5,000, and his gain is \$7,000 - \$5,000 = \$2,000. The gain is long-term, because the holding period of the new shares includes the time he has held the old ones since 2021.
+
+```drawing
+id: FIG-REG-00431
+# The same $30,000, spread over more shares
+text: Bars to compare. Before: 400 shares at $75 each: $30,000. After: 600 shares at $50 each: $20,000 (the 400 old shares) and $10,000 (the 200 new shares).
+stack max=30000 Before: 400 shares at $75 each
+- gray 30000 $30,000
+stack max=30000 After: 600 shares at $50 each
+- gray 20000 $20,000 ;; The 400 old shares
+- green 10000 $10,000 ;; The 200 new shares
+```
 
 </MultipleChoice>
 
@@ -100,6 +132,20 @@ The chairs, laptops, and servers will each last more than 12 months. What amount
 
 A taxpayer with an applicable financial statement, such as audited financial statements, may elect the de minimis safe harbor for items costing up to \$5,000 per item or invoice, if it has a written policy at the start of the year and expenses the items on its books. The laptops qualify and are deducted. The chairs, at \$180 each, also qualify as materials and supplies because each costs \$200 or less. Each server costs more than \$5,000, so none of its cost qualifies, and Polar capitalizes 5 × \$6,000 = \$30,000. Replacing the entire HVAC system is an improvement that must be capitalized, while the painting is a deductible repair. Polar capitalizes \$30,000 + \$80,000 = \$110,000.
 
+```drawing
+id: FIG-REG-00432
+# What Polar may expense, and what it may not
+text: Deducted: Chairs at $180; Laptops at $4,500; Repainting, a repair. Capitalized: Servers at $6,000: $30,000; HVAC system: $80,000.
+buckets
+- Deducted
+  - Chairs at $180
+  - Laptops at $4,500
+  - Repainting, a repair
+- Capitalized
+  - Servers at $6,000: $30,000
+  - HVAC system: $80,000
+```
+
 </MultipleChoice>
 
 ## When FMV Is Below the Donor's Basis: The Dual Basis Rule {/* #when-fmv-is-below-the-donors-basis-the-dual-basis-rule */}
@@ -120,6 +166,16 @@ In 2019, Sarah's uncle bought shares of Grizzly Inc. stock for \$50,000. In Octo
   > This uses the \$32,000 gift-date value as basis and starts the holding period at the gift, the rules for a loss. A sale above the donor's basis uses his basis and his holding period.
 
 When gifted property is worth less than the donor's basis at the date of the gift, the donee's basis depends on the sale price. Sarah sold for \$56,000, more than her uncle's \$50,000 basis, so she uses his basis and recognizes a gain of \$56,000 - \$50,000 = \$6,000. The holding period follows the basis used: because she uses the donor's basis, his holding period, which began in 2019, tacks on, and the gain is long-term even though Sarah held the shares for only five months. Had she sold for less than \$32,000, she would have used that value to compute a loss, with a holding period starting on the date of the gift.
+
+```drawing
+id: FIG-REG-00433
+# Sarah's price picks the basis and the holding period
+text: Questions in order. Did she sell for more than $32,000? If no: A loss, and her own 5 months. Did she sell for more than $50,000? If no: No gain or loss. At the end: A $6,000 gain, with his years.
+fork
+- Did she sell for more than $32,000? | No > A loss, and her own 5 months
+- Did she sell for more than $50,000? | No > No gain or loss
+- (end) A $6,000 gain, with his years
+```
 
 </MultipleChoice>
 
@@ -142,6 +198,17 @@ Ben owns shares of Polar Co. stock with an adjusted basis of \$18,000. In 2025, 
 
 A transfer of property to a spouse produces no gain or loss for the transferor, even when the spouse pays for it, and the spouse takes the transferor's adjusted basis. Ben recognizes nothing on the \$45,000 sale, though the same sale to anyone else would have produced a \$27,000 gain. His wife's basis is his \$18,000, and his holding period tacks on to hers. When she sells to an unrelated buyer for \$52,000, she recognizes \$52,000 - \$18,000 = \$34,000, which includes the \$27,000 of appreciation that built up while Ben held the shares.
 
+```drawing
+id: FIG-REG-00434
+# The gain Ben skips is taxed when his wife sells
+text: Her sale for $52,000 is made of $18,000 for Ben's basis, $27,000 of growth while he held it, and $7,000 while she did. The two kinds of growth are her gain, $34,000.
+stack max=52000 Her sale for $52,000
+- gray 18000 $18,000 ;; Ben's basis
+- green 27000 $27,000 ;; Growth while he held it
+- green 7000 $7,000 ;; While she did
+small Her gain is the green part, $34,000.
+```
+
 </MultipleChoice>
 
 ## Alternate Valuation Date {/* #alternative-valuation-date */}
@@ -162,6 +229,16 @@ Jordan's father died in February 2026 owning land he had bought for \$250,000 an
   > With the election, the land is valued 6 months after death, because the estate still held it then.
 
 Inherited property generally takes a basis equal to its fair market value at the date of death. An executor may elect the alternate valuation date only if the election reduces both the value of the gross estate and the estate tax, as it does here because of the stock's decline, and the election then applies to all of the estate's property. Each asset is valued at the earlier of 6 months after death or the date it is distributed or sold. The estate still held the land 6 months after the death, so the land is valued then, at \$450,000, and that is Jordan's basis, even though the land was worth less at the date of death. His holding period is long-term.
+
+```drawing
+id: FIG-REG-00435
+# Six months come before the distribution
+text: A timeline. The death: $400,000. Month 6: $450,000. Month 9: Distributed at $430,000.
+timeline 0..9
+- 0 w=420 The death ;; $400,000
+- 6 w=420 __Month 6__ ;; $450,000
+- 9 w=420 Month 9 ;; Distributed at $430,000
+```
 
 </MultipleChoice>
 
@@ -184,6 +261,19 @@ When Dana's father died in 2026, she inherited four assets from him. Which of th
 
 Property acquired from a decedent generally takes a basis equal to its fair market value at the date of death. The rule does not apply to income in respect of a decedent: amounts the decedent earned or was entitled to but had not yet included in income, such as traditional IRA and 401(k) balances, unpaid wages, and installment sale receivables. For those, the heir takes the decedent's basis and reports the income as it is received, with the same character it would have had for the decedent, and may deduct any estate tax attributable to it. The stock is the only asset here that does not represent income her father had earned but not yet reported, so it alone takes a basis equal to its value at his death.
 
+```drawing
+id: FIG-REG-00436
+# Had her father's income tax been settled?
+text: New basis at death: Shares in a brokerage account. Income he had not reported: 401(k) balance; Unpaid bonus; Installment note.
+buckets
+- New basis at death
+  - Shares in a // brokerage account
+- Income he had not reported
+  - 401(k) balance
+  - Unpaid bonus
+  - Installment note
+```
+
 </MultipleChoice>
 
 ## Stock Acquired in a Wash Sale {/* #stock-acquired-in-a-wash-sale */}
@@ -205,6 +295,20 @@ In 2022, Taylor bought 100 shares of Grizzly Inc. stock for \$9,000. On November
 
 Taylor's sale produced a loss of \$9,000 - \$5,000 = \$4,000. Because she bought substantially identical stock within 30 days before the sale, the sale is a wash sale, and the loss is disallowed. It is not lost: it is added to the basis of the replacement shares, \$5,200 + \$4,000 = \$9,200, and the holding period of the shares sold, which began in 2022, tacks on to the new shares. When Taylor later sells them, the deferred loss reduces her gain or increases her loss.
 
+```drawing
+id: FIG-REG-00437
+# The 30 days run backward too
+text: A timeline. November 5. November 20: Buys for $5,200. December 5: Sells at a $4,000 loss. January 4. A period: 30 days before. A period: 30 days after. The loss joins the price of the new shares: a $9,200 basis.
+timeline -30..30
+- -30 w=340 November 5
+- -15 w=340 __November 20__ ;; Buys for $5,200
+- 0 w=340 December 5 ;; Sells at a $4,000 loss
+- 30 w=340 January 4
+- span gray -30..0 30 days before
+- span gray 0..30 30 days after
+small The loss joins the price of the new shares: a $9,200 basis.
+```
+
 </MultipleChoice>
 
 ## Property Converted from Personal to Business Use {/* #property-converted-from-personal-to-business-use */}
@@ -225,6 +329,17 @@ In 2017, Marcus bought a home; the building portion cost \$280,000. In 2023, he 
   > This uses the basis for a loss, \$215,000, to compute a gain. A gain is computed from the \$255,000 basis for a gain, and the price is below it.
 
 When personal-use property is converted to rental use, its basis for a later sale depends on the result. The basis for a gain is the adjusted basis at conversion less depreciation taken after conversion: \$280,000 - \$25,000 = \$255,000. The basis for a loss is the lesser of adjusted basis or fair market value at conversion, less the same depreciation: \$240,000 - \$25,000 = \$215,000. Marcus's \$235,000 price is below the basis for a gain, so there is no gain, and above the basis for a loss, so there is no loss. The \$40,000 decline in value while the home was his residence is never deducted.
+
+```drawing
+id: FIG-REG-00438
+# Marcus's price falls between his two bases
+text: A timeline. $215,000: Basis for a loss. $235,000: The price. $255,000: Basis for a gain. A period: No gain and no loss.
+timeline 205..265 pad=40
+- 215 w=360 $215,000 ;; Basis for a loss
+- 235 ^ w=360 __$235,000__ ;; The price
+- 255 w=360 $255,000 ;; Basis for a gain
+- span gray 215..255 No gain and no loss
+```
 
 </MultipleChoice>
 
@@ -257,6 +372,19 @@ What is Bear's basis in the printing equipment?
 
 Under the residual method, the price is assigned to the assets class by class, in a fixed order, and no asset receives more than its fair market value. Bear assigns \$40,000 to cash (Class I), \$60,000 to the receivables (Class III), and \$120,000 to inventory (Class IV), \$220,000 in all. The remaining \$500,000 - \$220,000 = \$280,000 goes to Class V, the equipment, which is less than its \$320,000 value, so nothing is left for the customer list in Class VI or for goodwill. The equipment's basis is the \$280,000 allocated to it, and the seller's basis matters only to the seller.
 
+```drawing
+id: FIG-REG-00439
+# The money runs out at the equipment
+text: Bars to compare. What the assets are worth: $600,000: $220,000 (first in line), $320,000 (equipment) and $60,000 (list). What Bear pays: $500,000: $220,000 (paid for in full) and $280,000 (equipment gets what is left).
+stack max=600000 What the assets are worth: $600,000
+- gray 220000 $220,000 ;; First in line
+- gray 320000 $320,000 ;; Equipment
+- gray 60000 $60,000 ;; List
+stack max=600000 What Bear pays: $500,000
+- gray 220000 $220,000 ;; Paid for in full
+- green 280000 __$280,000__ ;; Equipment gets what is left
+```
+
 </MultipleChoice>
 
 ## Organizational and Start-Up Costs {/* #organizational-and-start-up-costs */}
@@ -277,5 +405,16 @@ Kodiak Corp., a calendar-year corporation, begins business on April 1, 2026. Bef
   > This takes the full \$5,000 start-up deduction, plus \$60,000 ÷ 180 × 9 = \$3,000. Start-up costs above \$50,000 reduce the \$5,000 dollar for dollar, so at \$65,000 it is gone.
 
 Organizational and start-up costs are separate categories. Each gets an immediate deduction of up to \$5,000, reduced dollar for dollar by the category's costs above \$50,000, and the rest is amortized over 180 months beginning with the month the business begins. The \$3,600 of organizational costs is under \$5,000, so Kodiak deducts all of it. The \$65,000 of start-up costs exceeds \$55,000, so the immediate deduction is zero, and all \$65,000 is amortized for April through December, 9 months: \$65,000 × 9 ÷ 180 = \$3,250. The total is \$3,600 + \$3,250 = \$6,850. When the business expects to turn a profit does not matter.
+
+```drawing
+id: FIG-REG-00440
+# Past $55,000, no start-up costs come off at once
+text: A table. Costs, To incorporate: $3,600; Start-up: $65,000. At once, To incorporate: 3,600; Start-up: 0. Over 9 months, To incorporate: 0; Start-up: 3,250. In 2026, To incorporate: $3,600; Start-up: $3,250.
+table | To incorporate | Start-up
+- Costs | $3,600 | $65,000
+- At once | 3,600 | 0
+- Over 9 months | 0 | 3,250
+- (total) In 2026 | $3,600 | $3,250
+```
 
 </MultipleChoice>

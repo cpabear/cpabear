@@ -81,6 +81,20 @@ What amount should Polar report as cash and cash equivalents in its December 31,
 
 Cash equivalents are short-term, highly liquid investments with an original maturity to the holder of three months or less. The commercial paper qualifies because Polar bought it with two months left; the certificate of deposit does not, because Polar bought it with six months left. The compensating balance is legally restricted, so it is reported separately as restricted cash. \$62,000 + \$400 + \$20,000 + \$8,000 = \$90,400.
 
+```drawing
+id: FIG-FAR-00400
+# What counts is how long was left when Polar bought it
+text: A table. Checking account, Counted: $62,000. Petty cash, Counted: 400. Paper, two months left, Counted: 20,000. Money market fund, Counted: 8,000. Restricted savings, Not counted: $10,000. Certificate, six months, Not counted: 25,000. Cash and equivalents, Counted: $90,400.
+table | Counted | Not counted
+- Checking account | $62,000 |
+- Petty cash | 400 |
+- Paper, two months left | 20,000 |
+- Money market fund | 8,000 |
+- Restricted savings | | $10,000
+- Certificate, six months | | 25,000
+- (total) Cash and equivalents | $90,400 |
+```
+
 </MultipleChoice>
 
 ### Restricted Cash and Overdrafts {/* #restricted-cash-and-overdrafts */}
@@ -122,6 +136,18 @@ Bear has no other accounts at Second Bank. What amount should Bear report as cas
 
 On its balance sheet, Bear reports cash of \$50,500 in current assets, the \$40,000 sinking fund as restricted cash in noncurrent assets, and the \$5,000 overdraft as a current liability. The statement of cash flows includes restricted cash with cash and cash equivalents in its beginning and ending totals, so the ending total is \$50,500 + \$40,000 = \$90,500.
 
+```drawing
+id: FIG-FAR-00401
+# The cash flow statement counts restricted cash too
+text: Bars to compare. Balance sheet: cash: $50,500. Statement of cash flows: $90,500: $50,500 (cash) and $40,000 (sinking fund). The $5,000 overdraft is a liability, so it is in neither.
+stack max=90500 Balance sheet: cash
+- gray 50500 $50,500
+stack max=90500 Statement of cash flows: $90,500
+- gray 50500 $50,500 ;; Cash
+- green 40000 $40,000 ;; Sinking fund
+small The $5,000 overdraft is a liability, so it is in neither.
+```
+
 </MultipleChoice>
 
 ### The Cash Equivalents Policy {/* #the-cash-equivalents-policy */}
@@ -146,6 +172,15 @@ In Year 2, Polar Co. begins to treat as cash equivalents the Treasury bills it b
   > The old policy was acceptable: GAAP lets each entity choose which qualifying investments to treat as cash equivalents. A move from one acceptable policy to another is not an error correction.
 
 Under U.S. GAAP, each entity decides which short-term, highly liquid investments that meet the definition of cash equivalents it treats as cash equivalents, and it discloses that policy. A change in the policy is a change in accounting principle, made by restating the financial statements for earlier years presented. Polar restates its Year 1 balance sheet and statement of cash flows to include the qualifying Treasury bills in cash and cash equivalents, so both years are on the same basis, and it describes the change in the notes.
+
+```drawing
+id: FIG-FAR-00402
+# Both years end up on the same basis
+text: A table. Year 1, First reported as: Short-term investments; Now shown as: Cash equivalents. Year 2, Now shown as: Cash equivalents.
+table Treasury bills in | First reported as | Now shown as
+- Year 1 | Short-term investments | __Cash equivalents__
+- Year 2 | | Cash equivalents
+```
 
 </MultipleChoice>
 
@@ -189,6 +224,17 @@ Dr. Delivery expense[x] 32
 Dr. Cash over and short[x] 7
 Dr. Petty cash[a] 200
     Cr. Cash[a] 434
+```
+
+```drawing
+id: FIG-FAR-00403
+# One check fills the fund, and then makes it larger
+text: A bar. The new fund: $500: $66 (on hand), $234 (back up to $300) and $200 (from $300 up to $500). The check is for $234 + $200 = $434.
+stack max=500 The new fund: $500
+- gray 66 $66 ;; On hand
+- green 234 $234 ;; Back up to $300
+- dark 200 $200 ;; From $300 up to $500
+small The check is for $234 + $200 = $434.
 ```
 
 </MultipleChoice>
@@ -299,6 +345,28 @@ Polar also found that a \$2,450 check to a supplier had been recorded in the led
 
 The book-side items are the ones the bank knew about and Polar did not, plus Polar's own error: \$65,210 - \$100 - \$1,800 + \$300 + \$90 = \$63,700. As a check, the bank balance must have been \$68,900, because \$68,900 + \$7,400 - \$12,600 = \$63,700. Only the book-side items need journal entries.
 
+```drawing
+id: FIG-FAR-00404
+# Fix only what Polar's own books missed or got wrong
+text: A running total: Polar's ledger, $65,210; service charge, minus $100; returned check, minus $1,800; interest, plus $300; error in a check, plus $90; cash, $63,700.
+bridge h=360 min=63000 $
+- (start) Polar's // ledger | 65210
+- Service // charge | -100
+- Returned // check | -1800
+- Interest | +300
+- Error in // a check | +90
+- (total) Cash | 63700
+small The columns start at $63,000.
+[phone]
+table | Amount
+- Polar's ledger | $65,210
+- Service charge | (100)
+- Returned check | (1,800)
+- Interest | 300
+- Error in a check | 90
+- (total) Cash | $63,700
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00180">
@@ -315,6 +383,17 @@ Bear Co.'s December 31, Year 2, bank reconciliation lists the following reconcil
   > This is a bank error. Bear's books are right, so the \$500 is added back to the balance per bank, and Bear asks the bank to reverse the charge.
 
 Only book-side items need journal entries: the items the bank knew about and Bear did not, such as interest, service charges, NSF checks, and collections, plus errors in Bear's own books. Deposits in transit and outstanding checks clear when the bank catches up, and the bank corrects its own errors.
+
+```drawing
+id: FIG-FAR-00405
+# Who has not recorded it yet?
+text: A table. Interest of $85, Who is behind: Bear; Bear's entry: Yes. Deposit on December 31, Who is behind: The bank; Bear's entry: No. Check on December 29, Who is behind: The bank; Bear's entry: No. Another customer's check, Who is behind: The bank; Bear's entry: No.
+table Item | Who is behind | Bear's entry
+- Interest of $85 | Bear | __Yes__
+- Deposit on December 31 | The bank | No
+- Check on December 29 | The bank | No
+- Another customer's check | The bank | No
+```
 
 </MultipleChoice>
 
@@ -370,6 +449,18 @@ Polar Co. had deposits in transit of \$6,000 at November 30, Year 2, all of whic
 
 Deposits the bank credited in December are \$85,500 - \$2,500 = \$83,000, so deposits in transit at December 31 are \$6,000 + \$84,000 - \$83,000 = \$7,000. The adjusted bank balance is \$50,000 + \$7,000 - \$9,500 = \$47,500, the cash Polar reports. On the book side, Polar records the \$2,500 note collection, which its ledger does not yet show.
 
+```drawing
+id: FIG-FAR-00406
+# The bank has still not seen $7,000 of deposits
+text: A T account of Deposits in transit: debit side, November 30, $6,000; debit side, Recorded by Polar, $84,000; credit side, Credited by the bank, $83,000; debit side, December 31, $7,000. Cash: $50,000 + $7,000 - $9,500 = $47,500.
+tacct Deposits in transit
+- left November 30 | 6,000
+- left Recorded by Polar | 84,000
+- right Credited by the bank | 83,000
+- left (total) December 31 | 7,000
+small Cash: $50,000 + $7,000 - $9,500 = $47,500.
+```
+
 </MultipleChoice>
 
 ## Trade Receivables {/* #trade-receivables */}
@@ -398,6 +489,18 @@ Grizzly Inc. has trade accounts receivable of \$400,000 and an aging schedule th
   > This adds the \$6,000 asset for the right to recover goods to receivables (\$386,000 + \$6,000). That asset is a claim on the returned goods, not on cash from customers, and it is reported separately.
 
 Trade receivables are reported at amortized cost, here the amount billed, less the allowance for credit losses: \$400,000 - \$14,000 = \$386,000. The expected returns were dealt with when the sales were made: revenue excludes the \$9,000, which is a refund liability, and the \$6,000 cost of the goods Grizzly expects to get back is a separate asset. Neither touches the receivable or the allowance for credit losses.
+
+```drawing
+id: FIG-FAR-00407
+# Returns have accounts of their own
+text: A table. Billed to customers, Receivables: $400,000. Allowance for credit losses, Receivables: (14,000). Refunds expected, Elsewhere: $9,000, a liability. Goods coming back, Elsewhere: $6,000, an asset. Net receivables, Receivables: $386,000.
+table | Receivables | Elsewhere
+- Billed to customers | $400,000 |
+- Allowance for credit losses | (14,000) |
+- Refunds expected | | $9,000, a liability
+- Goods coming back | | $6,000, an asset
+- (total) Net receivables | $386,000 |
+```
 
 </MultipleChoice>
 
@@ -509,6 +612,17 @@ Polar's allowance for credit losses on its customer accounts is \$10,000. What a
 
 Trade receivables are the amounts customers owe for goods and services: \$250,000 less the \$10,000 allowance, or \$240,000. The \$6,000 of credit balances is a current liability, the \$8,000 tax refund is a current nontrade receivable, and the \$20,000 advance to the president is reported separately as a noncurrent receivable.
 
+```drawing
+id: FIG-FAR-00408
+# Only what customers owe is a trade receivable
+text: A table. Customers, less the allowance, Amount: $240,000; Reported as: Trade receivables. Overpaid accounts, Amount: 6,000; Reported as: Current liability. Tax refund, Amount: 8,000; Reported as: Current, nontrade. President's advance, Amount: 20,000; Reported as: Noncurrent.
+table | Amount | Reported as
+- Customers, less the allowance | __$240,000__ | Trade receivables
+- Overpaid accounts | 6,000 | Current liability
+- Tax refund | 8,000 | Current, nontrade
+- President's advance | 20,000 | Noncurrent
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00184">
@@ -534,6 +648,19 @@ What amount should Panda report as noncurrent receivables in its December 31, Ye
   > This treats all of the installment receivables as noncurrent because their terms run longer than a year (\$300,000 + \$50,000). Installment terms that are normal for the business keep them in current assets.
 
 Installment and deferred receivables from customers are current assets when their terms conform to the normal trade practices of the business, so all \$300,000 is current. The trade accounts receivable and the affiliate loan, due June 30, Year 3, are current too, with the affiliate loan shown separately from trade receivables. Only the \$50,000 warehouse note, due in Year 5, is noncurrent.
+
+```drawing
+id: FIG-FAR-00409
+# Normal trade terms keep all the installments current
+text: Current: $300,000 of installments; $90,000 of trade accounts; $25,000 loan, due June 30. Noncurrent: $50,000 note, due in Year 5.
+buckets
+- Current
+  - $300,000 of installments
+  - $90,000 of trade accounts
+  - $25,000 loan, due June 30
+- Noncurrent
+  - $50,000 note, due in Year 5
+```
 
 </MultipleChoice>
 
@@ -582,6 +709,17 @@ Bear Co. sells to retailers on 30-day terms. Under the current expected credit l
   > CECL requires an allowance for lifetime expected credit losses from the day the receivable is recognized, so the expense falls in the period of the sale.
 
 Under CECL, the allowance covers the lifetime expected credit losses on a receivable from the day it is recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts, so the expense is recognized in the period of the sale, before any account is past due or goes bad.
+
+```drawing
+id: FIG-FAR-00410
+# CECL does not wait for a sign of trouble
+text: A timeline. The sale: Lifetime losses, at once. Past due: Too late. Loss is probable: The old model. Never paid: Direct write-off.
+timeline 0..3 pad=200
+- 0 The sale ;; __Lifetime losses, at once__
+- 1 Past due ;; Too late
+- 2 Loss is probable ;; The old model
+- 3 Never paid ;; Direct write-off
+```
 
 </MultipleChoice>
 
@@ -632,6 +770,18 @@ The over-60-day group includes \$40,000 owed by Kodiak Corp., which filed for ba
   > This adds Kodiak's \$30,000 loss but leaves its balance in the over-60-day pool too, so 15% of the same \$40,000 is counted again (\$19,800 + \$30,000).
 
 The pool excludes Kodiak: 1% of \$300,000 + 4% of \$120,000 + 15% of \$40,000 = \$13,800. Kodiak is measured on its own: \$40,000 × 75% = \$30,000. The required allowance is \$43,800. The \$6,000 unadjusted balance does not change it; it only sets credit loss expense, \$37,800.
+
+```drawing
+id: FIG-FAR-00411
+# One customer needs more than all the others together
+text: Bars to compare. Receivables: $500,000: $460,000 (the pool, at 1%, 4%, and 15%) and $40,000 (Kodiak). Allowance: $43,800: $13,800 (the pool) and $30,000 (Kodiak, 75% of its balance).
+stack max=500000 Receivables: $500,000
+- gray 460000 $460,000 ;; The pool, at 1%, 4%, and 15%
+- green 40000 $40,000 ;; Kodiak
+stack max=43800 Allowance: $43,800
+- gray 13800 $13,800 ;; The pool
+- green 30000 $30,000 ;; Kodiak, 75% of its balance
+```
 
 </MultipleChoice>
 
@@ -723,6 +873,18 @@ Grizzly Inc. estimates its allowance for credit losses with an aging schedule. A
 
 Write-offs reduce the allowance and recoveries restore it, so the unadjusted balance is \$20,000 - \$26,000 + \$4,000 = \$2,000 debit. Credit loss expense is whatever brings the allowance to the \$25,000 the aging requires: \$25,000 + \$2,000 = \$27,000. Grizzly reports net receivables of \$615,000 (\$640,000 - \$25,000).
 
+```drawing
+id: FIG-FAR-00412
+# The expense is what brings the allowance to $25,000
+text: A T account of Allowance for credit losses: credit side, January 1, $20,000; debit side, Written off, $26,000; credit side, Recovered, $4,000; credit side, Credit loss expense, $27,000; credit side, December 31, $25,000.
+tacct Allowance for credit losses
+- right January 1 | 20,000
+- left Written off | 26,000
+- right Recovered | 4,000
+- right Credit loss expense | __27,000__
+- right (total) December 31 | 25,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00188">
@@ -747,6 +909,20 @@ Dr. Allowance for credit losses[ca] 4,000
 ```
 
 Gross receivables and the allowance fall together, so net receivables stay the same, and the entry touches no income statement account. Credit loss expense comes only from the adjustment that brings the allowance to its required balance.
+
+```drawing
+id: FIG-FAR-00413
+# Both accounts fall by the same $4,000
+text: A T account of Accounts receivable: credit side, Written off, $4,000. A T account of Allowance for credit losses: debit side, Written off, $4,000; credit side, Before, $12,000; credit side, After, $8,000.
+[left 50]
+tacct Accounts receivable
+- right Written off | 4,000
+[right]
+tacct Allowance for credit losses
+- left Written off | 4,000
+- right Before | 12,000
+- right (total) After | 8,000
+```
 
 </MultipleChoice>
 
@@ -782,6 +958,20 @@ Polar Co.'s accounts receivable were \$150,000 at January 1, Year 2, and \$170,0
 
 Solve the receivables rollforward for the missing line. The increases are the credit sales and the reinstated account; the decreases are the credit memos, the write-offs, and the collections. Collections are \$150,000 + \$900,000 + \$2,000 - \$15,000 - \$7,000 - \$170,000 = \$860,000. The cash sales never passed through receivables.
 
+```drawing
+id: FIG-FAR-00414
+# Collections are the one line missing
+text: A T account of Accounts receivable: debit side, January 1, $150,000; debit side, Credit sales, $900,000; debit side, Reinstated, $2,000; credit side, Credit memos, $15,000; credit side, Written off, $7,000; credit side, Collected, $860,000; debit side, December 31, $170,000.
+tacct Accounts receivable
+- left January 1 | 150,000
+- left Credit sales | 900,000
+- left Reinstated | 2,000
+- right Credit memos | 15,000
+- right Written off | 7,000
+- right Collected | __860,000__
+- left (total) December 31 | 170,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00190">
@@ -811,6 +1001,18 @@ Adjust the general ledger only for errors in the ledger itself, and correct subl
 Dec 31, Year 2
 Dr. Sales returns and allowances[cr] 1,500
     Cr. Accounts receivable[a] 1,500
+```
+
+```drawing
+id: FIG-FAR-00415
+# Fix each error in the book that has it
+text: A table. Before, General ledger: $86,500; Subledger: $84,600. Credit memo, General ledger: (1,500). Missing invoice, Subledger: 1,000. Invoice entered twice, Subledger: (600). After, General ledger: $85,000; Subledger: $85,000.
+table | General ledger | Subledger
+- Before | $86,500 | $84,600
+- Credit memo | __(1,500)__ |
+- Missing invoice | | 1,000
+- Invoice entered twice | | (600)
+- (total) After | $85,000 | $85,000
 ```
 
 </MultipleChoice>
@@ -863,6 +1065,26 @@ On January 1, Year 1, Panda Industries sold merchandise and accepted a \$133,100
 
 Panda records the note at its present value, \$133,100 × 0.751315 = \$100,000, with a \$33,100 discount (the difference between face value and present value). Interest income each year is 10% of the carrying amount at the start of the year: \$10,000 for Year 1, \$11,000 for Year 2 (on \$110,000), and \$12,100 for Year 3 (on \$121,000), which brings the carrying amount to \$133,100 at maturity.
 
+```drawing
+id: FIG-FAR-00416
+# Each year's 10% is on a larger amount
+text: A running total: Worth on day one, $100,000; Year 1, plus $10,000; Year 2, plus $11,000; Year 3, plus $12,100; due at maturity, $133,100.
+bridge h=360 min=80000 $
+- (start) Worth on // day one | 100000
+- Year 1 | +10000
+- Year 2 | +11000
+- Year 3 | +12100
+- (total) Due at // maturity | 133100
+small The columns start at $80,000.
+[phone]
+table | Amount
+- Worth on day one | $100,000
+- Year 1 | 10,000
+- Year 2 | 11,000
+- Year 3 | 12,100
+- (total) Due at maturity | $133,100
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00192">
@@ -893,6 +1115,16 @@ Jan 1, Year 2
 Dr. Notes receivable[a] 100,000
     Cr. Sales revenue[r] 86,116
     Cr. Discount on notes receivable[ca] 13,884
+```
+
+```drawing
+id: FIG-FAR-00417
+# Part of the $100,000 is interest in disguise
+text: A bar. The note: $100,000: $86,116 (worth at 10%: sales revenue) and $13,884 (discount: interest). $82,645 for the principal + $3,471 for the interest payments = $86,116.
+stack max=100000 The note: $100,000
+- green 86116 $86,116 ;; Worth at 10%: sales revenue
+- (hatch) 13884 $13,884 ;; Discount: interest
+small $82,645 for the principal + $3,471 for the interest payments = $86,116
 ```
 
 </MultipleChoice>
@@ -992,6 +1224,19 @@ Dr. Loss on sale of note receivable[lo] 590
     Cr. Recourse liability[l] 200
 ```
 
+```drawing
+id: FIG-FAR-00418
+# The bank takes its 10% on the maturity value
+text: A timeline. April 1: Note for $30,000. July 1: Sold to the bank for $30,210. Maturity: Pays $31,800. A period: Polar earns $600. A period: The bank earns $1,590. Loss: $30,600 on the books - ($30,210 - $200 for recourse) = $590.
+timeline 0..9
+- 0 April 1 ;; Note for $30,000
+- 3 July 1 ;; Sold to the bank for $30,210
+- 9 Maturity ;; Pays $31,800
+- span gray 0..3 Polar earns $600
+- span green 3..9 The bank earns $1,590
+small Loss: $30,600 on the books - ($30,210 - $200 for recourse) = $590.
+```
+
 </MultipleChoice>
 
 ### Using the Cash Price to Value a Note {/* #using-the-cash-price-to-value-a-note */}
@@ -1039,6 +1284,17 @@ On July 1, Year 2, Bear Co. sold a machine from its inventory and accepted a \$1
 
 The note states no interest, so Bear splits it into a sale and a loan. The machine has an established cash selling price of \$120,000, which is the revenue, and the \$90,000 cost goes to cost of goods sold. The \$25,200 discount is interest at the implicit rate of 10% (\$120,000 × 1.10 × 1.10 = \$145,200), recognized over the two years, \$6,000 of it in Year 2.
 
+```drawing
+id: FIG-FAR-00419
+# The cash price splits the note in two
+text: Bars to compare. The note: $145,200: $120,000 (cash price: sales revenue) and $25,200 (interest, over two years). List price, not what Bear usually gets: $130,000.
+stack max=145200 The note: $145,200
+- green 120000 $120,000 ;; Cash price: sales revenue
+- (hatch) 25200 $25,200 ;; Interest, over two years
+stack max=145200 List price, not what Bear usually gets
+- gray 130000 $130,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00195">
@@ -1055,6 +1311,28 @@ On January 1, Year 1, Grizzly Inc. completed a consulting engagement for a clien
   > This reports the note at its face amount, with the unamortized discount shown elsewhere, such as a deferred credit. The discount is a direct deduction from the face amount of the note.
 
 Grizzly records the note at the \$50,000 cash price, with a \$16,550 discount. Interest at 10% of the carrying amount is \$5,000 for Year 1, which brings the carrying amount to \$55,000, and \$5,500 for Year 2, which brings it to \$60,500. On the balance sheet, the \$6,050 of discount still unamortized is deducted from the \$66,550 face amount, so the note is reported at \$60,500.
+
+```drawing
+id: FIG-FAR-00420
+# Two years of interest are in, and one is still to come
+text: A running total: Cash price, $50,000; Year 1, plus $5,000; Year 2, plus $5,500; end of Year 2, $60,500; Year 3, plus $6,050; due, $66,550.
+bridge h=360 min=40000 $
+- (start) Cash price | 50000
+- Year 1 | +5000
+- Year 2 | +5500
+- (total) End of // Year 2 | 60500
+- Year 3 | +6050
+- (total) Due | 66550
+small The columns start at $40,000.
+[phone]
+table | Amount
+- Cash price | $50,000
+- Year 1 | 5,000
+- Year 2 | 5,500
+- (total) End of Year 2 | $60,500
+- Year 3 | 6,050
+- (total) Due | $66,550
+```
 
 </MultipleChoice>
 
@@ -1217,6 +1495,17 @@ Bear Co. transfers \$200,000 of trade receivables to a finance company for cash.
 
 Under U.S. GAAP, a transfer is a sale only if the receivables are legally isolated from the transferor, the transferee can pledge or exchange them, and the transferor does not keep effective control. A repurchase agreement keeps effective control with Bear, so Bear leaves the receivables on its balance sheet, records the cash received as a liability, and treats the finance company's charges as interest.
 
+```drawing
+id: FIG-FAR-00421
+# Has Bear let go of the receivables?
+text: A table. Buyer may resell them, Control: Passes; Treated as: Sale. Bear guarantees collection, Control: Passes; Treated as: Sale, with a liability. Buyer holds back 5%, Control: Passes; Treated as: Sale. Bear must buy them back, Control: Stays with Bear; Treated as: Borrowing.
+table The deal | Control | Treated as
+- Buyer may resell them | Passes | Sale
+- Bear guarantees collection | Passes | Sale, with a liability
+- Buyer holds back 5% | Passes | Sale
+- Bear must buy them back | __Stays with Bear__ | __Borrowing__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00197">
@@ -1241,6 +1530,28 @@ Dr. Due from factor[a] 8,000
 Dr. Loss on sale of receivables[lo] 3,400
     Cr. Accounts receivable[a] 80,000
     Cr. Recourse liability[l] 1,000
+```
+
+```drawing
+id: FIG-FAR-00422
+# The loss is what Grizzly did not get back
+text: A running total: Cash, $69,600; held back by the factor, plus $8,000; recourse liability, minus $1,000; received, net, $76,600; loss, plus $3,400; given up, $80,000.
+bridge h=360 min=60000 $
+- (start) Cash | 69600
+- Held back // by the factor | +8000
+- Recourse // liability | -1000
+- (total) Received, // net | 76600
+- Loss | +3400
+- (total) Given up | 80000
+small The columns start at $60,000.
+[phone]
+table | Amount
+- Cash | $69,600
+- Held back by the factor | 8,000
+- Recourse liability | (1,000)
+- (total) Received, net | $76,600
+- Loss | 3,400
+- (total) Given up | $80,000
 ```
 
 </MultipleChoice>
@@ -1275,6 +1586,29 @@ Panda's bank reconciliation has no other reconciling items, and its policy treat
 
 Cash on the balance sheet is the adjusted balance from the bank reconciliation: \$54,000 + \$6,000 - \$9,500 = \$50,500. Cash equivalents are investments with an original maturity of three months or less when acquired, so the Treasury bill qualifies and the certificate of deposit does not. \$50,500 + \$500 + \$25,000 = \$76,000.
 
+```drawing
+id: FIG-FAR-00423
+# From the bank's balance to what Panda reports
+text: A running total: Bank statement, $54,000; deposits in transit, plus $6,000; checks outstanding, minus $9,500; petty cash, plus $500; Treasury bill, plus $25,000; reported, $76,000. The six-month certificate is left out.
+bridge h=360 min=40000 $
+- (start) Bank // statement | 54000
+- Deposits // in transit | +6000
+- Checks // outstanding | -9500
+- Petty cash | +500
+- Treasury // bill | +25000
+- (total) Reported | 76000
+small The columns start at $40,000. The six-month certificate is left out.
+[phone]
+table | Amount
+- Bank statement | $54,000
+- Deposits in transit | 6,000
+- Checks outstanding | (9,500)
+- Petty cash | 500
+- Treasury bill | 25,000
+- (total) Reported | $76,000
+small The six-month certificate is left out.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00199">
@@ -1301,6 +1635,17 @@ Grizzly has no other bank accounts, and it offsets overdrafts wherever GAAP perm
 
 A negative balance may be offset against a positive balance at the same bank, but not against an account at a different bank. Cash is \$42,000 - \$7,000 + \$15,000 = \$50,000, and the \$3,000 Second Bank overdraft is a current liability.
 
+```drawing
+id: FIG-FAR-00424
+# An overdraft offsets only cash at the same bank
+text: A table. First Bank: $42,000 - $7,000, Cash: $35,000. Second Bank, Overdraft: $3,000. Third Bank, Cash: 15,000. Reported, Cash: $50,000; Overdraft: $3,000.
+table | Cash | Overdraft
+- First Bank: $42,000 - $7,000 | $35,000 |
+- Second Bank | | $3,000
+- Third Bank | 15,000 |
+- (total) Reported | $50,000 | $3,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00200">
@@ -1318,6 +1663,26 @@ Bear Co.'s adjusted cash balance at December 31, Year 2, was \$38,600. Its bank 
 
 On the bank side, the adjusted balance equals the balance per bank, plus deposits in transit, less outstanding checks, plus the \$350 the bank charged in error. So the balance per bank is \$38,600 - \$4,200 + \$7,100 - \$350 = \$41,150. As a check, \$41,150 + \$4,200 - \$7,100 + \$350 = \$38,600.
 
+```drawing
+id: FIG-FAR-00425
+# Going back to the bank's balance turns each sign around
+text: A running total: Adjusted balance, $38,600; deposits in transit, minus $4,200; checks outstanding, plus $7,100; the bank's error, minus $350; bank statement, $41,150.
+bridge h=360 min=30000 $
+- (start) Adjusted // balance | 38600
+- Deposits // in transit | -4200
+- Checks // outstanding | +7100
+- The bank's // error | -350
+- (total) Bank // statement | 41150
+small The columns start at $30,000.
+[phone]
+table | Amount
+- Adjusted balance | $38,600
+- Deposits in transit | (4,200)
+- Checks outstanding | 7,100
+- The bank's error | (350)
+- (total) Bank statement | $41,150
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00201">
@@ -1334,6 +1699,25 @@ Kodiak Corp.'s allowance for credit losses had a credit balance of \$18,000 at J
   > This assumes write-offs equal credit loss expense, as they would under the direct write-off method. Under the allowance method, expense is the amount that brings the allowance to its required balance, and write-offs are a separate line.
 
 The allowance rollforward is beginning balance + credit loss expense + recoveries - write-offs = ending balance. Solving, \$18,000 + \$30,000 + \$3,000 - write-offs = \$22,000, so write-offs are \$29,000. The change in gross receivables is not needed.
+
+```drawing
+id: FIG-FAR-00426
+# Three amounts are known, so the fourth follows
+text: A running total: January 1, $18,000; expense, plus $30,000; recovered, plus $3,000; written off, minus $29,000; December 31, $22,000.
+bridge h=360 $
+- (start) January 1 | 18000
+- Expense | +30000
+- Recovered | +3000
+- Written off | -29000
+- (total) December 31 | 22000
+[phone]
+table | Amount
+- January 1 | $18,000
+- Expense | 30,000
+- Recovered | 3,000
+- Written off | (29,000)
+- (total) December 31 | $22,000
+```
 
 </MultipleChoice>
 
@@ -1359,6 +1743,20 @@ What amount should Polar report as notes receivable in current assets in its Dec
   > This reports the note at its face amount. The \$7,407 of discount not yet amortized is deducted from the face amount, so the note is reported at its carrying amount.
 
 The note states no interest and the land has no established cash price, so Polar records the note at its present value at the market rate: \$100,000 × 0.793832 = \$79,383. Interest of 8% on the carrying amount raises it to \$85,734 at the end of Year 2 and \$92,593 at the end of Year 3, which equals \$100,000 × 0.925926. At December 31, Year 3, the note is due within a year, so it is a current nontrade receivable.
+
+```drawing
+id: FIG-FAR-00427
+# With a year to go, the note is current
+text: A timeline. January 1, Year 2: $79,383. December 31, Year 2: $85,734. December 31, Year 3: $92,593. December 31, Year 4: $100,000. A period: Noncurrent. A period: Current. The note grows by 8% a year.
+timeline 0..3
+- 0 January 1, Year 2 ;; $79,383
+- 1 December 31, Year 2 ;; $85,734
+- 2 December 31, Year 3 ;; $92,593
+- 3 December 31, Year 4 ;; $100,000
+- span gray 0..2 Noncurrent
+- span green 2..3 Current
+small The note grows by 8% a year.
+```
 
 </MultipleChoice>
 
@@ -1405,6 +1803,18 @@ Dr. Notes payable[l] 25,000
 
 At December 31, Year 2, Panda reports accounts receivable assigned of \$70,000 - \$30,000 = \$40,000 and a note payable of \$50,000 - \$25,000 = \$25,000, and discloses the assignment. The \$5,000 of collections Panda kept is its own cash, and the monthly interest is expense as it accrues.
 
+```drawing
+id: FIG-FAR-00428
+# The receivables and the loan shrink separately
+text: Bars to compare. Receivables assigned: $70,000: $40,000 (still owed by customers) and $30,000 (collected). Note payable: $50,000: $25,000 (still owed to the bank) and $25,000 (paid).
+stack max=70000 Receivables assigned: $70,000
+- green 40000 $40,000 ;; Still owed by customers
+- (hatch) 30000 $30,000 ;; Collected
+stack max=70000 Note payable: $50,000
+- green 25000 $25,000 ;; Still owed to the bank
+- (hatch) 25000 $25,000 ;; Paid
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00204">
@@ -1421,5 +1831,15 @@ On December 1, Year 2, Grizzly Inc. transferred \$80,000 of trade receivables to
   > All \$300,000 of receivables, including the transferred ones, less the \$9,000 allowance. The \$72,000 received is a liability.
 
 A transfer is a sale only if the transferor gives up control. An agreement that both entitles and obligates Grizzly to repurchase the receivables keeps effective control with Grizzly, so it accounts for a secured borrowing: the receivables stay on its books, still measured at amortized cost less the allowance for credit losses, and the \$72,000 received is a liability. Net trade receivables are \$300,000 - \$9,000 = \$291,000, and Grizzly discloses that \$80,000 of them serve as collateral.
+
+```drawing
+id: FIG-FAR-00429
+# The $80,000 never left Grizzly's books
+text: A bar. Receivables: $300,000: $220,000 (kept) and $80,000 (transferred, but still Grizzly's). $300,000 - $9,000 allowance = $291,000. The $72,000 received is a liability.
+stack max=300000 Receivables: $300,000
+- gray 220000 $220,000 ;; Kept
+- green 80000 $80,000 ;; Transferred, but still Grizzly's
+small $300,000 - $9,000 allowance = $291,000. The $72,000 received is a liability.
+```
 
 </MultipleChoice>

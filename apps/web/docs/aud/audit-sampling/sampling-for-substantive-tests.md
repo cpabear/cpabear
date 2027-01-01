@@ -46,6 +46,17 @@ The auditor of Polar Inc. is planning a statistical sample for a substantive tes
 
 In a test of details, a higher tolerable misstatement, less expected misstatement, a higher acceptable risk of incorrect acceptance, and a lower assessed risk of material misstatement each reduce the sample size. Of the four changes, only raising the acceptable risk of incorrect acceptance, which lowers the confidence level from 95% to 90%, reduces the sample. Each of the other three increases it.
 
+```drawing
+id: FIG-AUD-00498
+# Three changes ask for more evidence, and one for less
+text: A table. Risk of incorrect acceptance, 5% to 10%: Smaller. Tolerable misstatement, $80,000 to $60,000: Larger. Expected misstatement, $10,000 to $20,000: Larger. Risk of material misstatement, up to high: Larger.
+table Change | Sample
+- Risk of incorrect acceptance, 5% to 10% | __Smaller__
+- Tolerable misstatement, $80,000 to $60,000 | Larger
+- Expected misstatement, $10,000 to $20,000 | Larger
+- Risk of material misstatement, up to high | Larger
+```
+
 </MultipleChoice>
 
 ### Sizing a Nonstatistical Sample {/* #sizing-a-nonstatistical-sample */}
@@ -83,6 +94,16 @@ The auditor of Grizzly Industries will test in full the inventory items over \$5
   > This includes the \$1,200,000 of items tested in full (\$3,600,000 ÷ \$120,000 × 2.1 = 63). Those items are not part of the sample, so they are left out of the population amount.
 
 The formula divides the recorded amount of the population to be sampled by tolerable misstatement and multiplies the result by the assurance factor. Items tested in full are not sampled, so the population is \$3,600,000 - \$1,200,000 = \$2,400,000. Then \$2,400,000 ÷ \$120,000 = 20, and 20 × 2.1 = 42 items, in addition to the items over \$50,000 examined in full. Performance materiality does not enter the formula; tolerable misstatement is set at or below it.
+
+```drawing
+id: FIG-AUD-00499
+# Only what is sampled goes into the formula
+text: A bar. Inventory: $3,600,000: $1,200,000 (tested in full) and $2,400,000 (sampled: 20 times tolerable misstatement). 20 × 2.1 = 42 items.
+stack max=3600000 Inventory: $3,600,000
+- gray 1200000 $1,200,000 ;; Tested in full
+- green 2400000 $2,400,000 ;; Sampled: 20 times tolerable misstatement
+small 20 × 2.1 = 42 items
+```
 
 </MultipleChoice>
 
@@ -123,6 +144,16 @@ The auditor of Polar Inc., a nonissuer, will sample receivables. Tolerable misst
   > This compares a group's total with tolerable misstatement. The test is whether one item could hold that much misstatement by itself. Many small, similar balances are what a sample is for.
 
 The auditor examines in full the items for which it will not accept any sampling risk. Size is one reason: a misstatement in the item could by itself reach tolerable misstatement. None of Polar's balances is large enough to be overstated by \$80,000. High risk is the other reason, and it has nothing to do with size. A balance owed by a company that the CEO controls may not be real or collectible on normal terms, so the auditor examines it and then samples the other receivables.
+
+```drawing
+id: FIG-AUD-00500
+# A small balance can carry too much risk to leave to chance
+text: Questions in order. Could it alone be overstated by $80,000? If yes: Examine it in full. Is it high risk for another reason? If yes: The CEO's company: in full. At the end: Leave it in the population to sample.
+fork
+- Could it alone be overstated by $80,000? | Yes > Examine it in full
+- Is it high risk for another reason? | Yes > __The CEO's company: in full__
+- (end) Leave it in the population to sample
+```
 
 </MultipleChoice>
 
@@ -184,6 +215,16 @@ Grizzly Industries' auditor plans a PPS sample of receivables recorded at \$3,00
 
 PPS sample size equals the recorded balance times the reliability factor, divided by tolerable misstatement, when no misstatements are expected. The reliability factor depends on the confidence level, which is 1 minus the risk of incorrect acceptance: 100% - 10% = 90%, a factor of 2.31. The sample size is \$3,000,000 × 2.31 ÷ \$90,000 = 77, and the sampling interval is \$3,000,000 ÷ 77, about \$38,961. The risk of incorrect rejection and performance materiality do not enter the formula.
 
+```drawing
+id: FIG-AUD-00501
+# The risk of incorrect acceptance picks the factor
+text: A table. Incorrect acceptance, 10%, Factor: 2.31; In the formula?: Yes. Incorrect rejection, 5%, Factor: 3.00; In the formula?: No. $3,000,000 × 2.31 ÷ $90,000 = 77 items.
+table Risk | Factor | In the formula?
+- Incorrect acceptance, 10% | 2.31 | __Yes__
+- Incorrect rejection, 5% | 3.00 | No
+small $3,000,000 × 2.31 ÷ $90,000 = 77 items
+```
+
 </MultipleChoice>
 
 #### Sample Size When Misstatements Are Expected {/* #sample-size-when-misstatements-are-expected */}
@@ -234,6 +275,16 @@ Polar Inc.'s auditor plans a PPS sample of inventory recorded at \$4,000,000. To
 
 With expected misstatement, the sample size is the recorded balance times the reliability factor for zero misstatements, divided by tolerable misstatement less the expected misstatement times the expansion factor. A 5% risk of incorrect acceptance means 95% confidence, so the factors are 3.00 and 1.6: \$200,000 - (\$25,000 × 1.6) = \$160,000, and \$4,000,000 × 3.00 ÷ \$160,000 = 75. The sampling interval is \$4,000,000 ÷ 75, about \$53,333. The 90% factors do not apply.
 
+```drawing
+id: FIG-AUD-00502
+# Expecting misstatement leaves less room in the formula
+text: A bar. Tolerable misstatement: $200,000: $160,000 (left to divide by) and $40,000 ($25,000 × 1.6). $4,000,000 × 3.00 ÷ $160,000 = 75 items.
+stack max=200000 Tolerable misstatement: $200,000
+- green 160000 $160,000 ;; Left to divide by
+- (hatch) 40000 $40,000 ;; $25,000 × 1.6
+small $4,000,000 × 3.00 ÷ $160,000 = 75 items
+```
+
 </MultipleChoice>
 
 #### How Much Each Factor Moves the Size {/* #how-much-each-factor-moves-the-size */}
@@ -268,6 +319,17 @@ Panda Industries' receivables rose from \$2,400,000 to \$3,600,000, and its cust
 
 With no misstatement expected, the PPS sample size is the recorded balance times the reliability factor, divided by tolerable misstatement. The balance matters only against what the auditor can tolerate: \$2,400,000 ÷ \$80,000 = 30 last year, and \$3,600,000 ÷ \$120,000 = 30 this year. The confidence level, and so the reliability factor, is the same. At 95% confidence, a factor of 3.00 gives 90 items in both years.
 
+```drawing
+id: FIG-AUD-00503
+# Both amounts grew by half, so the sample stays the same
+text: A table. Recorded balance, Last year: $2,400,000; This year: $3,600,000. Tolerable misstatement, Last year: 80,000; This year: 120,000. Balance over tolerable, Last year: 30 times; This year: 30 times. Sample, at a factor of 3.00, Last year: 90; This year: 90.
+table | Last year | This year
+- Recorded balance | $2,400,000 | $3,600,000
+- Tolerable misstatement | 80,000 | 120,000
+- Balance over tolerable | 30 times | 30 times
+- (total) Sample, at a factor of 3.00 | __90__ | __90__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01950">
@@ -284,6 +346,17 @@ The auditor of Sloth Security plans a PPS sample of inventory recorded at \$2,50
   > This is the whole sample when \$25,000 is expected, not the number of items added to the 75 needed when none is expected.
 
 The expected misstatement, times the expansion factor, is taken out of tolerable misstatement before the auditor divides: \$25,000 × 1.6 = \$40,000, which leaves \$60,000. The size goes from \$7,500,000 ÷ \$100,000 = 75 to \$7,500,000 ÷ \$60,000 = 125, an increase of 50 items, or two-thirds. The closer the expected misstatement comes to using up tolerable misstatement, the faster the sample grows.
+
+```drawing
+id: FIG-AUD-00504
+# Less room to divide by means 50 more items
+text: Bars to compare. None expected: divide by $100,000: 75 items. $25,000 expected: divide by $60,000: 75 items and 50 more.
+stack max=125 None expected: divide by $100,000
+- gray 75 75 items
+stack max=125 $25,000 expected: divide by $60,000
+- gray 75 75 items
+- green 50 __50 more__
+```
 
 </MultipleChoice>
 
@@ -367,6 +440,24 @@ Which of these customers are selected?
 
 The selected dollars are the random start and every interval after it: \$3,500, \$13,500, \$23,500, and \$33,500. Each customer covers the dollars from just after the previous cumulative total up to its own, so \$3,500 falls in Customer B (\$2,001 to \$6,500), \$13,500 in Customer D (\$12,501 to \$14,000), \$23,500 in Customer E (\$14,001 to \$26,000), and \$33,500 in Customer G (\$29,001 to \$34,500). Customer E, at \$12,000, is larger than the interval and would have been selected whatever the random start.
 
+```drawing
+id: FIG-AUD-00505
+# Every $10,000 along the list, one dollar picks its owner
+text: The customers in a row, each as long as its balance in the running total. The dollar at $3,500 falls in B, the one at $13,500 in D, the one at $23,500 in E, and the one at $33,500 in G. None falls in A, C, or F.
+timeline 0..34.5 pad=0
+- year gray 0..2 A
+- year green 2..6.5 B
+- year gray 6.5..12.5 C
+- year green 12.5..14 D
+- year green 14..26 E
+- year gray 26..29 F
+- year green 29..34.5 G
+- 3.5 $3,500
+- 13.5 $13,500
+- 23.5 $23,500
+- 33.5 $33,500
+```
+
 </MultipleChoice>
 
 ### Evaluating a PPS Sample {/* #evaluating-a-pps-sample */}
@@ -437,6 +528,20 @@ What is the total projected misstatement?
 
 For an item at least as large as the interval, the projected misstatement is the misstatement found: \$4,000 for Customer A. For a smaller item, it is the tainting percentage times the interval: \$2,000 ÷ \$8,000 = 25%, times \$40,000, is \$10,000 for Customer B, and \$1,000 ÷ \$20,000 = 5%, times \$40,000, is \$2,000 for Customer C. The total is \$16,000. Basic precision alone (\$120,000) brings the upper misstatement limit to \$136,000 before any incremental allowance, above the \$120,000 tolerable misstatement, so the auditor cannot accept the balance as recorded without further work.
 
+```drawing
+id: FIG-AUD-00506
+# A small balance stands for a whole $40,000 interval
+text: Bars to compare. Found: $7,000: $4,000 (A), $2,000 (B) and $1,000 (C). Projected: $16,000: $4,000 (A, as found), $10,000 (B, 25% of $40,000) and $2,000 (C, 5%).
+stack max=16000 Found: $7,000
+- gray 4000 $4,000 ;; A
+- green 2000 $2,000 ;; B
+- gray 1000 $1,000 ;; C
+stack max=16000 Projected: __$16,000__
+- gray 4000 $4,000 ;; A, as found
+- green 10000 $10,000 ;; B, 25% of $40,000
+- gray 2000 $2,000 ;; C, 5%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00644">
@@ -453,6 +558,24 @@ Kodiak Corp.'s auditor uses PPS sampling at 95% confidence, with a sampling inte
   > This multiplies the projected misstatement by the full increase in the reliability factor (1.75) instead of the increase minus 1 (0.75). The projected misstatement itself is already counted once.
 
 The balance of \$15,000 is smaller than the \$60,000 interval, so its misstatement is projected: the tainting is \$3,000 ÷ \$15,000 = 20%, and 20% × \$60,000 = \$12,000. Basic precision is 3.00 × \$60,000 = \$180,000. The incremental allowance is \$12,000 × (4.75 - 3.00 - 1) = \$9,000. The upper misstatement limit is \$12,000 + \$180,000 + \$9,000 = \$201,000. It exceeds the \$180,000 tolerable misstatement, so the auditor cannot conclude at 95% confidence that receivables are not materially misstated.
+
+```drawing
+id: FIG-AUD-00507
+# Basic precision already uses up the $180,000
+text: A running total: Basic precision, $180,000; projected, plus $12,000; incremental allowance, plus $9,000; upper limit, $201,000.
+bridge h=360 min=160000 $
+- (start) Basic // precision | 180000
+- Projected | +12000
+- Incremental // allowance | +9000
+- (total) Upper // limit | 201000
+small The columns start at $160,000.
+[phone]
+table | Amount
+- Basic precision | $180,000
+- Projected | 12,000
+- Incremental allowance | 9,000
+- (total) Upper limit | $201,000
+```
 
 </MultipleChoice>
 
@@ -496,6 +619,16 @@ The auditor of Bear Co. is deciding which of four substantive tests of details t
 
 Because PPS treats each recorded dollar as a sampling unit, the chance that an item is selected is proportional to its recorded amount. That makes PPS well suited to testing for overstatement, such as the existence of receivables, and efficient when few misstatements are expected. Items recorded at small amounts are unlikely to be selected, and unrecorded items cannot be, so PPS is poorly suited to testing for understatement, such as the completeness of payables. Credit balances in a debit population need separate treatment.
 
+```drawing
+id: FIG-AUD-00508
+# Dollars that were never recorded cannot be picked
+text: A bar. What Bear owes: Recorded (each dollar has a chance) and Left out (no chance). The lengths only illustrate the idea.
+stack max=100 What Bear owes
+- gray 78 Recorded ;; Each dollar has a chance
+- (hatch) 22 Left out ;; __=yellow No chance__
+small The lengths only illustrate the idea.
+```
+
 </MultipleChoice>
 
 ---
@@ -529,6 +662,16 @@ Cub Entertainment's inventory consists of 4,000 items with a recorded total of \
 
 Mean-per-unit estimation multiplies the mean audited value per sample item by the number of items in the population: \$104,000 ÷ 200 = \$520, and \$520 × 4,000 = \$2,080,000. It does not use recorded values, which is why it suits a population whose detailed records are unreliable. The recorded totals of the sample and the population are not needed.
 
+```drawing
+id: FIG-AUD-00509
+# The sample's average stands for every item
+text: A table. Items, Sample: 200; Inventory: 4,000. Average audited value, Sample: $520; Inventory: $520. Audited value, Sample: $104,000; Inventory: $2,080,000.
+table | Sample | Inventory
+- Items | 200 | 4,000
+- Average audited value | $520 | $520
+- (total) Audited value | $104,000 | __$2,080,000__
+```
+
 </MultipleChoice>
 
 ### Ratio Estimation {/* #ratio-estimation */}
@@ -555,6 +698,15 @@ Panda Industries' accounts receivable have a recorded total of \$5,000,000 sprea
   > This adds the projected misstatement instead of subtracting it. The audited values in the sample are lower than the recorded values, so the receivables are overstated.
 
 Ratio estimation applies the sample's ratio of audited to recorded value to the population's recorded total: \$194,000 ÷ \$200,000 = 0.97, and 0.97 × \$5,000,000 = \$4,850,000. The estimated overstatement is \$5,000,000 - \$4,850,000 = \$150,000. The method fits misstatements that are proportional to the size of the items; the number of accounts would matter only for mean-per-unit or difference estimation.
+
+```drawing
+id: FIG-AUD-00510
+# Each recorded dollar is worth 97 cents
+text: A bar. Recorded: $5,000,000: $4,850,000 (estimated audited value, 97%) and $150,000.
+stack max=5000000 Recorded: $5,000,000
+- green 4850000 $4,850,000 ;; Estimated audited value, 97%
+- (hatch) 150000 $150,000
+```
 
 </MultipleChoice>
 
@@ -610,6 +762,17 @@ Panda Industries' perpetual inventory records are reliable and list a cost for e
 
 The classical methods differ in what they assume about misstatements. Mean-per-unit uses only audited values and works even when records are unreliable. Ratio and difference estimation use each item's recorded value and need a reasonable number of misstatements in the sample: ratio estimation when misstatements are proportional to recorded amounts, difference estimation when they are similar in dollar amount. PPS suits populations in which few misstatements, mostly overstatements, are expected.
 
+```drawing
+id: FIG-AUD-00511
+# What the misstatements look like picks the method
+text: Questions in order. Are the recorded costs reliable? If no: Mean-per-unit estimation. Are many misstatements expected? If no: PPS sampling. Do they grow with an item's cost? If no: Difference estimation. At the end: Ratio estimation.
+fork
+- Are the recorded costs reliable? | No > Mean-per-unit estimation
+- Are many misstatements expected? | No > PPS sampling
+- Do they grow with an item's cost? | No > Difference estimation
+- (end) Ratio estimation
+```
+
 </MultipleChoice>
 
 ### The Decision Rule {/* #the-decision-rule */}
@@ -643,6 +806,18 @@ Using mean-per-unit estimation, the auditor estimates the audited value of Grizz
   > This adds twice the precision, treating the full width of the interval (\$300,000) as the distance from the estimate. The \$150,000 is measured on each side of the estimate.
 
 In classical variables sampling, the auditor compares the recorded amount with the confidence interval around the estimate. Here the interval is \$3,600,000 ± \$150,000, or \$3,450,000 to \$3,750,000. A recorded balance within that range is accepted as not materially misstated. A recorded balance above \$3,750,000 would fall outside the interval, so the balance may be materially misstated, and the auditor would investigate further or propose an adjustment.
+
+```drawing
+id: FIG-AUD-00512
+# The range stops at the precision, not at tolerable
+text: A timeline. $3,450,000. $3,600,000: The estimate. $3,750,000: The highest. $3,850,000: Adds $250,000 instead. A period: Accept.
+timeline 3400..3900 pad=40
+- 3450 w=280 $3,450,000
+- 3600 w=280 $3,600,000 ;; The estimate
+- 3750 w=280 __$3,750,000__ ;; The highest
+- 3850 ^ w=330 $3,850,000 ;; Adds $250,000 instead
+- span green 3450..3750 Accept
+```
 
 </MultipleChoice>
 
@@ -700,6 +875,23 @@ Sloth Security's 3,000 customer accounts range from \$100 to \$750,000. The audi
 
 Stratification divides a population into groups of similar items, usually by dollar size, and samples each group separately. Because the items within each stratum are more alike, the variability that drives classical variables sample sizes falls, and a smaller total sample gives the same precision. Stratification also guarantees attention to the large items, here the accounts over \$100,000, and lets the auditor apply different approaches to different strata.
 
+```drawing
+id: FIG-AUD-00513
+# Without the giants, the sampled accounts are more alike
+text: Bars to compare. One group, from $100 to $750,000: All sampled together. Three strata: Sampled and Over $100,000: every account tested.
+stack max=750000 One group, from $100 to $750,000
+- gray 750000 All sampled together
+stack max=750000 Three strata
+- green 100000 Sampled
+- (hatch) 650000 Over $100,000: every account tested
+[phone]
+stack max=750000 One group
+- gray 750000 $100 to $750,000 ;; All sampled together
+stack max=750000 Three strata
+- green 100000 Up to $100,000 ;; Sampled, in two strata
+- (hatch) 650000 Over $100,000 ;; Every account tested
+```
+
 </MultipleChoice>
 
 ### When One Group Is Tested in Full {/* #when-one-group-is-tested-in-full */}
@@ -738,6 +930,18 @@ The auditor of Kodiak Partners tests all 20 invoices over \$50,000 and finds \$1
 
 A group tested in full has nothing left to project, so its misstatement is used as found: \$12,000. The sample speaks only for the 1,980 invoices it was drawn from. Its average overstatement is \$800 ÷ 80 = \$10, which projects to \$10 × 1,980 = \$19,800. The estimate is \$12,000 + \$19,800 = \$31,800. The large invoices held 94% of the dollars found, but they make up only 38% of the estimate.
 
+```drawing
+id: FIG-AUD-00514
+# Most of the estimate comes from the invoices not seen
+text: Bars to compare. Found: $12,800: $12,000 (large) and $800 (sampled). Estimated: $31,800: $12,000 (large, as found) and $19,800 (the others: $10 × 1,980).
+stack max=31800 Found: $12,800
+- gray 12000 $12,000 ;; Large
+- green 800 $800 ;; Sampled
+stack max=31800 Estimated: $31,800
+- gray 12000 $12,000 ;; Large, as found
+- green 19800 $19,800 ;; The others: $10 × 1,980
+```
+
 </MultipleChoice>
 
 ---
@@ -769,6 +973,15 @@ The auditor of Panda Industries tests in full the 10 payables over \$100,000, wh
 
 Items tested 100% are not sampled, so their misstatements are not projected: the \$8,000 is used as found. The sample was drawn from the remaining \$1,800,000, so its misstatement rate of \$4,500 ÷ \$360,000 = 1.25% is applied to that amount, giving \$22,500. Total projected misstatement is \$8,000 + \$22,500 = \$30,500, which the auditor compares with tolerable misstatement and carries to the summary of misstatements.
 
+```drawing
+id: FIG-AUD-00515
+# Only the sampled part of the balance is projected
+text: A bar. Payables: $3,000,000: $1,200,000 (tested in full: $8,000 as found) and $1,800,000 (sampled: 1.25% of it is $22,500).
+stack max=3000000 Payables: $3,000,000
+- gray 1200000 $1,200,000 ;; Tested in full: __$8,000__ as found
+- green 1800000 $1,800,000 ;; Sampled: 1.25% of it is __$22,500__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00652">
@@ -785,6 +998,16 @@ Polar Inc.'s accounts payable total \$4,000,000, and tolerable misstatement for 
   > This adds the \$11,500 found to the \$92,000 projection, counting the sample's misstatement twice. The projection already includes it.
 
 The sample's misstatement rate is \$11,500 ÷ \$500,000 = 2.3%, and projected misstatement is 2.3% × \$4,000,000 = \$92,000. A projection well below tolerable misstatement usually supports the recorded amount, and one above it does not. When it is close, as \$92,000 is to \$100,000, a nonstatistical sample cannot measure the remaining sampling risk, so the auditor generally performs more testing or asks the client to investigate and correct the population. The projected \$92,000, not just the \$11,500 found, goes on the summary of misstatements.
+
+```drawing
+id: FIG-AUD-00516
+# Only $8,000 of room is left for sampling risk
+text: A bar. Projected: $92,000: $11,500 (found), $80,500 (estimated in the rest) and Tolerable.
+stack max=115000 Projected: $92,000
+- green 11500 $11,500 ;; Found
+- gray 80500 $80,500 ;; Estimated in the rest
+- (mark) 100000 Tolerable
+```
 
 </MultipleChoice>
 
@@ -824,6 +1047,15 @@ Kodiak Partners, a nonissuer, has receivables of \$3,600,000. A nonstatistical s
   > This projects the duplicate with the pricing errors and then adds it again as found, counting the invoice twice.
 
 The auditor of a nonissuer follows AICPA auditing standards (GAAS), which require the sample's misstatements to be projected and make no exception for one that looks isolated. The sample's rate is (\$2,000 + \$6,000) ÷ \$400,000 = 2%, and 2% × \$3,600,000 = \$72,000, which the auditor compares with tolerable misstatement. Examining every invoice billed on the day of the power failure helps the auditor understand the cause and its reach, but it does not change the projection.
+
+```drawing
+id: FIG-AUD-00517
+# The duplicate carries most of the projection
+text: A bar. Projected at $9 for each dollar found: $18,000 (pricing errors) and $54,000 (the invoice billed twice).
+stack max=72000 Projected at $9 for each dollar found
+- gray 18000 $18,000 ;; Pricing errors
+- green 54000 $54,000 ;; The invoice billed twice
+```
 
 </MultipleChoice>
 
@@ -924,6 +1156,18 @@ The Bear Co. receivables to be sampled are 200 balances that total \$2,000,000 a
 
 A nonstatistical sample can be sized by dividing the recorded amount to be sampled by tolerable misstatement and multiplying by the assurance factor: \$3,000,000 ÷ \$100,000 × 3.0 = 90. The group of 200 balances holds \$2,000,000 ÷ \$3,000,000, or two-thirds, of the dollars, so it gets 60 of the 90, and the 800 smaller balances get the other 30. When the results are in, the auditor projects each group's misstatements to that group alone and adds the two projections.
 
+```drawing
+id: FIG-AUD-00518
+# Two-thirds of the dollars, so two-thirds of the sample
+text: Bars to compare. Recorded amount: $2,000,000 (200 larger balances) and $1,000,000 (800 smaller ones). Sample of 90: 60 and 30.
+stack max=3000000 Recorded amount
+- green 2000000 $2,000,000 ;; 200 larger balances
+- gray 1000000 $1,000,000 ;; 800 smaller ones
+stack max=90 Sample of 90
+- green 60 __60__
+- gray 30 30
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01953">
@@ -940,6 +1184,17 @@ Honey Entertainment's 500 smallest receivables average \$1,200, but the 50 that 
   > The difference method does give the lower result here, but that is because it takes no account of size. Misstatements that grow with the balance call for the ratio method.
 
 The ratio method applies the sample's misstatement per dollar to the group's recorded amount. The difference method applies the average misstatement per balance to the number of balances. The sample covers \$900 × 50 = \$45,000 of \$1,200 × 500 = \$600,000, so the ratio method multiplies the misstatement found by 13.3, and the difference method multiplies it by 500 ÷ 50 = 10. Because the misstatements grow with the balance, the ratio method is the better fit. The two agree only when the sampled balances have the same average as the group.
+
+```drawing
+id: FIG-AUD-00519
+# The sample has 10% of the balances but 7.5% of the dollars
+text: A table. Goes by, Ratio: Dollars; Difference: Balances. In the sample, Ratio: $45,000; Difference: 50. In the group, Ratio: $600,000; Difference: 500. What was found, times, Ratio: 13.3; Difference: 10.
+table | Ratio | Difference
+- Goes by | Dollars | Balances
+- In the sample | $45,000 | 50
+- In the group | $600,000 | 500
+- (total) What was found, times | __13.3__ | 10
+```
 
 </MultipleChoice>
 
@@ -993,6 +1248,16 @@ The auditor of Grizzly Inc. planned a nonstatistical sample of receivables with 
 
 A nonstatistical sample gives no computed allowance for sampling risk, so the auditor makes two comparisons: the projection with tolerable misstatement, and the projection with the misstatement expected when the sample was sized. Here \$38,000 is below \$90,000 but more than seven times the \$5,000 expected. Under AICPA auditing standards (GAAS), a projection above the expected misstatement may lead the auditor to conclude that the sampling risk is unacceptable, even though the projection is below tolerable misstatement. The auditor can test more items or use other procedures.
 
+```drawing
+id: FIG-AUD-00520
+# Well under the limit, but far over what was expected
+text: A timeline. $5,000: Expected. $38,000: Projected. $90,000: Tolerable.
+timeline 0..100 pad=60
+- 5 $5,000 ;; Expected
+- 38 w=300 __=yellow $38,000__ ;; Projected
+- 90 w=300 $90,000 ;; Tolerable
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01955">
@@ -1009,6 +1274,15 @@ A nonstatistical sample of \$50,000 from the \$1,000,000 of receivables of Cub E
   > This adds the \$1,500 in the sample to the \$30,000 projection, which already includes it.
 
 An unanswered confirmation leads first to alternative procedures, such as examining cash received after year-end and shipping documents. When none of them gives evidence for a sampled balance, the auditor of a nonissuer treats the balance as a misstatement under AICPA auditing standards (GAAS). The sample's rate is (\$500 + \$1,000) ÷ \$50,000 = 3%, and the projection is 3% × \$1,000,000 = \$30,000. One balance of \$1,000 adds \$20,000 to it, because each dollar sampled stands for 20.
+
+```drawing
+id: FIG-AUD-00521
+# One customer with no evidence triples the projection
+text: A bar. Projected: $20 for each dollar in the sample: $10,000 (from $500 of overstatements) and $20,000 (from the $1,000 with no evidence).
+stack max=30000 Projected: $20 for each dollar in the sample
+- gray 10000 $10,000 ;; From $500 of overstatements
+- green 20000 $20,000 ;; From the $1,000 with no evidence
+```
 
 </MultipleChoice>
 
@@ -1031,6 +1305,17 @@ The auditor of Panda Industries plans a PPS sample of accounts receivable record
 
 With no misstatements expected, the PPS sampling interval is tolerable misstatement divided by the reliability factor, and the sample size is the recorded balance divided by the interval. Raising tolerable misstatement from \$150,000 to \$180,000 widens the interval from \$150,000 ÷ 2.31, about \$64,935, to \$180,000 ÷ 2.31, about \$77,922, and shrinks the sample, consistent with the rule that a higher tolerable misstatement means a smaller sample. Higher confidence and expected misstatement both narrow the interval. A larger recorded balance leaves the interval unchanged and increases the sample size.
 
+```drawing
+id: FIG-AUD-00522
+# Only more tolerable misstatement widens the interval
+text: A table. Tolerable misstatement up: Wider: $64,935 to $77,922. Confidence up: Narrower. Expected misstatement up: Narrower. Recorded balance up: No change, but more items.
+table Change | Interval
+- Tolerable misstatement up | __Wider__: $64,935 to $77,922
+- Confidence up | Narrower
+- Expected misstatement up | Narrower
+- Recorded balance up | No change, but more items
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00656">
@@ -1048,6 +1333,21 @@ Kodiak Corp.'s auditor plans to test the existence of receivables and to start s
 
 PPS sampling, also called monetary unit sampling, fits every feature here. It is efficient when few misstatements are expected, its sample size does not depend on the population's standard deviation, it is well suited to testing for overstatement, such as the existence of receivables, and selection can begin before the complete population is available. The classical methods rely on the normal distribution, so their sample sizes depend on an estimate of variability, and ratio and difference estimation also need a reasonable number of misstatements in the sample.
 
+```drawing
+id: FIG-AUD-00523
+# Each fact about Kodiak points to the same method
+text: A table. Few misstatements expected, Monetary unit: Efficient; Classical: Ratio, difference: poor fit. No reliable standard deviation, Monetary unit: Not needed; Classical: Needed. Selection starts at an interim date, Monetary unit: Possible; Classical: Waits for the full list.
+table The facts | Monetary unit | Classical
+- Few misstatements expected | Efficient | Ratio, difference: poor fit
+- No reliable standard deviation | Not needed | Needed
+- Selection starts at an interim date | Possible | Waits for the full list
+[phone]
+table The facts | Monetary unit | Classical
+- Few misstatements | Efficient | Ratio and difference fit poorly
+- No standard deviation | Not needed | Needed
+- Early start | Possible | Waits for the full list
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00657">
@@ -1064,6 +1364,18 @@ The auditor of Cub Entertainment tests 3,000 receivables recorded at \$5,200,000
   > This adds the projected \$90,000 instead of subtracting it. The audited values in the sample are lower than the recorded values, so receivables are overstated.
 
 Difference estimation projects the average difference per item to the population. The sample's audited values are \$3,600 below its recorded values, an average overstatement of \$3,600 ÷ 120 = \$30 per account, or \$30 × 3,000 = \$90,000 for the population. The estimated audited value is \$5,200,000 - \$90,000 = \$5,110,000, and the confidence interval is \$5,050,000 to \$5,170,000. The recorded \$5,200,000 falls outside it, so the balance may be materially misstated, and the auditor would investigate further or propose an adjustment.
+
+```drawing
+id: FIG-AUD-00524
+# The recorded balance lies $30,000 outside the range
+text: A timeline. $5,050,000. $5,110,000: The estimate. $5,170,000. $5,200,000: Recorded. A period: $60,000 each way.
+timeline 5030..5220 pad=40
+- 5050 w=300 $5,050,000
+- 5110 w=300 __$5,110,000__ ;; The estimate
+- 5170 w=300 $5,170,000
+- 5200 ^ w=300 __=yellow $5,200,000__ ;; Recorded
+- span green 5050..5170 $60,000 each way
+```
 
 </MultipleChoice>
 
@@ -1090,6 +1402,23 @@ What is the total projected misstatement for receivables?
 
 Items tested in full are not sampled, so stratum 1's \$8,000 is used as found. Each sampled stratum is projected separately: stratum 2's rate is \$4,800 ÷ \$480,000 = 1%, which applied to \$4,000,000 gives \$40,000, and stratum 3's rate is \$600 ÷ \$20,000 = 3%, which applied to \$2,000,000 gives \$60,000. The total projected misstatement is \$8,000 + \$40,000 + \$60,000 = \$108,000, which the auditor compares with tolerable misstatement.
 
+```drawing
+id: FIG-AUD-00525
+# The smallest accounts project to the largest amount
+text: A table. 1, tested in full, Rate found: As found; Projected: $8,000. 2, Rate found: 1%; Applied to: $4,000,000; Projected: 40,000. 3, Rate found: 3%; Applied to: 2,000,000; Projected: 60,000. Total, Projected: $108,000.
+table Stratum | Rate found | Applied to | Projected
+- 1, tested in full | As found | | $8,000
+- 2 | 1% | $4,000,000 | 40,000
+- 3 | 3% | 2,000,000 | 60,000
+- (total) Total | | | $108,000
+[phone]
+table Stratum | Projected
+- 1, as found | $8,000
+- 2, 1% of $4,000,000 | 40,000
+- 3, 3% of $2,000,000 | 60,000
+- (total) Total | $108,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00659">
@@ -1106,5 +1435,16 @@ The auditor of Grizzly Industries sets overall materiality at \$250,000, perform
   > Tolerable misstatement is set at or below performance materiality, and here it is \$120,000. Comparing the projection with the higher \$180,000 overstates how much misstatement the account can absorb.
 
 The sample's misstatement rate is \$14,000 ÷ \$400,000 = 3.5%, and projected misstatement is 3.5% × \$4,000,000 = \$140,000. The projection is compared with the tolerable misstatement for the account, \$120,000, which is set at or below performance materiality so that misstatements in different accounts, plus misstatements nobody found, do not add up to a material amount. Because \$140,000 exceeds \$120,000, the sample does not support the recorded amount, and the auditor would ask Grizzly to investigate and correct the population, perform more testing, or propose an adjustment.
+
+```drawing
+id: FIG-AUD-00526
+# The account's own limit is the first one it passes
+text: A timeline. $120,000: Tolerable, for payables. $140,000: Projected. $180,000: Performance materiality. $250,000: Overall materiality.
+timeline 100..270 pad=40
+- 120 w=300 $120,000 ;; Tolerable, // for payables
+- 140 ^ w=300 __=yellow $140,000__ ;; Projected
+- 180 w=300 $180,000 ;; Performance // materiality
+- 250 w=300 $250,000 ;; Overall // materiality
+```
 
 </MultipleChoice>

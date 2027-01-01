@@ -36,6 +36,19 @@ Grizzly Inc. decides to sell on credit to customers with weaker credit ratings, 
 
 Credit policy has four parts: credit standards (who gets credit), credit terms (how long, and whether there is a discount), credit limits (how much each customer may owe), and collection policy (how hard to pursue late payers). Selling on credit to customers who once had to pay cash loosens Grizzly's standards. Looser policy raises sales but also raises bad debts, collection costs, and the money tied up in receivables, so the change pays only if the added contribution margin exceeds those costs.
 
+```drawing
+id: FIG-BAR-00319
+# Looser standards bring sales, and costs along with them
+text: What Grizzly gains: More sales, and their contribution margin. What it takes on: More bad debts; More collection work; More money tied up in receivables.
+buckets
+- What Grizzly gains
+  - More sales, and their contribution margin
+- What it takes on
+  - __More bad debts__
+  - More collection work
+  - More money tied up in receivables
+```
+
 </MultipleChoice>
 
 ### Analyzing a Change in Credit Policy {/* #analyzing-a-change-in-credit-policy */}
@@ -97,6 +110,16 @@ Sales would rise by \$1,825,000 to \$20,075,000, or \$55,000 a day. Receivables 
 
 The proposal pays, but about half of its added contribution margin goes to bad debts and carrying costs, which fall on all customers, not just the new ones.
 
+```drawing
+id: FIG-BAR-00320
+# About half of the added margin never reaches income
+text: A bar. Added contribution margin: $456,250: $118,625 (bad debts), $112,500 (carrying cost) and $225,125 (added income).
+stack max=456250 Added contribution margin: $456,250
+- gray 118625 $118,625 ;; Bad debts
+- gray 112500 $112,500 ;; Carrying cost
+- green 225125 $225,125 ;; Added income
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00386">
@@ -122,6 +145,18 @@ Days sales outstanding falls to 0.5 × 10 + 0.5 × 50 = 30 days, so receivables 
 | Change in pretax income | (\$35,000) |
 
 The new terms would free \$800,000 of cash but lower pretax income. A discount pays only when the faster collections and lower bad debts are worth more than the discounts customers take.
+
+```drawing
+id: FIG-BAR-00321
+# The discounts cost more than they save
+text: Bars to compare. Given up in discounts: $146,000. Saved: $111,000: $67,200 (carrying cost), $43,800 (bad debts) and $35,000 (less income).
+stack max=146000 Given up in discounts
+- gray 146000 $146,000
+stack max=146000 Saved: $111,000
+- green 67200 $67,200 ;; Carrying cost
+- green 43800 $43,800 ;; Bad debts
+- (hatch) 35000 $35,000 ;; Less income
+```
 
 </MultipleChoice>
 
@@ -194,6 +229,16 @@ Polar Inc. sells \$12,000,000 of receivables a year to a factor without recourse
 
 The effective annual cost is \$151,500 ÷ \$1,350,000 = 11.22%: annual cost, net of savings, divided by the money Polar can actually use. The reserve is not a cost, because Polar receives it as customers pay.
 
+```drawing
+id: FIG-BAR-00322
+# The cost goes over the cash that Polar can use
+text: A bar. Average receivables sold: $1,500,000: $1,350,000 (advanced to Polar) and $150,000 (reserve). $151,500 ÷ $1,350,000 = 11.22%.
+stack max=1500000 Average receivables sold: $1,500,000
+- green 1350000 $1,350,000 ;; Advanced to Polar
+- (hatch) 150000 $150,000 ;; Reserve
+small $151,500 ÷ $1,350,000 = 11.22%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00388">
@@ -210,6 +255,16 @@ Kodiak Partners borrows \$3,000,000 for a full year on its \$5,000,000 bank line
   > This reduces the usable funds by a \$300,000 compensating balance. Kodiak already keeps \$400,000 at the bank for its own needs, so the requirement costs it nothing extra.
 
 The effective annual cost is the annual cost divided by the money the borrower can actually use. Interest is 8% × \$3,000,000 = \$240,000, and the commitment fee is 0.5% × (\$5,000,000 - \$3,000,000) = \$10,000, a total of \$250,000. The compensating balance would be \$300,000, but Kodiak keeps \$400,000 at the bank anyway, so it can use all \$3,000,000: \$250,000 ÷ \$3,000,000 = 8.33%. Had Kodiak kept no other money at the bank, it could have used only \$2,700,000, and the cost would have been 9.26%.
+
+```drawing
+id: FIG-BAR-00323
+# Each part of the line has a cost of its own
+text: A bar. The bank line: $5,000,000: $3,000,000 borrowed (8% interest: $240,000) and $2,000,000 unused (0.5% fee: $10,000). The $300,000 balance is at the bank anyway, so $250,000 ÷ $3,000,000 = 8.33%.
+stack max=5000000 The bank line: $5,000,000
+- green 3000000 $3,000,000 borrowed ;; 8% interest: $240,000
+- gray 2000000 $2,000,000 unused ;; 0.5% fee: $10,000
+small The $300,000 balance is at the bank anyway, so $250,000 ÷ $3,000,000 = 8.33%.
+```
 
 </MultipleChoice>
 
@@ -243,6 +298,25 @@ A customer seeking a higher credit limit from Grizzly Inc. has paid on time for 
   > Capacity is the ability to pay from the cash the business generates. Negative operating cash flow and borrowing to meet payroll show that this ability is weak.
 
 The five Cs separate the questions a credit decision must answer. This customer scores well on character (its payment record), capital (its equity), and conditions (a growing industry), but it is not generating cash from operations and is borrowing to cover payroll, so its capacity to pay is in doubt. A good payment history shows willingness, not ability: if its bank tightens credit, the customer may be unable to pay however willing it is. Grizzly might hold the limit where it is or ask for collateral before raising it.
+
+```drawing
+id: FIG-BAR-00324
+# A good record, but little cash coming in to pay with
+text: A table. Character: Ten years of paying on time. Capacity: Negative operating cash flow. Capital: Equity large next to its debt. Collateral: Not mentioned. Conditions: Growing industry.
+table The five Cs | This customer
+- Character | Ten years of paying on time
+- Capacity | __=yellow Negative operating cash flow__
+- Capital | Equity large next to its debt
+- Collateral | Not mentioned
+- Conditions | Growing industry
+[phone]
+table The five Cs | This customer
+- Character | Pays on time
+- Capacity | __=yellow Negative cash flow__
+- Capital | Large equity
+- Collateral | Not mentioned
+- Conditions | Growing industry
+```
 
 </MultipleChoice>
 
@@ -289,6 +363,18 @@ Polar's days sales outstanding is 42. What percentage of Polar's receivables is 
 
 Under net 30 terms, a receivable is past due once it is more than 30 days old, so the last three columns, \$700,000 in all, are past due: one-third of the \$2,100,000 balance. The DSO of 42 days suggests that customers take 12 days beyond terms on average, but only the aging schedule shows how the late balances are spread, and the \$175,000 over 90 days old deserves the closest look for collectibility.
 
+```drawing
+id: FIG-BAR-00325
+# Everything over 30 days old is past due
+text: Receivables by their age: $1,400,000 at 0-30 days, $350,000 at 31-60 days, $175,000 at 61-90 days, and $175,000 over 90 days. The last three are past due, $700,000 in all, a third of the $2,100,000.
+columns h=360 $
+- gray 0-30 | 1400000
+- green 31-60 | 350000
+- green 61-90 | 175000
+- green Over 90 | 175000
+small Receivables, by their age in days. The green ones are $700,000, a third of the $2,100,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00391">
@@ -305,6 +391,16 @@ Sun Bear Sporting's sales peak at the end of its fiscal year. Its credit sales f
   > This treats all \$2,700,000 of sales in the last 90 days as unpaid. Customers pay in 30 days, so only the last 30 days' sales are still owed.
 
 Because customers pay in 30 days, the receivables at year-end are the last 30 days' sales, \$1,200,000. Divided by the year's average daily sales, \$7,300,000 ÷ 365 = \$20,000, that is 60 days, twice the actual collection period, because sales in the last month ran at \$40,000 a day, twice the average. Nothing is wrong with collections: measured against the recent sales that produced them, the receivables equal \$1,200,000 ÷ \$40,000 = 30 days.
+
+```drawing
+id: FIG-BAR-00326
+# The same $1,200,000, measured in two kinds of days
+text: Bars to compare. At the last month's sales of $40,000 a day: 30 days. At the year's average of $20,000 a day: 60 days.
+stack max=60 At the last month's sales of $40,000 a day
+- gray 30 30 days
+stack max=60 At the year's average of $20,000 a day
+- green 60 60 days
+```
 
 </MultipleChoice>
 
@@ -387,6 +483,15 @@ The EOQ is $\sqrt{2 \times 48{,}000 \times 75 \div 5} = \sqrt{1{,}440{,}000} = 1
 
 Ordering and holding costs rise by \$4,900, but the discount saves \$12,000 on purchases, so the larger orders reduce total cost by \$7,100 a year. The EOQ minimizes ordering and holding costs only when the price does not depend on the order size; a quantity discount adds a third cost to compare.
 
+```drawing
+id: FIG-BAR-00327
+# The discount more than pays for the bigger orders
+text: A bar. Saved on purchases: $12,000: $4,900 (more ordering and holding cost) and $7,100 (lower total cost).
+stack max=12000 Saved on purchases: $12,000
+- gray 4900 $4,900 ;; More ordering and holding cost
+- green 7100 $7,100 ;; Lower total cost
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00393">
@@ -403,6 +508,16 @@ Grizzly Inc. uses 36,000 units a year of a part that costs \$40 a unit. Each ord
   > This uses the part's \$40 cost as its annual holding cost, which makes the EOQ $\sqrt{2 \times 36{,}000 \times 200 \div 40} = 600$ units and the ordering and holding costs \$12,000 each. Holding a unit costs 25% of \$40, or \$10 a year.
 
 The holding cost is 25% × \$40 = \$10 a unit, so EOQ = $\sqrt{2 \times 36{,}000 \times 200 \div 10} = \sqrt{1{,}440{,}000} = 1{,}200$ units. Grizzly orders 36,000 ÷ 1,200 = 30 times a year, for an ordering cost of 30 × \$200 = \$6,000, and its average inventory is 1,200 ÷ 2 = 600 units, for a holding cost of 600 × \$10 = \$6,000. The total is \$12,000. The 6-day delivery time affects the reorder point, not the order size.
+
+```drawing
+id: FIG-BAR-00328
+# Inventory averages half of an order
+text: Inventory over three of the year's 30 orders. Each time, it falls from 1,200 units to zero, and the next order brings it back to 1,200, so it averages 600 units.
+chart h=420 x=0..3 y=0..1200:600 xt="0 Order, 1 Order, 2 Order, 3 Order"
+- line dark 0,1200 1,0 1,1200 2,0 2,1200 3,0
+- line green 0,600 3,600
+small Three of the year's 30 orders. Ordering costs $6,000 a year, and holding an average of 600 units at $10 costs $6,000.
+```
 
 </MultipleChoice>
 
@@ -436,6 +551,16 @@ Polar Inc.'s economic order quantity for a \$12 part is 2,000 units at annual de
   > This raises the EOQ in proportion to demand. Because the EOQ is a square root, quadrupling demand only doubles it.
 
 Demand rises from 50,000 to 200,000 units, a factor of 4, and the EOQ rises by the square root of 4, a factor of 2: 2,000 × 2 = 4,000 units. Polar's orders rise from 25 a year (50,000 ÷ 2,000) to 50 (200,000 ÷ 4,000), and its average inventory from 1,000 units to 2,000. The part's \$12 cost would matter only through the holding cost, which does not change.
+
+```drawing
+id: FIG-BAR-00329
+# Four times the demand needs orders only twice as large
+text: A table. Annual demand, Now: 50,000; New: 200,000; Times: 4. Order size, Now: 2,000; New: 4,000; Times: 2. Orders a year, Now: 25; New: 50; Times: 2.
+table | Now | New | Times
+- Annual demand | 50,000 | 200,000 | 4
+- Order size | 2,000 | 4,000 | __2__
+- Orders a year | 25 | 50 | 2
+```
 
 </MultipleChoice>
 
@@ -495,6 +620,17 @@ Daily usage is 12,000 ÷ 300 = 40 units, so normal demand during the 6-day lead 
 
 With no safety stock, Kodiak runs 60 units short 30% of the time and 120 units short 10% of the time, an expected 30 units per order. Over 10 orders, that is 300 units a year, which cost \$1,500 at \$5 each. Each block of safety stock is worth adding while it saves more in stockouts than it costs to hold, so the reorder point is 360 units.
 
+```drawing
+id: FIG-BAR-00330
+# Each step up in the reorder point saves more than it costs
+text: Expected cost a year of stockouts and safety stock, by reorder point: $1,500 at 240 units, $480 at 300 units, and $360 at 360 units.
+columns h=340 $
+- gray 240 units | 1500
+- gray 300 units | 480
+- green 360 units | 360
+small Expected cost a year of stockouts and safety stock, by reorder point
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00396">
@@ -511,6 +647,16 @@ Polar Inc. uses 15,000 units a year of a part, evenly over 250 working days. Its
   > This is the most inventory Polar expects to hold, just after an order arrives: a full order plus the safety stock. The reorder point depends on usage during the lead time, not on the order size.
 
 Reorder point = daily usage × lead time in days + safety stock = 60 × 8 + 100 = 580 units. When inventory falls to 580 units, Polar orders 1,500 more; in the 8 days before they arrive, it expects to use 480, leaving the 100 units of safety stock as a cushion against higher demand. The economic order quantity sets how much to order, not when.
+
+```drawing
+id: FIG-BAR-00331
+# The order goes out with enough left for the wait
+text: A timeline. Place the order: 580 units left. New units arrive: 100 left, the safety stock. A period: Uses 60 units a day: 480 units.
+timeline 0..8
+- 0 w=420 Place the order ;; 580 units left
+- 8 w=420 New units arrive ;; 100 left, the safety stock
+- span green 0..8 Uses 60 units a day: 480 units
+```
 
 </MultipleChoice>
 
@@ -557,6 +703,20 @@ Polar Inc. is considering just-in-time deliveries that would cut its average inv
 
 Just-in-time pays if the estimates hold, and it frees \$1,500,000 of cash. The margin is thin, though: stockout costs only \$40,000 higher than expected would erase the benefit, which is why a JIT decision turns on how reliable the suppliers are.
 
+```drawing
+id: FIG-BAR-00332
+# Of the $210,000 saved, $40,000 is left
+text: Bars to compare. Saved: $210,000: $120,000 (cost of money tied up) and $90,000 (storage and the like). Where it goes: $80,000 (higher prices), $40,000 (deliveries), $50,000 (stockouts) and $40,000 (benefit).
+stack max=210000 Saved: $210,000
+- gray 120000 $120,000 ;; Cost of money tied up
+- gray 90000 $90,000 ;; Storage and the like
+stack max=210000 Where it goes
+- dark 80000 $80,000 ;; Higher prices
+- dark 40000 $40,000 ;; Deliveries
+- dark 50000 $50,000 ;; Stockouts
+- green 40000 $40,000 ;; Benefit
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00398">
@@ -573,6 +733,21 @@ Sun Bear Sporting is considering a just-in-time inventory system for the bicycle
   > Spare space lowers the cost of holding inventory, which weakens the case for just-in-time, whose main benefit is lower holding costs.
 
 Just-in-time inventory aims to receive goods only as they are needed. It requires reliable suppliers, predictable demand, short lead times, and close information sharing, and it trades lower holding costs for higher ordering costs and more exposure to supply disruptions. Bulk discounts, volatile demand, and cheap storage all favor holding more inventory instead.
+
+```drawing
+id: FIG-BAR-00333
+# What makes just-in-time work, and what argues against it
+text: Works with: Reliable suppliers; Short lead times; Predictable demand. Better to hold more stock with: Bulk discounts; Volatile demand; Cheap storage.
+buckets
+- Works with
+  - __Reliable suppliers__
+  - Short lead times
+  - Predictable demand
+- Better to hold more stock with
+  - Bulk discounts
+  - Volatile demand
+  - Cheap storage
+```
 
 </MultipleChoice>
 
@@ -610,6 +785,18 @@ Polar ran out of filters twice last year. Under ABC analysis, which of the follo
 
 ABC analysis ranks items by annual dollar usage, units used times unit cost: frames \$1,200,000, bearings \$800,000, filters \$200,000, and motors \$150,000. Frames account for just over half of the \$2,350,000 total, so they are the leading A item and get the most careful control. Neither the highest unit cost (motors) nor the most units (bearings) decides the ranking.
 
+```drawing
+id: FIG-BAR-00334
+# Frames use the most dollars in a year
+text: Annual dollar usage, which is units used in a year times unit cost: frames $1,200,000, bearings $800,000, filters $200,000, and motors $150,000.
+columns h=360 $
+- green Frames | 1200000
+- gray Bearings | 800000
+- gray Filters | 200000
+- gray Motors | 150000
+small Units used in a year, times unit cost
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00400">
@@ -626,6 +813,18 @@ Panda Industries sells about 200,000 tent stakes a year, which cost it \$0.20 ea
   > C items get simple control. A two-bin system reorders when the first bin empties, and extra stock of a cheap item costs little to hold.
 
 ABC analysis matches the effort of control to an item's dollar usage. Tent stakes are cheap and used in large numbers, so their dollar usage, 200,000 × \$0.20 = \$40,000 a year, is small. Simple control suits them: a two-bin system needs no counting or calculation, and generous safety stock costs little while keeping Panda from losing tent sales for want of stakes.
+
+```drawing
+id: FIG-BAR-00335
+# An empty bin is the only signal needed
+text: A timeline. Both bins full. First bin empty: Reorder. New stakes arrive. A period: Sell from the first bin. A period: Use the second.
+timeline 0..5
+- 0 w=300 Both bins full
+- 3 w=400 First bin empty ;; Reorder
+- 5 w=340 New stakes arrive
+- span gray 0..3 Sell from the first bin
+- span green 3..5 Use the second
+```
 
 </MultipleChoice>
 
@@ -658,6 +857,16 @@ Kodiak Partners opens a boat dealership and needs financing for the boats on its
 
 Floor planning, or trust receipt financing, is built for dealers in costly goods that can be identified one by one, such as cars, boats, and appliances. The dealer holds each financed boat in trust for the lender and repays that boat's loan when it sells, so the lender can check its collateral against serial numbers. A blanket lien would give the lender too little control over goods this valuable, and a warehouse would keep the boats off the showroom floor.
 
+```drawing
+id: FIG-BAR-00336
+# Two facts about the boats point to a trust receipt
+text: Questions in order. Can each item be identified on its own? If no: Blanket lien. Must the goods stay on the showroom floor? If no: Warehouse receipt loan. At the end: Trust receipt loan.
+fork
+- Can each item be identified on its own? | No > Blanket lien
+- Must the goods stay on the showroom floor? | No > Warehouse receipt loan
+- (end) Trust receipt loan
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00402">
@@ -674,6 +883,16 @@ Grizzly Inc. needs a one-year loan. To secure it, Grizzly moves \$2,000,000 of l
   > This charges interest on the full \$2,000,000 of lumber. The lender charges interest only on the \$1,500,000 it advances.
 
 The lender advances 75% × \$2,000,000 = \$1,500,000. The annual cost is \$120,000 of interest plus the \$45,000 warehouse fee, \$165,000, so the effective rate is \$165,000 ÷ \$1,500,000 = 11.00%. The insurance is not a cost of the loan, because Grizzly would pay it anyway. Warehousing gives the lender the most control over its collateral, but here the fee adds 3 percentage points to the cost of the loan.
+
+```drawing
+id: FIG-BAR-00337
+# The warehouse fee adds 3 points to the cost
+text: A bar. Yearly cost, as a share of the $1,500,000 loan: 11%: 8% (interest of $120,000) and 3% (fee of $45,000). The insurance would be paid without the loan too.
+stack max=11 Yearly cost, as a share of the $1,500,000 loan: 11%
+- gray 8 8% ;; Interest of $120,000
+- green 3 3% ;; Fee of $45,000
+small The insurance would be paid without the loan too.
+```
 
 </MultipleChoice>
 
@@ -752,6 +971,16 @@ A new supplier offers Panda Industries terms of 3/10, net 60 on purchases of abo
 
 Simple annual cost = $\frac{0.03}{0.97} \times \frac{365}{60 - 10} = 22.58\%$. Because Panda can borrow at 6.67%, it should borrow to pay on day 10. The discount is worth about \$60,000 a year (3% × \$2,000,000), against about \$17,700 of interest on the roughly \$265,800 of extra borrowing needed to pay 50 days sooner.
 
+```drawing
+id: FIG-BAR-00338
+# The discount is worth over three times the interest
+text: Bars to compare. The 3% discount, for a year: $60,000. Interest to pay 50 days sooner: About $17,700.
+stack max=60000 The 3% discount, for a year
+- green 60000 $60,000
+stack max=60000 Interest to pay 50 days sooner
+- gray 17700 About $17,700
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00405">
@@ -768,6 +997,15 @@ Sun Bear Sporting buys \$7,300,000 of goods a year, evenly, from its main suppli
   > This is the discount alone. Paying 30 days sooner keeps \$588,000 more drawn on the line, which costs interest.
 
 Sun Bear buys \$20,000 of goods a day. Taking the discount saves 2% × \$7,300,000 = \$146,000 a year. To pay on day 15, Sun Bear pays each day's net amount, \$19,600, 30 days sooner, which keeps 30 × \$19,600 = \$588,000 more drawn on its line, at a cost of \$588,000 × 7% = \$41,160. The net gain is \$104,840. The rule gives the same decision: skipping the discount costs 0.02 ÷ 0.98 × 365 ÷ 30 = 24.83% a year, far more than the 7% line.
+
+```drawing
+id: FIG-BAR-00339
+# The discounts cover the interest more than three times
+text: A bar. Discounts taken: $146,000: $41,160 (interest on the line) and $104,840 (added income).
+stack max=146000 Discounts taken: $146,000
+- gray 41160 $41,160 ;; Interest on the line
+- green 104840 $104,840 ;; Added income
+```
 
 </MultipleChoice>
 
@@ -794,6 +1032,18 @@ Kodiak Partners buys \$10,950,000 of goods a year, evenly, on terms of 2/10, net
 
 Kodiak buys \$10,950,000 ÷ 365 = \$30,000 of goods a day and pays the net amount, \$29,400. Paying on day 10 instead of day 2 keeps the discount and delays each payment 8 days, so Kodiak's borrowing falls by 8 × \$29,400 = \$235,200, saving \$235,200 × 9% = \$21,168 a year before tax. Pay on the last day of the discount period, never earlier.
 
+```drawing
+id: FIG-BAR-00340
+# Paying on day 10 earns the same discount
+text: A timeline. Day 2: Pays now. Day 10: Last day for the 2%. Day 30: Full price due. A period: 8 more days. Eight days of payments, at $29,400 a day, is $235,200 less to borrow at 9%.
+timeline 0..30
+- 2 Day 2 ;; Pays now
+- 10 w=420 Day 10 ;; Last day for the 2%
+- 30 w=340 Day 30 ;; Full price due
+- span green 2..10 8 more days
+small Eight days of payments, at $29,400 a day, is $235,200 less to borrow at 9%.
+```
+
 </MultipleChoice>
 
 ### Stretching Payables {/* #stretching-payables */}
@@ -814,6 +1064,16 @@ Kodiak Partners buys on terms of 2/10, net 30. It skips the discount and, instea
   > This is the cost of paying on day 30, the due date. Kodiak pays on day 70, so the 2% buys 60 days of credit, not 20.
 
 Simple annual cost = $\frac{0.02}{0.98} \times \frac{365}{70 - 10} = 12.41\%$. Stretching lowers the formula's rate because the same 2% buys more days of credit. But the rate is still above the 9% bank line, and it leaves out the real costs of paying 40 days late: late fees, loss of the discount privilege, being moved to cash-in-advance terms, lower priority when goods are scarce, higher future prices, and a weaker credit record. Kodiak should borrow on the line and pay on day 10.
+
+```drawing
+id: FIG-BAR-00341
+# Even stretched, skipping costs more than the bank line
+text: The simple annual cost of skipping the discount is 37.24% when Kodiak pays on day 30 and 12.41% when it pays on day 70. The bank line costs 9%.
+columns h=360 %
+- gray Skip, and pay // on day 30 | 37.24%
+- gray Skip, and pay // on day 70 | 12.41%
+- green Bank line | 9%
+```
 
 </MultipleChoice>
 
@@ -857,6 +1117,25 @@ Using a 365-day year and simple rates, which source has the lowest effective ann
 
 Divide each source's annual cost by the money Kodiak can actually use. The bank loan with a compensating balance costs 9.38%, the discounted loan 8.70%, factoring 9.20%, and skipping the trade discount 12.29%. The lowest stated rate is not the lowest cost: the compensating balance raises the 7.5% loan above the 8% discounted loan.
 
+```drawing
+id: FIG-BAR-00342
+# The lowest stated rate is not the lowest cost
+text: Yearly cost, divided by the money Kodiak can use: 9.38% for the loan with a compensating balance, 8.70% for the discounted loan, 9.20% for factoring, and 12.29% for trade credit. The loan with the balance states only 7.5%, and the discounted loan 8%.
+columns h=360 %
+- gray Loan with // a balance | 9.38%
+- green Discounted // loan | 8.70%
+- gray Factoring | 9.20%
+- gray Trade // credit | 12.29%
+small Yearly cost, divided by the money Kodiak can use. The loan with a balance states only 7.5%.
+[phone]
+table | Stated | Cost
+- Loan with a balance | 7.5% | 9.38%
+- Discounted loan | 8% | __8.70%__
+- Factoring | | 9.20%
+- Trade credit | | 12.29%
+small The cost is for a year, divided by the money Kodiak can use.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00409">
@@ -899,6 +1178,21 @@ Polar Inc. wants assurance that its bank will lend it up to \$5,000,000 at any t
 
 A line of credit states what the bank expects to lend, but the bank can decline, which is exactly the risk Polar wants to remove. A revolving credit agreement is a formal, multiyear commitment that Polar may draw, repay, and draw again. The bank's promise has a price, a commitment fee on the unused portion, which Polar should count in the effective cost of its borrowing.
 
+```drawing
+id: FIG-BAR-00343
+# Only the revolver obliges the bank to lend
+text: A table. The bank, Line of credit: May decline; Revolving agreement: Must lend. How long it runs, Line of credit: The coming year; Revolving agreement: Two or three years. The price of the promise is a commitment fee on the unused part.
+table If credit markets tighten | Line of credit | Revolving agreement
+- The bank | May decline | __Must lend__
+- How long it runs | The coming year | Two or three years
+small The price of the promise is a commitment fee on the unused part.
+[phone]
+table | Line | Revolver
+- The bank | May decline | __Must lend__
+- Runs for | A year | 2-3 years
+small The price of the promise is a commitment fee on the unused part.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00411">
@@ -924,6 +1218,20 @@ The balance never falls below \$1,500,000 during the year. The line costs 6.5%, 
   > This refinances the peak, which would leave the line unused and Grizzly holding idle cash for most of the year, the conservative strategy. Only the \$1,500,000 that never goes away must move.
 
 A clean-up requirement makes the line finance only seasonal needs. Grizzly's borrowing never falls below \$1,500,000, so that amount is a permanent need: it would still be owed when the line must be at zero. Refinancing it with long-term debt or equity leaves the line with only the seasonal part, which rises to \$2,500,000 at the third-quarter peak and falls to zero in the first quarter. This is the matching strategy. The long-term debt costs 1.5 percentage points more than the line, \$22,500 a year on \$1,500,000, the price of removing the refinancing risk.
+
+```drawing
+id: FIG-BAR-00344
+# The first $1,500,000 is owed all year long
+text: Columns. First: $1.5 (Always owed). Second: $1.5 (Always owed), $1.5 (Seasonal). Third: $1.5 (Always owed), $2.5 (Seasonal). Fourth: $1.5 (Always owed), $1 (Seasonal). Borrowing at the end of each quarter, in millions.
+columns h=380 $ stacked
+- (legend) green Always owed
+- (legend) gray Seasonal
+- First | 1.5
+- Second | 1.5 | 1.5
+- Third | 1.5 | 2.5
+- Fourth | 1.5 | 1.0
+small Borrowing at the end of each quarter, in millions
+```
 
 </MultipleChoice>
 
@@ -989,6 +1297,25 @@ Considering both cost per dollar and the matching principle, which source should
 
 The cost per dollar is 5.5% for the bank line, 6.0% for just-in-time deliveries, 7.5% for the term loan, and 15.0% for stretching payables. The matching principle says a permanent need should be financed with a permanent source, which rules out the seasonal line even though it is cheapest. Just-in-time deliveries are the cheapest permanent source; the term loan can stand by in case the supplier arrangements prove less reliable than expected.
 
+```drawing
+id: FIG-BAR-00345
+# Just-in-time is the cheapest source that lasts
+text: Yearly cost for each dollar of cash provided: 5.5% for the seasonal bank line, 6.0% for just-in-time deliveries, 7.5% for the term loan, and 15.0% for stretched payables.
+columns h=360 %
+- gray Bank line, // seasonal | 5.5%
+- green Just-in-time // deliveries | 6.0%
+- gray Term // loan | 7.5%
+- gray Stretched // payables | 15.0%
+small Yearly cost for each dollar of cash provided
+[phone]
+table Source | Yearly cost
+- Bank line, seasonal | 5.5%
+- Just-in-time deliveries | __6.0%__
+- Term loan | 7.5%
+- Stretched payables | 15.0%
+small Yearly cost for each dollar of cash provided
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00413">
@@ -1005,6 +1332,16 @@ Polar Inc. has current assets of \$8,000,000 and current liabilities of \$5,000,
   > This reverses the two results. The bank line is a current liability, and the term loan is long-term debt.
 
 Today Polar's current ratio is \$8,000,000 ÷ \$5,000,000 = 1.60. Drawing on the line adds \$1,000,000 to both current assets and current liabilities, so the ratio falls to 1.50 while working capital stays at \$3,000,000. The term loan adds \$1,000,000 to current assets only, so the ratio rises to 1.80 and working capital to \$4,000,000. The matching principle points the same way: a permanent need calls for a permanent source, and the line would finance it with short-term money that would not be paid down after the season.
+
+```drawing
+id: FIG-BAR-00346
+# The term loan leaves current liabilities alone
+text: A table. Current assets, Bank line: $9,000,000; Term loan: $9,000,000. Current liabilities, Bank line: 6,000,000; Term loan: 5,000,000. Current ratio, Bank line: 1.50; Term loan: 1.80.
+table | Bank line | Term loan
+- Current assets | $9,000,000 | $9,000,000
+- Current liabilities | 6,000,000 | 5,000,000
+- (total) Current ratio | 1.50 | __1.80__
+```
 
 </MultipleChoice>
 
@@ -1090,6 +1427,18 @@ Sales would fall by \$730,000 to \$8,395,000, or \$23,000 a day. Receivables wou
 
 Tighter standards pay here because the lower bad debt rate applies to all of Sun Bear's remaining sales, not just to the customers it turns away.
 
+```drawing
+id: FIG-BAR-00347
+# Fewer bad debts alone make up for the lost sales
+text: Bars to compare. Saved: $214,550: $189,800 (bad debts) and $24,750. Lost: $182,500 (contribution margin on lost sales). The $24,750 is the carrying cost of receivables.
+stack max=214550 Saved: $214,550
+- green 189800 $189,800 ;; Bad debts
+- green 24750 $24,750
+stack max=214550 Lost
+- gray 182500 $182,500 ;; Contribution margin on lost sales
+small The $24,750 is the carrying cost of receivables.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00415">
@@ -1106,6 +1455,19 @@ Polar Inc. has days sales outstanding of 45, days inventory outstanding of 55, a
   > This is the new operating cycle, 55 + 24. The cash conversion cycle subtracts the 30 days of credit that suppliers provide.
 
 Under the new terms, DSO is a weighted average of the two payment patterns: 0.6 × 10 + 0.4 × 45 = 24 days, down from 45. The cash conversion cycle falls from 70 days (55 + 45 - 30) to 49 days (55 + 24 - 30). Whether the shorter cycle is worth the discounts is a separate question, answered by comparing the carrying cost and bad debts saved with the cost of the discounts. The bad debt rate does not enter the cycle.
+
+```drawing
+id: FIG-BAR-00348
+# Faster collections take 21 days off the cycle
+text: Bars to compare. Now, 100 days from buying to collecting: 55 days (in inventory) and 45 days (in receivables). Under the new terms, 79 days: 55 days (in inventory) and 24 days (in receivables). Suppliers wait for 30 of them, so the cycle falls from 70 days to 49.
+stack max=100 Now, 100 days from buying to collecting
+- gray 55 55 days ;; In inventory
+- green 45 45 days ;; In receivables
+stack max=100 Under the new terms, 79 days
+- gray 55 55 days ;; In inventory
+- green 24 24 days ;; In receivables
+small Suppliers wait for 30 of them, so the cycle falls from 70 days to 49.
+```
 
 </MultipleChoice>
 
@@ -1131,6 +1493,25 @@ Kodiak Partners will factor \$14,600,000 of receivables a year, with recourse an
 
 The effective annual cost is \$268,000 ÷ \$1,620,000 = 16.54%. With recourse, the bad debts stay with Kodiak, so they are not a saving; factoring without recourse would remove them, usually for a higher fee.
 
+```drawing
+id: FIG-BAR-00349
+# With recourse, bad debts are not among the savings
+text: A running total: the factoring fee, $146,000; interest on the advance, plus $162,000; credit work saved, minus $40,000; net cost, $268,000. On the $1,620,000 advanced, that is 16.54%.
+bridge h=360 $
+- (start) Factoring fee | 146000
+- gray Interest on // the advance | +162000
+- Credit work // saved | -40000
+- (total) Net cost | 268000
+small On the $1,620,000 advanced, that is 16.54%.
+[phone]
+table | Amount
+- Factoring fee | $146,000
+- Interest on the advance | 162,000
+- Credit work saved | (40,000)
+- (total) Net cost | $268,000
+small On the $1,620,000 advanced, that is 16.54%.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00417">
@@ -1147,6 +1528,16 @@ Grizzly Inc. borrows \$1,000,000 from its bank for one year at 8%, discounted: t
   > This treats the whole \$100,000 compensating balance as a cost. Grizzly already keeps \$40,000 at the bank, so only \$60,000 more is tied up.
 
 The effective rate is annual cost divided by the money Grizzly can actually use. Interest is \$1,000,000 × 8% = \$80,000, deducted up front. The compensating balance is \$100,000, but Grizzly would keep \$40,000 of it at the bank anyway, so only \$60,000 of the loan is tied up. Usable funds are \$1,000,000 - \$80,000 - \$60,000 = \$860,000, and \$80,000 ÷ \$860,000 = 9.30%. Had Grizzly kept no money at the bank, the formula 8% ÷ (1 - 0.08 - 0.10) would give 9.76%.
+
+```drawing
+id: FIG-BAR-00350
+# Grizzly pays for $1,000,000 but can use $860,000
+text: A bar. The loan: $1,000,000: $860,000 (free to use) and $140,000 (never in hand). That is $80,000 of interest taken up front and $60,000 more that has to stay in the account.
+stack max=1000000 The loan: $1,000,000
+- green 860000 $860,000 ;; Free to use
+- (hatch) 140000 $140,000 ;; Never in hand
+small That is $80,000 of interest taken up front and $60,000 more that has to stay in the account.
+```
 
 </MultipleChoice>
 
@@ -1165,6 +1556,17 @@ Sun Bear Sporting has cash of \$1,000,000, accounts receivable of \$3,000,000, i
 
 Before the change, quick assets are \$1,000,000 + \$3,000,000 = \$4,000,000 and current liabilities \$5,000,000, a quick ratio of 0.80. Cutting inventory frees \$2,000,000 of cash, which goes straight to the bank, so cash ends where it started and current liabilities fall to \$3,000,000. The quick ratio rises to 1.33, and the current ratio rises from 2.00 to 2.67. The price increase affects income, not these balances.
 
+```drawing
+id: FIG-BAR-00351
+# The same quick assets, with fewer debts to cover
+text: Bars to compare. Quick assets, before and after: $4,000,000. Current liabilities: $3,000,000 (after) and $2,000,000 (repaid with the cash freed).
+stack max=5000000 Quick assets, before and after
+- gray 4000000 $4,000,000
+stack max=5000000 Current liabilities
+- green 3000000 $3,000,000 ;; After
+- (hatch) 2000000 $2,000,000 ;; Repaid with the cash freed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00419">
@@ -1181,6 +1583,18 @@ Grizzly Inc. buys \$18,250,000 of goods a year, evenly, on terms of net 30 with 
   > Paying 20 days later keeps 20 × \$50,000 = \$1,000,000 more in Grizzly's hands, at an annual cost of 0.8% × \$18,250,000 = \$146,000.
 
 Purchases are \$18,250,000 ÷ 365 = \$50,000 a day, so paying on day 50 instead of day 30 provides \$1,000,000 of financing. Its estimated cost is \$146,000 a year, or 14.60% per dollar, about twice the 7% bank line, before counting harder-to-price effects such as lower priority when goods are scarce. Grizzly should use the line and pay on time.
+
+```drawing
+id: FIG-BAR-00352
+# Twenty more days, at about twice the price of the line
+text: A timeline. Invoice. Day 30: Due. Day 50: Pays late. A period: $1,000,000 to use. It costs $146,000 a year, or 14.60%, against 7% on the bank line.
+timeline 0..50
+- 0 Invoice
+- 30 Day 30 ;; Due
+- 50 w=340 Day 50 ;; Pays late
+- span green 30..50 $1,000,000 to use
+small It costs $146,000 a year, or 14.60%, against 7% on the bank line.
+```
 
 </MultipleChoice>
 
@@ -1199,6 +1613,18 @@ Polar Inc. keeps \$5,000,000 face amount of 90-day commercial paper outstanding 
 
 As with any source, the effective rate is annual cost divided by the money Polar can use. The annual cost is \$240,000 of discounts plus the \$15,000 backup line fee, \$255,000, and Polar receives \$4,940,000 from each issue, so the rate is \$255,000 ÷ \$4,940,000 = 5.16%. That is well below the 6.5% the line would charge, which is why large, highly rated companies use commercial paper.
 
+```drawing
+id: FIG-BAR-00353
+# Even with its backup line, the paper costs less
+text: Bars to compare. Commercial paper: 5.16%: 4.86% (discounts) and 0.30%. Drawing on the bank line: 6.5%. The 0.30% is the $15,000 fee for the line that backs the paper.
+stack max=6.5 Commercial paper: 5.16%
+- gray 4.86 4.86% ;; Discounts
+- green 0.3 0.30%
+stack max=6.5 Drawing on the bank line
+- gray 6.5 6.5%
+small The 0.30% is the $15,000 fee for the line that backs the paper.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00421">
@@ -1215,5 +1641,26 @@ Kodiak Partners permanently needs \$1,200,000 more of working capital. A just-in
   > This leaves out the \$62,500 of storage, insurance, and shrinkage saved on the inventory Kodiak no longer holds.
 
 The annual cost of just-in-time is the higher prices (0.3% × \$20,000,000 = \$60,000), more frequent deliveries (\$25,000), and added stockouts (\$30,000), less storage, insurance, and shrinkage saved (5% × \$1,250,000 = \$62,500): \$52,500 a year. Divided by the \$1,250,000 of cash provided, that is 4.20%, below the 8% term loan. Just-in-time is also a permanent source for a permanent need, as the matching principle asks, so it is the better choice if its estimates hold.
+
+```drawing
+id: FIG-BAR-00354
+# Storage savings cover over half of the added costs
+text: A running total: higher prices, $60,000; deliveries, plus $25,000; stockouts, plus $30,000; storage saved, minus $62,500; yearly cost, $52,500. On the $1,250,000 of cash it frees, that is 4.20%.
+bridge h=360 $
+- (start) Higher // prices | 60000
+- gray Deliveries | +25000
+- gray Stockouts | +30000
+- Storage // saved | -62500
+- (total) Yearly // cost | 52500
+small On the $1,250,000 of cash it frees, that is 4.20%.
+[phone]
+table | Amount
+- Higher prices | $60,000
+- Deliveries | 25,000
+- Stockouts | 30,000
+- Storage saved | (62,500)
+- (total) Yearly cost | $52,500
+small On the $1,250,000 of cash it frees, that is 4.20%.
+```
 
 </MultipleChoice>

@@ -155,6 +155,19 @@ Grizzly Inc. keeps its employees in an Employees table (EmployeeID, EmployeeName
 
 The `ON` condition says which rows belong together: a foreign key in one table equals the primary key it points to in the other. Reports has two foreign keys to Employees, one for the person who submitted the report and one for the manager who approved it, so a reviewer has to check which of them the query uses. Joining on EmployeeID runs without an error and lists real names, but they are the submitters, and a test of approvals built on it would examine the wrong people.
 
+```drawing
+id: FIG-ISC-00218
+# Two columns lead to an employee, and one is the approver
+text: A table. EmployeeID, Whose number it is: Who submitted the report; A join on it lists: The submitters. ApproverID, Whose number it is: Who approved it; A join on it lists: The managers.
+table Column in `Reports` | Whose number it is | A join on it lists
+- `EmployeeID` | Who submitted the report | The submitters
+- `ApproverID` | Who approved it | __The managers__
+[phone]
+table Column | Whose number | The join lists
+- `EmployeeID` | Who submitted | Submitters
+- `ApproverID` | Who approved | __Managers__
+```
+
 </MultipleChoice>
 
 ### Inner Joins {/* #inner-joins */}
@@ -248,6 +261,23 @@ What total does the query return?
 
 The join changes the population in two directions at once. Invoices 5006 (customer 104) and 5007 (customer 199) have no contact, so they are dropped, and the total misses \$11,000. Customer 102's invoices 5002 and 5005 each match two contacts, so each appears twice, and the total gains \$75,000. The result, \$174,000, is both incomplete and overstated, and reconciling it to the \$110,000 of open invoices in Invoices exposes both errors. Joining to a table whose join column is unique, such as Customers, avoids the duplication.
 
+```drawing
+id: FIG-ISC-00219
+# One join loses $11,000 and adds $75,000
+text: A running total: Open invoices, $110,000; no contact on file, minus $11,000; Grizzly's counted twice, plus $75,000; the query's total, $174,000.
+bridge h=360 $
+- (start) Open // invoices | 110000
+- No contact // on file | -11000
+- Grizzly's // counted twice | +75000
+- (total) The query's // total | 174000
+[phone]
+table | Amount
+- Open invoices | $110,000
+- No contact on file | (11,000)
+- Grizzly's counted twice | 75,000
+- (total) The query's total | $174,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00248">
@@ -264,6 +294,16 @@ An analyst at Bear Co. joins the Invoices and Customers tables with an inner joi
   > Every name in the result came from Customers through the join, so this check always passes. It looks only at rows that are there.
 
 An inner join drops rows that have no match in the other table, silently. An invoice billed to a customer who is not in Customers simply disappears. Reading the result cannot reveal a row that is not there, and rerunning the query only repeats the omission. Reconciling the record count and control total to the source table finds the gap at once. If the result has seven rows totaling \$127,500 and Invoices has eight totaling \$131,500, an invoice for \$4,000 is missing, and a left join with an `IS NULL` test then identifies it.
+
+```drawing
+id: FIG-ISC-00220
+# The totals show a gap that no reading of the list can
+text: A table. Invoices table, Records: 8; Amount: $131,500. Result of the join, Records: 7; Amount: 127,500. Dropped, Records: 1; Amount: $4,000.
+table | Records | Amount
+- `Invoices` table | 8 | $131,500
+- Result of the join | 7 | 127,500
+- (total) Dropped | 1 | $4,000
+```
 
 </MultipleChoice>
 
@@ -339,6 +379,17 @@ What total does the query return?
   > This pairs the open invoices with all five customers, ignoring the state test. `WHERE` still keeps only the combinations whose customer is in Illinois, which leaves two customers.
 
 The `FROM` clause lists both tables, but no condition links an invoice to its customer, so the query forms every combination of invoice and customer, and `WHERE` then keeps the combinations of an open invoice with an Illinois customer: 6 × 2 = 12 rows. Each open invoice appears twice, and the total is 2 × \$110,000 = \$220,000, nearly nine times the \$25,000 the analyst wanted. Adding `AND i.CustomerID = c.CustomerID` fixes it, and reconciling the result to Invoices would have shown a total larger than all the open invoices combined.
+
+```drawing
+id: FIG-ISC-00221
+# With no link, each open invoice counts twice
+text: Bars to compare. The analyst wanted $25,000, the open invoices of the Illinois customers. The query returns $220,000: all $110,000 of open invoices paired with Polar, and the same $110,000 again paired with Kodiak.
+stack max=220000 What the analyst wanted
+- gray 25000 $25,000 ;; Illinois customers
+stack max=220000 What the query returns: __$220,000__
+- green 110000 $110,000 ;; All open invoices, with Polar
+- green 110000 $110,000 ;; The same ones, with Kodiak
+```
 
 </MultipleChoice>
 
@@ -447,6 +498,75 @@ LEFT JOIN Invoices AS i ON c.CustomerID = i.CustomerID
 
 The left table decides which rows are guaranteed to appear. Polar Inc. has two invoices, Grizzly Inc. two, Panda Industries two, and Kodiak Partners one, which gives seven matched rows; Sun Bear Sporting has none and appears once with NULLs, for 8. Orphan invoice 5007 is not in the result, because no customer matches it. Notice that 8 is also the number of rows in Invoices, so a reviewer who reconciled record counts alone would wrongly conclude that every invoice is present. The control total exposes the gap: the result's amounts total \$127,500, against \$131,500 in Invoices.
 
+```drawing
+id: FIG-ISC-00222
+# Sun Bear gets a row, and invoice 5007 does not
+text: Customers on the left, each joined by lines to its invoices on the right. Polar Inc., Grizzly Inc., and Panda Industries have two rows each and Kodiak Partners one. Sun Bear Sporting has no invoice but still gets one row, for 8 rows in all. Invoice 5007 has no line, so it is not in the result.
+svg h=576 w=1500
+<text class="ax" x="16" y="34">Customers, with their rows</text>
+<text class="ax" x="816" y="34">Invoices</text>
+<rect x="0" y="323" width="560" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H560" />
+<path class="gr" d="M800 58H1000" />
+<path d="M574 96C680 96 680 96 786 96" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M574 96C680 96 680 224 786 224" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M574 160C680 160 680 160 786 160" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M574 160C680 160 680 352 786 352" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M574 224C680 224 680 288 786 288" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M574 224C680 224 680 544 786 544" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M574 288C680 288 680 416 786 416" fill="none" stroke="var(--line)" stroke-width="4" />
+<text x="16" y="109">Polar Inc.</text>
+<text x="544" y="109" text-anchor="end">2</text>
+<text x="16" y="173">Grizzly Inc.</text>
+<text x="544" y="173" text-anchor="end">2</text>
+<text x="16" y="237">Panda Industries</text>
+<text x="544" y="237" text-anchor="end">2</text>
+<text x="16" y="301">Kodiak Partners</text>
+<text x="544" y="301" text-anchor="end">1</text>
+<text x="16" y="365">Sun Bear Sporting</text>
+<text x="544" y="365" text-anchor="end">1</text>
+<text x="816" y="109">5001</text>
+<text x="816" y="173">5002</text>
+<text x="816" y="237">5003</text>
+<text x="816" y="301">5004</text>
+<text x="816" y="365">5005</text>
+<text x="816" y="429">5006</text>
+<text class="ax" x="816" y="493">5007</text>
+<text x="816" y="557">5008</text>
+[phone]
+svg h=576 w=760
+<text class="ax" x="16" y="34">Customers, with their rows</text>
+<text class="ax" x="586" y="34">Invoices</text>
+<rect x="0" y="323" width="440" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H440" />
+<path class="gr" d="M570 58H740" />
+<path d="M454 96C505 96 505 96 556 96" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M454 96C505 96 505 224 556 224" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M454 160C505 160 505 160 556 160" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M454 160C505 160 505 352 556 352" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M454 224C505 224 505 288 556 288" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M454 224C505 224 505 544 556 544" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M454 288C505 288 505 416 556 416" fill="none" stroke="var(--line)" stroke-width="4" />
+<text x="16" y="109">Polar Inc.</text>
+<text x="424" y="109" text-anchor="end">2</text>
+<text x="16" y="173">Grizzly Inc.</text>
+<text x="424" y="173" text-anchor="end">2</text>
+<text x="16" y="237">Panda Industries</text>
+<text x="424" y="237" text-anchor="end">2</text>
+<text x="16" y="301">Kodiak Partners</text>
+<text x="424" y="301" text-anchor="end">1</text>
+<text x="16" y="365">Sun Bear Sporting</text>
+<text x="424" y="365" text-anchor="end">1</text>
+<text x="586" y="109">5001</text>
+<text x="586" y="173">5002</text>
+<text x="586" y="237">5003</text>
+<text x="586" y="301">5004</text>
+<text x="586" y="365">5005</text>
+<text x="586" y="429">5006</text>
+<text class="ax" x="586" y="493">5007</text>
+<text x="586" y="557">5008</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00251">
@@ -490,6 +610,20 @@ ON c.CustomerID = i.CustomerID
 AND i.Status = 'Open' | matches open invoices only
 ```
 
+```drawing
+id: FIG-ISC-00223
+# The same row, tested after the join or during it
+text: A table. After the join, Test in WHERE: Status is NULL; Test in ON: Status is NULL. Then WHERE, Test in WHERE: Unknown: dropped; Test in ON: No test left. In the list?, Test in WHERE: No; Test in ON: Yes, with 0.
+table Sun Bear's row | Test in `WHERE` | Test in `ON`
+- After the join | Status is `NULL` | Status is `NULL`
+- Then `WHERE` | Unknown: dropped | No test left
+- (total) In the list? | No | __Yes, with 0__
+[phone]
+table Sun Bear's row | `WHERE` | `ON`
+- After the join | `NULL` | `NULL`
+- Then `WHERE` | Dropped | No test
+- (total) In the list? | No | __Yes, with 0__
+```
 
 </MultipleChoice>
 
@@ -557,6 +691,55 @@ What does the query return?
 
 The full outer join returns four rows: the two matched deposits (D-11 and D-12), receipt D-13 with no bank deposit, and bank deposit D-14 with no receipt. The `WHERE` clause keeps the last two, the reconciling items, and each needs follow-up. D-13 is \$2,500 recorded but not in the bank's file (a deposit in transit, or cash recorded and never deposited), and D-14 is \$1,500 in the bank that the books do not show. Only a full outer join finds both kinds of exception in one query.
 
+```drawing
+id: FIG-ISC-00224
+# The full join finds the strays on both sides
+text: Receipts on the left and bank deposits on the right. Lines join D-11, $5,000, and D-12, $3,000, which are on both sides. Receipt D-13, $2,500, and bank deposit D-14, $1,500, have no line, and these are the two rows the query returns.
+svg h=256 w=1500
+<text class="ax" x="16" y="34">Receipts</text>
+<text class="ax" x="716" y="34">Bank deposits</text>
+<rect x="0" y="195" width="430" height="58" fill="var(--tint)" />
+<rect x="700" y="195" width="460" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H430" />
+<path class="gr" d="M700 58H1160" />
+<path d="M444 96C565 96 565 96 686 96" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M444 160C565 160 565 160 686 160" fill="none" stroke="var(--line)" stroke-width="4" />
+<text class="ax w" x="16" y="109">D-11</text>
+<text class="ax" x="414" y="109" text-anchor="end">$5,000</text>
+<text class="ax w" x="16" y="173">D-12</text>
+<text class="ax" x="414" y="173" text-anchor="end">$3,000</text>
+<text x="16" y="237">D-13</text>
+<text x="414" y="237" text-anchor="end">$2,500</text>
+<text class="ax w" x="716" y="109">D-11</text>
+<text class="ax" x="1144" y="109" text-anchor="end">$5,000</text>
+<text class="ax w" x="716" y="173">D-12</text>
+<text class="ax" x="1144" y="173" text-anchor="end">$3,000</text>
+<text x="716" y="237">D-14</text>
+<text x="1144" y="237" text-anchor="end">$1,500</text>
+[phone]
+svg h=256 w=760
+<text class="ax" x="16" y="34">Receipts</text>
+<text class="ax" x="446" y="34">Bank deposits</text>
+<rect x="0" y="195" width="310" height="58" fill="var(--tint)" />
+<rect x="430" y="195" width="330" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H310" />
+<path class="gr" d="M430 58H760" />
+<path d="M324 96C370 96 370 96 416 96" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M324 160C370 160 370 160 416 160" fill="none" stroke="var(--line)" stroke-width="4" />
+<text class="ax w" x="16" y="109">D-11</text>
+<text class="ax" x="294" y="109" text-anchor="end">$5,000</text>
+<text class="ax w" x="16" y="173">D-12</text>
+<text class="ax" x="294" y="173" text-anchor="end">$3,000</text>
+<text x="16" y="237">D-13</text>
+<text x="294" y="237" text-anchor="end">$2,500</text>
+<text class="ax w" x="446" y="109">D-11</text>
+<text class="ax" x="744" y="109" text-anchor="end">$5,000</text>
+<text class="ax w" x="446" y="173">D-12</text>
+<text class="ax" x="744" y="173" text-anchor="end">$3,000</text>
+<text x="446" y="237">D-14</text>
+<text x="744" y="237" text-anchor="end">$1,500</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00253">
@@ -581,6 +764,21 @@ Keeping the same `SELECT` list and `ON` condition, which `FROM` clause returns t
   > This changes the join type without swapping the tables, so it keeps every invoice instead of every customer: orphan invoice 5007 comes in, and Sun Bear Sporting drops out.
 
 The right join keeps every row of Customers, the table on its right, and matches invoices where it can: seven matched rows plus Sun Bear Sporting with a NULL invoice, 8 rows in all. Any right join can be rewritten as a left join by swapping the tables, which is why many analysts write only left joins and put the table that must be complete first. Changing the word without moving the tables reverses which table is kept whole.
+
+```drawing
+id: FIG-ISC-00225
+# Swap the tables along with the word
+text: A table. Invoices RIGHT JOIN Customers, Kept whole: Customers; The extra row: Sun Bear. Customers LEFT JOIN Invoices, Kept whole: Customers; The extra row: Sun Bear. Invoices LEFT JOIN Customers, Kept whole: Invoices; The extra row: Invoice 5007.
+table `FROM` clause | Kept whole | The extra row
+- `Invoices RIGHT JOIN Customers` | Customers | Sun Bear
+- `Customers LEFT JOIN Invoices` | __Customers__ | __Sun Bear__
+- `Invoices LEFT JOIN Customers` | Invoices | Invoice 5007
+[phone]
+table Join | Kept whole | Extra row
+- The query's `RIGHT JOIN` | Customers | Sun Bear
+- `LEFT JOIN`, tables swapped | __Customers__ | __Sun Bear__
+- `LEFT JOIN`, not swapped | Invoices | 5007
+```
 
 </MultipleChoice>
 
@@ -657,6 +855,18 @@ SELECT UserID FROM AuthorizedUsers | a list with a NULL in it
 
 Entries by listed users fail the test anyway, so the query returns nothing, and a test for unauthorized posting reports no exceptions and looks clean. Adding `WHERE UserID IS NOT NULL` inside the subquery returns entry 703. A left join from JournalEntries to AuthorizedUsers, keeping the rows with no match, returns 703 and 706, and entry 706, posted with no user recorded, deserves follow-up as well.
 
+```drawing
+id: FIG-ISC-00226
+# One `NULL` in the list spoils every answer
+text: A table. jlee?: Yes. mkim?: Yes. tnoor?: Yes. NULL?: Unknown. All of them?: Unknown, so entry 703 is dropped.
+table Does xpark differ from | Answer
+- jlee? | Yes
+- mkim? | Yes
+- tnoor? | Yes
+- `NULL`? | __=yellow Unknown__
+- (total) All of them? | Unknown, so entry 703 is dropped
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00255">
@@ -707,6 +917,25 @@ What does the query return?
 
 `NOT IN` keeps an invoice when its CustomerID differs from every value the subquery returns. The subquery lists the five customer IDs, and none of them is NULL, as a primary key never is, so the trap that empties a `NOT IN` result does not arise. Only invoice 5007 (customer 199, \$4,000) is returned, the same orphan a left join with an `IS NULL` test would find. The trap arises only when the column the subquery returns can hold a NULL.
 
+```drawing
+id: FIG-ISC-00227
+# Only one customer billed differs from the whole list
+text: A table. 101, Invoices: 5001 and 5003; On the list?: Yes; Returned?: No. 102, Invoices: 5002 and 5005; On the list?: Yes; Returned?: No. 103, Invoices: 5004 and 5008; On the list?: Yes; Returned?: No. 104, Invoices: 5006; On the list?: Yes; Returned?: No. 199, Invoices: 5007; On the list?: No; Returned?: Yes.
+table Customer billed | Invoices | On the list? | Returned?
+- 101 | 5001 and 5003 | Yes | No
+- 102 | 5002 and 5005 | Yes | No
+- 103 | 5004 and 5008 | Yes | No
+- 104 | 5006 | Yes | No
+- 199 | 5007 | __No__ | __Yes__
+[phone]
+table Billed | Invoices | On the list?
+- 101 | 5001, 5003 | Yes
+- 102 | 5002, 5005 | Yes
+- 103 | 5004, 5008 | Yes
+- 104 | 5006 | Yes
+- 199 | __5007__ | __No__
+```
+
 </MultipleChoice>
 
 #### Subqueries That Return One Value {/* #subqueries-that-return-one-value */}
@@ -748,6 +977,56 @@ What does the query return?
   > An aggregate cannot sit directly in `WHERE`, but this one is inside its own `SELECT`, which computes the average before the outer `WHERE` uses it.
 
 The subquery runs on its own and returns the average of every claim in the table: (\$300 + \$850 + \$650 + \$1,400 + \$1,500 + \$700) ÷ 6 = \$5,400 ÷ 6 = \$900. The outer query then keeps the Sales claims above \$900, which is only the \$1,400 claim. Had the auditor wanted claims that are high for their own department, the subquery would need its own `WHERE Department = 'Sales'`, which gives an \$800 benchmark and a total of \$850 + \$1,400 = \$2,250.
+
+```drawing
+id: FIG-ISC-00228
+# Only one Sales claim is above the average of all six
+text: Columns for the six claims, with a line at their average, $900. The Sales claims are $300, $850, $650, and $1,400, and the Finance claims $1,500 and $700. Only the $1,400 claim is both a Sales claim and above the line.
+svg h=420 w=1500
+<column x="10" y="250" width="170" height="60" class="gray" />
+<text x="95" y="360" text-anchor="middle">$300</text>
+<text class="ax" x="95" y="406" text-anchor="middle">Sales</text>
+<column x="215" y="140" width="170" height="170" class="gray" />
+<text x="300" y="360" text-anchor="middle">$850</text>
+<text class="ax" x="300" y="406" text-anchor="middle">Sales</text>
+<column x="420" y="180" width="170" height="130" class="gray" />
+<text x="505" y="360" text-anchor="middle">$650</text>
+<text class="ax" x="505" y="406" text-anchor="middle">Sales</text>
+<column x="625" y="30" width="170" height="280" class="green" />
+<text x="710" y="360" text-anchor="middle" font-weight="500">$1,400</text>
+<text class="ax" x="710" y="406" text-anchor="middle">Sales</text>
+<column x="830" y="10" width="170" height="300" class="gray" />
+<text x="915" y="360" text-anchor="middle">$1,500</text>
+<text class="ax" x="915" y="406" text-anchor="middle">Finance</text>
+<column x="1035" y="170" width="170" height="140" class="gray" />
+<text x="1120" y="360" text-anchor="middle">$700</text>
+<text class="ax" x="1120" y="406" text-anchor="middle">Finance</text>
+<path d="M0 310H1230" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M0 130H1230" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text x="1250" y="142" font-weight="500">Average: $900</text>
+[phone]
+svg h=510 w=760
+<text class="ax" x="0" y="106">Sales</text>
+<text x="270" y="106" text-anchor="end">$300</text>
+<bar x="290" y="66" width="94" height="56" class="gray" />
+<text class="ax" x="0" y="180">Sales</text>
+<text x="270" y="180" text-anchor="end">$850</text>
+<bar x="290" y="140" width="266.333" height="56" class="gray" />
+<text class="ax" x="0" y="254">Sales</text>
+<text x="270" y="254" text-anchor="end">$650</text>
+<bar x="290" y="214" width="203.667" height="56" class="gray" />
+<text class="ax" x="0" y="328">Sales</text>
+<text x="270" y="328" text-anchor="end" font-weight="500">$1,400</text>
+<bar x="290" y="288" width="438.667" height="56" class="green" />
+<text class="ax" x="0" y="402">Finance</text>
+<text x="270" y="402" text-anchor="end">$1,500</text>
+<bar x="290" y="362" width="470" height="56" class="gray" />
+<text class="ax" x="0" y="476">Finance</text>
+<text x="270" y="476" text-anchor="end">$700</text>
+<bar x="290" y="436" width="219.333" height="56" class="gray" />
+<path d="M572 50V510" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text x="572" y="34" text-anchor="middle" font-weight="500">Average: $900</text>
+```
 
 </MultipleChoice>
 
@@ -833,6 +1112,19 @@ AND i.Status = 'Open' | and not yet paid
 
 Polar Inc. (5003), Grizzly Inc. (5002 and 5005), Panda Industries (5008), and Kodiak Partners (5006) qualify; Sun Bear Sporting has no invoices at all. So the count is 4. A join on the same condition would return Grizzly twice, and orphan invoice 5007 cannot be counted because the query starts from Customers.
 
+```drawing
+id: FIG-ISC-00229
+# `EXISTS` counts a customer once, however many it finds
+text: A table. Polar Inc., Open invoices: 5003; Counted: 1. Grizzly Inc., Open invoices: 5002 and 5005; Counted: 1. Panda Industries, Open invoices: 5008; Counted: 1. Kodiak Partners, Open invoices: 5006; Counted: 1. Sun Bear Sporting, Open invoices: None; Counted: 0. Customers, Counted: 4.
+table Customer | Open invoices | Counted
+- Polar Inc. | 5003 | 1
+- Grizzly Inc. | 5002 and 5005 | __1__
+- Panda Industries | 5008 | 1
+- Kodiak Partners | 5006 | 1
+- Sun Bear Sporting | None | 0
+- (total) Customers | | 4
+```
+
 </MultipleChoice>
 
 ### Stacking Results with UNION {/* #stacking-results-with-union */}
@@ -901,6 +1193,18 @@ SELECT VendorID, Amount FROM SouthPayments
 
 The six payments form four different rows: 302 for \$15,000, 301 for \$8,200, 303 for \$2,400, and 301 for \$3,100. `UNION` keeps each once, so two real payments, \$8,200 and \$15,000, disappear from the population, and a total built on the result is \$23,200 short. Whether they are duplicate payments or legitimate ones, the auditor needs to see them; `UNION ALL` returns all six rows, and selecting a payment ID with each row would keep them apart.
 
+```drawing
+id: FIG-ISC-00230
+# `UNION` keeps one of each, so two payments vanish
+text: A table. Vendor 302, $15,000, Made: 2; Kept: 1. Vendor 301, $8,200, Made: 2; Kept: 1. Vendor 303, $2,400, Made: 1; Kept: 1. Vendor 301, $3,100, Made: 1; Kept: 1. Rows, Made: 6; Kept: 4.
+table Payment | Made | Kept
+- Vendor 302, $15,000 | 2 | __1__
+- Vendor 301, $8,200 | 2 | __1__
+- Vendor 303, $2,400 | 1 | 1
+- Vendor 301, $3,100 | 1 | 1
+- (total) Rows | 6 | 4
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00259">
@@ -925,6 +1229,19 @@ What does the query return?
   > `UNION ALL` never drops one query's rows for a mismatch. It either runs and stacks everything or fails with an error.
 
 `UNION` and `UNION ALL` match columns by position: the first column of each query forms the first column of the result, which takes its name from the first query. Here the archive's amounts appear as invoice IDs and its invoice IDs as amounts, with no error, because both columns are numbers. A total of the Amount column would add archived invoice numbers to current amounts. A reviewer should read the column lists of every query in a union side by side, and reconciling the Amount total to the two sources would expose the mix-up.
+
+```drawing
+id: FIG-ISC-00231
+# A union matches columns by place, not by name
+text: A table. InvoiceID, From Invoices: InvoiceID; From ArchivedInvoices: Amount. Amount, From Invoices: Amount; From ArchivedInvoices: InvoiceID.
+table Column in the result | From `Invoices` | From `ArchivedInvoices`
+- `InvoiceID` | `InvoiceID` | __`Amount`__
+- `Amount` | `Amount` | __`InvoiceID`__
+[phone]
+table Result | Current | Archived
+- `InvoiceID` | `InvoiceID` | __`Amount`__
+- `Amount` | `Amount` | __`InvoiceID`__
+```
 
 </MultipleChoice>
 
@@ -1068,6 +1385,25 @@ InvoiceNumber
 
 The result should prompt follow-up rather than comfort. Four payments of \$2,500 under variants of one invoice number look like one invoice paid four times, and grouping on `REPLACE(UPPER(TRIM(InvoiceNumber)), '-', '')` would show all four together.
 
+```drawing
+id: FIG-ISC-00232
+# Five numbers as keyed, three once they are cleaned
+text: A table. 9201, As keyed: K-200; After UPPER and TRIM: K-200. 9202, As keyed: k-200; After UPPER and TRIM: K-200. 9203, As keyed: K-200 and a space; After UPPER and TRIM: K-200. 9204, As keyed: K200; After UPPER and TRIM: K200. 9205, As keyed: K-201; After UPPER and TRIM: K-201.
+table Payment | As keyed | After `UPPER` and `TRIM`
+- 9201 | K-200 | __K-200__
+- 9202 | k-200 | K-200
+- 9203 | K-200 and a space | K-200
+- 9204 | K200 | __K200__
+- 9205 | K-201 | __K-201__
+[phone]
+table Payment | As keyed | Cleaned
+- 9201 | K-200 | __K-200__
+- 9202 | k-200 | K-200
+- 9203 | K-200, space | K-200
+- 9204 | K200 | __K200__
+- 9205 | K-201 | __K-201__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00261">
@@ -1100,6 +1436,25 @@ Which vendors does the query return?
   > This counts the missing TIN as malformed. The length of NULL is NULL, and a comparison with NULL is never true, so Cub Consulting is not returned.
 
 `REPLACE(TaxID, '-', '')` removes the dashes, and `LENGTH` counts what is left: 9 for Arctic Paper and Glacier Freight, 8 for Tundra Supply (a digit is missing), and 10 for Fjord Tools (the space counts as a character). Cub Consulting's NULL makes the whole condition unknown, so the vendor with no TIN at all is not reported. A complete test adds `OR TaxID IS NULL`, and a stricter one would also remove spaces or check that every remaining character is a digit.
+
+```drawing
+id: FIG-ISC-00233
+# A space counts as a character, and `NULL` has no length
+text: A table. Arctic Paper, Dashes removed: 361234567; Length: 9; Returned?: No. Glacier Freight, Dashes removed: 361234568; Length: 9; Returned?: No. Tundra Supply, Dashes removed: 36555001; Length: 8; Returned?: Yes. Fjord Tools, Dashes removed: 36 7654321; Length: 10; Returned?: Yes. Cub Consulting, Dashes removed: NULL; Length: NULL; Returned?: No.
+table Vendor | Dashes removed | Length | Returned?
+- Arctic Paper | 361234567 | 9 | No
+- Glacier Freight | 361234568 | 9 | No
+- __Tundra Supply__ | 36555001 | 8 | Yes
+- __Fjord Tools__ | 36 7654321 | 10 | Yes
+- Cub Consulting | `NULL` | `NULL` | No
+[phone]
+table Vendor | Length | Returned?
+- Arctic Paper | 9 | No
+- Glacier Freight | 9 | No
+- __Tundra Supply__ | 8 | Yes
+- __Fjord Tools__ | 10 | Yes
+- Cub Consulting | `NULL` | No
+```
 
 </MultipleChoice>
 
@@ -1225,6 +1580,24 @@ Which category of SQL command is this, and which control does it support, respec
 
 SQL commands fall into four groups: data query (`SELECT`), data manipulation (`INSERT`, `UPDATE`, `DELETE`), data definition (`CREATE`, `ALTER`, `DROP`), and data control (`GRANT`, `REVOKE`). This statement takes away the sales clerk's right to update the Customers table, so it is data control, a logical access control. It also supports segregation of duties: a clerk who records sales should not be able to change customer records such as credit limits, which another function approves.
 
+```drawing
+id: FIG-ISC-00234
+# Four kinds of command, and one is about who may do what
+text: SQL commands: Query: SELECT; Manipulation: INSERT, UPDATE, DELETE; Definition: CREATE, ALTER, DROP; Control: GRANT, REVOKE.
+tree
+- SQL commands
+  - Query ;; `SELECT`
+  - Manipulation ;; `INSERT`, `UPDATE`, `DELETE`
+  - Definition ;; `CREATE`, `ALTER`, `DROP`
+  - __Control__ ;; `GRANT`, `REVOKE`
+[phone]
+table Kind | Commands
+- Query | `SELECT`
+- Manipulation | `INSERT`, `UPDATE`, `DELETE`
+- Definition | `CREATE`, `ALTER`, `DROP`
+- __Control__ | `GRANT`, `REVOKE`
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00264">
@@ -1267,6 +1640,19 @@ WHERE CustomerID = 102 | the part left out
 ```
 
 All five customers now have a \$75,000 limit, including Sun Bear Sporting, which now looks approved for credit though no one approved it. No constraint stops the statement, because \$75,000 is a valid limit. The controls lie outside the statement: limiting who can run data changes directly in production, requiring an approved request for each, and logging and reviewing what was run.
+
+```drawing
+id: FIG-ISC-00235
+# One missing line changes five customers instead of one
+text: A table. Polar Inc., As meant: $50,000; As run: $75,000. Grizzly Inc., As meant: 75,000; As run: 75,000. Panda Industries, As meant: 30,000; As run: 75,000. Kodiak Partners, As meant: 20,000; As run: 75,000. Sun Bear Sporting, As meant: None; As run: 75,000. Total, As meant: $175,000; As run: $375,000.
+table Credit limit | As meant | As run
+- Polar Inc. | $50,000 | $75,000
+- Grizzly Inc. | __75,000__ | 75,000
+- Panda Industries | 30,000 | 75,000
+- Kodiak Partners | 20,000 | 75,000
+- Sun Bear Sporting | None | 75,000
+- (total) Total | $175,000 | __$375,000__
+```
 
 </MultipleChoice>
 
@@ -1324,6 +1710,19 @@ What does `SELECT SUM(CreditLimit) FROM Customers` return afterward?
 
 The first transaction commits Grizzly Inc.'s new \$75,000 limit, raising the total from \$160,000 to \$175,000. The second transaction changes Kodiak Partners to \$40,000 and Sun Bear Sporting to \$25,000, but `ROLLBACK` undoes both, so `SUM` adds \$50,000 + \$75,000 + \$30,000 + \$20,000 and skips Sun Bear's NULL: \$175,000. Had both transactions been committed, the total would be \$220,000.
 
+```drawing
+id: FIG-ISC-00236
+# `COMMIT` keeps the first change, `ROLLBACK` undoes the rest
+text: A timeline. BEGIN. COMMIT: Total: $175,000. BEGIN. ROLLBACK: Still $175,000. A period: Grizzly to $75,000. A period: Kodiak and Sun Bear: undone.
+timeline 0..10
+- 0 w=300 `BEGIN`
+- 4 w=300 `COMMIT` ;; Total: __$175,000__
+- 5.5 w=240 `BEGIN`
+- 10 w=300 `ROLLBACK` ;; Still $175,000
+- span green 0..4 Grizzly to $75,000
+- span gray 5.5..10 Kodiak and Sun Bear: undone
+```
+
 </MultipleChoice>
 
 ---
@@ -1379,6 +1778,18 @@ Is the resulting data set relevant and complete, respectively?
 
 Start from the objective: unpaid invoices dated in December, which are 5003, 5004, 5005, 5006, and 5007. The query returns all five, so the data set is complete, but it also returns 5002 and 5008, which fall outside the period, so it is not relevant to the procedure as it stands. Extra rows are not harmless: totals and samples drawn from the result would include invoices that do not belong. Adding a December date range, written in the half-open form that captures the whole last day, makes the data set both relevant and complete.
 
+```drawing
+id: FIG-ISC-00237
+# All five are there, and so are two that do not belong
+text: A timeline. November 15: 5002 is returned too. December 1. December 31. January 4: 5008 is returned too. A period: The five invoices needed.
+timeline 0..12
+- 0 w=340 November 15 ;; __5002 is returned too__
+- 3 w=300 December 1
+- 9 w=300 December 31
+- 12 w=340 January 4 ;; __5008 is returned too__
+- span green 3..9 The five invoices needed
+```
+
 </MultipleChoice>
 
 ### Example: Revenue Journal Entries {/* #example-revenue-journal-entries */}
@@ -1422,6 +1833,19 @@ Bear Co.'s system stores debits as positive amounts and credits as negative amou
   > `_` stands for exactly one character, so `'4_'` matches only two-character codes such as 41. Four-digit codes such as 4100 do not match.
 
 `%` stands for any number of characters and `_` for exactly one, so `LIKE '4%'` is the pattern for codes that begin with 4. The sign condition must follow the system's convention: with credits stored as negative amounts, `Amount < 0` keeps the credits. For a complete test of the revenue accounts, the auditor would usually drop the sign condition altogether, so that returns and reversals are tested too, and reconcile the total to the activity in those accounts in the general ledger.
+
+```drawing
+id: FIG-ISC-00238
+# The code finds revenue, and the sign finds the credits
+text: A table. Code begins with 4, Below zero: a credit: Revenue recorded; Above zero: a debit: Returns and corrections. Any other code, Below zero: a credit: Not revenue; Above zero: a debit: Not revenue.
+table | Below zero: a credit | Above zero: a debit
+- Code begins with 4 | __Revenue recorded__ | Returns and corrections
+- Any other code | Not revenue | Not revenue
+[phone]
+table Code | Credit | Debit
+- Begins with 4 | __Revenue__ | Returns
+- Any other | Not revenue | Not revenue
+```
 
 </MultipleChoice>
 
@@ -1503,6 +1927,16 @@ What does the query return?
 
 Every column in `GROUP BY` becomes part of the definition of a duplicate. Adding PaymentDate redefines a duplicate as the same invoice paid twice on the same day, which almost never happens, so the test now reports nothing and looks clean. To show the dates, leave PaymentDate out of `GROUP BY` and add `MIN(PaymentDate)` and `MAX(PaymentDate)` as aggregates, or join the duplicate keys back to Payments to list each payment.
 
+```drawing
+id: FIG-ISC-00239
+# Adding the date splits every duplicate apart
+text: A table. Without the date: one group: 2. With the date: October 12: 1. With the date: November 2: 1.
+table Groups for vendor 302, invoice 552 | Times paid
+- Without the date: one group | __2__
+- With the date: October 12 | 1
+- With the date: November 2 | 1
+```
+
 </MultipleChoice>
 
 #### Near Duplicates with a Self-Join {/* #near-duplicates-with-a-self-join */}
@@ -1576,6 +2010,17 @@ AND p1.PaymentID <> p2.PaymentID | not the payment itself
 
 Changing `<>` to `<` returns each pair once, 3 rows, which is the list the analyst should review.
 
+```drawing
+id: FIG-ISC-00240
+# The same three pairs, listed twice or once
+text: A table. 501 and 503, With <>: 2; With <: 1. 501 and 504, With <>: 2; With <: 1. 503 and 504, With <>: 2; With <: 1. Rows, With <>: 6; With <: 3.
+table Pair for vendor 40 | With `<>` | With `<`
+- 501 and 503 | 2 | 1
+- 501 and 504 | 2 | 1
+- 503 and 504 | 2 | 1
+- (total) Rows | __6__ | 3
+```
+
 </MultipleChoice>
 
 ### Example: Customers Over Their Credit Limit {/* #example-customers-over-their-credit-limit */}
@@ -1648,6 +2093,25 @@ Which customer IDs does the result list?
 
 Starting from Invoices with a left join keeps every open or disputed invoice, including orphan 5007, and the `IS NULL` test reports any customer with no limit available, whether the customer record or only the limit is missing. The result lists Grizzly Inc. (\$75,000 against \$60,000) and customer 199 (\$4,000 with no master record). It still cannot list Sun Bear Sporting, whose missing limit is a risk even before it is billed. Finding it takes a second query that starts from Customers, `WHERE CreditLimit IS NULL`.
 
+```drawing
+id: FIG-ISC-00241
+# Over the limit, or with no limit to be over
+text: A table. 101, Open balance: $18,000; Limit: $50,000; Listed?: No. 102, Open balance: 75,000; Limit: 60,000; Listed?: Yes, over it. 103, Open balance: 15,500; Limit: 30,000; Listed?: No. 104, Open balance: 7,000; Limit: 20,000; Listed?: No. 199, Open balance: 4,000; Limit: NULL; Listed?: Yes, no limit.
+table Customer | Open balance | Limit | Listed?
+- 101 | $18,000 | $50,000 | No
+- __102__ | 75,000 | 60,000 | Yes, over it
+- 103 | 15,500 | 30,000 | No
+- 104 | 7,000 | 20,000 | No
+- __199__ | 4,000 | `NULL` | Yes, no limit
+[phone]
+table ID | Balance | Limit | Listed?
+- 101 | $18,000 | $50,000 | No
+- __102__ | 75,000 | 60,000 | Yes
+- 103 | 15,500 | 30,000 | No
+- 104 | 7,000 | 20,000 | No
+- __199__ | 4,000 | `NULL` | Yes
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00271">
@@ -1685,6 +2149,17 @@ Which customers does the result list?
   > Grizzly's \$75,000 exceeds its \$60,000 limit. Sun Bear's \$80,000 is compared with a NULL limit, which makes the condition unknown, so `HAVING` drops the group.
 
 The query compares each customer's open and disputed total with its credit limit in `HAVING`. Sun Bear Sporting's \$80,000 joins to its customer row, but its limit is NULL, so `SUM(i.Amount) > c.CreditLimit` is unknown and the group is dropped. Polar (\$18,000 open against \$50,000), Panda (\$15,500 against \$30,000), and Kodiak Partners (\$7,000 against \$20,000) are under their limits. The customer with no approved limit and the largest balance is exactly the one the report cannot show; adding `OR c.CreditLimit IS NULL` to `HAVING` brings it in.
+
+```drawing
+id: FIG-ISC-00242
+# The largest balance has no limit to be compared with
+text: Bars to compare. Grizzly Inc., with a limit of $60,000: $60,000 (within the limit) and $15,000 over (listed). Sun Bear Sporting, with no limit: $80,000 (the comparison is unknown: not listed).
+stack max=80000 Grizzly Inc., with a limit of $60,000
+- gray 60000 $60,000 ;; Within the limit
+- green 15000 $15,000 over ;; __Listed__
+stack max=80000 Sun Bear Sporting, with no limit
+- (hatch) 80000 $80,000 ;; The comparison is unknown: not listed
+```
 
 </MultipleChoice>
 
@@ -1727,6 +2202,21 @@ What does the query return?
   > Without `ORDER BY`, the database returns whichever ten rows it reads first, often in the order they were stored, and the choice can change from one run to the next.
 
 A limit keeps the first rows of the result, and only `ORDER BY` decides which rows come first. Without it, the "ten largest payments" are ten arbitrary payments, and a reviewer who tests them believes the largest items were covered. The fix is `ORDER BY Amount DESC LIMIT 10` (or `SELECT TOP 10 ... ORDER BY Amount DESC` in SQL Server). Whenever a query limits its rows, read its `ORDER BY` as carefully as its `WHERE`.
+
+```drawing
+id: FIG-ISC-00243
+# The sort decides which ten, and here there is none
+text: A table. LIMIT 10: Any ten. ORDER BY Amount LIMIT 10: The smallest. ORDER BY Amount DESC LIMIT 10: The largest.
+table The query ends with | The ten payments it returns
+- `LIMIT 10` | __Any ten__
+- `ORDER BY Amount LIMIT 10` | The smallest
+- `ORDER BY Amount DESC LIMIT 10` | The largest
+[phone]
+table The query ends with | Ten payments
+- `LIMIT 10` | __Any__
+- A sort by `Amount`, then `LIMIT 10` | The smallest
+- The same sort with `DESC` | The largest
+```
 
 </MultipleChoice>
 
@@ -1829,6 +2319,53 @@ What does the query return for RowsReturned and Billed, respectively?
 
 The full outer join keeps every row from both tables: O-1 and O-2 matched, shipments 43 and 44 with NULL billing columns, and the O-5 billing with NULL shipment columns, 5 rows in all. `SUM(b.Amount)` adds \$1,000 + \$2,500 + \$700 = \$4,200 and ignores the NULLs. Each unmatched row is an exception: orders O-3 and O-4 may be revenue never billed, and O-5 may be a bill for goods never shipped. Adding `WHERE s.OrderRef IS NULL OR b.OrderRef IS NULL` would list just those three.
 
+```drawing
+id: FIG-ISC-00244
+# Two pairs and three strays make five rows
+text: Shipments on the left and billings on the right. Lines join orders O-1, $1,000, and O-2, $2,500. Orders O-3 and O-4 were shipped with no bill, and O-5, $700, was billed with no shipment. Each of the three is a row of its own, so there are 5 rows, and the bills add up to $4,200.
+svg h=320 w=1500
+<text class="ax" x="16" y="34">Shipments</text>
+<text class="ax" x="576" y="34">Billings</text>
+<rect x="0" y="195" width="300" height="58" fill="var(--tint)" />
+<rect x="0" y="259" width="300" height="58" fill="var(--tint)" />
+<rect x="560" y="195" width="400" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H300" />
+<path class="gr" d="M560 58H960" />
+<path d="M314 96C430 96 430 96 546 96" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M314 160C430 160 430 160 546 160" fill="none" stroke="var(--line)" stroke-width="4" />
+<text x="16" y="109">O-1</text>
+<text x="16" y="173">O-2</text>
+<text x="16" y="237">O-3</text>
+<text x="16" y="301">O-4</text>
+<text x="576" y="109">O-1</text>
+<text x="944" y="109" text-anchor="end">$1,000</text>
+<text x="576" y="173">O-2</text>
+<text x="944" y="173" text-anchor="end">$2,500</text>
+<text x="576" y="237">O-5</text>
+<text x="944" y="237" text-anchor="end">$700</text>
+[phone]
+svg h=320 w=760
+<text class="ax" x="16" y="34">Shipments</text>
+<text class="ax" x="406" y="34">Billings</text>
+<rect x="0" y="195" width="240" height="58" fill="var(--tint)" />
+<rect x="0" y="259" width="240" height="58" fill="var(--tint)" />
+<rect x="390" y="195" width="370" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H240" />
+<path class="gr" d="M390 58H760" />
+<path d="M254 96C315 96 315 96 376 96" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M254 160C315 160 315 160 376 160" fill="none" stroke="var(--line)" stroke-width="4" />
+<text x="16" y="109">O-1</text>
+<text x="16" y="173">O-2</text>
+<text x="16" y="237">O-3</text>
+<text x="16" y="301">O-4</text>
+<text x="406" y="109">O-1</text>
+<text x="744" y="109" text-anchor="end">$1,000</text>
+<text x="406" y="173">O-2</text>
+<text x="744" y="173" text-anchor="end">$2,500</text>
+<text x="406" y="237">O-5</text>
+<text x="744" y="237" text-anchor="end">$700</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00274">
@@ -1853,6 +2390,19 @@ What number does the query return?
   > This counts every payment, as if the NULL in the list matched any vendor. A comparison with NULL is unknown, never true, so the payment to vendor 303 is not counted.
 
 `IN` is true when the value equals at least one item in the list. The five payments to vendors 301 and 302 find their match, and the NULL in the list does not matter for them. For the payment to vendor 303, the comparisons with 301 and 302 are false and the comparison with NULL is unknown, so `IN` is unknown and the row is dropped. The NULL trap is one-sided: it empties a `NOT IN` result, which would return nothing here, but leaves an `IN` result intact.
+
+```drawing
+id: FIG-ISC-00245
+# `IN` needs one match, so the `NULL` does no harm here
+text: A table. 301 or 302, Equals 301 or 302?: Yes; Equals NULL?: Unknown; Counted: 5. 303, Equals 301 or 302?: No; Equals NULL?: Unknown; Counted: 0.
+table Payments to | Equals 301 or 302? | Equals `NULL`? | Counted
+- 301 or 302 | Yes | Unknown | __5__
+- 303 | No | Unknown | 0
+[phone]
+table Paid to | 301 or 302? | `NULL`? | Counted
+- 301, 302 | Yes | Unknown | __5__
+- 303 | No | Unknown | 0
+```
 
 </MultipleChoice>
 
@@ -1900,6 +2450,53 @@ How many vendors does the query return?
 
 The left join keeps all four vendors. After `UPPER` and `TRIM`, Den Builders' address matches Morgan Lee's and Cub Consulting's matches Riley Diaz's, so those two vendors carry employee data, and the other two carry NULLs. `WHERE e.EmployeeID IS NULL` keeps the unmatched rows: Honey Supply LLC and Salmon Logistics. These are the vendors the address test clears; the two it leaves out are the matches that need follow-up.
 
+```drawing
+id: FIG-ISC-00246
+# The query lists the vendors that no line leads from
+text: Vendors on the left and employees on the right, with their addresses cleaned. Den Builders, 12 OAK ST, and Cub Consulting, 9 PINE AVE, are joined by lines to employees at the same addresses. Honey Supply, 400 MAIN ST, and Salmon Logistics, 77 RIVER RD, have no line, and these are the two that the query returns.
+svg h=320 w=1500
+<text class="ax" x="16" y="34">Vendors</text>
+<text class="ax" x="896" y="34">Employees</text>
+<rect x="0" y="67" width="660" height="58" fill="var(--tint)" />
+<rect x="0" y="195" width="660" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H660" />
+<path class="gr" d="M880 58H1180" />
+<path d="M674 160C770 160 770 96 866 96" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M674 288C770 288 770 224 866 224" fill="none" stroke="var(--line)" stroke-width="4" />
+<text x="16" y="109">Honey Supply</text>
+<text x="644" y="109" text-anchor="end">400 MAIN ST</text>
+<text class="ax" x="16" y="173">Den Builders</text>
+<text class="ax" x="644" y="173" text-anchor="end">12 OAK ST</text>
+<text x="16" y="237">Salmon Logistics</text>
+<text x="644" y="237" text-anchor="end">77 RIVER RD</text>
+<text class="ax" x="16" y="301">Cub Consulting</text>
+<text class="ax" x="644" y="301" text-anchor="end">9 PINE AVE</text>
+<text class="ax" x="896" y="109">12 OAK ST</text>
+<text class="ax" x="896" y="173">85 ELM ST</text>
+<text class="ax" x="896" y="237">9 PINE AVE</text>
+[phone]
+svg h=320 w=760
+<text class="ax" x="16" y="34">Vendors</text>
+<text class="ax" x="536" y="34">Employees</text>
+<rect x="0" y="67" width="420" height="58" fill="var(--tint)" />
+<rect x="0" y="195" width="420" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H420" />
+<path class="gr" d="M520 58H760" />
+<path d="M434 160C470 160 470 96 506 96" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M434 288C470 288 470 224 506 224" fill="none" stroke="var(--line)" stroke-width="4" />
+<text x="16" y="109">Honey</text>
+<text x="404" y="109" text-anchor="end">400 MAIN ST</text>
+<text class="ax" x="16" y="173">Den</text>
+<text class="ax" x="404" y="173" text-anchor="end">12 OAK ST</text>
+<text x="16" y="237">Salmon</text>
+<text x="404" y="237" text-anchor="end">77 RIVER RD</text>
+<text class="ax" x="16" y="301">Cub</text>
+<text class="ax" x="404" y="301" text-anchor="end">9 PINE AVE</text>
+<text class="ax" x="536" y="109">12 OAK ST</text>
+<text class="ax" x="536" y="173">85 ELM ST</text>
+<text class="ax" x="536" y="237">9 PINE AVE</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00276">
@@ -1923,6 +2520,17 @@ What key does the query produce for payment 9006, vendor 301's payment of invoic
   > This is the key with no cleaning. The functions inside `CONCAT` run first, so the small h and the trailing space are gone before the parts are joined.
 
 Functions are applied from the inside out. `TRIM('h-1001 ')` gives `'h-1001'`, `UPPER` gives `'H-1001'`, and `CONCAT(301, '-', 'H-1001')` gives `'301-H-1001'`. Another payment of the same invoice, keyed as H-1001, would get the same key, so a `GROUP BY` on the key would put the two payments together. Because the key includes the vendor, it also keeps the same invoice number from two different vendors apart, which a key on the invoice number alone would merge.
+
+```drawing
+id: FIG-ISC-00247
+# Work from the inside out
+text: A table. As keyed: h-1001 and a space. TRIM: h-1001. UPPER: H-1001. CONCAT: 301-H-1001.
+table Step | What it gives
+- As keyed | `h-1001` and a space
+- `TRIM` | `h-1001`
+- `UPPER` | `H-1001`
+- `CONCAT` | __`301-H-1001`__
+```
 
 </MultipleChoice>
 
@@ -1957,6 +2565,27 @@ What does `SELECT SUM(CreditLimit) FROM Customers` return afterward?
 
 `UPDATE` changes only the rows for which its `WHERE` condition is true. Kodiak Partners (\$20,000) qualifies; Panda Industries (\$30,000) does not, because \$30,000 is not less than \$30,000; and Sun Bear Sporting's NULL makes the condition unknown. Kodiak's limit rises by \$20,000, and the total from \$160,000 to \$180,000. The customer with no limit at all, the greatest credit risk, is the one the cleanup missed, which a follow-up query `WHERE CreditLimit IS NULL` would reveal.
 
+```drawing
+id: FIG-ISC-00248
+# Exactly $30,000 is not below $30,000
+text: A table. Polar Inc., Limit: $50,000; Below $30,000?: No; Afterward: $50,000. Grizzly Inc., Limit: 60,000; Below $30,000?: No; Afterward: 60,000. Panda Industries, Limit: 30,000; Below $30,000?: No; Afterward: 30,000. Kodiak Partners, Limit: 20,000; Below $30,000?: Yes; Afterward: 40,000. Sun Bear Sporting, Limit: NULL; Below $30,000?: Unknown; Afterward: NULL. Total, Limit: $160,000; Afterward: $180,000.
+table Customer | Limit | Below $30,000? | Afterward
+- Polar Inc. | $50,000 | No | $50,000
+- Grizzly Inc. | 60,000 | No | 60,000
+- Panda Industries | 30,000 | __No__ | 30,000
+- Kodiak Partners | 20,000 | Yes | __40,000__
+- Sun Bear Sporting | `NULL` | Unknown | `NULL`
+- (total) Total | $160,000 | | $180,000
+[phone]
+table Customer | Below $30,000? | Afterward
+- Polar | No | $50,000
+- Grizzly | No | 60,000
+- Panda | __No__ | 30,000
+- Kodiak | Yes | __40,000__
+- Sun Bear | Unknown | `NULL`
+- (total) Total | | $180,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00278">
@@ -1973,6 +2602,17 @@ Bear Co.'s Invoices table declares InvoiceID the primary key, makes CustomerID a
   > Customer 105 exists, the amount is positive, and Open is an allowed status. Sun Bear's missing credit limit breaks no constraint on the Invoices table.
 
 The constraints enforce the three integrity rules in the database itself. `PRIMARY KEY` refuses a second invoice 5008 (entity integrity), `REFERENCES Customers` refuses an invoice for a customer who does not exist (referential integrity), and the `CHECK` constraints refuse a zero or negative amount and any status outside the list (domain integrity). The Sun Bear Sporting invoice passes all of them. Whether Bear should bill a customer with no approved credit limit is a credit control question, which a constraint on the Invoices table does not answer.
+
+```drawing
+id: FIG-ISC-00249
+# Each constraint turns away one invoice
+text: Questions in order. Is the invoice number new? If no: 5008 is refused. Is the customer in the Customers table? If no: 5009 is refused. Is the status Open, Paid, or Disputed? If no: 5011 is refused. At the end: 5010 is accepted.
+fork
+- Is the invoice number new? | No > 5008 is refused
+- Is the customer in the Customers table? | No > 5009 is refused
+- Is the status Open, Paid, or Disputed? | No > 5011 is refused
+- (end) 5010 is accepted
+```
 
 </MultipleChoice>
 
@@ -2053,6 +2693,16 @@ Is the resulting data set relevant and complete, respectively?
 
 Start from the objective: every Illinois invoice, of any status. Polar Inc. and Kodiak Partners are the Illinois customers, and their invoices are 5001 (\$12,000, Paid), 5003 (\$18,000, Open), and 5006 (\$7,000, Open). The query returns 5003 and 5006, both in scope, so the data set is relevant, but `i.Status = 'Open'` drops 5001, so it is incomplete. Removing the status condition fixes it. The inner join does no harm here: the only unmatched invoice, 5007, has no customer record and so nothing to place it in Illinois.
 
+```drawing
+id: FIG-ISC-00250
+# The status test drops an invoice that was needed
+text: A table. 5001, $12,000, Status: Paid; Returned?: No. 5003, $18,000, Status: Open; Returned?: Yes. 5006, $7,000, Status: Open; Returned?: Yes.
+table Illinois invoices | Status | Returned?
+- 5001, $12,000 | Paid | __No__
+- 5003, $18,000 | Open | Yes
+- 5006, $7,000 | Open | Yes
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00281">
@@ -2069,5 +2719,22 @@ An analyst converts a query written for one database so that it will run on anot
   > `SUBSTR()` is the name Oracle and SQLite use for the same function, taking the same start position and number of characters.
 
 Dialects differ mostly in names and symbols: `!=` for `<>`, `TOP` for `LIMIT`, `SUBSTR()` for `SUBSTRING()`. None of these changes a query's logic. The `LIKE` wildcards are standard, and `%` and `_` are not interchangeable: `CustomerName LIKE 'P%'` returns every name that begins with P, while `LIKE 'P_'` returns only names of two characters that begin with P.
+
+```drawing
+id: FIG-ISC-00251
+# Three changes of spelling and one of meaning
+text: A table. !=, In place of: <>; The rows: The same. TOP 10, In place of: LIMIT 10; The rows: The same. SUBSTR(), In place of: SUBSTRING(); The rows: The same. 'P_', In place of: 'P%'; The rows: Only two-letter names.
+table Written as | In place of | The rows
+- `!=` | `<>` | The same
+- `TOP 10` | `LIMIT 10` | The same
+- `SUBSTR()` | `SUBSTRING()` | The same
+- `'P_'` | `'P%'` | __Only two-letter names__
+[phone]
+table Written as | In place of | The rows
+- `!=` | `<>` | The same
+- `TOP 10` | `LIMIT 10` | The same
+- `SUBSTR` | `SUBSTRING` | The same
+- `'P_'` | `'P%'` | __Fewer__
+```
 
 </MultipleChoice>

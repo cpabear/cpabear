@@ -98,6 +98,20 @@ Kodiak Partners, a nonissuer, is preparing its financial statements for the year
 
 The test for every subsequent event is whether the condition existed at the balance sheet date. A sale recorded twice in December is an error in the year-end balances, so its discovery is a recognized subsequent event and the statements are adjusted. The customer's fire, the market decline, and the January injury all arose after December 31, Year 1, so they are nonrecognized events: Kodiak discloses them if they are material but does not adjust for them. A customer's bankruptcy is usually recognized only when its financial weakness already existed at year-end.
 
+```drawing
+id: FIG-AUD-00527
+# Only one of the four was already true on December 31
+text: A timeline. In Year 1, in December, one sale is recorded twice: adjust. In Year 2, a customer is injured in January, and a fire and a market decline follow in February: disclose, if material.
+timeline -1..2 pad=0
+- year gray -1..0 Year 1
+- year gray 0..2 Year 2
+- -0.5 w=300 December ;; One sale recorded twice
+- 0.6 w=330 January ;; A customer is injured
+- 1.5 w=420 February ;; Fire, and market decline
+- span green -1..0 __Adjust__
+- span gray 0..2 Disclose, if material
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00808">
@@ -114,6 +128,19 @@ At December 31, Year 1, Bear Co. accrued \$100,000 for a lawsuit over an October
   > This adds the fire loss. The fire arose after year-end, so it is a nonrecognized event that Bear discloses if material, and it is a loss of inventory, not a liability.
 
 The test is whether the condition existed at the balance sheet date. The accident that caused the lawsuit occurred in October, Year 1, so the February settlement gives better evidence of the year-end liability: Bear increases the accrual by \$160,000 - \$100,000 = \$60,000 and reports a liability of \$160,000. The February fire is a condition that arose after year-end, so Bear does not adjust for it and discloses it if material.
+
+```drawing
+id: FIG-AUD-00528
+# The accident came before year-end, and the fire after
+text: A timeline. The accident happens in October, Year 1, and the claim from it is settled for $160,000 on February 10, Year 2. The fire on February 20, Year 2, is a new event, to disclose.
+timeline -3..2.2 pad=0
+- year gray -3..0 Year 1
+- year gray 0..2.2 Year 2
+- -2.5 w=300 October ;; Accident
+- 1.35 w=300 February 10 ;; Settled for __$160,000__
+- 1.7 ^ w=300 February 20 ;; Fire: disclose
+- span green -2.5..1.35 The same claim, from accident to settlement
+```
 
 </MultipleChoice>
 
@@ -144,6 +171,21 @@ At December 31, Year 1, Bear Co. held equity securities that cost \$350,000, wit
 
 The test for each event is whether the condition existed at the balance sheet date. The January market decline is a new condition, so it does not change the December 31 fair value of \$400,000. The obsolescence of the discontinued models existed at year-end, so their sale for \$70,000 shows that their net realizable value was below their \$90,000 cost, and Bear writes them down. \$400,000 + \$70,000 = \$470,000.
 
+```drawing
+id: FIG-AUD-00529
+# The market fell in January, but the models were already old
+text: A table. Securities, At December 31: $400,000; In January: $300,000: new decline; Reported: $400,000. Models, At December 31: Cost $90,000; In January: $70,000: old problem; Reported: 70,000. Total, Reported: $470,000.
+table | At December 31 | In January | Reported
+- Securities | $400,000 | $300,000: new decline | $400,000
+- Models | Cost $90,000 | $70,000: old problem | 70,000
+- (total) Total | | | __$470,000__
+[phone]
+table | In January | Reported
+- Securities, $400,000 | New decline | $400,000
+- Models, cost $90,000 | Old problem | 70,000
+- (total) Total | | __$470,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00810">
@@ -160,6 +202,15 @@ Polar Inc. has a \$4,000,000 taxable temporary difference at December 31, Year 1
   > This treats the new law as a recognized event. The law was enacted after the balance sheet date, so the Year 1 liability stays at the rate enacted at year-end.
 
 Deferred taxes are measured at the tax rates enacted by the balance sheet date, and the effect of a change in tax law is recognized in the period that includes the date the law is enacted. The February law is therefore a nonrecognized subsequent event for Year 1: the liability stays at \$4,000,000 × 21% = \$840,000, and because the \$160,000 effect of the new rate is material, Polar discloses the new law.
+
+```drawing
+id: FIG-AUD-00530
+# The new rate came too late for the Year 1 liability
+text: A bar. $4,000,000 at the new 25%: $1,000,000: $840,000 (at 21%: the liability) and $160,000 (in the notes).
+stack max=1000000 $4,000,000 at the new 25%: $1,000,000
+- green 840000 __$840,000__ ;; At 21%: the liability
+- (hatch) 160000 $160,000 ;; In the notes
+```
 
 </MultipleChoice>
 
@@ -193,6 +244,17 @@ On February 9, Year 2, before Polar Inc.'s Year 1 statements are issued, a fire 
   > An emphasis-of-matter paragraph can only draw attention to a matter already disclosed in the statements. It cannot take the place of a disclosure the framework requires.
 
 The fire arose after year-end, so it is a nonrecognized subsequent event: Polar does not adjust its Year 1 statements, but because the loss is material, it must disclose the event. The note describes the nature of the event and gives an estimate of its financial effect or, as here, states that an estimate cannot be made. Polar's Year 1 net income is unaffected, because nothing is recorded for the fire.
+
+```drawing
+id: FIG-AUD-00531
+# No estimate yet is something a note can say
+text: Questions in order. Did the condition exist at year-end? If yes: Adjust the statements. Is the event material? If no: No note needed. Can its effect be estimated? If yes: Give the estimate in the note. At the end: Say that there is none yet.
+fork
+- Did the condition exist at year-end? | Yes > Adjust the statements
+- Is the event material? | No > No note needed
+- Can its effect be estimated? | Yes > Give the estimate in the note
+- (end) Say that there is none yet
+```
 
 </MultipleChoice>
 
@@ -242,6 +304,17 @@ Honeycomb & Hollow LLP is completing its audit of Polar Inc.'s financial stateme
 
 Subsequent events procedures cover the period from the balance sheet date to the report date. They include understanding management's procedures for identifying subsequent events, inquiring of management and those charged with governance (about new commitments, borrowings, asset sales, unusual accounting adjustments, and the like), reading minutes of meetings held after year-end, and reading the latest interim financial statements. Confirmations, cutoff tests, and analytical procedures on the year's results test the year-end balances instead.
 
+```drawing
+id: FIG-AUD-00532
+# Only one procedure looks past December 31
+text: A timeline. December 31. March 8: Report date. A period: Confirmations, cutoff, margins. A period: Asking about new adjustments.
+timeline -3..2.25 pad=40
+- 0 w=300 December 31
+- 2.25 w=300 March 8 ;; Report date
+- span gray -3..0 Confirmations, cutoff, margins
+- span green 0..2.25 Asking about new adjustments
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00813">
@@ -258,6 +331,18 @@ The auditor of Polar Inc. expects to date its report on the Year 1 financial sta
   > Written representations support other evidence but do not replace it. Counsel's response is a separate piece of evidence that the auditor needs to be current.
 
 Two procedures outside the core subsequent events list are timed to cover the same period: the inquiry of the entity's legal counsel about litigation, claims, and assessments should be dated close to the report date, and management's written representations are dated as of the report date. Counsel's January 25 response leaves a gap before March 8, so the auditor obtains an update dated close to March 8.
+
+```drawing
+id: FIG-AUD-00533
+# Counsel's letter stops six weeks short of the report
+text: A timeline. December 31. January 25: Counsel's response. March 8: Report date. A period: Covered. A period: Nothing from counsel.
+timeline 0..67 pad=60
+- 0 w=300 December 31
+- 25 w=300 January 25 ;; Counsel's response
+- 67 w=300 March 8 ;; Report date
+- span green 0..25 Covered
+- span gray 25..67 __=yellow Nothing from counsel__
+```
 
 </MultipleChoice>
 
@@ -301,6 +386,19 @@ The auditor finished its fieldwork on February 26, Year 2. On March 4, Panda Ind
 
 The auditor's report is dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence to support the opinion, including evidence that the complete financial statements, with notes, have been prepared and that management has taken responsibility for them. Both conditions were met on March 4, Year 2. That date also ends the auditor's responsibility to search for subsequent events.
 
+```drawing
+id: FIG-AUD-00534
+# Finished fieldwork is not yet finished evidence
+text: A timeline. February 26: Fieldwork ends. March 4: Notes finished, statements accepted. March 8: Release. March 15: Issued. A period: Notes still open. A period: The report may have any of these dates.
+timeline 0..17 pad=60
+- 0 w=300 February 26 ;; Fieldwork ends
+- 6 w=420 __March 4__ ;; Notes finished, statements accepted
+- 10 w=240 March 8 ;; Release
+- 17 w=300 March 15 ;; Issued
+- span gray 0..6 Notes still open
+- span green 6..17 The report may have any of these dates
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00815">
@@ -317,6 +415,19 @@ Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Gr
   > This error existed at the report date, and had the auditor known of it then, it might have caused the auditor to revise the report. That makes it a subsequently discovered fact.
 
 Subsequently discovered facts are facts that become known to the auditor after the report date and that, had they been known at that date, might have caused the auditor to revise the report. Once the report has been released, as it was here on March 12, the auditor must respond only to a fact that existed at the report date. An inventory overstatement in the year-end balances qualifies, so the auditor discusses it with management and determines whether the statements need revision. New events after the release, such as the fire, the lost customer, and the tariff, do not, and the auditor has no duty to search for or act on them.
+
+```drawing
+id: FIG-AUD-00535
+# Old facts count after release, and new events do not
+text: A timeline. December 31: Inventory too high. March 5: Report date. March 12: Release. April: Fire, lost customer, tariff. A period: Already true: respond. A period: New: no duty to act.
+timeline 0..4 pad=40
+- 0 w=300 December 31 ;; Inventory too high
+- 2.15 w=260 March 5 ;; Report date
+- 2.4 ^ w=260 March 12 ;; Release
+- 3.4 w=400 April ;; Fire, lost customer, tariff
+- span green 0..2.15 Already true: __respond__
+- span gray 2.4..4 New: no duty to act
+```
 
 </MultipleChoice>
 
@@ -345,6 +456,17 @@ After dating but before releasing its report on Grizzly Industries, the auditor 
 
 A fact that becomes known after the report date but before the report release date is handled before the report goes out. The auditor discusses it with management, decides whether the statements need revision, and, if management revises them, audits the revision and redates or dual dates the report. If management refuses a revision the auditor believes is necessary, the auditor modifies the opinion, here a qualified opinion because the misstatement is material but not pervasive. Notifying users to prevent reliance is reserved for refusals after the report has been released.
 
+```drawing
+id: FIG-AUD-00536
+# Before release, the auditor can still change the opinion
+text: Questions in order. Do the statements need a correction? If no: Release the report as dated. Does management refuse to make it? If no: Audit it, then change the date. Is the report still unreleased? If no: Act to prevent reliance on it. At the end: Modify the opinion, then release.
+fork
+- Do the statements need a correction? | No > Release the report as dated
+- Does management refuse to make it? | No > Audit it, then change the date
+- Is the report still unreleased? | No > Act to prevent reliance on it
+- (end) Modify the opinion, then release
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00817">
@@ -361,6 +483,16 @@ After dating its report on Kodiak Partners March 4, Year 2, the auditor learns t
   > Such a paragraph is for readers who may already have the original statements or report. Neither has been released, so there is no earlier report to explain.
 
 When a fact comes to light after the report date but before release, the auditor discusses it with management, determines whether the statements need revision, and asks how management intends to address it. Kodiak's customer was already in difficulty at year-end, so the allowance needed revision, and management made it. The auditor then performs procedures on the revision and either dual dates the report, limiting its added responsibility to the revised matter, or dates the entire report later and extends its subsequent events procedures to that date.
+
+```drawing
+id: FIG-AUD-00537
+# Two ways to date the report after the revision
+text: A table. March 4, Two dates: Stays for the rest; One later date: No longer used. Later date, Two dates: Only the revised matter; One later date: The whole report. Search goes on?, Two dates: No; One later date: Yes, for every event.
+table | Two dates | One later date
+- March 4 | Stays for the rest | No longer used
+- Later date | Only the revised matter | The whole report
+- Search goes on? | No | Yes, for every event
+```
 
 </MultipleChoice>
 
@@ -415,6 +547,17 @@ The auditor of Panda Industries learns, after releasing its report, that a \$900
   > When management will neither revise the statements nor inform users, the auditor notifies management and those charged with governance that it will seek to prevent future reliance on its report.
 
 For a fact discovered after the report is released, the auditor first discusses it with management and those charged with governance and determines whether the financial statements need revision. If management revises them, the auditor audits the revision and issues a new report that refers to the revision. If management will neither revise the statements nor inform the people relying on them, the auditor notifies management and those charged with governance (here, Panda's board) that it will seek to prevent future reliance on its report. If they still do not act, the auditor takes appropriate action, which may include notifying regulators and known users, usually after consulting legal counsel.
+
+```drawing
+id: FIG-AUD-00538
+# A refusal leads to a warning before the auditor acts
+text: Questions in order. Would the fact have changed the report? If no: No revision needed. Does management act on it? If yes: Audit the revision, issue a new report. At the end: Warn management and the board. If they still do nothing, the auditor acts to prevent reliance.
+fork
+- Would the fact have changed the report? | No > No revision needed
+- Does management act on it? | Yes > Audit the revision, issue a new report
+- (end) Warn management and the board
+small If they still do nothing, the auditor acts to prevent reliance.
+```
 
 </MultipleChoice>
 
@@ -482,6 +625,16 @@ After releasing its report on Kodiak Partners, on which a bank relies, an audit 
 
 When an auditor concludes after the report release date that a procedure considered necessary at the time of the audit was omitted, it assesses the importance of the omission to its present ability to support the opinion it expressed. The results of other procedures may compensate: tracing cash received after year-end to every large account is strong evidence that the receivables existed. If the firm concludes that the opinion is still supported, nothing more is required. Only if the omission impairs that support, and people such as Kodiak's bank rely on the report, does the firm promptly perform the omitted procedure or alternative procedures.
 
+```drawing
+id: FIG-AUD-00539
+# First ask what the other tests already show
+text: Questions in order. Is the opinion weaker without the procedure? (Every large account was traced to cash). If no: Nothing more is required. Does anyone rely on the report? If no: No need to go back. At the end: Do it now, or an alternative.
+fork
+- Is the opinion weaker without the procedure? ;; Every large account was traced to cash | No > __Nothing more is required__
+- Does anyone rely on the report? | No > No need to go back
+- (end) Do it now, or an alternative
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00821">
@@ -498,6 +651,17 @@ After releasing its report on Panda Industries, a nonissuer, an audit firm finds
   > When an omission impairs the auditor's present ability to support its opinion and people rely on the report, the auditor promptly performs the omitted procedure or alternative procedures.
 
 AICPA auditing standards (GAAS) apply when the auditor of a nonissuer learns after the report release date that a necessary procedure was omitted. Because the firm concludes that it can no longer support its opinion, and Panda's lenders rely on the report, it promptly performs the omitted procedure or alternative procedures, such as counting the current inventory and testing the transactions between year-end and the count date. If that work shows that inventory was misstated at the report date, the firm follows the requirements for subsequently discovered facts. If it cannot do the work, it consults legal counsel.
+
+```drawing
+id: FIG-AUD-00540
+# Quantities can still be tested, after the fact
+text: A timeline. Year-end. Report released. Now: Count the inventory. A period: Test the transactions back to year-end.
+timeline 0..10 pad=60
+- 0 w=300 Year-end
+- 5 w=300 Report released
+- 10 w=300 Now ;; Count the inventory
+- span green 0..10 Test the transactions back to year-end
+```
 
 </MultipleChoice>
 
@@ -564,6 +728,19 @@ The auditor's report on Bear Co., released March 24, is dated "March 5, Year 2, 
 
 When the auditor learns of an event after the report date but before release and management revises the statements, the report can be dated in two ways. Dual dating keeps the original date for the report as a whole and gives the later date only to the note about the new matter, so the auditor's responsibility after March 5 covers only the flood, through March 19. Redating the entire report March 19 would extend responsibility for all subsequent events through that date. The flood is a nonrecognized subsequent event, so Bear discloses it rather than adjusting its year-end amounts.
 
+```drawing
+id: FIG-AUD-00541
+# After March 5, the auditor answers for one note
+text: A timeline. March 5: Report date. March 16: Flood. March 19: Note 14. March 24: Release. A period: All events. A period: The flood alone.
+timeline -5..19 pad=40
+- 0 w=300 March 5 ;; Report date
+- 11 ^ w=300 March 16 ;; Flood
+- 14 w=300 March 19 ;; Note 14
+- 19 w=260 March 24 ;; Release
+- span green -5..0 All events
+- span green 0..14 __The flood alone__
+```
+
 </MultipleChoice>
 
 ### Updating Evidence for the Later Date {/* #updating-evidence-for-the-later-date */}
@@ -590,6 +767,17 @@ The auditor dated its report on Grizzly Industries March 5, Year 2, the date of 
   > The March 5 letter does not reach the new report date. Representations must be dated as of the date of the auditor's report.
 
 When the auditor redates the entire report instead of dual dating it, its responsibility for all subsequent events runs to the new date, March 22. It extends its subsequent events procedures to that date and requests written representations from management as of March 22, the new report date. Had the auditor dual dated the report instead, its procedures after March 5 would be limited to the bond issuance. The bond issuance is a nonrecognized subsequent event, so Grizzly discloses it rather than adjusting its year-end amounts.
+
+```drawing
+id: FIG-AUD-00542
+# One new date moves everything to March 22
+text: A timeline. March 5: First letter. March 19: Bonds. March 22: New date, new letter. A period: All events, and every representation.
+timeline -5..18 pad=40
+- 0 w=300 March 5 ;; First letter
+- 14 ^ w=300 March 19 ;; Bonds
+- 17 w=300 __March 22__ ;; New date, new letter
+- span green -5..17 All events, and every representation
+```
 
 </MultipleChoice>
 
@@ -649,6 +837,19 @@ The auditor of Kodiak Partners, a nonissuer, dual dates its report: March 3, Yea
 
 With two dates, the auditor's procedures after March 3 are limited to the loan and Note 10. But for a nonissuer, AICPA auditing standards (GAAS) add one step: the auditor requests written representations as of the second date about whether any earlier representation has to change, and whether any other event has occurred that calls for an adjustment or a disclosure. For an issuer, PCAOB standards have the auditor only consider whether to obtain more representations. A complete new letter goes with a single later date for the whole report.
 
+```drawing
+id: FIG-AUD-00543
+# Two dates call for an update, not a whole new letter
+text: A table. Work after March 3, Two dates: Note 10; One later date: Every event. Written representations, Two dates: Any changes since; One later date: Everything again.
+table | Two dates | One later date
+- Work after March 3 | Note 10 | Every event
+- Written representations | __Any changes since__ | Everything again
+[phone]
+table Report with | New representations
+- Two dates | __Any changes since March 3__
+- One later date | Everything again
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02048">
@@ -665,6 +866,17 @@ Before releasing its report on Bear Co., dated March 2, Year 2, the auditor plan
   > A report can carry a later date for more than one matter. A single later date for the whole report is allowed, but the flood does not require it.
 
 After the report date, the auditor has no duty to search for new events, but it must act on a fact that comes to its attention before the report is released and might have changed the report. So it discusses the flood with management and decides whether the statements need revision. Because the condition arose after December 31, the answer is a disclosure at most, not an adjustment. If Bear adds a note, the auditor can give it a later date of its own, beside the one for the loan. If Bear refuses a disclosure that is needed, the auditor modifies its opinion.
+
+```drawing
+id: FIG-AUD-00544
+# The flood can have a note and a date of its own
+text: Questions in order. Might it have changed the report? If no: Nothing to add. Did the condition arise after year-end? If no: Adjust the statements. Does Bear add a note on it? If no: Modify the opinion. At the end: Give the note a date of its own.
+fork
+- Might it have changed the report? | No > Nothing to add
+- Did the condition arise after year-end? | No > Adjust the statements
+- Does Bear add a note on it? | No > Modify the opinion
+- (end) Give the note a date of its own
+```
 
 </MultipleChoice>
 
@@ -721,6 +933,19 @@ Panda Industries, an issuer, issues its Year 1 statements again, and its auditor
 
 When statements that are already out are issued again with something changed, the report gets a new date in one of the same two ways as before its release. With two dates, the original date still marks the end of the search for everything but the changed matter. A later date does not mean that anything was wrong: the change may correct an error, but it may also add a note about a new event, as here. The April fire arose after year-end, so Note 15 discloses it and no year-end amount changes.
 
+```drawing
+id: FIG-AUD-00545
+# The second date reaches one note and nothing else
+text: A timeline of Year 2. The whole report is dated February 20. The fire comes in April, and the second date, June 5, is for Note 15 only.
+timeline 0..5.6 pad=0
+- year gray 0..5.6 Year 2
+- 1.67 w=300 February 20 ;; First date
+- 3.5 w=300 April ;; Fire
+- 5.17 w=250 June 5 ;; Second date
+- span green 0..1.67 The whole report
+- span gray 1.67..5.17 Note 15 only
+```
+
 </MultipleChoice>
 
 ### Reissuing a Report With Its Original Date {/* #reissuing-a-report-with-its-original-date */}
@@ -767,6 +992,16 @@ In July, Year 2, Grizzly Industries, an issuer, asks its auditor for another cop
 
 Under PCAOB standards, an auditor may reissue its report on unchanged statements with the original date. That date tells readers that the auditor has not examined or reviewed anything after it, so the auditor has no responsibility to ask about later events first. The result would differ if the auditor had learned of an event that calls for an adjustment or a disclosure, or if the report were going into a registration statement under the Securities Act of 1933.
 
+```drawing
+id: FIG-AUD-00546
+# When a copy of the report needs more work
+text: A table. Nothing: same statements, no known event: Gives the March 8 report. It knows of an event to adjust or disclose: Looks into the event first. The report goes into a Securities Act filing: Searches to the effective date.
+table What is different | What the auditor does
+- Nothing: same statements, no known event | __Gives the March 8 report__
+- It knows of an event to adjust or disclose | Looks into the event first
+- The report goes into a Securities Act filing | Searches to the effective date
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02051">
@@ -783,6 +1018,15 @@ In June, Year 2, Polar Inc., an issuer, issues its Year 1 statements again with 
   > A June date for the whole report would say that the auditor searched for events of every kind up to then.
 
 When the auditor learns of an event after the original date that calls for disclosure only, there are two ways to disclose it. The auditor can audit the note and give the report a later date, for the note alone or for the whole report. Or the company can put the event in a separate note labeled as unaudited, and then the report keeps its original date, because the auditor's work has not gone any further. The second way is open only for an event that needs no adjustment of the statements.
+
+```drawing
+id: FIG-AUD-00547
+# Who stands behind the note decides the date
+text: A table. Audited: A later date, for the note or for all. Labeled unaudited: March 5 stays.
+table The note on the sale | Date of the report
+- Audited | A later date, for the note or for all
+- Labeled unaudited | __March 5 stays__
+```
 
 </MultipleChoice>
 
@@ -830,6 +1074,21 @@ A registration statement of Panda Industries under the Securities Act includes i
 
 When audited statements appear in a Securities Act registration statement, the auditor of the latest statements extends its subsequent events procedures to the effective date: it reads the entire prospectus, performs the usual subsequent events procedures, and obtains written representations from officers. A predecessor auditor whose report on earlier years is included has a narrower duty. It reads the pertinent portions of the prospectus and registration statement and obtains a letter of representations from the successor auditor stating whether the successor's audit revealed any matters that might have a material effect on the statements the predecessor reported on.
 
+```drawing
+id: FIG-AUD-00548
+# The predecessor has a shorter list
+text: A table. Reads, Latest auditor: The entire prospectus; Predecessor: The pertinent parts. Usual procedures for events, Latest auditor: Yes; Predecessor: No. Representations from, Latest auditor: Panda's officers; Predecessor: Honeycomb & Hollow.
+table | Latest auditor | Predecessor
+- Reads | The entire prospectus | The pertinent parts
+- Usual procedures for events | Yes | No
+- Representations from | Panda's officers | __Honeycomb & Hollow__
+[phone]
+table | Latest | Predecessor
+- Reads | All of it | Pertinent parts
+- Usual procedures | Yes | No
+- Letter from | The officers | __The new auditor__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00825">
@@ -846,6 +1105,18 @@ Polar Inc.'s auditor dated its report March 5, Year 2. A registration statement 
   > The closing of the offering comes after the effective date. The auditor's duty under the Securities Act is tied to the effective date.
 
 Under the Securities Act of 1933, the auditor can be liable for misleading statements as of the registration statement's effective date unless it made a reasonable investigation. So the auditor extends its subsequent events procedures from the report date to the effective date, May 20, reading the entire prospectus and obtaining written representations from officers responsible for financial and accounting matters at or near that date.
+
+```drawing
+id: FIG-AUD-00549
+# The effective date is the end, not the filing or the closing
+text: A timeline. March 5: Report date. April 10: Filing. May 20: Effective. June 3: Closing. A period: Subsequent events procedures.
+timeline 0..92 pad=60
+- 0 w=300 March 5 ;; Report date
+- 36 w=300 April 10 ;; Filing
+- 76 w=250 __May 20__ ;; Effective
+- 90 w=230 June 3 ;; Closing
+- span green 0..76 Subsequent events procedures
+```
 
 </MultipleChoice>
 
@@ -876,6 +1147,19 @@ Kodiak Corp. files a registration statement under the Securities Act of 1933 tha
 
 The Securities Act of 1933 requires the written consent of an accountant who is named as having audited statements used in a registration statement, and the company files it with the registration statement. By consenting, the auditor accepts possible liability if the audited statements are materially misleading on the effective date. A review report on interim information is treated differently: it is not part of the registration statement for this purpose, so it needs no consent. The firm provides a letter that acknowledges it is aware of the use.
 
+```drawing
+id: FIG-AUD-00550
+# An audited report needs consent, and a reviewed one does not
+text: A table. Consent required by the Securities Act?, Audit report: Yes; Review report: No. The firm provides, Audit report: A written consent; Review report: An awareness letter.
+table | Audit report | Review report
+- Consent required by the Securities Act? | Yes | No
+- (total) The firm provides | A written consent | __An awareness letter__
+[phone]
+table Report | Consent? | The firm gives
+- Audit | Yes | A written consent
+- Review | No | __Awareness letter__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02053">
@@ -892,6 +1176,17 @@ Before Ursa Security's registration statement under the Securities Act of 1933 b
   > The audited statements would be misleading without the disclosure. The company cannot use the report in the filing without the auditor's written consent, so the auditor considers refusing it.
 
 A registration statement speaks as of its effective date, so the auditor's responsibility reaches a lawsuit filed after its report date. When an event calls for an adjustment or a disclosure and the company refuses to make it, the auditor considers withholding its consent, probably with advice from its lawyer. The Securities Act of 1933 requires that written consent before the report can be used, and an auditor that gives it can be liable if the audited statements are materially misleading on the effective date.
+
+```drawing
+id: FIG-AUD-00551
+# Without the consent, the report cannot be used
+text: Questions in order. Did it happen before the effective date? If no: Outside the auditor's work. Must the audited statements show it? If no: Consent as planned. Does Ursa refuse to add it? If no: Consent once it is added. At the end: Consider withholding consent.
+fork
+- Did it happen before the effective date? | No > Outside the auditor's work
+- Must the audited statements show it? | No > Consent as planned
+- Does Ursa refuse to add it? | No > Consent once it is added
+- (end) Consider withholding consent
+```
 
 </MultipleChoice>
 
@@ -937,6 +1232,18 @@ Kodiak Partners, which is not an SEC filer, approves its Year 1 financial statem
 
 An entity evaluates subsequent events through the date its statements are issued (SEC filers) or available to be issued (other entities). Because readers of a nonissuer's statements cannot otherwise tell how far that evaluation went, an entity that is not an SEC filer must disclose the date through which it evaluated subsequent events, here March 10, Year 2, and whether that is the date the statements were issued or available to be issued. The disclosure is required even if no subsequent events occurred.
 
+```drawing
+id: FIG-AUD-00552
+# The note tells lenders where the evaluation stopped
+text: A timeline. December 31: Year-end. March 10: Available to be issued. March 24: Mailing. A period: Kodiak evaluates events. A period: Not covered.
+timeline 0..83 pad=60
+- 0 w=300 December 31 ;; Year-end
+- 69 w=330 __March 10__ ;; Available to be issued
+- 83 w=230 March 24 ;; Mailing
+- span green 0..69 Kodiak evaluates events
+- span gray 69..83 Not covered
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00827">
@@ -953,6 +1260,21 @@ On February 3, Year 2, before the date of the auditor's report, Bear Co. acquire
   > A business combination completed after year-end is a nonrecognized event, so the year-end balances are not adjusted. And a misstatement that is not pervasive does not call for an adverse opinion.
 
 The condition behind the acquisition arose after December 31, Year 1, so it is a nonrecognized subsequent event: Bear does not adjust its Year 1 statements, but it must disclose a material acquisition so that the statements are not misleading. When management refuses a required disclosure, the statements are misstated by the omission, and the auditor modifies the opinion as for any uncorrected misstatement. Because the effect is material but not pervasive, the opinion is qualified.
+
+```drawing
+id: FIG-AUD-00553
+# The amounts are right, but the notes are not complete
+text: A table. U.S. GAAP asks for, Year 1 amounts: No change; Notes: The acquisition. Bear's statements, Year 1 amounts: No change; Notes: Nothing. Result, Year 1 amounts: Correct; Notes: Misstated, so a qualified opinion.
+table | Year 1 amounts | Notes
+- U.S. GAAP asks for | No change | The acquisition
+- Bear's statements | No change | __=yellow Nothing__
+- (total) Result | Correct | Misstated, so a qualified opinion
+[phone]
+table | Amounts | Notes
+- Required | No change | The acquisition
+- Bear has | No change | __=yellow Nothing__
+- (total) Result | Correct | Misstated
+```
 
 </MultipleChoice>
 
@@ -971,6 +1293,19 @@ In January, Year 2, Panda Industries issued \$5,000,000 of bonds. In February, b
 
 Each subsequent event is sorted by whether the condition existed at the balance sheet date. The \$5,000,000 bond issuance is new in January, Year 2, so it is a nonrecognized event that Panda discloses. The customer's financial difficulty existed at December 31, Year 1, so accepting \$100,000 for a \$300,000 receivable is evidence of a year-end impairment of \$200,000, and Panda adjusts its Year 1 statements.
 
+```drawing
+id: FIG-AUD-00554
+# The customer was in trouble before year-end
+text: A timeline across two years. The customer was already in financial difficulty in Year 1, so its February settlement, $100,000 for the $300,000 receivable, adjusts the Year 1 statements. The bonds issued in January, Year 2, are new debt, which is disclosed only.
+timeline -2..2 pad=0
+- year gray -2..0 Year 1
+- year gray 0..2 Year 2
+- 0.5 w=300 January ;; Bonds issued
+- 1.5 w=420 February ;; $100,000 settles the $300,000
+- span green -1.2..1.5 Financial difficulty: __adjust__
+- span gray row=2 0.5..2 New debt: disclose
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00829">
@@ -988,6 +1323,17 @@ After releasing its report on Ursa Security, on which a bank relies, an audit fi
 
 When an omitted procedure is performed after the report release date and reveals facts that existed at the report date and would have affected the report, the auditor follows the requirements for subsequently discovered facts. The lawsuit was filed before year-end, and the probable loss was neither accrued nor disclosed, so the firm discusses the matter with management and those charged with governance, determines whether the statements need revision, and asks how management intends to address it. If management revises the statements, the firm audits the revision and issues a new report; if management does nothing, the firm takes steps to prevent reliance on the report.
 
+```drawing
+id: FIG-AUD-00555
+# The late inquiry turns up an old fact
+text: Questions in order. Did the late work reveal a fact? If no: Nothing to follow up. Did it exist at the report date? (Yes: filed in November, Year 1). If no: No duty to act. Might it have changed the report? If no: No duty to act. At the end: Discuss it with management.
+fork
+- Did the late work reveal a fact? | No > Nothing to follow up
+- Did it exist at the report date? ;; Yes: filed in November, Year 1 | No > No duty to act
+- Might it have changed the report? | No > No duty to act
+- (end) Discuss it with management
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00830">
@@ -1004,5 +1350,17 @@ The auditor of Polar Inc. dated its report March 5, Year 2. Polar then filed a r
   > For a Securities Act registration statement, the auditor reads the entire prospectus and other pertinent portions of the registration statement, along with its other subsequent events procedures.
 
 A registration statement speaks as of its effective date, so the auditor extends its subsequent events procedures from the March 5 report date to June 1, or as close to it as is reasonable and practicable. Besides the usual procedures (inquiring of management, reading minutes, and reading the latest interim statements), it reads the entire prospectus and other pertinent portions of the registration statement and obtains written representations from officers responsible for financial and accounting matters. It does not audit the later period or retest year-end balances.
+
+```drawing
+id: FIG-AUD-00556
+# Up to June 1, read and ask, but do not audit again
+text: A table. Read the entire prospectus: Yes. Ask management, read the minutes: Yes. Get representations from the officers: Yes. Audit the later months: No. Confirm year-end balances again: No.
+table At or near the effective date | Needed?
+- Read the entire prospectus | __Yes__
+- Ask management, read the minutes | Yes
+- Get representations from the officers | Yes
+- Audit the later months | No
+- Confirm year-end balances again | No
+```
 
 </MultipleChoice>

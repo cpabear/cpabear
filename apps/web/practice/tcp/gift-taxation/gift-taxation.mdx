@@ -27,6 +27,18 @@ In September 2026, Riley, who is not married, gives his niece \$45,000 of cash, 
 
 A donor must file Form 709 for any year in which gifts to any one donee other than a U.S. citizen spouse exceed the annual exclusion, the donor gives a future interest, or the donor and spouse elect to split gifts. Riley's \$45,000 gift to his niece exceeds the \$19,000 exclusion, so he has a \$26,000 taxable gift and must file, even though his unified credit means he pays no tax. Form 709 is due April 15 of the year after the gift, here April 15, 2027, but an extension of the donor's income tax return also extends Form 709, so Riley's 6-month extension moves its due date to October 15, 2027. The return is Riley's, not his niece's, because the donor pays the gift tax.
 
+```drawing
+id: FIG-TCP-00302
+# One extension moves both returns
+text: A timeline. September 2026: The $45,000 gift. April 12, 2027: Files for more time. April 15, 2027: Usual due date. October 15, 2027: Form 709 is due. A period: 6 more months.
+timeline 0..13.5
+- 0 w=420 September 2026 ;; The $45,000 gift
+- 7.4 ^ w=420 April 12, 2027 ;; Files for more time
+- 7.5 w=420 April 15, 2027 ;; Usual due date
+- 13.5 w=420 __October 15, 2027__ ;; Form 709 is due
+- span green 7.5..13.5 6 more months
+```
+
 </MultipleChoice>
 
 ## Valuing Gifts of Stock {/* #valuing-gifts-of-stock */}
@@ -47,6 +59,19 @@ On May 13, 2026, Lee gives his niece 2,000 shares of Kodiak Corp., a listed stoc
   > This is the value of the gift, 2,000 × \$32, before the annual exclusion. Stock given outright is a present interest, so the first \$19,000 is excluded.
 
 Listed stock is valued at the mean of the highest and lowest selling prices on the date of the gift. When it did not trade that day, the value is a weighted average of the means on the nearest trading dates before and after, weighted inversely by the number of trading days between each date and the gift date. The mean on May 11 is (\$28 + \$32) ÷ 2 = \$30, and on May 18 it is (\$33 + \$37) ÷ 2 = \$35. May 11 is 2 trading days away and May 18 is 3, so May 11 takes weight 3 and May 18 weight 2: (3 × \$30 + 2 × \$35) ÷ 5 = \$160 ÷ 5 = \$32 a share. The gift is 2,000 × \$32 = \$64,000, and after the \$19,000 annual exclusion, \$45,000 is taxable. The \$31 closing price and Lee's \$12 basis play no part in the value.
+
+```drawing
+id: FIG-TCP-00303
+# The nearer trading day counts for more
+text: A timeline. May 11: Mean of $30. May 13: Worth $32. May 18: Mean of $35. A period: 2 trading days. A period: 3 trading days. May 11 gets a weight of 3 and May 18 a weight of 2.
+timeline 0..5
+- 0 w=420 May 11 ;; Mean of $30
+- 2 w=420 __May 13__ ;; Worth $32
+- 5 w=420 May 18 ;; Mean of $35
+- span green 0..2 2 trading days
+- span gray 2..5 3 trading days
+small May 11 gets a weight of 3 and May 18 a weight of 2.
+```
 
 </MultipleChoice>
 
@@ -69,6 +94,19 @@ Casey's grandmother, who died on February 1, 2026, left a parcel of land to Case
 
 A qualified disclaimer must be delivered within 9 months after the transfer that created the interest or, if later, within 9 months after the person disclaiming turns 21. For Casey, 9 months after the February 1, 2026, death is November 1, 2026, but 9 months after the 21st birthday on July 1, 2027, is April 1, 2028, the later date. Casey must also meet the other tests: the refusal must be irrevocable, unqualified, and in writing, Casey must not accept the land or its rent, and the land must pass without Casey's direction, here to the brother under the will. A timely disclaimer means Casey is treated as never having received the land, so its passing to the brother is no gift by Casey.
 
+```drawing
+id: FIG-TCP-00304
+# Casey's 9 months start again at 21
+text: A timeline. February 1, 2026: Grandmother dies. November 1, 2026. July 1, 2027: Casey turns 21. April 1, 2028: Last day. A period: 9 months. A period: 9 months.
+timeline 0..26
+- 0 w=400 February 1, 2026 ;; Grandmother dies
+- 9 w=400 November 1, 2026
+- 17 w=400 July 1, 2027 ;; Casey turns 21
+- 26 w=400 __April 1, 2028__ ;; Last day
+- span gray 0..9 9 months
+- span green 17..26 9 months
+```
+
 </MultipleChoice>
 
 ## The Annual Exclusion {/* #the-annual-exclusion */}
@@ -89,6 +127,25 @@ In 2026, Dana contributes \$95,000 to a 529 plan for her grandson and elects to 
   > This counts the tuition as a gift. Tuition paid directly to the university is not a gift at all, so only the 529 fifth and the cash are 2027 gifts.
 
 The 5-year election treats the \$95,000 contribution as made ratably over 2026 through 2030, \$19,000 a year. In 2027, the grandson therefore receives a \$19,000 gift from the 529 contribution and the \$25,000 cash gift, \$44,000 in all. The annual exclusion is \$20,000 for 2027, so \$44,000 - \$20,000 = \$24,000 is taxable. The tuition is not a gift, because Dana paid it directly to the university. The yearly fifth stays at \$19,000 even though the exclusion rose, so \$1,000 of the 2027 exclusion was left to shelter part of the cash.
+
+```drawing
+id: FIG-TCP-00305
+# The 2026 plan gift still uses the 2027 exclusion
+text: A running total: One-fifth of the 529 gift, $19,000; cash, plus $25,000; 2027 exclusion, minus $20,000; taxable, $24,000. The $30,000 of tuition went straight to the university, so it is no gift.
+bridge h=360 $
+- (start) One-fifth of // the 529 gift | 19000
+- Cash | +25000
+- 2027 // exclusion | -20000
+- (total) Taxable | 24000
+small The $30,000 of tuition went straight to the university, so it is no gift.
+[phone]
+table | Amount
+- One-fifth of the 529 gift | $19,000
+- Cash | 25,000
+- 2027 exclusion | (20,000)
+- (total) Taxable | $24,000
+small The $30,000 of tuition went straight to the university, so it is no gift.
+```
 
 </MultipleChoice>
 
@@ -111,6 +168,17 @@ In 2026, Morgan transfers \$15,000 to a new irrevocable trust for her 8-year-old
 
 A gift in trust for a minor is usually a future interest, because the child cannot use the property yet, but a §2503(c) trust qualifies for the annual exclusion if it meets three tests: the trustee may spend the property and its income for the child before 21, anything left passes to the child at 21, and if the child dies before 21, the property goes to the child's estate or as the child appoints. Morgan's trust already meets the first test. Terms that pay what is left to the grandson at 21, or to his estate if he dies sooner, meet the other two, so the \$15,000 is a present interest within the \$19,000 exclusion, and Morgan makes no taxable gift. Each of the other terms fails one test, which would leave the transfer a future interest and all \$15,000 taxable. A gift to a custodian under the Uniform Transfers to Minors Act, or a Crummey withdrawal power, would also have qualified.
 
+```drawing
+id: FIG-TCP-00306
+# When a trust for a child gets the exclusion
+text: Questions in order. May it be spent on the child before 21? If no: Future interest. Does the rest go to the child at 21? If no: Future interest. If the child dies first, does the estate get it? If no: Future interest. At the end: The $15,000 is excluded.
+fork
+- May it be spent on the child before 21? | No > Future interest
+- Does the rest go to the child at 21? | No > Future interest
+- If the child dies first, does the estate get it? | No > Future interest
+- (end) The $15,000 is excluded
+```
+
 </MultipleChoice>
 
 ## Gift Splitting {/* #gift-splitting */}
@@ -131,6 +199,23 @@ In 2026, Sam gives \$60,000 of cash to his daughter and \$10,000 of cash to his 
   > This ignores the election and reports Pat's own gift to the niece in full, less one exclusion. With the election, half of that gift is Sam's, and half of each of Sam's gifts is Pat's.
 
 When a married couple elects to split gifts, every gift either spouse makes to a third party during the year is treated as made half by each, and each spouse applies his or her own annual exclusion for each donee. Pat's half of the gifts is \$30,000 to the daughter, \$5,000 to the nephew, and \$25,000 to the niece. After a \$19,000 exclusion for each, her taxable gifts are \$11,000 for the daughter and \$6,000 for the niece, \$17,000 in all; the nephew's \$5,000 is fully excluded. Sam reports the same \$17,000. Without the election, Sam would have \$41,000 of taxable gifts and Pat \$31,000, \$72,000 in all, compared with \$34,000 with it.
+
+```drawing
+id: FIG-TCP-00307
+# Pat is treated as giving half of all three gifts
+text: A table. Daughter, Whole gift: $60,000; Pat's half: $30,000; Over $19,000: $11,000. Nephew, Whole gift: 10,000; Pat's half: 5,000; Over $19,000: 0. Niece, Whole gift: 50,000; Pat's half: 25,000; Over $19,000: 6,000. Taxable, Over $19,000: $17,000.
+table Gift to | Whole gift | Pat's half | Over $19,000
+- Daughter | $60,000 | $30,000 | $11,000
+- Nephew | 10,000 | 5,000 | 0
+- Niece | 50,000 | 25,000 | 6,000
+- (total) Taxable | | | $17,000
+[phone]
+table Gift to | Pat's half | Taxable
+- Daughter | $30,000 | $11,000
+- Nephew | 5,000 | 0
+- Niece | 25,000 | 6,000
+- (total) Taxable | | $17,000
+```
 
 </MultipleChoice>
 
@@ -153,6 +238,18 @@ In 2026, Lee, who is not married, pays \$50,000 directly to a hospital for surge
 
 Tuition paid directly to an educational institution and medical expenses paid directly to a provider are not gifts, whoever the student or patient is, and contributions to a political organization are not subject to gift tax. That leaves only the \$30,000 Lee gave Jordan: because it went to Jordan rather than to the doctors, it is an ordinary gift, even though Jordan had spent the money on medical bills. Jordan's \$19,000 annual exclusion leaves \$11,000 of taxable gifts. Had Lee paid the doctors directly, he would have made no taxable gift at all.
 
+```drawing
+id: FIG-TCP-00308
+# Who gets the money decides what is a gift
+text: A table. Surgery, $50,000, Paid to: The hospital; Taxable gift: None. Tuition, $28,000, Paid to: The school; Taxable gift: None. Contribution, $20,000, Paid to: Political organization; Taxable gift: None. Doctor bills, $30,000, Paid to: Jordan; Taxable gift: $11,000. $30,000 less the $19,000 exclusion is $11,000.
+table Payment | Paid to | Taxable gift
+- Surgery, $50,000 | The hospital | None
+- Tuition, $28,000 | The school | None
+- Contribution, $20,000 | Political organization | None
+- Doctor bills, $30,000 | __Jordan__ | $11,000
+small $30,000 less the $19,000 exclusion is $11,000.
+```
+
 </MultipleChoice>
 
 ## Marital Deduction {/* #marital-deduction */}
@@ -173,6 +270,16 @@ In 2026, Sam transfers \$2,000,000 of stock to an irrevocable trust that must pa
   > This treats the election as taking the property out of the transfer tax system. The marital deduction only postpones the tax, and the election is what makes the property taxable in Pat's estate.
 
 A life income interest is a terminable interest: it ends at Pat's death, and the property then passes to the children, so on its own it gets no marital deduction. The QTIP election changes that. The whole \$2,000,000 is treated as passing to Pat and qualifies for the unlimited marital deduction, so Sam makes no taxable gift in 2026, of the income interest or of the remainder. In exchange, the property is taxed in Pat's estate: her gross estate includes the trust property at its \$2,600,000 value at her death, even though she never controlled where it went. The election postpones the transfer tax until Pat's death; it does not remove it.
+
+```drawing
+id: FIG-TCP-00309
+# The election moves the tax from 2026 to 2029
+text: A timeline. 2026: Sam's gift: $0 taxable. 2029: Pat dies: $2,600,000 in Pat's estate. A period: The trust pays Pat its income.
+timeline 0..3
+- 0 w=520 2026: Sam's gift ;; $0 taxable
+- 3 w=520 2029: Pat dies ;; $2,600,000 in Pat's estate
+- span green 0..3 The trust pays Pat its income
+```
 
 </MultipleChoice>
 
@@ -195,6 +302,18 @@ Pat's first husband died in 2020, when the basic exclusion amount was \$11,580,0
 
 The DSUE amount is the part of a deceased spouse's basic exclusion amount that the spouse's taxable estate and adjusted taxable gifts did not use, and only the DSUE amount of the most recently deceased spouse counts. The first husband left \$11,580,000 - \$3,580,000 = \$8,000,000, but Riley died after him, so Riley's \$15,000,000 - \$12,000,000 = \$3,000,000 is the amount Pat adds. Her exclusion is her own \$15,000,000 plus \$3,000,000, or \$18,000,000. Her \$25,000,000 of gifts exceeds it by \$7,000,000, and because her cumulative gifts are far above \$1,000,000, the excess is taxed at 40%: \$2,800,000.
 
+```drawing
+id: FIG-TCP-00310
+# Only the last husband's unused exclusion counts
+text: A table. Died in, First husband: 2020; Riley: 2026. Exclusion, First husband: $11,580,000; Riley: $15,000,000. Used, First husband: 3,580,000; Riley: 12,000,000. Left over, First husband: $8,000,000; Riley: $3,000,000. With $3,000,000, Pat has $18,000,000. The $7,000,000 above it is taxed at 40%.
+table | First husband | Riley
+- Died in | 2020 | 2026
+- Exclusion | $11,580,000 | $15,000,000
+- Used | 3,580,000 | 12,000,000
+- (total) Left over | $8,000,000 | __$3,000,000__
+small With $3,000,000, Pat has $18,000,000. The $7,000,000 above it is taxed at 40%.
+```
+
 </MultipleChoice>
 
 ## Taxable Gifts {/* #taxable-gifts */}
@@ -215,6 +334,21 @@ In 2026, Lee gives \$300,000 of cash to his wife, Kim, a U.S. citizen, stock wor
   > This takes both deductions on the full gifts, before the annual exclusions. The exclusions come off first, and the deductions apply to what is left.
 
 Taxable gifts are figured in a set order: total gifts at FMV, less the annual exclusions, less the marital deduction, less the charitable deduction. Every donee, a spouse and a charity included, gets a \$19,000 exclusion, so the deductions cover only what the exclusions leave: a marital deduction of \$300,000 - \$19,000 = \$281,000 and a charitable deduction of \$100,000 - \$19,000 = \$81,000. Taxable gifts are \$440,000 - \$57,000 - \$281,000 - \$81,000 = \$21,000, the son's \$40,000 less his exclusion. The stock's \$30,000 basis plays no part, because the gift is valued at FMV.
+
+```drawing
+id: FIG-TCP-00311
+# The exclusion comes first, and the deduction takes the rest
+text: A table. Kim, Gift: $300,000; Exclusion: $19,000; Deduction: $281,000. The charity, Gift: 100,000; Exclusion: 19,000; Deduction: 81,000. The son, Gift: 40,000; Exclusion: 19,000; Deduction: None.
+table Gift to | Gift | Exclusion | Deduction
+- Kim | $300,000 | $19,000 | __$281,000__
+- The charity | 100,000 | 19,000 | __81,000__
+- The son | 40,000 | 19,000 | None
+[phone]
+table | Kim | Charity
+- Gift | $300,000 | $100,000
+- Exclusion | 19,000 | 19,000
+- (total) Deduction | __$281,000__ | __$81,000__
+```
 
 </MultipleChoice>
 
@@ -237,6 +371,16 @@ Morgan made \$15,500,000 of taxable gifts in 2026, her first taxable gifts, when
 
 Gift tax is figured on cumulative gifts: the tentative tax on all taxable gifts, less the tentative tax on earlier years' gifts, less the unified credit not already used. The tentative tax on \$17,000,000 is \$345,800 + 40% × \$16,000,000 = \$6,745,800, and on the earlier \$15,500,000 it is \$345,800 + 40% × \$14,500,000 = \$6,145,800, so the 2027 gifts add \$600,000. The 2027 credit is \$6,137,800, and Morgan used \$5,945,800 against her 2026 gifts, leaving \$192,000. Gift tax due is \$600,000 - \$192,000 = \$408,000. The shortcut agrees: 40% of the \$1,520,000 by which cumulative gifts exceed \$15,480,000 is \$608,000, less the \$200,000 paid for 2026.
 
+```drawing
+id: FIG-TCP-00312
+# The tax paid for 2026 comes off the total
+text: A bar. Tax on all the gifts so far: $608,000: $200,000 (paid for 2026) and $408,000 (owed for 2027). The total is 40% of the $1,520,000 over the 2027 exclusion of $15,480,000.
+stack max=608000 Tax on all the gifts so far: $608,000
+- gray 200000 $200,000 ;; Paid for 2026
+- green 408000 $408,000 ;; Owed for 2027
+small The total is 40% of the $1,520,000 over the 2027 exclusion of $15,480,000.
+```
+
 </MultipleChoice>
 
 ## Giving Property With a Loss {/* #giving-property-with-a-loss */}
@@ -258,6 +402,18 @@ In 2026, Kim's father gives her stock that he bought for \$80,000 and that is wo
 
 When gifted property is worth less than the donor's basis at the time of the gift, the donee has two bases: the donor's basis for figuring gain and the lower FMV at the date of the gift for figuring loss. Kim sells for \$110,000, above both, so she uses the \$80,000 gain basis and recognizes \$110,000 - \$80,000 = \$30,000 of gain. The gift tax does not raise her basis, because only gift tax attributable to net appreciation (FMV less the donor's basis) is added, and the stock had none. The father's \$30,000 decline before the gift is never deductible; had he sold the stock and given Kim the cash, he could have deducted it.
 
+```drawing
+id: FIG-TCP-00313
+# Above both bases, the father's cost measures the gain
+text: A timeline. $50,000: Value at the gift. $80,000: Father's basis. $110,000: Kim's price. A period: Lost for good. A period: $30,000 of gain.
+timeline 40..120
+- 50 w=420 $50,000 ;; Value at the gift
+- 80 w=420 $80,000 ;; Father's basis
+- 110 w=420 $110,000 ;; Kim's price
+- span gray 50..80 Lost for good
+- span green 80..110 $30,000 of gain
+```
+
 </MultipleChoice>
 
 ## Gifts of Minority Interests in a Family Business {/* #gifts-of-minority-interests-in-a-family-business */}
@@ -278,5 +434,24 @@ In 2026, Alex, who owns all of Grizzly Holdings LLC, worth \$6,000,000, gives a 
   > This ignores the election to split gifts. With it, half of the \$900,000 gift is treated as made by Morgan.
 
 A gift of a business interest is valued at what a willing buyer would pay a willing seller for the interest actually given. A 20% interest cannot control the LLC and has no ready market, so it is worth its \$1,200,000 pro rata share (20% × \$6,000,000) less the 25% discount: \$900,000. That Alex keeps 80% does not change the value of the interest he gives. With gift splitting, Alex and Morgan are each treated as giving \$450,000, and each applies a \$19,000 exclusion, so each reports a \$431,000 taxable gift, \$862,000 in all, compared with \$1,162,000 without the discount. Any growth in the 20% interest after the gift also stays out of Alex's estate.
+
+```drawing
+id: FIG-TCP-00314
+# From a fifth of the LLC to Alex's taxable gift
+text: A running total: 20% of the LLC, $1,200,000; 25% discount, minus $300,000; Morgan's half, minus $450,000; Alex's exclusion, minus $19,000; Alex's taxable gift, $431,000.
+bridge h=360 $
+- (start) 20% of // the LLC | 1200000
+- 25% // discount | -300000
+- Morgan's // half | -450000
+- Alex's // exclusion | -19000
+- (total) Alex's // taxable gift | 431000
+[phone]
+table | Amount
+- 20% of the LLC | $1,200,000
+- 25% discount | (300,000)
+- Morgan's half | (450,000)
+- Alex's exclusion | (19,000)
+- (total) Alex's taxable gift | $431,000
+```
 
 </MultipleChoice>

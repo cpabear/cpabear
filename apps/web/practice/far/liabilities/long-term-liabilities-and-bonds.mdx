@@ -41,6 +41,27 @@ Dr. Cash[a] 159,708
     Cr. Notes payable[l] 159,708
 ```
 
+```drawing
+id: FIG-FAR-00588
+# The later a payment, the less it is worth today
+text: Columns. Year 1: $37,037. Year 2: $34,294. Year 3: $31,753. Year 4: $29,401. Year 5: $27,223. What each $40,000 is worth at 8%. Together they are worth $159,708.
+columns h=340 $
+- Year 1 | 37037
+- Year 2 | 34294
+- Year 3 | 31753
+- Year 4 | 29401
+- Year 5 | 27223
+small What each $40,000 is worth at 8%. Together they are worth $159,708.
+[phone]
+table $40,000 due in | Worth today
+- Year 1 | $37,037
+- Year 2 | 34,294
+- Year 3 | 31,753
+- Year 4 | 29,401
+- Year 5 | 27,223
+- (total) The note | $159,708
+```
+
 </MultipleChoice>
 
 ## Noninterest-Bearing Notes {/* #noninterest-bearing-notes */}
@@ -66,6 +87,26 @@ A noninterest-bearing note is recorded at its present value, and the difference 
 Dec 31, Year 2
 Dr. Interest expense[x] 13,717
     Cr. Discount on notes payable[cl] 13,717
+```
+
+```drawing
+id: FIG-FAR-00589
+# Year 2's interest is charged on Year 1's too
+text: A running total: Borrowed, $158,766; interest, Year 1, plus $12,701; owed at the start of Year 2, $171,467; interest, Year 2, plus $13,717; owed at the end of Year 2, $185,184.
+bridge h=360 min=140000 $
+- (start) Borrowed | 158766
+- Interest, // Year 1 | +12701
+- (total) Owed at the // start of Year 2 | 171467
+- Interest, // Year 2 | +13717
+- (total) Owed at the // end of Year 2 | 185184
+small The columns start at $140,000.
+[phone]
+table | Amount
+- Borrowed | $158,766
+- Interest, Year 1 | 12,701
+- (total) Owed at the start of Year 2 | $171,467
+- Interest, Year 2 | 13,717
+- (total) Owed at the end of Year 2 | $185,184
 ```
 
 </MultipleChoice>
@@ -104,6 +145,16 @@ Dr. Discount on bonds payable[cl] 80,521
     Cr. Bonds payable[l] 600,000
 ```
 
+```drawing
+id: FIG-FAR-00590
+# What the price falls short of face is the discount
+text: A bar. The $600,000 face amount: $277,916 (the face amount, worth today), $241,563 (ten coupons, worth today) and $80,521 (discount).
+stack max=600000 The $600,000 face amount
+- gray 277916 $277,916 ;; The face amount, worth today
+- dark 241563 $241,563 ;; Ten coupons, worth today
+- green 80521 $80,521 ;; Discount
+```
+
 </MultipleChoice>
 
 ## Carrying Value and Issue Costs {/* #carrying-value-and-issue-costs */}
@@ -130,6 +181,17 @@ Jan 1, Year 1
 Dr. Cash[a] 975,000
 Dr. Debt issue costs[cl] 25,000
     Cr. Bonds payable[l] 1,000,000
+```
+
+```drawing
+id: FIG-FAR-00591
+# The fees shrink the loan, but not the payments
+text: A table. Starting carrying amount, Without the fees: $1,000,000; With the fees: $975,000. Principal to repay, Without the fees: $1,000,000; With the fees: $1,000,000. Yearly interest paid, Without the fees: The coupon; With the fees: The coupon. Effective rate, Without the fees: The coupon rate; With the fees: Higher.
+table | Without the fees | With the fees
+- Starting carrying amount | $1,000,000 | $975,000
+- Principal to repay | $1,000,000 | $1,000,000
+- Yearly interest paid | The coupon | The coupon
+- (total) Effective rate | The coupon rate | __Higher__
 ```
 
 </MultipleChoice>
@@ -160,6 +222,24 @@ Under the effective interest method, interest expense is the carrying amount at 
 
 The bonds are carried at amortized cost, using the 8% rate at issuance, so the rise in the market rate to 9% does not change their carrying amount.
 
+```drawing
+id: FIG-FAR-00592
+# The premium comes off a little faster each year
+text: A running total: Issued at, $539,927; Year 1, minus $6,806; Year 2, minus $7,350; December 31, Year 2, $525,771.
+bridge h=360 min=500000 $
+- (start) Issued at | 539927
+- Year 1 | -6806
+- Year 2 | -7350
+- (total) December 31, // Year 2 | 525771
+small The columns start at $500,000, the face amount.
+[phone]
+table | Amount
+- Issued at | $539,927
+- Year 1 | (6,806)
+- Year 2 | (7,350)
+- (total) December 31, Year 2 | $525,771
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01221">
@@ -176,6 +256,19 @@ Bear Co. issued bonds at a premium and amortizes the premium by the effective in
   > This is the pattern under the straight-line method, which spreads the premium evenly. The effective interest method applies a constant rate to a carrying amount that changes every period.
 
 The effective interest method applies a constant rate, the market rate at issuance, to the carrying amount at the start of each period. A premium bond's carrying amount starts above face and falls toward it as the premium is amortized. A falling carrying amount times a constant rate gives a falling interest expense. Cash interest, the face amount times the coupon rate, never changes, so the premium amortized each period, cash interest less interest expense, grows. For a discount bond, interest expense rises instead, but the amortization grows too.
+
+```drawing
+id: FIG-FAR-00593
+# The same coupon every time, split differently
+text: Two bars of the same length, the cash interest in an early period and in a late one. In the early period, most of it is interest expense and a small part is premium amortized. In the late period, interest expense is smaller and the premium amortized is larger.
+stack max=100 Cash interest in an early period
+- gray 82 Interest expense
+- green 18 Premium amortized
+stack max=100 Cash interest in a late period
+- gray 70 Interest expense
+- green 30 Premium amortized
+small Not to scale.
+```
 
 </MultipleChoice>
 
@@ -208,6 +301,18 @@ Dr. Discount on bonds payable[cl] 190,476
 
 The \$40 exercise price matters only when the warrants are exercised.
 
+```drawing
+id: FIG-FAR-00594
+# The warrants take a share of a price set for both
+text: Bars to compare. Worth apart: $2,100,000: $1,900,000 (bonds) and $200,000 (warrants). Received together: $2,000,000: $1,809,524 (bonds) and $190,476 (warrants).
+stack max=2100000 Worth apart: $2,100,000
+- gray 1900000 $1,900,000 ;; Bonds
+- green 200000 $200,000 ;; Warrants
+stack max=2100000 Received together: $2,000,000
+- gray 1809524 $1,809,524 ;; Bonds
+- green 190476 $190,476 ;; Warrants
+```
+
 </MultipleChoice>
 
 ## Bonds Issued Between Interest Dates {/* #bonds-issued-between-interest-dates */}
@@ -234,6 +339,19 @@ Jun 30, Year 1
 Dr. Interest payable[l] 16,000
 Dr. Interest expense[x] 8,000
     Cr. Cash[a] 24,000
+```
+
+```drawing
+id: FIG-FAR-00595
+# The first four months were the buyers' to pay
+text: A timeline. January 1: Bonds are dated. May 1: Bonds are sold. June 30: Pays $24,000. December 31: Pays $24,000. A period: $16,000 from buyers. A period: Eight months of expense: $32,000.
+timeline 0..12
+- 0 January 1 ;; Bonds are dated
+- 4 w=220 May 1 ;; Bonds are sold
+- 6 w=220 June 30 ;; Pays $24,000
+- 12 December 31 ;; Pays $24,000
+- span gray 0..4 $16,000 from buyers
+- span green 4..12 Eight months of expense: $32,000
 ```
 
 </MultipleChoice>
@@ -264,6 +382,17 @@ Dr. Premium on bonds payable[l] 2,333
     Cr. Interest payable[l] 18,000
 ```
 
+```drawing
+id: FIG-FAR-00596
+# The payable and the expense use different numbers
+text: A table. Amount, Interest payable: $900,000 face; Interest expense: $940,000 carrying. Yearly rate, Interest payable: 6% stated; Interest expense: 5% market. Since September 1, Interest payable: 4 months; Interest expense: 4 months. At December 31, Interest payable: $18,000; Interest expense: $15,667.
+table | Interest payable | Interest expense
+- Amount | $900,000 face | $940,000 carrying
+- Yearly rate | 6% stated | 5% market
+- Since September 1 | 4 months | 4 months
+- (total) At December 31 | __$18,000__ | $15,667
+```
+
 </MultipleChoice>
 
 ## Debt Covenants {/* #debt-covenants */}
@@ -284,6 +413,17 @@ Polar Co.'s loan agreement requires a current ratio of at least 1.5 and defines 
   > Current assets of \$780,000 divided by current liabilities of \$400,000 (\$600,000 less the \$200,000 current portion of long-term debt) is 1.95.
 
 Covenant compliance is measured with the definitions in the debt agreement, which may differ from the usual ones. Current assets are \$150,000 + \$250,000 + \$340,000 + \$40,000 = \$780,000. Under the agreement, current liabilities exclude the current portion of long-term debt: \$600,000 - \$200,000 = \$400,000. The ratio is \$780,000 ÷ \$400,000 = 1.95, above the required 1.5, so Polar meets the covenant. Under the usual definition the ratio would be 1.30, and Polar would wrongly appear to be in technical default. Total equity does not enter the calculation.
+
+```drawing
+id: FIG-FAR-00597
+# The agreement leaves $200,000 of debt out of the ratio
+text: Bars to compare. Current assets: $780,000. Current liabilities, as the agreement counts them: $400,000 (counted: a ratio of 1.95) and $200,000 (left out).
+stack max=780000 Current assets
+- gray 780000 $780,000
+stack max=780000 Current liabilities, as the agreement counts them
+- green 400000 $400,000 ;; Counted: a ratio of __1.95__
+- (hatch) 200000 $200,000 ;; Left out
+```
 
 </MultipleChoice>
 
@@ -315,6 +455,18 @@ Dr. Loss on disposal of equipment[lo] 80,000
     Cr. Gain on restructuring[g] 205,000
 ```
 
+```drawing
+id: FIG-FAR-00598
+# Fair value splits the deal into a loss and a gain
+text: Bars to compare. The equipment's carrying amount: $400,000: $320,000 (fair value) and $80,000 (loss on disposal). The debt it settles: $525,000: $320,000 (fair value) and $205,000 (gain on restructuring).
+stack max=525000 The equipment's carrying amount: $400,000
+- gray 320000 $320,000 ;; Fair value
+- dark 80000 $80,000 ;; Loss on disposal
+stack max=525000 The debt it settles: $525,000
+- gray 320000 $320,000 ;; Fair value
+- green 205000 $205,000 ;; Gain on restructuring
+```
+
 </MultipleChoice>
 
 ## Modification of Terms {/* #modification-of-terms */}
@@ -336,6 +488,18 @@ At December 31, Year 2, Bear Co., which is in financial difficulty, owes its ban
 
 In a troubled debt restructuring by modification of terms, the debtor compares the total undiscounted future cash payments under the new terms with the carrying amount of the debt, including accrued interest. Bear's carrying amount is \$1,000,000 + \$80,000 = \$1,080,000. The new terms call for \$950,000 of principal plus three years of interest at \$47,500 (\$950,000 × 5%), or \$142,500, for a total of \$1,092,500. Because the future payments exceed the carrying amount, Bear recognizes no gain. It keeps the debt at \$1,080,000 and computes a new effective rate, the rate that equates the \$1,092,500 of payments with \$1,080,000, which it applies over the rest of the term. The market rate and the present value factors are not used.
 
+```drawing
+id: FIG-FAR-00599
+# Bear will pay more than it owes, so there is no gain
+text: Bars to compare. On the books: $1,080,000: $1,000,000 (note) and $80,000 (interest). Payments under the new terms: $1,092,500: $950,000 (new principal) and $142,500 (interest).
+stack max=1092500 On the books: $1,080,000
+- gray 1000000 $1,000,000 ;; Note
+- dark 80000 $80,000 ;; Interest
+stack max=1092500 Payments under the new terms: $1,092,500
+- gray 950000 $950,000 ;; New principal
+- green 142500 $142,500 ;; Interest
+```
+
 </MultipleChoice>
 
 ## Modification or Extinguishment {/* #modification-or-extinguishment */}
@@ -356,6 +520,19 @@ On January 1, Year 3, Polar Co., which is not in financial difficulty, pays its 
   > This expenses both costs. Only the third-party costs are expensed in a modification; the fee paid to the lender adjusts interest expense over the remaining term.
 
 Because Polar is not in financial difficulty, the change is not a troubled debt restructuring, and the 10% test decides between modification and extinguishment. The present values differ by 6%, less than 10%, so the terms are not substantially different and the change is a modification. In a modification, fees paid to the lender are amortized as an adjustment of interest expense over the remaining term, and costs paid to third parties are expensed as incurred. Polar expenses the \$8,000 of attorneys' costs and spreads the \$20,000 fee over the four remaining years through a new effective rate. Had the change been an extinguishment, the fee would have entered the gain or loss, and the attorneys' costs would have been issue costs of the new debt.
+
+```drawing
+id: FIG-FAR-00600
+# Under 10%, the two costs part ways
+text: A table. $20,000 to the lender, Modification, under 10%: Spread over four years; Extinguishment, 10% or more: In the gain or loss. $8,000 to attorneys, Modification, under 10%: Expensed now; Extinguishment, 10% or more: A cost of the new debt.
+table | Modification, // under 10% | Extinguishment, // 10% or more
+- $20,000 to the lender | Spread over four years | In the gain or loss
+- $8,000 to attorneys | __Expensed now__ | A cost of the new debt
+[phone]
+table Change in terms | Under 10% | 10% or more
+- $20,000 to the lender | Spread over four years | In the gain or loss
+- $8,000 to attorneys | __Expensed now__ | A cost of the new debt
+```
 
 </MultipleChoice>
 
@@ -394,6 +571,23 @@ Dr. Interest payable[l] 12,500
     Cr. Gain on extinguishment[g] 7,900
 ```
 
+```drawing
+id: FIG-FAR-00601
+# Part of the cash buys bonds, and part pays interest
+text: A table. For the bonds, Paid: $510,000; On the books: $517,900; Gain: $7,900. For three months' interest, Paid: 12,500; On the books: 12,500; Gain: 0. Total, Paid: $522,500; On the books: $530,400; Gain: $7,900. The bonds were $520,000, less $2,100 of premium amortized since December 31.
+table | Paid | On the books | Gain
+- For the bonds | $510,000 | $517,900 | __$7,900__
+- For three months' interest | 12,500 | 12,500 | 0
+- (total) Total | $522,500 | $530,400 | $7,900
+small The bonds were $520,000, less $2,100 of premium amortized since December 31.
+[phone]
+table | Paid | On the books
+- Bonds | $510,000 | $517,900
+- Interest | 12,500 | 12,500
+- (total) Total | $522,500 | $530,400
+small The $7,900 gain is all on the bonds.
+```
+
 </MultipleChoice>
 
 ## Convertible Bonds and Induced Conversions {/* #convertible-bonds-and-induced-conversions */}
@@ -419,6 +613,16 @@ For most convertible debt, the issuer records the entire proceeds as a single li
 Jan 1, Year 1
 Dr. Cash[a] 1,000,000
     Cr. Bonds payable[l] 1,000,000
+```
+
+```drawing
+id: FIG-FAR-00602
+# A conversion feature is usually left inside the debt
+text: Questions in order. Must it be separated as a derivative? If yes: Recorded apart. Did the bonds sell at a substantial premium? If yes: Part goes to equity. At the end: All $1,000,000 is debt.
+fork
+- Must it be separated as a derivative? | Yes > Recorded apart
+- Did the bonds sell at a substantial premium? | Yes > Part goes to equity
+- (end) All $1,000,000 is debt
 ```
 
 </MultipleChoice>

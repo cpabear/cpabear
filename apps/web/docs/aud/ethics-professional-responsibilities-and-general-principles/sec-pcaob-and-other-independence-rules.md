@@ -80,6 +80,16 @@ Honeycomb & Hollow LLP, whose partners are AICPA members, audits Bear City under
 
 Independence rules stack rather than replace each other. The AICPA Code applies to AICPA members in all engagements, and an audit performed under Government Auditing Standards adds the GAO's independence requirements. Because the firm must satisfy both, the stricter requirement governs in practice. The SEC and PCAOB rules apply only to auditors of issuers (and of SEC-registered broker-dealers), and a city is not an issuer.
 
+```drawing
+id: FIG-AUD-00443
+# The city's audit has two sets of rules, not one
+text: A table. AICPA Code: Yes, the partners are members. GAGAS: Yes, the federal awards call for it. SEC and PCAOB: No, a city is not an issuer.
+table Rules | Do they apply to this audit?
+- AICPA Code | __Yes__, the partners are members
+- GAGAS | __Yes__, the federal awards call for it
+- SEC and PCAOB | No, a city is not an issuer
+```
+
 </MultipleChoice>
 
 ---
@@ -188,6 +198,17 @@ The lead audit engagement partner for Kodiak Partners, an issuer, practices from
 
 The SEC's investment rules apply to the firm and to covered persons in the firm: the audit engagement team, the chain of command, other partners and managerial employees who provide ten or more hours of nonaudit services to the client, and other partners in the office where the lead audit engagement partner primarily practices. A covered person and his or her immediate family may hold no direct investment in the audit client. Of the four people, only the Chicago partner falls in one of the groups.
 
+```drawing
+id: FIG-AUD-00444
+# Only one of the four is both a partner and in Chicago
+text: A table. Chicago partner, In Chicago?: Yes; A partner?: Yes. Chicago senior associate, In Chicago?: Yes; A partner?: No. Denver partner, In Chicago?: No; A partner?: Yes. Denver tax manager, 6 hours, In Chicago?: No; A partner?: No.
+table | In Chicago? | A partner?
+- Chicago partner | __Yes__ | __Yes__
+- Chicago senior associate | Yes | No
+- Denver partner | No | Yes
+- Denver tax manager, 6 hours | No | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00056">
@@ -204,6 +225,18 @@ Honeycomb & Hollow LLP audits Grizzly Industries, an issuer. Under the SEC's rul
   > A parent is a close family member, but designing products gives him no influence over the accounting records or the financial statements.
 
 The firm is not independent if a close family member of a covered person holds an accounting role or a financial reporting oversight role at the audit client. Close family members are a person's spouse, spousal equivalent, parent, dependent, nondependent child, and sibling. An accounting role is one with more than minimal influence over the accounting records, and a financial reporting oversight role is one with influence over the financial statements. Only the manager's sister meets both tests.
+
+```drawing
+id: FIG-AUD-00445
+# Both answers have to be yes
+text: A table. Cousin, the CFO, Close family?: No; Key job?: Yes. Sister, assistant controller, Close family?: Yes; Key job?: Yes. Son, sales manager, Close family?: Yes; Key job?: No. Father, product designer, Close family?: Yes; Key job?: No. A key job is an accounting or financial oversight role.
+table Who works at Grizzly | Close family? | Key job?
+- Cousin, the CFO | No | Yes
+- Sister, assistant controller | __Yes__ | __Yes__
+- Son, sales manager | Yes | No
+- Father, product designer | Yes | No
+small A key job is an accounting or financial oversight role.
+```
 
 </MultipleChoice>
 
@@ -242,6 +275,16 @@ Polar Inc. is an issuer. Its audit committee is willing to preapprove any servic
 
 SOX Section 201 and the SEC's rules prohibit nine categories of nonaudit services for issuer audit clients, including financial information systems design and implementation, appraisal or valuation services, and internal audit outsourcing. No safeguard cures them, and audit committee approval cannot permit them. Tax compliance is not on the list, so the auditor may prepare the company's tax returns once the audit committee preapproves the service after the written disclosures and independence discussion that PCAOB ethics and independence rules require.
 
+```drawing
+id: FIG-AUD-00446
+# The committee can approve only what is not on the list
+text: Questions in order. Is the service on the prohibited list? (The system, the valuation, internal audit). If yes: No approval can permit it. Has the audit committee preapproved it? If no: Not yet. At the end: Prepare the tax returns.
+fork
+- Is the service on the prohibited list? ;; The system, the valuation, internal audit | Yes > No approval can permit it
+- Has the audit committee preapproved it? | No > Not yet
+- (end) Prepare the tax returns
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00058">
@@ -258,6 +301,16 @@ Bear Co. is an issuer. Its audit committee preapproved tax compliance services f
   > The SEC's rule is a prohibition, not a disclosure requirement. Telling the audit committee about the bonus does not restore independence.
 
 Tax compliance is not a prohibited service, and Bear's audit committee preapproved it, so the service itself is allowed. A separate SEC rule keeps audit partners from pushing nonaudit services: the firm is not independent if any audit partner earns or receives compensation based on selling services other than audit, review, or attest services to the audit client. Neither preapproval nor disclosure cures it.
+
+```drawing
+id: FIG-AUD-00447
+# The service passes, and the partner's pay does not
+text: A table. Is the service permitted?: Yes, tax compliance. Did the committee preapprove it?: Yes. Is partners' pay free of such sales?: No, a bonus.
+table What the rules ask | Bear's audit
+- Is the service permitted? | Yes, tax compliance
+- Did the committee preapprove it? | Yes
+- Is partners' pay free of such sales? | __=yellow No, a bonus__
+```
 
 </MultipleChoice>
 
@@ -301,6 +354,16 @@ A CPA firm audits Bear Co., a nonissuer, and Polar Inc., an issuer. Each asks it
 
 For Bear, the AICPA Code asks who decides. A pension valuation follows established actuarial methods and ordinarily does not involve a significant degree of subjectivity, so it is allowed, even when the liability is material, if Bear oversees the work and takes responsibility for it. For Polar, the SEC's rules ask first whether the service is on the list of prohibited services. Actuarial services are, because the auditor would audit its own estimate, so Polar's oversight and its audit committee's approval make no difference.
 
+```drawing
+id: FIG-AUD-00448
+# The same valuation meets two different questions
+text: A table. First question, Bear, a nonissuer: Who decides?; Polar, an issuer: Is it on the list? Answer, Bear, a nonissuer: Bear does; Polar, an issuer: Yes, actuarial work. May the firm do it?, Bear, a nonissuer: Yes; Polar, an issuer: No.
+table | Bear, a nonissuer | Polar, an issuer
+- First question | Who decides? | Is it on the list?
+- Answer | Bear does | Yes, actuarial work
+- (total) May the firm do it? | Yes | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02140">
@@ -317,6 +380,17 @@ A CPA firm audits Panda Industries, a nonissuer, and Kodiak Corp., an issuer. Ea
   > Both sets of rules allow the firm to interview the client's candidates and advise on their competence, if the client asks.
 
 The AICPA Code allows many services to a nonissuer that oversees them, while the SEC prohibits the listed ones for an issuer whatever its oversight. Printing payroll checks and setting up a vendor's accounting software pass the first test and fail the second. A search for a CFO fails both. Interviewing candidates whom the client is considering for a financial position, and advising on their competence, is allowed under both, because the client finds the candidates and chooses among them.
+
+```drawing
+id: FIG-AUD-00449
+# Only one of the four passes both sets of rules
+text: A table. Print payroll checks, Panda, nonissuer: Yes; Kodiak, issuer: No. Set up accounting software, Panda, nonissuer: Yes; Kodiak, issuer: No. Search for a CFO, Panda, nonissuer: No; Kodiak, issuer: No. Interview candidates, Panda, nonissuer: Yes; Kodiak, issuer: Yes.
+table | Panda, nonissuer | Kodiak, issuer
+- Print payroll checks | Yes | No
+- Set up accounting software | Yes | No
+- Search for a CFO | No | No
+- Interview candidates | __Yes__ | __Yes__
+```
 
 </MultipleChoice>
 
@@ -350,6 +424,17 @@ The audit committee of Grizzly Inc., an issuer, would approve any service that t
 
 Bookkeeping, financial information systems, valuations, actuarial services, and internal audit outsourcing are each prohibited for an issuer unless it is reasonable to conclude that the results will not be subject to audit procedures during the audit of the client's statements. The firm starts from the presumption that they will be. A study that divides a building's cost for depreciation on the tax return overcomes it. Results that are recorded in the statements do not, and neither does an amount that merely looks small.
 
+```drawing
+id: FIG-AUD-00450
+# Only one result never reaches the statements
+text: A table. Building cost study: The tax return only. Subsidiary's books: The statements. Value of the brand: The statements. Pension cost: The statements.
+table Result of the work | Where it goes
+- Building cost study | __The tax return only__
+- Subsidiary's books | The statements
+- Value of the brand | The statements
+- Pension cost | The statements
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02142">
@@ -366,6 +451,15 @@ The controller of Kodiak Corp., an issuer, leaves suddenly. Kodiak asks its audi
   > No one from the firm may act as a director, officer, or employee of an issuer audit client, even temporarily.
 
 The SEC's rules prohibit management functions: no one from the firm may act as a director, officer, or employee of the audit client, even temporarily. The threat is that the firm acts as management, so it makes no difference whether the audit would test the results. For a nonissuer, the AICPA may allow a short loan of staff in an emergency, but not to fill a position such as controller. Kodiak has to find its acting controller somewhere else.
+
+```drawing
+id: FIG-AUD-00451
+# No loan is short enough for a controller's chair
+text: A table. Short loan of staff in an emergency, Nonissuer: May be allowed; Issuer: No. Acting controller, even for two weeks, Nonissuer: No; Issuer: No.
+table | Nonissuer | Issuer
+- Short loan of staff in an emergency | May be allowed | No
+- Acting controller, even for two weeks | No | __No__
+```
 
 </MultipleChoice>
 
@@ -421,6 +515,20 @@ Panda Industries, a private company with a calendar year, first files with the S
 
 For a company that files with the SEC for the first time, the audit and professional engagement period leaves out periods that ended before the first day of the last fiscal year before the filing. Panda files in May, Year 5, so its last fiscal year is Year 4, and the SEC's rules cover the auditor from January 1, Year 4. The relief for Years 2 and 3 depends on one condition: the auditor complied fully with the rules that applied then, such as the AICPA's. Panda's auditor did.
 
+```drawing
+id: FIG-AUD-00452
+# The SEC's rules look back to the start of Year 4
+text: A timeline. Panda first files in May, Year 5. For Years 2 and 3, the AICPA rules are enough. From the start of Year 4, the auditor must meet the SEC rules too.
+timeline 2..6 pad=0
+- year gray 2..3 Year 2
+- year gray 3..4 Year 3
+- year gray 4..5 Year 4
+- year gray 5..6 Year 5
+- 5.37 w=300 May ;; First filing
+- span gray 2..4 AICPA rules are enough
+- span green 4..6 __SEC rules too__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02144">
@@ -437,6 +545,15 @@ Polar Inc., a private company, goes public. Its first filing with the SEC has au
   > This starts the count when Polar goes public. The staff counts the earlier years too, although Polar was private then.
 
 A lead partner on an issuer's audit may serve five years in a row and must then stay off for five. When a private company goes public, the SEC's staff counts the years whose audited statements are in the first filing. The partner led the audits of Years 1, 2, and 3, so 5 - 3 = 2 years are left, Years 4 and 5. The one-year look-back that limits the other independence rules gives no relief here.
+
+```drawing
+id: FIG-AUD-00453
+# The private years use up three of the five
+text: A bar. Five years in a row: Years 1 to 3 (in the first filing) and 2 years left (years 4 and 5).
+stack max=5 Five years in a row
+- gray 3 Years 1 to 3 ;; In the first filing
+- green 2 __2 years left__ ;; Years 4 and 5
+```
 
 </MultipleChoice>
 
@@ -495,6 +612,16 @@ The London member of an audit firm's network designs an accounting system for a 
 
 The SEC defines both sides of the audit relationship broadly. The accounting firm includes its associated entities, such as the other member firms of its network. The audit client includes its affiliates, such as the companies that it controls. The design of a financial information system is a prohibited service, so when the London firm provides it to Grizzly's subsidiary, the auditor is not independent of Grizzly, whether or not the audit team knew.
 
+```drawing
+id: FIG-AUD-00454
+# To the SEC, there are only two parties here
+text: A table. The London firm, in the network: The audit firm. The subsidiary, controlled by Grizzly: The audit client. The system design: A prohibited service.
+table Who | Counts as part of
+- The London firm, in the network | The audit firm
+- The subsidiary, controlled by Grizzly | The audit client
+- (total) The system design | __A prohibited service__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02146">
@@ -511,6 +638,17 @@ A CPA firm audits only the consolidated statements of Polar Inc., a nonissuer th
   > The Code extends the independence rules to the client's affiliates, but it makes an exception for some of them.
 
 The AICPA Code's independence rules extend to the affiliates of a financial statement audit client. For certain affiliates, such as the client's parent or a sister company, the firm may still provide an otherwise prohibited service, if it is reasonable to conclude that the results will not be subject to the audit's procedures and any other threats are at an acceptable level. The exception does not reach a subsidiary, because the audit covers its numbers. That leaves Ursa, the parent, and Cub, the sister company.
+
+```drawing
+id: FIG-AUD-00455
+# The audit covers Bruin's numbers, but not Ursa's or Cub's
+text: Ursa Holdings: Parent: allowed: Polar Inc.: The audit client; Bruin Foods: Subsidiary: in the audit; Cub Supply: Sister company: allowed.
+tree
+- __Ursa Holdings__ ;; Parent: allowed
+  - Polar Inc. ;; The audit client
+    - Bruin Foods ;; Subsidiary: in the audit
+  - __Cub Supply__ ;; Sister company: allowed
+```
 
 </MultipleChoice>
 
@@ -569,6 +707,21 @@ Grizzly Industries, an issuer, paid its auditor \$2,200,000 for the audit, \$660
   > Preapproval is the rule, but the de minimis exception covers services not recognized as nonaudit services at the start that meet the 5% limit and are promptly approved before the audit is completed.
 
 The audit committee must preapprove every audit and permitted nonaudit service. A narrow de minimis exception covers nonaudit services that were not recognized as nonaudit services when the engagement began, if their total is no more than 5% of the fees the client paid the auditor for the year and they are promptly brought to the committee and approved before the audit is completed. Total fees are \$2,200,000 + \$660,000 + \$140,000 = \$3,000,000, and 5% of that is \$150,000, so the \$140,000 of advisory projects qualifies.
+
+```drawing
+id: FIG-AUD-00456
+# The limit is 5% of all the fees
+text: Columns. 5% of the audit fee: $110,000. The projects: $140,000. 5% of all fees: $150,000.
+columns h=300 $
+- gray 5% of the audit fee | 110000
+- green The projects | 140000
+- gray 5% of all fees | 150000
+[phone]
+table | Amount
+- 5% of the $2,200,000 audit fee | $110,000
+- The projects | 140,000
+- 5% of all $3,000,000 | __150,000__
+```
 
 </MultipleChoice>
 
@@ -675,6 +828,18 @@ Two partners must rotate off the audit of Kodiak Partners, an issuer: the lead e
 
 The SEC's rotation rules pair 5 and 5 for the lead engagement partner and the engagement quality review (concurring) partner, and 7 and 2 for other audit partners with significant responsibility for the engagement. Rotation limits the familiarity threat that long association creates. The AICPA Code has no rotation requirement for nonissuer audits.
 
+```drawing
+id: FIG-AUD-00457
+# The lead partner stays away for longer
+text: Bars to compare. Lead partner: 5 years on and 5 years off. Other audit partner: 7 years on and 2 years off.
+stack max=10 Lead partner
+- gray 5 5 years on
+- green 5 __5 years off__
+stack max=10 Other audit partner
+- gray 7 7 years on
+- green 2 __2 years off__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00062">
@@ -691,6 +856,16 @@ A partner of Honeycomb & Hollow LLP has served as lead engagement partner on the
   > For an issuer, rotation is not optional: the SEC requires it. A firm's own policies on long association add to that rule; they cannot replace it.
 
 To limit the familiarity threat, the SEC requires the lead engagement partner and the engagement quality review partner on an issuer audit to rotate off after five consecutive years and stay off for five, and other audit partners with significant responsibility to rotate off after seven years for a two-year time-out. The AICPA has no mandatory rotation for nonissuer audits, although a firm's system of quality management must address the familiarity threat that long association creates. The partner rotates off Kodiak's audit but may stay on Panda's.
+
+```drawing
+id: FIG-AUD-00458
+# The same five years count at only one client
+text: A table. Years as lead partner, Kodiak, an issuer: Five; Panda, a nonissuer: Five. Longest time allowed, Kodiak, an issuer: Five; Panda, a nonissuer: No limit. Coming year, Kodiak, an issuer: Must be off; Panda, a nonissuer: May stay.
+table | Kodiak, an issuer | Panda, a nonissuer
+- Years as lead partner | Five | Five
+- Longest time allowed | Five | No limit
+- (total) Coming year | __Must be off__ | May stay
+```
 
 </MultipleChoice>
 
@@ -747,6 +922,17 @@ Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. This year four people 
 
 When a member of the audit engagement team joins an issuer audit client in a financial reporting oversight role, such as CFO or controller, the firm is not independent unless the person did not participate in the audit during the one-year period before audit procedures began for the period that includes the hiring date. People who provided 10 or fewer hours of audit, review, or attest services in that period are excluded, but the lead partner and the concurring partner are not. Only the concurring partner's hire impairs independence.
 
+```drawing
+id: FIG-AUD-00459
+# Six hours are enough when they are a partner's
+text: Questions in order. Does the job oversee the reporting? (Not the plant manager's). If no: No effect. On the last year's audit? (Not the manager). If no: No effect. Over 10 hours, or a lead or concurring partner? (Not the staff auditor). If no: No effect. At the end: The firm is not independent.
+fork
+- Does the job oversee the reporting? ;; Not the plant manager's | No > No effect
+- On the last year's audit? ;; Not the manager | No > No effect
+- Over 10 hours, or a lead or concurring partner? ;; Not the staff auditor | No > No effect
+- (end) The firm is not independent
+```
+
 </MultipleChoice>
 
 ---
@@ -790,6 +976,17 @@ Grizzly Industries is an issuer, and its audit committee would preapprove any se
 
 Tax services are not among the services SOX prohibits, so the auditor of an issuer may provide them with audit committee preapproval, within the PCAOB's limits: no confidential or aggressive tax position transactions, and no tax services to people in financial reporting oversight roles or their immediate family, except people who are in such a role only because they serve on the board. The PCAOB's and SEC's bans on contingent fees from audit clients also apply, so a research credit fee based on the tax saved impairs independence. Of the four services, only the director's personal return is allowed.
 
+```drawing
+id: FIG-AUD-00460
+# Three of the tax services break a limit
+text: A table. Return of the controller's spouse: Immediate family. Return of a director: None, board only. Listed transaction: Aggressive. Research credit: Fee depends on the result.
+table Tax service | Problem
+- Return of the controller's spouse | Immediate family
+- Return of a director | __None, board only__
+- Listed transaction | Aggressive
+- Research credit | Fee depends on the result
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00065">
@@ -806,6 +1003,17 @@ The auditor of Grizzly Industries, an issuer, initially recommended a transactio
   > Preapproval is needed for every tax service, but it cannot cure a prohibited aggressive tax transaction. If the transaction were an aggressive tax position transaction, planning it would impair independence whatever the committee approved.
 
 PCAOB ethics and independence rules make a firm not independent if it markets, plans, or opines in favor of the tax treatment of a confidential transaction or an aggressive tax position transaction. An aggressive tax position transaction is a listed transaction, or a transaction the firm initially recommended that has a significant purpose of tax avoidance, unless the proposed tax treatment is at least more likely than not to be allowed. Grizzly's transaction is neither listed nor confidential, and its treatment meets the more-likely-than-not threshold, so with audit committee preapproval after the required written disclosures and independence discussion, the firm may plan it.
+
+```drawing
+id: FIG-AUD-00461
+# Who had the idea matters less than how strong it is
+text: Questions in order. Is the transaction confidential? If yes: Not independent. Is it a listed transaction? If yes: Not independent. Is the treatment more likely than not to be allowed? If no: Not independent. At the end: May plan it, once preapproved.
+fork
+- Is the transaction confidential? | Yes > Not independent
+- Is it a listed transaction? | Yes > Not independent
+- Is the treatment more likely than not to be allowed? | No > Not independent
+- (end) May plan it, once preapproved
+```
 
 </MultipleChoice>
 
@@ -853,6 +1061,18 @@ Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. On April 1, Kodiak hir
   > Discussions about scope and fee do not make an engagement in process. The letter was signed after the hire, so the exception does not apply.
 
 PCAOB ethics and independence rules bar tax services to a person in a financial reporting oversight role at an issuer audit client, such as a controller. A person hired or promoted into that role is an exception only if the tax services are provided under an engagement in process before the hire (an executed engagement letter and substantive work begun) and are completed on or before 180 days after it. Counting from April 1, the 180 days end September 28, so only the engagement begun in March and completed in July qualifies.
+
+```drawing
+id: FIG-AUD-00462
+# The work must begin before the hire and end in 180 days
+text: A timeline around April 1, the date of the hire, and September 28, 180 days later. The engagement begun in March and completed in July starts before the hire and ends in time. One begun in May and completed in August starts too late, and one begun in March and completed in November ends too late.
+timeline -25..232 pad=0
+- 0 w=300 April 1 ;; Hired
+- 180 w=300 September 28 ;; Day 180
+- span green -17..105 March to July: __allowed__
+- span gray row=2 45..135 May to August: late start
+- span gray row=3 -17..228 March to November: late end
+```
 
 </MultipleChoice>
 
@@ -934,6 +1154,17 @@ Bear City's auditor, who audits the city under Government Auditing Standards, is
 
 GAGAS uses a conceptual framework for independence and adds specific requirements for nonaudit services. Before agreeing to provide one, the auditor must determine that the audited entity's management will assume all management responsibilities and has designated an individual with suitable skill, knowledge, or experience to oversee the service, and must document that determination. If management lacks suitable skills, knowledge, and experience, no safeguard can cure the threat. Because preparing financial statements in their entirety from the trial balance is a significant threat, the auditor also documents the threat and the safeguards that reduce it.
 
+```drawing
+id: FIG-AUD-00463
+# Without the right city official, no safeguard helps
+text: Questions in order. Will the city take on all management duties? If no: Decline the service. Does a suitable official oversee it? If no: No safeguard is enough. Do safeguards reduce the threats? If no: Decline the service. At the end: Prepare the statements.
+fork
+- Will the city take on all management duties? | No > Decline the service
+- Does a suitable official oversee it? | No > No safeguard is enough
+- Do safeguards reduce the threats? | No > Decline the service
+- (end) Prepare the statements
+```
+
 </MultipleChoice>
 
 ### Threats Under GAGAS {/* #threats-under-gagas */}
@@ -970,6 +1201,16 @@ Bear City's internal audit division reports to the city's director of finance, w
 
 GAGAS sorts threats into seven categories: self-interest, self-review, bias, familiarity, undue influence, management participation, and structural. A structural threat is the threat that an audit organization's placement within a government entity, together with the structure of the entity being audited, will affect its ability to perform work and report results objectively. Placement within the reporting line of the area under audit, and administrative direction from the audited entity's management, are GAGAS's examples.
 
+```drawing
+id: FIG-AUD-00464
+# The auditors answer to the director they would audit
+text: Director of finance: Internal audit: Work plan set by the director; Procurement: The process to be audited.
+tree
+- Director of finance
+  - Internal audit ;; Work plan set by the director
+  - __Procurement__ ;; The process to be audited
+```
+
 </MultipleChoice>
 
 ---
@@ -1005,6 +1246,18 @@ In January, Year 3, Honeycomb & Hollow LLP is engaged to audit the Year 2 financ
 
 The DOL's independence rules for ERISA plan audits are stricter than the AICPA Code: they apply during the engagement, at the opinion date, and during the period covered by the financial statements; they reach every partner in the firm, wherever the partner works, and their immediate family members, for ties to the plan or its sponsor; and they prohibit maintaining the plan's financial records. A member of the firm with a direct financial interest in the plan or the sponsor during any of those periods impairs independence. Other professional services to the sponsor, actuarial services, and a fully disassociated former employee are expressly allowed. The exception for a new auditor's prompt sale of sponsor stock does not help, because it covers only publicly traded securities, and a nonissuer's stock is not publicly traded.
 
+```drawing
+id: FIG-AUD-00465
+# The sale came halfway through the year audited
+text: A timeline of Years 2 and 3. The firm is engaged in January, Year 3, but must be independent for all of Year 2, the year audited, too. The partner owned stock of the plan sponsor from the start of Year 2 until June.
+timeline 2..3.6 pad=0
+- year gray 2..3 Year 2: audited
+- year gray 3..3.6 Year 3: engaged
+- 2.45 w=300 June ;; Partner sells
+- span gray row=2 2..2.45 __=yellow Owns stock__
+- span green 2..3.6 The firm must be independent
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00070">
@@ -1021,6 +1274,16 @@ A firm maintains the accounting records of Panda Industries, a nonissuer, and of
   > This applies the DOL's prohibition to Panda's own audit. Under the AICPA Code, bookkeeping for a nonissuer attest client is acceptable when management oversees it and the Code's requirements are met.
 
 Under the AICPA Code, a firm may provide bookkeeping services to a nonissuer attest client if management assumes responsibility, oversees the service through a person with suitable skill, knowledge, and experience, and the Code's other requirements for nonattest services are met. The DOL's rules for ERISA plan audits are stricter: an accountant who maintains the plan's financial records is not independent of the plan, whatever the oversight. The firm may audit Panda but not the plan.
+
+```drawing
+id: FIG-AUD-00466
+# Keeping the books is fine for one audit only
+text: A table. Rules, Audit of Panda: AICPA Code; Audit of the plan: Department of Labor. Keeping the books, Audit of Panda: Yes, with oversight; Audit of the plan: Never. Independent?, Audit of Panda: Yes; Audit of the plan: No.
+table | Audit of Panda | Audit of the plan
+- Rules | AICPA Code | Department of Labor
+- Keeping the books | Yes, with oversight | Never
+- (total) Independent? | Yes | __No__
+```
 
 </MultipleChoice>
 
@@ -1088,6 +1351,15 @@ A CPA firm's Chicago office audits the Cub Entertainment 401(k) plan, which is s
 
 Under the DOL's rules, members of the firm are all partners and shareholder employees, wherever they work, and the professional employees who participate in the audit or are located in an office of the firm that participates in a significant portion of it. A member's direct financial interest in the plan or the plan sponsor during the period covered by the financial statements impairs independence. The Chicago office performs the audit, so the Chicago senior associate is a member; the Denver staff are not.
 
+```drawing
+id: FIG-AUD-00467
+# Where they work decides, except for partners
+text: A table. Partners, Chicago, on the audit: Members; Denver, not on it: Members. Other professionals, Chicago, on the audit: Members; Denver, not on it: Not members.
+table | Chicago, on the audit | Denver, not on it
+- Partners | Members | Members
+- Other professionals | __Members__ | Not members
+```
+
 </MultipleChoice>
 
 ### A New Auditor and Publicly Traded Sponsor Stock {/* #a-new-auditor-and-publicly-traded-sponsor-stock */}
@@ -1131,6 +1403,18 @@ A CPA firm is engaged for its first audit of Kodiak Corp.'s 401(k) plan, for Yea
   > The look-back to the period covered by the financial statements is the general rule, but the DOL makes an exception for a new auditor whose people sell publicly traded sponsor stock in time.
 
 The DOL's independence rules apply during the engagement, at the opinion date, and during the period covered by the financial statements, and they reach every partner of the firm. For a firm that did not audit the plan's immediately preceding year, though, holdings of the sponsor's publicly traded securities during the period covered do not impair independence if they are disposed of before the earlier of signing the initial engagement letter and beginning any audit, review, or attest procedures, including planning.
+
+```drawing
+id: FIG-AUD-00468
+# The time to sell ends before the first work
+text: A timeline. First of the two: Letter signed, or planning begins. Fieldwork. Report date. A period: Sell in time. A period: Too late.
+timeline 0..10 pad=40
+- 3.6 w=480 __First of the two__ ;; Letter signed, or planning begins
+- 6.8 w=260 Fieldwork
+- 9.8 w=260 Report date
+- span green 0..3.6 Sell in time
+- span gray 3.6..9.8 Too late
+```
 
 </MultipleChoice>
 
@@ -1185,6 +1469,16 @@ Honeycomb & Hollow LLP audits Kodiak Partners, an issuer. Kodiak proposes an arr
 
 The SEC's rule lists specific relationships and services that impair independence, but the list is not exhaustive. For anything else, the general standard applies: the auditor is not independent if it is not, or a reasonable investor with knowledge of all relevant facts and circumstances would conclude that it is not, capable of exercising objective and impartial judgment on all issues in the engagement. The four principles (no mutual or conflicting interest, no auditing one's own work, no acting as management or an employee, and no advocacy) guide that judgment.
 
+```drawing
+id: FIG-AUD-00469
+# What the rule does not list still has to pass a test
+text: Questions in order. Does a specific provision cover it? If yes: Apply that provision. Would an informed investor doubt the auditor's objectivity? If yes: Not independent. At the end: Independent.
+fork
+- Does a specific provision cover it? | Yes > Apply that provision
+- Would an informed investor doubt the auditor's objectivity? | Yes > Not independent
+- (end) Independent
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00074">
@@ -1201,6 +1495,16 @@ Honeycomb & Hollow LLP is about to accept an initial engagement to audit Kodiak 
   > The firm, not the client's management, is responsible for its independence, and the communication runs from the firm to the audit committee.
 
 SOX puts the audit committee in charge of the auditor relationship, and PCAOB ethics and independence rules make independence part of that dialogue. Before accepting an initial engagement, and at least annually afterward, the firm describes in writing all relationships between the firm or its affiliates and the company or people in financial reporting oversight roles there that may reasonably be thought to bear on independence, discusses their potential effects with the audit committee, and documents the discussion. The annual communication also affirms in writing that the firm is independent.
+
+```drawing
+id: FIG-AUD-00470
+# The talk comes before the first audit, and then every year
+text: A table. Describe relationships in writing, Before the first audit: Yes; Each year: Yes. Discuss them, and document it, Before the first audit: Yes; Each year: Yes. Affirm independence in writing, Before the first audit: No; Each year: Yes.
+table | Before the first audit | Each year
+- Describe relationships in writing | __Yes__ | Yes
+- Discuss them, and document it | __Yes__ | Yes
+- Affirm independence in writing | No | Yes
+```
 
 </MultipleChoice>
 
@@ -1219,6 +1523,17 @@ Polar Inc., an issuer, hires as its CFO a newly retired tax partner from its lea
 
 This question combines covered persons with the employment cooling-off period. Partners in the lead partner's office are covered persons for the SEC's investment rules, but the one-year cooling-off period for a former firm member who takes a financial reporting oversight role at an issuer applies only to people who were members of the audit engagement team during the year before audit procedures began. Any former partner in such a role must also have no influence over the firm, no capital balance, and no financial arrangement other than fixed payments, such as from a fully funded retirement plan. The retired tax partner meets those conditions and never served on the audit, so the firm remains independent.
 
+```drawing
+id: FIG-AUD-00471
+# No wait applies, and no ties are left
+text: A table. On the audit team in the past year: Never on it. Influence over the firm: None. Money left in the firm: None. Payments that can change: None, they are fixed.
+table What could impair independence | The new CFO
+- On the audit team in the past year | Never on it
+- Influence over the firm | None
+- Money left in the firm | None
+- Payments that can change | None, they are fixed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00076">
@@ -1235,6 +1550,22 @@ Kodiak Partners' audit committee is considering whether to preapprove tax compli
   > Management oversight of a nonaudit service is what GAGAS requires before an auditor provides one. PCAOB preapproval rules concern the firm's communication with the audit committee.
 
 This question combines the audit committee's preapproval role with the PCAOB's tax rules. Tax services are permitted for an issuer audit client within the PCAOB's limits, but the audit committee must preapprove them, and PCAOB ethics and independence rules govern what comes first: the firm describes in writing the scope of the service and its fee structure, discusses with the audit committee the potential effects of the service on the firm's independence, and documents the substance of that discussion. For nonaudit services related to internal control over financial reporting, PCAOB rules require a written description of the scope (without a fee structure requirement) along with the same independence discussion and documentation.
+
+```drawing
+id: FIG-AUD-00472
+# What the firm does before the committee approves
+text: A table. Scope in writing, Tax services: Yes; Internal control services: Yes. Fees in writing, Tax services: Yes; Internal control services: No. Discuss the effects, and document it, Tax services: Yes; Internal control services: Yes.
+table | Tax services | Internal control services
+- Scope in writing | Yes | Yes
+- Fees in writing | __Yes__ | No
+- Discuss the effects, and document it | Yes | Yes
+[phone]
+table | Tax | Controls
+- Scope in writing | Yes | Yes
+- Fees in writing | __Yes__ | No
+- Discuss the effects, and document it | Yes | Yes
+small Controls are internal control services.
+```
 
 </MultipleChoice>
 
@@ -1253,6 +1584,16 @@ Honeycomb & Hollow LLP is auditing Bear City's affordable housing program under 
 
 GAGAS sorts threats into seven categories. Five match the AICPA Code's: self-interest, self-review, familiarity, undue influence, and management participation. GAGAS replaces the Code's adverse interest and advocacy threats with bias and structural threats. A team member whose political, ideological, or social convictions about the program under audit are strong enough to affect objectivity creates a bias threat, which the auditor evaluates and, if it is significant, addresses, for example by removing the senior from the engagement.
 
+```drawing
+id: FIG-AUD-00473
+# GAGAS replaces two of the AICPA's seven threats
+text: A table. Adverse interest: Bias. Advocacy: Structural. The other five are the same in both.
+table In the AICPA Code | In GAGAS
+- Adverse interest | __Bias__
+- Advocacy | Structural
+small The other five are the same in both.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00078">
@@ -1269,5 +1610,15 @@ A firm's Chicago office audits Grizzly Industries, an issuer, and its 401(k) pla
   > This treats every partner as a covered person under the SEC's rules. Only partners in the lead partner's office, along with the team, the chain of command, and people providing ten or more hours of nonaudit services, are covered.
 
 This question combines the SEC's covered persons with the DOL's definition of a member of the firm. The SEC's investment rules apply to the firm and its covered persons: the audit engagement team, the chain of command, others who provide ten or more hours of nonaudit services to the client, and partners in the lead partner's office. The Denver partner is none of these. The DOL's rules apply to every partner and shareholder employee of the firm, wherever they work, and reach the plan sponsor. Because the firm is a continuing auditor, the exception for a new auditor does not apply.
+
+```drawing
+id: FIG-AUD-00474
+# The Denver partner counts under one set of rules
+text: A table. Partners in Chicago, SEC, for Grizzly: Count; DOL, for the plan: Count. Partners in Denver, SEC, for Grizzly: Do not count; DOL, for the plan: Count. Independent?, SEC, for Grizzly: Yes; DOL, for the plan: No.
+table | SEC, for Grizzly | DOL, for the plan
+- Partners in Chicago | Count | Count
+- Partners in Denver | Do not count | __Count__
+- (total) Independent? | Yes | No
+```
 
 </MultipleChoice>

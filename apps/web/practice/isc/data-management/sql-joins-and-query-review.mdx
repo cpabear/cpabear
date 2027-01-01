@@ -53,6 +53,51 @@ Which rows does the query return?
 
 For each count, the join takes the ProductID to Products and looks for the same number there. Count 1 (product 20) finds the stove, and count 2 (product 10) finds the tent. Count 3 (product 40) finds nothing, so a plain `JOIN` leaves it out, along with its 30 units. The lantern has no count, so it does not appear either. An auditor should compare the result with the Counts table, which holds three rows, and then ask what product 40 is.
 
+```drawing
+id: FIG-ISC-00306
+# Product 40 finds nothing, so its 30 units drop out
+text: Counts on the left and products on the right. A line leads from the count of product 20, 45 units, to the stove, and another from the count of product 10, 12 units, to the tent. The count of product 40, 30 units, has no line, and neither does product 30, the lantern, so both are left out.
+svg h=256 w=1500
+<text class="ax" x="16" y="34">Counts</text>
+<text class="ax" x="756" y="34">Products</text>
+<path class="gr" d="M0 58H480" />
+<path class="gr" d="M740 58H1100" />
+<path d="M494 96C610 96 610 160 726 160" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M494 160C610 160 610 96 726 96" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="16" y="109">Product 20</text>
+<text x="464" y="109" text-anchor="end">45 units</text>
+<text x="16" y="173">Product 10</text>
+<text x="464" y="173" text-anchor="end">12 units</text>
+<text class="ax" x="16" y="237">Product 40</text>
+<text class="ax" x="464" y="237" text-anchor="end">30 units</text>
+<text x="756" y="109">10</text>
+<text x="860" y="109">Tent</text>
+<text x="756" y="173">20</text>
+<text x="860" y="173">Stove</text>
+<text class="ax" x="756" y="237">30</text>
+<text class="ax" x="860" y="237">Lantern</text>
+[phone]
+svg h=256 w=760
+<text class="ax" x="16" y="34">Counts</text>
+<text class="ax" x="516" y="34">Products</text>
+<path class="gr" d="M0 58H390" />
+<path class="gr" d="M500 58H760" />
+<path d="M404 96C445 96 445 160 486 160" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M404 160C445 160 445 96 486 96" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="16" y="109">Product 20</text>
+<text x="374" y="109" text-anchor="end">45 units</text>
+<text x="16" y="173">Product 10</text>
+<text x="374" y="173" text-anchor="end">12 units</text>
+<text class="ax" x="16" y="237">Product 40</text>
+<text class="ax" x="374" y="237" text-anchor="end">30 units</text>
+<text x="516" y="109">10</text>
+<text x="580" y="109">Tent</text>
+<text x="516" y="173">20</text>
+<text x="580" y="173">Stove</text>
+<text class="ax" x="516" y="237">30</text>
+<text class="ax" x="580" y="237">Lantern</text>
+```
+
 </MultipleChoice>
 
 ## Inner Joins {/* #inner-joins */}
@@ -103,6 +148,24 @@ What total does the query return?
 
 Each inner join keeps only the rows that find a match. The join to Customers drops invoice 5007, because customer 199 does not exist, and the join to SalesReps drops invoice 5006, because Kodiak Partners' RepID is NULL, and a comparison with NULL is unknown, never true. The result is \$131,500 - \$4,000 - \$7,000 = \$120,500, and the query reports no warning. Cal Ward, who has no customers, and Sun Bear Sporting, which has no invoices, change nothing. Reconciling the \$120,500 to the \$131,500 in Invoices exposes the \$11,000 gap, and both missing invoices are worth a look: one has no customer, and the other has no rep to answer for it.
 
+```drawing
+id: FIG-ISC-00307
+# Each join drops one more invoice
+text: A running total: All eight invoices, $131,500; 5007: no customer, minus $4,000; 5006: no rep, minus $7,000; the query's total, $120,500.
+bridge h=360 min=100000 $
+- (start) All eight // invoices | 131500
+- 5007: no // customer | -4000
+- 5006: no // rep | -7000
+- (total) The query's // total | 120500
+small The columns start at $100,000.
+[phone]
+table | Amount
+- All eight invoices | $131,500
+- 5007: no customer | (4,000)
+- 5006: no rep | (7,000)
+- (total) The query's total | $120,500
+```
+
 </MultipleChoice>
 
 ## Missing Join Conditions {/* #missing-join-conditions */}
@@ -131,6 +194,20 @@ What number does the query return?
   > This is 8 × 5 × 4, the product of all three tables, as if no condition applied. The condition on CustomerID still matches invoices to their customers; only Periods is left unconnected.
 
 Listing tables in `FROM` with commas pairs every row of each table with every row of the others, and the conditions in `WHERE` then keep the combinations that pass. The condition `i.CustomerID = c.CustomerID` connects Invoices and Customers and leaves the 7 invoices that have a customer, but nothing connects Periods, so each of those 7 rows appears once for every quarter: 7 × 4 = 28 rows. Every amount in the result would be counted four times. The fix is a condition that places each invoice in its own quarter, comparing InvoiceDate with the quarter's start and end dates. Reconciling the record count, 28 against 8 in Invoices, exposes the problem at once.
+
+```drawing
+id: FIG-ISC-00308
+# Every invoice shows up once for each quarter
+text: Bars to compare. The Invoices table: 8 rows: 7 (with a customer) and 1 (customer 199). The query's result: 28 rows: 7 (quarter 1), 7 (quarter 2), 7 (quarter 3) and 7 (quarter 4).
+stack max=28 The Invoices table: 8 rows
+- gray 7 7 ;; With a customer
+- (hatch) 1 1 ;; Customer 199
+stack max=28 The query's result: __28 rows__
+- green 7 7 ;; Quarter 1
+- green 7 7 ;; Quarter 2
+- green 7 7 ;; Quarter 3
+- green 7 7 ;; Quarter 4
+```
 
 </MultipleChoice>
 
@@ -169,6 +246,21 @@ WHERE c.CustomerID IS NULL | keeps the ones with no match
 ```
 
 Here `c.CustomerID IS NULL` returns invoice 5007 (customer 199) and nothing else. Testing CreditLimit would also pull in invoice 5009, because Sun Bear Sporting's limit is NULL on its own row, and the invoice's own CustomerID is not NULL at all. Invoice 5009 raises a credit question, billing a customer with no approved limit, but it is not an orphan.
+
+```drawing
+id: FIG-ISC-00309
+# Only one column tells the two invoices apart
+text: A table. i.CustomerID, On 5007, an orphan: 199; On 5009, no limit: Sun Bear's number. c.CreditLimit, On 5007, an orphan: NULL; On 5009, no limit: NULL. c.CustomerID, On 5007, an orphan: NULL; On 5009, no limit: Sun Bear's number.
+table Column tested | On 5007, an orphan | On 5009, no limit
+- `i.CustomerID` | 199 | Sun Bear's number
+- `c.CreditLimit` | `NULL` | `NULL`
+- `c.CustomerID` | __`NULL`__ | Sun Bear's number
+[phone]
+table Column | 5007 | 5009
+- `i.CustomerID` | 199 | Filled
+- `c.CreditLimit` | `NULL` | `NULL`
+- `c.CustomerID` | __`NULL`__ | Filled
+```
 
 </MultipleChoice>
 
@@ -216,6 +308,57 @@ What number does the query return?
 
 A full outer join keeps every row from both tables, matched where possible. Deposit D-21 pairs with receipt 801, and deposit D-22 pairs with receipts 802 and 803, so it appears twice, because a join pairs each row with every matching row in the other table. Receipt 804, for deposit D-23, has no bank deposit, and bank deposit D-24 has no receipt, so each adds a row with NULLs on the other side: 5 rows in all. Adding `WHERE r.DepositRef IS NULL OR d.DepositRef IS NULL` would list just the two reconciling items. A sum of the bank amounts over all five rows would count D-22's \$4,000 twice, so the receipts should be totaled by deposit before the two sides are compared.
 
+```drawing
+id: FIG-ISC-00310
+# Deposit D-22 pairs with two receipts, so it shows twice
+text: Receipts on the left and bank deposits on the right. A line joins receipt 801 to deposit D-21, and two lines join receipts 802 and 803 to deposit D-22. Receipt 804, for D-23, and bank deposit D-24 have no line. Three lines and two strays make 5 rows.
+svg h=320 w=1500
+<text class="ax" x="16" y="34">Receipts</text>
+<text class="ax" x="636" y="34">Bank deposits</text>
+<path class="gr" d="M0 58H360" />
+<path class="gr" d="M620 58H1060" />
+<path d="M374 96C490 96 490 96 606 96" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M374 160C490 160 490 160 606 160" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M374 224C490 224 490 160 606 160" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="16" y="109">801</text>
+<text x="344" y="109" text-anchor="end">D-21</text>
+<text x="16" y="173">802</text>
+<text x="344" y="173" text-anchor="end">D-22</text>
+<text x="16" y="237">803</text>
+<text x="344" y="237" text-anchor="end">D-22</text>
+<text x="16" y="301">804</text>
+<text x="344" y="301" text-anchor="end">D-23</text>
+<text x="636" y="109">D-21</text>
+<text x="1044" y="109" text-anchor="end">$4,000</text>
+<text x="636" y="173">D-22</text>
+<text x="1044" y="173" text-anchor="end">$4,000</text>
+<text x="636" y="237">D-24</text>
+<text x="1044" y="237" text-anchor="end">$2,200</text>
+[phone]
+svg h=320 w=760
+<text class="ax" x="16" y="34">Receipts</text>
+<text class="ax" x="436" y="34">Bank deposits</text>
+<path class="gr" d="M0 58H280" />
+<path class="gr" d="M420 58H760" />
+<path d="M294 96C350 96 350 96 406 96" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M294 160C350 160 350 160 406 160" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M294 224C350 224 350 160 406 160" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="16" y="109">801</text>
+<text x="264" y="109" text-anchor="end">D-21</text>
+<text x="16" y="173">802</text>
+<text x="264" y="173" text-anchor="end">D-22</text>
+<text x="16" y="237">803</text>
+<text x="264" y="237" text-anchor="end">D-22</text>
+<text x="16" y="301">804</text>
+<text x="264" y="301" text-anchor="end">D-23</text>
+<text x="436" y="109">D-21</text>
+<text x="744" y="109" text-anchor="end">$4,000</text>
+<text x="436" y="173">D-22</text>
+<text x="744" y="173" text-anchor="end">$4,000</text>
+<text x="436" y="237">D-24</text>
+<text x="744" y="237" text-anchor="end">$2,200</text>
+```
+
 </MultipleChoice>
 
 ## Subqueries {/* #subqueries */}
@@ -258,6 +401,19 @@ What total does the query return?
 
 The subquery returns the customers whose limit is at least \$40,000: Polar Inc. (101) and Grizzly Inc. (102). Sun Bear Sporting's NULL limit makes its comparison unknown, so it is not on the list, and the list holds no NULL. `NOT IN` then keeps every invoice whose customer is not 101 or 102: \$9,500 + \$6,000 + \$7,000 + \$4,000 = \$26,500. That is not the population the analyst meant. Not being on the high-limit list also takes in orphan invoice 5007, whose customer has no limit at all, and it would take in any invoice billed to Sun Bear Sporting. Writing the test as `IN (SELECT CustomerID FROM Customers WHERE CreditLimit < 40000)` returns the \$22,500 intended, and the orphan and the customer with no limit then need tests of their own.
 
+```drawing
+id: FIG-ISC-00311
+# Not high is not the same as low
+text: Bars to compare. The analyst meant $22,500: Panda's $15,500 and Kodiak's $7,000. The query returns $26,500: the same two and $4,000 for a customer who is not in the table.
+stack max=26500 What the analyst meant: $22,500
+- gray 15500 $15,500 ;; Panda
+- gray 7000 $7,000 ;; Kodiak
+stack max=26500 What the query returns: $26,500
+- gray 15500 $15,500 ;; Panda
+- gray 7000 $7,000 ;; Kodiak
+- green 4000 $4,000 ;; No such customer
+```
+
 </MultipleChoice>
 
 ## Subqueries That Return One Value {/* #subqueries-that-return-one-value */}
@@ -278,6 +434,17 @@ An auditor writes the query `SELECT InvoiceID FROM Invoices WHERE Amount > (subq
   > Three customers are in Illinois or New York, so this returns three limits. A comparison with `>` fails when the subquery returns more than one value.
 
 A subquery placed where a single value belongs must return exactly one value, and one that returns several rows makes a comparison such as `>` fail with an error. An aggregate with no `GROUP BY`, such as `(SELECT AVG(Amount) FROM Invoices)`, returns one value, and so does a condition on a primary key, which can select no more than one row. The conditions `Status = 'Open'` and `State IN ('IL', 'NY')` select several rows, and `GROUP BY` turns one aggregate into one per group. When the inner query returns a list, the test has to be one written for a list, such as `IN`.
+
+```drawing
+id: FIG-ISC-00312
+# A comparison with `>` takes one value
+text: A table. The limit of customer 102, Values: 1; Runs?: Yes. The amounts of open invoices, Values: 6; Runs?: No. An average for each customer, Values: 5; Runs?: No. The limits in Illinois and New York, Values: 3; Runs?: No.
+table The subquery asks for | Values | Runs?
+- The limit of customer 102 | __1__ | Yes
+- The amounts of open invoices | 6 | No
+- An average for each customer | 5 | No
+- The limits in Illinois and New York | 3 | No
+```
 
 </MultipleChoice>
 
@@ -328,6 +495,20 @@ What number does the query return?
 
 For each payment, the subquery looks for a row of ApprovedVendors with the same VendorID. It finds one for payments 81 and 83, so `NOT EXISTS` is false for them. For the payments to vendors 403 and 404 it finds none, and for payment 84 the comparison with a NULL VendorID is unknown on every row, so again it finds none. The NULL row in ApprovedVendors matches nothing and changes nothing. The count is 4: payments 82, 84, 85, and 86. `NOT IN` against the same list would have returned no rows, a test that looks clean. Payment 84, with no vendor recorded at all, deserves follow-up as much as the others.
 
+```drawing
+id: FIG-ISC-00313
+# A payment counts when no approved vendor matches it
+text: A table. 81, Vendor: 401; Match?: Yes; Counted: 0. 82, Vendor: 403; Match?: No; Counted: 1. 83, Vendor: 402; Match?: Yes; Counted: 0. 84, Vendor: NULL; Match?: No; Counted: 1. 85, Vendor: 404; Match?: No; Counted: 1. 86, Vendor: 403; Match?: No; Counted: 1. Total, Counted: 4.
+table Payment | Vendor | Match? | Counted
+- 81 | 401 | Yes | 0
+- 82 | 403 | No | 1
+- 83 | 402 | Yes | 0
+- 84 | `NULL` | __No__ | __1__
+- 85 | 404 | No | 1
+- 86 | 403 | No | 1
+- (total) Total | | | 4
+```
+
 </MultipleChoice>
 
 ## Stacking Results with UNION {/* #stacking-results-with-union */}
@@ -373,6 +554,17 @@ What is the total of the Amount column in the result?
   > This is the `UNION ALL` total. The payment IDs do not keep every row apart, because both divisions number from 1, so the two \$15,000 payments to vendor 302 are identical rows.
 
 `UNION` removes rows that repeat in every selected column. Adding PaymentID keeps North's two \$8,200 payments apart, because their IDs differ, but each division numbers its own payments, so North's payment 1 and South's payment 1, both \$15,000 to vendor 302, are the same row, and one of them disappears. The result has four rows totaling \$35,500, \$15,000 less than the five payments made. An identifier protects a `UNION` only when it is unique across both sources. For a population, use `UNION ALL`, or add a column that names the division, and reconcile the combined record count to the sum of the two sources' counts, 5.
+
+```drawing
+id: FIG-ISC-00314
+# Both divisions have a payment 1, and one of them goes
+text: Bars to compare. The five payments made: $50,500. What UNION keeps: $35,500 (four rows) and $15,000 (the other payment 1).
+stack max=50500 The five payments made
+- gray 50500 $50,500
+stack max=50500 What `UNION` keeps
+- green 35500 $35,500 ;; Four rows
+- (hatch) 15000 $15,000 ;; The other payment 1
+```
 
 </MultipleChoice>
 
@@ -425,6 +617,111 @@ InvoiceRef | the text to take from
 
 Two Illinois references pass, for \$5,000 + \$2,500 = \$7,500. INVIL-0043 was keyed without its first dash, so everything after INV shifts left by one place and positions 5 and 6 read L-. The query misses it without any warning, along with inv-il-0044, whose small letters fail the case-sensitive comparison. Both are Illinois sales, so the total is \$5,000 short. `UPPER` fixes the second problem but not the first. A function that reads fixed positions is only as reliable as the format of the data, so a reviewer should look for values that break the pattern: `LENGTH(InvoiceRef) <> 11`, for example, finds INVIL-0043.
 
+```drawing
+id: FIG-ISC-00315
+# One missing dash moves every letter to the left
+text: Four invoice references, one character to a box, with the fifth and sixth boxes marked. In INV-IL-0041 and INV-IL-0045, they read IL, so $5,000 and $2,500 are added. In INVIL-0043, which lacks a dash, they read L and a dash, and in inv-il-0044 a small il, so the query misses both.
+svg h=450 w=1500
+<text class="ax" x="396" y="34" text-anchor="middle">5 and 6</text>
+<rect x="0" y="62" width="72" height="72" fill="var(--track)" /><text class="ax" x="36" y="111" text-anchor="middle">I</text>
+<rect x="80" y="62" width="72" height="72" fill="var(--track)" /><text class="ax" x="116" y="111" text-anchor="middle">N</text>
+<rect x="160" y="62" width="72" height="72" fill="var(--track)" /><text class="ax" x="196" y="111" text-anchor="middle">V</text>
+<rect x="240" y="62" width="72" height="72" fill="var(--track)" /><text class="ax w" x="276" y="111" text-anchor="middle">-</text>
+<rect x="320" y="62" width="72" height="72" fill="var(--tint)" /><text x="356" y="111" text-anchor="middle" font-weight="500">I</text>
+<rect x="400" y="62" width="72" height="72" fill="var(--tint)" /><text x="436" y="111" text-anchor="middle" font-weight="500">L</text>
+<rect x="480" y="62" width="72" height="72" fill="var(--track)" /><text class="ax w" x="516" y="111" text-anchor="middle">-</text>
+<rect x="560" y="62" width="72" height="72" fill="var(--track)" /><text class="ax" x="596" y="111" text-anchor="middle">0</text>
+<rect x="640" y="62" width="72" height="72" fill="var(--track)" /><text class="ax" x="676" y="111" text-anchor="middle">0</text>
+<rect x="720" y="62" width="72" height="72" fill="var(--track)" /><text class="ax" x="756" y="111" text-anchor="middle">4</text>
+<rect x="800" y="62" width="72" height="72" fill="var(--track)" /><text class="ax" x="836" y="111" text-anchor="middle">1</text>
+<text x="910" y="111" font-weight="500">IL: $5,000</text>
+<rect x="0" y="162" width="72" height="72" fill="var(--track)" /><text class="ax" x="36" y="211" text-anchor="middle">I</text>
+<rect x="80" y="162" width="72" height="72" fill="var(--track)" /><text class="ax" x="116" y="211" text-anchor="middle">N</text>
+<rect x="160" y="162" width="72" height="72" fill="var(--track)" /><text class="ax" x="196" y="211" text-anchor="middle">V</text>
+<rect x="240" y="162" width="72" height="72" fill="var(--track)" /><text class="ax w" x="276" y="211" text-anchor="middle">-</text>
+<rect x="320" y="162" width="72" height="72" fill="var(--tint)" /><text x="356" y="211" text-anchor="middle" font-weight="500">I</text>
+<rect x="400" y="162" width="72" height="72" fill="var(--tint)" /><text x="436" y="211" text-anchor="middle" font-weight="500">L</text>
+<rect x="480" y="162" width="72" height="72" fill="var(--track)" /><text class="ax w" x="516" y="211" text-anchor="middle">-</text>
+<rect x="560" y="162" width="72" height="72" fill="var(--track)" /><text class="ax" x="596" y="211" text-anchor="middle">0</text>
+<rect x="640" y="162" width="72" height="72" fill="var(--track)" /><text class="ax" x="676" y="211" text-anchor="middle">0</text>
+<rect x="720" y="162" width="72" height="72" fill="var(--track)" /><text class="ax" x="756" y="211" text-anchor="middle">4</text>
+<rect x="800" y="162" width="72" height="72" fill="var(--track)" /><text class="ax" x="836" y="211" text-anchor="middle">5</text>
+<text x="910" y="211" font-weight="500">IL: $2,500</text>
+<rect x="0" y="262" width="72" height="72" fill="var(--track)" /><text class="ax" x="36" y="311" text-anchor="middle">I</text>
+<rect x="80" y="262" width="72" height="72" fill="var(--track)" /><text class="ax" x="116" y="311" text-anchor="middle">N</text>
+<rect x="160" y="262" width="72" height="72" fill="var(--track)" /><text class="ax" x="196" y="311" text-anchor="middle">V</text>
+<rect x="240" y="262" width="72" height="72" fill="var(--track)" /><text class="ax" x="276" y="311" text-anchor="middle">I</text>
+<rect x="320" y="262" width="72" height="72" fill="var(--tint)" /><text x="356" y="311" text-anchor="middle" font-weight="500">L</text>
+<rect x="400" y="262" width="72" height="72" fill="var(--tint)" /><text x="436" y="311" text-anchor="middle" font-weight="500">-</text>
+<rect x="480" y="262" width="72" height="72" fill="var(--track)" /><text class="ax" x="516" y="311" text-anchor="middle">0</text>
+<rect x="560" y="262" width="72" height="72" fill="var(--track)" /><text class="ax" x="596" y="311" text-anchor="middle">0</text>
+<rect x="640" y="262" width="72" height="72" fill="var(--track)" /><text class="ax" x="676" y="311" text-anchor="middle">4</text>
+<rect x="720" y="262" width="72" height="72" fill="var(--track)" /><text class="ax" x="756" y="311" text-anchor="middle">3</text>
+<text class="ax w" x="910" y="311">L-: missed</text>
+<rect x="0" y="362" width="72" height="72" fill="var(--track)" /><text class="ax" x="36" y="411" text-anchor="middle">i</text>
+<rect x="80" y="362" width="72" height="72" fill="var(--track)" /><text class="ax" x="116" y="411" text-anchor="middle">n</text>
+<rect x="160" y="362" width="72" height="72" fill="var(--track)" /><text class="ax" x="196" y="411" text-anchor="middle">v</text>
+<rect x="240" y="362" width="72" height="72" fill="var(--track)" /><text class="ax w" x="276" y="411" text-anchor="middle">-</text>
+<rect x="320" y="362" width="72" height="72" fill="var(--tint)" /><text x="356" y="411" text-anchor="middle" font-weight="500">i</text>
+<rect x="400" y="362" width="72" height="72" fill="var(--tint)" /><text x="436" y="411" text-anchor="middle" font-weight="500">l</text>
+<rect x="480" y="362" width="72" height="72" fill="var(--track)" /><text class="ax w" x="516" y="411" text-anchor="middle">-</text>
+<rect x="560" y="362" width="72" height="72" fill="var(--track)" /><text class="ax" x="596" y="411" text-anchor="middle">0</text>
+<rect x="640" y="362" width="72" height="72" fill="var(--track)" /><text class="ax" x="676" y="411" text-anchor="middle">0</text>
+<rect x="720" y="362" width="72" height="72" fill="var(--track)" /><text class="ax" x="756" y="411" text-anchor="middle">4</text>
+<rect x="800" y="362" width="72" height="72" fill="var(--track)" /><text class="ax" x="836" y="411" text-anchor="middle">4</text>
+<text class="ax" x="910" y="411">il: missed</text>
+[phone]
+svg h=410 w=760
+<text class="ax" x="238" y="34" text-anchor="middle">5 and 6</text>
+<rect x="0" y="62" width="44" height="72" fill="var(--track)" /><text class="ax" x="22" y="111" text-anchor="middle">I</text>
+<rect x="48" y="62" width="44" height="72" fill="var(--track)" /><text class="ax" x="70" y="111" text-anchor="middle">N</text>
+<rect x="96" y="62" width="44" height="72" fill="var(--track)" /><text class="ax" x="118" y="111" text-anchor="middle">V</text>
+<rect x="144" y="62" width="44" height="72" fill="var(--track)" /><text class="ax w" x="166" y="111" text-anchor="middle">-</text>
+<rect x="192" y="62" width="44" height="72" fill="var(--tint)" /><text x="214" y="111" text-anchor="middle" font-weight="500">I</text>
+<rect x="240" y="62" width="44" height="72" fill="var(--tint)" /><text x="262" y="111" text-anchor="middle" font-weight="500">L</text>
+<rect x="288" y="62" width="44" height="72" fill="var(--track)" /><text class="ax w" x="310" y="111" text-anchor="middle">-</text>
+<rect x="336" y="62" width="44" height="72" fill="var(--track)" /><text class="ax" x="358" y="111" text-anchor="middle">0</text>
+<rect x="384" y="62" width="44" height="72" fill="var(--track)" /><text class="ax" x="406" y="111" text-anchor="middle">0</text>
+<rect x="432" y="62" width="44" height="72" fill="var(--track)" /><text class="ax" x="454" y="111" text-anchor="middle">4</text>
+<rect x="480" y="62" width="44" height="72" fill="var(--track)" /><text class="ax" x="502" y="111" text-anchor="middle">1</text>
+<text x="542" y="111" font-weight="500">IL: $5,000</text>
+<rect x="0" y="152" width="44" height="72" fill="var(--track)" /><text class="ax" x="22" y="201" text-anchor="middle">I</text>
+<rect x="48" y="152" width="44" height="72" fill="var(--track)" /><text class="ax" x="70" y="201" text-anchor="middle">N</text>
+<rect x="96" y="152" width="44" height="72" fill="var(--track)" /><text class="ax" x="118" y="201" text-anchor="middle">V</text>
+<rect x="144" y="152" width="44" height="72" fill="var(--track)" /><text class="ax w" x="166" y="201" text-anchor="middle">-</text>
+<rect x="192" y="152" width="44" height="72" fill="var(--tint)" /><text x="214" y="201" text-anchor="middle" font-weight="500">I</text>
+<rect x="240" y="152" width="44" height="72" fill="var(--tint)" /><text x="262" y="201" text-anchor="middle" font-weight="500">L</text>
+<rect x="288" y="152" width="44" height="72" fill="var(--track)" /><text class="ax w" x="310" y="201" text-anchor="middle">-</text>
+<rect x="336" y="152" width="44" height="72" fill="var(--track)" /><text class="ax" x="358" y="201" text-anchor="middle">0</text>
+<rect x="384" y="152" width="44" height="72" fill="var(--track)" /><text class="ax" x="406" y="201" text-anchor="middle">0</text>
+<rect x="432" y="152" width="44" height="72" fill="var(--track)" /><text class="ax" x="454" y="201" text-anchor="middle">4</text>
+<rect x="480" y="152" width="44" height="72" fill="var(--track)" /><text class="ax" x="502" y="201" text-anchor="middle">5</text>
+<text x="542" y="201" font-weight="500">IL: $2,500</text>
+<rect x="0" y="242" width="44" height="72" fill="var(--track)" /><text class="ax" x="22" y="291" text-anchor="middle">I</text>
+<rect x="48" y="242" width="44" height="72" fill="var(--track)" /><text class="ax" x="70" y="291" text-anchor="middle">N</text>
+<rect x="96" y="242" width="44" height="72" fill="var(--track)" /><text class="ax" x="118" y="291" text-anchor="middle">V</text>
+<rect x="144" y="242" width="44" height="72" fill="var(--track)" /><text class="ax" x="166" y="291" text-anchor="middle">I</text>
+<rect x="192" y="242" width="44" height="72" fill="var(--tint)" /><text x="214" y="291" text-anchor="middle" font-weight="500">L</text>
+<rect x="240" y="242" width="44" height="72" fill="var(--tint)" /><text x="262" y="291" text-anchor="middle" font-weight="500">-</text>
+<rect x="288" y="242" width="44" height="72" fill="var(--track)" /><text class="ax" x="310" y="291" text-anchor="middle">0</text>
+<rect x="336" y="242" width="44" height="72" fill="var(--track)" /><text class="ax" x="358" y="291" text-anchor="middle">0</text>
+<rect x="384" y="242" width="44" height="72" fill="var(--track)" /><text class="ax" x="406" y="291" text-anchor="middle">4</text>
+<rect x="432" y="242" width="44" height="72" fill="var(--track)" /><text class="ax" x="454" y="291" text-anchor="middle">3</text>
+<text class="ax w" x="542" y="291">L-: missed</text>
+<rect x="0" y="332" width="44" height="72" fill="var(--track)" /><text class="ax" x="22" y="381" text-anchor="middle">i</text>
+<rect x="48" y="332" width="44" height="72" fill="var(--track)" /><text class="ax" x="70" y="381" text-anchor="middle">n</text>
+<rect x="96" y="332" width="44" height="72" fill="var(--track)" /><text class="ax" x="118" y="381" text-anchor="middle">v</text>
+<rect x="144" y="332" width="44" height="72" fill="var(--track)" /><text class="ax w" x="166" y="381" text-anchor="middle">-</text>
+<rect x="192" y="332" width="44" height="72" fill="var(--tint)" /><text x="214" y="381" text-anchor="middle" font-weight="500">i</text>
+<rect x="240" y="332" width="44" height="72" fill="var(--tint)" /><text x="262" y="381" text-anchor="middle" font-weight="500">l</text>
+<rect x="288" y="332" width="44" height="72" fill="var(--track)" /><text class="ax w" x="310" y="381" text-anchor="middle">-</text>
+<rect x="336" y="332" width="44" height="72" fill="var(--track)" /><text class="ax" x="358" y="381" text-anchor="middle">0</text>
+<rect x="384" y="332" width="44" height="72" fill="var(--track)" /><text class="ax" x="406" y="381" text-anchor="middle">0</text>
+<rect x="432" y="332" width="44" height="72" fill="var(--track)" /><text class="ax" x="454" y="381" text-anchor="middle">4</text>
+<rect x="480" y="332" width="44" height="72" fill="var(--track)" /><text class="ax" x="502" y="381" text-anchor="middle">4</text>
+<text class="ax" x="542" y="381">il: missed</text>
+```
+
 </MultipleChoice>
 
 ## Searching Descriptions for Keywords {/* #searching-descriptions-for-keywords */}
@@ -463,6 +760,23 @@ What total does the query return?
 
 `UPPER` removes the differences in capitals, and `%` on both sides finds ADJ anywhere in the text, so the query returns entries 1201 through 1204, \$10,000. The short stem cuts both ways. It catches ADJUSTMENT, adj., and readjust alike, but it also sweeps in entry 1203, where "adjacent" has nothing to do with an adjustment, and someone must clear such noise by hand. And it misses two entries that deserve a look: 1205, \$20,000 with no description at all, whose NULL makes the test unknown, and 1206, a plug to clear suspense. A keyword search supplements, rather than replaces, tests based on amounts, accounts, users, and timing.
 
+```drawing
+id: FIG-ISC-00316
+# A short stem finds too much and too little
+text: A table. 1201, 1202, and 1204, Has ADJ?: Yes; Worth a look?: Yes. 1203, to an adjacent center, Has ADJ?: Yes; Worth a look?: No. 1205, no description, Has ADJ?: Unknown; Worth a look?: Yes, $20,000. 1206, a plug, Has ADJ?: No; Worth a look?: Yes, $9,000.
+table Entry | Has ADJ? | Worth a look?
+- 1201, 1202, and 1204 | Yes | Yes
+- 1203, to an adjacent center | Yes | __No__
+- 1205, no description | Unknown | __Yes, $20,000__
+- 1206, a plug | No | __Yes, $9,000__
+[phone]
+table Entry | Has ADJ? | Look at it?
+- 1201, 1202, 1204 | Yes | Yes
+- 1203, adjacent | Yes | __No__
+- 1205, blank | Unknown | __Yes__
+- 1206, a plug | No | __Yes__
+```
+
 </MultipleChoice>
 
 ## Commands That Change Data or Structure {/* #commands-that-change-data-or-structure */}
@@ -499,6 +813,16 @@ How many rows does Invoices hold, and how many invoices does the test return, re
 
 `DELETE` removes every row its `WHERE` clause selects from the table it names, here Polar Inc. and Kodiak Partners from Customers. Invoices is untouched, so it still holds 8 rows, but invoices 5001, 5003, and 5006 now point to customers that no longer exist, and the test returns them along with 5007: 4 invoices with no customer record. Had Invoices been created with `REFERENCES Customers (CustomerID)`, the database would have refused to delete a customer that still has invoices. The episode also shows why direct data changes in production should be restricted to administrators working under change control, approved, and logged.
 
+```drawing
+id: FIG-ISC-00317
+# Deleting two customers leaves three more orphans
+text: A bar. The 8 invoices, all still there: 4 (customer on file), 3 (customer deleted) and 1 (5007: never had one).
+stack max=8 The 8 invoices, all still there
+- gray 4 4 ;; Customer on file
+- green 3 3 ;; Customer deleted
+- dark 1 1 ;; 5007: never had one
+```
+
 </MultipleChoice>
 
 ## Transactions: COMMIT and ROLLBACK {/* #transactions-commit-and-rollback */}
@@ -519,6 +843,21 @@ Panda Industries' database administrator works in a query tool that runs in auto
   > The log lets an administrator recover by restoring a backup and replaying the log, a deliberate recovery. It does not undo a committed change on its own.
 
 A transaction keeps its changes provisional until `COMMIT`, and `ROLLBACK` undoes every change since the transaction began. Many query tools run in autocommit mode by default, committing each statement the moment it runs, so a statement run outside an explicit transaction is permanent before the administrator even sees its row count. The 4,200 rows can come back only through another change, or by restoring a backup and replaying the database log. The safeguard is to run direct data changes inside an explicit transaction, check how many rows each statement changed, and only then `COMMIT`. Here the count of 4,200 against the 42 expected would have prompted a `ROLLBACK` that worked.
+
+```drawing
+id: FIG-ISC-00318
+# `ROLLBACK` works only while a transaction is open
+text: A table. DELETE runs, Autocommit: Final at once; Inside a transaction: Waits for COMMIT. Tool reports 4,200 rows, Autocommit: Too late; Inside a transaction: A warning in time. ROLLBACK, Autocommit: Undoes nothing; Inside a transaction: Brings them all back.
+table | Autocommit | Inside a transaction
+- `DELETE` runs | Final at once | Waits for `COMMIT`
+- Tool reports 4,200 rows | Too late | A warning in time
+- `ROLLBACK` | __Undoes nothing__ | Brings them all back
+[phone]
+table | Autocommit | Transaction
+- `DELETE` | Final at once | Waits
+- 4,200 rows? | Too late | A warning
+- `ROLLBACK` | __Does nothing__ | Undoes it
+```
 
 </MultipleChoice>
 
@@ -563,6 +902,24 @@ Is the resulting data set relevant to the procedure, and is it complete, respect
 
 Start from the objective: the six open invoices. `Status <> 'Paid'` matches it only if Open and Paid are the only statuses, and the table also holds Disputed, so invoice 5004 comes in. The inner join then drops invoice 5007, because customer 199 has no row in Customers. The result has six rows, the same number as the population, which is why a record count alone is not enough: the control total, \$115,500 against \$110,000 of open invoices, shows that the population is wrong. `WHERE i.Status = 'Open'` and a left join from Invoices fix both problems, and invoice 5007 then shows a NULL name, a confirmation that cannot be mailed until the customer is found.
 
+```drawing
+id: FIG-ISC-00319
+# The count still says six, but the total gives it away
+text: A running total: Six open invoices, $110,000; 5007: no customer, minus $4,000; 5004: disputed, plus $9,500; six rows returned, $115,500.
+bridge h=360 min=90000 $
+- (start) Six open // invoices | 110000
+- 5007: no // customer | -4000
+- 5004: // disputed | +9500
+- (total) Six rows // returned | 115500
+small The columns start at $90,000.
+[phone]
+table | Amount
+- Six open invoices | $110,000
+- 5007: no customer | (4,000)
+- 5004: disputed | 9,500
+- (total) Six rows returned | $115,500
+```
+
 </MultipleChoice>
 
 ## Example: Revenue Journal Entries {/* #example-revenue-journal-entries */}
@@ -603,6 +960,21 @@ What do these six lines contribute to the query's total?
 
 When PostDate carries a time, a date entered with no time stands for midnight at the start of that day. `BETWEEN` includes both endpoints, so the range runs from 12:00 a.m. on January 1 to 12:00 a.m. on December 31, Year 2. Lines 21, 22, and 23 fall inside it, for \$10,500. Lines 24 and 25, \$16,000 posted during the last day of the year, are lost, and they are exactly the postings a cutoff test most needs. Line 26 belongs to Year 3 and is rightly left out. The half-open form, `PostDate >= @YearStart AND PostDate < @NextYearStart`, with `@NextYearStart` set to January 1, Year 3, captures the whole last day, and the corrected total should agree with the revenue activity in the general ledger.
 
+```drawing
+id: FIG-ISC-00320
+# The range ends as December 31 begins
+text: A timeline. January 1: $1,500. December 30: $6,000. December 31: 12:00 a.m.: $3,000. 4:45 p.m.: $12,000. 11:10 p.m.: $4,000. Year 3: $2,500. A period: In the range: $10,500. A period: Lost: $16,000.
+timeline 0..15
+- 0 w=250 January 1 ;; $1,500
+- 3 w=250 December 30 ;; $6,000
+- 6 w=270 December 31 ;; 12:00 a.m.: $3,000
+- 9 w=250 4:45 p.m. ;; $12,000
+- 12 w=250 11:10 p.m. ;; $4,000
+- 15 w=250 Year 3 ;; $2,500
+- span green 0..6 In the range: $10,500
+- span gray 6..14 Lost: $16,000
+```
+
 </MultipleChoice>
 
 ## Example: Duplicate Payments {/* #example-duplicate-payments */}
@@ -623,6 +995,17 @@ Bear Co.'s internal auditor runs a duplicate payments query, which groups paymen
   > Amount is a grouping column, so the payment keyed as \$8,020 forms a group of its own. Grouping on the vendor and the cleaned invoice number alone would catch it.
 
 Every column in `GROUP BY` must agree for two payments to count as duplicates. The improved query cleans the invoice number with `UPPER` and `TRIM`, so it catches differences in capitals and in spaces at either end, and nothing else. A number keyed without its dash, a different amount, or a second vendor record for the same supplier each puts the second payment in a group of its own. These are the limits worth stating in the workpapers. A fuller test also removes dashes with `REPLACE`, looks for the same vendor and amount paid under any invoice number, and checks the vendor master file for suppliers set up twice.
+
+```drawing
+id: FIG-ISC-00321
+# What still counts as the same payment
+text: A table. Capitals and a space at the end: Yes. A dash in the invoice number: No. The amount: No. The vendor's number: No.
+table The second payment differs in | Found?
+- Capitals and a space at the end | __Yes__
+- A dash in the invoice number | No
+- The amount | No
+- The vendor's number | No
+```
 
 </MultipleChoice>
 
@@ -678,6 +1061,69 @@ AND p1.PaymentID < p2.PaymentID | each pair once
 
 Vendor 50 has four \$700 payments (601, 603, 606, and 607), which form six pairs: 601 with 603, 606, and 607; 603 with 606 and 607; and 606 with 607. Vendor 51's three \$1,250 payments (602, 605, and 608) form three pairs. Payment 604 has the same amount as vendor 50's but a different vendor, so it matches nothing. The result has 9 rows. Steady amounts like these are often a recurring fee, which is why auditors usually add a condition on the payment dates to keep only the pairs paid close together.
 
+```drawing
+id: FIG-ISC-00322
+# Four payments make six pairs, and three make three
+text: Payments joined to every other payment of the same vendor and amount. Vendor 50's four payments, 601, 603, 606, and 607, are joined by six lines, and vendor 51's three, 602, 605, and 608, by three. Each line is one row of the result, so there are 9.
+svg h=410 w=1500
+<text x="0" y="34" font-weight="500">Vendor 50</text>
+<text class="ax" x="0" y="82">Four payments: 6 pairs</text>
+<path d="M320 150L100 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M100 370L100 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M100 370L320 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M320 370L100 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M320 370L320 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M320 370L100 370" fill="none" stroke="var(--green)" stroke-width="5" />
+<circle cx="100" cy="150" r="12" fill="var(--text)" />
+<text x="76" y="163" text-anchor="end">601</text>
+<circle cx="320" cy="150" r="12" fill="var(--text)" />
+<text x="344" y="163">603</text>
+<circle cx="100" cy="370" r="12" fill="var(--text)" />
+<text x="76" y="383" text-anchor="end">606</text>
+<circle cx="320" cy="370" r="12" fill="var(--text)" />
+<text x="344" y="383">607</text>
+<text x="620" y="34" font-weight="500">Vendor 51</text>
+<text class="ax" x="620" y="82">Three payments: 3 pairs</text>
+<path d="M720 370L830 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M940 370L830 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M940 370L720 370" fill="none" stroke="var(--green)" stroke-width="5" />
+<circle cx="830" cy="150" r="12" fill="var(--text)" />
+<text x="854" y="156">602</text>
+<circle cx="720" cy="370" r="12" fill="var(--text)" />
+<text x="696" y="383" text-anchor="end">605</text>
+<circle cx="940" cy="370" r="12" fill="var(--text)" />
+<text x="964" y="383">608</text>
+[phone]
+svg h=390 w=760
+<text x="0" y="34" font-weight="500">Vendor 50</text>
+<text class="ax" x="0" y="82">6 pairs</text>
+<path d="M210 150L100 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M100 350L100 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M100 350L210 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M210 350L100 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M210 350L210 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M210 350L100 350" fill="none" stroke="var(--green)" stroke-width="5" />
+<circle cx="100" cy="150" r="12" fill="var(--text)" />
+<text x="76" y="163" text-anchor="end">601</text>
+<circle cx="210" cy="150" r="12" fill="var(--text)" />
+<text x="234" y="163">603</text>
+<circle cx="100" cy="350" r="12" fill="var(--text)" />
+<text x="76" y="363" text-anchor="end">606</text>
+<circle cx="210" cy="350" r="12" fill="var(--text)" />
+<text x="234" y="363">607</text>
+<text x="400" y="34" font-weight="500">Vendor 51</text>
+<text class="ax" x="400" y="82">3 pairs</text>
+<path d="M500 350L555 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M610 350L555 150" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M610 350L500 350" fill="none" stroke="var(--green)" stroke-width="5" />
+<circle cx="555" cy="150" r="12" fill="var(--text)" />
+<text x="579" y="156">602</text>
+<circle cx="500" cy="350" r="12" fill="var(--text)" />
+<text x="476" y="363" text-anchor="end">605</text>
+<circle cx="610" cy="350" r="12" fill="var(--text)" />
+<text x="634" y="363">608</text>
+```
+
 </MultipleChoice>
 
 ## Dialect Differences {/* #dialect-differences */}
@@ -728,5 +1174,26 @@ ORDER BY Amount | smallest first, with no DESC
 ```
 
 A reviewer who tests these as the three largest payments is in fact testing the three smallest. The fix is `ORDER BY Amount DESC`, which returns payments 705, 702, and 704, \$34,700. Whenever a query keeps only the first rows, read its `ORDER BY`, direction included, as carefully as its `WHERE`.
+
+```drawing
+id: FIG-ISC-00323
+# Sorted from the smallest, the top three are the wrong ones
+text: Columns for the six payments, from the smallest to the largest. The query returns the first three: 703, $900, 706, $2,600, and 701, $4,000. It leaves out 704, $7,200, 702, $12,500, and 705, $15,000.
+columns h=340 $
+- green 703 | 900
+- green 706 | 2600
+- green 701 | 4000
+- gray 704 | 7200
+- gray 702 | 12500
+- gray 705 | 15000
+[phone]
+table Payment | Amount | Returned?
+- 703 | $900 | __Yes__
+- 706 | 2,600 | __Yes__
+- 701 | 4,000 | __Yes__
+- 704 | 7,200 | No
+- 702 | 12,500 | No
+- 705 | 15,000 | No
+```
 
 </MultipleChoice>

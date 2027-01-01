@@ -48,6 +48,17 @@ Panda Industries' auditor will confirm all 15 receivables over \$75,000, which t
 
 The guide's formula divides the recorded amount of the population to be sampled by tolerable misstatement and multiplies the result by the assurance factor. The 15 balances over \$75,000 are confirmed in full, so they are not part of the sampled population: \$4,500,000 - \$1,500,000 = \$3,000,000. Then \$3,000,000 ÷ \$75,000 = 40, and 40 × 3.0 = 120 balances in the sample. Adding the 15 balances tested in full, the auditor confirms 135 balances. The sample is sized to the tolerable misstatement set for the test.
 
+```drawing
+id: FIG-AUD-00597
+# Fifteen balances hold a third of the dollars
+text: A table. Over $75,000, Recorded: $1,500,000; Confirmed: 15. The rest, sampled, Recorded: 3,000,000; Confirmed: 120. All receivables, Recorded: $4,500,000; Confirmed: 135. $3,000,000 ÷ $75,000 × 3.0 = 120.
+table | Recorded | Confirmed
+- Over $75,000 | $1,500,000 | 15
+- The rest, sampled | 3,000,000 | 120
+- (total) All receivables | $4,500,000 | __135__
+small $3,000,000 ÷ $75,000 × 3.0 = 120
+```
+
 </MultipleChoice>
 
 ## Sample Size and Sampling Interval {/* #sample-size-and-sampling-interval */}
@@ -69,6 +80,16 @@ Bear Co.'s auditor plans a PPS sample of receivables recorded at \$4,800,000 and
 
 With no misstatements expected, the PPS sampling interval is tolerable misstatement divided by the reliability factor, which is the same as the recorded balance divided by the sample size. The reliability factor depends on the confidence level, 1 minus the risk of incorrect acceptance: 100% - 5% = 95%, a factor of 3.00. The interval is \$120,000 ÷ 3.00 = \$40,000, and the sample size is \$4,800,000 × 3.00 ÷ \$120,000 = 120, or \$4,800,000 ÷ \$40,000. Any customer balance of \$40,000 or more is certain to be selected. The risk of incorrect rejection does not enter the formulas.
 
+```drawing
+id: FIG-AUD-00598
+# At a factor of 3.00, three intervals fill the limit
+text: A bar. Tolerable misstatement: $120,000: $40,000 (one interval), $40,000 and $40,000.
+stack max=120000 Tolerable misstatement: $120,000
+- green 40000 __$40,000__ ;; One interval
+- gray 40000 $40,000
+- gray 40000 $40,000
+```
+
 </MultipleChoice>
 
 ## Sample Size When Misstatements Are Expected {/* #sample-size-when-misstatements-are-expected */}
@@ -89,6 +110,23 @@ Kodiak Corp.'s auditor plans a PPS sample of inventory recorded at \$3,000,000. 
   > This ignores the expected misstatement (\$150,000 ÷ 2.31), which gives the interval for a sample in which no misstatements are expected. Expecting misstatement narrows the interval.
 
 When misstatements are expected, the sample size is the recorded balance times the reliability factor, divided by tolerable misstatement less the expected misstatement times the expansion factor. The sampling interval, the recorded balance divided by the sample size, comes to that reduced amount divided by the reliability factor. Here, \$150,000 - (\$23,000 × 1.5) = \$150,000 - \$34,500 = \$115,500, and \$115,500 ÷ 2.31 = \$50,000. The sample size is \$3,000,000 ÷ \$50,000 = 60 items, compared with 47 had no misstatement been expected (\$3,000,000 × 2.31 ÷ \$150,000 = 46.2, rounded up).
+
+```drawing
+id: FIG-AUD-00599
+# Set aside room for what is expected, then divide
+text: A running total: Tolerable misstatement, $150,000; expected: $23,000 × 1.5, minus $34,500; left, $115,500. $115,500 ÷ 2.31 = an interval of $50,000.
+bridge h=360 $
+- (start) Tolerable // misstatement | 150000
+- Expected: // $23,000 × 1.5 | -34500
+- (total) Left | 115500
+small $115,500 ÷ 2.31 = an interval of $50,000
+[phone]
+table | Amount
+- Tolerable misstatement | $150,000
+- Expected: $23,000 × 1.5 | (34,500)
+- (total) Left | $115,500
+small $115,500 ÷ 2.31 = an interval of $50,000
+```
 
 </MultipleChoice>
 
@@ -120,6 +158,26 @@ Which of these customers will be selected whatever random start the auditor choo
 
 The selected dollars are the random start, the start plus one interval, the start plus two intervals, and so on, so consecutive selected dollars are exactly \$12,000 apart. An item whose range in the running total is at least \$12,000 wide must contain one of them, wherever the random start falls, while an item smaller than the interval is selected only for some starts. Customer L covers dollars \$24,001 to \$36,500, a range of \$12,500, so it is certain to be selected. Customers K (\$7,000), M (\$11,800), and N (\$3,000) are smaller than the interval, so each could be skipped. This is how PPS automatically tests every large item.
 
+```drawing
+id: FIG-AUD-00600
+# An interval can jump over M, but never over L
+text: The customers in a row, each as long as its balance. An interval of $12,000 is shorter than L, at $12,500, so one of the selected dollars must fall in L. It is longer than M, at $11,800, so two selected dollars in a row can fall on either side of M.
+timeline 17..51.3 pad=0
+- year gray 17..24 K
+- year green 24..36.5 L: $12,500
+- year gray 36.5..48.3 M: $11,800
+- year gray 48.3..51.3 N
+- span green 24..36 One interval: $12,000
+- span gray 36.4..48.4 One interval: $12,000
+[phone]
+stack max=14000 L, $12,500
+- green 12500 Longer than the interval
+- (mark) 12000 $12,000
+stack max=14000 M, $11,800
+- gray 11800 Shorter, so it can be missed
+- (mark) 12000 $12,000
+```
+
 </MultipleChoice>
 
 ## Evaluating a PPS Sample {/* #evaluating-a-pps-sample */}
@@ -149,6 +207,18 @@ What is the upper misstatement limit?
 
 Customer X's \$45,000 balance is larger than the \$30,000 interval, so its \$2,000 misstatement is used as found. Customer Y's tainting is \$1,200 ÷ \$6,000 = 20%, projected as 20% × \$30,000 = \$6,000, and Customer Z's is \$600 ÷ \$12,000 = 5%, projected as \$1,500. Projected misstatement is \$2,000 + \$6,000 + \$1,500 = \$9,500. Basic precision is 3.00 × \$30,000 = \$90,000. For the incremental allowance, the projections of items smaller than the interval are ranked from largest to smallest: \$6,000 × (4.75 - 3.00 - 1) = \$4,500, and \$1,500 × (6.30 - 4.75 - 1) = \$825, for \$5,325. The upper misstatement limit is \$9,500 + \$90,000 + \$5,325 = \$104,825. It exceeds the \$100,000 tolerable misstatement, so the auditor cannot conclude at 95% confidence that receivables are not materially misstated.
 
+```drawing
+id: FIG-AUD-00601
+# Only balances under the interval add an extra allowance
+text: A table. X, over the interval, Projected: $2,000; Extra allowance: None. Y, Projected: 6,000; Extra allowance: $4,500. Z, Projected: 1,500; Extra allowance: 825. Total, Projected: $9,500; Extra allowance: $5,325. With basic precision of $90,000, the upper limit is $104,825.
+table Customer | Projected | Extra allowance
+- X, over the interval | $2,000 | None
+- Y | 6,000 | $4,500
+- Z | 1,500 | 825
+- (total) Total | $9,500 | $5,325
+small With basic precision of $90,000, the upper limit is $104,825.
+```
+
 </MultipleChoice>
 
 ## Advantages and Disadvantages {/* #advantages-and-disadvantages */}
@@ -169,6 +239,17 @@ The auditor of Polar Inc. is deciding whether to use PPS sampling or classical v
   > PPS selection can begin before the complete population exists, for example by applying the interval to transactions as they are processed.
 
 PPS is efficient when few misstatements are expected, emphasizes large items automatically, needs no estimate of the population's standard deviation, and lets selection begin before the complete population is available. Its weaknesses come from the same design. Because it samples recorded dollars, small items are unlikely to be selected and unrecorded items cannot be, so it is poorly suited to finding understatements. Credit balances in a debit population need separate treatment. And when many misstatements exist, the allowance for sampling risk grows quickly and the result can be overly conservative. The other three choices describe classical variables sampling or contradict PPS's advantages.
+
+```drawing
+id: FIG-AUD-00602
+# Three of these drawbacks belong to classical sampling
+text: A table. Credit balances need separate care, PPS: Yes; Classical: No. Needs the standard deviation, PPS: No; Classical: Yes. Large balances need their own stratum, PPS: No; Classical: Yes. Waits for the full population, PPS: No; Classical: Yes.
+table Drawback | PPS | Classical
+- Credit balances need separate care | __Yes__ | No
+- Needs the standard deviation | No | Yes
+- Large balances need their own stratum | No | Yes
+- Waits for the full population | No | Yes
+```
 
 </MultipleChoice>
 
@@ -191,6 +272,17 @@ The 2,500 items in Kodiak Partners' fixed asset ledger total \$5,500,000. A rand
 
 Difference estimation computes the average difference between audited and recorded values in the sample and projects it to the population. The sample's audited values exceed its recorded values by \$243,000 - \$240,000 = \$3,000, an average understatement of \$3,000 ÷ 100 = \$30 per item. Projected to the population, the estimated misstatement is \$30 × 2,500 = \$75,000, so the estimated audited value is \$5,500,000 + \$75,000 = \$5,575,000. The method fits misstatements that are similar in dollar amount whatever the size of the item.
 
+```drawing
+id: FIG-AUD-00603
+# Thirty dollars an item, carried to all 2,500
+text: A table. Recorded, Sample: $240,000; Ledger: $5,500,000. Items, at $30 each, Sample: 100; Ledger: 2,500. Understated by, Sample: $3,000; Ledger: $75,000. Audited value, Sample: $243,000; Ledger: $5,575,000.
+table | Sample | Ledger
+- Recorded | $240,000 | $5,500,000
+- Items, at $30 each | 100 | 2,500
+- Understated by | $3,000 | $75,000
+- (total) Audited value | $243,000 | __$5,575,000__
+```
+
 </MultipleChoice>
 
 ## The Decision Rule {/* #the-decision-rule */}
@@ -211,6 +303,20 @@ The auditor of Cub Entertainment uses mean-per-unit estimation to test inventory
   > A more variable sample, with a larger standard deviation, gives a less precise estimate and a wider interval.
 
 In classical variables sampling, the auditor compares the recorded amount with a confidence interval around the estimate. The width of that interval, its precision, depends on the confidence level, the variability of the sample, and the sample size. A larger sample or a less variable population gives a tighter interval, while a higher confidence level or more variability widens it. Of the four changes, only the larger sample narrows the range. Tolerable misstatement is not one of the three factors: it affects how large a sample the auditor plans and how much misstatement it can accept, not the width of the interval a given sample produces.
+
+```drawing
+id: FIG-AUD-00604
+# Of the four changes, only more items narrow the range
+text: Bars to compare. 200 items at 90% confidence: The range now. 300 items: Narrower. 95% confidence, or more variability: Wider. Tolerable misstatement of $150,000: No change.
+stack max=120 200 items at 90% confidence
+- gray 100 The range now
+stack max=120 300 items
+- green 82 __Narrower__
+stack max=120 95% confidence, or more variability
+- gray 119 Wider
+stack max=120 Tolerable misstatement of $150,000
+- gray 100 No change
+```
 
 </MultipleChoice>
 
@@ -233,6 +339,16 @@ Bear Co.'s 4,000 accounts payable balances total \$3,200,000. A nonstatistical s
 
 A nonstatistical sample's misstatements must be projected to the population. Difference projection works like the ratio approach but uses the average misstatement per item instead of the rate per dollar sampled: \$1,600 ÷ 80 = \$20 per balance, and \$20 × 4,000 = \$80,000 of projected understatement. The \$80,000 projection, not just the \$1,600 found, is what the auditor compares with the \$120,000 tolerable misstatement and carries to the summary of misstatements.
 
+```drawing
+id: FIG-AUD-00605
+# Each balance tested stands for 50
+text: A table. Balances, Sample: 80; All payables: 4,000. Average understatement, Sample: $20; All payables: $20. Understated by, Sample: $1,600; All payables: $80,000.
+table | Sample | All payables
+- Balances | 80 | 4,000
+- Average understatement | $20 | $20
+- (total) Understated by | $1,600 | __$80,000__
+```
+
 </MultipleChoice>
 
 ## Misstatements That Look Isolated {/* #misstatements-that-look-isolated */}
@@ -253,5 +369,16 @@ Honey Entertainment, a nonissuer, has receivables of \$3,000,000. A nonstatistic
   > This projects the \$3,500 with the pricing errors and then adds it again as found, counting it twice.
 
 AU-C 530 requires the auditor to investigate the nature and cause of the misstatements in a sample and to project them to the population. It has no exception for a misstatement that looks like a one-time event, so the controller's explanation, even in writing, does not take the \$3,500 out of the projection. The sample's misstatement rate is (\$1,500 + \$3,500) ÷ \$250,000 = 2%, and projected misstatement is 2% × \$3,000,000 = \$60,000. The auditor still looks into the software upgrade, because other items processed during it may share the same error.
+
+```drawing
+id: FIG-AUD-00606
+# The controller's letter does not take the error out
+text: A table. Pricing errors, In the sample: $1,500; Projected: $18,000. "One-time" upgrade error, In the sample: 3,500; Projected: 42,000. Total, In the sample: $5,000; Projected: $60,000. Each dollar sampled stands for $12 of receivables.
+table | In the sample | Projected
+- Pricing errors | $1,500 | $18,000
+- "One-time" upgrade error | 3,500 | __42,000__
+- (total) Total | $5,000 | $60,000
+small Each dollar sampled stands for $12 of receivables.
+```
 
 </MultipleChoice>

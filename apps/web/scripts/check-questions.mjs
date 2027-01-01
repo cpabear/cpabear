@@ -215,7 +215,7 @@ for (const file of files(args.length ? args : defaults)) {
     }
 
     // In a drawing, 2000 may be an amount, which its bars are drawn from.
-    const words = (line, k) => (drawn[k] ? line.replace(/(\| ?|^- (?:\([a-z]+\) )?(?:[a-z]+ )?|=)-?\d+\b/g, "$1") : line);
+    const words = (line, k) => (drawn[k] ? line.replace(/(\| ?|^- (?:\([a-z]+\) )?(?:[a-z]+ )?|=)[-+]?\d+\b/g, "$1") : line);
     block.forEach((line, k) => {
       const n = start + k + 1;
       if (BANNED.test(line)) report(file, n, `banned character: ${JSON.stringify(line.match(BANNED)[0])}`);

@@ -27,6 +27,16 @@ Kodiak Corp. pays \$9,000 for a call option, which can be settled net in cash, t
 
 A contract is a derivative if it has an underlying and a notional amount, requires no or little initial net investment, and can be settled net. Kodiak's option has all three: Polar's share price applied to 20,000 shares; a \$9,000 premium, against the 20,000 × \$48 = \$960,000 it would cost to buy the shares; and net settlement in cash. Because Kodiak does not designate it as a hedge, the option is carried at fair value, with every change in earnings. The \$50 strike price affects the option's value, not whether it is a derivative.
 
+```drawing
+id: FIG-BAR-00431
+# A small premium stands in for $960,000 of shares
+text: Bars to compare. Cost to buy the 20,000 shares: $960,000. Cost to buy the option on them: $9,000.
+stack max=960000 Cost to buy the 20,000 shares
+- gray 960000 $960,000
+stack max=960000 Cost to buy the option on them
+- green 9000 $9,000
+```
+
 </MultipleChoice>
 
 ## Common Derivatives {/* #common-derivatives */}
@@ -48,6 +58,17 @@ On January 1, Year 1, Polar Inc. borrows \$6,000,000 at SOFR plus 1% and enters 
 
 An interest rate swap exchanges fixed-rate and variable-rate interest payments on a notional principal, and only the difference changes hands. For Year 1, Polar owes 4.5% × \$6,000,000 = \$270,000 and is owed 3.75% × \$6,000,000 = \$225,000, so it pays the net \$45,000. The 1% spread on Polar's loan affects the loan's interest, not the swap: with the swap, Polar's total interest cost is fixed at the 4.5% swap rate plus the 1% spread.
 
+```drawing
+id: FIG-BAR-00432
+# Only the difference changes hands
+text: Bars to compare. Polar owes 4.5%: $270,000. Polar is owed SOFR, 3.75%: $225,000 and $45,000 (Polar pays).
+stack max=270000 Polar owes 4.5%
+- gray 270000 $270,000
+stack max=270000 Polar is owed SOFR, 3.75%
+- gray 225000 $225,000
+- green 45000 $45,000 ;; Polar pays
+```
+
 </MultipleChoice>
 
 ## Freestanding and Embedded Derivatives {/* #freestanding-and-embedded-derivatives */}
@@ -68,6 +89,17 @@ Polar Inc. buys a bond whose interest varies with the price of crude oil, a feat
   > If the whole hybrid is remeasured at fair value through earnings, its derivative-like changes are already captured, so the second condition for bifurcation fails.
 
 An embedded derivative is bifurcated only if it is not clearly and closely related to the host, the hybrid is not remeasured at fair value through earnings, and a separate instrument with the same terms would be a derivative. Polar has concluded that the first and third conditions are met, so only the second can stop bifurcation. An entity may elect fair value for the entire hybrid instead of bifurcating, and then every change in the bond's fair value, including the part from oil prices, goes to earnings. Available-for-sale treatment also measures the bond at fair value, but with changes in OCI, so it does not count.
+
+```drawing
+id: FIG-BAR-00433
+# Three questions before a feature is split from its bond
+text: Questions in order. Is it closely related to the bond? If yes: Not split. Is the whole bond at fair value through earnings? If yes: Not split. Would it be a derivative on its own? If no: Not split. At the end: Split it, and carry it at fair value.
+fork
+- Is it closely related to the bond? | Yes > Not split
+- Is the whole bond at fair value through earnings? | Yes > __Not split__
+- Would it be a derivative on its own? | No > Not split
+- (end) Split it, and carry it at fair value
+```
 
 </MultipleChoice>
 
@@ -97,6 +129,17 @@ Cr. Gain on Embedded Derivative[g] 90,000
 ```
 
 The host is carried at amortized cost. Its Year 1 interest expense, the \$240,000 paid plus \$55,000 of discount amortization, is \$295,000, an item separate from the derivative's gain.
+
+```drawing
+id: FIG-BAR-00434
+# When a liability shrinks, the difference is a gain
+text: Bars to compare. January 1: the derivative liability: $300,000. December 31: $210,000 and $90,000 (gain).
+stack max=300000 January 1: the derivative liability
+- gray 300000 $300,000
+stack max=300000 December 31
+- gray 210000 $210,000
+- green 90000 $90,000 ;; Gain
+```
 
 </MultipleChoice>
 
@@ -128,6 +171,18 @@ Cr. Gain on Forward Contract[g] 44,000
 
 Over the two years, the \$24,000 loss and the \$44,000 gain net to the \$20,000 Grizzly received.
 
+```drawing
+id: FIG-BAR-00435
+# From $24,000 under zero to $20,000 over it
+text: A timeline. October 1: Worth $0. December 31: $24,000 liability. March 31: Receives $20,000. A period: $24,000 loss, Year 1. A period: $44,000 gain, Year 2.
+timeline 0..6
+- 0 October 1 ;; Worth $0
+- 3 w=340 December 31 ;; $24,000 liability
+- 6 March 31 ;; Receives $20,000
+- span gray 0..3 $24,000 loss, Year 1
+- span green 3..6 $44,000 gain, Year 2
+```
+
 </MultipleChoice>
 
 ## Qualifying for Hedge Accounting {/* #qualifying-for-hedge-accounting */}
@@ -148,6 +203,18 @@ Panda Industries, a private company that is not a financial institution, elects 
   > The deadline under the relief is not the balance sheet date. Documentation may be completed as late as the date the financial statements are available to be issued.
 
 Hedge accounting normally requires formal designation and documentation at inception. Private companies that are not financial institutions get more time: one that uses the simplified hedge accounting approach for a pay-fixed, receive-variable interest rate swap that hedges a variable-rate borrowing may complete its documentation as late as the date its financial statements are available to be issued. Panda finished on February 15, Year 2, before its Year 1 statements were available to be issued on March 20, Year 2, so it applies hedge accounting from April 1, Year 1. A public business entity gets no such relief.
+
+```drawing
+id: FIG-BAR-00436
+# Documented before the statements are ready is soon enough
+text: A timeline. April 1: The swap begins. December 31. February 15: Documented. March 20: Statements ready. A period: Hedge accounting applies from the start.
+timeline 0..12
+- 0 April 1 ;; The swap begins
+- 9 ^ December 31
+- 10.5 February 15 ;; Documented
+- 12 ^ March 20 ;; Statements ready
+- span green 0..10.5 Hedge accounting applies from the start
+```
 
 </MultipleChoice>
 
@@ -170,6 +237,18 @@ Bear Co. issues quarterly financial statements. At inception, a regression analy
 
 The entity assesses effectiveness when the hedge begins and again whenever it reports financial statements or earnings, at least every three months. The first assessment is usually quantitative, such as Bear's regression analysis. After that, if the facts support an expectation that the hedge will stay highly effective, the entity may assess it qualitatively, by confirming that nothing important has changed. Bear reports quarterly and nothing has changed, so it makes a qualitative assessment each quarter.
 
+```drawing
+id: FIG-BAR-00437
+# One full test, then a short check every quarter
+text: A timeline. Inception: Regression. Quarter 1: Any changes? Quarter 2: Any changes? Quarter 3: Any changes? Quarter 4: Any changes?
+timeline 0..12
+- 0 Inception ;; Regression
+- 3 Quarter 1 ;; Any changes?
+- 6 Quarter 2 ;; Any changes?
+- 9 Quarter 3 ;; Any changes?
+- 12 Quarter 4 ;; Any changes?
+```
+
 </MultipleChoice>
 
 ## Three Kinds of Hedges {/* #three-kinds-of-hedges */}
@@ -190,6 +269,21 @@ Grizzly Inc. designates a forward contract to sell jet fuel as a highly effectiv
   > A fixed-price firm commitment has a fair value exposure. Its change in fair value from the hedged risk is recognized through earnings, where it offsets the forward's change.
 
 A fair value hedge covers changes in the fair value of a recognized asset or liability or a firm commitment; a cash flow hedge covers variability in future cash flows, such as those of a forecasted transaction. Grizzly's binding contract fixes the price, so its cash flows will not change, but its value will: if fuel prices fall, Grizzly is locked into paying more than the market price. In a fair value hedge, the hedged item's change in fair value from the hedged risk is recognized through earnings, where it offsets the forward's change in fair value, which also goes to earnings.
+
+```drawing
+id: FIG-BAR-00438
+# A fixed price moves the risk from cash to value
+text: A table. Price, Forecasted: Still open; Binding contract: Fixed at $2.60. If fuel prices change, Forecasted: The cash paid changes; Binding contract: The contract's value changes. Hedge, Forecasted: Cash flow; Binding contract: Fair value.
+table Fuel purchase | Forecasted | Binding contract
+- Price | Still open | Fixed at $2.60
+- If fuel prices change | The cash paid changes | The contract's value changes
+- Hedge | Cash flow | __Fair value__
+[phone]
+table Purchase | Forecasted | Binding
+- Price | Still open | Fixed at $2.60
+- What changes | The cash paid | The value
+- Hedge | Cash flow | __Fair value__
+```
 
 </MultipleChoice>
 
@@ -226,6 +320,23 @@ Cr. Gain on Hedged Note Payable[g] 79,000
 
 Interest expense is \$180,000 + \$78,000 - \$79,000 = \$179,000, and the note's carrying amount falls to \$2,921,000.
 
+```drawing
+id: FIG-BAR-00439
+# The note's gain and the swap's loss nearly cancel
+text: A running total: Interest paid at 6%, $180,000; loss on the swap, plus $78,000; gain on the note, minus $79,000; interest expense, $179,000.
+bridge h=360 $
+- (start) Interest // paid at 6% | 180000
+- Loss on // the swap | +78000
+- Gain on // the note | -79000
+- (total) Interest // expense | 179000
+[phone]
+table | Amount
+- Interest paid at 6% | $180,000
+- Loss on the swap | 78,000
+- Gain on the note | (79,000)
+- (total) Interest expense | $179,000
+```
+
 </MultipleChoice>
 
 ## Hedging an Available-for-Sale Debt Security {/* #hedging-an-available-for-sale-debt-security */}
@@ -260,6 +371,17 @@ Dr. Loss on Interest Rate Swap[lo] 73,000
 Cr. Interest Rate Swap[l] 73,000
 ```
 
+```drawing
+id: FIG-BAR-00440
+# Two amounts meet in earnings, and one stays outside
+text: A table. Bonds, from the benchmark rate, Earnings: $75,000. Bonds, from the credit spread, OCI: $15,000. Swap, Earnings: (73,000). Total, Earnings: $2,000; OCI: $15,000.
+table Year 1 changes | Earnings | OCI
+- Bonds, from the benchmark rate | $75,000 |
+- Bonds, from the credit spread | | $15,000
+- Swap | (73,000) |
+- (total) Total | $2,000 | $15,000
+```
+
 </MultipleChoice>
 
 ## Cash Flow Hedges {/* #cash-flow-hedges */}
@@ -280,6 +402,21 @@ A forward contract that Panda Industries designated as a cash flow hedge of the 
   > Amounts in AOCI from a cash flow hedge are reclassified into earnings when the hedged transaction affects earnings. They do not go directly to retained earnings.
 
 In a cash flow hedge, the derivative's change in fair value goes to OCI and accumulates in AOCI. When the hedged transaction affects earnings, the amount is reclassified and presented in the same line as the hedged item. Panda hedged its sale of corn, so when the corn is sold, the \$30,000 loss is reclassified as a reduction of revenue. The higher price Panda's customers pay is offset by the loss on the forward, which leaves Panda with the price it locked in.
+
+```drawing
+id: FIG-BAR-00441
+# A deferred gain or loss goes to the line that it hedged
+text: A table. Sale of the corn: Revenue. Purchase of inventory: Cost of goods sold. Interest on a loan: Interest expense.
+table What the hedge covers | Line in the income statement
+- Sale of the corn | __Revenue__
+- Purchase of inventory | Cost of goods sold
+- Interest on a loan | Interest expense
+[phone]
+table Hedge of | Income statement line
+- Sale of the corn | __Revenue__
+- Buying inventory | Cost of goods sold
+- Loan interest | Interest expense
+```
 
 </MultipleChoice>
 
@@ -310,6 +447,15 @@ Cr. Other Comprehensive Income[oci] 21,000
 
 Cost of goods sold for the aluminum is \$231,000 + \$21,000 = \$252,000, or \$1.20 a pound for the 210,000 pounds sold: the price Kodiak locked in. The other \$9,000 stays in AOCI until the rest of the products are sold.
 
+```drawing
+id: FIG-BAR-00442
+# The loss brings the cost back to the locked-in $1.20
+text: A bar. Cost of goods sold for 210,000 pounds: $231,000 (paid: $1.10 a pound) and $21,000 (from AOCI: $0.10 a pound).
+stack max=252000 Cost of goods sold for 210,000 pounds
+- gray 231000 $231,000 ;; Paid: $1.10 a pound
+- green 21000 $21,000 ;; From AOCI: $0.10 a pound
+```
+
 </MultipleChoice>
 
 ## Options: Intrinsic Value and Time Value {/* #options-intrinsic-value-and-time-value */}
@@ -331,6 +477,18 @@ On September 1, Year 1, Grizzly Inc. pays \$10,000 for a call option to buy 200,
 
 The option was at the money when bought, so the \$10,000 premium was all time value. At December 31, intrinsic value is (\$2.56 - \$2.50) × 200,000 = \$12,000, and time value is \$15,000 - \$12,000 = \$3,000. In a cash flow hedge, the change in intrinsic value goes to OCI. Grizzly excluded time value and elected to recognize each change in it in earnings as it occurs, so the \$7,000 decline is a loss in earnings. Together, OCI and earnings account for the option's \$5,000 increase in fair value: \$12,000 - \$7,000.
 
+```drawing
+id: FIG-BAR-00443
+# Up in intrinsic value, down in time value
+text: Columns. September 1, fuel at $2.50: $10,000 (Time value). December 31, fuel at $2.56: $3,000 (Time value), $12,000 (Intrinsic value). The $12,000 rise goes to OCI and the $7,000 fall to earnings.
+columns h=380 $ stacked
+- (legend) gray Time value
+- (legend) green Intrinsic value
+- September 1, // fuel at $2.50 | 10000
+- December 31, // fuel at $2.56 | 3000 | 12000
+small The $12,000 rise goes to OCI and the $7,000 fall to earnings.
+```
+
 </MultipleChoice>
 
 ## Discontinuing Hedge Accounting {/* #discontinuing-hedge-accounting */}
@@ -351,5 +509,17 @@ On December 31, Year 1, Panda Industries discontinues a cash flow hedge of a nat
   > Amortization over a remaining life applies to fair value hedge adjustments to a hedged item's carrying amount. A cash flow hedge's AOCI amount either waits for the transaction or is reclassified at once.
 
 When a cash flow hedge is discontinued, the amount in AOCI generally stays there and is reclassified when the forecasted transaction affects earnings. The exception is a forecasted transaction that is probable not to occur by the end of the originally specified period or within two months after it: its AOCI amount is reclassified into earnings immediately. Panda documented the purchase for March, Year 2, so the window ends May 31, Year 2. A purchase now expected in September, Year 2, falls outside it, so Panda reclassifies the \$25,000 loss into Year 1 earnings, even though it still expects to buy the gas. A delay of a month or two would have left the loss in AOCI.
+
+```drawing
+id: FIG-BAR-00444
+# September is past the two months of grace
+text: A timeline. December 31: $25,000 to earnings. March: Documented. May 31: Last day. September: Too late. A period: 2 months.
+timeline 0..10
+- 0 w=340 December 31 ;; $25,000 to earnings
+- 3 March ;; Documented
+- 5 May 31 ;; Last day
+- 9 September ;; __=yellow Too late__
+- span gray 3..5 2 months
+```
 
 </MultipleChoice>

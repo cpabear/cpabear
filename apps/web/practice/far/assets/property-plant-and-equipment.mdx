@@ -46,6 +46,26 @@ Dr. Storage tank[a] 337,000
     Cr. Asset retirement obligation[l] 37,000
 ```
 
+```drawing
+id: FIG-FAR-00573
+# Removing the tank in 15 years is part of its cost today
+text: A running total: Price, less the discount, $270,000; freight, plus $8,000; installation, plus $22,000; removal, worth today, plus $37,000; the tank, $337,000.
+bridge h=360 min=250000 $
+- (start) Price, less // the discount | 270000
+- Freight | +8000
+- Installation | +22000
+- Removal, // worth today | +37000
+- (total) The tank | 337000
+small The columns start at $250,000.
+[phone]
+table | Amount
+- Price, less the discount | $270,000
+- Freight | 8,000
+- Installation | 22,000
+- Removal, worth today | 37,000
+- (total) The tank | $337,000
+```
+
 </MultipleChoice>
 
 ## Land and Land Improvements {/* #land-and-land-improvements */}
@@ -80,6 +100,23 @@ What amounts should Panda record as land and as land improvements, respectively?
 
 Land is recorded at every cost needed to acquire it and make it ready for use: \$250,000 + \$3,000 + \$7,000 + \$14,000 = \$274,000. Land improvements are \$16,000 + \$34,000 + \$10,000 = \$60,000, depreciated over their useful lives. The \$20,000 of architect's fees goes to the building.
 
+```drawing
+id: FIG-FAR-00574
+# Does it make the land ready, or wear out on top of it?
+text: Land: $274,000: Price and title fees; The lien paid off; Draining and grading. Land improvements: $60,000: Fence; Parking lot; Irrigation. Building: Architect's fees.
+buckets
+- Land: $274,000
+  - Price and title fees
+  - The lien paid off
+  - Draining and grading
+- Land improvements: $60,000
+  - Fence
+  - Parking lot
+  - Irrigation
+- Building
+  - Architect's fees
+```
+
 </MultipleChoice>
 
 ## Donated Assets {/* #donated-assets */}
@@ -109,6 +146,15 @@ Dr. Machine[a] 86,000
 
 The foundation's \$50,000 carrying amount is not used.
 
+```drawing
+id: FIG-FAR-00575
+# The gift is revenue, and the shipping is only cost
+text: A bar. The machine: $86,000: $80,000 (fair value: contribution revenue) and $6,000 (shipping).
+stack max=86000 The machine: $86,000
+- green 80000 $80,000 ;; Fair value: contribution revenue
+- gray 6000 $6,000 ;; Shipping
+```
+
 </MultipleChoice>
 
 ## Constructed Assets and Capitalized Interest {/* #constructed-assets-and-capitalized-interest */}
@@ -129,6 +175,18 @@ Polar Co. built a warehouse for its own use during Year 2, starting on January 1
   > This is avoidable interest with no cap. Capitalized interest can never exceed the interest actually incurred during the period: \$80,000 on the loan plus \$120,000 on the note.
 
 Avoidable interest is (\$1,000,000 × 8%) + (\$1,400,000 × 10%) = \$80,000 + \$140,000 = \$220,000. Actual interest incurred is \$80,000 + (\$1,200,000 × 10%) = \$200,000. Capitalized interest is the lower of the two, so Polar capitalizes all \$200,000 of its Year 2 interest and expenses none. The \$3,600,000 of total expenditures is not used, because interest is computed on weighted-average accumulated expenditures.
+
+```drawing
+id: FIG-FAR-00576
+# Polar cannot capitalize more interest than it had
+text: Bars to compare. Avoidable interest: $220,000: $80,000 ($1,000,000 at 8%) and $140,000 ($1,400,000 at 10%). Interest in fact incurred: $200,000 (all of it is capitalized).
+stack max=220000 Avoidable interest: $220,000
+- gray 80000 $80,000 ;; $1,000,000 at 8%
+- dark 140000 $140,000 ;; $1,400,000 at 10%
+stack max=220000 Interest in fact incurred
+- green 200000 $200,000 ;; All of it is capitalized
+- (hatch) 20000
+```
 
 </MultipleChoice>
 
@@ -151,6 +209,16 @@ On January 1, Year 2, Kodiak Corp. borrowed \$2,500,000 at 9%, its only debt, an
 
 Expenditures for land qualify for interest capitalization while the land is being developed, but the interest on them becomes part of the cost of the asset the development produces, here the plant. Avoidable interest is \$2,000,000 × 9% = \$180,000, below the \$225,000 of interest incurred (\$2,500,000 × 9%), so \$180,000 is added to the plant and \$45,000 is interest expense. The land stays at its \$800,000 cost.
 
+```drawing
+id: FIG-FAR-00577
+# The land's interest becomes part of the plant's cost
+text: A table. Average spending, Land: $800,000; Plant: $1,200,000. Interest on it, at 9%, Land: 72,000; Plant: 108,000. Added to the cost, Land: $0; Plant: $180,000.
+table | Land | Plant
+- Average spending | $800,000 | $1,200,000
+- Interest on it, at 9% | 72,000 | 108,000
+- (total) Added to the cost | __$0__ | __$180,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01129">
@@ -167,6 +235,17 @@ Bear Co. is building a warehouse for its own use and is capitalizing interest on
   > When the company deliberately suspends substantially all work, capitalization stops until work resumes, and interest for that period is expensed.
 
 Interest is capitalized while expenditures have been made, activities to get the asset ready for its intended use are in progress, and interest is being incurred. When Bear itself deliberately suspends substantially all work, the warehouse is not being made ready, so capitalization stops until work resumes. Brief interruptions, interruptions imposed by outside parties such as an inspector, and delays that are part of the construction process, such as concrete curing, do not stop it.
+
+```drawing
+id: FIG-FAR-00578
+# Only a stop that Bear chose stops the interest
+text: A table. The city's inspector, Whose doing: An outsider's; Interest: Still capitalized. Concrete to cure, Whose doing: The building process; Interest: Still capitalized. A one-week holiday, Whose doing: A brief pause; Interest: Still capitalized. Lower steel prices, Whose doing: Bear's own choice; Interest: Expensed.
+table Work stops for | Whose doing | Interest
+- The city's inspector | An outsider's | Still capitalized
+- Concrete to cure | The building process | Still capitalized
+- A one-week holiday | A brief pause | Still capitalized
+- Lower steel prices | __Bear's own choice__ | Expensed
+```
 
 </MultipleChoice>
 
@@ -189,6 +268,26 @@ On January 1, Year 1, Bear Co. bought equipment by signing a \$200,000 nonintere
 
 The equipment and the note are recorded at the present value of the payment: \$200,000 × 0.841680 = \$168,336, with a \$31,664 discount on the note. Year 1 interest is \$168,336 × 9% = \$15,150, which raises the note's carrying amount to \$183,486. Year 2 interest is \$183,486 × 9% = \$16,514 (rounded), bringing the carrying amount to \$200,000 when the note is paid. Together, the two years' interest equals the \$31,664 discount.
 
+```drawing
+id: FIG-FAR-00579
+# Interest builds up until the note reaches $200,000
+text: A running total: Worth on day one, $168,336; interest, Year 1, plus $15,150; end of Year 1, $183,486; interest, Year 2, plus $16,514; end of Year 2, $200,000.
+bridge h=360 min=150000 $
+- (start) Worth on // day one | 168336
+- Interest, // Year 1 | +15150
+- (total) End of // Year 1 | 183486
+- Interest, // Year 2 | +16514
+- (total) End of // Year 2 | 200000
+small The columns start at $150,000.
+[phone]
+table | Amount
+- Worth on day one | $168,336
+- Interest, Year 1 | 15,150
+- (total) End of Year 1 | $183,486
+- Interest, Year 2 | 16,514
+- (total) End of Year 2 | $200,000
+```
+
 </MultipleChoice>
 
 ## Costs After Acquisition {/* #costs-after-acquisition */}
@@ -210,6 +309,27 @@ On January 1, Year 1, Grizzly Inc. bought a machine for \$150,000, to be depreci
 
 Through Year 4, depreciation was (\$150,000 - \$10,000) ÷ 10 = \$14,000 a year, so the machine's book value at January 1, Year 5, was \$150,000 - \$56,000 = \$94,000. The overhaul extends the machine's life, so it is capitalized; whether it is debited to the machine or to accumulated depreciation, book value rises by \$30,000 to \$124,000. The longer life is a change in estimate, applied prospectively: Year 5 depreciation is (\$124,000 - \$10,000) ÷ 8 = \$14,250, and the carrying amount at December 31, Year 5, is \$124,000 - \$14,250 = \$109,750. The \$4,000 of routine servicing is expensed.
 
+```drawing
+id: FIG-FAR-00580
+# The overhaul lifts the book value, and the count starts over
+text: A running total: Cost, $150,000; years 1 to 4, minus $56,000; overhaul, plus $30,000; Year 5, minus $14,250; end of Year 5, $109,750. Year 5 is ($124,000 - $10,000) over the eight years now left.
+bridge h=360 $
+- (start) Cost | 150000
+- Years 1 to 4 | -56000
+- Overhaul | +30000
+- Year 5 | -14250
+- (total) End of // Year 5 | 109750
+small Year 5 is ($124,000 - $10,000) over the eight years now left.
+[phone]
+table | Amount
+- Cost | $150,000
+- Years 1 to 4 | (56,000)
+- Overhaul | 30,000
+- Year 5 | (14,250)
+- (total) End of Year 5 | $109,750
+small Year 5 is ($124,000 - $10,000) over the eight years now left.
+```
+
 </MultipleChoice>
 
 ## Depreciation {/* #depreciation */}
@@ -230,6 +350,17 @@ On January 1, Year 1, Panda Industries bought a delivery van for \$50,000. The v
   > This is straight-line depreciation, (\$50,000 - \$8,000) ÷ 4. Panda uses the double-declining-balance method.
 
 The DDB rate is 50% (2 × 1/4). Year 1 depreciation is \$50,000 × 50% = \$25,000, and Year 2 is \$25,000 × 50% = \$12,500, leaving a book value of \$12,500 at January 1, Year 3. The full rate would give \$6,250 for Year 3, but the van is never depreciated below its \$8,000 salvage value, so Year 3 depreciation is limited to \$12,500 - \$8,000 = \$4,500, and Year 4 depreciation is \$0. The \$15,000 fair value is not used, because depreciation allocates cost rather than tracking market value.
+
+```drawing
+id: FIG-FAR-00581
+# Salvage value stops the 50% rate
+text: Bars to compare. Book value at the start of Year 3: $12,500: $4,500 (left to depreciate) and $8,000 (salvage value). What the 50% rate would take: $6,250.
+stack max=12500 Book value at the start of Year 3: $12,500
+- green 4500 $4,500 ;; Left to depreciate
+- gray 8000 $8,000 ;; Salvage value
+stack max=12500 What the 50% rate would take
+- dark 6250 $6,250
+```
 
 </MultipleChoice>
 
@@ -260,6 +391,25 @@ What are the group's composite depreciation rate and composite life, respectivel
 
 Annual straight-line depreciation is \$30,000 for the cameras (\$90,000 ÷ 3), \$15,000 for the alarm panels (\$120,000 ÷ 8), and \$15,000 for the access-control systems (\$150,000 ÷ 10), or \$60,000 in total. The composite rate is total annual depreciation divided by total cost: \$60,000 ÷ \$400,000 = 15%. The composite life is the total depreciable base divided by total annual depreciation: \$360,000 ÷ \$60,000 = 6 years.
 
+```drawing
+id: FIG-FAR-00582
+# Three assets, one rate, and one life
+text: A table. Cameras, Cost: $100,000; To depreciate: $90,000; Each year: $30,000. Alarm panels, Cost: 150,000; To depreciate: 120,000; Each year: 15,000. Access control, Cost: 150,000; To depreciate: 150,000; Each year: 15,000. Group, Cost: $400,000; To depreciate: $360,000; Each year: $60,000. Rate: $60,000 ÷ $400,000 = 15%. Life: $360,000 ÷ $60,000 = 6 years.
+table | Cost | To depreciate | Each year
+- Cameras | $100,000 | $90,000 | $30,000
+- Alarm panels | 150,000 | 120,000 | 15,000
+- Access control | 150,000 | 150,000 | 15,000
+- (total) Group | $400,000 | $360,000 | $60,000
+small Rate: $60,000 ÷ $400,000 = 15%. Life: $360,000 ÷ $60,000 = 6 years.
+[phone]
+table | To depreciate | Each year
+- Cameras | $90,000 | $30,000
+- Alarm panels | 120,000 | 15,000
+- Access control | 150,000 | 15,000
+- (total) Group | $360,000 | $60,000
+small Rate: $60,000 ÷ $400,000 of cost = 15%. Life: $360,000 ÷ $60,000 = 6 years.
+```
+
 </MultipleChoice>
 
 ## Depletion of Natural Resources {/* #depletion-of-natural-resources */}
@@ -280,6 +430,26 @@ In Year 1, Polar Co. paid \$3,000,000 for a mine, spent \$400,000 to develop it,
   > The mine's \$3,600,000 cost less accumulated depletion of \$525,000 on the 150,000 tons extracted, at \$3.50 a ton.
 
 The mine's cost is \$3,000,000 + \$400,000 + \$200,000 = \$3,600,000. The depletion base subtracts the residual value, \$3,600,000 - \$100,000 = \$3,500,000, or \$3.50 a ton over 1,000,000 tons. Depletion is taken on all the ore extracted, 150,000 × \$3.50 = \$525,000, and credited to accumulated depletion, so the mine's carrying amount is \$3,600,000 - \$525,000 = \$3,075,000. Of the \$525,000, \$420,000 (on 120,000 tons) has moved to cost of goods sold and \$105,000 stays in ore inventory; that split affects inventory and cost of goods sold, not the mine.
+
+```drawing
+id: FIG-FAR-00583
+# All the ore that leaves the ground leaves the mine's cost
+text: A running total: Paid, $3,000,000; development, plus $400,000; retirement obligation, plus $200,000; depletion, 150,000 tons, minus $525,000; the mine, $3,075,000.
+bridge h=360 min=2500000 $
+- (start) Paid | 3000000
+- Development | +400000
+- Retirement // obligation | +200000
+- Depletion, // 150,000 tons | -525000
+- (total) The mine | 3075000
+small The columns start at $2,500,000.
+[phone]
+table | Amount
+- Paid | $3,000,000
+- Development | 400,000
+- Retirement obligation | 200,000
+- Depletion, 150,000 tons | (525,000)
+- (total) The mine | $3,075,000
+```
 
 </MultipleChoice>
 
@@ -312,6 +482,18 @@ What amount, if any, should Bear report as an impairment loss for Year 2?
 
 The store's carrying amount is \$1,000,000 - \$350,000 = \$650,000. In Step 1, it is compared with the undiscounted future cash flows of \$700,000. Because \$700,000 exceeds \$650,000, the carrying amount is recoverable, the test stops there, and no loss is recognized, even though fair value (\$540,000) and the discounted cash flows (\$560,000) are lower. Bear keeps depreciating the store from its \$650,000 carrying amount.
 
+```drawing
+id: FIG-FAR-00584
+# The first test is passed, so fair value never counts
+text: Bars to compare. On the books: $650,000. Undiscounted cash flows: enough, so the test ends: $700,000. Fair value: never reached: $540,000.
+stack max=700000 On the books
+- gray 650000 $650,000
+stack max=700000 Undiscounted cash flows: enough, so the test ends
+- green 700000 $700,000
+stack max=700000 Fair value: never reached
+- (hatch) 540000 $540,000
+```
+
 </MultipleChoice>
 
 ## Assets Held for Sale {/* #assets-held-for-sale */}
@@ -340,6 +522,26 @@ The machine was still unsold at year-end. What amounts should Kodiak report for 
 
 Depreciation is recorded until the machine is classified as held for sale: \$40,000 × 3/12 = \$10,000, for a carrying amount on April 1 of \$400,000 - \$240,000 - \$10,000 = \$150,000. Fair value less costs to sell is \$140,000 - \$6,000 = \$134,000, so Kodiak recognizes a \$16,000 loss and stops depreciating. At December 31, fair value less costs to sell has fallen to \$136,000 - \$7,000 = \$129,000, a further \$5,000 loss. Year 2 losses total \$21,000, and the machine is presented separately at \$129,000.
 
+```drawing
+id: FIG-FAR-00585
+# Depreciation stops on April 1, and the losses begin
+text: A running total: January 1, $160,000; three months' depreciation, minus $10,000; loss, April 1, minus $16,000; loss by December 31, minus $5,000; December 31, $129,000.
+bridge h=360 min=100000 $
+- (start) January 1 | 160000
+- Three months' // depreciation | -10000
+- Loss, April 1 | -16000
+- Loss by // December 31 | -5000
+- (total) December 31 | 129000
+small The columns start at $100,000.
+[phone]
+table | Amount
+- January 1 | $160,000
+- Three months' depreciation | (10,000)
+- Loss, April 1 | (16,000)
+- Loss by December 31 | (5,000)
+- (total) December 31 | $129,000
+```
+
 </MultipleChoice>
 
 ## Changes to a Plan of Sale {/* #changes-to-a-plan-of-sale */}
@@ -360,6 +562,19 @@ On July 1, Year 2, Grizzly Inc. classified as held for sale a building carried a
   > This raises the building to its \$320,000 fair value. The building returns at the lower of its fair value and its depreciated carrying amount, \$282,000.
 
 A building that is no longer held for sale is measured at the lower of (1) its carrying amount before it was classified as held for sale, less the depreciation that would have been recognized had it stayed held for use, and (2) its fair value at the date of the decision not to sell. The first amount is \$300,000 - (\$36,000 × 6/12) = \$282,000, and the second is \$320,000, so the building returns at \$282,000. Grizzly increases its carrying amount by \$282,000 - \$270,000 = \$12,000 and includes the adjustment in income from continuing operations for Year 2. The costs to sell are not used, and depreciation resumes from \$282,000.
+
+```drawing
+id: FIG-FAR-00586
+# The building returns at the lower amount
+text: Bars to compare. Held for sale at: $270,000. As if it had never been for sale: $282,000: $270,000 and $12,000. Fair value: $320,000.
+stack max=320000 Held for sale at
+- gray 270000 $270,000
+stack max=320000 As if it had never been for sale: $282,000
+- gray 270000 $270,000
+- green 12000 __$12,000__
+stack max=320000 Fair value
+- dark 320000 $320,000
+```
 
 </MultipleChoice>
 
@@ -390,5 +605,17 @@ The only disposal during Year 2 was a sale of equipment, on which Panda reported
   > This adds the gain to the cost of the equipment sold. The gain is measured from book value, so the \$70,000 of accumulated depreciation removed must be subtracted first.
 
 Roll each column forward to find the disposal. Gross cost: \$1,200,000 + \$250,000 - disposals = \$1,330,000, so the equipment sold cost \$120,000. Accumulated depreciation: \$480,000 + \$110,000 - disposals = \$520,000, so \$70,000 was removed. The equipment's book value was \$120,000 - \$70,000 = \$50,000, and the proceeds were \$50,000 + \$9,000 = \$59,000.
+
+```drawing
+id: FIG-FAR-00587
+# What was sold, and what it brought in
+text: Bars to compare. Cost of the equipment sold: $120,000: $50,000 (book value) and $70,000 (accumulated depreciation). Cash received: $59,000: $50,000 (book value) and $9,000 (gain).
+stack max=120000 Cost of the equipment sold: $120,000
+- gray 50000 $50,000 ;; Book value
+- (hatch) 70000 $70,000 ;; Accumulated depreciation
+stack max=120000 Cash received: $59,000
+- gray 50000 $50,000 ;; Book value
+- green 9000 $9,000 ;; Gain
+```
 
 </MultipleChoice>

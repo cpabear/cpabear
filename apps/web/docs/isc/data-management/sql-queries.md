@@ -70,6 +70,21 @@ In Bear Co.'s database, invoice 5007 carries CustomerID 199, but the Customers t
 
 CustomerID is the primary key of Customers and a foreign key in Invoices, linking each invoice to the customer billed. Referential integrity requires every foreign key value to match a primary key in the parent table. A database that enforced it, through a `REFERENCES` constraint, would have refused to save invoice 5007. Because Bear's does not, its reports have to reckon with an invoice whose customer cannot be checked for credit or found by an inner join.
 
+```drawing
+id: FIG-ISC-00191
+# The fault is in the link, not in either table
+text: A table. Entity integrity, What it is about: A table's own key; Broken here?: No. Domain integrity, What it is about: The values allowed; Broken here?: No. Referential integrity, What it is about: A key that points elsewhere; Broken here?: Yes.
+table Rule | What it is about | Broken here?
+- Entity integrity | A table's own key | No
+- Domain integrity | The values allowed | No
+- Referential integrity | __A key that points elsewhere__ | __Yes__
+[phone]
+table Integrity | It is about | Broken?
+- Entity | A table's own key | No
+- Domain | The values allowed | No
+- Referential | A key that points elsewhere | __Yes__
+```
+
 </MultipleChoice>
 
 ---
@@ -109,6 +124,16 @@ Grizzly Inc.'s Payments table holds 900 payments. An internal auditor whose acce
   > A `SELECT` query only reads. It builds a result to look at and changes nothing in the tables.
 
 A `SELECT` query reads the table and builds a separate result: here, 40 rows, sorted by amount. Nothing is removed, moved, or reordered in Payments. That is why an auditor is usually given access that allows `SELECT` and nothing else: the auditor can extract any data the audit needs, with no way to change the client's records, by accident or otherwise.
+
+```drawing
+id: FIG-ISC-00192
+# The result is a copy of 40 rows, and the table keeps all 900
+text: Bars to compare. The Payments table, before and after: 900 payments. The query's result: 40 payments.
+stack max=900 The Payments table, before and after
+- gray 900 900 payments
+stack max=900 The query's result
+- green 40 40 payments
+```
 
 </MultipleChoice>
 
@@ -173,6 +198,15 @@ How many rows and how many columns does the result have, respectively?
   > This is the whole table, which `SELECT *` would return. Naming two columns leaves the other four out.
 
 `SELECT` decides the columns of a result, and `WHERE` decides its rows. This query names two columns and has no `WHERE`, so it returns two columns for each of the 200 vendors. If two vendors share a name and a state, both rows come back: a query keeps repeated rows unless it is told to drop them.
+
+```drawing
+id: FIG-ISC-00193
+# `SELECT` trims the columns, and nothing trims the rows
+text: A table. Rows, In the table: 200; In the result: 200. Columns, In the table: 6; In the result: 2.
+table | In the table | In the result
+- Rows | 200 | 200
+- Columns | 6 | __2__
+```
 
 </MultipleChoice>
 
@@ -496,6 +530,21 @@ GROUP BY VendorID
 
 `GROUP BY` makes one pile for each different value it finds and returns one row for each pile. Payments holds three vendor numbers: 301 (\$2,400 + \$1,500 + \$900 = \$4,800), 302 (\$5,000 + \$5,000 = \$10,000), and 303 (\$800). Vendor 304 is missing, not listed with a zero, because a query can only group the rows it reads. To see vendors with no payments, a query has to read the list of vendors too.
 
+```drawing
+id: FIG-ISC-00194
+# Six payments make three piles, and each pile is one row
+text: Bars to compare. Vendor 301: $4,800: $2,400, $1,500 and $900. Vendor 302: $10,000: $5,000 and $5,000. Vendor 303: $800: $800.
+stack max=10000 Vendor 301: $4,800
+- green 2400 $2,400
+- green 1500 $1,500
+- green 900 $900
+stack max=10000 Vendor 302: $10,000
+- green 5000 $5,000
+- green 5000 $5,000
+stack max=10000 Vendor 303: $800
+- green 800 $800
+```
+
 </MultipleChoice>
 
 ### Errors and Wrong Answers {/* #errors-and-wrong-answers */}
@@ -537,6 +586,17 @@ An analyst at Panda Industries writes a query to list the sales invoices still u
   > Sorting by either column is valid SQL. The rows come back in an order the analyst did not want, with no error.
 
 A database reports what it cannot carry out: a table or a column that does not exist, missing quotes, or clauses in the wrong order. It has no way to know what the analyst meant. A test for the wrong year, a status left out, and the wrong sort are all valid SQL, so they run and return a result that looks as good as the right one. That is why a query that ran without an error still has to be reviewed against the purpose of the data set.
+
+```drawing
+id: FIG-ISC-00195
+# The database checks the SQL, and a person checks the purpose
+text: A table. A table that does not exist: Reports an error. The wrong year: Runs the query. A status left out: Runs the query. The wrong sort: Runs the query.
+table Mistake | What the database does
+- A table that does not exist | __Reports an error__
+- The wrong year | Runs the query
+- A status left out | Runs the query
+- The wrong sort | Runs the query
+```
 
 </MultipleChoice>
 
@@ -601,6 +661,25 @@ FROM Invoices
 
 `DISTINCT` compares whole output rows, every selected column together. The eight invoices give these pairs: 101 Paid, 102 Open, 101 Open, 103 Disputed, 102 Open again, 104 Open, 199 Open, and 103 Open. Only the second 102 Open is a repeat, so seven rows remain. Listing the combinations of two fields this way is a quick profile of the data, but its row count is a count of combinations, not of customers or of statuses.
 
+```drawing
+id: FIG-ISC-00196
+# Eight invoices fill seven pairs
+text: A table. 101, Paid: 1; Open: 1. 102, Open: 2. 103, Open: 1; Disputed: 1. 104, Open: 1. 199, Open: 1.
+table Customer | Paid | Open | Disputed
+- 101 | 1 | 1 |
+- 102 |  | __2__ |
+- 103 |  | 1 | 1
+- 104 |  | 1 |
+- 199 |  | 1 |
+[phone]
+table ID | Paid | Open | Disputed
+- 101 | 1 | 1 |
+- 102 |  | __2__ |
+- 103 |  | 1 | 1
+- 104 |  | 1 |
+- 199 |  | 1 |
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00225">
@@ -634,6 +713,25 @@ ORDER BY CreditLimit
   > Some databases sort NULLs first, but Sun Bear Sporting never reaches the sort: its NULL limit makes the `WHERE` condition unknown, so the row is dropped.
 
 The query filters first and sorts last. `>=` keeps a limit of exactly \$30,000, so Panda Industries stays in; Kodiak Partners (\$20,000) fails the test, and Sun Bear Sporting's NULL limit makes the comparison unknown, so it is dropped too. `ORDER BY CreditLimit` with no direction sorts ascending: Panda Industries (\$30,000), Polar Inc. (\$50,000), and Grizzly Inc. (\$60,000). The sort changes only the order of the three rows, never which rows are returned.
+
+```drawing
+id: FIG-ISC-00197
+# The filter keeps three, and the sort puts the smallest first
+text: A table. Panda Industries, Limit: $30,000; At least $30,000?: Yes; Place: 1. Polar Inc., Limit: 50,000; At least $30,000?: Yes; Place: 2. Grizzly Inc., Limit: 60,000; At least $30,000?: Yes; Place: 3. Kodiak Partners, Limit: 20,000; At least $30,000?: No; Place: -. Sun Bear Sporting, Limit: NULL; At least $30,000?: Unknown; Place: -.
+table Customer | Limit | At least $30,000? | Place
+- Panda Industries | $30,000 | Yes | __1__
+- Polar Inc. | 50,000 | Yes | 2
+- Grizzly Inc. | 60,000 | Yes | 3
+- Kodiak Partners | 20,000 | No | -
+- Sun Bear Sporting | `NULL` | Unknown | -
+[phone]
+table Customer | Limit | Kept? | Place
+- Panda | $30,000 | Yes | __1__
+- Polar | 50,000 | Yes | 2
+- Grizzly | 60,000 | Yes | 3
+- Kodiak | 20,000 | No | -
+- Sun Bear | `NULL` | No | -
+```
 
 </MultipleChoice>
 
@@ -895,6 +993,19 @@ CustomerID = 103 AND Status = 'Open' | read together, before OR
 
 Every invoice of customer 101 qualifies, paid invoice 5001 (\$12,000) and open invoice 5003 (\$18,000), and of customer 103's two invoices only open invoice 5008 (\$6,000) does, for \$36,000. Paid invoice 5001 has slipped into a total of open invoices. The fix is `WHERE CustomerID IN (101, 103) AND Status = 'Open'`, or parentheses around the two customer conditions, which returns the \$24,000 the analyst wanted.
 
+```drawing
+id: FIG-ISC-00198
+# A paid invoice slips into a total of open ones
+text: Bars to compare. What the analyst wanted: $24,000: $18,000 (5003, open) and $6,000 (5008, open). What the query returns: $36,000: $18,000 (5003, open), $6,000 (5008, open) and $12,000 (5001, paid).
+stack max=36000 What the analyst wanted: $24,000
+- gray 18000 $18,000 ;; 5003, open
+- gray 6000 $6,000 ;; 5008, open
+stack max=36000 What the query returns: $36,000
+- gray 18000 $18,000 ;; 5003, open
+- gray 6000 $6,000 ;; 5008, open
+- green 12000 $12,000 ;; 5001, paid
+```
+
 </MultipleChoice>
 
 #### Excluding Several Values {/* #excluding-several-values */}
@@ -932,6 +1043,23 @@ Source = 'AP' OR Source = 'AR' | from either interface
 ```
 
 The two `<>` conditions joined by `OR` are true for every entry, so that clause returns the whole table, and a test of manual entries drawn from it would be diluted with every routine interface posting.
+
+```drawing
+id: FIG-ISC-00199
+# With `OR`, every entry differs from one of the two
+text: A table. AP, Not AP AND not AR: No; Not AP OR not AR: Yes. AR, Not AP AND not AR: No; Not AP OR not AR: Yes. Payroll, Not AP AND not AR: Yes; Not AP OR not AR: Yes. Manual, Not AP AND not AR: Yes; Not AP OR not AR: Yes.
+table Source | Not AP `AND` not AR | Not AP `OR` not AR
+- AP | No | __=yellow Yes__
+- AR | No | __=yellow Yes__
+- Payroll | Yes | Yes
+- Manual | Yes | Yes
+[phone]
+table Source | With `AND` | With `OR`
+- AP | No | __=yellow Yes__
+- AR | No | __=yellow Yes__
+- Payroll | Yes | Yes
+- Manual | Yes | Yes
+```
 
 </MultipleChoice>
 
@@ -1047,6 +1175,29 @@ What total does the query return?
 
 `BETWEEN x AND y` means greater than or equal to x and less than or equal to y. Four invoices fall in the range: \$12,000 + \$18,000 + \$9,500 + \$7,000 = \$46,500. The query has no status condition, so paid invoice 5001 is included. On amounts, the inclusive endpoints are what the auditor wants. On dates that may carry a time, the same inclusiveness is the trap: the upper endpoint is the first instant of the last day, which is why the half-open form is safer for date ranges.
 
+```drawing
+id: FIG-ISC-00200
+# Both ends of the range are in it
+text: Columns for the eight invoices, from the smallest to the largest. Four are in the range: 5006, $7,000, 5004, $9,500, 5001, $12,000, and 5003, $18,000. Invoices 5007, $4,000, and 5008, $6,000, are below it, and 5005, $30,000, and 5002, $45,000, are above it.
+columns h=340 $
+- gray 5007 | 4000
+- gray 5008 | 6000
+- green 5006 | 7000
+- green 5004 | 9500
+- green 5001 | 12000
+- green 5003 | 18000
+- gray 5005 | 30000
+- gray 5002 | 45000
+[phone]
+table Invoice | Amount | In the range?
+- 5008 | $6,000 | No
+- 5006 | 7,000 | __Yes__
+- 5004 | 9,500 | Yes
+- 5001 | 12,000 | Yes
+- 5003 | 18,000 | __Yes__
+- 5005 | 30,000 | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00230">
@@ -1076,6 +1227,21 @@ Which of the following `WHERE` clauses returns the same rows as `WHERE CustomerI
   > `IN` matches any value in its list, so it is shorthand for one equality test per value, joined by `OR`.
 
 `IN (102, 104)` returns invoices 5002 and 5005 for customer 102 and 5006 for customer 104, \$82,000 in all. Written out, it is `CustomerID = 102 OR CustomerID = 104`. A range test sweeps in every value between its endpoints, and a `NOT IN` list sweeps in every value not listed, including values nobody expected, such as customer 199. When the population is a known list of values, `IN` states it exactly.
+
+```drawing
+id: FIG-ISC-00201
+# Only the list names exactly the customers wanted
+text: A table. IN (102, 104): 102 and 104. BETWEEN 102 AND 104: 102, 103, and 104. NOT IN (101, 103): 102, 104, and 199.
+table `WHERE CustomerID` | Customers returned
+- `IN (102, 104)` | __102 and 104__
+- `BETWEEN 102 AND 104` | 102, 103, and 104
+- `NOT IN (101, 103)` | 102, 104, and 199
+[phone]
+table Test | Customers
+- `IN (102, 104)` | __102, 104__
+- `BETWEEN 102 AND 104` | 102, 103, 104
+- `NOT IN (101, 103)` | 102, 104, 199
+```
 
 </MultipleChoice>
 
@@ -1124,6 +1290,25 @@ Which customers does the query return?
 
 A comparison with NULL is unknown, and `NOT` does not change that: not unknown is still unknown. So the query returns Panda Industries and Kodiak Partners and silently leaves out Sun Bear Sporting, the customer with no limit at all, which a credit review most needs to see. Adding `OR CreditLimit IS NULL` brings it in. Whenever a filtered field can be empty, write the test for the empty rows explicitly.
 
+```drawing
+id: FIG-ISC-00202
+# `NOT` turns a yes into a no, but unknown stays unknown
+text: A table. Polar Inc., Limit above $40,000?: Yes; After NOT: No; Returned?: No. Grizzly Inc., Limit above $40,000?: Yes; After NOT: No; Returned?: No. Panda Industries, Limit above $40,000?: No; After NOT: Yes; Returned?: Yes. Kodiak Partners, Limit above $40,000?: No; After NOT: Yes; Returned?: Yes. Sun Bear Sporting, Limit above $40,000?: Unknown; After NOT: Unknown; Returned?: No.
+table Customer | Limit above $40,000? | After `NOT` | Returned?
+- Polar Inc. | Yes | No | No
+- Grizzly Inc. | Yes | No | No
+- Panda Industries | No | Yes | Yes
+- Kodiak Partners | No | Yes | Yes
+- Sun Bear Sporting | Unknown | Unknown | __No__
+[phone]
+table Customer | Above? | After `NOT`
+- Polar | Yes | No
+- Grizzly | Yes | No
+- Panda | No | __Yes__
+- Kodiak | No | __Yes__
+- Sun Bear | Unknown | Unknown
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00232">
@@ -1159,6 +1344,15 @@ What total does the query return?
   > This counts the two orders with no status as unpaid. A comparison with NULL is unknown, not true, so `WHERE` drops orders 803 and 806.
 
 `<>` keeps the rows whose status is known to differ from Paid. Orders 803 and 806 have a NULL status, so the comparison is unknown and `WHERE` discards them, leaving \$3,500 + \$800 + \$1,500 = \$5,800. The \$3,800 of orders with no status may well be unpaid, and a total of unpaid orders should include them or report them separately: `WHERE Status <> 'Paid' OR Status IS NULL` returns \$9,600.
+
+```drawing
+id: FIG-ISC-00203
+# Orders with no status drop out of the total
+text: A bar. Orders not marked Paid: $9,600: $5,800 (in the total: Open or Disputed) and $3,800 (no status: dropped).
+stack max=9600 Orders not marked Paid: $9,600
+- green 5800 $5,800 ;; In the total: Open or Disputed
+- (hatch) 3800 $3,800 ;; No status: dropped
+```
 
 </MultipleChoice>
 
@@ -1217,6 +1411,18 @@ Discount | NULL makes the whole row NULL
 
 Line 1 is 10 × \$100 - \$50 = \$950, line 3 is 20 × \$50 - \$0 = \$1,000, and line 4 is 8 × \$125 - \$100 = \$900. Line 2 is 5 × \$200 minus an unknown discount, which is unknown, so its result is NULL, and `SUM` ignores it: \$950 + \$1,000 + \$900 = \$2,850. The \$1,000 of sales on line 2 has vanished from the total without an error. `COALESCE(Discount, 0)` inside the expression would bring it back, giving \$3,850, if a missing discount really means no discount.
 
+```drawing
+id: FIG-ISC-00204
+# One missing discount takes a $1,000 sale with it
+text: A table. 1, Sale: $1,000; Discount: $50; Net: $950. 2, Sale: 1,000; Discount: NULL; Net: NULL. 3, Sale: 1,000; Discount: 0; Net: 1,000. 4, Sale: 1,000; Discount: 100; Net: 900. SUM, Net: $2,850.
+table Line | Sale | Discount | Net
+- 1 | $1,000 | $50 | $950
+- 2 | 1,000 | `NULL` | __`NULL`__
+- 3 | 1,000 | 0 | 1,000
+- 4 | 1,000 | 100 | 900
+- (total) `SUM` | | | $2,850
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00234">
@@ -1257,6 +1463,44 @@ COALESCE(CreditLimit, 0) | the limit, or 0 if it is NULL
 ```
 
 Without `COALESCE`, `AVG` would ignore Sun Bear Sporting and return \$33,333 (rounded). Which figure is useful depends on the question: \$25,000 is the average credit approved per customer, counting a customer with no limit as approved for nothing, and \$33,333 is the average of the limits on file.
+
+```drawing
+id: FIG-ISC-00205
+# As a zero, the missing limit pulls the average down
+text: Columns for the four customers outside New York, with a line at their average, $25,000. Polar has a limit of $50,000, Panda $30,000, and Kodiak $20,000. Sun Bear's missing limit counts as $0.
+svg h=420 w=1500
+<column x="10" y="10" width="170" height="300" class="gray" />
+<text x="95" y="360" text-anchor="middle">$50,000</text>
+<text class="ax" x="95" y="406" text-anchor="middle">Polar</text>
+<column x="215" y="130" width="170" height="180" class="gray" />
+<text x="300" y="360" text-anchor="middle">$30,000</text>
+<text class="ax" x="300" y="406" text-anchor="middle">Panda</text>
+<column x="420" y="190" width="170" height="120" class="gray" />
+<text x="505" y="360" text-anchor="middle">$20,000</text>
+<text class="ax" x="505" y="406" text-anchor="middle">Kodiak</text>
+<column x="625" y="310" width="170" height="0" class="green" />
+<text x="710" y="360" text-anchor="middle" font-weight="500">$0</text>
+<text class="ax" x="710" y="406" text-anchor="middle">Sun Bear</text>
+<path d="M0 310H820" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M0 160H820" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text x="840" y="172" font-weight="500">Average: $25,000</text>
+[phone]
+svg h=362 w=760
+<text class="ax" x="0" y="106">Polar</text>
+<text x="270" y="106" text-anchor="end">$50,000</text>
+<bar x="290" y="66" width="470" height="56" class="gray" />
+<text class="ax" x="0" y="180">Panda</text>
+<text x="270" y="180" text-anchor="end">$30,000</text>
+<bar x="290" y="140" width="282" height="56" class="gray" />
+<text class="ax" x="0" y="254">Kodiak</text>
+<text x="270" y="254" text-anchor="end">$20,000</text>
+<bar x="290" y="214" width="188" height="56" class="gray" />
+<text class="ax" x="0" y="328">Sun Bear</text>
+<text x="270" y="328" text-anchor="end" font-weight="500">$0</text>
+<bar x="290" y="288" width="0" height="56" class="green" />
+<path d="M525 50V362" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text x="525" y="34" text-anchor="middle" font-weight="500">Average: $25,000</text>
+```
 
 </MultipleChoice>
 
@@ -1366,6 +1610,25 @@ WHERE Department = 'Sales'
 
 `WHERE` keeps the four Sales rows. Aggregate functions other than `COUNT(*)` ignore NULLs, so `AVG` skips employee 22 and averages the other three, including employee 24's zero: \$6,000 ÷ 3 = \$2,000. A NULL means unknown; a zero is a known amount. For the same rows, `COUNT(*)` would return 4 and `COUNT(Bonus)` 3, and that gap is a quick measure of missing data.
 
+```drawing
+id: FIG-ISC-00206
+# A zero counts in the average, and a `NULL` does not
+text: A table. 21, Bonus: $4,500; Employees averaged: 1. 22, Bonus: NULL; Employees averaged: 0. 23, Bonus: 1,500; Employees averaged: 1. 24, Bonus: 0; Employees averaged: 1. Total, Bonus: $6,000; Employees averaged: 3.
+table Sales employee | Bonus | Employees averaged
+- 21 | $4,500 | 1
+- 22 | `NULL` | __0__
+- 23 | 1,500 | 1
+- 24 | 0 | __1__
+- (total) Total | $6,000 | 3
+[phone]
+table Employee | Bonus | Counted
+- 21 | $4,500 | 1
+- 22 | `NULL` | __0__
+- 23 | 1,500 | 1
+- 24 | 0 | __1__
+- (total) Total | $6,000 | 3
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00236">
@@ -1401,6 +1664,53 @@ WHERE Amount < 10000
   > This is the number of different customers in the whole table. `WHERE` keeps only invoices under \$10,000, and customers 101 and 102 have none.
 
 `WHERE` runs first and keeps invoices 5004 (\$9,500), 5006 (\$7,000), 5007 (\$4,000), and 5008 (\$6,000). `COUNT(DISTINCT CustomerID)` then counts the different customer IDs among them: 103, 104, and 199, or 3. For the same rows, `COUNT(*)` would return 4. Because the count comes from Invoices alone, customer 199 is counted even though it has no master record.
+
+```drawing
+id: FIG-ISC-00207
+# Two of the four invoices lead to the same customer
+text: The four invoices under $10,000 on the left, joined by lines to the customers billed. Invoices 5004, $9,500, and 5008, $6,000, both lead to customer 103, 5006, $7,000, to customer 104, and 5007, $4,000, to customer 199. That makes three customers.
+svg h=320 w=1500
+<text class="ax" x="16" y="34">Invoices under $10,000</text>
+<text class="ax" x="776" y="34">Customers</text>
+<path class="gr" d="M0 58H500" />
+<path class="gr" d="M760 58H1060" />
+<path d="M514 224C630 224 630 160 746 160" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M514 288C630 288 630 224 746 224" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M514 96C630 96 630 96 746 96" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M514 160C630 160 630 96 746 96" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="16" y="109">5004</text>
+<text x="484" y="109" text-anchor="end">$9,500</text>
+<text x="16" y="173">5008</text>
+<text x="484" y="173" text-anchor="end">$6,000</text>
+<text x="16" y="237">5006</text>
+<text x="484" y="237" text-anchor="end">$7,000</text>
+<text x="16" y="301">5007</text>
+<text x="484" y="301" text-anchor="end">$4,000</text>
+<text x="776" y="109">103</text>
+<text x="776" y="173">104</text>
+<text x="776" y="237">199</text>
+[phone]
+svg h=320 w=760
+<text class="ax" x="16" y="34">Invoices under $10,000</text>
+<text class="ax" x="536" y="34">Customers</text>
+<path class="gr" d="M0 58H400" />
+<path class="gr" d="M520 58H760" />
+<path d="M414 224C460 224 460 160 506 160" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M414 288C460 288 460 224 506 224" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M414 96C460 96 460 96 506 96" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M414 160C460 160 460 96 506 96" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="16" y="109">5004</text>
+<text x="384" y="109" text-anchor="end">$9,500</text>
+<text x="16" y="173">5008</text>
+<text x="384" y="173" text-anchor="end">$6,000</text>
+<text x="16" y="237">5006</text>
+<text x="384" y="237" text-anchor="end">$7,000</text>
+<text x="16" y="301">5007</text>
+<text x="384" y="301" text-anchor="end">$4,000</text>
+<text x="536" y="109">103</text>
+<text x="536" y="173">104</text>
+<text x="536" y="237">199</text>
+```
 
 </MultipleChoice>
 
@@ -1444,6 +1754,21 @@ WHERE Amount > 50000
   > That is what happens when the query has a `GROUP BY`, since no rows form no groups. Without one, aggregate functions always return a single row.
 
 The largest invoice is \$45,000, so `WHERE Amount > 50000` keeps nothing. A query with aggregate functions and no `GROUP BY` still returns one row: `COUNT(*)` reports 0, and `SUM` and `MAX`, which have no values to add or compare, report NULL. A reviewer who sees a blank total should check the count and the filter before concluding that no large invoices exist. Here the result is right, but the same blank would appear if the filter had been mistyped.
+
+```drawing
+id: FIG-ISC-00208
+# With no rows, only the count has an answer
+text: A table. Invoices, What it asks: How many are there?; Answer: 0. Total, What it asks: What do they add up to?; Answer: NULL. Largest, What it asks: Which is the largest?; Answer: NULL.
+table Column | What it asks | Answer
+- `Invoices` | How many are there? | __0__
+- `Total` | What do they add up to? | `NULL`
+- `Largest` | Which is the largest? | `NULL`
+[phone]
+table Column | It asks | Answer
+- `Invoices` | How many? | __0__
+- `Total` | The sum? | `NULL`
+- `Largest` | The largest? | `NULL`
+```
 
 </MultipleChoice>
 
@@ -1620,6 +1945,25 @@ HAVING COUNT(*) > 1 | tests each group
 
 The six open invoices are 5002 and 5005 (customer 102), 5003 (101), 5006 (104), 5007 (199), and 5008 (103). Only customer 102 has more than one, so the result is one row: customer 102, 2 invoices, \$75,000.
 
+```drawing
+id: FIG-ISC-00209
+# Only one group has more than one open invoice
+text: A table. 101, Open invoices: 5003; Count: 1; Returned?: No. 102, Open invoices: 5002 and 5005; Count: 2; Returned?: Yes. 103, Open invoices: 5008; Count: 1; Returned?: No. 104, Open invoices: 5006; Count: 1; Returned?: No. 199, Open invoices: 5007; Count: 1; Returned?: No.
+table Customer | Open invoices | Count | Returned?
+- 101 | 5003 | 1 | No
+- 102 | 5002 and 5005 | __2__ | Yes
+- 103 | 5008 | 1 | No
+- 104 | 5006 | 1 | No
+- 199 | 5007 | 1 | No
+[phone]
+table Customer | Open | Returned?
+- 101 | 1 | No
+- 102 | __2__ | Yes
+- 103 | 1 | No
+- 104 | 1 | No
+- 199 | 1 | No
+```
+
 </MultipleChoice>
 
 #### NULLs in Groups {/* #nulls-in-groups */}
@@ -1674,6 +2018,21 @@ What does the result show for the claims with no approver?
   > The group is right, but `COUNT(ApproverID)` counts only rows where ApproverID has a value, and no row in this group has one.
 
 `GROUP BY` puts all rows with a NULL ApproverID into one group, so the result has three rows: M12 (2 claims, \$1,100), M15 (1 claim, \$300), and NULL (3 claims, \$2,400). Within the NULL group, `COUNT(*)` counts rows and returns 3, while `COUNT(ApproverID)` counts values and returns 0. The NULL group is the finding: \$2,400 of claims were paid with no approval recorded, and a reviewer reading the summary should treat that row as an exception, not as a blank line.
+
+```drawing
+id: FIG-ISC-00210
+# The claims with no approver share one row
+text: A table. M12, Claims: 2; Approved: 2; Total: $1,100. M15, Claims: 1; Approved: 1; Total: 300. NULL, Claims: 3; Approved: 0; Total: 2,400.
+table `ApproverID` | `Claims` | `Approved` | `Total`
+- M12 | 2 | 2 | $1,100
+- M15 | 1 | 1 | 300
+- __`NULL`__ | 3 | 0 | 2,400
+[phone]
+table Approver | Claims | Approved | Total
+- M12 | 2 | 2 | $1,100
+- M15 | 1 | 1 | 300
+- __`NULL`__ | 3 | 0 | 2,400
+```
 
 </MultipleChoice>
 
@@ -1772,6 +2131,16 @@ How many rows does the result have, and what total does it show for the Over 30 
 
 `CASE` tests its conditions in order and stops at the first true one. Every invoice more than 30 days past due goes to Over 30, including the two more than 90 days past due: \$3,000 + \$8,000 + \$2,200 + \$1,500 = \$14,700. The other three invoices, including 7104 at exactly 30 days, fall to Current (\$11,500). The Over 90 test is never reached, so the result has two rows, and the report hides \$10,200 of the oldest balances inside a younger band. Testing `> 90` first fixes it: Over 90 \$10,200, Over 30 \$4,500, and Current \$11,500.
 
+```drawing
+id: FIG-ISC-00211
+# The first test takes everything the second was meant for
+text: Questions in order. More than 30 days past due? If yes: Over 30: $14,700. More than 90 days past due? If yes: Over 90: no invoice is left. At the end: Current: $11,500.
+fork
+- More than 30 days past due? | Yes > Over 30: $14,700
+- More than 90 days past due? | Yes > Over 90: no invoice is left
+- (end) Current: $11,500
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00241">
@@ -1814,6 +2183,16 @@ Where does disputed invoice 5004 appear in the result?
   > Invoice 5004 matches neither `WHEN`, and the expression has no `ELSE`, so its category is NULL, and `GROUP BY` puts it in a NULL group of its own.
 
 With no `ELSE`, `CASE` returns NULL for any row that meets none of its conditions. The result has three rows: Unpaid (\$110,000), Collected (\$12,000), and NULL (\$9,500, invoice 5004). The totals still reconcile to the table's \$131,500, which is how a reviewer would notice the third row, but a report that labels only the Unpaid and Collected lines leaves the disputed receivable out of both. Testing `Status IN ('Open', 'Disputed')` for Unpaid, or adding an `ELSE` that names the leftover rows, fixes the summary.
+
+```drawing
+id: FIG-ISC-00212
+# The disputed invoice is in the total, under no name
+text: A bar. The three rows add up to $131,500: $110,000 (Unpaid), $12,000 (Collected) and $9,500 (NULL).
+stack max=131500 The three rows add up to $131,500
+- gray 110000 $110,000 ;; Unpaid
+- gray 12000 $12,000 ;; Collected
+- green 9500 $9,500 ;; `NULL`
+```
 
 </MultipleChoice>
 
@@ -1915,6 +2294,18 @@ ORDER BY Total DESC
 
 Processing order explains the result. `GROUP BY` forms one group per customer, `SELECT` computes and names each total, and `ORDER BY`, the last step, sorts on that name: 102 (\$75,000), 101 (\$30,000), 103 (\$15,500), 104 (\$7,000), and 199 (\$4,000). The same alias in a `WHERE` clause would fail, because `WHERE` runs before the totals exist; a filter on the total belongs in `HAVING`, written with the aggregate itself.
 
+```drawing
+id: FIG-ISC-00213
+# The customers, sorted by their totals
+text: Columns for the total of each customer's invoices, in the order of the result: 102, $75,000, then 101, $30,000, 103, $15,500, 104, $7,000, and 199, $4,000.
+columns h=340 $
+- green 102 | 75000
+- gray 101 | 30000
+- gray 103 | 15500
+- gray 104 | 7000
+- gray 199 | 4000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00243">
@@ -1956,6 +2347,23 @@ Inc.' | then these letters, at the end
 
 `COUNT(*)` counts rows whatever their values, giving 3, while `SUM(CreditLimit)` adds only the values present: \$30,000 + \$20,000 = \$50,000. The pairing hides something a reviewer should notice: one of the three customers counted has no limit at all, which `COUNT(CreditLimit)`, returning 2, would reveal.
 
+```drawing
+id: FIG-ISC-00214
+# Three customers are counted, and only two have a limit
+text: A table. Panda Industries, Counted: 1; Limit: $30,000. Kodiak Partners, Counted: 1; Limit: 20,000. Sun Bear Sporting, Counted: 1; Limit: NULL. Result, Counted: 3; Limit: $50,000.
+table Name does not end in Inc. | Counted | Limit
+- Panda Industries | 1 | $30,000
+- Kodiak Partners | 1 | 20,000
+- Sun Bear Sporting | __1__ | __`NULL`__
+- (total) Result | 3 | $50,000
+[phone]
+table Customer | Counted | Limit
+- Panda | 1 | $30,000
+- Kodiak | 1 | 20,000
+- Sun Bear | __1__ | __`NULL`__
+- (total) Result | 3 | $50,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00244">
@@ -1972,6 +2380,25 @@ Kodiak Corp.'s Orders table holds six orders with these statuses: Paid, Open, NU
   > The list is right, but `COUNT(DISTINCT Status)` ignores NULLs. It counts only values that are present.
 
 `DISTINCT` removes repeated output rows and treats all NULLs as one value, so the list has four rows: Paid, Open, Disputed, and a NULL. `COUNT(DISTINCT Status)` counts the different values that are present and skips NULLs, so it returns 3. The difference of one is the signal that some orders have no status at all. `COUNT(*)` would return 6 and `COUNT(Status)` 4, a gap of two orders with no status.
+
+```drawing
+id: FIG-ISC-00215
+# The list shows the `NULL`, and the count skips it
+text: A table. Paid, DISTINCT lists: 1; COUNT(DISTINCT) counts: 1. Open, twice, DISTINCT lists: 1; COUNT(DISTINCT) counts: 1. Disputed, DISTINCT lists: 1; COUNT(DISTINCT) counts: 1. NULL, twice, DISTINCT lists: 1; COUNT(DISTINCT) counts: 0. Result, DISTINCT lists: 4; COUNT(DISTINCT) counts: 3.
+table Status | `DISTINCT` lists | `COUNT(DISTINCT)` counts
+- Paid | 1 | 1
+- Open, twice | 1 | 1
+- Disputed | 1 | 1
+- `NULL`, twice | 1 | __0__
+- (total) Result | 4 | 3
+[phone]
+table Status | Listed | Counted
+- Paid | 1 | 1
+- Open, twice | 1 | 1
+- Disputed | 1 | 1
+- `NULL`, twice | 1 | __0__
+- (total) Result | 4 | 3
+```
 
 </MultipleChoice>
 
@@ -2002,6 +2429,16 @@ Under standard SQL, which of these queries fails with an error?
   > CustomerID is grouped and Amount is summed, so the query is valid. The `WHERE` clause filters rows before grouping, as it may.
 
 Every column in a grouped query's `SELECT` list must either appear in the `GROUP BY` or sit inside an aggregate function, because the result has one row per group and each column must have one value for that row. Grouping by CustomerID gives customer 101 one row, but its invoices carry two statuses, Paid and Open, as customer 103's carry Disputed and Open, so the database cannot choose and rejects the query. (SQLite, and MySQL with `ONLY_FULL_GROUP_BY` off, would instead run it and show the status of any one of each customer's invoices, a result that looks valid but is not.) Adding Status to the `GROUP BY` would make it valid, with one row for each combination of customer and status.
+
+```drawing
+id: FIG-ISC-00216
+# One row has room for one status, and customer 101 has two
+text: A table. Invoice 5001, Status: Paid; Amount: $12,000. Invoice 5003, Status: Open; Amount: 18,000. Its one row, Status: Which one?; Amount: $30,000.
+table Customer 101 | Status | Amount
+- Invoice 5001 | Paid | $12,000
+- Invoice 5003 | Open | 18,000
+- (total) Its one row | __=yellow Which one?__ | $30,000
+```
 
 </MultipleChoice>
 
@@ -2053,5 +2490,24 @@ END
 ```
 
 The two tests look as if they cover every possible limit, yet a third band appears. The bands total 5 customers, which reconciles to the table.
+
+```drawing
+id: FIG-ISC-00217
+# A missing limit fails both tests and lands in `ELSE`
+text: A table. Polar Inc., $40,000 or more?: Yes; Band: High. Grizzly Inc., $40,000 or more?: Yes; Band: High. Panda Industries, $40,000 or more?: No; Less than $40,000?: Yes; Band: Low. Kodiak Partners, $40,000 or more?: No; Less than $40,000?: Yes; Band: Low. Sun Bear Sporting, $40,000 or more?: Unknown; Less than $40,000?: Unknown; Band: None.
+table Customer | $40,000 or more? | Less than $40,000? | Band
+- Polar Inc. | Yes | | High
+- Grizzly Inc. | Yes | | High
+- Panda Industries | No | Yes | Low
+- Kodiak Partners | No | Yes | Low
+- Sun Bear Sporting | Unknown | Unknown | __None__
+[phone]
+table Customer | Limit | Band
+- Polar | $50,000 | High
+- Grizzly | 60,000 | High
+- Panda | 30,000 | Low
+- Kodiak | 20,000 | Low
+- Sun Bear | `NULL` | __None__
+```
 
 </MultipleChoice>

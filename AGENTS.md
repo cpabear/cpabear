@@ -322,6 +322,7 @@ apps/web/
 │   ├── fetch-git-history.mjs # Fetches full git history before a build, for page update dates
 │   ├── check-drawings.ts     # Draws the `drawing` fences of a chapter or a practice set, finds what is wrong with them, and takes their pictures (npm run check-drawings)
 │   ├── check-questions.mjs   # Lints practice questions, heading IDs, and question IDs (npm run check-questions)
+│   ├── question_drawings.py  # Shows a chapter's questions in few words, and tries and puts in the drawings of their explanations, a batch at a time
 │   ├── rich-text.ts          # Turns the Markdown of a card or a question into data for the app
 │   ├── tsconfig.json         # Checks the scripts in TypeScript, with Node's and the Worker's types
 │   ├── write-app-content.ts  # Writes the cards and questions for the app, near the end of a build
@@ -725,6 +726,7 @@ bridge h=360 $
 - **Only there.** The build fails on a drawing in a stem, a choice, or a choice's own explanation, where it would give the answer away or crowd the choices.
 - **The explanation stays whole without it,** in words, as with any component.
 - **On a phone,** a `bridge` of four columns or more needs a `[phone]` drawing, usually a `table` of the same amounts.
+- **A chapter at a time.** `scripts/question_drawings.py` prints a chapter's questions, draws a batch to look at, and puts it in. `content/research/question-drawings.md` has the steps, the blocks, and what makes a good one. [TODO.md](TODO.md) lists the chapters that have theirs.
 - **Ask AI and search** get the title and the `text:` line. The app drops the drawing (`withoutDrawings` in `plugins/remark-drawings.ts`; see [TODO.md](TODO.md)).
 
 ### Practice Sets
