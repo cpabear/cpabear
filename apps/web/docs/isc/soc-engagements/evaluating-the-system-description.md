@@ -216,6 +216,19 @@ In Panda Industries' SOC 2® Type 2 examination, management withholds help desk 
 
 The service auditor has not found a misstatement; it lacks evidence about whether the incident disclosures are complete. That is a scope limitation. When the possible effects could be material but are confined to a specific part of the description, the service auditor expresses a qualified opinion on the description, except for the possible effects of the matter; when they could be material and pervasive, it disclaims an opinion. Because management imposed the limitation, the service auditor also considered withdrawing, and decided to stay.
 
+```drawing
+id: FIG-ISC-00731
+# Missing evidence has its own pair of opinions
+text: A table. A misstatement left uncorrected, Confined to one part: Qualified; Pervasive: Adverse. Evidence that management withholds, Confined to one part: Qualified; Pervasive: Disclaimer.
+table The problem | Confined to one part | Pervasive
+- A misstatement left uncorrected | Qualified | Adverse
+- __Evidence that management withholds__ | __Qualified__ | Disclaimer
+[phone]
+table The problem | Confined | Pervasive
+- Misstated | Qualified | Adverse
+- __No evidence__ | __Qualified__ | Disclaimer
+```
+
 </MultipleChoice>
 
 #### When Management Corrects the Description {/* #when-management-corrects-the-description */}
@@ -378,6 +391,15 @@ Users at 420 of Polar Inc.'s 1,850 customers sign in to Polar Ledger through the
 
 DC6 asks for the controls that management, in designing the system, assumed user entities would perform and that are necessary with the service organization's controls to meet the commitments. When a customer's own identity provider authenticates its users, Polar's commitment to restrict access to authorized users depends on that customer enforcing strong authentication, including multi-factor authentication. Because 22.7% of customers sign in this way, the CUEC is necessary and must be added.
 
+```drawing
+id: FIG-ISC-00732
+# For 420 customers, Polar's MFA never runs
+text: A bar. Polar's 1,850 customers: 1,430 (sign in to Polar, which can require MFA) and 420 (sign in at their own company).
+stack max=1850 Polar's 1,850 customers
+- gray 1430 1,430 ;; Sign in to Polar, which can require MFA
+- green 420 420 ;; Sign in at their own company
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00719">
@@ -430,6 +452,15 @@ During Polar Inc.'s SOC 2® Type 2 examination period, automatic failover failed
   > DC2 asks for the commitments Polar actually made. Rewriting them to fit what happened would misstate them; the incident disclosure shows that the commitment was missed.
 
 Disclosure and evaluation are separate. DC4 requires the description to disclose the incident, and once it does, the description is right on that point. But the failure behind the outage, a failover configuration not updated when the database changed, still bears on whether the controls were suitably designed and operated effectively. The service auditor evaluates whether criteria such as A1.2 and CC8.1 were met; if they were not, the opinions on design or operating effectiveness are modified even though the opinion on the description is not.
+
+```drawing
+id: FIG-ISC-00733
+# Telling about the outage settles only the first question
+text: Is the outage disclosed?: Yes: nothing wrong with the description. Did the controls meet A1.2 and CC8.1?: Still to be evaluated.
+cards h=190
+- ![report] Is the outage disclosed? ;; Yes: nothing wrong with the description
+- ![servers] Did the controls meet A1.2 and CC8.1? ;; __Still to be evaluated__
+```
 
 </MultipleChoice>
 
@@ -538,6 +569,16 @@ Automated rules, which the IT team updates about 40 times a year, adjudicate mos
 
 When a SOC 1® description relies on automated processing, a reasonable set of control objectives usually includes objectives for the IT general controls that support it, such as program changes and logical access. Kodiak's adjudication rules determine the plan costs employers record, and they change about 40 times a year, so user auditors need assurance that each change was authorized, tested, and approved. Availability and consent belong to SOC 2® categories, and a reconciliation by employers is a CUEC rather than a Kodiak objective.
 
+```drawing
+id: FIG-ISC-00734
+# One change to a rule reaches every employer's books
+text: The IT team: 40 rule updates a year. The rules: Decide most medical claims. Employers: Record the plan costs.
+cards h=190
+- ![typing] The IT team ;; __40 rule updates a year__
+- ![code-screen] The rules ;; Decide most medical claims
+- ![ledger] Employers ;; Record the plan costs
+```
+
 </MultipleChoice>
 
 ---
@@ -610,6 +651,19 @@ Kodiak Corp.'s SOC 2® Type 2 description states that every server is scanned fo
 
 A described control that has never been performed is a misstatement of fact in the description. Because management refuses to remove it, the service auditor modifies the opinion on the description, with a paragraph stating that the control was not implemented. Separately, the service auditor evaluates whether the criteria are met without the control. CC7.1 is not, a design deficiency, so the opinions on the controls are modified as well. Nothing is reported as a deviation, because there was never a control to deviate from.
 
+```drawing
+id: FIG-ISC-00735
+# One scan that never ran causes two problems
+text: The description: Says every server is scanned monthly; Misstated, and not corrected. The controls: Nothing else detects vulnerabilities; CC7.1 is not met.
+buckets
+- ![report] The description
+  - Says every server is scanned monthly
+  - __Misstated, and not corrected__
+- ![servers] The controls
+  - Nothing else detects vulnerabilities
+  - __CC7.1 is not met__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00727">
@@ -627,6 +681,16 @@ Illini Entertainment uses Polar Ledger and reads Polar Inc.'s SOC 2® Type 2 rep
 
 The description is a subject matter of its own, and the opinion on it is separate from the opinions on design and operating effectiveness. An unmodified opinion on the description means the description is presented in accordance with the description criteria; it says nothing about whether the controls worked. That is the job of the opinion on operating effectiveness, qualified here for one access control. Illini can rely on the description and on the opinion on design, and it should consider how the failed control affects its own use of Polar Ledger.
 
+```drawing
+id: FIG-ISC-00736
+# Three opinions answer three questions
+text: A table. Description, What it asks: Is the system shown as it is?; Polar's report: Unmodified. Design, What it asks: Could the controls meet the criteria?; Polar's report: Unmodified. Operation, What it asks: Did they work all period?; Polar's report: Qualified.
+table The opinion on | What it asks | Polar's report
+- Description | Is the system shown as it is? | Unmodified
+- Design | Could the controls meet the criteria? | Unmodified
+- Operation | Did they work all period? | __Qualified__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00728">
@@ -643,5 +707,16 @@ The controls of a managed service provider that runs Grizzly Inc.'s network oper
   > A pervasive misstatement of the description leads to an adverse opinion on it, and when any of the three opinions is adverse, the SOC 2® guide says the others should be adverse too.
 
 Omitting a subservice organization altogether is often pervasive, because it distorts several criteria at once: the components under DC3, the controls under DC5, and the subservice organization disclosures under DC7. A material and pervasive misstatement that management will not correct leads to an adverse opinion on the description, and the SOC 2® guide says that if any of the three opinions is adverse, the others should be adverse too. A qualified opinion fits a misstatement confined to one part, and a disclaimer follows from omitting an applicable criterion, not from misstating the description.
+
+```drawing
+id: FIG-ISC-00737
+# One missing provider distorts three parts of the description
+text: The provider is left out: DC3: The system's components; DC5: Who performs the controls; DC7: Subservice organizations.
+tree
+- The provider is left out
+  - DC3 ;; The system's components
+  - DC5 ;; Who performs the controls
+  - DC7 ;; Subservice organizations
+```
 
 </MultipleChoice>

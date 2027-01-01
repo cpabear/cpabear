@@ -27,6 +27,18 @@ Grizzly Inc. commits to backing up customers' data every day (A1.2). Its nightly
 
 Design asks whether a control, performed as described, would provide reasonable assurance that the commitment is achieved. The service auditor identifies the risks to the commitment, here a nightly job that sometimes fails, and asks whether the controls would prevent the failure, or detect and correct it, in time. Grizzly's morning review catches every failed job and reruns it the same day, so the commitment to a backup every day would still be met. The frequent failures may be worth raising with management, but they do not make the control deficient. Whether the operator actually performed the review throughout the period is the separate question of operating effectiveness.
 
+```drawing
+id: FIG-ISC-00780
+# The backup fails at night and is made good by day's end
+text: A timeline. Night: The backup job fails. Morning: The operator reads the report. Same day: The rerun finishes. End of the day: Commitment. A period: Caught and corrected in time.
+timeline 0..3
+- 0 w=340 Night ;; The backup job fails
+- 1 w=400 Morning ;; The operator reads the report
+- 2 w=340 Same day ;; The rerun finishes
+- 3 w=340 End of the day ;; Commitment
+- span green 0..2 __Caught and corrected in time__
+```
+
 </MultipleChoice>
 
 ## Operating Effectiveness {/* #operating-effectiveness */}
@@ -132,6 +144,16 @@ Polar Inc.'s identity system disables accounts within 24 hours after HR records 
 
 The service auditor investigates the nature and cause of every deviation, and management's explanation is itself evidence to corroborate. A system change is one possible cause, and the system's own records can confirm it: the change record for the May 2 update and the error logs for the connection to the HR system. If they bear out the explanation, the cause affected every termination in the window, so the service auditor would examine all terminations recorded from May 2 to May 6 rather than draw more items at random.
 
+```drawing
+id: FIG-ISC-00781
+# If the records agree, one window holds every late case
+text: A timeline. May 2: Update breaks the connection. May 6: Connection works again. A period: Examine every termination here.
+timeline 0..8
+- 2 w=420 May 2 ;; Update breaks the connection
+- 6 w=420 May 6 ;; Connection works again
+- span green 2..6 __Examine every termination here__
+```
+
 </MultipleChoice>
 
 ## Isolated or Systematic {/* #isolated-or-systematic */}
@@ -174,6 +196,16 @@ Polar Inc. commits to deleting customers' data within 90 days after their contra
 
 A redundant or compensating control can carry a criterion when the main control fails, but only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment. Polar's annual scan meets the first two conditions, but a scan once a year could leave a customer's data in storage for many months after the 90-day deadline. Like a quarterly access review set against a commitment to remove access within 24 hours, it comes too late to make up for the deletion control. The 3 deviations are reported in the results either way.
 
+```drawing
+id: FIG-ISC-00782
+# The yearly scan could come months too late
+text: Days that a customer's data may stay after the contract ends. Polar promises to delete it within 90 days. The next yearly scan could be as much as 365 days away.
+stack max=365 The commitment
+- gray 90 90 days
+stack max=365 The wait for the next scan
+- green 365 Up to a year
+```
+
 </MultipleChoice>
 
 ## Is the Criterion Still Met? {/* #is-the-criterion-still-met */}
@@ -194,6 +226,18 @@ In Bear Co.'s SOC 2® Type 2 examination, the service auditor tested four contro
   > A routine patch one day late is a short lapse with little risk. The longer and more sensitive the failure, the more it weighs.
 
 The conclusion that drives the opinion is reached for the criterion as a whole, weighing the deviation rate against the tolerable rate along with qualitative factors: whether privileged access or sensitive data was involved, how long the failure lasted, whether it was intentional, and whether a commitment actually failed. The four rates are the same and harm is not the test, so the qualitative factors decide. Unapproved access to clients' tax records, left in place for four months, involves sensitive data and a long failure, and could lead the service auditor to conclude that its criterion was not met. All four deviations are still reported in the results.
+
+```drawing
+id: FIG-ISC-00783
+# All were 1 in 40, but this one went on for months
+text: How long each failure lasted. The sign-in report was reviewed one day late. The routine patch was installed one day late. The unapproved access to clients' tax records lasted four months.
+stack max=120 A day's report reviewed late
+- gray 1 1 day
+stack max=120 A routine patch installed late
+- gray 1 1 day
+stack max=120 Unapproved access to clients' tax records
+- green 120 Four months
+```
 
 </MultipleChoice>
 
@@ -317,6 +361,25 @@ Panda Industries' change system lists, in date order, the 1,000 production chang
 
 The service auditor selects the items itself, from the whole population for the whole period, at random, systematically from a random start, or by another method that gives every item a chance of selection, so that the selection represents the population and Panda cannot predict it. With 1,000 changes and 25 to select, the interval is 1,000 / 25 = 40: a random start among the first 40 changes, then every 40th change after it, yields 25 changes spread across the year. Selections limited to the first weeks, to approved changes, or to the largest changes leave parts of the population with no chance of selection.
 
+```drawing
+id: FIG-ISC-00784
+# One selection covers the year, the other its first weeks
+text: The list of 1,000 changes as a line. Every 40th change from a random start spreads 25 picks over the whole line. The first 25 changes sit together at its beginning.
+svg h=400
+<text x="0" y="36">Every 40th change, from a random start</text>
+<rect x="0" y="60" width="1680" height="84" fill="var(--track)" /><path d="M40 60V144M107.2 60V144M174.4 60V144M241.6 60V144M308.8 60V144M376 60V144M443.2 60V144M510.4 60V144M577.6 60V144M644.8 60V144M712 60V144M779.2 60V144M846.4 60V144M913.6 60V144M980.8 60V144M1048 60V144M1115.2 60V144M1182.4 60V144M1249.6 60V144M1316.8 60V144M1384 60V144M1451.2 60V144M1518.4 60V144M1585.6 60V144M1652.8 60V144" stroke="var(--green-text)" stroke-width="6" fill="none" />
+<text x="0" y="230">The first 25 on the list</text>
+<rect x="0" y="254" width="1680" height="84" fill="var(--track)" /><path d="M21 254V338" stroke="var(--text)" stroke-width="42" fill="none" />
+<text class="ax" x="0" y="384">Change 1</text><text class="ax" x="1679" y="384" text-anchor="end">Change 1,000</text>
+[phone]
+svg h=400 w=760
+<text x="0" y="36">Every 40th, from a random start</text>
+<rect x="0" y="60" width="760" height="84" fill="var(--track)" /><path d="M18 60V144M48.4 60V144M78.8 60V144M109.2 60V144M139.6 60V144M170 60V144M200.4 60V144M230.8 60V144M261.2 60V144M291.6 60V144M322 60V144M352.4 60V144M382.8 60V144M413.2 60V144M443.6 60V144M474 60V144M504.4 60V144M534.8 60V144M565.2 60V144M595.6 60V144M626 60V144M656.4 60V144M686.8 60V144M717.2 60V144M747.6 60V144" stroke="var(--green-text)" stroke-width="6" fill="none" />
+<text x="0" y="230">The first 25 on the list</text>
+<rect x="0" y="254" width="760" height="84" fill="var(--track)" /><path d="M9.5 254V338" stroke="var(--text)" stroke-width="19" fill="none" />
+<text class="ax" x="0" y="384">Change 1</text><text class="ax" x="760" y="384" text-anchor="end">Change 1,000</text>
+```
+
 </MultipleChoice>
 
 ## Writing the Test Result {/* #writing-the-test-result */}
@@ -380,6 +443,17 @@ Grizzly Inc.'s suitably designed logical access controls operated from January t
 
 The opinion is modified only when, considering all the controls that address it, a criterion is not met. Operating deviations that leave a criterion unmet modify only the opinion on operating effectiveness, while a design deficiency modifies the opinion on design and, in a Type 2 report, operating effectiveness too. Grizzly's controls were suitably designed and simply stopped being performed, so the design opinion is unmodified. A modified opinion is qualified when the problem is confined to one or a few criteria and adverse when it is pervasive. With most of CC6 unmet for nine months and the effect judged pervasive, the opinion on operating effectiveness is adverse, with a paragraph before the opinion explaining the matter.
 
+```drawing
+id: FIG-ISC-00785
+# Most of CC6 is unmet, so the second opinion is adverse
+text: Questions in order. Did failures in operation leave a criterion unmet? If no: Unmodified. Does the problem go beyond one or a few criteria? If no: Qualified. At the end: Adverse, on operating effectiveness. The design was suitable, so the opinion on design stays unmodified.
+fork
+- Did failures in operation leave a criterion unmet? | No > Unmodified
+- Does the problem go beyond one or a few criteria? | No > Qualified
+- (end) __Adverse, on operating effectiveness__
+small The design was suitable, so the opinion on design stays unmodified
+```
+
 </MultipleChoice>
 
 ## Using Internal Audit's Work {/* #using-internal-audits-work */}
@@ -421,6 +495,18 @@ Polar Inc. commits to scanning uploaded files for malware (CC6.8). It had no sca
   > Remediation belongs in management's response, but an explanation there does not change whether the controls met CC6.8 during the period.
 
 Fixing a problem does not erase it. A Type 2 opinion covers the whole period, and a design gap closed in October still leaves the months before it. From January through September, Polar had no control that addressed malware in uploaded files, so its controls were not suitably designed to meet CC6.8 for that part of the period. Testing the new tool, even with no exceptions noted, cannot reveal the months when no control existed. Unless another control addressed the risk, the opinions on design and operating effectiveness are modified for CC6.8, qualified if the problem is confined to it. Polar can describe the October fix in management's response.
+
+```drawing
+id: FIG-ISC-00786
+# Three good months cannot cover nine without a control
+text: A timeline. January 1. October 1: The tool is installed. December 31. A period: No scanning at all: a gap in the design. A period: The tool works.
+timeline 0..12
+- 0 w=300 January 1
+- 9 w=360 October 1 ;; The tool is installed
+- 12 w=300 December 31
+- span green 0..9 __No scanning at all: a gap in the design__
+- span gray 9..12 The tool works
+```
 
 </MultipleChoice>
 
