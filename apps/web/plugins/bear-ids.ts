@@ -21,7 +21,7 @@ import path from "node:path";
 /** The image models that made them: OpenAI's GPT Image, and the Nano Banana in
  *  Antigravity. Nothing says how the flat ones were drawn (the outline bears and
  *  the first logo), so their model is null. */
-export const BEAR_MODELS = ["gpt-image-2.6", "nano-banana-3", "gpt-image-2.5"] as const;
+export const BEAR_MODELS = ["gpt-image-2.6", "nano-banana-3"] as const;
 export type BearModel = (typeof BEAR_MODELS)[number];
 
 export type BearEntry = { file: string; model: BearModel | null };
@@ -41,15 +41,13 @@ export const readBears = (siteDir: string): BearList =>
 
 /** What a picture is for: the videos and the chapters, which share theirs, the
  *  site's pages, or neither. */
-export type BearKind = "video" | "site" | "outline" | "style";
+export type BearKind = "video" | "site" | "outline";
 export const kindOf = (file: string): BearKind =>
   file.startsWith("videos/")
     ? "video"
     : file.includes("/brand/bears/")
       ? "outline"
-      : file.includes("/illustration-styles/")
-        ? "style"
-        : "site";
+      : "site";
 
 /** What a pictures.json says of a picture: a few are a description alone. */
 type About = string | { shows?: string; bears?: string[] };
@@ -75,10 +73,7 @@ const SITE: [dir: string, names: RegExp][] = [
     (dir): [string, RegExp] => [`static/img/${dir}`, /^bears?-.*\.webp$/],
   ),
 ];
-const OTHERS: [dir: string, names: RegExp][] = [
-  ["brand/bears", /^bear-.*\.svg$/],
-  ["static/img/illustration-styles", /-bear-.*\.webp$/],
-];
+const OUTLINES: [dir: string, names: RegExp] = ["brand/bears", /^bear-.*\.svg$/];
 
 export const SECTION_DIRS = ["far", "aud", "reg", "bar", "isc", "tcp"];
 const inNumberOrder = (a: string, b: string) => a.localeCompare(b, "en", { numeric: true });
@@ -111,7 +106,7 @@ export function findBears(siteDir: string): string[] {
       .sort()
       .map((name) => `videos/${folder}/${name}.webp`);
   });
-  return [...SITE.flatMap(inSite), ...inVideos, ...OTHERS.flatMap(inSite)];
+  return [...SITE.flatMap(inSite), ...inVideos, ...inSite(OUTLINES)];
 }
 
 /** What is wrong with the list, in words. */

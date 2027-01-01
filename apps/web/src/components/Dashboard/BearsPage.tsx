@@ -39,12 +39,10 @@ const KINDS: { value: BearKind | null; label: string }[] = [
   { value: "video", label: "Chapters and videos" },
   { value: "site", label: "Site" },
   { value: "outline", label: "Outlines" },
-  { value: "style", label: "Style samples" },
 ];
 const MADE_WITH: Record<BearModel, string> = {
   "gpt-image-2.6": "GPT Image 2.6 (OpenAI)",
   "nano-banana-3": "Nano Banana 3 (Antigravity)",
-  "gpt-image-2.5": "GPT Image 2.5 (OpenAI)",
 };
 const NO_MODEL = "none";
 const ON_SITE = "site";

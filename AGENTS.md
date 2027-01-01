@@ -48,7 +48,7 @@ Some of the site's art and video illustrations are generated, such as the 3D bea
   - **Always batch.** Send every image request through OpenAI's Batch API, a single image included, unless the person says otherwise. It takes GPT Image 2.6 at half price, for both `/v1/images/generations` and `/v1/images/edits`. A batch may take up to 24 hours but is usually much quicker: on December 25, 2026, one with 36 edits took 3 minutes. If a batch is refused, say so and ask before you use the regular endpoint.
   - **For the videos,** use `videos/tools/pictures.py`, which runs the OpenAI Batch workflow from a video's `pictures.json` (see Pictures in `videos/README.md`).
 - **One of each.** Ask for one image per prompt (`n: 1`), to keep the cost down, unless the person asks for a choice. Look at it, and only if it is wrong or failed, fix the prompt and ask for that one again.
-- **Look.** New bears match the look described under 3D bears in DESIGN.md. To keep a bear the same from one picture to the next, pass an existing picture of it as a reference (via `ImagePaths` in Antigravity or `/v1/images/edits` with OpenAI), and ask for a new pose with new props. The sample illustration styles in `static/img/illustration-styles`, which only `/admin/bears` shows, are older, from GPT Image 2.5 (`gpt-image-2.5-flare`), made by `content/illustration-styles/generate.py`: 30 styles, each drawing the same two subjects in one green or in three of the palette's colors (green, mint, and lemon), with no black, white, or gray, so they read on both pages.
+- **Look.** New bears match the look described under 3D bears in DESIGN.md. To keep a bear the same from one picture to the next, pass an existing picture of it as a reference (via `ImagePaths` in Antigravity or `/v1/images/edits` with OpenAI), and ask for a new pose with new props. `static/img/illustration-styles` holds older samples of 30 flat styles, each drawing a balance scale, made by `content/illustration-styles/generate.py`. No page shows them.
 - **Files.** Trim the transparent margin, scale the image to twice the largest size the page shows it (under `static/img/`) or up to 960px on the longer side (under `videos/`, with a 2px margin), and save it as WebP with its alpha channel. For video pictures, record each scene in the video's `pictures.json` (or `videos/pictures/pictures.json` for shared scenes). Then give each new bear its ID and its image model (see [Bear IDs](#bear-ids)): the build fails on a bear without them.
 
 ### Preview links
@@ -335,7 +335,7 @@ apps/web/
 │       ├── brand/            # The logo and its variations, with and without the wordmark, as /brand shows and offers them for download (SVG and WebP; see DESIGN.md)
 │       ├── flashcards/       # The sections' 3D bears on the flashcards pages, each holding up picture cards (WebP, transparent)
 │       ├── home/             # Home page bears, 3D renders; its sections/ are also on the textbook's covers and the blueprint guide (WebP, transparent)
-│       ├── illustration-styles/ # Sample illustration styles, which only /admin/bears shows (WebP, transparent)
+│       ├── illustration-styles/ # Older samples of flat styles, which no page shows (WebP, transparent)
 │       └── practice/         # The sections' 3D bears on the practice pages, each at work (WebP, transparent)
 ├── docusaurus.config.ts      # Site configuration (title, navbar, footer, plugins)
 ├── sidebars.ts               # Sidebar structure for all six exam sections
@@ -440,13 +440,13 @@ graph LR
 
 ### Bear IDs
 
-Every illustration of a bear has a fixed ID, such as `BEAR-00123`, whether it is in the videos and the chapters, which share theirs (`videos/`), on the site's pages (`static/img`), an outline (`brand/bears`), or a sample of a style. The project's owner names a bear by it in a request, so **to find the file, search `apps/web/content/bears.json` for the ID**:
+Every illustration of a bear has a fixed ID, such as `BEAR-00123`, whether it is in the videos and the chapters, which share theirs (`videos/`), on the site's pages (`static/img`), or an outline (`brand/bears`). The project's owner names a bear by it in a request, so **to find the file, search `apps/web/content/bears.json` for the ID**:
 
 ```json
 "BEAR-00234": { "file": "videos/pictures/handshake.webp", "model": "gpt-image-2.6" },
 ```
 
-- **The image model** is `gpt-image-2.6` for OpenAI's GPT Image 2.6, `nano-banana-3` for Nano Banana 3 in Antigravity, or `gpt-image-2.5` for the samples of styles. It is `null` for the flat ones, the outlines and the first logo, since nothing says how they were drawn.
+- **The image model** is `gpt-image-2.6` for OpenAI's GPT Image 2.6, or `nano-banana-3` for Nano Banana 3 in Antigravity. It is `null` for the flat ones, the outlines and the first logo, since nothing says how they were drawn.
 - **New bears.** After you make pictures, run `npm run write-bear-ids -- --model nano-banana-3` (or the model that made them), from the repository's root. It adds every new picture that says it shows a bear: in a `pictures.json`, by its `bears` or its description, and elsewhere by its file's name. Look at what it added, and name a picture that shows a bear without saying so after the model, as in `npm run write-bear-ids -- --model nano-banana-3 videos/pictures/two-desks.webp`. When you make a picture again with another model, name it there too, which changes its model and keeps its ID. A picture that mentions a bear and shows none goes in the list's `without`.
 - **When a file moves,** run the command with no model: its ID goes with it. When a picture goes away, take out its line.
 - **Build checks.** `plugins/bear-ids.ts` defines the format, and `plugins/bears.ts` fails the build when a bear has no ID, a file is gone or listed twice, or a model is unknown.
