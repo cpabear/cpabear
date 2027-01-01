@@ -187,7 +187,9 @@ function question() {
     if (part.startsWith("- ") || part.startsWith("* ")) return `<ul>${part.split(/\n[-*] /).map((l) => `<li>${text(l.replace(/^[-*] /, ""))}</li>`).join("")}</ul>`;
     return asks(part.replace(/\n/g, " ")).map((p) => `<p>${text(p)}</p>`).join("");
   }).join("");
-  const choices = [...body.slice(first).matchAll(/^- (\[o\] )?(.+)$/gm)].map((m) => ({ right: Boolean(m[1]), html: text(m[2]), plain: m[2].replace(/\\([$%*_|])/g, "$1").replace(/\*\*/g, "").replace(/\s+/g, " ").trim() }));
+  // The choices end where the question's whole explanation begins. It is not on the slide, and its lists and drawings have lines that start with "- " too.
+  const listed = body.slice(first).split(/^(?!- )\S/m, 1)[0];
+  const choices = [...listed.matchAll(/^- (\[o\] )?(.+)$/gm)].map((m) => ({ right: Boolean(m[1]), html: text(m[2]), plain: m[2].replace(/\\([$%*_|])/g, "$1").replace(/\*\*/g, "").replace(/\s+/g, " ").trim() }));
   return (asked[n] = { id, stem, choices });
 }
 const images = ["auth", "home/marquee", "practice", "home/sections", "home", "flashcards", "about", "blueprint", "ask-ai"];

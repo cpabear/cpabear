@@ -71,12 +71,18 @@ def one(name):
 
 
 # ------------------------------------------------------------------ what a chapter is made from
+def shown(body):
+    """What a video shows of a question: the question and its choices. Without the explanations, a change to one does not make the video again."""
+    asks, choices = re.split(r"^(?=- )", body, maxsplit=1, flags=re.M)
+    return asks + "".join(re.findall(r"^- .*\n", re.split(r"^(?!- )\S", choices, maxsplit=1, flags=re.M)[0], re.M))
+
+
 def questions():
-    """The text of every multiple-choice question in the book and the practice sets."""
+    """What a video shows of every multiple-choice question in the book and the practice sets."""
     found = {}
     for folder in ("docs", "practice"):
         for file in (REPO / "apps/web" / folder).rglob("*.md*"):
-            for id, body in re.findall(r'<MultipleChoice id="([^"]+)">([\s\S]*?)</MultipleChoice>', file.read_text()): found[id] = body
+            for id, body in re.findall(r'<MultipleChoice id="([^"]+)">([\s\S]*?)</MultipleChoice>', file.read_text()): found[id] = shown(body)
     return found
 
 
