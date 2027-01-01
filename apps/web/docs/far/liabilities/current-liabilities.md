@@ -38,16 +38,6 @@ Which of the following should Polar Co. report as a liability in its December 31
 
 A liability is a present obligation to transfer an economic benefit, created by a past event, that the entity has little or no discretion to avoid. Collecting cash in advance creates such an obligation, because Polar owes the customer scooters. A plan, expected future costs, and a contract under which neither party has yet performed involve no past event that obligates Polar at year-end.
 
-```drawing
-id: FIG-FAR-01087
-# Only the scooters are already owed
-text: Questions in order. Has Polar made a deal with somebody? If no: Closing plan, future overhauls. Has the other side done its part? If no: Next year's salary. At the end: Paid-for scooters: a liability.
-fork
-- Has Polar made a deal with somebody? | No > Closing plan, future overhauls
-- Has the other side done its part? | No > Next year's salary
-- (end) Paid-for scooters: a liability
-```
-
 </MultipleChoice>
 
 #### Customer Advances and Refundable Deposits {/* #customer-advances-and-refundable-deposits */}
@@ -459,26 +449,6 @@ What amount should Grizzly report as accounts payable in its December 31, Year 1
 
 Starting from either record gives the same answer once each is corrected: \$530,000 + \$15,000 + \$22,000 + \$9,000 = \$576,000, or \$545,000 + \$22,000 + \$9,000 = \$576,000. The purchase order is a commitment for goods not yet received, so it is not a liability.
 
-```drawing
-id: FIG-FAR-01095
-# What the control account was missing
-text: A running total: Control account, $530,000; invoice not posted, plus $15,000; goods with no invoice, plus $22,000; checks still on hand, plus $9,000; accounts payable, $576,000.
-bridge h=360 min=500000 $
-- (start) Control // account | 530000
-- Invoice not // posted | +15000
-- Goods with // no invoice | +22000
-- Checks still // on hand | +9000
-- (total) Accounts // payable | 576000
-small The columns start at $500,000.
-[phone]
-table | Amount
-- Control account | $530,000
-- Invoice not posted | 15,000
-- Goods with no invoice | 22,000
-- Checks still on hand | 9,000
-- (total) Accounts payable | $576,000
-```
-
 </MultipleChoice>
 
 #### Goods in Transit and Vendor Debit Balances {/* #goods-in-transit-and-vendor-debit-balances */}
@@ -641,15 +611,6 @@ Dr. Interest expense[x] 5,000
     Cr. Cash[a] 129,000
 ```
 
-```drawing
-id: FIG-FAR-01098
-# Nine months of interest, split at December 31
-text: A bar. The $9,000 of interest: $4,000 (September to December: payable on December 31) and $5,000 (january to May: Year 2 expense).
-stack max=9000 The $9,000 of interest
-- gray 4000 $4,000 ;; September to December: // payable on December 31
-- green 5000 $5,000 ;; January to May: // Year 2 expense
-```
-
 </MultipleChoice>
 
 ---
@@ -684,17 +645,6 @@ Interest on the term loan, at 8%, is paid with each installment, and \$20,000 of
   > This reports the whole term loan as current because its first installment is due within the year. Only the installment due within 12 months is current.
 
 The current portion of long-term debt is the principal due within one year (or the operating cycle, if longer) of the balance sheet date: the \$100,000 installment due June 30, Year 2. Bear reports \$650,000 as long-term debt, net of current portion: the remaining \$400,000 of the term loan and the \$250,000 note. The \$20,000 of accrued interest is a separate current liability, interest payable.
-
-```drawing
-id: FIG-FAR-01099
-# Only the principal due within a year is current
-text: Bars to compare. Term loan: $100,000 (Year 2: current) and $400,000 (later years: noncurrent). Note payable: $250,000 (Year 3: noncurrent).
-stack max=500000 Term loan
-- green 100000 $100,000 ;; Year 2: current
-- gray 400000 $400,000 ;; Later years: noncurrent
-stack max=500000 Note payable
-- gray 250000 $250,000 ;; Year 3: noncurrent
-```
 
 </MultipleChoice>
 
@@ -1061,16 +1011,6 @@ On December 31, Year 1, Kodiak Corp. paid the net wages on its gross December pa
   > This adds FUTA and SUTA at 2.6% of the payroll. Every employee had passed those wage bases, so no unemployment tax is owed on December wages.
 
 Withholdings are liabilities even though they are not Kodiak's expense: Kodiak holds them for the government. The employer's own taxes are both an expense and a liability. With no unemployment tax owed, the liabilities are \$28,000 + \$15,300 + \$15,300 = \$58,600, of which only the employer's \$15,300 of FICA is payroll tax expense.
-
-```drawing
-id: FIG-FAR-01105
-# Kodiak owes $58,600, but only part is its own expense
-text: A bar. Owed to the government: $28,000 (income tax withheld), $15,300 (employees' FICA) and $15,300 (Kodiak's own FICA).
-stack max=58600 Owed to the government
-- gray 28000 $28,000 ;; Income tax withheld
-- gray 15300 $15,300 ;; Employees' FICA
-- green 15300 $15,300 ;; __Kodiak's own__ FICA
-```
 
 </MultipleChoice>
 
@@ -1653,17 +1593,6 @@ Dr. Asset retirement obligation[l] 140,992
 
 From Year 5 on, accretion is computed on the reduced liability, and depreciation on the reduced asset retirement cost.
 
-```drawing
-id: FIG-FAR-01115
-# Savings six years away, at the original rate
-text: A timeline. January 1, Year 1: First measured at 6%. January 1, Year 5: Liability down by $140,992. End of Year 10: $200,000 less to pay. A period: Six years at 6%, not 8%.
-timeline 0..10 pad=130
-- 0 w=420 January 1, Year 1 ;; First measured at 6%
-- 4 w=440 January 1, Year 5 ;; Liability down by __$140,992__
-- 10 w=440 End of Year 10 ;; $200,000 less to pay
-- span green 4..10 Six years at 6%, not 8%
-```
-
 </MultipleChoice>
 
 #### Conditional Asset Retirement Obligations {/* #conditional-asset-retirement-obligations */}
@@ -1725,16 +1654,6 @@ The law requires Polar Co. to remove the asbestos in its museum building if the 
 
 A conditional asset retirement obligation is recognized when its fair value can be reasonably estimated. Polar cannot estimate the range of possible settlement dates, so it recognizes no liability in Year 1. It discloses the obligation and the reasons its fair value cannot be estimated, and it recognizes the liability in the first period in which it has enough information to make a reasonable estimate.
 
-```drawing
-id: FIG-FAR-01117
-# Without a date, there is no amount to record
-text: Questions in order. Does the law require the removal? If no: No obligation. Can Polar estimate when it will happen? If no: Disclose it, and say why. At the end: Recognize its fair value.
-fork
-- Does the law require the removal? | No > No obligation
-- Can Polar estimate when it will happen? | No > __Disclose it, and say why__
-- (end) Recognize its fair value
-```
-
 </MultipleChoice>
 
 ---
@@ -1786,23 +1705,6 @@ On January 20, Year 3, Panda issued common stock for \$300,000 to refinance the 
 
 Issuing equity securities after year-end, but before the statements are issued, to replace a short-term obligation demonstrates the ability to refinance it, so \$300,000 of the note is excluded from current liabilities. It is still a liability at December 31, Year 2, and is reported as noncurrent, not in equity. The \$200,000 paid with current assets stays current. Current liabilities are \$90,000 + \$200,000 + \$60,000 + \$10,000 = \$360,000.
 
-```drawing
-id: FIG-FAR-01118
-# From all that Panda owes to the part that is current
-text: A running total: The four liabilities, $840,000; refinanced with stock, minus $300,000; installments after Year 3, minus $180,000; current liabilities, $360,000.
-bridge h=360 $
-- (start) The four // liabilities | 840000
-- Refinanced // with stock | -300000
-- Installments // after Year 3 | -180000
-- (total) Current // liabilities | 360000
-[phone]
-table | Amount
-- The four liabilities | $840,000
-- Refinanced with stock | (300,000)
-- Installments after Year 3 | (180,000)
-- (total) Current liabilities | $360,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00345">
@@ -1820,17 +1722,6 @@ Polar Co., which uses the gross method, began operations on December 1, Year 1. 
 
 Under the gross method, Polar recorded the purchases at \$200,000, and the payable stays at invoice price until it is settled, whatever Polar expects to pay. The return removes \$10,000, and the payments settle \$120,000 of invoices (\$117,600 in cash and \$2,400 of purchase discounts), leaving \$70,000. The FOB destination shipment belongs to the seller until it arrives, so it is a Year 2 purchase.
 
-```drawing
-id: FIG-FAR-01119
-# The gross method keeps what is unpaid at its full price
-text: A T account of Accounts payable: credit side, Purchases, $200,000; debit side, Returned, $10,000; debit side, Invoices paid, $120,000; credit side, December 31, $70,000.
-tacct Accounts payable
-- right Purchases | 200,000
-- left Returned | 10,000
-- left Invoices paid | 120,000
-- right (total) December 31 | 70,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00346">
@@ -1847,20 +1738,6 @@ On October 1, Year 1, Kodiak Corp. signed a \$50,000, nine-month, 8% note with p
   > This adds the \$40,000 of dividends in arrears. They are not a liability until the board declares them, so they are only disclosed.
 
 The note is due July 1, Year 2, within one year, so it is current, along with three months of interest, \$1,000. The cash dividend became a liability when it was declared. The stock dividend distributable is equity, and dividends in arrears are disclosed, not recorded. The total is \$50,000 + \$1,000 + \$30,000 = \$81,000.
-
-```drawing
-id: FIG-FAR-01120
-# Not everything called a dividend is a liability
-text: Current liabilities: The note: $50,000; Three months of interest: $1,000; Cash dividend: $30,000. Not liabilities: Stock dividend: equity; Dividends in arrears: disclosed.
-buckets
-- Current liabilities
-  - The note: $50,000
-  - Three months of interest: $1,000
-  - __Cash dividend: $30,000__
-- Not liabilities
-  - Stock dividend: equity
-  - Dividends in arrears: disclosed
-```
 
 </MultipleChoice>
 
@@ -1888,18 +1765,6 @@ What amount should Polar report as accrued liabilities for these items in its De
 
 Accrued liabilities are costs incurred but not yet paid. Polar received \$8,000 of legal services and \$3,000 of electricity (\$6,000 × 1/2) in December, so it accrues \$11,000, even though neither bill has arrived. The purchase order and the planned maintenance relate to goods and services Polar has not yet received.
 
-```drawing
-id: FIG-FAR-01121
-# Polar owes for what it received by December 31
-text: A table. Legal services, By December 31: $8,000; After: $0. Electricity, By December 31: 3,000; After: 3,000. Supplies, By December 31: 0; After: 4,000. Maintenance, By December 31: 0; After: 9,000. Total, By December 31: $11,000; After: $16,000.
-table | By December 31 | After
-- Legal services | $8,000 | $0
-- Electricity | 3,000 | 3,000
-- Supplies | 0 | 4,000
-- Maintenance | 0 | 9,000
-- (total) Total | __$11,000__ | $16,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00348">
@@ -1916,17 +1781,6 @@ Sloth Security's December, Year 1, receipts of \$318,000 from sales included 6% 
   > This takes 6% of the total receipts, \$19,080. The receipts include the tax, so sales are \$318,000 ÷ 1.06 = \$300,000 and the tax is \$18,000.
 
 Sales were \$318,000 ÷ 1.06 = \$300,000, so Sloth owes \$18,000 of sales tax. Payroll adds the \$15,000 of income tax withheld, the \$7,650 of employee FICA withheld, and Sloth's own \$7,650 of matching FICA, for \$30,300. The total is \$18,000 + \$30,300 = \$48,300. Only the employer's FICA is an expense; the rest is held for the government.
-
-```drawing
-id: FIG-FAR-01122
-# Most of the $48,300 is other people's tax
-text: A bar. What Sloth will send in January: $18,000 (customers' sales tax), $15,000 (employees' income tax), $7,650 (employees' FICA) and $7,650 (Sloth's own FICA).
-stack max=48300 What Sloth will send in January
-- gray 18000 $18,000 ;; Customers' // sales tax
-- gray 15000 $15,000 ;; Employees' // income tax
-- gray 7650 $7,650 ;; Employees' // FICA
-- green 7650 $7,650 ;; Sloth's // own FICA
-```
 
 </MultipleChoice>
 
@@ -1987,19 +1841,6 @@ Payment of each item is probable and reasonably estimable. What total amount sho
 
 Vested vacation and vested sick pay meet all four conditions for accrual, so both are compensated absence liabilities: \$32,000. A self-insurer accrues claims for loss events that have occurred, reported or not: \$25,000. Claims for care in Year 2 relate to events that have not happened, so they are not a liability. The total is \$32,000 + \$25,000 = \$57,000.
 
-```drawing
-id: FIG-FAR-01124
-# Year 1 work and Year 1 care are owed
-text: Bars to compare. Owed on December 31: $57,000: $24,000 (vacation), $8,000 (sick days), $15,000 (claims sent in) and $10,000 (claims to come). Care in Year 2: $30,000 (not owed yet).
-stack max=57000 Owed on December 31: $57,000
-- gray 24000 $24,000 ;; Vacation
-- gray 8000 $8,000 ;; Sick days
-- green 15000 $15,000 ;; Claims sent in
-- green 10000 $10,000 ;; Claims to come
-stack max=57000 Care in Year 2
-- (hatch) 30000 $30,000 ;; Not owed yet
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00351">
@@ -2023,18 +1864,6 @@ What amount should Panda report as a liability for these exit costs in its Decem
   > This adds the \$30,000 relocation. Other exit costs, such as moving equipment, are recognized when incurred, in March, Year 2.
 
 Contract costs that continue after the cease-use date with no economic benefit are recognized at that date at fair value: \$40,000 × 2.624316 = \$104,973. The relocation cost is recognized when it is incurred in Year 2. In Year 2, the liability grows by accretion expense of 7%, \$7,348, before the first payment.
-
-```drawing
-id: FIG-FAR-01125
-# Three payments to come, at what they are worth today
-text: A timeline. December 31, Year 1: $104,973. March: $30,000 to move: a Year 2 cost. End of Year 2: $40,000. End of Year 3: $40,000. End of Year 4: $40,000.
-timeline 0..36 pad=110
-- 0 w=360 December 31, Year 1 ;; __$104,973__
-- 3 ^ w=520 March ;; $30,000 to move: a Year 2 cost
-- 12 w=320 End of Year 2 ;; $40,000
-- 24 w=320 End of Year 3 ;; $40,000
-- 36 w=320 End of Year 4 ;; $40,000
-```
 
 </MultipleChoice>
 

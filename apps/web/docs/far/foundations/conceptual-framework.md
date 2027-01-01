@@ -84,19 +84,6 @@ Under the FASB's conceptual framework, which of the following is a primary user 
 
 The objective of general purpose financial reporting is to provide financial information that is useful to existing and potential investors, lenders, and other creditors in making decisions about providing resources to the entity. A bank deciding whether to renew a line of credit is making exactly that decision. Management, regulators, and the public may use the reports too, but they are not the primary users.
 
-```drawing
-id: FIG-FAR-01012
-# Primary users are the ones who provide the money
-text: Provides resources to Panda: The bank, with a line of credit. Uses the reports for something else: The chief financial officer; The state regulator; The local newspaper.
-buckets
-- Provides resources to Panda
-  - __The bank, with a line of credit__
-- Uses the reports for something else
-  - The chief financial officer
-  - The state regulator
-  - The local newspaper
-```
-
 </MultipleChoice>
 
 ### Limits of General Purpose Reports {/* #limits-of-general-purpose-reports */}
@@ -229,16 +216,6 @@ Each year, Kodiak Corp. picks from several acceptable estimates of its warranty 
   > Verifiability is an enhancing characteristic: independent observers could agree that a depiction is faithful. The practice most directly fails a fundamental characteristic, through bias in what is selected.
 
 Faithful representation has three components: complete, neutral, and free from error. Neutrality means no bias in the selection or presentation of information, so picking among acceptable estimates to produce a desired result fails it even if every estimate is described accurately. Because faithful representation is a fundamental characteristic, information that lacks it is not useful, however relevant it is.
-
-```drawing
-id: FIG-FAR-01014
-# Each estimate is acceptable, but the choice is biased
-text: A table. Complete: Yes: the notes describe it. Free from error: Yes: an acceptable estimate. Neutral: No: picked to hit a target.
-table Faithful representation | Kodiak's warranty estimate
-- Complete | Yes: the notes describe it
-- Free from error | Yes: an acceptable estimate
-- Neutral | __No: picked to hit a target__
-```
 
 </MultipleChoice>
 
@@ -440,19 +417,6 @@ Under the FASB's current conceptual framework, which of the following is the def
 
 The current FASB Conceptual Framework defines an asset as a present right of an entity to an economic benefit, and a liability as a present obligation of an entity to transfer an economic benefit. The older definitions spoke of "probable" future benefits and sacrifices, and that wording still appears in some study materials. Whether an asset is recognized, and at what amount, are separate questions of recognition and measurement.
 
-```drawing
-id: FIG-FAR-01016
-# The current definitions dropped the word "probable"
-text: A table. Asset, Older wording: Probable future benefits; Current wording: A present right to a benefit. Liability, Older wording: Probable future sacrifices; Current wording: A present obligation.
-table | Older wording | Current wording
-- Asset | Probable future benefits | __A present right__ to a benefit
-- Liability | Probable future sacrifices | A present obligation
-[phone]
-table | Older | Current
-- Asset | Probable benefits | __A present right__
-- Liability | Probable sacrifices | A present obligation
-```
-
 </MultipleChoice>
 
 #### When an Obligation Is Present {/* #when-an-obligation-is-present */}
@@ -535,19 +499,6 @@ Panda Industries manufactures and sells kitchen appliances, and it also installs
   > Selling appliances is Panda's main business, so these proceeds are revenue.
 
 The difference between revenue and a gain is the nature of the activity, not its effect on net assets. Revenues come from delivering goods, rendering services, or other activities that make up the entity's ongoing major or central operations; gains are increases in equity from other transactions and events. For Panda, selling, installing, and repairing appliances produce revenue, while selling a warehouse forklift at a profit produces a gain, reported as the net amount.
-
-```drawing
-id: FIG-FAR-01018
-# Selling a forklift is not what Panda is in business to do
-text: Panda's business: revenue: Selling toasters; Installing appliances; Repairing appliances. Something else: a gain: Selling a used forklift.
-buckets
-- Panda's business: revenue
-  - Selling toasters
-  - Installing appliances
-  - Repairing appliances
-- Something else: a gain
-  - __Selling a used forklift__
-```
 
 </MultipleChoice>
 
@@ -805,17 +756,6 @@ Bear Co. reports a warehouse it bought many years ago at its original cost of \$
 
 The monetary unit assumption treats the dollar as a stable unit of measure. That is why Bear still reports the warehouse at its \$400,000 cost less accumulated depreciation, with no adjustment for inflation. Going concern explains why Bear uses cost rather than liquidation value, but only the monetary unit assumption explains why it ignores the change in purchasing power.
 
-```drawing
-id: FIG-FAR-01022
-# Bear's books ignore what a dollar buys today
-text: Bars to compare. The warehouse's original cost: $400,000 (what Bear depreciates). The same cost in today's dollars: $400,000 and $400,000 or more (inflation: no entry).
-stack max=800000 The warehouse's original cost
-- green 400000 $400,000 ;; What Bear depreciates
-stack max=800000 The same cost in today's dollars
-- gray 400000 $400,000
-- (hatch) 400000 $400,000 or more ;; Inflation: no entry
-```
-
 </MultipleChoice>
 
 ### Evaluating Substantial Doubt {/* #evaluating-substantial-doubt */}
@@ -890,17 +830,6 @@ At December 31, Year 2, \$4,000,000 of debt due in Year 3 raises substantial dou
 
 Management's plans can alleviate substantial doubt only if it is probable both that they will be effectively implemented within one year after the statements are issued and that they will mitigate the conditions. Generally, a plan must be approved before the statements are issued to meet the first test. Kodiak's offering has neither approval nor committed investors, so the doubt is not alleviated. The notes describe the principal conditions, management's evaluation of them, and its plans, and state that there is substantial doubt about Kodiak's ability to continue as a going concern. The statements are still prepared on the going concern basis.
 
-```drawing
-id: FIG-FAR-01024
-# A plan that nobody has approved does not remove the doubt
-text: Questions in order. Will the share offering probably happen? If no: Not approved: the doubt stays. Would it probably solve the problem? If no: The doubt stays. At the end: The doubt is removed. Either way, the notes describe the conditions and the plans.
-fork
-- Will the share offering probably happen? | No > __Not approved: the doubt stays__
-- Would it probably solve the problem? | No > The doubt stays
-- (end) The doubt is removed
-small Either way, the notes describe the conditions and the plans.
-```
-
 </MultipleChoice>
 
 ### Economic Entity Versus Legal Entity {/* #economic-entity-versus-legal-entity */}
@@ -939,27 +868,6 @@ What amount should Brown Bear Landscaping report as net income for Year 2?
   > This counts the truck as income: \$165,000 + \$20,000. An asset the owner contributes is an investment by the owner, which increases his capital but is neither revenue nor a gain.
 
 Under the economic entity assumption, the business is accounted for separately from Logan, even though a sole proprietorship is not a separate legal entity. Net income is revenue less business expenses: \$300,000 - \$135,000 = \$165,000. The apartment rent and the cash withdrawn (\$49,000 in total) are withdrawals that reduce Logan's capital, and the truck is an investment by the owner that increases it. The \$80,000 opening capital balance does not affect net income.
-
-```drawing
-id: FIG-FAR-01025
-# Logan's own dealings never reach net income
-text: A table. Revenue, Net income: $300,000. Business expenses, Net income: (135,000). Apartment rent, Logan's capital only: ($9,000). Cash withdrawn, Logan's capital only: (40,000). Truck put in, Logan's capital only: 20,000. Net income, Net income: $165,000.
-table | Net income | Logan's capital only
-- Revenue | $300,000 |
-- Business expenses | (135,000) |
-- Apartment rent | | ($9,000)
-- Cash withdrawn | | (40,000)
-- Truck put in | | 20,000
-- (total) Net income | __$165,000__ |
-[phone]
-table | Income | Capital only
-- Revenue | $300,000 |
-- Expenses | (135,000) |
-- Apartment rent | | ($9,000)
-- Cash withdrawn | | (40,000)
-- Truck put in | | 20,000
-- (total) Net income | __$165,000__ |
-```
 
 </MultipleChoice>
 
@@ -1085,21 +993,6 @@ Under the expense recognition (matching) principle, which of the following costs
   > The policy provides coverage over two years, so the premium is recorded as prepaid insurance and allocated to expense over the coverage period.
 
 Costs that benefit several periods without a direct link to particular revenue, such as insurance, rent, and depreciation, are spread over those periods by systematic and rational allocation. Costs tied to specific revenue, such as cost of goods sold and sales commissions, are matched to that revenue. Costs with no measurable future benefit, such as advertising and administrative salaries, are expensed immediately.
-
-```drawing
-id: FIG-FAR-01028
-# What a cost is tied to decides when it is expensed
-text: A table. Sales commissions, Tied to: Particular sales; Expensed: With those sales. Two years of insurance, Tied to: The passing of time; Expensed: Spread over two years. Advertising, office salaries, Tied to: Nothing later; Expensed: Right away.
-table Cost | Tied to | Expensed
-- Sales commissions | Particular sales | With those sales
-- Two years of insurance | The passing of time | __Spread over two years__
-- Advertising, office salaries | Nothing later | Right away
-[phone]
-table Cost | Tied to | Expense
-- Commissions | Certain sales | With them
-- Insurance | Two years | __Spread__
-- Advertising, salaries | Nothing later | Right away
-```
 
 </MultipleChoice>
 
@@ -1370,25 +1263,6 @@ By what amount do these items increase Polar's Year 2 pretax income?
 
 Each item follows its own measurement attribute. Equity securities with readily determinable fair values are remeasured to fair value, with the change in net income: +\$10,000. FIFO inventory is written down to net realizable value: -\$4,000. The truck sale is a gain, reported net: \$22,000 - \$15,000 = +\$7,000. The land stays at cost, so its appraisal is ignored. The net increase is \$10,000 - \$4,000 + \$7,000 = \$13,000.
 
-```drawing
-id: FIG-FAR-01034
-# Three items change income, and the appraisal does not
-text: A running total: Securities, fair value, $10,000; inventory, written down, minus $4,000; gain on the truck, plus $7,000; increase in income, $13,000. The land stays at cost.
-bridge h=340 $
-- (start) Securities, // fair value | 10000
-- Inventory, // written down | -4000
-- Gain on // the truck | +7000
-- (total) Increase // in income | 13000
-small The land stays at cost.
-[phone]
-table | Amount
-- Securities, fair value | $10,000
-- Inventory, written down | (4,000)
-- Gain on the truck | 7,000
-- (total) Increase in income | $13,000
-small The land stays at cost.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00041">
@@ -1439,20 +1313,6 @@ Grizzly Inc. issues quarterly financial statements. On October 1, Year 2, it pai
   > The economic entity assumption decides whose transactions are reported. The policy is clearly Grizzly's; the question is how to spread its cost over time.
 
 The periodicity assumption divides an entity's life into artificial time periods, such as quarters and years, so that it can report regularly. Because Grizzly reports quarterly, it must decide how much of the \$12,000 premium belongs to each period: \$1,000 a month, or \$3,000 for the quarter ended December 31, Year 2, with \$9,000 left as prepaid insurance. Without separate reporting periods, there would be nothing to allocate.
-
-```drawing
-id: FIG-FAR-01036
-# Reporting each quarter forces Grizzly to split the premium
-text: A timeline. October 1: Pays $12,000. December 31: Quarter ends. September 30: Coverage ends. A period: $3,000. A period: $3,000. A period: $3,000. A period: $3,000.
-timeline 0..12 pad=40
-- 0 w=320 October 1 ;; Pays $12,000
-- 3 w=320 December 31 ;; Quarter ends
-- 12 w=320 September 30 ;; Coverage ends
-- span green 0..3 $3,000
-- span gray 3..6 $3,000
-- span gray 6..9 $3,000
-- span gray 9..12 $3,000
-```
 
 </MultipleChoice>
 
@@ -1520,20 +1380,5 @@ What amount should Sloth report as net income for Year 2 under the accrual basis
   > This subtracts the \$8,000 increase in accrued expenses: \$441,000 - (\$290,000 - \$8,000). Costs incurred in Year 2 but not yet paid are Year 2 expenses, so the increase is added to cash paid.
 
 Accrual revenue is cash collected plus the increase in accounts receivable plus the decrease in unearned revenue: \$420,000 + \$15,000 + \$6,000 = \$441,000. Accrual expense is cash paid plus the increase in accrued expenses: \$290,000 + \$8,000 = \$298,000. Net income is \$441,000 - \$298,000 = \$143,000. The \$50,000 of dividends is a distribution to owners, not an expense.
-
-```drawing
-id: FIG-FAR-01038
-# Earned and owed are not the same as collected and paid
-text: A table. Revenue, Cash basis: $420,000; Change: +$21,000; Accrual basis: $441,000. Expenses, Cash basis: 290,000; Change: +8,000; Accrual basis: 298,000. Net income, Accrual basis: $143,000.
-table | Cash basis | Change | Accrual basis
-- Revenue | $420,000 | +$21,000 | $441,000
-- Expenses | 290,000 | +8,000 | 298,000
-- (total) Net income | | | $143,000
-[phone]
-table | Cash | Accrual
-- Revenue | $420,000 | $441,000
-- Expenses | 290,000 | 298,000
-- (total) Net income | | $143,000
-```
 
 </MultipleChoice>

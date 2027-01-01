@@ -146,15 +146,6 @@ Dr. Discount on notes payable[cl] 32,000
     Cr. Notes payable[l] 150,000
 ```
 
-```drawing
-id: FIG-FAR-00467
-# The cash price shows how much of the note is interest
-text: A bar. The $150,000 that Bear will pay: $118,000 (the machine, at its cash price) and $32,000 (interest for three years).
-stack max=150000 The $150,000 that Bear will pay
-- green 118000 $118,000 ;; The machine, at its cash price
-- gray 32000 $32,000 ;; Interest for three years
-```
-
 </MultipleChoice>
 
 ### Installment Notes {/* #installment-notes */}
@@ -642,21 +633,6 @@ Dr. Discount on bonds payable[cl] 10,400
 
 The bonds start at a \$10,400 discount, which Polar amortizes to interest expense over their 10-year life. The \$30 exercise price matters only when the warrants are exercised.
 
-```drawing
-id: FIG-FAR-00474
-# The price is split the way the market values the parts
-text: A table. Bonds, Worth alone: $480,000; Share: 96%; Of the price: $489,600. Warrants, Worth alone: 20,000; Share: 4%; Of the price: 20,400. Total, Worth alone: $500,000; Share: 100%; Of the price: $510,000.
-table | Worth alone | Share | Of the price
-- Bonds | $480,000 | 96% | __$489,600__
-- Warrants | 20,000 | 4% | 20,400
-- (total) Total | $500,000 | 100% | $510,000
-[phone]
-table | Worth alone | Of the price
-- Bonds, 96% | $480,000 | __$489,600__
-- Warrants, 4% | 20,000 | 20,400
-- (total) Total | $500,000 | $510,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00426">
@@ -746,24 +722,6 @@ Dr. Cash[a] 522,500
     Cr. Bonds payable[l] 500,000
     Cr. Premium on bonds payable[l] 15,000
     Cr. Interest payable[l] 7,500
-```
-
-```drawing
-id: FIG-FAR-00476
-# Buyers also pay for the three months before the sale
-text: A running total: Face amount, $500,000; premium, at 103, plus $15,000; interest since January 1, plus $7,500; cash, $522,500.
-bridge h=360 min=490000 $
-- (start) Face amount | 500000
-- Premium, // at 103 | +15000
-- Interest since // January 1 | +7500
-- (total) Cash | 522500
-small The columns start at $490,000.
-[phone]
-table | Amount
-- Face amount | $500,000
-- Premium, at 103 | 15,000
-- Interest since January 1 | 7,500
-- (total) Cash | $522,500
 ```
 
 </MultipleChoice>
@@ -1019,16 +977,6 @@ Dr. Interest payable[l] 60,000
     Cr. Gain on restructuring[g] 180,000
 ```
 
-```drawing
-id: FIG-FAR-00481
-# One settlement, two separate gains
-text: A bar. The debt that the land settles: $660,000: $350,000 (carrying amount of the land), $130,000 (gain on the land) and $180,000 (gain on restructuring).
-stack max=660000 The debt that the land settles: $660,000
-- gray 350000 $350,000 ;; Carrying amount of the land
-- dark 130000 $130,000 ;; Gain on the land
-- green 180000 $180,000 ;; Gain on restructuring
-```
-
 </MultipleChoice>
 
 #### Equity Transfer {/* #equity-transfer */}
@@ -1152,23 +1100,6 @@ Dr. Interest payable[l] 90,000
     Cr. Gain on restructuring[g] 130,000
 ```
 
-```drawing
-id: FIG-FAR-00483
-# Take off the shares, then what is still to be paid
-text: A running total: Note and interest, $990,000; shares given, minus $300,000; payments to come, minus $560,000; gain, $130,000.
-bridge h=360 $
-- (start) Note and // interest | 990000
-- Shares // given | -300000
-- Payments // to come | -560000
-- (total) Gain | 130000
-[phone]
-table | Amount
-- Note and interest | $990,000
-- Shares given | (300,000)
-- Payments to come | (560,000)
-- (total) Gain | $130,000
-```
-
 </MultipleChoice>
 
 ### Modification or Extinguishment {/* #modification-or-extinguishment */}
@@ -1275,28 +1206,6 @@ Dr. Loss on extinguishment[lo] 20,000
     Cr. Discount on bonds payable[cl] 12,000
     Cr. Debt issue costs[cl] 3,000
     Cr. Cash[a] 505,000
-```
-
-```drawing
-id: FIG-FAR-00485
-# The loss is what Polar pays above the carrying amount
-text: A running total: Face amount, $500,000; discount, minus $12,000; issue costs, minus $3,000; carrying amount, $485,000; loss, plus $20,000; call price, at 101, $505,000.
-bridge h=360 min=470000 $
-- (start) Face // amount | 500000
-- Discount | -12000
-- Issue costs | -3000
-- (total) Carrying // amount | 485000
-- Loss | +20000
-- (total) Call price, // at 101 | 505000
-small The columns start at $470,000.
-[phone]
-table | Amount
-- Face amount | $500,000
-- Discount | (12,000)
-- Issue costs | (3,000)
-- (total) Carrying amount | $485,000
-- Loss | 20,000
-- (total) Call price, at 101 | $505,000
 ```
 
 </MultipleChoice>
@@ -1428,17 +1337,6 @@ During Year 3, Bear Co. took each of the following actions involving its \$1,000
   > Reacquiring its own bonds pays the bondholders, which extinguishes the debt even though Bear has not canceled the bonds.
 
 A liability is extinguished only when the debtor pays the creditor and is relieved of the obligation, or is legally released as the primary obligor by the creditor or a court. Reacquiring the bonds is payment, whether Bear cancels them or holds them as treasury bonds, so Bear removes their carrying amount and recognizes any gain or loss. A trust that will pay the bonds, a buyer's promise to pay them, and a source of cash to pay them all leave the bondholders' claim against Bear in place.
-
-```drawing
-id: FIG-FAR-00488
-# Only one of the four frees Bear from its bondholders
-text: A table. Put Treasury securities in a trust: Yes. Had a buyer assume the bonds: Yes, if the buyer fails to pay. Got a line of credit: Yes, until it pays. Bought the bonds back: No: extinguished.
-table What Bear did | Does it still owe them?
-- Put Treasury securities in a trust | Yes
-- Had a buyer assume the bonds | Yes, if the buyer fails to pay
-- Got a line of credit | Yes, until it pays
-- (total) Bought the bonds back | __No: extinguished__
-```
 
 </MultipleChoice>
 
@@ -1577,17 +1475,6 @@ Dr. Interest expense[x] 16,021
     Cr. Cash[a] 4,000
 ```
 
-```drawing
-id: FIG-FAR-00491
-# Bear pays 2% in cash, but the note costs it 10%
-text: Bars to compare. Cash paid: 2% of the $200,000 face amount: $4,000. Interest expense: 10% of the $160,210 present value: $4,000 (cash) and $12,021 (discount amortized).
-stack max=16021 Cash paid: 2% of the $200,000 face amount
-- gray 4000 $4,000
-stack max=16021 Interest expense: 10% of the $160,210 present value
-- gray 4000 $4,000 ;; Cash
-- green 12021 $12,021 ;; Discount amortized
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00443">
@@ -1639,18 +1526,6 @@ Dec 31, Year 1
 Dr. Interest expense[x] 11,185
     Cr. Discount on bonds payable[cl] 685
     Cr. Interest payable[l] 10,500
-```
-
-```drawing
-id: FIG-FAR-00493
-# Only half of the first six months is in Year 1
-text: A timeline. October 1: Bonds issued. December 31: Year ends. April 1: First interest payment. A period: Year 1: $11,185 of interest. A period: Year 2.
-timeline 0..6
-- 0 October 1 ;; Bonds issued
-- 3 December 31 ;; Year ends
-- 6 April 1 ;; First interest payment
-- span green 0..3 Year 1: $11,185 of interest
-- span gray 3..6 Year 2
 ```
 
 </MultipleChoice>
@@ -1707,15 +1582,6 @@ Dr. Interest payable[l] 50,000
     Cr. Common stock[e] 200,000
     Cr. Additional paid-in capital[e] 440,000
     Cr. Gain on restructuring[g] 160,000
-```
-
-```drawing
-id: FIG-FAR-00495
-# What the shares do not cover is the gain
-text: A bar. The $800,000 of debt and interest: $640,000 (40,000 shares at $16) and $160,000 (gain on restructuring).
-stack max=800000 The $800,000 of debt and interest
-- gray 640000 $640,000 ;; 40,000 shares at $16
-- green 160000 $160,000 ;; Gain on restructuring
 ```
 
 </MultipleChoice>
@@ -1778,16 +1644,6 @@ Dr. Induced conversion expense[x] 40,000
     Cr. Common stock[e] 40,000
     Cr. Additional paid-in capital[e] 776,000
     Cr. Cash[a] 40,000
-```
-
-```drawing
-id: FIG-FAR-00497
-# The cash on top is the price of converting early
-text: A table. Shares, Original terms: 25; The offer: 25. Cash, Original terms: $0; The offer: $50. Extra, for 800 bonds, The offer: $40,000.
-table For each bond | Original terms | The offer
-- Shares | 25 | 25
-- Cash | $0 | __$50__
-- (total) Extra, for 800 bonds | | $40,000
 ```
 
 </MultipleChoice>

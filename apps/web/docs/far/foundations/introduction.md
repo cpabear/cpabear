@@ -124,17 +124,6 @@ During Year 2, Grizzly Inc. issued common stock for cash, bought treasury stock,
 
 Each statement answers a different question. The statement of changes in stockholders' equity shows how each equity account changed during the period, combining transactions with owners (stock issuances, treasury stock, and dividends) with net income and the rollforward of AOCI. The balance sheet gives only the balances, the statement of comprehensive income only the nonowner changes that bypass net income, and the statement of cash flows only the cash side of owner transactions.
 
-```drawing
-id: FIG-FAR-00980
-# Only one statement has every change in equity
-text: A table. Balance sheet: Ending balances only. Comprehensive income: No stock and no dividends. Cash flows: Only what was paid or collected. Changes in equity: All of them.
-table Year 2 statement | What it shows of the changes
-- Balance sheet | Ending balances only
-- Comprehensive income | No stock and no dividends
-- Cash flows | Only what was paid or collected
-- Changes in equity | __All of them__
-```
-
 </MultipleChoice>
 
 ## The Financial Statements Work Together {/* #the-financial-statements-work-together */}
@@ -185,16 +174,6 @@ The same transaction reaches three statements at different times. The statement 
 Dec 31, Year 1
 Dr. Unearned revenue[l] 6,000
     Cr. Service revenue[r] 6,000
-```
-
-```drawing
-id: FIG-FAR-00981
-# All the cash in Year 1, and most of the revenue in Year 2
-text: A table. Operating cash inflow, Year 1: $36,000; Year 2: $0. Service revenue, Year 1: 6,000; Year 2: 30,000. Months of service, Year 1: 2; Year 2: 10.
-table | Year 1 | Year 2
-- Operating cash inflow | __$36,000__ | $0
-- Service revenue | __6,000__ | 30,000
-- Months of service | 2 | 10
 ```
 
 </MultipleChoice>
@@ -275,17 +254,6 @@ Grizzly Inc.'s retained earnings were \$300,000 at January 1, Year 2, and \$375,
   > The \$75,000 increase in retained earnings plus the \$45,000 of dividends declared.
 
 Beginning retained earnings plus net income less dividends declared equals ending retained earnings: \$300,000 + Net income - \$45,000 = \$375,000, so net income is \$120,000. The stock issuance increases contributed capital, and the other comprehensive income increases AOCI; neither passes through retained earnings.
-
-```drawing
-id: FIG-FAR-00982
-# Net income is the missing line of retained earnings
-text: A T account of Retained earnings: credit side, January 1, $300,000; credit side, Net income, $120,000; debit side, Dividends declared, $45,000; credit side, December 31, $375,000.
-tacct Retained earnings
-- right January 1 | 300,000
-- right __Net income__ | 120,000
-- left Dividends declared | 45,000
-- right (total) December 31 | 375,000
-```
 
 </MultipleChoice>
 
@@ -432,18 +400,6 @@ What total amount should Grizzly report as noncurrent liabilities for these item
 
 Offsetting is improper unless a right of setoff exists, and that requires two parties that owe each other. The sinking fund is an asset held to repay the bondholders, and the factory is an asset pledged to the mortgage lender; neither the bondholders nor the lender owes Grizzly anything. Grizzly reports both liabilities in full: \$1,000,000 + \$400,000 = \$1,400,000. The sinking fund appears among its noncurrent assets as an investment, and the factory in property, plant, and equipment.
 
-```drawing
-id: FIG-FAR-00985
-# The lenders owe Grizzly nothing, so nothing is set off
-text: Bars to compare. Noncurrent liabilities: $1,400,000: $1,000,000 (bonds) and $400,000 (mortgage note). Assets, reported apart: $300,000 (sinking fund) and $900,000 (factory).
-stack max=1400000 Noncurrent liabilities: $1,400,000
-- green 1000000 $1,000,000 ;; Bonds
-- green 400000 $400,000 ;; Mortgage note
-stack max=1400000 Assets, reported apart
-- gray 300000 $300,000 ;; Sinking fund
-- gray 900000 $900,000 ;; Factory
-```
-
 </MultipleChoice>
 
 ## A Short Illustration {/* #a-short-illustration */}
@@ -489,25 +445,6 @@ What amount should Panda report as comprehensive income for Year 2?
   > This adds the stock issuance: \$235,000 + \$100,000. Investments by owners increase equity, but as transactions with owners they are not part of comprehensive income.
 
 Comprehensive income is net income plus OCI: \$250,000 - \$15,000 = \$235,000. The \$20,000 gain on the equipment is already in net income and is not added again. The dividend and the stock issuance are transactions with owners: they change retained earnings and contributed capital, but they are not part of comprehensive income.
-
-```drawing
-id: FIG-FAR-00986
-# Stock and dividends are dealings with the owners
-text: A table. Net income, Comprehensive income: $250,000. Unrealized loss, Comprehensive income: (15,000). Stock issued, With owners: $100,000. Dividends, With owners: (50,000). Reported, Comprehensive income: $235,000.
-table | Comprehensive income | With owners
-- Net income | $250,000 |
-- Unrealized loss | (15,000) |
-- Stock issued | | $100,000
-- Dividends | | (50,000)
-- (total) Reported | __$235,000__ |
-[phone]
-table | Income | With owners
-- Net income | $250,000 |
-- Unrealized loss | (15,000) |
-- Stock issued | | $100,000
-- Dividends | | (50,000)
-- (total) Comprehensive | __$235,000__ |
-```
 
 </MultipleChoice>
 

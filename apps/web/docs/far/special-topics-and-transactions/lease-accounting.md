@@ -48,17 +48,6 @@ Which of the following contracts contains a lease for Bear Co.?
 
 A contract contains a lease if it conveys the right to control the use of an identified asset for a period of time. Control means the customer directs how and for what purpose the asset is used and obtains substantially all of its economic benefits. The truck contract is the only one with both an identified asset and a customer that controls its use.
 
-```drawing
-id: FIG-FAR-00536
-# Three of the four contracts only buy a service
-text: A table. Rail cars that Polar swaps: An identified asset. Delivery in any of Polar's trucks: An identified asset. 20% of a power plant's output: A distinct part, and control. Five specified trucks: Nothing: a lease.
-table Contract | What is missing
-- Rail cars that Polar swaps | An identified asset
-- Delivery in any of Polar's trucks | An identified asset
-- 20% of a power plant's output | A distinct part, and control
-- (total) Five specified trucks | __Nothing: a lease__
-```
-
 </MultipleChoice>
 
 ---
@@ -94,15 +83,6 @@ What amount should Bear record as its lease liability at commencement?
   > This treats the whole \$50,000 payment as a lease payment, which would be right only if Bear had elected the practical expedient. Without it, the maintenance component is separated.
 
 Without the practical expedient, Bear allocates each \$50,000 payment between the lease and the maintenance in proportion to their standalone prices: 48/60 to the lease (\$40,000) and 12/60 to maintenance (\$10,000). The lease liability is the present value of the lease component only: \$40,000 × 4.329477 = \$173,179. The \$10,000 a year for maintenance is expensed as the service is received.
-
-```drawing
-id: FIG-FAR-00537
-# Only the equipment's share of each payment is discounted
-text: A bar. Each $50,000 payment, split by the standalone prices: $40,000 (equipment: in the lease liability) and $10,000 (maintenance: expensed).
-stack max=50000 Each $50,000 payment, split by the standalone prices
-- green 40000 $40,000 ;; Equipment: in the lease liability
-- gray 10000 $10,000 ;; Maintenance: expensed
-```
 
 </MultipleChoice>
 
@@ -221,26 +201,6 @@ What amount should Grizzly record as its lease liability at commencement?
   > This includes the full \$20,000 guarantee. A lessee includes only the amount it expects to owe, the \$6,000 by which the guarantee exceeds the expected residual value; the full amount is used only in the 90% classification test.
 
 The lease liability is the present value of the lease payments: the fixed payments plus the amount probable of being owed under the residual value guarantee. Grizzly expects the machine to be worth \$6,000 less than the guaranteed \$20,000, so it includes \$6,000: \$126,371 + \$4,484 = \$130,854 (\$130,854.47 before rounding). The machine's economic life matters for classification, not for measuring the liability.
-
-```drawing
-id: FIG-FAR-00539
-# In Year 5, Grizzly expects to owe $6,000 more
-text: Columns of what Grizzly expects to pay at the end of each year: $30,000 in each of Years 1 to 4, and $36,000 in Year 5, when it expects to owe $6,000 on its guarantee. Of the $20,000 guaranteed, the machine should bring $14,000. These payments are worth $130,854 today.
-columns h=340 $
-- gray Year 1 | 30000
-- gray Year 2 | 30000
-- gray Year 3 | 30000
-- gray Year 4 | 30000
-- green Year 5 | 36000
-small Of the $20,000 guaranteed, the machine should bring $14,000. These payments are worth $130,854 today.
-[phone]
-stack max=36000 Each of Years 1 to 4
-- gray 30000 $30,000
-stack max=36000 Year 5
-- gray 30000 $30,000 ;; Rent
-- green 6000 $6,000 ;; Guarantee
-small Of the $20,000 guaranteed, the machine should bring $14,000. These payments are worth $130,854 today.
-```
 
 </MultipleChoice>
 
@@ -380,18 +340,6 @@ Kodiak Partners leases office space for six years and records a lease liability 
 
 Initial direct costs are the incremental costs of obtaining a lease, costs that would not have been incurred had the lease not been obtained. The broker's commission, payable only if the lease was signed, qualifies; the legal fees for negotiating and the allocated staff salaries would have been incurred anyway. The right-of-use asset is \$300,000 + \$15,000 = \$315,000, and the other \$10,000 is expensed as incurred.
 
-```drawing
-id: FIG-FAR-00542
-# Only a cost that the signing itself caused counts
-text: A table. Lease liability, In the asset: $300,000. Broker's commission, Owed only if signed?: Yes; In the asset: 15,000. Attorneys, $6,000, Owed only if signed?: No; In the asset: 0. Staff time, $4,000, Owed only if signed?: No; In the asset: 0. ROU asset, In the asset: $315,000.
-table | Owed only if signed? | In the asset
-- Lease liability | | $300,000
-- Broker's commission | Yes | 15,000
-- Attorneys, $6,000 | No | 0
-- Staff time, $4,000 | No | 0
-- (total) ROU asset | | $315,000
-```
-
 </MultipleChoice>
 
 ---
@@ -484,15 +432,6 @@ On January 1, Year 1, Polar Co. leases retail space for four years under an oper
   > The \$172,000 of fixed payments plus the \$2,000 commission, spread evenly over four years, gives \$43,500, and the \$2,500 of sales-based rent is added to it.
 
 An operating lease's single lease cost spreads the total fixed cost of the lease, including initial direct costs, evenly over the term: (\$172,000 + \$2,000) ÷ 4 = \$43,500. Rent based on sales is not a lease payment; it is left out of the lease liability and added to lease cost when incurred: 1% × (\$1,250,000 - \$1,000,000) = \$2,500. Year 1 lease cost is \$43,500 + \$2,500 = \$46,000. The 6% rate measures the liability and the ROU asset, but it does not change the straight-line cost.
-
-```drawing
-id: FIG-FAR-00543
-# Fixed rent is level, and rent on sales comes on top
-text: A bar. Year 1 lease cost: $46,000: $43,500 (a fourth of the fixed cost) and $2,500 (rent on sales).
-stack max=46000 Year 1 lease cost: $46,000
-- gray 43500 $43,500 ;; A fourth of the fixed cost
-- green 2500 $2,500 ;; Rent on sales
-```
 
 </MultipleChoice>
 
@@ -941,17 +880,6 @@ Kodiak Partners has elected the short-term lease exception for all classes of eq
 
 A short-term lease has a lease term of 12 months or less at commencement, counting renewal periods the lessee is reasonably certain to exercise, and no purchase option the lessee is reasonably certain to exercise. Only the 12-month lease meets both conditions. Kodiak recognizes its payments as expense on a straight-line basis and records no right-of-use asset or lease liability.
 
-```drawing
-id: FIG-FAR-00550
-# What counts as the term, on the day the lease begins
-text: A table. 10 months, will buy, Counts as: A purchase; Off the books?: No. 9 months, will renew for 6, Counts as: 15 months; Off the books?: No. Four years, 10 months left, Counts as: Four years; Off the books?: No. 12 months, unlikely to renew, Counts as: 12 months; Off the books?: Yes.
-table Lease | Counts as | Off the books?
-- 10 months, will buy | A purchase | No
-- 9 months, will renew for 6 | 15 months | No
-- Four years, 10 months left | Four years | No
-- 12 months, unlikely to renew | 12 months | __Yes__
-```
-
 </MultipleChoice>
 
 ---
@@ -1163,17 +1091,6 @@ What amount should Polar record as its lease liability at commencement?
   > This adds the penalty, discounted from the end of Year 4, to the six years of payments (\$285,992 + \$20,000 × 0.762895). Polar does not expect to terminate, so it does not expect to pay the penalty.
 
 The lease term includes periods covered by an option to terminate that the lessee is reasonably certain not to exercise, so Polar's lease term is the full six years. A termination penalty is a lease payment only when the lease term assumes the lessee terminates. The liability is the present value of six payments: \$60,000 × 4.766540 = \$285,992.
-
-```drawing
-id: FIG-FAR-00554
-# A way out that Polar will not take does not count
-text: A timeline. January 1, Year 1: Lease begins. End of Year 4: Could leave for $20,000. End of Year 6: Lease ends. A period: Six payments of $60,000.
-timeline 0..6
-- 0 January 1, Year 1 ;; Lease begins
-- 4 End of Year 4 ;; Could leave for $20,000
-- 6 End of Year 6 ;; Lease ends
-- span green 0..6 Six payments of $60,000
-```
 
 </MultipleChoice>
 

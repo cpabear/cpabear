@@ -258,16 +258,6 @@ Dr. Building[a] 500,000
 
 The foundation's \$300,000 carrying amount and the \$420,000 assessed value are not used.
 
-```drawing
-id: FIG-FAR-00433
-# Of the three amounts, only fair value measures a gift
-text: Columns. The foundation's carrying amount is $300,000, the value assessed for property taxes is $420,000, and the fair value, which Grizzly uses for the building and the revenue, is $500,000.
-columns h=360 $
-- gray On the // giver's books | 300000
-- gray Assessed // for taxes | 420000
-- green Fair value | 500000
-```
-
 </MultipleChoice>
 
 ### Constructed Assets and Capitalized Interest {/* #constructed-assets-and-capitalized-interest */}
@@ -624,20 +614,6 @@ What total amount should Grizzly capitalize?
 
 Costs that extend useful life or increase capacity or efficiency are capitalized: \$60,000 + \$250,000 + \$40,000 = \$350,000. The routine servicing (\$18,000), the periodic repainting (\$22,000), and the dock repair (\$15,000) keep assets in normal operating condition, so the \$55,000 is expensed.
 
-```drawing
-id: FIG-FAR-00439
-# Does the work add something, or only keep things running?
-text: A table. Overhaul: four more years, Capitalize: $60,000. New wing, Capitalize: 250,000. Faster conveyor, Capitalize: 40,000. Servicing, Expense: $18,000. Repainting, Expense: 22,000. Dock repair, Expense: 15,000. Total, Capitalize: $350,000; Expense: $55,000.
-table | Capitalize | Expense
-- Overhaul: four more years | $60,000 |
-- New wing | 250,000 |
-- Faster conveyor | 40,000 |
-- Servicing | | $18,000
-- Repainting | | 22,000
-- Dock repair | | 15,000
-- (total) Total | $350,000 | $55,000
-```
-
 </MultipleChoice>
 
 ## Depreciation {/* #depreciation */}
@@ -829,15 +805,6 @@ Dr. Accumulated depreciation[ca] 28,000
     Cr. Trucks[a] 40,000
 ```
 
-```drawing
-id: FIG-FAR-00442
-# What the cash does not cover is not a loss
-text: A bar. The truck's $40,000 cost: $12,000 (cash from the sale) and $28,000 (taken from the group's accumulated depreciation).
-stack max=40000 The truck's $40,000 cost
-- gray 12000 $12,000 ;; Cash from the sale
-- green 28000 $28,000 ;; Taken from the group's accumulated depreciation
-```
-
 </MultipleChoice>
 
 ## Depletion of Natural Resources {/* #depletion-of-natural-resources */}
@@ -1013,15 +980,6 @@ Polar Co. owns restaurants and also runs cafeterias in four buildings of a hospi
 
 An asset group is the lowest level at which cash flows are largely independent of those of the company's other assets. Records alone do not decide it. What matters is whether one part could be dropped without the others, and here the contract does not allow it. If Polar ran the cafeterias by its own choice, it would test each one by itself.
 
-```drawing
-id: FIG-FAR-00445
-# Could Polar close one and keep the others?
-text: A table. Can one be closed?, Under this contract: No; If Polar were free to choose: Yes. What is tested, Under this contract: All four together; If Polar were free to choose: Each by itself.
-table | Under this contract | If Polar were free to choose
-- Can one be closed? | No | Yes
-- What is tested | __All four together__ | Each by itself
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01589">
@@ -1038,16 +996,6 @@ Kodiak Corp. will test a plant, an asset group held for use, for impairment. The
   > Inventory has its own rule for losses. It is applied first, so the group's carrying amount is right before the test, and a later loss on the group does not touch the inventory.
 
 Assets in the group that have rules of their own, such as inventory and receivables, are brought to the right amount before the group is tested. Then the group of long-lived assets is tested, and goodwill comes last. The order keeps each loss with the asset that it belongs to.
-
-```drawing
-id: FIG-FAR-00446
-# Each loss is found in its turn
-text: A timeline. First: Inventory, to its NRV. Next: The plant's long-lived assets. Last: The reporting unit's goodwill.
-timeline 0..2 pad=270
-- 0 First ;; Inventory, to its NRV
-- 1 Next ;; The plant's long-lived assets
-- 2 Last ;; The reporting unit's goodwill
-```
 
 </MultipleChoice>
 
@@ -1122,18 +1070,6 @@ What total of undiscounted cash flows should Bear compare with the plant's carry
   > This includes the expansion: \$160,000 × 8 - \$100,000 + \$240,000. The test covers the plant as it is, so the cost of making it bigger and what that would earn are both left out.
 
 The estimate covers the remaining life of the primary asset, eight years, and not the building's 25. Each year brings in \$500,000 - \$380,000 = \$120,000, or \$960,000 in all, and the sale of the plant at the end adds \$240,000, for \$1,200,000. Nothing is discounted. The payments that keep the plant working are taken off, while the interest and the expansion are left out.
-
-```drawing
-id: FIG-FAR-00447
-# Only the cash from the plant as it stands counts
-text: A table. Eight years of $120,000, Counted: $960,000. Sale after eight years, Counted: 240,000. Interest on the loan, Left out: $20,000 a year. The expansion, Left out: $40,000 a year. Undiscounted cash flows, Counted: $1,200,000.
-table | Counted | Left out
-- Eight years of $120,000 | $960,000 |
-- Sale after eight years | 240,000 |
-- Interest on the loan | | $20,000 a year
-- The expansion | | $40,000 a year
-- (total) Undiscounted cash flows | $1,200,000 |
-```
 
 </MultipleChoice>
 
@@ -1221,18 +1157,6 @@ Bear Co. tests for impairment an asset group made up of a building carried at \$
   > This gives the building the whole loss, as if equipment with a known fair value took no share. The equipment's carrying amount exceeds its fair value by \$50,000, so it absorbs that much.
 
 The group fails the recoverability test (\$1,000,000 is less than \$1,200,000), and the loss is \$1,200,000 - \$900,000 = \$300,000. Allocated by carrying amounts, the building would take \$200,000 and the equipment \$100,000. But the equipment cannot go below its \$350,000 fair value, so it absorbs only \$50,000, and the other \$50,000 is reallocated to the building, for \$250,000. The building is carried at \$550,000 and the equipment at \$350,000.
-
-```drawing
-id: FIG-FAR-00450
-# The equipment stops at its fair value of $350,000
-text: A table. Carrying amount, Building: $800,000; Equipment: $400,000. Share of the loss, Building: (200,000); Equipment: (100,000). Moved to the building, Building: (50,000); Equipment: 50,000. After the loss, Building: $550,000; Equipment: $350,000. The building takes $200,000 + $50,000 = $250,000.
-table | Building | Equipment
-- Carrying amount | $800,000 | $400,000
-- Share of the loss | (200,000) | (100,000)
-- Moved to the building | (50,000) | 50,000
-- (total) After the loss | $550,000 | $350,000
-small The building takes $200,000 + $50,000 = $250,000.
-```
 
 </MultipleChoice>
 
@@ -1472,17 +1396,6 @@ On November 15, Year 2, Polar Co.'s board, which has the authority to approve th
 
 All six criteria must be met for an asset to be classified as held for sale. One is that the asset is available for immediate sale in its present condition, subject only to terms that are usual and customary for such sales. A few weeks to move out after a sale is customary, but keeping the building until a replacement is built is a delay Polar imposes, so the building remains held for use: Polar continues to depreciate it and tests it for impairment under the held-for-use model.
 
-```drawing
-id: FIG-FAR-00453
-# A building has to be ready to sell now
-text: A table. Listed near its fair value: Yes. A sale within nine months: Yes, within a year. A few weeks to move out: Yes, a customary wait. To stay until its new building is done: No, a wait of its own making.
-table Polar's plan | Held for sale?
-- Listed near its fair value | Yes
-- A sale within nine months | Yes, within a year
-- A few weeks to move out | Yes, a customary wait
-- To stay until its new building is done | __No, a wait of its own making__
-```
-
 </MultipleChoice>
 
 ### Changes to a Plan of Sale {/* #changes-to-a-plan-of-sale */}
@@ -1510,17 +1423,6 @@ On March 31, Year 2, Grizzly Inc. classified a warehouse as held for sale and wr
   > This restores the carrying amount from March 31 without the depreciation Grizzly would have recorded in the meantime. The reclassification cannot be used to skip nine months of depreciation.
 
 An asset that is no longer held for sale is measured at the lower of (1) its carrying amount before it was classified as held for sale, adjusted for the depreciation that would have been recognized, and (2) its fair value at the date of the decision not to sell. The first amount is \$600,000 - (\$48,000 × 9/12) = \$564,000, and the second is \$550,000, so the warehouse is reported at \$550,000. The \$10,000 reduction from its \$560,000 held-for-sale carrying amount is included in income from continuing operations for Year 2.
-
-```drawing
-id: FIG-FAR-00454
-# The warehouse comes back at the lower of two amounts
-text: A table. Before it was held for sale: $600,000. Nine months of depreciation: (36,000). What it would be now: $564,000. Fair value now: $550,000.
-table | Amount
-- Before it was held for sale | $600,000
-- Nine months of depreciation | (36,000)
-- (total) What it would be now | $564,000
-- (total) Fair value now | __$550,000__
-```
 
 </MultipleChoice>
 
@@ -1616,18 +1518,6 @@ What amount should Kodiak report as a loss on the store's assets for Year 2?
   > This adds the \$20,000 of costs to sell to the equipment's \$90,000 shortfall. In a group that is sold together, the building's \$50,000 excess offsets part of that shortfall.
 
 Assets to be sold together in one transaction are a disposal group, which is measured as one unit at the lower of its carrying amount or fair value less costs to sell. The group's fair value less costs to sell is \$860,000 - \$20,000 = \$840,000, so the loss is \$900,000 - \$840,000 = \$60,000. Kodiak reports the group at \$840,000 and stops depreciating both assets.
-
-```drawing
-id: FIG-FAR-00455
-# The store is one unit, so its gain and loss offset
-text: A table. Building, Carrying amount: $600,000; Fair value: $650,000. Equipment, Carrying amount: 300,000; Fair value: 210,000. Costs to sell, Fair value: (20,000). The group, Carrying amount: $900,000; Fair value: $840,000. The loss is $900,000 - $840,000 = $60,000.
-table | Carrying amount | Fair value
-- Building | $600,000 | $650,000
-- Equipment | 300,000 | 210,000
-- Costs to sell | | (20,000)
-- (total) The group | $900,000 | $840,000
-small The loss is $900,000 - $840,000 = $60,000.
-```
 
 </MultipleChoice>
 
@@ -1737,18 +1627,6 @@ Dr. Accumulated depreciation[ca] 52,500
 ```
 
 The replacement machine is a separate purchase, recorded at its \$135,000 cost.
-
-```drawing
-id: FIG-FAR-00457
-# The gain starts where the book value ends
-text: Bars to compare. What the machine cost: $150,000: $97,500 (book value) and $52,500 (depreciated). What the insurance paid: $120,000: $97,500 (book value) and $22,500 (gain).
-stack max=150000 What the machine cost: $150,000
-- gray 97500 $97,500 ;; Book value
-- (hatch) 52500 $52,500 ;; Depreciated
-stack max=150000 What the insurance paid: $120,000
-- gray 97500 $97,500 ;; Book value
-- green 22500 $22,500 ;; Gain
-```
 
 </MultipleChoice>
 
@@ -1900,17 +1778,6 @@ At December 31, Year 2, Bear Co. owned each of the following assets. Which of th
 
 PP&E consists of tangible assets used in operations with a useful life longer than one year. A machine that is only temporarily idle is still held for use, so it stays in PP&E and keeps being depreciated. Land held for speculation is an investment, a warehouse held for sale is presented separately, and machines built for customers are inventory.
 
-```drawing
-id: FIG-FAR-00460
-# Why a company holds a thing decides where it goes
-text: A table. Idle machine, Held: To use again; Reported as: PP&E. Land, Held: To rise in price; Reported as: Investment. Warehouse, Held: For sale; Reported as: Held for sale. Machines it makes, Held: For customers; Reported as: Inventory.
-table Asset | Held | Reported as
-- Idle machine | To use again | __PP&E__
-- Land | To rise in price | Investment
-- Warehouse | For sale | Held for sale
-- Machines it makes | For customers | Inventory
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00256">
@@ -1927,19 +1794,6 @@ On July 1, Year 2, Polar Co. bought its headquarters for \$1,500,000: land appra
   > This is a full year of depreciation on the building's \$1,125,000 cost. Polar bought the building on July 1, so Year 2 includes only six months.
 
 The \$1,500,000 price is allocated by relative fair values: the building receives \$1,500,000 × \$1,200,000 ÷ \$1,600,000 = \$1,125,000, and the land \$375,000. Annual depreciation on the building is \$1,125,000 ÷ 30 = \$37,500, and Year 2 includes six months: \$18,750. The seller's carrying amount is not used.
-
-```drawing
-id: FIG-FAR-00461
-# The building gets three quarters of the price
-text: Bars to compare. Appraised: $1,600,000: $400,000 (land) and $1,200,000 (building). Paid: $1,500,000: $375,000 (land) and $1,125,000 (building). Six months of $1,125,000 over 30 years is $18,750.
-stack max=1600000 Appraised: $1,600,000
-- gray 400000 $400,000 ;; Land
-- green 1200000 $1,200,000 ;; Building
-stack max=1600000 Paid: $1,500,000
-- gray 375000 $375,000 ;; Land
-- green 1125000 $1,125,000 ;; Building
-small Six months of $1,125,000 over 30 years is $18,750.
-```
 
 </MultipleChoice>
 
@@ -2054,16 +1908,6 @@ On September 30, Year 2, Grizzly Inc. classified as held for sale a machine depr
 
 On September 30, fair value less costs to sell (\$260,000) exceeded the \$250,000 carrying amount, so no loss was recognized and depreciation stopped. At December 31, fair value less costs to sell is \$245,000 - \$25,000 = \$220,000, below the \$250,000 carrying amount, so Grizzly recognizes a \$30,000 loss and reports the machine at \$220,000.
 
-```drawing
-id: FIG-FAR-00465
-# No loss in September, and a loss in December
-text: A table. Carrying amount, September 30: $250,000; December 31: $250,000. Fair value less costs to sell, September 30: 260,000; December 31: 220,000. Loss, September 30: $0; December 31: $30,000.
-table | September 30 | December 31
-- Carrying amount | $250,000 | $250,000
-- Fair value less costs to sell | 260,000 | 220,000
-- (total) Loss | $0 | __$30,000__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00261">
@@ -2091,25 +1935,5 @@ What gross cost should Kodiak report for equipment at December 31, Year 2?
   > This leaves the equipment sold in the account. A disposal removes the asset's cost from the gross cost column of the rollforward.
 
 The rollforward of gross cost is beginning balance plus additions less disposals. Additions are the new machine at \$105,000 (the \$100,000 price plus \$5,000 of freight; the service contract is a prepaid expense) and the \$40,000 overhaul, which extends useful life. The disposal removes the \$70,000 cost of the equipment sold. Gross cost is \$900,000 + \$105,000 + \$40,000 - \$70,000 = \$975,000. The routine maintenance is expensed, and the \$5,000 gain on the sale goes to the income statement.
-
-```drawing
-id: FIG-FAR-00466
-# Gross cost moves only when equipment comes or goes
-text: A running total: January 1, $900,000; new machine, with freight, plus $105,000; overhaul, plus $40,000; sold, minus $70,000; December 31, $975,000.
-bridge h=360 min=800000 $
-- (start) January 1 | 900000
-- New machine, // with freight | +105000
-- Overhaul | +40000
-- Sold | -70000
-- (total) December 31 | 975000
-small The columns start at $800,000.
-[phone]
-table | Amount
-- January 1 | $900,000
-- New machine, with freight | 105,000
-- Overhaul | 40,000
-- Sold | (70,000)
-- (total) December 31 | $975,000
-```
 
 </MultipleChoice>

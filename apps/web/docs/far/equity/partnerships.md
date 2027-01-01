@@ -45,25 +45,6 @@ Polar is a partner in Kodiak Partners. Polar's capital balance was \$150,000 at 
 
 Ending capital is beginning capital plus contributions and the share of income, less drawings: \$150,000 + \$30,000 + \$45,000 - \$25,000 = \$200,000. The \$12,000 of income tax is Polar's own. A partnership is not a separate taxable entity: its income passes through to the partners, who pay tax on their shares, so the tax does not appear on the partnership's books.
 
-```drawing
-id: FIG-FAR-00846
-# Polar's own tax never reaches the partnership's books
-text: A T account of Polar, Capital: debit side, Cash withdrawn, $25,000; credit side, January 1, $150,000; credit side, Equipment, at fair value, $30,000; credit side, Share of income, $45,000; credit side, December 31, $200,000.
-tacct Polar, Capital
-- left Cash withdrawn | 25,000
-- right January 1 | 150,000
-- right Equipment, at fair value | 30,000
-- right Share of income | 45,000
-- right (total) December 31 | 200,000
-[phone]
-table Polar, Capital | Amount
-- January 1 | $150,000
-- Equipment, at fair value | 30,000
-- Share of income | 45,000
-- Cash withdrawn | (25,000)
-- (total) December 31 | $200,000
-```
-
 </MultipleChoice>
 
 ### Loans From Partners {/* #loans-from-partners */}
@@ -172,17 +153,6 @@ Dr. Land[a] 250,000
 ```
 
 Panda's capital is \$105,000 (\$60,000 + \$45,000), so total partnership capital after formation is \$265,000.
-
-```drawing
-id: FIG-FAR-00848
-# The mortgage comes off the land's value, not its old cost
-text: Bars to compare. The land, at its fair value of $250,000: $160,000 (Grizzly's capital) and $90,000 (mortgage). What Grizzly paid years ago: not used: $140,000.
-stack max=250000 The land, at its fair value of $250,000
-- green 160000 $160,000 ;; Grizzly's capital
-- gray 90000 $90,000 ;; Mortgage
-stack max=250000 What Grizzly paid years ago: not used
-- (hatch) 140000 $140,000
-```
 
 </MultipleChoice>
 
@@ -297,18 +267,6 @@ Bear and Polar are partners in Kodiak Partners. Their partnership agreement prov
   > This divides the loss by time worked, giving Polar two-thirds. Time devoted to the business affects the division only when the agreement provides for it, for example through salary allowances.
 
 When a partnership agreement states how profits are divided but is silent on losses, losses are shared in the profit ratio. Polar absorbs 40% × \$60,000 = \$24,000, and Bear absorbs \$36,000.
-
-```drawing
-id: FIG-FAR-00850
-# With no word on losses, the profit ratio decides
-text: Bars to compare. What the agreement says about profits: 60% (Bear) and 40% (Polar). So the $60,000 loss is shared the same way: $36,000 (Bear) and $24,000 (Polar).
-stack max=60000 What the agreement says about profits
-- gray 36000 60% ;; Bear
-- green 24000 40% ;; Polar
-stack max=60000 So the $60,000 loss is shared the same way
-- gray 36000 $36,000 ;; Bear
-- green 24000 $24,000 ;; Polar
-```
 
 </MultipleChoice>
 
@@ -862,17 +820,6 @@ Dr. Goodwill[a] 100,000
 
 Grizzly's capital is now \$70,000, which the partnership pays out. Bear's capital is \$200,000 and Polar's \$130,000.
 
-```drawing
-id: FIG-FAR-00860
-# Grizzly's extra $20,000 stands for $100,000 in all
-text: A bar. The goodwill of the whole business: $100,000: $50,000 (Bear, 50%), $30,000 (Polar, 30%) and $20,000 (Grizzly, 20%). Bear: $150,000 + $50,000 = $200,000.
-stack max=100000 The goodwill of the whole business: $100,000
-- green 50000 $50,000 ;; Bear, 50%
-- gray 30000 $30,000 ;; Polar, 30%
-- dark 20000 $20,000 ;; Grizzly, 20%
-small Bear: $150,000 + $50,000 = $200,000.
-```
-
 </MultipleChoice>
 
 ---
@@ -934,23 +881,6 @@ The noncash assets sell for \$60,000 more than their \$160,000 carrying amount, 
 | Polar | 30,000 | 18,000 | 48,000 |
 | Panda | 30,000 | 12,000 | 42,000 |
 | Total | \$150,000 | \$60,000 | \$210,000 |
-
-```drawing
-id: FIG-FAR-00861
-# Each partner gets its capital and a share of the gain
-text: Columns. Bear, 50%: $90,000 (Capital before), $30,000 (Share of the $60,000 gain). Polar, 30%: $30,000 (Capital before), $18,000 (Share of the $60,000 gain). Panda, 20%: $30,000 (Capital before), $12,000 (Share of the $60,000 gain).
-columns h=380 $ stacked
-- (legend) gray Capital before
-- (legend) green Share of the $60,000 gain
-- Bear, 50% | 90000 | 30000
-- Polar, 30% | 30000 | 18000
-- Panda, 20% | 30000 | 12000
-[phone]
-table Partner | Gain | Cash
-- Bear, 50% | $30,000 | $120,000
-- Polar, 30% | 18,000 | __48,000__
-- Panda, 20% | 12,000 | 42,000
-```
 
 </MultipleChoice>
 
@@ -1261,21 +1191,6 @@ Dr. Bear, Drawing[ce] 12,000
 
 At year-end, the drawing account is closed to Bear's capital account.
 
-```drawing
-id: FIG-FAR-00864
-# It is as if Bear drew the cash and then paid the tax
-text: A table. Kodiak's cash, Bear draws it and pays: -$12,000; Kodiak pays it for Bear: -$12,000. Bear's capital, Bear draws it and pays: -$12,000; Kodiak pays it for Bear: -$12,000. Kodiak's expense, Bear draws it and pays: None; Kodiak pays it for Bear: None.
-table | Bear draws it and pays | Kodiak pays it for Bear
-- Kodiak's cash | -$12,000 | -$12,000
-- Bear's capital | -$12,000 | __-$12,000__
-- Kodiak's expense | None | None
-[phone]
-table | Bear pays | Kodiak pays
-- Kodiak's cash | -$12,000 | -$12,000
-- Bear's capital | -$12,000 | __-$12,000__
-- Expense | None | None
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00502">
@@ -1292,18 +1207,6 @@ On January 1, Year 2, Bear and Polar formed Kodiak Partners. Bear contributed \$
   > This splits net income equally and ignores the interest on capital. The agreement allocates interest on beginning capital before the equal split.
 
 Beginning capital is Bear \$120,000 and Polar \$60,000 (\$90,000 - \$30,000), because contributions are recorded at fair value, net of liabilities the partnership assumes. Interest is \$12,000 to Bear and \$6,000 to Polar, leaving \$50,000 - \$18,000 = \$32,000 to split equally. Polar's share is \$6,000 + \$16,000 = \$22,000, and Bear's is \$28,000.
-
-```drawing
-id: FIG-FAR-00865
-# Polar's interest is on $60,000, net of the note
-text: A bar. Net income: $50,000: $6,000 (Polar's interest), $16,000 (Polar's half of the rest), $16,000 (Bear's half of the rest) and $12,000 (Bear's interest). Polar's two parts are $22,000.
-stack max=50000 Net income: $50,000
-- green 6000 $6,000 ;; Polar's // interest
-- green 16000 $16,000 ;; Polar's half // of the rest
-- gray 16000 $16,000 ;; Bear's half // of the rest
-- dark 12000 $12,000 ;; Bear's // interest
-small Polar's two parts are $22,000.
-```
 
 </MultipleChoice>
 
@@ -1328,18 +1231,6 @@ Dr. Grizzly, Capital[e] 70,000
 ```
 
 Bear's capital becomes \$170,000. Grizzly's \$15,000 profit on the sale is Grizzly's own and does not appear on the partnership's books.
-
-```drawing
-id: FIG-FAR-00866
-# Bear takes over $70,000 of capital, whatever the price
-text: A table. Bear, Before: $100,000; After: $170,000. Polar, Before: 80,000; After: 80,000. Grizzly, Before: 70,000; After: 0. Total, Before: $250,000; After: $250,000. The $85,000 goes from Bear to Grizzly, outside the books.
-table Capital | Before | After
-- Bear | $100,000 | __$170,000__
-- Polar | 80,000 | 80,000
-- Grizzly | 70,000 | 0
-- (total) Total | $250,000 | $250,000
-small The $85,000 goes from Bear to Grizzly, outside the books.
-```
 
 </MultipleChoice>
 
@@ -1367,16 +1258,6 @@ Dr. Cash[a] 100,000
 
 Polar's capital becomes \$60,000 and Bear's \$165,000.
 
-```drawing
-id: FIG-FAR-00867
-# Panda pays $25,000 more than its share is worth
-text: A bar. What Panda pays: $100,000: $75,000 (its own capital: 25% of $300,000), $15,000 (to Bear) and $10,000 (to Polar).
-stack max=100000 What Panda pays: $100,000
-- gray 75000 $75,000 ;; Its own capital: 25% of $300,000
-- dark 15000 $15,000 ;; To Bear
-- green 10000 $10,000 ;; To Polar
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00505">
@@ -1402,16 +1283,6 @@ Dr. Grizzly, Capital[e] 60,000
 ```
 
 Bear's capital becomes \$125,000 and Polar's \$83,000.
-
-```drawing
-id: FIG-FAR-00868
-# Grizzly leaves $8,000 of its capital behind
-text: A bar. Grizzly's capital: $60,000: $52,000 (paid to Grizzly in cash) and $8,000 (left behind). Bear and Polar share it 50:30, so Bear gets $5,000.
-stack max=60000 Grizzly's capital: $60,000
-- gray 52000 $52,000 ;; Paid to Grizzly in cash
-- green 8000 $8,000 ;; Left behind
-small Bear and Polar share it 50:30, so Bear gets $5,000.
-```
 
 </MultipleChoice>
 

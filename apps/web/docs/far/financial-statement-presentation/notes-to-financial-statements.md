@@ -127,18 +127,6 @@ Finished goods that cost \$50,000 have become partly obsolete. Their net realiza
 
 Grizzly writes the obsolete finished goods down by \$15,000 (\$50,000 - \$35,000), so the corrected note shows raw materials of \$90,000, work in process of \$130,000, and finished goods of \$195,000, a total of \$415,000. The note also discloses the \$15,000 write-down to net realizable value.
 
-```drawing
-id: FIG-FAR-00702
-# Only the finished goods are worth less than they cost
-text: A table. Raw materials, Draft: $90,000; Corrected: $90,000. Work in process, Draft: 130,000; Corrected: 130,000. Finished goods, Draft: 210,000; Corrected: 195,000. Inventories, Draft: $430,000; Corrected: $415,000. $50,000 of the finished goods will bring in $35,000, a write-down of $15,000.
-table | Draft | Corrected
-- Raw materials | $90,000 | $90,000
-- Work in process | 130,000 | 130,000
-- Finished goods | 210,000 | __195,000__
-- (total) Inventories | $430,000 | $415,000
-small $50,000 of the finished goods will bring in $35,000, a write-down of $15,000.
-```
-
 </MultipleChoice>
 
 ### Property, Plant, and Equipment {/* #property-plant-and-equipment */}
@@ -187,25 +175,6 @@ Accumulated depreciation was \$420,000 at January 1, Year 2. During Year 2, Bear
 | **Balance, December 31, Year 2** | **\$500,000** |
 
 The \$130,000 in the note should also match depreciation expense in the income statement and the add-back in the statement of cash flows. The \$45,000 of proceeds and the \$5,000 gain on the sale do not affect accumulated depreciation.
-
-```drawing
-id: FIG-FAR-00703
-# The sale took $50,000 out, so the year put $130,000 in
-text: A running total: January 1, $420,000; depreciation expense, plus $130,000; equipment sold, minus $50,000; December 31, $500,000. Accumulated depreciation.
-bridge h=360 min=300000 $
-- (start) January 1 | 420000
-- Depreciation // expense | +130000
-- Equipment // sold | -50000
-- (total) December 31 | 500000
-small Accumulated depreciation. The columns start at $300,000.
-[phone]
-table | Amount
-- January 1 | $420,000
-- Depreciation expense | 130,000
-- Equipment sold | (50,000)
-- (total) December 31 | $500,000
-small Accumulated depreciation. 
-```
 
 </MultipleChoice>
 
@@ -302,17 +271,6 @@ Which of the following recurring fair value measurements should Polar Co. classi
 
 Level 1 inputs are unadjusted quoted prices in active markets for identical items. Level 2 inputs are other observable inputs, such as quoted prices for similar items or observable yield curves. Level 3 inputs are unobservable and reflect the entity's own assumptions. The corporate bonds are valued from prices of similar bonds, so they are Level 2.
 
-```drawing
-id: FIG-FAR-00705
-# What the value rests on sets the level
-text: A table. Listed shares, Valued with: Their own price; Level: 1. Corporate bonds, Valued with: Prices of similar bonds; Level: 2. Private shares, Valued with: Polar's forecasts; Level: 3. Contingent consideration, Valued with: Polar's estimates; Level: 3.
-table Item | Valued with | Level
-- Listed shares | Their own price | 1
-- Corporate bonds | Prices of similar bonds | __2__
-- Private shares | Polar's forecasts | 3
-- Contingent consideration | Polar's estimates | 3
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00152">
@@ -351,18 +309,6 @@ What amount should Polar report as the Level 3 balance at December 31, Year 2, i
 
 A public entity presents this rollforward for its recurring Level 3 measurements, with transfers into and out of Level 3 shown separately, along with quantitative information about the significant unobservable inputs.
 
-```drawing
-id: FIG-FAR-00706
-# What came into Level 3 in Year 2, and what left it
-text: A table. Purchases and settlements, In: $60,000; Out: $30,000. Transfers, In: 25,000; Out: 40,000. Unrealized gains, In: 15,000. Total, In: $100,000; Out: $70,000. $200,000 + $100,000 - $70,000 = $230,000.
-table | In | Out
-- Purchases and settlements | $60,000 | $30,000
-- Transfers | 25,000 | 40,000
-- Unrealized gains | 15,000 |
-- (total) Total | $100,000 | $70,000
-small $200,000 + $100,000 - $70,000 = $230,000
-```
-
 </MultipleChoice>
 
 #### Fair Value Disclosed for Instruments at Amortized Cost {/* #fair-value-disclosed-for-instruments-at-amortized-cost */}
@@ -387,17 +333,6 @@ Kodiak Corp., a public business entity, holds bonds classified as held to maturi
   > This reports the bonds at their face amount. Amortized cost reflects the \$20,000 of discount not yet amortized, so the bonds are carried at \$480,000.
 
 Held-to-maturity debt securities are measured at amortized cost, less any allowance for credit losses, and Kodiak expects none. GAAP requires a public business entity to disclose the fair value of the financial instruments it carries at amortized cost, with their level in the fair value hierarchy, so Kodiak reports \$480,000 in its balance sheet and discloses the \$465,000 fair value, a Level 2 measurement because it is based on prices for similar bonds. The \$15,000 difference is not recognized.
-
-```drawing
-id: FIG-FAR-00707
-# One amount goes on the balance sheet, the other in a note
-text: Bars to compare. Balance sheet, at amortized cost: $480,000. Note, at fair value: $465,000 and $15,000, not recognized.
-stack max=500000 Balance sheet, at amortized cost
-- green 480000 $480,000
-stack max=500000 Note, at fair value
-- gray 465000 $465,000
-- (hatch) 15000 $15,000, not recognized
-```
 
 </MultipleChoice>
 
@@ -562,17 +497,6 @@ Kodiak Corp. is a private company, not a public business entity, and applies the
 
 The current requirements call for every entity to disclose income taxes paid (by federal, state, and foreign taxes and by large individual jurisdictions), pretax income from continuing operations split between domestic and foreign, and income tax expense split among federal, state, and foreign. The tabular rate reconciliation is required only of public business entities, and the two older disclosures were removed for all entities.
 
-```drawing
-id: FIG-FAR-00710
-# The rate reconciliation is for public entities alone
-text: A table. Income taxes paid, by type, Public: Yes; Private: Yes. Rate reconciliation, Public: Yes; Private: No. Possible change in unrecognized benefits, Public: Removed; Private: Removed. Temporary differences on subsidiaries, Public: Removed; Private: Removed.
-table Disclosure | Public | Private
-- Income taxes paid, by type | Yes | __Yes__
-- Rate reconciliation | Yes | No
-- Possible change in unrecognized benefits | Removed | Removed
-- Temporary differences on subsidiaries | Removed | Removed
-```
-
 </MultipleChoice>
 
 ### Expense Disaggregation {/* #expense-disaggregation-asu-2024-03 */}
@@ -621,16 +545,6 @@ Grizzly Inc. leases its headquarters building from the spouse of its chief execu
 
 Related parties include management and the members of their immediate families, because transactions with them may not be at arm's length. Grizzly discloses that it leases its headquarters from the CEO's spouse, describes the lease, and gives the \$90,000 of rent for Year 2 and the \$15,000 owed at year-end.
 
-```drawing
-id: FIG-FAR-00711
-# The landlord is two steps from Grizzly, and still related
-text: Grizzly Inc.: Pays $90,000 of rent: Chief executive officer: Management; Spouse, the landlord: Immediate family.
-tree
-- Grizzly Inc. ;; Pays $90,000 of rent
-  - Chief executive officer ;; Management
-    - Spouse, the landlord ;; Immediate family
-```
-
 </MultipleChoice>
 
 #### Exclusions and Common Control {/* #exclusions-and-common-control */}
@@ -655,16 +569,6 @@ The investor that controls Kodiak Corp. also controls a competitor and could shi
   > Heavy reliance on a vendor does not make it a related party. If losing the vendor could cause a severe impact, the dependence is a concentration disclosed under risks and uncertainties.
 
 GAAP requires disclosure of material related party transactions other than compensation arrangements, expense allowances, and similar items in the ordinary course of business, and it does not require disclosure of transactions eliminated in consolidated statements. Separately, when common ownership or management control could produce results significantly different from those of autonomous entities, the nature of the control relationship is disclosed even if there were no transactions. The investor could shift customers between Kodiak and the competitor, so Kodiak discloses the relationship.
-
-```drawing
-id: FIG-FAR-00712
-# One investor could move customers from one to the other
-text: The investor: Controls both: Kodiak Corp.: Discloses the common control; The competitor: No transactions with Kodiak.
-tree
-- The investor ;; Controls both
-  - Kodiak Corp. ;; Discloses the common control
-  - The competitor ;; No transactions with Kodiak
-```
 
 </MultipleChoice>
 
@@ -793,17 +697,6 @@ Kodiak Corp. is preparing the risks and uncertainties disclosures for its Year 2
 
 GAAP requires disclosure of a concentration that exists at the balance sheet date, makes the entity vulnerable to the risk of a near-term severe impact, and makes it at least reasonably possible that events causing that impact will occur in the near term. A sole source of a key material is a classic example; a source that is easy to replace, or business spread over many customers or markets, is not.
 
-```drawing
-id: FIG-FAR-00715
-# What would Kodiak do if it lost this?
-text: A table. One supplier among many: Buy from another. Thousands of customers: Lose 1% of revenue at most. 40 countries: Lose 5% of revenue at most. The only licensed supplier: No one else can make it.
-table Depends on | If it is lost
-- One supplier among many | Buy from another
-- Thousands of customers | Lose 1% of revenue at most
-- 40 countries | Lose 5% of revenue at most
-- The only licensed supplier | __No one else can make it__
-```
-
 </MultipleChoice>
 
 ### Labor and Foreign Operations Concentrations {/* #labor-and-foreign-operations-concentrations */}
@@ -930,16 +823,6 @@ When Grizzly Inc. issues its Year 2 financial statements on March 15, Year 3, it
 
 Management's plans alleviate substantial doubt only if it is probable that they will be effectively implemented within one year after the issuance date and probable that they will mitigate the conditions, and a plan generally must be approved before the statements are issued. Grizzly's warehouse sale is neither approved nor arranged, so the doubt is not alleviated. Its notes must state that there is substantial doubt about its ability to continue as a going concern within one year after the date the statements are issued, and describe the principal conditions, management's evaluation of their significance, and its plans. The statements are still prepared on the going concern basis.
 
-```drawing
-id: FIG-FAR-00718
-# An idea that no one has approved does not end the doubt
-text: A table. Approved before the issue date: No. Probable to be carried out: No: there is no buyer. Does the doubt remain?: Yes.
-table Management's plan must be | The warehouse sale
-- Approved before the issue date | No
-- Probable to be carried out | No: there is no buyer
-- (total) Does the doubt remain? | Yes
-```
-
 </MultipleChoice>
 
 ---
@@ -978,18 +861,6 @@ What total amount of additional losses should Kodiak recognize in its Year 1 fin
   > This also recognizes the \$50,000 receivable and the \$300,000 fire loss: \$140,000 + \$50,000 + \$300,000. The fire is a condition that arose after year-end, a nonrecognized subsequent event that is disclosed rather than recorded.
 
 A subsequent event is recognized only if it gives evidence about a condition that existed at the balance sheet date. The lawsuit and the bankrupt customer's difficulties existed at December 31, Year 1, so Kodiak increases its litigation liability by \$60,000 (\$210,000 - \$150,000) and recognizes an \$80,000 credit loss, a total of \$140,000. The flood and the fire happened after year-end; they are disclosed, with an estimate of their effect, but not recognized.
-
-```drawing
-id: FIG-FAR-00719
-# Did the trouble exist at December 31, Year 1?
-text: A table. Lawsuit settled, At year-end?: Yes; Year 1 loss: $60,000. Customer bankrupt, At year-end?: Yes; Year 1 loss: 80,000. Customer flooded, At year-end?: No; Year 1 loss: 0. Warehouse burned, At year-end?: No; Year 1 loss: 0. Total, Year 1 loss: $140,000.
-table Event | At year-end? | Year 1 loss
-- Lawsuit settled | Yes | $60,000
-- Customer bankrupt | Yes | 80,000
-- Customer flooded | No | 0
-- Warehouse burned | No | 0
-- (total) Total | | $140,000
-```
 
 </MultipleChoice>
 
@@ -1058,17 +929,6 @@ An accountant is reviewing the draft notes to Bear Co.'s December 31, Year 2, fi
 
 When the notes and the statements describe the same facts, they must agree. The debt maturity schedule ties to the current portion of long-term debt, so a \$50,000 difference must be traced and corrected. The other three items follow the contingency rules: reasonably possible losses are disclosed only, gain contingencies are not recorded, and remote losses usually need no disclosure.
 
-```drawing
-id: FIG-FAR-00720
-# The same debt has two different amounts
-text: Bars to compare. Debt note: due in Year 3: $150,000. Balance sheet: current portion: $100,000 and $50,000 (to be traced).
-stack max=150000 Debt note: due in Year 3
-- gray 150000 $150,000
-stack max=150000 Balance sheet: current portion
-- gray 100000 $100,000
-- (hatch) 50000 $50,000 ;; To be traced
-```
-
 </MultipleChoice>
 
 ---
@@ -1118,18 +978,6 @@ Kodiak Corp. will issue its Year 2 financial statements on March 15, Year 3. Cou
   > The probable loss is accrued at its \$300,000 best estimate, and the \$60,000 uncollectible receivable reflects a condition that existed at year-end.
 
 Kodiak accrues the lawsuit at \$300,000 and discloses its nature, and it recognizes a \$60,000 credit loss for the bankrupt customer, a total of \$360,000. The acquisition arose after year-end, so it is disclosed but not recognized, and the customer concentration is a risk disclosure with no accrual.
-
-```drawing
-id: FIG-FAR-00721
-# Two of the four belong in Year 2's income
-text: A table. Lawsuit, Loss: $300,000; In the notes: The range. Bankrupt customer, Loss: 60,000. Competitor acquired, Loss: 0; In the notes: The acquisition. One large customer, Loss: 0; In the notes: The concentration. Total, Loss: $360,000.
-table Matter | Loss | In the notes
-- Lawsuit | $300,000 | The range
-- Bankrupt customer | 60,000 |
-- Competitor acquired | 0 | The acquisition
-- One large customer | 0 | The concentration
-- (total) Total | $360,000 |
-```
 
 </MultipleChoice>
 
@@ -1226,18 +1074,6 @@ What total amount should Polar report as Level 2 assets in its table of assets m
 
 The table of recurring fair value measurements lists the items carried at fair value in the balance sheet, by level. Polar's AFS debt securities, \$200,000, are its only Level 2 item there, and the listed shares, \$150,000, go in Level 1. The held-to-maturity securities stay at their \$300,000 amortized cost; as a public business entity, Polar discloses their \$290,000 fair value, also Level 2, in a separate disclosure for instruments not measured at fair value.
 
-```drawing
-id: FIG-FAR-00724
-# The table takes only what is carried at fair value
-text: A table. Listed shares, Level 1: $150,000. Available-for-sale, Level 2: $200,000. Held-to-maturity, Level 2: Not here. Recurring, Level 1: $150,000; Level 2: $200,000. The held-to-maturity securities' $290,000 fair value is disclosed apart.
-table | Level 1 | Level 2
-- Listed shares | $150,000 |
-- Available-for-sale | | $200,000
-- Held-to-maturity | | __Not here__
-- (total) Recurring | $150,000 | $200,000
-small The held-to-maturity securities' $290,000 fair value is disclosed apart.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00171">
@@ -1254,15 +1090,6 @@ At December 31, Year 2, Bear Co. faces each of the following matters. In every c
   > The threat of expropriation is a loss contingency like any other. When the chance of loss is remote, no disclosure is required.
 
 Loss contingencies are accrued when probable and reasonably estimable, disclosed when reasonably possible, and generally neither accrued nor disclosed when remote. Guarantees are the exception: Bear discloses its guarantee of the dealer's loan, including the nature of the guarantee and the maximum amount it could have to pay, even though default is remote.
-
-```drawing
-id: FIG-FAR-00725
-# A guarantee is disclosed even when the risk is remote
-text: A table. Reasonably possible, Most matters: Disclosed; Guarantees: Disclosed. Remote, Most matters: Nothing; Guarantees: Disclosed.
-table Chance of a loss | Most matters | Guarantees
-- Reasonably possible | Disclosed | Disclosed
-- Remote | Nothing | __Disclosed__
-```
 
 </MultipleChoice>
 
@@ -1326,17 +1153,6 @@ Kodiak Corp. is preparing the risks and uncertainties disclosures for its Decemb
   > A material change within one year is reasonably possible, which meets both conditions for disclosing a significant estimate.
 
 GAAP requires disclosure of an estimate when it is at least reasonably possible that the estimate will change in the near term, within one year of the date of the financial statements, and the effect of the change would be material. Kodiak discloses the nature of the uncertainty in its allowance for credit losses and that a change in the near term is reasonably possible. Each of the other estimates fails one of the conditions, though every set of statements still states that preparing them requires estimates and that actual results could differ.
-
-```drawing
-id: FIG-FAR-00727
-# Only one estimate passes both tests
-text: A table. Warranty costs, Possible soon?: No; Material?: Yes. Obsolescence, Possible soon?: Yes; Material?: No. Asset retirement, Possible soon?: No; Material?: Yes. Credit losses, Possible soon?: Yes; Material?: Yes.
-table Estimate | Possible soon? | Material?
-- Warranty costs | No | Yes
-- Obsolescence | Yes | No
-- Asset retirement | No | Yes
-- Credit losses | __Yes__ | __Yes__
-```
 
 </MultipleChoice>
 

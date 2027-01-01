@@ -118,19 +118,6 @@ Dr. Land[a] 110,000
 
 Bear's \$60,000 cost for the land does not matter on the partnership's books.
 
-```drawing
-id: FIG-FAR-00969
-# Experience is not an asset, so the bonus is Bear's gift
-text: Bars to compare. What they put in: $200,000: $180,000 (Bear) and $20,000 (Polar). What they agreed to: 60% and 40%: $120,000 (Bear), $20,000 (Polar) and $60,000 (Polar's bonus, from Bear).
-stack max=200000 What they put in: $200,000
-- gray 180000 $180,000 ;; Bear
-- dark 20000 $20,000 ;; Polar
-stack max=200000 What they agreed to: 60% and 40%
-- gray 120000 __$120,000__ ;; Bear
-- dark 20000 $20,000 ;; Polar
-- green 60000 $60,000 ;; Polar's bonus, from Bear
-```
-
 </MultipleChoice>
 
 ## Dividing Profits and Losses {/* #dividing-profits-and-losses */}
@@ -160,25 +147,6 @@ The allowances are allocated in full even when there is a net loss, so the remai
 
 Bear's capital falls to \$150,000 - \$30,000 = \$120,000. Polar is allocated \$10,000 of income even though Kodiak lost money, because its salary allowance is larger than its share of the negative remainder.
 
-```drawing
-id: FIG-FAR-00970
-# The salary goes up, but the share of the rest goes down more
-text: A running total: January 1, $150,000; salary, plus $30,000; 60% of the shortfall, minus $60,000; December 31, $120,000. The loss and the $80,000 of salaries leave a $100,000 shortfall.
-bridge h=360 $
-- (start) January 1 | 150000
-- Salary | +30000
-- 60% of the // shortfall | -60000
-- (total) December 31 | 120000
-small The loss and the $80,000 of salaries leave a $100,000 shortfall.
-[phone]
-table | Amount
-- January 1 | $150,000
-- Salary | 30,000
-- 60% of the shortfall | (60,000)
-- (total) December 31 | $120,000
-small The loss and the $80,000 of salaries leave a $100,000 shortfall.
-```
-
 </MultipleChoice>
 
 ## Bonuses and Interest on Average Capital {/* #bonuses-and-interest-on-average-capital */}
@@ -199,21 +167,6 @@ Bear and Polar, partners in Kodiak Partners, are each allowed interest of 10% on
   > Bear's \$18,000 of interest plus half of the \$70,500 left after both partners' interest, where Polar's interest is 10% of \$115,000 of weighted-average capital.
 
 Polar's weighted-average capital weights each balance by the months it was outstanding: \$120,000 × 2/12 + \$90,000 × 6/12 + \$150,000 × 4/12 = \$20,000 + \$45,000 + \$50,000 = \$115,000, so Polar's interest is \$11,500. Bear's interest is 10% of \$180,000, or \$18,000. The remainder is \$100,000 - \$18,000 - \$11,500 = \$70,500, shared equally (\$35,250 each). Bear's total is \$18,000 + \$35,250 = \$53,250, and Polar's is \$11,500 + \$35,250 = \$46,750.
-
-```drawing
-id: FIG-FAR-00971
-# Each of Polar's balances counts for as long as it lasted
-text: A timeline of Polar's capital in Year 2. It is $120,000 for two months, $90,000 for six months after Polar takes out $30,000 on March 1, and $150,000 for four months after Polar puts in $60,000 on September 1. The average is $115,000, so Polar's interest is $11,500 and Bear's is $18,000.
-timeline 0..12 pad=130
-- 0 January 1
-- 2 w=300 March 1 ;; Takes out $30,000
-- 8 w=300 September 1 ;; Puts in $60,000
-- 12 December 31
-- span gray 0..2 $120,000
-- span green 2..8 $90,000
-- span dark 8..12 $150,000
-small The average is $115,000, so Polar's interest is $11,500 and Bear's is $18,000.
-```
 
 </MultipleChoice>
 
@@ -292,25 +245,6 @@ Dr. Cash[a] 100,000
 
 Capital is then Bear \$190,000, Polar \$130,000, Panda \$80,000, and Sloth \$100,000, a total of \$500,000, of which Sloth holds 20%.
 
-```drawing
-id: FIG-FAR-00973
-# Sloth's price adds $200,000 that the books did not show
-text: A table. Bear, 50%, Before: $90,000; Goodwill: $100,000; After: $190,000. Polar, 30%, Before: 70,000; Goodwill: 60,000; After: 130,000. Panda, 20%, Before: 40,000; Goodwill: 40,000; After: 80,000. Sloth, Before: 0; Goodwill: 0; After: 100,000. Total, Before: $200,000; Goodwill: $200,000; After: $500,000.
-table Capital | Before | Goodwill | After
-- Bear, 50% | $90,000 | $100,000 | $190,000
-- Polar, 30% | 70,000 | 60,000 | __130,000__
-- Panda, 20% | 40,000 | 40,000 | 80,000
-- Sloth | 0 | 0 | 100,000
-- (total) Total | $200,000 | $200,000 | $500,000
-[phone]
-table | Goodwill | After
-- Bear | $100,000 | $190,000
-- Polar | 60,000 | __130,000__
-- Panda | 40,000 | 80,000
-- Sloth | 0 | 100,000
-- (total) Total | $200,000 | $500,000
-```
-
 </MultipleChoice>
 
 ## Revaluing Assets Before Admission {/* #revaluing-assets-before-admission */}
@@ -339,18 +273,6 @@ Dr. Land[a] 40,000
 ```
 
 Capital is then Bear \$174,000 and Polar \$66,000, a total of \$240,000, and Cub's admission is recorded, by the bonus or goodwill method, from those revised balances.
-
-```drawing
-id: FIG-FAR-00974
-# The land's gain is settled before Cub comes in
-text: A timeline. While Bear and Polar own the business, the land on the books at $50,000 is written up to $90,000, and Bear gets $24,000 of the gain and Polar $16,000. Cub is admitted only after that.
-timeline 0..10
-- 0 w=300 Land on the books ;; $50,000
-- 6 w=520 Written up to $90,000 ;; Bear +$24,000, Polar +$16,000
-- 8.3 ^ w=300 Cub is admitted
-- span green 0..8.3 Bear and Polar own the business
-- span gray 8.3..10 With Cub
-```
 
 </MultipleChoice>
 
@@ -454,17 +376,6 @@ The \$144,000 loss on the sale (\$200,000 - \$56,000) is allocated 45:30:25. Pan
 
 Cash after the sale, the payment of the liabilities, and Panda's contribution is \$20,000 + \$56,000 - \$40,000 + \$2,000 = \$38,000, which equals the final capital balances.
 
-```drawing
-id: FIG-FAR-00977
-# Panda pays part of its shortfall, and the others the rest
-text: A bar. Panda's shortfall: $6,000: $2,000 (Panda pays), $2,400 (Bear, three-fifths) and $1,600 (Polar, two-fifths). Bear: $100,000 - $64,800 - $2,400 = $32,800.
-stack max=6000 Panda's shortfall: $6,000
-- gray 2000 $2,000 ;; Panda pays
-- green 2400 $2,400 ;; Bear, three-fifths
-- dark 1600 $1,600 ;; Polar, two-fifths
-small Bear: $100,000 - $64,800 - $2,400 = $32,800.
-```
-
 </MultipleChoice>
 
 ## Installment Liquidations {/* #installment-liquidations */}
@@ -494,16 +405,5 @@ Creditors are paid first, leaving \$81,000 - \$30,000 = \$51,000 for the partner
 | Total | \$171,000 | (\$120,000) | \$51,000 | \$0 | \$51,000 |
 
 Bear and Polar absorb Panda's potential deficiency in their relative ratio, 5:3. The safe payments total the \$51,000 distributed, and Panda receives nothing yet.
-
-```drawing
-id: FIG-FAR-00978
-# The creditors come first, and Panda gets nothing yet
-text: A bar. Kodiak's cash: $81,000: $30,000 (creditors), $20,000 (Bear) and $31,000 (Polar). Bear: $85,000, less $60,000 and $5,000 in the worst case, is $20,000.
-stack max=81000 Kodiak's cash: $81,000
-- gray 30000 $30,000 ;; Creditors
-- green 20000 $20,000 ;; Bear
-- dark 31000 $31,000 ;; Polar
-small Bear: $85,000, less $60,000 and $5,000 in the worst case, is $20,000.
-```
 
 </MultipleChoice>
