@@ -21,7 +21,9 @@ import { ItemPager } from "./components/ItemPager";
 import { McqItem } from "./components/McqItem";
 import { Overview } from "./components/Overview";
 import { Settings } from "./components/Settings";
+import { CardTimer, ToolbarTimer } from "./components/Timer";
 import { Toolbar } from "./components/Toolbar";
+import { TestClock } from "./clock";
 import { ArrowIcon, BookmarkIcon } from "./icons";
 import { examFrame, useSmallScreen } from "./screen";
 import { initialSession, sessionReducer } from "./session";
@@ -48,32 +50,6 @@ const exhibitKey = (questionId: string, exhibitId: string): WindowKey =>
 
 /** The z-index of the hindmost floating window. The Overview, which blocks the page, lies above them all. */
 const WINDOW_Z = 20;
-
-/**
- * Counts down from the seconds it starts with, against a fixed deadline rather than by subtracting a second per
- * tick, so a throttled background tab cannot make the clock run slow. While it
- * is not running it keeps the time left, and goes on from there.
- */
-function useCountdown(startSeconds: number, running: boolean) {
-  const [remaining, setRemaining] = useState(startSeconds);
-  const left = useRef(startSeconds * 1000);
-
-  useEffect(() => {
-    if (!running) return;
-    const deadline = Date.now() + left.current;
-    const tick = () => {
-      left.current = Math.max(0, deadline - Date.now());
-      setRemaining(Math.ceil(left.current / 1000));
-    };
-    const timer = setInterval(tick, 1000);
-    return () => {
-      tick();
-      clearInterval(timer);
-    };
-  }, [running]);
-
-  return remaining;
-}
 
 /** How a question went: responses right, out of those it asks for. */
 export interface QuestionResult {
@@ -108,11 +84,11 @@ interface ExamShellProps {
  * result, a simulation's answer is one of its exhibits, and there is nothing to
  * submit.
  *
- * It has two looks. The book's, the default, has one bar over the question's
- * card (book.css). The CPA exam's is laid out like the exam's own screen
- * (exam.css), with its ribbon, its toolbar, and a clock. It came from the test
- * bank (github.com/cpabear/testbank, app/exam), and the book's look is set over
- * it: the tools, the simulations, and everything the test keeps are the same,
+ * It has two looks. The CPA exam's, the default, is laid out like the exam's own
+ * screen (exam.css), with its ribbon, its toolbar, and its clock. The book's is
+ * simpler, with one bar over the question's card (book.css). The first came from
+ * the test bank (github.com/cpabear/testbank, app/exam), and the book's look is
+ * set over it: the tools, the simulations, and everything the test keeps are the same,
  * so the reader can go from one look to the other in the middle of a question.
  */
 export default function ExamShell(props: ExamShellProps) {
@@ -185,21 +161,19 @@ export default function ExamShell(props: ExamShellProps) {
     return task?.kind === "tbs" && simulationAttempted(task, responses);
   };
 
-  // The clock is only in the CPA exam's look, and runs only there. It stops
-  // while a result shows: the exam shows none, so the time spent reading an
-  // explanation is not exam time. At 0:00 it stays there, and the reader can go
-  // on.
-  const remaining = useCountdown(
-    kept?.secondsLeft ?? exam.durationSeconds,
-    visible && !answered && !bookLook,
-  );
+  // The clock runs whether or not the reader has a timer on the screen, so they
+  // can turn one on later. It stops while a result shows: the exam shows none,
+  // so the time spent reading an explanation is not exam time.
+  const [clock] = useState(() => new TestClock(kept?.times));
+  const running = visible && !answered;
+  useEffect(() => (running ? clock.run(item.id) : undefined), [clock, running, item.id]);
   // Coming back from the study view counts too, where the reader may have gone
   // on to another question.
   useEffect(() => {
     if (visible) onQuestionChange(item.id);
   }, [item.id, visible, onQuestionChange]);
 
-  useAskAi({ exam, visible, session, question, questionOf, secondsLeft: remaining });
+  useAskAi({ exam, visible, session, question, questionOf, clock });
 
   // A simulation the reader has been to stays mounted, with its exhibits as
   // they were left.
@@ -225,6 +199,7 @@ export default function ExamShell(props: ExamShellProps) {
   };
   const tryAgain = () => {
     dispatch({ type: "clear", questionId: item.id });
+    clock.restart(item.id);
     // The button goes away with the result, so keyboard focus moves to the first choice.
     card.current?.querySelector<HTMLInputElement>('input[type="radio"]')?.focus();
   };
@@ -339,7 +314,7 @@ export default function ExamShell(props: ExamShellProps) {
         onSwitchView={props.onSwitchView}
       />
       <Toolbar
-        secondsRemaining={remaining}
+        timer={<ToolbarTimer clock={clock} exam={exam} item={item} />}
         calculatorOpen={calculatorOpen}
         spreadsheetOpen={spreadsheetOpen}
         overviewOpen={overviewOpen}
@@ -407,6 +382,7 @@ export default function ExamShell(props: ExamShellProps) {
                   total={exam.items.length}
                   reminder={hasReminder(item.id)}
                   onToggleReminder={() => dispatch({ type: "toggleReminder", questionId: item.id })}
+                  timer={<CardTimer clock={clock} exam={exam} item={item} />}
                 />
               ) : (
                 <div className="exam-card__nav">{itemArrows("top")}</div>

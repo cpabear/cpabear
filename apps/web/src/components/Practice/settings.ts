@@ -1,3 +1,5 @@
+import { useMemo } from "react";
+
 import { createChoice, createSetting } from "@site/src/components/setting";
 import {
   LENGTHS,
@@ -13,9 +15,12 @@ import {
 // - the view: the exam view, a full screen that shows one question at a time
 //   (src/components/Exam), which is the default, or the study view, a page in
 //   the book's own design;
-// - the exam view's look: the book's, which is the default, or the CPA exam's
-//   own screen, which readers find in the exam view's Help and at the foot of
-//   the practice pages;
+// - the exam view's look: the CPA exam's own screen, which is the default, or
+//   the book's, which is simpler;
+// - the exam view's timer: none, one for the whole test, or one for each
+//   question, whether it shows the time left or the time spent, and how long to
+//   allow for a question of each kind. Until the reader picks one, the CPA
+//   exam's look has the exam's own clock, and the book's has none;
 // - which tools the exam view's bar shows, in the book's look: all of them,
 //   less the ones the reader hides in the exam view's settings;
 // - the kind of question: multiple-choice questions, simulations, or both;
@@ -34,10 +39,24 @@ import {
 // before the page paints, so the page does not flash first: keep the key and
 // the value in sync with it, and with where a step in the browser's history
 // keeps its view (examScreen.ts). In the CPA exam's look, which has other bands
-// at its top, <html> carries data-exam-look="exam" too, from the same script.
+// at its top, <html> carries data-exam-look="exam" too, from the same script,
+// which has the default too.
 
 export type PracticeView = "exam" | "book";
-export type ExamLook = "book" | "exam";
+export type ExamLook = "exam" | "book";
+
+const TIMERS = ["off", "test", "question"] as const;
+export type ExamTimer = (typeof TIMERS)[number];
+export type TimerCounts = "left" | "spent";
+
+/** The seconds to choose from for a question of each kind. The first is the one
+ *  we recommend, about what the exam's own timing leaves for one. */
+export const PACES = {
+  mcq: ["90", "60", "75", "120"],
+  tbs: ["1080", "600", "900", "1500"],
+} as const;
+/** Seconds allowed for a question of each kind. */
+export type Pace = Record<keyof typeof PACES, number>;
 
 const EXAM_TOOLS = ["calculator", "spreadsheet", "overview", "help"] as const;
 export type ExamTool = (typeof EXAM_TOOLS)[number];
@@ -46,7 +65,18 @@ const VIEW_ATTRIBUTE = "data-practice-view";
 const LOOK_ATTRIBUTE = "data-exam-look";
 
 const view = createChoice<PracticeView>("cpabear-practice-view", ["exam", "book"]);
-const look = createChoice<ExamLook>("cpabear-exam-look", ["book", "exam"]);
+const look = createChoice<ExamLook>("cpabear-exam-look", ["exam", "book"]);
+/** Empty until the reader picks one. */
+const timer = createSetting<ExamTimer | "">(
+  "cpabear-exam-timer",
+  "",
+  (saved) => TIMERS.find((value) => value === saved) ?? null,
+);
+const timerCounts = createChoice<TimerCounts>("cpabear-exam-timer-counts", ["left", "spent"]);
+const pace = {
+  mcq: createChoice("cpabear-exam-time-mcq", PACES.mcq),
+  tbs: createChoice("cpabear-exam-time-tbs", PACES.tbs),
+};
 /** The tools the reader has hidden, so that a new one shows at first. */
 const hiddenTools = createSetting<string>("cpabear-exam-hidden-tools", "", (saved) =>
   EXAM_TOOLS.filter((tool) => saved.split(",").includes(tool)).join(),
@@ -64,13 +94,34 @@ export const getPracticeView = view.get;
 export const usePracticeView = view.use;
 export const setPracticeView = view.set;
 
-/** How the exam view looks: "book", or "exam" for the CPA exam's layout. */
+/** How the exam view looks: "exam" for the CPA exam's layout, or "book". */
 export const useExamLook = look.use;
 export function setExamLook(value: ExamLook): void {
   if (value === "exam") document.documentElement.setAttribute(LOOK_ATTRIBUTE, "exam");
   else document.documentElement.removeAttribute(LOOK_ATTRIBUTE);
   look.set(value);
 }
+
+/** The exam view's timer, in either look. */
+export function useExamTimer(): ExamTimer {
+  const look = useExamLook();
+  return timer.use() || (look === "exam" ? "test" : "off");
+}
+export const setExamTimer = timer.set;
+/** Whether the timer shows the time left or the time spent. */
+export const useTimerCounts = timerCounts.use;
+export const setTimerCounts = timerCounts.set;
+
+/** How long to allow for a question of each kind. */
+export function usePace(): Pace {
+  const mcq = Number(pace.mcq.use());
+  const tbs = Number(pace.tbs.use());
+  return useMemo(() => ({ mcq, tbs }), [mcq, tbs]);
+}
+export const setPace = (kind: keyof Pace, seconds: string): void => {
+  const value = PACES[kind].find((choice) => choice === seconds);
+  if (value) (pace[kind].set as (value: string) => void)(value);
+};
 
 /** Whether the bar of the book's look shows a tool. */
 export function useExamTools(): (tool: ExamTool) => boolean {

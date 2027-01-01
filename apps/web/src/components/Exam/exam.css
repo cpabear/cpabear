@@ -283,6 +283,16 @@
   top: -1px;
 }
 
+/* A question's time, in minutes and seconds, can have two digits before the
+   colon, and turns orange once it is up. */
+.exam-timer--long .exam-timer__digits {
+  margin-left: 62px;
+}
+
+.exam-timer--over {
+  color: var(--exam-orange);
+}
+
 .exam-timer__label {
   position: relative;
   align-self: flex-end;
@@ -382,6 +392,11 @@
 
   .exam-timer__digits {
     margin-left: 20px;
+  }
+
+  .exam-timer--long .exam-timer__digits {
+    margin-left: 4px;
+    font-size: 64px;
   }
 }
 
@@ -700,8 +715,10 @@
 /* Queries are plain type, without the book's syntax colors. */
 .exam-prose pre,
 .exam-prose code,
+.exam-mcq__choice > :not(.exam-note) code,
 .exam-prose pre span {
   background: none !important;
+  box-shadow: none;
   color: #000 !important;
   font: calc(14px * var(--cpab-text-scale)) / calc(19px * var(--cpab-text-scale)) "Courier New", Courier, monospace;
   font-style: normal !important;
@@ -717,7 +734,8 @@
   padding: 0 0 0 24px;
 }
 
-.exam-prose pre code {
+.exam-prose pre code,
+:is(.exam-prose, .exam-mcq__choice > :not(.exam-note)) :not(pre) > code {
   padding: 0;
 }
 
@@ -1002,6 +1020,11 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   background: var(--note-code-fill) !important;
   color: var(--note-code) !important;
   font: 0.93em/1.5 var(--ifm-font-family-monospace);
+}
+
+/* SQL in the text of a question is in one color, as on the exam. */
+.exam :not(pre) > code span {
+  color: inherit;
 }
 
 /* The chapters' tables: rules in the text color between rows and columns, and

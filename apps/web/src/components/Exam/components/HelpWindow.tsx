@@ -14,7 +14,7 @@ interface Topic {
 }
 
 /** Help for this practice interface. Written for it; not the exam's own help
- *  text. The book's look (`book`) has no clock, and its controls are elsewhere. */
+ *  text. The book's look (`book`) has its controls elsewhere. */
 const topicsFor = (book: boolean): Topic[] => [
   {
     title: "Navigating the Exam",
@@ -51,24 +51,35 @@ const topicsFor = (book: boolean): Topic[] => [
     ),
   },
   {
-    title: "Exam Time Remaining",
-    bookTitle: "Time remaining",
+    title: "Timer",
+    bookTitle: "Timer",
     body: (
       <>
         <p>
-          The clock in the upper left counts down the time left for the whole test, in hours and
-          minutes: a minute and a half for each question and 18 minutes for each simulation. It keeps
-          running while tools and dialogs are open.
+          {book
+            ? "This layout has no timer until you turn one on in the settings, behind the gear. It then shows at the top right of the question."
+            : "The clock in the upper left is like the exam's: it counts down the time left for the whole test, in hours and minutes. You can change it in the settings, behind the gear."}{" "}
+          Choose:
         </p>
+        <ul>
+          <li>A timer for the whole test, one for each question, or none.</li>
+          <li>Whether it shows the time left or the time you have spent.</li>
+          <li>
+            How long to allow. We recommend a minute and a half for a question and 18 minutes for a
+            simulation, about what the exam leaves for each. The time for the whole test adds them
+            up, to four hours at most.
+          </li>
+        </ul>
         <p>
-          There is no separate limit for a question, so how you divide the time is up to you. When
-          the clock reaches 0:00 it stays there, and you can go on practicing. On the exam, the
-          test ends.
+          Nothing stops when the time is up, and you can go on practicing. The clock for the whole
+          test stays at 0:00. The one for a question {book ? "turns red" : "turns orange"} and shows how far over you are. On the
+          exam, there is no limit for a question, and the test ends when its time is up.
         </p>
+        <p>The timer keeps running while tools and dialogs are open.</p>
         <p>
-          The clock stops while a question&apos;s result is showing, once you have opened a
-          simulation&apos;s answer, and while you are in the study view.
-          The exam&apos;s own clock does not stop for either.
+          It stops while a question&apos;s result is showing, once you have opened a
+          simulation&apos;s answer, and while you are in the study view. Answering a question again
+          starts its own time over. The exam&apos;s own clock does not stop for any of these.
         </p>
       </>
     ),
@@ -478,8 +489,7 @@ const topicsFor = (book: boolean): Topic[] => [
           or type your own. Drag the left edge of its panel to make it wider or narrower.
         </p>
         <p>
-          It does not give away an answer unless you ask for it.
-          {book ? null : " The clock keeps running while it is open."} The exam has nothing like it.
+          It does not give away an answer unless you ask for it. A timer keeps running while it is open. The exam has nothing like it.
         </p>
       </>
     ),
@@ -493,8 +503,7 @@ const topicsFor = (book: boolean): Topic[] => [
           room, and down to close it.
         </p>
         <p>
-          It does not give away an answer unless you ask for it.
-          {book ? null : " The clock keeps running while it is open."} The exam has nothing like it.
+          It does not give away an answer unless you ask for it. A timer keeps running while it is open. The exam has nothing like it.
         </p>
       </>
     ),
@@ -507,8 +516,8 @@ const topicsFor = (book: boolean): Topic[] => [
         {book ? (
           <p>
             Study, at the top right, shows the same questions one after another on a page that you
-            scroll, without the calculator or the spreadsheet. The test waits while you are away:
-            Exam, at the top of that page, brings you back to it as you left it.
+            scroll, without the timer, the calculator or the spreadsheet. The test waits while you
+            are away: Exam, at the top of that page, brings you back to it as you left it.
           </p>
         ) : (
           <p>
@@ -535,13 +544,12 @@ const topicsFor = (book: boolean): Topic[] => [
         </p>
         <ul>
           <li>
-            <b>CPA Bear</b> is the simpler one: one bar at the top, no clock, and Ask AI on the
-            question.
+            <b>CPA exam</b> is laid out like the exam&apos;s own screen, clock and all, so you can
+            get used to it before exam day.
           </li>
           <li>
-            <b>CPA exam</b> is laid out like the exam&apos;s own screen, so you can get used to it
-            before exam day. It has a clock that counts down a minute and a half for each question
-            and 18 minutes for each simulation.
+            <b>CPA Bear</b> is simpler: one bar at the top, Ask AI on the question, and no timer
+            unless you turn one on.
           </li>
         </ul>
         <p>
@@ -549,7 +557,7 @@ const topicsFor = (book: boolean): Topic[] => [
           of a question, and your answers stay as they are.
         </p>
         <p>
-          The settings also change the size of the text in questions and exhibits, and hide or show
+          The settings also have the timer. They change the size of the text in questions and exhibits, and hide or show
           Ask AI. Both choices carry over to the rest of the site.
         </p>
         <p>
@@ -574,7 +582,7 @@ const topicsFor = (book: boolean): Topic[] => [
 ];
 
 const TOPICS = {
-  book: topicsFor(true).filter(({ title }) => title !== "Exam Time Remaining"),
+  book: topicsFor(true),
   exam: topicsFor(false),
 };
 
