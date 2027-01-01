@@ -147,6 +147,33 @@ Grizzly Inc. is deciding whether to run 30 small internal applications as virtua
 
 A virtual machine runs its own operating system under a hypervisor, while a container packages an application with what it needs and runs it as an isolated process on the host's shared operating system. Sharing the kernel is what makes containers light and fast, and it is also what makes the wall between them thinner. With containers, Grizzly would need to keep the host's kernel patched, give each container only the privileges it needs, and build its images from trusted, scanned sources.
 
+```drawing
+id: FIG-ISC-00427
+# Containers stand on one operating system
+text: Two stacks side by side. Each virtual machine has an application and an operating system of its own, over a hypervisor and the physical host. Containers hold the applications alone, and all of them stand on one operating system, the host's, so a flaw in its kernel can reach every one.
+svg h=470
+<text x="0" y="34" font-weight="500">Virtual machines</text>
+<rect x="0" y="64" width="249" height="80" fill="var(--track)" /><text x="124" y="118" text-anchor="middle">Application</text><rect x="265" y="64" width="249" height="80" fill="var(--track)" /><text x="389" y="118" text-anchor="middle">Application</text><rect x="530" y="64" width="249" height="80" fill="var(--track)" /><text x="654" y="118" text-anchor="middle">Application</text>
+<rect x="0" y="160" width="249" height="110" fill="var(--track)" /><text class="ax" x="124" y="208" text-anchor="middle">Operating</text><text class="ax" x="124" y="250" text-anchor="middle">system</text><rect x="265" y="160" width="249" height="110" fill="var(--track)" /><text class="ax" x="389" y="208" text-anchor="middle">Operating</text><text class="ax" x="389" y="250" text-anchor="middle">system</text><rect x="530" y="160" width="249" height="110" fill="var(--track)" /><text class="ax" x="654" y="208" text-anchor="middle">Operating</text><text class="ax" x="654" y="250" text-anchor="middle">system</text>
+<rect x="0" y="286" width="780" height="80" fill="var(--track)" /><text x="390" y="340" text-anchor="middle">Hypervisor</text>
+<rect x="0" y="382" width="780" height="80" fill="var(--track)" /><text x="390" y="436" text-anchor="middle">Physical host</text>
+<text x="900" y="34" font-weight="500">Containers</text>
+<rect x="900" y="190" width="249" height="80" fill="var(--track)" /><text x="1024" y="244" text-anchor="middle">Application</text><rect x="1165" y="190" width="249" height="80" fill="var(--track)" /><text x="1289" y="244" text-anchor="middle">Application</text><rect x="1430" y="190" width="249" height="80" fill="var(--track)" /><text x="1554" y="244" text-anchor="middle">Application</text>
+<rect x="900" y="286" width="780" height="80" fill="var(--tint)" /><text x="1290" y="340" text-anchor="middle">One shared operating system</text>
+<rect x="900" y="382" width="780" height="80" fill="var(--track)" /><text x="1290" y="436" text-anchor="middle">Physical host</text>
+[phone]
+svg h=864 w=780
+<text x="0" y="34" font-weight="500">Virtual machines</text>
+<rect x="0" y="64" width="249" height="80" fill="var(--track)" /><text x="124" y="118" text-anchor="middle">Application</text><rect x="265" y="64" width="249" height="80" fill="var(--track)" /><text x="389" y="118" text-anchor="middle">Application</text><rect x="530" y="64" width="249" height="80" fill="var(--track)" /><text x="654" y="118" text-anchor="middle">Application</text>
+<rect x="0" y="160" width="249" height="110" fill="var(--track)" /><text class="ax" x="124" y="208" text-anchor="middle">Operating</text><text class="ax" x="124" y="250" text-anchor="middle">system</text><rect x="265" y="160" width="249" height="110" fill="var(--track)" /><text class="ax" x="389" y="208" text-anchor="middle">Operating</text><text class="ax" x="389" y="250" text-anchor="middle">system</text><rect x="530" y="160" width="249" height="110" fill="var(--track)" /><text class="ax" x="654" y="208" text-anchor="middle">Operating</text><text class="ax" x="654" y="250" text-anchor="middle">system</text>
+<rect x="0" y="286" width="780" height="80" fill="var(--track)" /><text x="390" y="340" text-anchor="middle">Hypervisor</text>
+<rect x="0" y="382" width="780" height="80" fill="var(--track)" /><text x="390" y="436" text-anchor="middle">Physical host</text>
+<text x="0" y="554" font-weight="500">Containers</text>
+<rect x="0" y="584" width="249" height="80" fill="var(--track)" /><text x="124" y="638" text-anchor="middle">Application</text><rect x="265" y="584" width="249" height="80" fill="var(--track)" /><text x="389" y="638" text-anchor="middle">Application</text><rect x="530" y="584" width="249" height="80" fill="var(--track)" /><text x="654" y="638" text-anchor="middle">Application</text>
+<rect x="0" y="680" width="780" height="80" fill="var(--tint)" /><text x="390" y="734" text-anchor="middle">One shared operating system</text>
+<rect x="0" y="776" width="780" height="80" fill="var(--track)" /><text x="390" y="830" text-anchor="middle">Physical host</text>
+```
+
 </MultipleChoice>
 
 ### Network Infrastructure {/* #network-infrastructure */}
@@ -198,6 +225,17 @@ A Kodiak Corp. sales manager's laptop, which holds spreadsheets of customer name
   > EDR software detects and responds to malicious activity on a running device. It does not stop someone who has the device from reading the data stored on it.
 
 End-user devices are a frequent exit point for data, and a lost or stolen laptop is the classic case. Several controls help: mobile device management can wipe the device remotely, screen locking protects an unattended session, and EDR tools catch malware. Only encryption protects the data itself when the thief has full physical control of the device and never lets it reach the network, which is why full-disk encryption is the first control for laptops that hold sensitive data.
+
+```drawing
+id: FIG-ISC-00428
+# Each move beats one control, and none beats the encryption
+text: A table. Restarts the laptop: The screen lock. Keeps it off every network: The remote wipe. Reads the drive in another computer: The detection software. All three: Never the encryption.
+table What the thief does | What it gets past
+- Restarts the laptop | The screen lock
+- Keeps it off every network | The remote wipe
+- Reads the drive in another computer | The detection software
+- All three | __Never the encryption__
+```
 
 </MultipleChoice>
 
@@ -262,6 +300,23 @@ Panda Industries' accounting application runs on a Linux server and stores its j
   > The database management system is middleware, but the journal entries are data, the top layer of the stack.
 
 The technology stack runs from physical hardware and facilities through virtualization, the operating system, middleware, and applications to the data. Middleware is the layer between the operating system and the applications: database management systems, application server software, and integration tools. Panda's DBMS and its integration software belong there; the Linux server's operating system sits below them, and the accounting application and its journal entries sit above.
+
+```drawing
+id: FIG-ISC-00429
+# Two of Panda's components sit in the middle
+text: Four layers, from top to bottom. Data: the journal entries and balances. Application: the accounting application. Middleware: the database management system and the integration software. Operating system: Linux.
+svg h=378
+<rect x="0" y="0" width="1240" height="84" fill="var(--track)" /><text x="32" y="55" font-weight="500">Data</text><text x="440" y="55">Journal entries and balances</text>
+<rect x="0" y="98" width="1240" height="84" fill="var(--track)" /><text x="32" y="153" font-weight="500">Application</text><text x="440" y="153">Accounting application</text>
+<rect x="0" y="196" width="1240" height="84" fill="var(--tint)" /><text x="32" y="251" font-weight="500">Middleware</text><text x="440" y="251">Database system and integration software</text>
+<rect x="0" y="294" width="1240" height="84" fill="var(--track)" /><text x="32" y="349" font-weight="500">Operating system</text><text x="440" y="349">Linux</text>
+[phone]
+svg h=514 w=760
+<rect x="0" y="0" width="760" height="118" fill="var(--track)" /><text x="28" y="50" font-weight="500">Data</text><text class="ax" x="28" y="96">Journal entries and balances</text>
+<rect x="0" y="132" width="760" height="118" fill="var(--track)" /><text x="28" y="182" font-weight="500">Application</text><text class="ax" x="28" y="228">Accounting application</text>
+<rect x="0" y="264" width="760" height="118" fill="var(--tint)" /><text x="28" y="314" font-weight="500">Middleware</text><text class="ax" x="28" y="360">Database system and integration software</text>
+<rect x="0" y="396" width="760" height="118" fill="var(--track)" /><text x="28" y="446" font-weight="500">Operating system</text><text class="ax" x="28" y="492">Linux</text>
+```
 
 </MultipleChoice>
 
@@ -360,6 +415,16 @@ Grizzly Inc. wants to move its inventory system out of its data center and stop 
 
 Each service model hands a different share of the stack to the provider. Grizzly needs to control two layers, the operating system (for the contract's hardening) and the middleware (for its licensed database), and it wants to stop running hardware. IaaS fits exactly: the provider runs the facilities, hardware, and virtualization, and Grizzly manages everything above. PaaS and SaaS would take those layers out of Grizzly's hands, and staying on premises would keep the hardware it wants to give up.
 
+```drawing
+id: FIG-ISC-00430
+# Two needs leave one model
+text: Questions in order. Does someone else run the hardware? If no: On premises. Can Grizzly still set up the operating system? If no: PaaS or SaaS. At the end: IaaS.
+fork
+- Does someone else run the hardware? | No > On premises
+- Can Grizzly still set up the operating system? | No > PaaS or SaaS
+- (end) IaaS
+```
+
 </MultipleChoice>
 
 ### Cloud Deployment Models {/* #cloud-deployment-models */}
@@ -442,6 +507,19 @@ Kodiak Corp. runs its general ledger on one public cloud provider's virtual serv
   > A private cloud is dedicated to one organization. All three of Kodiak's providers run public services.
 
 Hybrid and multi-cloud answer different questions. Hybrid describes a mix of deployment models, public and private. Multi-cloud describes a mix of providers. Kodiak uses three public cloud providers and no private cloud, so it is multi-cloud but not hybrid. A company that added a private cloud to the same arrangement would be both.
+
+```drawing
+id: FIG-ISC-00431
+# One term counts providers, the other mixes cloud types
+text: A table. One provider, Public clouds only: Public cloud; Public and private: Hybrid. Two or more providers, Public clouds only: Multi-cloud; Public and private: Hybrid and multi-cloud.
+table | Public clouds only | Public and private
+- One provider | Public cloud | Hybrid
+- Two or more providers | __Multi-cloud__ | Hybrid and multi-cloud
+[phone]
+table Providers | Public only | With private
+- One | Public | Hybrid
+- Two or more | __Multi-cloud__ | Both
+```
 
 </MultipleChoice>
 
@@ -592,6 +670,15 @@ A Panda Industries administrator changed cloud storage rented under infrastructu
 
 The shared responsibility model splits the work: the provider secures the cloud itself (facilities, hardware, and the virtualization layer), and the customer secures what it puts in the cloud and how it sets it up. A storage setting changed to public is a configuration of a service Panda uses, and protecting the data in it is a duty that always stays with the customer. The provider's clean SOC 2® report speaks to the provider's controls, not to Panda's configuration.
 
+```drawing
+id: FIG-ISC-00432
+# The clean report covers only one side of the line
+text: The provider's side: Data centers, hardware, and virtualization, Never breached. Panda's side: Its data, access, and settings, Storage set to public.
+buckets
+- ![data-center] The provider's side ;; Data centers, hardware, and virtualization ;; Never breached
+- ![control-panel] Panda's side ;; Its data, access, and settings ;; __Storage set to public__
+```
+
 </MultipleChoice>
 
 #### Reading a Provider's SOC Report {/* #reading-a-providers-soc-report */}
@@ -635,6 +722,21 @@ Kingfisher Industries uses a SaaS general ledger application. The SaaS provider'
   > The carve-out method leaves the IaaS provider's controls out of the SaaS report, so Kingfisher gets assurance over them from the IaaS provider's own report.
 
 A SOC report that uses the carve-out method describes and tests only the service organization's own controls; the subservice organization's controls, here the IaaS provider's data center and hardware controls, are outside its scope and appear only as complementary subservice organization controls the provider assumes. To rely on them, Kingfisher obtains and reviews the IaaS provider's own SOC report, while still performing the complementary user entity controls the SaaS report lists.
+
+```drawing
+id: FIG-ISC-00433
+# The report stops one layer above the hardware
+text: A table. Users and settings, Run by: Kingfisher; Where the assurance comes from: Its own controls. Application, Run by: SaaS provider; Where the assurance comes from: The report Kingfisher has. Data center and hardware, Run by: IaaS provider; Where the assurance comes from: A second report.
+table Layer | Run by | Where the assurance comes from
+- Users and settings | Kingfisher | Its own controls
+- Application | SaaS provider | The report Kingfisher has
+- Data center and hardware | IaaS provider | __A second report__
+[phone]
+table Layer | Run by | Assurance
+- Users | Kingfisher | Own controls
+- Application | SaaS provider | This report
+- Hardware | IaaS provider | __A second report__
+```
 
 </MultipleChoice>
 
@@ -885,6 +987,23 @@ Grizzly Inc. has run its payroll application on virtual servers rented from a cl
   > Data classification and protection always remain the customer's job, whatever the model.
 
 The service models differ in how far up the stack the provider's responsibility reaches. Under IaaS the provider secures the facilities, hardware, and virtualization layer, and the customer runs the operating system, middleware, application, data, and access. Under SaaS the provider also runs the operating system, middleware, and application. Moving from IaaS to SaaS therefore hands Grizzly's operating system patching and application security to the provider, while the data and the decisions about who gets access stay with Grizzly.
+
+```drawing
+id: FIG-ISC-00434
+# Two layers change hands, and the rest stay put
+text: A table. Data and access, Under IaaS: Grizzly; Under SaaS: Grizzly. Application, Under IaaS: Grizzly; Under SaaS: Provider. Operating system, Under IaaS: Grizzly; Under SaaS: Provider. Data centers and hardware, Under IaaS: Provider; Under SaaS: Provider.
+table Layer | Under IaaS | Under SaaS
+- Data and access | Grizzly | Grizzly
+- Application | Grizzly | __Provider__
+- Operating system | Grizzly | __Provider__
+- Data centers and hardware | Provider | Provider
+[phone]
+table Layer | IaaS | SaaS
+- Data, access | Grizzly | Grizzly
+- Application | Grizzly | __Provider__
+- Operating system | Grizzly | __Provider__
+- Hardware | Provider | Provider
+```
 
 </MultipleChoice>
 

@@ -110,6 +110,16 @@ Kodiak Corp.'s ERP system assigns access by role, and Kodiak's purchases run thr
 
 Master data is used by every transaction that draws on it, so the people who maintain it should not also process those transactions. An employee who can add a vendor and enter that vendor's invoices can invent a supplier and bill the company, and the ERP system will pay the invoices like any others. Separating vendor master maintenance from invoice processing, and reviewing a system report of new vendors, addresses the risk. The other combinations pair a transaction right with read-only access or involve no payments.
 
+```drawing
+id: FIG-ISC-00435
+# One person supplies everything that the system needs to pay
+text: Adds a vendor: The employee. Enters its invoice: The same employee. Pays it: The ERP system, like any other.
+cards h=200
+- ![business-card] Adds a vendor ;; The employee
+- ![invoice] Enters its invoice ;; __=yellow The same employee__
+- ![check] Pays it ;; The ERP system, like any other
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00029">
@@ -126,6 +136,16 @@ An email on what appears to be the letterhead of Panda Industries, a regular sup
   > Contact details Polar already has reach the real Panda, which can confirm or deny the request before any payment is redirected.
 
 A change to a vendor's bank account redirects every later payment to that vendor, which makes it a favorite request of fraudsters. The defense is independent verification before the change is made: Polar calls Panda using contact details already on file, never ones supplied with the request, and changes the record only if Panda confirms. A later review of the master data change report is a useful detective control, but it may find the change only after money has been lost.
+
+```drawing
+id: FIG-ISC-00436
+# Who picks up depends on whose number Polar calls
+text: Polar makes a call: The number in the email: Reaches whoever sent the email; The number on file: Reaches Panda.
+tree
+- Polar makes a call
+  - The number in the email ;; Reaches whoever sent the email
+  - __The number on file__ ;; Reaches Panda
+```
 
 </MultipleChoice>
 
@@ -163,6 +183,21 @@ At Kodiak Corp., an accounts payable clerk compares each vendor's invoice with t
   > The general ledger process records journal entries and prepares the trial balance and financial statements. The invoice match happens before any payment is recorded.
 
 The purchase-to-pay cycle spans two AIS business processes. Purchasing ends when the goods are received, with the requisition, the purchase order, and the receiving report as its records. Disbursements begins with the vendor's invoice: the three-way match of invoice, purchase order, and receiving report, then the authorization and payment. The facts about the buyer and the receiving dock describe purchasing, but the comparison the question asks about is the first control in disbursements.
+
+```drawing
+id: FIG-ISC-00437
+# The vendor's invoice opens the next process
+text: A timeline. Requisition. Purchase order. Receiving report. Vendor's invoice. Three-way match. Payment. A period: Purchasing. A period: Disbursements.
+timeline 0..5
+- 0 w=250 Requisition
+- 1 w=250 Purchase order
+- 2 w=250 Receiving report
+- 3 w=250 Vendor's invoice
+- 4 w=250 __Three-way match__
+- 5 w=250 Payment
+- span gray 0..2.5 Purchasing
+- span green 2.5..5 Disbursements
+```
 
 </MultipleChoice>
 
@@ -322,6 +357,17 @@ Bear Co.'s website sends orders to its ERP system through an encrypted interface
   > Alteration in transit is a different interface risk, addressed here by encryption. The queued orders arrived intact but failed the edit checks.
 
 An interface must deliver data complete, accurate, and authorized, without losing or duplicating it. Edit checks protect accuracy and validity by stopping bad records at the interface, but the records they stop are not discarded: they wait in an error queue. The queue is a control only if someone reviews it. Left alone, it becomes a place where transactions disappear, so completeness fails: Bear's customers do not get their goods, and Bear does not record the sales or receivables.
+
+```drawing
+id: FIG-ISC-00438
+# A stopped order is not a handled order
+text: Orders from the website: Pass the edit checks: Filled and billed; Fail the edit checks: Wait in the error queue; 140 orders: Nobody has looked for three weeks.
+tree
+- Orders from the website
+  - Pass the edit checks ;; Filled and billed
+  - Fail the edit checks ;; Wait in the error queue
+    - __140 orders__ ;; Nobody has looked for three weeks
+```
 
 </MultipleChoice>
 
@@ -505,6 +551,16 @@ Panda Industries plans to replace its ERP suite's sales module with another vend
 
 An integrated suite keeps its modules on one shared database, with few interfaces to control. Choosing a best-of-breed application for one function buys better features but adds a connection: Panda's orders will now be entered in one database and sent to another. That interface needs the usual controls, such as record counts and control totals compared on both sides, an error queue that someone reviews, and a reconciliation of orders sent with orders billed, and Panda must decide which system holds the authoritative customer and product records.
 
+```drawing
+id: FIG-ISC-00439
+# One shared database becomes two, with a crossing between
+text: Order system: Takes each order. New interface: Every order crosses it. ERP system: Bills and posts the order.
+cards h=190
+- ![database] Order system ;; Takes each order
+- ![router] __New interface__ ;; Every order crosses it
+- ![database] ERP system ;; Bills and posts the order
+```
+
 </MultipleChoice>
 
 ---
@@ -641,6 +697,18 @@ Grizzly Inc. entered and paid a vendor's invoice twice, once from a mailed copy 
 
 Each input validation control catches a different kind of error. The second entry here was valid, within range, and complete, so validity, range, and completeness checks all pass it. What made it wrong is that it repeated a transaction already recorded, and only a duplicate check, which compares a new invoice's vendor and invoice number with those already entered, would stop it.
 
+```drawing
+id: FIG-ISC-00440
+# The second copy passes every check but the last
+text: Questions in order. Is the vendor number valid? If no: Validity check stops it. Is the amount within the limit? If no: Range check stops it. Are all the fields filled in? If no: Completeness check stops it. Is the invoice number new? If no: Duplicate check stops it. At the end: Paid.
+fork
+- Is the vendor number valid? | No > Validity check stops it
+- Is the amount within the limit? | No > Range check stops it
+- Are all the fields filled in? | No > Completeness check stops it
+- Is the invoice number new? | No > __Duplicate check stops it__
+- (end) Paid
+```
+
 </MultipleChoice>
 
 ### Processing Integrity in a SOC 2® Engagement {/* #processing-integrity-in-a-soc-2-engagement */}
@@ -671,6 +739,16 @@ Honeycomb & Hollow LLP is performing a SOC 2® Type 2 engagement on Kingfisher I
   > The exception review is a suitably designed control. Signing off without following up the listed items means it was not performed as designed, an operating deviation.
 
 Each SOC 2® finding is either a design deficiency, where a needed control is missing or would not meet the criterion even if performed perfectly, or an operating deviation, where a suitably designed control was not performed as designed. Three of the findings describe controls that exist and are suitable but were skipped, switched off, or done carelessly. Only the portal finding describes a risk that no control addresses: nothing would show that every claim received was posted, which the processing integrity criteria over complete inputs and processing (PI1.2 and PI1.3) require. The service auditor treats it as a design deficiency whether or not any claim was actually lost.
+
+```drawing
+id: FIG-ISC-00441
+# First ask whether the control would work if performed
+text: Questions in order. Is there a control that would address the risk? If no: Design deficiency: the portal. Was it performed as designed? If no: Operating deviation: the others. At the end: No finding.
+fork
+- Is there a control that would address the risk? | No > __Design deficiency:__ the portal
+- Was it performed as designed? | No > Operating deviation: the others
+- (end) No finding
+```
 
 </MultipleChoice>
 
@@ -727,6 +805,18 @@ Panda Industries' time entry run compares the hours keyed for each batch of time
   > A range check tests one value as it is entered. A card lost after entry leaves no value to test.
 
 Each control total works between two specific points. Batch totals and hash totals checked at entry compare a figure prepared before keying with what was keyed, so they confirm the input. A run-to-run total compares the closing totals of one processing run with the opening totals of the next, so it is the control that sees records lost, duplicated, or altered between runs. Panda's card was keyed correctly and lost later, so only the run-to-run total would catch it.
+
+```drawing
+id: FIG-ISC-00442
+# Each total watches its own stretch of the road
+text: A timeline. Time cards: With a control slip. Time entry run: The card was keyed here. Gross pay run: The card never arrived. A period: Batch total of hours. A period: Run-to-run total of hours.
+timeline 0..2
+- 0 w=420 Time cards ;; With a control slip
+- 1 w=420 Time entry run ;; The card was keyed here
+- 2 w=420 Gross pay run ;; The card never arrived
+- span gray 0..1 Batch total of hours
+- span green 1..2 Run-to-run total of hours
+```
 
 </MultipleChoice>
 
@@ -815,6 +905,19 @@ In a walkthrough of Kodiak Corp.'s sales process, every step matches the flowcha
   > Neither the documentation nor the process addresses the risk of shipping to customers who cannot pay, so the design lacks a needed control.
 
 A walkthrough sorts each finding by what it means. When the process and its documentation agree but neither includes a control the risks call for, the gap is in the design: performing the documented steps perfectly would still let goods ship to customers who cannot pay. A deviation needs a documented control that was skipped, out-of-date documentation needs a process that has moved away from its flowchart, and an inefficient step is work that adds nothing. Kodiak should add a credit check for new customers before shipment.
+
+```drawing
+id: FIG-ISC-00443
+# Two questions sort what a walkthrough finds
+text: A table. Process matches the flowchart, The risk is covered: Control is in place; The risk is not covered: Missing from the design. Process differs from it, The risk is covered: Flowchart is out of date; The risk is not covered: A control was skipped.
+table | The risk is covered | The risk is not covered
+- Process matches the flowchart | Control is in place | __Missing from the design__
+- Process differs from it | Flowchart is out of date | A control was skipped
+[phone]
+table Process and flowchart | Risk covered | Risk not covered
+- Match | In place | __Design gap__
+- Differ | Old flowchart | Control skipped
+```
 
 </MultipleChoice>
 
@@ -969,6 +1072,17 @@ Kodiak Corp.'s ERP system receives customer orders by EDI, authenticates each tr
 
 EDI lets orders flow into the ERP system with little human review, so the edit checks that a clerk would once have applied by eye must be built into the system. Authentication, encryption, and acknowledgments protect the exchange itself: who sent the document, whether it was changed in transit, and whether it arrived. None of them questions the content. A limit check on incoming orders does, holding a quantity far outside the customer's normal range until someone confirms it.
 
+```drawing
+id: FIG-ISC-00444
+# The order is real, unchanged, and a hundred times too big
+text: Questions in order. Did a real trading partner send it? If no: An impostor's order. Did it arrive unchanged? If no: Tampering on the way. Is the quantity in the normal range? If no: Held: 50,000, not 500. At the end: Processed.
+fork
+- Did a real trading partner send it? | No > An impostor's order
+- Did it arrive unchanged? | No > Tampering on the way
+- Is the quantity in the normal range? | No > __Held: 50,000, not 500__
+- (end) Processed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00053">
@@ -1002,6 +1116,18 @@ Kingfisher Industries' payroll system rejected every hourly rate above \$5,000, 
   > An automated range check is a sound design. The problem is where its limit is set, not that a system performs it.
 
 A range (limit) check confirms that a value falls within set bounds, and it is only as good as the bounds. With real rates between \$15 and \$90, a \$5,000 ceiling stops almost nothing, so the control would not provide reasonable assurance of accurate inputs (PI1.2) even if it operated perfectly all period. That makes the finding a design deficiency, not an operating deviation: the system did exactly what the control says. Setting the ceiling near the highest real rate would have rejected the \$650 entries.
+
+```drawing
+id: FIG-ISC-00445
+# The limit sits far above any mistake worth catching
+text: Bars to compare. The highest real hourly rate: $90. The mistake, $65 keyed as $650: $650 (accepted). The system's limit: $5,000.
+stack max=5000 The highest real hourly rate
+- gray 90 $90
+stack max=5000 The mistake, $65 keyed as $650
+- green 650 __$650__ ;; Accepted
+stack max=5000 The system's limit
+- gray 5000 $5,000
+```
 
 </MultipleChoice>
 
@@ -1053,5 +1179,20 @@ Bear Co.'s RPA bot matches vendor invoices to purchase orders and receiving repo
   > Matching invoices to purchase orders and receiving reports is repetitive and rule-based, the kind of task RPA suits.
 
 RPA needs controls of its own: change management over the bot's logic, monitoring of its output, and least-privilege access. Bear has the first two. The third fails because the bot runs under a supervisor's ID that combines matching with approving payments and maintaining vendor master data, rights that should be separated even for people. Bear should give the bot its own account that can match invoices and route exceptions but cannot approve payments or change vendor records, so that the log also shows which actions the bot took.
+
+```drawing
+id: FIG-ISC-00446
+# The bot borrowed a key that opens too many doors
+text: A table. Match invoices, The bot's task needs it: Yes; The supervisor's ID has it: Yes. Approve payments, The bot's task needs it: No; The supervisor's ID has it: Yes. Change vendor records, The bot's task needs it: No; The supervisor's ID has it: Yes.
+table Right | The bot's task needs it | The supervisor's ID has it
+- Match invoices | Yes | Yes
+- Approve payments | No | __=yellow Yes__
+- Change vendor records | No | __=yellow Yes__
+[phone]
+table Right | Bot needs it | The ID has it
+- Match invoices | Yes | Yes
+- Approve payments | No | __=yellow Yes__
+- Change vendors | No | __=yellow Yes__
+```
 
 </MultipleChoice>

@@ -48,6 +48,19 @@ Kodiak Corp.'s master data team changes vendor records only after a purchasing m
 
 One change to master data affects every later transaction that uses the record, so master data needs a detective control as well as approval before the change. The control starts from the population of changes actually made, the system-generated report of master data changes, and someone independent of the master data team traces each change to its approval. Starting from the approved requests tests the opposite direction: it confirms that approved changes were made, but an unapproved change has no request to select. A confirmation from the team that made the changes is not independent, and a vendor count misses changes to existing records.
 
+```drawing
+id: FIG-ISC-00490
+# An unapproved change leaves no request behind
+text: A table. The approved requests, An approved change: Found; An unapproved change: Never seen. The system's change report, An approved change: Found; An unapproved change: Found, with no approval.
+table Start from | An approved change | An unapproved change
+- The approved requests | Found | __=yellow Never seen__
+- The system's change report | Found | __Found, with no approval__
+[phone]
+table Start from | Approved | Unapproved
+- Requests | Found | __=yellow Never seen__
+- System's report | Found | __Found__
+```
+
 </MultipleChoice>
 
 ## Accounting Information Systems (AIS) {/* #accounting-information-systems-ais */}
@@ -90,6 +103,16 @@ Polar Inc.'s web store updates the inventory and customer master files as each o
 
 In online real-time processing, each transaction updates the master files as soon as it is entered, so the files change all day and a backup captures them only at one moment. To rebuild them after a failure, Polar restores the most recent backup and then reapplies every transaction logged since it, here the 1,800 orders entered since midnight. That is why a real-time system keeps a log of each transaction, user, and time. A count comparison detects missing data but cannot replace it, and the general ledger, posted in a nightly batch, holds nothing from today.
 
+```drawing
+id: FIG-ISC-00491
+# The backup stops at midnight, and the log goes on
+text: A timeline. Midnight: The last backup. 2 p.m.: The disk fails. A period: 1,800 orders, only in the transaction log.
+timeline 0..14
+- 0 w=420 Midnight ;; The last backup
+- 14 w=420 2 p.m. ;; The disk fails
+- span green 0..14 1,800 orders, only in the transaction log
+```
+
 </MultipleChoice>
 
 ## The Audit Trail {/* #the-audit-trail */}
@@ -111,6 +134,18 @@ Bear Co.'s ERP system gives every document a unique number, records the user ID 
 
 An audit trail links every reported amount back to the transactions behind it and every transaction forward to where it was recorded. In an AIS it exists only if the system keeps it, through four elements: a unique identifier for each transaction, a record of who entered and approved it and when, links between related records, and logs of changes after entry. Bear has three of them. Its invoices carry no reference to the sales order or shipping document, so the link from revenue to shipment is broken, and the auditor cannot tell whether every invoice bills a real shipment.
 
+```drawing
+id: FIG-ISC-00492
+# The trail breaks between the shipment and the invoice
+text: A timeline. Sales order. Shipping document. Invoice. Revenue. A period: No number joins them.
+timeline 0..3
+- 0 w=380 Sales order
+- 1 w=380 Shipping document
+- 2 w=380 Invoice
+- 3 w=380 Revenue
+- span green 1..2 No number joins them
+```
+
 </MultipleChoice>
 
 ## Systems That Interact with ERP and AIS {/* #systems-that-interact-with-erp-and-ais */}
@@ -131,6 +166,21 @@ Bear Co.'s ERP system sent its bank, through an interface, a file of 212 payment
   > Every payment Bear sent may have arrived, but the bank also has one Bear did not send. An interface must deliver data without duplicating or adding to it.
 
 Every interface is a control point: data must arrive complete, accurate, and authorized, and must not be lost or duplicated on the way. Comparing record counts and control totals on both sides shows which of these failed. The bank received 213 - 212 = 1 more payment and \$1,871,300 - \$1,846,300 = \$25,000 more than Bear sent. One extra record worth exactly \$25,000 points to a single \$25,000 payment, such as the one to Polar, sent twice or added, which Bear must find and stop. A lost payment would lower both figures at the bank, and an altered amount would change the total but not the count.
+
+```drawing
+id: FIG-ISC-00493
+# Every kind of error leaves its own pattern
+text: A table. A payment lost, Number of payments: Lower; Total amount: Lower. An amount altered, Number of payments: The same; Total amount: Different. A payment added, Number of payments: 1 higher; Total amount: $25,000 higher.
+table At the bank | Number of payments | Total amount
+- A payment lost | Lower | Lower
+- An amount altered | The same | Different
+- __A payment added__ | __1 higher__ | __$25,000 higher__
+[phone]
+table At the bank | Payments | Total
+- One lost | Lower | Lower
+- One altered | The same | Different
+- __One added__ | __1 higher__ | __$25,000 higher__
+```
 
 </MultipleChoice>
 
@@ -225,6 +275,21 @@ What is the batch's hash total of vendor numbers?
 
 Batch totals compare a control figure prepared before entry with the same figure computed after entry. A record count counts the documents (4), a dollar total adds a money field (\$3,250 + \$12,400 + \$860 + \$7,490 = \$24,000), and a hash total adds a field that has no meaning as a total, here the vendor numbers: 4102 + 3817 + 4102 + 5530 = 17,551. Every record's value goes in, so a vendor that appears twice is added twice. If an invoice were keyed under the wrong vendor number, the record count and the dollar total would still agree, but the hash total would not.
 
+```drawing
+id: FIG-ISC-00494
+# Only the hash total notices a wrong vendor number
+text: A table. Record count, This batch: 4; If a vendor is miskeyed: Still agrees. Dollar total, This batch: $24,000; If a vendor is miskeyed: Still agrees. Hash total, This batch: 17,551; If a vendor is miskeyed: No longer agrees.
+table Total | This batch | If a vendor is miskeyed
+- Record count | 4 | Still agrees
+- Dollar total | $24,000 | Still agrees
+- __Hash total__ | 17,551 | __No longer agrees__
+[phone]
+table Total | Batch | Wrong vendor
+- Count | 4 | Agrees
+- Dollars | $24,000 | Agrees
+- __Hash__ | 17,551 | __Differs__
+```
+
 </MultipleChoice>
 
 ## Processing Integrity in a SOC 2® Engagement {/* #processing-integrity-in-a-soc-2-engagement */}
@@ -245,6 +310,18 @@ Kingfisher Industries, a payroll processor, stores clients' input files, files f
   > PI1.5 covers the storage of inputs, items in processing, and outputs, which is exactly what the nightly comparison protects.
 
 The processing integrity criteria follow data through the system: PI1.1 defines and communicates specifications, PI1.2 covers inputs, PI1.3 processing, PI1.4 output, and PI1.5 the storage of inputs, items in processing, and outputs. Kingfisher's nightly job does not check data as it enters, as it is processed, or as it leaves. It checks that the files Kingfisher keeps (input files, files from runs in progress, and returned registers) stay complete and accurate while stored, by comparing their counts and totals with the figures logged when they were made. That is a PI1.5 control, and the service auditor would map it there.
+
+```drawing
+id: FIG-ISC-00495
+# One criterion for each step, and one for what is kept
+text: A timeline. PI1.1: Specifications. PI1.2: Input. PI1.3: Processing. PI1.4: Output. A period: PI1.5: storage of all three.
+timeline 0..3
+- 0 w=340 PI1.1 ;; Specifications
+- 1 w=340 PI1.2 ;; Input
+- 2 w=340 PI1.3 ;; Processing
+- 3 w=340 PI1.4 ;; Output
+- span green 1..3 PI1.5: storage of all three
+```
 
 </MultipleChoice>
 
@@ -267,6 +344,18 @@ In one week, Panda Industries' shipping system issued documents 8401 through 860
 
 A sequence check confirms that a series of system-assigned numbers has no gaps and no duplicates. The series here is the 200 shipping documents issued, 8401 through 8600 (8600 - 8401 + 1 = 200). The invoices cite 197 numbers, but 8455 appears twice, so they cover only 196 different documents. The check therefore reports 200 - 196 = 4 gaps, each possibly a shipment that was never billed, and 1 duplicate, possibly a shipment billed twice. It is a control only if someone investigates all five exceptions.
 
+```drawing
+id: FIG-ISC-00496
+# The repeated number hides a fourth gap
+text: A table. Cited on the 197 invoices: 197. 8455, cited a second time: (1). Documents billed: 196. Documents issued: 200. Never billed: 4.
+table Shipping documents | Count
+- Cited on the 197 invoices | 197
+- 8455, cited a second time | (1)
+- (total) Documents billed | 196
+- Documents issued | 200
+- (total) Never billed | __4__
+```
+
 </MultipleChoice>
 
 ## Output Controls {/* #output-controls */}
@@ -287,6 +376,16 @@ Grizzly Inc.'s payroll register agrees with the pay calculation run in record co
   > An output log records what was delivered to whom. It does not test any amount in the register.
 
 Output controls make sure output is complete and accurate and that it reaches only authorized people. Reconciling output to control totals shows that nothing was lost or changed between processing and output, but it cannot catch an error that went through processing intact: the \$350 rate produced \$28,000 in both the calculation run and the register. That is why someone also scans output for reasonableness, since a register that matches its control totals can still contain a figure no one would expect, here ten times the employee's usual \$2,800. The folder and the log protect distribution, not accuracy.
+
+```drawing
+id: FIG-ISC-00497
+# Every total agrees, and only the size looks wrong
+text: Bars to compare. What the employee usually earns: $2,800. What the register shows: $28,000.
+stack max=28000 What the employee usually earns
+- gray 2800 $2,800
+stack max=28000 What the register shows
+- green 28000 __$28,000__
+```
 
 </MultipleChoice>
 
@@ -329,5 +428,18 @@ Panda Industries' clerks match 3,600 vendor invoices a month by hand at about 5 
   > This is all the clerk time spent now, as if the bot handled every invoice. Clerks still resolve the 540 exceptions.
 
 Measure the clerk time now, then the clerk time with the bot. Now: 3,600 × 5 minutes = 18,000 minutes, or 300 hours a month. With the bot, 15% of the invoices are exceptions: 3,600 × 15% = 540, at 8 minutes each = 4,320 minutes, or 72 hours. The bot saves 300 - 72 = 228 hours a month. Panda would also need the bot's own controls: approval and testing of its matching rules, a clerk who works the exception queue every day, and a bot account that can match invoices but cannot approve payments.
+
+```drawing
+id: FIG-ISC-00498
+# The invoices that are left take longer
+text: Bars to compare clerk hours a month. By hand, 300 hours for 3,600 invoices. With the bot, clerks have 540 exceptions. At 5 minutes each they would take 45 hours, but at 8 minutes each they take 72, which saves 228 hours.
+stack max=300 By hand: 3,600 invoices
+- gray 300 300 hours
+stack max=300 With the bot: 540 invoices, at 8 minutes each
+- green 72 __72 hours__
+- (hatch) 228 228 hours saved
+stack max=300 The mistake: 540 invoices, at 5 minutes each
+- gray 45 45 hours
+```
 
 </MultipleChoice>
