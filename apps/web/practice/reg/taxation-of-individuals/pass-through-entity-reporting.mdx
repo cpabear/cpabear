@@ -63,6 +63,27 @@ What amount should Grizzly report as ordinary business income on its 2026 Form 1
 
 Ordinary business income is the net of everything that is treated the same way for every partner: \$400,000 of sales less \$150,000 of cost of goods sold, \$80,000 of salaries, \$24,000 of rent, and \$16,000 of regular depreciation, or \$130,000. The interest, the capital gain, the charitable contributions, and the §179 deduction are separately stated on each partner's K-1, because they can affect partners differently. The \$50,000 of distributions is not deductible at all; it reduces the partners' bases.
 
+```drawing
+id: FIG-REG-01358
+# Only what every partner treats alike is netted
+text: A running total: Sales, $400,000; cost of goods, minus $150,000; salaries, minus $80,000; rent, minus $24,000; depreciation, minus $16,000; ordinary income, $130,000.
+bridge h=440 $
+- (start) Sales | 400000
+- Cost of // goods | -150000
+- Salaries | -80000
+- Rent | -24000
+- Depreciation | -16000
+- (total) green Ordinary // income | 130000
+[phone]
+table | Amount
+- Sales | $400,000
+- Cost of goods | (150,000)
+- Salaries | (80,000)
+- Rent | (24,000)
+- Depreciation | (16,000)
+- (total) Ordinary income | $130,000
+```
+
 </MultipleChoice>
 
 ## Netting Section 1231 Items at the Owner Level {/* #netting-section-1231-items-at-the-owner-level */}
@@ -160,6 +181,20 @@ Cole and Dina are equal general partners in Kodiak Partners. In 2026, Kodiak pay
 
 A guaranteed payment is ordinary income to the partner who receives it, whatever the partnership does with it. Kodiak deducts the \$30,000 paid for managing the business, but it must capitalize the \$20,000 paid for supervising construction as part of the warehouse's cost, so its ordinary business income is \$110,000 - \$30,000 = \$80,000, and Cole's half is \$40,000. Cole reports \$30,000 + \$20,000 + \$40,000 = \$90,000. Dina reports her \$40,000 half.
 
+```drawing
+id: FIG-REG-01359
+# Cole is taxed on both payments, and Kodiak deducts one
+text: Bars to compare. Kodiak's income before the payments: $110,000: $30,000 (pay for managing), $40,000 (Cole's half) and $40,000 (Dina's half). What Cole reports: $90,000: $30,000 (managing), $20,000 (building) and $40,000 (his half).
+stack max=110000 Kodiak's income before the payments: $110,000
+- (hatch) 30000 $30,000 ;; Pay for managing
+- green 40000 $40,000 ;; Cole's half
+- gray 40000 $40,000 ;; Dina's half
+stack max=110000 What Cole reports: $90,000
+- dark 30000 $30,000 ;; Managing
+- dark 20000 $20,000 ;; Building
+- green 40000 $40,000 ;; His half
+```
+
 </MultipleChoice>
 
 ## Self-Employment Tax by Entity {/* #self-employment-tax-by-entity */}
@@ -192,6 +227,27 @@ What are Hugo's total net earnings from self-employment for 2026, before the 92.
 
 Self-employment income depends on the kind of owner. All of a sole proprietor's net profit counts: \$45,000. A general partner counts the distributive share of ordinary business income and guaranteed payments: \$30,000 + \$12,000 = \$42,000. A limited partner who takes no part in the business counts only guaranteed payments for services, and Hugo received none from Kodiak. An S corporation shareholder has no self-employment income from the corporation: Hugo's \$60,000 salary is subject to payroll taxes through Form W-2, and his \$25,000 share of its income is subject to neither. The total is \$45,000 + \$42,000 = \$87,000.
 
+```drawing
+id: FIG-REG-01360
+# Self-employment income depends on the kind of owner
+text: A table. Sole proprietor, His share: $45,000; Counts: $45,000. General partner, His share: 30,000; His pay: $12,000; Counts: 42,000. Limited partner, His share: 20,000; Counts: 0. S shareholder, His share: 25,000; His pay: 60,000; Counts: 0. Total, Counts: $87,000.
+table Hugo is | His share | His pay | Counts
+- Sole proprietor | $45,000 | | $45,000
+- General partner | 30,000 | $12,000 | 42,000
+- Limited partner | 20,000 | | 0
+- S shareholder | 25,000 | 60,000 | 0
+- (total) Total | | | __$87,000__
+[phone]
+table Hugo is | Share | Counts
+- Sole proprietor | $45,000 | $45,000
+- General partner | 30,000 | 30,000
+- His pay as one | 12,000 | 12,000
+- Limited partner | 20,000 | 0
+- S shareholder | 25,000 | 0
+- His salary there | 60,000 | 0
+- (total) Total | | __$87,000__
+```
+
 </MultipleChoice>
 
 ## Spouses Who Own a Business Together {/* #spouses-who-own-a-business-together */}
@@ -212,6 +268,18 @@ Eli and Rosa, a married couple, own a catering business, and both work in it ful
   > The spouses must be the business's only owners. With a third owner, the business is a partnership that files Form 1065.
 
 A business that a married couple owns and runs together is generally a partnership, which files Form 1065 and gives each spouse a K-1. Under §761(f), the spouses may instead elect to treat it as a qualified joint venture if they file a joint return, are its only owners, and both materially participate, and the business is not held through a state law entity such as an LLC. Eli and Rosa meet every condition only when they own the business directly and file jointly. Each then reports his or her share of its income and expenses, by ownership, on a separate Schedule C and Schedule SE.
+
+```drawing
+id: FIG-REG-01361
+# Four tests, and the last one rules out an LLC
+text: Questions in order. Do they file a joint return? If no: A partnership. Are they the only owners? If no: A partnership. Do both work in the business? If no: A partnership. Is it held through an LLC? If yes: A partnership. At the end: They may elect.
+fork
+- Do they file a joint return? | No > A partnership
+- Are they the only owners? | No > A partnership
+- Do both work in the business? | No > A partnership
+- Is it held through an LLC? | Yes > A partnership
+- (end) They may elect
+```
 
 </MultipleChoice>
 
@@ -254,5 +322,17 @@ Theo's 2026 Schedules K-1 report \$40,000 of ordinary business income from Grizz
   > This treats the rental income as nonpassive. A rental activity is passive however much the owner participates, unless he is a real estate professional, so its income can absorb a passive loss.
 
 Theo does not work in Kodiak's business, so he does not materially participate, and his \$14,000 share of its loss is passive. Passive losses offset only passive income. His Bear Lofts income comes from a rental activity, which is passive because he is not a real estate professional, so it absorbs \$9,000 of the loss. His Grizzly income is nonpassive because he materially participates, and his bond interest is portfolio income. The remaining \$14,000 - \$9,000 = \$5,000 is suspended and carries forward until he has more passive income or disposes of his Kodiak stock.
+
+```drawing
+id: FIG-REG-01362
+# Only Bear Lofts can absorb the Kodiak loss
+text: Bars to compare. Theo's income: $51,000: $9,000 (passive) and $42,000 (not passive: Grizzly and the bonds). His Kodiak loss: $14,000: $9,000 (used) and $5,000 (suspended).
+stack max=51000 Theo's income: $51,000
+- green 9000 $9,000 ;; Passive
+- gray 42000 $42,000 ;; Not passive: Grizzly and the bonds
+stack max=51000 His Kodiak loss: $14,000
+- green 9000 $9,000 ;; Used
+- (hatch) 5000 __$5,000__ ;; Suspended
+```
 
 </MultipleChoice>

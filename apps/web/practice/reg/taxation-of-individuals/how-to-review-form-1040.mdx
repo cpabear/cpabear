@@ -90,6 +90,27 @@ Nina, who is single, has the following items for 2026: \$70,000 of wages on Form
 
 Total income includes the wages on line 1a, the taxable interest on line 2b, and the capital gain distribution on line 7a: \$70,000 + \$1,500 + \$900 = \$72,400. The HSA contribution Nina made herself is an adjustment on Schedule 1, so AGI is \$72,400 - \$2,000 = \$70,400. The state bond interest is reported on line 2a, outside total income, and the inheritance is excluded and not reported at all. The tips deduction is taken after AGI, through Schedule 1-A and line 13a, so it reduces taxable income only.
 
+```drawing
+id: FIG-REG-01376
+# Nina's AGI comes before the tips deduction
+text: A running total: Wages, $70,000; interest, plus $1,500; capital gain, plus $900; HSA, minus $2,000; AGI, $70,400. The $5,000 for tips comes off later, below AGI.
+bridge h=380 min=65000 $
+- (start) Wages | 70000
+- Interest | +1500
+- Capital // gain | +900
+- HSA | -2000
+- (total) AGI | 70400
+small The columns start at $65,000. The $5,000 for tips comes off later, below AGI.
+[phone]
+table | Amount
+- Wages | $70,000
+- Interest | 1,500
+- Capital gain | 900
+- HSA | (2,000)
+- (total) AGI | $70,400
+small The $5,000 for tips comes off later, below AGI.
+```
+
 </MultipleChoice>
 
 ## Retirement Distributions and Social Security Benefits {/* #retirement-distributions-and-social-security-benefits */}
@@ -110,6 +131,21 @@ Nell turned 56 in February 2026 and retired from Polar Inc. in April. In May, Po
   > This is the draft's figure, which taxes both distributions. Nell separated from Polar's service in the year she turned 56, so the 401(k) distribution is exempt.
 
 Both distributions are taxable in full, because Nell rolled over neither and has no basis. She reports the \$30,000 gross 401(k) distribution, not the \$24,000 she received, and the \$6,000 withheld is a payment credited against her tax. She is under 59½, so the 10% additional tax applies unless an exception does. The exception for separation from an employer's service in or after the year the employee turns 55 covers the 401(k) distribution, but it does not apply to an IRA. The additional tax is 10% × \$10,000 = \$1,000.
+
+```drawing
+id: FIG-REG-01377
+# Leaving at 56 helps the 401(k), and not the IRA
+text: A table. Taxable income, From the 401(k): $30,000; From the IRA: $10,000. Left the job at 55 or later, From the 401(k): An exception; From the IRA: No exception. 10% additional tax, From the 401(k): $0; From the IRA: $1,000.
+table Nell, age 56 | From the 401(k) | From the IRA
+- Taxable income | $30,000 | $10,000
+- Left the job at 55 or later | An exception | No exception
+- (total) 10% additional tax | $0 | __$1,000__
+[phone]
+table Nell, age 56 | 401(k) | IRA
+- Income | $30,000 | $10,000
+- Exception | Left at 55+ | None
+- (total) 10% tax | $0 | __$1,000__
+```
 
 </MultipleChoice>
 
@@ -149,6 +185,16 @@ In 2026, Opal, age 77, has the custodian of her traditional IRA, which holds no 
 
 A qualified charitable distribution must be made from an IRA by an owner 70½ or older, paid directly by the custodian to the charity, and paid to a public charity rather than a donor-advised fund. Only the \$10,000 sent to the church meets every condition. The return reports \$30,000 as the gross distribution and \$20,000 as the taxable amount, with the "QCD" box checked. The \$3,000 and \$2,000 gifts are taxable distributions that may be deductible on Schedule A if Opal itemizes. The \$10,000 also counts toward her \$24,000 required minimum distribution.
 
+```drawing
+id: FIG-REG-01378
+# Only the money sent to the church escapes tax
+text: A bar. Out of Opal's IRA: $30,000: $10,000 (to the church: excluded), $3,000 (her fund) and $17,000 (to Opal, who gives $2,000 away).
+stack max=30000 Out of Opal's IRA: $30,000
+- gray 10000 $10,000 ;; To the church: excluded
+- green 3000 $3,000 ;; Her fund
+- green 17000 $17,000 ;; To Opal, who gives $2,000 away
+```
+
 </MultipleChoice>
 
 ## Pensions With After-Tax Contributions {/* #pensions-with-after-tax-contributions */}
@@ -170,6 +216,18 @@ Lou retired from Grizzly Inc. in November 2025, at age 65. His single-life annui
 
 Under the Simplified Method, the tax-free part of each monthly payment is the employee's after-tax contributions divided by the expected number of payments for his age on the annuity starting date. Lou was 66 when his annuity began, so the number is 210, and he excludes \$54,600 ÷ 210 = \$260 a month. Of his ten 2026 payments, \$2,600 is tax free and \$25,000 - \$2,600 = \$22,400 is taxable. He will keep excluding \$260 a month until all \$54,600 has been recovered.
 
+```drawing
+id: FIG-REG-01379
+# Lou's age on the first day of the annuity counts
+text: A timeline. November 2025: Lou retires at 65. March 1, 2026: The annuity starts, at 66. December 2026: Tenth payment. A period: At 65: 260. A period: At 66: 210 payments, each $260 tax free.
+timeline 0..14 pad=40
+- 0 w=340 November 2025 ;; Lou retires at 65
+- 4 w=340 __March 1, 2026__ ;; The annuity starts, at 66
+- 13 w=340 December 2026 ;; Tenth payment
+- span gray 0..4 At 65: 260
+- span green 4..13 At 66: 210 payments, each $260 tax free
+```
+
 </MultipleChoice>
 
 ## Loans From an Employer Plan {/* #loans-from-an-employer-plan */}
@@ -190,6 +248,19 @@ On March 1, 2026, Lee, age 38, borrowed \$14,000 from Polar Inc.'s 401(k) plan, 
   > This treats the whole loan as a distribution. A loan within the limits and repaid in level installments within five years is not one; only the excess is.
 
 A plan loan is not a distribution when it is made if it stays within the limits of §72(p): no more than the lesser of \$50,000 or the greater of half the vested balance or \$10,000, repaid in level installments within five years. Half of Lee's \$16,000 vested balance is \$8,000, so her limit is \$10,000. The \$4,000 she borrowed above it is a deemed distribution in 2026, reported on Form 1099-R with code L. It is taxable, and because Lee is 38 and no exception applies, it also bears a 10% additional tax of \$400. The rest of the loan is not a distribution as long as she keeps paying.
+
+```drawing
+id: FIG-REG-01380
+# Lee borrowed past the limit
+text: Bars to compare. Half of her balance: $8,000. Her limit, which is never below $10,000: $10,000. What she borrowed: $14,000: $10,000 (a loan) and $4,000 (a deemed distribution).
+stack max=14000 Half of her balance
+- gray 8000 $8,000
+stack max=14000 Her limit, which is never below $10,000
+- dark 10000 $10,000
+stack max=14000 What she borrowed: $14,000
+- gray 10000 $10,000 ;; A loan
+- green 4000 __$4,000__ ;; A deemed distribution
+```
 
 </MultipleChoice>
 
@@ -275,6 +346,18 @@ Gwen, age 41, changed jobs in 2026. Her Forms W-2 from Polar Inc. and Grizzly In
 
 The limit on elective deferrals applies to Gwen, not to each plan, so neither Form W-2 shows the problem. Her deferrals total \$11,000 + \$17,000 = \$28,000, which is \$3,500 over the \$24,500 limit, so \$3,500 is added to her 2026 wages, which become \$30,000 + \$58,000 + \$3,500 = \$91,500. Because the plan returned the excess by April 15, 2027, the \$3,500 is not taxed again, and the \$120 of earnings is income in 2027, the year it is paid. Had the excess stayed in the plan, it would be taxed a second time when distributed.
 
+```drawing
+id: FIG-REG-01381
+# The excess is taxed in 2026, and its earnings in 2027
+text: A timeline. December 31, 2026: Gwen has deferred $28,000. March 2027: The plan pays it back. April 15, 2027: Last day to return it.
+timeline 0..16 pad=40
+- 6 w=380 December 31, 2026 ;; Gwen has deferred $28,000
+- 12.5 ^ w=300 March 2027 ;; The plan pays it back
+- 15 w=300 April 15, 2027 ;; Last day to return it
+- year gray 0..8 2026: $3,500 of income
+- year gray 8..16 2027: $120 of income
+```
+
 </MultipleChoice>
 
 ## Dividends on Form 1099-DIV {/* #dividends-on-form-1099-div */}
@@ -327,6 +410,20 @@ In March 2026, Vic bought 200 shares of Panda Industries stock for \$8,000. In M
 
 Gifted shares generally take the donor's basis and holding period. Because the shares were worth more than Vic's basis at the date of the gift, Uma's basis is his \$8,000, and her gain is \$11,000 - \$8,000 = \$3,000. Her holding period tacks onto Vic's, which began in March 2026, so the shares were held less than a year and the gain is short-term. Only inherited property takes its value at the transfer as basis and is long-term whatever the actual holding period.
 
+```drawing
+id: FIG-REG-01382
+# Her father's two months still do not make a year
+text: A timeline. March 2026: Vic pays $8,000. May: The gift. December: Uma sells for $11,000. March 2027. A period: Vic. A period: Uma. Her gain is $3,000, and it is short-term.
+timeline 0..12 pad=40
+- 0 w=300 March 2026 ;; Vic pays $8,000
+- 2 ^ w=300 May ;; The gift
+- 9 w=300 December ;; Uma sells for $11,000
+- 12 w=300 March 2027
+- span gray 0..2 Vic
+- span green 2..9 Uma
+small Her gain is $3,000, and it is short-term.
+```
+
 </MultipleChoice>
 
 ## Reinvested Dividends {/* #reinvested-dividends */}
@@ -347,6 +444,21 @@ In 2006, Fern invested \$25,000 in the Polar Income Fund. Since then, the fund h
   > This is the draft's figure, which uses only the original investment as basis. It taxes the \$11,000 of reinvested distributions a second time.
 
 Each reinvested distribution was taxed when paid and bought shares with a basis equal to the amount reinvested, so Fern's total basis is \$25,000 + \$11,000 = \$36,000, and her total gain is \$14,000. The shares bought with the \$1,500 reinvested in the past 12 months have a short-term holding period: \$1,600 - \$1,500 = \$100 of short-term gain. The rest is long-term: \$48,400 of proceeds less \$34,500 of basis, or \$13,900.
+
+```drawing
+id: FIG-REG-01383
+# The newest shares are not long-term yet
+text: A table. Sale price, Long ago: $48,400; In the last 12 months: $1,600. Basis, Long ago: (34,500); In the last 12 months: (1,500). Gain, Long ago: $13,900; In the last 12 months: $100.
+table Shares bought | Long ago | In the last 12 months
+- Sale price | $48,400 | $1,600
+- Basis | (34,500) | (1,500)
+- (total) Gain | __$13,900__ | $100
+[phone]
+table Bought | Long ago | Last 12 months
+- Price | $48,400 | $1,600
+- Basis | (34,500) | (1,500)
+- (total) Gain | __$13,900__ | $100
+```
 
 </MultipleChoice>
 
@@ -389,6 +501,24 @@ In 2026, Dot, who files single, has \$45,000 of wages and a Form 1099-NEC report
   > This is the draft's AGI. It skips the business expenses and the adjustment for half of the self-employment tax.
 
 The fees come from a trade or business carried on regularly for profit, so they belong on Schedule C, where the \$4,000 of expenses reduces them to \$20,000 of net profit. Self-employment tax is \$20,000 × 92.35% × 15.3% = \$2,826, and half of it, \$1,413, is an adjustment on Schedule 1. AGI is \$45,000 + \$20,000 - \$1,413 = \$63,587, which is \$5,413 less than the draft's \$69,000, even though the return now also owes \$2,826 of self-employment tax.
+
+```drawing
+id: FIG-REG-01384
+# AGI falls when the fees become business income
+text: A running total: Draft, $69,000; business expenses, minus $4,000; adjustment for self-employment tax, minus $1,413; corrected, $63,587.
+bridge h=380 min=60000 $
+- (start) Draft | 69000
+- Business // expenses | -4000
+- Adjustment for // self-employment tax | -1413
+- (total) Corrected | 63587
+small The columns start at $60,000.
+[phone]
+table | Amount
+- Draft | $69,000
+- Business expenses | (4,000)
+- Adjustment for self-employment tax | (1,413)
+- (total) Corrected | $63,587
+```
 
 </MultipleChoice>
 
@@ -452,6 +582,17 @@ Four HSA account holders each received a 2026 distribution, reported on Form 109
   > The vacation is not a medical expense, and Dee is under 65, not disabled, and living, so the distribution is income and bears the 20% additional tax.
 
 An HSA distribution is excluded from gross income to the extent it pays qualified medical expenses of the account holder, his or her spouse, or dependents. The rest is included in gross income on Schedule 1 and also bears a 20% additional tax, unless the account holder is 65 or older, disabled, or has died. Amy's distribution is excluded. Ben's and Cal's are income without the additional tax, and only Dee's is both income and subject to the 20% additional tax.
+
+```drawing
+id: FIG-REG-01385
+# Three ways out of the 20% tax, and Dee has none
+text: Questions in order. Did it pay for medical care? If yes: Amy: no income, no extra tax. Is the account holder 65 or older? If yes: Cal: income alone. Is the account holder disabled? If yes: Ben: income alone. At the end: Dee: income, and the 20% tax.
+fork
+- Did it pay for medical care? | Yes > Amy: no income, no extra tax
+- Is the account holder 65 or older? | Yes > Cal: income alone
+- Is the account holder disabled? | Yes > Ben: income alone
+- (end) Dee: income, and the 20% tax
+```
 
 </MultipleChoice>
 

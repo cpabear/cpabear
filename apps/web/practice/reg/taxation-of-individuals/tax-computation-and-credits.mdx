@@ -27,6 +27,15 @@ Jade, who files single, receives a \$5,000 bonus in December 2026 that raises he
 
 Each rate applies only to the income within its bracket, so a raise that crosses a breakpoint is taxed at two rates. Jade's \$48,000 of taxable income leaves \$50,400 - \$48,000 = \$2,400 of room in the 12% bracket. That part of the bonus is taxed at 12%, or \$288, and the remaining \$5,000 - \$2,400 = \$2,600 is taxed at 22%, or \$572, for an increase of \$860. Computing the whole tax both ways gives the same result: \$1,240 + \$4,560 + \$572 = \$6,372 on \$53,000, less \$1,240 + \$4,272 = \$5,512 on \$48,000.
 
+```drawing
+id: FIG-REG-01363
+# Jade's bonus is taxed at two rates
+text: A bar. The bonus: $5,000: $2,400 (12%: $288) and $2,600 (22%: $572).
+stack max=5000 The bonus: $5,000
+- gray 2400 $2,400 ;; 12%: $288
+- green 2600 $2,600 ;; 22%: $572
+```
+
 </MultipleChoice>
 
 ## Net Capital Gain and Qualified Dividends {/* #net-capital-gain-and-qualified-dividends */}
@@ -47,6 +56,17 @@ Ed and Flo's 2026 joint return shows taxable income of \$150,000, including a \$
   > This taxes the gain and dividends at the 22% ordinary rate. Net capital gain and qualified dividends keep their lower rates, here 15%.
 
 Net capital gain is net long-term capital gain minus any net short-term capital loss: \$30,000 - \$8,000 = \$22,000. Together with the \$6,000 of qualified dividends, \$28,000 is taxed at the lower rates, stacked on top of ordinary income of \$150,000 - \$28,000 = \$122,000. The ordinary income alone passes the \$98,900 top of the 0% range, and taxable income is far below the \$613,700 start of the 20% range, so all \$28,000 is taxed at 15%: \$28,000 × 15% = \$4,200.
+
+```drawing
+id: FIG-REG-01364
+# Ordinary income has already used up the 0% range
+text: A bar. Income: $150,000: $122,000 (ordinary income), $28,000 (15%) and $98,900. The 0% range ends at $98,900.
+stack max=150000 Income: $150,000
+- gray 122000 $122,000 ;; Ordinary income
+- green 28000 __$28,000__ ;; 15%
+- (mark) 98900 $98,900
+small The 0% range ends at $98,900.
+```
 
 </MultipleChoice>
 
@@ -90,6 +110,24 @@ Ada, who files single, paid \$15,000 of AMT for 2026, all of it caused by the ba
 
 All of Ada's 2026 AMT came from a deferral item, so the whole \$15,000 is a minimum tax credit, which carries forward with no time limit. In a later year, it can reduce the tax only by the amount by which the regular tax, after other nonrefundable credits, exceeds the TMT. For 2027, that is \$62,000 - \$2,000 = \$60,000, less \$55,000, or \$5,000. Using it brings her tax down to \$55,000, her TMT, and the other \$10,000 of credit carries forward to 2028.
 
+```drawing
+id: FIG-REG-01365
+# The credit takes Ada's tax down to the TMT, and stops
+text: A running total: Regular tax, $62,000; other credits, minus $2,000; minimum tax credit, minus $5,000; TMT, $55,000.
+bridge h=380 min=50000 $
+- (start) Regular // tax | 62000
+- Other // credits | -2000
+- Minimum // tax credit | -5000
+- (total) green TMT | 55000
+small The columns start at $50,000.
+[phone]
+table | Amount
+- Regular tax | $62,000
+- Other credits | (2,000)
+- Minimum tax credit | (5,000)
+- (total) TMT | $55,000
+```
+
 </MultipleChoice>
 
 ## Refundable and Nonrefundable Credits {/* #refundable-and-nonrefundable-credits */}
@@ -132,6 +170,16 @@ Wren's two children, ages 6 and 9, are her qualifying children for the 2026 chil
 
 Wren's tentative credit is 2 × \$2,200 = \$4,400. The nonrefundable part first reduces her \$585 tax to zero, leaving \$3,815 of credit. The refundable portion is the lesser of the per-child maximum, 2 × \$1,700 = \$3,400, and 15% of earned income above \$2,500, 15% × \$27,500 = \$4,125, so \$3,400 is refundable. In all, the credit is worth \$585 + \$3,400 = \$3,985 to Wren, and the other \$415 is lost. The \$900 of withholding is a tax payment and is refunded along with the \$3,400.
 
+```drawing
+id: FIG-REG-01366
+# A little of Wren's credit is lost
+text: A bar. Her credit: $4,400: $585 (tax), $3,400 (refundable, at $1,700 a child) and $415 (lost).
+stack max=4400 Her credit: $4,400
+- gray 585 $585 ;; Tax
+- green 3400 __$3,400__ ;; Refundable, at $1,700 a child
+- (hatch) 415 $415 ;; Lost
+```
+
 </MultipleChoice>
 
 ## Child and Dependent Care Credit {/* #child-and-dependent-care-credit */}
@@ -152,6 +200,16 @@ In 2026, Gabe and Iona file jointly with AGI of \$170,000. Each of them earns mo
   > This applies the 30% rate to all \$8,000 paid. Eligible expenses are capped at \$6,000 for two or more qualifying individuals.
 
 Eligible expenses are the smallest of the \$8,000 paid, the \$6,000 limit for two or more qualifying individuals, and the lower earner's wages, which exceed \$70,000, so they are \$6,000. Starting in 2026, the rate is 35% until AGI reaches \$150,000 on a joint return, then drops 1 percentage point for each \$4,000 of additional AGI, to a floor of 20%. Gabe and Iona's AGI is \$20,000 over \$150,000, so the rate is 35% - 5% = 30%, and the credit is \$6,000 × 30% = \$1,800.
+
+```drawing
+id: FIG-REG-01367
+# Each $4,000 past $150,000 takes one point off
+text: A chart of the credit rate by joint AGI. It steps down from 35% at $150,000 by one point for each $4,000, to 20%. At $170,000, it is 30%.
+chart h=380 left=110 x=140..215 y=15..35:5 % xt="150 $150, 170 $170, 190 $190, 206 $206"
+- line green 140,35 150,35 150,34 154,34 154,33 158,33 158,32 162,32 162,31 166,31 166,30 170,30 170,29 174,29 174,28 178,28 178,27 182,27 182,26 186,26 186,25 190,25 190,24 194,24 194,23 198,23 198,22 202,22 202,21 206,21 206,20 215,20
+- at=173,31.5 dot green 170,30 ;; 30%: five steps down
+small Joint AGI, in thousands
+```
 
 </MultipleChoice>
 
@@ -216,6 +274,16 @@ Marco, age 28, works full time and is enrolled half time in the second year of a
 
 Marco is in his first four years of postsecondary education and is enrolled at least half time in a degree program, so he is eligible for the AOTC even though he works full time. Qualified expenses include the \$3,200 of tuition and the \$800 of required textbooks, which count wherever they are bought: \$4,000 in all. The credit is 100% of the first \$2,000 plus 25% of the next \$2,000, or \$2,500. MAGI of \$84,000 is \$4,000 into the \$10,000 phase-out range, so the credit is reduced by 40%, to \$1,500, of which 40% (\$600) is refundable.
 
+```drawing
+id: FIG-REG-01368
+# Two cuts to Marco's $2,500 credit
+text: A bar. The full credit: $2,500: $600 (refundable), $900 (only against his tax) and $1,000 (phased out: 40%).
+stack max=2500 The full credit: $2,500
+- green 600 $600 ;; Refundable
+- gray 900 $900 ;; Only against his tax
+- (hatch) 1000 $1,000 ;; Phased out: 40%
+```
+
 </MultipleChoice>
 
 ## Scholarships and Other Tax-Free Aid {/* #scholarships-and-other-tax-free-aid */}
@@ -236,6 +304,16 @@ In 2026, Priya, who files single with MAGI of \$55,000, begins a master's degree
   > This ignores the scholarship and takes 20% of the \$10,000 maximum. Tax-free scholarships reduce qualified expenses, here to \$9,000.
 
 Both education credits are based on the expenses the family actually bears, so qualified expenses are reduced by tax-free educational assistance such as the excluded scholarship: \$12,000 - \$3,000 = \$9,000. The \$4,000 paid with the gift needs no reduction, and the \$5,000 paid with the loan counts in 2026, the year it is paid to the school. The lifetime learning credit is 20% of up to \$10,000 of qualified expenses: 20% × \$9,000 = \$1,800. Priya's MAGI of \$55,000 is below the \$80,000 start of the phase-out range, so there is no reduction.
+
+```drawing
+id: FIG-REG-01369
+# A gift and a loan count, and a scholarship does not
+text: A bar. Priya's tuition: $12,000: $3,000 (scholarship), $4,000 (from the gift) and $5,000 (from the loan).
+stack max=12000 Priya's tuition: $12,000
+- (hatch) 3000 $3,000 ;; Scholarship
+- green 4000 $4,000 ;; From the gift
+- green 5000 $5,000 ;; From the loan
+```
 
 </MultipleChoice>
 

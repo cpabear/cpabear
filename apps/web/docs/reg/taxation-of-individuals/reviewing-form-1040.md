@@ -211,6 +211,23 @@ Lia and Max file a joint 2026 return with modified AGI (MAGI) of \$245,000. Max 
 
 Because Max is an active participant, Lia's deduction phases out between \$242,000 and \$252,000 of MAGI. At \$245,000 she is 30% of the way through the range, so her deduction is \$7,500 × (\$252,000 - \$245,000) ÷ \$10,000 = \$5,250, an adjustment on Schedule 1. The other \$2,250 stays a nondeductible contribution on Form 8606, which gives her basis. The correction lowers AGI by \$5,250, so the reviewer then rechecks every deduction that depends on AGI.
 
+```drawing
+id: FIG-REG-01339
+# Lia's range starts long after Max's has ended
+text: A chart of the deductible part of a $7,500 IRA contribution, by joint MAGI. For an active participant such as Max, it falls to zero between $129,000 and $149,000. For Lia, it falls between $242,000 and $252,000, and at $245,000 it is $5,250.
+chart h=380 left=150 x=120..260 y=0..7500:2500 $ xt="129 $129, 149 $149, 242 $242, 252 $252"
+- line gray 120,7500 129,7500 149,0 260,0 at=152,3600 to=139 ;; Max's own deduction
+- line green 120,7500 242,7500 252,0 260,0
+- at=221,5250 dot green 245,5250 ;; Lia: $5,250
+small Joint MAGI, in thousands
+[phone]
+chart h=380 left=150 x=120..260 y=0..7500:2500 $ xt="129 $129, 245 $245"
+- line gray 120,7500 129,7500 149,0 260,0 at=152,1800 ;; Max's own
+- line green 120,7500 242,7500 252,0 260,0
+- at=188,5250 dot green 245,5250 ;; Lia: $5,250
+small Joint MAGI, in thousands
+```
+
 </MultipleChoice>
 
 ---
@@ -358,6 +375,16 @@ Dale, who files single, has the following for 2026: a \$4,000 short-term gain fr
 
 Net each group first. Short-term: a \$4,000 gain. Long-term: the \$5,000 loss plus the \$9,000 long-term carryover, a \$14,000 loss. Offsetting them leaves a \$10,000 net capital loss, long-term in character because the short-term group had a gain. Dale deducts \$3,000 in 2026 and carries \$7,000 to 2027, all long-term. The car loss is a personal-use loss, which is not deductible and does not enter the netting at all.
 
+```drawing
+id: FIG-REG-01340
+# Dale's long-term losses go to three places
+text: A bar. Long-term losses: $14,000: $4,000 (against the short-term gain), $3,000 (deducted in 2026) and $7,000 (carried to 2027, still long-term).
+stack max=14000 Long-term losses: $14,000
+- (hatch) 4000 $4,000 ;; Against the short-term gain
+- gray 3000 $3,000 ;; Deducted in 2026
+- green 7000 __$7,000__ ;; Carried to 2027, still long-term
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00641">
@@ -374,6 +401,17 @@ Mara owns 30% of Grizzly Inc., an S corporation, and works full time in its busi
   > This is the draft's figure. The loss is limited to Mara's stock and debt basis, and the excess is suspended.
 
 The first hurdle is basis: \$12,000 of stock basis plus \$8,000 of debt basis from Mara's direct loan, or \$20,000. Guaranteeing the corporation's bank loan does not create basis, because Mara has made no economic outlay unless she actually pays on the guarantee. She deducts \$20,000, which reduces her stock basis and then her debt basis to zero, and the other \$40,000 is suspended until she has basis again. She materially participates, so the loss is nonpassive, and the \$20,000 she invested and lent is at risk. The reviewer attaches Form 7203 and reports \$20,000 on Schedule E.
+
+```drawing
+id: FIG-REG-01341
+# A guarantee gives Mara no room for the loss
+text: A bar. Mara's share of the loss: $60,000: $12,000 (her stock), $8,000 (her loan) and $40,000 (suspended). The bank loan she guaranteed adds $0 of basis.
+stack max=60000 Mara's share of the loss: $60,000
+- dark 12000 $12,000 ;; Her stock
+- green 8000 $8,000 ;; Her loan
+- (hatch) 40000 $40,000 ;; Suspended
+small The bank loan she guaranteed adds $0 of basis.
+```
 
 </MultipleChoice>
 
@@ -420,6 +458,18 @@ Rey's Form 1099-B from Kodiak Securities reports a \$5,000 loss on Polar Inc. sh
   > Rey bought the same stock 14 days after the sale, so this is a wash sale, whichever broker he used.
 
 A loss on stock is disallowed when the taxpayer buys substantially identical stock within 30 days before or after the sale, in any account. Kodiak Securities could not see the purchase at the other broker, so it left box 1g blank, and the software had nothing to compare. The reviewer reports the sale on Form 8949 with code W and a \$5,000 adjustment, and adds \$5,000 to Rey's basis in the new shares.
+
+```drawing
+id: FIG-REG-01342
+# Any account counts for 30 days on each side
+text: A timeline. November 1. December 1: Rey sells at a loss. December 15: He buys at another broker. December 31. A period: A purchase in here disallows the loss.
+timeline 0..60 pad=80
+- 0 w=300 November 1
+- 30 ^ w=300 December 1 ;; Rey sells at a loss
+- 44 w=320 December 15 ;; He buys at another broker
+- 60 ^ w=300 December 31
+- span green 0..60 A purchase in here disallows the loss
+```
 
 </MultipleChoice>
 
@@ -554,6 +604,20 @@ In 2026, Bess, who files single, earns \$125,000 of wages and has a \$10,000 net
 
 Take the losses in order. The capital loss comes first, and \$3,000 of it reaches AGI. The partnership loss is passive, because Bess does no work there, and with no passive income all \$9,000 waits. The rental allowance comes last, because it depends on modified AGI: \$125,000 - \$3,000 = \$122,000, which leaves out passive losses. The \$25,000 allowance shrinks by 50% of the \$22,000 over \$100,000, to \$14,000. Bess deducts \$14,000 of the condominium's loss, and the other \$6,000 waits.
 
+```drawing
+id: FIG-REG-01343
+# Bess's losses, in the order that the rules take them
+text: Bars to compare. 1. Her stock: $10,000: $3,000 (deducted) and $7,000 (waits). 2. The partnership: $9,000: $9,000 (waits, with no passive income). 3. The condominium: $20,000: $14,000 (deducted, at MAGI of $122,000) and $6,000 (waits).
+stack max=20000 1. Her stock: $10,000
+- green 3000 $3,000 ;; Deducted
+- (hatch) 7000 $7,000 ;; Waits
+stack max=20000 2. The partnership: $9,000
+- (hatch) 9000 $9,000 ;; Waits, with no passive income
+stack max=20000 3. The condominium: $20,000
+- green 14000 __$14,000__ ;; Deducted, at MAGI of $122,000
+- (hatch) 6000 $6,000 ;; Waits
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01470">
@@ -570,6 +634,17 @@ A reviewer lists the 2026 losses that a client may not deduct this year, to reco
   > This is a wash sale. The loss goes into the basis of the new shares and is not on a carryover form at all.
 
 A partner's loss meets basis first, then the at-risk limit, then the passive activity rules. Only what clears the first two can be stopped by the third, so only the part of the Grizzly loss within basis and at risk goes on Form 8582. The part above basis needs new basis before the passive rules even look at it. A net capital loss over the limit and a wash sale loss have nothing to do with Form 8582.
+
+```drawing
+id: FIG-REG-01344
+# Form 8582 sees only what clears the first two limits
+text: Questions in order. Is the loss within basis? If no: Waits for new basis. Is it at risk? If no: Stopped by the at-risk limit. Does the client work there? If yes: Not passive. At the end: A passive loss: Form 8582.
+fork
+- Is the loss within basis? | No > Waits for new basis
+- Is it at risk? | No > Stopped by the at-risk limit
+- Does the client work there? | Yes > Not passive
+- (end) A passive loss: Form 8582
+```
 
 </MultipleChoice>
 
@@ -632,6 +707,22 @@ Ray and Jun file a joint 2026 return with AGI of \$150,000. The draft Schedule A
 
 The medical floor is 7.5% × \$150,000 = \$11,250, so only \$14,000 - \$11,250 = \$2,750 of medical expenses is deductible, and corrected itemized deductions are \$2,750 + \$15,000 + \$10,000 = \$27,750. That is less than the \$32,200 standard deduction, so the couple stops itemizing. Their deduction falls from \$39,000 to \$32,200, and taxable income rises by \$6,800. After any change to Schedule A, compare the new total with the standard deduction before computing the effect.
 
+```drawing
+id: FIG-REG-01345
+# With the medical floor, the standard deduction wins
+text: Bars to compare. Draft Schedule A: $39,000: $15,000 (taxes), $10,000 (interest) and $14,000 (medical). Corrected: $27,750: $15,000 (taxes), $10,000 (interest), $2,750 (medical) and $32,200. The dashed line is the standard deduction.
+stack max=46000 Draft Schedule A: $39,000
+- gray 15000 $15,000 ;; Taxes
+- dark 10000 $10,000 ;; Interest
+- green 14000 $14,000 ;; Medical
+stack max=46000 Corrected: $27,750
+- gray 15000 $15,000 ;; Taxes
+- dark 10000 $10,000 ;; Interest
+- green 2750 $2,750 ;; Medical
+- (mark) 32200 $32,200
+small The dashed line is the standard deduction.
+```
+
 </MultipleChoice>
 
 ## Summary {/* #summary */}
@@ -673,6 +764,17 @@ Ty and Zoe file jointly and itemize deductions. Their draft 2026 return shows AG
   > This drops the SALT deduction to the \$10,000 floor. The cap shrinks by only 30% of the \$25,000 of MAGI over \$505,000, to \$32,900.
 
 Punitive damages are taxable, so AGI rises to \$530,000. The 2026 SALT cap of \$40,400 shrinks by 30% of MAGI over \$505,000: 30% × \$25,000 = \$7,500, leaving \$32,900, still above the \$10,000 floor and below the \$45,000 the couple paid. Itemized deductions fall from \$80,400 to \$72,900, still more than the \$32,200 standard deduction, so taxable income rises by \$30,000 + \$7,500 = \$37,500. Fixing AGI first is what reveals the second change.
+
+```drawing
+id: FIG-REG-01346
+# More income also shrinks the deduction for state taxes
+text: A bar. State and local taxes they paid: $45,000: $32,900 (still deductible), $7,500 (lost) and $4,600. Lost: 30% of the $25,000 of MAGI over $505,000. The dotted part was over the cap already.
+stack max=45000 State and local taxes they paid: $45,000
+- green 32900 $32,900 ;; Still deductible
+- dark 7500 __$7,500__ ;; Lost
+- (hatch) 4600 $4,600
+small Lost: 30% of the $25,000 of MAGI over $505,000. The dotted part was over the cap already.
+```
 
 </MultipleChoice>
 
