@@ -142,6 +142,21 @@ The auditor of Grizzly Industries has a specialist replace the 12% discount rate
 
 Under AICPA auditing standards (GAAS), the auditor responds to the risks in an estimate by obtaining evidence from events up to the report date, testing how management made the estimate, developing an auditor's point estimate or range, or a combination. The auditor's point estimate can come from a different model or from management's model run with the auditor's own assumptions or data. Because the specialist substituted an independently developed discount rate and computed a separate value, the procedure develops a point estimate. The auditor remains responsible for the conclusion when a specialist does the work.
 
+```drawing
+id: FIG-AUD-01160
+# One changed input gives the auditor its own value
+text: A table. Cash flows, Management: Its forecast; The auditor's specialist: The same forecast. Discount rate, Management: 12%; The auditor's specialist: 14%, from market data. Fair value, Management: Its estimate; The auditor's specialist: A lower one, to compare.
+table | Management | The auditor's specialist
+- Cash flows | Its forecast | The same forecast
+- Discount rate | 12% | __14%, from market data__
+- Fair value | Its estimate | A lower one, to compare
+[phone]
+table | Management | Specialist
+- Cash flows | Its forecast | The same
+- Rate | 12% | __14%__
+- Fair value | Its estimate | A lower one
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00761">
@@ -158,6 +173,22 @@ Sloth Security estimates its allowance for credit losses with a model that appli
   > Recalculation checks that management applied its method correctly. It accepts the inputs, including the forecast, as given.
 
 Testing how management made an estimate has three parts: whether the method is appropriate for the framework and applied consistently, whether the significant assumptions are reasonable and supported, and whether the data are relevant, complete, and accurate. The unemployment forecast is a significant assumption, so comparing it with outside forecasts tests its reasonableness. Agreeing the aging to the ledger tests the data, checking the model's approach tests the method, and recalculating confirms that management applied its own method and inputs correctly.
+
+```drawing
+id: FIG-AUD-01161
+# The forecast is one of the three parts to test
+text: Sloth's allowance: Method: Does the model fit?; Assumptions: Is the forecast reasonable?; Data: Is the aging right?.
+tree
+- Sloth's allowance
+  - Method ;; Does the model fit?
+  - Assumptions ;; __Is the forecast reasonable?__
+  - Data ;; Is the aging right?
+[phone]
+table Part | What to ask
+- Method | Does the model fit?
+- Assumptions | __Is the forecast reasonable?__
+- Data | Is the aging right?
+```
 
 </MultipleChoice>
 
@@ -228,6 +259,35 @@ Panda Industries records a warranty reserve of \$620,000. The auditor develops a
 
 When management's estimate falls outside the auditor's range, the misstatement is at least the difference between management's amount and the nearest end of the range: \$620,000 - \$580,000 = \$40,000. The auditor records it on the summary of misstatements as a judgmental misstatement, here an overstatement of the reserve and of warranty expense. A reserve set above the range is also a possible indicator of management bias, which the auditor considers together with the entity's other estimates.
 
+```drawing
+id: FIG-AUD-01162
+# The misstatement runs to the nearest end of the range
+text: A line of amounts. The auditor's range runs from $520,000 to $580,000, and Panda's reserve is $620,000. It is $40,000 above the nearest end, so it is $40,000 too high.
+svg h=340
+<path d="M60 170H1500" stroke="var(--text)" stroke-width="3" />
+<path d="M266 142H883" stroke="var(--tint)" stroke-width="54" /><path d="M266 115V170M883 115V170" stroke="var(--green)" stroke-width="3" />
+<text x="574" y="76" text-anchor="middle" font-weight="500">The auditor's range</text>
+<text x="266" y="226" text-anchor="middle">$520,000</text>
+<text x="883" y="226" text-anchor="middle">$580,000</text>
+<path d="M1294 115V170" stroke="var(--text)" stroke-width="3" /><circle cx="1294" cy="170" r="11" fill="var(--text)" />
+<text x="1294" y="76" text-anchor="middle" font-weight="500">Panda's reserve</text>
+<text x="1294" y="226" text-anchor="middle">$620,000</text>
+<path d="M883 300H1294M883 282V318M1294 282V318" stroke="var(--green)" stroke-width="6" />
+<text x="853" y="315" text-anchor="end">$40,000 too high</text>
+[phone]
+svg h=340
+<path d="M10 170H810" stroke="var(--text)" stroke-width="3" />
+<path d="M124 142H467" stroke="var(--tint)" stroke-width="54" /><path d="M124 115V170M467 115V170" stroke="var(--green)" stroke-width="3" />
+<text x="295" y="76" text-anchor="middle" font-weight="500">The auditor's range</text>
+<text x="124" y="226" text-anchor="middle">$520,000</text>
+<text x="467" y="226" text-anchor="middle">$580,000</text>
+<path d="M696 115V170" stroke="var(--text)" stroke-width="3" /><circle cx="696" cy="170" r="11" fill="var(--text)" />
+<text x="696" y="76" text-anchor="middle" font-weight="500">Panda</text>
+<text x="696" y="226" text-anchor="middle">$620,000</text>
+<path d="M467 300H696M467 282V318M696 282V318" stroke="var(--green)" stroke-width="6" />
+<text x="437" y="315" text-anchor="end">$40,000 too high</text>
+```
+
 </MultipleChoice>
 
 ### Using Events After Year-End {/* #using-events-after-year-end */}
@@ -270,6 +330,19 @@ Panda Industries' auditor will date its report on Panda's Year 1 financial state
 
 Evidence from events up to the date of the auditor's report is useful when the events are expected to occur in that window and reflect conditions that existed at the balance sheet date. Sales of the discontinued goods in January meet both tests. A pension obligation and a five-year warranty reserve play out over many years, so little of the outcome is known by March, and a fair value reflects conditions on the measurement date, so later price changes reflect new conditions.
 
+```drawing
+id: FIG-AUD-01163
+# Only the goods have an answer before the report
+text: A timeline. January: The goods sell. March: The auditor's report. Much later: Warranty claims and pensions are paid.
+timeline 0..8 pad=0
+- year gray 0..1.5 Year 1
+- year gray 1.5..6 Year 2
+- year gray 6..8 Later years
+- 2.4 w=330 __January__ ;; The goods sell
+- 4.4 w=330 March ;; The auditor's report
+- 7 w=330 Much later ;; Warranty claims and pensions are paid
+```
+
 </MultipleChoice>
 
 ### When Management Has Not Addressed Estimation Uncertainty {/* #when-management-has-not-addressed-estimation-uncertainty */}
@@ -297,6 +370,16 @@ Grizzly Industries records its allowance for credit losses at the amount its mod
 
 When the evidence shows that management has not taken appropriate steps to understand or address estimation uncertainty, AICPA auditing standards (GAAS) direct the auditor to ask management to perform further procedures to understand the uncertainty, reconsider its point estimate, or consider additional disclosure, and to evaluate the response. Only to the extent that the response does not address the uncertainty does the auditor develop its own point estimate or range. The auditor also evaluates whether a deficiency in internal control exists and, if so, communicates it as auditing standards require.
 
+```drawing
+id: FIG-AUD-01164
+# Management gets the first chance to fix its estimate
+text: Questions in order. Did management address the uncertainty? If yes: Evaluate its estimate. Does it do so once the auditor asks? If yes: Evaluate its response. At the end: Develop the auditor's own range.
+fork
+- Did management address the uncertainty? | Yes > Evaluate its estimate
+- Does it do so __once the auditor asks__? | Yes > Evaluate its response
+- (end) Develop the auditor's own range
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00765">
@@ -313,6 +396,33 @@ Polar Inc. estimates that its inventory obsolescence reserve could be \$150,000 
   > This measures to the \$250,000 top of management's range. Management's range does not set the misstatement; the auditor's point estimate does.
 
 When the audit evidence supports a point estimate, the difference between the auditor's point estimate and management's amount is a misstatement: \$210,000 - \$150,000 = \$60,000, an understatement of the reserve. The nearest-end rule applies only when the evidence supports a range. The \$60,000 goes on the summary of misstatements as a judgmental misstatement.
+
+```drawing
+id: FIG-AUD-01165
+# With a point estimate, the whole gap is a misstatement
+text: A line of amounts. Polar records $150,000. The auditor's point estimate is $210,000, so the reserve is $60,000 too low.
+svg h=340
+<path d="M60 170H1500" stroke="var(--text)" stroke-width="3" />
+<path d="M214 115V170" stroke="var(--text)" stroke-width="3" /><circle cx="214" cy="170" r="11" fill="var(--text)" />
+<path d="M831 115V170" stroke="var(--text)" stroke-width="3" /><circle cx="831" cy="170" r="11" fill="var(--text)" />
+<text x="214" y="76" text-anchor="middle" font-weight="500">Polar's reserve</text>
+<text x="831" y="76" text-anchor="middle" font-weight="500">The auditor's estimate</text>
+<text x="214" y="226" text-anchor="middle">$150,000</text>
+<text x="831" y="226" text-anchor="middle">$210,000</text>
+<path d="M214 300H831M214 282V318M831 282V318" stroke="var(--green)" stroke-width="6" />
+<text x="861" y="315" text-anchor="start">$60,000 too low</text>
+[phone]
+svg h=340
+<path d="M10 170H810" stroke="var(--text)" stroke-width="3" />
+<path d="M96 115V170" stroke="var(--text)" stroke-width="3" /><circle cx="96" cy="170" r="11" fill="var(--text)" />
+<path d="M439 115V170" stroke="var(--text)" stroke-width="3" /><circle cx="439" cy="170" r="11" fill="var(--text)" />
+<text x="96" y="76" text-anchor="middle" font-weight="500">Polar</text>
+<text x="439" y="76" text-anchor="middle" font-weight="500">The auditor</text>
+<text x="96" y="226" text-anchor="middle">$150,000</text>
+<text x="439" y="226" text-anchor="middle">$210,000</text>
+<path d="M96 300H439M96 282V318M439 282V318" stroke="var(--green)" stroke-width="6" />
+<text x="469" y="315" text-anchor="start">$60,000 too low</text>
+```
 
 </MultipleChoice>
 
@@ -498,6 +608,15 @@ Planning its Year 2 audit of Bear Co., the auditor compares Bear's December 31, 
 
 As part of risk assessment, the auditor performs a retrospective review, comparing prior-year estimates with how they actually turned out. The point is not to second-guess judgments made with the information available at the time, but to learn how reliable management's process is and to spot a pattern of bias. Here the reserve fell short by \$60,000, which the auditor weighs, together with the results for other years and other estimates, in assessing the risk in Bear's current warranty reserve.
 
+```drawing
+id: FIG-AUD-01166
+# The reserve covered all but $60,000 of the claims
+text: A bar. Claims later paid: $460,000: $400,000 (reserved at December 31, Year 1) and $60,000 (short).
+stack max=460000 Claims later paid: $460,000
+- gray 400000 $400,000 ;; Reserved at December 31, Year 1
+- green 60000 $60,000 ;; Short
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00771">
@@ -522,6 +641,47 @@ Each of Grizzly's amounts lies near or beyond the end of the auditor's range tha
   > This adds each estimate's distance from the midpoint of its range. Amounts within a range are not misstated, and the warranty reserve is misstated only to the nearest end.
 
 When management's amount falls outside the auditor's range, the misstatement is at least the difference to the nearest end of the range. Only the warranty reserve is outside its range, so the auditor records \$320,000 - \$300,000 = \$20,000 as a judgmental misstatement. The obsolescence reserve and the allowance are within their ranges and are not misstated on their own. All three lean toward higher income, though, an indicator of possible management bias, so the auditor also considers whether their combined effect causes the statements as a whole to be materially misstated.
+
+```drawing
+id: FIG-AUD-01167
+# One estimate is out of range, and all three lean low
+text: Three ranges with Grizzly's amount on each. The warranty reserve is $20,000 below its range. The obsolescence reserve and the allowance are inside their ranges, each close to the low end.
+svg h=410
+<text x="0" y="76" text-anchor="start" font-weight="500">Warranty reserve</text>
+<path d="M470 90H1290" stroke="var(--text)" stroke-width="3" />
+<path d="M1072 62H1273" stroke="var(--tint)" stroke-width="54" /><path d="M1072 35V90M1273 35V90" stroke="var(--green)" stroke-width="3" />
+<path d="M1006 35V90" stroke="var(--text)" stroke-width="3" /><circle cx="1006" cy="90" r="11" fill="var(--text)" />
+<text x="1330" y="76" text-anchor="start">$20,000 below</text>
+<text x="0" y="226" text-anchor="start" font-weight="500">Obsolescence reserve</text>
+<path d="M470 240H1290" stroke="var(--text)" stroke-width="3" />
+<path d="M487 212H621" stroke="var(--tint)" stroke-width="54" /><path d="M487 185V240M621 185V240" stroke="var(--green)" stroke-width="3" />
+<path d="M503 185V240" stroke="var(--text)" stroke-width="3" /><circle cx="503" cy="240" r="11" fill="var(--text)" />
+<text x="1330" y="226" text-anchor="start" class="ax">Inside</text>
+<text x="0" y="376" text-anchor="start" font-weight="500">Allowance</text>
+<path d="M470 390H1290" stroke="var(--text)" stroke-width="3" />
+<path d="M688 362H888" stroke="var(--tint)" stroke-width="54" /><path d="M688 335V390M888 335V390" stroke="var(--green)" stroke-width="3" />
+<path d="M704 335V390" stroke="var(--text)" stroke-width="3" /><circle cx="704" cy="390" r="11" fill="var(--text)" />
+<text x="1330" y="376" text-anchor="start" class="ax">Inside</text>
+small The dot is Grizzly's amount, and the band is the auditor's range.
+[phone]
+svg h=560
+<text x="0" y="50" text-anchor="start" font-weight="500">Warranty reserve</text>
+<text x="780" y="50" text-anchor="end">$20,000 below</text>
+<path d="M20 140H780" stroke="var(--text)" stroke-width="3" />
+<path d="M578 112H764" stroke="var(--tint)" stroke-width="54" /><path d="M578 85V140M764 85V140" stroke="var(--green)" stroke-width="3" />
+<path d="M516 85V140" stroke="var(--text)" stroke-width="3" /><circle cx="516" cy="140" r="11" fill="var(--text)" />
+<text x="0" y="250" text-anchor="start" font-weight="500">Obsolescence reserve</text>
+<text x="780" y="250" text-anchor="end" class="ax">Inside</text>
+<path d="M20 340H780" stroke="var(--text)" stroke-width="3" />
+<path d="M36 312H160" stroke="var(--tint)" stroke-width="54" /><path d="M36 285V340M160 285V340" stroke="var(--green)" stroke-width="3" />
+<path d="M51 285V340" stroke="var(--text)" stroke-width="3" /><circle cx="51" cy="340" r="11" fill="var(--text)" />
+<text x="0" y="450" text-anchor="start" font-weight="500">Allowance</text>
+<text x="780" y="450" text-anchor="end" class="ax">Inside</text>
+<path d="M20 540H780" stroke="var(--text)" stroke-width="3" />
+<path d="M222 512H408" stroke="var(--tint)" stroke-width="54" /><path d="M222 485V540M408 485V540" stroke="var(--green)" stroke-width="3" />
+<path d="M237 485V540" stroke="var(--text)" stroke-width="3" /><circle cx="237" cy="540" r="11" fill="var(--text)" />
+small The dot is Grizzly's amount, and the band is the auditor's range.
+```
 
 </MultipleChoice>
 
@@ -556,5 +716,15 @@ Bear Co. measures an investment at \$4,600,000 with unobservable inputs. The aud
   > Nothing limits the auditor's evidence: it has a supported range and has identified the omission. A disclaimer is for a pervasive inability to obtain evidence.
 
 At the end of the audit, the auditor decides whether each significant estimate and its related disclosures are reasonable or misstated. Bear's \$4,600,000 lies within the auditor's range of \$4,500,000 to \$5,100,000, so the amount is reasonable. When estimation uncertainty is high, though, the framework often requires disclosure of the methods and significant assumptions, and Bear's notes omit them. The omission is a misstatement, which the auditor asks Bear to correct and, if Bear does not, evaluates for its effect on the opinion.
+
+```drawing
+id: FIG-AUD-01168
+# The amount passes, and the note does not
+text: Questions in order. Is $4,600,000 within the auditor's range? ($4,500,000 to $5,100,000). If no: The amount is misstated. Do the notes disclose the technique and assumptions? If no: The disclosure is misstated. At the end: Reasonable.
+fork
+- Is $4,600,000 within the auditor's range? ;; $4,500,000 to $5,100,000 | No > The amount is misstated
+- Do the notes disclose the technique and assumptions? | No > __The disclosure is misstated__
+- (end) Reasonable
+```
 
 </MultipleChoice>

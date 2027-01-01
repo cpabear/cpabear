@@ -27,6 +27,20 @@ Bear Co. keeps a compensating balance with First Bank and has an unused line of 
 
 The AICPA's standard form asks each bank to report the client's deposit balances and direct loans, with each loan's interest rate, due date, and collateral. It does not ask the bank to search its records comprehensively, so arrangements outside those balances can go unreported. The auditor therefore confirms lines of credit, compensating balance arrangements, and guarantees separately, usually with letters addressed to the bank officer responsible for the client's relationship.
 
+```drawing
+id: FIG-AUD-01192
+# What the standard bank form does not ask about
+text: The standard form: Deposit balances; Direct loans. A separate letter: Compensating balances; Lines of credit; Guarantees.
+buckets h=200
+- ![checklist] The standard form
+  - Deposit balances
+  - Direct loans
+- ![letter] A separate letter
+  - __Compensating balances__
+  - __Lines of credit__
+  - Guarantees
+```
+
 </MultipleChoice>
 
 ## Testing the Bank Reconciliation {/* #testing-the-bank-reconciliation */}
@@ -47,6 +61,16 @@ The auditor traces the reconciling items on Panda Industries' December 31, Year 
   > A deposit made at year-end should reach the bank within a day or two. One that takes more than a week deserves a question: the receipts may have been recorded in December though they arrived in January, which overstates year-end cash.
 
 The auditor tests the reconciliation by tracing outstanding checks to checks that cleared after year-end and deposits in transit to deposits the bank recorded shortly after year-end, using the cutoff bank statement, which comes directly from the bank so the client cannot alter it. Checks that clear within a week or so and deposits the bank credits within a day or two are normal. The \$12,000 deposit took nine days to reach the bank, so the auditor asks why: it may have been recorded before the cash arrived. Size does not set it apart, since the \$126,000 deposit is far larger and arrived on time.
+
+```drawing
+id: FIG-AUD-01193
+# A deposit should not take nine days to reach the bank
+text: Columns. $126,000 deposit: 2. $12,000 deposit: 9. Days from December 31 until the bank credited each deposit.
+columns h=340
+- gray $126,000 deposit | 2
+- green $12,000 deposit | 9
+small Days from December 31 until the bank credited each deposit.
+```
 
 </MultipleChoice>
 
@@ -69,6 +93,15 @@ Grizzly Inc.'s bank statement shows deposits of \$512,000 in December, Year 1, a
 
 In a proof of cash, deposits per bank, less deposits in transit at the beginning of the month, plus deposits in transit at the end, should equal receipts per books: \$512,000 - \$40,000 + \$22,000 = \$494,000. Grizzly's journal shows \$515,000, so \$21,000 of receipts recorded in December were neither deposited in December nor in transit at year-end. The auditor investigates the difference, which could be an error in the books or receipts that were recorded and then taken.
 
+```drawing
+id: FIG-AUD-01194
+# The bank's records fall $21,000 short of the journal
+text: A bar. December receipts in the journal: $515,000: $494,000 (in the bank's deposits, or in transit) and $21,000 (not found).
+stack max=515000 December receipts in the journal: $515,000
+- gray 494000 $494,000 ;; In the bank's deposits, or in transit
+- (hatch) 21000 $21,000 ;; Not found
+```
+
 </MultipleChoice>
 
 ## Lapping {/* #lapping */}
@@ -89,6 +122,16 @@ Panda Industries' auditor suspects that an employee who opens the mail, prepares
   > A customer that does not reply calls for alternative procedures, such as examining cash received after year-end. Silence alone is not a sign of lapping.
 
 Lapping covers the theft of one customer's payment with later payments from other customers, so at any date the most recently diverted payments have not been credited to the customers who made them. Those customers believe they owe less than Panda's records show, and a reply reporting a lower balance because of a payment made two weeks before year-end points to a diverted payment. A payment mailed at year-end and still in transit would be a normal timing difference, which is why the date matters. The auditor follows up by comparing the details of deposit slips with the postings to customer accounts.
+
+```drawing
+id: FIG-AUD-01195
+# Two weeks is too long for a payment to go unposted
+text: A timeline. December 15: The customer pays $4,200. December 31: Panda still shows it as owed. A period: Where did the payment go?
+timeline 9..31 pad=40
+- 15 w=420 __December 15__ ;; The customer pays $4,200
+- 31 w=420 December 31 ;; Panda still shows it as owed
+- span green 15..31 Where did the payment go?
+```
 
 </MultipleChoice>
 
@@ -140,6 +183,23 @@ At December 31, Year 1, Grizzly Inc. reports current assets of \$750,000 and cur
 
 Recording checks in December but holding them until January understates both cash and accounts payable by the same amount. Working capital, current assets less current liabilities, is \$250,000 either way. The current ratio is not: because it is above 1 to 1, reducing both parts by \$50,000 raises it, from a true \$800,000 ÷ \$550,000, or about 1.45 to 1, to the reported \$750,000 ÷ \$500,000 = 1.50 to 1. The correction restores \$50,000 to both cash and accounts payable. Net income is not affected, since no expense is involved.
 
+```drawing
+id: FIG-AUD-01196
+# The difference holds still while the ratio moves
+text: A table. Current assets, As it should be: $800,000; As reported: $750,000. Current liabilities, As it should be: $550,000; As reported: $500,000. Working capital, As it should be: $250,000; As reported: $250,000. Current ratio, As it should be: 1.45; As reported: 1.50.
+table | As it should be | As reported
+- Current assets | $800,000 | $750,000
+- Current liabilities | $550,000 | $500,000
+- Working capital | $250,000 | $250,000
+- Current ratio | 1.45 | __1.50__
+[phone]
+table | Correct | Reported
+- Assets | $800,000 | $750,000
+- Liabilities | $550,000 | $500,000
+- Working capital | $250,000 | $250,000
+- Ratio | 1.45 | __1.50__
+```
+
 </MultipleChoice>
 
 ## Existence, Rights, and Classification {/* #existence-rights-and-classification */}
@@ -181,6 +241,16 @@ Kodiak Corp. uses the equity method for its 35% investment in Polar Inc. Kodiak'
   > A representation from the investor's own management is internal evidence and cannot replace evidence about the investee's earnings.
 
 For an equity method investment, the evidence for the investor's share of earnings comes from the investee's financial statements. When those statements are audited, the auditor reads them and the auditor's report and decides whether they are satisfactory for this purpose. When they are unaudited, as Polar's are, the auditor (or another auditor) performs procedures on the investee's financial information. For nonissuers, AU-C 600 as revised by SAS 149 sets out these requirements, treating the investee as a component of the group.
+
+```drawing
+id: FIG-AUD-01197
+# Where the evidence for Polar's earnings comes from
+text: Questions in order. Are Polar's statements audited? If no: Test its information. Is the report satisfactory? If no: Test its information. At the end: Use the statements and the report.
+fork
+- Are Polar's statements audited? | No > __Test its information__
+- Is the report satisfactory? | No > Test its information
+- (end) Use the statements and the report
+```
 
 </MultipleChoice>
 
@@ -244,5 +314,15 @@ Kodiak Corp. does not intend to sell its available-for-sale bond and will not ne
   > This measures the shortfall from the \$850,000 face amount rather than the \$800,000 amortized cost, and it also ignores the limit set by fair value.
 
 Because Kodiak does not intend to sell the bond and will not need to, only the credit loss goes to earnings. The credit loss is the amount by which amortized cost exceeds the present value of the expected cash flows, \$800,000 - \$710,000 = \$90,000, but it can never be more than the amount by which amortized cost exceeds fair value, \$800,000 - \$740,000 = \$60,000. So Kodiak recognizes a \$60,000 credit loss through an allowance. That is the whole decline to fair value, so nothing goes to other comprehensive income. The face amount is not used.
+
+```drawing
+id: FIG-AUD-01198
+# The fall to fair value caps the credit loss
+text: Bars to compare. Amortized cost down to the cash flows' present value: $90,000. Amortized cost down to fair value: $60,000 (the most that can be a credit loss).
+stack max=90000 Amortized cost down to the cash flows' present value
+- gray 90000 $90,000
+stack max=90000 Amortized cost down to fair value
+- green 60000 $60,000 ;; __The most that can be a credit loss__
+```
 
 </MultipleChoice>

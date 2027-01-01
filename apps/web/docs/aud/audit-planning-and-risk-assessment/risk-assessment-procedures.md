@@ -112,6 +112,17 @@ In planning the audit of Panda Industries, the auditor wants to learn about pend
 
 Management's answers are not independent of the statements it prepares, so the auditor also inquires of others within the entity who may have information that helps identify risks. Each group knows different things: internal audit about its control work and findings, sales and marketing staff about strategies, sales trends, and customer arrangements, IT personnel about system changes and failures, and in-house legal counsel about litigation, compliance with laws and regulations, joint ventures and other arrangements, and the meaning of contract terms.
 
+```drawing
+id: FIG-AUD-01128
+# Each group at Panda can answer for something else
+text: Internal audit: Controls and its findings. Sales staff: Trends and customer terms. IT staff: System changes and failures. Legal counsel: Lawsuits and contracts.
+cards h=210
+- ![audit] Internal audit ;; Controls and its findings
+- ![salesperson] Sales staff ;; Trends and customer terms
+- ![servers] IT staff ;; System changes and failures
+- ![lawyer] Legal counsel ;; __Lawsuits and contracts__
+```
+
 </MultipleChoice>
 
 ---
@@ -162,6 +173,25 @@ In auditing Bear Co.'s inventory, the auditor wants to hold audit risk to 5%. It
   > The risk of material misstatement is 50% × 40% = 20%, and detection risk is 5% ÷ 20% = 25%.
 
 Audit risk equals the risk of material misstatement times detection risk, and the risk of material misstatement equals inherent risk times control risk. Solving for detection risk gives 5% ÷ (50% × 40%) = 5% ÷ 20% = 25%. The auditor then sets the nature, timing, and extent of substantive procedures to achieve that detection risk. Higher assessed risks would leave a lower acceptable detection risk and call for more persuasive evidence. The balance and performance materiality do not enter the calculation.
+
+```drawing
+id: FIG-AUD-01129
+# A quarter of what reaches the auditor may slip past
+text: A running total: Inherent risk, 50%; stopped by the controls, minus 30%; caught by the auditor, minus 15%; audit risk, 5%. The controls leave 20%. Of that, 5% may slip past, and 5 is a quarter of 20.
+bridge h=360 %
+- (start) Inherent // risk | 50
+- Stopped by // the controls | -30
+- Caught by // the auditor | -15
+- (total) Audit // risk | 5
+small The controls leave 20%. Of that, 5% may slip past, and 5 is a quarter of 20.
+[phone]
+table | Amount
+- Inherent risk | 50%
+- Stopped by the controls | (30%)
+- Caught by the auditor | (15%)
+- (total) Audit risk | 5%
+small The controls leave 20%. Of that, 5% may slip past, and 5 is a quarter of 20.
+```
 
 </MultipleChoice>
 
@@ -248,6 +278,19 @@ A single Grizzly Inc. sales contract is worth several times materiality. The aud
   > This lets the controls pull the assessment down. Inherent risk is assessed before considering any related controls, and AICPA auditing standards require control risk to be assessed separately.
 
 AICPA auditing standards have the auditor assess inherent risk on a spectrum, from lower to higher, by considering the likelihood of a misstatement and its potential magnitude together. A risk that is both quite likely and potentially large sits near the top, but so can one that is fairly unlikely and would be very large if it occurred, as with a single contract worth several times materiality. Inherent risk is assessed before considering controls; control risk is a separate assessment.
+
+```drawing
+id: FIG-AUD-01130
+# A very large misstatement need not be likely to rank high
+text: A table. Very large, Fairly unlikely: May be near the top; Quite likely: Near the top. Small, Fairly unlikely: Lower; Quite likely: In between.
+table If it happened, it would be | Fairly unlikely | Quite likely
+- Very large | __May be near the top__ | Near the top
+- Small | Lower | In between
+[phone]
+table Size | Unlikely | Likely
+- Very large | __Near the top__ | Near the top
+- Small | Lower | In between
+```
 
 </MultipleChoice>
 
@@ -427,6 +470,16 @@ The auditor of Bear Co., a nonissuer, has identified the following four risks of
 
 A significant risk is an identified risk of material misstatement whose assessed inherent risk is close to the upper end of the spectrum, or one that another standard says must be treated as significant. Fraud risks, including the risk of management override of controls, are always significant, as are significant related party transactions outside the normal course of business. Significant risks carry extra requirements, such as evaluating the design and implementation of the related controls and performing substantive procedures that respond specifically to each one.
 
+```drawing
+id: FIG-AUD-01131
+# Two ways for a risk to be significant
+text: Significant risks: Inherent risk near the upper end: Judged for each risk; Always, wherever it falls: Override of controls, and every other fraud risk.
+tree
+- Significant risks
+  - Inherent risk near the upper end ;; Judged for each risk
+  - Always, wherever it falls ;; __Override of controls__, and every other fraud risk
+```
+
 </MultipleChoice>
 
 ---
@@ -510,6 +563,17 @@ Last year, the auditor of Bear Co. confirmed a small sample of receivables at Oc
 
 Detection risk moves opposite to the assessed risk of material misstatement. When the assessed risk rises, the auditor lowers detection risk by changing the nature (more reliable procedures, such as confirmations and tests of details), the timing (at or near year-end rather than an interim date), and the extent (larger samples) of substantive procedures. The December bonus gives an incentive to record fictitious sales, and the lapsed billing control gives the opportunity, so the confirmation work should move to year-end and expand.
 
+```drawing
+id: FIG-AUD-01132
+# More risk calls for more work, and closer to year-end
+text: A table. Risk for existence, Last year: Lower; This year: High. Detection risk allowed, Last year: Higher; This year: Lower. Date confirmed, Last year: October 31; This year: December 31. Accounts confirmed, Last year: A small sample; This year: More.
+table Receivables | Last year | This year
+- Risk for existence | Lower | High
+- Detection risk allowed | Higher | Lower
+- Date confirmed | October 31 | __December 31__
+- Accounts confirmed | A small sample | __More__
+```
+
 </MultipleChoice>
 
 ### Revising the Risk Assessment {/* #revising-the-risk-assessment */}
@@ -557,6 +621,18 @@ An auditor sets audit risk for Panda Industries' inventory at 4%, inherent risk 
   > This is the planned detection risk, 4% ÷ (50% × 40%). The failed tests of controls require the assessment, and the detection risk that follows from it, to be revised.
 
 The planned detection risk was 4% ÷ (50% × 40%) = 20%. When tests of controls show that the controls did not operate effectively, the auditor revises the risk assessment and the planned procedures. With control risk at the maximum (100%), the risk of material misstatement equals inherent risk, 50%, and the acceptable detection risk falls to 4% ÷ 50% = 8%. The auditor responds with more persuasive substantive procedures, such as more extensive test counts at year-end.
+
+```drawing
+id: FIG-AUD-01133
+# The same 4% is a far smaller share of a bigger risk
+text: Bars to compare. As planned: a 20% risk, of which a fifth may slip by: 4% and 16% (must be caught). With failed controls: a 50% risk, of which 8% may slip by: 4% and 46% (must be caught).
+stack max=50 As planned: a 20% risk, of which a fifth may slip by
+- green 4 4%
+- gray 16 16% ;; Must be caught
+stack max=50 With failed controls: a 50% risk, of which __8%__ may slip by
+- green 4 4%
+- gray 46 46% ;; Must be caught
+```
 
 </MultipleChoice>
 
@@ -611,6 +687,16 @@ The auditor of Bear Co., a nonissuer, assesses an identified risk of material mi
 
 Two rules combine here. An assertion with an identified risk of material misstatement is a relevant assertion, and an account with at least one relevant assertion is significant. Whatever the assessed risk, the auditor must perform substantive procedures for each relevant assertion of each significant class of transactions, account balance, and disclosure. The existence of receivables is a relevant assertion, so the low assessed risk can make the procedures less extensive but cannot remove them. Prepaid insurance is material but has no relevant assertion. The auditor evaluated that conclusion again, as the stand-back requires, and it held, so the requirement does not reach it. The auditor may still choose to do some work on it.
 
+```drawing
+id: FIG-AUD-01134
+# A risk makes the account significant, not its size
+text: A table. Material?, Receivables: Yes; Prepaid insurance: Yes. Assertion with an identified risk?, Receivables: Existence, though low; Prepaid insurance: None. Substantive procedures required?, Receivables: Yes; Prepaid insurance: No.
+table | Receivables | Prepaid insurance
+- Material? | Yes | Yes
+- Assertion with an identified risk? | Existence, though low | None
+- Substantive procedures required? | __Yes__ | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00252">
@@ -627,6 +713,25 @@ Which of the following statements about the components of the audit risk model i
   > Inherent risk and control risk belong to the entity, so the auditor can only assess them. Detection risk is the one component the auditor controls, through the nature, timing, and extent of its procedures.
 
 Audit risk equals the risk of material misstatement times detection risk. The risk of material misstatement, made up of inherent risk and control risk, is the entity's risk that the statements are misstated before the audit; the auditor assesses it but does not control it. The auditor sets detection risk by choosing the nature, timing, and extent of its procedures, and detection risk can be lowered but never eliminated.
+
+```drawing
+id: FIG-AUD-01135
+# Two risks to assess, and one to set
+text: Audit risk: Material misstatement: The entity's risk, which the auditor only assesses; Inherent risk; Control risk; Detection risk: Set by the auditor's own procedures.
+tree
+- Audit risk
+  - Material misstatement ;; The entity's risk, which the auditor only assesses
+    - Inherent risk
+    - Control risk
+  - Detection risk ;; __Set by the auditor's own procedures__
+[phone]
+buckets
+- Risks that the auditor assesses
+  - Inherent risk
+  - Control risk
+- The risk that the auditor sets
+  - __Detection risk__
+```
 
 </MultipleChoice>
 
@@ -662,6 +767,22 @@ The auditor of Polar Inc. sees a reasonable possibility of a material misstateme
 
 A risk of material misstatement is identified when there is a reasonable possibility that a misstatement will occur and, if it does, a reasonable possibility that it will be material. An assertion with an identified risk is a relevant assertion, and an account with at least one relevant assertion is significant. The patents' valuation meets the test; their existence and Polar's rights to them do not. Significant risks are a narrower group: identified risks whose inherent risk is close to the upper end of the spectrum.
 
+```drawing
+id: FIG-AUD-01136
+# One assertion at risk is enough
+text: Patents: a significant account: Valuation: Reasonable possibility: relevant; Existence: Remote: not relevant; Rights: Remote: not relevant.
+tree
+- Patents: a significant account
+  - Valuation ;; __Reasonable possibility: relevant__
+  - Existence ;; Remote: not relevant
+  - Rights ;; Remote: not relevant
+[phone]
+table Patents | Risk | Relevant?
+- Valuation | Reasonably possible | __Yes__
+- Existence | Remote | No
+- Rights | Remote | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00255">
@@ -678,5 +799,14 @@ Grizzly Inc. is an issuer. Its auditor has identified a fraud risk that sales re
   > That is the AICPA rule for a nonissuer, which requires tests of details when the response to a significant risk is substantive procedures only. The PCAOB requires them for every significant risk.
 
 Fraud risks are always significant risks. For a significant risk, the auditor evaluates the design and implementation of the related controls, performs substantive procedures that respond specifically to the risk, and tests in the current period any controls it relies on. Under AICPA standards, tests of details are required when the response is substantive procedures only. In an issuer audit, PCAOB standards go further and require tests of details for every significant risk, so vouching late-year sales to shipping records is required here even though the controls work.
+
+```drawing
+id: FIG-AUD-01137
+# For an issuer, good controls do not replace tests of details
+text: A table. Substantive procedures only, Nonissuer: Yes; Issuer: Yes. Also relies on tested controls, Nonissuer: Not always; Issuer: Yes, always.
+table Tests of details required? | Nonissuer | Issuer
+- Substantive procedures only | Yes | Yes
+- Also relies on tested controls | Not always | __Yes, always__
+```
 
 </MultipleChoice>

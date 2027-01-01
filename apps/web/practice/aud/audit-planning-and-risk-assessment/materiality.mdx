@@ -27,6 +27,17 @@ An auditor set overall materiality for Panda Industries at \$100,000, performanc
 
 Misstatements, including omissions, are material if there is a substantial likelihood that, individually or in the aggregate, they would influence the judgment of a reasonable user. None of Panda's misstatements is material on its own, and none has qualitative significance, but all three overstate pretax income: \$45,000 + \$35,000 + \$30,000 = \$110,000. That total exceeds overall materiality of \$100,000, so the uncorrected misstatements are material in the aggregate. Performance materiality and the clearly trivial amount do not decide the question: the first is for planning and performing procedures, and the second only sets aside misstatements too small to accumulate.
 
+```drawing
+id: FIG-AUD-01175
+# Three that are small alone, and material together
+text: A bar. In all: $110,000: $45,000, $35,000, $30,000 and Materiality: $100,000.
+stack max=150000 In all: $110,000
+- gray 45000 $45,000
+- gray 35000 $35,000
+- green 30000 $30,000
+- (mark) 100000 Materiality: $100,000
+```
+
 </MultipleChoice>
 
 ## Qualitative Materiality {/* #qualitative-materiality */}
@@ -47,6 +58,19 @@ Polar Inc.'s shareholders and lenders closely follow its eight-year trend of ris
   > Auditors presume a risk of fraud in revenue recognition, but no rule presumes every revenue misstatement material. This one is material because of the trend it hides.
 
 A small misstatement can be material because of what it does, and hiding a change in earnings or another trend is one of the classic examples. Polar's draft pretax income of \$4,030,000 shows a ninth straight year of growth. Correcting the \$50,000 overstatement gives \$4,030,000 - \$50,000 = \$3,980,000, which is \$20,000 below Year 1's \$4,000,000. Because the misstatement hides a decline in a trend Polar's users follow closely, it is qualitatively material, though it is only one-fourth of overall materiality.
+
+```drawing
+id: FIG-AUD-01176
+# Corrected, the ninth year of growth is a decline
+text: A chart of pretax income. From $4,000,000 in Year 1, the draft for Year 2 goes up to $4,030,000. The corrected amount goes down to $3,980,000.
+chart h=420 x=0..1 y=3960000..4040000:20000 $ xt="0 Year 1, 1 Year 2"
+- line gray 0,4000000 1,4030000 ;; Draft: $4,030,000
+- line green 0,4000000 1,3980000 ;; Corrected: $3,980,000
+[phone]
+chart h=420 x=0..1 y=3960000..4040000:40000 $ xt="0 Year 1, 1 Year 2"
+- line gray 0,4000000 1,4030000 ;; Draft
+- line green 0,4000000 1,3980000 ;; Corrected
+```
 
 </MultipleChoice>
 
@@ -78,6 +102,17 @@ The auditor's firm guidelines call for 5% of pretax income, 0.5% of total revenu
 
 The auditor chooses the benchmark and percentage with the primary users in mind. A bank is an asset-based entity, and Bruin's users focus on the loans and securities it holds, so total assets is the benchmark: 0.5% × \$240,000,000 = \$1,200,000. The other amounts come from benchmarks suited to other entities: pretax income for profit-oriented entities with stable earnings, total revenue for those with volatile or near-zero earnings, and total equity where users focus on net assets. The standards prescribe no benchmark or percentage; firm guidelines and professional judgment do.
 
+```drawing
+id: FIG-AUD-01177
+# The benchmark follows what the users look at
+text: A table. Steady profits, Users watch: Earnings; Benchmark: Pretax income. Near break-even, Users watch: Sales; Benchmark: Total revenue. Not-for-profit, Users watch: Program spending; Benchmark: Total expenses. Bank, Users watch: Loans and securities; Benchmark: Total assets.
+table Entity | Users watch | Benchmark
+- Steady profits | Earnings | Pretax income
+- Near break-even | Sales | Total revenue
+- Not-for-profit | Program spending | Total expenses
+- Bank | Loans and securities | __Total assets__
+```
+
 </MultipleChoice>
 
 ## Materiality for Particular Items {/* #materiality-for-particular-items */}
@@ -99,6 +134,25 @@ Investors closely follow the research and development costs of Polar Inc., an is
 
 Users sometimes care about particular amounts or disclosures at a level below overall materiality, such as a key disclosure for the entity's industry. PCAOB AS 2105, like AU-C 320, then requires the auditor to set a separate, lower materiality level for that account or disclosure. Polar's \$150,000 misstatement is only 7.5% of overall materiality (\$150,000 ÷ \$2,000,000) and does not change net income, but it exceeds the \$100,000 level set for the research and development disclosure, so it is material to that disclosure.
 
+```drawing
+id: FIG-AUD-01178
+# Far under one level, and over the other
+text: Bars to compare. Overall: $150,000 and Level: $2,000,000. Research costs: $150,000 and Level: $100,000.
+stack max=2400000 Overall
+- gray 150000 $150,000
+- (mark) 2000000 Level: $2,000,000
+stack max=200000 Research costs
+- green 150000 $150,000
+- (mark) 100000 Level: $100,000
+[phone]
+stack max=2500000 Overall
+- gray 150000 $150,000
+- (mark) 2000000 Level: $2,000,000
+stack max=200000 Research
+- green 150000 $150,000
+- (mark) 100000 Level: $100,000
+```
+
 </MultipleChoice>
 
 ## Normalized and Annualized Benchmarks {/* #normalized-and-annualized-benchmarks */}
@@ -119,6 +173,28 @@ Kodiak Corp.'s pretax income was \$3,600,000 in Year 1, \$4,000,000 in Year 2, a
   > This applies 5% to Year 3 alone (\$4,400,000). The auditor chose an average of recent years, which smooths out the swings from one year to the next.
 
 When an unusual event makes the current year's earnings exceptionally high or low, the auditor may conclude that a normalized figure, such as an average of recent years, better reflects what users focus on. Kodiak's estimated Year 4 pretax income of \$400,000 reflects a one-time loss, so the auditor averages the years before it: (\$3,600,000 + \$4,000,000 + \$4,400,000) ÷ 3 = \$4,000,000, and 5% × \$4,000,000 = \$200,000.
+
+```drawing
+id: FIG-AUD-01179
+# One unusual year does not set materiality
+text: Columns. Year 1: $3,600,000. Year 2: $4,000,000. Year 3: $4,400,000. Year 4, estimated: $400,000. The three normal years average $4,000,000, and 5% of that is $200,000.
+columns h=340 $
+- green Year 1 | 3600000
+- green Year 2 | 4000000
+- green Year 3 | 4400000
+- gray Year 4, // estimated | 400000
+small The three normal years average $4,000,000, and 5% of that is $200,000.
+[phone]
+stack max=4400000 Year 1
+- green 3600000 $3,600,000
+stack max=4400000 Year 2
+- green 4000000 $4,000,000
+stack max=4400000 Year 3
+- green 4400000 $4,400,000
+stack max=4400000 Year 4, after the one-time loss
+- gray 400000 $400,000
+small The first three average $4,000,000, and 5% of that is $200,000.
+```
 
 </MultipleChoice>
 
@@ -161,6 +237,18 @@ The auditor of Cub Entertainment, a nonissuer, set overall materiality at \$300,
   > Tolerable misstatement is the most misstatement the auditor can accept in the population and still conclude that it is fairly stated, and the \$165,000 projection exceeds the \$150,000 limit.
 
 Tolerable misstatement is the application of performance materiality to a particular sampling procedure: the amount of misstatement in a population that the auditor can accept and still conclude that the population is fairly stated. It may equal performance materiality or be set lower, as here. The projected misstatement of \$165,000 exceeds tolerable misstatement of \$150,000, so the auditor concludes that inventory may be materially misstated and performs more work. Overall materiality, performance materiality, and the clearly trivial amount are not the yardsticks for a sample's result.
+
+```drawing
+id: FIG-AUD-01180
+# The sample's result is over the one limit set for it
+text: A timeline. $12,000: Clearly trivial. $150,000: Tolerable misstatement. $165,000: Projected misstatement. $210,000: Performance materiality. $300,000: Overall materiality.
+timeline 0..300 pad=40
+- 12 w=260 $12,000 ;; Clearly trivial
+- 150 w=300 __$150,000__ ;; Tolerable misstatement
+- 165 ^ w=300 $165,000 ;; Projected misstatement
+- 210 w=260 $210,000 ;; Performance materiality
+- 300 w=260 $300,000 ;; Overall materiality
+```
 
 </MultipleChoice>
 
