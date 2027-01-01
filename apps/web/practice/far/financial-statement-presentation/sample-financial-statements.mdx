@@ -39,6 +39,20 @@ Grizzly holds the available-for-sale securities as a long-term investment and do
 
 Current assets are cash and the assets expected to be turned into cash or used up within a year: cash of \$210,000, accounts receivable net of the allowance of \$322,000 (\$340,000 - \$18,000), inventories of \$460,000, and prepaid expenses of \$25,000, for a total of \$1,017,000. The available-for-sale securities are held as a long-term investment, so they are noncurrent, and the patent is a noncurrent intangible asset. The securities' amortized cost goes in their caption and does not change any total.
 
+```drawing
+id: FIG-FAR-00915
+# Two of the assets will not turn into cash within a year
+text: A table. Cash, Current: $210,000. Receivables, net, Current: 322,000. Inventories, Current: 460,000. Prepaid expenses, Current: 25,000. Securities, Noncurrent: $150,000. Patent, Noncurrent: 90,000. Total, Current: $1,017,000; Noncurrent: $240,000.
+table | Current | Noncurrent
+- Cash | $210,000 |
+- Receivables, net | 322,000 |
+- Inventories | 460,000 |
+- Prepaid expenses | 25,000 |
+- Securities | | $150,000
+- Patent | | 90,000
+- (total) Total | $1,017,000 | $240,000
+```
+
 </MultipleChoice>
 
 ## Income Statements {/* #income-statements */}
@@ -59,6 +73,21 @@ Polar Inc. had 300,000 shares of common stock outstanding on January 1, Year 2, 
   > This divides by the 300,000 shares outstanding at the beginning of the year and ignores both the issue and the purchase.
 
 Basic earnings per share divides net income available to common stockholders by the weighted-average common shares outstanding. The 40,000 new shares were outstanding for 9 months and the 20,000 treasury shares were out for the last 3 months, so the weighted average is 300,000 + 30,000 - 5,000 = 325,000 shares. Dividends on common stock do not reduce the numerator (only preferred dividends do), so basic EPS is \$1,300,000 ÷ 325,000 = \$4.00. With no dilutive securities, diluted EPS is the same.
+
+```drawing
+id: FIG-FAR-00916
+# Each count of shares weighs as much as it lasted
+text: A timeline. January 1. April 1. October 1. December 31. A period: 300,000. A period: 340,000 shares. A period: 320,000. The average is 325,000 shares, and $1,300,000 ÷ 325,000 = $4.00.
+timeline 0..12 pad=130
+- 0 January 1
+- 3 April 1
+- 9 October 1
+- 12 December 31
+- span gray 0..3 300,000
+- span green 3..9 340,000 shares
+- span gray 9..12 320,000
+small The average is 325,000 shares, and $1,300,000 ÷ 325,000 = $4.00.
+```
 
 </MultipleChoice>
 
@@ -81,6 +110,26 @@ Panda Industries' Year 2 net income of \$400,000 includes a \$6,000 gain on the 
 
 Comprehensive income is net income plus other comprehensive income. OCI is the holding loss arising during the year, \$8,000, less the reclassification of the \$6,000 gain now in net income, for a loss of \$14,000 before tax, or \$10,500 after the 25% tax. Without the reclassification, the gain would be counted twice in comprehensive income. Comprehensive income is \$400,000 - \$10,500 = \$389,500. The \$20,000 beginning balance of accumulated other comprehensive income does not enter the year's comprehensive income.
 
+```drawing
+id: FIG-FAR-00917
+# The gain in net income comes back out of OCI
+text: A running total: Net income, $400,000; new losses, minus $8,000; gain already in net income, minus $6,000; tax at 25%, plus $3,500; comprehensive income, $389,500.
+bridge h=360 min=380000 $
+- (start) Net income | 400000
+- New losses | -8000
+- Gain already // in net income | -6000
+- Tax at 25% | +3500
+- (total) Comprehensive // income | 389500
+small The columns start at $380,000.
+[phone]
+table | Amount
+- Net income | $400,000
+- New losses | (8,000)
+- Gain already in net income | (6,000)
+- Tax at 25% | 3,500
+- (total) Comprehensive income | $389,500
+```
+
 </MultipleChoice>
 
 ## Statements of Changes in Stockholders' Equity {/* #statements-of-changes-in-stockholders-equity */}
@@ -101,6 +150,16 @@ At December 31, Year 1, Kodiak Corp. reported additional paid-in capital of \$60
   > This credits all \$240,000 of the proceeds to additional paid-in capital. The \$16,000 par value of the new shares goes to common stock.
 
 Read the statement of changes in equity across the stock issue's row: the \$240,000 of proceeds splits into \$16,000 at par (8,000 × \$2) in common stock and \$224,000 in additional paid-in capital. The treasury stock purchase appears only in the treasury stock column, at its \$105,000 cost, and net income and dividends appear only in retained earnings. Additional paid-in capital is \$600,000 + \$224,000 = \$824,000.
+
+```drawing
+id: FIG-FAR-00918
+# Only the price above par goes to paid-in capital
+text: A bar. Stock issued: 8,000 shares at $30: $224,000 (additional paid-in capital) and $16,000 (par). $600,000 + $224,000 = $824,000. The treasury shares have an account of their own.
+stack max=240000 Stock issued: 8,000 shares at $30
+- green 224000 $224,000 ;; Additional paid-in capital
+- gray 16000 $16,000 ;; Par
+small $600,000 + $224,000 = $824,000. The treasury shares have an account of their own.
+```
 
 </MultipleChoice>
 
@@ -123,6 +182,27 @@ During Year 2, Polar Inc. issued common stock for \$500,000, bought treasury sto
 
 Financing activities report the cash received from and paid to owners and lenders: +\$500,000 from issuing stock, -\$120,000 for treasury stock, -\$135,000 of dividends paid (\$180,000 declared less the \$45,000 still payable), and -\$150,000 of principal repaid, for a net inflow of \$95,000. Interest paid is an operating cash flow under U.S. GAAP, even though the debt is a financing item. The equipment bought with a note used no cash and appears only in the supplemental disclosures.
 
+```drawing
+id: FIG-FAR-00919
+# What owners and lenders gave, less what they got
+text: A running total: Stock issued, $500,000; treasury stock, minus $120,000; dividends paid, minus $135,000; principal repaid, minus $150,000; financing activities, $95,000. Interest is an operating outflow, and the note for the equipment is not cash.
+bridge h=360 $
+- (start) Stock // issued | 500000
+- Treasury // stock | -120000
+- Dividends // paid | -135000
+- Principal // repaid | -150000
+- (total) Financing // activities | 95000
+small Interest is an operating outflow, and the note for the equipment is not cash.
+[phone]
+table | Amount
+- Stock issued | $500,000
+- Treasury stock | (120,000)
+- Dividends paid | (135,000)
+- Principal repaid | (150,000)
+- (total) Financing activities | $95,000
+small Interest is an operating outflow, and the note for the equipment is not cash.
+```
+
 </MultipleChoice>
 
 ## Selected Notes {/* #selected-notes */}
@@ -143,6 +223,16 @@ Counsel believes that a loss of \$100,000 to \$500,000 on a former customer's la
   > A loss contingency that is reasonably possible but not probable is not accrued, but the notes describe it and give the estimated range of loss.
 
 A loss contingency is accrued only when a loss is probable and can be reasonably estimated. When a loss is reasonably possible, the company accrues nothing but discloses the nature of the contingency and an estimate of the possible loss or range of loss. A remote loss usually needs neither. Panda's lawsuit is reasonably possible, so its balance sheet shows no liability; a note describes the claim and the \$100,000 to \$500,000 range, and the balance sheet can carry a commitments and contingencies caption, with no amount, that points to it.
+
+```drawing
+id: FIG-FAR-00920
+# Reasonably possible falls between the two
+text: Questions in order. Is the loss probable? If yes: Accrue, if it can be estimated. Is it reasonably possible? If no: Usually nothing. At the end: Disclose the claim and the range.
+fork
+- Is the loss probable? | Yes > Accrue, if it can be estimated
+- Is it reasonably possible? | No > Usually nothing
+- (end) Disclose the claim and the range
+```
 
 </MultipleChoice>
 
@@ -165,6 +255,18 @@ Kodiak Corp.'s equipment, at cost, rose from \$1,800,000 to \$2,100,000 during Y
 
 Roll the account forward: beginning cost of \$1,800,000, plus additions, less the \$250,000 cost of the equipment sold, equals the ending \$2,100,000, so additions were \$550,000. Of those, \$150,000 were acquired with a note, a noncash investing and financing activity, which leaves \$400,000 of cash purchases. The depreciation and the accumulated depreciation on the sale belong to the accumulated depreciation account, not to equipment at cost.
 
+```drawing
+id: FIG-FAR-00921
+# Not all of the new equipment was bought for cash
+text: A T account of Equipment, at cost: debit side, Start, $1,800,000; debit side, Bought with a note, $150,000; debit side, Bought for cash, $400,000; credit side, Sold, $250,000; debit side, End, $2,100,000.
+tacct Equipment, at cost
+- left Start | 1,800,000
+- left Bought with a note | 150,000
+- left __Bought for cash__ | 400,000
+- right Sold | 250,000
+- left (total) End | 2,100,000
+```
+
 </MultipleChoice>
 
 ## Apple {/* #apple */}
@@ -185,6 +287,27 @@ Grizzly Inc.'s Year 2 net income was \$2,400,000 after depreciation and amortiza
   > \$2,400,000 + \$350,000 + \$280,000 - \$190,000 - \$120,000 + \$160,000.
 
 Under the indirect method, start with net income of \$2,400,000 and add back the noncash expenses: depreciation and amortization of \$350,000 and share-based compensation of \$280,000. Subtract the increases in receivables (\$190,000) and inventories (\$120,000), and add the increase in accounts payable (\$160,000). Net cash provided by operating activities is \$2,880,000. The \$90,000 paid to taxing authorities for withheld shares and the \$500,000 repurchase are financing outflows, as on Apple's statement.
+
+```drawing
+id: FIG-FAR-00922
+# From net income to cash from operating activities
+text: A running total: Net income, $2,400,000; noncash expenses, plus $630,000; receivables, inventories, minus $310,000; accounts payable, plus $160,000; operating cash, $2,880,000. Both payments for shares are financing.
+bridge h=360 min=2000000 $
+- (start) Net income | 2400000
+- Noncash // expenses | +630000
+- Receivables, // inventories | -310000
+- Accounts // payable | +160000
+- (total) Operating // cash | 2880000
+small The columns start at $2,000,000. Both payments for shares are financing.
+[phone]
+table | Amount
+- Net income | $2,400,000
+- Noncash expenses | 630,000
+- Receivables, inventories | (310,000)
+- Accounts payable | 160,000
+- (total) Operating cash | $2,880,000
+small Both payments for shares are financing.
+```
 
 </MultipleChoice>
 
@@ -207,6 +330,18 @@ Polar Inc. operates warehouse clubs in the United States and abroad, and its for
 
 When a company holds cash in foreign currencies, a change in exchange rates changes the dollar amount of that cash without any receipt or payment. The statement of cash flows reports the effect as a separate item in the reconciliation of beginning and ending cash, after operating, investing, and financing activities, as Costco's statement does with its effect of exchange rate changes on cash and cash equivalents. Without the line, the three activities would not add up to the change in cash on the balance sheet.
 
+```drawing
+id: FIG-FAR-00923
+# The dollar amount fell, and no cash moved
+text: A table. Operating activities: Yes. Investing activities: Yes. Financing activities: Yes. Effect of exchange rates: No: ($25,000). Change in cash: All four lines.
+table Line of the statement | Did cash move?
+- Operating activities | Yes
+- Investing activities | Yes
+- Financing activities | Yes
+- Effect of exchange rates | __No: ($25,000)__
+- (total) Change in cash | All four lines
+```
+
 </MultipleChoice>
 
 ## How Industries Differ {/* #how-industries-differ */}
@@ -227,5 +362,24 @@ Kodiak Bank, a commercial bank, had an allowance for loan losses of \$2,400,000 
   > Before the provision the allowance was \$2,400,000 - \$900,000 + \$100,000 = \$1,600,000, and \$1,000,000 brings it to the \$2,600,000 of expected losses.
 
 The provision for credit losses is the expense that brings the allowance to the credit losses the bank expects over the lives of its loans. Roll the allowance forward: \$2,400,000 at the beginning, less \$900,000 written off, plus \$100,000 recovered, leaves \$1,600,000. The ending allowance must be \$2,600,000, so the provision is \$1,000,000. The \$160,000,000 of loans is reported net of the \$2,600,000 allowance on the balance sheet.
+
+```drawing
+id: FIG-FAR-00924
+# The provision fills the gap up to what the bank expects
+text: A running total: January 1, $2,400,000; written off, minus $900,000; recovered, plus $100,000; provision, plus $1,000,000; December 31, $2,600,000.
+bridge h=360 $
+- (start) January 1 | 2400000
+- Written off | -900000
+- Recovered | +100000
+- Provision | +1000000
+- (total) December 31 | 2600000
+[phone]
+table | Amount
+- January 1 | $2,400,000
+- Written off | (900,000)
+- Recovered | 100,000
+- Provision | 1,000,000
+- (total) December 31 | $2,600,000
+```
 
 </MultipleChoice>

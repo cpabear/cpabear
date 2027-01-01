@@ -51,6 +51,29 @@ What amount should Kodiak report as total stockholders' equity in its December 3
 
 Stockholders' equity is capital stock plus APIC, retained earnings, and AOCI, less treasury stock: \$100,000 + \$900,000 + \$600,000 - \$40,000 - \$150,000 = \$1,410,000. Dividends payable are a liability, created when the dividend was declared, and the declaration already reduced retained earnings.
 
+```drawing
+id: FIG-FAR-00812
+# Two balances come off, and the dividends payable stay out
+text: A running total: Common stock, $100,000; APIC, plus $900,000; retained earnings, plus $600,000; AOCI, a debit, minus $40,000; treasury stock, minus $150,000; equity, $1,410,000. The $50,000 of dividends payable is a liability.
+bridge h=380 $
+- (start) Common // stock | 100000
+- APIC | +900000
+- Retained // earnings | +600000
+- AOCI, // a debit | -40000
+- Treasury // stock | -150000
+- (total) Equity | 1410000
+small The $50,000 of dividends payable is a liability.
+[phone]
+table | Amount
+- Common stock | $100,000
+- APIC | 900,000
+- Retained earnings | 600,000
+- AOCI, a debit | (40,000)
+- Treasury stock | (150,000)
+- (total) Equity | $1,410,000
+small The $50,000 of dividends payable is a liability.
+```
+
 </MultipleChoice>
 
 ---
@@ -126,6 +149,19 @@ Dr. Cash[a] 540,000
     Cr. APIC (Common)[e] 264,000
 ```
 
+```drawing
+id: FIG-FAR-00813
+# The price splits the way the fair values do
+text: Bars to compare. Fair values: $600,000: $240,000 (preferred, 40%) and $360,000 (common, 60%). The price paid: $540,000: $216,000 (preferred) and $324,000 (common). Common's $324,000, less $60,000 of par, is $264,000.
+stack max=600000 Fair values: $600,000
+- gray 240000 $240,000 ;; Preferred, 40%
+- green 360000 $360,000 ;; Common, 60%
+stack max=600000 The price paid: $540,000
+- gray 216000 $216,000 ;; Preferred
+- green 324000 $324,000 ;; Common
+small Common's $324,000, less $60,000 of par, is $264,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00451">
@@ -151,6 +187,17 @@ Dr. Cash[a] 582,000
 ```
 
 The cash debit is the \$600,000 of proceeds less the \$18,000 of issuance costs paid. The \$7,000 audit fee is an expense of the period.
+
+```drawing
+id: FIG-FAR-00814
+# The costs of selling the shares come out of APIC
+text: A bar. 20,000 shares at $30: $600,000: $100,000 (stated value), $482,000 (APIC) and $18,000 (fees). The $7,000 audit fee is an ordinary expense.
+stack max=600000 20,000 shares at $30: $600,000
+- gray 100000 $100,000 ;; Stated value
+- green 482000 $482,000 ;; APIC
+- (hatch) 18000 $18,000 ;; Fees
+small The $7,000 audit fee is an ordinary expense.
+```
 
 </MultipleChoice>
 
@@ -200,6 +247,22 @@ Stock issued for property is recorded at the fair value of the consideration rec
 Dr. Land[a] 360,000
     Cr. Common Stock[e] 80,000
     Cr. Additional Paid-in Capital[e] 280,000
+```
+
+```drawing
+id: FIG-FAR-00815
+# An active market beats one appraiser
+text: Columns. Seller's old cost: $300,000. One appraisal: $340,000. 8,000 shares at $45: $360,000.
+columns h=360 min=250000 $
+- gray Seller's // old cost | 300000
+- gray One // appraisal | 340000
+- green 8,000 shares // at $45 | 360000
+small The columns start at $250,000.
+[phone]
+table Evidence of value | Amount
+- Seller's old cost | $300,000
+- One appraisal | 340,000
+- 8,000 shares at $45 | __360,000__
 ```
 
 </MultipleChoice>
@@ -252,6 +315,15 @@ Dr. Cash[a] 64,000
 ```
 
 Equity increases by \$50,000 + \$110,000 - \$96,000 = \$64,000. Each later collection increases equity by the cash received.
+
+```drawing
+id: FIG-FAR-00816
+# Equity grows only by the cash that came in
+text: A bar. Subscriptions: $160,000: $64,000 (collected: adds to equity) and $96,000 (still owed: taken off equity).
+stack max=160000 Subscriptions: $160,000
+- green 64000 $64,000 ;; Collected: adds to equity
+- (hatch) 96000 $96,000 ;; Still owed: taken off equity
+```
 
 </MultipleChoice>
 
@@ -309,6 +381,29 @@ How many shares of common stock should Polar report as outstanding at December 3
 
 The February issuance raised the shares issued to 230,000. The May reacquisition put 12,000 shares in treasury, and the August reissuance brought 4,000 of them back out, leaving 8,000 in treasury and 222,000 outstanding before the split. The 2-for-1 split doubles that count to 444,000 shares outstanding. The 1,000,000 authorized shares are only the ceiling on issuance, and the prices paid and received do not affect the count.
 
+```drawing
+id: FIG-FAR-00817
+# The split doubles what is outstanding that day
+text: A running total: January 1, 200,000; issued, plus 30,000; bought back, minus 12,000; reissued, plus 4,000; before the split, 222,000; 2-for-1 split, plus 222,000; year-end, 444,000.
+bridge h=400
+- (start) January 1 | 200000
+- Issued | +30000
+- Bought // back | -12000
+- Reissued | +4000
+- (total) Before // the split | 222000
+- 2-for-1 // split | +222000
+- (total) Year-end | 444000
+[phone]
+table | Amount
+- January 1 | 200,000
+- Issued | 30,000
+- Bought back | (12,000)
+- Reissued | 4,000
+- (total) Before the split | 222,000
+- 2-for-1 split | 222,000
+- (total) Year-end | 444,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00455">
@@ -325,6 +420,16 @@ At December 31, Year 2, Grizzly Inc.'s charter authorizes 400,000 shares of \$5 
   > This uses the 400,000 shares authorized. Authorized shares set the ceiling on issuance, and only issued shares are recorded.
 
 The Common Stock account carries the par value of the shares issued: 150,000 × \$5 = \$750,000. The treasury shares are still issued, so their par stays in common stock, and their \$300,000 cost (10,000 × \$30) is deducted separately, at the end of the equity section. Grizzly also reports that 400,000 shares are authorized, 150,000 issued, and 140,000 outstanding.
+
+```drawing
+id: FIG-FAR-00818
+# Treasury shares are still issued shares
+text: A bar. Issued: 150,000 shares at $5 par, or $750,000: 140,000 (outstanding) and 10,000 (in treasury). The $300,000 paid for the 10,000 shares comes off at the end of equity.
+stack max=150000 Issued: 150,000 shares at $5 par, or $750,000
+- gray 140000 140,000 ;; Outstanding
+- green 10000 10,000 ;; In treasury
+small The $300,000 paid for the 10,000 shares comes off at the end of equity.
+```
 
 </MultipleChoice>
 
@@ -368,6 +473,23 @@ Which of the following should Panda Industries report as a liability in its Dece
 
 Stock is a liability when the issuer is unconditionally obligated to redeem it by transferring assets on a specified or determinable date, or on an event certain to occur. Only the stock Panda must redeem on a fixed date meets that test. Callable and convertible preferred stock remain equity, and undeclared dividends in arrears are disclosed, not accrued.
 
+```drawing
+id: FIG-FAR-00819
+# Only one of them has to be paid in cash
+text: A table. Redeemable on June 30, Year 6: Yes, on a fixed date. Callable at $105: Only if Panda chooses to. Convertible: No, it gives its own shares. Dividends not declared: Only once the board declares.
+table What Panda has issued | Must it pay cash?
+- Redeemable on June 30, Year 6 | __Yes, on a fixed date__
+- Callable at $105 | Only if Panda chooses to
+- Convertible | No, it gives its own shares
+- Dividends not declared | Only once the board declares
+[phone]
+table Panda's stock | Must it pay cash?
+- Redeemable | __Yes, in Year 6__
+- Callable | If it chooses to
+- Convertible | No, it gives shares
+- Dividends | Once declared
+```
+
 </MultipleChoice>
 
 ### Converting Preferred to Common {/* #converting-preferred-to-common */}
@@ -401,6 +523,17 @@ Dr. Preferred Stock[e] 200,000
 Dr. APIC (Preferred)[e] 20,000
     Cr. Common Stock[e] 100,000
     Cr. APIC (Common)[e] 120,000
+```
+
+```drawing
+id: FIG-FAR-00820
+# The common takes over the preferred's book value
+text: Bars to compare. Book value of the preferred: $220,000: $100,000 (par of 10,000 common shares) and $120,000 (APIC on common). The common at its market price: not used: $300,000.
+stack max=300000 Book value of the preferred: $220,000
+- gray 100000 $100,000 ;; Par of 10,000 common shares
+- green 120000 $120,000 ;; APIC on common
+stack max=300000 The common at its market price: not used
+- (hatch) 300000 $300,000
 ```
 
 </MultipleChoice>
@@ -479,6 +612,17 @@ Preferred dividends come first, including arrears on the cumulative class:
 | Common stock (remainder) | | | 85,000 |
 | **Total declared** | | | **\$200,000** |
 
+```drawing
+id: FIG-FAR-00821
+# Only the cumulative stock gets its missed years
+text: A bar. The Year 3 dividend: $200,000: $60,000 (6% stock: Years 1 and 2), $30,000 (6% stock: Year 3), $25,000 (5% stock: Year 3) and $85,000 (common).
+stack max=200000 The Year 3 dividend: $200,000
+- gray 60000 $60,000 ;; 6% stock: // Years 1 and 2
+- gray 30000 $30,000 ;; 6% stock: // Year 3
+- dark 25000 $25,000 ;; 5% stock: // Year 3
+- green 85000 $85,000 ;; Common
+```
+
 </MultipleChoice>
 
 #### Participating Preferred Stock {/* #participating-preferred-stock */}
@@ -538,6 +682,17 @@ The preferred stock's par is \$1,000,000 (20,000 × \$50) and the common stock's
 
 The market price of the common stock plays no part in the allocation.
 
+```drawing
+id: FIG-FAR-00822
+# Preferred is paid first, and then shares in the rest
+text: A bar. The Year 2 dividend: $600,000: $120,000 (preferred: 6% for two years), $180,000 (common: 6% for one year), $75,000 (preferred: 25%) and $225,000 (common: 75% of the rest).
+stack max=600000 The Year 2 dividend: $600,000
+- green 120000 $120,000 ;; Preferred: 6% // for two years
+- gray 180000 $180,000 ;; Common: 6% // for one year
+- green 75000 $75,000 ;; Preferred: // 25%
+- gray 225000 $225,000 ;; Common: 75% // of the rest
+```
+
 </MultipleChoice>
 
 ### Preferred Stock Redeemable at the Holder's Option {/* #preferred-stock-redeemable-at-the-holders-option */}
@@ -570,6 +725,21 @@ Grizzly Inc., an SEC registrant, has outstanding 7% cumulative preferred stock w
   > This is the presentation for a company that is not an SEC registrant, or for stock that only Grizzly can call. Because the holders can force redemption, SEC guidance moves the stock out of permanent equity.
 
 Preferred stock is a liability under U.S. GAAP only when the issuer is unconditionally obligated to redeem it. Grizzly's stock is redeemable at the holders' option, so it is not a liability, but because redemption is outside Grizzly's control, an SEC registrant presents it as temporary equity, between liabilities and stockholders' equity. Its dividends are still dividends, charged to retained earnings. If a holder exercises the right to redeem, Grizzly will reclassify those shares as a liability.
+
+```drawing
+id: FIG-FAR-00823
+# If the holders decide, it sits between debt and equity
+text: A table. A fixed date: A liability. The holders, from Year 6 on: Temporary equity. Only the company: Stockholders' equity.
+table Redemption depends on | An SEC registrant shows
+- A fixed date | A liability
+- The holders, from Year 6 on | __Temporary equity__
+- Only the company | Stockholders' equity
+[phone]
+table Who decides? | It is shown as
+- A fixed date | A liability
+- The holders | __Temporary equity__
+- The company | Regular equity
+```
 
 </MultipleChoice>
 
@@ -664,6 +834,16 @@ Dr. Retained Earnings[e] 4,000
 
 No gain or loss is reported in income on treasury stock transactions, because they are transactions with owners.
 
+```drawing
+id: FIG-FAR-00824
+# APIC stops at zero, and retained earnings takes the rest
+text: A running total: 1,000 sold at $6 over cost, $6,000; 2,000 sold at $5 under cost, minus $10,000; below zero: to retained earnings, $4,000.
+bridge h=360 $
+- (start) 1,000 sold at $6 // over cost | 6000
+- 2,000 sold at $5 // under cost | -10000
+- (total) Below zero: to // retained earnings | -4000
+```
+
 </MultipleChoice>
 
 #### Retirement Below the Original Issue Price {/* #retirement-below-the-original-issue-price */}
@@ -706,6 +886,25 @@ Dr. APIC (Common)[e] 68,000
 ```
 
 APIC is \$340,000 - \$68,000 + \$16,000 = \$288,000. Neither net income nor retained earnings is affected by the retirement.
+
+```drawing
+id: FIG-FAR-00825
+# Retiring cheap shares leaves some of their APIC behind
+text: A running total: January 1, $340,000; APIC on 4,000 shares, minus $68,000; bought back for $4 less, plus $16,000; December 31, $288,000. The shares were sold at $22 and bought back at $18.
+bridge h=360 min=200000 $
+- (start) January 1 | 340000
+- APIC on // 4,000 shares | -68000
+- Bought back // for $4 less | +16000
+- (total) December 31 | 288000
+small The columns start at $200,000. The shares were sold at $22 and bought back at $18.
+[phone]
+table | Amount
+- January 1 | $340,000
+- APIC on 4,000 shares | (68,000)
+- Bought back for $4 less | 16,000
+- (total) December 31 | $288,000
+small The shares were sold at $22 and bought back at $18.
+```
 
 </MultipleChoice>
 
@@ -770,6 +969,16 @@ The reissuance is recorded like a new issuance and does not affect retained earn
 Dr. Cash[a] 30,000
     Cr. Treasury Stock[ce] 5,000
     Cr. APIC (Common)[e] 25,000
+```
+
+```drawing
+id: FIG-FAR-00826
+# The price above $18 a share goes to retained earnings
+text: A bar. Paid for 2,000 shares: $50,000, or $25 a share: $10,000 (par, $5), $26,000 (the APIC on them, $13) and $14,000 (the rest, $7).
+stack max=50000 Paid for 2,000 shares: $50,000, or $25 a share
+- gray 10000 $10,000 ;; Par, $5
+- dark 26000 $26,000 ;; The APIC on them, $13
+- green 14000 $14,000 ;; The rest, $7
 ```
 
 </MultipleChoice>
@@ -839,6 +1048,16 @@ Dr. Retained Earnings[e] 120,000
 
 The stock dividend of 8,000 shares (10% of 80,000) is recorded within equity, so it adds nothing to liabilities.
 
+```drawing
+id: FIG-FAR-00827
+# Bear owes cash only on shares that others hold
+text: A bar. Issued: 90,000 shares: 80,000 (outstanding: $1.50 each, or $120,000) and 10,000 (treasury: none). The stock dividend is paid in shares, so it is not a liability.
+stack max=90000 Issued: 90,000 shares
+- green 80000 80,000 ;; Outstanding: $1.50 each, or $120,000
+- (hatch) 10000 10,000 ;; Treasury: none
+small The stock dividend is paid in shares, so it is not a liability.
+```
+
 </MultipleChoice>
 
 #### Liquidating Dividends {/* #liquidating-dividends */}
@@ -880,6 +1099,15 @@ Dr. Additional Paid-in Capital[e] 110,000
 ```
 
 The \$360,000 of dividends payable is a current liability at December 31, Year 2.
+
+```drawing
+id: FIG-FAR-00828
+# When retained earnings runs out, APIC pays the rest
+text: A bar. 300,000 shares at $1.20: $360,000: $250,000 (all of retained earnings) and $110,000 (APIC).
+stack max=360000 300,000 shares at $1.20: $360,000
+- gray 250000 $250,000 ;; All of retained earnings
+- green 110000 $110,000 ;; APIC
+```
 
 </MultipleChoice>
 
@@ -927,6 +1155,15 @@ Dr. Retained Earnings[e] 200,000
 ```
 
 Retained earnings fall by a net \$140,000, the land's original carrying amount, but the gain and the dividend are reported separately. On January 15, Year 3, Kodiak debits Property Dividends Payable and credits Land for \$200,000.
+
+```drawing
+id: FIG-FAR-00829
+# The land leaves at $200,000, after a $60,000 gain
+text: A bar. The dividend, at fair value: $200,000: $140,000 (what the books said) and $60,000 (gain, in net income).
+stack max=200000 The dividend, at fair value: $200,000
+- gray 140000 $140,000 ;; What the books said
+- green 60000 $60,000 ;; Gain, in net income
+```
 
 </MultipleChoice>
 
@@ -986,6 +1223,17 @@ Dr. Retained Earnings[e] 540,000
     Cr. APIC (Common)[e] 480,000
 ```
 
+```drawing
+id: FIG-FAR-00830
+# The price on the declaration date is the one that counts
+text: A timeline of the stock's price. It is $10 when the shares are issued, $18 when the stock dividend is declared, and $16 after the new shares are distributed. The $18 counts: 30,000 shares at $18 is $540,000.
+timeline 0..10
+- 0 w=300 Issued ;; $10
+- 6 w=300 Declared ;; __$18__
+- 9 w=300 Distributed ;; $16
+small 15% is a small stock dividend: 30,000 shares at $18 is $540,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00468">
@@ -1009,6 +1257,19 @@ Dr. Retained Earnings[e] 180,000
 ```
 
 When the shares are distributed, Cub debits common stock dividend distributable and credits common stock for \$180,000.
+
+```drawing
+id: FIG-FAR-00831
+# At 30%, only the par moves out of retained earnings
+text: A table. Recorded at, Small: under 20% to 25%: Fair value, $40; Large: 30% here: Par, $2. Credited to APIC, Small: under 20% to 25%: Everything above par; Large: 30% here: Nothing.
+table The new shares are | Small: under 20% to 25% | Large: 30% here
+- Recorded at | Fair value, $40 | Par, $2
+- Credited to APIC | Everything above par | __Nothing__
+[phone]
+table | Small | Large
+- Recorded | Fair value | Par
+- APIC | The rest | __Nothing__
+```
 
 </MultipleChoice>
 
@@ -1067,6 +1328,23 @@ Grizzly Inc. has 100,000 shares of \$10 par common stock outstanding, and the st
 
 Total stockholders' equity falls only when the corporation gives up assets or takes on a liability to its owners, or reports a loss. Declaring a cash dividend creates a liability (Dividends Payable) and reduces retained earnings. Stock dividends and splits rearrange equity without changing the total, and reissuing treasury shares increases equity by the cash received, whatever the price.
 
+```drawing
+id: FIG-FAR-00832
+# Only the cash dividend leaves Grizzly owing something
+text: A table. Cash dividend declared: Falls. 15% stock dividend: The same. 2-for-1 split: The same. Treasury shares sold below cost: Rises by the cash.
+table Transaction | Total equity
+- Cash dividend declared | __Falls__
+- 15% stock dividend | The same
+- 2-for-1 split | The same
+- Treasury shares sold below cost | Rises by the cash
+[phone]
+table Transaction | Equity
+- Cash dividend declared | __Falls__
+- 15% stock dividend | The same
+- 2-for-1 split | The same
+- Treasury shares sold | Rises
+```
+
 </MultipleChoice>
 
 ---
@@ -1114,6 +1392,17 @@ Dr. Deferred Tax Liability[l] 10,000
     Cr. Accumulated Depreciation[ca] 40,000
 ```
 
+```drawing
+id: FIG-FAR-00833
+# The fix goes in just before the first year shown
+text: A timeline of Years 1 to 3. The $40,000 error, or $30,000 after tax, was made in Year 1, which the statements do not show. Retained earnings is reduced by $30,000 at January 1, Year 2, where the years shown begin.
+timeline 1..4
+- 1.4 ^ w=420 The error ;; $40,000, or $30,000 after tax
+- 2 w=480 January 1, Year 2 ;; Retained earnings -$30,000
+- span gray 1..2 Year 1: not shown
+- span green 2..4 Years 2 and 3: shown
+```
+
 </MultipleChoice>
 
 ### Appropriations {/* #appropriations */}
@@ -1145,6 +1434,16 @@ Kodiak Corp. reported retained earnings of \$500,000 at December 31, Year 2. In 
 | **Balance, December 31** | **\$605,000** |
 
 Of the \$605,000, \$50,000 is appropriated for the plant expansion and \$555,000 is unappropriated.
+
+```drawing
+id: FIG-FAR-00834
+# Setting earnings aside does not lower the total
+text: A bar. Retained earnings, December 31: $605,000: $555,000 (free to use) and $50,000 (for the plant). $515,000 + $120,000 - $30,000 = $605,000.
+stack max=605000 Retained earnings, December 31: $605,000
+- green 555000 $555,000 ;; Free to use
+- gray 50000 $50,000 ;; For the plant
+small $515,000 + $120,000 - $30,000 = $605,000.
+```
 
 </MultipleChoice>
 
@@ -1179,6 +1478,16 @@ Kodiak Corp., which presents single-year financial statements, reported retained
 
 The change from weighted-average to FIFO is a change in accounting principle, applied retrospectively. Beginning retained earnings of the earliest period presented, here the only one, absorbs the cumulative effect on prior years: \$24,000 × (1 - 0.25) = \$18,000, so adjusted beginning retained earnings is \$600,000 + \$18,000 = \$618,000. The longer useful life is a change in estimate: Kodiak depreciates the equipment's remaining book value over its new remaining life from Year 3 on. Year 3 net income is added after the adjusted beginning balance.
 
+```drawing
+id: FIG-FAR-00835
+# One change looks back, and the other looks ahead
+text: A timeline split at January 1, Year 3, where retained earnings rises by $18,000. The change to FIFO applies to the years before, as if it was always used. The longer useful life applies from then on.
+timeline 0..10
+- 5 w=560 January 1, Year 3 ;; Retained earnings +$18,000
+- span green 0..5 FIFO: as if it was always used
+- span gray 5..10 Longer life: from now on
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00473">
@@ -1195,6 +1504,24 @@ Which of the following changes, all made during Year 3, should Bear Co. report a
   > A change in inventory method is a change in accounting principle. It is applied retrospectively, and its cumulative effect on earlier years, net of tax, adjusts beginning retained earnings.
 
 Changes in accounting principle are applied retrospectively, so their cumulative effect on earlier periods adjusts the beginning retained earnings of the earliest period presented. Changes in estimate, including a change in depreciation method, are applied prospectively, in the current and future periods, and never adjust retained earnings.
+
+```drawing
+id: FIG-FAR-00836
+# A new estimate never reaches back into earlier years
+text: A table. Useful lives of trucks, Kind of change: Estimate; Beginning balance: The same. Depreciation method, Kind of change: Estimate; Beginning balance: The same. Warranty rate, Kind of change: Estimate; Beginning balance: The same. Inventory method, Kind of change: Principle; Beginning balance: Adjusted.
+table What Bear changed | Kind of change | Beginning balance
+- Useful lives of trucks | Estimate | The same
+- Depreciation method | Estimate | The same
+- Warranty rate | Estimate | The same
+- Inventory method | Principle | __Adjusted__
+[phone]
+table What changed | Kind of change
+- Useful lives | Estimate
+- Depreciation | Estimate
+- Warranty rate | Estimate
+- Inventory method | __Principle__
+small Only a new principle adjusts the beginning balance.
+```
 
 </MultipleChoice>
 
@@ -1228,6 +1555,16 @@ At December 31, Year 2, Bear Co. reports total stockholders' equity of \$2,400,0
   > This leaves out the dividends in arrears: (\$2,400,000 - \$520,000) ÷ 100,000 = \$18.80. Cumulative preferred stockholders must receive their arrears before common stockholders receive anything, so the arrears belong to preferred stock equity.
 
 Preferred stock equity is \$520,000 (5,000 × \$104) plus one year of arrears, \$30,000 (5,000 × \$100 × 6%), or \$550,000. Book value per common share is (\$2,400,000 - \$550,000) ÷ 100,000 = \$18.50.
+
+```drawing
+id: FIG-FAR-00837
+# The preferred's share comes out first
+text: A bar. Total equity: $2,400,000: $1,850,000 (100,000 common shares: $18.50 each) and $550,000 (preferred). The preferred has $520,000 at $104 a share and $30,000 of arrears.
+stack max=2400000 Total equity: $2,400,000
+- green 1850000 $1,850,000 ;; 100,000 common shares: $18.50 each
+- gray 550000 $550,000 ;; Preferred
+small The preferred has $520,000 at $104 a share and $30,000 of arrears.
+```
 
 </MultipleChoice>
 
@@ -1293,6 +1630,23 @@ Bear's Year 1 net income was \$120,000. What amount should Bear report as additi
 
 The reacquisition itself does not affect APIC under the cost method; the 3,000 shares still in treasury are deducted from equity at their \$75,000 cost. Net income goes to retained earnings.
 
+```drawing
+id: FIG-FAR-00838
+# New shares are measured from par, and old ones from cost
+text: A table. Sold for cash, Price: $20; Measured from: Par, $1; APIC on each: $19. Given for legal work, Price: $22; Measured from: Par, $1; APIC on each: $21. Reissued from treasury, Price: $28; Measured from: Cost, $25; APIC on each: $3. Then the $15,000 of issuance costs comes off.
+table Shares | Price | Measured from | APIC on each
+- Sold for cash | $20 | Par, $1 | $19
+- Given for legal work | $22 | Par, $1 | $21
+- Reissued from treasury | $28 | Cost, $25 | $3
+small Then the $15,000 of issuance costs comes off.
+[phone]
+table Shares | Price | Base | APIC
+- Sold for cash | $20 | $1 | $19
+- For legal work | 22 | 1 | 21
+- Reissued | 28 | 25 | 3
+small Then the $15,000 of issuance costs comes off.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00476">
@@ -1318,6 +1672,16 @@ Dr. Cash[a] 720,000
 
 The rights that expired require no entry.
 
+```drawing
+id: FIG-FAR-00839
+# Ten rights buy one share, and only if they are used
+text: A bar. Rights issued: 400,000: 300,000 (used: 30,000 shares at $24) and 100,000 (expired: no entry). The $720,000 is $30,000 of par and $690,000 of APIC.
+stack max=400000 Rights issued: 400,000
+- green 300000 300,000 ;; Used: 30,000 shares at $24
+- (hatch) 100000 100,000 ;; Expired: no entry
+small The $720,000 is $30,000 of par and $690,000 of APIC.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00477">
@@ -1334,6 +1698,16 @@ Polar Co. has 10,000 shares of \$50 par, 6% cumulative preferred stock outstandi
   > The \$20,000 left unpaid for Year 1 plus the full \$30,000 for Year 2.
 
 The annual preferred dividend is 10,000 × \$50 × 6% = \$30,000. Polar paid \$10,000 for Year 1, leaving \$20,000 in arrears, and paid nothing for Year 2, adding \$30,000. The \$50,000 is disclosed in the notes; it becomes a liability only when the board declares it. Net income does not affect the arrears.
+
+```drawing
+id: FIG-FAR-00840
+# Year 1's missing $20,000 does not go away
+text: A bar. Two years at $30,000 a year: $60,000: $10,000 (paid), $20,000 (Year 1, in arrears) and $30,000 (Year 2, in arrears).
+stack max=60000 Two years at $30,000 a year: $60,000
+- gray 10000 $10,000 ;; Paid
+- green 20000 $20,000 ;; Year 1, in arrears
+- green 30000 $30,000 ;; Year 2, in arrears
+```
 
 </MultipleChoice>
 
@@ -1352,6 +1726,16 @@ In Year 2, a stockholder donated 1,000 shares of Grizzly Inc.'s \$10 par common 
 
 When a stockholder donates shares, the corporation gives up nothing, so it makes only a memo entry. When it resells them, the whole \$45,000 is credited to APIC (Donated Capital), and total equity rises by the cash received. The \$40,000 market value on the donation date and the \$15 original issue price are not used.
 
+```drawing
+id: FIG-FAR-00841
+# The shares cost Grizzly nothing, so all $45 is APIC
+text: A timeline of the shares. They are issued at $15, donated back when they are worth $40, which takes only a memo entry, and sold at $45, all of which goes to APIC.
+timeline 0..10
+- 0 w=300 Issued ;; $15 a share
+- 5 w=420 Donated ;; Worth $40: a memo entry
+- 9 w=420 Sold ;; $45, all to APIC
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00479">
@@ -1368,6 +1752,21 @@ At January 1, Year 2, Grizzly Inc. had 100,000 shares of \$10 par common stock o
   > This doubles the balance for the split. A split doubles the shares and halves the par value, so total par value does not change.
 
 The 10% stock dividend is small, so Grizzly debits retained earnings for the \$500,000 fair value of the 10,000 new shares (10,000 × \$50) and credits common stock for their \$100,000 par and APIC for \$400,000. The split then turns 110,000 shares of \$10 par into 220,000 shares of \$5 par, still \$1,100,000 in total, and needs only a memo entry.
+
+```drawing
+id: FIG-FAR-00842
+# The split changes the count and the par, not the total
+text: A table. January 1, Shares: 100,000; Par: $10; Common stock: $1,000,000. After the 10% dividend, Shares: 110,000; Par: $10; Common stock: $1,100,000. After the split, Shares: 220,000; Par: $5; Common stock: $1,100,000.
+table | Shares | Par | Common stock
+- January 1 | 100,000 | $10 | $1,000,000
+- After the 10% dividend | 110,000 | $10 | $1,100,000
+- After the split | 220,000 | $5 | __$1,100,000__
+[phone]
+table Shares and par | Common stock
+- 100,000 at $10 | $1,000,000
+- 110,000 at $10 | 1,100,000
+- 220,000 at $5 | __1,100,000__
+```
 
 </MultipleChoice>
 
@@ -1395,6 +1794,16 @@ Panda Industries had retained earnings of \$900,000 at January 1, Year 2. During
 
 The appropriation leaves the total unchanged: \$100,000 of the balance is appropriated and \$885,000 is unappropriated.
 
+```drawing
+id: FIG-FAR-00843
+# APIC takes the first $3,000 of the shortfall
+text: A bar. The treasury shares sold for $8,000 under cost: $3,000 (APIC, down to zero) and $5,000 (retained earnings). The $100,000 set aside does not change the total.
+stack max=8000 The treasury shares sold for $8,000 under cost
+- gray 3000 $3,000 ;; APIC, down to zero
+- green 5000 $5,000 ;; Retained earnings
+small The $100,000 set aside does not change the total.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00481">
@@ -1412,6 +1821,17 @@ At December 31, Year 2, Kodiak Corp. reports total stockholders' equity of \$3,1
 
 Preferred stock equity is the call price of the noncumulative preferred stock, 10,000 × \$55 = \$550,000, with no arrears. Book value per common share is (\$3,100,000 - \$550,000) ÷ 170,000 shares outstanding (180,000 issued less 10,000 in treasury) = \$15.00. The mandatorily redeemable preferred stock is reported as a liability, so it is not part of stockholders' equity to begin with.
 
+```drawing
+id: FIG-FAR-00844
+# The redeemable stock was never in the $3,100,000
+text: Bars to compare. Total equity: $3,100,000: $2,550,000 (170,000 common shares: $15 each) and $550,000 (preferred, at $55). The stock that Kodiak must redeem: $400,000 (already a liability).
+stack max=3100000 Total equity: $3,100,000
+- green 2550000 $2,550,000 ;; 170,000 common shares: $15 each
+- gray 550000 $550,000 ;; Preferred, // at $55
+stack max=3100000 The stock that Kodiak must redeem
+- (hatch) 400000 $400,000 ;; Already a liability
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00482">
@@ -1428,5 +1848,14 @@ Grizzly Inc. owns 75% of the voting stock of Kodiak Corp. and consolidates it. H
   > The noncontrolling interest is reported in equity in the consolidated balance sheet, apart from the equity attributable to the parent.
 
 Noncontrolling interest is the part of a consolidated subsidiary's equity that the parent does not own. It is presented within equity in the consolidated balance sheet, separately from the parent's equity, because the outside stockholders are owners of the group. It increases for their share of Kodiak's net income and decreases for their share of Kodiak's dividends.
+
+```drawing
+id: FIG-FAR-00845
+# All of it is equity, but not all of it is Grizzly's
+text: A bar. Kodiak's equity, in the consolidated balance sheet: 75% (Grizzly's own) and 25% (noncontrolling interest).
+stack max=100 Kodiak's equity, in the consolidated balance sheet
+- gray 75 75% ;; Grizzly's own
+- green 25 25% ;; Noncontrolling interest
+```
 
 </MultipleChoice>

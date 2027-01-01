@@ -68,6 +68,19 @@ Polar Inc. makes sorbet from fruit puree, with a standard price of \$3.00 a poun
 
 The standard input allowed for 18,000 pounds of sorbet is 18,000 ÷ 0.9 = 20,000 pounds, at a weighted-average standard price of \$2.40 a pound. Polar used 21,000 pounds, so the yield variance is (21,000 - 20,000) × \$2.40 = \$2,400 unfavorable. The mix variance is (14,000 - 14,700) × \$3.00 + (7,000 - 6,300) × \$1.00 = \$1,400 favorable, because Polar used proportionally more of the cheaper syrup. Together they make up the \$1,000 unfavorable materials quantity variance. The cheaper mix saved \$1,400, but it took 1,000 more pounds of input to make the same sorbet.
 
+```drawing
+id: FIG-BAR-00571
+# 1,000 pounds more than 18,000 pounds of sorbet should take
+text: Bars to compare. Allowed: 20,000 pounds: 14,000 (puree) and 6,000 (syrup). Used: 21,000 pounds: 14,000 (puree) and 7,000 (syrup). Yield prices each extra pound at $2.40, the average of the standard mix.
+stack max=21000 Allowed: 20,000 pounds
+- gray 14000 14,000 ;; Puree
+- green 6000 6,000 ;; Syrup
+stack max=21000 Used: 21,000 pounds
+- gray 14000 14,000 ;; Puree
+- green 7000 7,000 ;; Syrup
+small Yield prices each extra pound at $2.40, the average of the standard mix.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00159">
@@ -84,6 +97,19 @@ Sun Bear Foods also makes trail mix from peanuts, with a standard price of \$2.0
   > This is the whole materials quantity variance, which combines the \$3,600 mix variance with the \$2,400 yield variance.
 
 The mix variance compares the actual quantity of each input with what it would have been at the standard mix of the actual total input, 10,800 pounds: 8,100 pounds of peanuts and 2,700 of almonds. Sun Bear used 900 fewer pounds of peanuts (\$1,800 favorable) and 900 more pounds of almonds (\$5,400 unfavorable), for a mix variance of \$3,600 unfavorable. The standard input allowed is 9,000 ÷ 0.9 = 10,000 pounds, so the yield variance is (10,800 - 10,000) × \$3.00 = \$2,400 unfavorable. Together they make up the \$6,000 unfavorable materials quantity variance.
+
+```drawing
+id: FIG-BAR-00572
+# 900 pounds of peanuts became 900 pounds of almonds
+text: Bars to compare. 10,800 pounds at the standard mix: 8,100 (peanuts, at $2.00) and 2,700 (almonds, at $6.00). As Sun Bear blended them: 7,200 (peanuts) and 3,600 (almonds). Each pound switched costs $4.00 more: $3,600 in all.
+stack max=10800 10,800 pounds at the standard mix
+- gray 8100 8,100 ;; Peanuts, at $2.00
+- green 2700 2,700 ;; Almonds, at $6.00
+stack max=10800 As Sun Bear blended them
+- gray 7200 7,200 ;; Peanuts
+- green 3600 3,600 ;; Almonds
+small Each pound switched costs $4.00 more: $3,600 in all.
+```
 
 </MultipleChoice>
 
@@ -134,6 +160,21 @@ Grizzly Inc.'s field service department staffs repair jobs 25% with master techn
 
 The mix variance compares each grade's actual hours with its share of the actual total hours at the standard mix. The 2,100 hours used would have been 525 master technician hours (25%) and 1,575 apprentice hours (75%). The department used 175 more master hours (\$8,400 unfavorable) and 175 fewer apprentice hours (\$4,200 favorable), a mix variance of \$4,200 unfavorable. The yield variance is (2,100 - 2,000) × \$30 = \$3,000 unfavorable, where \$30 is the weighted-average standard rate (25% × \$48 + 75% × \$24), and the two make up the \$7,200 unfavorable labor efficiency variance. The \$50 actual rate affects only the labor rate variance.
 
+```drawing
+id: FIG-BAR-00573
+# Masters did 175 hours that apprentices should have done
+text: A table. Master technicians, $48, Standard mix: 525; Used: 700; Cost of the change: $8,400 more. Apprentices, $24, Standard mix: 1,575; Used: 1,400; Cost of the change: $4,200 less. Total, Standard mix: 2,100; Used: 2,100; Cost of the change: $4,200 more.
+table Hours | Standard mix | Used | Cost of the change
+- Master technicians, $48 | 525 | 700 | $8,400 more
+- Apprentices, $24 | 1,575 | 1,400 | $4,200 less
+- (total) Total | 2,100 | 2,100 | $4,200 more
+[phone]
+table Hours | Mix | Used | Cost
+- Masters | 525 | 700 | $8,400
+- Apprentices | 1,575 | 1,400 | (4,200)
+- (total) Total | 2,100 | 2,100 | $4,200
+```
+
 </MultipleChoice>
 
 ---
@@ -182,6 +223,27 @@ Moon Bear Outdoors budgeted to sell 12,000 tents at \$80 each, with a variable c
   > This applies the \$3 price increase to the 12,000 tents budgeted. The price variance uses the quantity actually sold.
 
 The sales price variance is (\$83 - \$80) × 11,000 = \$33,000 favorable. The sales volume variance is (11,000 - 12,000) × (\$80 - \$50) = \$30,000 unfavorable. The \$1 rise in variable cost is a separate cost variance of \$11,000 unfavorable. Together with the price and volume variances it accounts for the change in contribution margin, from \$360,000 budgeted to \$352,000 actual.
+
+```drawing
+id: FIG-BAR-00574
+# Price made up for volume, but variable cost rose too
+text: A running total: Budget, $360,000; $3 more on 11,000 tents, plus $33,000; 1,000 fewer tents, minus $30,000; $1 more cost a tent, minus $11,000; actual, $352,000. Contribution margin.
+bridge h=360 min=300000 $
+- (start) Budget | 360000
+- $3 more on // 11,000 tents | +33000
+- 1,000 fewer // tents | -30000
+- $1 more // cost a tent | -11000
+- (total) Actual | 352000
+small Contribution margin. The columns start at $300,000.
+[phone]
+table | Amount
+- Budget | $360,000
+- $3 more on 11,000 tents | 33,000
+- 1,000 fewer tents | (30,000)
+- $1 more cost a tent | (11,000)
+- (total) Actual | $352,000
+small Contribution margin. 
+```
 
 </MultipleChoice>
 
@@ -257,6 +319,19 @@ Actual selling prices and variable costs per unit equaled the budget. What is Ko
 
 Kodiak sold 11,000 tents against a budget of 10,000, and the mix moved toward the Pro tent, which earns \$36 of contribution margin against \$12 for the Basic. The mix variance is \$59,400 favorable less \$19,800 unfavorable, or \$39,600 favorable. The quantity variance is 1,000 × \$18 = \$18,000 favorable, where \$18 is the budgeted average contribution margin (75% × \$12 + 25% × \$36). Together they make up the \$57,600 favorable sales volume variance. The budgeted prices are not needed, because the mix variance is measured in contribution margin.
 
+```drawing
+id: FIG-BAR-00575
+# 1,650 tents moved from the Basic to the Pro
+text: Bars to compare. 11,000 tents at the budgeted mix: 8,250 (Basic, $12 each) and 2,750 (Pro, $36 each). The 11,000 tents sold: 6,600 (Basic) and 4,400 (Pro). Each tent that moved earns $24 more: $39,600 in all.
+stack max=11000 11,000 tents at the budgeted mix
+- gray 8250 8,250 ;; Basic, $12 each
+- green 2750 2,750 ;; Pro, $36 each
+stack max=11000 The 11,000 tents sold
+- gray 6600 6,600 ;; Basic
+- green 4400 4,400 ;; Pro
+small Each tent that moved earns $24 more: $39,600 in all.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00163">
@@ -280,6 +355,25 @@ Actual selling prices and variable costs per unit equaled the budget. What is Gr
   > This is the whole sales volume variance, 800 × \$10 + 1,200 × \$30. It includes the \$14,000 mix variance as well as the quantity variance.
 
 The sales quantity variance is (total actual units - total budgeted units) × budgeted mix % × budgeted CM per unit. Grizzly sold 14,000 units against 12,000 budgeted, so Standard contributes 2,000 × 75% × \$10 = \$15,000 and Heavy-duty 2,000 × 25% × \$30 = \$15,000, a total of \$30,000 favorable. The mix variance is (70% - 75%) × 14,000 × \$10 + (30% - 25%) × 14,000 × \$30 = \$7,000 U + \$21,000 F = \$14,000 F, and the two make up the \$44,000 favorable sales volume variance.
+
+```drawing
+id: FIG-BAR-00576
+# 2,000 more units add $30,000 before the mix adds anything
+text: A running total: Budget, $180,000; 2,000 more units at $15, plus $30,000; more heavy-duty, plus $14,000; actual, $224,000. Contribution margin. The budgeted average is $15 a unit.
+bridge h=360 min=150000 $
+- (start) Budget | 180000
+- 2,000 more // units at $15 | +30000
+- More // heavy-duty | +14000
+- (total) Actual | 224000
+small Contribution margin. The budgeted average is $15 a unit. The columns start at $150,000.
+[phone]
+table | Amount
+- Budget | $180,000
+- 2,000 more units at $15 | 30,000
+- More heavy-duty | 14,000
+- (total) Actual | $224,000
+small Contribution margin. The budgeted average is $15 a unit. 
+```
 
 </MultipleChoice>
 
@@ -326,6 +420,25 @@ Cub Co. budgeted Year 2 sales of 12,000 bunk beds, a 15% share of an expected ma
 
 Cub sold 800 fewer beds than budgeted, a sales quantity variance of \$120,000 unfavorable, but it was not losing to competitors. Its share rose to 11,200 ÷ 70,000 = 16%, so the market share variance is (16% - 15%) × 70,000 × \$150 = \$105,000 favorable. The market size variance, (70,000 - 80,000) × 15% × \$150 = \$225,000 unfavorable, explains the shortfall: the market shrank. The two together equal the \$120,000 unfavorable quantity variance.
 
+```drawing
+id: FIG-BAR-00577
+# The market shrank, and Cub took a larger share of it
+text: A running total: Budget, 12,000; a smaller market, minus 1,500; a larger share, plus 700; sold, 11,200. Beds, each worth $150 of contribution margin.
+bridge h=360 min=9000
+- (start) Budget | 12000
+- A smaller // market | -1500
+- A larger // share | +700
+- (total) Sold | 11200
+small Beds, each worth $150 of contribution margin. The columns start at 9,000.
+[phone]
+table | Amount
+- Budget | 12,000
+- A smaller market | (1,500)
+- A larger share | 700
+- (total) Sold | 11,200
+small Beds, each worth $150 of contribution margin. 
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00165">
@@ -342,6 +455,19 @@ Panda Industries budgeted Year 2 sales of 30,000 crates, a 12% share of an expec
   > The market grew by 50,000 crates, and at the budgeted 12% share that is worth 6,000 crates × \$20.
 
 The market size variance is (300,000 - 250,000) × 12% × \$20 = \$120,000 favorable, the contribution margin a growing market would have brought at the budgeted share. Panda's share fell to 33,000 ÷ 300,000 = 11%, so the market share variance is (11% - 12%) × 300,000 × \$20 = \$60,000 unfavorable. Together they make up the \$60,000 favorable sales quantity variance. Had Panda held its 12% share, it would have sold 36,000 crates.
+
+```drawing
+id: FIG-BAR-00578
+# The market's growth was worth 6,000 more crates
+text: Bars to compare. 12% of the 300,000-crate market: 30,000 (budget) and 6,000 (from growth). What Panda sold: 11%: 33,000 and 3,000 (share lost). Each crate is worth $20 of contribution margin.
+stack max=36000 12% of the 300,000-crate market
+- gray 30000 30,000 ;; Budget
+- green 6000 6,000 ;; From growth
+stack max=36000 What Panda sold: 11%
+- dark 33000 33,000
+- (hatch) 3000 3,000 ;; Share lost
+small Each crate is worth $20 of contribution margin.
+```
 
 </MultipleChoice>
 
@@ -397,6 +523,21 @@ Grizzly Inc. budgeted to sell 20,000 storage cabinets at \$40 each, with a varia
 
 Set the sales price variance against the sales volume variance. The price variance is (\$37 - \$40) × 24,000 = \$72,000 unfavorable, and the volume variance is (24,000 - 20,000) × \$15 = \$60,000 favorable, a net effect of \$12,000 unfavorable. As a check, contribution margin fell from 20,000 × \$15 = \$300,000 to 24,000 × \$12 = \$288,000. The cut won 4,000 cabinets, but not enough to make up for the \$3 given up on all 24,000.
 
+```drawing
+id: FIG-BAR-00579
+# 4,000 more cabinets, and less to show for them
+text: A table. Cabinets sold, Budget: 20,000; After the cut: 24,000. Contribution margin each, Budget: $15; After the cut: $12. Contribution margin, Budget: $300,000; After the cut: $288,000.
+table | Budget | After the cut
+- Cabinets sold | 20,000 | 24,000
+- Contribution margin each | $15 | __$12__
+- (total) Contribution margin | $300,000 | $288,000
+[phone]
+table | Budget | After
+- Cabinets sold | 20,000 | 24,000
+- Margin each | $15 | __$12__
+- (total) Total | $300,000 | $288,000
+```
+
 </MultipleChoice>
 
 ---
@@ -437,6 +578,16 @@ Black Bear Outfitters' production department finished its schedule late, leaving
 
 A variance is charged to the manager who could have influenced it, which is not always the department where it is recorded. The price variance shows up in purchasing's report, but the express price was caused by production's late scheduling, so production should answer for it. Charging it to purchasing would penalize a manager for a cost it could not avoid and would hide the scheduling problem.
 
+```drawing
+id: FIG-BAR-00580
+# Follow the rush back to the department that caused it
+text: A table. Who paid the high price?: Purchasing. Why was it high?: Only one day to buy. Who left only one day?: Production.
+table Question | Answer
+- Who paid the high price? | Purchasing
+- Why was it high? | Only one day to buy
+- Who left only one day? | __Production__
+```
+
 </MultipleChoice>
 
 ### Interrelated Variances {/* #interrelated-variances */}
@@ -461,6 +612,21 @@ Cub Co. assembles bunk beds from lumber and applies overhead on direct labor hou
   > The price variance compares the price paid with the standard price. Cub pays less than standard, so the price variance is favorable, even if the decision costs more overall.
 
 Cheaper, lower-grade material starts the classic chain of interrelated variances: a favorable materials price variance, an unfavorable materials quantity variance from extra scrap, and an unfavorable labor efficiency variance from the extra time spent working the poorer material. Because Cub applies overhead on labor hours, the variable overhead efficiency variance turns unfavorable too. Management should add these effects up before deciding whether the switch saved money, rather than credit purchasing with the price variance alone.
+
+```drawing
+id: FIG-BAR-00581
+# One switch of lumber, three variances
+text: A table. Materials price, What the lower grade does: Costs less than standard; Result: Favorable. Materials quantity, What the lower grade does: Leaves more scrap; Result: Unfavorable. Labor efficiency, What the lower grade does: Takes longer to work; Result: Unfavorable.
+table Variance | What the lower grade does | Result
+- Materials price | Costs less than standard | Favorable
+- Materials quantity | Leaves more scrap | __Unfavorable__
+- Labor efficiency | Takes longer to work | __Unfavorable__
+[phone]
+table Lower grade | Result
+- Costs less | Favorable price
+- More scrap | __Unfavorable quantity__
+- Slower work | __Unfavorable labor__
+```
 
 </MultipleChoice>
 
@@ -489,6 +655,21 @@ Grizzly Inc.'s March performance report shows four favorable variances, each wit
 
 Favorable is an arithmetic label: it says actual cost was below standard or budget, not that the business is better off. Each of the first three variances comes from paying less for the same thing or using less of it without harming quality. Postponed maintenance only moves the cost to a later month, usually a larger one, so it is the variance to question.
 
+```drawing
+id: FIG-BAR-00582
+# Maintenance put off is paid for later
+text: A timeline. In March, Grizzly skips scheduled maintenance, and the fixed overhead spending variance is favorable. Later it still has to pay for the maintenance, and perhaps for breakdowns and larger repairs.
+timeline 0..10
+- 1.8 ^ w=460 March ;; Maintenance skipped
+- 8 ^ w=460 Later ;; The bill, and any breakdowns
+- span green 1..2.6 Favorable
+- span gray 2.6..9.4 A risk that the report does not show
+[phone]
+timeline 0..10
+- 1.8 March ;; Maintenance skipped: favorable
+- 8 Later ;; The bill, and any breakdowns
+```
+
 </MultipleChoice>
 
 ### When to Investigate {/* #when-to-investigate */}
@@ -511,6 +692,23 @@ Panda Industries uses management by exception. It treats a variance as material 
   > The variance is small and within its normal fluctuation, so it falls inside any reasonable control limits.
 
 Management by exception investigates a variance when the likely benefit of correcting its cause exceeds the cost of investigating. Size is one test, but a variance that recurs or trends in one direction deserves a look even when each month is small, especially when it is controllable. The labor efficiency variance has grown for six months in a row, so its cause, such as worn equipment or a training gap, is likely to keep costing Panda money. The property tax variance is large but uncontrollable and already explained, and the other two are small and either explained or within normal limits.
+
+```drawing
+id: FIG-BAR-00583
+# The small one that keeps growing is the one to chase
+text: A table. Materials price, Amount: $3,000; What Panda knows: One time, and explained. Property taxes, Amount: 9,000; What Panda knows: Large, but not controllable. Labor efficiency, Amount: 4,000; What Panda knows: Six increases in a row. Supplies, Amount: 1,000; What Panda knows: Within the normal range.
+table Variance | Amount | What Panda knows
+- Materials price | $3,000 | One time, and explained
+- Property taxes | 9,000 | Large, but not controllable
+- Labor efficiency | 4,000 | __Six increases in a row__
+- Supplies | 1,000 | Within the normal range
+[phone]
+table Variance | What Panda knows
+- Materials price | One time
+- Property taxes | Not controllable
+- Labor efficiency | __Six in a row__
+- Supplies | Normal range
+```
 
 </MultipleChoice>
 
@@ -538,6 +736,23 @@ Grizzly Inc.'s controller estimates that investigating an unfavorable materials 
   > This treats the \$2,000 correction cost as certain, adding it to the investigation cost (\$7,600 ÷ \$30,000). The correction is made only if the process turns out to be out of control.
 
 An investigation is worthwhile when p × net saving > cost of investigating. The net saving from finding and fixing the problem is \$30,000 - \$2,000 = \$28,000, so the break-even probability is \$5,600 ÷ \$28,000 = 20%. If the controller judges the chance that the process is out of control to be above 20%, the expected benefit exceeds the \$5,600 cost; at 30%, for example, it is \$8,400.
+
+```drawing
+id: FIG-BAR-00584
+# Above a 20% chance, a look is worth $5,600
+text: The expected benefit of investigating rises from $0 at no chance of a problem to $14,000 at a 50% chance, $28,000 times the probability. It crosses the $5,600 cost of investigating at 20%.
+chart h=480 x=0..50 y=0..15000:5000 $ xt="0 0%, 10 10%, 20 20%, 30 30%, 40 40%, 50 50%"
+- line gray 0,5600 50,5600 at=33,3400 ;; The cost: $5,600
+- line green 0,0 50,14000 at=23,13200 ;; The expected benefit
+- dot green 20,5600
+small Across: the chance that the process is out of control
+[phone]
+chart h=520 x=0..50 y=0..15000:5000 $ xt="0 0%, 20 20%, 50 50%"
+- line gray 0,5600 50,5600 at=23,3000 ;; The cost: $5,600
+- line green 0,0 50,14000 at=5,12300 ;; Expected benefit
+- dot green 20,5600
+small Across: the chance that the process is out of control
+```
 
 </MultipleChoice>
 
@@ -575,6 +790,19 @@ Cub Co. rearranged its bunk bed assembly line in June to cut handling time. The 
 
 Name the cost driver the question is about, then choose the variance that isolates it. The question is how long the crews took to build the beds, which is the quantity of labor used for the output, so the labor efficiency variance answers it. Because it prices the hours at the standard rate, the new union wage falls entirely in the labor rate variance and does not distort the comparison.
 
+```drawing
+id: FIG-BAR-00585
+# Two changes in June, and a variance for each
+text: A table. The new layout, What it moves: Hours for each bed; Variance: Labor efficiency. The union contract, What it moves: Pay for each hour; Variance: Labor rate.
+table What changed | What it moves | Variance
+- The new layout | Hours for each bed | __Labor efficiency__
+- The union contract | Pay for each hour | Labor rate
+[phone]
+table It changed | Variance
+- Hours for each bed | __Labor efficiency__
+- Pay for each hour | Labor rate
+```
+
 </MultipleChoice>
 
 ### Case 1: A Supplier Raises Its Price {/* #case-1-a-supplier-raises-its-price */}
@@ -599,6 +827,20 @@ Kodiak Inc. sets a standard price of \$8.00 a pound for copper wire. In April it
   > This adds the price and quantity variances. The production manager controls how much wire is used, not what the supplier charges.
 
 The two materials variances answer to different managers. The price variance, 12,000 × (\$8.50 - \$8.00) = \$6,000 U, reflects the supplier's increase and belongs to purchasing, or, if the increase is market-wide and lasting, to the standard, which should be updated. The quantity variance, (11,600 - 11,000) × \$8.00 = \$4,800 U, reflects the 600 extra pounds used, which production controls. Pricing it at standard keeps the supplier's increase out of the production manager's results.
+
+```drawing
+id: FIG-BAR-00586
+# Production answers for 600 pounds, at the standard price
+text: A table. Price: purchasing, Pounds: 12,000 bought; Each: $0.50; Amount: $6,000. Quantity: production, Pounds: 600 too many; Each: 8.00; Amount: 4,800.
+table Variance | Pounds | Each | Amount
+- Price: purchasing | 12,000 bought | $0.50 | $6,000
+- Quantity: production | 600 too many | 8.00 | __4,800__
+[phone]
+table Variance | Pounds | Each
+- Price: purchasing | 12,000 | $0.50
+- Quantity: production | 600 | __8.00__
+small 600 extra pounds at $8.00 are $4,800.
+```
 
 </MultipleChoice>
 
@@ -632,6 +874,27 @@ Grizzly Inc.'s standard allows 1.5 labor hours per unit at \$20 an hour, and it 
 
 Split the crew's effect into the variances it caused. The 2,000 units allow 3,000 hours. The labor rate variance is 3,400 × (\$18 - \$20) = \$6,800 F, the labor efficiency variance is (3,400 - 3,000) × \$20 = \$8,000 U, and the variable overhead efficiency variance is 400 × \$8 = \$3,200 U. The net effect is \$8,000 + \$3,200 - \$6,800 = \$4,400 unfavorable. Payroll alone was only \$1,200 over standard (\$61,200 against \$60,000), but the extra hours also drove extra overhead, so the cheaper crew cost more than it saved.
 
+```drawing
+id: FIG-BAR-00587
+# Cheaper by the hour, dearer by the unit
+text: A running total: Standard, $84,000; $2 less an hour, minus $6,800; 400 more hours, plus $8,000; overhead on those hours, plus $3,200; with the new crew, $88,400. Labor and variable overhead for 2,000 units.
+bridge h=360 min=70000 $
+- (start) Standard | 84000
+- $2 less // an hour | -6800
+- 400 more // hours | +8000
+- Overhead on // those hours | +3200
+- (total) With the // new crew | 88400
+small Labor and variable overhead for 2,000 units. The columns start at $70,000.
+[phone]
+table | Amount
+- Standard | $84,000
+- $2 less an hour | (6,800)
+- 400 more hours | 8,000
+- Overhead on those hours | 3,200
+- (total) With the new crew | $88,400
+small Labor and variable overhead for 2,000 units. 
+```
+
 </MultipleChoice>
 
 ### Case 3: Volume Drops and Fixed Overhead Is Underapplied {/* #case-3-volume-drops-and-fixed-overhead-is-underapplied */}
@@ -661,6 +924,25 @@ Polar Inc. budgets fixed overhead of \$300,000 a quarter and applies it at \$25 
   > This is the volume variance, (12,000 - 10,800) × \$25, but it measures capacity left idle by the canceled orders, a matter for sales and capacity planning, not the plant manager's spending.
 
 Polar applied 10,800 × \$25 = \$270,000 of fixed overhead, leaving \$26,000 underapplied. The spending variance, \$296,000 - \$300,000 = \$4,000 favorable, is the part the plant manager controls, and it shows fixed costs slightly under budget. The production volume variance, (12,000 - 10,800) × \$25 = \$30,000 unfavorable, is the cost of idle capacity after the customer canceled. Together they make up the \$26,000 underapplied. The plant manager did not overspend; the shortfall is a volume effect.
+
+```drawing
+id: FIG-BAR-00588
+# The shortfall is idle capacity, not overspending
+text: A running total: Actual cost, $296,000; under budget, plus $4,000; idle capacity, minus $30,000; applied, $270,000. The $4,000 is the plant manager's.
+bridge h=360 min=250000 $
+- (start) Actual // cost | 296000
+- Under // budget | +4000
+- Idle // capacity | -30000
+- (total) Applied | 270000
+small The $4,000 is the plant manager's. The columns start at $250,000.
+[phone]
+table | Amount
+- Actual cost | $296,000
+- Under budget | 4,000
+- Idle capacity | (30,000)
+- (total) Applied | $270,000
+small The $4,000 is the plant manager's. 
+```
 
 </MultipleChoice>
 
@@ -694,6 +976,21 @@ Moon Bear Outdoors budgeted sales of 6,000 Basic grills, at a price of \$120 and
   > This measures the volume variance at budgeted prices, the revenue version: 1,000 × \$120 - 1,000 × \$250. The question asks for contribution margin.
 
 The sales volume variance is (actual units - budgeted units) × budgeted contribution margin for each product: \$30,000 F for Basic and \$80,000 U for Premium, \$50,000 unfavorable in total. Because total units were on budget, the quantity variance is zero, and the whole volume variance is mix. The shift toward the Basic grill lowered the budgeted average contribution margin from \$50 (60% × \$30 + 40% × \$80) to \$45 (70% × \$30 + 30% × \$80), or \$5 on each of 10,000 grills.
+
+```drawing
+id: FIG-BAR-00589
+# 1,000 Premium grills became Basic ones
+text: A table. Basic, $30, Budgeted: 6,000; Sold: 7,000; Contribution margin: $30,000 more. Premium, $80, Budgeted: 4,000; Sold: 3,000; Contribution margin: $80,000 less. Total, Budgeted: 10,000; Sold: 10,000; Contribution margin: $50,000 less.
+table Grill | Budgeted | Sold | Contribution margin
+- Basic, $30 | 6,000 | 7,000 | $30,000 more
+- Premium, $80 | 4,000 | 3,000 | $80,000 less
+- (total) Total | 10,000 | 10,000 | $50,000 less
+[phone]
+table Grill | Budget | Sold | Margin
+- Basic | 6,000 | 7,000 | $30,000
+- Premium | 4,000 | 3,000 | (80,000)
+- (total) Total | 10,000 | 10,000 | ($50,000)
+```
 
 </MultipleChoice>
 
@@ -753,6 +1050,17 @@ Sun Bear Foods' June report for its granola line shows a materials mix variance 
 
 The mix and yield variances split the materials quantity variance. The favorable mix variance shows that using proportionally more oats saved \$3,000 at standard prices. The unfavorable yield variance shows that the new blend took more total input to make the same granola, which cost \$4,500. Net, the materials quantity variance is \$1,500 unfavorable, so the substitution cost more than it saved, before even asking whether customers notice the difference.
 
+```drawing
+id: FIG-BAR-00590
+# The extra input cost more than the oats saved
+text: Bars to compare. The cheaper mix saved: $3,000. The extra input cost: $3,000 and $1,500 more.
+stack max=4500 The cheaper mix saved
+- green 3000 $3,000
+stack max=4500 The extra input cost
+- gray 3000 $3,000
+- dark 1500 $1,500 more
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00178">
@@ -777,6 +1085,21 @@ What is Sun Bear Foods' total sales price variance for Year 2?
 
 The sales price variance is (actual price - budgeted price) × actual quantity, computed for each product and added. Granola's lower price cost \$30,000, and trail mix's higher price added \$38,400, a net \$8,400 favorable. Revenue was \$32,400 above budget, so the pounds sold explain the rest: a volume variance, measured in revenue, of \$24,000 favorable.
 
+```drawing
+id: FIG-BAR-00591
+# One price went down, and the other went up by more
+text: A table. Granola, Price change: ($0.30); Actual pounds: 100,000; Effect: ($30,000). Trail mix, Price change: 0.40; Actual pounds: 96,000; Effect: 38,400. Total, Effect: $8,400.
+table Product | Price change | Actual pounds | Effect
+- Granola | ($0.30) | 100,000 | ($30,000)
+- Trail mix | 0.40 | 96,000 | 38,400
+- (total) Total | | | $8,400
+[phone]
+table Product | Price | Effect
+- Granola | ($0.30) | ($30,000)
+- Trail mix | 0.40 | 38,400
+- (total) Total | | $8,400
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00179">
@@ -793,6 +1116,16 @@ Black Bear Outfitters' purchasing manager, who earns a bonus for favorable mater
   > The extra hours trace to the cheaper resin, so the manager who chose it, and who was rewarded for the price variance, should answer for the efficiency variance it caused.
 
 A variance is charged to the manager who could have influenced it, which is not always the department where it is recorded. The labor efficiency variance appears in production's report, but its cause is the lower-grade resin that purchasing bought to earn a favorable price variance. This is the classic chain of interrelated variances: a favorable materials price variance followed by unfavorable quantity and labor efficiency variances. Charging the efficiency variance to purchasing makes the purchasing manager weigh the whole cost of the decision.
+
+```drawing
+id: FIG-BAR-00592
+# The rework began with the purchase
+text: Three events in order. Purchasing buys a cheaper grade of resin, for a favorable price variance. The resin cracks during molding. Production's crews do rework, for an $8,000 unfavorable labor efficiency variance.
+timeline 0..10
+- 1.7 ^ w=480 Cheaper resin bought ;; Purchasing: favorable
+- 5 ^ w=420 It cracks in molding
+- 8.3 ^ w=480 Crews do rework ;; Production: __$8,000 unfavorable__
+```
 
 </MultipleChoice>
 
@@ -811,6 +1144,17 @@ Bear Co. applies fixed manufacturing overhead at \$10 a unit, based on a denomin
 
 The production volume variance is (14,000 - 12,000) × \$10 = \$20,000 favorable. Favorable is an arithmetic label: the plant made more units than its denominator level, but it sold only 11,000, so 3,000 units went into inventory with no demand to absorb them. Under absorption costing, those units carry 3,000 × \$10 = \$30,000 of fixed overhead to the balance sheet, so the manager's bonus measure rises while Bear holds inventory it may not be able to sell.
 
+```drawing
+id: FIG-BAR-00593
+# 3,000 units that no one has asked for
+text: A bar. 14,000 units made: 11,000 (sold), 3,000 (in inventory) and 12,000. The line is the denominator level. The units in inventory hold $30,000 of fixed overhead.
+stack max=14000 14,000 units made
+- gray 11000 11,000 ;; Sold
+- green 3000 3,000 ;; In inventory
+- (mark) 12000 12,000
+small The line is the denominator level. The units in inventory hold $30,000 of fixed overhead.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00181">
@@ -828,6 +1172,17 @@ Panda Industries' labor efficiency variance in its finishing department has been
 
 Large favorable variances deserve a look too. Here the likely cause is plain: the new fixture lets the crews work faster with no loss of quality, so the labor standard no longer describes the method in use. Panda should confirm the cause, update the standard so that future variances signal real departures, and consider using the fixture in other departments. Leaving an out-of-date standard in place would hide future inefficiency behind a favorable variance.
 
+```drawing
+id: FIG-BAR-00594
+# A favorable variance that lasts may mean an old standard
+text: Questions in order. Is it material? If no: Leave it alone. Did quality fall? If yes: Not a real saving. Is there a new method? If no: Look for another cause. At the end: The standard may need updating.
+fork
+- Is it material? | No > Leave it alone
+- Did quality fall? | Yes > Not a real saving
+- Is there a new method? | No > Look for another cause
+- (end) The standard may need updating
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00182">
@@ -844,5 +1199,17 @@ Polar Inc.'s contribution margin fell short of budget because it sold fewer unit
   > This measures a shift in the proportions of products sold, not units lost to competitors. Polar's shortfall is in the number of units.
 
 Name the cost driver, then choose the variance that isolates it. The shortfall in units is the sales quantity variance, which splits into a market size variance, for the shrinking market, and a market share variance, for Polar's share of the market that remained. Losing customers to competitors is a loss of share, so the market share variance answers the question.
+
+```drawing
+id: FIG-BAR-00595
+# Only one branch is about competitors
+text: Sales volume variance: Sales mix; Sales quantity; Market size: The market shrank; Market share: Customers lost to competitors.
+tree
+- Sales volume variance
+  - Sales mix
+  - Sales quantity
+    - Market size ;; The market shrank
+    - __Market share__ ;; Customers lost to competitors
+```
 
 </MultipleChoice>

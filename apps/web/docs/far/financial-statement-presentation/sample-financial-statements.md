@@ -111,6 +111,16 @@ At December 31, Year 2, Bear Co. owes \$800,000 on a term loan, payable in insta
 
 Debt is current to the extent it is due within one year of the balance sheet date (or the operating cycle, if longer). The term loan has \$100,000 due December 31, Year 3, and the note has \$20,000 due July 1, Year 3, so the current portion is \$120,000. The remaining \$880,000 (\$700,000 + \$180,000) is reported as long-term debt, less current portion.
 
+```drawing
+id: FIG-FAR-00729
+# One payment on each debt falls within a year
+text: A table. Term loan, Due in Year 3: $100,000; Due later: $700,000. Supplier's note, Due in Year 3: 20,000; Due later: 180,000. Total, Due in Year 3: $120,000; Due later: $880,000.
+table | Due in Year 3 | Due later
+- Term loan | $100,000 | $700,000
+- Supplier's note | 20,000 | 180,000
+- (total) Total | __$120,000__ | $880,000
+```
+
 </MultipleChoice>
 
 ### Income Statements {/* #income-statements */}
@@ -174,6 +184,27 @@ Bear Co.'s Year 2 records show gross profit of \$2,400,000, selling expenses of 
 
 Operating income is gross profit less operating expenses, \$2,400,000 - \$900,000 - \$700,000 = \$800,000, plus the \$15,000 gain on the equipment, for \$815,000. A gain or loss on the sale of property, plant, and equipment is included in operating income whenever the statement presents that subtotal. The gain on the securities, the interest income, and the interest expense arise from investing and financing, so they are reported as other income and expense, below operating income.
 
+```drawing
+id: FIG-FAR-00730
+# The equipment gain counts, and the securities gain does not
+text: A running total: Gross profit, $2,400,000; selling, minus $900,000; general, minus $700,000; gain on equipment, plus $15,000; operating income, $815,000. The gain on the securities and the interest come after operating income.
+bridge h=360 $
+- (start) Gross // profit | 2400000
+- Selling | -900000
+- General | -700000
+- Gain on // equipment | +15000
+- (total) Operating // income | 815000
+small The gain on the securities and the interest come after operating income.
+[phone]
+table | Amount
+- Gross profit | $2,400,000
+- Selling | (900,000)
+- General | (700,000)
+- Gain on equipment | 15,000
+- (total) Operating income | $815,000
+small The gain on the securities and the interest come after operating income.
+```
+
 </MultipleChoice>
 
 ### Statements of Comprehensive Income {/* #statements-of-comprehensive-income */}
@@ -215,6 +246,25 @@ Bear Co. holds available-for-sale debt securities. During Year 2, unrealized hol
   > This is the ending balance of accumulated other comprehensive income, \$15,000 + \$1,500. OCI is the change for the year, not the balance.
 
 Other comprehensive income is the year's unrealized holding gains less the reclassification of the gain realized on the sale, net of tax: (\$12,000 - \$10,000) × (1 - 25%) = \$1,500. Bear adds it to the \$15,000 beginning balance of accumulated other comprehensive income, which ends Year 2 at \$16,500.
+
+```drawing
+id: FIG-FAR-00731
+# The balance went from $15,000 to $16,500, up $1,500
+text: A running total: Beginning balance, $15,000; new gains, plus $9,000; realized gain, minus $7,500; ending balance, $16,500. Accumulated other comprehensive income. Both gains are net of 25% tax.
+bridge h=360 $
+- (start) Beginning // balance | 15000
+- New gains | +9000
+- Realized // gain | -7500
+- (total) Ending // balance | 16500
+small Accumulated other comprehensive income. Both gains are net of 25% tax.
+[phone]
+table | Amount
+- Beginning balance | $15,000
+- New gains | 9,000
+- Realized gain | (7,500)
+- (total) Ending balance | $16,500
+small Accumulated other comprehensive income. Both gains are net of 25% tax.
+```
 
 </MultipleChoice>
 
@@ -284,6 +334,25 @@ At December 31, Year 1, Bear Co. had retained earnings of \$1,621,000 and 200,00
 
 Retained earnings increases by net income and decreases by dividends. When Bear declared the dividend, it had 210,000 shares issued and 5,000 in the treasury, so 205,000 shares were outstanding and the dividend was \$1.20 × 205,000 = \$246,000. Retained earnings is \$1,621,000 + \$591,000 - \$246,000 = \$1,966,000. Other comprehensive income goes to accumulated other comprehensive income, not to retained earnings.
 
+```drawing
+id: FIG-FAR-00732
+# The dividend goes only to shares still outstanding
+text: A running total: January 1, 200,000; issued, plus 10,000; bought back, minus 5,000; paid a dividend, 205,000. 205,000 × $1.20 = $246,000.
+bridge h=360 min=190000
+- (start) January 1 | 200000
+- Issued | +10000
+- Bought back | -5000
+- (total) Paid a // dividend | 205000
+small The columns start at 190,000 shares. 205,000 × $1.20 = $246,000
+[phone]
+table | Shares
+- January 1 | 200,000
+- Issued | 10,000
+- Bought back | (5,000)
+- (total) Paid a dividend | 205,000
+small 205,000 × $1.20 = $246,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00981">
@@ -300,6 +369,17 @@ On October 1, Year 2, Bear Co. bought back 5,000 shares of its \$1 par common st
   > Under the cost method, treasury stock is carried at its cost of 5,000 × \$45 and subtracted in arriving at total stockholders' equity.
 
 Under the cost method, the purchase of treasury stock is debited to a treasury stock account at cost, \$225,000, and the balance sheet shows it as a deduction in stockholders' equity, usually after the other components. Common stock still shows all 210,000 shares issued, at par; the caption or a note says how many are held in the treasury.
+
+```drawing
+id: FIG-FAR-00733
+# Bear cannot own a part of itself
+text: A table. An investment?: No: own shares are not an asset. A cut in retained earnings?: No: it is not a dividend. A cut in common stock?: No: the shares are still issued. A deduction from equity?: Yes, at cost: $225,000.
+table Could it be | Answer
+- An investment? | No: own shares are not an asset
+- A cut in retained earnings? | No: it is not a dividend
+- A cut in common stock? | No: the shares are still issued
+- A deduction from equity? | __Yes, at cost: $225,000__
+```
 
 </MultipleChoice>
 
@@ -376,6 +456,18 @@ During Year 2, Bear Co. bought equipment for \$300,000 in cash and acquired more
 
 Investing activities report the cash paid and received for long-term assets and investments: -\$300,000 for equipment, +\$65,000 from the equipment sale, -\$150,000 for securities, and +\$110,000 from the securities sale, a net outflow of \$275,000. The equipment acquired with the note is a noncash investing and financing activity, disclosed separately.
 
+```drawing
+id: FIG-FAR-00734
+# Only the cash counts, in and out
+text: A table. Equipment, Cash in: $65,000; Cash out: $300,000. Securities, Cash in: 110,000; Cash out: 150,000. Supplier's note, Cash in: 0; Cash out: 0. Total, Cash in: $175,000; Cash out: $450,000. $450,000 - $175,000 = $275,000 used.
+table | Cash in | Cash out
+- Equipment | $65,000 | $300,000
+- Securities | 110,000 | 150,000
+- Supplier's note | 0 | 0
+- (total) Total | $175,000 | $450,000
+small $450,000 - $175,000 = $275,000 used
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00983">
@@ -392,6 +484,28 @@ Bear Co.'s Year 2 net income was \$591,000 after depreciation of \$180,000, pate
   > This adjusts for the noncash items but not for the changes in working capital: the \$169,000 increase in operating assets is subtracted and the \$85,000 increase in operating liabilities is added.
 
 Start with net income of \$591,000. Add depreciation, amortization, and deferred tax expense (\$220,000), which reduced net income without using cash; subtract the gains (\$25,000), whose cash is in investing activities; subtract the increase in operating assets (\$169,000); and add the increase in operating liabilities (\$85,000). Net cash provided by operating activities is \$702,000.
+
+```drawing
+id: FIG-FAR-00735
+# From net income to the cash behind it
+text: A running total: Net income, $591,000; noncash expenses, plus $220,000; gains, minus $25,000; operating assets, minus $169,000; operating liabilities, plus $85,000; operating cash, $702,000.
+bridge h=360 min=400000 $
+- (start) Net // income | 591000
+- Noncash // expenses | +220000
+- Gains | -25000
+- Operating // assets | -169000
+- Operating // liabilities | +85000
+- (total) Operating // cash | 702000
+small The columns start at $400,000.
+[phone]
+table | Amount
+- Net income | $591,000
+- Noncash expenses | 220,000
+- Gains | (25,000)
+- Operating assets | (169,000)
+- Operating liabilities | 85,000
+- (total) Operating cash | $702,000
+```
 
 </MultipleChoice>
 
@@ -487,6 +601,17 @@ Bear Co.'s deferred tax liability was \$137,000 at December 31, Year 1, and \$15
   > This includes the \$500 of deferred tax on the unrealized gains. That tax is charged to other comprehensive income along with the gains, not to income tax expense.
 
 Total income tax expense is current tax expense plus deferred tax expense. The deferred tax liability increased by \$20,500, but \$500 of the increase is the tax on unrealized gains reported in other comprehensive income, so it goes to OCI. Deferred tax expense is the \$20,000 increase from depreciation, and total income tax expense is \$177,000 + \$20,000 = \$197,000.
+
+```drawing
+id: FIG-FAR-00736
+# The tax follows the income it belongs to
+text: A table. Current tax, In net income: $177,000. Deferred, on depreciation, In net income: 20,000. Deferred, on securities, In OCI: $500. Tax, In net income: $197,000; In OCI: $500.
+table | In net income | In OCI
+- Current tax | $177,000 |
+- Deferred, on depreciation | 20,000 |
+- Deferred, on securities | | __$500__
+- (total) Tax | $197,000 | $500
+```
 
 </MultipleChoice>
 
@@ -625,6 +750,18 @@ Bear Co.'s income taxes payable was \$65,000 at the beginning of Year 2 and \$70
 
 Taxes payable rolls forward from \$65,000 by the current tax expense owed for the year, \$177,000, and the payments bring it to \$70,000, so Bear paid \$65,000 + \$177,000 - \$70,000 = \$172,000. Deferred tax expense never enters taxes payable; it is recorded in the deferred tax liability.
 
+```drawing
+id: FIG-FAR-00737
+# What Bear paid is what makes the account balance
+text: A T account of Income taxes payable: credit side, Start, $65,000; credit side, Current tax, $177,000; debit side, Paid, $172,000; credit side, End, $70,000. The $20,000 of deferred tax never enters this account.
+tacct Income taxes payable
+- right Start | 65,000
+- right Current tax | 177,000
+- left __Paid__ | 172,000
+- right (total) End | 70,000
+small The $20,000 of deferred tax never enters this account.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00986">
@@ -641,6 +778,19 @@ Polar Inc.'s accumulated depreciation was \$960,000 at January 1, Year 2, and \$
   > This treats the year's \$180,000 of depreciation as the accumulated depreciation on the equipment sold. The amount removed is found by rolling the account forward.
 
 Accumulated depreciation increases by depreciation expense and decreases when an asset is sold, so the amount removed is \$960,000 + \$180,000 - \$990,000 = \$150,000. The equipment's book value was \$200,000 - \$150,000 = \$50,000, and selling it for \$65,000 produced a \$15,000 gain.
+
+```drawing
+id: FIG-FAR-00738
+# The $65,000 covers the book value, with $15,000 over
+text: Bars to compare. Cost of the equipment: $200,000: $150,000 (accumulated depreciation) and $50,000 (book value). Sold for $65,000: $50,000 (book value) and $15,000 (gain). Depreciation removed: $960,000 + $180,000 - $990,000 = $150,000.
+stack max=200000 Cost of the equipment: $200,000
+- gray 150000 $150,000 ;; Accumulated depreciation
+- dark 50000 $50,000 ;; Book value
+stack max=200000 Sold for $65,000
+- dark 50000 $50,000 ;; Book value
+- green 15000 $15,000 ;; Gain
+small Depreciation removed: $960,000 + $180,000 - $990,000 = $150,000
+```
 
 </MultipleChoice>
 
@@ -861,6 +1011,19 @@ Panda Industries settles the restricted stock units that vest for its employees 
 
 When a company withholds shares from a vesting award to cover the employee's taxes and pays the tax in cash, the result is the same as delivering all the shares and buying some of them back. GAAP therefore classifies the cash paid to the taxing authority as a financing outflow, the treatment Apple's statement of cash flows shows on its first financing line.
 
+```drawing
+id: FIG-FAR-00739
+# Keeping the shares comes to the same as buying them back
+text: What Panda does: Keeps $400,000 of the shares; Pays $400,000 to the tax authorities. What it amounts to: Issues all the shares; Buys back $400,000 of them.
+buckets
+- What Panda does
+  - Keeps $400,000 of the shares
+  - Pays $400,000 to the tax authorities
+- What it amounts to
+  - Issues all the shares
+  - __Buys back $400,000 of them__
+```
+
 </MultipleChoice>
 
 ### Costco {/* #costco */}
@@ -1015,6 +1178,19 @@ Polar Inc. operates warehouse clubs and charges an annual membership fee of \$60
   > This recognizes the whole fee when it is collected. The fee pays for a year of access, so it is earned over that year.
 
 The fees total 20,000 × \$60 = \$1,200,000. Membership gives the right to shop for a year, so Polar recognizes the fee ratably over the membership period. By December 31, Year 2, three months have passed, so \$300,000 is revenue, and the remaining \$900,000 is a liability, deferred membership fees, until it is earned in Year 3.
+
+```drawing
+id: FIG-FAR-00740
+# Three of the twelve months had passed by year-end
+text: A timeline. October 1, Year 2. December 31. September 30, Year 3. A period: $300,000. A period: $900,000 is still deferred. The $300,000 is Year 2 revenue.
+timeline 0..12 pad=130
+- 0 October 1, Year 2
+- 3 December 31
+- 12 September 30, Year 3
+- span green 0..3 $300,000
+- span gray 3..12 $900,000 is still deferred
+small The $300,000 is Year 2 revenue.
+```
 
 </MultipleChoice>
 
@@ -1275,6 +1451,25 @@ Kodiak Bank, a commercial bank, reports the following for Year 2: interest incom
 
 A bank's revenue is reported net of the interest it pays: net interest income is \$9,000,000 - \$3,500,000 = \$5,500,000, and adding noninterest revenue of \$2,000,000 gives total net revenue of \$7,500,000. The provision for credit losses and noninterest expense come after that subtotal.
 
+```drawing
+id: FIG-FAR-00741
+# A bank's revenue is net of the interest it pays
+text: A running total: Interest income, $9,000,000; interest expense, minus $3,500,000; noninterest revenue, plus $2,000,000; total net revenue, $7,500,000. The provision and noninterest expense come after this subtotal.
+bridge h=360 $
+- (start) Interest // income | 9000000
+- Interest // expense | -3500000
+- Noninterest // revenue | +2000000
+- (total) Total net // revenue | 7500000
+small The provision and noninterest expense come after this subtotal.
+[phone]
+table | Amount
+- Interest income | $9,000,000
+- Interest expense | (3,500,000)
+- Noninterest revenue | 2,000,000
+- (total) Total net revenue | $7,500,000
+small The provision and noninterest expense come after this subtotal.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00990">
@@ -1315,6 +1510,15 @@ At December 31, Year 2, Bear Co. holds available-for-sale debt securities with a
 
 The unrealized gain is \$460,000 - \$438,000 = \$22,000. It is not taxable until the securities are sold, so Bear records a deferred tax liability of 25% × \$22,000 = \$5,500 and charges it to OCI along with the gain. Accumulated other comprehensive income is the net \$16,500.
 
+```drawing
+id: FIG-FAR-00742
+# A quarter of the gain is the tax to come
+text: A bar. Unrealized gain: $22,000: $16,500 (accumulated other comprehensive income) and $5,500 (deferred tax liability).
+stack max=22000 Unrealized gain: $22,000
+- green 16500 $16,500 ;; Accumulated other comprehensive income
+- gray 5500 $5,500 ;; Deferred tax liability
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00992">
@@ -1331,6 +1535,25 @@ Bear Co.'s Year 2 net sales, all on credit, were \$6,000,000, and its credit los
   > This adds the increase in receivables. A rising balance means some sales were not yet collected, so the increase is subtracted.
 
 Gross receivables increase by credit sales and decrease by collections and write-offs: \$600,000 + \$6,000,000 - collections - \$30,000 = \$680,000, so collections are \$5,890,000. The credit loss expense changes the allowance, not gross receivables, so it does not enter the computation.
+
+```drawing
+id: FIG-FAR-00743
+# Whatever is not still owed or written off was collected
+text: A running total: Owed during the year, $6,600,000; written off, minus $30,000; still owed at year-end, minus $680,000; collected, $5,890,000. $600,000 + $6,000,000 = $6,600,000.
+bridge h=360 min=5000000 $
+- (start) Owed during // the year | 6600000
+- Written off | -30000
+- Still owed at // year-end | -680000
+- (total) Collected | 5890000
+small The columns start at $5,000,000. $600,000 + $6,000,000 = $6,600,000
+[phone]
+table | Amount
+- Owed during the year | $6,600,000
+- Written off | (30,000)
+- Still owed at year-end | (680,000)
+- (total) Collected | $5,890,000
+small $600,000 + $6,000,000 = $6,600,000
+```
 
 </MultipleChoice>
 
@@ -1349,6 +1572,26 @@ Bear Co.'s Year 2 cost of goods sold was \$3,600,000. During Year 2 its inventor
 
 Purchases are cost of goods sold plus the increase in inventory, \$3,600,000 + \$90,000 = \$3,690,000. Payments are purchases less the increase in accounts payable, \$3,690,000 - \$60,000 = \$3,630,000.
 
+```drawing
+id: FIG-FAR-00744
+# From goods sold, to goods bought, to cash paid
+text: A running total: Cost of goods sold, $3,600,000; inventory rose, plus $90,000; purchases, $3,690,000; payables rose, minus $60,000; cash paid, $3,630,000.
+bridge h=360 min=3500000 $
+- (start) Cost of // goods sold | 3600000
+- Inventory // rose | +90000
+- (total) Purchases | 3690000
+- Payables // rose | -60000
+- (total) Cash paid | 3630000
+small The columns start at $3,500,000.
+[phone]
+table | Amount
+- Cost of goods sold | $3,600,000
+- Inventory rose | 90,000
+- (total) Purchases | $3,690,000
+- Payables rose | (60,000)
+- (total) Cash paid | $3,630,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00994">
@@ -1366,6 +1609,28 @@ At December 31, Year 1, Bear Co.'s total stockholders' equity was \$2,636,000. I
 
 Total equity changes by comprehensive income (net income plus OCI), by transactions with owners (stock issued and treasury stock bought), and by dividends: \$2,636,000 + \$591,000 + \$1,500 + \$400,000 - \$225,000 - \$246,000 = \$3,157,500.
 
+```drawing
+id: FIG-FAR-00745
+# Everything that moved Bear's equity in Year 2
+text: A running total: Start of Year 2, $2,636,000; net income and OCI, plus $592,500; stock issued, plus $400,000; treasury stock, minus $225,000; dividends, minus $246,000; end of Year 2, $3,157,500.
+bridge h=360 min=2400000 $
+- (start) Start of // Year 2 | 2636000
+- Net income // and OCI | +592500
+- Stock // issued | +400000
+- Treasury // stock | -225000
+- Dividends | -246000
+- (total) End of // Year 2 | 3157500
+small The columns start at $2,400,000.
+[phone]
+table | Amount
+- Start of Year 2 | $2,636,000
+- Net income and OCI | 592,500
+- Stock issued | 400,000
+- Treasury stock | (225,000)
+- Dividends | (246,000)
+- (total) End of Year 2 | $3,157,500
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00995">
@@ -1382,5 +1647,16 @@ Bear Co. declared and paid all of its Year 2 cash dividends in December, Year 2.
   > The equity statement deducts the dividends declared from retained earnings, and the cash flow statement reports the dividends paid as a financing outflow.
 
 The equity statement shows dividends declared, and the statement of cash flows shows dividends paid in financing activities. Bear declared and paid its dividends in the same year, so the same \$246,000 appears in both. The other items affect equity only through net income or AOCI, or never reach the equity statement as a line of their own.
+
+```drawing
+id: FIG-FAR-00746
+# Only the dividends are a line in both
+text: A table. OCI, Changes in equity: Yes; Cash flows: No. Gain on equipment, Changes in equity: No; Cash flows: Yes. Deferred taxes, Changes in equity: No; Cash flows: Yes. Dividends, Changes in equity: Yes; Cash flows: Yes.
+table Year 2 amount | Changes in equity | Cash flows
+- OCI | Yes | No
+- Gain on equipment | No | Yes
+- Deferred taxes | No | Yes
+- Dividends | __Yes__ | __Yes__
+```
 
 </MultipleChoice>

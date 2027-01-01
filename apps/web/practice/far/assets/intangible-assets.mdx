@@ -37,6 +37,20 @@ Panda expects its brand to generate sales for at least 20 years. What total amou
 
 Whether an intangible is recognized depends on how it was obtained. A customer list bought from a third party is capitalized at cost, \$40,000. Internally developed intangibles are generally expensed, so the research, the brand campaign, and the training are Year 2 expenses. The exception is the direct cost of obtaining legal protection for an internally developed intangible: the \$12,000 of legal and filing fees is capitalized as the patent's cost. Panda capitalizes \$40,000 + \$12,000 = \$52,000.
 
+```drawing
+id: FIG-FAR-00938
+# What Panda bought counts, and what it built mostly does not
+text: Asset: $52,000: Customer list it bought: $40,000; Legal and filing fees: $12,000. Expense: $188,000: Research: $150,000; Its own brand: $30,000; Training: $8,000.
+buckets
+- Asset: $52,000
+  - Customer list // it bought: $40,000
+  - Legal and filing // fees: $12,000
+- Expense: $188,000
+  - Research: $150,000
+  - Its own brand: $30,000
+  - Training: $8,000
+```
+
 </MultipleChoice>
 
 ## Intangibles Bought with Other Assets {/* #intangibles-bought-with-other-assets */}
@@ -57,6 +71,23 @@ On April 1, Year 2, Grizzly Inc. paid \$270,000, plus \$6,000 of legal fees, for
   > The \$276,000 total cost, including the legal fees, times the patent's share of the assets' total fair value (\$120,000 ÷ \$240,000 = 50%). An asset acquisition creates no goodwill.
 
 In an asset acquisition, cost includes the direct costs of the acquisition: \$270,000 + \$6,000 = \$276,000. That cost is allocated by relative fair value, so the \$36,000 by which it exceeds the assets' \$240,000 total fair value is spread over them rather than recorded as goodwill. The patent gets 50%, or \$138,000; the customer list gets \$92,000 and the equipment \$46,000. The seller's carrying amount plays no part.
+
+```drawing
+id: FIG-FAR-00939
+# The extra $36,000 is spread over the assets, not goodwill
+text: A table. Patent, Fair value: $120,000; Share: One half; Cost: $138,000. Customer list, Fair value: 80,000; Share: One third; Cost: 92,000. Equipment, Fair value: 40,000; Share: One sixth; Cost: 46,000. Total, Fair value: $240,000; Cost: $276,000.
+table | Fair value | Share | Cost
+- Patent | $120,000 | One half | __$138,000__
+- Customer list | 80,000 | One third | 92,000
+- Equipment | 40,000 | One sixth | 46,000
+- (total) Total | $240,000 | | $276,000
+[phone]
+table | Fair value | Cost
+- Patent | $120,000 | __$138,000__
+- Customer list | 80,000 | 92,000
+- Equipment | 40,000 | 46,000
+- (total) Total | $240,000 | $276,000
+```
 
 </MultipleChoice>
 
@@ -79,6 +110,18 @@ On January 1, Year 1, Bear Co. bought a patent for \$180,000 with a remaining le
 
 Bear amortized \$18,000 a year for Years 1 to 3 over the 10-year useful life, leaving a carrying amount of \$126,000 at January 1, Year 4. The revision is a change in estimate, applied prospectively. The new amortization period is the shorter of the revised 14-year useful life and the 12 years left of the patent's legal life, so 12 years: \$126,000 ÷ 12 = \$10,500. The fair value does not enter the computation, because amortization spreads the carrying amount.
 
+```drawing
+id: FIG-FAR-00940
+# The law stops the patent before its useful life ends
+text: Bars to compare. Revised useful life: 14 years. Legal life that is left: 15 years less 3: 12 years. $126,000 over 12 years is $10,500 a year.
+stack max=14 Revised useful life
+- gray 14 14 years
+stack max=14 Legal life that is left: 15 years less 3
+- green 12 12 years
+- (hatch) 2
+small $126,000 over 12 years is $10,500 a year.
+```
+
 </MultipleChoice>
 
 ## Residual Value {/* #residual-value */}
@@ -99,6 +142,16 @@ On January 1, Year 1, Kodiak Corp. paid \$420,000 for a 15-year distribution lic
   > This assumes a residual value of zero. That is the rule unless a third party has committed to buy the asset or an existing market gives its value, and here a buyer has signed a binding agreement.
 
 The residual value of a finite-lived intangible is zero unless the asset will be useful to another entity at the end of the company's use and either a third party has committed to buy it or an existing market gives its value. The other distributor's binding agreement meets that test on its own, even with no market. The residual value is the expected fair value at the end of Year 8 less disposal costs: \$100,000 - \$4,000 = \$96,000. Amortization runs over the 8-year useful life, which is shorter than the 15-year term: (\$420,000 - \$96,000) ÷ 8 = \$40,500.
+
+```drawing
+id: FIG-FAR-00941
+# A binding offer leaves less to amortize
+text: A bar. The license: $420,000: $324,000 (amortized over 8 years: $40,500 a year) and $96,000 (residual value). The buyer's $100,000, less $4,000 to transfer it, is $96,000.
+stack max=420000 The license: $420,000
+- green 324000 $324,000 ;; Amortized over 8 years: $40,500 a year
+- gray 96000 $96,000 ;; Residual value
+small The buyer's $100,000, less $4,000 to transfer it, is $96,000.
+```
 
 </MultipleChoice>
 
@@ -121,6 +174,26 @@ On January 1, Year 1, Grizzly Inc. bought a patent for \$160,000 with a remainin
 
 The patent is amortized over the shorter of its 8-year useful life and its legal life: \$160,000 ÷ 8 = \$20,000 a year. After three years, the carrying amount at December 31, Year 3, is \$100,000. The undiscounted cash flows of \$84,000 are less than that, so the patent fails the recoverability test and is written down to its \$60,000 fair value, a \$40,000 loss. The \$60,000 is the new cost basis, amortized over the 5 remaining years: \$12,000 in Year 4.
 
+```drawing
+id: FIG-FAR-00942
+# Cash flows find the loss, and fair value measures it
+text: Columns. Carrying amount: $100,000. Undiscounted cash flows: $84,000. Fair value: $60,000. The loss is $40,000. The $60,000 is then spread over 5 years.
+columns h=360 $
+- gray Carrying // amount | 100000
+- dark Undiscounted // cash flows | 84000
+- green Fair value | 60000
+small The loss is $40,000. The $60,000 is then spread over 5 years.
+[phone]
+stack max=100000 Carrying amount
+- gray 100000 $100,000
+stack max=100000 Undiscounted cash flows
+- dark 84000 $84,000
+stack max=100000 Fair value
+- green 60000 $60,000
+- (hatch) 40000 $40,000 loss
+small The $60,000 is then spread over 5 years: $12,000 a year.
+```
+
 </MultipleChoice>
 
 ## Indefinite-Lived Intangibles and Goodwill {/* #indefinite-lived-intangibles-and-goodwill */}
@@ -141,6 +214,23 @@ Bear Co. does not amortize a trademark that cost \$500,000, because it intends a
   > The trademark is written down from \$500,000 to its \$420,000 fair value and, still indefinite-lived, is not amortized. The later rise in fair value is not recognized.
 
 An indefinite-lived intangible is not amortized, and it is tested for impairment at least annually by comparing its carrying amount with its fair value; undiscounted cash flows play no part. At December 31, Year 3, the \$500,000 carrying amount exceeds the \$420,000 fair value, so Bear recognizes an \$80,000 loss. The loss does not make the trademark's life finite, so it is not amortized in Year 4. At December 31, Year 4, the \$430,000 fair value exceeds the \$420,000 carrying amount, so there is no further loss, and an impairment loss is never reversed. The carrying amount stays at \$420,000.
+
+```drawing
+id: FIG-FAR-00943
+# A better Year 4 does not bring the loss back
+text: Columns. End of Year 3: $500,000 (Carrying amount), $420,000 (Fair value). End of Year 4: $420,000 (Carrying amount), $430,000 (Fair value).
+columns h=360 min=300000 $
+- (legend) gray Carrying amount
+- (legend) green Fair value
+- End of Year 3 | 500000 | 420000
+- End of Year 4 | 420000 | 430000
+small The columns start at $300,000.
+[phone]
+table At the end of | Year 3 | Year 4
+- Carrying amount | $500,000 | $420,000
+- Fair value | 420,000 | 430,000
+- (total) Loss | __$80,000__ | $0
+```
 
 </MultipleChoice>
 
@@ -163,6 +253,17 @@ On July 1, Year 1, Polar Co. paid \$120,000 for a perpetual license for internal
 
 Polar allocates the \$120,000 price by relative fair value. The elements' fair values total \$144,000, so each is assigned \$120,000 ÷ \$144,000, or five-sixths, of its separate price: \$90,000 to the license, \$20,000 to maintenance, and \$10,000 to training. Only the license is capitalized, and it is amortized from July 1: \$90,000 ÷ 5 × 6/12 = \$9,000. Maintenance covers July 1, Year 1, to June 30, Year 2, so \$10,000 is expensed in Year 1 and \$10,000 is prepaid. Training is expensed when it takes place, \$10,000. Year 1 expense is \$9,000 + \$10,000 + \$10,000 = \$29,000.
 
+```drawing
+id: FIG-FAR-00944
+# Each part of the bundle has its own way to expense
+text: A table. License, over five years, Its share: $90,000; Year 1 expense: $9,000. Maintenance, over one year, Its share: 20,000; Year 1 expense: 10,000. Training, in August, Its share: 10,000; Year 1 expense: 10,000. Total, Its share: $120,000; Year 1 expense: $29,000.
+table | Its share | Year 1 expense
+- License, over five years | $90,000 | $9,000
+- Maintenance, over one year | 20,000 | 10,000
+- Training, in August | 10,000 | 10,000
+- (total) Total | $120,000 | $29,000
+```
+
 </MultipleChoice>
 
 ## Cloud Computing Arrangements {/* #cloud-computing-arrangements */}
@@ -183,6 +284,19 @@ Grizzly Inc. has a four-year hosting arrangement that is a service contract and 
   > This gets the balance sheet right but not the income statement. The amortization is presented in the same line as the hosting fees, not in a separate amortization line.
 
 In a hosting arrangement that is a service contract, the customer has bought a service, not software. Implementation costs from the application development stage, such as configuration and integration, are capitalized, but the presentation keeps everything about the arrangement together. The asset is presented in the same balance sheet line as prepaid hosting fees, and its straight-line amortization over the four-year term, \$20,000 a year, appears in the same income statement line as the hosting fees.
+
+```drawing
+id: FIG-FAR-00945
+# The costs of a service go wherever its fees go
+text: A table. On the balance sheet, If Grizzly had the software: Intangible assets; A hosting service: With prepaid hosting fees. On the income statement, If Grizzly had the software: Amortization expense; A hosting service: Hosting fee expense.
+table | If Grizzly had the software | A hosting service
+- On the balance sheet | Intangible assets | With prepaid hosting fees
+- On the income statement | Amortization expense | __Hosting fee expense__
+[phone]
+table | Software | Hosting service
+- Asset | Intangible assets | With prepaid hosting fees
+- Expense | Amortization | __Hosting fees__
+```
 
 </MultipleChoice>
 
@@ -220,6 +334,17 @@ Cr. Cash[a] 30,000
 Cr. Note payable[l] 66,550
 ```
 
+```drawing
+id: FIG-FAR-00946
+# Part of the note is interest, not franchise
+text: A bar. All that Kodiak will pay up front and on the note: $30,000 (cash), $50,000 (the note, worth today) and $16,550 (interest). $80,000 over 10 years is $8,000. Interest is 10% of $50,000.
+stack max=96550 All that Kodiak will pay up front and on the note
+- gray 30000 $30,000 ;; Cash
+- green 50000 $50,000 ;; The note, worth today
+- (hatch) 16550 $16,550 ;; Interest
+small $80,000 over 10 years is $8,000. Interest is 10% of $50,000.
+```
+
 </MultipleChoice>
 
 ## Costs That Are Always Expensed {/* #costs-that-are-always-expensed */}
@@ -250,6 +375,16 @@ For tax purposes, Kodiak will deduct part of its organization costs and amortize
 
 Organization costs, the costs of forming a new entity, are expensed as incurred under ASC 720, even though tax law lets part of them be amortized. Kodiak's organization costs are the legal fees for the charter and bylaws and the state fees: \$14,000 + \$3,000 = \$17,000. The stock issue costs are not organization costs: they reduce the amount credited to additional paid-in capital. The trucks are capitalized as property, plant, and equipment.
 
+```drawing
+id: FIG-FAR-00947
+# Forming the company is an expense, and the rest is not
+text: A bar. What Kodiak spent before April 1: $82,000: $17,000 (forming it: expense), $25,000 (issuing stock: less paid-in capital) and $40,000 (trucks: an asset).
+stack max=82000 What Kodiak spent before April 1: $82,000
+- green 17000 $17,000 ;; Forming it: // expense
+- gray 25000 $25,000 ;; Issuing stock: // less paid-in capital
+- dark 40000 $40,000 ;; Trucks: an asset
+```
+
 </MultipleChoice>
 
 ## Advertising Costs {/* #advertising-costs */}
@@ -271,6 +406,23 @@ Bear Co. expenses advertising production costs as incurred. In October, Year 1, 
 
 Production costs are expensed either as incurred or the first time the advertising takes place, and Bear's policy is as incurred, so the \$50,000 is a Year 1 expense even though the commercials have not aired. Communication costs are expensed when the advertising runs, not when they are paid: the December airtime (\$24,000) and the December magazine space (\$9,000) are Year 1 expenses, and the \$48,000 for February and March is prepaid advertising at December 31, Year 1. Advertising expense is \$50,000 + \$24,000 + \$9,000 = \$83,000.
 
+```drawing
+id: FIG-FAR-00948
+# Airtime is an expense in the month it runs
+text: A timeline of six months, from October, Year 1, to March, Year 2. The $50,000 of production is an expense in October. The $33,000 of airtime and magazine space runs in December and is a Year 1 expense. The $48,000 of airtime for February and March is prepaid when Year 1 ends.
+timeline 0..6 pad=0
+- year gray 0..1 October
+- year gray 1..2 November
+- year gray 2..3 December
+- year gray 3..4 January
+- year gray 4..5 February
+- year gray 5..6 March
+- 0.75 w=270 Production ;; $50,000 expense
+- 3 w=300 December 31 ;; Year 1 ends
+- span green 2..3 $33,000
+- span gray 4..6 $48,000, prepaid
+```
+
 </MultipleChoice>
 
 ## Crypto Assets {/* #crypto-assets */}
@@ -291,5 +443,22 @@ Bear Co. bought 4 units of a crypto asset for \$10,000 each in Year 1 and 2 unit
   > The 4 units gain \$4,500 each from their \$8,000 fair value at the start of the year, and the 2 units bought in June gain \$1,500 each from their cost. The NFT stays at cost.
 
 Bear's fungible crypto asset meets all six conditions, so it is measured at fair value, with changes recognized in net income. The 4 units held all year rise from \$8,000 to \$12,500: 4 × \$4,500 = \$18,000. The 2 units bought on June 1 rise from their \$11,000 cost: 2 × \$1,500 = \$3,000. The total gain is \$21,000. The NFT is not fungible, so it fails one of the conditions and is carried at cost less impairment; its rise in fair value is not recognized.
+
+```drawing
+id: FIG-FAR-00949
+# The gain starts from the amount already on the books
+text: A table. 4 units held all year, From: $8,000; To: $12,500; Gain: $18,000. 2 units bought in June, From: 11,000; To: 12,500; Gain: 3,000. The NFT, From: 15,000; To: 21,000; Gain: Not counted. In net income, Gain: $21,000.
+table | From | To | Gain
+- 4 units held all year | $8,000 | $12,500 | $18,000
+- 2 units bought in June | 11,000 | 12,500 | 3,000
+- The NFT | 15,000 | 21,000 | __Not counted__
+- (total) In net income | | | $21,000
+[phone]
+table | Up, each | Gain
+- 4 held all year | $4,500 | $18,000
+- 2 bought in June | 1,500 | 3,000
+- The NFT | None | 0
+- (total) In net income | | $21,000
+```
 
 </MultipleChoice>

@@ -27,6 +27,16 @@ Kodiak Corp. is the only supplier of a key part for Grizzly Inc.'s plant. To kee
 
 A promise to answer for another person's debt must ordinarily be in writing under the Statute of Frauds. The main purpose rule is an exception: when the promisor's main purpose is to benefit itself, an oral promise is enforceable. Grizzly promised to pay Kodiak's loan to keep its only supplier, and so its own plant, running, so the phone call is enough. Because Grizzly promised to pay as soon as Kodiak missed a payment, it stands in the position of a guarantor of payment, and Polar Bank may collect from it now without first suing Kodiak, even though Kodiak has other assets.
 
+```drawing
+id: FIG-REG-00649
+# Grizzly was saving its own plant
+text: Questions in order. Did Grizzly promise to pay another's debt? If no: No writing needed. Was it mainly to help Kodiak? If yes: A writing is needed. At the end: For itself, so a call is enough.
+fork
+- Did Grizzly promise to pay another's debt? | No > No writing needed
+- Was it mainly to help Kodiak? | Yes > A writing is needed
+- (end) For itself, so a call is enough
+```
+
 </MultipleChoice>
 
 ## The Surety's Rights {/* #the-suretys-rights */}
@@ -47,6 +57,18 @@ Kodiak Corp. owes Polar Bank \$60,000 on a loan that came due on March 1. Grizzl
   > Contribution lets a co-surety recover from the others only after it has paid more than its own share. Grizzly has paid nothing.
 
 A surety has four rights, and only one is available before it pays. Exoneration lets a surety ask a court to compel the debtor to pay a debt that is due, so the surety need not pay first and then chase the debtor. Kodiak's loan is due and Kodiak has the money, so Grizzly may seek exoneration now. Reimbursement and subrogation arise only after Grizzly pays Polar Bank, and contribution only after it pays more than its share of the debt.
+
+```drawing
+id: FIG-REG-00650
+# Only one right comes before Grizzly pays
+text: A timeline. March 1: Kodiak's loan is due. Later: Grizzly pays the $60,000. A period: Exoneration. A period: The other three rights. The others are reimbursement, subrogation, and contribution.
+timeline 0..10
+- 1 w=320 March 1 ;; Kodiak's loan is due
+- 6 w=400 Later ;; Grizzly pays the $60,000
+- span green 1..6 __Exoneration__
+- span gray 6..10 The other three rights
+small The others are reimbursement, subrogation, and contribution.
+```
 
 </MultipleChoice>
 
@@ -69,6 +91,23 @@ Ben borrows \$15,000 from Polar Bank to buy a used truck, and Grizzly Inc. signs
 
 A surety can raise most defenses the debtor could raise on the contract, plus defenses of its own, but not defenses personal to the debtor. Fraud or duress by the creditor on the surety is the surety's own defense, so Polar Bank's lie about Ben's finances lets Grizzly avoid liability. Ben's minority is personal to Ben, and his bankruptcy is the risk Grizzly agreed to bear. Ben's own fraud on Grizzly is no defense against Polar Bank, which did not know of it.
 
+```drawing
+id: FIG-REG-00651
+# Who lied makes all the difference
+text: A table. Ben was a minor, Whose problem it is: Ben's own defense; A defense?: No. Ben is bankrupt, Whose problem it is: The risk Grizzly took; A defense?: No. Ben lied to Grizzly, Whose problem it is: Between Ben and Grizzly; A defense?: No. Polar Bank lied to Grizzly, Whose problem it is: The bank's own fraud; A defense?: Yes.
+table What happened | Whose problem it is | A defense?
+- Ben was a minor | Ben's own defense | No
+- Ben is bankrupt | The risk Grizzly took | No
+- Ben lied to Grizzly | Between Ben and Grizzly | No
+- Polar Bank lied to Grizzly | __The bank's own fraud__ | Yes
+[phone]
+table Fact | What it is | Defense?
+- Ben's age | Ben's defense | No
+- Bankruptcy | Grizzly's risk | No
+- Ben's lie | Ben's fraud | No
+- Bank's lie | __Its own fraud__ | Yes
+```
+
 </MultipleChoice>
 
 ## Co-Sureties {/* #co-sureties */}
@@ -90,6 +129,24 @@ Kodiak Corp. borrows \$60,000 from Polar Bank. Grizzly Inc. guarantees the loan 
 
 Co-sureties share a loss in proportion to the maximum each agreed to guarantee. The limits total \$60,000 + \$20,000 = \$80,000, so Grizzly bears 75% and Panda 25%. Of the \$60,000 loss, Panda's share is 25% × \$60,000 = \$15,000 and Grizzly's is \$45,000. Polar Bank could collect from each surety up to its limit, so Panda paid \$20,000, \$5,000 more than its share, and Grizzly paid \$40,000, \$5,000 less than its share. Through contribution, Panda recovers \$5,000 from Grizzly, which leaves each with its share.
 
+```drawing
+id: FIG-REG-00652
+# Panda paid more than its share, and Grizzly less
+text: A table. Limit, Grizzly: $60,000; Panda: $20,000. Share of the limits, Grizzly: 75%; Panda: 25%. Share of the $60,000 loss, Grizzly: $45,000; Panda: $15,000. Paid to the bank, Grizzly: 40,000; Panda: 20,000. To even it out, Grizzly: Pays $5,000; Panda: Gets $5,000.
+table | Grizzly | Panda
+- Limit | $60,000 | $20,000
+- Share of the limits | 75% | 25%
+- Share of the $60,000 loss | $45,000 | $15,000
+- Paid to the bank | 40,000 | 20,000
+- (total) To even it out | Pays $5,000 | __Gets $5,000__
+[phone]
+table | Grizzly | Panda
+- Limit | $60,000 | $20,000
+- Share | 45,000 | 15,000
+- Paid | 40,000 | 20,000
+- (total) Then | Pays $5,000 | __Gets $5,000__
+```
+
 </MultipleChoice>
 
 ## Classifying Collateral {/* #classifying-collateral */}
@@ -110,6 +167,21 @@ Ben, a farmer, gives Polar Bank a security interest in the wheat he grew and har
   > This misclassifies both. The combine is not a crop, livestock, or a product of them, and wheat held by the farmer who grew it is farm products, not inventory.
 
 Article 9 classifies goods by how the debtor uses or holds them. Crops, livestock, and their unmanufactured products held by a debtor in a farming operation are farm products, so Ben's harvested wheat is farm products even though he holds it for sale. The same wheat would become inventory once a grain dealer bought it to resell. Goods that are not consumer goods, inventory, or farm products are equipment, and the combine, used in Ben's farming business, is the typical example.
+
+```drawing
+id: FIG-REG-00653
+# The class depends on what its owner does with it
+text: A table. The wheat, Who holds it, and why: Ben grew it, and will sell it; Class: Farm products. The combine, Who holds it, and why: Ben uses it to harvest; Class: Equipment. The same wheat, later, Who holds it, and why: A dealer bought it to resell; Class: Inventory.
+table What | Who holds it, and why | Class
+- The wheat | Ben grew it, and will sell it | __Farm products__
+- The combine | Ben uses it to harvest | __Equipment__
+- The same wheat, later | A dealer bought it to resell | Inventory
+[phone]
+table What | Its holder | Class
+- Wheat | Grew it | __Farm products__
+- Combine | Uses it | __Equipment__
+- Wheat, later | Resells it | Inventory
+```
 
 </MultipleChoice>
 
@@ -140,6 +212,18 @@ What is the total value of the property subject to Polar Bank's security interes
 
 An after-acquired property clause attaches the security interest to each new item of inventory as soon as the debtor gets rights in it, with no new agreement, so Polar Bank's interest reaches the \$180,000 of inventory Grizzly bought after January 2. The interest also follows the collateral into its identifiable proceeds, whether or not the agreement mentions them, and cash kept in an account that holds nothing else is identifiable. The equipment is outside the agreement. The collateral totals \$180,000 + \$45,000 = \$225,000. The \$200,000 of original inventory is gone: customers who bought it in the ordinary course took it free of the security interest.
 
+```drawing
+id: FIG-REG-00654
+# The bank's claim moves on to new goods and to the cash
+text: Bars to compare. What Grizzly holds in December: $180,000 (new inventory), $45,000 (cash from sales) and $70,000 (equipment: not covered). What it held on January 2: $200,000 (sold to customers, who own it free of the claim).
+stack max=295000 What Grizzly holds in December
+- green 180000 $180,000 ;; New inventory
+- green 45000 $45,000 ;; Cash from sales
+- (hatch) 70000 $70,000 ;; Equipment: not covered
+stack max=295000 What it held on January 2
+- (hatch) 200000 $200,000 ;; Sold to customers, who own it free of the claim
+```
+
 </MultipleChoice>
 
 ## Perfection {/* #perfection */}
@@ -160,6 +244,23 @@ Each of the following secured parties holds a security interest that has attache
   > A purchase money security interest in consumer goods is perfected automatically as soon as it attaches, with no filing.
 
 The method of perfection depends on the collateral. Filing works for most collateral, but a deposit account taken as original collateral can be perfected only by control, and money only by possession, so the two filings accomplish nothing. A purchase money security interest in consumer goods is perfected automatically when it attaches, so Polar Co.'s interest in the refrigerator Ava uses in her kitchen is perfected with no filing. Automatic perfection does not extend to cars and other goods covered by a certificate of title, where the lien must be noted on the title.
+
+```drawing
+id: FIG-REG-00655
+# Each kind of collateral has its own way
+text: A table. A checking account, It takes: Control; What was done: A filing; Perfected?: No. Cash in a safe, It takes: Possession; What was done: A filing; Perfected?: No. Ava's car, It takes: A note on the title; What was done: Nothing; Perfected?: No. Ava's refrigerator, It takes: Nothing more; What was done: Nothing; Perfected?: Yes.
+table Collateral | It takes | What was done | Perfected?
+- A checking account | Control | A filing | No
+- Cash in a safe | Possession | A filing | No
+- Ava's car | A note on the title | Nothing | No
+- Ava's refrigerator | __Nothing more__ | Nothing | Yes
+[phone]
+table Collateral | It takes | Done?
+- Bank account | Control | No
+- Cash | Possession | No
+- Car | The title | No
+- Refrigerator | __Nothing__ | Yes
+```
 
 </MultipleChoice>
 
@@ -182,6 +283,17 @@ On January 10, Polar Bank filed a financing statement covering its security inte
 
 Polar Bank's interest attached to the refrigerators when Panda acquired them, under its after-acquired property clause, and was perfected by its January 10 filing. Ordinarily the first to file or perfect wins. A purchase money security interest in inventory can take priority over an earlier perfected interest, but only if it is perfected when the debtor receives the goods and the PMSI holder notifies the earlier secured party. Kodiak filed in time but never sent notice, so the exception does not apply, and Polar Bank, which filed first, has priority.
 
+```drawing
+id: FIG-REG-00656
+# For inventory, filing in time is not enough
+text: Questions in order. Did Polar Bank file first? If no: Kodiak comes first. Had Kodiak filed by June 1, the delivery? If no: Polar Bank comes first. Did Kodiak notify Polar Bank? If no: Polar Bank comes first. At the end: Kodiak would come first.
+fork
+- Did Polar Bank file first? | No > Kodiak comes first
+- Had Kodiak filed by June 1, the delivery? | No > Polar Bank comes first
+- Did Kodiak notify Polar Bank? | No > __Polar Bank comes first__
+- (end) Kodiak would come first
+```
+
 </MultipleChoice>
 
 ## Default {/* #default */}
@@ -202,6 +314,19 @@ Grizzly Inc. owes Polar Bank \$40,000 on a loan secured by its equipment, now wo
   > This is the equipment's value. Redemption is measured by what Grizzly owes, not by what the collateral is worth.
 
 Until the secured party disposes of the collateral, the debtor may redeem it by paying the entire debt plus the secured party's expenses. Polar Bank accelerated the loan, so the entire \$40,000 is due, and its expenses are \$2,500 + \$1,000 = \$3,500. Grizzly must pay \$40,000 + \$3,500 = \$43,500. Redeeming makes sense for Grizzly here, because the equipment is worth \$55,000, more than it must pay.
+
+```drawing
+id: FIG-REG-00657
+# To get it back, Grizzly pays everything, not two months
+text: Bars to compare. What the equipment is worth: $55,000. What redeeming it costs: $43,500: $40,000 (the whole loan) and $3,500 (expenses). The two missed payments: not enough: $6,000.
+stack max=55000 What the equipment is worth
+- gray 55000 $55,000
+stack max=55000 What redeeming it costs: __$43,500__
+- green 40000 $40,000 ;; The whole loan
+- dark 3500 $3,500 ;; Expenses
+stack max=55000 The two missed payments: not enough
+- (hatch) 6000 $6,000
+```
 
 </MultipleChoice>
 
@@ -233,6 +358,26 @@ What total of the petitioning creditors' claims counts toward the \$21,050 minim
 
 Only claims that are unsecured, not contingent, and not subject to a genuine dispute count toward the minimum, and for a secured claim only the part above the collateral's value counts. Polar Bank's claim counts for \$50,000 - \$35,000 = \$15,000, and Grizzly's \$8,000 counts in full. Kodiak's claim is disputed, and Panda's is contingent on a default that has not happened, so neither counts. The total is \$15,000 + \$8,000 = \$23,000, above the \$21,050 minimum. Because Bear has fewer than 12 creditors, even one creditor holding that much could have filed.
 
+```drawing
+id: FIG-REG-00658
+# Which parts of the four claims count
+text: A table. Polar Bank, Its claim: $50,000, with $35,000 secured; Counts: $15,000. Kodiak, Its claim: $9,000, in dispute; Counts: 0. Grizzly, Its claim: $8,000; Counts: 8,000. Panda, Its claim: $5,000, if the other company defaults; Counts: 0. Total, Counts: $23,000.
+table Creditor | Its claim | Counts
+- Polar Bank | $50,000, with $35,000 secured | $15,000
+- Kodiak | $9,000, in dispute | 0
+- Grizzly | $8,000 | 8,000
+- Panda | $5,000, if the other company defaults | 0
+- (total) Total | | __$23,000__
+[phone]
+table Creditor | Its claim | Counts
+- Polar Bank | $50,000 | $15,000
+- Kodiak | Disputed | 0
+- Grizzly | $8,000 | 8,000
+- Panda | Contingent | 0
+- (total) Total | | __$23,000__
+small $35,000 of Polar Bank's claim is secured.
+```
+
 </MultipleChoice>
 
 ## The Bankruptcy Estate {/* #the-bankruptcy-estate */}
@@ -262,6 +407,23 @@ What total amount of these items becomes property of Ben's bankruptcy estate?
   > This adds the \$25,000 divorce settlement. A divorce property settlement comes into the estate only if the debtor becomes entitled to it within 180 days after filing, and October 20 is too late.
 
 A Chapter 7 estate holds the debtor's property as of the filing date. Property acquired later stays out, with three exceptions: an inheritance, a divorce property settlement, and life insurance proceeds that the debtor acquires or becomes entitled to within 180 days after filing. The 180 days after March 1 run to late August. The life insurance proceeds came on May 15, so the \$40,000 goes to the trustee. The divorce settlement came on October 20, too late, so Ben keeps it, and he also keeps the gift and the wages for work after filing, which are not among the exceptions.
+
+```drawing
+id: FIG-REG-00659
+# The right kind of property, and in time
+text: A table. Gift, April 5, On the list of exceptions?: No; In 180 days?: Yes; Estate: $0. Life insurance, May 15, On the list of exceptions?: Yes; In 180 days?: Yes; Estate: 40,000. Wages after filing, On the list of exceptions?: No; In 180 days?: Some; Estate: 0. Divorce settlement, October 20, On the list of exceptions?: Yes; In 180 days?: No; Estate: 0.
+table What Ben gets | On the list of exceptions? | In 180 days? | Estate
+- Gift, April 5 | No | Yes | $0
+- Life insurance, May 15 | __Yes__ | __Yes__ | 40,000
+- Wages after filing | No | Some | 0
+- Divorce settlement, October 20 | Yes | No | 0
+[phone]
+table Ben gets | Listed? | In time? | Estate
+- Gift | No | Yes | $0
+- Insurance | __Yes__ | __Yes__ | 40,000
+- Wages | No | Some | 0
+- Divorce | Yes | No | 0
+```
 
 </MultipleChoice>
 
@@ -294,6 +456,23 @@ The wage priority is limited to \$17,150 per employee. What total amount will Be
 
 Unsecured claims are paid in statutory order. Wages have priority only if earned within 180 days before filing, up to \$17,150 per person, so Ava's \$6,000 is a priority claim, while Ben's \$5,000, earned 8 months before filing, is a general unsecured claim. The priority claims, \$20,000 + \$6,000 + \$14,000 = \$40,000, are paid in full first, leaving \$60,000 for general unsecured claims of \$115,000 + \$5,000 = \$120,000, or 50 cents on the dollar. Ben receives 50% × \$5,000 = \$2,500.
 
+```drawing
+id: FIG-REG-00660
+# Eight months is too old for the front of the line
+text: A table. Owed, Ava's wages: $6,000; Ben's wages: $5,000. Earned before filing, Ava's wages: Within 180 days; Ben's wages: 8 months. Paid, Ava's wages: First, and in full; Ben's wages: Later, at 50%. Receives, Ava's wages: $6,000; Ben's wages: $2,500.
+table | Ava's wages | Ben's wages
+- Owed | $6,000 | $5,000
+- Earned before filing | Within 180 days | 8 months
+- Paid | First, and in full | Later, at 50%
+- (total) Receives | $6,000 | __$2,500__
+[phone]
+table | Ava | Ben
+- Owed | $6,000 | $5,000
+- Earned | In 180 days | 8 months ago
+- Paid | In full | At 50%
+- (total) Gets | $6,000 | __$2,500__
+```
+
 </MultipleChoice>
 
 ## Discharge {/* #discharge */}
@@ -314,6 +493,20 @@ Ava, an individual, files a Chapter 7 petition. Which of the following would mos
   > A debt obtained by fraud or false pretenses is not dischargeable, but only that debt survives. Ava is still discharged from her other debts.
 
 Two different things can keep debts alive after a Chapter 7 case. Some debts are not dischargeable, such as domestic support obligations and debts obtained by fraud, but they survive one by one while the debtor is discharged from everything else. Other things cost the debtor the whole discharge. The court must deny it if an objection proves, for example, that the debtor concealed or destroyed property, made fraudulent transfers, or failed to explain a loss of assets, or that the debtor received a Chapter 7 discharge in a case filed within 8 years before this one. Hiding jewelry from the trustee is concealment, so Ava would lose the discharge of all of her debts. Her earlier discharge came 10 years ago, so its case is outside the 8-year bar.
+
+```drawing
+id: FIG-REG-00661
+# One debt survives, or all of them do
+text: Only that debt survives: Past-due alimony; The loan she lied to get. Every debt survives: Hiding jewelry from the trustee. Changes nothing: A discharge 10 years ago.
+buckets
+- Only that debt survives
+  - Past-due alimony
+  - The loan she lied to get
+- __Every debt survives__
+  - Hiding jewelry // from the trustee
+- Changes nothing
+  - A discharge 10 years ago
+```
 
 </MultipleChoice>
 
@@ -345,5 +538,26 @@ What total amount can the trustee recover as preferences?
   > This applies the 1-year look-back to every creditor and adds the \$15,000 bank payment, made 4 months before filing. For a creditor that is not an insider, the window is 90 days.
 
 A preference is a transfer to a creditor on an existing debt, made while the debtor was insolvent, within 90 days before filing (1 year for an insider), that gives the creditor more than it would receive in a Chapter 7 liquidation. The September 15 payment to the supplier, 77 days before filing, paid an old invoice in full when unsecured creditors will receive 20 cents on the dollar, so it is a preference. The February 1 repayment to the majority shareholder, an insider, falls within the 1-year window. The August 1 bank payment falls outside the 90-day window, the cash purchase on delivery is a contemporaneous exchange rather than a payment on an existing debt, and the fully secured lender received no more than its collateral would have given it. The trustee can recover \$20,000 + \$10,000 = \$30,000.
+
+```drawing
+id: FIG-REG-00662
+# Two of the five payments can be recovered
+text: A table. Shareholder, February 1, What decides it: Insider, within 1 year; Recovered: $10,000. Bank, August 1, What decides it: Over 90 days before; Recovered: 0. Supplier, September 15, What decides it: Old bill, within 90 days; Recovered: 20,000. Supplies, October 20, What decides it: Paid on delivery; Recovered: 0. Lender, November 10, What decides it: Fully secured; Recovered: 0. Total, Recovered: $30,000.
+table Paid to | What decides it | Recovered
+- Shareholder, February 1 | Insider, within 1 year | __$10,000__
+- Bank, August 1 | Over 90 days before | 0
+- Supplier, September 15 | Old bill, within 90 days | __20,000__
+- Supplies, October 20 | Paid on delivery | 0
+- Lender, November 10 | Fully secured | 0
+- (total) Total | | $30,000
+[phone]
+table Paid to | Why | Amount
+- Shareholder | In 1 year | __$10,000__
+- Bank | Over 90 days | 0
+- Supplier | In 90 days | __20,000__
+- For supplies | No old debt | 0
+- Lender | Secured | 0
+- (total) Total | | $30,000
+```
 
 </MultipleChoice>

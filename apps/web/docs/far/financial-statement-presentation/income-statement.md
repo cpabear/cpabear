@@ -67,6 +67,19 @@ What total amount of revenues and gains should Polar report in its Year 2 income
 
 Revenues and gains are \$800,000 + \$10,000 + (\$22,000 - \$15,000) = \$817,000. Revenues are reported gross, but gains and losses are reported net, so the truck sale shows only the excess of the proceeds over its carrying amount.
 
+```drawing
+id: FIG-FAR-00652
+# Much of the cash that came in is not income
+text: A table. Sales, Came in: $800,000; Reported: $800,000. Interest, Came in: 10,000; Reported: 10,000. Truck, net of $15,000, Came in: 22,000; Reported: 7,000. Customers, in advance, Came in: 20,000; Reported: 0. Stock issued, Came in: 100,000; Reported: 0. Revenues and gains, Reported: $817,000.
+table | Came in | Reported
+- Sales | $800,000 | $800,000
+- Interest | 10,000 | 10,000
+- Truck, net of $15,000 | 22,000 | __7,000__
+- Customers, in advance | 20,000 | 0
+- Stock issued | 100,000 | 0
+- (total) Revenues and gains | | $817,000
+```
+
 </MultipleChoice>
 
 ---
@@ -227,6 +240,18 @@ What amount should Kodiak report as operating income in its Year 2 multiple-step
 | Income tax expense | (42,500) |
 | **Net income** | **\$127,500** |
 
+```drawing
+id: FIG-FAR-00653
+# Operating income stops before interest and taxes
+text: A bar. Net sales: $920,000: $540,000 (cost of goods sold), $110,000 (selling), $85,000 (general) and $185,000 (operating income). Interest, dividends, the loss on securities, and income tax come after it.
+stack max=920000 Net sales: $920,000
+- gray 540000 $540,000 ;; Cost of goods sold
+- dark 110000 $110,000 ;; Selling
+- gray 85000 $85,000 ;; General
+- green 185000 $185,000 ;; Operating income
+small Interest, dividends, the loss on securities, and income tax come after it.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00047">
@@ -269,6 +294,27 @@ What amount should Grizzly report as operating income in its Year 2 multiple-ste
 
 GAAP requires gains and losses on the sale of property, plant, and equipment, and impairment losses on assets held for use, to be included in operating income whenever that subtotal is presented. Interest and dividends are nonoperating.
 
+```drawing
+id: FIG-FAR-00654
+# The machine and the warehouse count as operating
+text: A running total: Gross profit, $600,000; operating expenses, minus $350,000; impairment loss, minus $40,000; gain on the warehouse, plus $25,000; operating income, $235,000. Interest and dividends come after operating income.
+bridge h=360 $
+- (start) Gross // profit | 600000
+- Operating // expenses | -350000
+- Impairment // loss | -40000
+- Gain on the // warehouse | +25000
+- (total) Operating // income | 235000
+small Interest and dividends come after operating income.
+[phone]
+table | Amount
+- Gross profit | $600,000
+- Operating expenses | (350,000)
+- Impairment loss | (40,000)
+- Gain on the warehouse | 25,000
+- (total) Operating income | $235,000
+small Interest and dividends come after operating income.
+```
+
 </MultipleChoice>
 
 ### Income from Continuing Operations {/* #income-from-continuing-operations */}
@@ -299,6 +345,16 @@ During Year 2, a tornado destroyed one of Grizzly Inc.'s warehouses, causing an 
   > Other comprehensive income is a short list of specific items, such as unrealized gains and losses on available-for-sale debt securities. A casualty loss is not on it, so it goes through net income.
 
 An unusual or infrequent item stays in income from continuing operations. Grizzly may show the \$300,000 loss as its own line or disclose it in the notes, but either way it is measured before tax. Discontinued operations are now the only part of the income statement reported net of tax.
+
+```drawing
+id: FIG-FAR-00655
+# However rare it is, the loss stays above the tax line
+text: A table. Continuing operations, before tax: $300,000. Discontinued operations, net of tax: None. Extraordinary items: No longer allowed.
+table On the income statement | Tornado loss
+- Continuing operations, before tax | __$300,000__
+- Discontinued operations, net of tax | None
+- Extraordinary items | No longer allowed
+```
 
 </MultipleChoice>
 
@@ -403,6 +459,29 @@ What amount should Kodiak report as cost of goods sold for Year 2?
 
 The sales discounts reduce net sales, and the freight-out is a selling expense; neither is part of cost of goods sold.
 
+```drawing
+id: FIG-FAR-00656
+# What it cost to get the goods in, less what is left
+text: A running total: Inventory, January 1, $120,000; purchases, plus $700,000; freight-in, plus $30,000; returns and discounts, minus $30,000; inventory, December 31, minus $140,000; cost of goods sold, $680,000. Freight-out is a selling expense, and sales discounts come off sales.
+bridge h=360 $
+- (start) Inventory, // January 1 | 120000
+- Purchases | +700000
+- Freight-in | +30000
+- Returns and // discounts | -30000
+- Inventory, // December 31 | -140000
+- (total) Cost of // goods sold | 680000
+small Freight-out is a selling expense, and sales discounts come off sales.
+[phone]
+table | Amount
+- Inventory, January 1 | $120,000
+- Purchases | 700,000
+- Freight-in | 30,000
+- Returns and discounts | (30,000)
+- Inventory, December 31 | (140,000)
+- (total) Cost of goods sold | $680,000
+small Freight-out is a selling expense, and sales discounts come off sales.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00050">
@@ -430,6 +509,16 @@ What amount should Polar report as gross profit in its Year 2 multiple-step inco
   > This starts from gross sales: \$1,200,000 - \$700,000. Gross profit is net sales less cost of goods sold, so sales returns and sales discounts are deducted first.
 
 Net sales are \$1,200,000 - \$40,000 - \$20,000 = \$1,140,000, and gross profit is \$1,140,000 - \$700,000 = \$440,000. The freight-out is a selling expense and the interest revenue is a nonoperating item, so both come below gross profit.
+
+```drawing
+id: FIG-FAR-00657
+# Gross profit is what net sales leave after the goods
+text: A bar. Sales: $1,200,000: $700,000 (cost of goods sold), $440,000 (gross profit) and $60,000 (returns and discounts).
+stack max=1200000 Sales: $1,200,000
+- gray 700000 $700,000 ;; Cost of goods sold
+- green 440000 $440,000 ;; Gross profit
+- (hatch) 60000 $60,000 ;; Returns and discounts
+```
 
 </MultipleChoice>
 
@@ -491,6 +580,17 @@ Polar Co. sells household products through 300 stores in North America and throu
 
 A disposal is reported as a discontinued operation when it involves a component of the entity, its operations and cash flows can be clearly distinguished from the rest of the entity, and it represents a strategic shift with a major effect on operations and financial results. Selling a business that provides a third of revenue in a major geographical area meets that test; the other actions are ordinary changes within continuing operations.
 
+```drawing
+id: FIG-FAR-00658
+# Only one of the four plans changes what Polar is
+text: A table. Sells its headquarters, Ends a component?: No; Strategic shift?: No. Sells its European business, Ends a component?: Yes; Strategic shift?: Yes. Closes 4 of 300 stores, Ends a component?: Yes; Strategic shift?: No. Moves production, Ends a component?: No; Strategic shift?: No.
+table What Polar does | Ends a component? | Strategic shift?
+- Sells its headquarters | No | No
+- Sells its European business | Yes | __Yes__
+- Closes 4 of 300 stores | Yes | No
+- Moves production | No | No
+```
+
 </MultipleChoice>
 
 #### Criteria Met After Year-End {/* #criteria-met-after-year-end */}
@@ -539,6 +639,18 @@ On January 20, Year 3, Polar Co.'s board approved a plan to sell its frozen food
   > The held-for-sale criteria were met after year-end, so the division is still held and used in the Year 2 statements, and the notes describe the planned sale.
 
 At December 31, Year 2, the division had not been disposed of and did not meet the held-for-sale criteria, so it does not qualify for discontinued operations in the Year 2 statements, even though they were issued after the board's decision. Its \$200,000 loss stays in income from continuing operations, and the notes describe the planned sale. In the Year 3 statements, the division will be reported in discontinued operations, and its Year 2 results will be reclassified there as well.
+
+```drawing
+id: FIG-FAR-00659
+# At year-end, no one had decided to sell
+text: A timeline. December 31: Year 2 ends. January 20: The board approves. March 15: Statements issued. A period: Not held for sale. A period: Held for sale: only in the notes.
+timeline 0..75 pad=150
+- 0 December 31 ;; Year 2 ends
+- 20 January 20 ;; The board approves
+- 75 March 15 ;; Statements issued
+- span green 0..20 Not held for sale
+- span gray 20..75 Held for sale: only in the notes
+```
 
 </MultipleChoice>
 
@@ -630,6 +742,25 @@ On October 1, Year 2, Bear Co.'s restaurant division met the held-for-sale crite
 
 The division's net assets are written down from \$1,500,000 to fair value less costs to sell of \$1,300,000 (\$1,350,000 - \$50,000), an impairment loss of \$200,000. Adding the \$160,000 operating loss gives a pretax loss of \$360,000, and the 25% tax benefit of \$90,000 leaves \$270,000, reported below income from continuing operations.
 
+```drawing
+id: FIG-FAR-00660
+# Two losses go in, and the tax benefit comes off
+text: A running total: Operating loss, $160,000; write-down to $1,300,000, plus $200,000; loss before tax, $360,000; tax benefit, at 25%, minus $90,000; loss, net of tax, $270,000.
+bridge h=360 $
+- (start) Operating // loss | 160000
+- Write-down to // $1,300,000 | +200000
+- (total) Loss // before tax | 360000
+- Tax benefit, // at 25% | -90000
+- (total) Loss, net // of tax | 270000
+[phone]
+table | Amount
+- Operating loss | $160,000
+- Write-down to $1,300,000 | 200,000
+- (total) Loss before tax | $360,000
+- Tax benefit, at 25% | (90,000)
+- (total) Loss, net of tax | $270,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00054">
@@ -654,6 +785,20 @@ Dr. Net assets of discontinued component[a]          120,000
 ```
 
 The division's net assets return to \$900,000, the lower of their carrying amount before the impairment and their fair value less costs to sell.
+
+```drawing
+id: FIG-FAR-00661
+# The gain gives back the write-down, and no more
+text: Bars to compare. September 30: written down from $900,000: $780,000 and $120,000 loss. December 31: worth $940,000 after costs to sell: $780,000 and $120,000 gain. The last $40,000 is above the old carrying amount, so it is left out.
+stack max=940000 September 30: written down from $900,000
+- gray 780000 $780,000
+- (hatch) 120000 $120,000 loss
+stack max=940000 December 31: worth $940,000 after costs to sell
+- gray 780000 $780,000
+- green 120000 __$120,000__ gain
+- (hatch) 40000
+small The last $40,000 is above the old carrying amount, so it is left out.
+```
 
 </MultipleChoice>
 
@@ -705,6 +850,19 @@ On July 1, Year 2, Kodiak Corp.'s software division qualified as a discontinued 
 
 Because fair value less costs to sell stayed above the carrying amount, there is no impairment loss to report.
 
+```drawing
+id: FIG-FAR-00662
+# Depreciation stops once the division is for sale
+text: A timeline. January 1. July 1: Held for sale. December 31. A period: $120,000 of depreciation. A period: None. ($1,800,000 - $1,500,000 - $120,000) less 25% tax = $135,000.
+timeline 0..12
+- 0 January 1
+- 6 July 1 ;; Held for sale
+- 12 December 31
+- span gray 0..6 $120,000 of depreciation
+- span green 6..12 None
+small ($1,800,000 - $1,500,000 - $120,000) less 25% tax = $135,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00056">
@@ -730,6 +888,27 @@ Grizzly recognized a \$90,000 gain on the sale. Ignore income taxes. What total 
   > This leaves out the interest: \$800,000 - \$700,000 + \$90,000. Interest on debt that the buyer assumes is allocated to discontinued operations.
 
 Income from operations is \$800,000 - \$700,000 - \$30,000 = \$70,000, and adding the \$90,000 gain gives \$160,000 of income from discontinued operations. The \$50,000 of head office costs is general corporate overhead, which stays in income from continuing operations.
+
+```drawing
+id: FIG-FAR-00663
+# Only what leaves with the division goes in
+text: A running total: Revenues, $800,000; operating expenses, minus $700,000; interest on the buyer's note, minus $30,000; gain on the sale, plus $90,000; discontinued operations, $160,000. The $50,000 of head office costs stays with Grizzly.
+bridge h=360 $
+- (start) Revenues | 800000
+- Operating // expenses | -700000
+- Interest on the // buyer's note | -30000
+- Gain on // the sale | +90000
+- (total) Discontinued // operations | 160000
+small The $50,000 of head office costs stays with Grizzly.
+[phone]
+table | Amount
+- Revenues | $800,000
+- Operating expenses | (700,000)
+- Interest on the buyer's note | (30,000)
+- Gain on the sale | 90,000
+- (total) Discontinued operations | $160,000
+small The $50,000 of head office costs stays with Grizzly.
+```
 
 </MultipleChoice>
 
@@ -794,6 +973,17 @@ Grizzly Inc., a public business entity, presents its expenses by function on the
   > Employee compensation is one of the five categories that a public business entity breaks out of each relevant expense caption in a tabular note.
 
 In a tabular note, a public business entity discloses the purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion included in each relevant expense caption, with a qualitative description of the rest. It also discloses its total selling expenses and, annually, how it defines them. The face of the income statement does not change.
+
+```drawing
+id: FIG-FAR-00664
+# A note opens up each expense caption
+text: Selling, general, and administrative expenses: Employee compensation: The amount; Depreciation and amortization: The amounts; The rest: In words.
+tree
+- Selling, general, and administrative expenses
+  - Employee compensation ;; The amount
+  - Depreciation and amortization ;; The amounts
+  - The rest ;; In words
+```
 
 </MultipleChoice>
 
@@ -890,6 +1080,26 @@ Dr. Foreign currency transaction loss[lo] 6,000
 
 When the customer pays on February 1, Year 2, Panda receives \$146,000 for a receivable carried at \$142,000 and reports a \$4,000 gain in Year 2. The sales revenue stays at \$148,000; exchange rate changes after the sale are transaction gains and losses, not revenue.
 
+```drawing
+id: FIG-FAR-00665
+# Each year reports its own change in the receivable
+text: A running total: November 1, at $0.74, $148,000; Year 1 loss, minus $6,000; December 31, at $0.71, $142,000; Year 2 gain, plus $4,000; February 1, at $0.73, $146,000.
+bridge h=360 min=130000 $
+- (start) November 1, // at $0.74 | 148000
+- Year 1 loss | -6000
+- (total) December 31, // at $0.71 | 142000
+- Year 2 gain | +4000
+- (total) February 1, // at $0.73 | 146000
+small The columns start at $130,000.
+[phone]
+table | Amount
+- November 1, at $0.74 | $148,000
+- Year 1 loss | (6,000)
+- (total) December 31, at $0.71 | $142,000
+- Year 2 gain | 4,000
+- (total) February 1, at $0.73 | $146,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00059">
@@ -922,6 +1132,16 @@ Dr. Foreign currency transaction loss[lo]   2,000
 ```
 
 The \$2,000 loss is in Year 2 net income, and the inventory stays at \$50,000. When Grizzly pays \$51,200 (40,000 pounds × \$1.28) on February 1, Year 3, it reports an \$800 gain.
+
+```drawing
+id: FIG-FAR-00666
+# The payable follows the pound, and the inventory does not
+text: A table. One pound, At the purchase: $1.25; At year-end: $1.30. Inventory, At the purchase: $50,000; At year-end: $50,000. Accounts payable, At the purchase: $50,000; At year-end: $52,000.
+table | At the purchase | At year-end
+- One pound | $1.25 | $1.30
+- Inventory | $50,000 | __$50,000__
+- Accounts payable | $50,000 | __$52,000__
+```
 
 </MultipleChoice>
 
@@ -966,6 +1186,18 @@ What net foreign currency transaction gain should Bear report in its Year 2 inco
 | **Net transaction gain** | | **\$3,000** |
 
 Only the receivable and payable denominated in euros are remeasured. Where the counterparty is located does not matter.
+
+```drawing
+id: FIG-FAR-00667
+# The gain on one euro balance outweighs the loss on the other
+text: Bars to compare. Receivable: 100,000 euros, each worth 6 cents more: $6,000 gain. Payable: 50,000 euros, each costing 6 cents more: $3,000 loss and $3,000 net gain. The Italian payable is in dollars, so it does not change.
+stack max=6000 Receivable: 100,000 euros, each worth 6 cents more
+- gray 6000 $6,000 gain
+stack max=6000 Payable: 50,000 euros, each costing 6 cents more
+- dark 3000 $3,000 loss
+- green 3000 __$3,000__ net gain
+small The Italian payable is in dollars, so it does not change.
+```
 
 </MultipleChoice>
 
@@ -1090,6 +1322,22 @@ Cost of goods sold includes \$24,000 of freight on goods shipped to customers. W
 
 Moving an expense changes only the subtotals between its old line and its new one. Income before income taxes is \$142,000 either way.
 
+```drawing
+id: FIG-FAR-00668
+# Each expense that moves changes one subtotal
+text: A table. Gross profit, Draft: $320,000; Freight: +$24,000; Corrected: $344,000. Operating income, Draft: 142,000; Interest: +$18,000; Corrected: 160,000. Income before taxes, Draft: $142,000; Corrected: $142,000.
+table | Draft | Freight | Interest | Corrected
+- Gross profit | $320,000 | +$24,000 | | $344,000
+- Operating income | 142,000 | | +$18,000 | 160,000
+- (total) Income before taxes | $142,000 | | | $142,000
+[phone]
+table | Draft | Corrected
+- Gross profit | $320,000 | $344,000
+- Operating income | 142,000 | 160,000
+- (total) Before taxes | $142,000 | $142,000
+small Freight of $24,000 raises the first, and interest of $18,000 the second.
+```
+
 </MultipleChoice>
 
 ### Which Statement {/* #which-statement */}
@@ -1126,6 +1374,27 @@ Panda Industries' draft income statement for Year 2 shows income before income t
   > This adds back the dividends but leaves the unrealized gain in income: (\$300,000 + \$20,000) × 75%. Unrealized gains on available-for-sale debt securities bypass net income until the securities are sold.
 
 Neither item belongs on the income statement. Adding back the dividends and removing the unrealized gain gives income before income taxes of \$280,000. Tax on it is \$70,000, so net income is \$210,000. The dividends appear in the statement of changes in stockholders' equity, and the gain goes to other comprehensive income, net of tax, at \$30,000.
+
+```drawing
+id: FIG-FAR-00669
+# Two items leave the statement before the tax is figured
+text: A running total: Draft, before tax, $300,000; dividends, plus $20,000; gain on AFS securities, minus $40,000; corrected, before tax, $280,000; tax at 25%, minus $70,000; net income, $210,000.
+bridge h=360 $
+- (start) Draft, // before tax | 300000
+- Dividends | +20000
+- Gain on AFS // securities | -40000
+- (total) Corrected, // before tax | 280000
+- Tax at 25% | -70000
+- (total) Net income | 210000
+[phone]
+table | Amount
+- Draft, before tax | $300,000
+- Dividends | 20,000
+- Gain on AFS securities | (40,000)
+- (total) Corrected, before tax | $280,000
+- Tax at 25% | (70,000)
+- (total) Net income | $210,000
+```
 
 </MultipleChoice>
 
@@ -1196,6 +1465,18 @@ What amount should Kodiak report as gross profit for Year 2?
 
 Under FOB shipping point, the customer takes over the goods when they are shipped. The first shipment left on December 30, so it is a Year 2 sale, although it arrived in January. The second left on January 3, so its revenue and its cost both belong to Year 3. Taking out \$60,000 of revenue and \$38,000 of cost lowers gross profit by \$22,000, to \$378,000, and the \$38,000 goes back to inventory.
 
+```drawing
+id: FIG-FAR-00670
+# The sale happens when the goods leave, not when they arrive
+text: A timeline. December 30: First sale leaves. December 31: Year 2 ends. January 3: Second sale leaves. January 6: Second sale arrives. Gross profit: $400,000 - ($60,000 - $38,000) = $378,000.
+timeline 0..7 pad=170
+- 0 w=300 December 30 ;; First sale leaves
+- 1 ^ w=300 December 31 ;; Year 2 ends
+- 4 w=300 January 3 ;; Second sale leaves
+- 7 w=300 January 6 ;; Second sale arrives
+small Gross profit: $400,000 - ($60,000 - $38,000) = $378,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01567">
@@ -1212,6 +1493,17 @@ Polar Co.'s accountant reviews the payments made in January, Year 3, to find exp
   > The supplies were received and used in Year 3, so their cost is an expense of Year 3.
 
 An expense belongs to the year in which it was incurred, whatever the date of the payment. Nothing in a draft points to an expense that was left out, so an accountant looks at what was paid after year-end and asks which year each payment was for. Here only the commissions were for Year 2. The entry debits selling expenses and credits commissions payable at December 31, Year 2. The dividend needs an entry too, but it debits retained earnings.
+
+```drawing
+id: FIG-FAR-00671
+# Which year was each January payment for?
+text: A table. Commissions on December sales: Year 2. Insurance from January 1: Year 3. Supplies used in January: Year 3. Dividend declared in December: No year: not an expense.
+table Payment | An expense of
+- Commissions on December sales | __Year 2__
+- Insurance from January 1 | Year 3
+- Supplies used in January | Year 3
+- Dividend declared in December | No year: not an expense
+```
 
 </MultipleChoice>
 
@@ -1309,6 +1601,23 @@ Bear Co.'s draft multiple-step income statement for Year 2 has four errors, none
 
 An item that moves from one line of the statement to another changes the subtotals between the two lines and leaves net income alone. Net income changes only when an amount is added, removed, or changed. The first three corrections move amounts that the draft already had. The fourth adds a tax benefit that the draft had left out, because discontinued operations are reported net of tax.
 
+```drawing
+id: FIG-FAR-00672
+# Moving an amount leaves the bottom line alone
+text: A table. Move freight-out, What changes: Gross profit; Net income: Same. Move interest, What changes: Operating income; Net income: Same. Move the extraordinary loss, What changes: Continuing operations; Net income: Same. Add the missing tax benefit, What changes: Discontinued operations; Net income: Higher.
+table Correction | What changes | Net income
+- Move freight-out | Gross profit | Same
+- Move interest | Operating income | Same
+- Move the extraordinary loss | Continuing operations | Same
+- Add the missing tax benefit | Discontinued operations | __Higher__
+[phone]
+table Correction | Net income
+- Move freight-out | Same
+- Move interest | Same
+- Move the extraordinary loss | Same
+- Add the missing tax benefit | __Higher__
+```
+
 </MultipleChoice>
 
 ---
@@ -1396,6 +1705,19 @@ Kodiak's income tax rate is 25% on all items. What amount should Kodiak report a
 
 Pretax income from continuing operations is \$2,000,000 - \$1,200,000 - \$400,000 - \$50,000 - \$100,000 = \$250,000, and income tax expense on it is \$62,500, leaving \$187,500. The discontinued component's loss is reported below that, net of tax, at \$60,000, so net income is \$127,500. The \$30,000 AFS gain, net of tax, is other comprehensive income.
 
+```drawing
+id: FIG-FAR-00673
+# The earthquake counts here, and the other two do not
+text: A table. Revenues less expenses, Continuing: $350,000. Earthquake loss, Continuing: (100,000). Discontinued component, Elsewhere: ($80,000). AFS gain, Elsewhere: 40,000, in OCI. Income before tax, Continuing: $250,000. Less tax at 25%, income from continuing operations is $187,500.
+table Before tax | Continuing | Elsewhere
+- Revenues less expenses | $350,000 |
+- Earthquake loss | (100,000) |
+- Discontinued component | | ($80,000)
+- AFS gain | | 40,000, in OCI
+- (total) Income before tax | $250,000 |
+small Less tax at 25%, income from continuing operations is $187,500.
+```
+
 </MultipleChoice>
 
 ## Review Questions {/* #review-questions */}
@@ -1432,6 +1754,28 @@ Bear's single-step income statement shows total revenues and gains, then total e
 
 Total expenses and losses are \$520,000 + \$90,000 + \$70,000 + \$25,000 + \$10,000 = \$715,000, where the loss on the equipment is \$50,000 - \$40,000. Income before income taxes is \$915,000 - \$715,000 = \$200,000. Income tax expense follows that subtotal, the discontinued operations loss comes after income from continuing operations, and the AFS loss is in other comprehensive income.
 
+```drawing
+id: FIG-FAR-00674
+# The equipment adds only its loss
+text: A running total: Cost of goods sold, $520,000; selling, plus $90,000; administrative, plus $70,000; interest, plus $25,000; loss on equipment, plus $10,000; expenses and losses, $715,000.
+bridge h=360 min=400000 $
+- (start) Cost of // goods sold | 520000
+- Selling | +90000
+- Administrative | +70000
+- Interest | +25000
+- Loss on // equipment | +10000
+- (total) Expenses // and losses | 715000
+small The columns start at $400,000.
+[phone]
+table | Amount
+- Cost of goods sold | $520,000
+- Selling | 90,000
+- Administrative | 70,000
+- Interest | 25,000
+- Loss on equipment | 10,000
+- (total) Expenses and losses | $715,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00063">
@@ -1449,6 +1793,28 @@ Panda Industries' Year 2 pretax income of \$800,000 includes a \$90,000 operatin
 
 Pretax income from continuing operations is \$800,000 + \$90,000 - \$150,000 = \$740,000, and after 25% tax it is \$555,000. Discontinued operations are a \$60,000 pretax gain (\$150,000 - \$90,000), or \$45,000 net of tax, so net income is \$600,000. The dividends do not affect income.
 
+```drawing
+id: FIG-FAR-00675
+# Take out the toy division's loss, and its gain
+text: A running total: All pretax income, $800,000; division's loss, plus $90,000; gain on the sale, minus $150,000; continuing, before tax, $740,000; tax at 25%, minus $185,000; continuing operations, $555,000.
+bridge h=360 min=400000 $
+- (start) All pretax // income | 800000
+- Division's // loss | +90000
+- Gain on // the sale | -150000
+- (total) Continuing, // before tax | 740000
+- Tax at 25% | -185000
+- (total) Continuing // operations | 555000
+small The columns start at $400,000.
+[phone]
+table | Amount
+- All pretax income | $800,000
+- Division's loss | 90,000
+- Gain on the sale | (150,000)
+- (total) Continuing, before tax | $740,000
+- Tax at 25% | (185,000)
+- (total) Continuing operations | $555,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00064">
@@ -1465,6 +1831,15 @@ In Year 3, Kodiak Corp. sold its marine division, a strategic shift with a major
   > The results of a discontinued operation are reported in discontinued operations for all periods presented, so Year 2 is reclassified to match Year 3.
 
 In the period in which a component is disposed of or classified as held for sale, its results are reported in discontinued operations for the current period and for every prior period presented. Kodiak's Year 2 column is reclassified, and income from continuing operations for both years then excludes the marine division. Year 2 net income does not change.
+
+```drawing
+id: FIG-FAR-00676
+# Year 2's results move when Year 3's statements come out
+text: A table. Statements for Year 2, Year 2 column: Continuing. Statements for Year 3, Year 2 column: Discontinued; Year 3 column: Discontinued.
+table Marine division in the | Year 2 column | Year 3 column
+- Statements for Year 2 | Continuing |
+- Statements for Year 3 | __Discontinued__ | Discontinued
+```
 
 </MultipleChoice>
 
@@ -1495,6 +1870,18 @@ What amount should Grizzly disclose as total selling expenses for Year 3?
 
 Selling expenses are \$120,000 + \$40,000 + \$25,000 + \$15,000 = \$200,000. Freight-in is part of cost of goods sold, officers' salaries are administrative expenses, and interest expense is a nonoperating item.
 
+```drawing
+id: FIG-FAR-00677
+# Getting the orders and delivering the goods
+text: A bar. Selling expenses: $200,000: $120,000 (sales salaries and commissions), $40,000 (advertising), $25,000 (freight-out) and $15,000 (trucks). Freight-in, officers' salaries, and interest go to other lines.
+stack max=200000 Selling expenses: $200,000
+- green 120000 $120,000 ;; Sales salaries and commissions
+- gray 40000 $40,000 ;; Advertising
+- dark 25000 $25,000 ;; Freight-out
+- gray 15000 $15,000 ;; Trucks
+small Freight-in, officers' salaries, and interest go to other lines.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00066">
@@ -1511,6 +1898,17 @@ Which of the following entities is required to provide the expense disaggregatio
   > A company whose shares trade on an exchange is a public business entity, and public business entities must provide the disclosures.
 
 The expense disaggregation disclosures apply to public business entities. They do not apply to private companies or not-for-profit entities, and state and local governments follow GASB standards rather than FASB's.
+
+```drawing
+id: FIG-FAR-00678
+# The disclosures are for public business entities alone
+text: Questions in order. Does it follow FASB's standards? If no: The city does not. Is it a business? If no: The hospital is not. Is it a public one? If no: The private manufacturer is not. At the end: The manufacturer on an exchange.
+fork
+- Does it follow FASB's standards? | No > The city does not
+- Is it a business? | No > The hospital is not
+- Is it a public one? | No > The private manufacturer is not
+- (end) The manufacturer on an exchange
+```
 
 </MultipleChoice>
 
@@ -1536,5 +1934,18 @@ Polar's Year 2 financial statements were issued on March 1, Year 3. What amounts
   > This remeasures the sale at the year-end rate, putting the exchange gain in revenue. Revenue is measured once, at the rate on the transaction date.
 
 Polar records sales revenue of 100,000 francs × \$1.10 = \$110,000. At December 31, Year 2, it remeasures the receivable at \$1.14, or \$114,000, and reports a \$4,000 transaction gain. When it collects \$112,000 on February 1, Year 3, it reports a \$2,000 loss in Year 3. The revenue never changes.
+
+```drawing
+id: FIG-FAR-00679
+# The sale is fixed, and only the receivable moves
+text: A timeline. December 1: $110,000. December 31: $114,000. February 1: $112,000. A period: Year 2: a gain of $4,000. A period: Year 3: a loss of $2,000. What 100,000 francs are worth. Sales revenue stays at $110,000.
+timeline 0..2
+- 0 December 1 ;; $110,000
+- 1 December 31 ;; $114,000
+- 2 February 1 ;; $112,000
+- span green 0..1 Year 2: a gain of $4,000
+- span gray 1..2 Year 3: a loss of $2,000
+small What 100,000 francs are worth. Sales revenue stays at $110,000.
+```
 
 </MultipleChoice>

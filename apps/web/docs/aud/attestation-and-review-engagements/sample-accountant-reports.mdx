@@ -69,6 +69,17 @@ Birch & Burrow CPAs compiles Panda Industries' December 31, Year 2, financial st
 
 The SSARSs require the compilation report to carry the accountant's or firm's signature, the city and state, and the date the accountant completed the compilation. Birch & Burrow completed its work on February 10, Year 3, so that is the report date, even though the statements cover the year ended December 31, Year 2, and the report is not released until February 18. The report needs no title and no addressee.
 
+```drawing
+id: FIG-AUD-00687
+# The report takes the date the work was finished
+text: A timeline. December 31: Year-end. February 7: Management approves. February 10: Compilation completed. February 18: Sent to the bank.
+timeline 0..14 pad=60
+- 0 w=300 December 31 ;; Year-end
+- 5 w=300 February 7 ;; Management approves
+- 9 w=300 __February 10__ ;; Compilation completed
+- 14 w=300 February 18 ;; Sent to the bank
+```
+
 </MultipleChoice>
 
 ### Omitted Disclosures and Lack of Independence {/* #omitted-disclosures-and-lack-of-independence */}
@@ -130,6 +141,23 @@ Birch & Burrow CPAs compiles the Year 2 financial statements of Panda Industries
 
 The SSARS compilation standard allows an accountant who is not independent to perform a compilation, because a compilation provides no assurance, but the report must disclose the lack of independence, in its last paragraph. The accountant may describe the reasons; if it does, it must describe all of them. The report needs no title and describes no procedures, and because Panda Industries' statements include all required disclosures, no paragraph on omitted disclosures is needed. A review or an audit would not be possible while the firm lacks independence.
 
+```drawing
+id: FIG-AUD-00688
+# What the missing independence adds to the report
+text: A table. "We are not independent": Yes, in the last paragraph. The reasons: No: all of them, or none. A title: No. Procedures performed: No.
+table In the compilation report | Required?
+- "We are not independent" | __Yes, in the last paragraph__
+- The reasons | No: all of them, or none
+- A title | No
+- Procedures performed | No
+[phone]
+table In the report | Required?
+- "We are not independent" | __Yes, at the end__
+- The reasons | No: all, or none
+- A title | No
+- Procedures | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01174">
@@ -146,6 +174,21 @@ Panda Industries asks Birch & Burrow CPAs to compile its Year 2 financial statem
   > The paragraph says that management elected to omit substantially all disclosures required by GAAP and that the statements are not designed for those who are not informed about such matters.
 
 Management may present statements that omit substantially all disclosures, as long as the omission is clearly indicated and is not intended to mislead. The compilation report then adds a paragraph stating that management elected to omit substantially all the disclosures GAAP requires, that the omitted disclosures might influence users' conclusions, and that the statements are not designed for those who are not informed about such matters. The first paragraph also drops its reference to the related notes. No independence paragraph is needed, because Birch & Burrow is independent.
+
+```drawing
+id: FIG-AUD-00689
+# Leaving out the notes changes two places in the report
+text: A table. First paragraph: No longer mentions the notes. Extra paragraph: Management elected to omit them. Independence: Nothing to add.
+table Compilation report | Without the notes
+- First paragraph | No longer mentions the notes
+- Extra paragraph | __Management elected to omit them__
+- Independence | Nothing to add
+[phone]
+table Report | Without the notes
+- First paragraph | No longer mentions them
+- Extra paragraph | __Management's choice__
+- Independence | Nothing to add
+```
 
 </MultipleChoice>
 
@@ -176,6 +219,19 @@ Birch & Burrow CPAs compiles Panda Industries' financial statements. Management 
 
 A compilation report has no opinion or conclusion to modify. When management will not correct a known material departure from the framework, the accountant discloses it in a separate paragraph of the report, including its effects if management has determined them or the accountant knows them. Panda's management calculated that inventory and stockholders' equity are overstated by \$120,000, so the paragraph states that amount. Only if a paragraph could not adequately communicate the deficiencies would the accountant withdraw.
 
+```drawing
+id: FIG-AUD-00690
+# With no conclusion to modify, a paragraph does the work
+text: A table. In a review: A qualified or adverse conclusion. In a compilation: A paragraph, with the $120,000.
+table A known departure | Where it goes
+- In a review | A qualified or adverse conclusion
+- In a compilation | __A paragraph, with the $120,000__
+[phone]
+table Departure | Where it goes
+- In a review | A modified conclusion
+- In a compilation | __A paragraph: $120,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01176">
@@ -192,6 +248,16 @@ Birch & Burrow CPAs compiles Panda Industries' financial statements, which omit 
   > When neither management nor the accountant's work has determined the effects, the paragraph says that they have not been determined.
 
 The separate paragraph for a known departure describes the departure and gives its effects when management has determined them or the accountant knows them from the compilation work. The accountant is not required to determine the effects, so when no one has, the paragraph states that the effects have not been determined. Here management will not estimate the allowance, and the compilation did not reveal it. The report describes no procedures and gives no conclusion.
+
+```drawing
+id: FIG-AUD-00691
+# The paragraph states the effects only if someone knows them
+text: Questions in order. Has management determined the effects? (No: it declines to estimate). If yes: State them. Does the accountant know them from the work? (No). If yes: State them. At the end: Say they have not been determined.
+fork
+- Has management determined the effects? ;; No: it declines to estimate | Yes > State them
+- Does the accountant know them from the work? ;; No | Yes > State them
+- (end) Say they have __not been determined__
+```
 
 </MultipleChoice>
 
@@ -247,6 +313,17 @@ A loan officer compares Birch & Burrow's review report on Polar Inc.'s Year 2 fi
   > This sentence belongs to an auditor's report. The review report says instead that the results of the review procedures provide a reasonable basis for the conclusion.
 
 A review report under the SSARSs shares several elements with an auditor's report under GAAS: a description of management's responsibility, a statement that the CPA must be independent and meet other ethical requirements, and the signature, city and state, and date. The two differ in the work they describe and the assurance they give. The review report says that a review consists primarily of analytical procedures and inquiries and is substantially less in scope than an audit, and it ends with a negative-form conclusion. The auditor's report describes procedures to obtain sufficient appropriate audit evidence and expresses an opinion.
+
+```drawing
+id: FIG-AUD-00692
+# The same duties, but different work
+text: A table. Management's responsibility, Review: Yes; Audit: Yes. Independence, Review: Yes; Audit: Yes. Analytical procedures and inquiries, Review: Yes; Audit: No. Enough audit evidence for an opinion, Review: No; Audit: Yes.
+table Statement | Review | Audit
+- Management's responsibility | Yes | Yes
+- Independence | Yes | Yes
+- (hl) Analytical procedures and inquiries | Yes | No
+- Enough audit evidence for an opinion | No | Yes
+```
 
 </MultipleChoice>
 
@@ -314,6 +391,19 @@ During Birch & Burrow's review of the Year 2 financial statements of Polar Inc.,
 
 A review report gives an unmodified conclusion or, for a known departure from the framework, a qualified or adverse conclusion. Unlike an audit report, it has no qualification or disclaimer for a scope limitation. If the accountant cannot perform the inquiries and analytical procedures the review needs, or management does not provide the representation letter, the review is incomplete, and an incomplete review does not provide an adequate basis for a review report. The bank's deadline does not change that.
 
+```drawing
+id: FIG-AUD-00693
+# A review has no report for missing evidence
+text: A table. A departure from GAAP, Audit: Modified opinion; Review: Modified conclusion. Missing evidence, Audit: Qualified or disclaimer; Review: No report.
+table The problem | Audit | Review
+- A departure from GAAP | Modified opinion | Modified conclusion
+- Missing evidence | Qualified or disclaimer | __No report__
+[phone]
+table Problem | Audit | Review
+- GAAP departure | Modified | Modified
+- Missing evidence | Modified | __No report__
+```
+
 </MultipleChoice>
 
 ### Going Concern in a Review Report {/* #going-concern-in-a-review-report */}
@@ -345,6 +435,19 @@ In a review, Birch & Burrow CPAs concludes that substantial doubt about Polar In
 
 When substantial doubt about going concern remains after management's plans are considered and the statements disclose it adequately, the SSARS review standard requires a separate section in the review report, headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern," that draws attention to the note and states that the conclusion is not modified. Note 3 is adequate and the review found nothing else, so Birch & Burrow gives an unmodified conclusion with the going concern section. Inadequate disclosure would instead be a departure from GAAP calling for a qualified or adverse conclusion.
 
+```drawing
+id: FIG-AUD-00694
+# Note 3 decides where the doubt goes
+text: A table. Yes, as Note 3 is: A separate section, conclusion unmodified. No: A qualified or adverse conclusion.
+table Is the note adequate? | The review report
+- Yes, as Note 3 is | __A separate section, conclusion unmodified__
+- No | A qualified or adverse conclusion
+[phone]
+table Is the note adequate? | The review report
+- Yes, like Note 3 | __A separate section__, and an unmodified conclusion
+- No | A qualified or adverse conclusion
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01180">
@@ -361,6 +464,19 @@ Birch & Burrow CPAs compiles Panda Industries' financial statements. The stateme
   > Substantial doubt that is adequately disclosed is no reason to withdraw. The compilation report can be issued.
 
 The going concern rules differ by engagement. In a review, the SSARSs require a separate going concern section when substantial doubt remains and is adequately disclosed. In a compilation, which gives no assurance, the accountant may add an emphasis-of-matter paragraph but need not. Because Panda's Note 4 is adequate, there is no departure to describe and no reason to withdraw, so the paragraph is Birch & Burrow's choice.
+
+```drawing
+id: FIG-AUD-00695
+# The same doubt is a must in a review, and a may here
+text: A table. Review: A separate section, required. Compilation: A paragraph, if the firm chooses.
+table Adequately disclosed doubt | In the report
+- Review | A separate section, required
+- Compilation | __A paragraph, if the firm chooses__
+[phone]
+table Disclosed doubt | In the report
+- Review | A section, required
+- Compilation | __A paragraph, optional__
+```
 
 </MultipleChoice>
 
@@ -388,6 +504,16 @@ Birch & Burrow CPAs reviews Polar Inc.'s December 31, Year 2, financial statemen
   > Delivering the report to the bank does not change its date. The report is dated when the accountant obtained sufficient review evidence.
 
 The review report is dated no earlier than the date on which the accountant obtained sufficient appropriate review evidence, which includes management's written representations and evidence that management has approved the statements and taken responsibility for them. Both were in hand on March 12, Year 3, so the report bears that date. The SSARS review standard requires the representation letter to be dated as of the date of the review report, so it is also dated March 12. The date the report reaches the bank does not matter.
+
+```drawing
+id: FIG-AUD-00696
+# The letter and the report share one date
+text: A timeline. March 6: Procedures completed. March 12: Approval and signed letter: the evidence is complete. March 19: Report delivered.
+timeline 0..13 pad=60
+- 0 w=300 March 6 ;; Procedures completed
+- 6 w=420 __March 12__ ;; Approval and signed letter: the evidence is complete
+- 13 w=300 March 19 ;; Report delivered
+```
 
 </MultipleChoice>
 
@@ -446,6 +572,21 @@ Honeycomb & Hollow LLP examines Bear Co.'s schedule of greenhouse gas emissions.
 
 In an assertion-based examination, the practitioner requests a written assertion and may then report on the subject matter ("the schedule ... is presented in accordance with the criteria ..., in all material respects") or on the assertion ("management's assertion ... is fairly stated, in all material respects"). Both forms give reasonable assurance. If the examination finds a material misstatement, the opinion is modified and is stated directly on the subject matter. Negative assurance belongs to a review, and "presents fairly ... financial position" belongs to an audit of financial statements.
 
+```drawing
+id: FIG-AUD-00697
+# Match the sentence to the engagement
+text: A table. "management's assertion ... is fairly stated": This examination. "not aware of any material modifications": A review. "presents fairly ... the financial position": A financial statement audit.
+table The sentence says | It belongs to
+- "management's assertion ... is fairly stated" | __This examination__
+- "not aware of any material modifications" | A review
+- "presents fairly ... the financial position" | A financial statement audit
+[phone]
+table It says | It belongs to
+- "is fairly stated" | __This examination__
+- "not aware of" | A review
+- "financial position" | An audit
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01183">
@@ -462,6 +603,21 @@ A CPA firm examines Bear Co.'s schedule of water withdrawals, published with its
   > A disclaimer answers an inability to obtain sufficient appropriate evidence. The firm obtained the evidence it needed; the uncertainty lies in the measurement itself.
 
 An examination report names the subject matter, the criteria, and the responsible party, and, when they exist, describes significant inherent limitations in measuring or evaluating the subject matter against the criteria. Estimating withdrawals from unmetered wells is such a limitation. The limitation does not change the opinion: the firm found no material misstatement and obtained the evidence it needed, so the opinion is unmodified. Whether to restrict use depends on whether users can see the criteria, and Bear's are published.
+
+```drawing
+id: FIG-AUD-00698
+# Three worries, and only one goes in the report
+text: A table. Is there a misstatement? No: An unmodified opinion. Are the criteria hidden? No: No restriction on use. Are there inherent limits? Yes: A paragraph on them.
+table Question about the schedule | In the report
+- Is there a misstatement? No | An unmodified opinion
+- Are the criteria hidden? No | No restriction on use
+- Are there inherent limits? Yes | __A paragraph on them__
+[phone]
+table Question | In the report
+- Misstated? No | Unmodified opinion
+- Criteria hidden? No | No restriction
+- Inherent limits? Yes | __A paragraph on them__
+```
 
 </MultipleChoice>
 
@@ -490,6 +646,16 @@ A CPA firm issued an unmodified opinion, dated November 16, Year 3, on the Year 
 
 An examination report on a forecast gives an opinion on the presentation and on whether the assumptions provide a reasonable basis for the forecast. It does not promise that the results will be achieved. It warns that there will usually be differences between forecasted and actual results, which may be material, and states that the practitioner has no responsibility to update the report for events and circumstances occurring after its date. The customer's departure in March is exactly such an event, so the firm has nothing to do.
 
+```drawing
+id: FIG-AUD-00699
+# The customer left after the report was dated
+text: A timeline. November 16, Year 3: Report date. March, Year 4: Largest customer leaves. A period: No duty to update the report.
+timeline 0..5 pad=60
+- 0 w=340 November 16, Year 3 ;; Report date
+- 3.5 w=340 March, Year 4 ;; Largest customer leaves
+- span gray 0..5 No duty to update the report
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01185">
@@ -506,6 +672,17 @@ A CPA firm examines Kodiak Corp.'s financial forecast, which shows net income of
   > The opinion covers the forecast, not the historical statements, which another firm audited.
 
 An examination of a forecast gives reasonable assurance, expressed as an opinion with two parts: the forecast is presented, in all material respects, in accordance with the AICPA's guidelines for the presentation of a forecast, and the underlying assumptions provide a reasonable basis for management's forecast. The opinion does not say the results will be achieved; the report warns that they usually will not be exactly. Negative assurance would belong to a review, which is not permitted for a forecast, and the Year 2 statements are covered by the other firm's audit report.
+
+```drawing
+id: FIG-AUD-00700
+# The opinion stops short of the $2,400,000
+text: A table. The forecast's presentation: Yes. A reasonable basis in the assumptions: Yes. Net income of $2,400,000 being achieved: No. The Year 2 statements: No.
+table Does the opinion cover it? |
+- The forecast's presentation | Yes
+- A reasonable basis in the assumptions | __Yes__
+- Net income of $2,400,000 being achieved | No
+- The Year 2 statements | No
+```
 
 </MultipleChoice>
 
@@ -580,6 +757,23 @@ A CPA firm performing agreed-upon procedures compares Sun Bear Sporting Goods' i
 
 An agreed-upon procedures report presents findings, not assurance. Each finding must be stated so that another practitioner applying the same procedure would reach the same result, and exceptions are described specifically, by item and amount. Wording such as "nothing came to our attention" (negative assurance), "in our opinion" (an opinion), or "appeared reasonable" (a vague judgment) implies assurance the engagement does not provide, so the AICPA attestation standards do not allow it in the findings.
 
+```drawing
+id: FIG-AUD-00701
+# A finding gives the item and the amount
+text: A table. "Nothing came to our attention": Negative assurance. "In our opinion": An opinion. "Appeared reasonable": A vague judgment. "By $1.20 and $0.85": A finding.
+table Wording | What it is
+- "Nothing came to our attention" | Negative assurance
+- "In our opinion" | An opinion
+- "Appeared reasonable" | A vague judgment
+- "By $1.20 and $0.85" | __A finding__
+[phone]
+table Wording | What it is
+- "Nothing came to our attention" | Negative assurance
+- "In our opinion" | An opinion
+- "Appeared reasonable" | A judgment
+- "By $1.20 and $0.85" | __A finding__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01187">
@@ -596,6 +790,21 @@ After receiving Honeycomb & Hollow's agreed-upon procedures report on the cash a
   > An agreed-upon procedures report is not automatically restricted under the AICPA attestation standards. The practitioner adds an alert only when it decides one is needed, and this report has none.
 
 Under the current AICPA attestation standards, an agreed-upon procedures report is no longer automatically restricted to the parties that agreed to the procedures. The engaging party (First Den Bank) agrees to the procedures and acknowledges that they are appropriate for its purpose; other readers, such as the second bank, are responsible for deciding whether the procedures meet their needs, as the report itself says. The practitioner may add an alert restricting use, for example when the procedures were designed for one user's needs, but this report has none.
+
+```drawing
+id: FIG-AUD-00702
+# Only one bank has to agree, but both may read
+text: A table. Agrees to the procedures, First Den Bank: Yes; The other bank: Not needed. May read the report, First Den Bank: Yes; The other bank: Yes: there is no alert. Decides if it meets its needs, First Den Bank: Yes; The other bank: Yes.
+table | First Den Bank | The other bank
+- Agrees to the procedures | Yes | Not needed
+- May read the report | Yes | __Yes: there is no alert__
+- Decides if it meets its needs | Yes | Yes
+[phone]
+table | First Den | Other bank
+- Agrees to them | Yes | Not needed
+- May read it | Yes | __Yes__
+small The report has no alert restricting its use.
+```
 
 </MultipleChoice>
 
@@ -623,6 +832,18 @@ First Den Bank engages a CPA firm to compare Sun Bear Sporting Goods' inventory 
   > That is a conclusion about the inventory, which an agreed-upon procedures report never gives. Findings are reported as facts.
 
 An agreed-upon procedures report normally lists every exception, because the practitioner draws no conclusions about materiality. The engaging party and the practitioner may, however, agree on a threshold below which exceptions need not be reported, and the report must then describe it. First Den Bank agreed to \$1,000, so the report lists the \$1,400 and \$2,900 differences and states the threshold; the \$350 and \$600 differences are below it.
+
+```drawing
+id: FIG-AUD-00703
+# The agreed $1,000 line decides what is listed
+text: Columns. Left out: $350. Left out: $600. Listed: $1,400. Listed: $2,900. The report also describes the $1,000 threshold.
+columns h=360 $
+- Left out | 350
+- Left out | 600
+- green Listed | 1400
+- green Listed | 2900
+small The report also describes the $1,000 threshold.
+```
 
 </MultipleChoice>
 
@@ -660,6 +881,19 @@ A CPA's report on Kodiak Corp.'s schedule of on-time delivery statistics compare
 
 Find the assurance sentence first. "Not aware of any material modifications" is negative assurance, so the engagement is a review. Two kinds of review use that sentence: a review of a nonissuer's financial statements under the SSARSs (Statements on Standards for Accounting and Review Services), and a review of other subject matter under the SSAEs (Statements on Standards for Attestation Engagements). This report covers a schedule of statistics measured against criteria in Note 1 and compares itself with an examination rather than an audit, so it is an attestation review under the SSAEs. Remember that the SSAEs do not permit a review of prospective financial information, internal control, or compliance.
 
+```drawing
+id: FIG-AUD-00704
+# Two clues name the engagement
+text: A table. "Not aware of any material modifications": A review. A delivery schedule, not statements: The SSAEs.
+table Clue in the report | It points to
+- "Not aware of any material modifications" | A review
+- A delivery schedule, not statements | __The SSAEs__
+[phone]
+table Clue | It points to
+- "Not aware of ..." | A review
+- A delivery schedule, not statements | __The SSAEs__
+```
+
 </MultipleChoice>
 
 ## Review Questions {/* #review-questions */}
@@ -681,6 +915,21 @@ Birch & Burrow CPAs compiles Panda Industries' financial statements, which omit 
 
 The two matters are handled separately. Management may omit substantially all disclosures if the omission is not meant to mislead, and the compilation report then adds a paragraph saying so and warning users who are not informed about such matters. The truck valuation is a known departure from GAAP that management will not correct, so the report adds a separate paragraph describing it and giving its \$90,000 effect, which management has determined. A compilation report never contains a conclusion to qualify.
 
+```drawing
+id: FIG-AUD-00705
+# Two problems, two paragraphs
+text: A table. No notes: A paragraph on the omission. Trucks $90,000 too high: A paragraph with the $90,000. Conclusion to qualify: None in a compilation.
+table What is wrong | What the report adds
+- No notes | A paragraph on the omission
+- Trucks $90,000 too high | A paragraph with the $90,000
+- (total) Conclusion to qualify | None in a compilation
+[phone]
+table What is wrong | The report adds
+- No notes | A paragraph
+- Trucks $90,000 too high | A paragraph with the amount
+- (total) Conclusion | None to qualify
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01191">
@@ -697,6 +946,23 @@ Polar Inc.'s bank requires financial statements on which a CPA gives limited ass
   > Agreed-upon procedures engagements require independence of the responsible party, here Polar, so Birch & Burrow could not perform them either.
 
 Independence is required for a review, an examination, and an agreed-upon procedures engagement. Only a preparation or a compilation may be performed by an accountant who is not independent, and only the compilation report must say so. Birch & Burrow must decline the review Polar's bank wants; it could still compile the statements with the statement "We are not independent with respect to Polar Inc.," but a compilation provides no assurance, so the bank would need another, independent CPA for the review.
+
+```drawing
+id: FIG-AUD-00706
+# The shares rule out everything that needs independence
+text: A table. Preparation: Yes. Compilation: Yes, if the report says so. Agreed-upon procedures: No. Review: No.
+table Engagement | Possible here?
+- Preparation | Yes
+- Compilation | __Yes, if the report says so__
+- Agreed-upon procedures | No
+- Review | No
+[phone]
+table Engagement | Possible here?
+- Preparation | Yes
+- Compilation | __Yes, if disclosed__
+- Agreed-upon procedures | No
+- Review | No
+```
 
 </MultipleChoice>
 
@@ -715,6 +981,21 @@ Panda Industries asks Birch & Burrow CPAs to prepare its Year 2 financial statem
 
 A preparation engagement under the SSARSs is one step below a compilation. The accountant prepares the statements but issues no report; instead, each page carries a legend stating that no CPA provides any assurance on the statements. Independence is not required, and its absence is not disclosed. Only if the accountant cannot include the legend must it issue a disclaimer making the same point, perform a compilation instead, or withdraw.
 
+```drawing
+id: FIG-AUD-00707
+# A preparation puts a line on each page, not a report
+text: A table. Report, Preparation: None; Compilation: Yes. "No assurance" on each page, Preparation: Yes; Compilation: Not required. Lack of independence, Preparation: Not mentioned; Compilation: Disclosed.
+table | Preparation | Compilation
+- Report | None | Yes
+- "No assurance" on each page | __Yes__ | Not required
+- Lack of independence | Not mentioned | Disclosed
+[phone]
+table | Preparation | Compilation
+- Report | None | Yes
+- Line on each page | __Yes__ | No need
+- Not independent | Left out | Disclosed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01193">
@@ -731,6 +1012,19 @@ In a review, Birch & Burrow CPAs finds that Polar Inc.'s inventory leaves out ov
   > The inventory departure, material but not pervasive, calls for a qualified conclusion, and the adequately disclosed going concern doubt calls for a separate going concern section.
 
 The two matters call for different responses. Leaving overhead out of inventory is a known departure from GAAP that management will not correct; because it is material but not pervasive, the report has a Basis for Qualified Conclusion section and an "except for" conclusion. The going concern doubt is adequately disclosed, so it is not a departure, but the SSARS review standard requires a separate section, headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern," drawing attention to Note 2. The report carries both.
+
+```drawing
+id: FIG-AUD-00708
+# One matter is an error, and the other is well disclosed
+text: A table. Overhead left out of inventory: A qualified conclusion. Doubt disclosed in Note 2: A going concern section.
+table Matter at Polar | In the review report
+- Overhead left out of inventory | __A qualified conclusion__
+- Doubt disclosed in Note 2 | __A going concern section__
+[phone]
+table Matter at Polar | In the report
+- Overhead left out | __Qualified conclusion__
+- Doubt, in Note 2 | __A separate section__
+```
 
 </MultipleChoice>
 
@@ -749,6 +1043,15 @@ A CPA firm examines Bear Co.'s schedule of on-time deliveries to Kodiak Corp., m
 
 The criteria decide who may use an attestation report. When the criteria are suitable and available to all users, the report is for general use. Here the criteria sit in a confidential contract that only Bear and Kodiak can see, so the examination report includes an alert restricting its use to those two parties. The opinion itself is unmodified, because the examination found no material misstatements.
 
+```drawing
+id: FIG-AUD-00709
+# Who can see the criteria decides who may use the report
+text: Questions in order. Are the criteria available to all users? (No: a confidential contract). If yes: For general use. At the end: An alert: Bear and Kodiak only.
+fork
+- Are the criteria available to all users? ;; No: a confidential contract | Yes > For general use
+- (end) An alert: __Bear and Kodiak only__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01195">
@@ -766,6 +1069,17 @@ Bear Co. asks Honeycomb & Hollow LLP for limited assurance on its financial fore
 
 A forecast may not be reviewed, so no report on a forecast can give the negative assurance Bear asks for. Honeycomb & Hollow can examine the forecast and give an opinion on its presentation and on whether its assumptions provide a reasonable basis, with the caveat that actual results usually differ; it can perform agreed-upon procedures and report findings; or the forecast can be compiled, with no assurance. The review report wording belongs to reviews of other subject matter under the SSAEs and of historical statements under the SSARSs.
 
+```drawing
+id: FIG-AUD-00710
+# What a CPA can do with Bear's forecast
+text: A table. Examination, Assurance: Reasonable; Allowed?: Yes. Review, Assurance: Limited; Allowed?: No. Agreed-upon procedures, Assurance: None; Allowed?: Yes. Compilation, Assurance: None; Allowed?: Yes.
+table Engagement | Assurance | Allowed?
+- Examination | Reasonable | Yes
+- Review | Limited | __=yellow No__
+- Agreed-upon procedures | None | Yes
+- Compilation | None | Yes
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01196">
@@ -782,5 +1096,22 @@ Honeycomb & Hollow LLP is drafting its agreed-upon procedures report for First D
   > An agreed-upon procedures report is not automatically restricted. The practitioner adds an alert only when it decides one is needed.
 
 The agreed-upon procedures report identifies the engaging party and states that it has agreed to and acknowledged that the procedures are appropriate for its intended purpose, that the report may not be suitable for any other purpose, and that users are responsible for deciding whether the procedures meet their needs. It then lists the procedures and findings. A written assertion is no longer required, the practitioner does not vouch for the sufficiency of the procedures, and a restriction on use is optional.
+
+```drawing
+id: FIG-AUD-00711
+# What the report must say, and what it need not
+text: A table. The bank agreed to the procedures: Must be stated. An assertion from Sun Bear: Not required. The procedures are sufficient: Never the CPA's claim. Use is restricted: Optional.
+table | In the report?
+- The bank agreed to the procedures | __Must be stated__
+- An assertion from Sun Bear | Not required
+- The procedures are sufficient | Never the CPA's claim
+- Use is restricted | Optional
+[phone]
+table | In the report?
+- The bank's agreement | __Required__
+- Sun Bear's assertion | Not required
+- "Sufficient" procedures | Never
+- Restricted use | Optional
+```
 
 </MultipleChoice>

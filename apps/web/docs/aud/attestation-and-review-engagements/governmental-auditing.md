@@ -38,6 +38,21 @@ Polar Foundation, a nongovernmental, not-for-profit entity, receives a grant fro
 
 The Yellow Book, issued by the Comptroller General of the United States, applies when a law, regulation, contract, grant agreement, or policy requires it. That reaches beyond governments to nonprofits and other entities that receive government awards, such as Polar Foundation. For a financial audit, GAGAS incorporates GAAS by reference and adds requirements for ethics, competence, quality management, and reporting, so the auditor follows both. Because Polar Foundation expends no federal awards, no single audit is involved, but the grant agreement alone is enough to require GAGAS.
 
+```drawing
+id: FIG-AUD-00712
+# The grant agreement alone is enough to bring in GAGAS
+text: A table. GAAS: Yes, for any financial audit. GAGAS: Yes, by the grant agreement. Single audit: No, with no federal awards.
+table | Does it apply to Polar Foundation?
+- GAAS | Yes, for any financial audit
+- GAGAS | __Yes, by the grant agreement__
+- Single audit | No, with no federal awards
+[phone]
+table | Does it apply?
+- GAAS | Yes: a financial audit
+- GAGAS | __Yes: the agreement__
+- Single audit | No: no federal awards
+```
+
 </MultipleChoice>
 
 ---
@@ -67,6 +82,23 @@ The legislature of Grizzly County asks the county's audit office, which follows 
 
 GAGAS covers three kinds of engagements. Financial audits follow GAAS plus GAGAS. Attestation engagements and reviews of financial statements follow the AICPA's attestation or SSARS standards plus GAGAS. Performance audits, which ask whether a program is effective, efficient, and economical, whether it complies with requirements, or how its internal control works, follow GAGAS only. Their reports describe the objectives, scope, and methodology and present findings and recommendations.
 
+```drawing
+id: FIG-AUD-00713
+# Only one kind of engagement stands on GAGAS alone
+text: GAGAS engagements: Financial audit: GAAS plus GAGAS; Attestation or review: SSAEs or SSARSs plus GAGAS; Performance audit: GAGAS only.
+tree
+- GAGAS engagements
+  - Financial audit ;; GAAS plus GAGAS
+  - Attestation or review ;; SSAEs or SSARSs plus GAGAS
+  - Performance audit ;; __GAGAS only__
+[phone]
+table Engagement | Standards
+- Financial audit | GAAS plus GAGAS
+- Attestation | SSAEs plus GAGAS
+- Review of statements | SSARSs plus GAGAS
+- Performance audit | __GAGAS only__
+```
+
 </MultipleChoice>
 
 ---
@@ -94,6 +126,17 @@ Bear City, a city, asks Honeycomb & Hollow LLP, which audits its financial state
 
 GAGAS applies a conceptual framework to independence and is stricter than the AICPA Code for nonaudit services. The auditor may never assume management responsibilities. Before providing a nonaudit service such as calculating depreciation, the auditor determines that management has designated an individual with suitable skill, knowledge, or experience who understands the service well enough to oversee it and who accepts responsibility for the results. The auditor also evaluates the threats the service creates and applies safeguards where needed; if the threats cannot be reduced to an acceptable level, the auditor declines the service.
 
+```drawing
+id: FIG-AUD-00714
+# What has to be true before the firm says yes
+text: Questions in order. Does management keep its own responsibilities? If no: Decline. Will a skilled city official oversee it? If no: Decline. Are the threats at an acceptable level? If no: Add safeguards, or decline. At the end: Calculate the depreciation.
+fork
+- Does management keep its own responsibilities? | No > Decline
+- Will a skilled city official oversee it? | No > __=yellow Decline__
+- Are the threats at an acceptable level? | No > Add safeguards, or decline
+- (end) Calculate the depreciation
+```
+
 </MultipleChoice>
 
 ### Competence and Continuing Professional Education {/* #competence-and-continuing-professional-education */}
@@ -116,6 +159,18 @@ A senior at Honeycomb & Hollow LLP plans and performs audits under Government Au
   > This adds the 16 government-related hours on top of the 50. Government-related hours count toward the 80-hour total, so they are part of the 50, not extra.
 
 GAGAS requires 80 hours of CPE every two years, at least 20 hours in each year, and at least 24 of the 80 hours directly related to government auditing, the government environment, or the audited entity's specific environment. After 30 hours in Year 1, she needs 80 - 30 = 50 hours in Year 2, which also satisfies the 20-hour annual minimum. She still needs 24 - 8 = 16 government-related hours, and those can be part of the 50.
+
+```drawing
+id: FIG-AUD-00715
+# The government hours fit inside the 50
+text: Bars to compare. All CPE: 80 hours: 30 (Year 1) and 50 (Year 2). The part on government: 24 hours: 8 (Year 1) and 16 (Year 2, among the 50).
+stack max=80 All CPE: 80 hours
+- gray 30 30 ;; Year 1
+- green 50 __50__ ;; Year 2
+stack max=80 The part on government: 24 hours
+- gray 8 8 ;; Year 1
+- green 16 16 ;; Year 2, among the 50
+```
 
 </MultipleChoice>
 
@@ -179,6 +234,19 @@ An auditor hired on October 15, Year 1, spends most of her time planning and per
   > The full requirement applies to auditors on GAGAS work for the whole period. An auditor hired partway through may complete a prorated number of hours.
 
 GAGAS lets an audit organization prorate CPE for an auditor hired or assigned to GAGAS work after the two-year period begins, for example by the number of full six-month intervals remaining. Hired on October 15, Year 1, she has no full interval left in Year 1 and two in Year 2, so 2/4 of the period remains. She needs 2/4 × 80 = 40 hours, including 2/4 × 24 = 12 hours directly related to government, and the 20-hour annual minimum does not apply to a prorated period. Because she plans engagements and charges most of her time to them, no exemption applies.
+
+```drawing
+id: FIG-AUD-00716
+# Two of the four half years are still ahead
+text: A timeline of the two-year CPE period in half years. The auditor is hired on October 15, Year 1. The rest of that half year does not count, and both halves of Year 2 do. That is two full half years out of four, so 2/4 of 80 hours is 40 hours.
+timeline 0..24 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 9.5 w=340 October 15 ;; Hired
+- 18 w=260 July 1
+- span green 12..24 Two full half years out of four
+small 2/4 × 80 hours = 40 hours. What is left of Year 1 does not count.
+```
 
 </MultipleChoice>
 
@@ -282,6 +350,16 @@ In a GAGAS audit of Bear City, the auditor's tests identified no significant def
 
 A GAGAS financial audit adds a report on internal control over financial reporting and on compliance with provisions of laws, regulations, contracts, and grant agreements. It describes the scope of the testing, states that the testing was not designed to provide an opinion on internal control or compliance, and reports significant deficiencies, material weaknesses, and material fraud and noncompliance. It is issued even when there is nothing to report, and it never gives an opinion. Bear City's \$600,000 of federal expenditures is below the \$1,000,000 single audit threshold, so there is no compliance audit of major programs, but the GAGAS report is still required.
 
+```drawing
+id: FIG-AUD-00717
+# Too small for a single audit, never for the GAGAS report
+text: A bar. Federal awards that Bear City spent: $600,000 and $400,000 short of a single audit. The GAGAS report does not depend on this amount, or on whether the tests find anything.
+stack max=1000000 Federal awards that Bear City spent
+- gray 600000 $600,000
+- (hatch) 400000 $400,000 short of a single audit
+small The GAGAS report does not depend on this amount, or on whether the tests find anything.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01204">
@@ -298,6 +376,17 @@ In a GAGAS audit of Bear City, the auditor finds that 6 of 40 disbursements char
   > This is the effect or potential effect: the consequence of the gap between the condition and the criteria.
 
 GAGAS findings are developed using four elements. The criteria are what should be (every disbursement approved by the department head). The condition is what is (6 of 40 disbursements paid without approval). The cause is why the condition happened (no backup approver during the leave). The effect or potential effect is the consequence (up to \$45,000 of costs that could be improperly charged). A recommendation usually follows, such as naming a backup approver.
+
+```drawing
+id: FIG-AUD-00718
+# What is, next to what should be
+text: A table. Criteria: Each payment needs approval. Condition: 6 of 40 had none. Cause: No backup approver. Effect: Up to $45,000 charged improperly.
+table Element | In Bear City's finding
+- Criteria | Each payment needs approval
+- __Condition__ | 6 of 40 had none
+- Cause | No backup approver
+- Effect | Up to $45,000 charged improperly
+```
 
 </MultipleChoice>
 
@@ -342,6 +431,17 @@ An auditor following Government Auditing Standards tells the board of Polar Foun
 
 GAGAS requires auditors to report fraud or noncompliance directly to parties outside the audited entity in two situations. One is when management fails to take timely and appropriate steps to respond to fraud or noncompliance that is likely to have a material effect and involves funding received directly or indirectly from a government agency. The auditor first reports management's failure to those charged with governance and, if the entity still does not act as soon as practicable, reports the failure directly to the funding agency. The auditor has told the board, and months have passed with no action, so it reports to the state agency that made the grant. Its dismissal does not end the duty.
 
+```drawing
+id: FIG-AUD-00719
+# A dismissal does not end the duty to report
+text: A timeline. Auditor tells the board: Management did nothing. Auditor is dismissed. State agency: Auditor reports to it. A period: Months with no answer.
+timeline 0..3 pad=60
+- 0 w=330 Auditor tells the board ;; Management did nothing
+- 2 w=300 Auditor is dismissed
+- 3 w=300 __State agency__ ;; Auditor reports to it
+- span gray 0..2 Months with no answer
+```
+
 </MultipleChoice>
 
 ### Views of Responsible Officials {/* #views-of-responsible-officials */}
@@ -368,6 +468,16 @@ Bear City's finance director comments orally on a finding in the draft GAGAS rep
   > The summary belongs in the report, but the officials first verify that it represents their comments accurately.
 
 GAGAS requires auditors to obtain and report the views of responsible officials on the findings, conclusions, and recommendations, and on planned corrective actions. Written comments are included as a copy or a summary. Oral comments are acceptable too: the auditors prepare a summary, give it to the officials to verify that it accurately represents their comments, and include it in the report. Only if the entity refuses to comment, or cannot comment within a reasonable time, do the auditors issue the report without comments and say so.
+
+```drawing
+id: FIG-AUD-00720
+# Spoken comments count once the officials check them
+text: Questions in order. Did the officials comment at all? If no: Issue the report, and say so. Did they comment in writing? (No: only orally). If no: Write a summary they verify. At the end: Include a copy or a summary.
+fork
+- Did the officials comment at all? | No > Issue the report, and say so
+- Did they comment in writing? ;; No: only orally | No > __Write a summary they verify__
+- (end) Include a copy or a summary
+```
 
 </MultipleChoice>
 
@@ -447,6 +557,17 @@ Bear City asks the firm that audits it under Government Auditing Standards to ho
 
 Under GAGAS, auditors who perform management responsibilities for an audited entity impair their independence, because the threat would be so significant that no safeguards could reduce it to an acceptable level. Having custody of the entity's assets is on the GAGAS list of management responsibilities, along with setting policies, directing employees, deciding which recommendations to implement, and accepting responsibility for internal control. The deputy treasurer's oversight and the separate staff would matter for a permissible nonaudit service, but they cannot rescue this one.
 
+```drawing
+id: FIG-AUD-00721
+# The first question ends it, before the others count
+text: Questions in order. Is it outside management's responsibilities? (No: custody of the city's assets). If no: Never allowed. Will a qualified official oversee it? If no: Not allowed. Are the threats at an acceptable level? If no: Safeguards, or decline. At the end: Allowed.
+fork
+- Is it outside management's responsibilities? ;; No: custody of the city's assets | No > __=yellow Never allowed__
+- Will a qualified official oversee it? | No > Not allowed
+- Are the threats at an acceptable level? | No > Safeguards, or decline
+- (end) Allowed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01208">
@@ -463,6 +584,21 @@ An IT audit specialist charges 15% of her time, about 300 hours a year, to GAGAS
   > This ignores the exemption. She meets both conditions for being excused from the 56-hour part of the requirement.
 
 GAGAS requires 80 hours of CPE every two years: 24 hours directly related to government auditing, the government environment, or the audited entity's specific environment, and 56 hours that enhance professional expertise. An audit organization may exempt an auditor from the 56 hours, but not the 24, if the auditor charges less than 20% of his or her time annually to GAGAS engagements and only performs engagement procedures. She meets both tests (15%, and no planning, directing, or reporting), so she needs 24 hours. The full exemption for nonsupervisory auditors who charge less than 40 hours a year does not apply, because she charges about 300.
+
+```drawing
+id: FIG-AUD-00722
+# She passes the test for one exemption, not for the other
+text: A table. The 56 other hours, Test: Under 20% of her time; Met?: Yes: 15%. All 80 hours, Test: Under 40 hours a year; Met?: No: about 300. Left to complete, Met?: 24 hours.
+table Exempt from | Test | Met?
+- The 56 other hours | Under 20% of her time | Yes: 15%
+- All 80 hours | Under 40 hours a year | No: about 300
+- (total) Left to complete | | __24 hours__
+[phone]
+table Exempt from | Test | Met?
+- 56 hours | Under 20% | Yes: 15%
+- All 80 hours | Under 40 hours a year | No: 300
+- (total) Left | | __24 hours__
+```
 
 </MultipleChoice>
 
@@ -481,6 +617,16 @@ A GAGAS peer review finds that a CPA firm did not document its independence eval
 
 A GAGAS peer review ends with one of three ratings. Pass means no deficiencies were identified. Pass with deficiencies means the system is suitably designed and complied with except for the deficiencies described in the report. Fail means significant deficiencies were found, so the system as a whole does not provide reasonable assurance. The team found a deficiency that is not significant, so the rating is pass with deficiencies.
 
+```drawing
+id: FIG-AUD-00723
+# Two questions lead to three ratings
+text: Questions in order. Did the team find a deficiency? (Yes: 2 of 12 engagements). If no: Pass. Is it a significant one? If no: Pass with deficiencies. At the end: Fail.
+fork
+- Did the team find a deficiency? ;; Yes: 2 of 12 engagements | No > Pass
+- Is it a significant one? | No > __Pass with deficiencies__
+- (end) Fail
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01210">
@@ -497,5 +643,19 @@ In an audit of Grizzly County under GAAS and Government Auditing Standards, the 
   > The GAGAS report on internal control over financial reporting and on compliance gives no opinion on either. The significant deficiency is reported in it, not in an opinion.
 
 Every GAGAS financial audit adds a report on internal control over financial reporting and on compliance. It describes the scope of the testing, reports significant deficiencies and material weaknesses (here the one significant deficiency) and material fraud and noncompliance, and gives no opinion. A non-federal entity that expends \$1,000,000 or more of federal awards in a fiscal year also needs a single audit: a GAGAS financial audit plus a compliance audit of its major programs. Grizzly County's \$3,000,000 is above that threshold, and above the \$750,000 threshold that applied to earlier fiscal years, so it needs one whichever year this is. The auditor therefore also issues an opinion on compliance for each major program, a report on internal control over compliance, an opinion on the schedule of expenditures of federal awards in relation to the financial statements, and a schedule of findings and questioned costs.
+
+```drawing
+id: FIG-AUD-00724
+# The single audit comes on top of the GAGAS report
+text: A table. A GAGAS audit: The GAGAS report, with no opinion. $3,000,000 of federal awards: An opinion on compliance for each major program. A single audit is needed from $1,000,000 of federal awards.
+table Grizzly County has | So the auditor issues
+- A GAGAS audit | The GAGAS report, with no opinion
+- __$3,000,000 of federal awards__ | An opinion on compliance for each major program
+small A single audit is needed from $1,000,000 of federal awards.
+[phone]
+table It has | So the auditor issues
+- A GAGAS audit | The GAGAS report
+- $3,000,000 of federal awards | An opinion on compliance for each major program
+```
 
 </MultipleChoice>

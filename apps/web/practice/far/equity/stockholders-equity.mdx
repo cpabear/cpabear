@@ -38,6 +38,17 @@ What amount should Polar report as total contributed capital in its December 31,
 
 Contributed capital, also called paid-in capital, is what owners have invested: capital stock plus additional paid-in capital. Polar's is \$200,000 + \$300,000 + \$1,100,000 = \$1,600,000. Retained earnings is earned capital, AOCI collects other comprehensive income, and treasury stock is deducted after both, so none of them is part of contributed capital. Polar's total stockholders' equity is \$1,600,000 + \$750,000 + \$60,000 - \$90,000 = \$2,320,000.
 
+```drawing
+id: FIG-FAR-00950
+# Contributed capital is what the owners put in
+text: A bar. From the owners: $1,600,000: $200,000 (preferred), $300,000 (common) and $1,100,000 (additional paid-in capital). Retained earnings, AOCI, and treasury stock are other parts of equity.
+stack max=1600000 From the owners: $1,600,000
+- gray 200000 $200,000 ;; Preferred
+- dark 300000 $300,000 ;; Common
+- green 1100000 $1,100,000 ;; Additional paid-in capital
+small Retained earnings, AOCI, and treasury stock are other parts of equity.
+```
+
 </MultipleChoice>
 
 ## Issuing Common Stock {/* #issuing-common-stock */}
@@ -69,6 +80,16 @@ Dr. Cash[a] 500,000
 
 The preferred stock's dividend rate does not affect the allocation.
 
+```drawing
+id: FIG-FAR-00951
+# The preferred gets what the common does not explain
+text: A bar. One price for both: $500,000: $336,000 (8,000 common shares at $42), $100,000 (preferred: par) and $64,000 (APIC).
+stack max=500000 One price for both: $500,000
+- gray 336000 $336,000 ;; 8,000 common shares at $42
+- dark 100000 $100,000 ;; Preferred: par
+- green 64000 $64,000 ;; APIC
+```
+
 </MultipleChoice>
 
 ## Issuing Stock for Noncash Consideration {/* #issuing-stock-for-noncash-consideration */}
@@ -94,6 +115,21 @@ Stock issued for property is recorded at the fair value of the consideration rec
 Dr. Investment in Polar[a] 52,000
     Cr. Common Stock[e] 30,000
     Cr. Additional Paid-in Capital[e] 22,000
+```
+
+```drawing
+id: FIG-FAR-00952
+# Go by the side of the trade that has a market price
+text: A table. 3,000 Grizzly shares at book value, Amount: $42,000; A market price?: No. What the seller had paid, Amount: $45,000; A market price?: No. 1,000 Polar shares at $52, Amount: $52,000; A market price?: Yes.
+table Evidence of value | Amount | A market price?
+- 3,000 Grizzly shares at book value | $42,000 | No
+- What the seller had paid | $45,000 | No
+- 1,000 Polar shares at $52 | $52,000 | __Yes__
+[phone]
+table Evidence | Amount
+- Grizzly's book value | $42,000
+- The seller's old cost | 45,000
+- Polar's market price | __52,000__
 ```
 
 </MultipleChoice>
@@ -132,6 +168,15 @@ Dr. Cash[a] 30,000
 
 On December 1, Polar collects the \$40,000 still owed on 2,000 shares (2,000 × \$25 × 80%) and issues them, moving their \$20,000 par from common stock subscribed to common stock. Common stock subscribed is left with \$60,000 - \$20,000 = \$40,000, the par of the 4,000 shares still to be issued, and stock subscriptions receivable with \$80,000. The year-end market price is not used.
 
+```drawing
+id: FIG-FAR-00953
+# Shares leave the subscribed account once they are issued
+text: A bar. Subscribed on October 1: 6,000 shares: 2,000 (paid in full and issued) and 4,000 (still to be issued: $40,000 of par).
+stack max=6000 Subscribed on October 1: 6,000 shares
+- gray 2000 2,000 ;; Paid in full and issued
+- green 4000 4,000 ;; Still to be issued: $40,000 of par
+```
+
 </MultipleChoice>
 
 ## Authorized, Issued, and Outstanding Shares {/* #authorized-issued-and-outstanding-shares */}
@@ -153,6 +198,23 @@ At January 1, Year 2, Bear Co. had issued 300,000 shares of common stock, of whi
 
 Before the dividend, 280,000 shares were outstanding (300,000 issued less 20,000 in treasury). The 5% stock dividend distributed 14,000 shares, leaving 314,000 issued and 294,000 outstanding. Retiring 10,000 treasury shares reduced the shares issued to 304,000 and left 294,000 outstanding, with 10,000 shares still in treasury.
 
+```drawing
+id: FIG-FAR-00954
+# Retiring treasury shares changes only one of the counts
+text: A table. January 1, Issued: 300,000; Outstanding: 280,000. 5% stock dividend, Issued: 14,000; Outstanding: 14,000. Treasury shares retired, Issued: (10,000); Outstanding: 0. December 31, Issued: 304,000; Outstanding: 294,000.
+table | Issued | Outstanding
+- January 1 | 300,000 | 280,000
+- 5% stock dividend | 14,000 | 14,000
+- Treasury shares retired | (10,000) | 0
+- (total) December 31 | 304,000 | 294,000
+[phone]
+table | Issued | Outstanding
+- January 1 | 300,000 | 280,000
+- 5% dividend | 14,000 | 14,000
+- Retired | (10,000) | 0
+- (total) At year-end | 304,000 | 294,000
+```
+
 </MultipleChoice>
 
 ## Preferred Stock {/* #preferred-stock */}
@@ -173,6 +235,15 @@ Panda Industries has outstanding 5,000 shares of \$100 par, 8% preferred stock t
   > This treats both issues as liabilities. Only the stock Panda must redeem is a liability; the \$24,000 paid on the callable stock is a dividend charged to retained earnings.
 
 Mandatorily redeemable preferred stock is a liability, because Panda has an unconditional obligation to pay it off, and the payments on it are reported as interest expense: 5,000 × \$100 × 8% = \$40,000. Callable preferred stock remains equity, because redemption is at Panda's option and not certain, so its \$24,000 of dividends (8,000 × \$50 × 6%) reduces retained earnings and never appears in the income statement. The call price does not affect either amount.
+
+```drawing
+id: FIG-FAR-00955
+# Both are called preferred, but one is a debt
+text: A bar. Paid in Year 2: $64,000: $40,000 (must be redeemed: interest expense) and $24,000 (may be called: dividends).
+stack max=64000 Paid in Year 2: $64,000
+- green 40000 $40,000 ;; Must be redeemed: interest expense
+- gray 24000 $24,000 ;; May be called: dividends
+```
 
 </MultipleChoice>
 
@@ -204,6 +275,17 @@ The preferred stock's par is \$1,000,000 (10,000 × \$100) and the common stock'
 
 Shared in proportion to par (25% and 75%), the remaining \$200,000 would give the preferred stock another \$50,000, for a total of 10% of its par. Its participation stops at 7%, so it receives only \$20,000 more, and the common stockholders receive the rest. The stock is noncumulative, so the skipped Year 1 dividend is lost, and the market price of the common stock plays no part.
 
+```drawing
+id: FIG-FAR-00956
+# The preferred stops at 7% of its par
+text: A bar. An equal 10% of par for everyone would be $100,000: $50,000 (its own 5%), $20,000 (up to 7%) and $30,000 (to the common). The common gets $400,000 - $70,000 = $330,000.
+stack max=100000 An equal 10% of par for everyone would be $100,000
+- gray 50000 $50,000 ;; Its own 5%
+- green 20000 $20,000 ;; Up to 7%
+- (hatch) 30000 $30,000 ;; To the common
+small The common gets $400,000 - $70,000 = $330,000.
+```
+
 </MultipleChoice>
 
 ## Preferred Stock Redeemable at the Holder's Option {/* #preferred-stock-redeemable-at-the-holders-option */}
@@ -224,6 +306,15 @@ Panda Industries, which is not an SEC registrant, has 20,000 shares of preferred
   > The exercised shares are now certain to be redeemed, so they are a liability. The rest remain equity, because their redemption depends on holders who have not acted.
 
 Preferred stock redeemable at the holder's option is not a liability under ASC 480, because redemption is possible but not certain. A company that is not an SEC registrant reports it in stockholders' equity and discloses its redemption terms; an SEC registrant would present it as temporary equity. When a holder exercises the right to redeem, redemption of those shares becomes certain, and they are reclassified as a liability. So the 4,000 shares whose holders gave notice are a liability at December 31, Year 2, and the other 16,000 shares stay in stockholders' equity.
+
+```drawing
+id: FIG-FAR-00957
+# Once a holder asks for the cash, Panda owes it
+text: A bar. Redeemable at the holder's choice: 20,000 shares: 4,000 (asked: a liability) and 16,000 (not asked: stockholders' equity).
+stack max=20000 Redeemable at the holder's choice: 20,000 shares
+- green 4000 4,000 ;; Asked: // a liability
+- gray 16000 16,000 ;; Not asked: stockholders' equity
+```
 
 </MultipleChoice>
 
@@ -259,6 +350,21 @@ Dr. Cash[a] 70,000
 
 Treasury stock is left with 4,000 × \$30 = \$120,000, a deduction from total stockholders' equity. The \$18 original issue price is not used.
 
+```drawing
+id: FIG-FAR-00958
+# Shares leave at what they cost, not at what they bring
+text: A T account of Treasury Stock: debit side, 6,000 shares at $30, $180,000; credit side, 2,000 reissued, at $30, $60,000; debit side, 4,000 shares, $120,000.
+tacct Treasury Stock
+- left 6,000 shares at $30 | 180,000
+- right 2,000 reissued, at $30 | 60,000
+- left (total) 4,000 shares | 120,000
+[phone]
+table Treasury stock | Amount
+- 6,000 shares at $30 | $180,000
+- 2,000 reissued, at $30 | (60,000)
+- (total) 4,000 shares | $120,000
+```
+
 </MultipleChoice>
 
 ## Par Value Method {/* #par-value-method */}
@@ -289,6 +395,23 @@ Dr. Retained Earnings[e] 7,000
 
 APIC is \$15,000 lower than under the cost method, and retained earnings \$7,000 lower, but the deduction for treasury stock is \$22,000 smaller (\$10,000 instead of \$32,000). Total stockholders' equity falls by the \$32,000 paid either way.
 
+```drawing
+id: FIG-FAR-00959
+# Two ways to record the same $32,000
+text: A table. Treasury stock, Cost method: -$32,000; Par value method: -$10,000. APIC, Cost method: 0; Par value method: -15,000. Retained earnings, Cost method: 0; Par value method: -7,000. Total equity, Cost method: -$32,000; Par value method: -$32,000.
+table Change in | Cost method | Par value method
+- Treasury stock | -$32,000 | -$10,000
+- APIC | 0 | __-15,000__
+- Retained earnings | 0 | -7,000
+- (total) Total equity | -$32,000 | -$32,000
+[phone]
+table Change in | Cost | Par value
+- Treasury stock | -$32,000 | -$10,000
+- APIC | 0 | __-15,000__
+- Retained earnings | 0 | -7,000
+- (total) Equity | -$32,000 | -$32,000
+```
+
 </MultipleChoice>
 
 ## Cash Dividends {/* #cash-dividends */}
@@ -318,6 +441,21 @@ Dr. Dividends Payable[l] 200,000
 
 The payment reduces assets and liabilities by the same amount and leaves stockholders' equity unchanged.
 
+```drawing
+id: FIG-FAR-00960
+# Equity fell in December, so January leaves it alone
+text: A table. Assets, December 1: declared: 0; January 10: paid: -$200,000. Liabilities, December 1: declared: +$200,000; January 10: paid: -$200,000. Equity, December 1: declared: -$200,000; January 10: paid: 0.
+table | December 1: declared | January 10: paid
+- Assets | 0 | -$200,000
+- Liabilities | +$200,000 | -$200,000
+- Equity | -$200,000 | __0__
+[phone]
+table | Declared | Paid
+- Assets | 0 | -$200,000
+- Liabilities | +$200,000 | -$200,000
+- Equity | -$200,000 | __0__
+```
+
 </MultipleChoice>
 
 ## Liquidating Dividends {/* #liquidating-dividends */}
@@ -346,6 +484,16 @@ Dr. Additional Paid-in Capital[e] 300,000
 ```
 
 Total stockholders' equity falls by the full \$800,000 either way; the liquidating part changes only which component absorbs it.
+
+```drawing
+id: FIG-FAR-00961
+# The board called $300,000 a return of capital
+text: A bar. The dividend: $800,000: $500,000 (the year's income: retained earnings) and $300,000 (depletion: APIC). Retained earnings could have covered it all.
+stack max=800000 The dividend: $800,000
+- gray 500000 $500,000 ;; The year's income: retained earnings
+- green 300000 $300,000 ;; Depletion: APIC
+small Retained earnings could have covered it all.
+```
 
 </MultipleChoice>
 
@@ -382,6 +530,15 @@ Dr. Retained Earnings[e] 190,000
 
 The loss closes to retained earnings through net income, so retained earnings falls by \$60,000 + \$190,000 = \$250,000, the land's carrying amount before remeasurement. The loss and the dividend are still reported separately. The earlier appraisal is not used.
 
+```drawing
+id: FIG-FAR-00962
+# The loss and the dividend add up to the old book value
+text: A bar. The land on the books: $250,000: $190,000 (dividend, at fair value) and $60,000 (loss, in net income).
+stack max=250000 The land on the books: $250,000
+- green 190000 $190,000 ;; Dividend, at fair value
+- dark 60000 $60,000 ;; Loss, in net income
+```
+
 </MultipleChoice>
 
 ## Stock Dividends {/* #stock-dividends */}
@@ -411,6 +568,15 @@ Dr. Retained Earnings[e] 400,000
 
 The \$15 original issue price is not used.
 
+```drawing
+id: FIG-FAR-00963
+# The dividend goes to 100,000 shares, not to 120,000
+text: A bar. 10,000 new shares at $40: $400,000: $50,000 (par, $5) and $350,000 (APIC, $35).
+stack max=400000 10,000 new shares at $40: $400,000
+- gray 50000 $50,000 ;; Par, $5
+- green 350000 $350,000 ;; APIC, $35
+```
+
 </MultipleChoice>
 
 ## Stock Splits {/* #stock-splits */}
@@ -431,6 +597,21 @@ Panda Industries has 200,000 shares of \$1 par common stock outstanding, which t
   > This records the new shares at their \$50 market price (200,000 × \$50). A distribution this large is likely to reduce the market price per share, much like a split, so it is recorded at par value only.
 
 An ordinary stock split reduces the par value per share in proportion, so total par is unchanged and only a memo entry is made. When the par value is not changed, the transaction is a stock split effected in the form of a dividend, and the par value of the new shares, 200,000 × \$1 = \$200,000, is transferred to common stock, as for a large stock dividend. Afterward, Panda has 400,000 shares outstanding and common stock of \$400,000, and total stockholders' equity is unchanged.
+
+```drawing
+id: FIG-FAR-00964
+# The par stays at $1, so common stock doubles
+text: A table. Shares, An ordinary split: 400,000; Panda's split: 400,000. Par of each, An ordinary split: $0.50; Panda's split: $1.00. Common stock, An ordinary split: $200,000; Panda's split: $400,000.
+table | An ordinary split | Panda's split
+- Shares | 400,000 | 400,000
+- Par of each | $0.50 | $1.00
+- (total) Common stock | $200,000 | $400,000
+[phone]
+table | Ordinary | Panda's
+- Shares | 400,000 | 400,000
+- Par of each | $0.50 | $1.00
+- (total) Total par | $200,000 | $400,000
+```
 
 </MultipleChoice>
 
@@ -461,6 +642,16 @@ Dr. Income Tax Refund Receivable[a] 15,000
 
 Adjusted retained earnings at January 1, Year 3, is \$900,000 - \$45,000 = \$855,000. Year 3 net income is then added to reach the ending balance.
 
+```drawing
+id: FIG-FAR-00965
+# The tax refund covers a quarter of the error
+text: A bar. Goods counted twice: $60,000: $45,000 (off retained earnings) and $15,000 (tax to get back). $900,000 - $45,000 = $855,000.
+stack max=60000 Goods counted twice: $60,000
+- green 45000 $45,000 ;; Off retained earnings
+- gray 15000 $15,000 ;; Tax to get back
+small $900,000 - $45,000 = $855,000.
+```
+
 </MultipleChoice>
 
 ## Changes in Accounting Principle {/* #changes-in-accounting-principle */}
@@ -481,5 +672,16 @@ Polar Co. presents comparative financial statements for Year 2 and Year 3. At th
   > This uses the difference at the end of Year 3, net of tax (\$40,000 × 75%), as if the cumulative effect ran through the year of change. It covers only the periods before the earliest period presented.
 
 A change in accounting principle is applied retrospectively: every period presented is restated as if FIFO had always been used, and the cumulative effect on all earlier periods, net of tax, adjusts the beginning retained earnings of the earliest period presented. Polar presents Year 2 and Year 3, so the adjustment is made at January 1, Year 2: \$20,000 × (1 - 0.25) = \$15,000. The \$12,000 by which the difference grew during Year 2 appears in restated Year 2 income, and the \$8,000 it grew during Year 3 is part of Year 3 income under FIFO.
+
+```drawing
+id: FIG-FAR-00966
+# Only the gap before Year 2 adjusts the opening balance
+text: Columns. December 31, Year 1: $20,000. December 31, Year 2: $32,000. December 31, Year 3: $40,000. FIFO inventory is higher by these amounts. After 25% tax, $20,000 is $15,000.
+columns h=360 $
+- green December 31, // Year 1 | 20000
+- gray December 31, // Year 2 | 32000
+- gray December 31, // Year 3 | 40000
+small FIFO inventory is higher by these amounts. After 25% tax, $20,000 is $15,000.
+```
 
 </MultipleChoice>

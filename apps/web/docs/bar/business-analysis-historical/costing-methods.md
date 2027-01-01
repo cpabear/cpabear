@@ -67,6 +67,19 @@ What was Panda's cost of goods manufactured for Year 2?
 
 Direct materials used are beginning raw materials plus purchases minus ending raw materials: \$30,000 + \$250,000 - \$40,000 = \$240,000. Manufacturing cost added is \$240,000 + \$180,000 + \$150,000 = \$570,000. Cost of goods manufactured is beginning work in process plus cost added minus ending work in process: \$45,000 + \$570,000 - \$60,000 = \$555,000. Cost of goods sold would be \$555,000 + \$70,000 - \$50,000 = \$575,000. Selling and administrative expenses are period costs and never enter the inventory accounts.
 
+```drawing
+id: FIG-BAR-00519
+# What goes into production, less what is not finished yet
+text: A T account of Work in Process: debit side, January 1, $45,000; debit side, Direct materials used, $240,000; debit side, Direct labor, $180,000; debit side, Overhead applied, $150,000; credit side, Finished goods, $555,000; debit side, December 31, $60,000.
+tacct Work in Process
+- left January 1 | 45,000
+- left Direct materials used | 240,000
+- left Direct labor | 180,000
+- left Overhead applied | 150,000
+- right Finished goods | 555,000
+- left (total) December 31 | 60,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00076">
@@ -94,6 +107,20 @@ What was Kodiak's conversion cost for March?
   > This is prime cost, direct materials plus direct labor. Conversion cost pairs direct labor with manufacturing overhead instead of with materials.
 
 Manufacturing overhead is every factory cost other than direct materials and direct labor: \$9,000 + \$21,000 + \$30,000 = \$60,000. Conversion cost is direct labor plus overhead, \$56,000 + \$60,000 = \$116,000, and prime cost is direct materials plus direct labor, \$84,000 + \$56,000 = \$140,000. Direct labor belongs to both groupings. Sales commissions are a period cost and belong to neither.
+
+```drawing
+id: FIG-BAR-00520
+# Direct labor belongs to both groupings
+text: Bars to compare. Prime cost: $140,000: $84,000 (direct materials) and $56,000 (direct labor). Conversion cost: $116,000: $56,000 (direct labor) and $60,000 (overhead).
+stack max=200000 Prime cost: $140,000
+- gray 84000 $84,000 ;; Direct materials
+- green 56000 $56,000 ;; Direct labor
+- (hatch) 60000
+stack max=200000 Conversion cost: $116,000
+- (hatch) 84000
+- green 56000 $56,000 ;; Direct labor
+- dark 60000 $60,000 ;; Overhead
+```
 
 </MultipleChoice>
 
@@ -129,6 +156,23 @@ Grizzly Inc. pays its cabinetmaking crew \$24 an hour, with time and a half for 
 
 The crew earned 500 × \$24 = \$12,000 at the regular rate plus an overtime premium of 60 × \$12 = \$720, or \$12,720 in all. Manufacturing overhead receives the \$720 premium, because the overtime came from the overall volume of work rather than from one job, and the cost of the 20 idle hours, 20 × \$24 = \$480, because no job caused them: \$1,200 in all. The other 480 hours at \$24, or \$11,520, are direct labor charged to the jobs. The \$15 rate is how overhead is applied to jobs; it does not change how the payroll itself is classified.
 
+```drawing
+id: FIG-BAR-00521
+# Two parts of the pay belong to no one job
+text: A table. 480 hours of work at $24, Amount: $11,520; Charged to: The jobs. Overtime premium: 60 hours at $12, Amount: 720; Charged to: Overhead. 20 idle hours at $24, Amount: 480; Charged to: Overhead. 500 hours paid, Amount: $12,720.
+table The crew's pay | Amount | Charged to
+- 480 hours of work at $24 | $11,520 | The jobs
+- Overtime premium: 60 hours at $12 | 720 | __Overhead__
+- 20 idle hours at $24 | 480 | __Overhead__
+- (total) 500 hours paid | $12,720 |
+[phone]
+table Pay | Amount | Goes to
+- 480 hours at $24 | $11,520 | Jobs
+- Premium, 60 at $12 | 720 | __Overhead__
+- 20 idle hours | 480 | __Overhead__
+- (total) 500 hours | $12,720 |
+```
+
 </MultipleChoice>
 
 ---
@@ -155,6 +199,21 @@ Grizzly Inc. builds custom cabinets and uses a normal costing system. Which of t
   > Overhead is a product cost even though it cannot be traced to a job. Every job carries its share through the predetermined rate.
 
 Normal costing combines actual direct costs with applied overhead: each job is charged the materials and labor it actually used, plus the predetermined overhead rate times its actual use of the allocation base. The difference between applied and actual overhead is dealt with at year-end as over- or underapplied overhead. A standard costing system goes further and charges standard amounts for materials and labor as well.
+
+```drawing
+id: FIG-BAR-00522
+# Normal costing estimates only the overhead
+text: A table. Direct materials, Normal costing: Actual; Standard costing: Standard. Direct labor, Normal costing: Actual; Standard costing: Standard. Overhead, Normal costing: Applied at a set rate; Standard costing: Standard.
+table Charged to each job | Normal costing | Standard costing
+- Direct materials | Actual | Standard
+- Direct labor | Actual | Standard
+- Overhead | __Applied at a set rate__ | Standard
+[phone]
+table On each job | Normal | Standard
+- Materials | Actual | Standard
+- Labor | Actual | Standard
+- Overhead | __Applied__ | Standard
+```
 
 </MultipleChoice>
 
@@ -193,6 +252,19 @@ Panda Industries makes custom store fixtures. Its heating bills peak in the wint
 
 The predetermined rate is estimated annual overhead divided by the estimated annual allocation base, so Panda can cost and price a job as soon as it is done. A rate computed monthly from actual costs would charge an identical job more in a month with a large heating bill, or in a slow month that spreads the same rent over fewer hours. Because the rate is an estimate, applied overhead will differ from actual overhead, and the difference is closed at year-end.
 
+```drawing
+id: FIG-BAR-00523
+# A monthly rate makes the same job dearer in winter
+text: A line chart of overhead for each labor hour over a year, with no amounts. A rate worked out each month is high in the winter and low in the summer. One annual rate stays level all year.
+chart h=420 x=1..12 y=0..10:20 xt="1 January, 6.5 Summer, 12 December"
+- line gray 1,8.6 2,8 3,6.6 4,5 5,3.9 6,3.4 7,3.2 8,3.4 9,4 10,5.2 11,6.8 12,8.2 at=7.6,1.3 ;; A rate worked out each month
+- line green 1,5.4 12,5.4 at=5.4,7.6 ;; One annual rate
+[phone]
+chart h=480 x=1..12 y=0..10:20 xt="1.6 January, 6.5 Summer, 11 December"
+- line gray 1,8.6 2,8 3,6.6 4,5 5,3.9 6,3.4 7,3.2 8,3.4 9,4 10,5.2 11,6.8 12,8.2 at=3.4,1.3 ;; A rate each month
+- line green 1,5.4 12,5.4 at=4.6,7.8 ;; One annual rate
+```
+
 </MultipleChoice>
 
 ### The Job Cost Sheet {/* #the-job-cost-sheet */}
@@ -228,6 +300,25 @@ Sun Bear Co. applies overhead at a predetermined rate based on machine hours. Fo
   > This builds the rate on direct labor hours (\$720,000 ÷ 30,000 = \$24) and applies \$3,600 of overhead. Sun Bear's allocation base is machine hours.
 
 The predetermined rate is estimated overhead divided by the estimated base: \$720,000 ÷ 48,000 machine hours = \$15. Job 52 is charged 90 × \$15 = \$1,350 of overhead, so its cost is \$3,000 + \$2,700 (150 hours × \$18) + \$1,350 = \$7,050, or \$7,050 ÷ 30 = \$235 a case. The \$750,000 of actual overhead does not change the job cost sheet. Under normal costing, jobs carry applied overhead, and the difference from actual overhead is handled at year-end as over- or underapplied overhead.
+
+```drawing
+id: FIG-BAR-00524
+# Job 52 pays the estimated rate, whatever overhead really is
+text: A running total: Materials, $3,000; 150 hours of labor at $18, plus $2,700; 90 machine hours at $15, plus $1,350; job 52, $7,050. For 30 display cases, $235 each.
+bridge h=360 $
+- (start) Materials | 3000
+- 150 hours // of labor at $18 | +2700
+- 90 machine // hours at $15 | +1350
+- (total) Job 52 | 7050
+small For 30 display cases, $235 each.
+[phone]
+table | Amount
+- Materials | $3,000
+- 150 hours of labor at $18 | 2,700
+- 90 machine hours at $15 | 1,350
+- (total) Job 52 | $7,050
+small For 30 display cases, $235 each.
+```
 
 </MultipleChoice>
 
@@ -324,6 +415,23 @@ What amount should Cub report as work in process in its December 31, Year 2, bal
 
 Work in process is supported by the cost sheets of the jobs still unfinished, Jobs 17 and 18. Each carries its direct materials, its direct labor, and overhead at 150% of its direct labor cost: Job 17 is \$8,000 + \$4,000 + \$6,000 = \$18,000, and Job 18 is \$5,000 + \$2,000 + \$3,000 = \$10,000, a total of \$28,000. Job 16's cost of \$21,000 (\$9,000 + \$4,800 + \$7,200) sits in finished goods until the boat is delivered, when it moves to cost of goods sold.
 
+```drawing
+id: FIG-BAR-00525
+# Only the unfinished boats are in process
+text: A table. 16, Cost with overhead: $21,000; Where it is: Finished goods. 17, Cost with overhead: 18,000; Where it is: Work in process. 18, Cost with overhead: 10,000; Where it is: Work in process. In process, Cost with overhead: $28,000.
+table Job | Cost with overhead | Where it is
+- 16 | $21,000 | Finished goods
+- 17 | 18,000 | __Work in process__
+- 18 | 10,000 | __Work in process__
+- (total) In process | $28,000 |
+[phone]
+table Job | Cost | Where it is
+- 16 | $21,000 | Finished
+- 17 | 18,000 | __In process__
+- 18 | 10,000 | __In process__
+- (total) In process | $28,000 |
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00082">
@@ -340,6 +448,29 @@ Sun Bear Co. uses job order costing and applies overhead at \$20 per direct labo
   > This debits all the materials and all the factory wages to Work in Process and adds applied overhead. Indirect materials and indirect labor go to Manufacturing Overhead and reach jobs only through the applied rate, so this counts them twice.
 
 Work in Process collects the costs traced to jobs and the overhead applied to them. Direct materials are \$310,000 - \$25,000 = \$285,000, direct labor is \$440,000, and applied overhead is 22,000 × \$20 = \$440,000, a total of \$1,165,000. Actual overhead of \$25,000 + \$80,000 + \$360,000 = \$465,000 is debited to Manufacturing Overhead, which ends the year \$25,000 underapplied.
+
+```drawing
+id: FIG-BAR-00526
+# Indirect costs reach the jobs only through the rate
+text: A table. Direct materials, Work in Process: $285,000. Direct labor, Work in Process: 440,000. Indirect materials, Overhead account: $25,000. Indirect labor, Overhead account: 80,000. Other overhead, Overhead account: 360,000. Applied, at $20 an hour, Work in Process: 440,000; Overhead account: (440,000). Total, Work in Process: $1,165,000; Overhead account: $25,000.
+table Year 2 | Work in Process | Overhead account
+- Direct materials | $285,000 |
+- Direct labor | 440,000 |
+- Indirect materials | | $25,000
+- Indirect labor | | 80,000
+- Other overhead | | 360,000
+- Applied, at $20 an hour | __440,000__ | (440,000)
+- (total) Total | $1,165,000 | $25,000
+[phone]
+table In thousands | In process | Overhead
+- Direct materials | $285 |
+- Direct labor | 440 |
+- Indirect materials | | $25
+- Indirect labor | | 80
+- Other overhead | | 360
+- Applied | __440__ | (440)
+- (total) Total | $1,165 | $25
+```
 
 </MultipleChoice>
 
@@ -421,6 +552,17 @@ Cr. Manufacturing Overhead[clr] 11,000
 
 Cost of goods sold becomes \$1,261,000. Closing underapplied overhead increases cost of goods sold and lowers income; closing overapplied overhead does the opposite.
 
+```drawing
+id: FIG-BAR-00527
+# The jobs took on $11,000 too little overhead
+text: A T account of Manufacturing Overhead: debit side, Actual cost, $487,000; credit side, Applied: 34,000 hours at $14, $476,000; debit side, To cost of goods sold, $11,000. Cost of goods sold goes from $1,250,000 to $1,261,000.
+tacct Manufacturing Overhead
+- left Actual cost | 487,000
+- right Applied: 34,000 hours at $14 | 476,000
+- left (total) To cost of goods sold | 11,000
+small Cost of goods sold goes from $1,250,000 to $1,261,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00084">
@@ -455,6 +597,17 @@ Cr. Cost of Goods Sold[x] 21,000
 ```
 
 Cost of goods sold becomes \$1,600,000 - \$21,000 = \$1,579,000.
+
+```drawing
+id: FIG-BAR-00528
+# Each account gives back its share of the extra overhead
+text: A bar. The $30,000 applied beyond the actual cost: $6,000, or 20% (work in process), $3,000 (finished) and $21,000, or 70% (cost of goods sold). Cost of goods sold falls from $1,600,000 to $1,579,000.
+stack max=30000 The $30,000 applied beyond the actual cost
+- gray 6000 $6,000, or 20% ;; Work in process
+- gray 3000 $3,000 ;; Finished
+- green 21000 $21,000, or 70% ;; Cost of goods sold
+small Cost of goods sold falls from $1,600,000 to $1,579,000.
+```
 
 </MultipleChoice>
 
@@ -496,6 +649,18 @@ Cutting also expected 6,000 direct labor hours. Job 88 used \$2,500 of direct ma
   > This charges Finishing's \$15 rate on the 8 labor hours in Cutting as well. Each department's rate applies only to the base the job used in that department, and Cutting's overhead reaches the job through machine hours.
 
 The departmental rates are \$600,000 ÷ 20,000 = \$30 per machine hour in Cutting and \$360,000 ÷ 24,000 = \$15 per direct labor hour in Finishing. Job 88 is charged (40 × \$30) + (30 × \$15) = \$1,200 + \$450 = \$1,650. Direct materials are traced to the job separately and play no part in applying overhead. A plantwide rate would charge Job 88 only \$1,216, because the job uses much more machine time for its labor hours than Panda's average job.
+
+```drawing
+id: FIG-BAR-00529
+# Departmental rates catch Job 88's machine time
+text: Bars to compare. Departmental rates: $1,650: $1,200 (cutting: 40 machine hours at $30) and $450 (finishing: 30 hours at $15). One plantwide rate for its 38 labor hours: $1,216 and $434 missed.
+stack max=1650 Departmental rates: $1,650
+- green 1200 $1,200 ;; Cutting: 40 machine hours at $30
+- gray 450 $450 ;; Finishing: 30 hours at $15
+stack max=1650 One plantwide rate for its 38 labor hours
+- gray 1216 $1,216
+- (hatch) 434 $434 missed
+```
 
 </MultipleChoice>
 
@@ -559,6 +724,18 @@ Sun Bear Co. uses the direct method to allocate Maintenance's \$120,000 of costs
 
 The direct method allocates each service department's costs to the production departments only, in proportion to their use. Maintenance: 2,700 ÷ (2,700 + 1,800) = 60%, so Fabrication gets \$72,000 and Finishing \$48,000. IT: 60 ÷ (60 + 100) = 37.5%, so Fabrication gets \$30,000 and Finishing \$50,000. Fabrication receives \$102,000 and Finishing \$98,000, which accounts for all \$200,000. The 500 hours Maintenance worked for IT and the 40 tickets Maintenance sent to IT are ignored.
 
+```drawing
+id: FIG-BAR-00530
+# The two service departments send each other nothing
+text: Bars to compare. Maintenance: $120,000 on 4,500 production hours: $72,000 (Fabrication, 60%) and $48,000 (Finishing). IT: $80,000 on 160 production tickets: $30,000 (Fabrication, 37.5%) and $50,000 (Finishing).
+stack max=120000 Maintenance: $120,000 on 4,500 production hours
+- green 72000 $72,000 ;; Fabrication, 60%
+- gray 48000 $48,000 ;; Finishing
+stack max=120000 IT: $80,000 on 160 production tickets
+- green 30000 $30,000 ;; Fabrication, 37.5%
+- gray 50000 $50,000 ;; Finishing
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00087">
@@ -575,6 +752,22 @@ Cub Co. builds custom boats in two production departments, Hull and Rigging, sup
   > Hull gets 30% of Personnel's \$40,000, or \$12,000, and 60% of Maintenance's \$160,000 after the first step, or \$96,000.
 
 In the first step, Personnel's \$40,000 is allocated on the 100 employees outside Personnel: \$8,000 to Maintenance (20%), \$12,000 to Hull (30%), and \$20,000 to Rigging (50%). In the second step, Maintenance has \$152,000 + \$8,000 = \$160,000 to allocate, and it goes to Hull and Rigging on their 5,000 hours: \$96,000 and \$64,000. Hull receives \$12,000 + \$96,000 = \$108,000 and Rigging \$84,000, which accounts for all \$192,000.
+
+```drawing
+id: FIG-BAR-00531
+# Maintenance passes on some of Personnel's cost too
+text: A table. Its own cost, Maintenance: $152,000. From Personnel, $40,000, Maintenance: 8,000; Hull: $12,000; Rigging: $20,000. From Maintenance, Maintenance: (160,000); Hull: 96,000; Rigging: 64,000. Total, Maintenance: $0; Hull: $108,000; Rigging: $84,000.
+table | Maintenance | Hull | Rigging
+- Its own cost | $152,000 | |
+- From Personnel, $40,000 | 8,000 | $12,000 | $20,000
+- From Maintenance | __(160,000)__ | 96,000 | 64,000
+- (total) Total | $0 | $108,000 | $84,000
+[phone]
+table Comes from | Hull | Rigging
+- Personnel, $40,000 less $8,000 | $12,000 | $20,000
+- Maintenance, $152,000 and $8,000 | 96,000 | 64,000
+- (total) Total | $108,000 | $84,000
+```
 
 </MultipleChoice>
 
@@ -602,6 +795,17 @@ Cub Co. opened a new Tinting Department on March 1, Year 2, so the department ha
   > This counts every unit started as fully converted. That is the department's equivalent units of materials, which go in at the start, not of conversion.
 
 An equivalent unit is the work that would finish one whole unit, so 2,000 units that are 30% converted represent 600 equivalent units of conversion. With no beginning work in process, March's equivalent units of conversion are the 10,000 units completed plus 600 in ending work in process, or 10,600, under either the weighted average or the FIFO method. Because materials go in at the start, equivalent units of materials are 12,000: every unit started has all of its materials.
+
+```drawing
+id: FIG-BAR-00532
+# The units still in process count for 600
+text: A bar. The 12,000 units started in March: 10,000 (completed), 600 and Still to do. The last 2,000 units are 30% converted: 600 units' worth of work.
+stack max=12000 The 12,000 units started in March
+- gray 10000 10,000 ;; Completed
+- green 600 600
+- (hatch) 1400 Still to do
+small The last 2,000 units are 30% converted: 600 units' worth of work.
+```
 
 </MultipleChoice>
 
@@ -639,6 +843,21 @@ Polar Inc.'s Freezing Department had gallons in process at both the start and th
 
 Both methods follow the same five steps and differ only in beginning work in process. Weighted average treats the costs and work already in beginning inventory as if they belonged to the current month: equivalent units are the units completed plus the work in ending inventory, and the cost per equivalent unit is (beginning cost + current cost) ÷ those equivalent units. FIFO keeps beginning inventory separate, counts only the current month's work, and divides only the current month's costs, so its cost per equivalent unit reflects that month alone.
 
+```drawing
+id: FIG-BAR-00533
+# Weighted average lets June into July's cost
+text: A table. Costs in the rate, Weighted average: June and July; FIFO: July alone. Work counted, Weighted average: June and July; FIFO: July alone. Units in process on July 1, Weighted average: Blended in; FIFO: Kept apart.
+table | Weighted average | FIFO
+- Costs in the rate | __June and July__ | July alone
+- Work counted | June and July | July alone
+- Units in process on July 1 | Blended in | Kept apart
+[phone]
+table | Average | FIFO
+- Costs | __June and July__ | July
+- Work | June and July | July
+- July 1 units | Blended in | Kept apart
+```
+
 </MultipleChoice>
 
 ### Worked Example: Polar Inc. Mixing Department {/* #worked-example-polar-inc-mixing-department */}
@@ -674,6 +893,16 @@ Grizzly Industries' Assembly Department had 2,500 units in process on September 
   > This is the total units to account for: 2,500 on hand plus 22,000 started. Some of them are still in process.
 
 The physical flow comes before any equivalent units. The department had 2,500 + 22,000 = 24,500 units to account for. With 3,500 in ending work in process, it completed 21,000: the 2,500 beginning units it finished plus 18,500 that it both started and completed. The percentages of completion matter for equivalent units, not for counting physical units.
+
+```drawing
+id: FIG-BAR-00534
+# Of the 24,500 units, 18,500 came and went in September
+text: A bar. Units to account for: 2,500 (August), 18,500 (started and completed) and 3,500 (in process).
+stack max=24500 Units to account for
+- gray 2500 2,500 ;; August
+- green 18500 18,500 ;; Started and completed
+- (hatch) 3500 3,500 ;; In process
+```
 
 </MultipleChoice>
 
@@ -722,6 +951,18 @@ Grizzly Industries' Molding Department uses the weighted average method, adding 
 
 The department completed 2,000 + 18,000 - 5,000 = 15,000 units. Under the weighted average method, equivalent units of materials are the 15,000 completed plus none in ending work in process, and equivalent units of conversion are 15,000 + (5,000 × 40%) = 17,000. Costs per equivalent unit are (\$9,000 + \$66,000) ÷ 15,000 = \$5.00 for materials and (\$8,400 + \$127,600) ÷ 17,000 = \$8.00 for conversion. Ending work in process is 2,000 × \$8.00 = \$16,000, and the 15,000 units transferred out carry 15,000 × \$13.00 = \$195,000, which accounts for all \$211,000. Before counting equivalent units, check where each input is added: units short of that point have none of it.
 
+```drawing
+id: FIG-BAR-00535
+# The units in process have not reached their materials
+text: A timeline. Start. 5,000 units are here: 40% converted. Materials go in. Done. They carry only conversion: 2,000 equivalent units at $8.00.
+timeline 0..100
+- 0 Start
+- 40 ^ __5,000 units are here__ ;; 40% converted
+- 60 Materials go in
+- 100 Done
+small They carry only conversion: 2,000 equivalent units at $8.00.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00092">
@@ -738,6 +979,21 @@ Grizzly Industries' Coating Department uses the weighted average method. It adds
   > This is the FIFO cost: August's \$144,000 divided by August's 18,000 equivalent units of work. Weighted average blends in the cost and the work of beginning inventory.
 
 The department completed 4,000 + 20,000 - 8,000 = 16,000 gallons. Weighted average equivalent units of conversion are the units completed plus the work in ending inventory: 16,000 + (8,000 × 50%) = 20,000. The numerator is all the conversion cost to account for, \$12,000 from July plus \$144,000 added in August, so the cost per equivalent unit is \$156,000 ÷ 20,000 = \$7.80. That blends July's \$6.00 per equivalent unit (\$12,000 ÷ 2,000) with August's \$8.00.
+
+```drawing
+id: FIG-BAR-00536
+# Weighted average blends July's rate into August's
+text: A table. Cost, July: $12,000; August: $144,000; Blended: $156,000. Equivalent units, July: 2,000; August: 18,000; Blended: 20,000. Cost of each, July: $6.00; August: $8.00; Blended: $7.80.
+table Conversion | July | August | Blended
+- Cost | $12,000 | $144,000 | $156,000
+- Equivalent units | 2,000 | 18,000 | 20,000
+- (total) Cost of each | $6.00 | $8.00 | $7.80
+[phone]
+table | July | August | Blended
+- Cost | $12,000 | $144,000 | $156,000
+- Units | 2,000 | 18,000 | 20,000
+- (total) Each | $6.00 | $8.00 | $7.80
+```
 
 </MultipleChoice>
 
@@ -803,6 +1059,17 @@ Moon Bear Outdoors' Molding Department uses the FIFO method, adding materials at
 
 The department completed 4,000 + 16,000 - 2,000 = 18,000 units: the 4,000 beginning units and 14,000 started and completed. Under FIFO, the beginning units are costed separately: \$27,200 from May plus 4,000 × 70% × \$7.50 = \$21,000 to finish them, or \$48,200. They need no June materials, because materials go in at the start. The units started and completed cost 14,000 × (\$5.00 + \$7.50) = \$175,000, so the cost transferred out is \$48,200 + \$175,000 = \$223,200. Ending work in process holds (2,000 × \$5.00) + (1,000 × \$7.50) = \$17,500.
 
+```drawing
+id: FIG-BAR-00537
+# The beginning units leave with costs of their own
+text: A bar. Transferred out in June: 18,000 units for $223,200: $27,200 (May), $21,000 (June) and $175,000 (14,000 started and completed, at $12.50). The first two parts are the 4,000 beginning units: 2,800 at $7.50 to finish them.
+stack max=223200 Transferred out in June: 18,000 units for $223,200
+- dark 27200 $27,200 ;; May
+- green 21000 $21,000 ;; June
+- gray 175000 $175,000 ;; 14,000 started and completed, at $12.50
+small The first two parts are the 4,000 beginning units: 2,800 at $7.50 to finish them.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00094">
@@ -819,6 +1086,17 @@ On July 31, Polar Inc.'s Freezing Department, which receives mix from the Mixing
   > This counts the gallons as fully converted. They are 60% of the way through Freezing's process, so they hold 3,000 equivalent units of conversion.
 
 In the Freezing Department, the cost transferred in from Mixing is treated like a material added at the start of the process: a gallon cannot enter Freezing without it. Every gallon in ending work in process therefore holds a full equivalent unit of transferred-in cost, 5,000 in all, and 60% of its conversion, 3,000. At July's costs, ending work in process is (5,000 × \$15.00) + (3,000 × \$6.00) = \$93,000.
+
+```drawing
+id: FIG-BAR-00538
+# A gallon arrives with all of its mix
+text: Bars to compare. Transferred-in cost: 5,000 (every gallon has all of it). Conversion: 3,000 (60% done) and Still to do.
+stack max=5000 Transferred-in cost
+- gray 5000 5,000 ;; Every gallon has all of it
+stack max=5000 Conversion
+- green 3000 3,000 ;; 60% done
+- (hatch) 2000 Still to do
+```
 
 </MultipleChoice>
 
@@ -867,6 +1145,23 @@ Cub Co.'s Mixing Department adds conversion costs evenly. On July 1, it had 5,00
 
 The department completed 5,000 + 30,000 - 8,000 = 27,000 gallons: the 5,000 beginning gallons and 22,000 started and completed. FIFO equivalent units measure only July's work: (5,000 × 40%) + 22,000 + (8,000 × 25%) = 2,000 + 22,000 + 2,000 = 26,000. As a check, the weighted average count of 29,000 less the 3,000 equivalent units already in beginning work in process (5,000 × 60%) also gives 26,000. July's conversion cost per equivalent unit is \$520,000 ÷ 26,000 = \$20.
 
+```drawing
+id: FIG-BAR-00539
+# FIFO counts what July still had to do
+text: A table. In process on July 1, Count: 5,000; Done in July: 40%; Equivalent units: 2,000. Started and completed, Count: 22,000; Done in July: 100%; Equivalent units: 22,000. In process on July 31, Count: 8,000; Done in July: 25%; Equivalent units: 2,000. July's work, Equivalent units: 26,000.
+table Gallons | Count | Done in July | Equivalent units
+- In process on July 1 | 5,000 | __40%__ | 2,000
+- Started and completed | 22,000 | 100% | 22,000
+- In process on July 31 | 8,000 | 25% | 2,000
+- (total) July's work | | | 26,000
+[phone]
+table Gallons | In July | Equivalent
+- First 5,000 | __40%__ | 2,000
+- Next 22,000 | 100% | 22,000
+- Last 8,000 | 25% | 2,000
+- (total) July's work | | 26,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00096">
@@ -883,6 +1178,16 @@ Under which of the following conditions are the weighted average and FIFO method
   > The methods differ only in how they treat beginning inventory. When it is large and its costs differ from the current month's, weighted average blends in much of last month's cost, while FIFO keeps it separate.
 
 The two methods account for the same physical units and the same total cost; they differ only in whether beginning work in process is blended with the current period. That difference matters when beginning inventory is large and its cost per unit differs from the current period's. If either condition is missing, because beginning inventory is small or costs are stable, the two methods give nearly the same cost for the units transferred out.
+
+```drawing
+id: FIG-BAR-00540
+# It takes both conditions to pull the two methods apart
+text: Questions in order. Is beginning work in process large? If no: Nearly the same cost. Did the cost of each unit change since last month? If no: Nearly the same cost. At the end: The two methods give different costs.
+fork
+- Is beginning work in process large? | No > Nearly the same cost
+- Did the cost of each unit change since last month? | No > Nearly the same cost
+- (end) The two methods give different costs
+```
 
 </MultipleChoice>
 
@@ -925,6 +1230,15 @@ Grizzly Industries' Finishing Department inspects units at the end of its proces
 
 Normal spoilage is 2.5% × 25,000 good units = 625 units, so abnormal spoilage is 1,000 - 625 = 375 units. Inspection is at the end, so every spoiled unit is complete and carries the full \$12.00: the loss is 375 × \$12.00 = \$4,500. The normal spoilage, 625 × \$12.00 = \$7,500, is added to the cost of the 25,000 good units. The 3,000 units in ending work in process have not reached inspection, so none of the spoilage cost goes to them.
 
+```drawing
+id: FIG-BAR-00541
+# Spoilage past the normal 625 units is a loss
+text: A bar. The 1,000 spoiled units: 625 normal (2.5% of the 25,000 good units) and 375 abnormal (a loss of $4,500).
+stack max=1000 The 1,000 spoiled units
+- gray 625 625 normal ;; 2.5% of the 25,000 good units
+- green 375 375 abnormal ;; A loss of $4,500
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00098">
@@ -941,6 +1255,17 @@ Panda Industries' Assembly Department, the last step in its process, inspects un
   > This adds all 800 spoiled units to the good units. Only the 600 units of normal spoilage are a product cost; the other 200 are abnormal and go to a loss.
 
 Normal spoilage is 5% × 12,000 = 600 units, and the other 200 spoiled units are abnormal. The cost transferred to Finished Goods is (12,000 + 600) × \$15.00 = \$189,000, or \$15.75 per good unit. Abnormal spoilage, 200 × \$15.00 = \$3,000, is charged to a loss. Ending work in process has not reached inspection, so its \$21,000 is not affected.
+
+```drawing
+id: FIG-BAR-00542
+# Good units carry the normal spoilage with them
+text: A table. Good units, Units: 12,000; Cost at $15.00: $180,000. Normal spoilage, Units: 600; Cost at $15.00: 9,000. To Finished Goods, Units: 12,600; Cost at $15.00: $189,000. The 200 abnormal units, $3,000, are a loss.
+table October | Units | Cost at $15.00
+- Good units | 12,000 | $180,000
+- Normal spoilage | 600 | __9,000__
+- (total) To Finished Goods | 12,600 | $189,000
+small The 200 abnormal units, $3,000, are a loss.
+```
 
 </MultipleChoice>
 
@@ -981,6 +1306,19 @@ In Year 2, Panda Industries' \$250,000 joint process yielded 4,000 pounds of Alp
 
 The NRVs are \$320,000 - \$80,000 = \$240,000 for Alpha and \$180,000 - \$20,000 = \$160,000 for Beta, \$400,000 in all. Alpha receives \$250,000 × 240/400 = \$150,000 of joint cost and Beta \$100,000. Alpha's cost of goods sold is \$150,000 + \$80,000 = \$230,000, so its gross profit is \$320,000 - \$230,000 = \$90,000; Beta's is \$180,000 - \$120,000 = \$60,000. The allocation method changes how the total gross profit of \$150,000 is split, not the total.
 
+```drawing
+id: FIG-BAR-00543
+# The joint cost follows what each product brings in
+text: Bars to compare. Alpha sells for $320,000: $150,000 (joint cost), $80,000 (processing) and $90,000 (gross profit). The $250,000 joint cost, split 240 to 160: $150,000 (Alpha) and $100,000 (Beta).
+stack max=320000 Alpha sells for $320,000
+- dark 150000 $150,000 ;; Joint cost
+- gray 80000 $80,000 ;; Processing
+- green 90000 $90,000 ;; Gross profit
+stack max=320000 The $250,000 joint cost, split 240 to 160
+- dark 150000 $150,000 ;; Alpha
+- gray 100000 $100,000 ;; Beta
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00100">
@@ -997,6 +1335,23 @@ Sun Bear Co.'s \$120,000 joint process yielded 7,000 pounds of Product M and 3,0
   > This allocates by pounds: 7,000 of the 10,000 pounds, or 70%. Sun Bear allocates by relative sales value at split-off.
 
 Under the production method, the by-product goes into inventory at its NRV, \$8,000 - \$2,000 = \$6,000, which reduces the joint cost to be allocated to \$120,000 - \$6,000 = \$114,000. By relative sales value at split-off, Product M receives \$114,000 × 100/160 = \$71,250 and Product N \$114,000 × 60/160 = \$42,750.
+
+```drawing
+id: FIG-BAR-00544
+# The residue pays for a little of the joint cost first
+text: A running total: Joint cost, $120,000; residue, net, minus $6,000; product N: 60/160, minus $42,750; product M: 100/160, $71,250.
+bridge h=360 $
+- (start) Joint cost | 120000
+- Residue, net | -6000
+- Product N: // 60/160 | -42750
+- (total) Product M: // 100/160 | 71250
+[phone]
+table | Amount
+- Joint cost | $120,000
+- Residue, net | (6,000)
+- Product N: 60/160 | (42,750)
+- (total) Product M: 100/160 | $71,250
+```
 
 </MultipleChoice>
 
@@ -1075,6 +1430,26 @@ Kodiak closes over- or underapplied overhead to cost of goods sold. What amount 
 
 Applied overhead is 10,000 hours × \$25 = \$250,000. Cost of goods manufactured is \$40,000 + \$300,000 + \$200,000 + \$250,000 - \$55,000 = \$735,000, and cost of goods sold before adjustment is \$735,000 + \$80,000 - \$65,000 = \$750,000. Actual overhead of \$262,000 exceeds applied overhead by \$12,000, an underapplied balance that is closed to cost of goods sold: \$750,000 + \$12,000 = \$762,000. Selling and administrative expenses are period costs and never enter the inventory accounts.
 
+```drawing
+id: FIG-BAR-00545
+# Overhead that jobs did not absorb joins at the end
+text: A running total: Goods manufactured, $735,000; beginning finished goods, plus $80,000; ending finished goods, minus $65,000; underapplied overhead, plus $12,000; cost of goods sold, $762,000.
+bridge h=360 min=600000 $
+- (start) Goods // manufactured | 735000
+- Beginning // finished goods | +80000
+- Ending // finished goods | -65000
+- Underapplied // overhead | +12000
+- (total) Cost of // goods sold | 762000
+small The columns start at $600,000.
+[phone]
+table | Amount
+- Goods manufactured | $735,000
+- Beginning finished goods | 80,000
+- Ending finished goods | (65,000)
+- Underapplied overhead | 12,000
+- (total) Cost of goods sold | $762,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00102">
@@ -1091,6 +1466,17 @@ Panda Industries applies manufacturing overhead with a predetermined rate per di
   > When both match the estimates, applied overhead equals actual overhead, and there is no balance to close.
 
 Applied overhead is the predetermined rate times actual hours, so it rises and falls with hours, while actual overhead is whatever was spent. Overhead is overapplied when applied overhead exceeds actual overhead. If overhead comes in as estimated and hours exceed the estimate, applied overhead exceeds the estimate, which is also actual overhead, so the balance is overapplied. Overhead above the estimate, or hours below it, each make the balance underapplied.
+
+```drawing
+id: FIG-BAR-00546
+# More hours than planned absorb more than was spent
+text: Two bars. Actual overhead comes in just as estimated. Applied overhead is as long, and then longer, because of the hours above the estimate. The extra is overapplied.
+stack max=115 Actual overhead
+- gray 100 As estimated
+stack max=115 Applied overhead
+- gray 100 The estimated hours
+- green 15 Extra hours ;; Overapplied
+```
 
 </MultipleChoice>
 
@@ -1109,6 +1495,25 @@ Grizzly Inc. allocates service department costs by the direct method: Maintenanc
 
 Under the direct method, Maintenance's cost is allocated on the 6,000 hours worked for the production departments, so Assembly gets 2,000/6,000 × \$120,000 = \$40,000. Personnel's cost is allocated on the 50 production employees, so Assembly gets 30/50 × \$50,000 = \$30,000. Assembly's overhead is \$300,000 + \$40,000 + \$30,000 = \$370,000, or \$18.50 per direct labor hour, and Job 75 is charged 120 × \$18.50 = \$2,220 there. Its 80 machine hours are charged at Machining's own rate.
 
+```drawing
+id: FIG-BAR-00547
+# Assembly's rate carries a share of both service departments
+text: A running total: Assembly's own, $300,000; maintenance: 2,000 of 6,000, plus $40,000; personnel: 30 of 50, plus $30,000; on 20,000 hours, $370,000. Each hour is $18.50, and Job 75 used 120.
+bridge h=360 min=250000 $
+- (start) Assembly's // own | 300000
+- Maintenance: // 2,000 of 6,000 | +40000
+- Personnel: // 30 of 50 | +30000
+- (total) On 20,000 // hours | 370000
+small The columns start at $250,000. Each hour is $18.50, and Job 75 used 120.
+[phone]
+table | Amount
+- Assembly's own | $300,000
+- Maintenance: 2,000 of 6,000 | 40,000
+- Personnel: 30 of 50 | 30,000
+- (total) On 20,000 hours | $370,000
+small Each hour is $18.50, and Job 75 used 120.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00104">
@@ -1125,6 +1530,18 @@ Sun Bear Co.'s Pressing Department uses the weighted average method, adding mate
   > This transfers out all the costs to account for and leaves nothing in ending work in process, which holds \$29,000.
 
 The department completed 2,000 + 20,000 - 4,000 = 18,000 units. Weighted average equivalent units are 18,000 + 4,000 = 22,000 for materials and 18,000 + (4,000 × 25%) = 19,000 for conversion. The costs per equivalent unit are (\$8,800 + \$101,200) ÷ 22,000 = \$5.00 and (\$4,400 + \$166,600) ÷ 19,000 = \$9.00. Units transferred out cost 18,000 × \$14.00 = \$252,000, and ending work in process holds (4,000 × \$5.00) + (1,000 × \$9.00) = \$29,000, which accounts for all \$281,000.
+
+```drawing
+id: FIG-BAR-00548
+# Each cost has its own count of units
+text: A table. From March, Materials: $8,800; Conversion: $4,400. Added in April, Materials: 101,200; Conversion: 166,600. Equivalent units, Materials: 22,000; Conversion: 19,000. Cost of each, Materials: $5.00; Conversion: $9.00. The 18,000 units transferred out take $14.00 each.
+table | Materials | Conversion
+- From March | $8,800 | $4,400
+- Added in April | 101,200 | 166,600
+- Equivalent units | 22,000 | 19,000
+- (total) Cost of each | $5.00 | $9.00
+small The 18,000 units transferred out take $14.00 each.
+```
 
 </MultipleChoice>
 
@@ -1143,6 +1560,19 @@ Grizzly Industries' Plating Department adds conversion costs evenly. On June 1, 
 
 Weighted average counts all the work in the units completed and in ending work in process, including the 10,000 × 30% = 3,000 equivalent units done on beginning inventory in May. FIFO counts only June's work, so it is 52,000 - 3,000 = 49,000. As a check, the department completed 52,000 - (8,000 × 60%) = 47,200 units, and FIFO's count is 7,000 to finish the beginning units, plus 37,200 started and completed, plus 4,800 in ending work in process, or 49,000. Ending work in process enters both counts the same way.
 
+```drawing
+id: FIG-BAR-00549
+# FIFO leaves out the work that May had done
+text: Two bars. Weighted average counts 52,000 equivalent units: 3,000 done in May and 49,000 done in June. FIFO counts June's 49,000 alone. May's 3,000 are 30% of the 10,000 units in process on June 1.
+stack max=52000 Weighted average: 52,000, with May's 3,000
+- dark 3000
+- gray 49000 49,000
+stack max=52000 FIFO: June's work alone
+- (hatch) 3000
+- green 49000 49,000
+small May's 3,000 are 30% of the 10,000 units in process on June 1.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00106">
@@ -1159,5 +1589,22 @@ Cub Co.'s Tinting Department uses the weighted average method, adds conversion c
   > The 9,000 good units and the 500 spoiled units are complete, and ending work in process holds 1,000 × 40% = 400 equivalent units.
 
 Spoiled units count in equivalent units for the work done on them up to the inspection point. With inspection at the end, they are complete: 9,000 + 500 + 400 = 9,900. The split between normal spoilage (4% × 9,000 = 360 units) and abnormal spoilage (140 units) decides where the spoiled units' cost goes, to the good units or to a loss, not how many equivalent units there are.
+
+```drawing
+id: FIG-BAR-00550
+# Spoiled units got all the work before they failed
+text: A table. Passed inspection, Units: 9,000; Done: 100%; Equivalent units: 9,000. Spoiled, Units: 500; Done: 100%; Equivalent units: 500. In process, Units: 1,000; Done: 40%; Equivalent units: 400. Work done, Equivalent units: 9,900.
+table May | Units | Done | Equivalent units
+- Passed inspection | 9,000 | 100% | 9,000
+- Spoiled | 500 | __100%__ | 500
+- In process | 1,000 | 40% | 400
+- (total) Work done | | | 9,900
+[phone]
+table May | Done | Equivalent
+- 9,000 passed | 100% | 9,000
+- 500 spoiled | __100%__ | 500
+- 1,000 in process | 40% | 400
+- (total) Work done | | 9,900
+```
 
 </MultipleChoice>

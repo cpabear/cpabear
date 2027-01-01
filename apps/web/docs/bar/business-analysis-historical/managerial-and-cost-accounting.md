@@ -72,6 +72,25 @@ At its normal volume of 4,000 kayaks a month, Bear Co.'s monthly assembly costs 
 
 Budget each cost by its behavior. Components are variable at \$480,000 ÷ 4,000 = \$120 a kayak, or \$540,000. The lease stays at \$60,000. Supervision steps up to five supervisors, because 4,500 kayaks is more than 4,000, so it is \$30,000. Utilities are \$5,000 + (\$2 × 4,500) = \$14,000. The total is \$644,000. Cost per kayak falls from \$144.25 at 4,000 kayaks to about \$143.11 at 4,500, because the fixed costs are spread over more units.
 
+```drawing
+id: FIG-BAR-00501
+# Each cost answers the extra 500 kayaks in its own way
+text: A table. Components, $120 each, 4,000 kayaks: $480,000; 4,500 kayaks: $540,000. Factory lease, 4,000 kayaks: 60,000; 4,500 kayaks: 60,000. Supervisors, $6,000 each, 4,000 kayaks: 24,000; 4,500 kayaks: 30,000. Utilities, 4,000 kayaks: 13,000; 4,500 kayaks: 14,000. Total, 4,000 kayaks: $577,000; 4,500 kayaks: $644,000.
+table Assembly cost | 4,000 kayaks | 4,500 kayaks
+- Components, $120 each | $480,000 | $540,000
+- Factory lease | 60,000 | 60,000
+- Supervisors, $6,000 each | 24,000 | __30,000__
+- Utilities | 13,000 | 14,000
+- (total) Total | $577,000 | $644,000
+[phone]
+table Kayaks | 4,000 | 4,500
+- Components | $480,000 | $540,000
+- Lease | 60,000 | 60,000
+- Supervisors | 24,000 | __30,000__
+- Utilities | 13,000 | 14,000
+- (total) Total | $577,000 | $644,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00058">
@@ -88,6 +107,18 @@ Panda Industries makes one product. At 20,000 units a month, its total manufactu
   > This divides the whole \$500,000 by 16,000 units, as if every cost were fixed. Variable cost falls to \$240,000 when Panda makes 4,000 fewer units.
 
 Within the relevant range, total fixed cost stays at \$200,000 and variable cost per unit stays at \$15.00 (\$300,000 ÷ 20,000). At 16,000 units, total cost is \$200,000 + (16,000 × \$15.00) = \$440,000, or \$27.50 a unit, up from \$25.00 at 20,000 units. Per-unit cost rises as volume falls because fixed cost per unit rises; variable cost per unit does not change.
+
+```drawing
+id: FIG-BAR-00502
+# With fewer units, each one carries more fixed cost
+text: Bars to compare. One of 20,000 units: $25.00: $15.00 (variable) and $10.00 (fixed). One of 16,000 units: $27.50: $15.00 (variable) and $12.50 (fixed).
+stack max=27.5 One of 20,000 units: $25.00
+- gray 15 $15.00 ;; Variable
+- dark 10 $10.00 ;; Fixed
+stack max=27.5 One of 16,000 units: $27.50
+- gray 15 $15.00 ;; Variable
+- green 12.5 $12.50 ;; Fixed
+```
 
 </MultipleChoice>
 
@@ -117,6 +148,21 @@ Polar Inc. makes ice cream in two departments, Mixing and Freezing, and each dep
 
 Direct and indirect describe a cost's relationship to a cost object, so the same cost can be both. The Mixing supervisor's salary traces entirely to the Mixing Department, which makes it direct to the department, but it supports all the flavors at once, which makes it indirect to each flavor. Cream is direct to both cost objects, factory rent is indirect to both, and the Freezing Department's depreciation belongs to a different department.
 
+```drawing
+id: FIG-BAR-00503
+# Direct or indirect depends on what you are costing
+text: A table. Cream, To the Mixing Department: Direct; To a flavor: Direct. Mixing supervisor's salary, To the Mixing Department: Direct; To a flavor: Indirect. Factory rent, To the Mixing Department: Indirect; To a flavor: Indirect.
+table Cost | To the Mixing Department | To a flavor
+- Cream | Direct | Direct
+- Mixing supervisor's salary | __Direct__ | __Indirect__
+- Factory rent | Indirect | Indirect
+[phone]
+table Cost | To Mixing | To a flavor
+- Cream | Direct | Direct
+- Mixing supervisor | __Direct__ | __Indirect__
+- Factory rent | Indirect | Indirect
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00060">
@@ -133,6 +179,25 @@ Kodiak Partners can buy 5,000 brackets or make them for \$8 a unit of direct mat
   > This adds the machine's \$36,000 carrying amount. The machine was paid for two years ago and has no other use or resale value, so its cost is sunk.
 
 A cost is relevant only if it differs between the alternatives. Making the brackets adds \$40,000 of direct materials and direct labor and the \$5,000 fixture, a total of \$45,000, which Kodiak would compare with the supplier's price. The machine's original cost, carrying amount, and depreciation are sunk: they were incurred, or will be recorded, whatever Kodiak decides. The allocated plant overhead does not change in total, so it is not relevant either.
+
+```drawing
+id: FIG-BAR-00504
+# Only the money that making the brackets would add
+text: A table. Materials and labor, 5,000 at $8, Amount: $40,000; Changes?: Yes. The fixture, Amount: 5,000; Changes?: Yes. The machine, already bought, Amount: 36,000; Changes?: No. Allocated overhead, Amount: 10,000; Changes?: No. Relevant, Amount: $45,000.
+table Cost | Amount | Changes?
+- Materials and labor, 5,000 at $8 | $40,000 | __Yes__
+- The fixture | 5,000 | __Yes__
+- The machine, already bought | 36,000 | No
+- Allocated overhead | 10,000 | No
+- (total) Relevant | $45,000 |
+[phone]
+table Cost | Amount | Changes?
+- Materials and labor | $40,000 | __Yes__
+- The fixture | 5,000 | __Yes__
+- The old machine | 36,000 | No
+- Overhead | 10,000 | No
+- (total) Relevant | $45,000 |
+```
 
 </MultipleChoice>
 
@@ -178,6 +243,27 @@ Panda Industries reports its results by product line. In Year 2, its Outdoor lin
 
 Segment margin is the contribution margin less the fixed costs traceable to the segment. The Outdoor line's variable costs are the \$420,000 of manufacturing costs and the \$60,000 of commissions, so its contribution margin is \$420,000, and its segment margin is \$420,000 - \$250,000 = \$170,000. After the \$150,000 of allocated common costs, the line would show \$20,000 of operating income, but that figure depends on how Panda chose to allocate costs it would incur anyway.
 
+```drawing
+id: FIG-BAR-00505
+# Segment margin stops before the common costs
+text: A running total: Sales, $900,000; variable manufacturing, minus $420,000; commissions, minus $60,000; traceable fixed costs, minus $250,000; segment margin, $170,000. The $150,000 of common costs comes after the segment margin.
+bridge h=360 $
+- (start) Sales | 900000
+- Variable // manufacturing | -420000
+- Commissions | -60000
+- Traceable // fixed costs | -250000
+- (total) Segment // margin | 170000
+small The $150,000 of common costs comes after the segment margin.
+[phone]
+table | Amount
+- Sales | $900,000
+- Variable manufacturing | (420,000)
+- Commissions | (60,000)
+- Traceable fixed costs | (250,000)
+- (total) Segment margin | $170,000
+small The $150,000 of common costs comes after the segment margin.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00062">
@@ -194,6 +280,18 @@ Grizzly Inc.'s cooler line has sales of \$300,000, variable costs of \$180,000, 
   > This assumes the reported loss would disappear with the line. The \$45,000 of allocated common costs would be charged to the other lines, and the line's \$50,000 of contribution margin above its avoidable costs would be lost.
 
 Dropping the line gives up its contribution margin, \$300,000 - \$180,000 = \$120,000, and avoids only the fixed costs that would actually go away, \$100,000 - \$30,000 = \$70,000. Total operating income falls by \$50,000. The equipment's depreciation is traceable to the line but not avoidable, and the common costs stay with the company whatever it decides about the line.
+
+```drawing
+id: FIG-BAR-00506
+# Dropping the coolers gives up more than it saves
+text: Bars to compare. What Grizzly would lose: $120,000 (contribution margin). What Grizzly would save: $70,000 (avoidable fixed costs) and $50,000 short. The $30,000 of depreciation and $45,000 of common costs stay.
+stack max=120000 What Grizzly would lose
+- gray 120000 $120,000 ;; Contribution margin
+stack max=120000 What Grizzly would save
+- green 70000 $70,000 ;; Avoidable fixed costs
+- (hatch) 50000 $50,000 short
+small The $30,000 of depreciation and $45,000 of common costs stay.
+```
 
 </MultipleChoice>
 
@@ -292,6 +390,31 @@ Using the high-low method, what amount should Cub budget for maintenance cost in
 
 The high and low points are chosen by activity: April (9,000 hours, \$32,500) and February (4,000 hours, \$20,000). The variable rate is \$12,500 ÷ 5,000 = \$2.50 per machine hour, and fixed cost is \$32,500 - (\$2.50 × 9,000) = \$10,000, which the low point confirms: \$20,000 - (\$2.50 × 4,000) = \$10,000. A month with 7,000 hours should cost \$10,000 + \$17,500 = \$27,500. March has the highest cost, perhaps because of a repair, but not the highest activity, which is why the method picks its points by hours rather than by cost.
 
+```drawing
+id: FIG-BAR-00507
+# March cost the most, but April had the most hours
+text: Cub Co.'s five months of maintenance cost against machine hours. The high-low line runs through the month with the fewest hours, February, at 4,000 hours and $20,000, and the one with the most, April, at 9,000 hours and $32,500. March, at 8,000 hours and $33,500, lies above the line and does not set it. At 7,000 hours, the line gives $27,500.
+chart h=520 x=0..10000 y=0..40000:10000 $ xt="0 0, 2000 2, 4000 4, 6000 6, 7000 7, 9000 9"
+- line gray 0,10000 9000,32500
+- dot gray 6000,25200
+- dot gray 4500,19500
+- dot green 4000,20000 at=2500,25500 ;; February: $20,000
+- dot green 9000,32500 at=8300,25500 ;; April: $32,500
+- dot dark 8000,33500 at=6600,37000 ;; March: $33,500
+- dot dark 7000,27500 at=6600,15500 ;; 7,000 hours: $27,500
+small Maintenance cost, by thousands of machine hours
+[phone]
+chart h=580 x=0..10000 y=0..40000:10000 $ xt="0 0, 2000 2, 4000 4, 7000 7, 9000 9"
+- line gray 0,10000 9000,32500
+- dot gray 6000,25200
+- dot gray 4500,19500
+- dot green 4000,20000 at=200,27000 ;; February: $20,000
+- dot green 9000,32500
+- dot dark 8000,33500 at=3900,37000 ;; March: $33,500
+- dot dark 7000,27500 at=3500,12500 ;; 7,000 hours: $27,500
+small Maintenance cost, by thousands of machine hours. The last dot is April.
+```
+
 </MultipleChoice>
 
 ### High-Low With Per-Unit Data {/* #high-low-with-per-unit-data */}
@@ -316,6 +439,21 @@ Sun Bear Co.'s shipping cost averaged \$9.00 per order in a month in which it sh
   > This treats the \$9.00 average at 2,000 orders as a variable rate. That average includes \$4.00 an order of fixed cost, which does not grow with the number of orders.
 
 Convert the averages to totals first: 2,000 × \$9.00 = \$18,000 and 3,200 × \$7.50 = \$24,000. The variable rate is (\$24,000 - \$18,000) ÷ (3,200 - 2,000) = \$5.00 an order, and fixed cost is \$18,000 - (\$5.00 × 2,000) = \$8,000 a month, which the high point confirms: \$24,000 - \$16,000 = \$8,000. A month with 2,800 orders should cost \$8,000 + \$14,000 = \$22,000, about \$7.86 an order. The average sale per order is not needed.
+
+```drawing
+id: FIG-BAR-00508
+# The same $8,000 sits in every month's shipping cost
+text: Bars to compare. 2,000 orders at $9.00: $18,000: $8,000 (fixed) and $10,000 (2,000 at $5.00). 3,200 orders at $7.50: $24,000: $8,000 (fixed) and $16,000 (3,200 at $5.00). 2,800 orders: $22,000: $8,000 (fixed) and $14,000 (2,800 at $5.00).
+stack max=24000 2,000 orders at $9.00: $18,000
+- dark 8000 $8,000 ;; Fixed
+- gray 10000 $10,000 ;; 2,000 at $5.00
+stack max=24000 3,200 orders at $7.50: $24,000
+- dark 8000 $8,000 ;; Fixed
+- gray 16000 $16,000 ;; 3,200 at $5.00
+stack max=24000 2,800 orders: __$22,000__
+- dark 8000 $8,000 ;; Fixed
+- green 14000 $14,000 ;; 2,800 at $5.00
+```
 
 </MultipleChoice>
 
@@ -372,6 +510,17 @@ Grizzly Inc. sells a camp stove for \$50 a unit. Variable manufacturing cost is 
 
 The commission is 10% × \$50 = \$5 a unit, so total variable cost is \$15 + \$5 = \$20 and the contribution margin is \$30 a unit. The CM ratio is \$30 ÷ \$50 = 60%, and breakeven sales are \$420,000 ÷ 0.60 = \$700,000. As a check, breakeven in units is \$420,000 ÷ \$30 = 14,000 stoves, and 14,000 × \$50 = \$700,000. The target operating income is not used: breakeven is the point at which operating income is zero.
 
+```drawing
+id: FIG-BAR-00509
+# Each $50 stove leaves $30 for fixed costs
+text: A bar. One stove: $15 (manufacturing), $30, or 60% (contribution margin) and $5 (commission). At 60 cents a sales dollar, $420,000 of fixed costs takes $700,000 of sales.
+stack max=50 One stove
+- gray 15 $15 ;; Manufacturing
+- green 30 $30, or 60% ;; Contribution margin
+- dark 5 $5 ;; Commission
+small At 60 cents a sales dollar, $420,000 of fixed costs takes $700,000 of sales.
+```
+
 </MultipleChoice>
 
 ### Worked Example: Polar Inc. {/* #worked-example-polar-inc */}
@@ -419,6 +568,18 @@ Cub Co. sells its product for \$40 a unit. Variable cost is \$24 a unit, fixed c
 
 At the new price, the contribution margin is \$36 - \$24 = \$12 a unit and the CM ratio is \$12 ÷ \$36 = one third. Breakeven is \$192,000 ÷ \$12 = 16,000 units, or \$576,000. Expected sales are 18,000 × \$36 = \$648,000, so the margin of safety is \$72,000, or about 11% of sales. At the current price it is \$120,000, or 20% of sales: the price cut raises volume but leaves Cub closer to breakeven. As a check, the margin of safety times the CM ratio equals operating income: \$72,000 × one third = \$24,000.
 
+```drawing
+id: FIG-BAR-00510
+# More sales, but less room above breakeven
+text: Bars to compare. At $40: sales of $600,000: $480,000 (breakeven) and $120,000 (margin of safety). At $36: sales of $648,000: $576,000 (breakeven) and $72,000.
+stack max=648000 At $40: sales of $600,000
+- gray 480000 $480,000 ;; Breakeven
+- green 120000 $120,000 ;; Margin of safety
+stack max=648000 At $36: sales of $648,000
+- gray 576000 $576,000 ;; Breakeven
+- green 72000 $72,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00067">
@@ -435,6 +596,17 @@ Bear Co. sells camping lanterns for \$45 each. Variable cost is \$27 a lantern, 
   > Each lantern contributes \$45 - \$27 = \$18, and (\$216,000 + \$54,000) ÷ \$18 = 15,000 lanterns.
 
 The contribution margin is \$45 - \$27 = \$18 a lantern. To earn the target, the contribution margin must cover fixed costs and the target operating income: (\$216,000 + \$54,000) ÷ \$18 = 15,000 lanterns. As a check, 15,000 × \$18 = \$270,000 of contribution margin, less \$216,000 of fixed costs, leaves \$54,000. The budgeted 16,000 lanterns are not needed to answer the question.
+
+```drawing
+id: FIG-BAR-00511
+# Fixed costs take 12,000 lanterns, and the target 3,000 more
+text: A bar. Lanterns, at $18 of contribution margin each: 12,000 lanterns (cover the $216,000 of fixed costs) and 3,000 lanterns (earn $54,000). The dotted end is the 1,000 lanterns budgeted beyond the target.
+stack max=16000 Lanterns, at $18 of contribution margin each
+- gray 12000 12,000 lanterns ;; Cover the $216,000 of fixed costs
+- green 3000 3,000 lanterns ;; Earn $54,000
+- (hatch) 1000
+small The dotted end is the 1,000 lanterns budgeted beyond the target.
+```
 
 </MultipleChoice>
 
@@ -491,6 +663,20 @@ Kodiak Partners' Year 2 income statement shows sales of \$1,000,000, cost of goo
 
 Regroup the costs by behavior. Variable costs are \$600,000 - \$200,000 = \$400,000 of manufacturing cost plus \$100,000 of commissions, so the contribution margin is \$500,000 and the CM ratio 50%. A 10% increase in volume at the same price adds \$100,000 of sales and 50% × \$100,000 = \$50,000 of operating income, which rises to \$200,000. Fixed costs of \$200,000 + \$150,000 = \$350,000 do not change.
 
+```drawing
+id: FIG-BAR-00512
+# Half of each new sales dollar reaches income
+text: Bars to compare. Year 2: sales of $1,000,000: $500,000 (variable costs), $350,000 (fixed costs) and $150,000 (income). Year 3: sales of $1,100,000: $550,000 (variable costs), $350,000 (fixed costs) and $200,000 (income).
+stack max=1100000 Year 2: sales of $1,000,000
+- gray 500000 $500,000 ;; Variable costs
+- dark 350000 $350,000 ;; Fixed costs
+- green 150000 $150,000 ;; Income
+stack max=1100000 Year 3: sales of $1,100,000
+- gray 550000 $550,000 ;; Variable costs
+- dark 350000 $350,000 ;; Fixed costs
+- green 200000 $200,000 ;; Income
+```
+
 </MultipleChoice>
 
 ### Breakeven When Fixed Costs Step Up {/* #breakeven-when-fixed-costs-step-up */}
@@ -536,6 +722,23 @@ Moon Bear Outdoors sells a paddleboard for \$40, and its variable cost is \$25 a
   > One shift tops out at 10,000 boards and \$30,000 of operating income. With two shifts, (\$165,000 + \$60,000) ÷ \$15 = 15,000 boards, which is inside the two-shift range.
 
 The contribution margin is \$40 - \$25 = \$15 a board. On one shift, the target would need (\$120,000 + \$60,000) ÷ \$15 = 12,000 boards, more than the 10,000 one shift can make; at 10,000 boards, operating income is only \$150,000 - \$120,000 = \$30,000. With two shifts, the target needs (\$165,000 + \$60,000) ÷ \$15 = 15,000 boards, which lies above 10,000, inside the range where fixed costs are \$165,000. Check: 15,000 × \$15 = \$225,000, less \$165,000, leaves \$60,000.
+
+```drawing
+id: FIG-BAR-00513
+# One shift cannot make the boards it would need
+text: A table. Fixed costs, One shift: $120,000; Two shifts: $165,000. Target income, One shift: 60,000; Two shifts: 60,000. Boards needed, at $15 each, One shift: 12,000; Two shifts: 15,000. Most boards it can make, One shift: 10,000; Two shifts: More.
+table | One shift | Two shifts
+- Fixed costs | $120,000 | $165,000
+- Target income | 60,000 | 60,000
+- Boards needed, at $15 each | 12,000 | __15,000__
+- Most boards it can make | __=yellow 10,000__ | More
+[phone]
+table Shifts | One | Two
+- Fixed costs | $120,000 | $165,000
+- Target income | 60,000 | 60,000
+- Boards needed | 12,000 | __15,000__
+- Most it makes | __=yellow 10,000__ | More
+```
 
 </MultipleChoice>
 
@@ -591,6 +794,19 @@ Panda Industries makes wooden chairs, tables, and desks, and it costs each produ
 
 Cost behavior and traceability are separate classifications, so a cost can be variable and indirect at the same time. Glue increases with the number of units made, which makes it variable, but it is used in small amounts across every product, so it is not traced to any one line and is allocated with overhead as an indirect material. Wood is variable and direct, the plant manager's salary fixed and indirect, and the machine rent fixed and direct to the one line that uses it.
 
+```drawing
+id: FIG-BAR-00514
+# Behavior and traceability are two separate questions
+text: A table. Variable, Direct to one line: Wood; Indirect: Glue. Fixed, Direct to one line: Rent of one line's machine; Indirect: Plant manager's salary.
+table | Direct to one line | Indirect
+- Variable | Wood | __Glue__
+- Fixed | Rent of one line's machine | Plant manager's salary
+[phone]
+table | Direct | Indirect
+- Variable | Wood | __Glue__
+- Fixed | One line's machine rent | Plant manager's salary
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00071">
@@ -608,6 +824,19 @@ Grizzly Inc., which has idle capacity, makes camp tables at a unit cost of \$10 
 
 A cost is relevant only if it differs between accepting and rejecting the order. With idle capacity, the order adds only its variable manufacturing costs: \$10 + \$8 + \$4 = \$22 a table. Fixed manufacturing overhead stays the same in total, so the \$10 allocated to each table is not relevant, and the \$3 commission would not be paid. Any price above \$22 adds to operating income.
 
+```drawing
+id: FIG-BAR-00515
+# The special order adds only $22 to each table's cost
+text: A bar. The $35 unit cost of a camp table: $10 (materials), $8 (labor), $4 (variable), $10 (fixed: no change) and $3. The last $3 is the commission, which this order does not pay.
+stack max=35 The $35 unit cost of a camp table
+- green 10 $10 ;; Materials
+- green 8 $8 ;; Labor
+- green 4 $4 ;; Variable
+- gray 10 $10 ;; Fixed: no change
+- (hatch) 3 $3
+small The last $3 is the commission, which this order does not pay.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00072">
@@ -624,6 +853,15 @@ Kodiak Partners sells paddles, among other products. Paddles sell for \$30 each 
   > This also covers the \$40,000 of allocated common costs. Those costs would remain if the line were dropped, so segment margin does not include them.
 
 Segment margin is the contribution margin less the fixed costs traceable to the segment, so it is zero when the contribution margin equals the traceable fixed costs. Each paddle contributes \$30 - \$18 = \$12, and \$96,000 ÷ \$12 = 8,000 paddles. Above 8,000 paddles, the line helps pay the common costs; below it, the line does not even cover the costs it causes.
+
+```drawing
+id: FIG-BAR-00516
+# The paddles first have to cover their own fixed costs
+text: A bar. Fixed costs charged to the paddle line: $96,000 (its own: 8,000 paddles at $12) and $40,000 (common: not counted).
+stack max=136000 Fixed costs charged to the paddle line
+- green 96000 $96,000 ;; Its own: 8,000 paddles at $12
+- (hatch) 40000 $40,000 ;; Common: not counted
+```
 
 </MultipleChoice>
 
@@ -651,6 +889,29 @@ March's costs include an unusual repair. Using the high-low method to separate S
 
 The high and low points are chosen by activity: February (14,000 units, \$600,000) and January (10,000 units, \$480,000). The variable cost is \$120,000 ÷ 4,000 = \$30 a unit, and fixed cost is \$600,000 - (\$30 × 14,000) = \$180,000 a month, which January confirms. With a contribution margin of \$50 - \$30 = \$20 a unit, breakeven is \$180,000 ÷ \$20 = 9,000 units. April fits the same cost formula exactly; March does not, because of the repair.
 
+```drawing
+id: FIG-BAR-00517
+# Sales catch up with cost at 9,000 units
+text: Sun Bear Co.'s sales and total cost as volume rises. Total cost starts at $180,000 and rises $30 a unit through January and February, the months with the fewest and the most units. March lies above the line because of a repair. Sales rise $50 a unit and meet total cost at 9,000 units.
+chart h=520 x=0..15000 y=0..800000:200000 $ xt="0 0, 5000 5, 9000 9, 10000 10, 14000 14"
+- line gray 0,180000 15000,630000 at=1700,370000 ;; Total cost
+- line green 0,0 15000,750000 at=5000,110000 ;; Sales
+- dot gray 10000,480000
+- dot gray 14000,600000
+- dot gray 13000,615000
+- dot dark 9000,450000 at=6400,590000 ;; Breakeven: 9,000
+small Thousands of units. The gray dots are January, March, and February.
+[phone]
+chart h=560 x=0..15000 y=0..800000:200000 $ xt="0 0, 5000 5, 9000 9, 14000 14"
+- line gray 0,180000 15000,630000 at=900,400000 ;; Total cost
+- line green 0,0 15000,750000 at=6500,110000 ;; Sales
+- dot gray 10000,480000
+- dot gray 14000,600000
+- dot gray 13000,615000
+- dot dark 9000,450000 at=3000,620000 ;; Breakeven: 9,000
+small Thousands of units. The gray dots are January, March, and February.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00074">
@@ -667,5 +928,17 @@ Bear Co.'s budget shows sales of \$800,000, a contribution margin ratio of 40%, 
   > This is the total contribution margin, 40% × \$800,000. Operating income is what remains after the \$240,000 of fixed costs.
 
 Breakeven sales are 75% of budgeted sales, or \$600,000, so fixed costs equal the contribution margin at breakeven, 40% × \$600,000 = \$240,000. Total contribution margin is 40% × \$800,000 = \$320,000, and operating income is \$320,000 - \$240,000 = \$80,000. The shortcut gives the same answer: every dollar of sales above breakeven adds its contribution margin to operating income, so operating income is the margin of safety times the CM ratio, \$200,000 × 40% = \$80,000.
+
+```drawing
+id: FIG-BAR-00518
+# Income comes only from the sales above breakeven
+text: Bars to compare. Budgeted sales: $800,000: $600,000 (breakeven sales) and $200,000 (margin of safety). The 40% that is contribution margin: $320,000: $240,000 (fixed costs) and $80,000 (income).
+stack max=800000 Budgeted sales: $800,000
+- gray 600000 $600,000 ;; Breakeven sales
+- green 200000 $200,000 ;; Margin of safety
+stack max=800000 The 40% that is contribution margin: $320,000
+- gray 240000 $240,000 ;; Fixed costs
+- green 80000 $80,000 ;; Income
+```
 
 </MultipleChoice>

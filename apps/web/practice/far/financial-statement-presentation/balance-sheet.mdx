@@ -27,6 +27,19 @@ Panda Industries, a wholesale food distributor, has an operating cycle of about 
 
 Current assets are those expected to be converted to cash, sold, or consumed within one year from the balance sheet date or the operating cycle, whichever is longer. Panda's 45-day cycle is shorter than a year, so the one-year test applies. The certificate matures on November 30, Year 3, 11 months after December 31, Year 2, so it is a current asset, reported with short-term investments. It is not a cash equivalent, because its original maturity was 20 months, not three months or less.
 
+```drawing
+id: FIG-FAR-00870
+# Count from the balance sheet date, not from the purchase
+text: A timeline. April 1, Year 2: Panda invests. December 31, Year 2: Balance sheet date. November 30, Year 3: It matures. One year later. A period: Already past. A period: 11 months: current.
+timeline 0..21 pad=150
+- 0 w=300 April 1, Year 2 ;; Panda invests
+- 9 w=340 December 31, Year 2 ;; Balance sheet date
+- 20 w=340 November 30, Year 3 ;; It matures
+- 21 ^ One year later
+- span gray 0..9 Already past
+- span green 9..20 11 months: current
+```
+
 </MultipleChoice>
 
 ## Current Assets {/* #current-assets */}
@@ -61,6 +74,29 @@ What amount should Grizzly report as total current assets in its December 31, Ye
 
 Current assets are \$95,000 + \$45,000 + (\$230,000 - \$14,000) + \$260,000 + \$18,000 = \$634,000, presented in order of liquidity. The cash restricted for the plant is held for a long-term purpose, so it is a noncurrent asset, and the equipment is property, plant, and equipment.
 
+```drawing
+id: FIG-FAR-00871
+# Everything that turns into cash or is used up in a year
+text: A running total: Cash, $95,000; trading securities, plus $45,000; receivables, net, plus $216,000; inventories, plus $260,000; prepaid rent, plus $18,000; current assets, $634,000. The cash restricted for the plant is left out.
+bridge h=360 $
+- (start) Cash | 95000
+- Trading // securities | +45000
+- Receivables, // net | +216000
+- Inventories | +260000
+- Prepaid // rent | +18000
+- (total) Current // assets | 634000
+small The cash restricted for the plant is left out.
+[phone]
+table | Amount
+- Cash | $95,000
+- Trading securities | 45,000
+- Receivables, net | 216,000
+- Inventories | 260,000
+- Prepaid rent | 18,000
+- (total) Current assets | $634,000
+small The cash restricted for the plant is left out.
+```
+
 </MultipleChoice>
 
 ## Installment Receivables and Long-Term Prepayments {/* #installment-receivables-and-long-term-prepayments */}
@@ -89,6 +125,17 @@ Ignoring accrued interest, what amount of these receivables should Bear report a
   > This treats every receivable as current in full: \$300,000 + \$90,000 + \$24,000. Only trade installment receivables get that treatment; the note and the loan are current only for the part due within 12 months.
 
 Trade installment receivables that follow the company's normal terms are current in full, even the \$140,000 due after Year 3, because they are part of its ordinary business. The truck note and the employee loan come from transactions outside that business, so each is current only for the part to be collected within 12 months: one \$30,000 installment (\$90,000 ÷ 3) of the note and 12 payments of \$1,000 on the loan. Current receivables are \$300,000 + \$30,000 + \$12,000 = \$342,000. The other \$60,000 of the note and \$12,000 of the loan are noncurrent assets.
+
+```drawing
+id: FIG-FAR-00872
+# Only normal trade terms get past the one-year line
+text: A table. Customers, on normal terms, Current: $300,000; Noncurrent: $0. Note for the truck, Current: 30,000; Noncurrent: 60,000. Loan to an employee, Current: 12,000; Noncurrent: 12,000. Total, Current: $342,000; Noncurrent: $72,000.
+table | Current | Noncurrent
+- Customers, on normal terms | __$300,000__ | $0
+- Note for the truck | 30,000 | 60,000
+- Loan to an employee | 12,000 | 12,000
+- (total) Total | $342,000 | $72,000
+```
 
 </MultipleChoice>
 
@@ -123,6 +170,20 @@ Polar acquired the trademark four years ago. Its registration has a 10-year term
 
 Finite-lived intangibles, such as patents and customer lists, are amortized and reported net: \$90,000 - \$36,000 = \$54,000 and \$60,000 - \$20,000 = \$40,000. The trademark is indefinite-lived, so it stays at its \$50,000 cost and is tested for impairment at least annually instead. Intangible assets other than goodwill are \$54,000 + \$40,000 + \$50,000 = \$144,000. Goodwill (\$200,000) is reported separately and, for a public business entity, is not amortized. Land is property, plant, and equipment.
 
+```drawing
+id: FIG-FAR-00873
+# The trademark has no end, so it keeps its full cost
+text: Bars to compare. Patent: $54,000 and $36,000 amortized. Customer list: $40,000 and $20,000 amortized. Trademark: $50,000.
+stack max=90000 Patent
+- green 54000 $54,000
+- (hatch) 36000 $36,000 amortized
+stack max=90000 Customer list
+- green 40000 $40,000
+- (hatch) 20000 $20,000 amortized
+stack max=90000 Trademark
+- green 50000 $50,000
+```
+
 </MultipleChoice>
 
 ## Current Liabilities {/* #current-liabilities */}
@@ -153,6 +214,16 @@ On January 25, Year 3, before issuing its Year 2 statements, Polar signed a nonc
 
 A short-term obligation is excluded from current liabilities when the entity intends to refinance it on a long-term basis and demonstrates the ability to do so before the financial statements are issued, here by entering into a qualifying financing agreement. The agreement supports refinancing only \$300,000, so that much of the commercial paper is reported as noncurrent and the other \$100,000 stays current. Current liabilities are \$180,000 + \$25,000 + \$100,000 = \$305,000. The bonds due in Year 9 are noncurrent.
 
+```drawing
+id: FIG-FAR-00874
+# Only what the agreement covers becomes noncurrent
+text: A bar. The $400,000 of commercial paper: $300,000 (covered by the agreement: noncurrent) and $100,000 (not covered: current). Current liabilities: $180,000 + $25,000 + $100,000 = $305,000.
+stack max=400000 The $400,000 of commercial paper
+- gray 300000 $300,000 ;; Covered by the agreement: noncurrent
+- green 100000 $100,000 ;; Not covered: current
+small Current liabilities: $180,000 + $25,000 + $100,000 = $305,000
+```
+
 </MultipleChoice>
 
 ## Demand Notes and Acceleration Clauses {/* #demand-notes-and-acceleration-clauses */}
@@ -173,6 +244,16 @@ Grizzly Inc. owes \$750,000 on a note due in Year 7 that the bank may call if it
   > Acceleration is neither likely nor remote, so the note stays noncurrent and the clause is disclosed.
 
 A subjective acceleration clause lets the lender demand repayment based on its own judgment, with no measurable test. How the debt is reported depends on how likely acceleration is: when recurring losses or liquidity problems make it likely, the debt is current; when it is remote, the debt is noncurrent with no disclosure; anything in between leaves the debt noncurrent with the clause disclosed. Grizzly's one loss year, with adequate cash, puts acceleration in between, so Grizzly reports the \$750,000 note as a noncurrent liability and discloses the clause.
+
+```drawing
+id: FIG-FAR-00875
+# How likely is the bank to call the note?
+text: A table. Remote: Noncurrent, and not disclosed. In between: Grizzly: Noncurrent, and disclosed. Likely: Current.
+table A call is | The note is
+- Remote | Noncurrent, and not disclosed
+- In between: Grizzly | __Noncurrent, and disclosed__
+- Likely | Current
+```
 
 </MultipleChoice>
 
@@ -206,6 +287,30 @@ What amount should Panda report as total noncurrent liabilities in its December 
   > This leaves the whole lease liability in noncurrent liabilities: \$1,073,000 + \$40,000. The \$40,000 due in Year 3 is the current portion and is reported as a current liability.
 
 Bonds payable are presented net of their premium or discount and their debt issuance costs: \$800,000 + \$30,000 - \$12,000 = \$818,000. The lease liability is split, with the \$40,000 due in Year 3 in current liabilities and \$200,000 noncurrent, and the deferred tax liability is noncurrent in full. Noncurrent liabilities are \$818,000 + \$200,000 + \$55,000 = \$1,073,000. The accrued interest and the accounts payable are current liabilities.
+
+```drawing
+id: FIG-FAR-00876
+# The bonds go in at their carrying amount
+text: A running total: Face amount, $800,000; premium, plus $30,000; issue costs, minus $12,000; bonds, net, $818,000; lease, due after Year 3, plus $200,000; deferred tax, plus $55,000; noncurrent liabilities, $1,073,000.
+bridge h=360 min=600000 $
+- (start) Face // amount | 800000
+- Premium | +30000
+- Issue // costs | -12000
+- (total) Bonds, // net | 818000
+- Lease, due // after Year 3 | +200000
+- Deferred // tax | +55000
+- (total) Noncurrent // liabilities | 1073000
+small The columns start at $600,000.
+[phone]
+table | Amount
+- Face amount | $800,000
+- Premium | 30,000
+- Issue costs | (12,000)
+- (total) Bonds, net | $818,000
+- Lease, due after Year 3 | 200,000
+- Deferred tax | 55,000
+- (total) Noncurrent liabilities | $1,073,000
+```
 
 </MultipleChoice>
 
@@ -242,6 +347,19 @@ The sinking fund, reported with investments and funds, holds enough to retire th
 
 Current assets are \$120,000 + \$260,000 + \$340,000 = \$720,000; the sinking fund is reported with investments and funds. Current liabilities are \$210,000 + \$30,000 + \$60,000 = \$300,000. The note installment is current because it will be paid with current assets, but the bonds due September 30, Year 3, will be retired from the sinking fund, which is not a current asset, so they stay noncurrent. The current ratio is \$720,000 ÷ \$300,000 = 2.40.
 
+```drawing
+id: FIG-FAR-00877
+# The fund and the bonds that it pays stay out of the ratio
+text: Bars to compare. Current assets: $720,000: $720,000 and Sinking fund. Current liabilities: $300,000: $300,000 and Bonds that the fund will pay. $720,000 ÷ $300,000 = 2.40.
+stack max=1120000 Current assets: $720,000
+- green 720000 $720,000
+- (hatch) 400000 Sinking fund
+stack max=1120000 Current liabilities: $300,000
+- gray 300000 $300,000
+- (hatch) 400000 Bonds that the fund will pay
+small $720,000 ÷ $300,000 = 2.40
+```
+
 </MultipleChoice>
 
 ## Stockholders' Equity {/* #stockholders-equity */}
@@ -274,6 +392,28 @@ What amount should Polar report as total stockholders' equity in its December 31
 
 Total stockholders' equity is \$100,000 + \$300,000 + \$450,000 + \$520,000 - \$35,000 - \$66,000 = \$1,269,000. The accumulated other comprehensive loss is a debit balance in AOCI, so it reduces equity, and treasury stock is subtracted at cost. The share counts (200,000 authorized, 60,000 issued, and 57,000 outstanding) are disclosed but do not change the amounts.
 
+```drawing
+id: FIG-FAR-00878
+# Two debit balances come off the rest of equity
+text: A running total: Stock, at par, $400,000; paid-in capital, plus $450,000; retained earnings, plus $520,000; AOCI, a loss, minus $35,000; treasury stock, minus $66,000; equity, $1,269,000.
+bridge h=360 min=300000 $
+- (start) Stock, at // par | 400000
+- Paid-in // capital | +450000
+- Retained // earnings | +520000
+- AOCI, // a loss | -35000
+- Treasury // stock | -66000
+- (total) Equity | 1269000
+small The columns start at $300,000.
+[phone]
+table | Amount
+- Stock, at par | $400,000
+- Paid-in capital | 450,000
+- Retained earnings | 520,000
+- AOCI, a loss | (35,000)
+- Treasury stock | (66,000)
+- (total) Equity | $1,269,000
+```
+
 </MultipleChoice>
 
 ## Working Capital and the Current Ratio {/* #working-capital-and-the-current-ratio */}
@@ -295,6 +435,26 @@ At December 31, Year 2, Bear Co. has current assets of \$450,000, current liabil
 
 The current ratio is current assets divided by current liabilities, here \$450,000 ÷ \$300,000 = 1.50. A transaction that changes both terms by the same amount leaves working capital unchanged but moves the ratio: when the ratio is above 1.0, an equal decrease raises it and an equal increase lowers it. Paying \$30,000 to a supplier gives \$420,000 ÷ \$270,000, about 1.56. Buying inventory on credit lowers the ratio, collecting a receivable leaves it unchanged, and declaring a cash dividend lowers it by adding a current liability. Total assets play no part in the ratio.
 
+```drawing
+id: FIG-FAR-00879
+# Paying $30,000 helps a ratio that is above 1.0
+text: A table. None yet, Current assets: $450,000; Current liabilities: $300,000; Ratio: 1.50. Buy on credit, Current assets: 480,000; Current liabilities: 330,000; Ratio: 1.45. Collect a receivable, Current assets: 450,000; Current liabilities: 300,000; Ratio: 1.50. Declare a dividend, Current assets: 450,000; Current liabilities: 330,000; Ratio: 1.36. Pay a supplier, Current assets: 420,000; Current liabilities: 270,000; Ratio: 1.56.
+table Transaction | Current assets | Current liabilities | Ratio
+- None yet | $450,000 | $300,000 | 1.50
+- Buy on credit | 480,000 | 330,000 | 1.45
+- Collect a receivable | 450,000 | 300,000 | 1.50
+- Declare a dividend | 450,000 | 330,000 | 1.36
+- Pay a supplier | 420,000 | 270,000 | __1.56__
+[phone]
+table In thousands | Current | Ratio
+- None yet | 450 ÷ 300 | 1.50
+- Buy on credit | 480 ÷ 330 | 1.45
+- Collect a receivable | 450 ÷ 300 | 1.50
+- Declare a dividend | 450 ÷ 330 | 1.36
+- Pay a supplier | 420 ÷ 270 | __1.56__
+small Current assets ÷ current liabilities.
+```
+
 </MultipleChoice>
 
 ## Offsetting Assets and Liabilities {/* #offsetting-assets-and-liabilities */}
@@ -315,5 +475,16 @@ At December 31, Year 2, Polar Co. owes Panda Industries \$70,000 for goods, and 
   > This drops the enforceability condition. The right of setoff must be enforceable at law, and an informal understanding is not.
 
 Assets and liabilities are reported gross unless a right of setoff exists. Under ASC 210-20, that requires all four conditions: each party owes the other determinable amounts, the reporting entity has the right to set off, it intends to set off, and the right is enforceable at law. The amounts here are fixed, so they are determinable, and the question turns on the other three. Only a legally enforceable right that Panda intends to use lets it report the \$40,000 net receivable; in each of the other situations, Panda reports a \$70,000 receivable and a \$30,000 payable.
+
+```drawing
+id: FIG-FAR-00880
+# Netting takes a right, a plan, and a court behind it
+text: Questions in order. Does Panda have a right to settle net? If no: Report both amounts. Would a court enforce it? If no: Report both amounts. Does Panda plan to settle net? If no: Report both amounts. At the end: One net receivable of $40,000.
+fork
+- Does Panda have a right to settle net? | No > Report both amounts
+- Would a court enforce it? | No > Report both amounts
+- Does Panda plan to settle net? | No > Report both amounts
+- (end) One net receivable of $40,000
+```
 
 </MultipleChoice>

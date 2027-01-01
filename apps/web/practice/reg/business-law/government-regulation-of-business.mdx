@@ -27,6 +27,17 @@ In 2026, Grizzly Inc. pays Cara, a server, regular wages of \$50,000 and overtim
 
 Tips and overtime remain fully subject to FICA and to income tax withholding. The new deductions for qualified tips and qualified overtime reduce only the employee's income tax, so they do not shrink FICA wages. Cara's FICA wages are her \$50,000 of regular wages, all \$6,000 of overtime pay, and her \$4,000 of reported tips, or \$60,000, well below the \$184,500 wage base. Grizzly withholds 6.2% + 1.45% = 7.65% of \$60,000, or \$4,590, and pays a matching \$4,590 of its own. The tip credit Grizzly claims for part of its own share does not change what it withholds from Cara.
 
+```drawing
+id: FIG-REG-00663
+# The new deductions leave FICA wages alone
+text: A bar. Cara's FICA wages: $60,000: $50,000 (regular wages), $6,000 and $4,000. The $6,000 is all of her overtime pay, and the $4,000 is her tips.
+stack max=60000 Cara's FICA wages: $60,000
+- gray 50000 $50,000 ;; Regular wages
+- green 6000 $6,000
+- dark 4000 $4,000
+small The $6,000 is all of her overtime pay, and the $4,000 is her tips.
+```
+
 </MultipleChoice>
 
 ## Wages and Benefits Subject to FICA {/* #wages-and-benefits-subject-to-fica */}
@@ -47,6 +58,23 @@ In 2026, Ben earns a \$90,000 salary and a \$5,000 bonus from Bear Co. He defers
   > This reverses the 401(k) rule. Elective deferrals escape income tax withholding but not FICA, so they come out of income tax withholding wages and stay in FICA wages.
 
 Wages for both purposes start with all pay for employment, including bonuses: \$90,000 + \$5,000 = \$95,000. For income tax withholding, Ben's \$9,000 elective deferral and his \$2,400 cafeteria plan salary reduction both come out, leaving \$83,600. For FICA, only the cafeteria plan reduction comes out, leaving \$92,600, because 401(k) deferrals stay subject to Social Security and Medicare tax in the year they are earned. Bear's \$4,500 match and the \$7,000 of premiums it pays directly are not wages for either purpose.
+
+```drawing
+id: FIG-REG-00664
+# The 401(k) deferral comes out of only one of the two
+text: A table. Salary and bonus, Income tax: $95,000; FICA: $95,000. 401(k) deferral, Income tax: (9,000); FICA: 0. Premiums from his salary, Income tax: (2,400); FICA: (2,400). Taxable wages, Income tax: $83,600; FICA: $92,600.
+table | Income tax | FICA
+- Salary and bonus | $95,000 | $95,000
+- 401(k) deferral | __(9,000)__ | __0__
+- Premiums from his salary | (2,400) | (2,400)
+- (total) Taxable wages | $83,600 | $92,600
+[phone]
+table | Income tax | FICA
+- Pay | $95,000 | $95,000
+- 401(k) | __(9,000)__ | __0__
+- Premiums | (2,400) | (2,400)
+- (total) Taxed | $83,600 | $92,600
+```
 
 </MultipleChoice>
 
@@ -69,6 +97,16 @@ For its last three quarters, Kodiak Corp. withheld income tax and FICA from its 
 
 The trust fund recovery penalty, equal to 100% of the unpaid income tax and employee FICA an employer withheld, can be assessed against any responsible person who willfully failed to pay the taxes over. A responsible person has authority over which bills get paid, such as an owner, officer, or bookkeeper with that power, and a willful failure means knowingly choosing not to pay. Only the president had both: he signed the checks and paid suppliers knowing the taxes were unpaid. The penalty is personal, so the IRS can collect it from him even though Kodiak has failed.
 
+```drawing
+id: FIG-REG-00665
+# It takes the power to pay, and the knowledge
+text: Questions in order. Could the person decide who got paid? If no: The clerk and the shareholder. Did the person know of the unpaid taxes? If no: The treasurer. At the end: The president is liable.
+fork
+- Could the person decide who got paid? | No > The clerk and the shareholder
+- Did the person know of the unpaid taxes? | No > The treasurer
+- (end) The president is liable
+```
+
 </MultipleChoice>
 
 ## Depositing Employment Taxes {/* #depositing-employment-taxes */}
@@ -89,6 +127,20 @@ Sun Bear Inc. began business and hired its first employees on January 2, 2026. I
   > This pays the taxes with the first-quarter Form 941, due April 30. That is allowed only when the quarter's taxes total less than \$2,500, and Sun Bear's total \$27,000.
 
 An employer's deposit schedule for a year depends on the withheld income tax and FICA it reported for its lookback period, the 12 months ending on June 30 of the prior year. Sun Bear did not exist from July 1, 2024, through June 30, 2025, so it reported nothing and is a monthly depositor for 2026. A monthly depositor deposits each month's taxes by the 15th day of the following month, so the taxes on wages paid March 20 are due Wednesday, April 15, 2026. The \$100,000 next-day rule does not apply, and the quarter's \$27,000 is far above the \$2,500 below which taxes may be paid with Form 941.
+
+```drawing
+id: FIG-REG-00666
+# Nothing to look back at means monthly deposits
+text: A timeline. July 1, 2024. June 30, 2025. January 2, 2026: First employees. March 20: Payday. April 15: Deposit due. A period: Nothing reported. A period: A monthly depositor.
+timeline 0..10
+- 0.9 w=300 July 1, 2024
+- 3.1 w=300 June 30, 2025
+- 5 w=320 January 2, 2026 ;; First employees
+- 7.1 w=260 March 20 ;; Payday
+- 9 w=300 __April 15__ ;; Deposit due
+- span gray 0.9..3.1 Nothing reported
+- span green 5..10 A monthly depositor
+```
 
 </MultipleChoice>
 
@@ -120,6 +172,26 @@ What total amount should Polar report on Forms 1099-NEC for 2026?
 
 A business reports payments to an independent contractor on Form 1099-NEC once they reach the reporting threshold, which rose from \$600 to \$2,000 for payments made after 2025. The copywriter (\$2,000) and the web developer (\$6,500) reach it, and the plumber (\$1,200) does not. The office assistant is an employee, so Polar withholds income tax and FICA from her wages and reports them on Form W-2. Polar reports \$2,000 + \$6,500 = \$8,500 on Forms 1099-NEC.
 
+```drawing
+id: FIG-REG-00667
+# The form is only for contractors paid $2,000 or more
+text: A table. Plumber, Paid: $1,200; On Form 1099-NEC: $0. Copywriter, Paid: 2,000; On Form 1099-NEC: 2,000. Web developer, Paid: 6,500; On Form 1099-NEC: 6,500. Office assistant, on a W-2, Paid: 30,000; On Form 1099-NEC: 0. Total, On Form 1099-NEC: $8,500.
+table Payee | Paid | On Form 1099-NEC
+- Plumber | $1,200 | $0
+- Copywriter | 2,000 | 2,000
+- Web developer | 6,500 | 6,500
+- Office assistant, on a W-2 | 30,000 | 0
+- (total) Total | | __$8,500__
+[phone]
+table Payee | Paid | Reported
+- Plumber | $1,200 | $0
+- Copywriter | 2,000 | 2,000
+- Developer | 6,500 | 6,500
+- Assistant | 30,000 | 0
+- (total) Total | | __$8,500__
+small The assistant is an employee, with a W-2.
+```
+
 </MultipleChoice>
 
 ## The Common Law Control Test {/* #the-common-law-control-test */}
@@ -140,6 +212,22 @@ Grizzly Partners pays the worker who maintains its computer network a regular ho
   > Regular wages, reimbursed expenses, tools provided by the business, and no chance of profit or loss are financial control facts that point toward an employee.
 
 For employment taxes, the IRS asks whether the business has the right to control what work is done and how it is done, and it groups the evidence into behavioral control, financial control, and the relationship of the parties. Financial control covers how the worker is paid, who pays the expenses, who provides the tools, and whether the worker can make or lose money. Grizzly pays a regular wage, reimburses expenses, and provides the tools, and the worker has no chance of profit or loss, so these facts point toward an employee. No single factor decides the question; the IRS weighs the evidence in all three categories.
+
+```drawing
+id: FIG-REG-00668
+# All four facts are about money and tools
+text: Behavioral control: Who sets the hours and the methods?. Financial control: A regular hourly wage; Expenses paid back; Grizzly's laptop; No profit or loss. Relationship: Any contract, benefits, or end date?.
+buckets
+- Behavioral control
+  - Who sets the hours // and the methods?
+- __Financial control__
+  - A regular hourly wage
+  - Expenses paid back
+  - Grizzly's laptop
+  - No profit or loss
+- Relationship
+  - Any contract, benefits, // or end date?
+```
 
 </MultipleChoice>
 
@@ -162,6 +250,22 @@ In 2026, Panda Industries pays \$70,000 of commissions to Ben, its full-time tra
 
 Full-time traveling or city salespeople who take orders for the business from retailers, wholesalers, restaurants, and similar customers are statutory employees when they do the work personally, have no substantial investment other than transportation, and have a continuing relationship with the business. Ben meets every condition, so Panda treats him as an employee for FICA whatever the control test says: it withholds 6.2% + 1.45% = 7.65% × \$70,000 = \$5,355 and pays a matching \$5,355. It withholds no income tax. Ben receives a Form W-2 with the statutory employee box checked, deducts his expenses on Schedule C, and owes no self-employment tax on the commissions.
 
+```drawing
+id: FIG-REG-00669
+# Ben pays through Panda, not on his own
+text: A table. Panda withholds, Contractor: $0; Statutory employee: $5,355. Panda matches, Contractor: 0; Statutory employee: 5,355. Ben's self-employment tax, Contractor: 9,891; Statutory employee: 0.
+table | Contractor | Statutory employee
+- Panda withholds | $0 | __$5,355__
+- Panda matches | 0 | 5,355
+- Ben's self-employment tax | 9,891 | __0__
+[phone]
+table | Contractor | Ben
+- Withheld | $0 | __$5,355__
+- Matched | 0 | 5,355
+- Ben's own | 9,891 | __0__
+small Ben's own is self-employment tax.
+```
+
 </MultipleChoice>
 
 ## The Employer Mandate {/* #the-employer-mandate */}
@@ -182,6 +286,16 @@ Throughout 2026, Polar Co., an applicable large employer, offers its 60 full-tim
   > This adds the no-offer amount to the unaffordable-coverage amount. The two payments do not stack: an employer that offers coverage to at least 95% of its full-time employees owes only the second, capped by the first.
 
 Polar offered minimum essential coverage to all of its full-time employees, so it cannot owe the no-offer payment. Its coverage was unaffordable for some, so it owes the §4980H(b) amount for each full-time employee who bought exchange coverage and received a premium tax credit: 25 × \$5,010 = \$125,250. That payment can never exceed the no-offer amount, figured on all full-time employees minus the first 30: (60 - 30) × \$3,340 = \$100,200. Polar pays the lower amount, \$100,200. The 15 employees with unaffordable offers who did not receive a credit add nothing.
+
+```drawing
+id: FIG-REG-00670
+# Polar pays the lower of two amounts
+text: Bars to compare. 25 with a credit × $5,010: $125,250 (above the cap). The cap: 30 employees × $3,340: $100,200 (what Polar pays).
+stack max=125250 25 with a credit × $5,010
+- (hatch) 125250 $125,250 ;; Above the cap
+stack max=125250 The cap: 30 employees × $3,340
+- green 100200 __$100,200__ ;; What Polar pays
+```
 
 </MultipleChoice>
 
@@ -204,6 +318,19 @@ Kodiak Corp. had 38 full-time employees in every month of 2025. From July throug
 
 Whether Kodiak is an applicable large employer for 2026 depends on its 2025 workforce. For each month, it adds its full-time employees to its full-time equivalents, the total hours of its other employees (counting no more than 120 hours for any one) divided by 120, and then it averages the 12 monthly totals. From January through June, the total was 38. From July through December, the part-time employees worked 40 × 78 = 3,120 hours a month, or 26 equivalents, for a total of 64. The average is (6 × 38 + 6 × 64) ÷ 12 = 612 ÷ 12 = 51. Because 51 is at least 50, Kodiak is an applicable large employer for 2026.
 
+```drawing
+id: FIG-REG-00671
+# Half a year of part-time help lifts the average to 51
+text: Bars to compare. January to June: 38 a month: 38 (full-time). July to December: 64 a month: 38 (full-time) and 26 (3,120 hours ÷ 120). The average for 2025: 51 (at least 50: a large employer).
+stack max=64 January to June: 38 a month
+- gray 38 38 ;; Full-time
+stack max=64 July to December: 64 a month
+- gray 38 38 ;; Full-time
+- dark 26 26 ;; 3,120 hours ÷ 120
+stack max=64 The average for 2025
+- green 51 __51__ ;; At least 50: a large employer
+```
+
 </MultipleChoice>
 
 ## The Premium Tax Credit {/* #the-premium-tax-credit */}
@@ -224,6 +351,15 @@ Ava, who is single and was not offered coverage by an employer, bought coverage 
   > This repays all of the advance payments. Ava's income is within the eligible range, so she keeps the \$2,500 credit she is allowed and repays only the excess.
 
 Most people receive the premium tax credit in advance, paid directly to the insurer, and reconcile it on Form 8962 when they file. Ava's income of 350% of the poverty line is within the range eligible for 2026, so she is allowed a credit of \$2,500, but her insurer received \$6,000 on her behalf. The excess advance payments are \$6,000 - \$2,500 = \$3,500. Beginning in 2026, the One Big Beautiful Bill Act removed the cap on repaying excess advance payments, so Ava repays the full \$3,500.
+
+```drawing
+id: FIG-REG-00672
+# Ava keeps $2,500 and pays back the rest
+text: A bar. Paid to the insurer in advance: $6,000: $2,500 (the credit she is allowed) and $3,500 (she repays all of it).
+stack max=6000 Paid to the insurer in advance: $6,000
+- gray 2500 $2,500 ;; The credit she is allowed
+- green 3500 __$3,500__ ;; She repays all of it
+```
 
 </MultipleChoice>
 
@@ -246,6 +382,23 @@ Bear Co., a taxable employer, has 14 full-time equivalent employees, and its ave
 
 A taxable small employer's credit starts at 50% of the premiums it pays: 50% × \$45,000 = \$22,500. The size reduction is the FTEs above 10 divided by 15: (14 - 10) ÷ 15 = 4/15, or \$6,000. The wage reduction is the excess of average wages over the indexed amount divided by that amount: 1/3, or \$7,500. Both are figured on the \$22,500 and added together, for a total reduction of \$13,500, so the credit is \$22,500 - \$13,500 = \$9,000.
 
+```drawing
+id: FIG-REG-00673
+# Two reductions, both taken from the same $22,500
+text: A running total: Half of $45,000, $22,500; 4/15 for size, minus $6,000; 1/3 for wages, minus $7,500; credit, $9,000.
+bridge h=380 $
+- (start) Half of // $45,000 | 22500
+- 4/15 // for size | -6000
+- 1/3 // for wages | -7500
+- (total) Credit | 9000
+[phone]
+table | Amount
+- Half of $45,000 | $22,500
+- 4/15 for size | (6,000)
+- 1/3 for wages | (7,500)
+- (total) Credit | $9,000
+```
+
 </MultipleChoice>
 
 ## Anti-Bribery Provisions {/* #anti-bribery-provisions */}
@@ -267,6 +420,17 @@ Grizzly Inc., a privately held U.S. company, bids to build a bridge for a foreig
 
 The FCPA's anti-bribery provisions bar U.S. companies, their officers, employees, and agents, and anyone acting in the United States from corruptly paying, offering, or promising anything of value to a foreign official to obtain or keep business. A corrupt promise is enough, so it does not matter that the minister chose another bidder or that Grizzly never paid. The promise sought a contract, not a routine governmental action, so it is not a facilitating payment, and no defense applies. Grizzly is covered because it is a U.S. company, wherever its officer made the promise.
 
+```drawing
+id: FIG-REG-00674
+# The promise is the violation
+text: A timeline. At the meeting: A promise of $50,000. Later: Another bidder wins. In the end: Grizzly pays nothing. A period: Already a violation.
+timeline 0..10
+- 1.4 w=440 At the meeting ;; A promise of $50,000
+- 5 w=440 Later ;; Another bidder wins
+- 8.4 w=440 In the end ;; Grizzly pays nothing
+- span green 1.4..10 Already a violation
+```
+
 </MultipleChoice>
 
 ## Who Is a Foreign Official {/* #who-is-a-foreign-official */}
@@ -287,5 +451,20 @@ To win an order, Honey Security, a U.S. company whose stock is registered with t
   > The anti-bribery provisions do not apply, but an issuer must keep books that accurately reflect its transactions, and a kickback is not a marketing expense.
 
 The anti-bribery provisions reach payments to foreign officials: officers and employees of a foreign government or of its departments, agencies, or instrumentalities, or of a public international organization. A privately owned company with no government owners is none of these, so a kickback to its purchasing manager falls outside the anti-bribery provisions, though it may violate other laws. Honey is an issuer, however, so it must keep books and records that accurately and fairly reflect its transactions. Recording a kickback as a marketing expense misstates what it was, which violates the books and records provisions.
+
+```drawing
+id: FIG-REG-00675
+# No official was paid, but the books are false
+text: A table. It asks, Anti-bribery: Was an official paid?; Accounting: Are the books true? Here, Anti-bribery: No, a private manager; Accounting: No, it says marketing. Violated?, Anti-bribery: No; Accounting: Yes.
+table | Anti-bribery | Accounting
+- It asks | Was an official paid? | Are the books true?
+- Here | No, a private manager | No, it says marketing
+- (total) Violated? | No | __Yes__
+[phone]
+table | Bribery | Books
+- It asks | An official? | True?
+- Here | Private | False
+- (total) Violated? | No | __Yes__
+```
 
 </MultipleChoice>

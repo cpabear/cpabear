@@ -27,6 +27,19 @@ Bear Co. is reviewing the draft summary of significant accounting policies, Note
 
 Under ASC 235, the summary of significant accounting policies describes the principles and methods used to prepare the statements, especially where GAAP permits alternatives, such as the depreciation method. Entities also describe policies where GAAP allows no choice, such as measuring FIFO inventory at the lower of cost and net realizable value, and they state the definition of cash equivalents they use. The note describes methods rather than amounts and should not repeat details presented elsewhere, so the table of plant asset balances by class belongs in the property, plant, and equipment note.
 
+```drawing
+id: FIG-FAR-00901
+# Three passages say how, and one says how much
+text: Stay in Note 1: What counts as a cash equivalent; How inventory is valued; How assets are depreciated. Goes to the property note: Cost and depreciation by class.
+buckets
+- Stay in Note 1
+  - What counts as a cash equivalent
+  - How inventory is valued
+  - How assets are depreciated
+- Goes to the property note
+  - __Cost and depreciation by class__
+```
+
 </MultipleChoice>
 
 ## Inventories {/* #inventories */}
@@ -48,6 +61,16 @@ Grizzly Inc., which uses the last-in, first-out (LIFO) method, reports cost of g
 
 The LIFO reserve in the inventory note lets readers restate a LIFO company's inventory to FIFO. FIFO inventory equals LIFO inventory plus the reserve at the same date: \$370,000 + \$70,000 = \$440,000. The \$20,000 increase in the reserve during Year 2 would instead lower cost of goods sold on a FIFO basis, from \$1,300,000 to \$1,280,000.
 
+```drawing
+id: FIG-FAR-00902
+# Add the reserve at the same date
+text: A bar. Inventories at December 31, Year 2, under FIFO: $440,000: $370,000 (as reported, under LIFO) and $70,000 (reserve). The reserve's $20,000 increase changes cost of goods sold.
+stack max=440000 Inventories at December 31, Year 2, under FIFO: $440,000
+- gray 370000 $370,000 ;; As reported, under LIFO
+- green 70000 $70,000 ;; Reserve
+small The reserve's $20,000 increase changes cost of goods sold.
+```
+
 </MultipleChoice>
 
 ## Long-Term Debt and Leases {/* #long-term-debt-and-leases */}
@@ -68,6 +91,18 @@ At December 31, Year 2, Kodiak Corp. has a note payable and a finance lease. The
   > This adds the \$18,000 of interest to the debt maturity. Maturities of long-term debt are the principal amounts due, not the interest that will accrue on them.
 
 A lessee's maturity analysis under ASC 842 shows the undiscounted lease payments for each of the next five years and a total for the years after that, then subtracts the interest still to be recognized to reconcile to the lease liability on the balance sheet. So Year 3 shows the whole \$50,000 payment. The maturities in the debt note under ASC 470 are the principal amounts due in each of the next five years, so Year 3 shows \$100,000, which should also equal the current portion of the note on the balance sheet. The \$18,000 is Year 3 interest expense, not a maturity.
+
+```drawing
+id: FIG-FAR-00903
+# The lease table keeps interest, and the debt one does not
+text: Bars to compare. Lease payment in Year 3: $38,000 (principal) and $12,000 (interest). Note payment in Year 3: $100,000 (principal) and $18,000 (interest, left out).
+stack max=118000 Lease payment in Year 3
+- green 38000 $38,000 ;; Principal
+- green 12000 $12,000 ;; Interest
+stack max=118000 Note payment in Year 3
+- green 100000 $100,000 ;; Principal
+- (hatch) 18000 $18,000 ;; Interest, left out
+```
 
 </MultipleChoice>
 
@@ -99,6 +134,18 @@ Polar also holds Treasury bonds that it classifies as held to maturity, with an 
 
 Level 1 inputs are unadjusted quoted prices in active markets for identical items. Level 2 inputs are other observable inputs, such as a quoted price for identical shares in a market that is not active, or quoted prices for similar bonds. Level 3 inputs are unobservable, like Polar's own forecasts. Polar's table shows \$150,000 in Level 1, \$130,000 in Level 2 (\$40,000 + \$90,000), and \$60,000 in Level 3, a total of \$340,000. The held-to-maturity bonds stay at amortized cost, and as a public business entity Polar discloses their fair value apart from the table.
 
+```drawing
+id: FIG-FAR-00904
+# The Treasury bonds never reach the table
+text: Bars to compare. In the table: $340,000: $150,000 (Level 1), $130,000 (Level 2) and $60,000 (Level 3). Not in it: held at amortized cost: $200,000 (Treasury bonds).
+stack max=340000 In the table: $340,000
+- green 150000 $150,000 ;; Level 1
+- gray 130000 $130,000 ;; Level 2
+- dark 60000 $60,000 ;; Level 3
+stack max=340000 Not in it: held at amortized cost
+- (hatch) 200000 $200,000 ;; Treasury bonds
+```
+
 </MultipleChoice>
 
 ## Contingencies {/* #contingencies */}
@@ -119,6 +166,16 @@ At December 31, Year 2, Panda Industries is the defendant in four unrelated laws
   > A remote loss contingency generally needs neither accrual nor disclosure, however large the claim. Guarantees are the exception, and this is a lawsuit.
 
 Under ASC 450, a loss contingency is accrued when it is probable and reasonably estimable, and a loss that is not accrued is disclosed when it is at least reasonably possible. The first lawsuit fails only the estimability test, so Panda discloses the nature of the claim and states that the loss cannot be estimated. The \$90,000 loss and the \$50,000 to \$80,000 range are both accrued and disclosed, and the remote claim needs no disclosure.
+
+```drawing
+id: FIG-FAR-00905
+# Which of the four is disclosed but not accrued?
+text: Questions in order. Is the chance of a loss more than remote? If no: The $300,000 claim: nothing. Can the probable loss be estimated? If yes: Accrued: $90,000, and $50,000. At the end: Disclose only.
+fork
+- Is the chance of a loss more than remote? | No > The $300,000 claim: nothing
+- Can the probable loss be estimated? | Yes > Accrued: $90,000, and $50,000
+- (end) Disclose only
+```
 
 </MultipleChoice>
 
@@ -153,6 +210,17 @@ Bear's pretax income from continuing operations was \$1,900,000, and the federal
 
 Every entity discloses income taxes paid, net of refunds, broken down by federal, state, and foreign taxes, and further by any individual jurisdiction that accounts for 5% or more of the total. Bear's threshold is 5% × \$500,000 = \$25,000. State A (\$40,000) and Country X (\$70,000) meet it. State B (\$22,000 net of its refund), Country Y (\$20,000), and each of the other states fall short, so their taxes appear only in the state and foreign totals of \$80,000 and \$90,000.
 
+```drawing
+id: FIG-FAR-00906
+# Each one is measured against 5% of the $500,000
+text: A table. Country X, Paid: $70,000; Share: 14.0%. State A, Paid: 40,000; Share: 8.0%. State B, net, Paid: 22,000; Share: 4.4%. Country Y, Paid: 20,000; Share: 4.0%.
+table Jurisdiction | Paid | Share
+- Country X | $70,000 | __14.0%__
+- State A | 40,000 | __8.0%__
+- State B, net | 22,000 | 4.4%
+- Country Y | 20,000 | 4.0%
+```
+
 </MultipleChoice>
 
 ## Expense Disaggregation (ASU 2024-03) {/* #expense-disaggregation-asu-2024-03 */}
@@ -173,6 +241,22 @@ Polar Co., a public business entity, presents cost of sales and selling, general
   > Significant segment expenses are a segment reporting requirement under ASC 280, a separate standard that is tested in BAR.
 
 Once the requirements take effect, a public business entity adds a tabular note that breaks each relevant expense caption, such as Polar's cost of sales and its selling, general, and administrative expenses, into purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion, with a qualitative description of the amounts that remain. It also discloses its total selling expenses and how it defines them. The income statement itself is unchanged.
+
+```drawing
+id: FIG-FAR-00907
+# One line on the statement, several in the note
+text: Cost of sales: Income statement: Inventory purchases; Employee pay; Depreciation; The rest, in words.
+tree
+- Cost of sales ;; Income statement
+  - Inventory // purchases
+  - Employee // pay
+  - Depreciation
+  - The rest, // in words
+[phone]
+table Cost of sales | Shown
+- On the income statement | On one line
+- In the note | __Split__ into inventory purchases, employee pay, depreciation, and the rest
+```
 
 </MultipleChoice>
 
@@ -204,6 +288,18 @@ What total amount should Kodiak disclose as amounts due from related parties at 
 
 ASC 850 requires disclosure of the amounts due from related parties at the balance sheet date, along with the nature of each relationship and a description of the transactions. Related parties include affiliates (Polar is controlled by Kodiak's majority shareholder), management, and the immediate families of management. Kodiak discloses \$110,000. The customer is not a related party, however large its share of revenue; its importance is weighed under the concentration rules of ASC 275 instead.
 
+```drawing
+id: FIG-FAR-00908
+# How each debtor is related to Kodiak
+text: A table. Polar Co., Related as: Same owner; Amount: $70,000. Finance chief, Related as: Management; Amount: 25,000. Chief executive's spouse, Related as: Family; Amount: 15,000. Largest customer, Related as: Not related; Amount: 0. Total, Amount: $110,000.
+table Owed by | Related as | Amount
+- Polar Co. | Same owner | $70,000
+- Finance chief | Management | 25,000
+- Chief executive's spouse | Family | 15,000
+- Largest customer | Not related | 0
+- (total) Total | | $110,000
+```
+
 </MultipleChoice>
 
 ## Exclusions and Common Control {/* #exclusions-and-common-control */}
@@ -224,6 +320,19 @@ Panda Industries owns all of the voting stock of Grizzly Inc. During Year 2, Pan
   > Related party transactions are disclosed whatever their terms. An entity may state that a transaction was on arm's-length terms only if it can support the claim, and the disclosure is still required.
 
 ASC 850 does not require disclosure of transactions that are eliminated in preparing consolidated financial statements, because those statements present the parent and its subsidiary as one entity. Grizzly's separate statements present Grizzly alone, and there the purchases from its parent are transactions with a related party. Grizzly discloses the relationship, a description of the purchases, their \$600,000 amount, and any amount it owes Panda at year-end.
+
+```drawing
+id: FIG-FAR-00909
+# Seen as one entity, Panda sold nothing to itself
+text: Consolidated statements: Panda and Grizzly are one; The $600,000 is eliminated. Grizzly's own statements: Panda is a related party; The $600,000 is disclosed.
+buckets
+- Consolidated statements
+  - Panda and Grizzly are one
+  - The $600,000 is eliminated
+- Grizzly's own statements
+  - Panda is a related party
+  - __The $600,000 is disclosed__
+```
 
 </MultipleChoice>
 
@@ -246,6 +355,17 @@ Grizzly Inc. is not a public business entity. Most of its revenue comes from mul
 
 ASC 606 gives an entity that is not a public business entity several reliefs. It may omit the remaining performance obligations disclosure, and for contract balances it may give only the opening and closing balances. It may also replace the detailed disaggregation of revenue with a split by timing of transfer and qualitative information. The opening and closing contract balances, the timing split, and the revenue policy in Note 1 are still required.
 
+```drawing
+id: FIG-FAR-00910
+# Only one of the four may go altogether
+text: A table. Remaining performance obligations: May be left out. Contract balances: Opening and closing alone. Kinds of revenue: By timing alone. Revenue policy: None.
+table Disclosure | Relief for Grizzly
+- Remaining performance obligations | __May be left out__
+- Contract balances | Opening and closing alone
+- Kinds of revenue | By timing alone
+- Revenue policy | None
+```
+
 </MultipleChoice>
 
 ## Labor and Foreign Operations Concentrations {/* #labor-and-foreign-operations-concentrations */}
@@ -267,6 +387,16 @@ Polar Co., which is not a public business entity, sells 40% of its output to one
 
 ASC 275 requires disclosure of a concentration that exists at the balance sheet date, makes the entity vulnerable to the risk of a near-term severe impact, and makes it at least reasonably possible that the events that could cause that impact will occur in the near term. For customers, the last condition is always met: it is always considered at least reasonably possible that any customer will be lost in the near term. The only question is whether the loss could cause a severe impact, and here it could, so Polar discloses the concentration whatever management thinks of the relationship.
 
+```drawing
+id: FIG-FAR-00911
+# For a customer, the last test is always met
+text: A table. It is there at year-end: Yes: 40% of output. Its loss would be severe: Yes. Its loss is reasonably possible: Always, for a customer.
+table Test | The retailer
+- It is there at year-end | Yes: 40% of output
+- Its loss would be severe | Yes
+- Its loss is reasonably possible | __Always, for a customer__
+```
+
 </MultipleChoice>
 
 ## Going Concern {/* #going-concern */}
@@ -287,6 +417,16 @@ Grizzly Inc. cannot repay a \$5,000,000 loan due on July 31, Year 3, which raise
   > The refinancing may also be a subsequent event, but the going concern evaluation has its own disclosure: the conditions that raised the doubt, management's evaluation of them, and its plans.
 
 Under ASC 205-40, Grizzly's inability to repay a loan due within one year after the issuance date raised substantial doubt. Management's plan counts because the board approved it before the statements were issued and it is probable that it will be effectively implemented and will mitigate the conditions. Because the plan alleviates the doubt, the notes do not state that substantial doubt exists, but they still disclose the principal conditions, management's evaluation of their significance, and the plans that alleviated the doubt. The statements are prepared on the going concern basis.
+
+```drawing
+id: FIG-FAR-00912
+# A good plan takes one sentence out, not the whole note
+text: A table. That substantial doubt exists, Doubt remains: Yes; Doubt is ended: No. The conditions, Doubt remains: Yes; Doubt is ended: Yes. Management's plans, Doubt remains: Yes; Doubt is ended: Yes.
+table The note gives | Doubt remains | Doubt is ended
+- That substantial doubt exists | Yes | __No__
+- The conditions | Yes | Yes
+- Management's plans | Yes | Yes
+```
 
 </MultipleChoice>
 
@@ -318,6 +458,19 @@ What total amount of losses, if any, should Polar recognize in its Year 1 financ
 
 A subsequent event is recognized only if it gives evidence about a condition that existed at the balance sheet date. The first customer's injury happened in December, Year 1, so Polar recognizes the \$90,000 settlement as a Year 1 loss and liability, even though the suit was filed later. The securities decline, the second lawsuit, and the bond issue all arose after year-end, so Polar discloses their nature and estimated effects, if material, without adjusting the Year 1 statements. The bond issue is a financing transaction, not a loss in any year.
 
+```drawing
+id: FIG-FAR-00913
+# The injury's date decides, not the lawsuit's
+text: A timeline. December: First injury. December 31. January: Second injury. February: Securities fall. A period: Year 1: $90,000. A period: Year 2: only in the notes.
+timeline 0..3 pad=150
+- 0.4 December ;; First injury
+- 1 ^ December 31
+- 1.7 January ;; Second injury
+- 2.5 February ;; Securities fall
+- span green 0..1 Year 1: $90,000
+- span gray 1..3 Year 2: only in the notes
+```
+
 </MultipleChoice>
 
 ## Reviewing the Notes Against the Statements {/* #reviewing-the-notes-against-the-statements */}
@@ -338,5 +491,16 @@ An accountant is comparing the draft notes to Kodiak Corp.'s December 31, Year 2
   > A LIFO reserve exists only for inventory costed on LIFO. Either Note 1 misstates the cost flow method or the inventory note does, and the two must be reconciled with the amounts behind them.
 
 Reviewing the notes against the statements means checking that the policies in Note 1 match the accounting, that totals tie, and that each disclosure agrees with what is recognized. A LIFO reserve, the excess of FIFO cost over LIFO cost, is disclosed only by an entity that uses LIFO, so it cannot sit beside a policy note that says inventory is costed on FIFO. The other findings follow the rules: a qualifying waiver keeps the debt noncurrent, a fire after year-end is disclosed but not recorded, and a probable, estimable loss is both accrued and disclosed.
+
+```drawing
+id: FIG-FAR-00914
+# A LIFO reserve cannot sit beside a FIFO policy
+text: A table. A waiver, and noncurrent debt: Yes. A fire in Year 3, and no Year 2 loss: Yes. A probable loss, also accrued: Yes. FIFO in Note 1, and a LIFO reserve: No.
+table What Kodiak shows | Do the two agree?
+- A waiver, and noncurrent debt | Yes
+- A fire in Year 3, and no Year 2 loss | Yes
+- A probable loss, also accrued | Yes
+- FIFO in Note 1, and a LIFO reserve | __No__
+```
 
 </MultipleChoice>

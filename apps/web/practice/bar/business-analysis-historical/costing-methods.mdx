@@ -27,6 +27,18 @@ Polar Inc.'s manufacturing costs for Year 2, its direct materials used, direct l
 
 Total manufacturing cost is direct materials plus direct labor plus overhead. Prime cost (materials plus labor) and conversion cost (labor plus overhead) each contain direct labor, so their sum, \$630,000, counts direct labor twice and exceeds total manufacturing cost by exactly the direct labor: \$630,000 - \$500,000 = \$130,000. Direct materials are then \$340,000 - \$130,000 = \$210,000 and overhead is \$290,000 - \$130,000 = \$160,000, which add back to \$500,000. Selling and administrative expenses are period costs and are in none of these amounts.
 
+```drawing
+id: FIG-BAR-00633
+# Adding the two costs counts direct labor twice
+text: Bars to compare. Prime cost and conversion cost: $340,000 (prime) and $290,000 (conversion). Total manufacturing cost: $500,000 and $130,000 (labor, again).
+stack max=630000 Prime cost and conversion cost
+- gray 340000 $340,000 ;; Prime
+- dark 290000 $290,000 ;; Conversion
+stack max=630000 Total manufacturing cost
+- gray 500000 $500,000
+- green 130000 $130,000 ;; Labor, again
+```
+
 </MultipleChoice>
 
 ## Overtime Premium and Idle Time {/* #overtime-premium-and-idle-time */}
@@ -47,6 +59,16 @@ Bear Co. pays its furniture makers \$20 an hour, with time and a half for overti
   > This charges the job all of her pay, including the \$20 for the idle hour. Idle time is overhead, because no job caused it.
 
 Her pay is (45 × \$20) + (5 × \$10) = \$900 + \$50 = \$950. The 44 hours spent on Job 517 are direct labor at the regular rate, \$880. An overtime premium is usually overhead, because overtime usually comes from the total volume of work, but this overtime was worked to meet one customer's early delivery date, so the \$50 premium is charged to that customer's job: \$880 + \$50 = \$930. The idle hour, \$20, is overhead because no job caused it. The \$15 overhead rate is how overhead reaches the job; it does not change how her pay is classified.
+
+```drawing
+id: FIG-BAR-00634
+# The customer's rush makes the premium part of the job
+text: Questions in order. Was the hour spent on Job 517? If no: Overhead: $20 for the idle hour. Did Job 517's customer cause the overtime? If no: The premium would be overhead. At the end: Job 517: $880, and the $50 premium.
+fork
+- Was the hour spent on Job 517? | No > Overhead: $20 for the idle hour
+- Did Job 517's customer cause the overtime? | No > The premium would be overhead
+- (end) Job 517: $880, and the $50 premium
+```
 
 </MultipleChoice>
 
@@ -69,6 +91,27 @@ Honeycomb & Hollow LLP, a CPA firm, applies overhead at a predetermined rate bas
 
 For a service firm, the job is the engagement and its main cost is professional time. The overhead rate is \$2,400,000 ÷ \$3,000,000 = 80% of professional labor cost. The engagement's labor is (100 × \$150) + (300 × \$60) = \$15,000 + \$18,000 = \$33,000, so it is charged 80% × \$33,000 = \$26,400 of overhead. With the \$1,600 of travel traced to it, the engagement cost \$33,000 + \$26,400 + \$1,600 = \$61,000. The \$84,000 fee is revenue, and the difference, \$23,000, is the engagement's margin.
 
+```drawing
+id: FIG-BAR-00635
+# An audit's cost is mostly professional time
+text: A running total: Partners, $15,000; staff, plus $18,000; overhead at 80%, plus $26,400; travel, plus $1,600; engagement, $61,000. The $84,000 fee leaves a margin of $23,000.
+bridge h=360 $
+- (start) Partners | 15000
+- Staff | +18000
+- Overhead // at 80% | +26400
+- Travel | +1600
+- (total) Engagement | 61000
+small The $84,000 fee leaves a margin of $23,000.
+[phone]
+table | Amount
+- Partners | $15,000
+- Staff | 18,000
+- Overhead at 80% | 26,400
+- Travel | 1,600
+- (total) Engagement | $61,000
+small The $84,000 fee leaves a margin of $23,000.
+```
+
 </MultipleChoice>
 
 ## The Predetermined Overhead Rate {/* #the-predetermined-overhead-rate */}
@@ -89,6 +132,17 @@ Sun Bear Co. builds custom display cases and applies manufacturing overhead on m
   > Estimated overhead is \$480,000 + (60,000 × \$4) = \$720,000, and \$720,000 ÷ 60,000 estimated machine hours = \$12.00.
 
 The predetermined rate is estimated total overhead divided by the estimated allocation base, both set at the start of the year. Estimated total overhead is the fixed \$480,000 plus \$4 of variable overhead for each of the 60,000 estimated hours, \$240,000, or \$720,000 in all, so the rate is \$720,000 ÷ 60,000 = \$12.00 per machine hour: \$8.00 of fixed and \$4.00 of variable overhead. In Year 3, jobs were charged 64,000 × \$12.00 = \$768,000, so overhead was overapplied by \$16,000 against the \$752,000 incurred. Actual hours and actual overhead affect the over- or underapplied balance, not the rate.
+
+```drawing
+id: FIG-BAR-00636
+# The rate was set before anyone knew the actual figures
+text: A table. Overhead, Estimated: $720,000; Actual: $752,000. Machine hours, Estimated: 60,000; Actual: 64,000. Rate, Estimated: $12.00; Actual: Not used. The $720,000 is $480,000 of fixed overhead and $4 for each hour.
+table Year 3 | Estimated | Actual
+- Overhead | $720,000 | $752,000
+- Machine hours | 60,000 | 64,000
+- (total) Rate | $12.00 | Not used
+small The $720,000 is $480,000 of fixed overhead and $4 for each hour.
+```
 
 </MultipleChoice>
 
@@ -118,6 +172,25 @@ What was Cub's cost of goods manufactured for June?
   > Jobs 41 and 42 were finished: \$23,500 (\$14,000 + \$2,000 + \$3,000 + \$4,500) and \$21,500 (\$9,000 + \$5,000 + \$7,500).
 
 Cost of goods manufactured is the cost of the jobs finished during the month, whether or not they were delivered. Overhead is 150% of each job's direct labor. Job 41 cost \$14,000 carried from May + \$2,000 + \$3,000 + \$4,500 = \$23,500, and Job 42 cost \$9,000 + \$5,000 + \$7,500 = \$21,500, so cost of goods manufactured is \$23,500 + \$21,500 = \$45,000. Job 41 then moves to cost of goods sold, and Job 42 stays in finished goods. Job 43, still in process, carries \$6,000 + \$2,500 + \$3,750 = \$12,250 in work in process.
+
+```drawing
+id: FIG-BAR-00637
+# Two jobs were finished in June, and one is still in process
+text: A table. June 1, 41: $14,000; 42: $0; 43: $0. Materials, 41: 2,000; 42: 9,000; 43: 6,000. Labor, 41: 3,000; 42: 5,000; 43: 2,500. Overhead at 150%, 41: 4,500; 42: 7,500; 43: 3,750. Cost, 41: $23,500; 42: $21,500; 43: $12,250. Finished in June?, 41: Yes; 42: Yes; 43: No.
+table Job | 41 | 42 | 43
+- June 1 | $14,000 | $0 | $0
+- Materials | 2,000 | 9,000 | 6,000
+- Labor | 3,000 | 5,000 | 2,500
+- Overhead at 150% | 4,500 | 7,500 | 3,750
+- (total) Cost | $23,500 | $21,500 | $12,250
+- Finished in June? | __Yes__ | __Yes__ | No
+[phone]
+table Job | Cost, with overhead | On June 30
+- 41 | $23,500 | Delivered
+- 42 | 21,500 | Finished
+- (total) Finished in June | $45,000 |
+small Job 43, at $12,250, is still in process.
+```
 
 </MultipleChoice>
 
@@ -149,6 +222,18 @@ Cr. Raw Materials[a] 256,000
 
 The supervisors' salaries are indirect labor, debited to Manufacturing Overhead, and have no bearing on the materials.
 
+```drawing
+id: FIG-BAR-00638
+# Glue and sandpaper leave by a different door
+text: A T account of Raw Materials: debit side, January 1, $18,000; debit side, Bought, $260,000; credit side, To jobs, $242,000; credit side, To overhead, $14,000; debit side, December 31, $22,000.
+tacct Raw Materials
+- left January 1 | 18,000
+- left Bought | 260,000
+- right To jobs | __242,000__
+- right To overhead | 14,000
+- left (total) December 31 | 22,000
+```
+
 </MultipleChoice>
 
 ## Overapplied and Underapplied Overhead {/* #overapplied-and-underapplied-overhead */}
@@ -169,6 +254,24 @@ Panda Industries applies manufacturing overhead to jobs at a predetermined rate 
   > This adds the \$18,000 to applied overhead, treating the balance as underapplied. An overapplied (credit) balance means jobs were charged more overhead than was spent.
 
 Overhead is applied at \$640,000 ÷ 40,000 = \$16 per direct labor hour, so jobs absorbed 42,000 × \$16 = \$672,000. Manufacturing Overhead is debited for actual overhead and credited for applied overhead, so a credit (overapplied) balance of \$18,000 means applied overhead exceeded actual overhead by that much. Actual overhead was \$672,000 - \$18,000 = \$654,000. Closing the balance to cost of goods sold would reduce cost of goods sold by \$18,000.
+
+```drawing
+id: FIG-BAR-00639
+# From what jobs absorbed back to what was spent
+text: A running total: Estimated: 40,000 hours, $640,000; 2,000 more hours at $16, plus $32,000; overapplied, minus $18,000; actual overhead, $654,000.
+bridge h=360 min=600000 $
+- (start) Estimated: // 40,000 hours | 640000
+- 2,000 more // hours at $16 | +32000
+- Overapplied | -18000
+- (total) Actual // overhead | 654000
+small The columns start at $600,000.
+[phone]
+table | Amount
+- Estimated: 40,000 hours | $640,000
+- 2,000 more hours at $16 | 32,000
+- Overapplied | (18,000)
+- (total) Actual overhead | $654,000
+```
 
 </MultipleChoice>
 
@@ -205,6 +308,23 @@ Cr. Manufacturing Overhead[clr] 24,000
 
 Finished goods becomes \$150,000 + \$3,600 = \$153,600. Prorating on the applied overhead in each account is more accurate, but a question that names total ending balances is worked on that basis.
 
+```drawing
+id: FIG-BAR-00640
+# Finished goods is 15% of the balances, so it takes 15%
+text: A table. Work in process, Balance: $100,000; Share: 10%; Adds: $2,400. Finished goods, Balance: 150,000; Share: 15%; Adds: 3,600. Cost of goods sold, Balance: 750,000; Share: 75%; Adds: 18,000. Total, Balance: $1,000,000; Share: 100%; Adds: $24,000.
+table Account | Balance | Share | Adds
+- Work in process | $100,000 | 10% | $2,400
+- Finished goods | 150,000 | 15% | __3,600__
+- Cost of goods sold | 750,000 | 75% | 18,000
+- (total) Total | $1,000,000 | 100% | $24,000
+[phone]
+table Account | Share | Adds
+- Work in process | 10% | $2,400
+- Finished goods | 15% | __3,600__
+- Cost of goods sold | 75% | 18,000
+- (total) Total | 100% | $24,000
+```
+
 </MultipleChoice>
 
 ## Plantwide and Departmental Rates {/* #plantwide-and-departmental-rates */}
@@ -226,6 +346,21 @@ Panda Industries applies overhead at \$30 per machine hour in its Cutting Depart
 
 A plantwide rate charges every labor hour the same \$32, whichever department it is worked in and however much machine time goes with it. Departmental rates charge each job for what it uses in each department: \$30 for each machine hour in Cutting and \$15 for each labor hour in Finishing. A job heavy in Cutting's machine time pays little under the plantwide rate for the costly Cutting overhead it uses, so it is undercosted; a job that spends its hours in Finishing pays \$32 an hour instead of \$15, so it is overcosted. When a job uses the departments in about the plant's average proportions, the two approaches give about the same cost.
 
+```drawing
+id: FIG-BAR-00641
+# One rate is too low for machine work, too high for hand work
+text: Columns. Cutting: 1 labor hour beside 2 machine hours: $60 (Departmental rates), $32 (Plantwide rate). Finishing: 1 labor hour: $15 (Departmental rates), $32 (Plantwide rate).
+columns h=360 $
+- (legend) gray Departmental rates
+- (legend) green Plantwide rate
+- Cutting: 1 labor hour // beside 2 machine hours | 60 | 32
+- Finishing: // 1 labor hour | 15 | 32
+[phone]
+table Work | By department | Plantwide
+- 1 labor hour beside 2 machine hours in Cutting | $60 | __$32__
+- 1 labor hour in Finishing | 15 | 32
+```
+
 </MultipleChoice>
 
 ## Allocating Service Department Costs {/* #allocating-service-department-costs */}
@@ -246,6 +381,21 @@ Grizzly Inc. builds custom cabinets in two production departments supported by t
   > This describes the reciprocal method, which solves simultaneous equations. The direct method ignores services between service departments, and the step-down method recognizes them in one direction only.
 
 Service department costs are product costs, so every method moves all of them into the production departments, whose rates carry them to jobs; the methods differ only in how the total is split. The direct method ignores services among service departments and allocates each one's costs to production alone. The step-down method allocates the service departments one at a time, sending each one's costs to production and to the service departments not yet allocated, and nothing comes back to a department once its costs are allocated. Only the reciprocal method recognizes services in both directions.
+
+```drawing
+id: FIG-BAR-00642
+# Two paths, and both end in the production departments
+text: A table. All the cost ends in production, Direct method: Yes; Step-down method: Yes. A service department can get a share, Direct method: No; Step-down method: Yes, until its own turn. Costs can come back to it, Direct method: No; Step-down method: No.
+table | Direct method | Step-down method
+- All the cost ends in production | __Yes__ | __Yes__
+- A service department can get a share | No | Yes, until its own turn
+- Costs can come back to it | No | No
+[phone]
+table | Direct | Step-down
+- All cost ends in production | __Yes__ | __Yes__
+- A service department gets a share | No | Before its turn
+- Costs come back to it | No | No
+```
 
 </MultipleChoice>
 
@@ -274,6 +424,18 @@ Dr. Work in Process (Sewing)[a] 120,000
 Cr. Work in Process (Dyeing)[a] 120,000
 ```
 
+```drawing
+id: FIG-BAR-00643
+# Most of April's costs move on to Sewing
+text: Bars to compare. Conversion: 8,800 equivalent units at $10.00: $80,000 (to Sewing) and $8,000. Materials: 10,000 equivalent units at $5.00: $40,000 (to Sewing) and $10,000 (in process).
+stack max=88000 Conversion: 8,800 equivalent units at $10.00
+- green 80000 $80,000 ;; To Sewing
+- gray 8000 $8,000
+stack max=88000 Materials: 10,000 equivalent units at $5.00
+- green 40000 $40,000 ;; To Sewing
+- gray 10000 $10,000 ;; In process
+```
+
 </MultipleChoice>
 
 ## Weighted Average {/* #weighted-average */}
@@ -294,6 +456,25 @@ Grizzly Industries' Finishing Department uses the weighted average method, recei
   > This costs the 3,000 units at the full \$20.00, as if they were finished. They have all of their transferred-in cost but only 40% of their conversion.
 
 Finishing completed 2,000 + 18,000 - 3,000 = 17,000 units. Transferred-in cost is treated like a material added at the start, so weighted average equivalent units are 17,000 + 3,000 = 20,000 for transferred-in cost and 17,000 + (3,000 × 40%) = 18,200 for conversion. The costs per equivalent unit include beginning inventory's costs: (\$29,000 + \$271,000) ÷ 20,000 = \$15.00 and (\$4,000 + \$87,000) ÷ 18,200 = \$5.00. Ending work in process is (3,000 × \$15.00) + (1,200 × \$5.00) = \$51,000, and the 17,000 units transferred out cost 17,000 × \$20.00 = \$340,000, which accounts for all \$391,000.
+
+```drawing
+id: FIG-BAR-00644
+# The last 3,000 units have only 40% of their conversion
+text: A table. Cost to average, Transferred in: $300,000; Conversion: $91,000. Equivalent units, Transferred in: 20,000; Conversion: 18,200. Cost of each, Transferred in: $15.00; Conversion: $5.00. In the 3,000 units left, Transferred in: 3,000; Conversion: 1,200. Work in process, Transferred in: $45,000; Conversion: $6,000.
+table | Transferred in | Conversion
+- Cost to average | $300,000 | $91,000
+- Equivalent units | 20,000 | 18,200
+- Cost of each | $15.00 | $5.00
+- In the 3,000 units left | 3,000 | __1,200__
+- (total) Work in process | $45,000 | $6,000
+[phone]
+table | From Molding | Conversion
+- Cost | $300,000 | $91,000
+- Units | 20,000 | 18,200
+- Each | $15.00 | $5.00
+- Units left | 3,000 | __1,200__
+- (total) Their cost | $45,000 | $6,000
+```
 
 </MultipleChoice>
 
@@ -316,6 +497,19 @@ Moon Bear Outdoors' Sewing Department uses the FIFO method. It adds conversion c
 
 The department completed 4,000 + 20,000 - 6,000 = 18,000 jackets: the 4,000 beginning jackets and 14,000 started and completed. FIFO equivalent units count the work done in October. The beginning jackets were 30% complete on October 1, short of the 50% point, so their zippers went in during October: 4,000. The 14,000 started and completed got theirs in October: 14,000. The 6,000 ending jackets are 40% complete and have none: 0. Equivalent units of materials are 4,000 + 14,000 + 0 = 18,000. Before counting equivalent units, check where each input goes in, both for the beginning units and for the ending units.
 
+```drawing
+id: FIG-BAR-00645
+# No jacket gets its zipper before it is half done
+text: A timeline. Start. October 1: 30%: 4,000 jackets. October 31: 40%: 6,000 jackets. The zipper. Done. October's zippers went into the first 4,000 and the 14,000 started and completed.
+timeline 0..100
+- 0 Start
+- 30 ^ w=340 October 1: 30% ;; 4,000 jackets
+- 40 w=380 October 31: 40% ;; 6,000 jackets
+- 50 ^ w=340 __The zipper__
+- 100 Done
+small October's zippers went into the first 4,000 and the 14,000 started and completed.
+```
+
 </MultipleChoice>
 
 ## Why the Two Methods Differ {/* #why-the-two-methods-differ */}
@@ -336,6 +530,18 @@ Grizzly Industries' Plating Department has a large beginning work in process eac
   > The total cost to account for is the same under both methods, so FIFO cannot assign more to both parts.
 
 Both methods account for the same total cost and differ only in how they treat beginning work in process. Weighted average blends beginning inventory's lower costs with the current month's, so its cost per equivalent unit is below the current month's cost, and it applies that blended cost to both ending work in process and the units transferred out. FIFO uses the current month's cost alone for the work done this month, so ending work in process carries the higher current costs, and the cheaper beginning inventory costs leave with the units transferred out. With rising costs, FIFO shows a higher ending work in process and a lower cost transferred out.
+
+```drawing
+id: FIG-BAR-00646
+# The same total cost, split at a different place
+text: Two bars of the same length, one for each method, with no amounts. Under FIFO, the units transferred out take a smaller part of the total than under weighted average, and ending work in process takes a larger part.
+stack max=100 Weighted average: one blended cost for all units
+- gray 78 Transferred out
+- green 22 In process
+stack max=100 FIFO: the old, lower costs leave first
+- gray 70 Transferred out
+- green 30 In process
+```
 
 </MultipleChoice>
 
@@ -367,6 +573,23 @@ Cr. Work in Process (Pressing)[a] 315,000
 
 The units in ending work in process have not reached inspection, so none of the spoilage cost goes to them, and their \$14,000 is not affected.
 
+```drawing
+id: FIG-BAR-00647
+# The good units carry 900 of the spoiled ones
+text: 31,500 units inspected: 30,000 good: $300,000; 1,500 spoiled; 900 normal: $9,000, added to the good units; 600 abnormal: $6,000, a loss.
+tree
+- 31,500 units inspected
+  - 30,000 good ;; $300,000
+  - 1,500 spoiled
+    - __900 normal__ ;; $9,000, added to the good units
+    - 600 abnormal ;; $6,000, a loss
+[phone]
+table Units | Cost | Goes to
+- 30,000 good | $300,000 | Good units
+- 900 normal spoilage | 9,000 | __Good units__
+- 600 abnormal spoilage | 6,000 | A loss
+```
+
 </MultipleChoice>
 
 ## Joint Products and By-Products {/* #joint-products-and-by-products */}
@@ -387,5 +610,18 @@ Polar Inc. allocated \$12,000 of joint cost to 5,000 gallons of skim milk, which
   > This is the added revenue alone, \$45,000 - \$15,000. Processing further also costs \$22,000.
 
 Joint costs are sunk by the split-off point: Polar incurs them whether it sells the skim milk as it is or makes yogurt, so they play no part in the decision. Compare only what changes. Processing further adds \$45,000 - \$15,000 = \$30,000 of revenue and \$22,000 of separable cost, so operating income rises by \$8,000, and Polar should process further. The \$12,000 allocation matters for inventory costing, not for the decision.
+
+```drawing
+id: FIG-BAR-00648
+# Yogurt covers its own cost and beats the skim milk by $8,000
+text: Bars to compare. Sell the skim milk now: $15,000. Sell yogurt for $45,000: $15,000 (what the milk would bring), $22,000 (to make the yogurt) and $8,000 (more income). The $12,000 of joint cost is spent either way.
+stack max=45000 Sell the skim milk now
+- gray 15000 $15,000
+stack max=45000 Sell yogurt for $45,000
+- gray 15000 $15,000 ;; What the milk would bring
+- dark 22000 $22,000 ;; To make the yogurt
+- green 8000 $8,000 ;; More income
+small The $12,000 of joint cost is spent either way.
+```
 
 </MultipleChoice>

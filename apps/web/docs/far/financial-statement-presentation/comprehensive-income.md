@@ -79,6 +79,17 @@ Polar Co. had each of the following items in Year 2. Which of them should Polar 
 
 OCI is a short, specific list: pension adjustments, unrealized gains and losses on AFS debt securities (other than credit losses) and cash flow hedges, foreign currency translation adjustments, and instrument-specific credit risk on liabilities measured under the fair value option. Every other gain or loss, including the other three items here, flows through net income.
 
+```drawing
+id: FIG-FAR-00680
+# Only one kind of change in value waits in OCI
+text: A table. Equity securities: Net income. Trading debt securities: Net income. AFS debt securities, from credit: Net income. AFS debt securities, all else: OCI.
+table Change in the value of | Goes to
+- Equity securities | Net income
+- Trading debt securities | Net income
+- AFS debt securities, from credit | Net income
+- AFS debt securities, all else | __OCI__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00069">
@@ -104,6 +115,18 @@ What amount should Bear report as other comprehensive loss, before income taxes,
   > This adds the transaction loss: \$42,000 + \$5,000. Gains and losses on payables denominated in a foreign currency are transaction gains and losses, which go to net income.
 
 Other comprehensive loss before tax is \$30,000 + \$12,000 = \$42,000. Translating a subsidiary whose functional currency is not the reporting currency produces a translation adjustment in OCI, and prior service cost goes to OCI until it is amortized. The remeasurement gain and the transaction loss are both in net income.
+
+```drawing
+id: FIG-FAR-00681
+# Translation goes to OCI, and remeasurement does not
+text: A table. Translation loss, OCI: ($30,000). Remeasurement gain, Net income: $20,000. Transaction loss, Net income: (5,000). Prior service cost, OCI: (12,000). Total, before tax, Net income: $15,000; OCI: ($42,000).
+table | Net income | OCI
+- Translation loss | | ($30,000)
+- Remeasurement gain | $20,000 |
+- Transaction loss | (5,000) |
+- Prior service cost | | (12,000)
+- (total) Total, before tax | $15,000 | ($42,000)
+```
 
 </MultipleChoice>
 
@@ -157,6 +180,16 @@ Dr. OCI (tax effect)[oci]                          10,000
 
 The gain increases accumulated other comprehensive income by \$30,000, net of tax.
 
+```drawing
+id: FIG-FAR-00682
+# The tax follows the gain into OCI
+text: A table. Gain in value, Balance sheet: Securities up $40,000; OCI: +$40,000. Tax on it, at 25%, Balance sheet: Deferred tax up $10,000; OCI: -$10,000. Added to AOCI, OCI: $30,000.
+table | Balance sheet | OCI
+- Gain in value | Securities up $40,000 | +$40,000
+- Tax on it, at 25% | Deferred tax up $10,000 | -$10,000
+- (total) Added to AOCI | | __$30,000__
+```
+
 </MultipleChoice>
 
 ### An Equity Method Investee's OCI {/* #an-equity-method-investees-oci */}
@@ -191,6 +224,21 @@ Grizzly Inc.'s 25% investment in Kodiak Corp., accounted for by the equity metho
   > This adds the share of Kodiak's OCI to equity in earnings: \$100,000 + \$20,000. The investee's OCI items keep their character, so Grizzly's share is OCI, not net income.
 
 Grizzly records equity in earnings of 25% × \$400,000 = \$100,000 in net income and its share of Kodiak's translation gain, 25% × \$80,000 = \$20,000, in OCI, so its comprehensive income from the investment is \$120,000. The \$25,000 of dividends it receives reduces the investment account and is not income. The investment's fair value is not used under the equity method.
+
+```drawing
+id: FIG-FAR-00683
+# Each share goes where the whole went at Kodiak
+text: A table. Net income, Kodiak: $400,000; Grizzly's 25%: $100,000; Goes to: Net income. Translation gain, Kodiak: 80,000; Grizzly's 25%: 20,000; Goes to: OCI. Dividends, Kodiak: 100,000; Grizzly's 25%: 25,000; Goes to: The investment.
+table | Kodiak | Grizzly's 25% | Goes to
+- Net income | $400,000 | $100,000 | Net income
+- Translation gain | 80,000 | 20,000 | __OCI__
+- Dividends | 100,000 | 25,000 | The investment
+[phone]
+table | Grizzly's 25% | Goes to
+- Net income | $100,000 | Net income
+- Translation gain | 20,000 | __OCI__
+- Dividends | 25,000 | The investment
+```
 
 </MultipleChoice>
 
@@ -274,6 +322,29 @@ Bear's income tax rate is 25%. What amount should Bear report as accumulated oth
 
 AOCI at December 31, Year 2, is \$60,000 - \$3,000 = \$57,000. The \$10,000 gain on equity securities is in net income, so it reaches retained earnings, not AOCI.
 
+```drawing
+id: FIG-FAR-00684
+# AOCI moves only by what went through OCI
+text: A running total: January 1, $60,000; gain on AFS securities, plus $24,000; moved to net income, minus $8,000; pension loss, minus $20,000; tax at 25%, plus $1,000; December 31, $57,000. The gain on equity securities is in net income.
+bridge h=360 min=40000 $
+- (start) January 1 | 60000
+- Gain on AFS // securities | +24000
+- Moved to // net income | -8000
+- Pension // loss | -20000
+- Tax at // 25% | +1000
+- (total) December 31 | 57000
+small The columns start at $40,000. The gain on equity securities is in net income.
+[phone]
+table | Amount
+- January 1 | $60,000
+- Gain on AFS securities | 24,000
+- Moved to net income | (8,000)
+- Pension loss | (20,000)
+- Tax at 25% | 1,000
+- (total) December 31 | $57,000
+small The gain on equity securities is in net income.
+```
+
 </MultipleChoice>
 
 ### Comprehensive Income and the Change in Equity {/* #comprehensive-income-and-the-change-in-equity */}
@@ -337,6 +408,19 @@ Kodiak Corp.'s total stockholders' equity was \$2,400,000 at January 1, Year 2, 
 | **Comprehensive income** | **\$150,000** |
 
 The stock dividend moved \$90,000 from retained earnings to paid-in capital without changing total equity, so it needs no adjustment.
+
+```drawing
+id: FIG-FAR-00685
+# Comprehensive income is the piece that is missing
+text: Bars to compare. What raised equity: $300,000 (stock issued) and $150,000 (comprehensive income). Where it went: $120,000 (treasury stock), $80,000 (dividends) and $250,000 (increase in equity).
+stack max=450000 What raised equity
+- gray 300000 $300,000 ;; Stock issued
+- green 150000 __$150,000__ ;; Comprehensive income
+stack max=450000 Where it went
+- dark 120000 $120,000 ;; Treasury stock
+- dark 80000 $80,000 ;; Dividends
+- gray 250000 $250,000 ;; Increase in equity
+```
 
 </MultipleChoice>
 
@@ -416,6 +500,20 @@ Cub Entertainment, a for-profit company, had unrealized gains on available-for-s
 
 GAAP allows OCI to be presented in a single continuous statement of comprehensive income, or in two separate but consecutive statements: an income statement followed immediately by a statement of comprehensive income. Either way, OCI must appear in a statement of comprehensive income, below net income, and the tax effect of each component is shown on the face of the statement or in the notes.
 
+```drawing
+id: FIG-FAR-00686
+# Two ways to show OCI, both of them below net income
+text: One statement: Net income; Then OCI; Comprehensive income. Two statements in a row: The first ends with net income; The second adds OCI to it.
+buckets
+- One statement
+  - Net income
+  - Then OCI
+  - Comprehensive income
+- Two statements in a row
+  - The first ends with net income
+  - The second adds OCI to it
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00075">
@@ -450,6 +548,19 @@ Polar's income tax rate of 25% applies to all three items. What amount should Po
 
 Comprehensive income is \$250,000 + \$12,000 = \$262,000. The tax effect of each component must still be shown on the face of the statement or disclosed in the notes.
 
+```drawing
+id: FIG-FAR-00687
+# The tax is 25% of what the losses leave
+text: Bars to compare. The $30,000 gain: $10,000 (translation loss), $4,000 (pension loss) and $16,000 (OCI before tax). OCI before tax: $12,000 (net of tax) and $4,000 (tax).
+stack max=30000 The $30,000 gain
+- gray 10000 $10,000 ;; Translation loss
+- dark 4000 $4,000 ;; Pension loss
+- green 16000 $16,000 ;; OCI before tax
+stack max=30000 OCI before tax
+- green 12000 $12,000 ;; Net of tax
+- (hatch) 4000 __$4,000__ ;; Tax
+```
+
 </MultipleChoice>
 
 ### Noncontrolling Interest {/* #noncontrolling-interest */}
@@ -480,6 +591,18 @@ Grizzly Inc. owns 70% of Panda Industries. Its Year 2 consolidated net income of
   > This applies 30% to consolidated comprehensive income of \$950,000. The NCI shares only in Panda's results, not in income that Grizzly earns itself.
 
 Comprehensive income attributable to the NCI is 30% × (\$200,000 + \$30,000) = \$69,000. Consolidated comprehensive income is \$900,000 + \$50,000 = \$950,000, so \$881,000 is attributable to Grizzly. Grizzly's dividends are distributions to its own shareholders and do not affect comprehensive income.
+
+```drawing
+id: FIG-FAR-00688
+# The others own 30% of Panda, and nothing of Grizzly
+text: Bars to compare. Consolidated comprehensive income: $950,000: $720,000 (Grizzly alone) and $230,000 (Panda). Panda's $230,000, split: $161,000 (Grizzly's 70%) and $69,000 (noncontrolling interest: 30%).
+stack max=950000 Consolidated comprehensive income: $950,000
+- gray 720000 $720,000 ;; Grizzly alone
+- dark 230000 $230,000 ;; Panda
+stack max=230000 Panda's $230,000, split
+- gray 161000 $161,000 ;; Grizzly's 70%
+- green 69000 $69,000 ;; Noncontrolling interest: 30%
+```
 
 </MultipleChoice>
 
@@ -569,6 +692,17 @@ At December 31, Year 1, Grizzly Inc.'s only available-for-sale (AFS) debt securi
 | **Other comprehensive income** | **\$10,000** |
 
 Net income includes the \$13,000 realized gain, so comprehensive income from the two securities is \$23,000 for Year 2: exactly the \$3,000 and \$20,000 increases in value that arose during the year. The \$10,000 gain that arose in Year 1 was in Year 1's comprehensive income and is not counted again.
+
+```drawing
+id: FIG-FAR-00689
+# OCI gives back what net income takes over
+text: A table. Old security, until the sale, OCI: $3,000. Gain on the sale, Net income: $13,000; OCI: (13,000). New security, OCI: 20,000. Year 2, Net income: $13,000; OCI: $10,000.
+table | Net income | OCI
+- Old security, until the sale | | $3,000
+- Gain on the sale | $13,000 | (13,000)
+- New security | | 20,000
+- (total) Year 2 | $13,000 | $10,000
+```
 
 </MultipleChoice>
 
@@ -709,6 +843,21 @@ On March 1, Year 1, Polar Co. bought available-for-sale bonds at par for \$360,0
 
 The \$30,000 is the gain that Polar put in OCI in Year 1, so accumulated other comprehensive income for the bonds returns to zero. Net income includes the \$16,000 realized gain, and comprehensive income from the change in the bonds' value is \$16,000 - \$30,000 = (\$14,000), the value lost in Year 2.
 
+```drawing
+id: FIG-FAR-00690
+# Year 2 takes back the whole gain of Year 1
+text: A table. Net income, Year 1: $0; Year 2: $16,000; Both years: $16,000. OCI, Year 1: 30,000; Year 2: (30,000); Both years: 0. Comprehensive income, Year 1: $30,000; Year 2: ($14,000); Both years: $16,000.
+table From the bonds' value | Year 1 | Year 2 | Both years
+- Net income | $0 | $16,000 | $16,000
+- OCI | 30,000 | __(30,000)__ | 0
+- (total) Comprehensive income | $30,000 | ($14,000) | $16,000
+[phone]
+table | Year 1 | Year 2
+- Net income | $0 | $16,000
+- OCI | 30,000 | __(30,000)__
+- (total) Together | $30,000 | ($14,000)
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01553">
@@ -725,6 +874,17 @@ Grizzly Inc. bought available-for-sale bonds at par for \$600,000 in Year 1. The
   > This treats the extra \$10,000 as still unrealized. Once the bonds are sold, the whole gain over amortized cost is in net income.
 
 At \$625,000, the realized gain is \$25,000, and OCI is a \$15,000 holding loss and a \$25,000 reclassification adjustment, (\$40,000) in all. At \$635,000, the gain is \$35,000, and OCI is a \$5,000 holding loss and a \$35,000 reclassification adjustment, which is again (\$40,000). At any price, the sale takes out of accumulated other comprehensive income exactly the \$40,000 that was there at the start of the year.
+
+```drawing
+id: FIG-FAR-00691
+# A better price moves net income, and OCI stays put
+text: A table. Net income: the gain, $625,000: $25,000; $635,000: $35,000. OCI: loss before the sale, $625,000: (15,000); $635,000: (5,000). OCI: gain moved out, $625,000: (25,000); $635,000: (35,000). All of OCI, $625,000: ($40,000); $635,000: ($40,000).
+table Sold for | $625,000 | $635,000
+- Net income: the gain | __$25,000__ | __$35,000__
+- OCI: loss before the sale | (15,000) | (5,000)
+- OCI: gain moved out | (25,000) | (35,000)
+- (total) All of OCI | ($40,000) | ($40,000)
+```
 
 </MultipleChoice>
 
@@ -769,6 +929,16 @@ At December 31, Year 1, Panda Industries carried available-for-sale bonds, bough
   > This reclassifies the whole \$40,000 loss. Only the loss on the bonds sold has been realized, so the rest stays in AOCI.
 
 The bonds sold cost \$125,000 (1/4 × \$500,000) and brought \$115,000, so net income has a \$10,000 loss. The same loss was in Year 1 OCI, so a reclassification adjustment adds \$10,000 to Year 2 OCI. The bonds kept went from \$345,000 (3/4 × \$460,000) to \$351,000, a \$6,000 holding gain: \$10,000 + \$6,000 = \$16,000. Accumulated other comprehensive income goes from a \$40,000 loss to a \$24,000 loss, the amount by which the remaining bonds' \$375,000 cost exceeds their fair value.
+
+```drawing
+id: FIG-FAR-00692
+# The loss in AOCI shrinks by $16,000
+text: A bar. The $40,000 loss at the start of Year 2: $10,000 (went with the bonds sold), $6,000 (recovered) and $24,000 (still there at year-end).
+stack max=40000 The $40,000 loss at the start of Year 2
+- green 10000 $10,000 ;; Went with the bonds sold
+- green 6000 $6,000 ;; Recovered
+- gray 24000 $24,000 ;; Still there at year-end
+```
 
 </MultipleChoice>
 
@@ -837,6 +1007,17 @@ At January 1, Year 2, Bear Co.'s accumulated other comprehensive income included
 
 The \$90,000 beginning balance is not part of Year 2 OCI. After Year 2, the pension amounts in AOCI are a \$55,000 debit: \$75,000 of unamortized prior service cost less the \$20,000 actuarial gain.
 
+```drawing
+id: FIG-FAR-00693
+# Year 2's OCI is only what changed in Year 2
+text: A bar. Other comprehensive income: $40,000: $15,000 (cost amortized), $20,000 (actuarial gain) and $5,000 (AFS gain). The $90,000 at January 1 went through OCI in earlier years.
+stack max=40000 Other comprehensive income: $40,000
+- gray 15000 $15,000 ;; Cost amortized
+- green 20000 $20,000 ;; Actuarial gain
+- dark 5000 $5,000 ;; AFS gain
+small The $90,000 at January 1 went through OCI in earlier years.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00079">
@@ -853,6 +1034,16 @@ In Year 2, Polar Co. amortized \$18,000 of prior service cost from accumulated o
   > This records only the OCI side. Amortization moves the cost into pension expense, which reduces net income by the same amount that OCI rises.
 
 Pension expense rises by \$18,000, so net income falls by \$18,000. The reclassification adjustment adds \$18,000 to OCI, so comprehensive income, net income plus OCI, is unchanged. The prior service cost was part of comprehensive income in the year of the plan amendment, and counting it again would count it twice.
+
+```drawing
+id: FIG-FAR-00694
+# The cost counts only once, in the year it arose
+text: A table. Net income, Plan amended: $0; Year 2: ($18,000). OCI, Plan amended: (18,000); Year 2: 18,000. Comprehensive income, Plan amended: ($18,000); Year 2: $0.
+table This $18,000 | Plan amended | Year 2
+- Net income | $0 | ($18,000)
+- OCI | (18,000) | 18,000
+- (total) Comprehensive income | ($18,000) | __$0__
+```
 
 </MultipleChoice>
 
@@ -909,6 +1100,23 @@ Dr. Cash[a]                                    275,000
 
 The gain is \$35,000 - \$5,000 = \$30,000. Kodiak continues the equity method on the remaining \$720,000, and a \$15,000 loss stays in accumulated other comprehensive income.
 
+```drawing
+id: FIG-FAR-00695
+# The sale also brings a quarter of the OCI loss into income
+text: A running total: Cash, $275,000; a quarter of the investment, minus $240,000; a quarter of the OCI loss, minus $5,000; gain, $30,000.
+bridge h=360 $
+- (start) Cash | 275000
+- A quarter of // the investment | -240000
+- A quarter of // the OCI loss | -5000
+- (total) Gain | 30000
+[phone]
+table | Amount
+- Cash | $275,000
+- A quarter of the investment | (240,000)
+- A quarter of the OCI loss | (5,000)
+- (total) Gain | $30,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01556">
@@ -925,6 +1133,15 @@ Bear Co. uses the equity method for its 30% interest in Panda Industries, and it
   > When the equity method stops, the investor's remaining share of the investee's OCI is offset against the carrying amount of the shares it keeps.
 
 When an investor loses significant influence, its share of the investee's OCI is split. The part that goes with the shares sold is reclassified to net income as part of the gain or loss on the sale. The part that goes with the shares kept is offset against their carrying amount, so the unrealized gains here reduce it. Those shares are then measured as equity securities, at fair value through net income if their fair value is readily determinable.
+
+```drawing
+id: FIG-FAR-00696
+# The gains in AOCI split with the shares
+text: A bar. Bear's share of Panda's unrealized gains: With the shares sold (into net income, in the gain or loss) and With the shares kept (off their carrying amount).
+stack max=3 Bear's share of Panda's unrealized gains
+- gray 2 With the shares sold ;; Into net income, in the gain or loss
+- green 1 With the shares kept ;; __Off their carrying amount__
+```
 
 </MultipleChoice>
 
@@ -980,6 +1197,25 @@ Panda's income tax rate is 25%, and it applies to both the available-for-sale ga
 
 OCI is (\$40,000 - \$12,000) × 75% = \$21,000, so comprehensive income is \$300,000 + \$21,000 = \$321,000. The \$15,000 gain on equity securities is already in net income and is not added again, and neither the dividends nor the error correction is part of comprehensive income.
 
+```drawing
+id: FIG-FAR-00697
+# What OCI adds to net income, after tax at 25%
+text: A running total: Net income, $300,000; AFS gain, net of tax, plus $30,000; translation loss, net, minus $9,000; comprehensive income, $321,000. Net income already has the gain on equity securities.
+bridge h=360 min=250000 $
+- (start) Net income | 300000
+- AFS gain, // net of tax | +30000
+- Translation // loss, net | -9000
+- (total) Comprehensive // income | 321000
+small The columns start at $250,000. Net income already has the gain on equity securities.
+[phone]
+table | Amount
+- Net income | $300,000
+- AFS gain, net of tax | 30,000
+- Translation loss, net | (9,000)
+- (total) Comprehensive income | $321,000
+small Net income already has the gain on equity securities.
+```
+
 </MultipleChoice>
 
 ## Review Questions {/* #review-questions */}
@@ -1001,6 +1237,15 @@ Kodiak Corp. elected the fair value option for an investment in bonds issued by 
 
 Under the fair value option, changes in fair value go to net income, with one exception: for a financial liability, the part of the change caused by a change in the entity's own instrument-specific credit risk is reported in OCI. The exception keeps a company from reporting a gain in net income because its own credit standing has worsened. It does not apply to assets, so every change in the bonds' fair value goes to net income.
 
+```drawing
+id: FIG-FAR-00698
+# One of the four changes goes to OCI
+text: A table. Polar's bonds, an asset, Market rates: Net income; Credit risk: Net income. Kodiak's own notes, Market rates: Net income; Credit risk: OCI.
+table Value moved by | Market rates | Credit risk
+- Polar's bonds, an asset | Net income | Net income
+- Kodiak's own notes | Net income | __OCI__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00082">
@@ -1018,6 +1263,16 @@ In Year 2, Panda Industries bought 5% available-for-sale debt securities at par 
 
 The decline in fair value is \$500,000 - \$470,000 = \$30,000. The \$10,000 credit loss goes to net income through an allowance, and the remaining \$20,000 goes to OCI. Its tax effect, \$20,000 × 25% = \$5,000, is also recorded in OCI, so OCI and AOCI for the securities are a \$15,000 loss. Because Panda bought the securities in Year 2, AOCI equals the Year 2 OCI. The interest is part of net income.
 
+```drawing
+id: FIG-FAR-00699
+# The $30,000 decline goes three ways
+text: A bar. From $500,000 down to $470,000: $10,000 (credit loss: net income), $15,000 (AOCI, net of tax) and $5,000 (tax at 25%).
+stack max=30000 From $500,000 down to $470,000
+- gray 10000 $10,000 ;; Credit loss: net income
+- green 15000 $15,000 ;; AOCI, net of tax
+- (hatch) 5000 $5,000 ;; Tax at 25%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00083">
@@ -1034,6 +1289,23 @@ At January 1, Year 2, Bear Co. had retained earnings of \$500,000 and accumulate
   > This leaves out the dividends. Dividends are distributions to owners, so they reduce retained earnings even though they are not part of comprehensive income.
 
 Retained earnings are \$500,000 + \$120,000 - \$40,000 = \$580,000, and AOCI is \$30,000 - \$10,000 = \$20,000. The stock issued for \$100,000 increases common stock and additional paid-in capital, not either of these balances. Bear's comprehensive income for Year 2 is \$120,000 - \$10,000 = \$110,000.
+
+```drawing
+id: FIG-FAR-00700
+# Each kind of income adds up in its own account
+text: A T account of Retained earnings: debit side, Dividends, $40,000; credit side, January 1, $500,000; credit side, Net income, $120,000; credit side, Year-end, $580,000. A T account of AOCI: debit side, OCI, a loss, $10,000; credit side, January 1, $30,000; credit side, Year-end, $20,000.
+[left 50]
+tacct Retained earnings
+- left Dividends | 40,000
+- right January 1 | 500,000
+- right Net income | 120,000
+- right (total) Year-end | 580,000
+[right]
+tacct AOCI
+- left OCI, a loss | 10,000
+- right January 1 | 30,000
+- right (total) Year-end | 20,000
+```
 
 </MultipleChoice>
 
@@ -1068,5 +1340,15 @@ Polar Co. presents each component of other comprehensive income net of tax, at 2
   > This is the adjustment before tax. Polar presents OCI components net of tax, so the adjustment is shown net of its \$5,000 tax effect.
 
 The sale produces a realized gain of \$120,000 - \$100,000 = \$20,000 in net income. The same gain was in OCI in Year 1, so a reclassification adjustment removes it: \$20,000 × (1 - 25%) = \$15,000, a reduction of Year 2 OCI. AOCI for the securities returns to zero, and comprehensive income is not affected by the sale.
+
+```drawing
+id: FIG-FAR-00701
+# What went into OCI net of tax comes out net of tax
+text: A table. Net income, Year 1: $0; Year 2: $15,000. OCI, Year 1: 15,000; Year 2: (15,000). Comprehensive income, Year 1: $15,000; Year 2: $0.
+table After tax at 25% | Year 1 | Year 2
+- Net income | $0 | $15,000
+- OCI | 15,000 | __(15,000)__
+- (total) Comprehensive income | $15,000 | $0
+```
 
 </MultipleChoice>

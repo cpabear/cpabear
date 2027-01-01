@@ -50,6 +50,18 @@ In 2026, Ava works for two unrelated employers. Bear Co. pays her wages of \$120
 
 Social Security tax applies to an employee's wages up to the wage base, but each unrelated employer must withhold on the wages it pays as though it were the only employer. Ava's employers withheld 6.2% of \$120,000 (\$7,440) and 6.2% of \$90,000 (\$5,580), or \$13,020 in all. The tax on one wage base is 6.2% × \$184,500 = \$11,439, so she claims the \$1,581 difference as a credit. Separately, if she files as a single taxpayer, her combined wages exceed the \$200,000 threshold, so she owes 0.9% additional Medicare tax on \$10,000 with her return, which neither employer withheld.
 
+```drawing
+id: FIG-REG-00572
+# Two employers went past one wage base
+text: Bars to compare. Taxed by the two employers: $210,000: $120,000 (Bear withholds $7,440) and $90,000 (Polar withholds $5,580). What Ava owes the tax on: $184,500 ($11,439 of tax) and $25,500 ($1,581 back).
+stack max=210000 Taxed by the two employers: $210,000
+- gray 120000 $120,000 ;; Bear withholds $7,440
+- dark 90000 $90,000 ;; Polar withholds $5,580
+stack max=210000 What Ava owes the tax on
+- green 184500 $184,500 ;; $11,439 of tax
+- (hatch) 25500 $25,500 ;; __$1,581__ back
+```
+
 </MultipleChoice>
 
 #### Wages and Benefits Subject to FICA {/* #wages-and-benefits-subject-to-fica */}
@@ -81,6 +93,24 @@ In 2026, Bear Co. pays Ava a salary of \$104,000. Ava elects to defer \$20,000 o
   > This adds Bear's \$6,000 matching contribution. An employer's contributions to a qualified retirement plan are not wages for FICA.
 
 Ava's FICA wages start with her \$104,000 salary. Her \$20,000 of elective deferrals stay in, because 401(k) deferrals are excluded from income tax withholding but not from FICA. Her \$4,000 of cafeteria plan salary reductions for health coverage come out, and Bear's \$6,000 match never enters, because employer contributions to a qualified plan are not wages. Her FICA wages are \$100,000, well below the wage base, so Bear withholds 6.2% + 1.45% = 7.65% of \$100,000, or \$7,650.
+
+```drawing
+id: FIG-REG-00573
+# Her deferral stays in, and the match never enters
+text: A table. Salary, with the $20,000 she defers, Amount: $104,000; FICA wages: $104,000. Health premiums out of it, Amount: 4,000; FICA wages: (4,000). Bear's match, Amount: 6,000; FICA wages: 0. Taxed at 7.65%, FICA wages: $100,000.
+table What Ava gets | Amount | FICA wages
+- Salary, with the $20,000 she defers | $104,000 | $104,000
+- Health premiums out of it | 4,000 | (4,000)
+- Bear's match | 6,000 | 0
+- (total) Taxed at 7.65% | | __$100,000__
+[phone]
+table Ava's pay | Amount | FICA
+- Salary | $104,000 | $104,000
+- Premiums | 4,000 | (4,000)
+- Match | 6,000 | 0
+- (total) Taxed | | __$100,000__
+small The salary includes the $20,000 that she defers.
+```
 
 </MultipleChoice>
 
@@ -130,6 +160,18 @@ In 2026, Bear Co. pays one of its employees wages of \$210,000. The Social Secur
   > This applies the 6.2% Social Security rate to all \$210,000 of wages. Social Security tax stops at the wage base; only Medicare applies to every dollar.
 
 The employer's share of FICA matches the employee's regular FICA: Social Security of 6.2% on wages up to the \$184,500 wage base, or \$11,439, and Medicare of 1.45% on all wages, or \$3,045. The 0.9% additional Medicare tax is the employee's alone. FUTA is 6.0% of the first \$7,000 of wages, less the 5.4% credit for state unemployment tax, or 0.6% × \$7,000 = \$42. Bear's total is \$11,439 + \$3,045 + \$42 = \$14,526.
+
+```drawing
+id: FIG-REG-00574
+# How much of the $210,000 each tax reaches
+text: Bars to compare. Social Security, 6.2%: $11,439: The first $184,500. Medicare, 1.45%: $3,045: All $210,000. FUTA, 0.6%: $42: The first $7,000.
+stack max=210000 Social Security, 6.2%: $11,439
+- green 184500 The first $184,500
+stack max=210000 Medicare, 1.45%: $3,045
+- green 210000 All $210,000
+stack max=210000 FUTA, 0.6%: $42
+- green 7000 The first $7,000
+```
 
 </MultipleChoice>
 
@@ -191,6 +233,25 @@ In 2026, Ava runs a consulting business as a sole proprietor, and its net profit
 
 A self-employed person pays both halves of Social Security and Medicare as self-employment tax of 15.3% on 92.35% of net self-employment earnings. Ava's tax base is \$80,000 × 92.35% = \$73,880, and her tax is \$73,880 × 15.3% = \$11,304. She deducts half, \$5,652, in computing AGI. Her interest income is not self-employment income and does not enter the computation, and her earnings are well below the Social Security wage base.
 
+```drawing
+id: FIG-REG-00575
+# Ava deducts half of the tax, not all of it
+text: Bars to compare. The profit: $80,000: $73,880 (92.35%, taxed at 15.3%) and $6,120. The self-employment tax: $11,304: $5,652 (Ava deducts this half) and $5,652.
+stack max=80000 The profit: $80,000
+- gray 73880 $73,880 ;; 92.35%, taxed at 15.3%
+- (hatch) 6120 $6,120
+stack max=11304 The self-employment tax: $11,304
+- green 5652 __$5,652__ ;; Ava deducts this half
+- gray 5652 $5,652
+[phone]
+stack max=80000 The profit: $80,000
+- gray 73880 $73,880 ;; 92.35%, taxed at 15.3%
+- (hatch) 6120 $6,120 ;; Not taxed
+stack max=11304 The self-employment tax: $11,304
+- green 5652 __$5,652__ ;; Ava deducts this half
+- gray 5652 $5,652 ;; Not deducted
+```
+
 </MultipleChoice>
 
 ### The Trust Fund Recovery Penalty {/* #the-trust-fund-recovery-penalty */}
@@ -234,6 +295,19 @@ Kodiak's CFO, who signed all of its checks, knew the taxes were unpaid and chose
   > This adds Kodiak's matching share of FICA. The employer's own payroll taxes are not withheld from anyone, so they are not trust fund taxes.
 
 The trust fund recovery penalty equals 100% of the unpaid taxes an employer withheld from its employees: income tax withholding and the employees' share of Social Security and Medicare tax. The CFO is a responsible person, with authority over Kodiak's payments, and acted willfully by paying other creditors while knowing the taxes were unpaid. The penalty is \$40,000 + \$15,300 = \$55,300. Kodiak's matching FICA and its FUTA tax remain debts of the corporation only.
+
+```drawing
+id: FIG-REG-00576
+# What came out of paychecks, and what did not
+text: The CFO may owe $55,300: $40,000: Income tax withheld; $15,300: FICA withheld. Only Kodiak owes $16,140: $15,300: Its own share of FICA; $840: FUTA.
+buckets
+- __The CFO may owe $55,300__
+  - $40,000 ;; Income tax withheld
+  - $15,300 ;; FICA withheld
+- Only Kodiak owes $16,140
+  - $15,300 ;; Its own share of FICA
+  - $840 ;; FUTA
+```
 
 </MultipleChoice>
 
@@ -279,6 +353,18 @@ Panda Industries reported \$72,000 of withheld income tax and FICA for the perio
 
 An employer's deposit schedule for 2026 depends on the taxes it reported for its lookback period, July 1, 2024, through June 30, 2025. Panda reported \$72,000, more than \$50,000, so it is a semiweekly depositor for all of 2026, whatever its total for calendar year 2025. A semiweekly depositor must deposit taxes on wages paid on a Wednesday, Thursday, or Friday by the following Wednesday. Panda paid wages on Friday, March 13, so its \$6,000 deposit is due Wednesday, March 18. The \$100,000 next-day rule does not apply to a \$6,000 liability.
 
+```drawing
+id: FIG-REG-00577
+# Friday's taxes are due the next Wednesday
+text: A timeline. Friday, March 13: Panda pays wages. Monday, March 16: For $100,000 or more. Wednesday, March 18: Semiweekly depositors. April 15: Monthly depositors. Panda reported $72,000 in the lookback period, over $50,000, so it is semiweekly.
+timeline 0..10
+- 1 w=340 Friday, March 13 ;; Panda pays wages
+- 3.7 w=360 Monday, March 16 ;; For $100,000 or more
+- 6.4 w=380 __Wednesday, March 18__ ;; Semiweekly depositors
+- 9 w=300 April 15 ;; Monthly depositors
+small Panda reported $72,000 in the lookback period, over $50,000, so it is semiweekly.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00177">
@@ -295,6 +381,18 @@ Grizzly Inc. is a monthly schedule depositor for 2026. On Tuesday, May 12, 2026,
   > This applies the semiweekly deadline for wages paid on a Tuesday. The \$100,000 rule overrides both schedules and requires deposit by the next business day.
 
 An employer that accumulates \$100,000 or more of withheld income tax and FICA on any day must deposit it by the next business day, whatever its usual schedule. Grizzly's \$110,000 liability arose on Tuesday, May 12, so it must deposit by Wednesday, May 13. A monthly depositor that triggers this rule becomes a semiweekly depositor the next day and stays one for the rest of the calendar year and for the following year, so Grizzly follows the semiweekly schedule for the rest of 2026 and all of 2027.
+
+```drawing
+id: FIG-REG-00578
+# One payday changes the schedule through 2027
+text: A timeline. May 12: $110,000, due the next day. A period: Monthly. A period: Semiweekly.
+timeline 0..24 pad=0
+- year gray 0..12 2026
+- year gray 12..24 2027
+- 4.4 w=420 May 12 ;; $110,000, due the next day
+- span gray 0..4.4 Monthly
+- span green 4.4..24 Semiweekly
+```
 
 </MultipleChoice>
 
@@ -328,6 +426,21 @@ In 2026, Polar Co. pays a freelance graphic designer \$9,000 for a new logo and 
   > Form W-2 reports an employee's wages and the taxes withheld from them. Payments to a contractor go on Form 1099-NEC.
 
 Worker classification decides a business's employment tax duties. For an employee, it withholds income tax and FICA, pays its own share of FICA and FUTA, and issues a Form W-2. For an independent contractor, it does none of these; it reports the payments on Form 1099-NEC once they reach the threshold (\$2,000 for payments made after 2025). The designer controls how, when, and where she works, so Polar's only duty is to file a Form 1099-NEC, and she pays self-employment tax on what she earns.
+
+```drawing
+id: FIG-REG-00579
+# For a contractor, one form and nothing else
+text: A table. Withhold income tax and FICA, For an employee: Yes; For the designer: No. Pay its own FICA and FUTA, For an employee: Yes; For the designer: No. Send a form, For an employee: W-2; For the designer: 1099-NEC.
+table Polar must | For an employee | For the designer
+- Withhold income tax and FICA | Yes | No
+- Pay its own FICA and FUTA | Yes | No
+- Send a form | W-2 | __1099-NEC__
+[phone]
+table | Employee | Designer
+- Withhold tax | Yes | No
+- Pay its share | Yes | No
+- The form | W-2 | __1099-NEC__
+```
 
 </MultipleChoice>
 
@@ -376,6 +489,20 @@ Polar Co. engages a web designer to redesign its online store. Which of the foll
 
 For employment taxes, the IRS asks whether the business has the right to control what work is done and how it is done. Evidence falls into behavioral control, financial control, and the relationship of the parties. Setting a worker's hours and training her in the company's methods is strong evidence of behavioral control and points to an employee. Her own equipment and a flat fee per project point the other way, and the contract's label does not control.
 
+```drawing
+id: FIG-REG-00580
+# Who decides how she works?
+text: Points to an employee: Polar sets her hours and trains her. Points to a contractor: Her own computer and software; A flat fee for each project. Decides nothing: What the contract calls her.
+buckets
+- __Points to an employee__
+  - Polar sets her hours // and trains her
+- Points to a contractor
+  - Her own computer // and software
+  - A flat fee for each project
+- Decides nothing
+  - What the contract calls her
+```
+
 </MultipleChoice>
 
 ### Statutory Employees and Statutory Nonemployees {/* #statutory-employees-and-statutory-nonemployees */}
@@ -417,6 +544,17 @@ In 2026, Kodiak Realty pays Ben, a licensed real estate agent, \$90,000 of commi
 
 Licensed real estate agents and direct sellers are statutory nonemployees when substantially all of their pay is tied to sales or output rather than hours and a written contract provides that they will not be treated as employees for federal tax purposes. Ben meets every condition, so he is treated as self-employed even though Kodiak's training and set hours would point toward an employee under the control test. Kodiak withholds no income tax or FICA and owes no FICA or FUTA of its own; Ben pays self-employment tax on his commissions.
 
+```drawing
+id: FIG-REG-00581
+# Three conditions, whatever the control test says
+text: Questions in order. Is Ben a licensed real estate agent? If no: The control test decides. Is his pay tied to his sales? If no: The control test decides. Does the contract say he is no employee? If no: The control test decides. At the end: Self-employed by law.
+fork
+- Is Ben a licensed real estate agent? | No > The control test decides
+- Is his pay tied to his sales? | No > The control test decides
+- Does the contract say he is no employee? | No > The control test decides
+- (end) Self-employed by law
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00181">
@@ -433,6 +571,20 @@ In 2026, Cara earns \$50,000 as a full-time commission driver delivering bread f
   > The control test would make Cara a contractor, but the statute treats a commission driver distributing bakery products as an employee for FICA.
 
 Certain workers are statutory employees for FICA even if they would be independent contractors under the common law, including agent or commission drivers who distribute food or beverages other than milk. Cara drives full time distributing bread, does the work personally, and has no substantial investment other than her van, which is transportation. Polar withholds and matches Social Security and Medicare tax on her \$50,000 but withholds no income tax. Cara receives a Form W-2 with the statutory employee box checked and deducts her expenses on Schedule C.
+
+```drawing
+id: FIG-REG-00582
+# Cara stands between an employee and a contractor
+text: A table. FICA withheld?, Contractor: No; Cara: Yes; Employee: Yes. Income tax withheld?, Contractor: No; Cara: No; Employee: Yes. Form, Contractor: 1099-NEC; Cara: W-2; Employee: W-2.
+table | Contractor | Cara | Employee
+- FICA withheld? | No | __Yes__ | Yes
+- Income tax withheld? | No | __No__ | Yes
+- Form | 1099-NEC | W-2 | W-2
+[phone]
+table | Contractor | Cara | Employee
+- FICA | No | __Yes__ | Yes
+- Income tax | No | __No__ | Yes
+```
 
 </MultipleChoice>
 
@@ -497,6 +649,16 @@ Throughout 2026, Bear Co., an applicable large employer, offers its 100 full-tim
 
 An applicable large employer that offers minimum essential coverage to at least 95% of its full-time employees cannot owe the no-coverage penalty (Penalty A). If the coverage is unaffordable or lacks minimum value, the employer owes the unaffordable-or-inadequate coverage penalty (Penalty B) for each full-time employee who buys exchange coverage and receives a premium tax credit, but never more than the no-coverage penalty. Bear owes 5 × \$5,010 = \$25,050, well below the \$233,800 cap. The 10 employees with unaffordable offers who did not receive a credit trigger nothing.
 
+```drawing
+id: FIG-REG-00583
+# Bear pays for five employees, far below the cap
+text: Bars to compare. 5 with a credit × $5,010: $25,050. The cap: 70 employees × $3,340: $233,800.
+stack max=233800 5 with a credit × $5,010
+- green 25050 __$25,050__
+stack max=233800 The cap: 70 employees × $3,340
+- (hatch) 233800 $233,800
+```
+
 </MultipleChoice>
 
 ### Counting Full-Time Equivalents {/* #counting-full-time-equivalents */}
@@ -538,6 +700,17 @@ In every month of 2025, Panda Industries had 44 full-time employees and 20 part-
 
 ALE status for 2026 depends on Panda's workforce in 2025. Each month, Panda had 44 full-time employees, and its part-time employees worked 20 × 60 = 1,200 hours, which divided by 120 is 10 full-time equivalents, for a total of 54. Because 54 is at least 50, Panda is an applicable large employer for all of 2026, even though it now has only 40 employees, and it risks an employer shared responsibility payment if it does not offer them affordable coverage.
 
+```drawing
+id: FIG-REG-00584
+# The 2025 count decides for all of 2026
+text: Bars to compare. Each month of 2025: 54: 44 (full-time employees) and 10 (1,200 hours ÷ 120). All of 2026: 40: 40 (counts for 2027, not for 2026).
+stack max=54 Each month of 2025: 54
+- gray 44 44 ;; Full-time employees
+- green 10 10 ;; 1,200 hours ÷ 120
+stack max=54 All of 2026: 40
+- (hatch) 40 40 ;; Counts for 2027, not for 2026
+```
+
 </MultipleChoice>
 
 ### The Premium Tax Credit {/* #the-premium-tax-credit */}
@@ -567,6 +740,23 @@ Four individuals bought health insurance for all of 2026. None of them was eligi
 
 The premium tax credit is a refundable credit that helps individuals and families with household income of at least 100% of the federal poverty line pay for coverage bought on an exchange. For 2026, income is again generally limited to 400% of the poverty line. A person offered affordable employer coverage that provides minimum value is not eligible. Only Eve meets every condition: exchange coverage, income of 250% of the poverty line, and no employer offer.
 
+```drawing
+id: FIG-REG-00585
+# The other three each miss one condition
+text: A table. Ben, What stands in the way: An affordable plan at work; A credit?: No. Cy, What stands in the way: Income of 90%, under 100%; A credit?: No. Dee, What stands in the way: Coverage from outside an exchange; A credit?: No. Eve, What stands in the way: Nothing; A credit?: Yes.
+table Who | What stands in the way | A credit?
+- Ben | An affordable plan at work | No
+- Cy | Income of 90%, under 100% | No
+- Dee | Coverage from outside an exchange | No
+- Eve | __Nothing__ | Yes
+[phone]
+table Who | In the way | Credit?
+- Ben | A plan at work | No
+- Cy | Income too low | No
+- Dee | No exchange | No
+- Eve | __Nothing__ | Yes
+```
+
 </MultipleChoice>
 
 ### The Small Business Health Care Credit {/* #the-small-business-health-care-credit */}
@@ -587,6 +777,17 @@ Bruin Community Foundation, a tax-exempt organization, has 8 full-time equivalen
   > This applies the 50% rate for taxable employers to the total premiums. Both the rate and the base are wrong for Bruin.
 
 A small employer with fewer than 25 full-time equivalent employees and low average wages that pays at least half of its employees' premiums for SHOP coverage can claim a credit of up to 50% of its own premium contributions, or 35% for a tax-exempt employer. Bruin has 8 full-time equivalents and pays 60% of the premiums, so it qualifies. Its credit is 35% × \$48,000 = \$16,800. Because 2026 is its first year, it can claim the credit again for 2027.
+
+```drawing
+id: FIG-REG-00586
+# The 35% is of Bruin's part, not of all the premiums
+text: Bars to compare. The premiums: $80,000: $48,000 (Bruin pays 60%) and $32,000 (the employees pay 40%). The credit: 35% of $48,000: $16,800.
+stack max=80000 The premiums: $80,000
+- green 48000 $48,000 ;; Bruin pays 60%
+- gray 32000 $32,000 ;; The employees pay 40%
+stack max=80000 The credit: 35% of $48,000
+- green 16800 __$16,800__
+```
 
 </MultipleChoice>
 
@@ -629,6 +830,15 @@ Grizzly Inc., a taxable employer, has 16 full-time equivalent employees, and its
 
 A taxable small employer's credit starts at 50% of the premiums it pays, here 50% × \$60,000 = \$30,000; the premiums its employees pay are not part of the base. Grizzly has 16 FTEs, 6 more than 10, so the credit is reduced by 6/15, or 40%, which is \$12,000. Its average wages are below the indexed amount, so there is no wage reduction. The credit is \$30,000 - \$12,000 = \$18,000.
 
+```drawing
+id: FIG-REG-00587
+# Six workers over 10 cost 40% of the credit
+text: A bar. Half of what Grizzly pays: $30,000: $18,000 (the other 9/15 is the credit) and $12,000 (6/15 is lost).
+stack max=30000 Half of what Grizzly pays: $30,000
+- green 18000 __$18,000__ ;; The other 9/15 is the credit
+- (hatch) 12000 $12,000 ;; 6/15 is lost
+```
+
 </MultipleChoice>
 
 ---
@@ -664,6 +874,23 @@ Panda Industries, a U.S. company, is trying to sell its water treatment equipmen
 
 The FCPA bars corruptly paying, offering, or promising anything of value to a foreign official, a foreign political party, or a candidate for foreign office to obtain or keep business. It is a defense that a payment was lawful under the foreign country's written laws, or that it was a reasonable and bona fide expenditure directly related to promoting products or performing a contract. Paying officials' reasonable travel costs to see Panda's equipment demonstrated fits the second defense. The customary gift is not allowed by written law, the permit payment buys a discretionary decision, and the contribution seeks future contracts, so each is prohibited.
 
+```drawing
+id: FIG-REG-00588
+# Panda may show its product, not buy a decision
+text: A table. A gift to a deputy minister, What decides it: Written laws do not allow it; Permitted?: No. $300 to a licensing official, What decides it: The official may say no; Permitted?: No. A campaign contribution, What decides it: It is for future contracts; Permitted?: No. Airfare and lodging, What decides it: To see the equipment; Permitted?: Yes.
+table The payment | What decides it | Permitted?
+- A gift to a deputy minister | Written laws do not allow it | No
+- $300 to a licensing official | The official may say no | No
+- A campaign contribution | It is for future contracts | No
+- Airfare and lodging | __To see the equipment__ | Yes
+[phone]
+table Payment | For | OK?
+- A gift | Not lawful there | No
+- $300 | A permit decision | No
+- Campaign | Future contracts | No
+- Travel | __A demonstration__ | Yes
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00189">
@@ -680,6 +907,19 @@ Panda Industries, a U.S. company, makes the following payments in a foreign coun
   > A small payment that only speeds up a routine, nondiscretionary action the official must take anyway is a facilitating payment.
 
 The FCPA bars corruptly paying, offering, or promising anything of value to a foreign official to obtain or keep business or to win preferential treatment. The narrow exception is a facilitating payment to speed up a routine governmental action, such as processing a permit, that the official has no discretion to refuse. Reducing a duty, steering a contract through a consultant, and a vacation for the officer judging a bid all seek a favorable decision, so each is prohibited whatever its size.
+
+```drawing
+id: FIG-REG-00589
+# Paying for a decision, or only for speed
+text: Buys a decision: A lower import duty; A minister's contract; The bid judge's favor. Buys only speed: A clerk's routine step, for $40.
+buckets
+- Buys a decision
+  - A lower import duty
+  - A minister's contract
+  - The bid judge's favor
+- __Buys only speed__
+  - A clerk's routine step, // for $40
+```
 
 </MultipleChoice>
 
@@ -727,6 +967,23 @@ Panda Industries, a U.S. company, is trying to sell its water pumps abroad and i
 
 The FCPA defines a foreign official as any officer or employee of a foreign government or of a department, agency, or instrumentality of one, or of a public international organization. A business owned and controlled by a foreign government that performs a governmental function, such as a public utility, is an instrumentality, so its buyer is a foreign official whatever his or her rank. Employees of private companies, private consultants, and U.S. officials are not foreign officials, although payments to them may break other laws.
 
+```drawing
+id: FIG-REG-00590
+# What counts is who owns the employer
+text: A table. Purchasing manager, Works for: A private firm abroad; Foreign official?: No. Consultant, Works for: Panda; Foreign official?: No. Customs officer, Works for: The U.S. government; Foreign official?: No. Utility's buyer, Works for: A foreign government's utility; Foreign official?: Yes.
+table Who is paid | Works for | Foreign official?
+- Purchasing manager | A private firm abroad | No
+- Consultant | Panda | No
+- Customs officer | The U.S. government | No
+- Utility's buyer | __A foreign government's utility__ | Yes
+[phone]
+table Who | Works for | Official?
+- Manager | A private firm | No
+- Consultant | Panda | No
+- Customs | The U.S. | No
+- Buyer | __A state utility__ | Yes
+```
+
 </MultipleChoice>
 
 ### Accounting Provisions {/* #accounting-provisions */}
@@ -765,6 +1022,19 @@ Grizzly Inc. is a privately held U.S. company with no securities registered with
   > The accounting provisions do not apply to a company that is not an issuer, and the payment itself is a bribe under the anti-bribery provisions.
 
 The FCPA's anti-bribery provisions apply to U.S. companies, public or private, and to anyone acting in the United States. A payment to a foreign official to win a government contract is a bribe, not a facilitating payment, so Grizzly violated them. The accounting provisions, which require accurate books and records and internal accounting controls, apply only to issuers. Grizzly has no securities registered with the SEC, so recording the bribe as a consulting fee does not violate the FCPA, though it may break other laws.
+
+```drawing
+id: FIG-REG-00591
+# Two sets of rules, and only one reaches Grizzly
+text: A table. Anti-bribery, Whom they bind: Every U.S. company; Grizzly: Violated. Accounting, Whom they bind: Only issuers; Grizzly: Do not apply.
+table The rules | Whom they bind | Grizzly
+- Anti-bribery | Every U.S. company | __Violated__
+- Accounting | Only issuers | Do not apply
+[phone]
+table Rules | Bind | Grizzly
+- Bribery | U.S. companies | __Violated__
+- Books | Issuers only | Exempt
+```
 
 </MultipleChoice>
 
@@ -805,6 +1075,17 @@ Ben earns wages of \$260,000 from Bear Co. in 2026, his only job. He is married 
 
 Medicare tax of 1.45% applies to all wages, with no wage base, so Bear withholds 1.45% × \$260,000 = \$3,770. It must also withhold the 0.9% additional Medicare tax once an employee's wages pass \$200,000, without regard to filing status: 0.9% × \$60,000 = \$540. The total withheld is \$4,310. On the joint return, Ben's additional Medicare tax is only 0.9% × (\$260,000 - \$250,000) = \$90, so he claims the other \$450 withheld as a credit.
 
+```drawing
+id: FIG-REG-00592
+# Extra withholding starts at $200,000, married or not
+text: Bars to compare. Medicare, 1.45%: $3,770: $260,000 (all of Ben's wages). Additional Medicare, 0.9%: $540: $200,000 (none on this part) and $60,000.
+stack max=260000 Medicare, 1.45%: $3,770
+- gray 260000 $260,000 ;; All of Ben's wages
+stack max=260000 Additional Medicare, 0.9%: $540
+- (hatch) 200000 $200,000 ;; None on this part
+- green 60000 __$60,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00192">
@@ -821,6 +1102,20 @@ In 2026, Bear Co. has three employees, whom it pays wages of \$5,000, \$7,000, a
   > This uses the 6.0% gross rate. An employer that pays its state unemployment tax on time receives a credit of up to 5.4%, for a net rate of 0.6%.
 
 FUTA tax is paid only by the employer, at 6.0% of the first \$7,000 of each employee's wages, less a credit of up to 5.4% for state unemployment tax. Bear's FUTA wages are \$5,000, \$7,000, and \$7,000 (the cap), or \$19,000, and its net rate is 0.6%, so its FUTA tax is \$114. Nothing is withheld from the employees.
+
+```drawing
+id: FIG-REG-00593
+# Only $7,000 of the largest pay counts
+text: Bars to compare. First employee: $5,000. Second employee: $7,000. Third employee: $7,000 and $33,000 (over the limit). $19,000 × 0.6% = $114.
+stack max=40000 First employee
+- green 5000 $5,000
+stack max=40000 Second employee
+- green 7000 $7,000
+stack max=40000 Third employee
+- green 7000 $7,000
+- (hatch) 33000 $33,000 ;; Over the limit
+small $19,000 × 0.6% = $114
+```
 
 </MultipleChoice>
 
@@ -839,6 +1134,17 @@ In 2026, Kodiak Corp. pays \$50,000 for packaging design to Dee, an independent 
 
 Dee controls how, when, and where she works, so she is an independent contractor. Kodiak withholds nothing and owes no FICA or FUTA on her pay; it only reports the payments on Form 1099-NEC. Dee pays both halves of Social Security and Medicare herself as self-employment tax: \$50,000 × 92.35% = \$46,175, and \$46,175 × 15.3% = \$7,065, rounded. She deducts half of the unrounded tax, \$3,532, in computing AGI.
 
+```drawing
+id: FIG-REG-00594
+# Dee pays both halves, and Kodiak pays neither
+text: A table. Taxed on, Kodiak: Nothing; Dee: $46,175. Rate, Kodiak: None; Dee: 15.3%. Tax, Kodiak: $0; Dee: $7,065. $46,175 is 92.35% of Dee's $50,000.
+table | Kodiak | Dee
+- Taxed on | Nothing | $46,175
+- Rate | None | 15.3%
+- (total) Tax | $0 | __$7,065__
+small $46,175 is 92.35% of Dee's $50,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00194">
@@ -855,6 +1161,17 @@ Throughout 2026, Panda Industries, an applicable large employer, offers minimum 
   > This charges \$3,340 for all 80 full-time employees. The no-offer payment excludes the first 30.
 
 An applicable large employer that fails to offer minimum essential coverage to at least 95% of its full-time employees and their dependents owes the no-coverage penalty (Penalty A) if at least one full-time employee receives a premium tax credit. Panda offered coverage to 70 of 80, or 87.5%, and four employees received credits, so the payment applies. It is figured on all full-time employees, not just those without an offer, minus the first 30: (80 - 30) × \$3,340 = \$167,000.
+
+```drawing
+id: FIG-REG-00595
+# Panda pays for 50 employees, not for the 10 it left out
+text: Bars to compare. All 80 full-time employees: 50 ($3,340 each: $167,000) and 30 (not counted). Those with no offer: 10.
+stack max=80 All 80 full-time employees
+- green 50 50 ;; $3,340 each: __$167,000__
+- (hatch) 30 30 ;; Not counted
+stack max=80 Those with no offer
+- gray 10 10
+```
 
 </MultipleChoice>
 
@@ -873,6 +1190,23 @@ In every month of 2025, Grizzly Inc. had 42 full-time employees and 12 part-time
 
 Whether Grizzly is an applicable large employer for 2026 depends on its employees in 2025: full-time employees plus full-time equivalents, figured as the part-time employees' total monthly hours divided by 120. The part-time employees worked 12 × 60 = 720 hours a month, or 6 equivalents, so Grizzly counts 42 + 6 = 48. The contractors are not employees under the common law control test, so their hours do not count, however many they work. With fewer than 50, Grizzly is not an applicable large employer for 2026.
 
+```drawing
+id: FIG-REG-00596
+# Contractors do not count, however long they work
+text: A table. Full-time employees, Each month: 42 people; Counts as: 42. Part-time employees, Each month: 720 hours ÷ 120; Counts as: 6. Contractors, Each month: 8 people; Counts as: 0. Total, under 50, Counts as: 48.
+table Who works | Each month | Counts as
+- Full-time employees | 42 people | 42
+- Part-time employees | 720 hours ÷ 120 | 6
+- Contractors | 8 people | 0
+- (total) Total, under 50 | | __48__
+[phone]
+table Who | Monthly | Counts
+- Full-time | 42 people | 42
+- Part-time | 720 hours | 6
+- Contractors | 8 people | 0
+- (total) Under 50 | | __48__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00196">
@@ -890,6 +1224,21 @@ Bear Co., an applicable large employer, offers all its full-time employees affor
 
 The premium tax credit is not available to a person offered employer coverage that is affordable and provides minimum value, so Ben's income within the eligible range does not help him once he turns down Bear's offer. The employer shared responsibility payment, in either version, is triggered only when at least one full-time employee buys exchange coverage and receives a premium tax credit. Bear offered affordable, minimum-value coverage to everyone, and Ben receives no credit, so Bear owes nothing.
 
+```drawing
+id: FIG-REG-00597
+# No credit for Ben, so no payment from Bear
+text: A table. It takes, Ben's credit: No affordable offer at work; Bear's payment: An employee with a credit. Here, Ben's credit: He turned one down; Bear's payment: Nobody has one. Result, Ben's credit: No; Bear's payment: No.
+table | Ben's credit | Bear's payment
+- It takes | No affordable offer at work | An employee with a credit
+- Here | He turned one down | Nobody has one
+- (total) Result | No | No
+[phone]
+table | Ben's credit | Bear's bill
+- It takes | No offer | A credit
+- Here | An offer | No credit
+- (total) Result | No | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00197">
@@ -906,5 +1255,16 @@ Honey Security, a U.S. company whose stock is registered with the SEC, pays \$60
   > The payment was a permitted facilitating payment, but as an issuer, Honey must keep books that accurately reflect it, and "office supplies" does not.
 
 The anti-bribery provisions do not reach a facilitating payment that only speeds up a routine, nondiscretionary governmental action, such as processing a visa, so the \$60 payment itself was permitted. But Honey is an issuer, so it must keep books and records that accurately and fairly reflect its transactions in reasonable detail. Recording a payment to a government clerk as office supplies misstates what it was, which violates the books and records provisions however small the amount.
+
+```drawing
+id: FIG-REG-00598
+# A permitted payment, falsely recorded
+text: The payment: permitted: $60 to speed up a routine visa. The books: a violation: They call it office supplies.
+buckets
+- The payment: permitted
+  - $60 to speed up // a routine visa
+- __The books: a violation__
+  - They call it // office supplies
+```
 
 </MultipleChoice>

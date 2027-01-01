@@ -53,6 +53,23 @@ Kim owns all of the stock of Cub Inc., an S corporation. A reviewer is tying eac
 
 The K-1 supports the items Cub passes through: income, losses, deductions, tax-exempt income, nondeductible expenses, and distributions. A shareholder loan is a transaction between Kim and Cub, so the reviewer ties debt basis to the note, the bank record showing that Kim made the advance, and the prior-year Form 7203, which shows whether earlier losses reduced it. The K-1 reports repayments of shareholder loans (box 16, code E), but not the loans themselves.
 
+```drawing
+id: FIG-TCP-00460
+# The loan is the one line with no box on the K-1
+text: A table. Tax-exempt interest: K-1, box 16, code A. Nondeductible expenses: K-1, box 16, code C. Distributions: K-1, box 16, code D. Debt basis: The note and the bank record.
+table Line of Form 7203 | What supports it
+- Tax-exempt interest | K-1, box 16, code A
+- Nondeductible expenses | K-1, box 16, code C
+- Distributions | K-1, box 16, code D
+- Debt basis | __The note and the bank record__
+[phone]
+table Line | Support
+- Tax-exempt interest | K-1, code A
+- Nondeductible expenses | K-1, code C
+- Distributions | K-1, code D
+- Debt basis | __Note, bank record__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00392">
@@ -69,6 +86,19 @@ Sam owns all of Grizzly Inc., an S corporation with no accumulated E&P. At the s
   > This is the draft's figure: it lets the loss use up stock basis first. Distributions reduce basis before losses do.
 
 Rebuilt in the required order, Sam's stock basis is \$5,000 + \$3,000 = \$8,000 before the distribution. The \$12,000 distribution takes it to zero, and the \$4,000 excess is capital gain. The \$10,000 loss then meets zero stock basis and reduces debt basis from \$20,000 to \$10,000, so Sam deducts all of it. The draft overstated the gain by \$8,000 and left debt basis at \$18,000 instead of \$10,000, which would overstate the basis available for later losses and understate the gain if Grizzly repays the note.
+
+```drawing
+id: FIG-TCP-00461
+# Before the loss, $8,000 of the cash is tax-free
+text: Bars to compare. Stock basis before the cash: $8,000: $5,000 (at the start) and $3,000 (tax-exempt interest). Cash to Sam: $12,000: $8,000 (tax-free) and $4,000 (capital gain). The loss comes last and uses the basis in the note.
+stack max=12000 Stock basis before the cash: $8,000
+- gray 5000 $5,000 ;; At the start
+- gray 3000 $3,000 ;; Tax-exempt interest
+stack max=12000 Cash to Sam: $12,000
+- gray 8000 $8,000 ;; Tax-free
+- green 4000 $4,000 ;; Capital gain
+small The loss comes last and uses the basis in the note.
+```
 
 </MultipleChoice>
 
@@ -108,6 +138,25 @@ On January 1, 2026, Kim buys Sam's entire interest in Kodiak Partners for \$70,0
   > Kim's basis starts at her \$70,000 cost plus her \$20,000 share of liabilities, rises by the \$10,000 of income, and falls by the \$5,000 distribution.
 
 A buyer's outside basis starts at the cost of the interest, which includes the share of partnership liabilities the buyer takes on: \$70,000 + \$20,000 = \$90,000. The year's income raises it to \$100,000, and the distribution lowers it to \$95,000. Item L tells a different story because Kim's capital account carried over from Sam: \$40,000 + \$10,000 - \$5,000 = \$45,000. Item L plus item K1 is \$65,000, and the \$30,000 difference is exactly what Kim paid above Sam's capital account (\$70,000 - \$40,000), so the reviewer accepts it once the purchase agreement supports the price.
+
+```drawing
+id: FIG-TCP-00462
+# The $30,000 gap is what Kim paid over Sam's capital
+text: A table. Price, or Sam's capital, Outside basis: $70,000; Items L and K1: $40,000. Share of liabilities, Outside basis: 20,000; Items L and K1: 20,000. Income, Outside basis: 10,000; Items L and K1: 10,000. Cash, Outside basis: (5,000); Items L and K1: (5,000). At year-end, Outside basis: $95,000; Items L and K1: $65,000.
+table Kim's 2026 | Outside basis | Items L and K1
+- Price, or Sam's capital | $70,000 | $40,000
+- Share of liabilities | 20,000 | 20,000
+- Income | 10,000 | 10,000
+- Cash | (5,000) | (5,000)
+- (total) At year-end | $95,000 | $65,000
+[phone]
+table | Basis | L and K1
+- Price, or capital | $70,000 | $40,000
+- Liabilities | 20,000 | 20,000
+- Income | 10,000 | 10,000
+- Cash | (5,000) | (5,000)
+- (total) Year-end | $95,000 | $65,000
+```
 
 </MultipleChoice>
 
@@ -157,6 +206,27 @@ Alex has not elected to deduct losses before nondeductible expenses. What amount
 
 Alex's stock basis is \$10,000 + \$5,000 of interest + \$1,000 of tax-exempt interest = \$16,000 before distributions. The \$8,000 distribution is tax-free and reduces basis to \$8,000, and the \$2,000 penalty reduces it to \$6,000. Only \$6,000 of the \$20,000 loss is deductible; the other \$14,000 is suspended and carried forward. Alex has no debt basis to absorb it, because guaranteeing Polar's bank loan is not an economic outlay.
 
+```drawing
+id: FIG-TCP-00463
+# Cash and the penalty come before the loss
+text: A running total: Start, $10,000; interest, plus $5,000; tax-exempt interest, plus $1,000; cash, minus $8,000; penalty, minus $2,000; left for the loss, $6,000.
+bridge h=360 $
+- (start) Start | 10000
+- Interest | 5000
+- Tax-exempt // interest | 1000
+- Cash | -8000
+- Penalty | -2000
+- (total) Left for // the loss | 6000
+[phone]
+table | Amount
+- Start | $10,000
+- Interest | 5,000
+- Tax-exempt interest | 1,000
+- Cash | (8,000)
+- Penalty | (2,000)
+- (total) Left for the loss | $6,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00395">
@@ -173,6 +243,18 @@ Dana owns all of Polar Inc., an S corporation with no accumulated E&P, and has e
   > Basis is \$25,000 after the interest income and the distribution. Under the election the loss uses it all, and the \$6,000 of nondeductible expenses carries over.
 
 Income comes first: \$30,000 + \$10,000 = \$40,000. The \$15,000 distribution reduces basis to \$25,000. The election under Reg. §1.1367-1(g) puts losses before nondeductible expenses, so Dana deducts \$25,000 of the \$32,000 loss and carries \$7,000 forward. The nondeductible expenses find no basis left, and under the election they carry over and are treated as nondeductible expenses of 2027. The election helps when nondeductible expenses would otherwise use up basis that could support a deduction, and once made, it binds later years.
+
+```drawing
+id: FIG-TCP-00464
+# The loss takes the last basis, so the expenses wait
+text: Bars to compare. Basis with the year's interest: $40,000: $15,000 (cash) and $25,000 (loss deducted). No basis left for: $7,000 (loss) and $6,000 (expenses).
+stack max=40000 Basis with the year's interest: $40,000
+- gray 15000 $15,000 ;; Cash
+- green 25000 $25,000 ;; Loss deducted
+stack max=40000 No basis left for
+- (hatch) 7000 $7,000 ;; Loss
+- (hatch) 6000 $6,000 ;; Expenses
+```
 
 </MultipleChoice>
 
@@ -198,6 +280,25 @@ Kim owns 200 shares of Polar Inc., an S corporation in which she materially part
   > This uses an average basis for all 200 shares (\$30,000 / 200 × 100 = \$15,000). Each share keeps its own basis, so the shares sold carry their own cost.
 
 Each block of 100 shares takes half of the \$20,000 loss, or \$10,000. The 2019 shares have only \$6,000 of basis, so they go to zero, and the \$4,000 excess reduces the basis of Kim's other shares under Reg. §1.1367-1(c)(3). The 2024 shares end 2026 at \$44,000 - \$10,000 - \$4,000 = \$30,000, and Kim deducts the whole loss, since her total basis of \$50,000 covers it. Selling those shares for \$36,000 produces a \$6,000 long-term capital gain, and the 2019 shares she keeps have a basis of zero.
+
+```drawing
+id: FIG-TCP-00465
+# What the old shares cannot absorb moves to the new ones
+text: A table. Basis, Bought 2019: $6,000; Bought 2024: $44,000. Half of the loss, Bought 2019: (10,000); Bought 2024: (10,000). Excess moves over, Bought 2019: 4,000; Bought 2024: (4,000). Basis after 2026, Bought 2019: $0; Bought 2024: $30,000. Selling the 2024 block for $36,000 leaves $6,000 of gain.
+table Block of 100 shares | Bought 2019 | Bought 2024
+- Basis | $6,000 | $44,000
+- Half of the loss | (10,000) | (10,000)
+- Excess moves over | 4,000 | __(4,000)__
+- (total) Basis after 2026 | $0 | $30,000
+small Selling the 2024 block for $36,000 leaves $6,000 of gain.
+[phone]
+table 100 shares | 2019 | 2024
+- Basis | $6,000 | $44,000
+- Half the loss | (10,000) | (10,000)
+- Excess moves | 4,000 | __(4,000)__
+- (total) Left | $0 | $30,000
+small Selling the 2024 block for $36,000 leaves $6,000 of gain.
+```
 
 </MultipleChoice>
 
@@ -237,6 +338,18 @@ Jordan lent Bear Co., his wholly owned S corporation, \$50,000 on a written note
 
 The net increase for 2026 is the \$24,000 of income less the \$9,000 distribution, or \$15,000, and it restores debt basis first, from \$20,000 to \$35,000. Stock basis gets the rest of the income (\$24,000 - \$15,000 = \$9,000), so the distribution is tax-free and stock basis ends at zero. On the repayment, \$30,000 × \$35,000 / \$50,000 = \$21,000 is a tax-free recovery of basis and \$9,000 is gain, capital gain because the loan is evidenced by a written note. Jordan's debt basis in the \$20,000 still owed is \$14,000.
 
+```drawing
+id: FIG-TCP-00466
+# Income rebuilds the note's basis first, to 70% of its face
+text: Bars to compare. Income: $24,000: $15,000 (to the note's basis: $35,000 of $50,000) and $9,000 (to stock, for the cash). Repayment: $30,000: $21,000 (70% is tax-free) and $9,000 (gain).
+stack max=30000 Income: $24,000
+- green 15000 $15,000 ;; To the note's basis: $35,000 of $50,000
+- gray 9000 $9,000 ;; To stock, for the cash
+stack max=30000 Repayment: $30,000
+- gray 21000 $21,000 ;; 70% is tax-free
+- green 9000 $9,000 ;; Gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00398">
@@ -253,6 +366,19 @@ Pat owns all of Panda Industries, an S corporation that owes her \$60,000 on a w
   > This is the draft's beginning balance, the note's face. Debt basis carries over from last year's Form 7203 at \$18,000 and rises only by a net increase.
 
 Debt basis starts where 2025 ended, at \$18,000. The 2026 net increase is \$30,000 - \$5,000 - \$6,000 = \$19,000, and it goes to debt basis first, restoring it to \$37,000. Stock basis gets the other \$11,000 of income; the distribution reduces it to \$6,000, and the carried-forward loss uses that \$6,000, so Pat deducts the whole loss in 2026 and her stock basis ends at zero. Starting at the note's \$60,000 face would let basis that earlier losses already used support new deductions.
+
+```drawing
+id: FIG-TCP-00467
+# Debt basis grows from $18,000, not from the note's $60,000
+text: Bars to compare. Panda's income: $30,000: $19,000 (net increase), $5,000 (cash) and $6,000 (old loss). Debt basis at year-end: $37,000: $18,000 (from 2025) and $19,000 (net increase).
+stack max=37000 Panda's income: $30,000
+- green 19000 $19,000 ;; Net increase
+- gray 5000 $5,000 ;; Cash
+- gray 6000 $6,000 ;; Old loss
+stack max=37000 Debt basis at year-end: $37,000
+- gray 18000 $18,000 ;; From 2025
+- green 19000 $19,000 ;; Net increase
+```
 
 </MultipleChoice>
 
@@ -278,6 +404,23 @@ Jordan owns all of the stock of Bear Co., an S corporation, and all of the stock
   > Bear Co. now owes Jordan directly, so the loan gives him debt basis even though the money came from Polar.
 
 Debt basis requires bona fide indebtedness that runs directly from the S corporation to the shareholder (Reg. §1.1366-2(a)(2)). In the back-to-back loan, Jordan is Polar's debtor and Bear Co.'s creditor, so Bear Co. owes him \$50,000 and he has \$50,000 of debt basis. The same money lent straight from Polar to Bear Co. creates a debt to Polar instead, and a loan from a family member creates a debt to that person. A guarantee gives nothing until Jordan pays the bank.
+
+```drawing
+id: FIG-TCP-00468
+# Bear Co. has to owe Jordan himself
+text: A table. From a bank, with his guarantee, Bear Co. owes: The bank; Jordan's debt basis: $0. From Polar, Bear Co. owes: Polar; Jordan's debt basis: 0. From his brother, Bear Co. owes: His brother; Jordan's debt basis: 0. From Jordan, who borrows from Polar, Bear Co. owes: Jordan; Jordan's debt basis: 50,000.
+table The $50,000 loan | Bear Co. owes | Jordan's debt basis
+- From a bank, with his guarantee | The bank | $0
+- From Polar | Polar | 0
+- From his brother | His brother | 0
+- From Jordan, who borrows from Polar | __Jordan__ | 50,000
+[phone]
+table Lender | Owed to | Debt basis
+- A bank | The bank | $0
+- Polar | Polar | 0
+- His brother | Brother | 0
+- Jordan | __Jordan__ | 50,000
+```
 
 </MultipleChoice>
 
@@ -320,6 +463,16 @@ Kim's outside basis in Kodiak Partners is \$12,000 at January 1, 2026. In June 2
 
 A draw against the year's income is treated as a distribution made on December 31, so Kim's basis is first increased by the year's income: \$12,000 + \$15,000 + \$1,000 = \$28,000. The \$30,000 distribution exceeds it by \$2,000, which is gain under §731(a), generally capital. Her basis ends at zero, so the \$6,000 capital loss is suspended under §704(d) until she has basis again.
 
+```drawing
+id: FIG-TCP-00469
+# December's basis covers all but $2,000 of June's draw
+text: A timeline. January 1: Basis of $12,000. June: Kim draws $30,000. December 31: Basis of $28,000.
+timeline 0..12
+- 0 w=420 January 1 ;; Basis of $12,000
+- 5.5 w=420 June ;; Kim draws $30,000
+- 12 w=460 __December 31__ ;; Basis of $28,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00401">
@@ -336,6 +489,19 @@ In March 2026, Pat contributes land (FMV \$100,000, adjusted basis \$40,000) to 
   > This taxes all of the cash. Pat recovers the basis of the part of the land she is treated as selling.
 
 Under §707(a)(2)(B), a contribution followed within two years by a distribution to the contributing partner is presumed to be a sale unless the facts clearly show otherwise. Pat sold \$60,000 / \$100,000 = 60% of the land to Kodiak: an amount realized of \$60,000, less 60% of the \$40,000 basis, or \$24,000, leaves a \$36,000 gain. She contributed the other 40% under §721, so her outside basis is \$16,000 plus her \$30,000 share of income, or \$46,000, and Kodiak's basis in the land is \$60,000 + \$16,000 = \$76,000.
+
+```drawing
+id: FIG-TCP-00470
+# Pat sold 60% of the land and contributed the rest
+text: Bars to compare. The land's value: $100,000: $60,000 (sold for cash) and $40,000 (contributed). The land's basis: $40,000: $24,000 (against the cash) and $16,000 (into outside basis). Gain on the part sold: $60,000 - $24,000 = $36,000.
+stack max=100000 The land's value: $100,000
+- green 60000 $60,000 ;; Sold for cash
+- gray 40000 $40,000 ;; Contributed
+stack max=100000 The land's basis: $40,000
+- green 24000 $24,000 ;; Against the cash
+- gray 16000 $16,000 ;; Into outside basis
+small Gain on the part sold: $60,000 - $24,000 = $36,000.
+```
 
 </MultipleChoice>
 
@@ -364,6 +530,20 @@ Kim's outside basis in Kodiak Partners is \$25,000 immediately before a nonliqui
 
 Kim's \$25,000 of outside basis goes first to the \$5,000 of cash, leaving \$20,000. Under §732(c), inventory items and unrealized receivables take the partnership's basis in them first, so the inventory gets \$12,000, preserving the \$3,000 of ordinary income built into it. The remaining \$8,000 goes to the land, the only other property, and Kim's outside basis falls to zero. She recognizes no gain, because the cash did not exceed her basis.
 
+```drawing
+id: FIG-TCP-00471
+# The land takes what the cash and inventory leave
+text: Bars to compare. Kodiak's basis in what it gives: $5,000 (cash), $12,000 (inventory) and $18,000 (land). Kim's basis of $25,000: $5,000 (cash), $12,000 (inventory) and $8,000 (land).
+stack max=35000 Kodiak's basis in what it gives
+- gray 5000 $5,000 ;; Cash
+- gray 12000 $12,000 ;; Inventory
+- gray 18000 $18,000 ;; Land
+stack max=35000 Kim's basis of $25,000
+- gray 5000 $5,000 ;; Cash
+- gray 12000 $12,000 ;; Inventory
+- green 8000 $8,000 ;; Land
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00403">
@@ -380,6 +560,23 @@ Pat's outside basis in Kodiak Partners is \$60,000, which includes her \$20,000 
   > This leaves out the relief from Pat's \$20,000 share of Kodiak's liabilities, which is a deemed distribution of money and comes out of basis before the land.
 
 When Pat's interest is liquidated, she is relieved of her \$20,000 share of Kodiak's liabilities, which is treated as a distribution of money (§752(b)). The \$30,000 of money in all is less than her \$60,000 basis, so she recognizes no gain, and the \$30,000 of basis left goes to the land under §732(b), twice Kodiak's \$15,000 basis. She would have recognized a loss only if she had received nothing but money, receivables, and inventory.
+
+```drawing
+id: FIG-TCP-00472
+# In a liquidation, the land takes all the basis left
+text: A running total: Pat's basis, $60,000; relief from liabilities, minus $20,000; cash, minus $10,000; basis of the land, $30,000.
+bridge h=360 $
+- (start) Pat's // basis | 60000
+- Relief from // liabilities | -20000
+- Cash | -10000
+- (total) Basis of // the land | 30000
+[phone]
+table | Amount
+- Pat's basis | $60,000
+- Relief from liabilities | (20,000)
+- Cash | (10,000)
+- (total) Basis of the land | $30,000
+```
 
 </MultipleChoice>
 
@@ -408,6 +605,23 @@ Alex inherits his mother's interest in Kodiak Partners, a cash-method partnershi
 
 Alex's basis starts at the interest's \$100,000 value at his mother's death. That value is net of Kodiak's debts, so his \$20,000 share of its liabilities is added. The \$10,000 of value that comes from uncollected receivables is income in respect of a decedent, which Alex will report as Kodiak collects it, so it is subtracted (Reg. §1.742-1): \$100,000 + \$20,000 - \$10,000 = \$110,000. His mother's \$45,000 basis drops out. Because Kodiak has no §754 election, the step-up does not reach its own assets.
 
+```drawing
+id: FIG-TCP-00473
+# Alex's basis starts from the value at death
+text: A running total: Value at death, $100,000; share of liabilities, plus $20,000; uncollected receivables, minus $10,000; Alex's basis, $110,000.
+bridge h=360 $
+- (start) Value // at death | 100000
+- Share of // liabilities | 20000
+- Uncollected // receivables | -10000
+- (total) Alex's // basis | 110000
+[phone]
+table | Amount
+- Value at death | $100,000
+- Share of liabilities | 20,000
+- Uncollected receivables | (10,000)
+- (total) Alex's basis | $110,000
+```
+
 </MultipleChoice>
 
 ### Partnership Liabilities (§752) {/* #partnership-liabilities-752 */}
@@ -429,6 +643,18 @@ Sam, the general partner of Kodiak Partners LP, and Pat, its limited partner, sh
 
 At year-end, Kodiak owes \$120,000, but only the two nonrecourse loans are shared by the profit ratio: Sam's half is \$30,000 of the refinanced loan and \$20,000 of the new mortgage, or \$50,000. Pat's loan belongs entirely to Pat, whose share is \$30,000 + \$20,000 + \$20,000 = \$70,000. Sam's share fell from \$60,000 to \$50,000 even though Kodiak's total debt doubled, so he has a \$10,000 deemed distribution of money (box 19, code D) that reduces his outside basis.
 
+```drawing
+id: FIG-TCP-00474
+# Kodiak's debt doubles, but Sam's share falls
+text: Bars to compare. Before: $60,000: $60,000 (Sam, who bears the risk). After: $120,000: $50,000 (Sam, half of the nonrecourse debt), $50,000 (Pat, the other half) and $20,000 (Pat's loan).
+stack max=120000 Before: $60,000
+- green 60000 $60,000 ;; Sam, who bears the risk
+stack max=120000 After: $120,000
+- green 50000 $50,000 ;; Sam, half of the nonrecourse debt
+- gray 50000 $50,000 ;; Pat, the other half
+- dark 20000 $20,000 ;; Pat's loan
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00406">
@@ -445,6 +671,17 @@ Sam and Pat, the members of Cub Ventures LLC, which is taxed as a partnership, s
   > Sam bears the economic risk of loss on the guaranteed \$80,000, and he has half of the \$60,000 nonrecourse mortgage.
 
 No member of an LLC is personally liable for its debts, so every LLC debt is nonrecourse unless a member takes on the risk. Sam's guarantee does that for the line of credit: if the LLC could not pay, Sam would have to, with no right to be repaid by Pat, so the \$80,000 is a recourse liability allocated to Sam. The mortgage is shared by profit ratio, \$30,000 each. Sam's share is \$110,000 and Pat's is \$30,000. The same guarantee would give an S corporation shareholder no basis until he paid on it.
+
+```drawing
+id: FIG-TCP-00475
+# Sam's guarantee makes the line of credit his alone
+text: Bars to compare. Line of credit: $80,000: $80,000 (Sam, the guarantor). Mortgage, on which nobody is liable: $60,000: $30,000 (Sam) and $30,000 (Pat).
+stack max=80000 Line of credit: $80,000
+- green 80000 $80,000 ;; Sam, the guarantor
+stack max=80000 Mortgage, on which nobody is liable: $60,000
+- green 30000 $30,000 ;; Sam
+- gray 30000 $30,000 ;; Pat
+```
 
 </MultipleChoice>
 
@@ -470,6 +707,18 @@ Kim and Dana, the partners of Kodiak Partners, a general partnership, share prof
   > Kim would have to cover 70% of the recourse loan in a constructive liquidation (\$70,000), and she shares the nonrecourse mortgage by profits (\$30,000).
 
 In a constructive liquidation, every asset becomes worthless except the building, which goes to the mortgage lender in payment of the \$60,000 nonrecourse loan. The loss is allocated 70/30, and because the capital accounts are in the same proportion, Kim's deficit is \$70,000 and Dana's is \$30,000, exactly what they would have to contribute to pay the \$100,000 recourse loan. The nonrecourse mortgage, which neither partner has to pay, is shared by the profit ratio: \$30,000 each. Kim's share of Kodiak's liabilities is \$70,000 + \$30,000 = \$100,000, and Dana's is \$30,000 + \$30,000 = \$60,000.
+
+```drawing
+id: FIG-TCP-00476
+# Losses split one loan, and profits split the other
+text: Bars to compare. Recourse bank loan: $100,000: $70,000 (Kim, by losses) and $30,000 (Dana). Nonrecourse mortgage: $60,000: $30,000 (Kim, by profits) and $30,000 (Dana).
+stack max=100000 Recourse bank loan: $100,000
+- green 70000 $70,000 ;; Kim, by losses
+- gray 30000 $30,000 ;; Dana
+stack max=100000 Nonrecourse mortgage: $60,000
+- green 30000 $30,000 ;; Kim, by profits
+- gray 30000 $30,000 ;; Dana
+```
 
 </MultipleChoice>
 
@@ -497,6 +746,18 @@ At the start of 2027, limited partner Sarah's outside basis in Grizzly Partners 
   > This counts the cash Grizzly repaid as a distribution on top of the deemed distribution. The cash is the repayment of a debt, so only the \$30,000 decrease in liabilities reduces basis.
 
 Sarah's basis of \$10,000 rises by her \$6,000 share of income to \$16,000. When Grizzly repays her loan, it is no longer a partnership liability, so her share of liabilities falls by \$30,000, a deemed distribution of money under §752(b). That exceeds her basis by \$14,000, which is gain under §731(a), and her basis ends at zero. The \$30,000 of cash is a tax-free repayment of the loan, and the \$2,400 of interest is ordinary income to her as a lender; neither changes her outside basis.
+
+```drawing
+id: FIG-TCP-00477
+# The repaid loan leaves basis, and Sarah has too little
+text: Bars to compare. Basis before the repayment: $16,000: $10,000 (at the start) and $6,000 (income). Her share of liabilities falls by $30,000: $16,000 (uses up her basis) and $14,000 (gain).
+stack max=30000 Basis before the repayment: $16,000
+- gray 10000 $10,000 ;; At the start
+- gray 6000 $6,000 ;; Income
+stack max=30000 Her share of liabilities falls by $30,000
+- gray 16000 $16,000 ;; Uses up her basis
+- green 14000 $14,000 ;; Gain
+```
 
 </MultipleChoice>
 
@@ -547,6 +808,25 @@ Marcus, who is single, owns all of Cub Entertainment, an S corporation. His 2027
 
 The excess business loss limit applies after the basis, at-risk, and passive limits, to the loss that cleared them. Marcus's business deductions of \$400,000 exceed his business income of \$30,000 by \$370,000, and the excess over the \$264,000 threshold, \$106,000, is disallowed. He deducts the other \$294,000 in 2027, and the \$106,000 becomes part of his net operating loss carryforward to 2028. His wages are not business income for this purpose, even though they come from the same corporation.
 
+```drawing
+id: FIG-TCP-00478
+# Only business income and the threshold come off the loss
+text: A running total: Marcus's loss, $400,000; consulting income, minus $30,000; 2027 threshold, minus $264,000; excess loss, $106,000. His $100,000 of wages do not count.
+bridge h=360 $
+- (start) Marcus's // loss | 400000
+- Consulting // income | -30000
+- 2027 // threshold | -264000
+- (total) Excess // loss | 106000
+small His $100,000 of wages do not count.
+[phone]
+table | Amount
+- Marcus's loss | $400,000
+- Consulting income | (30,000)
+- 2027 threshold | (264,000)
+- (total) Excess loss | $106,000
+small His $100,000 of wages do not count.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00410">
@@ -563,6 +843,16 @@ In January 2026, Taylor buys 30% of the stock of Cub Entertainment, an S corpora
   > This suspends all of the passive loss. Passive losses are allowed to the extent of passive income, here the \$4,000 from Taylor's other activity.
 
 Taylor's stock basis is his \$40,000 cost, which includes the note, so the whole \$25,000 clears the basis limit. His amount at risk is only the \$10,000 of cash, because nonrecourse borrowing secured by the interest itself is not at risk, so \$15,000 is suspended under §465. The \$10,000 that clears the at-risk limit is passive, because Taylor does not materially participate: \$4,000 offsets his passive income, and \$6,000 is suspended under §469. He deducts \$4,000, his stock basis falls to \$15,000, and his amount at risk falls to zero.
+
+```drawing
+id: FIG-TCP-00479
+# Two limits stop all but $4,000 of Taylor's loss
+text: A bar. His share of the loss: $25,000: $4,000 (deducted), $6,000 (waits: passive) and $15,000 (waits: not at risk).
+stack max=25000 His share of the loss: $25,000
+- green 4000 $4,000 ;; Deducted
+- dark 6000 $6,000 ;; Waits: passive
+- (hatch) 15000 $15,000 ;; Waits: not at risk
+```
 
 </MultipleChoice>
 
@@ -591,6 +881,17 @@ At the start of 2026, Pat's amount at risk in Panda Warehouses LP is \$6,000, an
 
 Pat's outside basis is \$46,000 + \$4,000 - \$25,000 = \$25,000, so the distribution is tax-free under §731. His amount at risk, which does not include the seller note, is \$6,000 + \$4,000 - \$25,000, or \$15,000 below zero. Under §465(e), the \$15,000 deficit is included in gross income, because it does not exceed the \$30,000 of losses he deducted in earlier years. His amount at risk returns to zero, and the \$15,000 becomes a deduction from Panda in 2027, subject to the at-risk limit again.
 
+```drawing
+id: FIG-TCP-00480
+# The cash fits his basis, but not his amount at risk
+text: A table. Start, Outside basis: $46,000; At risk: $6,000. Income, Outside basis: 4,000; At risk: 4,000. Cash, Outside basis: (25,000); At risk: (25,000). End, Outside basis: $25,000; At risk: ($15,000).
+table Pat's 2026 | Outside basis | At risk
+- Start | $46,000 | $6,000
+- Income | 4,000 | 4,000
+- Cash | (25,000) | (25,000)
+- (total) End | $25,000 | __($15,000)__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00412">
@@ -607,6 +908,18 @@ At the end of 2026, Pat's amount at risk in Panda Warehouses LP fell \$15,000 be
   > This lets the recaptured \$15,000 skip the at-risk limit. The deduction carried to 2027 is allowed only to the extent Pat is at risk that year.
 
 Pat starts 2027 with nothing at risk, because the 2026 recapture brought his amount at risk back to zero. The \$10,000 contribution raises it to \$10,000. Against it come the \$8,000 loss for 2027 and the \$15,000 deduction carried from the recapture, \$23,000 in all, so \$10,000 clears the at-risk limit and \$13,000 is suspended under §465. Basis is not a problem: Pat's \$35,000 of outside basis covers the \$8,000 loss, and the recaptured amount already reduced basis when it was first deducted. Whatever clears the at-risk limit still faces the passive activity rules, because Pat is a limited partner in a rental activity.
+
+```drawing
+id: FIG-TCP-00481
+# Only the new $10,000 is at risk
+text: Bars to compare. Waiting to be deducted: $23,000: $8,000 (2027 loss) and $15,000 (from the recapture). At risk: $10,000: $10,000 (clears) and $13,000 (still waits).
+stack max=23000 Waiting to be deducted: $23,000
+- gray 8000 $8,000 ;; 2027 loss
+- gray 15000 $15,000 ;; From the recapture
+stack max=23000 At risk: $10,000
+- green 10000 $10,000 ;; Clears
+- (hatch) 13000 $13,000 ;; Still waits
+```
 
 </MultipleChoice>
 
@@ -633,6 +946,15 @@ Sam owns 40% of Grizzly Inc., an S corporation in which he does not materially p
 
 Each carryforward follows its own limit. Losses suspended under §469 are released in full when Sam sells his entire interest in a fully taxable transaction to an unrelated party, so he deducts the \$12,000 in 2027. Losses suspended under §1366(d) carry forward only while Sam owns Grizzly stock and can be used only if his basis is restored. They do not pass to the buyer, so the \$8,000 is lost. Sam also reports a \$5,000 capital gain on the sale, because his stock basis is zero.
 
+```drawing
+id: FIG-TCP-00482
+# The sale frees one loss and ends the other
+text: A table. The passive rules, Amount: $12,000; When Sam sells: Deducted. The basis limit, Amount: 8,000; When Sam sells: Lost for good.
+table Suspended under | Amount | When Sam sells
+- The passive rules | $12,000 | Deducted
+- The basis limit | 8,000 | __=yellow Lost for good__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00414">
@@ -649,6 +971,25 @@ At the start of 2027, Pat's outside basis in Kodiak Partners is zero, and she ca
   > This releases the whole carryforward. A suspended loss is deductible only to the extent Pat has basis at the end of the year.
 
 A loss suspended under §704(d) is treated as a loss of the next year, so it goes through the 2027 schedule in the usual order. Increases come first: \$10,000 of income, \$1,000 of tax-exempt interest, and the \$8,000 increase in her share of liabilities, for \$19,000. The \$4,000 distribution reduces basis to \$15,000, and the carried loss uses that, so Pat deducts \$15,000 (subject to the at-risk and passive limits) and carries \$9,000 to 2028. She also reports the \$10,000 of ordinary income.
+
+```drawing
+id: FIG-TCP-00483
+# New basis comes first, and the old loss uses it
+text: A running total: Income, $10,000; tax-exempt interest, plus $1,000; share of liabilities, plus $8,000; cash, minus $4,000; left for the loss, $15,000.
+bridge h=360 $
+- (start) Income | 10000
+- Tax-exempt // interest | 1000
+- Share of // liabilities | 8000
+- Cash | -4000
+- (total) Left for // the loss | 15000
+[phone]
+table | Amount
+- Income | $10,000
+- Tax-exempt interest | 1,000
+- Share of liabilities | 8,000
+- Cash | (4,000)
+- (total) Left for the loss | $15,000
+```
 
 </MultipleChoice>
 
@@ -690,6 +1031,15 @@ Jordan has a stock basis of zero in Bear Co., an S corporation in which he does 
 
 On a gift of an interest in a passive activity, the suspended passive losses are not deductible by anyone; instead, they increase the basis of the interest immediately before the transfer (§469(j)(6)). Jordan's basis becomes \$18,000, and his daughter takes it under §1015; because the stock's \$40,000 FMV exceeds that basis, the same \$18,000 applies for figuring a gain or a loss. The \$5,000 suspended under §1366(d) is personal to Jordan and is lost, because a gift to a child is not a transfer to a spouse or former spouse.
 
+```drawing
+id: FIG-TCP-00484
+# The gift turns one loss into basis and ends the other
+text: A bar. Jordan's suspended losses: $18,000 passive (added to the daughter's basis) and $5,000 (over basis: lost).
+stack max=23000 Jordan's suspended losses
+- green 18000 $18,000 passive ;; Added to the daughter's basis
+- (hatch) 5000 $5,000 ;; Over basis: lost
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00416">
@@ -706,6 +1056,17 @@ At his death on March 1, 2027, Alex owns 25% of Polar Inc., an S corporation in 
   > This deducts both carryforwards in full. Losses suspended for lack of basis end with the shareholder, and passive losses are reduced by the step-up.
 
 At death, suspended passive losses are deductible on the final return only to the extent they exceed the increase in basis under §1014 (§469(g)(2)). The son's basis is the stock's \$11,000 FMV, against Alex's zero basis, so the step-up is \$11,000, and \$14,000 - \$11,000 = \$3,000 is deductible; the other \$11,000 is never deductible. The \$9,000 suspended under §1366(d) is personal to Alex, does not pass to his son, and is lost.
+
+```drawing
+id: FIG-TCP-00485
+# Only the loss beyond the step-up is deducted
+text: Bars to compare. The son's step-up, from zero: $11,000: $11,000. Alex's passive losses: $14,000: $11,000 (never deducted) and $3,000 (deducted).
+stack max=14000 The son's step-up, from zero: $11,000
+- gray 11000 $11,000
+stack max=14000 Alex's passive losses: $14,000
+- (hatch) 11000 $11,000 ;; Never deducted
+- green 3000 $3,000 ;; Deducted
+```
 
 </MultipleChoice>
 
@@ -743,6 +1104,27 @@ Kim starts 2026 with stock basis of \$20,000 and debt basis of \$10,000 in Cub I
 
 Cub recognizes a \$15,000 gain under §311(b) (\$40,000 - \$25,000), which passes through and raises Kim's stock basis to \$35,000. The distribution reduces stock basis by the land's \$40,000 FMV, so the \$5,000 excess is capital gain and stock basis is zero; distributions never reduce debt basis. The nondeductible expenses come next and, with no stock basis left, reduce debt basis from \$10,000 to \$8,000. The \$30,000 loss then uses the \$8,000 of debt basis, and \$22,000 is suspended. Kim's basis in the land is its \$40,000 FMV.
 
+```drawing
+id: FIG-TCP-00486
+# The land empties the stock, so the loss meets the loan
+text: A table. Start, Stock: $20,000; Debt: $10,000. Cub's gain on the land, Stock: 15,000. Land, up to the basis there is, Stock: (35,000). Nondeductible expenses, Debt: (2,000). Left for the loss, Stock: $0; Debt: $8,000. The land is worth $40,000, so the last $5,000 is gain.
+table Kim's 2026 | Stock | Debt
+- Start | $20,000 | $10,000
+- Cub's gain on the land | 15,000 |
+- Land, up to the basis there is | (35,000) |
+- Nondeductible expenses | | (2,000)
+- (total) Left for the loss | $0 | $8,000
+small The land is worth $40,000, so the last $5,000 is gain.
+[phone]
+table | Stock | Debt
+- Start | $20,000 | $10,000
+- Gain on land | 15,000 |
+- Land | (35,000) |
+- Expenses | | (2,000)
+- (total) For the loss | $0 | $8,000
+small The land is worth $40,000, so the last $5,000 is gain.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00418">
@@ -759,6 +1141,17 @@ Grizzly Inc., Sam's wholly owned S corporation with no accumulated E&P, owes him
   > This restores debt basis with all \$12,000 of income. Only a net increase, income in excess of the year's distributions and other decreases, restores debt basis.
 
 A reduction in debt basis is restored only by a net increase: the amount by which the year's income items exceed its decreases, distributions included. Grizzly's \$12,000 of income is less than the \$15,000 distribution, so there is no net increase, and debt basis stays at \$10,000. The income increases stock basis to \$12,000, the distribution reduces it to zero, and the \$3,000 excess is capital gain. Until a later net increase restores debt basis, 60% of every dollar Grizzly repays on the note will be gain.
+
+```drawing
+id: FIG-TCP-00487
+# No net increase, so the note's basis stays at $10,000
+text: Bars to compare. Income: $12,000: $12,000 (all to stock basis). Cash to Sam: $15,000: $12,000 (tax-free) and $3,000 (gain).
+stack max=15000 Income: $12,000
+- gray 12000 $12,000 ;; All to stock basis
+stack max=15000 Cash to Sam: $15,000
+- gray 12000 $12,000 ;; Tax-free
+- green 3000 $3,000 ;; Gain
+```
 
 </MultipleChoice>
 
@@ -777,6 +1170,18 @@ Kim, whose outside basis in Kodiak Partners is \$5,000, contributes land (adjust
 
 When Kodiak assumes the mortgage, Kim is relieved of \$40,000 of debt, a deemed distribution of money, and she takes on a \$20,000 share of it as a partnership liability, a deemed contribution. Only the net \$20,000 decrease reduces her basis. Her basis before it is \$5,000 + \$12,000 = \$17,000, so \$3,000 is gain under §731(a), and her outside basis ends at zero. Had she contributed the same land to an S corporation she controlled, §357(c) would have made the whole \$28,000 excess of the mortgage over the land's basis gain.
 
+```drawing
+id: FIG-TCP-00488
+# Half of the mortgage comes back to Kim as a partner
+text: Bars to compare. Mortgage Kodiak takes over: $40,000: $20,000 (Kim's share of it) and $20,000 (net relief). Net relief: $20,000: $17,000 (her basis, $5,000 + $12,000) and $3,000 (gain).
+stack max=40000 Mortgage Kodiak takes over: $40,000
+- gray 20000 $20,000 ;; Kim's share of it
+- green 20000 $20,000 ;; Net relief
+stack max=40000 Net relief: $20,000
+- gray 17000 $17,000 ;; Her basis, $5,000 + $12,000
+- green 3000 $3,000 ;; Gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00420">
@@ -793,6 +1198,17 @@ Limited partner Pat has a 40% share of the profits, losses, and excess nonrecour
   > This shares the recourse loan by profit shares too. Sam, the general partner, bears its economic risk of loss, so none of it is Pat's.
 
 Pat's outside basis includes her share of Kodiak's liabilities. The recourse loan is allocated entirely to Sam, the general partner who bears its economic risk of loss. The nonrecourse mortgage is shared by profits, so Pat's share is 40% × \$50,000 = \$20,000, and her basis is \$10,000 + \$20,000 = \$30,000. She can deduct \$30,000 under §704(d), subject to the at-risk and passive activity limits that come next, and carries the other \$50,000 forward.
+
+```drawing
+id: FIG-TCP-00489
+# The mortgage gives Pat basis, but the bank loan does not
+text: A table. Before liabilities: $10,000. 40% of the $50,000 mortgage: 20,000. The $100,000 bank loan, all Sam's: 0. Loss allowed: $30,000.
+table Pat's basis for the loss | Amount
+- Before liabilities | $10,000
+- 40% of the $50,000 mortgage | 20,000
+- The $100,000 bank loan, all Sam's | __=yellow 0__
+- (total) Loss allowed | $30,000
+```
 
 </MultipleChoice>
 
@@ -811,6 +1227,25 @@ Kim and Alex file a joint return for 2026. Kim's Schedule K-1 from Cub Inc., an 
 
 The loss passes the basis limit first: \$600,000 is allowed and \$100,000 is suspended under §1366(d). The \$600,000 is at risk and nonpassive, so all of it reaches §461(l). On a joint return the spouses' business items are combined: \$600,000 of business deductions less Alex's \$50,000 of business income is a \$550,000 net business loss, \$38,000 more than the \$512,000 threshold. Alex's wages are not business income. Of the \$600,000 loss, \$562,000 is allowed in 2026, but that is more than the couple's \$250,000 of wages and consulting income, so the part their income does not absorb is a net operating loss too. The \$38,000 excess business loss is added to it, and both carry forward to 2027 as an NOL.
 
+```drawing
+id: FIG-TCP-00490
+# Three amounts come off before the excess
+text: A running total: Kim's loss, $700,000; over her basis, minus $100,000; Alex's business, minus $50,000; joint threshold, minus $512,000; excess loss, $38,000.
+bridge h=360 $
+- (start) Kim's // loss | 700000
+- Over // her basis | -100000
+- Alex's // business | -50000
+- Joint // threshold | -512000
+- (total) Excess // loss | 38000
+[phone]
+table | Amount
+- Kim's loss | $700,000
+- Over her basis | (100,000)
+- Alex's business | (50,000)
+- Joint threshold | (512,000)
+- (total) Excess loss | $38,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00422">
@@ -827,6 +1262,25 @@ Taylor's only passive activity is his interest in Cub Entertainment, an S corpor
   > This treats the suspended passive loss as never having reduced basis. Basis falls by every loss that clears the basis limit, even when a later limit suspends it.
 
 Taylor's 2026 loss cleared the basis limit, so his stock basis fell to zero at the end of 2026 even though the passive rules suspended the deduction. In 2027, the \$4,000 of ordinary income and \$1,000 of tax-exempt interest raise basis to \$5,000, and the \$3,000 distribution, which is tax-free, reduces it to \$2,000. The \$4,000 of income from Cub is passive income, so Taylor deducts \$4,000 of the suspended loss and carries \$14,000 to 2028. The tax-exempt interest is not passive income.
+
+```drawing
+id: FIG-TCP-00491
+# The old loss used its basis in 2026, not again in 2027
+text: A table. Start, Stock basis: $0; Passive loss waiting: $18,000. Ordinary income, Stock basis: 4,000; Passive loss waiting: (4,000). Tax-exempt interest, Stock basis: 1,000. Cash, Stock basis: (3,000). End, Stock basis: $2,000; Passive loss waiting: $14,000.
+table Taylor's 2027 | Stock basis | Passive loss waiting
+- Start | $0 | $18,000
+- Ordinary income | 4,000 | (4,000)
+- Tax-exempt interest | 1,000 |
+- Cash | (3,000) |
+- (total) End | $2,000 | $14,000
+[phone]
+table | Basis | Loss waiting
+- Start | $0 | $18,000
+- Income | 4,000 | (4,000)
+- Tax-exempt | 1,000 |
+- Cash | (3,000) |
+- (total) End | $2,000 | $14,000
+```
 
 </MultipleChoice>
 
@@ -845,6 +1299,18 @@ Kim owns all of Cub Inc., an S corporation, and has no debt basis. Her 2025 Form
 
 Losses suspended under §1366(d) are treated as incurred in 2026, so they go through the 2026 schedule after the year's income: Cub's \$6,000 of income gives Kim \$6,000 of stock basis to absorb \$12,000 of carried losses. When basis falls short, the allowed amount is spread over the loss items in proportion to their size: \$6,000 × 9/12 = \$4,500 of the ordinary loss and \$6,000 × 3/12 = \$1,500 of the capital loss. The other \$4,500 of ordinary loss and \$1,500 of capital loss carry to 2027 with their character, and stock basis ends at zero.
 
+```drawing
+id: FIG-TCP-00492
+# Half the basis needed clears half of each loss
+text: Bars to compare. Ordinary loss: $9,000: $4,500 (clears) and $4,500 (to 2027). Capital loss: $3,000: $1,500 (clears) and $1,500 (to 2027).
+stack max=9000 Ordinary loss: $9,000
+- green 4500 $4,500 ;; Clears
+- (hatch) 4500 $4,500 ;; To 2027
+stack max=9000 Capital loss: $3,000
+- green 1500 $1,500 ;; Clears
+- (hatch) 1500 $1,500 ;; To 2027
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00424">
@@ -862,6 +1328,23 @@ On December 31, 2026, incident to their divorce, Jordan transfers all of his sha
 
 A loss suspended under §1366(d) is personal to the shareholder, with one exception: when stock is transferred to a spouse, or to a former spouse incident to divorce, the loss is treated as incurred by the corporation in the next year with respect to the transferee. Sarah takes the stock at Jordan's zero basis under §1041, so the \$12,000 loss is hers for 2027. Bear Co.'s \$10,000 of income raises her basis to \$10,000, and she deducts \$10,000 of the loss, carrying \$2,000 to 2028. Jordan has nothing left to deduct.
 
+```drawing
+id: FIG-TCP-00493
+# Only a spouse or former spouse takes the losses too
+text: A table. A buyer: Lost. His child, as a gift: Lost. His heir: Lost. Sarah, in the divorce: Hers, once she has basis.
+table Jordan's stock goes to | Losses over his basis
+- A buyer | Lost
+- His child, as a gift | Lost
+- His heir | Lost
+- __Sarah, in the divorce__ | Hers, once she has basis
+[phone]
+table Stock goes to | His losses
+- A buyer | Lost
+- His child | Lost
+- His heir | Lost
+- __Sarah__ | Now hers
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00425">
@@ -878,5 +1361,16 @@ Marcus owns 20% of the stock of Cub Entertainment, an S corporation and his only
   > A fully taxable sale of his entire interest to an unrelated party releases all of the suspended losses from Cub's activity, even with no gain on the sale.
 
 Suspended passive losses are released in full only by a disposition of the taxpayer's entire interest in the activity, in a fully taxable transaction, to a party that is not related (§469(g)(1)). A sale of all of Marcus's shares to an unrelated buyer qualifies even though it produces no gain. A brother is related under §267(b), so after that sale the losses stay suspended until the brother sells to someone unrelated to Marcus; a gift adds the losses to the basis of the shares (§469(j)(6)); and a partial sale leaves Marcus with part of his interest.
+
+```drawing
+id: FIG-TCP-00494
+# One kind of sale frees all of the losses
+text: Questions in order. Do all of his shares go? If no: Half of them sold. Is the transfer fully taxable? If no: A gift to his daughter. Is the buyer unrelated to him? If no: A sale to his brother. At the end: All $30,000 is released.
+fork
+- Do all of his shares go? | No > Half of them sold
+- Is the transfer fully taxable? | No > A gift to his daughter
+- Is the buyer unrelated to him? | No > A sale to his brother
+- (end) All $30,000 is released
+```
 
 </MultipleChoice>

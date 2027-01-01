@@ -27,6 +27,18 @@ On March 1, Bear Co. promises to pay Polar Co. \$8,000 in exchange for Polar's p
 
 A bilateral contract is a promise exchanged for a promise; a unilateral contract is a promise exchanged for an act, formed only when the act is performed. Bear promised to pay in exchange for Polar's promise to install the shelving, so the contract was bilateral when it was made on March 1, and Polar's later performance does not change that. A contract is executed only when both parties have fully performed, and executory while at least one party still owes performance. Polar has performed, but Bear's \$8,000 payment is not due until May 15, so on May 1 the contract is bilateral and executory.
 
+```drawing
+id: FIG-REG-00637
+# On May 1, only one side is finished
+text: A timeline. March 1: Two promises. April 20: Polar is done. May 1. May 15: Bear's $8,000 is due. A period: Executory: somebody still owes.
+timeline 0..10
+- 1 w=300 March 1 ;; Two promises
+- 5 w=300 April 20 ;; Polar is done
+- 6.7 ^ w=300 __May 1__
+- 8.5 w=300 May 15 ;; Bear's $8,000 is due
+- span gray 1..8.5 Executory: somebody still owes
+```
+
 </MultipleChoice>
 
 ## Offer {/* #offer */}
@@ -47,6 +59,21 @@ Cub Cleaning mails every business in its town a price list: "Nightly office clea
   > This treats the price list as an offer and Bear's letter as a counteroffer under the mirror image rule. The price list was never an offer, so Bear's letter was an offer of its own.
 
 An offer must be made with intent to be bound, must be definite, and must be communicated to the offeree. Advertisements, price lists, and catalogs are generally invitations to negotiate, not offers: a business that mails its prices to a whole town does not intend to be bound to every customer who answers, and it may not be able to serve them all. Cub's price list invited offers. Bear's letter was the offer, and Cub's reply rejected it, so no contract was formed.
+
+```drawing
+id: FIG-REG-00638
+# Bear's "we accept" was the first real offer
+text: A table. The price list, to the whole town, By: Cub; What it is: An invitation. "We accept your price", By: Bear; What it is: The offer. "We cannot do the job", By: Cub; What it is: A rejection.
+table What was sent | By | What it is
+- The price list, to the whole town | Cub | An invitation
+- "We accept your price" | Bear | __The offer__
+- "We cannot do the job" | Cub | A rejection
+[phone]
+table What was sent | By | What it is
+- The price list | Cub | Invitation
+- "We accept" | Bear | __The offer__
+- "We cannot" | Cub | Rejection
+```
 
 </MultipleChoice>
 
@@ -69,6 +96,18 @@ On April 1, Kodiak Inc. mails Bear Co. an offer, open until April 20, to maintai
 
 This is a contract for services, so the common law applies. Under the mailbox rule, an acceptance sent by an authorized means is effective when it is dispatched, not when it arrives; every other communication is effective only when received. Kodiak sent its offer by mail, so mail was an authorized means of acceptance. Bear's acceptance took effect on April 5, within the time the offer allowed, and a contract was formed then, even though the letter was lost. Kodiak's refusal to do the work is a breach.
 
+```drawing
+id: FIG-REG-00639
+# The contract began when the letter went into the mail
+text: A timeline. April 1: The offer. April 5: Bear mails its yes, which gets lost. April 20: The offer would end. April 25: Kodiak refuses. A period: There is a contract.
+timeline 0..27
+- 1 w=260 April 1 ;; The offer
+- 5.5 w=340 April 5 ;; Bear mails its yes, // which gets lost
+- 19 w=320 April 20 ;; The offer would end
+- 25 w=320 April 25 ;; Kodiak refuses
+- span green 5.5..27 There is a contract
+```
+
 </MultipleChoice>
 
 ## Consideration {/* #consideration */}
@@ -89,6 +128,17 @@ Last year, Ursa worked weekends for two months for her employer, Bear Co., with 
   > Ursa did the work before Bear made its promise, so the work was not bargained for in exchange for it. A promise to pay for something already done lacks consideration.
 
 Consideration is something of legal value bargained for in exchange for a promise. Past consideration, a promise to pay for something already done, is not consideration, because the act was not given in exchange for the promise. Ursa worked the weekends last year with no promise of pay, and Bear's promise came only this year, so nothing was bargained for. The signed letter does not supply consideration, and promissory estoppel fails because Ursa did not rely on the promise. Bear's promise of a \$10,000 bonus is unenforceable.
+
+```drawing
+id: FIG-REG-00640
+# The work was done before anything was promised for it
+text: A timeline. Last year: Ursa works the weekends. This year: Bear promises $10,000. A period: No promise of pay. A period: Nothing given in return.
+timeline 0..10
+- 1.5 w=340 Last year ;; Ursa works the weekends
+- 6.5 w=340 This year ;; Bear promises $10,000
+- span gray 1.5..6.5 No promise of pay
+- span green 6.5..10 Nothing given in return
+```
 
 </MultipleChoice>
 
@@ -111,6 +161,23 @@ A city requires landscapers to hold a business license, which anyone may get by 
 
 Whether an unlicensed party can enforce a contract depends on the purpose of the license. A regulatory license protects the public by requiring proof of skill or character, such as an exam, experience, or a bond, and a contract made without it is unenforceable. A license that only raises revenue does not affect the contract: it is enforceable, although the person may owe the fee and a penalty. This license requires nothing but the fee, so it raises revenue. Cub recovers the \$12,000 contract price from Polar and separately owes the city \$300.
 
+```drawing
+id: FIG-REG-00641
+# A license that asks only for a fee
+text: A table. An exam or a bond, To protect the public: Yes; Cub's license: No. A fee, To protect the public: Yes; Cub's license: Yes. Work without it, To protect the public: Cannot collect; Cub's license: Collects $12,000. Cub owes the city $300 as well, but that is another matter.
+table It asks for | To protect the public | Cub's license
+- An exam or a bond | Yes | __No__
+- A fee | Yes | Yes
+- (total) Work without it | Cannot collect | Collects $12,000
+small Cub owes the city $300 as well, but that is another matter.
+[phone]
+table Asks for | Regulatory | Cub's
+- Exam or bond | Yes | __No__
+- A fee | Yes | Yes
+- (total) Collects? | No | $12,000
+small Cub owes the city $300 as well, but that is another matter.
+```
+
 </MultipleChoice>
 
 ## Defenses Based on Defective Assent {/* #defenses-based-on-defective-assent */}
@@ -131,6 +198,23 @@ Grizzly Inc. enters into each of the following agreements. Which of them is void
   > A threat to report a crime unless a party signs is an improper threat, which is duress. Duress makes a contract voidable; only physical force makes it void.
 
 Most defenses based on defective assent make a contract voidable: valid, but open to cancellation by the party whose assent was not genuine. Fraud in the inducement, innocent misrepresentation, mutual mistake, duress by an improper threat, and undue influence all work this way. Fraud in the execution is different. A party tricked about the nature of the document itself does not know it is making a contract at all, so the contract is void. Duress by physical force also makes a contract void, but the landlord's threat here was to report a crime, not to use force.
+
+```drawing
+id: FIG-REG-00642
+# Did they know that they were making a contract?
+text: A table. A lie about the roof, Knew it was a contract?: Yes; Result: Voidable. An honest error about the truck, Knew it was a contract?: Yes; Result: Voidable. A threat to report a crime, Knew it was a contract?: Yes; Result: Voidable. "Only a delivery receipt", Knew it was a contract?: No; Result: Void.
+table What went wrong | Knew it was a contract? | Result
+- A lie about the roof | Yes | Voidable
+- An honest error about the truck | Yes | Voidable
+- A threat to report a crime | Yes | Voidable
+- "Only a delivery receipt" | __No__ | Void
+[phone]
+table What was wrong | Knew? | Result
+- A lie | Yes | Voidable
+- An honest error | Yes | Voidable
+- A threat | Yes | Voidable
+- "A receipt" | __No__ | Void
+```
 
 </MultipleChoice>
 
@@ -153,6 +237,23 @@ Dana is the executor of her late uncle's estate. She makes each of the following
 
 The Statute of Frauds lists the contracts that are unenforceable unless evidenced by a writing signed by the party against whom enforcement is sought, remembered as MY LEGS. Its E is an executor's promise to pay the estate's debts from the executor's own funds. The uncle's unpaid rent is a debt of the estate, and Dana promised to pay it from her own savings, so her oral promise is unenforceable. Paying the lawyer from estate funds is not a personal promise, the painting can be done within a month, and the lawn mower is goods for less than \$500, so the other promises need no writing.
 
+```drawing
+id: FIG-REG-00643
+# Paying the estate's debt from her own savings
+text: A table. The lawyer's $8,000 fee, What decides it: Paid by the estate; Writing?: No. Painting the house, $4,000, What decides it: Done within a month; Writing?: No. The lawn mower, $400, What decides it: Goods under $500; Writing?: No. The uncle's $6,000 of rent, What decides it: His debt, her savings; Writing?: Yes.
+table Dana's promise | What decides it | Writing?
+- The lawyer's $8,000 fee | Paid by the estate | No
+- Painting the house, $4,000 | Done within a month | No
+- The lawn mower, $400 | Goods under $500 | No
+- The uncle's $6,000 of rent | __His debt, her savings__ | Yes
+[phone]
+table Promise | Decided by | Writing?
+- Lawyer's fee | Estate funds | No
+- Painting | One month | No
+- Lawn mower | Under $500 | No
+- Uncle's rent | __Her savings__ | Yes
+```
+
 </MultipleChoice>
 
 ## The Parol Evidence Rule {/* #the-parol-evidence-rule */}
@@ -173,6 +274,18 @@ Kodiak Inc. signs a contract, stated to be complete and final, to buy Polar Co.'
   > The parol evidence rule does not bar evidence that a condition had to occur before the contract took effect. The loan approval was such a condition.
 
 When the parties sign a writing intended as their final and complete agreement, the parol evidence rule bars evidence of earlier or contemporaneous agreements that contradict or add to it. Evidence is still admissible to show fraud, duress, or mistake, the meaning of an ambiguous term, a condition precedent that had to occur before the contract took effect, or that the writing was not the complete agreement. Kodiak's evidence shows that the contract was not to take effect unless its bank approved the loan by May 1, so the court may hear it. If the court believes it, the condition never occurred, and Kodiak had no duty to close.
+
+```drawing
+id: FIG-REG-00644
+# Without the loan, the contract never takes effect
+text: A timeline. Before signing: "Not without the loan". They sign. By May 1: The bank refuses. A period: Waiting for the bank. A period: No duty to close.
+timeline 0..10
+- 1 w=360 Before signing ;; "Not without the loan"
+- 3.5 w=300 They sign
+- 7 w=300 By May 1 ;; The bank refuses
+- span gray 3.5..7 Waiting for the bank
+- span green 7..10 No duty to close
+```
 
 </MultipleChoice>
 
@@ -195,6 +308,21 @@ Bear Co. hires Cub Paving to repave its parking lot, whose entrance Polar Co.'s 
 
 An intended beneficiary, a person the contracting parties meant to benefit, can enforce the contract once its rights vest. An incidental beneficiary, who benefits only indirectly, cannot. Grizzly promised Panda to pay the \$20,000 directly to Kodiak, so the parties meant Kodiak to have that payment, and Kodiak's rights vested when it learned of the promise and agreed to look to Grizzly. Polar would gain from Cub's paving only because it shares the entrance; nothing shows that Bear and Cub made their contract for Polar.
 
+```drawing
+id: FIG-REG-00645
+# Was the promise meant for them?
+text: A table. What was promised, Polar Co.: To pave Bear's lot; Kodiak Bank: To pay the bank $20,000. Meant for them?, Polar Co.: No, they share an entrance; Kodiak Bank: Yes, they are to be paid. Can enforce it?, Polar Co.: No; Kodiak Bank: Yes.
+table | Polar Co. | Kodiak Bank
+- What was promised | To pave Bear's lot | To pay the bank $20,000
+- Meant for them? | No, they share an entrance | Yes, they are to be paid
+- (total) Can enforce it? | No | __Yes__
+[phone]
+table | Polar | The bank
+- Promised | Paving for Bear | $20,000
+- Meant for it? | No | Yes
+- (total) Can enforce? | No | __Yes__
+```
+
 </MultipleChoice>
 
 ## Notice of an Assignment {/* #notice-of-an-assignment */}
@@ -215,6 +343,21 @@ For \$27,000, Cub Painting assigns to Polar Bank its right to \$30,000 that Bear
   > This treats the bank as taking the right free of Bear's defenses. An assignee takes the right subject to any defense arising from the contract, such as defective performance.
 
 An assignee takes the right subject to the obligor's defenses: any defense arising from the contract itself, such as the assignor's defective performance, and other defenses and claims against the assignor that arose before the obligor received notice. The defective painting is a defense from the contract, so Bear may subtract the \$4,000, even though it found the defect after the notice. The damage to the gate is an unrelated claim that arose on June 15, after the June 5 notice, so Bear cannot raise it against the bank and must collect it from Cub. Polar Bank recovers \$30,000 - \$4,000 = \$26,000; the \$27,000 it paid Cub does not matter.
+
+```drawing
+id: FIG-REG-00646
+# Bad work counts at any time, other claims before notice
+text: A table. The bad painting, Same contract?: Yes; Arose: After the notice; Comes off: $4,000. The damaged gate, Same contract?: No; Arose: After the notice; Comes off: 0. The bank recovers $30,000 - $4,000 = $26,000.
+table Bear's claim | Same contract? | Arose | Comes off
+- The bad painting | __Yes__ | After the notice | $4,000
+- The damaged gate | No | After the notice | 0
+small The bank recovers $30,000 - $4,000 = $26,000.
+[phone]
+table Claim | Same contract? | Comes off
+- Bad painting | __Yes__ | $4,000
+- Damaged gate | No | 0
+small Both arose after the notice. The bank recovers $30,000 - $4,000 = $26,000.
+```
 
 </MultipleChoice>
 
@@ -237,6 +380,17 @@ On February 1, Bear Co. hires Cub Construction to build a warehouse for \$900,00
 
 An anticipatory repudiation is a clear statement, made before performance is due, that a party will not perform. It lets the other party treat the contract as breached and sue immediately, rather than wait for the date performance was due. Cub's March 15 letter says plainly that it will not build the warehouse, so Bear may sue now. Its remedy is damages, such as the extra cost of hiring another builder, because other builders can do the work.
 
+```drawing
+id: FIG-REG-00647
+# Bear does not have to wait for June
+text: A timeline. February 1: The contract. March 15: "We will not build it". June 1: Work was to begin. A period: Bear may sue.
+timeline 1..7.5
+- 2 w=300 February 1 ;; The contract
+- 3.5 w=340 March 15 ;; "We will not build it"
+- 6 w=300 June 1 ;; Work was to begin
+- span green 3.5..7.5 __Bear may sue__
+```
+
 </MultipleChoice>
 
 ## Remedies for Breach {/* #remedies-for-breach */}
@@ -257,5 +411,15 @@ Cub Repair agrees to overhaul Kodiak Inc.'s printing press by March 1 for \$20,0
   > This counts the full \$26,000 paid to the substitute. Kodiak would have paid Cub \$20,000 anyway, so only the extra \$6,000 is a loss from the breach.
 
 Compensatory damages put Kodiak where it would have been had Cub performed. Kodiak would have paid \$20,000 for the overhaul and instead paid \$26,000, so its direct loss is \$6,000. Consequential damages are recoverable when they were reasonably foreseeable when the contract was made: Kodiak told Cub about the order then, and no substitute could have finished in time, so the \$15,000 of lost profit is recoverable. Punitive damages are not available for an ordinary breach of contract. Kodiak recovers \$6,000 + \$15,000 = \$21,000.
+
+```drawing
+id: FIG-REG-00648
+# Cub knew what a late press would cost Kodiak
+text: A bar. What Kodiak asks for: $31,000: $6,000 (extra price), $15,000 (the lost profit that Cub knew of) and $10,000 (punitive: none).
+stack max=31000 What Kodiak asks for: $31,000
+- green 6000 $6,000 ;; Extra price
+- green 15000 $15,000 ;; The lost profit that Cub knew of
+- (hatch) 10000 $10,000 ;; Punitive: none
+```
 
 </MultipleChoice>

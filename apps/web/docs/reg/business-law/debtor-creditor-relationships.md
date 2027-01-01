@@ -47,6 +47,21 @@ Grizzly Inc. guarantees payment of Kodiak Corp.'s \$90,000 loan from Polar Bank,
 
 The terms of a guaranty decide how quickly the creditor can come after the guarantor. A guarantor of payment, like a surety, is liable as soon as the debtor defaults, and the creditor need not notify it or sue the debtor first, so Polar Bank may collect from Grizzly now. A guarantor of collection is liable only after the creditor has tried and failed to collect from the debtor, for example by obtaining a judgment it cannot collect. Kodiak can pay, and the bank has not tried to collect from it, so Panda is not yet liable.
 
+```drawing
+id: FIG-REG-00544
+# One word decides who pays now and who waits
+text: A table. Guarantees, Grizzly: Payment; Panda: Collection. Liable from, Grizzly: Kodiak's default; Panda: A failed try to collect. Can the bank collect now?, Grizzly: Yes; Panda: Not yet.
+table | Grizzly | Panda
+- Guarantees | __Payment__ | __Collection__
+- Liable from | Kodiak's default | A failed try to collect
+- (total) Can the bank collect now? | Yes | Not yet
+[phone]
+table | Grizzly | Panda
+- Guarantees | __Payment__ | __Collection__
+- Liable | On default | If all else fails
+- (total) Now? | Yes | Not yet
+```
+
 </MultipleChoice>
 
 ### The Surety's Rights {/* #the-suretys-rights */}
@@ -72,6 +87,23 @@ Polar Bank has a perfected security interest in Kodiak Corp.'s truck to secure a
   > Contribution lets a surety that paid more than its share recover the excess from co-sureties. Grizzly is the only surety, and contribution gives no rights in collateral.
 
 A surety that pays the creditor has two rights against the debtor. Reimbursement lets it recover what it paid, as an unsecured claim. Subrogation lets it step into the creditor's shoes, so Grizzly takes over Polar Bank's perfected security interest in the truck and can enforce it against Kodiak, which matters because Kodiak has few other assets. Exoneration is used before paying, and contribution runs against co-sureties.
+
+```drawing
+id: FIG-REG-00545
+# Which right leads Grizzly to the truck
+text: A table. Exoneration, When: Before paying; What it gives: An order that Kodiak pay. Reimbursement, When: After paying; What it gives: An unsecured claim on Kodiak. Subrogation, When: After paying; What it gives: The bank's claim to the truck. Contribution, When: After paying; What it gives: A share from co-sureties.
+table The right | When | What it gives
+- Exoneration | Before paying | An order that Kodiak pay
+- Reimbursement | After paying | An unsecured claim on Kodiak
+- __Subrogation__ | After paying | __The bank's claim to the truck__
+- Contribution | After paying | A share from co-sureties
+[phone]
+table The right | What it gives
+- Exoneration | An order that Kodiak pay
+- Reimbursement | An unsecured claim
+- __Subrogation__ | __The claim to the truck__
+- Contribution | Co-sureties' shares
+```
 
 </MultipleChoice>
 
@@ -101,6 +133,15 @@ Kodiak Corp. borrows \$100,000 from Polar Bank. The loan is secured by Kodiak's 
   > This ignores the release. Had Grizzly paid, it could have stepped into the bank's shoes and taken the equipment, so the bank's release cost Grizzly \$30,000 of protection.
 
 A surety is primarily liable, so Polar Bank may demand payment as soon as Kodiak defaults, without suing Kodiak or notifying Grizzly first, and Kodiak's insolvency is no defense. But when a creditor releases or impairs collateral without the surety's consent, it destroys the surety's right of subrogation in that collateral, so the surety is released to the extent of the collateral's value. Grizzly owes \$100,000 - \$30,000 = \$70,000.
+
+```drawing
+id: FIG-REG-00546
+# The bank let $30,000 go, so Grizzly owes that much less
+text: A bar. Kodiak's loan: $100,000: $70,000 (Grizzly pays) and $30,000 (the equipment released).
+stack max=100000 Kodiak's loan: $100,000
+- green 70000 __$70,000__ ;; Grizzly pays
+- (hatch) 30000 $30,000 ;; The equipment released
+```
 
 </MultipleChoice>
 
@@ -142,6 +183,23 @@ Polar Co. borrows \$200,000 from a bank. Three co-sureties guarantee the loan: S
 
 Each co-surety bears a share in proportion to the maximum it guaranteed. The maximums total \$200,000 + \$100,000 + \$100,000 = \$400,000, so the shares are 50%, 25%, and 25%. Of the \$120,000 paid, Surety A's own share is \$60,000. Through contribution it recovers the excess: \$30,000 from Surety B and \$30,000 from Surety C. It may also pursue Polar for reimbursement of the full \$120,000.
 
+```drawing
+id: FIG-REG-00547
+# The shares follow the limits, not the number of sureties
+text: A table. A, who paid it all, Limit: $200,000; Share: 50%; Bears: $60,000. B, Limit: 100,000; Share: 25%; Bears: 30,000. C, Limit: 100,000; Share: 25%; Bears: 30,000. Total, Limit: $400,000; Share: 100%; Bears: $120,000.
+table Surety | Limit | Share | Bears
+- A, who paid it all | $200,000 | 50% | $60,000
+- B | 100,000 | 25% | __30,000__
+- C | 100,000 | 25% | 30,000
+- (total) Total | $400,000 | 100% | $120,000
+[phone]
+table Surety | Limit | Bears
+- A, who paid | $200,000 | $60,000
+- B | 100,000 | __30,000__
+- C | 100,000 | 30,000
+- (total) Total | $400,000 | $120,000
+```
+
 </MultipleChoice>
 
 ### Release of a Co-Surety {/* #release-of-a-co-surety */}
@@ -166,6 +224,15 @@ Bear Co. borrows \$100,000 from Polar Bank. Grizzly Inc. and Panda Industries si
   > This ignores the release. By releasing Panda, Polar Bank cut off Grizzly's right to recover Panda's share in contribution, so Grizzly is released to the extent of that share.
 
 The co-sureties' shares are in proportion to the maximums they guaranteed: \$100,000 for Grizzly and \$25,000 for Panda, out of \$125,000, or 80% and 20%. When Bear defaults on \$60,000, Panda's share is 20% × \$60,000 = \$12,000. Because Polar Bank released Panda without Grizzly's consent, Grizzly is released to the extent of that share and remains liable for \$60,000 - \$12,000 = \$48,000, well within its \$100,000 limit. Bear's insolvency is no defense for a surety.
+
+```drawing
+id: FIG-REG-00548
+# Letting Panda go costs the bank Panda's share
+text: A bar. What is left of the loan: $60,000: $48,000 (Grizzly, 80%) and $12,000 (Panda, 20%).
+stack max=60000 What is left of the loan: $60,000
+- green 48000 __$48,000__ ;; Grizzly, 80%
+- (hatch) 12000 $12,000 ;; Panda, 20%
+```
 
 </MultipleChoice>
 
@@ -227,6 +294,21 @@ Polar Co., an electronics store, sells a television on credit to Ava, a dentist,
 
 Collateral is classified by how the debtor uses or holds it. Ava, the debtor, uses the television in her business, so it is equipment in her hands, even though the same set would be consumer goods in a family's living room and was inventory on Polar's shelf. The classification matters here: Polar's purchase money security interest would have been perfected automatically in consumer goods, but in equipment it is unperfected until Polar files.
 
+```drawing
+id: FIG-REG-00549
+# The same television, two classes
+text: A table. Used for, In a family's home: The family; In Ava's waiting room: Her dental practice. Class, In a family's home: Consumer goods; In Ava's waiting room: Equipment. Must Polar file?, In a family's home: No; In Ava's waiting room: Yes.
+table | In a family's home | In Ava's waiting room
+- Used for | The family | Her dental practice
+- Class | Consumer goods | __Equipment__
+- (total) Must Polar file? | No | Yes
+[phone]
+table | A living room | Ava's office
+- Used for | Family | Patients
+- Class | Consumer goods | __Equipment__
+- (total) File? | No | Yes
+```
+
 </MultipleChoice>
 
 ### Attachment {/* #attachment */}
@@ -251,6 +333,23 @@ Kodiak Inc. lends Bear Co. \$10,000. Bear orally agrees that a painting it owns 
   > Kodiak gave value, Bear owns the painting, and Kodiak's possession takes the place of a signed agreement. The same possession perfects the interest.
 
 A security interest attaches when the secured party has given value, the debtor has rights in the collateral, and either the debtor has signed a security agreement or the secured party has possession or control of the collateral. Kodiak gave value by making the loan, Bear owns the painting, and Kodiak holds it, so the interest attached even though the agreement was oral. Possession is also a method of perfection for tangible collateral such as goods, so the interest is perfected without a filing for as long as Kodiak keeps the painting.
+
+```drawing
+id: FIG-REG-00550
+# Holding the painting does two jobs
+text: A table. To attach: value: Kodiak lent $10,000. To attach: the debtor's rights: Bear owns the painting. To attach: a signature or possession: Kodiak holds it. To perfect: a filing or possession: Kodiak holds it.
+table What it takes | What happened
+- To attach: value | Kodiak lent $10,000
+- To attach: the debtor's rights | Bear owns the painting
+- To attach: a signature or possession | __Kodiak holds it__
+- To perfect: a filing or possession | __Kodiak holds it__
+[phone]
+table It takes | What happened
+- Value | Kodiak lent $10,000
+- Rights | Bear owns it
+- To attach | __Kodiak holds it__
+- To perfect | __Kodiak holds it__
+```
 
 </MultipleChoice>
 
@@ -279,6 +378,19 @@ On May 28, Ava signs an agreement giving Polar Bank a security interest in "all 
 
 Ava holds the paintings for personal use, so they are consumer goods. An after-acquired property clause reaches consumer goods only if the debtor acquires rights in them within 10 days after the secured party gives value. Polar Bank gave value on June 1, when it approved and advanced the loan (it had made no binding commitment to lend before then), so the security interest reaches any paintings Ava already owned and the items she bought on June 6 (5 days later) and June 9 (8 days later), but not the painting bought on June 20 (19 days later). The date Ava signed the agreement does not start the 10 days.
 
+```drawing
+id: FIG-REG-00551
+# The 10 days run from the loan, not from the signature
+text: A timeline. May 28: Ava signs. June 1: The loan. June 6: The print. June 9: A painting. June 20: A painting, too late. A period: 10 days after the loan.
+timeline -1..26
+- 0 w=240 May 28 ;; Ava signs
+- 4 ^ w=240 June 1 ;; The loan
+- 9 w=240 June 6 ;; The print
+- 12 ^ w=240 June 9 ;; A painting
+- 23 w=240 June 20 ;; A painting, // __=yellow too late__
+- span green 4..14 10 days after the loan
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00151">
@@ -295,6 +407,19 @@ Grizzly Inc., a tractor dealer, gave Polar Bank a perfected security interest in
   > The sale ended Polar Bank's interest in the tractor itself, because Ben bought in the ordinary course, but the interest continues in what Grizzly received for it.
 
 Ben bought from a dealer in the ordinary course of business, so he takes the tractor free of the security interest Grizzly gave Polar Bank, even though that interest was perfected. But a security interest attaches automatically to identifiable proceeds of the collateral, whether or not the security agreement mentions them, and because Polar Bank's interest in the inventory was perfected, its interest in the proceeds is perfected too. The \$30,000 check, kept in a separate account, is identifiable cash proceeds, so Polar Bank's perfected interest continues in that deposit.
+
+```drawing
+id: FIG-REG-00552
+# The bank's claim leaves the tractor and follows the money
+text: A table. Where it went, The tractor: To Ben; The $30,000: To a separate account. The bank's interest, The tractor: Ends with the sale; The $30,000: Goes on, perfected.
+table | The tractor | The $30,000
+- Where it went | To Ben | To a separate account
+- The bank's interest | Ends with the sale | __Goes on, perfected__
+[phone]
+table | Tractor | $30,000
+- Went to | Ben | A bank account
+- The claim | Ends | __Goes on__
+```
 
 </MultipleChoice>
 
@@ -373,6 +498,24 @@ On March 5, Bear Co. signs a security agreement covering a machine it owns to se
 
 A security interest attaches when the secured party has given value, the debtor has rights in the collateral, and the debtor has signed a security agreement describing it. Bear already owned the machine and signed the agreement on March 5, and Polar Bank gave value on March 10, when it first committed to the loan and made it, so the interest attached on March 10. (A binding commitment to lend would have been value too, but Polar Bank made none before March 10.) Equipment must be perfected by filing (or possession), and Polar Bank filed on March 25, so the interest was perfected that day. Between March 10 and March 25, the interest was enforceable against Bear but not against third parties.
 
+```drawing
+id: FIG-REG-00553
+# The last piece to arrive sets the date
+text: A table. To attach: Bear owns the machine: Before March 5. To attach: Bear signs: March 5. To attach: the bank gives value: March 10. To perfect: the bank files: March 25.
+table What it takes | Date
+- To attach: Bear owns the machine | Before March 5
+- To attach: Bear signs | March 5
+- To attach: the bank gives value | __March 10__
+- To perfect: the bank files | __March 25__
+[phone]
+table Step | Date
+- Bear owns it | Already
+- Bear signs | March 5
+- The bank lends | __March 10__
+- The bank files | __March 25__
+small It attaches on March 10 and is perfected on March 25.
+```
+
 </MultipleChoice>
 
 #### Filing a Financing Statement {/* #filing-a-financing-statement */}
@@ -437,6 +580,18 @@ On February 1, Polar Bank filed a financing statement covering its security inte
 
 Polar Bank's interest attached to the machine when Panda acquired it, because its security agreement covers after-acquired equipment, and its February 1 filing perfected that interest. Ordinarily the first to file wins. But a purchase money security interest in equipment has priority over an earlier perfected interest if it is perfected within 20 days after the debtor receives the goods. Kodiak filed on May 15, 14 days after delivery, so Kodiak has priority in the machine, and Polar Bank is junior to it.
 
+```drawing
+id: FIG-REG-00554
+# Kodiak filed on day 14 of its 20
+text: A timeline. February 1: Polar Bank files. May 1: Panda gets the machine. May 15: Kodiak files. May 21: Day 20. A period: Kodiak may still go first.
+timeline 0..10
+- 1 w=300 February 1 ;; Polar Bank files
+- 4 w=300 May 1 ;; Panda gets the machine
+- 6.8 w=300 May 15 ;; __Kodiak files__
+- 9 w=300 May 21 ;; Day 20
+- span green 4..8 Kodiak may still go first
+```
+
 </MultipleChoice>
 
 #### Fixtures, Judicial Liens, and Possessory Liens {/* #fixtures-judicial-liens-and-possessory-liens */}
@@ -478,6 +633,25 @@ Grizzly Inc. defaults on a \$45,000 loan from Polar Bank that is secured by Griz
 
 After a default, the proceeds of a commercially reasonable sale are applied in order: first to the reasonable expenses of repossessing and selling the collateral, then to the debt secured by the interest under which it was sold, then to junior secured parties that make a signed demand before distribution. The debtor receives any surplus. Here \$60,000 - \$3,000 - \$45,000 = \$12,000 remains after Polar Bank is paid, Kodiak takes \$8,000 of it, and Grizzly receives the \$4,000 surplus.
 
+```drawing
+id: FIG-REG-00555
+# Grizzly stands last in line, and some money is left
+text: A running total: Sale, $60,000; expenses, minus $3,000; Polar Bank, minus $45,000; Kodiak, minus $8,000; Grizzly, $4,000.
+bridge h=380 $
+- (start) Sale | 60000
+- Expenses | -3000
+- Polar Bank | -45000
+- Kodiak | -8000
+- (total) Grizzly | 4000
+[phone]
+table | Amount
+- Sale | $60,000
+- Expenses | (3,000)
+- Polar Bank | (45,000)
+- Kodiak | (8,000)
+- (total) Grizzly | $4,000
+```
+
 </MultipleChoice>
 
 ---
@@ -515,6 +689,25 @@ Bear Co. has 15 creditors and is generally not paying its debts as they come due
 
 When the debtor has 12 or more creditors, an involuntary petition needs at least 3 petitioning creditors whose unsecured, noncontingent, undisputed claims total at least the minimum, here \$21,050. With fewer than 12 creditors, 1 creditor holding that much may file alone. Bear has 15 creditors. The group of three owed \$24,500 in unsecured claims meets both tests; the other groups fail on the number of creditors, the total, or the unsecured portion.
 
+```drawing
+id: FIG-REG-00556
+# Two tests, and only one group passes both
+text: A table. One, owed $60,000, Creditors: 1; Unsecured: $60,000; Enough?: No. Three, owed $6,000 each, Creditors: 3; Unsecured: 18,000; Enough?: No. Three, with $35,000 secured, Creditors: 3; Unsecured: 5,000; Enough?: No. Three, with no collateral, Creditors: 3; Unsecured: 24,500; Enough?: Yes. It takes 3 creditors and $21,050 of unsecured claims.
+table Who files | Creditors | Unsecured | Enough?
+- One, owed $60,000 | 1 | $60,000 | No
+- Three, owed $6,000 each | 3 | 18,000 | No
+- Three, with $35,000 secured | 3 | 5,000 | No
+- Three, with no collateral | 3 | 24,500 | __Yes__
+small It takes 3 creditors and $21,050 of unsecured claims.
+[phone]
+table Creditors | Unsecured | Enough?
+- 1 | $60,000 | No
+- 3 | 18,000 | No
+- 3 | 5,000 | No
+- 3 | 24,500 | __Yes__
+small It takes 3 creditors and $21,050 of unsecured claims.
+```
+
 </MultipleChoice>
 
 ### The Automatic Stay {/* #the-automatic-stay */}
@@ -535,6 +728,19 @@ Ava, an individual, files a voluntary Chapter 7 petition on March 1. Several mat
   > A judgment won before the filing does not let a creditor keep collecting. The stay halts wage garnishments along with other collection efforts.
 
 Filing a petition creates an automatic stay that immediately halts most collection efforts against the debtor and its property, including lawsuits, foreclosures, repossessions, wage garnishments, and collection calls and letters. It applies to secured and unsecured creditors alike, and to creditors that already hold judgments. The stay does not stop criminal proceedings or the collection of domestic support obligations, so only the prosecution for writing bad checks may go on.
+
+```drawing
+id: FIG-REG-00557
+# The stay stops collection, not a prosecution
+text: Stops on March 1: The supplier's lawsuit; The car's repossession; The wage garnishment. Goes on: The criminal case over the bad checks.
+buckets
+- Stops on March 1
+  - The supplier's lawsuit
+  - The car's repossession
+  - The wage garnishment
+- __Goes on__
+  - The criminal case over // the bad checks
+```
 
 </MultipleChoice>
 
@@ -570,6 +776,23 @@ Each of the following debtors is behind on its debts and wants to keep its prope
   > Chapter 13 is only for individuals. A corporation that wants to keep operating while it restructures its debts files under Chapter 11, often under Subchapter V if it is small.
 
 Chapter 13, the adjustment of debts of an individual, is available only to individuals with regular income whose debts fall under limits that are adjusted every three years. The debtor keeps their property and pays creditors from future income under a 3- to 5-year plan. Ava meets every requirement. Ben is an individual but has no regular income, and a partnership and a corporation are not individuals, whatever their income; businesses restructure under Chapter 11 instead.
+
+```drawing
+id: FIG-REG-00558
+# Only Ava is a person with a regular income
+text: A table. Ava, An individual?: Yes; Regular income?: Yes; Chapter 13?: Yes. Ben, An individual?: Yes; Regular income?: No; Chapter 13?: No. Grizzly Partners, An individual?: No; Regular income?: Yes; Chapter 13?: No. Polar Co., An individual?: No; Regular income?: Yes; Chapter 13?: No.
+table Debtor | An individual? | Regular income? | Chapter 13?
+- Ava | Yes | Yes | __Yes__
+- Ben | Yes | No | No
+- Grizzly Partners | No | Yes | No
+- Polar Co. | No | Yes | No
+[phone]
+table Debtor | A person? | Income? | Open?
+- Ava | Yes | Yes | __Yes__
+- Ben | Yes | No | No
+- Grizzly | No | Yes | No
+- Polar | No | Yes | No
+```
 
 </MultipleChoice>
 
@@ -613,6 +836,19 @@ Ava, an individual, files a Chapter 7 petition on February 1. Which of the follo
 
 A Chapter 7 estate consists of the debtor's property as of the filing date. Property acquired afterward generally stays out, including gifts and earnings from services performed after filing. The exceptions are an inheritance, a divorce property settlement, and life insurance proceeds that the debtor acquires or becomes entitled to within 180 days after filing. The uncle's death on June 30, about five months after the filing, brings that inheritance into the estate. The aunt's death on September 15 came too late.
 
+```drawing
+id: FIG-REG-00559
+# One inheritance falls inside the 180 days
+text: A timeline. February 1: Ava files. June 30: Her uncle dies. July 31: Day 180. September 15: Her aunt dies. A period: Goes into the estate. A period: Ava keeps it.
+timeline -12..245
+- 0 w=300 February 1 ;; Ava files
+- 149 w=300 June 30 ;; Her uncle dies
+- 180 ^ w=300 July 31 ;; Day 180
+- 226 w=300 September 15 ;; Her aunt dies
+- span green 0..180 Goes into the estate
+- span gray 180..245 Ava keeps it
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00159">
@@ -629,6 +865,19 @@ Ben, an individual with a steady salary, is behind on his debts and is choosing 
   > A Chapter 13 estate includes the debtor's earnings after filing, which fund the 3- to 5-year plan.
 
 The two chapters draw the estate differently. A Chapter 7 estate is the debtor's property as of filing, plus a few kinds of property acquired within 180 days, and an individual's earnings from services performed after filing stay with the debtor, giving a fresh start. A Chapter 13 estate also includes the debtor's earnings and other property acquired after filing, because the debtor keeps their property and pays creditors from future income under the plan. Ben's wages would be in the estate only in a Chapter 13 case.
+
+```drawing
+id: FIG-REG-00560
+# Where the wages of the year after filing go
+text: A table. Creditors are paid from, Chapter 7: What Ben has now; Chapter 13: What Ben will earn. $60,000 of later wages, Chapter 7: Ben's own; Chapter 13: In the estate.
+table | Chapter 7 | Chapter 13
+- Creditors are paid from | What Ben has now | What Ben will earn
+- $60,000 of later wages | Ben's own | __In the estate__
+[phone]
+table | Chapter 7 | Chapter 13
+- Paid from | Property | Earnings
+- Wages | Ben's own | __In the estate__
+```
 
 </MultipleChoice>
 
@@ -701,6 +950,19 @@ The wage priority is limited to \$17,150 per employee. What total amount will th
 
 The bank is paid \$90,000 from its collateral, and its \$30,000 deficiency becomes a general unsecured claim. The \$150,000 from the other property pays the priority claims first: administrative expenses of \$15,000, wages of \$10,000 to Ava and \$17,150 (the cap) to Ben, and taxes of \$7,850, a total of \$50,000. The remaining \$100,000 goes to general unsecured claims of \$200,000: the bank's \$30,000, Ben's \$3,000 above the cap, and trade creditors' \$167,000. Each receives 50%, so the bank gets \$15,000 more, for a total of \$105,000.
 
+```drawing
+id: FIG-REG-00561
+# The bank is paid twice, and the second time only half
+text: Bars to compare. Polar's other property: $150,000: $50,000 (priority claims) and $100,000 (half of the $200,000 of general claims). The bank's loan: $120,000: $90,000 (from the equipment), $15,000 (50%) and $15,000 (unpaid).
+stack max=150000 Polar's other property: $150,000
+- gray 50000 $50,000 ;; Priority claims
+- dark 100000 $100,000 ;; Half of the $200,000 of general claims
+stack max=150000 The bank's loan: $120,000
+- green 90000 $90,000 ;; From the equipment
+- green 15000 $15,000 ;; 50%
+- (hatch) 15000 $15,000 ;; Unpaid
+```
+
 </MultipleChoice>
 
 ### Discharge {/* #discharge */}
@@ -733,6 +995,23 @@ Ava, an individual, files a Chapter 7 petition and receives a discharge. Which o
 
 A Chapter 7 discharge releases an individual from most debts that arose before the case, but several kinds survive, including domestic support obligations, debts for willful and malicious injury, and recent income taxes. An income tax is recent when its return was due within 3 years before the petition, so the tax due 18 months earlier survives. The tax whose return was due 4 years earlier and was filed on time is old enough to be discharged.
 
+```drawing
+id: FIG-REG-00562
+# A tax debt has to be old enough
+text: A table. Child support, Why: It always survives; Discharged?: No. Ramming a car on purpose, Why: Willful injury; Discharged?: No. Tax due 18 months before, Why: Within 3 years; Discharged?: No. Tax due 4 years before, Why: Older than 3 years; Discharged?: Yes.
+table Ava's debt | Why | Discharged?
+- Child support | It always survives | No
+- Ramming a car on purpose | Willful injury | No
+- Tax due 18 months before | Within 3 years | No
+- Tax due 4 years before | __Older than 3 years__ | Yes
+[phone]
+table Ava's debt | Why | Gone?
+- Child support | It survives | No
+- A rammed car | On purpose | No
+- Tax, 18 months | Recent | No
+- Tax, 4 years | __Over 3 years__ | Yes
+```
+
 </MultipleChoice>
 
 #### Reaffirmation Agreements {/* #reaffirmation-agreements */}
@@ -761,6 +1040,18 @@ On April 1, Ava, a Chapter 7 debtor, signs an agreement to reaffirm her \$12,000
   > This counts 60 days from the discharge. The period runs from the date the agreement was filed with the court.
 
 A debtor may rescind a reaffirmation agreement by notifying the creditor at any time before the discharge or within 60 days after the agreement is filed with the court, whichever is later. The agreement was filed on April 5, and 60 days later is June 4, which falls after the May 20 discharge. Ava may therefore rescind until June 4. If she does not, she remains personally liable on the car loan despite her discharge.
+
+```drawing
+id: FIG-REG-00563
+# The later of two dates is the last day
+text: A timeline. April 1: Ava signs. April 5: Filed with the court. May 20: Discharge. June 4: 60 days from April 5. A period: Ava may still rescind.
+timeline -4..74
+- 0 w=260 April 1 ;; Ava signs
+- 4 ^ w=320 April 5 ;; Filed with the court
+- 49 w=260 May 20 ;; Discharge
+- 64 w=280 __June 4__ ;; 60 days from April 5
+- span green 4..64 Ava may still rescind
+```
 
 </MultipleChoice>
 
@@ -821,6 +1112,17 @@ Polar Co. files a Chapter 7 petition on December 1. It was insolvent throughout 
 
 A preference is a transfer to a creditor on an existing debt, made while the debtor was insolvent, within 90 days before filing (1 year for an insider), that gives the creditor more than it would receive in a Chapter 7 liquidation. Only the repayment to the president meets every element: an officer is an insider, the June 1 payment falls within the 1-year window, the loan was an existing unsecured debt, and repaying it in full gave the president more than unsecured creditors will receive. The trustee can recover it and add it to the estate.
 
+```drawing
+id: FIG-REG-00564
+# Only the president's payment passes every test
+text: Questions in order. Did it pay an old debt? If no: November 15: cash on delivery. Was it within 90 days, or 1 year for an insider? If no: March 1: an unrelated bank. Did it give more than Chapter 7 would? If no: November 1: a secured lender. At the end: June 1: Polar's president.
+fork
+- Did it pay an old debt? | No > November 15: cash on delivery
+- Was it within 90 days, or 1 year for an insider? | No > March 1: an unrelated bank
+- Did it give more than Chapter 7 would? | No > November 1: a secured lender
+- (end) June 1: Polar's president
+```
+
 </MultipleChoice>
 
 ---
@@ -864,6 +1166,23 @@ Ben signs without pay as surety on Kodiak Corp.'s loan from Polar Bank. Without 
 
 A surety may raise a material modification of the debtor's obligation made without its consent. An unpaid surety is fully released by such a change; a paid surety is released if the change materially increases its risk. Extending the due date and raising the interest rate from 6% to 9% changed the obligation Ben agreed to guarantee, and he did not consent, so Ben, who signed without pay, is released. Polar Bank's claim is against Kodiak alone.
 
+```drawing
+id: FIG-REG-00565
+# Ben promised to stand behind a different loan
+text: A table. Due date, What Ben signed: The first date; What it became: One year later. Interest, What Ben signed: 6%; What it became: 9%. Ben's consent?, What Ben signed: Yes; What it became: No. Is Ben liable?, What it became: No.
+table | What Ben signed | What it became
+- Due date | The first date | One year later
+- Interest | 6% | 9%
+- Ben's consent? | Yes | __No__
+- (total) Is Ben liable? | | No
+[phone]
+table | Signed | Became
+- Due | First date | A year later
+- Interest | 6% | 9%
+- Consent? | Yes | __No__
+- (total) Liable? | | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00165">
@@ -880,6 +1199,18 @@ Ben, a sole proprietor, borrows \$40,000 from Polar Bank, and Grizzly Inc. and P
   > This ignores the \$12,000 Polar Bank received from the bankruptcy estate. A surety is liable only for what remains unpaid on the debt.
 
 A discharge releases the debtor from personal liability, but it does not affect anyone else who is liable on the same debt, and the debtor's bankruptcy is not a defense a surety can raise. The unpaid balance is \$40,000 - \$12,000 = \$28,000. Co-sureties share the loss among themselves in proportion to their limits, but each is liable to the creditor up to its own limit, so Polar Bank may collect all \$28,000 from Grizzly. Grizzly may then recover \$14,000, Panda's share, through contribution.
+
+```drawing
+id: FIG-REG-00566
+# Ben's discharge does not help Grizzly
+text: Bars to compare. The loan: $40,000: $12,000 (the trustee paid) and $28,000 (Grizzly can be asked for it all). Later, between the two sureties: $14,000 (Grizzly's share) and $14,000 (Panda's share).
+stack max=40000 The loan: $40,000
+- gray 12000 $12,000 ;; The trustee paid
+- green 28000 __$28,000__ ;; Grizzly can be asked for it all
+stack max=40000 Later, between the two sureties
+- green 14000 $14,000 ;; Grizzly's share
+- dark 14000 $14,000 ;; Panda's share
+```
 
 </MultipleChoice>
 
@@ -898,6 +1229,18 @@ On March 1, Panda Industries signs a security agreement giving Polar Bank a secu
 
 Polar Bank's interest attached on April 10, when it gave value, and was perfected at that moment because it had already filed. Kodiak's interest attached and was perfected by possession on March 15. Between two perfected interests, priority goes to the creditor that first filed or perfected, whichever it did earlier. Polar Bank filed on March 1, before Kodiak perfected on March 15, so Polar Bank has priority, even though its interest attached and became perfected later.
 
+```drawing
+id: FIG-REG-00567
+# The bank's place in line dates from its filing
+text: A timeline. Polar Bank files on March 1, Kodiak takes the painting on March 15, and Polar Bank lends on April 10. Polar Bank has its place in line since March 1, and Kodiak since March 15.
+timeline 0..10
+- 1 w=320 March 1 ;; Polar Bank files
+- 4 w=360 March 15 ;; Kodiak takes the painting
+- 8 w=320 April 10 ;; Polar Bank lends
+- span green row=1 1..10 Polar Bank: in line since March 1
+- span gray row=2 4..10 Kodiak: since March 15
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00167">
@@ -914,6 +1257,17 @@ Ava buys a \$10,000 piano for her home on credit from Polar Co., which keeps a p
   > Paying most of the price does not take away the secured party's right to repossess after a default. It means only that the collateral must be sold.
 
 After a default, a secured party may usually propose to keep the collateral in full satisfaction of the debt, and the proposal goes ahead unless the debtor objects within 20 days. For consumer goods, though, a secured party that has been paid 60% of the price or loan must sell the collateral within 90 days after taking possession. Ava has paid \$7,000 of \$10,000, or 70%, so Polar must sell the piano. A sale protects Ava: the piano is worth \$6,000 against a \$3,000 balance, so after Polar's expenses she should receive a surplus.
+
+```drawing
+id: FIG-REG-00568
+# Past 60%, Polar has to sell the piano
+text: Bars to compare. The price of the piano: $10,000: 70% (Ava has paid $7,000) and 30% (she owes $3,000). Enough to require a sale: 60%.
+stack max=10000 The price of the piano: $10,000
+- green 7000 __70%__ ;; Ava has paid $7,000
+- gray 3000 30% ;; She owes $3,000
+stack max=10000 Enough to require a sale
+- (hatch) 6000 60%
+```
 
 </MultipleChoice>
 
@@ -932,6 +1286,21 @@ Ben, an individual with a steady salary and 8 creditors, is generally not paying
 
 An involuntary petition is available only under Chapters 7 and 11. When the debtor has fewer than 12 creditors, one or more creditors whose unsecured, undisputed claims total at least the minimum may file. Ben has 8 creditors, and Polar Bank's \$25,000 unsecured claim exceeds the \$21,050 minimum, so Polar Bank may file an involuntary Chapter 7 petition alone. Chapter 13 is open only to an individual with regular income who chooses it; creditors cannot force a debtor into a repayment plan.
 
+```drawing
+id: FIG-REG-00569
+# With so few creditors, one large claim is enough
+text: A table. Creditors, Ben's case: 8; The rule: Under 12, so 1 may file. Claim, Ben's case: $25,000; The rule: At least $21,050. Chapter, Ben's case: 7; The rule: 7 or 11, never 13.
+table | Ben's case | The rule
+- Creditors | 8 | Under 12, so 1 may file
+- Claim | $25,000 | At least $21,050
+- Chapter | 7 | 7 or 11, never 13
+[phone]
+table | Here | The rule
+- Creditors | 8 | Under 12: 1 files
+- Claim | $25,000 | $21,050 or more
+- Chapter | 7 | 7 or 11, not 13
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00169">
@@ -949,6 +1318,19 @@ Polar Co., a corporation, is liquidated under Chapter 7. Polar Bank had lent Pol
 
 Perfection makes a security interest effective against third parties, including a bankruptcy trustee. Polar Bank never filed or took possession, so its interest was unperfected and gives it no claim to the equipment ahead of other creditors; it shares as a general unsecured creditor. The estate has \$50,000 + \$100,000 = \$150,000. Priority claims of \$25,000 + \$15,000 = \$40,000 are paid first, leaving \$110,000 for general unsecured claims of \$100,000 + \$100,000 = \$200,000, or 55 cents on the dollar. Polar Bank receives 55% × \$100,000 = \$55,000.
 
+```drawing
+id: FIG-REG-00570
+# With nothing filed, the bank waits with everybody else
+text: Bars to compare. What the trustee has: $150,000: $40,000 (priority claims), $55,000 (Polar Bank) and $55,000 (trade creditors). Polar Bank's claim: $100,000: 55% (paid) and 45% (not paid).
+stack max=150000 What the trustee has: $150,000
+- gray 40000 $40,000 ;; Priority claims
+- green 55000 __$55,000__ ;; Polar Bank
+- dark 55000 $55,000 ;; Trade creditors
+stack max=150000 Polar Bank's claim: $100,000
+- green 55000 55% ;; Paid
+- (hatch) 45000 45% ;; Not paid
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00170">
@@ -965,5 +1347,15 @@ Grizzly Inc. files a Chapter 7 petition. It has been insolvent for several years
   > Grizzly received nothing for the truck while it was insolvent, and the gift came within 2 years before filing.
 
 A fraudulent transfer is one made within 2 years before filing either with intent to hinder, delay, or defraud creditors, or for less than reasonably equivalent value while the debtor was insolvent. The gift of the truck 18 months before filing meets the second test, so the trustee can recover the truck or its value from the nephew. The warehouse sale was for full value, the supplier payment paid a real debt and was made outside the 90-day preference window, and the earlier gift falls outside the 2-year period.
+
+```drawing
+id: FIG-REG-00571
+# A gift, and a recent one
+text: Questions in order. Did Grizzly get fair value for it? If yes: The warehouse and the supplier. Was it within 2 years before filing? If no: The truck given 5 years before. At the end: The truck given 18 months before.
+fork
+- Did Grizzly get fair value for it? | Yes > The warehouse and the supplier
+- Was it within 2 years before filing? | No > The truck given 5 years before
+- (end) The truck given 18 months before
+```
 
 </MultipleChoice>

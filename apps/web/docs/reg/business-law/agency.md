@@ -42,6 +42,17 @@ Bear Co.'s president orally asks Lee to sell a parcel of Bear's land, and Lee ag
 
 An agency agreement generally needs neither a writing nor consideration, so Lee became Bear's agent when Lee agreed to help. The equal dignities rule is the exception: when the contract the agent will sign must be in writing under the Statute of Frauds, the agent's authority must also be in writing. A sale of land is such a contract, and Bear's authorization was only oral, so Polar cannot enforce the contract against Bear unless Bear ratifies it in writing, which it has not done.
 
+```drawing
+id: FIG-REG-00483
+# To sell land, the agent needs written authority too
+text: Questions in order. Must the contract that Lee signs be in writing? If no: Oral authority is enough. Is Lee's own authority in writing? If yes: Bear is bound. Did Bear ratify the sale in writing? If yes: Bear is bound. At the end: Bear is not bound.
+fork
+- Must the contract that Lee signs be in writing? | No > Oral authority is enough
+- Is Lee's own authority in writing? | Yes > Bear is bound
+- Did Bear ratify the sale in writing? | Yes > Bear is bound
+- (end) Bear is not bound
+```
+
 </MultipleChoice>
 
 ---
@@ -120,6 +131,23 @@ Lee, a Polar Co. warehouse clerk with no authority to buy, tells Kodiak Inc. tha
 
 Polar is bound only if Lee had actual or apparent authority. He had no express authority, and buying supplies is not reasonably necessary to a warehouse clerk's job, so he had no implied authority either. Apparent authority arises only from the principal's words or conduct toward the third party, and Polar said and did nothing to Kodiak. Lee's own claims and his self-printed card cannot create it. Polar is not bound unless it ratifies the order, and Kodiak's remedy is against Lee, who is personally liable for breaching his implied promise that he had authority.
 
+```drawing
+id: FIG-REG-00484
+# Authority has to come from Polar, not from Lee
+text: A table. Express, What it comes from: Polar's words to Lee; Lee: None. Implied, What it comes from: What a clerk's job needs; Lee: None. Apparent, What it comes from: Polar's signals to Kodiak; Lee: None. Lee's own words and card are not signals from Polar.
+table Authority | What it comes from | Lee
+- Express | Polar's words to Lee | None
+- Implied | What a clerk's job needs | None
+- Apparent | Polar's signals to Kodiak | None
+small Lee's own words and card are not signals from Polar.
+[phone]
+table Authority | Comes from | Lee
+- Express | Polar's orders | None
+- Implied | A clerk's job | None
+- Apparent | Polar's signals | None
+small Lee's own words and card are not signals from Polar.
+```
+
 </MultipleChoice>
 
 #### An Impostor in the Store {/* #an-impostor-in-the-store */}
@@ -144,6 +172,18 @@ Kodiak Inc. leaves its appliance showroom unstaffed over lunch, although it know
   > Respondeat superior covers the torts of employees within the scope of employment. The stranger never worked for Kodiak, wherever the loss took place.
 
 The stranger had no authority of any kind: Kodiak gave none, and it did nothing that made the stranger look like its agent. But a store whose own lack of care lets an impostor pose as its salesperson is liable to a customer who used ordinary care and was fooled. This is agency by estoppel. Kodiak knew that impostors were working nearby and still left its showroom unstaffed, so Lee can argue that Kodiak must bear the \$900 loss.
+
+```drawing
+id: FIG-REG-00485
+# No authority of any kind, and yet Kodiak may pay
+text: Questions in order. Did Kodiak give the stranger authority? If yes: Actual authority. Did Kodiak present the stranger as its agent? If yes: Apparent authority. Did Kodiak's own carelessness let it happen? If no: Kodiak is not liable. Was Lee careful? If no: Kodiak is not liable. At the end: Agency by estoppel.
+fork
+- Did Kodiak give the stranger authority? | Yes > Actual authority
+- Did Kodiak present the stranger as its agent? | Yes > Apparent authority
+- Did Kodiak's own carelessness let it happen? | No > Kodiak is not liable
+- Was Lee careful? | No > Kodiak is not liable
+- (end) __Agency by estoppel__
+```
 
 </MultipleChoice>
 
@@ -172,6 +212,17 @@ Bear Co.'s purchasing agent, who may spend up to \$10,000, contracts in Bear's n
   > The agent's lack of authority is what made the contract unauthorized in the first place. Ratification cures it, so Bear cannot rely on the agent's limit after ratifying.
 
 The agent had actual authority only for purchases up to \$10,000, so the \$18,000 contract did not bind Bear when it was signed. But the agent purported to act for Bear, and Bear later ratified: its president knew all the material facts and, instead of objecting, put the forklift to use for two months. Ratification may be implied from accepting the benefits of a contract, and it covers the entire transaction, so Bear is bound to pay the full \$18,000.
+
+```drawing
+id: FIG-REG-00486
+# Two months of use say yes to the whole price
+text: A timeline. The agent signs: $18,000, over the $10,000 limit. The president learns all the terms. Bear refuses: Too late. A period: Bear uses the forklift.
+timeline 0..10
+- 0 w=420 The agent signs ;; $18,000, over the $10,000 limit
+- 4 w=340 The president learns // all the terms
+- 9 w=300 Bear refuses ;; Too late
+- span green 4..9 Bear uses the forklift
+```
 
 </MultipleChoice>
 
@@ -212,6 +263,17 @@ Without authority, an agent signs a contract in Panda Industries' name to buy a 
 
 The agent had no authority, so the contract did not bind Panda when it was signed, and Polar was not bound either. A principal may ratify an unauthorized act, but the ratification must come before the third party withdraws. Polar withdrew on June 10, and Panda's ratification on June 12 came too late, even though Panda knew all the terms. No contract exists.
 
+```drawing
+id: FIG-REG-00487
+# Whoever acts first wins, and Polar acted first
+text: Questions in order. Did the agent sign in Panda's name? If no: Nothing to ratify. Did Panda know all the terms? If no: Panda could undo it. Did Polar withdraw before Panda ratified? If yes: No contract. At the end: Both are bound.
+fork
+- Did the agent sign in Panda's name? | No > Nothing to ratify
+- Did Panda know all the terms? | No > Panda could undo it
+- Did Polar withdraw before Panda ratified? | Yes > __No contract__
+- (end) Both are bound
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00102">
@@ -228,6 +290,18 @@ Without authority, Bear Co.'s sales agent contracts in its name to sell snowboar
   > Ratification generally releases the agent from liability to the third party for breaching the implied promise of authority, because the principal is now bound.
 
 The agent purported to act for Bear, and Bear's president ratified with full knowledge of the terms before Kodiak tried to withdraw. An effective ratification binds the principal and the third party as if the agent had been authorized from the start, so Kodiak must take and pay for the snowboards. Ratification also generally releases the agent, so Kodiak has no claim against him.
+
+```drawing
+id: FIG-REG-00488
+# Kodiak's chance to withdraw closed a month ago
+text: A timeline. The agent signs: Without authority. Bear ratifies: Knowing all the terms. Kodiak objects: A month too late. A period: Kodiak may withdraw. A period: Both are bound.
+timeline 0..10
+- 1 w=320 The agent signs ;; Without authority
+- 4 w=320 Bear ratifies ;; Knowing all the terms
+- 9 w=320 Kodiak objects ;; A month too late
+- span gray 1..4 Kodiak may withdraw
+- span green 4..10 Both are bound
+```
 
 </MultipleChoice>
 
@@ -263,6 +337,17 @@ Grizzly Partners authorizes an agent to sell a piece of its equipment for at lea
   > The sale was within the agent's actual authority, so it binds Grizzly, and the buyer acted in good faith. Grizzly's remedy is against the agent, not the buyer.
 
 An agent is a fiduciary. The duty of loyalty forbids secret profits, the duty of notification required the agent to report the real \$48,000 offer, and the duty of accounting requires her to account for all money she receives for Grizzly. The sale itself was authorized, because the price exceeded the \$40,000 minimum, so the buyer keeps the equipment. The agent must pay Grizzly the \$5,000 she kept, whether or not Grizzly can show any other loss.
+
+```drawing
+id: FIG-REG-00489
+# Everything the buyer paid belongs to Grizzly
+text: Bars to compare. What the buyer paid: $48,000: $43,000 (sent to Grizzly) and $5,000 (kept). The least Grizzly would take: $40,000: $40,000 (so the sale itself was authorized).
+stack max=48000 What the buyer paid: $48,000
+- gray 43000 $43,000 ;; Sent to Grizzly
+- green 5000 __$5,000__ ;; Kept
+stack max=48000 The least Grizzly would take: $40,000
+- gray 40000 $40,000 ;; So the sale itself was authorized
+```
 
 </MultipleChoice>
 
@@ -321,6 +406,25 @@ An agent authorized to spend up to \$50,000 buys \$45,000 of equipment for Grizz
   > This also charges Grizzly for the \$3,000 van repair. A principal need not indemnify an agent for a loss caused by the agent's own negligence.
 
 The purchase was within the agent's actual authority, so Grizzly, an undisclosed principal, is bound, and the agent was also personally liable to the seller. When the seller collected from the agent, Grizzly's duty to indemnify required it to repay her the \$45,000. Its duty to reimburse covers the \$1,200 of authorized travel costs. The \$3,000 van repair resulted from the agent's own careless driving, so she bears it, and the \$2,000 fee has already been paid. Grizzly owes \$45,000 + \$1,200 = \$46,200.
+
+```drawing
+id: FIG-REG-00490
+# Grizzly covers what she did for it, not her carelessness
+text: A table. Equipment, bought with authority, Amount: $45,000; Grizzly owes: $45,000. Travel, authorized, Amount: 1,200; Grizzly owes: 1,200. Van repair, her own carelessness, Amount: 3,000; Grizzly owes: 0. Fee, already paid, Amount: 2,000; Grizzly owes: 0. Total, Grizzly owes: $46,200.
+table The agent's claim | Amount | Grizzly owes
+- Equipment, bought with authority | $45,000 | $45,000
+- Travel, authorized | 1,200 | 1,200
+- Van repair, her own carelessness | 3,000 | __0__
+- Fee, already paid | 2,000 | 0
+- (total) Total | | $46,200
+[phone]
+table Her claim | Amount | Owed
+- Equipment | $45,000 | $45,000
+- Travel | 1,200 | 1,200
+- Careless driving | 3,000 | __0__
+- Fee, already paid | 2,000 | 0
+- (total) Total | | $46,200
+```
 
 </MultipleChoice>
 
@@ -382,6 +486,16 @@ Grizzly Partners authorizes an agent to buy a used forklift for up to \$30,000. 
 
 Grizzly is a partially disclosed principal: Polar knew the agent was acting for someone but not for whom. A principal is liable on a contract its agent makes with authority, and the agent had express authority to buy for up to \$30,000. Because Polar could not identify the principal, it relied on the agent's credit as well, so the agent is also liable. Polar can sue either one, though it can collect the \$28,000 only once.
 
+```drawing
+id: FIG-REG-00491
+# Polar knew of a client, but not which one
+text: Questions in order. Did Polar know there was a principal? If no: Undisclosed: both are liable. Did Polar know who it was? If yes: Disclosed: only Grizzly is liable. At the end: Partially disclosed: both are liable.
+fork
+- Did Polar know there was a principal? | No > Undisclosed: both are liable
+- Did Polar know who it was? | Yes > Disclosed: only Grizzly is liable
+- (end) Partially disclosed: both are liable
+```
+
 </MultipleChoice>
 
 #### When the Hidden Principal Enforces the Contract {/* #when-the-hidden-principal-enforces-the-contract */}
@@ -408,6 +522,16 @@ With authority from Bear Co., Ivy contracts in her own name to buy 500 sacks of 
   > A contract made for an undisclosed principal works in both directions. Polar could hold Bear or Ivy to it, and either of them may hold Polar to it.
 
 Bear is an undisclosed principal, and Ivy had actual authority to buy the cocoa. The contract binds Bear, and Bear may enforce it against Polar. Ivy, who is a party to it, may enforce it too. Polar's wish not to deal with a competitor does not matter, because it got a contract with the person it chose. The answer could change if Polar had asked and Ivy had falsely said that she was buying for herself: Polar might then cancel the contract for fraud.
+
+```drawing
+id: FIG-REG-00492
+# A principal that nobody mentioned can still enforce
+text: Questions in order. Did Ivy have authority to buy? If no: Only Ivy has a contract. Did Polar ask, and did Ivy lie? If yes: Polar might cancel for fraud. At the end: Bear or Ivy may enforce it.
+fork
+- Did Ivy have authority to buy? | No > Only Ivy has a contract
+- Did Polar ask, and did Ivy lie? | Yes > Polar might cancel for fraud
+- (end) Bear or Ivy may enforce it
+```
 
 </MultipleChoice>
 
@@ -445,6 +569,17 @@ Panda Industries writes to Grizzly Supply that Sam, its buyer, may order no more
   > Grizzly was not misled. So Sam had no apparent authority to bind Panda, and he broke no promise to Grizzly that he had authority.
 
 Sam had no actual authority for an \$18,000 order. He had no apparent authority either, because Panda's own letter told Grizzly where his authority stopped, so Panda is not bound, and it did not ratify the order. An agent who lacks authority is usually liable to the third party for breaching the implied promise of authority, but not to one who knew that the authority was missing. Grizzly knew, so nobody is liable to it.
+
+```drawing
+id: FIG-REG-00493
+# Grizzly knew exactly where Sam's authority stopped
+text: Bars to compare. The letter that Grizzly read: up to $10,000: $10,000 (Sam's authority). The order that Grizzly accepted: $18,000: $10,000 and $8,000 (over the limit, and Grizzly knew).
+stack max=18000 The letter that Grizzly read: up to $10,000
+- gray 10000 $10,000 ;; Sam's authority
+stack max=18000 The order that Grizzly accepted: $18,000
+- gray 10000 $10,000
+- green 8000 $8,000 ;; Over the limit, and __Grizzly knew__
+```
 
 </MultipleChoice>
 
@@ -504,6 +639,20 @@ Polar Co. forbids its sales staff to speed. A Polar salesperson, driving to a cu
 
 Under respondeat superior, an employer is liable for an employee's torts committed within the scope of employment. Driving to a customer meeting during work hours is the kind of work the salesperson was hired to do, and the pharmacy stop was a minor detour that ended when she resumed her route. Polar's ban on speeding does not take the accident outside the scope of employment. The salesperson remains liable too, so the pedestrian may sue either one, and Polar may seek reimbursement from her.
 
+```drawing
+id: FIG-REG-00494
+# A stop along the way does not end the job
+text: A timeline. Leaves for the meeting. Stops at a pharmacy. Back on the road. Hits a pedestrian. A period: Polar's work. A period: A detour. A period: Polar's work.
+timeline 0..10
+- 0.5 w=300 Leaves for // the meeting
+- 3 w=300 Stops at // a pharmacy
+- 5.5 w=300 Back on // the road
+- 8.5 w=300 __Hits a pedestrian__
+- span green 0.5..3 Polar's work
+- span gray 3..5.5 A detour
+- span green 5.5..10 Polar's work
+```
+
 </MultipleChoice>
 
 #### Coming Back from a Frolic {/* #coming-back-from-a-frolic */}
@@ -544,6 +693,21 @@ At noon, a Bear Co. repair technician leaves the day's route to watch a ball gam
 
 A trip of 30 miles to watch a ball game is a frolic, so it is outside the scope of employment. The employee comes back within it only by meaning to do the employer's work again and by being reasonably near the place and the hours of the job. In the ballpark's lot, the technician had only the intent, so the technician alone is liable for the dented car. On the next customer's street, both conditions were met, so Bear is liable for the cyclist's injury, and the technician is liable too.
 
+```drawing
+id: FIG-REG-00495
+# Back at work takes the intent and the place
+text: A table. Means to do Bear's work?, The parked car, 3:00: Yes; The cyclist, 4:00: Yes. Near the place of the job?, The parked car, 3:00: No, 30 miles away; The cyclist, 4:00: Yes, a customer's street. Who is liable?, The parked car, 3:00: The technician only; The cyclist, 4:00: Bear and the technician.
+table | The parked car, 3:00 | The cyclist, 4:00
+- Means to do Bear's work? | Yes | Yes
+- Near the place of the job? | No, 30 miles away | Yes, a customer's street
+- (total) Who is liable? | The technician only | __Bear and the technician__
+[phone]
+table | Car, 3:00 | Cyclist, 4:00
+- Means to work? | Yes | Yes
+- Near the job? | No | Yes
+- (total) Bear liable? | No | __Yes__
+```
+
 </MultipleChoice>
 
 #### Intentional Torts and Misrepresentations {/* #intentional-torts-and-misrepresentations */}
@@ -577,6 +741,21 @@ Panda Industries tells Lee, its warehouse security guard, never to use force. Wh
 
 An employer is liable for an employee's intentional torts committed within the scope of employment, including force used in doing the job the employee was hired for, even against the employer's instructions. Lee struck the stranger to protect Panda's warehouse, so Panda is liable for that injury, along with Lee. Lee punched the driver over a private debt that had nothing to do with his work, so that tort was outside the scope of employment, and only Lee is liable for it.
 
+```drawing
+id: FIG-REG-00496
+# The same guard, but two very different reasons
+text: A table. Why Lee used force, The stranger: To protect the warehouse; The driver: A gambling debt. Part of guarding?, The stranger: Yes; The driver: No. Who is liable?, The stranger: Panda and Lee; The driver: Lee only.
+table | The stranger | The driver
+- Why Lee used force | To protect the warehouse | A gambling debt
+- Part of guarding? | Yes | No
+- (total) Who is liable? | __Panda and Lee__ | Lee only
+[phone]
+table | Stranger | Driver
+- Why | To guard | A private debt
+- The job? | Yes | No
+- (total) Liable | __Panda, Lee__ | Lee only
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00108">
@@ -593,6 +772,19 @@ Ivy, an independent sales agent, sells forklifts for Bear Co. on commission and 
   > Ivy had authority to sell and describe the forklift, so Bear is liable for her statement about it, and Ivy is liable for her own fraud.
 
 A principal is liable for an agent's misrepresentations to a third party when the agent has actual or apparent authority to make statements on that subject. Ivy was authorized to sell Bear's forklifts, which includes describing their condition, so Bear is liable to Polar even though Ivy is an independent contractor and Bear knew nothing of the lie. Ivy is liable for her own fraud. Polar may rescind the purchase or recover damages.
+
+```drawing
+id: FIG-REG-00497
+# What makes Bear answer for the lie, and what does not
+text: It makes Bear liable: Ivy may sell its forklifts; So she may describe them. It does not help Bear: She sets her own hours; Bear knew nothing.
+buckets
+- It makes Bear liable
+  - Ivy may sell its forklifts
+  - So she may describe them
+- It does not help Bear
+  - She sets her own hours
+  - Bear knew nothing
+```
 
 </MultipleChoice>
 
@@ -631,6 +823,25 @@ Bear Co. pays Cub Courier \$12 per package to deliver its products within two da
   > This treats Bear as if it employed Cub's driver. Bear set only the result it wanted (packages delivered within two days), not how Cub did the work, so Cub is an independent contractor.
 
 The central test is control over how the work is done. Bear decided what it wanted (its packages delivered within two days) and paid by the package, but Cub supplied its own vans, chose and trained its own drivers, and planned its own routes, so Cub is an independent contractor. A principal is generally not liable for an independent contractor's torts, and none of the exceptions applies: delivering packages is not inherently dangerous, Bear kept no control over how the deliveries were made, and no nondelegable duty is involved. The driver is liable for his own negligence, and Cub, his employer, is liable under respondeat superior because he was making a delivery when the accident happened.
+
+```drawing
+id: FIG-REG-00498
+# Bear chose the result, and Cub chose how to get there
+text: A table. What to deliver, in two days, Bear: Yes. Which vans, Cub: Yes. Which drivers, and their training, Cub: Yes. Which routes, Cub: Yes. Liable to the cyclist?, Bear: No; Cub: Yes.
+table Who decided? | Bear | Cub
+- What to deliver, in two days | Yes |
+- Which vans | | Yes
+- Which drivers, and their training | | Yes
+- Which routes | | Yes
+- (total) Liable to the cyclist? | No | __Yes__
+[phone]
+table Who decided? | Bear | Cub
+- What, and by when | Yes |
+- Vans | | Yes
+- Drivers | | Yes
+- Routes | | Yes
+- (total) Liable? | No | __Yes__
+```
 
 </MultipleChoice>
 
@@ -682,6 +893,19 @@ Polar Co. hires Cub Roofing, an independent contractor, to replace its office ro
 
 A principal is generally not liable for the torts of an independent contractor. One exception is a principal who keeps control over how the work is done. Choosing the color and the finish date, refusing to pay for a bad roof, and paying half in advance all concern the result or the price. Telling the crew where to stack the shingles is control over the work itself, so Polar could be liable to the car's owner together with Cub.
 
+```drawing
+id: FIG-REG-00499
+# Only one of these facts is control over the work
+text: The result or the price: Choosing the color; Setting a finish date; Paying half in advance. How the work is done: Telling the crew where to stack the shingles.
+buckets
+- The result or the price
+  - Choosing the color
+  - Setting a finish date
+  - Paying half in advance
+- How the work is done
+  - Telling the crew where // to stack the shingles
+```
+
 </MultipleChoice>
 
 ---
@@ -709,6 +933,18 @@ Bear Co. signs a contract appointing Morgan its exclusive sales agent for a 2-ye
 
 Either party to an agency has the power to end it at any time: the principal by revocation and the agent by renunciation. Whether the party also has the right to end it depends on their contract. Bear's revocation ended Morgan's authority, but the contract promised her a 2-year term ending early only for cause, and she gave no cause. Bear therefore owes Morgan damages for breach of contract.
 
+```drawing
+id: FIG-REG-00500
+# Bear had the power to end it, but not the right
+text: A timeline. Start: A 2-year term. 6 months: Bear revokes, with no cause. 2 years: The term ends. A period: Agency. A period: No authority, but Bear owes damages.
+timeline 0..24
+- 0 w=300 Start ;; A 2-year term
+- 6 w=400 6 months ;; Bear revokes, with no cause
+- 24 w=300 2 years ;; The term ends
+- span gray 0..6 Agency
+- span green 6..24 No authority, but Bear owes damages
+```
+
 </MultipleChoice>
 
 ### By Operation of Law {/* #by-operation-of-law */}
@@ -731,6 +967,18 @@ As part of a loan, Morgan gives Polar Bank a security interest in her equipment 
   > The duty of loyalty forbids an ordinary agent from serving itself at the principal's expense. The point of an agency coupled with an interest is that the agent acts to protect its own interest.
 
 An agency coupled with an interest exists when the agent holds a property interest in the subject matter of the agency, such as a lender authorized to sell its collateral. The principal cannot revoke it, and it survives the principal's death or incapacity. Polar Bank's power to sell rests on its security interest in Morgan's equipment, so her revocation did not end it, and the bank may sell the equipment after her default.
+
+```drawing
+id: FIG-REG-00501
+# The bank's authority lasts as long as its interest
+text: A timeline. The loan: Equipment as collateral. Morgan revokes: No effect. Morgan defaults. The bank may sell. A period: The bank's authority to sell.
+timeline 0..10
+- 0.5 w=320 The loan ;; Equipment as collateral
+- 4 w=320 Morgan revokes ;; __No effect__
+- 7 w=320 Morgan defaults
+- 9.5 w=320 The bank // may sell
+- span green 0.5..10 The bank's authority to sell
+```
 
 </MultipleChoice>
 
@@ -781,6 +1029,16 @@ Bear Co.'s purchasing agent has bought supplies on credit from Kodiak Inc. for s
 
 When a principal ends an agency, the agent's actual authority ends at once, but apparent authority continues until third parties learn of the termination. A third party who dealt with the agent must receive actual notice; a published notice reaches only those who knew of the agency without having dealt with the agent. Kodiak had a long course of dealing with the agent and was never told, so Bear is bound to pay for the \$12,000 order. Bear's remedy is against the former agent.
 
+```drawing
+id: FIG-REG-00502
+# An old supplier has to be told in person
+text: Questions in order. Had Kodiak dealt with the agent before? If no: A published notice is enough. Was Kodiak itself told that he was fired? If yes: Bear is not liable. At the end: Bear is liable for the $12,000.
+fork
+- Had Kodiak dealt with the agent before? | No > A published notice is enough
+- Was Kodiak itself told that he was fired? | Yes > Bear is not liable
+- (end) Bear is liable for the $12,000
+```
+
 </MultipleChoice>
 
 ---
@@ -819,6 +1077,23 @@ Bear Co. authorizes Sam, age 17, in writing to sell its snowboards at listed pri
 
 An agent's acts bind the principal, so only the principal must have capacity to enter the contract; a minor can serve as an agent. Bear, a corporation with full capacity, gave Sam express written authority to sell at its listed prices, and Sam sold at those prices. The contract binds Bear and Polar, and Sam's age gives Bear no way out.
 
+```drawing
+id: FIG-REG-00503
+# Sam's age would matter only if Sam were the seller
+text: A table. Role, Bear Co.: Principal; Sam: Agent. Bound by the contract?, Bear Co.: Yes; Sam: No. Has to have capacity?, Bear Co.: Yes; Sam: No. Has capacity?, Bear Co.: Yes; Sam: No, age 17.
+table | Bear Co. | Sam
+- Role | Principal | Agent
+- Bound by the contract? | Yes | No
+- Has to have capacity? | Yes | __No__
+- (total) Has capacity? | Yes | No, age 17
+[phone]
+table | Bear Co. | Sam, 17
+- Role | Principal | Agent
+- Bound? | Yes | No
+- Needs capacity? | Yes | __No__
+- (total) Has it? | Yes | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00114">
@@ -835,6 +1110,17 @@ Panda Industries tells Lee, a store manager, not to order more than \$5,000 of g
   > Kodiak can hold Panda to the order through Lee's apparent authority, and Lee's breach of the duty of obedience makes him liable to Panda.
 
 Panda's express instruction limited Lee's actual authority, so he had no actual authority for an \$8,000 order. But by making Lee a store manager, a position whose holders customarily buy inventory, Panda led Kodiak reasonably to believe he had that authority, and Kodiak knew nothing of the private limit. Lee therefore had apparent authority, and Panda is bound for the full \$8,000. Between Panda and Lee, Lee breached his duty of obedience by ignoring a reasonable instruction, so he is liable to Panda for any loss that results.
+
+```drawing
+id: FIG-REG-00504
+# Kodiak could see the job, but not the limit
+text: Bars to compare. What Panda told Lee: no more than $5,000: $5,000 (actual authority) and $3,000 (Lee answers to Panda). What Kodiak saw: a store manager: $8,000 (apparent authority: Panda is bound).
+stack max=8000 What Panda told Lee: no more than $5,000
+- gray 5000 $5,000 ;; Actual authority
+- (hatch) 3000 $3,000 ;; Lee answers to Panda
+stack max=8000 What Kodiak saw: a store manager
+- green 8000 $8,000 ;; Apparent authority: __Panda is bound__
+```
 
 </MultipleChoice>
 
@@ -853,6 +1139,17 @@ Bear Co. asks Dana, an equipment broker who works on commission, to find a buyer
 
 A principal must pay the agreed compensation or, when none was agreed, the reasonable value of the agent's services, and it must reimburse expenses the agent paid with authority. Dana is a professional broker who works for commissions, so she did not act for free. The reasonable value of her services is the customary 6% commission: 6% × \$200,000 = \$12,000. Bear also authorized the advertising, so it must reimburse the \$800. Bear owes \$12,000 + \$800 = \$12,800.
 
+```drawing
+id: FIG-REG-00505
+# With no agreed fee, custom sets the price
+text: Bars to compare. What Dana asks for: 10%: $20,000. What brokers in the area charge: 6%: $12,000. Bear also owes the $800 of ads that it authorized: $12,800.
+stack max=20000 What Dana asks for: 10%
+- (hatch) 20000 $20,000
+stack max=20000 What brokers in the area charge: 6%
+- green 12000 __$12,000__
+small Bear also owes the $800 of ads that it authorized: $12,800.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00116">
@@ -869,6 +1166,16 @@ Polar Co. authorizes an agent to buy a printing press for no more than \$50,000.
   > The contract cannot be split into the part the agent was authorized to make and the rest. Polar is not bound at all, so the agent is liable for the whole contract.
 
 With an undisclosed principal, the third party believes it is dealing with the agent alone, so the agent is always liable on the contract. The principal is also bound only if the agent had actual authority, because apparent authority depends on the third party's belief about a principal it never knew existed. Polar authorized purchases up to \$50,000, and the agent agreed to pay \$65,000, so Polar is not bound, and Kodiak's remedy is against the agent alone.
+
+```drawing
+id: FIG-REG-00506
+# A hidden principal cannot look as if it gave authority
+text: Questions in order. Did Kodiak know that there was a principal? If yes: Apparent authority is possible. Did Polar authorize $65,000? If yes: Polar and the agent are liable. At the end: Only the agent is liable.
+fork
+- Did Kodiak know that there was a principal? | Yes > Apparent authority is possible
+- Did Polar authorize $65,000? | Yes > Polar and the agent are liable
+- (end) Only the agent is liable
+```
 
 </MultipleChoice>
 
@@ -887,6 +1194,21 @@ A Bear Co. driver runs a stop sign while making deliveries and injures a cyclist
 
 Under respondeat superior, Bear is liable for its driver's negligence within the scope of employment, and the driver remains liable for his own tort, so the cyclist could collect from either. Between Bear and the driver, however, the loss falls on the one at fault. A principal owes no indemnity for an agent's own negligence; instead, the agent must indemnify the principal that had to pay for the agent's wrong. Bear may recover the full \$60,000 from the driver.
 
+```drawing
+id: FIG-REG-00507
+# Bear pays first, but the loss ends with the driver
+text: A table. Pays the cyclist, Bear: ($60,000); The driver: $0. The driver repays Bear, Bear: 60,000; The driver: (60,000). Who bears the loss?, Bear: $0; The driver: ($60,000).
+table | Bear | The driver
+- Pays the cyclist | ($60,000) | $0
+- The driver repays Bear | 60,000 | (60,000)
+- (total) Who bears the loss? | $0 | __($60,000)__
+[phone]
+table | Bear | Driver
+- To the cyclist | ($60,000) | $0
+- Driver to Bear | 60,000 | (60,000)
+- (total) In the end | $0 | __($60,000)__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00118">
@@ -903,5 +1225,17 @@ Polar Co.'s advertisements in an industry magazine named Jo as its purchasing ag
   > The advertisements created apparent authority, but Polar withdrew it by publishing the notice before Jo placed the order. Grizzly could no longer rely on them.
 
 Polar's advertisements gave Jo apparent authority as to everyone who saw them. When Polar fired Jo, his actual authority ended at once, but his apparent authority continued until third parties received the notice the law requires. Those who had dealt with the agent need actual notice; those who only knew of the agency, like Grizzly, are cut off by constructive notice, such as a notice in a trade publication, whether or not they read it. Polar published the notice before Jo placed the order, so Jo had no authority of any kind, and Grizzly must look to Jo.
+
+```drawing
+id: FIG-REG-00508
+# The notice ended what the ads had started
+text: A timeline. The ads: Grizzly sees them. Polar fires Jo: A notice in the magazine. Jo orders: Polar is not bound. A period: Apparent authority. A period: No authority of any kind.
+timeline 0..10
+- 0.5 w=320 The ads ;; Grizzly sees them
+- 5 w=360 Polar fires Jo ;; A notice in the magazine
+- 9 w=320 Jo orders ;; __Polar is not bound__
+- span gray 0.5..5 Apparent authority
+- span green 5..10 No authority of any kind
+```
 
 </MultipleChoice>

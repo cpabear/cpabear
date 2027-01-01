@@ -311,6 +311,8 @@ def read(paths):
                 wrong.append(f"the title has {len(lines[0]) - 2} characters, over {TITLE}")
             if not adds_up(lines):
                 wrong.append("the columns of its bridge do not add up")
+            if re.search(r"^columns\b[^\n]*(?:\n- [^\n]*)*\n- [^\n]*\|\s*(?:green|gray|dark) ", body, re.M):
+                wrong.append("a color in its columns goes before the label, not before the amount")
             if BANNED.search(body):
                 wrong.append(f"banned character {BANNED.search(body)[0]!r}")
             for problem in wrong:
@@ -322,7 +324,7 @@ def read(paths):
                 print(f"{question}: {count} words, which is a lot")
             odd = strange(body, found[question][1])
             if odd:
-                print(f"{question}: check {', '.join(f'{n:,g}' for n in odd)}, which the question does not give")
+                print(f"{question}: check {', '.join(f'{n:,.12g}' for n in odd)}, which the question does not give")
             lines = for_phone(lines)
             if not any(line.startswith("text:") for line in lines):
                 NAMES.clear()

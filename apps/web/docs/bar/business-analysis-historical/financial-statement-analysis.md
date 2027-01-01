@@ -90,6 +90,16 @@ What was the percentage change in Grizzly's net revenue from Year 2 to Year 3?
 
 Horizontal analysis measures each change against the prior period: (\$3,240,000 - \$2,700,000) ÷ \$2,700,000 = 20.0%. Revenue grew 12.5% from Year 1 to Year 2 (\$300,000 ÷ \$2,400,000), so growth sped up in Year 3. Net income is not needed for the revenue trend.
 
+```drawing
+id: FIG-BAR-00445
+# Each year's growth is measured from the year before
+text: Columns. Year 1: $2,400,000. Year 2, up 12.5%: $2,700,000. Year 3, up 20.0%: $3,240,000.
+columns h=360 $
+- gray Year 1 | 2400000
+- gray Year 2, // up 12.5% | 2700000
+- green Year 3, // up 20.0% | 3240000
+```
+
 </MultipleChoice>
 
 #### Trend Indexes and a Base Year {/* #trend-indexes-and-a-base-year */}
@@ -127,6 +137,20 @@ Using Year 1 as the base year, what is Panda's Year 3 trend index for operating 
   > Year 3 operating expenses of \$270,000 are 1.35 times the Year 1 base of \$200,000, an index of 135.0.
 
 The trend index is the current amount divided by the base year amount, times 100: \$270,000 ÷ \$200,000 × 100 = 135.0. Sales have an index of 128.0 in Year 3 (\$640,000 ÷ \$500,000), so operating expenses grew faster than sales. The same was true in Year 2, when the indexes were 118.0 for operating expenses and 112.0 for sales.
+
+```drawing
+id: FIG-BAR-00446
+# Expenses have pulled away from sales since Year 1
+text: Two trend indexes that both start at 100.0 in Year 1. Operating expenses rise to 118.0 in Year 2 and 135.0 in Year 3. Sales rise to 112.0 and then 128.0.
+chart h=480 x=1..3.8 y=90..140:10 xt="1 Year 1, 2 Year 2, 3 Year 3"
+- line gray 1,100 2,112 3,128 ;; Sales: 128.0
+- line green 1,100 2,118 3,135 ;; Expenses: 135.0
+[phone]
+table Trend index | Sales | Expenses
+- Year 1 | 100.0 | 100.0
+- Year 2 | 112.0 | 118.0
+- Year 3 | 128.0 | __135.0__
+```
 
 </MultipleChoice>
 
@@ -172,6 +196,18 @@ Polar Inc. reported net revenue of \$800,000 and cost of goods sold of \$480,000
   > This is cost of goods sold as a percentage of Year 2 revenue (\$576,000 ÷ \$1,000,000). The gross margin is what remains of revenue after cost of goods sold.
 
 Horizontal analysis gives the Year 2 amounts: revenue of \$800,000 × 1.25 = \$1,000,000 and cost of goods sold of \$480,000 × 1.20 = \$576,000. Vertical analysis then expresses gross profit of \$424,000 as a percentage of the same year's revenue: 42.4%, up from 40.0% in Year 1 because revenue grew faster than cost of goods sold. The growth in operating expenses affects operating income but not gross margin.
+
+```drawing
+id: FIG-BAR-00447
+# Cost grew more slowly than revenue, so the margin widened
+text: Bars to compare. Year 1: revenue of $800,000: $480,000 (cost of goods sold) and $320,000, or 40.0% (gross profit). Year 2: revenue of $1,000,000: $576,000 (cost of goods sold) and $424,000, or 42.4% (gross profit).
+stack max=1000000 Year 1: revenue of $800,000
+- gray 480000 $480,000 ;; Cost of goods sold
+- green 320000 $320,000, or 40.0% ;; Gross profit
+stack max=1000000 Year 2: revenue of $1,000,000
+- gray 576000 $576,000 ;; Cost of goods sold
+- green 424000 $424,000, or 42.4% ;; Gross profit
+```
 
 </MultipleChoice>
 
@@ -264,6 +300,17 @@ What was Panda's quick ratio at December 31, Year 2?
 
 Quick assets are \$45,000 + \$30,000 + \$75,000 = \$150,000. Current liabilities are \$90,000 + \$30,000 + \$30,000 = \$150,000, so the quick ratio is 1.00. The current ratio, which adds inventory and prepaid insurance, is \$280,000 ÷ \$150,000 = 1.87. Much of Panda's comfortable current ratio rests on \$130,000 of inventory and prepaid insurance, which the quick ratio strips out.
 
+```drawing
+id: FIG-BAR-00448
+# The quick assets just match what is due
+text: Panda Industries' current assets of $280,000: $150,000 of cash, short-term investments, and net receivables, and $130,000 of inventory and prepaid insurance. Current liabilities are $150,000, the same as the quick assets.
+stack max=280000 Current assets: $280,000
+- green 150000 $150,000 ;; Cash, investments, and receivables
+- gray 130000 $130,000 ;; Inventory and prepaid insurance
+stack max=280000 Current liabilities
+- dark 150000 $150,000
+```
+
 </MultipleChoice>
 
 ### Profitability Ratios {/* #profitability-ratios */}
@@ -308,6 +355,17 @@ Cub Entertainment reported net income of \$180,000 on net revenue of \$1,500,000
   > Average stockholders' equity is (\$700,000 + \$800,000) ÷ 2 = \$750,000, and \$180,000 ÷ \$750,000 = 24.0%.
 
 Return on equity is net income divided by average stockholders' equity: \$180,000 ÷ \$750,000 = 24.0%. Return on assets is \$180,000 ÷ \$1,200,000 = 15.0%. The gap between the two reflects leverage: average assets are 1.6 times average equity, and 15.0% × 1.6 = 24.0%.
+
+```drawing
+id: FIG-BAR-00449
+# The owners put up only part of the assets that earn
+text: Bars to compare. Average assets: $1,200,000: $750,000 (from the owners) and $450,000 (from creditors). Net income: $180,000 (24.0% of the owners' part, 15.0% of it all).
+stack max=1200000 Average assets: $1,200,000
+- green 750000 $750,000 ;; From the owners
+- gray 450000 $450,000 ;; From creditors
+stack max=1200000 Net income
+- dark 180000 $180,000 ;; 24.0% of the owners' part, 15.0% of it all
+```
 
 </MultipleChoice>
 
@@ -355,6 +413,23 @@ Grizzly Inc. reported the following for Year 2: net income of \$300,000, income 
   > This also adds back depreciation, which gives EBITDA coverage of \$540,000 ÷ \$80,000. Times interest earned uses EBIT, which is after depreciation.
 
 Times interest earned is EBIT divided by interest expense. Working back from net income, EBIT = \$300,000 + \$100,000 of income tax + \$80,000 of interest = \$480,000, and \$480,000 ÷ \$80,000 = 6.00x. The principal repayments are not interest and do not enter the ratio; a measure of total debt service would include them.
+
+```drawing
+id: FIG-BAR-00450
+# A year's earnings cover the interest six times
+text: Grizzly Inc.'s earnings before interest and taxes of $480,000: $300,000 of net income, $100,000 of income tax, and $80,000 of interest. Six blocks of $80,000 fit beside it.
+stack max=480000 Earnings before interest and taxes: $480,000
+- gray 300000 $300,000 ;; Net income
+- gray 100000 $100,000 ;; Income tax
+- green 80000 $80,000 ;; Interest
+stack max=480000 The $80,000 of interest, six times over
+- green 80000
+- gray 80000
+- gray 80000
+- gray 80000
+- gray 80000
+- gray 80000
+```
 
 </MultipleChoice>
 
@@ -409,6 +484,16 @@ Cub Entertainment's Year 2 sales were \$1,200,000, of which \$240,000 were cash 
 
 Receivables turnover is net credit sales divided by average net receivables: (\$1,200,000 - \$240,000) ÷ [(\$100,000 + \$140,000) ÷ 2] = \$960,000 ÷ \$120,000 = 8.0 times. Days sales outstanding is 365 ÷ 8.0 = 45.6 days. If Cub's credit terms are net 30, customers are paying about two weeks late on average.
 
+```drawing
+id: FIG-BAR-00451
+# Cash sales never become receivables
+text: A bar. Sales of $1,200,000: $960,000 (on credit: 8.0 times the average receivables) and $240,000 (in cash: left out). 365 days ÷ 8.0 is 45.6 days.
+stack max=1200000 Sales of $1,200,000
+- green 960000 $960,000 ;; On credit: 8.0 times the average receivables
+- (hatch) 240000 $240,000 ;; In cash: left out
+small 365 days ÷ 8.0 is 45.6 days.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00008">
@@ -425,6 +510,22 @@ Polar Inc. reported Year 2 net sales of \$2,190,000 and cost of goods sold of \$
   > This divides cost of goods sold by ending inventory of \$230,000 instead of the average. When both balances are given, a turnover ratio uses their average.
 
 Average inventory is (\$170,000 + \$230,000) ÷ 2 = \$200,000. Inventory turnover is cost of goods sold divided by average inventory, \$1,460,000 ÷ \$200,000 = 7.3 times, so Polar holds its inventory for 365 ÷ 7.3 = 50.0 days on average. Whether that is good depends on its industry and its own trend.
+
+```drawing
+id: FIG-BAR-00452
+# One stock of goods lasts Polar 50 days
+text: A year of 365 days as a bar, cut into stretches of 50 days. Polar's inventory turns over 7.3 times: seven full stretches and a short one.
+stack max=365 365 days, in which the inventory turns 7.3 times
+- green 50 50 days
+- gray 50
+- gray 50
+- gray 50
+- gray 50
+- gray 50
+- gray 50
+- gray 15
+small $1,460,000 of cost ÷ $200,000 of average inventory is 7.3.
+```
 
 </MultipleChoice>
 
@@ -474,6 +575,23 @@ Kodiak Partners uses LIFO. For Year 2 it reported sales of \$5,000,000, cost of 
 
 FIFO cost of goods sold is LIFO cost of goods sold less the increase in the LIFO reserve during the year: \$3,800,000 - (\$350,000 - \$250,000) = \$3,700,000. Gross profit on a FIFO basis is \$5,000,000 - \$3,700,000 = \$1,300,000, or 26.0% of sales, against 24.0% as reported. Operating expenses do not affect the gross margin.
 
+```drawing
+id: FIG-BAR-00453
+# FIFO takes the growth of the reserve out of cost
+text: A table. Sales, As reported, LIFO: $5,000,000; On a FIFO basis: $5,000,000. Cost of goods sold, As reported, LIFO: (3,800,000); On a FIFO basis: (3,700,000). Gross profit, As reported, LIFO: $1,200,000; On a FIFO basis: $1,300,000. Gross margin, As reported, LIFO: 24.0%; On a FIFO basis: 26.0%.
+table Year 2 | As reported, LIFO | On a FIFO basis
+- Sales | $5,000,000 | $5,000,000
+- Cost of goods sold | (3,800,000) | __(3,700,000)__
+- (total) Gross profit | $1,200,000 | $1,300,000
+- Gross margin | 24.0% | 26.0%
+[phone]
+table In thousands | LIFO | FIFO
+- Sales | $5,000 | $5,000
+- Cost of goods sold | (3,800) | __(3,700)__
+- (total) Gross profit | $1,200 | $1,300
+- Gross margin | 24.0% | 26.0%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00010">
@@ -490,6 +608,23 @@ Polar Inc. uses LIFO, and a competitor that is identical in every other way uses
   > The current ratio is right, but turnover is higher under LIFO, because cost of goods sold is higher and inventory is lower.
 
 When prices rise, LIFO charges the most recent costs to cost of goods sold and leaves older, lower costs in inventory. Polar's cost of goods sold is higher and its inventory lower than its competitor's, so its inventory turnover is higher. With taxes ignored, current liabilities are the same for both companies, so Polar's lower inventory gives it a lower current ratio. Restating Polar on a FIFO basis with its LIFO reserve removes both differences.
+
+```drawing
+id: FIG-BAR-00454
+# When prices rise, LIFO leaves the old costs in inventory
+text: A table. Cost of goods sold, Polar, on LIFO: New, higher costs; Competitor, on FIFO: Older, lower costs. Inventory, Polar, on LIFO: Old, lower costs; Competitor, on FIFO: Newer, higher costs. Inventory turnover, Polar, on LIFO: Higher; Competitor, on FIFO: Lower. Current ratio, Polar, on LIFO: Lower; Competitor, on FIFO: Higher.
+table | Polar, on LIFO | Competitor, on FIFO
+- Cost of goods sold | New, higher costs | Older, lower costs
+- Inventory | Old, lower costs | Newer, higher costs
+- Inventory turnover | __Higher__ | Lower
+- Current ratio | __Lower__ | Higher
+[phone]
+table | LIFO | FIFO
+- Cost of goods sold | New, higher | Older, lower
+- Inventory | Old, lower | Newer, higher
+- Turnover | __Higher__ | Lower
+- Current ratio | __Lower__ | Higher
+```
 
 </MultipleChoice>
 
@@ -543,6 +678,19 @@ Bear's return on average equity rose from 20% in Year 1 to 30% in Year 2. Which 
   > Equity fell while assets grew, so liabilities rose relative to equity. Debt-to-equity went up, from 0.67 to 1.50.
 
 The three-component DuPont model multiplies net profit margin, asset turnover, and the equity multiplier. For Bear, Year 1 is 8% × 1.5 × 1.67 = 20%, and Year 2 is 8% × 1.5 × 2.50 = 30%. Margin and turnover did not change, so the whole increase came from leverage. A higher ROE that comes from more debt brings more financial risk, which is why an analyst decomposes ROE before calling it an improvement.
+
+```drawing
+id: FIG-BAR-00455
+# The same operations, resting on less equity
+text: Bars to compare. Year 1: assets are 1.67 times equity: $600,000 (equity) and $400,000 (liabilities). Year 2: assets are 2.50 times equity: $440,000 (equity) and $660,000 (liabilities). Net profit margin, 8%, and asset turnover, 1.5, did not change.
+stack max=1100000 Year 1: assets are 1.67 times equity
+- green 600000 $600,000 ;; Equity
+- gray 400000 $400,000 ;; Liabilities
+stack max=1100000 Year 2: assets are 2.50 times equity
+- green 440000 $440,000 ;; Equity
+- gray 660000 $660,000 ;; Liabilities
+small Net profit margin, 8%, and asset turnover, 1.5, did not change.
+```
 
 </MultipleChoice>
 
@@ -617,6 +765,16 @@ For Year 2, Polar Inc. reported a net profit margin of 6%, an operating margin o
 
 The three-component DuPont model multiplies net profit margin, asset turnover, and the equity multiplier. Because assets equal liabilities plus equity, average assets are 1.5 + 1 = 2.5 times average equity, so ROE = 6% × 1.5 × 2.5 = 22.5%. In dollars, if revenue were \$3,000,000, net income would be \$180,000, average assets \$2,000,000, and average equity \$800,000, and \$180,000 ÷ \$800,000 = 22.5%. The operating margin is not needed, because the three-component model starts from the net profit margin.
 
+```drawing
+id: FIG-BAR-00456
+# Each dollar of equity carries $2.50 of assets
+text: A bar. Average assets, for each $1.00 of equity: $1.00 (equity) and $1.50 (liabilities). 6% margin × 1.5 turnover × 2.5 is 22.5%.
+stack max=2.5 Average assets, for each $1.00 of equity
+- green 1 $1.00 ;; Equity
+- gray 1.5 $1.50 ;; Liabilities
+small 6% margin × 1.5 turnover × 2.5 is 22.5%.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00013">
@@ -633,6 +791,15 @@ For Year 2, Kodiak Partners reported revenue of \$2,000,000, earnings before int
   > Earnings before taxes are \$300,000 - \$60,000 = \$240,000, and \$240,000 ÷ \$300,000 of EBIT = 0.80.
 
 The interest burden is EBT ÷ EBIT: Kodiak keeps 80% of its operating income after paying interest. The full decomposition is tax burden 0.75 (\$180,000 ÷ \$240,000) × interest burden 0.80 × operating margin 15% (\$300,000 ÷ \$2,000,000) × asset turnover 1.25 (\$2,000,000 ÷ \$1,600,000) × financial leverage 2.0 (\$1,600,000 ÷ \$800,000) = 22.5%, which matches net income of \$180,000 ÷ average equity of \$800,000. A lower interest burden ratio means more of operating income goes to lenders, which offsets part of the boost that leverage gives ROE.
+
+```drawing
+id: FIG-BAR-00457
+# Interest takes a fifth of Kodiak's operating income
+text: A bar. Earnings before interest and taxes: $300,000: $240,000, or 80% (left before taxes) and $60,000 (interest).
+stack max=300000 Earnings before interest and taxes: $300,000
+- green 240000 $240,000, or 80% ;; Left before taxes
+- dark 60000 $60,000 ;; Interest
+```
 
 </MultipleChoice>
 
@@ -665,6 +832,21 @@ Grizzly Inc.'s Eastern division had Year 2 sales of \$8,000,000, operating incom
 
 ROI is operating margin times asset turnover. The margin is \$800,000 ÷ \$8,000,000 = 10% in both years. Turnover rises from \$8,000,000 ÷ \$5,000,000 = 1.6 to \$8,000,000 ÷ \$4,000,000 = 2.0, so ROI rises from 16.0% to 20.0%, which is also \$800,000 ÷ \$4,000,000. Interest on corporate debt is left out, because ROI measures operating performance.
 
+```drawing
+id: FIG-BAR-00458
+# The same income from fewer assets
+text: A table. Operating income, Year 2: $800,000; Year 3: $800,000. Average operating assets, Year 2: 5,000,000; Year 3: 4,000,000. Return on investment, Year 2: 16.0%; Year 3: 20.0%.
+table Eastern division | Year 2 | Year 3
+- Operating income | $800,000 | $800,000
+- Average operating assets | 5,000,000 | __4,000,000__
+- (total) Return on investment | 16.0% | 20.0%
+[phone]
+table In thousands | Year 2 | Year 3
+- Income | $800 | $800
+- Assets | 5,000 | __4,000__
+- (total) Return | 16.0% | 20.0%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00015">
@@ -681,6 +863,15 @@ Kodiak Partners' Western division has an operating margin of 8% and an asset tur
   > This is operating income before the charge for the division's assets. Residual income subtracts the minimum required return on average operating assets.
 
 Residual income is operating income minus the minimum required return on average operating assets. Sales are asset turnover times assets, 2.0 × \$3,000,000 = \$6,000,000, and operating income is 8% × \$6,000,000 = \$480,000, an ROI of 16%. The charge is 10% × \$3,000,000 = \$300,000, so residual income is \$180,000, which is also (16% - 10%) × \$3,000,000. Last year's sales growth does not enter the calculation.
+
+```drawing
+id: FIG-BAR-00459
+# What is left after a charge for the assets
+text: A bar. Operating income: 8% of $6,000,000 of sales: $300,000 (the charge: 10% of $3,000,000 of assets) and $180,000 (residual income).
+stack max=480000 Operating income: 8% of $6,000,000 of sales
+- gray 300000 $300,000 ;; The charge: 10% of $3,000,000 of assets
+- green 180000 $180,000 ;; Residual income
+```
 
 </MultipleChoice>
 
@@ -756,6 +947,23 @@ Which line item's variance should Polar investigate?
 
 Polar's policy requires a variance to be material on both measures. Sales revenue (\$30,000, 0.75%) and cost of goods sold (\$25,000, 1.04%) pass only the dollar test, and office supplies (\$6,000, 50%) passes only the percentage test. Marketing expense, \$35,000 over a \$300,000 budget (11.7%), passes both, so it is the one to explain, with its direction and a likely cause, such as a campaign launched earlier than planned.
 
+```drawing
+id: FIG-BAR-00460
+# Only marketing passes both of Polar's tests
+text: A table. Sales revenue, Over $20,000?: $30,000, yes; Over 5%?: 0.75%, no. Cost of goods sold, Over $20,000?: $25,000, yes; Over 5%?: 1.04%, no. Marketing expense, Over $20,000?: $35,000, yes; Over 5%?: 11.7%, yes. Office supplies, Over $20,000?: $6,000, no; Over 5%?: 50%, yes.
+table Variance | Over $20,000? | Over 5%?
+- Sales revenue | $30,000, yes | 0.75%, no
+- Cost of goods sold | $25,000, yes | 1.04%, no
+- Marketing expense | __$35,000, yes__ | __11.7%, yes__
+- Office supplies | $6,000, no | 50%, yes
+[phone]
+table Variance | Over $20,000? | Over 5%?
+- Sales | Yes | No
+- Cost of goods sold | Yes | No
+- Marketing | __Yes__ | __Yes__
+- Supplies | No | Yes
+```
+
 </MultipleChoice>
 
 ---
@@ -811,6 +1019,18 @@ Bear Co. has current assets of \$400,000, of which \$240,000 is cash, short-term
 
 Before the purchase, the current ratio is \$400,000 ÷ \$200,000 = 2.0 and the quick ratio is \$240,000 ÷ \$200,000 = 1.2. The purchase adds \$50,000 to inventory and to accounts payable, so the current ratio becomes \$450,000 ÷ \$250,000 = 1.8 and the quick ratio \$240,000 ÷ \$250,000 = 0.96. Working capital stays at \$200,000. When a ratio is above 1.0, an equal increase in its numerator and denominator lowers it, and any new current liability that brings no quick asset with it lowers the quick ratio.
 
+```drawing
+id: FIG-BAR-00461
+# The same $50,000 on both sides pulls the ratio down
+text: A table. Current assets, Before: $400,000; After: $450,000. Quick assets, Before: 240,000; After: 240,000. Current liabilities, Before: 200,000; After: 250,000. Current ratio, Before: 2.0; After: 1.8. Quick ratio, Before: 1.2; After: 0.96.
+table | Before | After
+- Current assets | $400,000 | $450,000
+- Quick assets | 240,000 | 240,000
+- Current liabilities | 200,000 | 250,000
+- Current ratio | 2.0 | __1.8__
+- Quick ratio | 1.2 | __0.96__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00018">
@@ -827,6 +1047,15 @@ Bear Co. issued bonds at a discount and amortizes the discount to interest expen
   > Amortization increases interest expense, and so lowers net income, without using cash. The indirect method adds it back, as it does depreciation.
 
 Interest expense on bonds issued at a discount equals the cash coupon plus the discount amortization. Net income reflects the full expense, but only the coupon is paid in cash, so the indirect method adds the amortization back to net income in operating activities. The bond proceeds were a financing inflow when the bonds were issued, and the face amount will be a financing outflow when it is repaid.
+
+```drawing
+id: FIG-BAR-00462
+# Part of the interest expense was never paid in cash
+text: The year's interest expense as a bar in two parts, with no amounts: the coupon, which is paid in cash, and the smaller discount amortization, which takes no cash and is added back to net income.
+stack max=100 Interest expense for the year
+- gray 82 Coupon ;; Paid in cash
+- green 18 Discount ;; No cash: added back
+```
 
 </MultipleChoice>
 
@@ -859,6 +1088,19 @@ Polar Inc.'s financial statements for the year ended December 31, Year 2, will b
   > The damage happened before year-end. Finding it in January gives evidence about the inventory's condition at the balance sheet date, so Polar writes the inventory down in Year 2.
 
 Events after the balance sheet date are recognized when they give evidence about conditions that existed at that date and are disclosed only when the conditions arose afterward. The customer's bankruptcy and the December fire both reflect conditions at December 31, Year 2, and the probable, estimable lawsuit loss is accrued under ASC 450. Only the February bond issue, a new condition, is a nonrecognized subsequent event that Polar discloses without changing the Year 2 amounts.
+
+```drawing
+id: FIG-BAR-00463
+# Did the condition exist on December 31?
+text: A timeline. A fire in December and a customer's long decline come before the balance sheet date of December 31, Year 2, so Polar recognizes their effects. The bond issue in February, Year 3, is a new condition after that date and before the statements are issued in March, so Polar only discloses it.
+timeline 0..6
+- 0.8 Fire in December
+- 2.4 ^ w=420 December 31, Year 2
+- 4 w=420 February bond issue ;; __Disclosed only__
+- 5.6 ^ w=420 Statements issued
+- span gray 0..2.4 Recognized
+- span green 2.4..5.6 New conditions
+```
 
 </MultipleChoice>
 
@@ -909,6 +1151,49 @@ Polar Inc.'s analyst plots monthly advertising spending against monthly sales fo
 
 Analytics supports judgment; it does not replace it. A scatter plot can show that two variables move together, and a statistic such as the correlation coefficient can measure how closely, but neither shows that one causes the other. Before concluding that advertising drives sales, Polar's analyst would look for other explanations, such as seasonality, and for further evidence.
 
+```drawing
+id: FIG-BAR-00464
+# The dots rise together, but they cannot say why
+text: A scatter plot with a dot for each month and no amounts. Months with more advertising tend to have higher sales, though the dots do not lie on a line.
+chart h=460 x=0..10 y=0..10:20 xt="1.2 Less advertising, 8.6 More advertising"
+- dot green 0.8,2.2
+- dot green 1.5,3.4
+- dot green 2,2.1
+- dot green 2.7,4.3
+- dot green 3.1,3
+- dot green 3.8,4.9
+- dot green 4.3,3.9
+- dot green 4.8,5.8
+- dot green 5.4,4.6
+- dot green 5.9,6.6
+- dot green 6.4,5.5
+- dot green 7,7.3
+- dot green 7.5,6.2
+- dot green 8.1,8.3
+- dot green 8.8,7.1
+- dot green 9.4,8.9
+small Each dot is a month. The higher it is, the higher the sales.
+[phone]
+chart h=480 x=0..10 y=0..10:20 xt="1.8 Less, 8.2 More"
+- dot green 0.8,2.2
+- dot green 1.5,3.4
+- dot green 2,2.1
+- dot green 2.7,4.3
+- dot green 3.1,3
+- dot green 3.8,4.9
+- dot green 4.3,3.9
+- dot green 4.8,5.8
+- dot green 5.4,4.6
+- dot green 5.9,6.6
+- dot green 6.4,5.5
+- dot green 7,7.3
+- dot green 7.5,6.2
+- dot green 8.1,8.3
+- dot green 8.8,7.1
+- dot green 9.4,8.9
+small Advertising runs across. Each dot is a month, and the higher it is, the higher the sales.
+```
+
 </MultipleChoice>
 
 ### Checking Data Before the Analysis {/* #checking-data-before-the-analysis */}
@@ -937,6 +1222,17 @@ Polar Inc.'s analyst extracts all of Polar's Year 2 sales invoices from its bill
   > Recomputing tests the accuracy of each record's amount. It says nothing about invoices that never reached the extract.
 
 Completeness is tested against a source outside the extract: a control total, a record count, or a numbered sequence. Agreeing the extract's total to the general ledger sales account shows whether the extract holds all of the year's invoices. The other three procedures test the accuracy or validity of records already in the extract, which cannot reveal records that are missing.
+
+```drawing
+id: FIG-BAR-00465
+# Only the ledger can show what the extract is missing
+text: Two bars, with no amounts. The ledger's sales account holds all of the year's invoices. The extract is a little shorter, and the gap is the missing invoices. Tests of the invoices in the extract cannot see that gap.
+stack max=100 The ledger's sales account
+- gray 100 Every invoice of Year 2
+stack max=100 The extract
+- gray 86 The invoices that the other tests check
+- (hatch) 14 Missing
+```
 
 </MultipleChoice>
 
@@ -989,6 +1285,19 @@ Panda Industries' common-size balance sheet at December 31, Year 2, shows curren
 
 Every line of a common-size balance sheet is a percentage of the same base, total assets, so ratios between lines can be computed from the percentages alone. The current ratio is 40% ÷ 20% = 2.00. Stockholders' equity is 100% - 60% = 40% of total assets, so debt-to-equity is 60% ÷ 40% = 1.50, and the equity multiplier is 100% ÷ 40% = 2.5.
 
+```drawing
+id: FIG-BAR-00466
+# Both ratios can be read off the percentages
+text: Bars to compare. Assets: 40% (current) and 60% (all other). Liabilities and equity: 20% (current), 40% (other liabilities) and 40% (equity).
+stack max=100 Assets
+- green 40 40% ;; Current
+- gray 60 60% ;; All other
+stack max=100 Liabilities and equity
+- dark 20 20% ;; Current
+- dark 40 40% ;; Other liabilities
+- gray 40 40% ;; Equity
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00023">
@@ -1005,6 +1314,17 @@ Cub Entertainment's days sales outstanding rose from 30 days in Year 1 to 42 day
   > A lockbox gets customers' payments into the bank faster, which lowers receivables and days sales outstanding.
 
 Days sales outstanding is 365 divided by receivables turnover, and turnover is net credit sales divided by average receivables. With credit sales flat, a rise from 30 to 42 days means average receivables grew by 40%: customers are paying more slowly. An analyst would next look at the aging schedule and ask whether the allowance for credit losses has kept pace.
+
+```drawing
+id: FIG-BAR-00467
+# Twelve more days of sales are waiting to be collected
+text: Bars to compare. Year 1: 30 days. Year 2, on the same credit sales: 30 days and 12 more (40% more receivables).
+stack max=42 Year 1
+- gray 30 30 days
+stack max=42 Year 2, on the same credit sales
+- gray 30 30 days
+- green 12 12 more ;; 40% more receivables
+```
 
 </MultipleChoice>
 
@@ -1023,6 +1343,19 @@ Grizzly Inc. had total liabilities of \$600,000 and total stockholders' equity o
 
 Declaring the dividend debits retained earnings and credits dividends payable; paying it debits dividends payable and credits cash. Together, the two entries reduce cash and stockholders' equity by \$50,000 and leave liabilities unchanged. Debt-to-equity rises from 1.50 to \$600,000 ÷ \$350,000 = 1.71, and debt-to-assets from 0.60 to \$600,000 ÷ \$950,000 = 0.63.
 
+```drawing
+id: FIG-BAR-00468
+# The dividend comes out of equity alone
+text: Bars to compare. Before: $600,000 ÷ $400,000 is 1.50: $600,000 (liabilities) and $400,000 (equity). After: $600,000 ÷ $350,000 is 1.71: $600,000 (liabilities), $350,000 (equity) and $50,000 (dividend).
+stack max=1000000 Before: $600,000 ÷ $400,000 is 1.50
+- dark 600000 $600,000 ;; Liabilities
+- gray 400000 $400,000 ;; Equity
+stack max=1000000 After: $600,000 ÷ $350,000 is 1.71
+- dark 600000 $600,000 ;; Liabilities
+- gray 350000 $350,000 ;; Equity
+- (hatch) 50000 $50,000 ;; Dividend
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00025">
@@ -1039,6 +1372,20 @@ Bear Co. used \$200,000 of cash to buy back shares of its own common stock, whic
   > Paying cash to shareholders does not reduce net income, and the smaller equity raises ROE rather than lowering it. Debt-to-equity also rises as equity falls.
 
 Treasury stock is a reduction of stockholders' equity, so the repurchase lowers both cash and equity by \$200,000 and leaves liabilities unchanged. With net income unchanged and average equity lower, ROE rises; with liabilities unchanged and equity lower, debt-to-equity rises. In DuPont terms the net profit margin is unchanged. Asset turnover rises, but only because the cash paid out shrank total assets, and the equity multiplier rises because assets and equity fell by the same \$200,000 and equity is the smaller of the two. Neither reflects better operations: the higher ROE comes from a smaller, more leveraged balance sheet.
+
+```drawing
+id: FIG-BAR-00469
+# Equity is the bottom of both ratios
+text: A table. Return on equity, Top: Net income: no change; Bottom: Equity: smaller; Result: Higher. Debt-to-equity, Top: Liabilities: no change; Bottom: Equity: smaller; Result: Higher.
+table Ratio | Top | Bottom | Result
+- Return on equity | Net income: no change | Equity: __smaller__ | Higher
+- Debt-to-equity | Liabilities: no change | Equity: __smaller__ | Higher
+[phone]
+table Ratio | Top | Bottom
+- Return on equity | No change | __Smaller__
+- Debt-to-equity | No change | __Smaller__
+small The bottom of both is equity, so both ratios rise.
+```
 
 </MultipleChoice>
 
@@ -1065,6 +1412,27 @@ What was Sloth Security's operating income variance for Year 2?
 
 Each variance is favorable if it raises income and unfavorable if it lowers it: service revenue \$20,000 unfavorable, labor costs \$15,000 favorable, and other operating expenses \$6,000 unfavorable, a net \$11,000 unfavorable. That matches the change in operating income, from \$80,000 budgeted (\$500,000 - \$300,000 - \$120,000) to \$69,000 actual (\$480,000 - \$285,000 - \$126,000). The lower labor cost may be linked to the lower revenue, so the two should be explained together.
 
+```drawing
+id: FIG-BAR-00470
+# Lower labor costs soften the drop in revenue
+text: A running total: Budget, $80,000; service revenue, minus $20,000; labor costs, plus $15,000; other expenses, minus $6,000; actual, $69,000. Operating income.
+bridge h=360 min=40000 $
+- (start) Budget | 80000
+- Service // revenue | -20000
+- Labor costs | +15000
+- Other // expenses | -6000
+- (total) Actual | 69000
+small Operating income. The columns start at $40,000.
+[phone]
+table | Amount
+- Budget | $80,000
+- Service revenue | (20,000)
+- Labor costs | 15,000
+- Other expenses | (6,000)
+- (total) Actual | $69,000
+small Operating income. 
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00027">
@@ -1082,6 +1450,17 @@ Cub Entertainment has current assets of \$160,000 and current liabilities of \$2
 
 Before the payment, the current ratio is \$160,000 ÷ \$200,000 = 0.80 and working capital is \$160,000 - \$200,000 = negative \$40,000. Paying \$40,000 of payables reduces both sides equally: the current ratio becomes \$120,000 ÷ \$160,000 = 0.75, and working capital stays at negative \$40,000. A payment that would flatter a current ratio above 1.0 makes a ratio below 1.0 look worse.
 
+```drawing
+id: FIG-BAR-00471
+# Below 1.0, paying a bill makes the ratio worse
+text: A table. Current assets, Before: $160,000; After: $120,000. Current liabilities, Before: 200,000; After: 160,000. Current ratio, Before: 0.80; After: 0.75. Working capital, Before: ($40,000); After: ($40,000).
+table | Before | After
+- Current assets | $160,000 | $120,000
+- Current liabilities | 200,000 | 160,000
+- Current ratio | 0.80 | __0.75__
+- Working capital | ($40,000) | ($40,000)
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00028">
@@ -1098,5 +1477,15 @@ Grizzly Inc.'s analyst is combining sales data from two subsidiaries. One subsid
   > Timeliness, whether data is current enough for the analysis, is a quality the data should have, not one of the three attributes that describe it. The problem here is how the dates are encoded, not how old the data is.
 
 Data is described by its structure (how it is organized), its format (data types and encoding), and its source (where it comes from). Writing day and month in different orders is a format difference. Unless the analyst converts both files to one date format, such as YYYY-MM-DD, sales will land in the wrong months and any trend analysis will be wrong.
+
+```drawing
+id: FIG-BAR-00472
+# One date in two files, a month apart
+text: A timeline. March 4: 03/04 in one system. April 3: 03/04 in the other. A period: Sales land in the wrong month.
+timeline 0..40
+- 3 ^ w=420 March 4 ;; 03/04 in one system
+- 33 ^ w=420 April 3 ;; 03/04 in the other
+- span green 3..33 Sales land in the wrong month
+```
 
 </MultipleChoice>

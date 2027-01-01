@@ -1,7 +1,8 @@
 // Gives every figure without an ID a new one (see "Figure IDs" in AGENTS.md
 // and plugins/figure-ids.ts): FIG, its chapter's exam section, and the next
 // number free in that section, such as FIG-AUD-00441. Run `npm run
-// write-figure-ids` after adding a drawing or a diagram. It never changes an
+// write-figure-ids` after adding a drawing or a diagram, or pass files or folders
+// (`-- docs/far practice/far`) to write in those alone. It never changes an
 // existing ID, and it never hands out a number that is in use anywhere in the
 // book or retired in retired-refs.json.
 //
@@ -44,9 +45,14 @@ const sources = files.map(({ file, full }) => {
   return { file, full, lines, figures };
 });
 
+// The files and folders to write in, or all of them.
+const only = process.argv.slice(2).map((path) => resolve(ROOT, path));
+const asked = (full) => only.length === 0 || only.some((path) => full === path || full.startsWith(`${path}/`));
+
 let added = 0;
 let malformed = 0;
 for (const { file, full, lines, figures } of sources) {
+  if (!asked(full)) continue;
   const section = sectionOf(file);
   const missing = [];
   for (const figure of figures) {

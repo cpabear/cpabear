@@ -27,6 +27,16 @@ Kodiak Corp., a nonissuer, needs financial statements that come with a CPA's rep
 
 Each step up the ladder of service adds something. A preparation engagement has no report. A compilation adds a report but gives no assurance and does not require independence, although the report must disclose a lack of it. A review adds limited assurance and requires independence. The bank wants a report without assurance, which is what a compilation gives, and the CPA's lack of independence (a close relative in a key position at Kodiak) rules out a review but not a compilation. The compilation report states "We are not independent with respect to Kodiak Corp."; giving the reason is optional.
 
+```drawing
+id: FIG-AUD-00778
+# Only one service fits both the bank and the CPA
+text: A table. Preparation, Comes with a report?: No; Open to this CPA?: Yes. Compilation, Comes with a report?: Yes; Open to this CPA?: Yes. Review, Comes with a report?: Yes; Open to this CPA?: No.
+table | Comes with a report? | Open to this CPA?
+- Preparation | No | Yes
+- (hl) Compilation | Yes | Yes
+- Review | Yes | No
+```
+
 </MultipleChoice>
 
 ## Preparation Engagements (AR-C 70) {/* #preparation-engagements-ar-c-70 */}
@@ -47,6 +57,17 @@ Panda Industries, a nonissuer, engages a CPA to prepare financial statements to 
   > When the CPA cannot include the statement on each page, AR-C 70 allows a disclaimer that makes clear no assurance is provided. It also allows the CPA to perform a compilation instead or to withdraw.
 
 A preparation engagement has no report, so AR-C 70 protects users with a statement on each page of the financial statements, such as "No assurance is provided on these financial statements." When the accountant cannot include that statement on each page, the accountant does one of three things: issues a disclaimer that makes clear no assurance is provided, performs a compilation instead, or withdraws from the engagement. Only the disclaimer is among the choices. A statement on the first page alone leaves readers of the other pages without it, and one in the engagement letter reaches no user at all.
+
+```drawing
+id: FIG-AUD-00779
+# Who would see that there is no assurance?
+text: A table. On every page: Every reader. On the first page alone: Readers of the first page. In the engagement letter: No buyer. In a disclaimer: Whoever gets the statements.
+table Where it is said | Who sees it
+- On every page | Every reader
+- On the first page alone | Readers of the first page
+- In the engagement letter | __=yellow No buyer__
+- In a disclaimer | __Whoever gets the statements__
+```
 
 </MultipleChoice>
 
@@ -69,6 +90,16 @@ Grizzly Inc., a nonissuer, hires a CPA firm for "outsourced CFO advisory service
 
 SSARS 27 clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. The test is the engagement's primary objective, not its name. Grizzly hired the firm mainly to prepare its monthly statements, so AR-C 70 governs them: the firm issues no report, provides no assurance, and puts a statement on each page that no assurance is provided. Had Grizzly hired the firm mainly to build a cash flow model, with statements as a by-product, CS 100 would govern.
 
+```drawing
+id: FIG-AUD-00780
+# The main purpose decides, whatever the name says
+text: A table. Its name: CFO advisory services: No. Its main work: monthly statements: Yes: a SSARS preparation. Its side work: cash flow comments: No.
+table Grizzly's engagement | Does it decide?
+- Its name: CFO advisory services | No
+- Its main work: monthly statements | __Yes: a SSARS preparation__
+- Its side work: cash flow comments | No
+```
+
 </MultipleChoice>
 
 ## Preparing Prospective Financial Information {/* #preparing-prospective-financial-information */}
@@ -89,6 +120,17 @@ Kodiak Corp. engages a CPA to prepare a presentation of its results as if it won
   > Independence is not required in a preparation engagement, and a lack of it is never disclosed. A statement that the accountant is not independent belongs in a compilation report.
 
 AR-C 70 governs the preparation of prospective financial information, and most of its rules carry over from historical statements: no report, no assurance, no independence requirement, and a no-assurance statement on each page. A forecast presents the results management expects; a projection presents the results that would follow from one or more hypothetical assumptions. Kodiak's presentation assumes a contract that management does not expect to win, so it is a projection. Every prospective presentation must include a summary of significant assumptions, which Kodiak's does. A projection must also identify the hypothetical assumptions (here, winning the contract) and describe the limitations on the usefulness of the presentation.
+
+```drawing
+id: FIG-AUD-00781
+# A what-if needs more explaining than a forecast
+text: A table. Shows, Forecast: What is expected; Projection: What would follow if. Significant assumptions, Forecast: Yes; Projection: Yes. Hypothetical ones named, Forecast: No; Projection: Yes: the contract. Limits on its usefulness, Forecast: No; Projection: Yes.
+table | Forecast | Projection
+- Shows | What is expected | What would follow if
+- Significant assumptions | Yes | Yes
+- Hypothetical ones named | No | Yes: the contract
+- Limits on its usefulness | No | __Yes__
+```
 
 </MultipleChoice>
 
@@ -111,6 +153,18 @@ An accountant compiling Polar Inc.'s December 31, Year 2, financial statements r
 
 The compilation report ends with the accountant's or firm's signature, the city and state, and the date, which is the date the accountant completed the compilation procedures. The accountant finished them on February 9, Year 3, so the report carries that date. The trial balance's arrival starts the work, and the delivery to the bank comes after the report is finished.
 
+```drawing
+id: FIG-AUD-00782
+# The report takes the day the work was finished
+text: A timeline. December 31: Year-end. January 20: Trial balance. February 9: Procedures completed. March 2: To the bank. A period: The compilation.
+timeline 0..61 pad=60
+- 0 w=300 December 31 ;; Year-end
+- 20 w=300 January 20 ;; Trial balance
+- 40 w=300 __February 9__ ;; Procedures completed
+- 61 w=300 March 2 ;; To the bank
+- span green 20..40 The compilation
+```
+
 </MultipleChoice>
 
 ## Review Procedures {/* #review-procedures */}
@@ -131,6 +185,17 @@ In a review of Grizzly Inc., the accountant applies the Year 1 gross margin, 35%
   > This treats the 35% gross margin as the cost of goods sold ratio: \$8,000,000 × 35% = \$2,800,000. Gross margin is the share of sales left after cost of goods sold, so cost of goods sold is 65% of sales.
 
 Analytical procedures in a review compare recorded amounts with expectations the accountant develops, such as a prior-year relationship applied to current-year activity. If Grizzly's Year 2 gross margin matched Year 1's 35%, cost of goods sold would be 65% of sales: \$8,000,000 × 65% = \$5,200,000. Recorded cost of goods sold is \$5,600,000, so the difference is \$5,600,000 - \$5,200,000 = \$400,000, and the gross margin fell to 30%. If the difference is more than the accountant considers acceptable, the accountant investigates it, usually by inquiring of management about the reasons, and considers whether the explanation fits the other evidence. Year 1 sales are not needed for the expectation.
+
+```drawing
+id: FIG-AUD-00783
+# Last year's margin says what to expect this year
+text: Bars to compare. Expected cost: 65% of $8,000,000: $5,200,000. Recorded cost: $5,200,000 and $400,000.
+stack max=5600000 Expected cost: 65% of $8,000,000
+- gray 5200000 $5,200,000
+stack max=5600000 Recorded cost
+- gray 5200000 $5,200,000
+- green 400000 __$400,000__
+```
 
 </MultipleChoice>
 
@@ -153,6 +218,20 @@ A review report will cover the Year 2 and Year 1 financial statements of Kodiak 
 
 AR-C 90 requires the accountant to request written representations for all financial statements and all periods covered by the review report, from members of management with appropriate responsibility for the statements and knowledge of the matters concerned, usually the chief executive officer and chief financial officer. The letter is dated as of the date of the review report. This year's report covers Year 2 and Year 1, so the letter covers both; last year's letter was dated as of last year's report and does not carry the representations to this year's report date. The bookkeeper may know the records well but does not carry management's responsibility for the statements, so the CEO and CFO must sign the letter. Without it, the review cannot be completed.
 
+```drawing
+id: FIG-AUD-00784
+# Last year's letter stops at last year's report
+text: A timeline of three years. Last year's letter runs to the date of last year's report, in Year 2. This year's letter covers both Year 1 and Year 2, and runs to the date of this year's report, in Year 3.
+timeline 0..4 pad=60
+- year gray 0..1.6 Year 1
+- year gray 1.6..3.2 Year 2
+- year gray 3.2..4 Year 3
+- 2 w=300 Last year's report
+- 3.7 w=300 This year's report
+- span gray 0..2 Last year's letter
+- span green row=2 0..3.7 __This year's letter: both years__
+```
+
 </MultipleChoice>
 
 ## Going Concern in a Review {/* #going-concern-in-a-review */}
@@ -173,6 +252,20 @@ In a review of Polar Inc., a nonissuer, a binding loan extension alleviates the 
   > Nothing bars the accountant from drawing attention to the matter. An emphasis-of-matter paragraph is permitted when the doubt is alleviated and adequately disclosed.
 
 When the framework requires a going concern evaluation, as GAAP does, the accountant performs review procedures on the going concern basis, management's evaluation, management's plans, and the disclosures. The report then depends on the outcome. Substantial doubt that remains and is adequately disclosed calls for an unmodified conclusion plus a section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern." Doubt that management's plans alleviate, with adequate disclosure, calls for an unmodified conclusion, and an emphasis-of-matter paragraph is optional. Inadequate disclosure, whether or not the doubt remains, leads to a qualified or adverse conclusion. The loan extension alleviated Polar's doubt, and the note describes the matter adequately, so the conclusion is unmodified and an emphasis-of-matter paragraph is the accountant's choice.
+
+```drawing
+id: FIG-AUD-00785
+# When the plan works and the notes are right
+text: A table. Doubt removed by the plan, Adequate notes: Unmodified, emphasis optional; Inadequate notes: Qualified or adverse. Doubt remains, Adequate notes: Unmodified, with a going concern section; Inadequate notes: Qualified or adverse.
+table | Adequate notes | Inadequate notes
+- Doubt removed by the plan | __Unmodified, emphasis optional__ | Qualified or adverse
+- Doubt remains | Unmodified, with a going concern section | Qualified or adverse
+[phone]
+table Doubt | Good notes | Poor notes
+- Removed | __Unmodified__ | Qualified or adverse
+- Remains | Unmodified, with a section | Qualified or adverse
+small Where the doubt is removed, an emphasis paragraph is optional.
+```
 
 </MultipleChoice>
 
@@ -195,6 +288,15 @@ An accountant compiled the financial statements of Grizzly Inc., a nonissuer, al
 
 Compiled statements often come with supplementary information presented outside the basic statements. In an other-matter paragraph or a separate report, the accountant says that the information is presented for additional analysis, is not a required part of the basic statements, and is management's responsibility. For a compilation, it then says that the information was subject to the compilation engagement (or was not) and was not audited or reviewed, and that the accountant does not express an opinion, a conclusion, or any assurance on it. The pattern follows the ladder: the accountant never gives more assurance on supplementary information than on the statements it accompanies.
 
+```drawing
+id: FIG-AUD-00786
+# The schedule never gets more than the statements
+text: A table. Compilation, On the statements: No assurance; On the schedule: No assurance. Review, On the statements: Limited assurance; On the schedule: Limited, at the most.
+table Service | On the statements | On the schedule
+- Compilation | No assurance | __No assurance__
+- Review | Limited assurance | Limited, at the most
+```
+
 </MultipleChoice>
 
 ## Subsequent Discovery of Facts {/* #subsequent-discovery-of-facts */}
@@ -215,5 +317,16 @@ After issuing a compilation report, the accountant learns that a customer of Pan
   > Going straight to the banks skips the step the standards call for first: notifying management and those charged with governance that the accountant will seek to prevent further use of its report.
 
 The subsequent discovery steps apply to compilations and reviews when the accountant learns, after the report date, of facts that existed at that date and might have changed the report. The customer's bankruptcy existed at both the balance sheet date and the report date. The accountant has already discussed the matter with management and the board, Panda's governing body, and they agree the statements need revision. Because management will neither revise the statements nor inform the banks, the next step is to notify management and those charged with governance that the accountant will seek to prevent further use of its report, and to consider whether to obtain legal advice.
+
+```drawing
+id: FIG-AUD-00787
+# Management will not act, so the accountant warns it
+text: Questions in order. Was it a fact at the report date? (Yes: bankrupt before year-end). If no: No duty to act. Do the statements need revision? If no: Nothing more to do. Does management refuse to act? If no: See that the banks are told. At the end: Warn management and the board.
+fork
+- Was it a fact at the report date? ;; Yes: bankrupt before year-end | No > No duty to act
+- Do the statements need revision? | No > Nothing more to do
+- Does management refuse to act? | No > See that the banks are told
+- (end) __Warn management and the board__
+```
 
 </MultipleChoice>

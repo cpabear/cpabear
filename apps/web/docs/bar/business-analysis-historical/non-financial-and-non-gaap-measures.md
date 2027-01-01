@@ -97,6 +97,23 @@ Bear Co. reported net income of \$240,000 and EBITDA of \$390,000 for Year 2. A 
 
 EBITDA is built from the income statement, so it moves only with revenues and with expenses other than interest, taxes, depreciation, and amortization. Operating cash flow also moves with working capital. When receivables rise, Bear has recognized revenue, and so EBITDA, that it has not yet collected, so operating cash flow falls short of what earnings suggest. That is one reason EBITDA is not a substitute for operating cash flow. Equipment purchases and loan repayments reduce cash too, but in investing and financing activities, not in operating activities.
 
+```drawing
+id: FIG-BAR-00473
+# Only the receivables lower one and leave the other alone
+text: A table. Receivables increase, Operating cash flow: Lower; EBITDA: No change. Equipment is bought, Operating cash flow: No change; EBITDA: No change. Advertising is paid, Operating cash flow: Lower; EBITDA: Lower. Loan principal is repaid, Operating cash flow: No change; EBITDA: No change.
+table | Operating cash flow | EBITDA
+- Receivables increase | __Lower__ | __No change__
+- Equipment is bought | No change | No change
+- Advertising is paid | Lower | Lower
+- Loan principal is repaid | No change | No change
+[phone]
+table | Operating cash | EBITDA
+- Receivables | __Lower__ | __Same__
+- Equipment | Same | Same
+- Advertising | Lower | Lower
+- Loan repaid | Same | Same
+```
+
 </MultipleChoice>
 
 ### Adjusted EBITDA {/* #adjusted-ebitda */}
@@ -143,6 +160,21 @@ What is Grizzly's ratio of total debt to EBITDA under the loan agreement?
   > This divides debt by net income of \$500,000. EBITDA adds interest, taxes, depreciation, and amortization back to net income.
 
 EBITDA starts from net income and adds back interest, income taxes, depreciation, and amortization, which gives \$900,000. Debt of \$2,700,000 is 3.00 times that, so Grizzly meets the covenant with a little room. Management might also present Adjusted EBITDA of \$1,000,000, which excludes the restructuring charges and stock-based compensation, but a covenant is measured on the loan agreement's definition. On the adjusted figure the ratio would look like 2.70x and overstate how much room Grizzly has.
+
+```drawing
+id: FIG-BAR-00474
+# The loan agreement's definition counts, not management's
+text: A table. Total debt, Loan agreement: $2,700,000; Management's adjusted: $2,700,000. EBITDA, Loan agreement: 900,000; Management's adjusted: 1,000,000. Ratio, with a limit of 3.25, Loan agreement: 3.00; Management's adjusted: 2.70.
+table | Loan agreement | Management's adjusted
+- Total debt | $2,700,000 | $2,700,000
+- EBITDA | 900,000 | 1,000,000
+- (total) Ratio, with a limit of 3.25 | __3.00__ | 2.70
+[phone]
+table In thousands | Agreement | Adjusted
+- Total debt | $2,700 | $2,700
+- EBITDA | 900 | 1,000
+- (total) Ratio | __3.00__ | 2.70
+```
 
 </MultipleChoice>
 
@@ -212,6 +244,16 @@ What is Polar's ratio of net debt to EBITDA under the credit agreement?
 
 EBITDA is \$420,000 + \$90,000 + \$140,000 + \$250,000 = \$900,000. Net debt is all borrowings, \$300,000 + \$2,400,000 = \$2,700,000, less the \$450,000 of unrestricted cash, or \$2,250,000. The ratio is \$2,250,000 ÷ \$900,000 = 2.50x, inside the 3.0 limit. The restricted cash stays out because the agreement subtracts only unrestricted cash. On total debt, Polar's leverage would be 3.00x, right at the limit, which is why the definition in the agreement matters.
 
+```drawing
+id: FIG-BAR-00475
+# Only unrestricted cash comes off the debt
+text: A bar. All borrowings: $2,700,000: $2,250,000 (net debt: 2.50 times EBITDA) and $450,000 (unrestricted cash). The $90,000 of restricted cash is left out.
+stack max=2700000 All borrowings: $2,700,000
+- green 2250000 $2,250,000 ;; Net debt: 2.50 times EBITDA
+- (hatch) 450000 $450,000 ;; Unrestricted cash
+small The $90,000 of restricted cash is left out.
+```
+
 </MultipleChoice>
 
 ### Free Cash Flow (FCF) {/* #free-cash-flow-fcf */}
@@ -257,6 +299,19 @@ What free cash flow should Kodiak report for Year 2?
 
 Under Kodiak's definition, free cash flow is \$560,000 - \$210,000 = \$350,000, the cash left after the capital spending needed to maintain and expand the business. It is the cash available to repay debt and to pay the owners, so the \$90,000 debt repayment and the \$120,000 of distributions are uses of it, leaving \$140,000. Comparing free cash flow with distributions is how an analyst judges whether the payouts can be sustained.
 
+```drawing
+id: FIG-BAR-00476
+# Lenders and owners are paid out of free cash flow
+text: Bars to compare. Cash flow from operations: $560,000: $210,000 (capital expenditures) and $350,000 (free cash flow). Where the free cash flow goes: $90,000 (debt), $120,000 (distributions) and $140,000 (left over).
+stack max=560000 Cash flow from operations: $560,000
+- gray 210000 $210,000 ;; Capital expenditures
+- green 350000 $350,000 ;; Free cash flow
+stack max=560000 Where the free cash flow goes
+- dark 90000 $90,000 ;; Debt
+- dark 120000 $120,000 ;; Distributions
+- green 140000 $140,000 ;; Left over
+```
+
 </MultipleChoice>
 
 ### Core Earnings and Adjusted Net Income {/* #core-earnings-and-adjusted-net-income */}
@@ -288,6 +343,25 @@ Panda Industries reported net income of \$600,000 for Year 2, after income tax a
   > This also adds back \$37,500 of stock-based compensation net of tax. Panda incurs that expense every year, so it is not a nonrecurring item under its own definition.
 
 Adjusted net income starts from net income and removes the nonrecurring items at their after-tax amounts. The gain on the warehouse raised net income by \$80,000 × (1 - 25%) = \$60,000, so it is subtracted, and the impairment lowered net income by \$120,000 × 75% = \$90,000, so it is added back: \$600,000 - \$60,000 + \$90,000 = \$630,000. Stock-based compensation recurs every year and is a real cost of paying employees, so it stays in.
+
+```drawing
+id: FIG-BAR-00477
+# Take the gain out and put the charge back, after tax
+text: A running total: Net income, $600,000; warehouse gain, minus $60,000; plant impairment, plus $90,000; adjusted, $630,000. Stock-based compensation stays in.
+bridge h=340 min=500000 $
+- (start) Net income | 600000
+- Warehouse // gain | -60000
+- Plant // impairment | +90000
+- (total) Adjusted | 630000
+small Stock-based compensation stays in. The columns start at $500,000.
+[phone]
+table | Amount
+- Net income | $600,000
+- Warehouse gain | (60,000)
+- Plant impairment | 90,000
+- (total) Adjusted | $630,000
+small Stock-based compensation stays in. 
+```
 
 </MultipleChoice>
 
@@ -340,6 +414,21 @@ What was Polar's same-store sales growth for Year 2?
 
 Same-store sales compare the same set of stores in both periods. Under Polar's definition, the store opened in March of Year 2 and the store closed in June of Year 2 are both excluded, leaving the 40 stores open throughout: \$20.0 million in Year 1 and \$21.0 million in Year 2, growth of 5.0%. Total sales grew 7.6%, so part of the headline growth came from the new store rather than from selling more at existing ones.
 
+```drawing
+id: FIG-BAR-00478
+# Opened and closed stores are left out of both years
+text: A table. 40 stores open throughout, Year 1: $20.0; Year 2: $21.0; Growth: 5.0%. Opened or closed: left out, Year 1: 1.0; Year 2: 1.6. Total, Year 1: $21.0; Year 2: $22.6; Growth: 7.6%.
+table Sales in millions | Year 1 | Year 2 | Growth
+- 40 stores open throughout | $20.0 | $21.0 | __5.0%__
+- Opened or closed: left out | 1.0 | 1.6 |
+- (total) Total | $21.0 | $22.6 | 7.6%
+[phone]
+table In millions | Year 1 | Year 2 | Growth
+- 40 stores | $20.0 | $21.0 | __5.0%__
+- Left out | 1.0 | 1.6 |
+- (total) Total | $21.0 | $22.6 | 7.6%
+```
+
 </MultipleChoice>
 
 ### SEC Rules on Non-GAAP Measures {/* #sec-rules-on-non-gaap-measures */}
@@ -375,6 +464,23 @@ Grizzly Industries, a public company, plans to present non-GAAP measures in the 
 
 Item 10(e) of Regulation S-K does not ban non-GAAP measures in filings; it sets conditions. Each measure needs the comparable GAAP measure with equal or greater prominence, a reconciliation, and a statement of purpose, and some presentations are prohibited outright: non-GAAP measures in the financial statements or notes, liquidity measures per share, and measures called EBIT or EBITDA that are calculated any other way. Adjusted EBITDA, clearly titled and shown after net income, fits within those rules.
 
+```drawing
+id: FIG-BAR-00479
+# Three of the four break a rule
+text: A table. Free cash flow per share: A liquidity measure, per share. EBITDA without restructuring: The name no longer fits. Adjusted net income in the notes: The notes are for GAAP. Adjusted EBITDA after net income: Nothing.
+table Presentation | What is wrong with it
+- Free cash flow per share | A liquidity measure, per share
+- EBITDA without restructuring | The name no longer fits
+- Adjusted net income in the notes | The notes are for GAAP
+- Adjusted EBITDA after net income | __Nothing__
+[phone]
+table Presentation | Problem
+- Free cash flow per share | Per share
+- EBITDA, changed | Its name
+- In the notes | Its place
+- Adjusted EBITDA | __None__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00036">
@@ -391,6 +497,19 @@ Panda Industries recorded restructuring charges in Year 1 and Year 3. In MD&A in
   > Non-GAAP measures may not appear on the face of the financial statements or in the notes. They belong in MD&A and similar disclosures.
 
 Item 10(e) lets Panda present adjusted operating income in MD&A if GAAP operating income has equal or greater prominence, the two are reconciled, and Panda explains why the measure is useful. Excluding a restructuring charge is an adjustment Panda may make. But because a similar charge occurred within the prior two years, Panda may not describe the Year 3 charge as non-recurring, infrequent, or unusual. The rule limits the label, not the adjustment.
+
+```drawing
+id: FIG-BAR-00480
+# An earlier charge limits the label, not the adjustment
+text: A timeline of three years. Panda records restructuring charges in Year 1 and Year 3. The Year 1 charge is within the two years before the Year 3 charge, so the later one cannot be called non-recurring.
+timeline 0..3 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- year green 2..3 Year 3
+- 0.5 w=400 A charge
+- 2.5 w=460 Another charge ;; __Not "non-recurring"__
+- span gray 0.5..2.5 Within the prior two years
+```
 
 </MultipleChoice>
 
@@ -421,6 +540,16 @@ Panda Industries, a public company, reported operating income of \$40 million on
 
 Excluding nonrecurring items consistently means removing gains as well as charges. The gain increased operating income, so it is subtracted, and the settlement charge reduced operating income, so it is added back: \$40 million - \$6 million + \$5 million = \$39 million. Presenting \$45 million, which excludes only the charge, would remove the item that hurt the result while keeping the one that helped it, and the SEC staff's C&DIs say such a measure can be misleading even with a full reconciliation. Revenue is not needed.
 
+```drawing
+id: FIG-BAR-00481
+# Dropping only the charge makes the year look too good
+text: Columns. Reported: 40. Without both items: 39. Without only the charge: 45.
+columns h=340
+- gray Reported | $40 million
+- green Without // both items | $39 million
+- gray Without only // the charge | $45 million
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00038">
@@ -437,6 +566,18 @@ Bear Co., a public company, sells three-year software subscriptions, paid in ful
   > Free cash flow subtracts one GAAP amount from another. It does not change how either amount is recognized or measured.
 
 A non-GAAP measure may add or remove amounts, but it may not change the accounting itself. GAAP recognizes Bear's subscription revenue ratably over the three-year term. A measure that treats the revenue as earned when customers are billed substitutes Bear's own recognition pattern for GAAP's, which the C&DIs describe as individually tailored accounting that can make a measure misleading, however fully it is reconciled. The other three measures add or remove whole GAAP amounts and leave their recognition and measurement as GAAP determines them.
+
+```drawing
+id: FIG-BAR-00482
+# The adjusted measure moves three years of revenue to one
+text: The revenue of one three-year subscription, without amounts. Under GAAP, a third is earned in each of the three years. Under the adjusted measure, all of it is earned in Year 1, when the customer is billed.
+stack max=3 GAAP: earned over the term
+- gray 1 Year 1
+- gray 1 Year 2
+- gray 1 Year 3
+stack max=3 Adjusted: earned when billed
+- green 3 All in Year 1
+```
 
 </MultipleChoice>
 
@@ -464,6 +605,21 @@ Sloth Security reports its number of monitored homes in MD&A in its Form 10-K. I
   > A company that changes how it calculates a metric should consider disclosing what changed, why, and the effect on current and prior amounts, and recasting prior periods if the change is significant.
 
 The count of monitored homes is an operating metric, not a non-GAAP financial measure, so the reconciliation and prominence requirements of Item 10(e) do not apply. The SEC's MD&A guidance expects a metric to come with a clear definition, a statement of why it is useful, and how management uses it, and it asks a company that changes the calculation to consider explaining what changed, why, and how the change affected the amounts reported now and before. Because counting trial homes raised the count by 4%, Sloth should also consider recasting Years 1 and 2 on the new basis so that the growth it reports compares like with like.
+
+```drawing
+id: FIG-BAR-00483
+# A count of homes has lighter rules of its own
+text: A table. Reconcile it to GAAP, Non-GAAP measure: Yes; Count of homes: No. Give GAAP prominence, Non-GAAP measure: Yes; Count of homes: No. Explain a change in it, Non-GAAP measure: Yes; Count of homes: Yes.
+table | Non-GAAP measure | Count of homes
+- Reconcile it to GAAP | Yes | No
+- Give GAAP prominence | Yes | No
+- Explain a change in it | Yes | __Yes__
+[phone]
+table | Non-GAAP | Count
+- Reconcile to GAAP | Yes | No
+- GAAP prominence | Yes | No
+- Explain a change | Yes | __Yes__
+```
 
 </MultipleChoice>
 
@@ -500,6 +656,17 @@ Cub Entertainment asked 800 customers how likely they were, on a scale of 0 to 1
   > This counts the passives as promoters, giving 75% - 25%. Only scores of 9 or 10 are promoters.
 
 Net promoter score is the percentage of promoters less the percentage of detractors, with all respondents as the base. Promoters are 45% and detractors 25%, so the score is 20. Passives are part of the base but neither add to nor subtract from the score. The score is reported as a number from -100 to 100, not a percentage. The retention rate is a separate customer measure and is not used.
+
+```drawing
+id: FIG-BAR-00484
+# Passives are in the base and nowhere else
+text: A bar. 800 customers: 45% (promoters), 30% (passives) and 25% (detractors). 45 - 25 is a score of 20.
+stack max=800 800 customers
+- green 360 45% ;; Promoters
+- gray 240 30% ;; Passives
+- dark 200 25% ;; Detractors
+small 45 - 25 is a score of 20.
+```
 
 </MultipleChoice>
 
@@ -553,6 +720,18 @@ Sloth Security had 4,000 subscribers at the start of Year 2. During the year it 
 
 The retention rate is (ending customers - new customers) ÷ starting customers = (4,300 - 900) ÷ 4,000 = 85%. Put the other way, Sloth lost 600 subscribers (4,000 + 900 - 4,300), a churn rate of 15%. New subscribers are left out because they were not there at the start to be retained. The net promoter score is a separate customer measure and does not enter the calculation.
 
+```drawing
+id: FIG-BAR-00485
+# 3,400 of the first 4,000 are still there
+text: Bars to compare. At the start: 4,000: 3,400 (stayed: 85%) and 600 (left). At the end: 4,300: 3,400 (stayed) and 900 (new).
+stack max=4300 At the start: 4,000
+- green 3400 3,400 ;; Stayed: 85%
+- (hatch) 600 600 ;; Left
+stack max=4300 At the end: 4,300
+- green 3400 3,400 ;; Stayed
+- gray 900 900 ;; New
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00042">
@@ -569,6 +748,25 @@ Polar Inc.'s distribution center had 180 employees on January 1, Year 2, and 220
   > This divides the 70 hires by average headcount. Turnover counts the employees who left, not those hired.
 
 The employee turnover rate is separations ÷ average headcount. Average headcount is (180 + 220) ÷ 2 = 200, so turnover is 30 ÷ 200 = 15.0%. The 70 hires do not enter the formula, though they explain the change in headcount: 180 + 70 - 30 = 220. A growing workforce can hide high turnover, which is why the rate counts separations rather than the net change.
+
+```drawing
+id: FIG-BAR-00486
+# The hires hide how many people left
+text: A running total: January 1, 180; hired, plus 70; left, minus 30; December 31, 220. 30 ÷ the average headcount of 200 is 15.0%.
+bridge h=340 min=140
+- (start) January 1 | 180
+- Hired | +70
+- Left | -30
+- (total) December 31 | 220
+small 30 ÷ the average headcount of 200 is 15.0%. The columns start at 140.
+[phone]
+table | Amount
+- January 1 | 180
+- Hired | 70
+- Left | (30)
+- (total) December 31 | 220
+small 30 ÷ the average headcount of 200 is 15.0%. 
+```
 
 </MultipleChoice>
 
@@ -620,6 +818,17 @@ Panda Industries' assembly plant made 24,000 cabinets in each of Year 1 and Year
 
 Labor productivity is 24,000 ÷ 12,000 = 2.0 cabinets per hour in Year 1 and 24,000 ÷ 9,600 = 2.5 in Year 2, a 25% increase. But it is a partial measure: it ignores the doors Panda now buys, which took the place of the hours its employees used to spend building them. To judge whether the plant became more efficient overall, Panda needs total factor productivity, which compares output with the cost of all inputs, including the purchased doors, at the same prices in both years. The unchanged defect rate is not needed.
 
+```drawing
+id: FIG-BAR-00487
+# Fewer hours, but now a supplier builds the doors
+text: Bars to compare. Year 1, with doors built in the plant: 12,000 hours (2.0 cabinets an hour). Year 2, with finished doors bought: 9,600 hours (2.5 cabinets an hour) and 2,400 fewer.
+stack max=12000 Year 1, with doors built in the plant
+- gray 12000 12,000 hours ;; 2.0 cabinets an hour
+stack max=12000 Year 2, with finished doors bought
+- green 9600 9,600 hours ;; 2.5 cabinets an hour
+- (hatch) 2400 2,400 fewer
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00044">
@@ -646,6 +855,19 @@ Measuring both years' inputs at Year 2 prices, by what percentage did Moon Bear'
   > This is the change in labor productivity, from 2.0 to 2.5 stoves per hour, a partial measure. Moon Bear used more steel per stove, which gave back part of the labor gain.
 
 Pricing both years' inputs at Year 2 prices leaves only the quantities to differ. Year 1's inputs cost 5,000 hours × \$30 + 40,000 pounds × \$5.00 = \$350,000, so TFP is 10,000 ÷ \$350,000, or 28.57 stoves per \$1,000 of input. Year 2's cost 4,400 × \$30 + 46,000 × \$5.00 = \$362,000, so TFP is 11,000 ÷ \$362,000, or 30.39 stoves per \$1,000. TFP rose 30.39 ÷ 28.57 - 1 = 6.4%. Labor productivity rose 25%, but steel per stove rose from 4.0 to about 4.2 pounds, which offset much of the labor gain.
+
+```drawing
+id: FIG-BAR-00488
+# 10% more stoves from 3.4% more input
+text: Bars to compare. Year 1: 10,000 stoves from $350,000 of input: $150,000 (labor) and $200,000 (steel). Year 2: 11,000 stoves from $362,000 of input: $132,000 (labor) and $230,000 (steel). Both years at Year 2 prices.
+stack max=362000 Year 1: 10,000 stoves from $350,000 of input
+- gray 150000 $150,000 ;; Labor
+- green 200000 $200,000 ;; Steel
+stack max=362000 Year 2: 11,000 stoves from $362,000 of input
+- gray 132000 $132,000 ;; Labor
+- green 230000 $230,000 ;; Steel
+small Both years at Year 2 prices
+```
 
 </MultipleChoice>
 
@@ -709,6 +931,26 @@ Which of the following is the best conclusion from Panda's scorecard?
 
 Panda beat its financial target but missed every other one: retention fell short, defects ran well above target, and training hours were cut to 60% of the target. In the scorecard's cause-and-effect chain, learning and growth drives internal processes, which drive customer results, which drive financial results. Because the non-financial measures are leading indicators, this year's income growth may not last. Surfacing that kind of conflict is the scorecard's purpose.
 
+```drawing
+id: FIG-BAR-00489
+# Three early measures missed, and income comes last
+text: Panda's four measures in the order of cause and effect. Training hours were 18 against a target of 30. The defect rate was 2.4% against 1.5%. Retention was 84% against 90%. Operating income growth, at the end of the chain, was 12% against 8%.
+timeline 0..12 pad=0
+- 1.5 ^ w=380 Training ;; 18 hours, not 30
+- 4.5 ^ w=380 Defects ;; 2.4%, not 1.5%
+- 7.5 ^ w=380 Retention ;; 84%, not 90%
+- 10.5 ^ w=380 Income growth ;; 12%, over 8%
+- span gray 0.4..8.9 Missed
+- span green 8.9..11.9 Beat
+[phone]
+table Measure | Target | Actual
+- Training hours | 30 | 18
+- Defect rate | 1.5% | 2.4%
+- Retention | 90% | 84%
+- Income growth | 8% | __12%__
+small Each one drives the one below it.
+```
+
 </MultipleChoice>
 
 ### Linking the Perspectives {/* #linking-the-perspectives */}
@@ -750,6 +992,23 @@ Polar Inc.'s strategy is to win more grocery chain customers by filling their or
   > Cycle time measures how well Polar runs the process of filling orders, the internal process the strategy says it must excel at.
 
 The four perspectives form a chain. Training (learning and growth) should shorten order fulfillment (internal process), which should improve on-time delivery and win customers (customer), which should raise revenue (financial). Cycle time is the measure of the process itself. On-time delivery is close to it, but it measures the outcome from the customer's side, which is why the balanced scorecard places it in the customer perspective.
+
+```drawing
+id: FIG-BAR-00490
+# Each measure drives the one below it
+text: A table. Learning and growth: Training hours. Internal process: Order fulfillment cycle time. Customer: On-time delivery. Financial: Revenue from grocery chains.
+table Perspective | Polar's measure
+- Learning and growth | Training hours
+- Internal process | __Order fulfillment cycle time__
+- Customer | On-time delivery
+- Financial | Revenue from grocery chains
+[phone]
+table Perspective | Measure
+- Learning | Training hours
+- Internal process | __Cycle time__
+- Customer | On-time delivery
+- Financial | Revenue
+```
 
 </MultipleChoice>
 
@@ -804,6 +1063,21 @@ Bear Co. is starting a benchmarking program. Which of the following is an exampl
 
 The types of benchmarking differ in their reference point. Internal benchmarking compares divisions, locations, or periods within the same entity. External, or competitive, benchmarking compares the entity with direct competitors or industry averages. Functional benchmarking compares one function or process with the best performers anywhere, so studying a hotel chain's call center is functional benchmarking.
 
+```drawing
+id: FIG-BAR-00491
+# The other side of the comparison names the kind
+text: A table. Its own plants, or last year: Internal. Its main rival: External. A hotel chain's call center: Functional.
+table Bear compares itself with | Kind of benchmarking
+- Its own plants, or last year | Internal
+- Its main rival | External
+- A hotel chain's call center | __Functional__
+[phone]
+table Compared with | Kind
+- Its own plants | Internal
+- Its main rival | External
+- A hotel chain | __Functional__
+```
+
 </MultipleChoice>
 
 ### Normalizing for Lease Accounting {/* #normalizing-for-lease-accounting */}
@@ -855,6 +1129,15 @@ What is Sun Bear's EBITDAR margin for Year 2?
 
 EBITDA is \$200,000 + \$60,000 + \$80,000 + \$160,000 = \$500,000. Because the finance lease interest and amortization sit in interest expense and in depreciation and amortization, EBITDA already excludes the cost of the finance leases. The operating lease cost is still inside operating expenses, so EBITDAR adds it back: \$500,000 + \$300,000 = \$800,000, a margin of 20.0%. That margin can be compared with that of a restaurant chain that owns its locations, whose EBITDA carries no rent.
 
+```drawing
+id: FIG-BAR-00492
+# Add back the one lease cost that EBITDA still carries
+text: A bar. EBITDAR: $800,000, or 20.0% of revenue: $500,000 (EBITDA, without finance lease costs) and $300,000 (operating lease cost).
+stack max=800000 EBITDAR: $800,000, or 20.0% of revenue
+- gray 500000 $500,000 ;; EBITDA, without finance lease costs
+- green 300000 $300,000 ;; Operating lease cost
+```
+
 </MultipleChoice>
 
 ---
@@ -893,6 +1176,18 @@ Bear Co., which runs delivery trucks, and Cub Entertainment each reported Year 2
 
 EBITDA leaves out depreciation and amortization, the cost of using up long-lived assets. For Cub, which needs few assets, the omission is small: its operating income is about \$18 million. For Bear it is large: operating income is about \$8 million, and its \$14 million of capital spending shows that the trucks really must be replaced. Equal EBITDA hides very different earning power and cash flow, which is why capital intensity is one of the main limitations of EBITDA.
 
+```drawing
+id: FIG-BAR-00493
+# The same EBITDA, with very different costs left out
+text: Bars to compare. Bear: EBITDA of $20 million: $8 million (operating income) and $12 million (depreciation and amortization). Cub: EBITDA of $20 million: $18 million (operating income) and $2 million (depreciation and amortization).
+stack max=20 Bear: EBITDA of $20 million
+- green 8 $8 million ;; Operating income
+- gray 12 $12 million ;; Depreciation and amortization
+stack max=20 Cub: EBITDA of $20 million
+- green 18 $18 million ;; Operating income
+- gray 2 $2 million ;; Depreciation and amortization
+```
+
 </MultipleChoice>
 
 ---
@@ -927,6 +1222,25 @@ Cub Entertainment reported EBITDA of \$900,000 for Year 2. During the year it pa
 
 EBITDA is not a measure of cash flow, so start by converting it to cash flow from operations. Under GAAP, interest and income taxes paid are operating cash flows, so subtract them, and subtract the \$60,000 increase in working capital, which is revenue earned but not yet collected: \$900,000 - \$70,000 - \$150,000 - \$60,000 = \$620,000. Free cash flow is operating cash flow less capital expenditures, \$620,000 - \$250,000 = \$370,000. The \$100,000 of dividends is a use of free cash flow, not part of its calculation.
 
+```drawing
+id: FIG-BAR-00494
+# Free cash flow is less than half of EBITDA
+text: A running total: EBITDA, $900,000; interest and taxes, minus $220,000; working capital, minus $60,000; equipment, minus $250,000; free cash flow, $370,000.
+bridge h=360 $
+- (start) EBITDA | 900000
+- Interest // and taxes | -220000
+- Working // capital | -60000
+- Equipment | -250000
+- (total) Free // cash flow | 370000
+[phone]
+table | Amount
+- EBITDA | $900,000
+- Interest and taxes | (220,000)
+- Working capital | (60,000)
+- Equipment | (250,000)
+- (total) Free cash flow | $370,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00051">
@@ -943,6 +1257,23 @@ Grizzly Industries, a public company, plans to present adjusted EBITDA, with a r
   > Slides that are neither filed with nor furnished to the SEC are a public disclosure governed by Regulation G alone, which requires the reconciliation but has no prominence rule.
 
 Regulation G applies whenever a public company discloses a non-GAAP measure publicly: the company must present the most directly comparable GAAP measure and a reconciliation to it, and the measure may not be misleading. The equal-or-greater-prominence requirement comes from Item 10(e) of Regulation S-K, which applies to filings such as Forms 10-K and 10-Q, and whose reconciliation, prominence, and purpose requirements also reach earnings releases furnished on Form 8-K. Slides posted only on Grizzly's website are covered by Regulation G alone.
+
+```drawing
+id: FIG-BAR-00495
+# Only the website slides escape the prominence rule
+text: A table. Form 10-K, Reconcile it?: Yes; GAAP prominence?: Yes. Form 10-Q, Reconcile it?: Yes; GAAP prominence?: Yes. Earnings release on Form 8-K, Reconcile it?: Yes; GAAP prominence?: Yes. Slides on the website, Reconcile it?: Yes; GAAP prominence?: No.
+table Where it appears | Reconcile it? | GAAP prominence?
+- Form 10-K | Yes | Yes
+- Form 10-Q | Yes | Yes
+- Earnings release on Form 8-K | Yes | Yes
+- Slides on the website | Yes | __No__
+[phone]
+table Where | Reconcile? | Prominence?
+- Form 10-K | Yes | Yes
+- Form 10-Q | Yes | Yes
+- Form 8-K | Yes | Yes
+- Website | Yes | __No__
+```
 
 </MultipleChoice>
 
@@ -969,6 +1300,17 @@ What was Sloth's average ticket response time for the company as a whole?
 
 Ticket response time is an average over tickets, so the regional averages are weighted by the number of tickets each region handled. Total response time is 6,000 + 4,800 + 2,800 = 13,600 hours over 4,000 tickets, an average of 3.4 hours. The company-wide figure looks healthy, but internal benchmarking shows that the West takes nearly three times as long as the East, which is where management should look first.
 
+```drawing
+id: FIG-BAR-00496
+# Most of the tickets are the East's quick ones
+text: A bar. 4,000 tickets: 2,400 (east: 2.5 hours), 1,200 (central: 4.0 hours) and 400 (west: 7.0). 13,600 hours ÷ 4,000 tickets is 3.4 hours.
+stack max=4000 4,000 tickets
+- green 2400 2,400 ;; East: 2.5 hours
+- gray 1200 1,200 ;; Central: 4.0 hours
+- dark 400 400 ;; West: 7.0
+small 13,600 hours ÷ 4,000 tickets is 3.4 hours.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00053">
@@ -985,6 +1327,16 @@ Panda Industries' balanced scorecard sets a target for employee turnover of no m
   > This divides by starting headcount of 150 rather than average headcount of 160.
 
 The turnover rate is separations ÷ average headcount: 12 ÷ ((150 + 170) ÷ 2) = 7.5% for the quarter. The scorecard target is annual, so put the two on the same basis: at the first-quarter pace, turnover for the year would be about 4 × 7.5% = 30%, double the 15% target. Because learning and growth measures are leading indicators, the scorecard flags a risk to process quality and customer results before it reaches the financial perspective.
+
+```drawing
+id: FIG-BAR-00497
+# Compare a year with a year
+text: Columns. First quarter: 7.5%. A year at that pace: 30%. The target for a year: 15%.
+columns h=340
+- gray First quarter | 7.5%
+- green A year // at that pace | 30%
+- gray The target // for a year | 15%
+```
 
 </MultipleChoice>
 
@@ -1003,6 +1355,17 @@ Bear Co. reported net income of \$500,000 and cash flow from operations of \$900
 
 Dividend sustainability is judged by comparing free cash flow with the dividend. Bear's free cash flow is \$900,000 - \$650,000 = \$250,000, and it paid \$300,000 of dividends, so each year the dividend exceeds the cash its operations generate after capital spending by \$50,000. A shortfall that repeats year after year has to be funded by borrowing or by running down cash, so the dividend cannot be kept at this level unless free cash flow rises.
 
+```drawing
+id: FIG-BAR-00498
+# Every year the dividend is $50,000 too large
+text: Bars to compare. Free cash flow: $250,000. Dividends: $250,000 (covered) and $50,000 (not covered).
+stack max=300000 Free cash flow
+- green 250000 $250,000
+stack max=300000 Dividends
+- gray 250000 $250,000 ;; Covered
+- dark 50000 $50,000 ;; Not covered
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00055">
@@ -1019,6 +1382,18 @@ For Year 2, Bear Co. and Panda Industries each had revenue of \$1,000,000, no am
   > EBITDA adds back depreciation, so it removes the effect of different useful lives. That is exactly why it helps here.
 
 Benchmarking requires normalizing for accounting policies before comparing. Bear's depreciation is \$600,000 ÷ 5 = \$120,000 and Panda's is \$600,000 ÷ 10 = \$60,000, which explains the whole \$60,000 difference in operating income. EBITDA removes depreciation: Bear's is \$100,000 + \$120,000 = \$220,000 and Panda's is \$160,000 + \$60,000 = \$220,000, both 22% of revenue. The two companies perform alike; only their depreciation estimates differ.
+
+```drawing
+id: FIG-BAR-00499
+# Add back depreciation, and the two are the same
+text: Bars to compare. Bear, over 5 years: EBITDA of $220,000: $100,000 (operating income) and $120,000 (depreciation). Panda, over 10 years: EBITDA of $220,000: $160,000 (operating income) and $60,000 (depreciation).
+stack max=220000 Bear, over 5 years: EBITDA of $220,000
+- green 100000 $100,000 ;; Operating income
+- gray 120000 $120,000 ;; Depreciation
+stack max=220000 Panda, over 10 years: EBITDA of $220,000
+- green 160000 $160,000 ;; Operating income
+- gray 60000 $60,000 ;; Depreciation
+```
 
 </MultipleChoice>
 
@@ -1044,5 +1419,21 @@ Which conclusion is best supported?
   > Charges labeled non-recurring appeared in all three years and grew each year, so excluding them hides a real, ongoing cost.
 
 When GAAP net income falls while adjusted EBITDA rises, look at the nature and frequency of the excluded items. Polar's "non-recurring" restructuring charges grew from \$80,000 to \$260,000 and appeared every year, so they behave like an ongoing operating cost. Excluding them let adjusted EBITDA rise while adjusted EBITDA with the charges put back (\$1,500,000 - \$80,000 and \$1,620,000 - \$260,000) fell from \$1,420,000 to \$1,360,000 and GAAP net income fell from \$900,000 to \$700,000. In an SEC filing, Polar also could not describe the Year 3 charge as non-recurring, because similar charges occurred within the prior two years.
+
+```drawing
+id: FIG-BAR-00500
+# Only the figure without the charges is rising
+text: Polar Inc.'s measures over three years, in thousands of dollars. Adjusted EBITDA rises from $1,500 to $1,560 and $1,620. With the restructuring charges put back, it falls from $1,420 to $1,400 and $1,360. GAAP net income falls from $900 to $820 and $700.
+chart h=560 x=1..4.1 y=0..2000:500 $ xt="1 Year 1, 2 Year 2, 3 Year 3"
+- line green 1,1500 2,1560 3,1620 ;; Adjusted EBITDA
+- line gray 1,1420 2,1400 3,1360 ;; With the charges
+- line dark 1,900 2,820 3,700 ;; GAAP net income
+small In thousands
+[phone]
+table In thousands | Year 1 | Year 3
+- Adjusted EBITDA | $1,500 | __$1,620__
+- With the charges | 1,420 | 1,360
+- GAAP net income | 900 | 700
+```
 
 </MultipleChoice>

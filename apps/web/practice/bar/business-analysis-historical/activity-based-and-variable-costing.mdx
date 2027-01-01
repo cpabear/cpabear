@@ -27,6 +27,21 @@ Panda Industries' buyers spend about the same time on every purchase order, whet
 
 ABC assigns each activity pool's cost with a driver that reflects how much of the activity each product consumes. Here the effort, and so the cost, depends on how many purchase orders are issued, not on their size, which makes purchasing a batch-level activity like setups and material moves. Panda would compute a rate of \$360,000 ÷ total purchase orders and charge each product for the orders placed for it. Labor hours, units, and material dollars are volume measures: they treat purchasing as a unit-level cost and undercharge products bought in frequent small orders.
 
+```drawing
+id: FIG-BAR-00649
+# An order for 10 parts takes as long as one for 10,000
+text: A table. The buyer's time, For 10 parts: About the same; For 10,000 parts: About the same. Charged by the order, For 10 parts: One charge; For 10,000 parts: One charge. Charged by the part, For 10 parts: 10 charges; For 10,000 parts: 10,000 charges.
+table One purchase order | For 10 parts | For 10,000 parts
+- The buyer's time | About the same | About the same
+- Charged by the order | One charge | One charge
+- Charged by the part | 10 charges | __=yellow 10,000 charges__
+[phone]
+table One order | 10 parts | 10,000 parts
+- Buyer's time | Same | Same
+- By the order | 1 charge | 1 charge
+- By the part | 10 charges | __=yellow 10,000 charges__
+```
+
 </MultipleChoice>
 
 ## Worked Example: Grizzly Industries {/* #worked-example-grizzly-industries */}
@@ -54,6 +69,18 @@ By what amount would the overhead assigned to Standard decrease if Bear adopted 
   > The labor hour rate charges Standard 90% of \$250,000, or \$225,000. ABC charges it 100 setups at \$300 and 1,200 inspection hours at \$50, or \$90,000.
 
 The activity rates are \$150,000 ÷ 500 = \$300 per setup and \$100,000 ÷ 2,000 = \$50 per inspection hour. Under ABC, Standard is assigned (100 × \$300) + (1,200 × \$50) = \$30,000 + \$60,000 = \$90,000, and Heritage (400 × \$300) + (800 × \$50) = \$160,000. The plantwide rate spreads the \$250,000 on labor hours: \$225,000 to Standard and \$25,000 to Heritage. ABC moves \$225,000 - \$90,000 = \$135,000 from Standard to Heritage, because Heritage's small batches cause most of the setups and a large share of the inspections. Total overhead is unchanged. The unit sales do not affect the total for each line.
+
+```drawing
+id: FIG-BAR-00650
+# Standard was paying for Heritage's setups
+text: Bars to compare. Overhead on Standard, by labor hours: $225,000 (90% of $250,000). By what Standard uses: $30,000 (setups), $60,000 (inspections) and $135,000 (moves to Heritage).
+stack max=225000 Overhead on Standard, by labor hours
+- gray 225000 $225,000 ;; 90% of $250,000
+stack max=225000 By what Standard uses
+- green 30000 $30,000 ;; Setups
+- green 60000 $60,000 ;; Inspections
+- (hatch) 135000 $135,000 ;; Moves to Heritage
+```
 
 </MultipleChoice>
 
@@ -87,6 +114,19 @@ Dropping Line T would eliminate its batch-level costs and save \$10,000 of its e
 
 An activity rate is still an average, and allocated facility-level and product-sustaining costs may not disappear when a product is dropped. For a keep-or-drop decision, only the costs that would actually change are relevant. Dropping Line T loses \$400,000 of sales and avoids \$260,000 + \$60,000 + \$10,000 = \$330,000 of costs, so operating income falls by \$70,000. The reported \$20,000 loss includes \$70,000 of facility-level costs and \$20,000 of engineering that would stay.
 
+```drawing
+id: FIG-BAR-00651
+# Dropping Line T loses more sales than it saves in costs
+text: A table. Sales, Reported: $400,000; If it is dropped: ($400,000). Variable costs, Reported: (260,000); If it is dropped: 260,000. Batch-level costs, Reported: (60,000); If it is dropped: 60,000. Engineering, Reported: (30,000); If it is dropped: 10,000. Facility-level costs, Reported: (70,000); If it is dropped: 0. Income, Reported: ($20,000); If it is dropped: ($70,000).
+table Line T | Reported | If it is dropped
+- Sales | $400,000 | ($400,000)
+- Variable costs | (260,000) | 260,000
+- Batch-level costs | (60,000) | 60,000
+- Engineering | (30,000) | 10,000
+- Facility-level costs | (70,000) | __0__
+- (total) Income | ($20,000) | ($70,000)
+```
+
 </MultipleChoice>
 
 ## Activity-Based Costing for Customers {/* #activity-based-costing-for-customers */}
@@ -107,6 +147,20 @@ Polar Inc. sells Eastway \$600,000 of ice cream a year at a gross margin of \$18
   > This is Eastway's customer profit under the new policy, \$180,000 - \$29,700. The question asks for the increase over its current profit of \$99,900.
 
 Customer profitability analysis subtracts the cost of the activities a customer causes from the gross margin on its purchases. Today Eastway causes (360 × \$60) + (360 × \$150) + (90 × \$50) = \$21,600 + \$54,000 + \$4,500 = \$80,100 of activity cost, for a customer profit of \$180,000 - \$80,100 = \$99,900. Under the minimum order size it would cause (120 × \$60) + (120 × \$150) + \$4,500 = \$29,700, for a customer profit of \$150,300. The increase is \$150,300 - \$99,900 = \$50,400, the same as 240 × \$210. The sales of \$600,000 do not enter the computation, since the gross margin is given.
+
+```drawing
+id: FIG-BAR-00652
+# Fewer trips turn into customer profit
+text: Two bars of what Eastway's activities cost Polar. With 360 orders, each delivered, $75,600 for orders and deliveries and $4,500 for service calls. With 120 orders, $25,200 and the same $4,500, so $50,400 is saved.
+stack max=80100 360 orders, each delivered: $80,100 of activities
+- gray 75600 $75,600 ;; Orders and deliveries, at $210
+- dark 4500
+stack max=80100 120 orders, each delivered: $29,700
+- gray 25200 $25,200
+- dark 4500
+- (hatch) 50400 $50,400 saved
+small The dark end is $4,500 for service calls, the same both ways.
+```
 
 </MultipleChoice>
 
@@ -140,6 +194,17 @@ What amounts should Sun Bear report for its ending inventory at December 31, Yea
 
 Ending inventory is 20,000 - 17,000 = 3,000 units. Under variable costing, a unit carries direct materials, direct labor, and variable overhead: \$10 + \$6 + \$4 = \$20, so inventory is 3,000 × \$20 = \$60,000. Absorption costing adds fixed manufacturing overhead of \$160,000 ÷ 20,000 = \$8 a unit, for \$28 and an inventory of \$84,000. The \$24,000 difference is the fixed overhead deferred in ending inventory. Selling and administrative costs, fixed or variable, never enter inventory.
 
+```drawing
+id: FIG-BAR-00653
+# The same 3,000 units, with and without fixed overhead
+text: Bars to compare. Variable costing: $60,000 (3,000 units at $20). Absorption costing: $84,000: $60,000 (3,000 units at $20) and $24,000 (fixed, at $8).
+stack max=84000 Variable costing
+- gray 60000 $60,000 ;; 3,000 units at $20
+stack max=84000 Absorption costing: $84,000
+- gray 60000 $60,000 ;; 3,000 units at $20
+- green 24000 $24,000 ;; Fixed, at $8
+```
+
 </MultipleChoice>
 
 ## Worked Example: Kodiak Partners, Two Years {/* #worked-example-kodiak-partners-two-years */}
@@ -170,6 +235,18 @@ What was Panda's Year 2 operating income under absorption costing?
 
 Fixed overhead is \$300,000 ÷ 30,000 = \$10 a unit in both years, so the absorption cost of a unit is \$35. Sales are 32,000 × \$50 = \$1,600,000, cost of goods sold is 32,000 × \$35 = \$1,120,000, and selling and administrative costs are (32,000 × \$3) + \$180,000 = \$276,000, leaving \$204,000. Under variable costing, contribution margin is 32,000 × (\$50 - \$28) = \$704,000, less \$300,000 and \$180,000 of fixed costs, or \$224,000. Inventory fell by 2,000 units (from 3,000 to 1,000), so absorption income is lower by 2,000 × \$10 = \$20,000.
 
+```drawing
+id: FIG-BAR-00654
+# Selling from stock brings old overhead into the year
+text: Bars to compare. Fixed overhead expensed under variable costing: $300,000 (Year 2's own). Under absorption costing: 32,000 units sold at $10: $300,000 and $20,000. The $20,000 was in inventory. Income is $204,000, not $224,000.
+stack max=320000 Fixed overhead expensed under variable costing
+- gray 300000 $300,000 ;; Year 2's own
+stack max=320000 Under absorption costing: 32,000 units sold at $10
+- gray 300000 $300,000
+- green 20000 $20,000
+small The $20,000 was in inventory. Income is $204,000, not $224,000.
+```
+
 </MultipleChoice>
 
 ## Why the Choice Matters to Managers {/* #why-the-choice-matters-to-managers */}
@@ -190,6 +267,17 @@ Grizzly Industries, with no beginning inventory, sold 50,000 units in each of Ye
   > This misses the deferral under absorption costing. With production above sales, part of the year's fixed overhead sits in ending inventory instead of cost of goods sold.
 
 Absorption income rises with production even when sales do not. In Year 2, the same fixed overhead is spread over 60,000 units instead of 50,000, so the 50,000 units sold carry five sixths of it into cost of goods sold, and the other sixth stays in the 10,000 units of ending inventory. Variable costing expenses all fixed overhead in the year incurred, so with the same sales, price, and costs, its income is the same as in Year 1. This is why a manager rewarded on absorption income can raise reported profit by producing more than customers buy.
+
+```drawing
+id: FIG-BAR-00655
+# In Year 2, a sixth of the fixed overhead waits in inventory
+text: Bars to compare. Year 1: 50,000 made, 50,000 sold: All fixed overhead (in cost of goods sold). Year 2: 60,000 made, 50,000 sold: Five sixths (in cost of goods sold) and One sixth (in inventory).
+stack max=6 Year 1: 50,000 made, 50,000 sold
+- gray 6 All fixed overhead ;; In cost of goods sold
+stack max=6 Year 2: 60,000 made, 50,000 sold
+- gray 5 Five sixths ;; In cost of goods sold
+- green 1 One sixth ;; In inventory
+```
 
 </MultipleChoice>
 
@@ -212,6 +300,18 @@ Moon Bear Outdoors' plant has a normal capacity of 50,000 units a year and fixed
 
 Under ASC 330, fixed production overhead is allocated on the basis of normal capacity, but when production is abnormally high, the fixed overhead per unit is decreased so that inventory is not carried above cost. The normal-capacity rate would be \$600,000 ÷ 50,000 = \$12, which would absorb \$720,000 over 60,000 units. The rate is therefore \$600,000 ÷ 60,000 = \$10. Ending inventory is 60,000 - 48,000 = 12,000 units at \$20 + \$10 = \$30, or \$360,000. The selling cost is a period cost.
 
+```drawing
+id: FIG-BAR-00656
+# At $12 a unit, inventory would hold costs no one paid
+text: Bars to compare. 60,000 units at the normal rate of $12: $600,000 (spent) and $120,000 (never spent). 60,000 units at $10: $600,000 (just what was spent). Inventory is 12,000 units at $20 and $10, or $360,000.
+stack max=720000 60,000 units at the normal rate of $12
+- gray 600000 $600,000 ;; Spent
+- (hatch) 120000 $120,000 ;; Never spent
+stack max=720000 60,000 units at $10
+- green 600000 $600,000 ;; Just what was spent
+small Inventory is 12,000 units at $20 and $10, or $360,000.
+```
+
 </MultipleChoice>
 
 ## Comparing the Methods {/* #comparing-the-methods */}
@@ -232,6 +332,21 @@ Polar Inc. accumulates its costs with process costing, assigns overhead with act
   > Departmental rates are a way to assign overhead, in place of plantwide or activity-based rates. They change how overhead reaches products, not whether fixed overhead is inventoried.
 
 A manufacturer makes three separate choices: how to accumulate costs (job order, process, or a hybrid such as operation costing), how to assign overhead (one plantwide rate, departmental rates, or activity-based rates), and what to inventory (all manufacturing costs under absorption costing, or only the variable ones under variable costing). Only the third changes which costs are carried in inventory. Polar can keep process costing and activity-based rates, report to its lenders under absorption costing as GAAP requires, and use variable costing for the internal report.
+
+```drawing
+id: FIG-BAR-00657
+# Three choices, and the new report changes only the last
+text: A table. How to accumulate costs, For the lenders: Process costing; The new report: The same. How to assign overhead, For the lenders: Activity-based rates; The new report: The same. What goes into inventory, For the lenders: Absorption costing; The new report: Variable costing.
+table What a manufacturer chooses | For the lenders | The new report
+- How to accumulate costs | Process costing | The same
+- How to assign overhead | Activity-based rates | The same
+- What goes into inventory | Absorption costing | __Variable costing__
+[phone]
+table Choice | Lenders | New report
+- Accumulate costs | Process | Same
+- Assign overhead | Activity rates | Same
+- What to inventory | Absorption | __Variable__
+```
 
 </MultipleChoice>
 
@@ -261,5 +376,26 @@ Direct materials for all of March's work orders were \$180,000. Work Order 8, 30
   > The boots carry their own \$13,500 of materials plus 300 pairs × (\$6 + \$12 + \$12) of conversion cost, \$9,000.
 
 Operation costing traces direct materials to each work order, as job order costing does, and charges conversion cost by operation, as process costing does. The conversion cost per pair is \$72,000 ÷ 12,000 = \$6 in Cutting, \$144,000 ÷ 12,000 = \$12 in Stitching, and \$48,000 ÷ 4,000 = \$12 in Finishing. Work Order 8 goes through all three, so its cost is \$13,500 + 300 × \$30 = \$13,500 + \$9,000 = \$22,500, or \$75 a pair. The \$180,000 of March materials matters only to the process costing average, which would hide that boots use costlier materials and an extra operation.
+
+```drawing
+id: FIG-BAR-00658
+# The boots pay for all three operations
+text: A running total: Materials, $13,500; Cutting, at $6, plus $1,800; Stitching, at $12, plus $3,600; Finishing, at $12, plus $3,600; work Order 8, $22,500. 300 pairs at $75.
+bridge h=360 $
+- (start) Materials | 13500
+- Cutting, // at $6 | +1800
+- Stitching, // at $12 | +3600
+- Finishing, // at $12 | +3600
+- (total) Work // Order 8 | 22500
+small 300 pairs at $75
+[phone]
+table | Amount
+- Materials | $13,500
+- Cutting, at $6 | 1,800
+- Stitching, at $12 | 3,600
+- Finishing, at $12 | 3,600
+- (total) Work Order 8 | $22,500
+small 300 pairs at $75
+```
 
 </MultipleChoice>
