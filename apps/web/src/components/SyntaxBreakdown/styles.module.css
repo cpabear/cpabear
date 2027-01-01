@@ -27,6 +27,7 @@
   padding: 0;
   border: 0;
   background: none;
+  box-shadow: none;
   color: var(--ifm-font-color-base);
   font-size: 0.8889em; /* 16px beside text of 18px */
   line-height: 1.5;

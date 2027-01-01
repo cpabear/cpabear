@@ -16,6 +16,14 @@ export const dialect = SQLDialect.define({
     "abs avg coalesce concat count iif ifnull instr julianday length lower ltrim max min nullif round rtrim strftime substr substring sum trim upper",
 });
 
+/** The same dialect with a few more keywords and functions. */
+export const withMore = (keywords: string, functions: string): SQLDialect =>
+  SQLDialect.define({
+    ...dialect.spec,
+    keywords: `${dialect.spec.keywords} ${keywords}`,
+    builtin: `${dialect.spec.builtin} ${functions}`,
+  });
+
 export const highlighter = tagHighlighter([
   { tag: [tags.keyword, tags.bool, tags.null], class: "sql-word" },
   { tag: tags.standard(tags.name), class: "sql-function" },

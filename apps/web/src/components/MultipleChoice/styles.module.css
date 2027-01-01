@@ -213,7 +213,7 @@
 .bodyMd code {
   font-family: var(--ifm-font-family-monospace);
   font-size: 0.9em; /* 13.5px */
-  background: #f3f4f6;
+  background: var(--cpab-code-fill);
   border: none;
   border-radius: 4px;
   padding: 1px 5px;
@@ -251,6 +251,7 @@
 
 .bodyMd pre code {
   background: transparent;
+  box-shadow: none;
   border: none;
   padding: 0;
   font-size: inherit;
@@ -403,7 +404,7 @@
 .choiceLabel code {
   font-family: var(--ifm-font-family-monospace);
   font-size: 0.931em; /* 13.5px */
-  background: #f3f4f6;
+  background: var(--cpab-code-fill);
   border: none;
   border-radius: 4px;
   padding: 1px 5px;
@@ -432,6 +433,7 @@
 
 .choiceLabel pre code {
   background: transparent;
+  box-shadow: none;
   border: none;
   padding: 0;
   font-size: inherit;
@@ -728,7 +730,7 @@
 .choiceExplanation code {
   font-family: var(--ifm-font-family-monospace);
   font-size: 0.9259em; /* 12.5px */
-  background: #f3f4f6;
+  background: var(--cpab-code-fill);
   border: none;
   border-radius: 4px;
   padding: 1px 5px;
@@ -766,6 +768,13 @@
 .choice[data-verdict="wrong-selected"] .choiceExplanation code {
   background: #ffe0db;
   color: #ad0010;
+}
+
+/* On a green or red row, SQL in the text is in the row's own color. */
+.choice:is([data-verdict="correct-selected"], [data-verdict="correct-missed"], [data-verdict="wrong-selected"])
+  code
+  span {
+  color: inherit;
 }
 
 /* The explanation sits inside the choice body, after the label, so it
@@ -810,7 +819,7 @@
 .overallBody code {
   font-family: var(--ifm-font-family-monospace);
   font-size: 0.9643em; /* 13.5px */
-  background: #f3f4f6;
+  background: var(--cpab-code-fill);
   border: none;
   border-radius: 4px;
   padding: 1px 5px;
@@ -843,7 +852,6 @@
 :global([data-theme="dark"]) .choiceExplanation code,
 :global([data-theme="dark"]) .bodyMd code,
 :global([data-theme="dark"]) .overallBody code {
-  background: #252525;
   color: var(--mc-text);
 }
 
