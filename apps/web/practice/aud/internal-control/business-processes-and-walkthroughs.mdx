@@ -27,6 +27,19 @@ Panda Industries' ERP matches each scanned vendor invoice to its purchase order.
 
 Every business process has the same skeleton: a transaction is initiated, authorized, recorded, processed, and reported. Processing covers what happens to a recorded transaction inside the system (matching, pricing, posting, and summarizing) and also the correction of errors the system catches. Panda's invoice was recorded when it was scanned; the ERP's rejection and the clerk's correction are processing. Placing a step in its stage tells the auditor what to ask about it: a correction can introduce a new error, so the auditor would ask who may correct rejected invoices and whether anyone reviews the corrections.
 
+```drawing
+id: FIG-AUD-01542
+# Once an invoice is in the system, the rest is processing
+text: A timeline. Scanned. Rejected: No such order number. Corrected: By the clerk. Matched, posted. A period: Recorded. A period: Processed.
+timeline 0..3.6 pad=40
+- 0 w=300 Scanned
+- 1 w=300 Rejected ;; No such order number
+- 2 w=330 __Corrected__ ;; By the clerk
+- 3 w=300 Matched, posted
+- span gray 0..1 Recorded
+- span green 1..3.6 Processed
+```
+
 </MultipleChoice>
 
 ## Direct and Indirect Data Flows {/* #direct-and-indirect-data-flows */}
@@ -90,6 +103,17 @@ Grizzly Inc.'s allowance for credit losses was \$400,000 at December 31, Year 1.
 
 AU-C 540 requires the auditor to understand how management makes its estimates, including how management reviews the outcomes of past estimates. Comparing last year's estimate with what actually happened tells management, and the auditor, how good the process is. Grizzly's write-offs exceeded the allowance by \$650,000 - \$400,000 = \$250,000 in a stable economy, a sign that the method, data, or assumptions may be flawed or biased toward a low allowance. The auditor uses that in identifying and assessing the risks of material misstatement in the Year 2 estimate. The comparison does not by itself show an error in Year 1: an estimate that was reasonable when it was made is not misstated because the outcome differed.
 
+```drawing
+id: FIG-AUD-01543
+# The write-offs went far past the allowance
+text: Bars to compare. Allowance at the end of Year 1: $400,000. Year 1 receivables written off in Year 2: $400,000 (allowed for) and $250,000 (not allowed for).
+stack max=650000 Allowance at the end of Year 1
+- gray 400000 $400,000
+stack max=650000 Year 1 receivables written off in Year 2
+- gray 400000 $400,000 ;; Allowed for
+- green 250000 __$250,000__ ;; Not allowed for
+```
+
 </MultipleChoice>
 
 ## Documenting a Process {/* #documenting-a-process */}
@@ -110,6 +134,20 @@ The auditor's flowchart of Polar Inc.'s purchase-to-pay process shows the system
   > The documentation covers Polar's process. How each vendor prepares its invoices is outside Polar's system.
 
 Whatever its form, process documentation should run from initiation to the financial statements and show the IT applications, the interfaces, and the points where controls operate. Polar's flowchart stops at the subledger, so it misses the monthly export, the spreadsheet, and the summary entry keyed into the general ledger: a hand-off between systems and a manual journal entry, both points where totals can be lost, duplicated, or changed. The auditor extends the flowchart through the general ledger to the statements and disclosures, and asks what control makes sure that the entry agrees with the subledger.
+
+```drawing
+id: FIG-AUD-01544
+# The flowchart stops before the trip is over
+text: A timeline. Purchase. Payables subledger. Spreadsheet. General ledger: Keyed by hand. Statements. A period: In the flowchart. A period: Left out.
+timeline 0..4 pad=40
+- 0 w=300 Purchase
+- 1.6 w=300 Payables subledger
+- 2.4 ^ w=300 Spreadsheet
+- 3 w=330 General ledger ;; Keyed by hand
+- 4 w=250 Statements
+- span gray 0..1.6 In the flowchart
+- span green 1.6..4 Left out
+```
 
 </MultipleChoice>
 
@@ -149,6 +187,21 @@ The audit program for Kodiak Corp., a nonissuer, was carried forward from an old
 
 Older standards asked whether controls had been placed in operation; today's standards ask whether they have been implemented, and the two mean the same thing: the control exists and the entity is using it. Implementation is separate from design, which asks whether the control could prevent or detect a material misstatement, and from operating effectiveness, which asks whether it worked throughout the period. Under both AICPA and PCAOB standards, inquiry alone never establishes that a control is implemented, so the step calls for observation, inspection, or reperformance, often in a walkthrough.
 
+```drawing
+id: FIG-AUD-01545
+# Three questions about one control
+text: A table. Design, The auditor asks: Could it stop a misstatement?; Without reliance: Needed. Implementation, The auditor asks: Does it exist, and is it in use?; Without reliance: Needed. Operation, The auditor asks: Did it work all year?; Without reliance: Not needed.
+table | The auditor asks | Without reliance
+- Design | Could it stop a misstatement? | Needed
+- Implementation | __Does it exist, and is it in use?__ | Needed
+- Operation | Did it work all year? | Not needed
+[phone]
+table | The auditor asks
+- Design | Could it stop a misstatement?
+- Implementation | __Is it in use?__
+- Operation | Did it work all year?
+```
+
 </MultipleChoice>
 
 ## Steps and Probing Questions {/* #steps-and-probing-questions */}
@@ -186,6 +239,21 @@ In a walkthrough of a standard sale at Kodiak Corp., the ERP holds an order that
   > The walkthrough showed the check working on standard orders. The gap is limited to the orders that bypass the ERP.
 
 After following the transaction, the auditor compares what it saw with the entity's documentation and its own flowchart and updates them. Probing questions such as "What other kinds of orders come through here?" reveal transaction types that one sample transaction cannot show. Kodiak's phone orders take a different path that skips the credit check, so the auditor adds that path to the flowchart, asks whether any other control addresses the risk that goods are sold on credit to customers who cannot pay, and considers the effect on the valuation of receivables. The credit check still works for the orders that pass through the ERP.
+
+```drawing
+id: FIG-AUD-01546
+# Phone orders take a road around the credit check
+text: A table. Entered in, Standard order: The ERP; Phone order: The billing system. Credit check, Standard order: Holds it; Phone order: None. In the flowchart, Standard order: Yes; Phone order: No.
+table | Standard order | Phone order
+- Entered in | The ERP | The billing system
+- Credit check | Holds it | __=yellow None__
+- In the flowchart | Yes | No
+[phone]
+table | Standard | Phone order
+- Entered in | The ERP | Billing
+- Credit check | Holds it | __=yellow None__
+- In the chart | Yes | No
+```
 
 </MultipleChoice>
 
@@ -229,6 +297,24 @@ Ursa Security moved its receivables to a new ERP. The old system held 5,240 open
 
 Conversion controls reconcile record counts and control totals from the old system to the new one at cutover and clear the exception reports from the data load. The counts reconcile: 5,240 - 5,236 = 4 invoices, the 4 on the exception report. The totals do not: \$7,815,000 - \$7,778,000 = \$37,000, of which the rejected invoices explain \$29,000, leaving \$8,000. With the counts in agreement, the \$8,000 points to amounts changed in the move, or to a lost invoice offset by a duplicated one. It must be investigated, and the 4 rejected invoices loaded, before someone independent of the project approves the results and the old system is retired.
 
+```drawing
+id: FIG-AUD-01547
+# The counts reconcile, and the dollars do not
+text: A running total: Old system, $7,815,000; 4 rejected invoices, minus $29,000; not explained, minus $8,000; new ERP, $7,778,000.
+bridge h=360 min=7750000 $
+- (start) Old system | 7815000
+- 4 rejected // invoices | -29000
+- Not explained | -8000
+- (total) New ERP | 7778000
+small The columns start at $7,750,000.
+[phone]
+table | Amount
+- Old system | $7,815,000
+- 4 rejected invoices | (29,000)
+- Not explained | (8,000)
+- (total) New ERP | $7,778,000
+```
+
 </MultipleChoice>
 
 ## What Could Go Wrong {/* #what-could-go-wrong */}
@@ -249,6 +335,18 @@ Control of Bear Co.'s goods passes to its customers at shipment, but its billing
   > Shipments in the last days of the year are invoiced, and so recorded, in the next year, although control passed at shipment. A transaction recorded in the wrong period is a cutoff error.
 
 A what-could-go-wrong analysis ties each step of a process to an assertion. A misstatement can arise only where data is created, changed, moved, or summarized, and here the risk sits where a sale is recorded. Because control passes at shipment, revenue belongs in the period the goods ship. Recording sales when the invoice is created, up to three days later, puts the last shipments of the year into the next year: a cutoff error. A sound design would record the sale from the shipping record, or add a year-end control that compares the last shipments with the sales recorded.
+
+```drawing
+id: FIG-AUD-01548
+# Goods shipped at year-end wait for next year's invoice
+text: A timeline around year-end. Control passes when the goods ship at the end of Year 1. The sale is recorded one to three days later, with the invoice, in Year 2.
+timeline -3..3 pad=0
+- year gray -3..0 Year 1
+- year gray 0..3 Year 2
+- -1.2 w=360 Goods ship ;; Control passes
+- 1.5 w=360 Invoice ;; The sale is recorded
+- span green -1.2..1.5 One to three days
+```
 
 </MultipleChoice>
 

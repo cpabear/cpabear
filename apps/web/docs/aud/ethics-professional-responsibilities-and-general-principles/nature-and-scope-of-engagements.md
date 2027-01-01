@@ -57,6 +57,16 @@ Honeycomb & Hollow LLP audits the annual financial statements of Panda Industrie
 
 The standard depends on the kind of entity and on who performs the review. When the firm that audits a nonissuer's annual financial statements reviews its interim financial information, prepared under the same framework, the review follows AICPA auditing standards (the SASs issued by the Auditing Standards Board). An accountant who is not the entity's auditor reviews its financial statements under the SSARSs. PCAOB auditing standards apply only to issuers.
 
+```drawing
+id: FIG-AUD-01484
+# Who does the review decides whose standards apply
+text: Questions in order. Is Panda a nonissuer? If no: PCAOB standards. Does its own auditor do the review? If no: SSARSs. At the end: The SASs, as in the annual audit.
+fork
+- Is Panda a nonissuer? | No > PCAOB standards
+- Does its own auditor do the review? | No > SSARSs
+- (end) The SASs, as in the annual audit
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00080">
@@ -245,6 +255,17 @@ During the audit of Bear Co., a nonissuer, the auditor concludes that a procedur
 
 GAAS uses two levels of obligation. An unconditional requirement ("must") is followed whenever it is relevant. A presumptively mandatory requirement ("should") is also followed, except that in rare circumstances the auditor may depart from it by performing alternative procedures that achieve its intent. The documentation must give the justification for the departure and explain how the alternative procedures achieved the requirement's intent.
 
+```drawing
+id: FIG-AUD-01485
+# The narrow way around a "should"
+text: Questions in order. Is the requirement a "should"? (A "must" has no way around it). If no: Do it. Would the procedure fail here? (A rare case). If no: Do it. Does another procedure reach its intent? If no: No departure allowed. At the end: Do the other one, and document why.
+fork
+- Is the requirement a "should"? ;; A "must" has no way around it | No > Do it
+- Would the procedure fail here? ;; A rare case | No > Do it
+- Does another procedure reach its intent? | No > No departure allowed
+- (end) Do the other one, and document why
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00086">
@@ -309,6 +330,16 @@ During the audit of Ursa Security, a nonissuer, the auditor performs every proce
 
 GAAS tell the auditor to use the objectives in each section of the standards to judge whether more procedures are needed and whether enough evidence has been obtained. When an objective cannot be achieved, the auditor evaluates whether this prevents it from achieving its overall objectives: reasonable assurance about the financial statements as a whole and a report as GAAS require. If it does, the auditor modifies the opinion or withdraws where possible. The failure is also a significant finding or issue to be documented.
 
+```drawing
+id: FIG-AUD-01486
+# One missed objective, and then a look at the whole audit
+text: Questions in order. Does it block the audit's overall objectives? If no: Document it, opinion unmodified. Is a qualified opinion too little for users? If no: Qualified opinion. At the end: Disclaim an opinion, or withdraw.
+fork
+- Does it block the audit's overall objectives? | No > Document it, opinion unmodified
+- Is a qualified opinion too little for users? | No > Qualified opinion
+- (end) Disclaim an opinion, or withdraw
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00088">
@@ -325,6 +356,19 @@ Because most accounting records of Honey Entertainment, a nonissuer, are missing
   > An unmodified opinion requires reasonable assurance, which the auditor could not obtain. An emphasis-of-matter paragraph cannot take its place.
 
 GAAS distinguish between what the auditor found and what the auditor could not find out. When reasonable assurance cannot be obtained and a qualified opinion would not be enough to inform the users of the financial statements, GAAS require the auditor to disclaim an opinion or withdraw from the engagement, where withdrawal is possible under applicable law or regulation. An adverse opinion answers known misstatements that are material and pervasive, not a lack of evidence.
+
+```drawing
+id: FIG-AUD-01487
+# An adverse opinion needs something the auditor found
+text: A table. Material, but confined, Misstatement found: Qualified; Evidence missing: Qualified. Material and pervasive, Misstatement found: Adverse; Evidence missing: Disclaim or withdraw.
+table The effect is | Misstatement found | Evidence missing
+- Material, but confined | Qualified | Qualified
+- Material and pervasive | Adverse | __Disclaim or withdraw__
+[phone]
+table The effect is | Found it | No evidence
+- Confined | Qualified | Qualified
+- Pervasive | Adverse | __Disclaim__
+```
 
 </MultipleChoice>
 
@@ -356,6 +400,17 @@ Four entities each engage Honeycomb & Hollow LLP to audit their financial statem
   > Expending \$1,000,000 or more of federal awards calls for a single audit, which covers the financial statements and compliance for major federal programs. It is not an integrated audit of internal control over financial reporting.
 
 An integrated audit combines the financial statement audit with an opinion on the effectiveness of internal control over financial reporting. SOX Section 404(b) requires one for accelerated and large accelerated filers, other than emerging growth companies, performed under PCAOB standards. A non-accelerated filer (as well as an emerging growth company) reports only management's own assessment under Section 404(a). A nonissuer can engage its auditor for an integrated audit under GAAS, and a single audit is a different engagement that adds compliance testing of major federal programs.
+
+```drawing
+id: FIG-AUD-01488
+# Only some issuers must have both opinions
+text: Questions in order. Is it an issuer? If no: By choice only. Is it an accelerated filer, or larger? If no: Management's own assessment. Is it past the emerging growth stage? If no: Management's own assessment. At the end: An integrated audit, by law.
+fork
+- Is it an issuer? | No > By choice only
+- Is it an accelerated filer, or larger? | No > Management's own assessment
+- Is it past the emerging growth stage? | No > Management's own assessment
+- (end) An integrated audit, by law
+```
 
 </MultipleChoice>
 
@@ -511,6 +566,16 @@ Bear Co., a nonissuer, needs its Year 2 financial statements for a bank loan, an
 
 Independence is required for audits, reviews, examinations, and agreed-upon procedures engagements. It is not required for a compilation, but the compilation report must disclose the lack of independence (the accountant may also describe the reasons). A preparation engagement does not require independence either, but it produces no report. Because the bank needs an accountant's report, a compilation is the only one of these engagements the firm can perform.
 
+```drawing
+id: FIG-AUD-01489
+# Two needs leave one engagement
+text: Questions in order. Can a firm that isn't independent do it? If no: Not an audit or a review. Does it end in a report for the bank? If no: Not a preparation. At the end: A compilation.
+fork
+- Can a firm that isn't independent do it? | No > Not an audit or a review
+- Does it end in a report for the bank? | No > Not a preparation
+- (end) A compilation
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00092">
@@ -633,5 +698,15 @@ Grizzly Industries asks its licensee, Polar Inc., to engage a CPA to perform spe
   > Agreed-upon procedures engagements follow the SSAEs. The report lists the procedures and the findings, and the users draw their own conclusions.
 
 Engagements on subject matter other than historical financial statements, such as a royalty calculation, follow the SSAEs, issued by the Auditing Standards Board. In an agreed-upon procedures engagement, the practitioner performs the procedures that the engaging party agreed are appropriate and reports the procedures and findings without an opinion or conclusion. Grizzly, as a user, draws its own conclusion about whether Polar calculated the royalties correctly.
+
+```drawing
+id: FIG-AUD-01490
+# The CPA reports, and Grizzly decides what it means
+text: Grizzly and Polar: Agree on the procedures. The CPA: Performs them, and lists the findings. Grizzly: Draws its own conclusion.
+cards h=210
+- ![handshake] Grizzly and Polar ;; Agree on the procedures
+- ![calculator-tape] The CPA ;; Performs them, and lists the findings
+- ![boss] Grizzly ;; Draws its own conclusion
+```
 
 </MultipleChoice>

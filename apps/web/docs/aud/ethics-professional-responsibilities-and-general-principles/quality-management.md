@@ -145,6 +145,17 @@ Honeycomb & Hollow LLP's managing partner has assigned another partner operation
 
 AICPA quality management standards assign responsibility to people. The firm's managing partner (or equivalent) has ultimate responsibility and accountability for the system of quality management. Other individuals are assigned operational responsibility for the system as a whole, for independence, and for monitoring and remediation. At least annually, the individual with ultimate responsibility evaluates, on behalf of the firm, whether the system is providing reasonable assurance that its objectives are being achieved.
 
+```drawing
+id: FIG-AUD-01491
+# Operations can be handed down, and the last word cannot
+text: The managing partner: Ultimately accountable, and evaluates the system each year: Operations: Of the system as a whole; Independence: Across the firm; Monitoring: At this firm, another partner.
+tree
+- __The managing partner__ ;; Ultimately accountable, and evaluates the system each year
+  - Operations ;; Of the system as a whole
+  - Independence ;; Across the firm
+  - Monitoring ;; At this firm, another partner
+```
+
 </MultipleChoice>
 
 ---
@@ -264,6 +275,17 @@ Honeycomb & Hollow LLP's audits of Bear Co., a nonissuer, and Grizzly Industries
 
 Timing is the engagement quality reviewer's main source of authority. Under AICPA standards, which govern Bear's review, the engagement partner may not release the report until notified that the engagement quality review is complete. Under PCAOB standards, which govern Grizzly's, the firm may not grant the client permission to use the report until the reviewer provides concurring approval of issuance. Neither set of standards makes the report date the deadline; under GAAS, it is differences of opinion that must be resolved before the report is dated.
 
+```drawing
+id: FIG-AUD-01492
+# The review must end before the report goes out
+text: A timeline. Differences of opinion: Resolved. Report date. The deadline: Bear: release. Grizzly: permission to use. A period: The quality review may still be open.
+timeline 0..8 pad=40
+- 0 w=340 Differences of opinion ;; Resolved
+- 2.5 w=300 Report date
+- 8 w=420 __The deadline__ ;; Bear: release. Grizzly: permission to use
+- span green 0..8 The quality review may still be open
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00160">
@@ -309,6 +331,18 @@ An engagement quality reviewer tells the engagement partner that the team's judg
   > A reviewer with unresolved concerns does not complete the review. Signing off with a note of dissent would let the report go out over her objection.
 
 AICPA quality management standards give the reviewer an escalation path. She first notifies the engagement partner of her concern that the team's significant judgments or conclusions are not appropriate. If the concern is not resolved to her satisfaction, she notifies the appropriate individuals in the firm, as the firm's policies designate, that the review cannot be completed. The disagreement is then handled under the firm's policies for differences of opinion, and the report waits until the review is complete.
+
+```drawing
+id: FIG-AUD-01493
+# The reviewer's concern goes up, and the report waits
+text: A timeline. The reviewer: Tells the partner. The partner: Disagrees. The reviewer: Tells the firm that the review can't be completed. The firm: Settles it under its policies. A period: The report waits.
+timeline 0..3 pad=40
+- 0 w=300 The reviewer ;; Tells the partner
+- 1 w=330 The partner ;; Disagrees
+- 2 w=420 __The reviewer__ ;; Tells the firm that the review can't be completed
+- 3 w=300 The firm ;; Settles it under its policies
+- span gray 0..3 The report waits
+```
 
 </MultipleChoice>
 
@@ -525,6 +559,17 @@ A CPA firm not registered with the PCAOB inspects completed audits, finds no goi
 
 When monitoring identifies findings, AICPA quality management standards have the firm evaluate whether they indicate a deficiency, assess the deficiency's severity and pervasiveness, investigate its root cause, and design and implement remedial actions, then check that the actions worked. Root-cause analysis matters because the right fix depends on why the problem arose: a lack of training, a poor template, and time pressure each call for a different response.
 
+```drawing
+id: FIG-AUD-01494
+# The same gap can have three causes, and three cures
+text: No going concern documentation: Lack of training: Teach the staff; A poor template: Rewrite it; Time pressure: Plan more hours.
+tree
+- No going concern documentation
+  - Lack of training ;; Teach the staff
+  - A poor template ;; Rewrite it
+  - Time pressure ;; Plan more hours
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00169">
@@ -541,6 +586,21 @@ Honeycomb & Hollow LLP, whose partners are AICPA members, audits 40 issuers and 
   > PCAOB inspection does not replace peer review. Firms that audit issuers are inspected by the PCAOB in addition to undergoing peer review.
 
 Monitoring draws on information from outside the firm as well as its own inspections. AICPA members' firms that perform accounting and auditing work undergo peer review: a system review for firms that perform audits or examinations, or an engagement review for firms whose highest level of service is reviews, compilations, or agreed-upon procedures. Firms that audit issuers are also inspected by the PCAOB, annually if they audit more than 100 issuers and at least every three years otherwise. With audits in its practice and 40 issuer clients, the firm has a system review and a PCAOB inspection at least every three years.
+
+```drawing
+id: FIG-AUD-01495
+# Two outside checks, each with its own yardstick
+text: A table. Goes by, Peer review: The highest service; PCAOB inspection: The number of issuers. At this firm, Peer review: Audits; PCAOB inspection: 40, which is not over 100. Result, Peer review: System review; PCAOB inspection: At least every three years.
+table | Peer review | PCAOB inspection
+- Goes by | The highest service | The number of issuers
+- At this firm | Audits | 40, which is not over 100
+- (total) Result | System review | At least every three years
+[phone]
+table | Peer review | PCAOB
+- Goes by | Highest service | Number of issuers
+- This firm | Audits | 40, not over 100
+- (total) Result | System review | Every three years
+```
 
 </MultipleChoice>
 
@@ -640,6 +700,16 @@ An audit team consulted its firm's national office on whether Bear Co.'s equipme
 
 This question draws on both the engagement quality review and the engagement partner's consultation duties. GAAS makes the engagement partner responsible for consultation on difficult or contentious matters and for implementing the conclusions agreed. AICPA quality management standards then have the reviewer, as part of the objective evaluation of the team's significant judgments, evaluate whether appropriate consultation took place on those matters and the conclusions arising from it. The reviewer evaluates; she does not repeat the consultation or substitute her own accounting conclusion.
 
+```drawing
+id: FIG-AUD-01496
+# One consultation, and a part for each of them
+text: The team: Asks the national office. The engagement partner: Puts the agreed answer into the audit. The quality reviewer: Evaluates whether it was appropriate.
+cards h=210
+- ![phonecall] The team ;; Asks the national office
+- ![signs-report] The engagement partner ;; Puts the agreed answer into the audit
+- ![second-partner-review] The quality reviewer ;; Evaluates whether it was appropriate
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00173">
@@ -690,5 +760,15 @@ Honeycomb & Hollow LLP's annual inspection of completed engagements produces the
   > The same problem in four offices traces to a firm resource, the template library, rather than to one team's lapse. That pattern shows a response in the system was not designed or implemented effectively, which is a deficiency.
 
 Not every inspection finding is a deficiency. AICPA quality management standards have the firm evaluate its findings, individually and in combination, to determine whether they indicate a deficiency: a quality objective or quality risk the firm missed, or a response or other part of the system that is not designed, implemented, or operating effectively. Isolated lapses on single engagements usually do not. The same problem appearing in several offices and traced to a firm-wide resource does, and the firm then assesses its severity and pervasiveness, investigates its root cause, and remediates it.
+
+```drawing
+id: FIG-AUD-01497
+# From a slip in one file to a gap in the system
+text: Questions in order. Is it in more than one audit? If no: An isolated lapse, as with the sign-off. Does it trace to something firm-wide? If no: Weigh it with the other findings. At the end: A deficiency: the outdated template.
+fork
+- Is it in more than one audit? | No > An isolated lapse, as with the sign-off
+- Does it trace to something firm-wide? | No > Weigh it with the other findings
+- (end) A deficiency: the outdated template
+```
 
 </MultipleChoice>

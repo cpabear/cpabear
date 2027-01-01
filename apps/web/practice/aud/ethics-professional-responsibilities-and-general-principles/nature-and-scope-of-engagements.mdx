@@ -153,6 +153,17 @@ Polar Foundation, a nongovernmental, not-for-profit entity, receives a grant fro
 
 A compliance audit gives an opinion on whether an entity complied with the requirements of laws, regulations, or grant agreements, and is performed under AU-C 935 when a law, regulation, or award requires one. Polar Foundation's state grant requires such an opinion. A single audit applies only to entities that expend \$1,000,000 or more of federal awards, an agreed-upon procedures engagement gives no opinion, and AU-C 940 covers internal control over financial reporting. Polar Foundation's revenue does not affect the answer.
 
+```drawing
+id: FIG-AUD-01527
+# The state grant asks for one kind of opinion
+text: Questions in order. Does the grant ask for an opinion? If no: Agreed-upon procedures. Is the opinion on compliance? If no: Another kind of audit. Were federal awards under $1,000,000? If no: A single audit. At the end: A compliance audit under GAAS.
+fork
+- Does the grant ask for an opinion? | No > Agreed-upon procedures
+- Is the opinion on compliance? | No > Another kind of audit
+- Were federal awards under $1,000,000? | No > A single audit
+- (end) A compliance audit under GAAS
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01300">
@@ -169,6 +180,24 @@ Four nonfederal entities each expended funds under several federal programs duri
   > A nonfederal entity that expends \$1,000,000 or more of federal awards in a fiscal year must have a single audit. The county's \$1,100,000 meets the threshold.
 
 Under the Uniform Guidance's current threshold, a nonfederal entity that expends \$1,000,000 or more of federal awards in a fiscal year must have a single audit, which covers both its financial statements and its compliance for major federal programs. The test counts federal awards expended during the year, so state-funded grants and federal amounts awarded but not yet spent do not count, and the former \$750,000 threshold no longer applies. Only the county, at \$1,100,000, meets it.
+
+```drawing
+id: FIG-AUD-01528
+# Only the county spent at least $1,000,000 of federal money
+text: Columns. City: $700,000. First not-for-profit: $800,000. Second not-for-profit: $600,000. County: $1,100,000. Left out: the city's $2,000,000 from the state, and $900,000 awarded but not spent.
+columns h=360 $
+- gray City | 700000
+- gray First // not-for-profit | 800000
+- gray Second // not-for-profit | 600000
+- green County | 1100000
+small Left out: the city's $2,000,000 from the state, and $900,000 awarded but not spent.
+[phone]
+table Spent in the year | Federal awards
+- City | $700,000
+- First not-for-profit | 800,000
+- Second not-for-profit | 600,000
+- County | __1,100,000__
+```
 
 </MultipleChoice>
 
@@ -191,6 +220,21 @@ A CPA firm will prepare the financial statements of Kodiak Partners, a nonissuer
 
 A preparation engagement under AR-C 70 is the most basic service: the accountant prepares the financial statements, issues no report, and places a legend such as "No assurance is provided" on each page. It provides no assurance, so independence is not required, and unlike a compilation, it needs no disclosure of a lack of independence. The firm's partner's interest in Kodiak therefore neither prevents the engagement nor adds a disclosure.
 
+```drawing
+id: FIG-AUD-01529
+# Without a report, there is no place for the disclosure
+text: A table. Accountant's report, Preparation: None; Compilation: Yes. "No assurance is provided", Preparation: On each page; Compilation: In the report. Lack of independence, Preparation: Not mentioned; Compilation: In the report.
+table | Preparation | Compilation
+- Accountant's report | None | Yes
+- "No assurance is provided" | __On each page__ | In the report
+- Lack of independence | Not mentioned | In the report
+[phone]
+table | Preparation | Compilation
+- Report | None | Yes
+- No assurance | __On each page__ | In the report
+- Not independent | Not mentioned | In the report
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01302">
@@ -207,5 +251,20 @@ A customer asks Ursa Security, a nonissuer, for limited assurance on its publish
   > An agreed-upon procedures engagement gives no assurance. Its report lists the procedures performed and the findings, with no opinion or conclusion.
 
 Attestation engagements apply three levels of service to subject matter other than historical financial statements, such as greenhouse gas emissions. An examination (AT-C 205 or 206) gives reasonable assurance and an opinion, a review (AT-C 210) gives limited assurance and a conclusion, and agreed-upon procedures (AT-C 215) give no assurance, only the procedures and findings. The customer wants limited assurance, so the firm performs a review under the SSAEs. The SSARSs apply to financial statements, and the firm's audit of Ursa's financial statements does not change the answer.
+
+```drawing
+id: FIG-AUD-01530
+# Two choices: how sure, and about what
+text: A table. Reasonable, Financial statements: Audit; Other subject matter: Examination. Limited, Financial statements: Review, under SSARSs; Other subject matter: Review, under SSAEs. None, Financial statements: Compilation; Other subject matter: Agreed-upon procedures.
+table Assurance | Financial statements | Other subject matter
+- Reasonable | Audit | Examination
+- Limited | Review, under SSARSs | __Review, under SSAEs__
+- None | Compilation | Agreed-upon procedures
+[phone]
+table Assurance | Statements | Other matters
+- Reasonable | Audit | Examination
+- Limited | SSARS review | __SSAE review__
+- None | Compilation | Agreed-upon procedures
+```
 
 </MultipleChoice>

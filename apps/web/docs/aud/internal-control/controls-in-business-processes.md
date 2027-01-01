@@ -54,6 +54,19 @@ Which of the following controls in Grizzly Inc.'s purchasing process is a detect
 
 Preventive controls stop an error before it is recorded; detective controls find it afterward, in time to correct it. Authorizations, verifications such as edit checks and matches, physical and logical access restrictions, and segregation of duties usually work before the fact. Reconciliations work after the fact: the monthly comparison of vendor statements with the subledger would reveal an unrecorded invoice or a payment posted to the wrong vendor. A sound process has both kinds.
 
+```drawing
+id: FIG-AUD-01509
+# Three controls stand before the entry, and one after it
+text: A timeline. Requisition: The budget holder approves it. Vendor: Only one team adds it. Invoice entered: Duplicates are rejected. Month-end: Vendor statements are reconciled. A period: Prevent. A period: Detect.
+timeline 0..4 pad=60
+- 0 w=330 Requisition ;; The budget holder approves it
+- 1.4 w=300 Vendor ;; Only one team adds it
+- 2.6 w=330 Invoice entered ;; Duplicates are rejected
+- 4 w=330 __Month-end__ ;; Vendor statements are reconciled
+- span gray 0..2.6 Prevent
+- span green 2.6..4 Detect
+```
+
 </MultipleChoice>
 
 ### Controls in the Cash Receipts Process {/* #controls-in-the-cash-receipts-process */}
@@ -266,6 +279,19 @@ Which of the following most likely explains the difference?
 
 Which total is short says where to look. The remittance list is the first record of what arrived, the validated deposit slip shows what the bank received, and the postings show what customers were credited with. When the deposit alone is short, a listed check never reached the bank, and the questions start with the cashier. When the postings alone are short, the money is in the bank and a customer has not been credited, so the questions go to receivables.
 
+```drawing
+id: FIG-AUD-01510
+# The bank has all the money, and one customer lacks a credit
+text: Bars to compare. Remittance list: $18,600. Validated deposit slip: $18,600. Postings to customer accounts: $17,150 and $1,450 not posted.
+stack max=18600 Remittance list
+- gray 18600 $18,600
+stack max=18600 Validated deposit slip
+- gray 18600 $18,600
+stack max=18600 Postings to customer accounts
+- gray 17150 $17,150
+- (hatch) 1450 $1,450 not posted
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01980">
@@ -414,6 +440,16 @@ Human resources at Sloth Security recorded an employee's resignation in March, b
 
 Payroll's main risks are paying people who do not work for the entity and paying the wrong amounts. A terminated employee left on the payroll misstates the occurrence of payroll expense. Prompt processing of terminations prevents it, and a periodic comparison of the payroll register with HR's active employee list, or a manager's review of the register for her own staff, detects it when the notice goes astray.
 
+```drawing
+id: FIG-AUD-01511
+# Two lists disagree until June, and nobody compares them
+text: A timeline. March: Resigns, and HR records it. June: Still being paid. A period: On the register, not on HR's list.
+timeline 0..4 pad=0
+- 0.5 w=330 March ;; Resigns, and HR records it
+- 3.6 w=300 June ;; Still being paid
+- span green 0.9..3.6 On the register, not on HR's list
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00392">
@@ -475,6 +511,17 @@ At Grizzly Inc., a payroll clerk could raise the amount paid to a friend in the 
 
 Each step in payroll leaves a record, and the next step works from it. Human resources' forms support who is paid and at what rate, time records support the hours, and the payroll register shows each person's gross pay, withholdings, and net pay. After the register is approved, the risk moves to the payment file. Treasury, which has no part in preparing payroll, releases only the total on the approved register. A change that sends pay to a different account leaves the total alone, so the employee should also confirm any new bank account.
 
+```drawing
+id: FIG-AUD-01512
+# The change comes after the approval, so the check must too
+text: A timeline. Register: Approved. Payment file: The clerk raises one amount. Treasury: Compares the file's total with the register's. The bank: Pays.
+timeline 0..3 pad=60
+- 0 w=330 Register ;; Approved
+- 1 w=330 Payment file ;; __=yellow The clerk raises one amount__
+- 2 w=360 __Treasury__ ;; Compares the file's total with the register's
+- 3 w=300 The bank ;; Pays
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01984">
@@ -491,6 +538,26 @@ Kodiak Corp. paid 462 employees in August. Human resources then processed 17 hir
   > This is the whole increase since August, 473 - 462 = 11. Hires and terminations explain 8 of those names.
 
 A count of names tests a whole pay run at once. Start with the number paid last time, add the hires, and take away the terminations that human resources processed: 462 + 17 - 9 = 470. The register has 473, which is 3 too many. They may be people who have left and are still being paid, or people that human resources never hired. Someone outside payroll finds out who they are by comparing the names on the register with human resources' list of active employees.
+
+```drawing
+id: FIG-AUD-01513
+# Human resources can account for 470 of the 473 names
+text: A running total: Paid in August, 462; hires, plus 17; terminations, minus 9; unexplained, plus 3; on the register, 473.
+bridge h=360 min=440
+- (start) Paid in // August | 462
+- Hires | +17
+- Terminations | -9
+- __Unexplained__ | +3
+- (total) On the // register | 473
+small The columns start at 440.
+[phone]
+table | Amount
+- Paid in August | 462
+- Hires | 17
+- Terminations | (9)
+- __Unexplained__ | 3
+- (total) On the register | 473
+```
 
 </MultipleChoice>
 
@@ -642,6 +709,17 @@ Koala Co. issues 1,200 steel tubes costing \$8 each to make 300 chairs, four tub
 
 The papers for one production order should account for everything that was issued to it. The requisition charged 1,200 tubes to work in process. The move tickets explain 1,124 of them and the scrap tickets 56, or 1,180 in all, so 20 tubes, enough for 5 chairs, have no record. Their cost, \$160, stays in work in process until somebody finds out whether they were scrapped without a ticket, are still on the floor, or were taken.
 
+```drawing
+id: FIG-AUD-01514
+# Every tube should end up in a chair or on a scrap ticket
+text: A table. Issued for 300 chairs, Number: 1,200; Cost: $9,600. In 281 finished chairs, Number: (1,124); Cost: (8,992). On scrap tickets, Number: (56); Cost: (448). In no record, Number: 20; Cost: $160.
+table Steel tubes | Number | Cost
+- Issued for 300 chairs | 1,200 | $9,600
+- In 281 finished chairs | (1,124) | (8,992)
+- On scrap tickets | (56) | (448)
+- (total) In no record | 20 | $160
+```
+
 </MultipleChoice>
 
 #### Counts, and What They Have to Look At {/* #counts-and-what-they-have-to-look-at */}
@@ -675,6 +753,17 @@ A count of the goods in Cub Entertainment's souvenir warehouse finds three fewer
   > A question asked now can still be answered. By the next count, nobody may remember, and the records would overstate inventory until then.
 
 A difference between a count and the perpetual records is a question before it is an entry. Someone else counts again, and the person who keeps the records looks for a document that was never entered. If nothing explains the difference, the loss is written off with the approval of someone who keeps neither the goods nor the records. Keeping custody, recordkeeping, and counting apart is what makes the difference show in the first place.
+
+```drawing
+id: FIG-AUD-01515
+# A difference is a question first, and an entry last
+text: Questions in order. Does a second count find the same? If no: The first count was wrong. Are all the documents entered? If no: Enter the missing one. Does someone independent approve? If no: No write-off yet. At the end: Write off the three jackets.
+fork
+- Does a second count find the same? | No > The first count was wrong
+- Are all the documents entered? | No > Enter the missing one
+- Does someone independent approve? | No > No write-off yet
+- (end) Write off the three jackets
+```
 
 </MultipleChoice>
 
@@ -843,6 +932,17 @@ Cub Entertainment's new stage equipment is often in use for months before accoun
 
 An asset's cost can be recorded correctly and its carrying amount still be wrong. Construction in progress holds the cost of assets that are not ready for use, so nothing in it is depreciated. When an asset goes into use and nobody tells accounting, depreciation starts late, and property is too high, a matter of accuracy, valuation, and allocation. The controls are a notice to accounting of the day each asset is placed in service and a monthly review of what is still in construction in progress.
 
+```drawing
+id: FIG-AUD-01516
+# Depreciation waits until accounting hears about it
+text: A timeline. In use: It should start here. Accounting hears: It starts here. A period: No depreciation: property too high. A period: Depreciated.
+timeline 0..10 pad=0
+- 1 w=330 In use ;; It should start here
+- 6.5 w=380 Accounting hears ;; It starts here
+- span gray 1..6.5 __=yellow No depreciation: property too high__
+- span green 6.5..10 Depreciated
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01992">
@@ -859,6 +959,25 @@ At year-end, Bear Co.'s internal auditor finds two errors. A machine that cost \
   > This takes the \$7,000 from the scrapped machine's full cost. Its accumulated depreciation of \$39,000 comes off the books with it, so only \$9,000 is overstated.
 
 A physical check of property works in both directions. Going from the register to the floor finds the scrapped machine, which is recorded and gone, an existence problem. Going from the floor to the register finds the new machine, which is there and not recorded as property, a completeness problem. The first overstates property by its carrying amount of \$9,000, and the second understates it by \$7,000, so the net is \$2,000 too high. A register that agrees with the general ledger would show neither error, because the two records share both.
+
+```drawing
+id: FIG-AUD-01517
+# One error found in each direction, and they partly offset
+text: A table. Found by going from, Scrapped machine: Register to floor; New machine: Floor to register. On the floor, Scrapped machine: No; New machine: Yes. On the register, Scrapped machine: Yes, at $9,000; New machine: No. Property, Scrapped machine: $9,000 too high; New machine: $7,000 too low. Net: $2,000 too high.
+table | Scrapped machine | New machine
+- Found by going from | Register to floor | Floor to register
+- On the floor | No | Yes
+- On the register | Yes, at $9,000 | No
+- (total) Property | $9,000 too high | $7,000 too low
+small Net: $2,000 too high.
+[phone]
+table | Scrapped | New
+- Found from | Register to floor | Floor to register
+- On the floor | No | Yes
+- Recorded | $9,000 | No
+- (total) Property | $9,000 too high | $7,000 too low
+small Net: $2,000 too high.
+```
 
 </MultipleChoice>
 
@@ -916,6 +1035,18 @@ A customer's \$3,000 check reached Sloth Security on December 29, Year 1, for an
 
 A receipt recorded in the wrong period is a cutoff error. Sloth had the check on December 29, so its December 31 balance sheet should show \$3,000 more cash and \$3,000 less in receivables. Total assets are the same either way, which is why nothing looks wrong in total. The control is to deposit and post receipts every day, so that no check waits in a drawer over the end of a period.
 
+```drawing
+id: FIG-AUD-01518
+# Year-end came while the check was in the drawer
+text: A timeline around year-end. The $3,000 check arrives on December 29, Year 1, and is deposited and posted on January 4, Year 2. At year-end it is in a drawer and not in the records.
+timeline -4..6 pad=0
+- year gray -4..0 Year 1
+- year gray 0..6 Year 2
+- -2 w=340 December 29 ;; The check arrives
+- 4 w=340 January 4 ;; Deposited, posted
+- span green -2..4 $3,000 in a drawer
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01994">
@@ -932,6 +1063,21 @@ Each quarter, an analyst at Bear Co. compares the payroll register with a system
   > That name would be on the register and not on the report, so the analyst would still see it. The error keeps old names on the report and adds no new ones.
 
 This question combines payroll controls with controls that depend on IT. Comparing the payroll register with a list of active employees is a detective control over pay to people who do not work for the company. It depends on a report that a system produces, so it works only if the report is complete and accurate. Before relying on the comparison, the auditor needs evidence about the report, for example by testing its logic and comparing a few terminations in human resources' files with it.
+
+```drawing
+id: FIG-AUD-01519
+# A name on both lists raises no question
+text: A table. Still works there, Register: Paid; Active list: On it; The analyst sees: A match. Left, still paid, Register: Paid; Active list: On it, by error; The analyst sees: A match. Never hired, Register: Paid; Active list: Not on it; The analyst sees: A difference.
+table Employee | Register | Active list | The analyst sees
+- Still works there | Paid | On it | A match
+- Left, still paid | Paid | __=yellow On it, by error__ | A match
+- Never hired | Paid | Not on it | A difference
+[phone]
+table Employee | On the list? | Result
+- Works there | Yes | A match
+- Left, still paid | __=yellow Yes, by error__ | A match
+- Never hired | No | A difference
+```
 
 </MultipleChoice>
 
@@ -983,6 +1129,16 @@ At Koala Co., goods sometimes leave the loading dock for customers with no shipp
   > Revenue is understated, but inventory is wrong too. Nothing took the goods out of the records, so they show more than the warehouse holds.
 
 One missing document causes two misstatements. The perpetual records are reduced, and the invoice is prepared, from the shipping document. Without it, finished goods still include items that have left, an existence problem, and the sale goes unrecorded, a completeness problem for revenue. The control is that nothing leaves the dock without a prenumbered shipping document, and that each one is matched with an invoice.
+
+```drawing
+id: FIG-AUD-01520
+# One missing paper, two misstatements
+text: No shipping document: The goods stay on the records: Inventory overstated; No invoice is prepared: Revenue understated.
+tree
+- No shipping document
+  - The goods stay on the records ;; Inventory overstated
+  - No invoice is prepared ;; Revenue understated
+```
 
 </MultipleChoice>
 
