@@ -3,7 +3,7 @@ number: 11.5
 title: Auditing the allowance // for credit losses
 subtitle: One allowance, from the aging schedule to the misstatement
 bear: coins
-voice: Rob
+voice: Brendon
 spoken: shine
 links: Auditing Receivables and Revenue: the chapter, practice questions, and simulations
 ---
